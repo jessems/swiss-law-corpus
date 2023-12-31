@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/220514/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
 
 412.0.1
 Gesetz über den Mittelschulunterricht (MSG)
-vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2020)
+vom 11.12.2018 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Bestimmungen der Bundesgesetzgebung über die Berufsbildung, welche die Handelsmittelschulen und die Berufsmaturität betreffen;
@@ -552,9 +552,14 @@ Mittelschulunterricht - G
 Die AHV-Nummer (AHVN13) soll allein zur Personenidentifikation, insbesondere in Verbindung mit der kantonalen Informatikplattform der
 Einwohnerkontrollregister, und zur Übermittlung der erforderlichen Daten
 ans Bundesamt für Statistik verwendet werden.
+3a
+Die AHV-Nummer (AHVN13) kann zu Identifikationszwecken auch an die
+Föderation der Identitätsdienste im Bildungsraum Schweiz, die von der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) beauftragt wurde, übermittelt werden. Der Staatsrat erlässt die notwendigen
+Ausführungsbestimmungen.
 4
-Die Personendaten können über ein Abrufverfahren nach Artikel 10 Abs. 2
-des Gesetzes vom 25. November 1994 über den Datenschutz zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
+Die Personendaten können über ein Abrufverfahren nach Artikel 14 Abs. 4
+des Gesetzes vom 12. Oktober 2023 über den Datenschutz zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
 3
 
 Art. 44
@@ -1136,38 +1141,62 @@ Mittelschulunterricht - G
 Beschluss
 11.12.2018
 15.12.2020
+12.10.2023
+12.10.2023
 
 Berührtes Element
 Erlass
 Art. 34 Abs. 1
+Art. 43 Abs. 3a
+Art. 43 Abs. 4
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.08.2019
-2018_121
 01.08.2020
+01.01.2024
+01.01.2024
+
+Quelle (ASF seit 2002)
+2018_121
 2020_191
+2023_087
+2023_087
+
+Inkrafttreten
+01.08.2019
+01.08.2020
+01.01.2024
+01.01.2024
+
+Quelle (ASF seit 2002)
+2018_121
+2020_191
+2023_087
+2023_087
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 34 Abs. 1
+Art. 43 Abs. 3a
+Art. 43 Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 geändert
 
 Beschluss
 11.12.2018
 15.12.2020
+12.10.2023
+12.10.2023
 
 24
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.08.2019
-2018_121
-01.08.2020
-2020_191

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/220514/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233371/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
 
 412.0.1
 Loi sur l'enseignement secondaire supérieur (LESS)
-du 11.12.2018 (version entrée en vigueur le 01.08.2020)
+du 11.12.2018 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu les dispositions relatives aux écoles de commerce et à la maturité professionnelle contenues dans la législation fédérale sur la formation professionnelle;
@@ -546,10 +546,9 @@ L'utilisation du numéro AVS (NAVS13) est réservée à l'identification des
 personnes, notamment en lien avec la plate-forme informatique cantonale
 contenant les données des registres des habitants, ainsi qu'à la transmission
 des données requises par le système d'information statistique suisse.
-4
-Les données personnelles peuvent être rendues accessibles au moyen d'une
-procédure d'appel électronique au sens de l'article 10 al. 2 de la loi du 25 novembre 1994 sur la protection des données. Le Conseil d'Etat en fixe les modalités d'application.
-
+3a
+Le numéro AVS (NAVS 13) peut également être transmis à des fins d'identification à la Fédération des services d'identité de l'espace suisse de formation mandatée par la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP). Le Conseil d'Etat édicte les dispositions d'exécution
+nécessaires.
 3)
 
 Actuellement: Direction de la santé et des affaires sociales.
@@ -559,6 +558,10 @@ Actuellement: Direction de la santé et des affaires sociales.
 412.0.1
 
 Enseignement secondaire supérieur - L
+
+Les données personnelles peuvent être rendues accessibles au moyen d'une
+procédure d'appel électronique au sens de l'article 14 al. 4 de la loi du 12 octobre 2023 sur la protection des données. Le Conseil d'Etat en fixe les modalités d'application.
+4
 
 Art. 44
 Sanctions disciplinaires
@@ -597,19 +600,20 @@ les parents.
 Ils conduisent leur classe conformément aux principes et buts énoncés dans
 la présente loi, aux objectifs des plans d'études et aux descriptifs de fonction
 approuvés par le Conseil d'Etat.
-3
-Ils collaborent entre eux, avec le conseil de direction et avec les services de
-conseil, participent activement à la vie et au développement de leur école et
-contribuent à y créer un bon climat.
-4
-A l'égard des élèves, ils respectent leur personne et s'abstiennent de tout acte
-discriminatoire et de toute forme de propagande.
 
 12
 
 412.0.1
 
 Enseignement secondaire supérieur - L
+
+Ils collaborent entre eux, avec le conseil de direction et avec les services de
+conseil, participent activement à la vie et au développement de leur école et
+contribuent à y créer un bon climat.
+4
+A l'égard des élèves, ils respectent leur personne et s'abstiennent de tout acte
+discriminatoire et de toute forme de propagande.
+3
 
 Art. 47
 Statut et formation
@@ -644,16 +648,16 @@ administrative conforme à la législation sur le personnel de l'Etat ou d'une d
 3
 Le retrait de l'autorisation d'enseigner peut être communiqué à la CDIP, en
 vue d'une inscription sur la liste intercantonale des enseignants et enseignantes auxquels a été retiré le droit d'enseigner.
-4
-La procédure d'inscription et de radiation, la voie de droit et l'accès à la liste
-sont réglés par l'Accord intercantonal sur la reconnaissance des diplômes de
-fin d'études.
-
 13
 
 412.0.1
 
 Enseignement secondaire supérieur - L
+
+La procédure d'inscription et de radiation, la voie de droit et l'accès à la liste
+sont réglés par l'Accord intercantonal sur la reconnaissance des diplômes de
+fin d'études.
+4
 
 Art. 50
 Associations professionnelles
@@ -691,6 +695,13 @@ e) des conférences de branche.
 2
 Le Conseil d'Etat règle, sous réserve des dispositions qui suivent, le détail
 de l'organisation, le mode de travail et les compétences respectives des autorités scolaires et organes.
+
+14
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
 Art. 53
 Commission d'école – Composition et fonctionnement
 1
@@ -700,13 +711,7 @@ six à dix membres avec voix délibérative nommés par la Direction. La commiss
 2
 Le ou la chef-fe du Service peut prendre part aux séances de la commission
 d'école avec voix consultative.
-
-14
-
-412.0.1
-
-Enseignement secondaire supérieur - L
-
+3
 Le directeur ou la directrice participe aux séances avec voix consultative. La
 commission d'école a la faculté de délibérer sans le directeur ou la directrice.
 Lorsqu'il est fait usage de cette faculté, les personnes représentant le corps
@@ -721,8 +726,6 @@ Une personne majeure représentant les élèves, désignée par le conseil des
 élèves, peut participer aux séances avec voix consultative à condition qu'un
 tel conseil existe à l'école. Elle ne participe pas aux délibérations concernant
 le statut ou l'activité du personnel de l'école.
-3
-
 Art. 54
 Commission d'école – Attributions
 1
@@ -746,6 +749,13 @@ Conseil de direction
 1
 Le conseil de direction est un organe de coordination et de coopération
 composé du directeur ou de la directrice, des proviseur-e-s ainsi que de l'administrateur ou de l'administratrice.
+
+15
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
 Art. 57
 Directeurs et directrices – Exigences et statut
 1
@@ -757,12 +767,6 @@ La Direction les engage sur le préavis de la commission d'école.
 Les directeurs et directrices sont subordonnés au Service.
 4
 Le directeur ou la directrice d'un collège est dénommé-e recteur ou rectrice.
-15
-
-412.0.1
-
-Enseignement secondaire supérieur - L
-
 Art. 58
 Directeurs et directrices – Attributions
 1
@@ -793,12 +797,20 @@ Art. 60
 Proviseur–e–s – Attributions
 1
 Les proviseur-e-s, qui sont subordonnés dans l'exécution de leurs attributions au directeur ou à la directrice, collaborent, sous la responsabilité de celui-ci ou de celle-ci, à la gestion pédagogique et administrative de l'école ainsi qu'à la conduite du corps enseignant.
-2
+
+16
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
 Ils accomplissent leur fonction conformément aux principes énoncés dans la
 présente loi et au descriptif de fonction approuvé par le Conseil d'Etat. Ce
 dernier fixe leurs attributions générales.
 3
 Ils consacrent une partie de leur temps de travail à l'enseignement.
+2
+
 Art. 61
 Administrateurs et administratrices
 1
@@ -807,12 +819,6 @@ responsabilité de celui-ci ou de celle-ci, à la direction administrative de
 l'école.
 2
 Ils sont responsables de la conduite du personnel administratif et technique.
-16
-
-412.0.1
-
-Enseignement secondaire supérieur - L
-
 Art. 62
 Collaborateurs et collaboratrices administratifs et techniques
 1
@@ -847,6 +853,12 @@ Elle peut soumettre des propositions au conseil de direction.
 4
 Elle désigne son représentant ou sa représentante au sein de la commission
 d'école.
+17
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
 Art. 65
 Conférences de branche
 1
@@ -857,13 +869,6 @@ La conférence est un organe consultatif du conseil de direction, traite notamme
 les moyens d'enseignement autorisés.
 3
 Des conférences de branche peuvent être organisées au niveau cantonal.
-
-17
-
-412.0.1
-
-Enseignement secondaire supérieur - L
-
 7
 
 Financement des écoles
@@ -902,6 +907,13 @@ Fréquentation d'une école hors du canton
 L'Etat peut prendre en charge, en tout ou partie, l'écolage pour la fréquentation d'une école du degré secondaire supérieur hors du canton lorsque des circonstances particulières le justifient.
 2
 Les dispositions des accords intercantonaux demeurent réservées.
+
+18
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
 8 Ecoles privées
 Art. 70
 Surveillance
@@ -911,19 +923,10 @@ L'ouverture d'une école privée du degré secondaire supérieur doit être anno
 L'école privée indique quelles formations elle offre et quels certificats elle
 délivre.
 3
-
 La Direction exerce la haute surveillance sur les écoles privées.
-
-18
-
-412.0.1
-
-Enseignement secondaire supérieur - L
-
+4
 Elle peut interdire l'exploitation d'une école privée, en tout ou partie,
 lorsque l'ordre public l'exige.
-4
-
 Art. 71
 Prise en charge des coûts de l'école privée
 1
@@ -950,15 +953,6 @@ Orientation scolaire et professionnelle
 1
 Le service chargé de l'orientation scolaire et professionnelle 4) conseille les
 élèves et leurs parents, conformément à la législation spéciale.
-Art. 74
-Autres services de conseil
-1
-Les membres des établissements scolaires peuvent bénéficier d'autres services de conseil dont les modalités et les conditions sont fixées par le Conseil
-d'Etat.
-Art. 75
-Aumônerie
-1
-Les écoles du degré secondaire supérieur peuvent comprendre une aumônerie exercée par les Eglises reconnues et réglée avec elles par convention.
 
 4)
 
@@ -970,6 +964,15 @@ Actuellement: Service de l'orientation professionnelle et de la formation des ad
 
 Enseignement secondaire supérieur - L
 
+Art. 74
+Autres services de conseil
+1
+Les membres des établissements scolaires peuvent bénéficier d'autres services de conseil dont les modalités et les conditions sont fixées par le Conseil
+d'Etat.
+Art. 75
+Aumônerie
+1
+Les écoles du degré secondaire supérieur peuvent comprendre une aumônerie exercée par les Eglises reconnues et réglée avec elles par convention.
 10
 
 Voies de droit
@@ -1007,6 +1010,13 @@ Toute décision relative aux examens finals peut, dans les cinq jours, faire
 l'objet d'une réclamation à l'autorité qui décide de l'octroi du certificat.
 2
 La décision sur réclamation peut, dans les dix jours, faire l'objet d'un recours à la Direction.
+
+20
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
 Art. 80
 Décisions de la Direction
 1
@@ -1018,12 +1028,7 @@ Plainte des parents et des élèves
 Lorsque la voie de la réclamation ou du recours n'est pas ouverte, les parents ou l'élève majeur-e peuvent porter plainte contre les actes ou les omissions d'un enseignant ou d'une enseignante, d'un ou d'une proviseur-e ou d'un
 directeur ou d'une directrice qui les atteignent personnellement et gravement
 et qui violent des dispositions de la présente loi ou des règlements.
-20
-
-412.0.1
-
-Enseignement secondaire supérieur - L
-
+2
 L'autorité de plainte statue sur le bien-fondé de la plainte et en informe le
 plaignant ou la plaignante.
 3
@@ -1034,8 +1039,6 @@ Le plaignant ou la plaignante peut, dans les dix jours, recourir contre la déci
 procédure à sa charge.
 5
 Le Conseil d'Etat désigne les autorités de plainte et règle la procédure.
-2
-
 Art. 82
 Décisions en matière de personnel
 1
@@ -1059,17 +1062,6 @@ Le Conseil d'Etat exerce la haute surveillance sur les écoles du degré seconda
 2
 Il exerce les compétences que lui confèrent la présente loi et les dispositions
 d'exécution y relatives.
-3
-Il édicte les dispositions d'exécution nécessaires. Il peut déléguer à la Direction la compétence d'édicter les dispositions d'exécution dans des domaines
-particuliers.
-4
-Il prend des mesures pour promouvoir la collaboration et la coordination sur
-le plan intercantonal.
-Art. 85
-Direction
-1
-La Direction est responsable de l'enseignement secondaire supérieur; elle
-s'assure de la qualité de la formation et favorise son développement en effectuant un monitorage continu et scientifiquement étayé de l'ensemble du système scolaire du degré secondaire supérieur.
 
 21
 
@@ -1077,6 +1069,19 @@ s'assure de la qualité de la formation et favorise son développement en effect
 
 Enseignement secondaire supérieur - L
 
+Il édicte les dispositions d'exécution nécessaires. Il peut déléguer à la Direction la compétence d'édicter les dispositions d'exécution dans des domaines
+particuliers.
+4
+Il prend des mesures pour promouvoir la collaboration et la coordination sur
+le plan intercantonal.
+3
+
+Art. 85
+Direction
+1
+La Direction est responsable de l'enseignement secondaire supérieur; elle
+s'assure de la qualité de la formation et favorise son développement en effectuant un monitorage continu et scientifiquement étayé de l'ensemble du système scolaire du degré secondaire supérieur.
+2
 Elle est responsable de la gestion générale des écoles du degré secondaire
 supérieur et définit l'orientation stratégique et pédagogique.
 3
@@ -1096,8 +1101,6 @@ pas expressément réservées à une autre autorité en vertu de la législation
 les écoles du degré secondaire supérieur.
 8
 Pour remplir ses tâches, la Direction dispose du Service.
-2
-
 12
 
 Dispositions finales
@@ -1112,6 +1115,13 @@ Autorisation d'enseigner (art. 48)
 1
 Les enseignants et enseignantes engagés au moment de l'entrée en vigueur
 de la présente loi obtiennent d'office l'autorisation d'enseigner.
+
+22
+
+412.0.1
+
+Enseignement secondaire supérieur - L
+
 Art. 88
 Abrogation
 1
@@ -1129,7 +1139,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 5)
 
 Date d'entrée en vigueur: 1er août 2019 (ACE 28.01.2019).
 
-22
+23
 
 412.0.1
 
@@ -1141,19 +1151,27 @@ Elément touché
 
 11.12.2018
 15.12.2020
+12.10.2023
+12.10.2023
 
 Acte
 Art. 34 al. 1
+Art. 43 al. 3a
+Art. 43 al. 4
 
 Type de
 modification
 acte de base
+modifié
+introduit
 modifié
 
 Entrée en
 vigueur
 01.08.2019
 01.08.2020
+01.01.2024
+01.01.2024
 
 Source (ROF depuis 2002)
 
@@ -1161,27 +1179,39 @@ Entrée en
 vigueur
 01.08.2019
 01.08.2020
+01.01.2024
+01.01.2024
 
 Source (ROF depuis 2002)
 
 2018_121
 2020_191
+2023_087
+2023_087
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 34 al. 1
+Art. 43 al. 3a
+Art. 43 al. 4
 
 Type de
 modification
 acte de base
 modifié
+introduit
+modifié
 
 Adoption
 11.12.2018
 15.12.2020
+12.10.2023
+12.10.2023
 
-23
+24
 
 2018_121
 2020_191
+2023_087
+2023_087
