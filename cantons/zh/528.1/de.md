@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "528.1"
 title: "Verordnung über den ABC-Schutz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211918/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23420"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von
 radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
 a.
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 1
 
@@ -138,7 +138,7 @@ Schutzmaterial zur Verfügung.
 Abs. 3 beim AMZ beantragen. Das AMZ stellt die Materialverteilung
 sicher.
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 3
 
@@ -238,7 +238,7 @@ ternehmen sowie öffentlichrechtlichen Körperschaften und Anstalten über die B
 Vereinbarungen über die künftige Beanspruchung von ABC-Schutz- spruchung
 ABC-Schutzleistungen abschliessen.
 leistungen
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 5
 
@@ -339,7 +339,7 @@ sicher,
 e. entnehmen Proben und transportieren diese zum Labor.
 a.
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 7
 
@@ -367,7 +367,7 @@ i.
 stellt bei Gefährdung durch Organismen die Überwachung (Monitoring) sicher,
 j.
 arbeitet zum Schutz der Einsatzkräfte vor Gefährdung durch
-Mikroorganismen mit dem Amt für Wirtschaft und Arbeit zusammen.
+Mikroorganismen mit dem Amt für Wirtschaft24 zusammen.
 a.
 
 Aufgaben der BFachberatenden
@@ -397,6 +397,7 @@ Veterinäramts
 
 § 30. Das Veterinäramt stellt den Einsatzkräften für die Inaktivierung von freigesetzten Organismen seine Seuchen-Ausrüstung zum
 Selbstkostenpreis zur Verfügung.
+
 8
 
 Verordnung über den ABC-Schutz
@@ -438,7 +439,7 @@ c. den Chemiefachberatenden und dem Gewässerschutzpikett des
 AWEL sowie den Gewässerschutzfachstellen in den Städten Zürich und Winterthur,
 d. weiteren nach Bedarf beigezogenen Stellen.
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 9
 
@@ -534,7 +535,7 @@ Stützpunkt- und Ortsfeuerwehr) und sorgen für die dauernde Aktualität und Ric
 Einsatzkräfte bei der Einsatzvorbereitung und im Einsatz mit den
 personellen und materiellen Mitteln des Betriebes.
 
-1. 1. 22 - 115
+1. 1. 24 - 123
 
 11
 
@@ -575,6 +576,8 @@ Kraft seit 1. April 2020.
 In Kraft seit 1. April 2020.
 23 Fassung gemäss RRB vom 7. Juli 2021 (OS 76, 393; ABl 2021-07-16). In Kraft
 seit 1. Januar 2022.
+24 Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 548; ABl 2023-12-15).
+In Kraft seit 1. Januar 2024.
 2
 
 12
