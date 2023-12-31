@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "110.1"
 title: "Gesetz über die kantonale Statistik"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/7172/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/7928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die kantonale Statistik
 
 (StatG)
 
-vom 07.02.2006 (Fassung in Kraft getreten am 01.01.2011)
+vom 07.02.2006 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -84,7 +84,7 @@ beschliesst:
 
 ###### Art. 5 Grundsätze der Datenbeschaffung
 
-<sup>1</sup> Die Daten werden nach den Grundprinzipien der Verhältnismässigkeit und der Notwendigkeit sowie in Beachtung von Artikel 14 des Datenschutzgesetzes vom 25. November 1994 erhoben.
+<sup>1</sup> Die Daten werden nach den Grundsätzen der Verhältnismässigkeit und der Notwendigkeit beschafft; dabei wird die Gesetzgebung über den Datenschutz eingehalten.
 
 <sup>2</sup> Verfügt die zuständige Behörde über die notwendigen Daten oder fallen diese bei einer anderen diesem Gesetz unterstellten Organisation durch den Vollzug kantonalen Rechts an (Verwaltungsdaten des Kantons), so verzichtet sie auf besondere Erhebungen für die kantonale Statistik (Direkterhebung, Indirekterhebung oder Erhebungen mittels Beobachtung und Messung).
 
@@ -201,9 +201,9 @@ beschliesst:
 
 <sup>1</sup> Zu statistischen Zwecken erhobene oder weitergegebene Daten dürfen nicht zu anderen Zwecken verwendet werden, es sei denn, ein anderes Gesetz ordne eine andere Verwendung ausdrücklich an oder die betroffene Person stimme ihr schriftlich zu.
 
-<sup>2</sup> Personenbezogene Daten oder Resultate, die eine Identifikation oder einen Rückschluss auf die persönliche Situation einzelner natürlicher oder juristischer Personen erlauben, dürfen gemäss Artikel 16 des Datenschutzgesetzes vom 25. November 1994 niemandem zugänglich gemacht werden.
+<sup>2</sup> Personendaten oder Resultate, die eine Identifikation oder einen Rückschluss auf die persönliche Situation einzelner natürlicher oder juristischer Personen erlauben, dürfen gemäss Artikel 26 Abs. 1 Bst. d des Gesetzes vom 12. Oktober 2023 über den Datenschutz nicht veröffentlicht werden.
 
-<sup>3</sup> Zu statistischen Zwecken erhobene Daten sind gemäss Artikel 16 des Datenschutzgesetzes vom 25. November 1994 vertraulich zu behandeln.
+<sup>3</sup> Daten, die zu Statistikzwecken erhoben wurden, werden vertraulich und gemäss der Gesetzgebung über den Datenschutz bearbeitet.
 
 <sup>4</sup> Die mit statistischen Aufgaben betrauten Personen müssen über die Daten und alle mit natürlichen und juristischen Personen zusammenhängenden Tatbestände, von denen sie im Rahmen dieser Tätigkeit Kenntnis erlangt haben, Stillschweigen bewahren.
 
@@ -294,12 +294,18 @@ beschliesst:
 |---|---|---|---|---|
 | 07.02.2006 | Erlass | Grunderlass | 01.05.2006 | 2006_010 |
 | 31.05.2010 | Art. 26 | geändert | 01.01.2011 | 2010_066 |
+| 12.10.2023 | Art. 5 Abs. 1 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 16 Abs. 2 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 16 Abs. 3 | geändert | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.02.2006 | 01.05.2006 | 2006_010 |
+| Art. 5 Abs. 1 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 16 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 16 Abs. 3 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 26 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 
 [^1]: Heute: Amt für Statistik.

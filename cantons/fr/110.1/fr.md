@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "110.1"
 title: "Gesetz über die kantonale Statistik"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/7172/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/110.1/versions/7928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la statistique cantonale
 
 (LStat)
 
-du 07.02.2006 (version entrée en vigueur le 01.01.2011)
+du 07.02.2006 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -84,7 +84,7 @@ Décrète:
 
 ###### Art. 5 Principes de collecte des données
 
-<sup>1</sup> La collecte des données respecte les principes généraux de proportionnalité et de nécessité; elle est conforme à l'article 14 de la loi du 25 novembre 1994 sur la protection des données.
+<sup>1</sup> La collecte des données respecte les principes généraux de proportionnalité et de nécessité; elle est conforme à la législation sur la protection des données.
 
 <sup>2</sup> L'autorité compétente renonce à organiser des relevés pour la statistique publique (relevés directs, indirects ou fondés sur des observations ou des mesures) si elle dispose des données requises ou qu'un organisme soumis à la présente loi les obtienne en application du droit cantonal (données administratives de l'administration cantonale).
 
@@ -201,9 +201,9 @@ Décrète:
 
 <sup>1</sup> Les données recueillies ou communiquées à des fins statistiques ne peuvent être utilisées à d'autres fins, à moins qu'une loi ne l'autorise expressément ou que la personne concernée n'y ait consenti par écrit.
 
-<sup>2</sup> L'accès à des données personnelles ou des résultats qui permettent l'identification ou la déduction d'informations sur la situation individuelle des personnes physiques ou morales concernées est interdit, conformément à l'article 16 de la loi du 25 novembre 1994 sur la protection des données.
+<sup>2</sup> La publication de données personnelles ou de résultats qui permettent l'identification ou la déduction d'informations sur la situation individuelle des personnes physiques ou morales concernées est interdite conformément à l'article 26 al. 1 let. d de la loi du 12 octobre 2023 sur la protection des données.
 
-<sup>3</sup> Les données recueillies à des fins statistiques sont traitées confidentiellement et conformément à l'article 16 de la loi du 25 novembre 1994 sur la protection des données.
+<sup>3</sup> Les données recueillies à des fins statistiques sont traitées confidentiellement et conformément à la législation sur la protection des données.
 
 <sup>4</sup> Les personnes chargées des travaux statistiques doivent garder le secret sur les données et les faits se rapportant à des personnes physiques ou morales et dont elles ont eu connaissance dans l'exercice de leur fonction.
 
@@ -294,12 +294,18 @@ Décrète:
 |---|---|---|---|---|
 | 07.02.2006 | Acte | acte de base | 01.05.2006 | 2006_010 |
 | 31.05.2010 | Art. 26 | modifié | 01.01.2011 | 2010_066 |
+| 12.10.2023 | Art. 5 al. 1 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 16 al. 2 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 16 al. 3 | modifié | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 07.02.2006 | 01.05.2006 | 2006_010 |
+| Art. 5 al. 1 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 16 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 16 al. 3 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 26 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 
 [^1]: Actuellement: Service de la statistique.
