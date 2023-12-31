@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.17"
 title: "Reglement über die Delegation von Personalbefugnissen des Obergerichts"
 lang: "fr"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221555/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23897"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Règlement
 sur la délégation de compétences en matière de personnel de la Cour
 suprême (RDél CS)
-du 30.01.2015 (état au 01.10.2022)
+du 30.01.2015 (état au 01.01.2024)
 
 La Cour suprême du canton de Berne,
 vu l'article 19, alinéa 3 de la loi du 16 septembre 2004 sur le personnel
@@ -42,34 +42,35 @@ aux autorités régionales de conciliation.
 2
 Les compétences en matière de personnel attribuées par le droit supérieur ne
 sont pas affectées par le présent règlement.
-La Cour suprême peut édicter des directives concernant les compétences déléguées en matière de personnel.
 3
 
+La Cour suprême peut édicter des directives concernant les compétences déléguées en matière de personnel.
 Art. 2
 Autorité d'engagement
 1
 Le directoire de la Cour suprême est compétent pour engager le personnel à
 la Cour suprême, pour autant qu'il ne s'agisse pas de membres d'autorité.
 
+1)
+
 RSB 153.01
 RSB 161.16
 * Tableaux des modifications à la fin du document
 15-28
-1)
 2)
 
 162.17
 
 2
 
-Les organes dirigeants des autorités judiciaires selon le règlement d'organisation qui leur est applicable, mentionnés à l'article 1, alinéa 1, lettres a à e, sont
-compétents, dans les limites fixées par l'état des postes et le budget approuvés
-par la Direction de la magistrature, pour engager les collaborateurs et les collaboratrices dans leur domaine de compétence, pour autant qu'il ne s'agisse pas
-de membres d'autorité. Les engagements dépassant les limites prévues par
-l'état des postes ou le budget approuvés nécessitent l'autorisation du directoire
-de la Cour suprême ou de la Direction de la magistrature.
 2
 
+Les organes dirigeants des autorités judiciaires selon le règlement d'organisation qui leur est applicable, mentionnés à l'article 1, alinéa 1, lettres a à e, sont
+compétents, dans les limites fixées par l'état des postes et le budget approuvés
+par la Direction administrative de la magistrature, pour engager les collaborateurs et les collaboratrices dans leur domaine de compétence, pour autant qu'il
+ne s'agisse pas de membres d'autorité. Les engagements dépassant les limites
+prévues par l'état des postes ou le budget approuvés nécessitent l'autorisation
+du directoire de la Cour suprême ou de la Direction administrative de la magistrature. *
 Art. 3
 Attribution des compétences
 1
@@ -86,7 +87,7 @@ Les autorités judiciaires de première instance sont en outre compétentes
 concernant leurs collaboratrices et collaborateurs pour *
 a
 
-définir le lieu où le travail est effectivement fourni (art. 8, al. 2 de l'ordon nance du 18 mai 2005 sur le personnel [OPers]1));
+définir le lieu où le travail est effectivement fourni (art. 8, al. 2 de l'ordonnance du 18 mai 2005 sur le personnel [OPers]3));
 b
 considérer comme faisant partie du temps de travail le trajet jusqu'au lieu
 de travail si les indemnités au sens de l'article 27 OPers sont versées (art.
@@ -105,15 +106,15 @@ h
 autoriser l'utilisation de véhicules automobiles privés pour raisons de service (art. 113, al. 1 OPers);
 i
 ordonner le service de garde (art. 84f OPers);
-k
-accorder des congés non payés (art. 157, al. 1 OPers).
-1)
+3)
 
 RSB 153.011.1
 
 3
+k
 
 162.17
+accorder des congés non payés (art. 157, al. 1 OPers).
 
 Art. 5
 
@@ -147,6 +148,7 @@ Décision
 16.09.2022
 16.09.2022
 16.09.2022
+17.11.2023
 
 Entrée en vigueur
 01.04.2015
@@ -154,6 +156,7 @@ Entrée en vigueur
 01.10.2022
 01.10.2022
 01.10.2022
+01.01.2024
 
 Elément
 
@@ -166,11 +169,13 @@ Art. 4 al. 1
 Art. 4 al. 1, d
 Art. 5
 Art. 5 al. 1
+Art. 2 al. 2
 
 première version
 modifié
 abrogé
 titre modifié
+modifié
 modifié
 
 15-28
@@ -178,6 +183,7 @@ modifié
 22-084
 22-084
 22-084
+23-108
 
 5
 
@@ -189,12 +195,14 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 2
 Art. 4 al. 1
 Art. 4 al. 1, d
 Art. 5
 Art. 5 al. 1
 
 30.01.2015
+17.11.2023
 16.09.2022
 16.09.2022
 16.09.2022
@@ -202,6 +210,7 @@ Art. 5 al. 1
 
 Entrée en vigueur
 01.04.2015
+01.01.2024
 01.10.2022
 01.10.2022
 01.10.2022
@@ -213,11 +222,13 @@ Référence ROB
 
 première version
 modifié
+modifié
 abrogé
 titre modifié
 modifié
 
 15-28
+23-108
 22-084
 22-084
 22-084
