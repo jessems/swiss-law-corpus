@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.16"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.16/versions/5152/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.16/versions/5421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16507"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung
 
 (kantonale Epidemienverordnung, V EpG)
 
-Vom 30.04.2019 (Stand 01.01.2022)
+Vom 30.04.2019 (Stand 01.01.2024)
 
 Der Regierungsrat
 
@@ -75,9 +75,9 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden sind auf Anordnung des Kantonsarztes oder der Kantonsärztin hin für die Durchführung der Desinfektion und Entwesung gemäss Artikel 48 Absatz 1 EpG[^19] zuständig.
 
-###### § 8 Oberämter
+###### § 8 Zivilstandsämter\*
 
-<sup>1</sup> Die Oberämter sind für die Ausstellung von Leichenpässen für den Transport ins Ausland gemäss Artikel 70 EpV[^20] namens des Departements des Innern zuständig.
+<sup>1</sup> Die Zivilstandsämter sind für die Ausstellung von Leichenpässen für den Transport ins Ausland gemäss Artikel 70 EpV[^20] namens des Volkswirtschaftsdepartements zuständig.\*
 
 RRB Nr. 2019/722 vom 30. April 2019.
 
@@ -103,6 +103,8 @@ GS 2019, 12
 | 25.10.2021 | 01.01.2022 | § 2 Abs. 1, b) | geändert | GS 2021, 47 |
 | 25.10.2021 | 01.01.2022 | § 2 Abs. 1, c) | eingefügt | GS 2021, 47 |
 | 25.10.2021 | 01.01.2022 | § 4 | aufgehoben | GS 2021, 47 |
+| 26.09.2023 | 01.01.2024 | § 8 | Sachüberschrift geändert | GS 2023, 43 |
+| 26.09.2023 | 01.01.2024 | § 8 Abs. 1 | geändert | GS 2023, 43 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -118,6 +120,8 @@ GS 2019, 12
 | § 4 | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 5 | 27.10.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2010, 62 |
 | § 5 Abs. 1 | 27.10.2020 | 01.01.2021 | geändert | GS 2010, 62 |
+| § 8 | 26.09.2023 | 01.01.2024 | Sachüberschrift geändert | GS 2023, 43 |
+| § 8 Abs. 1 | 26.09.2023 | 01.01.2024 | geändert | GS 2023, 43 |
 
 [^1]: BGS 811.11.
 [^2]: SR 818.101.
