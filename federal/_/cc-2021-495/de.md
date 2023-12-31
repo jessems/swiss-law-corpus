@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Verordnung des SBFI vom 16. August 2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2021-495-20230601-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-495-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kauffrau/Kaufmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 16. August 2021 (Stand am 1. Juni 2023)
+vom 16. August 2021 (Stand am 1. Januar 2024)
 
 | 68800 | Kauffrau EFZ / Kaufmann EFZ Employée de commerce CFC / Employé de commerce CFC Impiegata di commercio AFC / Impiegato di commercio AFC |
 |---|---|
@@ -312,13 +312,136 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>2</sup> Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen in die Berechnung der Erfahrungsnote ein.
 
-# 8. Abschnitt: …
+# 8. Abschnitt: Qualifikationsverfahren
 
-###### Art. 21–26[^6]
+###### Art. 21 Zulassung
 
-# 9. Abschnitt: …
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung absolviert hat:
 
-###### Art. 27[^7]
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+- c.
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Kauffrau EFZ oder des Kaufmanns EFZ erworben hat, und
+  - 3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+
+###### Art. 22 Gegenstand
+
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach Artikel 8 erworben worden sind.
+
+###### Art. 23 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
+
+<sup>1</sup>
+
+Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
+
+- a.
+  praktische Arbeit im Umfang von 50 Minuten; dafür gilt Folgendes:
+  - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
+  - 2. Die praktische Arbeit erfolgt in der im Lehrvertrag festgelegten Ausbildungs- und Prüfungsbranche.
+  - 3. Der Qualifikationsbereich wird in der Form einer branchenspezifischen Fallarbeit geprüft.
+  - 4. Er umfasst möglichst alle Handlungskompetenzbereiche.
+  - 5. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
+- b.
+  Berufskenntnisse und Allgemeinbildung im Umfang von 4,75 Stunden; dafür gilt Folgendes:
+  - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
+  - 2. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Prüfungsformen in nachstehender Dauer und mit den nachstehenden Gewichtungen:
+
+| Position | Handlungskompetenzbereiche | Prüfungsform und Dauer | Gewichtung |  |
+|---|---|---|---|---|
+|  |  | schriftlich | mündlich |  |
+| 1 | Handeln in agilen Arbeits- und Organisationsformen |  | 30 Min. | 20 % |
+| 2 | Interagieren in einem vernetzten Arbeitsumfeld | 75 Min. |  | 20 % |
+| 3 | Koordinieren von unternehmerischen Arbeitsprozessen | 75 Min |  | 20 % |
+| 4 | Gestalten von Kunden- oder Lieferantenbeziehungen |  | 30 Min. | 20 % |
+| 5 | Einsetzen von Technologien der digitalen Arbeitswelt | 75 Min. |  | 20 % |
+
+- 3. Für die Allgemeinbildung gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung; sie wird integriert im Qualifikationsbereich Berufskenntnisse und Allgemeinbildung geprüft; die Vertiefungsarbeit gemäss Artikel 10 der Verordnung über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung wird in der Position 1 präsentiert und bewertet.
+
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
+
+###### Art. 24 Bestehen, Notenberechnung, Notengewichtung
+
+<sup>1</sup>
+
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
+
+- a. der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4 bewertet wird;
+- b. der Qualifikationsbereich «Berufskenntnisse und Allgemeinbildung» mindestens mit der Note 4 bewertet wird; und
+- c. die Gesamtnote mindestens 4 beträgt.
+
+<sup>2</sup>
+
+Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und der gewichteten Erfahrungsnote; dabei gilt folgende Gewichtung:
+
+- a. praktische Arbeit: 30 %;
+- b. Berufskenntnisse und Allgemeinbildung: 30 %;
+- c. Erfahrungsnote: 40 %.
+
+<sup>3</sup>
+
+Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der folgenden Noten mit nachstehender Gewichtung:
+
+- a. Note für die Bildung in beruflicher Praxis: 25 %;
+- b. Note für den Unterricht in den Berufskenntnissen und in der Allgemeinbildung: 50 %;
+- c. Note für die überbetrieblichen Kurse: 25 %.
+
+<sup>4</sup>
+
+In der lehrbegleitenden Berufsmaturität ist die Erfahrungsnote das auf eine Dezimalstelle gerundete Mittel aus der Summe der folgenden Noten mit nachstehender Gewichtung:
+
+- a. Note für die Bildung in beruflicher Praxis: 50 %;
+- b. Note für die überbetrieblichen Kurse: 50 %.
+
+<sup>5</sup> Die Note für die Bildung in beruflicher Praxis ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
+
+<sup>6</sup> Die Note für den Unterricht in Berufskenntnissen und Allgemeinbildung ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der gesamthaften Semesterzeugnisnoten gemäss Artikel 19 Absatz 2.
+
+<sup>7</sup> Bei vorzeitiger Beendigung der lehrbegleitenden Berufsmaturität ist die Note für den Unterricht in Berufskenntnissen und Allgemeinbildung das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der nach der Beendigung erreichten gesamthaften Semesterzeugnisnoten gemäss Artikel 19 Absatz 2.
+
+<sup>8</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der zwei benoteten Kompetenznachweise.
+
+###### Art. 25 Wiederholungen
+
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+
+<sup>2</sup> Ist die Note des Qualifikationsbereiches «praktische Arbeit» ungenügend, so ist er in seiner Gesamtheit zu wiederholen.
+
+<sup>3</sup> Ist die Note des Qualifikationsbereiches «Berufskenntnisse und Allgemeinbildung» ungenügend, so sind nur die mit einer ungenügenden Note absolvierten Positionen zu wiederholen.
+
+<sup>4</sup> Wird die Abschlussprüfung ohne erneute Bildung in beruflicher Praxis wiederholt, so wird die bisherige Note beibehalten. Wird die Bildung in beruflicher Praxis während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+
+<sup>5</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufskenntnissen und in der Allgemeinbildung wiederholt, so wird die bisherige Note beibehalten. Wird der Unterricht in den Berufskenntnissen und in der Allgemeinbildung während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+
+<sup>6</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden zwei neue Kompetenznachweise in überbetrieblichen Kursen erarbeitet, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+
+###### Art. 26 Qualifikationen ausserhalb eines geregelten Bildungsganges (Spezialfall)
+
+<sup>1</sup> Hat eine kandidierende Person die erforderlichen Handlungskompetenzen ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
+
+<sup>2</sup>
+
+Für die Berechnung der Gesamtnote werden in diesem Fall die einzelnen Noten wie folgt gewichtet:
+
+- a. praktische Arbeit: 50 %;
+- b. Berufskenntnisse und Allgemeinbildung: 50 %.
+
+# 9. Abschnitt: Ausweise und Titel
+
+###### Art. 27
+
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
+
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Kauffrau EFZ» oder «Kaufmann EFZ» zu führen.
+
+<sup>3</sup>
+
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
+
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 26 Absatz 1, die Erfahrungsnote;
+- c. die Ausbildungs- und Prüfungsbranche.
 
 # 10. Abschnitt: Qualitätsentwicklung und Organisation
 
@@ -367,7 +490,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 26. September 2011<sup>[^8]</sup> über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 26. September 2011<sup>[^7]</sup> über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 31 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -377,11 +500,11 @@ Die Verordnung des SBFI vom 26. September 2011<sup>[^8]</sup> über die beruflic
 
 <sup>3</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Kauffrau oder Kaufmann EFZ bis zum 31. Dezember 2027 beziehungsweise in einem vierjährigen Bildungsgang in einer Handelsmittelschule oder in einer Wirtschaftsmittelschule bis zum 31. Dezember 2028 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
-###### Art. 32 Inkrafttreten
+<sup>4</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 21−27) kommen ab dem 1. Januar 2026 zur Anwendung.[^8]
 
-<sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2023 in Kraft.
+###### Art. 32[^9] Inkrafttreten
 
-<sup>2</sup> Die Artikel 21–27 treten am 1. Januar 2026 in Kraft.
+Diese Verordnung tritt am 1. Januar 2023 in Kraft.
 
 Anhang 1
 
@@ -459,6 +582,7 @@ Anhang 3
 [^3]: SR 412.101.241
 [^4]: Der Bildungsplan vom 24. Juni 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
 [^5]: Fassung gemäss Ziff. I der V des SBFI vom 28. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 281).
-[^6]: Treten am 1. Jan. 2026 in Kraft (Art. 32 Abs. 2).
-[^7]: Tritt am 1. Jan. 2026 in Kraft (Art. 32 Abs. 2).
-[^8]: [AS 2011 5869; 2014 4573; 2017 2553]
+[^6]: SR 412.101.241
+[^7]: [AS 2011 5869; 2014 4573; 2017 2553]
+[^8]: Eingefügt durch Ziff. I der V des SBFI vom 5. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 579).
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 5. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 579).
