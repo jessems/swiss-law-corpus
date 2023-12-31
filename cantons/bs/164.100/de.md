@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224085/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/240291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohn und Entschädigungen
 Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und
 Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2023)
+Vom 18. Januar 1995 (Stand 1. Januar 2024)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -27,14 +27,14 @@ beschliesst:
 Geltungsbereich
 
 Dieses Gesetz findet Anwendung auf alle beim Kanton Basel-Stadt beschäftigten Mitarbeiterinnen
-und Mitarbeiter. 1)
+und Mitarbeiter. *
 2
 In einer Verordnung setzt der Regierungsrat fest, welche Bestimmungen dieses Gesetzes auch für die
-Inhaberinnen und Inhaber von Nebenämtern gelten, und erlässt für diese die erforderlichen Bestimmungen. 2)
+Inhaberinnen und Inhaber von Nebenämtern gelten, und erlässt für diese die erforderlichen Bestimmungen. *
 3
 Auf Durchgangspositionen (wie zum Beispiel bei Assistenz- und Oberärzten und -ärztinnen), Praktika und Volontariate zwecks beruflicher Aus-, Weiter- und Fortbildung sowie auf Berufslehrgänge und
 Berufslehren findet das Lohngesetz keine Anwendung. Soweit für solche Dienstverhältnisse weder
-Verordnungen noch Reglemente bestehen, erlässt das Personalamt 3) entsprechende Weisungen und regelt die Lohnansätze nach einheitlichen Gesichtspunkten.
+Verordnungen noch Reglemente bestehen, erlässt das Personalamt 1) entsprechende Weisungen und regelt die Lohnansätze nach einheitlichen Gesichtspunkten.
 1
 
 2. Abschnitt
@@ -67,15 +67,12 @@ und unterbreitet allfällig dem Grossen Rat Anträge auf Anpassung der Lohnkurve
 2
 
 1)
-2)
-3)
 
 Stufen und Anlaufstufen
 
 Jede Lohnklasse hat 3 Anlauf-, 18 Jahres- und 6 Zweijahresstufen.
 Der Stufenverlauf ist im Anhang 2 festgelegt. Er bildet Gesetzesbestandteil.
-§ 1 Abs. 1 in der Fassung von § 44 lit. f des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-§ 1 Abs. 2 in der Fassung von § 44 lit. f des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+
 § 1 Abs. 3: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018
 in «HR Basel-Stadt».
 
@@ -100,9 +97,9 @@ Einreihungskompetenz
 
 Der Regierungsrat ist für die Einreihung sämtlicher Stellen in die Lohnklassen zuständig.
 Die Einreihung der Stellen erfolgt unter Mitwirkung der Departemente, der Direktionen sowie des
-Personalamtes 4). 5)
+Personalamtes 2). *
 3
-Besteht zwischen dem Departement, der Direktion und dem Personalamt 6) über die Einreihung Uneinigkeit, so entscheidet der Regierungsrat nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten. 7)
+Besteht zwischen dem Departement, der Direktion und dem Personalamt 3) über die Einreihung Uneinigkeit, so entscheidet der Regierungsrat nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten. *
 4
 Das Verfahren regelt der Regierungsrat in einer Verordnung.
 1
@@ -141,27 +138,24 @@ Kompetenzen und Verfahren regelt der Regierungsrat in einer Verordnung.
 2
 
 4. Abschnitt
-§ 9 8)
+§ 9*
 
 Ausserordentliche Einreihung und Einstufung ad personam
 
 Die Einreihung der Stellen gemäss § 5 dieses Gesetzes erfolgt grundsätzlich funktionsbezogen. In begründeten Fällen, namentlich bei ausserordentlicher persönlicher Prägung der Funktion durch die Stelleninhaberin oder den Stelleninhaber oder zur Gewinnung, Erhaltung oder Auszeichnung besonders
 hervorragender Mitarbeiterinnen und Mitarbeiter, kann der Regierungsrat ausserordentliche Einreihungen ad personam vornehmen.
+2
+Aus denselben Gründen können die Departementsvorstehenden ausserordentliche Einstufungen ad
+personam innerhalb der Lohnklassen vornehmen.
 1
 
-4)
-5)
-6)
-7)
-8)
+2)
+3)
 
 § 6 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018
 in «HR Basel-Stadt».
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
 § 6 Abs. 3: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018
 in «HR Basel-Stadt».
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-§ 9 samt Titel in der Fassung des GRB vom 17. 12. 2008 (wirksam seit 1. 2. 2009; Ratschlag Nr. 08.0299.01).
 
 2
 
@@ -169,14 +163,11 @@ Lohn und Entschädigungen
 
 164.100
 
-Aus denselben Gründen können die Departementsvorstehenden ausserordentliche Einstufungen ad
-personam innerhalb der Lohnklassen vornehmen.
-3
 Der Regierungsrat entscheidet endgültig über ad personam-Einreihungen und über Einsprachen bei
 ad personam-Einstufungen.
 4
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
-2
+3
 
 § 10
 
@@ -184,9 +175,9 @@ Abweichung beim Stufenaufstieg
 
 Nach Massgabe der persönlichen Leistung der Mitarbeiterin bzw. des Mitarbeiters kann vom regulären Stufenaufstieg gemäss § 4 (Verzögerung oder Beschleunigung) abgewichen werden. Die Beurteilung der Leistung ist von der zuständigen Behörde auf der Basis eines Beurteilungssystems vorzunehmen.
 2
-Über Abweichungen vom Stufenaufstieg entscheiden die Departementsvorstehenden. 9)
+Über Abweichungen vom Stufenaufstieg entscheiden die Departementsvorstehenden. *
 3
-Der Regierungsrat regelt die Einzelheiten in einer Verordnung. 10)
+Der Regierungsrat regelt die Einzelheiten in einer Verordnung. *
 1
 
 § 11
@@ -201,9 +192,9 @@ Der Regierungsrat erlässt in einer Verordnung die notwendigen Bestimmungen.
 
 § 12
 
-Übernahme neuer Aufgaben 11)
+Übernahme neuer Aufgaben *
 
-Bei der Übernahme neuer Aufgaben im Sinne von § 12 Abs. 3 des Personalgesetzes behält die Mitarbeiterin beziehungsweise der Mitarbeiter den frankenmässigen Lohnanspruch seiner bisherigen Einreihung und Einstufung. 12)
+Bei der Übernahme neuer Aufgaben im Sinne von § 12 Abs. 3 des Personalgesetzes behält die Mitarbeiterin beziehungsweise der Mitarbeiter den frankenmässigen Lohnanspruch seiner bisherigen Einreihung und Einstufung. *
 2
 Zulagen, die ihren Grund in Besonderheiten der alten Stelle haben, bleiben nur dann bestehen, wenn
 die neue Stelle die gleichen Besonderheiten ebenfalls aufweist.
@@ -226,7 +217,7 @@ bzw. Zeit ausgerichtet. Diese Zulagen werden unter Berücksichtigung der Teuerun
 Der Regierungsrat erlässt in einer Verordnung die notwendigen Bestimmungen.
 1
 
-§ 15 13)
+§ 15 *
 
 Arbeitsmarktzulage
 
@@ -237,25 +228,7 @@ der zutreffenden Lohnklasse betragen.
 Entsprechende Beschlüsse des Regierungsrates werden der Finanzkommission zur Kenntnis gebracht.
 1
 
-9)
-10)
-11)
-12)
-13)
-
-§ 10 Abs. 2 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit 1. 2. 2009; Ratschlag Nr. 08.0299.01).
-§ 10 Abs. 3 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit 1. 2. 2009; Ratschlag Nr. 08.0299.01).
-§ 12 Titel in der Fassung von § 44 lit. f des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-§ 12 Abs. 1 in der Fassung von § 44 lit. f des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-§ 15 eingefügt durch GRB vom 10. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 13. 1. 2001). Dadurch wurde der bisherige § 15 zu § 15a.
-
-3
-
-Lohn und Entschädigungen
-
-§ 15a 14)
-
-164.100
+§ 15a *
 
 Weitere Zulagen
 
@@ -266,7 +239,13 @@ werden unter Berücksichtigung der Teuerungsentwicklung periodisch angepasst.
 Der Regierungsrat erlässt in einer Verordnung die notwendigen Bestimmungen.
 1
 
-§ 16 15)
+3
+
+Lohn und Entschädigungen
+
+§ 16 *
+
+164.100
 
 Kinderzulagen
 
@@ -278,13 +257,13 @@ Der Anspruch auf Familienzulagen richtet sich nach dem kantonalen Einführungsge
 Unterhaltszulage
 
 Mit dem Entstehen eines Anspruchs auf Familienzulagen nach den massgebenden Bestimmungen gemäss § 16 dieses Gesetzes haben die Mitarbeiterinnen und Mitarbeiter auch Anspruch auf Unterhaltszulagen. Der Anspruch auf die Unterhaltszulage erlischt in der Regel mit dem Verlust des Anspruchs
-auf Familienzulagen. 16)
+auf Familienzulagen. *
 2
 Ebenfalls Anspruch auf eine Unterhaltszulage haben Mitarbeiterinnen und Mitarbeiter, wenn sie im
-Sinne von Art. 328 ZGB für den Unterhalt von im gleichen Haushalt lebenden Verwandten aufkommen. Davon ausgenommen ist die Unterhaltspflicht des Ehegatten bzw. der Ehegattin und des einge tragenen Partners bzw. der eingetragenen Partnerin. 17)
+Sinne von Art. 328 ZGB für den Unterhalt von im gleichen Haushalt lebenden Verwandten aufkommen. Davon ausgenommen ist die Unterhaltspflicht des Ehegatten bzw. der Ehegattin und des einge tragenen Partners bzw. der eingetragenen Partnerin. *
 3
 In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen. Insbesondere regelt
-er den Wegfall des Anspruchs sowie die Höhe der Unterhaltszulagen. Er kann weitere Anspruchsvoraussetzungen und Anspruchsgrundlagen festlegen. 18)
+er den Wegfall des Anspruchs sowie die Höhe der Unterhaltszulagen. Er kann weitere Anspruchsvoraussetzungen und Anspruchsgrundlagen festlegen. *
 1
 
 § 18
@@ -321,26 +300,7 @@ ausgerichtet werden.
 Nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten kann der Regierungsrat abweichende Regelungen treffen.
 1
 
-14)
-15)
-16)
-17)
-18)
-
-§ 15a: Durch einfügen von § 15 durch GRB vom 10. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 13. 1. 2001) wurde der bisherige § 15 zu §
-15a.
-§ 16 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes vom 4. 6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1).
-§ 17 Abs. 1 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes vom 4. 6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1).
-§ 17 Abs. 2 in der Fassung von Abschn. II., 6., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
-§ 17 Abs. 3 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes vom 4. 6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1).
-
-4
-
-Lohn und Entschädigungen
-
 § 21
-
-164.100
 
 Auszahlung des Lohnes
 
@@ -350,7 +310,13 @@ Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so wird de
 Verhältnis zur Dienstdauer während des Kalenderjahres ausgerichtet.
 1
 
-§ 21a 19)
+4
+
+Lohn und Entschädigungen
+
+§ 21a *
+
+164.100
 
 Ferienlohn
 
@@ -373,49 +339,53 @@ bis 8, bis auf 65% in Lohnklasse 28.
 
 Dienstaltersgeschenke
 
-Jede Mitarbeiterin und jeder Mitarbeiter erhält nach 5 Dienstjahren 2,5 Tage, nach 10 und 15 Dienstjahren 5 Tage, nach 20 Dienstjahren 10 Tage, nach 25, 30 und 35 Dienstjahren 15 Tage sowie letzt mals nach 40 Dienstjahren 20 Tage bezahlten Urlaub. 20)
+Jede Mitarbeiterin und jeder Mitarbeiter erhält nach 5 Dienstjahren 2,5 Tage, nach 10 und 15 Dienstjahren 5 Tage, nach 20 Dienstjahren 10 Tage, nach 25, 30 und 35 Dienstjahren 15 Tage sowie letzt mals nach 40 Dienstjahren 20 Tage bezahlten Urlaub. *
 2
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung, namentlich die Anrechnung von
 Dienstjahren, den Anspruch bei Teilzeit und die Einschränkung des Anspruchs in besonderen Fällen.
-Er kann die Ausrichtung des Dienstaltersgeschenks in Form von Geld vorsehen. 21)
+Er kann die Ausrichtung des Dienstaltersgeschenks in Form von Geld vorsehen. *
 1
 
 § 24
 
 Weiterzahlung des Lohnes im Todesfall
 
-Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats der Lohn im Umfang der Differenz der Rentenleistung gemäss Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt 22) diese Frist um höchstens
-3 Monate verlängern.
+Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats der Lohn im Umfang der Differenz der Rentenleistung gemäss Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt 4) diese Frist um höchstens 3
+Monate verlängern.
 2
-Um Härtefälle zu vermeiden, kann es für eine Frist im Rahmen der Zeitdauer gemäss Abs. 1 die weitere Auszahlung des Lohnes an Angehörige auch beschliessen, wenn die Verstorbene bzw. der Verstorbene an deren Lebensunterhalt nicht beigetragen hat.
+Um Härtefälle zu vermeiden, kann es für eine Frist im Rahmen der Zeitdauer gemäss Abs. 1 die wei tere Auszahlung des Lohnes an Angehörige auch beschliessen, wenn die Verstorbene bzw. der Verstorbene an deren Lebensunterhalt nicht beigetragen hat.
 1
 
-4a. Abschnitt: Personalvorsorge 23)
-§ 24a 24)
+4a. Abschnitt: Personalvorsorge *
+§ 24a *
 
-Versicherter Jahreslohn 25)
+Versicherter Jahreslohn *
 
-Der versicherte Jahreslohn entspricht dem um einen Koordinationsabzug verminderten massgebenden Jahreslohn. 26)
+Der versicherte Jahreslohn entspricht dem um einen Koordinationsabzug verminderten massgebenden Jahreslohn. *
+2
+Als massgebender Jahreslohn gilt der gesetzlich oder vertraglich festgelegte Lohn, zuzüglich allfälliger Schichtzulagen. *
+3
+Der Koordinationsabzug beträgt 3/8 des massgebenden Jahreslohns, höchstens aber den Betrag der
+jährlichen maximalen AHV-Altersrente. *
+4
+Bei Teilzeitbeschäftigten wird der Beschäftigungsgrad für die Ermittlung des versicherten Lohnes berücksichtigt. *
+5
+Der gemäss Anhang 1 dieses Gesetzes das Maximum von Lohnklasse 22 übersteigende Betrag wird
+nur zu 50% versichert und der das Maximum der Lohnklasse 28 übersteigende Betrag wird nicht berücksichtigt. *
+6
+…*
 1
 
-19)
-20)
-21)
-22)
-23)
-24)
-25)
-26)
+§ 24b *
+1
 
-§ 21a eingefügt durch GRB vom 8. 12. 2010 (wirksam seit 1. 1. 2012; Geschäftsnr. 10.1162).
-Fassung vom 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
-Eingefügt am 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
+4)
+
+Primat, Leistungsplan und Beiträge
+
+Der Anschluss bei der Pensionskasse des Kantons Basel-Stadt wird im Beitragsprimat geführt.
 § 24 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018
 in «HR Basel-Stadt».
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-§ 24a eingefügt durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 
 5
 
@@ -423,24 +393,6 @@ Lohn und Entschädigungen
 
 164.100
 
-Als massgebender Jahreslohn gilt der gesetzlich oder vertraglich festgelegte Lohn, zuzüglich allfälliger Schichtzulagen. 27)
-3
-Der Koordinationsabzug beträgt 3/8 des massgebenden Jahreslohns, höchstens aber den Betrag der
-jährlichen maximalen AHV-Altersrente. 28)
-4
-Bei Teilzeitbeschäftigten wird der Beschäftigungsgrad für die Ermittlung des versicherten Lohnes berücksichtigt. 29)
-5
-Der gemäss Anhang 1 dieses Gesetzes das Maximum von Lohnklasse 22 übersteigende Betrag wird
-nur zu 50% versichert und der das Maximum der Lohnklasse 28 übersteigende Betrag wird nicht be rücksichtigt. 30)
-6
-… 31)
-2
-
-§ 24b 32)
-
-Primat, Leistungsplan und Beiträge
-
-Der Anschluss bei der Pensionskasse des Kantons Basel-Stadt wird im Beitragsprimat geführt.
 Der Regierungsrat genehmigt auf Vorschlag der Vorsorgekommission Staat den für den Bereich
 Staat gültigen Leistungsplan.
 3
@@ -470,12 +422,11 @@ j)
 60–65 Jahre 28,5%
 k)
 ab Rücktrittsalter 0,0%
-1
 2
 
 Davon leistet der Arbeitgeber zwei Drittel.
 5
-Standardmässig betragen die Beiträge der Arbeitnehmenden einen Drittel der ordentlichen Sparbei träge gemäss Abs. 4. Die Vorsorgekommission des Bereichs Staat kann innerhalb der Vorgaben der
+Standardmässig betragen die Beiträge der Arbeitnehmenden einen Drittel der ordentlichen Sparbeiträge gemäss Abs. 4. Die Vorsorgekommission des Bereichs Staat kann innerhalb der Vorgaben der
 PKBS alternative Sparbeiträge vorsehen, die den Arbeitnehmenden zur Auswahl angeboten werden.
 6
 Der Beitrag für Arbeitnehmende im Alter zwischen 17 und 65 Jahren zur Finanzierung der Risiko leistungen und der übrigen Leistungen beträgt für den Arbeitgeber 4% und für die betroffenen Arbeitnehmenden 1,5% der versicherten Lohnsumme.
@@ -488,58 +439,43 @@ Werden für den Bereich Staat Sanierungsmassnahmen ergriffen, hat der Arbeitgebe
 gleiche wirtschaftliche Last zu tragen wie die Versicherten. Liegt der Deckungsgrad unter dem
 massgebenden Deckungsgrad gemäss § 8 des Gesetzes betreffend die Pensionskasse Basel-Stadt (Pensionskassengesetz, PKG) vom 4. Juni 2014 sind auch allfällige Verzinsungen unter dem technischen
 Zinssatz wie eine Sanierungsmassnahme zu behandeln, der Arbeitgeber leistet dabei eine entsprechende Einmaleinlage.
-27)
-28)
-29)
-30)
-31)
-32)
-
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-
-6
-
-Lohn und Entschädigungen
-
-164.100
-
+9
 Wird eine Verzinsung der ordentlichen Sparkapitalien unter dem technischen Zinssatz beschlossen,
 wird diese Minderverzinsung für Versicherte bis 5 Jahre vor dem ordentlichen Rücktrittsalter linear
 von 0% auf 100% ansteigend abgefedert. Liegt der Deckungsgrad über dem massgebenden Deckungsgrad gemäss § 8 PKG, leistet der Arbeitgeber eine entsprechende Einmaleinlage, um diese Abfederung
 zu finanzieren.
-9
-
-§ 24c 33)
+§ 24c *
 
 Magistratspersonen
 
 Magistratspersonen sind die vom Volk gewählten Mitglieder des Regierungsrates sowie die hauptamtlichen Gerichtspräsidentinnen bzw. Gerichtspräsidenten.
 1
 
-§ 24d 34)
+§ 24d *
 
 Ruhegehalt für Magistratspersonen
 
 Scheidet eine Magistratsperson aus dem Amt, so besteht ab dem vollendeten vierten Amtsjahr ein
-Anspruch auf ein Ruhegehalt. 35)
+Anspruch auf ein Ruhegehalt. *
 2
 Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem Ausscheiden aus dem Amt folgt
-und besteht 36)
-a) 37)
+und besteht *
+a) *
 bei Ausscheiden nach Vollendung des vierten und vor Vollendung des achten Amtsjahres
 längstens für zwölf Monate;
-38)
-b)
-bei Ausscheiden nach Vollendung des achten und vor Vollendung des zwölften Amtsjahres längstens für 24 Monate und
-39)
-c)
-bei Ausscheiden nach Vollendung des zwölften Amtsjahres längstens für 36 Monate.
 1
+
+6
+
+Lohn und Entschädigungen
+
+b) *
+c) *
+
+164.100
+
+bei Ausscheiden nach Vollendung des achten und vor Vollendung des zwölften Amtsjahres längstens für 24 Monate und
+bei Ausscheiden nach Vollendung des zwölften Amtsjahres längstens für 36 Monate.
 
 Der Anspruch endet in jedem Fall am Ende des Monats, in welchem das ordentliche Rücktrittsalter er reicht wird. Bei Tod vor Erreichen des Rücktrittsalters oder mit Beginn des Anspruchs auf Vorsorgeleistungen der Pensionskasse erlischt das Ruhegehalt.
 3
@@ -550,7 +486,7 @@ Für Magistratspersonen mit während der Amtszeit variierendem Beschäftigungsgr
 5
 Für diejenigen Magistratspersonen, welche zum Zeitpunkt des Wirksamwerdens dieses Paragraphen
 bereits in ihr Amt gewählt sind oder ein Anrecht auf ein Ruhegehalt haben, gelten die bisherigen Regelungen bezüglich Ruhegehalt weiter, sofern diese gegenüber den neuen Regelungen vorteilhafter
-sind. 40)
+sind. *
 6
 Erzielt die ehemalige Magistratsperson ein Erwerbs- oder Renteneinkommen, das zusammen mit
 dem Ruhegehalt den früheren, als Magistratsperson erzielten Lohn übersteigt, so wird das Ruhegehalt
@@ -558,36 +494,11 @@ um den Mehrbetrag gekürzt resp. im Folgejahr zurückgefordert. Für Magistratsp
 Ruhegehalt auf der Basis eines Beschäftigungsgrades unter 100% wird das Erwerbs- und Rentenein kommen anteilsmässig zu diesem Beschäftigungsgrad angerechnet.
 7
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-
-33)
-34)
-35)
-36)
-37)
-38)
-39)
-40)
-
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Geändert durch Volksabstimmung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
-Geändert durch Volksabstimmung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
-Eingefügt durch Volksabstimmung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
-Eingefügt durch Volksabstimmung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
-Eingefügt durch Volksabstimmung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
-Geändert durch Volksabstimmung vom 4. März 2018, in Kraft seit 10. April 2018 (KB 07.03.2015)
-
-7
-
-Lohn und Entschädigungen
-
-§ 24e 41)
-
-164.100
+§ 24e *
 
 Versicherung der Magistratspersonen bei der Pensionskasse des Kantons Basel-Stadt
 
-Magistratspersonen sind während ihre Amtsdauer und bis zur Beendigung des Anspruchs auf das Ru hegehalt gemäss § 24d hinsichtlich ihrer Versicherung im Rahmen des Pensionskassengesetzes den
+Magistratspersonen sind während ihre Amtsdauer und bis zur Beendigung des Anspruchs auf das Ruhegehalt gemäss § 24d hinsichtlich ihrer Versicherung im Rahmen des Pensionskassengesetzes den
 übrigen Versicherten gleichgestellt. Bei Ausscheiden aus dem Amt infolge Todes oder Invalidität werden die Leistungen gemäss dem Vorsorgeplan des Bereichs Staat erbracht.
 2
 Scheidet eine Magistratsperson vor Erreichen des ordentlichen Rücktrittsalters durch Rücktritt oder
@@ -608,7 +519,7 @@ Sparbeiträge werden im Folgejahr auf der Basis der Abrechnung gemäss § 24d Ab
 vom Kanton geleistet und als Einmaleinlage gutgeschrieben.
 4
 
-§ 24f 42)
+§ 24f *
 
 Übergangsbestimmung für ehemalige Magistratspersonen
 
@@ -619,82 +530,61 @@ zum Zeitpunkt des Wirksamwerdens dieses Gesetzes einen Anspruch auf Ruhegehalt h
 Bei Vorbezug der Austrittsleistung für Wohneigentum bzw. bei Übertragung der Austrittsleistung infolge Scheidung entfällt die Garantie.
 1
 
+7
+
+Lohn und Entschädigungen
+
 § 25
+
+164.100
 
 Ausführungsbestimmungen
 
 Nach Anhören der Paritätischen Kommission für Personalangelegenheiten erlässt der Regierungsrat
 die zur Handhabung dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 2
-Er ist befugt, das Personalamt 43) zum Erlass von Richtlinien für die Behandlung von Einzelfragen zu
+Er ist befugt, das Personalamt 5) zum Erlass von Richtlinien für die Behandlung von Einzelfragen zu
 ermächtigen.
 1
 
 5. Abschnitt : Übergangsordnung, Abänderung anderer Gesetze, Schlussbestimmungen
-§ 26 44)
+§ 26 *
 
 …
 
-§ 27 45)
+§ 27 *
 
-Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung 46)
+Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung *
 
 Der Lohnanspruch der Mitarbeiterinnen und Mitarbeiter wird wie folgt geändert:
-In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mit arbeiterinnen und Mitarbeiter im Jahr 2025 im Umfang von einem Prozentpunkt erhöht. 47)
+In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mit arbeiterinnen und Mitarbeiter im Jahr 2025 im Umfang von einem Prozentpunkt erhöht. *
 2
-… 48)
+…*
 1
 
-§ 27a 49)
-41)
-42)
-43)
-44)
-45)
-46)
-47)
-48)
-49)
+§ 27a *
 
 …
 
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-§ 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018
-in «HR Basel-Stadt».
-§ 26 aufgehoben durch § 44 lit. f des Personalgesetzes vom 17. 11 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-§ 27 in der Fassung von § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01,
-Kommissionsbericht Nr. 05.1314.02).
-§ 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-§ 27a aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-
-8
-
-Lohn und Entschädigungen
-
-§ 27b 50)
+§ 27b *
 
 …
 
-§ 27c 51)
+§ 27c *
 
 …
 
-§ 28 52)
+§ 28 *
 
 …
 
-§ 29 53)
+§ 29 *
 
 …
 
 § 30
 
 Zulagen
-
-164.100
 
 Auf den 1. Juli 1995 fallen sämtliche bisher gemäss den §§ 15 und 18 des Lohngesetzes vom 12. November 1970 bewilligten Zulagen weg. Bisherige Zulagen, die weiterhin bestehen bleiben sollen und
 nicht aufgrund anderer gesetzlicher Bestimmungen gewährt werden, sind vom Regierungsrat, gestützt
@@ -705,27 +595,37 @@ auf § 15 dieses Gesetzes, neu zu beschliessen.
 
 Dienstaltersgeschenk
 
-Mitarbeiterinnen und Mitarbeiter, die am 1. Juli 1995 mehr als 15 Dienstjahre aufweisen, haben Anspruch auf die Bezüge nach bisherigem Recht, wobei die Bezüge, die die Ansätze gemäss neuem
+Mitarbeiterinnen und Mitarbeiter, die am 1. Juli 1995 mehr als 15 Dienstjahre aufweisen, haben An spruch auf die Bezüge nach bisherigem Recht, wobei die Bezüge, die die Ansätze gemäss neuem
 Recht übersteigen, ausschliesslich in Freizeit abgegolten werden.
 2
 In Härtefällen entscheidet der Departementsvorsteher bzw. die Departementsvorsteherin, ob von der
 Forderung der Freizeitabgeltung für den das neue Recht übersteigenden Anspruch gemäss Abs. 1 Umgang genommen werden kann.
 3
 Bei Mitarbeitenden, welche vor dem 1. Januar 2017 angestellt waren, wird das nächstfolgende
-Dienstjubiläum nach alter Regelung gewährt, sofern diese für sie vorteilhafter ist. 54)
+Dienstjubiläum nach alter Regelung gewährt, sofern diese für sie vorteilhafter ist. *
 4
-Alle Ansprüche aus dieser Bestimmung enden am 31. Dezember 2021. 55)
+Alle Ansprüche aus dieser Bestimmung enden am 31. Dezember 2021. *
 1
 
 § 32
 
-Änderung anderer Gesetze 56)
+5)
+
+Änderung anderer Gesetze
+
+§ 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018
+in «HR Basel-Stadt».
+
+8
+
+Lohn und Entschädigungen
 
 § 33
+1
+
+164.100
 
 Aufhebung bisherigen Rechts
-
-1
 
 Durch dieses Gesetz werden folgende Gesetze aufgehoben:
 1.
@@ -741,35 +641,1181 @@ Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach Ein
 Rechtskraft vom Regierungsrat auf den 1. Juli 1995 in Wirksamkeit gesetzt.
 1
 
-50)
-51)
-52)
-53)
-54)
-55)
-56)
-
-§ 27b aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-§ 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-§ 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01,
-Kommissionsbericht Nr. 05.1314.02).
-§ 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
-Eingefügt am 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
-Eingefügt am 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
-§ 32: Diese Änderungen werden hier nicht abgedruckt.
-
 9
+
+164.100
+
+Lohn und Entschädigungen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.01.1995
+
+01.07.1995
+
+Erlass
+
+Erstfassung
+
+KB 21.01.1995
+
+10.12.1997
+
+01.01.1998
+
+§ 29
+
+aufgehoben
+
+-
+
+17.11.1999
+
+01.07.2000
+
+§ 1 Abs. 1
+
+geändert
+
+-
+
+17.11.1999
+
+01.07.2000
+
+§ 1 Abs. 2
+
+geändert
+
+-
+
+17.11.1999
+
+01.07.2000
+
+§ 12
+
+Titel geändert
+
+-
+
+17.11.1999
+
+01.07.2000
+
+§ 12 Abs. 1
+
+geändert
+
+-
+
+17.11.1999
+
+01.07.2000
+
+§ 26
+
+aufgehoben
+
+-
+
+10.01.2001
+
+01.01.2001
+
+§ 15
+
+totalrevidiert
+
+-
+
+10.01.2001
+
+01.01.2001
+
+§ 15a
+
+totalrevidiert
+
+-
+
+08.12.2004
+
+01.01.2005
+
+§ 27
+
+Titel geändert
+
+-
+
+08.12.2004
+
+01.01.2005
+
+§ 27a
+
+aufgehoben
+
+-
+
+08.12.2004
+
+01.01.2005
+
+§ 27b
+
+aufgehoben
+
+-
+
+08.12.2004
+
+01.01.2005
+
+§ 27c
+
+aufgehoben
+
+-
+
+18.10.2006
+
+01.01.2007
+
+§ 17 Abs. 2
+
+geändert
+
+-
+
+28.06.2007
+
+01.01.2008
+
+§ 24a
+
+eingefügt
+
+-
+
+28.06.2007
+
+01.01.2008
+
+§ 27
+
+totalrevidiert
+
+-
+
+28.06.2007
+
+01.01.2008
+
+§ 28
+
+aufgehoben
+
+-
+
+04.06.2008
+
+01.01.2009
+
+§ 16
+
+totalrevidiert
+
+-
+
+04.06.2008
+
+01.01.2009
+
+§ 17 Abs. 1
+
+geändert
+
+-
+
+04.06.2008
+
+01.01.2009
+
+§ 17 Abs. 3
+
+geändert
+
+-
+
+17.12.2008
+
+01.02.2009
+
+§9
+
+totalrevidiert
+
+-
+
+17.12.2008
+
+01.02.2009
+
+§ 10 Abs. 2
+
+geändert
+
+-
+
+17.12.2008
+
+01.02.2009
+
+§ 10 Abs. 3
+
+geändert
+
+-
+
+08.12.2010
+
+01.01.2012
+
+§ 21a
+
+eingefügt
+
+-
+
+04.06.2014
+
+01.01.2016
+
+Titel 4a.
+
+eingefügt
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24a
+
+Titel geändert
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24a Abs. 1
+
+geändert
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24a Abs. 2
+
+geändert
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24a Abs. 3
+
+geändert
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24a Abs. 4
+
+geändert
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24a Abs. 5
+
+geändert
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24a Abs. 6
+
+aufgehoben
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24b
+
+eingefügt
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24c
+
+eingefügt
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24d
+
+eingefügt
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24e
+
+eingefügt
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 24f
+
+eingefügt
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 27 Abs. 1
+
+geändert
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+§ 27 Abs. 2
+
+aufgehoben
+
+KB 12.06.2014
+
+04.06.2014
+
+01.01.2016
+
+Anhang 164.100.3
+
+eingefügt
+
+KB 12.06.2014
+
+03.06.2015
+
+01.07.2016
+
+§ 6 Abs. 2
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 6 Abs. 3
+
+geändert
+
+KB 06.06.2015
+
+09.03.2016
+
+01.01.2017
+
+§ 23 Abs. 1
+
+geändert
+
+KB 12.03.2016
+
+09.03.2016
+
+01.01.2017
+
+§ 23 Abs. 2
+
+eingefügt
+
+KB 12.03.2016
+
+09.03.2016
+
+01.01.2017
+
+§ 31 Abs. 3
+
+eingefügt
+
+KB 12.03.2016
+
+09.03.2016
+
+01.01.2017
+
+§ 31 Abs. 4
+
+eingefügt
+
+KB 12.03.2016
+
+04.03.2018
+
+10.04.2018
+
+§ 24d Abs. 1
+
+geändert
+
+KB 07.03.2015
+
+10
+
+164.100
+
+Lohn und Entschädigungen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+04.03.2018
+
+10.04.2018
+
+§ 24d Abs. 2
+
+geändert
+
+KB 07.03.2015
+
+04.03.2018
+
+10.04.2018
+
+§ 24d Abs. 2, lit. a)
+
+eingefügt
+
+KB 07.03.2015
+
+04.03.2018
+
+10.04.2018
+
+§ 24d Abs. 2, lit. b)
+
+eingefügt
+
+KB 07.03.2015
+
+04.03.2018
+
+10.04.2018
+
+§ 24d Abs. 2, lit. c)
+
+eingefügt
+
+KB 07.03.2015
+
+04.03.2018
+
+10.04.2018
+
+§ 24d Abs. 5
+
+geändert
+
+KB 07.03.2015
+
+14.12.2021
+
+01.01.2022
+
+Anhang 164.100.1
+
+Inhalt geändert
+
+KB 18.12.2021
+
+06.12.2022
+
+01.01.2023
+
+Anhang 164.100.1
+
+Inhalt geändert
+
+KB 17.12.2022
+
+12.12.2023
+
+01.01.2024
+
+Anhang 164.100.1
+
+Inhalt geändert
+
+KB 16.12.2023
+
+11
+
+164.100
+
+Lohn und Entschädigungen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+18.01.1995
+
+01.07.1995
+
+Erstfassung
+
+KB 21.01.1995
+
+§ 1 Abs. 1
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 1 Abs. 2
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 6 Abs. 2
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 6 Abs. 3
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§9
+
+17.12.2008
+
+01.02.2009
+
+totalrevidiert
+
+-
+
+§ 10 Abs. 2
+
+17.12.2008
+
+01.02.2009
+
+geändert
+
+-
+
+§ 10 Abs. 3
+
+17.12.2008
+
+01.02.2009
+
+geändert
+
+-
+
+§ 12
+
+17.11.1999
+
+01.07.2000
+
+Titel geändert
+
+-
+
+§ 12 Abs. 1
+
+17.11.1999
+
+01.07.2000
+
+geändert
+
+-
+
+§ 15
+
+10.01.2001
+
+01.01.2001
+
+totalrevidiert
+
+-
+
+§ 15a
+
+10.01.2001
+
+01.01.2001
+
+totalrevidiert
+
+-
+
+§ 16
+
+04.06.2008
+
+01.01.2009
+
+totalrevidiert
+
+-
+
+§ 17 Abs. 1
+
+04.06.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 17 Abs. 2
+
+18.10.2006
+
+01.01.2007
+
+geändert
+
+-
+
+§ 17 Abs. 3
+
+04.06.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 21a
+
+08.12.2010
+
+01.01.2012
+
+eingefügt
+
+-
+
+§ 23 Abs. 1
+
+09.03.2016
+
+01.01.2017
+
+geändert
+
+KB 12.03.2016
+
+§ 23 Abs. 2
+
+09.03.2016
+
+01.01.2017
+
+eingefügt
+
+KB 12.03.2016
+
+Titel 4a.
+
+04.06.2014
+
+01.01.2016
+
+eingefügt
+
+KB 12.06.2014
+
+§ 24a
+
+28.06.2007
+
+01.01.2008
+
+eingefügt
+
+-
+
+§ 24a
+
+04.06.2014
+
+01.01.2016
+
+Titel geändert
+
+KB 12.06.2014
+
+§ 24a Abs. 1
+
+04.06.2014
+
+01.01.2016
+
+geändert
+
+KB 12.06.2014
+
+§ 24a Abs. 2
+
+04.06.2014
+
+01.01.2016
+
+geändert
+
+KB 12.06.2014
+
+§ 24a Abs. 3
+
+04.06.2014
+
+01.01.2016
+
+geändert
+
+KB 12.06.2014
+
+§ 24a Abs. 4
+
+04.06.2014
+
+01.01.2016
+
+geändert
+
+KB 12.06.2014
+
+§ 24a Abs. 5
+
+04.06.2014
+
+01.01.2016
+
+geändert
+
+KB 12.06.2014
+
+§ 24a Abs. 6
+
+04.06.2014
+
+01.01.2016
+
+aufgehoben
+
+KB 12.06.2014
+
+§ 24b
+
+04.06.2014
+
+01.01.2016
+
+eingefügt
+
+KB 12.06.2014
+
+§ 24c
+
+04.06.2014
+
+01.01.2016
+
+eingefügt
+
+KB 12.06.2014
+
+§ 24d
+
+04.06.2014
+
+01.01.2016
+
+eingefügt
+
+KB 12.06.2014
+
+§ 24d Abs. 1
+
+04.03.2018
+
+10.04.2018
+
+geändert
+
+KB 07.03.2015
+
+§ 24d Abs. 2
+
+04.03.2018
+
+10.04.2018
+
+geändert
+
+KB 07.03.2015
+
+§ 24d Abs. 2, lit. a)
+
+04.03.2018
+
+10.04.2018
+
+eingefügt
+
+KB 07.03.2015
+
+§ 24d Abs. 2, lit. b)
+
+04.03.2018
+
+10.04.2018
+
+eingefügt
+
+KB 07.03.2015
+
+§ 24d Abs. 2, lit. c)
+
+04.03.2018
+
+10.04.2018
+
+eingefügt
+
+KB 07.03.2015
+
+§ 24d Abs. 5
+
+04.03.2018
+
+10.04.2018
+
+geändert
+
+KB 07.03.2015
+
+§ 24e
+
+04.06.2014
+
+01.01.2016
+
+eingefügt
+
+KB 12.06.2014
+
+§ 24f
+
+04.06.2014
+
+01.01.2016
+
+eingefügt
+
+KB 12.06.2014
+
+§ 26
+
+17.11.1999
+
+01.07.2000
+
+aufgehoben
+
+-
+
+§ 27
+
+08.12.2004
+
+01.01.2005
+
+Titel geändert
+
+-
+
+§ 27
+
+28.06.2007
+
+01.01.2008
+
+totalrevidiert
+
+-
+
+§ 27 Abs. 1
+
+04.06.2014
+
+01.01.2016
+
+geändert
+
+KB 12.06.2014
+
+§ 27 Abs. 2
+
+04.06.2014
+
+01.01.2016
+
+aufgehoben
+
+KB 12.06.2014
+
+§ 27a
+
+08.12.2004
+
+01.01.2005
+
+aufgehoben
+
+-
+
+§ 27b
+
+08.12.2004
+
+01.01.2005
+
+aufgehoben
+
+-
+
+§ 27c
+
+08.12.2004
+
+01.01.2005
+
+aufgehoben
+
+-
+
+12
+
+164.100
+
+Lohn und Entschädigungen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 28
+
+28.06.2007
+
+01.01.2008
+
+aufgehoben
+
+-
+
+§ 29
+
+10.12.1997
+
+01.01.1998
+
+aufgehoben
+
+-
+
+§ 31 Abs. 3
+
+09.03.2016
+
+01.01.2017
+
+eingefügt
+
+KB 12.03.2016
+
+§ 31 Abs. 4
+
+09.03.2016
+
+01.01.2017
+
+eingefügt
+
+KB 12.03.2016
+
+Anhang 164.100.1
+
+14.12.2021
+
+01.01.2022
+
+Inhalt geändert
+
+KB 18.12.2021
+
+Anhang 164.100.1
+
+06.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+KB 17.12.2022
+
+Anhang 164.100.1
+
+12.12.2023
+
+01.01.2024
+
+Inhalt geändert
+
+KB 16.12.2023
+
+Anhang 164.100.3
+
+04.06.2014
+
+01.01.2016
+
+eingefügt
+
+KB 12.06.2014
+
+13
 
 Anhang 1 164.100
 
 Lohngesetz
 
-Anhang 11)
-Lohntabelle gültig ab 1. Januar 2023
-Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. -.252)
+Anhang 1 1)
+Lohntabelle gültig ab 1. Januar 2024
+Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. -.25 2)
 
 1)
-2)
 
 Lohnklasse
 
@@ -787,231 +1833,233 @@ Fr.
 
 1
 
-39'906.75
+40'384.50
 
-45'347.25
+45'890.00
 
-65'302.25
+66'082.25
 
 2
 
-41'349.75
+41'843.75
 
-46'985.25
+47'547.50
 
-67'661.75
+68'471.00
 
 3
 
-42'874.00
+43'384.25
 
-48'717.50
+49'302.50
 
-70'154.50
+70'996.25
 
 4
 
-44'521.75
+45'054.75
 
-50'592.75
+51'200.50
 
-72'852.00
+73'726.25
 
 5
 
-46'338.50
+46'897.50
 
-52'659.75
+53'290.25
 
-75'829.00
+76'739.00
 
 6
 
-48'363.25
+48'945.00
 
-54'960.75
+55'620.50
 
-79'140.75
+80'093.00
 
 7
 
-50'638.25
+51'246.00
 
-57'544.50
+58'233.50
 
-82'865.25
+83'859.75
 
 8
 
-53'202.50
+53'839.50
 
-60'456.50
+61'181.25
 
-87'057.75
+88'101.00
 
 9
 
-56'085.25
+56'758.00
 
-63'732.50
+64'496.25
 
-91'776.75
+92'875.25
 
 10
 
-59'319.00
+60'027.50
 
-67'408.25
+68'214.25
 
-97'071.00
+98'228.00
 
 11
 
-62'936.25
+63'683.75
 
-71'516.25
+72'367.75
 
-102'982.75
+104'208.00
 
 12
 
-66'976.00
+67'765.75
 
-76'108.50
+77'008.75
 
-109'599.75
+110'893.25
 
 13
 
-71'464.25
+72'299.50
 
-81'207.75
+82'160.00
 
-116'941.50
+118'309.75
 
 14
 
-76'427.00
+77'314.25
 
-86'849.75
+87'857.25
 
-125'063.25
+126'512.75
 
 15
 
-81'900.00
+82'836.00
 
-93'067.00
+94'133.00
 
-134'020.25
+135'551.00
 
 16
 
-87'902.75
+88'894.00
 
-99'888.75
+101'016.50
 
-143'841.75
+145'463.50
 
 17
 
-94'454.75
+95'504.50
 
-107'334.50
+108'527.25
 
-154'563.50
+156'279.50
 
 18
 
-101'578.75
+102'690.25
 
-115'433.50
+116'691.25
 
-166'221.25
+168'034.75
 
 19
 
-109'297.50
+110'464.25
 
-124'202.00
+125'528.00
 
-178'850.75
+180'758.50
 
 20
 
-117'624.00
+118'849.25
 
-133'662.75
+135'057.00
 
-192'474.75
+194'480.00
 
 21
 
-126'558.25
+127'845.25
 
-143'819.00
+145'281.50
 
-207'096.50
+209'202.50
 
 22
 
-136'136.00
+137'484.75
 
-154'703.25
+156'230.75
 
-222'771.25
+224'971.50
 
 23
 
-146'344.25
+147'745.00
 
-166'299.25
+167'891.75
 
-239'469.75
+241'764.25
 
 24
 
-157'183.00
+158'635.75
 
-178'616.75
+180'267.75
 
-257'208.25
+259'587.25
 
 25
 
-168'665.25
+170'166.75
 
-191'662.25
+193'371.75
 
-275'996.50
+278'453.50
 
 26
 
-180'787.75
+182'334.75
 
-205'442.25
+207'200.50
 
-295'834.50
+298'369.50
 
 27
 
-193'557.00
+195'139.75
 
-219'950.25
+221'750.75
 
-316'728.75
+319'322.25
 
 28
 
-206'953.50
+208'565.50
 
-235'173.25
+237'006.25
 
-338'650.00
+341'292.25
 
-Fassung vom 6.12.2022, in Kraft seit 1. 1. 2023 (KB 17.12.2022)
-Der Mindestlohn gemäss den Vorgaben des Gesetzes über den kantonalen Mindestlohn (Mindestlohngesetz, MiLoG) vom 13. Januar 2021
+Fassung vom 12. Dezember 2023, in Kraft seit 1. Januar 2024 (KB 16.12.2023)
+Mindestlohn gemäss den Vorgaben des Gesetzes über den kantonalen Mindestlohn (Mindestlohngesetz, MiLoG) vom 13. Januar 2021
 (SG 812.200) geht den Lohnansätzen gemäss Anhang 1 vor.
+
+2) Der
 
 Lohngesetz
 
