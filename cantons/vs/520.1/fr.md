@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "520.1"
-title: "Gesetz über den Zivilschutz"
+title: "Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/98570/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19310"
 format: "pdf"
 ---
@@ -12,15 +12,16 @@ format: "pdf"
 520.1
 
 Loi
-sur la protection civile
-(LPCi)
-du 10.09.2010 (état 01.01.2014)
+d'application de la législation fédérale sur la
+protection civile *
+(LALPCi)
+du 10.09.2010 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 vu la loi fédérale sur la protection de la population et sur la protection civile
-du 4 octobre 2002 (LPPCi);
+du 20 décembre 2019 (LPPCi);
 vu les articles 31 et 42 alinéas 1 et 2 de la Constitution cantonale;
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, *
 ordonne:
 
 1 Dispositions générales et autorités compétentes
@@ -47,8 +48,8 @@ Art. 2
 Champ d'application
 
 Sous réserve du droit fédéral, la présente loi règle notamment l'organisation, la conduite, l'engagement et l'instruction, la construction et la gestion
-des ouvrages de protection, la gestion et le contrôle du matériel ainsi que le
-financement de la protection civile.
+des ouvrages de protection, la gestion du matériel ainsi que le financement
+de la protection civile. *
 1
 
 * Tableaux des modifications à la fin du document
@@ -66,43 +67,25 @@ demeurent réservées. *
 
 Art. 3
 
-Organisation et missions de la protection civile
+Organisation de la protection civile *
 
-La protection civile est une organisation cantonale, financée par l'Etat et
-dont les modalités sont précisées dans les mandats de prestations conclus
-avec les communes sièges.
 1
+
+La protection civile est une organisation cantonale. *
 
 2
 
-La protection civile a notamment les missions suivantes:
+…*
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-appui aux autres formations d'intervention de la protection de la population, notamment en situation particulière et extraordinaire;
-aide à la conduite et soutien logistique aux intervenants et aux victimes;
-travaux de remise en état consécutifs à une catastrophe;
-mise à disposition des infrastructures de protection;
-assistance des personnes en quête de protection;
-protection des biens culturels;
-interventions en faveur de la collectivité.
-
-Les missions de la protection civile sont précisées périodiquement dans
-les mandats de prestations.
 3
+
+…*
 
 Art. 4
 
 Principe d'égalité
 
-Toute désignation de personne, de statut, de fonction ou de profession
-utilisés dans la présente loi s’applique indifféremment aux femmes et aux
+Toute désignation de personne, de statut, de fonction ou de profession utilisés dans la présente loi s’applique indifféremment aux femmes et aux
 hommes.
 1
 
@@ -110,21 +93,16 @@ Art. 5
 
 Conseil d'Etat
 
-Le Conseil d'Etat exerce la conduite, la coordination et la surveillance de
-la protection civile dans le canton.
+Le Conseil d'Etat exerce la conduite, la coordination et la surveillance de la
+protection civile dans le canton.
 1
 
-Il exerce toutes les tâches et compétences qui sont dévolues au canton
-par la législation fédérale et qui ne sont pas expressément attribuées aux
-communes.
+Il exerce toutes les tâches et compétences qui sont dévolues au canton par
+la législation fédérale et qui ne sont pas expressément attribuées aux communes.
 2
 
-2
-
-520.1
 Il est compétent pour conclure des conventions avec d'autres cantons et
-peut décider de participer ou collaborer à des organisations publiques ou
-privées.
+peut décider de participer ou collaborer à des organisations publiques ou privées.
 3
 
 En cas de carence dans l'exécution d'une mesure prévue par la présente
@@ -135,14 +113,17 @@ Art. 6
 
 Département et service
 
-Le département en charge de la sécurité (ci-après: le département) met
-en oeuvre et coordonne la politique cantonale en matière de protection civile.
+Le département en charge de la sécurité (ci-après: le département) met en
+oeuvre et coordonne la politique cantonale en matière de protection civile.
 1
+
+2
 
 2
 
 Il est chargé de l'exécution de la législation fédérale et cantonale.
 
+520.1
 Dans l’exécution de ses tâches, le département dispose notamment du
 service dont dépend la protection civile (ci-après: le service) et de l’organe
 cantonal de conduite désigné en application de la loi sur la protection de la
@@ -151,99 +132,63 @@ population et la gestion des situations particulières et extraordinaires. *
 
 Art. 7
 
-Autorité communale
+Communes *
 
-Le conseil communal exerce toutes les tâches nécessaires à la mise en
-œuvre d'un éventuel mandat de prestations conclu avec l'autorité cantonale.
+Les communes exercent, dans le domaine de la protection civile, toutes les
+tâches et compétences qui leur sont attribuées par la législation fédérale sur
+la protection civile et la présente loi. *
 1
 
-Il met sans frais à la disposition du service toutes les données nécessaires à la gestion de la protection civile.
+Elles mettent sans frais à la disposition du service toutes les données nécessaires à la gestion de la protection civile. *
 2
 
 Art. 8
-
-Organisations de protection civile
-
-Le canton du Valais comprend six organismes cantonaux de protection civile (OPC) décentralisés.
 1
 
-Les communes de Brigue-Glis, Viège, Sierre, Sion, Martigny et Monthey
-sont désignées communes sièges et sont, sur mandat du canton, responsables de la gestion courante des OPC.
+Organisation géographique *
+
+La protection civile est partagée territorialement en arrondissements, soit: *
+
+a) * l'arrondissement du Haut-Valais;
+b) * l'arrondissement du Valais central;
+c) * l'arrondissement du Bas-Valais.
 2
 
-La limite territoriale des OPC est arrêtée par le Conseil d'Etat et corres pond en principe à celle des centres de secours incendie de type A.
+Les bases des arrondissements sont définies dans l'ordonnance. *
+
 3
 
-Par voie de décision, le Conseil d'Etat fixe la limite territoriale des zones
-d'intervention.
+…*
+
+Chaque arrondissement se subdivise en zones d'interventions dont les limites territoriales sont fixées par décision du Conseil d'Etat, en tenant
+compte des conditions géographiques. *
 4
 
-3
-
-520.1
-Le canton conclut avec les communes sièges des OPC des mandats de
-prestations. Ceux-ci portent sur plusieurs années et fixent notamment:
 5
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
+…*
 
-l'organisation des corps de protection civile;
-les objectifs à atteindre par les OPC;
-le financement attribué pour la réalisation du mandat de prestations;
-les modalités de controlling et d'évaluation de la réalisation des objectifs;
-les conséquences de l'inexécution ou de l'exécution non conforme du
-mandat;
-les modalités d'adaptation;
-les procédures de règlement des différends et de médiation;
-la surveillance financière.
-
-Si des communes refusent la collaboration avec la commune siège, le
-Conseil d'Etat, après leur avoir imparti un délai, peut leur imposer la collaboration.
 6
 
-Art. 9
-1
+…*
 
-Les tâches ci-après sont notamment déléguées aux OPC:
+Art. 9 *
 
-a)
-b)
-c)
-d)
-2
-
-Tâches déléguées aux OPC
-
-la formation continue des personnes astreintes;
-la participation à l'instruction générale de base;
-l'entretien du matériel, des constructions protégées et des autres infrastructures;
-la participation aux tests des sirènes, conformément aux prescriptions
-cantonales et fédérales y relatives.
-
-Les autres tâches déléguées sont fixées dans le mandat de prestations.
+…
 
 Art. 10
 
-Commission de l'OPC
+Commission cantonale *
 
-Sur la proposition des communes issues du territoire de chaque OPC, entendues au début de la période administrative, le Conseil d'Etat désigne
-une commission chargée de l'étude de problèmes importants relatifs aux
-objectifs visés par la présente loi.
+Sur la proposition des communes issues du territoire de chaque arrondissement, entendues au début de la période administrative, le Conseil d'Etat
+désigne une commission cantonale chargée de l'étude de problèmes et solutions importants en relation avec les objectifs visés par la présente loi. *
 1
 
-La commission se compose notamment d'un représentant de la commune
-siège, d’un représentant par zone d'intervention et d’un représentant du
-service.
+La commission se compose de trois représentants par arrondissement et
+de deux représentants du service. *
 2
 
-4
+3
 
 520.1
 Par voie d'ordonnance, le Conseil d'Etat précise les modalités de nomination, la composition et les compétences de la commission.
@@ -254,20 +199,19 @@ Art. 11
 
 Recrutement et incorporation des personnes astreintes
 
-Le service est l'unité d'organisation chargée de coordonner avec la Confédération les opérations de recrutement et d'incorporation des personnes
-astreintes à servir dans la protection civile.
+Le service est l'unité d'organisation chargée de coordonner avec la Confédération les opérations de recrutement et d'incorporation des personnes astreintes à servir dans la protection civile. *
 1
 
-Les personnes déclarées aptes à servir et qui ont reçu l'instruction de
-base sont en principe à la disposition de l’OPC de leur région.
+Les personnes déclarées aptes à servir et qui ont reçu l'instruction de base
+sont en principe à la disposition de leur arrondissement. *
 2
 
-Si des raisons d'effectif le commandent, une personne astreinte à servir
-dans la protection civile peut être attribuée à une autre OPC du canton ou
-à un autre canton avec son accord.
+Si des raisons d'effectif le commandent, un astreint à servir dans la protection civile peut être attribué à un autre arrondissement du canton ou à un
+autre canton avec son accord. *
 3
 
-Le Conseil d'Etat arrête par voie d'ordonnance les conditions d'incorporation dans le personnel de réserve.
+La législation fédérale fixe les conditions d'incorporation dans le personnel
+de réserve. *
 4
 
 Art. 12
@@ -289,12 +233,10 @@ la protection de la population, aux conditions suivantes:
 1
 
 a)
-b)
 
 l'activité prévue ne peut être assurée autrement ou la fonction prévue
 ne peut être occupée par une autre personne;
-la personne astreinte concernée donne son accord.
-
+b) * l'astreint concerné donne son accord.
 Les personnes qui ne sont plus nécessaires aux organisations partenaires
 sont réintégrées dans la protection civile.
 2
@@ -303,7 +245,7 @@ Le Conseil d'Etat arrête par voie d'ordonnance la procédure de libération
 anticipée.
 3
 
-5
+4
 
 520.1
 Art. 14
@@ -320,7 +262,8 @@ Gestion du personnel et administration des services de protection civile
 L'autorité chargée de la convocation statue sur les demandes d'ajournement de service et de congé requis.
 1
 
-Le Conseil d'Etat fixe par voie d'ordonnance les conditions et les modalités d'octroi d'un ajournement de service et d'un congé.
+Le Conseil d'Etat fixe par voie d'ordonnance les conditions et les modalités
+d'octroi d'un ajournement de service et d'un congé.
 2
 
 Il édicte par voie de règlement les principes régissant l'administration durant le service de protection civile applicables à l'ensemble du canton.
@@ -331,50 +274,42 @@ Art. 16
 
 Convocation à des interventions en situation ordinaire
 
-En situation ordinaire, les membres des OPC peuvent notamment être
-convoqués, par leur commandement, pour des travaux de remise en état
-consécutifs à une catastrophe et pour des interventions en faveur de la collectivité.
+En situation ordinaire, les astreints peuvent notamment être convoqués,
+par leur commandement d'arrondissement, pour des travaux de remise en
+état consécutifs à une catastrophe et pour des interventions en faveur de la
+collectivité. *
 1
 
 2
 
-Les autorisations nécessaires sont accordées par:
+…*
 
-a)
-b)
-
-le service, dans le cadre des jours définis dans le mandat de prestations;
-le chef de département, dans le cadre des engagements d'une durée
-supérieure au cadre défini dans le mandat de prestations.
-
-Certains éléments de protection civile, en particulier les groupes d'intervention rapide, peuvent être mis sur pied par la direction de l'OPC concernée, pour ce qui a trait à l'appui des éléments de première intervention.
+Certains éléments de protection civile, en particulier les groupes d'intervention rapide, peuvent être mis sur pied par leur commandement d'arrondissement concerné, pour ce qui a trait à l'appui des éléments de première intervention. *
 3
 
 Le service peut mettre sur pied tout ou partie des éléments de protection
-civile du canton, en appui d'une OPC engagée.
+civile du canton, en appui d'un arrondissement engagé. *
 4
 
-6
-
-520.1
 Art. 17
 
 Convocation à des interventions en situation particulière et extraordinaire
 
-En situation particulière et extraordinaire, les membres des OPC sont
-convoqués:
+En situation particulière et extraordinaire, les astreints des arrondissements
+sont convoqués: *
 1
 
 a)
-b)
-c)
 
 par le service, sur décision du chef du département, lors d'interventions sur le territoire d'autres cantons;
-par l'état-major compétent, lorsqu'il s'agit d'intervenir sur le territoire
-attribué à l'OPC;
-par le service, à défaut par l'organe de conduite cantonal, lorsqu'il
-s'agit d'intervenir sur le reste du territoire cantonal.
 
+5
+
+520.1
+b) * par le commandement d'arrondissement, lorsqu'il s'agit d'intervenir sur
+le territoire qui lui est attribué;
+c) * par le service, à défaut par l'organe cantonal de conduite, lorsqu'il
+s'agit d'intervenir sur le reste du territoire cantonal.
 En cas d'urgence ou lorsque les organes désignés à l'alinéa 1 ne peuvent
 être atteints, le service ou l'organe cantonal de conduite prennent les mesures provisoires commandées par les circonstances.
 2
@@ -383,7 +318,8 @@ Le Conseil d'Etat règle par voie d'ordonnance les modalités d'engagement
 et de mobilisation de la protection civile.
 3
 
-Pour le surplus, la législation sur la protection de la population et la gestion des situations particulières et extraordinaires est applicable. *
+Pour le surplus, la législation sur la protection de la population et la gestion
+des situations particulières et extraordinaires est applicable. *
 4
 
 Art. 18
@@ -395,34 +331,26 @@ l'autorisation.
 1
 
 Quant aux interventions en faveur de la collectivité n’ayant pas un rapport
-direct avec l’instruction ou un cours de répétition, en principe, seules les
-demandes concernant des manifestations publiques à caractère cantonal,
-national ou international peuvent être approuvées.
+direct avec l’instruction ou un cours de répétition, en principe, seules les demandes concernant des manifestations publiques à caractère cantonal, national ou international peuvent être approuvées.
 2
 
-Le service accorde les autorisations nécessaires sur le plan cantonal ou
-communal et statue sur la répartition des frais.
+Le service accorde les autorisations nécessaires sur le plan cantonal et
+communal et statue sur la répartition des frais. *
 3
 
-Le service est compétent pour convoquer les membres des OPC en vue
-d'interventions en faveur de la collectivité revêtant un caractère cantonal,
-national ou international.
+Le service est compétent pour convoquer les astreints des arrondissements en vue d'interventions en faveur de la collectivité revêtant un caractère cantonal, national ou international. *
 4
 
-Par voie d'ordonnance et sous réserve du droit fédéral, le Conseil d'Etat
-peut limiter le nombre de jours de service consacrés aux interventions en
-faveur de la collectivité.
 5
 
-7
+…*
 
-520.1
 Art. 19
 
 Obligation d'entrer en service
 
-Les personnes astreintes sont tenues d'entrer en service conformément
-aux instructions de l'autorité de convocation.
+Les astreints sont tenus d'entrer en service conformément aux instructions
+de l'autorité de convocation. *
 1
 
 2
@@ -433,13 +361,17 @@ Art. 20
 
 Tenue des contrôles
 
-Le service assure la tenue des contrôles des personnes astreintes à servir dans la protection civile au moyen d'un système de traitement électro nique des données.
+Le service assure la tenue du contrôle des astreints au moyen du système
+d'information sur le personnel de l'armée et de la protection civile. *
 1
 
 2
 
-Les OPC disposent d'un accès au registre cantonal des astreints.
+6
 
+…*
+
+520.1
 Pour le surplus, le Conseil d'Etat arrête la procédure d'annonce par voie
 d'ordonnance.
 3
@@ -450,80 +382,65 @@ Art. 21
 Principes directeurs
 
 Le service, en application des prescriptions fédérales, assure l'instruction
-de base uniforme de tous les astreints à la protection civile, l'instruction et
-le perfectionnement des cadres et des spécialistes.
+de base uniforme de tous les astreints à la protection civile, l'instruction et le
+perfectionnement des cadres et des spécialistes. *
 1
 
-Les OPC assurent, par des cours de répétition, la formation continue de
-leurs astreints, conformément aux prescriptions fédérales et cantonales.
+Les arrondissements assurent, par des cours de répétition, la formation
+continue de leurs astreints, conformément aux prescriptions fédérales et
+cantonales. *
 2
 
-Le service convoque les personnes visées à l'alinéa 1; les OPC
-convoquent leurs astreints en vue des cours de répétition.
+Le service convoque les personnes visées à l'alinéa 1; les arrondissements
+convoquent leurs astreints en vue des cours de répétition. *
 3
 
 Le Conseil d'Etat fixe par voie d'ordonnance la durée de l'instruction de
 base, des cours de répétition et de perfectionnement.
 4
 
-Le service fixe par voie de directives les principes directeurs régissant
-l'instruction, en particulier le contenu des cours de répétition et de rattrapage, des exercices combinés et les cours de perfectionnement.
+Le service fixe par voie de directives les principes directeurs régissant l'instruction, en particulier le contenu des cours de répétition et de rattrapage,
+des exercices combinés et les cours de perfectionnement.
 5
 
 Art. 22
-
-Programme annuel, régime d'autorisation
-
-Le service établit annuellement le programme des cours de répétition et
-approuve la planification des services établis par les OPC.
 1
 
-8
+Programme annuel *
 
-520.1
-5 Matériel et systèmes télématiques
+Le service établit annuellement le programme des cours de répétition. *
+
+5 Matériel *
 Art. 23
 
-Matériel et équipement personnel - En général
+Matériel et équipement personnel *
 
-Le service assure via une centrale d'achat cantonale l'acquisition de l'équipement personnel et du matériel destinés à l'aide en cas de situation ordinaire, particulière et extraordinaire, en tenant compte des équipements
-existants et des besoins formulés par les OPC.
+Le service assure l'acquisition de l'équipement personnel et du matériel
+destinés à l'aide en cas de situation ordinaire, particulière et extraordinaire,
+en tenant compte des équipements existants et des besoins des arrondissements. *
 1
 
-Par voie de directives, le service arrête le catalogue du matériel standardisé de la protection civile.
 2
 
-Le service fixe l'attribution aux OPC du matériel de la protection civile
-standardisé fourni par la Confédération.
+…*
+
 3
+
+…*
 
 4
 
-Le matériel est propriété du canton et est mis à la disposition des OPC.
+…*
+7
 
-Art. 24
+520.1
+Art. 24 *
 
-Maintenance et contrôle périodique du matériel
+…
 
-Le service contrôle périodiquement l'emmagasinage, l'administration et
-l'entretien du matériel des OPC et prescrit les mesures propres à éliminer
-les carences.
-1
+Art. 25 *
 
-Le service émet les directives techniques nécessaires, sous réserve des
-prescriptions fédérales en la matière.
-2
-
-Art. 25
-
-Moyens de communication radio
-
-Le service et les OPC sont reliés au réseau de communication herzien de
-sécurité cantonal.
-1
-
-Le service, d'entente avec la Confédération, acquiert les terminaux nécessaires à la protection civile.
-2
+…
 
 6 Ouvrages de protection
 Art. 26
@@ -533,12 +450,10 @@ Obligation de construire des abris - Principe
 
 L'obligation de construire est réglée par la législation fédérale.
 
-L'obligation de construire est réputée remplie lorsque le maître de l'ouvrage participe à la construction d'un abri commun.
+L'obligation de construire est réputée remplie lorsque le maître de l'ouvrage
+participe à la construction d'un abri commun.
 2
 
-9
-
-520.1
 Le service est compétent pour accorder des dérogations à l'obligation de
 construire des places protégées.
 3
@@ -558,18 +473,21 @@ la contribution de remplacement ou sur une dispense de construire un abri.
 1
 
 L'autorisation de construire pour les travaux entraînant une obligation
-d'aménager un abri ne peut être délivrée avant l'approbation du projet
-d'abri par le service et, le cas échéant, l'aboutissement de la procédure
-prévue aux articles 28 et 29.
+d'aménager un abri ne peut être délivrée avant l'approbation du projet d'abri
+par le service et, le cas échéant, l'aboutissement de la procédure prévue
+aux articles 28 et 29.
 2
 
-La décision sur la contribution de remplacement constitue une charge
-susceptible d'être attaquée séparément du permis de construire dont elle
-est une clause accessoire.
+La décision sur la contribution de remplacement constitue une charge susceptible d'être attaquée séparément du permis de construire dont elle est
+une clause accessoire.
 3
 
-Le bénéficiaire d'une autorisation de construire ou son mandataire est
-tenu d'informer le service du début des travaux.
+L'autorité de délivrance informe le service de l'autorisation de
+construire. *
+3bis
+
+Le bénéficiaire d'une autorisation de construire ou son mandataire est tenu
+d'informer le service du début des travaux.
 4
 
 Les dispositions pénales prévues par la législation cantonale sur les
@@ -577,11 +495,15 @@ constructions sont applicables par analogie à celui qui ne signale pas au
 service le début des travaux.
 5
 
+8
+
+520.1
 Art. 28
 
 Abris privés communs - Principes
 
-Le service, sur proposition de la commune, est seul compétent pour ordonner la réunion en un ou plusieurs abris communs des constructions prévues à l'article 26.
+Le service, sur proposition de la commune, est seul compétent pour ordonner la réunion en un ou plusieurs abris communs des constructions prévues
+à l'article 26.
 1
 
 Lorsque la réunion d'abris privés en abris communs est décidée, la commune détermine qui, des propriétaires en cause ou de la commune ellemême, pourvoit à la construction, après avoir consulté les propriétaires et
@@ -594,16 +516,13 @@ début des travaux du premier projet de construction concerné. Des sûretés
 début de la construction de chaque bâtiment.
 3
 
-10
-
-520.1
 Les sûretés sont libérées dès que l'abri commun est construit conformément aux prescriptions techniques et administratives et que les organes de
 contrôle ont procédé à la réception des travaux.
 4
 
-Lorsque la commune pourvoit à la construction d'un abri commun, les propriétaires versent une contribution, dite de rachat, destinée à couvrir les
-frais de construction. Son montant n'est toutefois pas supérieur à celui des
-coûts moyens de construction des abris par place protégée.
+Lorsque la commune pourvoit à la construction d'un abri commun, les propriétaires versent une contribution, dite de rachat, destinée à couvrir les frais
+de construction. Son montant correspond au surcoût de la construction des
+places protégées. *
 5
 
 Dans le cas où l'abri commun est intégré à la construction d'un abri public,
@@ -612,27 +531,31 @@ le décompte distingue les deux constructions.
 
 Art. 29
 
-Abris privés communs - Convention entre propriétaires
+Abris privés communs - Rachat *
 
-La construction, le financement, la propriété, l'usage, l'équipement et l'entretien des abris privés communs sont réglés avant le début des travaux
-par une convention approuvée par le service, créant une servitude à inscrire au registre foncier.
+La construction, le financement, la propriété, l'usage, l'équipement et l'entretien des abris privés communs sont réglés avant le début des travaux par
+une convention approuvée par le service, créant une servitude à inscrire au
+registre foncier.
 1
 
 Lorsqu'un abri commun est surdimensionné par rapport au programme de
 construction qui l'impose ou par suite de la diminution du projet initial, les
-propriétaires peuvent, avec l'accord du service, convenir avec d'autres du
-rachat des places protégées existantes disponibles ou de tout autre droit
-réel permettant l'accès de ces personnes aux places protégées de l'abri.
+propriétaires peuvent, avec l'accord du service, convenir avec la commune
+du rachat des places protégées existantes disponibles ou de tout autre droit
+réel permettant l'accès de ces personnes aux places protégées de l'abri. *
 2
 
 Une servitude personnelle en faveur de la commune et inscrite au registre
-foncier garantit l'attribution et l'affectation des places protégées à la protec tion civile.
+foncier garantit l'attribution et l'affectation des places protégées à la protection civile.
 3
 
-Les communes tiennent un décompte des places attribuées à ce type
-d'abris et en informent le service.
 4
 
+…*
+
+9
+
+520.1
 Art. 30
 
 Expropriation
@@ -652,21 +575,17 @@ au moins aux montants minima imposés par le droit fédéral.
 Par voie d'arrêté, le Conseil d'Etat est compétent pour adapter ces montants en fonction des prescriptions y relatives édictées par la Confédération.
 2
 
-11
-
-520.1
 Art. 32
 
-Contributions de remplacement et de rachat, encaissement et
-comptabilité
+Contributions de remplacement - Généralités *
 
 La contribution de remplacement est facturée et encaissée par le service
-au requérant dès réception de l'annonce du début des travaux.
+au requérant dès l'entrée en force du permis de construire. *
 1
 
 2
 
-Le service comptabilise les contributions de remplacement encaissées.
+…*
 
 3
 
@@ -674,24 +593,21 @@ Le Conseil d'Etat fixe périodiquement par arrêté:
 
 a)
 b)
-
-le montant de l'émolument perçu par le service et destiné à couvrir
-les frais d'encaissement des contributions de remplacement;
-l'intérêt rémunératoire crédité annuellement.
-
-Il adresse annuellement à chaque commune, pour information, la liste récapitulative des contributions de remplacement encaissées ainsi que de
-celles qui ont été utilisées.
 4
 
-Chaque commune tient une comptabilité détaillée des contributions de
-remplacement et de rachat encaissées avant l'entrée en vigueur de la présente loi, ainsi que de celles qui ont été utilisées. Elle la communique pour
-contrôle au service une fois l'an.
+…*
+
 5
 
-Les contributions de remplacement encaissées avant l'entrée en vigueur
-de la présente loi figurent au bilan de la commune comme fonds spécial et
-portent intérêt au même taux que celui appliqué aux contributions de rem placement encaissées par le canton.
+…*
+
 6
+
+…*
+
+le montant de l'émolument perçu par le service et destiné à couvrir les
+frais d'encaissement des contributions de remplacement;
+l'intérêt rémunératoire crédité annuellement.
 
 Art. 33
 
@@ -705,76 +621,70 @@ contributions de remplacement excédentaires et de leur affectation à
 d'autres mesures de protection civile.
 2
 
+Le financement des abris publics des communes est assuré par le fonds
+cantonal des contributions de remplacement. *
 3
 
-Le financement des abris publics des communes est assuré comme suit:
-
-a)
-b)
-
-par le fonds spécial prévu à l'article 32 de la présente loi;
-par les contributions de remplacement encaissées par le canton, si le
-fonds spécial est épuisé ou ne suffit plus à couvrir le financement du
-projet.
-
-Le Conseil d’Etat édicte par voie d'ordonnance les dispositions d'exécution, notamment de procédure, et peut prévoir d'autres affectations des
-contributions de remplacement dans les limites du droit fédéral.
-4
-
-12
+a) * …
+b) * …
+10
 
 520.1
+Le Conseil d’Etat édicte par voie d'ordonnance les dispositions d'exécution,
+notamment de procédure, et peut prévoir d'autres affectations des contributions de remplacement dans les limites du droit fédéral.
+4
+
 Art. 34
+
+Contrôle des abris privés *
+
+Le contrôle de réception des abris privés ainsi que l'organisation des
+contrôles incombent au service, en collaboration avec les communes. *
 1
 
-Contrôle des abris privés - Formation
-
-Le contrôle de réception des abris privés incombe à la commune.
-
-Le contrôle périodique des abris privés incombe à l'OPC, en collaboration
-avec les communes.
+Le contrôle périodique des abris privés ainsi que l'organisation de ces
+contrôles incombent au service, en collaboration avec les communes. *
 2
 
-Le service assume la formation des responsables communaux et des
-OPC et leur communique ses instructions.
 3
 
-En cas de carence dans l'exécution des contrôles prévus aux alinéas 1 et
-2, l'article 36 de la présente loi est applicable.
+…*
+
 4
+
+…*
 
 Art. 35
 
 Constructions protégées
 
-Chaque OPC est pourvue d'un poste de commandement principal et de
-postes de commandement décentralisés.
+Chaque arrondissement est pourvu d'un poste de commandement principal
+et de postes de commandement décentralisés. *
 1
 
 Le Conseil d'Etat arrête, d'entente avec la Confédération, la planification
 des constructions protégées nécessaires à la protection de la population.
 2
 
-Il détermine par voie d'ordonnance la procédure en la matière, règle la
-couverture des frais d'entretien et fixe les conditions d'utilisation des
-constructions protégées à des fins étrangères à la protection de la population.
+Il détermine par voie d'ordonnance la procédure en la matière, règle la couverture des frais d'entretien et fixe les conditions d'utilisation des constructions protégées à des fins étrangères à la protection de la population.
 3
 
 Art. 36
 
 Exécution aux frais du propriétaire ou du possesseur de l'ouvrage de protection
 
-En cas de carence, le service prescrit les mesures correctrices nécessaires et fixe un délai pour leur exécution.
+En cas de carence, le service prescrit les mesures correctrices nécessaires
+et fixe un délai pour leur exécution.
 1
 
-Si à l'échéance de ce délai le manquement subsiste, totalement ou partiellement, le service engage la procédure d'exécution forcée selon les dispositions de la législation fédérale et de la loi sur la procédure et la juridic tion administratives.
+Si à l'échéance de ce délai le manquement subsiste, totalement ou partiellement, le service engage la procédure d'exécution forcée selon les dispositions de la législation fédérale et de la loi sur la procédure et la juridiction ad ministratives.
 2
 
-Pour garantir la créance et les intérêts afférents à l'exécution forcée prévue à l'article 5 alinéa 4 de la présente loi, l'Etat bénéficie d'une hypothèque
-légale directe valable sans inscription au registre foncier.
+Pour garantir la créance et les intérêts afférents à l'exécution forcée prévue
+à l'article 5 alinéa 4 de la présente loi, l'Etat bénéficie d'une hypothèque légale directe valable sans inscription au registre foncier.
 3
 
-13
+11
 
 520.1
 Art. 37
@@ -789,99 +699,43 @@ d'exécution forcée.
 1
 
 7 Dispositions financières
-Art. 38
+Art. 38 *
 
-En général
-
-La gestion administrative, financière et des prestations de la protection civile est régie conformément aux dispositions de la loi sur la gestion et le
-contrôle administratifs et financiers du canton.
-1
-
-La gestion financière des OPC est établie en conformité avec les principes énoncés dans la loi sur les communes.
-2
-
-3
-
-Les dispositions de la loi sur les subventions demeurent réservées.
+…
 
 Art. 39
-1
 
-Tâches à charge du canton
+Financement *
+
+1
 
 L'Etat finance:
 
 a)
 b)
 c)
-d)
-e)
 
 le fonctionnement du service dont dépend la protection civile;
 le centre cantonal d'instruction de la protection civile;
 l'instruction de base, des cadres, des spécialistes et les cours de perfectionnement de la protection civile;
-les corps de protection civile, via le budget des OPC;
+d) * …
+e)
 le matériel de la protection civile.
-
-Il contribue à l'entretien des constructions protégées et des unités d'hôpital protégées, déduction faite de la contribution forfaitaire provenant de la
+Il contribue à l'entretien des constructions protégées et des unités d'hôpital
+protégées, déduction faite de la contribution forfaitaire provenant de la
 Confédération.
 2
 
-Art. 40
+Art. 40 *
 
-Budgets et comptes des OPC
-
-Les budgets des OPC sont établis par les communes sièges sur la base
-des éléments convenus dans le mandat de prestations, le service entendu.
-1
-
-14
-
-520.1
-2
-
-Sont notamment considérées comme dépenses retenues:
-
-a)
-b)
-c)
-d)
-e)
-
-les dépenses en rapport avec les missions de la protection civile;
-les dépenses de fonctionnement et le traitement du personnel;
-les dépenses liées à la formation continue des personnes astreintes à
-servir;
-les dépenses liées à l'entretien des constructions protégées;
-les dépenses liées à l'acquisition, à l'entretien, à l'entreposage ou à
-l'élimination de l'équipement personnel, du matériel et des véhicules.
-
-Les recettes sont constituées pour l'essentiel par les subventions de
-l'Etat.
-3
-
-Les budgets des OPC sont en principe équilibrés. Les dépassements de
-crédits sont admis pour les dépenses urgentes, dans les limites des crédits
-autorisés par le service.
-4
-
-Les budgets et les comptes des OPC sont établis selon le plan comptable
-harmonisé et intégrés dans les comptes de la commune siège. L'éventuel
-excédent de recettes figure dans les comptes de fortune de la commune
-siège comme fonds spécial, servant à couvrir un éventuel déficit reporté.
-5
-
-Le contrôle de la gestion financière des OPC et de la réalisation des mandats de prestations incombe au service.
-6
+…
 
 Art. 41
 
-Prestations à charge de la commune siège et des communes
-rattachées à l'OPC
+Prestations à charge des communes *
 
-La commune siège et les communes rattachées à l'OPC mettent sans
-frais à la disposition de l'OPC les locaux et les infrastructures techniques
-nécessaires à son activité.
+Les communes mettent sans frais à la disposition des arrondissements les
+locaux et les infrastructures techniques nécessaires à leur activité. *
 1
 
 Art. 42
@@ -891,17 +745,17 @@ Frais liés aux abris publics et utilisation des constructions protégées
 Les frais reconnus de réalisation et d'entretien des abris publics sont couverts par les contributions de remplacement.
 1
 
-Pour autant que la capacité d'intervention de l'OPC soit assurée en tout
-temps, le service est compétent pour autoriser l'utilisation des constructions
-protégées à d'autres fins.
+12
+
+520.1
+Pour autant que la capacité d'intervention de l'arrondissement soit assurée
+en tout temps, le service est compétent pour autoriser l'utilisation des
+constructions protégées à d'autres fins. *
 2
 
 L'utilisation des constructions protégées à des fins étrangères à la protection de la population est sujette à indemnisation.
 3
 
-15
-
-520.1
 Art. 43
 
 Frais liés à l'engagement de la protection civile
@@ -918,7 +772,7 @@ conventions intercantonales.
 Le Conseil d'Etat arrête par voie règlementaire le tarif applicable aux interventions de la protection civile.
 3
 
-Pour le surplus, la loi sur la protection de la population et la gestion des situations particulières et extraordinaires est applicable au financement des
+Pour le surplus, la loi sur la protection de la population et la gestion des si tuations particulières et extraordinaires est applicable au financement des
 moyens en situation particulière et extraordinaire. *
 4
 
@@ -931,44 +785,22 @@ temps et du travail requis, pour les autorisations qu'il délivre, les décision
 qu'il rend et les prestations de service qu'il fournit.
 1
 
-Pour les inspections et contrôles non prévus expressément par la présente loi, le service perçoit un émolument fixé selon les frais effectifs
-chaque fois qu'une intervention est requise ou provoquée.
+Pour les inspections et contrôles non prévus expressément par la présente
+loi, le service perçoit un émolument fixé selon les frais effectifs chaque fois
+qu'une intervention est requise ou provoquée.
 2
 
-Le Conseil d'Etat fixe, par voie d'arrêté, le catalogue des prestations soumises à un émolument et le tarif, calculé de manière à couvrir les frais effectifs et selon les principes fixés par la loi fixant le tarif des frais et dépens
-devant les autorités judiciaires ou administratives.
+Le Conseil d'Etat fixe, par voie d'arrêté, le catalogue des prestations soumises à un émolument et le tarif, calculé de manière à couvrir les frais effectifs et selon les principes fixés par la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives.
 3
 
-8 Personnel professionnel des OPC
-Art. 45
+8…*
+Art. 45 *
 
-Statut et traitement du personnel professionnel
+…
 
-Le personnel professionnel des OPC est nommé par la commune siège,
-la commission de l'OPC entendue.
-1
-
-Les décisions de nomination du personnel professionnel des OPC sont
-soumises à l'approbation du Conseil d'Etat.
-2
-
-Sous réserve des cas de promotion, toute nomination est précédée d'une
-mise au concours dans le Bulletin Officiel du canton du Valais.
-3
-
-Le personnel professionnel des OPC est engagé par la commune siège,
-sur la base d'un statut de droit public ou privé.
-4
-
-16
+13
 
 520.1
-La classification des fonctions est arrêtée par le Conseil d'Etat et est identique pour toutes les OPC.
-5
-
-Par voie d'ordonnance, le Conseil d'Etat arrête les conditions de nomination des commandants des OPC.
-6
-
 9 Régime d'autorisation
 Art. 46
 
@@ -985,8 +817,7 @@ Art. 47
 
 Interventions en faveur de la collectivité - Conditions
 
-L'autorisation est délivrée lorsque le demandeur a démontré que les
-conditions de l'ordonnance fédérale sur les interventions de la protection civile en faveur de la collectivité du 6 juin 2008 sont remplies.
+L'autorisation est délivrée lorsque le demandeur a démontré que les conditions de l'ordonnance fédérale sur la protection civile sont remplies. *
 1
 
 2
@@ -995,28 +826,25 @@ Sont fixés dans la décision:
 
 a)
 b)
-c)
-d)
+c) *
+d) *
 
 la durée de l'intervention;
 le nombre maximal de jours de service consacrés à l'événement;
-le nombre maximal de personnes astreintes affectées à l'intervention;
-l'enveloppe financière et la répartition des frais entre l'OPC et le demandeur.
+le nombre maximal d'astreints affectés à l'intervention;
+l'enveloppe financière et la répartition des frais entre le canton et le demandeur.
 
-Les personnes astreintes ne peuvent être engagées que dans le cadre
-défini par l'autorisation accordée.
+Les astreints ne peuvent être engagés que dans le cadre défini par l'autorisation accordée. *
 3
 
-17
-
-520.1
 10 Responsabilité en cas de dommages
 Art. 48
 
 Responsabilité en cas de dommages
 
-Lorsque le canton ou la commune à laquelle l'OPC est rattaché administrativement répond, en raison de cours, d'exercices ou de tout autre engagement de protection civile, d'un dommage causé à un tiers, le Conseil
-d'Etat respectivement la commune siège de l'OPC sont compétents:
+Lorsque le canton répond, en raison de cours, d'exercices ou de tout autre
+engagement de protection civile, d'un dommage causé à un tiers, le Conseil
+d'Etat est compétent: *
 1
 
 a)
@@ -1031,13 +859,15 @@ Demeure réservée la loi sur la responsabilité des collectivités publiques et
 de leurs agents.
 2
 
-Le service est compétent pour décider du versement d'une indemnité
-équitable en cas de perte ou de détérioration d'objets personnels.
+Le service est compétent pour décider du versement d'une indemnité équitable en cas de perte ou de détérioration d'objets personnels.
 3
 
-En cas de dommage causé lors d'une intervention en faveur de la collectivité, le demandeur indemnise l'Etat ou la commune siège pour toute prétention fondée formulée par des tiers et ne peut lui-même réclamer des
-dommages et intérêts à l'Etat ou à la commune siège; les prétentions à
-l'égard de l'Etat ou de la commune siège résultant d'un dommage causé intentionnellement ou par négligence grave demeurent réservées.
+14
+
+520.1
+En cas de dommage causé lors d'une intervention en faveur de la collectivité, le demandeur indemnise l'Etat pour toute prétention fondée formulée
+par des tiers. Il ne peut lui-même réclamer des dommages et intérêts à
+l'Etat; les prétentions à l'égard de l'Etat résultant d'un dommage causé intentionnellement ou par négligence grave demeurent réservées. *
 4
 
 11 Dispositions juridiques
@@ -1054,17 +884,13 @@ Art. 50
 Poursuite pénale
 
 La partie générale du code pénal suisse et le code de procédure pénale
-sont applicables à la poursuite et au jugement des infractions prévues par
-le droit fédéral.
+sont applicables à la poursuite et au jugement des infractions prévues par le
+droit fédéral.
 1
 
-18
-
-520.1
 Les cas d'infractions sont dénoncés au service qui procède à une enquête
 préalable. A l'issue de l'enquête, le service transmet le dossier à l'autorité
-compétente pour l'instruction ou, dans les cas prévus par le droit fédéral,
-inflige à la personne concernée un avertissement.
+compétente pour l'instruction ou, dans les cas prévus par le droit fédéral, inflige à la personne concernée un avertissement.
 2
 
 Art. 51
@@ -1083,7 +909,8 @@ le service;
 à 1'000 francs au plus pour les fautes disciplinaires commises en dehors du service.
 
 L'amende disciplinaire est prononcée par l'autorité chargée de convoquer
-pendant le service et par le service en dehors du service. Elle est recouvrée par l'Etat.
+pendant le service et par le service en dehors du service. Elle est recouvrée
+par l'Etat.
 2
 
 Les violations de prescriptions administratives de la présente loi et de ses
@@ -1094,10 +921,12 @@ dispositions d’exécution sont punies d’une amende pouvant s’élever à
 Celle-ci est prononcée par le département compétent sous réserve de délégation au service.
 4
 
-Le Conseil d'Etat peut, en cas de violation des dispositions contenues
-dans le mandat de prestations, suspendre partiellement ou totalement le
-paiement des financements prévus dans la présente loi.
+15
+
+520.1
 5
+
+…*
 
 Art. 52
 
@@ -1115,9 +944,6 @@ Les autres décisions de nature non patrimoniale rendues par le service
 sont susceptibles de recours au Conseil d'Etat.
 3
 
-19
-
-520.1
 Art. 53
 
 Voies de droit
@@ -1150,187 +976,1533 @@ et sur la protection civile du 11 février 2005.
 
 La loi sur les communes du 5 février 2004 est modifiée.
 
-Art. 56
+Art. 56 *
 
-Dispositions transitoires - En général
+…
 
-La présente loi est applicable aux procédures pendantes lors de son entrée en vigueur.
+Art. 57 *
+
+…
+
+16
+
+520.1
+Art. 58 *
+
+…
+
+T1 Dispositions transitoires de la modification du 15 juin 2023 *
+Art. T1-1 * Disposition transitoire - Généralités
+La présente modification s'applique dès son entrée en vigueur. Toute décision prise après son entrée en vigueur doit l'appliquer.
 1
 
-Le matériel et les équipements personnels supplémentaires acquis par les
-communes avant l'entrée en vigueur de la présente loi sont transférés au
-canton et mis à la disposition des OPC, moyennant une indemnisation
-équitable calculée sur la base de la valeur résiduelle de ces biens.
+Art. T1-2 * Contributions de remplacement et de rachat perçues par les
+communes
+Les contributions de remplacement encaissées par les communes jusqu'au
+31 décembre 2011 sont à verser sur le fonds cantonal des contributions de
+remplacement jusqu'au 31 décembre 2028 au plus tard.
+1
+
+Le délai peut être prolongé jusqu’au 31 décembre 2032 par le département, si la commune démontre sa volonté d’investissement, d’entretien ou
+d’assainissement des abris publics de protection civile sis sur son territoire.
 2
 
-Art. 57
+Jusqu'au versement total au fonds cantonal des contributions, les communes tiennent une comptabilité détaillée des contributions de remplacement et de rachat encaissées ainsi que de celles qui ont été utilisées et la
+communiquent pour contrôle au service une fois l'an.
+3
 
-Dispositions transitoires - Financement
+Les contributions de remplacement figurent au bilan des communes
+comme fonds spécial et portent intérêt au même taux que celui appliqué aux
+contributions de remplacement encaissées par le canton.
+4
 
-Dans l'attente de la mise en œuvre de la réforme de la péréquation financière et de la répartition des tâches entre le canton et les communes, le financement des OPC est assuré comme suit:
+Durant le délai transitoire, un post-financement du fonds cantonal est autorisé.
+5
+
+Art. T1-3 * Financement des abris publics des communes
+Le financement des abris publics des communes est assuré comme suit
+jusqu'au 31 décembre 2028, respectivement 31 décembre 2032:
 1
 
 a)
 b)
 
-20
+par le fonds spécial prévu à l'article T1-2 de la présente loi;
+par les contributions de remplacement encaissées par le canton, si le
+fonds spécial est épuisé ou ne suffit plus à couvrir le financement du
+projet.
 
-les communes financent, au prorata de leur population résidente permanente, définie par la statistique de l'état annuel de la population;
-la participation des communes se monte à dix francs par habitant au
-maximum et est fixée par le Conseil d'Etat, les communes entendues;
+17
 
 520.1
-c)
-
-elle correspond aux éléments arrêtés dans le mandat de prestations.
-
-Art. 58
-
-Référendum et entrée en vigueur
-
-Edictés en application d'une loi fédérale, les articles 5 alinéa 2, 11 à 15,
-18 alinéa 1, 19 alinéa 1, 20 alinéa 1, 24 alinéa 1, 26 à 31, 33 alinéa 1, 34
-alinéa 1, 35 alinéa 2, 36, 37, 50 alinéa 1 et 53 de la présente loi ne sont
-pas soumis au référendum facultatif.
+Art. T1-4 * Personnel professionnel des organisations de protection civile
+(OPC)
+Le personnel professionnel des OPC subventionné par l’Etat du Valais est
+intégré à l’Etat du Valais conformément à la structure mise en place par ce
+dernier, sans procédure de mise au concours et pour autant que les intéressés satisfassent aux exigences du poste.
 1
 
-2
-
-Les autres articles de la présente loi sont soumis au référendum facultatif.
-
-3
-
-Le Conseil d'Etat fixe la date de l’entrée en vigueur de la présente loi.
-
-21
+18
 
 520.1
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 
-Elément
+Entrée en vigueur Elément
+
+10.09.2010 01.01.2012
+15.02.2013 01.01.2014
+15.02.2013 01.01.2014
+15.02.2013 01.01.2014
+15.02.2013 01.01.2014
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
+15.06.2023 01.01.2024
 
 Modification
 
-Source publication
-
-10.09.2010
-
-Entrée en
-vigueur
-01.01.2012
-
+Source
+publication
 Acte législatif
-
-15.02.2013
-
-01.01.2014
-
-Art. 2 al. 3
-
-première
-version
-modifié
-
-15.02.2013
-
-01.01.2014
-
-Art. 6 al. 3
-
-modifié
-
-15.02.2013
-
-01.01.2014
-
-Art. 17 al. 4
-
-modifié
-
-15.02.2013
-
-01.01.2014
-
-Art. 43 al. 4
-
-modifié
-
-BO/Abl. 39/2010,
+première version BO/Abl. 39/2010,
 12/2011
+Art. 2 al. 3
+modifié
 BO/Abl. 9/2013,
 52/2013
+Art. 6 al. 3
+modifié
 BO/Abl. 9/2013,
 52/2013
+Art. 17 al. 4
+modifié
 BO/Abl. 9/2013,
 52/2013
+Art. 43 al. 4
+modifié
 BO/Abl. 9/2013,
 52/2013
+Titre de l'acte législatif modifié
+RO/AGS 2023132
+Préambule
+modifié
+RO/AGS 2023132
+Art. 2 al. 1
+modifié
+RO/AGS 2023132
+Art. 3
+titre modifié
+RO/AGS 2023132
+Art. 3 al. 1
+modifié
+RO/AGS 2023132
+Art. 3 al. 2
+abrogé
+RO/AGS 2023132
+Art. 3 al. 3
+abrogé
+RO/AGS 2023132
+Art. 7
+titre modifié
+RO/AGS 2023132
+Art. 7 al. 1
+modifié
+RO/AGS 2023132
+Art. 7 al. 2
+modifié
+RO/AGS 2023132
+Art. 8
+titre modifié
+RO/AGS 2023132
+Art. 8 al. 1
+modifié
+RO/AGS 2023132
+Art. 8 al. 1, a)
+introduit
+RO/AGS 2023132
+Art. 8 al. 1, b)
+introduit
+RO/AGS 2023132
+Art. 8 al. 1, c)
+introduit
+RO/AGS 2023132
+Art. 8 al. 2
+modifié
+RO/AGS 2023132
+Art. 8 al. 3
+abrogé
+RO/AGS 2023132
+Art. 8 al. 4
+modifié
+RO/AGS 2023132
+Art. 8 al. 5
+abrogé
+RO/AGS 2023132
+Art. 8 al. 6
+abrogé
+RO/AGS 2023132
+
+19
+
+520.1
+Adoption
+
+Entrée en vigueur Elément
+
+Modification
+
+15.06.2023 01.01.2024
+
+Art. 9
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 10
+
+titre modifié
+
+15.06.2023 01.01.2024
+
+Art. 10 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 10 al. 2
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 11 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 11 al. 2
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 11 al. 3
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 11 al. 4
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 13 al. 1, b)
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 16 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 16 al. 2
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 16 al. 3
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 16 al. 4
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 17 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 17 al. 1, b)
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 17 al. 1, c)
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 18 al. 3
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 18 al. 4
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 18 al. 5
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 19 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 20 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 20 al. 2
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 21 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 21 al. 2
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 21 al. 3
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 22
+
+titre modifié
+
+15.06.2023 01.01.2024
+
+Art. 22 al. 1
+
+modifié
+
+20
+
+Source
+publication
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+
+520.1
+Adoption
+
+Entrée en vigueur Elément
+
+Modification
+
+15.06.2023 01.01.2024
+
+Titre 5
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 23
+
+titre modifié
+
+15.06.2023 01.01.2024
+
+Art. 23 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 23 al. 2
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 23 al. 3
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 23 al. 4
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 24
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 25
+
+15.06.2023 01.01.2024
+
+Art. 27 al. 3
+
+15.06.2023 01.01.2024
+
+Art. 28 al. 5
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 29
+
+titre modifié
+
+15.06.2023 01.01.2024
+
+Art. 29 al. 2
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 29 al. 4
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 32
+
+titre modifié
+
+15.06.2023 01.01.2024
+
+Art. 32 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 32 al. 2
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 32 al. 4
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 32 al. 5
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 32 al. 6
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 33 al. 3
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 33 al. 3, a)
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 33 al. 3, b)
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 34
+
+titre modifié
+
+15.06.2023 01.01.2024
+
+Art. 34 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 34 al. 2
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 34 al. 3
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 34 al. 4
+
+abrogé
+
+abrogé
+bis
+
+introduit
+
+Source
+publication
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+
+21
+
+520.1
+Adoption
+
+Entrée en vigueur Elément
+
+Modification
+
+15.06.2023 01.01.2024
+
+Art. 35 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 38
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 39
+
+titre modifié
+
+15.06.2023 01.01.2024
+
+Art. 39 al. 1, d)
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 40
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 41
+
+titre modifié
+
+15.06.2023 01.01.2024
+
+Art. 41 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 42 al. 2
+
+modifié
+
+15.06.2023 01.01.2024
+
+Titre 8
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 45
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 47 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 47 al. 2, c)
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 47 al. 2, d)
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 47 al. 3
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 48 al. 1
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 48 al. 4
+
+modifié
+
+15.06.2023 01.01.2024
+
+Art. 51 al. 5
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 56
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 57
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Art. 58
+
+abrogé
+
+15.06.2023 01.01.2024
+
+Titre T1
+
+introduit
+
+15.06.2023 01.01.2024
+
+Art. T1-1
+
+introduit
+
+15.06.2023 01.01.2024
+
+Art. T1-2
+
+introduit
+
+15.06.2023 01.01.2024
+
+Art. T1-3
+
+introduit
+
+15.06.2023 01.01.2024
+
+Art. T1-4
+
+introduit
 
 22
+
+Source
+publication
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
 
 520.1
 
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
+
+Entrée en vigueur Modification
 
 Acte législatif
 
-10.09.2010
+10.09.2010 01.01.2012
 
-Entrée en
-vigueur
-01.01.2012
+Titre de l'acte législatif 15.06.2023 01.01.2024
+Préambule
 
-Modification
+15.06.2023 01.01.2024
 
-Source publication
+Art. 2 al. 1
 
-01.01.2014
-
-première
-version
-modifié
-
-01.01.2014
-
-modifié
-
-15.02.2013
-
-01.01.2014
-
-modifié
-
-15.02.2013
-
-01.01.2014
-
-modifié
-
-BO/Abl. 39/2010,
-12/2011
-BO/Abl. 9/2013,
-52/2013
-BO/Abl. 9/2013,
-52/2013
-BO/Abl. 9/2013,
-52/2013
-BO/Abl. 9/2013,
-52/2013
+15.06.2023 01.01.2024
 
 Art. 2 al. 3
 
-15.02.2013
+15.02.2013 01.01.2014
+
+Art. 3
+
+15.06.2023 01.01.2024
+
+Art. 3 al. 1
+
+15.06.2023 01.01.2024
+
+Art. 3 al. 2
+
+15.06.2023 01.01.2024
+
+Art. 3 al. 3
+
+15.06.2023 01.01.2024
 
 Art. 6 al. 3
 
-15.02.2013
+15.02.2013 01.01.2014
 
-Art. 17 al. 4
-Art. 43 al. 4
+Art. 7
+
+15.06.2023 01.01.2024
+
+Art. 7 al. 1
+
+15.06.2023 01.01.2024
+
+Art. 7 al. 2
+
+15.06.2023 01.01.2024
+
+Art. 8
+
+15.06.2023 01.01.2024
+
+Art. 8 al. 1
+
+15.06.2023 01.01.2024
+
+Art. 8 al. 1, a)
+
+15.06.2023 01.01.2024
+
+Art. 8 al. 1, b)
+
+15.06.2023 01.01.2024
+
+Art. 8 al. 1, c)
+
+15.06.2023 01.01.2024
+
+Art. 8 al. 2
+
+15.06.2023 01.01.2024
+
+Art. 8 al. 3
+
+15.06.2023 01.01.2024
+
+Art. 8 al. 4
+
+15.06.2023 01.01.2024
+
+Art. 8 al. 5
+
+15.06.2023 01.01.2024
+
+Art. 8 al. 6
+
+15.06.2023 01.01.2024
+
+Art. 9
+
+15.06.2023 01.01.2024
+
+Art. 10
+
+15.06.2023 01.01.2024
+
+Source
+publication
+première version BO/Abl. 39/2010,
+12/2011
+modifié
+RO/AGS 2023132
+modifié
+RO/AGS 2023132
+modifié
+RO/AGS 2023132
+modifié
+BO/Abl. 9/2013,
+52/2013
+titre modifié
+RO/AGS 2023132
+modifié
+RO/AGS 2023132
+abrogé
+RO/AGS 2023132
+abrogé
+RO/AGS 2023132
+modifié
+BO/Abl. 9/2013,
+52/2013
+titre modifié
+RO/AGS 2023132
+modifié
+RO/AGS 2023132
+modifié
+RO/AGS 2023132
+titre modifié
+RO/AGS 2023132
+modifié
+RO/AGS 2023132
+introduit
+RO/AGS 2023132
+introduit
+RO/AGS 2023132
+introduit
+RO/AGS 2023132
+modifié
+RO/AGS 2023132
+abrogé
+RO/AGS 2023132
+modifié
+RO/AGS 2023132
+abrogé
+RO/AGS 2023132
+abrogé
+RO/AGS 2023132
+abrogé
+RO/AGS 2023132
+titre modifié
+RO/AGS 2023132
 
 23
+
+520.1
+Elément
+
+Adoption
+
+Art. 10 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 10 al. 2
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 11 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 11 al. 2
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 11 al. 3
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 11 al. 4
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 13 al. 1, b)
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 16 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 16 al. 2
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 16 al. 3
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 16 al. 4
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 17 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 17 al. 1, b)
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 17 al. 1, c)
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 17 al. 4
+
+15.02.2013 01.01.2014
+
+modifié
+
+Art. 18 al. 3
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 18 al. 4
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 18 al. 5
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 19 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 20 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 20 al. 2
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 21 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 21 al. 2
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 21 al. 3
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 22
+
+15.06.2023 01.01.2024
+
+titre modifié
+
+Art. 22 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Titre 5
+
+15.06.2023 01.01.2024
+
+modifié
+
+24
+
+Entrée en vigueur Modification
+
+Source
+publication
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+BO/Abl. 9/2013,
+52/2013
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+
+520.1
+Elément
+
+Adoption
+
+Art. 23
+
+15.06.2023 01.01.2024
+
+titre modifié
+
+Art. 23 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 23 al. 2
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 23 al. 3
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 23 al. 4
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 24
+
+15.06.2023 01.01.2024
+
+abrogé
+
+15.06.2023 01.01.2024
+
+abrogé
+
+15.06.2023 01.01.2024
+
+introduit
+
+Art. 28 al. 5
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 29
+
+15.06.2023 01.01.2024
+
+titre modifié
+
+Art. 29 al. 2
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 29 al. 4
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 32
+
+15.06.2023 01.01.2024
+
+titre modifié
+
+Art. 32 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 32 al. 2
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 32 al. 4
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 32 al. 5
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 32 al. 6
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 33 al. 3
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 33 al. 3, a)
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 33 al. 3, b)
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 34
+
+15.06.2023 01.01.2024
+
+titre modifié
+
+Art. 34 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 34 al. 2
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 34 al. 3
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 34 al. 4
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 35 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 25
+Art. 27 al. 3
+
+bis
+
+Entrée en vigueur Modification
+
+Source
+publication
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+
+25
+
+520.1
+Elément
+
+Adoption
+
+Art. 38
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 39
+
+15.06.2023 01.01.2024
+
+titre modifié
+
+Art. 39 al. 1, d)
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 40
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 41
+
+15.06.2023 01.01.2024
+
+titre modifié
+
+Art. 41 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 42 al. 2
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 43 al. 4
+
+15.02.2013 01.01.2014
+
+modifié
+
+Titre 8
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 45
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 47 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 47 al. 2, c)
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 47 al. 2, d)
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 47 al. 3
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 48 al. 1
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 48 al. 4
+
+15.06.2023 01.01.2024
+
+modifié
+
+Art. 51 al. 5
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 56
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 57
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Art. 58
+
+15.06.2023 01.01.2024
+
+abrogé
+
+Titre T1
+
+15.06.2023 01.01.2024
+
+introduit
+
+Art. T1-1
+
+15.06.2023 01.01.2024
+
+introduit
+
+Art. T1-2
+
+15.06.2023 01.01.2024
+
+introduit
+
+Art. T1-3
+
+15.06.2023 01.01.2024
+
+introduit
+
+Art. T1-4
+
+15.06.2023 01.01.2024
+
+introduit
+
+26
+
+Entrée en vigueur Modification
+
+Source
+publication
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+BO/Abl. 9/2013,
+52/2013
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
+RO/AGS 2023132
