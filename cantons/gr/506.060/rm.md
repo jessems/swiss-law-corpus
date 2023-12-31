@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227431/rm"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244979/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordinaziun tar la lescha per promover la tgira da persunas
 malsaunas e l'assistenza da persunas attempadas e da
 persunas che basegnan tgira (ordinaziun tar la lescha per
 promover la tgira da persunas malsaunas, OLTM)
-dals 19-12-2017 (versiun dals 01-01-2023)
+dals 19-12-2017 (versiun dals 01-01-2024)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 19 da december 2017
@@ -33,32 +33,14 @@ relaschads da la fundaziun per las recumandaziuns tecnicas per il rendaquint
 (Swiss GAAP RRQ) e tenor il manual da la federaziun grischuna "chasas ed
 ospitals" che sa basa sin quai. Il manual sto vegnir approvà da l'uffizi da
 sanadad (uffizi);
-b)
-da far in rapport d'indemnisaziun analogamain a las directivas da
-l'artitgel 663bbis DO2);
+b) * …
 c)
 d'eruir e da registrar ils custs e las prestaziuns tenor l'ordinaziun davart la
 calculaziun dals custs e la registraziun da las prestaziuns tras ils ospitals, tras
-las chasas da parturir e tras las chasas da tgira en l'assicuranza da malsauns 3)
+las chasas da parturir e tras las chasas da tgira en l'assicuranza da malsauns 2)
 (OCPre) e tenor il manual REKOLE® da H+ Ils ospitals da la Svizra.
-
-1)
-2)
-3)
-
-DG 110.100
-CS 220
-CS 832.104
-
-* tabellas da las modificaziuns a la fin dal relasch
-
-1
-
-506.060
-Il rapport d'indemnisaziun sto vegnir publitgà sco agiunta tar la bilantscha e sin la
-pagina d'internet dals ospitals. En il rapport d'indemnisaziun ch'è destinà per la
-publicaziun sto l'indemnisaziun a la direcziun vegnir cumprovada sco import total, e
-quai en divergenza da las directivas da l'artitgel 663bbis alinea 4 cifra 2 DO. *
+2
+…*
 3
 L'onn da gestiun sto correspunder a l'onn chalendar.
 4
@@ -66,8 +48,17 @@ Ospitals cun ina partiziun da tgira ston manar in quint separà per questa parti
 5
 En cas da las chasas da parturir po l'uffizi reducir las pretensiuns envers il
 rendaquint u deliberar quellas da l'obligaziun da manar ina calculaziun dals custs.
-2
+1)
+2)
 
+DG 110.100
+CS 832.104
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+506.060
 Art. 2
 Chasas da persunas attempadas e da tgira sco er gruppas da tgira
 1
@@ -81,13 +72,7 @@ Las reservas libras na dastgan betg surpassar ina mesa svieuta annuala.
 La calculaziun dals custs sto vegnir fatga tenor il manual da l'associaziun dals
 instituts socials e da tgira svizzers e tenor las directivas da l'uffizi.
 4
-Il rapport d'indemnisaziun sto vegnir fatg analogamain a las directivas da
-l'artitgel 663bbis DO3) e publitgà sco agiunta tar la bilantscha sco er sin la pagina
-d'internet da la chasa da persunas attempadas e da tgira. En il rapport
-d'indemnisaziun ch'è destinà per la publicaziun sto l'indemnisaziun a la direcziun
-vegnir cumprovada sco import total, e quai en divergenza da las directivas da
-l'artitgel 663bbis alinea 4 cifra 2 DO. Sche la direcziun cumpiglia mo ina persuna, poi
-vegnir desistì da publitgar l'indemnisaziun. *
+…*
 5
 …*
 6
@@ -112,13 +97,6 @@ L'onn da gestiun sto correspunder a l'onn chalendar.
 En cas dals servetschs senza ina incarica da prestaziun communala po l'uffizi
 reducir las pretensiuns envers il rendaquint u deliberar quels da l'obligaziun da
 manar ina calculaziun dals custs.
-3)
-
-2
-
-CS 220
-
-506.060
 Art. 4
 Tgirunzas diplomadas admessas e tgirunzs diplomads admess
 1
@@ -133,16 +111,15 @@ en il chantun èn obligads d'inoltrar ils suandants documents a l'uffizi:
 a)
 la statistica da l'ospital e la statistica medicinala tenor las directivas da l'uffizi
 federal da statistica;
-b)
-ils dumbers provisorics da cas cun inditgar la provegnientscha, la
-vegliadetgna, ils purtaders dals custs ed il tip d'assicuranza dals singuls cas.
-Quests dumbers ston vegnir furnids mintgamai entaifer 10 dis suenter la fin
-d'in quartal;
-c)
-las datas da la statistica medicinala inclusiv las datas facultativas en las
-unitads da datas minimalas, e quai mintgamai entaifer 30 dis suenter la fin d'in
-quartal;
+b) * suenter l'extrada, il quint electronic da mintga cas singul en il standard XML
+sur l'interfatscha;
+c) * …
+
+2
+
+506.060
 d)
+
 las datas da pazientas e da pazients, uschenavant ch'ellas èn necessarias per
 controllar l'obligaziun da pajar contribuziuns e per conceder contribuziuns;
 e)
@@ -161,20 +138,12 @@ controllar la permissiun da manaschi;
 i)
 fin il pli tard ils 30 d'avrigl da l'onn suandant il quint annual cun la
 contabilitad da la facultad investida, ch'è vegnì suttamess ad ina revisiun
-ordinaria tenor l'artitgel 727 DO 1), sco er il rapport cumplessiv dal post da
+ordinaria tenor l'artitgel 727 DO 3), sco er il rapport cumplessiv dal post da
 revisiun;
 j) * tut las datas dals servetschs da salvament ch'èn registradas en il program per
 rediger protocols e per il management da qualitad;
 k) * la datoteca dals custs pro cas furnida en il rom da la retschertga da datas da
-swissDRG.
-
-1)
-
-CS 220
-
-3
-
-506.060
+SwissDRG.
 Art. 6
 Chasas da persunas attempadas e da tgira sco er gruppas da tgira
 1
@@ -182,7 +151,7 @@ Chasas da persunas attempadas e da tgira sco er gruppas da tgira che fan valair 
 dretg sin contribuziuns da prestaziun ston a l'uffizi:
 a)
 inoltrar il quint annual cun la contabilitad da la facultad investida ch'è vegnì
-suttamess ad ina revisiun ordinaria tenor l'artitgel 727 DO 2), il rapport
+suttamess ad ina revisiun ordinaria tenor l'artitgel 727 DO 4), il rapport
 cumplessiv dal post da revisiun, la calculaziun dals custs, il resultat da las
 mesiraziuns da la qualitad prescrittas da la regenza, sco er las datas ed ils
 documents ch'èn necessaris per calcular las contribuziuns e per controllar la
@@ -192,6 +161,16 @@ communitgar mintgamai entaifer 10 dis suenter la fin d'in quartal il dumber
 dals dis da tgira ch'èn vegnids furnids per prestaziuns da tgira e per
 prestaziuns da la tgira acuta e transitorica, e quai per mintga stgalim da basegn
 da tgira, sco er inoltrar il plan directiv actual da plazzas.
+
+3)
+4)
+
+CS 220
+CS 220
+
+3
+
+506.060
 Art. 7
 
 Servetschs da la tgira ed assistenza a chasa sco er tgirunzas
@@ -201,7 +180,7 @@ Servetschs cun ina incarica da prestaziun communala, che fan valair in dretg sin
 contribuziuns da prestaziun ston a l'uffizi: *
 a) * inoltrar las datas da gestiun tenor las directivas da l'uffizi, il quint annual cun
 la contabilitad da la facultad investida, ch'è vegnì suttamess ad ina revisiun
-limitada tenor l'artitgel 727a DO3), cun il rapport dal post da revisiun, la
+limitada tenor l'artitgel 727a DO5), cun il rapport dal post da revisiun, la
 calculaziun dals custs, sco er las datas ed ils documents ch'èn necessaris per
 calcular las contribuziuns e per controllar la permissiun da manaschi
 respectivamain per renconuscher il dretg da survegnir contribuziuns, e quai fin
@@ -221,15 +200,6 @@ b)
 annunziar – mintgamai entaifer 10 dis suenter la fin d'in quartal – il dumber da
 las unitads da prestaziun che han il dretg da survegnir contribuziuns.
 
-2)
-3)
-
-4
-
-CS 220
-CS 220
-
-506.060
 3. Planisaziun dals ospitals e glista dals ospitals
 Art. 8
 Cundiziuns d'engaschament
@@ -248,45 +218,45 @@ assicuradas tenor la LAMal e tenor la AI cun domicil en il chantun Grischun.
 2
 In cas en il senn da questa ordinaziun è in cas staziunar tenor la definiziun da
 SwissDRG SA.
+
+5)
+
+4
+
+CS 220
+
+506.060
 Art. 10
 Premissas per las contribuziuns
 1
 La premissa per il pajament da la contribuziun dal chantun tenor l'artitgel 41 alinea
-3 LAMal1) è ina garanzia dals custs tras la media chantunala u tras il medi chantunal
+3 LAMal6) è ina garanzia dals custs tras la media chantunala u tras il medi chantunal
 respectivamain tras la substituziun.
 Art. 11
 Pajament da las contribuziuns
 1
-L'uffizi fa mintgamai per la fin dal mais pajaments a quint en l'autezza da 90
-pertschient dals pajaments da l'onn precedent.
+L'uffizi paja la cumpart chantunala als tractaments staziunars sco indemnisaziun
+per il cas singul, e quai suenter l'extrada sin basa dals quints electronics, che vegnan
+transmess en il standard XML sur l'interfatscha a l'Uffizi da sanadad. *
 2
-Per la fin dal mais che suonda il quartal paja el – mintgamai sin basa da las datas
-da cas provisoricas – contribuziuns da prestaziun provisoricas.
+…*
 3
 La determinaziun definitiva da las contribuziuns da prestaziun vegn fatga da l'uffizi
 suenter la controlla da las datas statisticas e da las datas finanzialas.
 4
 Las contribuziuns dal chantun per il servetsch da transport en cas d'urgenza e
 d'ambulanza, per l'instrucziun universitara e per la perscrutaziun, per las prestaziuns
-d'utilitad publica e per la garanzia dal provediment vegnan pajadas mintgamai per in
-quart a la fin da mintga quartal.
+d'utilitad publica e per la garanzia dal provediment vegnan pajadas mintgamai per la
+mesadad mez schaner e mez fanadur. *
 5
 La part da la vischnanca vegn prefinanziada dal chantun e messa a quint a la
 vischnanca l'onn suandant.
-
-1)
-
-CS 832.10
-
-5
-
-506.060
 Art. 12
 Reducziun da las contribuziuns
 1
-Ina reducziun tenor l'artitgel 25 alinea 1 litera a da la lescha 1) po vegnir fatga da
+Ina reducziun tenor l'artitgel 25 alinea 1 litera a da la lescha 7) po vegnir fatga da
 l'uffizi, sche las pretensiuns tenor l'artitgel 11 alineas 1 sco er tenor ils artitgels 12
-fin 15 da l'ordinaziun tar la lescha da sanadad2) na vegnan betg ademplidas.
+fin 15 da l'ordinaziun tar la lescha da sanadad8) na vegnan betg ademplidas.
 2
 Ina reducziun tenor l'artitgel 25 alinea 1 literas d ed e da la lescha vegn fatga da
 l'uffizi, sche:
@@ -303,10 +273,22 @@ applitgond l'artitgel 25 alinea 1 literas d ed e da la lescha, sin ils auters fu
 prestaziuns vegn fatga en proporziun cun las prestaziuns da scolaziun per
 professiuns da sanadad che vegnan furnidas da quels sur las prescripziuns da la
 regenza ora.
+
+6)
+7)
+8)
+
+CS 832.10
+DG 506.000
+DG 500.010
+
+5
+
+506.060
 Art. 12a *
 Premissas per survegnir contribuziuns
 1
-Contribuziuns tenor l'artitgel 9a alinea 2 da la lescha3) vegnan concedidas a
+Contribuziuns tenor l'artitgel 9a alinea 2 da la lescha9) vegnan concedidas a
 projects, sche quels:
 a)
 contribueschan duraivlamain a garantir il provediment decentral da la
@@ -336,21 +318,8 @@ garanzias da contribuziuns da terzas varts;
 c)
 decleraziuns da participaziun da las furnituras e dals furniturs da prestaziuns
 involvids en il project;
-1)
-2)
-3)
-
-6
-
-DG 506.000
-DG 500.010
-DG 506.000
-
-506.060
 d)
-
 documentaziun da l'adempliment da las premissas per survegnir contribuziuns.
-
 Art. 12c *
 Garanzia da contribuziuns
 1
@@ -373,14 +342,23 @@ a)
 che s'accordan cun las finamiras da la politica d'ospitals dal chantun; e
 b)
 ch'èn adattads e necessaris, sche la moda d'agir è economica.
+
+9)
+
+6
+
+DG 506.000
+
+506.060
 2
+
 En cas da projects tenor l'artitgel 12c alinea 3 èn ultra da quai imputabels mo quels
 custs che resultan suenter che la revisiun parziala è entrada en vigur.
 Art. 12e *
 Autezza da las contribuziuns
 1
 La tariffa da contribuziun per contribuziuns a projects tenor l'artitgel 9a alinea 2 da
-la lescha1) importa:
+la lescha10) importa:
 a)
 per projects tenor la litera a: 50 pertschient;
 b)
@@ -403,13 +381,6 @@ Fixaziun da la contribuziun
 1
 L'uffizi fixescha la contribuziun suenter avair examinà il rendaquint dal project.
 
-1)
-
-DG 506.000
-
-7
-
-506.060
 5. … *
 Art. 13 *
 
@@ -430,7 +401,15 @@ davart la tscherna dal lieu, davart il concept da gestiun, davart il program da 
 davart la stimaziun dals custs, davart il plan da termins e davart la finanziaziun,
 relascha il departament da giustia, segirezza e sanadad (departament) las directivas
 ch'èn necessarias per cuntinuar cun l'elavuraziun dal project.
+10)
+
+DG 506.000
+
+7
+
+506.060
 2
+
 Sin basa dal project ch'è vegnì elavurà tenor las directivas dal departament decida
 la regenza, sch'ina contribuziun chantunala è giustifitgada e quant gronda ch'ella
 duai esser.
@@ -446,7 +425,7 @@ d'assistenza e da tgira d'ina persuna che ha ina dependenza media da tgira.
 2
 Per fixar – tenor la dimensiun da las prestaziuns – ils custs renconuschids ed ils
 custs che dastgan vegnir adossads maximalmain a las abitantas ed als abitants tenor
-l'artitgel 33 alinea 1 da la lescha 1) è decisiva la media aritmetica graduada da la
+l'artitgel 33 alinea 1 da la lescha 11) è decisiva la media aritmetica graduada da la
 media dals custs da las chasas da persunas attempadas e da tgira economicas sco er
 da las gruppas da tgira economicas.
 3
@@ -459,13 +438,7 @@ b)
 han realisà durant l'onn che preceda l'onn, en il qual è vegnì prendì il conclus,
 almain 80 pertschient dals dis da tgira ch'èn vegnids cumprovads da las
 instituziuns tenor la litera a.
-1)
-
-8
-
-DG 506.000
-
-506.060
+4
 Abitantas ed abitants pon chaschunar lavur extraordinaria da tgira e/u d'assistenza
 en ils suandants cas:
 a)
@@ -489,7 +462,16 @@ la lavur da tgira necessaria surpassa per almain 60 minutas la lavur eruida
 tenor la classificaziun dal SCRA;
 b)
 la lavur da tgira extraordinaria tenor la litera a exista dapi almain 30 dis.
+
+11)
+
+8
+
+DG 506.000
+
+506.060
 5bis
+
 La pretensiun tenor l'alinea 5 litera b croda davent, sch'ina tgira ed assistenza
 palliativa è necessaria en in ospizi tenor l'alinea 4 litera e che figurescha sin la glista
 da las chasas da tgira dal chantun Grischun. *
@@ -502,8 +484,6 @@ Ils custs renconuschids ed ils custs che dastgan vegnir adossads a las abitantas
 als abitants sco er ils custs che resultan pervia da la lavur extraordinaria da tgira e/u
 d'assistenza e che vegnan renconuschids supplementarmain vegnan fixads en
 l'agiunta 1 tar l'ordinaziun.
-4
-
 Art. 17
 
 Contribuziuns da gestiun dal chantun
@@ -520,16 +500,12 @@ fatga suenter la controlla da las datas decisivas.
 Sch'ils dis da tgira annunziads surpassan il maximum da dis da tgira pussaivels
 tenor ils letgs attribuids sin la glista da las chasas da tgira, vegnan deducids ils dis da
 tgira che surpassan il maximum, e quai cumenzond cun il stgalim da tgira il pli bass.
-
-9
-
-506.060
 Art. 18
 2. reducziun da las contribuziuns
 1
-Ina reducziun tenor l'artitgel 37 alinea 1 litera a da la lescha 1) po vegnir fatga da
+Ina reducziun tenor l'artitgel 37 alinea 1 litera a da la lescha 12) po vegnir fatga da
 l'uffizi, sche las pretensiuns tenor ils artitgels 17 e 18 da l'ordinaziun tar la lescha da
-sanadad2) na vegnan betg ademplidas.
+sanadad13) na vegnan betg ademplidas.
 2
 Ina reducziun tenor l'artitgel 37 alinea 1 literas f e g da la lescha vegn fatga da
 l'uffizi, sche las pretensiuns tenor l'artitgel 19 alinea 1 da l'ordinaziun tar la lescha da
@@ -542,7 +518,18 @@ vegnidas furnidas.
 4
 Il reglament dal fond da scolaziun e l'import da las contribuziuns d'indemnisaziun
 che ston vegnir pajadas ston vegnir approvads da la regenza.
+
+12)
+13)
+
+DG 506.000
+DG 500.010
+
+9
+
+506.060
 5
+
 La repartiziun dals imports, per ils quals las contribuziuns vegnan reducidas
 applitgond l'artitgel 37 alinea 1 literas f e g da la lescha, sin ils auters furniturs da
 prestaziuns vegn fatga en proporziun cun las prestaziuns da scolaziun per
@@ -565,22 +552,11 @@ Custs renconuschids
 1. servetschs cun ina incarica da prestaziun communala
 1
 Per fixar ils custs renconuschids ed ils custs che dastgan vegnir adossads
-maximalmain a las clientas ed als clients tenor l'artitgel 40 alineas 1 e 2 da la lescha 3)
-è decisiva la media da las medias aritmeticas graduadas da la media dals custs dals
-servetschs economics che han ina incarica da prestaziun communala, e però dals
-custs dals 3 onns che precedan l'onn, en il qual è vegnì prendì il conclus.
-
-1)
-2)
-3)
-
-10
-
-DG 506.000
-DG 500.010
-DG 506.000
-
-506.060
+maximalmain a las clientas ed als clients tenor l'artitgel 40 alineas 1 e 2 da la
+lescha14) è decisiva la media da las medias aritmeticas graduadas da la media dals
+custs dals servetschs economics che han ina incarica da prestaziun communala, e
+però dals custs dals 3 onns che precedan l'onn, en il qual è vegnì prendì il conclus.
+2
 Sco servetschs economics valan ils servetschs che han la media la pli bassa dals
 custs che vegnan mess a quint per ura, che:
 a)
@@ -592,14 +568,20 @@ cumprovadas dals servetschs tenor la litera a.
 3
 Ils custs renconuschids ed ils custs che dastgan vegnir adossads maximalmain a las
 clientas ed als clients vegnan fixads en l'agiunta 2 da l'ordinaziun.
-2
-
 Art. 21
 2. servetschs senza ina incarica da prestaziun communala
 1
 Ils custs renconuschids dals servetschs senza ina incarica da prestaziun communala
 importan 85 pertschient dals custs renconuschids dals servetschs cun ina incarica da
 prestaziun communala.
+
+14)
+
+10
+
+DG 506.000
+
+506.060
 Art. 22
 3. tgirunzas diplomadas admessas e tgirunzs diplomads admess
 1
@@ -612,7 +594,7 @@ Art. 23
 Dretg da survegnir prestaziuns
 1
 Il dretg da survegnir prestaziuns dal servetsch cumpetent che ha ina incarica da
-prestaziun communala tenor l'artitgel 41 alinea 1 da la lescha 2) han:
+prestaziun communala tenor l'artitgel 41 alinea 1 da la lescha15) han:
 a)
 umans malsauns, disgraziads, reconvalescents, impedids, attempads e
 muribunds;
@@ -632,14 +614,6 @@ dals collavuraturs u en cas ch'i n'è autramain betg supportabel da furnir la
 prestaziun;
 c)
 en cas ch'ils quints na vegnan repetidamain betg pajads.
-
-2)
-
-DG 506.000
-
-11
-
-506.060
 Art. 24
 Prestaziuns che han il dretg da survegnir contribuziuns
 1
@@ -664,6 +638,14 @@ mesiras a favur da la promoziun da la sanadad ed a favur da la prevenziun.
 3
 Il servetsch da pasts che ha il dretg da survegnir contribuziuns cumpiglia la
 furniziun da pasts a chasa per persunas ch'èn domiciliadas en il chantun.
+
+15)
+
+DG 506.000
+
+11
+
+506.060
 Art. 25
 Preventiv da temp
 1
@@ -699,15 +681,10 @@ Scleriment dal basegn
 1
 Il basegn sto vegnir sclerì il pli tard 14 dis suenter l'emprima acziun tar las clientas
 respectivamain tar ils clients a chasa. *
-
-12
-
-506.060
+2
 En cas da midadas relevantas ston las prestaziuns, che ston vegnir furnidas, vegnir
 adattadas al basegn. Il scleriment dal basegn sto vegnir controllà al lieu almain ina
 giada per onn.
-2
-
 Art. 27
 
 Contribuziuns da gestiun dal chantun
@@ -722,10 +699,20 @@ controllà las datas decisivas.
 Art. 28
 2. reducziun da las contribuziuns
 1
-Ina reducziun tenor l'artitgel 44 alinea 1 litera a da la lescha 1) po vegnir fatga da
+Ina reducziun tenor l'artitgel 44 alinea 1 litera a da la lescha 16) po vegnir fatga da
 l'uffizi, sche las pretensiuns tenor ils artitgels 20 e 21 da l'ordinaziun tar la lescha da
-sanadad2) na vegnan betg ademplidas.
+sanadad17) na vegnan betg ademplidas.
+16)
+17)
+
+12
+
+DG 506.000
+DG 500.010
+
+506.060
 2
+
 Ina reducziun tenor l'artitgel 44 alinea 1 literas g e h da la lescha vegn fatga da
 l'uffizi, sche las pretensiuns tenor l'artitgel 22 alinea 1 da l'ordinaziun tar la lescha da
 sanadad na vegnan betg ademplidas.
@@ -749,28 +736,13 @@ Engaschament da persunas che tgiran lur confamigliars
 Persunas che tgiran lur confamigliars pon – sin lur dumonda – vegnir engaschadas
 dals servetschs da la tgira ed assistenza a chasa en la dimensiun dals resultats dal
 scleriment dal basegn ed en il rom da lur cumpetenzas, sche:
-a)
-ellas ed els possedan in certificat sco gidantra u gidanter da tgira da la crusch
-cotschna svizra (CCS) u disponan d'ina scolaziun terminada en ina da las
-professiuns menziunadas sin la glista tenor l'artitgel 10 alinea 2 da l'ordinaziun
-tar la lescha da sanadad3);
-1)
-2)
-3)
-
-DG 506.000
-DG 500.010
-DG 500.010
-
-13
-
-506.060
-b)
-c)
-
-l'acziun correspunda ad ina situaziun da lunga durada e l'engaschament è
-concepì per la durada d'almain 2 mais;
-ellas ed els n'han betg anc cuntanschì la vegliadetgna da la AVS.
+a) * ellas ed els han absolvì in curs en tgira da basa ed assistenza per persunas da
+referiment u s'obligheschan d'absolver in tal entaifer 1 onn a partir da
+l'engaschament, u han in diplom d'ina professiun ch'è menziunada sin la glista
+tenor l'artitgel 10 alinea 2 da l'Ordinaziun tar la Lescha da sanadad18);
+b) * l'engaschi correspunda ad ina situaziun da lunga durada e l'engaschament è
+concepì per la durada d'almain 2 mais.
+c) * …
 
 8. Plazzas d'emprendissadi per scolas dals fatgs da sanadad
 Art. 30
@@ -778,10 +750,19 @@ Indemnisaziun da la lavur prestada
 1
 Ils manaschis che vegnan subvenziunads dal chantun ston indemnisar la lavur
 prestada da las praticantas e dals praticants en la dimensiun dal dumber da plazzas
-da praticum fixà tenor l'artitgel 45 alinea 2 da la lescha 2).
+da praticum fixà tenor l'artitgel 45 alinea 2 da la lescha19).
 2
 L'import da l'indemnisaziun vegn fixà en l'agiunta 3 da l'ordinaziun.
 
+18)
+19)
+
+DG 500.010
+DG 506.000
+
+13
+
+506.060
 9. Instituziuns da l'abitar assistì
 Art. 31
 
@@ -796,7 +777,7 @@ b)
 correspundan al fegl d'infurmaziun da l'uffizi "Pretensiuns architectonicas
 envers instituziuns da l'abitar assistì".
 2
-La tgira da basa tenor l'artitgel 48 alinea 2 litera c da la lescha 3) cumpiglia almain
+La tgira da basa tenor l'artitgel 48 alinea 2 litera c da la lescha 20) cumpiglia almain
 las suandantas prestaziuns:
 a) * la persuna d'assistenza sto esser preschenta ad almain 3 lavurdis durant almain
 1 ura en l'instituziun;
@@ -815,17 +796,7 @@ infirmis dal Grischun, tenor la quala ils edifizis adempleschan las
 prescripziuns da la norma SIA 500 "Edifizis senza obstachels" sco er dal fegl
 d'infurmaziun "Pretensiuns architectonicas envers instituziuns da l'abitar
 assistì" da l'uffizi;
-2)
-3)
-
-14
-
-DG 506.000
-DG 506.000
-
-506.060
 b)
-
 in concept da gestiun che infurmescha en general davart la purschida ed en
 spezial davart la concepziun e davart las prestaziuns da la tgira da basa sco er
 davart la purschida d'ulteriurs servetschs.
@@ -837,6 +808,13 @@ mussa che las prescripziuns da la norma SIA 500 "Edifizis senza obstachels" sco 
 las prescripziuns dal fegl d'infurmaziun "Pretensiuns architectonicas envers
 instituziuns da l'abitar assistì" da l'uffizi vegnan ademplidas.
 
+20)
+
+14
+
+DG 506.000
+
+506.060
 10. Servetsch da salvament
 10.1. POST DA COORDINAZIUN CENTRAL
 Art. 33
@@ -868,10 +846,6 @@ discurs d'alarm sco er las datas ch'èn specificas per il clom en acziun.
 2
 Suenter ch'il temp da tegnair en salv la registraziun è passà, sto el stizzar la
 registraziun dals discurs d'alarm.
-
-15
-
-506.060
 Art. 36
 Eveniments gronds
 1
@@ -882,6 +856,9 @@ manader da l'acziun da sanitad e cloma – per rinforzar ils servetschs da salva
 regiunals cun persunal e cun material – las colonnas da sanitad sveltas e las
 spezialistas ed ils spezialists dal care team grischun.
 
+15
+
+506.060
 10.2. ORGANISAZIUN DAL SERVETSCH DA SALVAMENT
 Art. 37
 Concept da salvament
@@ -922,17 +899,21 @@ Agid da persunas laicas
 1
 Il chantun po incorporar gidantras laicas e gidanters laics en l'organisaziun dal
 servetsch da salvament.
-16
-
-506.060
 Art. 43
 Occurrenzas
 1
-En cas d'occurrenzas en il senn da l'artitgel 6 alinea 3 da la lescha da sanadad 1) ston
-ils custs per elavurar il concept per il servetsch sanitar sco er ils custs fixs en il
+En cas d'occurrenzas en il senn da l'artitgel 6 alinea 3 da la lescha da sanadad 21)
+ston ils custs per elavurar il concept per il servetsch sanitar sco er ils custs fixs en il
 sectur da sanitad, spezialmain tals dal post da coordinaziun central e dals servetschs
 da salvament, vegnir purtads da l'organisatura u da l'organisatur.
 
+21)
+
+16
+
+DG 500.000
+
+506.060
 10.3. CONTRIBUZIUNS
 Art. 44
 Cunvegna da prestaziun
@@ -957,17 +938,10 @@ h)
 il rapport da gestiun per onn chalendar;
 i)
 il termin da desditga.
-Art. 45
-Medias e medis che pratitgeschan en moda libra
-1
-Medias e medis che lavuran en il servetsch da transport en cas d'urgenza e
-d'ambulanza da l'ospital ston vegnir indemnisads cun 800 francs per di per ils dis da
-servetsch a las fin d'emnas u als firads che surpassan ils 12,5 dis da servetsch a las
-fin d'emnas u als firads per onn.
-2
-Per regiun d'ospital po l'uffizi limitar il dumber da dis cun dretg da survegnir ina
-indemnisaziun sco er il dumber da medias e da medis che han il dretg da survegnir
-ina indemnisaziun.
+Art. 45 *
+
+…
+
 Art. 46
 Participaziun als custs da las persunas transportadas
 1
@@ -978,14 +952,7 @@ a) * acziuns primaras
 50.– francs
 b) * acziuns secundaras
 30.– francs
-
-1)
-
-DG 500.000
-
-17
-
-506.060
+2
 En cas d'acziuns primaras ed en cas da transports secundars betg inditgads
 medicinalmain sto l'ospital ch'è responsabel per il servetsch da salvament
 respectivamain per la basa d'ambulanza metter a quint la pauschala da disposiziun a
@@ -1003,8 +970,10 @@ En la regiun d'ospital da la Val Mesauc-Calanca ch'è affiliada al post da
 coordinaziun dal chantun Tessin sto il servetsch da salvament cumpetent metter a
 quint – en cas d'acziuns primaras e secundaras – la pauschala da disposiziun a las
 persunas transportadas.
-2
 
+17
+
+506.060
 Art. 47
 Custs nunincassabels
 1
@@ -1074,6 +1043,16 @@ Conclus
 14-12-2021
 31-01-2023
 31-01-2023
+23-01-2024
+23-01-2024
+23-01-2024
+23-01-2024
+23-01-2024
+23-01-2024
+23-01-2024
+23-01-2024
+23-01-2024
+23-01-2024
 
 Entrada en vigur
 01-01-2018
@@ -1127,6 +1106,16 @@ Entrada en vigur
 01-01-2022
 01-01-2023
 01-01-2023
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
 
 Element
 relasch
@@ -1180,6 +1169,16 @@ Agiunta 1
 Agiunta 2
 Agiunta 1
 Agiunta 2
+Art. 1 al. 1, b)
+Art. 1 al. 2
+Art. 2 al. 4
+Art. 5 al. 1, b)
+Art. 5 al. 1, c)
+Art. 5 al. 1, k)
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 4
+Art. 29 al. 1, a)
 
 Modificaziun
 emprima versiun
@@ -1233,6 +1232,16 @@ midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
+aboliziun
+aboliziun
+aboliziun
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada
+midada
 
 Publicaziun en la CUL
 2017-051
@@ -1286,23 +1295,80 @@ Publicaziun en la CUL
 2021-044
 2023-003
 2023-003
+2024-001
+2024-001
+2024-001
+2024-001
+2024-001
+2024-001
+2024-001
+2024-001
+2024-001
+2024-001
 
 19
+
+506.060
+Conclus
+23-01-2024
+23-01-2024
+23-01-2024
+23-01-2024
+23-01-2024
+
+20
+
+Entrada en vigur
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2024
+
+Element
+Art. 29 al. 1, b)
+Art. 29 al. 1, c)
+Art. 45
+Agiunta 1
+Agiunta 2
+
+Modificaziun
+midada
+aboliziun
+aboliziun
+midada dal cuntegn
+midada dal cuntegn
+
+Publicaziun en la CUL
+2024-001
+2024-001
+2024-001
+2024-001
+2024-001
 
 506.060
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1, b)
+Art. 1 al. 2
 Art. 1 al. 2
 Art. 2 al. 4
+Art. 2 al. 4
 Art. 2 al. 5
+Art. 5 al. 1, b)
+Art. 5 al. 1, c)
 Art. 5 al. 1, j)
+Art. 5 al. 1, k)
 Art. 5 al. 1, k)
 Art. 7 al. 1
 Art. 7 al. 1, a)
 Art. 7 al. 1, b)
 Art. 7 al. 2
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 4
 Art. 12a
 Art. 12b
 Art. 12c
@@ -1323,10 +1389,14 @@ Art. 25 al. 2
 Art. 26 al. 1
 Art. 27 al. 1
 Art. 28 al. 4
+Art. 29 al. 1, a)
+Art. 29 al. 1, b)
+Art. 29 al. 1, c)
 Art. 31 al. 2, a)
 Art. 31 al. 2, b)
 Art. 31 al. 2, c)
 Art. 38
+Art. 45
 Art. 46 al. 1
 Art. 46 al. 1, a)
 Art. 46 al. 1, b)
@@ -1338,26 +1408,30 @@ Agiunta 1
 Agiunta 1
 Agiunta 1
 Agiunta 1
+Agiunta 1
 Agiunta 2
 Agiunta 2
-Agiunta 2
-Agiunta 2
-Agiunta 2
-Agiunta 3
-
-20
 
 Conclus
 19-12-2017
+23-01-2024
 17-12-2019
+23-01-2024
 17-12-2019
+23-01-2024
 11-12-2018
+23-01-2024
+23-01-2024
+17-12-2019
+17-12-2019
+23-01-2024
 17-12-2019
 17-12-2019
 17-12-2019
 17-12-2019
-17-12-2019
-17-12-2019
+23-01-2024
+23-01-2024
+23-01-2024
 15-12-2020
 15-12-2020
 15-12-2020
@@ -1378,10 +1452,14 @@ Conclus
 17-12-2019
 17-12-2019
 14-12-2021
+23-01-2024
+23-01-2024
+23-01-2024
 17-12-2019
 17-12-2019
 17-12-2019
 18-12-2018
+23-01-2024
 11-12-2018
 11-12-2018
 11-12-2018
@@ -1393,48 +1471,58 @@ Conclus
 15-12-2020
 14-12-2021
 31-01-2023
+23-01-2024
 11-12-2018
 17-12-2019
-15-12-2020
-14-12-2021
-31-01-2023
-11-12-2018
 
 Entrada en vigur
 01-01-2018
+01-01-2024
+01-01-2020
+01-01-2024
+01-01-2020
+01-01-2024
+01-01-2019
+01-01-2024
+01-01-2024
+01-01-2020
+01-01-2020
+01-01-2024
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2022
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2022
+01-01-2024
+01-01-2024
+01-01-2024
+01-01-2020
 01-01-2020
 01-01-2020
 01-01-2019
-01-01-2020
-01-01-2020
-01-01-2020
-01-01-2020
-01-01-2020
-01-01-2020
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2022
-01-01-2020
-01-01-2020
-01-01-2020
-01-01-2020
-01-01-2022
-01-01-2020
-01-01-2020
-01-01-2020
-01-01-2019
+01-01-2024
 01-01-2019
 01-01-2019
 01-01-2019
@@ -1446,16 +1534,18 @@ Entrada en vigur
 01-01-2021
 01-01-2022
 01-01-2023
+01-01-2024
 01-01-2019
 01-01-2020
-01-01-2021
-01-01-2022
-01-01-2023
-01-01-2019
 
 Modificaziun
 emprima versiun
+aboliziun
 midada
+aboliziun
+midada
+aboliziun
+aboliziun
 midada
 aboliziun
 midada
@@ -1463,7 +1553,11 @@ integraziun
 midada
 midada
 midada
+midada
 integraziun
+midada
+aboliziun
+midada
 integraziun
 integraziun
 integraziun
@@ -1486,7 +1580,11 @@ midada
 midada
 midada
 midada
+aboliziun
+midada
+midada
 integraziun
+aboliziun
 aboliziun
 midada
 midada
@@ -1494,9 +1592,6 @@ midada
 midada
 midada
 midada
-midada dal cuntegn
-midada dal cuntegn
-midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
@@ -1508,15 +1603,24 @@ midada dal cuntegn
 
 Publicaziun en la CUL
 2017-051
+2024-001
 2019-034
+2024-001
 2019-034
+2024-001
 2018-020
+2024-001
+2024-001
+2019-034
+2019-034
+2024-001
 2019-034
 2019-034
 2019-034
 2019-034
-2019-034
-2019-034
+2024-001
+2024-001
+2024-001
 2020-061
 2020-061
 2020-061
@@ -1537,10 +1641,14 @@ Publicaziun en la CUL
 2019-034
 2019-034
 2021-044
+2024-001
+2024-001
+2024-001
 2019-034
 2019-034
 2019-034
 2018-022
+2024-001
 2018-020
 2018-020
 2018-020
@@ -1552,18 +1660,55 @@ Publicaziun en la CUL
 2020-061
 2021-044
 2023-003
+2024-001
 2018-020
 2019-034
+
+21
+
+506.060
+Element
+Agiunta 2
+Agiunta 2
+Agiunta 2
+Agiunta 2
+Agiunta 3
+
+22
+
+Conclus
+15-12-2020
+14-12-2021
+31-01-2023
+23-01-2024
+11-12-2018
+
+Entrada en vigur
+01-01-2021
+01-01-2022
+01-01-2023
+01-01-2024
+01-01-2019
+
+Modificaziun
+midada dal cuntegn
+midada dal cuntegn
+midada dal cuntegn
+midada dal cuntegn
+midada dal cuntegn
+
+Publicaziun en la CUL
 2020-061
 2021-044
 2023-003
+2024-001
 2018-020
 
 506.060-A1
 
 Agiunta 1: Chasas da persunas attempadas e da tgira e
 gruppas da tgira (art. 16 al. 7)
-(Versiun dal 1. da schaner 2023)
+(Versiun dal 1. da schaner 2024)
 
 Assistenza
 
@@ -1618,19 +1763,19 @@ fr./di
 
 fr./di
 
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
 
 42.–
 42.–
@@ -1647,40 +1792,40 @@ fr./di
 42.–
 
 0.–
-13.50
-40.50
-67.50
-94.50
-121.50
-148.50
-175.50
-202.50
-229.50
-256.50
-283.50
-310.50
+14.30
+42.90
+71.50
+100.10
+128.70
+157.30
+185.90
+214.50
+243.10
+271.70
+300.30
+328.90
 
-181.–
-194.50
-221.50
-248.50
-275.50
-302.50
-329.50
-356.50
-383.50
-410.50
-437.50
-464.50
-491.50
+186.–
+200.30
+228.90
+257.50
+286.10
+314.70
+343.30
+371.90
+400.50
+429.10
+457.70
+486.30
+514.90
 
 1
 
 506.060-A1
 
 Per la tgira ed assistenza d'abitantas e d'abitants che dovran extraordinariamain
-blera tgira u assistenza pon vegnir renconuschids supplementarmain 81 francs
-per ura.
+blera tgira u assistenza pon vegnir renconuschids supplementarmain 85.80
+francs per ura.
 Custs supplementars pon vegnir renconuschids fin ad in temp da lavur da
 7,5 uras per di minus la lavur tenor il stgalim dal basegn da tgira fixà.
 
@@ -1729,8 +1874,8 @@ Pensiun
 Stgalim dal basegn da tgira
 
 2. Custs che dastgan vegnir adossads maximalmain a las
-abitantas ed als abitants da las chasas da persunas attempadas
-e da tgira sco er da las gruppas da tgira
+abitantas ed als abitants da las chasas da persunas attempadas e
+da tgira sco er da las gruppas da tgira
 
 fr./di
 
@@ -1740,19 +1885,19 @@ fr./di
 
 fr./di
 
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
-139.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
+144.–
 
 42.–
 42.–
@@ -1769,8 +1914,8 @@ fr./di
 42.–
 
 0.–
-3.90
-21.30
+4.70
+23.–
 23.–
 23.–
 23.–
@@ -1782,27 +1927,28 @@ fr./di
 23.–
 23.–
 
-181.–
-184.90
-202.30
-204.–
-204.–
-204.–
-204.–
-204.–
-204.–
-204.–
-204.–
-204.–
-204.–
+186.–
+190.70
+209.–
+209.–
+209.–
+209.–
+209.–
+209.–
+209.–
+209.–
+209.–
+209.–
+209.–
 
 506.060-A1
 3. Supplements e reducziuns sin ils custs renconuschids
-Sin ils custs renconuschids pon vegnir incassads maximalmain ils suandants supplements:
-a) infrastructura: locaziun d'ina chombra cun ina surfatscha da basa da passa 30 m2
+Sin ils custs renconuschids pon vegnir incassads maximalmain ils suandants
+supplements:
+a) infrastructura: locaziun d'ina chombra cun ina surfatscha da basa da passa 30m2
 inclusiv ina plazza davantvart ed in local sanitar respectivamain d'ina chombra
 supplementara: 1 franc per m2 e di da tgira per la surfatscha da basa che surpassa
-ils 30 m2;
+ils 30m2;
 b) supplements individuals per prestaziuns da confort (p.ex. service en la stanza
 che na vegn betg chaschunà da la malsogna resp. da l'impediment): supplement
 da 20 pertschient sin ils custs cumplains cumprovads;
@@ -1825,7 +1971,7 @@ Dals custs renconuschids ston vegnir fatgas almain las suandantas reducziuns:
 a) per chombras dublas e per chombras da trais: 10 francs per di da tgira;
 b) nagin agen local sanitar: 10 francs per di da tgira;
 c) en cas d'absenzas dastgan vegnir mess a quint – a partir da l'emprim di d'absenza
-– mo ils custs da pensiun minus 15 francs (maximalmain 124.– francs per di).
+– mo ils custs da pensiun minus 15 francs (maximalmain 129 francs per di).
 
 4. Structuras da di e da notg da las chasas da persunas
 attempadas e da tgira sco er da las gruppas da tgira
@@ -1839,7 +1985,9 @@ a) custs da pensiun: 50 %;
 b) custs d'assistenza: 100 %.
 Las persunas che retiran prestaziuns ston, sch'ellas prendan dimora en las structuras
 da di u da notg, sa participar sco suonda vi da las contribuziuns menziunadas en la
-tabella "Custs che dastgan vegnir adossads maximalmain a las abitantas ed als abitants da las chasas da persunas attempadas e da tgira sco er da las gruppas da tgira":
+tabella "Custs che dastgan vegnir adossads maximalmain a las abitantas ed als
+abitants da las chasas da persunas attempadas e da tgira sco er da las gruppas da
+tgira":
 a) custs da pensiun: 50 %;
 b) custs d'assistenza: 100 %.
 
@@ -1849,45 +1997,41 @@ b) custs d'assistenza: 100 %.
 
 Agiunta 2: Servetschs da la tgira ed assistenza a chasa
 (art. 20 al. 3)
-(Versiun dal 1. da schaner 2023)
+(Versiun dal 1. da schaner 2024)
 
-1. Custs renconuschids dals servetschs da la tgira ed assistenza a chasa
+Prestaziuns OPMc3
+(fr. per ura)
 
 Media da las
 prestaziuns da tgira
 (fr. per ura)
 
-112.10
+124.00
 
-93.80
+112.50
 
-(101.50)
+97.90
+
+(104.20)
 
 Servetschs da la tgira
 ed assistenza a chasa
 senza ina incarica da
-prestaziun communala
+prestaziun
+communala
 
 105.40
 
-95.10
+95.60
 
-79.60
+83.20
 
 Tgirunzas e tgirunzs
-diplomads renconuschids
+diplomads
+renconuschids
 
 Servetsch da pasts
 (fr. per past)
-
-Prestaziuns OPMc3
-(fr. per ura)
-
-124.10
-
-Prestaziuns da tegnairchasa
-e d'assistenza
-(fr. per ura)
 
 Prestaziuns OPMb2
 (fr. per ura)
@@ -1895,10 +2039,10 @@ Prestaziuns OPMb2
 Servetschs da la tgira
 ed assistenza a chasa
 cun ina incarica da
-prestaziun communala
+prestaziun
+communala
 
-Prestaziuns da la tgira
-acuta e transitorica
+Prestaziuns da tegnairchasa e d'assistenza
 (fr. per ura)
 
 Prestaziuns OPMa1
@@ -1906,15 +2050,21 @@ Prestaziuns OPMa1
 
 Prestaziuns da tgira
 
+Prestaziuns da la tgira
+acuta e transitorica
+(fr. per ura)
+
+1. Custs renconuschids dals servetschs da la tgira ed assistenza a chasa
+
 100.–
 
-81.30
+85.70
 
-22.10
+22.80
 
 85.–
 
-91.40
+93.80
 
 90.–
 
