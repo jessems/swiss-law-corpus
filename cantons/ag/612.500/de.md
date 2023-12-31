@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.500"
 title: "Gesetz über die Finanzierung der Sonderlasten"
 lang: "de"
-version: "2018-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.500/versions/2582/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.500/versions/3379/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1068"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Finanzierung der Sonderlasten
 
 (G Sonderlasten)
 
-Vom 16.08.2005 (Stand 01.04.2018)
+Vom 16.08.2005 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -37,21 +37,22 @@ beschliesst:
 
 <sup>1</sup> Als Aufwand der Spezialfinanzierung gelten
 
-- a) der Aufwand zur Überführung der Personalvorsorge für Lehrpersonen an der Volksschule in die Aargauische Pensionskasse gemäss § 5 Abs. 1 und 2 des Dekrets über die Überführung der Personalvorsorge für Lehrpersonen an der Volksschule in die Aargauische Pensionskasse (Überführungs-Dekret) vom 13. Mai 2003[^1],
+- a) \* …
 - b) der Aufwand zur Sanierung der Sondermülldeponie Kölliken,
-- c) der Aufwand für die Teuerungszulagen auf Renten für das Staatspersonal und die Lehrpersonen,
-- d) der einmalige Aufwand für einen allfälligen Systemwechsel vom Leistungs- zum Beitragsprimat bei der Aargauischen Pensionskasse,
-- e) der Aufwand für eine allfällige Ausfinanzierung der Aargauischen Pensionskasse sowie für die Schliessung der Deckungslücken bei Verselbstständigungen von Zweigen der Staatsverwaltung,
-- f) der Finanzaufwand für den Vorschuss an die Spezialfinanzierung.
+- c) \* …
+- d) \* …
+- e) \* der Aufwand für die Schliessung der Deckungslücken bei Verselbstständigungen von Zweigen der Staatsverwaltung,
+- f) \* der Finanzaufwand für den Vorschuss an die Spezialfinanzierung,
+- g) \* der vom Grossen Rat zugewiesene Aufwand für Massnahmen bei Unterdeckung der Aargauischen Pensionskasse.
 
-<sup>2</sup> Der Aufwand gemäss Absatz 1 lit. d und e kann der Spezialfinanzierung belastet werden, wenn er durch in Aussicht stehende Erträge gemäss § 4 lit. a–e oder eine bestehende Verpflichtung gegenüber der Spezialfinanzierung abzüglich des noch ausstehenden Aufwands gemäss Absatz 1 lit. a–c und e gedeckt ist.
+<sup>2</sup> … \*
 
 ###### § 4 Ertrag, Zweckbindung
 
 <sup>1</sup> Als zweckgebundener Ertrag der Spezialfinanzierung gelten
 
 - a) der Gewinn und die Erträge von freien Aktiven der Schweizerischen Nationalbank,
-- b) der vom Grossen Rat gemäss § 5 festgelegte Anteil an den Erträgen der Schweizerischen Nationalbank,
+- b) \* …
 - c) die ausserordentlichen Erträge aus Beteiligungen des Kantons,
 - d) die zusätzlichen Erträge als Folge einer längerfristigen Änderung der Gewinnausschüttung bei Beteiligungen des Kantons,
 - e) ein weiterer durch Gesetz festgelegter ordentlicher Ertrag,
@@ -59,11 +60,9 @@ beschliesst:
 - g) \* der Finanzertrag aus der Verpflichtung gegenüber der Spezialfinanzierung,
 - h) \* die Heimfallverzichtsentschädigungen bei Neukonzessionierungen von Wasserkraftwerken.
 
-###### § 5 Erträge der Schweizerischen Nationalbank
+<sup>2</sup> Übersteigen die zweckgebundenen Erträge gemäss Absatz 1 den Vorschuss an die Spezialfinanzierung oder besteht kein Vorschuss an die Spezialfinanzierung, werden die Erträge in die ordentliche Rechnung übertragen. Bei einer Verpflichtung gegenüber der Spezialfinanzierung wird diese in die ordentliche Rechnung übertragen. \*
 
-<sup>1</sup> Der Spezialfinanzierung fliesst ein Anteil von 40 % der jährlichen Gewinnausschüttung der Schweizerischen Nationalbank zu, die sich auf die Gewinnausschüttungsvereinbarung zwischen dem Eidgenössischen Finanzdepartement und der Schweizerischen Nationalbank vom 5. April 2002 stützt.
-
-<sup>2</sup> Der Grosse Rat kann mit dem Budget den Anteil der Erträge der Schweizerischen Nationalbank gemäss Absatz 1 mit der absoluten Mehrheit seiner Mitglieder um maximal einen Viertel erhöhen oder verringern.
+###### § 5 \* …
 
 ###### § 5a \* Aussetzung der Tilgung des Vorschusses
 
@@ -75,18 +74,9 @@ beschliesst:
 
 <sup>4</sup> Der Grosse Rat befindet über die teilweise oder vollständige Zuweisung der Heimfallverzichtsentschädigung für die Neukonzessionierung des Kraftwerks Klingnau in die ordentliche Rechnung durch entsprechende Aussetzung der Tilgung des Vorschusses gegenüber der Spezialfinanzierung gemäss Absatz 1 in einem gesonderten Beschluss.
 
-###### § 6 Aufhebung des Gesetzes
+###### § 6 \* …
 
-<sup>1</sup> Der Grosse Rat kann dieses Gesetz mit der Gutheissung des Jahresberichts durch einfachen Beschluss aufheben, wenn
-
-- a) der Vorschuss an die Spezialfinanzierung abgetragen und
-- b) die Sanierung der Sondermülldeponie Kölliken abgeschlossen oder durch die Verpflichtung gegenüber der Spezialfinanzierung sichergestellt sind.
-
-<sup>2</sup> Die Verpflichtung gegenüber der Spezialfinanzierung wird bei Aufhebung dieses Gesetzes der Verwaltungsrechnung gutgeschrieben.
-
-###### § 7 Übergangsbestimmung
-
-<sup>1</sup> Die Sonderfinanzierung Sonderlasten geht rückwirkend per Anfang des im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Rechnungsjahrs in die Spezialfinanzierung über.
+###### § 7 \* …
 
 ###### § 8 Publikation, Inkrafttreten
 
@@ -102,7 +92,7 @@ Protokollführer
 
 Schmid
 
-*Inkrafttreten: 31. Dezember 2005*[^2]
+*Inkrafttreten: 31. Dezember 2005*[^1]
 
 2005 S. 626
 
@@ -114,15 +104,38 @@ Schmid
 | 30.06.2015 | 01.01.2016 | § 4 Abs. 1, lit. g) | geändert | 2015/6-09 |
 | 30.06.2015 | 01.01.2016 | § 4 Abs. 1, lit. h) | eingefügt | 2015/6-09 |
 | 21.11.2017 | 01.04.2018 | § 5a | eingefügt | 2018/2-01 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 1, lit. a) | aufgehoben | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 1, lit. c) | aufgehoben | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 1, lit. d) | aufgehoben | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 1, lit. e) | geändert | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 1, lit. f) | geändert | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 1, lit. g) | eingefügt | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 3 Abs. 2 | aufgehoben | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 4 Abs. 1, lit. b) | aufgehoben | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 4 Abs. 2 | eingefügt | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 5 | aufgehoben | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 6 | aufgehoben | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 7 | aufgehoben | 2023/10-24 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.08.2005 | 31.12.2005 | Erstfassung | 2005 S. 626 |
+| § 3 Abs. 1, lit. a) | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-24 |
+| § 3 Abs. 1, lit. c) | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-24 |
+| § 3 Abs. 1, lit. d) | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-24 |
+| § 3 Abs. 1, lit. e) | 29.08.2023 | 01.01.2024 | geändert | 2023/10-24 |
+| § 3 Abs. 1, lit. f) | 29.08.2023 | 01.01.2024 | geändert | 2023/10-24 |
+| § 3 Abs. 1, lit. g) | 29.08.2023 | 01.01.2024 | eingefügt | 2023/10-24 |
+| § 3 Abs. 2 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-24 |
+| § 4 Abs. 1, lit. b) | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-24 |
 | § 4 Abs. 1, lit. g) | 30.06.2015 | 01.01.2016 | geändert | 2015/6-09 |
 | § 4 Abs. 1, lit. h) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-09 |
+| § 4 Abs. 2 | 29.08.2023 | 01.01.2024 | eingefügt | 2023/10-24 |
+| § 5 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-24 |
 | § 5a | 21.11.2017 | 01.04.2018 | eingefügt | 2018/2-01 |
+| § 6 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-24 |
+| § 7 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-24 |
 
-[^1]: SAR 413.310
-[^2]: RRB vom 23. November 2005 (AGS 2005 S. 629)
+[^1]: RRB vom 23. November 2005 (AGS 2005 S. 629)
