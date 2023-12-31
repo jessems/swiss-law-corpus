@@ -4,8 +4,8 @@ sr: "412.101.221.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/865"
 title: "Ordinanza della SEFRI del 27 ottobre 2010 sulla formazione professionale di base Panettiera-pasticciera-confettiera/Panettiere-pasticciere-confettiere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/865/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2010-865-20180101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/865/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2010-865-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza della SEFRI
 
 sulla formazione professionale di base <br>Panettiera-pasticciera-confettiera/<br>Panettiere-pasticciere-confettiere <br>con attestato federale di capacità (AFC)
 
-del 27 ottobre 2010 (Stato 1° gennaio 2018)
+del 27 ottobre 2010 (Stato 1° gennaio 2024)
 
 | 21104 | Panettiera-pasticciera-confettiera AFC/ Panettiere-pasticciere-confettiere AFC Bäckerin-Konditorin-Confiseurin EFZ/ Bäcker-Konditor-Confiseur EFZ Boulangère-pâtissière-confiseuse CFC/ Boulanger-pâtissier-confiseur CFC |
 |---|---|
@@ -279,7 +279,9 @@ Per il calcolo della nota complessiva valgono le note sotto elencate con la segu
 
 <sup>1</sup> Chi ha superato una procedura di qualificazione consegue l’attestato federale di capacità (AFC).
 
-<sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «panettiera-pasticciera-confettiera AFC»/«panettiere-pasticciere-confettiere AFC».[^29]
+<sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «panettiera-pasticciera-confettiera AFC»/«panettiere-pasticciere-confet-tiere AFC».[^29]
+
+<sup>2bis</sup> L’attestato federale di capacità riporta l’indirizzo professionale.[^30]
 
 <sup>3</sup>
 
@@ -289,7 +291,7 @@ Nel certificato delle note relativo all’attestato federale di capacità conseg
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 21 capoverso 1, la nota relativa all’insegnamento professionale;
 - c. l’indirizzo professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità della formazione nelle professioni di produzione della panetteria‑pasticceria-confetteria[^30]
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità della formazione nelle professioni di produzione della panetteria‑pasticceria-confetteria[^31]
 
 ###### Art. 23
 
@@ -301,7 +303,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 - b. un rappresentante della scuola professionale Richemont;
 - c. un rappresentante dei docenti di materie professionali;
 - d. un rappresentante dell’Associazione Svizzera del Personale della Panetteria e Pasticceria (asppp);
-- e. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^31]
+- e. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^32]
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
@@ -317,7 +319,7 @@ Essa svolge in particolare i compiti seguenti:
 - d.
   esprime un parere:
   - 1. riguardo agli strumenti per la validazione degli apprendimenti acquisiti,
-  - 2. riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^32]
+  - 2. riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^33]
 
 # Sezione 11: Disposizioni finali
 
@@ -327,10 +329,10 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a. il regolamento del 20 agosto 1997[^33] concernente il tirocinio e l’esame finale di tirocinio per panettieri-pasticcieri qualificati;
-- b. il programma del 20 agosto 1997[^34] per l’insegnamento professionale dei panettieri-pasticcieri qualificati;
-- c. il regolamento del 5 febbraio 2001[^35] concernente il tirocinio e l’esame finale di tirocinio per pasticcieri-confettieri qualificati;
-- d. il programma del 5 febbraio 2001[^36] per l’insegnamento professionale dei pasticcieri-confettieri qualificati.
+- a. il regolamento del 20 agosto 1997[^34] concernente il tirocinio e l’esame finale di tirocinio per panettieri-pasticcieri qualificati;
+- b. il programma del 20 agosto 1997[^35] per l’insegnamento professionale dei panettieri-pasticcieri qualificati;
+- c. il regolamento del 5 febbraio 2001[^36] concernente il tirocinio e l’esame finale di tirocinio per pasticcieri-confettieri qualificati;
+- d. il programma del 5 febbraio 2001[^37] per l’insegnamento professionale dei pasticcieri-confettieri qualificati.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 24 novembre 1988 concernente i corsi d’introduzione per panettieri qualificati e apprendisti panettieri-pasticcieri.
 
@@ -342,7 +344,7 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per panettiere-pasticciere e pasticciere-confettiere entro il 31 dicembre 2015 viene valutato, su richiesta, in base al diritto previgente.
 
-###### Art. 25a[^37] Disposizioni transitorie relative alla modifica del 1° novembre 2017
+###### Art. 25a[^38] Disposizioni transitorie relative alla modifica del 1° novembre 2017
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di panettiere-pasticciere-confettiere prima dell’entrata in vigore della modifica del 1° novembre 2017, la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2022.
 
@@ -385,11 +387,12 @@ Sono abrogati:
 [^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^28]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^29]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
-[^30]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^30]: Introdotto dal n. I dell’O della SEFRI del 26 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 637).
 [^31]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^32]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
-[^33]: FF 1997 IV 1026
+[^33]: Nuovo testo giusta il n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
 [^34]: FF 1997 IV 1026
-[^35]: FF 2001 1303
+[^35]: FF 1997 IV 1026
 [^36]: FF 2001 1303
-[^37]: Introdotto dal n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
+[^37]: FF 2001 1303
+[^38]: Introdotto dal n. I dell’O della SEFRI del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6569).
