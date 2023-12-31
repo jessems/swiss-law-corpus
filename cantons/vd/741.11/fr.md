@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "741.11"
 title: "LOI sur la taxe des véhicules automobiles et des bateaux"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/210447/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/250461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21710"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2007 (Actuelle)
-Document généré le : 11.11.2021
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 30.01.2025
 
 LOI
 sur la taxe des véhicules automobiles et des bateaux
@@ -18,16 +18,14 @@ sur la taxe des véhicules automobiles et des bateaux
 
 741.11
 
-du 1 novembre 2005
+du 21 mars 2023
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu l'article 105 de la loi fédérale sur la circulation routière du 19 décembre 1958 [A]
-vu l'article 61 de la loi fédérale sur la navigation intérieure du 3 octobre 1975 [B]
-vu l'article 167 de la Constitution du Canton de Vaud du 14 avril 2003 [C]
+vu l'article 105 de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) [A]
+vu l'article 61 de la loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI) [B]
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
-[A] Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-[B] Loi fédérale du 03.10.1975 sur la navigation intérieure (RS 747.201)
-[C] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[A] Loi fédérale du 19.12.1958 sur la circulation routière, RS 741.01
+[B] Loi fédérale du 03.10.1975 sur la navigation intérieure, RS 747.201
 
 Chapitre I
 Art. 1
@@ -35,114 +33,156 @@ Art. 1
 Principes généraux
 Champ d'application
 
-1 Il est perçu une taxe pour tout véhicule automobile et bateau ainsi que les remorques de véhicules
+1 Il est perçu une taxe pour tout véhicule automobile, bateau et remorque de véhicule automobile
 
-automobiles immatriculés dans le canton, à l'exception des bateaux mentionnés à l'article 16, alinéa 2
-de l'ordonnance du Conseil fédéral sur la navigation intérieure du 8 novembre 1978 [D] .
-2 La taxe est due par le détenteur du véhicule dès la délivrance des plaques de contrôles jusqu'à leur
+immatriculés dans le canton de Vaud.
 
-restitution.
+La taxe, en francs suisses, est due par la détentrice ou le détenteur dès l'immatriculation et jusqu'à
+l'annulation du permis de circulation.
+2
 
-3 Les décisions de taxations fondées sur la présente loi sont assimilées à un jugement exécutoire
+3 La taxe, en francs suisses, des plaques professionnelles est due par leur titulaire dès la délivrance du
 
-conformément à l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite [E] .
-
-[D] Ordonnance du 08.11.1978 sur la navigation dans les eaux suisses (RS 747.201.1)
-[E] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+permis de circulation collectif et jusqu'à son annulation.
 
 Art. 2
 
-Taxation 1
+Taxation
 
-1 La taxe est perçue pour l'année civile entière. Elle est échue au 28 février de l'année en cours et
+1 La taxe pour les véhicules automobiles, à l'exception des cyclomoteurs et la taxe pour les remorques
 
-payable en une seule fois.
+sont perçues par année civile, au prorata de la durée d'immatriculation.
+
+2 La taxe pour les cyclomoteurs est perçue par année civile, dans son intégralité, quelle que soit la
+
+durée d'immatriculation.
+
+3 La taxe pour les bateaux est perçue par année civile, dans son intégralité, quelle que soit la durée
+
+d'immatriculation. Elle est toutefois partiellement remboursée lorsqu'un bateau quitte le canton ou est
+détruit, au prorata de la durée restante jusqu'à la fin de l'année civile depuis le jour de la restitution du
+permis de navigation.
+4 Les
+
+taxes sont exigibles:
 1
 
-Modifié par la loi du 21.11.2006 entrée en vigueur le 01.01.2007
+a.
 
-1
+Le 28 février de chaque année civile pour les véhicules automobiles et les remorques ;
 
-2 Les actions en paiement ou en restitution des taxes sont prescrites par cinq ans dès l'exigibilité.
-3 En cas de dépôt temporaire des plaques de contrôle (excepté cyclomoteurs et bateaux), la taxe est
+b.
 
-suspendue pendant la période de dépôt.
+Le 30 avril de chaque année civile pour les bateaux ;
 
-4 Le Conseil d'Etat arrête le barème fixant le montant de la taxe pour chaque genre de véhicule[F] . Il peut
+c.
 
-être adapté par genre de véhicule, selon l'indice moyen annuel des prix à la consommation, à raison
-d'un vingtième pour une variation de cinq pour cent de l'indice.
-[F] Règlement du 21.12.2005 fixant la taxe des véhicules automobiles et des bateaux (BLV
+Le 31 mai de chaque année civile pour les cyclomoteurs.
 
-741.11.1)
+5 Les prétentions en paiement ou en restitution des taxes sont prescrites par cinq ans dès l'exigibilité.
+6 En cas de dépôt temporaire des plaques de contrôle (excepté cyclomoteurs et bateaux), la taxe est
+
+suspendue pendant la période du dépôt.
+
+7 La taxe est fixée d'après les barèmes annexés à la présente loi.
 
 Art. 3
 
-Exonération
+Encaissement et frais
 
-1 Sont exonérés de la taxe :
+1 La taxe est payée en général sur facture. Elle peut être réclamée au comptant, au moment de la
 
+prestation, dans les cas suivants :
 a.
 
-les véhicules appartenant à l'Etat;
+Pour les plaques à court terme, les plaques provisoires et d'exportation ;
 
 b.
 
-les véhicules destinés uniquement à la défense contre l'incendie;
+Lorsque le compte de la détentrice ou du détenteur présente des arriérés.
 
-c.
+2 Elle est payable en une seule fois.
+3 Des frais sont prélevés pour les rappels. Leur montant est fixé par le Conseil d'Etat.
+4 Les frais inhérents au remboursement de la taxe sont facturés à l'administré.
+5 Le service en charge des automobiles et des bateaux[C] (ci-après : le Service) perçoit la taxe.
 
-les bateaux des sociétés de sauvetages.
+[C]
 
-2 Le département compétent a la faculté d'exonérer sur demande de tout ou partie la taxe :
-
-a.
-
-les véhicules affectés uniquement à des services gratuits d'utilité publique;
-
-b.
-
-les véhicules automobiles de personnes infirmes indigentes;
-
-c.
-
-les véhicules des entreprises au bénéfice d'une concession fédérale pour les services de transport
-public de voyageurs par automobiles, ainsi que les entreprises privées de services postaux de
-transport de voyageurs, paient la moitié de la taxe pour les véhicules utilisés exclusivement à ces
-fins.
+Voir l'organigramme de l'Etat de Vaud
 
 Art. 4
 
-Plaques interchangeables
+Exonérations
 
-1 Lorsque deux véhicules du même genre sont immatriculés sous le même numéro de plaques et au
+1 Sont exonérés totalement de la taxe :
 
-nom du même détenteur, conformément aux prescriptions fédérales sur la responsabilité civile, la taxe
-est perçue en totalité sur le véhicule étant soumis à la taxe la plus élevée, celle du second véhicule
-étant réduite de quatre cinquièmes.
-2 L'imposition des deux véhicules subsiste jusqu'à la remise, par le détenteur des plaques
+a.
 
-interchangeables, d'une nouvelle attestation d'assurance en responsabilité civile valable pour le seul
-véhicule restant en circulation.
+les véhicules automobiles et les remorques appartenant à l'Etat ;
 
-Chapitre II
-Art. 5
+b.
 
-Taxe sur les véhicules automobiles
+les véhicules automobiles et les remorques des services de défense incendie et de secours ;
 
-Classification
+c.
 
-1 Les véhicules automobiles et les remorques soumis à la taxe sont classés conformément à
+les bateaux des sociétés de sauvetages, des services de défense incendie et de secours et ceux
+appartenant à l'Etat.
 
-l'ordonnance concernant les exigences techniques requises pour les véhicules routiers [G] .
+2 Peuvent être exonérés, sur demande écrite et motivée, d'au minimum 50% de la taxe :
+
+a.
+
+les véhicules automobiles et les remorques appartenant aux Communes, associations de communes
+vaudoises et établissements autonomes de droit public, affectés uniquement à des services gratuits
+d'utilité publique ;
+
+b.
+
+les voitures automobiles de transport légères appartenant à des personnes morales reconnues
+d'utilité publique par l'autorité fiscale compétente et affectées uniquement à des services d'utilité
+publique ;
+
+c.
+
+les voitures automobiles de transport légères appartenant aux personnes suivantes :
 
 2
 
-[G] Ordonnance du 19.06.1995 concernant les exigences techniques requises pour les véhicules
+d.
 
-routiers (RS 741.41)
+1.
 
+personnes qui ne peuvent se déplacer sur plus de quelques centaines de mètres qu'avec des
+moyens auxiliaires ou en étant accompagné de manière permanente ;
+
+2.
+
+personnes ayant à charge une personne répondant aux critères du chiffre 1, pour autant
+qu'elles emploient régulièrement le véhicule bénéficiant de l'exonération à son transport.
+
+les voitures automobiles de transport des entreprises au bénéfice d'une concession fédérale pour les
+services de transport public de voyageurs par automobiles, ainsi que les entreprises privées de
+services postaux de transport de voyageurs, utilisés exclusivement à ces fins.
+
+3 Le Conseil d'Etat peut exonérer de la taxe, pendant une durée déterminée, mais au maximum 24 mois,
+
+les voitures de tourisme légères à motorisation uniquement électrique.
+
+Art. 5
+
+Plaques interchangeables
+
+1 Lorsque deux ou plusieurs véhicules sont immatriculés en plaques interchangeables, conformément à
+
+l'ordonnance du 20 novembre 1959 sur l'assurance des véhicules (OAV)[D], la taxe est perçue pour le
+véhicule soumis à la taxe la plus élevée.
+[D] Ordonnance du 20.11.1959 sur l'assurance des véhicules, RS 741.31
+
+Chapitre II
 Art. 6
+
+Taxe sur les véhicules automobiles et les remorques
 
 Calcul
 
@@ -150,103 +190,417 @@ Calcul
 
 a.
 
-du poids total et de l'émission de CO2 pour les véhicules automobiles jusqu'à 3500 kilogrammes;
+du poids total en kilogramme (kg) et de la puissance en kilowatt (kW) pour les voitures automobiles
+de transport légères (jusqu'à 3'500 kg) ;
 
 b.
 
-du poids total pour les véhicules automobiles excédant 3500 kilogrammes et les remorques;
+du poids total en kilogramme (kg) pour les voitures automobiles de transport lourdes (excédant
+3'500 kg), les voitures automobiles de travail et les remorques ;
 
 c.
 
-de la cylindrée pour les motocycles;
+du poids à vide en kilogramme (kg) pour les tracteurs à sellette lourds ;
 
 d.
 
-de la puissance en watts pour les véhicules mus par des moteurs électriques.
+de la cylindrée en centimètre cube (cm3) pour les motocycles.
 
-Art. 7
+2 Le poids total en kilogramme, fixé à l'alinéa 1, lettre a, est réduit de 25% pour les voitures automobiles
 
-Rabais écologique
-
-1 Le Conseil d'Etat fixe un rabais d'incitation à la réduction d'émissions nocives sur la taxe des
-
-véhicules automobiles d'un poids total jusqu'à 3500 kilogrammes [F] .
-
-2 Il peut réduire la taxe des véhicules automobiles lourds de transport de personnes et de
-
-marchandises soumis à la redevance sur le trafic des poids lourds liée aux prestations conformément
-aux catégories définies par l'ordonnance sur la redevance sur le trafic des poids lourds [H] .
-[F] Règlement du 21.12.2005 fixant la taxe des véhicules automobiles et des bateaux (BLV
-
-741.11.1)
-[H] Ordonnance du 06.03.2000 concernant une redevance sur le trafic des poids lourds liée aux
-
-prestations (RS 641.811)
-
-Art. 8
-
-Taxe sur les cyclomoteurs
-
-1 La taxe sur les cyclomoteurs est au forfait et indivisible.
-
-Chapitre III
-Art. 9
-
-Taxe sur les bateaux
-
-Définition et calcul
-
-1 La taxe sur les bateaux est indivisible, elle est uniquement restituée lorsqu'un bateau quitte le canton
-
-ou est détruit, dès le jour de la restitution du permis de navigation.
-2 La taxe est calculée en fonction :
+de transport légères à motorisation uniquement électrique.
+3 La taxe est fixée de façon forfaitaire pour :
 
 a.
 
-la longueur hors tout pour tous les bateaux. Pour les bateaux multicoques, la taxe est majorée de
-50%;
+les cyclomoteurs et cyclomoteurs électriques ;
 
 b.
 
-de la puissance en kilowatts pour les bateaux munis d'un moteur.
+les motocycles électriques ;
 
-3 Pour les chalands, la taxe est calculée uniquement selon la charge utile.
-4 Un forfait est appliqué pour les bateaux à rame et les embarcations de travail sans moteur.
+c.
+
+les monoaxes;
+
+d.
+
+les véhicules automobiles et les remorques agricoles ;
+
+e.
+
+les voitures automobiles de travail légères ou lourdes à motorisation uniquement électrique ;
+
+f.
+
+les plaques professionnelles.
 
 3
+
+Art. 7
+
+Rabais et majoration
+
+1 Le Conseil d'Etat peut fixer des rabais sur la taxe annuelle des voitures automobiles de transport d'un
+
+poids total jusqu'à 3'500 kg, pour encourager l'emploi de véhicules provoquant moins d'émissions
+nocives. Ces rabais sont fondés sur les émissions de grammes de CO2 par kilomètre et tiennent
+compte de l'évolution de la technologie et des objectifs de la Confédération. Ces rabais sont fixés à
+90% au maximum.
+
+2 Dans le but de réduire les émissions de CO2 liées au trafic routier, il peut majorer la taxe annuelle des
+
+voitures automobiles de transport d'un poids total jusqu'à 3'500 kg en fonction des émissions de
+grammes de CO2 par kilomètre. Ces majorations sont de 50% au maximum. Elles sont destinées à
+favoriser les formes de mobilité à faibles émissions de CO2 telles que la mobilité électrique ou la
+mobilité partagée.
+
+3 Il peut fixer des rabais pour la taxe des voitures automobiles lourdes de transport pour encourager
+
+l'emploi de véhicules provoquant moins d'émissions nocives. Ces rabais sont fondés sur les normes
+EURO et tiennent compte de l'évolution de la technologie. Ces rabais sont de 50% au maximum.
+4 Il peut fixer des rabais pour les voitures automobiles lourdes de transport de personnes et de
+
+marchandises à motorisation uniquement électrique. Ces rabais sont de 90% au maximum.
+
+Chapitre III
+Art. 8
+
+Taxe sur les bateaux
+
+Calcul
+
+1 La taxe des bateaux est calculée en fonction :
+
+a.
+
+de la longueur hors tout en mètres. Pour les bateaux multicoques, ce montant est majoré de 50% ;
+
+b.
+
+de la puissance en kilowatts des moteurs dont ils sont équipés. Pour les moteurs couplés, la
+puissance est additionnée. Pour les moteurs non couplés, la puissance la plus élevée est prise en
+compte.
+
+2 La taxe des chalands est fixée en fonction de la charge utile.
+3 La taxe est au forfait pour :
+
+a.
+
+les bateaux à rames, les pédalos et les embarcations de travail sans moteur ;
+
+b.
+
+les bateaux des pêcheurs professionnels ;
+
+c.
+
+les plaques professionnelles.
+
+Art. 9
+
+Rabais
+
+1 Le Conseil d'Etat fixe des rabais sur la taxe des bateaux à motorisation uniquement électrique. Ces
+
+rabais sont de 90% au maximum.
+
+4
 
 Chapitre IV
 Art. 10
 
-Dispositions finales
+Affectation de la majoration (art. 7 al. 2)
 
-Disposition transitoire
+Soutien à la mobilité électrique
 
-1 L'échéance de paiement de la taxe pour l'année 2006 est fixée au 31 janvier 2006.
-2 Le Conseil d'Etat effectue le calcul de la taxe, conformément à l'article 6, en fonction du poids total et
+1 Dans le but de réduire les émissions de CO2 liées au trafic routier, le Service peut octroyer une aide
 
-de la puissance en kilowatts tant qu'il ne dispose pas du taux d'émission de CO2 pour le 90% du parc
-des véhicules automobiles.
+individuelle à l'achat d'une voiture automobile de transport légère, d'un motocycle, à motorisation
+électrique (batteries ou hydrogène), financée par tout ou partie de la majoration prévue à l'article 7,
+alinéa 2.
+2 Cette aide prend la forme d'un montant forfaitaire unique.
+
+3 Une aide individuelle à l'achat d'un cyclomoteur doté d'un système de propulsion électrique et d'une
+
+éventuelle assistance au pédalage jusqu'à 45 km/h conformes à l'article 18, lettre a, chiffre 2 OETV
+peut également être accordée par le Conseil d'Etat.
+
+4 Ses bénéficiaires sont les personnes physiques ou morales qui immatriculent un des véhicules qui
+
+figurent aux alinéas 1, 2 et 3 dans le canton de Vaud pendant une durée prévue dans le règlement.
+
+5 Le Service est l'autorité compétente pour l'octroi, le suivi et le contrôle des aides. A cette fin, il peut
+
+requérir toute information ou tous documents utiles auprès des requérants et des bénéficiaires.
+6 Au surplus, le Conseil d'Etat fixe la procédure d'octroi, les montants accordés, la durée
+
+d'immatriculation dans le canton de Vaud à respecter et les conséquences qu'entraîne une violation de
+cette obligation.
+7 Le Conseil d'Etat peut également utiliser tout ou partie de la majoration pour soutenir notamment
+
+l'installation de bornes de recharges électriques et/ou de colonnes à hydrogène. Il fixe les conditions et
+procédure d'octroi et les montants accordés.
+8 Le service en charge de l'énergie est l'autorité compétente pour l'octroi, le suivi et le contrôle de ces
+
+mesures de soutien à l'installation de bornes de recharges électriques.
+
+9 Le financement de ces différentes mesures de soutien à la mobilité électrique est assuré par un
+
+décret d'investissement qui sera présenté dès l'entrée en vigueur de la loi.
 
 Art. 11
 
+Soutien à d'autres mesures visant à réduire les émissions de CO2
+
+1 Le Conseil d'Etat peut aussi affecter tout ou partie de la majoration à d'autres projets en rapport avec
+
+la réduction des émissions de CO2 liées à la mobilité, notamment à la promotion de la mobilité
+partagée (installation de places de mobilité partagée, etc.).
+
+2 Il fixe les mesures concernées, les conditions et procédure d'octroi et les montants accordés.
+3 Le service en charge de la mobilité est l'autorité compétente pour l'octroi, le suivi et le contrôle de ces
+
+aides.
+
+4 Le financement de ces mesures est assuré par un décret d'investissement qui sera présenté dès
+
+l'entrée en vigueur de la loi.
+
+5
+
+Chapitre V
+Art. 12
+
+Dispositions finales
+
 Abrogation
 
-1 La loi sur la taxe des véhicules automobiles, des cyclomoteurs et des bateaux du 10 novembre 1976
+1 La loi du 1er novembre 2005 sur la taxe des véhicules automobiles et des bateaux est abrogée.
 
-est abrogée.
-
-Art. 12
+Art. 13
 
 Entrée en vigueur
 
-1 Sous réserve des dispositions constitutionnelles, la présente loi est applicable pour la taxe exigée à
+1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
 
-partir du 1er janvier 2006.
-
-2 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
+l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-4
+Annexes
+1. Barèmes fixant le montant de la taxe pour chaque genre de véhicule
+
+6
+
+Barèmes fixant le
+montant de la taxe pour
+chaque genre de
+véhicule
+
+Barèmes fixant le montant de la taxe pour chaque genre de véhicule
+(Article 2, alinéa 7, article 6 et article 8)
+Les genres de véhicules sont déterminés par l’ordonnance du 19 juin 1995 concernant les exigences techniques requises
+pour les véhicules routiers (OETV ; RS 741.41)
+
+BARÈMES POUR LES VEHICULES AUTOMOBILES
+A. Voitures automobiles de transports légères (jusqu’à 3'500 kg)
+1. Voiture de tourisme, voitures automobiles légères, minibus
+a. Taxe selon le poids :
+Jusqu’à 2'500 kg, par kg
+Pour chaque kilo supplémentaire
+b. Taxe selon la puissance :
+Jusqu’à 100 kW, par kW
+Pour chaque kW supplémentaire
+2. Voiture de livraison, tracteurs, tracteurs à sellette, chariots à moteur
+a. Taxe selon le poids :
+Jusqu’à 2'500 kg, par kg
+Pour chaque kilo supplémentaire
+b. Taxe selon la puissance :
+Jusqu’à 120 kW, par kW
+Pour chaque kW supplémentaire
+B. Voitures automobiles de transports lourdes (plus de 3'500 kg)
+1. Voitures automobiles de transports lourdes, à l’exception des tracteurs à sellette
+Taxe selon le poids total :
+Jusqu’à 4’000 kg
+Pour chaque tranche de 1’000 kg supplémentaire
+
+C.
+
+Francs suisses
+(fr.)
+
+0.15
+0.30
+1.60
+4.00
+
+0.10
+0.20
+0.50
+2.00
+
+450.00
+78.00
+
+2. Tracteurs à sellette lourds
+Taxe selon le poids à vide :
+Jusqu’à 4’000 kg
+Pour chaque tranche de 1’000 kg supplémentaire
+
+450.00
+78.00
+
+Voitures automobiles de travail légères (jusqu’à 3'500 kg) ou lourdes (plus de 3'500 kg)
+1. Voitures automobiles de travail légères ou lourdes, à l’exception des véhicules à
+motorisation uniquement électrique
+Taxe selon le poids
+Jusqu’à 4'000 kg
+Pour chaque tranche de 1'000 kg supplémentaire
+
+66.00
+7.00
+
+2. Voitures automobiles de travail légères ou lourdes à motorisation uniquement
+électrique
+Taxe au forfait
+
+25.00
+
+D. Motocycles et véhicules qui leur sont assimilables (quadricycles, tricycles)
+a. Taxe selon la cylindrée
+Jusqu’à 50 cm3
+De 51 cm3 à 100 cm3
+Pour chaque tranche de 100 cm3 supplémentaire
+b. Motocycles et véhicules assimilables électriques
+
+65.00
+87.00
+22.00
+13.00
+1
+
+E. Cyclomoteurs
+Taxe au forfait :
+a. Cyclomoteurs
+b. Cyclomoteurs électriques
+
+20.00
+9.00
+
+F. Véhicules automobiles agricoles
+Taxe au forfait :
+a. Tracteurs
+b. Chariots à moteur
+c. Chariots de travail
+d. Monoaxes
+e. Véhicules automobiles agricoles à motorisation uniquement électrique
+
+50.00
+50.00
+50.00
+50.00
+25.00
+
+G. Monoaxes
+Taxe au forfait :
+
+87.00
+
+BARÈMES POUR LES REMORQUES
+H.
+
+I.
+
+Remorques de transports
+Taxe selon le poids :
+Jusqu’à 1’000 kg
+De 1’001 à 4’000 kg
+De 4’001 à 8’000 kg
+De 8’001 à 16'000 kg
+De 16'001 à 32'000 kg
+De 32'001 à 64'000 kg
+Dès 64'001 kg
+
+50.00
+100.00
+387.00
+452.00
+517.00
+646.00
+904.00
+
+Remorques de travail
+Taxe selon le poids
+Jusqu’à 2’000 kg
+De 2’001 à 4’000 kg
+De 4’001 à 8’000 kg
+De 8’001 à 16'000 kg
+De 16'001 à 32'000 kg
+De 32'001 à 64'000 kg
+Dès 64'001 kg
+
+56.00
+61.00
+66.00
+72.00
+78.00
+95.00
+110.00
+
+J. Remorques agricoles
+Taxe au forfait :
+
+51.00
+
+BARÈMES POUR LES BATEAUX
+K. Bateaux à voiles, bateaux à voiles équipés d’un moteur et bateaux à moteur
+a. Taxe selon la longueur :
+Jusqu’à 5 m
+Pour chaque décimètre (0,1 m) supplémentaire
+b. Taxe selon la puissance, des moteurs dont les bateaux sont équipés :
+Jusqu’à 6 kW
+Pour chaque kW supplémentaire, jusqu’à 200 kW
+Pour chaque kW supplémentaire dès 201 kW
+
+35.00
+2.00
+30.00
+4.00
+8.00
+
+2
+
+L. Chalands
+Taxe selon la charge utile :
+Jusqu’à 10 tonnes
+Pour chaque tonne supplémentaire
+
+61.00
+1.00
+
+M. Autres bateaux
+Taxe au forfait :
+a. Bateaux à rames et pédalos
+b. Embarcations de travail sans moteur
+c. Bateaux de pêcheurs professionnels
+
+25.00
+49.00
+50.00
+
+BARÈMES POUR LES PLAQUES PROFESSIONNELLES
+N. Plaques professionnelles
+Taxe au forfait :
+a. Motocycles de tous genres
+b. Véhicules automobiles légères et lourdes de tous genres
+c. Véhicules automobiles agricoles de tous genres
+d. Remorques de tous genres
+e. Bateaux de tous genres
+
+218.00
+655.00
+205.00
+364.00
+146.00
+
+3
