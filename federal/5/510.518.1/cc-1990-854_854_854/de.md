@@ -4,8 +4,8 @@ sr: "510.518.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/854_854_854"
 title: "Verordnung vom 2. Mai 1990 über den Schutz militärischer Anlagen (Anlageschutzverordnung)"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20050701/de/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20050701-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den Schutz militärischer Anlagen
 
 (Anlageschutzverordnung)
 
-vom 2. Mai 1990 (Stand am 1. Juli 2005)
+vom 2. Mai 1990 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -127,7 +127,7 @@ Der Waffengebrauch richtet sich nach der Verordnung vom 26. Oktober 1994[^9] üb
 
 ###### Art. 8 Amtliche Vermessung von Anlagen
 
-<sup>1</sup> Die amtlichen Grundbuchvermessungen (Neuvermessungen und Nachführungen) erfassen die Eigentumsgrenzen der Grundstücke des Bundes, sowie die sich darauf befindenden allgemein wahrnehmbaren militärischen Anlagen. Als Grundeigentümerin/Baurechtsnehmerin ist die Schweizerische Eidgenossenschaft aufzuführen. Nicht wahrnehmbare Anlagen oder Teile davon dürfen in den Vermessungsakten nicht dargestellt werden. Dieses Verbot gilt auch für die Bearbeitung mittels elektronischer Datenverarbeitung.
+<sup>1</sup> Die amtliche Vermessung erfasst die allgemein wahrnehmbaren militärischen Anlagen oder Anlagenteile. Als Grundeigentümerin oder Baurechtsnehmerin ist die Schweizerische Eidgenossenschaft aufzuführen. Nicht wahrnehmbare Anlagen oder Anlagenteile dürfen in den Bestandteilen der amtlichen Vermessung weder erfasst noch dargestellt werden.[^10]
 
 <sup>2</sup> Angaben über den Zweck militärischer Anlagen dürfen weder erfasst noch weitergegeben werden.
 
@@ -139,14 +139,14 @@ Der Waffengebrauch richtet sich nach der Verordnung vom 26. Oktober 1994[^9] üb
 
 <sup>1</sup>
 
-Die Kantone und Gemeinden melden dem Generalsekretariat des VBS[^10] oder der von dieser bezeichneten Dienststelle ihre raumwirksamen Tätigkeiten und die entsprechenden Planungen im Bereich militärischer Anlagen. Sie unterbreiten dieser Stelle insbesondere:
+Die Kantone und Gemeinden melden dem Generalsekretariat des VBS[^11] oder der von dieser bezeichneten Dienststelle ihre raumwirksamen Tätigkeiten und die entsprechenden Planungen im Bereich militärischer Anlagen. Sie unterbreiten dieser Stelle insbesondere:
 
 - a. 60 Tage vor der ersten öffentlichen Auflage kantonale Richtpläne und kommunale Nutzungspläne sowie weitere öffentliche Planungen wie Leitungs- und Gewässerschutzkataster, Pläne über die Ver- und Entsorgung, Pläne für Schutz- und Jagdbanngebiete;
-- b. vor deren Bewilligung: Bau- und Ausnahmegesuche nach den Artikeln 22 und 24 des Raumplanungsgesetzes vom 22. Juni 1979[^11], sowie Gesuche um Konzessionen, Subventionen, Rodungen und Niederhalteservitude.
+- b. vor deren Bewilligung: Bau- und Ausnahmegesuche nach den Artikeln 22 und 24 des Raumplanungsgesetzes vom 22. Juni 1979[^12], sowie Gesuche um Konzessionen, Subventionen, Rodungen und Niederhalteservitude.
 
 <sup>2</sup>
 
-Die Kantone und Gemeinden melden der armasuisse im VBS[^12] alle Um- und Neubauten im Bereich militärischer Anlagen an:
+Die Kantone und Gemeinden melden der armasuisse im VBS[^13] alle Um- und Neubauten im Bereich militärischer Anlagen an:
 
 - a. Autobahnen und Autostrassen;
 - b. Kantons- und Gemeindestrassen;
@@ -167,7 +167,7 @@ Der Chef der Armee bezeichnet die einzelnen militärischen Anlagen nach Artikel 
 
 ###### Art. 12 Organisation des Schutzes
 
-Der Chef der Armee erlässt Weisungen zum Schutz der militärischen Anlagen und überwacht deren Einhaltung. Er bezeichnet eine Fachstelle[^13] für Sicherheitsfragen.
+Der Chef der Armee erlässt Weisungen zum Schutz der militärischen Anlagen und überwacht deren Einhaltung. Er bezeichnet eine Fachstelle[^14] für Sicherheitsfragen.
 
 ###### Art. 13 Vollzug
 
@@ -177,7 +177,7 @@ Der Chef der Armee erlässt Weisungen zum Schutz der militärischen Anlagen und 
 
 ###### Art. 14 Aufhebung bisherigen Rechts und Inkrafttreten
 
-<sup>1</sup> Der Bundesratsbeschluss vom 28. Dezember 1950[^14] über den Schutz militärischer Anlagen wird aufgehoben.
+<sup>1</sup> Der Bundesratsbeschluss vom 28. Dezember 1950[^15] über den Schutz militärischer Anlagen wird aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Januar 1991 in Kraft.
 
@@ -190,8 +190,9 @@ Der Chef der Armee erlässt Weisungen zum Schutz der militärischen Anlagen und 
 [^7]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347).
 [^8]: Fassung gemäss Art. 19 der V vom 26. Okt. 1994 über die Polizeibefugnisse der Armee, in Kraft seit 1. Jan. 1995 (AS 1995 40).
 [^9]: SR 510.32
-[^10]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347).
-[^11]: SR 700
-[^12]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347).
-[^13]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^14]: [AS 1950 1477, 1962 889]
+[^10]: Fassung gemäss Anhang Ziff. 5 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^11]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347).
+[^12]: SR 700
+[^13]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347).
+[^14]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 1. Juli 2005 (AS 2005 2347). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^15]: [AS 1950 1477, 1962 889]
