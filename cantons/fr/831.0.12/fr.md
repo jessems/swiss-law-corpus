@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.12"
 title: "Verordnung über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224240/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4398"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 831.0.12
 Ordonnance fixant les normes de calcul de l'aide matérielle
 de la loi sur l'aide sociale
-du 02.05.2006 (version entrée en vigueur le 01.01.2023)
+du 02.05.2006 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 22a de la loi du 14 novembre 1991 sur l'aide sociale (LASoc);
@@ -68,47 +68,47 @@ personne (arrondi)
 
 1 personne
 
-Fr. 997
+Fr. 1'015
 
 1,00
 
-Fr. 997
+Fr. 1'015
 
 2 personnes
 
-Fr. 1'525
+Fr. 1'554
 
 1,53
 
-Fr. 763
+Fr. 777
 
 3 personnes
 
-Fr. 1'854
+Fr. 1'887
 
 1,86
 
-Fr. 618
+Fr. 629
 
 4 personnes
 
-Fr. 2'134
+Fr. 2'172
 
 2,14
 
-Fr. 533
+Fr. 543
 
 5 personnes
 
-Fr. 2'413
+Fr. 2'455
 
 2,42
 
-Fr. 483
+Fr. 491
 
 par personne supplémentaire
 
-+ Fr. 202
++ Fr. 206
 
 Art. 3
 1
@@ -327,6 +327,8 @@ Art. 2 al. 1, Tableau,
 Art. 2 al. 1, Tableau,
 "par personne supplémentaire" / "Forfait
 par mois"
+Art. 2 al. 1, Tableau,
+"1 personne" / "Forfait par mois"
 
 14.11.2022
 
@@ -343,6 +345,8 @@ par mois"
 14.11.2022
 
 14.11.2022
+
+20.11.2023
 
 Type de
 modification
@@ -434,6 +438,12 @@ modifié
 
 2022_114
 
+modifié
+
+01.01.2024
+
+2023_101
+
 7
 
 2006_034
@@ -451,13 +461,12 @@ modifié
 831.0.12
 
 Aide sociale, calcul de l'aide matérielle – O
-Tableau des modifications – Par article
+Adoption
+
 Elément touché
-Acte
-Art. 2
-Art. 2
-Art. 2 al. 1, Tableau,
-"1 personne" / "Forfait par mois"
+
+20.11.2023
+
 Art. 2 al. 1, Tableau,
 "1 personne" / "Forfait par mois par personne (arrondi)"
 Art. 2 al. 1, Tableau,
@@ -479,13 +488,100 @@ Art. 2 al. 1, Tableau,
 Art. 2 al. 1, Tableau,
 "par personne supplémentaire" / "Forfait
 par mois"
-Art. 3
-Art. 4
-Art. 6
-Art. 10
-Art. 14
-Art. 15
-Art. 15
+
+20.11.2023
+20.11.2023
+
+20.11.2023
+20.11.2023
+
+20.11.2023
+20.11.2023
+
+20.11.2023
+20.11.2023
+
+20.11.2023
+
+Type de
+modification
+modifié
+
+Entrée en
+vigueur
+01.01.2024
+
+Source (ROF depuis 2002)
+
+modifié
+
+01.01.2024
+
+2023_101
+
+modifié
+
+01.01.2024
+
+2023_101
+
+modifié
+
+01.01.2024
+
+2023_101
+
+modifié
+
+01.01.2024
+
+2023_101
+
+modifié
+
+01.01.2024
+
+2023_101
+
+modifié
+
+01.01.2024
+
+2023_101
+
+modifié
+
+01.01.2024
+
+2023_101
+
+modifié
+
+01.01.2024
+
+2023_101
+
+modifié
+
+01.01.2024
+
+2023_101
+
+Source (ROF depuis 2002)
+
+2023_101
+
+2023_101
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 2
+Art. 2
+Art. 2 al. 1, Tableau,
+"1 personne" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"1 personne" / "Forfait par mois"
 
 Type de
 modification
@@ -495,9 +591,6 @@ modifié
 modifié
 
 Adoption
-
-Source (ROF depuis 2002)
-
 02.05.2006
 16.08.2011
 04.07.2016
@@ -512,11 +605,75 @@ vigueur
 
 modifié
 
+20.11.2023
+
+01.01.2024
+
+8
+
+2006_034
+2011_068
+2016_098
+2022_114
+
+831.0.12
+
+Aide sociale, calcul de l'aide matérielle – O
+Elément touché
+Art. 2 al. 1, Tableau,
+"1 personne" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"1 personne" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"2 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"2 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"2 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"2 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"3 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"3 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"3 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"3 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"4 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"4 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"4 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"4 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"5 personnes" / "Forfait par mois"
+Art. 2 al. 1, Tableau,
+"5 personnes" / "Forfait par mois"
+
+Type de
+modification
+modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
 14.11.2022
 
+Entrée en
+vigueur
 01.01.2023
 
-2022_114
+modifié
+
+20.11.2023
+
+01.01.2024
+
+2023_101
 
 modifié
 
@@ -528,19 +685,11 @@ modifié
 
 modifié
 
-14.11.2022
+20.11.2023
 
-01.01.2023
+01.01.2024
 
-2022_114
-
-modifié
-
-14.11.2022
-
-01.01.2023
-
-2022_114
+2023_101
 
 modifié
 
@@ -552,19 +701,11 @@ modifié
 
 modifié
 
-14.11.2022
+20.11.2023
 
-01.01.2023
+01.01.2024
 
-2022_114
-
-modifié
-
-14.11.2022
-
-01.01.2023
-
-2022_114
+2023_101
 
 modifié
 
@@ -576,11 +717,11 @@ modifié
 
 modifié
 
-14.11.2022
+20.11.2023
 
-01.01.2023
+01.01.2024
 
-2022_114
+2023_101
 
 modifié
 
@@ -589,6 +730,126 @@ modifié
 01.01.2023
 
 2022_114
+
+modifié
+
+20.11.2023
+
+01.01.2024
+
+2023_101
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+20.11.2023
+
+01.01.2024
+
+2023_101
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+20.11.2023
+
+01.01.2024
+
+2023_101
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+20.11.2023
+
+01.01.2024
+
+2023_101
+
+9
+
+2022_114
+
+831.0.12
+
+Aide sociale, calcul de l'aide matérielle – O
+Elément touché
+Art. 2 al. 1, Tableau,
+"5 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"5 personnes" / "Forfait par mois par personne (arrondi)"
+Art. 2 al. 1, Tableau,
+"par personne supplémentaire" / "Forfait
+par mois"
+Art. 2 al. 1, Tableau,
+"par personne supplémentaire" / "Forfait
+par mois"
+Art. 3
+Art. 4
+Art. 6
+Art. 10
+Art. 14
+Art. 15
+Art. 15
+
+Type de
+modification
+modifié
+
+Adoption
+
+Source (ROF depuis 2002)
+
+14.11.2022
+
+Entrée en
+vigueur
+01.01.2023
+
+modifié
+
+20.11.2023
+
+01.01.2024
+
+2023_101
+
+modifié
+
+14.11.2022
+
+01.01.2023
+
+2022_114
+
+modifié
+
+20.11.2023
+
+01.01.2024
+
+2023_101
 
 modifié
 modifié
@@ -622,9 +883,6 @@ modifié
 2006_034
 2013_067
 
-8
+10
 
-2006_034
-2011_068
-2016_098
 2022_114
