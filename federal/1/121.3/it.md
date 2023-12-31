@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/497"
 title: "Ordinanza del 16 agosto 2017 concernente la vigilanza sulle attività informative (OVAIn)"
 short: "OVAIn"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2017-497-20211201-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-497-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la vigilanza sulle attività informative
 
 (OVAIn)
 
-del 16 agosto 2017 (Stato 1° dicembre 2021)
+del 16 agosto 2017 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -98,12 +98,12 @@ L’AVI-AIn presenta ogni anno, tramite il Dipartimento federale della difesa, d
 
 Per l’esercizio del suo mandato di controllo l’ACI può, in particolare, svolgere le seguenti attività:
 
-- a. verificare la legalità dei mandati di esplorazione radio che il SIC e il SIEs assegnano al Centro operazioni elettroniche (COE);
+- a.[^4] verificare la legalità dei mandati di esplorazione radio che il SIC e il SIEs assegnano al Servizio delle attività ciber ed elettromagnetiche (ACE);
 - b. esaminare le domande di esplorazione dei segnali via cavo, le decisioni sulle autorizzazioni e sui nullaosta nonché i mandati di esplorazione dei segnali via cavo;
-- c. esaminare i documenti del COE sulla pianificazione, la realizzazione e l’utilità dell’esplorazione radio e dell’esplorazione dei segnali via cavo;
+- c.[^5] esaminare i documenti dell’ACE sulla pianificazione, la realizzazione e l’utilità dell’esplorazione radio e dell’esplorazione dei segnali via cavo;
 - d. verificare i risultati dell’esplorazione radio e dell’esplorazione dei segnali via cavo mediante controlli a campione;
-- e. esaminare le procedure, i dati e i sistemi del COE, che può farsi documentare separatamente secondo le proprie istruzioni;
-- f. interrogare oralmente o per scritto i collaboratori del SIC, del SIEs e del COE.
+- e.[^6] esaminare le procedure, i dati e i sistemi dell’ACE, che può farsi documentare separatamente secondo le proprie istruzioni;
+- f.[^7] interrogare oralmente o per scritto i collaboratori del SIC, del SIEs e dell’ACE.
 
 <sup>2</sup> Controlla di regola ogni anno i mandati di esplorazione radio. Controlla l’esecuzione dei mandati di esplorazione dei segnali via cavo entro sei mesi dall’inizio dell’esplorazione. Se l’esecuzione di un mandato di esplorazione dei segnali via cavo dura più di sei mesi, effettua un controllo dell’esecuzione almeno una volta all’anno.
 
@@ -161,7 +161,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 ###### Art. 16 Disposizione transitoria
 
-I membri dell’ACI nominati secondo le disposizioni dell’ordinanza del 17 ottobre 2012[^4] sulla condotta della guerra elettronica e sull’esplorazione radio restano in funzione fino alla scadenza della durata ordinaria del loro mandato.
+I membri dell’ACI nominati secondo le disposizioni dell’ordinanza del 17 ottobre 2012[^8] sulla condotta della guerra elettronica e sull’esplorazione radio restano in funzione fino alla scadenza della durata ordinaria del loro mandato.
 
 ###### Art. 17 Entrata in vigore
 
@@ -175,10 +175,14 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^5]
+...[^9]
 
 [^1]: RS 121
 [^2]: RS 510.10
 [^3]: Abrogato dal n. II 1 dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
-[^4]: RS 510.292
-[^5]: Le mod. possono essere consultate alla RU 2017 4231.
+[^4]: Nuovo testo giusta il n. II 2 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^5]: Nuovo testo giusta il n. II 2 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^6]: Nuovo testo giusta il n. II 2 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^7]: Nuovo testo giusta il n. II 2 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^8]: RS 510.292
+[^9]: Le mod. possono essere consultate alla RU 2017 4231.
