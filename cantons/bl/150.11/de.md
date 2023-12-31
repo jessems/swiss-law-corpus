@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231282/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. August 2023)
+Vom 19. Dezember 2000 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5, § 6 Bst. b, c und e, § 13 Abs. 2, § 16 Abs. 2, § 19 Abs. 4,
 § 41 Abs. 4 und § 42 Abs. 3 des Gesetzes vom 25. September 19971) über die
@@ -214,8 +214,7 @@ b.
 nach Ablauf der Probezeit in der Regel jährlich.
 1bis
 Mit dem unterrichtenden Personal finden die Mitarbeitendengespräche nach
-den betrieblichen Möglichkeiten grundsätzlich jährlich, mindestens aber
-alle 3 Jahre statt. Kann kein Mitarbeitendengespräch durchgeführt werden, erfolgt zumindest die Mitarbeitendenbeurteilung. Das Nähere regeln die Richtlinien. *
+den betrieblichen Möglichkeiten grundsätzlich jährlich, mindestens aber alle 3 Jahre statt. Kann kein Mitarbeitendengespräch durchgeführt werden, erfolgt zumindest die Mitarbeitendenbeurteilung. Das Nähere regeln die Richtlinien. *
 1ter
 Die Richtlinien regeln die Fälle, in denen keine jährliche Mitarbeitendenbeurteilung erfolgt. *
 2
@@ -338,12 +337,7 @@ beruflichen und ausserberuflichen Erfahrungsanteils sind verbindlich.
 Das Lohnband ermittelt sich aus der für die Stelle zutreffenden Modellumschreibung bzw. Richtposition. *
 4
 Die Modellumschreibung bzw. Richtposition ist dann zutreffend, wenn die
-Stellenanforderungen
-die
-Anforderungen
-aller
-tiefer
-eingereihten Modellumschreibungen niveaumässig überschreiten und mit den Anforderungen der entsprechenden Modellumschreibungen übereinstimmen. *
+Stellenanforderungen die Anforderungen aller tiefer eingereihten Modellumschreibungen niveaumässig überschreiten und mit den Anforderungen der entsprechenden Modellumschreibungen übereinstimmen. *
 5
 Für die Ermittlung der Anforderungen aus dem Stelleninhalt wird auf die tatsächlich wahrgenommenen Aufgaben abgestellt, die zum langfristigen Stellenauftrag zählen und einen massgeblichen Anteil an der Gesamtaufgabe ausmachen. *
 § 23
@@ -502,14 +496,7 @@ erfahren haben, überprüft die Anstellungsbehörde, beim unterrichtenden Person
 2
 Auf Antrag der Anstellungsbehörde überprüft das Personalamt die Einreihung
 einer neuen oder geänderten Funktion und erstellt einen schriftlichen Bericht.
-Grundlage
-hierzu
-sind
-mindestens
-der
-Einreihungsplan,
-die
-Modellumschreibungen und der Fragebogen zur Stellenanalyse. *
+Grundlage hierzu sind mindestens der Einreihungsplan, die Modellumschreibungen und der Fragebogen zur Stellenanalyse. *
 3
 Der Bericht des Personalamtes hat einen begründeten Einreihungsentscheid
 zu enthalten.
@@ -611,6 +598,10 @@ oder zukünftigen Tätigkeitsbereichen unabhängig vom Beschäftigungsgrad
 Ausübung ihrer Funktion erforderlichen Fähigkeiten und Fertigkeiten verfügen. *
 3
 Die Mitarbeitenden tragen gemeinsam mit ihren Vorgesetzten die Verantwortung für ihre berufliche und persönliche Entwicklung. *
+3bis
+Im Rahmen der Gleichstellung von Menschen mit Behinderungen bietet das
+Personalamt geeignete Seminarangebote und Schulungen für Mitarbeitende
+und Führungskräfte sowie individuelle Coachings an. *
 4
 Spezielle Regelungen für die Lehrpersonen, die Gerichte, die Staatsanwaltschaft, die Jugendanwaltschaft und die Polizei bleiben vorbehalten. *
 § 35
@@ -618,17 +609,18 @@ Definitionen
 1
 Personalentwicklung umfasst die Vermittlung und Aneignung von Wissen, Fähigkeiten und Fertigkeiten, die zur Ausübung der bisherigen oder zur Ausübung einer neuen, veränderten oder qualifizierteren Funktion oder Tätigkeit
 notwendig sind. *
-2
-…*
-3
-…*
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
 13
+2
+3
 
 150.11
+
+…*
+…*
 
 § 36
 Personalentwicklungsmassnahmen *
@@ -663,10 +655,6 @@ Die Auswahl und Zuteilung der Teilnehmerinnen und Teilnehmer wird vom
 Personalamt in Zusammenarbeit mit den Anstellungsbehörden vorgenommen. *
 4
 Das Personalamt verwaltet das Budget der von ihr bereitgestellten Personalentwicklungsmassnahmen und verrechnet die anfallenden Kosten den Anstellungsbehörden entsprechend den Anmeldezahlen weiter. *
-§ 37a * Personalentwicklungsmassnahmen der Anstellungsbehörden
-1
-Die Anstellungsbehörden können weitere bedarfsgerechte Personalentwicklungsmassnahmen bereitstellen, welche Führungskräfte und Mitarbeitende in
-ihrer beruflichen oder persönlichen Entwicklung fördern.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -676,6 +664,11 @@ GS 33.1471
 
 14
 
+§ 37a * Personalentwicklungsmassnahmen der Anstellungsbehörden
+1
+Die Anstellungsbehörden können weitere bedarfsgerechte Personalentwicklungsmassnahmen bereitstellen, welche Führungskräfte und Mitarbeitende in
+ihrer beruflichen oder persönlichen Entwicklung fördern.
+2
 Die Personalentwicklungsmassnahmen der Anstellungsbehörden umfassen
 insbesondere:
 a.
@@ -696,8 +689,6 @@ Die Auswahl und Zuteilung der Teilnehmerinnen und Teilnehmer wird von
 den Anstellungsbehörden vorgenommen.
 4
 Die Anstellungsbehörden, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, budgetieren die Kosten der von ihnen bereitgestellten Personalentwicklungsmassnahmen.
-2
-
 § 38
 1
 …*
@@ -722,10 +713,7 @@ Die Verpflichtung der Lehrpersonen aller Schulstufen zur Personalentwicklung wä
 5
 Der Kanton trägt die Kosten für die von ihm angeordneten Personalentwicklungsmassnahmen der Mitarbeitenden sowie der Inhaberinnen und Inhaber
 kantonaler Nebenämter. *
-§ 40
-Nicht angeordnete Personalentwicklungsmassnahmen *
-1
-Der Kanton kann nicht angeordnete Personalentwicklungsmassnahmen unterstützen, indem er Arbeitszeit zur Verfügung stellt und/oder finanzielle Beiträge an die Kosten leistet. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -734,6 +722,11 @@ GS 33.1471
 
 150.11
 
+§ 40
+Nicht angeordnete Personalentwicklungsmassnahmen *
+1
+Der Kanton kann nicht angeordnete Personalentwicklungsmassnahmen unterstützen, indem er Arbeitszeit zur Verfügung stellt und/oder finanzielle Beiträge an die Kosten leistet. *
+2
 Ganz oder teilweise übernommen werden können insbesondere: *
 a. * Kursgeld und Prüfungsgebühren;
 b. * Anzahl Kurstage und/oder Zeit für E-Learning oder Blended Learning;
@@ -745,8 +738,6 @@ und Umfang der Unterstützung. *
 4
 Massgebend für die Unterstützung sind das Interesse und der Nutzen des
 Arbeitgebers an der Teilnahme der Mitarbeitenden an der Personalentwicklungsmassnahme. *
-2
-
 § 41
 Inhaberinnen und Inhaber kantonaler Nebenämter
 1
@@ -764,7 +755,7 @@ teilzunehmen, wenn diese angeordnet sind oder wenn diese nicht angeordnet
 sind und der Kanton sie mit Geld und/oder Zeit unterstützt. *
 2
 Mitarbeiterinnen und Mitarbeiter, die dem Besuch angeordneter Personalentwicklungsmassnahmen teilweise oder vollumfänglich ohne sachlichen Grund,
-wie ärztlich bestätigte Krankheit oder Unfall fern bleiben, haben einen ange messenen Anteil der entstandenen Kosten zurückzuerstatten. *
+wie ärztlich bestätigte Krankheit oder Unfall fern bleiben, haben einen angemessenen Anteil der entstandenen Kosten zurückzuerstatten. *
 3
 Mitarbeiterinnen und Mitarbeiter, die dem Besuch nicht angeordneter Personalentwicklungsmassnahmen teilweise oder vollumfänglich ohne sachlichen
 Grund fernbleiben, haben im Falle eines teilweisen Fernbleibens einen angemessenen Anteil der entstandenen Kosten, im Falle des vollumfänglichen
@@ -774,10 +765,7 @@ Mitarbeiterinnen und Mitarbeiter, die eine nicht angeordnete, vom Arbeitgeber
 mit weniger als CHF 7‘000.– unterstützte Personalentwicklungsmassnahme
 ohne sachlichen Grund definitiv nicht bestehen, haben einen angemessenen
 Anteil der entstandenen Kosten zurückzuerstatten. *
-§ 43 *
-Erfolgskontrolle
-1
-Die Anstellungsbehörden, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, können während oder nach Personalentwicklungsmassnahmen Erfolgskontrollen durchführen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -786,6 +774,10 @@ GS 33.1471
 
 150.11
 
+§ 43 *
+Erfolgskontrolle
+1
+Die Anstellungsbehörden, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, können während oder nach Personalentwicklungsmassnahmen Erfolgskontrollen durchführen. *
 § 44 *
 Verpflichtung bei nicht angeordneter Weiterbildung *
 1
@@ -826,16 +818,6 @@ h. ab der letzten Prüfung oder bei fehlender Prüfung ab dem letzten Kurstag
 der Weiterbildung.
 4
 Weiterbildungen, die aus mehreren Modulen bestehen, gelten als 1 Weiterbildung.
-§ 44b * Rückzahlungsverpflichtung
-1
-Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
-Auflösung des Arbeitsverhältnisses durch die Anstellungsbehörde aus Gründen, die bei der Mitarbeiterin oder dem Mitarbeiter liegen, wie insbesondere
-gemäss § 19 Abs. 3 Bst. c, d und e oder § 20 des Personalgesetzes5) bewirken
-eine Rückzahlungspflicht, wenn es sich nicht um einen direkten kantonsinternen Wechsel handelt.
-2
-Der rückzahlbare Betrag ermittelt sich aus dem gesamten Unterstützungsbetrag, welcher für die Weiterbildung zur Verfügung gestellt worden ist, abzüglich
-eines allfälligen pro-rata-Anteils für jeden abgeschlossenen Monat der Verpflichtungszeit.
-5) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -845,10 +827,18 @@ GS 33.1471
 
 150.11
 
+§ 44b * Rückzahlungsverpflichtung
+1
+Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
+Auflösung des Arbeitsverhältnisses durch die Anstellungsbehörde aus Gründen, die bei der Mitarbeiterin oder dem Mitarbeiter liegen, wie insbesondere
+gemäss § 19 Abs. 3 Bst. c, d und e oder § 20 des Personalgesetzes5) bewirken
+eine Rückzahlungspflicht, wenn es sich nicht um einen direkten kantonsinternen Wechsel handelt.
+2
+Der rückzahlbare Betrag ermittelt sich aus dem gesamten Unterstützungsbetrag, welcher für die Weiterbildung zur Verfügung gestellt worden ist, abzüglich
+eines allfälligen pro-rata-Anteils für jeden abgeschlossenen Monat der Verpflichtungszeit.
+3
 In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die
 Bildungs-,Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.
-3
-
 § 44c * Weiterbildungsvereinbarung
 1
 Die Arbeits- und Rückzahlungsverpflichtung ist mittels einer vom Personalamt
@@ -877,7 +867,16 @@ zuständig. *
 Bezug der Ferien
 1
 Mindestens 10 Arbeitstage der jährlich zustehenden Ferien sind zusammenhängend zu beziehen.
-2
+5) SGS 150
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+18
+
+150.11
+
 Ferien sind im laufenden Kalenderjahr zu beziehen. Ein allfälliger Restferienanspruch ist in der Regel innerhalb des 1. Quartals des Folgejahres zu beziehen. Über Ausnahmen entscheidet die Anstellungsbehörde.
 3
 Die Ferientage sind vor Beendigung des Arbeitsverhältnisses zu beziehen.
@@ -889,13 +888,7 @@ Haben Mitarbeiterinnen und Mitarbeiter mehr Ferien bezogen, als ihnen zustehen, 
 Kürzung des Ferienanspruchs im folgenden Kalenderjahr.
 6
 Die Anstellungsbehörde kontrolliert den Ferienbezug.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-18
-
-150.11
+2
 
 4 Bezahlter und unbezahlter Urlaub
 4.1 Allgemeines
@@ -917,9 +910,7 @@ Hochzeit:
 eigene Hochzeit (inkl. Wohnungsbezug): 3 Arbeitstage;
 2.
 Hochzeiten in eigener Familie: 1 Arbeitstag;
-bis *
-a.
-Eintragung der Partnerschaft:
+a.bis * Eintragung der Partnerschaft:
 1.
 Eintragung der eigenen Partnerschaft (inkl. Wohnungsbezug): 3
 Arbeitstage;
@@ -930,9 +921,20 @@ c. * private Absenzen:
 1. * für die notwendige Betreuung von Familienangehörigen oder von im
 gleichen Haushalt lebenden Personen: maximal 5 Arbeitstage pro
 Fall, maximal aber 10 Arbeitstage pro Kalenderjahr;
-2. * für die notwendige Begleitung von Familienangehörigen oder von im
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+19
+2. *
+
+für die notwendige Begleitung von Familienangehörigen oder von im
 gleichen Haushalt lebenden Personen zur Ärztin bzw. zum Arzt: effektiv benötigte Zeit, maximal aber ein halber Arbeitstag pro Besuch;
-3. * für die Begleitung der eigenen Kinder am 1. Tag des Kindergartens
+*
+3.
+für die Begleitung der eigenen Kinder am 1. Tag des Kindergartens
 und am 1. Schultag der Primarschule: effektiv benötigte Zeit, maximal aber ein halber Arbeitstag.
 d.
 Todesfall / Beerdigung: Todesfall in der eigenen Familie oder Tod einer
@@ -943,18 +945,7 @@ maximal aber 1 Arbeitstag;
 f.
 eigener Wohnungswechsel: effektiv benötigte Zeit, maximal aber 1
 Arbeitstag;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-19
-
-150.11
-
-g. *
-
-Aufgebote im Rahmen des Schweizerischen Militär- oder Zivilschutzdienstes (Öffentlichkeitsdienst), für welche keine Entschädigung der Erwerbsersatzordnung ausgerichtet wird, wie Orientierungstag, sanitarische
+g. * Aufgebote im Rahmen des Schweizerischen Militär- oder Zivilschutzdienstes (Öffentlichkeitsdienst), für welche keine Entschädigung der Erwerbsersatzordnung ausgerichtet wird, wie Orientierungstag, sanitarische
 Untersuchung, Inspektion, Entlassung aus der Dienstpflicht: 1 Arbeitstag;
 h.
 kulturelle und sportliche Anlässe: Teilnahme an Anlässen von gesamtschweizerischer Bedeutung als Aktive oder Chargierte: insgesamt 2
@@ -964,7 +955,7 @@ k.
 Dienstjubiläum: ab dem 25-jährigen Dienstjubiläum im Sinne von § 46
 des Personaldekrets vom 8. Juni 20006): 1 Arbeitstag.
 2
-Soweit das Ereignis gemäss Abs. 1 Bst. a–i in die Ferien, auf Frei- oder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der Kurzur laub gemäss Bst. k ist innerhalb 1 Jahres nachholbar.
+Soweit das Ereignis gemäss Abs. 1 Bst. a–i in die Ferien, auf Frei- oder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der Kurzurlaub gemäss Bst. k ist innerhalb 1 Jahres nachholbar.
 3
 Für Bewilligungen dieser Kurzurlaube sind die direkten Vorgesetzten und bei
 Lehrpersonen die Schulleitungen zuständig. *
@@ -982,16 +973,6 @@ a.
 Ausübung eines öffentlichen Amtes: nach effektivem Bedarf, wobei in der
 Regel bis zu 15 Arbeitstage pro Kalenderjahr nicht überschritten werden
 sollten;
-b.
-Teilnahme an Berufs- und höheren Fachprüfungen als Expertin oder Experte: bis zu 5 Arbeitstage pro Kalenderjahr.
-4.3 Bezahlter Urlaub
-§ 50
-
-Bezahlter Urlaub für mit unbefristetem Arbeitsvertrag Beschäftigte
-1
-Frühestens nach Erfüllung von 5 Dienstjahren kann Mitarbeiterinnen bzw. Mitarbeitern ein bezahlter Urlaub für insgesamt höchstens 6 Monate bewilligt werden, sofern der Urlaubszweck einem im öffentlichen Interesse liegenden Bedürfnis entspricht. Ein weiterer bezahlter Urlaub kann jeweils frühestens nach
-Ablauf von 10 Dienstjahren, vom Antritt des letzten Urlaubs an gerechnet,
-gewährt werden.
 6) SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1002,6 +983,19 @@ GS 33.1471
 
 150.11
 
+b.
+
+Teilnahme an Berufs- und höheren Fachprüfungen als Expertin oder Experte: bis zu 5 Arbeitstage pro Kalenderjahr.
+
+4.3 Bezahlter Urlaub
+§ 50
+
+Bezahlter Urlaub für mit unbefristetem Arbeitsvertrag Beschäftigte
+1
+Frühestens nach Erfüllung von 5 Dienstjahren kann Mitarbeiterinnen bzw. Mitarbeitern ein bezahlter Urlaub für insgesamt höchstens 6 Monate bewilligt werden, sofern der Urlaubszweck einem im öffentlichen Interesse liegenden Bedürfnis entspricht. Ein weiterer bezahlter Urlaub kann jeweils frühestens nach
+Ablauf von 10 Dienstjahren, vom Antritt des letzten Urlaubs an gerechnet,
+gewährt werden.
+2
 Zuständig für die Bewilligung bezahlten Urlaubes sind:
 a.
 die Direktionsvorsteherinnen und Direktionsvorsteher, die Vorsteherinnen
@@ -1015,8 +1009,6 @@ c.
 bei Lehrpersonen im Volksschulbereich auf Antrag der Anstellungsbehörde das Amt für Volksschulen im Rahmen des budgetierten Urlaubkontingentes;
 d.
 bei Lehrpersonen der weiterführenden Schulen auf Antrag der Schulleitung die Anstellungsbehörde im Rahmen des budgetierten Urlaubskontingents.
-2
-
 § 50a * Bezahlter Betreuungsurlaub
 1
 Mitarbeitende, die Anspruch auf eine Betreuungsentschädigung nach den
@@ -1029,20 +1021,6 @@ Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen.
 wird.
 3
 Sind beide Eltern erwerbstätig, so hat jeder Elternteil Anspruch auf Betreuungsurlaub. Sie können dessen Bezug untereinander aufteilen. Kann keine Einigung erzielt werden, so werden jedem Elternteil 7 Wochen zugesprochen.
-4
-Die Mitarbeitenden informieren ihre Vorgesetzten unverzüglich über die Modalitäten des Urlaubsbezugs sowie über Änderungen. Der Urlaub kann am
-Stück oder tageweise bezogen werden.
-5
-Während der Dauer der Lohnfortzahlung fällt die Erwerbsausfallentschädigung des Bundes an den Arbeitgeber.
-§ 51 *
-Arbeits- und Rückzahlungsverpflichtung bei bezahltem Urlaub *
-1
-Mitarbeiterinnen und Mitarbeitern, denen bezahlter Urlaub im Wert von mehr
-als CHF 3'000.– gewährt wird, haben eine Arbeits- und Rückzahlungsverpflichtung abzuschliessen. *
-1bis
-Von der Regelung gemäss Abs. 1 ausgenommen ist die Gewährung von
-bezahltem Urlaub nach § 50a. *
-
 7) SR 834.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1053,6 +1031,21 @@ GS 33.1471
 
 150.11
 
+Die Mitarbeitenden informieren ihre Vorgesetzten unverzüglich über die Modalitäten des Urlaubsbezugs sowie über Änderungen. Der Urlaub kann am
+Stück oder tageweise bezogen werden.
+5
+Während der Dauer der Lohnfortzahlung fällt die Erwerbsausfallentschädigung des Bundes an den Arbeitgeber.
+4
+
+§ 51 *
+Arbeits- und Rückzahlungsverpflichtung bei bezahltem Urlaub *
+1
+Mitarbeiterinnen und Mitarbeitern, denen bezahlter Urlaub im Wert von mehr
+als CHF 3'000.– gewährt wird, haben eine Arbeits- und Rückzahlungsverpflichtung abzuschliessen. *
+1bis
+Von der Regelung gemäss Abs. 1 ausgenommen ist die Gewährung von
+bezahltem Urlaub nach § 50a. *
+2
 Mit der Arbeits- und Rückzahlungsverpflichtung bindet sich die Mitarbeiterin
 oder der Mitarbeiter während maximal 3 Jahren nach Beendigung des bezahlten Urlaubs im Arbeitsverhältnis mit dem Kanton zu verbleiben.
 3
@@ -1082,25 +1075,12 @@ Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln.
 7
 In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die Bildungs-,
 Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.
-2
-
 4.4 Unbezahlter Urlaub
 § 52
 Unbezahlter Urlaub
 1
 Die Anstellungsbehörde kann Mitarbeiterinnen und Mitarbeitern sowie Inhaberinnen und Inhabern kantonaler Nebenämter unbezahlten Urlaub bis zu
 2 Jahren bewilligen.
-2
-Zuständig für die Bewilligung unbezahlten Urlaubs ist die Anstellungsbehörde, bei Lehrpersonen auf Antrag der Anstellungsbehörde die Bildungs-, Kulturund Sportdirektion. *
-3
-Die Leistung von Prämien für die Versicherungen im Zusammenhang mit der
-Anstellung ist Sache der Mitarbeiterin oder des Mitarbeiters. Vorbehalten bleibt
-Abs. 4. *
-4
-Bei unbezahltem Urlaub bis zu 1 Monat beteiligt sich der Arbeitgeber im bisherigen Umfang an den Beiträgen an die Basellandschaftliche Pensionskasse.
-Bei längerem unbezahltem Urlaub gilt für die ganze Urlaubsdauer
-Abs. 3 Satz 1. *
-
 8) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1110,6 +1090,17 @@ GS 33.1471
 22
 
 150.11
+
+Zuständig für die Bewilligung unbezahlten Urlaubs ist die Anstellungsbehörde, bei Lehrpersonen auf Antrag der Anstellungsbehörde die Bildungs-, Kulturund Sportdirektion. *
+3
+Die Leistung von Prämien für die Versicherungen im Zusammenhang mit der
+Anstellung ist Sache der Mitarbeiterin oder des Mitarbeiters. Vorbehalten bleibt
+Abs. 4. *
+4
+Bei unbezahltem Urlaub bis zu 1 Monat beteiligt sich der Arbeitgeber im bisherigen Umfang an den Beiträgen an die Basellandschaftliche Pensionskasse.
+Bei längerem unbezahltem Urlaub gilt für die ganze Urlaubsdauer
+Abs. 3 Satz 1. *
+2
 
 5 Nebenbeschäftigungen
 § 53
@@ -1133,6 +1124,14 @@ zu widerrufen oder zu beschränken. *
 3
 Werden zur Ausübung der Nebenbeschäftigung Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende Entschädigung verlangen.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+23
+
+150.11
+
 6 Ausübung öffentlicher Ämter
 § 55 *
 Erteilung der Bewilligung
@@ -1146,15 +1145,6 @@ Ansetzung einer schriftlichen Verwarnung nicht verbessert hat, zu widerrufen
 oder zu beschränken.
 3
 Werden zur Ausübung des öffentlichen Amtes Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende Entschädigung verlangen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-23
-
-150.11
-
 § 55a * Unvereinbarkeit mit Gemeindeämtern
 1
 Mitarbeiterinnen und Mitarbeiter des Kantons können nicht in Gemeindebehörden oder Kontrollorganen Einsitz nehmen, wenn deren Aufgaben mit den
@@ -1184,9 +1174,22 @@ die Leiterin oder der Leiter der Abteilung Unterstützungen;
 d. * Kindes- und Erwachsenenschutzbehörde:
 1.
 die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion,
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+24
 2.
-die Leiterin oder der Leiter des Bereichs Zivilrecht der Sicherheitsdirektion;
 e.
+
+f.
+
+g.
+
+die Leiterin oder der Leiter des Bereichs Zivilrecht der Sicherheitsdirektion;
 Baubewilligungsbehörde:
 1.
 die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion,
@@ -1194,7 +1197,6 @@ die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirekt
 die Vorsteherin oder der Vorsteher des Bauinspektorats,
 3.
 die Leiterinnen und Leiter der Bauabteilungen;
-f.
 Rechnungsprüfungskommission:
 1.
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
@@ -1202,19 +1204,11 @@ die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektio
 die Vorsteherin oder der Vorsteher des Amts für Daten und Statistik,
 3.
 die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen;
-g.
 Geschäftsprüfungskommission:
 1.
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
 2.
 die Leiterin oder der Leiter der Stabsstelle Gemeinden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-24
-
-150.11
 
 7 Geschützte Arbeitsplätze
 § 56 *
@@ -1232,6 +1226,14 @@ Wird eine Mitarbeiterin oder ein Mitarbeiter teilinvalid und ist sie oder er des
 2
 Der Übertritt in einen integrativen Arbeitsplatz erfordert eine Funktionsänderung.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+25
+
+150.11
+
 8 Übergangs- und Schlussbestimmungen
 § 57a * Übergangsbestimmung zur Änderung vom 20. März 2018
 1
@@ -1244,15 +1246,6 @@ Lohnbandsystematik überführt.
 2
 Für den Erfahrungsstufenanstieg per 1. Januar 2021 gilt die Verordnung in
 der Fassung vom 1. Juli 2018.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-25
-
-150.11
-
 8.1 Paritätische Kommission
 § 58
 Zusammensetzung
@@ -1281,6 +1274,15 @@ anwesend sein.
 3
 Die Mitglieder der Kommission haben die gesetzlichen Ausstandsvorschriften
 zu befolgen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+26
+
+150.11
+
 § 61
 Sekretariat
 1
@@ -1294,15 +1296,6 @@ Kantons erhalten die notwendige Arbeitszeit zur Verfügung gestellt.
 Mitglieder der Kommission, die nicht Mitarbeiterinnen oder Mitarbeiter des
 Kantons sind, erhalten eine Vergütung für die aufgewendete Zeit gemäss den
 Ansätzen, die für Kommissionssitzungen des Landrates gelten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-26
-
-150.11
-
 8.2 Aufhebung und Inkrafttreten
 § 63
 Aufhebung bisherigen Rechts
@@ -1311,12 +1304,12 @@ Es werden aufgehoben:
 a.
 Die Verordnung vom 17. März 19989) zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung);
 b.
-Reglement vom 22. Januar 1974 10) über die Vergütung für die gleichzeitige Verwendung in verschiedenen Stellen und für die Stellvertretung;
+Reglement vom 22. Januar 197410) über die Vergütung für die gleichzeitige Verwendung in verschiedenen Stellen und für die Stellvertretung;
 c.
-Regierungsratsverordnung vom 7. Februar 1978 11) über die Lohnzahlung
+Regierungsratsverordnung vom 7. Februar 197811) über die Lohnzahlung
 bei Teilinvalidität;
 d.
-Regierungsratsbeschluss vom 17. November 1964 12) betreffend die Abgabe einer Wappenscheibe an Beamte und Lehrer für langjährig geleistete
+Regierungsratsbeschluss vom 17. November 196412) betreffend die Abgabe einer Wappenscheibe an Beamte und Lehrer für langjährig geleistete
 Dienste.
 § 64
 Inkrafttreten
@@ -3652,6 +3645,26 @@ Inhalt geändert
 
 GS 2023.051
 
+27.06.2023
+
+01.01.2024
+
+Anhang I
+
+Inhalt geändert
+
+GS 2023.051
+
+12.12.2023
+
+01.01.2024
+
+§ 34 Abs. 3bis
+
+eingefügt
+
+GS 2023.097
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -4805,6 +4818,16 @@ eingefügt
 
 GS 2017.076
 
+§ 34 Abs. 3bis
+
+12.12.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.097
+
 § 34 Abs. 4
 
 12.12.2017
@@ -4895,16 +4918,6 @@ eingefügt
 
 GS 2017.076
 
-§ 36 Abs. 1, lit. d.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.076
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -4921,6 +4934,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 36 Abs. 1, lit. d.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.076
 
 § 36 Abs. 1, lit. e.
 
@@ -5322,16 +5345,6 @@ geändert
 
 GS 37.1213
 
-§ 42 Abs. 1
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.076
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -5348,6 +5361,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 42 Abs. 1
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.076
 
 § 42 Abs. 1bis
 
@@ -5749,16 +5772,6 @@ geändert
 
 GS 2015.010
 
-§ 52 Abs. 4
-
-10.02.2015
-
-01.01.2015
-
-eingefügt
-
-GS 2015.010
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -5775,6 +5788,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 52 Abs. 4
+
+10.02.2015
+
+01.01.2015
+
+eingefügt
+
+GS 2015.010
 
 § 54 Abs. 1
 
@@ -5976,6 +5999,16 @@ Inhalt geändert
 
 GS 2023.051
 
+Anhang I
+
+27.06.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.051
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -5984,7 +6017,7 @@ Anhang I zur Verordnung zum Personalgesetz: Modellumschreibungen
 
 Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
-08/2023
+01/2024
 
 S. 1
 
@@ -10206,6 +10239,53 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 S. 103
 
+Sozialpädagogik im Schulbereich
+
+341.15c
+
+Aufgaben - Selbständigkeit - Verantwortung
+Begleitung und Unterstützung von Schülerinnen und Schülern (SuS) mit Speziellem Förderbedarf
+hinsichtlich der personalen und sozialen Kompetenzen bei der Bewältigung des Schulalltages. Beratungsund Unterstützungstätigkeit betreffend sozialpädagogische Fragen.
+− Ermittlung und Dokumentation des Förderbedarfs der unterstützten SuS in Zusammenarbeit mit den
+involvierten Lehr- und Fachpersonen
+− Unterstützung und Begleitung der SuS in ihren sozialen Interaktionen, ihrer Arbeitsorganisation und
+ihrer psychosozialen Entwicklung
+− Verfassen von Entwicklungsberichten.
+− Umsetzung sowie regelmässiges Evaluieren der Fördermassnahmen im Einzel-, Gruppen- oder
+Klassensetting,
+− Planung und Gestaltung sozialpädagogischer Unterstützungssequenzen für Regelklassen
+− Förderung der Integrationsfähigkeit einer Klasse, Gruppe oder Schuleinheit
+− Interdisziplinäre Zusammenarbeit mit Lehrpersonen, Schulleitungen sowie weiteren beteiligen
+Fachpersonen und Institutionen
+− Beratung und Unterstützung von Schulleitungen und Erziehungsberechtigten
+− Mitwirkung bei der Schulentwicklung, bei schulischen Anlässen sowie Projekten
+− Teilnahme an Sitzungen von relevanten Schul- und Fachgremien
+Die Aufgaben sind nur allgemein umschrieben und müssen nach den Vorgaben der jeweiligen Schulstufe
+und -organisation, des Stufenlehrplans, des Schulprogramms und des Berufsauftrags selbständig gelöst
+werden.
+Besondere Anforderungen
+− Ausgeprägte Team- und Kommunikationsfähigkeit
+− Hohe psychische und emotionale Kompetenzen sowie Belastbarkeit
+Hinweise
+− Integrative Spezielle Förderung (ISF) und Separative Spezielle Förderung (EK, KK) an Regelschulen
+
+Ausbildung - Erfahrung
+−
+
+Bachelor in Sozialer Arbeit oder Sozialpädagogik und
+2 Jahre Berufserfahrung
+
+Pflichtstunden pro Woche
+−
+
+vgl. Personaldekret § 5
+
+Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
+
+01/2024
+
+S. 104
+
 Sozialarbeit
 
 342.16
@@ -10251,7 +10331,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 104
+S. 105
 
 Sozialarbeit
 
@@ -10302,7 +10382,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 105
+S. 106
 
 Auszug Einreihungsplan
 Funktionsbereich 4: Bildungswesen
@@ -10346,7 +10426,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2023
 
-S. 106
+S. 107
 
 Lehrperson Primarstufe (1.-8. SJ)
 
@@ -10398,7 +10478,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 107
+S. 108
 
 Schulische Heilpädagogik
 Primarstufe
@@ -10448,7 +10528,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2023
 
-S. 108
+S. 109
 
 Schulische Heilpädagogik
 Sekundarstufe I
@@ -10498,7 +10578,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2023
 
-S. 109
+S. 110
 
 Lehrperson Sek I (9.-11. SJ)
 
@@ -10548,7 +10628,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2019
 
-S. 110
+S. 111
 
 Schulsozialarbeit Sek I
 
@@ -10584,7 +10664,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 111
+S. 112
 
 Lehrperson Sek II Gymnasium/FMS
 
@@ -10631,7 +10711,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 112
+S. 113
 
 Lehrperson Sek II Individual- und Gruppenunterricht
 
@@ -10677,7 +10757,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 113
+S. 114
 
 Gymnasium Instrumental
 
@@ -10714,7 +10794,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2019
 
-S. 114
+S. 115
 
 GIB / BMS
 
@@ -10752,7 +10832,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 115
+S. 116
 
 GIB / BMS
 
@@ -10791,7 +10871,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 116
+S. 117
 
 GIB / BMS Sport und wiss. Fach
 
@@ -10834,7 +10914,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 117
+S. 118
 
 GIB / BMS Sport und wiss. Fach
 
@@ -10876,7 +10956,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 118
+S. 119
 
 GIB Fachabteilung
 
@@ -10914,7 +10994,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 119
+S. 120
 
 GIB Fachabteilung
 
@@ -10951,7 +11031,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 120
+S. 121
 
 GIB Fachabteilung
 
@@ -10988,7 +11068,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 121
+S. 122
 
 GIB / Fachabteilung Sport und wiss. Fach
 
@@ -11030,7 +11110,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 122
+S. 123
 
 GIB Vorlehre
 
@@ -11069,7 +11149,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 123
+S. 124
 
 Handelsschule/KV M-Strang
 
@@ -11112,7 +11192,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 124
+S. 125
 
 Handelsschule/KV M-Strang Sport und wiss. Fach
 
@@ -11160,7 +11240,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 125
+S. 126
 
 Handelsschule/KV E-Strang
 
@@ -11204,7 +11284,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 126
+S. 127
 
 Handelsschule/KV E-Strang Sport und wiss. Fach
 
@@ -11253,7 +11333,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 127
+S. 128
 
 Handelsschule/KV G-Strang
 
@@ -11299,7 +11379,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 128
+S. 129
 
 Handelsschule/KV G-Strang
 
@@ -11339,7 +11419,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 129
+S. 130
 
 Handelsschule/KV G-Strang
 
@@ -11380,7 +11460,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 130
+S. 131
 
 Handelsschule/KV G-Strang Sport und wiss. Fach
 
@@ -11421,7 +11501,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 131
+S. 132
 
 Handelsschule/KV Kunst
 
@@ -11459,7 +11539,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 132
+S. 133
 
 Handelsschule/KV Warenkunde
 
@@ -11496,7 +11576,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 133
+S. 134
 
 Handelsschule/KV Verkaufskunde
 
@@ -11533,7 +11613,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 134
+S. 135
 
 Jugendmusikschule
 
@@ -11567,7 +11647,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 135
+S. 136
 
 Kantonale Technikerschule
 
@@ -11610,7 +11690,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 136
+S. 137
 
 Logopädie für den Vorschul- und Schulbereich
 
@@ -11648,7 +11728,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2023
 
-S. 137
+S. 138
 
 Psychomotorik
 
@@ -11690,7 +11770,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 138
+S. 139
 
 Auszug Einreihungsplan
 Funktionsbereich 5: Justiz
@@ -11723,7 +11803,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 139
+S. 140
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion I
@@ -11760,7 +11840,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 140
+S. 141
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion II
@@ -11803,7 +11883,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 141
+S. 142
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion WK I
@@ -11841,7 +11921,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 142
+S. 143
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion III
@@ -11883,7 +11963,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 143
+S. 144
 
 Funktionskette: Untersuchungsfunktion
 Untersuchungsfunktion WK II
@@ -11927,7 +12007,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 144
+S. 145
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin I
@@ -11984,7 +12064,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 145
+S. 146
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin II
@@ -12041,7 +12121,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 146
+S. 147
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin GK/RV/StB
@@ -12099,7 +12179,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 147
+S. 148
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin III
@@ -12156,7 +12236,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 148
+S. 149
 
 Funktionskette: Staatsanwalt/-anwältin
 Staatsanwalt/-anwältin WK
@@ -12217,7 +12297,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 03/2014
 
-S. 149
+S. 150
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 1
@@ -12264,7 +12344,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 150
+S. 151
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 2
@@ -12319,7 +12399,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 151
+S. 152
 
 Funktionskette: Gerichtsschreiber/in
 Gerichtsschreiber/in 2. Instanz
@@ -12359,7 +12439,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 152
+S. 153
 
 Funktionskette: Gerichtspräsident/in 1. Instanz
 Gerichtspräsident/in 1. Instanz
@@ -12411,7 +12491,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 153
+S. 154
 
 Auszug Einreihungsplan
 Funktionsbereich 6: Polizei
@@ -12454,7 +12534,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 154
+S. 155
 
 Funktionskette: Polizeiaspirant/-in
 Polizeiaspirant/-in
@@ -12484,7 +12564,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 155
+S. 156
 
 Funktionskette: Polizeiliche Sachbearbeitung
 Inspektor-/in III
@@ -12533,7 +12613,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 156
+S. 157
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Polizeiliche Sicherheitsassistenz II
@@ -12596,7 +12676,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 157
+S. 158
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in III
@@ -12648,7 +12728,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 158
+S. 159
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Polizeiliche Sicherheitsassistenz I
@@ -12698,7 +12778,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 08/2013
 
-S. 159
+S. 160
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in II
@@ -12726,7 +12806,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 160
+S. 161
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Inspektor-/in I
@@ -12754,7 +12834,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 161
+S. 162
 
 Funktionskette: Polizeiliche Sachbearbeitungsfunktion
 Hauptinspektor-/in II
@@ -12781,7 +12861,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 162
+S. 163
 
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Hauptinspektor/in I
@@ -12820,7 +12900,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 163
+S. 164
 
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Kommissar/in II
@@ -12852,7 +12932,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 164
+S. 165
 
 Funktionskette: Polizeiliche Führungsfunktion – Fachspezialist/in
 Kommissar/in I
@@ -12882,7 +12962,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 165
+S. 166
 
 Auszug Einreihungsplan
 Funktionsbereich 7: Allgemeine Führungsfunktionen
@@ -12902,7 +12982,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 12/2020
 
-S. 166
+S. 167
 
 Allgemeine Führungsfunktion 2
 
@@ -12941,7 +13021,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 167
+S. 168
 
 Allgemeine Führungsfunktion 2
 
@@ -12984,7 +13064,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 168
+S. 169
 
 Schulleitung Primarstufe
 
@@ -13019,7 +13099,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 169
+S. 170
 
 Konrektorat Primarstufe
 
@@ -13055,7 +13135,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 170
+S. 171
 
 Schulleitung Sekundarstufe I
 
@@ -13094,7 +13174,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 171
+S. 172
 
 Konrektorat Sekundarstufe I
 
@@ -13133,7 +13213,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 172
+S. 173
 
 Allgemeine Führungsfunktion 2
 
@@ -13176,7 +13256,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 173
+S. 174
 
 Rektorat Volksschule (Primarstufe + Sekundarstufe I)
 
@@ -13212,7 +13292,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 01/2022
 
-S. 174
+S. 175
 
 Allgemeine Führungsfunktion 1
 
@@ -13239,7 +13319,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 175
+S. 176
 
 Allgemeine Führungsfunktion 1
 
@@ -13266,7 +13346,7 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 176
+S. 177
 
 Allgemeine Führungsfunktion 1
 
@@ -13293,4 +13373,4 @@ Anhang I zur Verordnung zum Personalgesetz (SGS 150.11)
 
 07/2010
 
-S. 177
+S. 178
