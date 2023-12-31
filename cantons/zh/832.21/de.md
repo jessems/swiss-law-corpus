@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.21"
 title: "Vollzugsverordnung zur Bundesgesetzgebung über die Unfallversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/832.21-071.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/832.21-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23241"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,9 +32,9 @@ Die Gesundheitsdirektion sorgt für den Vollzug der Bundesgesetzgebung über die
 
 <sup>3</sup> Der Kanton ersetzt der Sozialversicherungsanstalt die Aufwendungen.
 
-###### § 3 c. Amt für Wirtschaft und Arbeit
+###### § 3 c. Amt für Wirtschaft
 
-Werden durch die Missachtung von Sicherheitsvorschriften das Leben oder die Gesundheit von Arbeitnehmerinnen und Arbeitnehmern schwer gefährdet, trifft das Amt für Wirtschaft und Arbeit die notwendigen Zwangsmassnahmen.
+Werden durch die Missachtung von Sicherheitsvorschriften das Leben oder die Gesundheit von Arbeitnehmerinnen und Arbeitnehmern schwer gefährdet, trifft das Amt für Wirtschaft[^5] die notwendigen Zwangsmassnahmen.
 
 ###### § 4 d. Finanzdirektion
 
@@ -48,3 +48,4 @@ Die Behörden von Kanton und Gemeinden helfen im Rahmen ihrer Zuständigkeit dem
 [^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: SR 832.20.
 [^4]: SR 832.202.
+[^5]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 558; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
