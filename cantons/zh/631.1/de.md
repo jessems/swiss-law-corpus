@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230936/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23108"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ wenn ihr das Bundesrecht hier einen besonderen gesetzlichen Wohnsitz zuweist.
 Steuergesetz für weibliche und männliche Personen, ausser wenn sich aus der
 Natur der Sache ergibt, dass ein Begriff ausschliesslich auf Angehörige eines
 bestimmten Geschlechts ausgelegt werden kann.
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 1
 
@@ -132,7 +132,7 @@ in diesem Gesetz derjenigen von Ehegatten. Dies gilt auch bezüglich
 der Unterhaltsbeiträge während des Bestehens der eingetragenen Partnerschaft sowie bezüglich der Unterhaltsbeiträge und der vermögensrechtlichen Auseinandersetzung bei Getrenntleben und Auflösung einer
 eingetragenen Partnerschaft.43
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 3
 
@@ -220,7 +220,7 @@ Betrag des auf sie entfallenden Anteils an der Gesamtsteuer,
 b. die in der Schweiz wohnenden Teilhaber an einer einfachen Gesellschaft, Kollektiv- oder Kommanditgesellschaft bis zum Betrag
 ihrer Gesellschaftsanteile für die Steuern der im Ausland wohnenden Teilhaber,
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 5
 
@@ -312,7 +312,7 @@ gen sind im Zeitpunkt ihres Zuflusses steuerbar.
 
 Mitarbeiterbeteiligungen
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 7
 
@@ -403,7 +403,7 @@ die Auszahlung der Versicherungsleistung ab dem vollendeten
 b. Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung (globalverzinsliche
 Obligationen, Diskont-Obligationen), die dem Inhaber anfallen,
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 9
 
@@ -477,7 +477,7 @@ verkauft werden; ausgeschüttete Substanz wird beim Verkäufer
 gegebenenfalls im Verfahren nach den §§ 160 Abs. 1, 161 und 162
 nachträglich besteuert,
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 11
 
@@ -570,7 +570,7 @@ die Unterstützungen aus öffentlichen oder privaten Mitteln,
 die Leistungen in Erfüllung familienrechtlicher Verpflichtungen,
 ausgenommen die Unterhaltsbeiträge gemäss § 23 lit. f,
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 13
 
@@ -580,11 +580,10 @@ Steuergesetz (StG)
 
 f.49 der Sold für Militär- und Schutzdienst sowie das Taschengeld für
 Zivildienst,
-g.71 der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich
-Fr. 8000 für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste,
+g.109 der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich
+Fr. 8300 für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste,
 Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für
-Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr
-freiwillig erbringt,
+Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt,
 h. die Zahlung von Genugtuungssummen,
 i.
 die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
@@ -593,10 +592,10 @@ die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt
 werden, die nach dem Bundesgesetz vom 29. September 2017 über
 Geldspiele (BGS)26 zugelassen sind, sofern diese Gewinne nicht
 aus selbstständiger Erwerbstätigkeit stammen,
-k. die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus
-der Teilnahme an Grossspielen, die nach dem BGS zugelassen
-sind, und aus der Online-Teilnahme an Spielbankenspielen, die
-nach dem BGS zugelassen sind,
+k.109 die einzelnen Gewinne bis zum Betrag von Fr. 1 033 000 aus der
+Teilnahme an Grossspielen, die nach dem BGS26 zugelassen sind,
+und aus der Online-Teilnahme an Spielbankenspielen, die nach
+dem BGS zugelassen sind,
 l.
 die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind,
 m. die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen
@@ -615,11 +614,13 @@ abgezogen.
 Erwerbstätigkeit
 
 § 26.89 1 Als Berufskosten werden abgezogen:
-a. die notwendigen Kosten bis zu einem Höchstbetrag von Fr. 5000
+a. die notwendigen Kosten bis zu einem Höchstbetrag von Fr. 5200
 für Fahrten zwischen Wohn- und Arbeitsstätte,
-b. die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei Schichtarbeit,
+b. die notwendigen Mehrkosten für Verpflegung ausserhalb der
+Wohnstätte und bei Schichtarbeit,
 c. die übrigen für die Ausübung des Berufes erforderlichen Kosten;
 § 31 Abs. 1 lit. k bleibt vorbehalten.
+109
 
 14
 
@@ -658,7 +659,7 @@ statt, kann im Umfang der stillen Reserven eine Rückstellung gebildet
 werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zugunsten der
 Erfolgsrechnung aufzulösen.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 15
 
@@ -727,25 +728,25 @@ Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge im Sinn und im 
 f.
 die Prämien und Beiträge für die Erwerbsersatzordnung, die
 Arbeitslosenversicherung und die obligatorische Unfallversicherung,
-g.75 die Einlagen, Prämien und Beiträge für die Lebens-, die Krankenund die nicht unter lit. f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm
-unterhaltenen Personen, bis zum Gesamtbetrag von Fr. 5200 für
-in ungetrennter Ehe lebende Steuerpflichtige und von Fr. 2600
+g.108 die Einlagen, Prämien und Beiträge für die Lebens-, die Krankenund die nicht unter lit. f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm
+unterhaltenen Personen, bis zum Gesamtbetrag von Fr. 5800 für
+in ungetrennter Ehe lebende Steuerpflichtige und von Fr. 2900
 für die übrigen Steuerpflichtigen. Für Steuerpflichtige ohne Beiträge gemäss lit. d und e erhöhen sich diese Abzüge um die Hälfte.
 Zudem erhöhen sich diese Abzüge um Fr. 1300 für jedes Kind
 oder jede unterstützungsbedürftige Person, für die der Steuerpflichtige einen Abzug gemäss § 34 Abs. 1 geltend machen kann.
 Wird bei nicht gemeinsam besteuerten Eltern der Kinderabzug
 gemäss § 34 Abs. 1 lit. a hälftig aufgeteilt, gilt dies auch für die
 Erhöhung der Abzüge für jedes Kind um Fr. 1300,
-h.60 die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag
-von Fr. 20 000 für in ungetrennter Ehe lebende Steuerpflichtige
-und von Fr. 10 000 für die übrigen Steuerpflichtigen an politische
+h.109 die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag
+von Fr. 20 600 für in ungetrennter Ehe lebende Steuerpflichtige
+und von Fr. 10 300 für die übrigen Steuerpflichtigen an politische
 Parteien, die
 1. im Parteienregister nach Art. 76 a des Bundesgesetzes vom
 17. Dezember 1976 über die politischen Rechte8 eingetragen
 sind,
 a.77
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 17
 
@@ -759,26 +760,27 @@ i.36
 die behinderungsbedingten Kosten des Steuerpflichtigen und
 der von ihm unterhaltenen Personen mit Behinderungen im
 Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit der Steuerpflichtige die Kosten selber trägt,
-j.64
-die nachgewiesenen Kosten, jedoch höchstens Fr. 10 100, für die
+j.110 die nachgewiesenen Kosten, jedoch höchstens Fr. 25 000, für die
 Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht
-vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese
-Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
-k.80 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, bis zum Gesamtbetrag von
-Fr. 12 000, sofern:
+vollendet hat und mit der steuerpflichtigen Person, die für seinen
+Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten
+in direktem kausalem Zusammenhang mit der Erwerbstätigkeit,
+Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen,
+k.109 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, bis zum Gesamtbetrag von
+Fr. 12 400, sofern:
 1. ein erster Abschluss auf der Sekundarstufe II vorliegt oder
 2. das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
 2 Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe,
 werden vom Erwerbseinkommen, das ein Ehegatte unabhängig von
-Beruf, Geschäft oder Gewerbe des anderen Ehegatten erzielt, Fr. 5900
+Beruf, Geschäft oder Gewerbe des anderen Ehegatten erzielt, Fr. 6100
 abgezogen; ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit
-eines Ehegatten im Beruf, Geschäft oder Gewerbe des anderen Ehegatten.59
+eines Ehegatten im Beruf, Geschäft oder Gewerbe des anderen Ehegatten.109
 3 Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen,
 die nicht nach § 24 lit. j–m steuerfrei sind, werden 5 Prozent, jedoch
-höchstens Fr. 5000, als Einsatzkosten abgezogen. Von den einzelnen
+höchstens Fr. 5200, als Einsatzkosten abgezogen. Von den einzelnen
 Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach § 24
 lit. k werden die vom Online-Spielerkonto abgebuchten Spieleinsätze
-im Steuerjahr, jedoch höchstens Fr. 25 000, abgezogen.98
+im Steuerjahr, jedoch höchstens Fr. 25 800, abgezogen.109
 b. Von der
 Höhe des
 Einkommens
@@ -814,24 +816,22 @@ e. Einkommens-, Grundstückgewinn-, Handänderungs- und Vermögenssteuern von Bu
 ausländische Steuern.
 § 34.65 1 Vom Reineinkommen werden für die Steuerberechnung IV. Sozialabzüge
 abgezogen:
-a.75 als Kinderabzug:
+a.109 als Kinderabzug:
 für minderjährige Kinder unter elterlicher Sorge
-oder Obhut des Steuerpflichtigen sowie für volljährige Kinder, die in der beruflichen Erstausbildung stehen und deren Unterhalt der Steuerje Fr. 9000
+oder Obhut des Steuerpflichtigen sowie für volljährige Kinder, die in der beruflichen Erstausbildung stehen und deren Unterhalt der Steuerje Fr. 9300
 pflichtige zur Hauptsache bestreitet,
 Bei nicht gemeinsam besteuerten Eltern wird
 der Kinderabzug hälftig aufgeteilt, wenn das
 Kind unter gemeinsamer elterlicher Sorge steht
 und keine Unterhaltsbeiträge nach § 31 Abs. 1
 lit. c für das Kind geltend gemacht werden.
-b.
-
-als Unterstützungsabzug:
+b.109 als Unterstützungsabzug:
 für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt der Steuerpflichtige mindestens in der Höhe des Abzugs
 beiträgt,
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
-je Fr. 2700
+je Fr. 2800
 
 19
 
@@ -849,63 +849,63 @@ anteilmässig gewährt. Für die Satzbestimmung werden sie voll angerechnet.98
 V. Steuerberechnung
 1. Steuertarife
 
-§ 35.59 1 Die Einkommenssteuer beträgt (Grundtarif):
+§ 35. 1 Die Einkommenssteuer beträgt (Grundtarif):109
 0% für die ersten
-Fr. 6 700
+Fr. 6 900
 2% für die weiteren
-Fr. 4 700
+Fr. 4 900
 3% für die weiteren
-Fr. 4 700
+Fr. 4 800
 4% für die weiteren
-Fr. 7 600
+Fr. 7 900
 5% für die weiteren
-Fr. 9 300
+Fr. 9 600
 6% für die weiteren
-Fr. 10 700
+Fr. 11 000
 7% für die weiteren
-Fr. 12 400
+Fr. 12 900
 8% für die weiteren
-Fr. 16 900
+Fr. 17 400
 9% für die weiteren
-Fr. 32 500
+Fr. 33 600
 10% für die weiteren
-Fr. 32 200
+Fr. 33 200
 11% für die weiteren
-Fr. 51 000
+Fr. 52 700
 12% für die weiteren
-Fr. 66 200
+Fr. 68 400
 13% für Einkommensteile über
-Fr. 254 900
+Fr. 263 300
 2 Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende,
 geschiedene und ledige Steuerpflichtige, die mit Kindern im Sinn von
 § 34 Abs. 1 lit. a zusammenleben, beträgt die Einkommenssteuer (Verheiratetentarif):
 0% für die ersten
-Fr. 13 500
-2% für die weiteren
-Fr. 6 100
-3% für die weiteren
-Fr. 7 700
-4% für die weiteren
-Fr. 9 400
-5% für die weiteren
-Fr. 10 700
-6% für die weiteren
 Fr. 13 900
+2% für die weiteren
+Fr. 6 300
+3% für die weiteren
+Fr. 8 000
+4% für die weiteren
+Fr. 9 700
+5% für die weiteren
+Fr. 11 100
+6% für die weiteren
+Fr. 14 300
 7% für die weiteren
-Fr. 30 800
+Fr. 31 800
 8% für die weiteren
-Fr. 30 800
+Fr. 31 900
 9% für die weiteren
-Fr. 46 400
+Fr. 47 900
 10% für die weiteren
-Fr. 55 400
+Fr. 57 200
 11% für die weiteren
-Fr. 60 100
+Fr. 62 100
 12% für die weiteren
-Fr. 69 300
+Fr. 71 600
 13% für Einkommensteile über
-Fr. 354 100
+Fr. 365 800
 
 20
 
@@ -939,7 +939,7 @@ kantonalen Steueramt die einkassierten Steuerzahlungen. Die AHVAusgleichskasse e
 3 Der Regierungsrat regelt die Verteilung der Steuerbeträge auf
 Kanton und Gemeinden.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 21
 
@@ -1020,7 +1020,7 @@ a.
 § 43. 1 Die ergänzende Vermögenssteuer wird entsprechend der 3. SteuerBesitzesdauer, jedoch höchstens für 20 Jahre, erhoben. Ist die Veran- berechnung
 lagung aufgeschoben worden, gilt § 219 Abs. 2–5 sinngemäss.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 23
 
@@ -1053,48 +1053,48 @@ voll abgezogen; andere Schulden, wie Solidar- und Bürgschaftsschulden, nur inso
 
 VIII.70 Steuertarif
 
-§ 47.59 1 Die Vermögenssteuer beträgt (Grundtarif):
+§ 47. 1 Die Vermögenssteuer beträgt (Grundtarif):109
 0‰
 für die ersten
 Fr.
-77 000
+80 000
 ½‰ für die weiteren
-Fr. 231 000
+Fr. 238 000
 1‰
 für die weiteren
-Fr. 386 000
+Fr. 399 000
 1½‰ für die weiteren
-Fr. 616 000
+Fr. 636 000
 2‰
 für die weiteren
-Fr. 925 000
+Fr. 956 000
 2½‰ für die weiteren
-Fr. 923 000
+Fr. 953 000
 3‰
 für Vermögensteile über
-Fr. 3 158 000
+Fr. 3 262 000
 2 Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
 leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende,
 geschiedene und ledige Steuerpflichtige, die mit Kindern im Sinn von
 § 34 Abs. 1 lit. a zusammenleben, beträgt die Vermögenssteuer (Verheiratetentarif):
 0‰
 für die ersten
-Fr. 154 000
+Fr. 159 000
 ½‰ für die weiteren
-Fr. 231 000
+Fr. 239 000
 1‰
 für die weiteren
-Fr. 385 000
+Fr. 397 000
 1½‰ für die weiteren
-Fr. 616 000
+Fr. 637 000
 2‰
 für die weiteren
-Fr. 925 000
+Fr. 955 000
 2½‰ für die weiteren
-Fr. 924 000
+Fr. 955 000
 3‰
 für Vermögensteile über
-Fr. 3 235 000
+Fr. 3 342 000
 
 24
 
@@ -1128,7 +1128,7 @@ fliessende Einkünfte nach dem auf zwölf Monate berechneten Einkommen; nicht re
 § 50. 1 Das steuerbare Einkommen bemisst sich nach den Ein- II. Bemessungsperiode
 künften in der Steuerperiode.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 25
 
@@ -1218,7 +1218,7 @@ b.98 im Kanton gelegene Grundstücke vermitteln.
 schränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebs- Steuerpflicht
 stätten und Grundstücke ausserhalb des Kantons.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 27
 
@@ -1306,7 +1306,7 @@ f.
 die inländischen Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden- und Hinterlassenenversicherungskassen, mit Ausnahme
 der konzessionierten Versicherungsgesellschaften,
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 29
 
@@ -1391,7 +1391,7 @@ tober 197328 in seiner revidierten Fassung vom 29. November 2000
 mit Benennung Schweiz,
 b. Patente nach dem Patentgesetz vom 25. Juni 195414,
 c. ausländische Patente, die den Patenten nach lit. a oder b entsprechen.
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 31
 
@@ -1472,7 +1472,7 @@ einen inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte,
 des Sitzes oder der tatsächlichen Verwaltung in die Schweiz.
 3 Die aufgedeckten stillen Reserven sind jährlich zum Satz abzuschreiben, der für Abschreibungen auf den betreffenden Vermögenswerten steuerlich angewendet wird.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 33
 
@@ -1553,7 +1553,7 @@ Beteiligungen nach §§ 72 und 72 a oder Ausschüttungen stammen.
 4 Der kalkulatorische Zinssatz auf dem Sicherheitseigenkapital richtet sich nach der Rendite von zehnjährigen Bundesobligationen. Soweit
 dieses anteilmässig auf Forderungen aller Art gegenüber Nahestehenden entfällt, kann ein dem Drittvergleich entsprechender Zinssatz geltend gemacht werden; Abs. 3 lit. e bleibt vorbehalten.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 35
 
@@ -1637,7 +1637,7 @@ ein Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht
 abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird
 besteuert.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 37
 
@@ -1734,7 +1734,7 @@ anderen Gesellschaft begründete. Fällt die Beteiligungsquote infolge
 Teilveräusserung unter 10 Prozent, kann die Ermässigung für jeden
 folgenden Veräusserungsgewinn nur beansprucht werden, wenn die
 Beteiligung am Ende der Steuerperiode vor dem Verkauf einen Verkehrswert von mindestens 1 Million Franken hatte.77
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 39
 
@@ -1830,7 +1830,7 @@ den für jede Steuerperiode festgesetzt und erhoben.
 ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden. Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung
 des Sitzes, der Verwaltung, eines Geschäftsbetriebs oder einer Betriebsstätte ins Ausland sowie bei Abschluss der Liquidation.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 41
 
@@ -1931,7 +1931,7 @@ den Steuerabzug auszustellen,
 c. die Steuern periodisch dem kantonalen Steueramt abzuliefern, mit
 ihm darüber abzurechnen und ihm zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 43
 
@@ -2020,7 +2020,7 @@ licher Verwaltung im Kanton sind für die ihnen ausgerichteten Tantiemen, Sitzun
 und ähnlichen Vergütungen steuerpflichtig. Dies gilt auch, wenn diese
 Vergütungen einem Dritten zufliessen.101
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 45
 
@@ -2128,7 +2128,7 @@ a.
 zu zwei Fünfteln an den Kanton und zu drei Fünfteln an die politische der Steuer
 Gemeinde.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 47
 
@@ -2215,7 +2215,7 @@ a. die Steuerpflichtigen, für welche die Gemeinde als Einschätzungs- 1. Kommun
 gemeinde zuständig ist;
 Steuerregister
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 49
 
@@ -2301,7 +2301,7 @@ Zürich stimmberechtigt ist.
 4 Das Steuerrekursgericht wählt bei Beginn und auf Mitte einer
 Amtsperiode aus seinen Mitgliedern das Präsidium und das Vizepräsidium.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 51
 
@@ -2392,7 +2392,7 @@ Behörden Stillschweigen bewahren und Dritten den Einblick in amtliche Akten ver
 2 Eine Auskunft, einschliesslich der Öffnung von Akten, ist zulässig, wenn hiefür eine ausdrückliche gesetzliche Grundlage im Recht
 des Bundes oder des Kantons gegeben ist. Fehlt eine solche Grundlage, ist eine Auskunft nur zulässig, soweit sie im öffentlichen Interesse
 geboten ist. Über entsprechende Begehren entscheidet die Finanzdirektion.
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 53
 
@@ -2482,7 +2482,7 @@ ist auch die Zustellung an den Steuerpflichtigen gültig.
 und Schlussrechnung, können dem Steuerpflichtigen direkt zugestellt
 werden, auch wenn er einen Vertreter bestimmt hat.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 55
 
@@ -2571,7 +2571,7 @@ sind.
 a. die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder
 b. bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR11: Aufstellungen über Einnahmen und Ausgaben, über Vermögenslage sowie
 über Privatentnahmen und -einlagen der Steuerperiode.
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 57
 
@@ -2656,7 +2656,7 @@ kantonalen Steueramt mündlich zu vertreten.
 nach den Umständen anzunehmen ist, dass die Einschätzung unrichtig
 war, oder wenn die Gemeinde Anträge gestellt hat.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 59
 
@@ -2742,7 +2742,7 @@ sichtlich als unzulässig erweist, den Rekursgegnern zur Beantwortung
 zuzustellen. Dem Rekurrenten wird auf Verlangen ein Doppel der
 Rekursantwort zugestellt.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 61
 
@@ -2829,7 +2829,7 @@ Amtes wegen zugunsten des Steuerpflichtigen revidiert werden,
 1. Gründe
 a. wenn erhebliche Tatsachen oder entscheidende Beweismittel entdeckt werden,
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 63
 
@@ -2916,7 +2916,7 @@ bemühen.
 2 Die Nachsteuer wird für die letzten drei vor dem Todesjahr abgelaufenen Steuerperioden nach den Vorschriften über die ordentliche
 Veranlagung berechnet und samt Zins nachgefordert.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 65
 
@@ -3000,7 +3000,7 @@ Steueramt einzureichen.
 § 171. 1 Bei Abweisung eines Gesuchs um Steuerbefreiung kön- II. Verfahren
 nen Kosten auferlegt werden.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 67
 
@@ -3093,7 +3093,7 @@ b. oder je zur Hälfte mit provisorischen Rechnungen oder mit Schlussrechnungen 
 3 Im Übrigen bleibt vorbehalten, dass die Ehegatten von sich aus
 dem zuständigen Steueramt eine anderweitige Vereinbarung bekanntgegeben haben.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 69
 
@@ -3184,7 +3184,7 @@ kommt die Steuerhoheit für die laufende Steuerperiode der Zuzugs- des
 oder Sitzes
 gemeinde zu.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 71
 
@@ -3295,7 +3295,7 @@ gemeinden
 Personen, welche den einzelnen Kirchgemeinden angehören.
 3 Besteht zwischen Kirchgemeinden ein Zweckverband zur Vereinheitlichung des Steuerfusses, erfolgt die Ausscheidung nach dem gleichen Grundsatz im Gebiet des Zweckverbandes.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 73
 
@@ -3391,7 +3391,7 @@ wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert des Gr
 3 Die Grundstückgewinnsteuer wird aufgeschoben bei:
 a. Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung,
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 75
 
@@ -3462,7 +3462,7 @@ weiteren Leistungen des Erwerbers.
 zwanzig Jahren in Anrechnung bringen.
 3 Hat der Steuerpflichtige das Grundstück im Zwangsverwertungsverfahren erworben und ist er dabei als Pfandgläubiger oder Pfandbürge zu Verlust gekommen, darf er als Erwerbspreis den Verkehrswert im Zeitpunkt des Erwerbs in Anrechnung bringen.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 77
 
@@ -3572,7 +3572,7 @@ vollen 18 Jahren um
 vollen 19 Jahren um
 vollen 20 Jahren und mehr um
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 5%
 8%
@@ -3677,7 +3677,7 @@ b. zu einer solchen Handlung anstiftet oder dazu Hilfe leistet.
 Wiederholungsfall bis zu Fr. 50 000.
 3 Der Versuch einer Verheimlichung oder Beiseiteschaffung von
 Nachlasswerten ist strafbar.
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 81
 
@@ -3763,7 +3763,7 @@ b. des Kalenderjahres, in dem eine unrechtmässige Rückerstattung
 oder ein ungerechtfertigter Erlass erwirkt wurde oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseite geschafft
 wurden.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 83
 
@@ -3857,7 +3857,7 @@ eine Begründung enthalten.
 3 Im Bereich der Grundsteuern steht das Recht, Einsprache zu
 erheben, dem Angeschuldigten zu; die Einsprache ist beim Gemeindesteueramt einzureichen.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 85
 
@@ -3951,7 +3951,7 @@ betreffenden Gemeinde zu.
 3 Die Bestimmungen über den Steuerbezug und den Steuererlass
 für die Staatssteuern gelten sinngemäss.54
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 87
 
@@ -4048,7 +4048,7 @@ oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das am der berufl
 Betrags besteuert, wenn sie teilweise, mindestens aber zu 20 Prozent
 aus eigenen Mitteln erworben worden sind.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 89
 
@@ -4145,7 +4145,7 @@ wie Kapital- und Aufwertungsgewinne, die Auflösung von Rückstellungen und die 
 3 Für den Satz der Jahressteuer ist auf die Gesamtrendite abzustellen, die sich nach dem alten Steuergesetz in der Ende 1998 massgeblichen Fassung ergibt.
 4 Im Übrigen gelten jedoch die §§ 71, 76 und 82.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 91
 
@@ -4237,7 +4237,7 @@ kommissionen
 2 Der Lohn und die übrigen Anstellungsbedingungen richten sich
 nach bisherigem Recht.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 93
 
@@ -4310,7 +4310,7 @@ Aufteilung der gesamten Unterstützungsleistung auf die besonders betroffenen Ge
 6 Der Kanton überweist die Unterstützungsleistung den besonders
 betroffenen Gemeinden per Ende November des betreffenden Jahres.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 95
 
@@ -4404,7 +4404,7 @@ seit 1. Januar 2008.
 seit 1. Januar 2008.
 20
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 97
 
@@ -4505,7 +4505,7 @@ Kraft seit 1. Januar 2017.
 85 Fassung gemäss G vom 4. April 2016 (OS 71, 443; ABl 2015-05-15). In Kraft
 seit 1. Januar 2017.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 99
 
@@ -4559,3 +4559,20 @@ Kraft seit 1. Januar 2022.
 seit 1. Juli 2023.
 
 100
+
+Steuergesetz (StG)
+
+631.1
+
+108
+
+Fassung gemäss G vom 16. Mai 2022 (OS 78, 133; ABl 2021-04-27). In Kraft
+seit 1. Januar 2024.
+109 Fassung gemäss V über den Ausgleich der kalten Progression bei der Einkommens- und Vermögenssteuer ab 1. Januar 2024 vom 28. Juni 2023 (OS 78, 319;
+ABl 2023-07-21). In Kraft seit 1. Januar 2024.
+110 Fassung gemäss G vom 21. August 2023 (OS 78, 484; ABl 2022-08-26). In Kraft
+seit 1. Januar 2024.
+
+1. 1. 24 - 123
+
+101
