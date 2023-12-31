@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.112"
 title: "Mittel- und Berufsschullehrervollzugsverordnung"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/222522/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22028"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ lich.
 nehmen mit dem Personalamt die Abfindung gemäss § 26 des Personalgesetzes2 fest.
 § 8. Der Altersrücktritt erfolgt auf Ende eines Semesters.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 Altersrücktritt
 
@@ -144,7 +144,7 @@ Reduktion der Pflichtlektionenzahl um zwei Lektionen pro Woche
 ohne Besoldungskürzung. Bei einem Teilpensum erfolgt die Reduktion
 anteilmässig.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 3
 
@@ -215,15 +215,15 @@ unbezahltem Urlaub.
 § 22. Die gemäss §§ 85–90 der VVO13, 4 vorgesehenen Urlaube Persönliche
 können nicht kompensiert werden, falls sie nicht in die Unterrichtszeit Angelegenheiten
 fallen.
-§ 22 a.21 Lehrpersonen müssen den bezahlten Urlaub gemäss § 96 a Urlaub
-des anderen
-VVO4 wochenweise beziehen.
-Elternteils
+§ 22 a.22 Lehrpersonen müssen die bezahlten Urlaube gemäss §§ 96 Urlaub des
+anderen
+Abs. 5 und 96 a VVO4 wochenweise beziehen.
 
-13
+Elternteils und
+verlängerter
+Mutterschaftsurlaub
 
-§ 23.
-Das Mittelschul- und Berufsbildungsamt kann für Tätig- Tätigkeit an
+§ 23.13 Das Mittelschul- und Berufsbildungsamt kann für Tätig- Tätigkeit an
 keiten von Lehrpersonen an anderen öffentlichen Schulen sowie kan- andern Schulen
 Institutiotonalen oder eidgenössischen Institutionen und Konferenzen Entlas- und
 nen
@@ -240,16 +240,18 @@ von Auslagen für Reisen mit Schülergruppen und Schulklassen.
 § 25 a.11 Bietet eine Schule keine Verpflegungsmöglichkeit an, Verpflegungserhalten die dort tätigen Lehrpersonen, Vikarinnen und Vikare monat- zulage
 lich einen Beitrag an die Mittagsverpflegung. Dieser bemisst sich nach
 dem Umfang ihres Pensums und beträgt bei einem Vollpensum Fr. 100.
-§ 26. Die Schulleitungen bewilligen die dienstlichen Reisen von Auslandreisen
-Lehrpersonen ins Ausland.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 5
 
 413.112
+Auslandreisen
 
 Mittel- und Berufsschullehrervollzugsverordnung (MBVVO)
+
+§ 26. Die Schulleitungen bewilligen die dienstlichen Reisen von
+Lehrpersonen ins Ausland.
 
 VI. Schulleitungen
 Lektionenverpflichtung
@@ -285,15 +287,15 @@ VII. Übergangs- und Schlussbestimmungen
 
 § 30. 1 Die Schulkommission oder die Aufsichtskommission legt
 bei einer unbefristeten Anstellung die auf den Zeitpunkt der Überführung gültigen Pensen der bisherigen Lehrbeauftragten fest.
-2 Die Lehrpersonen, die in der gleichen Lohnklasse verbleiben,
-werden in der frankenmässig gleichen Stufe eingereiht.
-3 Die Lehrpersonen, die in eine höhere Lohnklasse aufsteigen, werden in die frankenmässig nächst höhere Stufe eingereiht.
-
 6
 
 Mittel- und Berufsschullehrervollzugsverordnung (MBVVO)
 
 413.112
+
+2 Die Lehrpersonen, die in der gleichen Lohnklasse verbleiben,
+werden in der frankenmässig gleichen Stufe eingereiht.
+3 Die Lehrpersonen, die in eine höhere Lohnklasse aufsteigen, werden in die frankenmässig nächst höhere Stufe eingereiht.
 
 § 31. Die Bildungsdirektion regelt für die Schuljahre 1999/2000 Mitarbeiterbeurteilung
 bis 2001/2002 das Verfahren für die Mitarbeiterbeurteilung.
@@ -327,23 +329,23 @@ In Kraft seit 1. Januar 2012.
 seit 1. August 2012.
 13 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 225; ABl 2012, 1053). In Kraft
 seit 1. August 2012.
-14 Aufgehoben durch RRB vom 9. Mai 2012 (OS 67, 225; ABl 2012, 1053). In
-Kraft seit 1. August 2012.
-15 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 479; ABl 2016-11-04). In
-Kraft seit 1. Januar 2017.
 2
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 7
 
 413.112
 
-16
+14
 
 Mittel- und Berufsschullehrervollzugsverordnung (MBVVO)
 
-Eingefügt durch RRB vom 7. Juni 2016 (OS 72, 386; ABl 2016-06-24). In Kraft
+Aufgehoben durch RRB vom 9. Mai 2012 (OS 67, 225; ABl 2012, 1053). In
+Kraft seit 1. August 2012.
+15 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 479; ABl 2016-11-04). In
+Kraft seit 1. Januar 2017.
+16 Eingefügt durch RRB vom 7. Juni 2016 (OS 72, 386; ABl 2016-06-24). In Kraft
 seit 1. August 2017.
 17 Fassung gemäss RRB vom 7. Juni 2016 (OS 72, 386; ABl 2016-06-24). In Kraft
 seit 1. August 2018.
@@ -355,5 +357,7 @@ Kraft seit 1. Januar 2021.
 seit 1. Oktober 2022.
 21 Fassung gemäss RRB vom 31. August 2022 (OS 77, 467; ABl 2022-09-09). In
 Kraft seit 1. Juli 2022.
+22 Fassung gemäss RRB vom 10. Januar 2024 (OS 79, 14; ABl 2024-01-19). In Kraft
+seit 1. Januar 2024.
 
 8
