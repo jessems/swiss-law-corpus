@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Loi fédérale du 3 février 1995 sur l'armée et l'administration militaire (Loi sur l'armée, LAAM)"
 short: "LAAM"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20230901-fr-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20240101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’armée et l’administration militaire
 
 (Loi sur l’armée, LAAM)[^1]
 
-du 3 février 1995 (État le 1<sup>er</sup> septembre 2023)
+du 3 février 1995 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -42,7 +42,7 @@ Lorsque les moyens des autorités civiles en Suisse ne suffisent plus, elle leur
 
 - a. faire face à une menace grave pesant sur la sécurité intérieure;
 - b. faire face à des catastrophes et à d’autres situations extraordinaires.
-- c. assurer la protection de personnes ou la protection de biens particulièrement dignes de protection, en particulier les infrastructures indispensables au fonctionnement de la société, de l’économie ou de l’État (infrastructures critiques);
+- c.[^6] assurer la protection de personnes ou la protection de biens particulièrement dignes de protection, en particulier l’approvisionnement en eau potable et en énergie, les infrastructures d’information, de communication et de transports ainsi que d’autres installations, processus et systèmes essentiels au fonctionnement de l’économie et au bien-être de la population (infrastructures critiques);
 - d. accomplir des tâches relevant du Réseau national de sécurité ou des services coordonnés;
 - e. faire face à des situations de surcharge extrême ou accomplir des tâches que les autorités civiles ne peuvent accomplir faute de moyens ou de personnel appropriés;
 - f. accomplir d’autres tâches d’importance nationale ou internationale.
@@ -67,7 +67,7 @@ Elle peut au surplus:
 
 ## Chapitre 1 Dispositions générales
 
-###### Art. 2[^6] Principe
+###### Art. 2[^7] Principe
 
 <sup>1</sup> Tout Suisse est astreint au service militaire.
 
@@ -77,7 +77,7 @@ Elle peut au surplus:
 
 <sup>1</sup> Toute Suissesse peut se porter volontaire pour accomplir le service militaire.
 
-<sup>2</sup> Si sa demande est acceptée, elle est enrôlée. Si, lors du recrutement, elle est déclarée apte au service et qu’elle s’engage à assumer la fonction militaire qui lui est attribuée, elle est astreinte au service militaire.[^7]
+<sup>2</sup> Si sa demande est acceptée, elle est enrôlée. Si, lors du recrutement, elle est déclarée apte au service et qu’elle s’engage à assumer la fonction militaire qui lui est attribuée, elle est astreinte au service militaire.[^8]
 
 <sup>3</sup> Elle a les mêmes droits et les mêmes devoirs que les militaires de sexe masculin. Le Conseil fédéral peut prévoir des exceptions, en particulier en ce qui concerne la libération du service militaire, la durée des services, l’affectation et l’avancement.
 
@@ -85,9 +85,9 @@ Elle peut au surplus:
 
 <sup>1</sup> En temps de paix, les Suisses de l’étranger sont dispensés du recrutement et du service militaire. Le Conseil fédéral peut prévoir des exceptions, en particulier pour les Suisses de l’étranger domiciliés dans les États voisins de la Suisse.
 
-<sup>2</sup> Les Suisses de l’étranger peuvent se porter volontaires pour accomplir le service militaire. Si leur demande est acceptée, ils sont enrôlés. Si, lors du recrutement, ils sont déclarés aptes au service et qu’ils s’engagent à assumer la fonction militaire qui leur est attribuée, ils sont astreints au service militaire.[^8]
+<sup>2</sup> Les Suisses de l’étranger peuvent se porter volontaires pour accomplir le service militaire. Si leur demande est acceptée, ils sont enrôlés. Si, lors du recrutement, ils sont déclarés aptes au service et qu’ils s’engagent à assumer la fonction militaire qui leur est attribuée, ils sont astreints au service militaire.[^9]
 
-<sup>3</sup> Tout Suisse de l’étranger peut être convoqué pour le service de défense nationale (art. 76).[^9]
+<sup>3</sup> Tout Suisse de l’étranger peut être convoqué pour le service de défense nationale (art. 76).[^10]
 
 <sup>4</sup> Toute personne qui séjourne à l’étranger plus de six ans sans interruption et dont l’armée n’a pas besoin est incorporée dans l’armée, à son retour, uniquement si elle en fait la demande.
 
@@ -114,11 +114,11 @@ Le Conseil fédéral peut ordonner que soient attribués ou affectés à l’arm
 
 - a. les Suisses et les Suissesses qui ne sont pas astreints à la protection civile et qui se mettent volontairement à la disposition de l’armée;
 - b. en cas de service actif, les personnes exclues du service militaire conformément aux art. 21 à 23;
-- c.[^10] les personnes déclarées inaptes au service militaire et au service de protection civile pour des raisons médicales dont le taux d’invalidité est inférieur à 40 % et qui déposent une demande pour accomplir du service plutôt que de payer la taxe d’exemption de l’obligation de servir.
+- c.[^11] les personnes déclarées inaptes au service militaire et au service de protection civile pour des raisons médicales dont le taux d’invalidité est inférieur à 40 % et qui déposent une demande pour accomplir du service plutôt que de payer la taxe d’exemption de l’obligation de servir.
 
 <sup>2</sup> Les personnes attribuées ou affectées à l’armée ont les mêmes droits et les mêmes devoirs que les autres militaires. Le Conseil fédéral peut prévoir des exceptions.
 
-###### Art. 6a[^11] Attestation de l’accomplissement des obligations militaires
+###### Art. 6a[^12] Attestation de l’accomplissement des obligations militaires
 
 <sup>1</sup> Les personnes astreintes au service militaire reçoivent un document dans lequel l’accomplissement de leurs obligations militaires est attesté.
 
@@ -126,15 +126,15 @@ Le Conseil fédéral peut ordonner que soient attribués ou affectés à l’arm
 
 ## Chapitre 2 Définition des obligations militaires
 
-### Section 1 Conscription et recrutement[^12]
+### Section 1 Conscription et recrutement[^13]
 
-###### Art. 7[^13] Conscription
+###### Art. 7[^14] Conscription
 
 <sup>1</sup> Les personnes astreintes au service militaire sont enrôlées au début de l’année au cours de laquelle elles atteignent l’âge de 18 ans.
 
 <sup>2</sup> Elles s’annoncent aux autorités militaires compétentes pour être inscrites aux rôles militaires et fournir les données visées à l’art. 27. L’obligation de s’annoncer s’éteint à la fin de l’année au cours de laquelle elles atteignent l’âge de 29 ans.
 
-###### Art. 8[^14] Obligation de participer à la séance d’information
+###### Art. 8[^15] Obligation de participer à la séance d’information
 
 <sup>1</sup>
 
@@ -147,17 +147,17 @@ Les conscrits participent à une séance d’information, au cours de laquelle:
 
 <sup>3</sup> La séance d’information est ouverte aux Suisses de l’étranger et aux Suissesses qui ne sont pas enrôlés.
 
-###### Art. 9[^15] Obligation de participer au recrutement
+###### Art. 9[^16] Obligation de participer au recrutement
 
 <sup>1</sup> Les conscrits participent au recrutement. Le Conseil fédéral peut prévoir des exceptions pour les cas manifestes d’inaptitude au service.
 
-<sup>2</sup> Les conscrits passent le recrutement au plus tôt au début de leur 19<sup>e</sup> année et au plus tard à la fin de l’année au cours de laquelle ils atteignent l’âge de 24 ans.[^16]
+<sup>2</sup> Les conscrits passent le recrutement au plus tôt au début de leur 19<sup>e</sup> année et au plus tard à la fin de l’année au cours de laquelle ils atteignent l’âge de 24 ans.[^17]
 
-<sup>3</sup> Le Conseil fédéral peut prévoir un recrutement ultérieur si les services d’instruction obligatoires (art. 42) peuvent encore être accomplis dans les limites d’âge visées à l’art. 13. Le recrutement ultérieur est soumis au consentement des personnes concernées.[^17]
+<sup>3</sup> Le Conseil fédéral peut prévoir un recrutement ultérieur si les services d’instruction obligatoires (art. 42) peuvent encore être accomplis dans les limites d’âge visées à l’art. 13. Le recrutement ultérieur est soumis au consentement des personnes concernées.[^18]
 
-<sup>4</sup> Les conscrits peuvent être convoqués au recrutement à partir du moment où ils doivent accomplir l’école de recrues (art. 49, al. 1).[^18]
+<sup>4</sup> Les conscrits peuvent être convoqués au recrutement à partir du moment où ils doivent accomplir l’école de recrues (art. 49, al. 1).[^19]
 
-###### Art. 10[^19] Objet du recrutement
+###### Art. 10[^20] Objet du recrutement
 
 <sup>1</sup>
 
@@ -166,31 +166,31 @@ Le recrutement des conscrits consiste à traiter, au moyen d’examens, de tests
 - a. déterminer le profil de prestations;
 - b. apprécier l’aptitude à effectuer le service militaire ou le service de protection civile;
 - c. vérifier s’il existe des motifs empêchant la remise de l’arme personnelle;
-- d. décider de l’affectation à une fonction militaire.[^20]
+- d. décider de l’affectation à une fonction militaire.[^21]
 
 <sup>2</sup> Les jours de recrutement sont imputés sur la durée totale des services d’instruction (art. 42).
 
 ###### Art. 11 Compétences, répartition des frais
 
-<sup>1</sup> Chaque année, les communes annoncent gratuitement aux autorités militaires cantonales le nom, les prénoms, l’adresse et le numéro AVS[^21] des futurs conscrits qui figurent dans leur registre des habitants.[^22]
+<sup>1</sup> Chaque année, les communes annoncent gratuitement aux autorités militaires cantonales le nom, les prénoms, l’adresse et le numéro AVS[^22] des futurs conscrits qui figurent dans leur registre des habitants.[^23]
 
 <sup>2</sup>
 
 Les tâches suivantes incombent aux cantons:
 
-- a.[^23] inscrire les futurs conscrits aux rôles militaires;
-- b.[^24] organiser la séance d’information;
-- c.[^25] délivrer aux conscrits lors de la séance d’information le document dans lequel l’accomplissement de leurs obligations militaires sera attesté;
+- a.[^24] inscrire les futurs conscrits aux rôles militaires;
+- b.[^25] organiser la séance d’information;
+- c.[^26] délivrer aux conscrits lors de la séance d’information le document dans lequel l’accomplissement de leurs obligations militaires sera attesté;
 - d. ils apportent leur concours lors du recrutement;
-- e.[^26] ils invitent les femmes à la séance d’information.
+- e.[^27] ils invitent les femmes à la séance d’information.
 
-<sup>2bis</sup> Le Conseil fédéral fixe les objectifs de la séance d’information, les informations à transmettre et les données à recueillir. Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) règle les modalités.[^27]
+<sup>2bis</sup> Le Conseil fédéral fixe les objectifs de la séance d’information, les informations à transmettre et les données à recueillir. Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) règle les modalités.[^28]
 
-<sup>3</sup> La Confédération organise le recrutement. Elle assiste les cantons pour ce qui est des Suisses de l’étranger astreints à l’obligation de servir dans l’armée[^28].
+<sup>3</sup> La Confédération organise le recrutement. Elle assiste les cantons pour ce qui est des Suisses de l’étranger astreints à l’obligation de servir dans l’armée[^29].
 
-<sup>4</sup> Les frais du recrutement sont à la charge de la Confédération. Les cantons prennent à leur charge les frais de la séance d’information.[^29]
+<sup>4</sup> Les frais du recrutement sont à la charge de la Confédération. Les cantons prennent à leur charge les frais de la séance d’information.[^30]
 
-### Section 2[^30] Service militaire
+### Section 2[^31] Service militaire
 
 ###### Art. 12 Principe
 
@@ -202,15 +202,15 @@ Les personnes astreintes au service militaire et aptes au service accomplissent 
 - d. le service actif (art. 76 à 91);
 - e. les devoirs généraux hors du service (art. 25).
 
-###### Art. 13[^31] Limites d’âge déterminant l’obligation de servir dans l’armée
+###### Art. 13[^32] Limites d’âge déterminant l’obligation de servir dans l’armée
 
 <sup>1</sup>
 
 L’obligation de servir dans l’armée s’éteint:
 
 - a. pour les militaires de la troupe et les sous-officiers: à la fin de la douzième année après l’achèvement de l’école de recrues;
-- a<sup>bis</sup>.[^32] pour les conscrits libérés de l’obligation d’accomplir le service militaire en vertu de l’art. 49, al. 2: à la fin de la douzième année après leur libération;
-- b.[^33]
+- a<sup>bis</sup>.[^33] pour les conscrits libérés de l’obligation d’accomplir le service militaire en vertu de l’art. 49, al. 2: à la fin de la douzième année après leur libération;
+- b.[^34]
   pour les sous-officiers supérieurs:
   - 1.
     qui ne sont pas incorporés dans les états-majors des Grandes Unités:
@@ -231,9 +231,22 @@ Le Conseil fédéral peut:
 
 - a. abaisser de cinq ans au plus les limites d’âge pour gérer l’effectif de l’armée;
 - b. relever de cinq ans au plus les limites d’âge applicables à un service actif ou à un service d’appui;
-- c.[^34] prévoir que les sous-officiers supérieurs, les officiers et les spécialistes peuvent prolonger la durée de leur obligation de servir en cas de besoin de l’armée, mais au plus tard jusqu’à la fin de l’année au cours de laquelle ils atteignent l’âge de 65 ans.
+- c.[^35] prévoir que les sous-officiers supérieurs, les officiers et les spécialistes peuvent prolonger la durée de leur obligation de servir en cas de besoin de l’armée, mais au plus tard jusqu’à la fin de l’année au cours de laquelle ils atteignent l’âge de 65 ans.
 
-###### Art. 14[^35]
+###### Art. 14[^36] Contrôle de loyauté
+
+<sup>1</sup>
+
+La loyauté des militaires peut être contrôlée dans les cas suivants:
+
+- a. ils sont régulièrement appelés à représenter la Suisse à l’étranger dans le cadre de leur fonction et pourraient porter à ce titre une atteinte considérable à l’image de la Confédération;
+- b. ils sont appelés à exercer, dans le cadre de leur fonction, des compétences décisionnelles ou des tâches de surveillance dans d’importantes affaires financières ou fiscales et pourraient porter à ce titre une atteinte considérable aux intérêts financiers de la Confédération.
+
+<sup>2</sup> Le Conseil fédéral désigne les fonctions soumises au contrôle. Il s’en tient au strict nécessaire.
+
+<sup>3</sup> Les services spécialisés chargés des contrôles de sécurité relatifs à des personnes au sens de l’art. 31, al. 2, de la loi du 18 décembre 2020 sur la sécurité de l’information (LSI)[^37] réalisent le contrôle de loyauté. La procédure est régie par les dispositions de la LSI relatives au contrôle de sécurité, qui s’appliquent par analogie.
+
+<sup>4</sup> Lorsque les militaires sont soumis simultanément à un contrôle de sécurité au sens de la LSI, les deux procédures sont combinées.
 
 ###### Art. 15 Obligation de revêtir un grade ou une fonction
 
@@ -241,13 +254,13 @@ Tout militaire peut être tenu de revêtir un grade et d’exercer un commandeme
 
 ###### Art. 16 Service militaire sans arme
 
-<sup>1</sup> Les hommes astreints au service militaire qui ne peuvent concilier le service militaire armé avec leur conscience accomplissent leur service militaire sans arme.[^36]
+<sup>1</sup> Les hommes astreints au service militaire qui ne peuvent concilier le service militaire armé avec leur conscience accomplissent leur service militaire sans arme.[^38]
 
 <sup>2</sup> L’autorité compétente chargée d’accorder les autorisations statue sur les demandes d’admission au service militaire sans arme. Le Conseil fédéral en règle la compétence et l’organisation.
 
 ###### Art. 17 Exemption des parlementaires
 
-<sup>1</sup> Les membres de l’Assemblée fédérale sont exemptés du service d’instruction et du service d’appui pendant la durée des sessions, des séances des commissions et des séances des groupes des deux conseils.[^37]
+<sup>1</sup> Les membres de l’Assemblée fédérale sont exemptés du service d’instruction et du service d’appui pendant la durée des sessions, des séances des commissions et des séances des groupes des deux conseils.[^39]
 
 <sup>2</sup> Ils doivent rattraper uniquement les services d’instruction leur permettant de revêtir un grade supérieur ou une nouvelle fonction.
 
@@ -259,7 +272,7 @@ Sont exemptés du service militaire tant qu’ils exercent leur fonction ou leur
 
 - a. les personnes qui exercent la charge de conseiller fédéral, de chancelier ou de vice-chancelier de la Confédération;
 - b. les ecclésiastiques non incorporés comme aumôniers;
-- c.[^38]
+- c.[^40]
   les professionnels occupés à titre principal suivants:
   - 1. les membres du personnel médical nécessaires pour assurer le fonctionnement des établissements médicaux civils et qui ne sont pas indispensables à l’armée pour accomplir des tâches médicales,
   - 2. les membres des services de sauvetage qui ne sont pas indispensables à l’armée pour ses propres services de sauvetage,
@@ -269,26 +282,26 @@ Sont exemptés du service militaire tant qu’ils exercent leur fonction ou leur
   - 6. les employés des services postaux, des entreprises de transport titulaires d’une concession fédérale ou de l’administration qui, en situation extraordinaire, sont indispensables au Réseau national de sécurité,
   - 7. les membres des sapeurs-pompiers et des services de défense reconnus par l’État,
   - 8. le personnel indispensable pour assurer le service civil de la navigation aérienne qui n’est pas absolument nécessaire au service militaire de la navigation aérienne.
-- d. à i.[^39] ...
-- j.[^40] ...
+- d. à i.[^41] ...
+- j.[^42] ...
 
-<sup>2</sup> Exceptionnellement et si les circonstances le justifient, le DDPS peut exempter d’autres professionnels occupés à titre principal auprès d’institutions ou de services publics ou privés qui exercent des activités vitales ou indispensables pour l’aide d’urgence ou en cas de catastrophe, dans la mesure où ils ne sont pas absolument nécessaires à l’armée pour des tâches analogues.[^41]
+<sup>2</sup> Exceptionnellement et si les circonstances le justifient, le DDPS peut exempter d’autres professionnels occupés à titre principal auprès d’institutions ou de services publics ou privés qui exercent des activités vitales ou indispensables pour l’aide d’urgence ou en cas de catastrophe, dans la mesure où ils ne sont pas absolument nécessaires à l’armée pour des tâches analogues.[^43]
 
 <sup>3</sup> Les personnes qui exercent la charge de conseiller fédéral, de chancelier ou de vice-chancelier de la Confédération sont exemptées d’office; les autres personnes le sont sur demande. La demande est déposée en commun par la personne astreinte et son employeur ou le service auquel elle est subordonnée.
 
 <sup>4</sup> Le Conseil fédéral règle les détails, notamment en ce qui concerne les institutions, les personnes et les activités, ainsi que la compétence de décider en la matière.
 
-<sup>5</sup> Les personnes astreintes au service militaire conformément à l’al. 1, let. c, ne sont exemptées qu’après avoir accompli l’école de recrues.[^42]
+<sup>5</sup> Les personnes astreintes au service militaire conformément à l’al. 1, let. c, ne sont exemptées qu’après avoir accompli l’école de recrues.[^44]
 
-<sup>6</sup> Ne sont pas exemptés du service les militaires qui sont incorporés en qualité de cyberspécialistes et qui sont indispensables à l’armée.[^43]
+<sup>6</sup> Ne sont pas exemptés du service les militaires qui sont incorporés en qualité de cyberspécialistes et qui sont indispensables à l’armée.[^45]
 
-###### Art. 19[^44] Réincorporation
+###### Art. 19[^46] Réincorporation
 
 Toute personne, exemptée du service militaire en vertu de l’art. 18 et dont l’armée a encore besoin, est réincorporée lorsque le motif de l’exemption est caduc.
 
 ###### Art. 20 Nouvelle appréciation de l’aptitude au service; nouvelle incorporation
 
-<sup>1</sup> Le Service médico-militaire peut ordonner d’office une nouvelle appréciation de l’aptitude au service militaire.[^45]
+<sup>1</sup> Le Service médico-militaire peut ordonner d’office une nouvelle appréciation de l’aptitude au service militaire.[^47]
 
 <sup>1bis</sup>
 
@@ -299,17 +312,17 @@ Peuvent déposer par écrit une demande motivée en vue d’une nouvelle appréc
 - c. les médecins traitants et les médecins experts civils;
 - d. les autorités de l’administration militaire et l’assurance militaire;
 - e. les autorités pénales militaires;
-- f. l’Office fédéral du service civil[^46], même oralement dans le cadre du recrutement.[^47]
+- f. l’Office fédéral du service civil[^48], même oralement dans le cadre du recrutement.[^49]
 
-<sup>1ter</sup> Les personnes qui sont, en tout ou en partie, incapables de discernement quant à leurs obligations de service sont inaptes au service. Les autorités de protection de l’adulte annoncent sans retard au commandement des Opérations[^48] toutes les curatelles, entrées en force ou levées, qui concernent des conscrits ou des militaires. Le commandement des Opérations[^49] les transmet aux organes de recrutement et aux commandants d’arrondissement.[^50] [^51]
+<sup>1ter</sup> Les personnes qui sont, en tout ou en partie, incapables de discernement quant à leurs obligations de service sont inaptes au service. Les autorités de protection de l’adulte annoncent sans retard au commandement des Opérations[^50] toutes les curatelles, entrées en force ou levées, qui concernent des conscrits ou des militaires. Le commandement des Opérations[^51] les transmet aux organes de recrutement et aux commandants d’arrondissement.[^52] [^53]
 
 <sup>2</sup> L’incorporation ainsi que l’affectation de tout militaire peuvent être modifiées en tout temps.
 
 <sup>3</sup> Le Conseil fédéral règle les conditions et la procédure.
 
-### Section 3 Non-recrutement, exclusion de l’armée et dégradation[^52]
+### Section 3 Non-recrutement, exclusion de l’armée et dégradation[^54]
 
-###### Art. 21[^53] Non-recrutement[^54]
+###### Art. 21[^55] Non-recrutement[^56]
 
 <sup>1</sup>
 
@@ -319,18 +332,18 @@ Ne sont pas recrutés les conscrits:
   dont la présence est incompatible avec les impératifs du service militaire parce que, par un jugement entré en force:
   - 1. ils ont été condamnés pour un crime ou un délit,
   - 2. ils ont été soumis à une mesure privative de liberté;
-- b. à qui aucune arme personnelle ne peut être remise (art. 113, al. 1).[^55]
+- b. à qui aucune arme personnelle ne peut être remise (art. 113, al. 1).[^57]
 
 <sup>2</sup>
 
 À leur demande, les personnes visées à l’al. 1 peuvent être admises au recrutement si l’armée a besoin d’elles et si:
 
 - a. dans le cas visé à l’al. 1, let. a, elles ont subi avec succès la mise à l’épreuve en cas de condamnation avec sursis ou sursis partiel ou en cas de libération conditionnelle;
-- b. dans le cas visé à l’al. 1, let. b, aucun motif n’empêche plus la remise de l’arme personnelle.[^56]
+- b. dans le cas visé à l’al. 1, let. b, aucun motif n’empêche plus la remise de l’arme personnelle.[^58]
 
 <sup>3</sup> L’admission peut être révoquée s’il s’avère que les conditions auxquelles elle était soumise n’étaient pas remplies.
 
-###### Art. 22[^57] Exclusion de l’armée[^58]
+###### Art. 22[^59] Exclusion de l’armée[^60]
 
 <sup>1</sup>
 
@@ -340,26 +353,26 @@ Sont exclus de l’armée les militaires:
   dont la présence est incompatible avec les impératifs du service militaire parce que, par un jugement entré en force:
   - 1. ils ont été condamnés pour un crime ou un délit,
   - 2. ils ont été soumis à une mesure privative de liberté;
-- b. à qui aucune arme personnelle ne peut être remise (art. 113, al. 1).[^59]
+- b. à qui aucune arme personnelle ne peut être remise (art. 113, al. 1).[^61]
 
 <sup>2</sup>
 
 À leur demande, les personnes visées à l’al. 1 peuvent être réintégrées si l’armée a besoin d’elles et si:
 
 - a. dans le cas visé à l’al. 1, let. a, elles ont subi avec succès la mise à l’épreuve en cas de condamnation avec sursis ou sursis partiel ou en cas de libération conditionnelle;
-- b. dans le cas visé à l’al. 1, let. b, aucun motif n’empêche plus la remise de l’arme personnelle.[^60]
+- b. dans le cas visé à l’al. 1, let. b, aucun motif n’empêche plus la remise de l’arme personnelle.[^62]
 
 <sup>3</sup> La réintégration peut être révoquée s’il s’avère que les conditions auxquelles elle était soumise n’étaient pas remplies.
 
-###### Art. 22a[^61] Dégradation en raison d’une condamnation pénale
+###### Art. 22a[^63] Dégradation en raison d’une condamnation pénale
 
 <sup>1</sup> Le militaire qui s’est rendu indigne de son grade en raison d’une condamnation pour un crime ou un délit est dégradé.
 
 <sup>2</sup> L’autorité qui prononce la dégradation décide par la même occasion si la personne concernée peut encore être convoquée pour accomplir du service.
 
-###### Art. 23[^62] Compétence et accès aux données
+###### Art. 23[^64] Compétence et accès aux données
 
-<sup>1</sup> Le commandement des Opérations[^63] [^64] est l’autorité compétente pour les décisions visées aux art. 21 à 22*a*.
+<sup>1</sup> Le commandement des Opérations[^65] [^66] est l’autorité compétente pour les décisions visées aux art. 21 à 22*a*.
 
 <sup>2</sup>
 
@@ -370,17 +383,17 @@ Pour statuer, il peut:
 - c. demander des extraits du registre des poursuites et faillites et consulter les dossiers concernés;
 - d. demander l’exécution d’un contrôle de sécurité relatif aux personnes.
 
-<sup>3</sup> Si un tribunal militaire a expressément renoncé à prononcer l’exclusion de l’armée ou la dégradation, le commandement des Opérations[^65] est tenu par cette décision.
+<sup>3</sup> Si un tribunal militaire a expressément renoncé à prononcer l’exclusion de l’armée ou la dégradation, le commandement des Opérations[^67] est tenu par cette décision.
 
-###### Art. 24 Officiers et sous-officiers affectés à une autre fonction[^66]
+###### Art. 24 Officiers et sous-officiers affectés à une autre fonction[^68]
 
-<sup>1</sup> Les militaires qui se révèlent incapables de remplir leur fonction sont affectés immédiatement à une fonction qu’ils sont aptes à remplir.[^67]
+<sup>1</sup> Les militaires qui se révèlent incapables de remplir leur fonction sont affectés immédiatement à une fonction qu’ils sont aptes à remplir.[^69]
 
 <sup>2</sup> Le Conseil fédéral règle la compétence et la procédure.
 
-### Section 4 Devoirs hors du service[^68]
+### Section 4 Devoirs hors du service[^70]
 
-###### Art. 25 Devoirs généraux[^69]
+###### Art. 25 Devoirs généraux[^71]
 
 <sup>1</sup>
 
@@ -389,34 +402,34 @@ Hors du service, les personnes astreintes au service militaire ont les devoirs s
 - a. conserver l’équipement personnel en lieu sûr et le maintenir en bon état (art. 112);
 - b. s’annoncer (art. 27);
 - c. accomplir le tir obligatoire (art. 63);
-- d. se conformer aux prescriptions concernant le comportement hors du service.[^70]
+- d. se conformer aux prescriptions concernant le comportement hors du service.[^72]
 
 <sup>2</sup> Le Conseil fédéral peut émettre des prescriptions garantissant que des militaires incorporés dans certaines formations ou exerçant certaines fonctions soient atteignables hors du service.
 
-###### Art. 26[^71] Obligations particulières
+###### Art. 26[^73] Obligations particulières
 
 Hors du service, les personnes astreintes au service militaire ont l’obligation légale de se présenter:
 
 - a. aux auditions pour conscrits et militaires soumis aux contrôles de sécurité relatifs aux personnes;
 - b. aux examens médicaux en vue d’une nouvelle appréciation de l’aptitude au service.
 
-###### Art. 27 Obligation de s’annoncer[^72]
+###### Art. 27 Obligation de s’annoncer[^74]
 
 <sup>1</sup>
 
-Les personnes astreintes au service militaire, y compris les conscrits, et les doubles nationaux non astreints au service militaire communiquent spontanément au commandant d’arrondissement de leur canton de domicile les données personnelles ci-après, ainsi que toutes les modifications les concernant:[^73]
+Les personnes astreintes au service militaire, y compris les conscrits, et les doubles nationaux non astreints au service militaire communiquent spontanément au commandant d’arrondissement de leur canton de domicile les données personnelles ci-après, ainsi que toutes les modifications les concernant:[^75]
 
 - a. nom, prénoms, date de naissance;
-- b.[^74] adresse du domicile, adresse postale, adresse électronique et numéro de téléphone portable;
+- b.[^76] adresse du domicile, adresse postale, adresse électronique et numéro de téléphone portable;
 - c. langue maternelle, commune et canton d’origine;
-- d. formation et activité professionnelle.[^75]
+- d. formation et activité professionnelle.[^77]
 
 <sup>1bis</sup>
 
-Ils communiquent spontanément au commandement des Opérations[^76] les données ci-après, ainsi que toutes les modifications les concernant:
+Ils communiquent spontanément au commandement des Opérations[^78] les données ci-après, ainsi que toutes les modifications les concernant:
 
 - a. les condamnations pénales exécutoires pour un crime ou un délit et les condamnations pénales exécutoires à une mesure entraînant une privation de liberté;
-- b. les saisies infructueuses et les déclarations de faillite.[^77]
+- b. les saisies infructueuses et les déclarations de faillite.[^79]
 
 <sup>2</sup> Le Conseil fédéral règle l’obligation de s’annoncer pour les Suisses de l’étranger, ainsi que pour les personnes qui accomplissent un service civil et celles qui sont au bénéfice d’un congé à l’étranger.
 
@@ -430,9 +443,9 @@ Ils communiquent spontanément au commandement des Opérations[^76] les données
 
 <sup>2</sup> Des restrictions sont admissibles uniquement dans la mesure où l’instruction ou l’engagement spécifique l’exigent.
 
-<sup>3</sup> Le Conseil fédéral édicte les dispositions fixant les droits et les devoirs des militaires.[^78]
+<sup>3</sup> Le Conseil fédéral édicte les dispositions fixant les droits et les devoirs des militaires.[^80]
 
-###### Art. 29[^79] Entretien
+###### Art. 29[^81] Entretien
 
 <sup>1</sup> Les militaires en service reçoivent de la Confédération la solde et la subsistance.
 
@@ -442,17 +455,17 @@ Ils communiquent spontanément au commandement des Opérations[^76] les données
 
 <sup>4</sup> L’Assemblée fédérale édicte les dispositions relatives à la solde, à la subsistance, au logement et aux voyages de service.
 
-###### Art. 29a[^80] Indemnités de formation
+###### Art. 29a[^82] Indemnités de formation
 
-<sup>1</sup> La Confédération peut octroyer aux militaires de milice qui accomplissent une école de cadres et le service pratique en vue d’une formation de sous-officier, de sous-officier supérieur ou d’officier jusqu’au niveau de l’état-major de corps de troupe une contribution financière que ceux-ci pourront utiliser pour suivre des formations civiles.[^81]
+<sup>1</sup> La Confédération peut octroyer aux militaires de milice qui accomplissent une école de cadres et le service pratique en vue d’une formation de sous-officier, de sous-officier supérieur ou d’officier jusqu’au niveau de l’état-major de corps de troupe une contribution financière que ceux-ci pourront utiliser pour suivre des formations civiles.[^83]
 
 <sup>2</sup> Le Conseil fédéral édicte les dispositions relatives aux indemnités de formation.
 
 ###### Art. 30 Indemnité pour perte de gain
 
-<sup>1</sup> Toute personne qui effectue du service militaire a droit à une indemnité pour perte de gain.[^82]
+<sup>1</sup> Toute personne qui effectue du service militaire a droit à une indemnité pour perte de gain.[^84]
 
-<sup>1bis</sup> La période entre l’école de recrues et des services d’instruction destinés à l’obtention du grade de sergent, de sergent-major, de sergent-major chef, de fourrier ou de lieutenant, ou entre des services d’instruction de ce type, donne droit à la solde et à l’indemnité pour perte de gain pour autant que les intervalles entre les services n’excèdent pas six semaines.[^83]
+<sup>1bis</sup> La période entre l’école de recrues et des services d’instruction destinés à l’obtention du grade de sergent, de sergent-major, de sergent-major chef, de fourrier ou de lieutenant, ou entre des services d’instruction de ce type, donne droit à la solde et à l’indemnité pour perte de gain pour autant que les intervalles entre les services n’excèdent pas six semaines.[^85]
 
 <sup>2</sup> L’indemnité pour perte de gain est réglée par la loi.
 
@@ -460,7 +473,7 @@ Ils communiquent spontanément au commandement des Opérations[^76] les données
 
 <sup>1</sup> Des services sont à la disposition des militaires pour leur prodiguer conseils et assistance dans les domaines médical, spirituel, psychologique ou social en relation avec le service militaire.
 
-<sup>2</sup> Les différents services sont pris en charge par la Confédération. Ils sont habilités à traiter des données personnelles, y compris des données sensibles, à condition et aussi longtemps que l’exécution de leurs tâches l’exige.[^84]
+<sup>2</sup> Les différents services sont pris en charge par la Confédération. Ils sont habilités à traiter des données personnelles, y compris des données sensibles, à condition et aussi longtemps que l’exécution de leurs tâches l’exige.[^86]
 
 ## Chapitre 2 Devoirs généraux
 
@@ -480,11 +493,11 @@ Ils communiquent spontanément au commandement des Opérations[^76] les données
 
 ## Chapitre 3 Maladie et accident
 
-###### Art. 34[^85] Assurance
+###### Art. 34[^87] Assurance
 
 L’assurance des conscrits et des militaires contre la maladie et l’accident est réglée par une loi fédérale spéciale. La responsabilité de la Confédération applicable aux dommages aux personnes se fonde exclusivement sur cette loi spéciale.
 
-###### Art. 34a[^86] Système de santé militaire
+###### Art. 34a[^88] Système de santé militaire
 
 <sup>1</sup> Le système de santé militaire comprend l’ensemble des prestations médicales, pharmaceutiques et sanitaires que l’armée ou l’administration militaire fournissent, sous la responsabilité de la Confédération, aux conscrits, aux militaires et à des tiers.
 
@@ -492,15 +505,15 @@ L’assurance des conscrits et des militaires contre la maladie et l’accident 
 
 <sup>3</sup> Le Conseil fédéral détermine les conditions de fourniture des prestations. Il désigne les tiers pouvant bénéficier de prestations fournies par le système de santé militaire. Sont notamment des tiers certains services, les employés de l’administration fédérale ainsi que les patients qui bénéficient d’un traitement dans le cadre de l’instruction ou durant des engagements.
 
-###### Art. 35 Protection contre les maladies transmissibles ou graves[^87]
+###### Art. 35 Protection contre les maladies transmissibles ou graves[^89]
 
-<sup>1</sup> Le Conseil fédéral édicte des prescriptions sur la protection contre les maladies transmissibles ou graves au sein de l’armée. Il définit les mesures et les compétences en respectant les dispositions de la loi du 28 septembre 2012 sur les épidémies[^88] et de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^89].[^90]
+<sup>1</sup> Le Conseil fédéral édicte des prescriptions sur la protection contre les maladies transmissibles ou graves au sein de l’armée. Il définit les mesures et les compétences en respectant les dispositions de la loi du 28 septembre 2012 sur les épidémies[^90] et de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^91].[^92]
 
-<sup>2</sup> Il peut, pour l’exercice de fonctions de l’armée présentant un risque élevé d’infection, exiger des analyses de sang ou des vaccinations à titre préventif.[^91]
+<sup>2</sup> Il peut, pour l’exercice de fonctions de l’armée présentant un risque élevé d’infection, exiger des analyses de sang ou des vaccinations à titre préventif.[^93]
 
-<sup>3</sup> Il peut proposer aux conscrits et aux militaires des analyses de sang ou des vaccinations volontaires.[^92]
+<sup>3</sup> Il peut proposer aux conscrits et aux militaires des analyses de sang ou des vaccinations volontaires.[^94]
 
-###### Art. 35a[^93] Examens médicaux de routine
+###### Art. 35a[^95] Examens médicaux de routine
 
 Le DDPS peut soumettre les officiers généraux, le personnel militaire de la police militaire et les cadres du rang le plus élevé de l’administration militaire de la Confédération à des examens médicaux de routine réguliers, effectués par un médecin-conseil ou par le service médical.
 
@@ -520,11 +533,11 @@ Le DDPS peut soumettre les officiers généraux, le personnel militaire de la po
 
 ###### Art. 37 Affaires relevant du pouvoir de commandement
 
-<sup>1</sup> Toutes les injonctions des supérieurs militaires sont considérées comme des affaires relevant du pouvoir de commandement militaire au sens de l’art. 3, let. d, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^94]. En outre, le Conseil fédéral détermine quelles injonctions des autorités militaires fédérales et cantonales relatives à l’affectation du militaire doivent également être considérées comme des affaires relevant du pouvoir de commandement.
+<sup>1</sup> Toutes les injonctions des supérieurs militaires sont considérées comme des affaires relevant du pouvoir de commandement militaire au sens de l’art. 3, let. d, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^96]. En outre, le Conseil fédéral détermine quelles injonctions des autorités militaires fédérales et cantonales relatives à l’affectation du militaire doivent également être considérées comme des affaires relevant du pouvoir de commandement.
 
 <sup>2</sup> La plainte de service est également recevable dans les affaires relevant du pouvoir de commandement militaire.
 
-###### Art. 38[^95] Demande de réexamen dans des cas particuliers
+###### Art. 38[^97] Demande de réexamen dans des cas particuliers
 
 Les militaires peuvent déposer une demande de réexamen concernant les mises sur pied, ainsi que les décisions relatives aux déplacements de service, à l’accomplissement anticipé du service, au service volontaire et aux dispenses du service d’appui ou du service actif. La plainte de service n’est pas recevable dans ces cas.
 
@@ -534,11 +547,11 @@ Les militaires peuvent recourir contre les décisions des commissions de visite 
 
 ###### Art. 40 Autres affaires juridiques non pécuniaires; voies de droit
 
-<sup>1</sup> Dans d’autres affaires juridiques non pécuniaires, en particulier en ce qui concerne des décisions rendues en vertu des art. 21 à 24 et des sanctions de droit administratif similaires, les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^96] et par le droit cantonal lorsqu’elles relèvent des autorités cantonales.
+<sup>1</sup> Dans d’autres affaires juridiques non pécuniaires, en particulier en ce qui concerne des décisions rendues en vertu des art. 21 à 24 et des sanctions de droit administratif similaires, les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^98] et par le droit cantonal lorsqu’elles relèvent des autorités cantonales.
 
-<sup>2</sup> Les décisions des autorités chargées d’accorder les autorisations pour l’admission au service militaire sans arme (art. 16, al. 2) peuvent faire l’objet d’un recours devant le DDPS; la décision de celui-ci peut faire l’objet d’un recours devant le Tribunal administratif fédéral.[^97]
+<sup>2</sup> Les décisions des autorités chargées d’accorder les autorisations pour l’admission au service militaire sans arme (art. 16, al. 2) peuvent faire l’objet d’un recours devant le DDPS; la décision de celui-ci peut faire l’objet d’un recours devant le Tribunal administratif fédéral.[^99]
 
-## Chapitre 5[^98] Titres et décorations octroyés par des autorités étrangères
+## Chapitre 5[^100] Titres et décorations octroyés par des autorités étrangères
 
 ###### Art. 40a
 
@@ -546,11 +559,11 @@ Les militaires peuvent recourir contre les décisions des commissions de visite 
 
 <sup>2</sup> Les militaires qui étaient en possession de titres ou de décorations avant d’être incorporés dans l’armée suisse ne peuvent pas faire usage de tels titres ou porter de telles décorations en Suisse ou à l’étranger tant qu’ils n’ont pas été libérés du service militaire.
 
-## Chapitre 6[^99] Droits d’auteur
+## Chapitre 6[^101] Droits d’auteur
 
 ###### Art. 40b
 
-<sup>1</sup> Lorsqu’un militaire crée une œuvre au sens de la loi du 9 octobre 1992 sur le droit d’auteur[^100] dans l’exercice de ses fonctions, le droit d’utilisation revient exclusivement à la Confédération.
+<sup>1</sup> Lorsqu’un militaire crée une œuvre au sens de la loi du 9 octobre 1992 sur le droit d’auteur[^102] dans l’exercice de ses fonctions, le droit d’utilisation revient exclusivement à la Confédération.
 
 <sup>2</sup> Si l’œuvre a une grande utilité pour la Confédération, une indemnisation appropriée peut être accordée au militaire.
 
@@ -562,43 +575,43 @@ Les militaires peuvent recourir contre les décisions des commissions de visite 
 
 <sup>1</sup> Les services d’instruction comprennent les écoles, les cours, les exercices et les rapports.
 
-<sup>2</sup> Les officiers, les sous-officiers supérieurs, les sous-officiers ainsi que les appointés et les soldats qui occupent des fonctions de cadre sont convoqués à des cours de cadres avant les services d’instruction.[^101]
+<sup>2</sup> Les officiers, les sous-officiers supérieurs, les sous-officiers ainsi que les appointés et les soldats qui occupent des fonctions de cadre sont convoqués à des cours de cadres avant les services d’instruction.[^103]
 
 <sup>3</sup> Le Conseil fédéral fixe les services d’instruction, définit leur durée et leur subordination; il désigne les participants.
 
-<sup>4</sup> …[^102]
+<sup>4</sup> …[^104]
 
-###### Art. 42[^103] Services d’instruction obligatoires
+###### Art. 42[^105] Services d’instruction obligatoires
 
 <sup>1</sup> Le nombre de jours de service d’instruction est déterminé par les besoins de l’armée.
 
-<sup>2</sup> Il est de 280 jours au plus pour la troupe et de 300 jours au plus pour les soldats et les appointés qui effectuent la durée totale des services d’instruction obligatoires en une seule fois.[^104]
+<sup>2</sup> Il est de 280 jours au plus pour la troupe et de 300 jours au plus pour les soldats et les appointés qui effectuent la durée totale des services d’instruction obligatoires en une seule fois.[^106]
 
 <sup>3</sup> Le Conseil fédéral fixe le nombre de jours pour les autres militaires. Ce nombre ne doit pas être supérieur à 1700.
 
-###### Art. 43[^105] Imputation de services d’instruction
+###### Art. 43[^107] Imputation de services d’instruction
 
 <sup>1</sup> L’instruction et les services préparatoires pour les engagements dans le pays et à l’étranger donnent droit à la solde et sont imputés sur la durée totale des services d’instruction.
 
 <sup>2</sup> Les services d’instruction fournis et rémunérés en vertu d’un contrat de travail ne donnent pas droit à la solde et ne sont pas imputés.
 
-###### Art. 44[^106] Services d’instruction volontaires
+###### Art. 44[^108] Services d’instruction volontaires
 
 <sup>1</sup> Les militaires peuvent être autorisés à effectuer des services d’instruction volontaires si l’armée en a besoin.
 
 <sup>2</sup> Les services d’instruction volontaires ne sont pas imputés sur la durée des services d’instruction obligatoires.
 
-###### Art. 45[^107] Services d’instruction supplémentaires
+###### Art. 45[^109] Services d’instruction supplémentaires
 
 En cas de réorganisation ou de rééquipement d’une formation, le Conseil fédéral peut ordonner des services d’instruction supplémentaires et en fixer la durée.
 
 ###### Art. 46 Buts et conduite de l’instruction
 
-<sup>1</sup> L’instruction est organisée à tous les échelons en fonction des tâches de l’armée.[^108]
+<sup>1</sup> L’instruction est organisée à tous les échelons en fonction des tâches de l’armée.[^110]
 
 <sup>2</sup> Le DDPS fixe les buts et règle la conduite de l’instruction en fonction de l’engagement de l’armée.
 
-###### Art. 47[^109] Personnel militaire
+###### Art. 47[^111] Personnel militaire
 
 <sup>1</sup> Le personnel militaire comprend les militaires de métier et les militaires contractuels.
 
@@ -606,17 +619,17 @@ En cas de réorganisation ou de rééquipement d’une formation, le Conseil fé
 
 <sup>3</sup> Les militaires contractuels sont les officiers contractuels, les sous-officiers contractuels et les soldats contractuels. Ils sont engagés par contrat de durée déterminée conformément à la législation sur le personnel de la Confédération.
 
-<sup>4</sup> Le personnel militaire est employé dans les domaines de l’instruction et de la conduite et dans tous les genres d’engagement de l’armée.[^110] Il peut être engagé dans le pays ou à l’étranger. Quiconque fait partie du personnel militaire est considéré comme militaire.
+<sup>4</sup> Le personnel militaire est employé dans les domaines de l’instruction et de la conduite et dans tous les genres d’engagement de l’armée.[^112] Il peut être engagé dans le pays ou à l’étranger. Quiconque fait partie du personnel militaire est considéré comme militaire.
 
 <sup>5</sup> Le personnel militaire est spécialement instruit pour son engagement. L’instruction peut être effectuée en collaboration avec des hautes écoles et des hautes écoles spécialisées, avec des spécialistes et avec des forces armées étrangères.
 
-###### Art. 48[^111] Instruction et engagement des troupes
+###### Art. 48[^113] Instruction et engagement des troupes
 
 <sup>1</sup> Les commandants de troupe sont responsables de l’instruction et de l’engagement des troupes qui leur sont subordonnées.
 
 <sup>2</sup> Le Conseil fédéral règle l’organisation de l’instruction des troupes.
 
-###### Art. 48a[^112] Instruction à l’étranger ou avec des troupes étrangères
+###### Art. 48a[^114] Instruction à l’étranger ou avec des troupes étrangères
 
 <sup>1</sup>
 
@@ -638,9 +651,9 @@ Il édicte des dispositions concernant le service militaire, obligatoire ou volo
 - c. les voyages de service;
 - d. l’équipement et le matériel;
 - e. les assurances;
-- f. la responsabilité pour dommages.[^113]
+- f. la responsabilité pour dommages.[^115]
 
-###### Art. 48b[^114] Instruction et formation continue du personnel médical militaire
+###### Art. 48b[^116] Instruction et formation continue du personnel médical militaire
 
 <sup>1</sup> L’instruction et la formation continue du personnel médical militaire sont du ressort de la Confédération, dans la mesure où ils ne s’effectuent pas dans une haute école.
 
@@ -648,13 +661,13 @@ Il édicte des dispositions concernant le service militaire, obligatoire ou volo
 
 <sup>3</sup> La Confédération exploite à cet effet un centre de compétences pour la médecine militaire et de catastrophe. Ce centre est une unité administrative du DDPS. Il peut confier des mandats à des tiers pour appliquer des mesures de formation et de formation continue.
 
-###### Art. 48c[^115] Instruction et formation continue des cyberspécialistes
+###### Art. 48c[^117] Instruction et formation continue des cyberspécialistes
 
 <sup>1</sup> Le DDPS est compétent pour l’instruction et la formation continue des militaires incorporés en qualité de cyberspécialistes.
 
 <sup>2</sup> Il peut charger des tiers d’appliquer des mesures concernant l’instruction et la formation continue.
 
-###### Art. 48d[^116] Mise à disposition de moyens militaires pour des activités civiles ou hors du service en Suisse
+###### Art. 48d[^118] Mise à disposition de moyens militaires pour des activités civiles ou hors du service en Suisse
 
 <sup>1</sup>
 
@@ -705,7 +718,7 @@ Le Conseil fédéral règle la procédure et la prise en charge des coûts. Il p
 
 ## Chapitre 2 Instruction de base
 
-###### Art. 49[^117] École de recrues
+###### Art. 49[^119] École de recrues
 
 <sup>1</sup> Les personnes astreintes au service militaire accomplissent l’école de recrues au plus tôt au début de l’année au cours de laquelle elles atteignent l’âge de 19 ans et au plus tard pendant l’année au cours de laquelle elles atteignent l’âge de 25 ans. Le moment est déterminé par les besoins de l’armée. Les souhaits des conscrits sont pris en compte dans la mesure du possible.
 
@@ -721,7 +734,7 @@ Après l’école de recrues, les spécialistes peuvent recevoir une instruction
 
 ## Chapitre 3 Services d’instruction des formations
 
-###### Art. 51[^118] Cours de répétition
+###### Art. 51[^120] Cours de répétition
 
 <sup>1</sup> Les personnes astreintes au service militaire accomplissent des cours de répétition chaque année. En règle générale, ceux-ci doivent être effectués dans la formation d’incorporation.
 
@@ -731,7 +744,7 @@ Après l’école de recrues, les spécialistes peuvent recevoir une instruction
 
 <sup>4</sup> Si les besoins de l’instruction l’exigent, le Conseil fédéral peut prévoir des cours de répétition plus courts ou l’accomplissement de cours de répétition à la journée.
 
-###### Art. 52[^119]
+###### Art. 52[^121]
 
 ###### Art. 53 Travaux de préparation et de licenciement
 
@@ -743,21 +756,21 @@ Après l’école de recrues, les spécialistes peuvent recevoir une instruction
 
 Le Conseil fédéral peut ordonner des services d’instruction spéciaux hors de la formation d’incorporation pour les militaires qui revêtent certaines fonctions.
 
-## Chapitre 3a[^120] Accomplissement des services d’instruction obligatoires en une seule fois
+## Chapitre 3a[^122] Accomplissement des services d’instruction obligatoires en une seule fois
 
 ###### Art. 54a
 
 <sup>1</sup> La personne astreinte à l’obligation de servir dans l’armée peut, si elle le souhaite, effectuer la durée totale des services d’instruction obligatoires en une seule fois. Le nombre des personnes astreintes prises en considération est déterminé par les besoins de l’armée.
 
-<sup>2</sup> Quiconque effectue la durée totale de ses services d’instruction obligatoires en une seule fois (militaire en service long) effectue le solde de ses jours de service immédiatement après son école de recrues.[^121]
+<sup>2</sup> Quiconque effectue la durée totale de ses services d’instruction obligatoires en une seule fois (militaire en service long) effectue le solde de ses jours de service immédiatement après son école de recrues.[^123]
 
-<sup>3</sup> La part des militaires en service long à une classe de recrutement ne doit pas dépasser 15 %.[^122]
+<sup>3</sup> La part des militaires en service long à une classe de recrutement ne doit pas dépasser 15 %.[^124]
 
-<sup>4</sup> Les militaires en service long qui ont accompli la totalité de leurs services d’instruction obligatoires sont incorporés dans l’armée pour une durée de quatre ans. Ils peuvent, en cas de besoin, être convoqués pour des engagements de l’armée.[^123]
+<sup>4</sup> Les militaires en service long qui ont accompli la totalité de leurs services d’instruction obligatoires sont incorporés dans l’armée pour une durée de quatre ans. Ils peuvent, en cas de besoin, être convoqués pour des engagements de l’armée.[^125]
 
-## Chapitre 4 Instruction des sous-officiers, des sous-officiers supérieurs et des officiers[^124]
+## Chapitre 4 Instruction des sous-officiers, des sous-officiers supérieurs et des officiers[^126]
 
-###### Art. 55[^125] …[^126]
+###### Art. 55[^127] …[^128]
 
 <sup>1</sup> Les aspirants sergents et lieutenants suivent une instruction de cadres adaptée à leurs missions.
 
@@ -768,12 +781,12 @@ Le Conseil fédéral peut ordonner des services d’instruction spéciaux hors d
 Le Conseil fédéral détermine:
 
 - a. les autres services d’instruction permettant d’obtenir un grade supérieur, d’exercer une nouvelle fonction ou de se reconvertir;
-- b.[^127] les services particuliers que les sous-officiers, les sous-officiers supérieurs et les officiers doivent accomplir;
+- b.[^129] les services particuliers que les sous-officiers, les sous-officiers supérieurs et les officiers doivent accomplir;
 - c. la durée maximale de l’instruction des cadres et des services d’instruction.
 
 <sup>4</sup> Il peut habiliter le DDPS à régler les modalités des services d’instruction telles que leur répartition en modules, les participants et les conditions d’admission.
 
-###### Art. 56 à 58[^128]
+###### Art. 56 à 58[^130]
 
 ## Chapitre 5 Service accompli dans des écoles et des cours ainsi que dans l’administration militaire
 
@@ -790,35 +803,35 @@ Il y a besoin impératif lorsque:
 - a. l’administration militaire ou ses exploitations doivent faire face à une surcharge extraordinaire;
 - b. des travaux exigent des connaissances spécialisées.
 
-<sup>4</sup> Les services effectués en vertu d’un contrat de travail dans l’administration militaire de la Confédération ou des cantons par du personnel militaire ou par des employés de cette administration ne donnent pas droit à la solde et ne sont pas imputés.[^129]
+<sup>4</sup> Les services effectués en vertu d’un contrat de travail dans l’administration militaire de la Confédération ou des cantons par du personnel militaire ou par des employés de cette administration ne donnent pas droit à la solde et ne sont pas imputés.[^131]
 
 ## Chapitre 6 Affectation en dehors de la troupe
 
-###### Art. 60 Militaires non incorporés[^130]
+###### Art. 60 Militaires non incorporés[^132]
 
-<sup>1</sup> Les militaires, excepté les recrues, qui ne sont pas incorporés dans une formation, sont à la disposition du DDPS.[^131] En règle générale, cette situation s’applique également aux militaires dispensés du service d’appui ou du service actif.
+<sup>1</sup> Les militaires, excepté les recrues, qui ne sont pas incorporés dans une formation, sont à la disposition du DDPS.[^133] En règle générale, cette situation s’applique également aux militaires dispensés du service d’appui ou du service actif.
 
 <sup>2</sup> Ils peuvent être convoqués à des services dans des écoles, des cours et dans l’administration militaire; les Suisses de l’étranger font exception.
 
 <sup>3</sup> Le Conseil fédéral désigne les militaires qui ne sont pas incorporés dans une formation.
 
-###### Art. 61 Affectation dans le cadre du Réseau national de sécurité[^132]
+###### Art. 61 Affectation dans le cadre du Réseau national de sécurité[^134]
 
-<sup>1</sup> En cas de nécessité et dans la mesure où les besoins de l’armée le permettent, des militaires peuvent être mis à la disposition de la protection civile, des organes civils de conduite du Réseau national de sécurité ou des centres de renfort des sapeurs-pompiers pour y occuper une fonction de cadre ou de spécialiste.[^133]
+<sup>1</sup> En cas de nécessité et dans la mesure où les besoins de l’armée le permettent, des militaires peuvent être mis à la disposition de la protection civile, des organes civils de conduite du Réseau national de sécurité ou des centres de renfort des sapeurs-pompiers pour y occuper une fonction de cadre ou de spécialiste.[^135]
 
 <sup>2</sup> Pendant la durée de la mise à disposition, ils ne sont pas tenus d’accomplir du service militaire.
 
-<sup>3</sup> Le Conseil fédéral peut mettre durablement à la disposition des autorités civiles des militaires chargés de la coordination afin que l’armée puisse fournir de manière rapide et efficace l’appui demandé.[^134]
+<sup>3</sup> Le Conseil fédéral peut mettre durablement à la disposition des autorités civiles des militaires chargés de la coordination afin que l’armée puisse fournir de manière rapide et efficace l’appui demandé.[^136]
 
 ## Chapitre 7 Activités hors du service
 
 ###### Art. 62 Soutien de la Confédération
 
-<sup>1</sup> La Confédération soutient les activités des associations et des sociétés militaires reconnues qui favorisent la formation et la formation continue avant le service et hors du service au profit de l’armée.[^135]
+<sup>1</sup> La Confédération soutient les activités des associations et des sociétés militaires reconnues qui favorisent la formation et la formation continue avant le service et hors du service au profit de l’armée.[^137]
 
 <sup>2</sup> Elle soutient les sociétés de tir reconnues dans l’organisation d’exercices de tir avec armes et munitions d’ordonnance.
 
-<sup>3</sup> Le Conseil fédéral règle les conditions de reconnaissance des associations et sociétés visées aux al. 1 et 2. Il désigne les autres activités qui bénéficient du soutien de la Confédération.[^136]
+<sup>3</sup> Le Conseil fédéral règle les conditions de reconnaissance des associations et sociétés visées aux al. 1 et 2. Il désigne les autres activités qui bénéficient du soutien de la Confédération.[^138]
 
 <sup>4</sup> La Confédération organise des cours d’instruction.
 
@@ -828,7 +841,7 @@ Il y a besoin impératif lorsque:
 
 Doivent effectuer chaque année des exercices de tir hors du service aussi longtemps qu’ils sont astreints au service militaire:
 
-- a.[^137] les sous-officiers supérieurs, sous-officiers, appointés et soldats équipés du fusil d’assaut;
+- a.[^139] les sous-officiers supérieurs, sous-officiers, appointés et soldats équipés du fusil d’assaut;
 - b. les officiers subalternes appartenant à une arme ou à un service auxiliaire équipés du fusil d’assaut.
 
 <sup>2</sup> Les exercices de tir sont organisés par les sociétés de tir et sont gratuits pour les tireurs.
@@ -837,7 +850,7 @@ Doivent effectuer chaque année des exercices de tir hors du service aussi longt
 
 <sup>4</sup> Il peut régler différemment la durée de l’obligation d’effectuer les tirs et prévoir des exceptions à cette obligation.
 
-<sup>5</sup> Toute personne qui n’accomplit pas le tir obligatoire ou n’obtient pas le résultat minimum requis doit accomplir un cours de tir non soldé.[^138]
+<sup>5</sup> Toute personne qui n’accomplit pas le tir obligatoire ou n’obtient pas le résultat minimum requis doit accomplir un cours de tir non soldé.[^140]
 
 <sup>6</sup> La Confédération indemnise les associations et sociétés reconnues pour l’organisation et l’exécution des exercices fédéraux.
 
@@ -849,15 +862,15 @@ Doivent effectuer chaque année des exercices de tir hors du service aussi longt
 
 <sup>2</sup> Le DDPS peut organiser des cours de formation prémilitaire ou charger d’autres organisations de cette tâche. La participation à ces cours est volontaire. L’incorporation dans certaines armes ou dans certaines fonctions peut dépendre de la réussite d’un tel cours.
 
-# Titre cinquième Engagement de l’armée[^139]
+# Titre cinquième Engagement de l’armée[^141]
 
-## Chapitre 1 Dispositions générales[^140]
+## Chapitre 1 Dispositions générales[^142]
 
-###### Art. 65 Genres d’engagements[^141]
+###### Art. 65 Genres d’engagements[^143]
 
 L’armée est engagée dans le cadre du service de promotion de la paix, du service d’appui et du service actif.
 
-###### Art. 65a[^142] Imputation du service de promotion de la paix et du service d’appui sur la durée totale des services d’instruction obligatoires
+###### Art. 65a[^144] Imputation du service de promotion de la paix et du service d’appui sur la durée totale des services d’instruction obligatoires
 
 <sup>1</sup> Les engagements dans le service de promotion de la paix et dans le service d’appui donnent droit à la solde et sont imputés sur la durée totale des services d’instruction.
 
@@ -865,11 +878,11 @@ L’armée est engagée dans le cadre du service de promotion de la paix, du ser
 
 <sup>3</sup> En cas de mise sur pied importante de troupes ou d’engagements de longue durée, le Conseil fédéral peut ordonner que le service d’appui ne soit pas imputé sur la durée totale des services d’instruction ou qu’il ne le soit qu’en partie.
 
-###### Art. 65b[^143] Formations de milice à disponibilité élevée
+###### Art. 65b[^145] Formations de milice à disponibilité élevée
 
 Le Conseil fédéral peut soumettre à un niveau élevé de disponibilité les formations de milice qui doivent être disponibles très rapidement.
 
-###### Art. 65c[^144] Engagement d’employés de l’administration militaire de la Confédération
+###### Art. 65c[^146] Engagement d’employés de l’administration militaire de la Confédération
 
 <sup>1</sup> Le DDPS peut ordonner que les employés de l’administration militaire de la Confédération qui fournissent des services indispensables à un engagement de l’armée soient engagés à titre militaire.
 
@@ -879,33 +892,33 @@ Le Conseil fédéral peut soumettre à un niveau élevé de disponibilité les f
 
 ## Chapitre 2 Service de promotion de la paix
 
-###### Art. 66[^145] Conditions préalables
+###### Art. 66[^147] Conditions préalables
 
 <sup>1</sup> Les engagements pour la promotion de la paix peuvent être ordonnés sur la base d’un mandat de l’ONU ou de l’OSCE. Ils doivent être conformes aux principes de la politique extérieure et de sécurité de la Suisse.
 
 <sup>2</sup> Le service de promotion de la paix est accompli par des personnes ou des troupes suisses spécialement formées à cet effet.
 
-<sup>3</sup> L’inscription en vue d’une participation à un engagement de promotion de la paix est volontaire.[^146]
+<sup>3</sup> L’inscription en vue d’une participation à un engagement de promotion de la paix est volontaire.[^148]
 
-###### Art. 66a[^147] Armement et engagement
+###### Art. 66a[^149] Armement et engagement
 
 <sup>1</sup> Le Conseil fédéral détermine dans chaque cas l’armement nécessaire à la protection des personnes et des troupes engagées par la Suisse ainsi qu’à l’accomplissement de leur mission.
 
 <sup>2</sup> La participation à des actions de combat destinées à imposer la paix est exclue.
 
-###### Art. 66b[^148] Compétences
+###### Art. 66b[^150] Compétences
 
 <sup>1</sup> Le Conseil fédéral est compétent pour ordonner un engagement.
 
 <sup>2</sup> Il peut conclure les conventions internationales nécessaires à l’exécution de l’engagement.
 
-<sup>3</sup> En cas d’engagement armé, il consulte les Commissions de politique extérieure et les Commissions de la politique de sécurité des deux conseils avant de l’ordonner.[^149]
+<sup>3</sup> En cas d’engagement armé, il consulte les Commissions de politique extérieure et les Commissions de la politique de sécurité des deux conseils avant de l’ordonner.[^151]
 
 <sup>4</sup> Lorsque l’effectif d’un engagement armé dépasse 100 militaires ou que celui-ci dure plus de trois semaines, l’engagement est soumis à l’approbation de l’Assemblée fédérale. En cas d’urgence, le Conseil fédéral peut demander l’approbation de l’Assemblée fédérale ultérieurement.
 
 ## Chapitre 3 Service d’appui
 
-###### Art. 67[^150] Service d’appui en faveur des autorités civiles
+###### Art. 67[^152] Service d’appui en faveur des autorités civiles
 
 <sup>1</sup>
 
@@ -932,7 +945,7 @@ L’appui est apporté à la demande des autorités fédérales ou cantonales co
 
 Des états-majors militaires de conduite ou des troupes peuvent être mis sur pied en vue de renforcer l’état de préparation de l’armée.
 
-###### Art. 69[^151] Service d’appui à l’étranger
+###### Art. 69[^153] Service d’appui à l’étranger
 
 <sup>1</sup>
 
@@ -955,11 +968,11 @@ Sont compétents pour la mise sur pied et l’attribution aux autorités civiles
 
 - a. le Conseil fédéral;
 - b. le DDPS en cas de catastrophe en Suisse;
-- c.[^152] le DDPS sur demande du Département fédéral des affaires étrangères, en cas de catastrophe à l’étranger exigeant un engagement immédiat; le DDPS peut mettre sur pied 100 militaires non armés au plus; il en informe immédiatement le Conseil fédéral.
+- c.[^154] le DDPS sur demande du Département fédéral des affaires étrangères, en cas de catastrophe à l’étranger exigeant un engagement immédiat; le DDPS peut mettre sur pied 100 militaires non armés au plus; il en informe immédiatement le Conseil fédéral.
 
 <sup>2</sup> L’Assemblée fédérale doit approuver l’engagement lors de la session suivante, pour autant que la mise sur pied comprenne plus de 2000 militaires ou qu’elle dure plus de trois semaines. Si l’engagement s’achève avant la session, le Conseil fédéral adresse un rapport à l’Assemblée fédérale.
 
-<sup>3</sup> Le Conseil fédéral n’a pas besoin de demander l’approbation de l’Assemblée fédérale pour les engagements d’une durée supérieure à trois semaines si dix militaires au plus sont mis sur pied simultanément. Il remet chaque année un rapport concernant ces mises sur pied aux Commissions de politique extérieure et aux Commissions de la politique de sécurité.[^153]
+<sup>3</sup> Le Conseil fédéral n’a pas besoin de demander l’approbation de l’Assemblée fédérale pour les engagements d’une durée supérieure à trois semaines si dix militaires au plus sont mis sur pied simultanément. Il remet chaque année un rapport concernant ces mises sur pied aux Commissions de politique extérieure et aux Commissions de la politique de sécurité.[^155]
 
 ###### Art. 71 Mission et conduite
 
@@ -969,7 +982,7 @@ Sont compétents pour la mise sur pied et l’attribution aux autorités civiles
 
 <sup>3</sup> Le commandant de troupe conduit la troupe pendant l’engagement.
 
-###### Art. 72[^154] Obligations des cantons, des communes et des particuliers
+###### Art. 72[^156] Obligations des cantons, des communes et des particuliers
 
 Le Conseil fédéral fixe les obligations des cantons, des communes et des particuliers lors d’une convocation pour le service d’appui.
 
@@ -984,9 +997,9 @@ Le Conseil fédéral peut prévoir, pour les employés de l’administration fé
 - a. salaire, suppléments au salaire et prestations sociales;
 - b. durée maximale du travail, temps de travail, vacances et congés, volume et compensation des heures d’appoint et des heures supplémentaires;
 - c. équipement du personnel avec les appareils, les vêtements de travail et le matériel nécessaires à l’accomplissement de ses tâches;
-- d. remboursement des frais et versement d’indemnités pour les inconvénients subis.[^155]
+- d. remboursement des frais et versement d’indemnités pour les inconvénients subis.[^157]
 
-<sup>3</sup> Le recours à du personnel ne faisant pas partie de l’administration fédérale est réglé par contrat.[^156]
+<sup>3</sup> Le recours à du personnel ne faisant pas partie de l’administration fédérale est réglé par contrat.[^158]
 
 ###### Art. 74 Réquisition en cas de service d’appui
 
@@ -1020,23 +1033,23 @@ Le service actif est accompli pour:
 
 - a. défendre la Suisse et sa population (service de défense nationale);
 - b. soutenir les autorités civiles en cas de menaces graves contre la sécurité intérieure (service d’ordre);
-- c.[^157] améliorer le niveau de l’instruction de l’armée en cas d’accroissement de la menace.
+- c.[^159] améliorer le niveau de l’instruction de l’armée en cas d’accroissement de la menace.
 
 <sup>2</sup> Des tâches de service d’appui et de service de promotion de la paix peuvent également être assurées durant le service actif.
 
 ###### Art. 77 Compétence
 
-<sup>1</sup> L’Assemblée fédérale ordonne le service actif et met sur pied l’armée ou des éléments de l’armée.[^158]
+<sup>1</sup> L’Assemblée fédérale ordonne le service actif et met sur pied l’armée ou des éléments de l’armée.[^160]
 
 <sup>2</sup> En outre, dans les limites qu’elle détermine, elle peut autoriser le Conseil fédéral à mettre sur pied des troupes supplémentaires ou à renouveler des convocations.
 
-<sup>3</sup> Lorsque les Chambres ne sont pas réunies, le Conseil fédéral peut, en cas d’urgence, ordonner le service actif. [^159] Si la mise sur pied dépasse 4000 militaires ou que l’engagement est prévu pour une durée de plus de trois semaines, il demande la convocation immédiate de l’Assemblée fédérale, qui décide du maintien de la mesure.[^160]
+<sup>3</sup> Lorsque les Chambres ne sont pas réunies, le Conseil fédéral peut, en cas d’urgence, ordonner le service actif. [^161] Si la mise sur pied dépasse 4000 militaires ou que l’engagement est prévu pour une durée de plus de trois semaines, il demande la convocation immédiate de l’Assemblée fédérale, qui décide du maintien de la mesure.[^162]
 
-<sup>4</sup> Le Conseil fédéral peut ordonner la mise de piquet de troupes. Dans ce cas, les militaires concernés se tiennent prêts à remplir les tâches qui leur sont dévolues.[^161]
+<sup>4</sup> Le Conseil fédéral peut ordonner la mise de piquet de troupes. Dans ce cas, les militaires concernés se tiennent prêts à remplir les tâches qui leur sont dévolues.[^163]
 
 <sup>5</sup> Le Conseil fédéral décide du licenciement des troupes.
 
-<sup>6</sup> …[^162]
+<sup>6</sup> …[^164]
 
 ###### Art. 78 Assermentation
 
@@ -1058,7 +1071,7 @@ Le service actif est accompli pour:
 
 <sup>3</sup> La Confédération accorde une indemnité équitable pour l’usage, la moins-value et la perte de la propriété.
 
-<sup>4</sup> Toutes les décisions et tous les ordres émis par les organes compétents en matière de réquisition sont définitifs et immédiatement exécutoires. Un recours auprès du Groupement Défense du DDPS est possible contre les décisions concernant des prétentions de nature patrimoniale. [^163]
+<sup>4</sup> Toutes les décisions et tous les ordres émis par les organes compétents en matière de réquisition sont définitifs et immédiatement exécutoires. Un recours auprès du Groupement Défense du DDPS est possible contre les décisions concernant des prétentions de nature patrimoniale. [^165]
 
 <sup>5</sup> Le Conseil fédéral peut ordonner pendant le service actif la mise hors d’usage d’exploitations, d’installations et d’entrepôts.
 
@@ -1071,7 +1084,7 @@ En cas de service actif, le Conseil fédéral peut décréter l’exploitation m
 - a. des entreprises privées chargées de tâches publiques, à l’exception des entreprises de transport titulaires d’une concession fédérale;
 - b. des établissements et exploitations militaires.
 
-<sup>2</sup> Dans ce cas, les autorités militaires disposent du personnel et du matériel des entreprises précitées.[^164]
+<sup>2</sup> Dans ce cas, les autorités militaires disposent du personnel et du matériel des entreprises précitées.[^166]
 
 <sup>3</sup> Les autorités militaires peuvent décréter la construction de nouvelles installations ou la destruction d’installations existantes.
 
@@ -1079,17 +1092,17 @@ En cas de service actif, le Conseil fédéral peut décréter l’exploitation m
 
 <sup>5</sup> La Confédération indemnise équitablement les entreprises pour le préjudice que leur cause l’exploitation militaire.
 
-###### Art. 82[^165]
+###### Art. 82[^167]
 
 ###### Art. 83 Service d’ordre
 
 <sup>1</sup> Des troupes peuvent être engagées pour le service d’ordre lorsque les moyens des autorités civiles ne suffisent plus pour faire face à des menaces graves contre la sécurité intérieure.
 
-<sup>2</sup> Le service d’ordre est ordonné par l’Assemblée fédérale ou, en cas d’urgence, par le Conseil fédéral, conformément à l’art. 77, al. 3.[^166]
+<sup>2</sup> Le service d’ordre est ordonné par l’Assemblée fédérale ou, en cas d’urgence, par le Conseil fédéral, conformément à l’art. 77, al. 3.[^168]
 
-<sup>3</sup> L’autorité civile définit la mission de l’engagement en accord avec le DDPS ou avec le commandant en chef de l’armée.[^167]
+<sup>3</sup> L’autorité civile définit la mission de l’engagement en accord avec le DDPS ou avec le commandant en chef de l’armée.[^169]
 
-<sup>4</sup> …[^168]
+<sup>4</sup> …[^170]
 
 <sup>5</sup> Les cantons peuvent demander à la Confédération de mettre sur pied des troupes pour assurer le service d’ordre.
 
@@ -1107,7 +1120,7 @@ Le général est le commandant en chef de l’armée.
 
 <sup>2</sup> Le Conseil fédéral édicte les règles applicables au haut commandement jusqu’à l’élection du général.
 
-<sup>3</sup> Le Conseil fédéral désigne le suppléant du général sur proposition de ce dernier. [^169]
+<sup>3</sup> Le Conseil fédéral désigne le suppléant du général sur proposition de ce dernier. [^171]
 
 ###### Art. 86 Autorité suprême; mission du général
 
@@ -1139,11 +1152,11 @@ Le Conseil fédéral désigne les unités administratives qui sont subordonnées
 
 En cas d’extrême nécessité, le Conseil fédéral peut ordonner que le général dispose des autres moyens en personnel et en matériel dont il a besoin pour remplir sa mission, à moins que la loi ne les exclue.
 
-## Titre 5a Pouvoirs de police[^170]
+# Titre 5a Pouvoirs de police[^172]
 
-###### Art. 92[^171] Principes
+###### Art. 92[^173] Principes
 
-<sup>1</sup> Les militaires qui effectuent en Suisse un service d’appui ou fournissent une aide spontanée en faveur d’organes civils de police ou en faveur du Corps des gardes-frontière sont autorisés à faire usage de la contrainte ou de mesures policières selon la loi du 20 mars 2008 sur l’usage de la contrainte (LusC)[^172], dans la mesure où elles sont nécessaires à l’accomplissement de leurs tâches.
+<sup>1</sup> Les militaires qui effectuent en Suisse un service d’appui ou fournissent une aide spontanée en faveur d’organes civils de police ou en faveur du Corps des gardes-frontière sont autorisés à faire usage de la contrainte ou de mesures policières selon la loi du 20 mars 2008 sur l’usage de la contrainte (LusC)[^174], dans la mesure où elles sont nécessaires à l’accomplissement de leurs tâches.
 
 <sup>2</sup>
 
@@ -1166,7 +1179,7 @@ Considérant les types de tâches et le degré d’instruction, le Conseil féd�
 - a. l’exercice des pouvoirs de police et l’usage des armes par les militaires conformément à l’al. 2;
 - b. les tâches justifiant le port d’une arme par les employés de l’administration militaire de la Confédération.
 
-###### Art. 92a[^173] Usage des armes contre des aéronefs
+###### Art. 92a[^175] Usage des armes contre des aéronefs
 
 <sup>1</sup> L’usage des armes contre des aéronefs n’est autorisé que si les autres moyens disponibles ne sont pas suffisants.
 
@@ -1184,15 +1197,15 @@ Considérant les types de tâches et le degré d’instruction, le Conseil féd�
 
 # Titre sixième Organisation de l’armée
 
-## Chapitre 1 Principes[^174]
+## Chapitre 1 Principes[^176]
 
-###### Art. 93[^175] Objectif et compétences
+###### Art. 93[^177] Objectif et compétences
 
 <sup>1</sup> L’armée doit être organisée, équipée et instruite de façon à pouvoir accomplir entièrement ses tâches dans les délais impartis.
 
 <sup>2</sup> L’Assemblée fédérale édicte les principes de l’organisation de l’armée, fixe la structure de l’armée et détermine les armes, les formations professionnelles et les services auxiliaires. Elle peut déléguer ses pouvoirs au Conseil fédéral et au DDPS.
 
-###### Art. 94[^176] Principe de milice
+###### Art. 94[^178] Principe de milice
 
 <sup>1</sup>
 
@@ -1208,57 +1221,57 @@ L’organisation de l’armée selon le principe de milice repose:
 
 <sup>2</sup> Il n’est permis de déroger au principe de milice que si la loi le prévoit et que l’accomplissement des tâches de l’armée l’exige impérativement.
 
-###### Art. 95[^177]
+###### Art. 95[^179]
 
-## Chapitre 2 Télématique militaire[^178]
+## Chapitre 2 Télématique militaire[^180]
 
-###### Art. 96[^179]
+###### Art. 96[^181]
 
 <sup>1</sup> Pour accomplir ses tâches, l’armée élabore, gère et utilise des installations et systèmes robustes et indépendants qui lui sont propres et lui permettent de traiter des données (télématique militaire).
 
 <sup>2</sup> Elle peut collaborer avec des autorités civiles pour élaborer, gérer, utiliser et protéger la télématique militaire.
 
-###### Art. 97 et 98[^180]
+###### Art. 97 et 98[^182]
 
-## Chapitre 3 Service de renseignement et Sécurité militaire[^181]
+## Chapitre 3 Service de renseignement et Sécurité militaire[^183]
 
-###### Art. 99 Service de renseignement[^182]
+###### Art. 99 Service de renseignement[^184]
 
-<sup>1</sup> Le service de renseignement de l’armée (service de renseignement) a pour tâche de rechercher et d’évaluer des informations sur l’étranger importantes pour l’armée, notamment du point de vue de la défense nationale, du service de promotion de la paix et du service d’appui à l’étranger.[^183] Lors d’engagements en service d’appui en Suisse, il échange, sous la conduite des autorités civiles compétentes, des informations d’importance opérationnelle avec les services participant à l’intervention.[^184]
+<sup>1</sup> Le service de renseignement de l’armée (service de renseignement) a pour tâche de rechercher et d’évaluer des informations sur l’étranger importantes pour l’armée, notamment du point de vue de la défense nationale, du service de promotion de la paix et du service d’appui à l’étranger.[^185] Lors d’engagements en service d’appui en Suisse, il échange, sous la conduite des autorités civiles compétentes, des informations d’importance opérationnelle avec les services participant à l’intervention.[^186]
 
-<sup>1bis</sup> Pour accomplir sa mission, il peut recourir à l’exploration radio au sens de l’art. 38 de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^185]. Le Conseil fédéral règle les domaines d’exploration par voie d’ordonnance.[^186]
+<sup>1bis</sup> Pour accomplir sa mission, il peut recourir à l’exploration radio au sens de l’art. 38 de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^187]. Le Conseil fédéral règle les domaines d’exploration par voie d’ordonnance.[^188]
 
 <sup>1ter</sup>
 
 Le service de renseignement peut enregistrer et analyser dans les buts suivants les ondes électromagnétiques émanant de systèmes de télécommunication:
 
 - a. surveiller les fréquences utilisées par l’armée suisse et garantir cette utilisation;
-- b. recueillir en Suisse et à l’étranger des informations sur la situation du trafic aérien.[^187]
+- b. recueillir en Suisse et à l’étranger des informations sur la situation du trafic aérien.[^189]
 
-<sup>1quater</sup> Le service de renseignement peut également utiliser des aéronefs et des satellites pour observer des événements et des installations et effectuer des enregistrements. Il a l’interdiction d’observer et d’effectuer des enregistrements visuels et sonores d’événements et d’installations relevant de la sphère privée protégée. Les enregistrements visuels et sonores relevant de la sphère privée protégée qu’il est techniquement impossible d’éviter doivent être immédiatement détruits.[^188]
+<sup>1quater</sup> Le service de renseignement peut également utiliser des aéronefs et des satellites pour observer des événements et des installations et effectuer des enregistrements. Il a l’interdiction d’observer et d’effectuer des enregistrements visuels et sonores d’événements et d’installations relevant de la sphère privée protégée. Les enregistrements visuels et sonores relevant de la sphère privée protégée qu’il est techniquement impossible d’éviter doivent être immédiatement détruits.[^190]
 
-<sup>2</sup> Il est habilité à traiter, le cas échéant à l’insu de la personne concernée, des données personnelles, sensibles ou non, y compris des données personnelles qui permettent d’évaluer la menace qu’une personne représente, à condition et aussi longtemps que l’exécution de ses tâches l’exige.[^189] Il peut, de cas en cas, communiquer des données personnelles à l’étranger en dérogation aux dispositions de la protection des données.
+<sup>2</sup> Il est habilité à traiter, le cas échéant à l’insu de la personne concernée, des données personnelles, sensibles ou non, y compris des données personnelles qui permettent d’évaluer la menace qu’une personne représente, à condition et aussi longtemps que l’exécution de ses tâches l’exige.[^191] Il peut, de cas en cas, communiquer des données personnelles à l’étranger en dérogation aux dispositions de la protection des données.
 
-<sup>2bis</sup> Il peut communiquer aux autorités de poursuite pénale de la Confédération les informations sur des personnes en Suisse qu’il a obtenues dans l’exercice des activités mentionnées à l’al. 1, et qui peuvent être importantes pour la poursuite pénale. Le Conseil fédéral règle les modalités.[^190]
+<sup>2bis</sup> Il peut communiquer aux autorités de poursuite pénale de la Confédération les informations sur des personnes en Suisse qu’il a obtenues dans l’exercice des activités mentionnées à l’al. 1, et qui peuvent être importantes pour la poursuite pénale. Le Conseil fédéral règle les modalités.[^192]
 
 <sup>3</sup>
 
 Le Conseil fédéral règle:
 
 - a. le détail des tâches du service de renseignement, son organisation et la protection des données;
-- b.[^191] l’activité du service de renseignement en période de service de promotion de la paix, de service d’appui et de service actif;
-- c.[^192] la collaboration du service de renseignement avec les autres services cantonaux et fédéraux;
-- d.[^193] les exceptions aux dispositions sur l’enregistrement des activités de traitement des données lorsque, à défaut, la recherche des informations serait compromise.
+- b.[^193] l’activité du service de renseignement en période de service de promotion de la paix, de service d’appui et de service actif;
+- c.[^194] la collaboration du service de renseignement avec les autres services cantonaux et fédéraux;
+- d.[^195] les exceptions aux dispositions sur l’enregistrement des activités de traitement des données lorsque, à défaut, la recherche des informations serait compromise.
 
-<sup>3bis</sup> Le Conseil fédéral peut conclure seul des traités internationaux portant sur la collaboration internationale du service de renseignement en matière de protection des informations ou de participation à des systèmes d’information militaires internationaux automatisés.[^194]
+<sup>3bis</sup> Le Conseil fédéral peut conclure seul des traités internationaux portant sur la collaboration internationale du service de renseignement en matière de protection des informations ou de participation à des systèmes d’information militaires internationaux automatisés.[^196]
 
-<sup>4</sup> Le Conseil fédéral règle la protection des sources en fonction de leurs besoins de protection. Les personnes qui sont en danger en raison de leurs activités de renseignement sur l’étranger doivent être protégées dans tous les cas.[^195]
+<sup>4</sup> Le Conseil fédéral règle la protection des sources en fonction de leurs besoins de protection. Les personnes qui sont en danger en raison de leurs activités de renseignement sur l’étranger doivent être protégées dans tous les cas.[^197]
 
-<sup>5</sup> Le Conseil fédéral règle la subordination du service de renseignement. La surveillance de ce dernier est régie par l’art. 78 LRens.[^196]
+<sup>5</sup> Le Conseil fédéral règle la subordination du service de renseignement. La surveillance de ce dernier est régie par l’art. 78 LRens.[^198]
 
-<sup>6</sup> Le Conseil fédéral règle chaque année la collaboration entre le service de renseignement et les autorités étrangères; il approuve les accords administratifs internationaux conclus par le service de renseignement et veille à ce que ces accords ne soient exécutoires qu’après avoir obtenu son approbation.[^197]
+<sup>6</sup> Le Conseil fédéral règle chaque année la collaboration entre le service de renseignement et les autorités étrangères; il approuve les accords administratifs internationaux conclus par le service de renseignement et veille à ce que ces accords ne soient exécutoires qu’après avoir obtenu son approbation.[^199]
 
-###### Art. 100[^198] Sécurité militaire
+###### Art. 100[^200] Sécurité militaire
 
 <sup>1</sup>
 
@@ -1279,10 +1292,10 @@ Les organes responsables de la sécurité militaire accomplissent les tâches su
 
 Les organes responsables de la sécurité militaire sont autorisés:
 
-- a.[^199] à traiter des données personnelles, sensibles ou non, y compris des données personnelles qui permettent d’évaluer la menace qu’une personne représente, à condition et aussi longtemps que leurs tâches l’exigent;
-- b.[^200] à communiquer des données personnelles à l’étranger, pour autant que les conditions des art. 16 et 17 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^201] soient remplies;
+- a.[^201] à traiter des données personnelles, sensibles ou non, y compris des données personnelles qui permettent d’évaluer la menace qu’une personne représente, à condition et aussi longtemps que leurs tâches l’exigent;
+- b.[^202] à communiquer des données personnelles à l’étranger, pour autant que les conditions des art. 16 et 17 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^203] soient remplies;
 - c. à communiquer aux autorités de poursuite pénale de la Confédération les informations sur des personnes en Suisse qu’elles ont obtenues dans l’accomplissement de leurs tâches, si ces informations peuvent être importantes pour la poursuite pénale;
-- d. dans le cadre d’une aide spontanée apportée aux organes de police civils ou au Corps des gardes-frontière, à faire usage de la contrainte et des mesures policières prévues par la loi du 20 mars 2008 sur l’usage de la contrainte[^202] contre des civils.
+- d. dans le cadre d’une aide spontanée apportée aux organes de police civils ou au Corps des gardes-frontière, à faire usage de la contrainte et des mesures policières prévues par la loi du 20 mars 2008 sur l’usage de la contrainte[^204] contre des civils.
 
 <sup>4</sup>
 
@@ -1293,11 +1306,11 @@ Le Conseil fédéral règle:
 - c.
   en cas de service d’appui ou de service actif:
   - 1. la protection des données et la possibilité de traiter des données personnelles à l’insu des personnes concernées,
-  - 2.[^203] les exceptions à l’obligation de déclarer les registres des activités de traitement au Préposé fédéral à la protection des données et à la transparence pour enregistrement (art. 12, al. 4, LPD) si cet enregistrement compromet la recherche d’informations.
+  - 2.[^205] les exceptions à l’obligation de déclarer les registres des activités de traitement au Préposé fédéral à la protection des données et à la transparence pour enregistrement (art. 12, al. 4, LPD) si cet enregistrement compromet la recherche d’informations.
 
 ## Chapitre 4 Formations professionnelles de l’armée
 
-###### Art. 101[^204]
+###### Art. 101[^206]
 
 <sup>1</sup>
 
@@ -1312,13 +1325,13 @@ Des formations professionnelles peuvent être créées pour l’exécution des t
 
 <sup>3</sup> Ils sont engagés à titre de personnel militaire.
 
-## Chapitre 5 Grades et fonctions spéciales[^205]
+## Chapitre 5 Grades et fonctions spéciales[^207]
 
-###### Art. 102[^206] Grades
+###### Art. 102[^208] Grades
 
 Les grades de l’armée sont les suivants:
 
-- a.[^207] troupe: recrue, soldat, appointé;
+- a.[^209] troupe: recrue, soldat, appointé;
 - b. sous-officiers: caporal, sergent, sergent-chef;
 - c. sous-officiers supérieurs: sergent-major, sergent-major chef, fourrier, adjudant sous-officier, adjudant d’état-major, adjudant-major, adjudant-chef;
 - d.
@@ -1333,7 +1346,7 @@ Les grades de l’armée sont les suivants:
 
 <sup>1</sup> Les promotions et les nominations dépendent des besoins et des aptitudes. Le Conseil fédéral fixe les conditions et les compétences.
 
-<sup>2</sup> …[^208]
+<sup>2</sup> …[^210]
 
 <sup>3</sup>
 
@@ -1342,13 +1355,13 @@ Les autorités compétentes peuvent, pour déterminer l’aptitude d’un candid
 - a. demander des rapports de police et des rapports militaires de conduite;
 - b. consulter le casier judiciaire, les dossiers pénaux et les dossiers d’exécution des peines;
 - c. demander des extraits du registre des poursuites et faillites et consulter les dossiers concernés;
-- d. demander l’exécution d’un contrôle de sécurité relatif aux personnes.[^209]
+- d. demander l’exécution d’un contrôle de sécurité relatif aux personnes.[^211]
 
 <sup>4</sup> Les promotions et les nominations qui contreviennent à la présente loi ou à ses dispositions d’exécution peuvent être déclarées non valables.
 
 ###### Art. 104 Officiers spécialistes
 
-<sup>1</sup> En cas de besoin, des fonctions d’officier peuvent être confiées à des sous-officiers supérieurs, des sous-officiers, des appointés et des soldats ayant des connaissances particulières.[^210] Ils doivent accomplir tout ou partie des services requis pour l’exercice de ces fonctions, y compris les services d’instruction.[^211]
+<sup>1</sup> En cas de besoin, des fonctions d’officier peuvent être confiées à des sous-officiers supérieurs, des sous-officiers, des appointés et des soldats ayant des connaissances particulières.[^212] Ils doivent accomplir tout ou partie des services requis pour l’exercice de ces fonctions, y compris les services d’instruction.[^213]
 
 <sup>2</sup> Ils sont nommés officiers spécialistes et ont les mêmes droits et devoirs que les officiers exerçant la même fonction.
 
@@ -1356,36 +1369,36 @@ Les autorités compétentes peuvent, pour déterminer l’aptitude d’un candid
 
 <sup>4</sup> Si la fonction d’officier n’est plus exercée, la nomination au rang d’officier spécialiste demeure en règle générale acquise. Le Conseil fédéral fixe les exceptions.
 
-###### Art. 104a[^212] Spécialistes
+###### Art. 104a[^214] Spécialistes
 
 <sup>1</sup> Les militaires qui rendent des services indispensables à l’armée ou au Réseau national de sécurité en raison de connaissances particulières, notamment dans les domaines de la sécurité ou de la technique, ou en raison de leur activité professionnelle, peuvent être nommés spécialistes et être incorporés militairement en conséquence.
 
 <sup>2</sup> Le Conseil fédéral désigne et définit en détail les fonctions dans une ordonnance.
 
-# Titre septième Matériel de l’armée[^213]
+# Titre septième Matériel de l’armée[^215]
 
 ## Chapitre 1 Dispositions générales
 
-###### Art. 105[^214] Matériel de l’armée
+###### Art. 105[^216] Matériel de l’armée
 
 Le matériel de l’armée comprend:
 
 - a. l’équipement personnel;
 - b. le reste du matériel de l’armée.
 
-###### Art. 106[^215] Acquisition du matériel
+###### Art. 106[^217] Acquisition du matériel
 
 <sup>1</sup> La Confédération acquiert le matériel de l’armée.
 
-<sup>2</sup> Elle acquiert le matériel de l’armée si possible auprès d’un fabricant suisse et en prenant en considération toutes les régions du pays.[^216]
+<sup>2</sup> Elle acquiert le matériel de l’armée si possible auprès d’un fabricant suisse et en prenant en considération toutes les régions du pays.[^218]
 
-###### Art. 106a[^217] Exploitation et entretien
+###### Art. 106a[^219] Exploitation et entretien
 
 <sup>1</sup> La Confédération pourvoit à l’exploitation et à l’entretien du matériel de l’armée.
 
 <sup>2</sup> Elle peut charger les cantons de l’exploitation et de l’entretien, contre indemnisation.
 
-###### Art. 107[^218]
+###### Art. 107[^220]
 
 ###### Art. 108 Réserve
 
@@ -1397,7 +1410,7 @@ La Confédération tient prête une réserve suffisante de biens de soutien pour
 
 <sup>2</sup> L’Assemblée fédérale fixe dans le budget le montant maximal à concurrence duquel le versement d’indemnités peut être garanti durant l’exercice aux détenteurs d’animaux et de véhicules.
 
-###### Art. 109a[^219] Mise hors service
+###### Art. 109a[^221] Mise hors service
 
 <sup>1</sup> Le DDPS veille à la mise hors service du matériel de l’armée.
 
@@ -1405,9 +1418,9 @@ La Confédération tient prête une réserve suffisante de biens de soutien pour
 
 <sup>3</sup> Il met en sûreté les biens culturels de l’armée jugés dignes d’être conservés. Il peut confier, en tout ou en partie, la conservation et la gestion de ces biens à des tiers.
 
-<sup>4</sup> Le Conseil fédéral soumet pour approbation à l’Assemblée fédérale un message sur la mise hors service ou la liquidation des principaux systèmes d’armement.[^220]
+<sup>4</sup> Le Conseil fédéral soumet pour approbation à l’Assemblée fédérale un message sur la mise hors service ou la liquidation des principaux systèmes d’armement.[^222]
 
-###### Art. 109b[^221] Coopération en matière d’armement avec des États partenaires
+###### Art. 109b[^223] Coopération en matière d’armement avec des États partenaires
 
 <sup>1</sup> Le Conseil fédéral peut, dans le cadre de la politique étrangère et de la politique de sécurité de la Suisse, conclure des accords internationaux dans le domaine de la coopération en matière d’armement.
 
@@ -1427,13 +1440,13 @@ Ces accords peuvent notamment concerner:
 
 <sup>1</sup> La Confédération équipe gratuitement les militaires.
 
-<sup>2</sup> …[^222]
+<sup>2</sup> …[^224]
 
 <sup>3</sup> Le Conseil fédéral règle la remise en état, le remplacement et l’entreposage de l’équipement personnel. Il définit dans quelle mesure les militaires doivent participer aux frais.
 
-<sup>4</sup> Il règle la remise de l’équipement personnel aux membres du Corps des gardes-frontière. Les art. 112, 114 et 139, al. 2, sont applicables par analogie.[^223]
+<sup>4</sup> Il règle la remise de l’équipement personnel aux membres du Corps des gardes-frontière. Les art. 112, 114 et 139, al. 2, sont applicables par analogie.[^225]
 
-###### Art. 111[^224]
+###### Art. 111[^226]
 
 ###### Art. 112 Conservation et entretien
 
@@ -1441,9 +1454,9 @@ Ces accords peuvent notamment concerner:
 
 <sup>2</sup> Si le militaire néglige ces devoirs ou fait un usage abusif de son équipement, celui-ci peut lui être retiré.
 
-<sup>3</sup> Les anciens militaires sont tenus de conserver leur équipement personnel en lieu sûr et de l’entretenir jusqu’à sa restitution.[^225]
+<sup>3</sup> Les anciens militaires sont tenus de conserver leur équipement personnel en lieu sûr et de l’entretenir jusqu’à sa restitution.[^227]
 
-###### Art. 113[^226] Arme personnelle
+###### Art. 113[^228] Arme personnelle
 
 <sup>1</sup>
 
@@ -1478,12 +1491,12 @@ L’autorité de contrôle de la Confédération peut, pour évaluer le potentie
 - a. consulter les données visées aux al. 3, let. b, 7 et 8;
 - b. demander des extraits des registres des poursuites et des faillites et consulter les dossiers concernés;
 - c. consulter le casier judiciaire, le système de traitement des données relatives à la protection de l’État et l’index national de police;
-- d.[^227] demander, aux autorités pénales ou d’exécution des peines, des renseignements, des dossiers concernant des procédures pénales en cours, closes ou classées, et des dossiers relatifs à l’exécution des peines;
+- d.[^229] demander, aux autorités pénales ou d’exécution des peines, des renseignements, des dossiers concernant des procédures pénales en cours, closes ou classées, et des dossiers relatifs à l’exécution des peines;
 - e. auditionner la personne concernée et des tiers si le potentiel d’abus ou de dangerosité ne peut pas être exclu de manière certaine sur la base des données disponibles.
 
-<sup>6</sup> La procédure est régie au surplus par les art. 19 à 21 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^228]. Si un contrôle de sécurité doit être effectué pour d’autres motifs, les deux procédures peuvent être jointes.
+<sup>6</sup> La procédure est régie par les dispositions relatives au contrôle de sécurité de base au sens de l’art. 30, let. a, LSI[^230], qui s’appliquent par analogie. Si un contrôle de sécurité de base doit être réalisé simultanément pour d’autres motifs, les deux procédures sont combinées.[^231]
 
-<sup>7</sup> Les autorités fédérales, cantonales et communales, de même que les médecins, les aumôniers, les psychologues, les travailleurs sociaux et les membres des services d’assistance de l’armée, sont libérés du secret de fonction ou du secret professionnel lorsqu’il s’agit de communiquer aux services compétents du DDPS tout signe ou indice visé à l’al. 1, ainsi que tout soupçon à ce propos.[^229]
+<sup>7</sup> Les autorités fédérales, cantonales et communales, de même que les médecins, les aumôniers, les psychologues, les travailleurs sociaux et les membres des services d’assistance de l’armée, sont libérés du secret de fonction ou du secret professionnel lorsqu’il s’agit de communiquer aux services compétents du DDPS tout signe ou indice visé à l’al. 1, ainsi que tout soupçon à ce propos.[^232]
 
 <sup>8</sup> Les tiers peuvent communiquer aux services compétents du DDPS l’existence de signes ou d’indices au sens de l’al. 1, ainsi que des soupçons à ce propos en motivant leur démarche.
 
@@ -1491,39 +1504,39 @@ L’autorité de contrôle de la Confédération peut, pour évaluer le potentie
 
 <sup>1</sup> L’équipement personnel reste la propriété de la Confédération. Les militaires ne peuvent ni l’aliéner ni le mettre en gage.
 
-<sup>2</sup> …[^230]
+<sup>2</sup> …[^233]
 
 <sup>3</sup> Le Conseil fédéral désigne les effets de l’équipement personnel qui deviennent propriété du militaire.
 
-<sup>4</sup> Les militaires ne peuvent pas utiliser l’équipement personnel à des fins privées; le Conseil fédéral règle les exceptions.[^231]
+<sup>4</sup> Les militaires ne peuvent pas utiliser l’équipement personnel à des fins privées; le Conseil fédéral règle les exceptions.[^234]
 
-<sup>5</sup> Le DDPS règle le port, à titre exceptionnel, de l’uniforme par des personnes qui ne sont pas des militaires.[^232]
+<sup>5</sup> Le DDPS règle le port, à titre exceptionnel, de l’uniforme par des personnes qui ne sont pas des militaires.[^235]
 
-###### Art. 115[^233]
+###### Art. 115[^236]
 
 # Titre huitième Conduite de l’armée et administration militaire
 
 ## Chapitre 1 Direction des affaires militaires
 
-###### Art. 116[^234] Direction suprême
+###### Art. 116[^237] Direction suprême
 
 <sup>1</sup> Le Conseil fédéral exerce la direction suprême des affaires militaires. Lorsqu’il ne l’assume pas lui-même, elle est exercée par le DDPS.
 
 <sup>2</sup> Le Conseil fédéral désigne le commandement de l’armée et en définit les tâches. Les art. 84 à 91 sont réservés.
 
-###### Art. 117[^235]
+###### Art. 117[^238]
 
 ## Chapitre 2 Confédération et cantons
 
-###### Art. 118[^236] Haute surveillance
+###### Art. 118[^239] Haute surveillance
 
 Les affaires militaires sont du ressort de la Confédération et des cantons, pour autant qu’elles aient été déléguées à ces derniers. La Confédération exerce la haute surveillance.
 
-###### Art. 119[^237] Collaboration de l’armée avec les autres acteurs du Réseau national de sécurité
+###### Art. 119[^240] Collaboration de l’armée avec les autres acteurs du Réseau national de sécurité
 
 L’armée collabore avec les autres acteurs du Réseau national de sécurité afin de permettre à ce dernier de réagir à temps, de façon souple et efficace, à toutes les menaces et à tous les dangers en matière de sécurité, en Suisse et dans les régions limitrophes.
 
-###### Art. 120[^238] Organisation du recrutement
+###### Art. 120[^241] Organisation du recrutement
 
 <sup>1</sup> Le Conseil fédéral règle l’organisation du recrutement.
 
@@ -1531,15 +1544,15 @@ L’armée collabore avec les autres acteurs du Réseau national de sécurité a
 
 ###### Art. 121 Commandants d’arrondissement et chefs de section
 
-<sup>1</sup> Les cantons nomment les commandants d’arrondissement chargés du traitement des données du contrôle et des relations avec les personnes astreintes au service militaire.[^239]
+<sup>1</sup> Les cantons nomment les commandants d’arrondissement chargés du traitement des données du contrôle et des relations avec les personnes astreintes au service militaire.[^242]
 
 <sup>2</sup> Selon les besoins, les cantons subdivisent les arrondissements en sections et nomment les chefs de section.
 
-###### Art. 122[^240] Libération des obligations militaires
+###### Art. 122[^243] Libération des obligations militaires
 
 Les cantons sont chargés de la procédure administrative relative à la libération des obligations militaires, ainsi que de la restitution de l’équipement personnel en collaboration avec la Confédération.
 
-###### Art. 122a[^241] Activités relevant de la défense nationale
+###### Art. 122a[^244] Activités relevant de la défense nationale
 
 Pour les activités relevant de la défense nationale, aucune autorisation cantonale ni aucun plan cantonal ne sont requis.
 
@@ -1556,7 +1569,7 @@ Les cantons et les communes ne prélèvent pas de taxes sur:
 
 Ils ne peuvent pas prélever des impôts sur:
 
-- a.[^242] les établissements et les ateliers militaires, à l’exception des entreprises d’armement de la Confédération qui sont des sociétés anonymes de droit privé;
+- a.[^245] les établissements et les ateliers militaires, à l’exception des entreprises d’armement de la Confédération qui sont des sociétés anonymes de droit privé;
 - b. les propriétés de la Confédération affectées à des fins militaires.
 
 <sup>3</sup>
@@ -1564,7 +1577,7 @@ Ils ne peuvent pas prélever des impôts sur:
 Ils ne prélèvent pas de taxes:
 
 - a. pour l’exécution de travaux servant à la défense nationale;
-- b. pour la collaboration à la procédure d’approbation des plans concernant les constructions ou installations militaires.[^243]
+- b. pour la collaboration à la procédure d’approbation des plans concernant les constructions ou installations militaires.[^246]
 
 ###### Art. 124 Places d’armes, places de tir et places d’exercice
 
@@ -1580,9 +1593,9 @@ Ils ne prélèvent pas de taxes:
 
 <sup>3</sup> Le Conseil fédéral règle les compétences et les obligations des cantons.
 
-<sup>4</sup> Les décisions cantonales de dernière instance prises dans le domaine du tir hors du service peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. Le DDPS est également habilité à recourir. Les autorités cantonales de dernière instance lui adressent sans retard et gratuitement leurs décisions.[^244]
+<sup>4</sup> Les décisions cantonales de dernière instance prises dans le domaine du tir hors du service peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. Le DDPS est également habilité à recourir. Les autorités cantonales de dernière instance lui adressent sans retard et gratuitement leurs décisions.[^247]
 
-## Chapitre 3[^245] Constructions et installations militaires
+## Chapitre 3[^248] Constructions et installations militaires
 
 ### Section 1 Dispositions générales
 
@@ -1594,13 +1607,13 @@ Ils ne prélèvent pas de taxes:
 
 <sup>3</sup> Aucune autorisation ni aucun plan relevant du droit cantonal ne sont requis. Le droit cantonal est pris en compte dans la mesure où il n’entrave pas de manière disproportionnée l’accomplissement des tâches de la défense nationale.
 
-<sup>4</sup> En règle générale, l’approbation des plans des projets ayant des effets considérables sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire[^246] ait été établi.
+<sup>4</sup> En règle générale, l’approbation des plans des projets ayant des effets considérables sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire[^249] ait été établi.
 
-###### Art. 126a[^247] Droit applicable
+###### Art. 126a[^250] Droit applicable
 
-<sup>1</sup> La procédure d’approbation des plans est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^248], pour autant que la présente loi n’en dispose pas autrement.
+<sup>1</sup> La procédure d’approbation des plans est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^251], pour autant que la présente loi n’en dispose pas autrement.
 
-<sup>2</sup> Si une expropriation est nécessaire, la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^249] s’applique au surplus.
+<sup>2</sup> Si une expropriation est nécessaire, la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^252] s’applique au surplus.
 
 ### Section 2 Procédure d’approbation des plans
 
@@ -1622,21 +1635,21 @@ La demande d’approbation des plans doit être adressée avec les documents req
 
 <sup>2</sup> La demande doit être publiée dans les organes officiels des cantons et des communes concernés ainsi que dans la Feuille fédérale et mise à l’enquête pendant 30 jours.
 
-<sup>3</sup> …[^250]
+<sup>3</sup> …[^253]
 
-###### Art. 126e[^251]
+###### Art. 126e[^254]
 
 ###### Art. 126f Opposition
 
-<sup>1</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^252] peut faire opposition auprès de l’autorité chargée de l’approbation des plans pendant le délai de mise à l’enquête.[^253] Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
+<sup>1</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^255] peut faire opposition auprès de l’autorité chargée de l’approbation des plans pendant le délai de mise à l’enquête.[^256] Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 
-<sup>2</sup> Quiconque a qualité de partie en vertu de la LEx[^254] peut faire valoir toutes les demandes visées à l’art. 33 LEx pendant le délai de mise à l’enquête.[^255]
+<sup>2</sup> Quiconque a qualité de partie en vertu de la LEx[^257] peut faire valoir toutes les demandes visées à l’art. 33 LEx pendant le délai de mise à l’enquête.[^258]
 
 <sup>3</sup> Les communes font valoir leurs intérêts par voie d’opposition.
 
 ###### Art. 126g Élimination des divergences au sein de l’administration fédérale
 
-La procédure d’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^256].
+La procédure d’élimination des divergences au sein de l’administration fédérale est régie par l’art. 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^259].
 
 ###### Art. 127 Décision d’approbation des plans; durée de validité
 
@@ -1664,35 +1677,35 @@ La procédure simplifiée d’approbation des plans s’applique:
 
 ###### Art. 128a Protection d’ouvrages militaires
 
-<sup>1</sup> L’approbation des plans n’est pas requise pour les constructions et installations visées par la loi fédérale du 23 juin 1950 concernant la protection des ouvrages militaires[^257].[^258]
+<sup>1</sup> L’approbation des plans n’est pas requise pour les constructions et installations visées par la loi fédérale du 23 juin 1950 concernant la protection des ouvrages militaires[^260].[^261]
 
 <sup>2</sup> La procédure simplifiée d’approbation des plans est applicable par analogie. Il doit être tenu compte de l’intérêt au maintien du secret.
 
-### Section 3 Procédures de conciliation et d’estimation; envoi en possession anticipé[^259]
+### Section 3 Procédures de conciliation et d’estimation; envoi en possession anticipé[^262]
 
 ###### Art. 129 Compétence et procédure
 
-<sup>1</sup> Après clôture de la procédure d’approbation des plans, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^260].[^261]
+<sup>1</sup> Après clôture de la procédure d’approbation des plans, des procédures de conciliation et d’estimation sont ouvertes, au besoin, devant la commission fédérale d’estimation (commission d’estimation), conformément à la LEx[^263].[^264]
 
-<sup>2</sup> …[^262]
+<sup>2</sup> …[^265]
 
 <sup>3</sup> Le président de la commission d’estimation peut autoriser l’envoi en possession anticipé lorsque la décision d’approbation des plans est exécutoire. L’expropriant est présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession anticipée. Au surplus, l’art. 76 LEx est applicable.
 
 ### Section 4 Procédure de recours
 
-###### Art. 130 …[^263]
+###### Art. 130 …[^266]
 
-<sup>1</sup> La procédure de recours est régie par les dispositions générales de la procédure fédérale.[^264]
+<sup>1</sup> La procédure de recours est régie par les dispositions générales de la procédure fédérale.[^267]
 
 <sup>2</sup> Le droit de recours est régi par le droit fédéral applicable au cas d’espèce. Les cantons et les communes concernés ont qualité pour recourir.
 
-### Section 5[^265] Mise hors service d’immeubles militaires
+### Section 5[^268] Mise hors service d’immeubles militaires
 
 ###### Art. 130a Compétence
 
 <sup>1</sup> Le DDPS règle la mise hors service des immeubles de la Confédération qui ont servi à des fins militaires.
 
-<sup>1bis</sup> Il se concerte avec les autorités cantonales et communales.[^266]
+<sup>1bis</sup> Il se concerte avec les autorités cantonales et communales.[^269]
 
 <sup>2</sup> Il conclut les contrats nécessaires à la mise hors service.
 
@@ -1714,7 +1727,7 @@ La procédure simplifiée d’approbation des plans s’applique:
 
 Les communes mettent gratuitement à disposition:
 
-- a.[^267] les locaux et les installations réservés aux séances d’information;
+- a.[^270] les locaux et les installations réservés aux séances d’information;
 - b. les locaux de garde et d’arrêts;
 - c. les places et les locaux réservés à la mobilisation;
 - d. les places de rassemblement et de stationnement réservées à la troupe;
@@ -1724,7 +1737,7 @@ Les communes mettent gratuitement à disposition:
 
 <sup>1</sup> Pour les exercices de tir dans le cadre du tir hors du service ainsi que pour les activités correspondantes des sociétés de tir, les communes veillent à l’utilisation gratuite des installations. Pour les exercices de tir de la troupe, les installations sont mises à disposition contre le versement d’une indemnité.
 
-<sup>2</sup> Pour la construction d’installations de tir, le DDPS peut accorder aux communes le droit d’expropriation selon la LEx[^268], dans la mesure où cette possibilité n’est pas prévue dans la législation cantonale.
+<sup>2</sup> Pour la construction d’installations de tir, le DDPS peut accorder aux communes le droit d’expropriation selon la LEx[^271], dans la mesure où cette possibilité n’est pas prévue dans la législation cantonale.
 
 <sup>3</sup> Le DDPS édicte des prescriptions sur l’emplacement, la construction et l’exploitation d’installations destinées au tir hors du service, ainsi que sur les aménagements qui incombent aux sociétés de tir. À cet égard, il tient compte des impératifs de la sécurité, de la protection de l’environnement et de la nature et du paysage.
 
@@ -1732,7 +1745,7 @@ Les communes mettent gratuitement à disposition:
 
 <sup>1</sup> Les propriétaires fonciers ne peuvent s’opposer à l’utilisation de leurs terrains pour les exercices militaires.
 
-<sup>2</sup> La Confédération répond des dommages conformément aux art. 135 à 143. …[^269].
+<sup>2</sup> La Confédération répond des dommages conformément aux art. 135 à 143. …[^272].
 
 ## Chapitre 5 Responsabilité pour les dommages
 
@@ -1775,31 +1788,31 @@ Lorsque la Confédération répare un dommage, elle peut recourir contre le mili
 
 ###### Art. 140 Responsabilité des formations
 
-<sup>1</sup> Les formations sont responsables du matériel de l’armée qui leur a été confié. Elles répondent de toute perte ou détérioration lorsque les responsables ne peuvent être identifiés. Elles n’en répondent pas lorsqu’elles prouvent qu’il n’y a pas eu faute de la part de leurs militaires.[^270]
+<sup>1</sup> Les formations sont responsables du matériel de l’armée qui leur a été confié. Elles répondent de toute perte ou détérioration lorsque les responsables ne peuvent être identifiés. Elles n’en répondent pas lorsqu’elles prouvent qu’il n’y a pas eu faute de la part de leurs militaires.[^273]
 
 <sup>2</sup> Une retenue de solde peut être opérée pour couvrir le dommage.
 
 ###### Art. 141 Principes qui régissent la responsabilité
 
-<sup>1</sup> Les art. 42, 43, al. 1, 44, al. 1, 45 à 47, 49, 50, al. 1, 51 à 53 du code des obligations[^271] s’appliquent par analogie.
+<sup>1</sup> Les art. 42, 43, al. 1, 44, al. 1, 45 à 47, 49, 50, al. 1, 51 à 53 du code des obligations[^274] s’appliquent par analogie.
 
 <sup>2</sup> Lors de la fixation de l’indemnité à la charge du militaire, il y a en outre lieu de tenir compte équitablement de la nature du service, de la conduite militaire, ainsi que de la situation financière du responsable.
 
 <sup>3</sup> Lors de la fixation de l’indemnité à la charge des formations, il faudra en outre tenir compte équitablement de la nature du service et des circonstances du cas d’espèce.
 
-###### Art. 142[^272] Procédure
+###### Art. 142[^275] Procédure
 
-<sup>1</sup> La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^273]. La Confédération supporte les frais de procédure de première instance; les débours peuvent toutefois être mis à la charge de la partie qui succombe.
+<sup>1</sup> La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^276]. La Confédération supporte les frais de procédure de première instance; les débours peuvent toutefois être mis à la charge de la partie qui succombe.
 
 <sup>2</sup> La responsabilité des formations (art. 140) est établie selon une procédure simplifiée.
 
 <sup>3</sup> Le Conseil fédéral désigne les autorités compétentes au sens de la présente loi pour traiter, en première instance, les demandes litigieuses d’ordre pécuniaire et administratif, formées par la Confédération ou contre elle.
 
-<sup>4</sup> Les décisions de ces autorités peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^274]
+<sup>4</sup> Les décisions de ces autorités peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^277]
 
-###### Art. 143[^275] Prescription
+###### Art. 143[^278] Prescription
 
-<sup>1</sup> L’action en réparation d’un dommage dirigée contre la Confédération se prescrit conformément aux dispositions du code des obligations[^276] sur les actes illicites. Le dépôt d’une demande écrite de réparation auprès du DDPS est une action au sens de l’art. 135, ch. 2, du code des obligations.
+<sup>1</sup> L’action en réparation d’un dommage dirigée contre la Confédération se prescrit conformément aux dispositions du code des obligations[^279] sur les actes illicites. Le dépôt d’une demande écrite de réparation auprès du DDPS est une action au sens de l’art. 135, ch. 2, du code des obligations.
 
 <sup>2</sup> La prétention de la Confédération à l’égard de militaires ou de formations se prescrit par trois ans à compter du jour où la Confédération a eu connaissance du dommage ainsi que de la personne tenue de le réparer et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.
 
@@ -1807,27 +1820,27 @@ Lorsque la Confédération répare un dommage, elle peut recourir contre le mili
 
 <sup>4</sup> L’action récursoire de la Confédération à l’égard de militaires se prescrit par trois ans à compter de la reconnaissance ou de la constatation exécutoire de la responsabilité de la Confédération; dans tous les cas, elle se prescrit par dix ans ou, en cas de mort d’homme ou de lésions corporelles, par vingt ans, à compter du jour où le fait dommageable s’est produit ou a cessé.
 
-## Chapitre 6 Mises sur pied, déplacements de service, dispenses et congés[^277]
+## Chapitre 6 Mises sur pied, déplacements de service, dispenses et congés[^280]
 
 ###### Art. 144 Mises sur pied et déplacements de service
 
 <sup>1</sup> Le Conseil fédéral édicte des prescriptions réglant la mise sur pied et le déplacement de services d’instruction.
 
-<sup>2</sup> Il désigne, après consultation des cantons, les unités administratives de la Confédération et des cantons qui statuent sur les demandes de déplacement de l’école de recrues et des services d’instruction.[^278]
+<sup>2</sup> Il désigne, après consultation des cantons, les unités administratives de la Confédération et des cantons qui statuent sur les demandes de déplacement de l’école de recrues et des services d’instruction.[^281]
 
-<sup>3</sup> La Confédération et les cantons veillent, dans le cadre de leurs compétences, à garantir la possibilité de concilier la formation civile avec l’école de recrues et avec les services d’instruction destinés à l’obtention du grade de sergent, de sergent-major, de sergent-major chef, de fourrier ou de lieutenant.[^279]
+<sup>3</sup> La Confédération et les cantons veillent, dans le cadre de leurs compétences, à garantir la possibilité de concilier la formation civile avec l’école de recrues et avec les services d’instruction destinés à l’obtention du grade de sergent, de sergent-major, de sergent-major chef, de fourrier ou de lieutenant.[^282]
 
-###### Art. 145[^280] Dispenses et congés
+###### Art. 145[^283] Dispenses et congés
 
 Les personnes astreintes au service militaire peuvent être dispensées du service d’appui ou du service actif ou mises en congé afin qu’elles puissent remplir des tâches importantes dans les domaines civils du Réseau national de sécurité.
 
-## Chapitre 7[^281] Traitement des données personnelles
+## Chapitre 7[^284] Traitement des données personnelles
 
-###### Art. 146[^282] Systèmes d’information de l’armée
+###### Art. 146[^285] Systèmes d’information de l’armée
 
-Le traitement des données personnelles dans les systèmes d’information et lors de l’engagement de moyens de surveillance de l’armée et de l’administration militaire est réglé par la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS[^283].
+Le traitement des données personnelles dans les systèmes d’information et lors de l’engagement de moyens de surveillance de l’armée et de l’administration militaire est réglé par la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS[^286].
 
-###### Art. 146a[^284] Enquêtes à des fins scientifiques
+###### Art. 146a[^287] Enquêtes à des fins scientifiques
 
 Lors du recrutement et durant l’instruction, les conscrits et les militaires peuvent être soumis, à la demande du DDPS, à des enquêtes à des fins scientifiques. Ces enquêtes doivent respecter la protection de la personnalité et des données.
 
@@ -1835,7 +1848,7 @@ Lors du recrutement et durant l’instruction, les conscrits et les militaires p
 
 Abrogés
 
-## Chapitre 8[^285] Prestations commerciales
+## Chapitre 8[^288] Prestations commerciales
 
 ###### Art. 148i
 
@@ -1849,7 +1862,7 @@ Les unités administratives du DDPS ne peuvent fournir des prestations commercia
 
 <sup>2</sup> Les prestations commerciales sont fournies à des prix permettant au moins de couvrir les coûts calculés sur la base d’une comptabilité analytique. Le DDPS peut autoriser des dérogations pour certaines prestations tant que ceci n’entraîne pas de concurrence avec le secteur privé.
 
-# Titre 8a[^286] Moyens financiers destinés à l’armée
+# Titre 8a[^289] Moyens financiers destinés à l’armée
 
 ###### Art. 148j
 
@@ -1857,15 +1870,15 @@ L’Assemblée fédérale fixe par voie d’arrêté fédéral simple, pour une 
 
 # Titre neuvième Dispositions finales
 
-###### Art. 149[^287] Ordonnances de l’Assemblée fédérale
+###### Art. 149[^290] Ordonnances de l’Assemblée fédérale
 
 L’Assemblée fédérale édicte les dispositions prévues aux art. 29, al. 4, et 93, al. 2, ainsi que les dispositions complémentaires de la procédure administrative militaire sous la forme d’ordonnances de l’Assemblée fédérale.
 
-###### Art. 149a[^288] Mesures de promotion de la paix
+###### Art. 149a[^291] Mesures de promotion de la paix
 
-Le Conseil fédéral peut mettre à disposition des installations et du matériel de l’armée pour des mesures de promotion internationale de la paix.[^289] Il peut aussi soutenir ou créer des personnes morales à de telles fins ou encore s’y associer.[^290]
+Le Conseil fédéral peut mettre à disposition des installations et du matériel de l’armée pour des mesures de promotion internationale de la paix.[^292] Il peut aussi soutenir ou créer des personnes morales à de telles fins ou encore s’y associer.[^293]
 
-###### Art. 149b[^291] Controlling politique
+###### Art. 149b[^294] Controlling politique
 
 <sup>1</sup> Le Conseil fédéral examine périodiquement si les objectifs assignés à l’armée sont atteints; il adresse un rapport à l’Assemblée fédérale. Les commissions parlementaires compétentes en déterminent la forme et la teneur.
 
@@ -1879,9 +1892,9 @@ Le Conseil fédéral peut mettre à disposition des installations et du matérie
 
 <sup>3</sup> Il peut donner au DDPS la compétence d’arrêter des prescriptions sur la sauvegarde du secret militaire.
 
-<sup>4</sup> Il peut conclure avec des États étrangers des conventions visant au maintien du secret militaire.[^292]
+<sup>4</sup> ...[^295]
 
-###### Art. 150a[^293] Conventions sur le statut des militaires
+###### Art. 150a[^296] Conventions sur le statut des militaires
 
 <sup>1</sup> Le Conseil fédéral peut conclure des conventions internationales pour régler les questions juridiques et administratives découlant de l’envoi temporaire de militaires suisses à l’étranger ou le séjour temporaire de militaires étrangers en Suisse.
 
@@ -1893,7 +1906,7 @@ Il peut ce faisant déroger au droit en vigueur dans les domaines suivants:
 - b. la compétence en matière de poursuite d’infractions pénales ou disciplinaires;
 - c. l’importation et l’exportation de matériel et de biens d’équipement ainsi que de combustibles et de carburants de troupes étrangères.
 
-###### Art. 151[^294] Dispositions transitoires relatives à la modification du 18 mars 2016
+###### Art. 151[^297] Dispositions transitoires relatives à la modification du 18 mars 2016
 
 <sup>1</sup> Le Conseil fédéral met en place la nouvelle organisation de l’armée introduite par la modification du 18 mars 2016 dans les cinq ans suivant son entrée en vigueur.
 
@@ -1905,7 +1918,7 @@ Pendant cette période, il peut déroger pour des raisons impératives aux dispo
 - b. les limites d’âge déterminant l’obligation d’accomplir le service militaire (art. 13);
 - c. le nombre maximal de jours de service d’instruction obligatoires (art. 42, al. 2 et 3);
 - d. l’accomplissement de l’école de recrues (art. 49, al. 1);
-- e. l’effectif réglementaire de l’armée (art. 1 de l’ordonnance de l’Assemblée fédérale du 18 mars 2016 sur l’organisation de l’armée[^295]).
+- e. l’effectif réglementaire de l’armée (art. 1 de l’ordonnance de l’Assemblée fédérale du 18 mars 2016 sur l’organisation de l’armée[^298]).
 
 <sup>3</sup> Il règle par voie d’ordonnance, pour cette période, l’instruction et l’organisation de l’armée ainsi que sa collaboration et sa coordination avec les autres acteurs du Réseau national de sécurité.
 
@@ -1915,7 +1928,7 @@ Pendant cette période, il peut déroger pour des raisons impératives aux dispo
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1996<sup><br></sup>Annexe ch. 3: 1<sup>er</sup> juillet 1995[^296]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1996<sup><br></sup>Annexe ch. 3: 1<sup>er</sup> juillet 1995[^299]
 
 Annexe
 
@@ -1923,337 +1936,340 @@ Annexe
 
 ## 1. à 6.
 
-…[^297]
+…[^300]
 
-## 7. Organisation militaire du 12 avril 1907[^298]
+## 7. Organisation militaire du 12 avril 1907[^301]
 
 Abrogée
 
 ## 8.
 
-…[^299]
+…[^302]
 
-## 9. Arrêté de l’Assemblée fédérale du 12 juin 1946 fixant l’indemnité due aux cantons pour l’entretien et la mise en état de l’équipement personnel[^300]
-
-Abrogé
-
-## 10. Arrêté de l’Assemblée fédérale du 28 juin 1946 concernant<br>la remise de chaussures dans l’armée[^301]
+## 9. Arrêté de l’Assemblée fédérale du 12 juin 1946 fixant l’indemnité due aux cantons pour l’entretien et la mise en état de l’équipement personnel[^303]
 
 Abrogé
 
-## 11. Loi fédérale du 24 juin 1904 sur le contrôle de l’importation<br>et de l’emploi des pigeons voyageurs[^302]
+## 10. Arrêté de l’Assemblée fédérale du 28 juin 1946 concernant<br>la remise de chaussures dans l’armée[^304]
+
+Abrogé
+
+## 11. Loi fédérale du 24 juin 1904 sur le contrôle de l’importation<br>et de l’emploi des pigeons voyageurs[^305]
 
 Abrogée
 
-## 12. Arrêté fédéral du 8 décembre 1961 concernant le service militaire des Suisses de l’étranger et des doubles nationaux[^303]
+## 12. Arrêté fédéral du 8 décembre 1961 concernant le service militaire des Suisses de l’étranger et des doubles nationaux[^306]
 
 Abrogé
 
 ## 13. à 15.
 
-…[^304]
+…[^307]
 
 [^1]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^2]: RS 101
 [^3]: FF 1993 IV 1
 [^4]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^5]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^6]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^6]: Nouvelle teneur selon l’annexe 1 ch. 12 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
 [^7]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^8]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^9]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^10]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^11]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^12]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^11]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^12]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^13]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^14]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^15]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^16]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693). Erratum de la CdR de l’Ass. féd. du 16 août 2018 publié le 28 août 2018, ne concerne que le texte italien (RO 2018 3079).
-[^17]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^18]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^20]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^21]: Nouvelle expression selon l’annexe ch. 13 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^22]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^16]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693). Erratum de la CdR de l’Ass. féd. du 16 août 2018 publié le 28 août 2018, ne concerne que le texte italien (RO 2018 3079).
+[^18]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^19]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^20]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^22]: Nouvelle expression selon l’annexe ch. 13 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^23]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^24]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^25]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^26]: Introduite par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^27]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^28]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693). Il a été tenu compte de cette mod. aux disp. mentionnées dans le RO 2016 4277.
-[^29]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^30]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^31]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^32]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^33]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^27]: Introduite par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^28]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^29]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693). Il a été tenu compte de cette mod. aux disp. mentionnées dans le RO 2016 4277.
+[^30]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^31]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^32]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^33]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
 [^34]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^35]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^36]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
-[^37]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^38]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^39]: Abrogées par le ch. I de la LF du 18 mars 2022, avec effet au 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^40]: Introduite par le ch. I de la LF du 18 mars 2016 (RO 2016 4277, 2017 2297; FF 2014 6693). Abrogée par le ch. I de la LF du 18 mars 2022, avec effet au 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^41]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^42]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^43]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^44]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^45]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^46]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^47]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^48]: Correct: Commandement de l’instruction.
-[^49]: Correct: Commandement de l’instruction.
-[^50]: Nouvelle teneur de la 2e et 3e phrases selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^51]: Anciennement 1bis. Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^52]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^53]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^54]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^55]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^36]: Nouvelle teneur selon l’annexe 1 ch. 12 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
+[^37]: RS 128
+[^38]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
+[^39]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^40]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^41]: Abrogées par le ch. I de la LF du 18 mars 2022, avec effet au 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^42]: Introduite par le ch. I de la LF du 18 mars 2016 (RO 2016 4277, 2017 2297; FF 2014 6693). Abrogée par le ch. I de la LF du 18 mars 2022, avec effet au 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^43]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^44]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^45]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^46]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^48]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^49]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^50]: Correct: Commandement de l’instruction.
+[^51]: Correct: Commandement de l’instruction.
+[^52]: Nouvelle teneur de la 2e et 3e phrases selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^53]: Anciennement 1bis. Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^54]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^55]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^56]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^57]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^57]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^58]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^59]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^59]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^60]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^61]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^62]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^63]: Nouvelle expression selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^64]: Correct: Commandement de l’instruction.
-[^65]: Correct: Commandement de l’instruction.
-[^66]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^67]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^68]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^61]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^62]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^63]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^64]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^65]: Nouvelle expression selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^66]: Correct: Commandement de l’instruction.
+[^67]: Correct: Commandement de l’instruction.
+[^68]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^69]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^70]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^71]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^72]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^70]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^71]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^72]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^73]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^74]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^75]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^76]: Correct: Commandement de l’instruction.
-[^77]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^78]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^79]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^80]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^81]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019. en vigueur depuis le 1er juin 2020 (RO 2020 1547; FF 2019 2153).
-[^82]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^83]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^84]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^85]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^86]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^87]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^88]: RS 818.101
-[^89]: RS 916.40
-[^90]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^91]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^92]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^74]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^75]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^76]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^77]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^78]: Correct: Commandement de l’instruction.
+[^79]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^80]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^81]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^82]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^83]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019. en vigueur depuis le 1er juin 2020 (RO 2020 1547; FF 2019 2153).
+[^84]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^85]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^86]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^87]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^88]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^89]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^90]: RS 818.101
+[^91]: RS 916.40
+[^92]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
 [^93]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^94]: RS 172.021
-[^95]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^94]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^95]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^96]: RS 172.021
-[^97]: Nouvelle teneur selon l’annexe ch. 46 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^98]: Introduit par le ch. I 5 de la LF du 23 juin 2000 sur les titres et les décorations octroyés par des autorités étrangères, en vigueur depuis le 1er fév. 2001 (RO 2001 114; FF 1999 7145).
-[^99]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^100]: RS 231.1
-[^101]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^102]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^97]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^98]: RS 172.021
+[^99]: Nouvelle teneur selon l’annexe ch. 46 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^100]: Introduit par le ch. I 5 de la LF du 23 juin 2000 sur les titres et les décorations octroyés par des autorités étrangères, en vigueur depuis le 1er fév. 2001 (RO 2001 114; FF 1999 7145).
+[^101]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^102]: RS 231.1
 [^103]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^104]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^105]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^106]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^104]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^105]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^106]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
 [^107]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
 [^108]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^109]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
 [^110]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^111]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^112]: Introduit par le ch. I de la LF du 6 oct. 2000 (RO 2001 2264; FF 2000 433). Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^113]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^114]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 6015; FF 2009 5331). Nouvelle teneur selon l’annexe ch. 21 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^112]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^113]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^114]: Introduit par le ch. I de la LF du 6 oct. 2000 (RO 2001 2264; FF 2000 433). Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^115]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^116]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^117]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^118]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^119]: Abrogé par le ch. I de la LF du 18 mars 2022, avec effet au 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^120]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^121]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^122]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^123]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^124]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^125]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^126]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^127]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^128]: Abrogés par le ch. I de la LF du 19 mars 2010, avec effet au 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^129]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^130]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^131]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^132]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^133]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^134]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^116]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 6015; FF 2009 5331). Nouvelle teneur selon l’annexe ch. 21 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^117]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^118]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^119]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^120]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^121]: Abrogé par le ch. I de la LF du 18 mars 2022, avec effet au 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^122]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^123]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^124]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^125]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^126]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^127]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^128]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^129]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^130]: Abrogés par le ch. I de la LF du 19 mars 2010, avec effet au 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^131]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^132]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^133]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^134]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^135]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^136]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^136]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^137]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^138]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^139]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^140]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^141]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^142]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^143]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^144]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^145]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001 (RO 2001 2266; FF 2000 433).
-[^146]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^147]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001 (RO 2001 2266; FF 2000 433).
-[^148]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001 (RO 2001 2266; FF 2000 433).
-[^149]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^150]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^151]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^152]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^153]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4277; FF 2014 6693).
-[^154]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^155]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^156]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^157]: Introduite par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^158]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^159]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^138]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^139]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^140]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^141]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^142]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^143]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^144]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^145]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^146]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^147]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001 (RO 2001 2266; FF 2000 433).
+[^148]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^149]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001 (RO 2001 2266; FF 2000 433).
+[^150]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001 (RO 2001 2266; FF 2000 433).
+[^151]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^152]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^153]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^154]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^155]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4277; FF 2014 6693).
+[^156]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^157]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^158]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^159]: Introduite par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
 [^160]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^161]: Nouvelle teneur de la phrase selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^162]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^163]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^164]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^165]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^166]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^167]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^168]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^169]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^170]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^171]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^172]: RS 364
-[^173]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^174]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^175]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^161]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^162]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^163]: Nouvelle teneur de la phrase selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^164]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^165]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^166]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^167]: Abrogé par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^168]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^169]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^170]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^171]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^172]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^173]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^174]: RS 364
+[^175]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^176]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^177]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^178]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^179]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^180]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^181]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^182]: Nouvelle expression selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^183]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629 ).
-[^184]: Phrase introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^185]: RS 121
-[^186]: Introduit par l’annexe ch. 4 de la LF du 23 déc. 2011 (RO 2012 3745 5525; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^187]: Introduit par l’annexe ch. 4 de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 3745 5525; FF 2007 4773, 2010 7147).
-[^188]: Introduit par l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^189]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^190]: Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
-[^191]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^192]: Nouvelle teneur selon l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^193]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^194]: Introduit par l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^195]: Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
-[^196]: Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle teneur selon l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^197]: Introduit par l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^198]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^199]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^200]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^201]: RS 235.1
-[^202]: RS 364
-[^203]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^204]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^205]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^206]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^177]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^178]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^179]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^180]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^181]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^182]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^183]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^184]: Nouvelle expression selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^185]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629 ).
+[^186]: Phrase introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^187]: RS 121
+[^188]: Introduit par l’annexe ch. 4 de la LF du 23 déc. 2011 (RO 2012 3745 5525; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^189]: Introduit par l’annexe ch. 4 de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 3745 5525; FF 2007 4773, 2010 7147).
+[^190]: Introduit par l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^191]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^192]: Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
+[^193]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^194]: Nouvelle teneur selon l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^195]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^196]: Introduit par l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^197]: Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2008 sur le renseignement civil, en vigueur depuis le 1er janv. 2010 (RO 2009 6565; FF 2008 3609 3629).
+[^198]: Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Nouvelle teneur selon l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^199]: Introduit par l’annexe ch. II 8 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^200]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^201]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^202]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^203]: RS 235.1
+[^204]: RS 364
+[^205]: Nouvelle teneur selon l’annexe 1 ch. II 40 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^206]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
 [^207]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^208]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^209]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^210]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^211]: Nouvelle teneur de la phrase selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^212]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^213]: Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^214]: Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^208]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^209]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^210]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^211]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^212]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^213]: Nouvelle teneur de la phrase selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^214]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^215]: Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^216]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^217]: Introduit par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^218]: Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^219]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^220]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^216]: Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^217]: Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^218]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^219]: Introduit par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^220]: Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^221]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^222]: Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^223]: Introduit par l’annexe ch. 4 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^224]: Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641)
-[^225]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^226]: Nouvelle teneur selon le ch. I 3 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
-[^227]: Erratum de la CdR de l’Ass. féd. du 23 août 2016, publié le 13 sept. 2016 (RO 2016 3167).
-[^228]: RS 120
-[^229]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^230]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^231]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^232]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^233]: Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641)
-[^234]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^235]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^236]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^237]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^238]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^239]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^240]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^241]: Introduit par le ch. I 4 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^242]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^243]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^244]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^245]: Nouvelle teneur selon le ch. I 4 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^246]: RS 700
-[^247]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^248]: RS 172.021
-[^249]: RS 711
-[^250]: Abrogé par l’annexe ch. 6 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^251]: Abrogé par l’annexe ch. 6 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^252]: RS 172.021
-[^253]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^254]: RS 711
-[^255]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^256]: RS 172.010
-[^257]: RS 510.518
-[^258]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^259]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^260]: RS 711
-[^261]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^262]: Abrogé par l’annexe ch. 6 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^263]: Abrogé par l’annexe ch. 46 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^264]: Nouvelle teneur selon l’annexe ch. 46 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^265]: Introduite par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^266]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^267]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^268]: RS 711
-[^269]: Phrase abrogée par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^222]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^223]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^224]: Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^225]: Introduit par l’annexe ch. 4 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^226]: Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641)
+[^227]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^228]: Nouvelle teneur selon le ch. I 3 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^229]: Erratum de la CdR de l’Ass. féd. du 23 août 2016, publié le 13 sept. 2016 (RO 2016 3167).
+[^230]: RS 128
+[^231]: Nouvelle teneur selon l’annexe 1 ch. 12 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
+[^232]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^233]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^234]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^235]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^236]: Abrogé par le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641)
+[^237]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^238]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^239]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^240]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^241]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^242]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^243]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^244]: Introduit par le ch. I 4 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^245]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^246]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^247]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^248]: Nouvelle teneur selon le ch. I 4 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^249]: RS 700
+[^250]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^251]: RS 172.021
+[^252]: RS 711
+[^253]: Abrogé par l’annexe ch. 6 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^254]: Abrogé par l’annexe ch. 6 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^255]: RS 172.021
+[^256]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^257]: RS 711
+[^258]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^259]: RS 172.010
+[^260]: RS 510.518
+[^261]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^262]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^263]: RS 711
+[^264]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^265]: Abrogé par l’annexe ch. 6 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^266]: Abrogé par l’annexe ch. 46 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^267]: Nouvelle teneur selon l’annexe ch. 46 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^268]: Introduite par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^269]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^270]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^271]: RS 220
-[^272]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^273]: RS 172.021
-[^274]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^275]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^276]: RS 220
-[^277]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^278]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^279]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^271]: RS 711
+[^272]: Phrase abrogée par le ch. I de la LF du 4 oct. 2002, avec effet au 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^273]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^274]: RS 220
+[^275]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^276]: RS 172.021
+[^277]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^278]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^279]: RS 220
 [^280]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^281]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6617; FF 2008 2841).
-[^282]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 17 juin 2022, en vigueur depuis le 1er sept. 2023 (RO 2023 117; FF 2021 3046).
-[^283]: RS 510.91
-[^284]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^285]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^286]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^287]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^288]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er mars 1999 (RO 1999 1153; FF 1998 537).
-[^289]: Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^290]: Nouvelle teneur de la phrase selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^291]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^292]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
-[^293]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001 (RO 2001 2264; FF 2000 433).
-[^294]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^295]: RS 513.1;FF 2014 6693
-[^296]: ACF du 19 juin 1995
-[^297]: Les mod. peuvent être consultées au RO 1995 4093.
-[^298]: [RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 app. ch. 10, 1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043 annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
-[^299]: Les mod. peuvent être consultées au RO 1995 4093.
-[^300]: [RS 5 295]
-[^301]: [RS 5 304]
-[^302]: [RS 5 383; RO 1949 43 art. 1er]
-[^303]: [RO 1961 1173, 1986 696, 1990 1882 app. ch. 6]
-[^304]: Les mod. peuvent être consultées au RO 1995 4093.
+[^281]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^282]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^283]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^284]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6617; FF 2008 2841).
+[^285]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 17 juin 2022, en vigueur depuis le 1er sept. 2023 (RO 2023 117; FF 2021 3046).
+[^286]: RS 510.91
+[^287]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^288]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^289]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^290]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^291]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er mars 1999 (RO 1999 1153; FF 1998 537).
+[^292]: Nouvelle teneur selon le ch. II 8 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^293]: Nouvelle teneur de la phrase selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^294]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
+[^295]: Introduit par le ch. I de la LF du 4 oct. 2002 (RO 2003 3957; FF 2002 816). Abrogé par l’annexe 1 ch. 12 de la L du 18 déc. 2020 sur la sécurité de l’information, avec effet au 1er janv. 2024 (RO 2022 232, 2023 650; FF 2017 2765).
+[^296]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001 (RO 2001 2264; FF 2000 433).
+[^297]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^298]: RS 513.1;FF 2014 6693
+[^299]: ACF du 19 juin 1995
+[^300]: Les mod. peuvent être consultées au RO 1995 4093.
+[^301]: [RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2, 1959 2097 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3, 1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 app. ch. 10, 1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043 annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
+[^302]: Les mod. peuvent être consultées au RO 1995 4093.
+[^303]: [RS 5 295]
+[^304]: [RS 5 304]
+[^305]: [RS 5 383; RO 1949 43 art. 1er]
+[^306]: [RO 1961 1173, 1986 696, 1990 1882 app. ch. 6]
+[^307]: Les mod. peuvent être consultées au RO 1995 4093.
