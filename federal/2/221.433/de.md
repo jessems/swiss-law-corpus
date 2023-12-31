@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/847"
 title: "Verordnung vom 3. Dezember 2021 über Sorgfaltspflichten und Transparenz bezüglich Mineralien und Metallen aus Konfliktgebieten und Kinderarbeit (VSoTr)"
 short: "VSoTr"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/847/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-847-20220101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/847/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-847-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Sorgfaltspflichten und Transparenz <br>bezüglich Mineralie
 
 (VSoTr)
 
-vom 3. Dezember 2021 (Stand am 1. Januar 2022)
+vom 3. Dezember 2021 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -248,9 +248,9 @@ Anhang 1
 |---|---|---|
 | Wolframoxide und -hydroxide | ex 2825 90 00 | 100 000 |
 | Zinnoxide und -hydroxide | ex 2825 90 00 | 3 600 |
-| Zinnchloride | ex 2827 39 90 | 10 000 |
+| Zinnchloride | ex 2827 39 00 | 10 000 |
 | Wolframate (Tungstate) | 2841 80 00 | 100 000 |
-| Tantalate | ex 2841 90 90 | 30 |
+| Tantalate | ex 2841 90 00 | 30 |
 | Carbide des Wolframs | ex 2849 90 00 | 10 000 |
 | Carbide des Tantals | ex 2849 90 00 | 770 |
 | Gold, in Rohform, als Halbzeug oder in Pulverform | ex 7108 | 100 |
@@ -263,7 +263,7 @@ Anhang 1
 | Wolfram, als Draht | 8101 96 00 | 250 |
 | Andere Halbfabrikate und Waren aus Wolfram | 8101 99 00 | 350 |
 | Tantal in Rohform, einschließlich nur gesinterte Stäbe und Stangen und in Pulverform | 8103 20 00 | 2 500 |
-| Andere Halbfabrikate und Waren aus Tantal | 8103 90 00 | 150 |
+| Andere Halbfabrikate und Waren aus Tantal | 8103 91 00 / 8103 99 00 | 150 |
 
 Anhang 2
 

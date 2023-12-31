@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/847"
 title: "Ordinance of 3 December 2021 on Due Diligence and Transparency in relation to Minerals and Metals from Conflict-Affected Areas and Child Labour (DDTrO)"
 short: "DDTrO"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/847/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2021-847-20220101-en-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/847/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2021-847-20240101-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Due Diligence and Transparency <br>in relation to Minerals and 
 
 (DDTrO)
 
-of 3 December 2021 (Status as of 1 January 2022)
+of 3 December 2021 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -249,9 +249,9 @@ Annex 1
 |---|---|---|
 | Tungsten oxides and hydroxides | ex 2825 90 00 | 100 000 |
 | Tin oxides and hydroxides | ex 2825 90 00 | 3 600 |
-| Tin chloride | ex 2827 39 90 | 10 000 |
+| Tin chloride | ex 2827 39 00 | 10 000 |
 | Tungstates | 2841 80 00 | 100 000 |
-| Tantalates | ex 2841 90 90 | 30 |
+| Tantalates | ex 2841 90 00 | 30 |
 | Tungsten carbides | ex 2849 90 00 | 10 000 |
 | Tantalum carbides | ex 2849 90 00 | 770 |
 | Gold, in unwrought, semi-manufactured or powder form | ex 7108 | 100 |
@@ -264,7 +264,7 @@ Annex 1
 | Tungsten, as wire | 8101 96 00 | 250 |
 | Other semi-manufactures and articles of tungsten | 8101 99 00 | 350 |
 | Tantalum unwrought, including only sintered bars and rods and in powder form | 8103 20 00 | 2 500 |
-| Other semi-manufactures and articles of tantalum | 8103 90 00 | 150 |
+| Other semi-manufactures and articles of tantalum | 8103 91 00 / 8103 99 00 | 150 |
 
 Annex 2
 
@@ -290,12 +290,12 @@ In order to be exempt from the due diligence and reporting obligations under Art
 [^2]: SR 220
 [^3]: SR 0.822.728.2
 [^4]: SR 0.822.723.8
-[^5]: Available at: www.childrensrightsatlas.org > data and indices.
+[^5]: Available at: www.childrensrightsatlas.org > data and indices
 [^6]: SR 221.302
 [^7]: Available at: www.oecd.org > Topics > Corporate governance > Due diligence guidance for enterprises > OECD Due Diligence Guidance for Responsible Supply Chains of Minerals from Conflict-Affected and High-Risk Areas.
 [^8]: Regulation (EU) 2017/821 of the European Parliament and of the Council of 17 May 2017 laying down supply chain due diligence obligations for Union importers of tin, tantalum, tungsten, their ores and gold from conflict-affected and high-risk areas, last amended by OJ L 130, 19.5.2017, p. 1.
 [^9]: SR 0.822.723.8
 [^10]: SR 0.822.728.2
-[^11]: Available at: www.ilo.org/ipec.
-[^12]: Available at: http://mneguidelines.oecd.org > Due Diligence.
+[^11]: Available at: www.ilo.org/ipec
+[^12]: Available at: http://mneguidelines.oecd.org > Due Diligence
 [^13]: Available at: www.ohchr.org > publications and resources > publications > Reference materials > Guiding Principles on Business and Human Rights: Implementing the United Nations "Protect, Respect and Remedy" Framework
