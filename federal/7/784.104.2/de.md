@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/701"
 title: "Verordnung vom 5. November 2014 über Internet-Domains (VID)"
 short: "VID"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-701-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2014-701-20240101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Internet-Domains
 
 (VID)
 
-vom 5. November 2014 (Stand am 1. September 2023)
+vom 5. November 2014 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -123,7 +123,7 @@ Die Funktion der Registerbetreiberin beinhaltet folgende Aufgaben:
 - j.[^5] Bereitstellung einer spezifischen und leicht zugänglichen Website, auf der alle nützlichen Informationen über die Tätigkeit der Registerbetreiberin online abrufbar sind;
 - k.[^6] …
 
-<sup>2</sup> Die Registerbetreiberin prüft die Aktivitäten der Registrare sowie der Halterinnen und Halter nicht generell und kontinuierlich. Sie ist nicht verpflichtet, Tatsachen und Umstände aktiv daraufhin zu untersuchen, ob mittels Domain-Namen rechtswidrige Handlungen begangen werden; Artikel 51 Buchstabe b bleibt vorbehalten.
+<sup>2</sup> Die Registerbetreiberin prüft die Aktivitäten der Registrare sowie der Halterinnen und Halter nicht generell und kontinuierlich. Sie ist nicht verpflichtet, aktiv nach Tatsachen oder Umständen zu suchen, die auf rechtswidrige, mittels Domain-Namen begangene Handlungen hinweisen; Artikel 51 Buchstabe b bleibt vorbehalten.[^7]
 
 ###### Art. 11 Tätigkeitsjournal
 
@@ -131,7 +131,7 @@ Die Funktion der Registerbetreiberin beinhaltet folgende Aufgaben:
 
 <sup>2</sup> Sie bewahrt die entsprechenden Daten und Belege während zehn Jahren ab Widerruf eines Domain-Namens auf.
 
-<sup>3</sup> Jede Person, die ein überwiegendes legitimes Interesse glaubhaft macht, hat das Recht, die Akten des Tätigkeitsjournals bezüglich eines spezifischen Domain-Namens einzusehen. Die Registerbetreiberin legt die technischen und administrativen Modalitäten der Einsicht fest. Sie kann für die Einsicht eine Vergütung verlangen.[^7]
+<sup>3</sup> Jede Person, die ein überwiegendes legitimes Interesse glaubhaft macht, hat das Recht, die Akten des Tätigkeitsjournals bezüglich eines spezifischen Domain-Namens einzusehen. Die Registerbetreiberin legt die technischen und administrativen Modalitäten der Einsicht fest. Sie kann für die Einsicht eine Vergütung verlangen.[^8]
 
 ###### Art. 12 Sicherungshinterlegung des Registrierungs- und<br>Verwaltungssystems
 
@@ -150,7 +150,7 @@ Das BAKOM darf nur in den folgenden Fällen dem Beauftragten Anweisungen erteile
 
 <sup>1</sup>
 
-Die Registerbetreiberin kann Personendaten der Registrare, der Gesuchstellerinnen und Gesuchsteller, der Halterinnen und Halter von Domain-Namen, des Streitbeilegungsdienstes und seiner Expertinnen und Experten sowie anderer an der Verwaltung der betreffenden Domain beteiligter Personen bearbeiten, soweit und solange dies erforderlich ist:
+Die Registerbetreiberin kann Personendaten der Registrare, der gesuchstellenden Personen[^9], der Halterinnen und Halter von Domain-Namen, des Streitbeilegungsdienstes und seiner Expertinnen und Experten sowie anderer an der Verwaltung der betreffenden Domain beteiligter Personen bearbeiten, soweit und solange dies erforderlich ist:
 
 - a. zur Verwaltung der betreffenden Domain;
 - b. zur Erfüllung der Funktion der Registerbetreiberin und zur Einhaltung der sich diesbezüglich aus dieser Verordnung, den zugehörigen Ausführungsbestimmungen und dem Delegationsvertrag ergebenden Pflichten;
@@ -173,13 +173,13 @@ Die Registerbetreiberin richtet die nötigen Streitbeilegungsdienste ein. Sie le
 - f. Das Verfahren muss fair, transparent, rasch und effizient sein; die vom Dienst beauftragten Expertinnen und Experten sind keinen allgemeinen oder speziellen Weisungen zur Erledigung eines Streitfalls unterworfen; sie können sämtliche zur Beendigung eines Streits notwendigen Massnahmen anordnen.
 - g. Das Streitbeilegungsverfahren endet mit Rückzug des Begehrens, Abschluss eines beidseitigen Übereinkommens, Expertenentscheid oder Einleitung eines Zivilverfahrens.
 
-<sup>2</sup> Die Organisationsstruktur, die Vorschriften über die Streitbeilegung, die Verfahrensvorschriften und die Ernennung der Expertinnen und Experten bedürfen der Genehmigung des BAKOM. Dieses hört zuvor das Eidgenössische Institut für Geistiges Eigentum an und, wenn der Fall die Organisationsstruktur oder die Verfahrensvorschriften betrifft, das Bundesamt für Justiz.[^8]
+<sup>2</sup> Die Organisationsstruktur, die Vorschriften über die Streitbeilegung, die Verfahrensvorschriften und die Ernennung der Expertinnen und Experten bedürfen der Genehmigung des BAKOM. Dieses hört zuvor das Eidgenössische Institut für Geistiges Eigentum an und, wenn der Fall die Organisationsstruktur oder die Verfahrensvorschriften betrifft, das Bundesamt für Justiz.[^10]
 
 <sup>3</sup> Die Registerbetreiberin überträgt dem Streitbeilegungsdienst auf Verlangen alle bei ihr vorhandenen Personendaten, die für die Beilegung der Streitigkeit notwendig sind.
 
-<sup>4</sup> Sie kann die Expertenentscheide veröffentlichen oder veröffentlichen lassen. Namen und andere persönliche Angaben der Parteien dürfen nur publiziert werden, wenn sie für das Verständnis der Entscheide zwingend erforderlich sind.[^9]
+<sup>4</sup> Sie kann die Expertenentscheide veröffentlichen oder veröffentlichen lassen. Namen und andere persönliche Angaben der Parteien dürfen nur publiziert werden, wenn sie für das Verständnis der Entscheide zwingend erforderlich sind.[^11]
 
-###### Art. 15[^10] Massnahmen bei Missbrauchsverdacht: Blockierung
+###### Art. 15[^12] Massnahmen bei Missbrauchsverdacht: Blockierung
 
 <sup>1</sup>
 
@@ -198,9 +198,9 @@ Sie kann die Blockierung um höchstens 30 Tage verlängern, wenn:
 
 <sup>3</sup> Eine zur Bekämpfung der Cyberkriminalität vom BAKOM anerkannte Stelle kann die Blockierung für höchstens 30 Tage verlangen, wenn die Voraussetzungen nach Absatz 1 erfüllt sind.
 
-<sup>4</sup> Eine Blockierung über die in diesem Artikel genannten Maximalfristen hinaus kann nur aufrechterhalten werden, wenn das BAKOM dies anordnet.[^11]
+<sup>4</sup> Eine Blockierung über die in diesem Artikel genannten Maximalfristen hinaus kann nur aufrechterhalten werden, wenn das BAKOM dies anordnet.[^13]
 
-###### Art. 15a[^12] Massnahmen bei Missbrauchsverdacht: Umleitung des Datenverkehrs
+###### Art. 15a[^14] Massnahmen bei Missbrauchsverdacht: Umleitung des Datenverkehrs
 
 <sup>1</sup>
 
@@ -219,15 +219,15 @@ Sie leitet den Datenverkehr zu einem Analysetool oder zu einer Informationsseite
 
 <sup>3</sup> Eine Umleitung des Datenverkehrs über die in diesem Artikel genannten Maximalfristen hinaus kann nur aufrechterhalten werden, wenn das BAKOM dies anordnet.
 
-###### Art. 15b[^13] Massnahmen bei Missbrauchsverdacht: Information und Antrag auf Identifikation
+###### Art. 15b[^15] Massnahmen bei Missbrauchsverdacht: Information und Antrag auf Identifikation
 
 <sup>1</sup> Die Registerbetreiberin informiert die Halterin oder den Halter des betreffenden Domain-Namens umgehend elektronisch über die Blockierung oder die Umleitung des Datenverkehrs.
 
-<sup>2</sup> Wenn nötig, fordert sie die Halterin oder den Halter gleichzeitig auf, eine gültige Korrespondenzadresse in der Schweiz zu bezeichnen und innerhalb von 30 Tagen ihre oder seine Identität bekannt zu geben.
+<sup>2</sup> Wenn nötig, fordert sie die Halterin oder den Halter gleichzeitig auf, eine gültige Korrespondenzadresse in der Schweiz zu bezeichnen und innerhalb von 10 Tagen ihre oder seine Identität bekannt zu geben.[^16]
 
 <sup>3</sup> Die Information an die Halterin oder den Halter kann zu einem späteren Zeitpunkt erfolgen, wenn dies zum Schutz von überwiegenden öffentlichen oder privaten Interessen erforderlich ist.
 
-###### Art. 15c[^14] Massnahmen bei Missbrauchsverdacht: Verfügung und Widerruf
+###### Art. 15c[^17] Massnahmen bei Missbrauchsverdacht: Verfügung und Widerruf
 
 <sup>1</sup>
 
@@ -239,14 +239,27 @@ Das BAKOM erlässt eine Verfügung über die Blockierung oder die Umleitung des 
 
 <sup>2</sup> Wenn die Halterin oder der Halter innerhalb der in Artikel 15*b* Absatz 2 genannten Frist ihre oder seine Identität nicht korrekt bekannt gibt oder keine gültige Korrespondenzadresse in der Schweiz bezeichnet, widerruft die Registerbetreiberin die Zuteilung des Domain-Namens.
 
-###### Art. 15d[^15] Massnahmen bei Missbrauchsverdacht: nicht zugeteilte Domain-Namen
+###### Art. 15d[^18] Massnahmen bei Missbrauchsverdacht: nicht zugeteilte Domain-Namen
 
 Die Registerbetreiberin kann aus eigenem Anlass oder muss auf Antrag einer Stelle nach Artikel 15 Absatz 3 für noch nicht zugeteilte Domain-Namen folgende Massnahmen ergreifen, wenn der begründete Verdacht besteht, dass eine Zuteilung und Nutzung zu einem unrechtmässigen Zweck oder auf unrechtmässige Weise erfolgen könnte:
 
 - a. Sie teilt den Domain-Namen sich selber oder einem Dritten, der seine Mitarbeit bei der Bekämpfung der Cyberkriminalität anbietet, zu.
 - b. Sie leitet den zum Domain-Namen führenden oder über diesen geführten Datenverkehr zu Analysezwecken um.
 
-###### Art. 15e[^16] Massnahmen bei Missbrauchsverdacht: Dokumentation und Bericht
+###### Art. 15d<sup>bis</sup>[^19] Massnahmen bei Missbrauchsverdacht: Blockierung von neu zugeteilten Domain-Namen
+
+<sup>1</sup>
+
+Die Registerbetreiberin kann einen Domain-Namen, dessen Zuteilung weniger als 90 Tage zurückliegt, während 10 Tagen blockieren, wenn berechtigte Gründe zur Annahme bestehen, dass die Halterin oder der Halter:
+
+- a. falsche Identifizierungsangaben gemacht hat oder unrechtmässig die Identität eines Dritten verwendet hat; und
+- b. den Domain-Namen zu einem unrechtmässigen Zweck oder in unrechtmässiger Weise nutzt.
+
+<sup>2</sup> Sie fordert gleichzeitig die Halterin oder den Halter auf, innerhalb von 10 Tagen ihre oder seine Identität bekannt zu geben.
+
+<sup>3</sup> Wenn die Halterin oder der Halter innerhalb von 10 Tagen ihre oder seine Identität nicht korrekt bekannt gibt, widerruft die Registerbetreiberin die Zuteilung des Domain-Namens.
+
+###### Art. 15e[^20] Massnahmen bei Missbrauchsverdacht: Dokumentation und Bericht
 
 <sup>1</sup> Die Registerbetreiberin dokumentiert Blockierungen sowie Umleitungen des Datenverkehrs.
 
@@ -254,11 +267,11 @@ Die Registerbetreiberin kann aus eigenem Anlass oder muss auf Antrag einer Stell
 
 ###### Art. 16 Amtshilfe und Zusammenarbeit
 
-<sup>1</sup> Die Registerbetreiberin kann mit Dritten zusammenarbeiten, die ihre Mitarbeit zur Feststellung und Beurteilung von Bedrohungen, Missbräuchen und Gefahren anbieten, welche die von ihr verwalteten Domains, die dazugehörende Infrastruktur oder das DNS betreffen oder betreffend könnten. Sie sorgt dafür, dass die betreffenden Dritten mit ihr auf freiwilliger Basis und in gesicherter Form personenbezogene Informationen und Personendaten im Zusammenhang mit solchen Bedrohungen, Missbräuchen und Gefahren austauschen können. Sie kann ihnen solche personenbezogenen Informationen und Personendaten bekannt geben, nötigenfalls auch ohne Wissen der betroffenen Personen. Diese Bekanntgabe kann im Abrufverfahren erfolgen.[^17]
+<sup>1</sup> Die Registerbetreiberin kann mit Dritten zusammenarbeiten, die ihre Mitarbeit zur Feststellung und Beurteilung von Bedrohungen, Missbräuchen und Gefahren anbieten, welche die von ihr verwalteten Domains, die dazugehörende Infrastruktur oder das DNS betreffen oder betreffend könnten. Sie sorgt dafür, dass die betreffenden Dritten mit ihr auf freiwilliger Basis und in gesicherter Form personenbezogene Informationen und Personendaten im Zusammenhang mit solchen Bedrohungen, Missbräuchen und Gefahren austauschen können. Sie kann ihnen solche personenbezogenen Informationen und Personendaten bekannt geben, nötigenfalls auch ohne Wissen der betroffenen Personen. Diese Bekanntgabe kann im Abrufverfahren erfolgen.[^21]
 
-<sup>2</sup> Sie meldet den spezialisierten Bundesbehörden Zwischenfälle im Bereich der Informationssicherheit, welche die von ihr verwaltete Domain oder das DNS betreffen. Sie kann die Personendaten im Zusammenhang mit diesen Zwischenfällen bearbeiten und den spezialisierten Stellen bekannt geben, nötigenfalls auch ohne Wissen der betroffenen Personen. Diese Bekanntgabe kann im Abrufverfahren oder durch blockweise Übertragung der Daten erfolgen.[^18]
+<sup>2</sup> Sie meldet den spezialisierten Bundesbehörden Zwischenfälle im Bereich der Informationssicherheit, welche die von ihr verwaltete Domain oder das DNS betreffen. Sie kann die Personendaten im Zusammenhang mit diesen Zwischenfällen bearbeiten und den spezialisierten Stellen bekannt geben, nötigenfalls auch ohne Wissen der betroffenen Personen. Diese Bekanntgabe kann im Abrufverfahren oder durch blockweise Übertragung der Daten erfolgen.[^22]
 
-<sup>3</sup> Auf Verlangen einer im Rahmen ihrer Zuständigkeit intervenierenden Schweizer Behörde fordert die Registerbetreiberin die Halterin oder den Halter eines Domain-Namens ohne gültige Schweizer Korrespondenzadresse auf, innerhalb von 30 Tagen eine solche zu bezeichnen und die Identität bekannt zu geben. Die Registerbetreiberin widerruft den Domain-Namen, wenn die Halterin oder der Halter der Aufforderung nicht fristgerecht nachkommt; sie teilt den Widerruf der ersuchenden Schweizer Behörde mit.[^19]
+<sup>3</sup> Auf Verlangen einer im Rahmen ihrer Zuständigkeit intervenierenden Schweizer Behörde fordert die Registerbetreiberin die Halterin oder den Halter eines Domain-Namens ohne gültige Schweizer Korrespondenzadresse auf, innerhalb von 30 Tagen eine solche zu bezeichnen und die Identität bekannt zu geben. Die Registerbetreiberin widerruft den Domain-Namen, wenn die Halterin oder der Halter der Aufforderung nicht fristgerecht nachkommt; sie teilt den Widerruf der ersuchenden Schweizer Behörde mit.[^23]
 
 <sup>4</sup> Im Übrigen ist Artikel 13*b* FMG auf die von der Registerbetreiberin gewährte Amtshilfe sinngemäss anwendbar.
 
@@ -275,17 +288,17 @@ Ein Registrar darf Registrierungsdienstleistungen nur anbieten, wenn:
 
 <sup>2</sup>
 
-Die Registerbetreiberin muss einen Registrarvertrag abschliessen, wenn die Gesuchstellerin oder der Gesuchsteller die folgenden Bedingungen erfüllt:
+Die Registerbetreiberin muss einen Registrarvertrag abschliessen, wenn die gesuchstellende Person die folgenden Bedingungen erfüllt:
 
 - a. Sie oder er verpflichtet sich zur Einhaltung des schweizerischen Rechts, insbesondere der vorliegenden Verordnung, ihrer Ausführungsbestimmungen sowie des Registrarvertrags.
 - b. Sie oder er verfügt über eine gültige Korrespondenzadresse in der Schweiz.
 - c. Sie oder er beherrscht die Hard- und Software sowie die technischen Abläufe für Registrierungen und andere administrative Vorgänge bei der Registerbetreiberin.
 - d. Sie oder er hat ein Verfahren zur Überprüfung der Identifizierungsangaben eingerichtet, die von Personen eingereicht werden, die einen Domain-Namen beantragen.
 - e. Sie oder er verfügt über die notwendigen personellen und technischen Ressourcen, um die Ablage und Aktualisierung der administrativen und technischen Daten zu gewährleisten, die von Personen, die einen Domain-Namen beantragen, oder von Halterinnen und Haltern von Domain-Namen eingereicht werden.
-- f.[^20] Sie oder er verfügt im Bereich Informatik über die notwendige Hard- und Software zur Gewährleistung der Sicherheit der Personendaten, die von Personen eingereicht werden, die einen Domain-Namen beantragen, und bewahrt diese Daten unter Einhaltung der Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^21] auf.
+- f.[^24] Sie oder er verfügt im Bereich Informatik über die notwendige Hard- und Software zur Gewährleistung der Sicherheit der Personendaten, die von Personen eingereicht werden, die einen Domain-Namen beantragen, und bewahrt diese Daten unter Einhaltung der Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^25] auf.
 - g. Sie oder er hat Sicherheiten geleistet, die bei zweifelhafter Solvenz oder Zahlungsausfall verwertet werden können; sie dürfen das voraussichtliche Risiko der Registerbetreiberin nicht übersteigen und sind zum Zinssatz eines Sparkontos zu verzinsen.
 
-<sup>3</sup> Das Gesuch um Abschluss eines Registrarvertrags ist der Registerbetreiberin einzureichen. Es beinhaltet alle Dokumente, Angaben und Informationen, die notwendig sind, um zu beurteilen, ob die Gesuchstellerin oder der Gesuchsteller die Voraussetzungen erfüllt.
+<sup>3</sup> Das Gesuch um Abschluss eines Registrarvertrags ist der Registerbetreiberin einzureichen. Es beinhaltet alle Dokumente, Angaben und Informationen, die notwendig sind, um zu beurteilen, ob die gesuchstellende Person die Voraussetzungen erfüllt.
 
 <sup>4</sup> Änderungen von Tatsachen, die Grundlage des Vertrags bilden, sind der Registerbetreiberin umgehend mitzuteilen.
 
@@ -330,13 +343,13 @@ Die Registrare müssen:
 
 <sup>2</sup> Sie melden der Registerbetreiberin unverzüglich alle technischen Störungen, die sie an ihren Systemen, ihren Registrierungsdienstleistungen oder im Betrieb des DNS feststellen.
 
-<sup>3</sup> Sie leiten sämtliche Informationen der Registerbetreiberin unverzüglich den Halterinnen und Halter oder den Gesuchstellerinnen und Gesuchstellern weiter oder lassen sie übermitteln. Die Registrare informieren ihre Kundinnen und Kunden über die Verweigerung der Zuteilung von Domain-Namen spätestens drei Tage nach der entsprechenden Mitteilung durch die Registerbetreiberin.[^22]
+<sup>3</sup> Sie leiten sämtliche Informationen der Registerbetreiberin unverzüglich den Halterinnen und Halter oder den gesuchstellenden Personen weiter oder lassen sie übermitteln. Die Registrare informieren ihre Kundinnen und Kunden über die Verweigerung der Zuteilung von Domain-Namen spätestens drei Tage nach der entsprechenden Mitteilung durch die Registerbetreiberin.[^26]
 
-<sup>4</sup> Sie prüfen die Aktivitäten der Halterinnen und Halter nicht generell und kontinuierlich. Sie sind nicht verpflichtet, Tatsachen und Umstände aktiv daraufhin zu untersuchen, ob mittels Domain-Namen rechtswidrige Handlungen begangen werden.[^23]
+<sup>4</sup> Sie prüfen die Aktivitäten der Halterinnen und Halter nicht generell und kontinuierlich. Sie sind nicht verpflichtet, Tatsachen und Umstände aktiv daraufhin zu untersuchen, ob mittels Domain-Namen rechtswidrige Handlungen begangen werden.[^27]
 
 ###### Art. 22 Rechtsbeziehungen
 
-<sup>1</sup> Die Rechtsbeziehungen zwischen Registraren, Gesuchstellerinnen und Gesuchstellern sowie Halterinnen und Haltern von Domain-Namen unterstehen dem Privatrecht. Vorbehalten bleiben die Bestimmungen dieser Verordnung und ihrer Ausführungsvorschriften.
+<sup>1</sup> Die Rechtsbeziehungen zwischen Registraren, gesuchstellenden Personen sowie Halterinnen und Haltern von Domain-Namen unterstehen dem Privatrecht. Vorbehalten bleiben die Bestimmungen dieser Verordnung und ihrer Ausführungsvorschriften.
 
 <sup>2</sup> Die Registrare sind in der Preisfestlegung für ihre Registrierungsdienstleistungen frei; vorbehalten bleibt Artikel 40 Absatz 4 FMG.
 
@@ -348,7 +361,7 @@ Die Registrare müssen:
 
 <sup>2</sup> Sie melden den zuständigen Stellen des Bundes sicherheitsrelevante Zwischenfälle in ihren Systemen, ihrer Verwaltungsinfrastruktur oder dem DNS. Sie können Personendaten im Zusammenhang mit Zwischenfällen bearbeiten und den zuständigen Stellen weiterleiten, nötigenfalls auch ohne Wissen der betroffenen Personen.
 
-<sup>3</sup> …[^24]
+<sup>3</sup> …[^28]
 
 <sup>4</sup> Die Registrare übermitteln dem angerufenen Streitbeilegungsdienst auf Verlangen alle bei ihnen vorhandenen Personendaten, die für die Beilegung einer Streitigkeit nötig sind.
 
@@ -356,7 +369,7 @@ Die Registrare müssen:
 
 ###### Art. 24 Registrierungsgesuch
 
-<sup>1</sup> Reicht ein Registrar im Auftrag der Gesuchstellerin oder des Gesuchstellers ein Registrierungsgesuch ein, so eröffnet die Registerbetreiberin ein Zuteilungsverfahren.
+<sup>1</sup> Reicht ein Registrar im Auftrag der gesuchstellenden Person ein Registrierungsgesuch ein, so eröffnet die Registerbetreiberin ein Zuteilungsverfahren.
 
 <sup>2</sup>
 
@@ -366,19 +379,23 @@ Ein Registrierungsgesuch wird behandelt, wenn:
 - b.
   es die für den Zuteilungsentscheid notwendigen Informationen, Elemente und Dokumente enthält, insbesondere:
   - 1. die gewünschte Bezeichnung des Domain-Namens,
-  - 2. die aktuellen, vollständigen und korrekten Angaben der Gesuchstellerin oder des Gesuchstellers, insbesondere deren oder dessen Namen, Post- und E-Mail-Adresse,
+  - 2. die aktuellen, vollständigen und korrekten Angaben der gesuchstellende Person, insbesondere deren oder dessen Namen, Post- und E-Mail-Adresse,
   - 3. die aktuellen, vollständigen und korrekten Informationen zur Prüfung, ob die allgemeinen und besonderen Voraussetzungen für die Zuteilung des beantragten Domain-Namens erfüllt sind.
 
 <sup>3</sup>
 
-Das BAKOM legt fest, welche Informationen und Unterlagen, die von der Registerbetreiberin oder den Registraren zur Überprüfung des Namens, der Adresse und der rechtlichen Existenz der Gesuchstellerin oder des Gesuchstellers oder der Zuteilungsvoraussetzungen verlangt werden können, notwendig sind, insbesondere:
+Das BAKOM legt fest, welche Informationen und Unterlagen eine gesuchstellende Person dem betreffenden Registrar zuhanden der Registerbetreiberin zur Überprüfung ihrer Identität, Adresse und rechtlichen Existenz sowie der Zuteilungsvoraussetzungen einreichen muss, insbesondere:[^29]
 
 - a. bei natürlichen Personen: die Kopie eines gültigen nationalen Identitätsausweises oder Passes sowie eine aktuelle Wohnsitzbestätigung;
 - b. bei Vereinen oder Stiftungen mit Sitz in der Schweiz ohne Eintrag im Handelsregister: die beglaubigte Kopie der Vereinsstatuten oder der Stiftungsurkunde;
 - c. bei juristischen Personen oder Personengesellschaften mit Sitz im Ausland: einen aktuellen, beglaubigten ausländischen Handelsregisterauszug oder, wenn dieser nicht genügend Informationen enthält oder keine dem Handelsregister entsprechende Institution existiert, ein amtliches Dokument, das die rechtliche Existenz der Rechtseinheit gemäss anwendbarem ausländischem Recht bestätigt;
-- d. die Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz vom 18. Juni 2010[^25] über die Unternehmens-Identifikationsnummer.
+- d.[^30] die Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz vom 18. Juni 2010<sup>[^31]</sup> über die Unternehmens-Identifikationsnummer für juristische Personen und für natürliche Personen die AHV-Nummer.
 
 <sup>4</sup> Es regelt im Bedarfsfall die Modalitäten für die Einreichung von Registrierungsgesuchen. Es kann für Registrierungen und Änderungen die Verwendung von Formularen vorschreiben.
+
+###### Art. 24a[^32] Bezug von Personendaten für die Zuteilung von Domain-Namen
+
+Zum Zweck der Zuteilung und der Verwaltung von Domain-Namen hat die Registerbetreiberin Zugang zu Personendaten aus dem Einwohnerregister, dem nationalen Adressdienst und dem zentralen Versichertenregister, um die Angaben der gesuchstellenden Personen und der Halterinnen oder Halter zu überprüfen. Die Daten werden der Registerbetreiberin via Online-Zugang zur Verfügung gestellt.
 
 ###### Art. 25 Allgemeine Zuteilungsvoraussetzungen
 
@@ -386,20 +403,20 @@ Das BAKOM legt fest, welche Informationen und Unterlagen, die von der Registerbe
 
 Ein Domain-Name wird zugeteilt, wenn:
 
-- a.[^26] die beantragte Bezeichnung oder der entsprechende ACE-String zwischen 3 und 63 autorisierte Zeichen enthält; das BAKOM bestimmt die autorisierten Zeichen und kann Ausnahmen bezüglich der minimalen Anzahl vorsehen, wenn ein überwiegendes öffentliches Interesse dies rechtfertigt; die aus zwei Zeichen bestehenden Abkürzungen der Kantone sowie die aus zwei Zeichen bestehenden Namen der Einwohnergemeinden und Ortschaften der Schweiz sind nach Artikel 26 Absatz 1 Buchstabe b reserviert und können den betreffenden öffentlich-rechtlichen Körperschaften zugewiesen werden;
+- a.[^33] die beantragte Bezeichnung oder der entsprechende ACE-String zwischen 3 und 63 autorisierte Zeichen enthält; das BAKOM bestimmt die autorisierten Zeichen und kann Ausnahmen bezüglich der minimalen Anzahl vorsehen, wenn ein überwiegendes öffentliches Interesse dies rechtfertigt; die aus zwei Zeichen bestehenden Abkürzungen der Kantone sowie die aus zwei Zeichen bestehenden Namen der Einwohnergemeinden und Ortschaften der Schweiz sind nach Artikel 26 Absatz 1 Buchstabe b reserviert und können den betreffenden öffentlich-rechtlichen Körperschaften zugewiesen werden;
 - b. die beantragte Bezeichnung nicht nach den Bestimmungen dieser Verordnung reserviert ist, es sei denn, die Reservation erfolgte für die gesuchstellende Person;
 - c. die besonderen Zuteilungsvoraussetzungen für die betreffende Domain erfüllt sind.
 
-<sup>1bis</sup> Die Registerbetreiberin teilt einen Domain-Namen zu und verhindert jegliche Konfiguration der mit ihm verbundenen Namensserver in der Zonendatei, die die Aktivierung des Domain-Namens ermöglicht, wenn ihr eine im Rahmen ihrer Zuständigkeit intervenierende Behörde mitteilt, dass berechtige Gründe zur Annahme bestehen, dass die Gesuchstellerin oder der Gesuchsteller den beantragten Domain-Namen zu einem unrechtmässigen Zweck oder in unrechtmässiger Weise nutzen wird.[^27]
+<sup>1bis</sup> Die Registerbetreiberin teilt einen Domain-Namen zu und verhindert jegliche Konfiguration der mit ihm verbundenen Namensserver in der Zonendatei, die die Aktivierung des Domain-Namens ermöglicht, wenn ihr eine im Rahmen ihrer Zuständigkeit intervenierende Behörde mitteilt, dass berechtige Gründe zur Annahme bestehen, dass die gesuchstellende Person den beantragten Domain-Namen zu einem unrechtmässigen Zweck oder in unrechtmässiger Weise nutzen wird.[^34]
 
 <sup>1ter</sup>
 
-Sie kann einen Domain-Namen zuteilen und jegliche Konfiguration der mit ihm verbundenen Namensserver in der Zonendatei verhindern, die die Aktivierung des Domain-Namens ermöglicht, wenn berechtigte Gründe zur Annahme bestehen, dass die Gesuchstellerin oder der Gesuchsteller:
+Sie kann einen Domain-Namen zuteilen und jegliche Konfiguration der mit ihm verbundenen Namensserver in der Zonendatei verhindern, die die Aktivierung des Domain-Namens ermöglicht, wenn berechtigte Gründe zur Annahme bestehen, dass die gesuchstellende Person:
 
 - a. falsche Identifizierungsangaben macht oder unrechtmässig die Identität eines Dritten verwendet; und
-- b. den beantragten Domain-Namen zu einem unrechtmässigen Zweck oder in unrechtmässiger Weise nutzen wird.[^28]
+- b. den beantragten Domain-Namen zu einem unrechtmässigen Zweck oder in unrechtmässiger Weise nutzen wird.[^35]
 
-<sup>1quater</sup> Wenn die Halterin oder der Halter in den Fällen nach den Absätzen 1<sup>bis</sup> und <sup>1ter</sup> innerhalb von 30 Tagen ihre oder seine Identität nicht korrekt bekannt gibt, widerruft die Registerbetreiberin die Zuteilung des Domain-Namens.[^29]
+<sup>1quater</sup> Wenn die Halterin oder der Halter in den Fällen nach den Absätzen 1<sup>bis</sup> und <sup>1ter</sup> innerhalb von 30 Tagen ihre oder seine Identität nicht korrekt bekannt gibt, widerruft die Registerbetreiberin die Zuteilung des Domain-Namens.[^36]
 
 <sup>2</sup>
 
@@ -407,19 +424,19 @@ Die Registerbetreiberin verweigert die Zuteilung eines Domain-Namens, wenn:
 
 - a. die Bezeichnung gegen die öffentliche Ordnung, die guten Sitten oder das anwendbare Recht verstösst;
 - b. technische Gründe dies erfordern;
-- c.[^30] ihr eine im Rahmen ihrer Zuständigkeit intervenierende Behörde mitteilt, dass berechtige Gründe zur Annahme bestehen, dass die Gesuchstellerin oder der Gesuchsteller den beantragten Domain-Namen zu einem unrechtmässigen Zweck oder in unrechtmässiger Weise nutzen wird;
-- d.[^31] ein Gesuchsteller, dessen Domain-Name nach Artikel 15*c* Absatz 2 oder Artikel 16 Absatz 3 widerrufen wurde, die Zuteilung desselben Domainnamens erneut beantragt, ohne eine gültige Korrespondenzadresse in der Schweiz zu bezeichnen.
+- c.[^37] ihr eine im Rahmen ihrer Zuständigkeit intervenierende Behörde mitteilt, dass berechtige Gründe zur Annahme bestehen, dass die gesuchstellende Person den beantragten Domain-Namen zu einem unrechtmässigen Zweck oder in unrechtmässiger Weise nutzen wird;
+- d.[^38] eine gesuchstellende Person, dessen Domain-Name nach Artikel 15*c* Absatz 2 oder Artikel 16 Absatz 3 widerrufen wurde, die Zuteilung desselben Domainnamens erneut beantragt, ohne eine gültige Korrespondenzadresse in der Schweiz zu bezeichnen.
 
-<sup>3</sup> Sie kann die Zuteilung eines Domain-Namens verweigern, wenn die Gesuchstellerin oder der Gesuchsteller Konkurs anmeldet oder sich in Liquidation oder Nachlassstundung befindet.
+<sup>3</sup> Sie kann die Zuteilung eines Domain-Namens verweigern, wenn die gesuchstellende Person Konkurs anmeldet oder sich in Liquidation oder Nachlassstundung befindet.
 
 ###### Art. 26 Reservierte Bezeichnungen
 
 <sup>1</sup>
 
-Die folgenden Bezeichnungen oder Kategorien von Bezeichnungen sind reserviert:[^32]
+Die folgenden Bezeichnungen oder Kategorien von Bezeichnungen sind reserviert:[^39]
 
 - a. die Bezeichnungen der Bundesbehörden und Bundesbetriebe, die Namen der Bundesrätinnen und Bundesräte sowie der Bundeskanzlerin oder des Bundeskanzlers, die Bezeichnungen von offiziellen Gebäuden und die anderen mit dem Staat verbundenen Bezeichnungen nach der zentralen Liste der schützenswerten Bezeichnungen für Domain-Namen, die von der Bundeskanzlei zuhanden des Bundes erstellt wird;
-- b.[^33] die Namen der Kantone, Einwohnergemeinden und Ortschaften der Schweiz nach Artikel 3 der Verordnung vom 21. Mai 2008[^34] über die geografischen Namen sowie die aus zwei Zeichen bestehenden Abkürzungen der Kantone;
+- b.[^40] die Namen der Kantone, Einwohnergemeinden und Ortschaften der Schweiz nach Artikel 3 der Verordnung vom 21. Mai 2008[^41] über die geografischen Namen sowie die aus zwei Zeichen bestehenden Abkürzungen der Kantone;
 - c. die Namen und Abkürzungen internationaler Organisationen, die nach schweizerischem Recht geschützt sind;
 - d. die Bezeichnungen, die nach den Regeln, die auf internationaler Ebene angewendet werden, für generische Domains der ersten Ebene reserviert werden müssen;
 - e. die Bezeichnungen, die für die Tätigkeit der Registerbetreiberin, namentlich für deren Kommunikation, notwendig erscheinen.
@@ -430,13 +447,13 @@ Die folgenden Bezeichnungen oder Kategorien von Bezeichnungen sind reserviert:[^
 
 <sup>1</sup> Die Bearbeitung eines Registrierungsgesuchs durch die Registerbetreiberin wird mit der Zuteilung oder der Verweigerung der Zuteilung des beantragten Domain-Namens abgeschlossen.
 
-<sup>2</sup> Die Registerbetreiberin teilt das Nutzungsrecht an einem Domain-Namen zu. Die Zuteilung tritt mit der elektronischen Bestätigung in Kraft, die über das Registrierungssystem an den Registrar erfolgt, der im Auftrag der Gesuchstellerin oder des Gesuchstellers tätig ist.
+<sup>2</sup> Die Registerbetreiberin teilt das Nutzungsrecht an einem Domain-Namen zu. Die Zuteilung tritt mit der elektronischen Bestätigung in Kraft, die über das Registrierungssystem an den Registrar erfolgt, der im Auftrag der gesuchstellende Person tätig ist.
 
-<sup>3</sup> Sie teilt die Verweigerung der Zuteilung eines Domain-Namens dem Registrar, der im Auftrag der Gesuchstellerin oder des Gesuchstellers tätig ist, elektronisch über das Registrierungssystem oder nötigenfalls auf anderem Wege mit. Sie teilt der Gesuchstellerin oder dem Gesuchsteller die Verweigerung der Zuteilung eines Domain-Namens, der mittels Namenszuteilungsmandat nach Artikel 56 zugeteilt werden muss, direkt mit einem geeigneten Kommunikationsmittel mit.[^35]
+<sup>3</sup> Sie teilt die Verweigerung der Zuteilung eines Domain-Namens dem Registrar, der im Auftrag der gesuchstellende Person tätig ist, elektronisch über das Registrierungssystem oder nötigenfalls auf anderem Wege mit. Sie teilt der gesuchstellende Person die Verweigerung der Zuteilung eines Domain-Namens, der mittels Namenszuteilungsmandat nach Artikel 56 zugeteilt werden muss, direkt mit einem geeigneten Kommunikationsmittel mit.[^42]
 
 <sup>4</sup>
 
-Das BAKOM entscheidet über die Verweigerung der Zuteilung eines Domain-Namens, wenn innerhalb von 40 Tagen ab Mitteilung der Verweigerung nach Absatz 3 die Gesuchstellerin oder der Gesuchsteller:[^36]
+Das BAKOM entscheidet über die Verweigerung der Zuteilung eines Domain-Namens, wenn innerhalb von 40 Tagen ab Mitteilung der Verweigerung nach Absatz 3 die gesuchstellende Person:[^43]
 
 - a. einen solchen Entscheid verlangt; und
 - b. eine gültige Korrespondenzadresse in der Schweiz angibt, falls ihr oder sein Sitz oder Wohnsitz sich im Ausland befindet.
@@ -458,7 +475,7 @@ Das BAKOM entscheidet über die Verweigerung der Zuteilung eines Domain-Namens, 
 Das Nutzungsrecht an einem Domain-Namen geht von Amtes wegen über:
 
 - a. an das aus einer Fusion hervorgehende Unternehmen, das Halter der den fusionierten Unternehmen zugeteilten Domain-Namen wird;
-- b. im Falle einer Spaltung oder Vermögensübertragung nach dem Fusionsgesetz vom 3. Oktober 2003[^37]: an die übernehmenden Gesellschaft, die Halterin der Domain-Namen wird, die der im Inventar erwähnten übertragenden Gesellschaft zugeteilt waren;
+- b. im Falle einer Spaltung oder Vermögensübertragung nach dem Fusionsgesetz vom 3. Oktober 2003[^44]: an die übernehmenden Gesellschaft, die Halterin der Domain-Namen wird, die der im Inventar erwähnten übertragenden Gesellschaft zugeteilt waren;
 - c. an die Erben der verstorbenen Halterin oder des verstorbenen Halters.
 
 <sup>6</sup> Es fällt in die Konkursmasse der konkursiten Halterin oder des konkursiten Halters.
@@ -469,7 +486,7 @@ Das Nutzungsrecht an einem Domain-Namen geht von Amtes wegen über:
 
 <sup>2</sup> Sie oder er ist verpflichtet, an einem Streitbeilegungsverfahren betreffend Ansprüche aus dem Kennzeichenrecht teilzunehmen.
 
-###### Art. 30 Massnahmen[^38]
+###### Art. 30 Massnahmen[^45]
 
 <sup>1</sup>
 
@@ -497,21 +514,21 @@ Die Registerbetreiberin widerruft die Zuteilung eines Domain-Namens:
 
 Eine von einem Streitbeilegungsdienst beauftragte Fachperson, ein Gericht, ein Schiedsgericht oder eine Schweizer Verwaltungs- oder Strafverfolgungsbehörde kann entsprechend ihrer oder seiner Zuständigkeit vorläufige Anordnungen an die Registerbetreiberin richten; die Registerbetreiberin kann insbesondere verpflichtet werden:
 
-- a. einen Domain-Namen technisch zu sperren oder zu ändern, indem die damit verbundenen Namensserver in der Zonendatei gelöscht, mit neuen Namensservern ersetzt oder nach ihrer Löschung nicht wieder eingefügt werden;
-- b. einen Domain-Namen administrativ zu sperren, indem dessen Zuteilung oder Neuzuteilung an einen Dritten, dessen Transfer sowie jegliche Veränderung technischer oder administrativer Parameter untersagt wird;
+- a. einen Domain-Namen technisch zu blockieren[^46] oder zu ändern, indem die damit verbundenen Namensserver in der Zonendatei gelöscht, mit neuen Namensservern ersetzt oder nach ihrer Löschung nicht wieder eingefügt werden;
+- b. einen Domain-Namen administrativ zu blockieren, indem dessen Zuteilung oder Neuzuteilung an einen Dritten, dessen Transfer sowie jegliche Veränderung technischer oder administrativer Parameter untersagt wird;
 - c. einen Domain-Namen an einen anderen Registrar zu übertragen;
 - d. alle Informationen oder technischen oder administrativen Parameter betreffend die Verwaltung eines Domain-Namens zu korrigieren, zu ändern oder zu löschen;
 - e. alle Informationen in der RDDS-Datenbank (WHOIS) zu korrigieren, zu ändern, zu anonymisieren oder zu löschen;
 - f. einen Domain-Namen sich selber oder einer bestimmten Person zuzuteilen;
 - g. den zu einem Domain-Namen führenden oder über diesen geführten Datenverkehr zu Analysezwecken umzuleiten;
-- h.[^39] den zu einem Domain-Namen führenden oder über diesen geführten Datenverkehr auf eine Informationsseite umzuleiten.[^40]
+- h.[^47] den zu einem Domain-Namen führenden oder über diesen geführten Datenverkehr auf eine Informationsseite umzuleiten.[^48]
 
 <sup>4</sup>
 
 Die Registerbetreiberin kann provisorische Massnahmen nach Absatz 3 treffen:
 
 - a. wenn sich dies zum Schutz der Integrität und Stabilität des DNS als notwendig erweist und zeitliche Dringlichkeit besteht, einen drohenden, nicht leicht wiedergutzumachenden Nachteil abzuwenden;
-- b. für höchstens fünf Werktage, wenn der begründete Verdacht besteht , dass die Halterin oder der Halter den Domain-Namen in unrechtmässiger Weise oder zu einem unrechtmässigen Zweck benutzt, und die zeitliche Dringlichkeit besteht, einen drohenden, nicht leicht wiedergutzumachenden Nachteil abzuwenden.[^41]
+- b. für höchstens fünf Werktage, wenn der begründete Verdacht besteht , dass die Halterin oder der Halter den Domain-Namen in unrechtmässiger Weise oder zu einem unrechtmässigen Zweck benutzt, und die zeitliche Dringlichkeit besteht, einen drohenden, nicht leicht wiedergutzumachenden Nachteil abzuwenden.[^49]
 
 ###### Art. 31 Wirkung eines Widerrufs
 
@@ -528,7 +545,7 @@ Das BAKOM entscheidet über den Widerruf eines Domain-Namens, wenn die Halterin 
 
 # 3. Kapitel: Übertragung der Funktion der Registerbetreiberin
 
-###### Art. 32[^42] Verfahren und Bedingungen für die Übertragung
+###### Art. 32[^50] Verfahren und Bedingungen für die Übertragung
 
 <sup>1</sup>
 
@@ -578,7 +595,7 @@ Der Beauftragte darf ihm übertragene Tätigkeiten oder Leistungen, die einen we
 
 <sup>2</sup>
 
-Wurde die Aufgabenübertragung im Rahmen eines Ausschreibungs- oder eines Einladungsverfahrens nach Artikel 32 vorgenommen, so gelten folgende Regeln:[^43]
+Wurde die Aufgabenübertragung im Rahmen eines Ausschreibungs- oder eines Einladungsverfahrens nach Artikel 32 vorgenommen, so gelten folgende Regeln:[^51]
 
 - a. der Preis entspricht der Offerte;
 - b. der offerierte Preis kann während der Delegationsdauer angepasst werden, wenn sich die delegierten Aufgaben ändern; die Preisdifferenz errechnet sich aus den durch die Leistungsanpassung verursachten Kostenveränderungen; der Beauftragte unterbreitet dem BAKOM eine Offerte und weist die entsprechenden Kostenveränderungen nach; zur Überprüfung der Offerte kann das BAKOM Vergleichswerte heranziehen und sachdienliche Unterlagen einfordern.
@@ -589,7 +606,7 @@ Wurde die Aufgabenübertragung im Rahmen eines Ausschreibungs- oder eines Einlad
 
 <sup>1</sup> Die Beauftragten sind verpflichtet, dem BAKOM alle für die Umsetzung dieser Verordnung und ihrer Ausführungsbestimmungen notwendigen Angaben und Dokumente zu liefern.
 
-<sup>2</sup> Sie sind verpflichtet, dem BAKOM die für die Erstellung einer offiziellen Statistik erforderlichen Auskünfte unentgeltlich zur Verfügung zu stellen. Die Artikel 97–103 der Verordnung vom 9. März 2007[^44] über die Fernmeldedienste sind sinngemäss anwendbar.
+<sup>2</sup> Sie sind verpflichtet, dem BAKOM die für die Erstellung einer offiziellen Statistik erforderlichen Auskünfte unentgeltlich zur Verfügung zu stellen. Die Artikel 97–103 der Verordnung vom 9. März 2007[^52] über die Fernmeldedienste sind sinngemäss anwendbar.
 
 ###### Art. 40 Aufsicht
 
@@ -626,7 +643,7 @@ Erfüllt der Beauftragte seine Verpflichtungen nicht, so kann das BAKOM:
 
 <sup>2</sup> Es kann den Delegationsvertrag unter angemessener Entschädigung des Beauftragten auflösen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben und die Auflösung zur Wahrung überwiegender öffentlicher Interessen notwendig ist. Die Entschädigung beinhaltet keinen Ersatz des entgangenen Gewinns. Sie berücksichtigt den Betrag, den der Beauftragte nach Absatz 5 Buchstabe b für die geleistete Unterstützung erhalten hat.
 
-<sup>3</sup> Das BAKOM übernimmt die übertragene Funktion oder die übertragenen Aufgaben wieder selber oder überträgt sie direkt einem neuen Beauftragten.[^45]
+<sup>3</sup> Das BAKOM übernimmt die übertragene Funktion oder die übertragenen Aufgaben wieder selber oder überträgt sie direkt einem neuen Beauftragten.[^53]
 
 <sup>4</sup> Die Ansprüche der Halterinnen und Halter bezüglich der ihnen zugeteilten Domain-Namen bleiben auch gegenüber einer neuen Registerbetreiberin gewahrt.
 
@@ -657,7 +674,7 @@ Die Domain «.ch» weist folgende Eigenschaften auf:
 
 <sup>2</sup> Die Registerbetreiberin richtet einen Streitbeilegungsdienst nach Artikel 14 ein.
 
-###### Art. 46[^46] Bereitstellung von Daten
+###### Art. 46[^54] Bereitstellung von Daten
 
 <sup>1</sup>
 
@@ -685,7 +702,7 @@ Die Registerbetreiberin kann folgende Daten in der RDDS-Datenbank (WHOIS) veröf
 
 ###### Art. 47 Besondere Zuteilungsbedingungen
 
-<sup>1</sup> Ist ein Domain-Namen noch nicht zugeteilt und sind die allgemeinen Zuteilungsvoraussetzungen nach Artikel 25 erfüllt, so teilt die Registerbetreiberin den Domain-Namen der Gesuchstellerin oder dem Gesuchsteller zu, die oder der das Gesuch zuerst eingereicht hat.
+<sup>1</sup> Ist ein Domain-Namen noch nicht zugeteilt und sind die allgemeinen Zuteilungsvoraussetzungen nach Artikel 25 erfüllt, so teilt die Registerbetreiberin den Domain-Namen der gesuchstellende Person zu, die oder der das Gesuch zuerst eingereicht hat.
 
 <sup>2</sup> Die Registerbetreiberin überprüft die Berechtigung zur Verwendung alphanumerischer Bezeichnungen von Domain-Namen nicht. Streitigkeiten bezüglich Ansprüchen aus dem Kennzeichenrecht im Zusammenhang mit Domain-Namen sind zivilrechtlich zu regeln.
 
@@ -708,9 +725,9 @@ Die Bestimmungen des vorliegenden Kapitels regeln die Verwaltung der Domain der 
 Die Domain «.swiss» weist die folgenden Eigenschaften auf:
 
 - a. Sie wird vom Bund verwaltet.
-- b. Sie sowie die ihr untergeordneten Domain-Namen sollen der schweizerischen Community, dem Image sowie den politischen, wirtschaftlichen, rechtlichen und kulturellen Interessen des Landes dienen und diese weltweit fördern.
+- b. Sie sowie die ihr untergeordneten Domain-Namen sollen der schweizerischen Gemeinschaft[^55], dem Image sowie den politischen, wirtschaftlichen, rechtlichen und kulturellen Interessen des Landes dienen und diese weltweit fördern.
 - c. Die ihr untergeordneten Domain-Namen können nur in der Schweiz ansässigen Personen oder solchen, die einen besonderen Bezug zur Schweiz haben, zugeteilt werden.
-- d. Die Politik der Zuteilung von Domain-Namen hat umsichtig und sorgsam zu erfolgen und die Interessen der schweizerischen Community zu berücksichtigen; sie kann eine stufenweise Öffnung der zuteilbaren Bezeichnungskategorien und der zuteilungsberechtigten Personen vorsehen.
+- d. Die Politik der Zuteilung von Domain-Namen hat umsichtig und sorgsam zu erfolgen und die Interessen der schweizerischen Gemeinschaft zu berücksichtigen; sie kann eine stufenweise Öffnung der zuteilbaren Bezeichnungskategorien und der zuteilungsberechtigten Personen vorsehen.
 - e. Die Registrarfunktion wird im freien Wettbewerb durch die Unternehmen ausgeübt, die mit der Registerbetreiberin einen gültigen Registrarvertrag abgeschlossen haben.
 
 ## 2. Abschnitt: Registerbetreiberin
@@ -721,9 +738,9 @@ In der Ausübung ihrer Funktion hat die Registerbetreiberin folgende besondere A
 
 - a. Bereitstellen einer zentralen Anlaufstelle (single point of contact), bei der jede Person Domain-Namen melden kann, deren Zuteilung oder Nutzung allenfalls widerrechtlich ist oder gegen die öffentliche Ordnung verstösst;
 - b. Durchführung von Stichproben zur Kontrolle, ob die zugeteilten Domain-Namen die Zuteilungsvoraussetzungen tatsächlich erfüllen und ihre Nutzung allenfalls widerrechtlich ist oder gegen die öffentliche Ordnung verstösst;
-- c.[^47] Durchführung von Werbe- oder Sponsoringmassnahmen zur Förderung der Domain «.swiss»; zu diesem Zweck kann sie mit den zuständigen Behörden, insbesondere dem Eidgenössischen Institut für Geistiges Eigentum, dem Bundesamt für Statistik und den kantonalen Handelsregistern zusammenarbeiten.
+- c.[^56] Durchführung von Werbe- oder Sponsoringmassnahmen zur Förderung der Domain «.swiss»; zu diesem Zweck kann sie mit den zuständigen Behörden, insbesondere dem Eidgenössischen Institut für Geistiges Eigentum, dem Bundesamt für Statistik und den kantonalen Handelsregistern zusammenarbeiten.
 
-###### Art. 52[^48] Bereitstellung von Daten
+###### Art. 52[^57] Bereitstellung von Daten
 
 <sup>1</sup> Die Registerbetreiberin veröffentlicht in der RDDS-Datenbank (WHOIS) die Daten, die gemäss den Regeln, die auf internationaler Ebene angewendet werden, erforderlich sind.
 
@@ -752,45 +769,59 @@ Sie kann dort folgende Daten veröffentlichen:
 
 Ein Domain-Name wird zugeteilt, wenn neben den allgemeinen Zuteilungsvoraussetzungen nach Artikel 25 die folgenden besonderen Zuteilungsbedingungen erfüllt sind:
 
-- a. Die Gesuchstellerin oder der Gesuchsteller kann eine ausreichende Verbindung mit der Schweiz darlegen; dies ist insbesondere dann der Fall, wenn sich der Sitz einer Gesellschaft und deren physischer Verwaltungssitz oder der Wohnsitz in der Schweiz befinden oder wenn die betreffende Person über die Schweizer Staatsangehörigkeit verfügt.
-- b. Die Gesuchstellerin oder der Gesuchsteller gehört zum Zeitpunkt der Einreichung des Gesuchs einer Kategorie von Personen an, die für eine Zuteilung berechtigt ist.
-- c. Die beantragte Bezeichnung gehört zum Zeitpunkt der Gesuchseinreichung zu einer für die Zuteilung verfügbaren Kategorie von Bezeichnungen.
+- a. Die gesuchstellende Person kann eine ausreichende Verbindung mit der Schweiz darlegen; dies ist insbesondere dann der Fall, wenn sich der Sitz einer Gesellschaft und deren physischer Verwaltungssitz oder der Wohnsitz in der Schweiz befinden oder wenn die betreffende Person über die Schweizer Staatsangehörigkeit verfügt.
+- b. Die gesuchstellende Person gehört zum Zeitpunkt der Einreichung des Gesuchs einer Kategorie von Personen an, die für eine Zuteilung berechtigt ist.
+- c.[^58] …
 - d. Die vorgesehene Nutzung entspricht Schweizer Recht; ein Sitz und ein Ort der tatsächlichen Verwaltung oder ein Wohnsitz in der Schweiz sind unabdingbar, wenn der Domain-Name zum Anbieten von Waren, Dienstleistungen oder für eigene Werbung verwendet werden soll.
-- e.
-  Die beantragte Bezeichnung lässt berechtigterweise einen objektiven Bezug zur Gesuchstellerin oder zum Gesuchsteller oder zur vorgesehenen Nutzung des Domain-Namens zu; dies ist insbesondere dann der Fall, wenn der Domain-Name eine der folgenden Bedingungen erfüllt:
-  - 1. Er beinhaltet eine Bezeichnung, auf welche die Gesuchstellerin oder der Gesuchsteller einen Anspruch aus dem Kennzeichenrecht hat.
-  - 2. Er bezieht sich auf eine objektiv mit dem Staat oder seinen Tätigkeiten verbundene Bezeichnung, die von der betreffenden öffentlich-rechtlichen Körperschaft oder Organisation des öffentlichen Rechts beansprucht wird.
-  - 3.
-    Er beinhaltet eine geografische Bezeichnung:
-    - – auf welche die Gesuchstellerin oder der Gesuchsteller ein Recht hat oder an welcher sie oder er ein legitimes Interesse hat;
-    - – die in der Öffentlichkeit wahrgenommen wird, als habe die Gesuchstellerin oder der Gesuchsteller darauf ein Recht oder als habe sie oder er daran ein legitimes Interesse; oder
-    - – für deren Nutzung die Gesuchstellerin oder der Gesuchsteller von der oder den betreffenden öffentlich-rechtlichen Körperschaften oder anderen Organisationen autorisiert ist.
-  - 4. Er leitet sich von einer Bezeichnung ab, an welcher die gesuchstellende Person ein legitimes Interesse hat oder die von der Öffentlichkeit mit ihr in Verbindung gebracht wird.
+- e.[^59] Die beantragte Bezeichnung lässt berechtigterweise einen objektiven Bezug zur gesuchstellenden Person oder zur vorgesehenen Nutzung des Domain-Namens zu.
 - f. Die beantragte Bezeichnung bezieht sich nicht auf einen generischen Begriff; vorbehalten bleiben die Bestimmungen zum Namenszuteilungsmandat (Art. 56).
+
+<sup>1bis</sup>
+
+Ein objektiver Bezug nach Absatz 1 Buchstabe e besteht bei gesuchstellenden natürlichen Personen, wenn der Domain-Name nebst einer frei wählbaren freiwilligen Bezeichnung mindestens eine der folgenden Bezeichnungen enthält:
+
+- a. einen offiziellen Nachnamen oder einen anderen beim Zivilstandesamt registrierten Nachnamen;
+- b. einen Vornamen;
+- c. eine Bezeichnung, auf die die gesuchstellende Person einen Anspruch aus dem Kennzeichenrecht hat;
+- d. den Allianznamen, den gemeinsamen Namen bei eingetragener Partnerschaft, den Namen, der im Zusammenhang mit einem religiösen Orden erworben wurde, oder den Künstlernamen, unter dem die Person Bekanntheit erlangt hat.[^60]
+
+<sup>1ter</sup>
+
+Ein objektiver Bezug nach Absatz 1 Buchstabe e ist bei nicht natürlichen gesuchstellenden Personen gegeben, wenn der Domain-Name eine der folgenden Bedingungen erfüllt:
+
+- a. Er beinhaltet eine Bezeichnung, auf welche die gesuchstellende Person einen Anspruch aus dem Kennzeichenrecht hat.
+- b. Er bezieht sich auf eine objektiv mit dem Staat oder seinen Tätigkeiten verbundene Bezeichnung, die von der betreffenden öffentlich-rechtlichen Körperschaft oder Organisation des öffentlichen Rechts beansprucht wird.
+- c.
+  Er beinhaltet eine geografische Bezeichnung:
+  - 1. auf welche die gesuchstellende Person ein Recht hat oder an welcher sie ein legitimes Interesse hat;
+  - 2. die in der Öffentlichkeit wahrgenommen wird, als habe die gesuchstellende Person ein Recht darauf oder ein legitimes Interesse daran; oder
+  - 3. für deren Nutzung die gesuchstellende Person von der betreffenden Körperschaft oder Organisation autorisiert ist.
+- d. Er leitet sich von einer Bezeichnung ab, an welcher die gesuchstellende Person ein legitimes Interesse hat oder die von der Öffentlichkeit mit ihr in Verbindung gebracht wird.[^61]
 
 <sup>2</sup>
 
 Die Registerbetreiberin kann die Zuteilung eines Domain-Namens verweigern, wenn:
 
-- a.[^49] die gewählte Bezeichnung offensichtlich zu einer Verwechslung mit einem bereits zugeteilten Domain-Namen oder einer reservierten Bezeichnung nach Artikel 26 führen kann;
+- a.[^62] die gewählte Bezeichnung offensichtlich zu einer Verwechslung mit einem bereits zugeteilten Domain-Namen oder einer reservierten Bezeichnung nach Artikel 26 führen kann;
 - b. sich aufgrund einer summarischen Prüfung herausstellt, dass die gewählte Bezeichnung Kennzeichenrechte Dritter verletzt; darüber hinaus wird die Berechtigung zur Verwendung von alphanumerischen Bezeichnungen nicht geprüft; Streitigkeiten bezüglich Ansprüchen aus dem Kennzeichenrecht im Zusammenhang mit Domain-Namen sind zivilrechtlich zu regeln;
 - c. die der Domain zugrunde liegenden Eigenschaften oder Werte dagegen sprechen.
 
-<sup>3</sup> In Ausnahmefällen kann die Registerbetreiberin Domain-Namen auch bei Nichterfüllung der besonderen Zuteilungsvoraussetzungen zuteilen, wenn dies durch ein überwiegendes Interesse der schweizerischen Community gerechtfertigt ist.
+<sup>3</sup> In Ausnahmefällen kann die Registerbetreiberin Domain-Namen auch bei Nichterfüllung der besonderen Zuteilungsvoraussetzungen zuteilen, wenn dies durch ein überwiegendes Interesse der schweizerischen Gemeinschaft gerechtfertigt ist.
 
-###### Art. 54[^50]
+###### Art. 54[^63]
 
-###### Art. 55[^51] Berechtigung
+###### Art. 55[^64] Berechtigung
 
 Zur Zuteilung eines Domain-Namens berechtigt sind:
 
 - a. schweizerische öffentlich-rechtliche Körperschaften oder andere schweizerische Organisationen des öffentlichen Rechts;
 - b. im Schweizerischen Handelsregister eingetragene Unternehmen, die ihren Sitz sowie einen physischen Verwaltungssitz in der Schweiz haben;
-- c. Vereine und Stiftungen ohne Eintrag im Schweizerischen Handelsregister, die ihren Sitz sowie einen physischen Verwaltungssitz in der Schweiz haben.
+- c. Vereine und Stiftungen ohne Eintrag im Schweizerischen Handelsregister, die ihren Sitz sowie einen physischen Verwaltungssitz in der Schweiz haben;
+- d.[^65] natürliche Personen mit Wohnsitz in der Schweiz oder mit Schweizer Staatsbürgerschaft.
 
 ###### Art. 56 Namenszuteilungsmandat
 
-<sup>1</sup> Domain-Namen, die Bezeichnungen mit generischem Charakter entsprechen oder solchen ähnlich sind und die von besonderem Interesse für die ganze oder einen Teil der schweizerischen Community sind, müssen mit einem Namenszuteilungsmandat zugeteilt werden. Das BAKOM kann eine nicht abschliessende Liste der Bezeichnungen und der betreffenden Bezeichnungskategorien erstellen und aktualisieren.
+<sup>1</sup> Domain-Namen, die Bezeichnungen mit generischem Charakter entsprechen oder solchen ähnlich sind und die von besonderem Interesse für die ganze oder einen Teil der schweizerischen Gemeinschaft sind, müssen mit einem Namenszuteilungsmandat zugeteilt werden. Das BAKOM kann eine nicht abschliessende Liste der Bezeichnungen und der betreffenden Bezeichnungskategorien veröffentlichen.[^66]
 
 <sup>2</sup>
 
@@ -804,17 +835,17 @@ Die Registerbetreiberin kann mittels Namenszuteilungsmandat Domain-Namen zuteile
 Alle zur Zuteilung eines Domain-Namens mit Namenszuteilungsmandat berechtigten Bewerberinnen und Bewerber müssen:
 
 - a. darlegen, dass sie die allgemeinen und besonderen Bestimmungen für die Zuteilung eines Domain-Namens erfüllen;
-- b.[^52] nachweisen, dass sie mit der beantragten Bezeichnung die ganze oder einen namhaften Teil der betreffenden Gemeinschaft repräsentieren oder dass ihre Bewerbung von einem namhaften Teil oder der ganzen Gemeinschaft unterstützt wird; Garantien für die Beachtung der Grundsätze der Wettbewerbsneutralität, Nichtdiskriminierung und Transparenz können die Repräsentation oder Unterstützung der Gemeinschaft ersetzen, wenn sich die beantragte Bezeichnung auf keine bestimmte Gemeinschaft bezieht oder die beantragte Bezeichnung nicht von einer organisierten oder konstituierten Gemeinschaft repräsentiert wird;
+- b.[^67] nachweisen, dass sie mit der beantragten Bezeichnung die ganze oder einen namhaften Teil der betreffenden Gemeinschaft repräsentieren oder dass ihre Bewerbung von einem namhaften Teil oder der ganzen Gemeinschaft unterstützt wird; Garantien für die Beachtung der Grundsätze der Wettbewerbsneutralität, Nichtdiskriminierung und Transparenz können die Repräsentation oder Unterstützung der Gemeinschaft ersetzen, wenn sich die beantragte Bezeichnung auf keine bestimmte Gemeinschaft bezieht oder die beantragte Bezeichnung nicht von einer organisierten oder konstituierten Gemeinschaft repräsentiert wird;
 - c. allfällige damit verbundene Domain-Namen, die sie in das Namenszuteilungsmandat integrieren möchten, auf Deutsch, Französisch, Italienisch oder Englisch angeben;
 - d. darlegen, dass die geplante Nutzung des Domain-Namens und die damit angebotenen Dienstleistungen der Gesamtheit der betroffenen Personengruppe zum Vorteil gereichen;
-- e. aufzeigen, wie sie sicherstellen, dass die Bestimmungen des 2. Titels des Markenschutzgesetzes vom 28. August 1992[^53] bei allen Produkten eingehalten werden, die über den Domain-Namen angeboten werden, dessen Bezeichnung sich auf ein Produkt, dessen Eigenschaften oder auf eine Produktkategorie bezieht;
-- f. aufzeigen, inwiefern ihr Projekt für die betreffende Personengruppe und für die schweizerische Community einen Mehrwert beinhaltet;
+- e. aufzeigen, wie sie sicherstellen, dass die Bestimmungen des 2. Titels des Markenschutzgesetzes vom 28. August 1992[^68] bei allen Produkten eingehalten werden, die über den Domain-Namen angeboten werden, dessen Bezeichnung sich auf ein Produkt, dessen Eigenschaften oder auf eine Produktkategorie bezieht;
+- f. aufzeigen, inwiefern ihr Projekt für die betreffende Personengruppe und für die schweizerische Gemeinschaft einen Mehrwert beinhaltet;
 - g. aufzeigen, dass die Bewerbung die Vorgaben des BAKOM an die Qualität des Domain-Namens oder des geplanten Vorhabens erfüllt;
 - h. einen Entwurf für ein Namenszuteilungsmandat vorlegen.
 
 <sup>4</sup> Die Registerbetreiberin publiziert die Bewerbungen. Andere Bewerberinnen und Bewerber können innerhalb von 20 Tagen nach Publikation ein Gesuch um Zuteilung desselben Domain-Namens stellen.
 
-<sup>5</sup> Bei mehreren Bewerbungen teilt die Registerbetreiberin den Domain-Namen der Bewerberin oder dem Bewerber zu, deren oder dessen Entwurf im Vergleich zu den anderen Entwürfen für die betroffene Personengruppe und die schweizerische Community einen eindeutig höheren Mehrwert beinhaltet.
+<sup>5</sup> Bei mehreren Bewerbungen teilt die Registerbetreiberin den Domain-Namen der Bewerberin oder dem Bewerber zu, deren oder dessen Entwurf im Vergleich zu den anderen Entwürfen für die betroffene Personengruppe und die schweizerische Gemeinschaft einen eindeutig höheren Mehrwert beinhaltet.
 
 <sup>6</sup> Wenn kein Projekt die Voraussetzung nach Absatz 5 erfüllt und sich die Bewerberinnen und Bewerber auf keine einzelne oder gemeinsame Bewerbung einigen können, nimmt die Registerbetreiberin die Zuteilung aufgrund eines Losentscheids oder einer Versteigerung vor. Der Erlös der Versteigerung fliesst der allgemeinen Bundeskasse zu.
 
@@ -822,22 +853,30 @@ Alle zur Zuteilung eines Domain-Namens mit Namenszuteilungsmandat berechtigten B
 
 <sup>8</sup> Die Bestimmungen dieser Verordnung zur Aufsicht über die mit der Wahrnehmung der Funktion der Registerbetreiberin einer vom Bund verwalteten Domain Beauftragten (Art. 40–43) sind auf das Namenszuteilungsmandat sinngemäss anwendbar, insbesondere bezüglich des Widerrufs.
 
+<sup>8bis</sup>
+
+Die Auflösung eines Namenszuteilungsmandats (Art. 41) ist insbesondere zulässig, wenn:
+
+- a. die Inhaberin oder der Inhaber die Zuteilungsbedingungen nicht mehr erfüllt oder die Bestimmungen des Mandats nicht einhält; oder
+- b. die Inhaberin oder der Inhaber die fälligen Verwaltungsgebühren nicht bezahlt. [^69]
+
 <sup>9</sup> Die Registerbetreiberin gibt Dritten auf Antrag das Namenszuteilungsmandat bekannt; sie kann es auch mittels Abrufverfahren oder auf andere Weise zugänglich machen. Klauseln und Anhänge, die Geschäftsgeheimnisse enthalten, werden nicht veröffentlicht.
 
 ###### Art. 57 Zuteilungsprozess
 
-<sup>1</sup> Die Registerbetreiberin prüft sämtliche Registrierungsgesuche für einen Domain-Namen und publiziert diese, es sei denn, das Gesuch erfüllt die allgemeinen und besonderen Zuteilungsvoraussetzungen offensichtlich nicht. Andere Gesuchstellerinnen und Gesuchsteller können innerhalb von 20 Tagen nach Veröffentlichung ein Registrierungsgesuch für denselben Domain-Namen stellen.
+<sup>1</sup> Die Registerbetreiberin prüft sämtliche Registrierungsgesuche für einen Domain-Namen und publiziert diese, es sei denn, das Gesuch erfüllt die allgemeinen und besonderen Zuteilungsvoraussetzungen offensichtlich nicht. Andere gesuchstellende Personen können innerhalb von 20 Tagen nach Veröffentlichung ein Registrierungsgesuch für denselben Domain-Namen stellen.
 
 <sup>2</sup>
 
 Bei mehreren Gesuchen teilt die Registerbetreiberin den betreffenden Domain-Namen in folgender Reihenfolge zu:
 
-- a. grundsätzlich dem gesuchstellenden Gemeinwesen oder der gesuchstellenden öffentlich-rechtlichen Organisation, wenn dieses oder diese in Konkurrenz zu einer privaten Gesuchstellerin oder einem privaten Gesuchsteller steht und die Zuteilung im öffentlichen Interesse liegt;
-- b. der gesuchstellenden öffentlich-rechtlichen Körperschaft oder Organisation des öffentlichen Rechts, die eine Nutzung des betreffenden Domain-Namens vorsieht, der für die schweizerische Community, verglichen mit den anderen vorgesehenen Verwendungen, einen eindeutig höheren Mehrwert beinhaltet; wenn kein Projekt diese Voraussetzungen erfüllt und sich die gesuchstellenden öffentlich-rechtlichen Körperschaften oder Organisationen des öffentlichen Rechts auf keine einzelne oder gemeinsame Bewerbung einigen können, verzichtet die Registerbetreiberin auf die Zuteilung des betreffenden Domain-Namens;
-- c. grundsätzlich der Gesuchstellerin oder dem Gesuchsteller, der oder dem bezüglich des betreffenden Domain-Namens ein Recht am Kennzeichen zusteht, falls sie oder er im Wettbewerb mit anderen Gesuchstellerinnen und Gesuchstellern ohne ein solches Recht steht;
-- d. an einer Auktion der oder dem Meistbietenden, wenn die Gesuchstellerinnen und Gesuchsteller über konkurrierende Berechtigungen aus dem Kennzeichenrecht für den betreffenden Domain-Namen verfügen, es sei denn, die Durchführung einer Auktion erscheint aufgrund der gesamten Umstände oder der Gesuchstellerinnen und Gesuchsteller als unangemessen; der Auktionserlös fliesst der Bundeskasse zu;
-- e. der Gesuchstellerin oder dem Gesuchsteller, die oder der als Erste oder Erster ein Gesuch gestellt hat, wenn sämtliche Gesuchstellerinnen und Gesuchsteller mit dem Domain-Namen identische, nicht kommerzielle Ziele verfolgen;
-- f. der Gesuchstellerin oder dem Gesuchsteller, die oder der eine Nutzung des betreffenden Domain-Namens vorsieht, der für die schweizerische Community einen eindeutig höheren Mehrwert beinhaltet als die von den anderen Gesuchstellerinnen und Gesuchstellern vorgesehene Nutzung; wenn kein Projekt diese Voraussetzungen erfüllt und sich die Bewerberinnen und Bewerber auf keine einzelne oder gemeinsame Bewerbung einigen können, nimmt die Registerbetreiberin die Zuteilung aufgrund eines Losentscheids oder einer Versteigerung vor; der Erlös der Versteigerung fliest der allgemeinen Bundeskasse zu.
+- a.[^70] grundsätzlich der gesuchstellenden Körperschaft des öffentlichen Rechts oder der gesuchstellenden öffentlich-rechtlichen Organisation, wenn diese in Konkurrenz zu einer privaten Gesuchstellerin oder einem privaten Gesuchsteller steht und die Zuteilung im öffentlichen Interesse liegt;
+- b.[^71] der gesuchstellenden Körperschaft des öffentlichen Rechts oder der gesuchstellenden öffentlich-rechtlichen Organisation, die eine Nutzung vorsieht, die für die schweizerische Gemeinschaft einen eindeutig höheren Mehrwert beinhaltet als diejenige anderer solcher Körperschaften oder Organisationen; wenn kein Projekt diese Voraussetzungen erfüllt und sich die Körperschaften oder Organisationen auf keine einzelne oder gemeinsame Bewerbung einigen können, verzichtet die Registerbetreiberin auf die Zuteilung des Domain-Namens;
+- c. grundsätzlich der gesuchstellenden Person, der oder dem bezüglich des betreffenden Domain-Namens ein Recht am Kennzeichen zusteht, falls sie oder er im Wettbewerb mit anderen gesuchstellenden Personen ohne ein solches Recht steht;
+- d.[^72] an einer Versteigerung der oder dem Meistbietenden, wenn die Gesuchstellerinnen und Gesuchsteller über konkurrierende Berechtigungen aus dem Kennzeichenrecht für den betreffenden Domain-Namen verfügen, es sei denn, die Durchführung einer Versteigerung erscheint aufgrund der gesamten Umstände oder der Gesuchstellerinnen und Gesuchsteller als unangemessen; der Versteigerungserlös fliess der Bundeskasse zu;
+- d<sup>bis</sup>.[^73] der juristischen Person, wenn diese in Konkurrenz zu einer natürlichen Person steht;
+- e.[^74] an diejenige gesuchstellende Person, die als Erste ein Gesuch gestellt hat, wenn sämtliche gesuchstellenden Personen mit dem Domain-Namen nicht kommerzielle Ziele verfolgen;
+- f.[^75] der gesuchstellenden Person, die eine Nutzung vorsieht, die für die schweizerische Gemeinschaft einen eindeutig höheren Mehrwert beinhaltet als diejenige anderer gesuchstellender Personen; wenn kein Projekt diese Voraussetzungen erfüllt und sich die Bewerberinnen und Bewerber auf keine einzelne oder gemeinsame Bewerbung einigen können, nimmt die Registerbetreiberin die Zuteilung aufgrund eines Losentscheids oder einer Versteigerung vor; der Erlös der Versteigerung fliesst der allgemeinen Bundeskasse zu.
 
 <sup>3</sup> Die Registerbetreiberin prüft die rechtmässige Verwendung der beantragten Zeichenfolge nicht, vorbehalten bleibt die summarische Prüfung nach Artikel 53 Absatz 2 Buchstabe b. Streitigkeiten bezüglich Ansprüchen aus dem Kennzeichenrecht im Zusammenhang mit Domain-Namen sind zivilrechtlich zu regeln.
 
@@ -849,10 +888,15 @@ Die Registerbetreiberin kann die Zuteilung eines Domain-Namens aus eigenem Anlas
 
 - a. wenn es naheliegt, dass eine generische Bezeichnung, deren Zuteilung als Domain-Name vorgenommen wurde, mit Namenszuteilungsmandat hätte erfolgen müssen; die Halterin oder der Halter des Namenszuteilungsmandats bezahlt der bisherigen Halterin oder dem bisherigen Halter eine Entschädigung in Höhe der gesamten Registrierungs- und Verwaltungskosten des widerrufenen Domain-Namens;
 - b. wenn es aufgrund einer summarischen Prüfung offensichtlich erscheint, dass eine zugeteilte Bezeichnung Ansprüche aus dem Kennzeichenrecht verletzt;
-- c. wenn der Domain-Name eine geografische Bezeichnung enthält, die für einen Teil oder die Gesamtheit der schweizerischen Community von besonderem Interesse ist und von einer öffentlich-rechtlichen Körperschaft oder Organisation des öffentlichen Rechts gefordert wird; diese bezahlt der bisherigen Halterin oder dem bisherigen Halter eine Entschädigung in Höhe der gesamten Registrierungs- und Verwaltungskosten des widerrufenen Domain-Namens;
+- c. wenn der Domain-Name eine geografische Bezeichnung enthält, die für einen Teil oder die Gesamtheit der schweizerischen Gemeinschaft von besonderem Interesse ist und von einer öffentlich-rechtlichen Körperschaft oder Organisation des öffentlichen Rechts gefordert wird; diese bezahlt der bisherigen Halterin oder dem bisherigen Halter eine Entschädigung in Höhe der gesamten Registrierungs- und Verwaltungskosten des widerrufenen Domain-Namens;
 - d. wenn der begründete Verdacht besteht, dass die Halterin oder der Halter die Zuteilung in der Absicht beantragt hat, den Ruf eines Dritten mit einem legitimen Interesse an diesem Namen oder an einem damit verbundenen Namen oder den Ruf eines Produkts oder einer Dienstleistung, die in der Öffentlichkeit mit diesem Namen assoziiert wird, zu schädigen;
 - e. wenn der begründete Verdacht besteht, dass die Halterin oder der Halter die Zuteilung in der Absicht beantragt hat, vom Ruf eines Dritten mit einem legitimen Interesse an diesem Namen oder an einem damit verbundenen Namen oder vom Ruf eines im öffentlichen Bewusstsein mit diesem Namen assoziierten Produkts oder einer solchen Dienstleistung zu profitieren;
-- f. wenn die der Domain zugrundeliegenden Eigenschaften oder Werte es erfordern.
+- f. wenn die der Domain zugrundeliegenden Eigenschaften oder Werte es erfordern;
+- g.[^76]
+  wenn eine natürliche Person als Halterin oder Halter keine Schweizer Staatsbürgerschaft besitzt und ins Ausland zieht; der Widerruf kann unter folgenden Voraussetzungen erfolgen:
+  - 1. die Halterin oder der Halter identifiziert sich nicht korrekt innert 30 Tagen oder gibt keine gültige Korrespondenzadresse in der Schweiz an, obwohl dies die Registerbetreiberin, das BAKOM oder eine im Rahmen ihrer Zuständigkeit intervenierende Schweizer Behörde verlangen,
+  - 2. die Halterin oder der Halter verwendet den Domain-Namen zum Anbieten von Waren, Dienstleistungen oder für eigene Werbung,
+  - 3. es bestehen berechtige Gründe zur Annahme, dass die Halterin oder der Halter den Domain-Namen zu einem unrechtmässigen Zweck oder in unrechtmässiger Weise nach dem schweizerischen Recht nutzt.
 
 # 6. Kapitel: Von anderen öffentlich-rechtlichen Körperschaften der Schweiz verwaltete Domains
 
@@ -882,9 +926,13 @@ Dabei halten sie die folgenden Grundsätze ein:
 
 <sup>2</sup> Es kann internationale Vereinbarungen technischen oder administrativen Inhalts abschliessen, die in den Anwendungsbereich dieser Verordnung fallen.
 
-## 2. Abschnitt: …
+## 2. Abschnitt: Übergangsbestimmung zur Änderung vom 28. Juni 2023[^77]
 
-###### Art. 61–64[^54]
+###### Art. 61[^78]
+
+Die Registerbetreiberin bestimmt das Datum, ab dem natürliche Personen Domain-Namen unter «.swiss» nach Artikel 53 Absatz 1<sup>bis</sup> beantragen und zugeteilt erhalten können. Die operative Öffnung muss spätestens bis am 1. Mai 2024 erfolgen.
+
+###### Art. 62–64[^79]
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -913,7 +961,7 @@ Im Sinne der vorliegenden Verordnung bedeutet:
 - k. *RDDS-Datenbank (WHOIS):* «Registration Data Directory Service»-Datenbank, die allen Interessierten einen Zugang in Echtzeit zu den Angaben über die zugeteilten Domain-Namen garantiert;
 - l. *Registerbetreiberin (registry):* Organisation, die mit der zentralen Organisation, Administration und Verwaltung einer Top-Level-Domain sowie mit der Zuteilung und dem Widerruf der Nutzungsrechte für die der Top-Level-Domain zugeordneten Domain-Namen beauftragt ist;
 - m. *Registrar:* Organisation, die befugt ist, bei einer Registerbetreiberin die technischen und administrativen Schritte zu unternehmen, um im Auftrag der gesuchstellenden Person die gewünschten Domain-Namen zu registrieren und die administrative Abwicklung der Registrierung sicherzustellen;
-- n. *Registrierung:* Gesamtheit der technischen und administrativen Schritte, die ein Registrar bei der Registerbetreiberin unternimmt, um für Gesuchstellerinnen und Gesuchsteller die Zuteilung eines Domain-Namens zu erwirken;
+- n. *Registrierung:* Gesamtheit der technischen und administrativen Schritte, die ein Registrar bei der Registerbetreiberin unternimmt, um für gesuchstellenden Personen die Zuteilung eines Domain-Namens zu erwirken;
 - o. *Zuteilung:* Rechtsakt, mit welchem die Registerbetreiberin einer gesuchstellenden Person über einen Registrar das Nutzungsrecht für einen Domain-Namen erteilt;
 - p. *Halterin/Halter:* eine natürliche oder juristische Person, der von der Registerbetreiberin das Nutzungsrecht für einen Domain-Namen erteilt wurde;
 - q. *Bezeichnung mit generischem Charakter:* Bezeichnung, die sich in allgemeiner Weise auf eine Kategorie oder Gattung von Waren, Dienstleistungen, Personen, Gemeinschaften, Organisationen, Produkten, Techniken, Sachgebieten oder Aktivitäten bezieht oder diese beschreibt;
@@ -928,51 +976,76 @@ Im Sinne der vorliegenden Verordnung bedeutet:
 [^4]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
 [^5]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
 [^6]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017 (AS 2017 5225).
-[^7]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^7]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
 [^8]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^9]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^10]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^11]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^12]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017 (AS 2017 5225). Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^13]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^9]: Ausdruck gemäss Ziff. I vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^10]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^11]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^12]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^13]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
 [^14]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017 (AS 2017 5225). Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
 [^15]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^16]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^17]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^18]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^19]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^20]: Fassung gemäss Anhang 2 Ziff. II 89 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^21]: SR 235.1
+[^16]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^17]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017 (AS 2017 5225). Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^18]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^19]: Eingefügt durch Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^20]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^21]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
 [^22]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^23]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^24]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017 (AS 2017 5225).
-[^25]: SR 431.03
-[^26]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^23]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^24]: Fassung gemäss Anhang 2 Ziff. II 89 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^25]: SR 235.1
+[^26]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
 [^27]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^28]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^29]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^30]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^31]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^32]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^28]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017 (AS 2017 5225).
+[^29]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^30]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^31]: SR 431.03
+[^32]: Eingefügt durch Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
 [^33]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^34]: SR 510.625
-[^35]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^36]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^37]: SR 221.301
-[^38]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^39]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^40]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^41]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^34]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^35]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^36]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^37]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^38]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^39]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^40]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^41]: SR 510.625
 [^42]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
 [^43]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^44]: SR 784.101.1
+[^44]: SR 221.301
 [^45]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^46]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^47]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^48]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^49]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^50]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017 (AS 2017 5225).
-[^51]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
-[^52]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
-[^53]: SR 232.11
-[^54]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017 (AS 2017 5225).
+[^46]: Ausdruck gemäss Ziff. I vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 1967).
+[^47]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^48]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^49]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^50]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^51]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^52]: SR 784.101.1
+[^53]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^54]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^55]: Ausdruck gemäss Ziff. I vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 1967).
+[^56]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^57]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^58]: Aufgehoben durch Ziff. I der V vom 28. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 365).
+[^59]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^60]: Eingefügt durch Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^61]: Eingefügt durch Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^62]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^63]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017 (AS 2017 5225).
+[^64]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5225).
+[^65]: Eingefügt durch Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^66]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^67]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6251).
+[^68]: SR 232.11
+[^69]: Eingefügt durch Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^70]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^71]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^72]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^73]: Eingefügt durch Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^74]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^75]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^76]: Eingefügt durch Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^77]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^78]: Fassung gemäss Ziff. I der V vom 28. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 365).
+[^79]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2017, mit Wirkung seit 1. Nov. 2017 (AS 2017 5225).
