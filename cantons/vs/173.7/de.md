@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.7"
 title: "Gesetz über den Justizrat"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/3123/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/3262/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32841"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Justizrat
 
 (GJR)
 
-vom 13.09.2019 (Stand 01.01.2023)
+vom 13.09.2019 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -59,7 +59,7 @@ beschliesst:[^1]
 <sup>1</sup> Vorbehalten bleiben die Bestimmungen der kantonalen Gesetzgebung zur:
 
 - a) Verwaltungsdirektion, der internen Organisation und der Leitung der Gerichte und Ämter der Staatsanwaltschaft;
-- b) Aufsicht über die Gerichtsschreiber und das administrative Personal der Gerichte sowie der Aufsicht über das administrative Personal der Ämter der Staatsanwaltschaft;
+- b) \* Aufsicht über die Gerichtsschreiber und das administrative Personal der Gerichte und der Staatsanwaltschaft;
 - c) Finanzkontrolle der Geschäftsführung und des Finanzhaushalts der Gerichte und der Ämter der Staatsanwaltschaft.
 
 # 2 Zusammensetzung des Justizrates und Art der Bezeichnung seiner Mitglieder
@@ -72,7 +72,7 @@ beschliesst:[^1]
 
 <sup>1</sup> Von Amtes wegen Mitglied sind:
 
-- a) der Generalstaatsanwalt;
+- a) \* ein Mitglied des Büros der Staatsanwaltschaft, das von diesem bezeichnet wird;
 - b) ein Mitglied des Vorstands des Walliser Anwaltsverbands, das von diesem bezeichnet wird;
 - c) ein Mitglied der Verwaltungskommission des Kantonsgerichts, das von diesem bezeichnet wird.
 
@@ -212,13 +212,13 @@ beschliesst:[^1]
 
 ###### Art. 23 Grundsatz
 
-<sup>1</sup> Gegen einen Richter oder Staatsanwalt, der seine Dienstpflichten vorsätzlich oder fahrlässig verletzt, können Disziplinarstrafen verhängt werden.
+<sup>1</sup> Gegen einen Richter, Beisitzer oder Staatsanwalt, der seine Dienstpflichten vorsätzlich oder fahrlässig verletzt, können Disziplinarstrafen verhängt werden. \*
 
 ###### Art. 24 Verfahren
 
 <sup>1</sup> Eine Disziplinarstrafe kann nur nach einer Untersuchung ausgesprochen werden. Die betroffene Person wird über die Eröffnung des Verfahrens informiert.
 
-<sup>2</sup> Die Untersuchung wird vom Präsidenten des Justizrates oder einem vom Justizrat bestimmten Mitglied durchgeführt.
+<sup>2</sup> Die Untersuchung wird vom Präsidenten des Justizrates oder von einem vom Justizrat bestimmten Mitglied durchgeführt, wobei ihm das Amtsgeheimnis nicht entgegengehalten werden kann. \*
 
 <sup>3</sup> Die betroffene Person wird angehört. Am Ende der Untersuchung kann sie eine Rechtsschrift einreichen und eine ergänzende Untersuchung verlangen.
 
@@ -241,15 +241,15 @@ beschliesst:[^1]
 - c) Versetzung in eine andere bzw. eine gleichwertige oder tiefer eingestufte Funktion mit einer der neuen Situation entsprechenden Besoldung;
 - d) disziplinarische Abberufung.
 
-<sup>2</sup> Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherigen Verhaltens des Richters oder Staatsanwalts, nach der Schwere der Dienstpflichtverletzung.
+<sup>2</sup> Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherigen Verhaltens des Richters, Beisitzers oder Staatsanwalts, nach der Schwere der Dienstpflichtverletzung. \*
 
 <sup>4</sup> Bei leichtem Verschulden kann von einer Disziplinarstrafe abgesehen werden.
 
-<sup>5</sup> Falls der betroffene Richter oder Staatsanwalt seine Kündigung einreicht, kann die zuständige Behörde auf eine Disziplinarstrafe verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist.
+<sup>5</sup> Falls der betroffene Richter, Beisitzer oder Staatsanwalt seine Kündigung einreicht, kann die zuständige Behörde auf eine Disziplinarstrafe verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. \*
 
 ###### Art. 27 Kompetenzen des Grossen Rates
 
-<sup>1</sup> Wenn der Justizrat am Ende seiner Untersuchung feststellt, dass der Sachverhalt die disziplinarische Abberufung eines vom Grossen Rat gewählten Richters oder Staatsanwalts rechtfertigt, leitet er die Akte an den Grossen Rat weiter, der diese der Justizkommission zur Stellungnahme unterbreitet.
+<sup>1</sup> Wenn der Justizrat am Ende seiner Untersuchung feststellt, dass der Sachverhalt die disziplinarische Abberufung eines vom Grossen Rat gewählten Richters, Beisitzers oder Staatsanwalts rechtfertigt, leitet er die Akte an den Grossen Rat weiter, der diese der Justizkommission zur Stellungnahme unterbreitet. \*
 
 <sup>2</sup> Die Justizkommission prüft die Akte, hört die betroffene Person an und macht dem Plenum einen Vorschlag.
 
@@ -403,14 +403,28 @@ CSW RO/AGS 2020-054
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 13.09.2019 | 01.09.2020 | Erlass | Erstfassung | RO/AGS 2020-054 |
+| 11.03.2022 | 01.01.2024 | Art. 23 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 26 Abs. 2 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 26 Abs. 5 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 27 Abs. 1 | geändert | RO/AGS 2022-102 |
 | 11.03.2022 | 01.01.2023 | Art. 33 Abs. 2, a) | geändert | RO/AGS 2022-102 |
 | 11.03.2022 | 01.01.2023 | Art. 46 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 07.09.2023 | 01.01.2024 | Art. 3 Abs. 1, b) | geändert | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 5 Abs. 1, a) | geändert | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 24 Abs. 2 | geändert | RO/AGS 2023-130 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.09.2019 | 01.09.2020 | Erstfassung | RO/AGS 2020-054 |
+| Art. 3 Abs. 1, b) | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
+| Art. 5 Abs. 1, a) | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
+| Art. 23 Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
+| Art. 24 Abs. 2 | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
+| Art. 26 Abs. 2 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
+| Art. 26 Abs. 5 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
+| Art. 27 Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 33 Abs. 2, a) | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
 | Art. 46 Abs. 1 | 11.03.2022 | 01.01.2023 | geändert | RO/AGS 2022-102 |
 
