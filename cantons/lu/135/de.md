@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "135"
 title: "Reglement der Luzerner Pensionskasse"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/233079/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11857"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 135
 Reglement
 der Luzerner Pensionskasse
 (LUPK-Reglement)
-vom 12. Dezember 2013 (Stand 1. Juli 2022)
+vom 12. Dezember 2013 (Stand 1. Januar 2024)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -30,10 +30,12 @@ Kanton Luzern sowie seine rechtsfähigen Anstalten und Körperschaften,
 Gemeinden des Kantons Luzern mit Bezug auf die Lehrpersonen und Fachpersonen der schulischen Dienste,
 3.
 angeschlossene Arbeitgeber
-c.
-angeschlossene Arbeitgeber: natürliche oder juristische Personen, die öffentliche
-Aufgaben erfüllen und ihr Personal durch einen Anschlussvertrag bei der Kasse
-versichert haben
+c. * angeschlossene Arbeitgeber: natürliche oder juristische Personen, die
+1. * öffentliche Aufgaben erfüllen und
+2. * die wirtschaftlich oder finanziell eng mit dem Kanton Luzern verbunden
+sind (z. B. die Gemeinden des Kantons Luzern) oder sich gestützt auf einer
+gesetzlichen Grundlage der Kasse anschliessen können und
+3. * ihr Personal durch einen Anschlussvertrag bei der Kasse versichert haben
 d.
 Personal: Arbeitnehmerinnen und Arbeitnehmer, die zu einem Arbeitgeber in einem öffentlich-rechtlichen oder in einem privatrechtlichen Arbeitsverhältnis stehen
 e.
@@ -48,11 +50,6 @@ g.
 Versammlung der Versicherten: Mitgliederversammlung
 h.
 Altersversicherung: Versicherung gegen die wirtschaftlichen Folgen des Alters
-i.
-Risikoversicherung: Versicherung gegen die wirtschaftlichen Folgen von Tod und
-Invalidität
-k.
-Versicherungsleistungen: Alters-, Hinterlassenen- und Invalidenleistungen
 1
 
 *
@@ -65,8 +62,13 @@ G 2013 648
 
 Nr. 135
 
-l.
+i.
 
+Risikoversicherung: Versicherung gegen die wirtschaftlichen Folgen von Tod und
+Invalidität
+k.
+Versicherungsleistungen: Alters-, Hinterlassenen- und Invalidenleistungen
+l.
 massgebendes Alter: Differenz zwischen dem laufenden Kalenderjahr und dem
 Geburtsjahr
 m. * Rentenalter: Das reglementarische Rentenalter wird bei Vollendung des
@@ -100,12 +102,11 @@ pensionierte Personen aufgenommen und die Zahlungspflicht für die Versicherungs
 Die Bestimmungen dieses Reglements gelten auch für die angeschlossenen Arbeitgeber und deren Personal. Für übernommene Anspruchsberechtigte (pensionierte Personen, Hinterlassene) können spezielle Bestimmungen vereinbart werden.
 1
 
-1
-2
 3
-4
-5
-6
+
+Der Vorstand entscheidet über den Anschluss von Arbeitgebern. *
+
+1
 
 SR 831.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SR 831.42. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -114,18 +115,18 @@ SR 831.10
 SR 831.20
 SR 211.231
 
+2
+3
+4
+5
+6
+
 Nr. 135
-
-3
-
-Die Gemeinden des Kantons Luzern haben das Recht, der LUPK ihr Personal, das
-nicht von Gesetzes wegen bei der LUPK versichert ist, zu den Bedingungen dieses Reglements anzuschliessen. Vorausgesetzt ist eine Einigung über die Bewertung der Vermögenswerte, über den Einkauf in Reserven und freie Mittel sowie über die allfällige
-Übernahme von pensionierten Versicherten. Kommt keine Einigung zustande, entscheidet ein dreiköpfiges Schiedsgericht. Die anschlusswillige Gemeinde und die LUPK bezeichnen je einen Schiedsrichter oder eine Schiedsrichterin; diese wählen das Präsidium.
-3
-
 4
 
-Der Vorstand entscheidet frei über den Anschluss weiterer Arbeitgeber.
+3
+
+…*
 
 Art. 3
 
@@ -141,19 +142,20 @@ Einkommensgrenze beträgt jedoch acht Neuntel des bundesrechtlichen Mindestlohne
 (Art. 7 BVG, Art. 4 Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 18. April 1984, BVV 27).
 1
 
+2
+
 Bei Personen mit mehreren Arbeitgebern wird die Versicherungspflicht der Teileinkommen grundsätzlich für jeden Arbeitgeber separat beurteilt. Teileinkommen, die pro
 Arbeitgeber die untere Einkommensgrenze gemäss Art. 4.1 nicht erreichen, können der
 LUPK von den betreffenden Personen oder deren Arbeitgebern gemeldet werden. In diesem Fall werden die gemeldeten Teileinkommen zusammengezählt.
-2
+3
 
 Das Personal, das bei einem Arbeitgeber im Sinn von Art. 1.1b nebenberuflich tätig
 und im Hauptberuf bereits obligatorisch versichert oder selbständig erwerbend ist, wird
 bei der LUPK versichert, sofern die untere Einkommensgrenze gemäss Art. 4.1 überschritten wird. Auf diese überobligatorische Versicherung kann durch eine schriftliche
 Mitteilung an die LUPK und an den Arbeitgeber verzichtet werden.
-3
+4
 
 Für Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie für den Staatsschreiber oder die Staatsschreiberin gehen die Bestimmungen der Magistratenpensionsordnung vom 31. März 20038 diesem Reglement vor.
-4
 
 Art. 5
 
@@ -161,8 +163,18 @@ Beginn und Ende der Versicherung
 Die obligatorische Versicherung beginnt mit dem Arbeitsverhältnis, und zwar
 a.
 für die Altersversicherung am 1. Januar nach der Vollendung des 24. Lebensjahres,
+b.
+für die Risikoversicherung am 1. Januar nach der Vollendung des 17. Lebensjahres.
+2
+Die obligatorische Versicherung endet bei bestehendem Arbeitsverhältnis mit dem
+Wegfall der Versicherungspflicht oder mit der Auflösung des Anschlussvertrags zwischen der LUPK und dem angeschlossenen Arbeitgeber.
 1
 
+3
+
+Die obligatorische Versicherung endet mit dem Arbeitsverhältnis oder gegebenenfalls
+mit dem Ende der Lohnfortzahlung, wenn kein Anspruch auf Versicherungsleistungen
+entsteht.
 7
 8
 
@@ -173,35 +185,19 @@ SRL Nr. 130
 
 Nr. 135
 
-b.
-
-für die Risikoversicherung am 1. Januar nach der Vollendung des 17. Lebensjahres.
-2
-Die obligatorische Versicherung endet bei bestehendem Arbeitsverhältnis mit dem
-Wegfall der Versicherungspflicht oder mit der Auflösung des Anschlussvertrags zwischen der LUPK und dem angeschlossenen Arbeitgeber.
-Die obligatorische Versicherung endet mit dem Arbeitsverhältnis oder gegebenenfalls
-mit dem Ende der Lohnfortzahlung, wenn kein Anspruch auf Versicherungsleistungen
-entsteht.
-3
-
-Bis zum Beginn eines neuen Vorsorgeverhältnisses, längstens aber während eines Monats nach dem Ende der Versicherung, besteht ohne Beitragspflicht noch die Risikoversicherung.
 4
 
-Art. 5a * Weiterversicherung nach Erreichen des Rentenalters
-Versicherte, die nach Vollendung des 65. Lebensjahres aus einem ununterbrochenen
-Arbeitsverhältnis mit dem Arbeitgeber mindestens ein Erwerbseinkommen gemäss
-Art. 4.1 erzielen, können auf Verlangen ihre Versicherung bis zum Ende des Arbeitsverhältnisses, längstens bis zur Vollendung des 70. Lebensjahres weiterführen. Die Altersgutschriften richten sich nach Art. 23.1.
-1
+Bis zum Beginn eines neuen Vorsorgeverhältnisses, längstens aber während eines Monats nach dem Ende der Versicherung, besteht ohne Beitragspflicht noch die Risikoversicherung.
 
-Wer auf die Weiterversicherung gemäss Art. 5a.1 verzichtet, erhält die Altersleistungen.
-2
-
+Art. 5a * …
 Art. 6
 
 Freiwillige Risikoversicherung
 Versicherte können die Risikoversicherung nach der Beendigung der obligatorischen
 Versicherung durch einen Vertrag mit der LUPK für längstens zwei Jahre weiterführen.
 1
+
+2
 
 Die Bestimmungen dieses Reglements finden auf die freiwillige Risikoversicherung
 sinngemäss Anwendung. Es gelten folgende Abweichungen:
@@ -223,22 +219,18 @@ b. * mit der Vollendung des 60. Lebensjahres, sofern nicht ein durch den Arbeitg
 bewilligter unbesoldeter Urlaub von längstens 6 Monaten vorliegt,
 c.
 mit dem Ablauf der vereinbarten Vertragszeit,
-2
-
-Nr. 135
-
-5
-
 d.
-
 wenn die versicherte Person bei einer anderen Vorsorgeeinrichtung erneut der obligatorischen Versicherungspflicht untersteht oder
 e.
 wenn die versicherte Person selbständig erwerbstätig ist.
 4
 Bei der Beendigung der freiwilligen Risikoversicherung wird die Freizügigkeitsleistung ausgerichtet. Art. 43 findet Anwendung. Wird die versicherte Person wieder obligatorisch bei der LUPK versichert, wird das Altersguthaben weitergeführt.
 
-Art. 6a * Ausscheiden aus der obligatorischen Versicherung nach Vollendung des 58.
+Nr. 135
 
+5
+
+Art. 6a * Ausscheiden aus der obligatorischen Versicherung nach Vollendung des 58.
 Altersjahres
 Eine versicherte Person, die nach Vollendung des 58. Lebensjahres aus der obligatorischen Versicherung ausscheidet, weil das Arbeitsverhältnis vom Arbeitgeber aufgelöst
 wurde, kann die Versicherung nach Artikel 47 BVG weiterführen oder die Weiterführung gemäss Art. 6a.2–7 dieses Reglements bei der LUPK verlangen. Eine auf Initiative
@@ -247,32 +239,35 @@ aufzubauen. Die Austrittsleistung bleibt in der LUPK, auch wenn die Altersvorsor
 nicht weiter aufgebaut wird. Die versicherte Person muss die Weiterführung der Versicherung schriftlich innerhalb von drei Monaten nach der Beendigung der obligatorischen Versicherung verlangen.
 1
 
+2
+
 Im Fall der Weiterversicherung wird die versicherte Besoldung vor dem Wegfall der
 Versicherungspflicht unverändert weitergeführt. Tritt die versicherte Person in eine neue
 Vorsorgeeinrichtung ein und wird ein Teil der Austrittsleistung überwiesen, reduziert
 sich die versicherte Besoldung im gleichen Verhältnis wie die Austrittsleistung im Zeitpunkt der Überweisung.
-2
+3
 
 Die versicherte Person bezahlt für die Risikoversicherung einen Beitrag, der dem Beitrag der Arbeitgeber und der Versicherten für Risiko und Verwaltung entspricht. Führt
 sie die Altersvorsorge weiter, hat sie zudem sowohl den Beitrag des Versicherten als
 auch den Beitrag des Arbeitgebers für das Alter zu bezahlen. Auf den von der versicherten Person geleisteten Beiträgen erfolgt bei der Berechnung des Mindestbetrages gemäss
 Art. 17 FZG kein Alterszuschlag von 4 Prozent.
-3
+4
 
 Im Rahmen der Weiterversicherung bezahlt die versicherte Person im Sanierungsfall
 die entsprechenden Arbeitnehmerbeiträge.
-4
+5
 
 Tritt die versicherte Person in eine neue Vorsorgeeinrichtung ein, so hat die LUPK die
 Austrittsleistung in dem Umfang an die neue zu überweisen, als sie für den Einkauf in
 die vollen reglementarischen Leistungen verwendet werden kann. Verbleibt danach mindestens ein Drittel der Austrittsleistung in der LUPK, so kann die versicherte Person die
 Versicherung bei der LUPK entsprechend der darin verbleibenden Austrittsleistung weiterführen. Werden mehr als zwei Drittel der Austrittsleistung für den Einkauf in die vollen reglementarischen Leistungen benötigt, endet die Versicherung bei der LUPK (siehe
 Abs. 6).
-5
 
 6
 
 Nr. 135
+
+6
 
 Die Versicherung endet bei Eintritt des Risikos Tod, Invalidität oder Alter, spätestens
 aber bei Erreichen des Rentenalters. Bei Eintritt in eine neue Vorsorgeeinrichtung endet
@@ -280,13 +275,12 @@ sie, wenn in der neuen Einrichtung mehr als zwei Drittel der Austrittsleistung f
 Einkauf in die vollen reglementarischen Leistungen benötigt werden. Die Versicherung
 kann durch die versicherte Person jederzeit und durch die LUPK bei Vorliegen von Beitragsausständen gekündigt werden. Im Falle von Beitragsausständen endet die Versicherung am letzten Tag der Periode, für welche die Beiträge bezahlt worden sind. Ein
 Beitragsausstand liegt vor, wenn die Beiträge nicht innerhalb von 30 Tagen nach Versanddatum der Mahnung bezahlt wurden.
-6
+7
 
 Endet die Weiterversicherung vor Erreichen des frühestmöglichen Alters für den Bezug von Altersleistungen, so gelten die Bestimmungen über den Austritt. Ansonsten
 werden die Altersleistungen ausgerichtet. Hat die Weiterführung der Versicherung mehr
 als zwei Jahre gedauert, so müssen die Versicherungsleistungen in Rentenform bezogen
 und die Austrittsleistung kann nicht mehr für Wohneigentum zum eigenen Bedarf vorbezogen oder verpfändet werden.
-7
 
 Art. 7
 
@@ -295,12 +289,13 @@ Die versicherte Besoldung entspricht dem anrechenbaren Jahresverdienst gemäss
 Art. 8, vermindert um zwei Drittel des bundesrechtlichen Mindestlohnes (Art. 7 BVG).
 1
 
-Wird der bei der LUPK anrechenbare Jahresverdienst durch eine Teilzeitarbeit erworben, vermindert sich dieser Abzug. Er wird im Verhältnis zum entsprechenden Beschäftigungsgrad festgesetzt.
 2
+
+Wird der bei der LUPK anrechenbare Jahresverdienst durch eine Teilzeitarbeit erworben, vermindert sich dieser Abzug. Er wird im Verhältnis zum entsprechenden Beschäftigungsgrad festgesetzt.
+3
 
 Bei teilinvaliden Versicherten entspricht der Abzug höchstens jenem gemäss Art. 7.1,
 multipliziert mit dem Wert, der den Grad der Rentenberechtigung auf 100 Prozent ergänzt (Art. 38.1).
-3
 
 Art. 8
 
@@ -309,21 +304,24 @@ Der anrechenbare Jahresverdienst ist der massgebende Lohn gemäss AHVG, verminde
 gelegentlich anfallenden Lohnbestandteile im Anhang 5. *
 1
 
+2
+
 Der anrechenbare Jahresverdienst entspricht höchstens dem maximalen Lohn gemäss
 Besoldungsordnung für das Staatspersonal. Abweichende Vorschriften in Gesetzen oder
 Verordnungen bleiben im Rahmen des Maximalbetrags von Art. 79c BVG vorbehalten.
 Bei Arbeitsverhältnissen von unter zwölf Monaten Dauer gilt die entsprechende Jahresbesoldung als anrechenbarer Jahresverdienst.
-2
+3
 
 Die LUPK setzt den anrechenbaren Jahresverdienst aufgrund der Arbeitgebermeldung
 für ein Kalenderjahr zum Voraus fest. Fehlen genügende Anhaltspunkte über die Höhe
 des zukünftigen anrechenbaren Jahresverdienstes, entscheidet die Verwaltung. Sie kann
 den Jahresverdienst pauschal nach dem Durchschnittsverdienst der jeweiligen Berufsgruppe festsetzen. *
-3
 
 Nr. 135
 
 7
+
+4
 
 Bei Lohnänderungen während des Kalenderjahres wird der anrechenbare Jahresverdienst jeweils auf den Beginn eines Monats wie folgt angepasst:
 a.
@@ -332,23 +330,22 @@ b.
 bei Personen mit schwankenden Pensen grundsätzlich auf den Beginn des folgenden Jahres. Eine sofortige Anpassung erfolgt, wenn es wahrscheinlich ist, dass
 sich der anrechenbare Jahresverdienst für längere Zeit (d.h. für über sechs Monate) und in erheblichem Mass (d.h. über 20%) verändern wird.
 Die LUPK kann mit angeschlossenen Arbeitgebern abweichende Regelungen vereinbaren.
-4
+5
 
 Rückwirkende Anpassungen des anrechenbaren Jahresverdienstes für abgeschlossene
 Kalenderjahre werden nur auf Gesuch der versicherten Person oder des Arbeitgebers
-vorgenommen.
-5
+und wenn sich dadurch der anrechenbare Jahresverdienst um mindestens 10 Prozent ändert vorgenommen. *
+6
 
 Erwerbseinkommen, das nicht bei einem Arbeitgeber im Sinn des Reglements erzielt
 wird, kann nicht versichert werden.
-6
+7
 
 Versicherte, deren anrechenbarer Jahresverdienst sich nach der Vollendung des
 58. Lebensjahres wahrscheinlich für längere Zeit (d.h. für über sechs Monate) um mindestens 10 Prozent bis höchstens auf die Hälfte reduziert, bleiben auf Verlangen längstens bis zum Rentenalter auf dem bisherigen anrechenbaren Jahresverdienst versichert.
 Ausgenommen davon sind Lohnreduktionen als Folge eines Wechsels des Arbeitgebers,
 teilweiser Invalidität oder im Falle einer Teilpensionierung. Die versicherte Person bezahlt auf dem freiwillig versicherten Lohnanteil nebst ihren Beiträgen auch die Arbeitgeberbeiträge gemäss Art. 47 und 48. Auf diesen Beiträgen erfolgt bei der Berechnung
 des Mindestbetrages gemäss Art. 17 FZG kein Alterszuschlag von 4 Prozent. *
-7
 
 Art. 9
 
@@ -356,19 +353,20 @@ Versicherungsplan
 Versicherte sind grundsätzlich nach dem Basisplan gemäss Art. 1.1n dieses Reglements (ohne Anhang 1) versichert.
 1
 
+2
+
 Sie können sich ab dem massgebenden Alter 42 dem Versicherungsplan Plus2 oder
 Plus3 gemäss Art. 1.1o unterstellen. *
-2
+3
 
 Die individuelle Abweichung betrifft die Höhe der Beiträge der Versicherten (Art. 47)
 und der Altersgutschriften (Art. 23). Der Arbeitgeber bezahlt im Versicherungsplan
 Plus2 oder Plus3 die gleichen Beiträge wie im Basisplan. *
-3
+4
 
 Versicherte welche die Voraussetzung von Art. 9.2 erfüllen, können von der LUPK bis
 spätestens 30. November schriftlich den Wechsel des Versicherungsplanes verlangen.
 Der Wechsel wird mit Wirkung auf den Beginn des nächsten Kalenderjahres vollzogen.
-4
 
 8
 
@@ -384,13 +382,14 @@ vom Bundesrecht vorgesehenen Voraussetzungen die Sistierung oder die Rückerstat
 der Versicherungsleistungen anordnen. *
 1
 
+2
+
 Die Arbeitgeber haben der LUPK alle versicherungspflichtigen Personen und die Daten zu melden, die zur Führung der Alterskonten, zur Berechnung von Beiträgen und
 Leistungen sowie zur Erfüllung der Informationspflichten gemäss FZG erforderlich
 sind.
-2
+3
 
 Die LUPK informiert die Versicherten jährlich nach den bundesrechtlichen Vorschriften, insbesondere über die im Versicherungsfall zu erwartenden Leistungen.
-3
 
 Art. 11
 
@@ -398,8 +397,10 @@ Geltung des eidgenössischen Sozialversicherungsrechts
 Die zwingenden Bestimmungen des Bundesrechts gehen diesem Reglement vor. Die
 LUPK weist die BVG-Mindestleistungen, einschliesslich der vom Bundesrat angeordneten Anpassungen der Hinterlassenen- und Invalidenleistungen an die Preisentwicklung,
 in einer Schattenrechnung aus. Die übrigen bundesrechtlichen Bestimmungen werden
-angewendet, soweit dieses Reglement keine eigenen Vorschriften enthält. *
+angewendet, soweit dieses Reglement keine eigenen Vorschriften enthält.
 1
+
+Die Umwandlungssätze für die Schattenrechnung entsprechen beim Rücktritt im Referenzalter gemäss BVG den Mindestumwandlungssätzen gemäss BVG. Bei einem früheren Altersrücktritt reduzieren sich diese Umwandlungssätze für jeden Monat des Vorbezugs um 0,0125 Prozent bzw. bei einem späteren Bezug erhöhen sie sich für jeden Monat des Aufschubs um 0,0125 Prozent. *
 
 Art. 12
 
@@ -409,14 +410,15 @@ Die zuständigen Organe der Alters-, Hinterlassenen- und Invalidenversicherung
 geregelten Voraussetzungen für die LUPK verbindlich.
 1
 
+2
+
 Die LUPK prüft die Entscheide und ergreift gegen rechtswidrige Verfügungen die erforderlichen Rechtsmittel, sofern deren Bindungswirkung zu unrichtigen Leistungen der
 LUPK führen würde.
-2
+3
 
 Die LUPK entscheidet die Fragen, die sich bei der beruflichen Vorsorge gleich stellen
 wie bei der AHV/IV, nicht ohne sachlichen Grund anders als die zuständigen Organe der
 AHV/IV.
-3
 
 Nr. 135
 
@@ -432,19 +434,19 @@ Altersrücktritt, beim Tod oder beim Eintritt der Arbeitsunfähigkeit, deren Urs
 Invalidität oder zum Tod geführt hat, bei der LUPK versichert war. Die Leistungen werden auf Gesuch und innerhalb von 30 Tagen seit Erhalt sämtlicher zur Ausrichtung notwendigen Angaben und Unterlagen ausgerichtet. *
 1
 
+2
+
 Der Anspruch entsteht zu Beginn des Monats, welcher dem Eintritt des versicherten
 Ereignisses folgt. Er erlischt am Monatsende nach dem Tod des oder der Anspruchsberechtigten.
-2
+3
 
 Die LUPK kann von den Versicherten oder den Anspruchsberechtigten – sowohl vor
 der Leistungsausrichtung als auch bei periodischer Überprüfung – die Beibringung aller
 zum Nachweis von Ansprüchen erforderlichen Unterlagen sowie die Einhaltung besonderer Formvorschriften verlangen, insbesondere für die Beglaubigung von Unterschriften, den Nachweis des Zivilstandes, die Erfüllung der Unterhaltspflicht, den Lebensnachweis etc. Im Übrigen gilt die Auskunfts- und Meldepflicht gemäss Art. 10.1. *
-3
+4
 
 Der bundesrechtlich vorgeschriebene Verzugszinssatz (gemäss Art. 2 Abs. 4 FZG und
 Art. 7 FZV) gilt auch für Versicherungsleistungen der LUPK gemäss Abschnitt II 2. *
-4
-
 5
 
 Besondere Bestimmungen für einzelne Versicherungsleistungen bleiben vorbehalten. *
@@ -456,13 +458,14 @@ Die Versicherungsleistungen werden als Jahresleistungen festgelegt und als Rente
 monatlichen Teilbeträgen ausgerichtet.
 1
 
+2
+
 Die LUPK richtet anstelle einer Rente eine Kapitalabfindung aus, wenn die Altersoder die Invalidenrente weniger als 10 Prozent, die Witwen-/Witwerrente beziehungsweise die Partnerrente weniger als 6 Prozent oder die Waisenrente weniger als 2 Prozent
 der minimalen, vollen ungekürzten AHV-Altersrente beträgt.
-2
+3
 
 Die Leistungen werden in den ersten zehn Tagen des Monats ausgerichtet. Bei der erstmaligen Festsetzung werden die Leistungen frühestens fällig, wenn der Anspruch entstanden ist und die LUPK über alle Unterlagen zu deren Berechnung und Ausrichtung
 verfügt.
-3
 
 Art. 15
 
@@ -475,13 +478,15 @@ Form einer Kapitalabfindung ausgerichtet wird. *
 
 Nr. 135
 
-Die versicherte Person darf höchstens so viel Kapitalabfindung beziehen, dass der
-Abzug gemäss Art. 15.3 zusammen mit jenem für die Finanzierung der AHV-Ersatzrente gemäss Art. 28.4 den Maximalbetrag gemäss Art. 16 nicht übersteigt. *
 2
 
+Die versicherte Person darf höchstens so viel Kapitalabfindung beziehen, dass der
+Abzug gemäss Art. 15.3 zusammen mit jenem für die Finanzierung der AHV-Ersatzrente gemäss Art. 28.4 den Maximalbetrag gemäss Art. 16 nicht übersteigt. *
 3
 
 Der Betrag der Kapitalabfindung wird vom Altersguthaben in Abzug gebracht.
+
+4
 
 Das Gesuch ist der LUPK spätestens mit der Anmeldung zum Bezug der Altersrente
 einzureichen. *
@@ -490,14 +495,13 @@ b. * …
 5
 Ist die versicherte Person verheiratet, wird die Kapitalabfindung nur mit der schriftlichen Zustimmung der Ehegattin oder des Ehegatten ausgerichtet. Kann diese nicht eingeholt werden oder wird sie ohne triftigen Grund verweigert, kann das Zivilgericht
 angerufen werden. *
-4
 
 Art. 16
 
 Maximalbetrag zur Verfügung der versicherten Person
-Versicherte können für die Kapitalabfindung gemäss Art. 15 und für die Finanzierung
-der AHV-Ersatzrente gemäss Art. 28.4 zusammen höchstens 100 Prozent ihres für die
-Altersrentenberechnung massgebenden Altersguthabens verwenden. *
+Versicherte können für die Kapitalabfindung gemäss Art. 15 höchstens 100 Prozent ihres für die Altersrentenberechnung massgebenden Altersguthabens verwenden. Bei einer
+teilweisen Kapitalabfindung muss die verbleibende Altersrente mindestens 10 Prozent
+der minimalen, vollen ungekürzten AHV-Altersrente betragen. *
 1
 
 Art. 17
@@ -508,10 +512,10 @@ Vorgaben gekürzt, soweit sie zusammen mit anderen Leistungen gleicher Art und
 Zweckbestimmung sowie weiteren nach Bundesrecht anrechenbaren Einkünften 90 Prozent des mutmasslich entgangenen Verdienstes übersteigen. *
 1
 
-Die Kürzung anderer Leistungen, die bei Erreichen des ordentlichen AHV-Rentenalters
-vorgenommen wird, sowie die Kürzung oder Verweigerung anderer Leistungen aufgrund von schwerem Selbstverschulden werden nicht ausgeglichen. *
 2
 
+Die Kürzung anderer Leistungen, die bei Erreichen des Referenzalters gemäss AHV
+vorgenommen wird, sowie die Kürzung oder Verweigerung anderer Leistungen aufgrund von schwerem Selbstverschulden werden nicht ausgeglichen. *
 3
 
 In Härtefällen kann auf eine Kürzung ganz oder teilweise verzichtet werden.
@@ -558,11 +562,11 @@ Die LUPK kann die Auszahlung des Vorbezugs für Wohneigentumsförderung während
 der Dauer einer Unterdeckung zeitlich und betragsmässig einschränken oder ganz verweigern, wenn der Vorbezug der Rückzahlung von Hypothekardarlehen dient.
 1
 
+2
+
 Solange die LUPK die Altersguthaben zu einem Zinssatz verzinst, der den Mindestzinssatz gemäss Art. 15 Absatz 2 BVG unterschreitet, und solange eine Unterdeckung
 besteht, wird der Mindestbetrag der Freizügigkeitsleistung gemäss Art. 17 FZG gestützt
 auf diesen tieferen Zinssatz berechnet.
-2
-
 3
 
 Die LUPK vollzieht Sanierungsmassnahmen gemäss Art. 48. *
@@ -590,18 +594,18 @@ Prozente der versicherten Besoldung
 16,2 % *
 21,3 % *
 
-Bei Weiterführung der Versicherung gemäss Art. 5a.1 betragen die Altersgutschriften
-11,9 Prozent der versicherten Besoldung ab dem massgebenden Alter 66 bis 70.
-Die Altersgutschriften für den Versicherungsplan Plus2 und Plus3 richten sich nach dem
-Anhang 1.
+Beim Aufschub mit weiterem Aufbau der Altersvorsorge gemäss Art. 25.2bis betragen
+die Altersgutschriften 11,9 Prozent der versicherten Besoldung ab dem massgebenden
+Alter 66 bis 70. Die Altersgutschriften für den Versicherungsplan Plus2 und Plus3 richten sich nach dem Anhang 1.
 
 12
 
 Nr. 135
 
+2
+
 Werden die Beiträge nicht während eines ganzen Kalenderjahres entrichtet, werden die
 Altersgutschriften anteilsmässig gutgeschrieben.
-2
 
 Art. 24
 
@@ -632,10 +636,30 @@ Art. 25
 Anspruch auf Altersrente
 Versicherte haben Anspruch auf eine ganze Altersrente
 a. * nach Vollendung des 60. Lebensjahres, sofern das Arbeitsverhältnis zum Arbeitgeber beendet oder die obligatorische Versicherungspflicht entfallen ist, oder
-b. * spätestens bei Vollendung des 65. Lebensjahres, bei Weiterführung der Versicherung gemäss Art. 5a.1 spätestens bei Vollendung des 70. Lebensjahres.
+b. * spätestens bei Vollendung des 65. Lebensjahres, beim Aufschub gemäss Art. 25.2bis
+spätestens bei Vollendung des 70. Lebensjahres.
 2
 …*
 1
+
+2bis
+
+Versicherte, die nach Vollendung des 65. Lebensjahres aus einem ununterbrochenen
+Arbeitsverhältnis mit dem Arbeitgeber mindestens ein Erwerbseinkommen gemäss Art.
+4.1 erzielen, können auf Verlangen die Altersleistung bis zum Ende des Arbeitsverhältnisses, längstens bis zur Vollendung des 70. Lebensjahres, beitragsfrei aufschieben. Die
+versicherte Person hat die Möglichkeit, während des Aufschubs die Altersvorsorge
+durch Beiträge weiter aufzubauen; in diesem Fall richten sich die Beiträge für die versicherte Person und den Arbeitgeber nach Art. 47.1 und die Altersgutschriften nach Art.
+23.1. *
+3
+
+Möchte eine versicherte Person im beitragsfreien Aufschub die Altersvorsorge durch
+Beiträge weiter aufbauen oder möchte eine versicherte Person, die während des Aufschubs die Altersvorsorge durch Beiträge weiter aufbaut, die Altersleistungen beitragsfrei aufschieben, kann sie dies von der LUPK bis spätestens 30. November schriftlich
+verlangen. Der Wechsel wird mit Wirkung auf den Beginn des nächsten Kalenderjahres
+vollzogen. *
+
+Nr. 135
+
+13
 
 Art. 26
 
@@ -649,6 +673,8 @@ beim Rücktritt anwendbaren Umwandlungssatz.
 Es gelten folgende Umwandlungssätze: *
 Rücktrittsalter (Jahr)
 
+Umwandlungssatz
+
 58 *
 59 *
 60
@@ -657,8 +683,6 @@ Rücktrittsalter (Jahr)
 63
 64
 65
-
-Umwandlungssatz
 
 …
 …
@@ -669,60 +693,65 @@ Umwandlungssatz
 5,08 % *
 5,20 % *
 
-Nr. 135
-
-13
-
 Der anwendbare Umwandlungssatz wird entsprechend dem beim Rücktritt erreichten
 Alter in Jahren und Monaten als linearer Zwischenwert bestimmt.
-Bei Weiterführung der Versicherung gemäss Art. 5a.1 entspricht der anwendbare Umwandlungssatz dem Umwandlungssatz von 5,20 Prozent, erhöht um 0,01 Prozentpunkte
-für jeden Monat, um den der Rücktritt nach Vollendung des 65. Lebensjahres erfolgt.
+Beim Aufschub gemäss Art. 25.2bis entspricht der anwendbare Umwandlungssatz dem
+Umwandlungssatz von 5,20 Prozent, erhöht um 0,01 Prozentpunkte für jeden Monat, um
+den der Rücktritt nach Vollendung des 65. Lebensjahres erfolgt.
 
 Art. 27
 
 Teil-Altersrente
-Versicherte können die Ausrichtung einer Teil-Altersrente verlangen,
-a. * wenn sie das 60. Lebensjahr vollendet haben und
-b. * wenn ihr anrechenbarer Jahresverdienst in einem oder mehreren Schritten um
-mindestens 20 Prozent des Betrages herabgesetzt wurde, der einer vollamtlichen
-Tätigkeit an der Arbeitsstelle der versicherten Person entspricht; die Referenzwerte sind der aktuelle und der höchste anrechenbare Jahresverdienst der versicherten
-Person bei oder nach der Vollendung des 60. Lebensjahres.
+Versicherte können die Altersleistung nach Vollendung des 60. Lebensjahres abgestuft
+in bis zu drei Schritten beziehen. *
+a. * …
+b. * …
 2
-Das Altersguthaben wird im Verhältnis der Referenzwerte gemäss Art. 27.1b geteilt.
-Der eine Teil wird mit dem Umwandlungssatz gemäss Art. 26.2 in eine Teil-Altersrente
-umgewandelt. Der andere Teil ist dem Altersguthaben einer voll erwerbstätigen versicherten Person gleichgestellt.
+Die versicherte Person hat Anspruch auf einen Teilbezug, wenn ihr anrechenbarer
+Jahresverdienst in einem oder mehreren Schritten um mindestens 20 Prozent herabgesetzt wurde. Die Mindestherabsetzung beim ersten Teilbezug wird gemessen am höchsten anrechenbaren Jahresverdienst der versicherten Person bei oder nach der Vollendung
+des 60. Lebensjahres. Die Mindestherabsetzung beim zweiten Teilbezug wird gemessen
+am anrechenbaren Jahresverdienst unmittelbar nach dem ersten Teilbezug. *
 1
 
-Der Anspruch entsteht frühestens ab 1. Januar des laufenden Kalenderjahres der Anmeldung. *
 3
 
-Art. 28
-
-AHV-Ersatzrente bis zum ordentlichen AHV-Rentenalter *
-Versicherte, die eine Altersrente der LUPK beziehen, haben Anspruch auf eine AHVErsatzrente in der Höhe von höchstens 80 Prozent der maximalen, vollen, ungekürzten
-AHV-Altersrente. Die AHV-Ersatzrente wird auf Gesuch hin ab Beginn der Altersrente
-ausgerichtet und bleibt bis zum Erreichen des ordentlichen AHV-Rentenalters unverändert. *
-1
-
-Versicherte, die eine Teil-Altersrente beziehen, haben Anspruch auf eine ihrer AltersRentenberechtigung entsprechende Teil-AHV-Ersatzrente. *
-2
-
-Der Anspruch auf AHV-Ersatzrente erlischt mit dem Tod, spätestens mit dem Erreichen des ordentlichen AHV-Rentenalters. *
-3
-
-Die versicherte Person trägt die Kosten der bezogenen AHV-Ersatzrenten in der Form
-einer dauernden Kürzung der Alters- und der Hinterlassenenleistungen. Die LUPK zieht
-den Barwert der bis zum Erreichen des ordentlichen AHV-Rentenalters auszurichtenden
-AHV-Ersatzrente vom Altersguthaben ab. *
-4
-
-Versicherte dürfen höchstens so viel AHV-Ersatzrente beziehen, dass der Abzug gemäss Art. 28.4 zusammen mit jenem für die Kapitalabfindung gemäss Art. 15.3 den der
-versicherten Person zur Verfügung stehenden Maximalbetrag gemäss Art. 16 nicht übersteigt. *
-5
+Beim ersten Teilbezug wird das Altersguthaben im Verhältnis des aktuellen und des
+höchsten Jahresverdienstes der versicherten Person bei oder nach der Vollendung des
+60. Lebensjahres geteilt. Beim zweiten Teilbezug wird das Altersguthaben im Verhältnis
+des aktuellen und des anrechenbaren Jahresverdienstes der versicherten Person unmittelbar nach dem ersten Teilbezug geteilt. Der eine Teil wird mit dem Umwandlungssatz gemäss Art. 26.2 in eine Teil-Altersrente umgewandelt. Der andere Teil ist dem Altersguthaben einer voll erwerbstätigen versicherten Person gleichgestellt. Fällt der anrechenbare Jahresverdienst unter die massgebende untere Einkommensgrenze nacht Art. 4.1,
+muss die ganze Altersleistung bezogen werden. *
 
 14
 
 Nr. 135
+
+4
+
+Der Anspruch entsteht frühestens ab 1. Januar des laufenden Kalenderjahres der Anmeldung. *
+
+Art. 28
+
+AHV-Ersatzrente bis zum Referenzalter der AHV *
+Versicherte, die eine Altersrente der LUPK beziehen, haben Anspruch auf eine AHVErsatzrente in der Höhe von höchstens 80 Prozent der maximalen, vollen, ungekürzten
+AHV-Altersrente. Die AHV-Ersatzrente wird auf Gesuch hin ab Beginn der Altersrente
+ausgerichtet und bleibt bis zum Erlöschen des Anspruchs unverändert. *
+1
+
+2
+
+Versicherte, die eine Teil-Altersrente beziehen, haben Anspruch auf eine ihrer AltersRentenberechtigung entsprechende Teil-AHV-Ersatzrente. *
+3
+
+Der Anspruch auf AHV-Ersatzrente erlischt mit dem Tod, spätestens mit dem Erreichen des Referenzalters der AHV; massgebend ist das bei Beginn der Altersrente geltende Referenzalter der AHV. *
+4
+
+Die versicherte Person trägt die Kosten der bezogenen AHV-Ersatzrenten in der Form
+einer dauernden Kürzung der Alters- und der Hinterlassenenleistungen. Die LUPK zieht
+den Barwert der bis zum Erreichen des Referenzalters der AHV auszurichtenden AHVErsatzrente vom Altersguthaben ab. *
+5
+
+Versicherte dürfen höchstens so viel AHV-Ersatzrente beziehen, dass der Abzug gemäss Art. 28.4 zusammen mit jenem für die Kapitalabfindung gemäss Art. 15.3 den der
+versicherten Person zur Verfügung stehenden Maximalbetrag gemäss Art. 16 nicht übersteigt. *
 
 Art. 29 * …
 Art. 30
@@ -732,9 +761,10 @@ Versicherte die eine Altersrente beziehen, haben für jedes Kind, das im Falle s
 Todes eine Waisenrente beanspruchen könnte, Anspruch auf eine Alters-Kinderrente.
 1
 
+2
+
 Die Alters-Kinderrente entspricht der BVG-Alters-Kinderrente (Mindestleistungen).
 Beim Bezug einer Teil-Altersrente besteht ein anteilmässiger Anspruch.
-2
 
 2.2.2 Hinterlassenenleistungen
 Art. 31
@@ -745,34 +775,37 @@ a.
 Sie muss beim Tod der versicherten Person für den Unterhalt mindestens eines
 Kindes oder Pflegekindes der versicherten Person oder eines eigenen Kindes oder
 Pflegekindes aufkommen.
+1
+
+Nr. 135
 b.
+
+c.
+2
+
+15
+
 Sie hat beim Tod der versicherten Person das 45. Lebensjahr vollendet, und die
 Ehe hat mindestens fünf Jahre gedauert. Haben die gleichen Personen vor der
 Eheschliessung in einer partnerschaftlichen Lebensgemeinschaft gelebt, wird deren Dauer angerechnet.
-c.
 Sie hat beim Tod der versicherten Person oder spätestens ein Jahr danach Anspruch auf eine Rente der Invalidenversicherung.
-2
+
 …*
-1
+
+3
 
 Die Rente beträgt 70 Prozent
 a.
 der ganzen Invalidenrente, auf welche die versicherte Person Anspruch gehabt
 hätte, oder
-b. * der Altersrente oder Invalidenrente der versicherten Person, bei Weiterführung der
-Versicherung gemäss Art. 5a.1 der Altersrente, auf welche die versicherte Person
-bei ihrem Tod Anspruch gehabt hätte.
+b. * der Altersrente oder Invalidenrente der versicherten Person, beim Aufschub gemäss Art. 25.2bis der Altersrente, auf welche die versicherte Person bei ihrem Tod
+Anspruch gehabt hätte.
 4
 Der Anspruch erlischt mit der Verheiratung oder mit dem Tod der anspruchsberechtigten Person. Diese oder deren Hinterlassene haben der LUPK das Erlöschen des Anspruchs zu melden. Die LUPK kann eigene Abklärungen treffen. Unrechtmässig bezogene Leistungen sind zurückzuerstatten. *
-3
+5
 
 Hat eine verwitwete Person keinen Rentenanspruch gemäss Art. 31.1, wird ihr eine
 einmalige Abfindung in der Höhe von drei Jahresrenten gemäss Art. 31.3 ausgerichtet. *
-5
-
-Nr. 135
-
-15
 
 Art. 32
 
@@ -794,15 +827,23 @@ einer festen und ausschliesslichen Zweierbeziehung mit gemeinsamem Haushalt
 (massgebend ist der gemeinsame amtlich bestätigte Wohnsitz) gelebt und sie hat
 in diesem Fall beim Tod der versicherten Person:
 1. * das 45. Lebensjahr vollendet; oder
-2. * beim Tod der versicherten Person oder spätestens ein Jahr danach Anspruch
+1
+
+16
+
+Nr. 135
+2. *
+
+beim Tod der versicherten Person oder spätestens ein Jahr danach Anspruch
 auf eine Rente der Invalidenversicherung.
+
 f. * …
 Bezieht die versicherte Person bei ihrem Tod nach dem Rentenalter eine Alters- oder Invalidenrente, müssen die Voraussetzungen für eine Lebenspartnerrente gemäss Art. 32.1
 oder eine Abfindung gemäss Art. 32.3 bereits im Zeitpunkt des erstmaligen Anspruchs
 auf eine Alters- oder Invalidenrente, frühestens aber bei Erreichen des Rentenalters, und
 anschliessend ununterbrochen bis zum Tode der versicherten Person erfüllt gewesen
 sein.
-1
+2
 
 Die Rente an den überlebenden Lebenspartner oder die überlebende Lebenspartnerin
 wird während fünf Jahren ausgerichtet oder solange mindestens ein gemeinsames Kind
@@ -810,17 +851,12 @@ einen Anspruch auf eine Waisenrente der LUPK hat. Wird nach Vollendung des 18.
 Lebensjahres der Waise der Anspruch auf eine Waisenrente unterbrochen, weil die Waise nicht in Ausbildung steht, erfolgt für den gleichen Zeitraum ein Unterbruch des Anspruchs auf die Partnerrente. Die Rente endet in jedem Fall bei Verheiratung oder beim
 Tod der anspruchsberechtigten Person. Diese oder deren Hinterlassene haben der LUPK
 das Erlöschen des Anspruchs zu melden. *
-2
-
-16
-
-Nr. 135
+3
 
 Erfüllt der überlebende Lebenspartner oder die überlebende Lebenspartnerin der verstorbenen versicherten Person die Voraussetzungen von Art. 32.1a-d, nicht aber jene
 von Art. 32.1e, und hat er oder sie mit der versicherten Person während der letzten fünf
 Jahre bis zu ihrem Tod ununterbrochen nachweisbar in einer festen und ausschliesslichen Zweierbeziehung mit gemeinsamem Haushalt (massgebend ist der gemeisame amtlich bestätigte Wohnsitz) gelebt, so hat der überlebende Lebenspartner oder die überlebende Lebenspartnerin Anspruch auf eine einmalige Abfindung in der Höhe von drei
 Jahresrenten gemäss Art. 31.3 *
-3
 
 Art. 33
 
@@ -830,14 +866,19 @@ Person gleichgestellt, sofern ihr aus dem Scheidungsurteil ein Anspruch auf eine
 gemäss Art. 124e Abs. 1 oder 126 Abs. 1 ZGB zugesprochen wurde und die Ehe mindestens zehn Jahre gedauert hat. *
 1
 
+2
+
 Die Rente oder die Abfindung der gemäss Art. 33.1 anspruchsberechtigten Person wird
 gekürzt, soweit diese allein oder zusammen mit den Leistungen der übrigen Versicherungen, insbesondere der AHV und der IV, den im Scheidungsurteil zugesprochenen Anspruch übersteigt. Hinterlassenenrenten der AHV werden dabei nur soweit angerechnet, als sie höher sind als ein eigener Anspruch auf eine Invalidenrente der IV oder
 eine Altersrente der AHV. *
-2
+3
 
 Wurde die Rente gemäss Scheidungsurteil zeitlich befristet, wird die Rente gemäss
 Art. 33.1 nur für die entsprechende Dauer zugesprochen. *
-3
+
+Nr. 135
+
+17
 
 Art. 34
 1
@@ -845,35 +886,31 @@ Art. 34
 Waisenrente
 Die Kinder von verstorbenen Versicherten haben Anspruch auf eine Waisenrente.
 
+2
+
 Die Waisenrente beträgt 20 Prozent
 a.
 der ganzen Invalidenrente, auf welche die versicherte Person Anspruch gehabt
 hätte, oder
-b. * der Altersrente oder Invalidenrente der versicherten Person, bei Weiterführung der
-Versicherung gemäss Art. 5a.1 der Altersrente, auf welche die versicherte Person
-bei ihrem Tod Anspruch gehabt hätte.
+b. * der Altersrente oder Invalidenrente der versicherten Person, beim Aufschub gemäss Art. 25.2bis der Altersrente, auf welche die versicherte Person bei ihrem Tod
+Anspruch gehabt hätte.
 3
 Der Anspruch erlischt am Monatsende, nachdem die anspruchsberechtigte Person das
 18. Lebensjahr vollendet hat. Er bleibt längstens bis zur Vollendung des 25. Lebensjahres bestehen, sofern die anspruchsberechtigte Person in Ausbildung steht oder mindestens zu 70 Prozent invalid ist.
-2
-
-Die Pflegekinder der versicherten Person haben den gleichen Anspruch, sofern die versicherte Person für ihren Unterhalt aufkommen musste.
 4
 
-Nr. 135
-
-17
+Die Pflegekinder der versicherten Person haben den gleichen Anspruch, sofern die versicherte Person für ihren Unterhalt aufkommen musste.
 
 Art. 35
 
 Todesfallkapital
-Die LUPK richtet beim Tod von aktiv versicherten Personen und von Personen, die
-eine Invalidenrente beziehen und das Rentenalter noch nicht erreicht haben, ein Todesfallkapital der in Art. 35.3 definierten Höhe aus, wenn folgende Bedingungen gemeinsam erfüllt sind: *
+Die LUPK richtet beim Tod von aktiv versicherten Personen und von Personen, die eine Invalidenrente beziehen und das Rentenalter noch nicht erreicht haben, ein Todesfallkapital der in Art. 35.3 definierten Höhe aus, wenn folgende Bedingungen gemeinsam
+erfüllt sind: *
 a. * Die verstorbene versicherte Person hinterlässt Anspruchsberechtigte im Sinn von
 Art. 35.2.
 b. * Begünstigte Personen gemäss Art. 35.2b müssen von der versicherten Person zu
 Lebzeiten der LUPK schriftlich mitgeteilt werden und die Anspruchsberechtigten
-gemäss Art. 35.2b und c verlangen die Ausrichtung des Todesfallkapitals innert
+gemäss Art. 35.2b, c und d verlangen die Ausrichtung des Todesfallkapitals innert
 sechs Monaten seit dem Tod der versicherten Person.
 c. * …
 2
@@ -890,31 +927,36 @@ worden sind; oder
 aufkommen müssen.
 1. * …
 2. * …
-3. * …
-c. * 3. Prioritätengruppe
-3.1 * Kinder, Eltern und Geschwister der verstorbenen versicherten Person.
-Personen aus einer tieferen Prioritätengruppe haben keinen Anspruch auf das Todesfallkapital, wenn die versicherte Person Anspruchsberechtigte aus einer höheren Prioritätengruppe hinterlässt.
 1
-
-Die Höhe des Todesfallkapitals entspricht einem Prozentsatz des Altersguthabens der
-verstorbenen versicherten Person. Der Prozentsatz beträgt für die 1. und 2. Prioritätengruppe 100 Prozent und für die 3. Prioritätengruppe 50 Prozent. Das Todesfallkapital
-wird um den Barwert aller durch den Tod ausgelösten Renten und Abfindungen gekürzt.
-Im Fall von verstorbenen invaliden Personen wird das Todesfallkapital auf der Basis des
-Betrages des Altersguthabens bei Beginn des Anspruchs auf die Invalidenrente gemäss
-Art. 39.2a berechnet. *
-3
-
-Versicherte können der LUPK schriftlich mitteilen, wie das Todesfallkapital innerhalb
-einer Prioritätengruppe aufzuteilen ist. Fehlen Anordnungen, wird das Todesfallkapital
-innerhalb der Prioritätengruppe gleichmässig aufgeteilt. *
-4
 
 18
 
 Nr. 135
 
-Personen gemäss Art. 35.2b, die bereits eine Witwen- oder Witwerrente oder eine Lebenspartnerrente aus beruflicher Vorsorge beziehen, haben keinen Anspruch auf das Todesfallkapital. *
+3. * …
+3. Prioritätengruppe
+3.1 * Kinder der verstorbenen versicherten Person.
+d. * 4. Prioritätengruppe
+4.1 Eltern und Geschwister der verstorbenen versicherten Person.
+Personen aus einer tieferen Prioritätengruppe haben keinen Anspruch auf das Todesfallkapital, wenn die versicherte Person Anspruchsberechtigte aus einer höheren Prioritätengruppe hinterlässt.
+c. *
+
+3
+
+Die Höhe des Todesfallkapitals entspricht einem Prozentsatz des Altersguthabens der
+verstorbenen versicherten Person. Der Prozentsatz beträgt für die 1., 2. und 3. Prioritätengruppe 100 Prozent und für die 4. Prioritätengruppe 50 Prozent. Das Todesfallkapital
+wird um den Barwert aller durch den Tod ausgelösten Renten und Abfindungen gekürzt.
+Im Fall von verstorbenen invaliden Personen wird das Todesfallkapital auf der Basis des
+Betrages des Altersguthabens bei Beginn des Anspruchs auf die Invalidenrente gemäss
+Art. 39.2a berechnet. *
+4
+
+Versicherte können der LUPK schriftlich mitteilen, wie das Todesfallkapital innerhalb
+einer Prioritätengruppe aufzuteilen ist. Fehlen Anordnungen, wird das Todesfallkapital
+innerhalb der Prioritätengruppe gleichmässig aufgeteilt. *
 5
+
+Personen gemäss Art. 35.2b, die bereits eine Witwen- oder Witwerrente oder eine Lebenspartnerrente aus beruflicher Vorsorge beziehen, haben keinen Anspruch auf das Todesfallkapital. *
 
 Art. 36
 
@@ -930,17 +972,19 @@ Die LUPK kürzt oder verweigert die Hinterlassenenleistungen im gleichen Umfang
 wie die AHV, sofern eine anspruchsberechtigte Person den Tod einer versicherten Person vorsätzlich oder in vorsätzlicher Ausübung eines Verbrechens oder Vergehens herbeigeführt hat.
 1
 
+Nr. 135
+
+19
+
 2.2.3 Invalidenleistungen
 Art. 38
 
 Anspruch auf Invalidenrente
-Versicherte, welche das ordentliche AHV-Rentenalter nicht vollendet haben, haben
-Anspruch auf eine Invalidenrente, wenn sie im Sinne der IV zu mindestens 40 Prozent
-invalid sind. Die Höhe des Anspruchs wird in prozentualen Anteilen an einer ganzen
-Rente festgelegt. *
+Versicherte, welche das Referenzalter der AHV nicht vollendet haben, haben Anspruch
+auf eine Invalidenrente, wenn sie im Sinne der IV zu mindestens 40 Prozent invalid
+sind. Die Höhe des Anspruchs wird in prozentualen Anteilen an einer ganzen Rente festgelegt. *
 a. * Bei einem Invaliditätsgrad im Sinne der IV von 50–69 Prozent entspricht der prozentuale Anteil dem Invaliditätsgrad.
-b. * Bei einem Invaliditätsgrad im Sinne der IV ab 70 Prozent besteht Anspruch auf
-eine ganze Rente.
+b. * Bei einem Invaliditätsgrad im Sinne der IV ab 70 Prozent besteht Anspruch auf eine ganze Rente.
 c. * …
 d. * …
 1bis
@@ -950,46 +994,43 @@ prozentualen Anteile: *
 
 Invaliditätsgrad
 
+Prozentualer Anteil
+
 49 Prozent
-48 Prozent
-47 Prozent
-46 Prozent
-45 Prozent
-44 Prozent
-43 Prozent
-42 Prozent
-41 Prozent
-
-Prozentualer Anteil
-
 47,5 Prozent
+48 Prozent
 45,0 Prozent
+47 Prozent
 42,5 Prozent
+46 Prozent
 40,0 Prozent
+45 Prozent
 37,5 Prozent
+44 Prozent
 35,0 Prozent
+43 Prozent
 32,5 Prozent
+42 Prozent
 30,0 Prozent
+41 Prozent
 27,5 Prozent
-
-Nr. 135
-Invaliditätsgrad
-
-19
-Prozentualer Anteil
-
 40 Prozent
 25,0 Prozent
 2
 Invaliditätsgrad sowie Beginn des Anspruchs richten sich sinngemäss nach den Vorschriften des IVG. Der Anspruch erlischt mit dem Tod der anspruchsberechtigten Person
 oder mit dem Wegfall der Invalidität. Vorbehalten bleibt Art. 26a BVG. *
+3
+
 Der Anspruch auf Invalidenleistungen beginnt mit dem Anspruch auf Rentenleistungen
 der Invalidenversicherung, frühestens mit dem Ende der Lohnzahlung, der Lohnfortzahlung oder der Krankentaggeldzahlung in der Höhe von mindestens 80 Prozent des Lohnes. Die Taggeldversicherung muss vom Arbeitgeber mindestens zur Hälfte finanziert
 worden sein.
-3
+4
 
 Eine einmal festgesetzte Invalidenrente wird nur dann erhöht, herabgesetzt oder aufgehoben, wenn sich der Invaliditätsgrad im Sinne der IV um mindestens fünf Prozentpunkte ändert. *
-4
+
+20
+
+Nr. 135
 
 Art. 39
 
@@ -997,6 +1038,8 @@ Höhe der Invalidenrente
 Die ganze Invalidenrente beträgt 5,20 Prozent des massgebenden Altersguthabens. Die
 Teilinvalidenrente entspricht dem entsprechenden Teilrentenanspruch. *
 1
+
+2
 
 Das massgebende Altersguthaben besteht aus
 a.
@@ -1006,7 +1049,6 @@ und
 c. * einem Zins von 2 Prozent pro Jahr ab dem massgebenden Alter 42 auf den jeweiligen Beträgen gemäss a und b, höchstens für die Zeit zwischen der Entstehung
 des Anspruchs und dem Ende des Monats, in dem die versicherte Person das
 65. Lebensjahr vollendet.
-2
 
 Art. 40
 
@@ -1015,8 +1057,9 @@ Versicherte, die eine Invalidenrente beziehen, haben für jedes Kind, das im Fal
 Todes eine Waisenrente beanspruchen könnte, Anspruch auf eine Invaliden-Kinderrente. *
 1
 
-Die Invaliden-Kinderrente beträgt 20 Prozent der Invalidenrente der versicherten Person. *
 2
+
+Die Invaliden-Kinderrente beträgt 20 Prozent der Invalidenrente der versicherten Person. *
 
 Art. 41
 
@@ -1025,16 +1068,13 @@ Das Altersguthaben der versicherten Person, die eine ganze Invalidenrente bezieh
 wird (für den Fall der Wiedererlangung der Erwerbsfähigkeit) auf der Grundlage der Altersgutschriften und der versicherten Besoldung gemäss Art. 39.2b weitergeführt.
 1
 
-20
-
-Nr. 135
+2
 
 Das Altersguthaben der versicherten Person, die eine Teil-Invalidenrente bezieht, wird
 in zwei Teile geteilt. Der eine Teil des Altersguthabens entspricht anteilsmässig der
 Rentenberechtigung. Er wird wie für eine vollinvalide versicherte Person weitergeführt.
 Der andere Teil ist dem Altersguthaben einer voll erwerbstätigen versicherten Person
 gleichgestellt.
-2
 
 Art. 42
 
@@ -1049,6 +1089,10 @@ c. * ihren Mitwirkungspflichten gemäss Art. 7 IVG nicht nachgekommen ist.
 2
 Die Invaliden-Kinderrenten werden nicht gekürzt.
 1
+
+Nr. 135
+
+21
 
 2.3 Austrittsleistungen
 2.3.1 Freizügigkeitsleistungen
@@ -1068,33 +1112,33 @@ Die Höhe der Freizügigkeitsleistung entspricht dem von einer versicherten Pers
 zum Eintritt des Freizügigkeitsfalles erworbenen Altersguthaben (Art. 15 FZG), mindestens dem Anspruch gemäss Art. 17 FZG und mindestens dem BVG-Altersguthaben.
 1
 
+3
+
 Der Mindestbetrag gemäss Art. 17 FZG entspricht
 a.
 den Eintrittsleistungen der versicherten Person samt Zins,
 b.
 den von der versicherten Person bezahlten Beiträgen für Altersleistungen samt
 Zins, erhöht um einen Zuschlag von 4 Prozent pro Lebensjahr ab dem massgebenden Alter 20, höchstens um 100 Prozent.
-3
-
-Nr. 135
-
-21
-
+4
 Im Fall einer Teilliquidation der LUPK wegen Kündigung eines Anschlussvertrages
 durch einen angeschlossenen Arbeitgeber wird der versicherungstechnische Fehlbetrag
 von der Austrittsleistung anteilmässig abgezogen (Art. 53d Abs. 3 BVG). Der Vorstand
 regelt die Voraussetzungen und das Verfahren in einem speziellen Reglement über die
 Teilliquidation.
-4
+5
 
 Die Freizügigkeitsleistung wird ab dem Austritt der versicherten Person mit dem BVGMindestzinssatz verzinst. Die LUPK entrichtet ab dem 31. Tag, nachdem sie alle notwendigen Angaben zur Überweisung der fälligen Freizügigkeitsleistung erhalten hat,
 den bundesrechtlich vorgeschriebenen Verzugszins. Die Verzugszinspflicht beginnt frühestens 30 Tage nach dem Austritt.
-5
+6
 
 Reduziert eine versicherte Person ihren Beschäftigungsgrad, ohne dass ein Vorsorgefall eintritt, kann sie schriftlich die Übertragung eines Teils der im Zeitpunkt der Lohnreduktion versicherten Freizügigkeitsleistung verlangen. Der Anteil wird entsprechend
 der Lohnreduktion festgesetzt. Er wird weiter in dem Masse reduziert, soweit der wegfallende Lohn nicht bei einer anderen Vorsorgeeinrichtung zusätzlich versichert wird.
 Der überwiesene Teil der Freizügigkeitsleistung wird dem Altersguthaben der versicherten Person belastet. *
-6
+
+22
+
+Nr. 135
 
 Art. 44
 
@@ -1103,12 +1147,14 @@ Die Freizügigkeitsleistung wird der Vorsorgeeinrichtung überwiesen, zu welcher
 anspruchsberechtigte Person übertritt.
 1
 
+2
+
 Ist dies nicht möglich, hat die austretende Person der LUPK mitzuteilen, in welcher
 bundesrechtlich zulässigen Form sie den Vorsorgeschutz erhalten will. Unterbleibt diese
 Mitteilung, überweist die LUPK der Auffangeinrichtung in der Regel sechs Monate,
 spätestens aber zwei Jahre nach dem Freizügigkeitsfall die Freizügigkeitsleistung samt
 Zins.
-2
+3
 
 Versicherte können die Barauszahlung der Freizügigkeitsleistung verlangen, wenn
 a.
@@ -1120,11 +1166,6 @@ sie die Schweiz endgültig verlassen; Art. 25f FZG bleibt vorbehalten.
 Bei verheirateten Versicherten wird die Barauszahlung nur mit schriftlicher Zustimmung
 der Ehegattin oder des Ehegatten ausgerichtet. Kann die Zustimmung nicht eingeholt
 werden oder wird sie ohne triftigen Grund verweigert, kann das Gericht angerufen werden.
-3
-
-22
-
-Nr. 135
 
 2.3.2 Freizügigkeitsähnliche Leistungen und Vorsorgeausgleich
 bei Scheidung *
@@ -1141,15 +1182,20 @@ c. * Zahlung zur Deckung des Vorsorgeausgleichs bei Scheidung.
 Die freizügigkeitsähnlichen Leistungen richten sich nach dem Bundesrecht, insbesondere die Sicherstellung des Vorsorgezwecks, die Rückzahlung und die Besteuerung.
 1
 
+3
+
 Bei einem Vorbezug im Rahmen der Wohneigentumsförderung oder bei der Übertragung von Mitteln infolge Ehescheidung wird das Altersguthaben (und anteilmässig das
 Altersguthaben gemäss BVG) um den überwiesenen Betrag herabgesetzt. Bei der Berechnung des Mindestbetrages gemäss Art. 17 FZG (Art. 43.3a) wird der ausbezahlte
 Betrag wie eine negative Eintrittsleistung behandelt.
-3
+4
 
 Der Vorstand erlässt im Anhang 6 die Bestimmungen zum Vorsorgeausgleich, wenn
 der Vorsorgefall im Zeitpunkt der Scheidung schon eingetreten ist oder während des
 Scheidungsverfahrens eintritt. *
-4
+
+Nr. 135
+
+23
 
 Art. 46
 
@@ -1173,13 +1219,10 @@ Freizügigkeitsleistung, auf die sie im Alter von 50 Jahren Anspruch gehabt hät
 die Hälfte der aktuellen Freizügigkeitsleistung verpfändet oder vorbezogen werden.
 1
 
-Die LUPK vermittelt den Versicherten auf Gesuch eine Zusatzversicherung. Diese soll
-die Differenz zwischen den vollen und den wegen des Vorbezugs verminderten Risikoleistungen der LUPK decken.
 4
 
-Nr. 135
-
-23
+Die LUPK vermittelt den Versicherten auf Gesuch eine Zusatzversicherung. Diese soll
+die Differenz zwischen den vollen und den wegen des Vorbezugs verminderten Risikoleistungen der LUPK decken.
 
 3 Finanzierung
 Art. 47
@@ -1191,13 +1234,6 @@ die Altersleistungen und für einen zu hohen Umwandlungssatz folgende Beiträge 
 
 Massgebendes Alter
 
-18–24
-25–29
-30–34
-35–41
-42–65
-66–70 *
-
 Beiträge
 Beiträge
 Versicher- Versicherte: Risiko
@@ -1208,6 +1244,19 @@ Verwaltung
 
 Beiträge
 Versicherte: Total
+
+Beiträge
+Beiträge
+ArbeitgeArbeitgeber: Risiko ber: Alter
+(0,9%) /
+Verwaltung
+(0,1%) *
+
+18–24
+25–29
+30–34
+35–41
+42–65
 
 0,80 % *
 0,80 % *
@@ -1227,24 +1276,19 @@ Versicherte: Total
 8,90 %
 9,90 %
 
+1,00 % *
+1,00 % *
+1,00 % *
+1,00 % *
+1,00 % *
+
+66–70 *
+
 0,80 %
 
 5,95 %
 
 6,75 %
-
-Beiträge
-Beiträge
-ArbeitgeArbeitgeber: Risiko ber: Alter
-(0,9%) /
-Verwaltung
-(0,1%) *
-
-1,00 % *
-1,00 % *
-1,00 % *
-1,00 % *
-1,00 % *
 
 0,00 %
 5,95 % *
@@ -1278,13 +1322,18 @@ Arbeitgeber: Total
 
 Die Beiträge der Versicherten mit dem Versicherungsplan Plus2 und Plus3 richten sich
 nach Anhang 1.
+
+24
 2
+
+Nr. 135
 
 …*
 
+3
+
 Der Arbeitgeber schuldet der LUPK die gesamten Beiträge. Er zieht den Anteil der
 Versicherten bei der Lohnzahlung ab.
-3
 
 Art. 48
 
@@ -1295,52 +1344,29 @@ seit Beginn der Sanierung am Stichtag ermittelte tiefste Deckungsgrad massgebend
 a. * Bei Deckungsgrad unter 100 Prozent aber nicht tiefer als 95 Prozent entscheidet
 der Vorstand über Sanierungsbeiträge. Werden Sanierungsbeiträge erhoben, dürfen diese total 3 Prozent der versicherten Besoldung nicht übersteigen.
 b. * Bei Deckungsgrad unter 95 Prozent aber nicht tiefer als 90 Prozent setzt der Vorstand Sanierungsbeiträge fest, die total mindestens 3 Prozent und höchstens 6 Prozent der versicherten Besoldung betragen.
-1
-
-24
-
-Nr. 135
-
-c. *
-
-Bei Deckungsgrad unter 90 Prozent setzt der Vorstand Sanierungsbeiträge fest,
+c. * Bei Deckungsgrad unter 90 Prozent setzt der Vorstand Sanierungsbeiträge fest,
 die total mindestens 6 Prozent der versicherten Besoldung betragen und höchstens
 dem maximalen Sanierungsbeitrag gemäss § 63a Abs. 2 des Gesetzes über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 20019 entsprechen.
 2
 Der Stichtag ist der 31. März jeden Jahres. *
+1
+
+3
+
 Die Sanierungsbeiträge werden zu gleichen Teilen von den Arbeitgebern und den aktiven Versicherten getragen. Der Vorstand kann festlegen, dass die aktiven Versicherten
 ihren Anteil ganz oder teilweise in Form einer Minderverzinsung der umhüllenden Altersguthaben leisten. Eine Minderverzinsung der umhüllenden Altersguthaben liegt vor,
 wenn die Verzinsung der umhüllenden Altersguthaben zu einem Zinssatz erfolgt, der
 tiefer als der BVG-Mindestzinssatz ist. Die Minderverzinsung der umhüllenden Altersguthaben findet im Anrechnungsprinzip statt und hat keinen Einfluss auf die Schattenrechnung gemäss Art. 11. Ausgeschlossen ist eine Negativverzinsung der umhüllenden
 Altersguthaben. *
-3
+4
 
 Die vom Vorstand beschlossenen Sanierungsmassnahmen gelten für die Versicherten
 der freiwilligen Risikoversicherung gemäss Art. 6 im gleichen Ausmass wie für die aktiv Versicherten.
-4
-
-Die Sanierungsbeiträge werden jeweils mindestens während eines ganzen Kalenderjahres erhoben.
 5
 
+Die Sanierungsbeiträge werden jeweils mindestens während eines ganzen Kalenderjahres erhoben.
+
 Art. 49 * …
-Art. 50
-
-Eintrittsleistungen
-
-Versicherte sind verpflichtet, der LUPK die Freizügigkeitsleistungen anderer Vorsorgeeinrichtungen zu übertragen.
-1
-
-Versicherte können der LUPK jederzeit freiwillige Eintrittsleistungen erbringen. Zahlungen mit Wirkung auf ein abgeschlossenes Rechnungsjahr sind nicht zulässig.
-2
-
-Die Risikoleistungen werden ohne Berücksichtigung der freiwilligen Eintrittsleistungen berechnet, wenn die Arbeitsunfähigkeit, deren Ursache zur Invalidität oder zum Tod
-geführt hat, vor der Bezahlung der freiwilligen Eintrittsleistungen entstanden ist. Die
-LUPK erstattet den Anspruchsberechtigten die freiwilligen Eintrittsleistungen in diesem
-Fall zurück.
-3
-
-Wurden freiwillige Eintrittsleistungen erbracht, dürfen die daraus resultierenden Leistungen während der folgenden drei Jahre nicht in Kapitalform aus der Vorsorge zurückgezogen werden. *
-4
 
 9
 
@@ -1350,6 +1376,26 @@ Nr. 135
 
 25
 
+Art. 50
+
+Eintrittsleistungen
+Versicherte sind verpflichtet, der LUPK die Freizügigkeitsleistungen anderer Vorsorgeeinrichtungen zu übertragen.
+1
+
+2
+
+Versicherte können der LUPK jederzeit freiwillige Eintrittsleistungen erbringen. Zahlungen mit Wirkung auf ein abgeschlossenes Rechnungsjahr sind nicht zulässig.
+3
+
+Die Risikoleistungen werden ohne Berücksichtigung der freiwilligen Eintrittsleistungen berechnet, wenn die Arbeitsunfähigkeit, deren Ursache zur Invalidität oder zum Tod
+geführt hat, vor der Bezahlung der freiwilligen Eintrittsleistungen entstanden ist. Die
+LUPK erstattet den Anspruchsberechtigten die freiwilligen Eintrittsleistungen in diesem
+Fall zurück.
+4
+
+Wurden freiwillige Eintrittsleistungen erbracht, dürfen die daraus resultierenden Leistungen während der folgenden drei Jahre nicht in Kapitalform aus der Vorsorge zurückgezogen werden. *
+5
+
 Der Arbeitgeber kann sich an den Kosten der freiwilligen Eintrittsleistung beteiligen.
 In einer Vereinbarung zwischen dem Arbeitgeber und der versicherten Person kann bei
 der Berechnung der Austrittsleistung ein Abzug höchstens im Umfang gemäss Art. 7
@@ -1357,10 +1403,10 @@ FZG geregelt werden. Der nicht verbrauchte Teil der Arbeitgeberbeteiligung wird 
 Arbeitgeberbeitragsreservekonto des entsprechenden Arbeitgebers gutgeschrieben. Die
 Vereinbarung ist vom Arbeitgeber schriftlich mitzuteilen. Fehlt eine solche, wird kein
 Abzug vorgenommen. *
-5
 
 Art. 51
 1
+2
 
 Höhe der freiwilligen Eintrittsleistungen
 Die LUPK kann für freiwillige Eintrittsleistungen einen Mindestbetrag festlegen.
@@ -1383,7 +1429,15 @@ Eintrittsleistungen erst erbracht werden, wenn die Vorbezüge zurückbezahlt sin
 Rückzahlung des Vorbezugs gemäss Art. 30d Absatz 3a BVG nicht mehr zulässig, kann
 die versicherte Person freiwillige Eintrittsleistungen erbringen. Die freiwilligen Eintrittsleistungen dürfen höchstens den um den Vorbezug verminderten Betrag gemäss Art.
 51.2 erreichen. *
-2
+
+26
+
+Nr. 135
+
+4
+
+Wurde das Altersguthaben der versicherten Person im Rahmen eines Vorsorgeausgleichs bei Scheidung geteilt, dürfen freiwillige Eintrittsleistungen erst erbracht werden,
+wenn der Wiedereinkauf nach Scheidung gemäss Art. 22d FZG vollständig erfolgt ist. *
 
 Art. 52
 
@@ -1400,8 +1454,8 @@ a.
 die Versicherung endet,
 b.
 Versicherte eine ganze Alters- oder eine ganze Invalidenrente beziehen,
-c. * Versicherte das 65. Lebensjahr, bei Weiterführung der Versicherung gemäss
-Art. 5a.1 längstens das 70. Lebensjahr vollendet haben.
+c. * Versicherte das 65. Lebensjahr, beim Aufschub gemäss Art. 25.2bis längstens das
+70. Lebensjahr vollendet haben.
 1
 
 Art. 53
@@ -1410,15 +1464,12 @@ Art. 53
 Kosten der Verwaltung
 Die LUPK trägt die Kosten der Verwaltung.
 
-Die Vorstandsmitglieder haben für ihre Tätigkeit Anspruch auf eine angemessene Vergütung.
 2
 
-26
-
-Nr. 135
+Die Vorstandsmitglieder haben für ihre Tätigkeit Anspruch auf eine angemessene Vergütung.
+3
 
 Die LUPK kann für ausserordentliche Aufwendungen, die von einer versicherten Person oder von einem Arbeitgeber verursacht wurden, Gebühren nach dem Gebührengesetz10 erheben.
-3
 
 4 Organisation
 4.1 Vorstand
@@ -1430,59 +1481,63 @@ sorgt für die Erfüllung der gesetzlichen Aufgaben. Er bestimmt die strategisch
 und Grundsätze der LUPK sowie die Mittel zu deren Erfüllung. Er sorgt für die finanzielle Stabilität der LUPK und überwacht die Geschäftsführung.
 1
 
+2
+
 Der Vorstand nimmt insbesondere folgende Aufgaben wahr:
 a.
 Festlegung des Finanzierungssystems,
 b.
 Festlegung von Leistungszielen und Vorsorgeplänen sowie der Grundsätze für die
 Verwendung der freien Mittel,
-c.
-Erlass und Änderung von Reglementen und Weisungen,
-d.
-Erstellung und Genehmigung der Jahresrechnung,
-e.
-Festlegung der Zinssätze und der übrigen technischen Grundlagen,
-f.
-Festlegung der Organisation,
-g.
-Ausgestaltung des Rechnungswesens,
-h.
-Bestimmung des Versichertenkreises und Sicherstellung ihrer Information,
-i.
-Sicherstellung der Erstausbildung und Weiterbildung der Arbeitnehmer- und
-Arbeitgebervertretungen,
-j.
-Ernennung und Abberufung der mit der Geschäftsführung betrauten Personen,
-k.
-Wahl und Abberufung des Experten oder der Expertin für berufliche Vorsorge
-und der Revisionsstelle,
-l.
-Entscheid über die ganze oder teilweise Rückdeckung der LUPK und über den allfälligen Rückversicherer,
-m. Festlegung der Ziele und Grundsätze der Vermögensverwaltung sowie der Durchführung und Überwachung des Anlageprozesses,
-n.
-periodische Überprüfung der mittel- und langfristigen Übereinstimmung zwischen
-der Anlage des Vermögens und den Verpflichtungen,
-o.
-Festlegung der Voraussetzungen für den Rückkauf von Leistungen,
-p.
-Abschluss von Verträgen über den Anschluss von Arbeitgebern an die LUPK,
-q.
-Entscheid über die Anpassung der Renten an die Preisentwicklung.
-2
-
 10
 
 SRL Nr. 680
 
 Nr. 135
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+l.
+m.
+n.
+o.
+p.
+q.
 
 27
+
+Erlass und Änderung von Reglementen und Weisungen,
+Erstellung und Genehmigung der Jahresrechnung,
+Festlegung der Zinssätze und der übrigen technischen Grundlagen,
+Festlegung der Organisation,
+Ausgestaltung des Rechnungswesens,
+Bestimmung des Versichertenkreises und Sicherstellung ihrer Information,
+Sicherstellung der Erstausbildung und Weiterbildung der Arbeitnehmer- und
+Arbeitgebervertretungen,
+Ernennung und Abberufung der mit der Geschäftsführung betrauten Personen,
+Wahl und Abberufung des Experten oder der Expertin für berufliche Vorsorge
+und der Revisionsstelle,
+Entscheid über die ganze oder teilweise Rückdeckung der LUPK und über den allfälligen Rückversicherer,
+Festlegung der Ziele und Grundsätze der Vermögensverwaltung sowie der Durchführung und Überwachung des Anlageprozesses,
+periodische Überprüfung der mittel- und langfristigen Übereinstimmung zwischen
+der Anlage des Vermögens und den Verpflichtungen,
+Festlegung der Voraussetzungen für den Rückkauf von Leistungen,
+Abschluss von Verträgen über den Anschluss von Arbeitgebern an die LUPK,
+Entscheid über die Anpassung der Renten an die Preisentwicklung.
 
 Art. 55
 1
 
 Zusammensetzung
 Der Vorstand besteht aus zwölf Personen.
+
+2
 
 Sechs Mitglieder werden nach Massgabe des Wahlreglements als Arbeitnehmervertretung gewählt. *
 a. * …
@@ -1492,11 +1547,10 @@ d. * …
 3
 Sechs Personen werden vom Regierungsrat als Arbeitgebervertretung bestimmt. Die
 Gemeinden und die angeschlossenen Arbeitgeber sollen im Vorstand angemessen vertreten sein.
-2
+4
 
 Der Vorstand wählt das Präsidium und das Vizepräsidium für eine Amtsdauer von vier
 Jahren abwechslungsweise aus der Arbeitgeber- und der Arbeitnehmervertretung.
-4
 
 Art. 56
 1
@@ -1506,6 +1560,10 @@ Wahlen und Beschlüsse
 Wahlen und Beschlüsse erfolgen mit dem absoluten Mehr der Stimmenden.
 Bei Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
 
+28
+
+Nr. 135
+
 Art. 57
 
 Vorstandsausschuss *
@@ -1513,9 +1571,10 @@ Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräside
 zwei weitere Mitglieder, die vom Vorstand gewählt werden, bilden den paritätisch besetzten Vorstandsausschuss. *
 1
 
+2
+
 Der Vorstand umschreibt die Aufgaben des Vorstandsausschusses in einem Reglement
 oder weist sie im Einzelfall zu. *
-2
 
 4.2 Verwaltung
 Art. 58
@@ -1525,15 +1584,12 @@ Der Vorstand wählt den Geschäftsführer oder die Geschäftsführerin sowie die
 Mitglieder der Geschäftsleitung.
 1
 
+2
+
 Der Geschäftsführer oder die Geschäftsführerin leitet die LUPK nach den Weisungen
 des Vorstandes. Er oder sie vertritt die LUPK nach aussen und trifft alle Entscheidungen, welche nicht in die Zuständigkeit des Vorstandes fallen. Der Geschäftsführer oder
 die Geschäftsführerin nimmt an den Sitzungen des Vorstandes und des Ausschusses mit
 beratender Stimme teil. Er oder sie erlässt die Kassenbeschlüsse.
-2
-
-28
-
-Nr. 135
 
 4.3 Versammlung der Versicherten
 Art. 59
@@ -1555,8 +1611,13 @@ Die Versammlung der Versicherten wird einberufen für Wahlen und bei Änderungen
 des Reglements gemäss Art. 59b.
 1
 
-Die Versammlung der Versicherten findet auf Beschluss des Vorstandes oder auf Verlangen von 5 Prozent der Versicherten statt.
 2
+
+Die Versammlung der Versicherten findet auf Beschluss des Vorstandes oder auf Verlangen von 5 Prozent der Versicherten statt.
+
+Nr. 135
+
+29
 
 Art. 61
 
@@ -1564,12 +1625,13 @@ Einberufung und Durchführung
 Die Versammlung der Versicherten wird durch den Vorstand einberufen. Die Einladungen werden den Versicherten spätestens 20 Tage vor der Durchführung der Versammlung zugestellt. Ist eine Stellungnahme zu einer Änderung dieses Reglements vorgesehen, sind die Versicherten angemessen zu informieren.
 1
 
-Die Präsidentin oder der Präsident des Vorstandes leitet in der Regel die Versammlung.
 2
+
+Die Präsidentin oder der Präsident des Vorstandes leitet in der Regel die Versammlung.
+3
 
 Beschlüsse bedürfen des absoluten Mehrs der Stimmen. Bei Wahlen gemäss Art. 55.2
 gelten die Bestimmungen des Wahlreglements. *
-3
 
 4.4 Organisationsrechtliche Stellung, Aufsicht, Kontrolle
 Art. 62
@@ -1578,13 +1640,10 @@ Art. 62
 Organisationsrechtliche Stellung
 Die LUPK ist eine selbständige, registrierte Vorsorgeeinrichtung im Sinne des BVG.
 
-Die LUPK ist eine öffentlich-rechtliche Anstalt des Kantons Luzern mit eigener
-Rechtspersönlichkeit. Ihr Sitz ist Luzern.
 2
 
-Nr. 135
-
-29
+Die LUPK ist eine öffentlich-rechtliche Anstalt des Kantons Luzern mit eigener
+Rechtspersönlichkeit. Ihr Sitz ist Luzern.
 
 Art. 63
 
@@ -1616,11 +1675,19 @@ Haftung der mit der Verwaltung, Geschäftsführung und Kontrolle betrauten
 Personen
 1
 Die Haftung der mit der Verwaltung, Geschäftsführung und Kontrolle betrauten Personen für Schäden, die sie der LUPK verursacht haben, richtet sich nach Art. 52 BVG.
+11
+
+SRL Nr. 200a
+
+30
+
+Nr. 135
+
+2
+
 Die Haftung der mit der Verwaltung und Geschäftsführung betrauten Personen für
 Schäden, die sie den Anspruchsberechtigten und Dritten verursacht haben, richtet sich
 nach dem Haftungsgesetz vom 13. September 198812. Dieses regelt auch den Rückgriff.
-2
-
 3
 
 Die Haftung der Revisionsstelle richtet sich nach Art. 52 Absatz 4 BVG.
@@ -1641,18 +1708,6 @@ Die LUPK erlässt über die Feststellung, Begründung, Änderung oder Aufhebung 
 Rechten und Pflichten schriftliche, begründete Beschlüsse.
 1
 
-11
-12
-13
-
-SRL Nr. 200a
-SRL Nr. 23
-SRL Nr. 40
-
-30
-
-Nr. 135
-
 Art. 69
 
 Streitigkeiten und Verantwortlichkeitsansprüche *
@@ -1661,9 +1716,10 @@ LUPK, Arbeitgebern und Anspruchsberechtigten aus beruflicher Vorsorge als Klagei
 BVG. *
 1
 
+2
+
 Vor der Einreichung der Klage soll die klagende Person der LUPK die Klagebegehren
 und die Gründe schriftlich mitteilen. Die LUPK nimmt innert 30 Tagen zu den Klagebegehren Stellung.
-2
 
 6 Übergangs- und Schlussbestimmungen
 Art. 70
@@ -1675,6 +1731,18 @@ Die im Anhang 3 wiedergegebenen §§ 65 bis 67 und 70 bis 72c der Verordnung üb
 die Luzerner Pensionskasse vom 11. Mai 199914, in Kraft bis 31. Dezember 2013, finden
 so lange unverändert Anwendung, wie Versicherte der LUPK noch Ansprüche daraus
 ableiten können.
+
+12
+13
+14
+
+SRL Nr. 23
+SRL Nr. 40
+SRL Nr. 131
+
+Nr. 135
+
+31
 
 Art. 70a *
 
@@ -1692,20 +1760,13 @@ Für aktive Versicherte in dem Masse, soweit ihre AHV-Ersatzrente zwischen dem
 2
 Verlangt eine versicherte Person eine AHV-Ersatzrente gemäss Art. 28, werden bei
 den Kosten gemäss Art. 28.4 die gemäss Art. 70a.1 vom Arbeitgeber finanzierten Leistungen angerechnet.
+3
+
 Die Kosten der durch die Arbeitgeber finanzierten AHV-Ersatzrenten werden in Form
 eines jährlichen Beitrags von 0,7 Prozent der versicherten Besoldungen finanziert. Die
 LUPK führt über die Finanzierung der AHV-Ersatzrenten eine Sonderrechnung. Die
 Beitragspflicht endet ab Beginn des Folgejahres, in dem die Kosten der AHV-Ersatzrenten finanziert sind. Ein allfälliger Überschuss wird als Arbeitgeberleistung auf die
 Sonderrechnung gemäss Art. 70b.7 übertragen.
-3
-
-14
-
-SRL Nr. 131
-
-Nr. 135
-
-31
 
 Art. 70b *
 
@@ -1715,50 +1776,51 @@ Zur teilweisen Kompensation der Herabsetzung des Umwandlungssatzes gemäss
 Art. 26.2 per 1. Januar 2019 berechnet die LUPK für die aktiven Versicherten mit Jahrgang 1954 und jünger, welche am 31. Dezember 2018 und am 1. Januar 2019 bei der
 LUPK versichert sind, auf dem anrechenbaren Altersguthaben gemäss Art. 70b.2 einen
 Ausgleichsbetrag in der Höhe von 6 Prozent.
+2
+
 Das anrechenbare Altersguthaben entspricht dem Altersguthaben per 31. Dezember
 2018, reduziert um die ab 1. Januar 2018 eingebrachten freiwilligen Eintrittsleistungen
 gemäss Art. 50 und 51, Rückzahlungen von Vorbezügen zur Finanzierung von Wohneigentum gemäss Art. 46 sowie Wiedereinkäufe als Folge einer Scheidung gemäss Art.
 22d FZG.
-2
+3
 
 Dem Altersguthaben der aktiven Versicherten wird ab 1. Januar 2019 monatlich 1/84
 des Ausgleichsbetrages gemäss Art. 70b.1 als Ausgleichsgutschrift gutgeschrieben. Diese erfolgt nur für Monate, in denen ordentliche Beiträge im Rahmen der obligatorischen
 Versicherungspflicht gemäss Art. 4 geleistet werden. Der Anspruch auf die monatlichen
 Ausgleichsgutschriften erlischt spätestens am 31. Dezember 2025. Die Ausgleichsgutschriften des laufenden Jahres werden nach den gleichen Grundsätzen verzinst wie die
 ordentlichen Altersgutschriften gemäss Art. 23.1.
-3
+
+32
+
+Nr. 135
+
+4
 
 Tritt vor dem 31. Dezember 2025 der Vorsorgefall ein, so werden die ab diesem Zeitpunkt noch fehlenden Ausgleichsgutschriften ohne Zins zum Altersguthaben dazugezählt. Bei Teilpensionierungen oder Teilinvalidität erfolgt dies entsprechend der Rentenberechtigung. Bei der Berechnung der Invalidenrente werden die noch fehlenden Ausgleichsgutschriften ohne Zins zum massgebenden Altersguthaben gemäss Art. 39.2 dazugezählt.
-4
+5
 
 Bei einem Austritt aus der LUPK vor dem 31. Dezember 2025 erlischt der Anspruch
 auf die ab dem Zeitpunkt des Austritts noch fehlenden Ausgleichsgutschriften.
-5
+6
 
 Die maximal mögliche freiwillige Eintrittsleistung gemäss Art. 51 wird um die nach
 dem Stichtag noch fehlenden Ausgleichsgutschriften reduziert.
-6
+7
 
 Die Kosten der Ausgleichsgutschriften gemäss Art. 70b.3 und 70b.4 werden durch die
 Arbeitgeber ab 1. Januar 2019 in Form eines jährlichen Beitrages von 1,5 Prozent der
 versicherten Besoldungen finanziert. Die LUPK führt über die Kosten und die Finanzierung der Ausgleichsgutschriften samt Zinsen eine Sonderrechnung. Der Zinssatz entspricht jeweils demjenigen auf den Altersguthaben. Die Beitragspflicht endet ab Beginn
 des Folgejahres, in dem die Kosten der Ausgleichsgutschriften finanziert sind. Die
 LUPK informiert über die Sonderrechnung im Anhang zur Jahresrechnung.
-7
+8
 
 Arbeitgeber, die sich nach dem 31. Dezember 2018 der LUPK anschliessen, sind von
 der Beitragspflicht gemäss Art. 70b.7 befreit. Bei einem Wechsel einer versicherten Person zu einem solchen Arbeitgeber erlischt der Anspruch auf die noch fehlenden Ausgleichsgutschriften analog zu Art. 70b.5.
-8
-
-32
-
-Nr. 135
+9
 
 Für Versicherte mit Jahrgang 1954 bis 1960, welche seit dem 31. Dezember 2018 bis
 zur Pensionierung ununterbrochen bei der LUPK versichert sind, gilt bei einer Pensionierung nach dem 1. Januar 2019 für die Berechnung der Altersrente mindestens der
 Umwandlungssatz gemäss folgender Tabelle:
-9
-
 Geburts1960
 jahr/Monat
 
@@ -1775,47 +1837,133 @@ jahr/Monat
 1954
 
 12
-4,811 % 4,953 % 5,094 % 5,236 % 5,377 % 5,519 % 5,660 %
 11
-4,823 % 4,965 % 5,106 % 5,248 % 5,389 % 5,531 % 5,672 %
 10
-4,835 % 4,976 % 5,118 % 5,259 % 5,401 % 5,542 % 5,684 %
 9
-4,847 % 4,988 % 5,130 % 5,271 % 5,413 % 5,554 % 5,696 %
 8
-4,858 % 5,000 % 5,142 % 5,283 % 5,425 % 5,566 % 5,708 %
 7
-4,870 % 5,012 % 5,153 % 5,295 % 5,436 % 5,578 % 5,719 %
 6
-4,882 % 5,024 % 5,165 % 5,307 % 5,448 % 5,590 % 5,731 %
 5
-4,894 % 5,035 % 5,177 % 5,318 % 5,460 % 5,601 % 5,743 %
 4
-4,906 % 5,047 % 5,189 % 5,330 % 5,472 % 5,613 % 5,755 %
 3
-4,917 % 5,059 % 5,200 % 5,342 % 5,483 % 5,625 % 5,767 %
 2
-4,929 % 5,071 % 5,212 % 5,354 % 5,495 % 5,637 % 5,778 %
 1
-4,941 % 5,083 % 5,224 % 5,366 % 5,507 % 5,649 % 5,790 %
+
+4,953 %
+4,965 %
+4,976 %
+4,988 %
+5,000 %
+5,012 %
+5,024 %
+5,035 %
+5,047 %
+5,059 %
+5,071 %
+5,083 %
+
+5,094 %
+5,106 %
+5,118 %
+5,130 %
+5,142 %
+5,153 %
+5,165 %
+5,177 %
+5,189 %
+5,200 %
+5,212 %
+5,224 %
+
+5,236 %
+5,248 %
+5,259 %
+5,271 %
+5,283 %
+5,295 %
+5,307 %
+5,318 %
+5,330 %
+5,342 %
+5,354 %
+5,366 %
+
+5,377 %
+5,389 %
+5,401 %
+5,413 %
+5,425 %
+5,436 %
+5,448 %
+5,460 %
+5,472 %
+5,483 %
+5,495 %
+5,507 %
+
+5,519 %
+5,531 %
+5,542 %
+5,554 %
+5,566 %
+5,578 %
+5,590 %
+5,601 %
+5,613 %
+5,625 %
+5,637 %
+5,649 %
+
+5,660 %
+5,672 %
+5,684 %
+5,696 %
+5,708 %
+5,719 %
+5,731 %
+5,743 %
+5,755 %
+5,767 %
+5,778 %
+5,790 %
+
+4,811 %
+4,823 %
+4,835 %
+4,847 %
+4,858 %
+4,870 %
+4,882 %
+4,894 %
+4,906 %
+4,917 %
+4,929 %
+4,941 %
+
+Nr. 135
+
+33
+
 10
+
 Der Anspruch gemäss Art. 25.1 und 27.1 besteht für Versicherte mit Jahrgang 1963
 bis 1959, welche seit dem 31. Dezember 2018 bis zur Pensionierung ununterbrochen bei
 der LUPK versichert sind, bereits nach Vollendung des 58. Lebensjahres. Der anwendbare Umwandlungssatz entspricht dem Umwandlungssatz von 4,6 Prozent, reduziert um
 0,01 Prozentpunkte für jeden Monat, um den der Rücktritt vor Vollendung des 60.
 Lebensjahres erfolgt.
+11
+
 Die Höhe der Invalidenrente entspricht mindestens der Altersrente im Zeitpunkt des
 Anspruchsbeginns.
-11
+12
 
 Für Versicherte mit Jahrgang 1953 und älter, welche seit dem 31. Dezember 2018 bis
 zur Pensionierung ununterbrochen bei der LUPK versichert sind, gilt bei der Berechnung der Altersrente der Umwandlungssatz, welcher aufgrund des Alters bei einem
 theoretischen Rücktritt per 31. Dezember 2018 anwendbar gewesen wäre. Für diese Versicherten gilt die Möglichkeit zur Weiterversicherung nach Erreichen des Rentenalters
 gemäss Art. 5a nicht.
-12
+13
 
 Die Ansprüche auf Versicherungsleistungen, die bis und mit 1. Januar 2019 entstanden sind, richten sich nach bisherigem Recht.
-13
 
 Art. 70c *
 
@@ -1824,26 +1972,26 @@ vom 12. Dezember 2013 per 1. Januar 2021
 1
 Die Ansprüche auf Versicherungsleistungen, die bis und mit 1. Januar 2021 entstanden
 sind, richten sich nach bisherigem Recht.
-
-Nr. 135
-
-33
+2
 
 Zur Partnerrente gemäss Art. 32: Das neue Recht findet keine Anwendung beim Tod
 von Personen, deren Anspruch auf eine ganze Alters- oder Invalidenrente bis zum 1. Januar 2021 entstanden ist. Beim Tod von Personen, welche eine Teilrente mit Anspruchsbeginn bis zum 1. Januar 2021 beziehen, wird das neue Recht nur auf Rententeilen angewendet, deren Anspruch nach dem 1. Januar 2021 entstanden ist.
-2
+3
 
 Zur Partnerrente gemäss Art. 32 in der bis zum 31. Dezember 2020 gültig gewesenen
 Fassung: Art. 32 in der bisherigen Fassung findet Anwendung beim Tod von Personen,
 deren Anspruch auf eine ganze Alters- oder Invalidenrente bis zum 1. Januar 2021 entstanden ist. Beim Tod von Personen, welche eine Teilrente mit Anspruchsbeginn bis
 zum 1. Januar 2021 beziehen, wird das bisherige Recht nur auf diesem Rententeil angewendet.
-3
+4
 
 Zum Todesfallkapital gemäss Art. 35: Das neue Recht findet keine Anwendung beim
 Tod von Personen, deren Anspruch auf eine ganze Invalidenrente bis zum 1. Januar
 2021 entstanden ist. Beim Tod von Personen, welche eine Teilrente mit Anspruchsbeginn bis zum 1. Januar 2021 beziehen, wird das neue Recht nur auf dem aktiven Teil des
 Altersguthabens angewendet.
-4
+
+34
+
+Nr. 135
 
 Art. 70d *
 
@@ -1865,19 +2013,25 @@ entstanden ist und die per 1. Januar 2022 das 30. Lebensjahr noch nicht vollende
 wird der Rentenanspruch nach Art. 38.1 spätestens per 1. Januar 2032 angewendet. Falls
 der Rentenbetrag im Vergleich zum bisherigen Betrag sinkt, wird der versicherten Person der bisherige Betrag so lange ausgerichtet, bis sich der Invaliditätsgrad nach Art.
 38.4 verändert.
-Während der provisorischen Weiterversicherung nach Art. 26a BVG wird die Anwendung von Art. 38.1 aufgeschoben.
 3
+
+Während der provisorischen Weiterversicherung nach Art. 26a BVG wird die Anwendung von Art. 38.1 aufgeschoben.
+4
 
 Für Versicherte, deren Rentenanspruch auf eine Invalidenrente vor dem 1. Januar 2022
 entstanden ist und die per 1. Januar 2022 das 55. Lebensjahr vollendet haben, gilt das
 bisherige Recht.
-4
 
-34
+Art. 70e *
+
+Übergangsbestimmungen zur Änderung von Art. 1.1c des
+LUPK-Reglements vom 13. Dezember 2023 per 1. Januar 2024
+1
+Die am 31. Dezember 2023 bestehenden angeschlossenen Arbeitgeber dürfen nach
+dem 31. Dezember 2023 weiterhin der Kasse angeschlossen bleiben, auch wenn sie die
+Anforderungen nach Art. 1.1c nicht erfüllen.
 
 Art. 71
-
-Nr. 135
 
 Schlussbestimmungen
 Dieses Reglement wird vom Vorstand der Luzerner Pensionskasse gestützt auf § 63
@@ -1895,20 +2049,29 @@ Nr. 135
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Art. 1 Abs. 1, c.
+Art. 1 Abs. 1, c., 1.
+Art. 1 Abs. 1, c., 2.
+Art. 1 Abs. 1, c., 3.
 Art. 1 Abs. 1, m.
 Art. 1 Abs. 1, o.
 Art. 1 Abs. 1, r.
 Art. 1 Abs. 1, s.
 Art. 1 Abs. 1, t.
+Art. 2 Abs. 3
+Art. 2 Abs. 4
+Art. 5a
 Art. 5a
 Art. 6 Abs. 3, b.
 Art. 6a
 Art. 8 Abs. 1
 Art. 8 Abs. 3
+Art. 8 Abs. 5
 Art. 8 Abs. 7
 Art. 9 Abs. 2
 Art. 9 Abs. 3
 Art. 10 Abs. 1
+Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 3
@@ -1922,10 +2085,13 @@ Art. 15 Abs. 4, b.
 Art. 15 Abs. 5
 Art. 16 Abs. 1
 Art. 16 Abs. 1
+Art. 16 Abs. 1
 Art. 17
 Art. 17 Abs. 1
 Art. 17 Abs. 2
+Art. 17 Abs. 2
 Art. 22 Abs. 3
+Art. 23 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 1, Tabelle,
 "25–29" / "Prozente der
@@ -1942,36 +2108,33 @@ versicherten Besoldung"
 Art. 24 Abs. 1
 Art. 24 Abs. 1, b.
 Art. 24 Abs. 1, c.
-Art. 24 Abs. 1, d.
-Art. 24 Abs. 1, e.
-Art. 24 Abs. 1, f.
-Art. 24 Abs. 2
-Art. 25 Abs. 1, a.
-Art. 25 Abs. 1, b.
-Art. 25 Abs. 2
-Art. 26 Abs. 2
-Art. 26 Abs. 2, Tabelle,
-"58"
-Art. 26 Abs. 2, Tabelle,
-"59"
 
 Beschlussdatum
 12.12.2013
+13.12.2023
+13.12.2023
+13.12.2023
+13.12.2023
 30.01.2018
 30.01.2018
 30.01.2018
 30.01.2018
 30.01.2018
+13.12.2023
+13.12.2023
 30.01.2018
+06.09.2023
 02.09.2020
 02.09.2020
 30.01.2018
 11.11.2021
+06.09.2023
 30.01.2018
 30.01.2018
 30.01.2018
 11.11.2021
 02.09.2020
+06.09.2023
 30.01.2018
 30.01.2018
 30.01.2018
@@ -1984,30 +2147,42 @@ Beschlussdatum
 30.01.2018
 30.01.2018
 02.09.2020
+06.09.2023
 30.01.2018
 30.01.2018
 30.01.2018
+06.09.2023
 30.01.2018
 30.01.2018
+06.09.2023
 30.01.2018
 
 Inkrafttreten
 01.01.2014
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2024
+01.01.2024
 01.01.2019
+01.01.2024
 01.01.2021
 01.01.2021
 01.01.2019
 01.01.2022
+01.01.2024
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2022
 01.01.2021
+01.01.2024
 01.01.2019
 01.01.2019
 01.01.2019
@@ -2020,26 +2195,38 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2021
+01.01.2024
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2024
 01.01.2019
 01.01.2019
+01.01.2024
 01.01.2019
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2053,6 +2240,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2062,24 +2250,35 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 Fundstelle G
 G 2013 648
+G 2023-103
+G 2023-103
+G 2023-103
+G 2023-103
 G 2018-058
 G 2018-058
 G 2018-058
 G 2018-058
 G 2018-058
+G 2023-103
+G 2023-103
 G 2018-058
+G 2023-082
 G 2020-079
 G 2020-079
 G 2018-058
 G 2021-083
+G 2023-082
 G 2018-058
 G 2018-058
 G 2018-058
 G 2021-083
 G 2020-079
+G 2023-082
 G 2018-058
 G 2018-058
 G 2018-058
@@ -2092,19 +2291,14 @@ G 2018-058
 G 2018-058
 G 2018-058
 G 2020-079
+G 2023-082
 G 2018-058
 G 2018-058
 G 2018-058
+G 2023-082
 G 2018-058
 G 2018-058
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
+G 2023-082
 G 2018-058
 
 30.01.2018
@@ -2124,27 +2318,17 @@ geändert
 G 2018-058
 
 30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
 30.01.2018
 30.01.2018
 30.01.2018
 
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -2152,39 +2336,29 @@ G 2018-058
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
 
 G 2018-058
 G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-aufgehoben
-
 G 2018-058
 
 36
 Element
+Art. 24 Abs. 1, d.
+Art. 24 Abs. 1, e.
+Art. 24 Abs. 1, f.
+Art. 24 Abs. 2
+Art. 25 Abs. 1, a.
+Art. 25 Abs. 1, b.
+Art. 25 Abs. 1, b.
+Art. 25 Abs. 2
+Art. 25 Abs. 2bis
+Art. 25 Abs. 3
+Art. 26 Abs. 2
+Art. 26 Abs. 2
+Art. 26 Abs. 2, Tabelle,
+"58"
+Art. 26 Abs. 2, Tabelle,
+"59"
 Art. 26 Abs. 2, Tabelle,
 "60" / "Umwandlungssatz"
 Art. 26 Abs. 2, Tabelle,
@@ -2197,17 +2371,28 @@ Art. 26 Abs. 2, Tabelle,
 "64" / "Umwandlungssatz"
 Art. 26 Abs. 2, Tabelle,
 "65" / "Umwandlungssatz"
+Art. 27 Abs. 1
+Art. 27 Abs. 1, a.
 Art. 27 Abs. 1, a.
 Art. 27 Abs. 1, b.
+Art. 27 Abs. 1, b.
+Art. 27 Abs. 2
 Art. 27 Abs. 3
+Art. 27 Abs. 3
+Art. 27 Abs. 4
 Art. 28
+Art. 28
+Art. 28 Abs. 1
 Art. 28 Abs. 1
 Art. 28 Abs. 2
 Art. 28 Abs. 3
+Art. 28 Abs. 3
+Art. 28 Abs. 4
 Art. 28 Abs. 4
 Art. 28 Abs. 5
 Art. 29
 Art. 31 Abs. 2
+Art. 31 Abs. 3, b.
 Art. 31 Abs. 3, b.
 Art. 31 Abs. 4
 Art. 31 Abs. 5
@@ -2218,6 +2403,258 @@ Art. 32 Abs. 1, c.
 Art. 32 Abs. 1, d.
 Art. 32 Abs. 1, e.
 Art. 32 Abs. 1, e., 1.
+
+Nr. 135
+Beschlussdatum
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+06.09.2023
+30.01.2018
+06.09.2023
+06.09.2023
+30.01.2018
+06.09.2023
+30.01.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2024
+01.01.2024
+01.01.2019
+01.01.2024
+01.01.2019
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+
+Fundstelle G
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2023-082
+G 2018-058
+G 2023-082
+G 2023-082
+G 2018-058
+G 2023-082
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+aufgehoben
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+06.09.2023
+30.01.2018
+06.09.2023
+30.01.2018
+06.09.2023
+06.09.2023
+30.01.2018
+06.09.2023
+06.09.2023
+30.01.2018
+06.09.2023
+30.01.2018
+06.09.2023
+30.01.2018
+30.01.2018
+06.09.2023
+30.01.2018
+06.09.2023
+30.01.2018
+30.01.2018
+02.09.2020
+30.01.2018
+06.09.2023
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+
+01.01.2024
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2024
+01.01.2024
+01.01.2019
+01.01.2024
+01.01.2024
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2019
+01.01.2021
+01.01.2019
+01.01.2024
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+G 2023-082
+G 2018-058
+G 2023-082
+G 2018-058
+G 2023-082
+G 2023-082
+G 2018-058
+G 2023-082
+G 2023-082
+G 2018-058
+G 2023-082
+G 2018-058
+G 2023-082
+G 2018-058
+G 2018-058
+G 2023-082
+G 2018-058
+G 2023-082
+G 2018-058
+G 2018-058
+G 2020-079
+G 2018-058
+G 2023-082
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+
+Nr. 135
+Element
 Art. 32 Abs. 1, e., 2.
 Art. 32 Abs. 1, f.
 Art. 32 Abs. 2
@@ -2226,8 +2663,10 @@ Art. 33 Abs. 1
 Art. 33 Abs. 2
 Art. 33 Abs. 3
 Art. 34 Abs. 2, b.
+Art. 34 Abs. 2, b.
 Art. 35 Abs. 1
 Art. 35 Abs. 1, a.
+Art. 35 Abs. 1, b.
 Art. 35 Abs. 1, b.
 Art. 35 Abs. 1, c.
 Art. 35 Abs. 2
@@ -2243,262 +2682,14 @@ Art. 35 Abs. 2, b., 2.
 Art. 35 Abs. 2, b., 3.
 Art. 35 Abs. 2, c.
 Art. 35 Abs. 2, c., 3.1
+Art. 35 Abs. 2, c., 3.1
+Art. 35 Abs. 2, d.
+Art. 35 Abs. 3
 Art. 35 Abs. 3
 Art. 35 Abs. 4
-
-Nr. 135
-Beschlussdatum
-30.01.2018
-
-Inkrafttreten
-01.01.2019
-
-Änderung
-geändert
-
-Fundstelle G
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-02.09.2020
-30.01.2018
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-30.01.2018
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
-
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2021
-01.01.2019
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2019
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2020-079
-G 2018-058
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2018-058
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-G 2020-079
-
-Nr. 135
-Element
 Art. 35 Abs. 5
 Art. 36 Abs. 1
+Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1, a.
 Art. 38 Abs. 1, b.
@@ -2529,42 +2720,45 @@ Art. 46 Abs. 1
 Art. 46 Abs. 1
 Art. 47 Abs. 1
 Art. 47 Abs. 1
-Art. 47 Abs. 1, Tabelle,
-"18–24" / "Beiträge Versicherte: Risiko (0,7%) /
-Verwaltung (0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"Beiträge Versicherte: Risiko (0,7%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"18–24" / "Beiträge Versicherte: Total"
-Art. 47 Abs. 1, Tabelle,
-"18–24" / "Beiträge
-Arbeitgeber: Risiko
-(0,9%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"18–24" / "Beiträge
-Arbeitgeber: Risiko
-(0,9%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"Beiträge Arbeitgeber:
-Umwandlungssatz"
-Art. 47 Abs. 1, Tabelle,
-"18–24" / "Beiträge
-Arbeitgeber: Total"
 
 37
 Beschlussdatum
 02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+06.09.2023
+02.09.2020
+02.09.2020
+02.09.2020
+06.09.2023
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+30.01.2018
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+06.09.2023
+06.09.2023
+02.09.2020
+06.09.2023
+02.09.2020
+02.09.2020
 30.01.2018
 11.11.2021
+06.09.2023
 11.11.2021
 11.11.2021
 11.11.2021
@@ -2594,12 +2788,44 @@ Beschlussdatum
 02.09.2020
 30.01.2018
 02.09.2020
-30.01.2018
 
 Inkrafttreten
 01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2024
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2024
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2024
+01.01.2024
+01.01.2021
+01.01.2024
+01.01.2021
+01.01.2021
 01.01.2019
 01.01.2022
+01.01.2024
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2629,10 +2855,42 @@ Inkrafttreten
 01.01.2021
 01.01.2019
 01.01.2021
-01.01.2019
 
 Änderung
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2664,12 +2922,44 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 Fundstelle G
 G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2023-082
+G 2020-079
+G 2020-079
+G 2020-079
+G 2023-082
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2018-058
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2020-079
+G 2023-082
+G 2023-082
+G 2020-079
+G 2023-082
+G 2020-079
+G 2020-079
 G 2018-058
 G 2021-083
+G 2023-082
 G 2021-083
 G 2021-083
 G 2021-083
@@ -2699,6 +2989,80 @@ G 2018-058
 G 2020-079
 G 2018-058
 G 2020-079
+
+38
+Element
+Art. 47 Abs. 1, Tabelle,
+"18–24" / "Beiträge Versicherte: Risiko (0,7%) /
+Verwaltung (0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"Beiträge Versicherte: Risiko (0,7%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"18–24" / "Beiträge Versicherte: Total"
+Art. 47 Abs. 1, Tabelle,
+"18–24" / "Beiträge
+Arbeitgeber: Risiko
+(0,9%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"18–24" / "Beiträge
+Arbeitgeber: Risiko
+(0,9%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"Beiträge Arbeitgeber:
+Umwandlungssatz"
+Art. 47 Abs. 1, Tabelle,
+"18–24" / "Beiträge
+Arbeitgeber: Total"
+Art. 47 Abs. 1, Tabelle,
+"18–24" / "Beiträge
+Arbeitgeber: Total"
+Art. 47 Abs. 1, Tabelle,
+"25–29" / "Beiträge Versicherte: Risiko (0,7%) /
+Verwaltung (0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"25–29" / "Beiträge Versicherte: Alter"
+Art. 47 Abs. 1, Tabelle,
+"25–29" / "Beiträge
+Arbeitgeber: Risiko
+(0,9%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"25–29" / "Beiträge
+Arbeitgeber: Risiko
+(0,9%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"25–29" / "Beiträge
+Arbeitgeber: Alter"
+Art. 47 Abs. 1, Tabelle,
+"25–29" / "Beiträge
+Arbeitgeber: Total"
+Art. 47 Abs. 1, Tabelle,
+"30–34" / "Beiträge Versicherte: Risiko (0,7%) /
+Verwaltung (0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"30–34" / "Beiträge Versicherte: Alter"
+
+Nr. 135
+Beschlussdatum
+30.01.2018
+
+Inkrafttreten
+01.01.2019
+
+Änderung
+geändert
+
+Fundstelle G
 G 2018-058
 
 30.01.2018
@@ -2765,37 +3129,80 @@ geändert
 
 G 2018-058
 
-38
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+Nr. 135
 Element
-Art. 47 Abs. 1, Tabelle,
-"18–24" / "Beiträge
-Arbeitgeber: Total"
-Art. 47 Abs. 1, Tabelle,
-"25–29" / "Beiträge Versicherte: Risiko (0,7%) /
-Verwaltung (0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"25–29" / "Beiträge Versicherte: Alter"
-Art. 47 Abs. 1, Tabelle,
-"25–29" / "Beiträge
-Arbeitgeber: Risiko
-(0,9%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"25–29" / "Beiträge
-Arbeitgeber: Risiko
-(0,9%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"25–29" / "Beiträge
-Arbeitgeber: Alter"
-Art. 47 Abs. 1, Tabelle,
-"25–29" / "Beiträge
-Arbeitgeber: Total"
-Art. 47 Abs. 1, Tabelle,
-"30–34" / "Beiträge Versicherte: Risiko (0,7%) /
-Verwaltung (0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"30–34" / "Beiträge Versicherte: Alter"
 Art. 47 Abs. 1, Tabelle,
 "30–34" / "Beiträge
 Arbeitgeber: Risiko
@@ -2830,158 +3237,6 @@ Arbeitgeber: Risiko
 Art. 47 Abs. 1, Tabelle,
 "35–41" / "Beiträge
 Arbeitgeber: Alter"
-
-Nr. 135
-Beschlussdatum
-02.09.2020
-
-Inkrafttreten
-01.01.2021
-
-Änderung
-geändert
-
-Fundstelle G
-G 2020-079
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-02.09.2020
-
-01.01.2021
-
-geändert
-
-G 2020-079
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-02.09.2020
-
-01.01.2021
-
-geändert
-
-G 2020-079
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-02.09.2020
-
-01.01.2021
-
-geändert
-
-G 2020-079
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-02.09.2020
-
-01.01.2021
-
-geändert
-
-G 2020-079
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-02.09.2020
-
-01.01.2021
-
-geändert
-
-G 2020-079
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-Nr. 135
-Element
 Art. 47 Abs. 1, Tabelle,
 "35–41" / "Beiträge
 Arbeitgeber: Total"
@@ -3013,6 +3268,158 @@ Art. 47 Abs. 1, Tabelle,
 Arbeitgeber: Risiko
 (0,9%) / Verwaltung
 (0,1%)"
+
+39
+Beschlussdatum
+30.01.2018
+
+Inkrafttreten
+01.01.2019
+
+Änderung
+geändert
+
+Fundstelle G
+G 2018-058
+
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+30.01.2018
+
+01.01.2019
+
+geändert
+
+G 2018-058
+
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+30.01.2018
+
+01.01.2019
+
+eingefügt
+
+G 2018-058
+
+02.09.2020
+
+01.01.2021
+
+geändert
+
+G 2020-079
+
+40
+Element
 Art. 47 Abs. 1, Tabelle,
 "66–70" / "Beiträge
 Arbeitgeber: Total"
@@ -3032,6 +3439,8 @@ Art. 50 Abs. 4
 Art. 50 Abs. 5
 Art. 51 Abs. 2, b.
 Art. 51 Abs. 3
+Art. 51 Abs. 4
+Art. 52 Abs. 2, c.
 Art. 52 Abs. 2, c.
 Art. 55 Abs. 2
 Art. 55 Abs. 2
@@ -3047,8 +3456,29 @@ Art. 55 Abs. 2, c., 2.
 Art. 55 Abs. 2, d.
 Art. 57
 Art. 57 Abs. 1
+Art. 57 Abs. 2
+Art. 59 Abs. 1, a.
+Art. 61 Abs. 3
+Art. 61 Abs. 3
+Art. 69
+Art. 69 Abs. 1
+Art. 70a
+Art. 70b
+Art. 70c
+Art. 70d
+Art. 70e
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 5
+Anhang 5
+Anhang 5
+Anhang 6
 
-39
+Nr. 135
 Beschlussdatum
 02.09.2020
 
@@ -3059,78 +3489,6 @@ Inkrafttreten
 geändert
 
 Fundstelle G
-G 2020-079
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-02.09.2020
-
-01.01.2021
-
-geändert
-
-G 2020-079
-
-30.01.2018
-
-01.01.2019
-
-geändert
-
-G 2018-058
-
-02.09.2020
-
-01.01.2021
-
-geändert
-
-G 2020-079
-
-30.01.2018
-
-01.01.2019
-
-eingefügt
-
-G 2018-058
-
-02.09.2020
-
-01.01.2021
-
-geändert
-
-G 2020-079
-
-02.09.2020
-
-01.01.2021
-
-geändert
-
 G 2020-079
 
 30.01.2018
@@ -3149,21 +3507,44 @@ G 2020-079
 30.01.2018
 30.01.2018
 30.01.2018
+06.09.2023
+30.01.2018
+06.09.2023
+02.09.2020
+22.06.2022
+22.06.2022
+02.09.2020
+22.06.2022
+02.09.2020
+22.06.2022
 30.01.2018
 02.09.2020
-22.06.2022
-22.06.2022
-02.09.2020
-22.06.2022
-02.09.2020
-22.06.2022
-30.01.2018
-02.09.2020
 30.01.2018
 02.09.2020
 02.09.2020
 22.06.2022
 22.06.2022
+22.06.2022
+22.06.2022
+02.09.2020
+22.06.2022
+02.09.2020
+02.09.2020
+30.01.2018
+30.01.2018
+02.09.2020
+11.11.2021
+13.12.2023
+30.01.2018
+02.09.2020
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+02.09.2020
+11.11.2021
+06.09.2022
+30.01.2018
 
 01.01.2019
 01.01.2019
@@ -3181,21 +3562,44 @@ G 2020-079
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2024
+01.01.2019
+01.01.2024
+01.01.2021
+01.07.2022
+01.07.2022
+01.01.2021
+01.07.2022
+01.01.2021
+01.07.2022
 01.01.2019
 01.01.2021
-01.07.2022
-01.07.2022
-01.01.2021
-01.07.2022
-01.01.2021
-01.07.2022
-01.01.2019
-01.01.2021
 01.01.2019
 01.01.2021
 01.01.2021
 01.07.2022
 01.07.2022
+01.07.2022
+01.07.2022
+01.01.2021
+01.07.2022
+01.01.2021
+01.01.2021
+01.01.2019
+01.01.2019
+01.01.2021
+01.01.2022
+01.01.2024
+01.01.2019
+01.01.2021
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2021
+01.01.2022
+01.01.2022
+01.01.2019
 
 aufgehoben
 geändert
@@ -3213,6 +3617,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3228,6 +3634,27 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
 
 G 2018-058
 G 2018-058
@@ -3245,113 +3672,23 @@ G 2018-058
 G 2018-058
 G 2018-058
 G 2018-058
+G 2023-082
+G 2018-058
+G 2023-082
+G 2020-079
+G 2022-045
+G 2022-045
+G 2020-079
+G 2022-045
+G 2020-079
+G 2022-045
 G 2018-058
 G 2020-079
-G 2022-045
-G 2022-045
-G 2020-079
-G 2022-045
-G 2020-079
-G 2022-045
-G 2018-058
-G 2020-079
 G 2018-058
 G 2020-079
 G 2020-079
 G 2022-045
 G 2022-045
-
-40
-Element
-Art. 57 Abs. 2
-Art. 59 Abs. 1, a.
-Art. 61 Abs. 3
-Art. 61 Abs. 3
-Art. 69
-Art. 69 Abs. 1
-Art. 70a
-Art. 70b
-Art. 70c
-Art. 70d
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 3
-Anhang 4
-Anhang 5
-Anhang 5
-Anhang 5
-Anhang 5
-Anhang 6
-
-Nr. 135
-Beschlussdatum
-22.06.2022
-22.06.2022
-02.09.2020
-22.06.2022
-02.09.2020
-02.09.2020
-30.01.2018
-30.01.2018
-02.09.2020
-11.11.2021
-30.01.2018
-02.09.2020
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-02.09.2020
-11.11.2021
-06.09.2022
-30.01.2018
-
-Inkrafttreten
-01.07.2022
-01.07.2022
-01.01.2021
-01.07.2022
-01.01.2021
-01.01.2021
-01.01.2019
-01.01.2019
-01.01.2021
-01.01.2022
-01.01.2019
-01.01.2021
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2021
-01.01.2022
-01.01.2022
-01.01.2019
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Name und Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-
-Fundstelle G
 G 2022-045
 G 2022-045
 G 2020-079
@@ -3362,6 +3699,7 @@ G 2018-058
 G 2018-058
 G 2020-079
 G 2021-083
+G 2023-103
 G 2018-058
 G 2020-079
 G 2018-058
@@ -3819,20 +4157,20 @@ Art. 45 Abs. 4
 Art. 46 Abs. 1
 Art. 47 Abs. 1
 Art. 47 Abs. 1, Tabelle,
-"18–24" / "Beiträge Versicherte: Risiko (0,7%) /
-Verwaltung (0,1%)"
-Art. 47 Abs. 1, Tabelle,
 "Beiträge Versicherte: Risiko (0,7%) / Verwaltung
 (0,1%)"
 Art. 47 Abs. 1, Tabelle,
+"18–24" / "Beiträge Versicherte: Risiko (0,7%) /
+Verwaltung (0,1%)"
+Art. 47 Abs. 1, Tabelle,
 "18–24" / "Beiträge Versicherte: Total"
+Art. 47 Abs. 1, Tabelle,
+"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
+(0,1%)"
 Art. 47 Abs. 1, Tabelle,
 "18–24" / "Beiträge
 Arbeitgeber: Risiko
 (0,9%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
 (0,1%)"
 
 Änderung
@@ -3888,7 +4226,7 @@ geändert
 geändert
 geändert
 geändert
-geändert
+umbenannt
 
 G 2018-058
 G 2018-058
@@ -3921,6 +4259,14 @@ G 2018-058
 G 2018-058
 G 2018-058
 G 2018-058
+G 2018-058
+
+geändert
+
+G 2018-058
+
+geändert
+
 G 2018-058
 
 umbenannt
@@ -3928,14 +4274,6 @@ umbenannt
 G 2018-058
 
 geändert
-
-G 2018-058
-
-geändert
-
-G 2018-058
-
-umbenannt
 
 G 2018-058
 
@@ -4361,12 +4699,12 @@ Art. 35 Abs. 5
 Art. 46 Abs. 1
 Art. 47 Abs. 1
 Art. 47 Abs. 1, Tabelle,
+"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
 "18–24" / "Beiträge
 Arbeitgeber: Risiko
 (0,9%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
-"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
 (0,1%)"
 
 Änderung
@@ -4427,7 +4765,7 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
+umbenannt
 
 Fundstelle G
 G 2018-058
@@ -4489,7 +4827,7 @@ G 2020-079
 G 2020-079
 G 2020-079
 
-umbenannt
+geändert
 
 G 2020-079
 
@@ -4780,6 +5118,42 @@ Beschlussdatum
 22.06.2022
 22.06.2022
 06.09.2022
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+06.09.2023
+13.12.2023
+13.12.2023
+13.12.2023
+13.12.2023
+13.12.2023
+13.12.2023
+13.12.2023
 
 Nr. 135
 Inkrafttreten
@@ -4802,6 +5176,42 @@ Inkrafttreten
 01.07.2022
 01.07.2022
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Art. 38 Abs. 1, d.
@@ -4823,6 +5233,42 @@ Art. 57 Abs. 2
 Art. 59 Abs. 1, a.
 Art. 61 Abs. 3
 Anhang 5
+Art. 5a
+Art. 8 Abs. 5
+Art. 11 Abs. 1
+Art. 16 Abs. 1
+Art. 17 Abs. 2
+Art. 23 Abs. 1
+Art. 25 Abs. 1, b.
+Art. 25 Abs. 2bis
+Art. 25 Abs. 3
+Art. 26 Abs. 2
+Art. 27 Abs. 1
+Art. 27 Abs. 1, a.
+Art. 27 Abs. 1, b.
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 28
+Art. 28 Abs. 1
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Art. 31 Abs. 3, b.
+Art. 34 Abs. 2, b.
+Art. 35 Abs. 1, b.
+Art. 35 Abs. 2, c., 3.1
+Art. 35 Abs. 2, d.
+Art. 35 Abs. 3
+Art. 38 Abs. 1
+Art. 51 Abs. 4
+Art. 52 Abs. 2, c.
+Art. 1 Abs. 1, c.
+Art. 1 Abs. 1, c., 1.
+Art. 1 Abs. 1, c., 2.
+Art. 1 Abs. 1, c., 3.
+Art. 2 Abs. 3
+Art. 2 Abs. 4
+Art. 70e
 
 Änderung
 aufgehoben
@@ -4844,6 +5290,42 @@ geändert
 geändert
 geändert
 Inhalt geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
 
 Fundstelle G
 G 2021-083
@@ -4865,6 +5347,42 @@ G 2022-045
 G 2022-045
 G 2022-045
 G 2022-057
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-082
+G 2023-103
+G 2023-103
+G 2023-103
+G 2023-103
+G 2023-103
+G 2023-103
+G 2023-103
 
 Anhang 1
 (Stand 01.01.2021)
