@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/231879/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
 
-Strafprozess · Rechtshilfe · Opferhilfe
+Strafprozess / Rechtshilfe / Opferhilfe
 
 257.110
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. September 2023)
+Vom 21. Dezember 2010 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010 2),
 beschliesst:
@@ -25,7 +25,7 @@ Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei Ver
 
 Die Kantonspolizei führt das polizeiliche Ermittlungsverfahren bei den ihr im Anhang 1 zugewiese nen Vergehen.
 2
-Alle übrigen Vergehen werden von der Staatsanwaltschaft verfolgt. Die Staatsanwaltschaft kann Ver waltungsbehörden mit Ermittlungsbefugnis zur Durchführung des polizeilichen Ermittlungsverfahrens
+Alle übrigen Vergehen werden von der Staatsanwaltschaft verfolgt. Die Staatsanwaltschaft kann Verwaltungsbehörden mit Ermittlungsbefugnis zur Durchführung des polizeilichen Ermittlungsverfahrens
 bei Vergehen einsetzen, soweit Straftaten in deren Aufgabenbereich begangen werden. Aufsicht und
 Weisungsbefugnis verbleiben bei der Staatsanwaltschaft.
 1
@@ -49,7 +49,7 @@ Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei von
 
 Die Bestimmungen zur Verfolgung von Jugendlichen gemäss § 2 Abs. 2 des Gesetzes über die Einführung der Schweizerischen Jugendstrafprozessordnung bleiben vorbehalten.
 2
-Kantonspolizei und Verwaltungsbehörden mit Ermittlungsbefugnis sind nur in den in Anhang 3 zugewiesenen oder auf Einzelverfügungen der Jugendanwaltschaft in anderen Fällen gemäss Anhängen
+Kantonspolizei und Verwaltungsbehörden mit Ermittlungsbefugnis sind nur in den in Anhang 3 zu gewiesenen oder auf Einzelverfügungen der Jugendanwaltschaft in anderen Fällen gemäss Anhängen
 1 und 2 zur Durchführung des polizeilichen Ermittlungsverfahrens zuständig.
 1
 
@@ -84,7 +84,7 @@ Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 
 1
 
-Strafprozess · Rechtshilfe · Opferhilfe
+Strafprozess / Rechtshilfe / Opferhilfe
 
 257.110
 
@@ -123,7 +123,7 @@ die Beschreibung der vorgeworfenen Taten, namentlich Ort, Zeit, Art und Folgen d
 d)
 die Auflistung der sichergestellten und beschlagnahmten Gegenstände und Vermögenswerte;
 e)
-den Antrag, das Verfahren einzustellen, einen Strafbefehl zu erlassen oder Anklage zu er heben;
+den Antrag, das Verfahren einzustellen, einen Strafbefehl zu erlassen oder Anklage zu erheben;
 f)
 den allfälligen Antrag zu den Sanktionen;
 g)
@@ -156,7 +156,7 @@ Ausländer- und Integrationsgesetz
 (SR 142.20)
 
 115 Abs. 1 und 2
-116 Abs. 1 und 2
+116 Abs. 1
 117 Abs. 1 und 2
 118 Abs. 1 und 2
 119 Abs. 1
@@ -164,9 +164,9 @@ Ausländer- und Integrationsgesetz
 Schweizerisches Strafgesetzbuch
 (SR 311.0)
 
-128bis
-237 Ziff. 1 Abs. 1 und Ziff. 2
-238 Abs. 2
+128 bis
+179 septies
+237 Ziff. 2
 239
 291
 
@@ -176,7 +176,7 @@ Tierschutzgesetz (SR 455)
 
 Waffengesetz (SR 514.54)
 
-33 Abs. 1
+33 Abs. 1 und Abs. 2
 
 Strassenverkehrsgesetz (SR 741.01) und Vergehen
 zugehörige Verordnungen
@@ -207,17 +207,15 @@ Geldspielgesetz (SR 935.51)
 
 Sprengstoffgesetz (SR 941.41)
 
-37 Ziff. 1 (Vergehen)
+37 Abs. 1 (Vergehen)
 
-Anhang in der Fassung des RRB vom 5. 5. 2020 (in Kraft seit 1. 7. 2020).
-
-1
+Fassung vom 12. Dezember 2023, rückwirkend in Kraft seit 1. Juli 2023 (KB 16.12.2023).
 
 Anhang 2 257.110
 
 Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
-Anhang 21)
+Anhang 2 1)
 Zuständigkeit für die Durchführung des polizeilichen Ermittlungsverfahrens bei Übertretungen
 Erlass
 
@@ -269,9 +267,9 @@ Grundstücken durch Personen im Ausland (SR 211.412.41)
 Stawa
 
 Bundesgesetz über den Datenschutz
-(SR 235.1)
+(SR 235.1) 2)
 
-34, 35
+60, 61, 62, 63, 64
 
 JSD
 
@@ -291,15 +289,11 @@ JSD
 Schweizerisches Strafgesetzbuch
 (SR 311.0)
 
-179septies
-
-JSD
-
 199
 
 JSD
 
-282bis
+282 bis
 
 PD
 
@@ -319,6 +313,10 @@ Zivilgericht (Verfolgung
 durch Betreibungs- und
 Konkursamt)
 
+325
+
+JSD
+
 übrige Übertretungen
 
 Stawa
@@ -330,7 +328,6 @@ Berufsbildungsgesetz (SR 412.10)
 ED
 
 Bundesgesetz über den Natur- und
-Heimatschutz (SR 451)
 
 24a
 
@@ -340,7 +337,11 @@ Bundeserlasse
 Ausländer- und Integrationsgesetz
 (SR 142.20)
 
-1) Fassung vom 22. August 2023, in Kraft seit 1. September 2023 (KB 26.08.2023)
+1)
+2)
+
+Fassung vom 12. Dezember 2023, in Kraft seit 1. Januar 2024 (KB 16.12.2023)
+Fassung vom 12. Dezember 2023, rückwirkend in Kraft seit 1. September 2023 (KB 16.12.2023)
 
 1
 
@@ -361,10 +362,6 @@ Tierschutzgesetz (SR 455)
 JSD, GD
 
 Waffengesetz (SR 514.54)
-
-33 Abs. 2
-
-JSD
 
 34
 
@@ -422,6 +419,8 @@ Nationalstrassenabgabegesetz
 
 JSD
 
+Heimatschutz (SR 451)
+
 Personenbeförderungsgesetz (SR 745.1) 57 Abs. 3 und 4
 
 Transportunternehmungen
@@ -472,13 +471,13 @@ Medizinalberufegesetz (SR 811.11)
 
 GD
 
-Betäubungsmittelgesetz (SR 812.121)
+Betäubungsmittelgesetz (SR 812.121) 3) 19a
 
-19a
+3)
 
 JSD, Stawa
 
-19c, 21 Abs. 2, 22
+19c, 22
 
 Stawa
 
@@ -494,11 +493,7 @@ Chemikaliengesetz (SR 813.1)
 
 JSD, GD
 
-Umweltschutzgesetz (SR 814.01)
-
-61
-
-WSU
+Fassung vom 12. Dezember 2023, rückwirkend in Kraft seit 1. Juli 2023 (KB 16.12.2023)
 
 2
 
@@ -511,6 +506,12 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+Umweltschutzgesetz (SR 814.01)
+
+61
+
+WSU
 
 61 Abs. 1 lit. d und e sowie
 61 Abs. 1 lit. d und e in Verbindung mit 61 Abs. 2
@@ -645,13 +646,6 @@ Psychologieberufegesetz (SR 935.81)
 
 GD
 
-Sprengstoffgesetz (SR 941.41)
-
-37 Ziff. 1 (Übertretungen)
-und Ziff. 2
-
-JSD
-
 3
 
 Anhang 2 257.110
@@ -664,8 +658,14 @@ Artikel / §
 
 Zuständige Behörde
 
-38 Ziff. 1 (Übertretungen)
-und Ziff. 2
+Sprengstoffgesetz (SR 941.41) 4)
+
+37 Abs. 2 und 3
+
+JSD
+
+38 Abs. 1 (Übertretungen)
+und Abs. 2
 
 JSD
 
@@ -767,15 +767,11 @@ JSD
 
 JSD, BVD, WSU
 
-14 Abs. 1 lit. b
-
-JSD, WSU
-
-15
-
-JSD
-
 Kantonale Erlasse
+
+4)
+
+Fassung vom 12. Dezember 2023, rückwirkend in Kraft seit 1. Juli 2023 (KB 16.12.2023)
 
 4
 
@@ -788,6 +784,14 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+14 Abs. 1 lit. b
+
+JSD, WSU
+
+15
+
+JSD
 
 16 Abs. 1 lit. a und b
 
@@ -906,18 +910,6 @@ Einführungsgesetz zum Bundesgesetz 10
 
 JSD
 
-Gesetz betreffend die Erhebung einer
-Gasttaxe (SG 650.400)
-
-15
-
-WSU
-
-Gesetz über die Nutzung des öffentli-
-
-48
-
-BVD
 5
 
 Anhang 2 257.110
@@ -929,6 +921,19 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+Gesetz betreffend die Erhebung einer
+Gasttaxe (SG 650.400)
+
+15
+
+WSU
+
+Gesetz über die Nutzung des öffentlichen Raumes (SG 724.100)
+
+48
+
+BVD
 
 Bau- und Planungsgesetz (SG 730.100)
 
@@ -1049,27 +1054,27 @@ Parkraumbewirtschaftung (SG 952.560) 20
 
 JSD
 
-chen Raumes (SG 724.100)
-
-Interkantonale Vereinbarungen (Konkordate)
-Interkantonale Vereinbarung über die
-Anerkennung von Ausbildungsab-
-
-11
-
-ED, GD
-
 6
 
 Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Erlass
 
-Anhang 2 257.110
-
 Artikel / §
 
+Anhang 2 257.110
+
 Zuständige Behörde
+
+Interkantonale Vereinbarungen (Konkordate)
+Interkantonale Vereinbarung über die
+Anerkennung von Ausbildungsabschlüssen (SG 419.900)
+
+11
+
+ED, GD
+
+Rheinhafen-Vertrag (SG 955.400)
 
 35
 
@@ -1136,36 +1141,48 @@ Abfallordnung (RiE 786.100)
 
 Gemeinde Riehen
 
-schlüssen (SG 419.900)
-Rheinhafen-Vertrag (SG 955.400)
-
 Kommunale Erlasse
 
-Abkürzungen:
-BeE Gesetzessammlung der Einwohnergemeinde Bettingen
-BVB Basler Verkehrs-Betriebe
-BVD Bau- und Verkehrsdepartement
-EZV Eidgenössische Zollverwaltung
-FD
-Finanzdepartement
-GD
-Gesundheitsdepartement
-GWK Grenzwachtkorps
-JSD
-Justiz- und Sicherheitsdepartement
-PD
-Präsidialdepartement
-RiE
-Gesetzessammlung der Einwohnergemeinde Riehen
-SBB Schweizerische Bundesbahnen
-SG
-Systematische Gesetzessammlung des Kantons Basel-Stadt
-SR
-Systematische Sammlung des Bundesrechts
-Stawa Staatsanwaltschaft des Kantons Basel-Stadt
-WSU Departement für Wirtschaft, Soziales und Umwelt
-
 7
+
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
+
+Anhang 2 257.110
+
+Abkürzungen:
+BeE
+BVB
+BVD
+EZV
+FD
+GD
+GWK
+JSD
+PD
+RiE
+SBB
+SG
+SR
+Stawa
+WSU
+
+Gesetzessammlung der Einwohnergemeinde Bettingen
+Basler Verkehrs-Betriebe
+Bau- und Verkehrsdepartement
+Eidgenössische Zollverwaltung
+Finanzdepartement
+Gesundheitsdepartement
+Grenzwachtkorps
+Justiz- und Sicherheitsdepartement
+Präsidialdepartement
+Gesetzessammlung der Einwohnergemeinde Riehen
+Schweizerische Bundesbahnen
+Systematische Gesetzessammlung des Kantons Basel-Stadt
+Systematische Sammlung des Bundesrechts
+Staatsanwaltschaft des Kantons Basel-Stadt
+Departement für Wirtschaft, Soziales und Umwelt
+
+8
 
 Anhang 3 257.110
 
