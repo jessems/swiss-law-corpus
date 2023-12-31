@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202049/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242645/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -14,13 +14,11 @@ format: "pdf"
 215.341.1
 
 Kantonale Verordnung über die amtliche Vermessung (KVAV)
-vom 05.03.1997 (Stand 01.11.2020)
+vom 05.03.1997 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 12, Artikel 13 Absatz 2, Artikel 17 Absatz 2, Artikel 23 Absatz
-2 und Artikel 42 Absatz 1 der Verordnung des Bundesrats vom 18. November
-1992 über die amtliche Vermessung (VAV) 1) sowie Artikel 67 des Kantonalen
-Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG)2), *
+gestützt auf Artikel 12, Artikel 13 Absatz 2, Artikel 17 Absatz 2, Artikel 23 Absatz 2 und Artikel 42 Absatz 1 der Verordnung des Bundesrats vom 18. November 1992 über die amtliche Vermessung (VAV)1) sowie Artikel 67 des
+Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG)2), *
 beschliesst:
 
 1 Laufende Nachführung und Bewirtschaftung der Daten der
@@ -29,27 +27,23 @@ Art. 1
 Aufgaben
 1
 Die Nachführungsgeometerinnen und -geometer
-a*
-b
-c
-d
-e
-f
-g*
-h*
-
-1)
-
-besorgen die laufende Nachführung der Bestandteile der amtlichen Vermessung und liefern die Daten an die kantonale Fachstelle nach Artikel 7
+a * besorgen die laufende Nachführung der Bestandteile der amtlichen Vermessung und liefern die Daten an die kantonale Fachstelle nach Artikel 7
 KGeoIG;
+b
 führen Aufträge für Änderungen an Grundstückgrenzen und für das Anbringen oder die Rekonstruktion von Grenzzeichen aus;
+c
 gewähren Einsicht in die Daten und geben auf Verlangen Auszüge und
 Auswertungen ab;
+d
 erstellen Pläne für das Grundbuch und bescheinigen deren Richtigkeit;
+e
 unterhalten die ihnen anvertrauten Daten;
+f
 archivieren die Auszüge für die Grundbuchführung und die technische Dokumentation;
-melden der Vermessungsaufsicht alle im Übersichtsplan darstellbaren Änderungen der Daten der amtlichen Vermessung im unvermessenen Gebiet;
-melden der Vermessungsaufsicht im Rahmen des Jahresberichts den Bezug von Daten.
+g * melden der Vermessungsaufsicht alle im Übersichtsplan darstellbaren Änderungen der Daten der amtlichen Vermessung im unvermessenen Gebiet;
+h * melden der Vermessungsaufsicht im Rahmen des Jahresberichts den Bezug von Daten.
+
+1)
 
 SR 211.432.2
 BSG 215.341
@@ -65,9 +59,9 @@ BSG 215.341
 
 Sie sorgen für die Personal- und Sachmittel, die zur Aufgabenerfüllung notwendig sind. Sie stellen sicher, dass ihre Informatiksysteme die Anforderungen
 nach Artikel 45 der Technischen Verordnung des VBS vom 10. Juni 1994 über
-die amtliche Vermessung (TVAV)1) und Artikel 15 der Technischen Verordnung
+die amtliche Vermessung (TVAV)3) und Artikel 15 der Technischen Verordnung
 des EJPD und des VSB vom 28. Dezember 2012 über das Grundbuch
-(TGBV)2) erfüllen. *
+(TGBV)4) erfüllen. *
 3
 
 Die Gemeinden stellen ihnen die notwendigen Bestandteile der amtlichen
@@ -90,7 +84,8 @@ Sie sind verpflichtet, Aufträge zu übernehmen, die in ihre Zuständigkeit fall
 
 4
 
-Sie sind berechtigt, Aufträge abzulehnen, wenn der Kostenvorschuss nach Artikel 61 KGeoIG nicht geleistet wird. *
+Sie sind berechtigt, Aufträge abzulehnen, wenn der Kostenvorschuss nach
+Artikel 61 KGeoIG nicht geleistet wird. *
 Art. 3
 2 Ausstandspflicht
 1
@@ -110,8 +105,8 @@ der Vermessungsaufsicht. *
 
 Sie haften für Arbeiten, die von Angestellten oder selbständigen Dritten ausgeführt werden, wie wenn sie diese Arbeiten selber ausgeführt hätten.
 
-1)
-2)
+3)
+4)
 
 SR 211.432.21
 SR 211.432.11
@@ -154,8 +149,7 @@ Der Kanton haftet für die Beschädigung und die Zerstörung von Bestandteilen
 der amtlichen Vermessung, die auf Feuer- und Elementarereignisse zurückzuführen sind. Für diese Gefahren versichert er die Kosten der Wiederherstellung.
 2
 
-Für andere Schadenereignisse haften die Nachführungsgeometerinnen und
--geometer. Sie können hierfür eine Versicherung abschliessen.
+Für andere Schadenereignisse haften die Nachführungsgeometerinnen und geometer. Sie können hierfür eine Versicherung abschliessen.
 Art. 9
 
 8 Übergabe des Vermessungswerks nach Beendigung des Vertragsverhältnisses
@@ -268,13 +262,12 @@ Art. 13–14 *
 
 6
 
-3 Gebühren für die Verrichtungen der Nachführungsgeometerinnen
-und -geometer *
+3 Gebühren für die Verrichtungen der
+Nachführungsgeometerinnen und -geometer *
 Art. 15
 Berechnung
 1
-Die Gebühren für die Verrichtungen der Nachführungsgeometerinnen und
--geometer berechnen sich durch Multiplikation der Anzahl Taxpunkte des Anhangs 1 mit dem Wert des Taxpunktes. *
+Die Gebühren für die Verrichtungen der Nachführungsgeometerinnen und geometer berechnen sich durch Multiplikation der Anzahl Taxpunkte des Anhangs 1 mit dem Wert des Taxpunktes. *
 2
 
 Die nach Absatz 1 berechneten Gebühren müssen reduziert werden, wenn
@@ -287,7 +280,9 @@ Die Gebühren schliessen die Mehrwertsteuer nicht ein. *
 Art. 16
 Taxpunktwert
 1
-Der Wert des Taxpunktes wird im Nachführungsvertrag zwischen der Gemeinde und der Nachführungsgeometerin oder dem Nachführungsgeometer vereinbart. Er darf den Wert nach Anhang 2 nicht übersteigen. *
+Der Wert des Taxpunktes wird im Nachführungsvertrag zwischen der
+Gemeinde und der Nachführungsgeometerin oder dem Nachführungsgeometer
+vereinbart. Er darf den Wert nach Anhang 2 nicht übersteigen. *
 2
 
 …*
@@ -344,7 +339,7 @@ Art. 17
 Bisherige Nachführungsverträge
 1
 Mit dem Inkrafttreten dieser Verordnung erlöschen die Nachführungsverträge
-zwischen den bisherigen Nachführungskreisen und den bisherigen Kreisgeometern (Art. 48 AVG)1). *
+zwischen den bisherigen Nachführungskreisen und den bisherigen Kreisgeometern (Art. 48 AVG)5). *
 Art. 18
 Aufhebung von Erlassen
 1
@@ -361,7 +356,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-1)
+5)
 
 BAG 96-60
 
@@ -641,6 +636,8 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+22.11.2023
+22.11.2023
 
 10
 Inkrafttreten
@@ -670,6 +667,8 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2024
+01.01.2024
 
 Element
 Art. 7
@@ -698,6 +697,8 @@ Anhang 1
 Art. 12 Abs. 1
 Art. 12 Abs. 3
 Art. 12 Abs. 4
+Anhang 1
+Anhang 2
 
 Änderung
 aufgehoben
@@ -726,6 +727,8 @@ Inhalt geändert
 geändert
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 15-94
@@ -754,6 +757,8 @@ BAG-Fundstelle
 20-088
 20-088
 20-088
+23-082
+23-082
 
 11
 
@@ -1006,6 +1011,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 
@@ -1035,8 +1042,10 @@ Beschluss
 02.03.2011
 11.11.2015
 21.11.2018
+22.11.2023
 02.03.2011
 11.11.2015
+22.11.2023
 
 Inkrafttreten
 01.01.2016
@@ -1063,8 +1072,10 @@ Inkrafttreten
 01.06.2011
 01.01.2016
 01.01.2019
+01.01.2024
 01.06.2011
 01.01.2016
+01.01.2024
 
 Änderung
 aufgehoben
@@ -1087,6 +1098,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1119,15 +1132,17 @@ BAG-Fundstelle
 11-28
 15-94
 18-098
+23-082
 11-28
 15-94
+23-082
 
 1
 
 215.341.1-A1
 
 Anhang 1 zu Artikel 15 Absatz 1
-(Stand 01.01.2019)
+(Stand 01.01.2024)
 
 1. Tarifpositionen
 1.1 Preisbildende Elemente
@@ -1138,14 +1153,17 @@ Anhang 1 zu Artikel 15 Absatz 1
 –
 –
 
-AUFTR
 A4/A3
->A3
+> A3
 ANZ
+AUFTR
 BEGL
 DATEI
 
-–
+_
+
+EW Rang
+
 –
 –
 –
@@ -1166,20 +1184,26 @@ GP
 GRST
 HGP
 KFL
-MB
 NAME
 PLAN
 PT
 TFL
 VERZ
 
-Auftrag
+1
+
+BSG 631.1
+
 Planformat A4 oder A3
 Planformat grösser als Format A3
 Anzahl
+Auftrag
 Beglaubigung
-EDV-Datei über einen zusammenhängenden Abschnitt mit gleichen
-Einstellungen
+EDV-Datei über einen zusammenhängenden Abschnitt
+mit gleichen Einstellungen bzw. Datenbezug über Internet
+Rang Mittlere Wohnbevölkerung gemäss Artikel 7 des Gesetzes vom
+27. November 2000 über den Finanz- und Lastenausgleich (FILAG)1
+(1 grösste Gemeinde .. n kleinste Gemeinde)
 Fixpunkt
 Gemeinde
 Gebäude
@@ -1187,7 +1211,6 @@ Grenzpunkt
 Grundstück
 Hilfsgrenzpunkt
 Kulturfläche
-Megabyte
 Name
 Plan
 Punkt
@@ -1215,21 +1238,23 @@ Tarifposition
 10.5
 
 10.6
+
 11
 
 Leistungsbeschrieb
 
 AUFTRAG
 Grenzmutation mit Feldarbeit
-Administrative Vorbereitungen, technische Vorarbeiten für die Feld- und Büroarbeiten, technische und administrative Abschlussarbeiten,
-Aktualisierung GRUDA-AV-Datensatz
+(Feld und Büroarbeit)
+Administrative Vorbereitungen, technische Vorarbeiten für die Feld- und Büroarbeiten, technische
+und administrative Abschlussarbeiten, Aktualisierung GRUDA-AV mit AVMUT (AVGBS)
 Administrative Vorbereitungen
 Entgegennehmen, Überprüfen, Abklären und
 Bestätigen des Auftrages bzw. der Meldung von
 der Amtsstelle (Gemeinde, Grundbuchamt
 usw.). Eröffnen des Arbeitsrapportes, Führen
 des Mutationsverzeichnisses, Organisieren der
-Arbeitsausführung
+Arbeitsausführung und der Projektpläne, Abklärungen mit den zuständigen Ämtern
 Technische Vorarbeiten für Feldarbeiten
 Vorbereiten und Bereitstellen der erforderlichen Unterlagen wie:
 – Mutationsskizzen (notwendige Planunterlagen)
@@ -1241,15 +1266,14 @@ Vorarbeiten und Bereitstellen der erforderlichen Unterlagen wie:
 – Akten, Pläne, Instrumente, EDV-Geräte
 Administrative Abschlussarbeiten
 Aufstellen der Abrechnung mit Ausscheidung
-Privat- und Gemeindeanteile, Versand der
-Mutationsakten, Inkasso, Anteil für Kostenzusammenstellung Jahresrechnung, Jahresbericht
+Privat- und Gemeindeanteile, Versand der Mutationsakten, Inkasso, Anteil für Kostenzusammenstellung Jahresrechnung, Jahresbericht
 Technische Abschlussarbeiten
 Kontrolle der Pläne, Vermessungs- und Mutationsakten, Ablage und Archivierung der verwendeten und der neuen Akten
-Aktualisierung Datensatz (GRUDA-AV)
-Grenzmutation ohne Feldarbeit
-Administrative Vorbereitungen, technische
-Vorarbeiten für die Büroarbeiten, technische
-und administrative Abschlussarbeiten, Aktualisierung GRUDA-AV-Datensatz
+Bereitstellen und Übertragen der Mutationsdaten über AVMUT an das Grundbuchamt
+Projektmutation /
+Mutation ohne Feldarbeiten
+Administrative Vorbereitungen, technische Vorarbeiten für die Büroarbeiten, technische und
+administrative Abschlussarbeiten, Aktualisierung GRUDA-AV mit AVMUT (AVGBS)
 
 Preisbildendes
 Element
@@ -1259,10 +1283,7 @@ Detail
 
 AUFTR
 
-TP
-Rechnung
-
-463.0
+467.65
 
 AUFTR
 
@@ -1285,10 +1306,15 @@ AUFTR
 87.2
 
 AUFTR
+
+24.65
+
 AUFTR
 
-20.0
-399.7
+TP
+Rechnung
+
+404.35
 
 3
 
@@ -1305,11 +1331,16 @@ Tarifposition
 11.4
 
 11.5
+
 12
 
 12.1
 
-Leistungsbeschrieb
+Preisbildendes
+Element
+
+TP
+Detail
 
 Administrative Vorbereitungen
 Entgegennehmen, Überprüfen, Abklären und
@@ -1317,39 +1348,17 @@ Bestätigen des Auftrages bzw. der Meldung von
 der Amtsstelle (Gemeinde, Grundbuchamt
 usw.). Eröffnen des Arbeitsrapportes, Führen
 des Mutationsverzeichnisses, Organisieren der
-Arbeitsausführung
+Arbeitsausführung und der Projektpläne, Abklärungen mit den zuständigen Ämtern
 Technische Vorarbeiten für Büroarbeiten
 Vorarbeiten und Bereitstellen der erforderlichen
 Unterlagen wie:
 – Akten, Pläne, EDV-Geräte
 Administrative Abschlussarbeiten
 Aufstellen der Abrechnung mit Ausscheidung
-Privat- und Gemeindeanteile, Versand der
-Mutationsakten, Inkasso, Anteil für Kostenzusammenstellung Jahresrechnung, Jahresbericht
+Privat- und Gemeindeanteile, Versand der Mutationsakten, Inkasso, Anteil für Kostenzusammenstellung Jahresrechnung, Jahresbericht
 Technische Abschlussarbeiten
 Kontrolle der Pläne, Vermessungs- und Mutationsakten, Ablage und Archivierung der verwendeten und der neuen Akten
-Aktualisierung Datensatz (GRUDA-AV)
-Gebäudemutation (pro Grundstück)
-Administrative Vorbereitungen, technische Vorarbeiten für die Feld- und Büroarbeiten, technische und administrative Abschlussarbeiten,
-Aktualisierung GRUDA-AV-Datensatz
-Bei kombinierten Mutationen gilt jeweils derjenige Mutationstyp mit dem höheren Ansatz.
-Bei Gebäudemutationen wird unabhängig von
-der Anzahl Gebäude ein Auftrag pro Grundstück verrechnet. Bei Kombination
-mit einer Grenzmutation wird der Auftrag für
-eine Grenzmutation verrechnet.
-Administrative Vorbereitungen
-Entgegennehmen, Überprüfen, Abklären und
-Bestätigen des Auftrages bzw. der Meldung von
-der verfügenden Amtsstelle (Gemeinde, Regierungsstatthalteramt). Buchführung der Gebäudemeldungen. Eröffnen des Arbeitsrapportes,
-Führen
-des Mutationsverzeichnisses, Organisieren der
-Arbeitsausführung
-
-Preisbildendes
-Element
-
-TP
-Detail
+Bereitstellen und Übertragen der Mutationsdaten über AVMUT an das Grundbuchamt
 
 AUFTR
 
@@ -1368,18 +1377,38 @@ AUFTR
 87.2
 
 AUFTR
+
+24.65
+
+Gebäudemutation (pro Grundstück)
+Administrative Vorbereitungen, technische Vorarbeiten für die Feld- und Büroarbeiten, technische
+und administrative Abschlussarbeiten, Aktualisierung GRUDA-AV mit GSB (AVGBS)
+Gebäudeabgänge und Gebäude-Umnummerierungen werden jeweils mit einer vollen Auftragspauschale entschädigt.
+Bei kombinierten Mutationen gilt jeweils derjenige Mutationstyp mit dem höheren Ansatz.
+Bei Gebäudemutationen wird unabhängig von
+der Anzahl Gebäude ein Auftrag pro Grundstück verrechnet. Bei Kombination
+mit einer Grenzmutation wird der Auftrag für
+eine Grenzmutation verrechnet.
+Administrative Vorbereitungen
+Entgegennehmen, Überprüfen, Abklären und
+Bestätigen des Auftrages bzw. der Meldung von
+der verfügenden Amtsstelle (Gemeinde, Regierungsstatthalteramt). Buchführung der Gebäudemeldungen. Eröffnen des Arbeitsrapportes,
+Führen
+des Mutationsverzeichnisses, Organisieren der
+Arbeitsausführung
+
 AUFTR
 
-20.0
+Leistungsbeschrieb
 
 AUFTR
-
-14.4
 
 TP
 Rechnung
 
-197.5
+202.15
+
+14.4
 
 4
 
@@ -1396,6 +1425,7 @@ Tarifposition
 12.5
 
 12.6
+
 13
 
 13.1
@@ -1421,6 +1451,13 @@ transferieren
 Technische Vorarbeiten für Büroarbeiten
 Vorarbeiten und Bereitstellen der erforderlichen Unterlagen wie:
 – Akten, Pläne, Instrumente, EDV-Geräte
+Administrative Abschlussarbeiten
+Aufstellen der Abrechnung mit Ausscheidung
+Privat- und Gemeindeanteile, Versand der Mutationsakten, Inkasso, Anteil für Kostenzusammenstellung Jahresrechnung, Jahresbericht
+Technische Abschlussarbeiten
+Kontrolle der Pläne, Vermessungs- und Mutationsakten, Ablage und Archivierung der verwendeten und der neuen Akten
+Erstellung Orientierungskopie
+Bereitstellen und Übertragen der Mutationsdaten über GSB an das Grundbuchamt
 
 AUFTR
 
@@ -1430,18 +1467,20 @@ AUFTR
 
 76.8
 
-Administrative Abschlussarbeiten
-Aufstellen der Abrechnung mit Ausscheidung
-Privat- und Gemeindeanteile, Versand der
-Mutationsakten, Inkasso, Anteil für Kostenzusammenstellung Jahresrechnung, Jahresbericht
-Technische Abschlussarbeiten
-Kontrolle der Pläne, Vermessungs- und Mutationsakten, Ablage und Archivierung der verwendeten und der neuen Akten
-Erstellung Orientierungskopie
-Aktualisierung Datensatz (GRUDA-AV)
+AUFTR
+
+37.4
+
+AUFTR
+
+27.1
+
+AUFTR
+
+24.65
+
 Rekonstruktion
-Administrative Vorbereitungen, technische
-Vorarbeiten für die Feld- und Büroarbeiten,
-technische und administrative Abschlussarbeiten
+Administrative Vorbereitungen, technische Vorarbeiten für die Feld- und Büroarbeiten, technische und administrative Abschlussarbeiten
 Administrative Vorbereitungen
 Entgegennehmen, Überprüfen, Abklären und
 Bestätigen des Auftrages. Eröffnen des Arbeitsrapportes, Führen des Mutationsverzeichnisses, Organisieren der Arbeitsausführung
@@ -1454,16 +1493,10 @@ transferieren
 
 AUFTR
 
-37.4
+TP
+Rechnung
 
-AUFTR
-
-27.1
-
-AUFTR
-AUFTR
-
-20.0
+207.00
 
 AUFTR
 
@@ -1472,11 +1505,6 @@ AUFTR
 AUFTR
 
 54.2
-
-TP
-Rechnung
-
-217.0
 
 5
 
@@ -1490,12 +1518,12 @@ Tarifposition
 
 13.5
 
-13.6
 14
 
 14.1
 
 14.2
+
 2
 20
 20.1
@@ -1505,12 +1533,10 @@ Tarifposition
 20.112
 
 20.12
-
 20.121
 20.122
-20.13
-20.131
-20.132
+
+20.123
 
 Leistungsbeschrieb
 
@@ -1520,20 +1546,18 @@ Unterlagen wie:
 – Akten, Pläne, Instrumente, EDV-Geräte
 Administrative Abschlussarbeiten
 Aufstellen der Abrechnung mit Ausscheidung
-Privat- und Gemeindeanteile, Versand der
-Mutationsakten, Inkasso, Anteil für Kostenzusammenstellung Jahresrechnung, Jahresbericht
+Privat- und Gemeindeanteile, Versand der Mutationsakten, Inkasso, Anteil für Kostenzusammenstellung Jahresrechnung, Jahresbericht
 Technische Abschlussarbeiten
 Kontrolle der Pläne, Vermessungs- und Mutationsakten, Ablage und Archivierung der verwendeten und der neuen Akten
-Aktualisierung Datensatz (GRUDA-AV)
 Erfassung projektierte Gebäude
 (pro Gebäudenummer)
 Technische Vorarbeiten für die Büroarbeiten,
-Erfassung GRUDA-AV-Datensatz
+Bereitstellen und Übertragen der Mutationsdaten über GSB an das Grundbuchamt
 Technische Vorarbeiten für Büroarbeiten
 Vorarbeiten und Bereitstellen der erforderlichen
 Unterlagen wie:
 – Akten, Pläne, EDV-Geräte
-Erfassung in GRUDA-AV
+Bereitstellen und Übertragen der Mutationsdaten über GSB an das Grundbuchamt
 FELDARBEITEN
 Lagefixpunkte (LFP)
 Bestehende LFP
@@ -1544,19 +1568,17 @@ kumulativ angewendet werden
 – Aufsuchen bzw. Suchen vorhandener bzw.
 wegfallender LFP ohne Hilfsmittel
 – Suchen vorhandener LFP mit Hilfsmitteln wie
-Messband, Instrument usw.
-Bei notwendigem Suchen mit Instrument zusätzlich Verrechnen der Pos. 20.14
-Rekonstruktion fehlender LFP
-inkl. Kontrolle und Beurteilung allfälliger Differenzen; notwendige Stationierungen werden mit
-Pos. 20.14 verrechnet.
-Pos. 20.121 und 20.122 können nicht kumulativ
-angewendet werden
-– mit Instrument
-– mit Einmessen ab Rückversicherung
+Messband, Instrument usw. (inkl. Kontrolle)
+Absteckung mit Instrument: Zusätzliche
+Verrechnung über die Pos. 20.13
 Kontrolle LFP
 – Kontrolle LFP mit einfachen Mitteln
 – Kontrolle LFP mit Instrument von
 benachbarten Fixpunkten
+pro kontrollierten LFP; notwendige
+Stationierungen werden mit Pos. 20.13 verrechnet
+– im Rahmen einer periodischen Begehung
+inkl. Ergänzen oder Neuskizzieren des Versicherungsprotokolls
 
 Preisbildendes
 Element
@@ -1578,14 +1600,10 @@ AUFTR
 
 AUFTR
 
-10.0
-
-AUFTR
-
 TP
 Rechnung
 
-42.0
+46.65
 
 AUFTR
 
@@ -1593,7 +1611,7 @@ AUFTR
 
 AUFTR
 
-20.0
+24.65
 
 FP
 
@@ -1606,11 +1624,7 @@ FP
 FP
 FP
 FP
-FP
-FP
 
-78.7
-63.0
 31.5
 31.5
 
@@ -1622,37 +1636,33 @@ Tarifposition
 
 Leistungsbeschrieb
 
-pro kontrollierten LFP; notwendige
-Stationierungen werden mit Pos. 20.14 verrechnet
-20.133 – im Rahmen einer periodischen Begehung
-inkl. Ergänzen oder Neuskizzieren des Versicherungsprotokolls
-20.1331
 – Punkt mit oder ohne zentrischer Rückversicherung
-20.1332
+20.1232
 – Punkt mit exzentrischer Rückversicherung
-20.1333
+20.1233
 – Tachymetrische Aufnahme für Versicherungsprotokoll
-20.134
+20.124
 – mittels freier Stationierung
-Verrechnung unter Pos. 20.14 Stationierung
-20.14 Stationierung: bestehender LFP
+Verrechnung unter Pos. 20.13 Stationierung
+20.13 Stationierung: auf bekanntem LFP
 inkl. notwendiger Messungen zur Kontrolle
-und/oder Detailaufnahme bzw. Absteckung
-20.15 Freie Station für Aufnahme GP
-20.151 Stationierung (analog Pos. 20.14)
-20.152 Anschlusspunkte (analog Pos. 20.111)
+und/oder Detailaufnahme bzw. Absteckung;
+Notwendige Anschlüsse werden mit der
+Pos. 20.11 verrechnet.
+20.14 Freie Station für Aufnahme GP
+20.141 Stationierung (analog Pos. 20.13)
+20.142 Anschlusspunkte (analog Pos. 20.111)
 für 2 LFP
-20.153 Anschlusspunkt (analog Pos. 21.111)
+20.143 Anschlusspunkt (analog Pos. 21.111)
 für 1 GP
-20.16 Freie Station für Aufnahme Situationspunkte
-20.161 Stationierung (analog Pos. 20.14)
-20.162 Anschlusspunkte (analog Pos. 21.111)
+20.15 Freie Station für Aufnahme Situationspunkte
+20.151 Stationierung (analog Pos. 20.13)
+20.152 Anschlusspunkte (analog Pos. 21.111)
 für 3 GP
-20.17 Höhenbestimmung (eines in der Höhe geänderten LFP) nivellitisch
+20.16 Höhenbestimmung (eines in der Höhe geänderten LFP) nivellitisch
 inkl. Kontrolle
-20.18 Höhenbestimmung (eines in der Höhe geänderten LFP) tachymetrisch
-separate Stationierung wird mit Pos. 20.14
-verrechnet
+20.17 Höhenbestimmung (eines in der Höhe geänderten LFP) tachymetrisch oder mit GNSS
+separate Stationierung wird mit Pos. 20.13 verrechnet.
 20.2
 Neue LFP
 20.21 Rekognoszierung, Stationierung inkl. Messung
@@ -1661,11 +1671,21 @@ auf Neupunkt (mit oder ohne Höhe)
 inkl. Verpflockung, Führung der Mutationsskizze
 20.212 – Stationierung inkl. Messung auf Neupunkt
 (mit oder ohne Höhe)
-Messung in 2 Lagen
+Messung in 2 Lagen bzw. 2 GNSS-Sessionen
 20.22 Stationierung inkl. Messung auf Anschlusspunkt
 (mit oder ohne Höhen)
-Messung in 2 Lagen
+Messung in 2 Lagen bzw. 2 GNSS-Sessionen
 20.23 Messung der Rückversicherung
+20.1231
+
+21
+21.1
+
+Grenzpunkte (GP)
+Bestehende GP
+Die Pos. 21.11 und 21.12 bzw. die
+Pos. 21.111 und 21.112 können nicht
+kumulativ angewendet werden.
 
 Preisbildendes
 Element
@@ -1745,56 +1765,7 @@ FP
 
 Tarifposition
 
-Leistungsbeschrieb
-
-21
-21.1
-
-Grenzpunkte (GP)
-Bestehende GP
-Die Pos. 21.11 und 21.12 resp. die
-Pos. 21.111 und 21.112 können nicht
-kumulativ angewendet werden.
-
 21.11
-
-Aufsuchen vorhandener bzw. wegfallender GP
-– Aufsuchen bzw. Suchen ohne Hilfsmittel
-– Suchen mit Hilfsmitteln wie Messband,
-Instrument usw.
-Bei notwendigem Suchen mit Instrument:
-zusätzliches Verrechnen der Pos. 20.14
-Rekonstruktion fehlender GP
-inkl. Kontrolle und Beurteilung allfälliger Differenzen
-Kontrolle vorhandener GP
-(nur für Mutation notwendige GP)
-mit Kontrollmassen oder Absteckung
-Neue GP
-Verpflockung
-– Direktes Festlegen und Verpflocken der
-neuen GP ohne Bedingungen
-– Absteckung der neuen GP mit Bedingungen
-mit einfachen Mitteln, aber ohne Berechnungen
-– Absteckung der neuen GP nach vorgängig
-berechneten Absteckungselementen
-inkl. Kontrolle (eine eventuelle Aufnahme
-dient nur noch zu Kontrollzwecken und ist in
-dieser Position enthalten, keine Neuberechnung)
-Notwendige vorgängige Aufnahmen von
-Zwangspunkten zur Realisierung dieser Position sind mit den entsprechenden Positionen
-dieses Tarifs zu berechnen.
-– Festlegen des Grenzverlaufes innerhalb von Gebäuden (Brandmauern)
-pro Hilfs-GP
-Messung
-– Aufnahme von GP und HGP
-inkl. Kontrolle
-Aufnahme der nach 21.211 und 21.212 festgelegten GP inkl. Kontrolle
-Wegfallende GP
-– Entfernen wegfallende GP, siehe unter
-Versicherung
-Situationspunkte inkl. Gebäudepunkte
-Neue Situation
-
 21.111
 21.112
 
@@ -1815,8 +1786,47 @@ Neue Situation
 
 21.23
 21.231
+
 22
 22.1
+
+Leistungsbeschrieb
+
+Aufsuchen vorhandener bzw. wegfallender GP
+– Aufsuchen bzw. Suchen ohne Hilfsmittel
+– Suchen mit Hilfsmitteln wie Messband, Instrument usw. (inkl. Kontrolle)
+Absteckung mit Instrument: Zusätzliche
+Verrechnung über die Pos. 20.13
+Rekonstruktion fehlender GP
+inkl. Kontrolle und Beurteilung allfälliger Differenzen
+Kontrolle vorhandener GP
+(nur für Mutation notwendige GP)
+mit Kontrollmassen oder Absteckung
+Neue GP
+Verpflockung / Markierung
+– Direktes Festlegen und Verpflocken der
+neuen GP ohne Bedingungen
+– Absteckung der neuen GP mit Bedingungen
+mit einfachen Mitteln, aber ohne Berechnungen
+– Absteckung der neuen GP nach vorgängig
+berechneten Absteckungselementen
+inkl. Kontrolle (eine eventuelle Aufnahme
+dient nur noch zu Kontrollzwecken und ist in
+dieser Position enthalten, keine Neuberechnung)
+Notwendige vorgängige Aufnahmen von
+Zwangspunkten zur Realisierung dieser Position sind mit den entsprechenden Positionen
+dieses Tarifs zu berechnen.
+– Festlegen des Grenzverlaufes innerhalb von Gebäuden (Brandmauern)
+pro Hilfs-GP
+Messung
+– Aufnahme von GP und HGP
+inkl. Kontrolle
+Aufnahme der nach 21.211 und 21.212 festgelegten GP inkl. Kontrolle
+Wegfallende GP
+– Entfernen von wegfallenden GP, siehe unter
+3 Versicherung LFP und GP
+Situationspunkte inkl. Gebäudepunkte
+Neue Situation
 
 Preisbildendes
 Element
@@ -1871,72 +1881,7 @@ Tarifposition
 
 22.11
 
-22.111
-22.112
-3
-30
-
-31
-
-31.1
-31.101
-31.102
-31.103
-31.104
-31.105
-31.106
-31.107
-31.108
-31.109
-
-31.110
-31.111
-
-31.112
-31.113
-31.114
-
 Leistungsbeschrieb
-
-Aufnahme oder Einmessung von Situationsund/oder Gebäudepunkten und/oder Gebäudeeingängen
-inkl. Erheben der Bodenbedeckung/
-Gebäudeart, Hausnummer.
-Ausserordentlicher Aufwand für die Erhebung der Hausnummer wird in Regie abgerechnet.
-– Aufnahme oder Einmessung
-– Doppelaufnahme
-VERSICHERUNG der LFP und GP
-Material
-Die Materialpreise betragen 125% des Ankaufspreises (eingeschlossen allfällige Gehilfenarbeit) ohne Mehrwertsteuer
-Arbeit
-Die Preise verstehen sich inkl. Hilfsmaterial wie
-Mörtel, Beton, Asphalt und dergleichen.
-Grundtypen
-Setzen eines neuen Steines (GP oder LFP)
-Aufrichten und Verkeilen eines vorhandenen
-Steines
-Höhersetzen eines vorhandenen Steines
-Tiefersetzen eines vorhandenen Steines
-Einmeisseln bzw. Bohren und Bemalen eines
-GP-Loches
-Setzen eines kleinen Messingbolzens mit Dübel
-Einlassen eines normalen Messingbolzens und
-Eingiessen mit Zement oder Kunststoffmörtel
-Einlassen eines grossen Messingbolzens und
-Eingiessen mit Zement oder Kunststoffmörtel
-Einbetonieren eines Messingbolzens oder einer
-Eisenröhre
-mit aufgestecktem und einzementiertem Messingbolzen in Betonsockel, ca. 30/30/
-30 cm oder Einbetonieren eines Betoneisens
-inkl. Entwässerung
-Einrammen eines kleinen Eisenrohres,
-zirka 50 cm, mit oder ohne Bolzen
-Einrammen eines grossen Eisenrohres
-oder eines Hartholzpfahles (Mindestlänge
-1 m)
-Einmeisseln und Bemalen eines kleinen Kreuzes (Armlänge 4 cm)
-Einmeisseln und Bemalen eines grossen Kreuzes (Armlänge 8 cm)
-Nachmeisseln und Bemalen eines vorhandenen
-Kreuzes
 
 Preisbildendes
 Element
@@ -1947,11 +1892,113 @@ Detail
 TP
 Rechnung
 
+Aufnahme oder Einmessung von Situationsund/oder Gebäudepunkten und/oder Gebäudeeingängen
+inkl. Erheben der Bodenbedeckung/
+Gebäudeart, Hausnummer.
+Aufnehmen oder Einmessen von Strassenachsen oder Gebäudeeingängen für die Gebäudeadresse
+Auszählvorschriften für Situationspunkte
+(nach HO23)
+Es dürfen nur diejenigen Punkte gezählt werden, die für die Konstruktion notwendig sind:
+Bei Gebäuden werden Absätze mit einem Abstand ≤ 50 cm in den Positionen 22.111 (Aufnahme) und 42.121 (Berechnung) nur als 1
+Punkt gezählt. In der Position 42.131 (Definition) können hingegen alle Ecken mit einem Abstand > 10 cm gezählt werden.
+Bei Mauern wird immer nur eine Seite aufgenommen und verrechnet. Dies gilt auch für die
+Büropositionen (Berechnung und Definition).
+Treppen: je 5 Stufen werden als 1 Situationspunkt bewertet.
+Bei Gebäude- und Situationsmutationen mit
+sehr vielen Elementen ist die Anzahl nicht exakt
+definierter Situationspunkte angemessen zu reduzieren.
+
+Aufnahme von Gebäudeisolationen:
+Das Meldewesen wird vom Amt für Geoinformation zusammen mit dem Amt für Umwelt und
+Energie organisiert.
+Es darf nur 1/2 der Pos. 12 "Gebäudemutation"
+verrechnet werden. Ansonsten gilt der Tarif gemäss Pos. 22.
+22.111 – Aufnahme oder Einmessung
+22.112 – Doppelaufnahme
+3
+30
+
+VERSICHERUNG der LFP und GP
+Material
+Die Materialpreise betragen 125% des Ankaufspreises (inbegriffen allfällige Gehilfenarbeit für
+die Beschaffung und den Transport) ohne
+Mehrwertsteuer.
+
+31
+
+Arbeit
+Die Preise verstehen sich inkl. Hilfsmaterial wie
+Mörtel, Beton, Asphalt und dergleichen.
+
 PT
 PT
 
 8.0
 12.0
+
+9
+
+215.341.1-A1
+
+Tarifposition
+
+Leistungsbeschrieb
+
+31.1
+Grundtypen
+31.101 Setzen eines neuen Steines (GP oder LFP)
+31.102 Aufrichten und Verkeilen eines vorhandenen
+Steines
+31.103 Höhersetzen eines vorhandenen Steines
+31.104 Tiefersetzen eines vorhandenen Steines
+31.105 Einmeisseln bzw. Bohren und Bemalen eines
+GP-Loches
+31.106 Setzen eines kleinen Messingbolzens mit Dübel
+31.107 Einlassen eines normalen Messingbolzens und
+Eingiessen mit Zement oder Kunststoffmörtel
+31.108 Einlassen eines grossen Messingbolzens und
+Eingiessen mit Zement oder Kunststoffmörtel
+31.109 Einbetonieren eines Messingbolzens oder einer
+Eisenröhre
+mit aufgestecktem und einzementiertem Messingbolzen in Betonsockel, ca. 30/30/
+30 cm oder Einbetonieren eines Betoneisens
+inkl. Entwässerung
+31.110 Einrammen eines kleinen Eisenrohres,
+zirka 50 cm, mit oder ohne Bolzen
+31.111 Einrammen eines grossen Eisenrohres
+oder eines Hartholzpfahles (Mindestlänge
+1 m)
+31.112 Einmeisseln und Bemalen eines kleinen Kreuzes (Armlänge 4 cm)
+31.113 Einmeisseln und Bemalen eines grossen Kreuzes (Armlänge 8 cm)
+31.114 Nachmeisseln und Bemalen eines vorhandenen
+Kreuzes
+31.115 Setzen von Kunststoffmarken
+(Mindestlänge 60 cm)
+31.1151 – Einschlagen einer Kunststoffmarke
+31.1152 – Einrammen einer Kunststoffmarke
+31.1153 – Einschrauben einer Kunststoffmarke
+31.1154 – Lochen und Verkeilen einer Kunststoffmarke
+31.116 Entfernen eines Steines (GP oder LFP)
+oder einer Kunststoffmarke
+31.117 Entfernen eines Messingbolzens und
+Wiederherstellung des ursprünglichen
+Zustandes
+31.118 Entfernung eines Kreuzes
+31.2
+Zusatztypen (Zuschläge)
+31.201 Einbetonieren eines Steines
+31.202 Abdecken eines Punktes mit Guss- oder Zementschacht inkl. Aushub für Mehrtiefe
+31.203 Aufbrechen und Wiederherstellen eines
+Schwarzbelages Stärke >3 cm
+
+Preisbildendes
+Element
+
+TP
+Detail
+
+TP
+Rechnung
 
 ANZ
 ANZ
@@ -2001,79 +2048,13 @@ ANZ
 
 19.0
 
-9
-
-215.341.1-A1
-
-Tarifposition
-
-Leistungsbeschrieb
-
-31.115 Setzen von Kunststoffmarken (Mindestlänge 60 cm)
-31.1151 – Einschlagen einer Kunststoffmarke
-31.1152 – Einrammen einer Kunststoffmarke
-31.1153 – Einschrauben einer Kunststoffmarke
-31.1154 – Lochen und Verkeilen einer Kunststoffmarke
-31.116 Entfernen eines Steines (GP oder LFP)
-oder einer Kunststoffmarke
-31.117 Entfernen eines Messingbolzens und
-Wiederherstellung des ursprünglichen
-Zustandes
-31.118 Entfernung eines Kreuzes
-31.2
-Zusatztypen (Zuschläge)
-31.201 Einbetonieren eines Steines
-31.202 Abdecken eines Punktes mit Guss- oder Zementschacht inkl. Aushub für Mehrtiefe
-31.203 Aufbrechen und Wiederherstellen eines
-Schwarzbelages Stärke >3 cm
-31.204 Abbauen eines Lagersteines oder von Fels
-unter der Bodenoberfläche
-mit Schlagbohrhammer innerhalb der erforderlichen Steinsatztiefe
-31.205 Mind. 15 cm tieferes Versetzen für Sicherheitsüberdeckung
-31.206 Zentrisches Versetzen einer Bodenplatte inkl.
-Aushub für Mehrtiefe
-31.207 Setzen eines Rückversicherungsbolzens
-inkl. Einmessen
-31.208 Freilegen einer Bodenplatte
-31.209 Entfernen eines Guss- oder Zementschachtes
-31.210 Entfernen und Wiederherstellen einer Strassenpflästerung oder eines Abschlusses mit
-Verbundsteinen
-31.211 Ausbesserung einer Mauer nach Entfernung eines Steines
-4
-BÜROARBEITEN
-40
-Lagefixpunkte (LFP)
-40.1
-Bestehende LFP
-40.11 Berechnung Abriss
-40.12 Höhenberechnung
-ausgehend von den umliegenden LFP/HFP
-40.13 Nachführung der Dateien
-Koordinatenverzeichnis, Mutationsverzeichnis,
-AV-Datensatz
-40.2
-Neue LFP
-40.21 Bestimmen neuer LFP mit oder ohne
-Höhen
-
-Preisbildendes
-Element
-
-TP
-Detail
-
-TP
-Rechnung
-
 ANZ
-
-19.0
-
 ANZ
 ANZ
 ANZ
 ANZ
 
+19.0
 30.0
 37.0
 56.0
@@ -2096,6 +2077,81 @@ ANZ
 ANZ
 
 109.0
+
+10
+Tarifposition
+
+215.341.1-A1
+
+Leistungsbeschrieb
+
+31.204 Abbauen eines Lagersteines oder von Fels unter der Bodenoberfläche
+mit Schlagbohrhammer innerhalb der erforderlichen Steinsatztiefe
+31.205 Mind. 15 cm tieferes Versetzen für Sicherheitsüberdeckung
+31.206 Zentrisches Versetzen einer Bodenplatte inkl.
+Aushub für Mehrtiefe
+31.207 Setzen eines Rückversicherungsbolzens
+inkl. Einmessen
+31.208 Freilegen einer Bodenplatte
+31.209 Entfernen eines Guss- oder Zementschachtes
+31.210 Entfernen und Wiederherstellen einer Strassenpflästerung oder eines Abschlusses mit Verbundsteinen
+31.211 Ausbesserung einer Mauer nach
+Entfernung eines Steines
+4
+40
+40.1
+40.11
+
+40.12
+40.13
+
+40.2
+40.21
+40.211
+40.212
+40.213
+
+40.214
+40.215
+
+40.216
+40.22
+40.221
+
+BÜROARBEITEN
+Lagefixpunkte (LFP)
+Bestehende LFP
+Berechnung Instrumentenorientierung (Abriss)/Beurteilung der Standardabweichung
+(kann auch im Feld erfolgen)
+Höhenberechnung
+ausgehend von den umliegenden LFP/HFP
+Nachführung der Dateien
+Koordinatenverzeichnis, Mutationsverzeichnis,
+AV-Datensatz
+Neue LFP
+Bestimmen neuer LFP mit oder ohne
+Höhen
+– Studium der Netzänderung/-ergänzung, evtl.
+Versicherungsart
+– Koordinatenberechnung mit oder ohne Höhe
+– Nachführung der Dateien
+Koordinatenverzeichnis, Mutationsverzeichnis,
+AV-Datensatz
+– Beschriftungspositionen festlegen
+– Attributierungen
+NBIdent, Lage- und Höhengenauigkeit, Lageund Höhenzuverlässigkeit, Punktzeichen (Artcode), Protokoll, Nummer
+– Nachführung der LFP-Pläne
+Bestimmen neuer Lagepunkt ohne Versicherung (LFP4)
+– Studium der Netzänderung/-ergänzung (analog Pos. 40.211)
+
+Preisbildendes
+Element
+
+TP
+Detail
+
+TP
+Rechnung
 
 ANZ
 
@@ -2126,9 +2182,11 @@ ANZ
 19.0
 
 FP
-FP
 
 18.0
+
+FP
+
 18.0
 
 FP
@@ -2138,43 +2196,6 @@ FP
 FP
 
 101.3
-
-10
-Tarifposition
-
-215.341.1-A1
-
-Leistungsbeschrieb
-
-Preisbildendes
-Element
-
-TP
-Detail
-
-40.211 – Studium der Netzänderung/-ergänzung, evtl.
-Versicherungsart
-40.212 – Koordinatenberechnung mit oder ohne Höhe
-40.213 – Nachführung der Dateien
-Koordinatenverzeichnis, Mutationsverzeichnis,
-AV-Datensatz
-40.214 – Beschriftungspositionen festlegen
-40.215 – Attributierungen
-NBIdent, Lage- und Höhengenauigkeit, Lageund Höhenzuverlässigkeit, Punktzeichen (Artcode), Protokoll, Nummer
-40.216 – Nachführung der LFP-Pläne
-40.22 Bestimmen neuer Lagepunkt ohne Versicherung (LFP4)
-40.221 – Studium der Netzänderung/-ergänzung
-(analog Pos. 40.211)
-40.222 – Koordinatenberechnung mit oder ohne Höhe
-(analog Pos. 40.212)
-40.23 Freie Station für die Aufnahme von GP
-40.231 – Studium der Netzänderung/-ergänzung
-(analog Pos. 40.211, nur Hälfte)
-40.232 – Berechnung Abriss (analog Pos. 40.11)
-40.233 – Koordinatenberechnung ohne Höhen (analog
-Pos. 40.212)
-40.24 Freie Station für die Aufnahme von Situationspunkten
-40.241 – Berechnung Abriss (analog Pos. 40.11)
 
 FP
 
@@ -2201,6 +2222,31 @@ FP
 
 32.5
 
+50.5
+
+11
+Tarifposition
+
+215.341.1-A1
+
+Leistungsbeschrieb
+
+Preisbildendes
+Element
+
+TP
+Detail
+
+40.222 – Koordinatenberechnung mit oder ohne Höhe
+(analog Pos. 40.212)
+40.23 Freie Station für die Aufnahme von GP
+40.231 – Studium der Netzänderung/-ergänzung (analog Pos. 40.211, nur Hälfte)
+40.232 – Berechnung Instrumentenorientierung (Abriss) (analog Pos. 40.11)
+40.233 – Koordinatenberechnung ohne Höhen
+(analog Pos. 40.212)
+40.24 Freie Station für die Aufnahme von Situationspunkten
+40.241 – Berechnung Abriss (analog Pos. 40.11)
+
 FP
 
 18.0
@@ -2211,17 +2257,18 @@ FP
 16.3
 
 FP
+
+18.0
+
 FP
 
 18.0
-18.0
 
 FP
 
 18.0
 
-40.242 – Koordinatenberechnung mit oder ohne
-Höhen (analog Pos. 40.212, nur Hälfte)
+40.242 – Koordinatenberechnung mit oder ohne Höhen (analog Pos. 40.212, nur Hälfte)
 40.3
 Wegfallende LFP
 40.31 Wegfallende LFP
@@ -2229,21 +2276,6 @@ Wegfallende LFP
 inkl. Nachführung der Dateien
 40.312 – Nachführung der LFP-Pläne
 40.32 Umattributierung LFP in GP
-41
-Grenzpunkte (GP)
-41.1
-Bestehende GP
-41.11 Berechnung Absteckungselemente für
-Rekonstruktionen
-41.12 Nachführung Dateien: Rekonstruktion
-Koordinatenverzeichnis, Mutationsverzeichnis,
-AV-Datensatz
-41.121 – Nachführen der Attribute (Punktzeichen,
--qualität, Genauigkeit, exakt definiert)
-41.122 – Nachführen der grafischen Information
-zur Grenzpunktnummer (Position,
-Orientierung, Ausrichtung des Textes
-und Grösse)
 
 FP
 
@@ -2254,7 +2286,35 @@ FP
 
 10.9
 
-50.5
+41
+41.1
+41.11
+
+Grenzpunkte (GP)
+Bestehende GP
+Berechnung Absteckungselemente für
+Rekonstruktionen
+41.12 Nachführung Dateien: Rekonstruktion
+Koordinatenverzeichnis, Mutationsverzeichnis,
+AV-Datensatz
+41.121 – Nachführen der Attribute (Punktzeichen,
+-qualität, Genauigkeit, exakt definiert)
+41.122 – Nachführen der grafischen Information
+zur Grenzpunktnummer (Position,
+Orientierung, Ausrichtung des Textes
+und Grösse)
+41.123 – Nachführen der grafischen Information
+zu den Grenzpunktzeichen (Orientierung
+der Grenzpunktsymbole)
+41.2
+Neue GP
+41.21 Koordinatenberechnung
+Koordinatenberechnung mit Genauigkeitsnachweis inkl. Nachführung der Dateien
+Pos. 41.211 bis 41.213 sind alternativ anzuwenden.
+41.211 – Berechnung kontrollierter Aufnahmen
+(Doppelaufnahme, Kontrollmasse)
+41.212 – Einrechnung in Gerade oder Kreisbogen
+(nicht kumulativ mit Pos. *.211 und *.213)
 
 52.3
 
@@ -2289,7 +2349,19 @@ GP
 
 7.0
 
-11
+GP
+
+7.0
+
+GP
+
+12.7
+
+GP
+
+16.3
+
+12
 Tarifposition
 
 215.341.1-A1
@@ -2299,23 +2371,17 @@ Leistungsbeschrieb
 Preisbildendes
 Element
 
-41.123 – Nachführen der grafischen Information
-zu den Grenzpunktzeichen (Orientierung
-der Grenzpunktsymbole)
-41.2
-Neue GP
-41.21 Koordinatenberechnung
-Koordinatenberechnung mit Genauigkeitsnachweis inkl. Nachführung der Dateien
-Pos. 41.211 bis 41.213 sind alternativ anzuwenden.
-41.211 – Berechnung kontrollierter Aufnahmen
-(Doppelaufnahme, Kontrollmasse)
-41.212 – Einrechnung in Gerade oder Kreisbogen
+TP
+Detail
+
+TP
+Rechnung
+
 41.213 – Berechnung aufgrund einer Bedingung (z.B.
 Schnittpunkt, Mittelpunkt)
 41.22 Erfassen projektierter GP
 Bearbeitung projektierter GP inkl. Nachführung der Dateien
-41.221 – Berechnung von GP-Koordinaten nach
-Projekt
+41.221 – Berechnung von GP-Koordinaten nach Projekt
 41.222 – Einpassung für Digitalisierung
 41.223 – Bestimmung der Koordinaten durch Abgriff
 41.224 – Berechnung der Absteckungselemente
@@ -2339,31 +2405,16 @@ Grenzpunktsymbole)
 41.244 – Nachführung Grenzliniendefinition
 41.25 Erstellen von Mutationsakten
 Aufstellen und Anfertigen der Messurkunde mit Planbeilage
+41.26 Nachführung neuer Grenzpunkte in Hoheitsgrenzen (Mehraufwand)
+zusätzliche Koordinaten einlesen, Grundstücksdefinition anpassen, Verifikation mit dem WebDienst CheckBE
+41.3
+Wegfallende GP
+41.31 Wegfallende GP. Löschung der Koordinaten
+inkl. Nachführung der Dateien
+41.32 Nachführung Grenzliniendefinition
 
 GP
 
-41.26
-
-GP
-
-Nachführung neuer Grenzpunkte in Hoheitsgrenzen (Mehraufwand)
-
-TP
-Detail
-
-TP
-Rechnung
-
-7.0
-
-GP
-
-12.7
-
-GP
-GP
-
-16.3
 5.8
 
 GP
@@ -2388,6 +2439,11 @@ HGP
 
 5.8
 
+41.33
+
+Nachführung Mutationsdaten
+(NBIdent, Mutname, Muttext, Status, Datum Bearbeitung ab, Datum1, Datum2, GRUDA-Geschäftstyp)
+
 GP
 GP
 
@@ -2409,69 +2465,56 @@ GP
 10.7
 14.6
 
+GP
+
 30.0
 
-12
+GP
+
+3.0
+
+GP
+
+8.5
+
+GP
+
+14.3
+
+13
 Tarifposition
-
-41.3
-41.31
-41.32
-41.33
-
-41.34
-42
-42.1
-
-42.11
-42.111
-42.112
-42.113
-42.114
-42.115
-
-42.12
-42.121
-42.122
-42.123
-42.124
-42.125
-42.126
 
 215.341.1-A1
 
 Leistungsbeschrieb
 
-zusätzliche Koordinaten einlesen, Grundstücksdefinition anpassen, Verifikation mit dem
-Web-Dienst CheckBE
-Wegfallende GP
-Wegfallende GP. Löschung der Koordinaten
-inkl. Nachführung der Dateien
-Nachführung Grenzliniendefinition
-Nachführung Mutationsdaten
-(NBIdent, Mutname, Muttext, Status, Datum
-Bearbeitung ab, Datum1, Datum2, GRUDAGeschäftstyp)
+41.34
+
 Nachführung Dateien Hoheitsgrenze:
 Löschen Grenzpunkte (Mehraufwand)
+
+42
+42.1
+
 Bodenbedeckung inkl. Gebäude
 Neue Situation
 Koordinatenberechnung der Situationspunkte inkl. Nachführung der Dateien
 Projektierte Gebäude
 – Berechnung Situationspunkte für projektierte
-Gebäude
+Bauten sowie Achspunkte und Gebäudeeingänge für Gebäudeadressen
 – Einpassung für Digitalisierung für projektierte
 Gebäude
 – Bestimmung der Koordinaten durch Abgriff
 für projektierte Gebäude
 – Erfassung Geometrie für projektierte Gebäude
-– Gebäudeadresse in GRUDA-AV:
+– Gebäudeadresse in GRUDA-AV und in AVSystem:
 Erfassung Hausnummer, Gebäudeidentifikatoren (BE-GID, EGID)
-Ausserordentlicher Zusatzaufwand für
-die Erhebung der Gebäudeidentifikatoren
-wird nach Aufwand verrechnet.
+– Gebäude- /Versicherungsnummer:
+Datenbeschaffung / AbklärungenDiese Position kann bei nicht funktionierendem Meldewesen zulasten der Gemeinde verrechnet
+werden.
 Erfassung neuer oder veränderter Gebäude/
 Situation
-– Berechnung Situationspunkte aus Aufnahmen/Einmessungen
+– Berechnung Situationspunkte aus Aufnahmen/Einmessungen von Bauten sowie Achspunkte und Gebäudeeingänge für Gebäudeadressen, Situationsänderungen
 – Berechnung Situationspunkte aus Doppelaufnahmen (qualifizierter Situationspunkt)
 – Berechnung Situationspunkte aus geometrischen Bedingungen (Abstände usw.)
 – Einpassung für Digitalisierung
@@ -2479,8 +2522,34 @@ Situation
 ab Plan
 – Gebäudeadresse in AV-System: Erfassung
 Hausnummer, Gebäudeeingang und
--identifikatoren (BE-GID, EGID, EDID)
-Ausführung mit Gebäudemutation; inkl. Positionierung
+-identifikatoren (BEGID, EGID, EDID)
+Ausführung mit Gebäudemutation;
+inkl. Positionierung
+– Gebäude- /Versicherungsnummer:
+Datenbeschaffung / Abklärungen
+Diese Position kann bei nicht funktionierendem Meldewesen zulasten der Gemeinde
+verrechnet werden.
+
+42.11
+42.111
+
+42.112
+42.113
+42.114
+42.115
+
+42.116
+
+42.12
+42.121
+
+42.122
+42.123
+42.124
+42.125
+42.126
+
+42.127
 
 Preisbildendes
 Element
@@ -2490,16 +2559,6 @@ Detail
 
 TP
 Rechnung
-
-GP
-
-3.0
-
-GP
-GP
-
-8.5
-14.3
 
 GP
 
@@ -2525,6 +2584,10 @@ GEB
 
 16.0
 
+GEB
+
+16.4
+
 PT
 
 5.8
@@ -2547,20 +2610,26 @@ GEB
 
 16.0
 
-13
+GEB
+
+16.4
+
+14
 Tarifposition
 
 215.341.1-A1
 
 Leistungsbeschrieb
 
-42.127 – Gebäudeadresse: Nachführung Lokalisation: Geometrie inkl. Positionierung Name
+42.128 – Gebäudeadresse: Nachführung Lokalisation: Geometrie inkl. Positionierung Name
 Ausführung mit Gebäudemutation;
-pro Achspunkt, Geometriepunkt (Knoten, Zwischenpunkte, Perimeter)
+pro Achspunkt, Geometriepunkt
+(Knoten, Zwischenpunkte, Perimeter)
 42.13 Nachführung AV-Datensatz
-42.131 – Definition neue Geometrie Gebäude
-und/oder Bodenbedeckung und/oder
+42.131 – Definition neue Geometrie Gebäude und/oder Bodenbedeckung und/oder
 Einzelobjekte
+Wird der gleiche Punkt in der Bodenbedeckung und den Einzelobjekten verrechnet, ist
+der zusätzliche Aufwand zu begründen.
 42.132 – Erheben und Erfassen Gebäudenamen (als
 Bestandteil der Gebäudeadresse,
 z.B. Chalet Enzian, Post). Gebäudename ist
@@ -2576,22 +2645,24 @@ Gebäude
 42.23 Nachführung Dateien Hoheitsgrenze: gelöschte
 Situationspunkte (Mehraufwand)
 43
-Flächen
 43.1
+43.11
+
+Flächen
 Grundstückflächen
-43.11 Berechnung der Grundstückflächen (neue und
+Berechnung der Grundstückflächen (neue und
 veränderte Grundstücke) inkl. 1 Planbeilage
 43.111 – Berechnung der neuen und veränderten
 Grundstücke inkl. Kontrolle
 inkl. Definition Mutationsperimeter
 (innerer/äusserer Mutationsperimeter),
-inkl. Erheben und Erfassen der Attribute (Identifikator, NBIdent, Nummer, Nummer Teilgrundstück), inkl. Mehraufwand für die Bestimmung
-allfälliger Teilgrundstücksflächen
+inkl. Erheben und Erfassen der Attribute
+(Identifikator, NBIdent, Nummer, Nummer
+Teilgrundstück), inkl. Mehraufwand für die
+Bestimmung allfälliger Teilgrundstücksflächen
 43.112 – Nachführung der Dateien in der AV
 Flächenverzeichnis/Liegenschaftsbeschrieb/Arealstatistik
-43.113 – Nachführung der Dateien in GRUDA-AV
-Flächenverzeichnis/Liegenschaftsbeschrieb/Arealstatistik
-43.114 – Ausfertigen der Mutationstabelle
+43.113 – Ausfertigen der Mutationstabelle
 inkl. 1 Planbeilage
 bei ungenügender Plangrundlage nach kantonaler Weisung
 43.12 Weitere Planbeilagen pro Format A4
@@ -2636,7 +2707,7 @@ PT
 
 GRST
 
-76.8
+70.80
 
 GRST
 
@@ -2648,75 +2719,38 @@ GRST
 
 GRST
 
-6.0
-
-GRST
-
 14.5
 
 PLAN
 
 7.5
 
-14
+15
 Tarifposition
 
+43.13
+43.14
+
+43.2
+43.21
+
 215.341.1-A1
-Preisbildendes
-Element
 
 Leistungsbeschrieb
-
-43.13
 
 Weitere Planbeilagen pro Format grösser
 als A3
-43.14 Berechnung der Teilflächen inkl. Kontrolle und
+Berechnung der Teilflächen inkl. Kontrolle und
 Berechnung allfälliger Schnittpunkte
 inkl. allfälliger Flächendefinition
-43.2
+Als Teilfläche gilt eine Fläche, die nicht selbstständiges Grundstück war oder wird.
 Kulturflächen
-43.21 Berechnung der neuen und veränderten Kulturflächen inkl. Gebäudeflächen
-Differenzbildung gilt nicht als Flächenberechnung.
-43.211 – Berechnung der neuen bzw. der veränderten
-Kulturflächen inkl. Erheben und
+Berechnung der neuen und veränderten Kulturflächen inkl. Gebäudeflächen. Erheben und
 Erfassen der Attribute (Art der Bodenbedeckung)
-43.212 – Nachführung der Dateien in der AV
-Flächenverzeichnis, Liegenschaftsbeschrieb,
-Mutationsverzeichnis, Arealstatistik
-43.213 – Nachführung der Dateien in GRUDA-AV
-Flächenverzeichnis, Liegenschaftsbeschrieb,
-Mutationsverzeichnis, Arealstatistik
-44
-Hoheitsgrenzen
-44.1
-Nachführung Hoheitsgrenzen
-infolge Mutation Nachbargemeinde
+Differenzbildung gilt nicht als Flächenberechnung.
 
-Tarifposition
-
-Leistungsbeschrieb
-
-45
-
-Datenbewirtschaftung
-
-45.1
-
-Planausgabe
-inkl. Erstellung Abgabedokumente, Produktebeschreibung, Material
-
-45.11
-
-Administrative
-Bearbeitung
-Entgegennahme des Auftrages, Erteilen der
-erforderlichen Auskünfte, Kontrolle der
-Ausführung, Abrechnung und Versand
-
-45.12
-
-Technische Bearbeitung
+Preisbildendes
+Element
 
 TP
 Detail
@@ -2734,187 +2768,128 @@ TFL
 
 KFL
 
-47.7
+14.60
 
-KFL
+44
+44.1
 
-14.6
+Hoheitsgrenzen
+Nachführung Hoheitsgrenzen
+infolge Mutation Nachbargemeinde
 
-KFL
+45
 
-27.1
+Zugang und Nutzung der Daten
 
-KFL
+45.1
 
-6.0
+Zugang durch Darstellungs- und DownloadDienste (Pläne im Format PDF)
 
-nach Aufwand
+45.2
 
-Preisbildendes
-Element
+Datenabgabe
+Frei wählbare Ausschnitte, inkl. Erstellung Abgabedokumente und Produktbeschreibung.
+Zusätzlich bestellte Dienstleistungen können
+über die Positionen 45.31/45.32, 45.33 oder
+45.51/45.52 abgerechnet werden.
 
-Taxpunkte
-Rechnung
+45.21
+
+Administrative Bearbeitung
+Entgegennahme des Auftrages, Erteilen der
+erforderlichen Auskünfte, Abrechnung
+
+45.211
+
+Bei Vorauszahlung
+
+AUFTR
+
+12.5
+
+45.212
+
+Bei Rechnungsstellung
 
 AUFTR
 
 25.0
 
+45.22
+
+Technische Bearbeitung
+Bereitstellung, Kontrolle und Versand
+
+nach Aufwand
+
+gebührenfrei
+
+16
+Tarifposition
+
+215.341.1-A1
+
+Leistungsbeschrieb
+
+Preisbildendes Element
+
+TP
+Detail
+
+TP
+Rechnung
+
+45.221 Abgabe digitale Daten
+Erstellung Datenauszüge in einem
+üblichen Datenmodell und -format wie z.B.
+Interlis 1 und 2, DXF, DWG, SHP und Versand per Email oder Download-Link
+
 AUFTR
 
 8.0
 
-45.121 Lieferung von
-grafischen
-Produkten
-Standardauszüge aus:
-– Plan für das Grundbuch
-– Übersichtsplan
-– Spezialplan wie Fixpunktnetzplan, Punktnummernplan
-– Blatteinteilungsplan, Mutationsplan
-45.1211 – Aufbereitung:
-Bereitstellung des verlangten Planes
+45.222 Abgabe Plan auf Papier
+Bereitstellung des
+verlangten Planes, Kontrolle der
+Ausführung inkl. Anbringen der
+erforderlichen Hinweise (Gemeinde,
+Plannummer, Nordrichtung, Massstab,
+Koordinaten, Bewilligungsvermerk,
+Ort, Datum, Ausgabestelle)
 
-15
+AUFTR
 
-Tarifposition
+8.0
 
-215.341.1-A1
-Preisbildendes
-Element
-
-Leistungsbeschrieb
-
-Taxpunkte
-Rechnung
-
-45.1212 – Ausgabe reprotechnisch:
-inkl. Anbringen der erforderlichen Hinweise
-(Gemeinde, Plannummer, Nordrichtung,
-Massstab, Koordinaten, Bewilligungsvermerk, Ort, Datum, Ausgabestelle)
+45.2221 Ausgabe Plan, Verpackung und Versand
+Postgebühren können zusätzlich verrechnet
+werden.
 
 A4/A3
 
 7.5
 
-45.1213 – Ausgabe reprotechnisch:
-inkl. Anbringen der erforderlichen Hinweise
-(Gemeinde, Plannummer, Nordrichtung,
-Massstab, Koordinaten, Bewilligungsvermerk, Ort, Datum, Ausgabestelle)
+45.2222 Ausgabe Plan, Verpackung und Versand
+Postgebühren können zusätzlich verrechnet
+werden.
 
->A3
+> A3
 
-17
-
-45.1214 – Ausgabe
-(unbeglaubigt)
-ohne Bearbeitung,
-bezahlung
-
-A4/A3
-
-12
-
-45.211 Administrative Bearbeitung
-Entgegennahme des Auftrages, Erteilen
-der erforderlichen Auskünfte, Kontrolle
-der Ausführung, Abrechnung und Versand
-Lieferung des ersten Datensatzes
-
-DATEI
-
-115.0
-
-45.212 Bei gleichzeitiger Bestellung von mehreren Dateien:
-Lieferung von Folgedateien
-
-DATEI
-
-51.0
-
-DATEI
-
-230.0
-
-Orientierungskopie
-abgeholt
-
-und
-
-Bar-
-
-45.2
-
-– Ausgabe elektronischer Daten
-inkl. Erstellung Abgabedokumente, Produktebeschreibung,
-Material,
-Datenträger
-
-45.21
-
-Aus der letzten periodischen Lieferung an
-das AGI vorhandene Datensätze im Format
-Interlis. Lieferung elektronisch oder mittels
-Datenträger. Einheit Gemeinde (Kreis)
-
-45.22
-
-Konfektionierung von Daten aus dem
-AV-Produktionssystem (tagesaktuell).
-Extraktion von Ausschnitten, Erstellung
-Datenauszüge (z.B. AVR), Erstellung der
-Datei in einem der Formate Interlis, DXF,
-DWG, DGN
-Inkl. notwendiger Ergänzungen für Baugesuchsgrundlagen
-Entgegennahme des Auftrages, Erteilen
-der erforderlichen Auskünfte, Kontrolle
-der Ausführung, Abrechnung und Versand
-
-45.221 Datensatz grösser als Plotformat A3 im
-Massstab 1:500–1:2000
-45.2211 – Erste Datei
-
-16
-
-215.341.1-A1
-Preisbildendes
-Element
-
-Taxpunkte
-Rechnung
-
-45.2212 Bei gleichzeitiger Bestellung von mehreren
-Dateien:
-– pro Folgedatei
-
-DATEI
-
-165.0
-
-45.222 Datensatz bis Plotformat A3 im Massstab
-1:500–1:2000
-
-DATEI
-
-153.0
+17.0
 
 VERZ
 
 26.0
 
-Tarifposition
-
-Leistungsbeschrieb
-
 45.3
 
 Lieferung von Listen und Verzeichnissen
 Standardauszüge ab Datensatz (Ausgabe
-auf Printer oder EDV-Datenträger oder über
-Telekommunikation). Bereitstellung des
-Systems, Selektion der Daten, Ausdruck
-der Daten, Durchführung der Übermittlung,
-Beschreiben und Beschriften des Datenträgers
+auf Drucker oder digital per Email oder auf
+Datenträger). Bereitstellung des Systems,
+Selektion der Daten, Ausdruck der Daten
+bzw. PDF-Generierung, Durchführung der
+Übermittlung
 
 45.31
 
@@ -2945,8 +2920,7 @@ Sonderkosten
 
 45.41
 
-Erfassung bzw. Ergänzung von fehlenden
-oder unvollständigen Daten
+Erfassung bzw. Ergänzung von fehlenden oder unvollständigen Daten
 
 nach Aufwand
 
@@ -2961,12 +2935,26 @@ nach Aufwand
 
 Beglaubigung
 
+17
+Tarifposition
+
+215.341.1-A1
+
+Leistungsbeschrieb
+
+Preisbildendes Element
+
+TP
+Detail
+
+TP
+Rechnung
+
 45.51
 
-Beglaubigung
-anlässlich
-Planausgabe
-Bei mehreren Kopien: nur einmal verrechnen
+Beglaubigung anlässlich Planausgabe
+Bei mehreren Kopien: nur einmal
+verrechnen
 
 BEGL
 
@@ -2974,80 +2962,84 @@ BEGL
 
 45.52
 
-Nachträgliche
-kontrolle
+Nachträgliche Beglaubigung mit Nachkontrolle
 
 BEGL
 
-39.0
-
-Beglaubigung
-
-mit
-
-Nach-
-
-17
-
-Tarifposition
+60.0
 
 45.6
 
-215.341.1-A1
-
-Leistungsbeschrieb
-
 Datenhaltung und Datenlieferung
-Die Datenhaltungskosten werden von der
-Gemeinde getragen. Die Auftraggeber von
-Nachführungen der AV bezahlen der Gemeinde 1,5% der «Totalkosten Auftraggeber» an die Datenhaltungskosten.
+Die Kosten für die Datenhaltung werden
+gemeinsam von der Auftraggeberin oder
+vom Auftraggeber und der Gemeinde wie
+folgt getragen:
 
-Preisbildendes
-Element
-
-Taxpunkte
-Rechnung
-
-2.7%
-
-Verrechnung
-von 2,7% der
-Totalkosten
-des Auftrages
-zulasten Auftraggeber
-(1,5% Datenhaltung + 1,2%
-Datenlieferung)
-
-Die ereignisbezogene Datenlieferung an die
-kantonale Fachstelle gemäss Artikel 7
-KGeoIG wird mit 1,2% der «Totalkosten
-Auftraggeber» dem Auftraggeber verrechnet.
-Die Kosten für Datensicherung gemäss SN
-612010 und Datenhaltung werden jährlich
-wie folgt entschädigt:
 45.61
 
-Grundpauschale pro Gemeinde
+Kosten Auftraggeberin oder Auftraggeber
+(von Nachführungen der AV)
+Der Anteil der Auftraggeberin oder des Auftraggebers an den Datenhaltungskosten beträgt 3,4% der «Gesamtkosten Auftraggeberin oder Auftraggeber».
+Die periodischen Datenlieferungen an die
+kantonale Fachstelle gemäss Artikel 7
+KGeoIG und einen Anteil an den Datenkonverter werden mit 1,3% der «Gesamtkosten
+Auftraggeberin oder Auftraggeber» der Auftraggeberin oder dem Auftraggeber verrechnet.
 
-GDE
+4.7%
 
-300.0
+Verrechnung
+von 4,7% der
+Gesamtkosten
+des Auftrages
+zulasten
+Auftraggeberin
+oder Auftraggeber
 
 45.62
 
-Datenhaltungskosten
-Die massgebende Datenmenge in MB
-entspricht der Grösse des ITF-Files, das
-aus den AV-Daten des gesamten Gemeindegebiets im Modell DM.01 mittels Interlis
-entsteht.
+Kosten Gemeinde
+Die Kosten für Daten- und Informationssicherheit gemäss den entsprechenden, verbindlichen Normen und der Anteil an den
+Datenhaltungskosten werden jährlich durch
+die Gemeinden wie folgt entschädigt:
 
-MB
+45.621 Daten- und Informationssicherheit
 
-350.0
+GDE
+
+340.0
+
+45.622 Datenhaltungskosten
+Die Gebühren je Gemeinde werden alle
+acht Jahre, vor Ablauf der Nachführungsperiode, neu berechnet und durch das Amt für
+Geoinformation publiziert.
+Nach erfolgten Fusionen von Gemeinden
+wird die Gebühr für die betroffene Gemeinde
+neu berechnet.
+
+GDE
+
+-3.24 x
+EW RANG
++ 1150
 
 46
 
 Allgemeine Auskunft
+
+18
+Tarifposition
+
+215.341.1-A1
+Preisbildendes Element
+
+Leistungsbeschrieb
+
+TP
+Detail
+
+TP
+Rechnung
 
 46.1
 
@@ -3055,7 +3047,7 @@ Auskunftserteilung im Zusammenhang
 mit der amtlichen Vermessung
 Kosten für Auskunftserteilung, Geschäftsverkehr mit Aufsichtsbehörden und anderen
 Amtsstellen, die nicht im Zusammenhang
-mit einem Auftrag stehen
+mit einem Auftrag stehen.
 
 GDE
 
@@ -3067,15 +3059,15 @@ Nachführungsumsatzes AV
 46.2
 
 GRUDIS
-Entschädigung der Kosten für den Zugang
-zum Auskunftssystem GRUDIS
+Die Kosten für den Zugang der Nachführungsgeometerinnen und Nachführungsgeometer zum Auskunftssystem GRUDIS
+gemäss der Gebührenverordnung (GebV;
+BSG 154.21) werden durch die Gemeinde
+getragen. Es können die Kosten gemäss
+GebV in CHF weiterverrechnet werden.
 
 GDE
 
-1%
-des gesamten
-jährlichen
-Nachführungsumsatzes AV
+gemäss GebV
 
 1.3 Zuschläge zu den Feldarbeiten
 Für die Feldarbeiten inkl. Versicherung werden unter bestimmten Voraussetzungen
@@ -3091,22 +3083,29 @@ Zuschlag für Verkehrsbehinderung
 
 Der definitive Zuschlag Zi entspricht der Summe obiger Zuschläge.
 
-18
-
-215.341.1-A1
-
 1.3.1 Neigungszuschlag (Zia)
 Sämtliche Feldakkordpreise inkl. Versicherung werden um den Neigungszuschlag erhöht.
-Dabei entspricht die Neigung in Prozent dem entsprechenden Zuschlag in Prozent (z.B.
-10% Geländeneigung = 10% Zuschlag). Der Neigungszuschlag kann nur eingesetzt
-werden, wenn durch die Neigung des Gebietes die Vermessungs- und
-Vermarkungsarbeiten effektiv erschwert werden.
+Dabei entspricht die Neigung in Prozent dem entsprechenden Zuschlag in Prozent (z.B. 10%
+Geländeneigung = 10% Zuschlag). Der Neigungszuschlag kann nur eingesetzt werden, wenn
+durch die Neigung des Gebietes die Vermessungs- und Vermarkungsarbeiten effektiv
+erschwert werden.
 
 1.3.2 Zuschlag für Sichtbehinderung (Zib)
 Sämtliche Feldakkordpreise
 Sichtbehinderung erhöht.
 
 inkl.
+
+Der Zuschlag beträgt
+10%
+20%
+30%
+40%
+
+für schwache Sichtbehinderung
+für mittelstarke Sichtbehinderung
+für starke Sichtbehinderung
+für sehr starke Sichtbehinderung
 
 Versicherung
 
@@ -3120,16 +3119,9 @@ Zuschlag
 
 für
 
-Der Zuschlag beträgt
-10%
-20%
-30%
-40%
+19
 
-für schwache Sichtbehinderung
-für mittelstarke Sichtbehinderung
-für starke Sichtbehinderung
-für sehr starke Sichtbehinderung
+215.341.1-A1
 
 Zuschläge für Sichtbehinderungen dürfen nur eingesetzt werden, wenn es nicht möglich ist,
 diese Behinderungen durch die Wahl einer anderen Aufnahmedisposition zu eliminieren (z.
@@ -3165,8 +3157,9 @@ ist, diese Behinderungen durch die Wahl einer anderen Aufnahmedisposition zu eli
 (z. B. freie Station).
 
 1.4 Dislokationsentschädigung
-Mit der Dislokationsentschädigung wird der Zeitaufwand für die Verschiebung der Messbzw. Vermarkungsequipe innerhalb der Nachführungsgemeinde ins Mutationsgebiet und
-zurück entschädigt. Es wird keine Entschädigung für das Fahrzeug ausgerichtet.
+Mit der Dislokationsentschädigung wird der Zeitaufwand für die Verschiebung der Mess- bzw.
+Vermarkungsequipe innerhalb der Nachführungsgemeinde ins Mutationsgebiet und zurück
+entschädigt. Es wird keine Entschädigung für das Fahrzeug ausgerichtet.
 Sämtliche Feldakkordpreise inkl. Versicherung werden um den Dislokationszuschlag erhöht.
 r = U / 2
 v = 40
@@ -3186,10 +3179,6 @@ c = Dislokationszeit in Minuten
 z = tägliche Arbeitszeit in Minuten (41-Stunden-Woche)
 D = Dislokationszuschlag in %
 
-19
-
-215.341.1-A1
-
 Die Berechnung des Dislokationszuschlages für jede Gemeinde erfolgt durch die Vermessungsaufsicht.
 
 2. Tarif nach Zeitaufwand
@@ -3197,16 +3186,24 @@ Die Berechnung des Dislokationszuschlages für jede Gemeinde erfolgt durch die V
 Folgende Verrichtungen werden nach Zeitaufwand entschädigt:
 
 2.1.1 Mit Funktionslöhnen:
-– Verrichtungen, die nicht in den Arbeitspositionen umschrieben sind;
-– grossräumige Umnummerierungen von Gebäuden;
-– kleinere Rekonstruktionen von Grenzzeichen mit weniger als 500 Taxpunkten.
+– Verrichtungen, die nicht in den Arbeitspositionen umschrieben sind
+– grossräumige Umnummerierungen von Gebäuden
+– kleinere Rekonstruktionen von Grenzzeichen mit weniger als 500 Taxpunkten
+
+20
 
 2.1.2 Mit Zeitmitteltarif:
 – reine Kulturgrenzmutationen
-– Grossmutationen und -rekonstruktionen (mehr als 25 000 Taxpunkte).
+– Grossmutationen und -rekonstruktionen (mehr als 25 000 Taxpunkte)
+
+215.341.1-A1
+
+21
+
+215.341.1-A1
 
 2.2 Umschreibung der Funktionen, der Stufen und der Stundenansätze
-2.2.1 Funktion
+2.2.1 Funktionen
 1
 
 Technisches Personal
@@ -3239,6 +3236,11 @@ G
 Sekretariatshilfspersonal
 G
 Hilfspersonal
+Qualifizierte Messassistentin oder qualifizierter Messassistent G
+Messassistentin oder Messassistent
+G
+Lernende 1. und 2. Lehrjahr
+Lernende 3. und 4. Lehrjahr
 
 Stufen
 2
@@ -3275,24 +3277,6 @@ D
 E
 F
 
-20
-
-215.341.1-A1
-1
-
-Qualifizierte Messassistentin oder qualifizierter Messassistent
-Messassistentin oder Messassistent
-Lernende 1. bis 2. Lehrjahr
-Lernende 3. bis 4. Lehrjahr
-
-G
-G
-
-Stufen
-2
-
-3
-
 F
 E
 G
@@ -3300,7 +3284,7 @@ F
 ½ G
 ¾ G
 
-21
+22
 
 215.341.1-A1
 
@@ -3311,14 +3295,10 @@ Stufe 2
 Stufe 3
 
 Wenig Erfahrung. Abgeschlossene Grundausbildung bzw. Anlernzeit.
-Kenntnisse und Erfahrungen, welche die selbstständige Bearbeitung einer
-Aufgabe ermöglichen. Die Einstufung erfolgt bei entsprechendem Nachweis,
-sonst in der Regel zwei Jahre nach Lehrabschluss bzw. fünf Jahren Praxis
-nach Abschluss einer höheren Ausbildung.
-Grosse Erfahrungen und Kenntnisse oder Spezialausbildung, welche die
-selbstständige Bearbeitung schwieriger Aufgaben ermöglichen. Die Einstufung
-erfolgt bei entsprechendem Nachweis, sonst in der Regel nach zehnjähriger
-Praxis.
+Kenntnisse und Erfahrungen, welche die selbstständige Bearbeitung einer Aufgabe ermöglichen. Die Einstufung erfolgt bei entsprechendem Nachweis, sonst
+in der Regel zwei Jahre nach Lehrabschluss bzw. fünf Jahren Praxis nach Abschluss einer höheren Ausbildung.
+Grosse Erfahrungen und Kenntnisse oder Spezialausbildung, welche die selbstständige Bearbeitung schwieriger Aufgaben ermöglichen. Die Einstufung erfolgt
+bei entsprechendem Nachweis, sonst in der Regel nach zehnjähriger Praxis.
 
 2.2.3 Stundenansätze
 Kategorie
@@ -3362,77 +3342,116 @@ Grossmutationen und -rekonstruktionen
 Z = 0.7
 Z = 0.762
 
+23
+
+215.341.1-A1
+
 Verzeichnis der verwendeten Abkürzungen
 Abkürzung
 
 Beschreibung
 
-HFP
-NBIdent
-LFP4
-Mutname
-Muttext
-GRUDA
-GRUDA-AV
-BE-GID
-EGID
-EDID
+AGI
+AV
+AVGBS
 
+Amt für Geoinformation
+Amtliche Vermessung
+Schnittstelle für den Datenaustausch zwischen
+dem Grundbuch und der amtlichen Vermessung
+Prozess AV-Mutation
+Kantonaler Gebäudeidentifikator
+Datenmodell 2001 der amtlichen Vermessung
+CAD-Dateiformat «drawing»
+CAD-Dateiformat
+«Drawing Interchange Format»
+Eidgenössischer Eingangsidentifikator
+Eidgenössischer Gebäudeidentifikator
+Elektronische Datenverarbeitung
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)1
+Global Navigation Satellite System
+Grundstücksdatenbank des Kantons
+Grundstückdateninformationssystems
+des Kantons
+Prozess Aktualisierung
+Grundstückbeschreibung
 Höhenfixpunkt
-Nummerierungsbereich-Identifikator
-Lagefixpunkt 4. Ordnung
+Datenbeschreibungssprache und
+Transferformat für Geodaten
+Kantonales Geoinformationsgesetz vom
+8. Juni 2015 (KGeolG)2
+Lagefixpunkt/Lagefixpunkt 4. Ordnung
 Mutationsname
 Mutationstext
-Grundstücksdatenbank des Kantons Bern
-Erneuerte GRUDA, Version 2010
-Kantonaler Gebäudeidentifikator
-Eidgenössischer Gebäudeidentifikator
-Eidgenössischer Eingangsidentifikator
+Nummerierungsbereich-Identifikator
+Dokument-Dateiformat
+«Portable Document Format»
+Geodaten-Dateiformat «Shapefile»
 
-22
-
-215.341.1-A1
-
-Abkürzung
-
-Beschreibung
-
-AV
-AVR
-
-Amtliche Vermessung
-Amtliche Vermessung mit reduziertem Inhalt (Geoprodukt)
-Amt für Geoinformation
-Datenformat (Interlis)
-Datenformate marktgängiger GIS-Software
-
-AGI
-ITF
-DXF, DWG,
-DGN
-SN 612010
+AVMUT
+BEGID
 DM.01
-GRUDIS
+DWG
+DXF
+EDID
+EGID
+EDV
+GebV
 
-Schweizer Norm Nr. 612’010
-Datenmodell 2001 der amtlichen Vermessung
-Grundstückdateninformationssystems des Kantons Bern
+GNSS
+GRUDA-AV
+GRUDIS
+GSB
+HFP
+Interlis 1 und 2
+(ITF/XTF)
+KGeolG
+LFP/LFP4
+Mutname
+Muttext
+NBIdent
+PDF
+SHP
+1
+2
+
+BSG 154.21
+BSG 215.341
 
 1
 
 215.341.1-A2
 
 Anhang 2 zu Artikel 16
-(Stand 01.01.2016)
+(Stand 01.01.2024)
 
 Taxpunktwert
 Der Taxpunktwert (TW) wird wie folgt berechnet:
-TW = 1,10 × 0,2 + 0,8 ×
+TWi = TW0 x P
+Teuerungsberechnung nach SIA 126 «Preisänderung infolge Teuerung bei Planerleistungen»:
 
-Landesindex der Konsumentenpreise im Oktober des Vorjahres
-Landesindex der Konsumentenpreise im Oktober 1995 (102,8)
+TWi: Aktueller Taxpunktwert
+TW0: Referenz-Taxpunktwert: 2017 = 1.19
+P:
 
-Franken
+Teuerung
 
-Die Vermessungsaufsicht gibt den maximal zulässigen Taxpunktwert alljährlich auf den 1.
-Januar bekannt.
+Ki:
+
+Landesindex der Konsumentenpreise LIK
+Ki = LIK Vorjahr (i-1)1
+K0 = Referenzjahr: Oktober 2016 = 97.6
+
+Li:
+
+Schweizer Lohnindex SLI
+Li = SLI Vorjahr (i-1)1
+L0 = Referenzjahr: 2016 = 103.7
+
+Die Vermessungsaufsicht gibt den maximal zulässigen Taxpunktwert jährlich auf den
+1. Januar bekannt.
+
+1
+
+Letzter verfügbarer LIK/SLI, da Publikation durch Bundesamt für Statistik (BFS) jeweils ein Jahr
+verzögert erfolgt: Für den LIK ist der Stichmonat der Oktober. Der SLI wird nur einmal jährlich publiziert.
