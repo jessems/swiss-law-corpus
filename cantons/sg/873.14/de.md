@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.14"
 title: "Geschäftsreglement der Gebäudeversicherung St.Gallen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.14/versions/3163/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.14/versions/3561/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33474"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement der Gebäudeversicherung St.Gallen
 
-vom 22.03.2021 (Stand 01.01.2021)
+vom 22.03.2021 (Stand 01.01.2024)
 
 Der Verwaltungsrat der Gebäudeversicherung St.Gallen
 
@@ -125,7 +125,7 @@ als Geschäftsreglement:[^2]
 - e) Festlegung der Ansätze für die Entschädigung der politischen Gemeinden für die Mitwirkung in der Gebäudeversicherung;
 - f) Kenntnisnahme von Versicherungsleistungen, wenn die Schadensumme Fr. 500'000.– übersteigt;
 - g) Beschlussfassung über die Ausrichtung einer zusätzlichen Versicherungsleistung nach Art. 37<sup>bis</sup> Abs. 1 GVG;
-- h) Gewährung von Beiträgen nach der Verordnung über Beiträge zur Verhütung von Elementarschäden vom 11. Dezember 2012[^10] und aus dem Feuerschutzfonds[^11] von mehr als Fr. 100'000.–, im Bereich Löschwasser von mehr als Fr. 150'000.–;
+- h)\* Gewährung von Beiträgen aus dem Feuerschutzfonds[^10] an Projekte im Bereich Löschwasser, deren Gesamtkosten 10 Mio. Franken übersteigen;
 - i) Beschlussfassung über Eintritt in oder Austritt aus Gemeinschaftsorganisationen der kantonalen Gebäudeversicherungen oder Verbänden mit besonderer geschäftspolitischer Bedeutung;
 - j) Rekursentscheide gegen Verfügungen und Entscheide der Verwaltung im Bereich der Versicherung.
 
@@ -151,11 +151,11 @@ als Geschäftsreglement:[^2]
 
 <sup>2</sup> Der Gesamtverwaltungsrat entscheidet, ob ein Ausstandsgrund gegeben ist. Wird ein solcher bejaht, ist das Mitglied weder bei der Diskussion noch bei der Abstimmung anwesend. Auch die Abgabe einer Stellungnahme vor der Diskussion ist ausgeschlossen, um die Willensbildung nicht zu beeinflussen.
 
-# (4.) IV. Revisionsstelle[^12]
+# (4.) IV. Revisionsstelle[^11]
 
 ###### Art. 12 Auftrag
 
-<sup>1</sup> Die Revisionsstelle übt ihr Mandat nach den Bestimmungen des Staatsverwaltungsgesetzes vom 16. Juni 1994[^13] aus.
+<sup>1</sup> Die Revisionsstelle übt ihr Mandat nach den Bestimmungen des Staatsverwaltungsgesetzes vom 16. Juni 1994[^12] aus.
 
 ###### Art. 13 Berichterstattung
 
@@ -170,12 +170,14 @@ nGS 2021-038
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2021-038 | 22.03.2021 | 01.01.2021 |
+| Art. 8, Abs. 1, h) | geändert | 2023-082 | 03.11.2023 | 01.01.2024 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 22.03.2021 | 01.01.2021 | Erlass | Grunderlass | 2021-038 |
+| 03.11.2023 | 01.01.2024 | Art. 8, Abs. 1, h) | geändert | 2023-082 |
 
 [^1]: sGS 873.1.
 [^2]: Von der Regierung genehmigt am 27. April 2021; rückwirkend in Vollzug ab 1. Januar 2021.
@@ -186,7 +188,6 @@ nGS 2021-038
 [^7]: Vgl. Art. 3 Abs. 1 Ziff. 2 GVG.
 [^8]: Vgl. Art. 5<sup>bis</sup> GVG, unter Berücksichtigung von Art. 7 GVG, sowie Art. 11 Abs. 3 der Verordnung zum Gesetz über die Gebäudeversicherung vom 18. September 2001, sGS 873.11.
 [^9]: Vgl. Art. 8 Bst. c dieses Erlasses.
-[^10]: sGS 873.12.
-[^11]: Vgl. Art. 53 Abs. 2 Bst. c GVG bzw. Art. 43 FSG.
-[^12]: Vgl. Art. 3 Abs. 1 Ziff. 3 GVG.
-[^13]: sGS 140.1.
+[^10]: Vgl. Art. 43 der Feuerschutzverordnung vom 13. Oktober 2020, sGS 871.11.
+[^11]: Vgl. Art. 3 Abs. 1 Ziff. 3 GVG.
+[^12]: sGS 140.1.
