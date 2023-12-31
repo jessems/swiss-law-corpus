@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "fr"
-version: "2023-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3201/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>fixant le tarif des émoluments et des frais en matière d'admissi
 
 (RTarOAC)
 
-du 15.12.2021 (état 01.04.2023)
+du 15.12.2021 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -63,6 +63,9 @@ arrête:
   -  catégorie D
   -  examen complémentaire pratique exigé pour la délivrance de l'autorisation d'effectuer des transports à titre professionnel aux titulaires d'un permis de conduire des catégories B ou C, des sous-catégories B1 ou C1 ou de la catégorie spéciale F
 - h) \* examen théorique OACP
+  -  Partie 1
+  -  Partie 2
+  -  Partie 3
 - i) examens particuliers: pour les examens particuliers suivants ordonnés par l'autorité, il sera perçu un émolument fixé entre Fr. 30 et Fr. 180 selon l'importance de la prestation, si l'émolument pour cette dernière n'est pas prévu dans le présent règlement: nouvel examen théorique et/ou pratique, course de contrôle, examen pratique de conduite d’un véhicule adapté à un handicap, test psychotechnique, examen pratique des catégories G ou M, tout autre examen particulier;
 - j) examen théorique, pratique ou particulier non décommandé 7 jours ouvrables avant le jour fixé: émolument prévu pour l'examen sollicité ou ordonné;
 - k) annulation dans le délai fixé d'un rendez-vous pour un examen pratique
@@ -285,6 +288,10 @@ RCV RO/AGS 2021-176
 | 22.03.2023 | 01.04.2023 | Art. 13 al. 1, j) | modifié | RO/AGS 2023-037 |
 | 22.03.2023 | 01.04.2023 | Art. 13 al. 1, k) | modifié | RO/AGS 2023-037 |
 | 22.03.2023 | 01.04.2023 | Art. 13 al. 1, l) | modifié | RO/AGS 2023-037 |
+| 22.11.2023 | 01.01.2024 | Art. 3 al. 1, h) | modifié | RO/AGS 2023-111 |
+| 22.11.2023 | 01.01.2024 | Art. 3 al. 1, h), 1. | introduit | RO/AGS 2023-111 |
+| 22.11.2023 | 01.01.2024 | Art. 3 al. 1, h), 2. | introduit | RO/AGS 2023-111 |
+| 22.11.2023 | 01.01.2024 | Art. 3 al. 1, h), 3. | introduit | RO/AGS 2023-111 |
 
 # Tableau des modifications par disposition
 
@@ -295,6 +302,10 @@ RCV RO/AGS 2021-176
 | Art. 3 al. 1, d) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 3 al. 1, e) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 3 al. 1, h) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
+| Art. 3 al. 1, h) | 22.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-111 |
+| Art. 3 al. 1, h), 1. | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-111 |
+| Art. 3 al. 1, h), 2. | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-111 |
+| Art. 3 al. 1, h), 3. | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-111 |
 | Art. 3 al. 1, m) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 5 al. 1, a), 3. | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 5 al. 1, a), 4. | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
