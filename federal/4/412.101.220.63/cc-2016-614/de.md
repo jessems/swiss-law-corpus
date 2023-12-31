@@ -4,8 +4,8 @@ sr: "412.101.220.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/614"
 title: "Verordnung des SBFI vom 18. Oktober 2016 über die berufliche Grundbildung Fachfrau Textilpflege/Fachmann Textilpflege mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2016-614-20200101-de-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-614-20240101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Fachfrau Textilpflege / Fachmann Textilpflege <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 18. Oktober 2016 (Stand am 1. Januar 2020) (Stand am 1. Januar 2020)
+vom 18. Oktober 2016 (Stand am 1. Januar 2024)
 
 | 80607 | Fachfrau Textilpflege EFZ / Fachmann Textilpflege EFZ Gestionnaire en entretien des textiles CFC Gestrice della cura di tessili AFC / Gestore della cura di <br>tessili AFC |
 |---|---|
@@ -98,19 +98,19 @@ Der Aufbau der Handlungskompetenzen in den Handlungskompetenzbereichen a und d s
 - a. die Handlungskompetenzen b.2 und c.3 für den Schwerpunkt Textilreinigung;
 - b. die Handlungskompetenz c.2 für den Schwerpunkt Wäscherei.
 
-# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+# 3. Abschnitt:[^5] Arbeitssicherheit, Gesundheitsschutz, Umweltschutz und nachhaltige Entwicklung
 
-###### Art. 5[^5]
+###### Art. 5
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahren- und Sicherheitskommunikation in diesen drei Bereichen, ab und erklären sie ihnen.
 
 <sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
+<sup>3</sup> Die berufsspezifischen Aspekte für eine nachhaltige Entwicklung werden an allen Lernorten vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die in Anhang 2 zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden in Anhang 2 zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
 # 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten und Unterrichtssprache
 
@@ -118,29 +118,27 @@ Der Aufbau der Handlungskompetenzen in den Handlungskompetenzbereichen a und d s
 
 Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt vier Tage pro Woche.
 
-###### Art. 7 Berufsfachschule
+###### Art. 7[^6] Berufsfachschule
 
 <sup>1</sup> Der obligatorische Unterricht an der Berufsfachschule umfasst 1080 Lektionen. Diese teilen sich gemäss nachfolgender Tabelle auf:
 
 | Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | Total |
 |---|---|---|---|---|
 | a. Berufskenntnisse |  |  |  |  |
-| – Bearbeiten von Kundenaufträgen | 20 | 20 | 30 | 70 |
-| – Vorbereiten der Chargen | 40 | 40 | 40 | 120 |
+| – Bearbeiten von Kundenaufträgen[tab]Vorbereiten der Chargen[tab]Finishen der Textilien | 80 | 80 | 90 | 250 |
 | – Behandeln der Textilien | 120 | 120 | 110 | 350 |
-| – Finishen der Textilien | [tab]20 | [tab]20 | [tab]20 | [tab]60 |
-| Total Berufskenntnisse | 200 | 200 | 200 | 600 |
+| Total Berufskenntnisse | **200** | **200** | **200** | **600** |
 | b. Allgemeinbildung | 120 | 120 | 120 | 360 |
 | c. Sport | 40 | 40 | 40 | 120 |
-| Total Lektionen | 360 | 360 | 360 | 1080 |
+| Total Lektionen | **360** | **360** | **360** | **1080** |
 
-<sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
+<sup>2</sup> Bei der Anzahl Lektionen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-<sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes. Die Kantone können andere Unterrichtssprachen zulassen.
+<sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts in ihrer Standardform. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
-<sup>5</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
+<sup>5</sup> Zweisprachiger Unterricht in der Landessprache des Schulorts und in einer weiteren Landessprache oder in Englisch ist empfohlen.
 
 ###### Art. 8 Überbetriebliche Kurse
 
@@ -148,15 +146,16 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Die Tage und die Inhalte sind wie folgt auf 7 Kurse aufgeteilt:
 
-| Lehrjahr | Kurse | Handlungskompetenzbereich/Handlungskompetenz/Leistungsziel | Dauer |
+| Lehrjahr | Kurse | Handlungskompetenz/Leistungsziel | Anzahl Tage |
 |---|---|---|---|
-| 1. | Kurs 1 | Leistungsziel «Gefahrensituationen erkennen und Massnahmen umsetzen» | 1 Tag |
-| 1. | Kurs 2 | Handlungskompetenz «Textilien mit den geeigneten Verfahren und Anlagen waschen» für Lernende des Schwerpunkts Textilreinigung; Handlungskompetenz «Textilien mit den geeigneten Verfahren und Anlagen reinigen oder nassreinigen» für Lernende des Schwerpunkts Wäscherei | 1 Tag |
-| 1. | Kurs 3 | Leistungsziel «persönliche und betriebliche Hygiene sicherstellen» | 2 Tage |
-| 2. | Kurs 4 | Handlungskompetenz «Fleckenentfernung bei Textilien durchführen» | 2 Tage |
-| 2. | Kurs 5 | Leistungsziel «mit Chemikalien fachgerecht umgehen» | 2 Tage |
-| 2. | Kurs 6 | Leistungsziel «Anlagen warten und unterhalten» | 2 Tage |
-| 3. | Kurs 7 | Leistungsziel «Anlagen programmieren und steuern» | 3 Tage |
+| 1. | 1 | Leistungsziel «Gefahrensituationen erkennen und Massnahmen umsetzen» | 1 |
+| 1. | 2 | Handlungskompetenz «Textilien mit den geeigneten Verfahren und Anlagen waschen» und Leistungsziel «Allgemeiner Ablauf und Prozessschritte in einer Textilreinigung skizzieren» für Lernende des Schwerpunkts Wäscherei; Handlungskompetenz «Textilien mit den geeigneten Verfahren und Anlagen reinigen oder nassreinigen» und «Allgemeiner Ablauf und Prozessschritte in einer Wäscherei skizzieren»für Lernende des Schwerpunkts Textilreinigung | 1 |
+| 1. | 3 | Leistungsziel «persönliche und betriebliche Hygiene sicherstellen» | 2 |
+| 2. | 4 | Leistungsziel «Fleckenentfernung bei Textilien durchführen» | 2 |
+| 2. | 5 | Leistungsziel «mit Chemikalien fachgerecht umgehen» | 2 |
+| 2. | 6 | Leistungsziel «Anlagen warten und unterhalten» | 2 |
+| 3. | 7 | Leistungsziel «Anlagen programmieren und steuern» | 3 |
+| **Total** | **13**.[^8] |  |  |
 
 <sup>3</sup> Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
@@ -164,7 +163,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt wurde.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.[^10]
 
 <sup>2</sup>
 
@@ -177,7 +176,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^11]
 
 # 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
@@ -249,8 +248,8 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-- a.
-  praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 12 Stunden. Dafür gilt Folgendes:
+- a.[^12]
+  Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 8 Stunden; dafür gilt Folgendes:
   - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
   - 2. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
   - 3. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
@@ -258,10 +257,9 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 
 | Position | Handlungskompetenzbereiche | Gewichtung |
 |---|---|---|
-| 1 | Bearbeiten von Kundenaufträgen | 10 % |
-| 2 | Vorbereiten der Chargen | 10 % |
-| 3 | Behandeln der Textilien | 50 % |
-| 4 | Finishen der Textilien | 30 % |
+| 1 | Bearbeiten von Kundenaufträgen, Vorbereiten der Chargen | 20 % |
+| 2 | Behandeln der Textilien | 50 % |
+| 3 | Finishen der Textilien | 30 % |
 
 - b.
   Berufskenntnisse, im Umfang von 3 Stunden. Dafür gilt Folgendes:
@@ -275,7 +273,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Behandeln der Textilien | 90 Min. | 50 % |
 | 4 | Finishen der Textilien | 60 Min. | 30 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^13] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -338,31 +336,34 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 # 10. Abschnitt: Qualitätsentwicklung und Organisation
 
-###### Art. 22 SchweizerischeKommission für Berufsentwicklung und Qualität fürFachfrau Textilpflege EFZ und Fachmann Textilpflege EFZ
+###### Art. 22[^14] Schweizerische Kommission für Berufsentwicklung und Qualität für Fachfrau Textilpflege EFZ und Fachmann Textilpflege EFZ
 
 <sup>1</sup>
 
-Die schweizerische Kommission für Berufsentwicklung und Qualität fürFachfrau Textilpflege EFZ und Fachmann Textilpflege EFZ setzt sich zusammen aus:
+Die Schweizerische Kommission für Berufsentwicklung und Qualität fürFachfrau Textilpflege EFZ und Fachmann Textilpflege EFZ (Kommission) setzt sich zusammen aus:
 
-- a. vier bis fünf Vertreterinnen oder Vertretern des Verbandes Textilpflege Schweiz (VTS);
-- b. einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
+- a. vier bis acht Vertreterinnen oder Vertretern des Verbands Textilpflege Schweiz (VTS);
+- b. je mindestens einer Vertreterin oder einem Vertreter der Berufsfachschulen;
 - c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+<sup>2</sup>
 
-<sup>3</sup> Die Schwerpunkte müssen vertreten sein.
+Für die Zusammensetzung gilt überdies:
 
-<sup>4</sup> Die Kommission konstituiert sich selbst.
+- a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+- b. Die Sprachregionen müssen gebührend vertreten sein.
+- c. Die Schwerpunkte müssen vertreten sein.
 
-<sup>5</sup>
+<sup>3</sup> Die Kommission konstituiert sich selbst.
+
+<sup>4</sup>
 
 Sie hat insbesondere folgende Aufgaben:
 
-- a. Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen. Dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung;
-- b. Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern;
-- c. Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern;
-- d. Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen;
-- e. Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über die Qualifikationsverfahren.
+- a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
+- c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.
 
 ###### Art. 23 Trägerschaft und Organisation der überbetrieblichen Kurse
 
@@ -378,7 +379,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses und Widerrufung einer Genehmigung
 
-<sup>1</sup> Die Verordnung des SBFI vom 11. September 2007[^9] über die berufliche Grundbildung Textilpflegerin/Textilpfleger mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 11. September 2007[^15] über die berufliche Grundbildung Textilpflegerin/Textilpfleger mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Textilpflegerin EFZ / Textilpfleger EFZ vom 11. September 2007 wird widerrufen.
 
@@ -387,6 +388,14 @@ Sie hat insbesondere folgende Aufgaben:
 <sup>1</sup> Lernende, die ihre Bildung als Textilpflegerin oder Textilpfleger vor dem 1. Januar 2017 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
 <sup>2</sup> Wer das Qualifikationsverfahren mit Abschlussprüfung für Textilpflegerin oder Textilpfleger bis zum 31. Dezember 2021 wiederholt, kann verlangen, nach altem Recht beurteilt zu werden.
+
+###### Art. 25a[^16] Übergangsbestimmungen zur Änderung vom 16. November 2023
+
+<sup>1</sup> Lernende, die ihre Bildung als Fachfrau Textilpflege EFZ oder Fachmann Textilpflege EFZ vor dem Inkrafttreten der Änderung vom 16. November 2023 begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss bis zum 31. Dezember 2028 erfolgt.
+
+<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Fachfrau Textilpflege EFZ oder Fachmann Textilpflege EFZ bis zum 31. Dezember 2028 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
+
+<sup>3</sup> Die Änderungen der Bestimmungen über das Qualifikationsverfahren (Art. 17 Abs. 1 Bst. a) kommen ab dem 1. Januar 2027 zur Anwendung.
 
 ###### Art. 26 Inkrafttreten
 
@@ -398,8 +407,15 @@ Sie hat insbesondere folgende Aufgaben:
 [^2]: SR 412.101
 [^3]: SR 822.115
 [^4]: Fassung gemäss Ziff. I 42 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 42 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: SR 412.101.241
-[^7]: Fassung gemäss Ziff. III 16 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^8]: SR 412.101.241
-[^9]: [AS 2007 7029]
+[^5]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
+[^6]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
+[^7]: SR 412.101.241
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
+[^9]: Der Bildungsplan vom 16. November 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
+[^11]: Fassung gemäss Ziff. III 16 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
+[^13]: SR 412.101.241
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
+[^15]: [AS 2007 7029]
+[^16]: Eingefügt durch Ziff. I der V des SBFI vom 16. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 719).
