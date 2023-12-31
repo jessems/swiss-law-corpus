@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/427"
 title: "Ordonnance du DFAE du 20 septembre 2002 concernant l'ordonnance sur le personnel de la Confédération (O-OPers - DFAE)"
 short: "O-OPers-DFAE"
 lang: "fr"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20220301/fr/xml/fedlex-data-admin-ch-eli-cc-2002-427-20220301-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-427-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFAE<br>concernant l’ordonnance sur le personnel de la Confédé
 
 (O-OPers – DFAE)
 
-du 20 septembre 2002 (État le 1<sup>er</sup> mars 2022)
+du 20 septembre 2002 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral des affaires étrangères (DFAE),<br>en accord avec le Département fédéral des finances (DFF),
 
@@ -356,7 +356,7 @@ Les représentations à l’étranger n’assurent pas de service de permanence.
 
 ###### Art. 51 Congé sabbatique (art. 64 et 64a, al. 5, OPers; art. 34 O-OPers)[^58]
 
-<sup>1</sup> et <sup>2</sup> …[^59]
+<sup>1 et <sup>2</sup></sup> …[^59]
 
 <sup>3</sup> Les employés affectés à l’étranger font usage de leur congé sabbatique à l’occasion des transferts ou à la fin d’une affectation. Dans des cas particuliers, la DR peut autoriser la prise d’un congé sabbatique à un autre moment.[^60]
 
@@ -407,13 +407,11 @@ Les employés affectés à l’étranger ont droit à:[^70]
 - b. sept semaines de vacances à partir du début de l’année civile pendant laquelle ils atteignent l’âge de 50 ans révolus;
 - c. huit semaines de vacances à partir du début de l’année civile pendant laquelle ils atteignent l’âge de 60 ans révolus.
 
-<sup>2</sup> Le droit aux vacances est augmenté d’une semaine pour les employés dans des lieux d’affectations aux conditions de vie difficiles, de deux semaines pour les lieux d’affectation aux conditions de vie très difficiles. L’indice d’après l’art. 23 est déterminant.
+<sup>2 et <sup>3</sup></sup> ...[^71]
 
-<sup>3</sup> Si le lieu d’affectation, selon l’indice visé à l’art. 23, let. a, au plus 55 points d’indice dans le domaine de la santé, il y a droit à une semaine supplémentaire de vacances à condition de ne pas dépasser le maximum pour les lieux d’affectations aux conditions de vie très difficiles.
+<sup>4</sup> Lorsqu’une affectation à l’étranger commence ou se termine en cours d’année civile, le droit aux vacances se calcule au prorata de la durée du séjour à l’étranger et en Suisse.[^72]
 
-<sup>4</sup> En cas de transfert en cours d’année civile à un lieu d’affectation ayant d’autres conditions de vie, le droit aux vacances se calcule proportionnellement en fonction de la durée d’affectation dans les différents lieux.
-
-###### Art. 57[^71] Voyages de service et affectations prolongées à l’étranger (art. 67 OPers)
+###### Art. 57[^73] Voyages de service et affectations prolongées à l’étranger (art. 67 OPers)
 
 Si un voyage de service ou une affectation temporaire hors du lieu d’affectation dure plus de 30 jours consécutifs, le droit aux vacances sera adapté d’un jour par 30 jours de voyage ou d’affectation à des lieux d’affectation aux conditions de vie différentes.
 
@@ -425,15 +423,31 @@ Si, pour des motifs de service, des employés doivent interrompre leurs vacances
 
 Le droit supplémentaire aux vacances à l’étranger par rapport au droit aux vacances en Suisse sera réduit du nombre de jours de services accomplis par les employés qui accomplissent volontairement un service militaire ou civil obligatoire pour les employés domiciliés en Suisse.
 
-## Section 3 Congés pour les employés affectés à l’étranger[^72]
+## Section 3 Congés pour les employés affectés à l’étranger[^74]
 
-###### Art. 60
+###### Art. 60[^75]
 
-<sup>1</sup> Un congé payé peut être accordé aux employés affectés à l’étranger, en particulier pour les activités et événements mentionnés dans l’annexe 3.[^73]
+<sup>1</sup> Un congé payé peut être accordé aux employés affectés à l’étranger en particulier pour les activités et événements mentionnés dans l’annexe 3.
 
-<sup>2</sup> En cas de mariage, naissance, décès, ainsi qu’en cas de maladie et d’accident d’après l’art. 40, al. 3, O-OPers[^74], le congé peut être prolongé de quatre jours au maximum pour tenir compte de la durée du voyage.
+<sup>2</sup> En cas de mariage, de maladie, d’accident ou de décès conformément à l’art. 40, al. 3, let. a à e, O-OPers[^76], ainsi qu’en cas de naissance conformément à l’art. 60*b* OPers, le congé peut être prolongé de quatre jours au maximum pour tenir compte de la durée du voyage.
 
-# Chapitre 7 Autres prestations de l’employeur pour les employés affectés à l’étranger[^75]
+<sup>3</sup>
+
+Sur demande, le congé payé ci-après est accordé aux employés affectés à l’étranger:
+
+- a.
+  dans les lieux d’affectation visés à l’art. 23, al. 2:
+  - 1. aux conditions de vie difficiles: 5 jours ouvrés par année civile,
+  - 2. aux conditions de vie très difficiles: 10 jours ouvrés par année civile;
+- b. dans les lieux d’affectation qui, lors de l’indexation visée à l’art. 23, al. 1, obtiennent au plus 55 points d’indice dans le domaine de la santé: 5 jours ouvrés par année civile, à condition de ne pas dépasser la durée du congé prévu pour les lieux d’affectation aux conditions de vie très difficiles.
+
+<sup>4</sup> La demande visée à l’al. 3 est uniquement recevable si le solde de vacances et de congé prévu à l’al. 3 des années précédentes est nul. Le moment où la demande est déposée est sans effet sur le nombre de jours de congé.
+
+<sup>5</sup> En cas de transfert en cours d’année civile à un lieu d’affectation présentant d’autres conditions de vie, l’octroi d’un congé prévu à l’al. 3 se calcule au prorata de la durée du séjour dans les différents lieux d’affectation*.*
+
+<sup>6</sup> Le congé payé visé à l’al. 3 doit être pris pendant l’année civile au cours de laquelle il est accordé. Si cela est impossible pour des raisons d’exploitation majeures ou en raison d’un accident ou d’une maladie, il doit être pris l’année suivante. S’il n’est pas pris pour d’autres raisons, et au plus tard à la fin de l’affectation à l’étranger, il est perdu sans donner droit à un dédommagement.
+
+# Chapitre 7 Autres prestations de l’employeur pour les employés affectés à l’étranger[^77]
 
 ## Section 1 Indemnités versées pour les voyages de service
 
@@ -450,23 +464,23 @@ Sont considérés comme voyages de service:
 
 Ne sont pas considérés comme voyages de service:
 
-- a.[^76] les voyages lors d’affectations lors d’affectations temporaires;
+- a.[^78] les voyages lors d’affectations lors d’affectations temporaires;
 - b. les voyages de transfert;
-- c.[^77] les voyages de consultation en Suisse;
-- d.[^78] les voyages de visite de la personne accompagnante et des enfants;
-- e.[^79] les voyages dans les environs du lieu d’affectation, pour autant qu’une indemnité forfaitaire pour la défense des intérêts soit versée à l’employé;
+- c.[^79] les voyages de consultation en Suisse;
+- d.[^80] les voyages de visite de la personne accompagnante et des enfants;
+- e.[^81] les voyages dans les environs du lieu d’affectation, pour autant qu’une indemnité forfaitaire pour la défense des intérêts soit versée à l’employé;
 - f. les voyages en cas de décès;
 - g. les voyages pour suivre un traitement médical;
 - h. les voyages pour participer à des concours d’admission;
 - i. les voyages pour participer à des modules de formation;
-- j.[^80] les voyages pour se rendre à un entretien de candidature au sein du département.
+- j.[^82] les voyages pour se rendre à un entretien de candidature au sein du département.
 
 ###### Art. 62 Compétence pour ordonner ou autoriser les voyages de service (art. 72 OPers)
 
 Sont compétents pour ordonner ou autoriser les voyages de services des employés qui leur sont subordonnés ainsi que pour autoriser les voyages des personnes accompagnantes et des enfants de ces employés:
 
 - a. le secrétaire général, les directeurs ou par délégation les chefs de division;
-- b.[^81] les chefs des représentations à l’étranger.
+- b.[^83] les chefs des représentations à l’étranger.
 
 ###### Art. 63 Indemnités versées pour les voyages en train à l’étranger (art. 72, al. 2, let. b, OPers)
 
@@ -474,15 +488,15 @@ Pour les voyages de services à l’étranger au moyen des transports publics, l
 
 ###### Art. 64 Indemnités versées pour les voyages en avion à l’étranger (art. 72, al. 2, let. b, OPers)
 
-<sup>1</sup> L’art. 47 O-OPers[^82] s’applique par analogie aux voyages de service en avion à l’étranger.
+<sup>1</sup> L’art. 47 O-OPers[^84] s’applique par analogie aux voyages de service en avion à l’étranger.
 
-<sup>2</sup> Pour les voyages payés visés à l’art. 61, al. 2, let. f à j, le prix d’un billet de la classe «Economy» est remboursé. En présence de motifs prépondérants, la DR peut autoriser à titre exceptionnel un billet en classe «Business».[^83]
+<sup>2</sup> Pour les voyages payés visés à l’art. 61, al. 2, let. f à j, le prix d’un billet de la classe «Economy» est remboursé. En présence de motifs prépondérants, la DR peut autoriser à titre exceptionnel un billet en classe «Business».[^85]
 
-###### Art. 65[^84] Indemnités versées pour l’utilisation d’un véhicule à moteur privé à l’étranger (art. 72, al. 2, let. b, OPers)
+###### Art. 65[^86] Indemnités versées pour l’utilisation d’un véhicule à moteur privé à l’étranger (art. 72, al. 2, let. b, OPers)
 
-Dans le cas de l’utilisation autorisée d’un véhicule à moteur privé pour des voyages de service à l’étranger, l’indemnité kilométrique est régie par l’art. 46 O‑OPers[^85]. Le chef de la représentation est compétent pour l’octroi d’une autorisation aux employés qui lui sont subordonnés.
+Dans le cas de l’utilisation autorisée d’un véhicule à moteur privé pour des voyages de service à l’étranger, l’indemnité kilométrique est régie par l’art. 46 O‑OPers[^87]. Le chef de la représentation est compétent pour l’octroi d’une autorisation aux employés qui lui sont subordonnés.
 
-###### Art. 66[^86] Indemnités versées pour l’hébergement privé en Suisse
+###### Art. 66[^88] Indemnités versées pour l’hébergement privé en Suisse
 
 L’hébergement privé en Suisse avec petit déjeuner est remboursé par un forfait de 30 francs.
 
@@ -490,35 +504,35 @@ L’hébergement privé en Suisse avec petit déjeuner est remboursé par un for
 
 <sup>1</sup> La DR fixe périodiquement le remboursement pour l’hébergement et les repas à l’étranger en tentant compte des frais usuels raisonnables de l’endroit.
 
-<sup>2</sup> Lorsqu’elle n’a fixé aucun remboursement, les frais effectifs sont remboursés à condition que la représentation à l’étranger ait procédé à la réservation.[^87]
+<sup>2</sup> Lorsqu’elle n’a fixé aucun remboursement, les frais effectifs sont remboursés à condition que la représentation à l’étranger ait procédé à la réservation.[^89]
 
 <sup>3</sup> L’hébergement privé avec petit déjeuner est remboursé par un forfait de 30 francs.
 
 ## Section 2 Remboursement des frais en relation avec la candidature à un poste
 
-###### Art. 68[^88] Remboursement de frais encourus par les candidats externes <br>et les participants aux concours d’admission (art. 72 OPers; art. 51, let. a, O-OPers)[^89]
+###### Art. 68[^90] Remboursement de frais encourus par les candidats externes <br>et les participants aux concours d’admission (art. 72 OPers; art. 51, let. a, O-OPers)[^91]
 
 <sup>1</sup> Les candidats qui participent à un concours d’admission peuvent obtenir sur demande le remboursement des frais engendrés.
 
-<sup>2</sup> Les candidats dont le lieu d’affectation se trouve à l’étranger et qui postulent pour une activité à la DDC peuvent obtenir le remboursement des frais encourus du fait de l’entretien de candidature.[^90]
+<sup>2</sup> Les candidats dont le lieu d’affectation se trouve à l’étranger et qui postulent pour une activité à la DDC peuvent obtenir le remboursement des frais encourus du fait de l’entretien de candidature.[^92]
 
-<sup>3</sup> Les billets d’avion sont remboursés à hauteur d’un vol direct en classe économique et les billets de train à hauteur d’un trajet en deuxième classe. Les indemnités versées pour l’hébergement sont régies par l’art. 44 O-OPers et par l’art. 66 de la présente ordonnance.[^91]
+<sup>3</sup> Les billets d’avion sont remboursés à hauteur d’un vol direct en classe économique et les billets de train à hauteur d’un trajet en deuxième classe. Les indemnités versées pour l’hébergement sont régies par l’art. 44 O-OPers et par l’art. 66 de la présente ordonnance.[^93]
 
-###### Art. 69[^92]
+###### Art. 69[^94]
 
-## Section 3 Remboursement de frais spéciaux en relation avec des affectations temporaires à l’étranger[^93]
+## Section 3 Remboursement de frais spéciaux en relation avec des affectations temporaires à l’étranger[^95]
 
-###### Art. 70[^94] Affectations temporaires
+###### Art. 70[^96] Affectations temporaires
 
 Sont considérées comme affectations temporaires les affectations de travail provisoires hors du lieu d’affectation proprement dit dans le but de remplacer une personne absente pour cause de vacances, de renforcer temporairement les effectifs, de suivre une formation à durée déterminée, de procéder à l’installation et à l’entretien d’équipements techniques ou dans un but comparable.
 
-###### Art. 71 Remboursement de frais spéciaux en relation avec des affectations temporaires à l’étranger[^95] (art. 81 et 82, al. 3, let. a, OPers)
+###### Art. 71 Remboursement de frais spéciaux en relation avec des affectations temporaires à l’étranger[^97] (art. 81 et 82, al. 3, let. a, OPers)
 
-<sup>1</sup> En cas d’affectation temporaire, les employés ont les droits prévus par les art. 43 à 48 O-OPers[^96] et par les art. 63 à 67.[^97]
+<sup>1</sup> En cas d’affectation temporaire, les employés ont les droits prévus par les art. 43 à 48 O-OPers[^98] et par les art. 63 à 67.[^99]
 
 <sup>2</sup> Le fret aérien, l’indemnité forfaitaire pour défendre des intérêts, l’indemnité pour frais d’installation et d’équipement et les voyages de visite sont indemnisés dans le cadre de la présente ordonnance.
 
-###### Art. 71a[^98] Missions de renfort
+###### Art. 71a[^100] Missions de renfort
 
 <sup>1</sup> Sont considérées comme missions de renfort les missions effectuées par les employés du DFAE qui, selon leur contrat de travail, exercent la fonction d’agent de renfort et sont affectés à l’étranger pour permettre à des représentations à l’étranger de faire face à une pénurie momentanée de personnel.
 
@@ -526,17 +540,17 @@ Sont considérées comme affectations temporaires les affectations de travail pr
 
 <sup>3</sup> Les économies résultant de l’exonération fiscale des employés affectés à l’étranger sont prises en compte pour déterminer le montant de l’indemnité prévue à l’al. 2 (art. 112 et 113). Elles ne sont pas prises en compte si les employés prouvent qu’ils s’acquittent des impôts cantonaux et communaux sur les revenus perçus pour une mission de renfort.
 
-## Section 4 Remboursement des frais en relation avec les voyages d’audit[^99]
+## Section 4 Remboursement des frais en relation avec les voyages d’audit[^101]
 
-###### Art. 72[^100]
+###### Art. 72[^102]
 
 <sup>1</sup> Sont considérés comme voyages d’audit les voyages effectués par les employés de l’Audit interne du DFAE aux fins d’audit des représentations à l’étranger.
 
-<sup>2</sup> Pour les voyages d’audit, les employés ont droit aux indemnités prévues par les art. 43 à 48 O-OPers[^101] et par les art. 63 à 67 de la présente ordonnance.
+<sup>2</sup> Pour les voyages d’audit, les employés ont droit aux indemnités prévues par les art. 43 à 48 O-OPers[^103] et par les art. 63 à 67 de la présente ordonnance.
 
 <sup>3</sup> Les auditeurs ont droit, par jour de voyage, à une indemnité, conformément aux art. 80 et 87.
 
-###### Art. 73[^102]
+###### Art. 73[^104]
 
 # Chapitre 8 Prestations de l’employeur en cas de transfert, d’affectation à l’étranger
 
@@ -558,21 +572,21 @@ La compensation du renchérissement est versée sur les indemnités périodiques
 
 ###### Art. 77 Indemnité pour le travail effectué le dimanche (art. 45 OPers)
 
-<sup>1</sup> Est considéré comme travail effectué le dimanche le travail effectué le dimanche ou un jour de semaine assimilé au dimanche au lieu d’affectation et qui a été défini comme jour de congé conformément à l’art. 53, al. 1.[^103]
+<sup>1</sup> Est considéré comme travail effectué le dimanche le travail effectué le dimanche ou un jour de semaine assimilé au dimanche au lieu d’affectation et qui a été défini comme jour de congé conformément à l’art. 53, al. 1.[^105]
 
-<sup>2</sup> L’indemnité pour le travail effectué le dimanche est régie par l’art. 12, al. 1, O‑OPers[^104].
+<sup>2</sup> L’indemnité pour le travail effectué le dimanche est régie par l’art. 12, al. 1, O‑OPers[^106].
 
 ###### Art. 78 Prestations en cas de maladie ou d’accident (art. 81 ss OPers)
 
-<sup>1</sup> En cas d’absence pour cause de maladie ou d’accident, les employés ont droit aux prestations correspondant à leur fonction au lieu d’affectation.[^105]
+<sup>1</sup> En cas d’absence pour cause de maladie ou d’accident, les employés ont droit aux prestations correspondant à leur fonction au lieu d’affectation.[^107]
 
-<sup>2</sup> L’autorité compétente au sens de l’art. 9 peut supprimer totalement ou partiellement les prestations visées aux art. 81 à 88 OPers en cas d’absence de plus de six mois.[^106]
+<sup>2</sup> L’autorité compétente au sens de l’art. 9 peut supprimer totalement ou partiellement les prestations visées aux art. 81 à 88 OPers en cas d’absence de plus de six mois.[^108]
 
 <sup>3</sup> Si l’employé reste au lieu d’affectation en cas de maladie ou d’accident, les frais fixes lui sont remboursés de manière appropriée.
 
 ###### Art. 79 Prestations en cas d’emploi à temps partiel (art. 38, 81 ss OPers)
 
-<sup>1</sup> Les employés à temps partiel reçoivent la part de l’indemnité pour inconvénients, de l’indemnité de mobilité et de l’indemnité forfaitaire pour la défense des intérêts correspondant à leur degré d’occupation.[^107]
+<sup>1</sup> Les employés à temps partiel reçoivent la part de l’indemnité pour inconvénients, de l’indemnité de mobilité et de l’indemnité forfaitaire pour la défense des intérêts correspondant à leur degré d’occupation.[^109]
 
 <sup>2</sup>
 
@@ -581,12 +595,12 @@ Si le degré d’occupation est de moins de 80 %, les indemnités suivantes sero
 - a. frais accessoires pendant le transfert (art. 90);
 - b. frais d’installation et d’équipement (art. 90);
 - c. frais de formation (art. 128 ss);
-- d.[^108] voyages de consultation (art. 96 s.);
-- e.[^109] …
+- d.[^110] voyages de consultation (art. 96 s.);
+- e.[^111] …
 - f. frais de loyer et accessoires (art. 100);
 - g. remboursement forfaitaire de frais (art. 87 ss).
 
-###### Art. 79a[^110] Prestations dans le cas d’employés faisant ménage commun
+###### Art. 79a[^112] Prestations dans le cas d’employés faisant ménage commun
 
 <sup>1</sup> Lorsque deux employés font ménage commun, les degrés d’occupation des deux partenaires sont additionnés pour calculer les indemnités au sens de l’art. 79, al. 2. Chaque ménage ne peut prétendre qu’à une seule indemnité. Le taux de l’indemnité ne peut dépasser 100 %. Cette disposition s’applique par analogie aux employés à temps plein.
 
@@ -596,11 +610,11 @@ Si le degré d’occupation est de moins de 80 %, les indemnités suivantes sero
 
 ## Section 2 Indemnité pour inconvénients
 
-###### Art. 80[^111] Droit à l’indemnité (art. 81 OPers)
+###### Art. 80[^113] Droit à l’indemnité (art. 81 OPers)
 
 Une indemnité pour inconvénients est versée aux employés afin de compenser des conditions de vie difficiles, à condition que l’indice attribué au lieu d’affectation selon l’art. 23 soit inférieur à 95 points.
 
-###### Art. 81[^112] Montant (art. 81 OPers)
+###### Art. 81[^114] Montant (art. 81 OPers)
 
 Lorsque l’indice attribué au lieu d’affectation est inférieur à 95 points, chaque point en moins donne droit à un montant de 721 francs par an.
 
@@ -617,9 +631,9 @@ L’indemnité pour inconvénients est augmentée:
 
 L’indemnité pour inconvénients est réduite, pour chaque année suivante, de 20 % de son montant initial après cinq années de séjour au même lieu d’affectation. La réduction prend effet le 1<sup>er</sup> janvier de l’année suivante.
 
-## Section 3 Indemnité de mobilité en cas de transfert[^113]
+## Section 3 Indemnité de mobilité en cas de transfert[^115]
 
-###### Art. 84[^114] Montant (art. 81 OPers)
+###### Art. 84[^116] Montant (art. 81 OPers)
 
 Le montant de l’indemnité de mobilité est de 6457 francs par an.
 
@@ -636,17 +650,17 @@ L’indemnité de mobilité est augmentée:
 
 L’indemnité de mobilité est réduite, pour chaque année suivante, de 20 % de son montant initial après cinq années de séjour au même lieu d’affectation. La réduction prend effet le 1<sup>er</sup> janvier de l’année suivante.
 
-## Section 4 Remboursement forfaitaire de frais généraux[^115]
+## Section 4 Remboursement forfaitaire de frais généraux[^117]
 
 ###### Art. 87 Droit (art. 82, al. 3, let. a, OPers)
 
-<sup>1</sup> Les frais supplémentaires en relation avec la tenue du ménage sont remboursés sous forme de forfait.[^116]
+<sup>1</sup> Les frais supplémentaires en relation avec la tenue du ménage sont remboursés sous forme de forfait.[^118]
 
 <sup>2</sup> Le forfait n’est versé qu’une fois par ménage.
 
-<sup>3</sup> Si la personne accompagnante fait valoir son propre droit à l’indemnité forfaitaire en raison de ses rapports de travail avec la Confédération, l’indemnité forfaitaire est calculée en fonction du salaire le plus élevé des deux.[^117]
+<sup>3</sup> Si la personne accompagnante fait valoir son propre droit à l’indemnité forfaitaire en raison de ses rapports de travail avec la Confédération, l’indemnité forfaitaire est calculée en fonction du salaire le plus élevé des deux.[^119]
 
-###### Art. 88[^118] Indemnité forfaitaire (art. 82, al. 3, let. a, OPers)
+###### Art. 88[^120] Indemnité forfaitaire (art. 82, al. 3, let. a, OPers)
 
 L’indemnité forfaitaire se compose d’un montant de base de 8279 francs par an et d’un supplément de 9 % du salaire annuel.
 
@@ -664,12 +678,12 @@ Les employés transférés à un autre lieu d’affectation ont droit aux dédom
 
 - a. frais de voyage;
 - b. frais de transport et d’assurance des bagages;
-- c.[^119] frais de transport et d’assurance du déménagement;
+- c.[^121] frais de transport et d’assurance du déménagement;
 - d. frais d’hébergement et de repas pendant le voyage;
 - e. frais accessoires pendant le transfert;
 - f. frais d’installation et d’équipement.
 
-<sup>1bis</sup> Les frais d’entreposage des effets de déménagement peuvent être remboursés, en particulier en cas d’attribution par la Confédération d’un logement de service meublé ou partiellement meublé.[^120]
+<sup>1bis</sup> Les frais d’entreposage des effets de déménagement peuvent être remboursés, en particulier en cas d’attribution par la Confédération d’un logement de service meublé ou partiellement meublé.[^122]
 
 <sup>2</sup> Les frais d’après l’al. 1, let. e et f, font l’objet d’une indemnité forfaitaire. Les indemnités forfaitaires pour les frais d’installation et d’équipement dépendent de la classe de salaire des employés, de la taille de leur ménage et du degré d’équipement de la nouvelle résidence.
 
@@ -677,15 +691,15 @@ Les employés transférés à un autre lieu d’affectation ont droit aux dédom
 
 Si les employés doivent assumer des frais d’hébergement et de repas immédiatement avant le départ de l’ancien lieu d’affectation ou après l’arrivée au nouveau lieu d’affectation, un montant approprié leur est versé pour au maximum 30 jours avant le départ et 90 jours après l’arrivée afin de les dédommager de ces frais. Ce droit existe aussi pour la personne accompagnante et les enfants.
 
-###### Art. 92[^121] Loyer d’un logement non occupé (art. 82, al. 3, let. a, OPers)
+###### Art. 92[^123] Loyer d’un logement non occupé (art. 82, al. 3, let. a, OPers)
 
 Si, en raison d’un transfert ou d’une nouvelle affectation, les employés doivent quitter leur logement avant l’échéance du prochain délai de résiliation, ou, dans l’intérêt de la Confédération, louer un logement plus tôt que prévu, un montant approprié leur est versé pour compenser les frais effectifs de location et les frais accessoires pour trois mois au maximum suivant la décision de transfert ou d’affectation, au plus tard jusqu’à l’échéance du prochain délai de résiliation ou jusqu’à la date d’entrée dans le logement.
 
-###### Art. 93[^122] Séparation temporaire du ménage (art. 82, al. 3, let. a, OPers)
+###### Art. 93[^124] Séparation temporaire du ménage (art. 82, al. 3, let. a, OPers)
 
-<sup>1</sup> Si, pour des motifs fondés, les employés ne peuvent temporairement plus faire ménage commun avec leur personne accompagnante ou leurs enfants à l’occasion d’un transfert ou d’une affectation, une indemnité peut leur être versée pour un an au maximum pour les dédommager des frais supplémentaires entraînés par la séparation du ménage.[^123]
+<sup>1</sup> Si, pour des motifs fondés, les employés ne peuvent temporairement plus faire ménage commun avec leur personne accompagnante ou leurs enfants à l’occasion d’un transfert ou d’une affectation, une indemnité peut leur être versée pour un an au maximum pour les dédommager des frais supplémentaires entraînés par la séparation du ménage.[^125]
 
-<sup>2</sup> En cas de persistance des motifs, l’indemnité peut être renouvelée chaque année pour une année supplémentaire, après réexamen de l’ensemble des circonstances. Les prestations peuvent être versées lors de deux affectations successives à l’étranger, mais au maximum pendant quatre ans au total.[^124]
+<sup>2</sup> En cas de persistance des motifs, l’indemnité peut être renouvelée chaque année pour une année supplémentaire, après réexamen de l’ensemble des circonstances. Les prestations peuvent être versées lors de deux affectations successives à l’étranger, mais au maximum pendant quatre ans au total.[^126]
 
 <sup>3</sup> Lorsque les motifs tombent, les employés le signalent sans délai au service compétent.
 
@@ -702,108 +716,108 @@ Les frais de voyage des employés, des personnes accompagnantes et des enfants s
 - c. du père, de la mère, du beau-père ou de la belle-mère;
 - d. d’une soeur ou d’un frère;
 - e. d’une belle-soeur ou d’un beau-frère;
-- f. d’une bru ou d’un gendre.[^125]
+- f. d’une bru ou d’un gendre.[^127]
 
-<sup>2</sup> En cas de participation aux obsèques en Suisse, les frais de voyage aller-retour entre le lieu d’affectation et le lieu de service à Berne sont remboursés. Les frais de voyage en avion sont remboursés au tarif le plus avantageux en classe «Economy».[^126]
+<sup>2</sup> En cas de participation aux obsèques en Suisse, les frais de voyage aller-retour entre le lieu d’affectation et le lieu de service à Berne sont remboursés. Les frais de voyage en avion sont remboursés au tarif le plus avantageux en classe «Economy».[^128]
 
 <sup>3</sup> Pour la participation à des obsèques dans un pays tiers, les frais effectifs de voyage sont remboursés à concurrence du montant maximum d’un voyage d’après l’al. 2.
 
 ###### Art. 95 Voyages pour suivre un traitement médical (art. 82, al. 3, let. a, OPers)
 
-<sup>1</sup> Les frais de voyage sont remboursés lorsque le voyage des employés, des personnes accompagnantes ou des enfants est effectué dans le but de suivre un traitement médical et qu’il a été approuvé par le service médical de l’administration fédérale.[^127]
+<sup>1</sup> Les frais de voyage sont remboursés lorsque le voyage des employés, des personnes accompagnantes ou des enfants est effectué dans le but de suivre un traitement médical et qu’il a été approuvé par le service médical de l’administration fédérale.[^129]
 
-<sup>2</sup> Pour les voyages en Suisse, les frais de voyage aller-retour entre le lieu d’affectation et le lieu de service à Berne sont remboursés. Les frais de voyage en avion sont remboursés au tarif le plus avantageux en classe «Economy».[^128]
+<sup>2</sup> Pour les voyages en Suisse, les frais de voyage aller-retour entre le lieu d’affectation et le lieu de service à Berne sont remboursés. Les frais de voyage en avion sont remboursés au tarif le plus avantageux en classe «Economy».[^130]
 
 <sup>3</sup> En cas de voyage dans un pays tiers, les frais de voyages effectifs sont remboursés à concurrence du montant maximum pour un voyage d’après l’al. 2.
 
 <sup>4</sup> Si le voyage en classe «Economy» ne peut être raisonnablement exigé, le service médical de l’administration générale de la Confédération décide de la classe à utiliser.
 
-<sup>5</sup> Si les employés, les personnes accompagnantes ou les enfants doivent être accompagnés à l’occasion d’un voyage visé à l’al. 1, les frais sont pris en charge, après accord du service médical de l’administration fédérale.[^129]
+<sup>5</sup> Si les employés, les personnes accompagnantes ou les enfants doivent être accompagnés à l’occasion d’un voyage visé à l’al. 1, les frais sont pris en charge, après accord du service médical de l’administration fédérale.[^131]
 
-## Section 7 Remboursement des voyages de consultation[^130]
+## Section 7 Remboursement des voyages de consultation[^132]
 
 ###### Art. 96 Droit (art. 82, al. 3, let. a, OPers)
 
-<sup>1</sup> Les employés ont droit, pour chaque année civile, au remboursement d’un voyage de consultation en Suisse. Ce droit est également accordé aux personnes accompagnantes et aux enfants.[^131]
+<sup>1</sup> Les employés ont droit, pour chaque année civile, au remboursement d’un voyage de consultation en Suisse. Ce droit est également accordé aux personnes accompagnantes et aux enfants.[^133]
 
-<sup>1bis</sup> Pour les employés soumis à la discipline des transferts, les frais occasionnés par un voyage de consultation peuvent également être remboursés si une affectation de deux ans au moins à l’étranger commence pendant l’année civile en cours, mais au plus tard avant le 1<sup>er</sup> juillet.[^132]
+<sup>1bis</sup> Pour les employés soumis à la discipline des transferts, les frais occasionnés par un voyage de consultation peuvent également être remboursés si une affectation de deux ans au moins à l’étranger commence pendant l’année civile en cours, mais au plus tard avant le 1<sup>er</sup> juillet.[^134]
 
-<sup>2</sup> Le droit est caduc sans dédommagement lorsque le voyage n’a pas lieu durant l’année civile.[^133]
+<sup>2</sup> Le droit est caduc sans dédommagement lorsque le voyage n’a pas lieu durant l’année civile.[^135]
 
-<sup>3</sup> Le séjour en Suisse doit être d’au moins deux semaines lorsqu’il est fait usage d’un voyage de consultation.[^134]
+<sup>3</sup> Le séjour en Suisse doit être d’au moins deux semaines lorsqu’il est fait usage d’un voyage de consultation.[^136]
 
-<sup>4</sup> Le voyage de consultation peut être imputé sur d’autres voyages financés par la Confédération.[^135]
+<sup>4</sup> Le voyage de consultation peut être imputé sur d’autres voyages financés par la Confédération.[^137]
 
-<sup>5</sup> Le droit à un voyage de consultation s’éteint si les rapports de travail prennent fin, si les employés effectuent le voyage de retour en Suisse aux frais de la Confédération ou s’ils s’établissent dans un pays tiers aux frais de la Confédération.[^136]
+<sup>5</sup> Le droit à un voyage de consultation s’éteint si les rapports de travail prennent fin, si les employés effectuent le voyage de retour en Suisse aux frais de la Confédération ou s’ils s’établissent dans un pays tiers aux frais de la Confédération.[^138]
 
 ###### Art. 97 Indemnité forfaitaire (art. 82, al. 3, let. a, OPers)
 
-<sup>1</sup> Le droit au remboursement d’un voyage de consultation fait l’objet d’une indemnité forfaitaire fixée pour chaque lieu d’affectation par la DR en accord avec le DFF.[^137]
+<sup>1</sup> Le droit au remboursement d’un voyage de consultation fait l’objet d’une indemnité forfaitaire fixée pour chaque lieu d’affectation par la DR en accord avec le DFF.[^139]
 
 <sup>2</sup>
 
 L’indemnité forfaitaire doit être restituée lorsque:
 
 - a. le voyage n’a pas eu lieu au cours de l’année civile déterminante;
-- b. les employés, en cas de cessation des rapports de travail, retournent en Suisse ou s’établissent dans un pays tiers aux frais de la Confédération et que moins de six mois se sont écoulés entre le moment de la naissance du droit et la cessation des rapports de travail.[^138]
+- b. les employés, en cas de cessation des rapports de travail, retournent en Suisse ou s’établissent dans un pays tiers aux frais de la Confédération et que moins de six mois se sont écoulés entre le moment de la naissance du droit et la cessation des rapports de travail.[^140]
 
-## Section 8 Remboursement des voyages de visite[^139]
+## Section 8 Remboursement des voyages de visite[^141]
 
 ###### Art. 98 Droit (art. 82, al. 3, let. a, OPers)
 
 <sup>1</sup>
 
-Les frais de voyage des enfants qui ne séjournent pas au lieu d’affectation peuvent être remboursés:[^140]
+Les frais de voyage des enfants qui ne séjournent pas au lieu d’affectation peuvent être remboursés:[^142]
 
 - a. pour au maximum deux voyages de visite par an au lieu d’affectation, jusqu’à la fin de l’année où les enfants atteignent l’âge de 18 ans révolus;
 - b. pour au maximum un voyage de visite par an au lieu d’affectation à partir de la fin de l’année pendant laquelle les enfants atteignent l’âge de 18 ans et jusqu’à la fin de l’année pendant laquelle ils atteignent l’âge de 25 ans.
 
-<sup>2</sup> Au lieu du voyage visé à l’al. 1, le père ou la mère vivant au lieu d’affectation peut se rendre au lieu de séjour des enfants. Dans ce cas, seuls sont remboursés les frais qui auraient été encourus pour le voyage d’un enfant.[^141]
+<sup>2</sup> Au lieu du voyage visé à l’al. 1, le père ou la mère vivant au lieu d’affectation peut se rendre au lieu de séjour des enfants. Dans ce cas, seuls sont remboursés les frais qui auraient été encourus pour le voyage d’un enfant.[^143]
 
-<sup>3</sup> Les frais de voyage visés à l’al. 1 peuvent également être remboursés si les enfants séjournent au lieu d’affectation de l’employé et rendent visite à l’autre parent qui ne vit pas au lieu d’affectation.[^142]
+<sup>3</sup> Les frais de voyage visés à l’al. 1 peuvent également être remboursés si les enfants séjournent au lieu d’affectation de l’employé et rendent visite à l’autre parent qui ne vit pas au lieu d’affectation.[^144]
 
-<sup>4</sup> Dans l’éventualité où la personne accompagnante ne séjourne pas au lieu d’affectation de l’employé, les frais de voyage peuvent être remboursés pour au maximum deux voyages de visite par an, que ce soit la personne accompagnante qui rende visite à l’employé ou l’employé qui rende visite à la personne accompagnante. Si une visite est rendue aux enfants par la même occasion, les frais de voyage peuvent être remboursés pour au maximum deux voyages de visite par an.[^143]
+<sup>4</sup> Dans l’éventualité où la personne accompagnante ne séjourne pas au lieu d’affectation de l’employé, les frais de voyage peuvent être remboursés pour au maximum deux voyages de visite par an, que ce soit la personne accompagnante qui rende visite à l’employé ou l’employé qui rende visite à la personne accompagnante. Si une visite est rendue aux enfants par la même occasion, les frais de voyage peuvent être remboursés pour au maximum deux voyages de visite par an.[^145]
 
-<sup>4bis</sup> En cas de séparation temporaire du ménage au sens de l’art. 93, les frais de voyage visés aux al. 1, 2 et 4 peuvent également être remboursés si l’employé est affecté en Suisse.[^144]
+<sup>4bis</sup> En cas de séparation temporaire du ménage au sens de l’art. 93, les frais de voyage visés aux al. 1, 2 et 4 peuvent également être remboursés si l’employé est affecté en Suisse.[^146]
 
-<sup>5</sup> Le droit s’éteint sans dédommagement lorsque le voyage n’a pas lieu dans le délai d’un an après la naissance du droit.[^145]
+<sup>5</sup> Le droit s’éteint sans dédommagement lorsque le voyage n’a pas lieu dans le délai d’un an après la naissance du droit.[^147]
 
-<sup>6</sup> Des circonstances scolaires ou familiales particulières peuvent être prises en compte de manière appropriée.[^146]
+<sup>6</sup> Des circonstances scolaires ou familiales particulières peuvent être prises en compte de manière appropriée.[^148]
 
-###### Art. 99 Indemnité forfaitaire[^147] (art. 82, al. 3, let. a, OPers)
+###### Art. 99 Indemnité forfaitaire[^149] (art. 82, al. 3, let. a, OPers)
 
-<sup>1</sup> Le droit au remboursement d’un voyage de visite fait l’objet d’une indemnité forfaitaire fixée pour chaque lieu d’affectation par la DR en accord avec le DFF.[^148]
+<sup>1</sup> Le droit au remboursement d’un voyage de visite fait l’objet d’une indemnité forfaitaire fixée pour chaque lieu d’affectation par la DR en accord avec le DFF.[^150]
 
-<sup>2</sup> Pour les personnes accompagnantes et les enfants qui ne séjournent pas en Suisse, les frais de voyage sont remboursés jusqu’à concurrence du montant de l’indemnité forfaitaire d’après l’al. 1.[^149]
+<sup>2</sup> Pour les personnes accompagnantes et les enfants qui ne séjournent pas en Suisse, les frais de voyage sont remboursés jusqu’à concurrence du montant de l’indemnité forfaitaire d’après l’al. 1.[^151]
 
 <sup>3</sup>
 
 L’indemnité forfaitaire doit être restituée lorsque:
 
 - a. le voyage n’a pas eu lieu dans le mois suivant la date de départ indiquée;
-- b. les employés, en cas de cessation des rapports de travail, retournent en Suisse ou s’établissent dans un pays tiers aux frais de la Confédération et que moins de six mois se sont écoulés entre le moment de la naissance du droit et la cessation des rapports de travail.[^150]
+- b. les employés, en cas de cessation des rapports de travail, retournent en Suisse ou s’établissent dans un pays tiers aux frais de la Confédération et que moins de six mois se sont écoulés entre le moment de la naissance du droit et la cessation des rapports de travail.[^152]
 
 ## Section 9 Contribution au loyer du logement
 
 ###### Art. 100
 
-<sup>1</sup> Les frais de location et les frais accessoires en relation avec le séjour à l’étranger correspondant à la fonction et à la situation familiale de l’employé sont assumés avec la participation de l’employé. En accord avec le DFF, la DR décide de la quote-part que l’employé doit fournir. Cette quote-part dépend de la taille du ménage, du montant du salaire et des frais moyens de location d’un ménage comparable dans la ville de Berne.[^151]
+<sup>1</sup> Les frais de location et les frais accessoires en relation avec le séjour à l’étranger correspondant à la fonction et à la situation familiale de l’employé sont assumés avec la participation de l’employé. En accord avec le DFF, la DR décide de la quote-part que l’employé doit fournir. Cette quote-part dépend de la taille du ménage, du montant du salaire et des frais moyens de location d’un ménage comparable dans la ville de Berne.[^153]
 
-<sup>2</sup> Les chefs des représentations à l’étranger décident au cas par cas et en fonction des conditions locales, pour les employés qui leur sont subordonnés, du montant maximum de la participation de la Confédération aux frais de location et aux frais accessoires.[^152]
+<sup>2</sup> Les chefs des représentations à l’étranger décident au cas par cas et en fonction des conditions locales, pour les employés qui leur sont subordonnés, du montant maximum de la participation de la Confédération aux frais de location et aux frais accessoires.[^154]
 
-<sup>3</sup> …[^153]
+<sup>3</sup> …[^155]
 
-<sup>4</sup> …[^154]
+<sup>4</sup> …[^156]
 
-## Section 10 Indemnité pour la défense des intérêts[^155]
+## Section 10 Indemnité pour la défense des intérêts[^157]
 
-###### Art. 101[^156] Indemnité versée aux employés à l’étranger pour la défense des intérêts (art. 82, al. 3, let. a, OPers)
+###### Art. 101[^158] Indemnité versée aux employés à l’étranger pour la défense des intérêts (art. 82, al. 3, let. a, OPers)
 
 <sup>1</sup> Les dépenses encourues par les employés au titre de la défense des intérêts sont remboursées avec l’accord du chef de la représentation à l’étranger.
 
-<sup>2</sup> Le but, la qualité, l’étendue et la forme des tâches de défense des intérêts confiées à l’employé et à la personne accompagnante sont définis dans le cadre du processus MbO annuel convenu entre le chef de la représentation à l’étranger et l’employé.[^157]
+<sup>2</sup> Le but, la qualité, l’étendue et la forme des tâches de défense des intérêts confiées à l’employé et à la personne accompagnante sont définis dans le cadre du processus MbO annuel convenu entre le chef de la représentation à l’étranger et l’employé.[^159]
 
-###### Art. 102[^158] Indemnité versée aux employés auprès des missions multilatérales à Genève pour la défense des intérêts (art. 82, al. 3, let. a et c, OPers)
+###### Art. 102[^160] Indemnité versée aux employés auprès des missions multilatérales à Genève pour la défense des intérêts (art. 82, al. 3, let. a et c, OPers)
 
 <sup>1</sup> Les dépenses encourues par les employés auprès des missions multilatérales à Genève qui assument des tâches de défense des intérêts sont remboursées.
 
@@ -811,21 +825,21 @@ L’indemnité forfaitaire doit être restituée lorsque:
 
 <sup>3</sup> Ils fixent le montant de l’indemnité pour la défense des intérêts d’après la fonction et les tâches de défense des intérêts confiées aux employés et d’après les obligations de représentation de leur personne accompagnante.
 
-## Section 11 Indemnités forfaitaires pour la défense des intérêts[^159]
+## Section 11 Indemnités forfaitaires pour la défense des intérêts[^161]
 
-###### Art. 103[^160] Droit (art. 82, al. 3, let. c, OPers)
+###### Art. 103[^162] Droit (art. 82, al. 3, let. c, OPers)
 
 Une indemnité forfaitaire est allouée pour les dépenses des employés qui doivent assumer des tâches de défense des intérêts.
 
-###### Art. 104[^161] Indemnité forfaitaire (art. 82, al. 3, let. c, OPers)
+###### Art. 104[^163] Indemnité forfaitaire (art. 82, al. 3, let. c, OPers)
 
 <sup>1</sup> Ont droit à une indemnité forfaitaire les employés qui font à l’extérieur ou chez eux des invitations ayant un caractère de service dans le cadre de la défense des intérêts, après entente avec le chef de la représentation à l’étranger.
 
 <sup>2</sup> L’indemnité forfaitaire couvre les frais de transport dans la localité et l’agglomération proche, les exigences vestimentaires supplémentaires, les frais liés à la garde temporaire des enfants ainsi que les frais accessoires liés à la défense des intérêts.
 
-###### Art. 105[^162]
+###### Art. 105[^164]
 
-###### Art. 106[^163] Montant des indemnités forfaitaires (art. 82, al. 3, let. c, OPers)
+###### Art. 106[^165] Montant des indemnités forfaitaires (art. 82, al. 3, let. c, OPers)
 
 <sup>1</sup> Le montant des indemnités forfaitaires pour les employés et celui des allocations pour personnes accompagnantes (art. 121) sont fixés dans l’annexe 4, partie 2, et sont calculés en fonction de la catégorie du lieu d’affectation (cat. I à IV) ainsi que de l’échelon de fonction des employés.
 
@@ -844,13 +858,13 @@ Dans ce domaine, la DR est chargée des tâches suivantes:
 
 - a. elle procède à la répartition des représentations à l’étranger entre les catégories D, G, K et I en fonction de leur taille et de leur importance, conformément à l’annexe 4, partie 1;
 - b. elle classe les lieux d’affectation dans les catégories I à IV selon les intérêts de politique extérieure de la Suisse dans la gestion des relations extérieures;
-- c.[^164] elle décide du plus haut échelon de fonction, entre 3 et 6, qui peut être attribué aux employés.
+- c.[^166] elle décide du plus haut échelon de fonction, entre 3 et 6, qui peut être attribué aux employés.
 
 ###### Art. 107 Réduction et restitution (art. 82, al. 3, let. c, OPers)
 
-<sup>1</sup> Les indemnités forfaitaires pour la défense des intérêts sont réduites en tout ou en partie et doivent être restituées en tout ou en partie lorsque la défense des intérêts ne correspond pas aux critères définis dans le cadre du processus MbO annuel conformément à l’art. 101, al. 2.[^165]
+<sup>1</sup> Les indemnités forfaitaires pour la défense des intérêts sont réduites en tout ou en partie et doivent être restituées en tout ou en partie lorsque la défense des intérêts ne correspond pas aux critères définis dans le cadre du processus MbO annuel conformément à l’art. 101, al. 2.[^167]
 
-<sup>2</sup> Le droit aux indemnités forfaitaires s’éteint en cas d’absence de plus de 90 jours du lieu d’affectation.[^166]
+<sup>2</sup> Le droit aux indemnités forfaitaires s’éteint en cas d’absence de plus de 90 jours du lieu d’affectation.[^168]
 
 ## Section 12 Adaptation au pouvoir d’achat
 
@@ -860,8 +874,8 @@ Dans ce domaine, la DR est chargée des tâches suivantes:
 
 Entrent en compte pour l’adaptation au pouvoir d’achat:
 
-- a.[^167] 25 %, 30 % ou 35 % du salaire selon les art. 36, 39 et 40 OPers ainsi que les prestations périodiques selon les art. 44, 46, 48, 50 et 51 OPers, en fonction du panier de produits;
-- b.[^168] 80 % des prestations prévues à l’art. 82, al. 3, let. a et c, OPers.
+- a.[^169] 25 %, 30 % ou 35 % du salaire selon les art. 36, 39 et 40 OPers ainsi que les prestations périodiques selon les art. 44, 46, 48, 50 et 51 OPers, en fonction du panier de produits;
+- b.[^170] 80 % des prestations prévues à l’art. 82, al. 3, let. a et c, OPers.
 
 <sup>2</sup> Une adaptation au pouvoir d’achat négative est calculée sur le salaire et les prestations d’après l’al. 1.
 
@@ -884,11 +898,11 @@ Si le relevé des prix entraîne une modification de l’indice pour le lieu d�
 - a. en cas d’augmentation de l’indice, rétroactivement au début du trimestre pendant lequel a eu lieu le relevé des prix;
 - b. en cas de baisse de l’indice, au début du trimestre qui suit la date du relevé des prix.
 
-<sup>2</sup> En cas d’instabilité économique et politique ou d’incertitude sur les marchés financiers, la modification de l’adaptation au pouvoir d’achat peut être suspendue après un relevé des prix.[^169]
+<sup>2</sup> En cas d’instabilité économique et politique ou d’incertitude sur les marchés financiers, la modification de l’adaptation au pouvoir d’achat peut être suspendue après un relevé des prix.[^171]
 
 ## Section 13 Prise en compte de l’exonération fiscale
 
-###### Art. 112[^170] Calcul forfaitaire (art. 84 OPers)
+###### Art. 112[^172] Calcul forfaitaire (art. 84 OPers)
 
 <sup>1</sup> Les économies résultant de l’exonération fiscale des employés affectés à l’étranger sont calculées d’après les bases de calcul et les possibilités de déduction forfaitaire appliquées par l’administration fiscale du canton de Berne aux fins de la détermination des impôts sur le revenu des contribuables domiciliés à Berne.
 
@@ -905,7 +919,7 @@ La déduction pour économies est calculée selon les catégories suivantes:
 
 ###### Art. 113 Calcul individuel (art. 84 OPers)
 
-<sup>1</sup> Si le montant de la déduction pour économies résultant de l’exonération fiscale conformément à l’art. 112, al. 3, est supérieur au montant des impôts cantonaux et communaux que l’employé devrait payer sur la totalité de son revenu en tant que contribuable en ville de Berne, une rectification peut être demandée sur justification.[^171]
+<sup>1</sup> Si le montant de la déduction pour économies résultant de l’exonération fiscale conformément à l’art. 112, al. 3, est supérieur au montant des impôts cantonaux et communaux que l’employé devrait payer sur la totalité de son revenu en tant que contribuable en ville de Berne, une rectification peut être demandée sur justification.[^173]
 
 <sup>2</sup> La rectification de la déduction pour économies en raison de l’exonération fiscale intervient après décision définitive de taxation de l’impôt fédéral direct pour l’année civile concernée (taxation postnumerando).
 
@@ -915,9 +929,9 @@ La déduction pour économies est calculée selon les catégories suivantes:
 
 <sup>1</sup>
 
-À l’occasion d’un transfert ou d’une affectation à l’étranger, un prêt peut être accordé aux employés au plus tard dans les six mois après leur arrivée au lieu d’affectation sur demande motivée pour les raisons suivantes:[^172]
+À l’occasion d’un transfert ou d’une affectation à l’étranger, un prêt peut être accordé aux employés au plus tard dans les six mois après leur arrivée au lieu d’affectation sur demande motivée pour les raisons suivantes:[^174]
 
-- a.[^173] …
+- a.[^175] …
 - b. dépôt de garantie du loyer;
 - c. travaux de remise en état;
 - d. achat d’un véhicule de tourisme.
@@ -926,19 +940,19 @@ La déduction pour économies est calculée selon les catégories suivantes:
 
 ###### Art. 115 Remboursement (art. 85 OPers)
 
-<sup>1</sup> Les prêts, à l’exception des dépôts de garantie du loyer, doivent être remboursés par mensualités en quatre ans au plus.[^174]
+<sup>1</sup> Les prêts, à l’exception des dépôts de garantie du loyer, doivent être remboursés par mensualités en quatre ans au plus.[^176]
 
 <sup>2</sup> Le solde du prêt est immédiatement exigible en cas d’aliénation de l’objet pour lequel le prêt a été accordé.
 
-<sup>3</sup> En cas de résiliation du bail pour le dépôt de garantie duquel un prêt a été accordé, ce dernier est exigible dès le remboursement du dépôt et des intérêts éventuels.[^175]
+<sup>3</sup> En cas de résiliation du bail pour le dépôt de garantie duquel un prêt a été accordé, ce dernier est exigible dès le remboursement du dépôt et des intérêts éventuels.[^177]
 
-<sup>4</sup> En cas de décès, la DR peut exceptionnellement renoncer à exiger le remboursement du solde et des intérêts courus.[^176]
+<sup>4</sup> En cas de décès, la DR peut exceptionnellement renoncer à exiger le remboursement du solde et des intérêts courus.[^178]
 
 # Chapitre 9 Personnes accompagnantes
 
 ## Section 1 Déclaration de vie commune
 
-###### Art. 116[^177]
+###### Art. 116[^179]
 
 Les employés vivant en partenariat et leur partenaire remettent à la DR une déclaration écrite attestant qu’ils font ménage commun.
 
@@ -946,37 +960,37 @@ Les employés vivant en partenariat et leur partenaire remettent à la DR une d�
 
 ###### Art. 117 Droit (art. 114, al. 3, OPers)
 
-<sup>1</sup> Les employés ont droit, pour les personnes qui les accompagnent, à une allocation individuelle pour personnes accompagnantes. Une seule allocation est versée, à ce titre, par ménage.[^178]
+<sup>1</sup> Les employés ont droit, pour les personnes qui les accompagnent, à une allocation individuelle pour personnes accompagnantes. Une seule allocation est versée, à ce titre, par ménage.[^180]
 
-<sup>2</sup> Le droit à l’allocation pour personnes accompagnantes pour un nouveau partenaire naît au plus tôt 24 mois après l’extinction du droit précédent et à partir du transfert suivant ou de l’affectation suivante. Est déterminant le moment où l’ancien partenaire quitte le ménage commun.[^179]
+<sup>2</sup> Le droit à l’allocation pour personnes accompagnantes pour un nouveau partenaire naît au plus tôt 24 mois après l’extinction du droit précédent et à partir du transfert suivant ou de l’affectation suivante. Est déterminant le moment où l’ancien partenaire quitte le ménage commun.[^181]
 
-<sup>3</sup> …[^180]
+<sup>3</sup> …[^182]
 
-<sup>4</sup> L’allocation pour personnes accompagnantes en complément au remboursement forfaitaire de frais d’après l’art. 120 est également versée aux employés élevant seul un ou plusieurs enfants et qui ont droit à l’allocation familiale[^181] à condition que les enfants vivent en ménage commun avec eux.[^182]
+<sup>4</sup> L’allocation pour personnes accompagnantes en complément au remboursement forfaitaire de frais d’après l’art. 120 est également versée aux employés élevant seul un ou plusieurs enfants et qui ont droit à l’allocation familiale[^183] à condition que les enfants vivent en ménage commun avec eux.[^184]
 
-<sup>5</sup> Si la personne accompagnante s’absente du domicile commun pendant plus de 90 jours par année civile, la DR doit en être informée.[^183]
+<sup>5</sup> Si la personne accompagnante s’absente du domicile commun pendant plus de 90 jours par année civile, la DR doit en être informée.[^185]
 
-###### Art. 118[^184] Fin du droit (art. 114, al. 3, OPers)
+###### Art. 118[^186] Fin du droit (art. 114, al. 3, OPers)
 
 Le droit à des allocations pour personnes accompagnantes s’éteint à la fin du mois à partir duquel les conditions requises ne sont plus remplies.
 
-###### Art. 119[^185] Allocation pour personnes accompagnantes en complément aux indemnités pour inconvénients et de mobilité[^186] (art. 81, 114, al. 3, OPers)
+###### Art. 119[^187] Allocation pour personnes accompagnantes en complément aux indemnités pour inconvénients et de mobilité[^188] (art. 81, 114, al. 3, OPers)
 
 Les allocations pour personnes accompagnantes sur l’indemnité pour inconvénients et sur l’indemnité de mobilité se montent à 10 % de l’indemnité pour inconvénients et de l’indemnité de mobilité versée aux employés en vertu des art. 80 à 86.
 
-###### Art. 120 Allocation pour personnes accompagnantes en complément au remboursement forfaitaire de frais généraux (art. 82, al. 3, let. c, 114, al. 3, OPers)<sup>[^187]</sup>
+###### Art. 120 Allocation pour personnes accompagnantes en complément au remboursement forfaitaire de frais généraux (art. 82, al. 3, let. c, 114, al. 3, OPers)<sup>[^189]</sup>
 
-<sup>1</sup> L’allocation pour personnes accompagnantes versée en complément au remboursement forfaitaire de frais se monte à 11 767 francs par an.[^188]
+<sup>1</sup> L’allocation pour personnes accompagnantes versée en complément au remboursement forfaitaire de frais se monte à 11 767 francs par an.[^190]
 
 <sup>2</sup> La réduction de l’allocation est régie par l’art. 89.
 
-###### Art. 121 Allocation pour personnes accompagnantes en complément à l’indemnité forfaitaire pour la défense des intérêts[^189] (art. 82, al. 3, let. c, 114, al. 3, OPers)
+###### Art. 121 Allocation pour personnes accompagnantes en complément à l’indemnité forfaitaire pour la défense des intérêts[^191] (art. 82, al. 3, let. c, 114, al. 3, OPers)
 
-<sup>1</sup> Les employés ont droit à une allocation pour personnes accompagnantes en complément à l’indemnité forfaitaire pour la défense des intérêts lorsque leur personne accompagnante prend part aux tâches de défense des intérêts d’après les dispositions d’une convention conclue à cet effet.[^190]
+<sup>1</sup> Les employés ont droit à une allocation pour personnes accompagnantes en complément à l’indemnité forfaitaire pour la défense des intérêts lorsque leur personne accompagnante prend part aux tâches de défense des intérêts d’après les dispositions d’une convention conclue à cet effet.[^192]
 
 <sup>2</sup> Le montant de l’allocation est fixé dans l’annexe 4.
 
-<sup>3</sup> L’art. 107 s’applique par analogie à la réduction et à la restitution de l’allocation.[^191]
+<sup>3</sup> L’art. 107 s’applique par analogie à la réduction et à la restitution de l’allocation.[^193]
 
 ###### Art. 122 Prestations en cas de maladie (art. 86, 114, al. 3, OPers)
 
@@ -984,7 +998,7 @@ Les allocations pour personnes accompagnantes sur l’indemnité pour inconvéni
 
 <sup>2</sup> Les prestations de l’assurance et la contribution de la Confédération pour les personnes accompagnantes peuvent être réglées dans le cadre du contrat collectif d’assurance prévu par l’art. 86, al. 2, OPers.
 
-## Section 2a[^192] Mesures générales de soutien (art. 114, al. 3, OPers)
+## Section 2a[^194] Mesures générales de soutien (art. 114, al. 3, OPers)
 
 ###### Art. 122a
 
@@ -999,20 +1013,20 @@ Le DFAE peut cofinancer, par des contributions versées aux employés, des mesur
 Le département participe aux frais de prévoyance professionnelle de la personne accompagnante lorsque:
 
 - a. le contrat de prévoyance a été conclu avec une institution de prévoyance soumise à la surveillance des assurances ou des banques et dont le siège est en Suisse;
-- b.[^193] …
+- b.[^195] …
 - c. le contrat de prévoyance contient une clause d’exonération des primes en cas d’invalidité;
-- d. [^194] …
+- d. [^196] …
 
 <sup>1bis</sup>
 
 En dérogation à l’al. 1, une participation aux frais d’autres formes de prévoyance peut être autorisée si la personne accompagnante:
 
 - a. ne peut pas conclure de contrat de prévoyance au sens de l’al. 1 pour des raisons de santé ou d’âge, ou
-- b. est déjà suffisamment assurée d’une autre manière en cas d’invalidité à la suite d’une maladie ou d’un accident.[^195]
+- b. est déjà suffisamment assurée d’une autre manière en cas d’invalidité à la suite d’une maladie ou d’un accident.[^197]
 
-<sup>2</sup> L’al. 1 s’applique aux personnes accompagnantes des employés au sens de l’art. 1, al. 1, même lorsque le lieu de travail est en Suisse, mais au plus tôt après le premier transfert, ou lorsqu’il existe un droit à des prestations au sens de l’art. 93.[^196]
+<sup>2</sup> L’al. 1 s’applique aux personnes accompagnantes des employés au sens de l’art. 1, al. 1, même lorsque le lieu de travail est en Suisse, mais au plus tôt après le premier transfert, ou lorsqu’il existe un droit à des prestations au sens de l’art. 93.[^198]
 
-###### Art. 124[^197] Montant de la participation (art. 114, al. 3, OPers)
+###### Art. 124[^199] Montant de la participation (art. 114, al. 3, OPers)
 
 <sup>1</sup> Si le revenu de l’activité lucrative ou d’une rente de la personne accompagnante ne dépasse pas 18 000 francs par an, le département participe aux frais de prévoyance professionnelle de cette personne à raison de 7400 francs.
 
@@ -1024,7 +1038,7 @@ En dérogation à l’al. 1, une participation aux frais d’autres formes de pr
 
 Le droit à la participation aux frais de prévoyance professionnelle de la personne accompagnante s’éteint lorsque:
 
-- a.[^198] l’employé au sens de l’art. 1, al. 1, a été affecté huit ans consécutifs en Suisse et qu’aucun transfert à l’étranger n’a lieu;
+- a.[^200] l’employé au sens de l’art. 1, al. 1, a été affecté huit ans consécutifs en Suisse et qu’aucun transfert à l’étranger n’a lieu;
 - b. l’employé quitte le département;
 - c. la personne accompagnante atteint l’âge réglementaire de la retraite.
 
@@ -1036,15 +1050,15 @@ Si les personnes accompagnantes subissent des atteintes à leur patrimoine d’a
 
 # Chapitre 10 Enfants
 
-## Section 1 Remboursement forfaitaire de frais généraux[^199]
+## Section 1 Remboursement forfaitaire de frais généraux[^201]
 
 ###### Art. 127
 
-<sup>1</sup> Un remboursement forfaitaire de frais se montant à 1723 francs par an et par enfant est accordé aux employés ayant des enfants, pour autant que ces derniers vivent en ménage commun avec eux.[^200]
+<sup>1</sup> Un remboursement forfaitaire de frais se montant à 1723 francs par an et par enfant est accordé aux employés ayant des enfants, pour autant que ces derniers vivent en ménage commun avec eux.[^202]
 
-<sup>2</sup> Un seul remboursement forfaitaire de frais généraux est versé par ménage.[^201]
+<sup>2</sup> Un seul remboursement forfaitaire de frais généraux est versé par ménage.[^203]
 
-## Section 1a[^202] Contributions pour l’accueil extrafamilial des enfants à l’étranger
+## Section 1a[^204] Contributions pour l’accueil extrafamilial des enfants à l’étranger
 
 ###### Art. 127a
 
@@ -1060,7 +1074,7 @@ Les art. 75*a* et 75*b* OPers s’appliquent par analogie lorsque l’enfant est
 
 <sup>1</sup>
 
-Le département verse des contributions aux employés pour:[^203]
+Le département verse des contributions aux employés pour:[^205]
 
 - a. les frais de la formation de base, du recyclage et de l’orientation professionnelle;
 - b. les frais supplémentaires d’études supérieures ou d’une formation professionnelle reposant sur un apprentissage;
@@ -1068,15 +1082,15 @@ Le département verse des contributions aux employés pour:[^203]
 
 <sup>2</sup> En accord avec le DFF, la DR fixe les exigences en matière de formation et d’institutions de formation ainsi que le montant des contributions aux frais de formation.
 
-<sup>3</sup> L’octroi de contributions aux frais de formation est exclu si l’employé, depuis qu’il a été engagé, n’a jamais vécu en ménage commun avec ses enfants.[^204]
+<sup>3</sup> L’octroi de contributions aux frais de formation est exclu si l’employé, depuis qu’il a été engagé, n’a jamais vécu en ménage commun avec ses enfants.[^206]
 
 ###### Art. 129 Début et fin des contributions aux frais de formation (art. 82, al. 3, let. a, 114, al. 3, OPers)
 
-<sup>1</sup> Les contributions aux frais de formation sont allouées au plus tôt pour l’année pendant laquelle l’enfant atteint l’âge de quatre ans. Est réservée l’allocation de contributions pour les enfants plus jeunes lorsque l’école obligatoire commence plus tôt sur le lieu d’affectation à l’étranger.[^205]
+<sup>1</sup> Les contributions aux frais de formation sont allouées au plus tôt pour l’année pendant laquelle l’enfant atteint l’âge de quatre ans. Est réservée l’allocation de contributions pour les enfants plus jeunes lorsque l’école obligatoire commence plus tôt sur le lieu d’affectation à l’étranger.[^207]
 
 <sup>2</sup> Les contributions aux frais de formation sont allouées jusqu’à la maturité ou jusqu’à un diplôme de fin d’études correspondant, jusqu’à la fin de la première formation professionnelle, jusqu’à la fin du premier diplôme d’études supérieures ou jusqu’à la fin d’une formation professionnelle reposant sur un apprentissage, mais au plus tard jusqu’à l’atteinte par l’enfant de l’âge de 25 ans révolus.
 
-###### Art. 130[^206] Contributions aux frais de formation en Suisse
+###### Art. 130[^208] Contributions aux frais de formation en Suisse
 
 <sup>1</sup> Des contributions aux frais de formation peuvent être allouées en Suisse également aux employés soumis à la discipline des transferts au terme ou en vue d’une affectation à l’étranger.
 
@@ -1094,7 +1108,7 @@ Si les enfants subissent des atteintes à leur patrimoine d’après l’art. 87
 
 ## Section 1 Généralités
 
-###### Art. 132[^207] Discipline des transferts (art. 21, al. 1, let. a et c<sup>bis</sup>, LPers<sup>[^208]</sup>, art. 25, al. 4, OPers)
+###### Art. 132[^209] Discipline des transferts (art. 21, al. 1, let. a et c<sup>bis</sup>, LPers<sup>[^210]</sup>, art. 25, al. 4, OPers)
 
 <sup>1</sup> Les employés du département soumis à la discipline des transferts peuvent être affectés en tout temps à la centrale ou à l’étranger.
 
@@ -1121,9 +1135,9 @@ Si un employé soumis à la discipline des transferts en fait la demande, un tra
 
 <sup>2</sup> Ils sont responsables de l’usage que font de leurs privilèges et immunités les personnes appartenant à leur ménage.
 
-###### Art. 135[^209] Prise des vacances
+###### Art. 135[^211] Prise des vacances
 
-Les supérieurs hiérarchiques peuvent contraindre les employés à prendre leurs vacances à l’occasion:[^210]
+Les supérieurs hiérarchiques peuvent contraindre les employés à prendre leurs vacances à l’occasion:[^212]
 
 - a. de voyages de service;
 - b. de voyages de transfert ou d’affectation;
@@ -1137,9 +1151,9 @@ Les employés sont tenus de faire usage des résidences et logements de service 
 
 <sup>1</sup> Les employés ont le libre choix de leur logement lorsque aucun logement ne leur est attribué d’après l’art. 136.
 
-<sup>2</sup> Dans des cas fondés, les chefs des représentations à l’étranger peuvent limiter la liberté de choix du logement ou refuser un logement lorsque celui-ci ne répond pas aux exigences de sécurité ou aux exigences de la fonction des employés qui leur sont subordonnés.[^211]
+<sup>2</sup> Dans des cas fondés, les chefs des représentations à l’étranger peuvent limiter la liberté de choix du logement ou refuser un logement lorsque celui-ci ne répond pas aux exigences de sécurité ou aux exigences de la fonction des employés qui leur sont subordonnés.[^213]
 
-###### Art. 138[^212] Change du salaire
+###### Art. 138[^214] Change du salaire
 
 La DR peut édicter des prescriptions particulières pour les représentations à l’étranger en matière de change du salaire des employés en monnaie locale.
 
@@ -1167,13 +1181,13 @@ Les titulaires d’un passeport diplomatique ou d’un passeport de service doiv
 
 ###### Art. 142 Obligation d’aviser (art. 95 OPers)
 
-Les employés communiquent au service compétent:[^213]
+Les employés communiquent au service compétent:[^215]
 
 - a. leur appartenance à une association dont le siège est à l’étranger;
 - b. les publications, exposés et déclarations publiques à l’extérieur qui ne résultent pas du service lorsqu’ils concernent la politique extérieure de la Suisse ou l’activité du département;
 - c. leur absence de l’État de résidence.
 
-###### Art. 143[^214]
+###### Art. 143[^216]
 
 ###### Art. 144 Titres et décorations d’autorités étrangères
 
@@ -1209,55 +1223,55 @@ Les employés affectés à l’étranger doivent demander une autorisation si eu
 
 ###### Art. 149
 
-<sup>1</sup> Les décisions portant sur le transfert d’employés visées à l’art. 34, al. 1<sup>bis</sup>, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^215] et à l’art. 6 de la présente ordonnance peuvent faire l’objet d’un examen dans le cadre d’une procédure d’opposition.[^216]
+<sup>1</sup> Les décisions portant sur le transfert d’employés visées à l’art. 34, al. 1<sup>bis</sup>, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^217] et à l’art. 6 de la présente ordonnance peuvent faire l’objet d’un examen dans le cadre d’une procédure d’opposition.[^218]
 
-<sup>2</sup> Les employés soumis à la discipline des transferts peuvent présenter par la voie de service les motifs au sens de l’art. 132, al. 4, qui s’opposent, selon eux, à une décision de transfert. Le DFAE statue sur les motifs après avoir entendu la commission des transferts.[^217]
+<sup>2</sup> Les employés soumis à la discipline des transferts peuvent présenter par la voie de service les motifs au sens de l’art. 132, al. 4, qui s’opposent, selon eux, à une décision de transfert. Le DFAE statue sur les motifs après avoir entendu la commission des transferts.[^219]
 
 <sup>3</sup> La composition et les tâches de la commission des transferts sont définies dans un règlement édicté par le département.
 
-## Section 2 Réexamen de l’élimination des divergences[^218]
+## Section 2 Réexamen de l’élimination des divergences[^220]
 
-###### Art. 150[^219]
+###### Art. 150[^221]
 
-###### Art. 151[^220] …[^221]
+###### Art. 151[^222] …[^223]
 
-Le réexamen de l’élimination des divergences conformément à l’art. 6, al. 2, O‑OPers[^222] est effectué:
+Le réexamen de l’élimination des divergences conformément à l’art. 6, al. 2, O‑OPers[^224] est effectué:
 
 - a. pour les chefs de mission: par le chef de la DR;
 - b. pour les autres membres du personnel: par le chef du personnel DFAE.
 
 ## Section 3 …
 
-###### Art. 152 et 153[^223]
+###### Art. 152 et 153[^225]
 
-###### Art. 154 et 155[^224]
+###### Art. 154 et 155[^226]
 
 # Chapitre 13 Disposition finales
 
 ## Section 1 Directives
 
-###### Art. 156[^225] …[^226]
+###### Art. 156[^227] …[^228]
 
 La DR édicte des directives dans les domaines suivants:
 
 - a. évaluation du personnel (art. 10 ss);
-- b.[^227] procédure d’admission (art. 14 à 19);
+- b.[^229] procédure d’admission (art. 14 à 19);
 - c. indexation des lieux d’affectation (art. 23);
 - d. allocations spéciales pour les affectations en zones de crise (art. 36);
-- e.[^228] …
+- e.[^230] …
 - f. durée hebdomadaire de travail (art. 47);
 - g. service de permanence (art. 44 et 49);
-- h.[^229] vacances et congé (art. 53 à 60);
+- h.[^231] vacances et congé (art. 53 à 60);
 - i. indemnités pour les voyages qui ne sont pas des voyages de service (art. 61 et 64, al. 2);
 - j. indemnités pour l’hébergement et les repas à l’étranger (art. 67);
 - k. frais de participation aux concours d’admission (art. 68 et 69);
-- l.[^230] indemnité pour les affectations temporaires à l’étranger et pour les voyages d’audit (art. 70 à 72);
+- l.[^232] indemnité pour les affectations temporaires à l’étranger et pour les voyages d’audit (art. 70 à 72);
 - m. salaire et autres prestations en cas de maladie et d’accident et en cas de service militaire et civil des employés à l’étranger (art. 74 et 78);
 - n. indemnités en cas de transfert (art. 90 ss);
-- o.[^231] indemnités pour les voyages en cas de décès, les voyages pour suivre un traitement médical, pour les voyages de consultation et les voyages de visite (art. 94 à 99);
+- o.[^233] indemnités pour les voyages en cas de décès, les voyages pour suivre un traitement médical, pour les voyages de consultation et les voyages de visite (art. 94 à 99);
 - p. participation aux frais de location du logement (art. 100);
-- q.[^232] indemnité pour la défense des intérêts (art. 101 ss);
-- r.[^233] indemnité forfaitaire pour la défense des intérêts (art. 103 ss);
+- q.[^234] indemnité pour la défense des intérêts (art. 101 ss);
+- r.[^235] indemnité forfaitaire pour la défense des intérêts (art. 103 ss);
 - s. fixation et calcul de l’adaptation au pouvoir d’achat (art. 108 ss);
 - t. calcul individuel de la réduction pour économies en raison de l’exonération fiscale (art. 113);
 - u. prêts (art. 114 ss);
@@ -1273,18 +1287,18 @@ La DR édicte des directives dans les domaines suivants:
 
 Sont abrogés:
 
-- a. le règlement d’exécution I du 21 décembre 2001[^234];
-- b. le règlement d’exécution II du 6 avril 1976[^235];
-- c. le règlement d’exécution V du 1<sup>er</sup> janvier 2002[^236];
-- d. le règlement d’exécution VII du 1<sup>er</sup> janvier 2002[^237].
+- a. le règlement d’exécution I du 21 décembre 2001[^236];
+- b. le règlement d’exécution II du 6 avril 1976[^237];
+- c. le règlement d’exécution V du 1<sup>er</sup> janvier 2002[^238];
+- d. le règlement d’exécution VII du 1<sup>er</sup> janvier 2002[^239].
 
 <sup>2</sup> Les règlements suivants sont modifiés comme suit:
 
-…[^238]
+…[^240]
 
 ## Section 3 Dispositions transitoires
 
-###### Art. 158[^239]
+###### Art. 158[^241]
 
 ###### Art. 159 Conservation de la classe de salaire précédente (art. 33)
 
@@ -1292,17 +1306,17 @@ Sont abrogés:
 
 <sup>2</sup> Les employés des services consulaires qui, au moment de l’entrée en vigueur de la présente ordonnance, sont rangés dans les classes de salaire 10, 17, 21 et 25, conservent ces classes de salaire jusqu’à la promotion suivante.
 
-###### Art. 160[^240] Dispositions transitoires de la modification du 14 juin 2013
+###### Art. 160[^242] Dispositions transitoires de la modification du 14 juin 2013
 
-Les art. 22 à 25 et 158 ainsi que l’annexe 1[^241] de l’ancien droit restent applicables aux employés du DFAE soumis à la discipline des transferts et aux membres du personnel de rotation de la DDC qui, en vertu de l’art. 8, al. 2, de l’ordonnance du 20 février 2013 sur la retraite des membres des catégories particulières de personnel[^242], ont demandé de prendre leur retraite anticipée conformément à l’ancien droit.
+Les art. 22 à 25 et 158 ainsi que l’annexe 1[^243] de l’ancien droit restent applicables aux employés du DFAE soumis à la discipline des transferts et aux membres du personnel de rotation de la DDC qui, en vertu de l’art. 8, al. 2, de l’ordonnance du 20 février 2013 sur la retraite des membres des catégories particulières de personnel[^244], ont demandé de prendre leur retraite anticipée conformément à l’ancien droit.
 
-###### Art. 161[^243] Dispositions transitoires relatives à la modification du 29 novembre 2013
+###### Art. 161[^245] Dispositions transitoires relatives à la modification du 29 novembre 2013
 
 <sup>1</sup> Les promotions qui prennent effet au 1<sup>er</sup> janvier 2014 sont régies par l’ancien droit ou, si cela est plus avantageux pour la personne concernée, par les dispositions de la modification du 29 novembre 2013 de la présente ordonnance.
 
 <sup>2</sup> Les promotions dans une bande de fonction supérieure prennent effet au 1<sup>er</sup> janvier 2014, en dérogation à l’art. 26, al. 3.
 
-###### Art. 161a[^244] Dispositions transitoires relatives à la modification du 16 novembre 2014
+###### Art. 161a[^246] Dispositions transitoires relatives à la modification du 16 novembre 2014
 
 <sup>1</sup> Les rapports de travail avec le personnel de rotation au sens de l’art. 3, let. f, de l’ancien droit sont régis par le nouveau droit une fois les délais fixés à l’art. 30*a*, al. 1 à 3, OPers écoulés. Sont réservées les exceptions prévues pour les employés dont on ne peut pas raisonnablement exiger qu’ils se soumettent à la discipline des transferts. Ces employés exercent leurs anciennes fonctions ou se voient attribuer une nouvelle fonction qui peut être raisonnablement exigée d’eux, mais n’appartiennent plus au personnel de rotation.
 
@@ -1310,13 +1324,13 @@ Les art. 22 à 25 et 158 ainsi que l’annexe 1[^241] de l’ancien droit resten
 
 <sup>3</sup> En ce qui concerne le personnel de rotation au sens de l’art. 3, let. f, de l’ancien droit, dans la mesure où il est soumis à la discipline des transferts en vertu du nouveau droit, les affectations à l’étranger survenues au cours des quatre dernières années avant l’entrée en vigueur de la modification du 16 novembre 2014 sont prises en compte, au même titre que des transferts, pour la participation aux frais du DFAE au sens de l’art. 123, al. 2.
 
-###### Art. 161b[^245] Dispositions transitoires relatives à la modification du 3 mai 2018: droit applicable
+###### Art. 161b[^247] Dispositions transitoires relatives à la modification du 3 mai 2018: droit applicable
 
 <sup>1</sup> Tous les rapports de travail qui ont été conclus avant le 1<sup>er</sup> janvier 2019 et qui se prolongent au delà de cette date sont soumis au nouveau droit à partir du 1<sup>er</sup> janvier 2019.
 
-<sup>2</sup> Les employés des services de carrière au sens de l’art. 2, al. 2, O-OPers – DFAE, dans sa version du 1<sup>er</sup> janvier 2017, obtiennent avant le 1<sup>er</sup> janvier 2019 un nouveau contrat de travail écrit au sens de l’art. 8 LPers[^246].
+<sup>2</sup> Les employés des services de carrière au sens de l’art. 2, al. 2, O-OPers – DFAE, dans sa version du 1<sup>er</sup> janvier 2017, obtiennent avant le 1<sup>er</sup> janvier 2019 un nouveau contrat de travail écrit au sens de l’art. 8 LPers[^248].
 
-###### Art. 161c[^247] Dispositions transitoires relatives à la modification du 3 mai 2018: appartenance aux services
+###### Art. 161c[^249] Dispositions transitoires relatives à la modification du 3 mai 2018: appartenance aux services
 
 À partir du 1<sup>er</sup> janvier 2019, l’appartenance aux services est la suivante:
 
@@ -1326,7 +1340,7 @@ Les art. 22 à 25 et 158 ainsi que l’annexe 1[^241] de l’ancien droit resten
 - d. les employés du service consulaire au sens de l’art. 2, al. 2, let. b, de l’ancien droit, qui ont déjà été promus dans la bande de fonction 2 du service consulaire ou qui exercent, au sein du DFAE, une fonction classée précédemment dans la bande de fonction 2 ou 3 du service consulaire, appartiennent à la carrière affaires consulaires, gestion et finances au sens de l’art. 2, let. c, du nouveau droit;
 - e. les autres employés du service consulaire au sens de l’ancien droit appartiennent au personnel spécialisé au sens de l’art. 2 du nouveau droit qui est soumis à la discipline des transferts.
 
-###### Art. 161d[^248] Dispositions transitoires relatives à la modification du 3 mai 2018: acquis salarial
+###### Art. 161d[^250] Dispositions transitoires relatives à la modification du 3 mai 2018: acquis salarial
 
 <sup>1</sup> Si le salaire des employés des services de carrière au sens de l’art. 2, al. 2, de l’ancien droit dépasse le montant maximal de la classe de salaire de la fonction qu’ils exercent le 1<sup>er</sup> janvier 2019, il reste inchangé au moins jusqu’à leur prochain transfert.
 
@@ -1345,7 +1359,7 @@ Le salaire des employés au sens de l’art. 2, al. 2, let. b, de l’ancien dro
 
 <sup>5</sup> Dans les cas prévus par les al. 1 à 4, le salaire n’est pas indexé sur le renchérissement et aucune augmentation de salaire n’est accordée tant que le salaire dépasse le montant auquel l’employé peut prétendre sur la base de l’évaluation de la fonction.
 
-###### Art. 161e[^249] Dispositions transitoires de la modification du 30 octobre 2020
+###### Art. 161e[^251] Dispositions transitoires de la modification du 30 octobre 2020
 
 Les contributions aux frais de formation en Suisse qui ont déjà été accordées aux employés à l’entrée en vigueur de la modification du 30 octobre 2020 en vertu de l’art. 130 de l’ancien droit peuvent être allouées selon l’ancien droit jusqu’au prochain transfert à l’étranger, mais jusqu’au 31 juillet 2023 au plus tard.
 
@@ -1530,182 +1544,184 @@ L’adaptation au pouvoir d’achat (APA) repose sur un relevé des prix ou le c
 [^68]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
 [^69]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
 [^70]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^71]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^72]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^73]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^74]: RS 172.220.111.31
-[^75]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^76]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^77]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
-[^78]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^79]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^80]: Introduite par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^81]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^82]: RS 172.220.111.31
-[^83]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
-[^84]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^85]: RS 172.220.111.31
-[^86]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^87]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^88]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^89]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
-[^90]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^71]: Abrogés par le ch. I de l’O du DFAE du 2 juil. 2023, avec effet au 1er janv. 2024 (RO 2023 420).
+[^72]: Nouvelle teneur selon le ch. I de l’O du DFAE du 2 juil. 2023, avec effet au 1er janv. 2024 (RO 2023 420).
+[^73]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^74]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^75]: Nouvelle teneur selon le ch. I de l’O du DFAE du 2 juil. 2023, avec effet au 1er janv. 2024 (RO 2023 420).
+[^76]: RS 172.220.111.31
+[^77]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^78]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^79]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
+[^80]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^81]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^82]: Introduite par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^83]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^84]: RS 172.220.111.31
+[^85]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^86]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^87]: RS 172.220.111.31
+[^88]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^89]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^90]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
 [^91]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
-[^92]: Abrogé par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4959).
-[^93]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^94]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^92]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^93]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
+[^94]: Abrogé par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4959).
 [^95]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^96]: RS 172.220.111.31
+[^96]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
 [^97]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^98]: Introduit par le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
-[^99]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^100]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^101]: RS 172.220.111.31
-[^102]: Abrogée par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4959).
-[^103]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^104]: RS 172.220.111.31
-[^105]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
-[^106]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
-[^107]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^108]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
-[^109]: Abrogée par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4959).
-[^110]: Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^111]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^112]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
-[^113]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^98]: RS 172.220.111.31
+[^99]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^100]: Introduit par le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
+[^101]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^102]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^103]: RS 172.220.111.31
+[^104]: Abrogée par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4959).
+[^105]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^106]: RS 172.220.111.31
+[^107]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^108]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^109]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^110]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
+[^111]: Abrogée par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4959).
+[^112]: Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^113]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
 [^114]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
 [^115]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^116]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
-[^117]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^118]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^116]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^117]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^118]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
 [^119]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^120]: Introduit par le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^121]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^122]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^123]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^124]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^125]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^126]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^127]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^120]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^121]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^122]: Introduit par le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^123]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^124]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^125]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^126]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^127]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
 [^128]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^129]: Introduit par le ch. I de l’O du DFAE du 24 oct. 2008 (RO 2008 4959). Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^130]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
-[^131]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
-[^132]: Introduit par le ch. I de l’O du DFAE du 29 nov. 2013 (RO 2013 4569). Nouvelle teneur selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4453).
-[^133]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^134]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
-[^135]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^136]: Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^137]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
-[^138]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^139]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^140]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^141]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^142]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^143]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^144]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^145]: Introduit par le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^146]: Introduit par le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^147]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
-[^148]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
-[^149]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^150]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^151]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^152]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^153]: Abrogé par le ch. I de l’O du DFAE du 3 mai 2018, avec effet au 1er janv. 2019 (RO 2018 1867).
-[^154]: Abrogé par le ch. I de l’O du DFAE du 28 sept. 2005, avec effet au 1er nov. 2005 (RO 2005 4703).
-[^155]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^156]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^157]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^158]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^159]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^129]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^130]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^131]: Introduit par le ch. I de l’O du DFAE du 24 oct. 2008 (RO 2008 4959). Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^132]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
+[^133]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
+[^134]: Introduit par le ch. I de l’O du DFAE du 29 nov. 2013 (RO 2013 4569). Nouvelle teneur selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4453).
+[^135]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^136]: Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008, en vigueur depuis le 15 fév. 2008 (RO 2008 347).
+[^137]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^138]: Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^139]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^140]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^141]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^142]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^143]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^144]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^145]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^146]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^147]: Introduit par le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^148]: Introduit par le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^149]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^150]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^151]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^152]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^153]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^154]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^155]: Abrogé par le ch. I de l’O du DFAE du 3 mai 2018, avec effet au 1er janv. 2019 (RO 2018 1867).
+[^156]: Abrogé par le ch. I de l’O du DFAE du 28 sept. 2005, avec effet au 1er nov. 2005 (RO 2005 4703).
+[^157]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^158]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^159]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
 [^160]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^161]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^162]: Abrogé par le ch. I de l’O du DFAE du 19 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4897).
-[^163]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^164]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
+[^161]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^162]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^163]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^164]: Abrogé par le ch. I de l’O du DFAE du 19 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4897).
 [^165]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
 [^166]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
-[^167]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^168]: Nouvelle teneur selon le ch. I de l’O du DFAE du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1771).
-[^169]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
-[^170]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^171]: Nouvelle teneur selon le ch. I de l’O du DFAE du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1771).
-[^172]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^173]: Abrogée par le ch. I de l’O du DFAE du 13 déc. 2021, avec effet au 1er mars 2022 (RO 2021 874).
-[^174]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^175]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^176]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
-[^177]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
-[^178]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^179]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^180]: Abrogé par le ch. I de l’O du DFAE du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4569).
-[^181]: Nouvelle expression selon le ch. I de l’O du DFAE du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1771).
-[^182]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^183]: Introduit par le ch. I de l’O du DFAE du 15 sept. 2009 (RO 2009 4705). Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
-[^184]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^185]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^186]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^187]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^188]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
-[^189]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^190]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^191]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
-[^192]: Introduite par le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
-[^193]: Abrogée par le ch. I de l’O du DFAE du 30 oct. 2020, avec effet au 1er janv. 2021 (RO 2020 4745).
-[^194]: Abrogée par le ch. I de l’O du DFAE du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4569).
-[^195]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^196]: Introduit par le ch. I de l’O du DFAE du 28 sept. 2005 (RO 2005 4703). Nouvelle teneur selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4453).
-[^197]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^198]: Nouvelle teneur selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4453).
-[^199]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^200]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^167]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^168]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
+[^169]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^170]: Nouvelle teneur selon le ch. I de l’O du DFAE du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1771).
+[^171]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^172]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^173]: Nouvelle teneur selon le ch. I de l’O du DFAE du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1771).
+[^174]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^175]: Abrogée par le ch. I de l’O du DFAE du 13 déc. 2021, avec effet au 1er mars 2022 (RO 2021 874).
+[^176]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^177]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^178]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^179]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^180]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^181]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^182]: Abrogé par le ch. I de l’O du DFAE du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4569).
+[^183]: Nouvelle expression selon le ch. I de l’O du DFAE du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1771).
+[^184]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^185]: Introduit par le ch. I de l’O du DFAE du 15 sept. 2009 (RO 2009 4705). Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^186]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^187]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^188]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^189]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^190]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^191]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^192]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^193]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
+[^194]: Introduite par le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
+[^195]: Abrogée par le ch. I de l’O du DFAE du 30 oct. 2020, avec effet au 1er janv. 2021 (RO 2020 4745).
+[^196]: Abrogée par le ch. I de l’O du DFAE du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4569).
+[^197]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^198]: Introduit par le ch. I de l’O du DFAE du 28 sept. 2005 (RO 2005 4703). Nouvelle teneur selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4453).
+[^199]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^200]: Nouvelle teneur selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4453).
 [^201]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^202]: Introduite selon le ch. I de l’O du DFAE du 13 août 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4245).
-[^203]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
-[^204]: Introduit par le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^205]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
-[^206]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
-[^207]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^208]: Loi du 24 mars 2000 sur le personnel de la Confédération (RS 172.220.1)
-[^209]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^210]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^202]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^203]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^204]: Introduite selon le ch. I de l’O du DFAE du 13 août 2012, en vigueur depuis le 1er sept. 2012 (RO 2012 4245).
+[^205]: Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005 (RO 2005 4703).
+[^206]: Introduit par le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^207]: Nouvelle teneur selon le ch. I de l’O du DFAE du 13 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 874).
+[^208]: Nouvelle teneur selon le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
+[^209]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^210]: Loi du 24 mars 2000 sur le personnel de la Confédération (RS 172.220.1)
 [^211]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
 [^212]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
-[^213]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^214]: Abrogé par le ch. I de l’O du DFAE du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1771).
-[^215]: RS 172.220.1
-[^216]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^217]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^213]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^214]: Nouvelle teneur selon le ch. I de l’O du DFAE du 9 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 691).
+[^215]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^216]: Abrogé par le ch. I de l’O du DFAE du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1771).
+[^217]: RS 172.220.1
 [^218]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^219]: Abrogé par le ch. I de l’O du DFAE du 3 mai 2018, avec effet au 1er janv. 2019 (RO 2018 1867).
-[^220]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^219]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^220]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
 [^221]: Abrogé par le ch. I de l’O du DFAE du 3 mai 2018, avec effet au 1er janv. 2019 (RO 2018 1867).
-[^222]: RS 172.220.111.31
-[^223]: Abrogés par le ch. I de l’O du DFAE du 3 mai 2018, avec effet au 1er janv. 2019 (RO 2018 1867).
-[^224]: Abrogés par le ch. I de l’O du DFAE du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1771).
-[^225]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
-[^226]: Abrogé par le ch. I de l’O du DFAE du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4569).
-[^227]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^228]: Abrogée par le ch. I de l’O du DFAE du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4569).
-[^229]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^230]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^231]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
-[^232]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^233]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
-[^234]: Non publié au RO.
-[^235]: Non publié au RO.
+[^222]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^223]: Abrogé par le ch. I de l’O du DFAE du 3 mai 2018, avec effet au 1er janv. 2019 (RO 2018 1867).
+[^224]: RS 172.220.111.31
+[^225]: Abrogés par le ch. I de l’O du DFAE du 3 mai 2018, avec effet au 1er janv. 2019 (RO 2018 1867).
+[^226]: Abrogés par le ch. I de l’O du DFAE du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1771).
+[^227]: Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4959).
+[^228]: Abrogé par le ch. I de l’O du DFAE du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4569).
+[^229]: Nouvelle teneur selon le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^230]: Abrogée par le ch. I de l’O du DFAE du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4569).
+[^231]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^232]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^233]: Nouvelle teneur selon le ch. I de l’O du DFAE du 19 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4897).
+[^234]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
+[^235]: Nouvelle teneur selon le ch. I de l’O du DFAE du 15 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4705).
 [^236]: Non publié au RO.
 [^237]: Non publié au RO.
-[^238]: Les mod. peuvent être consultées au RO 2002 2917.
-[^239]: Abrogé par le ch. I de l’O du DFAE du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1771).
-[^240]: Nouvelle teneur selon le ch. I de l’O du DFAE du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1771).
-[^241]: RO 2002 2917, 2005 4703, 2009 4705
-[^242]: RS 172.220.111.35
-[^243]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
-[^244]: Introduit par le ch. I de l’O du DFAE du 6 août 2008 (RO 2008 3935). Nouvelle teneur selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4453).
-[^245]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er juin 2018 pour l’al. 2 et le 1er janv. 2019 pour l’al. 1 (RO 2018 1867).
-[^246]: RS 172.220.1
-[^247]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^248]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
-[^249]: Introduit par le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
+[^238]: Non publié au RO.
+[^239]: Non publié au RO.
+[^240]: Les mod. peuvent être consultées au RO 2002 2917.
+[^241]: Abrogé par le ch. I de l’O du DFAE du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1771).
+[^242]: Nouvelle teneur selon le ch. I de l’O du DFAE du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1771).
+[^243]: RO 2002 2917, 2005 4703, 2009 4705
+[^244]: RS 172.220.111.35
+[^245]: Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4569).
+[^246]: Introduit par le ch. I de l’O du DFAE du 6 août 2008 (RO 2008 3935). Nouvelle teneur selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4453).
+[^247]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er juin 2018 pour l’al. 2 et le 1er janv. 2019 pour l’al. 1 (RO 2018 1867).
+[^248]: RS 172.220.1
+[^249]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^250]: Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 1867).
+[^251]: Introduit par le ch. I de l’O du DFAE du 30 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4745).
