@@ -4,8 +4,8 @@ sr: "632.111.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/629"
 title: "Legge federale del 15 dicembre 2017 sull'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/629/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2018-629-20190101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/629/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-629-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale <br>sull’importazione di prodotti agricoli trasformati
 
-del 15 dicembre 2017 (Stato 1° gennaio 2019)
+del 15 dicembre 2017 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -21,9 +21,9 @@ visto l’articolo 133 della Costituzione federale[^1];<br>visto il messaggio de
 
 decreta:
 
-###### Art. 1 Dazi all’importazione
+###### Art. 1[^3] Dazi all’importazione
 
-Per i prodotti agricoli trasformati il Consiglio federale può, dopo aver sentito la commissione di periti doganali da esso istituita, stabilire le aliquote doganali enucleando un elemento di protezione industriale e aumentandolo degli elementi tariffali mobili.
+Per i prodotti agricoli trasformati il Consiglio federale può, dopo aver sentito la Commissione per la politica economica da esso istituita, stabilire le aliquote doganali enucleando un elemento di protezione industriale e aumentandolo degli elementi tariffali mobili.
 
 ###### Art. 2 Calcolo degli elementi tariffali mobili
 
@@ -43,16 +43,17 @@ Il Consiglio federale presenta annualmente all’Assemblea federale, per approva
 
 ###### Art. 5 Abrogazione di un altro atto normativo
 
-La legge federale del 13 dicembre 1974[^3] sull’importazione e l’esportazione dei prodotti agricoli trasformati è abrogata.
+La legge federale del 13 dicembre 1974[^4] sull’importazione e l’esportazione dei prodotti agricoli trasformati è abrogata.
 
 ###### Art. 6 Disposizione transitoria
 
-Le domande per la concessione di contributi all’esportazione fondate sulla legge federale del 13 dicembre 1974[^4] sull’importazione e l’esportazione dei prodotti agricoli trasformati possono essere presentate fino al 28 febbraio successivo all’entrata in vigore della presente legge.
+Le domande per la concessione di contributi all’esportazione fondate sulla legge federale del 13 dicembre 1974[^5] sull’importazione e l’esportazione dei prodotti agricoli trasformati possono essere presentate fino al 28 febbraio successivo all’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° gennaio 2019[^5]
+Data dell’entrata in vigore: 1° gennaio 2019[^6]
 
 [^1]: RS 101
 [^2]: FF 2017 3737
-[^3]: [RU 1976 927, 1995 4796, 2006 4097 n. I 2]
+[^3]: Nuovo testo giusta il n. I 2 dell’O del 9 dic. 2022 sull’adeguamento di leggi in seguito alla verifica del 2022 delle commissioni extraparlamentari, in vigore dal 1° gen. 2024 (RU 2022 843).
 [^4]: [RU 1976 927, 1995 4796, 2006 4097 n. I 2]
-[^5]: DCF del 21 set. 2018 (RU 2018 3939)
+[^5]: [RU 1976 927, 1995 4796, 2006 4097 n. I 2]
+[^6]: DCF del 21 set. 2018 (RU 2018 3939)
