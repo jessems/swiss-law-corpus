@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/232331/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. August 2023)
+Vom 11. April 2000 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -129,10 +129,8 @@ Amtes.
 
 2
 
-3. Amteiverwaltung
-
 122.112
-
+3. Amteiverwaltung
 § 14* Amtschreibereien und Amtschreiberei-Filialen
 1
 Der Kanton führt die Amtschreibereien Region Solothurn, Thal-Gäu, Olten-Gösgen und Dorneck-Thierstein.
@@ -144,6 +142,8 @@ Amtschreiberei Dorneck-Thierstein, Filiale Breitenbach, werden als selbständige
 § 15* Oberämter
 1
 Der Kanton führt die Oberämter Region Solothurn, Thal-Gäu, Olten-Gösgen und Dorneck-Thierstein.
+2
+Die Vorsteher und Vorsteherinnen regeln die Organisation der Oberämter nach Rücksprache mit der vorgesetzten Stelle gemeinsam in einer Verwaltungsverordnung. Sie legen insbesondere die fachliche Weisungsbefugnis fest.
 § 16
 Kantonales Handelsregisteramt
 1
@@ -169,27 +169,24 @@ und der Verwaltung2) sowie zur Sicherstellung der Fachausbildung der Notare und 
 Aufhebung von Erlassen
 1
 Mit dem Inkrafttreten dieser Verordnung treten alle damit in Widerspruch stehenden früheren Verordnungen und Beschlüsse ausser Kraft.
-2
-Insbesondere sind aufgehoben:
-a)
-Verzeichnis der Kern-Departemente und der Sachgebietszuteilung
-vom 11. Dezember 19903);
 1)
 2)
-3)
 
 BGS 122.111.
 BGS 122.111.
-GS 91, 904 (BGS 122.221).
 
 3
 
 122.112
+Insbesondere sind aufgehoben:
+a)
+Verzeichnis der Kern-Departemente und der Sachgebietszuteilung
+vom 11. Dezember 19901);
 b)
+Reglement für die Staatskanzlei vom 19. April 19682);
 c)
-
-Reglement für die Staatskanzlei vom 19. April 1968 1);
-Verordnung über die Reorganisation des Volkswirtschaftsdepartementes2).
+Verordnung über die Reorganisation des Volkswirtschaftsdepartementes3).
+2
 
 § 20
 Änderung von Erlassen
@@ -228,9 +225,11 @@ Publiziert im Amtsblatt vom 15. September 2000.
 
 1)
 2)
+3)
 
 4
 
+GS 91, 904 (BGS 122.221).
 BGS 122.51.
 BGS 122.222.71.
 
