@@ -4,16 +4,16 @@ sr: "414.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/722"
 title: "Ordinanza del Consiglio delle scuole universitarie del 29 novembre 2019 sul coordinamento dell'insegnamento nelle scuole universitarie svizzere"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2019-722-20200101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2019-722-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
 414.205.1
 
-Ordinanza del Consiglio delle scuole universitarie<br>sul coordinamento dell’insegnamento nelle scuole universitarie svizzere
+Ordinanza <br>del Consiglio delle scuole universitarie<br>sul coordinamento dell’insegnamento nelle scuole universitarie svizzere
 
-del 29 novembre 2019 (Stato 1° gennaio 2020)
+del 29 novembre 2019 (Stato 1° gennaio 2024)
 
 Il Consiglio delle scuole universitarie,
 
@@ -76,8 +76,9 @@ Le scuole universitarie e gli altri istituti accademici suddividono la loro offe
 
 Per l’ammissione ai livelli di studio bachelor di competenza della Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE) si applicano le disposizioni dei regolamenti della CDPE[^5]:
 
-- a. del 28 marzo 2019 concernente il riconoscimento dei diplomi d’insegnamento per il livello elementare, il livello secondario I e per le scuole di maturità; e
-- b. del 3 novembre 2000 concernente il riconoscimento dei diplomi delle scuole universitarie in logopedia e dei diplomi delle scuole universitarie in terapia psicomotoria.
+- a. del 28 marzo 2019 concernente il riconoscimento dei diplomi d’insegnamento per il livello elementare, il livello secondario I e per le scuole di maturità;
+- b.[^6] del 22 giugno 2023 concernente il riconoscimento dei diplomi delle scuole universitarie in logopedia; e
+- c.[^7] del 22 giugno 2023 concernente il riconoscimento dei diplomi delle scuole universitarie in terapia psicomotoria.
 
 <sup>3</sup> Sono fatte salve le restrizioni all’ammissione valide per tutti i candidati agli studi.
 
@@ -95,7 +96,7 @@ Per l’ammissione ai livelli di studio bachelor di competenza della Conferenza 
 
 <sup>1</sup> I titolari di un diploma di bachelor di una scuola universitaria o di un altro istituto accademico sono ammessi ai cicli di studio di master consecutivi nello stesso indirizzo di studio senza che vengano richieste loro ulteriori conoscenze e capacità.
 
-<sup>2</sup> La Conferenza svizzera dei rettori delle scuole universitarie elabora e pubblica la lista degli indirizzi di studio delle università cantonali e dei politecnici federali in cui sono definiti i cicli di studio di bachelor e i corrispondenti cicli di studio di master consecutivi[^6].
+<sup>2</sup> La Conferenza svizzera dei rettori delle scuole universitarie elabora e pubblica la lista degli indirizzi di studio delle università cantonali e dei politecnici federali in cui sono definiti i cicli di studio di bachelor e i corrispondenti cicli di studio di master consecutivi[^8].
 
 <sup>3</sup> Le scuole universitarie e gli altri istituti accademici possono stabilire l’acquisizione di ulteriori conoscenze e capacità come condizione per l’ammissione a cicli di studio di master specializzati.
 
@@ -105,7 +106,7 @@ Per l’ammissione ai livelli di studio bachelor di competenza della Conferenza 
 
 <sup>1</sup> I titolari di un diploma di bachelor di una scuola universitaria o di un altro istituto accademico sono ammessi allo studio di master di un altro tipo di scuola universitaria in un indirizzo affine secondo la lista di concordanza.
 
-<sup>2</sup> La Conferenza svizzera dei rettori delle scuole universitarie elabora e pubblica la lista di concordanza[^7].
+<sup>2</sup> La Conferenza svizzera dei rettori delle scuole universitarie elabora e pubblica la lista di concordanza[^9].
 
 <sup>3</sup> Quali requisiti supplementari secondo la lista di concordanza possono essere richieste ulteriori conoscenze e competenze fino ad un massimo di 60 crediti.
 
@@ -192,19 +193,21 @@ Le alte scuole pedagogiche possono rilasciare i seguenti titoli:
 
 Sono abrogate:
 
-- 1. le direttive di Bologna U del 28 maggio 2015[^8];
-- 2. le direttive di Bologna SUP e ASP del 28 maggio 2015[^9].
+- 1. le direttive di Bologna U del 28 maggio 2015[^10];
+- 2. le direttive di Bologna SUP e ASP del 28 maggio 2015[^11].
 
 ###### Art. 16 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° gennaio 2020.
+La presente ordinanza entra in vigore il 1° gennaio .
 
 [^1]: RS 414.20
 [^2]: RS 414.205
 [^3]: ECTS = European Credit Transfer and Accumulation System
 [^4]: RS 412.10
-[^5]: www.cdpe.ch > Documentazione > Testi ufficiali > Raccolta delle basi giuridiche > 4.2.2
-[^6]: www.swissuniversities.ch > Themen > Lehre > Verordnung Koordination Lehre > Studienrichtungen
-[^7]: www.swissuniversities.ch > Themen > Lehre > Verordnung Koordination Lehre > Konkordanzliste
-[^8]: [RU 2015 1627]
-[^9]: [RU 2015 1631]
+[^5]: www.cdpe.ch > Documentazione > Atti normativi > Raccolta delle basi giuridiche > 4.2.2
+[^6]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 684).
+[^7]: Introdotta dal n. I dell’O del Consiglio delle scuole universitarie del 23 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 684).
+[^8]: www.swissuniversities.ch > Themen > Lehre > Verordnung Koordination Lehre > Studienrichtungen
+[^9]: www.swissuniversities.ch > Themen > Lehre > Verordnung Koordination Lehre > Konkordanzliste
+[^10]: [RU 2015 1627]
+[^11]: [RU 2015 1631]
