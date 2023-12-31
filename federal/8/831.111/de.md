@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)"
 short: "VFV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die freiwillige Alters-, Hinterlassenen-<br>und Invalidenve
 
 (VFV)[^1]
 
-vom 26. Mai 1961 (Stand am 1. Januar 2023)
+vom 26. Mai 1961 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -98,9 +98,14 @@ Die Versicherten werden aus der freiwilligen Versicherung ausgeschlossen:
 
 ###### Art. 13a[^25] Beitragspflichtige Personen
 
-<sup>1</sup> Erwerbstätige Versicherte sind beitragspflichtig ab dem 1. Januar nach Vollendung des 17. Altersjahres; die Beitragspflicht endet am Ende des Monats, in welchem Frauen das 64. und Männer das 65. Altersjahr vollenden.[^26]
+<sup>1</sup>
 
-<sup>2</sup> Nichterwerbstätige Versicherte sind beitragspflichtig ab dem 1. Januar nach Vollendung des 20. Altersjahres; die Beitragspflicht endet am Ende des Monats, in welchem Frauen das 64. und Männer das 65. Altersjahr vollenden.[^27]
+Beitragspflichtig sind:
+
+- a. erwerbstätige Versicherte ab dem 1. Januar nach Vollendung des 17. Altersjahres;
+- b. nichterwerbstätige Versicherte ab dem 1. Januar nach Vollendung des 20. Altersjahres.[^26]
+
+<sup>2</sup> Die Beitragspflicht endet am Ende des Monats, in dem das Referenzalter nach Artikel 21 Absatz 1 AHVG erreicht wird.[^27]
 
 <sup>3</sup>
 
@@ -311,8 +316,8 @@ Art. 21 Abs. 2
 [^23]: Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 1359).
 [^24]: Ursprünglich vor Art. 14.
 [^25]: Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2828).
-[^26]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5633).
-[^27]: Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5633).
+[^26]: Fassung gemäss Anhang Ziff. 2 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^27]: Fassung gemäss Anhang Ziff. 2 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^28]: Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828). Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 605).
 [^29]: Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 1359).
 [^30]: SR 831.101
