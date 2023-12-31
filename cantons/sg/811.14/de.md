@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.14"
 title: "Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/185007/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15378"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Regierungsbeschluss
 über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für
 Steuerbeträge
-vom 6. Dezember 2016 (Stand 1. Januar 2017)
+vom 5. Dezember 2023 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,8 +26,7 @@ Art. 1
 
 Ausgleichszins
 
-Der Ausgleichszins zugunsten und zulasten des Steuerpflichtigen beträgt 0,25
-Prozent.
+Der Ausgleichszins zugunsten und zulasten des Steuerpflichtigen beträgt 1,0 Prozent.
 1
 
 Art. 2
@@ -45,7 +44,7 @@ Art. 3
 Rückerstattungszins
 
 Für Steuerbeträge, die aufgrund einer Schlussrechnung, einer Revision, einer Berichtigung oder nach Art. 87 Abs. 2 der Steuerverordnung vom 20. Oktober 19983
-zurückzuzahlen sind, wird ein Rückerstattungszins von 0,25 Prozent gutgeschrieben.
+zurückzuzahlen sind, wird ein Rückerstattungszins von 1,0 Prozent gutgeschrieben.
 1
 
 Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gültigkeitsdauer dieses Beschlusses zurückzuzahlen sind.
@@ -56,10 +55,10 @@ Dieser Zinssatz gilt anteilmässig für die Steuerbeträge, die während der Gü
 3
 
 811.1.
-Im Amtsblatt veröffentlicht am 27. Dezember 2016, ABl 2016, 3681 f.; in Vollzug ab 1. Januar 2017.
+In Vollzug ab 1. Januar 2024.
 sGS 811.11.
 
-nGS 2017-010
+nGS 2023-080
 
 811.14
 
@@ -71,16 +70,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2017-010
+2023-080
 
 Erlassdatum Vollzugsbeginn
-06.12.2016
-01.01.2017
+05.12.2023
+01.01.2024
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-06.12.2016
-01.01.2017
+05.12.2023
+01.01.2024
 Erlass
 
 2
@@ -89,4 +88,4 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2017-010
+2023-080
