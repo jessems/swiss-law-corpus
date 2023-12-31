@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Legge federale dell'8 novembre 1934 sulle banche e le casse di risparmio (Legge sulle banche, LBCR)"
 short: "LBCR"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20230101/it/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20230101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20240101/it/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle banche e le casse di risparmio
 
 (Legge sulle banche, LBCR)[^1]
 
-dell’8 novembre 1934 (Stato 1° gennaio 2023)
+dell’8 novembre 1934 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -41,9 +41,9 @@ Non soggiacciono alla legge, segnatamente:
 
 <sup>4</sup> Le espressioni «banca» o «banchiere», isolate o in una parola composta, possono essere utilizzate nella ditta, nella designazione dello scopo sociale e nella pubblicità d’affari soltanto dagli istituti che hanno ricevuto un’autorizzazione come banche dall’Autorità federale di vigilanza sui mercati finanziari (FINMA). È fatto salvo l’articolo 2 capoverso 3.[^5]
 
-<sup>5</sup> La Banca nazionale svizzera e le centrali d’emissione di obbligazioni fondiarie soggiacciono alla presente legge soltanto in quanto quest’ultima lo disponga esplicitamente.
+<sup>5</sup> La Banca nazionale svizzera (Banca nazionale) e le centrali d’emissione di obbligazioni fondiarie soggiacciono alla presente legge soltanto in quanto quest’ultima lo disponga esplicitamente.
 
-###### Art. 1<sup>bis</sup>[^6]
+###### Art. 1<sup>bis</sup> [^6]
 
 ###### Art. 1a[^7] Banche
 
@@ -99,7 +99,7 @@ Le disposizioni della presente legge si applicano per analogia:
 
 <sup>3</sup> Il Consiglio federale è autorizzato a concludere trattati internazionali fondati sul principio del mutuo riconoscimento di normative equivalenti delle attività bancarie e di misure equivalenti nel settore della vigilanza sulle banche, i quali prevedano che le banche degli Stati contraenti possono aprire una succursale o una rappresentanza senza l’autorizzazione della FINMA.[^21]
 
-###### Art. 2<sup>bis</sup>[^22]
+###### Art. 2<sup>bis</sup> [^22]
 
 <sup>1</sup>
 
@@ -125,8 +125,8 @@ L’autorizzazione è concessa se:
 - a.[^26] la banca delimita esattamente, in statuti, contratti di società e regolamenti, la sfera degli affari e prevede una organizzazione proporzionata all’importanza degli affari; essa deve, quando lo scopo aziendale o l’importanza degli affari lo esiga, istituire organi per la gestione, da una parte, e organi per l’alta direzione, la vigilanza e il controllo, dall’altra, come anche determinare le singole attribuzioni in modo da garantire un’efficace vigilanza sulla gestione;
 - b.[^27] la banca fornisce la prova che il capitale minimo stabilito dal Consiglio federale è interamente liberato;
 - c.[^28] le persone incaricate dell’amministrazione e gestione della banca godono di buona reputazione e garantiscono un’attività irreprensibile;
-- [tab] c.<sup>bis</sup>[^29]<sup></sup>le persone fisiche e giuridiche che partecipano direttamente o indirettamente alla banca con almeno il 10 per cento del capitale o dei diritti di voto o possono influenzare notevolmente in altro modo la gestione della banca (partecipazione qualificata), devono fornire la garanzia che tale influsso non viene esercitato a danno di una gestione sana e prudente;
-- [tab] d.[^30]<sup></sup> le persone incaricate della gestione della banca sono domiciliate in un luogo dal quale possono esercitare effettivamente la gestione e assumerne le responsabilità.
+- c.<sup>bis</sup> [^29] le persone fisiche e giuridiche che partecipano direttamente o indirettamente alla banca con almeno il 10 per cento del capitale o dei diritti di voto o possono influenzare notevolmente in altro modo la gestione della banca (partecipazione qualificata), devono fornire la garanzia che tale influsso non viene esercitato a danno di una gestione sana e prudente;
+- d.[^30] le persone incaricate della gestione della banca sono domiciliate in un luogo dal quale possono esercitare effettivamente la gestione e assumerne le responsabilità.
 
 <sup>3</sup> La banca sottopone alla FINMA lo statuto, i contratti di società e i regolamenti e l’informa di tutte le modificazioni ulteriori in quanto concernono lo scopo aziendale, l’attività dell’istituto, il capitale sociale o l’organizzazione interna. Le modificazioni possono essere iscritte nel registro di commercio soltanto dopo l’approvazione della FINMA.
 
@@ -193,7 +193,7 @@ La FINMA può assoggettare alla sorveglianza di gruppi o di conglomerati un grup
 
 ###### Art. 3h[^47]
 
-###### Art. 3<sup>bis</sup>[^48]
+###### Art. 3<sup>bis</sup> [^48]
 
 <sup>1</sup>
 
@@ -205,7 +205,7 @@ La FINMA può inoltre fare dipendere dalle seguenti condizioni l’istituzione d
 
 <sup>1bis</sup> Se una banca fa parte di un gruppo finanziario o di un conglomerato finanziario, la FINMA può subordinare il rilascio dell’autorizzazione al consenso delle competenti autorità di sorveglianza estere.[^52]
 
-<sup>2</sup> La banca deve dare informazioni alla Banca nazionale svizzera, quanto alla sfera d’affari e ai rapporti con l’estero.
+<sup>2</sup> La banca deve dare informazioni alla Banca nazionale, quanto alla sfera d’affari e ai rapporti con l’estero.
 
 <sup>3</sup>
 
@@ -214,7 +214,7 @@ Le disposizioni del capoverso 1 si applicano alla banca organizzata secondo il d
 - a. le persone fisiche che non hanno né la cittadinanza svizzera né il permesso di residenza in Svizzera;
 - b. le persone giuridiche o le società di persone che hanno sede all’estero o che, se hanno sede in Svizzera, dominate dagli stranieri di cui alla lettera *a*.
 
-###### Art. 3<sup>ter</sup>[^55]
+###### Art. 3<sup>ter</sup> [^55]
 
 <sup>1</sup> Le banche passate in dominio straniero devono sollecitare una autorizzazione suppletiva, conformemente all’articolo 3<sup>bis</sup>.
 
@@ -240,7 +240,7 @@ Le disposizioni del capoverso 1 si applicano alla banca organizzata secondo il d
 
 <sup>4</sup> La partecipazione qualificata di una banca in un’impresa estranea al suo settore finanziario o assicurativo non deve superare il 15 per cento dei suoi fondi propri. L’importo totale di queste partecipazioni non deve superare il 60 per cento dei fondi propri. Il Consiglio federale disciplina le eccezioni.
 
-###### Art. 4<sup>bis</sup>[^61]
+###### Art. 4<sup>bis</sup> [^61]
 
 <sup>1</sup> I prestiti e le anticipazioni concessi da una banca a singoli clienti come anche le partecipazioni a singole imprese devono essere proporzionati ai fondi propri.
 
@@ -248,17 +248,17 @@ Le disposizioni del capoverso 1 si applicano alla banca organizzata secondo il d
 
 <sup>3</sup> ...[^62]
 
-###### Art. 4<sup>ter</sup>[^63] [^64]
+###### Art. 4<sup>ter</sup> [^63] [^64]
 
 <sup>1</sup> I crediti ai membri degli organi della banca, agli azionisti determinanti come anche alle persone e società a loro vicine possono essere concessi soltanto secondo i criteri generalmente riconosciuti dal ramo bancario.
 
 <sup>2</sup> ...[^65]
 
-###### Art. 4<sup>quater</sup>[^66]
+###### Art. 4<sup>quater</sup> [^66]
 
 Le banche devono astenersi, in Svizzera o all’estero, dal fare una pubblicità fallace o insistente, ostentando la loro sede in Svizzera o le istituzioni svizzere.
 
-###### Art. 4<sup>quinquies</sup>[^67]
+###### Art. 4<sup>quinquies</sup> [^67]
 
 <sup>1</sup>
 
@@ -270,7 +270,7 @@ Le banche sono autorizzate a comunicare alle loro società madri, a loro volta s
 
 <sup>2</sup> Se la comunicazione di informazioni ai sensi del capoverso 1 è posta in forse, le banche possono richiedere dalla FINMA una decisione che autorizzi o vieti detta comunicazione.
 
-###### Art. 4<sup>sexies</sup>[^69]
+###### Art. 4<sup>sexies</sup> [^69]
 
 Per i beni crittografici che la banca detiene come valori depositati per i clienti deponenti la FINMA può nei singoli casi fissare un importo massimo, se questo appare giustificato a causa dei rischi connessi all’attività. La FINMA considera in particolare la funzione dei beni crittografici, le tecnologie su cui si basano nonché i fattori di riduzione dei rischi.
 
@@ -333,7 +333,7 @@ La rilevanza sistemica di una banca è stabilita in funzione delle sue dimension
 - c. il rapporto tra il totale di bilancio della banca e il prodotto interno lordo annuo della Svizzera;
 - d. il profilo di rischio della banca, determinato dal modello aziendale, dalla struttura del bilancio, dalla qualità degli attivi, dalla liquidità e dal grado d’indebitamento.
 
-<sup>3</sup> Dopo aver consultato la FINMA, la Banca nazionale svizzera (Banca nazionale) designa mediante decisione le banche di rilevanza sistemica e le loro funzioni di rilevanza sistemica.
+<sup>3</sup> Dopo aver consultato la FINMA, la Banca nazionale designa mediante decisione le banche di rilevanza sistemica e le loro funzioni di rilevanza sistemica.
 
 ###### Art. 9 Esigenze particolari
 
@@ -505,7 +505,7 @@ La banca cooperativa può acquistare buoni di partecipazione propri soltanto se:
 
 <sup>1</sup> I depositi designati con l’espressione «risparmio»[^88] in qualunque combinazione di parole possono essere accettati soltanto dalle banche che pubblicano i loro conti. Tutte le altre imprese non sono legittimate ad accettare depositi a risparmio e non hanno il diritto di utilizzare l’espressione «risparmio» nella ragione sociale, nella designazione dello scopo sociale e nella pubblicità d’affari in relazione con i depositi effettuati presso di loro.[^89]
 
-<sup>2</sup> e <sup>3</sup>... [^90]
+<sup>2 e <sup>3</sup></sup> ... [^90]
 
 ###### Art. 16[^91]
 
@@ -539,29 +539,29 @@ Per valori depositati ai sensi dell’articolo 37*d* della legge si intendono:[^
 
 La FINMA può effettuare verifiche dirette presso banche, gruppi bancari e conglomerati finanziari se ciò è necessario in considerazione della loro importanza economica, della complessità della fattispecie da chiarire o per il collaudo di modelli interni.
 
-###### Art. 23<sup>bis</sup>[^103]
+###### Art. 23<sup>bis</sup> [^103]
 
 <sup>1</sup> Se una banca delega funzioni importanti ad altre persone fisiche o giuridiche, tali persone sono sottoposte all’obbligo d’informazione e di notifica di cui all’articolo 29 della legge del 22 giugno 2007[^104] sulla vigilanza dei mercati finanziari.
 
 <sup>2</sup> La FINMA può effettuare in ogni momento verifiche su queste persone.
 
-###### Art. 23<sup>ter</sup>[^105]
+###### Art. 23<sup>ter</sup> [^105]
 
 Ai fini dell’esecuzione dell’articolo 3 capoversi 2 lettera c<sup>bis</sup> e 5 della presente legge, la FINMA può in particolare sospendere il diritto di voto vincolato alle azioni o alle quote di un azionista o di un socio avente una partecipazione qualificata.
 
-###### Art. 23<sup>quater</sup>[^106]
+###### Art. 23<sup>quater</sup> [^106]
 
-###### Art. 23<sup>quinquies</sup>[^107]
+###### Art. 23<sup>quinquies</sup> [^107]
 
 <sup>1</sup> La revoca, da parte della FINMA, dell’autorizzazione d’esercizio a una banca determina lo scioglimento delle persone giuridiche e delle società in nome collettivo e in accomandita e la radiazione dal registro di commercio delle ditte individuali. La FINMA designa il liquidatore e ne sorveglia l’attività.
 
 <sup>2</sup> Sono fatte salve le misure di cui al capo undicesimo.
 
-###### Art. 23<sup>sexies</sup>[^108]
+###### Art. 23<sup>sexies</sup> [^108]
 
-###### Art. 23<sup>septies</sup>[^109]
+###### Art. 23<sup>septies</sup> [^109]
 
-###### Art. 23<sup>octies</sup>[^110]
+###### Art. 23<sup>octies</sup> [^110]
 
 ###### Art. 24[^111]
 
@@ -579,7 +579,7 @@ Se vi sono fondati timori che una banca presenti un’eccedenza di debiti o seri
 
 <sup>2</sup> Le misure di protezione possono essere ordinate indipendentemente o in relazione a un risanamento o a un fallimento.
 
-<sup>3</sup> Le disposizioni concernenti la procedura concordataria (art. 293–336 della legge federale dell’11 aprile 1889[^114] sulla esecuzione e sul fallimento [LEF]), il rischio d’insolvenza (art. 725 CO[^115]), la perdita di capitale (art. 725*a* CO), l’eccedenza di debiti (art. 725*b* CO) e la rivalutazione di fondi e partecipazioni (art. 725*c* CO), nonché l’avviso al giudice (art. 716*a* cpv. 1 n. 7 e 728*c* cpv. 3 CO) non sono applicabili alle banche.[^116]
+<sup>3</sup> Le disposizioni relative alla procedura concordataria (art. 293–336 della legge federale dell’11 aprile 1889[^114] sulla esecuzione e sul fallimento [LEF]) e all’avviso al giudice (art. 716*a* cpv. 1 n. 7, 725*a* cpv. 3, 725*b* cpv. 3 e 728*c* cpv. 3 CO[^115]) non sono applicabili alle banche.[^116]
 
 <sup>4</sup> Gli ordini della FINMA riguardano l’intero patrimonio della banca, con attivi e passivi, e le relazioni contrattuali, si trovino essi in Svizzera o all’estero.[^117]
 
@@ -1123,7 +1123,7 @@ La responsabilità dei fondatori di una banca, degli organi di gestione, alta di
 
 ###### Art. 51[^210]
 
-###### Art. 51<sup>bis</sup>[^211]
+###### Art. 51<sup>bis</sup> [^211]
 
 # Capo quindicesimo: Disposizioni transitorie e finali
 
@@ -1331,7 +1331,7 @@ Le condizioni di cui all’articolo 37*h* capoverso 3 lettera d relative all’a
 [^113]: Nuovo espr. giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513). Di detta mod. é tenuto conto in tutto il presente testo.
 [^114]: RS 281.1
 [^115]: RS 220
-[^116]: Nuovo testo giusta il n. IV n. 1 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
+[^116]: Nuovo testo giusta il n. III della LF del 18 mar. 2022, in vigore dal 1° gen. 2024 (RU 2023 355; FF 2020 8967).
 [^117]: Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
 [^118]: Nuovo testo giusta l’all. n. 15 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 [^119]: Nuovo testo giusta l’all. n. 15 della LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
