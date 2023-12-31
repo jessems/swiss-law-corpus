@@ -1,558 +1,358 @@
 ---
 jurisdiction: "UR"
 number: "70.1311"
-title: "GESETZ über die Urner Kantonalbank"
+title: "Gesetz über die Urner Kantonalbank"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/89004/de"
+version: "2024-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1311/versions/998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17992"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.1311
-GESETZ
-über die Urner Kantonalbank (UKBG)1
-(vom 2. Dezember 20012; Stand am 1. Januar 2015)
+
+Gesetz<br>über die Urner Kantonalbank \*
+
+(UKBG)
+
+Vom 02.12.2001 (Stand 01.01.2024)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 24 Buchstabe b und Artikel 54 der Kantonsverfassung3,
+
+gestützt auf Artikel 24 Buchstabe b und Artikel 54 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Name, Rechtsform und Sitz
 
-Name, Rechtsform und Sitz
+<sup>1</sup> Die Urner Kantonalbank, nachstehend «Bank» genannt, ist eine selbstständige Anstalt des kantonalen öffentlichen Rechts.
 
-1 Die Urner Kantonalbank, nachstehend «Bank» genannt, ist eine selbst-
+<sup>2</sup> Sie hat ihren Sitz in Altdorf und kann im Kanton Zweigniederlassungen, Vertretungen und Agenturen errichten.
 
-ständige Anstalt des kantonalen öffentlichen Rechts.
+<sup>3</sup> Der Gerichtsstand ist Altdorf.
 
-2 Sie hat ihren Sitz in Altdorf und kann im Kanton Zweigniederlassungen,
+###### Artikel 2 \* Zweck
 
-Vertretungen und Agenturen errichten.
-3 Der Gerichtsstand ist Altdorf.
+<sup>1</sup> Die Bank dient der gesamtwirtschaftlichen Entwicklung des Kantons, indem sie als Universalbank hauptsächlich im Finanzbereich tätig ist und dadurch für den Kanton eine Einnahmequelle bildet. Die Bank berücksichtigt dabei die Bedürfnisse der Gesellschaft, Wirtschaft und öffentlichen Hand.
 
-Artikel 2
+###### Artikel 3 Geschäftsgebiet
 
-Zweck
+<sup>1</sup> Das Geschäftsgebiet der Bank umfasst das Gebiet des Kantons Uri.
 
-Die Bank dient der gesamtwirtschaftlichen Entwicklung des Kantons, indem
-sie als Universalbank die banküblichen Geschäfte nach anerkannten Bankgrundsätzen tätigt und dadurch für den Kanton eine Einnahmequelle bildet.
-Artikel 3
+<sup>2</sup> Die Bank kann Geschäfte ausserhalb des Kantons und in beschränktem Mass im Ausland tätigen, soweit ihr daraus keine unverhältnismässigen Risiken erwachsen und ihre Zweckerfüllung im Kanton dadurch nicht beeinträchtigt wird.
 
-Geschäftsgebiet
+###### Artikel 4 Geschäftstätigkeit
 
-1 Das Geschäftsgebiet der Bank umfasst das Gebiet des Kantons Uri.
-2 Die Bank kann Geschäfte ausserhalb des Kantons und in beschränktem
+<sup>1</sup> Die Bank betreibt im Rahmen ihres Zwecks alle banküblichen Geschäfte. Dabei geht sie keine übermässigen Risiken ein. \*
 
-Mass im Ausland tätigen, soweit ihr daraus keine unverhältnismässigen
-Risiken erwachsen und ihre Zweckerfüllung im Kanton dadurch nicht beeinträchtigt wird.
+<sup>2</sup> Sie ist nach kaufmännischen Grundsätzen zu führen und hat auf dem durchschnittlichen Eigenkapital eine angemessene Rendite anzustreben.
 
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-2
-AB vom 26. Oktober 2001
-3
-RB 1.1101
-1
+<sup>3</sup> Geschäfte spekulativer Art sind nur in klar bestimmtem Ausmass zulässig. Der Bankrat ordnet das Nähere in einem Reglement.
 
-1
+<sup>4</sup> Die Bank kann Grundeigentum erwerben und veräussern.
 
-70.1311
-Artikel 4
+###### Artikel 5 Mitgliedschaften und Beteiligungen
 
-Geschäftstätigkeit
+<sup>1</sup> Die Bank kann sich an Gemeinschaftsinstitutionen von schweizerischen Banken beteiligen und mit diesen und anderen Kantonalbanken zusammenarbeiten.
 
-1 Die Bank betreibt im Rahmen ihres Zweckes alle banküblichen Geschäfte.
-2 Sie ist nach kaufmännischen Grundsätzen zu führen und hat auf dem
+<sup>2</sup> Sie kann sich ausserdem an öffentlichen und gemischtwirtschaftlichen Unternehmen beteiligen.
 
-durchschnittlichen Eigenkapital eine angemessene Rendite anzustreben.
-3 Geschäfte spekulativer Art sind nur in klar bestimmtem Ausmass zulässig.
+<sup>3</sup> Die Beteiligung an privaten Unternehmungen ist zulässig, wenn sie im volkswirtschaftlichen Interesse des Kantons oder im Interesse der Bank liegt.
 
-Der Bankrat ordnet das Nähere in einem Reglement.
+<sup>4</sup> Sie kann im Inland Tochtergesellschaften gründen und Stiftungen errichten.
 
-4 Die Bank kann Grundeigentum erwerben und veräussern.
+###### Artikel 6 Steuerbefreiung
 
-Artikel 5
+<sup>1</sup> Die Bank ist von allen Kantons- und Gemeindesteuern befreit. Davon ausgenommen sind Grundstückgewinnsteuern für Steuerobjekte, die nicht direkt dem Bankbetrieb dienen.
 
-Mitgliedschaften und Beteiligungen
+###### Artikel 7 \* Staatsgarantie
 
-1 Die Bank kann sich an Gemeinschaftsinstitutionen von schweizerischen
+<sup>1</sup> Der Kanton Uri haftet für alle Verbindlichkeiten der Bank, soweit deren eigene Mittel nicht ausreichen.
 
-Banken beteiligen und mit diesen und anderen Kantonalbanken zusammenarbeiten.
-2 Sie kann sich ausserdem an öffentlichen und gemischtwirtschaftlichen
+<sup>2</sup> Von der Haftung ausgenommen sind das Partizipationskapital, nachrangige Verbindlichkeiten der Bank und Verbindlichkeiten von Tochtergesellschaften.
 
-Unternehmen beteiligen.
+<sup>3</sup> Die Bank leistet dem Kanton Uri für die Staatsgarantie eine jährliche Abgeltung.
 
-3 Die Beteiligung an privaten Unternehmungen ist zulässig, wenn sie im
+# 2 Finanzierung
 
-volkswirtschaftlichen Interesse des Kantons oder im Interesse der Bank
-liegt.
-4 Sie kann im Inland Tochtergesellschaften gründen und Stiftungen
+###### Artikel 8 \* Grundkapital
 
-errichten.
-Artikel 6
+<sup>1</sup> Der Kanton stellt der Bank das Grundkapital zur Verfügung.
 
-Steuerbefreiung
+<sup>2</sup> Der Landrat beschliesst auf Antrag des Regierungsrats die Höhe des Grundkapitals. Er berücksichtigt dabei die Bestimmungen des Bundesgesetzes über die Banken und Sparkassen (SR 952.0).
 
-Die Bank ist von allen Kantons- und Gemeindesteuern befreit. Davon
-ausgenommen sind Grundstückgewinnsteuern für Steuerobjekte, die nicht
-direkt dem Bankbetrieb dienen.
-Artikel 74
+###### Artikel 8a \* Partizipationskapital
 
-Staatsgarantie
+<sup>1</sup> Die Bank ist berechtigt, Partizipationsscheine auszugeben. Dieser Entscheid bedarf der Zustimmung des Regierungsrats.
 
-1 Der Kanton Uri haftet für alle Verbindlichkeiten der Bank, soweit deren
+<sup>2</sup> Das Partizipationskapital darf die Höhe des Grundkapitals nicht überschreiten.
 
-eigene Mittel nicht ausreichen.
+<sup>3</sup> Die Partizipationsscheine geben Anrecht auf eine Dividende, die anteilsmässig der Gewinnausschüttung an den Kanton entspricht.
 
-2 Von der Haftung ausgenommen sind das Partizipationskapital, nachran-
+<sup>4</sup> Mit den Partizipationsscheinen sind keine Mitwirkungsrechte verbunden.
 
-gige Verbindlichkeiten der Bank und Verbindlichkeiten von Tochtergesellschaften.
-3 Die Bank leistet dem Kanton Uri für die Staatsgarantie eine jährliche
+###### Artikel 9 Weitere Eigenmittel
 
-Abgeltung.
+<sup>1</sup> Die Bank bildet weitere eigene Mittel, indem sie Reserven äufnet oder nachrangige Verbindlichkeiten nach den Bestimmungen des Bundesgesetzes über die Banken und Sparkassen (SR 952.0) aufnimmt.
 
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-4
+<sup>2</sup> … \*
 
-2
+###### Artikel 10 Fremdmittel
 
-70.1311
-2. Kapitel:
+<sup>1</sup> Die Bank beschafft sich weitere Betriebsmittel in den banküblichen Formen.
 
-FINANZIERUNG
+# 3 Organisation
 
-Artikel 85
+## 3.1 Organisationseinheiten der Bank
 
-Grundkapital
+###### Artikel 11
 
-1 Der Kanton stellt der Bank das Grundkapital zur Verfügung.
-2 Der Landrat beschliesst auf Antrag des Regierungsrats die Höhe des
+<sup>1</sup> Organisationseinheiten der Bank sind:
 
-Grundkapitals. Er berücksichtigt dabei die Bestimmungen des Bundesgesetzes über die Banken und Sparkassen6.
-Artikel 8a7
+- a) der Bankrat
+- b) \* …
+- c) die Geschäftsleitung
+- c<sup>bis</sup>) \* die ordentliche Revisionsstelle
+- d) \* die interne Revision und die bankengesetzliche Prüfgesellschaft
 
-Partizipationskapital
+## 3.2 Bankrat
 
-1 Die Bank ist berechtigt, Partizipationsscheine auszugeben. Dieser
+###### Artikel 12 Aufgaben und Leitung
 
-Entscheid bedarf der Zustimmung des Regierungsrats.
+<sup>1</sup> Der Bankrat ist das oberste Organ der Bank gemäss Artikel 3 Absatz 2 Buchstabe a des Bundesgesetzes über die Banken und Sparkassen (SR 952.0). Er legt die Grundsätze der Geschäftspolitik und den Rahmen für die Geschäftstätigkeit fest. Er erlässt dazu ein Reglement und überwacht dessen Handhabung.
 
-2 Das Partizipationskapital darf die Höhe des Grundkapitals nicht über-
+<sup>2</sup> Der Bankrat:
 
-schreiten.
+- a) beaufsichtigt und kontrolliert die Geschäftsführung der Bank. Ihm untersteht die interne Revision
+- b) \* stellt den Vollzug der Anordnungen der Eidgenössischen Finanzmarktaufsicht (FINMA) sicher
+- c) \* wählt das Vizepräsidium des Bankrats, die Geschäftsleitung der Bank sowie die Leitung der internen Revision
+- d) bestimmt die Zusammensetzung und die Organisation der Geschäftsleitung. Er setzt deren Aufgabenkreis in einem Reglement fest
+- e) \* entscheidet über die ihm gemäss Bundesrecht vorbehaltenen Gegenstände
 
-3 Die Partizipationsscheine geben Anrecht auf eine Dividende, die anteils-
+<sup>3</sup> Das Bankratspräsidium leitet den Bankrat. Es vertritt die Bank gegenüber den kantonalen Behörden.
 
-mässig der Gewinnausschüttung an den Kanton entspricht.
+###### Artikel 13 Zusammensetzung und Wahl
 
-4 Mit den Partizipationsscheinen sind keine Mitwirkungsrechte verbunden.
+<sup>1</sup> Der Bankrat besteht aus dem Präsidium, dem Vizepräsidium und fünf Mitgliedern. Die Mehrheit des Bankrats soll im Kanton Uri wohnhaft sein. \*
 
-Artikel 9
+<sup>2</sup> Der Landrat wählt auf Antrag des Regierungsrats das Präsidium und die Mitglieder des Bankrats. Im Übrigen konstituiert sich der Bankrat selbst. \*
 
-Weitere Eigenmittel
+###### Artikel 14 Wählbarkeit
 
-1 Die Bank bildet weitere eigene Mittel, indem sie Reserven äufnet oder
+<sup>1</sup> Als Mitglied des Bankrates darf nur gewählt werden, wer die entsprechenden Voraussetzungen des Bundesgesetzes über die Banken und Sparkassen (SR 952.0) erfüllt.
 
-nachrangige Verbindlichkeiten nach den Bestimmungen des Bundesgesetzes über die Banken und Sparkassen8 aufnimmt.
-2 …9
+<sup>2</sup> Nicht als Bankrat wählbar sind Personen, die:
 
-Artikel 10
+- a) der Geschäftsleitung der Bank angehören
+- b) \* …
+- c) Mitglied einer urnerischen Gerichtsbehörde oder einer Steuerbehörde sind
+- d) \* dem Regierungsrat oder dem Landrat angehören
+- e) \* in einem unbefristeten Arbeitsverhältnis mit dem Kanton stehen
+- f) \* das 70. Altersjahr vollendet haben
+- g) \* dem Gremium gesamthaft 16 Jahre angehört haben
 
-Fremdmittel
+<sup>3</sup> Tritt ein Wählbarkeitshindernis nach der Wahl ein, scheidet die betreffende Person aus dem Bankrat aus. \*
 
-Die Bank beschafft sich weitere Betriebsmittel in den banküblichen Formen.
+###### Artikel 15 \* …
 
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-6
-SR 952.0
-7
-Eingefügt durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-8
-SR 952.0
-9
-Aufgehoben durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-5
+###### Artikel 16 Amtsdauer und Abwahl
 
-3
+<sup>1</sup> Die Amtsdauer beträgt vier Jahre.
 
-70.1311
-3. Kapitel:
+<sup>2</sup> Der Landrat kann jederzeit einzelne Mitglieder des Bankrates oder den gesamten Bankrat abberufen.
 
-ORGANISATION
+###### Artikel 17 Ausstand und Einschränkungen
 
-1. Abschnitt:
+<sup>1</sup> Der Ausstand der Mitglieder des Bankrates richtet sich nach dem Gesetz über den Ausstand (RB 2.2321).
 
-Organisationseinheiten der Bank
+<sup>2</sup> Mitgliedern des Bankrates ist es untersagt, Insiderwissen zum eigenen Vorteil oder zum Vorteil Dritter auszunutzen.
 
-Artikel 11
-Organisationseinheiten der Bank sind:
-a) der Bankrat;
-b) …10;
-c) die Geschäftsleitung;
-d) die interne Revision und die bankengesetzliche Prüfgesellschaft. 11
-2. Abschnitt:
+## 3.3 … \*
 
-Bankrat
+## 3.4 Geschäftsleitung
 
-Artikel 12
+###### Artikel 20 Aufgaben
 
-Aufgaben und Leitung
+<sup>1</sup> Die Geschäftsleitung führt die Geschäfte der Bank. Sie vertritt die Bank gegenüber Dritten.
 
-1 Der Bankrat ist das oberste Organ der Bank gemäss Artikel 3 Absatz 2
+<sup>2</sup> Die Geschäftsleitung entscheidet über alle Bankgeschäfte, die nicht einem anderen Bankorgan übertragen sind.
 
-Buchstabe a des Bundesgesetzes über die Banken und Sparkassen 12. Er
-legt die Grundsätze der Geschäftspolitik und den Rahmen für die
-Geschäftstätigkeit fest. Er erlässt dazu ein Reglement und überwacht
-dessen Handhabung.
-2 Der Bankrat:
+## 3.5 Kontrolle
 
-a) beaufsichtigt und kontrolliert die Geschäftsführung der Bank. Ihm untersteht die interne Revision;
-b) stellt den Vollzug der Anordnungen der Eidgenössischen Finanzmarktaufsicht (FINMA) sicher;13
-c) wählt das Vizepräsidium des Bankrats, die Geschäftsleitung der Bank
-sowie die Leitung der internen Revision;14
-d) bestimmt die Zusammensetzung und die Organisation der Geschäftsleitung. Er setzt deren Aufgabenkreis in einem Reglement fest.
-3 Das Bankratspräsidium leitet den Bankrat. Es vertritt die Bank gegenüber
+###### Artikel 20a \* Revisionsstelle
 
-den kantonalen Behörden.
+<sup>1</sup> Die ordentliche Revisionsstelle prüft, ob die Buchführung, die Jahresrechnung und die Gewinnverteilung den gesetzlichen Vorschriften entsprechen. Sie berichtet dem Bankrat und dem Regierungsrat jährlich über die Eigenmittel- und die Risikosituation der Bank.
 
-Aufgehoben durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-11
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-12
-SR 952.0
-13
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-14
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-10
+###### Artikel 21 Interne Revision
 
-4
+<sup>1</sup> Die interne Revision nimmt die ihr übertragenen Aufgaben unabhängig von der Geschäftsleitung wahr.
 
-70.1311
-Artikel 13
+###### Artikel 22 \* Bankengesetzliche Prüfgesellschaft
 
-Zusammensetzung und Wahl
+<sup>1</sup> Die Aufgaben der bankengesetzlichen Prüfgesellschaft richten sich nach den gesetzlichen Bestimmungen.
 
-1 Der Bankrat besteht aus dem Präsidium, dem Vizepräsidium und fünf
+# 4 Aufsicht
 
-Mitgliedern.
+###### Artikel 23 \* FINMA
 
-2 Der Landrat wählt auf Antrag des Regierungsrats das Präsidium und die
+<sup>1</sup> Die Eidgenössische Finanzmarktaufsicht (FINMA) beaufsichtigt die Bank nach den gesetzlichen Bestimmungen.
 
-Mitglieder des Bankrats. Im Übrigen konstituiert sich der Bankrat selbst. 15
-Artikel 14
+# 5 Kantonale Behörden
 
-Wählbarkeit
+###### Artikel 24 \* Landrat
 
-1 Als Mitglied des Bankrates darf nur gewählt werden, wer die entspre-
+<sup>1</sup> Auf Antrag des Regierungsrats genehmigt der Landrat den Geschäftsbericht, die Jahresrechnung, die Gewinnverwendung und die Entlastung des Bankrats.
 
-chenden Voraussetzungen des Bundesgesetzes über die Banken und Sparkassen16 erfüllt.
-2 Nicht als Bankrat wählbar sind Personen, die:
+<sup>2</sup> Der Landrat wählt auf Antrag des Regierungsrats den Bankrat und die ordentliche Revisionsstelle. \*
 
-a) der Geschäftsleitung der Bank angehören;
-b) für ein anderes dem Bundesgesetz über die Banken und Sparkassen 17
-unterstelltes Unternehmen oder Finanzinstitut in Organstellung, als
-Arbeitnehmer oder Arbeitnehmerin bzw. als Revisor oder Revisorin tätig
-sind;
-c) Mitglied einer urnerischen Gerichtsbehörde oder einer Steuerbehörde
-sind;
-d) dem Regierungsrat oder dem Landrat angehören;18
-e) in einem unbefristeten Arbeitsverhältnis mit dem Kanton stehen; 19
-f) das 70. Altersjahr vollendet haben.20
-3 Tritt ein Wählbarkeitshindernis nach der Wahl ein, scheidet die betreffende
+###### Artikel 25 \* Regierungsrat
 
-Person aus dem Bankrat aus.21
+<sup>1</sup> Der Regierungsrat übt die unmittelbare Aufsicht über die Bank nach diesem Gesetz aus.
 
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-16
-SR 952.0
-17
-SR 952.0
-18
-Eingefügt durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-19
-Eingefügt durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-20
-Eingefügt durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-21
-Eingefügt durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-15
+<sup>2</sup> Er prüft, ob die allgemeine Geschäftspolitik der Bank den gesetzlichen Bestimmungen entspricht. Er kann von der ordentlichen Revisionsstelle und der bankengesetzlichen Prüfgesellschaft Auskunft verlangen und diesen besondere Prüfungsaufträge erteilen. \*
 
-5
+<sup>3</sup> Er erstattet dem Landrat Bericht und stellt diesem die nach diesem Gesetz notwendigen Anträge.
 
-70.1311
-Artikel 1522
+# 6 Jahresabschluss
 
-5
+###### Artikel 26 Jahresrechnung
 
-Artikel 16
+<sup>1</sup> Die Bank schliesst die Rechnung nach den Bestimmungen des Bundesgesetzes über die Banken und Sparkassen (SR 952.0) und nach den anerkannten Regeln des Bankfaches jährlich ab.
 
-Amtsdauer und Abwahl
+<sup>2</sup> Die Rechnung ist zu veröffentlichen.
 
-1 Die Amtsdauer beträgt vier Jahre.
-2 Der Landrat kann jederzeit einzelne Mitglieder des Bankrates oder den
+###### Artikel 27 \* Gewinnverwendung
 
-gesamten Bankrat abberufen.
-Artikel 17
+<sup>1</sup> Die Bank schüttet jährlich einen Anteil des Gewinns aus. Grundlage ist der Jahresgewinn nach Abgeltung der Staatsgarantie und vor Zuweisung an Reserven.
 
-Ausstand und Einschränkungen
+###### Artikel 28 \* …
 
-1 Der Ausstand der Mitglieder des Bankrates richtet sich nach dem Gesetz
+# 7 Weitere Bestimmungen
 
-über den Ausstand.23
+###### Artikel 29 Mitteilungen
 
-2 Mitgliedern des Bankrates ist es untersagt, Insiderwissen zum eigenen
+<sup>1</sup> Mitteilungen an Partizipantinnen und Partizipanten sowie an Dritte erfolgen im Schweizerischen Handelsamtsblatt und im Amtsblatt des Kantons Uri. Der Bankrat kann Mitteilungen der Bank zudem in anderen Druckerzeugnissen oder in elektronischer Form veröffentlichen.
 
-Vorteil oder zum Vorteil Dritter auszunutzen.
-3. Abschnitt:24
-4. Abschnitt:
+###### Artikel 30 Haftung
 
-Geschäftsleitung
+<sup>1</sup> Die zivilrechtliche Haftung der Bank, ihrer Organe und deren Mitglieder richtet sich nach den Bestimmungen des Bundesrechts, insbesondere nach dem Bundesgesetz über die Banken und Sparkassen (SR 952.0).
 
-Artikel 20
+<sup>2</sup> Der Bankrat oder der Regierungsrat kann entsprechende Haftpflichtansprüche der Bank und des Kantons geltend machen.
 
-Aufgaben
+###### Artikel 31 Bank- und Geschäftsgeheimnis
 
-1 Die Geschäftsleitung führt die Geschäfte der Bank. Sie vertritt die Bank
+<sup>1</sup> Das Bank- und Geschäftsgeheimnis richtet sich nach den Bestimmungen des Bundesgesetzes über die Banken und Sparkassen (SR 952.0).
 
-gegenüber Dritten.
+<sup>2</sup> Aufsichtsorganen gegenüber gilt die vollumfängliche Auskunftspflicht.
 
-2 Die Geschäftsleitung entscheidet über alle Bankgeschäfte, die nicht einem
+###### Artikel 32 Fusion, Auflösung und Liquidation der Bank
 
-anderen Bankorgan übertragen sind.
-5. Abschnitt:
+<sup>1</sup> Sobald die Staatsgarantie beansprucht werden muss, kann der Landrat auf Antrag des Regierungsrats die Fusion oder die Auflösung und die Liquidation der Bank beschliessen. \*
 
-Kontrolle
+<sup>2</sup> Die Rechte der Gläubigerinnen und Gläubiger der Bank nach diesem Gesetz bleiben gewahrt.
 
-Artikel 21
+# 8 Schlussbestimmungen
 
-Interne Revision
+###### Artikel 33 Vollzug
 
-Die interne Revision nimmt die ihr übertragenen Aufgaben unabhängig von
-der Geschäftsleitung wahr.
+<sup>1</sup> Der Landrat regelt das Nähere in einer Verordnung.
 
-Aufgehoben durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-23
-RB 2.2321
-24
-Aufgehoben durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-22
+###### Artikel 34 Aufhebung bisherigen Rechts
 
-6
+<sup>1</sup> Das Gesetz vom 19. Mai 1968 über die Urner Kantonalbank wird aufgehoben.
 
-70.1311
-Artikel 2225
+###### Artikel 34a \* Übergangsbestimmung zur Revision 2023
 
-Bankengesetzliche Prüfgesellschaft
+<sup>1</sup> Die Amtszeitbeschränkung nach Artikel 14 Absatz 2 Buchstabe g tritt für die Erneuerungswahl des Bankrats für die Amtsdauer ab 1. Juni 2026 in Kraft. Bis dahin gilt das bisherige Recht.
 
-1 Die Aufgaben der bankengesetzlichen Prüfgesellschaft richten sich nach
+###### Artikel 35 Inkrafttreten
 
-den gesetzlichen Bestimmungen, namentlich nach jenen des Bundesgesetzes über die Banken und Sparkassen26 und des Bundesgesetzes über
-die Börsen und den Effektenhandel27.
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Es wird dem Volk gleichzeitig mit der entsprechenden Verfassungsvorlage zur Abstimmung unterbreitet. Wird diese abgelehnt, so fällt es dahin.
 
-2 Die bankengesetzliche Prüfgesellschaft berichtet dem Bankrat und dem
+<sup>2</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt[^1].
 
-Regierungsrat jährlich über die Eigenmittel- und die Risikosituation der
-Bank.
-4. Kapitel:
+AB 26.10.2001
 
-AUFSICHT
+# Änderungstabelle - Nach Beschluss
 
-Artikel 2328
-Die Eidgenössische Finanzmarktaufsicht (FINMA) beaufsichtigt die Bank
-nach den gesetzlichen Bestimmungen, namentlich nach jenen des Bundesgesetzes über die Banken und Sparkassen29 und des Bundesgesetzes über
-die Börsen und den Effektenhandel30.
-5. Kapitel:
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 02.12.2001 | 01.09.2003 | Erlass | Erstfassung | AB 26.10.2001 |
+| 28.09.2014 | 01.01.2015 | Erlasstitel | geändert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 7 | totalrevidiert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 8 | totalrevidiert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 8a | eingefügt | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 9 Abs. 2 | aufgehoben | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 11 Abs. 1, b) | aufgehoben | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 11 Abs. 1, d) | geändert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 12 Abs. 2, b) | geändert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 12 Abs. 2, c) | geändert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 13 Abs. 2 | geändert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 14 Abs. 2, d) | eingefügt | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 14 Abs. 2, e) | eingefügt | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 14 Abs. 2, f) | eingefügt | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 14 Abs. 3 | eingefügt | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 15 | aufgehoben | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Titel 3.3 | aufgehoben | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 24 | totalrevidiert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 25 | totalrevidiert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 27 | totalrevidiert | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 28 | aufgehoben | AB 27.06.2014 |
+| 28.09.2014 | 01.01.2015 | Artikel 32 Abs. 1 | geändert | AB 27.06.2014 |
+| 22.10.2023 | 01.01.2024 | Artikel 2 | totalrevidiert | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 4 Abs. 1 | geändert | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 11 Abs. 1, c<sup>bis</sup>) | eingefügt | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 12 Abs. 2, e) | eingefügt | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 13 Abs. 1 | geändert | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 14 Abs. 2, b) | aufgehoben | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 14 Abs. 2, g) | eingefügt | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 20a | eingefügt | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 22 | totalrevidiert | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 23 | totalrevidiert | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 24 Abs. 2 | geändert | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 25 Abs. 2 | geändert | AB 02.06.2023 |
+| 22.10.2023 | 01.01.2024 | Artikel 34a | eingefügt | AB 02.06.2023 |
 
-KANTONALE BEHÖRDEN
+# Änderungstabelle - Nach Artikel
 
-Artikel 2431
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.12.2001 | 01.09.2003 | Erstfassung | AB 26.10.2001 |
+| Erlasstitel | 28.09.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 2 | 22.10.2023 | 01.01.2024 | totalrevidiert | AB 02.06.2023 |
+| Artikel 4 Abs. 1 | 22.10.2023 | 01.01.2024 | geändert | AB 02.06.2023 |
+| Artikel 7 | 28.09.2014 | 01.01.2015 | totalrevidiert | AB 27.06.2014 |
+| Artikel 8 | 28.09.2014 | 01.01.2015 | totalrevidiert | AB 27.06.2014 |
+| Artikel 8a | 28.09.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 9 Abs. 2 | 28.09.2014 | 01.01.2015 | aufgehoben | AB 27.06.2014 |
+| Artikel 11 Abs. 1, b) | 28.09.2014 | 01.01.2015 | aufgehoben | AB 27.06.2014 |
+| Artikel 11 Abs. 1, c<sup>bis</sup>) | 22.10.2023 | 01.01.2024 | eingefügt | AB 02.06.2023 |
+| Artikel 11 Abs. 1, d) | 28.09.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 12 Abs. 2, b) | 28.09.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 12 Abs. 2, c) | 28.09.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 12 Abs. 2, e) | 22.10.2023 | 01.01.2024 | eingefügt | AB 02.06.2023 |
+| Artikel 13 Abs. 1 | 22.10.2023 | 01.01.2024 | geändert | AB 02.06.2023 |
+| Artikel 13 Abs. 2 | 28.09.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 14 Abs. 2, b) | 22.10.2023 | 01.01.2024 | aufgehoben | AB 02.06.2023 |
+| Artikel 14 Abs. 2, d) | 28.09.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 14 Abs. 2, e) | 28.09.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 14 Abs. 2, f) | 28.09.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 14 Abs. 2, g) | 22.10.2023 | 01.01.2024 | eingefügt | AB 02.06.2023 |
+| Artikel 14 Abs. 3 | 28.09.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 15 | 28.09.2014 | 01.01.2015 | aufgehoben | AB 27.06.2014 |
+| Titel 3.3 | 28.09.2014 | 01.01.2015 | aufgehoben | AB 27.06.2014 |
+| Artikel 20a | 22.10.2023 | 01.01.2024 | eingefügt | AB 02.06.2023 |
+| Artikel 22 | 22.10.2023 | 01.01.2024 | totalrevidiert | AB 02.06.2023 |
+| Artikel 23 | 22.10.2023 | 01.01.2024 | totalrevidiert | AB 02.06.2023 |
+| Artikel 24 | 28.09.2014 | 01.01.2015 | totalrevidiert | AB 27.06.2014 |
+| Artikel 24 Abs. 2 | 22.10.2023 | 01.01.2024 | geändert | AB 02.06.2023 |
+| Artikel 25 | 28.09.2014 | 01.01.2015 | totalrevidiert | AB 27.06.2014 |
+| Artikel 25 Abs. 2 | 22.10.2023 | 01.01.2024 | geändert | AB 02.06.2023 |
+| Artikel 27 | 28.09.2014 | 01.01.2015 | totalrevidiert | AB 27.06.2014 |
+| Artikel 28 | 28.09.2014 | 01.01.2015 | aufgehoben | AB 27.06.2014 |
+| Artikel 32 Abs. 1 | 28.09.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 34a | 22.10.2023 | 01.01.2024 | eingefügt | AB 02.06.2023 |
 
-Landrat
-
-1 Auf Antrag des Regierungsrats genehmigt der Landrat den Geschäftsbe-
-
-richt, die Jahresrechnung, die Gewinnverwendung und die Entlastung des
-Bankrats.
-2 Der Landrat wählt auf Antrag des Regierungsrats den Bankrat und die
-
-bankengesetzliche Prüfgesellschaft.
-
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-26
-SR 952.0
-27
-SR 954.1
-28
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-29
-SR 952.0
-30
-SR 954.1
-31
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-25
-
-7
-
-70.1311
-Artikel 2532
-
-Regierungsrat
-
-1 Der Regierungsrat übt die unmittelbare Aufsicht über die Bank nach
-
-diesem Gesetz aus.
-
-2 Er prüft, ob die allgemeine Geschäftspolitik der Bank den gesetzlichen
-
-Bestimmungen entspricht. Er kann von der bankengesetzlichen Prüfgesellschaft Auskunft verlangen und dieser besondere Prüfungsaufträge erteilen.
-3 Er erstattet dem Landrat Bericht und stellt diesem die nach diesem Gesetz
-
-notwendigen Anträge.
-6. Kapitel:
-
-JAHRESABSCHLUSS
-
-Artikel 26
-
-Jahresrechnung
-
-1 Die Bank schliesst die Rechnung nach den Bestimmungen des Bundesge-
-
-setzes über die Banken und Sparkassen33 und nach den anerkannten
-Regeln des Bankfaches jährlich ab.
-2 Die Rechnung ist zu veröffentlichen.
-
-Artikel 2734
-
-Gewinnverwendung
-
-Die Bank schüttet jährlich einen Anteil des Gewinns aus. Grundlage ist der
-Jahresgewinn nach Abgeltung der Staatsgarantie und vor Zuweisung an
-Reserven.
-Artikel 2835
-7. Kapitel:
-
-WEITERE BESTIMMUNGEN
-
-Artikel 29
-
-Mitteilungen
-
-Mitteilungen an Partizipantinnen und Partizipanten sowie an Dritte erfolgen
-im Schweizerischen Handelsamtsblatt und im Amtsblatt des Kantons Uri.
-Der Bankrat kann Mitteilungen der Bank zudem in anderen Druckerzeugnissen oder in elektronischer Form veröffentlichen.
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-33
-SR 952.0
-34
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-35
-Aufgehoben durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-32
-
-8
-
-70.1311
-Artikel 30
-
-Haftung
-
-1 Die zivilrechtliche Haftung der Bank, ihrer Organe und deren Mitglieder
-
-richtet sich nach den Bestimmungen des Bundesrechts, insbesondere nach
-dem Bundesgesetz über die Banken und Sparkassen 36.
-2 Der Bankrat oder der Regierungsrat kann entsprechende Haftpflichtan-
-
-sprüche der Bank und des Kantons geltend machen.
-Artikel 31
-
-Bank- und Geschäftsgeheimnis
-
-1 Das Bank- und Geschäftsgeheimnis richtet sich nach den Bestimmungen
-
-des Bundesgesetzes über die Banken und Sparkassen 37.
-
-2 Aufsichtsorganen gegenüber gilt die vollumfängliche Auskunftspflicht.
-
-Artikel 32
-
-Fusion, Auflösung und Liquidation der Bank
-
-1 Sobald die Staatsgarantie beansprucht werden muss, kann der Landrat
-
-auf Antrag des Regierungsrats die Fusion oder die Auflösung und die Liquidation der Bank beschliessen.38
-2 Die Rechte der Gläubigerinnen und Gläubiger der Bank nach diesem
-
-Gesetz bleiben gewahrt.
-8. Kapitel:
-
-SCHLUSSBESTIMMUNGEN
-
-Artikel 33
-
-Vollzug
-
-Der Landrat regelt das Nähere in einer Verordnung.
-Artikel 34
-
-Aufhebung bisherigen Rechts
-
-Das Gesetz vom 19. Mai 1968 über die Urner Kantonalbank39 wird aufgehoben.
-
-SR 952.0
-SR 952.0
-38
-Fassung gemäss VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 27. Juni 2014).
-39
-RB 70.1311
-36
-37
-
-9
-
-70.1311
-Artikel 35
-
-Inkrafttreten
-
-1 Dieses Gesetz unterliegt der Volksabstimmung. Es wird dem Volk gleich-
-
-zeitig mit der entsprechenden Verfassungsvorlage zur Abstimmung unterbreitet. Wird diese abgelehnt, so fällt es dahin.
-2 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 40.
-
-Im Namen des Volkes
-Der Landammann: Martin Furrer
-Der Kanzleidirektor: Dr. Peter Huber
-
-Vom Regierungsrat in Kraft gesetzt auf den 1. September 2003 (AB vom 5. September 2003).
-40
-
-10
+[^1]: Vom Regierungsrat in Kraft gesetzt auf den 1. September 2003 (AB vom 5. September 2003).
