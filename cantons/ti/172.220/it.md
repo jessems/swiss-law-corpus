@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230809/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233590/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 1° luglio 2023)
+del 24 agosto 1994 (stato 1° gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -40,17 +40,16 @@ b) con firma individuale del funzionario dirigente responsabile dell'unità cui 
 funzionario ha istruito la pratica o in altri casi stabiliti dal Dipartimento per giustificati motivi;
 c) senza firma per le decisioni individuali emanate in grande numero tramite procedure automatizzate (notifica di tassazione, imposta di circolazione,
 ecc.).
-1
-
 Adesso regolamento sulla gestione finanziaria dello Stato del 21 dicembre 2004 - BU 2005, 1.
-
-2 Per il periodo 2020-2023 è sospesa ogni delega relativa all’attribuzione di mandati esterni di gestione corrente superiori a 5000 franchi contenuta nel
-
-regolamento delle deleghe di competenze decisionali del 24 agosto 1994 e nel relativo allegato, così come nelle specifiche leggi settoriali. Sono considerati
-mandati esterni di gestione corrente gli incarichi attribuiti per prestazioni di lavoro e professionali riferiti a studi, ricerche, calcoli, perizie, progettazioni, pareri e
-consulenze - BU 2019, 394; precedenti modifiche: BU 2004, 218; BU 2016, 510.
+È sospesa ogni delega per l’attribuzione di mandati esterni di gestione corrente superiori a 5000 franchi contenuta nel presente regolamento (art. 1 cpv. 2 e
+allegato), così come nelle specifiche leggi settoriali. Sono considerati mandati esterni di gestione corrente gli incarichi attribuiti per prestazioni di lavoro e
+professionali riferiti a studi, ricerche, calcoli, perizie, progettazioni, pareri e consulenze. Sospensione in vigore dal 1.1.2024 - BU 2023, 361; precedenti
+modifiche: BU 2004, 218; BU 2016, 510; BU 2019, 394.
 3 Cpv. modificato dal R 21.12.2004; in vigore dal 4.1.2005 - BU 2005, 8; precedente modifica: BU 2004, 254.
 4 Art. modificato dal R 5.7.1995; in vigore dal 18.7.1995 - BU 1995, 361.
+1
+2
+
 1
 
 172.220
@@ -87,7 +86,6 @@ Art. 9
 subordinate dell'8 maggio 1979.
 2Esso è pubblicato con il relativo allegato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 1995.
 Pubblicato nel BU 1994, 481 e BU 1995, 1.
-Revoca delega
 
 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
@@ -98,10 +96,11 @@ Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 2
 
 172.220
-Per il periodo 2020-2023 è sospesa ogni delega relativa all’attribuzione di mandati esterni di gestione corrente superiori a 5000 franchi contenuta nel
-regolamento delle deleghe di competenze decisionali del 24 agosto 1994 e nel relativo allegato, così come nelle specifiche leggi settoriali. Sono
-considerati mandati esterni di gestione corrente gli incarichi attribuiti per prestazioni di lavoro e professionali riferiti a studi, ricerche, calcoli, perizie,
-progettazioni, pareri e consulenze - BU 2019, 394; precedenti modifiche: BU 2004, 218; BU 2016, 510.
+Sospensione delega
+È sospesa ogni delega per l’attribuzione di mandati esterni di gestione corrente superiori a 5000 franchi contenuta nel presente regolamento (art. 1 cpv.
+2 e allegato), così come nelle specifiche leggi settoriali. Sono considerati mandati esterni di gestione corrente gli incarichi attribuiti per prestazioni di
+lavoro e professionali riferiti a studi, ricerche, calcoli, perizie, progettazioni, pareri e consulenze. Sospensione in vigore dal 1.1.2024 - BU 2023, 361;
+precedenti modifiche: BU 2004, 218; BU 2016, 510; BU 2019, 394.
 
 3
 
@@ -498,7 +497,7 @@ CdS
 
 Servizio dei ricorsi del CdS
 
-No
+no
 
 L
 
@@ -512,7 +511,7 @@ CdS
 
 Servizio dei ricorsi del CdS
 
-No
+no
 
 L
 
@@ -2129,13 +2128,13 @@ Atto N.
 
 Art.
 
-L
+R
 
 173.170
 
 4
 
-L
+R
 
 173.170
 
@@ -2169,9 +2168,66 @@ no
 
 482.100
 
+2 cpv. 2
+
+domande di autorizzazione per gli esperimenti sugli
+animali
+
+DSS
+
+Divisione della salute pubblica
+
+no
+
+L
+
+482.100
+
 11 cpv. 2
 
 multe
+
+DSS
+
+Ufficio del veterinario cantonale
+
+no
+
+R
+
+482.110
+
+15
+
+procedura di autorizzazione
+
+DSS
+
+Divisione della salute pubblica
+
+no
+
+L
+
+482.300
+
+6 cpv. 1
+
+divieto o limitazione di detenzione di un cane
+
+DSS
+
+Ufficio del veterinario cantonale
+
+no
+
+L
+
+482.300
+
+6 cpv. 2
+
+richiesta di certificazioni mediche
 
 DSS
 
@@ -2197,6 +2253,11 @@ cantonale
 
 no
 
+16
+
+Oggetto
+
+172.220
 L
 
 801.100
@@ -2225,11 +2286,6 @@ DSS
 
 no
 
-16
-
-Oggetto
-
-172.220
 L
 
 801.100
@@ -4150,52 +4206,6 @@ L
 
 705.100
 
-7 cpv. 1
-
-decisioni ed opposizioni di competenza cantonale sulle
-domande di costruzione in zona edificabile
-
-DT
-
-Ufficio domande di costruzione
-
-no
-
-L
-
-705.100
-
-7 cpv. 1
-
-decisioni ed opposizioni di competenza cantonale sulle
-domande di costruzione in zona edificabile che
-comprendono una ponderazione degli interessi
-
-DT
-
-Servizi generali
-
-no
-
-L
-
-705.100
-
-7 cpv. 1
-
-decisioni ed opposizioni di competenza cantonale sulle
-domande di costruzione fuori zona edificabile
-
-DT
-
-Servizi generali
-
-no
-
-L
-
-705.100
-
 7 cpv. 3
 
 notifica proroga per la presentazione dell’avviso
@@ -4217,9 +4227,6 @@ DT
 
 Ufficio delle domande di costruzione no
 
-30
-
-172.220
 L
 
 705.100
@@ -4286,42 +4293,9 @@ DT
 
 Ufficio delle domande di costruzione no
 
-L
+30
 
-710.100
-
-8, 20 ss.,
-39, 50 e 51
-ss.
-
-acquisizione di beni immobiliari in via espropriativa e
-bonale e spese accessorie
-
-CdS
-
-- fino a fr. 30’000: UA
-- fino a fr. 50’000: SAI
-- fino a fr. 100’000: SG
-
-L
-
-710.100
-
-8, 20 ss.,
-39, 50 e 51
-ss.
-
-incarichi al geometra revisore per atti e procedure
-relativi alla misurazione ufficiale nell’ambito di
-procedure espropriative e bonali
-
-CdS
-
-- fino a fr. 30’000: Ufficio della
-geomatica
-- fino a fr. 50’000: SAI
-- fino a fr. 100’000: SG
-
+172.220
 L
 
 722.100
@@ -4423,9 +4397,6 @@ DSTM/DA/DC
 
 no
 
-31
-
-172.220
 L
 
 723.100
@@ -4472,102 +4443,6 @@ sì
 
 L
 
-725.100
-
-4 cpv. 1
-
-incarichi al geometra revisore per atti e procedure
-relativi alla misurazione ufficiale
-
-CdS
-
-- fino a fr. 30’000: Ufficio della
-geomatica
-- fino a fr. 50’000: SAI
-- fino a fr. 100’000: SG
-
-L
-
-725.100
-
-29
-
-concessione di sussidi per la costruzione di passaggi
-pedonali, per l’esecuzione di impianti semaforici, per la
-realizzazione di piste ciclabili e per interventi da parte
-dei Comuni
-
-CdS
-
-fino a fr. 100'000: DC e/o DSTM
-
-L
-
-725.100
-
-46
-
-chiusura strade periodo invernale
-
-CdS
-
-Area dell’esercizio e della
-manutenzione
-
-no
-
-L
-
-725.100
-
-47
-
-chiusura strade per lavori
-
-DT
-
-Area dell’esercizio e della
-manutenzione
-
-no
-
-L
-
-725.100
-
-47a
-
-chiusura strade per altri motivi:
-
-CdS
-
-no
-
-nel contesto di manifestazioni sportive
-
-Sezione della circolazione
-
-nel contesto di manifestazioni ricreative
-
-Polizia
-
-L
-
-725.100
-
-49
-
-autorizzazione per scavi e costruzioni
-
-DT
-
-Area dell’esercizio e della
-manutenzione
-
-no
-
-L
-
 726.100
 
 8 cpv. 1,
@@ -4597,9 +4472,6 @@ Sezione della mobilità
 
 no
 
-32
-
-172.220
 L
 
 726.100
@@ -4629,6 +4501,9 @@ Sezione della mobilità
 
 no
 
+31
+
+172.220
 L
 
 726.100
@@ -4637,17 +4512,21 @@ L
 
 ordine di sostituzione del sentiero escursionistico
 
-DT
-
-Sezione della mobilità
-
-no
-
 L
 
 730.100
 
 43
+
+R
+
+730.110
+
+L
+
+Sezione della mobilità
+
+no
 
 singole assegnazioni di lavori a ditte titolari di contratti di CdS
 durata
@@ -4660,10 +4539,6 @@ costruzioni
 
 no
 
-R
-
-730.110
-
 13a cpv. 1
 
 autorizzazione a svolgere la commessa nella forma
@@ -4674,8 +4549,6 @@ CdS
 Divisione delle costruzioni
 
 no
-
-L
 
 752.100
 
@@ -4782,6 +4655,10 @@ fognatura
 ordini di allacciamento alla rete delle canalizzazioni o
 per sistemi speciali di evacuazione e depurazione
 
+32
+
+DT
+
 DT
 Dipartimento
 
@@ -4794,8 +4671,6 @@ Ufficio competente della Sezione
 no
 della protezione dell’aria dell’acqua
 e del suolo
-
-33
 
 172.220
 L
@@ -4974,9 +4849,9 @@ fino a fr. 100’000: DA
 
 no
 
-34
-
 no
+
+33
 
 172.220
 L
@@ -5189,7 +5064,7 @@ Ufficio della caccia e della pesca
 
 no
 
-35
+34
 
 172.220
 L
@@ -5383,7 +5258,7 @@ CdS
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
-36
+35
 
 172.220
 L
@@ -5503,7 +5378,7 @@ SRU e Direzione IAS
 
 sì
 
-L
+R
 
 173.170
 
@@ -5562,9 +5437,9 @@ assicurazioni e Direzione IAS
 
 sì
 
-CdS
+36
 
-37
+CdS
 
 172.220
 L
@@ -5706,9 +5581,9 @@ eredi
 
 sì
 
-38
-
 DFE
+
+37
 
 172.220
 L
@@ -5774,7 +5649,7 @@ L
 600.100
 
 approvazione di liquidazioni e transazioni con
-Compagnie di assicurazione per risarcimento danni
+compagnie di assicurazione per risarcimento danni
 
 CdS
 
@@ -5814,11 +5689,11 @@ costruzione / capi progetto
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
 
+38
+
 CdS
 
 no
-
-39
 
 172.220
 L
@@ -5999,7 +5874,7 @@ Ufficio dell’energia
 
 no
 
-40
+39
 
 172.220
 L
@@ -6172,33 +6047,13 @@ no
 
 no
 
-41
-
-172.220
-L
-
-L
-7
-concernent
-e l’imposta
-sui cani del
-24.11.1980
-(abrogato
-BU 2009,
-121)
-
-contravvenzioni
-
-DFE
-
-DR
-
-no
-
 Pubblicato nel BU 2000, 167.
 Modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997, 164; BU 1997,
 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU 1999, 65; BU
 1999, 151; BU 1999, 271; BU 2000, 5; BU 2000, 9; BU 2000, 29; BU 2000, 67; BU 2000, 96.
+40
+
+172.220
 Successive modifiche: BU 2000, 209; BU 2000, 219; BU 2000, 352; BU 2000, 360; BU 2001, 103; BU 2001, 208; BU 2001, 209; BU 2001, 215; BU 2001,
 319; BU 2002, 20; BU 2002, 59; BU 2002, 77; BU 2002, 110; BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003, 112; BU
 2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005, 45; BU
@@ -6212,6 +6067,6 @@ BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 47
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71; BU 2023, 188.
+71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385.
 
-42
+41
