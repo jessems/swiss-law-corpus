@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/639"
 title: "Verordnung vom 20. September 2013 über das Informationssystem für Strafsachen des Bundesamts für Zoll und Grenzsicherheit (IStrV-BAZG)"
 short: "IStrV-BAZG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-639-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2013-639-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Informationssystem für Strafsachen des <br>Bundesamts f
 
 (IStrV-BAZG)[^1]
 
-vom 20. September 2013 (Stand am 1. September 2023)
+vom 20. September 2013 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -187,7 +187,7 @@ Die Daten werden für die folgenden Dauern aufbewahrt:
 
 ###### Art. 18 Datensicherheit
 
-<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 DSV[^17] und die Bestimmungen der Cyberrisikenverordnung vom 27. Mai 2020[^18].[^19]
+<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 DSV[^17] und die Bestimmungen der Informationssicherheitsverordnung vom 8. November 2023[^18].[^19]
 
 <sup>2</sup> Die Daten, Programme und dazugehörige Dokumentationen sind gegen unbefugtes Bearbeiten sowie gegen Zerstörung und Entwendung zu schützen. Sie müssen wieder hergestellt werden können.
 
@@ -232,6 +232,6 @@ Diese Verordnung tritt am 1. November 2013 in Kraft.
 [^15]: SR 172.021
 [^16]: SR 152.1
 [^17]: SR 235.11
-[^18]: SR 120.73
-[^19]: Fassung gemäss Anhang 2 Ziff. II 37 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^18]: SR 128.1
+[^19]: Fassung gemäss Anhang 2 Ziff. II 14 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
 [^20]: [AS 2000 1127; 2004 4559; 2007 1469 Anhang 4 Ziff. 5]
