@@ -3,22 +3,22 @@ jurisdiction: "SZ"
 number: "233.211"
 title: "Vollzugsverordnung zum Kantonalen Ordnungsbussengesetz"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/219114/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17487"
 format: "pdf"
 ---
 
 233.211
 Vollzugsverordnung zum Kantonalen Ordnungsbussengesetz (KOBV) 1
-
 (Vom 18. August 2009)
-
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf §§ 2 Abs. 2 und 13 Abs. 3 des Kantonalen Ordnungsbussengesetzes
 vom 18. Februar 2009 (KOBG)2 und § 30 des Polizeigesetzes vom 22. März
-20003 sowie das Ordnungsbussengesetz vom18. März 2016 (OBG)4 und die Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)5,
+20003 sowie das Ordnungsbussengesetz vom 18. März 2016 (OBG)4 und die
+Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)5,
 beschliesst:6
+
 §17
 
 Ermächtigte Kontrollorgane
@@ -32,73 +32,81 @@ Polizeizusammenarbeit zur Erhebung von kantonalen und bundesrechtlichen Ordnungs
 3 Weitere Ordnungsbussenkompetenzen werden wie folgt eingeräumt:
 zuständiges Kontrollorgan
 
+a)
+
+b)
+
 KOBG
+
+Fachangestellte des
+Amtes für Migration
+mit Weisungsbefugnissen
+Fachangestellte des
+Amtes für Arbeit mit
+Aufgaben der Gewerbeaufsicht
+
+c)
+
+Kantons-, Kreis- und
+Revierförster
+
+d)
+
+Fachangestellte mit
+Aufgaben der Naturschutzaufsicht sowie
+Naturschutzaufseher
+
+SRSZ 1.2.2024
+
+Bussenkatalog:
+Ziff. 1.3, 1.8, 1.9,
+1.10 sowie Wald-,
+Natur- und Heimatschutzgesetzgebung
+Bussenkatalog:
+Ziff. 1.3, 1.8, 1.9,
+1.10 sowie Wald-,
+Natur- und Heimatschutzgesetzgebung
 
 OBV
 
-a) Fachangestellte des Amtes
-für Migration mit Weisungsbefugnissen
-
 Bussenliste 2:
-Ausländer- und Integrationssowie Asylgesetzgebung
-
-b) Fachangestellte des Amtes
-für Arbeit mit Aufgaben der
-Gewerbeaufsicht
-
+Ausländer- und Integrations- sowie Asylgesetzgebung
 Bussenliste 2:
-Unlauterer Wettbewerb,
-Schutz vor Passivrauchen
-sowie Reisendengewerbe
-
-c) Kantons-, Kreis- und Revierförster
-
-Bussenkatalog:
-Ziff. 1.3, 1.8, 1.9, 1.10
-sowie Wald-, Natur- und Heimatschutzgesetzgebung
-
+Unlauterer Wettbewerb, Schutz vor Passivrauchen sowie Reisendengewerbe
 Bussenliste 2:
 Wald-, Natur- und Heimatschutzgesetzgebung
-
-d) Fachangestellte mit Aufgaben der Naturschutzaufsicht
-sowie Naturschutzaufseher
-
-Bussenkatalog:
-Ziff. 1.3, 1.8, 1.9, 1.10
-sowie Wald-, Natur- und Heimatschutzgesetzgebung
-
 Bussenliste 2:
 Wald-, Natur- und Heimatschutzgesetzgebung
-
-e) Jagdverwalter und Wildhüter
-
-Bussenkatalog:
-Ziff. 1.3, 1.8, 1.9, 1.10
-sowie Jagd-, Fischerei-,
-Natur- und Heimatschutzgesetzgebung
-
-Bussenliste 2:
-Jagd-, Fischerei-,
-Wald-, Natur- und Heimatschutzgesetzgebung
-
-f) Fischereiverwalter und Fischereiaufseher
-
-Bussenkatalog:
-Ziff. 1.3, 1.8, 1.9, 1.10
-sowie Fischereigesetzgebung
-
-Bussenliste 2:
-Fischereigesetzgebung
-
-3 Die zuständigen Ämter bezeichnen die einzelnen Funktionäre, welche zur Bus-
-
-senerhebung befugt sind und statten sie mit amtlichen Ausweisen aus.
-
-SRSZ 1.2.2023
 
 1
 
 233.211
+e)
+
+Jagdverwalter und
+Wildhüter
+
+f)
+
+Fischereiverwalter und
+Fischereiaufseher
+
+Bussenkatalog:
+Ziff. 1.3, 1.8, 1.9,
+1.10 sowie Jagd-, Fischerei-, Wald-, Naturund Heimatschutzgesetzgebung
+Bussenkatalog:
+Ziff. 1.3, 1.8, 1.9,
+1.10 sowie Fischereigesetzgebung
+
+Bussenliste 2:
+Jagd-, Fischerei-,
+Wald-, Natur- und Heimatschutzgesetzgebung
+Bussenliste 2:
+Fischereigesetzgebung
+
+4 Die zuständigen Ämter bezeichnen die einzelnen Funktionäre, welche zur Bus-
+
+senerhebung befugt sind und statten sie mit amtlichen Ausweisen aus.
 §28
 
 Formulare
@@ -125,21 +133,27 @@ Inkraftsetzung
 2 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1 GS 22-74 mit Änderungen vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131m), vom
-17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 22. März
-2022 (GS 26-74).
+17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 22. März 2022
+(GS 26-74) und vom 28. November 2023 (JWV, GS 27-23a).
 2 SRSZ 233.210.
 3 SRSZ 520.110.
 4 SR 314.1.
 5 SR 314.11.
 6 Ingress in der Fassung vom 22. März 2022.
 7 Abs. 1 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 22. März 2022, bisheriger Abs. 3
-wird zu Abs. 4.
+wird zu Abs. 4; Abs. 3 Bst. e in der Fassung vom 28. November 2023.
 8 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 22. März 2022.
 9 Aufgehoben am 22. März 2022.
+
+2
+
+233.211
 10 Abs. 1 und 2 in der Fassung vom 22. März 2022.
 11 Aufgehoben am 22. März 2022.
 12 Abl 2009 1987; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom
-17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 22. März 2022 am 1. April
-2022 (Abl 2022 823) in Kraft getreten.
+17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 22. März 2022 am 1. April 2022
+(Abl 2022 823) und vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2839) in Kraft getreten.
 
-2
+SRSZ 1.2.2024
+
+3
