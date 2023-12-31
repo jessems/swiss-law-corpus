@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)"
 short: "OEChim"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2005-469-20230601-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-469-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments perçus en application<br>de la législation s
 
 (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> juin 2023)
+du 18 mai 2005 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -156,7 +156,9 @@ Annexe
 | 8.3.2 avec une évaluation complète | 11 000–45 000 |
 | *9* *Évaluation de substances actives sur la base d’un accord international conformément à l’art. 17, al. 1, let. c* |  |
 | 9.1 Émolument de base pour une substance active et un type de produit | 150 000–250 000 |
-| 9.2 Par type de produit supplémentaire | 30 000–60 000 |
+| 9.1.1 Par type de produit supplémentaire | 30 000–60 000 |
+| 9.2 Émolument pour la prolongation de l’approbation d’une substance active et d’un type de produit | 40 000–190 000 |
+| 9.2.1 Par type de produit supplémentaire | 7 500–22 500 |
 
 # III. Émoluments perçus en application de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques (ORRChim)[^8]
 

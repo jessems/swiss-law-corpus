@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2005-469-20230601-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2005-469-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Gebühren für den Bundesvollzug <br>der Chemikaliengesetzge
 
 (Chemikaliengebührenverordnung, ChemGebV)
 
-vom 18. Mai 2005 (Stand am 1. Juni 2023)
+vom 18. Mai 2005 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -156,7 +156,9 @@ Anhang
 | 8.3.2 Mit umfassender Bewertung | 11 000–45 000 |
 | 9 Bewertung von Wirkstoffen gestützt auf eine völkerrechtliche <br> Vereinbarung nach Artikel 17 Absatz 1 Buchstabe c |  |
 | 9.1 Grundgebühr für einen Wirkstoff und eine Produktart | 150 000–250 000 |
-| 9.2 Pro zusätzliche Produktart | 30 000–60 000 |
+| 9.1.1 Pro zusätzliche Produktart | 30 000–60 000 |
+| 9.2 Gebühr für die Verlängerung der Genehmigung eines Wirkstoffs für eine Produktart | 40 000–190 000 |
+| 9.2.1 Pro zusätzliche Produktart | 7 500–22 500 |
 
 # III. Gebühren nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005<sup>[^8]</sup> (ChemRRV)
 
