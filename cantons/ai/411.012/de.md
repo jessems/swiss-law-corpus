@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219771/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/243997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Landesschulkommissionsbeschluss zum
 Schulgesetz *
 (LSKB SchG)
-vom 18. Mai 2005 (Stand 1. August 2022)
+vom 18. Mai 2005 (Stand 1. Januar 2024)
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 69 des Schulgesetzes vom 25. April 2004 (SchG) sowie
 Art. 6 Abs. 2 und 3 des Finanzausgleichsgesetzes vom 28. April 2002
@@ -85,7 +85,7 @@ der Einführungsklasse vorgesehenen Kinder spätestens bis Ende März beim
 Schulrat an. *
 1
 
-Die Lehrperson der ersten Primarklasse hat die Möglichkeit, nach Orientierung der Inhaber der elterlichen Sorge, beim Schulrat ein Kind bis Ende November zur Einteilung in die Einführungsklasse anzumelden. *
+Die Lehrperson der ersten Primarklasse hat die Möglichkeit, nach Orientierung der Inhaber der elterlichen Sorge, beim Schulrat ein Kind bis Ende No vember zur Einteilung in die Einführungsklasse anzumelden. *
 2
 
 Der Anmeldung ist ein schriftlicher Bericht der Kindergarten-Lehrperson
@@ -1769,8 +1769,8 @@ Wer aufgrund der Prüfungsergebnisse und der Empfehlung durch die abgebende Lehr
 
 Die Probezeit gilt als bestanden, wenn der Schüler im Durchschnitt der Prüfungsfächer die Note 4 erreicht hat.
 Die Durchschnittsnote wird ermittelt:
-Schnitt von (3 x Deutsch + 2 x Französisch + 2 x Englisch + 3 x Arithmetik +
-2 x Geometrie + Geschichte + Geografie + Biologie + Physik/Chemie) *
+Schnitt von 2 x Deutsch + 1 x Französisch + 1 x Natur und Technik + 1 x
+Englisch + 3 x Mathematik + 1 x Räume, Zeiten, Gesellschaft *
 
 30
 
@@ -7914,6 +7914,16 @@ eingefügt
 
 2021-53
 
+01.02.2024
+
+01.01.2024
+
+Art. 68 Abs. 1
+
+geändert
+
+2024-2
+
 61
 
 411.012
@@ -11310,6 +11320,16 @@ geändert
 
 ---
 
+Art. 68 Abs. 1
+
+01.02.2024
+
+01.01.2024
+
+geändert
+
+2024-2
+
 Art. 68 Abs. 2
 
 13.01.2010
@@ -11430,16 +11450,6 @@ Titel geändert
 
 ---
 
-Art. 69c Abs. 1
-
-19.12.2018
-
-01.01.2019
-
-geändert
-
----
-
 71
 
 411.012
@@ -11455,6 +11465,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 69c Abs. 1
+
+19.12.2018
+
+01.01.2019
+
+geändert
+
+---
 
 Art. 69c Abs. 1, a)
 
@@ -11786,16 +11806,6 @@ geändert
 
 ---
 
-Art. 72 Abs. 1
-
-16.12.2021
-
-01.08.2022
-
-geändert
-
-2021-53
-
 72
 
 411.012
@@ -11810,6 +11820,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 72 Abs. 1
+
+16.12.2021
+
+01.08.2022
+
+geändert
+
+2021-53
 
 Art. 72 Abs. 2
 
@@ -12141,16 +12161,6 @@ geändert
 
 -
 
-Art. 83
-
-07.12.2005
-
-07.12.2005
-
-geändert
-
--
-
 73
 
 411.012
@@ -12166,6 +12176,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 83
+
+07.12.2005
+
+07.12.2005
+
+geändert
+
+-
 
 Art. 83
 
@@ -12497,16 +12517,6 @@ geändert
 
 -
 
-Art. 94
-
-29.04.2015
-
-29.04.2015
-
-geändert
-
--
-
 74
 
 411.012
@@ -12521,6 +12531,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 94
+
+29.04.2015
+
+29.04.2015
+
+geändert
+
+-
 
 Art. 95
 
@@ -12852,16 +12872,6 @@ eingefügt
 
 -
 
-Art. 107 Abs. 1
-
-19.12.2018
-
-01.01.2019
-
-geändert
-
----
-
 75
 
 411.012
@@ -12877,6 +12887,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 107 Abs. 1
+
+19.12.2018
+
+01.01.2019
+
+geändert
+
+---
 
 Art. 107 Abs. 1, a)
 
@@ -13200,16 +13220,6 @@ aufgehoben
 
 ---
 
-Art. A1-7
-
-19.12.2018
-
-01.01.2019
-
-aufgehoben
-
----
-
 76
 
 411.012
@@ -13224,6 +13234,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. A1-7
+
+19.12.2018
+
+01.01.2019
+
+aufgehoben
+
+---
 
 Titel A2.
 
