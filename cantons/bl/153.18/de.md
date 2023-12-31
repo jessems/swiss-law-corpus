@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/222029/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Mandaten an unselbständig
 Erwerbende
-Vom 12. März 2013 (Stand 1. Mai 2022)
+Vom 12. März 2013 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -315,7 +315,7 @@ ein Kurs mit mindestens 7 Kursstunden à 60 Minuten an einem Tag. *
 Bei mehr als 16 Teilnehmenden kann eine Co-Kursleitung eingesetzt werden. *
 4
 Mit der Vergütung sind der Vorbereitungsaufwand und allfällige Auslagen gedeckt. Ausgenommen sind die Fahrkosten zum und vom Kursort zurück, wenn
-die Kursleitung von einem Ort ausserhalb des Netzes des Tarifverbunds Nord westschweiz anreist. *
+die Kursleitung von einem Ort ausserhalb des Netzes des Tarifverbunds Nordwestschweiz anreist. *
 § 29
 
 Kursleitung bei internen Weiterbildungsveranstaltungen des
@@ -342,7 +342,7 @@ CHF 100.– pro Stunde für Sport- und Gesundheitskurse.
 Für halbtägige Weiterbildungsveranstaltungen reduziert sich der Tagesansatz
 auf die Hälfte.
 3
-Die Kursleiterinnen und -leiter von ganz- und halbtägigen Kursen können ma ximal CHF 200.– für tatsächlich entstandene Auslagen (Kosten für den Weg
+Die Kursleiterinnen und -leiter von ganz- und halbtägigen Kursen können maximal CHF 200.– für tatsächlich entstandene Auslagen (Kosten für den Weg
 zum Einsatzort ausgenommen) pro durchgeführte Weiterbildungsveranstaltungen geltend machen.
 § 30
 Sportkurse des Kantons Basel-Landschaft
@@ -436,38 +436,31 @@ Leitung eines 75-minütigen Trainings: pauschal CHF 100.–;
 2.
 Aufnahme-, Zwischen-, Endtest pro Test: pauschal CHF 100.–.
 
-§ 31
-Wachbeauftragte in Bezirksgefängnissen
-1
-Ein Wachauftrag von 17.15 Uhr bis 07.30 Uhr in den Bezirksgefängnissen
-wird pauschal mit CHF 225.– entschädigt. Die Pauschale beinhaltet auch die
-Inkonvenienzzulagen, die Pikettentschädigung, die Nacht- und Schichtzulagen.
-2
-Beauftragte zur Besuchsüberwachung in den Gefängnissen werden pauschal
-mit CHF 50.– pro Stunde entschädigt.
+§ 31 *
+
+…
+
 § 32
 Trainingsprogramm gegen häusliche Gewalt
 1
 Die Durchführung eines Kurses gegen häusliche Gewalt wird pauschal mit
-CHF 300.– pro Kurs vergütet.
+CHF 310.– pro Kurs vergütet. *
+2
+Die Vorbereitung von Kursen, Intervisionen und Supervisionen wird mit
+CHF 62.– pro Stunde vergütet. *
+3
+Einzel- und Paargespräche werden mit CHF 93.– pro Stunde vergütet. *
+§ 32a *
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
 
-153.18
-
 9
 
-Die Vorbereitung der Kurse, Intervisionen und Supervisionen werden mit
-CHF 60.– pro Stunde vergütet.
-3
-Einzel- und Paargespräche werden mit CHF 90.– pro Stunde vergütet.
-2
-
-§ 32a *
-
-…
+153.18
 
 3 Schlussbestimmungen
 § 33
@@ -480,11 +473,11 @@ Laufende Verträge werden unter Einhaltung der Kündigungsfristen den Bestimmung
 Es werden geändert:
 a.
 Die Verordnung vom 15. März 20056) über die Schulvergütung an den
-Schulen des Kantons Basel Landschaft wird wie folgt geändert: ... 7)
+Schulen des Kantons Basel Landschaft wird wie folgt geändert: ...7)
 b.
-Die Verordnung vom 26. März 1991 8) über die Vergütung für den Unterricht in den Weiterbildungskursen der gewerblich-industriellen Berufsschulen wird wie folgt geändert: ...9)
+Die Verordnung vom 26. März 19918) über die Vergütung für den Unterricht in den Weiterbildungskursen der gewerblich-industriellen Berufsschulen wird wie folgt geändert: ...9)
 c.
-Die Verordnung vom 17. März 2009 10) über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung wird wie
+Die Verordnung vom 17. März 200910) über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung wird wie
 folgt geändert: ...11)
 § 35
 Inkrafttreten
@@ -506,8 +499,8 @@ GS 38.0081
 
 10
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -561,7 +554,7 @@ GS 2019.023
 
 01.01.2019
 
-§ 21 Abs. 3, lit. a.
+§ 21 Abs. 3, Bst. a.
 
 eingefügt
 
@@ -571,7 +564,7 @@ GS 2019.023
 
 01.01.2019
 
-§ 21 Abs. 3, lit. b.
+§ 21 Abs. 3, Bst. b.
 
 eingefügt
 
@@ -591,7 +584,7 @@ GS 2019.068
 
 01.01.2020
 
-§ 30 Abs. 1, lit. h., 1.
+§ 30 Abs. 1, Bst. h., 1.
 
 geändert
 
@@ -601,7 +594,7 @@ GS 2020.021
 
 01.01.2020
 
-§ 30 Abs. 1, lit. h., 3.
+§ 30 Abs. 1, Bst. h., 3.
 
 geändert
 
@@ -611,7 +604,7 @@ GS 2020.021
 
 01.01.2020
 
-§ 30 Abs. 1, lit. i.
+§ 30 Abs. 1, Bst. i.
 
 geändert
 
@@ -621,7 +614,7 @@ GS 2020.021
 
 01.01.2020
 
-§ 30 Abs. 1, lit. j., 1.
+§ 30 Abs. 1, Bst. j., 1.
 
 geändert
 
@@ -631,7 +624,7 @@ GS 2020.021
 
 01.01.2020
 
-§ 30 Abs. 1, lit. j., 2.
+§ 30 Abs. 1, Bst. j., 2.
 
 geändert
 
@@ -641,7 +634,7 @@ GS 2020.021
 
 01.01.2020
 
-§ 30 Abs. 1, lit. k., 1.
+§ 30 Abs. 1, Bst. k., 1.
 
 geändert
 
@@ -751,11 +744,51 @@ GS 2022.047
 
 01.05.2022
 
-§ 30 Abs. 1, lit. i.
+§ 30 Abs. 1, Bst. i.
 
 geändert
 
 GS 2022.047
+
+19.12.2023
+
+01.01.2024
+
+§ 31
+
+aufgehoben
+
+GS 2023.104
+
+19.12.2023
+
+01.01.2024
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2023.104
+
+19.12.2023
+
+01.01.2024
+
+§ 32 Abs. 2
+
+geändert
+
+GS 2023.104
+
+19.12.2023
+
+01.01.2024
+
+§ 32 Abs. 3
+
+geändert
+
+GS 2023.104
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -768,7 +801,7 @@ GS 38.0081
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -816,7 +849,7 @@ geändert
 
 GS 2019.023
 
-§ 21 Abs. 3, lit. a.
+§ 21 Abs. 3, Bst. a.
 
 14.05.2019
 
@@ -826,7 +859,7 @@ eingefügt
 
 GS 2019.023
 
-§ 21 Abs. 3, lit. b.
+§ 21 Abs. 3, Bst. b.
 
 14.05.2019
 
@@ -926,7 +959,7 @@ geändert
 
 GS 2022.047
 
-§ 30 Abs. 1, lit. h., 1.
+§ 30 Abs. 1, Bst. h., 1.
 
 10.03.2020
 
@@ -936,7 +969,7 @@ geändert
 
 GS 2020.021
 
-§ 30 Abs. 1, lit. h., 3.
+§ 30 Abs. 1, Bst. h., 3.
 
 10.03.2020
 
@@ -946,7 +979,7 @@ geändert
 
 GS 2020.021
 
-§ 30 Abs. 1, lit. i.
+§ 30 Abs. 1, Bst. i.
 
 10.03.2020
 
@@ -956,7 +989,7 @@ geändert
 
 GS 2020.021
 
-§ 30 Abs. 1, lit. i.
+§ 30 Abs. 1, Bst. i.
 
 26.04.2022
 
@@ -966,7 +999,7 @@ geändert
 
 GS 2022.047
 
-§ 30 Abs. 1, lit. j., 1.
+§ 30 Abs. 1, Bst. j., 1.
 
 10.03.2020
 
@@ -976,7 +1009,7 @@ geändert
 
 GS 2020.021
 
-§ 30 Abs. 1, lit. j., 2.
+§ 30 Abs. 1, Bst. j., 2.
 
 10.03.2020
 
@@ -986,7 +1019,7 @@ geändert
 
 GS 2020.021
 
-§ 30 Abs. 1, lit. k., 1.
+§ 30 Abs. 1, Bst. k., 1.
 
 10.03.2020
 
@@ -995,6 +1028,46 @@ GS 2020.021
 geändert
 
 GS 2020.021
+
+§ 31
+
+19.12.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023.104
+
+§ 32 Abs. 1
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.104
+
+§ 32 Abs. 2
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.104
+
+§ 32 Abs. 3
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.104
 
 § 32a
 
