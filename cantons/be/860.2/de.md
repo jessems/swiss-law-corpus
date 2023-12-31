@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.2"
 title: "Gesetz über die sozialen Leistungsangebote"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211467/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33701"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die sozialen Leistungsangebote (SLG)
-vom 09.03.2021 (Stand 01.01.2022)
+vom 09.03.2021 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 38 der Kantonsverfassung (KV)1),
@@ -24,8 +24,7 @@ beschliesst:
 
 1 Allgemeine Bestimmungen
 1.1 Grundsätze
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Die sozialen Leistungsangebote nach diesem Gesetz dienen
 a
@@ -46,8 +45,7 @@ dem Schutz der betroffenen Personen.
 2
 Dabei stehen die Mobilisierung der eigenen Ressourcen sowie die Förderung
 der privaten Initiative und Eigenverantwortung im Zentrum.
-Art. 2
-Soziale Leistungsangebote
+Art. 2 Soziale Leistungsangebote
 1
 Die sozialen Leistungsangebote umfassen insbesondere die Unterstützung
 und Hilfe von Kanton und Gemeinden für folgende Personen und in folgenden
@@ -83,8 +81,7 @@ Als soziale Leistungsangebote gelten auch
 Angebote für erwachsene Menschen mit Behinderungen,
 Ausbildungs- und Betreuungsangebote für Jugendliche und junge Erwachsene, die von der Invalidenversicherung finanzierte Institutionen erbringen.
 
-Art. 3
-Zugänglichkeit
+Art. 3 Zugänglichkeit
 1
 Die vom Kanton bereitgestellten sozialen Leistungsangebote sind bei entsprechendem Bedarf allen Personen mit Wohnsitz im Kanton zugänglich.
 2
@@ -95,15 +92,13 @@ Sie können in Ausnahmefällen auch Personen mit ausserkantonalem Wohnsitz zugä
 Die von einer Gemeinde bereitgestellten sozialen Leistungsangebote sind bei
 entsprechendem Bedarf allen Personen mit Wohnsitz in der bereitstellenden
 Gemeinde zugänglich.
-Art. 4
-Subsidiarität
+Art. 4 Subsidiarität
 1
 Der Kanton und die Gemeinden stellen soziale Leistungsangebote in Ergänzung zur privaten Initiative, zu Leistungen der Sozialversicherungen sowie zu
 anderen Leistungsformen nur soweit bereit und finanzieren sie, als dies zur Sicherstellung eines bedarfsgerechten Angebots nötig ist.
 
 1.2 Zuständigkeiten und Aufgaben
-Art. 5
-Gesundheits-, Sozial- und Integrationsdirektion (GSI)
+Art. 5 Gesundheits-, Sozial- und Integrationsdirektion (GSI)
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion (GSI)
 a
@@ -130,8 +125,7 @@ Sie kann Ombudsstellen fördern und unterstützen.
 
 860.2
 
-Art. 6
-Gemeinden
+Art. 6 Gemeinden
 1
 Die Gemeinden
 a
@@ -157,8 +151,7 @@ Beitragsempfängerinnen und Beitragsempfänger: natürliche oder juristische Per
 
 1.4 Erbringung von sozialen Leistungsangeboten
 1.4.1 Allgemeines
-Art. 8
-Leistungsorientierung
+Art. 8 Leistungsorientierung
 1
 Die Beiträge an die Beitragsempfängerinnen und Beitragsempfänger werden
 leistungsorientiert, nach Möglichkeit prospektiv und soweit fachlich zielführend
@@ -170,8 +163,7 @@ angerechnet werden insbesondere Spenden und Legate, welche zweckgebunden für an
 3
 
 Der Regierungsrat kann durch Verordnung nähere Vorschriften zur Beitragsfestsetzung, zur Tarifierung der Leistungen und zur Anrechnung der Eigenmittel der Beitragsempfängerinnen und Beitragsempfänger erlassen.
-Art. 9
-Staatsbeitragsrecht
+Art. 9 Staatsbeitragsrecht
 1
 Soweit dieses Gesetz keine besondere Regelung enthält, gelten die Vorschriften der Staatsbeitragsgesetzgebung.
 
@@ -179,47 +171,41 @@ Soweit dieses Gesetz keine besondere Regelung enthält, gelten die Vorschriften 
 
 4
 
-Art. 10
-Zweckkonforme Verwendung
+Art. 10 Zweckkonforme Verwendung
 1
 Die zuständigen Stellen der GSI kontrollieren die zweckkonforme und rechtmässige Verwendung der ausgerichteten Beiträge.
-Art. 11
-Verrechnung von Forderungen
+Art. 11 Verrechnung von Forderungen
 1
 Der Kanton kann Forderungen gegenüber Beitragsempfängerinnen und Beitragsempfängern mit Forderungen der Beitragsempfängerinnen und Beitragsempfänger gegenüber dem Kanton verrechnen.
 2
 
 Die Beitragsempfängerinnen und Beitragsempfänger können Forderungen
 gegenüber dem Kanton mit dessen Einverständnis verrechnen.
-Art. 12
-Sicherung des Verwendungszwecks
+Art. 12 Sicherung des Verwendungszwecks
 1
 Zur Sicherung des Verwendungszwecks können die Beiträge an Dritte ausgerichtet werden.
-Art. 13
-Pfändungs- und Abtretungsverbot
+Art. 13 Pfändungs- und Abtretungsverbot
 1
 Die Beiträge an Leistungsempfängerinnen und Leistungsempfänger dürfen,
 soweit dieses Gesetz nichts anderes bestimmt, weder verpfändet noch abgetreten werden.
-Art. 14
-Rechtsverhältnisse
+Art. 14 Rechtsverhältnisse
 1
 Das Rechtsverhältnis zwischen den Leistungserbringern und den Leistungsempfängerinnen und Leistungsempfängern wird mit einem öffentlich-rechtlichen Vertrag begründet.
 2
 
 Ansprüche aus diesem öffentlich-rechtlichen Vertrag sind durch Klage beim
 Regionalgericht geltend zu machen. Das Verfahren richtet sich nach der
-Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)1).
+Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)2).
 
 1.4.2 Bereitstellung
-Art. 15
-Bereitstellung durch den Kanton
+Art. 15 Bereitstellung durch den Kanton
 1
 Die GSI stellt im Rahmen der strategischen Vorgaben des Regierungsrates
 und der verfügbaren Mittel die erforderlichen sozialen Leistungsangebote bereit.
 2
 
 a
-1)
+2)
 
 Zu diesem Zweck können die zuständigen Stellen der GSI
 Leistungsverträge abschliessen,
@@ -245,8 +231,7 @@ d
 e
 f
 
-Art. 16
-Bereitstellung durch die Gemeinden
+Art. 16 Bereitstellung durch die Gemeinden
 1
 Die Gemeinden können mit Ermächtigung der GSI soziale Leistungsangebote
 gemäss den Bestimmungen dieses Gesetzes bereitstellen.
@@ -264,8 +249,7 @@ die Mindestanforderungen an die sozialen Leistungsangebote.
 Die Gemeinden können auf eigene Kosten soziale Leistungsangebote bereitstellen, die über die kantonalen Vorgaben oder die Ermächtigung der GSI hinausgehen.
 
 1.4.3 Leistungsverträge
-Art. 17
-Grundsätze
+Art. 17 Grundsätze
 1
 Die zuständigen Stellen der GSI können im Rahmen des Vollzugs dieses Gesetzes durch Leistungsverträge geeignete Dritte beiziehen.
 2
@@ -289,8 +273,7 @@ branchenüblichen Arbeitsbedingungen eingehalten werden.
 Die Leistungserbringer streben im Rahmen ihrer vertraglichen Aufgaben an,
 Sozialhilfebezügerinnen und Sozialhilfebezüger, Personen mit Migrationshintergrund und Menschen mit Behinderungen angemessen in ihren betrieblichen
 Abläufen zu berücksichtigen, insbesondere als Mitarbeiterinnen und Mitarbeiter, sowie Ausbildungs- und Praktikumsplätze zur Verfügung zu stellen.
-Art. 18
-Pflichtverletzungen
+Art. 18 Pflichtverletzungen
 1
 Verletzt ein Leistungserbringer vertragliche Pflichten, können die zuständigen
 Stellen der GSI oder der Gemeinde die Beiträge nach erfolgloser Mahnung kürzen, einstellen oder sie mit Zins seit der Auszahlung zurückfordern.
@@ -299,8 +282,7 @@ Stellen der GSI oder der Gemeinde die Beiträge nach erfolgloser Mahnung kürzen
 Bei schwerwiegenden Pflichtverletzungen können die Leistungsverträge fristlos gekündigt werden.
 
 1.4.4 Investitionsbeiträge, Bürgschaften und Darlehen
-Art. 19
-Investitionsbeiträge
+Art. 19 Investitionsbeiträge
 1
 Die zuständigen Stellen der GSI können im Rahmen der dafür bewilligten
 Ausgaben Leistungserbringern Investitionsbeiträge gewähren.
@@ -319,17 +301,16 @@ die Investition mit dem Betriebskonzept des Leistungserbringers übereinstimmt.
 3
 Leistungserbringern, deren Infrastruktur durch Infrastrukturpauschalen finanziert wird, kann ein Investitionsbeitrag nur in vom Regierungsrat festgelegten
 Ausnahmefällen gewährt werden.
-Art. 20
-Bürgschaften und Darlehen
+Art. 20 Bürgschaften und Darlehen
 1
 Die zuständigen Stellen der GSI können im Rahmen der dafür bewilligten
 Ausgaben Leistungserbringern Bürgschaften nach den Artikeln 492 bis 512 des
-Obligationenrechts (OR)1) und Darlehen gewähren.
+Obligationenrechts (OR)3) und Darlehen gewähren.
 2
 
 a
 b
-1)
+3)
 
 Bürgschaften und Darlehen können gewährt werden, wenn
 die der Bürgschaft zugrundeliegende Hauptschuld oder das Darlehen mit
@@ -346,8 +327,7 @@ c
 die Investition mit dem Betriebskonzept des Leistungserbringers übereinstimmt.
 3
 Der Regierungsrat regelt die Grundsätze der Verzinsung und der Rückerstattung der Darlehen durch Verordnung.
-Art. 21
-Rückerstattung
+Art. 21 Rückerstattung
 1
 Die Rückerstattung erfolgt mit Zins.
 2
@@ -355,13 +335,11 @@ Die Rückerstattung erfolgt mit Zins.
 Wenn der Kanton ein wesentliches Interesse daran hat, kann er in Ausnahmefällen ganz oder teilweise auf eine Rückerstattung verzichten.
 
 1.5 Zusammenarbeit
-Art. 22
-Pflicht zur Zusammenarbeit
+Art. 22 Pflicht zur Zusammenarbeit
 1
 Die Leistungserbringer arbeiten mit anderen Leistungserbringern sowie den in
 ihrem Bereich tätigen weiteren Partnern und den Behörden zusammen.
-Art. 23
-Interinstitutionelle Zusammenarbeit
+Art. 23 Interinstitutionelle Zusammenarbeit
 1
 Die Leistungserbringer arbeiten mit anderen Institutionen zusammen, um die
 Eingliederung von Personen und deren finanzielle Unabhängigkeit zu fördern.
@@ -373,8 +351,7 @@ Die mitwirkenden Institutionen stimmen ihre Angebote an Eingliederungsmassnahmen
 3
 
 Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung.
-Art. 24
-Interkantonale Zusammenarbeit
+Art. 24 Interkantonale Zusammenarbeit
 1
 Die GSI und die Gemeinden können beim Bereitstellen der Leistungsangebote auch ausserkantonale Leistungserbringer berücksichtigen, soweit das zur
 Bedarfsdeckung notwendig oder kostengünstiger ist und gleichzeitig die Leistungserbringung in definierter Qualität gewährleistet ist.
@@ -398,8 +375,7 @@ die gegenseitige Finanzierung von Leistungen.
 2 Leistungsangebote für Menschen mit Betreuungs- und
 Pflegebedarf
 2.1 Leistungsangebote
-Art. 25
-Ziel
+Art. 25 Ziel
 1
 Die GSI sorgt für die erforderlichen Leistungsangebote für Menschen mit
 Betreuungs- und Pflegebedarf.
@@ -416,8 +392,7 @@ die Gesundheit und die Selbstständigkeit von Menschen mit Betreuungsund Pflegeb
 die Menschen mit Betreuungs- und Pflegebedarf in der Behandlung und
 im Umgang mit Auswirkungen von Krankheiten und Therapien zu unterstützen.
 
-Art. 26
-Inhalt
+Art. 26 Inhalt
 1
 Die Leistungsangebote für Menschen mit Betreuungs- und Pflegebedarf umfassen insbesondere die folgenden Bereiche:
 a
@@ -432,14 +407,12 @@ Pflege, Betreuung und Hilfe zu Hause (Spitex),
 Tagesstätten,
 Pflegeheime.
 
-Art. 27
-Zuständigkeit
+Art. 27 Zuständigkeit
 1
 Die GSI stellt die erforderlichen Leistungsangebote nach Artikel 26 bereit.
 
 2.2 Finanzierung
-Art. 28
-Beiträge an Leistungserbringer
+Art. 28 Beiträge an Leistungserbringer
 1
 Die GSI gewährt Beiträge an die von ihr beauftragten Leistungserbringer.
 
@@ -447,12 +420,11 @@ Die GSI gewährt Beiträge an die von ihr beauftragten Leistungserbringer.
 
 860.2
 
-Art. 29
-Finanzierung der Pflegekosten
+Art. 29 Finanzierung der Pflegekosten
 1
 Die GSI vergütet den Leistungserbringern die nicht von den Krankenversicherern und den Leistungsempfängerinnen und Leistungsempfängern gedeckten
 Pflegekosten nach Artikel 25a des Bundesgesetzes vom 18. März 1994 über
-die Krankenversicherung (KVG)1).
+die Krankenversicherung (KVG)4).
 2
 
 Der Regierungsrat kann Pauschalen oder Normkosten festsetzen und regelt
@@ -461,8 +433,7 @@ durch Verordnung.
 
 3 Leistungsangebote der Gesundheitsförderung und Suchthilfe
 3.1 Leistungsangebote
-Art. 30
-Ziel
+Art. 30 Ziel
 1
 Die GSI und die Gemeinden sorgen für bedarfsgerechte Leistungsangebote
 der Gesundheitsförderung und der Suchthilfe.
@@ -481,15 +452,14 @@ Suchterkrankungen zu verhindern,
 abhängigen Menschen die notwendige Hilfe und Behandlung zu ermöglichen,
 die individuellen, sozialen und gesundheitlichen Auswirkungen des Suchtmittelmissbrauchs zu vermindern und negative Auswirkungen auf die Gesellschaft zu verringern.
 
-Art. 31
-Gesundheitsförderung
+Art. 31 Gesundheitsförderung
 1
 Die Leistungsangebote der Gesundheitsförderung umfassen insbesondere
 die folgenden Bereiche:
 a
 b
 
-1)
+4)
 
 Förderung der physischen und psychischen Gesundheit,
 Prävention übertragbarer und nichtübertragbarer Krankheiten.
@@ -500,8 +470,7 @@ SR 832.10
 
 10
 
-Art. 32
-Suchthilfe
+Art. 32 Suchthilfe
 1
 Die Leistungsangebote der Suchthilfe umfassen insbesondere die folgenden
 Bereiche:
@@ -521,8 +490,7 @@ Schadensminderung und Überlebenshilfe,
 Obdach und Wohnen,
 Arbeit.
 
-Art. 33
-Zuständigkeiten
+Art. 33 Zuständigkeiten
 1
 Die GSI stellt die erforderlichen Leistungsangebote nach Artikel 31 und 32 bereit.
 2
@@ -530,11 +498,10 @@ Die GSI stellt die erforderlichen Leistungsangebote nach Artikel 31 und 32 berei
 Die Gemeinden können Leistungsangebote nach Artikel 32 Absatz 1 Buchstaben e und f bereitstellen.
 
 3.2 Finanzierung
-Art. 34
-Fonds für Suchtprobleme
+Art. 34 Fonds für Suchtprobleme
 1
 Unter der Bezeichnung «Fonds für Suchtprobleme» besteht eine Spezialfinanzierung im Sinne von Artikel 14 des Gesetzes vom 26. März 2002 über die
-Steuerung von Finanzen und Leistungen (FLG)1).
+Steuerung von Finanzen und Leistungen (FLG)5).
 2
 
 Der Fonds, dem von Dritten weitere Mittel zugewiesen werden können, wird
@@ -544,17 +511,17 @@ b
 c
 d
 
-1)
-2)
-3)
-4)
+5)
+6)
+7)
+8)
 
 aus dem Anteil des Kantons am Reinertrag der Eidgenössischen Alkoholverwaltung nach der eidgenössischen Alkoholgesetzgebung,
 aus der Alkoholabgabe nach dem Gastgewerbegesetz vom 11. November
-1993 (GGG)2),
+1993 (GGG)6),
 aus der Spielbankenabgabe nach dem kantonalen Geldspielgesetz vom
-10. Juni 2020 (KGSG)3),
-aus der Spielsuchtabgabe nach dem Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019 (GSK)4).
+10. Juni 2020 (KGSG)7),
+aus der Spielsuchtabgabe nach dem Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019 (GSK)8).
 
 BSG 620.0
 BSG 935.11
@@ -573,12 +540,10 @@ Suchthilfe (Art. 32) verwendet.
 4
 
 Bei der Mittelvergabe sind das Fondsreglement und die spezifischen Zweckbindungen zu berücksichtigen.
-Art. 35
-Beiträge an Leistungserbringer
+Art. 35 Beiträge an Leistungserbringer
 1
 Die GSI oder die Gemeinden gewähren Beiträge an die von ihnen beauftragten Leistungserbringer.
-Art. 36
-Beiträge an Leistungsempfängerinnen und Leistungsempfänger
+Art. 36 Beiträge an Leistungsempfängerinnen und Leistungsempfänger
 1
 Die zuständige Stelle der GSI kann Beiträge an Personen gewähren für die
 Inanspruchnahme der Leistungsangebote nach den Artikeln 31 und 32, soweit
@@ -586,8 +551,7 @@ diese nicht mit Eigenleistungen, mit Leistungen Dritter oder mit Betriebsbeiträ
 
 4 Leistungsangebote der Familien-, Kinder- und Jugendförderung
 4.1 Leistungsangebote
-Art. 37
-Inhalt
+Art. 37 Inhalt
 1
 Die GSI und die Gemeinden sorgen für die erforderlichen Leistungsangebote
 der Familien-, Kinder- und Jugendförderung.
@@ -606,8 +570,7 @@ offene Kinder- und Jugendarbeit,
 Beratungs- und Informationsangebote für Kinder und Jugendliche mit Behinderungen sowie deren Familien,
 pädagogisch-therapeutische Massnahmen.
 
-Art. 38
-Zuständigkeiten
+Art. 38 Zuständigkeiten
 1
 Die GSI stellt die erforderlichen Leistungsangebote nach Artikel 37 Absatz 2
 bereit.
@@ -625,8 +588,7 @@ c bereitstellen.
 Sie können den Vollzug der Aufgaben der familienergänzenden Kinderbetreuung einschliesslich der damit verbundenen Verfügungskompetenz einer geeigneten Behörde oder Institution übertragen.
 
 4.2 Frühe Förderung
-Art. 39
-Ziel
+Art. 39 Ziel
 1
 Frühe Förderung bezweckt, die Ressourcen von Kindern und ihren Familien
 generell und besonders bei Risikokumulation präventiv zu stärken, damit sich
@@ -644,8 +606,7 @@ Angebote zur sozialen Integration,
 Beratungs- und Bildungsangebote für Eltern,
 Informations- und Vernetzungsangebote.
 
-Art. 40
-Vorschulische Sprachförderung
+Art. 40 Vorschulische Sprachförderung
 1
 Kinder, deren Sprachstand in der Unterrichtssprache an ihrem Wohnsitz für
 den Eintritt in die Volksschule bei zu erwartender Entwicklung nachweislich ungenügend ist, können bis zum Eintritt in den Kindergarten altersgerecht im Erwerb dieser Unterrichtssprache gefördert werden.
@@ -653,14 +614,12 @@ den Eintritt in die Volksschule bei zu erwartender Entwicklung nachweislich unge
 
 Die GSI und die Gemeinden fördern den vorschulischen Spracherwerb primär
 im Rahmen der familienergänzenden Kinderbetreuung.
-Art. 41
-Mütter- und Väterberatung
+Art. 41 Mütter- und Väterberatung
 1
 Die Mütter- und Väterberatung als Angebot der frühen Förderung nimmt Kontakt auf zu Eltern und Pflegeeltern von Kindern bis zum vollendeten fünften
 Lebensjahr und bietet ihnen dezentrale Beratung und Unterstützung an bei der
 Pflege, Ernährung, Gesundheit, Entwicklung und Erziehung.
-Art. 42
-Elternbildung
+Art. 42 Elternbildung
 1
 Elternbildung dient dem Ziel, den Eltern Wissen und Fähigkeiten zu vermitteln
 und Handlungsoptionen zu eröffnen, die sie zur Erfüllung ihrer Erziehungs- und
@@ -676,8 +635,7 @@ Unterstützt werden insbesondere niederschwellige Leistungsangebote für Eltern,
 
 4.3 Familienergänzende Kinderbetreuung
 4.3.1 Grundsätze
-Art. 43
-Ziel und Form
+Art. 43 Ziel und Form
 1
 Das Leistungsangebot der familienergänzenden Kinderbetreuung dient der
 Sicherstellung folgender Ziele:
@@ -698,8 +656,7 @@ Es ist primär auf Erziehungsberechtigte ausgerichtet, die zur Erreichung dieser
 
 Es wird in Form von Betreuungsgutscheinen erbracht.
 
-Art. 44
-Betreuungsgutscheine
+Art. 44 Betreuungsgutscheine
 1
 Betreuungsgutscheine sind eine geldwerte Leistung der Gemeinden an die
 Kosten der Erziehungsberechtigten für die Angebote familienergänzender Kinderbetreuung.
@@ -716,8 +673,7 @@ Vermögenssituation der Erziehungsberechtigten, der Familiengrösse sowie
 dem Bedarf.
 
 4.3.2 Gemeinden
-Art. 45
-Teilnahme am Gutscheinsystem
+Art. 45 Teilnahme am Gutscheinsystem
 1
 Die Gemeinden entscheiden darüber, ob sie am Gutscheinsystem teilnehmen.
 
@@ -729,8 +685,7 @@ Die Gemeinden entscheiden darüber, ob sie am Gutscheinsystem teilnehmen.
 
 Gemeinden, die am Gutscheinsystem teilnehmen, sind verpflichtet, die von
 der GSI bereitgestellte Webapplikation zu verwenden.
-Art. 46
-Zugänglichkeit
+Art. 46 Zugänglichkeit
 1
 Die Gemeinden können die Betreuungsgutscheine kontingentieren.
 2
@@ -739,8 +694,7 @@ Der Regierungsrat kann durch Verordnung festlegen, welche Prioritäten im
 Fall einer Kontingentierung zu beachten sind.
 
 4.3.3 Leistungsempfängerinnen und Leistungsempfänger
-Art. 47
-Bedarf an Betreuungsgutscheinen
+Art. 47 Bedarf an Betreuungsgutscheinen
 1
 Einen Bedarf an Betreuungsgutscheinen haben Erziehungsberechtigte, wenn
 a
@@ -755,8 +709,7 @@ längere Zeit ganz oder teilweise verunmöglichen.
 2
 Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er regelt insbesondere allfällige Zusatzleistungen für Kinder mit besonderen Bedürfnissen
 und die Berücksichtigung der wirtschaftlichen Verhältnisse.
-Art. 48
-Mitwirkungspflicht
+Art. 48 Mitwirkungspflicht
 1
 Die Erziehungsberechtigten als Leistungsempfängerinnen und Leistungsempfänger sind dazu verpflichtet,
 a
@@ -776,8 +729,7 @@ Verletzen sie ihre Mitwirkungspflichten, können die Leistungen vorübergehend o
 860.2
 
 4.3.4 Leistungserbringer
-Art. 49
-Zulassung
+Art. 49 Zulassung
 1
 Die zuständige Stelle der GSI erteilt Kindertagesstätten und Tagesfamilienorganisationen die Zulassung zur Entgegennahme von Betreuungsgutscheinen.
 2
@@ -791,13 +743,11 @@ Der Regierungsrat legt die weiteren Anforderungen, insbesondere die Qualitätsvo
 
 Die Zulassung erfolgt auf Gesuch hin. Sie wird kostenlos erteilt.
 
-Art. 50
-Einschränkung, Entzug und Erlöschen
+Art. 50 Einschränkung, Entzug und Erlöschen
 1
 Für Einschränkung, Entzug und Erlöschen der Zulassung sind Artikel 93 und
 94 sinngemäss anwendbar.
-Art. 51
-Pflichten
+Art. 51 Pflichten
 1
 Wer zur Entgegennahme von Betreuungsgutscheinen zugelassen ist, hat
 a
@@ -812,18 +762,15 @@ Betreuungspensum zu liefern,
 bei Bedarf mit involvierten Stellen zusammenzuarbeiten,
 die von der GSI bereitgestellte Webapplikation zu verwenden.
 
-Art. 52
-Pflichtverletzungen
+Art. 52 Pflichtverletzungen
 1
 Bei Pflichtverletzungen ist Artikel 103 sinngemäss anwendbar.
-Art. 53
-Veröffentlichung
+Art. 53 Veröffentlichung
 1
 Die zuständige Stelle der GSI veröffentlicht eine Liste der zugelassenen Leistungserbringer.
 
 4.3.5 Verfahren und Datenschutz
-Art. 54
-Verfahren
+Art. 54 Verfahren
 1
 Die Erziehungsberechtigten reichen bei der zuständigen Stelle ein Gesuch
 um Betreuungsgutscheine ein.
@@ -838,16 +785,14 @@ Die zuständige Stelle prüft das Gesuch und verfügt über die Gutscheinberecht
 3
 
 Die zuständige Stelle entrichtet den Gutscheinbetrag an den Leistungserbringer, bei dem das Kind betreut wird.
-Art. 55
-Rückerstattung
+Art. 55 Rückerstattung
 1
 Die Wohnsitzgemeinde fordert Beiträge, die aufgrund von unrichtigen Angaben oder Verschweigen von Tatsachen zu Unrecht an Erziehungsberechtigte
 gewährt oder an Leistungserbringer ausbezahlt wurden, mit Verzugszinsen zurück.
 2
 
 Unterlässt sie dies, kürzt die zuständige Stelle der GSI den dem Lastenausgleich anrechenbaren Betrag.
-Art. 56
-Datenbearbeitung
+Art. 56 Datenbearbeitung
 1
 Die für die Ausstellung der Betreuungsgutscheine zuständige Stelle ist berechtigt, die im Gesuch enthaltenen Daten einschliesslich besonders schützenswerter Personendaten zu bearbeiten.
 2
@@ -858,8 +803,7 @@ mit welcher der Betreuungsgutschein gewährt wird, einzusehen.
 
 Die Datenbearbeitung erfolgt in Anwendung der von der GSI bereitgestellten
 Webapplikation in einem elektronischen Abrufverfahren.
-Art. 57
-Steuerdaten
+Art. 57 Steuerdaten
 1
 Die für die Ausstellung der Betreuungsgutscheine zuständige Stelle ist mit
 dem Einverständnis der betroffenen Personen berechtigt, zur Feststellung der
@@ -900,23 +844,20 @@ verbundenen Verfügungskompetenz einer anderen geeigneten Behörde oder
 Stelle übertragen.
 
 4.7 Finanzierung
-Art. 61
-Beiträge an Leistungserbringer
+Art. 61 Beiträge an Leistungserbringer
 1
 Die GSI oder die Gemeinden gewähren Beiträge an die von ihnen beauftragten Leistungserbringer.
 2
 
 Die GSI kann Kindertagesstätten mit einer Zulassung nach Artikel 49 Absatz
 1 Beiträge zur Sicherstellung des beruflichen Nachwuchses ausrichten.
-Art. 62
-Beiträge an Leistungsempfängerinnen und Leistungsempfänger
+Art. 62 Beiträge an Leistungsempfängerinnen und Leistungsempfänger
 1
 Die zuständige Stelle der GSI kann Beiträge an Personen gewähren für die
 Inanspruchnahme der Leistungsangebote nach Artikel 37, soweit diese nicht
 mit Eigenleistungen, mit Leistungen Dritter oder mit Betriebsbeiträgen der GSI
 finanziert werden können.
-Art. 63
-Finanzierung der Betreuungsgutscheine
+Art. 63 Finanzierung der Betreuungsgutscheine
 1
 Die Gemeinden gewähren Beiträge an die Kosten der familienergänzenden
 Kinderbetreuung in Form von Betreuungsgutscheinen.
@@ -927,8 +868,7 @@ Kinderbetreuung in Form von Betreuungsgutscheinen.
 
 5 Leistungsangebote der beruflichen und sozialen Integration
 5.1 Leistungsangebote
-Art. 64
-Ziel
+Art. 64 Ziel
 1
 Die GSI und die Gemeinden sorgen für die erforderlichen Angebote zur beruflichen und sozialen Integration.
 2
@@ -936,8 +876,7 @@ Die GSI und die Gemeinden sorgen für die erforderlichen Angebote zur berufliche
 Diese Leistungsangebote bezwecken, die berufliche und soziale Integration
 von gegenüber der Arbeitslosenversicherung oder der Invalidenversicherung nicht oder nicht hinreichend anspruchsberechtigten, erwerbslosen Personen sowie von allen erwerbslosen Jugendlichen und jungen Erwachsenen zu
 fördern.
-Art. 65
-Inhalt
+Art. 65 Inhalt
 1
 Die Leistungsangebote der beruflichen und sozialen Integration umfassen insbesondere die folgenden Bereiche:
 a
@@ -952,19 +891,16 @@ Massnahmen zur Sicherung und Unterstützung der beruflichen Integration,
 Massnahmen zur Vorbereitung und Abklärung der beruflichen Integration,
 Massnahmen zur sozialen Integration.
 
-Art. 66
-Zusammenarbeit mit der Wirtschaft
+Art. 66 Zusammenarbeit mit der Wirtschaft
 1
 Die Leistungserbringer und die zuständigen Behörden arbeiten mit der
 Wirtschaft, den Gewerkschaften und den Verbänden zusammen.
-Art. 67
+Art. 67 Zuständigkeiten
 1
 Die GSI
 a
 b
 c
-
-Zuständigkeiten
 
 stellt die erforderlichen Angebote nach Artikel 65 bereit,
 sieht eine angemessene regionale Angebotsverteilung vor,
@@ -977,17 +913,14 @@ Die Gemeinden können ergänzende Angebote nach Artikel 65 bereitstellen.
 860.2
 
 5.2 Finanzierung
-Art. 68
-Beiträge an Leistungserbringer
+Art. 68 Beiträge an Leistungserbringer
 1
 Die GSI gewährt Beiträge an die von ihr beauftragten Leistungserbringer.
-Art. 69
-Beiträge an Gemeinden
+Art. 69 Beiträge an Gemeinden
 1
 Die GSI kann den Gemeinden, die auf eigene Kosten ergänzende Angebote
 bereitstellen, Beiträge an die Kosten dieser Angebote gewähren.
-Art. 70
-Beiträge an Sozialdienste und Fachstellen
+Art. 70 Beiträge an Sozialdienste und Fachstellen
 1
 Die GSI kann den Sozialdiensten und zuweisenden Fachstellen Beiträge
 gewähren für die Finanzierung der Teilnahme einer Leistungsempfängerin oder
@@ -995,8 +928,7 @@ eines Leistungsempfängers an einem Leistungsangebot nach Artikel 65.
 
 6 Weitere soziale Leistungsangebote
 6.1 Leistungsangebote
-Art. 71
-Ziel
+Art. 71 Ziel
 1
 Die GSI und die Gemeinden sorgen für die erforderlichen weiteren Angebote
 zur sozialen Integration.
@@ -1005,8 +937,7 @@ zur sozialen Integration.
 Diese dienen der sozialen Stabilisierung und der Aktivierung der persönlichen
 Ressourcen und damit der Förderung der Eigenverantwortung und eines
 selbstbestimmten Lebens.
-Art. 72
-Inhalt
+Art. 72 Inhalt
 1
 Die weiteren sozialen Leistungsangebote umfassen insbesondere die folgenden Bereiche:
 a
@@ -1031,17 +962,14 @@ Transporte zur sozialen Teilhabe von Menschen mit Mobilitätsbeeinträchtigung.
 
 20
 
-Art. 73
-Zuständigkeit
+Art. 73 Zuständigkeit
 1
 Die GSI stellt die erforderlichen Angebote nach Artikel 72 bereit.
 2
 
 Die Gemeinden können ergänzende Angebote bereitstellen.
 
-Art. 74
-
-Transporte zur sozialen Teilhabe von Menschen mit Mobilitätsbeeinträchtigung
+Art. 74 Transporte zur sozialen Teilhabe von Menschen mit Mobilitätsbeeinträchtigung
 1
 Die zuständige Stelle der GSI kann eine geeignete juristische Person mit der
 Erbringung folgender Leistungen beauftragen:
@@ -1062,12 +990,10 @@ Abrechnung der Fahrten.
 Die zuständige Stelle der GSI genehmigt die Kriterien nach Absatz 1 Buchstaben a und c.
 
 6.2 Finanzierung
-Art. 75
-Beiträge an Leistungserbringer
+Art. 75 Beiträge an Leistungserbringer
 1
 Die GSI gewährt Beiträge an die von ihr beauftragten Leistungserbringer.
-Art. 76
-Beiträge an Leistungsempfängerinnen und Leistungsempfänger
+Art. 76 Beiträge an Leistungsempfängerinnen und Leistungsempfänger
 1
 Die zuständige Stelle der GSI kann Beiträge an Personen gewähren für die
 Inanspruchnahme der Leistungsangebote nach Artikel 72, soweit diese nicht
@@ -1075,8 +1001,7 @@ mit Eigenleistungen, mit Leistungen Dritter oder mit Betriebsbeiträgen der GSI
 finanziert werden können.
 
 7 Besondere Massnahmen und Modellversuche
-Art. 77
-Besondere Massnahmen
+Art. 77 Besondere Massnahmen
 1
 Die GSI kann zur Erreichung des Zwecks und der Ziele dieses Gesetzes besondere Massnahmen treffen.
 2
@@ -1096,8 +1021,7 @@ d
 die Freiwilligenarbeit fördern und unterstützen,
 Studien und Evaluationen fördern.
 
-Art. 78
-Modellversuche
+Art. 78 Modellversuche
 1
 Die GSI kann Modellversuche durchführen oder im Rahmen der dafür bewilligten Ausgaben mit Beiträgen fördern und unterstützen, um neue oder veränderte Methoden, Konzepte, Regelungen, Formen oder Abläufe zu erproben
 a
@@ -1106,14 +1030,13 @@ b
 im Bereich der sozialen Leistungsangebote,
 in den Kooperationsfeldern des Geltungsbereichs dieses Gesetzes sowie
 den Geltungsbereichen des Gesundheitsgesetzes vom 2. Dezember 1984
-(GesG)1), des Spitalversorgungsgesetzes vom 13. Juni 2013 (SpVG) 2) und
-des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)3), soweit diese Modellversuche vor- und nachgelagerte
-Versorgungsbereiche betreffen.
+(GesG)9), des Spitalversorgungsgesetzes vom 13. Juni 2013 (SpVG) 10)
+und des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe
+(Sozialhilfegesetz, SHG)11), soweit diese Modellversuche vor- und nachgelagerte Versorgungsbereiche betreffen.
 2
 Sie fördert oder unterstützt insbesondere solche Projekte, die auf die Entwicklung und Umsetzung von integrierten Versorgungsmodellen, Systemdurchlässigkeit, innovativen Präventions- und Integrationsansätzen, Anreizsystemen
 und Abgeltungsformen ausgerichtet sind.
-Art. 79
-Grundsätze für Modellversuche
+Art. 79 Grundsätze für Modellversuche
 1
 Für die Modellversuche gelten folgende Grundsätze:
 a
@@ -1127,17 +1050,17 @@ Sie sind durch ein Controlling zu begleiten und müssen evaluiert werden.
 Die zuständige Stelle der GSI regelt die Modellversuche in Leistungsverträgen mit den Leistungserbringern oder mit geeigneten Organisationen.
 3
 
-Der Regierungsrat kann zur Durchführung von Modellversuchen Versuchsverordnungen nach Artikel 44 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG) 4) erlassen.
+Der Regierungsrat kann zur Durchführung von Modellversuchen Versuchsverordnungen nach Artikel 44 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)12) erlassen.
 
-1)
-2)
-3)
-4)
+9)
 
 BSG 811.01
 BSG 812.11
+11)
 BSG 860.1
+12)
 BSG 152.01
+10)
 
 860.2
 
@@ -1148,22 +1071,23 @@ BSG 152.01
 Art. 80
 1
 Die zuständige Stelle der GSI kann Massnahmen im Bereich der Aus- und
-Weiterbildung in nichtuniversitären Gesundheitsberufen ergreifen, wenn die Sicherstellung des beruflichen Nachwuchses in den Betrieben der Leistungserbringer nach Absatz 2 gefährdet ist.
+Weiterbildung in nichtuniversitären Gesundheits- und Sozialberufen ergreifen,
+wenn die Sicherstellung des beruflichen Nachwuchses in den Betrieben der
+Leistungserbringer nach Absatz 2 gefährdet ist. *
 2
 
 Die Bestimmungen über die Aus- und Weiterbildung gelten für folgende Leistungserbringer:
 a
-b
-
 Wohn- und Pflegeheime für Menschen mit Pflege- und Betreuungsbedarf,
+a1 * Wohnheime für Menschen mit Behinderungen,
+b
 Spitex-Organisationen.
 3
 Der Regierungsrat bezeichnet die nichtuniversitären Gesundheitsberufe durch
 Verordnung.
 
 8.2 Praktische Aus- und Weiterbildung
-Art. 81
-Pflicht
+Art. 81 Pflicht
 1
 Die Leistungserbringer beteiligen sich an der praktischen Aus- und Weiterbildung in den vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen, indem sie ihre Aus- und Weiterbildungsplätze für im Kanton gelegene
 schulische Bildungsanbieter bereitstellen.
@@ -1171,8 +1095,7 @@ schulische Bildungsanbieter bereitstellen.
 
 Wenn im Kanton Anbieter für einzelne Berufe fehlen oder nicht in der entsprechenden Amtssprache vorhanden sind, können die Leistungserbringer Plätze
 für ausserhalb des Kantons Bern gelegene Bildungsanbieter bereitstellen.
-Art. 82
-Ausbildungskonzept
+Art. 82 Ausbildungskonzept
 1
 Jeder Leistungserbringer erstellt ein Ausbildungskonzept.
 2
@@ -1180,18 +1103,17 @@ Jeder Leistungserbringer erstellt ein Ausbildungskonzept.
 Das Ausbildungskonzept beschreibt die betrieblichen Voraussetzungen sowie
 die Ziele und Schwerpunkte der praktischen Aus- und Weiterbildung in den
 vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen.
-Art. 83
-Aus- und Weiterbildungsleistung
-1
-Die zuständige Stelle der GSI legt gegenüber jedem Leistungserbringer die in
-einem Rechnungsjahr zu erbringende Aus- und Weiterbildungsleistung fest.
-Sie stützt sich dabei auf die kantonale Versorgungsplanung und die kantonalen
-Vorgaben zum Ausbildungspotenzial.
 
 23
 
 860.2
 
+Art. 83 Aus- und Weiterbildungsleistung
+1
+Die zuständige Stelle der GSI legt gegenüber jedem Leistungserbringer die in
+einem Rechnungsjahr zu erbringende Aus- und Weiterbildungsleistung fest.
+Sie stützt sich dabei auf die kantonale Versorgungsplanung und die kantonalen
+Vorgaben zum Ausbildungspotenzial.
 2
 
 Die kantonalen Vorgaben zur Berechnung des Ausbildungspotenzials des
@@ -1211,8 +1133,7 @@ Betrieb erbringen oder einen im Kanton Bern gelegenen Leistungserbringer damit b
 
 Der Regierungsrat regelt die Gewichtung für jede Aus- und Weiterbildung
 durch Verordnung und macht Vorgaben zum Ausbildungspotenzial der Leistungserbringer.
-Art. 84
-Abgeltung
+Art. 84 Abgeltung
 1
 Der Leistungserbringer meldet der zuständigen Stelle der GSI am Ende des
 Rechnungsjahres für jeden nichtuniversitären Gesundheitsberuf die Aus- und
@@ -1230,8 +1151,12 @@ Rechnungsjahres auf der Grundlage der festgelegten Aus- und Weiterbildungsleistu
 
 Der Regierungsrat regelt die Einzelheiten zur Entrichtung der Abgeltung
 durch Verordnung.
-Art. 85
-Ausgleichszahlung
+
+860.2
+
+24
+
+Art. 85 Ausgleichszahlung
 1
 Liegt die erbrachte Aus- und Weiterbildungsleistung des Leistungserbringers
 unter der festgelegten Aus- und Weiterbildungsleistung, hat der Leistungserbringer eine Ausgleichszahlung zu leisten.
@@ -1240,15 +1165,9 @@ unter der festgelegten Aus- und Weiterbildungsleistung, hat der Leistungserbring
 Die Höhe der Ausgleichszahlung entspricht höchstens dem Betrag, der sich
 aus der Multiplikation folgender Faktoren ergibt:
 a
-
-Abgeltung für die festgelegte Aus- und Weiterbildungsleistung,
-
-860.2
-
-24
-
 b
 
+Abgeltung für die festgelegte Aus- und Weiterbildungsleistung,
 dreifache prozentuale Differenz zwischen festgelegter und im Rechnungsjahr erbrachter Aus- und Weiterbildungsleistung.
 3
 Die Pflicht zur Ausgleichszahlung besteht erst, wenn ein Toleranzwert überschritten ist.
@@ -1262,8 +1181,7 @@ kein Verschulden trifft.
 Der Regierungsrat regelt die Einzelheiten zur Ausgleichszahlung und insbesondere die Höhe des Toleranzwerts durch Verordnung.
 
 8.3 Theoretische Aus- und Weiterbildung
-Art. 86
-Zweck und Berichterstattung
+Art. 86 Zweck und Berichterstattung
 1
 Zur Sicherung des beruflichen Nachwuchses in den nichtuniversitären Gesundheitsberufen kann die zuständige Stelle der GSI den im Kanton gelegenen
 Leistungserbringern Beiträge für die theoretische Aus- und Weiterbildung ihres
@@ -1272,14 +1190,12 @@ Personals gewähren.
 
 Sie erstattet dem Regierungsrat jährlich Bericht und gibt darin insbesondere
 Auskunft über die Höhe der gewährten Beiträge.
-Art. 87
-Voraussetzungen
+Art. 87 Voraussetzungen
 1
 Beiträge können für eine Aus- oder Weiterbildung von Personal des Leistungserbringers gewährt werden, wenn es sich um einen vom Regierungsrat
 bezeichneten nichtuniversitären Gesundheitsberuf mit einem in der kantonalen
 Versorgungsplanung ausgewiesenen Bedarf handelt.
-Art. 88
-Höhe der Beiträge
+Art. 88 Höhe der Beiträge
 1
 Die Beiträge decken die Kosten, welche die Institutionen für die Durchführung
 ihrer Aus- und Weiterbildung dem Leistungserbringer oder der beim Leistungserbringer angestellten Person in Rechnung stellen.
@@ -1290,8 +1206,7 @@ ihrer Aus- und Weiterbildung dem Leistungserbringer oder der beim Leistungserbri
 
 9 Bewilligung und Aufsicht bei Heimen und Spitex-Organisationen
 9.1 Betriebsbewilligung
-Art. 89
-Bewilligungspflicht
+Art. 89 Bewilligungspflicht
 1
 Einer Betriebsbewilligung bedürfen
 a
@@ -1304,8 +1219,7 @@ Spitex-Organisationen.
 Der Regierungsrat legt durch Verordnung fest, welche Einrichtungen nicht als
 Heim bewilligt werden, weil aufgrund der erbrachten Unterstützungsleistungen
 keine besondere Schutzbedürftigkeit besteht.
-Art. 90
-Voraussetzungen für Heime
+Art. 90 Voraussetzungen für Heime
 1
 Die Betriebsbewilligung zur Führung eines Heims wird einer juristischen Person erteilt, die nachweist, dass
 a
@@ -1325,8 +1239,7 @@ Die Betriebsbewilligung zur Unterkunft und Unterstützung in privaten Haushalten
 3
 
 Bei Pflegeheimen muss überdies nachgewiesen werden, dass die für den Bereich Pflege verantwortliche Fachperson über eine Berufsausübungsbewilligung verfügt.
-Art. 91
-Voraussetzungen für Spitex-Organisationen
+Art. 91 Voraussetzungen für Spitex-Organisationen
 1
 Die Betriebsbewilligung zur Führung einer Spitex-Organisation wird einer juristischen Person erteilt, die nachweist, dass
 a
@@ -1351,8 +1264,7 @@ das spezifische Betriebsrisiko durch eine Betriebshaftpflichtversicherung
 hinreichend abgedeckt ist,
 die für den Bereich Pflege verantwortliche Fachperson über eine Berufsausübungsbewilligung verfügt.
 
-Art. 92
-Zuständigkeit
+Art. 92 Zuständigkeit
 1
 Die zuständige Stelle der GSI erteilt die Betriebsbewilligung für Heime und für
 Spitex-Organisationen.
@@ -1361,8 +1273,7 @@ Spitex-Organisationen.
 Der Regierungsrat kann die Zuständigkeit für die Erteilung von Betriebsbewilligungen zur Unterkunft und Unterstützung in privaten Haushalten durch Verordnung den Standortgemeinden übertragen.
 
 9.2 Einschränkung, Entzug und Erlöschen der Betriebsbewilligung
-Art. 93
-Einschränkung der Betriebsbewilligung
+Art. 93 Einschränkung der Betriebsbewilligung
 1
 Die Betriebsbewilligung kann befristet oder unter Bedingungen erteilt sowie
 mit Auflagen verbunden werden.
@@ -1370,8 +1281,7 @@ mit Auflagen verbunden werden.
 
 Die beabsichtigte Tätigkeit kann auch nur teilweise bewilligt werden.
 
-Art. 94
-Entzug und Erlöschen der Betriebsbewilligung
+Art. 94 Entzug und Erlöschen der Betriebsbewilligung
 1
 Die für die Bewilligung und Aufsicht zuständige Stelle entzieht eine Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt sind oder Tatsachen festgestellt werden, aufgrund derer sie hätte verweigert werden müssen.
 2
@@ -1379,8 +1289,7 @@ Die für die Bewilligung und Aufsicht zuständige Stelle entzieht eine Betriebsb
 Die Betriebsbewilligung erlischt mit der Aufgabe der Leistungserbringung.
 
 9.3 Pflichten der Inhaberinnen und Inhaber einer Betriebsbewilligung
-Art. 95
-Betriebliche Pflichten
+Art. 95 Betriebliche Pflichten
 1
 Wer ein Heim oder eine Spitex-Organisation führt, hat
 a
@@ -1411,8 +1320,7 @@ b
 die operative Leitung ihre Aufgaben wahrnimmt.
 4
 Für private Haushalte gelten die betrieblichen Pflichten sinngemäss.
-Art. 96
-Betriebliche Pflichten von Heimen
+Art. 96 Betriebliche Pflichten von Heimen
 1
 Heime haben zusätzlich zu den Bestimmungen von Artikel 95
 a
@@ -1426,8 +1334,7 @@ die Leistungsempfängerinnen und Leistungsempfänger sowie ihre Angehörigen üb
 2
 Der Regierungsrat kann durch Verordnung Mindestanforderungen für die Verträge zwischen den Leistungsempfängerinnen und Leistungsempfängern und
 dem Heim festlegen.
-Art. 97
-Rechnungslegung und Kostenrechnung
+Art. 97 Rechnungslegung und Kostenrechnung
 1
 Wer ein Heim oder eine Spitex-Organisation führt, hat
 a
@@ -1437,8 +1344,7 @@ b
 den vom Regierungsrat bestimmten Kostenrechnungsstandard anzuwenden.
 2
 Wer ein Heim führt, hat überdies der zuständigen Stelle der GSI den Investitionskostenanteil der Abgeltung abzüglich der Anlagenutzungskosten zur Kenntnis zu bringen sowie dessen Verwendung auszuweisen.
-Art. 98
-Meldepflichten
+Art. 98 Meldepflichten
 1
 Wer für sein Leistungsangebot einer Bewilligungspflicht unterliegt, meldet der
 zuständigen Aufsichtsbehörde
@@ -1457,8 +1363,7 @@ unverzüglich andere wesentliche Änderungen betreffend die Bewilligungsvorausse
 von übertragenen öffentlichen Aufgaben beeinträchtigen könnten.
 2
 Der Regierungsrat kann weitere Meldepflichten durch Verordnung festlegen.
-Art. 99
-Aufnahmepflicht für Heime in Ausnahmefällen
+Art. 99 Aufnahmepflicht für Heime in Ausnahmefällen
 1
 In Ausnahmefällen kann die zuständige Stelle der GSI geeignete Heime
 durch Verfügung zur Aufnahme einer bestimmten Person verpflichten.
@@ -1486,8 +1391,7 @@ Kosten auf deren Gesuch hin.
 Widersetzt sich das verpflichtete Heim der verfügten Aufnahme, kann die zuständige Stelle der GSI Massnahmen gemäss Artikel 103 anordnen.
 
 9.4 Aufsicht
-Art. 100
-Zuständigkeit
+Art. 100 Zuständigkeit
 1
 Wer für sein Leistungsangebot einer kantonalen Bewilligungspflicht unterliegt,
 ist der Aufsicht der zuständigen Stelle der GSI unterstellt.
@@ -1505,13 +1409,11 @@ Kontrollen durchführen.
 
 860.2
 
-Art. 101
-Übertragung von Aufsichtsaufgaben an Dritte
+Art. 101 Übertragung von Aufsichtsaufgaben an Dritte
 1
 Die zuständige Aufsichtsbehörde kann Dritte beauftragen, bei den Leistungserbringern Kontrollen im Rahmen der Aufsicht durchzuführen und ihr Bericht zu
 erstatten.
-Art. 102
-Mitwirkungspflichten
+Art. 102 Mitwirkungspflichten
 1
 Die Leistungserbringer erteilen der zuständigen Aufsichtsbehörde Auskünfte
 und gewähren ihr Einsicht in Akten, wenn nötig auch in besonders schützenswerte Personendaten.
@@ -1523,9 +1425,7 @@ erforderlich ist.
 
 Ihre Organe und Hilfspersonen können sich gegenüber der zuständigen Aufsichtsbehörde nicht auf gesetzliche oder vertragliche Geheimhaltungspflichten
 berufen.
-Art. 103
-
-Massnahmen gegen Inhaberinnen und Inhaber einer Betriebsbewilligung
+Art. 103 Massnahmen gegen Inhaberinnen und Inhaber einer Betriebsbewilligung
 1
 Bei Verletzung betrieblicher Pflichten, Missachtung von Auflagen oder Bedingungen oder Verstoss gegen die Vorschriften dieses Gesetzes oder dessen
 Ausführungserlasse können gegen die Inhaberin oder den Inhaber einer
@@ -1538,18 +1438,15 @@ Verwarnung,
 Busse bis zu 50'000 Franken,
 Entzug der Bewilligung.
 2
-Die Bewilligung kann ganz oder teilweise, auf bestimmte oder auf unbestimmte Zeit entzogen, an Bedingungen geknüpft, mit Auflagen verbunden oder in
-eine befristete Bewilligung umgewandelt werden.
-Art. 104
-Verjährung
+Die Bewilligung kann ganz oder teilweise, auf bestimmte oder auf unbestimmte Zeit entzogen, an Bedingungen geknüpft, mit Auflagen verbunden oder in eine befristete Bewilligung umgewandelt werden.
+Art. 104 Verjährung
 1
 Die administrative Verfolgung verjährt nach Ablauf von zwei Jahren, nachdem
 die zuständige Aufsichtsbehörde vom beanstandeten Vorfall Kenntnis erhalten
 hat.
 2
 
-Die Frist wird durch jede Untersuchungs- und Prozesshandlung über den beanstandeten Vorfall unterbrochen, welche die zuständige Aufsichtsbehörde,
-eine Strafverfolgungsbehörde oder ein Gericht vornimmt.
+Die Frist wird durch jede Untersuchungs- und Prozesshandlung über den beanstandeten Vorfall unterbrochen, welche die zuständige Aufsichtsbehörde, eine Strafverfolgungsbehörde oder ein Gericht vornimmt.
 
 860.2
 
@@ -1559,12 +1456,10 @@ eine Strafverfolgungsbehörde oder ein Gericht vornimmt.
 
 Die administrative Verfolgung verjährt in jedem Fall nach Ablauf von zehn
 Jahren nach dem beanstandeten Vorfall.
-Art. 105
-Amtshilfe
+Art. 105 Amtshilfe
 1
 Die Gerichts- und Verwaltungsbehörden melden der zuständigen Aufsichtsbehörde unverzüglich Vorfälle, die auf eine Verletzung betrieblicher Pflichten hindeuten.
-Art. 106
-Ausführungsbestimmungen
+Art. 106 Ausführungsbestimmungen
 1
 Der Regierungsrat erlässt durch Verordnung nähere Vorschriften über
 a
@@ -1579,8 +1474,7 @@ Er erlässt überdies Kriterien für eine risikobasierte Kontrolle der betriebli
 Pflichten.
 
 10 Bewilligung und Aufsicht bei Tagesbetreuung
-Art. 107
-Bewilligung und Aufsicht bei Kindertagesstätten
+Art. 107 Bewilligung und Aufsicht bei Kindertagesstätten
 1
 Der Betrieb von Kindertagesstätten bedarf einer Bewilligung und untersteht
 der Aufsicht der zuständigen Stelle der GSI.
@@ -1590,8 +1484,7 @@ Für die Bewilligung und Aufsicht gelten die Bestimmungen der eidgenössischen P
 3
 
 Der Regierungsrat legt durch Verordnung weitere Bewilligungsvoraussetzungen sowie Vorgaben zur Qualität fest.
-Art. 108
-Bewilligung und Aufsicht bei Tagesfamilienorganisationen
+Art. 108 Bewilligung und Aufsicht bei Tagesfamilienorganisationen
 1
 Tagesfamilienorganisationen (TFO) bedürfen einer Bewilligung und unterstehen der Aufsicht der zuständigen Stelle der GSI.
 2
@@ -1603,8 +1496,7 @@ TFO
 vermitteln die regelmässige Betreuung von Kindern in den bei ihnen angestellten Tagesfamilien,
 beaufsichtigen die bei ihnen angestellten Tagesfamilien.
 
-Art. 109
-Aufsicht über Tagesfamilien
+Art. 109 Aufsicht über Tagesfamilien
 1
 Die bewilligten TFO beaufsichtigen die bei ihnen angestellten Tagesfamilien.
 
@@ -1615,15 +1507,13 @@ Die bewilligten TFO beaufsichtigen die bei ihnen angestellten Tagesfamilien.
 2
 
 Die GSI führt die Aufsicht über die übrigen Tagesfamilien. Sie erhebt eine Gebühr dafür.
-Art. 110
-Übertragung von Aufsichtsaufgaben an Dritte
+Art. 110 Übertragung von Aufsichtsaufgaben an Dritte
 1
 Die zuständige Aufsichtsbehörde kann Dritte beauftragen, Kontrollen im Rahmen der Aufsicht durchzuführen und ihr Bericht zu erstatten.
 
 11 Datenschutz
 11.1 Datenbearbeitung
-Art. 111
-Anwendbares Recht und besonders schützenswerte Daten
+Art. 111 Anwendbares Recht und besonders schützenswerte Daten
 1
 Für den Vollzug dieses Gesetzes ist die kantonale Datenschutzgesetzgebung
 massgebend.
@@ -1646,8 +1536,7 @@ der sozialen Hilfe,
 Angaben zum Haushalt,
 Angaben zur Gesundheit.
 
-Art. 112
-Auskunftspflicht
+Art. 112 Auskunftspflicht
 1
 Soweit die Informationen zur Abklärung der finanziellen Verhältnisse von
 Leistungsempfängerinnen und Leistungsempfängern nach diesem Gesetz notwendig sind und keine besonderen Vorschriften des Bundesrechts entgegenstehen, sind die Steuerbehörden gegenüber den mit dem Vollzug dieses Gesetzes betrauten Stellen zur Erteilung von Auskünften verpflichtet.
@@ -1656,12 +1545,11 @@ Leistungsempfängerinnen und Leistungsempfängern nach diesem Gesetz notwendig s
 
 32
 
-Art. 113
-Anzeigepflichten und -rechte
+Art. 113 Anzeigepflichten und -rechte
 1
 Die Mitteilungspflichten nach Artikel 48 Absatz 1 des Einführungsgesetzes
 vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
-Jugendstrafprozessordnung (EG ZSJ)1) entfallen, wenn
+Jugendstrafprozessordnung (EG ZSJ)13) entfallen, wenn
 a
 b
 
@@ -1673,8 +1561,7 @@ Kind des Opfers stammen oder
 das Opfer Ehegattin oder Ehegatte, eingetragene Partnerin oder eingetragener Partner oder Lebenspartnerin oder Lebenspartner, Elternteil, Geschwister oder Kind der vermuteten Täterschaft ist.
 
 11.2 Datenlieferung
-Art. 114
-Leistungserbringer und Gemeinden
+Art. 114 Leistungserbringer und Gemeinden
 1
 Die Leistungserbringer liefern der zuständigen Stelle der GSI innert angesetzter Frist alle Daten, die erforderlich sind für
 a
@@ -1704,7 +1591,7 @@ nach Absatz 1 Buchstaben a bis f, die nicht von den Leistungserbringern zu liefe
 Die Daten über die Leistungsempfängerinnen und Leistungsempfänger sowie
 Personaldaten sind in anonymisierter Form zu liefern.
 
-1)
+13)
 
 BSG 271.1
 
@@ -1712,8 +1599,7 @@ BSG 271.1
 
 860.2
 
-Art. 115
-Leistungsempfängerinnen und Leistungsempfänger
+Art. 115 Leistungsempfängerinnen und Leistungsempfänger
 1
 Die zuständige Stelle der GSI erhebt bei den Leistungsempfängerinnen und
 Leistungsempfängern Daten und bearbeitet diese, um
@@ -1725,12 +1611,10 @@ die Bedarfsgerechtigkeit der erbrachten Leistungen im Versorgungssystem zu über
 die Finanzierung zu berechnen und zu überprüfen,
 das Angebot und die Kosten zu planen und zu steuern.
 
-Art. 116
-Nähere Bestimmungen
+Art. 116 Nähere Bestimmungen
 1
 Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann insbesondere die Art und den Umfang der Daten sowie den Zeitpunkt der Datenlieferung regeln.
-Art. 117
-Sanktion
+Art. 117 Sanktion
 1
 Liefert ein Leistungserbringer die Daten nicht oder nicht nach den Vorgaben
 des Regierungsrates, erhebt die zuständige Stelle der GSI nach erfolgloser
@@ -1773,16 +1657,14 @@ dass die einzelnen Leistungserbringer ersichtlich sind.
 
 12 Lastenausgleich
 12.1 Lastenausgleichsberechtigter Aufwand
-Art. 119
-Aufwendungen des Kantons
+Art. 119 Aufwendungen des Kantons
 1
 Die Aufwendungen des Kantons für die Finanzierung von sozialen Leistungsangeboten und besonderen Massnahmen, mit Ausnahme der Aufwendungen
 für erwachsene Menschen mit Betreuungs- und Pflegebedarf und für Transporte zur sozialen Teilhabe, werden dem Lastenausgleich Soziales zugeführt.
 2
 
 Der Regierungsrat erlässt durch Verordnung nähere Vorschriften über die anrechenbaren Aufwendungen.
-Art. 120
-Aufwendungen der Gemeinden
+Art. 120 Aufwendungen der Gemeinden
 1
 Die folgenden Aufwendungen der Gemeinden, soweit sie gemäss den gesetzlichen Vorschriften gewährt worden sind, werden dem Lastenausgleich Soziales zugeführt:
 a
@@ -1803,8 +1685,7 @@ Lastenausgleichsberechtigung des Aufwands der Gemeinden.
 Er regelt insbesondere die vom Aufwand in Abzug zu bringenden Einnahmen.
 
 12.2 Verfahren
-Art. 121
-Datenlieferung der Gemeinden
+Art. 121 Datenlieferung der Gemeinden
 1
 Die Gemeinden sind verpflichtet, der zuständigen Stelle der GSI regelmässig
 die erforderlichen Daten zur Verfügung zu stellen, damit die dem Lastenausgleich nach der Sozialhilfegesetzgebung zugeführten Aufwendungen der
@@ -1814,8 +1695,7 @@ Gemeinden überprüft werden können.
 
 860.2
 
-Art. 122
-Sanktionen
+Art. 122 Sanktionen
 1
 Wenn die Gemeinde der zuständigen Stelle der GSI für die Erstellung der
 Lastenausgleichsabrechnung unvollständige oder falsche Angaben macht oder
@@ -1830,8 +1710,7 @@ fällige Zahlungen zurückbehalten, bis die ergänzten oder korrigierten Daten g
 Die Regierungsstatthalterin oder der Regierungsstatthalter ergreift die erforderlichen aufsichtsrechtlichen Massnahmen.
 
 13 Strafbestimmungen
-Art. 123
-Unrechtmässige Leistungen
+Art. 123 Unrechtmässige Leistungen
 1
 Wer Leistungen oder Beiträge des Kantons oder der Gemeinden durch
 falsche oder unvollständige Angaben oder durch Verschweigen von Tatsachen
@@ -1840,20 +1719,17 @@ erwirkt, wird mit Busse bestraft.
 
 Fahrlässiges Handeln ist nicht strafbar.
 
-Art. 124
-Falsche Angaben bei Betriebsbewilligungen
+Art. 124 Falsche Angaben bei Betriebsbewilligungen
 1
 Wer in der Absicht, eine Betriebsbewilligung zu erwirken oder ihre Einschränkung oder ihren Entzug zu verhindern, wissentlich falsche Angaben über wesentliche Tatsachen macht oder solche Tatsachen verheimlicht, wird mit Busse
 bis 100'000 Franken bestraft.
-Art. 125
-Handeln als Leistungserbringer ohne Bewilligung
+Art. 125 Handeln als Leistungserbringer ohne Bewilligung
 1
 Handelt ein Leistungserbringer ohne Bewilligung der zuständigen Behörde,
 aufgrund einer unrechtmässig erwirkten Bewilligung oder in Überschreitung der
 ihm erteilten Bewilligung, werden die verantwortlichen Personen mit Busse bis
 100'000 Franken bestraft.
-Art. 126
-Verletzung anderer Pflichten aus diesem Gesetz
+Art. 126 Verletzung anderer Pflichten aus diesem Gesetz
 1
 Verletzt ein Leistungserbringer andere ihm in diesem Gesetz auferlegte
 Pflichten, werden die verantwortlichen Personen mit Busse bis 60'000 Franken
@@ -1863,8 +1739,7 @@ und im Wiederholungsfall mit Busse bis zu 100'000 Franken bestraft.
 
 36
 
-Art. 127
-Widerhandlung in Betrieben
+Art. 127 Widerhandlung in Betrieben
 1
 Ist die strafbare Handlung im Betrieb einer juristischen Person oder einer
 Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch für Bussen, Gebühren und Kosten.
@@ -1876,12 +1751,11 @@ Im Strafverfahren stehen ihr die Rechte einer Partei zu.
 Art. 128
 1
 Das Verfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai
-1989 über die Verwaltungsrechtspflege (VRPG) 1), soweit dieses Gesetz nichts
+1989 über die Verwaltungsrechtspflege (VRPG)14), soweit dieses Gesetz nichts
 anderes vorsieht.
 
 15 Ausgabenbewilligungen
-Art. 129
-Rahmenkredit
+Art. 129 Rahmenkredit
 1
 Der Grosse Rat beschliesst in der Regel alle vier Jahre einen Rahmenkredit
 zur Finanzierung der Leistungsangebote für Menschen mit Betreuungs- und
@@ -1902,8 +1776,7 @@ Leistungsangebote der beruflichen und sozialen Integration,
 weitere soziale Leistungsangebote.
 3
 Die GSI beschliesst über die Verwendung des Rahmenkredits.
-Art. 130
-Weitere Ausgabenbewilligungen
+Art. 130 Weitere Ausgabenbewilligungen
 1
 Die GSI bewilligt die Ausgaben für
 a
@@ -1917,7 +1790,7 @@ die Restfinanzierung Pflege.
 Die Ausgaben für Investitionsbeiträge, Darlehen und Bürgschaften werden
 vom Regierungsrat bewilligt. Er kann diese Befugnis durch Verordnung ganz
 oder teilweise der GSI übertragen.
-1)
+14)
 
 BSG 155.21
 
@@ -1937,7 +1810,7 @@ Art. 131
 Der Regierungsrat erlässt die für den Vollzug erforderlichen Ausführungsbestimmungen.
 2
 
-Er kann seine Regelungsbefugnisse unter Beachtung der Delegationsvoraussetzungen von Artikel 43 Absatz 1 OrG ganz oder teilweise der GSI übertra gen.
+Er kann seine Regelungsbefugnisse unter Beachtung der Delegationsvoraussetzungen von Artikel 43 Absatz 1 OrG ganz oder teilweise der GSI übertragen.
 
 17 Übergangsbestimmungen
 17.1 Rückerstattung
@@ -1948,8 +1821,7 @@ Abschnitt 4 SHG ausgerichtet wurden.
 
 17.2 Kinder und Jugendliche mit besonderem Pflege-, Betreuungs- oder
 Bildungsbedarf
-Art. 133
-Leistungsangebote
+Art. 133 Leistungsangebote
 1
 Die zuständigen Stellen der GSI stellen die erforderlichen Leistungsangebote
 für Kinder und Jugendliche mit besonderem Pflege-, Betreuungs- oder Bildungsbedarf bereit, bis die Gesetzgebung über die Leistungen für Kinder mit
@@ -1973,8 +1845,7 @@ Die Bereitstellung der Angebote erfolgt in Koordination mit Angeboten anderer Di
 
 38
 
-Art. 134
-Finanzierung
+Art. 134 Finanzierung
 1
 Die zuständige Stelle der GSI gewährt Beiträge an die Leistungserbringer, die
 in ihrem Auftrag Leistungen nach Artikel 133 erbringen.
@@ -1991,8 +1862,7 @@ teilweise der GSI übertragen.
 
 Die Beiträge unterliegen im Rahmen der Bestimmungen dieses Gesetzes
 dem Lastenausgleich.
-Art. 135
-Bewilligung und Aufsicht
+Art. 135 Bewilligung und Aufsicht
 1
 Kinder- und Jugendheime sowie Sonderschulen werden von den zuständigen
 Stellen der GSI bewilligt und beaufsichtigt, bis die Gesetzgebung über die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf und das revidierte
@@ -2011,8 +1881,7 @@ zuständigen Stelle der GSI noch bis zum Ende des Schuljahres fortsetzen, in
 dem die Gesetzgebung über die Leistungen für Kinder mit besonderem Förderund Schutzbedarf in Kraft tritt.
 
 17.4 Bewilligungen
-Art. 137
-Betriebsbewilligung für Heime und Spitex-Organisationen
+Art. 137 Betriebsbewilligung für Heime und Spitex-Organisationen
 1
 Nach bisherigem Recht erteilte Betriebsbewilligungen bleiben gültig.
 
@@ -2025,8 +1894,7 @@ Nach bisherigem Recht erteilte Betriebsbewilligungen bleiben gültig.
 Aufgrund des bisherigen Rechts bewilligte Heime und Spitex-Organisationen
 müssen spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes über eine
 von der operativen Ebene unabhängige juristische Person als Trägerschaft verfügen.
-Art. 138
-Betriebsbewilligung für Kindertagesstätten
+Art. 138 Betriebsbewilligung für Kindertagesstätten
 1
 Kindertagesstätten müssen spätestens zwei Jahre nach Inkrafttreten dieses
 Gesetzes über eine Bewilligung nach diesem Gesetz verfügen.
@@ -2041,8 +1909,7 @@ zuständige Stelle der GSI beaufsichtigt wurden, unterstehen bis dahin der Aufsi
 
 Der Regierungsrat legt fest, ab welchem Zeitpunkt die Zuständigkeit für die
 Aufsicht der übrigen Kindertagesstätten von der Direktion für Inneres und Justiz zur zuständigen Stelle der GSI wechselt.
-Art. 139
-Bewilligung und Aufsicht bei TFO und Tagesfamilien
+Art. 139 Bewilligung und Aufsicht bei TFO und Tagesfamilien
 1
 Die Bestimmungen zur Bewilligung und Aufsicht über TFO sowie zur Aufsicht
 über Tagesfamilien gelten ab zwei Jahren nach Inkrafttreten dieses Gesetzes.
@@ -2050,8 +1917,7 @@ Die Bestimmungen zur Bewilligung und Aufsicht über TFO sowie zur Aufsicht
 
 Bis dahin gelten die Bestimmungen von Artikel 140 und 141.
 
-Art. 140
-Aufsicht über Tagesfamilien
+Art. 140 Aufsicht über Tagesfamilien
 1
 Die kantonalen Kindes- und Erwachsenenschutzbehörden führen die Aufsicht
 über die in ihrem Zuständigkeitsgebiet wohnhaften Tageseltern.
@@ -2065,8 +1931,7 @@ b
 Tageseltern, die einer Burgergemeinde angehören, für welche die Kindesund Erwachsenenschutzbehörde zuständig ist,
 Tageselterndienste, die von einer solchen Burgergemeinde betrieben werden oder in ihrem Auftrag tätig sind.
 
-Art. 141
-Aufsicht über Tagesfamilien durch Private
+Art. 141 Aufsicht über Tagesfamilien durch Private
 1
 Für die dauerhafte Aufgabenübertragung an Private im Bereich der Aufsicht
 über Tagesfamilien ist ein Leistungsvertrag abzuschliessen.
@@ -2080,16 +1945,14 @@ Für die dauerhafte Aufgabenübertragung an Private im Bereich der Aufsicht
 Dieser bedarf der Zustimmung durch die Geschäftsleitung der Kindes- und
 Erwachsenenschutzbehörden und ist der zuständigen Stelle der Direktion für
 Inneres und Justiz zur Kenntnis zu bringen.
-Art. 142
-Bestehende Ermächtigungen und Leistungsverträge
+Art. 142 Bestehende Ermächtigungen und Leistungsverträge
 1
 Ermächtigungen und Leistungsverträge, die gestützt auf Artikel 60 Absatz 2
 SHG verfügt oder abgeschlossen wurden, behalten nach Inkrafttreten dieses
 Gesetzes ihre Gültigkeit bis nach Ablauf ihrer verfügten oder vertraglich vereinbarten Dauer.
 
 18 Schlussbestimmungen
-Art. 143
-Änderung von Erlassen
+Art. 143 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 a
@@ -2102,50 +1965,49 @@ g
 h
 i
 k
-1)
+15)
 
-Gesetz vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1),
+Gesetz vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)15),
 Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches (EG ZGB)2),
+Zivilgesetzbuches (EG ZGB)16),
 Gesetz vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz
-(KESG)3),
-Gesetz vom 23. Januar 2018 über den Justizvollzug (Justizvollzugsgesetz, JVG)4),
+(KESG)17),
+Gesetz vom 23. Januar 2018 über den Justizvollzug (Justizvollzugsgesetz, JVG)18),
 Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich
-(FILAG)5),
-Gesundheitsgesetz vom 2. Dezember 1984 (GesG)6),
-Spitalversorgungsgesetz vom 13. Juni 2013 (SpVG) 7),
-Arbeitsmarktgesetz vom 23. Juni 2003 (AMG)8),
-Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)9),
-Kantonales Geldspielgesetz vom 10. Juni 2020 (KGSG)10),
+(FILAG)19),
+Gesundheitsgesetz vom 2. Dezember 1984 (GesG)20),
+Spitalversorgungsgesetz vom 13. Juni 2013 (SpVG)21),
+Arbeitsmarktgesetz vom 23. Juni 2003 (AMG)22),
+Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)23),
+Kantonales Geldspielgesetz vom 10. Juni 2020 (KGSG)24),
 
 BSG 152.05
 BSG 211.1
-3)
+17)
 BSG 213.316
-4)
+18)
 BSG 341.1
-5)
+19)
 BSG 631.1
-6)
+20)
 BSG 811.01
-7)
+21)
 BSG 812.11
-8)
+22)
 BSG 836.11
-9)
+23)
 BSG 860.1
-10)
+24)
 BSG 935.52
-2)
+16)
 
 41
 l
 
 860.2
-Gesetz vom 7. Juni 2012 über das Prostitutionsgewerbe (PGG) 11).
+Gesetz vom 7. Juni 2012 über das Prostitutionsgewerbe (PGG)25).
 
-Art. 144
-Inkrafttreten
+Art. 144 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -2165,7 +2027,7 @@ Der Staatsschreiber: Auer
 RRB Nr. 1371 vom 24. November 2021:
 Inkraftsetzung auf den 1. Januar 2022
 
-11)
+25)
 
 BSG 935.90
 
@@ -2176,18 +2038,28 @@ BSG 935.90
 Änderungstabelle - nach Beschluss
 Beschluss
 09.03.2021
+13.06.2023
+13.06.2023
 
 Inkrafttreten
 01.01.2022
+01.01.2024
+01.01.2024
 
 Element
 Erlass
+Art. 80 Abs. 1
+Art. 80 Abs. 2, a1
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 BAG-Fundstelle
 21-121
+23-086
+23-086
 
 43
 
@@ -2196,15 +2068,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 80 Abs. 1
+Art. 80 Abs. 2, a1
 
 Beschluss
 09.03.2021
+13.06.2023
+13.06.2023
 
 Inkrafttreten
 01.01.2022
+01.01.2024
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 BAG-Fundstelle
 21-121
+23-086
+23-086
