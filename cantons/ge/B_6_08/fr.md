@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 08"
 title: "Loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 lang: "fr"
-version: "2023-03-25"
-source: "https://www.lexfind.ch/tolv/229640/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31830"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommun
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 mars 2023
+Dernières modifications au 1er janvier 2024
 
 Loi sur le renforcement de la
 péréquation financière
@@ -135,20 +135,20 @@ b) des centimes additionnels sur l’impôt cantonal sur le bénéfice net et le
 compte tenu également des attributions à la commune concernée en provenance du fonds de péréquation
 intercommunale institué par l’article 295 de la loi générale sur les contributions publiques, du 9 novembre
 1887;
-c) de la taxe professionnelle communale.
+c) des centimes additionnels complémentaires afférents aux impôts sur les personnes morales en vertu de
+l’article 302 de la loi générale sur les contributions publiques, du 9 novembre 1887. (7)
 2 Les potentiels de ressources de chacune des communes au sens de l’alinéa 1, lettres a et b, sont obtenus en
 multipliant la valeur du centime relative à chacun des impôts concernés par le centime moyen pondéré respectif.
-3 Le potentiel de ressources de chacune des communes au sens de l’alinéa 1, lettre c, correspond à la
-production de la taxe professionnelle communale, abstraction faite des éventuels dégrèvements concédés par
-la commune.
+3 Le potentiel de ressources de chacune des communes au sens de l’alinéa 1, lettre c, correspond au montant
+comptabilisé par chaque commune, pour l’exercice considéré, en application de l’article 303 de la loi générale
+sur les contributions publiques, du 9 novembre 1887.(7)
 4 Les ajustements intervenus durant l’année fiscale en cause mais liés à des années fiscales précédentes sont
 également pris en considération pour le calcul du montant des recettes au titre des centimes additionnels visés
-à l’alinéa 1, indépendamment du taux des centimes additionnels applicable lors des années fiscales
-précédentes.
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
-
+à l’alinéa 1, indépendamment du taux des centimes additionnels applicable lors des années fiscales
+précédentes.
 Art. 8
 Potentiel de ressources par habitant
 Le potentiel de ressources par habitant correspond au potentiel de ressources de chaque commune divisé par
@@ -217,11 +217,12 @@ Le Conseil d’Etat, en accord avec l'Association des communes genevoises, défi
 a) les conditions auxquelles les communes sont éligibles à la prise en charge des intérêts;
 b) le barème déterminant l’étendue de la prise en charge.
 Art. 16
+
 Montant de la contribution des communes
-La contribution de chaque commune est calculée en multipliant :
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
+La contribution de chaque commune est calculée en multipliant :
 a) la valeur de centime de chaque commune, au titre des centimes additionnels sur l’impôt cantonal sur le
 revenu et la fortune des personnes physiques et des centimes additionnels sur l’impôt cantonal sur le
 bénéfice net et le capital des personnes morales (compte tenu également des attributions à la commune
@@ -289,7 +290,6 @@ incombant aux communes en vertu de l’article 3 de la loi sur l’aide aux pers
 2021.
 2 Chaque commune qui assume de telles prestations perçoit une indemnité forfaitaire (forfait) en fonction du
 nombre de places d’accueil d’urgence dont elle a assumé le financement.
-
 Source SILGENEVE PUBLIC, 4
 
 rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
@@ -462,7 +462,7 @@ Clause abrogatoire
 Art. 35
 Entrée en vigueur
 1 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi, de manière à ce que l’ensemble des mécanismes
-de contributions et allocations ainsi que le Fonds intercommunal soient opérationnels le 1er janvier 2010.
+de contributions et allocations ainsi que le Fonds intercommunal soient opérationnels le 1 er janvier 2010.
 2 Les contributions et allocations prévues applicables à compter du 1 er janvier 2010 sont calculées sur la base
 des données relatives à l’exercice 2008, conformément à l’article 22.
 Art. 36
@@ -484,7 +484,7 @@ de la modification du 27 janvier 2023.(6)
 selon l’article 5, alinéa 1, est de 2,5%. Le facteur de multiplication déterminant le taux des contributions des
 autres communes en faveur de la Ville de Genève, au sens de l’article 13, est de 0,65. En 2024, le pourcentage
 est porté à 3% et le facteur de multiplication à 0,7. Le pourcentage et le facteur de multiplication introduits par
-la modification du 27 janvier 2023 sont pleinement applicables dès 2025.(6)
+la modification du 27 janvier 2023 sont pleinement applicables dès 2025. (6)
 5 L’année de l’entrée en vigueur de la modification du 27 janvier 2023, les montants versés et perçus par chaque
 commune sont calculés pour une année complète, quelle que soit la date d’entrée en vigueur de ladite
 modification.(6)
@@ -493,9 +493,9 @@ loi, du 18 novembre 2009, sont effectuées dans les meilleurs délais après l�
 du 27 janvier 2023.(6)
 7 Les versements mensuels prévus à l’article 13 du règlement d’application de la présente loi, du 18 novembre
 2009, sont adaptés, dès l’entrée en vigueur de la modification du 27 janvier 2023, de manière à couvrir sur les
-mois restants de l’exercice budgétaire la totalité des sommes dues ou à percevoir par chaque commune. (6)
+mois restants de l’exercice budgétaire la totalité des sommes dues ou à percevoir par chaque commune.(6)
 8 Les charges communales liées à l’entrée en vigueur de la modification du 27 janvier 2023 ne nécessitent pas
-de crédit budgétaire supplémentaire et seront portées aux comptes de l’exercice. (6)
+de crédit budgétaire supplémentaire et seront portées aux comptes de l’exercice.(6)
 
 Source SILGENEVE PUBLIC, 7
 
@@ -589,7 +589,7 @@ Hab x (1 + Pbénéf) x 3,5% x 100
 le tout élevé à la puissance :
 1 / Pbénéf
 le tout venant diminuer le montant de 100.
-Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pbénéf pour laquelle
+Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de P bénéf pour laquelle
 IRHc.bénéf min = IRHc.bénéf de la commune ayant l’indice de ressources par habitant le plus faible
 RSG
 B 6 08
@@ -617,6 +617,7 @@ chap. IVA du titre II, 20A, 20B, 20C, 22/3,
 36/6, 36/7, 36/8;
 n.t. : 5/1, 13, 30/2, 30/3, annexe 1,
 annexe 2
+7. n.t. : 7/1c, 7/3
 
 Date
 d'adoption
@@ -647,5 +648,9 @@ vigueur
 
 01.01.2020
 25.03.2023
+
+11.05.2023
+
+01.01.2024
 
 Source SILGENEVE PUBLIC, 9
