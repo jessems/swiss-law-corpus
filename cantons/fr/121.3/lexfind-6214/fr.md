@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.3"
 title: "Gesetz über die interkantonalen Verträge"
 lang: "fr"
-version: "2016-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.3/versions/4990/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.3/versions/8181/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6214"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi concernant les conventions intercantonales
 
 (LConv)
 
-du 11.09.2009 (version entrée en vigueur le 01.12.2016)
+du 11.09.2009 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -79,7 +79,7 @@ Décrète:
 
 <sup>1</sup> Le Conseil d'Etat approuve l'adhésion aux conventions de moindre importance, c'est-à-dire celles qui portent sur des objets qui, en droit cantonal, relèveraient de sa compétence ou celles qui servent à l'exécution de conventions approuvées par le Grand Conseil.
 
-<sup>2</sup> Le Conseil d'Etat peut déléguer ses compétences conformément à l'article 66 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration.
+<sup>2</sup> Le Conseil d'Etat peut déléguer ses compétences conformément à l'article 66 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration[^1].
 
 # 3 Procédure
 
@@ -105,7 +105,7 @@ Décrète:
 
 <sup>2</sup> L'information est fournie périodiquement à la Commission, d'ordinaire lors d'une séance de celle-ci, oralement et de manière groupée.
 
-<sup>3</sup> Le droit de la présidence du Grand Conseil de consulter les dossiers (art. 98 al. 2 Cst.) et l'information à fournir par le biais du rapport d'activité annuel du Conseil d'Etat (art. 17) demeurent réservés.
+<sup>3</sup> Le droit de la présidence du Grand Conseil de consulter les dossiers (art. 98 al. 2 Cst.[^2]) et l'information à fournir par le biais du rapport d'activité annuel du Conseil d'Etat (art. 17) demeurent réservés.
 
 ###### Art. 11 Interventions du Grand Conseil – Prise de position de la Commission
 
@@ -131,7 +131,7 @@ Décrète:
 
 <sup>4</sup> Cet acte est soumis à l'exercice des droits politiques conformément aux règles ordinaires en la matière.
 
-<sup>5</sup> L'acte approuvant l'adhésion, auquel est annexé le texte de la convention, ou l'acte de dénonciation est publié conformément à la législation sur la publication des actes législatifs.
+<sup>5</sup> L'acte approuvant l'adhésion et le texte de la convention, ou l'acte de dénonciation, sont publiés conformément à la législation sur la publication des actes législatifs.
 
 ###### Art. 14 Ratification
 
@@ -201,10 +201,15 @@ Décrète:
 |---|---|---|---|---|
 | 11.09.2009 | Acte | acte de base | 01.01.2010 | 2009_099 |
 | 04.10.2016 | Art. 15 | modifié | 01.12.2016 | 2016_122 |
+| 10.10.2023 | Art. 13 al. 5 | modifié | 01.01.2024 | 2023_083 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.09.2009 | 01.01.2010 | 2009_099 |
+| Art. 13 al. 5 | modifié | 10.10.2023 | 01.01.2024 | 2023_083 |
 | Art. 15 | modifié | 04.10.2016 | 01.12.2016 | 2016_122 |
+
+[^1]: RSF 122.0.1
+[^2]: RSF 10.1
