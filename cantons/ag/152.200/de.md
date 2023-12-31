@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227089/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/243849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Organisation des Grossen Rates und über den
 Verkehr zwischen dem Grossen Rat, dem Regierungsrat
 und der Justizleitung * (Geschäftsverkehrsgesetz, GVG)
-Vom 19. Juni 1990 (Stand 1. Januar 2023)
+Vom 19. Juni 1990 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 86 Abs. 1 der Kantonsverfassung,
@@ -45,14 +45,13 @@ Einberufung Leitung Eröffnung
 1
 Der bisherige Ratspräsident beruft den neu gewählten Grossen Rat zur konstituierenden Sitzung ein.
 * Änderungstabellen am Schluss des Erlasses
-Bd. 13 S. 531
 
 1
 
 152.200
-Von den amtsältesten Mitgliedern des Grossen Rates eröffnet das älteste anwesende Mitglied die konstituierende Sitzung. *
 2
 
+Von den amtsältesten Mitgliedern des Grossen Rates eröffnet das älteste anwesende Mitglied die konstituierende Sitzung. *
 § 4
 Wahlgenehmigung; Konstituierung
 1
@@ -74,7 +73,7 @@ in den Rat eintreten, sowie die Vertretungen gemäss § 7a. *
 § 6
 Immunität
 1
-Wegen Äusserungen in den Verhandlungen des Rates, des Büros oder einer Kom mission kann ein Strafverfahren oder ein Zivilprozess gegen Mitglieder des Grossen
+Wegen Äusserungen in den Verhandlungen des Rates, des Büros oder einer Kommission kann ein Strafverfahren oder ein Zivilprozess gegen Mitglieder des Grossen
 Rates nur eingeleitet werden, wenn der Grosse Rat mit einer Mehrheit von zwei
 Dritteln seiner Mitglieder die Immunität aufgehoben hat.
 2
@@ -100,7 +99,7 @@ Das Register über die Interessenbindungen ist öffentlich.
 152.200
 § 7a * Vertretung
 1
-Die Mitglieder des Grossen Rates können sich bei Verhinderung infolge Mutterschaft, Krankheit oder Unfall jeweils während drei bis zwölf Monaten vertreten las sen. Eine entsprechende Vertretung für die als Vertretung bestimmte Person ist aus geschlossen.
+Die Mitglieder des Grossen Rates können sich bei Verhinderung infolge Mutterschaft, Krankheit oder Unfall jeweils während drei bis zwölf Monaten vertreten lassen. Eine entsprechende Vertretung für die als Vertretung bestimmte Person ist ausgeschlossen.
 2
 Der Wille, sich vertreten zu lassen, ist dem Präsidium des Grossen Rates möglichst
 vorgängig zur Verhinderung und unter Einreichung der entsprechenden Belege zur
@@ -198,6 +197,8 @@ durch Beschluss des Büros aufgelöst. *
 4
 
 152.200
+3
+
 Die Bestellung der Kommissionen erfolgt grundsätzlich im Verhältnis der Mitgliederzahlen der Fraktionen. Die nichtständigen Kommissionen können ausnahmsweise
 durch höchstens zwei Mitglieder erweitert werden; diese müssen aus einer in der
 Kommission nicht vertretenen Fraktion stammen oder fraktionslos sein.
@@ -208,8 +209,6 @@ führt, dass eine Fraktion in den ständigen Kommissionen mit mehr als einem Mit
 4
 Hält eine Fraktion an einer vom Büro abgelehnten Kandidatur fest, entscheidet der
 Rat. Er kann ausserdem im Einzelfall den Wahlentscheid des Büros an sich ziehen.
-3
-
 § 12a * Ausscheiden
 1
 Mitglieder einer Kommission scheiden aus ihr aus, wenn sie fraktionslos werden,
@@ -248,9 +247,10 @@ kann der Grosse Rat nach Anhören des Regierungsrats beziehungsweise der Justizl
 5
 
 152.200
+2
+
 Die parlamentarische Untersuchungskommission ermittelt die Sachverhalte und beschafft weitere Beurteilungsgrundlagen. Sie erstattet dem Grossen Rat Bericht und
 stellt Antrag.
-2
 
 2.4. Fraktionen
 § 17
@@ -420,18 +420,23 @@ statt.
 Wird Nichteintreten beschlossen, ist das Geschäft erledigt. Sämtliche einschlägigen
 parlamentarischen Vorstösse sind damit abgeschrieben, soweit der Rat nicht anders
 beschliesst.
+3
+Der Rat muss auf Vorlagen, die er von der Verfassung oder von Gesetzes wegen
+behandeln muss, namentlich auf den Aufgaben- und Finanzplan sowie den Budgetentwurf des Regierungsrats, eintreten. *
 § 33
 Beratungen
 1
 Jede Vorlage für eine Verfassungsänderung oder für ein Gesetz muss einer zweimaligen Beratung unterstellt werden.
-2
-Vorlagen, die der obligatorischen oder fakultativen Volksabstimmung unterliegen,
-werden nach der ersten Beratung dem Regierungsrat zur Berichterstattung übermittelt und im Amtsblatt veröffentlicht.
 9
 
 152.200
+2
+
+Vorlagen, die der obligatorischen oder fakultativen Volksabstimmung unterliegen,
+werden nach der ersten Beratung dem Regierungsrat zur Berichterstattung übermittelt und im Amtsblatt veröffentlicht.
+3
 Der Regierungsrat nimmt in seinem für die zweite Beratung zu erstattenden Bericht
-Stellung zu den bei der ersten Beratung vorgebrachten Anregungen und zu den da nach eingereichten schriftlichen Anträgen und Vorschlägen.
+Stellung zu den bei der ersten Beratung vorgebrachten Anregungen und zu den danach eingereichten schriftlichen Anträgen und Vorschlägen.
 4
 Die zweite Beratung findet in der Regel drei Monate, spätestens aber zwei Jahre
 nach der ersten Gesamtabstimmung statt. Der Rat kann die Frist zwischen der ersten
@@ -440,15 +445,16 @@ und zweiten Gesetzesberatung verkürzen. *
 Nach Schluss der zweiten Beratung kann der Rat in besonderen Fällen mit zwei
 Dritteln der anwesenden Mitglieder für eine ganze Vorlage oder Teile davon eine
 dritte Beratung beschliessen.
-3
-
 § 34
 Gesamt- und Schlussabstimmung
 1
 Nach der ersten Beratung einer Vorlage erfolgt eine Gesamtabstimmung, nach der
-zweiten Beratung die Schlussabstimmung.
+zweiten Beratung die Schlussabstimmung. Bei Vorlagen, die nur eine Beratung erfordern, erfolgt nur die Schlussabstimmung. *
 2
 Wird in der Gesamt- oder Schlussabstimmung die Vorlage abgelehnt, ist das Geschäft erledigt, und es sind sämtliche einschlägigen parlamentarischen Vorstösse abgeschrieben.
+3
+Wird in der Schlussabstimmung eine Vorlage abgelehnt, die der Rat von der Verfassung oder von Gesetzes wegen behandeln muss, geht das Geschäft zur erneuten
+Ausarbeitung einer Vorlage an den Regierungsrat zurück. *
 § 34a * Behördenreferendum
 1
 Der Grosse Rat entscheidet nach der Schlussabstimmung über einen allfälligen Antrag, ein Gesetz oder einen Beschluss des Grossen Rates der Volksabstimmung zu
@@ -464,7 +470,10 @@ Stellt der Regierungsrat bei der redaktionellen Überprüfung einer Vorlage Wide
 nötig machen, unterbreitet er nach Rücksprache mit der vorberatenden Kommission
 dem Rat schriftlich Antrag über die erforderliche materielle Bereinigung. Der
 Grosse Rat entscheidet über diesen Antrag in der Redaktionslesung. Er kann zudem
-mit zwei Dritteln der anwesenden Mitglieder für die von den materiellen Änderun gen betroffenen Teile eine zusätzliche Beratung beschliessen. *
+mit zwei Dritteln der anwesenden Mitglieder für die von den materiellen Änderungen betroffenen Teile eine zusätzliche Beratung beschliessen. *
+10
+
+152.200
 § 36 *
 
 …
@@ -474,11 +483,8 @@ Vorzeitige Inkraftsetzung
 1
 Die Mehrheit aller Mitglieder des Grossen Rates kann beschliessen, dass Gesetze,
 deren Inkraftsetzung keinen Aufschub erträgt, sofort in Kraft gesetzt werden.
-10
-
-152.200
-Diese Gesetze werden nach den Voraussetzungen der Kantonsverfassung der nachträglichen Volksabstimmung unterbreitet; die Volksabstimmung ist unverzüglich anzusetzen. *
 2
+Diese Gesetze werden nach den Voraussetzungen der Kantonsverfassung der nachträglichen Volksabstimmung unterbreitet; die Volksabstimmung ist unverzüglich anzusetzen. *
 
 5. Verhandlungsgegenstände
 5.1. Sachgeschäfte und Wahlen
@@ -508,13 +514,13 @@ Der Regierungsrat informiert das Büro frühzeitig über wichtige Entwicklungen 
 Geschäfte im Bereich der Zusammenarbeit mit anderen Kantonen und mit ausländischen Staaten.
 2
 Das Büro weist die Angelegenheit der zuständigen Fachkommission zu. Diese entscheidet, ob sie die Information zur Kenntnis nimmt oder gegenüber dem Regierungsrat eine Stellungnahme abgibt.
-3
-Der Regierungsrat lässt die Stellungnahme der Fachkommission in die kantonale
-Vernehmlassung einfliessen. *
-
 11
 
 152.200
+3
+
+Der Regierungsrat lässt die Stellungnahme der Fachkommission in die kantonale
+Vernehmlassung einfliessen. *
 § 40
 Wahlen und Amtsdauer *
 1
@@ -539,7 +545,7 @@ gewählt.
 Erreicht im ersten Wahlgang kein Kandidat die absolute Mehrheit oder erreichen
 weniger Kandidaten, als zu wählen sind, die absolute Mehrheit, ist ein zweiter Wahlgang durchzuführen.
 3
-Treten zum zweiten Wahlgang mehr Kandidaten an, als noch zu wählen sind, ent scheidet das relative Mehr.
+Treten zum zweiten Wahlgang mehr Kandidaten an, als noch zu wählen sind, entscheidet das relative Mehr.
 4
 Treten zum zweiten Wahlgang weniger oder gleich viele Kandidaten an, als noch
 zu wählen sind, ist gewählt, wer von der absoluten Mehrheit der am Wahlgang teilnehmenden Ratsmitglieder Stimmen erhält.
@@ -554,22 +560,24 @@ Die Mitglieder des Grossen Rates, die Fraktionen, die Kommissionen und das Büro
 sind berechtigt, Anträge auf Direktbeschluss, parlamentarische Initiativen, Motionen, Postulate und Interpellationen einzureichen. *
 1bis
 Die Ratsmitglieder sowie die Fraktionen können diese auch gemeinsam einreichen. *
+
+12
+
+152.200
 2
+
 Der Wortlaut einer Motion oder eines Postulates kann im Verlaufe der Beratung
 mit Einverständnis des Motionärs beziehungsweise des Postulanten abgeändert werden. Zulässig ist mit Einverständnis des Motionärs auch die Umwandlung einer Motion in ein Postulat. *
 3
 …*
 4
 …*
-12
-
-152.200
 § 42
 Behandlung, Erledigung und Fristwahrung *
 1
 Der Regierungsrat erstattet dem Grossen Rat innert drei Monaten nach Einreichung
 Bericht und Antrag zu Motionen und Postulaten. Lehnt er ihre Entgegennahme ab,
-hat er dies schriftlich zu begründen. Innert der gleichen Frist beantwortet er Interpel lationen. *
+hat er dies schriftlich zu begründen. Innert der gleichen Frist beantwortet er Interpellationen. *
 1bis
 Erstattet der Regierungsrat den Bericht zur Überweisung nicht innert Frist, kann
 das Geschäft traktandiert werden. *
@@ -597,6 +605,10 @@ Mit einem Antrag auf Direktbeschluss kann verlangt werden, dass der Grosse Rat
 im Bereich seiner ausschliesslichen Zuständigkeit einen Beschluss fasst.
 2
 Gegenstand eines solchen Antrages können insbesondere die Ausübung bundesstaatlicher Mitwirkungsrechte und die Stellungnahme zu Vernehmlassungen des Regierungsrates an Bundesbehörden sein.
+
+13
+
+152.200
 § 44
 Parlamentarische Initiative
 1
@@ -607,10 +619,6 @@ Die parlamentarische Initiative wird einer Kommission zu Bericht und Antrag
 überwiesen, wenn mindestens 60 Ratsmitglieder sie vorläufig unterstützen. *
 3
 Die Kommission kann das zuständige Departement zur Mitwirkung bei der Vorbereitung beiziehen, doch bleibt der Regierungsrat für seine Stellungnahme frei.
-
-13
-
-152.200
 § 45
 Motion
 1
@@ -637,8 +645,11 @@ Die Interpellation verlangt vom Regierungsrat Aufschluss über Angelegenheiten
 des Kantons. Sie wird in der Regel schriftlich beantwortet.
 § 48 *
 
+14
+
 …
 
+152.200
 5.3. Petition
 § 49
 Begriff
@@ -646,9 +657,6 @@ Begriff
 Als Petition wird die Eingabe von Behörden oder Privatpersonen behandelt, die bestimmte Begehren oder Beanstandungen enthält und keine besondere Rechtsform
 aufweist.
 
-14
-
-152.200
 6. Geschäftsverkehr zwischen dem Grossen Rat, seinen
 Kommissionen und dem Regierungsrat sowie der Justizleitung *
 6.1. Regierungsrat
@@ -659,7 +667,7 @@ den Kommissionen, Fraktionen und im Plenum bleibt.
 § 50
 Vorlagen des Regierungsrates
 1
-Jedes Geschäft an den Grossen Rat enthält eine erläuternde Botschaft und die ma teriellen Anträge.
+Jedes Geschäft an den Grossen Rat enthält eine erläuternde Botschaft und die materiellen Anträge.
 2
 …*
 3
@@ -684,12 +692,16 @@ h)
 Auswirkungen auf die Umwelt,
 i)
 Auswirkungen auf die Gemeinden,
-k)
-Auswirkungen auf die Beziehungen zum Bund und zu anderen Kantonen.
+k) * Auswirkungen auf die Beziehungen zum Bund und zu anderen Kantonen,
+l) * Notwendigkeit, Zeitpunkt und Form der Wirkungsprüfung der Vorlage.
 § 51
 Rückzug einer Vorlage
 1
-Der Regierungsrat kann eine Vorlage vor Beginn der Behandlung im Rat mit Zu stimmung des Büros zurückziehen. Er hat den Rückzug zu begründen.
+Der Regierungsrat kann eine Vorlage vor Beginn der Behandlung im Rat mit Zustimmung des Büros zurückziehen. Er hat den Rückzug zu begründen.
+
+15
+
+152.200
 § 52 *
 
 …
@@ -702,9 +714,6 @@ Der Regierungsrat kann eine Vorlage vor Beginn der Behandlung im Rat mit Zu stim
 
 …
 
-15
-
-152.200
 § 55
 Vernehmlassungen
 1
@@ -734,6 +743,9 @@ Zu Anträgen von Minderheiten von mindestens einem Drittel der anwesenden
 Kommissionsmitglieder ist der Regierungsrat ebenfalls zur Stellungnahme einzuladen, wenn die Vertreter der betreffenden Minderheit, die mindestens einem Drittel
 der anwesenden Kommissionsmitglieder entsprechen, dies verlangen. Der Kommissionspräsident führt darüber bei den Vertretern der Minderheit eine gesonderte Abstimmung durch. *
 
+16
+
+152.200
 6.3. Justizleitung *
 § 58
 Vorlagen der Justizleitung *
@@ -743,13 +755,9 @@ Vorlagen der Justizleitung sind dem Grossen Rat über den Regierungsrat unverän
 Der Regierungsrat kann Bemerkungen und abweichende Anträge formulieren. *
 3
 Ein Mitglied der Justizleitung ist bei den Beratungen des Rats über den Aufgabenund Finanzplan, das Budget, den Jahresbericht und die weiteren Vorlagen der richterlichen Behörden anwesend und hat das Recht, Anträge zu stellen. Es ist in der Regel auch zu den Sitzungen der vorberatenden Kommission einzuladen. *
-
-16
-
-152.200
-Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom
-6. Dezember 2011 1). *
 4
+Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom
+6. Dezember 2011 2). *
 
 6bis. Entschädigungen der Mitglieder des Grossen Rates *
 § 58a * Grundentschädigung, Sitzungsgeld und Spesenentschädigung
@@ -771,26 +779,23 @@ Der Beschluss über die Höhe des Sitzungsgeldes und der Grundentschädigung unt
 Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes sind alle diesem Gesetz widersprechenden
-Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970 2).
-§ 60
-Inkrafttreten
-1
-Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom
-Grossen Rat zu erlassenden Dekret über die Geschäftsordnung 3) in Kraft.
-
-1)
+Bestimmungen aufgehoben, insbesondere das Geschäftsreglement des Grossen Rates vom 16. September 1970 3).
 2)
-
 3)
 
 SAR 155.200
 AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S.
 52, 449, 475; Bd. 13 S. 21, 171
-AGS Bd. 13 S. 570
 
 17
 
 152.200
+§ 60
+Inkrafttreten
+1
+Dieses Gesetz wird in der Gesetzessammlung publiziert. Es tritt mit dem vom
+Grossen Rat zu erlassenden Dekret über die Geschäftsordnung 4) in Kraft.
+
 Aarau, den 19. Juni 1990
 
 Präsident des Grossen Rates
@@ -801,12 +806,17 @@ SIEBER
 Angenommen in der Volksabstimmung vom 2. Dezember 1990.
 Inkrafttreten: 1. August 1991
 
+4)
+
 18
+
+AGS Bd. 13 S. 570
 
 152.200
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+19.06.1990
 18.12.2001
 08.06.2004
 08.06.2004
@@ -867,9 +877,9 @@ Beschluss
 04.12.2007
 04.12.2007
 01.07.2008
-24.02.2009
 
 Inkrafttreten
+01.08.1991
 01.01.2003
 01.11.2004
 01.11.2004
@@ -930,9 +940,9 @@ Inkrafttreten
 01.09.2008
 01.09.2008
 01.01.2009
-01.04.2009
 
 Element
+Erlass
 § 34a
 § 2 Abs. 1
 § 26 Abs. 1
@@ -993,9 +1003,9 @@ Titel 3.1.
 § 50 Abs. 3
 § 50 Abs. 4
 § 36
-Titel 6bis.
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 geändert
@@ -1056,9 +1066,9 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
 
 AGS Fundstelle
+Bd. 13 S. 531
 2002 S. 340
 2004 S. 124
 2004 S. 124
@@ -1119,7 +1129,6 @@ AGS Fundstelle
 2008 S. 205
 2008 S. 205
 2008 S. 484
-2009 S. 162
 
 19
 
@@ -1127,6 +1136,7 @@ AGS Fundstelle
 Beschluss
 24.02.2009
 24.02.2009
+24.02.2009
 23.03.2010
 03.05.2011
 03.05.2011
@@ -1186,10 +1196,15 @@ Beschluss
 18.01.2022
 18.01.2022
 18.01.2022
+14.03.2023
+14.03.2023
+14.03.2023
+14.03.2023
 
 20
 
 Inkrafttreten
+01.04.2009
 01.04.2009
 01.04.2009
 01.01.2011
@@ -1251,8 +1266,13 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
+Titel 6bis.
 § 58a
 § 58b
 § 25 Abs. 2
@@ -1314,10 +1334,15 @@ Titel 6.3.
 § 42 Abs. 3, lit. b)
 § 42 Abs. 3bis
 § 42 Abs. 4
+§ 32 Abs. 3
+§ 34 Abs. 1
+§ 34 Abs. 3
+§ 50 Abs. 4, lit. k)
 
 Änderung
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1375,10 +1400,15 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 
 AGS Fundstelle
+2009 S. 162
 2009 S. 162
 2009 S. 162
 2010/5-07
@@ -1440,11 +1470,34 @@ AGS Fundstelle
 2022/18-04
 2022/18-04
 2022/18-04
+2023/09-02
+2023/09-02
+2023/09-02
+2023/09-02
+
+152.200
+Beschluss
+14.03.2023
+
+Inkrafttreten
+01.01.2024
+
+Element
+§ 50 Abs. 4, lit. l)
+
+Änderung
+eingefügt
+
+AGS Fundstelle
+2023/09-02
+
+21
 
 152.200
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 § 2 Abs. 1
 § 2 Abs. 1
@@ -1498,16 +1551,18 @@ Titel 3.1.
 § 29 Abs. 1
 § 30 Abs. 2
 § 30 Abs. 2, lit. a)
+§ 32 Abs. 3
 § 33 Abs. 4
+§ 34 Abs. 1
+§ 34 Abs. 3
 § 34a
 § 35
 § 35 Abs. 1
-§ 35 Abs. 2
-§ 35 Abs. 3
-§ 36
-§ 37 Abs. 2
+
+22
 
 Beschluss
+19.06.1990
 06.12.2011
 08.06.2004
 03.05.2011
@@ -1561,16 +1616,16 @@ Beschluss
 20.03.2007
 26.08.2014
 11.01.2005
+14.03.2023
 11.01.2005
+14.03.2023
+14.03.2023
 18.12.2001
 11.01.2005
 26.08.2014
-26.08.2014
-26.08.2014
-01.07.2008
-11.01.2005
 
 Inkrafttreten
+01.08.1991
 01.01.2013
 01.11.2004
 01.01.2012
@@ -1624,16 +1679,16 @@ Inkrafttreten
 01.01.2008
 01.03.2015
 01.08.2005
+01.01.2024
 01.08.2005
+01.01.2024
+01.01.2024
 01.01.2003
 01.08.2005
 01.03.2015
-01.03.2015
-01.03.2015
-01.01.2009
-01.08.2005
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -1687,16 +1742,16 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 geändert
+geändert
+eingefügt
 eingefügt
 totalrevidiert
-geändert
-geändert
-eingefügt
-aufgehoben
 geändert
 
 AGS Fundstelle
+Bd. 13 S. 531
 2012/5-02
 2004 S. 124
 2011/6-05
@@ -1750,19 +1805,20 @@ AGS Fundstelle
 2007 S. 318
 2015/1-03
 2005 S. 203
+2023/09-02
 2005 S. 203
+2023/09-02
+2023/09-02
 2002 S. 340
 2005 S. 203
 2015/1-03
-2015/1-03
-2015/1-03
-2008 S. 484
-2005 S. 203
-
-21
 
 152.200
 Element
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 36
+§ 37 Abs. 2
 § 39a
 § 39b
 § 39b Abs. 3
@@ -1807,6 +1863,8 @@ Titel 6.
 § 50 Abs. 2
 § 50 Abs. 3
 § 50 Abs. 4
+§ 50 Abs. 4, lit. k)
+§ 50 Abs. 4, lit. l)
 § 52
 § 53
 § 54
@@ -1823,11 +1881,12 @@ Titel 6.3.
 § 58 Abs. 4
 Titel 6bis.
 § 58a
-§ 58b
-
-22
 
 Beschluss
+26.08.2014
+26.08.2014
+01.07.2008
+11.01.2005
 11.01.2005
 11.01.2005
 26.08.2014
@@ -1872,6 +1931,8 @@ Beschluss
 11.01.2005
 04.12.2007
 04.12.2007
+14.03.2023
+14.03.2023
 11.01.2005
 11.01.2005
 11.01.2005
@@ -1888,9 +1949,12 @@ Beschluss
 06.12.2011
 24.02.2009
 24.02.2009
-24.02.2009
 
 Inkrafttreten
+01.03.2015
+01.03.2015
+01.01.2009
+01.08.2005
 01.08.2005
 01.08.2005
 01.03.2015
@@ -1935,6 +1999,8 @@ Inkrafttreten
 01.08.2005
 01.09.2008
 01.09.2008
+01.01.2024
+01.01.2024
 01.08.2005
 01.08.2005
 01.08.2005
@@ -1951,9 +2017,12 @@ Inkrafttreten
 01.01.2013
 01.04.2009
 01.04.2009
-01.04.2009
 
 Änderung
+geändert
+eingefügt
+aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1998,6 +2067,8 @@ eingefügt
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2014,9 +2085,12 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
 
 AGS Fundstelle
+2015/1-03
+2015/1-03
+2008 S. 484
+2005 S. 203
 2005 S. 203
 2005 S. 203
 2015/1-03
@@ -2061,6 +2135,8 @@ AGS Fundstelle
 2005 S. 203
 2008 S. 205
 2008 S. 205
+2023/09-02
+2023/09-02
 2005 S. 203
 2005 S. 203
 2005 S. 203
@@ -2077,4 +2153,23 @@ AGS Fundstelle
 2012/5-02
 2009 S. 162
 2009 S. 162
+
+23
+
+152.200
+Element
+§ 58b
+
+24
+
+Beschluss
+24.02.2009
+
+Inkrafttreten
+01.04.2009
+
+Änderung
+eingefügt
+
+AGS Fundstelle
 2009 S. 162
