@@ -1,19 +1,19 @@
 ---
 jurisdiction: "NW"
 number: "742.144"
-title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2023 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
+title: "Regierungsratsbeschlussüber die Festlegung der Referenztarife für das Jahr 2024 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.144/versions/1105/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.144/versions/1257/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13543"
 format: "lexwork"
 ---
 
 742.144
 
-Regierungsratsbeschluss<br>über die Festlegung der Referenztarife für das Jahr 2023 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung
+Regierungsratsbeschluss<br>über die Festlegung der Referenztarife für das Jahr 2024 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung
 
-vom 31.01.2023 (Stand 01.01.2023)
+vom 12.12.2023 (Stand 01.01.2024)
 
 Der Regierungsrat von Nidwalden,
 
@@ -33,15 +33,15 @@ beschliesst:
 
 <sup>3</sup> Für den Bereich der spezialisierten universitären Leistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von 10'650 Franken (SwissDRG, CW 1.0).
 
-<sup>4</sup> Für den Bereich der Erwachsenenpsychiatrie gilt eine Referenzbaserate in der Höhe von 683 Franken (TARPSY, CW 1.0).
+<sup>4</sup> Für den Bereich der Erwachsenenpsychiatrie gilt eine Referenzbaserate in der Höhe von 712 Franken (TARPSY, CW 1.0).
 
-<sup>5</sup> Für den Bereich der Kinder- und Jugendpsychiatrie gilt eine Referenzbaserate in der Höhe von 683 Franken (TARPSY, CW 1.0).
+<sup>5</sup> Für den Bereich der Kinder- und Jugendpsychiatrie gilt eine Referenzbaserate in der Höhe von 712 Franken (TARPSY, CW 1.0).
 
 <sup>6</sup> Für den Bereich der Rehabilitation gilt eine Referenzbaserate in der Höhe von 593 Franken (ST Reha, CW 1.0).
 
 ###### Ziff. 3
 
-<sup>1</sup> Die Referenztarife gelten rückwirkend ab 1. Januar 2023.
+<sup>1</sup> Die Referenztarife gelten ab 1. Januar 2024.
 
 ###### Ziff. 4
 
@@ -49,27 +49,20 @@ beschliesst:
 
 <sup>2</sup> Die rückwirkende Geltendmachung allfälliger Tarifdifferenzen durch die Spitäler oder die Krankenversicherer und den Kanton bleibt vorbehalten.
 
-###### Ziff. 5
-
-<sup>1</sup> Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Veröffentlichung beim Regierungsrat Einsprache erhoben werden (Art. 29 Abs. 1 kKVG[^4]).
-
-<sup>2</sup> Den Einsprachen gegen diesen Beschluss wird die aufschiebende Wirkung entzogen.
-
-2023-005
+2024-004
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 31.01.2023 | 01.01.2023 | Erlass | Erstfassung | 2023-005 |
+| 12.12.2023 | 01.01.2024 | Erlass | Erstfassung | 2024-004 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 31.01.2023 | 01.01.2023 | Erstfassung | 2023-005 |
+| Erlass | 12.12.2023 | 01.01.2024 | Erstfassung | 2024-004 |
 
 [^1]: SR 832.10
 [^2]: NG 742.1
 [^3]: SR 832.10
-[^4]: NG 742.1
