@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/142"
 title: "Règlement de prévoyance du 27 novembre 2008 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance PUBLICA (RP-PUBLICA)"
 short: "RP-PUBLICA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/142/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-142-20210101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/142/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-142-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,8 +16,8 @@ Règlement de prévoyance <br>pour les personnes employées et les bénéficiair
 
 (RP-PUBLICA)
 
-du 27 novembre 2008 (État le 1<sup>er</sup> janvier 2021)
+du 27 novembre 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Entrée en vigueur le 1<sup>er</sup> juillet 2012
 
-[^1]: Ce R fait partie du contrat d’affiliation du 27 nov. 2008 à la Caisse de prévoyance PUBLICA (FF 2009 8305; 2010 8363; 2012 1337; 2019 8095). Il n’est pas publié au RO (RO 2012 891; 2013 1017; 2014 3461; 2015 5927; 2017 3323; 2018 2517, 4765; 2019 1249, 4749; 2022 81). Il peut être obtenu après de PUBLICA. Le texte est publié sur Internet sous www.publica.ch > Caisses de prévoyance.
+[^1]: Ce R fait partie du contrat d’affiliation du 27 nov. 2008 à la Caisse de prévoyance PUBLICA (FF 2009 8305; 2010 8363; 2012 1337; 2019 8095). Le présent règlement est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/783 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
