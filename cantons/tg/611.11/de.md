@@ -1,27 +1,27 @@
 ---
 jurisdiction: "TG"
 number: "611.11"
-title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
+title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/2175/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/2710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "lexwork"
 ---
 
 611.11
 
-Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt
+Finanzhaushaltsverordnung \*
 
 (FHV)
 
-vom 29.11.2011 (Stand 01.01.2019)
+vom 29.11.2011 (Stand 01.01.2024)
 
 # 1. Allgemeines und Grundsätze
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Das Gesetz über den Finanzhaushalt des Staates[^1] und diese Verordnung finden auf die Ämter und Betriebe gemäss Organisationsplan sowie die Organe der Rechtspflege Anwendung.
+<sup>1</sup> Das Finanzhaushaltsgesetz (FHG)[^1] und diese Verordnung finden auf die Ämter und Betriebe gemäss Organisationsplan sowie die Organe der Rechtspflege Anwendung.
 
 ###### § 2 Kontenrahmen
 
@@ -31,7 +31,7 @@ vom 29.11.2011 (Stand 01.01.2019)
 
 ###### § 3 Neue Ausgaben
 
-<sup>1</sup> Der Regierungsrat bezeichnet im Budget und soweit möglich bereits im Finanzplan diejenigen Ausgabenpositionen, die nicht als gebunden gelten und somit gemäss § 23 der Kantonsverfassung[^2] dem obligatorischen oder fakultativen Referendum unterstehen.
+<sup>1</sup> Der Regierungsrat bezeichnet im Budget und soweit möglich bereits im Finanzplan diejenigen Ausgabenpositionen, die nicht als gebunden gelten und somit gemäss § 23 der Kantonsverfassung (KV)[^2] dem obligatorischen oder fakultativen Referendum unterstehen.
 
 ###### § 4 Rechnungsmodell
 
@@ -100,9 +100,9 @@ Für die Verfügung über Budgetkredite ab Fr. 100'000 ist grundsätzlich der Re
 
 <sup>1</sup> Der Kantonsanteil an der leistungsabhängigen Schwerverkehrsabgabe des Bundes (LSVA) gilt als frei verfügbare Einnahme und wird wie folgt verbucht:
 
-- 1. 45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im Kantonsstrassenunterhalt eingesetzt;
-- 2. 45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im regionalen Personenverkehr eingesetzt;
-- 3. 10 % des Kantonsanteils werden in eine Rückstellung, insbesondere für besondere Vorhaben und Projekte des gemischten Verkehrs, überführt.
+- 1. 45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im Kantonsstrassenunterhalt eingesetzt
+- 2. 45 % des Kantonsanteils werden zur Reduktion der Nettobelastung der Aufwendungen im regionalen Personenverkehr eingesetzt
+- 3. 10 % des Kantonsanteils werden in eine Rückstellung, insbesondere für besondere Vorhaben und Projekte des gemischten Verkehrs, überführt
 
 ###### § 16 Ertrag Kontrollschilderauktion
 
@@ -114,8 +114,8 @@ Für die Verfügung über Budgetkredite ab Fr. 100'000 ist grundsätzlich der Re
 
 <sup>2</sup> Der kantonale Anteil am Ertrag der Swisslos Interkantonale Landeslotterie wird wie folgt aufgeteilt: \*
 
-- 1. \* 78 % an den Lotteriefonds;
-- 2. \* 22 % an den Sportfonds.
+- 1. \* 75 % an den Lotteriefonds
+- 2. \* 25 % an den Sportfonds
 
 <sup>3</sup> Das Departement für Finanzen und Soziales regelt die Einzelheiten des Vollzugs.
 
@@ -145,16 +145,16 @@ Für die Verfügung über Budgetkredite ab Fr. 100'000 ist grundsätzlich der Re
 
 <sup>2</sup> Im Anhang zur Bilanz sind folgende Informationen und Übersichten aufzulisten:
 
-- 1. Eigenkapitalnachweis;
-- 2. Eventualverpflichtungen;
-- 3. Verpflichtungskredite;
-- 4. Darlehen des Finanzvermögens;
-- 5. abzuschreibende Verwaltungsvermögen;
-- 6. Immobilienbestand;
-- 7. Beteiligungen;
-- 8. Fremdkapital;
-- 9. Rückstellungen;
-- 10. Spezialfinanzierungen.
+- 1. Eigenkapitalnachweis
+- 2. Eventualverpflichtungen
+- 3. Verpflichtungskredite
+- 4. Darlehen des Finanzvermögens
+- 5. abzuschreibende Verwaltungsvermögen
+- 6. Immobilienbestand
+- 7. Beteiligungen
+- 8. Fremdkapital
+- 9. Rückstellungen
+- 10. Spezialfinanzierungen
 
 ###### § 23 Abschreibungen und Bewertungen
 
@@ -183,9 +183,9 @@ Für die Verfügung über Budgetkredite ab Fr. 100'000 ist grundsätzlich der Re
 
 <sup>1</sup> Instrumente des finanziellen Risikomanagements sind insbesondere: \*
 
-- 1. \* Risikoportfolio und -landkarte;
-- 2. \* Internes Kontrollsystem (IKS);
-- 3. \* Controllingbericht.
+- 1. \* Risikoportfolio und -landkarte
+- 2. \* Internes Kontrollsystem (IKS)
+- 3. \* Controllingbericht
 
 <sup>2</sup> Das Departement definiert Richtlinien über die Organisation und die Umsetzung des Risikomanagements. Der Regierungsrat genehmigt die Richtlinien. \*
 
@@ -277,13 +277,7 @@ Für die Verfügung über Budgetkredite ab Fr. 100'000 ist grundsätzlich der Re
 
 <sup>2</sup> Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften Stelle eine Frist um auf dem Dienstweg schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
 
-###### § 42 Aufhebung bisherigen Rechtes
-
-<sup>1</sup> Die Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt vom 26. Mai 1992 wird aufgehoben.
-
-###### § 43 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung und das Gesetz über den Finanzhaushalt des Staates vom 15. Juni 2011 treten am 1. Januar 2012 in Kraft.
+###### § 42–43 \* …
 
 ABl. 49/2011
 
@@ -292,10 +286,13 @@ ABl. 49/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 29.11.2011 | 01.01.2012 | Erstfassung | ABl. 49/2011 |
+| Erlasstitel | 30.05.2023 | 01.01.2024 | geändert | 22/2023 |
 | § 17 Abs. 1 | 21.08.2018 | 01.01.2019 | aufgehoben | 34/2018 |
 | § 17 Abs. 2 | 21.08.2018 | 01.01.2019 | geändert | 34/2018 |
 | § 17 Abs. 2, 1. | 21.08.2018 | 01.01.2019 | geändert | 34/2018 |
+| § 17 Abs. 2, 1. | 30.05.2023 | 01.01.2024 | geändert | 22/2023 |
 | § 17 Abs. 2, 2. | 21.08.2018 | 01.01.2019 | geändert | 34/2018 |
+| § 17 Abs. 2, 2. | 30.05.2023 | 01.01.2024 | geändert | 22/2023 |
 | § 23 Abs. 1<sup>bis</sup> | 21.06.2016 | 01.07.2016 | eingefügt | 25/2016 |
 | § 25 | 26.05.2015 | 01.07.2015 | Titel geändert | 22/2015 |
 | § 25 Abs. 1 | 26.05.2015 | 01.07.2015 | geändert | 22/2015 |
@@ -307,6 +304,8 @@ ABl. 49/2011
 | § 26 Abs. 1 | 26.05.2015 | 01.07.2015 | geändert | 22/2015 |
 | § 33 Abs. 2 | 21.06.2016 | 01.07.2016 | geändert | 25/2016 |
 | § 33 Abs. 3 | 21.06.2016 | 01.07.2016 | eingefügt | 25/2016 |
+| § 42 | 30.05.2023 | 01.01.2024 | aufgehoben | 22/2023 |
+| § 43 | 30.05.2023 | 01.01.2024 | aufgehoben | 22/2023 |
 
 [^1]: RB 611.1
 [^2]: RB 101
