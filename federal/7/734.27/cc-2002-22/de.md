@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Verordnung vom 7. November 2001 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV)"
 short: "NIV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-22-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2002-22-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über elektrische Niederspannungsinstallationen
 
 (Niederspannungs-Installationsverordnung, NIV)
 
-vom 7. November 2001 (Stand am 1. Januar 2023)
+vom 7. November 2001 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -438,7 +438,7 @@ Netzbetreiberinnen dürfen die Aufgaben eines unabhängigen Kontrollorganes oder
 
 Die Kontrollbewilligung wird einer Person erteilt, die in eigener Verantwortung Installationskontrollen durchführt, wenn:
 
-- a. sie fachkundig ist (Art. 8) oder die Berufsprüfung als Elektroprojektleiter Installation und Sicherheit bestanden hat;
+- a.[^48] sie fachkundig ist (Art. 8) oder diejenigen Prüfungsteile der Berufsprüfung als Elektroprojektleiter Installation und Sicherheit bestanden hat, in denen die sicherheitsrelevanten Kompetenzen geprüft werden;
 - b. ihr Ausbildungsstand dem neuesten Stand der Technik entspricht und ihre Weiterbildung gewährleistet ist;
 - c. die internen Arbeitsanweisungen zur Kontrolltätigkeit auf dem neuesten Stand sind;
 - d. sie über geeignete und kalibrierte Mess- und Kontrollgeräte verfügt.
@@ -467,9 +467,9 @@ Die Kontrollbewilligung wird widerrufen, wenn:
 - a. die Voraussetzungen für ihre Erteilung nicht mehr erfüllt sind;
 - b. der Bewilligungsinhaber oder sein Personal trotz Mahnung in schwerwiegender Weise gegen diese Verordnung verstossen.
 
-<sup>3</sup> Die Kontrollbewilligung für einen Betrieb erlischt, wenn im Betrieb keine Person mehr angestellt ist, die über die erforderlichen Fachkenntnisse verfügt.[^48]
+<sup>3</sup> Die Kontrollbewilligung für einen Betrieb erlischt, wenn im Betrieb keine Person mehr angestellt ist, die über die erforderlichen Fachkenntnisse verfügt.[^49]
 
-<sup>4</sup> Das Inspektorat gibt den Widerruf einer Kontrollbewilligung öffentlich bekannt.[^49]
+<sup>4</sup> Das Inspektorat gibt den Widerruf einer Kontrollbewilligung öffentlich bekannt.[^50]
 
 ###### Art. 29 Verzeichnis der Kontrollbewilligungen
 
@@ -487,7 +487,7 @@ Wer an der Planung, Erstellung, Änderung oder Instandstellung der zu kontrollie
 
 ## 2. Abschnitt: Zuständigkeiten und Aufgaben der Kontrollorgane
 
-###### Art. 32[^50] Technische Kontrollen
+###### Art. 32[^51] Technische Kontrollen
 
 <sup>1</sup> Die unabhängigen Kontrollorgane und die akkreditierten Inspektionsstellen führen im Auftrag der Eigentümer von elektrischen Installationen technische Kontrollen durch und stellen die entsprechenden Sicherheitsnachweise aus.
 
@@ -502,13 +502,13 @@ Die Tätigkeiten nach Absatz 1 dürfen nur von akkreditierten Inspektionsstellen
 
 <sup>4</sup> Die Zuständigkeiten für die Kontrollen elektrischer Installationen und die Kontrollperioden sind im Anhang festgelegt.
 
-###### Art. 33[^51] Aufgaben der Netzbetreiberinnen
+###### Art. 33[^52] Aufgaben der Netzbetreiberinnen
 
 <sup>1</sup> Die Netzbetreiberinnen überwachen den Eingang der Sicherheitsnachweise für die elektrischen Installationen, die aus ihren Niederspannungsverteilnetzen versorgt werden, soweit diese Überwachung nicht nach Artikel 34 Absatz 3 dem Inspektorat obliegt.
 
-<sup>1bis</sup> Sie melden dem Inspektorat die Fertigstellung von Energieerzeugungsanlagen, die mit ihrem Niederspannungsverteilnetz verbunden sind, innert 14 Tagen nach Eingang der Sicherheitsnachweise nach Artikel 35 Absatz 3.[^52]
+<sup>1bis</sup> Sie melden dem Inspektorat die Fertigstellung von Energieerzeugungsanlagen, die mit ihrem Niederspannungsverteilnetz verbunden sind, innert 14 Tagen nach Eingang der Sicherheitsnachweise nach Artikel 35 Absatz 3.[^53]
 
-<sup>1ter</sup> Das Inspektorat kann Ausnahmen von der Meldepflicht gewähren oder anordnen.[^53]
+<sup>1ter</sup> Das Inspektorat kann Ausnahmen von der Meldepflicht gewähren oder anordnen.[^54]
 
 <sup>2</sup> Sie prüfen die Sicherheitsnachweise stichprobenweise auf ihre Richtigkeit und ordnen gegebenenfalls die Massnahmen an, die zur Behebung der Mängel erforderlich sind.
 
@@ -529,13 +529,13 @@ Sie führen ein Verzeichnis der von ihnen versorgten elektrischen Installationen
 
 ###### Art. 34 Aufgaben des Inspektorates
 
-<sup>1</sup> Das Inspektorat beaufsichtigt die übrigen Kontrollorgane, die Inhaber einer allgemeinen Installationsbewilligung sowie einer Ersatzbewilligung. Es unterstützt die übrigen Kontrollorgane in der Durchführung der Überwachung der Installationskontrolle und kann die dafür notwendigen Massnahmen anordnen.[^54]
+<sup>1</sup> Das Inspektorat beaufsichtigt die übrigen Kontrollorgane sowie die Inhaber einer allgemeinen Installationsbewilligung oder einer Ersatzbewilligung. Es unterstützt die übrigen Kontrollorgane in der Durchführung der Überwachung der Installationskontrolle und kann die dafür notwendigen Massnahmen anordnen.[^55]
 
-<sup>2</sup> Es kontrolliert die elektrischen Installationen, die weder von einem unabhängigen Kontrollorgan noch von einer akkreditierten Inspektionsstelle kontrolliert werden.[^55]
+<sup>2</sup> Es kontrolliert die elektrischen Installationen, die weder von einem unabhängigen Kontrollorgan noch von einer akkreditierten Inspektionsstelle kontrolliert werden.[^56]
 
 <sup>3</sup> Soweit die Durchführung technischer Kontrollen von elektrischen Installationen nach Artikel 32 Absatz 2 akkreditierten Inspektionsstellen übertragen worden ist, überwacht das Inspektorat den Eingang der Sicherheitsnachweise und prüft diese stichprobenweise auf ihre Richtigkeit. Artikel 33 Absätze 3 und 4 gelten sinngemäss.
 
-<sup>3bis</sup> Es kann einem Eigentümer von Installationen auf dessen Antrag die Führung und Überwachung eines Verzeichnisses über den Eingang der Sicherheitsnachweise übertragen.[^56]
+<sup>3bis</sup> Es kann einem Eigentümer von Installationen auf dessen Antrag die Führung und Überwachung eines Verzeichnisses über den Eingang der Sicherheitsnachweise übertragen.[^57]
 
 <sup>4</sup> Das Inspektorat entscheidet in Streitfällen, ob eine elektrische Installation den Vorschriften dieser Verordnung entspricht.
 
@@ -548,25 +548,25 @@ Sie führen ein Verzeichnis der von ihnen versorgten elektrischen Installationen
 Übernimmt der Eigentümer vom Ersteller eine elektrische Installation mit einer Kontrollperiode von 20 Jahren gemäss Anhang, so muss er der Netzbetreiberin bei der Übernahme mit dem Sicherheitsnachweis nach Artikel 37 nachweisen, dass die Installation:
 
 - a. den Vorschriften dieser Verordnung und den Regeln der Technik entspricht; und
-- b. nach Artikel 24 kontrolliert wurde.[^57]
+- b. nach Artikel 24 kontrolliert wurde.[^58]
 
 <sup>2</sup> Handelt es sich um eine Energieerzeugungsanlage nach Artikel 2 Absatz 1 Buchstabe c ohne Verbindung mit einem Niederspannungsverteilnetz zur Einspeisung in eine feste Installation, so muss der Eigentümer den Sicherheitsnachweis bei der Inbetriebnahme dem Inspektorat einreichen.
 
-<sup>3</sup> Übernimmt der Eigentümer vom Ersteller eine Energieerzeugungsanlage nach Artikel 2 Absatz 1 Buchstabe c, die mit einem Niederspannungsverteilnetz verbunden ist, so veranlasst er innerhalb von zwei Monaten eine Abnahmekontrolle der Energieerzeugungsanlage durch ein unabhängiges Kontrollorgan oder eine akkreditierte Inspektionsstelle. Er reicht innerhalb dieser Frist den Sicherheitsnachweis der Netzbetreiberin oder, bei Installationen nach Artikel 32 Absatz 2, dem Inspektorat ein.[^58]
+<sup>3</sup> Übernimmt der Eigentümer vom Ersteller eine Energieerzeugungsanlage nach Artikel 2 Absatz 1 Buchstabe c, die mit einem Niederspannungsverteilnetz verbunden ist, so veranlasst er innerhalb von zwei Monaten eine Abnahmekontrolle der Energieerzeugungsanlage durch ein unabhängiges Kontrollorgan oder eine akkreditierte Inspektionsstelle. Er reicht innerhalb dieser Frist den Sicherheitsnachweis der Netzbetreiberin oder, bei Installationen nach Artikel 32 Absatz 2, dem Inspektorat ein.[^59]
 
-<sup>4</sup> Übernimmt der Eigentümer vom Ersteller eine elektrische Installation mit einer Kontrollperiode von weniger als 20 Jahren gemäss Anhang, so veranlasst er innerhalb von sechs Monaten eine Abnahmekontrolle durch ein unabhängiges Kontrollorgan oder eine akkreditierte Inspektionsstelle. Er reicht innerhalb dieser Frist den Sicherheitsnachweis der Netzbetreiberin oder, bei Installationen nach Artikel 32 Absatz 2, dem Inspektorat ein.[^59]
+<sup>4</sup> Übernimmt der Eigentümer vom Ersteller eine elektrische Installation mit einer Kontrollperiode von weniger als 20 Jahren gemäss Anhang, so veranlasst er innerhalb von sechs Monaten eine Abnahmekontrolle durch ein unabhängiges Kontrollorgan oder eine akkreditierte Inspektionsstelle. Er reicht innerhalb dieser Frist den Sicherheitsnachweis der Netzbetreiberin oder, bei Installationen nach Artikel 32 Absatz 2, dem Inspektorat ein.[^60]
 
 ###### Art. 36 Periodische Nachweise
 
 <sup>1</sup> Die Netzbetreiberinnen fordern die Eigentümer, deren elektrische Installationen aus ihrem Niederspannungsverteilnetz versorgt werden, mindestens sechs Monate vor Ablauf der Kontrollperiode schriftlich auf, den Sicherheitsnachweis nach Artikel 37 bis zum Ende der Kontrollperiode einzureichen.
 
-<sup>1bis</sup> Die Vertreter von Zusammenschlüssen zum Eigenverbrauch (Art. 18 Abs. 1 Bst. a der Energieverordnung vom 1. November 2017[^60]) melden der Netzbetreiberin die Eigentümer von elektrischen Installationen innerhalb des Zusammenschlusses. Die Eigentümer unterstützen die Vertreter entsprechend und melden ihnen insbesondere Eigentümerwechsel.[^61]
+<sup>1bis</sup> Die Vertreter von Zusammenschlüssen zum Eigenverbrauch (Art. 18 Abs. 1 Bst. a der Energieverordnung vom 1. November 2017[^61]) melden der Netzbetreiberin die Eigentümer von elektrischen Installationen innerhalb des Zusammenschlusses. Die Eigentümer unterstützen die Vertreter entsprechend und melden ihnen insbesondere Eigentümerwechsel.[^62]
 
-<sup>2</sup> Das Inspektorat fordert die Eigentümer von Spezialinstallationen nach Anhang Ziffer 1 und die Eigentümer von Energieerzeugungsanlagen nach Artikel 35 Absatz 2 mindestens sechs Monate vor Ablauf der Kontrollperiode schriftlich auf, den Sicherheitsnachweis einzureichen.[^62]
+<sup>2</sup> Das Inspektorat fordert die Eigentümer von Spezialinstallationen nach Anhang Ziffer 1 und die Eigentümer von Energieerzeugungsanlagen nach Artikel 35 Absatz 2 mindestens sechs Monate vor Ablauf der Kontrollperiode schriftlich auf, den Sicherheitsnachweis einzureichen.[^63]
 
 <sup>3</sup> Diese Frist kann bis längstens ein Jahr nach Ablauf der festgelegten Kontrollperiode verlängert werden. Wird der Sicherheitsnachweis trotz zweimaliger Mahnung nicht innerhalb der festgesetzten Frist eingereicht, so übergibt die Netzbetreiberin dem Inspektorat die Durchsetzung der periodischen Kontrolle.
 
-<sup>3bis</sup> Die Inhaber von Bewilligungen für Arbeiten an betriebseigenen Installationen gemäss Artikel 13 sind vom Inspektorat mindestens sechs Monate vor Ablauf jeder dritten Kontrollperiode, die Inhaber einer eingeschränkten Installationsbewilligung nach den Artikeln 14 und 15 vor Ablauf jeder Kontrollperiode schriftlich aufzufordern, die Bescheinigung der von ihnen beigezogenen akkreditierten Inspektionsstelle einzureichen.[^63]
+<sup>3bis</sup> Die Inhaber von Bewilligungen für Arbeiten an betriebseigenen Installationen gemäss Artikel 13 sind vom Inspektorat mindestens sechs Monate vor Ablauf jeder dritten Kontrollperiode, die Inhaber einer eingeschränkten Installationsbewilligung nach den Artikeln 14 und 15 vor Ablauf jeder Kontrollperiode schriftlich aufzufordern, die Bescheinigung der von ihnen beigezogenen akkreditierten Inspektionsstelle einzureichen.[^64]
 
 <sup>4</sup> Die Kontrollperioden für die einzelnen elektrischen Installationen sind im Anhang festgelegt. Das Inspektorat kann in Ausnahmefällen Abweichungen von diesen Kontrollperioden bewilligen.
 
@@ -577,7 +577,7 @@ Sie führen ein Verzeichnis der von ihnen versorgten elektrischen Installationen
 Der Sicherheitsnachweis muss mindestens die folgenden Angaben enthalten:
 
 - a. Adresse der Installation und des Eigentümers;
-- b.[^64] Beschreibung der Installation einschliesslich angewendeter Normen und allfälliger Besonderheiten;
+- b.[^65] Beschreibung der Installation einschliesslich angewendeter Normen und allfälliger Besonderheiten;
 - c. Kontrollperiode;
 - d. Name und Adresse des Installateurs;
 - e. Ergebnisse der betriebsinternen Schlusskontrolle nach Artikel 24;
@@ -588,7 +588,7 @@ Der Sicherheitsnachweis muss mindestens die folgenden Angaben enthalten:
 Der Sicherheitsnachweis muss unterzeichnet werden:
 
 - a. von den Personen, welche die Kontrolle durchgeführt haben; und
-- b. von einer der kontrollberechtigten Personen, welche in der Installationsbewilligung aufgeführt sind.[^65]
+- b. von einer der kontrollberechtigten Personen, welche in der Installationsbewilligung aufgeführt sind.[^66]
 
 <sup>3</sup> Das UVEK legt den technischen Inhalt des Sicherheitsnachweises fest. Es hört dabei das Inspektorat und die Fachorganisationen an.
 
@@ -614,17 +614,17 @@ Der Sicherheitsnachweis muss unterzeichnet werden:
 
 <sup>3</sup> Werden innerhalb der festgesetzten Frist die Mängel nicht behoben oder die angeordneten Massnahmen nicht durchgeführt, so übergibt die Netzbetreiberin die Durchsetzung dem Inspektorat.
 
-<sup>3bis</sup> Das Inspektorat setzt eine weitere Frist für die Behebung der Mängel. Verstreicht diese, ohne dass die Mängel behoben werden, so kann es die Behebung dieser Mängel auf Kosten des Eigentümers der Installation durch Dritte anordnen oder die Stromzufuhr der betroffenen Anlageteile unterbrechen oder unterbrechen lassen, soweit diese insbesondere nicht dem unmittelbaren Notbedarf dienen.[^66]
+<sup>3bis</sup> Das Inspektorat setzt eine weitere Frist für die Behebung der Mängel. Verstreicht diese, ohne dass die Mängel behoben werden, so kann es die Behebung dieser Mängel auf Kosten des Eigentümers der Installation durch Dritte anordnen oder die Stromzufuhr der betroffenen Anlageteile unterbrechen oder unterbrechen lassen, soweit diese insbesondere nicht dem unmittelbaren Notbedarf dienen.[^67]
 
-<sup>4</sup> Es kann weitere interessierte Stellen, insbesondere die kantonale Brandschutzbehörde oder die zuständige Gebäudeversicherung, über die Mängel der elektrischen Installationen und die Weigerung des Eigentümers der Installation, diese zu beheben, informieren.[^67]
+<sup>4</sup> Es kann weitere interessierte Stellen, insbesondere die kantonale Brandschutzbehörde oder die zuständige Gebäudeversicherung, über die Mängel der elektrischen Installationen und die Weigerung des Eigentümers der Installation, diese zu beheben, informieren.[^68]
 
-# 5. Kapitel: Gebühren, Strafbestimmungen[^68]
+# 5. Kapitel: Gebühren, Strafbestimmungen[^69]
 
 ###### Art. 41 Gebühren
 
-Für die Kontrolltätigkeit und für Verfügungen nach dieser Verordnung erhebt das Inspektorat Gebühren nach den Artikeln 9 und 10 der Verordnung vom 7. Dezember 1992[^69] über das Eidgenössische Starkstrominspektorat.
+Für die Kontrolltätigkeit und für Verfügungen nach dieser Verordnung erhebt das Inspektorat Gebühren nach den Artikeln 9 und 10 der Verordnung vom 7. Dezember 1992[^70] über das Eidgenössische Starkstrominspektorat.
 
-###### Art. 42[^70] Strafbestimmungen
+###### Art. 42[^71] Strafbestimmungen
 
 Nach Artikel 55 Absatz 3 EleG wird bestraft, wer:
 
@@ -644,11 +644,11 @@ Nach Artikel 55 Absatz 3 EleG wird bestraft, wer:
 
 ###### Art. 43 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. September 1989[^71] über elektrische Niederspannungsinstallationen wird aufgehoben.
+Die Verordnung vom 6. September 1989[^72] über elektrische Niederspannungsinstallationen wird aufgehoben.
 
 ###### Art. 44 Übergangsbestimmungen
 
-<sup>1</sup> und <sup>2</sup> …[^72]
+<sup>1</sup> und <sup>2</sup> …[^73]
 
 <sup>3</sup> Nach bisherigem Recht ausgestellte Anerkennungen der Fachkundigkeit behalten ihre Gültigkeit.
 
@@ -667,9 +667,9 @@ Die laufenden Kontrollperioden auf Grund des bisherigen Rechts werden unverände
 
 <sup>8</sup> Netzbetreiberinnen dürfen die Aufgaben eines unabhängigen Kontrollorganes oder einer akkreditierten Inspektionsstelle während längstens sechs Monaten nach dem Inkrafttreten dieser Verordnung wahrnehmen, ohne den Anforderungen von Artikel 26 Absatz 3 zu entsprechen.
 
-###### Art. 44a[^73] Übergangsbestimmungen zur Änderung vom 23. August 2017
+###### Art. 44a[^74] Übergangsbestimmungen zur Änderung vom 23. August 2017
 
-<sup>1</sup> Anerkennungen der Fachkundigkeit oder der Kontrollberechtigung, die vor dem Inkrafttreten der Änderung vom 23. August 2017 oder auf der Grundlage der Reglemente des EIT.swiss[^74] über die Durchführung der Berufs- und höheren Fachprüfungen im Elektro- und Telematik-Installationsgewerbe vom 28. Mai 2003 oder über die Durchführung der Praxisprüfung vom 14. Dezember 2009 ausgestellt wurden, behalten ihre Gültigkeit.
+<sup>1</sup> Anerkennungen der Fachkundigkeit oder der Kontrollberechtigung, die vor dem Inkrafttreten der Änderung vom 23. August 2017 oder auf der Grundlage der Reglemente des EIT.swiss[^75] über die Durchführung der Berufs- und höheren Fachprüfungen im Elektro- und Telematik-Installationsgewerbe vom 28. Mai 2003 oder über die Durchführung der Praxisprüfung vom 14. Dezember 2009 ausgestellt wurden, behalten ihre Gültigkeit.
 
 <sup>2</sup> Betriebe, die vor dem Inkrafttreten der Änderung vom 23. August 2017 eine Installationsbewilligung erhalten haben, müssen die Betriebsorganisation innerhalb von drei Jahren nach dem Inkrafttreten dieser Änderung den Anforderungen von Artikel 9 anpassen.
 
@@ -796,30 +796,31 @@ Anhang
 [^45]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
 [^46]: SR 946.512
 [^47]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^48]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^48]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 766).
 [^49]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^50]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^51]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^52]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
+[^52]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^53]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
-[^54]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^55]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^56]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^57]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^58]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
-[^59]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
-[^60]: SR 730.01
-[^61]: Eingefügt durch Ziff. II der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
-[^62]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^63]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^64]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^54]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
+[^55]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 766).
+[^56]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^57]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^58]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^59]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
+[^60]: Eingefügt durch Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 372).
+[^61]: SR 730.01
+[^62]: Eingefügt durch Ziff. II der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 828).
+[^63]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^64]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^65]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^66]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^67]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^66]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^67]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
 [^68]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^69]: SR 734.24
-[^70]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^71]: [AS 1989 1834; 1992 2499 Art. 15 Ziff. 1; 1997 1008 Anhang Ziff. 3; 1998 54 Anhang Ziff. 4; 1999 704 Ziff. II 20; 2000 762 Ziff. I 4]
-[^72]: Aufgehoben durch Ziff. IV 24 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^73]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
-[^74]: Die Bezeichnung des Verbands wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 22. Juni 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^69]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^70]: SR 734.24
+[^71]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^72]: [AS 1989 1834; 1992 2499 Art. 15 Ziff. 1; 1997 1008 Anhang Ziff. 3; 1998 54 Anhang Ziff. 4; 1999 704 Ziff. II 20; 2000 762 Ziff. I 4]
+[^73]: Aufgehoben durch Ziff. IV 24 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^74]: Eingefügt durch Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4981).
+[^75]: Die Bezeichnung des Verbands wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 22. Juni 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
