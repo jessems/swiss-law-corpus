@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "33.11"
 title: "Verordnung über kantons- und bundesrechtliche Ordnungsbussen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/33.11/versions/7258/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/33.11/versions/7835/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33786"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les amendes d'ordre de droit cantonal et de droit fédéral
 
 (OCAO)
 
-du 23.11.2021 (version entrée en vigueur le 01.01.2022)
+du 23.11.2021 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -114,17 +114,17 @@ Arrête:
 
 ###### Art. A1-1 Législation sur la détention des chiens
 
-<sup>1</sup> Loi du 2 novembre 2006 sur la détention des chiens (LDCh) et règlement du 11 mars 2008 sur la détention des chiens (RDCh):
+<sup>1</sup> Loi du 2 novembre 2006 sur la détention des chiens (LDCh) et règlement du 13 juin 2023 sur la détention des chiens (RDCh):
 
-| Numéro d'amende d'ordre | Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 49 al. 1 RDCh) | Montant forfaitaire |
+| Numéro d'amende d'ordre | Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh) | Montant forfaitaire |
 |---|---|---|
-| FR 101 | Introduction d'un chien interdit dans le canton pour une durée supérieure à la limite légale et détenu de manière non conforme à la législation (sans port de la laisse et/ou sans port de la muselière) (art. 19 al. 1 / 20 al. 2 LDCh) | Fr. 300.– |
-| FR 102 | Introduction d'un chien interdit dans le canton pour une durée respectant la limite légale mais détenu de manière non conforme à la législation (sans port de la laisse et/ou sans port de la muselière) (art. 19 al. 1 / 20 al. 2 LDCh) | Fr. 250.– |
-| FR 103 | Introduction d'un chien interdit dans le canton pour une durée supérieure à la limite légale mais détenu de manière conforme à la législation (avec port de la laisse et de la muselière) (art. 19 al. 1 / 20 al. 2 LDCh) | Fr. 200.– |
+| FR 101 | Introduction d'un chien interdit dans le canton pour une durée supérieure à la limite légale et détenu de manière non conforme à la législation (sans port de la laisse et/ou sans port de la muselière) (art. 20 al. 2 LDCh) | Fr. 300.– |
+| FR 102 | Introduction d'un chien interdit dans le canton pour une durée respectant la limite légale mais détenu de manière non conforme à la législation (sans port de la laisse et/ou sans port de la muselière) (art. 20 al. 2 LDCh) | Fr. 250.– |
+| FR 103 | Introduction d'un chien interdit dans le canton pour une durée supérieure à la limite légale mais détenu de manière conforme à la législation (avec port de la laisse et de la muselière) (art. 20 al. 2 LDCh) | Fr. 200.– |
 | FR 104 | Animal hors du contrôle de son détenteur ou de sa détentrice (art. 35 al. 2 LDCh) | Fr. 100.– |
 | FR 105 | Exercice de pratiques interdites (art. 36 al. 1 LDCh) | Fr. 250.– |
 | FR 106 | Chien portant préjudice aux exploitations agricoles, à la nature et aux autres animaux (art. 38 al. 1 LDCh) | Fr. 150.– |
-| FR 107 | Infraction aux prescriptions sur les accès autorisés sous conditions (art. 38 al. 2 LDCh / art. 49 al. 1 RDCh) | Fr. 150.– |
+| FR 107 | Infraction aux prescriptions sur les accès autorisés sous conditions (art. 38 al. 2 LDCh / art. 26 al. 1 RDCh) | Fr. 150.– |
 
 ###### Art. A1-2 Législation sur la gestion des déchets
 
@@ -201,9 +201,23 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 23.11.2021 | Acte | acte de base | 01.01.2022 | 2021_148 |
+| 13.06.2023 | Art. A1-1 al. 1 | modifié | 01.01.2024 | 2023_051 |
+| 13.06.2023 | Art. A1-1 al. 1, Tableau, "FR 101" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 01.01.2024 | 2023_051 |
+| 13.06.2023 | Art. A1-1 al. 1, Tableau, "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | renommé | 01.01.2024 | 2023_051 |
+| 13.06.2023 | Art. A1-1 al. 1, Tableau, "FR 102" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 01.01.2024 | 2023_051 |
+| 13.06.2023 | Art. A1-1 al. 1, Tableau, "FR 103" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 01.01.2024 | 2023_051 |
+| 13.06.2023 | Art. A1-1 al. 1, Tableau, "FR 104" / "Montant forfaitaire" | modifié | 01.01.2024 | 2023_051 |
+| 13.06.2023 | Art. A1-1 al. 1, Tableau, "FR 107" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 01.01.2024 | 2023_051 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. A1-1 al. 1 | modifié | 13.06.2023 | 01.01.2024 | 2023_051 |
+| Art. A1-1 al. 1, Tableau, "FR 101" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 13.06.2023 | 01.01.2024 | 2023_051 |
+| Art. A1-1 al. 1, Tableau, "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | renommé | 13.06.2023 | 01.01.2024 | 2023_051 |
+| Art. A1-1 al. 1, Tableau, "FR 102" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 13.06.2023 | 01.01.2024 | 2023_051 |
+| Art. A1-1 al. 1, Tableau, "FR 103" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 13.06.2023 | 01.01.2024 | 2023_051 |
+| Art. A1-1 al. 1, Tableau, "FR 104" / "Montant forfaitaire" | modifié | 13.06.2023 | 01.01.2024 | 2023_051 |
+| Art. A1-1 al. 1, Tableau, "FR 107" / "Infractions (art. 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 LDCh et art. 26 al. 1 RDCh)" | modifié | 13.06.2023 | 01.01.2024 | 2023_051 |
