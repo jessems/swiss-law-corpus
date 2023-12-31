@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Verordnung über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2023-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/7805/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.21/versions/8015/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Einreihung der Funktionen des Staatspersonals
 
-vom 29.11.2022 (Fassung in Kraft getreten am 01.08.2023)
+vom 29.11.2022 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -89,7 +89,7 @@ beschliesst:
 - 3 00 UNTERRICHTSWESEN
   -  Primarschulen
   -  Orientierungsschulen (OS)
-  -  Schulen für berufliche Grundbildung
+  -  Berufsfachschulen
   -  Höhere Fachschulen (HF)
   -  Fachhochschulen (HSW-FR, HSA-FR, HTA-FR, HfG-FR)
   -  Pädagogische Hochschule Freiburg (HEP-PH FR)
@@ -136,7 +136,7 @@ beschliesst:
 
 **ASS** Amt für Strassenverkehr und Schifffahrt
 
-**BS** Berufsfachschule
+**BFS** Berufsfachschulen
 
 **ETH/HS** Eidgenössische Technische Hochschule/Hochschule
 
@@ -182,7 +182,7 @@ beschliesst:
 
 **PH** Pädagogische Hochschule
 
-**Pol SiAss** Polizeiliche/r Sicherheitsassistent/in
+**Pol SiAss** Polizeiliche Sicherheitsassistentin/Polizeilicher Sicherheitsassistent
 
 **RAV** Regionale Arbeitsvermittlungszentren
 
@@ -228,32 +228,38 @@ beschliesst:
 | 1 10 170 | Verwaltungssachbearbeiter/in | 12–14 | a |
 | 1 10 180 | Höhere Verwaltungssachbearbeiterin/ Höherer Verwaltungssachbearbeiter | 16–18 | b |
 | 1 10 190 | Dipl. Verwaltungssachbearbeiter/in | 18–20 |  |
-| 1 10 210 | Bürochef/in | 13–15 |  |
-| 1 10 230 | Adjunkt/in der Sektionschefin/des Sektionschefs | 14–18 |  |
-| 1 10 250 | Adjunkt/in der Sektorchefin/des Sektorchefs | 14–18 |  |
+| 1 10 210 | … | … | … |
+| 1 10 230 | … | … | … |
+| 1 10 250 | … | … | … |
 | 1 10 280 | Zivilstandsbeamtin/Zivilstandsbeamter | 14 | a |
-| 1 10 290 | Leiter/in des regionalen Zivilstandsamts | 16 | b |
-| 1 10 330 | Verwaltungsadjunkt/in | 16–22 |  |
-| 1 10 350 | Sektionschef/in | 18–24 |  |
-| 1 10 370 | Sektorchef/in | 18–24 |  |
+| 1 10 290 | … | … | … |
+| 1 10 320 | Gruppenleiter/in | 12–20 (22\*) |  |
+| 1 10 330 | … | … | … |
+| 1 10 350 | … | … | … |
+| 1 10 370 | … | … | … |
 | 1 10 410 | Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter | 20–24 | b |
 | 1 10 430 | Jurist/in | 20–24 | b |
 | 1 10 450 | Wirtschaftswissenschaftler/in | 20–24 | b |
-| 1 10 490 | Adjunkt/in der Amtsvorsteherin/des Amtsvorstehers | 16–26 |  |
+| 1 10 480 | Adjunkt/in eines Kaders | 12–26 |  |
+| 1 10 490 | … | … | … |
 | 1 10 510 | Adjunkt/in der Direktorin/des Direktors (für die Anstalten gemäss Artikel 2 StPR) | 23–26 |  |
+| 1 10 520 | Kader B | 20–26 (28\*) |  |
 | 1 10 570 | Stellvertretende Amtsvorsteherin/Stellvertretender Amtsvorsteher | 25–32 | a |
 | 1 10 590 | Stellvertretende Direktorin/Stellvertretender Direktor (für die Anstalten gemäss Artikel 2 StPR) | 27–30 |  |
+| 1 10 620 | Kader A | 26–28 (30\*) |  |
 | 1 10 630 | Grundbuchverwalter/in | 24–30 |  |
 | 1 10 650 | Wissenschaftliche Beraterin/Wissenschaftlicher Berater | 26–30 |  |
 | 1 10 670 | Juristische Beraterin/Juristischer Berater | 26–30 |  |
 | 1 10 690 | Wirtschaftswissenschaftliche Beraterin/Wirtschaftswissenschaftlicher Berater | 26–30 |  |
 | 1 10 710 | Amtsvorsteher/in | 24–36 | a |
-| 1 10 720 | Direktor/in einer kulturellen Institution | 28–30 |  |
-| 1 10 725 | Stellvertretende Direktorin/Stellvertretender Direktor einer kulturellen Institution | 25–28 |  |
+| 1 10 720 | … | … | … |
+| 1 10 725 | … | … | … |
 | 1 10 730 | Generalsekretär/in | 34 | a |
 | 1 10 750 | Direktor/in (für die Anstalten nach Artikel 2 StPR) | 28–36 | a |
 | 1 10 770 | Verwalter/in (für die Anstalten nach Artikel 2 StPR) | 30–34 |  |
-| 1 10 790 | Vizeoberamtfrau /Vizeoberamtmann | 25–28 | a |
+| 1 10 790 | Vizeoberamtfrau /Vizeoberamtmann | 28–30 | a |
+
+*\*Ausnahmeklasse*
 
 ### 1 20 Übersetzung
 
@@ -265,7 +271,7 @@ beschliesst:
 |---|---|---|---|
 | 1 20 010 | Dolmetscher/in | 18 |  |
 | 1 20 030 | Übersetzer/in | 22 | a |
-| 1 20 050 | Chefübersetzer/in | 26–28 |  |
+| 1 20 050 | … | … | … |
 
 ### 1 30 Buchhaltung – Kasse – Finanzkontrolle
 
@@ -279,8 +285,8 @@ beschliesst:
 | 1 30 020 | Sachbearbeiter/in Buchhaltung | 12–14 |  |
 | 1 30 090 | Finanzinspektor/in | 18–22 | a |
 | 1 30 110 | Buchhaltungsfachfrau/Buchhaltungsfachmann | 16–18 | a |
-| 1 30 130 | Chefbuchhalter/in | 18–22 |  |
-| 1 30 150 | Chef/in der Staatsbuchhaltung | 29–30 |  |
+| 1 30 130 | … | … | … |
+| 1 30 150 | … | … | … |
 
 ### 1 40 Einschätzung – Kontrolle – Revision
 
@@ -294,9 +300,9 @@ beschliesst:
 | 1 40 030 | Steuereinschätzer/in | 12–15 | a |
 | 1 40 070 | Hauptsteuereinschätzer/in | 16–17 |  |
 | 1 40 130 | Revisor/in | 19–23 | b |
-| 1 40 170 | Sektorchef/in–Adjunkt/in KSTV | 20–25 |  |
-| 1 40 190 | Sektorchef/in KSTV | 24–27 |  |
-| 1 40 210 | Sektionschef/in KSTV | 28–29 |  |
+| 1 40 170 | … | … | … |
+| 1 40 190 | … | … | … |
+| 1 40 210 | … | … | … |
 
 ### 1 50 Staatsarchiv – Bibliotheken - Mediatheken
 
@@ -310,7 +316,7 @@ beschliesst:
 | 1 50 070 | Fachfrau/Fachmann Information und Dokumentation | 08–10 | a |
 | 1 50 110 | Bibliothekar/in-Mediathekar/in | 15–18 | a |
 | 1 50 150 | Wissenschaftliche Bibliothekarin-Mediathekarin/Wissenschaftlicher Bibliothekar-Mediathekar | 18–20 | b |
-| 1 50 190 | Chef/in eines Sektors/einer Einheit | 22–24 | b |
+| 1 50 190 | … | … | … |
 
 ### 1 55 Regionale Arbeitsvermittlungszentren (RAV)
 
@@ -321,7 +327,7 @@ beschliesst:
 | Kodierungen | Funktionen | Klassen | Status |
 |---|---|---|---|
 | 1 55 010 | Personalberater/in RAV | 16–18 | a |
-| 1 55 050 | Gruppenleiter/in RAV | 20–22 |  |
+| 1 55 050 | … | … | … |
 
 ### 1 60 Kantonale Sozialversicherungsanstalt (KSVA)
 
@@ -348,7 +354,7 @@ beschliesst:
 |---|---|---|---|
 | 2 10 010 | Substitut/in beim Betreibungsamt | 16–20 |  |
 | 2 10 020 | Weibel/in beim Betreibungsamt | 14 |  |
-| 2 10 040 | Weibel/in-Sektorchef/in beim Betreibungsamt | 15 |  |
+| 2 10 040 | … | … | … |
 | 2 10 060 | Weibel/in beim Konkursamt | 11 |  |
 | 2 10 070 | Substitut/in beim Konkursamt | 20 |  |
 | 2 10 090 | Vorsteher/in des Betreibungsamtes | 22–26 | a |
@@ -446,7 +452,7 @@ beschliesst:
 
 | Kodierungen | Funktionen | Klassen | Status |
 |---|---|---|---|
-| 2 50 010 | Instruktor/in ZS | 14–16 | b |
+| 2 50 020 | Instruktor/in ZS | 14–16 | b |
 
 ## 3 00 UNTERRICHTSWESEN
 
@@ -480,17 +486,17 @@ beschliesst:
 | 3 20 150 | Stellvertretende Schuldirektorin der Orientierungsschule/ Stellvertretender Direktor der Orientierungsschule | 24 |  |
 | 3 20 160 | Schuldirektor/in der Orientierungsschule | 28 | a |
 
-### 3 30 Schulen für berufliche Grundbildung
+### 3 30 Berufsfachschulen (BFS)
 
 ###### Art. A2-16
 
-<sup>1</sup> Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Schulen für berufliche Grundbildung»:
+<sup>1</sup> Die Einreihung der Funktionen des Staatspersonals des Bereichs «Unterrichtswesen» für den Unterbereich «Berufsfachschulen (BFS)»:
 
 | Kodierungen | Funktionen | Klassen | Status |
 |---|---|---|---|
 | 3 30 030 | Berufsfachschullehrer/in | 22–25 | b |
-| 3 30 070 | Abteilungsvorsteher/in BS | 25–27 | a |
-| 3 30 110 | Direktor/in einer Schule der beruflichen Grundbildung | 30 | a |
+| 3 30 070 | Abteilungsvorsteher/in BFS | 26–27 | a |
+| 3 30 110 | Direktor/in einer Berufsfachschule | 30 | a |
 
 ### 3 35 Höhere Fachschulen (HF)
 
@@ -556,7 +562,7 @@ beschliesst:
 |---|---|---|---|
 | 3 60 010 | Pädagogische Mitarbeiterin/Pädagogischer Mitarbeiter | 19–25 | a |
 | 3 60 070 | Berufs-, Studien- und Laufbahnberater/in | 22 |  |
-| 3 60 090 | Schulverwalter/in | 19–24 |  |
+| 3 60 090 | … | … | … |
 | 3 60 110 | Schulinspektor/in | 26–29 | a |
 
 ### 3 70 Konservatorium Freiburg (KF)
@@ -600,8 +606,8 @@ beschliesst:
 |---|---|---|---|
 | 4 10 030 | Spezialhandwerker/in | 04–06 | a |
 | 4 10 050 | Qualifizierte Handwerkerin/Qualifizierter Handwerker | 08–10 | a |
-| 4 10 070 | Vorarbeiter/in | 13–15 |  |
-| 4 10 090 | Werkstattchef/in | 13–15 |  |
+| 4 10 070 | … | … | … |
+| 4 10 090 | … | … | … |
 
 ### 4 15 Lagerpersonal
 
@@ -613,7 +619,7 @@ beschliesst:
 |---|---|---|---|
 | 4 15 010 | Materialverwalter/in | 07–09 |  |
 | 4 15 030 | Magaziner/in | 07–09 |  |
-| 4 15 050 | Chefmagaziner/in | 10–12 |  |
+| 4 15 050 | … | … | … |
 
 ### 4 20 Hauswirtschaftspersonal
 
@@ -639,7 +645,7 @@ beschliesst:
 | 4 25 010 | Reinigungspersonal | 03–05 |  |
 | 4 25 030 | Hilfshauswart/in | 04–06 |  |
 | 4 25 050 | Hauswart/in | 11 | a |
-| 4 25 070 | Chefhauswart/in | 12–13 |  |
+| 4 25 070 | … | … | … |
 
 ### 4 30 Strassenunterhalt
 
@@ -652,7 +658,7 @@ beschliesst:
 | 4 30 010 | Strassenwärter/in | 06–08 | a |
 | 4 30 050 | Chauffeur/in–Strassenwärter/in | 09 | a |
 | 4 30 070 | Chauffeur/in-Maschinist/in | 09 | a |
-| 4 30 110 | Equipenchef/in | 12 | a |
+| 4 30 110 | … | … | … |
 
 ### 4 40 Aufsicht
 
@@ -711,15 +717,15 @@ beschliesst:
 | 5 10 090 | Technische Assistentin/Technischer Assistent | 12–14 |  |
 | 5 10 110 | Technische Sachbearbeiterin/Technischer Sachbearbeiter | 12–14 | a |
 | 5 10 130 | Höhere technische Sachbearbeiterin/Höherer technischer Sachbearbeiter | 16–18 | b |
-| 5 10 170 | Technische Chefin/Technischer Chef | 16–18 |  |
+| 5 10 170 | … | … | … |
 | 5 10 190 | Techniker/in | 12–14 |  |
 | 5 10 220 | Arbeitsinspektor/in | 17–21 |  |
 | 5 10 230 | Dipl. technische Sachbearbeiterin B/Dipl. technischer Sachbearbeiter B | 16–18 | a |
 | 5 10 240 | Dipl. technische Sachbearbeiterin A/Dipl. technischer Sachbearbeiter A | 18–20 | a |
-| 5 10 250 | Adjunkt/in der Leiterin/des Leiters eines technischen Dienstes | 16–22 |  |
-| 5 10 270 | Leiter/in eines technischen Dienstes | 18–24 |  |
-| 5 10 290 | Sektionschef/in FH – Sektorchef/in FH | 20–24 |  |
-| 5 10 330 | Sektionschef/in ETH/HS – Sektorchef/in ETH/HS | 24–28 |  |
+| 5 10 250 | … | … | … |
+| 5 10 270 | … | … | … |
+| 5 10 290 | … | … | … |
+| 5 10 330 | … | … | … |
 
 ### 5 15 Amt für Strassenverkehr und Schifffahrt (ASS)
 
@@ -741,7 +747,7 @@ beschliesst:
 
 | Kodierungen | Funktionen | Klassen | Status |
 |---|---|---|---|
-| 5 20 030 | Inventarleiter/in – Redaktor/in | 22–24 |  |
+| 5 20 030 | … | … | … |
 | 5 20 050 | Kunstrestaurator/in | 18–20 |  |
 
 ### 5 25 Archäologie (AAFR)
@@ -754,7 +760,7 @@ beschliesst:
 |---|---|---|---|
 | 5 25 020 | Spezialisierte Ausgrabungstechnikerin/Spezialisierter Ausgrabungstechniker | 16 |  |
 | 5 25 030 | Wissenschaftliche Assistentin/Wissenschaftlicher Assistent AAFR | 18–20 | a |
-| 5 25 050 | Sektorchef/in AAFR | 22–24 |  |
+| 5 25 050 | … | … | … |
 
 ### 5 30 Forstwesen
 
@@ -765,7 +771,7 @@ beschliesst:
 | Kodierungen | Funktionen | Klassen | Status |
 |---|---|---|---|
 | 5 30 010 | Förster/in | 15–16 | a |
-| 5 30 030 | Kreisforstingenieur/in | 28 |  |
+| 5 30 030 | … | … | … |
 
 ### 5 35 Laboratorium
 
@@ -778,7 +784,7 @@ beschliesst:
 | 5 35 070 | Laborant/in | 11–12 | a |
 | 5 35 090 | Fachlaborant/in | 13–14 | a |
 | 5 35 110 | Cheflaborant/in | 15 | a |
-| 5 35 170 | Laborchef/in ETH/HS | 24–28 |  |
+| 5 35 170 | … | … | … |
 
 ### 5 37 Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW)
 
@@ -792,7 +798,7 @@ beschliesst:
 | 5 37 040 | Lebensmittelkontrolleur/in | 16–18 | a |
 | 5 37 060 | Kantonale Lebensmittelinspektorin/Kantonaler Lebensmittelinspektor | 18–20 | a |
 | 5 37 110 | Amtliche Tierärztin/Amtlicher Tierarzt | 22–24 |  |
-| 5 37 120 | Cheftierärztin/Cheftierarzt eines Standorts | 26–27 |  |
+| 5 37 120 | … | … | … |
 
 ### 5 50 Grangeneuve
 
@@ -836,9 +842,9 @@ beschliesst:
 | 5 60 310 | ICT Qualitätsmanager/in | 18–20 |  |
 | 5 60 320 | ICT Sicherheitsbeauftragte/r | 21–25 |  |
 | 5 60 340 | ICT Architekt/in | 21–25 |  |
-| 5 60 440 | Sektorchef/in ITA | 18–24 |  |
-| 5 60 490 | Adjunkt/in der Sektionschefin/des Sektionschefs ITA | 24–26 |  |
-| 5 60 510 | Sektionschef/in ITA | 27–28 |  |
+| 5 60 440 | … | … | … |
+| 5 60 490 | … | … | … |
+| 5 60 510 | … | … | … |
 
 ## 6 00 SPITAL– UND SOZIALWESEN
 
@@ -977,13 +983,117 @@ beschliesst:
 | 29.11.2022 | Erlass | Grunderlass | 01.01.2023 | 2022_122 |
 | 06.07.2023 | Art. A2-10 Abs. 1, Tabelle, "2 30 460" | eingefügt | 01.08.2023 | 2023_066 |
 | 06.07.2023 | Art. A2-10 Abs. 1, Tabelle, "2 30 470" / "Funktionen" | geändert | 01.08.2023 | 2023_066 |
+| 12.12.2023 | Art. A1-1 Abs. 1, 3 00, 3 30 | geändert | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A1-2 Abs. 1 | geändert | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1 | geändert | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 210" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 230" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 250" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 290" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 320" | eingefügt | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 330" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 350" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 370" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 480" | eingefügt | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 490" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 520" | eingefügt | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 620" | eingefügt | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 720" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 725" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-1 Abs. 1, Tabelle, "1 10 790" / "Klassen" | geändert | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-2 Abs. 1, Tabelle, "1 20 050" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-3 Abs. 1, Tabelle, "1 30 130" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-3 Abs. 1, Tabelle, "1 30 150" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-4 Abs. 1, Tabelle, "1 40 170" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-4 Abs. 1, Tabelle, "1 40 190" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-4 Abs. 1, Tabelle, "1 40 210" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-5 Abs. 1, Tabelle, "1 50 190" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-6 Abs. 1, Tabelle, "1 55 050" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-8 Abs. 1, Tabelle, "2 10 040" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-13 Abs. 1, Tabelle, "2 50 020" | umbenannt | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Abschnitt 3 30 | geändert | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-16 Abs. 1 | geändert | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-16 Abs. 1, Tabelle, "3 30 070" / "Funktionen" | geändert | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-16 Abs. 1, Tabelle, "3 30 070" / "Klassen" | geändert | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-16 Abs. 1, Tabelle, "3 30 110" / "Funktionen" | geändert | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-21 Abs. 1, Tabelle, "3 60 090" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-24 Abs. 1, Tabelle, "4 10 070" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-24 Abs. 1, Tabelle, "4 10 090" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-25 Abs. 1, Tabelle, "4 15 050" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-27 Abs. 1, Tabelle, "4 25 070" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-28 Abs. 1, Tabelle, "4 30 110" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 Abs. 1, Tabelle, "5 10 170" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 Abs. 1, Tabelle, "5 10 250" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 Abs. 1, Tabelle, "5 10 270" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 Abs. 1, Tabelle, "5 10 290" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-32 Abs. 1, Tabelle, "5 10 330" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-34 Abs. 1, Tabelle, "5 20 030" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-35 Abs. 1, Tabelle, "5 25 050" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-36 Abs. 1, Tabelle, "5 30 030" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-37 Abs. 1, Tabelle, "5 35 170" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-38 Abs. 1, Tabelle, "5 37 120" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-40 Abs. 1, Tabelle, "5 60 440" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-40 Abs. 1, Tabelle, "5 60 490" | aufgehoben | 01.01.2024 | 2023_118 |
+| 12.12.2023 | Art. A2-40 Abs. 1, Tabelle, "5 60 510" | aufgehoben | 01.01.2024 | 2023_118 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29.11.2022 | 01.01.2023 | 2022_122 |
+| Art. A1-1 Abs. 1, 3 00, 3 30 | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A1-2 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 210" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 230" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 250" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 290" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 320" | eingefügt | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 330" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 350" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 370" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 480" | eingefügt | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 490" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 520" | eingefügt | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 620" | eingefügt | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 720" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 725" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-1 Abs. 1, Tabelle, "1 10 790" / "Klassen" | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-2 Abs. 1, Tabelle, "1 20 050" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-3 Abs. 1, Tabelle, "1 30 130" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-3 Abs. 1, Tabelle, "1 30 150" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-4 Abs. 1, Tabelle, "1 40 170" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-4 Abs. 1, Tabelle, "1 40 190" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-4 Abs. 1, Tabelle, "1 40 210" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-5 Abs. 1, Tabelle, "1 50 190" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-6 Abs. 1, Tabelle, "1 55 050" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-8 Abs. 1, Tabelle, "2 10 040" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
 | Art. A2-10 Abs. 1, Tabelle, "2 30 460" | eingefügt | 06.07.2023 | 01.08.2023 | 2023_066 |
 | Art. A2-10 Abs. 1, Tabelle, "2 30 470" / "Funktionen" | geändert | 06.07.2023 | 01.08.2023 | 2023_066 |
+| Art. A2-13 Abs. 1, Tabelle, "2 50 020" | umbenannt | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Abschnitt 3 30 | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-16 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-16 Abs. 1, Tabelle, "3 30 070" / "Funktionen" | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-16 Abs. 1, Tabelle, "3 30 070" / "Klassen" | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-16 Abs. 1, Tabelle, "3 30 110" / "Funktionen" | geändert | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-21 Abs. 1, Tabelle, "3 60 090" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-24 Abs. 1, Tabelle, "4 10 070" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-24 Abs. 1, Tabelle, "4 10 090" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-25 Abs. 1, Tabelle, "4 15 050" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-27 Abs. 1, Tabelle, "4 25 070" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-28 Abs. 1, Tabelle, "4 30 110" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 Abs. 1, Tabelle, "5 10 170" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 Abs. 1, Tabelle, "5 10 250" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 Abs. 1, Tabelle, "5 10 270" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 Abs. 1, Tabelle, "5 10 290" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-32 Abs. 1, Tabelle, "5 10 330" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-34 Abs. 1, Tabelle, "5 20 030" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-35 Abs. 1, Tabelle, "5 25 050" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-36 Abs. 1, Tabelle, "5 30 030" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-37 Abs. 1, Tabelle, "5 35 170" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-38 Abs. 1, Tabelle, "5 37 120" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-40 Abs. 1, Tabelle, "5 60 440" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-40 Abs. 1, Tabelle, "5 60 490" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
+| Art. A2-40 Abs. 1, Tabelle, "5 60 510" | aufgehoben | 12.12.2023 | 01.01.2024 | 2023_118 |
 
 [^1]: Siehe Reglement der HES-SO//FR über den Zugang zur Funktion Ordentliche Professorin/Ordentlicher Professor FH für den Lehrkörper der Fachhochschule Westschweiz//Freiburg (HES-SO//FR).
