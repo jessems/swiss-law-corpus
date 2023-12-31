@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "867a"
 title: "Verordnung zum Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/4025/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/4186/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11795"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Betreuungs- und Pflegegesetz \*
 
 (BPV)
 
-vom 30.11.2010 (Stand 01.01.2023)
+vom 30.11.2010 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1b Absatz 3, 1c Absatz 2, 1d Absatz 1, 2b Absatz 4, 3a Absatz 2, 4, 7 Absatz 2, 11, 12a Absatz 4 und 13 Absatz 5 des Betreuungs- und Pflegegesetzes (BPG) vom 13. September 2010[^1],
+gestützt auf die §§ 1b Absatz 3, 1c Absatz 2, 1d Absatz 1, 2b Absatz 4, 3a Absatz 2, 4, 7 Absatz 2, 11, 12a Absatz 4, 12c Absatz 2, 12d Absatz 2 und 13 Absatz 5 des Betreuungs- und Pflegegesetzes (BPG) vom 13. September 2010[^1],
 
 auf Antrag des Gesundheits- und Sozialdepartementes, \*
 
@@ -197,7 +197,7 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>2</sup> Die Verbände erstellen jährlich einen Bericht zuhanden der Kommission. Dieser gibt insbesondere Aufschluss über die eingezogenen und die ausbezahlten Ausbildungsbeiträge.
 
-<sup>2<sup>bis</sup></sup> Die Kommission hat spätestens drei Jahre nach Einführung der Möglichkeit zur Übertragung von Ausbildungsleistungen gemäss § 5f Absatz 3 deren Auswirkungen zu überprüfen und dem Regierungsrat einen Bericht vorzulegen. \*
+<sup>2<sup>bis</sup></sup> … \*
 
 <sup>3</sup> Die Verbände, die Gemeinden und der Kanton tragen die Kosten ihrer Vertretung selbst.
 
@@ -237,15 +237,15 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>4</sup> Die Leistungserbringer sind verpflichtet, dem sachlich zuständigen Verband die für die Bemessung der zu erbringenden Ausbildungsleistung erforderlichen Daten zur Verfügung zu stellen.
 
-###### § 5f \* Erbringung und Übertragung der Ausbildungsleistung \*
+###### § 5f \* Erbringung der Ausbildungsleistung \*
 
 <sup>1</sup> Die Leistungserbringer bestimmen selbst, in welchen Berufen gemäss § 5d Absatz 2 sie Personal ausbilden, um die Ausbildungsleistung zu erbringen. \*
 
 <sup>2</sup> Sie können die Ausbildungsleistung im eigenen Betrieb erbringen oder Ausbildungsverbünde mit Leistungserbringern im Sinn von § 5d Absatz 1 bilden. Mit Bewilligung des zuständigen Verbandes nach § 5b kann die Ausbildungsleistung auch in einem Ausbildungsverbund mit einem Spital mit Standort im Kanton Luzern erbracht werden. \*
 
-<sup>3</sup> Leistungserbringer, die Fachkräfte auf der Sekundarstufe II EFZ und der Tertiärstufe ausbilden und das Soll im Ausbildungsniveau Tertiärstufe zu mindestens 50 Prozent erfüllen, können Ausbildungsleistungen an andere Leistungserbringer übertragen. Die übertragenen Ausbildungsleistungen werden ausschliesslich dem beziehenden Leistungserbringer angerechnet. Die Kommission legt das Vorgehen fest. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Vereinbarungen betreffend die Übertragung von Ausbildungsleistungen sind schriftlich abzuschliessen und von dem gemäss § 5b zur Beitragserhebung ermächtigten Verband zu genehmigen. Überträgt ein Leistungserbringer in einem Kalenderjahr Ausbildungsleistungen an mehrere Leistungserbringer, hat er zusätzlich eine Übersicht über alle besetzten Ausbildungsplätze einzureichen und anzugeben, wie viele davon an welchen Leistungserbringer übertragen wurden. \*
+<sup>4</sup> … \*
 
 ###### § 5g \* Ermittlung der erbrachten Ausbildungsleistung
 
@@ -282,7 +282,9 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 ###### § 5k \*
 
-<sup>1</sup> Die Wohnsitzgemeinde hat eine Kostengutsprache für die Sicherstellung der von der pflegebedürftigen Person selbst zu tragenden Kosten des Aufenthalts im Pflegeheim (Hotellerie und Betreuung) zu leisten, wenn die pflegebedürftige Person über ein Vermögen von weniger als 10 000 Franken verfügt.
+<sup>1</sup> Die Wohnsitzgemeinde hat eine Kostengutsprache für die Sicherstellung der von der pflegebedürftigen Person selbst zu tragenden Kosten des Aufenthalts im Pflegeheim (Hotellerie und Betreuung) zu leisten, wenn die pflegebedürftige Person über ein Vermögen von weniger als 10 000 Franken verfügt. Massgebend sind die Vermögensverhältnisse gemäss letzter Verfügung betreffend die Ergänzungsleistungen oder letztem rechtskräftigem Steuerveranlagungsprotokoll. Weichen die tatsächlichen Vermögensverhältnisse bei der Antragstellung wesentlich von den massgebenden Werten ab, werden die tatsächlichen Verhältnisse berücksichtigt. \*
+
+<sup>1<sup>bis</sup></sup> Zuständig ist die Gemeinde, in der die pflegebedürftige Person vor Eintritt in das Heim ihren Wohnsitz hatte. \*
 
 <sup>2</sup> Die Kostengutsprache beläuft sich auf ein Monatsbetreffnis der selbst zu tragenden Kosten, maximal jedoch auf 6000 Franken.
 
@@ -291,6 +293,16 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 - a. gegen die pflegebedürftige Person Verlustscheine bestehen,
 - b. eine konkursamtliche Nachlassliquidation eröffnet wurde oder
 - c. die fehlenden finanziellen Mittel anderweitig nachgewiesen sind.
+
+# 2c Unentgeltliche Betreuung durch Angehörige \*
+
+###### § 5l \* Leistungen zur Anerkennung und zur Entlastung
+
+<sup>1</sup> Die Anerkennungszulage pro anspruchsberechtigte Person beträgt pro Kalenderjahr 800 Franken.
+
+<sup>2</sup> Der Wert des Gutscheins für Leistungen Dritter zur Entlastung der betreuenden Angehörigen (Entlastungsangebote) beträgt pro Jahr 1200 Franken.
+
+<sup>3</sup> Die Anmeldung für Leistungen für die unentgeltliche Betreuung durch Angehörige ist jährlich beim Sozialversicherungszentrum nach dessen Vorgaben einzureichen.
 
 # 3 Schlussbestimmungen
 
@@ -310,6 +322,10 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>1</sup> Die Führung der Kostenrechnung durch die Leistungserbringer der ambulanten Krankenpflege gemäss § 3a Absatz 2a und die Erfassung des Pflegebedarfs durch die Leistungserbringer der Krankenpflege im Pflegheim und in Tages- und Nachtstrukturen gemäss § 4a Absatz 1 haben spätestens ab 1. Januar 2024 zu erfolgen. Solange die Umstellung nicht vollzogen ist, gelten diesbezüglich die Vorgaben gemäss dem bisherigen Recht.
 
+###### § 9 \* Übergangsbestimmung der Änderung vom 12. Dezember 2023
+
+<sup>1</sup> Für die Tertiärstufe ist im Erhebungsjahr 2025 ein Erfüllungsgrad von 75 Prozent des Soll-Wertes massgebend.
+
 # A1 … \*
 
 ###### § A1-1 \*
@@ -322,21 +338,21 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>1</sup> Für die Bemessung der zu erbringenden Ausbildungsleistung sind folgende Kosten pro Auszubildenden und Auszubildende und Jahr anrechenbar:
 
-- a. Ausbildungsniveau Tertiärstufe: ambulante Krankenpflege Fr. 12 000 / Krankenpflege im Pflegeheim Fr. 8000
-- b. \* Ausbildungsniveau Sekundarstufe II EFZ: ambulante Krankenpflege Fr. 8000 / Krankenpflege im Pflegeheim Fr. 6000
-- c. \* Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe): ambulante Krankenpflege Fr. 5000 / Krankenpflege im Pflegeheim Fr. 4000
+- a. \* Ausbildungsniveau Tertiärstufe: ambulante Krankenpflege Fr. 8520 / Krankenpflege im Pflegeheim Fr. 8520
+- b. \* Ausbildungsniveau Sekundarstufe II EFZ: ambulante Krankenpflege Fr. 4000 / Krankenpflege im Pflegeheim Fr. 3000
+- c. \* Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe): ambulante Krankenpflege Fr. 2500 / Krankenpflege im Pflegeheim Fr. 2000
 
 <sup>2</sup> Für die Ermittlung der erbrachten Ausbildungsleistungen sind folgende Kosten pro Auszubildenden und Auszubildende und Jahr anrechenbar:
 
 - a. Ausbildungsniveau Tertiärstufe
-  -  dipl. Pflegefachmann / dipl. Pflegefachfrau HF: ambulante Krankenpflege Fr. 12 000 / Krankenpflege im Pflegeheim Fr. 8000
-  -  dipl. Pflegefachmann / dipl. Pflegefachfrau FH: ambulante Krankenpflege Fr. 12 000 / Krankenpflege im Pflegeheim Fr. 8000
-  -  Fachmann/Fachfrau Langzeitpflege und -betreuung FA: Krankenpflege im Pflegeheim Fr. 6000
+  -  dipl. Pflegefachmann / dipl. Pflegefachfrau HF: ambulante Krankenpflege Fr. 9000 / Krankenpflege im Pflegeheim Fr. 9000
+  -  dipl. Pflegefachmann / dipl. Pflegefachfrau FH: ambulante Krankenpflege Fr. 4200 / Krankenpflege im Pflegeheim Fr. 4200
+  -  Fachmann/Fachfrau Langzeitpflege und -betreuung FA: Krankenpflege im Pflegeheim Fr. 3000
 - b. \* Ausbildungsniveau Sekundarstufe II EFZ
-  -  Fachmann/Fachfrau Gesundheit (FaGe) EFZ: ambulante Krankenpflege Fr. 8000 / Krankenpflege im Pflegeheim Fr. 6000
+  -  Fachmann/Fachfrau Gesundheit (FaGe) EFZ: ambulante Krankenpflege Fr. 4000 / Krankenpflege im Pflegeheim Fr. 3000
   -  …
-  -  Fachmann/Fachfrau Betreuung EFZ: Krankenpflege im Pflegeheim Fr. 6000
-- c. \* Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe): Assistent/Assistentin Gesundheit und Soziales EBA: ambulante Krankenpflege Fr. 5000 / Krankenpflege im Pflegeheim Fr. 4000
+  -  Fachmann/Fachfrau Betreuung EFZ: Krankenpflege im Pflegeheim Fr. 3000
+- c. \* Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe): Assistent/Assistentin Gesundheit und Soziales EBA: ambulante Krankenpflege Fr. 2500 / Krankenpflege im Pflegeheim Fr. 2000
 
 # A3 Anhang 3: Kantonaler Bedarf an Abschlüssen (§ 5e Abs. 3) \*
 
@@ -346,17 +362,17 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 | Ausbildungsniveau | jährlicher Bedarf Abschlüsse | Ausbildungsjahre bis zum Abschluss | kantonaler Bedarf |
 |---|---|---|---|
-| Tertiärstufe \* | 53 \* | 3 | 159 \* |
-| Sekundarstufe II EFZ \* | 62 \* | 3 | 186 \* |
-| Sekundarstufe II EBA (Assistenzstufe) \* | 11 \* | 2 | 22 \* |
+| Tertiärstufe \* | 49.0 \* | 2.8 \* | 137.2 \* |
+| Sekundarstufe II EFZ \* | 59.0 \* | 2.9 \* | 171.1 \* |
+| Sekundarstufe II EBA (Assistenzstufe) \* | 15.0 \* | 2.0 \* | 30.0 \* |
 
 <sup>2</sup> Krankenpflege im Pflegeheim
 
 | Ausbildungsniveau | jährlicher Bedarf Abschlüsse | Ausbildungsjahre bis zum Abschluss | kantonaler Bedarf |
 |---|---|---|---|
-| Tertiärstufe \* | 68 \* | 3 | 204 \* |
-| Sekundarstufe II EFZ \* | 88 \* | 3 | 264 \* |
-| Sekundarstufe II EBA (Assistenzstufe) \* | 58 \* | 2 | 116 \* |
+| Tertiärstufe \* | 92.0 \* | 2.8 \* | 257.6 \* |
+| Sekundarstufe II EFZ \* | 165.0 \* | 2.9 \* | 478.5 \* |
+| Sekundarstufe II EBA (Assistenzstufe) \* | 79.0 \* | 2.0 \* | 158.0 \* |
 
 G 2010 308
 
@@ -369,6 +385,7 @@ G 2010 308
 | Ingress | 03.12.2013 | 01.01.2014 | geändert | G 2013 630 |
 | Ingress | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | Ingress | 10.01.2023 | 01.01.2023 | geändert | G 2023-009 |
+| Ingress | 17.10.2023 | 01.01.2024 | geändert | G 2023-086 |
 | Titel 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 1 | 17.01.2017 | 01.02.2017 | Titel geändert | G 2017-009 |
 | § 1 Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
@@ -425,6 +442,7 @@ G 2010 308
 | § 5c Abs. 1 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5c Abs. 1<sup>bis</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 5c Abs. 2<sup>bis</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5c Abs. 2<sup>bis</sup> | 12.12.2023 | 01.01.2024 | aufgehoben | G 2023-100 |
 | § 5d | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5d Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5d Abs. 1 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
@@ -446,10 +464,13 @@ G 2010 308
 | § 5e Abs. 1 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5f | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5f | 27.11.2020 | 01.01.2021 | Titel geändert | G 2020-094 |
+| § 5f | 12.12.2023 | 01.01.2024 | Titel geändert | G 2023-100 |
 | § 5f Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5f Abs. 2 | 13.05.2014 | 01.06.2014 | geändert | G 2014 251 |
 | § 5f Abs. 3 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5f Abs. 3 | 12.12.2023 | 01.01.2024 | aufgehoben | G 2023-100 |
 | § 5f Abs. 4 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5f Abs. 4 | 12.12.2023 | 01.01.2024 | aufgehoben | G 2023-100 |
 | § 5g | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5g Abs. 2 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5g Abs. 3 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
@@ -465,8 +486,13 @@ G 2010 308
 | § 5j | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | Titel 2b | 10.01.2023 | 01.01.2023 | eingefügt | G 2023-009 |
 | § 5k | 10.01.2023 | 01.01.2023 | eingefügt | G 2023-009 |
+| § 5k Abs. 1 | 17.10.2023 | 01.01.2024 | geändert | G 2023-086 |
+| § 5k Abs. 1<sup>bis</sup> | 17.10.2023 | 01.01.2024 | eingefügt | G 2023-086 |
+| Titel 2c | 17.10.2023 | 01.01.2024 | eingefügt | G 2023-086 |
+| § 5l | 17.10.2023 | 01.01.2024 | eingefügt | G 2023-086 |
 | § 7 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 8 | 20.12.2022 | 01.01.2023 | eingefügt | G 2022-085 |
+| § 9 | 12.12.2023 | 01.01.2024 | eingefügt | G 2023-100 |
 | Titel A1 | 01.02.2011 | 01.01.2011 | eingefügt | G 2011 76 |
 | Titel A1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | Titel A1 | 20.12.2022 | 01.01.2023 | aufgehoben | G 2022-085 |
@@ -474,34 +500,61 @@ G 2010 308
 | § A1-1 Abs. 1 | 20.12.2022 | 01.01.2023 | aufgehoben | G 2022-085 |
 | Titel A2 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § A2-1 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § A2-1 Abs. 1, a. | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A2-1 Abs. 1, b. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A2-1 Abs. 1, b. | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A2-1 Abs. 1, c. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A2-1 Abs. 1, c. | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
+| § A2-1 Abs. 2, a., 1. | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
+| § A2-1 Abs. 2, a., 2. | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A2-1 Abs. 2, a., 3. | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § A2-1 Abs. 2, a., 3. | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A2-1 Abs. 2, b. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A2-1 Abs. 2, b., 1. | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A2-1 Abs. 2, b., 2. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § A2-1 Abs. 2, b., 2. | 27.11.2020 | 01.01.2021 | aufgehoben | G 2020-094 |
 | § A2-1 Abs. 2, b., 3. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § A2-1 Abs. 2, b., 3. | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A2-1 Abs. 2, c. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A2-1 Abs. 2, c. | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | Titel A3 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § A3-1 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § A3-1 Abs. 1, Tabelle, "Tertiärstufe" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
 | § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
+| § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "Ausbildungsjahre bis zum Abschluss" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "Ausbildungsjahre bis zum Abschluss" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "Ausbildungsjahre bis zum Abschluss" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 2, Tabelle, "Tertiärstufe" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
 | § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
+| § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "Ausbildungsjahre bis zum Abschluss" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "Ausbildungsjahre bis zum Abschluss" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "Ausbildungsjahre bis zum Abschluss" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | 12.12.2023 | 01.01.2024 | geändert | G 2023-100 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -645,6 +698,43 @@ G 2010 308
 | 10.01.2023 | 01.01.2023 | Ingress | geändert | G 2023-009 |
 | 10.01.2023 | 01.01.2023 | Titel 2b | eingefügt | G 2023-009 |
 | 10.01.2023 | 01.01.2023 | § 5k | eingefügt | G 2023-009 |
+| 17.10.2023 | 01.01.2024 | Ingress | geändert | G 2023-086 |
+| 17.10.2023 | 01.01.2024 | § 5k Abs. 1 | geändert | G 2023-086 |
+| 17.10.2023 | 01.01.2024 | § 5k Abs. 1<sup>bis</sup> | eingefügt | G 2023-086 |
+| 17.10.2023 | 01.01.2024 | Titel 2c | eingefügt | G 2023-086 |
+| 17.10.2023 | 01.01.2024 | § 5l | eingefügt | G 2023-086 |
+| 12.12.2023 | 01.01.2024 | § 5c Abs. 2<sup>bis</sup> | aufgehoben | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § 5f | Titel geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § 5f Abs. 3 | aufgehoben | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § 5f Abs. 4 | aufgehoben | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § 9 | eingefügt | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A2-1 Abs. 1, a. | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A2-1 Abs. 1, b. | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A2-1 Abs. 1, c. | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A2-1 Abs. 2, a., 1. | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A2-1 Abs. 2, a., 2. | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A2-1 Abs. 2, a., 3. | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A2-1 Abs. 2, b., 1. | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A2-1 Abs. 2, b., 3. | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A2-1 Abs. 2, c. | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "Ausbildungsjahre bis zum Abschluss" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "Ausbildungsjahre bis zum Abschluss" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "Ausbildungsjahre bis zum Abschluss" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "Ausbildungsjahre bis zum Abschluss" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "Ausbildungsjahre bis zum Abschluss" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "Ausbildungsjahre bis zum Abschluss" | geändert | G 2023-100 |
+| 12.12.2023 | 01.01.2024 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | geändert | G 2023-100 |
 
 [^1]: SRL Nr. 867
 [^2]: SR 832.112.31. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
