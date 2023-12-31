@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.40"
 title: "Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/181.40-120.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/181.40-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23858"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -178,7 +178,7 @@ Das Arbeitsverhältnis von Pfarrerinnen, Pfarrern und Angestellten ist öffentli
 
 <sup>1</sup> Das Anstellungsverhältnis beginnt am Tag, der in der Anstellungsverfügung bezeichnet ist.
 
-<sup>2</sup> Der Amtsantritt gewählter Pfarrerinnen und Pfarrer erfolgt nach rechtskräftig zustande gekommener Wahl auf den in der Verfügung gemäss § 18 Abs. 2 dieser Verordnung bezeichneten Zeitpunkt.
+<sup>2</sup> Der Amtsantritt gewählter Pfarrerinnen und Pfarrer erfolgt nach rechtskräftig zustande gekommener Wahl auf den in der Verfügung gemäss § 18 Abs. 2 bezeichneten Zeitpunkt.[^8]
 
 ###### § 22 Probezeit
 
@@ -200,7 +200,7 @@ Das Arbeitsverhältnis von Pfarrerinnen, Pfarrern und Angestellten ist öffentli
 
 Das Arbeitsverhältnis gewählter Pfarrerinnen und Pfarrer ist durch die Amtsdauer begrenzt. Bei Wiederwahl verlängert es sich entsprechend.
 
-###### § 24a[^8] Weiterbeschäftigung
+###### § 24a[^9] Weiterbeschäftigung
 
 <sup>1</sup> Pfarrerinnen, Pfarrer und Angestellte können über die Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 der Kirchenordnung[^3] und § 26 Abs. 2 lit. b hinaus weiterbeschäftigt werden, wenn die Bestimmungen der zuständigen Einrichtung der beruflichen Vorsorge dies nicht ausschliessen.
 
@@ -221,7 +221,7 @@ Das Arbeitsverhältnis gewählter Pfarrerinnen und Pfarrer ist durch die Amtsdau
 - a. Auflösung in gegenseitigem Einvernehmen,
 - b. Kündigung,
 - c. Kündigung aus wichtigen Gründen,
-- d. Abberufung gemäss Art. 133 der Kirchenordnung[^3],
+- d. [^10]
 - e. Beendigung invaliditätshalber,
 - f. vorzeitigen Altersrücktritt und Beendigung altershalber.
 
@@ -315,7 +315,7 @@ Tatbestand und Rechtsfolgen der Kündigung zur Unzeit richten sich nach den Best
 
 ###### § 36 e. Bei Diskriminierung aufgrund des Geschlechts
 
-Der Kündigungsschutz bei Diskriminierung aufgrund des Geschlechts richtet sich nach dem Gleichstellungsgesetz[^9].
+Der Kündigungsschutz bei Diskriminierung aufgrund des Geschlechts richtet sich nach dem Gleichstellungsgesetz[^11].
 
 ###### § 37 Entlassung aus dem Amt
 
@@ -325,23 +325,23 @@ Der Rücktritt gewählter Pfarrerinnen und Pfarrer sowie die Abberufung richten 
 
 <sup>1</sup> Dauert eine Dienstaussetzung von Pfarrerinnen, Pfarrern und Angestellten wegen Krankheit oder Unfall länger als einen Monat und ist der Zeitpunkt der Wiederaufnahme der Arbeit ungewiss, so klärt die Anstellungsinstanz die Zweckmässigkeit einer Fallbegleitung ab (Case Management).
 
-<sup>2</sup> Der Kirchenrat regelt die Einzelheiten der Fallbegleitung in der Vollzugsverordnung[^10].
+<sup>2</sup> Der Kirchenrat regelt die Einzelheiten der Fallbegleitung in der Vollzugsverordnung[^12].
 
 ###### § 39 Beendigung wegen Invalidität
 
 <sup>1</sup> Der Auflösung eines Arbeitsverhältnisses wegen Invalidität geht in der Regel eine vertrauensärztliche Untersuchung gemäss § 97 voran.
 
-<sup>2</sup> Ergibt sich aus dem vertrauensärztlichen Bericht, dass die volle Arbeitsfähigkeit in absehbarer Zeit voraussichtlich nicht wieder erlangt wird, so ist das Arbeitsverhältnis aufgrund der Invaliderklärung durch die zuständige Einrichtung der beruflichen Vorsorge je nach dem Grad der Invalidität ganz oder teilweise aufzulösen.[^11]
+<sup>2</sup> Ergibt sich aus dem vertrauensärztlichen Bericht, dass die volle Arbeitsfähigkeit in absehbarer Zeit voraussichtlich nicht wieder erlangt wird, so ist das Arbeitsverhältnis aufgrund der Invaliderklärung durch die zuständige Einrichtung der beruflichen Vorsorge je nach dem Grad der Invalidität ganz oder teilweise aufzulösen.[^13]
 
 <sup>3</sup> Die Auflösung erfolgt in der Regel auf das Ende des dritten der Invaliderklärung folgenden Monats oder, falls der Feststellung der Invalidität eine Dienstaussetzung von mehr als drei Monaten vorausgegangen ist, auf das Ende des nächsten Monats der Dienstaussetzung. Eine Auflösung ist der betreffenden Person mindestens einen Monat im Voraus mitzuteilen.
 
 <sup>4</sup> Die Leistungen aus Lohnfortzahlung bei Krankheit und Unfall sind gewährleistet. Die Leistungen wegen Invalidität richten sich nach den Bestimmungen der zuständigen Einrichtung der beruflichen Vorsorge.
 
-###### § 40[^11] Vorzeitiger Altersrücktritt
+###### § 40[^13] Vorzeitiger Altersrücktritt
 
 Der vorzeitige Altersrücktritt von Pfarrerinnen, Pfarrern und Angestellten richtet sich nach den Bestimmungen der zuständigen Einrichtung der beruflichen Vorsorge.
 
-###### § 40a[^8] Beendigung altershalber
+###### § 40a[^9] Beendigung altershalber
 
 <sup>1</sup> Das Arbeitsverhältnis von Pfarrerinnen, Pfarrern und Angestellten wird altershalber beendigt, wenn die folgenden Voraussetzungen erfüllt sind:
 
@@ -375,7 +375,7 @@ Der vorzeitige Altersrücktritt von Pfarrerinnen, Pfarrern und Angestellten rich
 - a. Beendigung des Anstellungsverhältnisses wegen Kündigung des oder der Angestellten,
 - b. Rücktritt gemäss Art. 132 der Kirchenordnung[^3],
 - c. Ablauf eines befristeten Anstellungsverhältnisses,
-- d. [^8] bei Beendigung eines gemäss § 24 a Abs. 1 begründeten Arbeitsverhältnisses,
+- d. [^9] bei Beendigung eines gemäss § 24 a Abs. 1 begründeten Arbeitsverhältnisses,
 - e. Nichtwiederwahl oder Verzicht auf Wiederwahl bei Ablauf der Amtsdauer,
 - f. Kündigung aus wichtigen Gründen durch die Anstellungsinstanz,
 - g. Abberufung gemäss Art. 133 der Kirchenordnung[^3],
@@ -446,7 +446,7 @@ Der vorzeitige Altersrücktritt von Pfarrerinnen, Pfarrern und Angestellten rich
 
 ###### § 48 Rechtsweg
 
-Der Weiterzug von personalrechtlichen Anordnungen richtet sich nach dem Kirchengesetz[^12] und der Kirchenordnung[^3].
+Der Weiterzug von personalrechtlichen Anordnungen richtet sich nach dem Kirchengesetz[^14] und der Kirchenordnung[^3].
 
 ###### § 49 Schutz vor ungerechtfertigten Angriffen, Kostenersatz
 
@@ -484,7 +484,7 @@ Der Weiterzug von personalrechtlichen Anordnungen richtet sich nach dem Kircheng
 
 ###### § 52 Bekanntgabe von Personendaten
 
-Die Bekanntgabe von Personendaten von Pfarrerinnen, Pfarrern und Angestellten richtet sich nach dem Gesetz über die Information und den Datenschutz[^13].
+Die Bekanntgabe von Personendaten von Pfarrerinnen, Pfarrern und Angestellten richtet sich nach dem Gesetz über die Information und den Datenschutz[^15].
 
 ###### § 53 Aufbewahrung von Personendaten nach dem Austritt
 
@@ -530,7 +530,7 @@ Die Bekanntgabe von Personendaten von Pfarrerinnen, Pfarrern und Angestellten ri
 
 <sup>1</sup> Der Lohnanspruch beginnt und endet mit dem Arbeitsverhältnis.
 
-<sup>2</sup> Der Kirchenrat regelt in der Vollzugsverordnung[^10] den Anspruch auf Lohnzahlung bei Erfüllung obligatorischer Militär- und Bevölkerungsschutzdienste, bei humanitären Einsätzen und bei Zivildienst sowie die Leistungen im Todesfall.
+<sup>2</sup> Der Kirchenrat regelt in der Vollzugsverordnung[^12] den Anspruch auf Lohnzahlung bei Erfüllung obligatorischer Militär- und Bevölkerungsschutzdienste, bei humanitären Einsätzen und bei Zivildienst sowie die Leistungen im Todesfall.
 
 ###### § 58 b. Krankheit und Unfall
 
@@ -538,17 +538,17 @@ Die Bekanntgabe von Personendaten von Pfarrerinnen, Pfarrern und Angestellten ri
 
 <sup>2</sup> Nach Beendigung der Lohnfortzahlung gemäss Abs. 1 stehen die Taggelder der Krankentaggeldversicherung und der Unfallversicherung der erkrankten Person zu.
 
-<sup>3</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^10].
+<sup>3</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^12].
 
 ###### § 59 Lohnzahlung
 
 <sup>1</sup> Der Jahreslohn wird in 13 gleichen Teilen ausbezahlt, zwölf davon monatlich.
 
-<sup>2</sup> Der Kirchenrat regelt die Einzelheiten der Lohnzahlung in der Vollzugsverordnung[^10].
+<sup>2</sup> Der Kirchenrat regelt die Einzelheiten der Lohnzahlung in der Vollzugsverordnung[^12].
 
 ###### § 60 Festsetzung – a. Einreihungsplan
 
-<sup>1</sup> Der Kirchenrat legt den Einreihungsplan für die Funktionen in den Kirchgemeinden und der Landeskirche in der Vollzugsverordnung[^10] fest.
+<sup>1</sup> Der Kirchenrat legt den Einreihungsplan für die Funktionen in den Kirchgemeinden und der Landeskirche in der Vollzugsverordnung[^12] fest.
 
 <sup>2</sup> Der Einreihungsplan gliedert sich nach der Zahl der Lohnklassen.
 
@@ -562,7 +562,7 @@ Die Bekanntgabe von Personendaten von Pfarrerinnen, Pfarrern und Angestellten ri
 
 <sup>3</sup> Innerhalb einer Lohnklasse beträgt das Maximum des unteren Bereichs rund 117%, des mittleren Bereichs rund 129% und des oberen Bereichs rund 141% des Minimums. Die Anlaufstufe liegt 2,4% unter dem Minimum der betreffenden Lohnklasse.
 
-<sup>4</sup> Das Minimum des unteren Bereichs und das Maximum jedes Bereichs sind im Anhang zu dieser Verordnung festgelegt. Im Übrigen bestimmt der Kirchenrat die Beträge der einzelnen Stufen in der Vollzugsverordnung[^10].
+<sup>4</sup> Das Minimum des unteren Bereichs und das Maximum jedes Bereichs sind im Anhang zu dieser Verordnung festgelegt. Im Übrigen bestimmt der Kirchenrat die Beträge der einzelnen Stufen in der Vollzugsverordnung[^12].
 
 ###### § 62 c. Zusatzklasse
 
@@ -570,7 +570,7 @@ Für Funktionen bis und mit der Lohnklasse 20 gilt jeweils die nächsthöhere Lo
 
 ###### § 63 d. Anfangslohn
 
-<sup>1</sup> Die Anstellungsinstanz setzt den Anfangslohn fest. Die Einzelheiten regelt die Vollzugsverordnung[^10].
+<sup>1</sup> Die Anstellungsinstanz setzt den Anfangslohn fest. Die Einzelheiten regelt die Vollzugsverordnung[^12].
 
 <sup>2</sup> Die Anstellungsinstanz setzt den Lohn in der Anlaufstufe fest, wenn die betreffende Person
 
@@ -586,7 +586,7 @@ Für Funktionen bis und mit der Lohnklasse 20 gilt jeweils die nächsthöhere Lo
 
 <sup>2</sup> Auf individuelle Lohnerhöhungen besteht kein Anspruch. Sie sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.
 
-<sup>3</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^10].
+<sup>3</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^12].
 
 ###### § 65 f. Mitglieder des Kirchenrates
 
@@ -620,7 +620,7 @@ Die Abtretung und Verpfändung von Lohnforderungen richtet sich nach den Bestimm
 
 <sup>3</sup> Bei Beendigung des Arbeitsverhältnisses ist eine anteilsmässige Ausrichtung des nächstfälligen Dienstaltersgeschenks ausgeschlossen.
 
-<sup>4</sup> Der Bezug des Dienstaltersgeschenks richtet sich nach den für die Ferien massgebenden Bestimmungen. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^10].
+<sup>4</sup> Der Bezug des Dienstaltersgeschenks richtet sich nach den für die Ferien massgebenden Bestimmungen. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^12].
 
 ## C. Zulagen
 
@@ -646,7 +646,7 @@ Für besondere Leistungen können einmalige Zulagen oder andere Leistungsprämie
 
 ###### § 74 Ergänzende Bestimmungen
 
-Der Kirchenrat regelt die Einzelheiten betreffend Zulagen in der Vollzugsverordnung[^10].
+Der Kirchenrat regelt die Einzelheiten betreffend Zulagen in der Vollzugsverordnung[^12].
 
 ## D. Weitere Rechte
 
@@ -660,13 +660,13 @@ Der Kirchenrat regelt die Einzelheiten betreffend Zulagen in der Vollzugsverordn
 
 ###### § 76 Dienstliche Auslagen
 
-<sup>1</sup> Der Kirchenrat regelt in der Vollzugsverordnung[^10] den Ersatz von dienstlichen Auslagen der Pfarrerinnen und Pfarrer sowie der Angestellten der Gesamtkirchlichen Dienste.
+<sup>1</sup> Der Kirchenrat regelt in der Vollzugsverordnung[^12] den Ersatz von dienstlichen Auslagen der Pfarrerinnen und Pfarrer sowie der Angestellten der Gesamtkirchlichen Dienste.
 
 <sup>2</sup> Die Kirchgemeinden regeln den Ersatz von dienstlichen Auslagen ihrer Angestellten. Für Kirchgemeinden, die Leistungen aus dem Finanzausgleichfonds beziehen, gelten die vom Kirchenrat gemäss Abs. 1 festgelegten Ansätze.
 
 ###### § 77 Sachschaden
 
-Der Kirchenrat regelt in der Vollzugsverordnung[^10] den Ersatz von Sachschaden, den Pfarrerinnen, Pfarrer und Angestellte im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes erleiden.
+Der Kirchenrat regelt in der Vollzugsverordnung[^12] den Ersatz von Sachschaden, den Pfarrerinnen, Pfarrer und Angestellte im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes erleiden.
 
 ###### § 78 Ferien
 
@@ -674,11 +674,11 @@ Der Kirchenrat regelt in der Vollzugsverordnung[^10] den Ersatz von Sachschaden,
 
 <sup>2</sup> Gewählten Pfarrerinnen und Pfarrern steht neben dem Anspruch gemäss Abs. 1 zusätzlich eine Ferienwoche zu.
 
-<sup>3</sup> Der Kirchenrat regelt in der Vollzugsverordnung[^10] die Berechnung des Ferienanspruchs und den Bezug der Ferien.
+<sup>3</sup> Der Kirchenrat regelt in der Vollzugsverordnung[^12] die Berechnung des Ferienanspruchs und den Bezug der Ferien.
 
 ###### § 79 Urlaub
 
-Der Kirchenrat regelt für Pfarrerinnen, Pfarrer und Angestellte in der Vollzugsverordnung[^10]:
+Der Kirchenrat regelt für Pfarrerinnen, Pfarrer und Angestellte in der Vollzugsverordnung[^12]:
 
 - a. den Anspruch auf bezahlten und unbezahlten Urlaub bei Elternschaft,
 - b. die Gewährung von bezahltem und unbezahltem Urlaub, insbesondere im Zusammenhang mit familiären Ereignissen und persönlichen Angelegenheiten,
@@ -688,7 +688,7 @@ Der Kirchenrat regelt für Pfarrerinnen, Pfarrer und Angestellte in der Vollzugs
 
 <sup>1</sup> Die Anstellungsinstanz kann Pfarrerinnen, Pfarrern und Angestellten für die Weiterbildung bezahlten oder unbezahlten Urlaub gewähren.
 
-<sup>2</sup> Der Kirchenrat regelt in der Vollzugsverordnung[^10] die Voraussetzungen, die Dauer und die Einzelheiten der Durchführung von Weiterbildungsurlauben.
+<sup>2</sup> Der Kirchenrat regelt in der Vollzugsverordnung[^12] die Voraussetzungen, die Dauer und die Einzelheiten der Durchführung von Weiterbildungsurlauben.
 
 ###### § 81 b. Pfarrerinnen und Pfarrer
 
@@ -697,7 +697,7 @@ Der Kirchenrat regelt für Pfarrerinnen, Pfarrer und Angestellte in der Vollzugs
 - a. während zwölf Jahren im pfarramtlichen Dienst gestanden haben, davon mindestens sechs Jahre in der Landeskirche,
 - b. bisher keinen Weiterbildungsurlaub bei einer Mitgliedskirche des Schweizerischen Evangelischen Kirchenbundes bezogen haben.
 
-<sup>2</sup> Er regelt die weiteren Voraussetzungen und die Einzelheiten der Durchführung des Weiterbildungsurlaubs in der Vollzugsverordnung[^10].
+<sup>2</sup> Er regelt die weiteren Voraussetzungen und die Einzelheiten der Durchführung des Weiterbildungsurlaubs in der Vollzugsverordnung[^12].
 
 ###### § 82 Vereinsfreiheit
 
@@ -713,7 +713,7 @@ Das Recht, Personalverbände zu gründen und diesen anzugehören, ist gewährlei
 
 <sup>1</sup> Mit Angestellten findet regelmässig eine Mitarbeiterbeurteilung statt. Inhalte bilden namentlich die Beurteilung von Leistung und Verhalten, die Auswertung einer bestehenden und der Abschluss einer neuen Zielvereinbarung.
 
-<sup>2</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^10].
+<sup>2</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^12].
 
 ###### § 85[^4] b. Pfarrerinnen und Pfarrer
 
@@ -725,7 +725,7 @@ Das Recht, Personalverbände zu gründen und diesen anzugehören, ist gewährlei
 
 <sup>4</sup> Für Pfarrerinnen und Pfarrer in Pfarrämtern der Gesamtkirchlichen Dienste regelt der Kirchenrat die Zuständigkeit für das Fach- und Evaluationsgespräch sowie für die Standortbestimmung.
 
-<sup>5</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^10].
+<sup>5</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^12].
 
 ###### § 86 Arbeitszeugnis, Arbeitsbestätigung
 
@@ -745,6 +745,32 @@ Das Recht, Personalverbände zu gründen und diesen anzugehören, ist gewährlei
 
 <sup>3</sup> Angestellte unterlassen alles, was ihre Vertrauenswürdigkeit hinsichtlich der dienstlichen Pflichten beeinträchtigt.
 
+###### § 87a[^16] Privatauszug und Sonderprivatauszug – a. Pfarrerinnen, Pfarrer und Angestellte
+
+<sup>1</sup> Pfarrerinnen und Pfarrer reichen der Anstellungsinstanz im Rahmen des Anstellungsverfahrens sowie jeweils auf Beginn der Amtsdauer der Pfarrerinnen und Pfarrer einen Privatauszug und einen Sonderprivatauszug aus dem Strafregister ein.
+
+<sup>2</sup> Angestellte reichen der Anstellungsinstanz im Rahmen des Anstellungsverfahrens sowie jeweils auf Beginn der Amtsdauer der Pfarrerinnen und Pfarrer einen Privatauszug und einen Sonderprivatauszug aus dem Strafregister ein, sofern sie regelmässig mit Minderjährigen oder anderen besonders schutzbedürftigen Personen tätig sind.
+
+<sup>3</sup> Privatauszug und Sonderprivatauszug, die im Rahmen eines Anstellungsverfahrens eingereicht werden, dürfen nicht älter als ein Jahr sein.
+
+<sup>4</sup> Die Verpflichtung gemäss Abs. 1 und 2 entfällt, wenn sich im Personaldossier bei der Anstellungsinstanz ein Privatauszug und ein Sonderprivatauszug finden, die nicht älter als zwei Jahre sind.
+
+<sup>5</sup> Die Anstellungsinstanz kann Pfarrerinnen, Pfarrer und Angestellte in begründeten Fällen jederzeit verpflichten, einen aktuellen Privat- und Sonderprivatauszug einzureichen.
+
+###### § 87b[^16] b. Freiwillige
+
+<sup>1</sup> Volljährige Freiwillige, die regelmässig mit Minderjährigen oder anderen besonders schutzbedürftigen Personen tätig sind, reichen dem personalverantwortlichen Mitglied der Kirchenpflege oder der von der Kirchenpflege bezeichneten Person vor Aufnahme ihrer Tätigkeit und jeweils auf Beginn der Amtsdauer der Pfarrerinnen und Pfarrer einen Privatauszug und einen Sonderprivatauszug aus dem Strafregister ein.
+
+<sup>2</sup> Der Privatauszug und der Sonderprivatauszug, die vor Aufnahme der Tätigkeit eingereicht werden, dürfen nicht älter als ein Jahr sein.
+
+<sup>3</sup> Die Verpflichtung gemäss Abs. 1 entfällt, wenn sich beim personalverantwortlichen Mitglied der Kirchenpflege oder bei der von der Kirchenpflege bezeichneten Person ein Privatauszug und ein Sonderprivatauszug finden, die nicht älter als zwei Jahre sind.
+
+<sup>4</sup> Die Kirchenpflege kann Freiwillige in begründeten Fällen jederzeit verpflichten, einen aktuellen Privat- und Sonderprivatauszug einzureichen.
+
+###### § 87c[^16] c. Vollzug
+
+Der Kirchenrat regelt die Einzelheiten des Vollzugs.
+
 ###### § 88 Pfarramt
 
 <sup>1</sup> Pfarrerinnen und Pfarrer nehmen die Amtspflichten gemäss Kirchenordnung[^3] auch ausserhalb ihrer Kirchgemeinde oder ihrer Institution wahr, insbesondere in den Bereichen Armeeseelsorge und Notfallseelsorge.
@@ -755,7 +781,7 @@ Das Recht, Personalverbände zu gründen und diesen anzugehören, ist gewährlei
 
 <sup>1</sup> Die Angestellten unterstützen einander bei der dienstlichen Tätigkeit und vertreten innerhalb ihres Dienstes andere Angestellte, wenn es der Dienst erfordert. Sie können auch für Tätigkeiten zugezogen werden, die nicht zu ihrem Aufgabenkreis gehören.
 
-<sup>2</sup> Pfarrerinnen und Pfarrer in einem Pfarramt mit mehreren Pfarrstellen unterstützen und vertreten sich gegenseitig. Für Pfarrerinnen und Pfarrer im Einzelpfarramt regelt der Kirchenrat das Erforderliche in der Vollzugsverordnung[^10].
+<sup>2</sup> Pfarrerinnen und Pfarrer in einem Pfarramt mit mehreren Pfarrstellen unterstützen und vertreten sich gegenseitig. Für Pfarrerinnen und Pfarrer im Einzelpfarramt regelt der Kirchenrat das Erforderliche in der Vollzugsverordnung[^12].
 
 ###### § 90 Annahme von Geschenken
 
@@ -769,11 +795,11 @@ Das Recht, Personalverbände zu gründen und diesen anzugehören, ist gewährlei
 
 <sup>1</sup> Die Tätigkeit im Pfarramt kennzeichnet sich als umfassenden Dienst im Rahmen der Landeskirche.
 
-<sup>2</sup> Der Kirchenrat regelt die zeitliche Beanspruchung der Pfarrerinnen und Pfarrer in der Vollzugsverordnung[^10].
+<sup>2</sup> Der Kirchenrat regelt die zeitliche Beanspruchung der Pfarrerinnen und Pfarrer in der Vollzugsverordnung[^12].
 
 ###### § 92 b. Angestellte
 
-<sup>1</sup> Der Kirchenrat regelt für die Angestellten in der Vollzugsverordnung[^10] die Arbeitszeit, deren Einteilung und die Ruhetage sowie den Anspruch auf Ausgleich oder Vergütung von Überzeit, Nacht-, Sonntags-, Feiertags- und Pikettdienst.
+<sup>1</sup> Der Kirchenrat regelt für die Angestellten in der Vollzugsverordnung[^12] die Arbeitszeit, deren Einteilung und die Ruhetage sowie den Anspruch auf Ausgleich oder Vergütung von Überzeit, Nacht-, Sonntags-, Feiertags- und Pikettdienst.
 
 <sup>2</sup> Angestellte können auch ausserhalb der ordentlichen Dienstzeit und über die vereinbarte Arbeitszeit hinaus in Anspruch genommen werden, wenn es der Dienst erfordert und es zumutbar ist.
 
@@ -781,7 +807,7 @@ Das Recht, Personalverbände zu gründen und diesen anzugehören, ist gewährlei
 
 <sup>1</sup> Die Ausübung einer Nebenbeschäftigung ist nur zulässig, wenn sie die Aufgabenerfüllung nicht beeinträchtigt und mit der amtlichen oder dienstlichen Stellung vereinbar ist. Das gesamte Arbeitspensum darf die Höchstarbeitszeit gemäss Arbeitsgesetz nicht überschreiten.
 
-<sup>2</sup> Ist eine Bewilligung erforderlich, so kann diese mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinkünften verbunden werden. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^10].
+<sup>2</sup> Ist eine Bewilligung erforderlich, so kann diese mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinkünften verbunden werden. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^12].
 
 ###### § 94 b. Angestellte
 
@@ -803,17 +829,21 @@ Das Recht, Personalverbände zu gründen und diesen anzugehören, ist gewährlei
 
 <sup>3</sup> Angestellte der Gesamtkirchlichen Dienste benötigen in jedem Fall eine Bewilligung des Kirchenrates.
 
-<sup>4</sup> Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Ablieferung von Einkünften aus einem öffentlichen Amt verbunden werden. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung.[^11]
+<sup>4</sup> Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Ablieferung von Einkünften aus einem öffentlichen Amt verbunden werden. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung.[^13]
 
 ###### § 97 Vertrauensärztliche Untersuchung
 
-Pfarrerinnen, Pfarrer und Angestellte sind verpflichtet, sich einer von der Anstellungsinstanz in begründeten Fällen angeordneten vertrauensärztlichen Untersuchung zu unterziehen. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^10].
+Pfarrerinnen, Pfarrer und Angestellte sind verpflichtet, sich einer von der Anstellungsinstanz in begründeten Fällen angeordneten vertrauensärztlichen Untersuchung zu unterziehen. Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^12].
+
+###### § 97a[^16] Administrativuntersuchung
+
+Die in eine Administrativuntersuchung einbezogenen Pfarrerinnen, Pfarrer und Angestellten sind verpflichtet, an der Abklärung des Sachverhalts persönlich mitzuwirken. Die Mitwirkungspflicht entfällt, wenn sie sich dadurch strafrechtlich belasten würden oder soweit sie aufgrund einer gesetzlichen Bestimmung berechtigt sind, die Aussage zu verweigern.
 
 # 5. Abschnitt: Versicherungen
 
 ###### § 98 Berufliche Vorsorge
 
-<sup>1</sup> Die Anstellungsinstanzen versichern Pfarrerinnen, Pfarrer und Angestellte gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^14] bei einer Einrichtung der beruflichen Vorsorge.
+<sup>1</sup> Die Anstellungsinstanzen versichern Pfarrerinnen, Pfarrer und Angestellte gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^17] bei einer Einrichtung der beruflichen Vorsorge.
 
 <sup>2</sup> Sie sind verpflichtet, Pfarrerinnen, Pfarrer und Angestellte, die bei mehreren Anstellungsinstanzen tätig sind und deren gesamter Jahreslohn den unteren Grenzbetrag gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge übersteigt, auf Gesuch hin bei einer Einrichtung der beruflichen Vorsorge zu versichern.
 
@@ -823,9 +853,9 @@ Pfarrerinnen, Pfarrer und Angestellte sind verpflichtet, sich einer von der Anst
 
 ###### § 99 Unfallversicherung
 
-<sup>1</sup> Die Anstellungsinstanzen versichern Pfarrerinnen, Pfarrer und Angestellte gemäss dem Bundesgesetz über die Unfallversicherung[^15] gegen Unfall.
+<sup>1</sup> Die Anstellungsinstanzen versichern Pfarrerinnen, Pfarrer und Angestellte gemäss dem Bundesgesetz über die Unfallversicherung[^18] gegen Unfall.
 
-<sup>2</sup> Sie sind in der Wahl des Versicherers frei, soweit nicht im Rahmen des Bundesgesetzes über die Unfallversicherung[^15] die SUVA zuständig ist.
+<sup>2</sup> Sie sind in der Wahl des Versicherers frei, soweit nicht im Rahmen des Bundesgesetzes über die Unfallversicherung[^18] die SUVA zuständig ist.
 
 <sup>3</sup> Die Beiträge für die Berufsunfallversicherung trägt die Anstellungsinstanz.
 
@@ -837,7 +867,7 @@ Pfarrerinnen, Pfarrer und Angestellte sind verpflichtet, sich einer von der Anst
 
 <sup>2</sup> Die Beiträge für die Krankentaggeldversicherung trägt die Anstellungsinstanz mindestens zur Hälfte. Die Beiträge von Pfarrerinnen, Pfarrern und Angestellten werden mit dem Lohn verrechnet.
 
-<sup>3</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^10].
+<sup>3</sup> Der Kirchenrat regelt die Einzelheiten in der Vollzugsverordnung[^12].
 
 # 6. Abschnitt: Mitsprache
 
@@ -850,7 +880,7 @@ Personalverbände werden vor Änderungen dieser Verordnung und der zugehörigen 
 
 ###### § 102 Personalvertretungen
 
-Der Kirchenrat regelt für die Gesamtkirchlichen Dienste in der Vollzugsverordnung[^10] das Recht zur Bildung von Personalvertretungen und deren Stellung, insbesondere deren Mitwirkungsrechte.
+Der Kirchenrat regelt für die Gesamtkirchlichen Dienste in der Vollzugsverordnung[^12] das Recht zur Bildung von Personalvertretungen und deren Stellung, insbesondere deren Mitwirkungsrechte.
 
 ###### § 103 Verbot der Benachteiligung
 
@@ -910,31 +940,31 @@ Die Anrechnung von Dienstjahren aus Arbeitsverhältnissen bei einer Kirchgemeind
 
 Der Kirchenrat bestimmt den Zeitpunkt des Inkrafttretens[^2] dieser Verordnung.
 
-# Anhang: Beträge des Minimums sowie der Maxima der Lohnklassen[^16]
+# Anhang: Beträge des Minimums sowie der Maxima der Lohnklassen[^19]
 
 | Lohnklasse | Minimum unterer Bereich | Maximum unterer Bereich | Maximum mittlerer Bereich | Maximum oberer Bereich |
 |---|---|---|---|---|
-| 1 | 52 381 | 61 181 | 67 466 | 73 753 |
-| 2 | 54 022 | 63 098 | 69 581 | 76 063 |
-| 3 | 55 933 | 65 330 | 72 042 | 78 754 |
-| 4 | 58 126 | 67 891 | 74 866 | 81 841 |
-| 5 | 60 621 | 70 805 | 78 080 | 85 354 |
-| 6 | 63 453 | 74 112 | 81 727 | 89 341 |
-| 7 | 66 635 | 77 830 | 85 826 | 93 822 |
-| 8 | 70 196 | 81 990 | 90 412 | 98 836 |
-| 9 | 74 159 | 86 617 | 95 516 | 104 415 |
-| 10 | 78 547 | 91 744 | 101 169 | 110 595 |
-| 11 | 83 386 | 97 396 | 107 402 | 117 407 |
-| 12 | 88 704 | 103 606 | 114 251 | 124 896 |
-| 13 | 94 522 | 110 402 | 121 745 | 133 088 |
-| 14 | 100 053 | 116 863 | 128 869 | 140 875 |
-| 15 | 106 965 | 124 936 | 137 771 | 150 607 |
-| 16 | 114 460 | 133 688 | 147 423 | 161 159 |
-| 17 | 121 749 | 142 202 | 156 812 | 171 422 |
-| 18 | 130 503 | 152 428 | 168 088 | 183 748 |
-| 19 | 139 931 | 163 439 | 180 231 | 197 023 |
-| 20 | 105 059 | 175 269 | 193 276 | 211 283 |
-| 21 | 160 922 | 187 956 | 207 267 | 226 577 |
+| 1 | 53 271 | 62 221 | 68 613 | 75 007 |
+| 2 | 54 940 | 64 171 | 70 764 | 77 356 |
+| 3 | 56 884 | 66 441 | 73 267 | 80 093 |
+| 4 | 59 114 | 69 045 | 76 139 | 83 232 |
+| 5 | 61 652 | 72 009 | 79 407 | 86 805 |
+| 6 | 64 532 | 75 372 | 83 116 | 90 860 |
+| 7 | 67 768 | 79 153 | 87 285 | 95 417 |
+| 8 | 71 389 | 83 384 | 91 949 | 100 516 |
+| 9 | 75 420 | 88 089 | 97 140 | 106 190 |
+| 10 | 79 882 | 93 304 | 102 889 | 112 475 |
+| 11 | 84 804 | 99 052 | 109 228 | 119 403 |
+| 12 | 90 212 | 105 367 | 116 193 | 127 019 |
+| 13 | 96 129 | 112 279 | 123 815 | 135 350 |
+| 14 | 101 754 | 118 850 | 131 060 | 143 270 |
+| 15 | 108 783 | 127 060 | 140 113 | 153 167 |
+| 16 | 116 406 | 135 961 | 149 929 | 163 899 |
+| 17 | 123 819 | 144 619 | 159 478 | 174 336 |
+| 18 | 132 722 | 155 019 | 170 945 | 186 872 |
+| 19 | 142 310 | 166 217 | 183 295 | 200 372 |
+| 20 | 152 610 | 178 249 | 196 562 | 214 875 |
+| 21 | 163 658 | 191 151 | 210 791 | 230 429 |
 
 [^1]: OS 66, 653.
 [^2]: Inkrafttreten: 1. Januar 2012.
@@ -943,12 +973,16 @@ Der Kirchenrat bestimmt den Zeitpunkt des Inkrafttretens[^2] dieser Verordnung.
 [^5]: Eingefügt durch B vom 5. April 2016 (OS 71, 269; ABl 2016-04-22). In Kraft seit 1. September 2016 (ABl 2016-06-10).
 [^6]: SR 220.
 [^7]: LS 181.50.
-[^8]: Eingefügt durch B vom 26. November 2013 (OS 69, 98; ABl 2013-12-06). In Kraft seit 1. April 2014.
-[^9]: SR 151.1.
-[^10]: LS 181.401.
-[^11]: Fassung gemäss B vom 26. November 2013 (OS 69, 98; ABl 2013-12-06). In Kraft seit 1. April 2014.
-[^12]: LS 180.1.
-[^13]: LS 170.4.
-[^14]: SR 831.40.
-[^15]: SR 832.20.
-[^16]: Fassung gemäss B vom 30. November 2022 (OS 78, 29). In Kraft seit 1. Januar 2023.
+[^8]: Fassung gemäss B vom 11. Juli 2023 (OS 78, 419; ABl 2023-07-14). In Kraft seit 1. Januar 2024.
+[^9]: Eingefügt durch B vom 26. November 2013 (OS 69, 98; ABl 2013-12-06). In Kraft seit 1. April 2014.
+[^10]: Aufgehoben durch B vom 11. Juli 2023 (OS 78, 419; ABl 2023-07-14). In Kraft seit 1. Januar 2024.
+[^11]: SR 151.1.
+[^12]: LS 181.401.
+[^13]: Fassung gemäss B vom 26. November 2013 (OS 69, 98; ABl 2013-12-06). In Kraft seit 1. April 2014.
+[^14]: LS 180.1.
+[^15]: LS 170.4.
+[^16]: Eingefügt durch B vom 11. Juli 2023 (OS 78, 419; ABl 2023-07-14). In Kraft seit 1. Januar 2024.
+[^17]: SR 831.40.
+[^18]: SR 832.20.
+[^19]: Fassung gemäss B vom 29. November 2023 (OS 78, 541). In Kraft seit 1. Januar 2024.
+[^20]: Fassung gemäss B vom 30. November 2022 (OS 78, 29). In Kraft seit 1. Januar 2023.
