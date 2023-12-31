@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.13"
 title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211601/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 836.13
 Verordnung über den Beitragsansatz der Kantonalen
 Ausgleichskasse für Familienzulagen
-vom 05.12.2016 (Fassung in Kraft getreten am 01.01.2022)
+vom 05.12.2016 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 26. September 1990 über die Familienzulagen;
@@ -25,7 +25,7 @@ beschliesst:
 Art. 1
 1
 Der Ansatz für den Beitrag der natürlichen oder juristischen Personen, die
-der kantonalen Ausgleichskasse für Familienzulagen angeschlossen sind, beträgt 0,65 % der Löhne in der Landwirtschaft und 2,65 % der Löhne in den
+der kantonalen Ausgleichskasse für Familienzulagen angeschlossen sind, beträgt 0,51 % der Löhne in der Landwirtschaft und 2,48 % der Löhne in den
 übrigen Wirtschaftszweigen.
 Art. 2
 1
@@ -41,9 +41,11 @@ Beschluss
 24.09.2019
 12.10.2020
 09.11.2021
+22.08.2023
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 1
@@ -55,6 +57,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.01.2017
@@ -62,6 +65,7 @@ Inkrafttreten
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2024
 
 Quelle (ASF seit 2002)
 2016_158
@@ -69,6 +73,7 @@ Quelle (ASF seit 2002)
 2019_079
 2020_132
 2021_145
+2023_067
 
 Inkrafttreten
 01.01.2017
@@ -76,6 +81,7 @@ Inkrafttreten
 01.01.2020
 01.01.2021
 01.01.2022
+01.01.2024
 
 Quelle (ASF seit 2002)
 2016_158
@@ -83,6 +89,7 @@ Quelle (ASF seit 2002)
 2019_079
 2020_132
 2021_145
+2023_067
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -91,9 +98,11 @@ Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 1
+Art. 1 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -105,5 +114,6 @@ Beschluss
 24.09.2019
 12.10.2020
 09.11.2021
+22.08.2023
 
 2
