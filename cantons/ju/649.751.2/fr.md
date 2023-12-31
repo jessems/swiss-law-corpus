@@ -1,69 +1,63 @@
 ---
 jurisdiction: "JU"
 number: "649.751.2"
-title: "Loi relative à la compensation à l’égard des communes des effets financiers du programme d’allègement budgétaire OPTI-MA"
+title: "Loi relative à la compensation partielle à l’égard des communes des effets financiers du programme « Plan équilibre 22-26 »"
 lang: "fr"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/51159/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9691"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-649.751.2
+Loi relative à la compensation partielle à l’égard des communes des effets financiers du programme « Plan équilibre 22-26 »
 
-Loi
-relative à la compensation à l’égard des communes des effets
-financiers du programme d’allègement budgétaire OPTI-MA
-du 17 décembre 2014
+du 11 octobre 2023
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 83, alinéa 1, lettre b, et 99, alinéa 2, de la Constitution
-cantonale1),
+
+vu les articles 83, alinéa 1, lettre b, et 99, alinéa 2, de la Constitution cantonale[^1],
+
 arrête :
 
-.
+###### Article premier
 
-Article premier 1 La présente loi a pour but de définir la manière dont sera
-compensé le montant qui neutralise, à l’égard des communes, les effets
-financiers réalisés effectivement dans le cadre du programme d’allégement
-budgétaire intitulé «OPTI-MA», auquel fait référence le message du
-Gouvernement du 7 octobre 2014, à l’exception des effets de la mesure
-suspendant la baisse fiscale pour l’année 2015.
-2 Il est compensé par le biais de la répartition des charges dans le domaine de
+<sup>1</sup> La présente loi a pour but de définir la manière dont seront compensés en faveur de l’Etat, par les communes, les effets financiers découlant des différentes mesures définies par le Parlement dans le cadre de l’arrêté du 26 avril 2023 portant approbation de l’actualisation du plan financier 2023-2026 liée à la mise en œuvre du programme « Plan équilibre 22-26 ».
 
-l’enseignement, pour une part, et de la part cantonale de l’impôt des frontaliers,
-pour l’autre part.
-Art. 2 Le montant des économies réalisées dans le domaine de l’enseignement
-dans le cadre du programme OPTI-MA est ajouté à la part des dépenses de
-l’enseignement à charge des communes, prévue par l’article 30, chiffre 5, de la
-loi concernant la péréquation financière4), avant la répartition entre celles-ci.
-Art. 3 Le solde du montant à compenser est déduit de la part cantonale fixée
-à l’article 2, alinéa 2, lettre c, du décret concernant la répartition de la
-compensation financière perçue par la République et Canton du Jura en
-application de l’Accord entre la Suisse et la France relatif à l’imposition des
-rémunérations des travailleurs frontaliers2).
-Art. 4 La présente loi est soumise au référendum facultatif.
+<sup>2</sup> Le montant à compenser correspond à 90 % du total des économies annuelles effectivement réalisées par les communes du fait de la mise en œuvre du programme « Plan équilibre 22-26 ».
 
-1
+###### Art. 2
 
-649.751.2
+<sup>1</sup> Le montant à compenser pour les mesures en lien avec la fiscalité est calculé et prélevé de la manière suivante :
 
-Art. 5 Le Gouvernement fixe l’entrée en vigueur3) de la présente loi.
-Delémont, le 17 décembre 2014
+- a) la clé de répartition entre communes est fixée sur la base des mêmes critères que ceux retenus et admis pour le versement de la compensation appropriée en faveur des communes au sens de l’article 196, alinéa 1bis, de la loi fédérale sur l’impôt fédéral direct[^2] pour les pertes fiscales subies dans le cadre de l’imposition des personnes morales suite à l’entrée en vigueur le 1er janvier 2020 de la Réforme fiscale et financement de l’AVS (RFFA);
+- b) le montant à compenser est déduit des parts communale et cantonale fixées à l’article 2, alinéa 2, lettres b et c, du décret concernant la répartition de la compensation financière perçue par la République et Canton du Jura en application de l’Accord entre la Suisse et la France relatif à l’imposition des rémunérations des travailleurs frontaliers[^3].
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Gabriel Willemin
-Le secrétaire : Jean-Baptiste Maître
+###### Art. 3
 
-1)
-2)
-3)
-4)
+<sup>1</sup> Le montant à compenser pour les autres mesures est calculé et prélevé de la manière suivante :
 
-RSJU 101
-RSJU 649.751.1
-1er mars 2015
-RSJU 651
+- a) la clé de répartition entre communes est fixée en fonction du nombre d’habitants, le critère de répartition entre communes prévu à l’article 31 de la loi concernant la péréquation financière[^4] s’appliquant;
+- b) le montant à compenser est déduit des parts communale et cantonale fixées à l’article 2, alinéa 2, lettres b et c, du décret concernant la répartition de la compensation financière perçue par la République et Canton du Jura en application de l’Accord entre la Suisse et la France relatif à l’imposition des rémunérations des travailleurs frontaliers[^3];
+- c) si, pour certaines communes, l’intégralité du montant ne peut pas être prélevé en application de la lettre b, l’encaissement du solde du montant à compenser est sollicité au moyen d’une facture.
 
-2
+###### Art. 4
+
+La loi du 17 décembre 2014 relative à la compensation à l’égard des communes des effets financiers du programme d’allègement budgétaire OPTI-MA est abrogée.
+
+###### Art. 5
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 6
+
+Le Gouvernement fixe l'entrée en vigueur[^5] de la présente loi. Celle-ci déploie ses effets jusqu’au 31 décembre 2027.
+
+Delémont, le 11 octobre 2023
+
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Amélie Brahier Le secrétaire : Fabien Kohler
+
+[^1]: RSJU 101
+[^2]: RS 642.11
+[^3]: RSJU 649.751.1
+[^4]: RSJU 651
+[^5]: 1er janvier 2024
