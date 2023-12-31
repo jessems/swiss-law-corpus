@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.13"
 title: "Verordnung über den Ausgleich der kalten Progression"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227465/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34116"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über den Ausgleich der kalten Progression
 (VAKP)
-vom 22. November 2022 (Stand 1. Januar 2023)
+vom 22. November 2022 (Stand 1. Januar 2024)
 
 Anpassung der Sozialabzüge gemäss § 36 und des Einkommenssteuertarifs nach
 § 37 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz, StG) 1) an
@@ -23,39 +23,29 @@ Sozialabzüge
 1 Die Sozialabzüge gemäss § 36 Abs. 2 Ziff. 1 bis Ziff. 3 StG betragen:
 1.
 für nicht selbständig besteuerte, für in Ausbildung stehende oder erwerbsunfähige Kinder, für deren Unterhalt der Steuerpflichtige aufkommt:
-1.1
-je Kind
-Fr. 7'200
-1.2
-der Abzug erhöht sich für jedes in Ausbildung stehende Kind nach Vollendung des 16. Altersjahres auf
-Fr. 8'200
-1.3
-und nach Vollendung des 20. Altersjahres bis höchstens zum vollendeten 26. Altersjahr auf
-Fr. 10'300
+1.1 * je Kind
+Fr. 7'300
+1.2 * der Abzug erhöht sich für jedes in Ausbildung stehende Kind nach Vollendung des 16. Altersjahres auf
+Fr. 8'300
+1.3 * und nach Vollendung des 20. Altersjahres bis höchstens zum vollendeten 26. Altersjahr auf
+Fr. 10'400
 2.
 für erwerbsunfähige und unterstützungsbedürftige Personen,
 für deren Unterhalt der Steuerpflichtige zur Hauptsache aufkommt; der Abzug kann nicht beansprucht werden für den
 Ehegatten und für Kinder, für die ein Abzug nach
 Abs. 2 Ziff. 1 gewährt wird
 Fr. 2'700
-3.
-von im AHV-Alter stehenden, erwerbsunfähigen oder verwitweten Steuerpflichtigen:
-3.1
-je Person
-Fr. 4'100
-3.2
-beträgt das Reineinkommen mehr als Fr. 16'400, bei Steuerpflichtigen
-in ungetrennter Ehe mehr als Fr. 23'600, ermässigt sich der Abzug je
-Fr. 1'000 Mehreinkommen um Fr. 200
+3. * von im AHV-Alter stehenden, erwerbsunfähigen oder verwitweten Steuerpflichtigen Fr. 4'200; beträgt das Reineinkommen mehr als Fr. 16'700, bei
+Steuerpflichtigen in ungetrennter Ehe mehr als Fr. 24'000, ermässigt sich der
+Abzug je Fr. 1'000 Mehreinkommen um Fr. 200
 § 2
 Tarifstufen des Einkommenssteuertarifs
 1 Die einfache Steuer vom Einkommen gemäss § 37 Abs. 1 Ziff. 1 bis Ziff. 8 StG beträgt:
-1.
-Fr. 0 bis Fr. 12'000 und 2 % für den Mehrbetrag
-2.
-Fr. 46 bis Fr. 14'300 und 3 % für den Mehrbetrag
-3.
-Fr. 109 bis Fr. 16'400 und 4 % für den Mehrbetrag
+1. * Fr. 0 bis Fr. 12'100 und 2 % für den Mehrbetrag
+2. * Fr. 48 bis Fr. 14'500 und 3 % für den Mehrbetrag
+3. * Fr. 111 bis Fr. 16'600 und 4 % für den Mehrbetrag
+4. * Fr. 195 bis Fr. 18'700 und 5 % für den Mehrbetrag
+5. * Fr. 300 bis Fr. 20'800 und 6 % für den Mehrbetrag
 1)
 
 RB 640.1
@@ -65,19 +55,15 @@ RB 640.1
 1
 
 640.13
-4.
-5.
-6.
-7.
-8.
+6. *
+7. *
+8. *
 
 VAKP
 
-Fr. 189 bis Fr. 18'400 und 5 % für den Mehrbetrag
-Fr. 294 bis Fr. 20'500 und 6 % für den Mehrbetrag
-Fr. 1'218 bis Fr. 35'900 und 7 % für den Mehrbetrag
-Fr. 4'445 bis Fr. 82'000 und 7.5 % für den Mehrbetrag
-Fr. 9'837.50 bis Fr. 153'900 und 8 % für den Mehrbetrag
+Fr. 1'236 bis Fr. 36'400 und 7 % für den Mehrbetrag
+Fr. 4'519 bis Fr. 83'300 und 7.5 % für den Mehrbetrag
+Fr. 10'001.50 bis Fr. 156'400 und 8 % für den Mehrbetrag
 
 § 3
 Rundungsmethodik
@@ -94,17 +80,112 @@ VAKP
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 1 Abs. 1, 1.,
+1.1
+§ 1 Abs. 1, 1.,
+1.2
+§ 1 Abs. 1, 1.,
+1.3
+§ 1 Abs. 1, 3.
+§ 1 Abs. 1, 3.,
+3.1
+§ 1 Abs. 1, 3.,
+3.2
+§ 2 Abs. 1, 1.
+§ 2 Abs. 1, 2.
+§ 2 Abs. 1, 3.
+§ 2 Abs. 1, 4.
+§ 2 Abs. 1, 5.
+§ 2 Abs. 1, 6.
+§ 2 Abs. 1, 7.
+§ 2 Abs. 1, 8.
 
 Beschluss
 22.11.2022
+14.11.2023
 
 Inkrafttreten
 01.01.2023
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
 
 Amtsblatt
 47/2022
+46/2023
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+46/2023
+
+14.11.2023
+
+01.01.2024
+
+geändert
+
+46/2023
+
+14.11.2023
+14.11.2023
+
+01.01.2024
+01.01.2024
+
+geändert
+aufgehoben
+
+46/2023
+46/2023
+
+14.11.2023
+
+01.01.2024
+
+aufgehoben
+
+46/2023
+
+14.11.2023
+14.11.2023
+14.11.2023
+14.11.2023
+14.11.2023
+14.11.2023
+14.11.2023
+14.11.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+46/2023
+46/2023
+46/2023
+46/2023
+46/2023
+46/2023
+46/2023
+46/2023
 
 3
