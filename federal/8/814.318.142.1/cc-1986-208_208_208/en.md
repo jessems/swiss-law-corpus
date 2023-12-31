@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinance of 16 December 1985 on Air Pollution Control (OAPC)"
 short: "OAPC"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20230101-en-xml-12.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20240101-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Air Pollution Control
 
 (OAPC)
 
-of 16 December 1985 (Status as of 1 January 2023)
+of 16 December 1985 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -676,9 +676,9 @@ The rated thermal input is the maximum thermal energy that can be supplied to an
 
 If the mass flow of dust is 0.20 kg/h or more, total dust emissions must not exceed 20 mg/m<sup>3</sup>.
 
-### 42 Limitation of exposure to components of dust
+### 42 Limitation of dust component emissions
 
-The requirements specified in Numbers 5, 7 and 8 apply for the limitation of exposure to individual components of dust.
+The requirements specified in Numbers 5, 7 and 8 apply to the limitation of emissions of individual components of dust.
 
 ### 43 Measures relating to treatment, storage, trans-shipment and transport
 
@@ -1081,7 +1081,7 @@ Annex 2
 
 54 Installations for drying green fodder
 
-55 Installations for the storage and spreading of liquid farmyard manure
+55 Installations for the storage and spreading of liquid farm manure
 
 56 Installations for roasting coffee and cocoa
 
@@ -1156,7 +1156,7 @@ Emissions of sulphur oxides, expressed as sulphur dioxide, shall be limited as f
 
 #### 115 Dust
 
-Dust emissions must not exceed 20 mg/m<sup>3</sup>.
+Dust emissions must not exceed 10 mg/m<sup>3</sup>.
 
 #### 116 Mercury and cadmium
 
@@ -1668,13 +1668,23 @@ Dust emissions shall be limited as far as is technically and operationally feasi
 
 The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
 
-### 55 Installations for storing and spreading liquid farmyard manure
+### 55 Installations for storing and spreading liquid farm manure
 
-#### 551 Storage of liquid farmyard manure
+#### 551 Storage of liquid farm manure
 
 Facilities for the storage of liquid manure and liquid fermentation products must be equipped with a permanently effective cover to limit ammonia and odour emissions. The FOEN and the Federal Office for Agriculture shall issue joint recommendations.
 
-### 552 ...[^81]
+#### 552 Spreading of liquid farm manure
+
+<sup>1</sup> Liquid manure and liquid fermentation products shall be spread on areas with slopes of up to 18 per cent using suitable methods with the lowest possible emissions if these areas on the farm total 3 or more hectares.
+
+<sup>2</sup> The following apply as suitable methods in accordance with paragraph 1:
+
+- a. band-shaped spreading with a drag hose or drag shoe distributors;
+- b. the slot drilling process with open or closed slot;
+- c. spreading with wide spreaders in arable farming, provided that the applied liquid farmyard manure is worked into the soil within a few hours.
+
+<sup>3</sup> The authority may, in response to a written application, permit exceptions in individual cases on technical or operational grounds.
 
 ### 56 Installations for roasting coffee and cocoa
 
@@ -1752,7 +1762,7 @@ The provisions of Number 81 also apply to installations in which products are tr
 - h. waste gases as defined in Annex 5 Number 41 paragraph 2;
 - i. waste as defined in Annex 5 Number 31 paragraph 2 letter b.
 
-<sup>3</sup> *Special waste* means waste classified as special waste in the list issued in accordance with Article 2 of the Ordinance of 22 June 2005[^82] on Movements of Waste (OMW).
+<sup>3</sup> *Special waste* means waste classified as special waste in the list issued in accordance with Article 2 of the Ordinance of 22 June 2005[^81] on Movements of Waste (OMW).
 
 #### 712 Relation to Annex 1
 
@@ -1784,7 +1794,7 @@ The provisions of Number 81 also apply to installations in which products are tr
 - h. Ammonia and ammonium compounds, <br> expressed as ammonia: 5 mg/m<sup>3</sup>
 - i. Gaseous organic substances, expressed as total carbon: 20 mg/m<sup>3</sup>
 - k. Carbon monoxide: 50 mg/m<sup>3</sup>
-- l. Polychloriated dibenzo-p-dioxins (dioxins) and <br> dibenzofurans (furans), expressed as the sum of the <br> toxic equivalents in accordance with EN 1948-1[^83] 0.1 ng/m<sup>3</sup>
+- l. Polychloriated dibenzo-p-dioxins (dioxins) and <br> dibenzofurans (furans), expressed as the sum of the <br> toxic equivalents in accordance with EN 1948-1[^82] 0.1 ng/m<sup>3</sup>
 
 <sup>2</sup> For installations with a nitrogen oxide content (nitrogen monoxide and nitrogen dioxide), expressed as nitrogen dioxide, of 1000 mg/m<sup>3</sup> or more in the raw gas, the authorities may specify a less strict emission limit value for ammonia and ammonium compounds, notwithstanding paragraph 1 letter h.
 
@@ -1883,7 +1893,7 @@ For comparison with the emission limit values, the measured emissions shall be a
 
 #### 741 Scope
 
-<sup>1</sup> The provisions of this Number apply to installations in which solid biogenic waste and products of agriculture are incinerated or thermally decomposed alone or together with wood fuels as specified in Annex 5. Farmyard manure and other strong-smelling waste and products must not be either incinerated or thermally decomposed in such installations.
+<sup>1</sup> The provisions of this Number apply to installations in which solid biogenic waste and products of agriculture are incinerated or thermally decomposed alone or together with wood fuels as specified in Annex 5. Farm manure and other strong-smelling waste and products must not be either incinerated or thermally decomposed in such installations.
 
 <sup>2</sup> If such waste and products are incinerated together with waste as specified in Number 711 or Number 721, the provisions of Number 71 or Number 72 apply.
 
@@ -2319,7 +2329,7 @@ In combustion installations with a rated thermal input of less than 1 MW, only c
 | – Ammonia and ammonium compounds, expressed as ammonia<sup>3</sup> | mg/m<sup>3</sup> | – | – | – | 30 | 30 |
 | [tab]*Notes:* |  |  |  |  |  |  |
 | – A dash in the table means that no limitations are specified either in Annex 3 or in Annex 1. |  |  |  |  |  |  |
-| <sup>1</sup> In the case of one off basic stoves as specified in SN EN 15544 (one off tiled/mortared stoves – dimensioning)[^84] the emission limits for solids and CO apply up to 70 kW irrespective of their rated thermal input. |  |  |  |  |  |  |
+| <sup>1</sup> In the case of one off basic stoves as specified in SN EN 15544 (one off tiled/mortared stoves – dimensioning)[^83] the emission limits for solids and CO apply up to 70 kW irrespective of their rated thermal input. |  |  |  |  |  |  |
 | <sup>2</sup> Does not apply to central heating cookers. |  |  |  |  |  |  |
 | <sup>3</sup> See the limit value specified for nitrogen oxides in Annex 1 Number 6. |  |  |  |  |  |  |
 | <sup>4</sup> This emission limitation requirement is only relevant for combustion installations fitted with a denitrification system. |  |  |  |  |  |  |
@@ -2348,17 +2358,17 @@ Hand-stoked boilers with a rated heat output of up to 500 kW must be fitted with
 
 <sup>3</sup> In derogation from paragraphs 1, 2 and 2<sup>bis</sup>, the authority may specify a smaller accumulator volume if.
 
-- a. two or more individual installations as are operated as a single operating unit in order to cover a variable heat or steam requirement in changing situations;
-- b. this is appropriate for technical or operational reasons
+- two or more individual installations as are operated as a single operating unit in order to cover a variable heat or steam requirement in changing situations;
+- this is appropriate for technical or operational reasons
 
 #### 524 Measurement and control
 
-<sup>1</sup> Series-produced local space heaters in accordance with Number 22 letter f are exempted from an acceptance measurement provided that it is confirmed by means of a declaration of conformity under Article 7 of the Energy Efficiency Ordinance of 1 November 2017[^85] (EnEO) that the installation meets the requirements set out in Annex 1.19 EnEO.
+<sup>1</sup> Series-produced local space heaters in accordance with Number 22 letter f are exempted from an acceptance measurement provided that it is confirmed by means of a declaration of conformity under Article 7 of the Energy Efficiency Ordinance of 1 November 2017[^84] (EnEO) that the installation meets the requirements set out in Annex 1.19 EnEO.
 
 <sup>2</sup> Local space heaters in accordance with Number 22 letter f that are produced by craftsmen are exempted from an acceptance measurement if:
 
 - a. they have been constructed according to a recognised calculation procedure, in particular the tiled stove calculation program of the feusuisse association; or
-- b. they are equipped with a dust removal system that corresponds to the best available technology, in particular the requirements of the VDI 3670 technical standard[^86] (waste gas cleaning – downstream dust control devices for small-sized solid fuel combustion systems).
+- b. they are equipped with a dust removal system that corresponds to the best available technology, in particular the requirements of the VDI 3670 technical standard[^85] (waste gas cleaning – downstream dust control devices for small-sized solid fuel combustion systems).
 
 <sup>3</sup> Historic stoves that are worthy of protection up to volume of 0.4 m<sup>3</sup> and cookers produced by craftsmen are also exempted from the acceptance measurement if they were built according to the recognised rules of combustion technology or are equipped with a dust removal system in accordance with paragraph 2 letter b.
 
@@ -2448,7 +2458,7 @@ If a single installation operates alternately on different kinds of fuel, the em
 where:
 
 - G<sub>m</sub> = composite limit value based on the oxygen content B<sub>1</sub>
-- G<sub>1</sub>, G<sub>2</sub> ... G<sub>n</sub> = emission limit value for the various fuels[^87]
+- G<sub>1</sub>, G<sub>2</sub> ... G<sub>n</sub> = emission limit value for the various fuels[^86]
 - E<sub>1</sub>, E<sub>2</sub> ... E<sub>n</sub> = energy supplied per hour by the individual fuels
 - E<sub>tot</sub> = E<sub>1</sub> + E<sub>2</sub> + .... E<sub>n</sub>
 - B<sub>1</sub>, B<sub>2</sub> ... B<sub>n</sub> = reference value (oxygen content on which the emission limit value for the first, second and subsequent fuels is based)
@@ -2471,11 +2481,11 @@ The provisions of this Annex apply construction machines and particle filter sys
 
 ### 31 Requirements for construction machines
 
-<sup>1</sup> Emissions from construction machines must comply with the relevant requirements corresponding to the year of manufacture for non-road mobile machinery in accordance with Directive 97/68/EC[^88].
+<sup>1</sup> Emissions from construction machines must comply with the relevant requirements corresponding to the year of manufacture for non-road mobile machinery in accordance with Directive 97/68/EC[^87].
 
-<sup>2</sup> In addition, exhaust emissions from construction machines must not exceed the particle count of 1×10<sup>12</sup> 1/kWh for solid particles with a diameter greater than 23 nm, determined in accordance with the best available technology, specifically the UNECE Particle Measurement Programme[^89] and the test cycles specified in Directive 97/68/EC.
+<sup>2</sup> In addition, exhaust emissions from construction machines must not exceed the particle count of 1×10<sup>12</sup> 1/kWh for solid particles with a diameter greater than 23 nm, determined in accordance with the best available technology, specifically the UNECE Particle Measurement Programme[^88] and the test cycles specified in Directive 97/68/EC.
 
-<sup>2bis</sup> The requirements specified in paragraphs 1 and 2 are deemed to have been met if the construction machine meets the requirements of Annex II of Regulation (EU) No 2016/1628[^90].
+<sup>2bis</sup> The requirements specified in paragraphs 1 and 2 are deemed to have been met if the construction machine meets the requirements of Annex II of Regulation (EU) No 2016/1628[^89].
 
 <sup>3</sup> The requirements specified in paragraph 2 are deemed to be complied with if the construction machine is operated with a particle filter system which meets the requirements specified in Number 32.
 
@@ -2492,7 +2502,7 @@ The provisions of this Annex apply construction machines and particle filter sys
 - g. be operated without additives containing copper or catalytic coatings containing copper in the exhaust treatment system; and
 - h. limit the secondary emissions arising during operation as far as is technically and operationally feasible and economically acceptable.
 
-<sup>2</sup> The measurement methods and test procedures shall be based on the best available technology, specifically in accordance with SN 277206[^91] or UNECE Regulation <br>No 132[^92].
+<sup>2</sup> The measurement methods and test procedures shall be based on the best available technology, specifically in accordance with SN 277206[^90] or UNECE Regulation <br>No 132[^91].
 
 ### 33 Markings
 
@@ -2523,7 +2533,7 @@ The provisions of this Annex apply construction machines and particle filter sys
 
 ### 41 Requirements for machines and equipment with internal combustion engines
 
-<sup>1</sup> The internal combustion engines of machines and equipment must meet the relevant requirements of Regulation (EU) No 2016/1628[^93].
+<sup>1</sup> The internal combustion engines of machines and equipment must meet the relevant requirements of Regulation (EU) No 2016/1628[^92].
 
 <sup>2</sup> The emission limitation requirements specified in Annex 1 do not apply.
 
@@ -2545,7 +2555,7 @@ Annex 5
 
 <sup>1</sup> «Extra light» heating oil comprises «Euro extra-light» heating oil and «eco extra-light» heating oil.
 
-<sup>2</sup> Untreated vegetable oils and vegetable oil methyl esters that meet the requirements of standard SN EN 14214 (Liquid petroleum products – fatty acid methyl esters (FAME) for use in diesel engines and heating applications – requirements and test methods)[^94] are deemed to be equivalent to «eco extra-light» heating oil.
+<sup>2</sup> Untreated vegetable oils and vegetable oil methyl esters that meet the requirements of standard SN EN 14214 (Liquid petroleum products – fatty acid methyl esters (FAME) for use in diesel engines and heating applications – requirements and test methods)[^93] are deemed to be equivalent to «eco extra-light» heating oil.
 
 ### 11<sup>bis</sup> Sulphur content of heating oils
 
@@ -2627,8 +2637,8 @@ The sulphur content of coal, coal briquettes and coke must not exceed 3.0 % (m/m
 
 Wood pellets and briquettes that are untreated wood in accordance with Number 31 paragraph 1 letters a and b may only be commercially imported or placed on the market if:
 
-- a. the wood pellets meet the requirements of Standard SN EN ISO 17225-2 (Solid Biofuels - Fuel Specifications and Classes - Part 2: classification of wood pellets)[^95] for Class A1 or A2 or are of an equivalent quality;
-- b. the wood briquettes meet the requirements of Standard SN EN ISO 17225-3 (Solid Biofuels - Fuel Specifications and Classes - Part 3: classification of wood briquettes)[^96] for Class A1 or A2 or are of an equivalent quality.
+- a. the wood pellets meet the requirements of Standard SN EN ISO 17225-2 (Solid Biofuels - Fuel Specifications and Classes - Part 2: classification of wood pellets)[^94] for Class A1 or A2 or are of an equivalent quality;
+- b. the wood briquettes meet the requirements of Standard SN EN ISO 17225-3 (Solid Biofuels - Fuel Specifications and Classes - Part 3: classification of wood briquettes)[^95] for Class A1 or A2 or are of an equivalent quality.
 
 ## 4 Gaseous fuels
 
@@ -2976,19 +2986,18 @@ Annex 7
 [^78]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^79]: Available from: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
 [^80]: Available from: Institute of Plant, Animal and Agroecosystem Sciences, Universitätstr.2, CH-8092 Zürich, Switzerland.
-[^81]: Comes into force on 1 Jan. 2024 (AS 2021 682, 789).
-[^82]: SR 814.610
+[^81]: SR 814.610
+[^82]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^83]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^84]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^85]: SR 730.02
-[^86]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^87]: Note: The following shall be taken as the emission limit values for sulphur dioxides: a. for «extra light» heating oil: G = 330 mg/m3, based on a flue gas oxygen content of 3% (v/v); b. for gas: G = 38 mg/m3, based on a flue gas oxygen content of 3% (v/v).
-[^88]: OJ L 59 of 27.02.1998, p. 1; last amended by Directive 2012/46/EU, OJ L 353 of 06.12.2012, p. 80.
-[^89]: UNECE Regulation No 49 of 15 Apr. 1982 on uniform provisions concerning the measures to be taken against the emission of gaseous and particulate pollutants from compression ignition engines for use in vehicles and the emission of gaseous pollutants from positive ignition engines fuelled with natural gas or liquefied petroleum gas for use in vehicles; last amended by the 04 series of amendments, addendum 8, in force since 22 Jan. 2015, Annex 4C, Particle Number Measurement Test Procedure. Available from: www.unece.org. This regulation May be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
-[^90]: See footnote to Art. 19b para. 1bis.
-[^91]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^92]: UNECE Regulation No 132 of 17 June 2014 on uniform provisions concerning the approval of Retrofit Emission Control devices (REC) for heavy duty vehicles, agricultural and forestry tractors and non-road mobile machinery equipped with compression ignition engines; revised by the 01 series of amendments, in force since 22 Jan. 2015 (Add.131 Rev.1). Available from: www. unece.org. This regulation May be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
-[^93]: See footnote to Art. 19b para. 1bis.
+[^84]: SR 730.02
+[^85]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^86]: Note: The following shall be taken as the emission limit values for sulphur dioxides: a. for «extra light» heating oil: G = 330 mg/m3, based on a flue gas oxygen content of 3% (v/v); b. for gas: G = 38 mg/m3, based on a flue gas oxygen content of 3% (v/v).
+[^87]: OJ L 59 of 27.02.1998, p. 1; last amended by Directive 2012/46/EU, OJ L 353 of 06.12.2012, p. 80.
+[^88]: UNECE Regulation No 49 of 15 Apr. 1982 on uniform provisions concerning the measures to be taken against the emission of gaseous and particulate pollutants from compression ignition engines for use in vehicles and the emission of gaseous pollutants from positive ignition engines fuelled with natural gas or liquefied petroleum gas for use in vehicles; last amended by the 04 series of amendments, addendum 8, in force since 22 Jan. 2015, Annex 4C, Particle Number Measurement Test Procedure. Available from: www.unece.org. This regulation May be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
+[^89]: See footnote to Art. 19b para. 1bis.
+[^90]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^91]: UNECE Regulation No 132 of 17 June 2014 on uniform provisions concerning the approval of Retrofit Emission Control devices (REC) for heavy duty vehicles, agricultural and forestry tractors and non-road mobile machinery equipped with compression ignition engines; revised by the 01 series of amendments, in force since 22 Jan. 2015 (Add.131 Rev.1). Available from: www. unece.org. This regulation May be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
+[^92]: See footnote to Art. 19b para. 1bis.
+[^93]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^94]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^95]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^96]: This standard may be viewed free of charge or obtained for a fee from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
