@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.3"
 title: "Zusatzleistungsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/218116/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22527"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b. das Abkommen vom 21. Juni 2001 zur Änderung des Übereinkommens zur Errichtu
 sein Anhang O und Anlage 2 zu Anhang O sowie die Verordnungen
 Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
 
-1. 7. 22 - 117
+1. 1. 24 - 123
 
 1
 
@@ -124,25 +124,31 @@ Aufgaben, welche die Anstalt aufgrund von Anschlussvereinbarungen
 
 Dritter Abschnitt: Vorschriften über die einzelnen Leistungsarten
 A. Ergänzungsleistungen
-§ 8.26
-§ 9.25 1 Die Vergütung von Krankheits- und Behinderungskosten Krankheits- und
-nach Art. 14 ELG ist beschränkt auf eine wirtschaftliche und zweckmäs- Behinderungskosten
-sige Leistungserbringung.
+§ 8.39, 26 1 Leistungen gemäss § 9 lit. b des Gesetzes über den selbst- Verhältnis zum
+bestimmten Leistungsbezug durch Menschen mit Behinderung vom SLBG
+28. Februar 2022 (SLBG)2 gehen den Leistungen für Begleitung und Betreuung nach Art. 14 ELG vor.
 
-1. 7. 22 - 117
+1. 1. 24 - 123
 
 3
 
 831.3
-2
-3
 
 Zusatzleistungsgesetz (ZLG)
 
-Die Ansätze nach Art. 14 Abs. 3–5 ELG gelten als Höchstbeträge.
-Die Verordnung des Regierungsrates bestimmt das Nähere.
+2 Die individuelle Bedarfsermittlung gemäss §§ 12 und 13 SLBG
+ist bindend für Leistungen für Begleitung und Betreuung nach Art. 14
+ELG.
 
+Krankheits- und
+Behinderungskosten
+
+§ 9.25 1 Die Vergütung von Krankheits- und Behinderungskosten
+nach Art. 14 ELG ist beschränkt auf eine wirtschaftliche und zweckmässige Leistungserbringung.
+2 Die Ansätze nach Art. 14 Abs. 3–5 ELG gelten als Höchstbeträge.
+3 Die Verordnung des Regierungsrates bestimmt das Nähere.
 § 10.26
+
 Ansätze bei
 Heim- oder
 Spitalaufenthalt
@@ -169,24 +175,19 @@ Bedarfsberechnung einen Anspruch auf eine jährliche Ergänzungsleistung ergibt,
 den Betrag, der von der SVA gemäss Abs. 1 lit. b höchstens ausbezahlt
 wird, zahlt die Durchführungsstelle den Unterschied als Ergänzungsleistung aus.
 
-B. Beihilfen
-Anspruchsberechtigte
-
-§ 13. 1 Die Ausrichtung von Beihilfen setzt voraus, dass die Person
-die Voraussetzungen für Ergänzungsleistungen gemäss Art. 4–6 ELG
-erfüllt und in den letzten 25 Jahren vor der Gesuchstellung während
-einer Mindestdauer im Kanton gewohnt hat. Diese beträgt für Personen mit Schweizer Bürgerrecht zehn Jahre, für andere 15 Jahre.25
-2 Der Wohnsitz im Kanton darf in den letzten zwei Jahren vor Ausrichtung der Beihilfe nicht aufgegeben worden sein; ausgenommen
-hievon sind frühere Bezüger, welche in den Kanton zurückkehren.
 4
 
 Zusatzleistungsgesetz (ZLG)
 
 831.3
 
-3
-
-Bei der Berechnung der Karenzfrist werden angerechnet:23
+B. Beihilfen
+§ 13. 1 Die Ausrichtung von Beihilfen setzt voraus, dass die Person Anspruchsdie Voraussetzungen für Ergänzungsleistungen gemäss Art. 4–6 ELG berechtigte
+erfüllt und in den letzten 25 Jahren vor der Gesuchstellung während
+einer Mindestdauer im Kanton gewohnt hat. Diese beträgt für Personen mit Schweizer Bürgerrecht zehn Jahre, für andere 15 Jahre.25
+2 Der Wohnsitz im Kanton darf in den letzten zwei Jahren vor Ausrichtung der Beihilfe nicht aufgegeben worden sein; ausgenommen
+hievon sind frühere Bezüger, welche in den Kanton zurückkehren.
+3 Bei der Berechnung der Karenzfrist werden angerechnet:23
 a. dem überlebenden Ehegatten die Wohnsitzdauer des verstorbenen
 Ehegatten,
 b. der überlebenden eingetragenen Partnerin oder dem überlebenden
@@ -208,23 +209,24 @@ tragener Partnerschaft 3630 Franken. Er beträgt für minderjährige Waisen und 
 er 2420 Franken.30
 2 Der Regierungsrat kann jeweils auf den Zeitpunkt einer Anpassung der Ergänzungsleistungen durch den Bund den Höchstbetrag der
 Beihilfen der Preisentwicklung anpassen. Massgebend ist der Landesindex der Konsumentenpreise.
-§ 17.15 1 Für die Berechnung der Beihilfe wird auf die Bedarfs- Berechnung
+
+1. 1. 24 - 123
+
+5
+
+831.3
+Berechnung
 der Beihilfe
-rechnung für die jährliche Ergänzungsleistung abgestellt, wobei
+
+Zusatzleistungsgesetz (ZLG)
+
+§ 17.15 1 Für die Berechnung der Beihilfe wird auf die Bedarfsrechnung für die jährliche Ergänzungsleistung abgestellt, wobei
 a. die tatsächlich ausgerichteten Ergänzungsleistungen als anrechenbare Einnahmen behandelt werden;
 b. der Betrag für den allgemeinen Lebensbedarf bei zu Hause wohnenden Personen um den Höchstbetrag der Beihilfe erhöht wird.
 2 Bei Personen, die dauernd oder längere Zeit in einem Heim oder
 Spital leben, wird ein Fehlbetrag in der Bedarfsrechnung, welcher durch
 die jährliche Ergänzungsleistung nicht gedeckt wird, bis zum Höchstbetrag der Beihilfe gedeckt.
 § 17 a.33
-
-1. 7. 22 - 117
-
-5
-
-831.3
-
-Zusatzleistungsgesetz (ZLG)
 
 Fehlender
 Bedarf
@@ -249,18 +251,6 @@ entsteht eine Rückerstattungspflicht erst aus dem Nachlass des Zweitverstorbene
 4 Rückerstattungsansprüche verjähren nach Ablauf von fünf Jahren,
 seitdem das mit der Durchführung betraute Organ von ihrem Entstehen Kenntnis erhalten hat, in jedem Fall aber nach Ablauf von zehn
 Jahren seit der letzten Beihilfezahlung.
-5 Unrechtmässig bezogene Beihilfen sind zurückzuerstatten. Art. 25
-Abs. 1 und 2 des Bundesgesetzes vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)5 sowie Art. 2–5 der
-Verordnung vom 11. September 2002 über den Allgemeinen Teil des
-Sozialversicherungsrechts6 finden sinngemäss Anwendung.35
-
-C. Zuschüsse24
-Zuschüsse
-
-§ 19 a. 1 Für Personen, die dauernd oder längere Zeit in einem
-Heim oder Spital gemäss ELG leben und deren Ergänzungsleistungen
-und Beihilfen nicht ausreichen, wird der fehlende Bedarf durch Zuschüsse gedeckt, sofern die Vermögensfreibeträge nach Art. 11 Abs. 1
-lit. c und Art. 11 Abs. 1bis ELG nicht überschritten werden.29
 
 6
 
@@ -268,6 +258,16 @@ Zusatzleistungsgesetz (ZLG)
 
 831.3
 
+5 Unrechtmässig bezogene Beihilfen sind zurückzuerstatten. Art. 25
+Abs. 1 und 2 des Bundesgesetzes vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)5 sowie Art. 2–5 der
+Verordnung vom 11. September 2002 über den Allgemeinen Teil des
+Sozialversicherungsrechts6 finden sinngemäss Anwendung.35
+
+C. Zuschüsse24
+§ 19 a. 1 Für Personen, die dauernd oder längere Zeit in einem Zuschüsse
+Heim oder Spital gemäss ELG leben und deren Ergänzungsleistungen
+und Beihilfen nicht ausreichen, wird der fehlende Bedarf durch Zuschüsse gedeckt, sofern die Vermögensfreibeträge nach Art. 11 Abs. 1
+lit. c und Art. 11 Abs. 1bis ELG nicht überschritten werden.29
 2 Die Verordnung des Regierungsrates regelt das Nähere, insbesondere die Karenzfrist und die Anrechnung von Vermögen und Vermögens- und Einkommensentäusserungen. Die Gemeinden und der Fachverband für Zusatzleistungen werden vorgängig angehört.
 3 §§ 15, 19, 22, 33 Abs. 2 und 38 dieses Gesetzes betreffend die Beihilfen sind auch für Zuschüsse anwendbar.
 
@@ -277,7 +277,8 @@ der Gemeinden25
 fen gewähren, die nicht als Einkommen anzurechnen sind.
 Leistungen
 2 An Gemeindezuschüsse werden keine Beiträge im Sinne von § 34
-gewährt.25
+25
+gewährt.
 § 20 a.36 Soweit für die Gemeindezuschüsse nichts Abweichendes Anwendbares
 bestimmt ist, gelten für diese die allgemeinen Verfahrensbestimmungen Recht
 des ATSG (Art. 27–61 ATSG).
@@ -290,19 +291,7 @@ in welcher der Gesuchsteller seinen zivilrechtlichen Wohnsitz hat.
 Anstalt und die behördliche Platzierung einer volljährigen Person in
 Familienpflege begründen keine neue Zuständigkeit.30
 3 . . .22, 26
-§ 21 a.36 1 Die Durchführungsstellen melden der SVA die Angaben, Betrag für die
-die gemäss Weisung der zuständigen Direktion des Regierungsrates für obligatorische
-die Auszahlung des Betrags für die obligatorische Krankenpflegever- Krankenpflegeversicherung
-sicherung erforderlich sind. Dazu gehören neben den Angaben gemäss a. Aufgaben der
-Bundesrecht insbesondere:
-Durchführungsa. mindestens monatlich der Anspruch jeder in die Bedarfsberechnung stellen
-einbezogenen Person gemäss Art. 21 a ELG,
-b. mindestens jährlich der gesamte Bestand der berechtigten Personen.
-2 Die SVA kann die elektronische Übermittlung der Daten in einer
-einheitlichen Form verlangen. Die zuständige Direktion des Regierungsrates regelt die Einzelheiten. Sie hört vorgängig die Gemeinden, den
-Fachverband für Zusatzleistungen und die SVA an.
-
-1. 7. 22 - 117
+1. 1. 24 - 123
 
 7
 
@@ -310,13 +299,28 @@ Fachverband für Zusatzleistungen und die SVA an.
 
 Zusatzleistungsgesetz (ZLG)
 
-3
+Betrag für die
+obligatorische
+Krankenpflegeversicherung
+a. Aufgaben der
+Durchführungsstellen
 
-Die Durchführungsstellen
+§ 21 a.36 1 Die Durchführungsstellen melden der SVA die Angaben,
+die gemäss Weisung der zuständigen Direktion des Regierungsrates für
+die Auszahlung des Betrags für die obligatorische Krankenpflegeversicherung erforderlich sind. Dazu gehören neben den Angaben gemäss
+Bundesrecht insbesondere:
+a. mindestens monatlich der Anspruch jeder in die Bedarfsberechnung
+einbezogenen Person gemäss Art. 21 a ELG,
+b. mindestens jährlich der gesamte Bestand der berechtigten Personen.
+2 Die SVA kann die elektronische Übermittlung der Daten in einer
+einheitlichen Form verlangen. Die zuständige Direktion des Regierungsrates regelt die Einzelheiten. Sie hört vorgängig die Gemeinden, den
+Fachverband für Zusatzleistungen und die SVA an.
+3 Die Durchführungsstellen
 a. geben der SVA die Angaben bekannt, die für die Auszahlung gemäss
 Art. 21 a ELG erforderlich sind,
 b. informieren die SVA über rückwirkende Anspruchsveränderungen
 und verfügte Rückerstattungen von unrechtmässig ausbezahlten Leistungen.
+
 b. Aufgaben der
 SVA
 
@@ -336,25 +340,25 @@ ausbezahlter Beiträge entsteht. Die zuständige Direktion des Regierungsrates l
 Auszahlung
 
 § 22. 1 Ergänzungsleistungen und Beihilfen sind gleichzeitig auszuzahlen.
-2 Die zuständige Gemeinde oder bei Vorliegen einer Anschlussvereinbarung gemäss § 7 a die SVA32 richtet die Zusatzleistungen in monatlichen Raten des Jahresbetreffnisses aus.18
-3 Im Übrigen richtet sich die Auszahlung der Zusatzleistungen nach
-dem Ergänzungsleistungsrecht des Bundes.14
 
-Sicherung und
-Gewährleistung
-zweckgemässer
-Verwendung
-
-§ 23.15 1 Die Sicherung und Gewährleistung der Zusatzleistungen
-und ihre Auszahlung an Dritte richtet sich nach dem Ergänzungsleistungsrecht des Bundes.
-2 Zusatzleistungen dürfen nicht mit Steuern oder öffentlichen Abgaben verrechnet werden.
-3 Die Durchführungsorgane der Gemeinden können die Zusatzleistungen in besonderen Fällen selber für die Befriedigung dringender
-Lebensbedürfnisse des Berechtigten verwenden.
 8
 
 Zusatzleistungsgesetz (ZLG)
 
 831.3
+
+2 Die zuständige Gemeinde oder bei Vorliegen einer Anschlussvereinbarung gemäss § 7 a die SVA32 richtet die Zusatzleistungen in monatlichen Raten des Jahresbetreffnisses aus.18
+3 Im Übrigen richtet sich die Auszahlung der Zusatzleistungen nach
+dem Ergänzungsleistungsrecht des Bundes.14
+
+§ 23.15 1 Die Sicherung und Gewährleistung der Zusatzleistungen Sicherung und
+und ihre Auszahlung an Dritte richtet sich nach dem Ergänzungsleis- Gewährleistung
+zweckgemässer
+tungsrecht des Bundes.
+Verwendung
+2 Zusatzleistungen dürfen nicht mit Steuern oder öffentlichen Abgaben verrechnet werden.
+3 Die Durchführungsorgane der Gemeinden können die Zusatzleistungen in besonderen Fällen selber für die Befriedigung dringender
+Lebensbedürfnisse des Berechtigten verwenden.
 
 Fünfter Abschnitt: Verfahren
 § 24.21 Das Gesuch um Ausrichtung von Beihilfe setzt voraus, dass Gesuch
@@ -374,13 +378,23 @@ Zusatzleistungen an.
 
 Sechster Abschnitt: Rechtsmittel
 § 30.22
+
+1. 1. 24 - 123
+
+9
+
+831.3
+
+Zusatzleistungsgesetz (ZLG)
+
 § 31.13
 § 32.22
 
 Siebenter Abschnitt: Finanzierung
-§ 33. 1 Die Gemeinden gewähren die Zusatzleistungen aus allge- Kostentragung
+Kostentragung
 im Allgemeinen
-meinen Mitteln oder hiefür bestimmten besonderen Fonds.
+
+§ 33. 1 Die Gemeinden gewähren die Zusatzleistungen aus allgemeinen Mitteln oder hiefür bestimmten besonderen Fonds.
 2 Die Gemeinden tragen die Verwaltungskosten selber. Der Kanton
 richtet den Gemeinden mindestens zwei Drittel seines Anteils an den
 Verwaltungskosten nach Art. 24 ELG aus.25
@@ -388,15 +402,8 @@ Verwaltungskosten nach Art. 24 ELG aus.25
 Bundesbeitrages an die Verwaltungskosten gemäss Art. 24 Abs. 2 ELG.
 Der Regierungsrat regelt die Einzelheiten.35
 
-1. 7. 22 - 117
-
-9
-
-831.3
 Beiträge des
 Kantons
-
-Zusatzleistungsgesetz (ZLG)
 
 § 34.37 1 Der Kanton leistet den Gemeinden einen Kostenanteil von
 70% an den anrechenbaren Teil der von ihnen ausbezahlten Zusatzleistungen. Anrechenbar sind höchstens 125% der durchschnittlichen
@@ -416,9 +423,14 @@ a. Ergänzungsleistungen
 § 37. Die Bestrafung von Widerhandlungen gegen die Vorschriften über die Ergänzungsleistungen richtet sich nach dem Bundesgesetz
 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 19. März 19658.
 
-b. Beihilfen
+10
 
-§ 38. 1 Wer vorsätzlich durch unwahre oder unvollständige Angaben oder in anderer Weise unrechtmässig für sich oder einen andern eine
+Zusatzleistungsgesetz (ZLG)
+
+831.3
+
+§ 38. 1 Wer vorsätzlich durch unwahre oder unvollständige Anga- b. Beihilfen
+ben oder in anderer Weise unrechtmässig für sich oder einen andern eine
 Beihilfe erwirkt oder zu erwirken versucht, wer vorsätzlich durch Unterlassung einer Änderungsmeldung unrechtmässig eine Beihilfe weiter
 bezieht, wird, sofern nicht ein mit höherer Strafe bedrohtes Verbrechen
 oder Vergehen gemäss Schweizerischem Strafgesetzbuch4 vorliegt, mit
@@ -426,19 +438,9 @@ Busse bis zu 500 Franken bestraft.
 2 Wer auskunftspflichtig ist und vorsätzlich einem Durchführungsorgan die Erteilung einer Auskunft verweigert, wird mit Busse bis zu
 200 Franken bestraft.
 3 Bei Verletzung der Schweigepflicht verhängt die zuständige Direktion des Regierungsrates eine Ordnungsstrafe.
-
-Strafanzeige
-
-§ 39. 1 Die Gemeindeorgane melden Fehlbare der zuständigen
+§ 39. 1 Die Gemeindeorgane melden Fehlbare der zuständigen Strafanzeige
 Direktion des Regierungsrates.
 2 Diese entscheidet über die Erstattung einer Strafanzeige, nötigenfalls nach Durchführung einer Untersuchung.
-
-10
-
-Zusatzleistungsgesetz (ZLG)
-
-831.3
-
 § 40. 1 Zur Verfolgung und Beurteilung der Übertretungen nach Zuständigkeit
 den Vorschriften des Bundes und dieses Gesetzes sind die Statthalter- und Verfolgungsämter zuständig.28
 verjährung bei
@@ -459,26 +461,33 @@ anheimgestellt ist, kann der Regierungsrat gemäss den Bestimmungen
 des Bundes eine solche zusätzliche Leistung beschliessen sowie eine entsprechende Regelung für die Beihilfen treffen.
 3 Vorbehalten bleiben in jedem Fall die gemäss den §§ 9 bis 11 von
 Gesetzes wegen eintretenden Anpassungen an das Bundesrecht.
-§ 43. 1 Personen, die keine Rente der eidgenössischen Altersver- Wahrung
-sicherung erhalten und beim Inkrafttreten dieses Gesetzes die Alters- bisheriger
-beihilfe beziehen, steht weiterhin ein Anspruch auf Altersbeihilfe zu, Rechte
+
+1. 1. 24 - 123
+
+11
+
+831.3
+
+Zusatzleistungsgesetz (ZLG)
+
+Wahrung
+bisheriger
+Rechte
+
+§ 43. 1 Personen, die keine Rente der eidgenössischen Altersversicherung erhalten und beim Inkrafttreten dieses Gesetzes die Altersbeihilfe beziehen, steht weiterhin ein Anspruch auf Altersbeihilfe zu,
 sofern und solange die übrigen Bezugsvoraussetzungen gegeben sind.
 2 Ist für Personen, die beim Inkrafttreten dieses Gesetzes eine Beihilfe beziehen, die Summe der Ansprüche auf Renten der eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung nach dem
 Bundesgesetz über eine Erhöhung der Renten der Alters-, Hinterlassenen- und Invalidenversicherung vom 24. September 1970 und den nach
 diesem Gesetz ermittelten kantonalrechtlichen Zusatzleistungen kleiner als die Summe aus kantonalrechtlichen Zusatzleistungen und Renten alter Ordnung, wird die Differenz als Beihilfe gewährt, sofern und
 solange ihre persönlichen oder wirtschaftlichen Verhältnisse zu keiner
 Änderung ihres Leistungsanspruches führen.
-§ 44. Durch dieses Gesetz werden das Gesetz über die Zusatzleis- Aufhebung
-tungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenver- früherer Erlasse
-sicherung vom 1. Juni 1969 sowie die darauf beruhenden Vollziehungsvorschriften aufgehoben.
-1. 7. 22 - 117
 
-11
+Aufhebung
+früherer Erlasse
 
-831.3
+§ 44. Durch dieses Gesetz werden das Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 1. Juni 1969 sowie die darauf beruhenden Vollziehungsvorschriften aufgehoben.
+
 Inkrafttreten
-
-Zusatzleistungsgesetz (ZLG)
 
 § 45. Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach dem Kantonsratsbeschluss über die Erwahrung am Tage nach
 der amtlichen Veröffentlichung der Genehmigung der die Ergänzungsleistungen betreffenden Vorschriften durch den Bund11 mit Wirkung ab
@@ -488,6 +497,12 @@ der amtlichen Veröffentlichung der Genehmigung der die Ergänzungsleistungen be
 (OS 62, 350)
 Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittelverfahren bestimmt sich nach bisherigem
 Recht. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
+
+12
+
+Zusatzleistungsgesetz (ZLG)
+
+831.3
 
 Übergangsbestimmung zur Änderung vom 14. September 2020
 (OS 75, 536)
@@ -499,25 +514,15 @@ ELG in der Fassung bis zum Inkrafttreten der Änderung vom 22. März
 1
 
 OS 44, 5 und GS VI, 330.
-LS 832.01.
+LS 831.5.
 3 SR 281.1.
 4 SR 311.0.
 5 SR 830.1.
 6 SR 830.11.
 7 SR 831.3.
 8 SR 831.30.
-2
-
-12
-
-Zusatzleistungsgesetz (ZLG)
-
-831.3
-
-9
-
-SR 0.142.112.681.
-SR 0.632.31.
+9 SR 0.142.112.681.
+10 SR 0.632.31.
 11 Vom Eidgenössischen Departement des Innern genehmigt.
 12 Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
 seit 1. Januar 1991 (OS 51, 350).
@@ -529,7 +534,18 @@ seit 1. Januar 1991 (OS 51, 350).
 (OS 58, 267).
 16 Aufgehoben durch G vom 7. Juli 2003 (OS 58, 239). In Kraft seit 1. Januar 2004
 (OS 58, 267).
-17 Eingefügt durch G vom 29. November 2004 (OS 60, 82). In Kraft seit 1. April
+2
+
+1. 1. 24 - 123
+
+13
+
+831.3
+17
+
+Zusatzleistungsgesetz (ZLG)
+
+Eingefügt durch G vom 29. November 2004 (OS 60, 82). In Kraft seit 1. April
 2005.
 18 Fassung gemäss G vom 29. November 2004 (OS 60, 82). In Kraft seit 1. April
 2005.
@@ -555,18 +571,7 @@ und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessg
 seit 1. Januar 2011.
 29 Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
 918). In Kraft seit 1. Januar 2011.
-10
-
-1. 7. 22 - 117
-
-13
-
-831.3
-30
-
-Zusatzleistungsgesetz (ZLG)
-
-Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+30 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 31 Eingefügt durch G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In Kraft
 seit 1. Januar 2014.
@@ -580,9 +585,22 @@ seit 1. Januar 2018.
 Kraft seit 1. Januar 2021.
 36 Fassung gemäss G vom 14. September 2020 (OS 75, 536; ABl 2020-04-09). In
 Kraft seit 1. Januar 2021.
-37 Fassung gemäss G vom 28. Oktober 2019 (OS 76, 226; ABl 2019-05-03). In
+
+14
+
+Zusatzleistungsgesetz (ZLG)
+
+831.3
+
+37
+
+Fassung gemäss G vom 28. Oktober 2019 (OS 76, 226; ABl 2019-05-03). In
 Kraft seit 1. Januar 2022.
 38 Fassung gemäss Berichtigung vom 25. Mai 2022 (OS 77, 246). In Kraft seit
 1. Januar 2022.
+39 Eingefügt durch Selbstbestimmungsgesetz vom 28. Febuar 2022 (OS 78, 81;
+ABl 2021-04-09). In Kraft seit 1. Januar 2024.
 
-14
+1. 1. 24 - 123
+
+15
