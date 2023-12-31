@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft"
 lang: "de"
-version: "2018-02-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/821.1/versions/601/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/821.1/versions/1191/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12212"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Landwirtschaft \*
 
 (Kantonales Landwirtschaftsgesetz, kLwG)
 
-vom 24.10.2001 (Stand 01.02.2018)
+vom 24.10.2001 (Stand 01.01.2024)
 
 Der Landrat von Nidwalden,
 
@@ -42,25 +42,32 @@ beschliesst:
 <sup>2</sup> Der Kanton trifft eigene Massnahmen:
 
 - 1. zur Förderung von Produktion, Qualität, Verarbeitung und Absatz marktfähiger landwirtschaftlicher Produkte, die auf Betrieben mit ökologischem Leistungsnachweis hergestellt werden;
+- 1a. \* zur Förderung von innovativen Massnahmen und Projekten;
 - 2. zur Erhaltung und Festigung eigenständiger Familienbetriebe;
 - 3. \* für eine zukunftsgerichtete Weiterbildung und Beratung;
 - 4. zur Schaffung günstiger Rahmenbedingungen für die Entwicklung der Landwirtschaft und wirtschaftlich tragfähiger Betriebe.
 
 # 2 Produktion, Qualität und Absatz
 
-###### Art. 3 Bewirtschaftungsmethoden
+###### Art. 3 Bewirtschaftungsmethoden 1. von Bund und Kanton gemeinsam finanzierte Massnahmen \*
 
-<sup>1</sup> Der Kanton fördert besonders umweltgerechte, landschaftsverträgliche und ressourceneffiziente Bewirtschaftungsmethoden und Produktionssysteme sowie tierfreundliche Produktionsformen. \*
+<sup>1</sup> Der Kanton unterstützt Massnahmen zur Förderung einer umweltgerechten und klimaschonenden, ressourceneffizienten, landschaftsverträglichen sowie tierfreundlichen Landwirtschaft, soweit der Bund eine finanzielle Leistung erbringt. \*
 
-<sup>2</sup> Er unterstützt Massnahmen zur Förderung einer umweltgerechten und ressourceneffizienten Landwirtschaft wie die Biodiversität und die Landschaftsqualität. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Regierungsrat regelt die Voraussetzungen und die Höhe der Beiträge.
+<sup>3</sup> Der Regierungsrat kann in einer Verordnung weitere Voraussetzungen vorsehen und die Höhe der Beiträge regeln. \*
 
-###### Art. 3a \* Hochstammbäume
+###### Art. 3a \* 2. kantonal finanzierte Massnahmen \*
 
-<sup>1</sup> Der Kanton richtet zur Erhaltung des typischen Landschaftsbildes für Ersatzpflanzungen von Hochstammbäumen Beiträge aus. \*
+<sup>1</sup> Der Kanton unterstützt weitere Massnahmen und Projekte zur Förderung besonders umweltgerechter und klimaschonender, landschaftsverträglicher sowie ressourceneffizienter Bewirtschaftungsmethoden und Produktionssysteme sowie tierfreundlicher Produktionsformen. \*
 
-<sup>2</sup> Der Regierungsrat regelt die Voraussetzungen und die Höhe der Beiträge.
+<sup>2</sup> Der Regierungsrat regelt die Voraussetzungen und Höhe der Beiträge in einer Verordnung. \*
+
+###### Art. 3b \* Hochstammbäume
+
+<sup>1</sup> Der Kanton richtet zur Erhaltung des typischen Landschaftsbildes für Ersatzpflanzungen von Hochstammbäumen Beiträge aus.
+
+<sup>2</sup> Der Regierungsrat regelt die Voraussetzungen und die Höhe der Beiträge in einer Verordnung.
 
 ###### Art. 4 \* Tiere
 
@@ -98,19 +105,17 @@ beschliesst:
 
 <sup>3</sup> Er kann Bestrebungen zum Schutz der Bezeichnungen von Qualitätsprodukten, insbesondere Ursprungsbezeichnungen, regionale Herkunftsbezeichnungen, Qualitätsmarken und Gütezeichen unterstützen.
 
-###### Art. 11 Absatzförderung
+###### Art. 11 Förderung der Produktion und des Absatzes \*
+
+<sup>1</sup> … \*
+
+<sup>2</sup> Der Kanton kann Massnahmen und Projekte zur Förderung der Produktion und des Absatzes von Landwirtschaftsprodukten mit Beiträgen unterstützen. Die Beiträge sind in der Regel zu befristen. \*
+
+<sup>3</sup> Der Regierungsrat regelt die Voraussetzungen und die Höhe der Beiträge in einer Verordnung. \*
+
+###### Art. 11a \* Marktentlastung
 
 <sup>1</sup> Der Kanton unterstützt Marktentlastungsmassnahmen, soweit der Bund eine finanzielle Leistung erbringt und hierfür eine kantonale Leistung voraussetzt.
-
-<sup>2</sup> Der Kanton kann weitere Massnahmen und Projekte zur Förderung des Absatzes von Landwirtschaftsprodukten mit Beiträgen unterstützen. Die Beiträge sind in der Regel zu befristen.
-
-<sup>3</sup> Die Unterstützung setzt voraus, dass die weiteren Massnahmen und Projekte:
-
-- 1. von der Trägerschaft angemessen mitgetragen werden;
-- 2. die Wertschöpfung sichern oder steigern;
-- 3. auf Innovation oder Diversifikation ausgerichtet sind;
-- 4. regionalwirtschaftlichen Interessen nicht zuwiderlaufen; und
-- 5. eine nachhaltige Wirkung entfalten.
 
 # 3 Soziale Begleitmassnahmen
 
@@ -128,13 +133,15 @@ beschliesst:
 
 # 4 Strukturverbesserungen
 
-###### Art. 15 Grundsatz
+## 4.1 Von Bund und Kanton gemeinsam finanzierte Strukturverbesserungen \*
+
+###### Art. 15 Allgemein 1. Grundsatz, Voraussetzungen \*
 
 <sup>1</sup> Der Kanton fördert Massnahmen zur Strukturverbesserung im Sinne des Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hierfür eine kantonale Leistung voraussetzt.
 
-<sup>2</sup> Einzelbetriebliche Massnahmen werden vom Kanton unterstützt, wenn der Betrieb zur Bewirtschaftung ein angemessenes Arbeitsaufkommen nach den Vorgaben des Bundesrechts erfordert. Bei Betrieben der Milchwirtschaft muss das Arbeitsaufkommen mindestens 1.35 Standardarbeitskräfte betragen. \*
+<sup>2</sup> Der Regierungsrat kann in einer Verordnung zusätzliche Voraussetzungen und Auflagen regeln. \*
 
-###### Art. 16 Kantonale Leistung
+###### Art. 16 2. kantonale Leistung \*
 
 <sup>1</sup> Die Bemessung der kantonalen Leistung richtet sich nach den Bestimmungen des Bundes.
 
@@ -146,21 +153,29 @@ beschliesst:
 
 <sup>3</sup> Die kantonale Leistung beträgt höchstens 200 Prozent der Bundesleistung.
 
+<sup>3a</sup> Der Regierungsrat kann in einer Verordnung Mindestbeträge festlegen, unter welchen keine Investitionshilfen gewährt werden. \*
+
 <sup>4</sup> Für Projekte, die nicht zur Ausführung gelangen, werden weder Beiträge noch Investitionskredite gewährt. Ausgenommen davon sind Planungen, die als selbstständige Projekte gelten.
 
-###### Art. 17 \* Mindestbeträge
+###### Art. 17 \* Einzelbetriebliche Massnahmen \*
 
-<sup>1</sup> Der Regierungsrat kann Mindestbeträge festlegen, unter welchen keine Investitionshilfen gewährt werden.
+<sup>1</sup> Einzelbetriebliche Massnahmen werden vom Kanton unterstützt, wenn der Betrieb zur Bewirtschaftung ein angemessenes Arbeitsaufkommen nach den Vorgaben des Bundesrechts erfordert. \*
+
+<sup>2</sup> Bei Betrieben der Milchwirtschaft muss das Arbeitsaufkommen mindestens 1.35 Standardarbeitskräfte betragen. Für bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer Ziele sowie zur Erfüllung der Anforderungen des Landschaftsschutzes, können Beiträge gewährt werden, wenn die Mindestanforderungen an das Arbeitsaufkommen nach den Vorgaben des Bundesrechts erfüllt sind. \*
 
 ###### Art. 18 Gemeinschaftliche Massnahmen
 
-<sup>1</sup> Der Kanton unterstützt Güterzusammenlegungen beziehungsweise Güterbereinigungen zur Bildung wirtschaftlich tragfähiger Betriebe.
+<sup>1–3</sup> … \*
 
-<sup>2</sup> Der Kanton kann Beiträge an Vorabklärungen für Landumlegungen oder Pachtlandarrondierungen ausrichten. \*
+<sup>4</sup> Der Regierungsrat regelt das Verfahren für angeordnete und vertragliche Landumlegungen in einer Verordnung. \*
 
-<sup>3</sup> Für Bodenverbesserungen gemäss Art. 703 ZGB[^2] bleiben die Bestimmungen des Gesetzes über die Flurgenossenschaften (Flurgenossenschaftsgesetz, FlurG)[^3] vorbehalten. \*
+## 4.2 Kantonal finanzierte Strukturverbesserungen \*
 
-<sup>4</sup> Der Regierungsrat regelt das Verfahren für angeordnete und vertragliche Landumlegungen. \*
+###### Art. 18a \* Kantonale Strukturverbesserungen
+
+<sup>1</sup> Der Kanton kann weitere innovative Projekte und Massnahmen mit Pilotcharakter zur Förderung der Wirtschaftlichkeit und zur Verbesserung der Produktionsstrukturen mit Beiträgen unterstützen.
+
+<sup>2</sup> Der Regierungsrat regelt die Voraussetzungen und die Höhe der Beiträge in einer Verordnung.
 
 ###### Art. 19 \* …
 
@@ -189,9 +204,9 @@ beschliesst:
 
 ###### Art. 22a \* Gebühren
 
-<sup>1</sup> Für Verfügungen betreffend die Gewährung von Direktzahlungen werden Gebühren erhoben.
+<sup>1</sup> Für Amtshandlungen, Dienstleistungen und Verfügungen im Zusammenhang mit der Ausrichtung landwirtschaftlicher Direktzahlungen werden Gebühren erhoben. \*
 
-<sup>2</sup> Die Erhebung richtet sich nach der Gebührengesetzgebung[^4].
+<sup>2</sup> Die Erhebung richtet sich nach der Gebührengesetzgebung[^2].
 
 ###### Art. 23 Rückerstattung
 
@@ -228,6 +243,12 @@ beschliesst:
 
 <sup>2</sup> Sie erfüllen die ihnen durch die Gesetzgebung übertragenen Aufgaben.
 
+# 8a Verfahren \*
+
+###### Art. 28a \* Gesuch
+
+<sup>1</sup> Der Regierungsrat kann in einer Verordnung regeln, dass Gesuche elektronisch und ohne qualifizierte elektronische Signatur eingereicht werden können.
+
 ###### Art. 29 Mitwirkung Dritter
 
 <sup>1</sup> Der Regierungsrat kann andere Kantone und Dritte zur Mitwirkung beim Vollzug dieses Gesetzes beiziehen oder ihnen Vollzugsaufgaben übertragen.
@@ -252,25 +273,27 @@ beschliesst:
 
 ###### Art. 33 Änderung bisherigen Rechts 1. EG zum Zivilgesetzbuch
 
-<sup>1</sup> Art. 80 des Gesetzes vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)[^5] wird aufgehoben.
+<sup>1</sup> Art. 80 des Gesetzes vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)[^3] wird aufgehoben.
 
 ###### Art. 34 2. EG zum bäuerlichen Bodenrecht
 
-<sup>1</sup> Das Einführungsgesetz vom 23. Oktober 1994 zum Bundesgesetz über das bäuerliche Bodenrecht[^6] wird wie folgt geändert: …
+<sup>1</sup> Das Einführungsgesetz vom 23. Oktober 1994 zum Bundesgesetz über das bäuerliche Bodenrecht[^4] wird wie folgt geändert: …
 
 ###### Art. 35 3. Pachtverordnung
 
-<sup>1</sup> Die Einführungsverordnung vom 24. Juni 1987 zum Bundesgesetz über die landwirtschaftliche Pacht (Pachtverordnung)[^7] wird wie folgt geändert: …
+<sup>1</sup> Die Einführungsverordnung vom 24. Juni 1987 zum Bundesgesetz über die landwirtschaftliche Pacht (Pachtverordnung)[^5] wird wie folgt geändert: …
 
 ###### Art. 36 4. Gesetz über die Viehversicherung
 
-<sup>1</sup> Das Gesetz vom 28. April 1974 über die Viehversicherung[^8] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 28. April 1974 über die Viehversicherung[^6] wird wie folgt geändert: …
 
-###### Art. 37 Befristung kantonaler Massnahmen
+###### Art. 37 Befristung kantonaler Massnahmen, Wirksamkeitsprüfung \*
 
-<sup>1</sup> Die kantonalen Massnahmen gemäss Art. 3 Abs. 1, Art. 3a, Art. 4, Art. 6, Art. 10 Abs. 2 und 3, Art. 11 Abs. 2 und 3, Art. 13 und Art. 18 Abs. 2 sind bis 31. Dezember 2023 befristet. \*
+<sup>1</sup> Die kantonalen Massnahmen gemäss Art. 3a, 3b, 4, 6, 10 Abs. 2 sowie Art. 11, 13 und 18a sind bis 31. Dezember 2031 befristet. \*
 
 <sup>2</sup> Die Massnahmen können durch Gesetz verlängert werden.
+
+<sup>3</sup> Der Regierungsrat überprüft die Wirksamkeit der kantonalen Massnahmen und unterbreitet dem Landrat spätestens mit Ablauf der Befristung einen Bericht. \*
 
 ###### Art. 37a \* Übergangsbestimmung zur Änderung vom 24. Juni 2015
 
@@ -280,20 +303,20 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- 1. Einführungsgesetz vom 25. April 1976 zur Bundesgesetzgebung über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes (Kantonales Landwirtschaftsgesetz)[^9];
-- 2. Vollziehungsverordnung vom 23. November 1994 zum Einführungsgesetz zur Bundesgesetzgebung über die Förderung und Erhaltung der Landwirtschaft und die Erhaltung des Bauernstandes (Landwirtschaftsverordnung)[^10];
-- 3. Einführungsverordnung vom 14. Oktober 1983 zur Bundesgesetzgebung über Bewirtschaftungsbeiträge an die Landwirtschaft mit erschwerten Produktionsbedingungen[^11];
-- 4. Einführungsverordnung vom 22. Dezember 1962 zum Bundesgesetz über die Investitionskredite und Betriebshilfe in der Landwirtschaft[^12];
-- 5. Vollziehungsverordnung vom 3. Juli 1981 zum Landwirtschaftsgesetz über Massnahmen zur Bodenverbesserung (Meliorationsverordnung)[^13];
-- 6. Gesetz vom 27. April 1958 über die Unterstützung von Luftseilbahnen[^14];
-- 7. Landratsbeschluss vom 28. Oktober 1987 über die Bewilligung eines jährlichen Kantonsbeitrages an den Beratungs- und Buchhaltungsring Unterwaldner Landwirte[^15],
-- 8. Einführungsverordnung vom 15. Dezember 1993 zum Bundesgesetz über das bäuerliche Bodenrecht[^16].
+- 1. Einführungsgesetz vom 25. April 1976 zur Bundesgesetzgebung über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes (Kantonales Landwirtschaftsgesetz)[^7];
+- 2. Vollziehungsverordnung vom 23. November 1994 zum Einführungsgesetz zur Bundesgesetzgebung über die Förderung und Erhaltung der Landwirtschaft und die Erhaltung des Bauernstandes (Landwirtschaftsverordnung)[^8];
+- 3. Einführungsverordnung vom 14. Oktober 1983 zur Bundesgesetzgebung über Bewirtschaftungsbeiträge an die Landwirtschaft mit erschwerten Produktionsbedingungen[^9];
+- 4. Einführungsverordnung vom 22. Dezember 1962 zum Bundesgesetz über die Investitionskredite und Betriebshilfe in der Landwirtschaft[^10];
+- 5. Vollziehungsverordnung vom 3. Juli 1981 zum Landwirtschaftsgesetz über Massnahmen zur Bodenverbesserung (Meliorationsverordnung)[^11];
+- 6. Gesetz vom 27. April 1958 über die Unterstützung von Luftseilbahnen[^12];
+- 7. Landratsbeschluss vom 28. Oktober 1987 über die Bewilligung eines jährlichen Kantonsbeitrages an den Beratungs- und Buchhaltungsring Unterwaldner Landwirte[^13],
+- 8. Einführungsverordnung vom 15. Dezember 1993 zum Bundesgesetz über das bäuerliche Bodenrecht[^14].
 
 ###### Art. 39 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest unter Vorbehalt der Genehmigung durch den Bund[^17].
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest unter Vorbehalt der Genehmigung durch den Bund[^15].
 
 A 2001, 1459, A 2002, 6, A 2015, 1068
 
@@ -352,6 +375,45 @@ A 2001, 1459, A 2002, 6, A 2015, 1068
 | 24.06.2015 | 01.01.2016 | Art. 37 Abs. 1 | geändert | A 2015, 1068, 1470 |
 | 24.06.2015 | 01.01.2016 | Art. 37a | eingefügt | A 2015, 1068, 1470 |
 | 25.10.2017 | 01.02.2018 | Art. 15 Abs. 2 | geändert | A 2017, 1816; A 2018, 134 |
+| 03.05.2023 | 01.01.2024 | Art. 2 Abs. 2, 1a. | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 3 | Titel geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 3 Abs. 1 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 3 Abs. 2 | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 3 Abs. 3 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 3a | Titel geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 3a Abs. 1 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 3a Abs. 2 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 3b | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11 | Titel geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11 Abs. 1 | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11 Abs. 2 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11 Abs. 3 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11 Abs. 3, 1. | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11 Abs. 3, 2. | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11 Abs. 3, 3. | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11 Abs. 3, 4. | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11 Abs. 3, 5. | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 11a | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Titel 4.1 | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 15 | Titel geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 15 Abs. 2 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 16 | Titel geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 16 Abs. 3a | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 17 | Titel geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 17 Abs. 1 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 17 Abs. 2 | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 18 Abs. 1 | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 18 Abs. 2 | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 18 Abs. 3 | aufgehoben | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 18 Abs. 4 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Titel 4.2 | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 18a | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 22a Abs. 1 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Titel 8a | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 28a | eingefügt | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 37 | Titel geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 37 Abs. 1 | geändert | 2023-036 |
+| 03.05.2023 | 01.01.2024 | Art. 37 Abs. 3 | eingefügt | 2023-036 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -361,24 +423,57 @@ A 2001, 1459, A 2002, 6, A 2015, 1068
 | Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
 | Art. 1 | 24.06.2015 | 01.01.2016 | totalrevidiert | A 2015, 1068, 1470 |
 | Art. 2 Abs. 1, 5. | 24.06.2015 | 01.01.2016 | eingefügt | A 2015, 1068, 1470 |
+| Art. 2 Abs. 2, 1a. | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
 | Art. 2 Abs. 2, 3. | 30.05.2007 | 01.01.2008 | geändert | A 2007, 1335, 1971 |
+| Art. 3 | 03.05.2023 | 01.01.2024 | Titel geändert | 2023-036 |
 | Art. 3 Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | A 2015, 1068, 1470 |
+| Art. 3 Abs. 1 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
 | Art. 3 Abs. 2 | 24.06.2015 | 01.01.2016 | geändert | A 2015, 1068, 1470 |
+| Art. 3 Abs. 2 | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
+| Art. 3 Abs. 3 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
 | Art. 3a | 30.05.2007 | 01.01.2008 | eingefügt | A 2007, 1335, 1971 |
+| Art. 3a | 03.05.2023 | 01.01.2024 | Titel geändert | 2023-036 |
 | Art. 3a Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | A 2015, 1068, 1470 |
+| Art. 3a Abs. 1 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
+| Art. 3a Abs. 2 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
+| Art. 3b | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
 | Art. 4 | 24.10.2007 | 01.01.2008 | totalrevidiert | A 2007, 1734, A 2008, 92 |
 | Art. 4 | 24.06.2015 | 01.01.2016 | totalrevidiert | A 2015, 1068, 1470 |
 | Art. 5 Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | A 2015, 1068, 1470 |
 | Art. 7 | 24.06.2015 | 01.01.2016 | aufgehoben | A 2015, 1068, 1470 |
 | Art. 8 Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | A 2015, 1068, 1470 |
+| Art. 11 | 03.05.2023 | 01.01.2024 | Titel geändert | 2023-036 |
+| Art. 11 Abs. 1 | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
+| Art. 11 Abs. 2 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
+| Art. 11 Abs. 3 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
+| Art. 11 Abs. 3, 1. | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
+| Art. 11 Abs. 3, 2. | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
+| Art. 11 Abs. 3, 3. | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
+| Art. 11 Abs. 3, 4. | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
+| Art. 11 Abs. 3, 5. | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
+| Art. 11a | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
 | Art. 13 | 30.05.2007 | 01.01.2008 | totalrevidiert | A 2007, 1335, 1971 |
 | Art. 13 Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | A 2015, 1068, 1470 |
 | Art. 14 | 30.05.2007 | 01.01.2008 | aufgehoben | A 2007, 1335, 1971 |
+| Titel 4.1 | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
+| Art. 15 | 03.05.2023 | 01.01.2024 | Titel geändert | 2023-036 |
 | Art. 15 Abs. 2 | 25.10.2017 | 01.02.2018 | geändert | A 2017, 1816; A 2018, 134 |
+| Art. 15 Abs. 2 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
+| Art. 16 | 03.05.2023 | 01.01.2024 | Titel geändert | 2023-036 |
+| Art. 16 Abs. 3a | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
 | Art. 17 | 24.06.2015 | 01.01.2016 | totalrevidiert | A 2015, 1068, 1470 |
+| Art. 17 | 03.05.2023 | 01.01.2024 | Titel geändert | 2023-036 |
+| Art. 17 Abs. 1 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
+| Art. 17 Abs. 2 | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
+| Art. 18 Abs. 1 | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
 | Art. 18 Abs. 2 | 30.05.2007 | 01.01.2008 | geändert | A 2007, 1335, 1971 |
+| Art. 18 Abs. 2 | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
 | Art. 18 Abs. 3 | 24.06.2015 | 01.01.2016 | geändert | A 2015, 1068, 1470 |
+| Art. 18 Abs. 3 | 03.05.2023 | 01.01.2024 | aufgehoben | 2023-036 |
 | Art. 18 Abs. 4 | 30.05.2007 | 01.01.2008 | geändert | A 2007, 1335, 1971 |
+| Art. 18 Abs. 4 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
+| Titel 4.2 | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
+| Art. 18a | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
 | Art. 19 | 30.05.2007 | 01.01.2008 | aufgehoben | A 2007, 1335, 1971 |
 | Titel 5 | 30.05.2007 | 01.01.2008 | geändert | A 2007, 1335, 1971 |
 | Art. 20 | 24.06.2015 | 01.01.2016 | aufgehoben | A 2015, 1068, 1470 |
@@ -398,31 +493,35 @@ A 2001, 1459, A 2002, 6, A 2015, 1068
 | Art. 22 Abs. 2 | 30.05.2007 | 01.01.2008 | geändert | A 2007, 1335, 1971 |
 | Art. 22a | 19.09.2007 | 01.01.2008 | eingefügt | A 2007, 1541, 1971 |
 | Art. 22a | 24.06.2015 | 01.01.2016 | totalrevidiert | A 2015, 1068, 1470 |
+| Art. 22a Abs. 1 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
 | Titel 8 | 30.05.2007 | 01.01.2008 | geändert | A 2007, 1335, 1971 |
 | Art. 26 | 30.05.2007 | 01.01.2008 | totalrevidiert | A 2007, 1335, 1971 |
 | Art. 26 Abs. 2, 3. | 24.06.2015 | 01.01.2016 | aufgehoben | A 2015, 1068, 1470 |
 | Art. 27 | 24.06.2015 | 01.01.2016 | totalrevidiert | A 2015, 1068, 1470 |
+| Titel 8a | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
+| Art. 28a | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
 | Titel 9 | 30.05.2007 | 01.01.2008 | geändert | A 2007, 1335, 1971 |
 | Art. 31 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 | Art. 32 Abs. 1 | 25.10.2006 | 01.01.2007 | geändert | A 2006, 1705, A 2007, 5 |
 | Titel 10 | 30.05.2007 | 01.01.2008 | geändert | A 2007, 1335, 1971 |
+| Art. 37 | 03.05.2023 | 01.01.2024 | Titel geändert | 2023-036 |
 | Art. 37 Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | A 2015, 1068, 1470 |
+| Art. 37 Abs. 1 | 03.05.2023 | 01.01.2024 | geändert | 2023-036 |
+| Art. 37 Abs. 3 | 03.05.2023 | 01.01.2024 | eingefügt | 2023-036 |
 | Art. 37a | 24.06.2015 | 01.01.2016 | eingefügt | A 2015, 1068, 1470 |
 
 [^1]: SR 910.1
-[^2]: SR 210
-[^3]: NG 211.4
-[^4]: NG 265.5
-[^5]: NG 211.1
-[^6]: NG 825.1
-[^7]: NG 825.3
-[^8]: NG 826.2
-[^9]: A 1976, 580
-[^10]: A 1994, 2415; A 1995, 194
-[^11]: A 1983, 944; A 1984, 1
-[^12]: A 1963, 480
-[^13]: 1981, 796, 1114
-[^14]: 1958, 393
-[^15]: 1987, 1382
-[^16]: 1993, 1973; 1994, 450; 1995, 427
-[^17]: Datum des Inkrafttretens: 1. Januar 2002; vom Bund genehmigt am 28. Januar 2002
+[^2]: NG 265.5
+[^3]: NG 211.1
+[^4]: NG 825.1
+[^5]: NG 825.3
+[^6]: NG 826.2
+[^7]: A 1976, 580
+[^8]: A 1994, 2415; A 1995, 194
+[^9]: A 1983, 944; A 1984, 1
+[^10]: A 1963, 480
+[^11]: 1981, 796, 1114
+[^12]: 1958, 393
+[^13]: 1987, 1382
+[^14]: 1993, 1973; 1994, 450; 1995, 427
+[^15]: Datum des Inkrafttretens: 1. Januar 2002; vom Bund genehmigt am 28. Januar 2002
