@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-226-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-226-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’approvvigionamento elettrico
 
 (OAEl)
 
-del 14 marzo 2008 (Stato 1° settembre 2023)
+del 14 marzo 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -34,7 +34,7 @@ ordina:
 
 <sup>3</sup>
 
-La rete di trasporto delle ferrovie svizzere, gestita con una frequenza di 16,7 Hz e un livello di tensione di 132 kV, è considerata consumatore finale ai sensi dell’articolo 4 capoverso 1 lettera b LAEl e della presente ordinanza. Un convertitore di frequenza all’interno di una centrale a 50 Hz non è considerato consumatore finale per la quota di energia elettrica che la centrale a 50 Hz:
+La rete di trasporto delle ferrovie svizzere, gestita con una frequenza di 16,7 Hz e un livello di tensione di 132 kV, è considerata consumatore finale ai sensi dell’articolo 4 capoverso 1 lettera b LAEl e della prFFesente ordinanza. Un convertitore di frequenza all’interno di una centrale a 50 Hz non è considerato consumatore finale per la quota di energia elettrica che la centrale a 50 Hz:
 
 - a. produce e contemporaneamente immette nella rete a 16,7 Hz in un’unità economica localizzata;
 - b. preleva per il fabbisogno proprio e per azionare le pompe (art. 4 cpv. 1 lett. b secondo periodo LAEl).[^2]
@@ -726,9 +726,9 @@ L’impiego delle entrate risultanti dalle procedure di attribuzione orientate a
 Durante il periodo transitorio di cui al capoverso 1, il gestore di rete decide quando intende dotare i consumatori finali e i produttori di un sistema di misurazione intelligente di cui agli articoli 8*a* e 8*b*. In ogni caso, sono tenuti a dotarsi di un tale sistema di misurazione intelligente:
 
 - a. i consumatori finali che esercitano il loro diritto di accesso alla rete;
-- b. i produttori che allacciano alla rete un nuovo impianto di produzione.
+- b.[^114] ...
 
-<sup>3</sup> e <sup>4</sup> ...[^114]
+<sup>3</sup> e <sup>4</sup> ...[^115]
 
 <sup>5</sup> Gli ammortamenti straordinari necessari per lo smontaggio dei dispositivi di misurazione del gestore di rete non ancora totalmente ammortizzati sono anch’essi costi computabili.
 
@@ -742,9 +742,9 @@ Le tariffe per l’utilizzazione della rete dell’anno tariffario 2018 sono dis
 
 ###### Art. 31h Ritiro e rimunerazione dell’elettricità proveniente da impianti che immettono in rete elettricità al prezzo di mercato di riferimento
 
-Fino al 31 dicembre 2018, il gruppo di bilancio per le energie rinnovabili, gli altri gruppi di bilancio e il gestore di rete devono ritirare e rimunerare secondo il diritto previgente l’elettricità proveniente da impianti che immettono in rete elettricità al prezzo di mercato di riferimento secondo gli articoli 14 capoverso 1 o 105 capoverso 1 OPEn[^115].
+Fino al 31 dicembre 2018, il gruppo di bilancio per le energie rinnovabili, gli altri gruppi di bilancio e il gestore di rete devono ritirare e rimunerare secondo il diritto previgente l’elettricità proveniente da impianti che immettono in rete elettricità al prezzo di mercato di riferimento secondo gli articoli 14 capoverso 1 o 105 capoverso 1 OPEn[^116].
 
-## Sezione 4b:[^116] Disposizioni transitorie della modifica del 3 aprile 2019
+## Sezione 4b:[^117] Disposizioni transitorie della modifica del 3 aprile 2019
 
 ###### Art. 31i Trasferimento di quadri di comando
 
@@ -752,13 +752,13 @@ Fino al 31 dicembre 2018, il gruppo di bilancio per le energie rinnovabili, gli 
 
 <sup>2</sup> Se l’esercizio produttivo di una centrale nucleare viene definitivamente interrotto entro il termine transitorio di cui al capoverso 1, il quadro di comando nel passaggio a questa centrale non deve essere più trasferito.
 
-###### Art. 31j[^117]
+###### Art. 31j[^118]
 
-###### Art. 31k[^118] Fornitura di elettricità ai sensi dell’articolo 6 capoverso 5<sup>bis</sup> LAEl
+###### Art. 31k[^119] Fornitura di elettricità ai sensi dell’articolo 6 capoverso 5<sup>bis</sup> LAEl
 
 Il diritto di fornire elettricità ai consumatori finali in regime di servizio universale secondo le condizioni dell’articolo 6 capoverso 5<sup>bis</sup> LAEl può essere esercitato dai gestori della rete di distribuzione la prima volta per l’anno tariffario 2019 e l’ultima volta per l’anno tariffario 2030.
 
-## Sezione 4c:[^119] Disposizioni transitorie della modifica del 25 novembre 2020
+## Sezione 4c:[^120] Disposizioni transitorie della modifica del 25 novembre 2020
 
 **Art. 31**l
 
@@ -777,15 +777,21 @@ Il diritto di fornire elettricità ai consumatori finali in regime di servizio u
 
 <sup>6</sup>I sistemi di misurazione intelligenti che non consentono ai consumatori finali, ai produttori o ai gestori di impianti di stoccaggio di consultare e scaricare i propri dati di misurazione nel modo prescritto dall’articolo 8*a* capoverso 1 lettera a numero 3 e capoverso 2 lettera c devono essere riequipaggiati quanto prima, al più tardi entro il 30 giugno 2021. Sono fatte salve le deroghe di cui ai capoversi 1 e 2.
 
-## Sezione 4d:[^120] Disposizione transitoria della modifica del 23 novembre 2022
+## Sezione 4d:[^121] Disposizione transitoria della modifica del 23 novembre 2022
 
 ###### Art. 31m
 
 Le nuove disposizioni sulla gestione delle differenze di copertura si applicano la prima volta alle differenze di copertura dell’anno contabile successivo all’entrata in vigore.
 
-## Sezione 5: Entrata in vigore[^121]
+## Sezione 4e:[^122] Disposizione transitoria della modifica del 29 novembre 2023
 
-###### Art. 32 …[^122]
+###### Art. 31n
+
+Durante il periodo transitorio di cui all’articolo 31*e* capoverso 1, il gestore di rete decide quando intende dotare i consumatori finali e i produttori di un sistema di misurazione intelligente di cui all’articolo 8*a* e 8*b*. Indipendentemente da ciò, i produttori devono essere dotati di un tale sistema di misurazione intelligente se allacciano alla rete un nuovo impianto di produzione la cui installazione sottostà all’obbligo di autorizzazione di cui all’articolo 6 dell’ordinanza del 7 novembre 2001[^123] sugli impianti a bassa tensione.
+
+## Sezione 5: Entrata in vigore[^124]
+
+###### Art. 32 …[^125]
 
 <sup>1</sup> Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° aprile 2008.
 
@@ -793,7 +799,7 @@ Le nuove disposizioni sulla gestione delle differenze di copertura si applicano 
 
 <sup>3</sup> L’articolo 2 capoverso 2 lettera d entra in vigore il 1° gennaio 2010.
 
-<sup>4</sup> ...[^123]
+<sup>4</sup> ...[^126]
 
 Allegato 1
 
@@ -909,7 +915,7 @@ Allegato 2
 
 # Modifica del diritto vigente
 
-…[^124]
+…[^127]
 
 [^1]: RS 734.7
 [^2]: Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
@@ -1024,14 +1030,17 @@ Allegato 2
 [^111]: Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
 [^112]: Abrogato dal n. I dell’O del 30 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 559).
 [^113]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7109).
-[^114]: Abrogati dal n. I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1381).
-[^115]: RS 730.03
-[^116]: Introdotta dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
-[^117]: Abrogato dal n. I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6141).
-[^118]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 772).
-[^119]: Introdotta dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
-[^120]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 772).
-[^121]: Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-[^122]: Abrogata dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
-[^123]: Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
-[^124]: Le mod. possono essere consultate alla RU 2008 1223.
+[^114]: Abrogata dal n. II dall’O del 29 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 762).
+[^115]: Abrogati dal n. I dell’O del 3 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1381).
+[^116]: RS 730.03
+[^117]: Introdotta dal n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1381).
+[^118]: Abrogato dal n. I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6141).
+[^119]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 772).
+[^120]: Introdotta dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6141).
+[^121]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 772).
+[^122]: Introdotta dal n. II dall’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 762).
+[^123]: RS 734.27
+[^124]: Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+[^125]: Abrogata dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
+[^126]: Abrogato dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7109).
+[^127]: Le mod. possono essere consultate alla RU 2008 1223.
