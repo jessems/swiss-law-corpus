@@ -3,867 +3,543 @@ jurisdiction: "SH"
 number: "910.100"
 title: "Gesetz über die Förderung der Landwirtschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/74103/de"
+version: "2024-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/910.100/versions/1707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14667"
-format: "pdf"
+format: "lexwork"
 ---
 
 910.100
 
-Gesetz
-über die Förderung der Landwirtschaft
+Gesetz<br>über die Förderung der Landwirtschaft
+
 (kantonales Landwirtschaftsgesetz)
-vom 29. November 1999
 
-Der Grosse Rat des Kantons Schaffhausen
-beschliesst als Gesetz:
+Vom 29.11.1999 (Stand 01.01.2024)
 
-I.
+Der Grosse Rat des Kantons Schaffhausen,
 
-Allgemeine Bestimmungen
+beschliesst:
 
-Art. 1
-Das Gesetz bezweckt, günstige Rahmenbedingungen für den Be- Zweck
-stand und die Entwicklung der Landwirtschaft sicherzustellen und
-eine leistungsfähige, markt-, umwelt- und naturgerechte Bewirtschaftung zu fördern.
-2
-Insbesondere sind eigenständige, nach unternehmerischen Zielsetzungen geführte Familienbetriebe mit umweltschonender und
-tiergerechter Produktion zu fördern.
-3
-Zudem können Landwirtschaftsbetriebe, deren Bewirtschaftung in
-naturnahen Kulturlandschaften erschwert ist, besonders unterstützt
-werden.
-1
+# 1 Allgemeine Bestimmungen
 
-Art. 2
-1 Beim Vollzug des Gesetzes wird eine kostengünstige Erzeugung Grundsätze
-qualitativ hochwertiger landwirtschaftlicher Produkte angestrebt.
-Anderen Ansprüchen, wie der Erhaltung und Förderung einer vielfältigen Kulturlandschaft sowie im Besonderen den Anforderungen
-des Gewässer-, des Natur-, des Tier- und des Umweltschutzes, der
-Volksgesundheit und der Raumplanung, ist Rechnung zu tragen.
-2 Öffentliche und private Interessen sind gegeneinander abzuwägen. Nach Möglichkeit sind einvernehmliche Lösungen zu treffen.
+###### Art. 1 Zweck
 
-Amtsblatt 2000, S. 1543.
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Das Gesetz bezweckt, günstige Rahmenbedingungen für den Bestand und die Entwicklung der Landwirtschaft sicherzustellen und eine leistungsfähige, markt-, umwelt- und naturgerechte Bewirtschaftung zu fördern.
 
-1/2004
+<sup>2</sup> Insbesondere sind eigenständige, nach unternehmerischen Zielsetzungen geführte Familienbetriebe mit umweltschonender und tiergerechter Produktion zu fördern.
 
-1
+<sup>3</sup> Zudem können Landwirtschaftsbetriebe, deren Bewirtschaftung in naturnahen Kulturlandschaften erschwert ist, besonders unterstützt werden.
 
-910.100
+###### Art. 2 Grundsätze
 
-Landwirtschaftsgesetz
+<sup>1</sup> Beim Vollzug des Gesetzes wird eine kostengünstige Erzeugung qualitativ hochwertiger landwirtschaftlicher Produkte angestrebt. Anderen Ansprüchen, wie der Erhaltung und Förderung einer vielfältigen Kulturlandschaft sowie im Besonderen den Anforderungen des Gewässer-, des Natur-, des Tier- und des Umweltschutzes, der Volksgesundheit und der Raumplanung, ist Rechnung zu tragen.
 
-Art. 3
-Geltungsbereich
+<sup>2</sup> Öffentliche und private Interessen sind gegeneinander abzuwägen. Nach Möglichkeit sind einvernehmliche Lösungen zu treffen.
 
-Das Gesetz gilt für die Landwirtschaft im Sinne der Bundesgesetzgebung.
-Art. 4
+###### Art. 3 Geltungsbereich
 
-Verhältnis zum
-Bundesrecht
+<sup>1</sup> Das Gesetz gilt für die Landwirtschaft im Sinne der Bundesgesetzgebung.
 
-Das Gesetz ergänzt die Bundesgesetzgebung über die Landwirtschaft und regelt den Vollzug, soweit der Kanton dafür zuständig
-ist.
+###### Art. 4 Verhältnis zum Bundesrecht
 
-Aufgaben der
-Einwohnergemeinde
+<sup>1</sup> Das Gesetz ergänzt die Bundesgesetzgebung über die Landwirtschaft und regelt den Vollzug, soweit der Kanton dafür zuständig ist.
 
-Die Einwohnergemeinden unterstützen den Kanton bei der Förderung der Landwirtschaft durch amtliche Mitwirkung und finanzielle
-Beiträge an Bodenverbesserungen.
-2... 3)
+###### Art. 5 Aufgaben der Einwohnergemeinde
 
-Anerkennung
-von
-landwirtschaftlichen Selbsthilfeorganisationen
+<sup>1</sup> Die Einwohnergemeinden unterstützen den Kanton bei der Förderung der Landwirtschaft durch amtliche Mitwirkung und finanzielle Beiträge an Bodenverbesserungen.
 
-Landwirtschaftliche Organisationen, die vorwiegend der Selbsthilfe dienen, wie die Milchgenossenschaften, die Rebbaugenossenschaften, die Viehzuchtgenossenschaften usw., können als Institutionen des kantonalen öffentlichen Rechts anerkannt werden (Art.
-33 ff. EG zum ZGB).
-2
-Ihre Statuten bedürfen der Genehmigung durch das zuständige
-Departement.
+<sup>2...</sup> … \*
 
-Art. 5
-1
+###### Art. 6 Anerkennung von landwirtschaftlichen Selbsthilfeorganisationen
 
-Art. 6
-1
-
-Art. 7
-Vollzug und
-Aufsicht
-
-2
-
-1
-Die Aufsicht über den Vollzug dieses Gesetzes obliegt dem Regierungsrat. Er regelt, sofern nicht anderweitig bestimmt, Zuständigkeiten und Verfahren.
-2
-Er kann Gemeinden, Firmen und Organisationen Aufgaben übertragen.
-3 Soweit Firmen und Organisationen mit amtlichen Aufgaben betraut werden, haftet der Kanton gemäss Haftungsgesetz.
-4 Verfügungen in Ausführung des Gesetzes werden, soweit nicht
-abweichende Vorschriften bestehen, durch das zuständige Departement erlassen. Diesem steht ein allgemeines Kontrollrecht über
-den Vollzug der Massnahmen zu.
-5 Die Betroffenen sind verpflichtet, den Vollzugsorganen Auskunft
-zu erteilen und ihnen Zutritt zu ihren Betriebsstätten zu gewähren.
-
-Schaffhauser Rechtsbuch 1997
-
-Landwirtschaftsgesetz
-
-II.
-
-Wirtschaftliche Grundlagen
+<sup>1</sup> Landwirtschaftliche Organisationen, die vorwiegend der Selbsthilfe dienen, wie die Milchgenossenschaften, die Rebbaugenossenschaften, die Viehzuchtgenossenschaften usw., können als Institutionen des kantonalen öffentlichen Rechts anerkannt werden (Art. 33 ff. EG zum ZGB).
 
-1.
-
-Allgemeines
-
-910.100
-
-Art. 8
-Die Massnahmen dieses Abschnittes bezwecken die umweltge- Grundsatz
-rechte Nutzung des Bodens, der im Gesamtinteresse landwirtschaftlichen Zwecken dienen soll.
-Art. 9
-1 Die Bodenfruchtbarkeit und die natürlichen Eigenschaften des Gesunderhaltung des
-landwirtschaftlich nutzbaren Bodens sind zu erhalten.
-Bodens
-2 Zu diesem Zwecke regelt der Regierungsrat Strukturverbesserungen, kann Vorschriften über den Einsatz von landwirtschaftlichen
-Hilfsstoffen erlassen und koordiniert den Vollzug des eidgenössischen und des kantonalen Rechts über Schadstoffe im Boden sowie über die Bestimmungen der Stoffverordnung. Er kann insbesondere Bodenuntersuchungen und die Beratung zur Verbesserung der Bodenqualität unterstützen.
-
-2.
-
-Strukturverbesserungen
-
-Art. 10
-1
-Der Kanton kann Strukturverbesserungen durch Beratung unter- Amtliche
-Mitwirkung
-stützen.
-2 Diese amtliche Mitwirkung ist Voraussetzung für die Leistung eines Kantonsbeitrages.
-3 Der Regierungsrat kann Strukturverbesserungen von sich aus
-anordnen, wenn sie im öffentlichen Interesse liegen.
-
-Art. 11
-Bodenverbesserungen sind entweder als privatrechtliche Unter- Organisation
-nehmen, oder in der Rechtsform öffentlich-rechtlicher Genossenschaften (Meliorationsgenossenschaften) gemäss den Vorschriften
-von Art. 703 des Zivilgesetzbuches durchzuführen.
-2
-Bei Landumlegungen und Pachtlandarrondierungen, die als privatrechtliche Unternehmen durchgeführt werden, kann der Gemeinderat oder die von ihm bezeichnete Stelle die Unternehmensorganisation sicherstellen.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2003
-
-3
-
-910.100
-
-Landwirtschaftsgesetz
-
-3 Die Grundeigentümerinnen und Grundeigentümer im Einzugsgebiet eines Bodenverbesserungsunternehmens sind verpflichtet,
-nach Massgabe des Bundesrechts und des kantonalen Rechts
-daran mitzuwirken.
-4
-Die Durchführung einer Güterzusammenlegung ist beschlossen,
-wenn:
-a) die Mehrheit der beteiligten Grundeigentümerinnen und Grundeigentümer, denen zugleich mehr als die Hälfte des beanspruchten Bodens gehört, zustimmt oder
-b) die Eigentümerinnen und Eigentümer von wenigstens zwei Dritteln der einbezogenen Fläche zustimmen.
-5 An der Beschlussfassung nicht mitwirkende Grundeigentümerinnen und Grundeigentümer gelten als zustimmend.
-6 Jede Miteigentümergemeinschaft und jede Gemeinschaft zur gesamten Hand zählt mit je einer Stimme.
-7 Am persönlichen Erscheinen verhinderte Grundeigentümerinnen
-und Grundeigentümer können sich durch eine handlungsfähige, mit
-schriftlicher Vollmacht versehene Person vertreten lassen. Die Abgabe von mehr als zwei Stimmen durch denselben Stimmberechtigten ist unzulässig.
-
-Art. 12
-Finanzierung;
-Grundsätze
-
-Die Kosten der Strukturverbesserungen tragen, soweit sie nicht
-durch Beiträge von Bund, Kanton und Gemeinden gedeckt sind, die
-beteiligten Grundeigentümerinnen und Grundeigentümer im Verhältnis zum Nutzen, der ihnen aus dem Unternehmen erwächst.
-2
-Für Pachtlandarrondierungen gilt die besondere Regelung von
-Art. 21.
-3 Der Kanton richtet Beiträge nur aus, wenn die Massnahmen im
-öffentlichen Interesse liegen.
-1
-
-Art. 13
-Kantonsbeiträge
-an Bodenverbesserungen
-
-4
-
-An die Kosten von Bodenverbesserungsmassnahmen, soweit
-vom Bund unterstützt, leisten Kanton und Gemeinden Beiträge bis
-zum Höchstansatz von 40 %.
-2
-Ausgenommen sind neue Projekte zur Regelung des Bodenwasserhaushaltes und neue Weganlagen.
-3 Die Höhe der Beiträge wird abgestuft nach:
-a) dem öffentlichen Interesse an der Massnahme;
-b) der Wirtschaftlichkeit des Vorhabens;
-c) der Entwicklungsfähigkeit des Unternehmens oder Betriebes
-und der wirtschaftlichen Lage des Gesuchstellers;
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Landwirtschaftsgesetz
-
-910.100
-
-d) dem Schwierigkeitsgrad der Bewirtschaftungsverhältnisse.
-4 Der Regierungsrat legt die Einzelheiten in der Verordnung fest.
-Art. 14
-1 An die Kosten für den Neubau, den Umbau und die Verbesserung Kantonsbeiträge
-landwirtvon landwirtschaftlichen Gebäuden leistet der Kanton denjenigen an
-schaftliche
-Beitrag, welcher den maximalen Bundesbeitrag auslöst.
-Gebäude
-2 Der Regierungsrat legt die Einzelheiten in der Verordnung fest.
-
-Art. 15
-In besonderen Fällen zur Verwirklichung ökologischer Ziele oder Kantonsbeiträge
-in besonderen
-zur Abwehr von Gefahren, kann der Kanton Beiträge gewähren:
-Fällen
-a) an Weganlagen und Projekte zur Regelung des Bodenwasserhaushaltes;
-b) an Massnahmen, an welche der Bund keine Beiträge leistet.
-Art. 16
-1 Die Gewährung eines Kantonsbeitrages setzt die Leistung eines Gemeindebeian Bodenangemessenen Beitrages der Gemeinde voraus. Je nach Interesse träge
-verbesserungen
-der Gemeinde beträgt dieser zwischen 5 und 40 % des Kantonsbeitrages.
-2 Der Regierungsrat legt die Beitragsskala in der Verordnung fest.
-
-Art. 17
-1 Eine aus öffentlichen Mitteln unterstützte Güterzusammenlegung Güterzusammenlegung:
-setzt einen rechtskräftigen Zonenplan voraus.
-a) Grundlage;
-2
-Das Beizugsgebiet (Perimeter) beschränkt sich auf Gebiete aus- Beizugsgebiet; öffentliche
-serhalb der Bauzone.
-Auflage
-3 Vor der Projektierung ist durch den zuständigen Gemeinderat eine landwirtschaftliche und landschaftliche Vorplanung durchzuführen. Diese umfasst Abklärungen über die Zweckmässigkeit, die
-Rahmenbedingungen und die Ziele des Unternehmens sowie die
-Abgrenzung des Umlegungsgebietes.
-4
-Die Koordination mit Schutzbereichen (Natur, Landschaft, Gewässer, Boden usw.) und der Raumplanung sowie die Information
-und Mitwirkung der betroffenen Bevölkerung sind von Anfang an
-sicherzustellen.
-5 Im Rahmen der Durchführung einer Güterzusammenlegung sind
-während 30 Tagen öffentlich aufzulegen:
-a) die Abgrenzung der Perimeter;
-b) das generelle Projekt mit der ökologischen Aufwertung;
-
-Schaffhauser Rechtsbuch 1997
-
-1/2003
-
-5
-
-910.100
-
-Landwirtschaftsgesetz
-
-c) der Altbestand der Eigentumsverhältnisse;
-d) die Boden- und Bestandesbewertung;
-e) die Bauprojekte;
-f) der Neuzuteilungsentwurf;
-g) die Geldausgleichstabelle;
-h) die Baumschätzung;
-i) der Kostenverteiler.
-6 Der Regierungsrat legt die Einzelheiten in der Verordnung fest.
-Art. 18
-b) Grundsätze
-für die Neuzuteilung
-
-1 Die Grundeigentümerinnen und Grundeigentümer haben Anspruch auf neue Grundstücke, deren Wert im gleichen Verhältnis
-zum Gesamtwert des entsprechenden Nutzungsperimeters steht
-wie derjenige der eingeworfenen Grundstücke. Geringfügige Mehroder Minderzuteilungen dürfen in Geld ausgeglichen werden.
-2 Die neuen Grundstücke sind in ähnlicher Beschaffenheit und Lage zuzuteilen wie die eingeworfenen. Sie sollen innerhalb der einzelnen Nutzungsperimeter so gut als möglich arrondiert werden
-und den Eigentümerinnen und Eigentümern grundsätzlich die gleiche Nutzung erlauben, wie der Altbestand der Eigentumsverhältnisse.
-
-Art. 19
-c) Landabzug
-für Bauten und
-Anlagen
-
-1
-Für gemeinschaftlich zu nutzende Bauten und Anlagen der Güterzusammenlegung haben die Grundeigentümerinnen und Grundeigentümer anteilmässig Land abzutreten.
-2
-Wird für öffentliche Werke und Anlagen mehr Land benötigt, als
-dem Gemeinwesen nach seinem Anspruch zugeteilt werden kann,
-wird es durch einen besonderen Abzug vom Wert des Altbestandes
-sämtlicher Grundeigentümerinnen und Grundeigentümer beschafft
-und dem Unternehmen zum Verkehrswert vergütet.
-
-Art. 20
-Übrige Bodenverbesserungen
-
-Für die übrigen Bodenverbesserungsprojekte gelten sinngemäss
-die gleichen Vorschriften wie für die Güterzusammenlegung.
-Art. 21
-
-Pachtlandarrondierung
-
-6
-
-1
-Pachtlandarrondierungen haben zum Ziel, das Pachtland den
-verschiedenen Landwirtschaftsbetrieben bestmöglich zuzuordnen
-und eine ökologische Aufwertung der einbezogenen Grundstücke
-zu erreichen.
-
-Schaffhauser Rechtsbuch 1997
-
-Landwirtschaftsgesetz
-
-910.100
-
-2 Die Kosten der Pachtlandarrondierungen tragen, soweit sie nicht
-durch Beiträge von Bund, Kanton und Gemeinden gedeckt sind, die
-beteiligten Bewirtschafterinnen und Bewirtschafter im Verhältnis
-zum Nutzen, der ihnen aus dem Unternehmen erwächst.
-
-Art. 22
-1 Die Bewirtschaftungs- und Unterhaltspflicht, das Verbot der Sicherung der
-Zweckentfremdung und der erneuten Zerstückelung sowie die Strukturverbesserungen
-Rückerstattung von Beiträgen richten sich sinngemäss nach dem
-Bundesrecht. Die für die Meliorationen zuständige Dienststelle
-kann Ausnahmen bewilligen.
-2 Aufsichtsbehörde im Sinne des Bundesrechtes ist das zuständige
-Departement, Beschwerdeinstanz das Obergericht. Anmerkungen
-im Grundbuch werden durch die für die Meliorationen zuständige
-Dienststelle angemeldet.
-
-Art. 23
-Betrieb und Unterhalt der Meliorationswerke sowie Bau, Betrieb Unterhalt
-und Unterhalt der Güter- und Waldstrassen obliegen der Einwohnergemeinde. Vorbehalten bleibt Art. 24.
-2
-Die Einwohnergemeinde kann von den Eigentümerinnen und Eigentümern von Grundstücken ausserhalb der Bauzone entsprechend dem Flächenmass einen Beitrag zur ganzen oder teilweisen
-Finanzierung von Bau, Betrieb und Unterhalt der Güter- und
-Waldstrassen und von Betrieb und Unterhalt der Meliorationswerke
-erheben. Sie kann einen Grundbeitrag vorsehen.
-1
-
-Art. 24
-1
-Die Gemeinde kann die Unterhaltspflicht einer Güterkorporation Güterkorporation
-übertragen.
-2 Wird eine Güterkorporation gebildet, sind in einem Reglement
-mindestens zu regeln:
-a) die im Eigentum der Güterkorporation stehenden Güter- und
-Waldstrassen und Meliorationswerke;
-b) die land- und forstwirtschaftlichen sowie die überbauten Grundstücke ausserhalb der Bauzone, deren Eigentümerinnen und
-Eigentümer Mitglieder der Güterkorporation sind (Korporationsgebiet);
-c) die Aufgaben der Korporation;
-d) die Bezeichnung, Zusammensetzung und Wahl der Korporationsorgane;
-e) die Aufgaben der Korporationsorgane;
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-7
-
-910.100
-
-Landwirtschaftsgesetz
-
-f) die Finanzierung;
-g) die Haftung für die Verbindlichkeiten der Korporation.
-3
-Im übrigen gelten die Bestimmungen über die Gemeinden sinngemäss für die Güterkorporation.
-Art. 25
-Einsprache- und
-Beschwerdeverfahren
-
-1 Bei Bodenverbesserungsprojekten kann innert der Auflagefrist
-beim Unternehmen Einsprache erhoben werden.
-2 Bei Güterzusammenlegungen können Verfügungen der zuständigen Organe innert 20 Tagen nach Mitteilung beim Landwirtschaftli9)
-chen Schiedsgericht mit Beschwerde angefochten werden.
-3 Mit der Beschwerde können alle Mängel des Verfahrens und des
-angefochtenen Entscheids gerügt werden. In der Regel findet eine
-Beschwerdeverhandlung statt. Im Übrigen sind die Bestimmungen
-über das verwaltungsgerichtliche Verfahren gemäss Verwaltungs10)
-9)
-rechtspflegegesetz sinngemäss anwendbar.
-4 Gegen schiedsgerichtliche Entscheide kann beim Obergericht als
-Verwaltungsgericht Beschwerde erhoben werden.
-5 Bei den übrigen Bodenverbesserungsprojekten können Einspracheentscheide mittels Rekurs beim Regierungsrat angefochten
-werden. Das Verfahren richtet sich nach dem Gesetz über den
-Rechtsschutz in Verwaltungssachen.
-
-3.
-
-Investitionskredite, Betriebshilfe
-
-Art. 26
-Kantonale
-Beiträge an die
-Betriebshilfe;
-Bauernkreditkasse
-
-8
-
-1
-Der Kanton vollzieht die Vorschriften des Bundes über die Betriebshilfe und die Investitionskredite. An die Betriebshilfe gewährt
-er Beiträge, sofern dies für die Ausrichtung der Bundesbeiträge erforderlich ist.
-2 Die Durchführung der Massnahmen ist der Schaffhauser Bauernkreditkasse übertragen.
-5)
-3
-Die Einzelheiten werden im Dekret des Kantonsrates geregelt.
-
-Schaffhauser Rechtsbuch 1997
-
-Landwirtschaftsgesetz
-
-4.
-
-910.100
-
-Kantonale Darlehen und Beiträge
-
-Art. 27
-1
-Zur Gewährung zinsloser oder zinsgünstiger Darlehen an Eigen- Darlehen:
-tümerinnen und Eigentümer oder Pächterinnen und Pächter land- a) Grundsatz
-5)
-wirtschaftlicher Betriebe legt der Kantonsrat jährlich die zur Verfügung stehende Darlehenssumme fest.
-2 Die Ausrichtung und Rückforderung der Darlehen erfolgt nach
-den bundesgesetzlichen Bestimmungen über die Betriebshilfe
-durch die Schaffhauser Bauernkreditkasse.
-
-Art. 28
-Darlehen bis zu 40 % der anrechenbaren Kosten werden nament- b) Zweck
-lich ausgerichtet für:
-a) Einrichtungen und Maschinen, welche Produzentinnen und
-Produzenten in gemeinsamer Selbsthilfe anschaffen und die eine besonders umweltschonende Bewirtschaftung ermöglichen;
-b) die Umstellung von Landwirtschaftsbetrieben auf biologische
-Bewirtschaftung, sofern die dafür vorgesehenen Mittel der Betriebshilfe (Art. 26) ausgeschöpft sind.
-Art. 29
-Um weitere umweltschonende Anliegen in der Landwirtschaft und Beiträge
-besondere Bestrebungen in Randbereichen ohne Direktzahlungen
-zu fördern, kann der Kanton Beiträge ausrichten, namentlich an:
-a) besondere ökologische Leistungen;
-b) weitere Massnahmen, die besonders umweltschonenden Produktionsmethoden zum Durchbruch verhelfen;
-c) die Erneuerung von Reben in Steillagen;
-d) die Förderung des Anbaus von Hochstammobstbäumen.
-
-5.
-
-Ursprungsbezeichnung, Produktequalität,
-Absatzförderung
-
-Art. 30
-1 Der Kanton kann Bestrebungen zum Schutz der Bezeichnung von Ursprungs-,
-Schaffhauser Qualitätsprodukten, insbesondere Ursprungsbezei- Herkunftsbezeichnungen,
-chnungen, regionale Herkunftsbezeichnungen, Qualitätsmarken Qualitätsmarken, Güteund Gütezeichen unterstützen.
-
-zeichen
-
-Schaffhauser Rechtsbuch 1997
-
-1/2005
-
-9
-
-910.100
-
-Landwirtschaftsgesetz
-
-2 Der Kanton kann Massnahmen, die im Hinblick auf Echtheits- und
-Qualitätsgarantie der Schaffhauser Landwirtschaftsprodukte getroffen werden, unterstützen.
-
-Art. 31
-Regionales
-Marketing
-
-Der Kanton kann absatzfördernde Massnahmen für in der Region
-umweltschonend produzierte Qualitätsprodukte der Landwirtschaft
-unterstützen.
-2 Dies gilt insbesondere für Massnahmen in den Bereichen
-a) Regionalmarketing;
-b) Öffentlichkeitsarbeit.
-3 Beiträge des Kantons werden nur ausgerichtet, wenn sich die interessierten Organisationen mit Beiträgen beteiligen.
-4 Der Regierungsrat legt die Kriterien für die Gewährung von Beiträgen in der Verordnung fest.
-1
-
-III.
-
-Bäuerlicher Grundbesitz
-
-1.
-
-Bäuerliches Bodenrecht
-
-Art. 32
-Vorkaufsrecht
-von Körperschaften
-
-Der Kanton kann Körperschaften, die zum Zwecke von Bodenverbesserungen gegründet worden sind, das Vorkaufsrecht für die in
-ihrem Beizugsgebiet liegenden landwirtschaftlichen Grundstücke
-gewähren, sofern der Erwerb dem Zweck der Körperschaft dient.
-Art. 33
-
-Zuständigkeiten
-
-10
-
-Die Bewilligungen nach Bundesrecht werden durch das kantonale
-Landwirtschaftsamt erteilt; es ist berechtigt, Anmerkungen im
-Grundbuch anzumelden.
-2 Aufsichtsbehörde im Sinne des Bundesrechtes ist das zuständige
-Departement, Beschwerdeinstanz das Obergericht.
-3 Der Regierungsrat bestimmt die Stelle, die für die Schätzung des
-Ertragswertes zuständig ist.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Landwirtschaftsgesetz
-
-2.
-
-910.100
-
-Landwirtschaftliche Pacht
-
-Art. 34
-Nachkommen des Verpächters oder der Verpächterin eines land- Vorpachtrecht
-wirtschaftlichen Gewerbes, welche dieses selber bewirtschaften
-wollen und dafür geeignet sind, steht das Vorpachtrecht nach Bundesrecht zu.
-Art. 35
-Der im Bundesrecht genannte ortsübliche Frühjahrs- oder Herbst- Ortsüblicher
-Frühjahrs- oder
-termin ist der 1. April und der 1. November.
-Herbsttermin
-Art. 36
-Das kantonale Landwirtschaftsamt erteilt die nach Bundesrecht Zuständigkeiten
-erforderlichen Bewilligungen, führt die Pachtzinskontrolle durch,
-behandelt Einsprachen, legt die in der Bundesgesetzgebung vorgesehenen Zuschläge zum oder Abzüge vom Pachtzins fest und
-erlässt Feststellungsverfügungen nach Bundesrecht.
-2 Einspracheberechtigt gegen die Zupacht oder gegen den vereinbarten Pachtzins ist der Gemeinderat derjenigen Gemeinde, in
-welcher der Pachtgegenstand liegt.
-3 Kantonale Beschwerdeinstanz ist der Regierungsrat.
-1
-
-IV.
-
-Tierzucht
-
-Art. 37
-
-6)
-
-Art. 38
-
-7)
-
-Der Kanton kann Beiträge an die Zucht von Bienen und von ande- Beiträge
-ren vom Bund nicht geförderten Nutztiere leisten.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2008
-
-11
-
-910.100
-
-Landwirtschaftsgesetz
-
-V.
-
-Pflanzenbau und Pflanzenschutz
-
-A.
-
-Rebbau und Weinwirtschaft
-
-1.
-
-Allgemeines
-
-Art. 39
-Bewilligung und
-Meldung von
-Rebpflanzungen
-
-1 Das zuständige Departement erteilt Bewilligungen für Neuanpflanzungen von Reben gemäss den Vorgaben der Bundesgesetzgebung.
-2 Erneuerungen von Rebanlagen sind dem Landwirtschaftsamt zu
-melden. Es legt nach Absprache mit der Branchenorganisation die
-Besonderheiten der Rebpflanzungen fest.
-
-Art. 40
-Geschlossene
-Reblage,
-Eventualzonen
-
-1 Der Anbau der Reben für die gewerbliche Weinerzeugung beschränkt sich auf die Flächen des Rebbaukatasters. Diese werden
-in Gemeinden mit durchgeführter Gesamtmelioration in geschlossene Reblagen und Eventualzonen aufgeteilt. Für sie gelten die
-Bestimmungen in den Statuten der Rebbaugenossenschaften.
-2 Über die Aufnahme von Grundstücken in die geschlossene Reblage oder deren Entlassung in die Eventualzone entscheidet das
-zuständige Departement auf Antrag der Rebbaugenossenschaft.
-
-Art. 41
-Pläne,
-Erhebungen
-
-1 Die Gemeinden sind verpflichtet, nach den Vorgaben des Landwirtschaftsamtes Pläne zu führen, die den Rebbaukataster, die geschlossenen Reblagen und die Eventualzonen enthalten.
-2 Sie können diese Aufgaben auch der Rebbaugenossenschaft übertragen.
-
-2.
-
-Pflichten der Bewirtschaftenden
-
-Art. 42
-Obligatorischer
-Pflanzenschutz;
-Widerhandlung
-
-12
-
-Wer Rebgrundstücke bewirtschaftet, ist verpflichtet, die Reben vor
-dem Befall von Krankheiten und Schädlingen so zu schützen, dass
-die benachbarten Rebgrundstücke weder gefährdet noch in Mitleidenschaft gezogen werden. Nötigenfalls kann die Rebbaugenossenschaft oder, wo diese fehlt, die Gemeinde nach Ablauf einer
-Schaffhauser Rechtsbuch 1997
-
-Landwirtschaftsgesetz
-
-910.100
-
-angemessenen Frist geeignete Massnahmen auf Kosten der Säumigen treffen.
-
-3.
-
-Organisation
-
-Art. 43
-1 Nach der Durchführung einer Rebbergmelioration oder Rekon- Rebbaugenosstruktion eines Rebberges mit staatlichen Beiträgen bilden die Ei- senschaften
-gentümer von Rebgrundstücken eine Rebbaugenossenschaft.
-2 Sie stellt die Erhaltung der Rebberge und, sofern vorhanden, die
-Weiterführung gemeinsam erstellter Anlagen sicher. Sie ist berechtigt, in ihren Statuten Bestimmungen aufzustellen, namentlich über:
-a) die Pflicht, in geschlossenen Reblagen Reben zu pflanzen;
-b) Bepflanzungsbeschränkungen.
-
-Art. 44
-1 Das Landwirtschaftsamt übt die Aufsicht über die Rebbaugenos- LandwirtschaftsWeinlesesenschaften aus und stellt die Weiterbildung und Beratung der Be- amt,
-kontrolle
-wirtschafterinnen und Bewirtschafter sicher.
-2
-Es sorgt für die Kontrolle der Weinlese. Die Bewirtschafterinnen
-und Bewirtschafter sind verpflichtet, die hiefür notwendigen aktuellen Daten zu liefern.
-
-Art. 45
-1 Das zuständige Departement ernennt nach Anhören der Bran- Kantonale Rebchenorganisation die kantonale Rebbaukommission. Darin sind baukommission
-a) ZusammenProduktion, Kelterung und Handel angemessen vertreten.
-setzung
-2 Je ein Vertreter des Landwirtschaftsamtes sowie des Interkanto8)
-nalen Labors nehmen von Amtes wegen mit beratender Stimme
-Einsitz.
-3 Die Kommission konstituiert sich selber.
-
-Art. 46
-b) Aufgaben
-Der kantonalen Rebbaukommission obliegen:
-a) die Festlegung des natürlichen Mindestzuckergehaltes für Traubenmoste;
-b) die Festlegung der zulässigen Höchsterträge pro Flächeneinheit;
-c) die Regelung der Qualitätsbezahlung des Traubengutes;
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-13
-
-910.100
-
-Landwirtschaftsgesetz
-
-d) der Erlass eines Reglementes über die kontrollierten Ursprungsbezeichnungen und deren Anwendung unter Vorbehalt
-der Genehmigung durch das zuständige Departement.
-Art. 47
-Kennzeichnung
-
-Das zuständige Departement regelt nach Anhören der kantonalen
-8)
-Rebbaukommission und des Interkantonalen Labors die einheitlichen Produktionsgebiete und die Voraussetzungen für die kontrollierte Ursprungsbezeichnung.
-
-4.
-
-Rebbaufonds, Versuchsanlagen
-
-Art. 48
-Rebbaufonds
-
-Finanzierung
-
-1 Zur Förderung des Rebbaus besteht ein kantonaler Rebbaufonds.
-Er dient insbesondere zur Finanzierung von:
-a) Betrieb und Unterhalt von Versuchsanlagen und Versuchen zur
-Förderung des umweltschonenden Rebbaues;
-b) Kellerversuchen;
-c) der Förderung der Qualitätsproduktion;
-d) Einführung und Unterstützung besonders umweltschonender
-Produktionsmethoden.
-2 Das zuständige Departement legt nach Rücksprache mit der kantonalen Rebbaukommission die Verwendung der Mittel fest.
-
-Art. 49
-1
-Der kantonale Rebbaufonds wird geäufnet durch:
-a) Beiträge der Rebbewirtschafterinnen und -bewirtschafter pro
-Are bewirtschafteten Reblandes;
-b) einen Beitrag der Gemeinde in Höhe von einem Fünftel der gesamten Beiträge der Rebbewirtschaftenden der Gemeinde;
-c) Zinsen.
-2 Die Höhe der Beiträge wird vom Kantonsrat 5) jährlich festgelegt.
-Art. 50
-
-Erhebung
-
-14
-
-Die Erhebung der Rebbewirtschafterbeiträge erfolgt durch die
-Gemeinden. Diese können die örtlichen Rebbauorganisationen
-damit beauftragen.
-2
-Das Landwirtschaftsamt stellt den Gemeinden bzw. den Rebbauorganisationen Rechnung für den ihrer Rebfläche entsprechenden
-Betrag.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Landwirtschaftsgesetz
-
-B.
-
-910.100
-
-Pflanzenschutz
-
-Art. 51
-Der Kanton stellt den Schutz der Kulturpflanzen gegen gemeinge- Schutz der
-fährliche Krankheiten und Schädlinge sicher und achtet dabei auf Kulturpflanzen
-die bestmögliche Schonung der Umwelt.
-Art. 52
-Der Regierungsrat kann Krankheiten und Schädlinge von lokaler Gemeingefährliche KrankBedeutung als gemeingefährlich erklären.
-heiten und
-Schädlinge
-
-Art. 53
-1 Das zuständige Departement kann zur Verhinderung der Ausbrei- Massnahmen,
-tung gemeingefährlicher Krankheiten und Schädlinge für den gan- Kostenaufteilung
-zen Kanton oder für begrenzte Gebiete die erforderlichen Abwehrmassnahmen anordnen.
-2 Die Kosten gehen nach Abzug allfälliger Bundesbeiträge zulasten
-der betroffenen Gemeinden.
-
-VI.
-
-Landwirtschaftliche und bäuerlichhauswirtschaftliche Berufsbildung
-
-Art. 54
-Der Kanton gewährleistet die Berufsbildung im Bereich der Land- Grundsatz
-wirtschaft, der bäuerlichen Hauswirtschaft und der landwirtschaftlichen Spezialberufe. Diese umfasst:
-a) die Grundausbildung
-b) die Weiterbildung
-c) die Beratung
-Art. 55
-Der Regierungsrat ist befugt, für die landwirtschaftliche Berufsbil- Zusammendung mit in- und ausländischen Partnern Verträge abzuschliessen arbeit
-und die entsprechenden Beitragsverpflichtungen einzugehen.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2003
-
-15
-
-910.100
-
-Landwirtschaftsgesetz
-
-VII. Verwaltungsmassnahmen
-Art. 56
-Kürzung und
-Verweigerung
-von Beiträgen
-
-Die Beiträge können gekürzt oder verweigert werden, wenn die
-Gesuchstellerin oder der Gesuchsteller dieses Gesetz, die Ausführungsbestimmungen oder die gestützt darauf erlassenen Verfügungen verletzt.
-2 Die Kürzung oder Verweigerung gilt mindestens für die Jahre, in
-denen die Gesuchstellerin oder der Gesuchsteller die Bestimmungen verletzt hat.
-1
-
-Art. 57
-Rückerstattung
-von Beiträgen
-
-1 Sind die Voraussetzungen, unter denen ein Beitrag gewährt wurde, nicht mehr erfüllt oder werden Auflagen oder Bedingungen
-nicht eingehalten, werden Beiträge ganz oder teilweise zurückgefordert.
-2
-Zu Unrecht bezogene Beiträge oder Vermögensvorteile sind unabhängig von der Anwendung der Strafbestimmungen zurückzuerstatten oder zu verrechnen.
-
-VIII. Übergangs- und Schlussbestimmungen
-Art. 58
-Aufhebung
-bisherigen
-Rechts
-
-16
-
-Die nachstehenden Erlasse werden aufgehoben:
-a) das Gesetz über die Einführung des Bundesgesetzes vom 3.
-Oktober 1951 über die Förderung der Landwirtschaft und die
-Erhaltung des Bauernstandes, Abschnitt: Bodenverbesserungen (Kantonales Meliorationsgesetz) vom 2. Juli 1956;
-b) das Gesetz über die obligatorische Viehversicherung (Viehversicherungsgesetz) vom 12. Dezember 1988;
-c) das Rebbaugesetz vom 18. Juni 1951; das Vermögen des bestehenden Rebbaufonds wird in den neuen Rebbaufonds überführt;
-d) das Gesetz über die Einführung des Bundesgesetzes vom 12.
-Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes
-vom 26. April 1954;
-e) das Dekret betreffend die Viehverpfändung vom 18. Januar
-1912.
-
-Schaffhauser Rechtsbuch 1997
-
-Landwirtschaftsgesetz
-
-910.100
-
-Art. 59
-1
-Dieses Gesetz tritt nach der Annahme durch das Volk auf einen Inkrafttreten
-1)
-vom Regierungsrat festzulegenden Zeitpunkt in Kraft.
-2)
-2 Es ist im Amtsblatt zu veröffentlichen
-und in die kantonale Gesetzessammlung aufzunehmen.
-
-Fussnoten:
-1) In Kraft getreten am 1. Januar 2001 (Amtsblatt 2000, S. 1542).
-2) Amtsblatt 2000, S. 1543.
-3) Aufgehoben durch G vom 22. September 2003, in Kraft getreten am
-1. Januar 2004 (Amtsblatt 2003, S. 1387; 2004 S. 33).
-5) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
-6) Aufgehoben durch G vom 4. Juni 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2007, S. 817, S. 1800).
-7) Fassung gemäss G vom 4. Juni 2007, in Kraft getreten am 1. Januar
-2008 (Amtsblatt 2007, S. 817, S. 1800).
-8) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli
-2010 (Amtsblatt 2010, S. 726).
-9) Fassung gemäss G vom 9. November 2009, in Kraft getreten am 1.
-Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
-10) SHR 172.200.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-17
-
-910.100
-
-18
-
-Landwirtschaftsgesetz
-
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Ihre Statuten bedürfen der Genehmigung durch das zuständige Departement.
+
+###### Art. 7 Vollzug und Aufsicht
+
+<sup>1</sup> Die Aufsicht über den Vollzug dieses Gesetzes obliegt dem Regierungsrat. Er regelt, sofern nicht anderweitig bestimmt, Zuständigkeiten und Verfahren.
+
+<sup>2</sup> Er kann Gemeinden, Firmen und Organisationen Aufgaben übertragen.
+
+<sup>3</sup> Soweit Firmen und Organisationen mit amtlichen Aufgaben betraut werden, haftet der Kanton gemäss Haftungsgesetz.
+
+<sup>4</sup> Verfügungen in Ausführung des Gesetzes werden, soweit nicht abweichende Vorschriften bestehen, durch das zuständige Departement erlassen. Diesem steht ein allgemeines Kontrollrecht über den Vollzug der Massnahmen zu.
+
+<sup>5</sup> Die Betroffenen sind verpflichtet, den Vollzugsorganen Auskunft zu erteilen und ihnen Zutritt zu ihren Betriebsstätten zu gewähren.
+
+# 2 Wirtschaftliche Grundlagen
+
+## 2.1 Allgemeines
+
+###### Art. 8 Grundsatz
+
+<sup>1</sup> Die Massnahmen dieses Abschnittes bezwecken die umweltgerechte Nutzung des Bodens, der im Gesamtinteresse landwirtschaftlichen Zwecken dienen soll.
+
+###### Art. 9 Gesunderhaltung des Bodens
+
+<sup>1</sup> Die Bodenfruchtbarkeit und die natürlichen Eigenschaften des landwirtschaftlich nutzbaren Bodens sind zu erhalten.
+
+<sup>2</sup> Zu diesem Zwecke regelt der Regierungsrat Strukturverbesserungen, kann Vorschriften über den Einsatz von landwirtschaftlichen Hilfsstoffen erlassen und koordiniert den Vollzug des eidgenössischen und des kantonalen Rechts über Schadstoffe im Boden sowie über die Bestimmungen der Stoffverordnung. Er kann insbesondere Bodenuntersuchungen und die Beratung zur Verbesserung der Bodenqualität unterstützen.
+
+## 2.2 Strukturverbesserungen
+
+###### Art. 10 Amtliche Mitwirkung
+
+<sup>1</sup> Der Kanton kann Strukturverbesserungen durch Beratung unterstützen.
+
+<sup>2</sup> Diese amtliche Mitwirkung ist Voraussetzung für die Leistung eines Kantonsbeitrages.
+
+<sup>3</sup> Der Regierungsrat kann Strukturverbesserungen von sich aus anordnen, wenn sie im öffentlichen Interesse liegen.
+
+###### Art. 11 Organisation
+
+<sup>1</sup> Bodenverbesserungen sind entweder als privatrechtliche Unternehmen, oder in der Rechtsform öffentlich-rechtlicher Genossenschaften (Meliorationsgenossenschaften) gemäss den Vorschriften von Art. 703 des Zivilgesetzbuches durchzuführen.
+
+<sup>2</sup> Bei Landumlegungen und Pachtlandarrondierungen, die als privatrechtliche Unternehmen durchgeführt werden, kann der Gemeinderat oder die von ihm bezeichnete Stelle die Unternehmensorganisation sicherstellen.
+
+<sup>3</sup> Die Grundeigentümerinnen und Grundeigentümer im Einzugsgebiet eines Bodenverbesserungsunternehmens sind verpflichtet, nach Massgabe des Bundesrechts und des kantonalen Rechts daran mitzuwirken.
+
+<sup>4</sup> Die Durchführung einer Güterzusammenlegung ist beschlossen, wenn:
+
+- a) die Mehrheit der beteiligten Grundeigentümerinnen und Grundeigentümer, denen zugleich mehr als die Hälfte des beanspruchten Bodens gehört, zustimmt oder
+- b) die Eigentümerinnen und Eigentümer von wenigstens zwei Dritteln der einbezogenen Fläche zustimmen
+
+<sup>5</sup> An der Beschlussfassung nicht mitwirkende Grundeigentümerinnen und Grundeigentümer gelten als zustimmend.
+
+<sup>6</sup> Jede Miteigentümergemeinschaft und jede Gemeinschaft zur gesamten Hand zählt mit je einer Stimme.
+
+<sup>7</sup> Am persönlichen Erscheinen verhinderte Grundeigentümerinnen und Grundeigentümer können sich durch eine handlungsfähige, mit schriftlicher Vollmacht versehene Person vertreten lassen. Die Abgabe von mehr als zwei Stimmen durch denselben Stimmberechtigten ist unzulässig.
+
+###### Art. 12 Finanzierung; Grundsätze
+
+<sup>1</sup> Die Kosten der Strukturverbesserungen tragen, soweit sie nicht durch Beiträge von Bund, Kanton und Gemeinden gedeckt sind, die beteiligten Grundeigentümerinnen und Grundeigentümer im Verhältnis zum Nutzen, der ihnen aus dem Unternehmen erwächst.
+
+<sup>2</sup> Für Pachtlandarrondierungen gilt die besondere Regelung von Art. 21.
+
+<sup>3</sup> Der Kanton richtet Beiträge nur aus, wenn die Massnahmen im öffentlichen Interesse liegen.
+
+###### Art. 13 Kantonsbeiträge an Bodenverbesserungen
+
+<sup>1</sup> An die Kosten von Bodenverbesserungsmassnahmen, soweit vom Bund unterstützt, leisten Kanton und Gemeinden Beiträge bis zum Höchstansatz von 40%.
+
+<sup>2</sup> Ausgenommen sind neue Projekte zur Regelung des Bodenwasserhaushaltes und neue Weganlagen.
+
+<sup>3</sup> Die Höhe der Beiträge wird abgestuft nach:
+
+- a) dem öffentlichen Interesse an der Massnahme
+- b) der Wirtschaftlichkeit des Vorhabens
+- c) der Entwicklungsfähigkeit des Unternehmens oder Betriebes und der wirtschaftlichen Lage des Gesuchstellers
+- d) dem Schwierigkeitsgrad der Bewirtschaftungsverhältnisse
+
+<sup>4</sup> Der Regierungsrat legt die Einzelheiten in der Verordnung fest.
+
+###### Art. 14 Kantonsbeiträge an landwirtschaftliche Gebäude
+
+<sup>1</sup> An die Kosten für den Neubau, den Umbau und die Verbesserung von landwirtschaftlichen Gebäuden leistet der Kanton denjenigen Beitrag, welcher den maximalen Bundesbeitrag auslöst.
+
+<sup>2</sup> Der Regierungsrat legt die Einzelheiten in der Verordnung fest.
+
+###### Art. 15 Kantonsbeiträge in besonderen Fällen
+
+<sup>1</sup> In besonderen Fällen zur Verwirklichung ökologischer Ziele oder zur Abwehr von Gefahren, kann der Kanton Beiträge gewähren:
+
+- a) an Weganlagen und Projekte zur Regelung des Bodenwasserhaushaltes
+- b) an Massnahmen, an welche der Bund keine Beiträge leistet
+
+###### Art. 16 Gemeindebeiträge an Bodenverbesserungen
+
+<sup>1</sup> Die Gewährung eines Kantonsbeitrages setzt die Leistung eines angemessenen Beitrages der Gemeinde voraus. Je nach Interesse der Gemeinde beträgt dieser zwischen 5 und 40% des Kantonsbeitrages.
+
+<sup>2</sup> Der Regierungsrat legt die Beitragsskala in der Verordnung fest.
+
+###### Art. 17 Güterzusammenlegung: Grundlage; Beizugsgebiet; öffentliche Auflage
+
+<sup>1</sup> Eine aus öffentlichen Mitteln unterstützte Güterzusammenlegung setzt einen rechtskräftigen Zonenplan voraus.
+
+<sup>2</sup> Das Beizugsgebiet (Perimeter) beschränkt sich auf Gebiete ausserhalb der Bauzone.
+
+<sup>3</sup> Vor der Projektierung ist durch den zuständigen Gemeinderat eine landwirtschaftliche und landschaftliche Vorplanung durchzuführen. Diese umfasst Abklärungen über die Zweckmässigkeit, die Rahmenbedingungen und die Ziele des Unternehmens sowie die Abgrenzung des Umlegungsgebietes.
+
+<sup>4</sup> Die Koordination mit Schutzbereichen (Natur, Landschaft, Gewässer, Boden usw.) und der Raumplanung sowie die Information und Mitwirkung der betroffenen Bevölkerung sind von Anfang an sicherzustellen.
+
+<sup>5</sup> Im Rahmen der Durchführung einer Güterzusammenlegung sind während 30 Tagen öffentlich aufzulegen:
+
+- a) die Abgrenzung der Perimeter
+- b) das generelle Projekt mit der ökologischen Aufwertung
+- c) der Altbestand der Eigentumsverhältnisse
+- d) die Boden- und Bestandesbewertung
+- e) die Bauprojekte
+- f) der Neuzuteilungsentwurf
+- g) die Geldausgleichstabelle
+- h) die Baumschätzung
+- i) der Kostenverteiler
+
+<sup>6</sup> Der Regierungsrat legt die Einzelheiten in der Verordnung fest.
+
+###### Art. 18 Güterzusammenlegung: Grundsätze für die Neuzuteilung
+
+<sup>1</sup> Die Grundeigentümerinnen und Grundeigentümer haben Anspruch auf neue Grundstücke, deren Wert im gleichen Verhältnis zum Gesamtwert des entsprechenden Nutzungsperimeters steht wie derjenige der eingeworfenen Grundstücke. Geringfügige Mehr- oder Minderzuteilungen dürfen in Geld ausgeglichen werden.
+
+<sup>2</sup> Die neuen Grundstücke sind in ähnlicher Beschaffenheit und Lage zuzuteilen wie die eingeworfenen. Sie sollen innerhalb der einzelnen Nutzungsperimeter so gut als möglich arrondiert werden und den Eigentümerinnen und Eigentümern grundsätzlich die gleiche Nutzung erlauben, wie der Altbestand der Eigentumsverhältnisse.
+
+###### Art. 19 Güterzusammenlegung: Landabzug für Bauten und Anlagen
+
+<sup>1</sup> Für gemeinschaftlich zu nutzende Bauten und Anlagen der Güterzusammenlegung haben die Grundeigentümerinnen und Grundeigentümer anteilmässig Land abzutreten.
+
+<sup>2</sup> Wird für öffentliche Werke und Anlagen mehr Land benötigt, als dem Gemeinwesen nach seinem Anspruch zugeteilt werden kann, wird es durch einen besonderen Abzug vom Wert des Altbestandes sämtlicher Grundeigentümerinnen und Grundeigentümer beschafft und dem Unternehmen zum Verkehrswert vergütet.
+
+###### Art. 20 Übrige Bodenverbesserungen
+
+<sup>1</sup> Für die übrigen Bodenverbesserungsprojekte gelten sinngemäss die gleichen Vorschriften wie für die Güterzusammenlegung.
+
+###### Art. 21 Pachtlandarrondierung
+
+<sup>1</sup> Pachtlandarrondierungen haben zum Ziel, das Pachtland den verschiedenen Landwirtschaftsbetrieben bestmöglich zuzuordnen und eine ökologische Aufwertung der einbezogenen Grundstücke zu erreichen.
+
+<sup>2</sup> Die Kosten der Pachtlandarrondierungen tragen, soweit sie nicht durch Beiträge von Bund, Kanton und Gemeinden gedeckt sind, die beteiligten Bewirtschafterinnen und Bewirtschafter im Verhältnis zum Nutzen, der ihnen aus dem Unternehmen erwächst.
+
+###### Art. 22 Sicherung der Strukturverbesserungen
+
+<sup>1</sup> Die Bewirtschaftungs- und Unterhaltspflicht, das Verbot der Zweckentfremdung und der erneuten Zerstückelung sowie die Rückerstattung von Beiträgen richten sich sinngemäss nach dem Bundesrecht. Die für die Meliorationen zuständige Dienststelle kann Ausnahmen bewilligen.
+
+<sup>2</sup> Aufsichtsbehörde im Sinne des Bundesrechtes ist das zuständige Departement, Beschwerdeinstanz das Obergericht. Anmerkungen im Grundbuch werden durch die für die Meliorationen zuständige Dienststelle angemeldet.
+
+###### Art. 23 Unterhalt
+
+<sup>1</sup> Betrieb und Unterhalt der Meliorationswerke sowie Bau, Betrieb und Unterhalt der Güter- und Waldstrassen obliegen der Einwohnergemeinde. Vorbehalten bleibt Art. 24.
+
+<sup>2</sup> Die Einwohnergemeinde kann von den Eigentümerinnen und Eigentümern von Grundstücken ausserhalb der Bauzone entsprechend dem Flächenmass einen Beitrag zur ganzen oder teilweisen Finanzierung von Bau, Betrieb und Unterhalt der Güter- und Waldstrassen und von Betrieb und Unterhalt der Meliorationswerke erheben. Sie kann einen Grundbeitrag vorsehen.
+
+###### Art. 24 Güterkorporation
+
+<sup>1</sup> Die Gemeinde kann die Unterhaltspflicht einer Güterkorporation übertragen.
+
+<sup>2</sup> Wird eine Güterkorporation gebildet, sind in einem Reglement mindestens zu regeln:
+
+- a) die im Eigentum der Güterkorporation stehenden Güter- und Waldstrassen und Meliorationswerke
+- b) die land- und forstwirtschaftlichen sowie die überbauten Grundstücke ausserhalb der Bauzone, deren Eigentümerinnen und Eigentümer Mitglieder der Güterkorporation sind (Korporationsgebiet)
+- c) die Aufgaben der Korporation
+- d) die Bezeichnung, Zusammensetzung und Wahl der Korporationsorgane
+- e) die Aufgaben der Korporationsorgane
+- f) die Finanzierung
+- g) die Haftung für die Verbindlichkeiten der Korporation
+
+<sup>3</sup> Im Übrigen gelten die Bestimmungen über die Gemeinden sinngemäss für die Güterkorporation.
+
+###### Art. 25 Einsprache- und Beschwerdeverfahren
+
+<sup>1</sup> Bei Bodenverbesserungsprojekten kann innert der Auflagefrist beim Unternehmen Einsprache erhoben werden.
+
+<sup>2</sup> Bei Güterzusammenlegungen können Verfügungen der zuständigen Organe innert 20 Tagen nach Mitteilung beim Landwirtschaftlichen Schiedsgericht mit Beschwerde angefochten werden. \*
+
+<sup>3</sup> Mit der Beschwerde können alle Mängel des Verfahrens und des angefochtenen Entscheids gerügt werden. In der Regel findet eine Beschwerdeverhandlung statt. Im Übrigen sind die Bestimmungen über das verwaltungsgerichtliche Verfahren gemäss Verwaltungsrechtspflegegesetz[^1] sinngemäss anwendbar. \*
+
+<sup>4</sup> Gegen schiedsgerichtliche Entscheide kann beim Obergericht als Verwaltungsgericht Beschwerde erhoben werden.
+
+<sup>5</sup> Bei den übrigen Bodenverbesserungsprojekten können Einspracheentscheide mittels Rekurs beim Regierungsrat angefochten werden. Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen.
+
+## 2.3 Investitionskredite, Betriebshilfe
+
+###### Art. 26 Kantonale Beiträge an die Betriebshilfe; Bauernkreditkasse
+
+<sup>1</sup> Der Kanton vollzieht die Vorschriften des Bundes über die Betriebshilfe und die Investitionskredite. An die Betriebshilfe gewährt er Beiträge, sofern dies für die Ausrichtung der Bundesbeiträge erforderlich ist.
+
+<sup>2</sup> Die Durchführung der Massnahmen ist der Schaffhauser Bauernkreditkasse übertragen.
+
+<sup>3</sup> Die Einzelheiten werden im Dekret des Kantonsrates geregelt. \*
+
+## 2.4 Kantonale Darlehen und Beiträge
+
+###### Art. 27 Darlehen: Grundsatz
+
+<sup>1</sup> Zur Gewährung zinsloser oder zinsgünstiger Darlehen an Eigentümerinnen und Eigentümer oder Pächterinnen und Pächter landwirtschaftlicher Betriebe legt der Kantonsrat jährlich die zur Verfügung stehende Darlehenssumme fest. \*
+
+<sup>2</sup> Die Ausrichtung und Rückforderung der Darlehen erfolgt nach den bundesgesetzlichen Bestimmungen über die Betriebshilfe durch die Schaffhauser Bauernkreditkasse.
+
+###### Art. 28 Darlehen: Zweck
+
+<sup>1</sup> Darlehen bis zu 40% der anrechenbaren Kosten werden namentlich ausgerichtet für:
+
+- a) Einrichtungen und Maschinen, welche Produzentinnen und Produzenten in gemeinsamer Selbsthilfe anschaffen und die eine besonders umweltschonende Bewirtschaftung ermöglichen
+- b) die Umstellung von Landwirtschaftsbetrieben auf biologische Bewirtschaftung, sofern die dafür vorgesehenen Mittel der Betriebshilfe (Art. 26) ausgeschöpft sind
+
+###### Art. 29 Beiträge
+
+<sup>1</sup> Um weitere umweltschonende Anliegen in der Landwirtschaft und besondere Bestrebungen in Randbereichen ohne Direktzahlungen zu fördern, kann der Kanton Beiträge ausrichten, namentlich an:
+
+- a) besondere ökologische Leistungen
+- b) weitere Massnahmen, die besonders umweltschonenden Produktionsmethoden zum Durchbruch verhelfen
+- c) die Erneuerung von Reben in Steillagen
+- d) die Förderung des Anbaus von Hochstammobstbäumen
+
+## 2.5 Ursprungsbezeichnung, Produktequalität, Absatzförderung
+
+###### Art. 30 Ursprungs-, Herkunftsbezeichnungen, Qualitätsmarken, Gütezeichen
+
+<sup>1</sup> Der Kanton kann Bestrebungen zum Schutz der Bezeichnung von Schaffhauser Qualitätsprodukten, insbesondere Ursprungsbezeichnungen, regionale Herkunftsbezeichnungen, Qualitätsmarken und Gütezeichen unterstützen.
+
+<sup>2</sup> Der Kanton kann Massnahmen, die im Hinblick auf Echtheits- und Qualitätsgarantie der Schaffhauser Landwirtschaftsprodukte getroffen werden, unterstützen.
+
+###### Art. 31 Regionales Marketing
+
+<sup>1</sup> Der Kanton kann absatzfördernde Massnahmen für in der Region umweltschonend produzierte Qualitätsprodukte der Landwirtschaft unterstützen.
+
+<sup>2</sup> Dies gilt insbesondere für Massnahmen in den Bereichen:
+
+- a) Regionalmarketing
+- b) Öffentlichkeitsarbeit
+
+<sup>3</sup> Beiträge des Kantons werden nur ausgerichtet, wenn sich die interessierten Organisationen mit Beiträgen beteiligen.
+
+<sup>4</sup> Der Regierungsrat legt die Kriterien für die Gewährung von Beiträgen in der Verordnung fest.
+
+# 3 Bäuerlicher Grundbesitz
+
+## 3.1 Bäuerliches Bodenrecht
+
+###### Art. 32 Vorkaufsrecht von Körperschaften
+
+<sup>1</sup> Der Kanton kann Körperschaften, die zum Zwecke von Bodenverbesserungen gegründet worden sind, das Vorkaufsrecht für die in ihrem Beizugsgebiet liegenden landwirtschaftlichen Grundstücke gewähren, sofern der Erwerb dem Zweck der Körperschaft dient.
+
+###### Art. 33 Zuständigkeiten
+
+<sup>1</sup> Die Bewilligungen nach Bundesrecht werden durch das kantonale Landwirtschaftsamt erteilt; es ist berechtigt, Anmerkungen im Grundbuch anzumelden.
+
+<sup>2</sup> Aufsichtsbehörde im Sinne des Bundesrechtes ist das zuständige Departement, Beschwerdeinstanz das Obergericht.
+
+<sup>3</sup> Der Regierungsrat bestimmt die Stelle, die für die Schätzung des Ertragswertes zuständig ist.
+
+## 3.2 Landwirtschaftliche Pacht
+
+###### Art. 34 Vorpachtrecht
+
+<sup>1</sup> Nachkommen des Verpächters oder der Verpächterin eines landwirtschaftlichen Gewerbes, welche dieses selber bewirtschaften wollen und dafür geeignet sind, steht das Vorpachtrecht nach Bundesrecht zu.
+
+###### Art. 35 Ortsüblicher Frühjahrs- oder Herbsttermin
+
+<sup>1</sup> Der im Bundesrecht genannte ortsübliche Frühjahrs- oder Herbsttermin ist der 1. April und der 1. November.
+
+###### Art. 36 Zuständigkeiten
+
+<sup>1</sup> Das kantonale Landwirtschaftsamt erteilt die nach Bundesrecht erforderlichen Bewilligungen, führt die Pachtzinskontrolle durch, behandelt Einsprachen, legt die in der Bundesgesetzgebung vorgesehenen Zuschläge zum oder Abzüge vom Pachtzins fest und erlässt Feststellungsverfügungen nach Bundesrecht.
+
+<sup>2</sup> Einspracheberechtigt gegen die Zupacht oder gegen den vereinbarten Pachtzins ist der Gemeinderat derjenigen Gemeinde, in welcher der Pachtgegenstand liegt.
+
+<sup>3</sup> Kantonale Beschwerdeinstanz ist der Regierungsrat.
+
+# 4 Tierzucht
+
+###### Art. 37 \* …
+
+###### Art. 38 \* Beiträge
+
+<sup>1</sup> Der Kanton kann Beiträge an die Zucht von Bienen und von anderen vom Bund nicht geförderten Nutztiere leisten.
+
+# 5 Pflanzenbau und Pflanzenschutz
+
+## 5.1 Rebbau und Weinwirtschaft
+
+### 5.1.1 Allgemeines
+
+###### Art. 39 Bewilligung und Meldung von Rebpflanzungen
+
+<sup>1</sup> Das zuständige Departement erteilt Bewilligungen für Neuanpflanzungen von Reben gemäss den Vorgaben der Bundesgesetzgebung.
+
+<sup>2</sup> Erneuerungen von Rebanlagen sind dem Landwirtschaftsamt zu melden. Es legt nach Absprache mit der Branchenorganisation die Besonderheiten der Rebpflanzungen fest.
+
+###### Art. 40 Geschlossene Reblage, Eventualzonen
+
+<sup>1</sup> Der Anbau der Reben für die gewerbliche Weinerzeugung beschränkt sich auf die Flächen des Rebbaukatasters. Diese werden in Gemeinden mit durchgeführter Gesamtmelioration in geschlossene Reblagen und Eventualzonen aufgeteilt. Für sie gelten die Bestimmungen in den Statuten der Rebbaugenossenschaften.
+
+<sup>2</sup> Über die Aufnahme von Grundstücken in die geschlossene Reblage oder deren Entlassung in die Eventualzone entscheidet das zuständige Departement auf Antrag der Rebbaugenossenschaft.
+
+###### Art. 41 Pläne, Erhebungen
+
+<sup>1</sup> Die Gemeinden sind verpflichtet, nach den Vorgaben des Landwirtschaftsamtes Pläne zu führen, die den Rebbaukataster, die geschlossenen Reblagen und die Eventualzonen enthalten.
+
+<sup>2</sup> Sie können diese Aufgaben auch der Rebbaugenossenschaft übertragen.
+
+### 5.1.2 Pflichten der Bewirtschaftenden
+
+###### Art. 42 Obligatorischer Pflanzenschutz; Widerhandlung
+
+<sup>1</sup> Wer Rebgrundstücke bewirtschaftet, ist verpflichtet, die Reben vor dem Befall von Krankheiten und Schädlingen so zu schützen, dass die benachbarten Rebgrundstücke weder gefährdet noch in Mitleidenschaft gezogen werden. Nötigenfalls kann die Rebbaugenossenschaft oder, wo diese fehlt, die Gemeinde nach Ablauf einer angemessenen Frist geeignete Massnahmen auf Kosten der Säumigen treffen.
+
+### 5.1.3 Organisation
+
+###### Art. 43 Rebbaugenossenschaften
+
+<sup>1</sup> Nach der Durchführung einer Rebbergmelioration oder Rekonstruktion eines Rebberges mit staatlichen Beiträgen bilden die Eigentümer von Rebgrundstücken eine Rebbaugenossenschaft.
+
+<sup>2</sup> Sie stellt die Erhaltung der Rebberge und, sofern vorhanden, die Weiterführung gemeinsam erstellter Anlagen sicher. Sie ist berechtigt, in ihren Statuten Bestimmungen aufzustellen, namentlich über:
+
+- a) die Pflicht, in geschlossenen Reblagen Reben zu pflanzen
+- b) Bepflanzungsbeschränkungen
+
+###### Art. 44 Landwirtschaftsamt, Weinlesekontrolle
+
+<sup>1</sup> Das Landwirtschaftsamt übt die Aufsicht über die Rebbaugenossenschaften aus und stellt die Weiterbildung und Beratung der Bewirtschafterinnen und Bewirtschafter sicher.
+
+<sup>2</sup> Es sorgt für die Kontrolle der Weinlese. Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, die hiefür notwendigen aktuellen Daten zu liefern.
+
+###### Art. 45 Kantonale Rebbaukommission: Zusammensetzung
+
+<sup>1</sup> Das zuständige Departement ernennt nach Anhören der Branchenorganisation die kantonale Rebbaukommission. Darin sind Produktion, Kelterung und Handel angemessen vertreten.
+
+<sup>2</sup> Je ein Vertreter des Landwirtschaftsamtes sowie des Interkantonalen Labors nehmen von Amtes wegen mit beratender Stimme Einsitz. \*
+
+<sup>3</sup> Die Kommission konstituiert sich selber.
+
+###### Art. 46 Kantonale Rebbaukommission: Aufgaben
+
+<sup>1</sup> Der kantonalen Rebbaukommission obliegen:
+
+- a) die Festlegung des natürlichen Mindestzuckergehaltes für Traubenmoste
+- b) die Festlegung der zulässigen Höchsterträge pro Flächeneinheit
+- c) die Regelung der Qualitätsbezahlung des Traubengutes
+- d) der Erlass eines Reglementes über die kontrollierten Ursprungsbezeichnungen und deren Anwendung unter Vorbehalt der Genehmigung durch das zuständige Departement
+
+###### Art. 47 Kennzeichnung
+
+<sup>1</sup> Das zuständige Departement regelt nach Anhören der kantonalen Rebbaukommission und des Interkantonalen Labors die einheitlichen Produktionsgebiete und die Voraussetzungen für die kontrollierte Ursprungsbezeichnung. \*
+
+### 5.1.4 Rebbaufonds, Versuchsanlagen
+
+###### Art. 48 Rebbaufonds
+
+<sup>1</sup> Zur Förderung des Rebbaus besteht ein kantonaler Rebbaufonds. Er dient insbesondere zur Finanzierung von:
+
+- a) Betrieb und Unterhalt von Versuchsanlagen und Versuchen zur Förderung des umweltschonenden Rebbaues
+- b) Kellerversuchen
+- c) der Förderung der Qualitätsproduktion
+- d) Einführung und Unterstützung besonders umweltschonender Produktionsmethoden
+
+<sup>2</sup> Das zuständige Departement legt nach Rücksprache mit der kantonalen Rebbaukommission die Verwendung der Mittel fest.
+
+###### Art. 49 Finanzierung
+
+<sup>1</sup> Der kantonale Rebbaufonds wird geäufnet durch:
+
+- a) Beiträge der Rebbewirtschafterinnen und ‑bewirtschafter pro Are bewirtschafteten Reblandes
+- b) einen Beitrag der Gemeinde in Höhe von einem Fünftel der gesamten Beiträge der Rebbewirtschaftenden der Gemeinde
+- c) Zinsen
+
+<sup>2</sup> Die Höhe der Beiträge wird vom Kantonsrat jährlich festgelegt. \*
+
+###### Art. 50 Erhebung
+
+<sup>1</sup> Die Erhebung der Rebbewirtschafterbeiträge erfolgt durch die Gemeinden. Diese können die örtlichen Rebbauorganisationen damit beauftragen.
+
+<sup>2</sup> Das Landwirtschaftsamt stellt den Gemeinden bzw. den Rebbauorganisationen Rechnung für den ihrer Rebfläche entsprechenden Betrag.
+
+## 5.2 Pflanzenschutz
+
+###### Art. 51 \* Schutz der Kulturpflanzen
+
+<sup>1</sup> Der Kanton stellt den Schutz der Kulturpflanzen gegen gemeingefährliche Krankheiten und Schädlinge im Sinne der Vorschriften des Bundes sicher und achtet dabei auf die bestmögliche Schonung der Umwelt.
+
+###### Art. 52 \* Gemeingefährliche Krankheiten und Schädlinge
+
+<sup>1</sup> Der Regierungsrat kann Krankheiten und Schädlinge von lokaler Bedeutung als gemeingefährlich und ihre Bekämpfung obligatorisch erklären, soweit dafür nicht Vorschriften des Bundes gelten.
+
+<sup>2</sup> Eine solche Anordnung setzt grundsätzlich voraus, dass:
+
+- a) nach den Erhebungen des kantonalen Pflanzenschutzdienstes oder der eidgenössischen Forschungsanstalten ein gefährlicher Befall eingetreten oder zu erwarten ist
+- b) der drohende Schaden volkswirtschaftlich von Bedeutung ist und
+- c) mit freiwilligen Massnahmen keine wirksame oder wirtschaftliche Bekämpfung möglich ist
+
+<sup>3</sup> Bekämpfungsmassnahmen können zudem obligatorisch erklärt werden, wenn damit die spätere grossflächige chemische Bekämpfung vermieden oder eingeschränkt werden kann.
+
+###### Art. 53 \* …
+
+# 6 Landwirtschaftliche und bäuerlich-hauswirtschaftliche Berufsbildung
+
+###### Art. 54 Grundsatz
+
+<sup>1</sup> Der Kanton gewährleistet die Berufsbildung im Bereich der Landwirtschaft, der bäuerlichen Hauswirtschaft und der landwirtschaftlichen Spezialberufe. Diese umfasst:
+
+- a) die Grundausbildung
+- b) die Weiterbildung
+- c) die Beratung
+
+###### Art. 55 Zusammenarbeit
+
+<sup>1</sup> Der Regierungsrat ist befugt, für die landwirtschaftliche Berufsbildung mit in- und ausländischen Partnern Verträge abzuschliessen und die entsprechenden Beitragsverpflichtungen einzugehen.
+
+# 7 Verwaltungsmassnahmen
+
+###### Art. 56 Kürzung und Verweigerung von Beiträgen
+
+<sup>1</sup> Die Beiträge können gekürzt oder verweigert werden, wenn die Gesuchstellerin oder der Gesuchsteller dieses Gesetz, die Ausführungsbestimmungen oder die gestützt darauf erlassenen Verfügungen verletzt.
+
+<sup>2</sup> Die Kürzung oder Verweigerung gilt mindestens für die Jahre, in denen die Gesuchstellerin oder der Gesuchsteller die Bestimmungen verletzt hat.
+
+###### Art. 57 Rückerstattung von Beiträgen
+
+<sup>1</sup> Sind die Voraussetzungen, unter denen ein Beitrag gewährt wurde, nicht mehr erfüllt oder werden Auflagen oder Bedingungen nicht eingehalten, werden Beiträge ganz oder teilweise zurückgefordert.
+
+<sup>2</sup> Zu Unrecht bezogene Beiträge oder Vermögensvorteile sind unabhängig von der Anwendung der Strafbestimmungen zurückzuerstatten oder zu verrechnen.
+
+# 8 Übergangs- und Schlussbestimmungen
+
+###### Art. 58 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die nachstehenden Erlasse werden aufgehoben:
+
+- a) das Gesetz über die Einführung des Bundesgesetzes vom 3. Oktober 1951 über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes, Abschnitt: Bodenverbesserungen (Kantonales Meliorationsgesetz) vom 2. Juli 1956
+- b) das Gesetz über die obligatorische Viehversicherung (Viehversicherungsgesetz) vom 12. Dezember 1988
+- c) das Rebbaugesetz vom 18. Juni 1951; das Vermögen des bestehenden Rebbaufonds wird in den neuen Rebbaufonds überführt
+- d) das Gesetz über die Einführung des Bundesgesetzes vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes vom 26. April 1954
+- e) das Dekret betreffend die Viehverpfändung vom 18. Januar 1912
+
+###### Art. 59 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt nach der Annahme durch das Volk auf einen vom Regierungsrat festzulegenden Zeitpunkt in Kraft[^2].
+
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2000, S. 1542
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.11.1999 | 01.01.2001 | Erlass | Erstfassung | Abl. 2000, S. 1542 |
+| 17.05.2004 | 01.09.2004 | Art. 5 Abs. 2... | aufgehoben | Abl. 2004, S. 707, S. 1263 |
+| 17.05.2004 | 01.09.2004 | Art. 26 Abs. 3 | geändert | Abl. 2004, S. 707, S. 1263 |
+| 17.05.2004 | 01.09.2004 | Art. 27 Abs. 1 | geändert | Abl. 2004, S. 707, S. 1263 |
+| 17.05.2004 | 01.09.2004 | Art. 49 Abs. 2 | geändert | Abl. 2004, S. 707, S. 1263 |
+| 04.06.2007 | 01.01.2008 | Art. 37 | aufgehoben | Abl. 2007, S. 817, S. 1800 |
+| 04.06.2007 | 01.01.2008 | Art. 38 | totalrevidiert | Abl. 2007, S. 817, S. 1800 |
+| 09.11.2009 | 01.01.2011 | Art. 25 Abs. 2 | geändert | Abl. 2010, S. 546, S. 549 |
+| 09.11.2009 | 01.01.2011 | Art. 25 Abs. 3 | geändert | Abl. 2010, S. 546, S. 549 |
+| 11.05.2010 | 01.07.2010 | Art. 45 Abs. 2 | geändert | Abl. 2010, S. 726 |
+| 11.05.2010 | 01.07.2010 | Art. 47 Abs. 1 | geändert | Abl. 2010, S. 726 |
+| 25.09.2023 | 01.01.2024 | Art. 51 | totalrevidiert | Abl. 2023, S. 1685, 12.01.2024, S. 12 |
+| 25.09.2023 | 01.01.2024 | Art. 52 | totalrevidiert | Abl. 2023, S. 1685, 12.01.2024, S. 12 |
+| 25.09.2023 | 01.01.2024 | Art. 53 | aufgehoben | Abl. 2023, S. 1685, 12.01.2024, S. 12 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.11.1999 | 01.01.2001 | Erstfassung | Abl. 2000, S. 1542 |
+| Art. 5 Abs. 2... | 17.05.2004 | 01.09.2004 | aufgehoben | Abl. 2004, S. 707, S. 1263 |
+| Art. 25 Abs. 2 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 25 Abs. 3 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 26 Abs. 3 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| Art. 27 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| Art. 37 | 04.06.2007 | 01.01.2008 | aufgehoben | Abl. 2007, S. 817, S. 1800 |
+| Art. 38 | 04.06.2007 | 01.01.2008 | totalrevidiert | Abl. 2007, S. 817, S. 1800 |
+| Art. 45 Abs. 2 | 11.05.2010 | 01.07.2010 | geändert | Abl. 2010, S. 726 |
+| Art. 47 Abs. 1 | 11.05.2010 | 01.07.2010 | geändert | Abl. 2010, S. 726 |
+| Art. 49 Abs. 2 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| Art. 51 | 25.09.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 1685, 12.01.2024, S. 12 |
+| Art. 52 | 25.09.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 1685, 12.01.2024, S. 12 |
+| Art. 53 | 25.09.2023 | 01.01.2024 | aufgehoben | Abl. 2023, S. 1685, 12.01.2024, S. 12 |
+
+[^1]: SHR 172.200.
+[^2]: In Kraft getreten am 1. Januar 2001 (Amtsblatt 2000, S. 1542).
+[^3]: Amtsblatt 2000, S. 1543.
