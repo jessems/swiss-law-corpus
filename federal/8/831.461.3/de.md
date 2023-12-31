@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Verordnung vom 13. November 1985 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)"
 short: "BVV 3"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20210101-de-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
 831.461.3
 
-Verordnung<br>über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen
+Verordnung<br>über die steuerliche Abzugsberechtigung<br>für Beiträge an anerkannte Vorsorgeformen
 
 (BVV 3)
 
-vom 13. November 1985 (Stand am 1. Januar 2021)
+vom 13. November 1985 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -65,7 +65,7 @@ Als Begünstigte sind folgende Personen zugelassen:
 
 <sup>3</sup> Der Vorsorgenehmer hat das Recht, die Reihenfolge der Begünstigten nach Absatz l Buchstabe b Ziffern 3–5 zu ändern und deren Ansprüche näher zu bezeichnen.[^7]
 
-###### Art. 2a[^8] Kürzung der Leistungen bei vorsätzlicher Herbeiführung des Todes der versicherten Person durch die begünstigte Person
+###### Art. 2a[^8] Kürzung der Leistungen bei vorsätzlicher Herbeiführung <br>des Todes der versicherten Person durch die begünstigte Person
 
 <sup>1</sup> Die Einrichtung der gebundenen Vorsorge kann in ihrem Reglement vorsehen, dass sie die Leistung an eine begünstigte Person kürzt oder verweigert, wenn sie Kenntnis davon erlangt, dass diese den Tod des Vorsorgenehmers vorsätzlich herbeigeführt hat.
 
@@ -73,16 +73,16 @@ Als Begünstigte sind folgende Personen zugelassen:
 
 ###### Art. 3 Ausrichtung der Leistungen
 
-<sup>1</sup> Die Altersleistungen dürfen frühestens fünf Jahre vor dem ordentlichen Rentenalter der AHV (Art. 21 Abs. 1 des BG vom 20. Dez. 1946[^9] über die Alters- Hinterlassenen- und Invalidenversicherung; AHVG) ausgerichtet werden. Sie werden bei Erreichen des ordentlichen Rentenalters der AHV fällig. Weist der Vorsorgenehmer nach, dass er weiterhin erwerbstätig ist, kann der Bezug bis höchstens fünf Jahre nach Erreichen des ordentlichen Rentenalters der AHV aufgeschoben werden.[^10]
+<sup>1</sup> Die Altersleistungen dürfen frühestens fünf Jahre vor Erreichen des Referenzalters nach Artikel 13 Absatz 1 BVG ausgerichtet werden. Sie werden bei Erreichen des Referenzalters fällig. Weist der Vorsorgenehmer nach, dass er weiterhin erwerbstätig ist, so kann er den Leistungsbezug höchstens fünf Jahre über das Erreichen des Referenzalters hinaus aufschieben.[^9]
 
 <sup>2</sup>
 
 Eine vorzeitige Ausrichtung der Altersleistungen ist zulässig bei Auflösung des Vorsorgeverhältnisses aus einem der folgenden Gründe:
 
 - a. wenn der Vorsorgenehmer eine ganze Invalidenrente der eidgenössischen Invalidenversicherung bezieht und das Invaliditätsrisiko nicht versichert ist;
-- b.[^11] …
+- b.[^10] …
 - c. wenn der Vorsorgenehmer seine bisherige selbständige Erwerbstätigkeit aufgibt und eine andersartige selbständige Erwerbstätigkeit aufnimmt;
-- d.[^12] wenn die Vorsorgeeinrichtung nach Artikel 5 des Freizügigkeitsgesetzes vom 17. Dezember 1993[^13] zur Barauszahlung verpflichtet ist.
+- d.[^11] wenn die Vorsorgeeinrichtung nach Artikel 5 des Freizügigkeitsgesetzes vom 17. Dezember 1993[^12] zur Barauszahlung verpflichtet ist.
 
 <sup>3</sup>
 
@@ -90,15 +90,15 @@ Die Altersleistung kann ferner vorher ausgerichtet werden für:
 
 - a. Erwerb und Erstellung von Wohneigentum zum Eigenbedarf;
 - b. Beteiligungen am Wohneigentum zum Eigenbedarf;
-- c. Rückzahlung von Hypothekardarlehen.[^14]
+- c. Rückzahlung von Hypothekardarlehen.[^13]
 
-<sup>4</sup> Eine solche Ausrichtung kann alle fünf Jahre geltend gemacht werden.[^15]
+<sup>4</sup> Eine solche Ausrichtung kann alle fünf Jahre geltend gemacht werden.[^14]
 
-<sup>5</sup> Die Begriffe Wohneigentum, Beteiligungen und Eigenbedarf richten sich nach den Artikeln 2–4 der Verordnung vom 3. Oktober 1994[^16] über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge.[^17]
+<sup>5</sup> Die Begriffe Wohneigentum, Beteiligungen und Eigenbedarf richten sich nach den Artikeln 2–4 der Verordnung vom 3. Oktober 1994[^15] über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge.[^16]
 
-<sup>6</sup> Ist die versicherte Person verheiratet oder lebt sie in eingetragener Partnerschaft, so ist die vorzeitige Ausrichtung der Altersleistungen nach den Absätzen 2 Buchstaben c und d sowie 3 nur zulässig, wenn der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner schriftlich zustimmt. Kann die Zustimmung nicht eingeholt werden oder wird sie verweigert, so kann die versicherte Person das Gericht anrufen.[^18]
+<sup>6</sup> Ist die versicherte Person verheiratet oder lebt sie in eingetragener Partnerschaft, so ist die vorzeitige Ausrichtung der Altersleistungen nach den Absätzen 2 Buchstaben c und d sowie 3 nur zulässig, wenn der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner schriftlich zustimmt. Kann die Zustimmung nicht eingeholt werden oder wird sie verweigert, so kann die versicherte Person das Gericht anrufen.[^17]
 
-###### Art. 3a[^19] Übertragung von Vorsorgekapital in Vorsorgeeinrichtungen oder in andere anerkannte Vorsorgeformen
+###### Art. 3a[^18] Übertragung von Vorsorgekapital in Vorsorgeeinrichtungen oder in andere anerkannte Vorsorgeformen
 
 <sup>1</sup>
 
@@ -109,9 +109,9 @@ Der Vorsorgenehmer kann das Vorsorgeverhältnis auflösen, wenn er sein Vorsorge
 
 <sup>2</sup> Er kann sein Vorsorgekapital nur dann teilweise übertragen, wenn er es für den vollständigen Einkauf in eine steuerbefreite Vorsorgeeinrichtung verwendet.
 
-<sup>3</sup> Die Übertragung von Vorsorgekapital und der Einkauf sind bis zum Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG[^20]) zulässig. Weist der Vorsorgenehmer nach, dass er weiterhin erwerbstätig ist, so kann eine solche Übertragung oder ein solcher Einkauf bis höchstens fünf Jahre nach Erreichen des ordentlichen Rentenalters vorgenommen werden.
+<sup>3</sup> Die Übertragung von Vorsorgekapital und der Einkauf sind bis zum Erreichen des Referenzalters zulässig. Weist der Vorsorgenehmer nach, dass er weiterhin erwerbstätig ist, so kann er eine solche Übertragung oder einen solchen Einkauf bis höchstens fünf Jahre nach Erreichen des Referenzalters vornehmen.[^19]
 
-- [tab] <sup>4</sup> Eine solche Übertragung oder ein solcher Einkauf ist allerdings nicht mehr möglich, sobald eine Versicherungspolice ab fünf Jahren vor Erreichen des ordentlichen Rentenalters fällig wird.
+<sup>4</sup> Eine solche Übertragung oder ein solcher Einkauf ist allerdings nicht mehr möglich, sobald eine Versicherungspolice ab fünf Jahren vor Erreichen des Referenzalters fällig wird.[^20]
 
 ###### Art. 4 Abtretung, Verpfändung und Verrechnung
 
@@ -148,9 +148,9 @@ Arbeitnehmer und Selbständigerwerbende können bei den direkten Steuern von Bun
 
 <sup>2</sup> Sind beide Ehegatten oder beide eingetragenen Partnerinnen oder Partner erwerbstätig und leisten sie Beiträge an eine anerkannte Vorsorgeform, so können beide diese Abzüge für sich beanspruchen.[^31]
 
-<sup>3</sup> Beiträge an anerkannte Vorsorgeformen können längstens bis fünf Jahre nach Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG[^32]) geleistet werden.[^33]
+<sup>3</sup> Beiträge an anerkannte Vorsorgeformen können längstens bis fünf Jahre nach Erreichen des Referenzalters geleistet werden.[^32]
 
-<sup>4</sup> Im Jahr, in dem die Erwerbstätigkeit beendet wird, kann der volle Beitrag geleistet werden.[^34]
+<sup>4</sup> Im Jahr, in dem die Erwerbstätigkeit beendet wird, kann der volle Beitrag geleistet werden.[^33]
 
 ###### Art. 8 Bescheinigungspflichten
 
@@ -164,11 +164,11 @@ Versicherungseinrichtungen und Bankstiftungen müssen den Vorsorgenehmern die er
 
 <sup>2</sup> Artikel 6 tritt rückwirkend auf den 1. Januar 1985 in Kraft.
 
-# Schlussbestimmung der Änd. vom 21. Februar 2001[^35]
+# Schlussbestimmung der Änd. vom 21. Februar 2001[^34]
 
-Den Vorsorgenehmerinnen der Jahrgänge 1944, 1945 und 1946 dürfen Altersleistungen frühestens sechs Jahre vor Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG[^36]) ausgerichtet werden.
+Den Vorsorgenehmerinnen der Jahrgänge 1944, 1945 und 1946 dürfen Altersleistungen frühestens sechs Jahre vor Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG[^35]) ausgerichtet werden.
 
-# Schlussbestimmung der Änderung vom 19. September 2008[^37]
+# Schlussbestimmung der Änderung vom 19. September 2008[^36]
 
 Die Anlage der Gelder der gebundenen Vorsorgevereinbarung ist bis zum 1. Januar 2011 an die Bestimmungen dieser Änderung anzupassen.
 
@@ -180,18 +180,18 @@ Die Anlage der Gelder der gebundenen Vorsorgevereinbarung ist bis zum 1. Januar 
 [^6]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
 [^7]: Eingefügt durch Anhang Ziff. 2 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
 [^8]: Eingefügt durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Okt. 2020 (AS 2020 3755).
-[^9]: SR 831.10
-[^10]: Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
-[^11]: Aufgehoben durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, mit Wirkung seit 1. Jan. 2021 (AS 2020 3755).
-[^12]: Fassung gemäss Art. 22 Ziff. 2 der Freizügigkeitsverordnung vom 3. Okt. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2399).
-[^13]: SR 831.42
-[^14]: Eingefügt durch Ziff. I der V vom 18. Sept. 1989 (AS 1989 1903). Fassung gemäss Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
-[^15]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
-[^16]: SR 831.411
-[^17]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
-[^18]: Eingefügt durch Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-[^19]: Eingefügt durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Jan. 2021 (AS 2020 3755).
-[^20]: SR 831.10
+[^9]: Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^10]: Aufgehoben durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, mit Wirkung seit 1. Jan. 2021 (AS 2020 3755).
+[^11]: Fassung gemäss Art. 22 Ziff. 2 der Freizügigkeitsverordnung vom 3. Okt. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2399).
+[^12]: SR 831.42
+[^13]: Eingefügt durch Ziff. I der V vom 18. Sept. 1989 (AS 1989 1903). Fassung gemäss Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
+[^14]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
+[^15]: SR 831.411
+[^16]: Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
+[^17]: Eingefügt durch Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+[^18]: Eingefügt durch Ziff. I 3 der V vom 26. Aug. 2020 über Änderungen in der beruflichen Vorsorge, in Kraft seit 1. Jan. 2021 (AS 2020 3755).
+[^19]: Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^20]: Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^21]: Fassung gemäss Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (AS 1994 2379).
 [^22]: SR 220
 [^23]: SR 831.411
@@ -203,9 +203,8 @@ Die Anlage der Gelder der gebundenen Vorsorgevereinbarung ist bis zum 1. Januar 
 [^29]: SR 952.0
 [^30]: SR 831.441.1
 [^31]: Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-[^32]: SR 831.10
+[^32]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Anhang Ziff. 8 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^33]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
-[^34]: Eingefügt durch Ziff. I der V vom 21. Febr. 2001 (AS 2001 1068). Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
-[^35]: AS 2001 1068
-[^36]: SR 831.10
-[^37]: AS 2008 4651
+[^34]: AS 2001 1068
+[^35]: SR 831.10
+[^36]: AS 2008 4651

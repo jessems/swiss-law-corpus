@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Ordinanza del 13 novembre 1985 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3)"
 short: "OPP 3"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20210101-it-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
 831.461.3
 
-Ordinanza<br>sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute
+Ordinanza<br>sulla legittimazione alle deduzioni fiscali<br>per i contributi a forme di previdenza riconosciute
 
 (OPP 3)
 
-del 13 novembre 1985 (Stato 1° gennaio 2021)
+del 13 novembre 1985 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 82 capoverso 2 della legge federale del 25 giugno 1982[^1] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) <br>e l’articolo 99 della legge federale del 2 aprile 1908[^2] sul contratto d’assicurazione,
+visto l’articolo 82 capoverso 2 della legge federale del 25 giugno 1982[^1]<br>sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP) <br>e l’articolo 99 della legge federale del 2 aprile 1908[^2] sul contratto d’assicurazione,
 
 ordina:
 
@@ -71,16 +71,16 @@ Sono considerate beneficiarie le persone seguenti:
 
 ###### Art. 3 Pagamento delle prestazioni
 
-<sup>1</sup> Le prestazioni di vecchiaia possono essere versate al più presto cinque anni prima dell’età ordinaria della rendita AVS (art. 21 cpv. 1 della legge federale del 20 dicembre 1946[^9] sull’assicurazione per la vecchiaia e per i superstiti; LAVS). Esse diventano esigibili al raggiungimento dell’età ordinaria della rendita AVS. Se l’intestatario della previdenza dimostra che continua a esercitare un’attività lucrativa, la riscossione delle prestazioni può essere rinviata al massimo di cinque anni a partire dal raggiungimento dell’età ordinaria della rendita AVS.[^10]
+<sup>1</sup> Le prestazioni di vecchiaia possono essere versate al più presto cinque anni prima del raggiungimento dell’età di riferimento secondo l’articolo 13 capoverso 1 LPP. Esse diventano esigibili al raggiungimento dell’età di riferimento. Se l’intestatario della previdenza dimostra che continua a esercitare un’attività lucrativa, la riscossione delle prestazioni può essere rinviata al massimo fino a cinque anni dopo il raggiungimento dell’età di riferimento.[^9]
 
 <sup>2</sup>
 
 Un versamento anticipato delle prestazioni di vecchiaia è ammissibile se il rapporto di previdenza è sciolto per uno dei motivi seguenti:
 
 - a. l’intestatario beneficia d’una rendita intera d’invalidità dell’assicurazione federale per l’invalidità e il rischio d’invalidità non è assicurato;
-- b.[^11] …
+- b.[^10] ...
 - c. l’intestatario pone termine all’attività lucrativa indipendente esercitata finora e ne inizia un’altra indipendente di genere diverso;
-- d.[^12] l’istituto di previdenza è tenuto, giusta l’articolo 5 della legge del 17 dicembre 1993[^13] sul libero passaggio, al pagamento in contanti.
+- d.[^11] l’istituto di previdenza è tenuto, giusta l’articolo 5 della legge del 17 dicembre 1993[^12] sul libero passaggio, al pagamento in contanti.
 
 <sup>3</sup>
 
@@ -88,15 +88,15 @@ La prestazione di vecchiaia può inoltre essere versata anticipatamente per:
 
 - a. l’acquisto e la costruzione di una proprietà d’abitazione per uso proprio;
 - b. l’acquisizione di partecipazioni ad una proprietà d’abitazione per uso proprio;
-- c. la restituzione di mutui ipotecari.[^14]
+- c. la restituzione di mutui ipotecari.[^13]
 
-<sup>4</sup> Il prelievo anticipato può essere richiesto ogni cinque anni.[^15]
+<sup>4</sup> Il prelievo anticipato può essere richiesto ogni cinque anni.[^14]
 
-<sup>5</sup> I concetti di «proprietà d’abitazioni per uso proprio», di «partecipazioni» e di «uso proprio» sono definiti negli articoli 2–4 dell’ordinanza del 3 ottobre 1994[^16] sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale.[^17]
+<sup>5</sup> I concetti di «proprietà d’abitazioni per uso proprio», di «partecipazioni» e di «uso proprio» sono definiti negli articoli 2–4 dell’ordinanza del 3 ottobre 1994[^15] sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale.[^16]
 
-<sup>6</sup> Se l’assicurato è coniugato o è vincolato da un’unione domestica registrata, il versamento anticipato delle prestazioni di vecchiaia conformemente al capoverso 2 lettere c e d e al capoverso 3 è ammesso soltanto previo consenso scritto del coniuge o del partner registrato. Se il consenso non può essere ottenuto o se è rifiutato, l’assicurato può adire il Tribunale.[^18]
+<sup>6</sup> Se l’assicurato è coniugato o è vincolato da un’unione domestica registrata, il versamento anticipato delle prestazioni di vecchiaia conformemente al capoverso 2 lettere c e d e al capoverso 3 è ammesso soltanto previo consenso scritto del coniuge o del partner registrato. Se il consenso non può essere ottenuto o se è rifiutato, l’assicurato può adire il Tribunale.[^17]
 
-###### Art. 3a[^19] Trasferimento del capitale di previdenza a un istituto di previdenza o ad altre forme riconosciute di previdenza
+###### Art. 3a[^18] Trasferimento del capitale di previdenza a un istituto di previdenza o ad altre forme riconosciute di previdenza
 
 <sup>1</sup>
 
@@ -107,15 +107,15 @@ L’intestatario della previdenza può sciogliere il rapporto di previdenza, se:
 
 <sup>2</sup> Può trasferire parzialmente il suo capitale di previdenza soltanto se lo utilizza per il riscatto integrale di lacune presso un istituto di previdenza esente da imposte.
 
-<sup>3</sup> Il trasferimento del capitale di previdenza e il riscatto sono ammessi fino all’età ordinaria di pensionamento secondo l’articolo 21 capoverso 1 LAVS[^20]. Se l’intestatario della previdenza dimostra che continua a esercitare un’attività lucrativa, può procedere a un tale trasferimento o riscatto al massimo fino a cinque anni dopo l’età di pensionamento.
+<sup>3</sup> Il trasferimento del capitale di previdenza e il riscatto sono ammessi fino al raggiungimento dell’età di riferimento. Se l’intestatario della previdenza dimostra che continua a esercitare un’attività lucrativa, tale trasferimento o riscatto può essere effettuato al massimo fino a cinque anni dopo il raggiungimento dell’età di riferimento.[^19]
 
-<sup>4</sup> Tuttavia, un tale trasferimento o riscatto non è più possibile, se una polizza assicurativa diventa esigibile nei cinque anni precedenti l’età ordinaria di pensionamento.
+<sup>4</sup> Tuttavia, un tale trasferimento o riscatto non è più possibile, se una polizza assicurativa diventa esigibile nei cinque anni precedenti il raggiungimento dell’età di riferimento.[^20]
 
 ###### Art. 4 Cessione, costituzione in pegno, compensazione
 
 <sup>1</sup> Per la cessione, la costituzione in pegno e la compensazione di diritti alle prestazioni si applica per analogia l’articolo 39 LPP.[^21]
 
-<sup>2</sup> Per la costituzione in pegno del capitale o delle prestazioni di previdenza per la proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30*b* LPP[^22] o l’articolo 331*d*del Codice delle obbligazioni[^23] e gli articoli 8–10 dell’ordinanza del 3 ottobre 1994[^24] sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale.[^25]
+<sup>2</sup> Per la costituzione in pegno del capitale o delle prestazioni di previdenza per la proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30*b*LPP[^22] o l’articolo 331*d*del Codice delle obbligazioni[^23] e gli articoli 8–10 dell’ordinanza del 3 ottobre 1994[^24] sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale.[^25]
 
 <sup>3</sup> In caso di scioglimento del regime matrimoniale per cause diverse dal decesso, tutti o parte dei diritti alle prestazioni di vecchiaia possono essere ceduti dall’intestatario della previdenza al coniuge o essere assegnati a quest’ultimo dal giudice. Fatto salvo l’articolo 3, l’istituto dell’intestatario della previdenza deve versare l’importo da trasferire all’istituto indicato dal coniuge o ad un istituto di previdenza ai sensi dell’articolo 1 capoverso 1.[^26]
 
@@ -146,9 +146,9 @@ I salariati e gli indipendenti possono dedurre dal loro reddito, per quanto rigu
 
 <sup>2</sup> I coniugi o i partner registrati possono pretendere queste deduzioni, ciascuno per conto proprio, se ambedue esercitano un’attività lucrativa e pagano i contributi a una forma riconosciuta di previdenza.[^32]
 
-<sup>3</sup> I contributi a forme riconosciute di previdenza possono essere versati al più tardi fino a cinque anni dopo il raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 LAVS[^33]).[^34]
+<sup>3</sup> I contributi a forme riconosciute di previdenza possono essere versati al più tardi fino a cinque anni dopo il raggiungimento dell’età di riferimento.[^33]
 
-<sup>4</sup> Nell’anno in cui termina l’attività lucrativa può essere versato l’intero contributo.[^35]
+<sup>4</sup> Nell’anno in cui termina l’attività lucrativa può essere versato l’intero contributo.[^34]
 
 ###### Art. 8 Obbligo d’attestazione
 
@@ -162,11 +162,11 @@ Gli istituti d’assicurazione e le fondazioni bancarie devono rilasciare agli i
 
 <sup>2</sup> L’articolo 6 entra retroattivamente in vigore il 1° gennaio 1985.
 
-# Disposizione finale della modifica del 21 febbraio 2001[^36]
+# Disposizione finale della modifica del 21 febbraio 2001[^35]
 
-Alle beneficiarie delle classi d’età 1944, 1945 e 1946 possono essere versate prestazioni di vecchiaia al più presto sei anni prima del raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 LAVS[^37]).
+Alle beneficiarie delle classi d’età 1944, 1945 e 1946 possono essere versate prestazioni di vecchiaia al più presto sei anni prima del raggiungimento dell’età ordinaria della rendita AVS (art. 21 cpv. 1 LAVS[^36]).
 
-# Disposizione finale della modifica del 19 settembre 2008[^38]
+# Disposizione finale della modifica del 19 settembre 2008[^37]
 
 L’investimento dei fondi della convenzione di previdenza vincolata dev’essere adeguato alla presente modifica entro il 1° gennaio 2011.
 
@@ -178,18 +178,18 @@ L’investimento dei fondi della convenzione di previdenza vincolata dev’esser
 [^6]: Nuovo testo giusta l’all. n. 2 dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
 [^7]: Introdotto dall’all. n. 2 dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
 [^8]: Introdotto dal n. I 3 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
-[^9]: RS 831.10
-[^10]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5177).
-[^11]: Abrogata dal n. I 3 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, con effetto dal 1° gen. 2021 (RU 2020 3755).
-[^12]: Nuovo testo giusta l’art. 22 n. 2 dell’O del 3 ott. 1994 sul libero passaggio, in vigore dal 1° gen. 1995 (RU 1994 2399).
-[^13]: RS 831.42
-[^14]: Introdotto dal n. I dell’O del 18 set. 1989 (RU 1989 1903). Nuovo testo giusta l’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2379).
-[^15]: Introdotto dall’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2379).
-[^16]: RS 831.411
-[^17]: Introdotto dall’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2379).
-[^18]: Introdotto dal n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^19]: Introdotto dal n. I 3 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° gen. 2021 (RU 2020 3755).
-[^20]: RS 831.10
+[^9]: Nuovo testo giusta l’all. n. 8 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^10]: Abrogata dal n. I 3 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, con effetto dal 1° gen. 2021 (RU 2020 3755).
+[^11]: Nuovo testo giusta l’art. 22 n. 2 dell’O del 3 ott. 1994 sul libero passaggio, in vigore dal 1° gen. 1995 (RU 1994 2399).
+[^12]: RS 831.42
+[^13]: Introdotto dal n. I dell’O del 18 set. 1989 (RU 1989 1903). Nuovo testo giusta l’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2379).
+[^14]: Introdotto dall’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2379).
+[^15]: RS 831.411
+[^16]: Introdotto dall’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2379).
+[^17]: Introdotto dal n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^18]: Introdotto dal n. I 3 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° gen. 2021 (RU 2020 3755).
+[^19]: Nuovo testo giusta l’all. n. 8 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^20]: Nuovo testo giusta l’all. n. 8 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^21]: Nuovo testo giusta l’art. 20 dell’O del 3 ott. 1994 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2379).
 [^22]: RS 831.40
 [^23]: RS 220
@@ -202,9 +202,8 @@ L’investimento dei fondi della convenzione di previdenza vincolata dev’esser
 [^30]: RS 952.0
 [^31]: RS 831.441.1
 [^32]: Nuovo testo giusta il n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^33]: RS 831.10
+[^33]: Introdotto dal n. I dell’O del 21 feb. 2001 (RU 2001 1068). Nuovo testo giusta l’all. n. 8 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^34]: Introdotto dal n. I dell’O del 21 feb. 2001 (RU 2001 1068). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5177).
-[^35]: Introdotto dal n. I dell’O del 21 feb. 2001 (RU 2001 1068). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5177).
-[^36]: RU 2001 1068
-[^37]: RS 831.10
-[^38]: RU 2008 4651
+[^35]: RU 2001 1068
+[^36]: RS 831.10
+[^37]: RU 2008 4651
