@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218971/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über den Grossen Rat (Grossratsgesetz, GRG)
-vom 04.06.2013 (Stand 01.06.2022)
+vom 04.06.2013 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 74 bis 83 der Kantonsverfassung 1) und gestützt auf
@@ -40,19 +40,17 @@ a
 die Rechte und Pflichten der Mitglieder des Grossen Rates (Ratsmitglieder),
 b
 die Organisation und die Aufgaben des Grossen Rates,
-c
-die Beziehungen zwischen dem Grossen Rat und dem Regierungsrat sowie zwischen dem Grossen Rat und den obersten Gerichtsbehörden, der
-Generalstaatsanwaltschaft und der Justizleitung,
+c * die Beziehungen zwischen dem Grossen Rat und dem Regierungsrat sowie zwischen dem Grossen Rat und den obersten Gerichtsbehörden, der
+Generalstaatsanwaltschaft und der Justizverwaltungsleitung,
 d
 das Verfahren im Grossen Rat.
 2
 Es schafft die Rahmenbedingungen für einen effizienten Ratsbetrieb.
 
-1)
-
 BSG 101.1
 * Änderungstabellen am Schluss des Erlasses
 13-86
+1)
 
 151.21
 
@@ -67,14 +65,14 @@ näheren Ausführung der Bestimmungen dieses Gesetzes.
 1.4 Aufsicht
 Art. 4
 1
-Der Grosse Rat übt die Oberaufsicht über den Regierungsrat, die Geschäftsführung der obersten Gerichte, der Generalstaatsanwaltschaft und der Justizleitung sowie über die Verwaltung und die anderen Träger öffentlicher Aufga ben aus.
+Der Grosse Rat übt die Oberaufsicht über den Regierungsrat, die Geschäftsführung der obersten Gerichte, der Generalstaatsanwaltschaft und der Justizverwaltungsleitung sowie über die Verwaltung und die anderen Träger öffentlicher Aufgaben aus. *
 2
 
 Die Oberaufsicht bezweckt die politische Kontrolle der Staatstätigkeit durch
 den Grossen Rat.
+Sie erstreckt sich auf sämtliche Handlungen und Unterlassungen der zu beaufsichtigenden Organe.
 3
 
-Sie erstreckt sich auf sämtliche Handlungen und Unterlassungen der zu beaufsichtigenden Organe.
 4
 
 Sie respektiert den Grundsatz der Gewaltenteilung und umfasst insbesondere
@@ -86,11 +84,10 @@ Art. 5
 Die Amtsperiode des Grossen Rates (Legislatur) dauert vom 1. Juni des
 Jahres der ordentlichen Gesamterneuerungswahlen bis am 31. Mai des vierten
 darauffolgenden Jahres.
-2
-
 Das Amtsjahr beginnt mit der Konstituierung des Grossen Rates. Bis dahin
 bleiben der Grosse Rat der ablaufenden Amtsperiode und seine Organe im
 Amt.
+2
 
 1.6 Konstituierung
 Art. 6
@@ -102,10 +99,10 @@ Der Grosse Rat versammelt sich auf Einladung seines Büros zur konstituierenden 
 
 151.21
 
-2
-
 Bei einer ordentlichen Gesamterneuerung konstituiert sich der Grosse Rat zu
 Beginn der Legislatur, bei einer ausserordentlichen Gesamterneuerung spätestens sechs Wochen nach dem Wahltag.
+2
+
 3
 
 Die Alterspräsidentin oder der Alterspräsident eröffnet und leitet die Sitzung
@@ -115,9 +112,9 @@ Feststellung des Wahlergebnisses
 1
 Ratsmitglieder können das Amt nur antreten, wenn ihre Wahl unangefochten
 geblieben oder von einem Gericht für gültig erklärt worden ist.
+Der Grosse Rat stellt, gestützt auf den Bericht des Regierungsrates zur Gesamterneuerung, das Ergebnis der Grossratswahlen amtlich fest.
 2
 
-Der Grosse Rat stellt, gestützt auf den Bericht des Regierungsrates zur Gesamterneuerung, das Ergebnis der Grossratswahlen amtlich fest.
 Art. 8
 Vereidigung
 1
@@ -145,12 +142,11 @@ die Mitarbeiterinnen und Mitarbeiter der Finanzkontrolle.
 Art. 10
 1
 Der Grosse Rat versammelt sich periodisch zu ordentlichen Sessionen.
-2
-
 Die Grossratspräsidentin oder der Grossratspräsident, das Büro des Grossen
 Rates, 40 Ratsmitglieder oder der Regierungsrat können die Einberufung des
 Grossen Rates zu einer zusätzlichen Session verlangen, wenn die ordentlichen
 Sessionen für die Bewältigung der Geschäftslast nicht ausreichen oder besondere Ereignisse oder Entwicklungen dies erfordern.
+2
 
 151.21
 
@@ -168,9 +164,9 @@ oder aus Gründen des Persönlichkeitsschutzes mit Zweidrittelsmehrheit der
 Stimmenden die geheime Beratung eines Ratsgeschäfts beschliessen. Bereits
 die Beratung über einen entsprechenden Antrag erfolgt unter Ausschluss der
 Öffentlichkeit.
+Nicht anonymisierte Straferlassgesuche werden aus Gründen des Persönlichkeitsschutzes geheim beraten.
 3
 
-Nicht anonymisierte Straferlassgesuche werden aus Gründen des Persönlichkeitsschutzes geheim beraten.
 Art. 12
 Sitzungen der Ratsorgane
 1
@@ -185,10 +181,10 @@ Art. 13
 1
 Der Grosse Rat und seine Organe informieren über ihre Tätigkeit, soweit nicht
 überwiegende öffentliche oder private Interessen entgegenstehen.
-2
-
 Das Tagblatt des Grossen Rates informiert über die Beratungen im Grossen
 Rat.
+2
+
 3
 
 Die Beratungen können elektronisch übertragen werden.
@@ -259,9 +255,8 @@ Bei Behandlung von Erlassen und allgemein verbindlichen Beschlüssen besteht kei
 3
 
 Die Ausstandspflicht gilt für die Vorbereitung, Beratung und Beschlussfassung im Grossen Rat und in seinen Organen.
-4
-
 Im Zweifelsfall entscheidet der Grosse Rat oder das entsprechende Ratsorgan.
+4
 
 1)
 
@@ -271,9 +266,9 @@ BSG 155.21
 
 6
 
+Das betroffene Mitglied hat den Sitzungssaal vor der Beratung und Beschlussfassung zu verlassen.
 5
 
-Das betroffene Mitglied hat den Sitzungssaal vor der Beratung und Beschlussfassung zu verlassen.
 Art. 18
 Immunität
 1
@@ -336,9 +331,9 @@ die Vorbereitung und Leitung der Beratungen im Grossen Rat,
 die Vertretung des Grossen Rates nach innen und nach aussen.
 2
 Sie oder er wird durch eine der Vizepräsidentinnen oder durch einen der Vizepräsidenten vertreten.
+Sind im Grossen Rat alle drei Mitglieder des Präsidiums verhindert, übernimmt das amtsälteste anwesende Ratsmitglied die Leitung.
 3
 
-Sind im Grossen Rat alle drei Mitglieder des Präsidiums verhindert, übernimmt das amtsälteste anwesende Ratsmitglied die Leitung.
 Art. 22
 Aufgaben des Präsidiums des Grossen Rates
 1
@@ -351,18 +346,18 @@ Sie stehen der Grossratspräsidentin oder dem Grossratspräsidenten insbesondere
 Art. 23
 1
 Das Büro des Grossen Rates ist das politische und strategische Leitungsund Koordinationsorgan.
-2
-
 Es besteht aus dem Präsidium des Grossen Rates sowie den Präsidentinnen
 oder Präsidenten der ständigen Kommissionen, der Deputation und der Fraktionen.
+2
+
 3
 
 Es verfügt über eine Geschäftsleitung. Diese ist zuständig für die operativen,
 die organisatorischen und die dringenden Leitungs- und Koordinationsaufgaben.
-4
-
 Die Generalsekretärin oder der Generalsekretär des Grossen Rates und die
 Staatsschreiberin oder der Staatsschreiber nehmen in der Regel an den Sitzungen des Büros und seiner Geschäftsleitung mit beratender Stimme teil.
+4
+
 5
 
 Das Büro kann für seine Sitzungen eine Vertretung des Regierungsrates und
@@ -380,9 +375,8 @@ Dauer der Legislatur. Die Wiederwahl ist zulässig.
 2
 
 Der Grosse Rat kann nötigenfalls weitere Stimmenzählerinnen und Stimmenzähler wählen.
-3
-
 Die Stimmenzählerinnen und Stimmenzähler übernehmen insbesondere Aufgaben bei den durch den Grossen Rat vorzunehmenden Wahlen und Abstimmungen.
+3
 
 3.5 Kommissionen
 Art. 25
@@ -398,10 +392,10 @@ Der Grosse Rat kennt ständige und besondere Kommissionen.
 
 Ständige Kommissionen sind die Aufsichtskommissionen, die Kommission für
 Staatspolitik und Aussenbeziehungen sowie die Sachbereichskommissionen.
-3
-
 Die ständigen Kommissionen nehmen während der ganzen Legislatur die
 Aufgaben aus ihrem Zuständigkeitsbereich nach Massgabe der Grossratsgesetzgebung wahr.
+3
+
 4
 
 Besondere Kommissionen nehmen die ihnen vom Grossen Rat zugewiesenen Aufgaben wahr.
@@ -411,10 +405,10 @@ Rechte
 Die Kommissionen können dem Grossen Rat parlamentarische Vorstösse,
 parlamentarische Initiativen, Anträge zu einem Geschäft, Planungserklärungen,
 Berichte und weitere Beratungsgegenstände unterbreiten.
-2
-
 Sie verfügen über die durch dieses Gesetz bezeichneten Informationsrechte
 und Untersuchungsbefugnisse.
+2
+
 3
 
 Sie können Ausschüsse bilden. Diese erstatten der Kommission Bericht und
@@ -445,17 +439,17 @@ der besonderen Kommissionen.
 
 Kommissionen können erweitert werden, wenn es die Gesetzgebung vorsieht,
 wenn es um die Prüfung eines Ratsgeschäfts von erheblicher politischer Tragweite geht oder wenn eine Ausnahmesituation vorliegt.
+Die Zusammensetzung der Kommissionen und die Zuteilung der Kommissionspräsidien richten sich nach der Stärke der Fraktionen im Grossen Rat.
 3
 
-Die Zusammensetzung der Kommissionen und die Zuteilung der Kommissionspräsidien richten sich nach der Stärke der Fraktionen im Grossen Rat.
 4
 
 Für die Vorbereitung von Wahlgeschäften wird die zuständige Kommission
 um je ein Mitglied derjenigen Fraktionen erweitert, die nicht schon in der Kommission vertreten sind.
-5
-
 Der Grosse Rat wählt für die Kommission für Staatspolitik und Aussenbeziehungen sowie für die Sachbereichskommissionen je zwei Ersatzmitglieder pro
 Fraktion bzw. bei Fraktionen mit nur einem Kommissionsmitglied je ein Ersatzmitglied, die im Verhinderungsfall die Stellvertretung übernehmen.
+5
+
 6
 
 In den besonderen Kommissionen kann sich ein Mitglied durch ein Ratsmitglied der gleichen Fraktion vertreten lassen.
@@ -465,25 +459,24 @@ Koordination und Mitwirkung zwischen den Kommissionen
 Die Kommissionen stimmen ihre Tätigkeiten aufeinander ab. Sie können
 gemeinsame Ausschüsse einsetzen, gemeinsame Sitzungen abhalten oder
 mittels Vereinbarungen die genauen Zuständigkeiten festlegen.
+Eine Kommission kann einer anderen beantragen, eine bestimmte Frage näher zu prüfen oder ein Geschäft zu übernehmen.
 2
 
-Eine Kommission kann einer anderen beantragen, eine bestimmte Frage näher zu prüfen oder ein Geschäft zu übernehmen.
 3
 
 Aufsichtskommissionen können Geschäfte einer Sachbereichskommission
 oder einer besonderen Kommission an sich ziehen.
-4
-
 Eine Kommission kann einer anderen Kommission eine Stellungnahme zu einem Geschäft abgeben. Die Stellungnahme erfolgt mündlich im Rahmen einer
 Anhörung oder schriftlich als Mitbericht.
+4
 
 151.21
 
 10
 
+Aufsichtskommissionen können überdies dem Grossen Rat zu Geschäften einer anderen Aufsichtskommission Antrag stellen, wenn sich das Geschäft erheblich auf ihre eigene Tätigkeit auswirkt und keine Einigung erzielt worden ist.
 5
 
-Aufsichtskommissionen können überdies dem Grossen Rat zu Geschäften einer anderen Aufsichtskommission Antrag stellen, wenn sich das Geschäft erheblich auf ihre eigene Tätigkeit auswirkt und keine Einigung erzielt worden ist.
 6
 
 Bei Differenzen entscheidet in den Fällen von Absatz 1 bis 3 das Büro und im
@@ -494,11 +487,11 @@ Art. 31
 1
 Die Deputation setzt sich aus den Ratsmitgliedern aus dem Berner Jura und
 aus den französischsprachigen Ratsmitgliedern aus dem Wahlkreis Biel-Seeland zusammen.
-2
-
 Sie vertritt im Grossen Rat die Anliegen der Bevölkerung des Berner Juras
 und der französischsprachigen Bevölkerung des Wahlkreises Biel-Seeland in
 Angelegenheiten, die diese besonders betreffen.
+2
+
 3
 
 Sie hat das Recht, bei Beschlüssen des Grossen Rates, die den Berner Jura
@@ -511,9 +504,9 @@ Zusammensetzung
 1
 Fünf oder mehr Mitglieder des Grossen Rates können sich zu einer Fraktion
 zusammenschliessen.
+Ein Mitglied des Grossen Rates kann nicht mehr als einer Fraktion angehören.
 2
 
-Ein Mitglied des Grossen Rates kann nicht mehr als einer Fraktion angehören.
 3
 
 Ratsmitglieder der gleichen Partei können nicht verschiedenen Fraktionen
@@ -543,10 +536,10 @@ Ratsmitglieder
 Wird die Informationsanfrage eines Ratsmitglieds abgelehnt, kann es das
 Büro des Grossen Rates anrufen, das nach Anhören des Ratsmitglieds und
 des Regierungsrates über die Auskunftserteilung entscheidet.
-2
-
 Die Informationsanfrage kann nicht mit dem Hinweis abgelehnt werden, die
 Anfrage verursache bei der Behörde einen unverhältnismässigen Aufwand.
+2
+
 3
 
 Die Informationsrechte erstrecken sich nicht auf Tatsachen, die dem Amtsgeheimnis unterliegen.
@@ -576,10 +569,10 @@ Vom Einsichtsrecht ausgenommen sind Mitberichte.
 
 12
 
-3
-
 Reichen die Informationsrechte einer Kommission zur Wahrnehmung ihrer
 Aufgaben nicht aus, kann sie einer Aufsichtskommission beantragen, eine konkrete Frage abzuklären.
+3
+
 Art. 37
 Aufsichtskommissionen
 1
@@ -612,9 +605,8 @@ Verfahren bei den Aufsichtskommissionen
 1
 Die Aufsichtskommissionen und die von ihnen beauftragten Ausschüsse orientieren den Regierungsrat rechtzeitig über eine Massnahme nach Artikel 37
 Absatz 1.
-2
-
 Sie hören den Regierungsrat auf sein Verlangen hin vor einer Aktenherausgabe oder einer Auskunftserteilung durch Personen im Dienste des Kantons an.
+2
 
 1)
 
@@ -624,11 +616,11 @@ SR 272
 
 151.21
 
-3
-
 Der Regierungsrat kann einer Kommission anstelle der Akteneinsicht oder herausgabe einen besonderen Bericht anbieten, wenn dies zur Wahrung des
 Amtsgeheimnisses unerlässlich erscheint. Die Kommission entscheidet, ob ein
 Bericht erstellt werden soll und innert welcher Frist. Geht der Bericht nicht innert dieser Frist ein, muss der Kommission unverzüglich der volle Informationszugang gewährt werden.
+3
+
 Art. 39
 Informationsrechte im Bereich Finanzen
 1
@@ -643,9 +635,8 @@ Art. 40
 Informationsrechte im Bereich Gerichtsbehörden und Staatsanwaltschaft
 1
 Der Unabhängigkeit der kantonalen Gerichtsbehörden und der Staatsanwaltschaft ist besonders Rechnung zu tragen.
+Informationsanfragen laufen grundsätzlich über die Justizverwaltungsleitung. *
 2
-
-Informationsanfragen laufen grundsätzlich über die Justizleitung.
 
 3
 
@@ -700,11 +691,10 @@ Art. 44
 Entbindung
 1
 Zuständig für die Entbindung vom Amtsgeheimnis gegenüber Ratsorganen ist
-der Regierungsrat oder die Justizleitung.
-2
-
+der Regierungsrat oder die Justizverwaltungsleitung. *
 Aufsichtskommissionen gegenüber kann das Amtsgeheimnis nicht geltend
 gemacht werden.
+2
 
 4.3 Auskunftspflicht
 Art. 45
@@ -717,9 +707,9 @@ sind. Die Art der Beziehung zum Kanton ist nicht massgebend.
 
 Personen im Dienste des Kantons sind im Rahmen von Artikel 36 und 37 verpflichtet, auf Anfrage hin vollständig und wahrheitsgemäss Auskunft zu erteilen
 sowie alle zweckdienlichen Akten zu nennen. Das Recht zur Zeugnisverweigerung nach Artikel 160 ff. ZPO ist sinngemäss anwendbar.
+Den betroffenen Personen darf aufgrund der wahrheitsgemässen Äusserungen gegenüber einer Kommission keinerlei Nachteil erwachsen.
 3
 
-Den betroffenen Personen darf aufgrund der wahrheitsgemässen Äusserungen gegenüber einer Kommission keinerlei Nachteil erwachsen.
 1)
 
 BSG 153.01
@@ -751,43 +741,44 @@ Richtlinien der Regierungspolitik.
 
 Diese bilden die Grundlagen für die Ausarbeitung weiterer Berichte und Planungen des Regierungsrates.
 Art. 48
-Voranschlag
+Budget *
 1
-Der Grosse Rat beschliesst jährlich den Voranschlag, welcher der kurzfristigen Steuerung von Finanzen und Leistungen dient.
+Der Grosse Rat beschliesst jährlich das Budget, welches der kurzfristigen
+Steuerung von Finanzen und Leistungen dient. *
 2
 
-Er berät den Voranschlag spätestens im November des vorangehenden
-Jahres.
+Er berät das Budget spätestens im November des vorangehenden Jahres. *
+
 3
 
-Die mit der Vorberatung beauftragten Kommissionen erhalten den Voranschlag spätestens zweieinhalb Monate und der Grosse Rat spätestens einen
-Monat vor Beginn der Session.
+Die mit der Vorberatung beauftragten Kommissionen erhalten das Budget
+spätestens zweieinhalb Monate und der Grosse Rat spätestens einen Monat
+vor Beginn der Session. *
+Das Budget ist ein Bericht. Die Finanzseite des Budgets gilt als Beschlussantrag des Regierungsrates oder der Justizverwaltungsleitung. *
 4
 
-Der Voranschlag ist ein Bericht. Die Finanzseite des Voranschlags gilt als Beschlussantrag des Regierungsrates oder der Justizleitung.
 Art. 49
 Aufgaben- und Finanzplan
 1
-Der Regierungsrat und die Justizleitung unterbreiten dem Grossen Rat jährlich den auf vier Jahre ausgerichteten Aufgaben- und Finanzplan einschliesslich der Investitionsplanung, welcher der mittelfristigen Steuerung von Finanzen
-und Leistungen dient.
+Der Regierungsrat und die Justizverwaltungsleitung unterbreiten dem
+Grossen Rat jährlich den auf vier Jahre ausgerichteten Aufgaben- und Finanzplan einschliesslich der Investitionsplanung, welcher der mittelfristigen Steuerung von Finanzen und Leistungen dient. *
 2
 
 Der Aufgaben- und Finanzplan verknüpft im Sinne einer Gesamtschau Aufgaben und Finanzen und wird als rollende Planung jährlich überarbeitet.
-3
-
 Er wird den mit der Vorberatung beauftragten Kommissionen und dem
-Grossen Rat gleichzeitig mit dem Voranschlag unterbreitet.
+Grossen Rat gleichzeitig mit dem Budget unterbreitet. *
+3
 
 151.21
 
 16
 
-4
-
 Er wird dem Grossen Rat zur Genehmigung unterbreitet. Nicht genehmigte
 Teile des Aufgaben- und Finanzplans gehen mit Auflagen des Grossen Rates
 an den Regierungsrat zurück, welcher den Aufgaben- und Finanzplan dem
 Grossen Rat innert vier Monaten erneut zur Genehmigung unterbreitet.
+4
+
 Art. 50
 Geschäftsbericht
 1
@@ -824,15 +815,15 @@ unterbreitet.
 
 Die Kenntnisnahme oder Genehmigung kann ganz oder teilweise erfolgen.
 
+Der Grosse Rat kann eine Planung oder einen Bericht ganz oder teilweise zurückweisen.
 3
 
-Der Grosse Rat kann eine Planung oder einen Bericht ganz oder teilweise zurückweisen.
 4
 
 Die Kenntnisnahme oder Genehmigung kann mit Planungserklärungen ergänzt werden.
+Bei einer Rückweisung oder Nichtgenehmigung einer Planung oder eines Berichts geht das Geschäft mit Auflagen des Grossen Rates an den Regierungsrat zurück.
 5
 
-Bei einer Rückweisung oder Nichtgenehmigung einer Planung oder eines Berichts geht das Geschäft mit Auflagen des Grossen Rates an den Regierungsrat zurück.
 Art. 53
 Planungserklärungen
 1
@@ -846,16 +837,16 @@ Der Grosse Rat kann beantragte Planungserklärungen ändern.
 
 151.21
 
+Planungserklärungen des Grossen Rates sind am Anfang der entsprechenden Planung oder des entsprechenden Berichts aufzuführen.
 3
 
-Planungserklärungen des Grossen Rates sind am Anfang der entsprechenden Planung oder des entsprechenden Berichts aufzuführen.
 4
 
 Sie sind für den Regierungsrat politisch verbindlich. Erfüllt der Regierungsrat
 eine Planungserklärung nicht, hat er dies dem Grossen Rat gegenüber zu begründen.
+Der Regierungsrat informiert im Geschäftsbericht über den Stand der Umsetzung der Planungserklärungen.
 5
 
-Der Regierungsrat informiert im Geschäftsbericht über den Stand der Umsetzung der Planungserklärungen.
 Art. 54
 
 Geschäftsverkehr der Kommissionen mit den Direktionen und der
@@ -885,17 +876,16 @@ Aussenbeziehungen
 Der Regierungsrat informiert die für die Aussenbeziehungen zuständigen
 Kommissionen frühzeitig, laufend und umfassend über wichtige Entwicklungen
 im Bereich der Aussenbeziehungen.
-2
-
 Er konsultiert die zuständigen Kommissionen rechtzeitig zu wichtigen Geschäften aus dem Bereich der Aussenbeziehungen und informiert über den
 Stand dieser Vorhaben.
+2
+
 3
 
 Er konsultiert die zuständigen Kommissionen insbesondere bezüglich interkantonaler und internationaler Verträge und informiert sie über den Fortgang
 der Verhandlungen sowie den Stand der Realisierung dieser Verträge.
-4
-
 Die Kommissionen stehen dem Regierungsrat während Vertragsverhandlungen beratend zur Seite und können Vorschläge zum Inhalt unterbreiten.
+4
 
 151.21
 
@@ -912,10 +902,10 @@ Er vertritt den Grossen Rat im Beschwerdeverfahren, sofern der Grosse Rat
 oder das Büro des Grossen Rates keine abweichende Anordnung trifft. In Fällen, in denen ein angefochtener Grossratsbeschluss nicht dem ursprünglichen
 Antrag des Regierungsrates an den Grossen Rat entspricht, vertritt das Büro
 des Grossen Rates den Kanton im Beschwerdeverfahren.
-3
-
 Der Regierungsrat informiert den Grossen Rat über seine Eingaben an die
 Beschwerdeinstanz.
+3
+
 Art. 58
 Vertretung des Regierungsrates im Grossen Rat
 1
@@ -936,13 +926,11 @@ Kanton betreffen, eine Erklärung abgeben oder eine Aussprache verlangen.
 Dem Regierungsrat steht das gleiche Recht zu.
 
 5.2 Geschäftsverkehr mit den obersten Gerichten, der
-Generalstaatsanwaltschaft und der Justizleitung
+Generalstaatsanwaltschaft und der Justizverwaltungsleitung *
 Art. 60
 1
 Für den Verkehr zwischen dem Grossen Rat und den obersten Gerichten, der
-Generalstaatsanwaltschaft und der Justizleitung gelten die Bestimmungen des
-Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und
-der Staatsanwaltschaft (GSOG)1) ergänzend.
+Generalstaatsanwaltschaft und der Justizverwaltungsleitung gelten die Bestimmungen des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG) 1) ergänzend. *
 
 1)
 
@@ -975,11 +963,10 @@ b
 
 in der Regel an den Regierungsrat,
 an das Büro des Grossen Rates, wenn sie sich auf ein ratseigenes Geschäft beziehen,
-c
-an die Justizleitung, wenn sie sich auf die Geschäftsführung oder Finanzhaushaltsführung der Gerichtsbehörden oder der Staatsanwaltschaft beziehen, wobei Motionen, ausser Finanzmotionen, ausgeschlossen sind.
+c * an die Justizverwaltungsleitung, wenn sie sich auf die Geschäftsführung
+oder Finanzhaushaltsführung der Gerichtsbehörden oder der Staatsanwaltschaft beziehen, wobei nur Finanzmotionen, Interpellationen und Anfragen zulässig sind.
 3
-Bei Vorstössen an das Büro des Grossen Rates und an die Justizleitung gelten die nachfolgenden Bestimmungen sowie die Ausführungsvorschriften in der
-Geschäftsordnung des Grossen Rates sinngemäss.
+Bei Vorstössen an das Büro des Grossen Rates und an die Justizverwaltungsleitung gelten die nachfolgenden Bestimmungen sowie die Ausführungsvorschriften in der Geschäftsordnung des Grossen Rates sinngemäss. *
 
 6.2 Parlamentarische Initiative
 Art. 62
@@ -996,42 +983,40 @@ Motion
 1
 Die Motion beauftragt den Regierungsrat, einen Erlass oder einen Beschluss
 auszuarbeiten, eine Massnahme zu ergreifen oder einen Bericht vorzulegen.
-2
-
 Soweit der Grosse Rat zu entscheiden hat, kommt der Motion der Charakter
 einer Weisung zu.
+2
 
 151.21
 
 20
 
+Soweit der Regierungsrat abschliessend zu entscheiden hat, kommt der Motion der Charakter einer Richtlinie zu.
 3
 
-Soweit der Regierungsrat abschliessend zu entscheiden hat, kommt der Motion der Charakter einer Richtlinie zu.
 Art. 64
 Finanzmotion
 1
-Die Finanzmotion beauftragt den Regierungsrat oder die Justizleitung, eine finanzseitig geforderte Massnahme im nächsten Voranschlag oder im nächsten
-Aufgaben- und Finanzplan zu ergreifen.
+Die Finanzmotion beauftragt den Regierungsrat oder die Justizverwaltungsleitung, eine finanzseitig geforderte Massnahme im nächsten Budget oder im
+nächsten Aufgaben- und Finanzplan zu ergreifen. *
 2
 
-Beschliesst der Grosse Rat eine Finanzmotion zum Aufgaben- und Finanzplan, haben Regierungsrat oder Justizleitung mit dem folgenden Aufgabenund Finanzplan zu berichten, wie sie die Motion umgesetzt haben. Weichen sie
-davon ab, haben sie dies in diesem folgenden Aufgaben- und Finanzplan einlässlich zu begründen.
+Beschliesst der Grosse Rat eine Finanzmotion zum Aufgaben- und Finanzplan, haben Regierungsrat oder Justizverwaltungsleitung mit dem folgenden
+Aufgaben- und Finanzplan zu berichten, wie sie die Motion umgesetzt haben.
+Weichen sie davon ab, haben sie dies in diesem folgenden Aufgaben- und Finanzplan einlässlich zu begründen. *
 Art. 65
 Postulat
 1
-Das Postulat beauftragt den Regierungsrat oder die Justizleitung abzuklären,
-Bericht zu erstatten und Antrag zu stellen, ob ein Erlass oder ein Beschluss
-ausgearbeitet, eine Massnahme ergriffen oder ein Bericht vorgelegt werden
-soll.
+Das Postulat beauftragt den Regierungsrat abzuklären, Bericht zu erstatten
+und Antrag zu stellen, ob ein Erlass oder ein Beschluss ausgearbeitet, eine
+Massnahme ergriffen oder ein Bericht vorgelegt werden soll. *
 Art. 66
 Interpellation und Anfrage
 1
 Die Interpellation und die Anfrage verlangen vom Regierungsrat oder von der
-Justizleitung Auskunft über Angelegenheiten des Kantons.
-2
-
+Justizverwaltungsleitung Auskunft über Angelegenheiten des Kantons. *
 Anfragen sind knapp zu halten und knapp und innert kurzer Frist zu beantworten.
+2
 
 6.4 Verfahren bei parlamentarischer Initiative und parlamentarischen
 Vorstössen
@@ -1039,11 +1024,10 @@ Art. 67
 Verfahren bei parlamentarischer Initiative
 1
 Eine parlamentarische Initiative wird durch eine Kommission vorberaten.
-2
-
 Unterstützt der Grosse Rat eine parlamentarische Initiative vorläufig, stellt die
 zuständige Kommission dem Grossen Rat in der Regel spätestens zwei Jahre
 nach deren Einreichung Antrag. Der Grosse Rat kann die Frist in Ausnahmefällen um zwei Jahre verlängern.
+2
 
 21
 
@@ -1081,10 +1065,10 @@ das Anliegen nicht Gegenstand eines Vorstosses sein kann.
 Motionen, mit Ausnahme von Finanzmotionen, und parlamentarische Initiativen werden vom Büro des Grossen Rates nach Konsultation des Regierungsrates zurückgewiesen, wenn das betreffende Anliegen innert eines Jahres als
 Antrag zu einem beim Grossen Rat anhängig gemachten Geschäft eingebracht
 werden kann. Sie sind nachträglich zuzulassen, wenn das entsprechende Geschäft dem Grossen Rat nicht fristgerecht unterbreitet wird.
-3
-
 Die Urheberinnen und Urheber von parlamentarischen Vorstössen oder parlamentarischen Initiativen können gegen eine Rückweisung durch das Büro den
 Grossen Rat anrufen.
+3
+
 Art. 70
 
 Behandlung angenommener Vorstösse und Abschreibung parlamentarischer Vorstösse und parlamentarischer Initiativen
@@ -1095,21 +1079,19 @@ den Auftrag innert zweier Jahre. Der Grosse Rat kann die Frist in Ausnahmefälle
 
 Der Regierungsrat informiert den Grossen Rat jährlich schriftlich über den
 Stand der Bearbeitung der parlamentarischen Vorstösse und des Vollzugs.
-3
-
 Der Grosse Rat befindet über die Abschreibung parlamentarischer Vorstösse
 und parlamentarischer Initiativen.
+3
 
 151.21
 
 22
 
-4
-
 Im Übrigen wird ein vom Grossen Rat noch nicht angenommener parlamentarischer Vorstoss oder eine vom Grossen Rat noch nicht vorläufig unterstützte
 parlamentarische Initiative eines Ratsmitglieds ohne Ratsbeschluss abgeschrieben, wenn die Urheberin oder der Urheber aus dem Rat ausgeschieden
 ist und nicht ein anderes Ratsmitglied während der ersten darauf folgenden
 Session den Vorstoss oder die Initiative übernimmt.
+4
 
 7 Verfahren im Grossen Rat
 Art. 71
@@ -1126,15 +1108,15 @@ oder der Grossratspräsident vor, wie zu verfahren ist, und bringt diesen Vorsch
 
 Findet sich keine Lösung der Verfahrensfrage, kann die Beratung vorläufig
 unterbrochen werden.
-3
-
 Offene Verfahrensfragen zwischen Ratsorganen sind umgehend dem Büro
 des Grossen Rates zu unterbreiten, welches das weitere Vorgehen festlegt.
+3
+
 Art. 73
 Beratungsgegenstände
 1
 Der Grosse Rat behandelt die ihm mit dem Sessionsprogramm auf Antrag
-von Ratsorganen, dem Regierungsrat oder der Justizleitung unterbreiteten Gegenstände, insbesondere Erlass- und Beschlussentwürfe, Berichte, parlamentarische Vorstösse, Anträge sowie Wahlvorschläge.
+von Ratsorganen, dem Regierungsrat oder der Justizverwaltungsleitung unterbreiteten Gegenstände, insbesondere Erlass- und Beschlussentwürfe, Berichte, parlamentarische Vorstösse, Anträge sowie Wahlvorschläge. *
 Art. 74
 Zugrecht
 1
@@ -1156,10 +1138,10 @@ Zweimal zu beraten sind Änderungen der Kantonsverfassung und Gesetze.
 
 151.21
 
-3
-
 Der Grosse Rat kann bei Gesetzen beschliessen, auf die Durchführung einer
 zweiten Lesung zu verzichten.
+3
+
 Art. 76
 Beratungs- und Beschlussfähigkeit
 1
@@ -1263,10 +1245,10 @@ an der sie gefällt worden sind, aus triftigen Gründen vom Grossen Rat in Wiede
 2
 
 Eine Wiedererwägung ist beschlossen, wenn zwei Drittel der Stimmenden einem solchen Antrag zustimmen.
-3
-
 Über das in Wiedererwägung gezogene Geschäft wird frühestens an der
 nächsten Sitzung beraten. Für den Beschluss gilt das Mehr nach Artikel 78.
+3
+
 4
 
 Wahlgeschäfte können nicht in Wiedererwägung gezogen werden.
@@ -1286,9 +1268,9 @@ Wahlen durch.
 
 Gewählt ist, wer mehr als die Hälfte der gültigen Stimmen erreicht (absolutes
 Mehr).
+Erreichen mehr Kandidatinnen und Kandidaten, als zu wählen sind, das absolute Mehr, sind diejenigen mit der höchsten Stimmenzahl gewählt.
 3
 
-Erreichen mehr Kandidatinnen und Kandidaten, als zu wählen sind, das absolute Mehr, sind diejenigen mit der höchsten Stimmenzahl gewählt.
 Art. 81
 Ungültigkeit
 1
@@ -1296,17 +1278,17 @@ Wahlzettel, die ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen
 2
 
 Stimmen für nicht wählbare, bereits gewählte oder aus der Wahl ausgeschiedene Personen sowie für nicht eindeutig identifizierbare Personen sind ungültig.
-3
-
 Steht der Name einer Kandidatin oder eines Kandidaten mehr als einmal auf
 einem Wahlzettel, werden die Wiederholungen gestrichen.
+3
+
 4
 
 Übersteigt die Zahl der eingegangenen jene der ausgeteilten Wahlzettel, ist
 der Wahlgang ungültig und zu wiederholen.
+Über die Gültigkeit von Wahlzetteln oder das Streichen von Namen entscheiden die Stimmenzählerinnen und Stimmenzähler.
 5
 
-Über die Gültigkeit von Wahlzetteln oder das Streichen von Namen entscheiden die Stimmenzählerinnen und Stimmenzähler.
 6
 
 Ergänzend gelten sinngemäss die Bestimmungen der Gesetzgebung über die
@@ -1327,19 +1309,19 @@ einem Wahlzettel, der gleich viele Linien aufweist, wie Sitze zu besetzen sind.
 
 26
 
-3
-
 Kandidieren gleich viele oder weniger Personen, als Sitze zu besetzen sind,
 erfolgt die Wahl mit einem Wahlzettel, der die Namen der Personen in alphabetischer Reihenfolge auflistet.
+3
+
 4
 
 Die Ratsmitglieder können bei den Namenslisten vorgeschlagene Kandidatinnen und Kandidaten streichen oder zusätzliche Namen aufführen. In Fällen, in
 denen dem Regierungsrat nach der besonderen Gesetzgebung ein Antragsrecht zukommt, können keine zusätzlichen Namen aufgeführt werden. Für die
 Stimmabgabe gelten dann die Bestimmungen von Artikel 84 Absatz 2 Buchstaben b und c sinngemäss.
-5
-
 Enthält der ausgefüllte Wahlzettel mehr Namen, als Mandate zu vergeben
 sind, werden die überzähligen Namen vom Ende der Liste her gestrichen.
+5
+
 6
 
 Für die Bestimmung des absoluten Mehrs werden leere und ungültige Wahlzettel nicht gezählt. Vorbehalten ist Absatz 4 Satz 2 und 3.
@@ -1354,10 +1336,10 @@ und Kandidaten in der Wahl, als Sitze zu besetzen sind, und zwar diejenigen
 mit den höchsten Stimmenzahlen. Haben für den letzten zu besetzenden Sitz
 mehrere Kandidatinnen oder Kandidaten gleich viele Stimmen, bleiben alle in
 der Wahl.
-9
-
 Kommt auch mit dem fünften Wahlgang keine Wahl zustande, wird das Wahlverfahren vorläufig ausgesetzt. Das Büro des Grossen Rates setzt einen neuen
 Wahltermin fest.
+9
+
 Art. 83
 Wahl durch Aufstehen
 1
@@ -1381,9 +1363,9 @@ Die Wahlen werden schriftlich und geheim durchgeführt.
 
 151.21
 
+Stellt sich eine Person nach Ablauf der Amtsdauer erneut zur Verfügung, findet eine Wiederwahl statt. Die Wiederwahl verläuft wie folgt:
 2
 
-Stellt sich eine Person nach Ablauf der Amtsdauer erneut zur Verfügung, findet eine Wiederwahl statt. Die Wiederwahl verläuft wie folgt:
 a
 b
 c
@@ -1448,10 +1430,10 @@ Petitionen an den Grossen Rat werden durch eine seiner Kommissionen behandelt.
 
 Unterstützt die zuständige Kommission das Begehren der Petition, kann sie
 einen parlamentarischen Vorstoss oder eine parlamentarische Initiative einreichen. Lehnt sie das Begehren ab, beantragt sie dem Grossen Rat, von der Pe tition ohne weitere Folge Kenntnis zu nehmen.
-3
-
 Für aufsichtsrechtliche Anzeigen an den Grossen Rat gilt das Verfahren der
 Petition.
+3
+
 4
 
 Andere Eingaben an den Grossen Rat werden durch die zuständige Kommission direkt beantwortet.
@@ -1472,7 +1454,8 @@ der Abstimmungserläuterungen sowie zu deren Ausgestaltung festzulegen.
 Art. 89
 Besondere Rechnung des Grossen Rates
 1
-Der Grosse Rat verfügt im Voranschlag des Kantons zur Erfüllung seiner Aufgaben über eigene finanzielle Mittel.
+Der Grosse Rat verfügt im Budget des Kantons zur Erfüllung seiner Aufgaben
+über eigene finanzielle Mittel. *
 2
 
 Er führt eine Besondere Rechnung.
@@ -1496,10 +1479,10 @@ Der Grosse Rat verfügt über Parlamentsdienste.
 2
 
 Die Parlamentsdienste sind dem Grossen Rat und seinen Organen verantwortlich und arbeiten nach deren Weisungen.
-3
-
 Sie unterstützen den Grossen Rat, seine Organe und die Ratsmitglieder bei
 der parlamentarischen Arbeit.
+3
+
 4
 
 a
@@ -1521,11 +1504,11 @@ Art. 92
 Aufsicht und Leitung
 1
 Die Parlamentsdienste unterstehen der Aufsicht des Büros des Grossen Rates.
-2
-
 Die Generalsekretärin oder der Generalsekretär des Grossen Rates wird vom
 Grossen Rat auf Antrag des Büros des Grossen Rates gewählt und führt die
 Parlamentsdienste.
+2
+
 Art. 93
 Finanzen und Personal
 1
@@ -1540,11 +1523,11 @@ Das Personal der Parlamentsdienste untersteht der kantonalen Personalgesetzgebun
 
 30
 
-3
-
 Das Büro des Grossen Rates schafft die erforderlichen Personalstellen zur
 Erbringung der Leistungen der Parlamentsdienste für den Grossen Rat und
 seine Organe und weist nach Anhörung des Personalamtes jede Funktion einer Gehaltsklasse zu.
+3
+
 Art. 94
 Informationsrechte
 1
@@ -1558,10 +1541,10 @@ Die Staatskanzlei und die Parlamentsdienste treffen gemeinsam die erforderlichen
 
 Die Staatskanzlei koordiniert die Aufgaben seitens des Regierungsrates mit
 dem Grossen Rat, seinen Organen und den Parlamentsdiensten.
-3
-
 Sie wirkt insbesondere bei der Vorbereitung und Abwicklung der Sessionen
 mit.
+3
+
 4
 
 Sie erfüllt weitere Aufgaben für den Grossen Rat, seine Organe und die Parlamentsdienste.
@@ -1572,10 +1555,10 @@ Beizug der Kantonsverwaltung
 1
 Der Grosse Rat, seine Organe und in deren Auftrag die Parlamentsdienste
 können zur Erfüllung ihrer Aufgaben Organisationseinheiten der Kantonsverwaltung beiziehen.
-2
-
 Bei Differenzen entscheidet nach Anhörung des Regierungsrates das Büro
 des Grossen Rates.
+2
+
 3
 
 Es findet keine Verrechnung der Kosten und Leistungen statt.
@@ -1589,10 +1572,10 @@ Die Leistungserbringung der Parlamentsdienste für den Grossen Rat und seine Org
 
 151.21
 
-2
-
 Die Leistungserbringung der Staatskanzlei und allenfalls weiterer Organisationseinheiten der Kantonsverwaltung für den Grossen Rat und seine Organe
 wird durch Vereinbarung zwischen dem Büro des Grossen Rates und dem Regierungsrat geregelt.
+2
+
 3
 
 Es findet keine Verrechnung der Kosten und Leistungen statt.
@@ -1603,10 +1586,10 @@ Zusammensetzung
 1
 Die Redaktionskommission besteht aus Ratsmitgliedern und Fachleuten aus
 den Bereichen Recht und Sprache.
-2
-
 Die Mitglieder der Redaktionskommission werden für die Dauer der Legislatur
 durch das Büro des Grossen Rates gewählt.
+2
+
 3
 
 Es ist auf eine angemessene Vertretung der beiden Amtssprachen in der Redaktionskommission zu achten.
@@ -1616,10 +1599,10 @@ Aufgaben
 Die Redaktionskommission überprüft Verfassungs- und Gesetzesvorlagen in
 sprachlicher und systematischer Hinsicht. Auf Verlangen des Grossen Rates
 oder einer Kommission überprüft sie auch Dekretsvorlagen
-2
-
 Sie bringt den Text beider Sprachen in Übereinstimmung und beantragt der
 zuständigen Kommission Änderungen.
+2
+
 3
 
 Sie besorgt Berichtigungen nach Massgabe der Bestimmungen des Publikationsgesetzes vom 18. Januar 1993 (PuG)1).
@@ -1629,9 +1612,9 @@ Art. 100
 Aufgabe, Einsetzung und Organisation
 1
 Bedürfen Vorkommnisse von grosser Tragweite der Klärung, kann der Grosse
-Rat nach Anhören des Regierungsrates, der obersten Gerichte, der Generalstaatsanwaltschaft, der Justizleitung oder der anderen Träger öffentlicher Aufgaben eine parlamentarische Untersuchungskommission (PUK) einsetzen. Der
-Untersuchungskommission obliegt hauptsächlich die politische Wertung der
-Vorkommnisse.
+Rat nach Anhören des Regierungsrates, der obersten Gerichte, der Generalstaatsanwaltschaft, der Justizverwaltungsleitung oder der anderen Träger öffentlicher Aufgaben eine parlamentarische Untersuchungskommission (PUK)
+einsetzen. Der Untersuchungskommission obliegt hauptsächlich die politische
+Wertung der Vorkommnisse. *
 
 1)
 
@@ -1641,13 +1624,13 @@ BSG 103.1
 
 32
 
-2
-
 Die Einsetzung erfolgt durch Grossratsbeschluss. Darin werden der Auftrag,
 die Grösse und Zusammensetzung, das Sekretariat und die finanziellen Mittel
 der parlamentarischen Untersuchungskommission sowie eine Bestimmung hinsichtlich deren Auflösung festgelegt. Der Grosse Rat wählt anschliessend die
 Mitglieder sowie die Präsidentin oder den Präsidenten der parlamentarischen
 Untersuchungskommission.
+2
+
 3
 
 Die parlamentarische Untersuchungskommission ermittelt die Sachverhalte
@@ -1657,9 +1640,9 @@ Art. 101
 Verfahren
 1
 Die parlamentarische Untersuchungskommission trifft die für ihre Untersuchung erforderlichen verfahrensmässigen Vorkehrungen, einschliesslich Vorkehrungen für den Schutz des Amtsgeheimnisses.
+Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten sinngemäss die Bestimmungen des VRPG, der ZPO und der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) 1).
 2
 
-Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten sinngemäss die Bestimmungen des VRPG, der ZPO und der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) 2).
 3
 
 Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine bestimmte
@@ -1677,7 +1660,7 @@ d
 
 e
 f
-2)
+1)
 
 Sie kann überdies
 die Herausgabe sämtlicher Akten verlangen, die sie zur Erfüllung ihres
@@ -1695,10 +1678,10 @@ SR 312.0
 
 151.21
 
-3
-
 Personen im Dienste des Kantons (Art. 45) sind der parlamentarischen Untersuchungskommission gegenüber zur Aussage verpflichtet, es sei denn, sie
 werden als Auskunftspersonen befragt.
+3
+
 4
 
 Sie unterstehen hinsichtlich von Tatsachen, die sie zur Untersuchung erfahren, dem Amtsgeheimnis. Die Tatsachen bleiben auch nach Beendigung der
@@ -1710,24 +1693,24 @@ Personen, die in ihren Interessen unmittelbar betroffen sind, haben das
 Recht, den sie betreffenden Beweisaufnahmen gemäss Artikel 102 Absatz 2
 Buchstaben b bis f beizuwohnen und Ergänzungsfragen zu stellen sowie in die
 herausgegebenen Akten und in die Gutachten, Berichte und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen.
-2
-
 Die parlamentarische Untersuchungskommission kann dieses Recht
 einschränken oder verweigern, wenn es im Interesse der Untersuchung oder
 zum Schutz anderer Personen unerlässlich ist.
+2
+
 3
 
 Sie darf nur auf Beweismittel abstellen, deren wesentlicher Inhalt den Betroffenen zugänglich gemacht worden ist und zu deren Inhalt die Betroffenen
 angehört worden sind.
-4
-
 Nach Abschluss der Ermittlungen und vor der Berichterstattung an den
 Grossen Rat gibt sie den Personen, denen gegenüber Vorwürfe erhoben werden, Gelegenheit, sich dazu zu äussern. Die entsprechenden Stellungnahmen
 sind im Bericht sinngemäss wiederzugeben.
+4
+
 Art. 104
 
-Stellung des Regierungsrates, der Justizleitung und der anderen
-Träger öffentlicher Aufgaben
+Stellung des Regierungsrates, der Justizverwaltungsleitung und
+der anderen Träger öffentlicher Aufgaben *
 1
 Der Regierungsrat hat das Recht, den Beweisaufnahmen gemäss Artikel 102
 Absatz 2 Buchstaben b bis f beizuwohnen und Ergänzungsfragen zu stellen sowie in die herausgegebenen Akten und in die Gutachten, Berichte und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen.
@@ -1741,16 +1724,16 @@ der Schutz betroffener Personen es erfordert. Sie teilt in diesem Fall dem Regie
 
 34
 
+Der Regierungsrat kann sich zunächst vor der parlamentarischen Untersuchungskommission zum Ergebnis der Untersuchung und anschliessend gegenüber dem Grossen Rat mit einem Bericht äussern. Bei einer Untersuchung hinsichtlich anderer Träger öffentlicher Aufgaben kann der Regierungsrat vorgängig eine Stellungnahme der betroffenen Trägerschaft einholen.
 3
 
-Der Regierungsrat kann sich zunächst vor der parlamentarischen Untersuchungskommission zum Ergebnis der Untersuchung und anschliessend gegenüber dem Grossen Rat mit einem Bericht äussern. Bei einer Untersuchung hinsichtlich anderer Träger öffentlicher Aufgaben kann der Regierungsrat vorgängig eine Stellungnahme der betroffenen Trägerschaft einholen.
 4
 
 Er bezeichnet ein Mitglied aus seiner Mitte, das ihn gegenüber der parlamentarischen Untersuchungskommission vertritt. Dieses kann seinerseits für die
 Wahrnehmung der Rechte des Regierungsrates gemäss Absatz 1 eine geeignete Person beauftragen.
+Für die Justizverwaltungsleitung gelten die Bestimmungen dieses Artikels
+sinngemäss. *
 5
-
-Für die Justizleitung gelten die Bestimmungen dieses Artikels sinngemäss.
 
 Art. 105
 Veröffentlichung
@@ -1766,9 +1749,9 @@ Wirkung auf andere Verfahren und Abklärungen
 Die Einsetzung einer parlamentarischen Untersuchungskommission schliesst
 die Abklärung der Vorkommnisse durch andere Kommissionen des Grossen
 Rates aus.
+Allfällige laufende Administrativuntersuchungen werden sistiert. Im Einverständnis mit der parlamentarischen Untersuchungskommission können sie fortgesetzt werden.
 2
 
-Allfällige laufende Administrativuntersuchungen werden sistiert. Im Einverständnis mit der parlamentarischen Untersuchungskommission können sie fortgesetzt werden.
 3
 
 Zivil- oder verwaltungsgerichtliche Verfahren sowie strafrechtliche Verfahren
@@ -1780,9 +1763,8 @@ Art. 107
 1
 Die Finanzhaushaltsführung des Ratssekretariats erfolgt vom 1. Januar 2014
 bis 31. Mai 2014 über die Besondere Rechnung des Grossen Rates.
-2
-
 Das Büro des Grossen Rates gemäss bisherigem Recht fasst die für die fristgerechte Umsetzung der neuen Grossratsgesetzgebung nötigen Beschlüsse.
+2
 
 35
 
@@ -1850,26 +1832,146 @@ Beschluss
 04.06.2013
 29.11.2021
 29.11.2021
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.01.2014
 01.06.2022
 01.06.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Erlass
 Art. 77a
 Art. 77b
+Art. 2 Abs. 1, c
+Art. 4 Abs. 1
+Art. 40 Abs. 2
+Art. 44 Abs. 1
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 3
+Art. 48 Abs. 4
+Art. 49 Abs. 1
+Art. 49 Abs. 3
+Titel 5.2
+Art. 60 Abs. 1
+Art. 61 Abs. 2, c
+Art. 61 Abs. 3
+Art. 64 Abs. 1
+Art. 64 Abs. 2
+Art. 65 Abs. 1
+Art. 66 Abs. 1
+Art. 73 Abs. 1
+Art. 89 Abs. 1
+Art. 100 Abs. 1
+Art. 104
+Art. 104 Abs. 5
 
 Änderung
 Erstfassung
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 
 BAG-Fundstelle
 13-86
 22-041
 22-041
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
 
 37
 
@@ -1878,25 +1980,145 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1, c
+Art. 4 Abs. 1
+Art. 40 Abs. 2
+Art. 44 Abs. 1
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 3
+Art. 48 Abs. 4
+Art. 49 Abs. 1
+Art. 49 Abs. 3
+Titel 5.2
+Art. 60 Abs. 1
+Art. 61 Abs. 2, c
+Art. 61 Abs. 3
+Art. 64 Abs. 1
+Art. 64 Abs. 2
+Art. 65 Abs. 1
+Art. 66 Abs. 1
+Art. 73 Abs. 1
 Art. 77a
 Art. 77b
+Art. 89 Abs. 1
+Art. 100 Abs. 1
+Art. 104
+Art. 104 Abs. 5
 
 Beschluss
 04.06.2013
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 29.11.2021
 29.11.2021
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.01.2014
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.06.2022
 01.06.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
+Titel geändert
+geändert
 
 BAG-Fundstelle
 13-86
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
 22-041
 22-041
+23-061
+23-061
+23-061
+23-061

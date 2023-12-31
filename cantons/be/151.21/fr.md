@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "fr"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218971/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le Grand Conseil (LGC)
-du 04.06.2013 (état au 01.06.2022)
+du 04.06.2013 (état au 01.01.2024)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 74 à 83 de la Constitution du canton de Berne 1) et vu
@@ -37,24 +37,23 @@ Art. 2
 La présente loi règle notamment
 a
 b
-c
+c*
 
 les droits et les obligations des membres du Grand Conseil,
 l’organisation et les tâches du Grand Conseil,
 les rapports entre le Grand Conseil et le Conseil-exécutif ainsi qu’entre le
 Grand Conseil et les autorités judiciaires cantonales suprêmes, le Parquet
-général et la Direction de la magistrature,
+général et la Direction administrative de la magistrature,
 d
 la procédure au Grand Conseil.
 2
 Elle crée les conditions générales favorisant l’efficience de fonctionnement du
 Grand Conseil.
 
-1)
-
 RSB 101.1
 * Tableaux des modifications à la fin du document
 13-86
+1)
 
 151.21
 
@@ -70,17 +69,15 @@ Conseil et précisant les dispositions de la présente loi.
 Art. 4
 1
 Le Grand Conseil exerce la haute surveillance sur le Conseil-exécutif, sur la
-gestion des tribunaux suprêmes, du Parquet général et de la Direction de la
-magistrature ainsi que sur l’administration et les autres organisations chargées
-de tâches publiques.
+gestion des tribunaux suprêmes, du Parquet général et de la Direction administrative de la magistrature ainsi que sur l’administration et les autres organisations chargées de tâches publiques. *
 2
 
 La haute surveillance permet au Grand Conseil d’exercer un contrôle politique
 sur les activités du canton.
-3
-
 Elle porte sur tous les actes et les omissions des organes soumis à la haute
 surveillance.
+3
+
 4
 
 Elle respecte le principe de la séparation des pouvoirs et ne confère notamment pas la compétence d’agir en lieu et place des organes soumis à la haute
@@ -92,10 +89,9 @@ Art. 5
 1
 La législature débute le 1er juin suivant le renouvellement général ordinaire et
 s’achève quatre ans après, le 31 mai.
-2
-
 L’année parlementaire débute à la constitution du Grand Conseil. Le Grand
 Conseil et les organes de la précédente législature restent en fonction jusquelà.
+2
 
 1.6 Constitution
 Art. 6
@@ -108,9 +104,9 @@ pour désigner ses organes.
 
 151.21
 
+Après le renouvellement général ordinaire, la séance constitutive a lieu au début de la législature, après le renouvellement général extraordinaire, six semaines au plus après le jour de l’élection.
 2
 
-Après le renouvellement général ordinaire, la séance constitutive a lieu au début de la législature, après le renouvellement général extraordinaire, six semaines au plus après le jour de l’élection.
 3
 
 Le doyen ou la doyenne d’âge ouvre la séance et la préside jusqu’à l’assermentation du nouveau président ou de la nouvelle présidente du Grand
@@ -119,10 +115,10 @@ Art. 7
 Validation des résultats de l’élection
 1
 Les membres du Grand Conseil entrent en fonction à condition que leur élection n’ait pas été contestée ou qu’elle ait été validée par un tribunal.
-2
-
 Le Grand Conseil valide les résultats de son élection sur la base du rapport
 présenté par le Conseil-exécutif sur le renouvellement général.
+2
+
 Art. 8
 Assermentation
 1
@@ -151,11 +147,10 @@ les agents et les agentes du Contrôle des finances.
 Art. 10
 1
 Le Grand Conseil se réunit périodiquement en session.
-2
-
 Si des événements ou des développements particuliers le requièrent ou que
 le volume des affaires soit tel qu’il ne peut être absorbé pendant les sessions
 ordinaires, le président ou la présidente, le Bureau, 40 membres ou le Conseilexécutif peuvent demander la convocation d’une session supplémentaire.
+2
 
 151.21
 
@@ -171,9 +166,9 @@ Les séances plénières sont en principe publiques.
 Le Grand Conseil prend les dispositions nécessaires pour protéger les droits
 de la personnalité de tiers. Pour assurer la défense d’intérêts publics importants ou la protection de la personnalité, il peut décider à la majorité des deux
 tiers des votants de traiter une affaire à huis clos. La délibération de la proposi tion de traitement à huis clos a lieu elle aussi à huis clos.
+Pour assurer la protection de la personnalité, les recours en grâce non anonymisés sont traités à huis clos.
 3
 
-Pour assurer la protection de la personnalité, les recours en grâce non anonymisés sont traités à huis clos.
 Art. 12
 Séances des organes du Grand Conseil
 1
@@ -259,18 +254,17 @@ de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 2
 Ils ne sont pas tenus de se récuser lorsque sont traités des actes législatifs et
 des arrêtés de portée générale.
-3
-
 L’obligation de se récuser s’applique lors de la préparation, du débat et du
 vote en séance plénière et dans les séances des organes.
+3
+
 4
 
 En cas de doute, le Grand Conseil ou l’organe concerné tranche.
 
-5
-
 Le député ou la députée concernée doit quitter la salle avant le débat et le
 vote.
+5
 
 1)
 
@@ -315,9 +309,9 @@ Composition et élection de la présidence du Grand Conseil
 Le Grand Conseil élit le président ou la présidente, le premier vice-président
 ou la première vice-présidente et le deuxième vice-président ou la deuxième
 vice-présidente. Ces trois personnes forment la présidence du Grand Conseil.
+Les membres de la présidence sont élus pour une mandature d’un an. La réélection pour la mandature immédiatement consécutive est exclue.
 2
 
-Les membres de la présidence sont élus pour une mandature d’un an. La réélection pour la mandature immédiatement consécutive est exclue.
 3
 
 La force numérique des groupes est équitablement prise en compte.
@@ -340,10 +334,10 @@ Les vice-présidents ou les vice-présidentes assurent sa suppléance.
 
 151.21
 
-3
-
 En cas d’empêchement des trois membres de la présidence, le doyen ou la
 doyenne de fonction présente dans la salle dirige les débats.
+3
+
 Art. 22
 Attributions de la présidence
 1
@@ -357,17 +351,17 @@ et accomplissent les autres tâches qui leur sont confiées.
 Art. 23
 1
 Le Bureau est l’organe de direction et de coordination politiques et stratégiques du Grand Conseil.
-2
-
 Il se compose des membres de la présidence ainsi que des présidents ou
 présidentes des commissions permanentes, de la Députation et des groupes.
+2
+
 3
 
 Il est doté d’une direction qui accomplit les tâches opérationnelles, organisationnelles et urgentes de direction et de coordination.
-4
-
 Le secrétaire général ou la secrétaire générale du Grand Conseil ainsi que le
 chancelier ou la chancelière participent en règle générale aux séances du Bureau et de la direction avec voix consultative.
+4
+
 5
 
 Le Bureau peut inviter une délégation du Conseil-exécutif et des personnes
@@ -403,10 +397,10 @@ Le Grand Conseil a des commissions permanentes et des commissions spéciales.
 
 Les commissions permanentes sont les commissions de surveillance, la
 Commission des institutions politiques et des relations extérieures et les commissions spécialisées.
-3
-
 Elles accomplissent pendant la durée de la législature les tâches de leur domaine de compétence, selon les dispositions de la législation sur le Grand
 Conseil.
+3
+
 4
 
 Les commissions spéciales accomplissent les tâches qui leur sont confiées
@@ -415,10 +409,10 @@ Art. 27
 Droits
 1
 Les commissions peuvent déposer des interventions parlementaires, des initiatives parlementaires, des propositions sur les affaires traitées, des déclarations de planification, des rapports et d’autres objets soumis à délibération.
-2
-
 Elles disposent du droit à l’information et des pouvoirs d’investigation définis
 dans la présente loi.
+2
+
 3
 
 Elles peuvent former des sections. Ces dernières rendent compte à la commission et peuvent lui soumettre des propositions.
@@ -443,28 +437,28 @@ Le Grand Conseil élit les membres et la présidence des commissions permanentes
 
 151.21
 
-2
-
 Une commission peut être élargie si la législation le prévoit, qu’il s’agisse
 d’examiner une affaire de portée politique considérable ou que la situation
 l’exige exceptionnellement.
+2
+
 3
 
 La composition des commissions et l’attribution de la présidence dépendent
 de la force numérique des groupes au Grand Conseil.
+Dans le cas de la préparation d’élections, la commission compétente est élargie à raison d’un membre par groupe parlementaire non représenté.
 4
 
-Dans le cas de la préparation d’élections, la commission compétente est élargie à raison d’un membre par groupe parlementaire non représenté.
 5
 
 Pour la Commission des institutions politiques et des relations extérieures
 ainsi que pour chaque commission spécialisée, le Grand Conseil élit deux suppléants ou suppléantes par groupe, chargés d’assurer le remplacement en cas
 d’empêchement. Les groupes qui n’ont qu’un siège dans la commission n’ont
 droit qu’à un seul suppléant ou une seule suppléante.
-6
-
 Un membre de commission spéciale peut se faire représenter par un autre
 député ou une autre députée du même groupe.
+6
+
 Art. 30
 Coordination et participation
 1
@@ -472,18 +466,18 @@ Les commissions coordonnent leurs travaux. Elles peuvent former des sections et 
 2
 
 Une commission peut demander à une autre d’examiner une question en détail ou de se charger d’une affaire.
-3
-
 Les commissions de surveillance peuvent exercer un droit d’évocation sur les
 affaires des commissions spécialisées ou des commissions spéciales.
+3
+
 4
 
 Une commission peut émettre un avis sur une affaire d’une autre commission.
 L’avis est donné de vive voix lors d’une audition ou par écrit sous forme de corapport.
-5
-
 Une commission de surveillance peut en outre soumettre une proposition au
 Grand Conseil sur une affaire d’une autre commission de surveillance si l’affaire a de lourdes répercussions sur ses propres travaux et que les deux commissions n’aient pas réussi à trouver un accord.
+5
+
 6
 
 Le Bureau tranche en cas de divergence dans l’application des alinéas 1 à 3,
@@ -503,11 +497,10 @@ bernois et des membres francophones élus dans le cercle électoral de BienneSee
 Elle défend au Grand Conseil les intérêts du Jura bernois et de la population
 francophone du cercle électoral de Bienne-Seeland dans les affaires qui les
 concernent spécifiquement.
-3
-
 Elle a le droit de demander le vote séparé au sujet des affaires qui
 concernent spécifiquement le Jura bernois ou la population francophone du
 cercle électoral de Bienne-Seeland.
+3
 
 3.7 Groupes
 Art. 32
@@ -535,9 +528,8 @@ Principe
 1
 Le Grand Conseil, ses organes et ses membres ont le droit, dans les limites
 de la présente loi, d’obtenir toutes les informations utiles et nécessaires à l’ac complissement de leurs tâches.
-2
-
 Le droit à l’information est régi à titre supplétif par la législation sur l’information du public.
+2
 
 11
 
@@ -580,10 +572,10 @@ procéder à des visites, interroger des experts ou des expertes ou leur
 confier une expertise et entendre une délégation des milieux intéressés.
 2
 Le droit de consulter les dossiers ne s’étend pas aux corapports.
-3
-
 Si le droit à l’information dont dispose la commission ne lui suffit pas pour accomplir ses tâches, elle peut demander à une commission de surveillance de
 clarifier une question précise.
+3
+
 Art. 37
 Commissions de surveillance
 1
@@ -627,11 +619,11 @@ Les commissions de surveillance et les sections qu’elles ont instituées infor
 
 Si le Conseil-exécutif en fait la demande, elles l’entendent avant que des personnes au service du canton ne leur fournissent des renseignements ou ne
 produisent des documents.
-3
-
 Le Conseil-exécutif peut proposer à une commission de lui soumettre un rapport au lieu de produire des documents ou d’en autoriser la consultation si le
 respect du secret de fonction semble l’exiger. La commission se prononce sur
 la rédaction du rapport et sur le délai de production. Si le délai n’est pas respecté, la commission doit avoir accès immédiatement à l’intégralité des informations.
+3
+
 Art. 39
 Droit à l’information dans le domaine des finances
 1
@@ -648,10 +640,10 @@ RS 272
 
 151.21
 
-2
-
 Les autorisations de dépenses du Conseil-exécutif, accompagnées des rapports, sont communiquées au fur et à mesure à la Commission des finances si
 elles portent sur des dépenses liées qui, si elles étaient nouvelles, ressortiraient au Grand Conseil.
+2
+
 Art. 40
 
 Droit à l’information dans le domaine des autorités judiciaires et
@@ -660,8 +652,7 @@ du Ministère public
 Le respect de l’indépendance des autorités judiciaires cantonales et du Ministère public doit faire l’objet d’une attention particulière.
 2
 
-Les demandes d’information sont en principe adressées à la Direction de la
-magistrature.
+Les demandes d’information sont en principe adressées à la Direction administrative de la magistrature. *
 3
 
 Les commissions de surveillance peuvent traiter directement
@@ -680,10 +671,10 @@ Art. 41
 Information et consultation sur les projets d’ordonnance
 1
 Le Conseil-exécutif informe le Grand Conseil de la préparation des ordonnances et modifications d’ordonnance.
-2
-
 Les commissions peuvent exiger d’être consultées sur un projet d’ordonnance
 ou de modification d’ordonnance du Conseil-exécutif.
+2
+
 Art. 42
 Président ou présidente du Grand Conseil
 1
@@ -704,22 +695,22 @@ procédure en cours.
 
 14
 
-2
-
 Ces faits doivent être tenus secrets même après la fin des rapports de service
 ou de fonction.
+2
+
 3
 
 Les commissions prennent les dispositions nécessaires pour garantir le secret.
-4
-
 Les commissions de surveillance édictent un règlement sur la protection du
 secret.
+4
+
 Art. 44
 Libération
 1
 La libération du secret de fonction vis-à-vis des organes du Grand Conseil
-ressortit au Conseil-exécutif ou à la Direction de la magistrature.
+ressortit au Conseil-exécutif ou à la Direction administrative de la magistrature. *
 2
 
 La garantie du secret de fonction ne peut pas être opposée aux commissions
@@ -732,12 +723,12 @@ Les personnes au service du canton sont les agents et les agentes au sens
 de l’article 3 de la loi du 16 septembre 2004 sur le personnel (LPers) 1) et les
 personnes qui sont chargées de tâches de droit public du canton. La nature
 des rapports avec le canton n’est pas déterminante.
-2
-
 Les personnes au service du canton sont tenues, dans la limite des articles
 36 et 37, de donner, sur demande, des renseignements complets et véridiques
 et de donner toutes les références aux dossiers utiles. Les articles 160 ss CPC
 relatifs au droit de refuser de collaborer sont applicables par analogie.
+2
+
 3
 
 Il est interdit de faire subir aux personnes concernées un quelconque préjudice en raison d’une déposition véridique qu’elles ont faite devant une commission.
@@ -748,18 +739,20 @@ Art. 46
 Planification politique et stratégique
 1
 Le Grand Conseil participe à la planification politique et stratégique.
-2
 
-Il peut, dans la limite de ses compétences, définir en temps utile l’orientation
-d’une affaire dans un arrêté de principe.
 1)
 
 RSB 153.01
 
 15
-3
 
 151.21
+
+Il peut, dans la limite de ses compétences, définir en temps utile l’orientation
+d’une affaire dans un arrêté de principe.
+2
+
+3
 
 Les compétences des organes sont réservées.
 
@@ -767,61 +760,62 @@ Art. 47
 Programme gouvernemental de législature
 1
 Le Grand Conseil traite le programme gouvernemental de législature la première année de la législature.
-2
-
 Le programme sert de base au Conseil-exécutif pour l’élaboration des rapports et planifications à venir.
-Art. 48
-Budget
-1
-Le Grand Conseil arrête chaque année le budget qui sert à piloter les finances et les prestations à court terme.
 2
 
-Il le traite au plus tard en novembre de l’année précédant l’exercice.
+Art. 48
+Budget *
+1
+Le Grand Conseil arrête chaque année le budget qui sert à piloter les finances et les prestations à court terme. *
+2
 
-3
+Il le traite au plus tard en novembre de l’année précédant l’exercice. *
 
 Le budget est soumis aux commissions chargées de le préaviser deux mois
-et demi et au Grand Conseil un mois au plus tard avant le début de la session.
+et demi et au Grand Conseil un mois au plus tard avant le début de la session. *
+3
+
 4
 
 Il est assimilé à un rapport. Son volet financier est assimilé à une proposition
-d’arrêté émanant du Conseil-exécutif ou de la Direction de la magistrature.
+d’arrêté émanant du Conseil-exécutif ou de la Direction administrative de la
+magistrature. *
 Art. 49
 Plan intégré mission-financement
 1
-Le Conseil-exécutif et la Direction de la magistrature soumettent chaque année au Grand Conseil le plan intégré mission-financement quadriennal, plan
-des investissements compris, qui sert à piloter les finances et les prestations à
-moyen terme.
+Le Conseil-exécutif et la Direction administrative de la magistrature soumettent chaque année au Grand Conseil le plan intégré mission-financement
+quadriennal, plan des investissements compris, qui sert à piloter les finances et
+les prestations à moyen terme. *
+Le plan intégré mission-financement donne une vue d’ensemble des prestations et des ressources financières. Il est conçu comme une planification évolutive, adaptée chaque année.
 2
 
-Le plan intégré mission-financement donne une vue d’ensemble des prestations et des ressources financières. Il est conçu comme une planification évolutive, adaptée chaque année.
 3
 
 Il est soumis aux commissions chargées de le préaviser et au Grand Conseil
-en même temps que le budget.
-4
-
+en même temps que le budget. *
 Il est soumis au Grand Conseil pour qu’il l’approuve. Les parties que le Grand
 Conseil n’a pas approuvées sont renvoyées assorties de charges au Conseilexécutif qui les soumet de nouveau à son approbation dans un délai de quatre
 mois.
+4
+
+151.21
+
+16
+
 Art. 50
 Rapport de gestion
 1
 Le Grand Conseil approuve chaque année le rapport de gestion qui rend
 compte des activités de l’administration et de la gestion financière de l’exercice
 écoulé.
-
-151.21
 2
-
-16
 
 Il le traite en règle générale en juin de l’année suivant l’exercice.
 
-3
-
 Le rapport de gestion est soumis aux commissions compétentes en temps
 utile.
+3
+
 Art. 51
 Rapports spéciaux
 1
@@ -844,17 +838,17 @@ qu’il les approuve.
 
 La prise de connaissance ou l’approbation peuvent être entières ou partielles.
 
-3
-
 Le Grand Conseil peut renvoyer les planifications et les rapports, entièrement
 ou partiellement.
+3
+
 4
 
 La prise de connaissance ou l’approbation peuvent être assorties de déclarations de planification.
-5
-
 En cas de renvoi ou de refus d’approbation, la planification ou le rapport sont
 renvoyés au Conseil-exécutif assortis de charges.
+5
+
 Art. 53
 Déclarations de planification
 1
@@ -863,22 +857,22 @@ La déclaration de planification peut porter sur l’affaire en général ou sur
 
 Le Grand Conseil peut modifier les déclarations de planification proposées.
 
-3
-
 La déclaration de planification est intégrée au début de la planification ou du
 rapport qu’elle concerne.
+3
+
 4
 
 Elle lie politiquement le Conseil-exécutif. En cas de défaut de mise en œuvre,
 il doit en exposer les motifs au Grand Conseil.
-5
-
-Le Conseil-exécutif indique dans le rapport de gestion l’état de mise en
-œuvre des déclarations de planification.
 
 17
 
 151.21
+
+Le Conseil-exécutif indique dans le rapport de gestion l’état de mise en
+œuvre des déclarations de planification.
+5
 
 Art. 54
 
@@ -908,32 +902,32 @@ Art. 56
 Relations extérieures
 1
 Le Conseil-exécutif informe de façon régulière, rapide et complète les commissions compétentes en matière de relations extérieures des événements importants survenus dans ce domaine.
+Il consulte les commissions compétentes en temps utile sur les affaires importantes dans le domaine des relations extérieures et les informe de l’état d’avancement des travaux.
 2
 
-Il consulte les commissions compétentes en temps utile sur les affaires importantes dans le domaine des relations extérieures et les informe de l’état d’avancement des travaux.
 3
 
 Il consulte en particulier les commissions compétentes sur les traités interna tionaux et intercantonaux. Il les informe de l’avancement des négociations et
 de l’état de mise en oeuvre de ces traités.
-4
-
 Les commissions assistent le Conseil-exécutif de leurs conseils pendant la
 négociation des traités. Elles peuvent soumettre des propositions matérielles.
+4
+
 Art. 57
 Délégation de compétence en cas de recours
 1
 Le Conseil-exécutif informe le Bureau lorsqu’un acte du Grand Conseil est
 contesté par voie de recours.
-2
+
+151.21
+
+18
 
 Il représente le Grand Conseil dans la procédure de recours, sauf décision
 contraire du Grand Conseil ou du Bureau. Le Bureau représente le Grand
 Conseil dans la procédure de recours si l’acte contesté ne correspond pas à la
 proposition initialement soumise au Grand Conseil par le Conseil-exécutif.
-
-151.21
-
-18
+2
 
 3
 
@@ -945,11 +939,11 @@ Représentation du Conseil-exécutif au Grand Conseil
 Le Conseil-exécutif a le droit de présenter des propositions sur chaque objet
 et de s’exprimer sur tous les objets qu’il soumet à la délibération ou au sujet
 desquels il est tenu de présenter un rapport.
-2
-
 En règle générale, le conseiller ou la conseillère d’Etat dont la Direction est
 concernée par l’objet traité participe aux délibérations du Grand Conseil. Si plusieurs Directions sont fortement ou également concernées, d’autres membres
 du Conseil-exécutif peuvent participer ou être invités à participer aux délibérations.
+2
+
 Art. 59
 Déclaration ou débat du Grand Conseil et du Conseil-exécutif
 1
@@ -960,11 +954,19 @@ débat au sujet d’événements ou de problèmes importants concernant le canto
 Le Conseil-exécutif jouit du même droit.
 
 5.2 Rapports avec les tribunaux cantonaux suprêmes, le Parquet
-général et la Direction de la magistrature
+général et la Direction administrative de la magistrature *
 Art. 60
 1
 Les dispositions de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)1) sont applicables à titre supplétif aux rapports entre le Grand Conseil et les tribunaux cantonaux suprêmes, le Parquet
-général et la Direction de la magistrature.
+général et la Direction administrative de la magistrature. *
+
+1)
+
+RSB 161.1
+
+19
+
+151.21
 
 6 Outils parlementaires
 6.1 Principes
@@ -973,20 +975,12 @@ Art. 61
 Les membres du Grand Conseil, les commissions et les groupes peuvent déposer des initiatives et des interventions parlementaires, à savoir
 a
 b
-1)
-
-des motions,
-des motions financières,
-RSB 161.1
-
-19
-
-151.21
-
 c
 d
 e
 
+des motions,
+des motions financières,
 des postulats,
 des interpellations,
 des questions.
@@ -994,15 +988,17 @@ des questions.
 Les interventions parlementaires s’adressent
 a
 b
-c
+c*
 
 en règle générale au Conseil-exécutif;
 au Bureau lorsqu’elles concernent une affaire interne du Grand Conseil;
-à la Direction de la magistrature lorsqu’elles concernent la gestion ou la
-gestion financière des autorités judiciaires ou du Ministère public, la motion étant dans ce cas exclue, sauf la motion financière.
+à la Direction administrative de la magistrature lorsqu’elles concernent la
+gestion ou la gestion financière des autorités judiciaires ou du Ministère
+public, seules les motions financières, les interpellations et les questions
+étant admissibles.
 3
 Les dispositions ci-après et le règlement du Grand Conseil sont applicables
-par analogie aux interventions adressées au Bureau et à la Direction de la magistrature.
+par analogie aux interventions adressées au Bureau et à la Direction administrative de la magistrature. *
 
 6.2 Initiative parlementaire
 Art. 62
@@ -1020,44 +1016,41 @@ Motion
 1
 La motion charge le Conseil-exécutif d’élaborer un acte législatif ou un arrêté,
 de prendre une mesure ou de présenter un rapport.
-2
-
 La motion qui porte sur un domaine ressortissant au Grand Conseil a valeur
 d’instruction.
-3
-
-La motion qui porte sur un domaine ressortissant exclusivement au Conseilexécutif a valeur de directive.
-Art. 64
-Motion financière
-1
-La motion financière charge le Conseil-exécutif ou la Direction de la magistrature de prendre des mesures concernant le volet financier du prochain budget
-ou du prochain plan intégré mission-financement.
+2
 
 151.21
 
 20
 
+La motion qui porte sur un domaine ressortissant exclusivement au Conseilexécutif a valeur de directive.
+3
+
+Art. 64
+Motion financière
+1
+La motion financière charge le Conseil-exécutif ou la Direction administrative
+de la magistrature de prendre des mesures concernant le volet financier du
+prochain budget ou du prochain plan intégré mission-financement. *
 2
 
 Si le Grand Conseil adopte une motion financière concernant le plan intégré
-mission-financement, le Conseil-exécutif ou la Direction de la magistrature
-doivent, dans le plan intégré mission-financement suivant, rendre compte des
-modalités de mise en oeuvre de la motion. En cas de défaut de mise en
-oeuvre, ils doivent en exposer les motifs en détail.
+mission-financement, le Conseil-exécutif ou la Direction administrative de la
+magistrature doivent, dans le plan intégré mission-financement suivant, rendre
+compte des modalités de mise en oeuvre de la motion. En cas de défaut de
+mise en oeuvre, ils doivent en exposer les motifs en détail. *
 Art. 65
 Postulat
 1
-Le postulat charge le Conseil-exécutif ou la Direction de la magistrature d’étudier si un acte législatif ou un arrêté doivent être élaborés, une mesure prise ou
-un rapport rédigé et de soumettre une proposition au Grand Conseil à ce sujet.
+Le postulat charge le Conseil-exécutif d’étudier si un acte législatif ou un arrêté doivent être élaborés, une mesure prise ou un rapport rédigé et de soumettre une proposition au Grand Conseil à ce sujet. *
 Art. 66
 Interpellation et question
 1
 L’interpellation et la question demandent au Conseil-exécutif ou à la Direction
-de la magistrature de donner des renseignements sur toute affaire relative au
-canton.
-2
-
+administrative de la magistrature de donner des renseignements sur toute affaire relative au canton. *
 Les questions sont rédigées brièvement. Il y est répondu brièvement et rapidement.
+2
 
 6.4 Procédure
 Art. 67
@@ -1074,6 +1067,8 @@ Réponse aux interventions parlementaires et urgence
 1
 Une réponse écrite doit être donnée aux interventions parlementaires dans
 les six mois qui suivent leur dépôt. Le Bureau peut exceptionnellement prolonger le délai, après avoir entendu l’auteur ou l’auteure de l’intervention.
+
+21
 2
 
 Les délais sont plus courts pour la motion financière et la question.
@@ -1082,20 +1077,16 @@ Les délais sont plus courts pour la motion financière et la question.
 
 Une intervention peut être déclarée urgente.
 
+151.21
+
 Art. 69
 Renvoi
 1
 Le Bureau renvoie l’intervention parlementaire
 a
-
-si elle ne se présente pas sous la forme correcte;
-
-21
-
-151.21
-
 b
 
+si elle ne se présente pas sous la forme correcte;
 si elle porte sur un sujet déjà traité durant la législature en cours et que
 l’état de fait ne se soit pas modifié depuis lors, ou
 c
@@ -1114,20 +1105,23 @@ Traitement et classement
 1
 La motion ou le postulat adopté par le Grand Conseil est exécuté par le
 Conseil-exécutif dans les deux ans. Le Bureau peut exceptionnellement prolonger le délai de deux ans au plus.
-2
-
 Le Conseil-exécutif informe chaque année le Grand Conseil par écrit sur l’état
 d’avancement du traitement et de l’exécution des interventions parlementaires.
+2
+
 3
 
 Le Grand Conseil statue sur le classement des interventions et des initiatives
 parlementaires.
-4
-
 Au surplus, une intervention parlementaire qui n’a pas encore été adoptée ou
 une initiative parlementaire qui ne bénéficie pas encore du soutien provisoire
 du Grand Conseil est classée sans décision du Grand Conseil si son auteur ou
 auteure a quitté le Grand Conseil et qu’aucun autre membre n’ait repris l’intervention ou l’initiative à son compte la session suivante.
+4
+
+151.21
+
+22
 
 7 Procédure applicable au Grand Conseil
 Art. 71
@@ -1143,20 +1137,17 @@ En cas d’ambiguïté, le président ou la présidente propose la manière de p
 
 Les délibérations peuvent être interrompues le temps de régler les questions
 de procédure.
-
-151.21
-
-22
-
-3
-
 Les questions de procédure opposant les organes du Grand Conseil sont
 soumises immédiatement au Bureau qui définit la suite des opérations.
+3
+
 Art. 73
 Objets soumis à délibération
 1
 Le Grand Conseil délibère les objets inscrits au programme de la session sur
-proposition des organes du Grand Conseil, du Conseil-exécutif ou de la Direction de la magistrature, en particulier les projets législatifs et les projets d’arrê té, les rapports, les interventions parlementaires, les propositions et les candidatures proposées pour les élections.
+proposition des organes du Grand Conseil, du Conseil-exécutif ou de la Direction administrative de la magistrature, en particulier les projets législatifs et les
+projets d’arrêté, les rapports, les interventions parlementaires, les propositions
+et les candidatures proposées pour les élections. *
 Art. 74
 Droit d’évocation
 1
@@ -1170,14 +1161,19 @@ Art. 75
 Nombre de lectures
 1
 Les objets sont délibérés en une seule lecture.
-2
-
 Les projets de révision constitutionnelle et les projets de loi font l’objet de
 deux lectures.
+2
+
 3
 
 Le Grand Conseil peut décider de renoncer à la seconde lecture d’un projet
 de loi.
+
+23
+
+151.21
+
 Art. 76
 Quorum
 1
@@ -1191,17 +1187,13 @@ Le Grand Conseil vote en principe au moyen du système électronique.
 
 Lorsque les délibérations ont lieu à huis clos, le Grand Conseil vote à bulletin
 secret.
-3
-
 Pour les élections, le Grand Conseil peut exceptionnellement voter par assis
 et levé.
+3
+
 4
 
 Aucun membre du Grand Conseil ne peut être tenu de participer à un vote.
-
-23
-
-151.21
 
 Art. 77a * Vote à distance en situation de crise
 1
@@ -1240,6 +1232,10 @@ b
 est applicable immédiatement;
 vaut pour deux sessions consécutives au maximum.
 
+151.21
+
+24
+
 Art. 77b * Décision par voie de circulation en situation de crise
 1
 Le Bureau du Grand Conseil est seul compétent pour décider à la majorité
@@ -1270,10 +1266,6 @@ b
 sont considérés comme présents au vote au sens de l’article 76;
 touchent des indemnités comme d’ordinaire.
 
-151.21
-
-24
-
 Art. 78
 Majorité
 1
@@ -1288,10 +1280,10 @@ pas terminée.
 
 La reconsidération est décidée à la majorité des deux tiers des votants.
 
-3
-
 L’affaire est examinée lors de la séance suivante au plus tôt. Elle est adoptée
 à la majorité au sens de l’article 78.
+3
+
 4
 
 Les élections ne peuvent pas être reconsidérées.
@@ -1303,9 +1295,14 @@ Principes
 1
 Le Grand Conseil procède aux élections que lui délèguent la Constitution et la
 loi.
-2
+
+25
+
+151.21
 
 Sont élues les personnes qui recueillent plus de la moitié des suffrages va lables (majorité absolue).
+2
+
 3
 
 Lorsque le nombre de candidats et candidates ayant obtenu la majorité absolue dépasse celui des sièges à pourvoir, sont élus ceux et celles qui ont obtenu
@@ -1315,30 +1312,24 @@ Bulletins et suffrages nuls
 1
 Les bulletins sont nuls s’ils contiennent des remarques portant atteinte à
 l’honneur ou s’ils sont marqués de signes.
+Les suffrages exprimés en faveur d’une personne non éligible, déjà élue, éliminée du scrutin ou non identifiable avec certitude sont nuls.
 2
 
-Les suffrages exprimés en faveur d’une personne non éligible, déjà élue, éliminée du scrutin ou non identifiable avec certitude sont nuls.
 3
 
 Lorsque le nom d’un candidat ou d’une candidate est cumulé sur le bulletin,
 les répétitions sont biffées.
-4
-
 Lorsque le nombre de bulletins rentrés dépasse celui des bulletins distribués,
 le scrutin est invalidé et doit être répété.
-
-25
-
-151.21
+4
 
 5
 
 Les scrutateurs et scrutatrices statuent sur la validité des bulletins et sur la
 suppression des noms.
-6
-
 Les dispositions de la législation sur les droits politiques sont applicables par
 analogie à titre supplétif.
+6
 
 8.2 Election des organes du Grand Conseil et de membres d’autorités
 Art. 82
@@ -1349,10 +1340,10 @@ Les élections ont lieu à bulletin secret.
 
 Lorsque le nombre de candidats et candidates dépasse celui des sièges à
 pourvoir, le bulletin comporte autant de lignes vierges que de sièges à pourvoir.
-3
-
 Lorsque le nombre de candidats et candidates ne dépasse pas celui des
 sièges à pourvoir, le bulletin indique leur nom par ordre alphabétique.
+3
+
 4
 
 Les membres du Grand Conseil peuvent biffer les noms de candidats ou de
@@ -1360,22 +1351,26 @@ candidates ou en ajouter d’autres. Aucun nom ne peut être ajouté dans les ca
 où la législation spéciale accorde le droit de proposition au Conseil-exécutif.
 Dans ces cas, l’article 84, alinéa 2, lettres b et c s’applique par analogie au
 vote.
-5
-
 Lorsque le bulletin comporte plus de noms que de sièges à pourvoir, les
 noms surnuméraires sont biffés à partir du bas de la liste.
-6
+5
+
+151.21
+
+26
 
 Les bulletins blancs et les bulletins nuls ne sont pas pris en compte dans le
 calcul de la majorité absolue. L’alinéa 4, 2e et 3e phrases est réservé.
+6
+
 7
 
 Les candidats et candidates qui obtiennent moins de dix voix à partir du troisième tour de scrutin sont éliminés.
-8
-
 A partir du quatrième tour restent en lice les candidats ou candidates ayant
 obtenu le plus de voix, leur nombre étant égal au double au plus de celui des
 postes à pourvoir. Si pour le dernier poste, il y a égalité de suffrages entre plusieurs candidats ou candidates, tous restent en lice.
+8
+
 9
 
 Si à l’issue du cinquième tour, aucun candidat ou aucune candidate n’est
@@ -1385,15 +1380,10 @@ Vote par assis et levé
 1
 Dans les cas ne suscitant aucune contestation, l’élection peut avoir lieu par
 assis et levé, sur proposition du Bureau.
-
-151.21
-
-26
-
-2
-
 L’élection a quand même lieu à bulletin secret si un député ou une députée le
 demande.
+2
+
 3
 
 Celui ou celle qui vote pour un candidat ou une candidate se lève.
@@ -1403,10 +1393,10 @@ Art. 84
 Réélection
 1
 Les élections ont lieu à bulletin secret.
-2
-
 Les candidats et candidates qui briguent un nouveau mandat se présentent à
 la réélection. Elle se déroule de la manière suivante:
+2
+
 a
 b
 c
@@ -1418,6 +1408,10 @@ Les membres du Grand Conseil peuvent biffer les noms de certains candidats et ca
 Les bulletins sur lesquels tous les noms ont été biffés ou qui ne comportent que des noms ajoutés entrent dans le calcul de la majorité absolue.
 Les candidats et candidates qui n’obtiennent pas la majorité absolue
 peuvent se présenter à l’élection au sens de l’article 85.
+
+27
+
+151.21
 
 Art. 85
 Election
@@ -1431,6 +1425,9 @@ c
 d
 e
 f
+g
+
+h
 
 Lorsque le nombre de candidats et candidates dépasse celui des sièges à
 pourvoir, le bulletin comporte autant de lignes vierges que de sièges à
@@ -1445,21 +1442,12 @@ Les bulletins blancs et les bulletins nuls ne sont pas pris en compte dans
 le calcul de la majorité absolue.
 Les candidats et candidates qui obtiennent moins de dix voix à partir du
 troisième tour de scrutin sont éliminés.
-
-27
-
-151.21
-
-g
-
 A partir du quatrième tour restent en lice les candidats ou candidates
 ayant obtenu le plus de voix, leur nombre étant égal au double au plus de
 celui des postes à pourvoir. Si pour le dernier poste, il y a égalité de suffrages entre plusieurs candidats ou candidates, tous restent en lice.
 Si à l’issue du cinquième tour, aucun candidat ni aucune candidate n’est
 élue, la procédure est suspendue. Le Bureau fixe la date du prochain
 scrutin.
-
-h
 
 Art. 86
 Droit supplétif
@@ -1477,13 +1465,17 @@ commissions.
 Si la commission compétente est favorable à la demande exprimée dans la
 pétition, elle peut déposer une intervention ou une initiative parlementaire. Sinon, elle propose au Grand Conseil de prendre connaissance de la pétition
 sans y donner d’autre suite.
-3
-
 Les dénonciations à l’autorité de surveillance sont traitées selon la procédure
 applicable aux pétitions.
-4
+3
+
+151.21
+
+28
 
 Les autres requêtes sont transmises à la commission compétente, qui y répond directement.
+4
+
 5
 
 Les requêtes anonymes sont irrecevables.
@@ -1495,19 +1487,14 @@ votation
 1
 Le Grand Conseil adopte les messages accompagnant les objets soumis à la
 votation populaire.
-2
-
 Il peut déléguer cette compétence à un de ses organes. Ce dernier est habilité à édicter des dispositions sur la forme des messages, la procédure d’élabo ration et les compétences.
-
-151.21
-
-28
+2
 
 10 Ressources financières du Grand Conseil
 Art. 89
 Compte spécial
 1
-Le Grand Conseil dispose de ses propres ressources inscrites au budget cantonal pour accomplir ses tâches.
+Le Grand Conseil dispose de ses propres ressources inscrites au budget cantonal pour accomplir ses tâches. *
 2
 
 Il tient un compte spécial.
@@ -1524,9 +1511,9 @@ Art. 91
 Tâches
 1
 Le Grand Conseil dispose de Services parlementaires.
+Les Services parlementaires rendent compte au Grand Conseil et à ses organes et travaillent selon leurs instructions.
 2
 
-Les Services parlementaires rendent compte au Grand Conseil et à ses organes et travaillent selon leurs instructions.
 3
 
 Ils assistent le Grand Conseil, ses organes et ses membres dans l’accomplissement de leurs tâches.
@@ -1534,33 +1521,35 @@ Ils assistent le Grand Conseil, ses organes et ses membres dans l’accomplissem
 
 a
 b
-c
-d
-e
-f
 
 Ils accomplissent en particulier les tâches suivantes pour le Grand Conseil:
 assurer le secrétariat du Bureau et des commissions du Grand Conseil;
 conseiller les organes et les membres du Grand Conseil sur les questions
 procédurales, juridiques et matérielles;
+
+29
+
+151.21
+
+c
+d
+
 conseiller la présidence du Grand Conseil pendant les séances plénières;
 préparer les projets, les projets législatifs et les affaires émanant du
 Grand Conseil;
 assurer l’information et la documentation;
 accomplir les tâches administratives.
 
+e
+f
+
 Art. 92
 Surveillance et direction
 1
 Les Services parlementaires sont placés sous la surveillance du Bureau.
-2
-
 Le secrétaire général ou la secrétaire générale du Grand Conseil est élue par
 le Grand Conseil sur proposition du Bureau. Il ou elle dirige les Services parlementaires.
-
-29
-
-151.21
+2
 
 Art. 93
 Finances et personnel
@@ -1573,11 +1562,11 @@ compte spécial du Grand Conseil.
 
 Le personnel des Services parlementaires est soumis à la législation cantonale sur le personnel, sauf disposition contraire de la législation sur le Grand
 Conseil.
-3
-
 Le Bureau crée les postes nécessaires à l’accomplissement des tâches des
 Services parlementaires. Il attribue chaque fonction à une classe de traitement
 après avoir entendu l’Office du personnel.
+3
+
 Art. 94
 Droit à l’information
 1
@@ -1594,7 +1583,11 @@ mesures nécessaires pour que le Grand Conseil et ses organes puissent accomplir
 2
 
 La Chancellerie d’Etat assure, pour le compte du Conseil-exécutif, la coordination des tâches avec le Grand Conseil, ses organes et les Services parlementaires.
+
+151.21
 3
+
+30
 
 Elle participe en particulier à la préparation et au déroulement des sessions.
 
@@ -1607,14 +1600,9 @@ Art. 96
 Administration cantonale
 1
 Le Grand Conseil, ses organes et les Services parlementaires par eux mandatés peuvent recourir aux services de l’administration cantonale pour accomplir leurs tâches.
-
-151.21
-
-30
-
+En cas de désaccord, le Bureau tranche après avoir entendu le Conseil-exécutif.
 2
 
-En cas de désaccord, le Bureau tranche après avoir entendu le Conseil-exécutif.
 3
 
 Les frais et les prestations ne sont pas facturés.
@@ -1624,11 +1612,11 @@ Conventions de prestations
 1
 Les prestations fournies par les Services parlementaires au Grand Conseil et
 à ses organes font l’objet d’une convention avec le Bureau.
-2
-
 Les prestations fournies par la Chancellerie d’Etat et, le cas échéant, d’autres
 services de l’administration cantonale au Grand Conseil et à ses organes font
 l’objet d’une convention passée entre le Bureau et le Conseil-exécutif.
+2
+
 3
 
 Les frais et les prestations ne sont pas facturés.
@@ -1653,22 +1641,17 @@ Attributions
 La Commission de rédaction examine les projets de révision constitutionnelle
 et de loi quant à la langue et à la systématique. Sur ordre du Grand Conseil ou
 d’une commission, elle examine également les projets de décret.
-2
-
 Elle assure la concordance des textes allemand et français et propose des
 modifications à la commission compétente.
-3
-
-Elle procède aux rectifications conformément aux dispositions de la loi du 18
-janvier 1993 sur les publications officielles (LPO)1).
-
-1)
-
-RSB 103.1
+2
 
 31
 
 151.21
+
+Elle procède aux rectifications conformément aux dispositions de la loi du 18
+janvier 1993 sur les publications officielles (LPO)1).
+3
 
 12 Commission d’enquête parlementaire
 Art. 100
@@ -1677,9 +1660,7 @@ Attributions, institution et organisation
 Si des événements d’une grande portée demandent à être clarifiés, le Grand
 Conseil peut instituer une commission d’enquête parlementaire (CEP) après
 avoir entendu le Conseil-exécutif, les tribunaux suprêmes, le Parquet général,
-la Direction de la magistrature ou les autres organisations chargées de tâches
-publiques. Il incombe principalement à la commission d’enquête de porter une
-appréciation politique.
+la Direction administrative de la magistrature ou les autres organisations chargées de tâches publiques. Il incombe principalement à la commission d’enquête de porter une appréciation politique. *
 2
 
 La commission d’enquête parlementaire est instituée par un arrêté du Grand
@@ -1687,10 +1668,10 @@ Conseil. Celui-ci définit la taille, la composition, le mandat, le secrétariat
 moyens financiers et les modalités de dissolution de la commission d’enquête
 parlementaire. Le Grand Conseil en élit ensuite les membres et le président ou
 la présidente.
-3
-
 La commission d’enquête parlementaire établit les faits et réunit des moyens
 d’appréciation. Elle présente un rapport et une proposition au Grand Conseil.
+3
+
 Art. 101
 Procédure
 1
@@ -1701,34 +1682,37 @@ de fonction.
 Les dispositions de la LPJA, du CPC et du Code de procédure pénale suisse
 du 5 octobre 2007 (Code de procédure pénale, CPP) 2) sont applicables par
 analogie à la constatation des faits et à l’administration des preuves.
-3
-
 Si l’enquête concerne uniquement ou principalement une personne déterminée, celle-ci peut seulement être entendue comme personne appelée à donner
 des renseignements au sens de l’article 178 CPP.
+3
+
 Art. 102
 Droit à l’information et secret de fonction
 1
 La commission d’enquête parlementaire dispose du même droit à l’information que les commissions de surveillance.
-2
 
-a
-b
-c
+1)
 2)
 
-Elle est en outre habilitée à
-exiger la production de tous les dossiers nécessaires à l’accomplissement
-de son mandat;
-entendre comme témoins des personnes au service du canton;
-interroger des personnes appelées à donner des renseignements;
+RSB 103.1
 RS 312.0
 
 151.21
+2
 
 32
 
-d
+Elle est en outre habilitée à
 
+a
+
+exiger la production de tous les dossiers nécessaires à l’accomplissement
+de son mandat;
+b
+entendre comme témoins des personnes au service du canton;
+c
+interroger des personnes appelées à donner des renseignements;
+d
 exiger de personnes et de services officiels hors de l’administration cantonale des renseignements écrits ou oraux et la production de documents,
 le droit de refuser de collaborer au sens des articles 160 ss CPC étant applicable;
 e
@@ -1737,10 +1721,10 @@ f
 procéder à des inspections des lieux.
 3
 Les personnes au service du canton (art. 45) sont tenues de témoigner de vant la commission d’enquête parlementaire à moins qu’elles ne soient interrogées en qualité de personnes appelées à fournir des renseignements.
-4
-
 Elles sont tenues au secret de fonction au sujet des faits portés à leur
 connaissance dans le cadre des investigations. Ces faits doivent être tenus secrets même après la fin des investigations ou des rapports de service.
+4
+
 Art. 103
 Droits des personnes concernées
 1
@@ -1752,50 +1736,48 @@ les dossiers, expertises, rapports et procès-verbaux d’audition de la commiss
 
 La commission d’enquête parlementaire peut restreindre ce droit ou le refuser
 si l’intérêt de l’enquête ou la protection d’autres personnes l’exigent.
-3
-
 Elle ne peut se référer qu’aux moyens de preuve dont les principaux éléments
 ont été communiqués aux personnes concernées et au sujet desquels elles ont
 été entendues.
+3
+
 4
 
 Une fois les investigations terminées et avant la présentation du rapport au
 Grand Conseil, la commission d’enquête donne aux personnes auxquelles des
 reproches ont été adressés la possibilité de s’exprimer. Les prises de position
 sont consignées en substance dans le rapport.
-Art. 104
-
-Droits du Conseil-exécutif, de la Direction de la magistrature et
-d’autres organisations chargées de tâches publiques
-1
-Le Conseil-exécutif a également le droit d’assister à l’administration des
-preuves au sens de l’article 102, alinéa 2, lettres b à f et de poser des ques tions complémentaires, ainsi que de consulter les dossiers, expertises, rapports et procès-verbaux d’audition de la commission d’enquête.
 
 33
 
 151.21
 
+Art. 104
+
+Droits du Conseil-exécutif, de la Direction administrative de la magistrature et d’autres organisations chargées de tâches publiques *
+1
+Le Conseil-exécutif a également le droit d’assister à l’administration des
+preuves au sens de l’article 102, alinéa 2, lettres b à f et de poser des ques tions complémentaires, ainsi que de consulter les dossiers, expertises, rapports et procès-verbaux d’audition de la commission d’enquête.
 2
 
 La commission d’enquête parlementaire peut restreindre ce droit ou le refuser
 si l’intérêt de l’enquête ou la protection des personnes concernées l’exigent.
 Dans ce cas, elle communique les principaux éléments au Conseil-exécutif
 oralement ou par écrit.
-3
-
 Le Conseil-exécutif peut s’exprimer sur les conclusions de l’enquête devant la
 commission d’enquête parlementaire, puis dans un rapport adressé au Grand
 Conseil. Si l’enquête concerne d’autres organisations chargées de tâches publiques, il peut préalablement inviter les organisations concernées à s’exprimer.
+3
+
 4
 
 Le Conseil-exécutif charge l’un de ses membres de le représenter devant la
 commission d’enquête parlementaire. Celui-ci peut à son tour charger une
 autre personne d’exercer les droits conférés au Conseil-exécutif en vertu de
 l’alinéa 1.
+Les présentes dispositions sont applicables par analogie à la Direction administrative de la magistrature. *
 5
 
-Les présentes dispositions sont applicables par analogie à la Direction de la
-magistrature.
 Art. 105
 Publication
 1
@@ -1809,13 +1791,17 @@ Art. 106
 Effet sur d’autres procédures et investigations
 1
 L’institution de la commission d’enquête parlementaire exclut que des investigations concernant les événements en cause soient menées par d’autres commissions parlementaires.
-2
-
 Les procédures administratives éventuellement en cours sont suspendues.
 Leur poursuite exige l’accord de la commission d’enquête.
+2
+
 3
 
 L’institution de la commission d’enquête parlementaire n’empêche pas l’engagement ou la poursuite d’une procédure civile, administrative ou pénale.
+
+151.21
+
+34
 
 13 Dispositions transitoires et dispositions finales
 Art. 107
@@ -1823,11 +1809,6 @@ Dispositions transitoires
 1
 Les finances du Secrétariat du parlement sont gérées par compte spécial du
 Grand Conseil du 1er janvier au 31 mai 2014.
-
-151.21
-
-34
-
 2
 
 Le Bureau selon l’ancien droit prend les décisions nécessaires à la mise en
@@ -1864,16 +1845,14 @@ Art. 110
 La présente loi entre en vigueur le 1er juin 2014, à l’exception de l’article 107.
 2
 
-L’article 107 entre en vigueur le 1er janvier 2014.
-
-Berne, le 4 juin 2013
-
 1)
 2)
 3)
 4)
 5)
 6)
+
+L’article 107 entre en vigueur le 1er janvier 2014.
 
 RSB 102.1
 RSB 107.1
@@ -1882,24 +1861,76 @@ RSB 153.01
 RSB 620.0
 622.1
 
+35
+Berne, le 4 juin 2013
+
+151.21
 Au nom du Grand Conseil,
 le président: Antener
 le chancelier: Auer
 
-35
-
 151.21
+
+36
 
 Tableau des modifications par date de décision
 Décision
 04.06.2013
 29.11.2021
 29.11.2021
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Entrée en vigueur
 01.01.2014
 01.06.2022
 01.06.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -1910,18 +1941,90 @@ Référence ROB
 Texte législatif
 Art. 77a
 Art. 77b
+Art. 2 al. 1, c
+Art. 4 al. 1
+Art. 40 al. 2
+Art. 44 al. 1
+Art. 48
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 48 al. 4
+Art. 49 al. 1
+Art. 49 al. 3
+Titre 5.2
+Art. 60 al. 1
+Art. 61 al. 2, c
+Art. 61 al. 3
+Art. 64 al. 1
+Art. 64 al. 2
+Art. 65 al. 1
+Art. 66 al. 1
+Art. 73 al. 1
+Art. 89 al. 1
+Art. 100 al. 1
+Art. 104
+Art. 104 al. 5
 
 première version
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 
 13-86
 22-041
 22-041
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+
+37
 
 151.21
-
-36
 
 Tableau des modifications par disposition
 Elément
@@ -1929,26 +2032,146 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 1, c
+Art. 4 al. 1
+Art. 40 al. 2
+Art. 44 al. 1
+Art. 48
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 48 al. 4
+Art. 49 al. 1
+Art. 49 al. 3
+Titre 5.2
+Art. 60 al. 1
+Art. 61 al. 2, c
+Art. 61 al. 3
+Art. 64 al. 1
+Art. 64 al. 2
+Art. 65 al. 1
+Art. 66 al. 1
+Art. 73 al. 1
 Art. 77a
 Art. 77b
+Art. 89 al. 1
+Art. 100 al. 1
+Art. 104
+Art. 104 al. 5
 
 04.06.2013
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 29.11.2021
 29.11.2021
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Entrée en vigueur
 01.01.2014
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.06.2022
 01.06.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
+modifié
+modifié
+titre modifié
+modifié
 
 13-86
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
+23-061
 22-041
 22-041
+23-061
+23-061
+23-061
+23-061
