@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Legge del 18 marzo 2016 sulle multe disciplinari (LMD)"
 short: "LMD"
 lang: "it"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20231001-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulle multe disciplinari
 
 (LMD)
 
-del 18 marzo 2016 (Stato 1° ottobre 2023)
+del 18 marzo 2016 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -139,7 +139,7 @@ La ricevuta per la multa disciplinare contiene le indicazioni seguenti:
 - d. l’importo della multa;
 - e. la descrizione degli oggetti e dei valori patrimoniali eventualmente confiscati;
 - f. il luogo e la data dell’emissione;
-- g. il cognome e il nome della persona che rilascia la ricevuta.
+- g.[^32] le informazioni che permettono di stabilire chi rilascia la ricevuta.
 
 <sup>2</sup>
 
@@ -155,7 +155,7 @@ Il modulo concernente il termine di riflessione contiene le indicazioni seguenti
 - h. l’importo della multa;
 - i. la descrizione degli oggetti e dei valori patrimoniali eventualmente messi al sicuro;
 - j. il luogo e la data dell’emissione;
-- k. il cognome e il nome della persona che rilascia il modulo.
+- k.[^33] le informazioni che permettono di stabilire chi rilascia il modulo.
 
 <sup>3</sup> Nei casi di cui all’articolo 7, il modulo concernente il termine di riflessione può essere apposto sul parabrezza. Al posto dei dati personali secondo il capoverso 2 lettera a è indicata la targa del veicolo.
 
@@ -177,7 +177,7 @@ Nella procedura della multa disciplinare non sono riscosse spese.
 
 <sup>1</sup> Il rappresentante dell’organo competente comunica all’imputato che egli può opporsi alla procedura della multa disciplinare.
 
-<sup>2</sup> Se l’imputato si oppone alla procedura, è avviato un procedimento penale ordinario; è fatto salvo l’articolo 15 capoverso 3 LUSN[^32].
+<sup>2</sup> Se l’imputato si oppone alla procedura, è avviato un procedimento penale ordinario; è fatto salvo l’articolo 15 capoverso 3 LUSN[^34].
 
 ###### Art. 14 Multa disciplinare nella procedura penale ordinaria
 
@@ -193,11 +193,11 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 17 Coordinamento
 
-All’entrata in vigore della legge del 20 giugno 2014[^33] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:
+All’entrata in vigore della legge del 20 giugno 2014[^35] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:
 
 Art. 1 cpv. 1 lett. a n. 12
 
-... [^34]
+... [^36]
 
 ###### Art. 18 Referendum ed entrata in vigore
 
@@ -205,7 +205,7 @@ Art. 1 cpv. 1 lett. a n. 12
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2020[^35]
+Data dell’entrata in vigore: 1° gennaio 2020[^37]
 
 Allegato
 
@@ -215,13 +215,13 @@ Allegato
 
 I
 
-La legge del 24 giugno 1970[^36] sulle multe disciplinari è abrogata.
+La legge del 24 giugno 1970[^38] sulle multe disciplinari è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^37]
+...[^39]
 
 [^1]: RS 101
 [^2]: FF 2015 869
@@ -254,9 +254,11 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^29]: RS 741.71
 [^30]: Nuovo testo giusta l’all. 1 n. II 1 della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
 [^31]: RS 311.0
-[^32]: RS 741.71
-[^33]: RS 817.0
-[^34]: Testo inserito qui avanti.
-[^35]: O del 16 gen. 2019 (RU 2019 527).
-[^36]: [RU 1972 666, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291]
-[^37]: Le mod. possono essere consultate alla RU 2017 6559.
+[^32]: Nuovo testo giusta l’all. 1 n. 8 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^33]: Nuovo testo giusta l’all. 1 n. 8 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^34]: RS 741.71
+[^35]: RS 817.0
+[^36]: Testo inserito qui avanti.
+[^37]: O del 16 gen. 2019 (RU 2019 527).
+[^38]: [RU 1972 666, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291]
+[^39]: Le mod. possono essere consultate alla RU 2017 6559.
