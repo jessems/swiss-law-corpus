@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Ordinanza del 29 marzo 2017 sulle strutture dell'esercito (OStrE)"
 short: "OStrE"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-218-20230101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-218-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle strutture dell’esercito
 
 (OStrE)
 
-del 29 marzo 2017 (Stato 1° gennaio 2023)
+del 29 marzo 2017 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -238,7 +238,7 @@ Allegato 1
 |  |  |  | Battaglione di supporto sanitario 9 |
 |  | Ambito sanitario |  |  |
 |  | Stato maggiore sanitario |  |  |
-| Base d’aiuto alla condotta dell’esercito |  |  |  |
+| Comando Ciber |  |  |  |
 |  | Brigata d’aiuto alla condotta 41 |  |  |
 |  |  |  | Comando aiuto alla condotta Sistemi/Istruzione/Supporto |
 |  |  |  | Battaglione di stato maggiore della brigata d’aiuto alla condotta 41 |
