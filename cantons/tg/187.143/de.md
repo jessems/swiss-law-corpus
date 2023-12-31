@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.143"
 title: "Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.143/versions/2038/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.143/versions/2745/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18401"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau
 
-vom 27.06.2016 (Stand 01.01.2021)
+(Entschädigungsverordnung)
+
+vom 27.06.2016 (Stand 01.01.2024)
 
 # 1. Allgemeine Bestimmungen
 
@@ -54,15 +56,15 @@ vom 27.06.2016 (Stand 01.01.2021)
 <sup>1</sup> Den Pfarrern, Pfarrerinnen, Diakonen und Diakoninnen, sozialdiakonischen Mitarbeitenden sowie Katecheten oder Katechetinnen werden an Kursbesuche, die von der zuständigen Instanz bewilligt worden sind, auf Gesuch hin folgende Beiträge und Entschädigungen ausgerichtet:
 
 - 1. Beitrag an die reinen Kurskosten:
-  -  für kantonale, vom Kirchenrat als obligatorisch erklärte Kurse: Landeskirche 100 %;
-  -  für kantonale, vom Kirchenrat empfohlene freiwillige Kurse und Supervision: Landeskirche 50 %, Kirchgemeinde 50 %;
-  -  für übrige Kurse und Supervision: Landeskirche 30 %, Kirchgemeinde 50 – 70 %;
-  -  für Overheadkosten, die von offiziellen schweizerischen landeskirchlichen Anbietern in Rechnung gestellt werden: Landeskirche 100 %.
+  -  für kantonale, vom Kirchenrat als obligatorisch erklärte Kurse: Landeskirche 100 %
+  -  für kantonale, vom Kirchenrat empfohlene freiwillige Kurse und Supervision: Landeskirche 50 %, Kirchgemeinde 50 %
+  -  für übrige Kurse und Supervision: Landeskirche 30 %, Kirchgemeinde 50 – 70 %
+  -  für Overheadkosten, die von offiziellen schweizerischen landeskirchlichen Anbietern in Rechnung gestellt werden: Landeskirche 100 %
 - 2. Als maximale Nettokosten für Kursgeld, Verpflegung und Unterkunft werden Fr. 2'500 pro Woche beziehungsweise Fr. 500 pro Kurstag anerkannt, miteingerechnet allfällige in Rechnung gestellte Overheadkosten.
 - 3. Anstelle von Kursen können pro Jahr maximal 10 Stunden Einzelsupervision in Anspruch genommen werden. Als maximale Kosten für Einzel-Supervision werden pro Stunde Fr. 160 anerkannt.
 - 4. Verpflegung und Unterkunft: Kursteilnehmende leisten einen Selbstbehalt von 25 % der Kosten für Verpflegung und Unterkunft. Der Restbetrag, höchstens aber Fr. 135 für die Vollpension pro Tag, wird aufgeteilt wie die reinen Kurskosten.
 
-<sup>2</sup> Den von der Kantonalkirche Angestellten werden für bewilligte Weiterbildungen die Kurskosten sowie die Kosten für Unterkunft und Verpflegung nach Abzug des Selbstbehalts zu 100 % erstattet.
+<sup>2</sup> Den von der Kantonalkirche Angestellten und den Mitgliedern des Kirchenrates werden für bewilligte Weiterbildungen die Kurskosten sowie die Kosten für Unterkunft und Verpflegung nach Abzug des Selbstbehalts zu 100 % erstattet. \*
 
 <sup>3</sup> An Kosten für Reise und Kursmaterial werden keine Beiträge ausgerichtet.
 
@@ -167,9 +169,9 @@ Halbtagessitzungen sind Sitzungen, die weder länger als 4 Stunden dauern noch d
 
 <sup>1</sup> An Gemeinden, die Praktikanten oder Praktikantinnen beziehungsweise Auszubildende im diakonischen Dienst beschäftigen, zahlt die Landeskirche folgenden Anteil an die Praktikumsentschädigungen beziehungsweise Lohnkosten: \*
 
-- 1. \* 50 %, höchstens jedoch Fr. 600 pro Monat beziehungsweise maximal Fr. 7'200 pro Jahr für Praktika, die in keinem direkten Zusammenhang mit einer kirchlichen diakonischen Ausbildung stehen;
-- 2. \* 50 %, höchstens jedoch Fr. 800 pro Monat beziehungsweise maximal Fr. 9'600 pro Jahr für Praktika, die im Zusammenhang mit einer vollzeitlichen kirchlichen diakonischen Ausbildung stehen;
-- 3. \* 50 %, höchstens jedoch Fr. 1'200 pro Monat beziehungsweise maximal Fr. 15'600 pro Jahr für Ausbildungsplätze von berufsbegleitend Studierenden am TDS Aarau.
+- 1. \* 50 %, höchstens jedoch Fr. 600 pro Monat beziehungsweise maximal Fr. 7'200 pro Jahr für Praktika, die in keinem direkten Zusammenhang mit einer kirchlichen diakonischen Ausbildung stehen
+- 2. \* 50 %, höchstens jedoch Fr. 800 pro Monat beziehungsweise maximal Fr. 9'600 pro Jahr für Praktika, die im Zusammenhang mit einer vollzeitlichen kirchlichen diakonischen Ausbildung stehen
+- 3. \* 50 %, höchstens jedoch Fr. 1'200 pro Monat beziehungsweise maximal Fr. 15'600 pro Jahr für Ausbildungsplätze von berufsbegleitend Studierenden am TDS Aarau
 
 <sup>2</sup> An die Sozialkosten der Praktikumsentschädigungen gemäss Abs. 1 Ziff. 1 und Ziff. 2 werden von der Landeskirche keine Anteile an die Gemeinden entrichtet. \*
 
@@ -177,17 +179,14 @@ Halbtagessitzungen sind Sitzungen, die weder länger als 4 Stunden dauern noch d
 
 ###### § 17 Fahrtentschädigung
 
-<sup>1</sup> Für Reisen zum Sitzungs- oder Tätigkeitsort wird eine Fahrtentschädigung nach folgenden Ansätzen ausgerichtet:
-
-- 1. Öffentliche Verkehrsmittel: Billett 2. Klasse;
-- 2. \* Auto: Fr. 0.65 pro Kilometer für unvermeidliche Autofahrten.
+<sup>1</sup> Für Reisen zum Sitzungs- oder Tätigkeitsort wird eine Fahrtentschädigung in der Höhe der Kosten für das Billett 2. Klasse des öffentlichen Verkehrs ausgerichtet, unabhängig davon, ob die Fahrt mit dem öffentlichen Verkehr oder mit einem anderen Verkehrsmittel erfolgt ist. \*
 
 ###### § 18 Unterkunft und Verpflegung
 
 <sup>1</sup> Bei Verpflichtungen, die eine auswärtige Übernachtung bedingen, werden für Unterkunft und Verpflegung ausgerichtet:
 
-- 1. Für Übernachtung/Frühstück: Effektive Kosten, maximal Fr. 150;
-- 2. Pro Hauptmahlzeit: maximal Fr. 35.
+- 1. Für Übernachtung/Frühstück: Effektive Kosten, maximal Fr. 150
+- 2. Pro Hauptmahlzeit: maximal Fr. 35
 
 <sup>2</sup> Die Kosten für das gemeinsam eingenommene Mittagessen der Mitglieder der Synode anlässlich von ganztägigen Sitzungen werden durch die Landeskirche übernommen.
 
@@ -199,6 +198,7 @@ Halbtagessitzungen sind Sitzungen, die weder länger als 4 Stunden dauern noch d
 |---|---|---|---|---|
 | Erlass | 27.06.2016 | 01.01.2017 | Erstfassung | 43/2016 |
 | § 4 Abs. 2 | 27.11.2017 | 01.01.2018 | geändert | 52/2017 |
+| § 6 Abs. 2 | 26.06.2023 | 01.01.2024 | geändert | 52/2023 |
 | Titel 7. | 01.12.2020 | 01.01.2021 | geändert | 50/2020 |
 | § 15 Abs. 1 | 01.12.2020 | 01.01.2021 | geändert | 50/2020 |
 | § 16 Abs. 1 | 27.11.2017 | 01.01.2018 | geändert | 52/2017 |
@@ -206,4 +206,7 @@ Halbtagessitzungen sind Sitzungen, die weder länger als 4 Stunden dauern noch d
 | § 16 Abs. 1, 2. | 27.11.2017 | 01.01.2018 | eingefügt | 52/2017 |
 | § 16 Abs. 1, 3. | 27.11.2017 | 01.01.2018 | eingefügt | 52/2017 |
 | § 16 Abs. 2 | 27.11.2017 | 01.01.2018 | geändert | 52/2017 |
+| § 17 Abs. 1 | 26.06.2023 | 01.01.2024 | geändert | 52/2023 |
+| § 17 Abs. 1, 1. | 26.06.2023 | 01.01.2024 | aufgehoben | 52/2023 |
 | § 17 Abs. 1, 2. | 01.12.2020 | 01.01.2021 | geändert | 50/2020 |
+| § 17 Abs. 1, 2. | 26.06.2023 | 01.01.2024 | aufgehoben | 52/2023 |
