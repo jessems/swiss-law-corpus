@@ -1,335 +1,255 @@
 ---
 jurisdiction: "BL"
 number: "842"
-title: "Gesetz über die Wohnbau- und Eigentumsförderung"
+title: "Gesetz über die Wohnbauförderung"
 lang: "de"
-version: "1991-01-01"
-source: "https://www.lexfind.ch/tolv/221879/de"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/842/versions/3626/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3456"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 842
 
-Gesetz
-über die Wohnbau- und Eigentumsförderung
-Vom 29. Januar 1990 (Stand 1. Januar 1991)
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 106 der Verfassung
-des Kantons Basel-Landschaft vom 17. Mai 19841), beschliesst:2)
-§ 1
-Zweck
-1
-Das Gesetz bezweckt die Förderung günstigen Wohnraums für Bevölkerungskreise in bescheidenen und mittleren finanziellen Verhältnissen. Der
-Kanton fördert zudem ganz allgemein die Bildung von selbstgenutztem Wohneigentum.
-2
-Der Kanton gewährt Beiträge zur Senkung der finanziellen Belastung aus den
-Mietpreisen sowie den Lasten, die aus dem Eigentum erwachsen, und kann
-genossenschaftliche oder genossenschaftsähnliche Wohnformen fördern.
-3
-Beiträge werden nur für Liegenschaften geleistet, die den Anforderungen der
-Raumplanung entsprechen, bodensparend und baulich zweckmässig gestaltet
-sind.
-4
-Der Kanton unterstützt das Sparen im Hinblick auf den Erwerb oder Bau von
-Wohneigentum (Bausparen).
-§ 2
-Massnahmen
-1
-Die Beiträge werden ausgerichtet als:
-a.
-kantonale Zusatzverbilligung
-1.
-zur Ergänzung oder nach Ausschöpfung der Massnahmen gemäss
-dem eidgenössichen Wohnbau- und Eigentumsförderungsgesetz
-vom 4. Oktober 19743) (kurz: WEG);
-2.
-zur Ergänzung einer Grundverbilligung gemäss Buchstabe b;
-3.
-zur Ergänzung einer mindestens gleichwertigen Verbilligung durch
-Dritte;
-b.
-Grundverbilligung durch den Kanton nach den Grundsätzen des WEG,
-Sofern diese nicht vom Bund zugesichert wird;
-c.
-Bausparprämien in der doppelten Höhe von entsprechenden Sonderkonditionen von Finanzinstituten wie Banken und Versicherungen.
-
-1) GS 29.276, SGS 100
-2) In der Volksabstimmung vom 23. September 1990 angenommen.
-3) SR 843
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 30.393
-
-2
-
-842
-
-Der Kanton kann ferner Bürgschaften zu den Bedingungen des WEG 4) vermitteln oder gewähren, wenn die hiefür bereitgestellten Mittel des Bundes erschöpft sind.
-3
-Die einzelnen Massnahmen können nur im Rahmen der verfügbaren Kredite
-durchgeführt werden, sofern nicht aufgrund früherer Verfügungen ein Anspruch
-besteht.
-2
-
-§ 3
-Begünstigte
-1
-Kantonale Zusatzverbilligungen werden an die Bewohner und Bewohnerinnen, die übrigen Leistungen an die Bauträgerschaft oder deren Dachorganisationen ausgerichtet.
-2
-Leistungen, die Bauträgerschaften gewährt werden, sind den Mietern und
-Mieterinnen weiterzugeben.
-§ 4
-Beteiligung von Bund und Gemeinden
-1
-Die Massnahmen können als Ergänzung zu solchen des Bundes oder eigenständig durchgeführt werden.
-2
-Der Kanton kann seine Leistungen von höchstens gleich hohen Beiträgen der
-Gemeinden und von der Ausschöpfung der Bundesbeiträge abhängig machen.
-3
-Die Gemeinden sind verpflichtet, ihren Anteil zu übernehmen, sofern sie bei
-der Erstellung der Liegenschaft die Bedürfnisfrage bejaht haben.
-§ 5
-Eigene Massnahmen der Gemeinden
-1
-Die Gemeinden können von der kantonalen Regelung unabhängige oder ergänzende Massnahmen im Sinne von § 1 treffen.
-§ 6
-Allgemeine Erfordernisse für die kantonale Zusatzverbilligung
-1
-Die Beiträge richten sich nach der finanziellen Belastung durch Miete bzw.
-Lasten, die aus dem Eigentum erwachsen, nach Einkommen und Vermögen
-sowie Kinderzahl der Bezüger und Bezügerinnen.
-2
-Die Zimmerzahl soll in einem angemessenen Verhältnis zur Zahl der Bewohner und Bewohnerinnen stehen.
-§ 7
-Wohnsitz
-1
-Eine Zusatzverbilligung wird an Personen ausgerichtet, welche das Kantonsbürgerrecht besitzen oder seit mindestens 2 Jahren ununterbrochen im Kanton
-wohnen.
-
-4) SR 843
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 30.393
-
-3
-
-842
-
-Über Ausnahmen in Härtefällen entscheidet die zuständige Direktion 5) im Einvernehmen mit der Gemeinde. Sie kann ihre Kompetenz an die zuständige
-Dienststelle6) delegieren.
-3
-Die Gemeinden können keine eigene Karenzfrist vorschreiben, wenn der
-Kanton seine Leistungen von der Ausrichtung kommunaler Beiträge abhängig
-macht.
-2
-
-§ 8
-Finanzierung
-1
-Beiträge, die aufgrund früherer Erlasse und dieses Gesetzes ausgerichtet
-worden sind und zurückbezahlt werden, fliessen in einen Fonds zur Förderung
-des Wohnungsbaues. Die Mittel dieses Fonds dienen der Mitfinanzierung der
-Beiträge, die der Kanton aufgrund dieses Gesetzes und des Gesetzes vom 21.
-Mai 19537) über die Beitragsleistung an Umbauten und Sanierungen zur Beschaffung zusätzlichen billigen Wohnraumes (Umbau- und Sanierungsaktion)
-ausrichtet.
-2
-Wenn dieser Fonds ausgeschöpft ist, gehen sie zulasten der allgemeinen
-Rechnung. In diesem Fall beschliesst der Landrat die entsprechenden Voranschlagskredite.
-§ 9
-Zuständigkeit des Landrates
-1
-Der Landrat regelt die Einzelheiten durch Dekret, insbesondere:
-a.
-den Kreis der Begünstigten,
-b.
-die Voraussetzungen für Leistungen,
-c.
-die Art und den Umfang der einzelnen Leistungen,
-d.
-die Auflagen und Bedingungen.
-§ 10
-Zweckerhaltung
-1
-Ist für ein Objekt eine kantonale Grundverbilligung bewilligt, so wird bis zur ordentlichen Tilgung der Grundverbilligungsvorschüsse ein Zweckentfremdungsverbot festgelegt. Dieses dauert mindestens 25 Jahre. In besonderen Fällen
-kann das Zweckentfremdungsverbot aufgehoben werden, sofern die Grundverbilligungsvorschüsse vollständig zurückbezahlt sind.
-2
-Die Handänderung eines Objektes, das mit einem Zweckentfremdungsverbot
-belegt oder mit Hilfe von Bausparprämien erworben bzw. erstellt worden ist,
-muss vor der Eigentumsübertragung der Vollzugsinstanz angezeigt werden.
-3
-Werden Leistungen aus diesem Gesetz nicht zweckgemäss verwendet oder
-Auflagen und Bedingungen nicht eingehalten, so sind die Leistungen ganz
-oder teilweise zu sperren. Unrechtmässig bezogene Leistungen sind mit Zinsen zurückzuzahlen.
-5) Volkswirtschafts- und Gesundheitstsdirektion.
-6) Kantonales Amt für Industrie, Gewerbe und Arbeit.
-7) GS 20.620, SGS 843
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 30.393
-
-4
-
-842
-
-§ 11
-Grundpfandverschreibung, Anmerkung im Grundbuch
-1
-Für die Grundverbilligungsvorschüsse ist eine Grundpfandverschreibung gemäss [[Artikel 824 ff.] ZGB8) zu errichten.
-2
-Das Zweckentfremdungsverbot ist als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
-3
-Eintragungen und Anmerkungen gemäss diesem Gesetz sind gebührenfrei.
-§ 12
-Auskunftspflicht, Irreführung
-1
-Wer Leistungen aus diesem Gesetz beansprucht, hat der von der zuständi gen Direktion9) bezeichneten Dienststelle10) Einsicht in alle sachbezüglichen
-Unterlagen zu gewähren und wahrheitsgetreu alle erforderlichen Auskünfte zu
-erteilen.
-2
-Die finanzielle Lage der gesuchstellenden Person ist bei der kantonalen oder
-kommunalen Steuerverwaltung durch einen Ausweis über Vermögen und Einkommen festzustellen.
-3
-Wird die Auskunftspflicht verletzt, werden Behörden durch unrichtige Angaben oder Unterdrückung von Tatsachen irregeführt oder wird eine solche Irreführung versucht, kann die Zusicherung oder Ausrichtung von Leistungen verweigert werden. Bereits erfolgte Leistungen können mit Zinsen zurückgefordert
-werden. Fehlbare können zudem von der Gewährung künftiger Leistungen
-ausgeschlossen werden.
-4
-Die strafrechtliche Verfolgung bleibt vorbehalten.
-§ 13
-Beschwerderecht
-1
-Das Beschwerderecht richtet sich nach dem Verwaltungsverfahrensgesetz
-vom 13. Juni 198811).
-§ 14
-Vollzug
-1
-Der Regierungsrat regelt den Vollzug dieses Gesetzes.
-§ 15
-Aufhebung bisherigen Rechts
-1
-Das Gesetz vom 21. Mai 195312) über die Beitragsleistung an einfache Wohnbauten für Familien in bescheidenen finanziellen Verhältnissen und an Alterswohnungen wird aufgehoben.
-2
-Leistungsverhältnisse, die gestützt auf den in Absatz 1 genannten Erlass begründet wurden, behalten ihre Gültigkeit.
-8) SR 210
-9) Volkswirtschafts- und Gesundheitsdirektion.
-10) Kantonales Amt für Industrie, Gewerbe und Arbeit.
-11) GS 29.677
-12) GS 20.609
+Gesetz<br>über die Wohnbauförderung
 
-* Änderungstabellen am Schluss des Erlasses
+(Wohnbauförderungsgesetz, WBFG)
 
-GS 30.393
+Vom 30.03.2023 (Stand 01.01.2024)
 
-842
+Der Landrat des Kantons Basel-Landschaft,
 
-5
+gestützt auf § 63 Abs. 1 und § 106a der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
-§ 16
-Übergangsbestimmung
-1
-Dieses Gesetz kann während eines Jahres nach seinem Inkrafttreten durch
-die Standortgemeinde und die kantonale Vollzugsinstanz auch für früher gemäss WEG13) erstellte Bauten als anwendbar erklärt werden, sofern beide das
-Bedürfnis im Einzelfall bejahen.
-§ 17
-Inkrafttreten
-1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes. 14)
+beschliesst:[^2]
 
-13) SR 843
-14) Mit RRB vom 30. Oktober 1990 auf den 1. Januar 1991 in Kraft gesetzt.
+# 1 Allgemeine Bestimmungen
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 1 Fördergrundsätze
 
-GS 30.393
+<sup>1</sup> Das Gesetz bezweckt die Förderung von Wohnraum im Kanton Basel-Landschaft für Bevölkerungskreise in bescheidenen und mittleren finanziellen Verhältnissen.
 
-842
+<sup>2</sup> Der Kanton fördert gestützt auf dieses Gesetz folgende Bereiche:
 
-6
+- a. Erwerb oder Bau von selbst genutztem Wohneigentum;
+- b. energetische Massnahmen an selbst genutztem Wohneigentum;
+- c. Bereitstellung von Wohnraum durch gemeinnützige Wohnbauträger;
+- d. altersgerechtes Wohnen.
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+<sup>3</sup> Leistungen aufgrund dieses Gesetzes können nicht für Zweitwohnsitze oder Ferienwohnungen beansprucht werden.
 
-Inkraft seit
+###### § 2 Zweckerhaltung
 
-Element
+<sup>1</sup> Die kantonale Förderung darf zu keinen anderen Zwecken als für den geförderten Wohnraum verwendet werden.
 
-Wirkung
+<sup>2</sup> Als Zweckentfremdung gilt die Verwendung von Wohnraum als Verwaltungsräume oder zu gewerblichen Zwecken (objektive Zweckentfremdung) oder das Nichterfüllen von Förderungsbedingungen durch Empfängerinnen oder Empfänger von kantonalen Fördermassnahmen (subjektive Zweckentfremdung).
 
-Publiziert mit
+###### § 3 Begriffe
 
-29.01.1990
+<sup>1</sup> Als Wohnraum gelten alle ständig dem Wohnen dienenden Räume.
 
-01.01.1991
+<sup>2</sup> Als Wohneigentum gelten selbst genutzte Häuser und Wohnungen im Allein-, Gesamt- oder Miteigentum.
 
-Erlass
+<sup>3</sup> Als Haushalt gilt die Gesamtheit aller Bewohnerinnen und Bewohner, die in derselben Wohneinheit leben (Familienhaushalt und Einpersonenhaushalt).
 
-Erstfassung
+<sup>4</sup> Als Kinder gelten leibliche, Stief- und Adoptivkinder.
 
-GS 30.393
+<sup>5</sup> Bezüglich der Anforderungen an Organisationen des gemeinnützigen Wohnungsbaus gelten die Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom 21. März 2003[^3] sowie die Verordnung über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsverordnung, WFV) vom 26. November 2003[^4].
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 4 Massnahmen des Bundes und der Gemeinden
 
-GS 30.393
+<sup>1</sup> Die Massnahmen des Kantons können als Ergänzung zu solchen des Bundes oder eigenständig durchgeführt werden.
 
-842
+<sup>2</sup> Die Gemeinden können von der kantonalen Regelung unabhängige oder ergänzende Massnahmen im Sinne von § 1 treffen.
 
-7
+# 2 Förderung des selbst genutzten Wohneigentums
 
-Änderungstabelle - Nach Artikel
-Element
+## 2.1 Bausparprämie
 
-Beschlussdatum
+###### § 5 Bausparprämie
 
-Inkraft seit
+<sup>1</sup> Der Kanton gewährt beim erstmaligen entgeltlichen Erwerb oder Bau von selbst genutztem Wohneigentum im Kanton Basel-Landschaft eine Bausparprämie.
 
-Wirkung
+<sup>2</sup> Die Bausparprämie wird nach Einzug in das selbst genutzte Wohneigentum einmal pro Haushalt gewährt.
 
-Publiziert mit
+###### § 6 Voraussetzungen
 
-Erlass
+<sup>1</sup> Eine Bausparprämie wird gewährt, wenn:
 
-29.01.1990
+- a. für mindestens 5 bis maximal 10 Jahre Sparrücklagen bei einem anerkannten schweizerischen Finanzinstitut geäufnet werden;
+- b. die Sparrücklagen von Personen geäufnet werden, die volljährig sind und bei Abschluss des Sparvertrags seit mindestens 2 Jahren ihren Wohnsitz im Kanton Basel-Landschaft haben;
+- c. Einkommen und Vermögen bei Abschluss des Sparvertrags eine bestimmte Höhe nicht übersteigen;
+- d. ein Mindestsparbetrag von CHF 50'000.– geäufnet wird; und
+- e. die Sparrücklagen innerhalb von 3 Jahren nach Ablauf der maximalen Spardauer zweckgemäss verwendet werden.
 
-01.01.1991
+###### § 7 Rückerstattung
 
-Erstfassung
+<sup>1</sup> Die Bausparprämie ist zurückzuerstatten, sofern das selbst genutzte Wohneigentum innert 5 Jahren nach deren Ausrichtung veräussert oder zweckentfremdet wird.
 
-GS 30.393
+<sup>2</sup> Die Pflicht zur Rückerstattung der Bausparprämie entfällt, wenn:
 
-* Änderungstabellen am Schluss des Erlasses
+- a. der Verkaufserlös innerhalb von 1 Jahr erneut für den Erwerb oder Bau von selbst genutztem Wohneigentum im Kanton Basel-Landschaft verwendet wird; oder
+- b. die Veräusserung infolge Tod, Scheidung, gerichtlicher Auflösung einer eingetragenen Partnerschaft, Invalidität oder beruflich bedingtem Wohnortswechsel erfolgen muss.
 
-GS 30.393
+## 2.2 Energieprämie
 
-Erlasstitel
+###### § 8 Energieprämie
 
-Gesetz über die Wohnbau- und Eigentumsförderung
+<sup>1</sup> Der Kanton gewährt für energetische Massnahmen an selbst genutztem Wohneigentum im Kanton Basel-Landschaft eine Energieprämie.
 
-SGS-Nr.
+<sup>2</sup> Eine Energieprämie wird pro Liegenschaft gewährt.
 
-842
+<sup>3</sup> Eine Energieprämie kann bis zu einem bestimmten Maximalbetrag mehrmals für unterschiedliche Fördergegenstände gewährt werden.
 
-GS-Nr.
+###### § 9 Voraussetzungen
 
-30.393
+<sup>1</sup> Eine Energieprämie wird gewährt, wenn:
 
-Erlassdatum 29. Januar 1990 (LRV 1988-139)
-In Kraft seit
+- a. die Begünstigten volljährig sind und spätestens nach Abschluss der Arbeiten ihren Wohnsitz im Kanton Basel-Landschaft haben;
+- b. Einkommen und Vermögen beim Einreichen des Gesuchs eine bestimmte Höhe nicht übersteigen; und
+- c. finanzielle Mittel in der Höhe von mindestens CHF 2'500.– eingesetzt werden.
 
-1. Januar 1991
+# 3 Förderung des gemeinnützigen Wohnungsbaus
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
+###### § 10 Beratung
 
-GS-Nr.
+<sup>1</sup> Der Kanton berät Organisationen des gemeinnützigen Wohnungsbaus im Hinblick auf den Kauf und die Projektierung des Neu-, Um- und Ausbaus sowie die Sanierung von Mietwohnraum im Kanton Basel-Landschaft.
 
-In Kraft seit
+<sup>2</sup> Der Kanton berät Organisationen des gemeinnützigen Wohnungsbaus mit Sitz im Kanton Basel-Landschaft im Hinblick auf die Entwicklung ihrer Organisation und die Sicherstellung einer nachhaltigen Finanzstruktur.
 
-Bemerkungen
+<sup>3</sup> Der Regierungsrat kann eine geeignete Institution mit der Beratung betrauen.
+
+###### § 11 Verbürgte Darlehen für Projektentwicklungen
+
+<sup>1</sup> Zwecks Förderung der Entwicklung von Projekten für den Neu-, Um- und Ausbau, die Sanierung sowie den Kauf von Mietwohnraum im Kanton Basel-Landschaft ermöglicht der Kanton zugunsten von Organisationen des gemeinnützigen Wohnungsbaus zinsvergünstigte Darlehen.
+
+<sup>2</sup> Mit der Vergabe von Darlehen können Zielsetzungen zu Kostenlimiten und zur Sicherstellung der Nachhaltigkeit und Qualität sowie wohnpolitische Zielsetzungen vorgegeben werden.
+
+<sup>3</sup> Der Regierungsrat kann eine geeignete Institution mit der Vergabe von Darlehen betrauen.
+
+<sup>4</sup> Der Kanton trägt das Ausfallrisiko der beauftragten Institution im Rahmen einer Bürgschaft.
+
+###### § 12 Erwerb und Abgabe von Grundstücken im Baurecht
+
+<sup>1</sup> Der Kanton räumt Organisationen des gemeinnützigen Wohnungsbaus ein Baurecht an kantonseigenen Grundstücken ein.
+
+<sup>2</sup> Der Kanton sieht bei der Festlegung des massgeblichen Baurechtszinssatzes einen Abschlag vor. Der jeweils gültige hypothekarische Referenzzinssatz darf nicht unterschritten werden.
+
+<sup>3</sup> Mit der Abgabe von Grundstücken im Baurecht können Auflagen zu Kostenlimiten und zur Sicherstellung der Nachhaltigkeit und Qualität sowie wohnpolitische Auflagen gemacht werden.
+
+<sup>4</sup> Der Kanton erwirbt die erforderlichen Grundstücke.
+
+<sup>5</sup> Der Regierungsrat kann eine geeignete Institution in Zusammenarbeit mit der zuständigen Behörde mit der Identifikation von geeigneten Grundstücken betrauen.
+
+# 4 Förderung des altersgerechten Wohnens
+
+###### § 13 Information und Beratung
+
+<sup>1</sup> Der Kanton fördert die Information und die Beratung zum altersgerechten Wohnen in bestehendem Wohnraum im Kanton Basel-Landschaft.
+
+<sup>2</sup> Die Beratung kann in Anspruch genommen werden von:
+
+- a. Mieterinnen und Mietern;
+- b. Bewohnerinnen und Bewohnern von selbst genutztem Wohneigentum;
+- c. natürlichen Personen als Eigentümerinnen und Eigentümer von maximal 8 Mietwohneinheiten; und
+- d. Organisationen des gemeinnützigen Wohnungsbaus.
+
+<sup>3</sup> Der Regierungsrat kann geeignete Institutionen mit der Beratung betrauen.
+
+###### § 14 Prämie für altersgerechte Umbauten
+
+<sup>1</sup> Der Kanton gewährt nach vorgängiger Beratung gemäss § 13 und mit Vorliegen einer schriftlichen Empfehlung der Beratungsstelle folgenden Anspruchsgruppen eine Prämie für altersgerechte Umbauten von bestehendem Wohnraum im Kanton Basel-Landschaft:
+
+- a. Bewohnerinnen und Bewohnern von selbst genutztem Wohneigentum;
+- b. natürlichen Personen als Eigentümerinnen und Eigentümer von maximal 8 Mietwohneinheiten; und
+- c. Organisationen des gemeinnützigen Wohnungsbaus für Siedlungen mit maximal 8 Mietwohneinheiten.
+
+<sup>2</sup> Mindestens 1 Bewohnerin oder Bewohner von selbst genutztem Wohneigentum oder von einer Mietwohneinheit muss bei der Einreichung eines Gesuchs das ordentliche Rentenalter gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^5] erreicht haben.
+
+<sup>3</sup> Das Einkommen und Vermögen von Bewohnerinnen und Bewohnern von selbst genutztem Wohneigentum darf beim Einreichen des Gesuchs eine bestimmte Höhe nicht übersteigen.
+
+<sup>4</sup> Die Prämie für altersgerechte Umbauten wird ausgerichtet für bauliche Massnahmen im Bereich der Erschliessung und der sanitären Anlagen, wenn für eine Bewohnerin oder einen Bewohner ein spezifischer Bedarf nachgewiesen wird.
+
+<sup>5</sup> Eine Prämie für altersgerechte Umbauten kann bis zu einem bestimmten Maximalbetrag mehrmals für unterschiedliche Fördergegenstände gewährt werden.
+
+<sup>6</sup> Der Kanton kann eine geeignete Institution mit der Überprüfung des Bauvorhabens betrauen.
+
+# 5 Vollzug
+
+###### § 15 Behördliche Zusammenarbeit
+
+<sup>1</sup> Zur Überprüfung der Voraussetzungen von Leistungen nach diesem Gesetz arbeiten die zuständigen Behörden mit dem Bund, den kantonalen und kommunalen Behörden zusammen.
+
+<sup>2</sup> Die zuständigen Behörden sind insbesondere berechtigt, die finanzielle Lage einer gesuchstellenden Person bei der kantonalen und kommunalen Steuerverwaltung durch den Ausweis über Einkommen und Vermögen festzustellen.
+
+###### § 16 Auskunftspflicht
+
+<sup>1</sup> Wer Leistungen nach diesem Gesetz beansprucht, hat der zuständigen Behörde oder einer beauftragten Institution Einsicht in alle sachbezüglichen Unterlagen zu gewähren und wahrheitsgetreu alle erforderlichen Auskünfte zu erteilen.
+
+<sup>2</sup> Wird die Auskunftspflicht verletzt, werden Behörden oder eine beauftragte Institution durch unrichtige Angaben oder Unterdrückung von Tatsachen irregeführt oder wird eine solche Irreführung versucht, kann die Zusicherung oder Ausrichtung von Leistungen verweigert werden.
+
+###### § 17 Rückforderung
+
+<sup>1</sup> Prämien werden mit Zins zurückgefordert, wenn:
+
+- a. sie zu Unrecht erwirkt worden sind;
+- b. sie nicht zweckgemäss verwendet werden; oder
+- c. Bedingungen oder Auflagen nicht eingehalten werden.
+
+<sup>2</sup> Über Ausnahmen in Härtefällen entscheidet die zuständige Behörde.
+
+###### § 18 Zweckerhaltungskontrollen
+
+<sup>1</sup> Die zuständige Behörde kann regelmässig Zweckerhaltungskontrollen durchführen.
+
+<sup>2</sup> Die Zweckerhaltungskontrollen umfassen nebst den gestützt auf dieses Gesetz ausgerichteten Leistungen auch Geschäfte nach altem Recht mit fortdauernder Gültigkeit.
+
+###### § 19 Finanzierung
+
+<sup>1</sup> Die Mittel des Fonds zur Förderung des Wohnungsbaus gemäss dem Gesetz über die Wohnbau- und Eigentumsförderung vom 29. Januar 1990[^6] sowie Beiträge, die aufgrund früherer Erlasse und dieses Gesetzes ausgerichtet worden sind und zurückbezahlt werden, fliessen in eine Spezialfinanzierung zur Wohnbauförderung im Sinne des Finanzhaushaltsgesetzes (FHG) vom 1. Juni 2017[^7].
+
+<sup>2</sup> Für die Förderung des selbst genutzten Wohneigentums, die Förderung des gemeinnützigen Wohnungsbaus und die Förderung des altersgerechten Wohnens stehen grundsätzlich gleich viel Mittel der Spezialfinanzierung zur Verfügung.
+
+<sup>3</sup> Der Regierungsrat kann dem Landrat eine Umwidmung der pro Förderbereich reservierten Mittel beantragen.
+
+<sup>4</sup> Der Regierungsrat berichtet dem Landrat periodisch, erstmals 4 Jahre nach Inkrafttreten dieses Gesetzes, über die Ausschöpfung der Spezialfinanzierung und die erreichten Ziele.
+
+<sup>5</sup> Die kantonale Förderung erfolgt im Rahmen der in der Spezialfinanzierung vorhandenen Mittel.
+
+<sup>6</sup> Bei einer Ausschöpfung von mehr als 80 % kann der Regierungsrat dem Landrat zusätzliche Mittel zur Äufnung der Spezialfinanzierung beantragen.
+
+###### § 20 Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+###### § 21 Übergangsbestimmungen
+
+<sup>1</sup> Für Bausparmodelle, welche vor Inkrafttreten dieses Gesetzes eröffnet worden sind, ist das alte Recht anwendbar.
+
+<sup>2</sup> Bei Handänderungen von altrechtlich geförderten Objekten hat die Eigentümerschaft oder im Fall von Anmerkungen im Grundbuch das Grundbuchamt gegenüber dem Kantonalen Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland) eine Anzeigepflicht.
+
+GS 2023.042
+
+# Anhänge
+
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16602)
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 30.03.2023 | 01.01.2024 | Erlass | Erstfassung | GS 2023.042 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 30.03.2023 | 01.01.2024 | Erstfassung | GS 2023.042 |
+
+[^1]: SGS 100
+[^2]: Vom Landrat mit 4/5-Mehr beschlossen. Beschluss des Landrats gemäss --> § 59 Landratsgesetz (SGS 131) publiziert mit der --> Amtsblattmeldung vom 6. April 2023. Referendumsfrist unbenützt abgelaufen am 1. Juni 2023. Beschluss des Landrats gemäss --> § 63 GpR (SGS 120) mit Verfügung der Landeskanzlei vom 2. Juni 2023 (publiziert mit der --> Amtsblattmeldung vom 5. Juni 2023) für rechtskräftig erklärt.
+[^3]: SR 842
+[^4]: SR 842.1
+[^5]: SR 831.10
+[^6]: SGS 842
+[^7]: SGS 310
