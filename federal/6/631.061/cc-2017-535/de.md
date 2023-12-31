@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Verordnung vom 23. August 2017 über die Bearbeitung von Personendaten im Bundesamt für Zoll und Grenzsicherheit (Datenbearbeitungsverordnung für das BAZG, DBZV)"
 short: "DBZV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-535-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Bearbeitung von Personendaten <br>im Bundesamt für Zol
 
 (Datenbearbeitungsverordnung für das BAZG, DBZV)[^1]
 
-vom 23. August 2017 (Stand am 1. September 2023)
+vom 23. August 2017 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -108,7 +108,7 @@ Nicht mehr benötigte Daten sowie Daten, deren Aufbewahrungsfrist abgelaufen ist
 
 ###### Art. 12 Datensicherheit
 
-<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^13] sowie die Cyberrisikenverordnung vom 27. Mai 2020[^14].[^15]
+<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^13] sowie die Informationssicherheitsverordnung vom 8. November 2023[^14].[^15]
 
 <sup>2</sup> Daten, Programme und dazugehörige Dokumentationen sind gegen unbefugtes Bearbeiten sowie gegen Zerstörung und Entwendung zu schützen. Sie müssen wiederhergestellt werden können.
 
@@ -1951,8 +1951,8 @@ Die in den Hilfsdatenbanken enthaltenen Daten dürfen nicht länger aufbewahrt w
 [^11]: SR 235.1
 [^12]: SR 152.1
 [^13]: SR 235.11
-[^14]: SR 120.73
-[^15]: Fassung gemäss Anhang 2 Ziff. II 71 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: SR 128.1
+[^15]: Fassung gemäss Anhang 2 Ziff. II 35 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
 [^16]: [AS 2007 1715; 2008 583 Ziff. III 2; 2009 709 Art. 10, 5577 Art. 44 Ziff. 1,6233 Ziff. III; 2012 3477 Anhang Ziff. 3; 2013 3111 Anhang Ziff. II 2, 3835; 2015 4917 Anhang Ziff. 1; 2016 2667 Anhang Ziff. 2, 4525 Ziff. I 4]
 [^17]: Die Änderungen können unter AS 2017 4891 konsultiert werden.
 [^18]: [AS 2007 1715; 2008 583 Ziff. III 2; 2009 709 Art. 10, 5577 Art. 44 Ziff. 1,6233 Ziff. III; 2012 3477 Anhang Ziff. 3; 2013 3111 Anhang Ziff. II 2, 3835; 2015 4917 Anhang Ziff. 1; 2016 2667 Anhang Ziff. 2, 4525 Ziff. I 4]
