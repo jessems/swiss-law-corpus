@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Verordnung vom 15. Oktober 2008 über den Nationalen Polizeiindex (Polizeiindex-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-701-20230901-de-xml-9.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-701-20240101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den Nationalen Polizeiindex
 
 (Polizeiindex-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. September 2023)
+vom 15. Oktober 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -166,7 +166,7 @@ Die Datenschutzberaterin oder der Datenschutzberater kann die Protokollierung zu
 Für die Gewährleistung der Datensicherheit gelten:
 
 - a.[^33] die Datenschutzverordnung vom 31. August 2022[^34];
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^35].[^36]
+- b.[^35] die Informationssicherheitsverordnung vom 8. November 2023[^36].[^37]
 
 <sup>2</sup> Die angeschlossenen Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
@@ -191,7 +191,7 @@ Die Kantone übernehmen:
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. November 2006[^37] über den Pilotbetrieb des Nationalen Polizeiindexes wird aufgehoben.
+Die Verordnung vom 22. November 2006[^38] über den Pilotbetrieb des Nationalen Polizeiindexes wird aufgehoben.
 
 ###### Art. 16 Inkrafttreten
 
@@ -203,9 +203,9 @@ Anhang
 
 # Zugriffsrechte auf den Nationalen Polizeiindex
 
-| X | = | Zugriff |
-|---|---|---|
-| leer | = | kein Zugriff |
+X = Zugriff
+
+leer = kein Zugriff
 
 ## Stab fedpol
 
@@ -393,6 +393,7 @@ Anhang
 [^32]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^33]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^34]: SR 235.11
-[^35]: SR 120.73
-[^36]: Fassung gemäss Anhang Ziff. 21 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^37]: [AS 2006 4875; 2008 3215]
+[^35]: Fassung gemäss Anhang 2 Ziff. II 21 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^36]: SR 128.1
+[^37]: Fassung gemäss Anhang Ziff. 21 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^38]: [AS 2006 4875; 2008 3215]
