@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordinanza del DFGP del 15 novembre 2017 sull'esecuzione della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OE-SCPT)"
 short: "OE-SCPT"
 lang: "it"
-version: "2023-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20231204/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20231204-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFGP<br>sull’esecuzione della sorveglianza della corrispondenza 
 
 (OE-SCPT)
 
-del 15 novembre 2017 (Stato 4 dicembre 2023)
+del 15 novembre 2017 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -26,9 +26,9 @@ ordina:
 
 # Sezione 1: Disposizioni generali
 
-###### Art. 1 Campo d’applicazione
+###### Art. 1[^3] Campo d’applicazione
 
-La presente ordinanza si applica al Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (Servizio SCPT) e alle persone obbligate a collaborare secondo l’articolo 2 LSCPT.
+La presente ordinanza si applica al Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (Servizio SCPT), alle autorità di cui all’articolo 1 capoverso 2 lettere a‑f OSCPT e alle persone obbligate a collaborare di cui all’articolo 2 LSCPT.
 
 ###### Art. 2 Obbligo d’informare sul quadro legale
 
@@ -36,14 +36,19 @@ Le persone obbligate a collaborare sono tenute a informare i collaboratori respo
 
 - a. sulla confidenzialità delle misure di sorveglianza;
 - b. sul segreto postale e delle telecomunicazioni;
-- c. sulle conseguenze penali secondo l’articolo 321<sup>ter</sup> del Codice penale[^3] e l’articolo 39 LSCPT.
+- c. sulle conseguenze penali secondo l’articolo 321<sup>ter</sup> del Codice penale[^4] e l’articolo 39 LSCPT.
 
-###### Art. 3 Sicurezza della comunicazione
+###### Art. 3[^5] Sicurezza della comunicazione
 
-La comunicazione tra le persone obbligate a collaborare e il Servizio SCPT deve rispettare le seguenti prescrizioni:
+<sup>1</sup>
 
-- a. soltanto persone in precedenza designate possono inviare e ricevere comunicazioni confidenziali;
-- b. i messaggi di posta elettronica devono essere criptati e firmati.
+Il Servizio SCPT, le autorità e le persone obbligate a collaborare comunicano tra loro mediante i seguenti mezzi di trasmissione sicuri:
+
+- a. il sistema di trattamento del Servizio SCPT;
+- b. le soluzioni di criptaggio per messaggi di posta elettronica di cui all’allegato 1; o
+- c. d’intesa con il Servizio SCPT, un altro mezzo equivalente.
+
+<sup>2</sup> Soltanto persone in precedenza designate possono inviare e ricevere comunicazioni confidenziali tra le persone obbligate a collaborare e il Servizio SCPT.
 
 ###### Art. 4 Forma di trasmissione dei mandati
 
@@ -104,11 +109,15 @@ Le parti interessate riparano congiuntamente i guasti alle reti di trasferimento
 
 <sup>2</sup> La trasmissione dei dati secondo l’articolo 16 lettera b OSCPT consiste nella comunicazione dei dati disponibili di cui ai numeri 1–4 di detta disposizione, senza interrompere la distribuzione dei pertinenti invii postali.
 
+<sup>2bis</sup> Il Servizio SCPT trasmette al fornitore di servizi postali il mandato per l’esecuzione di una sorveglianza in tempo reale entro un’ora dalla ricezione dell’ordine.[^6]
+
 <sup>3</sup> La sorveglianza in tempo reale secondo l’articolo 16 lettere a e b OSCPT è allestita dai fornitori di servizi postali entro un giorno lavorativo dalla ricezione del mandato. Dura fino al momento della revoca.
 
-###### Art. 11 Sorveglianza retroattiva
+###### Art. 11[^7] Sorveglianza retroattiva
 
-I fornitori di servizi postali eseguono la sorveglianza retroattiva secondo l’articolo 16 lettera c OSCPT entro tre giorni lavorativi dalla ricezione del mandato.
+<sup>1</sup> Il Servizio SCPT trasmette al fornitore di servizi postali il mandato entro un’ora dalla ricezione dell’ordine.
+
+<sup>2</sup> I fornitori di servizi postali eseguono la sorveglianza retroattiva secondo l’articolo 16 lettera c OSCPT entro tre giorni lavorativi dalla ricezione del mandato.
 
 # Sezione 3: Informazioni sul traffico delle telecomunicazioni
 
@@ -123,7 +132,7 @@ Nella domanda di informazioni è possibile indicare che le informazioni da forni
 Prima di eseguire la ricerca letterale di cui agli articoli 35, 40, 42 e 43 OSCPT occorre normalizzare la sequenza di segni e gli indici di ricerca come illustrato qui appresso e poi cercare la corrispondenza esatta della sequenza normalizzata:
 
 - a. tutti i caratteri che non sono né lettere né cifre vanno rimossi; e
-- b. le lettere rimanenti che non fanno parte delle 26 lettere dell’attuale alfabeto latino (p. es. le lettere con segni diacritici) vanno convertite conformemente alla lista per la trasposizione dei caratteri speciali nell’allegato 2 dell’Istruzione del DFGP del 1° gennaio 2012[^4] sulla determinazione e l’ortografia dei nomi di cittadini stranieri; e
+- b. le lettere rimanenti che non fanno parte delle 26 lettere dell’attuale alfabeto latino (p. es. le lettere con segni diacritici) vanno convertite conformemente alla lista per la trasposizione dei caratteri speciali nell’allegato 2 dell’Istruzione del DFGP del 1° gennaio 2012[^8] sulla determinazione e l’ortografia dei nomi di cittadini stranieri; e
 - c. tutte le lettere minuscole devono essere convertite in lettere maiuscole.
 
 <sup>2</sup>
@@ -140,12 +149,24 @@ La ricerca flessibile secondo l’articolo 27 in combinato disposto con gli arti
 
 <sup>2</sup>
 
-I fornitori di servizi di telecomunicazione, ad eccezione di quelli con obblighi di sorveglianza ridotti secondo l’articolo 51 OSCPT, e i fornitori di servizi di comunicazione derivati con obblighi di informazione supplementari secondo l’articolo 22 OSCPT devono rispondere entro:
+I fornitori di servizi di telecomunicazione (FST), ad eccezione di quelli con obblighi di sorveglianza ridotti (art. 51 OSCPT), e i fornitori di servizi di comunicazione derivati (FSCD) con obblighi supplementari secondo l’articolo 22 o 52 OSCPT devono rispondere, se sono tenuti a farlo ai sensi dell’articolo 18 OSCPT, entro i termini seguenti:
 
-- a. un’ora dalla ricezione, alle domande di informazioni secondo gli articoli 35–37 e 40–42 OSCPT nonché secondo l’articolo 27 in combinato disposto con gli articoli 35, 40 e 42 OSCPT;
-- b. un giorno lavorativo dalla ricezione, alle domande di informazioni secondo gli articoli 38, 39 e 43–48 OSCPT nonché secondo l’articolo 27 in combinato disposto con l’articolo 43 OSCPT.
+- a. alle domande di informazioni secondo l’articolo 48*b* OSCPT: immediatamente;
+- b. alle domande di informazioni secondo gli articoli 35‑37, 40, 41 e 48*a*OSCPT nonché secondo l’articolo 27 in combinato disposto con gli articoli 35 e 40 OSCPT: entro un’ora;
+- c.
+  alle domande di informazioni secondo gli articoli 38, 39, 42, 43 e 48*c* OSCPT nonché secondo l’articolo 27 in combinato disposto con gli articoli 42 e 43 OSCPT:
+  - 1. entro un giorno lavorativo, in caso di ricezione durante gli orari d’ufficio ordinari,
+  - 2. entro sei ore, in caso di ricezione al di fuori degli orari d’ufficio ordinari o nei giorni festivi;
+- d. alle domande di informazioni secondo gli articoli 44‑48 OSCPT: entro un giorno lavorativo.[^9]
 
-<sup>3</sup> I fornitori di servizi di telecomunicazione con obblighi di sorveglianza ridotti, i fornitori di servizi di comunicazione derivati senza obblighi di informazione supplementari e i gestori di reti di telecomunicazione interne devono rispondere alle domande di informazioni entro due giorni lavorativi dalla ricezione.
+<sup>3</sup>
+
+I FST con obblighi di sorveglianza ridotti devono rispondere come segue:
+
+- a. alle domande di informazioni secondo gli articoli 35‑37, 40, 41 e 48*a*OSCPT nonché secondo l’articolo 27 in combinato disposto con gli articoli 35 e 40 OSCPT: entro un giorno lavorativo;
+- b. alle domande di informazioni secondo gli articoli 38, 39, 42‑48 e 48*c* OSCPT nonché secondo l’articolo 27 in combinato disposto con gli articoli 42 e 43 OSCPT: entro due giorni lavorativi.[^10]
+
+<sup>4</sup> I FSCD senza obblighi supplementari e i gestori di reti di telecomunicazione interne devono rispondere alle domande di informazioni entro due giorni lavorativi dalla ricezione. [^11]
 
 # Sezione 4: Sorveglianza del traffico delle telecomunicazioni
 
@@ -153,7 +174,7 @@ I fornitori di servizi di telecomunicazione, ad eccezione di quelli con obblighi
 
 <sup>1</sup>
 
-Tutti i tipi di sorveglianza in tempo reale (art. 54–59 OSCPT), di sorveglianza retroattiva (art. 60–66 OSCPT), di ricerca d’emergenza (art. 67 OSCPT), di ricerca di condannati (art. 68 OSCPT) e di localizzazione di potenziali terroristi tramite telefonia mobile (art. 68*a* OSCPT) sono eseguiti come segue:[^5]
+Tutti i tipi di sorveglianza in tempo reale (art. 54–59 OSCPT), di sorveglianza retroattiva (art. 60–66 OSCPT), di ricerca d’emergenza (art. 67 OSCPT), di ricerca di condannati (art. 68 OSCPT) e di localizzazione di potenziali terroristi tramite telefonia mobile (art. 68*a* OSCPT) sono eseguiti come segue:[^12]
 
 - a. il Servizio SCPT trasmette il mandato al fornitore;
 - b. il fornitore conferma al Servizio SCPT la ricezione del mandato;
@@ -188,9 +209,9 @@ Tutti i tipi di sorveglianza in tempo reale (art. 54–59 OSCPT), di sorveglianz
 
 <sup>1</sup> Il Servizio SCPT trasmette al fornitore i mandati per l’esecuzione di ricerche d’emergenza o ricerche di condannati quanto prima, ma al più tardi entro un’ora dalla ricezione dell’ordine.
 
-<sup>2</sup> In caso di ricerca d’emergenza secondo l’articolo 67 lettere a–c OSCPT o di sorveglianza in tempo reale nell’ambito di una ricerca di condannati secondo l’articolo 68 lettera a o b OSCPT, il fornitore esegue o attiva la sorveglianza quanto prima, ma di regola al più tardi entro un’ora dalla ricezione del mandato.
+<sup>2</sup> In caso di ricerca d’emergenza secondo l’articolo 67 lettere a‑e OSCPT o di ricerca di condannati secondo l’articolo 68 capoverso 1 lettere a‑e OSCPT, il fornitore esegue o attiva la sorveglianza quanto prima, ma di regola al più tardi entro un’ora dalla ricezione del mandato.[^13]
 
-<sup>3</sup> In caso di ricerca d’emergenza secondo l’articolo 67 lettera d OSCPT o di sorveglianza retroattiva nell’ambito di una ricerca di condannati secondo l’articolo 68 lettera c o d OSCPT, il fornitore esegue o attiva la sorveglianza quanto prima, ma di regola al più tardi entro quattro ore dalla ricezione del mandato.
+<sup>3</sup> In caso di ricerca d’emergenza secondo l’articolo 67 lettera f OSCPT o di ricerca di condannati secondo l’articolo 68 capoverso 1 lettera f o g OSCPT, il fornitore esegue la sorveglianza quanto prima, ma di regola al più tardi entro quattro ore dalla ricezione del mandato.[^14]
 
 ###### Art. 19 Annullamento di mandati di sorveglianza
 
@@ -213,9 +234,9 @@ L’annullamento è eseguito nel modo seguente:
 
 ###### Art. 20 Collegamento dei sistemi del fornitore con il sistema di trattamento del Servizio SCPT
 
-<sup>1</sup> I fornitori di servizi di telecomunicazione e i fornitori di servizi di comunicazione derivati con obblighi di informazione supplementari comunicano al Servizio SCPT la loro disponibilità a informare sui servizi offerti e sulle modalità di realizzazione dei tipi d’informazione standardizzati per i singoli servizi.[^6]
+<sup>1</sup> I FST[^15] e i FSCD[^16] con obblighi di informazione supplementari comunicano al Servizio SCPT la loro disponibilità a informare sui servizi offerti e sulle modalità di realizzazione dei tipi d’informazione standardizzati per i singoli servizi.[^17]
 
-<sup>2</sup> I fornitori di servizi di telecomunicazione, eccetto quelli con obblighi di sorveglianza ridotti, e i fornitori di servizi di comunicazione derivati con obblighi di sorveglianza supplementari secondo l’articolo 52 OSCPT informano il Servizio SCPT in merito alla loro disponibilità a sorvegliare riguardo ai servizi da loro offerti e alle modalità secondo cui realizzano i tipi di sorveglianza standardizzati per i singoli servizi.
+<sup>2</sup> I FST, eccetto quelli con obblighi di sorveglianza ridotti, e i FSCD con obblighi di sorveglianza supplementari secondo l’articolo 52 OSCPT informano il Servizio SCPT in merito alla loro disponibilità a sorvegliare riguardo ai servizi da loro offerti e alle modalità secondo cui realizzano i tipi di sorveglianza standardizzati per i singoli servizi.
 
 <sup>3</sup> Dopo aver sentito il fornitore, il Servizio SCPT definisce i dettagli relativi allo svolgimento del mandato e alla rete di trasferimento nonché gli identificativi, come tipo e formato, per ogni tipo di informazione e sorveglianza.
 
@@ -275,9 +296,9 @@ Le prescrizioni tecniche in materia di esecuzione della sorveglianza delle telec
 
 ###### Art. 27 Disposizioni finali
 
-Finché i fornitori di servizi di telecomunicazione e i fornitori di servizi di comunicazione derivati non hanno adeguato i loro sistemi secondo l’articolo 74 capoverso 8 OSCPT, per il trattamento delle domande di informazioni secondo gli articoli 36 e 41 OSCPT vale un termine massimo di un giorno lavorativo.
+Finché i FST e i FSCD non hanno adeguato i loro sistemi secondo l’articolo 74 capoverso 8 OSCPT, per il trattamento delle domande di informazioni secondo gli articoli 36 e 41 OSCPT vale un termine massimo di un giorno lavorativo.
 
-###### Art. 27a[^7] Disposizione transitoria della modifica del 4 maggio 2022 relativa alla localizzazione di potenziali terroristi tramite telefonia mobile
+###### Art. 27a[^18] Disposizione transitoria della modifica del 4 maggio 2022 relativa alla localizzazione di potenziali terroristi tramite telefonia mobile
 
 Finché i fornitori non hanno adeguato i loro sistemi per la localizzazione di potenziali terroristi tramite telefonia mobile, ma al più tardi fino allo scadere del periodo transitorio di cui all’articolo 74*a* capoverso 2 OSCPT, il termine per il trattamento è prorogato di un terzo.
 
@@ -289,19 +310,31 @@ Allegato 1
 
 (art. 7 cpv. 3 lett. a, 26 e 27*a*)
 
-# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 2.2)<sup>[^8]</sup>
+# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 3.0)[^19]
 
 Allegato 2
 
 (art. 20 cpv. 4 e 26)
 
-# Prescrizioni tecniche in materia di reti di trasferimento per l’esecuzione della sorveglianza delle telecomunicazioni (versione 1.1)
+# Prescrizioni tecniche in materia di reti di trasferimento per l’esecuzione della sorveglianza delle telecomunicazioni (versione 2.0)[^20]
 
 [^1]: RS 780.1
 [^2]: RS 780.11
-[^3]: RS 311.0
-[^4]: L’istruzione può essere consultata gratuitamente sul sito Internet della Segreteria di Stato della migrazione all’indirizzo: www.sem.admin.ch > Pubblicazioni & servizi > Istruzioni e circolari > I. Settore degli stranieri > 3 Regolamentazione del soggiorno.
-[^5]: Nuovo testo giusta il n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
-[^6]: La correzione del 4 dic. 2023 concerne soltanto il testo francese (RU 2023 730).
-[^7]: Introdotto dal n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
-[^8]: Il testo dell’all. 1 non è pubblicato nella RU. Può essere consultato gratuitamente in Internet all’indirizzo www.li.admin.ch > Documentazione > Downloads o presso il Servizio SCPT, 3003 Berna.
+[^3]: Nuovo testo giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686).
+[^4]: RS 311.0
+[^5]: Nuovo testo giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686).
+[^6]: Introdotto dal n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686).
+[^7]: Nuovo testo giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686).
+[^8]: L’istruzione può essere consultata gratuitamente sul sito Internet della Segreteria di Stato della migrazione all’indirizzo: www.sem.admin.ch > Pubblicazioni & servizi > Istruzioni e circolari > I. Settore degli stranieri > 3 Regolamentazione del soggiorno.
+[^9]: Nuovo testo giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686).
+[^10]: Nuovo testo giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686).
+[^11]: Introdotto dal n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686).
+[^12]: Nuovo testo giusta il n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
+[^13]: Nuovo testo giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686).
+[^14]: Nuovo testo giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686).
+[^15]: Nuova espr. giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
+[^16]: Nuova espr. giusta il n. I dell’O del DFGP del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 686). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
+[^17]: La correzione del 4 dic. 2023 concerne soltanto il testo francese (RU 2023 730).
+[^18]: Introdotto dal n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
+[^19]: Il testo del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/686 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^20]: Il testo del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/686 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
