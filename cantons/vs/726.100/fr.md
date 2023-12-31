@@ -3,1719 +3,606 @@ jurisdiction: "VS"
 number: "726.100"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2018-05-04"
-source: "https://www.lexfind.ch/tolv/97904/fr"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/726.100/versions/3250/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19205"
-format: "pdf"
+format: "lexwork"
 ---
 
 726.100
 
-Ordonnance
-sur les marchés publics
-du 11.06.2003 (état 04.05.2018)
+Ordonnance<br>sur les marchés publics
+
+(OcMP)
+
+du 29.11.2023 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
-vu l'accord intercantonal sur les marchés publics du 15 mars 2001 (AIMP);
-vu l'article 2 de la loi concernant l'adhésion du canton du Valais à l'accord
-intercantonal sur les marchés publics du 8 mai 2003 (LcAIMP);
-sur la proposition du Département des finances, de l'agriculture et des affaires extérieures,
+
+vu l’accord intercantonal sur les marchés publics du 15 novembre 2019 (AIMP);
+
+vu la loi d’adhésion du canton du Valais du 15 mars 2023 (LcAIMP);
+
+sur la proposition du département en charge de l’économie,
+
 ordonne:
 
-1 Appel d'offres
-Art. 1
-
-Indications
-
-La publication de l'appel d'offres contient au minimum les indications suivantes:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-
-le nom et l'adresse de l'adjudicateur;
-le type de procédure;
-l'objet et l'étendue du marché, les variantes et les marchés permanents;
-le délai prévisible de réalisation et de livraison;
-la langue de la procédure d'adjudication;
-les exigences économiques et techniques ainsi que les garanties et
-indications financières exigées;
-la source et la date d'obtention ainsi que le prix des documents;
-le lieu et la date de remise des offres;
-les indications sur l'admission d'offres partielles et de variantes;
-l'indication si le marché est soumis aux traités internationaux.
-
-* Tableaux des modifications à la fin du document
-
-1
-
-726.100
-Art. 2
-1
-
-Documents d'appel d'offres
-
-Les documents d'un appel d'offres contiennent au moins:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i) *
-
-j)
-k)
-l)
-m)
-
-le nom et l'adresse de l'adjudicateur;
-le type de procédure;
-l'objet et l'étendue du marché;
-la langue des offres et des documents;
-le lieu et la date de remise de l'offre;
-la durée de validité de l'offre;
-les personnes admises à assister à l'ouverture de l'offre ainsi que la
-date, l'heure et le lieu de l'ouverture;
-les exigences économiques et techniques, les garanties et les indications financières exigées;
-les exigences concernant le respect des dispositions relatives à la
-protection des travailleurs et aux conditions de travail, notamment le
-paiement des charges sociales;
-les conditions particulières relatives aux variantes, aux offres partielles et à la formation des lots;
-tous les critères d'adjudication et leur pondération;
-l'adresse à laquelle des renseignements supplémentaires peuvent
-être demandés;
-les conditions de paiement.
-
-Les documents de l'appel d'offres public doivent mentionner le Service de
-protection des travailleurs et des relations du travail ainsi que les conditions
-de travail fixées dans les conventions collectives de travail, les contratstypes ou, en leur absence, les prescriptions usuelles de la branche applicables sur le lieu d'exécution des travaux. *
-2
-
-Art. 3
-
-Forme
-
-Dans le cas des procédures ouverte et sélective, l'appel d'offres paraît
-dans le Bulletin officiel du canton du Valais.
-1
-
-Pour les marchés soumis aux traités internationaux, l'appel d'offres est
-également publié sur la plate-forme électronique commune entre la Confédération et les cantons (simap.ch).
-2
-
-2
-
-726.100
-Les marchés qui sont planifiés dans un temps déterminé peuvent faire
-l'objet d'une unique publication. Elle contient au moins les informations selon l'article premier, la mention de l'obligation pour les soumissionnaires de
-faire part de leur intérêt et l'indication de l'adresse à laquelle des informations supplémentaires peuvent être obtenues.
-3
-
-Art. 4
-
-Langue
-
-La publication de l'appel d'offres des marchés soumis aux traités internationaux doit être rédigée au moins en allemand et en français.
-1
-
-La publication de l'appel d'offres des autres marchés peut être rédigée
-dans la seule langue officielle du lieu d'exécution.
-2
-
-2 Invitation
-Art. 5
-
-Communication directe
-
-Dans les cas d'une procédure de gré à gré, de gré à gré exceptionnel et
-sur invitation, l'invitation se fait par communication directe.
-1
-
-Art. 6
-1
-
-Les documents de l'invitation contiennent au moins:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-
-Documents de l'invitation
-
-le nom et l'adresse de l'adjudicateur;
-le type de procédure;
-l'objet et l'étendue du marché, des informations sur les variantes et
-les marchés permanents;
-la source et la date d'obtention ainsi que le prix des documents;
-le délai prévisible de réalisation et de livraison;
-la langue des offres et des documents;
-le lieu et la date de remise de l'offre;
-la durée de validité de l'offre;
-les personnes admises à assister à l'ouverture de l'offre ainsi que la
-date, l'heure et le lieu de l'ouverture;
-les exigences économiques et techniques, les garanties et les indications financières exigées;
+# 1 Organes
 
-3
-
-726.100
-k) * les exigences concernant le respect des dispositions relatives à la
-protection des travailleurs et aux conditions de travail, notamment le
-paiement des charges sociales;
-l)
-les conditions particulières relatives aux variantes, aux offres partielles et à la formation de lots;
-m) tous les critères d'adjudication et leur pondération;
-n)
-l'adresse à laquelle des renseignements supplémentaires peuvent
-être demandés;
-o)
-les conditions de paiement.
-Les documents de l'invitation doivent mentionner le Service de protection
-des travailleurs et des relations du travail ainsi que les conditions de travail
-fixées dans les conventions collectives de travail, les contrats-types ou, en
-leur absence, les prescriptions usuelles de la branche applicables sur le
-lieu d'exécution des travaux. *
-2
+###### Art. 1 Services cantonaux compétents
 
-Art. 7
+<sup>1</sup> Le service juridique des affaires économiques est compétent pour:
 
-Langue
+- a) informer les adjudicateurs et les conseiller sur des questions juridiques d'ordre général;
+- b) contrôler les procédures marchés publics au sens de l'article 20 LcAIMP;
+- c) établir la statistique des marchés publics soumis aux accords internationaux ainsi que la statistique des adjudications de l’administration cantonale;
+- d) collecter et transmettre les informations au sens de l’article 45 alinéa 3 AIMP.
 
-L'invitation doit être rédigée dans la langue officielle du lieu d'exécution
-des travaux.
-1
+<sup>2</sup> Le service juridique des affaires économiques peut tenir des listes par condition de participation, prévues à l’article 10 LcAIMP.
 
-3 Exigences particulières
-Art. 8
-1
+<sup>3</sup> Le service de la protection des travailleurs et des relations du travail est compétent pour:
 
-Spécifications techniques
+- a) informer les adjudicateurs et les conseiller sur des questions concernant les conditions de travail et de salaires ainsi que concernant les dispositions relatives à la protection des travailleurs;
+- b) vérifier, sur demande des adjudicateurs, le respect des dispositions relatives aux conditions de travail et de salaires et à la protection des travailleurs dans les secteurs régis par un contrat type de travail ou dans lesquels il n’existe pas de conventions collectives de travail. Dans les autres secteurs où il existe des conventions collectives de travail, le contrôle du respect des conditions de travail est effectué par les commissions professionnelles paritaires.
 
-Les spécifications techniques sont:
+<sup>4</sup> Le service de la protection des travailleurs et des relations du travail peut tenir des listes de conditions de participation sectorielles ou limitées à une profession, prévues à l’article 10 LcAIMP. Il peut également tenir les listes d’aptitude prévues à l’article 13 LcAIMP.
 
-a)
-b)
-
-définies en fonction des prestations requises du produit plutôt qu'en
-fonction de sa conception ou d'une description de ses propriétés;
-définies sur la base de normes internationales et, en leur absence,
-des normes techniques appliquées en Suisse.
-
-Ne sont pas admissibles des exigences ou des mentions en relation soit
-avec des marques spécifiques de commerce ou des raisons commerciales,
-des brevets, des modèles ou des types particuliers, soit avec une origine
-ou un producteur déterminé, à moins qu'il n'existe pas d'autre moyen suffisamment précis ou compréhensible de décrire le besoin du marché et à la
-condition que des termes tels que "ou l'équivalent" figurent dans les documents relatifs à l'appel d'offres ou l'invitation.
-2
+# 2 Contrôle des conditions de participation
 
-Si un soumissionnaire s'écarte des normes définies, il doit prouver l'équivalence de ces spécifications techniques.
-3
-
-4
+###### Art. 2 Déclaration au moment du dépôt de l'offre ou de la demande de participation
 
-726.100
-Les adjudicateurs ne doivent pas solliciter ni accepter, de la part d'une société qui pourrait avoir un intérêt commercial dans le marché et d'une manière qui aurait pour effet d'empêcher la concurrence, des indications pouvant être utilisées pour établir des spécifications relatives à un marché déterminé.
-4
+<sup>1</sup> Le soumissionnaire ainsi que les sous-traitants annoncés doivent déclarer lors du dépôt de l'offre respectivement lors du dépôt de la demande de participation qu’ils remplissent toutes les conditions de participation énoncées aux articles 12 et 26 AIMP.
 
-Art. 9
+<sup>2</sup> Ces déclarations sont effectuées au moyen d’un document officiel, établi par le canton. Ce document mentionne en outre les attestations qui devront être transmises avant l’adjudication, respectivement avant la décision de sélection, par le soumissionnaire pressenti, pour lui-même et les sous-traitants annoncés dans l’offre.
 
-Renseignements
+<sup>3</sup> Pour les marchés de services, les soumissionnaires et les sous-traitants annoncés dans l'offre doivent indiquer dans le document officiel le lieu d’exécution de la prestation.
 
-Les adjudicateurs répondent dans les plus brefs délais aux questions
-ayant trait aux documents concernant l'appel d'offres ou l'invitation, pour
-autant que les renseignements supplémentaires fournis ne favorisent pas
-injustement un soumissionnaire.
-1
+###### Art. 3 Attestations à transmettre avant l'adjudication
 
-Des renseignements importants donnés à un soumissionnaire doivent simultanément être communiqués à tous les autres.
-2
+<sup>1</sup> Avant l’adjudication, le soumissionnaire pressenti doit transmettre à l’adjudicateur pour lui-même et les sous-traitants annoncés dans l’offre les attestations concernant:
 
-Art. 10
+- a) le respect des dispositions relatives aux conditions de travail au sens de l’article 9 LcAIMP;
+- b) le paiement des cotisations sociales;
+- c) le respect de l’égalité salariale entre femmes et hommes pour les entreprises de 100 personnes et plus;
+- d) le paiement des impôts.
 
-Délais - Principe
+<sup>2</sup> Pour les entreprises employant 100 personnes et plus, le dépôt du résultat de l’analyse de l’égalité des salaires, datant de 4 ans au plus, réalisée au moyen de l’outil Logib ou d’un autre outil équivalent ainsi que sa vérification, effectuée par un organe de révision agréé au sens de la loi fédérale sur l’égalité entre femmes et hommes, tiennent lieu d’attestation concernant le respect des dispositions relatives à l’égalité des salaires.
 
-Tout délai est fixé de manière uniforme et est défini de telle sorte que personne ne soit discriminé. Lors de la fixation des délais, on tient compte de
-circonstances telles que le type et la complexité du marché, l'étendue des
-marchés de sous-traitance, le temps usuel d'élaboration et de production
-ainsi que le temps nécessaire pour la transmission des offres pour autant
-qu'il soit compatible avec les besoins appropriés des adjudicateurs.
-1
+###### Art. 4 Exceptions à l’obligation de déposer des attestations avant l’adjudication
 
-La prolongation d'un délai vaut pour tous les soumissionnaires et doit leur
-être annoncée à temps et simultanément.
-2
+<sup>1</sup> Les auto-déclarations contenues dans le document officiel joint à l'offre sont suffisantes pour prouver le respect:
 
-Les délais des marchés soumis aux traités internationaux ne peuvent être
-inférieurs à:
-3
+- a) des dispositions relatives à l'égalité salariale entre femmes et hommes pour les entreprises employant moins de 100 personnes;
+- b) des dispositions régissant la lutte contre le travail au noir (LTN), les travailleurs détachés (LDét) et la protection des travailleurs (LTr);
+- c) des prescriptions relatives à la protection de l’environnement et à la préservation des ressources naturelles en vigueur au lieu d'exécution de la prestation;
+- d) de la non-conclusion d’accords illicites affectant la concurrence.
 
-a)
-b)
+<sup>2</sup> Un soumissionnaire ou un sous-traitant est dispensé de transmettre l’attestation concernant le respect des dispositions relatives aux conditions de travail mentionnées à l’article 3 alinéa 1 lettre a de la présente ordonnance, s’il est inscrit sur la liste des entreprises remplissant les conditions de participation tenues par le canton ou sur le système de contrôle individuel informatisé du canton selon l’article 4a alinéa 1 de la loi d’application de la loi fédérale sur les travailleurs détachés et de la loi fédérale sur le travail au noir (LALDétLTN) pour autant que les exigences d’inscription sur la liste respectivement le système correspondent à l’article 9 LcAIMP. Il est également dispensé de transmettre les attestations concernant les autres conditions de participation mentionnées à l’article 3 de la présente ordonnance, pour autant que la liste respectivement le système atteste leur respect.
 
-4
+###### Art. 5 Marchés de peu d’importance au sens de l’article 8 alinéa 6 LcAIMP
 
-40 jours depuis l'appel d'offres dans la procédure ouverte pour le dépôt d'une offre;
-25 jours depuis l'appel d'offres pour une demande de participation à
-une procédure sélective. Le délai de remise d'une offre ne doit pas
-être inférieur à 40 jours, calculé à compter du moment où l'invitation à
-remettre des offres est communiquée.
+<sup>1</sup> Sont considérés comme des marchés de services et de fournitures de peu d’importance au sens de l’article 8 alinéa 6 LcAIMP, les marchés dont la valeur ou la valeur additionnée des marchés complémentaires ou la valeur additionnée des marchés répétitifs passés au cours de l’année suivant la première adjudication sont inférieures à 50’000 francs.
 
-Les délais des autres marchés ne peuvent être inférieurs à:
+# 3 Critères d'aptitude
 
-a)
-b)
+###### Art. 6 Définition des critères d'aptitude
 
-20 jours depuis l'appel d'offres dans la procédure ouverte pour le dépôt d'une offre et depuis l'invitation dans la procédure sur invitation;
-10 jours depuis l'appel d'offres pour une demande de participation à
-une procédure sélective; le délai de remise d'une offre ne doit pas
-être inférieur à 20 jours, calculé à compter du moment où l'invitation à
-remettre des offres est communiquée.
-5
+<sup>1</sup> L’adjudicateur définit des critères d’aptitude objectifs et les preuves à apporter pour permettre l’évaluation de l’aptitude des soumissionnaires et des sous-traitants à réaliser le marché.
 
-726.100
-Art. 11
-1
+<sup>2</sup> Les critères d’aptitude peuvent concerner en particulier les capacités professionnelles, financières, économiques, techniques et organisationnelles des soumissionnaires ainsi que leur expérience.
 
-Délais - Exceptions
+<sup>3</sup> On entend par capacités professionnelles les formations et l’expérience des ressources humaines et par capacités techniques l’équipement technique du soumissionnaire, nécessaires à l’exécution selon les règles de l’art du marché mis en soumission.
 
-Les délais de l'article 10 peuvent être réduits dans les cas suivants:
+<sup>4</sup> On entend par capacités financières les moyens financiers et par capacités économiques les moyens logistiques et la productivité. Les deux notions font référence à la solidité financière du soumissionnaire et permettent d’assurer la réalisation de la prestation dans les délais et d’éventuellement faire face à des circonstances particulières imprévisibles.
 
-a)
+<sup>5</sup> On entend par capacités organisationnelles, les processus internes du soumissionnaire démontrant sa capacité à réaliser le marché de manière productive ainsi que l’efficience lui permettant de réagir aux changements rendus nécessaires, sans devoir utiliser la totalité de son effectif.
 
-b)
-c)
-d)
-
-lorsqu'une annonce spécifique est intervenue au préalable dans un
-délai de 40 jours jusqu'à un maximum de 12 mois, contenant les indications de l'article premier et la mention que les soumissionnaires intéressés doivent s'annoncer à l'adresse désignée et peuvent y demander des renseignements supplémentaires; dans ce cas, le délai
-peut être réduit en règle générale à 24 jours, à la condition qu'il reste
-suffisamment de temps pour élaborer une offre, mais en aucun cas à
-moins de 10 jours;
-s'il s'agit d'un second appel d'offres ou d'un autre appel d'offres de
-marchés de nature répétitive, jusqu'à 24 jours;
-dans des cas urgents qui rendent impraticable un respect des délais
-selon l'article 10, mais pas moins de 10 jours;
-dans le cas de procédures sélectives avec utilisation de listes de soumissionnaires qualifiés, le délai peut être fixé par une convention ; en
-l'absence de convention, un délai doit être fixé qui permette d'adresser une offre mais le délai ne doit pas être inférieur à 10 jours.
-
-4 Aptitude des soumissionnaires
-Art. 12
+###### Art. 7 Documents relatifs au contrôle des critères d’aptitude
 
-Critères d'aptitude
+<sup>1</sup> Pour contrôler l’aptitude du soumissionnaire et des sous-traitants annoncés dans l’offre, respectivement dans la demande de participation, l’adjudicateur peut notamment demander les documents mentionnés à l’annexe 1 de la présente ordonnance.
 
-L'adjudicateur définit des critères d'aptitude objectifs et les preuves à apporter pour permettre l'évaluation de l'aptitude des soumissionnaires. Les
-critères d'aptitude concernent en particulier les capacités techniques, organisationnelles, financières et économiques.
-1
+<sup>2</sup> Tout ou partie des documents nécessaires à l’analyse des critères d’aptitude pourront être requis après le dépôt de l’offre au soumissionnaire pressenti. L’adjudicateur doit indiquer dans l’appel d’offres public, respectivement dans l’invitation, ou dans les documents d’appel d’offres, quels documents devront être déposés après le dépôt de l’offre.
 
-Pour la procédure sur invitation et les procédures de gré à gré, tous les
-soumissionnaires invités par l'adjudicateur sont considérés comme aptes à
-fournir la prestation.
-2
+# 4 Critères d'adjudication
 
-Art. 13
+###### Art. 8 Généralités
 
-Listes permanentes
+<sup>1</sup> Les critères d’adjudication servent à arrêter l’offre la plus avantageuse.
 
-Le Service de protection des travailleurs et des relations du travail tient
-des listes permanentes d'entreprises, de bureaux et des fournisseurs qui
-remplissent les exigences d'aptitude professionnelle ainsi que les exigences sociales et économiques conformément aux dispositions de l'ordonnance concernant la tenue des listes permanentes. *
-1
+<sup>2</sup> L’offre la plus avantageuse se détermine sur la base du prix et de la qualité ainsi que d’éventuels autres critères fixés par l’adjudicateur.
 
-6
+###### Art. 9 Critères de prix
 
-726.100
-Il tient à jour la liste des soumissionnaires et prestataires qualifiés et reconnaît les listes correspondantes tenues par les cantons parties à l'AIMP.
-2
+<sup>1</sup> Le critère du prix peut comprendre en plus du prix nominal de l’offre d’autres critères liés au prix, comme les coûts du cycle de vie ou la fiabilité du prix.
 
-Une procédure de contrôle doit, à tout moment, garantir que l'aptitude de
-chacun des candidats qui dépose une demande d'admission puisse être
-vérifiée.
-3
+<sup>2</sup> Les autres critères liés au prix doivent être pondérés indépendamment du prix nominal.
 
-5 Offres
-Art. 14
+<sup>3</sup> La pondération du prix nominal doit tenir compte de la complexité du marché.
 
-Envoi
+<sup>4</sup> Pour les marchés de construction non largement standardisés, la pondération du prix nominal ne peut pas dépasser 70 pour cent.
 
-L'offre doit être écrite et complète adressée par pli postal et postée dans
-le délai imparti à l'adresse mentionnée dans l'appel d'offres. Elle ne peut
-plus être modifiée à l'échéance du délai, sous réserve de l'article 19 alinéa
-2.
-1
+<sup>5</sup> Dans le cadre de marchés de génie civil définis sur la base de quantités estimatives, l'adjudicateur peut fixer dans les documents d'appel d'offre, que l’écart de notation entre les offres classées dans une fourchette de 0 à 5 pour cent du montant de l’offre la plus basse ne dépasse pas 10 pour cent. Dans ce cas, la pondération du prix nominal ne peut être inférieure à 60 pour cent.
 
-L'offre doit être rédigée dans la langue de la procédure de passation du
-marché.
-2
+###### Art. 10 Critères de qualité
 
-3
+<sup>1</sup> Les critères liés à la qualité de l’offre sont notamment la plausibilité de l’offre, la valeur technique, l’expérience ou les références.
 
-L'élaboration de l'offre ne donne droit en principe à aucune indemnité.
+<sup>2</sup> On entend par plausibilité de l’offre la concordance entre l’objet du marché et les modalités de réalisation indiquées par le soumissionnaire.
 
-Art. 15
+<sup>3</sup> On entend par valeur technique, notamment les machines et outils utilisés de même que les procédés d’exécution envisagés.
 
-Documents accompagnant l'offre
+<sup>4</sup> On entend par expérience, les références pour des objets comparables des personnes clés du soumissionnaire prévues pour la réalisation du marché mis en soumission.
 
-Le formulaire établi par le Service de protection des travailleurs et des relations du travail doit être joint à l'offre, attestant que le soumissionnaire
-inscrit sur une liste permanente ainsi que ses sous-traitants respectent les
-dispositions relatives à la protection des travailleurs, aux conditions de travail et de salaires au lieu d'exécution des travaux ou au lieu de leur siège
-ou domicile en Suisse et qu'ils sont en règle avec le paiement des charges
-sociales. *
-1
+<sup>5</sup> On entend par références, les objets similaires réalisés par le soumissionnaire dans un délai prescrit. Ce dernier tient compte de la complexité du marché mis en soumission.
 
-Si le soumissionnaire n'est pas inscrit sur une liste permanente, il joindra
-à son offre le formulaire correspondant, rempli et signé, établi par le Service de protection des travailleurs et des relations du travail, ainsi que les
-attestations récentes y afférentes. Il s’engage à ce que lui-même et ses
-sous-traitants respectent les dispositions relatives à la protection des travailleurs, aux conditions de travail et de salaires au lieu d'exécution des travaux ou au lieu de leur siège ou domicile en Suisse et qu'ils soient en règle
-avec le paiement des charges sociales. *
-2
+###### Art. 11 Critère de la sous-traitance et de la main-d'oeuvre temporaire
 
-7
+<sup>1</sup> Si la proportion du recours à des sous-traitants, respectivement à la main-d’œuvre temporaire est utilisée comme critère d’adjudication, les soumissionnaires n’ayant pas annoncé de sous-traitance, respectivement de main d’œuvre temporaire, ou une proportion peu importante obtiennent une meilleure notation que les soumissionnaires ayant annoncé une proportion de sous-traitance, respectivement de main d’œuvre temporaire plus importante. La pondération de chacun de ces critères ne doit pas dépasser 20 pour cent.
 
-726.100
-S’il n’existe pas de liste permanente afférente aux marchés envisagés, le
-soumissionnaire joindra à son offre le formulaire rempli et signé, établi par
-le Service de protection des travailleurs et des relations du travail, ainsi que
-des attestations récentes y relatives. Il s’engage à ce que lui-même et ses
-sous-traitants respectent les dispositions relatives à la protection des travailleurs, aux conditions de travail et de salaires au lieu d’exécution des travaux ou au lieu de leur siège ou domicile en Suisse et qu’ils soient en règle
-avec le paiement des charges sociales. *
-3
+###### Art. 12 Critère de la formation professionnelle initiale
 
-Avant l’adjudication du marché, l'adjudicateur réclamera au soumissionnaire susceptible de devenir adjudicataire les attestations nécessaires justifiant que celui-ci et ses sous-traitants respectent les conventions collectives
-applicables. L’adjudicateur contrôlera le cas échéant que le soumissionnaire susceptible de devenir adjudicataire et ses sous-traitants respectent
-les conditions de travail et de salaires du contrat-type de travail ou, à défaut, les conditions de travail et de salaires usuelles. Il vérifiera dans tous
-les cas que ce soumissionnaire et ses sous-traitants étaient en règle avec
-le paiement des charges sociales au moment du dépôt de l'offre. *
-4
+<sup>1</sup> Si l’adjudicateur utilise le critère de la formation professionnelle initiale, il tient compte du nombre d’apprentis formés au cours des 3 dernières années mis en relation avec le nombre d’employés, en équivalent plein temps pour la même période. Ce critère peut être utilisé uniquement pour des marchés non soumis aux accords internationaux. Sa pondération ne doit pas dépasser 10 pour cent.
 
-Dans les domaines régis par une convention collective, pour autant qu'applicable, l'adjudicateur peut solliciter les commissions paritaires ou les organisations professionnelles constituées afin qu'elles fassent valoir leur avis
-quant au respect par l'adjudicataire des dispositions relatives à la protection
-des travailleurs, aux conditions de travail et de salaires. Dans les autres domaines, le Service de protection des travailleurs et des relations du travail
-procède, sur demande de l'adjudicateur, aux contrôles nécessaires. *
-5
+# 5 Dispositions procédurales
 
-De plus, l'adjudicateur peut notamment demander les renseignements et
-les documents mentionnés à l'annexe 1. *
-6
+###### Art. 13 Détermination de la valeur des marchés de travaux de construction non soumis aux accords internationaux
 
-Art. 16
+<sup>1</sup> Sont exemptés de l’exigence fixée à l’article 4 LcAIMP les codes des frais de construction (CFC) suivants:
 
-Consortium
+- a) CFC 211.1, 212.1, 213.1, 214.5, 215.1, 224.4, 225.0, 226.0, 227.0, 271.2, 282.7, 283.0 et 285.0 échafaudages extérieurs;
+- b) CFC 281.0 chapes;
+- c) CFC 281.6 carrelages;
+- d) CFC 281.9 plinthes.
 
-Si la constitution de consortium n'est pas expressément exclue ou limitée
-dans les conditions d'adjudication, plusieurs soumissionnaires peuvent
-adresser une offre commune.
-1
+###### Art. 14 Documents d’appel d’offres
 
-2
+<sup>1</sup> Les documents d'appel d'offres contiennent en plus des indications énoncées à l'article 36 AIMP:
 
-Chaque membre du consortium établit ou garantit par contrat:
+- a) le cas échéant, les modalités d'application de la peine conventionnelle (art. 12 al. 4 LcAIMP);
+- b) le cas échéant, l'exigence selon laquelle le soumissionnaire pressenti et les sous-traitants qui seront impliqués dans la réalisation de la prestation devront mettre en place un moyen de contrôle individuel informatisé du personnel occupé afin d'assurer, en particulier, le respect des conditions de travail applicables et le paiement des charges sociales durant l'exécution des marchés de travaux de construction.
 
-a)
+###### Art. 15 Spécifications techniques
 
-qu'il remplit les critères d'aptitude au sens de l'article 12 de la présente ordonnance;
-b) * qu'il respecte les dispositions relatives à la protection des travailleurs
-et aux conditions de travail et qu'il est en règle avec le paiement des
-charges sociales;
+<sup>1</sup> Pour les marchés non soumis aux accords internationaux, l’adjudicateur fixe les spécifications techniques sur la base des normes techniques appliquées en Suisse, des normes nationales reconnues ou des recommandations de la branche. En leur absence, il se base sur des normes internationales.
 
-8
+###### Art. 16 Délais de remise des offres
 
-726.100
-c)
+<sup>1</sup> En plus des exigences fixées à l’article 46 alinéa 1 AIMP, l’adjudicateur prolonge pour les marchés de construction les délais de remise des offres ou des demandes de participation de manière appropriée pour tenir compte des vacances et jours officiels fixés dans les conventions collectives de travail, pour autant qu’ils sont publiés, ainsi que des jours fériés fédéraux et cantonaux.
 
-d)
-e)
+###### Art. 17 Dépôt de l’offre
 
-qu'il respecte les conventions collectives respectivement les contratstypes ou, en leur absence, les prescriptions usuelles de la branche
-applicables sur le lieu d'exécution des travaux;
-qu'il respecte le principe de l'égalité entre hommes et femmes;
-qu'il traite de manière confidentielle les informations fournies par les
-soumissionnaires.
+<sup>1</sup> Pour le respect du délai de remise de l’offre, le cachet postal fait foi pour autant que l’adjudicateur ait exigé la remise de l’offre par pli postal. Si l’offre peut être envoyée par voie électronique, la date de l’envoi fait foi.
 
-Art. 17
+###### Art. 18 Méthode des deux enveloppes
 
-Sous-traitants
+<sup>1</sup> Si l’adjudicateur a annoncé dans l’appel d’offres public ou l'invitation que la prestation et les critères de prix doivent être proposés dans deux enveloppes distinctes, les soumissionnaires remettent une offre dans une enveloppe contenant deux enveloppes intérieures fermées, portant la désignation de l’objet du marché, le nom du soumissionnaire ainsi que la mention “première enveloppe: prestation“, respectivement “deuxième enveloppe: prix“.
 
-Lors du dépôt de l’offre, l’adjudicateur exige des précisions sur la nature
-et l’importance des travaux ou des prestations qui seront sous-traités, de
-même que la communication du nom et du siège ou domicile des entreprises participant à l’exécution du marché. Ces renseignements peuvent
-entrer dans l’évaluation de l’offre. *
-1
+<sup>2</sup> Lors de l’ouverture des premières enveloppes, l’adjudicateur dresse un procès-verbal mentionnant au minimum les noms des personnes présentes, les noms des soumissionnaires et la date de remise des offres.
 
-Si l'adjudicateur passe un marché avec une entreprise générale ou totale
-ou avec une entreprise qui fait appel à des sous-traitants, l'adjudicataire garantit par contrat que chaque entreprise participant à l’exécution du marché, y compris ses sous-traitants: *
-2
+<sup>3</sup> L’adjudicateur examine dans un premier temps les critères d’adjudication autres que les critères de prix et établit la grille d’adjudication provisoire.
 
-a) * remplit les critères d'aptitude au sens de l'article 12 de la présente ordonnance;
-b) * respecte les dispositions relatives à la protection des travailleurs et
-aux conditions de travail et est en règle avec le paiement des charges
-sociales;
-c) * respecte les conventions collectives respectivement les contratstypes ou, en leur absence, les prescriptions usuelles de la branche
-applicables sur le lieu d'exécution des travaux;
-d) * respecte le principe de l'égalité de traitement entre hommes et
-femmes;
-e) * traite de manière confidentielle les informations fournies par les soumissionnaires.
-3
+<sup>4</sup> Il retient uniquement les offres ayant obtenu au minimum la note minimale prédéfinie au sens de l’article 14 LcAIMP.
 
-Un sous-traitant ne peut à son tour sous-traiter des travaux. *
+<sup>5</sup> Il procède ensuite à l’ouverture des deuxièmes enveloppes relatives aux critères de prix et rédige un nouveau procès-verbal contenant au minimum les noms des personnes présentes, les noms des soumissionnaires et les prix totaux.
 
-Art. 18
+<sup>6</sup> L’adjudicateur évalue les critères de prix et établit la grille d’adjudication définitive.
 
-Ouverture des offres
+###### Art. 19 Offres anormalement basses
 
-Les offres adressées dans les délais doivent être ouvertes par au minimum deux représentants de l'adjudicateur.
-1
+<sup>1</sup> Sont notamment considérées comme offres anormalement basses au sens de l’article 38 alinéa 3 AIMP, les offres dont le prix est de 20 pour cent inférieur à la moyenne des prix des offres déposées.
 
-Dans le cas des procédure ouverte, sélective et sur invitation, les soumissionnaires ainsi qu'un représentant de l'association professionnelle intéressée peuvent assister à l'ouverture.
-2
+###### Art. 20 Explications
 
-9
+<sup>1</sup> En règle générale, seules des explications en la forme écrite peuvent être réclamées par l’adjudicateur au soumissionnaire sur son aptitude et son offre.
 
-726.100
-Un procès-verbal de l'ouverture des offres est établi. Il doit contenir au minimum les noms des personnes présentes, les noms des soumissionnaires, les dates des sceaux postaux et les montants nets des offres. Dans
-le cas des procédures ouverte, sélective et sur invitation, tous les soumissionnaires et les associations professionnelles ont droit, sur demande, à
-consulter ce protocole.
-3
+###### Art. 21 Procès-verbal de l’ouverture des offres et des demandes de participation
 
-Art. 19
+<sup>1</sup> Le procès-verbal de l’ouverture des offres, respectivement des demandes de participation, contient, en plus des indications énumérées à l’article 37 AIMP, les noms des sous-traitants annoncés ainsi que les noms des membres de communautés de soumissionnaires.
 
-Contrôle des offres
+<sup>2</sup> Le procès-verbal de l’ouverture des offres dans les procédures ouvertes et sur invitation ainsi que le procès-verbal de l’ouverture des demandes de participation dans les procédures sélectives doivent être transmis au service de la protection des travailleurs et des relations du travail, aux commissions professionnelles paritaires compétentes et, sur demande, aux associations professionnelles. L’envoi est effectué au plus tard le lendemain de l’ouverture des offres, respectivement des demandes de participation.
 
-Les offres sont examinées sur le plan technique et comptable d'après des
-critères uniformes. Des tiers peuvent être nommés comme experts.
-1
+<sup>3</sup> Les commissions professionnelles paritaires compétentes ont un délai de 10 jours pour faire valoir leurs observations dans leurs domaines de compétences.
 
-Des erreurs évidentes, telles que des erreurs de calcul et d'écriture, sont
-corrigées.
-2
+# 6 Concours et mandats d'étude parallèles
 
-3
+###### Art. 22 Principes
 
-Un tableau comparatif objectif des offres contrôlées est ensuite établi.
+<sup>1</sup> Pour acquérir des travaux de construction, des fournitures et des services, des procédures de concours et de mandats d'étude parallèles peuvent être organisées.
 
-Art. 20
+<sup>2</sup> Dans le cadre des concours et des mandats d’étude parallèles, un jury qualifié respectivement un collège d’experts évalue les travaux, octroie les prix et désigne le lauréat.
 
-Explications
+<sup>3</sup> Les dispositions régissant les concours s’appliquent aussi aux mandats d’étude parallèles sous réserve de dispositions explicites différentes.
 
-L'adjudicateur peut réclamer aux soumissionnaires des explications
-écrites relatives à leur aptitude et à leur offre.
-1
+<sup>4</sup> Les dispositions de l’accord intercantonal sur les marchés publics, de la loi d’application cantonale ainsi que des autres sections de la présente ordonnance s’appliquent à condition qu’elles ne soient pas contraires à celles de la présente section.
 
-2
+<sup>5</sup> Si, pour régler la procédure de concours, l’adjudicateur a décidé de se référer aux règles édictées par les associations professionnelles en la matière, ces dernières sont applicables pour autant qu’elles ne soient pas contraires aux dispositions de la législation sur les marchés publics.
 
-Les explications orales sont transcrites par l'adjudicateur.
+###### Art. 23 But
 
-Art. 21
+<sup>1</sup> Les concours respectivement les mandats d'étude parallèles permettent à l'adjudicateur d'évaluer diverses solutions, notamment sous l'angle architectural, conceptuel, structurel, écologique, économique et technique.
 
-Interdiction des rondes de négociation
+###### Art. 24 Genres de concours et de mandats d’étude parallèles
 
-Les négociations entre l'adjudicateur et les soumissionnaires sur des prix,
-des remises de prix et des modifications de prestations sont interdites.
-1
+<sup>1</sup> Il existe plusieurs types de mise en concurrence, notamment le concours d’idées, le concours de projet et le concours portant sur les études et la réalisation.
 
-Art. 22
+<sup>2</sup> Le concours d’idées permet d’obtenir des propositions de solutions permettant de prendre des décisions d’ordre conceptuel ou de résoudre des tâches qui ne sont pas définies de manière précise, respectivement qui sont décrites et délimitées de manière générale.
 
-Offres anormalement basses
+<sup>3</sup> Le concours de projets permet d’obtenir des propositions de solutions techniques, architecturales, d’ingénierie ou expérimentales, à une tâche clairement identifiée et énoncée en vue d’une réalisation.
 
-Si un adjudicateur reçoit une offre anormalement plus basse que les
-autres, il demande des renseignements au soumissionnaire pour vérifier
-que celui-ci respecte les conditions de participation et peut satisfaire les
-conditions du marché. Il peut demander une expertise et exiger des garanties particulières.
-1
+<sup>4</sup> Le concours portant sur les études et la réalisation permet d’obtenir des propositions de projets et dans le même temps une offre de réalisation pour une tâche clairement définie dans le but de permettre l’adjudication des prestations liées à cette tâche.
 
-Art. 23
+<sup>5</sup> Le mandat d’étude parallèle permet à l’adjudicateur d’obtenir des propositions qui permettent de prendre des décisions d’ordre conceptuel ou de répondre à des tâches complexes définies et délimitées uniquement de manière générale (mandats d’idées) ou d’obtenir des propositions de solutions répondant à des tâches complexes, solutions dont on envisage la réalisation (mandats de projets).
 
-Motifs d'exclusion
+<sup>6</sup> Les concours et les mandats d’étude parallèles peuvent se décliner en plusieurs degrés.
 
-Un soumissionnaire est exclu de la procédure d'adjudication, en particulier
-lorsque, au moment du dépôt de son offre ou au moment de l'adjudication:
-1
+<sup>7</sup> Les dispositions relatives aux marchés de services sont applicables aux concours d'idées, aux concours de projets et aux mandats d’étude parallèles; celles relatives aux marchés de construction sont en principe applicables aux concours portant sur les études et la réalisation.
 
-a)
-b)
-10
+###### Art. 25 Droits découlant de la procédure de concours et de mandats d’étude parallèles
 
-il ne satisfait pas ou plus aux critères d'aptitude exigés;
-il a fourni de faux renseignements à l'adjudicateur;
+<sup>1</sup> Le lauréat d’un concours d’idées n’a aucun droit de se voir adjuger un marché supplémentaire.
 
-726.100
-c)
+<sup>2</sup> Le lauréat d’un concours de projets a, en règle générale, le droit de se voir adjuger un marché d’étude supplémentaire.
 
-son offre ne remplit pas les exigences figurant dans le document
-d'appel d'offre ou d'invitation;
-d) * il n'est pas en règle avec le paiement de ses impôts ou de ses
-charges sociales;
-e)
-il ne répond pas aux principes de l'article 11 lettres e, f, g AIMP;
-f)
-il a conclu des ententes qui contreviennent à une concurrence efficace ou y nuisent considérablement;
-g)
-il a déposé une offre qui ne couvre pas le prix de revient;
-h)
-il ne respecte pas des prescriptions concernant la protection de l'environnement qui sont comparables à celles du lieu de l'exécution;
-i)
-il est impliqué dans une procédure de faillite et n'est pas en mesure
-de produire une garantie financière;
-j)
-il a commis une faute professionnelle grave et celle-ci a été sanctionnée pénalement, ceci dans les deux ans précédant la procédure d'adjudication;
-k)
-il a accompli, dans le cadre du même projet, un ou plusieurs mandats
-d'études ou de direction de travaux et ces prestations le mettent au
-bénéfice, pour l'offre en cours, de connaissances et d'informations
-privilégiées faussant l'égalité des chances.
-Lors de la passation de marchés, seules doivent être prises en considération les offres des soumissionnaires qui respectent les dispositions de protection des travailleurs de même que les conditions de travail fixées dans
-les conventions collectives de travail, les contrats types ou, en leur absence, les prescriptions usuelles dans la branche, applicables sur le lieu
-d'exécution des travaux ou au lieu de leur siège ou domicile en Suisse.
-2
+<sup>3</sup> Le lauréat d’un concours portant sur les études et la réalisation a, en règle générale, le droit de se voir adjuger un mandat de réalisation du projet de concours.
 
-6 Concours et mandats d'études parallèles
-Art. 24
+<sup>4</sup> Dans les cas des mandats de projets, l’auteur de l’étude dont le jury recommande la poursuite a, en règle générale, le droit de se voir attribuer un mandat conformément aux dispositions du programme.
 
-But
+###### Art. 26 Valeur des concours et mandats d’étude parallèles
 
-Les concours respectivement les mandats d'études parallèles permettent
-à l'adjudicateur d'évaluer diverses solutions, notamment sous l'angle
-conceptuel, structurel, écologique, économique, technique ainsi que l'aptitude des prestataires.
-1
+<sup>1</sup> La valeur du concours est égale:
 
-Le terme de concours dans le sens de la présente ordonnance s'applique
-indifféremment à un concours ou un mandat d'études parallèles, pour autant que ces derniers soient évalués par un collège d'experts.
-2
+- a) dans le cas d’un concours d’idées, au montant de la planche de prix;
+- b) dans le cas d’un concours de projets, au montant de la planche de prix, augmentée de la valeur estimée des travaux d’étude supplémentaires définis dans le programme de concours;
+- c) dans le cas d’un concours portant sur les études et la réalisation, au montant de la planche de prix, augmentée de la valeur estimée du marché à adjuger.
 
-11
+<sup>2</sup> La valeur d’un mandat d’étude parallèle est égale à la somme totale des indemnités, augmentée de la valeur estimée du marché à adjuger.
 
-726.100
-Les dispositions des autres sections de la présente ordonnance s'appliquent à condition qu'elles ne soient pas contraires à celles de la présente
-section.
-3
+<sup>3</sup> L’adjudicateur fixe, lors de concours, une somme raisonnable pour la planche de prix. Pour ce faire, il tient compte des montants des prix et des mentions usuellement pratiquées, du genre de concours, des prestations exigées des participants, du nombre de participants escompté, des éventuelles indemnités fixes destinées aux participants ainsi que du marché d’étude supplémentaire ou de l’adjudication prévus.
 
-Art. 25
+<sup>4</sup> Dans un mandat d’étude parallèles, chaque participant reçoit la même indemnité forfaitaire. Le montant de cette dernière est fixé sur la base d’une estimation des coûts de toutes les prestations que les participants doivent fournir dans tous les domaines concernés pour élaborer leurs propositions.
 
-Genres de concours et champ d'application
+###### Art. 27 Etude préliminaire pour les concours et les mandats d’étude parallèles
 
-La procédure des concours doit garantir l'anonymat des participants par
-rapport à l'adjudicateur. Si le nombre de participants reste limité et si, de
-plus, le contact est indiqué, voire nécessaire, entre les participants et l'adjudicateur, le concours est organisé sous forme de mandats d'études parallèles.
-1
+<sup>1</sup> Lorsque la valeur totale du projet au sens de l’article 7 alinéa 1 LcAIMP est supérieure à 10 millions de francs, l’adjudicateur doit établir une étude préliminaire. La valeur totale du projet est définie par la valeur totale des travaux de construction nécessaires à la réalisation d'un ouvrage.
 
-Des concours portant sur les études et des concours portant sur les
-études et la réalisation peuvent être organisés dans le but d'obtenir des
-propositions de solutions.
-2
+<sup>2</sup> L’étude préliminaire comporte les indications nécessaires à l’appréciation ainsi qu’à la faisabilité du projet et détermine si un concours ou des mandats d’étude parallèles devraient être organisés.
 
-3
+<sup>3</sup> L’étude préliminaire analyse et présente notamment les points suivants:
 
-Sont considérés comme concours d'études:
+- a) le contexte et les conditions dans lesquels s’inscrit le projet;
+- b) le projet, y compris les objectifs spécifiques poursuivis par l’adjudicateur et les besoins de ce dernier;
+- c) le cadre budgétaire et les conditions du financement;
+- d) les enjeux architecturaux, esthétiques ou urbanistiques.
 
-a)
+<sup>4</sup> Si l’adjudicateur décide d’organiser un concours ou un mandat d’étude parallèle, l’étude préliminaire sert de référence à la rédaction du règlement programme.
 
-b)
+###### Art. 28 Procédure
 
-c)
+<sup>1</sup> Les concours font l’objet d’un avis officiel de concours lancé selon la procédure ouverte ou sélective, si la valeur du concours en question atteint la valeur seuil déterminante.
 
-le concours d'idées, à savoir le concours permettant d'obtenir des
-propositions qui contribuent à prendre des décisions d'ordre conceptuel ou qui résolvent des problèmes définis et délimités dans les
-grandes lignes;
-le concours de projet, à savoir le concours permettant d'obtenir une
-solution à des problèmes clairement définis et d'identifier des professionnels qualifiés qui seront à même de la réaliser;
-le concours à deux tours, avec un premier tour proche du concours
-d'idées et un deuxième tour organisé sous forme de concours de projets auquel ne sont invités que les auteurs de projets retenus à l'issue
-du premier tour.
+<sup>2</sup> Lorsque cette valeur seuil n’est pas atteinte, le concours peut être réalisé selon la procédure sur invitation.
 
-Est considéré comme concours portant sur les études et la réalisation, le
-concours visant à susciter des propositions en vue de la réalisation de
-tâches clairement définies et à permettre l'adjudication des activités liées à
-ces tâches.
-4
+<sup>3</sup> L’avis officiel de concours lancé selon la procédure ouverte ou sélective contient au minimum les indications suivantes:
 
-Les dispositions relatives aux marchés de service sont applicables aux
-concours d'idées, aux concours de projets et aux concours à deux tours;
-celles relatives aux marchés de construction sont applicables aux concours
-portant sur les études et la réalisation.
-5
+- a) nom, adresse, numéro de téléphone, adresse E-mail de l’organisateur (adjudicateur);
+- b) brève description de l’objet du concours;
+- c) type de concours choisi;
+- d) procédure choisie;
+- e) conditions de participation et/ou modalités du choix des participants (critères);
+- f) délais d’inscription et de rendu du concours;
+- g) source d’obtention du programme du concours;
+- h) la faculté d’adjuger le marché complémentaire selon la procédure de gré à gré au sens de l’article 21 alinéa 2 lettre i AIMP.
 
-Art. 26
+<sup>4</sup> Lorsque le concours est réalisé selon la procédure sur invitation, l’invitation doit contenir les mêmes indications que celles mentionnées à l’alinéa 3.
 
-Procédure
+<sup>5</sup> Le programme du concours est à disposition des intéressés dès la publication de l’avis officiel de concours respectivement dès l’envoi de l’invitation et contient toutes les indications relatives à l’inscription, à l’organisateur, au jury, aux prix, à l’indemnisation, au nombre de degrés, aux conditions d’attribution du mandat et au projet à concevoir.
 
-Le concours fait l'objet d'un appel d'offres lancé selon la procédure ouverte ou sélective et contenant les indications mentionnées dans l'annexe
-2.
-1
+<sup>6</sup> La procédure des concours au sens strict doit garantir l’anonymat des participants. La procédure d’attribution de mandats d’étude parallèles est quant à elle en principe nominale, les participants sont honorés de manière égale et il est renoncé à un classement.
 
-12
+###### Art. 29 Jury
 
-726.100
-Les règles des associations professionnelles (SIA) sont applicables pour
-autant que ces règles ne soient pas contraires aux dispositions de la présente ordonnance.
-2
+<sup>1</sup> Le jury doit être composé de professionnels qualifiés en rapport avec les prestations visées par le concours et d’autres personnes que l’adjudicateur choisit librement.
 
-Art. 27
-1
+<sup>2</sup> La majorité des membres du jury doit être des professionnels qualifiés. Par ailleurs, au moins la moitié de tous les membres du jury doit être indépendante de l’adjudicateur.
 
-Le jury, respectivement le collège d'experts, se compose:
+<sup>3</sup> Pour l'examen de questions particulières, le jury peut recourir à des spécialistes-conseils.
 
-a)
-b)
-2
+<sup>4</sup> Les membres du jury et les spécialistes-conseils auxquels il est fait appel doivent être indépendants des soumissionnaires participants au concours. Les motifs de récusation inscrits à l'article 10 de la loi sur la procédure et la juridiction administratives (LPJA) sont applicables par analogie. Demeure réservé l’article 13 alinéa 4 AIMP.
 
-Jury
+<sup>5</sup> Les membres du jury doivent être mentionnés dans le programme du concours.
 
-de spécialistes dans au moins un des domaines déterminants concernés par le concours;
-d'autres personnes que l'adjudicateur choisit librement.
+###### Art. 30 Tâches du jury
 
-La majorité des membres du jury doit être composée de spécialistes.
+<sup>1</sup> Le jury approuve le programme du concours et évalue les projets présentés. Il décide dans le cas d’un concours au sens strict du classement et de l'attribution des prix. Il désigne un lauréat. Sa décision correspond à un jugement avec recommandation d’adjudication.
 
-Pour l'examen de questions particulières, le jury peut recourir à des experts.
-3
+###### Art. 31 Issue du concours
 
-Les membres du jury et les experts auxquels il est fait appel doivent être
-indépendants des soumissionnaires participants au concours. Les motifs de
-récusation inscrits à l'article 10 de la loi sur la procédure et la juridiction administratives du 6 octobre 1976 sont applicables par analogie. Au moins la
-moitié des membres d'un jury doit par ailleurs être indépendante de l'adjudicateur.
-4
+<sup>1</sup> L’adjudicateur s'engage à suivre en principe, sauf raisons impératives comme notamment des changements importants du programme ou du site, les recommandations du jury.
 
-Les membres du jury, les suppléants ainsi que les experts seront mentionnés dans le programme du concours.
-5
+<sup>2</sup> L’adjudicateur communique par écrit la décision et le rapport du jury à tous les participants. Il peut présenter les projets au public.
 
-Art. 28
+<sup>3</sup> La décision qui clôt la procédure de concours est publiée sur une plateforme internet pour les marchés publics exploitée conjointement par la Confédération et les cantons.
 
-Tâches du jury
+###### Art. 32 Décision d’adjudication suite à un concours, notification et publication
 
-Le jury approuve le programme du concours et évalue les projets présentés. Il décide du classement et de l'attribution des prix.
-1
+<sup>1</sup> Suite à la recommandation du jury, l’adjudicateur adjuge le marché au lauréat selon la procédure de gré à gré au sens de l’article 21 alinéa 2 AIMP.
 
-Il émet une recommandation à l'intention de l'adjudicateur concernant l'adjudication du marché.
-2
+<sup>2</sup> La décision d’adjudication est publiée sur une plateforme internet pour les marchés publics exploitée conjointement par la Confédération et les cantons.
 
-Le maître de l'ouvrage peut charger un jury ou un groupe d'experts de la
-préparation du concours.
-3
+# 7 Contenu, transmission et publication des décisions d’adjudication
 
-Art. 29
+###### Art. 33 Contenu des décisions d’adjudication
 
-Issue du concours
+<sup>1</sup> En plus des exigences de motivation énumérées à l’article 51 alinéa 3 AIMP, la décision d’adjudication doit comprendre les indications suivantes:
 
-Le maître de l'ouvrage s'engage à suivre en principe, sauf cas de force
-majeure (changements importants du programme ou du site), les recommandations du jury.
-1
+- a) le cas échéant la liste des sous-traitants susceptibles de participer à l’exécution du marché et indiqués dans l’offre;
+- b) le cas échéant la limitation de la main d’œuvre temporaire;
+- c) le cas échéant l’adjudication du marché en vertu de la clause de minimis;
+- d) la date estimée du début des travaux de construction.
 
-13
+###### Art. 34 Transmission des décisions d’adjudication
 
-726.100
-Une partie du mandat total de prestations, inférieure à la moitié des honoraires globaux, peut être attribuée indépendamment du concours par une
-procédure sélective, pour autant que cela ait été annoncé préalablement
-dans le programme du concours.
-2
+<sup>1</sup> Dans une procédure ouverte, sélective, sur invitation et de gré à gré selon l’article 21 alinéa 2 AIMP, une copie de la décision d’adjudication doit être transmise en même temps que la notification au service de la protection des travailleurs et des relations du travail.
 
-Art. 30
+###### Art. 35 Publication des décisions d’adjudication
 
-Publication
+<sup>1</sup> Toutes les décisions d’adjudication selon l’article 16 alinéa 1 LcAIMP doivent être publiées sur une plateforme internet pour les marchés publics exploitée conjointement par la Confédération et les cantons. Les publications des marchés non soumis aux accords internationaux contiennent les mêmes indications que celles qui sont fixées à l'article 48 pour les marchés soumis aux accords internationaux.
 
-L'adjudicateur communique par écrit la décision du jury à tous les participants et publie les résultats du concours de manière appropriée. Il présente
-les projets au public dès la publication de la décision.
-1
+# 8 Interruption et révocation
 
-7 Adjudication du marché
-Art. 31
+###### Art. 36 Interruption de la procédure
 
-Critères d'adjudication
+<sup>1</sup> En cas d’interruption de la procédure d’adjudication dans les cas énoncés à l’article 43 alinéa 1 lettres a, c ou f AIMP, les soumissionnaires ont un droit à une indemnité correspondant au travail fourni.
 
-Le marché est adjugé au soumissionnaire ayant présenté l'offre économiquement la plus avantageuse. Dans l'évaluation, le rapport prix/prestations
-doit être observé. Dans ce cadre et selon la nature des marchés, des critères différents en dehors du prix peuvent être pris en considération, notamment: la qualité, les délais, la rentabilité, la compétence, l'expérience,
-les références, la formation, les coûts d'exploitation, le service après-vente,
-l'écologie, la convenance de la prestation, la valeur technique, l'esthétique,
-la créativité et l'infrastructure.
-1
+<sup>2</sup> L’adjudicateur a droit à une indemnisation des coûts de la procédure d’adjudication si celle-ci doit être interrompue sur la base de l’article 43 alinéa 1 lettre e AIMP.
 
-La pondération du prix ne devrait pas, dans la règle, dépasser le 60 pour
-cent pour des prestations exigeantes.
-2
+###### Art. 37 Révocation de l'adjudication
 
-L'adjudication de biens largement standardisés peut intervenir sur le seul
-critère du prix le plus bas.
-3
+<sup>1</sup> En cas de violation grave ou répétée des dispositions de l’article 44 AIMP, l’adjudicateur révoque l’adjudication.
 
-Art. 32
+###### Art. 38 Annonce des décisions d’exclusion des futurs marchés
 
-Division du marché et création de consortium
+<sup>1</sup> L’adjudicateur qui exclut un soumissionnaire ou un sous-traitant sur la base de l’article 45 alinéa 1 AIMP pour de futurs marchés publics doit transmettre sa décision d’exclusion au service juridique des affaires économiques immédiatement après son entrée en force.
 
-L'adjudicateur ne peut partager le marché et l'attribuer à plusieurs soumissionnaires que si et de la manière dont il a fait mention dans les documents
-de l'appel d'offres public ou de l'invitation.
-1
+# 9 Modalités de l’autocontrôle et du contrôle des procédures d’adjudication
 
-Il ne peut créer de consortium que s'il a obtenu l'accord de tous les partenaires avant l'adjudication.
-2
+###### Art. 39 Principes
 
-Art. 33 *
+<sup>1</sup> Toute procédure marchés publics passée selon la procédure ouverte, sélective, sur invitation ou de gré à gré selon l’article 21 alinéa 2 AIMP doit être documentée et contrôlée par l'adjudicateur.
 
-14
+<sup>2</sup> Avant le début de toute procédure marchés publics ainsi que préalablement à l'adjudication, l'adjudicateur s'assure du respect des dispositions légales et consigne le résultat de ses analyses et de ses contrôles dans un document versé au dossier.
 
-…
+<sup>3</sup> Les services cantonaux peuvent être amenés à apporter à l’organe cantonal de contrôle l’aide nécessaire à sa mission, à fournir les informations requises et à mettre à disposition tous les documents utiles.
 
-726.100
-Art. 34
+<sup>4</sup> Les documents à établir tout au long d’une procédure marchés publics et devant au minimum figurer dans le dossier d’adjudication sont listés dans les annexes 2 à 7.
 
-Adjudication et publication de l'adjudication du marché
+###### Art. 40 Analyse préalable
 
-Dans les procédures ouverte, sélective, sur invitation et de gré à gré exceptionnel, l'adjudication fait l'objet d'une décision, laquelle est notifiée à
-tous les soumissionnaires. *
-1
+<sup>1</sup> Avant le début de toute procédure marchés publics, l’adjudicateur doit effectuer une analyse préalable.
 
-Sur demande, l’adjudicateur doit faire connaître dans les cinq jours au
-soumissionnaire les motifs principaux de sa non prise en considération. *
-2
+<sup>2</sup> Dans le cadre de cette analyse préalable, l’adjudicateur examine notamment les questions suivantes:
 
-Cependant, si l’offre de l’adjudicataire n’est pas la meilleur marché, la décision d’adjudication doit contenir en plus de l’indication du nom de l'adjudicataire et du montant de l'adjudication, le tableau d’évaluation des offres.
-Le tableau d’évaluation mentionne au minimum les critères et les éventuels
-sous-critères d’adjudication, leurs pondérations ainsi que les notes obtenues par l'adjudicataire et le destinataire de la décision, respectivement le
-classement de ce dernier. *
-3
+- a) "Est-ce qu’il s’agit d’un marché de services, de fournitures, de construction du second œuvre ou du gros œuvre?";
+- b) "Quelle est la valeur estimée du marché et quels sont les éléments qui ont servi de base à l’estimation?";
+- c) "Est-ce qu’il s’agit d’un marché national ou international?";
+- d) "Est-ce que le marché en question est adjugé en vertu de la clause de minimis?";
+- e) "Quelle est la procédure choisie et quelle est l’exception et sa justification si l'adjudicateur choisit d'utiliser la procédure de gré à gré au sens de l’article 21 alinéa 2 AIMP?".
 
-a) *
-b) *
-c) *
-d) *
-e) *
-f) *
+<sup>3</sup> Un rapport contenant le résultat de l’analyse préalable doit être rédigé et intégré au dossier.
 
-…
-…
-…
-…
-…
-…
+<sup>4</sup> Si l’analyse préalable conclut à l’application de la procédure ouverte ou sélective international ou de la procédure de gré à gré au sens de l’article 21 alinéa 1 AIMP, l’adjudicateur n’est pas obligé à rédiger un rapport.
 
-En outre et pour toutes les adjudications, hormis celles passées selon la
-procédure de gré à gré au sens de l'article 12 LcAIMP, l'adjudicateur publie,
-au plus tard dans les 72 jours après l'adjudication du marché, un communiqué qui paraît dans le Bulletin officiel du canton du Valais. Si l'appel d'offres
-a été publié sur la plate-forme électronique suisse, l'adjudicateur publie
-également le communiqué sur cette même plate-forme. *
-4
+###### Art. 41 Grille d’adjudication
 
-5
+<sup>1</sup> Avant de procéder à l'adjudication, l'adjudicateur établit la grille d'adjudication.
 
-Cette communication contient les indications suivantes: *
+<sup>2</sup> La grille d'adjudication contient les indications suivantes:
 
-a)
-b)
-c)
-d)
-e)
-f)
+- a) les critères d'adjudication et les sous-critères, respectivement les critères d’aptitude s’ils sont notés;
+- b) leurs pondérations respectives;
+- c) l'échelle de notation;
+- d) les notes attribuées aux soumissionnaires pour chacun des critères et des sous-critères;
+- e) le classement de chaque soumissionnaire.
 
-le type de procédure utilisée;
-l'objet et étendue du marché;
-le nom et l'adresse de l'adjudicateur;
-la date de l'adjudication;
-le nom et l'adresse du soumissionnaire retenu;
-le prix de l'offre retenue.
+###### Art. 42 Rapport explicatif
 
-Art. 35
+<sup>1</sup> Avant de procéder à l'adjudication, l'adjudicateur établit un rapport explicatif.
 
-Interruption, répétition et renouvellement de la procédure
+<sup>2</sup> Le rapport explicatif contient en particulier les indications suivantes:
 
-L'adjudicateur peut interrompre la procédure pour des raisons importantes.
-1
+- a) le compte rendu du déroulement de la procédure;
+- b) la manière dont le développement durable a été pris en considération dans la procédure d’adjudication;
+- c) la méthode de notation des critères de prix (prix nominal et cas échéant les autres critères de prix);
+- d) l'analyse des offres déposées;
+- e) le contrôle du soumissionnaire pressenti ainsi que des sous-traitants annoncés dans l’offre en ce qui concerne les conditions de participation et les critères d’aptitude;
+- f) la désignation du soumissionnaire pressenti.
 
-15
+###### Art. 43 Documentation en cas d’interruption de procédure
 
-726.100
-2
+<sup>1</sup> Si l'adjudicateur décide d'interrompre une procédure d'adjudication, il versera au dossier en plus des documents exigés en fonction du stade de la procédure atteint au moment où la décision d'interruption est prise, un rapport explicatif, la décision d'interruption notifiée à tous les soumissionnaires et, pour les procédures ouvertes et sélectives, la publication de la décision d’interruption.
 
-La procédure peut être répétée ou renouvelée notamment lorsque:
+###### Art. 44 Étendue et modalités du contrôle
 
-a)
+<sup>1</sup> Le service compétent peut contrôler des procédures marchés publics en cours ou terminées, voire même qu'une seule étape d'une procédure.
 
-b)
+<sup>2</sup> Chaque contrôle est annoncé par le service compétent à l’adjudicateur contrôlé. Le service compétent fixe librement l’objet et l’étendue du contrôle. L’adjudicateur contrôlé fournit au service compétent toutes les informations et documents nécessaires pour effectuer le contrôle.
 
-c)
-d)
+<sup>3</sup> Avant l’établissement du rapport définitif, le service compétent adresse à l’adjudicateur contrôlé un projet du rapport de contrôle. L’adjudicateur contrôlé peut formuler ses observations et fournir des explications complémentaires.
 
-aucune offre satisfaisant les exigences techniques et les critères définis dans les documents d'appel d'offres ou dans l'appel d'offres n'a
-été adressée;
-des modifications des conditions-cadres interviennent ou des distorsions de concurrence provoquées par le comportement des soumissionnaires sont constatées;
-une modification importante du projet a été nécessaire;
-la durée de validité de l'offre est échue.
+<sup>4</sup> A l’issue du contrôle, le service compétent adresse à l’adjudicateur contrôlé un rapport consignant le résultat de ses investigations ainsi que ses éventuelles recommandations.
 
-L'interruption, la répétition ou le renouvellement de la procédure sont immédiatement communiqués par écrit et motivés aux soumissionnaires. Ils
-ne peuvent faire l'objet d'un recours dans le cadre de la procédure de gré à
-gré.
-3
+# 10 Statistique
 
-Art. 36
-1
+###### Art. 45 Statistique des marchés publics
 
-Révocation de l'adjudication
+<sup>1</sup> Le Canton publie chaque année une statistique des adjudications de l’administration cantonale passées l’année précédente selon la procédure ouverte, sélective, sur invitation et de gré à gré selon l’article 21 alinéa 2 AIMP.
 
-L'adjudication peut être révoquée aux conditions de l'article 23.
+<sup>2</sup> Le service juridique des affaires économiques collecte notamment la date de l’adjudication, les indications concernant le type de marché, le type de procédure marchés publics ainsi que le nom, la localité et la provenance (canton, pays) de l’adjudicataire.
 
-Art. 37
+<sup>3</sup> La statistique des marchés publics contient au minimum les indications concernant la valeur globale et le nombre des marchés nationaux et internationaux répartis par type de procédure, type de marché et provenance des adjudicataires (canton, pays).
 
-Conclusion du contrat
+###### Art. 46 Dates, contenu et établissement
 
-Le contrat ne peut être conclu avec l'adjudicataire qu'après l'écoulement
-du délai de recours et, en cas de recours, que si l'autorité de recours n'a
-pas accordé l'effet suspensif.
-1
+<sup>1</sup> Le Conseil d’Etat fixe par décision le contenu et les modalités relatifs à l’établissement de la statistique des adjudications de l’administration cantonale ainsi que les données à fournir à cette fin.
 
-Si une procédure de recours est pendante sans que l'effet suspensif ait
-été prononcé, l'adjudicateur informe immédiatement l'autorité de recours de
-la conclusion du contrat.
-2
+# A1 Annexe 1 - Documents qui peuvent être exigés pour contrôler l’aptitude des soumissionnaires et des sous-traitants annoncés dans l’offre (art. 7 al. 1)
 
-8 Surveillance et information
-Art. 38 *
+###### Art. A1-1 Critères d’aptitude concernant les capacités professionnelles et techniques
 
-Organes de surveillance
+<sup>1</sup> Ces critères concernent en particulier les ressources humaines au bénéfice de formations et d’expériences nécessaires à la bonne exécution du marché mis en soumission.
 
-Le Service administratif et juridique du département en charge de l’économie assure la surveillance de l’application des dispositions sur les marchés
-publics et conseille les adjudicateurs.
-1
+<sup>2</sup> A ce titre, les documents pouvant être exigés sont notamment les suivants:
 
-16
+- a) diplômes et certificats attestant les capacités professionnelles des personnes travaillant auprès de l’entreprise ou du prestataire et/ou de ses cadres dirigeants en particulier des responsables prévus pour exécuter le marché à attribuer;
+- b) attestation certifiant l’exécution conforme des travaux exécutés par l’entreprise ou le prestataire, accompagnée des indications suivantes: coût des travaux, date et lieu de leur exécution, avis (de l’adjudicateur de l’époque) sur la conformité des travaux avec les règles techniques en usage et sur le bon déroulement des travaux;
+- c) déclaration portant sur les ressources humaines mobilisables, sur l’engagement fixe ou sur le recrutement temporaire et sur les moyens techniques à disposition pour exécuter le marché à attribuer;
+- d) liste des principaux travaux exécutés par l’entreprise ou le prestataire ainsi que par les cadres dirigeants responsables prévus pour l’exécution du marché ou les références générales du soumissionnaire concernant des projets terminés dans les dernières (x) années de la même ampleur et avec une somme de (x) francs dans le même CFC. L’admissibilité des références est fixée en fonction du type des travaux;
+- e) effectifs moyens annuels des dernières (x) années;
+- f) plan d’organisation du chantier;
+- g) programme des travaux;
+- h) dessins, échantillons et modèles;
+- i) objets de référence avec indication de la comparabilité, complexité et volume de construction en francs suisse;
+- k) autorisations spéciales.
 
-726.100
-Le Service de protection des travailleurs et des relations du travail surveille le respect des dispositions relatives à la protection des travailleurs et
-aux conditions de travail et de salaires dans les secteurs régis par un
-contrat-type de travail ou dans lesquels il n’existe pas de conventions collectives de travail.
-2
+###### Art. A1-2 Critères d’aptitude concernant les capacités financières et économiques
 
-Art. 39 *
+<sup>1</sup> Ces critères concernent en particulier les moyens financiers et économiques garantissant une exécution correcte du marché mis en soumission.
 
-Compétences
+<sup>2</sup> A ce titre, les documents pouvant être exigés sont notamment les suivants:
 
-Le Service administratif et juridique du département en charge de l'économie ainsi que le Service de protection des travailleurs et des relations du
-travail conduisent librement leurs investigations.
-1
+- a) extrait du registre du commerce;
+- b) extrait du registre des poursuites et faillites;
+- c) attestations bancaires garantissant l’octroi des crédits nécessaires au soumissionnaire en cas d’adjudication du marché;
+- d) garantie bancaire;
+- e) attestation d’assurances en matière de responsabilité civile et de dégâts matériels;
+- f) chiffre d’affaires annuel (p.ex. pour analyser, si la valeur estimée du marché est inférieure à 35 pour cent du chiffre d’affaires).
 
-Ils peuvent notamment procéder à des enquêtes ainsi qu'à des auditions,
-exiger de l'adjudicateur contrôlé toutes les pièces et renseignements utiles.
-Si nécessaire, ils peuvent faire appel à des experts.
-2
+###### Art. A1-3 Critères d’aptitude concernant les capacités organisationnelles
 
-A leur réquisition, tous les services de l'Etat peuvent être amenés à leur
-apporter l'aide nécessaire à leur mission.
-3
+<sup>1</sup> Ces critères concernent en particulier la capacité à s’organiser afin de pouvoir réaliser le marché mis en soumission de manière performante.
 
-L’adjudicateur contrôlé et l’adjudicataire sont tenus de collaborer avec les
-organes de surveillance.
-4
+<sup>2</sup> A ce titre, les documents pouvant être exigés sont notamment les suivants:
 
-Art. 39a * Surveillance de la procédure
-Toute procédure d'adjudication doit être documentée et contrôlée par l’adjudicateur selon le contenu des directives édictées par le département en
-charge de l'économie.
-1
+- a) attestation de l’existence d’un mode reconnu de gestion de la qualité;
+- b) déclaration portant sur le nombre et la fonction des personnes occupées au sein de l’entreprise ou du prestataire durant les 3 années qui ont précédé l’appel d’offres public respectivement l’invitation;
+- c) description de la répartition des tâches et des responsabilités pour l’exécution du marché mis en soumission;
+- d) description de la méthode de travail retenue pour exécuter le marché mis en soumission;
+- e) organigramme avec indication des noms et de la fonction des personnes;
+- f) brochure de l’entreprise ou du prestataire.
 
-Le Service administratif et juridique du département en charge de l’économie peut contrôler les procédures d’adjudication menées au cours des deux
-dernières années.
-2
+# A2 Annexe 2 - Documents dans une procédure ouverte (art. 39 al. 4)
 
-Art. 39b * Rapport
-A l’issue du contrôle, le Service administratif et juridique du département
-en charge de l'économie adresse à l’adjudicateur contrôlé un rapport consignant le résultat de ses investigations ainsi que ses éventuelles propositions.
-1
+###### Art. A2-1 Documents dans une procédure ouverte
 
-Avant l’établissement du rapport définitif, l’adjudicateur contrôlé peut formuler ses observations et fournir des explications complémentaires.
-2
+<sup>1</sup> Un dossier d’adjudication d’une procédure ouverte contient au moins les documents suivants:
 
-17
+- a) l’analyse préalable (pas nécessaire si marché soumis aux accords internationaux);
+- b) les documents de l’appel d’offres;
+- c) l’appel d’offres public;
+- d) la liste des questions et des réponses transmises à tous les soumissionnaires;
+- e) le procès-verbal d’ouverture des offres;
+- f) les offres déposées;
+- g) les éventuelles explications complémentaires réclamées aux soumissionnaires;
+- h) la grille d’adjudication;
+- i) le rapport explicatif;
+- j) la décision d’adjudication notifiée à tous les soumissionnaires et les éventuelles décisions d'exclusion;
+- k) la publication de la décision d'adjudication.
 
-726.100
-Art. 39c * Surveillance de l'exécution
-Lors de la conclusion du contrat, l'adjudicateur s'assure de sa conformité
-avec la procédure menée.
-1
+# A3 Annexe 3 - Documents dans une procédure sur invitation (art. 39 al. 4)
 
-L'adjudicateur contrôle durant l'exécution du marché le respect de l'adjudication. Il s’assure notamment du respect par l’adjudicataire des dispositions
-relatives à la protection des travailleurs, aux conditions de travail et de salaires. Sur demande, l’adjudicataire doit en démontrer leur respect, tant par
-lui-même que par ses sous-traitants. Demeure réservée une requête de
-contrôle similaire à ce que prévoit l'article 15 alinéa 5 de la présente ordonnance.
-2
+###### Art. A3-1 Documents dans une procédure sur invitation
 
-Art. 40
+<sup>1</sup> Un dossier d’adjudication d’une procédure sur invitation contient au moins les documents suivants:
 
-Statistique
+- a) l’analyse préalable;
+- b) les documents d’appel d’offres;
+- c) l’invitation;
+- d) la liste des questions et des réponses transmises à tous les soumissionnaires;
+- e) le procès-verbal d’ouverture des offres;
+- f) les offres déposées;
+- g) les éventuelles explications complémentaires réclamées aux soumissionnaires;
+- h) la grille d’adjudication;
+- i) le rapport explicatif;
+- j) la décision d’adjudication notifiée à tous les soumissionnaires et les éventuelles décisions d'exclusion;
+- k) la publication de la décision d'adjudication.
 
-Chaque adjudicateur annonce au Service administratif et juridique du département en charge de l’économie chaque marché attribué qui se situe
-au-dessus des valeurs-seuils de l’OMC. Ce service établit une statistique
-annuelle et en transmet une copie à la Confédération. *
-1
+# A4 Annexe 4 - Documents dans une procédure sélective (art. 39 al. 4)
 
-2
+###### Art. A4-1 Documents dans une procédure sélective
 
-La statistique contient les indications suivantes:
+<sup>1</sup> Un dossier d’adjudication d’une procédure sélective contient au moins les documents suivants:
 
-a)
-b)
+- a) l’analyse préalable (pas nécessaire si marché soumis aux accords internationaux);
+- b) les documents de la demande de participation;
+- c) l'appel de demandes de participation;
+- d) la liste des questions et des réponses transmises à tous les soumissionnaires;
+- e) le procès-verbal d'ouverture des demandes de participation;
+- f) les éventuelles explications complémentaires réclamées aux soumissionnaires;
+- g) la grille de sélection;
+- h) le rapport explicatif;
+- i) la décision de sélection notifiée à tous les participants et les éventuelles décisions d'exclusion;
+- j) les documents d'appel d'offres;
+- k) les demandes d'offres;
+- l) la liste des questions et des réponses transmises à tous les soumissionnaires;
+- m) le procès-verbal d'ouverture des offres;
+- n) les offres déposées;
+- o) les éventuelles explications complémentaires réclamées aux soumissionnaires;
+- p) la grille d'adjudication;
+- q) le rapport explicatif;
+- r) la décision d'adjudication notifiée à tous les soumissionnaires et les éventuelles décisions d'exclusion;
+- s) la publication de la décision d'adjudication.
 
-c)
-d)
+# A5 Annexe 5 - Documents dans une procédure de gré à gré selon l’article 21 alinéa 2 AIMP (art. 39 al. 4)
 
-la valeur des marchés adjugés au-dessus des valeurs-seuils, estimée
-globalement et distinguée par catégories d'adjudicateurs;
-la valeur estimée des marchés adjugés au-dessus des valeurs-seuils,
-distinguées par catégories d'adjudicateurs et répartie par marchés de
-construction, de fournitures et de prestations de services;
-la valeur globale des marchés passés de gré à gré au-dessus des valeurs-seuils;
-la valeur globale des marchés qui ont été attribués conformément aux
-exceptions prévues dans les annexes à l'accord de l'OMC.
+###### Art. A5-1 Documents dans une procédure de gré à gré selon l’article 21 alinéa 2 AIMP
 
-A condition que de telles informations soient disponibles, le Service administratif et juridique du département en charge de l’économie publie une
-statistique indiquant par quels soumissionnaires, issus de quel pays d’origine, les prestations de construction, de fournitures et de service ont été effectuées. *
-3
+<sup>1</sup> Un dossier d’adjudication d’une procédure de gré à gré selon l’article 21 alinéa 2 AIMP contient au moins les documents suivants:
 
-Art. 41
+- a) l’analyse préalable;
+- b) les documents d’appel d’offres;
+- c) l’invitation;
+- d) l'offre ou les offres;
+- e) les éventuelles explications complémentaires réclamées;
+- f) le rapport explicatif;
+- g) la décision d’adjudication notifiée à l’adjudicataire et à d’éventuels autres soumissionnaires;
+- h) la publication de la décision d'adjudication.
 
-Archivage
+# A6 Annexe 6 - Documents dans une procédure de concours (art. 39 al. 4)
 
-Les dossiers relatifs aux marchés publics doivent être conservés au minimum dix ans après la fin de la procédure.
-1
+###### Art. A6-1 Documents dans une procédure de concours
 
-2
+<sup>1</sup> Un dossier d’adjudication d’une procédure de concours contient au moins les documents suivants:
 
-Les dossiers comprennent:
+- a) l’appel d’offres public respectivement la demande de participation ou l’invitation;
+- b) le programme du concours;
+- c) le rapport et la recommandation du jury;
+- d) la publication du classement du jury mettant fin à la procédure de concours;
+- e) la décision d’adjudication notifiée à l’adjudicataire;
+- f) la publication de la décision d'adjudication.
 
-a)
-18
+# A7 Annexe 7 - Documents dans un mandat d’étude parallèle (art. 39 al. 4)
 
-l'appel d'offres ou la communication directe;
+###### Art. A7-1 Documents dans un mandat d’étude parallèle
 
-726.100
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>1</sup> Un dossier d’adjudication d’un mandat d’étude parallèle contient au moins les documents suivants:
 
-les documents d'appel d'offres ou de l'invitation;
-le procès-verbal d'ouverture des offres;
-la correspondance relative à la procédure;
-les décisions prises;
-l'offre retenue;
-le procès-verbal relatif aux marchés soumis aux traités internationaux
-et adjugés selon la procédure de gré à gré exceptionnel.
+- a) l’appel d’offres public respectivement la demande de participation ou l’invitation;
+- b) le programme du mandat d’étude parallèle;
+- c) le rapport et la recommandation du collège d’experts;
+- d) la publication des résultats du mandat d’étude parallèle;
+- e) la décision d’adjudication notifiée à l’adjudicataire;
+- f) la publication de la décision d'adjudication.
 
-Art. 42
+RCV RO/AGS 2023-118
 
-Entrée en vigueur
+# Tableau des modifications par date de décision
 
-Cette ordonnance abroge l'ordonnance sur les marchés publics du 26 juin
-1998 et le règlement concernant la mise en soumission et l'adjudication de
-travaux et fournitures du 9 avril 1986.
-1
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 29.11.2023 | 01.01.2024 | Acte législatif | première version | RO/AGS 2023-118 |
 
-La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur le 1er juin 2003.
-2
+# Tableau des modifications par disposition
 
-T1 Disposition transitoire de la modification du 25.04.2018 *
-Art. T1-1 *
-Les demandes d’approbation pendantes lors de l’entrée en vigueur du
-présent acte législatif sont traitées selon le nouveau droit.
-1
-
-A1 Annexe 1 à l'article 15 *
-Art. A1-1 * Documents pouvant être exigés pour accompagner l’offre
-1
-
-Documents pouvant être exigés pour accompagner l’offre:
-
-a)
-b)
-c)
-d)
-e)
-
-extrait du registre du commerce;
-extrait du registre des poursuites et faillites;
-attestations du Service des contributions;
-attestation du respect des conditions de travail et du paiement des
-cotisations et contributions sociales;
-déclaration portant sur le nombre et la fonction des personnes occupées au sein de l’entreprise durant les trois années qui ont précédé
-l’appel d’offres;
-19
-
-726.100
-f)
-
-g
-
-h)
-
-i)
-
-j)
-k)
-l)
-m)
-n)
-o)
-p)
-q)
-r)
-
-20
-
-déclaration portant sur les ressources humaines mobilisables, sur
-l’engagement fixe ou sur le recrutement temporaire de ces personnes
-et sur les moyens techniques à disposition pour exécuter le marché à
-attribuer;
-diplômes et certificats attestant les capacités professionnelles des
-collaborateurs et des collaboratrices de l’entreprise et/ou de ses
-cadres dirigeants en particulier des responsables prévus pour exécuter le marché à attribuer;
-liste des principaux travaux exécutés par l’entreprise ainsi que par les
-cadres dirigeants responsables prévus pour l’exécution du marché
-durant les cinq dernières années qui ont précédé l’appel d’offres;
-attestation certifiant l’exécution conforme de ces travaux, accompagnée des indications suivantes: coût des travaux; date et lieu de leur
-exécution; avis (de l’adjudicateur de l’époque) sur la conformité des
-travaux avec les règles techniques en usage et sur le bon déroulement des travaux;
-attestation de l’existence d’un mode reconnu de gestion de la qualité;
-attestations bancaires garantissant l’octroi des crédits nécessaires au
-soumissionnaire en cas d’adjudication du marché;
-garantie bancaire;
-plan d’organisation du chantier;
-programme des travaux;
-analyse des prix (notamment pour les positions-clef);
-dessins, échantillons et modèles;
-attestation d’assurances en matière de responsabilité civile et de dégâts matériels;
-information sur la formation d’apprentis.
-
-726.100
-A2 Annexe 2 à l'article 26 *
-Art. A2-1 * Appel d’offres en matière de concours
-L’appel d’offres en matière de concours a pour but d’inciter les intéressés
-à demander un programme du concours et à participer à une procédure de
-sélection dans le cas d’une procédure sélective respectivement à s’inscrire
-dans celui de la procédure ouverte. L'appel d’offres contient les indications
-suivantes:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-nom, adresse, numéro de téléphone, numéro de télécopieur et E-mail
-de l'organisateur (adjudicateur);
-brève description de l'objet du concours;
-type de concours choisi;
-conditions de participation et/ou modalités du choix des participants
-(procédure choisie et critères);
-délais d'inscription et de rendu du concours;
-source d’obtention du programme du concours.
-
-Un règlement-programme du concours, remis gratuitement aux intéressés
-dans un délai permettant l'inscription, contiendra toutes les indications relatives à l'organisateur, au jury, aux prix, à l’indemnisation, aux conditions
-d'attribution du mandat et au projet à concevoir.
-2
-
-21
-
-726.100
-
-Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-11.06.2003
-
-Entrée en
-vigueur
-01.06.2003
-
-Acte législatif
-
-BO/Abl. 24/2003
-
-11.06.2003
-11.06.2003
-11.06.2003
-11.06.2003
-29.06.2005
-19.12.2007
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-
-01.06.2003
-01.06.2003
-01.06.2003
-01.06.2003
-01.08.2005
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Titre A1
-Art. A1-1
-Titre A2
-Art. A2-1
-Art. 33 al. 2
-Art. 33 al. 2
-Art. 2 al. 1, i)
-Art. 2 al. 2
-Art. 6 al. 1, k)
-Art. 6 al. 2
-Art. 13 al. 1
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15 al. 3
-Art. 15 al. 4
-Art. 15 al. 5
-Art. 15 al. 6
-Art. 16 al. 2, b)
-Art. 17 al. 1
-Art. 17 al. 2
-Art. 17 al. 2, a)
-Art. 17 al. 2, b)
-Art. 17 al. 2, c)
-Art. 17 al. 2, d)
-Art. 17 al. 2, e)
-Art. 17 al. 3
-Art. 23 al. 1, d)
-Art. 34 al. 1
-Art. 34 al. 2
-Art. 34 al. 3
-Art. 34 al. 3, a)
-Art. 34 al. 3, b)
-Art. 34 al. 3, c)
-Art. 34 al. 3, d)
-Art. 34 al. 3, e)
-Art. 34 al. 3, f)
-Art. 34 al. 4
-Art. 34 al. 5
-Art. 38
-
-21.12.2011
-
-01.01.2012
-
-Art. 39
-
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-25.04.2018
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-04.05.2018
-
-Art. 39a
-Art. 39b
-Art. 39c
-Art. 40 al. 1
-Art. 40 al. 3
-Art. 33
-
-première
-version
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-révisé
-totalement
-révisé
-totalement
-introduit
-introduit
-introduit
-modifié
-modifié
-abrogé
-
-22
-
-BO/Abl. 24/2003
-BO/Abl. 24/2003
-BO/Abl. 24/2003
-BO/Abl. 24/2003
-BO/Abl. 30/2005
-BO/Abl. 52/2007
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 18/2018
-
-726.100
-Décision
-25.04.2018
-25.04.2018
-
-Entrée en
-vigueur
-04.05.2018
-04.05.2018
-
-Elément
-
-Modification
-
-Source publication
-
-Titre T1
-Art. T1-1
-
-introduit
-introduit
-
-BO/Abl. 18/2018
-BO/Abl. 18/2018
-
-23
-
-726.100
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-11.06.2003
-
-Entrée en
-vigueur
-01.06.2003
-
-Art. 2 al. 1, i)
-Art. 2 al. 2
-Art. 6 al. 1, k)
-Art. 6 al. 2
-Art. 13 al. 1
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15 al. 3
-Art. 15 al. 4
-Art. 15 al. 5
-Art. 15 al. 6
-Art. 16 al. 2, b)
-Art. 17 al. 1
-Art. 17 al. 2
-Art. 17 al. 2, a)
-Art. 17 al. 2, b)
-Art. 17 al. 2, c)
-Art. 17 al. 2, d)
-Art. 17 al. 2, e)
-Art. 17 al. 3
-Art. 23 al. 1, d)
-Art. 33
-Art. 33 al. 2
-Art. 33 al. 2
-Art. 34 al. 1
-Art. 34 al. 2
-Art. 34 al. 3
-Art. 34 al. 3, a)
-Art. 34 al. 3, b)
-Art. 34 al. 3, c)
-Art. 34 al. 3, d)
-Art. 34 al. 3, e)
-Art. 34 al. 3, f)
-Art. 34 al. 4
-Art. 34 al. 5
-Art. 38
-
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-25.04.2018
-29.06.2005
-19.12.2007
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-04.05.2018
-01.08.2005
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Art. 39
-
-21.12.2011
-
-01.01.2012
-
-Art. 39a
-Art. 39b
-Art. 39c
-Art. 40 al. 1
-Art. 40 al. 3
-Titre T1
-Art. T1-1
-Titre A1
-Art. A1-1
-
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-21.12.2011
-25.04.2018
-25.04.2018
-11.06.2003
-11.06.2003
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-04.05.2018
-04.05.2018
-01.06.2003
-01.06.2003
-
-24
-
-Modification
-
-Source publication
-
-première
-version
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-révisé
-totalement
-révisé
-totalement
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-
-BO/Abl. 24/2003
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 18/2018
-BO/Abl. 30/2005
-BO/Abl. 52/2007
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 52/2011
-BO/Abl. 18/2018
-BO/Abl. 18/2018
-BO/Abl. 24/2003
-BO/Abl. 24/2003
-
-726.100
-Elément
-
-Décision
-
-Titre A2
-Art. A2-1
-
-11.06.2003
-11.06.2003
-
-Entrée en
-vigueur
-01.06.2003
-01.06.2003
-
-Modification
-
-Source publication
-
-introduit
-introduit
-
-BO/Abl. 24/2003
-BO/Abl. 24/2003
-
-25
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 29.11.2023 | 01.01.2024 | première version | RO/AGS 2023-118 |
