@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225397/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/250682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -145,8 +145,9 @@ informer le juge qui a ordonné la surveillance de l'interdiction.
 
 l'exécution de la surveillance électronique. Il fixe en particulier les règles de
 participation de la personne surveillée aux coûts.
-3 Le juge qui a ordonné la surveillance de l'interdiction peut en tout temps
+3 Le juge qui a ordonné la surveillance de l'interdiction peut en tout
 
+temps
 prendre connaissance des données relatives à l'utilisation des appareils.
 
 3
@@ -985,12 +986,11 @@ II. Hypothèques
 légales
 
 Art. 8820)58) 1 Il existe une hypothèque légale pour les créances suivantes :
-a)
-
-en faveur de l'Etat, des communes, des Eglises et de leurs paroisses,
-pour l'impôt sur le gain immobilier ainsi que l'impôt sur la fortune afférent
-aux immeubles et aux forces hydrauliques (art 190 de la loi d'impôt61) et
-23 de la loi sur les rapports entre les Eglises et l'Etat62));
+a)86) en faveur de l'Etat, des communes, des Eglises et de leurs paroisses,
+pour l'impôt sur le gain immobilier ainsi que pour l'impôt sur le revenu ou
+le bénéfice des commerçants en immeubles dans la mesure où il porte
+sur l'immeuble concerné (art. 190 de la loi d'impôt61) et 23 de la loi sur
+les rapports entre les Eglises et l'Etat62));
 b)
 en faveur de l'Etat, des communes, des Eglises et de leurs paroisses,
 pour l'impôt de succession et de donation afférents aux immeubles et
@@ -1000,16 +1000,14 @@ c)
 en faveur de l'Etat, pour les droits de mutation et les droits perçus pour
 la constitution de gages (art. 22 de la loi réglant les droits de mutation et
 les droits perçus pour la constitution de gages64));
-79)
-d)
-en faveur de l'Etat, pour les taxes et redevances relatives aux
+d)79) en faveur de l'Etat, pour les taxes et redevances relatives aux
 concessions hydrauliques (art. 74 de la loi sur la gestion des eaux80));
-77)
-e)
-en faveur de l'ECA Jura, pour les primes et contributions dues au titre de
+e)77) en faveur de l'ECA Jura, pour les primes et contributions dues au titre de
 l'assurance incendie obligatoire des bâtiments (art. 57 de la loi sur la
 protection et l'assurance des bâtiments66));
-f)79) en faveur des communes, pour la taxe immobilière, la taxe pour la
+79)
+f)
+en faveur des communes, pour la taxe immobilière, la taxe pour la
 gestion des eaux de surface et les taxes de raccordement et d'utilisation
 en matière d'approvisionnement en eau et d'assainissement des eaux
 (art. 37 et 96 de la loi sur la gestion des eaux80));
@@ -1040,15 +1038,13 @@ l'aménagement du territoire69));
 m) en faveur des coopératives de remembrement, pour leurs créances à
 l'égard des propriétaires participants (art. 4 du décret concernant le
 remembrement de terrains à bâtir71));
-78)
-n)
-en faveur de l'Etat, pour la contribution perçue sur la plus-value résultant
-de mesures d'aménagement du territoire (art. 111g de la loi sur les
-constructions et l'aménagement du territoire69)).
 
 18
 
 211.1
+n)78) en faveur de l'Etat, pour la contribution perçue sur la plus-value résultant
+de mesures d'aménagement du territoire (art. 111g de la loi sur les
+constructions et l'aménagement du territoire69)).
 2
 
 Ces hypothèques légales naissent sans inscription au registre foncier.
@@ -1060,6 +1056,13 @@ sont fondés de bonne foi sur le registre foncier qu'aux conditions de l'article
 concourent à parité de rang.
 4 L'inscription de l'hypothèque légale ne rend pas la créance imprescriptible.
 
+Art. 88a87) 1 Les créances d'impôt sur le revenu, la fortune, le bénéfice et le
+capital qui se rapportent à des immeubles peuvent être garanties par une
+hypothèque légale inscrite au registre foncier.
+2
+
+L'article 88, alinéa 1, lettre a, est réservé lorsque le contribuable est
+commerçant en immeubles.
 III. Cédules
 hypothécaires
 sur papier
@@ -1093,6 +1096,10 @@ I. Circonscriptions
 Art. 97 Chaque commune municipale forme une circonscription pour la tenue
 du registre foncier.
 
+19
+
+211.1
+
 II. Arrondissement
 
 Art. 9822) 1 Le territoire de la République et Canton du Jura forme un seul
@@ -1107,14 +1114,10 @@ Art. 9922) Le Gouvernement règle dans une ordonnance l'organisation du
 registre foncier, le système et les détails techniques de la tenue informatisée
 du registre foncier, ainsi que les modalités d'accès aux données.
 
-19
-
-211.1
-
 2. Recours
 
 Art. 10022)58) La procédure de recours contre les décisions du conservateur
-est régie par les articles 956a et 956b du Code civil suisse 2). Pour le surplus,
+est régie par les articles 956a et 956b du Code civil suisse2). Pour le surplus,
 le Code de procédure administrative est applicable10).
 Art. 10175)
 
@@ -1156,6 +1159,9 @@ ainsi que sur la nature des bâtiments mentionnés dans l'état descriptif;
 b) les noms et le domicile ou le siège des personnes qui aliènent la propriété
 et de celles qui l'acquièrent;
 c) la date de l'acquisition de la propriété par l'aliénateur;
+20
+
+211.1
 d) les parts de copropriété et de propriété par étages;
 e) la valeur de la contre-prestation, sauf en cas de partage successoral,
 d'avancement d'hoirie, de contrat de mariage ou de liquidation de biens.
@@ -1166,9 +1172,6 @@ b) les acquisitions d'immeubles situés dans la zone à bâtir, lorsque leur
 contenance est inférieure à un are;
 c) les acquisitions d'immeubles situés hors de la zone à bâtir, lorsque leur
 contenance est inférieure à cinq ares;
-20
-
-211.1
 d) les acquisitions qui font l'objet d'un acte authentique simplifié 28);
 e) les augmentations de parts de copropriété et de parts de propriété par
 étages de moins de dix pour cent.
@@ -1209,6 +1212,11 @@ l'heure de fermeture des auberges.
 Il est interdit d'influencer ou de chercher à influencer les enchères en
 promettant des boissons spiritueuses aux miseurs ou en leur en servant d'une
 façon abusive.
+
+21
+
+211.1
+
 3 Les infractions à ces dispositions seront punies d'une amende de 50 à 1 000
 
 francs.
@@ -1222,10 +1230,6 @@ leur vente à des personnes en état d'ébriété.
 C. …
 
 Art. 10923)
-
-21
-
-211.1
 
 D. …
 
@@ -1268,6 +1272,9 @@ de la femme mariée sous l'ancien droit par laquelle elle veut faire précéder 
 nom de famille de celui qu'elle portait avant le mariage (art. 8a du titre final du
 Code civil suisse). La déclaration doit être présentée jusqu'au 31 décembre
 1988 au plus tard.
+22
+
+211.1
 
 Droit de cité
 
@@ -1276,10 +1283,6 @@ pour recevoir la déclaration de la femme suisse mariée sous l'ancien droit par
 laquelle elle entend reprendre le droit de cité qu'elle possédait lorsqu'elle était
 célibataire (art. 8b du titre final du Code civil suisse). La déclaration doit être
 présentée jusqu'au 31 décembre 1988 au plus tard.
-
-22
-
-211.1
 
 Régime
 matrimonial des
@@ -1336,18 +1339,6 @@ de l'ancien droit
 nouveau droit
 
 Art. 119 Dès l'introduction du registre foncier fédéral seront assimilés :
-
-II. Droit de
-profiter de la
-case libre en cas
-de paiement par
-amortissements
-
-Art. 120 Si, d'après le titre hypothécaire de l'ancien droit, la dette est payable
-par amortissements annuels, les créanciers postérieurs en rang ont le droit
-d'avancer dans la case libre; le créancier ou le débiteur pourront faire annoter
-ce droit au registre foncier conformément à l'article 814 du Code civil suisse.
-
 1. à la cédule hypothécaire du nouveau droit : les obligations hypothécaires
 qui résultent d'un prêt;
 2. aux hypothèques du nouveau droit : les titres hypothécaires;
@@ -1360,8 +1351,19 @@ maçons et autres ouvriers.
 
 211.1
 
+II. Droit de
+profiter de la
+case libre en cas
+de paiement par
+amortissements
+
+Art. 120 Si, d'après le titre hypothécaire de l'ancien droit, la dette est payable
+par amortissements annuels, les créanciers postérieurs en rang ont le droit
+d'avancer dans la case libre; le créancier ou le débiteur pourront faire annoter
+ce droit au registre foncier conformément à l'article 814 du Code civil suisse.
 Art. 121 à 12423)
 CHAPITRE III : Dispositions diverses
+
 A. Le Code civil
 suisse applicable
 comme droit
@@ -1396,13 +1398,19 @@ Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
 Loi du 9 novembre 1978 approuvée par le Conseil fédéral le 9 juin 1980.
-Loi du 18 décembre 1987 portant application de la loi fédérale du 5 octobre 1984
-modifiant le Code civil suisse (Effets généraux du mariage, régime matrimonial et
-successions) approuvée par le Conseil fédéral le 25 janvier 1988.
 
 24
 
 211.1
+Loi du 18 décembre 1987 portant application de la loi fédérale du 5 octobre 1984
+modifiant le Code civil suisse (Effets généraux du mariage, régime matrimonial et
+successions) approuvée par le Conseil fédéral le 25 janvier 1988.
+
+La modification du 22 septembre 1999 a été approuvée par le Département fédéral
+de justice et police le 27 avril 2000
+La modification du 27 septembre 2023 a été approuvée par le Département fédéral
+de justice et police le 7 décembre 2023.
+
 1)
 
 Nouvelle teneur du titre selon le ch. I de la loi du 18 décembre 1987 portant application de
@@ -1430,7 +1438,7 @@ vigueur depuis le 1er janvier 2001
 cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991. Il a été tenu compte
 de cette modification dans toute la présente loi. (RSJU 172.111)
 10) RSJU 175.1
-11) Nouvelle teneur selon le ch. III de la loi du 24 avril 1986, en vigueur depuis le 1er juillet
+11) Nouvelle teneur selon le ch. III de la loi du 24 avril 1986, en vigueur depuis le 1 er juillet
 1986
 12) Nouvelle teneur selon le ch. I de la loi du 18 décembre 1987 portant application de la loi
 fédérale du 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1 er janvier
@@ -1438,17 +1446,22 @@ fédérale du 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis l
 13) RSJU 752.41
 14) Introduit par le ch. I de la loi du 28 décembre 1987 portant application de la loi fédérale du
 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1er janvier 1988
+
+25
+
+211.1
 15) Nouvelle teneur selon la section 2 de la loi du 14 décembre 1994 modifiant la répartition
-des tâches et des charges entre l'Etat et les communes, en vigueur depuis le 1 er janvier
+
+des tâches et des charges entre l'Etat et les communes, en vigueur depuis le 1er janvier
 1995
 16) Abrogé par le ch. I de la loi du 18 décembre 1987 portant introduction de la loi fédérale du
 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1er janvier 1988
-17) RSJU 214.431
-18) Abrogé par le ch. I de la loi du 22 septembre 1999, en vigueur depuis le 1 er janvier 2000.
-Nouvelle teneur selon l'art. 18 de l'ordonnance introductive à la loi fédérale sur le droit
-foncier rural du 12 décembre 2000, en vigueur depuis le 1 er janvier 2001, et selon l'article
-21 de la loi introductive à la loi fédérale sur le droit foncier rural du 21 février 2001, en
-vigueur depuis le 1er août 2001 (RSJU 215.124.1).
+17) RSJU 214.43118)
+Abrogé par le ch. I de la loi du 22 septembre 1999, en vigueur depuis
+le 1er janvier 2000. Nouvelle teneur selon l'art. 18 de l'ordonnance introductive à la loi
+fédérale sur le droit foncier rural du 12 décembre 2000, en vigueur depuis le 1 er janvier
+2001, et selon l'article 21 de la loi introductive à la loi fédérale sur le droit foncier rural du
+21 février 2001, en vigueur depuis le 1er août 2001 (RSJU 215.124.1)
 19) Introduit par l'art. 18 de l'ordonnance introductive à la loi fédérale du 4 octobre 1991 sur le
 droit foncier rural, du 21 décembre 1993, en vigueur du 1er janvier au 31 décembre 1994,
 prorogée jusqu'au 31 décembre 1998 par arrêtés du Gouvernement des 20 décembre
@@ -1461,14 +1474,7 @@ sur le droit foncier rural, du 21 février 2001, en vigueur depuis le 1 er août
 1984
 21) Introduite par l'art. 78, al. 2, de la loi du 20 mai 1998 sur les forêts, en vigueur depuis le
 1er janvier 1999
-
-25
-
-211.1
-
-22) Nouvelle
-
-teneur selon le ch. I de la loi du 22 septembre 1999, en vigueur depuis le
+22) Nouvelle teneur selon le ch. I de la loi du 22 septembre 1999, en vigueur depuis le
 1er janvier 2000
 23) Abrogé(s) par le ch. I de la loi du 22 septembre 1999, en vigueur depuis le 1 er janvier 2000
 24) RSJU 176.11
@@ -1495,19 +1501,24 @@ vigueur depuis le 1er janvier 2002 (RSJU 850.1)
 portant introduction à la modification du Code civil suisse (nouveau droit du divorce).
 Nouvelle teneur selon le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1 er
 janvier 2005
-38) Introduit par le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1 er janvier 2005
+38) Introduit par le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1er janvier 2005
 39) Nouvelle teneur selon le ch. l de la loi du 22 septembre 2004, en vigueur depuis le
 1er janvier 2005
 40) RS 211.231
 41) Nouvelle teneur selon le ch. XVl de l'annexe à la loi du 22 novembre 2006 portant
 application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe,
 en vigueur depuis le 1er janvier 2007 (RSJU 211.2)
+
+26
+
+211.1
 42) Abrogé par le ch. XVl de l'annexe à la loi du 22 novembre 2006 portant application de la loi
+
 fédérale sur le partenariat enregistré entre personnes du même sexe, en vigueur depuis le
 1er janvier 2007 (RSJU 211.2)
 43) Nouvelle teneur selon l'art. 24 de la loi du 22 novembre 2006 sur la politique de la
-jeunesse, en vigueur depuis le 1er février 2007 (RSJU 853.21)
-44) RSJU 853.21
+jeunesse, en vigueur depuis le 1er février 2007 (RSJU 853.21)44)
+RSJU 853.21
 45) Introduit par le ch. I de la loi du 20 juin 2007, en vigueur depuis le 1 er septembre 2007
 46) RSJU 321.1
 47) RSJU 175.1
@@ -1523,15 +1534,8 @@ du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 271.1)
 53) Abrogé(s) par l'art. 17, chiffre 1, de la loi d'introduction du Code de procédure civile suisse
 du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 271.1)
 54) RSJU 271.1
-
-26
-
-211.1
-
-55) Nouvelle
-
-teneur selon l'art. 58, alinéa 1, de la loi d'introduction du Code de procédure
-pénale suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 321.1)
+55) Nouvelle teneur selon l'art. 58, alinéa 1, de la loi d'introduction du Code de procédure
+pénale suisse du 16 juin 2010, en vigueur depuis le 1 er janvier 2011 (RSJU 321.1)
 56) RS 272
 57) Nouvelle teneur selon le ch. I de la loi du 22 juin 2011, en vigueur depuis le 1 er janvier
 2012
@@ -1539,7 +1543,7 @@ pénale suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 321.
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le
 1er juin 2012
 59) Abrogé par le ch. I de la loi du 29 février 2012 portant adaptation du droit cantonal à la
-modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1 er juin 2012
+modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1er juin 2012
 60) RSJU 215.124.1
 61) RSJU 641.11
 62) RSJU 471.1
@@ -1564,24 +1568,30 @@ actes législatifs liés au changement de statut des magistrats, fonctionnaires,
 l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 77) Nouvelle teneur selon l'article 96, alinéa 1, de la loi du 29 avril 2015 sur la protection et
 l'assurance des bâtiments, en vigueur depuis le 1er janvier 2016 (RSJU 873.11)
+
+27
+
+211.1
 78) Introduite par le ch. III de la loi du 9 septembre 2015 portant adaptation de la législation en
+
 matière de gestion de la zone à bâtir, en vigueur depuis le 1er janvier 2016
 79) Nouvelle teneur selon l'article 114, alinéa 1, de la loi du 28 octobre 2015 sur la gestion des
+
 eaux, en vigueur depuis le 1er février 2016 (RSJU 814.20)
 80) RSJU 814.20
 81) Nouvelle teneur selon le ch. I de la loi du 17 avril 2019 portant adaptation de la législation
+
 cantonale à l'accord intercantonal harmonisant la terminologie dans le domaine des
 constructions, en vigueur depuis le 1er juillet 2019
 82) Introduit par le ch. I de la loi du 17 avril 2019 portant adaptation de la législation cantonale
 à l'accord intercantonal harmonisant la terminologie dans le domaine des constructions, en
 vigueur depuis le 1er juillet 2019
-83) Introduit par le ch. I de la loi du 29 septembre 2021, en vigueur depuis le 1 er janvier 2022
+83) Introduit par le ch. I de la loi du 29 septembre 2021, en vigueur depuis le 1er janvier 2022
 84) Nouvelle teneur selon le ch. I de la loi du 26 octobre 2022, en vigueur depuis le 1 er janvier
 2023
-85) Introduit par le ch. I de la loi du 26 octobre 2022, en vigueur depuis le 1 er janvier 2023
-
-27
-
-211.1
+85) Introduit par le ch. I de la loi du 26 octobre 2022, en vigueur depuis le 1er janvier 2023
+86) Nouvelle teneur selon le ch. I de la loi du 27 septembre 2023, en vigueur depuis le
+1er janvier 2024
+87) Introduit par le ch. I de la loi du 27 septembre 2023, en vigueur depuis le 1 er janvier 2024
 
 28
