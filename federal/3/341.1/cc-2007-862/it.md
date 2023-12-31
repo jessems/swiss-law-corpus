@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Ordinanza del 21 novembre 2007 sulle prestazioni della Confederazione nel campo dell'esecuzione delle pene e delle misure (OPPM)"
 short: "OPPM"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2007-862-20160101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-862-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle prestazioni della Confederazione nel<br>campo dell’esecuzio
 
 (OPPM)
 
-del 21 novembre 2007 (Stato 1° gennaio 2016) (Stato 1° gennaio 2016)
+del 21 novembre 2007 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -40,8 +40,8 @@ L’UFG riconosce gli istituti d’educazione che adempiono le seguenti condizio
 - b. l’organo responsabile, l’organizzazione di gestione e l’impostazione pedagogica, nonché l’edificio e i suoi equipaggiamenti garantiscono l’esercizio a lungo termine e conforme allo scopo dell’istituto;
 - c. l’istituto dispone almeno di un gruppo abitativo socio-pedagogico stazionario di almeno sette posti;
 - d. almeno un terzo dei giorni di permanenza sono giorni riconosciuti. Sono considerati riconosciuti i giorni di permanenza ripartiti su fanciulli, adolescenti e giovani adulti ai sensi dell’articolo 5 capoverso 1 lettera b LPPM e dell’articolo 4 della presente ordinanza. I giorni di permanenza delle persone per le quali l’assicurazione per l’invalidità versa dei sussidi non sono riconosciuti;
-- e. la persona responsabile della direzione dell’istituto dispone di una formazione completa riconosciuta ai sensi dell’articolo 3;
-- f. almeno i tre quarti del personale che esplica un’attività pedagogica devono disporre di una formazione riconosciuta ai sensi dell’articolo 3; la persona responsabile della direzione dell’istituto nonché i collaboratori che seguono una formazione parallela all’impiego sono compresi in questi tre quarti. In via eccezionale e nella misura in cui almeno i due terzi del personale che esplica un’attività pedagogica dispongono di una formazione riconosciuta, l’esigenza dei tre quarti può essere provvisoriamente sospesa;
+- e.[^3] la persona responsabile della direzione socio-pedagogica dell’istituto dispone di una formazione completa riconosciuta ai sensi dell’articolo 3;
+- f.[^4] almeno i tre quarti del personale socio-pedagogico assegnato all’offerta di base e alle offerte supplementari «gruppo ammissione d’urgenza/diagnosi» e «livello progressivo» secondo l’articolo 9 capoverso 4 devono disporre di una formazione riconosciuta ai sensi dell’articolo 3; la persona responsabile della direzione socio-pedagogica dell’istituto e i collaboratori che seguono una formazione parallela all’impiego sono compresi in questi tre quarti; in via eccezionale e nella misura in cui non sia inferiore ai due terzi, l’esigenza dei tre quarti può essere provvisoriamente sospesa;
 - g. l’istituto è aperto a collocandi provenienti da diversi Cantoni;
 - h. l’istituto è conforme al diritto federale.
 
@@ -78,10 +78,10 @@ Sono riconosciute le formazioni seguenti:
 
 ###### Art. 4 Fanciulli e adolescenti il cui comportamento sociale è gravemente turbato
 
-Sono considerati fanciulli e adolescenti il cui comportamento sociale è particolarmente turbato (art. 2 cpv. 2 e 5 cpv. 1 lett. b n. 2 LPPM) i fanciulli a partire dai sette anni e gli adolescenti:[^3]
+Sono considerati fanciulli e adolescenti il cui comportamento sociale è particolarmente turbato (art. 2 cpv. 2 e 5 cpv. 1 lett. b n. 2 LPPM) i fanciulli a partire dai sette anni e gli adolescenti:[^5]
 
-- a. che sono stati collocati in un istituto d’educazione da un’autorità attiva nel settore dell’aiuto alla gioventù conformemente all’articolo 310 in combinato disposto con l’articolo 314*a* o conformemente all’articolo 405*a* del Codice civile[^4];
-- b.[^5] che sono collocati durevolmente dai genitori in un istituto d’educazione, a condizione che una perizia raccomandi la collocazione stazionaria per ragioni familiari o sociali e un’autorità attiva nel campo dell’aiuto alla gioventù abbia approvato tale collocazione; o
+- a. che sono stati collocati in un istituto d’educazione da un’autorità attiva nel settore dell’aiuto alla gioventù conformemente all’articolo 310 in combinato disposto con l’articolo 314*a* o conformemente all’articolo 405*a* del Codice civile[^6];
+- b.[^7] che sono collocati durevolmente dai genitori in un istituto d’educazione, a condizione che una perizia raccomandi la collocazione stazionaria per ragioni familiari o sociali e un’autorità attiva nel campo dell’aiuto alla gioventù abbia approvato tale collocazione; o
 - c. il cui disturbo di comportamento necessita dell’osservazione e diagnosi in un istituto d’educazione.
 
 ###### Art. 5 Condizioni supplementari per il riconoscimento di istituti privati
@@ -100,13 +100,13 @@ L’UFG subordina il riconoscimento a condizioni e lo vincola a oneri che assicu
 
 <sup>1</sup> L’autorità cantonale competente comunica per scritto e senza indugio all’UFG qualsiasi modifica della situazione di fatto o giuridica che è stata determinante per il riconoscimento.
 
-<sup>2</sup> L’UFG adegua la decisione di riconoscimento alla nuova situazione.[^6]
+<sup>2</sup> L’UFG adegua la decisione di riconoscimento alla nuova situazione.[^8]
 
-<sup>3</sup> Revoca il riconoscimento se le condizioni (art. 1 cpv. 2 e 3) non sono più adempiute o se, nonostante un avvertimento, l’istituto d’educazione non osserva più le condizioni e gli oneri.[^7]
+<sup>3</sup> Revoca il riconoscimento se le condizioni (art. 1 cpv. 2 e 3) non sono più adempiute o se, nonostante un avvertimento, l’istituto d’educazione non osserva più le condizioni e gli oneri.[^9]
 
 <sup>4</sup> Può revocare il riconoscimento qualora il beneficiario dei sussidi li abbia ottenuti affermando cose false o occultando fatti.
 
-<sup>5</sup> ...[^8]
+<sup>5</sup> ...[^10]
 
 ###### Art. 8 Inizio e fine del diritto al sussidio
 
@@ -117,7 +117,7 @@ L’UFG subordina il riconoscimento a condizioni e lo vincola a oneri che assicu
 Il diritto al sussidio termina:
 
 - a. per i singoli gruppi abitativi, con la loro soppressione;
-- b. per gli istituti d’educazione, con la chiusura dell’istituto o con la revoca del riconoscimento.[^9]
+- b. per gli istituti d’educazione, con la chiusura dell’istituto o con la revoca del riconoscimento.[^11]
 
 ## Sezione 2: Calcolo
 
@@ -125,9 +125,9 @@ Il diritto al sussidio termina:
 
 <sup>1</sup> I sussidi d’esercizio destinati a istituti d’educazione sono calcolati sulla base di importi forfetari.
 
-<sup>2</sup> Il sussidio d’esercizio ammonta al 30 per cento dei costi del personale determinanti dell’istituto.[^10]
+<sup>2</sup> Il sussidio d’esercizio ammonta al 30 per cento dei costi del personale determinanti dell’istituto.[^12]
 
-<sup>3</sup> I costi del personale determinanti risultano dall’effettivo del personale determinante moltiplicato per 94 340 franchi per posto al 100 per cento. Tale importo soggiace a un’indicizzazione annuale corrispondente alla compensazione del rincaro per il personale federale.[^11]
+<sup>3</sup> I costi del personale determinanti risultano dall’effettivo del personale determinante moltiplicato per 94 340 franchi per posto al 100 per cento. Tale importo soggiace a un’indicizzazione annuale corrispondente alla compensazione del rincaro per il personale federale.[^13]
 
 <sup>4</sup> L’effettivo del personale determinante è calcolato in base alle offerte sussidiabili dell’istituto, secondo la chiave di ripartizione seguente:
 
@@ -144,7 +144,7 @@ Il diritto al sussidio termina:
 | 4. formazione professionale con scuola interna | posto | 50 % |  |
 | 5. formazione professionale senza scuola <br>interna | posto | 40 % |  |
 | 6. struttura diurna, forfait | gruppo | 200 % |  |
-| 7. livello progressivo | posto | 25 % | .[^12] |
+| 7. livello progressivo | posto | 25 % | .[^14] |
 
 <sup>5</sup> Per il calcolo dei sussidi d’esercizio fanno stato i giorni di permanenza determinanti nel periodo dal 1° gennaio fino al 31 dicembre dell’anno civile precedente. Tali giorni sono definiti all’interno di fasce percentuali e determinano il coefficiente per l’ammontare dei sussidi conformemente ai livelli seguenti:
 
@@ -156,9 +156,9 @@ Il diritto al sussidio termina:
 | 4 | 85–89 % | 87 % |
 | 5 | 80–84 % | 82 % |
 
-ecc.[^13]
+ecc.[^15]
 
-<sup>6</sup> Se la quota di tre quarti di cui all’articolo 1 capoverso 2 lettera f non è raggiunta, i costi del personale determinanti sono ridotti del 10 per cento per il periodo effettivo durante il quale la quota non è stata raggiunta.[^14]
+<sup>6</sup> Se la quota di tre quarti di cui all’articolo 1 capoverso 2 lettera f non è raggiunta, i costi del personale determinanti sono ridotti del 10 per cento per il periodo effettivo durante il quale la quota non è stata raggiunta.[^16]
 
 ## Sezione 3: Accordo di prestazione
 
@@ -166,18 +166,18 @@ ecc.[^13]
 
 <sup>1</sup>
 
-L’UFG e l’autorità cantonale competente concludono un accordo di prestazione (art. 7 cpv. 3 LPPM). L’accordo di prestazione contiene le indicazioni seguenti:[^15]
+L’UFG e l’autorità cantonale competente concludono un accordo di prestazione (art. 7 cpv. 3 LPPM). L’accordo di prestazione contiene le indicazioni seguenti:[^17]
 
-- a.[^16] l’elenco degli istituti d’educazione riconosciuti;
-- b.[^17] le offerte sussidiabili di ogni istituto;
-- c.[^18] i costi del personale determinanti per ogni istituto;
+- a.[^18] l’elenco degli istituti d’educazione riconosciuti;
+- b.[^19] le offerte sussidiabili di ogni istituto;
+- c.[^20] i costi del personale determinanti per ogni istituto;
 - d. la fascia dei giorni di permanenza riconosciuti;
 - e. il sussidio d’esercizio forfetario annuale per ogni istituto;
 - f. le conseguenze in caso di inadempienza provvisoria della quota di tre quarti di cui all’articolo 1 capoverso 2 lettera f.
 
 <sup>2</sup> L’accordo di prestazione ha una durata di quattro anni. È rinnovato se l’UFG, esaminando le condizioni per il riconoscimento, constata che continuano ad essere adempite.
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> ...[^21]
 
 # Capitolo 2: Sussidi di costruzione
 
@@ -209,7 +209,7 @@ Sono considerati costi di costruzione riconosciuti (art. 4 cpv. 1 LPPM) le spese
 
 <sup>3</sup> I costi accessori di costruzione e per i lavori di manutenzione non sono riconosciuti.
 
-<sup>4</sup> L’UFG emana direttive per il calcolo dei costi di costruzione riconosciuti.[^20]
+<sup>4</sup> L’UFG emana direttive per il calcolo dei costi di costruzione riconosciuti.[^22]
 
 ###### Art. 14 Limite inferiore dei sussidi di costruzione
 
@@ -217,11 +217,11 @@ Non sono concessi sussidi federali inferiori a 100 000 franchi (art. 4 cpv. 4 LP
 
 ###### Art. 15 Determinazione dei sussidi forfetari e dei supplementi; adeguamento all’evoluzione dei costi e al rincaro
 
-<sup>1</sup> D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento di giustizia e polizia (DFGP) determina i sussidi forfetari e i supplementi ai sensi delle sezioni 2 e 3. Le cerchie interessate devono essere previamente sentite nell’ambito di un’indagine conoscitiva secondo l’articolo 10 della legge del 18 marzo 2005[^21] sulla consultazione.
+<sup>1</sup> D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento di giustizia e polizia (DFGP) determina i sussidi forfetari e i supplementi ai sensi delle sezioni 2 e 3. Le cerchie interessate devono essere previamente sentite nell’ambito di un’indagine conoscitiva secondo l’articolo 10 della legge del 18 marzo 2005[^23] sulla consultazione.
 
 <sup>2</sup> Il DFGP esamina periodicamente i sussidi forfetari e i supplementi fissati e, d’intesa con il DFF, li adegua. Nel frattempo l’UFG li adatta annualmente in funzione dell’evoluzione dell’indice svizzero dei prezzi delle costruzioni.
 
-<sup>3</sup> Nel singolo caso, l’UFG al momento del deposito del conteggio finale, al termine dei lavori di costruzione, d’ampliamento o di trasformazione, adatta i costi riconosciuti al rincaro secondo le proprie direttive (art. 13 cpv. 4).[^22]
+<sup>3</sup> Nel singolo caso, l’UFG al momento del deposito del conteggio finale, al termine dei lavori di costruzione, d’ampliamento o di trasformazione, adatta i costi riconosciuti al rincaro secondo le proprie direttive (art. 13 cpv. 4).[^24]
 
 ## Sezione 2: Istituti d’educazione
 
@@ -253,7 +253,7 @@ Il DFGP fissa supplementi per:
 - d. i laboratori indispensabili all’esercizio dell’istituto secondo l’impostazione e che superano i valori delle superfici già contenute nell’istituto tipo; per i laboratori utilizzati per la produzione e che a causa del loro ampliamento necessitano di una superficie maggiore è versato un ulteriore supplemento;
 - e. l’infrastruttura minima necessaria di istituti d’educazione con non più di 15 posti; il supplemento è stabilito percentualmente;
 - f. lavori di sistemazione esterna e le attrezzature mobili delle nuove costruzioni; i supplementi sono calcolati come quote percentuali dei sussidi forfetari per singolo posto;
-- g. i costi supplementari dovuti al carattere chiuso di un istituto ed eccedenti gli abituali limiti di sicurezza previsti per un istituto (supplemento relativo alla sicurezza); il supplemento relativo alla sicurezza è fissato per singolo posto.[^23]
+- g. i costi supplementari dovuti al carattere chiuso di un istituto ed eccedenti gli abituali limiti di sicurezza previsti per un istituto (supplemento relativo alla sicurezza); il supplemento relativo alla sicurezza è fissato per singolo posto.[^25]
 
 <sup>2</sup> In caso di trasformazione i sussidi forfetari per singolo posto incluso un eventuale supplemento per la sicurezza sono ridotti secondo un coefficiente di correzione. Il coefficiente di correzione prende in considerazione il grado d’intervento e la quota oggetto di rinnovamento. I sussidi per le sistemazioni esterne e le attrezzature mobili sono calcolati in base ai costi effettivi riconosciuti.
 
@@ -269,9 +269,9 @@ Il DFGP determina i sussidi forfetari per singolo posto per i tre stabilimenti t
 
 - a. «stabilimento chiuso»;
 - b. «stabilimento aperto»;
-- c. «carcere».[^24]
+- c. «carcere».[^26]
 
-<sup>1bis</sup> Gli stabilimenti del tipo «stabilimento chiuso» e «stabilimento aperto» servono esclusivamente all’esecuzione delle pene e delle misure secondo la LPPM, mentre lo stabilimento del tipo «carcere» serve solo in parte a tale scopo.[^25]
+<sup>1bis</sup> Gli stabilimenti del tipo «stabilimento chiuso» e «stabilimento aperto» servono esclusivamente all’esecuzione delle pene e delle misure secondo la LPPM, mentre lo stabilimento del tipo «carcere» serve solo in parte a tale scopo.[^27]
 
 <sup>2</sup> Per ogni settore determinante degli stabilimenti, l’ammontare dei sussidi forfetari per singolo posto è stabilito in franchi per superficie determinante massima. Servono da criterio i costi di una nuova costruzione calcolati sulla base dei valori di diversi stabilimenti di riferimento.
 
@@ -279,13 +279,13 @@ Il DFGP determina i sussidi forfetari per singolo posto per i tre stabilimenti t
 
 <sup>4</sup> In caso di costruzione di un nuovo stabilimento i sussidi forfetari per singolo posto sono versati soltanto se i limiti di superficie definiti dal DFGP sono raggiunti.
 
-###### Art. 20[^26] Supplementi relativi alla sicurezza
+###### Art. 20[^28] Supplementi relativi alla sicurezza
 
 <sup>1</sup> I costi supplementari dovuti al rafforzamento del carattere chiuso dello stabilimento e quelli eccedenti gli abituali limiti delle misure di sicurezza di uno stabilimento sono compensati con un supplemento relativo alla sicurezza per singolo posto.
 
 <sup>2</sup> Per i posti del massimo livello di sicurezza è concesso un ulteriore supplemento per la sicurezza.
 
-###### Art. 20a[^27] Supplementi per piccoli stabilimenti e riduzioni per grandi <br>stabilimenti
+###### Art. 20a[^29] Supplementi per piccoli stabilimenti e riduzioni per grandi <br>stabilimenti
 
 <sup>1</sup>
 
@@ -296,23 +296,23 @@ Il DFGP determina i sussidi forfetari per singolo posto per i tre stabilimenti t
 
 <sup>2</sup> Per gli stabilimenti con oltre 200 posti i prezzi di settore sono ridotti percentualmente.
 
-###### Art. 20b[^28] Supplementi per lavori di sistemazione esterna e le attrezzature mobili in caso di nuova costruzione e di trasformazione
+###### Art. 20b[^30] Supplementi per lavori di sistemazione esterna e le attrezzature mobili in caso di nuova costruzione e di trasformazione
 
 <sup>1</sup> In caso di costruzione di un nuovo stabilimento sono concessi supplementi per le sistemazioni esterne e le attrezzature mobili; i supplementi sono calcolati sotto forma di quote percentuali dei rispettivi sussidi forfetari per singolo posto.
 
 <sup>2</sup> In caso di trasformazione di uno stabilimento, i sussidi forfetari sono ridotti secondo un coefficiente di correzione. Il coefficiente di correzione prende in considerazione il grado d’intervento e la parte oggetto di rinnovamento. I sussidi per le sistemazioni esterne e per le attrezzature mobili sono calcolati in base ai costi effettivi riconosciuti.
 
-###### Art. 20c[^29] Supplementi per la costruzione di spazi destinati all’attività sportiva, di locali terapeutici e di locali destinati alla formazione
+###### Art. 20c[^31] Supplementi per la costruzione di spazi destinati all’attività sportiva, di locali terapeutici e di locali destinati alla formazione
 
 <sup>1</sup> Per la costruzione di spazi destinati all’attività sportiva è concesso un supplemento calcolato in base alla superficie.
 
-<sup>2</sup> Per la costruzione di locali terapeutici negli stabilimenti chiusi, destinati specificamente all’esecuzione delle misure di cui all’articolo 59 capoverso 3 del Codice penale[^30], è concesso un supplemento calcolato in base alla superficie.
+<sup>2</sup> Per la costruzione di locali terapeutici negli stabilimenti chiusi, destinati specificamente all’esecuzione delle misure di cui all’articolo 59 capoverso 3 del Codice penale[^32], è concesso un supplemento calcolato in base alla superficie.
 
 <sup>3</sup> Per la costruzione di locali supplementari destinati alla formazione è concesso un supplemento calcolato in base alla superficie.
 
 <sup>4</sup> Per le aziende industriali che a causa del loro orientamento necessitano di una superficie maggiore, il valore di superficie tipo per il settore «lavoro» è aumentato.
 
-###### Art. 20d[^31] Sussidio forfetario per stabilimenti destinati solo parzialmente all’esecuzione delle pene e delle misure
+###### Art. 20d[^33] Sussidio forfetario per stabilimenti destinati solo parzialmente all’esecuzione delle pene e delle misure
 
 In caso di stabilimenti che adempiono soltanto in parte i compiti previsti dall’articolo 2 LPPM, il sussidio forfetario è ridotto proporzionalmente al numero di giorni di permanenza dei collocati penalmente (art. 4 cpv. 3 LPPM).
 
@@ -336,7 +336,7 @@ La Confederazione può concedere sussidi per progetti sperimentali (art. 8 LPPM)
 
 <sup>3</sup> I costi per i rilevamenti, effettuati dopo lo scadere della durata massima dei sussidi di cinque anni, sono a carico del richiedente.
 
-# Capitolo 4: Sussidi al Centro svizzero di competenze in materia d'esecuzione di sanzioni penali[^32]
+# Capitolo 4: Sussidi al Centro svizzero di competenze in materia d'esecuzione di sanzioni penali[^34]
 
 ###### Art. 24
 
@@ -431,24 +431,11 @@ Se i crediti annui relativi sono insufficienti, l’UFG può ripartire su parecc
 
 ###### Art. 34 Abrogazione del diritto previgente
 
-L’ordinanza del 29 ottobre 1986[^33] sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure è abrogata.
+L’ordinanza del 29 ottobre 1986[^35] sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure è abrogata.
 
-###### Art. 35 Disposizione transitoria
+###### Art. 35[^36] Disposizione transitoria della modifica del 22 novembre 2023
 
-<sup>1</sup> Per gli istituti d’educazione riconosciuti al momento dell’entrata in vigore della presente ordinanza la condizione per il riconoscimento secondo cui almeno i tre quarti del personale che esplica un’attività pedagogica devono disporre di una formazione riconosciuta (art. 1 cpv. 2 lett. f e art. 3) è applicabile al più tardi a partire dal 1° gennaio 2012. Sino a quel momento si applica il diritto vigente[^34].
-
-<sup>2</sup> Per i primi cinque anni dopo l’entrata in vigore della presente ordinanza gli accordi di prestazione (art. 10 cpv. 2) sono conclusi per una durata da uno a cinque anni.
-
-<sup>3</sup>
-
-I sussidi di costruzione sono garantiti secondo il diritto previgente se:
-
-- a.
-  entro la fine dell’anno precedente l’entrata in vigore del nuovo diritto:
-  - 1. è stata presentata una domanda di sussidio;
-  - 2. i costi di costruzione figurano nel preventivo, e
-  - 3. le autorità cantonali competenti hanno autorizzato il finanziamento del progetto di costruzione; e
-- b. i lavori di costruzione iniziano o inizieranno al più tardi entro due anni dall’entrata in vigore.
+La modifica del 22 novembre 2023 si applica a tutte le domande di riconoscimento pendenti al momento della sua entrata in vigore e al calcolo dei sussidi d’esercizio per il 2024.
 
 ###### Art. 36 Entrata in vigore
 
@@ -456,14 +443,14 @@ L’ordinanza entra in vigore il 1° gennaio 2008.
 
 [^1]: RS 341
 [^2]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^3]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^4]: RS 210
+[^3]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 740).
+[^4]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 740).
 [^5]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^6]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^6]: RS 210
 [^7]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^8]: Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
+[^8]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^9]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^10]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^10]: Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
 [^11]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^12]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^13]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
@@ -472,19 +459,21 @@ L’ordinanza entra in vigore il 1° gennaio 2008.
 [^16]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^17]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^18]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^19]: Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
-[^20]: Nuovo testo giusta il n. II dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^21]: RS 172.061
+[^19]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^20]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^21]: Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4725).
 [^22]: Nuovo testo giusta il n. II dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^23]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^24]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^25]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^23]: RS 172.061
+[^24]: Nuovo testo giusta il n. II dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^25]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^26]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^27]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^28]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^28]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^29]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^30]: RS 311.0
+[^30]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
 [^31]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
-[^32]: La denominazione è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 25 apr. 2017. Di questo adeguamento è stato tenuto conto in tutto il presente testo.
-[^33]: [RU 1986 1941, 1989 1857, 1995 217, 1996 2243 I 37, 1999 2387 I 1, 2001 2393, 2004 1419].
-[^34]: [RU 1986 1941, 1989 1857, 1995 217, 1996 2243 I 37, 1999 2387 I 1, 2001 2393, 2004 1419].
+[^32]: RS 311.0
+[^33]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4725).
+[^34]: La denominazione è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 25 apr. 2017. Di questo adeguamento è stato tenuto conto in tutto il presente testo.
+[^35]: [RU 1986 1941, 1989 1857, 1995 217, 1996 2243 I 37, 1999 2387 I 1, 2001 2393, 2004 1419].
+[^36]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 740).

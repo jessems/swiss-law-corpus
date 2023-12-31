@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Verordnung vom 21. November 2007 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMV)"
 short: "LSMV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2007-862-20160101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-862-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Leistungen des Bundes <br>für den Straf- und Massnahmen
 
 (LSMV)
 
-vom 21. November 2007 (Stand am 1. Januar 2016)
+vom 21. November 2007 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -40,8 +40,8 @@ Es anerkennt eine Erziehungseinrichtung, wenn die folgenden Voraussetzungen erf�
 - b. Die Trägerschaft, die Betriebsorganisation, das pädagogische Konzept sowie die bauliche und betriebliche Infrastruktur gewährleisten den zweckmässigen und langfristigen Betrieb der Einrichtung.
 - c. Die Einrichtung verfügt über mindestens eine stationäre sozialpädagogische Wohngruppe von mindestens sieben Plätzen.
 - d. Mindestens ein Drittel aller Aufenthaltstage sind anerkannte Aufenthaltstage. Anerkannt sind Aufenthaltstage, die auf Kinder, Jugendliche und junge Erwachsene nach Artikel 5 Absatz 1 Buchstabe b LSMG und nach Artikel 4 dieser Verordnung entfallen. Aufenthaltstage von Personen, für die die Invalidenversicherung Beiträge an den Aufenthalt leistet, sind nicht anerkannt.
-- e. Die für die Leitung der Einrichtung verantwortliche Person verfügt über eine abgeschlossene anerkannte Ausbildung im Sinne von Artikel 3.
-- f. Mindestens drei Viertel des erzieherisch tätigen Personals verfügen über eine anerkannte Ausbildung im Sinne von Artikel 3; die für die Leitung der Einrichtung verantwortliche Person sowie jene Mitarbeiterinnen und Mitarbeiter, die in berufsbegleitender Ausbildung stehen, werden mitgezählt. In Ausnahmefällen kann vorübergehend von der Erfüllung der Dreiviertelsquote abgesehen werden, wenn mindestens zwei Drittel des erzieherisch tätigen Personals über eine anerkannte Ausbildung verfügen.
+- e.[^3] Die für die sozialpädagogische Leitung der Einrichtung verantwortliche Person verfügt über eine abgeschlossene anerkannte Ausbildung im Sinne von Artikel 3.
+- f.[^4] Mindestens drei Viertel des sozialpädagogischen Personals, das für das Grundangebot und die Zusatzangebote «Notaufnahmegruppe/Abklärung» sowie «Progressionsstufe» nach Artikel 9 Absatz 4 eingesetzt wird, verfügen über eine anerkannte Ausbildung im Sinne von Artikel 3; die für die sozialpädagogische Leitung der Einrichtung verantwortliche Person sowie jene Mitarbeitende, die in berufsbegleitender Ausbildung stehen, werden mitgezählt; in Ausnahmefällen kann vorübergehend von der Erfüllung der Dreiviertelsquote abgesehen werden, falls diese nicht unter zwei Drittel fällt.
 - g. Die Einrichtung steht Eingewiesenen aus verschiedenen Kantonen offen.
 - h. Die Einrichtung ist bundesrechtskonform.
 
@@ -78,10 +78,10 @@ Folgende Ausbildungen werden anerkannt:
 
 ###### Art. 4 Im Sozialverhalten erheblich gestörte Kinder und Jugendliche
 
-Als Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind, (Art. 2 Abs. 2 und 5 Abs. 1 Bst. b Ziff. 2 LSMG) gelten Kinder ab 7 Jahren und Jugendliche:[^3]
+Als Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind, (Art. 2 Abs. 2 und 5 Abs. 1 Bst. b Ziff. 2 LSMG) gelten Kinder ab 7 Jahren und Jugendliche:[^5]
 
-- a. die von einer in der Jugendhilfe tätigen Behörde nach Artikel 310 in Verbindung mit Artikel 314*a* oder nach Artikel 405*a* des Zivilgesetzbuches[^4] in eine Erziehungseinrichtung eingewiesen werden;
-- b.[^5] die von den Eltern zu einer längerfristigen Betreuung in eine Erziehungseinrichtung eingewiesen werden, vorausgesetzt dass ein Fachgutachten die stationäre Einweisung aufgrund einer familiären und sozialen Indikation empfiehlt und eine in der Jugendhilfe tätige Behörde zugestimmt hat; oder
+- a. die von einer in der Jugendhilfe tätigen Behörde nach Artikel 310 in Verbindung mit Artikel 314*a* oder nach Artikel 405*a* des Zivilgesetzbuches[^6] in eine Erziehungseinrichtung eingewiesen werden;
+- b.[^7] die von den Eltern zu einer längerfristigen Betreuung in eine Erziehungseinrichtung eingewiesen werden, vorausgesetzt dass ein Fachgutachten die stationäre Einweisung aufgrund einer familiären und sozialen Indikation empfiehlt und eine in der Jugendhilfe tätige Behörde zugestimmt hat; oder
 - c. deren Verhaltensstörung eine stationäre Abklärung erfordert.
 
 ###### Art. 5 Zusätzliche Voraussetzungen für die Anerkennung privater <br>Einrichtungen
@@ -100,13 +100,13 @@ Das BJ knüpft an die Anerkennung Bedingungen und Auflagen, die den zweckmässig
 
 <sup>1</sup> Die zuständige kantonale Behörde teilt jede Änderung in den tatsächlichen oder rechtlichen Verhältnissen, die für die Anerkennung massgeblich waren, dem BJ unverzüglich schriftlich mit.
 
-<sup>2</sup> Das BJ passt die Anerkennungsverfügung den geänderten Verhältnissen an.[^6]
+<sup>2</sup> Das BJ passt die Anerkennungsverfügung den geänderten Verhältnissen an.[^8]
 
-<sup>3</sup> Es widerruft die Anerkennung, wenn die Voraussetzungen (Art. 1 Abs. 2 und 3) nicht mehr erfüllt sind oder die Erziehungseinrichtung Bedingungen oder Auflagen trotz Mahnung nicht erfüllt.[^7]
+<sup>3</sup> Es widerruft die Anerkennung, wenn die Voraussetzungen (Art. 1 Abs. 2 und 3) nicht mehr erfüllt sind oder die Erziehungseinrichtung Bedingungen oder Auflagen trotz Mahnung nicht erfüllt.[^9]
 
 <sup>4</sup> Es kann die Anerkennung widerrufen, wenn die Einrichtung Beiträge durch Vorspiegelung oder Verheimlichung von Tatsachen erwirkt hat.
 
-<sup>5</sup> …[^8]
+<sup>5</sup> …[^10]
 
 ###### Art. 8 Beginn und Ende der Beitragsberechtigung
 
@@ -117,7 +117,7 @@ Das BJ knüpft an die Anerkennung Bedingungen und Auflagen, die den zweckmässig
 Sie endet:
 
 - a. für die einzelne Wohngruppe: mit deren Aufhebung;
-- b. für die Erziehungseinrichtung: mit der Einstellung des Betriebs oder mit dem Widerruf der Anerkennung.[^9]
+- b. für die Erziehungseinrichtung: mit der Einstellung des Betriebs oder mit dem Widerruf der Anerkennung.[^11]
 
 ## 2. Abschnitt: Bemessung
 
@@ -125,9 +125,9 @@ Sie endet:
 
 <sup>1</sup> Die Betriebsbeiträge an Erziehungseinrichtungen werden mittels Pauschalen festgelegt.
 
-<sup>2</sup> Der Betriebsbeitrag beträgt 30 Prozent der massgeblichen Personalkosten der Einrichtung.[^10]
+<sup>2</sup> Der Betriebsbeitrag beträgt 30 Prozent der massgeblichen Personalkosten der Einrichtung.[^12]
 
-<sup>3</sup> Die massgeblichen Personalkosten ergeben sich aus der massgeblichen Personaldotation multipliziert mit 94 340 Franken pro 100 Stellenprozent. Dieser Betrag unterliegt einer jährlichen Indexierung, die dem Teuerungsausgleich für das Bundespersonal entspricht.[^11]
+<sup>3</sup> Die massgeblichen Personalkosten ergeben sich aus der massgeblichen Personaldotation multipliziert mit 94 340 Franken pro 100 Stellenprozent. Dieser Betrag unterliegt einer jährlichen Indexierung, die dem Teuerungsausgleich für das Bundespersonal entspricht.[^13]
 
 <sup>4</sup> Die massgebliche Personaldotation wird aufgrund der beitragsberechtigten Angebote der Einrichtung nach dem folgenden Schlüssel berechnet:
 
@@ -144,7 +144,7 @@ Sie endet:
 | 4. berufliche Ausbildung mit interner <br>Berufsschule | Platz | 50 % |
 | 5. berufliche Ausbildung ohne interne <br>Berufsschule | Platz | 40 % |
 | 6. Tagesstruktur pauschal | Gruppe | 200 % |
-| 7. Progressionsstufe | Platz | 25 %.[^12] |
+| 7. Progressionsstufe | Platz | 25 %.[^14] |
 
 <sup>5</sup> Die Betriebsbeiträge werden aufgrund der massgeblichen Aufenthaltstage im Zeitraum vom 1. Januar bis zum 31. Dezember des vorangehenden Kalenderjahres berechnet. Sie werden in Bandbreiten festgehalten und bestimmen den Faktor für die Beitragshöhe gemäss folgender Einstufung:
 
@@ -156,9 +156,9 @@ Sie endet:
 | 4 | 85–89 % | 87 % |
 | 5 | 80–84 % | 82 % |
 
-usw.[^13]
+usw.[^15]
 
-<sup>6</sup> Bei Nichterfüllung der Dreiviertelsquote nach Artikel 1 Absatz 2 Buchstabe f wird das Total der massgeblichen Personalkosten für die effektive Dauer der Nichterreichung um 10 Prozent gekürzt.[^14]
+<sup>6</sup> Bei Nichterfüllung der Dreiviertelsquote nach Artikel 1 Absatz 2 Buchstabe f wird das Total der massgeblichen Personalkosten für die effektive Dauer der Nichterreichung um 10 Prozent gekürzt.[^16]
 
 ## 3. Abschnitt: Leistungsvereinbarung
 
@@ -166,18 +166,18 @@ usw.[^13]
 
 <sup>1</sup>
 
-Das BJ und die zuständige kantonale Behörde schliessen eine Leistungsvereinbarung ab (Art. 7 Abs. 3 LSMG). Die Leistungsvereinbarung enthält die folgenden Angaben:[^15]
+Das BJ und die zuständige kantonale Behörde schliessen eine Leistungsvereinbarung ab (Art. 7 Abs. 3 LSMG). Die Leistungsvereinbarung enthält die folgenden Angaben:[^17]
 
-- a.[^16] die Liste der anerkannten Erziehungseinrichtungen;
-- b.[^17] die beitragsberechtigten Angebote jeder Einrichtung;
-- c.[^18] die massgeblichen Personalkosten jeder Einrichtung;
+- a.[^18] die Liste der anerkannten Erziehungseinrichtungen;
+- b.[^19] die beitragsberechtigten Angebote jeder Einrichtung;
+- c.[^20] die massgeblichen Personalkosten jeder Einrichtung;
 - d. die Bandbreite der anerkannten Aufenthaltstage;
 - e. der pauschalierte jährliche Betriebsbeitrag für jede Einrichtung;
 - f. die Konsequenzen bei vorübergehendem Nichteinhalten der Dreiviertelsquote nach Artikel 1 Absatz 2 Buchstabe f.
 
 <sup>2</sup> Die Leistungsvereinbarung hat eine Dauer von vier Jahren. Sie wird erneuert, wenn das BJ die Anerkennungsvoraussetzungen überprüft und festgestellt hat, dass sie weiterhin erfüllt sind.
 
-<sup>3</sup> …[^19]
+<sup>3</sup> …[^21]
 
 # 2. Kapitel: Baubeiträge
 
@@ -209,7 +209,7 @@ Als anerkannte Baukosten (Art. 4 Abs. 1 LSMG) gelten die notwendigen Kosten für
 
 <sup>3</sup> Baunebenkosten und Kosten für Unterhaltsarbeiten werden nicht anerkannt.
 
-<sup>4</sup> Das BJ erlässt Richtlinien für die Berechnung der anerkannten Baukosten.[^20]
+<sup>4</sup> Das BJ erlässt Richtlinien für die Berechnung der anerkannten Baukosten.[^22]
 
 ###### Art. 14 Untergrenze für Baubeiträge
 
@@ -217,11 +217,11 @@ Bundesbeiträge von weniger als 100 000 Franken werden nicht ausgerichtet (Art. 
 
 ###### Art. 15 Festlegung der Pauschalen und Zuschläge; <br>Anpassung an Kostenentwicklung und Teuerung
 
-<sup>1</sup> Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt die Pauschalen und Zuschläge nach dem 2. und 3. Abschnitt im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) fest. Vorgängig führt es eine Anhörung bei den interessierten Kreisen nach Artikel 10 des Vernehmlassungsgesetzes vom 18. März 2005[^21] durch.
+<sup>1</sup> Das Eidgenössische Justiz- und Polizeidepartement (EJPD) legt die Pauschalen und Zuschläge nach dem 2. und 3. Abschnitt im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) fest. Vorgängig führt es eine Anhörung bei den interessierten Kreisen nach Artikel 10 des Vernehmlassungsgesetzes vom 18. März 2005[^23] durch.
 
 <sup>2</sup> Es überprüft die von ihm festgelegten Pauschalen und Zuschläge periodisch und passt sie im Einvernehmen mit dem EFD an. In der Zwischenzeit passt das BJ sie jährlich der Kostenentwicklung nach dem Schweizerischen Baupreisindex an.
 
-<sup>3</sup> Im Einzelfall passt das BJ bei der Schlusszahlung nach Ende des Neu-, Aus- oder Umbaus die anerkannten Kosten nach seinen Richtlinien (Art. 13 Abs. 4) der Teuerung an.[^22]
+<sup>3</sup> Im Einzelfall passt das BJ bei der Schlusszahlung nach Ende des Neu-, Aus- oder Umbaus die anerkannten Kosten nach seinen Richtlinien (Art. 13 Abs. 4) der Teuerung an.[^24]
 
 ## 2. Abschnitt: Erziehungseinrichtungen
 
@@ -253,7 +253,7 @@ Das EJPD legt Zuschläge fest für:
 - d. Werkstätten, die gemäss Konzept betrieblich unerlässlich sind und über die bereits in der Modelleinrichtung enthaltenen Flächenwerte hinausgehen; für Werkstätten, die der Produktion dienen und die aufgrund ihres Ausbaus eine entsprechend grössere Fläche beanspruchen, wird ein weiterer Zuschlag gewährt;
 - e. die notwendige minimale Infrastruktur von Erziehungseinrichtungen mit 15 oder weniger Plätzen; der Zuschlag wird prozentual ausgestaltet;
 - f. Umgebungsarbeiten und die bewegliche Ausstattung von Neubauten; die Zuschläge sind als Prozentanteile der Platzkostenpauschale zu bemessen;
-- <sup>g.</sup> die Mehrkosten, die für die Geschlossenheit einer Einrichtung aufgewendet werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen einer Einrichtung übersteigen (Sicherheitszuschlag); der Sicherheitszuschlag wird pro Platz festgelegt.[^23]
+- <sup>g.</sup> die Mehrkosten, die für die Geschlossenheit einer Einrichtung aufgewendet werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen einer Einrichtung übersteigen (Sicherheitszuschlag); der Sicherheitszuschlag wird pro Platz festgelegt.[^25]
 
 <sup>2</sup> Bei Umbauten werden die Platzkostenpauschalen einschliesslich eines allfälligen Sicherheitszuschlags um einen Korrekturfaktor gekürzt. Der Faktor berücksichtigt den Eingriffsgrad und den Anteil Veränderung. Die Beiträge für Umgebungsarbeiten und die bewegliche Ausstattung richten sich nach den effektiv anfallenden anerkannten Kosten.
 
@@ -269,9 +269,9 @@ Das EJPD legt Platzkostenpauschalen für die folgenden drei Modellanstalten fest
 
 - a. «geschlossene Anstalt»;
 - b. «offene Anstalt»;
-- c. «Gefängnis».[^24]
+- c. «Gefängnis».[^26]
 
-<sup>1bis</sup> Die Modellanstalten «geschlossene Anstalt» und «offene Anstalt» dienen ausschliesslich, die Modellanstalt «Gefängnis» nur teilweise dem Straf- und Massnahmenvollzug gemäss LSMG.[^25]
+<sup>1bis</sup> Die Modellanstalten «geschlossene Anstalt» und «offene Anstalt» dienen ausschliesslich, die Modellanstalt «Gefängnis» nur teilweise dem Straf- und Massnahmenvollzug gemäss LSMG.[^27]
 
 <sup>2</sup> Die Platzkostenpauschalen werden für die massgebenden Anstaltsbereiche in einem Frankenbetrag pro maximal anrechenbare Fläche festgelegt. Dabei wird auf die Kosten eines Neubaus, errechnet auf der Basis der Werte verschiedener Referenzanstalten, abgestellt.
 
@@ -279,13 +279,13 @@ Das EJPD legt Platzkostenpauschalen für die folgenden drei Modellanstalten fest
 
 <sup>4</sup> Platzkostenpauschalen für Neubauten werden nur ausgerichtet, wenn die vom EJPD festgelegten Flächen nicht unterschritten werden.
 
-###### Art. 20[^26] Sicherheitszuschläge
+###### Art. 20[^28] Sicherheitszuschläge
 
 <sup>1</sup> Für die Mehrkosten, die für die erhöhte Geschlossenheit einer Anstalt aufgewendet werden müssen und die den üblichen Rahmen der Sicherheitsvorkehrungen einer Anstalt übersteigen, wird ein Sicherheitszuschlag pro Platz festgelegt.
 
 <sup>2</sup> Für Plätze höchster Sicherheitsstufe wird ein weiterer Sicherheitszuschlag gewährt.
 
-###### Art. 20a[^27] Zuschläge für kleine und Kürzungen für grosse Einrichtungen
+###### Art. 20a[^29] Zuschläge für kleine und Kürzungen für grosse Einrichtungen
 
 <sup>1</sup>
 
@@ -296,23 +296,23 @@ Für die notwendige minimale Infrastruktur folgender kleiner Anstalten wird ein 
 
 <sup>2</sup> Bei Anstalten mit über 200 Haftplätzen werden die Bereichspreise prozentual reduziert.
 
-###### Art. 20b[^28] Zuschläge für Umgebungsarbeiten und die bewegliche Ausstattung bei Neu- und Umbauten
+###### Art. 20b[^30] Zuschläge für Umgebungsarbeiten und die bewegliche Ausstattung bei Neu- und Umbauten
 
 <sup>1</sup> Bei Neubauten werden für Umgebungsarbeiten und die bewegliche Ausstattung Zuschläge gewährt; diese sind als Prozentanteile der jeweiligen Platzkostenpauschalen zu bemessen.
 
 <sup>2</sup> Bei Umbauten werden die Pauschalen um einen Korrekturfaktor verringert. Der Faktor berücksichtigt den Eingriffsgrad und den Anteil der Veränderung. Die Beiträge für Umgebungsarbeiten und für die bewegliche Ausstattung richten sich nach den effektiv anfallenden anerkannten Kosten.
 
-###### Art. 20c[^29] Zuschläge für Bauten für die sportliche Betätigung, <br>für Therapie- und Bildungsräume
+###### Art. 20c[^31] Zuschläge für Bauten für die sportliche Betätigung, <br>für Therapie- und Bildungsräume
 
 <sup>1</sup> Für Bauten für die sportliche Betätigung wird ein flächenmässiger Zuschlag gewährt.
 
-<sup>2</sup> Für den Bau von Therapieräumen in geschlossenen Anstalten, die speziell für den Vollzug von Massnahmen gemäss Artikel 59 Absatz 3 des Strafgesetzbuchs[^30] benötigt werden, wird ein flächenmässiger Zuschlag gewährt.
+<sup>2</sup> Für den Bau von Therapieräumen in geschlossenen Anstalten, die speziell für den Vollzug von Massnahmen gemäss Artikel 59 Absatz 3 des Strafgesetzbuchs[^32] benötigt werden, wird ein flächenmässiger Zuschlag gewährt.
 
 <sup>3</sup> Für den Bau von zusätzlichen Räumen für die Bildung wird ein flächenmässiger Zuschlag gewährt.
 
 <sup>4</sup> Für gewerbliche Betriebe, die aufgrund ihrer Ausrichtung einen grösseren Flächenbedarf aufweisen, wird der Modellflächenwert für den Bereich «Arbeit» erhöht.
 
-###### Art. 20d[^31] Pauschale bei Anstalten, die nur teilweise dem Straf- und <br>Massnahmenvollzug dienen
+###### Art. 20d[^33] Pauschale bei Anstalten, die nur teilweise dem Straf- und <br>Massnahmenvollzug dienen
 
 Bei Anstalten, die nur teilweise Aufgaben nach Artikel 2 LSMG erfüllen, wird die Pauschale proportional zum Anteil der Aufenthaltstage ausgerichtet, die auf strafrechtlich Eingewiesene entfallen (Art. 4 Abs. 3 LSMG).
 
@@ -336,7 +336,7 @@ Der Bund kann Beiträge an Modellversuche (Art. 8 LSMG) gewähren, insbesondere 
 
 <sup>3</sup> Die Kosten für Erhebungen, die nach Ablauf der maximalen Beitragsdauer von fünf Jahren durchgeführt werden, trägt der Gesuchssteller.
 
-# 4. Kapitel: Beiträge an das Schweizerisches Kompetenzzentrum für den Justizvollzug[^32]
+# 4. Kapitel: Beiträge an das Schweizerisches Kompetenzzentrum für den Justizvollzug[^34]
 
 ###### Art. 24
 
@@ -431,24 +431,11 @@ Reichen die jährlichen Kredite für die Zusicherung von Baubeiträgen nicht aus
 
 ###### Art. 34 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. Oktober 1986[^33] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug wird aufgehoben.
+Die Verordnung vom 29. Oktober 1986[^35] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug wird aufgehoben.
 
-###### Art. 35 Übergangsbestimmung
+###### Art. 35[^36] Übergangsbestimmung zur Änderung vom 22. November 2023
 
-<sup>1</sup> Für Erziehungseinrichtungen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung anerkannt sind, gilt spätestens ab dem 1. Januar 2012 als Anerkennungsvoraussetzung, dass drei Viertel ihres erzieherisch tätigen Personals über eine anerkannte Ausbildung verfügen müssen (Art. 1 Abs. 2 Bst. f und Art. 3); bis dahin gilt das bisherige Recht[^34].
-
-<sup>2</sup> In den ersten fünf Jahren nach Inkrafttreten dieser Verordnung werden die Leistungsvereinbarungen (Art. 10 Abs. 2) gestaffelt auf eine Dauer von ein bis fünf Jahren abgeschlossen.
-
-<sup>3</sup>
-
-Baubeiträge werden nach bisherigem Recht zugesichert, wenn:
-
-- a.
-  bis Ende des Jahres, das dem Inkrafttreten des neuen Rechts vorangeht:
-  - 1. ein Beitragsgesuch eingereicht wurde,
-  - 2. die Baukosten mittels Kostenvoranschlag ausgewiesen sind, und
-  - 3. die zuständigen kantonalen Behörden die Finanzierung des Bauprojektes bewilligt haben, und
-- b. der Baubeginn spätestens zwei Jahre nach Inkrafttreten erfolgt ist oder erfolgen wird.
+Die Änderung vom 22. November 2023 findet auf alle zum Zeitpunkt ihres Inkrafttretens hängigen Gesuche um Anerkennung und auf die Berechnung der Betriebsbeiträge für das Jahr 2024 Anwendung.
 
 ###### Art. 36 Inkrafttreten
 
@@ -456,14 +443,14 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 [^1]: SR 341
 [^2]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^3]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^4]: SR 210
+[^3]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 740).
+[^4]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 740).
 [^5]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^6]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^6]: SR 210
 [^7]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^8]: Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4725).
+[^8]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^9]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^10]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^10]: Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4725).
 [^11]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^12]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^13]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
@@ -472,19 +459,21 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^16]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^17]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^18]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^19]: Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4725).
-[^20]: Fassung gemäss Ziff. II der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^21]: SR 172.061
+[^19]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^20]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^21]: Aufgehoben durch Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4725).
 [^22]: Fassung gemäss Ziff. II der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^23]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^24]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^25]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^23]: SR 172.061
+[^24]: Fassung gemäss Ziff. II der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^25]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^26]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^27]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^28]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^28]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^29]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^30]: SR 311.0
+[^30]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
 [^31]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
-[^32]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 25. April 2017 angepasst. Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^33]: [AS 1986 1941, 1989 1857, 1995 217 Ziff. I 1, 1996 2243 Ziff. I 37, 1999 2387 Ziff. I 1, 2001 2393, 2004 1419]
-[^34]: [AS 1986 1941, 1989 1857, 1995 217 Ziff. I 1, 1996 2243 Ziff. I 37, 1999 2387 Ziff. I 1, 2001 2393, 2004 1419]
+[^32]: SR 311.0
+[^33]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4725).
+[^34]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 25. April 2017 angepasst. Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^35]: [AS 1986 1941; 1989 1857; 1995 217 Ziff. I 1; 1996 2243 Ziff. I 37; 1999 2387 Ziff. I 1; 2001 2393; 2004 1419]
+[^36]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 740).
