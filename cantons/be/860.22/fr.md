@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.22"
 title: "Verordnung über die Leistungsangebote der Familien-, Kinder- und Jugendförderung"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225598/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33703"
 format: "pdf"
 ---
@@ -16,13 +16,12 @@ format: "pdf"
 Ordonnance
 sur les programmes de soutien à l’enfance, à la jeunesse et à la famille
 (OEJF)
-du 24.11.2021 (état au 01.01.2023)
+du 24.11.2021 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 316 du Code civil suisse du 10 décembre 1907 (CC)1), l’article 3 de
-l’ordonnance fédérale du 19 octobre 1977 sur le placement d’enfants (OPE)2),
-l’article 46, alinéa 2, l’article 47, alinéa 2, l’article 49, alinéa 3, l’article 58, alinéa 2, l’article 107, alinéa 3, l’article 116, l’article 119, alinéa 2, l’article 120, alinéa 2, l’article 131 et l’article 138, alinéa 4 de la loi du 9 mars 2021 sur les programmes d’action sociale (LPASoc)3),
-sur proposition de la Direction de la santé, des affaires sociales et de l’intégration,
+vu l’article 316 du Code civil suisse du 10 décembre 1907 (CC)1), l’article 2, alinéa 2 et l’article 3 de l’ordonnance fédérale du 19 octobre 1977 sur le placement d’enfants (OPE)2), l’article 8, alinéa 4 de la loi du 7 mars 2022 sur l’administration numérique (LAN)3), l’article 46, alinéa 2, l’article 47, alinéa 2, l’article 49, alinéa 3, l’article 58, alinéa 2, l’article 107, alinéa 3, l’article 116, l’article 119, alinéa 2, l’article 120, alinéa 2, l’article 131 et l’article 138, alinéa 4 de
+la loi du 9 mars 2021 sur les programmes d’action sociale (LPASoc)4),
+sur proposition de la Direction de la santé, des affaires sociales et de l’intégration, *
 arrête:
 
 1 Dispositions générales
@@ -30,41 +29,43 @@ Art. 1
 Champ d’application
 1
 La présente ordonnance règle les modalités d’autorisation et de surveillance
-des crèches visées à l’article 107 LPASoc ainsi que les programmes de soutien à l’enfance, à la jeunesse et à la famille visés aux articles 37 ss LPASoc,
-notamment
+applicables à l’accueil extrafamilial au sens des articles 107 et suivants LPASoc ainsi que les programmes de soutien à l’enfance, à la jeunesse et à la famille visés aux articles 37 et suivants LPASoc, notamment *
 a
 b
+c*
 d
+e
+
+1)
 
 l’accueil extrafamilial,
 l’animation de jeunesse,
+le développement de la petite enfance,
 le conseil et l’information aux enfants et aux adolescents en situation de
 handicap et à leurs familles,
-e
 les mesures pédago-thérapeutiques.
-2
-Elle ne s’applique pas aux programmes relevant de
-a
-
-la loi du 3 décembre 2020 sur les prestations particulières d’encouragement et de protection destinées aux enfants (LPEP)4),
 
 RS 210
 RS 211.222.338
 3)
-RSB 860.2
+RSB 109.1
 4)
-RSB 213.319
+RSB 860.2
 * Tableaux des modifications à la fin du document
 21-123
-1)
 2)
 
 860.22
+2
+
+a
 b
 
 2
 
-la loi du 19 mars 1992 sur l’école obligatoire (LEO)2).
+Elle ne s’applique pas aux programmes relevant de
+la loi du 3 décembre 2020 sur les prestations particulières d’encouragement et de protection destinées aux enfants (LPEP)5),
+la loi du 19 mars 1992 sur l’école obligatoire (LEO)6).
 
 Art. 2
 Autorisation et rapport
@@ -73,11 +74,11 @@ Les décisions visant à autoriser les communes à porter à la compensation
 des charges les dépenses pour les programmes d’action sociale au sens de la
 présente ordonnance sont rendues par l’Office de l’intégration et de l’action sociale (OIAS) de la Direction de la santé, des affaires sociales et de l’intégration
 (DSSI).
+2
+
 L’OIAS peut exiger des communes auxquelles il a octroyé cette autorisation
 qu’elles lui remettent régulièrement des rapports sur les objectifs atteints et est
 habilité à fixer d’autres consignes en la matière.
-2
-
 Art. 3
 Adaptation et annulation de l’autorisation
 1
@@ -104,8 +105,10 @@ une commune ne souhaite plus participer au système des bons de garde.
 L’adaptation ou l'annulation d’une autorisation doit en règle générale faire
 l’objet d’un préavis de six mois.
 
-2)
+5)
+6)
 
+RSB 213.319
 RSB 432.210
 
 3
@@ -118,7 +121,7 @@ RSB 432.210
 Art. 4
 Régime de l’autorisation
 1
-Doit requérir une autorisation pour crèche toute personne
+Doit requérir une autorisation d’exploiter une crèche toute personne *
 a
 
 qui prend régulièrement en charge pour la journée plus d’un enfant âgé
@@ -132,11 +135,10 @@ a
 
 proposée pendant au minimum deux mois d’affilée par année ou au total
 39 semaines par année et
-b
-d’une durée de plus de trois heures par jour ou de plus de six heures par
-semaine.
+b * d’une durée de plus de trois heures par jour ou de plus de six heures par
+semaine, par enfant.
 3
-Les offres de prise en charge relevant de la LEO ne sont pas soumises au ré gime de l’autorisation.
+Les offres de prise en charge relevant de la LEO ne sont pas soumises au régime de l’autorisation.
 Art. 5
 Autorité compétente
 1
@@ -266,10 +268,10 @@ Art. 11
 Assurances
 1
 La crèche doit disposer de polices d’assurance couvrant les risques spécifiques liés à ses activités.
-Elle doit conclure en particulier une assurance responsabilité civile avec un
-niveau de couverture suffisant.
 2
 
+Elle doit conclure en particulier une assurance responsabilité civile avec un
+niveau de couverture suffisant.
 Art. 12
 Concept pédagogique
 1
@@ -310,37 +312,49 @@ le mélange des âges.
 Art. 13
 Personnel
 1
-La prise en charge est assumée par du personnel qualifié, notamment par
-a
-
-des assistants socio-éducatifs ou assistantes socio-éducatives avec certificat fédéral de capacité (CFC) ou des personnes au bénéfice d’une formation équivalente,
-b
-des apprentis ou apprenties et des étudiants ou étudiantes de moins de
-25 ans suivant une formation spécialisée supérieure équivalente à partir
-de la deuxième année d’apprentissage ou d’études et disposant d’un niveau de connaissances et d’expérience suffisant, ou des apprentis ou apprenties et des étudiants ou étudiantes d’au moins 25 ans et suivant une
-formation spécialisée supérieure équivalente,
-c
-des personnes ayant conclu une convention de formation avec pour objectif l’obtention d’un CFC au sens de la lettre a dans le cadre d’une procédure d’équivalence, au plus tôt à partir du début de la formation pour
-autant qu'elles disposent d’un niveau de connaissances et d’expérience
-suffisant ou au plus tôt à partir d’une année d’expérience professionnelle
-dans la branche pour celles de moins de 25 ans,
-d
-des personnes disposant au 1 er janvier 2022 d’un contrat de travail conclu
-pour une durée indéterminée avec la crèche et qui assument dans ce
-cadre des tâches de prise en charge, pour autant qu’elles possèdent un
-niveau de connaissances et d’expérience suffisant dans cette même
-structure.
+Font partie du personnel spécialisé en matière d’accueil extrafamilial (personnel spécialisé) les personnes disposant d’une formation en éducation de l’enfance ES, d’une formation d’assistant socio-éducatif ou d’assistante socio-éducative conclue par un certificat fédéral de capacité (CFC) ou d’une formation au
+moins équivalente. *
 2
-Sont réputés équivalents au sens de l’alinéa 1, lettre a les diplômes reconnus
-habilitant leurs titulaires à former des personnes suivant la filière d’assistant socio-éducatif ou d’assistante socio-éducative.
-La DSSI peut édicter, par voie d’ordonnance de Direction, des prescriptions
-supplémentaires relatives aux formations requises.
+
+Font partie du personnel auxiliaire en matière d’accueil extrafamilial (personnel auxiliaire) *
+a * les personnes majeures ayant acquis des connaissances suffisantes dans
+les domaines de la pédagogie, de la psychologie, de la prise en charge ou
+des soins dans le cadre d’une formation ou d’une formation continue;
+b * les personnes en deuxième ou en troisième année d’une formation ou
+d’un apprentissage conduisant à la qualification de personnel spécialisé
+au sens de l’alinéa 1, si elles disposent d'un niveau de connaissances et
+d’expérience suffisant;
+c * les personnes majeures sans formation ni formation continue au sens de
+la lettre a, mais qui bénéficient d’au moins trois ans d’expérience dans
+une crèche ou dans un établissement socio-éducatif soumis à autorisation
+ainsi que d’un niveau de connaissances et d’expérience suffisant.
 3
+Les personnes ne possédant pas les qualifications visées aux alinéas 1 et 2
+font partie des autres membres du personnel. *
+Art. 13a * Responsabilités dans la prise en charge
+1
+Seul le personnel spécialisé est qualifié pour prendre en charge les enfants.
 
 7
 
 860.22
 
+2
+
+Le personnel auxiliaire et les personnes en première année d’une formation
+ou d’un apprentissage conduisant à la qualification de personnel spécialisé au
+sens de l’article 13, alinéa 1 prennent en charge des enfants, selon les instructions de la direction et sous la surveillance du personnel spécialisé présent.
+3
+
+Les personnes visées à l’alinéa 2 peuvent, selon les instructions de la direction, prendre en charge seules des enfants pour une durée limitée et appropriée à condition que du personnel spécialisé se trouve à portée de voix et
+qu’elles disposent d’un niveau de connaissances et d’expérience suffisant.
+4
+
+Les autres membres du personnel, hormis les personnes en première année
+d’une formation ou d’un apprentissage conduisant à la qualification de personnel spécialisé au sens de l’article 13, alinéa 1, peuvent, selon les instructions
+de la direction et sous la surveillance du personnel spécialisé, prendre en
+charge des enfants, pour autant que des membres du personnel spécialisé ou
+auxiliaire soient présents en permanence.
 Art. 14
 Direction
 1
@@ -352,41 +366,89 @@ Les compétences en matière de conduite sont certifiées par un titre de format
 portant sur les thèmes suivants: rôle et tâches de conduite, développement
 d’équipe, dynamique au sein de l’équipe, promotion et évaluation du personnel,
 développement de l’organisation et de la qualité, principes de la gestion d’entreprise et droit du travail.
+3
+
 Les compétences pédagogiques sont attestées par un diplôme au sens de
 l’article 13, alinéa 1, lettre a et par trois années d’expérience professionnelle
 dans cette fonction (en équivalent plein temps).
-3
-
 Art. 15
-Taux d’encadrement
 1
-La prise en charge de groupes d’enfants exige la présence de suffisamment
-de personnel qualifié par groupe:
-a
-b
-c
+…*
 
-une personne pour une à cinq places,
-deux personnes pour six à 14 places,
-une personne pour une à sept places supplémentaires.
+Taux d’encadrement
+
+1a
+
+La prise en charge directe des enfants par la crèche requiert au moins la présence du personnel spécialisé et auxiliaire suivant (taux d’encadrement): *
+Total
+
+dont membres du personnel
+spécialisé
+
+Places occupées
+
+1
+
+1
+
+1à5
+
+860.22
+
+8
+
+Total
+
+dont membres du personnel
+spécialisé
+
+Places occupées
+
 2
-La prise en charge d’enfants au sein de la crèche dans son ensemble exige la
-présence de suffisamment de personnel qualifié:
-a
-b
-c
 
-une personne pour une à cinq places,
-deux personnes pour six à douze places,
-une personne pour une à six places supplémentaires.
+1
+
+6 à 12
+
 3
-Le taux d’encadrement se calcule comme suit:
+
+2
+
+13 à 18
+
+4
+
+2
+
+19 à 24
+
+5
+
+3
+
+25 à 30
+
+6
+
+3
+
+31 à 36
+
+2
+
+Dans les crèches comptant plus de 36 places, la présence de personnel spécialisé et auxiliaire supplémentaire est requise, conformément au taux d’encadrement visé à l’alinéa 1a. *
+2a
+
+Les autres membres du personnel ne sont pas comptés dans le taux d’encadrement visé à l’alinéa 1a. *
+3
+
 a
 b
 c
 d
 e
 
+Le taux d’encadrement se calcule comme suit:
 enfants de moins de douze mois: indice de 1,5 place,
 enfants à partir de douze mois jusqu’à l’âge d’entrer à l’école enfantine:
 indice de 1 place,
@@ -395,21 +457,10 @@ enfants à partir de la 3e année d’école: indice de 0,5 place,
 enfants présentant des besoins particuliers quel que soit leur âge: indice
 de 1,5 place.
 
-860.22
+Art. 16 *
 
-8
+…
 
-Art. 16
-Prise en charge par des personnes en apprentissage
-1
-Le groupe peut être pris en charge par des apprentis ou apprenties de première ou de deuxième année ou par des étudiants ou étudiantes de première
-ou de deuxième année d’une formation spécialisée supérieure équivalente à
-condition qu’au moins une personne qualifiée au sens de l’article 13, alinéa 1,
-lettre a soit présente.
-2
-
-Les personnes en troisième année d’apprentissage et celles sans formation
-spécifique peuvent assumer seules la prise en charge d’un groupe selon l’appréciation de la direction à condition qu’une personne qualifiée au sens de l’article 13, alinéa 1, lettre a se tienne toujours à proximité immédiate.
 Art. 17
 Mesures de sécurité
 1
@@ -426,6 +477,11 @@ le moins dans les salles d’eau.
 2
 Tous les produits chimiques doivent être tenus hors de portée des enfants,
 également au moment de leur utilisation.
+
+9
+
+860.22
+
 Art. 18
 Plan d’urgence et soins d’urgence aux enfants
 1
@@ -445,17 +501,13 @@ coordonnées d’un ou d’une médecin de référence,
 réglementation en cas d’urgence pendant les heures creuses.
 2
 Le personnel connaît le plan d’urgence et est en mesure de l’appliquer.
-
-9
-
-860.22
-
-Tous les collaborateurs et toutes les collaboratrices assumant des tâches de
-prise en charge doivent posséder les connaissances requises en matière de
-soins d’urgence aux enfants et sont tenus de les mettre à jour au moins tous
-les deux ans.
 3
 
+Le personnel spécialisé, le personnel auxiliaire et les personnes en première
+année d’une formation ou d’un apprentissage conduisant à la qualification de
+personnel spécialisé selon l’article 13, alinéa 1 doivent avoir les connaissances
+requises en soins d’urgence aux enfants et les mettre à jour au moins tous les
+deux ans. *
 Art. 19
 Prévention des abus
 1
@@ -464,11 +516,23 @@ a
 
 ne sont pas autorisées à engager quiconque ayant commis une infraction
 qui permet de conclure à une menace pour le bien de l’enfant;
-b
-exigent de l’ensemble des membres de leur personnel la remise d’un extrait du casier judiciaire destinés à des particuliers et d’un extrait spécial
-du casier judiciaire destinés à des particuliers avant tout engagement,
-puis tous les cinq ans au moins.
+b * annoncent à l’OIAS les données d’identité de tous les collaborateurs et de
+toutes les collaboratrices suffisamment à l’avance, au plus tard à la signature du contrat puis chaque année, en vue du contrôle de réputation par la
+consultation de l’extrait 2 du casier judiciaire destiné aux autorités;
+c * établissent les contrats de travail signés avant la fin du contrôle de réputation sous réserve que l’extrait 2 du casier judiciaire destiné aux autorités
+ne comporte aucune inscription relative à des infractions visées à la lettre
+a au moment du premier contrôle en lien avec la procédure d’engagement;
+d * s’assurent, tant que le contrôle de réputation n’est pas terminé, que les
+nouveaux collaborateurs ou les nouvelles collaboratrices ne prennent en
+charge des enfants qu’avec des membres du personnel spécialisé ou
+auxiliaire.
+
+860.22
+
+10
+
 2
+
 Chaque crèche doit disposer d’une déclaration d’engagement datée et signée
 par l’ensemble du personnel et qui consigne
 a
@@ -496,34 +560,25 @@ boissons et des denrées alimentaires.
 Art. 21
 Demande
 1
-La demande d’octroi d’une autorisation d’exploiter doit être remise par voie
-électronique au moyen du formulaire officiel mis à disposition par l’OIAS.
+La demande d’octroi d’une autorisation d’exploiter doit être déposée au
+moyen de l’application mise en ligne par l’OIAS. *
 2
 
-Doivent également être remises par voie électronique toutes les pièces utiles
-à l’examen de la requête, notamment
+Sont à joindre à la demande, au moyen de l’application en ligne visée à l’alinéa 1, tous les documents nécessaires à son examen, en particulier *
 a
-
-les informations sur le but et la forme juridique de la crèche,
-
-860.22
 b
 c
-d
-e
 
-f
-
-10
-
+les informations sur le but et la forme juridique de la crèche,
 la documentation relative à l’organisation de l’exploitation,
 la documentation relative au site, assortie du contrat de bail et du procèsverbal des mesures de sécurité prises,
+d
 le concept pédagogique,
-les contrats de travail et les pièces attestant des qualifications des
-membres de la direction et du personnel, y compris l’attestation de fréquentation du cours de soins d’urgence aux enfants, les extraits du casier
-judiciaire destinés à des particuliers et les extraits spéciaux du casier judiciaire destinés à des particuliers ainsi que les déclarations d’engagement,
+e * les données d’identité, les contrats de travail et les pièces attestant des
+qualifications des membres de la direction et du personnel, y compris l’attestation de fréquentation du cours de soins d’urgence aux enfants ainsi
+que les déclarations d’engagement,
+f
 le plan d’urgence.
-
 Art. 22
 Contrôle du respect des conditions d’octroi de l’autorisation
 1
@@ -531,6 +586,10 @@ L’OIAS vérifie si les conditions d’octroi de l’autorisation sont remplies
 2
 
 Il peut notamment organiser des entretiens et des visites sur place.
+
+11
+
+860.22
 
 Art. 23
 Octroi de l’autorisation
@@ -564,15 +623,11 @@ le concept pédagogique soit respecté par l’ensemble du personnel;
 le bien-être physique et psychique de l’enfant soit assuré en tout temps;
 les tâches, les responsabilités et les compétences des personnes exerçant une fonction dirigeante soient définies et délimitées clairement.
 
-11
-
-860.22
-
 Art. 25
 Obligation d’annoncer
 1
-Il convient, outre l’exécution des obligations visées à l’article 18 OPE, de
-communiquer immédiatement à l’OIAS
+Il convient, outre l’exécution des obligations visées aux articles 17, alinéa 3 et
+18 OPE, de communiquer immédiatement à l’OIAS *
 a
 b
 
@@ -590,18 +645,22 @@ tout abus grave ou tout soupçon en ce sens ainsi que les mesures prises
 Art. 26
 Inspections
 1
-L’OIAS mène régulièrement des inspections généralement inopinées dans les
-crèches.
+Les crèches font l’objet d’inspections régulières, généralement inopinées. *
+
+860.22
+
+12
+
 2
 
-Il a en tout temps le droit d’exiger un extrait récent du registre des poursuites,
-de consulter la comptabilité et de demander des comptes intermédiaires.
+L’OIAS ou le service chargé de l’inspection a en tout temps le droit d’exiger la
+remise d’un extrait récent du registre des poursuites, de consulter la comptabilité et de se faire remettre des comptes intermédiaires. *
 3
 
 a
 b
 
-L’OIAS doit
+L’OIAS ou le service chargé de l’inspection doit *
 avoir accès à tous les locaux et pouvoir s’entretenir avec l’ensemble des
 enfants présents, des personnes détenant l’autorité parentale et des
 membres du personnel;
@@ -620,13 +679,464 @@ Il ordonne la fermeture immédiate de l’exploitation dans les cas graves
 impliquant un danger imminent pour les enfants.
 2
 Le délai visé à l’alinéa 1, lettre a est fonction de la gravité des irrégularités.
+3
+
 L’OIAS retire l’autorisation s’il n’est pas remédié aux irrégularités dans le délai
 imparti.
+
+2.1a Accueil familial de jour *
+2.1a.1 Généralités *
+Art. 27a * Notions
+1
+Les personnes qui prennent régulièrement en charge dans leur ménage, à la
+journée et contre rémunération, des enfants de moins de douze ans selon l’article 12 OPE sont des accueillantes et accueillants en milieu familial.
+2
+
+a
+b
+c
+
+Ne relèvent pas de l’accueil familial de jour au sens de l’alinéa 1
+la prise en charge d’enfants vivant dans le même ménage que la personne qui en assure la garde;
+la prise en charge d’enfants par des personnes ayant avec ceux-ci des
+liens de parenté en ligne directe au premier ou au deuxième degré, ou en
+ligne collatérale au deuxième ou au troisième degré;
+l’hébergement chez des parents nourriciers au sens de l’article 8 LPEP.
+
+13
 3
+
+a
+b
 
 860.22
 
-12
+L’accueil d’un enfant est considéré comme régulier au sens de l’alinéa 1 s’il
+a lieu pendant au minimum deux mois d’affilée par année ou au total 39
+semaines par année et
+dure plus de trois heures par jour ou plus de six heures par semaine.
+
+Art. 27b * Nuitées en milieu familial de jour
+1
+L’accueil régulier d’enfants de moins de douze ans par des personnes dans
+leur propre ménage contre rémunération pour la nuit également peut relever de
+l’accueil familial de jour en dérogation à l’article 27a, alinéa 1, dans la mesure
+où cette prestation n’est pas sujette à autorisation en application de l’article 8
+LPEP.
+Art. 27c * Compétences
+1
+L’OIAS est l’autorité compétente au sens de l’article 12 OPE.
+2
+
+Lorsque des accueillantes et accueillants en milieu familial travaillent pour
+une organisation d’accueil familial de jour, il incombe à celle-ci d’exercer la surveillance opérationnelle conformément aux prescriptions de l’OIAS.
+Art. 27d * Obligation d’annoncer
+1
+La prise en charge d’enfants par des accueillantes et accueillants en milieu
+familial est soumise à l’obligation d’annoncer selon l’article 12 OPE.
+2
+
+Les accueillantes et accueillants en milieu familial qui ne travaillent pas pour
+une organisation d’accueil familial de jour annoncent leur offre d’accueil à
+l’OIAS, en exécution de l’obligation visée à l’alinéa 1, au moins un mois à
+l’avance et lui
+a
+b
+c
+d
+e
+f
+
+remettent une copie de leur carte d’identité ou passeport valide ou, pour
+les personnes de nationalité étrangère, une copie de leur autorisation de
+séjour ou d’établissement;
+indiquent la date à laquelle l’accueil commence;
+communiquent le nombre et l’âge des enfants accueillis, ainsi que le taux
+de prise en charge respectif;
+annoncent le nombre et l’âge de toutes les personnes régulièrement présentes dans leur ménage (y compris les membres de la famille);
+précisent le nom et la date de naissance de toutes les personnes majeures faisant partie de leur ménage;
+indiquent leur numéro AVS et celui de toutes les personnes majeures faisant partie de leur ménage et participant à la prise en charge d’enfants;
+
+860.22
+
+14
+
+g
+
+fournissent une déclaration d’engagement au sens de l’article 19, alinéa
+2, munie de leur signature et de celle des personnes majeures faisant
+partie de leur ménage;
+h
+font connaître leurs conditions de logement (adresse, surface habitable et
+nombre de pièces).
+3
+Lorsque des accueillantes ou accueillants en milieu familial travaillent pour
+une organisation d’accueil familial de jour, il incombe à celle-ci de les annoncer
+à l’OIAS, par la remise de leurs données d’identité.
+
+2.1a.2 Conditions *
+Art. 27e * Exigences
+1
+Les accueillantes et accueillants en milieu familial et les personnes faisant
+partie de leur ménage garantissent, compte tenu de leurs qualités personnelles, de leur état de santé, de leurs aptitudes éducatives et de leurs conditions de logement, une prise en charge adéquate de tous les enfants présents.
+2
+
+Les accueillantes et accueillants en milieu familial prennent les enfants en
+charge personnellement.
+3
+
+Elles et ils suivent une formation de base et un cours de soins d’urgence aux
+enfants avant le début de leur activité ou durant la première année de celle-ci.
+4
+
+Les accueillantes et accueillants en milieu familial et les personnes faisant
+partie de leur ménage ne doivent pas avoir commis d’infraction laissant
+conclure à une menace pour le bien de l’enfant, ce dont l’OIAS s’assure avant
+le début de leur activité, puis chaque année,
+a
+b
+
+en consultant l’extrait 2 du casier judiciaire destiné aux autorités, dans la
+mesure où le droit fédéral l’autorise ou, à défaut,
+en exigeant la remise d’un extrait du casier judiciaire destiné à des particuliers.
+
+Art. 27f * Places d’accueil en milieu familial de jour
+1
+Le nombre maximal admissible de places d’accueil que des accueillantes et
+accueillants en milieu familial peuvent proposer simultanément découle de l’article 4, alinéa 1, lettre b.
+2
+
+Le nombre maximal de places d’accueil au sens de l’alinéa 1 est calculé en
+tenant compte de tous les enfants présents, notamment de ceux qui vivent
+dans le ménage considéré, des enfants de moins de douze ans gardés à titre
+gratuit et des enfants en placement familial.
+
+15
+
+860.22
+
+3
+
+L’occupation des places d’accueil familial de jour se calcule comme suit en
+fonction des besoins de prise en charge des enfants:
+a
+b
+c
+
+les enfants de moins de douze mois requièrent 1,5 place;
+les enfants entre douze mois et douze ans requièrent 1 place;
+les enfants présentant des besoins particuliers, indépendamment de leur
+âge, requièrent 1,5 place;
+d
+les enfants de moins de douze ans placés chez des parents nourriciers
+requièrent 1,5 place;
+e
+les enfants de douze ans et plus suivant la scolarité obligatoire pris en
+charge contre rétribution requièrent 0,5 place, en présence d’enfants de
+moins de douze ans.
+4
+L’occupation des places d’accueil familial de jour dans le cadre du repas de
+midi se calcule comme suit, en dérogation à l’alinéa 1:
+a
+b
+
+sept places d’accueil ou
+dix places d’accueil, pour autant qu’une autre personne majeure faisant
+partie du ménage concerné soit présente.
+
+2.1a.3 Surveillance *
+Art. 27g *
+1
+Des inspections faisant l’objet d’un procès-verbal sont menées chez les accueillantes et accueillants en milieu familial aussi souvent que nécessaire, mais
+au moins une fois par an, dans le cadre de la surveillance opérationnelle.
+2
+
+Si la situation l’exige, l’OIAS rend une décision en application de l’article 12,
+alinéa 3 OPE.
+3
+
+Au surplus, les articles 26 et 27 sont applicables par analogie.
+
+2.1b Autorisation et surveillance des organisations d’accueil familial de
+jour *
+2.1b.1 Généralités *
+Art. 27h * Autorisation obligatoire
+1
+Toute personne coordonnant la prise en charge régulière d’enfants par des
+accueillantes et accueillants en milieu familial qu’elle engage à cet effet doit obtenir une autorisation d’exploiter une organisation d’accueil familial de jour.
+
+860.22
+
+16
+
+Art. 27i * Autorité compétente
+1
+L’OIAS est l’autorité compétente en matière d’autorisation et de surveillance
+de l’ensemble des organisations d’accueil familial de jour selon l’article 27h.
+2
+
+a
+b
+
+Il a compétence pour
+octroyer et retirer les autorisations aux organisations d’accueil familial de
+jour,
+ordonner des mesures à l’encontre des titulaires d’une autorisation.
+
+2.1b.2 Conditions d’octroi de l’autorisation *
+Art. 27k * Principes
+1
+L’autorisation d’exploiter une organisation d’accueil familial de jour implique
+a
+
+que les principes de fonctionnement et les processus d’exploitation soient
+décrits de sorte que l’organisation puisse accomplir toutes ses tâches
+avec la qualité nécessaire;
+b
+que l’organisation dispose d’un concept pédagogique qui assure le bien
+de l’enfant et fixe les principes pédagogiques reconnus régissant la prise
+en charge;
+c
+qu’elle dispose du personnel suffisant pour exécuter ses tâches avec les
+compétences et qualifications professionnelles requises;
+d
+qu’elle bénéficie d’une base économique solide garantissant son activité
+sur le long terme.
+2
+Les aspects suivants liés à l’organisation de l’exploitation sont réglementés et
+font l'objet d'une documentation qui peut être consultée par les personnes détenant l'autorité parentale:
+a
+b
+c
+d
+e
+
+l'organisation sur le plan juridique,
+les compétences et responsabilités,
+la garantie de la qualité dans tous les domaines déterminants,
+la collaboration avec les personnes détenant l'autorité parentale,
+l'ensemble des coûts de prise en charge imputables aux personnes détenant l'autorité parentale.
+3
+Les exigences minimales concernant les compétences professionnelles et les
+qualifications du personnel au sein d’une organisation d’accueil familial de jour
+sont les suivantes:
+a
+
+la direction dispose des compétences requises en conduite du personnel
+et en gestion d’exploitation;
+
+17
+
+860.22
+
+b
+
+les personnes chargées de la coordination disposent d’une formation de
+base avec certificat fédéral de capacité (CFC) et ont suivi une formation
+en coordination de l’accueil familial de jour;
+les accueillantes et accueillants en milieu familial ont suivi une formation
+de base et un cours de soins d’urgence aux enfants;
+les collaboratrices et collaborateurs de l’organisation d'accueil familial de
+jour disposent d’un diplôme en éducation de l’enfance ES, d’assistante
+socio-éducative ou d’assistant socio-éducatif conclue par un CFC ou
+d’une formation au moins équivalente pour
+1
+exercer des tâches de surveillance,
+2
+pourvoir au conseil et à l’accompagnement spécialisés destinés aux
+accueillantes et accueillants en milieu familial.
+
+c
+d
+
+Art. 27l * Prévention des abus
+1
+Les organisations d’accueil familial de jour ne sont pas autorisées à engager
+des personnes ayant commis une infraction laissant conclure à une menace
+pour le bien de l’enfant.
+2
+
+a
+
+b
+
+c
+
+Par conséquent, elles
+annoncent à l’OIAS les données d’identité de toutes les personnes impliquées dans la prise en charge d’enfants en milieu familial de jour avant le
+début de leur activité, puis annuellement, aux fins d’un contrôle de réputation par consultation de l’extrait 2 du casier judiciaire destiné aux autorités;
+annoncent à l’OIAS les données d’identité des personnes exerçant la direction et de celles s'occupant de la coordination, de la surveillance, du
+conseil et de l’accompagnement des accueillantes ou accueillants en milieu familial, avant leur engagement, puis tous les cinq ans, aux fins d’un
+contrôle de réputation par consultation de l’extrait 2 du casier judiciaire
+destiné aux autorités;
+se procurent un extrait du casier judiciaire destiné à des particuliers
+d’éventuelles autres personnes majeures faisant partie du ménage des
+accueillantes ou accueillants en milieu familial avant que l'accueil débute,
+puis annuellement.
+
+860.22
+
+18
+
+3
+
+Chaque organisation d’accueil familial de jour est en possession d’une déclaration d’engagement au sens de l’article 19, alinéa 2, datée et signée par l’ensemble des accueillantes et accueillants en milieu familial, par d’éventuelles
+autres personnes majeures qui font partie de leur ménage et par les personnes
+exerçant la direction et celles s'occupant de la coordination, de la surveillance,
+du conseil et de l’accompagnement des accueillantes et accueillants en milieu
+familial.
+
+2.1b.3 Procédure d’autorisation *
+Art. 27m * Demande
+1
+La demande d’octroi d’une autorisation d’exploiter une organisation d’accueil
+familial de jour doit être déposée à l'OIAS au moyen de l’application mise en
+ligne par celui-ci.
+2
+
+Sont à joindre à la demande, au moyen de l’application en ligne visée à l’alinéa 1, tous les documents nécessaires à son examen, en particulier
+a
+
+b
+c
+d
+e
+f
+
+g
+
+les indications et documents concernant la personne requérante,
+1
+personnes morales: forme juridique, statuts, extraits récents du registre du commerce et du registre des poursuites, organes,
+2
+personnes physiques: extrait récent du registre des poursuites et copie de la carte d’identité ou du passeport valables ou, pour les personnes de nationalité étrangère, copie de l’autorisation de séjour ou
+d’établissement,
+la documentation relative à l’organisation de l’exploitation,
+le concept pédagogique,
+le concept garantissant la qualité de la prise en charge,
+le bilan d’ouverture, le budget pour la première année d’exploitation et le
+plan financier des trois premiers exercices,
+les données d’identité, les contrats de travail et les pièces attestant des
+qualifications des personnes dirigeant l’organisation et de celles s'occupant de la coordination, de la surveillance, du conseil et de l’accompagnement des accueillantes et accueillants en milieu familial,
+les déclarations d’engagement au sens de l’article 19, alinéa 2, signées
+par les personnes dirigeant l’organisation et par celles s'occupant de la
+coordination, de la surveillance, du conseil et de l’accompagnement des
+accueillantes et accueillants en milieu familial.
+
+19
+
+860.22
+
+Art. 27n * Octroi de l’autorisation
+1
+L’OIAS vérifie si les conditions d’octroi d’une autorisation d’exploiter une organisation d’accueil familial de jour sont remplies.
+2
+
+L’autorisation est accordée si les conditions d'octroi sont remplies.
+
+2.1b.4 Exploitation *
+Art. 27o * Tâches de l’organisation d’accueil familial de jour
+1
+L'exploitation d'une organisation d’accueil familial de jour comporte notamment les tâches suivantes:
+a
+b
+c
+d
+e
+f
+g
+
+h
+
+i
+
+conclure des contrats de travail avec les accueillantes et accueillants en
+milieu familial qui remplissent les exigences fixées à l’article 27e;
+coordonner l’accueil régulier d’enfants par les accueillantes et accueillants
+en milieu familial engagés à cet effet;
+conclure les contrats de prise en charge avec les personnes détenant
+l'autorité parentale;
+facturer la prise en charge aux personnes détenant l'autorité parentale;
+fournir un accompagnement spécialisé aux accueillantes et accueillants
+en milieu familial;
+assurer la qualité de la prise en charge;
+proposer des formations continues aux personnes assurant la coordination, aux accueillantes et accueillants en milieu familial et aux collaboratrices et collaborateurs assumant la surveillance et le conseil, en s’assurant que ces formations soient régulièrement suivies;
+veiller à ce qu’aucun bon de garde ne soit accepté en échange d’une
+prise en charge au sens de l’article 27a, alinéa 2 par des accueillantes et
+accueillants en milieu familial employés par l'organisation d'accueil familial
+de jour;
+exécuter et documenter les tâches de surveillance opérationnelle au sens
+de l’article 27c, alinéa 2.
+
+Art. 27p * Obligations d’annonce
+1
+Les organisations d’accueil familial de jour exécutent l’obligation d’annoncer
+visée à l’article 12, alinéa 1 OPE en transmettant sans délai à l’OIAS, après
+conclusion du contrat de travail, les données d’identité et l’adresse de domicile
+de l’accueillante et de l’accueillant en milieu familial.
+
+860.22
+2
+
+20
+
+Elles sont tenues envers l’OIAS
+
+a
+
+de remettre chaque année une liste des données d’identité de toutes les
+personnes impliquées dans la prise en charge d’enfants dans leur accueil
+en milieu familial de jour;
+b
+d’annoncer les manquements ou les difficultés qu’elles ont constatés dans
+l’accueil familial de jour et auxquels il leur est impossible de remédier par
+des instructions dans le cadre des rapports contractuels;
+c
+d’annoncer la résiliation de l'engagement d'une accueillante ou d'un accueillant en milieu familial en raison de manquements ou de difficultés.
+3
+Toute modification essentielle affectant les conditions d’octroi de l’autorisation
+doit être communiquée suffisamment à l’avance à l’OIAS.
+Art. 27q * Indemnisation
+1
+Les organisations d’accueil familial de jour sont indemnisées, pour les tâches
+de surveillance opérationnelle visée à l’article 27c, alinéa 2, au moyen d’un
+montant forfaitaire annuel de 200 francs par accueillante ou accueillant en milieu familial.
+2
+
+Si l’engagement d’une accueillante ou d’un accueillant en milieu familial, ou la
+résiliation de son contrat, intervient en cours d’année, l’indemnité n’est due que
+si la visite annuelle standardisée de surveillance a eu lieu durant l’exercice
+concerné et qu’elle a fait l’objet d’un procès-verbal.
+3
+
+La DSSI adapte chaque année les montants forfaitaires visés à l’alinéa 1 à la
+progression des traitements décidée pour le personnel cantonal.
+
+2.1b.5 Surveillance *
+Art. 27r *
+1
+L’OIAS
+a
+
+b
+
+contrôle régulièrement les documents déterminants pour l’autorisation délivrée à l’organisation d’accueil familial de jour, la documentation de la
+surveillance au sens de l’article 27c, alinéa 2 ainsi que les autres pièces
+qui auraient été exigées;
+se forge un avis d’une autre manière appropriée, si la situation le requiert,
+notamment par le biais d'inspections, d’entretiens et de questions sur l’activité de l’organisation d’accueil familial de jour.
+
+21
+
+860.22
+
+2
+
+Il peut également, dans le cadre de la surveillance de l’organisation d’accueil
+familial de jour, procéder à des inspections ponctuelles selon l’article 27g auprès des personnes engagées par celle-ci en qualité d’accueillantes et accueillants en milieu familial.
+3
+
+Au surplus, les articles 26 et 27 sont applicables par analogie.
 
 2.2 Bons de garde
 2.2.1 Généralités
@@ -669,7 +1179,18 @@ b
 en principe aux enfants jusqu’à la fin de l’école enfantine,
 aux enfants d’âge scolaire ayant terminé l’école enfantine si la prise en
 charge est assurée par des parents de jour.
+
+860.22
+
+22
+
+1a
+
+Si des bons de garde sont émis en application de l’alinéa 1, lettre b, la prise
+en charge d’enfants de plus de douze ans tient lieu de prise en charge par des
+accueillantes ou accueillants en milieu familial, en dérogation à l’article 27a, alinéa 1; au surplus, les articles 27a et suivants sont applicables. *
 2
+
 Les communes de domicile peuvent restreindre le groupe cible en limitant le
 nombre d’enfants d’âge scolaire.
 Art. 31
@@ -680,17 +1201,11 @@ sur un enfant vivant dans le même ménage et
 a
 
 qui ont besoin d’une prise en charge extrafamiliale conformément à l’article 36;
-
-13
-
-860.22
-
 b
-c
-d
-
 qui atteignent le taux d’activité minimal requis visé à l’article 38;
+c
 dont le revenu déterminant est inférieur à 160'000 francs et
+d
 dont la commune de domicile dispose de l’autorisation visée à l’article 28.
 2
 Sont également considérées comme des personnes détenant l’autorité parentale
@@ -702,57 +1217,9 @@ prise en charge des enfants qui leur sont confiés;
 le ou la partenaire de la personne détenant l’autorité parentale dès lors
 que la demande de bons de garde a été déposée en commun conformément à l’article 61, alinéa 1.
 
-Art. 32
-Organisations d’accueil familial de jour
-1
-Les organisations d’accueil familial de jour confient la prise en charge régulière d’enfants à des parents de jour qu’elles emploient et auxquels elles garantissent un accompagnement professionnel.
-2
+Art. 32–33 *
 
-Elles concluent des contrats de prise en charge avec les personnes détenant
-l’autorité parentale et facturent à ces dernières les frais de prise en charge.
-3
-
-a
-b
-c
-
-Ne constituent pas des prestations d’accueil par des parents de jour
-la prise en charge d’enfants vivant dans le même ménage que la personne qui en assure la garde;
-la prise en charge par des personnes ayant avec l’enfant des liens de parenté en ligne directe au premier ou au deuxième degré ou en ligne collatérale au deuxième ou au troisième degré;
-les placements de longue durée chez des parents nourriciers.
-
-Art. 33
-
-Assurance de la qualité par les organisations d’accueil familial de
-jour
-1
-Les organisations d’accueil familial de jour répondent de la qualité de la prise
-en charge par des parents de jour.
-2
-
-a
-b
-c
-
-Elles veillent en particulier à ce que
-les principes organisationnels et pédagogiques ainsi que les tâches du
-service de coordination soient définis;
-les parents de jour disposent des aptitudes et de l’infrastructure requises
-en procédant à des contrôles réguliers;
-les personnes chargées de la coordination disposent d’une formation de
-base conforme aux exigences;
-
-860.22
-d
-e
-f
-
-14
-
-les parents de jour observent l’obligation de s’annoncer prévue à l’article 12, alinéa 1 OPE;
-les parents de jour suivent un cours d’introduction;
-des cours de perfectionnement soient organisés et qu’ils soient suivis régulièrement par les personnes chargées de la coordination ainsi que par
-les parents de jour.
+…
 
 Art. 34
 Admission dans le système des bons de garde
@@ -775,16 +1242,23 @@ Les organisations d’accueil familial de jour doivent avoir leur siège dans le
 canton de Berne et les crèches y avoir leur site.
 3
 
-Les organisations d’accueil familial de jour doivent remplir également les
-conditions visées à l’article 33.
+…*
+
+23
+
+860.22
+
 Art. 35
 Procédure d’admission
 1
 L’admission dans le système des bons de garde est accordée aux fournisseurs de prestations par l’OIAS sur demande et sur la base des justificatifs remis.
-Les fournisseurs de prestations sont tenus d’annoncer immédiatement à
-l’OIAS tout changement notable influant les conditions d’admission.
+1a
+
+La demande d’admission dans le système des bons de garde et les justificatifs sont à remettre au moyen de l’application mise en ligne par l’OIAS. *
 2
 
+Les fournisseurs de prestations sont tenus d’annoncer immédiatement à
+l’OIAS tout changement notable influant les conditions d’admission.
 3
 
 Si les conditions d’admission ne sont plus remplies ou que les dispositions de
@@ -797,16 +1271,10 @@ Principe
 1
 Ont besoin d’une solution d’accueil extrafamilial les personnes détenant l’autorité parentale
 a
-
-qui exercent une activité lucrative;
-
-15
-
-860.22
-
 b
 c
 
+qui exercent une activité lucrative;
 qui recherchent un emploi et sont aptes au placement;
 qui suivent une formation professionnelle ou de degré secondaire II, ou un
 perfectionnement professionnel;
@@ -830,35 +1298,35 @@ Taux d’activité minimal requis
 Les personnes détenant l’autorité parentale qui remplissent au moins l’une
 des conditions énumérées à l’article 36, alinéa 1, lettres a à e reçoivent un bon
 de garde uniquement si elles atteignent le taux d’activité minimal exigé.
+
+860.22
+
+24
+
+2
+
 Dans les cas dûment motivés, la commune de domicile peut émettre un bon
 de garde même si le taux d’activité minimal requis visé à l’article 38, alinéas 1
 et 2 n’est pas atteint, pour autant que la différence entre le taux d’activité requis et le taux effectif n’excède pas 20 pour cent.
-2
-
 3
 
-En cas de besoin au sens de l’article 36, alinéa 1, lettre f, aucun taux d’activi té minimal n’est exigé.
+En cas de besoin au sens de l’article 36, alinéa 1, lettre f, aucun taux d’activité minimal n’est exigé.
 Art. 38
 Calcul du taux d’activité minimal requis
 1
-En cas de besoin au sens de l’article 36, alinéa 1, lettres a à e, le taux d’acti vité minimal requis pour deux personnes détenant l’autorité parentale, lorsqu’elles déposent la requête ensemble et que la garde est commune ou partagée, se monte à au moins
+En cas de besoin au sens de l’article 36, alinéa 1, lettres a à e, le taux d’activité minimal requis pour deux personnes détenant l’autorité parentale, lorsqu’elles déposent la requête ensemble et que la garde est commune ou partagée, se monte à au moins
 a
 b
 
 120 pour cent pour les enfants avant l’entrée à l’école enfantine,
 140 pour cent pour les enfants dès l’entrée à l’école enfantine.
 2
-En cas de besoin au sens de l’article 36, alinéa 1, lettres a à e, le taux d’acti vité minimal requis, lorsqu’une requête est déposée par une seule personne ou
+En cas de besoin au sens de l’article 36, alinéa 1, lettres a à e, le taux d’activité minimal requis, lorsqu’une requête est déposée par une seule personne ou
 l’est en commun, mais que la garde n’est pas partagée, se monte à au moins
 a
-
-20 pour cent pour les enfants avant l’entrée à l’école enfantine,
-
-860.22
 b
 
-16
-
+20 pour cent pour les enfants avant l’entrée à l’école enfantine,
 40 pour cent pour les enfants dès l’entrée à l’école enfantine.
 
 Art. 39
@@ -875,14 +1343,20 @@ lorsque l'accueil d’un enfant ne peut pas être assuré à cause d’un probl�
 santé qui affecte durablement
 a
 b
+c
 
 les personnes détenant l’autorité parentale,
 un autre enfant dont les personnes détenant l’autorité parentale assument
 la garde ou
-c
 un membre de la famille proche auquel les personnes détenant l’autorité
 parentale fournissent des soins.
+
+25
+
+860.22
+
 2
+
 Tant la limitation des possibilités de prise en charge que l’ampleur du besoin
 de prise en charge extrafamiliale doivent être confirmées et décrites par un ou
 une médecin titulaire d’une autorisation d’exercer en Suisse, et ce pour une période de validité au plus.
@@ -895,18 +1369,13 @@ Besoin d’ordre social ou linguistique
 Un enfant présente un besoin d’ordre social au sens de l’article 36, alinéa 1,
 lettre f lorsqu’il risque d’être socialement défavorisé s’il ne bénéficie pas d’une
 prise en charge extrafamiliale.
-Un enfant présente un besoin d’ordre linguistique au sens de l’article 36, alinéa 1, lettre f lorsqu’il risque d’être désavantagé à son entrée à l’école obligatoire sur le plan linguistique s’il n’a pas bénéficié d’une prise en charge extrafamiliale entre ses deux ans et son entrée à l’école enfantine.
 2
 
+Un enfant présente un besoin d’ordre linguistique au sens de l’article 36, alinéa 1, lettre f lorsqu’il risque d’être désavantagé à son entrée à l’école obligatoire sur le plan linguistique s’il n’a pas bénéficié d’une prise en charge extrafamiliale entre ses deux ans et son entrée à l’école enfantine.
 3
 
 En cas de besoin d’ordre linguistique, la prise en charge doit être assurée par
 un fournisseur de prestations approprié dans la langue officielle pour la maîtrise de laquelle l’enfant bénéficie de ce soutien.
-
-17
-
-860.22
-
 Art. 42
 Frais d’accueil ou d’encouragement extraordinaires
 1
@@ -925,9 +1394,14 @@ pour ces frais.
 2
 Est considéré comme supplément au sens de l’alinéa 1, lettre c tout montant
 égal ou supérieur aux chiffres de l’article 59, alinéa 1.
+3
+
 La DSSI définit les services spécialisés qualifiés au sens de l’alinéa 1, lettres
 a et b par voie d’ordonnance de Direction.
-3
+
+860.22
+
+26
 
 2.2.3 Taux de prise en charge admissible
 Art. 43
@@ -939,30 +1413,23 @@ charge par mois subventionnée par un bon de garde.
 
 Le taux de prise en charge admissible en raison d’un besoin au sens de l’article 36, alinéa 1, lettre f ne peut pas être cumulé avec un taux admissible en
 raison d’un autre besoin; le plus élevé des deux taux est pris en compte.
-Le droit à un bon de garde est calculé par mois; un éventuel solde ne saurait
-être revendiqué pour un autre mois.
 3
 
+Le droit à un bon de garde est calculé par mois; un éventuel solde ne saurait
+être revendiqué pour un autre mois.
 Art. 44
 Besoin au sens de l’article 36, alinéa 1, lettres a à e
 1
 Le taux de prise en charge admissible en raison d’un besoin au sens de l’article 36, alinéa 1, lettres a à e se monte
 a
 
-b
-
 pour deux personnes détenant l’autorité parentale qui ont déposé une demande ensemble et ont la garde commune ou partagée: au taux d’activité
 effectif, déduction faite de 100 pour cent et avec majoration de 20 pour
 cent,
+b
 pour deux personnes détenant l’autorité parentale ayant déposé une demande ensemble mais n'ayant pas la garde partagée: au taux d’activité
 effectif, avec majoration de 20 pour cent,
-
-860.22
-
-18
-
 c
-
 pour une personne détenant l’autorité parentale qui a déposé une demande seule: au taux d’activité effectif, avec majoration de 20 pour cent.
 2
 La commune de domicile peut réduire le supplément de 20 pour cent visé à
@@ -983,6 +1450,11 @@ b
 2
 Les taux de prise en charge admissibles visés à l’alinéa 1, lettres a et b ne
 peuvent pas être cumulés; le plus élevé des deux taux est pris en compte.
+
+27
+
+860.22
+
 3
 
 La DSSI définit les services spécialisés au sens de l’alinéa 1 par voie d’ordonnance de Direction.
@@ -993,12 +1465,12 @@ Principe
 1
 Il est entendu par taux de prise en charge subventionné la durée de prise en
 charge par mois subventionnée par un bon de garde.
+2
+
 Le taux de prise en charge subventionné correspond au taux de prise en
 charge convenu avec le fournisseur de prestations selon les articles 47 ss,
 mais tout au plus au taux de prise en charge admissible au sens des articles
 43 ss.
-2
-
 3
 
 Si l’enfant présente uniquement un besoin d’ordre linguistique au sens de l’article 36, alinéa 1, lettre f, le taux de prise en charge subventionné correspond
@@ -1009,16 +1481,11 @@ Taux de prise en charge convenu : généralités
 Le taux de prise en charge convenu par mois est également susceptible de
 représenter une valeur moyenne afin de refléter les fluctuations de la demande
 de prise en charge.
-
-19
-
-860.22
+2
 
 Les heures d’un service de piquet auquel les personnes détenant l’autorité
 parentale n’ont pas fait appel ne sont pas comptabilisées dans le calcul du taux
 de prise en charge convenu.
-2
-
 Art. 48
 Calcul du taux de prise en charge convenu en crèche
 1
@@ -1054,6 +1521,10 @@ Jusqu’à 2 heures
 
 Prise en charge de courte durée
 
+860.22
+
+28
+
 Art. 49
 
 Calcul du taux de prise en charge convenu chez des parents de
@@ -1061,9 +1532,9 @@ jour
 1
 Le taux de prise en charge convenu chez des parents de jour correspond au
 nombre d’heures de prise en charge par mois.
-Un forfait de deux heures de prise en charge peut être comptabilisé par nuitée proposée dans le cadre du système des bons de garde; les heures effectives de prise en charge intensive requises pendant la nuit peuvent être comptabilisées en sus.
 2
 
+Un forfait de deux heures de prise en charge peut être comptabilisé par nuitée proposée dans le cadre du système des bons de garde; les heures effectives de prise en charge intensive requises pendant la nuit peuvent être comptabilisées en sus.
 Art. 50
 Ecole enfantine
 1
@@ -1074,10 +1545,6 @@ de prise en charge convenu.
 Un forfait de 30 points de pourcentage est déduit du taux de prise en charge
 convenu pour les enfants qui fréquentent l’école enfantine dans le cadre d’une
 structure privée avec crèche intégrée.
-
-860.22
-
-20
 
 2.2.5 Montant du bon de garde
 Art. 51
@@ -1097,13 +1564,22 @@ ont une obligation d’entretien ainsi que
 b
 les enfants majeurs des personnes détenant l’autorité parentale dès lors
 que la déduction au sens de l’article 40, alinéas 3 et 4 de la loi du
-21 mai 2000 sur les impôts (LI)1) leur est applicable.
+21 mai 2000 sur les impôts (LI)7) leur est applicable.
 2
 Lorsque les enfants vivent chez des parents nourriciers, la situation de ces
 derniers fait foi.
+3
+
 Lorsque les parents nourriciers reçoivent une indemnité, les enfants qui leur
 sont confiés ne comptent pas comme membres de la famille.
-3
+
+7)
+
+RSB 661.11
+
+29
+
+860.22
 
 Art. 53
 Revenu déterminant et revenu imputable
@@ -1122,32 +1598,22 @@ fiscalement.
 3
 Le revenu des personnes requérantes comprend
 a
-b
-c
-d
-1)
-
 le salaire net,
-le revenu de remplacement imposable,
+b * le revenu de remplacement imposable; dans le cas des indépendantes et
+indépendants, celui-ci est imputé au bénéfice commercial de l’exercice
+considéré, dans la mesure où il concerne l’activité indépendante,
+c
 les contributions d’entretien reçues pour autant qu’elles soient imposables
 conformément à la législation cantonale sur les impôts,
+d
 les revenus bruts de la fortune mobilière et de la fortune immobilière,
-RSB 661.11
-
-21
-
-860.22
-
 e
-
 le bénéfice commercial imposable figurant dans la déclaration d’impôt
 (moyenne des trois dernières années),
-cinq pour cent de la fortune nette et
-les autres revenus imposables.
-
 f
+cinq pour cent de la fortune nette et
 g
-
+les autres revenus imposables.
 Art. 54
 Déduction liée à la taille de la famille
 1
@@ -1168,15 +1634,20 @@ famille selon l’article 52.
 
 Si les personnes détenant l’autorité parentale ne présentent pas une demande en commun et qu’un ou plusieurs enfants vivent dans deux ménages
 en alternance, seule la moitié du montant forfaitaire est déduite pour ces enfants.
+
+860.22
+
+30
+
 Art. 55
 Subvention mensuelle
 1
 La subvention mensuelle est calculée de manière linéaire en fonction du revenu déterminant au sens des articles 53 et 54, de la subvention maximale et du
 taux de prise en charge subventionné; les formules figurent à l’annexe 1.
-Pour un taux de prise en charge de 100 pour cent, une subvention mensuelle
-est accordée, équivalant à
 2
 
+Pour un taux de prise en charge de 100 pour cent, une subvention mensuelle
+est accordée, équivalant à
 a
 b
 
@@ -1191,20 +1662,14 @@ Subvention maximale
 La subvention maximale suivante est accordée en faveur des enfants de
 moins de douze mois:
 a
-b
 
 150 francs pour 20 pour cent de prise en charge hebdomadaire en
 crèche,
+b
 12,75 francs par heure de prise en charge chez des parents de jour.
-
-860.22
-
-22
-
+2
 La subvention maximale suivante est accordée en faveur des enfants de
 douze mois ou plus avant leur entrée à l’école enfantine:
-2
-
 a
 
 100 francs pour 20 pour cent de prise en charge hebdomadaire en
@@ -1226,6 +1691,11 @@ Art. 57
 Situation financière à la base du calcul
 1
 Le revenu imputable au sens de l’article 53 est déterminé sur la base de la situation financière durant l’année civile ayant précédé la nouvelle période de validité visée à l’article 62, alinéa 3.
+
+31
+
+860.22
+
 2
 
 Si, compte tenu de l’alinéa 1, le revenu déterminant se monte à moins de
@@ -1250,20 +1720,14 @@ bon, la commune de domicile déduit la différence du montant du bon de garde.
 Art. 59
 Forfait pour frais d’accueil ou d’encouragement extraordinaires
 1
-Le forfait visant à subventionner les frais supplémentaires engendrés par l'ac cueil ou l’encouragement extraordinaires visés à l’article 36, alinéa 2 s’élève à
+Le forfait visant à subventionner les frais supplémentaires engendrés par l'accueil ou l’encouragement extraordinaires visés à l’article 36, alinéa 2 s’élève à
 a
+b
 
 50 francs pour 20 pour cent de prise en charge hebdomadaire en crèche,
-
-23
-b
-2
-
-860.22
-
 4,25 francs par heure de prise en charge chez des parents de jour.
+2
 Le versement du forfait présuppose que le droit à un bon de garde est établi.
-
 3
 
 Le forfait est versé dès lors que les frais d’accueil ou d’encouragement extraordinaires sont facturés par le fournisseur de prestations et que le besoin est
@@ -1275,12 +1739,22 @@ Demande
 1
 En principe, les personnes détenant l’autorité parentale déposent en commun
 une demande d’octroi de bons de garde auprès de leur commune de domicile.
-Une requête peut être déposée par une seule personne sous réserve des dispositions de l’article 61, alinéa 2, lettre b en cas de garde exclusive ou alternée.
 2
 
+Une requête peut être déposée par une seule personne sous réserve des dispositions de l’article 61, alinéa 2, lettre b en cas de garde exclusive ou alternée.
 3
 
 L’OIAS met à disposition une application en ligne facilitant le dépôt de la demande.
+
+860.22
+
+32
+
+4
+
+Les personnes détenant l’autorité parentale sont autorisées à déposer leur
+demande en format papier, auquel cas les communes sont tenues de saisir les
+données dans l’application en ligne visée à l’alinéa 3. *
 Art. 61
 Dispositions complémentaires
 1
@@ -1306,11 +1780,6 @@ d’éventuels droits à des contributions d’entretien.
 3
 Il n’est pas possible de déposer une demande en commun conformément à
 l’alinéa 2, lettre b si l’une des deux personnes détenant l’autorité parentale entretient une relation au sens de l’alinéa 1.
-
-860.22
-
-24
-
 Art. 62
 Décision
 1
@@ -1322,9 +1791,9 @@ Les décisions favorables peuvent être communiquées sous une autre forme;
 sur demande, une décision formelle doit pouvoir être rendue.
 3
 
-Le bon de garde est établi
-
 a
+
+Le bon de garde est établi
 
 pour une durée déterminée et au maximum pour la durée de la période de
 validité, qui s’étend du 1er août au 31 juillet;
@@ -1332,6 +1801,11 @@ b
 pour le mois suivant le dépôt d’une demande complète et à partir du début de la prise en charge ou plus tôt à titre exceptionnel, dans des cas dûment justifiés.
 4
 La DSSI peut régler les détails par voie d’ordonnance de Direction.
+
+33
+
+860.22
+
 Art. 63
 Obligation de collaborer
 1
@@ -1365,15 +1839,7 @@ Traitement des données
 1
 La commune de domicile peut vérifier les informations fournies par les personnes détenant l’autorité parentale auprès des autorités fiscales et par l’intermédiaire de la plate-forme des systèmes des registres communaux (GERES)
 en accédant aux données requises selon l’ordonnance du 20 janvier 2021 sur
-la plate-forme des systèmes des registres communaux (O GERES) 1).
-
-1)
-
-RSB 152.051
-
-25
-
-860.22
+la plate-forme des systèmes des registres communaux (O GERES)8).
 
 2.2.7 Adaptation du bon de garde
 Art. 65
@@ -1388,10 +1854,19 @@ de garde et le montant de ce dernier sous réserve des dispositions des alinéas
 L’augmentation du taux d’activité effectif doit être annoncée uniquement en
 cas de demande d’augmentation du taux de prise en charge subventionné au
 sens de l’article 46.
+3
+
 Les fournisseurs de prestations communiquent à la commune de domicile le
 taux de prise en charge convenu pour chaque mois au sens des articles 47 ss
 et les frais de prise en charge facturés.
-3
+
+8)
+
+RSB 152.051
+
+860.22
+
+34
 
 Art. 66
 Conditions
@@ -1402,13 +1877,6 @@ b
 c
 d
 e
-f
-g
-h
-i
-k
-
-1)
 
 si le taux de prise en charge admissible change;
 si le taux de prise en charge subventionné change;
@@ -1416,28 +1884,25 @@ si les frais de prise en charge changent;
 si la taille de la famille change;
 si les personnes détenant l’autorité parentale changent de fournisseur de
 prestations ou se séparent de l’un d’eux;
+f
 si un contrat avec un fournisseur de prestations supplémentaire est
 conclu;
+g
 si l’enfant nécessite un accueil ou un encouragement extraordinaires au
 sens de l’article 36, alinéa 2;
+h
 si la demande est rectifiée sur la base de faits non disponibles au moment
 de sa remise ou inconnus de la commune de domicile, en particulier
 compte tenu de l’article 64;
-si des prestations d’aide matérielle sont perçues conformément aux prescriptions de la loi du 11 juin 2001 sur l’aide sociale (LASoc)1);
+i
+si des prestations d’aide matérielle sont perçues conformément aux prescriptions de la loi du 11 juin 2001 sur l’aide sociale (LASoc)9);
+k
 si le revenu imputable des personnes détenant l’autorité parentale percevant un revenu déterminant inférieur à 80'000 francs baisse d’au moins
 20 pour cent durant l’année civile en cours par rapport au revenu imputable retenu pour la période de validité du bon.
-
-RSB 860.1
-
-860.22
-
-26
-
+2
 En cas de taux d’activité irrégulier, le taux de prise en charge admissible est
 adapté uniquement si le taux d’activité moyen au cours des six derniers mois
 s’écarte de plus de dix pour cent de celui déclaré dans la demande.
-2
-
 3
 
 En cas de diminution minime du bon accordé jusque-là, il est possible de renoncer à une adaptation.
@@ -1447,25 +1912,33 @@ Exécution de l’adaptation : généralités
 Si l’adaptation donne lieu à une augmentation du bon, elle prend en principe
 effet le mois suivant la remise de l’ensemble des justificatifs requis; le bon peut
 être adapté plus tôt dans des cas exceptionnels.
-Si l’adaptation donne lieu à une diminution du bon, elle prend effet le mois
-suivant la survenance du motif.
 2
 
+Si l’adaptation donne lieu à une diminution du bon, elle prend effet le mois
+suivant la survenance du motif.
 Art. 68
 Exécution de l’adaptation : cas particuliers
 1
 Les adaptations découlant de l’article 66, alinéa 1, lettre h prennent effet pour
 l’ensemble de la période de validité du bon ou pour la période concernée.
+9)
+
+RSB 860.1
+
+35
+
+860.22
+
 2
 
 Les adaptations découlant de l’article 66, alinéa 1, lettre b, pour autant que le
 changement n’excède pas le cadre du taux de prise en charge admissible, et
 celles découlant de l’article 66, alinéa 1, lettre c prennent effet au moment où le
 bon est adapté.
-Les changements visés à l’alinéa 2 doivent généralement être regroupés; ils
-doivent être exécutés au plus tard à la fin de la période de validité du bon.
 3
 
+Les changements visés à l’alinéa 2 doivent généralement être regroupés; ils
+doivent être exécutés au plus tard à la fin de la période de validité du bon.
 Art. 69
 Annulation du bon de garde
 1
@@ -1483,17 +1956,12 @@ La commune de domicile verse aux fournisseurs de prestations le montant
 des bons accordés, déduction faite d’une éventuelle contribution minimale au
 sens de l’article 58, alinéa 1 pour le mois en cours, jusqu’au dernier jour de ce
 mois au plus tard.
-
-27
-
-860.22
+2
 
 Les fournisseurs de prestations facturent aux personnes détenant l’autorité
 parentale le solde des frais de prise en charge après déduction du montant
 versé par la commune de domicile; ils indiquent le montant du bon reçu de la
 part de la commune de domicile.
-2
-
 Art. 71
 Interruption du versement
 1
@@ -1501,11 +1969,16 @@ Si l’enfant pris en charge est absent pour une durée de 30 jours civils cons�
 2
 
 Une absence de l’enfant pour cause de maladie ou d’accident ou pour toute
-autre raison non fautive et passagère ne justifie pas une interruption du verse ment.
+autre raison non fautive et passagère ne justifie pas une interruption du versement.
+3
+
 Les jours civils durant lesquels l’enfant ne peut pas être pris en charge pour
 des raisons incombant au fournisseur de prestations ne sont pas comptabilisés
 comme des absences au sens de l’alinéa 1.
-3
+
+860.22
+
+36
 
 Art. 72
 Communication des absences
@@ -1527,10 +2000,6 @@ Dispositions complémentaires
 L’OIAS peut édicter des dispositions en matière de comptabilité et de facturation en ce qui concerne le montant des bons versé par la commune de domicile
 aux fournisseurs de prestations admis dans le système.
 
-860.22
-
-28
-
 2.2.9 Dépenses admises à la compensation des charges
 Art. 75
 1
@@ -1541,9 +2010,19 @@ les communes pour les bons de garde émis en vertu du droit cantonal, déduction
 Aucune franchise n’est prévue pour les dépenses encourues pour les bons de
 garde émis en faveur des personnes visées à l’article 2, alinéa 1 de la loi du
 3 décembre 2019 sur l’aide sociale dans le domaine de l’asile et des réfugiés
-(LAAR)1) et à l’article 6 de la loi du 9 décembre 2019 portant introduction de la
+(LAAR)10) et à l’article 6 de la loi du 9 décembre 2019 portant introduction de la
 loi fédérale sur l’asile et de la loi fédérale sur les étrangers et l’intégration
-(Li LFAE)2).
+(Li LFAE)11).
+
+10)
+11)
+
+RSB 861.1
+RSB 122.20
+
+37
+
+860.22
 
 3 Animation de jeunesse
 3.1 Généralités
@@ -1572,21 +2051,14 @@ Groupe cible
 L’animation de jeunesse est destinée en premier lieu à tous les enfants et
 adolescents de six à 20 ans, à des groupes non institutionnalisés d’enfants et
 d’adolescents ainsi qu’à leur entourage.
-Les prestations proposées par les communes s’adressent en principe à tous
-les enfants et adolescents de six à 20 ans visés à l’alinéa 1.
 2
 
+Les prestations proposées par les communes s’adressent en principe à tous
+les enfants et adolescents de six à 20 ans visés à l’alinéa 1.
 Art. 78
 Prestations du canton
 1
 L’OIAS met en place les prestations qui sont proposées à l’échelle cantonale.
-1)
-2)
-
-RSB 861.1
-RSB 122.20
-
-29
 2
 
 a
@@ -1594,8 +2066,6 @@ b
 c
 d
 e
-
-860.22
 
 Il peut mettre en place des prestations visant en particulier
 le travail en réseau et la collaboration des fournisseurs de prestations ainsi que des personnes actives dans l’animation de jeunesse,
@@ -1613,9 +2083,15 @@ l’échelle d’une ou de plusieurs communes.
 2
 
 Les prestations sont fournies directement par les communes ou par des fournisseurs avec lesquels ces dernières concluent des contrats de prestations.
+
+860.22
+
+38
+
+3
+
 L’autorisation visée à l’article 2 est en général établie pour une durée de
 quatre ans.
-3
 
 3.2 Exigences concernant les prestations des communes
 Art. 80
@@ -1625,9 +2101,9 @@ Les fournisseurs de prestations disposent du programme d’exploitation requis
 pour garantir une offre professionnelle.
 2
 
-a
-
 Ils y déterminent en particulier
+
+a
 
 les objectifs de rang supérieur auxquels les prestations des différents domaines doivent satisfaire;
 b
@@ -1642,11 +2118,6 @@ f
 la manière d’assurer une participation des enfants et des adolescents selon leur âge.
 3
 Les prestations doivent respecter la neutralité confessionnelle et politique.
-
-860.22
-
-30
-
 Art. 81
 Autorisations et bassin de population
 1
@@ -1657,11 +2128,11 @@ enfants et adolescents jusqu’à l’âge de 20 ans.
 
 Un bassin de population est caractérisé par des prestations pilotées, conçues
 et fournies de manière uniforme pour l’ensemble de la région.
+3
+
 Dans des cas dûment motivés, en particulier dans les régions proches des
 frontières du canton, l’OIAS peut établir des autorisations pour des communes
 ou des bassins de population ne remplissant pas les exigences requises.
-3
-
 Art. 82
 Domaines de prestations
 1
@@ -1673,7 +2144,13 @@ c
 animation et accompagnement,
 information et conseil,
 promotion et sensibilisation.
+
+39
+
+860.22
+
 2
+
 Les communes ou les bassins de population regroupant plusieurs communes
 proposent des prestations relevant de tous les domaines.
 Art. 83
@@ -1691,11 +2168,6 @@ Domaine de prestations : promotion et sensibilisation
 Le domaine de prestations Promotion et sensibilisation concerne en premier
 lieu les institutions, les autorités et les collectivités publiques, et vise à promouvoir un environnement et des structures adaptés aux besoins et aux intérêts
 des enfants et des adolescents.
-
-31
-
-860.22
-
 Art. 86
 Personnel
 1
@@ -1723,6 +2195,10 @@ la formation, à la recherche et à l’innovation (SEFRI);
 toute autre personne pour autant qu’elle dispose d’une expérience professionnelle pertinente et qu’elle ait acquis les compétences professionnelles
 et méthodiques requises en participant à des mesures de formation continue ou de perfectionnement.
 
+860.22
+
+40
+
 Art. 87
 Collaboration
 1
@@ -1730,7 +2206,7 @@ Les structures d’animation de jeunesse collaborent avec les institutions et au
 Art. 88
 Sites et locaux
 1
-Les sites et les locaux où sont proposées les prestations d’animation de jeu nesse doivent être adaptés aux besoins des enfants et des adolescents.
+Les sites et les locaux où sont proposées les prestations d’animation de jeunesse doivent être adaptés aux besoins des enfants et des adolescents.
 Art. 89
 Surveillance et rapport
 1
@@ -1738,20 +2214,16 @@ Les communes désignent pour les prestations qu’elles mettent en place une
 autorité chargée d’assurer la surveillance des fournisseurs de prestations.
 2
 
-a
-b
-
 L’autorité désignée par les communes
+
+a
+
 s’assure que les services spécialisés ou les fournisseurs de prestations
 respectent les dispositions cantonales en matière d’exécution de prestations et de décompte des frais;
+b
 contrôle les prestations et les résultats de manière appropriée et demande les justificatifs requis.
-
-860.22
-
-32
-
-Elle peut confier l’exercice de la surveillance à des personnes ou à des services spécialisés indépendants.
 3
+Elle peut confier l’exercice de la surveillance à des personnes ou à des services spécialisés indépendants.
 
 3.3 Dépenses des communes admises à la compensation des charges
 Art. 90
@@ -1764,22 +2236,27 @@ compensation des charges.
 
 Sont considérées comme imputables les subventions allouées pour les
 charges nettes des fournisseurs de prestations, à condition qu’elles ne dépassent pas le montant maximal au sens de l’alinéa 1.
+3
+
 Les charges nettes englobent les frais de personnel et de matériel occasionnés par les prestations fournies, déduction faite des recettes, à l’exception des
 donations volontaires de tiers à affectation déterminée et des cotisations de
 membres versées aux fournisseurs de prestations.
-3
-
 4
 
 Si les frais de personnel représentent moins de 70 pour cent du montant
 maximal des dépenses pouvant être portées à la compensation des charges, le
 montant imputable est réduit de manière que les frais de personnel équivalent
 à 70 pour cent des dépenses imputables.
+
+41
+
+860.22
+
 Art. 91
 Montant maximal des dépenses imputables
 1
 Les dépenses imputables maximales se composent
-a * d’un montant de base de 81,86 francs multiplié par le nombre d’enfants et
+a * d’un montant de base de 84,07 francs multiplié par le nombre d’enfants et
 d’adolescents jusqu’à l’âge de 20 ans appartenant au bassin de population considéré et
 b
 d’un montant supplémentaire calculé en fonction de l’indice de charges
@@ -1796,14 +2273,9 @@ Bases de calcul
 La DSSI peut adapter le montant de base selon l’article 91, alinéa 1, lettre a
 avec effet au début d’une année à hauteur de l’augmentation des traitements
 arrêtée par le Conseil-exécutif pour le personnel cantonal.
-
-33
-
-860.22
-
-Le nombre d’enfants et d’adolescents jusqu’à l’âge de 20 ans fixé dans la décision d’admission à la compensation des charges ainsi que le montant supplémentaire par commune sont valables pour toute la période d’autorisation.
 2
 
+Le nombre d’enfants et d’adolescents jusqu’à l’âge de 20 ans fixé dans la décision d’admission à la compensation des charges ainsi que le montant supplémentaire par commune sont valables pour toute la période d’autorisation.
 Art. 93
 Délai
 1
@@ -1820,10 +2292,13 @@ Principe
 1
 L’OIAS met en place des prestations adaptées de développement de la petite
 enfance.
+
+860.22
 Art. 95
 1
 L’OIAS
 
+42
 Programmes de visite à domicile
 
 a
@@ -1841,10 +2316,6 @@ mandater des tiers disposant d’un contrat de prestations conformément à
 l’alinéa 1 pour mener des programmes de visite à domicile sur leur territoire;
 mener des programmes de visite à domicile dans le cadre d’un contrat de
 prestations conformément à l’alinéa 1.
-
-860.22
-
-34
 
 5 Conseil et information à l'intention des enfants et adolescents en
 situation de handicap ou faisant face à des conditions
@@ -1865,8 +2336,13 @@ Groupe cible et subsidiarité
 1
 Les prestations de conseil et d’information s’adressent aux enfants et aux
 adolescents en situation de handicap jusqu’à l’âge de 18 ans et à leurs familles.
-Ces prestations sont subsidiaires à celles de l’école obligatoire, de la Confédération ou d’autres unités d’imputation.
 2
+
+Ces prestations sont subsidiaires à celles de l’école obligatoire, de la Confédération ou d’autres unités d’imputation.
+
+43
+
+860.22
 
 6 Mesures pédago-thérapeutiques
 6.1 Généralités
@@ -1893,15 +2369,9 @@ Groupes cibles
 Les mesures pédago-thérapeutiques sont en principe accordées en cas de
 besoin
 a
-
-aux enfants avant l’entrée à l’école enfantine,
-
-35
-
-860.22
-
 b
 
+aux enfants avant l’entrée à l’école enfantine,
 aux adolescents ne fréquentant plus l’école obligatoire et jusqu’à l’âge de
 20 ans.
 2
@@ -1917,12 +2387,18 @@ Conditions
 1
 Un besoin est reconnu
 a
+b
 
 aux enfants n’ayant pas encore commencé l’école enfantine et dont le développement est limité ou menacé ou qui ne pourront pas suivre l’enseignement dispensé à l’école obligatoire sans soutien spécifique;
-b
 aux adolescents sortis de l’école obligatoire qui, pour réussir leur formation scolaire postobligatoire ou s’insérer dans la vie professionnelle, nécessitent un soutien logopédique, une thérapie psychomotrice ou des
 cours de langue parlée complétée ou de langue des signes.
+
+860.22
+
+44
+
 2
+
 Pour les jeunes ayant dépassé l’âge de l’école obligatoire, un lien matériel et
 temporel étroit avec la mesure pédago-thérapeutique exécutée durant la scolarité obligatoire est en principe requis.
 3
@@ -1933,19 +2409,14 @@ Art. 101
 Exigences relatives aux fournisseurs de prestations
 1
 Les personnes fournissant les prestations doivent disposer de la formation requise reconnue par la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) ou d’une formation équivalente.
-L’exécution des mesures pédago-thérapeutiques est régie par les directives
-de qualité des associations professionnelles correspondantes.
 2
 
+L’exécution des mesures pédago-thérapeutiques est régie par les directives
+de qualité des associations professionnelles correspondantes.
 3
 
 La DSSI peut édicter par voie d’ordonnance de Direction des prescriptions
 supplémentaires concernant la qualité et les exigences.
-
-860.22
-
-36
-
 Art. 102
 Etendue du droit aux mesures
 1
@@ -1976,32 +2447,30 @@ Compétence
 1
 L’OIAS est compétent pour mettre en place les mesures pédago-thérapeutiques et rendre les décisions, sauf si la DSSI a délégué ces tâches à une autre
 autorité ou à un autre service appropriés.
+
+45
+
+860.22
+
 Art. 105
 Relations intercantonales
 1
 La prise en charge des frais des mesures pédago-thérapeutiques pour les enfants et adolescents scolarisés dans une institution située dans un autre canton
 est régie par la Convention intercantonale du 20 septembre 2002 relative aux
-institutions sociales (CIIS)1).
-Si l’autre canton n’a pas adhéré à la CIIS, le financement est assuré sur la
-base d’un accord bilatéral.
+institutions sociales (CIIS)12).
 2
 
+Si l’autre canton n’a pas adhéré à la CIIS, le financement est assuré sur la
+base d’un accord bilatéral.
 Art. 106
 
 Garantie de participation aux frais dans les relations intercantonales
 1
 La garantie de participation aux frais de l’institution de l’autre canton prévue
 par la CIIS ou par voie d’accord bilatéral est octroyée par l’OIAS.
-1)
-
-RSB 862.71-1
-
-37
-
-860.22
+2
 
 Elle requiert que le service compétent ait reconnu le droit aux mesures pédago-thérapeutiques au sens de la présente ordonnance.
-2
 
 6.2 Détails des mesures
 Art. 107
@@ -2011,10 +2480,10 @@ Présentent des besoins en éducation précoce spécialisée au sens de la prés
 2
 
 Les frais des traitements portant sur une longue période et le coût des interventions de plus courte durée et d’accès facile peuvent être pris en charge.
-Le traitement est dispensé en principe dans le contexte familial de l’enfant et
-dans un cadre privé; il peut aussi avoir lieu en groupe dans des cas justifiés.
 3
 
+Le traitement est dispensé en principe dans le contexte familial de l’enfant et
+dans un cadre privé; il peut aussi avoir lieu en groupe dans des cas justifiés.
 Art. 108
 Logopédie
 1
@@ -2027,19 +2496,29 @@ d
 e
 f
 
+12)
+
 du langage oral ou écrit,
 de la parole,
 de la communication,
 de la fluence verbale,
 de la voix ou
 de la déglutition.
+
+RSB 862.71-1
+
+860.22
+
+46
+
 2
+
 Présentent également des besoins les enfants et adolescents souffrant
 concomitamment de divers troubles visés à l’alinéa 1 à un degré léger ou
 moyen.
-L’existence d’un besoin est déterminée par les procédures de diagnostic actuelles, en tenant en particulier compte
 3
 
+L’existence d’un besoin est déterminée par les procédures de diagnostic actuelles, en tenant en particulier compte
 a
 b
 c
@@ -2055,19 +2534,13 @@ Psychomotricité
 1
 Présentent des besoins en psychomotricité au sens de la présente ordonnance les enfants et adolescents souffrant d’un trouble grave
 a
-
-de la perception,
-
-860.22
-
-38
-
 b
 c
 d
 e
 f
 
+de la perception,
 des sentiments,
 de la pensée,
 du mouvement,
@@ -2099,6 +2572,10 @@ Le soutien à l’apprentissage d’une forme de communication en cas de handica
 des signes et en alphabet de Lorm pour les enfants et adolescents ainsi que
 pour leurs proches.
 
+47
+
+860.22
+
 6.3 Financement
 Art. 111
 Principe
@@ -2115,20 +2592,16 @@ Art. 112
 Convention tarifaire
 1
 La DSSI définit avec les associations professionnelles des thérapeutes les tarifs relatifs aux indemnités dues pour les mesures pédago-thérapeutiques.
+2
+
 Il est possible de fixer des tarifs à l’heure, à la prestation ou au forfait, en
 veillant à ce qu’ils respectent les principes économiques, soient applicables de
 manière efficace et structurés selon des critères objectifs.
-2
-
-39
-
-860.22
+3
 
 Faute d’accord entre les parties, la convention tarifaire en vigueur continue de
 s’appliquer jusqu’à ce que le Conseil-exécutif ait fixé les tarifs par voie d’arrêté
 sur proposition de la DSSI et après avoir entendu les associations professionnelles.
-3
-
 Art. 113
 Personnes non membres d’une association professionnelle
 1
@@ -2147,6 +2620,11 @@ Principe
 1
 Sur demande, le service compétent octroie des subventions en faveur des
 enfants pour les frais de transport découlant des mesures pédago-thérapeutiques approuvées en vertu de la présente ordonnance.
+
+860.22
+
+48
+
 2
 
 Il subventionne les frais de transport des adolescents ne fréquentant plus
@@ -2167,11 +2645,6 @@ transports publics pour un trajet direct.
 2
 
 Des subventions sont accordées lorsque des transports assurés par des entreprises privées ou des particuliers sont nécessaires.
-
-860.22
-
-40
-
 Art. 117
 Autres frais de transport
 1
@@ -2200,25 +2673,22 @@ Distance
 1
 Sont remboursés au plus les frais de transport jusqu’au lieu approprié où les
 prestations sont fournies le plus proche.
+
+49
+
+860.22
+
 Art. 120
 Calcul des frais de transport
 1
 L’indemnisation des transports effectués par des moyens de déplacement privés est en principe calculée sur la base de tarifs au kilomètre.
-La DSSI peut régler les détails, et notamment les tarifs au kilomètre, par voie
-d’ordonnance de Direction.
 2
 
+La DSSI peut régler les détails, et notamment les tarifs au kilomètre, par voie
+d’ordonnance de Direction.
 3
 
-Les tarifs au kilomètre applicables aux transports effectués par des particuliers ne doivent pas dépasser le montant arrêté par le Conseil-exécutif conformément à l’article 113, alinéa 2 de l’ordonnance du 18 mai 2005 sur le personnel (OPers)1) pour les déplacements de service effectués avec un véhicule automobile privé.
-
-1)
-
-RSB 153.011.1
-
-41
-
-860.22
+Les tarifs au kilomètre applicables aux transports effectués par des particuliers ne doivent pas dépasser le montant arrêté par le Conseil-exécutif conformément à l’article 113, alinéa 2 de l’ordonnance du 18 mai 2005 sur le personnel (OPers)13) pour les déplacements de service effectués avec un véhicule automobile privé.
 
 6.5 Procédure
 Art. 121
@@ -2233,19 +2703,20 @@ Art. 122
 Evaluation
 1
 La demande doit en principe être assortie d’un rapport d’un organe d’évaluation approprié.
-Le service compétent veille à l’indépendance de l’organe d’évaluation des besoins par rapport à celui fournissant les prestations.
 2
 
+Le service compétent veille à l’indépendance de l’organe d’évaluation des besoins par rapport à celui fournissant les prestations.
 3
 
 Les rapports des médecins, des thérapeutes, des services spécialisés et des
 autres professionnels consultés doivent être joints à la demande, dans la mesure où ils sont en lien avec cette dernière.
 4
 
+La DSSI peut définir par voie d’ordonnance de Direction
+
 a
 b
 
-La DSSI peut définir par voie d’ordonnance de Direction
 les critères à remplir par l’organe d’évaluation,
 le cadre de l'évaluation ainsi que les instruments d’évaluation.
 
@@ -2253,6 +2724,15 @@ Art. 123
 Décision
 1
 Le service compétent rend et notifie ses décisions en principe par voie de décision formelle.
+
+13)
+
+RSB 153.011.1
+
+860.22
+
+50
+
 2
 
 Les décisions favorables peuvent être communiquées sous une autre forme;
@@ -2269,14 +2749,9 @@ Surveillance
 1
 Les crèches disposant d’une autorisation selon l’ancien droit sont soumises à
 la surveillance de l’OIAS à compter de l’entrée en vigueur de la présente ordonnance.
-
-860.22
-
-42
-
-L’OIAS effectue une visite de surveillance dans un délai de 24 mois à compter de l’entrée en vigueur de la présente ordonnance.
 2
 
+L’OIAS effectue une visite de surveillance dans un délai de 24 mois à compter de l’entrée en vigueur de la présente ordonnance.
 Art. 126
 Autorisation
 1
@@ -2286,15 +2761,20 @@ précédente ne lui ait pas été retirée.
 
 La procédure de retrait d’une autorisation accordée selon l’ancien droit pour
 une durée indéterminée est régie par l’article 27.
-L’octroi d’une autorisation selon le nouveau droit est exempté d'émolument
-pour les crèches en activité avant l’entrée en vigueur de la présente ordonnance.
 3
 
+L’octroi d’une autorisation selon le nouveau droit est exempté d'émolument
+pour les crèches en activité avant l’entrée en vigueur de la présente ordonnance.
 Art. 127
 Obligation de s’annoncer pour les parents de jour
 1
 Pendant la période transitoire de deux ans visée à l’article 139, alinéa 1 LPASoc, l’autorité au sens de l’article 12, alinéa 1 OPE est l’autorité de protection
 de l’enfant et de l’adulte.
+
+51
+
+860.22
+
 Art. 128
 
 Garderies avec approche sociopédagogique pour les enfants
@@ -2303,7 +2783,7 @@ d’âge scolaire
 Les communes qui étaient jusque-là habilitées à porter à la compensation des
 charges les dépenses encourues pour les garderies proposant une prise en
 charge axée sur une approche sociopédagogique à des enfants d’âge scolaire
-à partir de la première année d’école peuvent continuer à imputer ces dépenses jusqu’à la fin de l’année scolaire durant laquelle entre en vigueur la lé gislation sur les prestations particulières d’encouragement et de protection destinées aux enfants, moyennant l’autorisation de l’OIAS.
+à partir de la première année d’école peuvent continuer à imputer ces dépenses jusqu’à la fin de l’année scolaire durant laquelle entre en vigueur la législation sur les prestations particulières d’encouragement et de protection destinées aux enfants, moyennant l’autorisation de l’OIAS.
 Art. 129
 Admissions
 1
@@ -2317,15 +2797,10 @@ Bons de garde
 1
 Les bons de garde accordés selon l’ancien droit restent valables jusqu’au 31
 juillet 2022 au plus tard.
-
-43
-
-860.22
+2
 
 Les demandes de bons de garde portant sur les mois de janvier à juillet 2022
 sont examinées selon l'ancien droit.
-2
-
 Art. 131
 Exigences relatives au personnel des crèches
 1
@@ -2342,29 +2817,26 @@ charges peuvent être remises à l’OIAS d’ici le 30 juin 2022 en dérogation
 
 Les prestations d’animation de jeunesse doivent répondre aux exigences de
 la présente ordonnance à partir du 1er janvier 2023 au plus tard.
-Les autorisations en vigueur restent valables jusqu’à l’établissement de nouvelles autorisations conformément à la présente ordonnance, mais au plus tard
-jusqu’au 31 décembre 2022.
+
+860.22
+
+52
+
 3
 
+Les autorisations en vigueur restent valables jusqu’à l’établissement de nouvelles autorisations conformément à la présente ordonnance, mais au plus tard
+jusqu’au 31 décembre 2022.
 Art. 133
 Mesures pédago-thérapeutiques
 1
 Les décisions de mesures pédago-thérapeutiques, de soutien pédagogique
 spécialisé et de frais de transport rendues en vertu de l’ordonnance du 8 mai
 2013 sur les mesures de pédagogie spécialisée (ordonnance sur la pédagogie
-spécialisée, OPSpéc)1) sont valables jusqu’au 31 juillet 2022 au plus tard.
+spécialisée, OPSpéc)14) sont valables jusqu’au 31 juillet 2022 au plus tard.
 2
 
 Les compétences ainsi que les modalités d’exécution et de financement sont
 régies par le nouveau droit à compter de l’entrée en vigueur de la présente ordonnance.
-
-1)
-
-RSB 432.281
-
-860.22
-
-44
 
 8 Dispositions finales
 Art. 134
@@ -2376,10 +2848,10 @@ b
 c
 
 ordonnance du 30 juin 2021 sur l’organisation et les tâches de la Direction
-de la santé, des affaires sociales et de l’intégration (ordonnance d’organisation DSSI, OO DSSI)2),
+de la santé, des affaires sociales et de l’intégration (ordonnance d’organisation DSSI, OO DSSI)15),
 ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (ordonnance sur les émoluments; OEmo) 3),
-ordonnance du 28 mai 2008 sur les écoles à journée continue (OEC) 4).
+cantonale (ordonnance sur les émoluments; OEmo)16),
+ordonnance du 28 mai 2008 sur les écoles à journée continue (OEC)17).
 
 Art. 135
 Abrogation d’actes législatifs
@@ -2388,34 +2860,94 @@ Les actes législatifs suivants sont abrogés:
 a
 b
 
-ordonnance du 8 mai 2013 sur les mesures de pédagogie spécialisée (ordonnance sur la pédagogie spécialisée, OPSpéc) 5),
+ordonnance du 8 mai 2013 sur les mesures de pédagogie spécialisée (ordonnance sur la pédagogie spécialisée, OPSpéc)18),
 ordonnance du 2 novembre 2011 sur les prestations d’insertion sociale
-(OPIS)6).
+(OPIS)19).
 
 Art. 136
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2022.
+14)
 
-Berne, le 24 novembre 2021
-
-2)
-3)
-4)
-5)
-6)
-
+RSB 432.281
 RSB 152.221.121
 RSB 154.21
+17)
 RSB 432.211.2
+18)
 RSB 432.281
+19)
 RSB 860.113
+15)
+16)
+
+53
+
+860.22
+
+T1 Dispositions transitoires de la modification du 15.11.2023 *
+Art. T1-1 * Organisations d’accueil familial de jour existantes
+1
+Les organisations d’accueil familial de jour en mesure de démontrer qu’elles
+ont commencé leur activité avant le 1er janvier 2024 doivent
+a
+
+disposer d’une autorisation au sens de l’article 108, alinéa 1 LPASoc d’ici
+le 31 décembre 2025 au plus tard;
+b
+avoir déposé leur demande d'autorisation jusqu’au 30 juin 2025 au plus
+tard.
+2
+Les organisations d’accueil familial de jour sises dans la commune municipale
+de Moutier et en mesure de démontrer qu’elles ont commencé leur activité
+avant le 1er janvier 2024 n’ont pas besoin d’une autorisation au sens de l’article
+108, alinéa 1 LPASoc et ne sont pas tenues d’en faire la demande.
+3
+
+Lorsqu’une demande d’autorisation relève du champ d’application de l’alinéa
+1, les personnes requérantes doivent remettre, en dérogation à l’article 27m,
+alinéa 2,
+a
+
+les derniers comptes annuels et le budget de l’exercice en cours, au lieu
+du bilan d'ouverture, du budget et du plan financier, et
+b
+la liste actuelle des personnes engagées en qualité d’accueillantes et accueillants en milieu familial (noms et adresses) et les données d’identité
+de toutes les personnes impliquées dans la prise en charge des enfants
+dans leur ménage.
+4
+Si des irrégularités sont constatées durant la période transitoire visée à l’alinéa 1, lettre a avant l’octroi de l’autorisation ou au sens de l’alinéa 2, l’article 27
+est applicable par analogie.
+Art. T1-2 * Application en ligne pour la procédure d’octroi des autorisations
+aux organisations d’accueil familial de jour
+1
+Si l’application en ligne visée à l’article 27m n’est pas encore disponible à
+l’entrée en vigueur de la présente modification, les demandes doivent être déposées selon les prescriptions de l’OIAS.
+
+860.22
+
+54
+
+Art. T1-3 * Collaboratrices et collaborateurs en poste jusque-là
+1
+Les collaboratrices et collaborateurs de l’organisation d’accueil familial de jour
+qui étaient engagés jusqu’au 31 décembre 2023 et y exerçaient des tâches de
+surveillance ou assuraient le conseil et l’accompagnement spécialisés d'accueillantes et d’accueillants en milieu familial sans avoir préalablement suivi
+une formation selon l’article 27k, alinéa 3, lettre d, peuvent continuer d’accomplir ces tâches au sein de la même organisation si elles et ils ont suivi la formation en coordination de l’accueil familial de jour ou l’auront achevée d’ici le 31
+décembre 2025.
+Art. T1-4 * Applicabilité de l’article 53, alinéa 3, lettre b
+1
+La modification de l’article 53, alinéa 3, lettre b est applicable à compter du 1er
+août 2024.
+
+Berne, le 24 novembre 2021
 
 Au nom du Conseil-exécutif,
 la présidente: Simon
 le chancelier: Auer
 
-45
+55
 
 860.22
 
@@ -2424,11 +2956,87 @@ Décision
 24.11.2021
 01.02.2022
 31.01.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -2439,18 +3047,332 @@ Référence ROB
 Texte législatif
 Art. 91 al. 1, a
 Art. 91 al. 1, a
+Préambule
+Art. 1 al. 1
+Art. 1 al. 1, c
+Art. 4 al. 1
+Art. 4 al. 2, b
+Art. 13 al. 1
+Art. 13 al. 1, a
+Art. 13 al. 1, b
+Art. 13 al. 1, c
+Art. 13 al. 1, d
+Art. 13 al. 2
+Art. 13 al. 2, a
+Art. 13 al. 2, b
+Art. 13 al. 2, c
+Art. 13 al. 3
+Art. 13a
+Art. 15 al. 1
+Art. 15 al. 1a
+Art. 15 al. 2
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 2, c
+Art. 15 al. 2a
+Art. 16
+Art. 18 al. 3
+Art. 19 al. 1, b
+Art. 19 al. 1, c
+Art. 19 al. 1, d
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 2, e
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 26 al. 3
+Titre 2.1a
+Titre 2.1a.1
+Art. 27a
 
 première version
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+abrogé
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+abrogé
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 
 21-123
 22-009
 23-009
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
 
 860.22
+Décision
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+16.01.2024
 
-46
+56
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 27b
+Art. 27c
+Art. 27d
+Titre 2.1a.2
+Art. 27e
+Art. 27f
+Titre 2.1a.3
+Art. 27g
+Titre 2.1b
+Titre 2.1b.1
+Art. 27h
+Art. 27i
+Titre 2.1b.2
+Art. 27k
+Art. 27l
+Titre 2.1b.3
+Art. 27m
+Art. 27n
+Titre 2.1b.4
+Art. 27o
+Art. 27p
+Art. 27q
+Titre 2.1b.5
+Art. 27r
+Art. 30 al. 1a
+Art. 32
+Art. 33
+Art. 34 al. 3
+Art. 35 al. 1a
+Art. 53 al. 3, b
+Art. 60 al. 4
+Titre T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. 91 al. 1, a
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+24-004
+
+57
+
+860.22
 
 Tableau des modifications par disposition
 Elément
@@ -2458,17 +3380,131 @@ Elément
 Décision
 
 Texte législatif
-Art. 91 al. 1, a
-Art. 91 al. 1, a
+Préambule
+Art. 1 al. 1
+Art. 1 al. 1, c
+Art. 4 al. 1
+Art. 4 al. 2, b
+Art. 13 al. 1
+Art. 13 al. 1, a
+Art. 13 al. 1, b
+Art. 13 al. 1, c
+Art. 13 al. 1, d
+Art. 13 al. 2
+Art. 13 al. 2, a
+Art. 13 al. 2, b
+Art. 13 al. 2, c
+Art. 13 al. 3
+Art. 13a
+Art. 15 al. 1
+Art. 15 al. 1a
+Art. 15 al. 2
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 2, c
+Art. 15 al. 2a
+Art. 16
+Art. 18 al. 3
+Art. 19 al. 1, b
+Art. 19 al. 1, c
+Art. 19 al. 1, d
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 2, e
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 26 al. 3
+Titre 2.1a
+Titre 2.1a.1
+Art. 27a
+Art. 27b
+Art. 27c
 
 24.11.2021
-01.02.2022
-31.01.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 Entrée en vigueur
 01.01.2022
-01.01.2022
-01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Modification
 
@@ -2477,10 +3513,289 @@ Référence ROB
 première version
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+abrogé
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+abrogé
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
 21-123
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+
+860.22
+
+58
+
+Elément
+
+Décision
+
+Art. 27d
+Titre 2.1a.2
+Art. 27e
+Art. 27f
+Titre 2.1a.3
+Art. 27g
+Titre 2.1b
+Titre 2.1b.1
+Art. 27h
+Art. 27i
+Titre 2.1b.2
+Art. 27k
+Art. 27l
+Titre 2.1b.3
+Art. 27m
+Art. 27n
+Titre 2.1b.4
+Art. 27o
+Art. 27p
+Art. 27q
+Titre 2.1b.5
+Art. 27r
+Art. 30 al. 1a
+Art. 32
+Art. 33
+Art. 34 al. 3
+Art. 35 al. 1a
+Art. 53 al. 3, b
+Art. 60 al. 4
+Art. 91 al. 1, a
+Art. 91 al. 1, a
+Art. 91 al. 1, a
+Titre T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+01.02.2022
+31.01.2023
+16.01.2024
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
+23-077
 22-009
 23-009
+24-004
+23-077
+23-077
+23-077
+23-077
+23-077
 
 1
 
