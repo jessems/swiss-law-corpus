@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.15"
 title: "Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für Endverbraucher und Produzenten"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223667/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23379"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ als nichts Abweichendes festgesetzt oder vereinbart worden ist.
 1.5 Diese allgemeinen Bedingungen können auf der Homepage der
 EKZ, www.ekz.ch, eingesehen bzw. heruntergeladen werden.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 1
 
@@ -110,7 +110,7 @@ entstehen.
 4.2 Die Nichtbenützung von elektrischen Geräten oder Anlageteilen wird nicht als Abmeldung verstanden und bewirkt keine
 Beendigung des Rechtsverhältnisses.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 3
 
@@ -186,7 +186,7 @@ Dritte.
 EKZ reserviert. Ausnahmen bedürfen der Bewilligung durch die
 EKZ und sind entschädigungspflichtig.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 5
 
@@ -261,7 +261,7 @@ lassen, so hat er sich vorgängig bei den EKZ über die Lage allfälliger im Erd
 Die nötigen Planauskünfte (Katasterpläne) können auf der Internetseite www.ekz.ch heruntergeladen oder bei den entsprechenden Netzregionen der EKZ bestellt werden. Sind bei den Grabarbeiten Kabelleitungen zum Vorschein gekommen, so sind vor
 dem Zudecken die EKZ zu informieren, damit die Kabelleitungen kontrolliert, eingemessen und geschützt werden können.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 7
 
@@ -343,7 +343,7 @@ rechtmässigen Einstellung der Netznutzung, Energielieferung und/
 oder Energieeinspeisung durch die EKZ entsteht dem Kunden
 kein Anspruch auf Entschädigung irgendwelcher Art.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 9
 
@@ -416,7 +416,7 @@ der Mess- und Schaltapparate den EKZ unverzüglich zu melden.
 inkl. der speziellen Bestimmungen der EKZ und Tarifbestimmungen zu steuern, solange der Kunde dies nicht ausdrücklich untersagt. Nicht untersagen kann der Kunde Massnahmen zur Aufrechterhaltung des sicheren Netzbetriebes gemäss Art. 8c Abs. 3 und
 Abs. 4 StromVV8.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 11
 
@@ -488,7 +488,7 @@ Zukunft ein und leisten einen angemessenen Beitrag, damit ihre
 Kunden Energie sparen. Sie unterstützen den effizienten Umgang
 mit Energie durch gemeinwirtschaftliche Leistungen wie Energie-
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 13
 
@@ -562,7 +562,7 @@ die Gesetzgebung gestützten Verordnungen und den jeweils gültigen Tarifen der 
 (LS 732.151) die Grundlage des Rechtsverhältnisses zwischen den
 EKZ und dem Produzenten. Als Produzent gilt der Anlageneigentümer der EEA.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 15
 
@@ -604,16 +604,15 @@ Endverbraucher und Produzenten – EKZ
 
 732.15
 
-22.333 Für die Beendigung der Rücklieferung an die EKZ gelten, mit
-Ausnahme der Aufnahme einer EEA in das Einspeisevergütungssystem, die Bedingungen gemäss Produktblatt «Vergütung für
-Energie aus Rücklieferanlagen» (verfügbar unter www.ekz.ch).
-Über den Verkauf der elektrischen Energie an Dritte hat der Produzent die EKZ zusätzlich zur Beendigung der Rücklieferung nach
-Massgabe der erwähnten Bedingungen bis spätestens zehn Arbeitstage vor Lieferbeginn mittels E-Mail an produzenten@ekz.ch zu
-benachrichtigen.
+22.334 Für die Beendigung und die Wiederaufnahme der Rücklieferung
+an die EKZ gelten, mit Ausnahme der Aufnahme einer EEA in
+das Einspeisevergütungssystem, die Bedingungen gemäss Produktblatt «Vergütung für Energie aus Rücklieferanlagen» (verfügbar
+unter www.ekz.ch).
+Über den Verkauf der elektrischen Energie an Dritte hat der Produzent die EKZ zusätzlich zur Beendigung der Rücklieferung
+nach Massgabe der erwähnten Bedingungen bis spätestens zehn
+Arbeitstage vor Lieferbeginn per Mail an produzenten@ekz.ch
+zu benachrichtigen.
 Ab dem Zeitpunkt der Abnahme der Energie durch Dritte entfallen die Vergütungen durch die EKZ vollständig.
-Eine Wiederaufnahme der Rücklieferung einer EEA an die EKZ
-ist zu jedem Quartalsbeginn mit einer Ankündigung mindestens
-zwei Monate vorher mittels E-Mail an produzenten@ekz.ch möglich.
 22.4 EEA, die im Fördermodell Kostendeckende Einspeisevergütung
 (KEV) sind, verpflichten sich, bei einem Austritt aus dieser die
 EKZ termingerecht zu informieren.
@@ -628,8 +627,13 @@ Eigenverbrauchsregelung, insbesondere bauliche Massnahmen sowie
 Umverdrahtungen, fallen in die Verantwortung des Produzenten
 bzw. des Grundeigentümers, welche auch die Kosten dafür zu tragen
 haben. Gleiches gilt für sonstige Umverdrahtungen in Zusammenhang mit der Eigenverbrauchsregelung, insbesondere wenn ein Teilnehmer austreten sollte.
+Art. 2416 Preise und Abrechnung
+24.121 Bei Einspeisung in das Niederspannungsnetz erfolgt die Abrechnung monatlich oder quartalweise. Bei EEA mit Leistung bis
+600 Watt kann ein hiervon abweichender Abrechnungsrhythmus
+angewendet werden. Einspeisungen in das Mittelspannungsnetz
+werden monatlich abgerechnet.
 
-1. 1. 23 - 119
+1. 4. 24 - 124
 
 17
 
@@ -637,11 +641,6 @@ haben. Gleiches gilt für sonstige Umverdrahtungen in Zusammenhang mit der Eigen
 
 Endverbraucher und Produzenten – EKZ
 
-Art. 2416 Preise und Abrechnung
-24.121 Bei Einspeisung in das Niederspannungsnetz erfolgt die Abrechnung monatlich oder quartalweise. Bei EEA mit Leistung bis
-600 Watt kann ein hiervon abweichender Abrechnungsrhythmus
-angewendet werden. Einspeisungen in das Mittelspannungsnetz
-werden monatlich abgerechnet.
 24.2 Die Rechnungsstellung und Vergütung von elektrischer Energie
 erfolgt in regelmässigen, von den EKZ festgelegten Zeitabständen. Sofern nicht anders vereinbart, werden die Rechnungen bzw.
 Vergütungsanzeigen (Zeitraum, Liefermenge in kWh und Vergütungsbetrag) mittels E-Mail zugestellt.
@@ -665,6 +664,14 @@ LS 732.11.
 4 SR 730.0.
 5 SR 730.01.
 6 SR 734.0.
+7 SR 734.7.
+8 SR 734.71.
+9 Fassung gemäss B vom 28. September 2009 (OS 64, 689). In Kraft seit 1. Januar
+2010.
+10 Eingefügt durch B vom 1. September 2010 (OS 65, 971; ABl 2010, 2744). Berichtigung: OS 66, 59; ABl 2011, 65. In Kraft seit 1. Januar 2011.
+11 Fassung gemäss B vom 1. September 2010 (OS 65, 971; ABl 2010, 2744). Berichtigung: OS 66, 59; ABl 2011, 65. In Kraft seit 1. Januar 2011.
+12 Eingefügt durch B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft
+seit 1. Mai 2013.
 2
 
 18
@@ -673,17 +680,9 @@ Endverbraucher und Produzenten – EKZ
 
 732.15
 
-7
+13
 
-SR 734.7.
-SR 734.71.
-9 Fassung gemäss B vom 28. September 2009 (OS 64, 689). In Kraft seit 1. Januar
-2010.
-10 Eingefügt durch B vom 1. September 2010 (OS 65, 971; ABl 2010, 2744). Berichtigung: OS 66, 59; ABl 2011, 65. In Kraft seit 1. Januar 2011.
-11 Fassung gemäss B vom 1. September 2010 (OS 65, 971; ABl 2010, 2744). Berichtigung: OS 66, 59; ABl 2011, 65. In Kraft seit 1. Januar 2011.
-12 Eingefügt durch B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft
-seit 1. Mai 2013.
-13 Fassung gemäss B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft
+Fassung gemäss B vom 18. Juni 2012 (OS 68, 197; ABl 2013-04-12). In Kraft
 seit 1. Mai 2013.
 14 Eingefügt durch B vom 23. Juni 2014 (OS 69, 590; ABl 2014-10-31). In Kraft
 seit 1. Januar 2015.
@@ -717,18 +716,7 @@ seit 1. Januar 2019.
 seit 1. Januar 2019.
 29 Fassung gemäss B vom 17. September 2019 (OS 74, 573; ABl 2019-09-27). In
 Kraft seit 1. Januar 2020.
-8
-
-1. 1. 23 - 119
-
-19
-
-732.15
-30
-
-Endverbraucher und Produzenten – EKZ
-
-Eingefügt durch B vom 29. Juni 2021 (OS 76, 497; ABl 2021-07-30). In Kraft seit
+30 Eingefügt durch B vom 29. Juni 2021 (OS 76, 497; ABl 2021-07-30). In Kraft seit
 1. Januar 2022.
 31 Fassung gemäss B vom 29. Juni 2021 (OS 76, 497; ABl 2021-07-30). In Kraft
 seit 1. Januar 2022.
@@ -736,5 +724,8 @@ seit 1. Januar 2022.
 seit 1. Januar 2022.
 33 Fassung gemäss B vom 3. Oktober 2022 (OS 77, 549; ABl 2022-10-14). In Kraft
 seit 1. Januar 2023.
+34 Fassung gemäss B vom 12. Dezember 2023 (OS 79, 43; ABl 2023-12-22). In
+Kraft seit 1. Januar 2024.
+1. 4. 24 - 124
 
-20
+19
