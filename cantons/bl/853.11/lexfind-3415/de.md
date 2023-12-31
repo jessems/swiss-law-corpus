@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "853.11"
 title: "Verordnung über die Behindertenhilfe"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/222323/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3415"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Behindertenhilfe (BHV)
-Vom 6. Dezember 2016 (Stand 1. November 2020)
+Vom 6. Dezember 2016 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf das Gesetz vom 29. September 20161) über die Behindertenhilfe
 (BHG),
@@ -220,10 +220,10 @@ a.
 bei der erstmaligen Inanspruchnahme von Leistungen in den Lebensbereichen Wohnen und Tagesstruktur, die innerhalb von anerkannten Institutionen gemäss IFEG erbracht werden, ausser wenn ausschliesslich
 Leistungen im Lebensbereich Tagesstruktur in Anspruch genommen werden wollen oder wenn der Standortkanton der Institution ein vergleichbares Bedarfsermittlungsverfahren für IBBplus kennt;
 abis. * bei der nachträglichen Inanspruchnahme von Leistungen im Lebensbereich Wohnen zusätzlich zu Leistungen des Lebensbereichs Tagesstruktur;
+*
 b.
-bei der Inanspruchnahme von Leistungen von ambulanten Leistungen,
-die in selbständigen Wohnformen durch in den Kantonen Basel-Landschaft und Basel-Stadt anerkannte Institutionen oder nicht institutionelle
-Anbietende erbracht werden und zwar bei der erstmaligen Inanspruchnahme sowie bei der Überprüfung des individuellen Bedarfs;
+bei der Inanspruchnahme von ambulanten Leistungen, die in selbständigen Wohnformen durch in den Kantonen Basel-Landschaft und BaselStadt anerkannte Institutionen oder nicht institutionelle Anbietende erbracht werden und zwar bei der erstmaligen Inanspruchnahme sowie bei
+der Überprüfung des individuellen Bedarfs;
 c.
 bei Zusatzbedarf bzw. Sonderbedarf.
 6
@@ -282,7 +282,7 @@ Der IHP wird von einer Person aus dem betreuenden Umfeld mit einer fachlichen Ei
 3
 Die Person mit Behinderung reicht den ausgefüllten IHP der FAS ein.
 4
-Die FAS überprüft den IHP und nimmt gegebenenfalls eine Differenzbereinigung mit der Person mit Behinderung vor. Dabei kann sie der Person mit Be hinderung Empfehlungen für den Leistungsbezug abgeben.
+Die FAS überprüft den IHP und nimmt gegebenenfalls eine Differenzbereinigung mit der Person mit Behinderung vor. Dabei kann sie der Person mit Behinderung Empfehlungen für den Leistungsbezug abgeben.
 
 5) SGS 853
 6) SGS 853
@@ -386,7 +386,7 @@ Bezieht eine Person mit Behinderung keine Leistungen in den Bereichen
 Wohnen und Tagesstruktur und wird sie vom familiären Umfeld betreut, werden Leistungen mit einem Kostendach gemäss Anhang 5 bewilligt. Eine Verrechnung mit einer allfälligen Hilflosenentschädigung erfolgt nicht.
 7
 Behinderte Minderjährige ohne Anspruch auf Ergänzungsleistungen gemäss
-§ 21 BHG7), deren Erziehungsberechtigte aufgrund einer hypothetischen ELBerechnung für die Leistungen der Behindertenhilfe die Kosten tragen müssten, beteiligen sich an diesen gemäss den Ansätzen in der Kinder- und Ju gendhilfe. *
+§ 21 BHG7), deren Erziehungsberechtigte aufgrund einer hypothetischen ELBerechnung für die Leistungen der Behindertenhilfe die Kosten tragen müssten, beteiligen sich an diesen gemäss den Ansätzen in der Kinder- und Jugendhilfe. *
 7) SGS 853
 
 * Änderungstabellen am Schluss des Erlasses
@@ -412,8 +412,8 @@ zur Neuorientierung. *
 Bedarfsüberprüfung
 1
 Die Überprüfung des Bedarfs richtet sich nach den Vorgaben der Bedarfsermittlung gemäss den §§ 11 und 12 dieser Verordnung. Sie erfolgt bei Bedarfsermittlungen gemäss IBBplus in der Regel jährlich und bei Bedarfsermittlungen
-gemäss IHP auf den Ablauf der Befristung des Hilfeplans hin, jedoch spätestens nach 3 Jahren, bzw. bei Zusatzbedarf bzw. Sonderbedarf spätestens nach
-1 Jahr mittels Zielüberprüfungsbogen. Eine frühere Überprüfung ist auf begründeten Antrag der Person mit Behinderung möglich.
+gemäss IHP auf den Ablauf der Befristung des Hilfeplans hin, jedoch spätestens nach 3 Jahren. Eine frühere Überprüfung ist auf begründeten Antrag der
+Person mit Behinderung möglich. *
 2
 Bei Neueintritten, die gemäss § 8 von einer IHP-Bedarfsstufe in eine IBBBedarfsstufe umgerechnet wurden, ist nach 3 Monaten eine Bedarfsüberprüfung gemäss IBBplus durch die Institution gemäss IFEG vorzunehmen.
 3
@@ -423,7 +423,7 @@ vorzunehmen.
 4
 Auf Erreichen der Altersgrenze der AHV erfolgt im Lebensbereich Tagesstruktur immer eine Überprüfung.
 5
-Eine Überprüfung von Amtes wegen ist jederzeit möglich.
+Eine Überprüfung von Amts wegen ist jederzeit möglich.
 § 18
 Beschleunigtes Verfahren
 1
@@ -466,8 +466,7 @@ der jeweils geltenden, institutionsspezifischen Pauschalen.
 Festlegung der Normkosten für personale IFEG-Leistungen
 1
 Für personale Leistungen in den Bereichen Wohnen, Tagesgestaltung und
-Arbeit gemäss IFEG legt der Regierungsrat auf der Basis von Kosten-, Leistungs- und Bedarfsdaten die Normkosten jährlich in Form von Normtaxpunkten
-(TaxpunktNorm) fest.
+Arbeit gemäss IFEG legt der Regierungsrat auf der Basis von Kosten-, Leistungs- und Bedarfsdaten die Normkosten in Form von Normtaxpunkten (TaxpunktNorm) alle 4 Jahre, erstmals auf den 1. Januar 2025, fest. *
 2
 Der Regierungsrat berücksichtigt bei der Festlegung des Taxpunktwertes die
 Ist-Kosten und den Betreuungsbedarf in den beiden Kantonen Basel-Stadt und
@@ -483,6 +482,12 @@ GS 2016.072
 11
 
 853.11
+
+Während der 4-jährigen Geltungsdauer der Normtaxpunkte wird jährlich ein
+automatischer Teuerungsausgleich gewährt. Dieser beruht auf der Entwicklung
+des Basler Index der Konsumentenpreise der Jahresteuerung zum Juni (JuniIndex) des Vorjahres. Weist der Juni-Index eine negative Entwicklung aus, findet keine Anpassung des Teuerungsausgleichs statt. Dieser erfolgt erst wieder, wenn der kumulierte Wert positiv ist. Der Regierungsrat kann den automatischen Teuerungsausgleich reduzieren oder nicht gewähren, wenn sich die finanzpolitischen Rahmenbedingungen seit Beginn der Geltungsdauer der
+Normtaxpunkte erheblich verändert haben. *
+4
 
 § 21
 
@@ -531,16 +536,28 @@ TaxpunktNorm x 360/12 x 70
 TaxpunktInst x 360/12 x 90
 TaxpunktNorm x 360/12 x 90
 
-a.
+Die Betreuungspauschalen für die Leistungen in den Bereichen Tagesgestaltung und Arbeit berechnen sich (bei einem Pensum von 100%) wie folgt:
+2
+
+Bedarfsstufe Institutionsspezifische Betreuungs-pauschale pro Monat Normkosten für personale IFEG-Leistungen pro Monat
+a. 0
+TaxpunktInst x 260/12 x 6
+TaxpunktNorm x 260/12 x 6
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+12
+
 b.
 c.
 d.
 e.
 
+853.11
+
 Bedarfsstufe Institutionsspezifische Betreuungs-pauschale pro Monat Normkosten für personale IFEG-Leistungen pro Monat
-0
-TaxpunktInst x 260/12 x 6
-TaxpunktNorm x 260/12 x 6
 1
 TaxpunktInst x 260/12 x 18
 TaxpunktNorm x 260/12 x 18
@@ -554,34 +571,28 @@ TaxpunktNorm x 260/12 x 42
 TaxpunktInst x 260/12 x 54
 TaxpunktNorm x 260/12 x 54
 
-Die Betreuungspauschalen für die Leistungen in den Bereichen Tagesgestaltung und Arbeit berechnen sich (bei einem Pensum von 100%) wie folgt:
-2
-
 § 23
 
 Festlegung der Normkosten für nicht personale IFEG-Leistungen
 1
-Für nicht personale IFEG-Leistungen in den Bereichen Wohnen, Tagesgestaltung und Arbeit legt der Regierungsrat die jeweiligen Objektnormkosten fest
-(ObjektkostenNorm).
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.072
-
-12
-
-853.11
-
+Für nicht personale IFEG-Leistungen in den Bereichen Wohnen, Tagesgestaltung und Arbeit legt der Regierungsrat die jeweiligen Objektnormkosten
+(ObjektkostenNorm) alle 4 Jahre, erstmals auf den 1. Januar 2025, fest. *
+2
 Der Regierungsrat berücksichtigt bei der Festlegung der Objektnormkosten
 die Ist-Kosten und die Leistungsmenge in den beiden Kantonen Basel-Stadt
 und Basel-Landschaft pro Leistungsbereich, sowie insbesondere die regulatorischen und finanzpolitischen Rahmenbedingungen sowie die Preisentwicklungen der für die Leistungserbringung relevanten Faktoren. Er kann zudem die
 IBB-Vergleichswerte anderer Kantone berücksichtigen. *
+2bis
+Während der 4-jährigen Geltungsdauer der Objektnormkosten wird jährlich
+ein automatischer Teuerungsausgleich gewährt. Dieser beruht auf der Entwicklung des Basler Index der Konsumentenpreise der Jahresteuerung zum Juni
+(Juni-Index) des Vorjahres. Weist der Juni-Index eine negative Entwicklung
+aus, findet keine Anpassung des Teuerungsausgleichs statt. Dieser erfolgt erst
+wieder, wenn der kumulierte Wert positiv ist. Der Regierungsrat kann den automatischen Teuerungsausgleich reduzieren oder nicht gewähren, wenn sich die
+finanzpolitischen Rahmenbedingungen seit Beginn der Geltungsdauer der Objektkosten erheblich verändert haben. *
 3
 Der Regierungsrat kann für Gruppen von Institutionen mit ähnlicher Angebotsstruktur unterschiedliche Normkosten definieren.
 4
 …*
-2
-
 § 24
 
 Angleichung der institutionsspezifischen Pauschalen für nicht
@@ -599,12 +610,21 @@ Die Institutionen gemäss IFEG legen einen Plan zur Kostensenkung innerhalb von 
 ist jährlich zu aktualisieren.
 4
 Wird der Plan nicht genehmigt, erfolgt die Senkung linear innert 5 Jahren.
-5
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+853.11
+
+13
+
 Liegen die institutionsspezifischen Objektpauschalen unter den Normkosten,
 erfolgt keine automatische Erhöhung. Eine Erhöhung in begründeten Fällen,
 insbesondere zur Erreichung einer adäquaten Infrastruktur, bleibt vorbehalten.
 6
 Die BKSD kann Abweichungen für die einzelnen Institutionen bzw. Leistungsbereiche vorsehen.
+5
+
 § 25
 Berechnung der Objektpauschalen
 1
@@ -622,15 +642,7 @@ Institutionsspezifische Objektpauschale pro Monat
 Normkosten für nicht personale IFEG-Leistungen pro Monat
 (ObjektkostenInst pro Jahr/Anzahl Belegungstage) x 260/12 ObjektkostenNorm pro Belegungstag x 260/12
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.072
-
-853.11
-
-13
 3.1.2 Ambulante Leistungen
-
 § 26
 Grundsatz
 1
@@ -645,8 +657,10 @@ bezogen werden.
 Festlegung der Normkosten für ambulante personale Leistungen
 1
 Für personale ambulante Leistungen legt der Regierungsrat die Normkosten
-pro anrechenbare (direkte) Begleitstunde in Form eines Referenzansatzes für
-die Fachleistungsstunde im Bereich Wohnen am Tag bei institutionellen Leistungserbringenden fest.
+pro anrechenbare, direkte Begleitstunde in Form eines Referenzansatzes für
+die Fachleistungsstunde im Bereich Wohnen am Tag bei institutionellen Leistungserbringenden alle 4 Jahre, erstmals auf den 1. Januar 2025, fest. *
+1bis
+Der Teuerungsausgleich wird analog zu § 20 Abs. 4 gewährt. *
 2
 Die Stundenansätze für die anderen Leistungstypen institutioneller ambulanter personaler Leistungen ergeben sich durch Multiplikation des Stundenansatzes gemäss Abs. 1 mit den Faktoren aus der nachfolgenden Tabelle:
 Leistungskategorie
@@ -666,22 +680,7 @@ Anrechnungsfaktor
 Für die Festlegung der Bedarfsstufe im Bereich Tagesstruktur kommen die
 Fachleistungsstunden institutionell Wohnen am Tag sowie die Assistenzstunde
 institutionell Wohnen am Tag zur Anwendung.
-4
-Die Stundenansätze für Assistenzleistungen für Wohnen am Tag und in der
-Nacht bei nicht institutionellem Leistungsbezug legt der Regierungsrat jährlich
-fest.
-5
-Leistungen zur Unterstützung des betreuenden familiären Umfelds werden
-als Pauschalen für Assistenz ausgerichtet.
 3
-
-§ 28
-
-Festlegung der Normkosten für ambulante nicht personale
-Leistungen
-1
-Für ambulante, nicht personale Leistungen im institutionellen Bereich legt der
-Regierungsrat Normkosten pro Fachleistungsstunde fest.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -691,6 +690,25 @@ GS 2016.072
 
 853.11
 
+Die Stundenansätze für Assistenzleistungen für Wohnen am Tag und in der
+Nacht bei nicht institutionellem Leistungsbezug legt der Regierungsrat alle 4
+Jahre, erstmals auf den 1. Januar 2025, fest. *
+5
+Leistungen zur Unterstützung des betreuenden familiären Umfelds werden
+als Pauschalen für Assistenz ausgerichtet. Der Regierungsrat legt die
+Pauschalen pro Stunde alle 4Jahre, erstmals auf den 1. Januar 2025, fest. *
+4
+
+§ 28
+
+Festlegung der Normkosten für ambulante nicht personale
+Leistungen
+1
+Für ambulante, nicht personale Leistungen im institutionellen Bereich legt der
+Regierungsrat Normkosten pro Fachleistungsstunde alle 4 Jahre, erstmals auf
+den 1. Januar 2025, fest. *
+2
+Der Teuerungsausgleich wird analog zu § 23 Abs. 2bis gewährt. *
 3.2 Festlegung der Kosten des Sonderbedarfs, des Zusatzbedarfs und
 des ausserkantonalen Leistungsbezugs
 § 29
@@ -715,6 +733,15 @@ Für den ausserkantonalen Leistungsbezug in allen anderen Kantonen kommen die ma
 die personalen und nicht personalen Leistungen zur Anwendung.
 3
 Wenn im Rahmen der Normkosten gemäss Abs. 2 im Kanton Basel-Landschaft kein geeignetes Angebot verfügbar ist, kann das AKJB eine Kostenübernahmegarantie über den massgeblichen Normkostenzielwerten garantieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+15
+
+853.11
+
 3.3 Vergütung der Leistungen
 § 32
 Rechnungsstellung und Auszahlung
@@ -724,22 +751,13 @@ unter Angabe der bezogenen Leistungen eine Rechnung beim AKJB ein.
 2
 In allen übrigen Fällen reichen die Leistungserbringenden ihre Rechnungen
 periodisch unter Angabe der betreuten Personen mit Behinderung und der von
-diesen bezogenen Leistungen beim AKJB ein. Einzelheiten sind in den Leis tungsvereinbarungen zu regeln.
+diesen bezogenen Leistungen beim AKJB ein. Einzelheiten sind in den Leistungsvereinbarungen zu regeln.
 3
 Die Auszahlung erfolgt bei Zusprache eines persönlichen Budgets an die Person mit Behinderung. In allen übrigen Fällen erfolgt sie an die Leistungserbringenden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.072
-
-15
-
-853.11
-
+4
 Bei Verhinderung an der Erbringung der Arbeitsleistung bei Leistungsbezug
 mit einem persönlichen Budget kommen sinngemäss die Bestimmungen zum
 Bezug von Assistenzleistungen der IV zur Anwendung. *
-4
-
 3.4 Planungsbeiträge und Baudarlehen
 § 33
 Voraussetzungen
@@ -752,10 +770,21 @@ eine plausible und gesicherte Finanzierung; und
 c.
 eine Projektplanung.
 2
-Das AKJB beantragt bei dem gemäss Finanzhaushaltsgesetz vom
-1. Juni 20178) bezeichneten zuständigen Organ die Beiträge bzw. das Darlehen und schliesst nach deren bzw. dessen Bewilligung mit dem oder der Beitrags- bzw. Darlehensnehmenden eine Leistungsvereinbarung für die Umsetzung des Vorhabens ab. *
+Das AKJB beantragt bei dem gemäss Finanzhaushaltsgesetz vom 1. Juni 20178) bezeichneten zuständigen Organ die Beiträge bzw. das Darlehen und
+schliesst nach deren bzw. dessen Bewilligung mit dem oder der Beitrags- bzw.
+Darlehensnehmenden eine Leistungsvereinbarung für die Umsetzung des Vorhabens ab. *
 3
 Es erlässt hierzu Vorgaben für die Durchführung von Raumprojekten.
+
+8) SGS 310
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+16
+
+853.11
 
 4 Anforderungen an die Leistungserbringenden
 4.1 Mindestanforderungen
@@ -776,25 +805,14 @@ einen Sonderprivatauszug aus dem Strafregister beibringen.
 Die Betreuung von Personen setzt den Besuch von Fachkursen im Bereich
 der Betreuung der Zielgruppe im Umfang von mindestens 5 Tagen sowie alle
 3 Jahre den Besuch von Fachkursen im Umfang von 3 Tagen voraus. Die zugelassenen Fachkurse werden jährlich vom AKJB bekanntgegeben.
-8) SGS 310
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.072
-
-16
-
-853.11
-
+4
 Die Planung und fachliche Begleitung der Betreuung von Personen mit
 Sonderbedarf setzt eine 3-jährige Fachausbildung sowie qualifizierte Weiterbildungen in Bezug auf den jeweiligen Unterstützungsbedarf und die spezifischen
-Anforderungen an die Betreuung bzw. Pflege der Person mit Behinderung vor aus. Die FAS legt fest, über welche Zusatzqualifikation die Betreuungsperson
+Anforderungen an die Betreuung bzw. Pflege der Person mit Behinderung voraus. Die FAS legt fest, über welche Zusatzqualifikation die Betreuungsperson
 verfügen bzw. welche spezifische Weiterbildung die Person besuchen muss.
 5
 Bei Verrichtungen der subsidiären Pflege und therapeutischen Unterstützung
 wird die fachkompetente Ausführung sichergestellt.
-4
-
 § 35
 Unabhängige Anlaufstelle
 1
@@ -807,6 +825,15 @@ Die unabhängige Anlaufstelle für Beanstandungen hört die Person an, klärt
 den Sachverhalt ab und vermittelt.
 4
 Sie informiert das AKJB, wenn sie behördliche Massnahmen als angezeigt erachtet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+17
+
+853.11
+
 § 36
 Mindestanforderung an bauliche Standards im Bereich Wohnen
 1
@@ -832,22 +859,13 @@ erfolgt.
 Anmeldung und Registrierung nicht institutioneller Leistungserbringender
 1
 Die Person mit Behinderung beantragt für nicht institutionelle Leistungserbringende beim AKJB vor Beginn der Leistungserbringung eine Registrierung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.072
-
-17
-
-853.11
-
+2
 Das AKJB überprüft das Vorliegen der Mindestanforderungen und genehmigt
 im Rahmen der Bewilligung des Leistungsbezugs die Leistungserbringung
 durch die nicht institutionelle Leistungserbringende oder den nicht institutionellen Leistungserbringenden.
 3
 Es führt gemeinsam mit dem Amt für Sozialbeiträge des Kantons Basel-Stadt
 ein Register über die nicht institutionellen Leistungserbringenden. *
-2
-
 4.2 Anerkennung
 § 39
 Anerkennung
@@ -861,8 +879,20 @@ die Einrichtungen für erwachsene Menschen mit Behinderung (invalide Personen ge
 3
 Für die erstmalige Anerkennung muss die betriebsführende Trägerschaft die
 Einhaltung der Anforderungen des Referenzsystems durch eine externe fachliche Überprüfung (Audit) dokumentieren.
+9) SGS 853
+10) http://www.sodk.ch/fileadmin/user_upload/Fachbereiche/Behindertenpolitik/IFEG/2011.09.12_SODKOST__QRichtlinien_def_111116.pdf (Zugriff am 10. August 2016).
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+18
 4
+
+853.11
+
 Das Referenzsystem umfasst die Themenbereiche gemäss Anhang 6.
+
 § 40
 Aufsicht über die anerkannten Leistungserbringenden
 1
@@ -886,17 +916,6 @@ Prüfungsbericht (Audit) alle 3 Jahre.
 Das Referenzsystem richtet sich nach § 39 Abs. 4 dieser Verordnung.
 3
 Die Leistungserbringenden müssen den Nachweis betreffend Zugang zu einer unabhängigen Anlaufstelle gemäss § 35 dieser Verordnung erbringen.
-9) SGS 853
-10) http://www.sodk.ch/fileadmin/user_upload/Fachbereiche/Behindertenpolitik/IFEG/2011.09.12_SODKOST__QRichtlinien_def_111116.pdf (Zugriff am 10. August 2016).
-11) SGS 853
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.072
-
-18
-
-853.11
 
 5 Bedarfsplanung
 § 42
@@ -920,6 +939,15 @@ d.
 1 Mitglied des Amts für Gesundheit Basel-Landschaft;
 e.
 3 Mitglieder des Amts für Kind, Jugend und Behindertenangebote als federführende Dienststelle.
+11) SGS 853
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+19
+
+853.11
 
 6 Rechtsmittel
 § 43
@@ -938,14 +966,6 @@ Personen, die gemäss § 1 Abs. 3 bei Inkrafttreten dieser Verordnung die Alters
 1
 Eine Bedarfsermittlung für Sonder- bzw. Zusatzbedarf für Personen mit Behinderung, die zum Zeitpunkt des Inkrafttretens des BHG Leistungen der Behindertenhilfe beziehen, kann frühestens 1 Jahr nach Inkrafttreten des BHG
 beantragt werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.072
-
-19
-
-853.11
-
 § 46
 Übergangsbestimmung zu § 15 Abs. 5 dieser Verordnung
 1
@@ -960,6 +980,18 @@ geniessen Besitzstand.
 2
 Personen mit Behinderung, welche bei Inkrafttreten dieser Verordnung ambulante Leistungen der Behindertenhilfe beziehen und nach Ende des Bedarfsvermittlungsverfahren gemäss § 41 Abs. 2 BHG13) unter die absolute Zugangsschwelle gemäss § 16 Abs. 1 dieser Verordnung fallen, geniessen Besitzstand
 für diese Leistungen. *
+
+12) SR 831.20
+13) SGS 853
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+20
+
+853.11
+
 § 48
 Rücklagen der Institutionen gemäss IFEG
 1
@@ -983,337 +1015,6 @@ den §§ 21 und 24 dieser Verordnung.
 Erreicht eine Institution gemäss IFEG in allen Leistungsbereichen Normkosten vor dem 1. Januar 2023, verbleibt auch ein positiver Saldo als zweckgebundenes Fremdkapital bis zu diesem Datum bei der Institution. Entnahmen
 richten sich grundsätzlich nach Abs. 1. In Ausnahmefällen können Entnahmen
 zur Deckung von Verlusten bewilligt werden.
-12) SR 831.20
-13) SGS 853
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.072
-
-853.11
-
-20
-
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-06.12.2016
-
-01.01.2017
-
-Erlass
-
-Erstfassung
-
-GS 2016.072
-
-04.12.2018
-
-01.01.2019
-
-§ 1 Abs. 1, lit. d.
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 5 Abs. 1
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 8 Abs. 1
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 9 Abs. 5, lit. abis.
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 9 Abs. 6, lit. abis.
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 15 Abs. 5
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 15 Abs. 5bis
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 15 Abs. 5ter
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 15 Abs. 7
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 16 Abs. 1
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 16 Abs. 2
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 18 Abs. 1
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 18 Abs. 2
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 18 Abs. 2bis
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 18 Abs. 2ter
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 18 Abs. 4
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 20 Abs. 2
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 20 Abs. 3
-
-aufgehoben
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 23 Abs. 2
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 23 Abs. 4
-
-aufgehoben
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 32 Abs. 4
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 38 Abs. 3
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 39 Abs. 1
-
-geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-§ 47 Abs. 2
-
-eingefügt
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-Anhang 1
-
-Inhalt geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-Anhang 2
-
-Inhalt geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-Anhang 3
-
-Inhalt geändert
-
-GS 2018.078
-
-04.12.2018
-
-01.01.2019
-
-Anhang 4
-
-Inhalt geändert
-
-GS 2018.078
-
-20.10.2020
-
-01.11.2020
-
-§ 33 Abs. 2
-
-geändert
-
-GS 2020.080
-
-20.10.2020
-
-01.11.2020
-
-§ 42 Abs. 3
-
-eingefügt
-
-GS 2020.080
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1323,10 +1024,516 @@ GS 2016.072
 
 21
 
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+06.12.2016
+
+01.01.2017
+
+Erlass
+
+Erstfassung
+
+GS 2016.072
+
+04.12.2018
+
+01.01.2019
+
+§ 1 Abs. 1, Bst. d.
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 9 Abs. 5, Bst. abis.
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 9 Abs. 6, Bst. abis.
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 15 Abs. 5
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 15 Abs. 5bis
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 15 Abs. 5ter
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 15 Abs. 7
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 18 Abs. 2
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 18 Abs. 2bis
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 18 Abs. 2ter
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 18 Abs. 4
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 20 Abs. 2
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 20 Abs. 3
+
+aufgehoben
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 23 Abs. 2
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 23 Abs. 4
+
+aufgehoben
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 32 Abs. 4
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 38 Abs. 3
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+§ 47 Abs. 2
+
+eingefügt
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2018.078
+
+04.12.2018
+
+01.01.2019
+
+Anhang 4
+
+Inhalt geändert
+
+GS 2018.078
+
+20.10.2020
+
+01.11.2020
+
+§ 33 Abs. 2
+
+geändert
+
+GS 2020.080
+
+20.10.2020
+
+01.11.2020
+
+§ 42 Abs. 3
+
+eingefügt
+
+GS 2020.080
+
+28.11.2023
+
+01.01.2024
+
+§ 9 Abs. 5, Bst. b.
+
+geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 20 Abs. 1
+
+geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 20 Abs. 4
+
+eingefügt
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 23 Abs. 1
+
+geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 23 Abs. 2bis
+
+eingefügt
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 27 Abs. 1
+
+geändert
+
+GS 2023.081
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+853.11
+
+22
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+28.11.2023
+
+01.01.2024
+
+§ 27 Abs. 1bis
+
+eingefügt
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 27 Abs. 4
+
+geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 27 Abs. 5
+
+geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+§ 28 Abs. 2
+
+eingefügt
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+Anhang 4
+
+Inhalt geändert
+
+GS 2023.081
+
+28.11.2023
+
+01.01.2024
+
+Anhang 5
+
+Inhalt geändert
+
+GS 2023.081
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+853.11
+
+23
+
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1344,7 +1551,7 @@ Erstfassung
 
 GS 2016.072
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 04.12.2018
 
@@ -1374,7 +1581,7 @@ geändert
 
 GS 2018.078
 
-§ 9 Abs. 5, lit. abis.
+§ 9 Abs. 5, Bst. abis.
 
 04.12.2018
 
@@ -1384,7 +1591,17 @@ eingefügt
 
 GS 2018.078
 
-§ 9 Abs. 6, lit. abis.
+§ 9 Abs. 5, Bst. b.
+
+28.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.081
+
+§ 9 Abs. 6, Bst. abis.
 
 04.12.2018
 
@@ -1454,6 +1671,16 @@ geändert
 
 GS 2018.078
 
+§ 17 Abs. 1
+
+28.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.081
+
 § 18 Abs. 1
 
 04.12.2018
@@ -1504,6 +1731,16 @@ eingefügt
 
 GS 2018.078
 
+§ 20 Abs. 1
+
+28.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.081
+
 § 20 Abs. 2
 
 04.12.2018
@@ -1524,6 +1761,26 @@ aufgehoben
 
 GS 2018.078
 
+§ 20 Abs. 4
+
+28.11.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.081
+
+§ 23 Abs. 1
+
+28.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.081
+
 § 23 Abs. 2
 
 04.12.2018
@@ -1534,6 +1791,16 @@ geändert
 
 GS 2018.078
 
+§ 23 Abs. 2bis
+
+28.11.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.081
+
 § 23 Abs. 4
 
 04.12.2018
@@ -1543,6 +1810,66 @@ GS 2018.078
 aufgehoben
 
 GS 2018.078
+
+§ 27 Abs. 1
+
+28.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.081
+
+§ 27 Abs. 1bis
+
+28.11.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.081
+
+§ 27 Abs. 4
+
+28.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.081
+
+§ 27 Abs. 5
+
+28.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.081
+
+§ 28 Abs. 1
+
+28.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.081
+
+§ 28 Abs. 2
+
+28.11.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.081
 
 § 32 Abs. 4
 
@@ -1594,6 +1921,23 @@ eingefügt
 
 GS 2020.080
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.072
+
+853.11
+
+24
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 47 Abs. 2
 
 04.12.2018
@@ -1624,7 +1968,37 @@ Inhalt geändert
 
 GS 2018.078
 
+Anhang 2
+
+28.11.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.081
+
 Anhang 3
+
+04.12.2018
+
+01.01.2019
+
+Inhalt geändert
+
+GS 2018.078
+
+Anhang 3
+
+28.11.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.081
+
+Anhang 4
 
 04.12.2018
 
@@ -1636,13 +2010,23 @@ GS 2018.078
 
 Anhang 4
 
-04.12.2018
+28.11.2023
 
-01.01.2019
+01.01.2024
 
 Inhalt geändert
 
-GS 2018.078
+GS 2023.081
+
+Anhang 5
+
+28.11.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.081
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1770,13 +2154,138 @@ a)
 
 Seite 1 von 1
 
+SGS 853.11 – Anhang 2
 Anhang 2: PERSONALE LEISTUNGEN WOHNEN
+Personale Leistungen Wohnen
+
+IHPStufe
+
+Stufenmittelwert
+IHP-Stunden
+
+2
+
+1
+
+3.5
+
+5
+
+2
+
+7
+
+9
+
+3
+
+11
+
+13
+
+4
+
+15
+
+17
+
+5
+
+19
+
+21
+
+6
+
+23
+
+25
+
+7
+
+27
+
+29
+
+8
+
+31
+
+33
+
+9
+
+35
+
+37
+
+10
+
+39
+
+41
+
+11
+
+43
+
+45
+
+12
+
+47
+
+49
+
+13
+
+54.5
+
+60
+
+14
+
+65.5
+
+71
+
+15
+
+76.5
+
+82
+
+16
+
+87.5
+
+93
+
+17
+
+98.5
+
+104
+
+18
+
+109.5
+
+115
+
+19
+
+127
+
+138
+
+20
+
+max. 144.5
 
 IHP-Stunden
 pro Monat
 (FLS)
-
-IHPStufe
 
 IBBPunkte
 
@@ -1784,127 +2293,7 @@ IBBStufe
 
 Leistungsbezug
 
-in CHF*
-1
-
-225
-585
-
-5
-
-2
-
-9
-
-3
-
-945
-
-13
-
-4
-
-1‘305
-
-17
-
-5
-
-1‘665
-
-21
-
-6
-
-2‘025
-
-25
-
-7
-
-2‘385
-
-29
-
-8
-
-2‘745
-
-33
-
-9
-
-3‘105
-
-37
-
-10
-
-3‘465
-
-41
-
-11
-
-3‘825
-
-45
-
-12
-
-4‘185
-
-49
-
-13
-
-4‘860
-
-60
-
-14
-
-5‘850
-
-71
-
-15
-
-6‘840
-
-82
-
-16
-
-7‘830
-
-93
-
-17
-
-8‘820
-
-104
-
-18
-
-9‘810
-
-115
-
-19
-
-11‘340
-
-138
-
-20
-
-max. 13‘000
-
-0-20
-
-0
+ab
 
 21-40
 
@@ -1922,221 +2311,101 @@ max. 13‘000
 
 4
 
+Zusatzbedarf
+
+ambulant oder
+stationär
+
+0
+
+i.d.R. nur stationär
+
+0-20
+
 i.d.R. nur
 ambulant
 (unter
 14 IBBPunkten)
 
-ambulant
-oder
-stationär
+1/1
 
-2
-
-i.d.R. nur stationär
-
-ab
-
-Subjektpauschale
-institutionell
-pro Monat
-(ambulant)
-
-* Stundenansatz Fachleistung institutionell Wohnen Tag: CHF 90.00
-
-Seite 1 von 1
-
-Zusatzbedarf
-
+SGS 853.11 – Anhang 3
 Anhang 3: PERSONALE LEISTUNGEN BETREUTE TAGESGESTALTUNG
 Personale Leistungen Betreute Tagesgestaltung
 IHPStufe
 
-ab
-
-Subjektpauschale
-institutionell
-pro Monat
-(ambulant)
-
-IBB-Punkte
-
-IBBLeistungsbezug
-Stufe
-
-in CHF*
+Stufenmittelwert
+IHP-Stunden
 
 2
 
 1
 
-225
+3.5
 
 5
 
 2
 
-585
+7
 
 9
 
 3
 
-945
+11
 
 13
 
 4
 
-1‘305
+15
 
 17
 
 5
 
-1‘800
+19
 
 24
 
 6
 
-2‘430
+23
 
 31
 
 7
 
-3‘060
+27
 
 38
 
 8
 
-4‘320
+31
 
 59
 
 9
 
-6‘210
+35
 
 80
 
 10
 
-max. 8‘000
-
-0-12
-
-0
-
-13-24
-
-1
-
-25-36
-
-2
-
-37-48
-
-3
-
-49-60
-
-4
-
-i.d.R. nur in IFEG-Institution
-möglich
+max. 89
 
 IHP-Stunden
 pro Monat
 (FLS)
-
-* Stundenansatz Fachleistung institutionell Wohnen Tag: CHF 90.00
-
-Seite 1 von 1
-
-Zusatzbedarf
-
-Anhang 4: PERSONALE LEISTUNGEN BEGLEITETE ARBEIT
-Personale Leistungen Begleitete Arbeit
-IHPStufe
-
-ab
-
-Subjektpauschale
-institutionell
-pro Monat
-(ambulant)
 
 IBB-Punkte
 
 IBBLeistungsbezug
 Stufe
 
-in CHF*
-
-2
-
-1
-
-225
-
-5
-
-2
-
-585
-
-9
-
-3
-
-945
-
-13
-
-4
-
-1‘305
-
-17
-
-5
-
-1‘665
-
-21
-
-6
-
-2‘025
-
-25
-
-7
-
-2‘475
-
-31
-
-8
-
-3‘645
-
-51
-
-9
-
-5‘850
-
-80
-
-10
-
-max. 8‘000
-
 0-12
 
 0
@@ -2160,59 +2429,149 @@ max. 8‘000
 i.d.R. nur in IFEG-Institution
 möglich
 
+ab
+Zusatzbedarf
+
+1/1
+
+SGS 853.11 – Anhang 4
+Anhang 4: PERSONALE LEISTUNGEN BEGLEITETE ARBEIT
+Personale Leistungen Begleitete Arbeit
+IHPStufe
+
+Stufenmittelwert
+IHP-Stunden
+
+IBB-Punkte
+
+2
+
+1
+
+3.5
+
+0-12
+
+0
+
+5
+
+2
+
+7
+
+9
+
+3
+
+11
+
+13-24
+
+1
+
+13
+
+4
+
+15
+
+17
+
+5
+
+19
+
+25-36
+
+2
+
+21
+
+6
+
+23
+
+25
+
+7
+
+27
+
+37-48
+
+3
+
+31
+
+8
+
+31
+
+51
+
+9
+
+35
+
+49-60
+
+4
+
+80
+
+10
+
+max. 89
+
 IHP-Stunden
 pro Monat
 (FLS)
 
-* Stundenansatz Fachleistung institutionell Wohnen Tag: CHF 90.00
+IBBLeistungsbezug
+Stufe
 
-Seite 1 von 1
+i.d.R. nur in IFEG-Institution
+möglich
 
+ab
 Zusatzbedarf
+
+1/1
+
+SGS 853.11 – Anhang 5
 
 Anhang 5: PERSONALE LEISTUNGEN ENTLASTUNG FAMILIÄRES UMFELD
 
+Personale Leistungen
 Entlastung familiäres Umfeld
 
 IBB-Stufe
 
-Entlastung
-in Stunden
+Max. Stundendach
 pro Monat
 
 0
 
 4
 
-148
-
 1
 
 8
-
-296
 
 2
 
 12
 
-444
-
 3
 
 16
 
-592
-
-Max.
-Kostendach
-in CHF*
-
 4
+
 20
-740
-* Stundenansatz Assistenz nicht-institutionell Tagesstruktur Tag: CHF 37.00, kein Abzug
-Hilflosenentschädigung
+
+1/1
 
 Anhang 6: Themenbereiche Referenzsystem (§ 39 Absatz 4 BHV)
 
