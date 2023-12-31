@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227156/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 individuelle Prämienverbilligung in der
 Krankenversicherung *
 (StKB IPV)
-vom 2. April 1996 (Stand 1. Januar 2023)
+vom 2. April 1996 (Stand 1. Januar 2024)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf das Bundesgesetz über die Krankenversicherung vom 18. März
 1994 (KVG) und die Verordnung zum Bundesgesetz über die Krankenversicherung vom 30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung
@@ -40,9 +40,8 @@ Organe
 Der Vollzug der Prämienverbilligung obliegt dem Gesundheits- und Sozialdepartement.
 1
 
-* vgl. Änderungstabelle am Schluss des Erlasses
-
 1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 832.501
 
@@ -166,7 +165,7 @@ Kanton Appenzell Innerrhoden
 
 Die individuelle Prämienverbilligung wird für Kinder auf 80% und für junge
 Erwachsene in Ausbildung auf 50% der Richtprämien angehoben, sofern
-das massgebende Gesamteinkommen Fr. 70'000.-- nicht übersteigt. *
+das massgebende Gesamteinkommen Fr. 75'000.-- nicht übersteigt. *
 5
 
 a) *
@@ -448,27 +447,27 @@ A1. Anhang
 Art. A1-1 *
 1
 
-Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2023 gilt: *
+Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2024 gilt: *
 
 1. *
 
 2.
 
-Die Richtprämien betragen für das Jahr 2023:
+Die Richtprämien betragen für das Jahr 2024:
 a) *
-für Kinder (Jahrgang 2005 und jünger) Fr. 870.--;
+für Kinder (Jahrgang 2006 und jünger) Fr. 957.--;
 b) *
-für junge Erwachsene (Jahrgang 1998 bis 2004) Fr. 2'883.--;
+für junge Erwachsene (Jahrgang 1999 bis 2005) Fr. 3'168.--;
 c) *
-für Erwachsene (Jahrgang 1997 und älter) Fr. 3'948.--.
+für Erwachsene (Jahrgang 1998 und älter) Fr. 4'182.--.
 Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie
 folgt festgelegt:
 a) *
 7% bei einem massgebenden Gesamteinkommen unter
-Fr. 40'000.--;
+Fr. 45'000.--;
 b) *
 12% bei einem massgebenden Gesamteinkommen von
-Fr. 80'000.-- und darüber;
+Fr. 85'000.-- und darüber;
 c) *
 dazwischen steigt der Selbstbehalt schrittweise um 0.125%
 pro Fr. 1'000.-- von 7% auf 12%.
@@ -1943,6 +1942,89 @@ geändert
 
 2022-39
 
+05.12.2023
+
+01.01.2024
+
+Art. 5 Abs. 5
+
+geändert
+
+2023-22
+
+05.12.2023
+
+01.01.2024
+
+Art. A1-1 Abs. 1
+
+geändert
+
+2023-22
+
+05.12.2023
+
+01.01.2024
+
+Art. A1-1 Abs. 1, 1. geändert
+
+2023-22
+
+05.12.2023
+
+01.01.2024
+
+Art. A1-1 Abs. 1,
+1., a)
+
+geändert
+
+2023-22
+
+05.12.2023
+
+01.01.2024
+
+Art. A1-1 Abs. 1,
+1., b)
+
+geändert
+
+2023-22
+
+05.12.2023
+
+01.01.2024
+
+Art. A1-1 Abs. 1,
+1., c)
+
+geändert
+
+2023-22
+
+05.12.2023
+
+01.01.2024
+
+Art. A1-1 Abs. 1,
+2., a)
+
+geändert
+
+2023-22
+
+05.12.2023
+
+01.01.2024
+
+Art. A1-1 Abs. 1,
+2., b)
+
+geändert
+
+2023-22
+
 14
 
 832.501
@@ -2306,6 +2388,16 @@ geändert
 
 2022-39
 
+Art. 5 Abs. 5
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
+
 Art. 5 Abs. 5, a)
 
 16.04.2019
@@ -2616,16 +2708,6 @@ geändert
 
 -
 
-Art. 8 Abs. 4
-
-26.11.2013
-
-01.01.2014
-
-eingefügt
-
--
-
 16
 
 832.501
@@ -2640,6 +2722,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 8 Abs. 4
+
+26.11.2013
+
+01.01.2014
+
+eingefügt
+
+-
 
 Art. 9
 
@@ -2971,16 +3063,6 @@ geändert
 
 -
 
-Art. A1-1
-
-28.02.2012
-
-28.02.2012
-
-geändert
-
--
-
 17
 
 832.501
@@ -2996,6 +3078,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. A1-1
+
+28.02.2012
+
+28.02.2012
+
+geändert
+
+-
 
 Art. A1-1
 
@@ -3127,6 +3219,16 @@ geändert
 
 2022-39
 
+Art. A1-1 Abs. 1
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
+
 Art. A1-1 Abs. 1, 1. 04.12.2018
 
 01.01.2019
@@ -3167,6 +3269,14 @@ geändert
 
 2022-39
 
+Art. A1-1 Abs. 1, 1. 05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
+
 Art. A1-1 Abs. 1,
 1., a)
 
@@ -3223,6 +3333,17 @@ geändert
 2022-39
 
 Art. A1-1 Abs. 1,
+1., a)
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
+
+Art. A1-1 Abs. 1,
 1., b)
 
 04.12.2018
@@ -3243,28 +3364,6 @@ Art. A1-1 Abs. 1,
 geändert
 
 2019-42
-
-Art. A1-1 Abs. 1,
-1., b)
-
-17.11.2020
-
-01.01.2021
-
-geändert
-
-2020-45
-
-Art. A1-1 Abs. 1,
-1., b)
-
-23.11.2021
-
-01.01.2022
-
-geändert
-
-2021-38
 
 18
 
@@ -3284,6 +3383,28 @@ cGS Publikation
 Art. A1-1 Abs. 1,
 1., b)
 
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
+Art. A1-1 Abs. 1,
+1., b)
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+2021-38
+
+Art. A1-1 Abs. 1,
+1., b)
+
 08.11.2022
 
 01.01.2023
@@ -3291,6 +3412,17 @@ Art. A1-1 Abs. 1,
 geändert
 
 2022-39
+
+Art. A1-1 Abs. 1,
+1., b)
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
 
 Art. A1-1 Abs. 1,
 1., c)
@@ -3348,6 +3480,17 @@ geändert
 2022-39
 
 Art. A1-1 Abs. 1,
+1., c)
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
+
+Art. A1-1 Abs. 1,
 2., a)
 
 04.12.2018
@@ -3370,6 +3513,17 @@ geändert
 2020-45
 
 Art. A1-1 Abs. 1,
+2., a)
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
+
+Art. A1-1 Abs. 1,
 2., b)
 
 04.12.2018
@@ -3390,6 +3544,17 @@ Art. A1-1 Abs. 1,
 geändert
 
 2020-45
+
+Art. A1-1 Abs. 1,
+2., b)
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+2023-22
 
 Art. A1-1 Abs. 1,
 2., c)
