@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/384"
 title: "Ordonnance du 18 juin 2021 sur la sécurité et la protection de la santé des travailleurs dans les travaux de construction (Ordonnance sur les travaux de construction, OTConst)"
 short: "OTConst"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/384/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-384-20220101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/384/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-384-20240101-fr-xml-12.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la sécurité et la protection de la santé<br>des travailleur
 
 (Ordonnance sur les travaux de construction, OTConst)
 
-du 18 juin 2021 (État le 1<sup>er</sup> janvier 2022)
+du 18 juin 2021 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -139,7 +139,7 @@ Afin d’assurer la sécurité des passages, il faut:
 - d. qu’il y ait une protection contre les glissades lorsque la pente est supérieure à 10°;
 - e. que les escaliers de plus de cinq marches soient pourvus d’une main courante; en cas de vide sur le côté, un garde-corps périphérique doit être installé en lieu et place d’une main courante.
 
-###### Art. 12 Surfaces, parties de construction et autres couvertures non résistantes à la rupture
+###### Art. 12 Surfaces, parties de construction et autres couvertures <br>non résistantes à la rupture
 
 <sup>1</sup> Dans le cas de surfaces, parties de construction et autres couvertures non résistantes à la rupture, des barrières doivent être installées ou d’autres mesures prises pour empêcher tout accès involontaire. Il convient, le cas échéant, de les couvrir d’une protection solide ou d’y installer une passerelle.
 
@@ -171,7 +171,7 @@ Si, pour atteindre les postes de travail, des différences de niveau de plus de 
 
 <sup>5</sup> Des mesures doivent être prises afin de protéger les travailleurs notamment contre les projections de pierres, de boue et d’eau.
 
-###### Art. 17 Protection contre l’écroulement d’éléments de construction ou la chute d’objets et de matériaux
+###### Art. 17 Protection contre l’écroulement d’éléments de construction <br>ou la chute d’objets et de matériaux
 
 Aux postes de travail et aux passages, des mesures doivent être prises afin que les travailleurs ne soient pas mis en danger par des éléments de construction qui s’écroulent, ou par des objets et des matériaux qui tombent, glissent, roulent ou se déversent.
 
@@ -248,7 +248,7 @@ Un garde-corps périphérique doit être installé dans les endroits non protég
 
 Les ouvertures dans les sols qui présentent un risque de chute ou à travers lesquelles on peut passer le pied doivent être pourvues d’un garde-corps périphérique ou d’une couverture résistante à la rupture et solidement fixée.
 
-###### Art. 26 Échafaudages de façade dans les travaux de construction de bâtiments
+###### Art. 26 Échafaudages de façade dans les travaux de construction <br>de bâtiments
 
 <sup>1</sup> Dans les travaux de construction de bâtiments, un échafaudage de façade doit être installé dès que la hauteur de chute dépasse 3 m.
 
@@ -286,7 +286,7 @@ On ne peut s’engager sur les éléments de toiture ou de plafond préfabriqué
 
 <sup>2</sup> Les prises de courant électrique d’une intensité nominale de 32 A au maximum destinées au branchement d’appareils mobiles doivent obligatoirement être équipées d’un disjoncteur de protection à courant de défaut de 30 mA au maximum.
 
-<sup>3</sup> ...[^4]
+<sup>3</sup> Les circuits pour l’alimentation de prises avec un courant assigné de plus de 32 A doivent être protégés par un dispositif de protection à courant différentiel-résiduel.
 
 ## Section 6 Milieu de travail
 
@@ -305,7 +305,7 @@ On ne peut s’engager sur les éléments de toiture ou de plafond préfabriqué
 Il convient de veiller à ce que:
 
 - a. l’air ambiant aux postes de travail contienne entre 19 et 21 % de volume d’oxygène;
-- b. les valeurs limites des substances dangereuses pour la santé dans l’air visées dans les directives sur la concentration admissible aux postes de travail selon l’art. 50, al. 3, OPA[^5] ne soient pas dépassées.
+- b. les valeurs limites des substances dangereuses pour la santé dans l’air visées dans les directives sur la concentration admissible aux postes de travail selon l’art. 50, al. 3, OPA[^4] ne soient pas dépassées.
 
 <sup>2</sup>
 
@@ -350,7 +350,7 @@ Si les mesures visées à l’al. 1 ne sont pas possibles d’un point de vue te
 
 ###### Art. 36 Bruit
 
-Si le niveau d’exposition sonore ne peut pas être ramené, par des mesures techniques ou organisationnelles, au-dessous de la valeur limite prévue par les directives sur les valeurs admissibles des agents physiques aux postes de travail selon l’art. 50, al. 3, OPA[^6], des moyens de protection de l’ouïe appropriés doivent être portés.
+Si le niveau d’exposition sonore ne peut pas être ramené, par des mesures techniques ou organisationnelles, au-dessous de la valeur limite prévue par les directives sur les valeurs admissibles des agents physiques aux postes de travail selon l’art. 50, al. 3, OPA[^5], des moyens de protection de l’ouïe appropriés doivent être portés.
 
 ###### Art. 37 Soleil, forte chaleur et froid
 
@@ -406,7 +406,7 @@ Pour les toits dont la pente est inférieure ou égale à 60°, les règles suiv
 
 <sup>3</sup> Sur les toits dont la pente est supérieure à 60°, les travaux ne peuvent être effectués, indépendamment de la hauteur de chute, qu’à partir d’un échafaudage ou d’une plateforme élévatrice mobile de personnel.
 
-###### Art. 42 Paroi de retenue sur le toit lors de travaux effectués sur des toits existants
+###### Art. 42 Paroi de retenue sur le toit lors de travaux effectués <br>sur des toits existants
 
 <sup>1</sup> Pour les travaux effectués sur des toits existants dont la pente est inférieure ou égale à 45°, une paroi de retenue peut être installée en dérogation à l’art. 41, al. 2, let. a à c.
 
@@ -416,7 +416,7 @@ Pour les toits dont la pente est inférieure ou égale à 60°, les règles suiv
 
 <sup>4</sup> La paroi de retenue doit être fixée directement le long du chéneau, surmonter le niveau de celui-ci d’au moins 80 cm, avoir une hauteur de construction d’au moins 100 cm et être solidement amarrée à la structure porteuse du toit.
 
-###### Art. 43 Protection contre les chutes à travers des ouvertures entre le pont de ferblantier et la façade
+###### Art. 43 Protection contre les chutes à travers des ouvertures entre le pont <br>de ferblantier et la façade
 
 Si la distance entre le platelage du pont de ferblantier et la façade est supérieure à 30 cm, des mesures permettant d’éviter les chutes à travers cette ouverture doivent être prises.
 
@@ -457,7 +457,7 @@ Dans tous les cas, il convient de prendre les mesures suivantes:
 
 ###### Art. 47 Capacités de charge et de résistance
 
-<sup>1</sup> Seuls les échafaudages et les éléments d’échafaudage qui répondent aux exigences relatives à leur mise sur le marché conformément à la loi fédérale du 12 juin 2009 sur la sécurité des produits[^7] peuvent être utilisés.
+<sup>1</sup> Seuls les échafaudages et les éléments d’échafaudage qui répondent aux exigences relatives à leur mise sur le marché conformément à la loi fédérale du 12 juin 2009 sur la sécurité des produits[^6] peuvent être utilisés.
 
 <sup>2</sup>
 
@@ -472,7 +472,7 @@ Les échafaudages et les éléments d’échafaudage doivent pouvoir supporter t
 
 ###### Art. 48 Composants d’échafaudages à ne pas utiliser
 
-<sub>Les composants d’échafaudages courbés, pliés, corrodés ou endommagés de toute autre façon ne peuvent être utilisés.</sub>
+Les composants d’échafaudages courbés, pliés, corrodés ou endommagés de toute autre façon ne peuvent être utilisés.
 
 ###### Art. 49 Fondations
 
@@ -508,9 +508,9 @@ Pour les travaux suivants, il ne sera fait usage que d’échafaudages de servic
 
 |  | Charge utile<br>en kN par m<sup>2</sup> | Largeur minimale<br>du platelage (aussi<br>entre les montants) | Désignation |
 |---|---|---|---|
-| Travaux avec du matériel<br>léger, comme les travaux de crépissage ou de peinture | 2,00 | 60 cm | Échafaudage de service<br>léger tel qu’un échafaudage pour travaux de crépissage ou de peinture |
+| Travaux avec du matériel<br>léger, comme les travaux de<br>crépissage ou de peinture | 2,00 | 60 cm | Échafaudage de service<br>léger tel qu’un échafaudage pour travaux de crépissage ou de peinture |
 | Travaux avec stockage de<br>matériaux, comme les travaux<br>de maçonnerie | 3,00 | 90 cm | Échafaudage de service<br>lourd tel qu’un échafaudage pour travaux de maçonnerie |
-| Travaux avec du matériel lourd, comme la pose<br>d’éléments préfabriqués | 4,50 | 90 cm | Échafaudage de service<br>très lourd tel qu’un échafaudage pour travaux de taille de pierres |
+| Travaux avec du matériel<br>lourd, comme la pose<br>d’éléments préfabriqués | 4,50 | 90 cm | Échafaudage de service<br>très lourd tel qu’un échafaudage pour travaux de taille de pierres |
 
 ###### Art. 56 Accès aux postes de travail
 
@@ -567,7 +567,7 @@ Le montage et le démontage des échafaudages de service doivent être effectué
 
 <sup>2</sup> Les matériaux superflus ou dangereux tels que gravats, neige et glace doivent être enlevés des platelages et des accès.
 
-###### Art. 62 Charge utile d’un échafaudage de service ou d’un pont de réception des matériaux
+###### Art. 62 Charge utile d’un échafaudage de service ou d’un pont <br>de réception des matériaux
 
 <sup>1</sup> La charge utile d’un échafaudage de service doit être indiquée bien visiblement sur un panneau à chaque accès.
 
@@ -652,11 +652,14 @@ Les dépôts de matériel de construction et de matériaux d’excavation doiven
 
 <sup>1</sup> Pour accéder aux terrassements, ainsi que dans les fouilles et les puits, il faut utiliser des équipements de travail sûrs, notamment des escaliers. Les escaliers doivent être interrompus par des paliers intermédiaires distants de 5 m au maximum les uns des autres.
 
-- [tab] <sup>2</sup> En lieu et place d’escaliers, on peut recourir à des échelles:
+<sup>2</sup>
+
+En lieu et place d’escaliers, on peut recourir à des échelles:
+
 - a. pour accéder aux terrassements: jusqu’à une profondeur de 5 m et s’il n’est pas possible d’utiliser des escaliers pour des raisons techniques;
 - b. dans les fouilles et les puits: jusqu’à une profondeur de 5 m.
 
-###### Art. 74 Empêchement de franchir le bord des fouilles, des terrassements, des puits et des talus
+###### Art. 74 Empêchement de franchir le bord des fouilles, des terrassements, <br>des puits et des talus
 
 À proximité des voies de circulation et des zones de déversement de matériaux, il y a lieu de prendre les mesures appropriées pour éviter le franchissement du bord des fouilles, des terrassements, des puits et des talus, notamment par:
 
@@ -743,7 +746,7 @@ Il y a notamment lieu de veiller à ce que:
 - a. l’accès aux zones dangereuses soit empêché par des parois de protection, des barrages ou des postes de surveillance;
 - b. les travaux ne soient effectués que sous la surveillance permanente d’une personne compétente.
 
-## Section 2 Dispositions concernant les entreprises de désamiantage reconnues
+## Section 2 <br>Dispositions concernant les entreprises de désamiantage reconnues
 
 ###### Art. 82 Principe
 
@@ -770,7 +773,7 @@ Sont notamment considérés comme travaux au sens de l’al. 1 l’élimination 
 Sont reconnues les entreprises de désamiantage qui remplissent les conditions suivantes:
 
 - a. elles emploient un de leurs travailleurs en qualité de spécialiste en désamiantage conformément à l’art. 84 et garantissent qu’un tel spécialiste est présent et surveille les travaux durant l’assainissement;
-- b. elles emploient au moins deux autres de leurs travailleurs qui ont été instruits spécialement à cet effet conformément à l’art. 6 OPA[^8] et qui ont été annoncés à la CNA conformément aux art. 70 à 89 OPA;
+- b. elles emploient au moins deux autres de leurs travailleurs qui ont été instruits spécialement à cet effet conformément à l’art. 6 OPA[^7] et qui ont été annoncés à la CNA conformément aux art. 70 à 89 OPA;
 - c. elles disposent des équipements de travail requis et d’un plan de maintenance correspondant;
 - d. elles garantissent qu’elles observent le droit applicable, notamment les dispositions de la présente ordonnance.
 
@@ -793,7 +796,7 @@ Les spécialistes en désamiantage doivent notamment pouvoir attester de connais
 
 <sup>2</sup> La formation continue vise à approfondir les connaissances techniques des spécialistes en désamiantage visées à l’art. 84 et à les maintenir à jour.
 
-###### Art. 86 Obligation d’annoncer les travaux pour les entreprises de désamiantage
+###### Art. 86 Obligation d’annoncer les travaux pour les entreprises <br>de désamiantage
 
 <sup>1</sup> Les entreprises de désamiantage sont tenues d’annoncer à la CNA, au moins 14 jours avant leur exécution, tous les travaux de désamiantage.
 
@@ -853,7 +856,7 @@ Les moteurs à combustion, qui fonctionnent avec des carburants dont le point d�
 
 Les travaux souterrains ne peuvent être exécutés que si un éclairage de secours est installé ou que chaque personne dispose d’une lampe individuelle.
 
-###### Art. 95 Travaux dans les tunnels ferroviaires ou routiers sans interruption du trafic
+###### Art. 95 Travaux dans les tunnels ferroviaires ou routiers sans interruption <br>du trafic
 
 Pendant la durée des travaux dans les tunnels ferroviaires ou routiers sans interruption du trafic, il convient de veiller par des mesures appropriées à ce qu’aucun travailleur ne soit mis en danger par la circulation des trains ou des véhicules.
 
@@ -871,7 +874,7 @@ Les installations techniques telles que la ventilation et l’amenée d’air fr
 
 Les cheminements le long des pistes de circulation et des voies ferrées doivent être séparés de ces dernières par des mesures techniques. Ne tombent pas sous le coup de cette disposition les travaux de contrôle et les travaux d’entretien mineurs sur et dans les tunnels existants.
 
-###### Art. 99 Protection en cas d’effondrement de la roche ou de venue d’eau et consolidation de la roche
+###### Art. 99 Protection en cas d’effondrement de la roche ou de venue d’eau <br>et consolidation de la roche
 
 <sup>1</sup> Des sondages doivent être effectués, avant le début des travaux d’excavation, là où il existe un danger d’éboulement ou d’effondrement de la roche, ou de venue d’eau.
 
@@ -963,8 +966,10 @@ Les travaux sur des installations thermiques et sur des cheminées d’usine ne 
 
 - a. qui sont en mesure d’exécuter les travaux qui leur sont confiés de manière fiable et sûre;
 - b. qui peuvent se faire comprendre sur le lieu de travail.
-- [tab] <sup>2</sup> Les travailleurs doivent avoir été instruits pour l’exécution de ces travaux conformément à l’art. 6 OPA[^9].
-- [tab] <sup>3</sup> Au moins une personne par poste de travail doit disposer d’une formation appropriée pour les travaux sur les installations thermiques et les cheminées d’usine. Cette personne doit être en permanence sur place durant les travaux.
+
+<sup>2</sup> Les travailleurs doivent avoir été instruits pour l’exécution de ces travaux conformément à l’art. 6 OPA[^8].
+
+<sup>3</sup> Au moins une personne par poste de travail doit disposer d’une formation appropriée pour les travaux sur les installations thermiques et les cheminées d’usine. Cette personne doit être en permanence sur place durant les travaux.
 
 ###### Art. 113 Dispositifs de régulation et de commutation
 
@@ -978,7 +983,7 @@ Pour les travaux sur les installations thermiques accessibles et sur les chemin�
 - b. la fiche électrique du brûleur, du ventilateur ou de l’alimentation en combustible doit être débranchée, et la prise verrouillée au moyen d’un cadenas;
 - c. un panneau de signalisation doit être apposé à proximité de l’interrupteur de sécurité à l’entrée de l’installation thermique ou de la cheminée d’usine.
 
-###### Art. 114 Travaux sur des installations thermiques accessibles et sur des cheminées d’usine
+###### Art. 114 Travaux sur des installations thermiques accessibles <br>et sur des cheminées d’usine
 
 <sup>1</sup> Les travaux sur des installations thermiques accessibles et sur des cheminées d’usine doivent être surveillés par une personne qui se trouve en dehors de la zone de danger.
 
@@ -986,7 +991,7 @@ Pour les travaux sur les installations thermiques accessibles et sur les chemin�
 
 <sup>3</sup> Si les gaz nocifs ne peuvent être évacués, l’accès à une installation thermique accessible ou l’ascension d’une cheminée d’usine impose de porter un appareil de protection respiratoire indépendant de l’air ambiant.
 
-###### Art. 115 Accès aux installations pour l’évacuation des gaz résiduaires sur les toits
+###### Art. 115 Accès aux installations pour l’évacuation des gaz résiduaires <br>sur les toits
 
 <sup>1</sup> L’accès aux installations pour l’évacuation des gaz résiduaires sur les toits est autorisé si les dispositifs fixes de sécurité nécessaires sont disponibles, en particulier des passerelles ou des échelles fixes entre les ouvertures dans le toit et l’installation concernée.
 
@@ -1024,7 +1029,7 @@ Pour les travaux sur les installations thermiques accessibles et sur les chemin�
 
 <sup>1</sup> Les travailleurs auxquels il est fait appel pour exécuter des travaux dans des conduites doivent être surveillés en permanence par une personne se trouvant à l’extérieur.
 
-- [tab] <sup>2</sup> Dans des conduites dont l’espace utile varie entre 600 et 800 mm, les travaux doivent être effectués au moyen d’équipements de travail commandés de l’extérieur (robots).
+<sup>2</sup> Dans des conduites dont l’espace utile varie entre 600 et 800 mm, les travaux doivent être effectués au moyen d’équipements de travail commandés de l’extérieur (robots).
 
 <sup>3</sup>
 
@@ -1046,13 +1051,13 @@ Les décisions de la CNA fondées sur l’art. 83 peuvent être attaquées par v
 
 ###### Art. 121 Exécution
 
-L’exécution de la présente ordonnance est régie par les dispositions d’exécution de la LAA et en particulier de l’OPA[^10]. L’organe d’exécution compétent coordonne ses activités avec celles des organes d’exécution de la LTr.
+L’exécution de la présente ordonnance est régie par les dispositions d’exécution de la LAA et en particulier de l’OPA[^9]. L’organe d’exécution compétent coordonne ses activités avec celles des organes d’exécution de la LTr.
 
 ###### Art. 122 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 29 juin 2005 sur les travaux de construction[^11] est abrogée.
+<sup>1</sup> L’ordonnance du 29 juin 2005 sur les travaux de construction[^10] est abrogée.
 
-<sup>2</sup> ...[^12]
+<sup>2</sup> ...[^11]
 
 ###### Art. 123 Disposition transitoire
 
@@ -1067,12 +1072,11 @@ Un échafaudage de service ou un garde-corps périphérique dont l’arête sup�
 [^1]: RS 832.20
 [^2]: RS 822.11
 [^3]: RS 832.30
-[^4]: Entre en vigueur le 1er janv. 2024 (voir art. 124 al. 2).
+[^4]: RS 832.30
 [^5]: RS 832.30
-[^6]: RS 832.30
-[^7]: RS 930.11
+[^6]: RS 930.11
+[^7]: RS 832.30
 [^8]: RS 832.30
 [^9]: RS 832.30
-[^10]: RS 832.30
-[^11]: [RO 2005 4289; 2006 1263; 2008 3685; 2010 2583 annexe 4 ch. II 10; 2011 3537]
-[^12]: La mod. peut être consultée au RO 2021 384.
+[^10]: [RO 2005 4289; 2006 1263; 2008 3685; 2010 2583 annexe 4 ch. II 10; 2011 3537]
+[^11]: La mod. peut être consultée au RO 2021 384.

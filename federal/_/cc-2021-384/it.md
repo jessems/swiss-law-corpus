@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/384"
 title: "Ordinanza del 21 giugno 2021 sulla sicurezza e la protezione della salute dei lavoratori nei lavori di costruzione (Ordinanza sui lavori di costruzione, OLCostr)"
 short: "OLCostr"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/384/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-384-20220101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/384/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-384-20240101-it-xml-12.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla sicurezza e la protezione della salute dei lavoratori<br>nei 
 
 (Ordinanza sui lavori di costruzione, OLCostr)
 
-del 18 giugno 2021 (Stato 1° gennaio 2022)
+del 18 giugno 2021 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -33,7 +33,7 @@ La presente ordinanza stabilisce i provvedimenti da adottare per garantire la si
 
 Ai sensi della presente ordinanza si intende per:
 
-- a. *lavori di costruzione:* la realizzazione, la riparazione, la modifica, la manutenzione, il controllo, lo smantellamento e la demolizione di costruzioni, compresi i lavori preparatori e finali, segnatamente i lavori sui tetti, sui ponteggi e con i ponteggi, i lavori negli scavi, nei pozzi e negli scavi generali, i lavori di estrazione di pietra, ghiaia e sabbia, i lavori agli impianti termici e ai camini di fabbrica, i lavori in sospensione a corde portanti, i lavori alle canalizzazioni e all’interno delle canalizzazioni nonché i lavori in sotterraneo e la lavorazione della pietra;
+- *a.* *lavori di costruzione:* la realizzazione, la riparazione, la modifica, la manutenzione, il controllo, lo smantellamento e la demolizione di costruzioni, compresi i lavori preparatori e finali, segnatamente i lavori sui tetti, sui ponteggi e con i ponteggi, i lavori negli scavi, nei pozzi e negli scavi generali, i lavori di estrazione di pietra, ghiaia e sabbia, i lavori agli impianti termici e ai camini di fabbrica, i lavori in sospensione a corde portanti, i lavori alle canalizzazioni e all’interno delle canalizzazioni nonché i lavori in sotterraneo e la lavorazione della pietra;
 - b.
   *altezza di caduta:*
   - 1. per le superfici di lavoro e le superfici praticabili la cui inclinazione è inferiore o uguale a 60°, la differenza di altezza tra il bordo con rischio di caduta e il punto d’impatto più basso,
@@ -75,7 +75,7 @@ Sono considerate misure proprie al cantiere le misure prese nei lavori di costru
 
 <sup>2</sup> Il piano di sicurezza dev’essere redatto in forma scritta o in un’altra forma che consenta la prova per testo.
 
-###### Art. 5 Organizzazione della sicurezza sul lavoro e della protezione della salute
+###### Art. 5 Organizzazione della sicurezza sul lavoro e della protezione <br>della salute
 
 <sup>1</sup> Il datore di lavoro deve designare in ogni cantiere una persona competente per la sicurezza sul lavoro e per la protezione della salute; questa persona deve potere dare istruzioni in materia ai lavoratori.
 
@@ -99,7 +99,9 @@ Sono considerate misure proprie al cantiere le misure prese nei lavori di costru
 - h. nei lavori di costruzione di ponteggi;
 - i. nei lavori alle canalizzazioni e all’interno delle canalizzazioni.
 
-3 In ogni caso occorre indossare un casco di protezione con cinturino sottogola per:
+<sup>3</sup>
+
+In ogni caso occorre indossare un casco di protezione con cinturino sottogola per:
 
 - a. i lavori con dispositivi di protezione individuale contro le cadute (fune di sicurezza);
 - b. i lavori in sospensione a corde portanti;
@@ -137,7 +139,7 @@ Per garantire la sicurezza delle vie di passaggio occorre inoltre provvedere a c
 - d. vi sia una protezione antisdrucciolo quando l’inclinazione è superiore a 10 gradi;
 - e. le scale a rampa con di più di cinque gradini siano munite di un corrimano; se vi è un lato con pericolo di caduta, al posto del corrimano deve essere installata una protezione laterale.
 
-###### Art. 12 Superfici, parti di costruzione e rivestimenti non resistenti alla rottura
+###### Art. 12 Superfici, parti di costruzione e rivestimenti non resistenti <br>alla rottura
 
 <sup>1</sup> Le superfici, le parti di costruzione e i rivestimenti non resistenti alla rottura devono essere protetti da protezioni laterali o devono essere prese altre misure per evitare di accedervi inavvertitamente. Se necessario occorre proteggerli mediante una copertura solida o installandovi una passerella.
 
@@ -284,7 +286,7 @@ Si può salire su elementi prefabbricati per coperture di tetti e per solette so
 
 <sup>2</sup> Le prese elettriche con corrente di intensità nominale massima di 32 A utilizzate per l’alimentazione di apparecchi mobili devono essere obbligatoriamente equipaggiate con un interruttore protettivo a corrente di difetto con corrente nominale massima di scatto di 30 mA.
 
-<sup>3</sup> ...[^4]
+<sup>3</sup> I circuiti elettrici che alimentano prese elettriche con una corrente nominale superiore a 32 A devono essere protetti mediante dispositivi protettivi a corrente di difetto.
 
 ## Sezione 6: Ambiente di lavoro
 
@@ -303,7 +305,7 @@ Si può salire su elementi prefabbricati per coperture di tetti e per solette so
 Occorre provvedere affinché:
 
 - a. l’aria dei posti di lavoro contenga tra il 19 e il 21 per cento in volume di ossigeno;
-- b. non vengano superati i valori limite delle sostanze pericolose per la salute presenti nell’aria ai sensi delle direttive sulle concentrazioni massime ammissibili nei posti di lavoro, in conformità all’articolo 50 capoverso 3 OPI[^5].
+- b. non vengano superati i valori limite delle sostanze pericolose per la salute presenti nell’aria ai sensi delle direttive sulle concentrazioni massime ammissibili nei posti di lavoro, in conformità all’articolo 50 capoverso 3 OPI[^4].
 
 <sup>2</sup>
 
@@ -348,7 +350,7 @@ Se le misure di cui al capoverso 1 non sono tecnicamente possibili, occorre:
 
 ###### Art. 36 Rumore
 
-Se misure tecniche e organizzative si dimostrano insufficienti a portare l’inquinamento fonico al di sotto del valore limite previsto dalle direttive sui valori ammissibili degli agenti fisici nei posti di lavoro, emanate in conformità all’articolo 50 capoverso 3 OPI[^6], devono essere portati adeguati mezzi di protezione auricolari.
+Se misure tecniche e organizzative si dimostrano insufficienti a portare l’inquinamento fonico al di sotto del valore limite previsto dalle direttive sui valori ammissibili degli agenti fisici nei posti di lavoro, emanate in conformità all’articolo 50 capoverso 3 OPI[^5], devono essere portati adeguati mezzi di protezione auricolari.
 
 ###### Art. 37 Sole, caldo e freddo
 
@@ -455,7 +457,7 @@ Vanno prese in ogni caso le seguenti misure:
 
 ###### Art. 47 Portata e resistenza
 
-<sup>1</sup> Devono essere utilizzati soltanto i ponteggi e gli elementi di ponteggi che soddisfano i requisiti in materia d’immissione in commercio secondo la legge federale del 12 giugno 2009[^7] sulla sicurezza dei prodotti.
+<sup>1</sup> Devono essere utilizzati soltanto i ponteggi e gli elementi di ponteggi che soddisfano i requisiti in materia d’immissione in commercio secondo la legge federale del 12 giugno 2009[^6] sulla sicurezza dei prodotti.
 
 <sup>2</sup>
 
@@ -680,8 +682,8 @@ Per le scarpate è richiesta una prova di sicurezza di un ingegnere specializzat
 - a. la scarpata sia più alta di 4 m;
 - b.
   non vengano osservati i seguenti rapporti tra verticale e orizzontale:
-  - 1. al massimo 2 : 1 nei materiali ben compatti e nei materiali mediamente compatti ma ancora stabili,
-  - 2. al massimo 1 : 1 nei terreni franosi;
+  - 1. al massimo 2: 1 nei materiali ben compatti e nei materiali mediamente compatti ma ancora stabili,
+  - 2. al massimo 1: 1 nei terreni franosi;
 - c. la scarpata debba molto probabilmente essere sollecitata da carichi supplementari quali veicoli, macchine edili o depositi di materiale; oppure
 - d. vi siano infiltrazioni d’acqua di pendio oppure il piede della scarpata si trovi in corrispondenza dell’acqua di falda.
 
@@ -744,7 +746,7 @@ Si deve garantire segnatamente che:
 - a. l’accesso alle zone pericolose sia impedito con pareti di protezione, sbarramenti o posti di sorveglianza;
 - b. i lavori siano eseguiti solo sotto la continua sorveglianza di una persona competente.
 
-## Sezione 2: Disposizioni applicabili alle ditte riconosciute specializzate in bonifiche da amianto
+## Sezione 2: Disposizioni applicabili alle ditte riconosciute specializzate <br>in bonifiche da amianto
 
 ###### Art. 82 Principio
 
@@ -771,7 +773,7 @@ Sono considerati lavori di bonifica secondo il capoverso 1 in particolare l’el
 Le ditte specializzate in bonifiche da amianto sono riconosciute se:
 
 - a. impiegano un lavoratore proprio come specialista in bonifiche da amianto secondo l’articolo 84 e garantiscono che tale specialista sia presente ai lavori di bonifica da amianto e li sorvegli;
-- b. impiegano almeno altri due lavoratori propri che sono stati istruiti per tali lavori secondo l’articolo 6 OPI[^8] e annunciati all’INSAI secondo gli articoli 70 ̶ 89 OPI;
+- b. impiegano almeno altri due lavoratori propri che sono stati istruiti per tali lavori secondo l’articolo 6 OPI[^7] e annunciati all’INSAI secondo gli articoli 70 ̶ 89 OPI;
 - c. dispongono delle attrezzature di lavoro necessarie e di una pianificazione della loro manutenzione;
 - d. garantiscono l’osservanza del diritto applicabile, segnatamente della presente ordinanza.
 
@@ -864,7 +866,7 @@ Per tutta la durata dei lavori nelle gallerie in presenza di traffico ferroviari
 
 <sup>2</sup> I mezzi di trasporto, siano essi veicoli di trasporto o macchine edili, devono essere equipaggiati e caricati in modo tale che in qualsiasi momento il conducente possa vedere e sorvegliare la zona pericolosa attorno al proprio veicolo nel senso di marcia.
 
-###### Art. 97 Protezione delle installazioni tecniche e dei depositi di sostanze pericolose
+###### Art. 97 Protezione delle installazioni tecniche e dei depositi <br>di sostanze pericolose
 
 Le installazioni tecniche quali la ventilazione, l’alimentazione di aria pura e i depositi di sostanze pericolose che, se danneggiate, potrebbero costituire un pericolo per le persone, devono essere protette.
 
@@ -872,7 +874,7 @@ Le installazioni tecniche quali la ventilazione, l’alimentazione di aria pura 
 
 Le vie di passaggio pedonali lungo piste di circolazione e binari devono essere da questi separate con adeguate misure tecniche. Da queste misure sono esclusi i lavori di controllo e i lavori di manutenzione minori eseguiti all’esterno e all’interno delle gallerie esistenti.
 
-###### Art. 99 Protezione da franamenti di roccia e venute d’acqua e messa in sicurezza delle cavità
+###### Art. 99 Protezione da franamenti di roccia e venute d’acqua <br>e messa in sicurezza delle cavità
 
 <sup>1</sup> Laddove esista il pericolo di cedimenti o franamenti di roccia così come di venute d’acqua, si devono eseguire prospezioni preliminari prima dell’inizio dei lavori di scavo.
 
@@ -965,7 +967,7 @@ Per lavori a impianti termici e camini di fabbrica possono essere impiegati unic
 - a. sono in grado di svolgere in modo sicuro e affidabile i compiti loro affidati;
 - b. sono in grado di farsi capire sul posto di lavoro.
 
-<sup>2</sup> I lavoratoti devono essere stati istruiti per effettuare questi lavori secondo l’articolo 6 OPI[^9].
+<sup>2</sup> I lavoratoti devono essere stati istruiti per effettuare questi lavori secondo l’articolo 6 OPI[^8].
 
 <sup>3</sup> Almeno una persona per posto di lavoro deve disporre di una formazione adeguata ai lavori agli impianti termici e ai camini di fabbrica. Durante i lavori questa persona deve essere sempre presente sul posto.
 
@@ -1049,13 +1051,13 @@ Contro le decisioni dell’INSAI secondo l’articolo 83 può essere interposto 
 
 ###### Art. 121 Esecuzione
 
-L’esecuzione della presente ordinanza è retta dalle disposizioni di esecuzione della LAINF e in particolare dell’OPI[^10]. L’organo d’esecuzione competente coordina le sue attività con quelle degli organi di esecuzione della LL.
+L’esecuzione della presente ordinanza è retta dalle disposizioni di esecuzione della LAINF e in particolare dell’OPI[^9]. L’organo d’esecuzione competente coordina le sue attività con quelle degli organi di esecuzione della LL.
 
 ###### Art. 122 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 29 giugno 2005[^11] sui lavori di costruzione è abrogata.
+<sup>1</sup> L’ordinanza del 29 giugno 2005[^10] sui lavori di costruzione è abrogata.
 
-<sup>2</sup> ....[^12]
+<sup>2</sup> ....[^11]
 
 ###### Art. 123 Disposizione transitoria
 
@@ -1070,12 +1072,11 @@ In deroga all’articolo 22 capoverso 2 resta consentito l’impiego di ponteggi
 [^1]: RS 832.20
 [^2]: RS 822.11
 [^3]: RS 832.30
-[^4]: In vigore dal 1° gen. 2024 (art. 124 cpv. 2).
+[^4]: RS 832.30
 [^5]: RS 832.30
-[^6]: RS 832.30
-[^7]: RS 930.11
+[^6]: RS 930.11
+[^7]: RS 832.30
 [^8]: RS 832.30
 [^9]: RS 832.30
-[^10]: RS 832.30
-[^11]: [RU 2005 4289; 2006 1263; 2008 3685; 2010 2583 all. 4 n. II 10; 2011 3537]
-[^12]: La mod. può essere consultata alla RU 2021 384.
+[^10]: [RU 2005 4289; 2006 1263; 2008 3685; 2010 2583 all. 4 n. II 10; 2011 3537]
+[^11]: La mod. può essere consultata alla RU 2021 384.
