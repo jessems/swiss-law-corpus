@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Loi fédérale du 29 avril 1998 sur l'agriculture (Loi sur l'agriculture, LAgr)"
 short: "LAgr"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20230701-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20240101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’agriculture
 
 (Loi sur l’agriculture, LAgr)
 
-du 29 avril 1998 (État le 1<sup>er</sup> juillet 2023)
+du 29 avril 1998 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1664,13 +1664,25 @@ Le Conseil fédéral édicte les dispositions relatives à l’étiquetage et à
 
 Le Conseil fédéral peut astreindre les producteurs de moyens de production et les commerçants à indiquer les quantités de moyens de production mises en circulation en Suisse.
 
+###### Art. 164a[^207] Obligation de communiquer concernant les livraisons d’éléments fertilisants
+
+<sup>1</sup> Les livraisons d’aliments concentrés et d’engrais doivent être communiquées à la Confédération, afin que cette dernière puisse dresser un bilan des excédents d’éléments fertilisants à l’échelon national et régional.
+
+<sup>2</sup> Le Conseil fédéral détermine le cercle des personnes soumises à l’obligation de communiquer et règle en particulier quelles données sont à saisir et à quelle instance elles doivent être communiquées.
+
+###### Art. 164b[^208] Obligation de communiquer concernant les produits phytosanitaires
+
+<sup>1</sup> Quiconque met sur le marché des produits phytosanitaires est tenu de le communiquer à ce propos des données à la Confédération.
+
+<sup>2</sup> Le Conseil fédéral règle en particulier quelles données sont à saisir et à quelle instance elles doivent être communiquées.
+
 ###### Art. 165 Renseignements
 
 <sup>1</sup> Quiconque met en circulation des moyens de production est tenu de renseigner les acquéreurs sur leurs caractéristiques et leurs possibilités d’utilisation.
 
 <sup>2</sup> Les services fédéraux compétents sont habilités à renseigner le public sur les caractéristiques et les possibilités d’utilisation des moyens de production.
 
-# Titre 7a[^207] Autres dispositions
+# Titre 7a[^209] Autres dispositions
 
 ## Chapitre 1 Mesures de précaution
 
@@ -1716,8 +1728,8 @@ L’OFAG peut notamment, au titre de mesures de précaution:
 
 L’OFAG peut transmettre les données ou les rendre accessibles en ligne aux autorités et personnes suivantes:
 
-- a. l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^208]: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et une production primaire irréprochable;
-- b. l’Office fédéral de la santé publique (OFSP)[^209]: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires et la protection des consommateurs contre la tromperie;
+- a. l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^210]: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et une production primaire irréprochable;
+- b. l’Office fédéral de la santé publique (OFSP)[^211]: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires et la protection des consommateurs contre la tromperie;
 - c. l’Office fédéral de l’environnement (OFEV): pour soutenir l’exécution de la législation sur la protection de l’environnement, de la nature et du paysage et de celle sur la protection des eaux;
 - d. d’autres services fédéraux: pour l’accomplissement des tâches qui leur sont confiées, pour autant que le Conseil fédéral le prévoie;
 - e. les autorités d’exécution cantonales: pour l’exécution des tâches légales faisant partie de leur domaine de compétence;
@@ -1728,7 +1740,7 @@ L’OFAG peut transmettre les données ou les rendre accessibles en ligne aux au
 
 <sup>1</sup> L’OFAG gère un système d’information pour la planification, l’enregistrement et l’administration des contrôles prévus par la présente loi et pour l’évaluation des résultats de ces contrôles. Le système d’information sert notamment au contrôle des paiements directs.
 
-<sup>2</sup> Le système d’information de l’OFAG fait partie intégrante du système d’information central, commun à l’OFAG, l’OSAV et l’OFSP[^210], qui suit toute la chaîne alimentaire et vise à garantir la sécurité des denrées alimentaires, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et une production primaire irréprochable.
+<sup>2</sup> Le système d’information de l’OFAG fait partie intégrante du système d’information central, commun à l’OFAG, l’OSAV et l’OFSP[^212], qui suit toute la chaîne alimentaire et vise à garantir la sécurité des denrées alimentaires, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et une production primaire irréprochable.
 
 <sup>3</sup>
 
@@ -1742,7 +1754,7 @@ Le système d’information de l’OFAG comprend des données personnelles, y co
 Dans le cadre de leurs tâches légales, les autorités suivantes et d’autres ayants droit peuvent traiter des données en ligne dans le système d’information:
 
 - a. l’OSAV: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et une production primaire irréprochable;
-- b. l’OFSP[^211]: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires et la protection des consommateurs contre la tromperie;
+- b. l’OFSP[^213]: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires et la protection des consommateurs contre la tromperie;
 - c. les autorités d’exécution cantonales et les organisations qu’elles ont mandatées pour effectuer des contrôles: pour accomplir les tâches relevant de leur domaine de compétence;
 - d. des tiers chargés de tâches d’exécution.
 
@@ -1751,7 +1763,7 @@ Dans le cadre de leurs tâches légales, les autorités suivantes et d’autres 
 Dans le cadre de leurs tâches légales, les services et les personnes suivants peuvent accéder en ligne aux données enregistrées dans le système d’information:
 
 - a. l’OSAV: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires, la sécurité des aliments pour animaux, la santé des animaux, la protection des animaux et une production primaire irréprochable;
-- b. l’OFSP[^212]: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires et la protection des consommateurs contre la tromperie;
+- b. l’OFSP[^214]: pour garantir la sécurité des denrées alimentaires, l’hygiène des denrées alimentaires et la protection des consommateurs contre la tromperie;
 - c. l’OFEV: pour soutenir l’exécution de la législation sur la protection de l’environnement, de la nature et du paysage et de celle sur la protection des eaux;
 - d. d’autres services fédéraux: pour accomplir les tâches qui leur sont confiées, pour autant que le Conseil fédéral le prévoie;
 - e. les autorités d’exécution cantonales et les organisations qu’elles ont mandatées pour effectuer des contrôles: pour accomplir les tâches relevant de leur domaine de compétence;
@@ -1764,7 +1776,7 @@ Dans le cadre de leurs tâches légales, les services et les personnes suivants 
 
 <sup>2</sup> Le système d’information comprend des données sur les surfaces et leur utilisation et d’autres données pour l’exécution de tâches avec référence spatiale.
 
-<sup>3</sup> L’accès aux données et leur utilisation se fondent sur les dispositions de la loi du 5 octobre 2007 sur la géoinformation[^213].
+<sup>3</sup> L’accès aux données et leur utilisation se fondent sur les dispositions de la loi du 5 octobre 2007 sur la géoinformation[^215].
 
 ###### Art. 165f Système d’information centralisé relatif aux flux d’éléments fertilisants
 
@@ -1783,9 +1795,24 @@ Dans le cadre de leurs tâches légales, les services et les personnes suivants 
 - c. l’exploitant concerné par ces données;
 - d. les tiers qui disposent d’une procuration de l’exploitant.
 
+###### Art. 165f <sup>bis</sup>[^216] Système d’information centralisé relatif à l’utilisation de produits phytosanitaires
+
+<sup>1</sup> La Confédération gère un système d’information centralisé visant à recenser l’utilisation des produits phytosanitaires par les utilisateurs professionnels et commerciaux, ainsi que par les pouvoirs publics.
+
+<sup>2</sup> Quiconque utilise des produits phytosanitaires à titre professionnel ou commercial doit enregistrer les utilisations dans le système d’information.
+
+<sup>3</sup>
+
+Dans le cadre de leurs tâches légales, les services et les personnes suivants peuvent accéder en ligne aux données enregistrées dans le système d’information:
+
+- a. services fédéraux concernés: en vue du soutien de l’exécution dans les domaines de compétences qui leur sont propres;
+- b. les autorités d’exécution cantonales et les organisations qu’elles ont mandatées pour effectuer des contrôles: pour accomplir les tâches relevant de leur domaine de compétence;
+- c. les utilisateurs: pour les données qui les concernent;
+- d. les tiers qui disposent d’une procuration de l’utilisateur.
+
 ###### Art. 165g Dispositions d’exécution
 
-Le Conseil fédéral règle en particulier, pour les systèmes d’information visés aux art. 165*c* à 165*f*:
+Le Conseil fédéral règle en particulier, pour les systèmes d’information visés aux art. 165*c* à 165*f* <sup>bis</sup>:[^217]
 
 - a. la forme du relevé et les délais de livraison des données;
 - b. la structure et le catalogue de données;
@@ -1796,9 +1823,9 @@ Le Conseil fédéral règle en particulier, pour les systèmes d’information v
 - g. les délais de conservation et de destruction;
 - h. l’archivage.
 
-###### Art. 165g<sup>bis</sup><sup>[^214]</sup> Système d’information sur les données animales
+###### Art. 165g<sup>bis</sup><sup>[^218]</sup> Système d’information sur les données animales
 
-<sup>1</sup> Les données de la banque de données sur le trafic des animaux visée à l’art. 45*b* de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)<sup>[^215]</sup> peuvent être traitées pour l’exécution de mesures de politique agricole. Le Conseil fédéral détermine les données qui peuvent être traitées.
+<sup>1</sup> Les données de la banque de données sur le trafic des animaux visée à l’art. 45*b* de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)<sup>[^219]</sup> peuvent être traitées pour l’exécution de mesures de politique agricole. Le Conseil fédéral détermine les données qui peuvent être traitées.
 
 <sup>2</sup> Le Conseil fédéral peut déléguer des tâches liées à l’exécution de mesures de politique agricole à Identitas SA (art. 7*a* LFE). Il règle la délégation des tâches, la prise en charge des coûts et le traitement des données.
 
@@ -1806,7 +1833,7 @@ Le Conseil fédéral règle en particulier, pour les systèmes d’information v
 
 ###### Art. 165h
 
-<sup>1</sup> Les droits sur les biens immatériels créés dans l’exercice de leur activité professionnelle par des personnes ayant des rapports de travail au sens de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^216] avec l’OFAG ou les stations de recherches appartiennent à la Confédération; les droits d’auteur ne sont pas concernés par cette disposition.
+<sup>1</sup> Les droits sur les biens immatériels créés dans l’exercice de leur activité professionnelle par des personnes ayant des rapports de travail au sens de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^220] avec l’OFAG ou les stations de recherches appartiennent à la Confédération; les droits d’auteur ne sont pas concernés par cette disposition.
 
 <sup>2</sup> Les droits exclusifs d’utilisation des logiciels créés par les personnes visées à l’al. 1 dans l’exercice de leur activité professionnelle reviennent à l’OFAG ou aux stations de recherches. L’OFAG ou les stations de recherches peuvent convenir par contrat avec les ayants droit de la cession des droits d’auteur sur les autres catégories d’œuvres.
 
@@ -1820,15 +1847,15 @@ Le Conseil fédéral règle en particulier, pour les systèmes d’information v
 
 <sup>1</sup> Un recours peut être formé auprès de l’office compétent contre les décisions des organisations et des entreprises mentionnées à l’art. 180.
 
-<sup>2</sup> Les décisions des offices, des départements et les décisions cantonales de dernière instance relatives à l’application de la présente loi et de ses dispositions d’exécution peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral, à l’exception des décisions cantonales portant sur des améliorations structurelles.[^217]
+<sup>2</sup> Les décisions des offices, des départements et les décisions cantonales de dernière instance relatives à l’application de la présente loi et de ses dispositions d’exécution peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral, à l’exception des décisions cantonales portant sur des améliorations structurelles.[^221]
 
-<sup>2bis</sup> Avant de statuer sur les recours contre les décisions concernant l’importation, l’exportation et la mise sur le marché de produits phytosanitaires, le Tribunal administratif fédéral consulte les organes d’évaluation qui ont participé à la procédure devant l’autorité précédente.[^218]
+<sup>2bis</sup> Avant de statuer sur les recours contre les décisions concernant l’importation, l’exportation et la mise sur le marché de produits phytosanitaires, le Tribunal administratif fédéral consulte les organes d’évaluation qui ont participé à la procédure devant l’autorité précédente.[^222]
 
 <sup>3</sup> L’office compétent a qualité pour faire usage des voies de recours prévues par les législations cantonales et par la législation fédérale contre les décisions des autorités cantonales relatives à l’application de la présente loi et de ses dispositions d’exécution.
 
 <sup>4</sup> Les autorités cantonales notifient leur décision sans retard et sans frais à l’office compétent. Le Conseil fédéral peut prévoir des dérogations.
 
-###### Art. 167[^219]
+###### Art. 167[^223]
 
 ###### Art. 168 Procédure d’opposition
 
@@ -1848,10 +1875,10 @@ La violation de la présente loi, de ses dispositions d’exécution et des déc
 - d. l’interdiction de la vente directe;
 - e. la suspension de la livraison, de la prise en charge ou de la mise en valeur;
 - f. l’exécution par substitution aux frais du contrevenant ou de l’organisation responsable;
-- g.[^220] le séquestre;
-- h.[^221] l’astreinte à payer un montant de 10 000 francs au plus.
+- g.[^224] le séquestre;
+- h.[^225] l’astreinte à payer un montant de 10 000 francs au plus.
 
-<sup>2</sup> Si des produits sont mis en circulation ou des contributions demandées ou perçues illégalement, il peut être prélevé un montant ne dépassant pas la recette brute des produits mis illégalement en circulation ou le montant des contributions illégalement demandées ou perçues.[^222]
+<sup>2</sup> Si des produits sont mis en circulation ou des contributions demandées ou perçues illégalement, il peut être prélevé un montant ne dépassant pas la recette brute des produits mis illégalement en circulation ou le montant des contributions illégalement demandées ou perçues.[^226]
 
 <sup>3</sup>
 
@@ -1860,7 +1887,7 @@ En vue du rétablissement d’une situation conforme au droit, les mesures suppl
 - a. l’interdiction d’utiliser et de mettre en circulation des produits ou des dénominations;
 - b. le refoulement de produits en cas d’importation ou d’exportation;
 - c. l’obligation de retirer ou de rappeler des produits ou d’émettre une mise en garde publique contre d’éventuels risques liés à des produits;
-- d. la neutralisation, la confiscation ou la destruction des produits.[^223]
+- d. la neutralisation, la confiscation ou la destruction des produits.[^227]
 
 ###### Art. 170 Réduction et refus de contributions
 
@@ -1868,9 +1895,9 @@ En vue du rétablissement d’une situation conforme au droit, les mesures suppl
 
 <sup>2</sup> Les contributions sont réduites ou refusées au moins pour les années où le requérant a violé les dispositions.
 
-<sup>2bis</sup> En cas de non-respect des dispositions de la législation sur la protection des eaux, de l’environnement et des animaux applicables à la production agricole, les réductions et les refus peuvent concerner tous les types de paiements directs.[^224]
+<sup>2bis</sup> En cas de non-respect des dispositions de la législation sur la protection des eaux, de l’environnement et des animaux applicables à la production agricole, les réductions et les refus peuvent concerner tous les types de paiements directs.[^228]
 
-<sup>3</sup> Le Conseil fédéral règle les réductions applicables en cas de violation de dispositions relatives aux paiements directs et à la production végétale.[^225]
+<sup>3</sup> Le Conseil fédéral règle les réductions applicables en cas de violation de dispositions relatives aux paiements directs et à la production végétale.[^229]
 
 ###### Art. 171 Restitution de contributions
 
@@ -1878,47 +1905,47 @@ En vue du rétablissement d’une situation conforme au droit, les mesures suppl
 
 <sup>2</sup> Les contributions et les avantages pécuniaires indûment obtenus doivent être restitués ou compensés, indépendamment de l’application des dispositions pénales.
 
-###### Art. 171a[^226] Opérations de compensation réalisées par des entreprises ayant une position dominante
+###### Art. 171a[^230] Opérations de compensation réalisées par des entreprises ayant une position dominante
 
-<sup>1</sup> Sur le marché des produits et moyens de production agricoles, les opérations de compensation réalisées par des entreprises ayant une position dominante qui lient la prise en charge de marchandises et de services à prix surfait à la conclusion du contrat constituent en tout état de cause une pratique illicite au sens de l’art. 7 de la loi du 6 octobre 1995 sur les cartels[^227] et seront sanctionnées conformément aux art. 49*a* ou 50 de ladite loi.
+<sup>1</sup> Sur le marché des produits et moyens de production agricoles, les opérations de compensation réalisées par des entreprises ayant une position dominante qui lient la prise en charge de marchandises et de services à prix surfait à la conclusion du contrat constituent en tout état de cause une pratique illicite au sens de l’art. 7 de la loi du 6 octobre 1995 sur les cartels[^231] et seront sanctionnées conformément aux art. 49*a* ou 50 de ladite loi.
 
-<sup>2</sup> Le prix est présumé surfait au sens de l’al. 1 lorsqu’il diverge notablement du prix de marchandises ou services comparables dans le champ d’application territorial de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles[^228].
+<sup>2</sup> Le prix est présumé surfait au sens de l’al. 1 lorsqu’il diverge notablement du prix de marchandises ou services comparables dans le champ d’application territorial de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles[^232].
 
 <sup>3</sup> Les art. 8 et 31 de la loi du 6 octobre 1995 sur les cartels ne s’appliquent pas aux procédures intentées dans les cas visés à l’al. 1 par les autorités en matière de concurrence.
 
 ## Chapitre 3 Dispositions pénales
 
-###### Art. 172[^229] Délits et crimes
+###### Art. 172[^233] Délits et crimes
 
 <sup>1</sup> Celui qui utilise illicitement une appellation d’origine ou une indication géographique protégées en vertu de l’art. 16 ou encore un classement ou une désignation visés à l’art. 63 est, sur plainte, puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire. L’organe de contrôle désigné par le Conseil fédéral en vertu de l’art. 64, al. 4, et les organes de contrôle institués par les cantons ont également le droit de porter plainte en matière de classement et de désignation visés à l’art. 63.
 
-<sup>2</sup> Celui qui agit par métier est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. … [^230]
+<sup>2</sup> Celui qui agit par métier est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. …[^234]
 
 ###### Art. 173 Contraventions
 
 <sup>1</sup>
 
-Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disposition, est puni d’une amende de 40 000 francs au plus celui qui, intentionnellement:[^231]
+Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disposition, est puni d’une amende de 40 000 francs au plus celui qui, intentionnellement:[^235]
 
-- a.[^232] enfreint les dispositions relatives à l’identité visuelle commune ou usurpe ladite identité, que la Confédération fixe en vertu de l’art. 12, al. 3;
-- a<sup>bis</sup>.[^233] enfreint les dispositions en matière de désignation des produits reconnues ou édictées en vertu des art. 14, al. 1, let. a à c, e et f, et 15;
-- a<sup>ter</sup>.[^234] enfreint les dispositions sur l’utilisation des signes officiels édictées en vertu de l’art. 14, al. 4;
-- b.[^235] enfreint les dispositions concernant la déclaration de produits issus de modes de production interdits en Suisse qui sont édictées en vertu de l’art. 18, al. 1;
+- a.[^236] enfreint les dispositions relatives à l’identité visuelle commune ou usurpe ladite identité, que la Confédération fixe en vertu de l’art. 12, al. 3;
+- a<sup>bis</sup>.[^237] enfreint les dispositions en matière de désignation des produits reconnues ou édictées en vertu des art. 14, al. 1, let. a à c, e et f, et 15;
+- a<sup>ter</sup>.[^238] enfreint les dispositions sur l’utilisation des signes officiels édictées en vertu de l’art. 14, al. 4;
+- b.[^239] enfreint les dispositions concernant la déclaration de produits issus de modes de production interdits en Suisse qui sont édictées en vertu de l’art. 18, al. 1;
 - c. refuse de donner des renseignements ou donne des indications fausses ou incomplètes lors des relevés prévus aux art. 27 et 185;
-- c<sup>bis</sup>.[^236] ne se conforme pas aux exigences visées à l’art. 27*a*, al. 1, ou ne se soumet pas au régime d’autorisation institué en vertu de l’art. 27*a*, al. 2, ou aux mesures ordonnées;
+- c<sup>bis</sup>.[^240] ne se conforme pas aux exigences visées à l’art. 27*a*, al. 1, ou ne se soumet pas au régime d’autorisation institué en vertu de l’art. 27*a*, al. 2, ou aux mesures ordonnées;
 - d. donne des indications fausses ou fallacieuses lors d’une procédure d’octroi de contributions ou de contingents;
 - e. produit ou commercialise du lait ou des produits laitiers en violation de dispositions ou de décisions de la Confédération découlant de la présente loi;
-- f.[^237] plante des vignes sans autorisation, ne respecte pas les dispositions sur le classement ou n’observe pas ses obligations relatives au commerce du vin;
+- f.[^241] plante des vignes sans autorisation, ne respecte pas les dispositions sur le classement ou n’observe pas ses obligations relatives au commerce du vin;
 - g. enfreint l’art. 145, relatif à l’insémination artificielle;
-- g<sup>bis</sup>.[^238] ne respecte pas les conditions fixées en vertu de l’art. 146 concernant l’importation d’animaux d’élevage, de semence, d’ovules et d’embryons;
-- g<sup>ter</sup>.[^239] enfreint les dispositions édictées en vertu de l’art. 146*a* concernant l’élevage, l’importation et la mise en circulation d’animaux de rente génétiquement modifiés;
-- g<sup>quater</sup>.[^240] contrevient aux mesures de précaution ordonnées en vertu de l’art. 148*a*;
+- g<sup>bis</sup>.[^242] ne respecte pas les conditions fixées en vertu de l’art. 146 concernant l’importation d’animaux d’élevage, de semence, d’ovules et d’embryons;
+- g<sup>ter</sup>.[^243] enfreint les dispositions édictées en vertu de l’art. 146*a* concernant l’élevage, l’importation et la mise en circulation d’animaux de rente génétiquement modifiés;
+- g<sup>quater</sup>.[^244] contrevient aux mesures de précaution ordonnées en vertu de l’art. 148*a*;
 - h. enfreint les dispositions relatives à la protection des plantes utiles et édictées en vertu des art. 151, 152 ou 153;
-- i.[^241] n’observe pas les instructions d’utilisation visées à l’art. 159, al. 2, ou les prescriptions d’utilisation visées à l’art. 159*a*;
-- k.[^242] produit, importe, stocke, transporte, met en circulation, offre ou vante sans homologation des moyens de production soumis à homologation en vertu de l’art. 160, administre aux animaux des antibiotiques et des substances similaires comme stimulateurs de performance ou contrevient à l’obligation d’en annoncer l’utilisation à des fins thérapeutiques prévue à l’art. 160, al. 8;
-- k<sup>bis</sup>.[^243] produit, importe, stocke, transporte, met en circulation, offre ou vante des moyens de production sans être homologué ou enregistré par le service compétent;
-- k<sup>ter</sup>.[^244] enfreint les dispositions édictées en vertu de l’art. 161 concernant l’étiquetage et l’emballage des moyens de production;
-- k<sup>quater</sup>.[^245] importe, stocke, transporte, met en circulation, offre ou recommande des moyens de production interdits en vertu de l’art. 159*a*;
+- i.[^245] n’observe pas les instructions d’utilisation visées à l’art. 159, al. 2, ou les prescriptions d’utilisation visées à l’art. 159*a*;
+- k.[^246] produit, importe, stocke, transporte, met en circulation, offre ou vante sans homologation des moyens de production soumis à homologation en vertu de l’art. 160, administre aux animaux des antibiotiques et des substances similaires comme stimulateurs de performance ou contrevient à l’obligation d’en annoncer l’utilisation à des fins thérapeutiques prévue à l’art. 160, al. 8;
+- k<sup>bis</sup>.[^247] produit, importe, stocke, transporte, met en circulation, offre ou vante des moyens de production sans être homologué ou enregistré par le service compétent;
+- k<sup>ter</sup>.[^248] enfreint les dispositions édictées en vertu de l’art. 161 concernant l’étiquetage et l’emballage des moyens de production;
+- k<sup>quater</sup>.[^249] importe, stocke, transporte, met en circulation, offre ou recommande des moyens de production interdits en vertu de l’art. 159*a*;
 - l. importe, utilise ou met en circulation du matériel végétal de multiplication d’une variété ne figurant pas dans un catalogue de variétés visé à l’art. 162;
 - m. n’observe pas les intervalles de sécurité exigés à l’art. 163;
 - n. ne fournit pas les renseignements exigés à l’art. 164;
@@ -1930,7 +1957,7 @@ Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disp
 
 Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disposition, est puni d’une amende de 5000 francs au plus celui qui, intentionnellement:
 
-- a.[^246] …
+- a.[^250] …
 - b. contrevient à une disposition d’exécution dont la violation a été déclarée punissable.
 
 <sup>4</sup> La tentative et la complicité sont punissables.
@@ -1939,19 +1966,19 @@ Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disp
 
 ###### Art. 174 Personnes morales et communautés
 
-Lorsque l’infraction est commise par une personne morale ou par une communauté, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^247] sont applicables.
+Lorsque l’infraction est commise par une personne morale ou par une communauté, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^251] sont applicables.
 
 ###### Art. 175 Poursuite pénale
 
 <sup>1</sup> La poursuite pénale incombe aux cantons.
 
-<sup>2</sup> Celui qui viole les prescriptions relatives à l’importation, à l’exportation et au transit des marchandises est poursuivi et puni conformément à la législation douanière. Dans les cas de fraude de très peu de gravité qui concernent l’administration des contingents d’importation de produits agricoles, il peut être renoncé à une procédure pénale.[^248]
+<sup>2</sup> Celui qui viole les prescriptions relatives à l’importation, à l’exportation et au transit des marchandises est poursuivi et puni conformément à la législation douanière. Dans les cas de fraude de très peu de gravité qui concernent l’administration des contingents d’importation de produits agricoles, il peut être renoncé à une procédure pénale.[^252]
 
-<sup>3</sup> Si une action constitue aussi bien une infraction au sens de l’al. 2 qu’une infraction dont la poursuite pénale relève de l’Office fédéral de la douane et de la sécurité des frontières, la peine prévue pour le délit le plus grave est prononcée; elle peut être augmentée de manière appropriée.[^249]
+<sup>3</sup> Si une action constitue aussi bien une infraction au sens de l’al. 2 qu’une infraction dont la poursuite pénale relève de l’Office fédéral de la douane et de la sécurité des frontières, la peine prévue pour le délit le plus grave est prononcée; elle peut être augmentée de manière appropriée.[^253]
 
 ###### Art. 176 Exclusion des art. 37 à 39 de la loi sur les subventions
 
-Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions[^250] concernant les délits, l’obtention frauduleuse d’un avantage et la poursuite pénale ne sont pas applicables.
+Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions[^254] concernant les délits, l’obtention frauduleuse d’un avantage et la poursuite pénale ne sont pas applicables.
 
 # Titre 9 Dispositions finales
 
@@ -1961,9 +1988,9 @@ Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions[^250] concerna
 
 <sup>1</sup> Le Conseil fédéral arrête les dispositions d’exécution nécessaires, à moins que la loi ne réglemente autrement cette compétence.
 
-<sup>2</sup> Il peut déléguer la tâche d’édicter des dispositions dont le caractère est avant tout technique ou administratif au DEFR et, dans le domaine de l’homologation des produits phytosanitaires, au Département fédéral de l’intérieur ou à leurs services et à des offices qui leur sont subordonnés.[^251]
+<sup>2</sup> Il peut déléguer la tâche d’édicter des dispositions dont le caractère est avant tout technique ou administratif au DEFR et, dans le domaine de l’homologation des produits phytosanitaires, au Département fédéral de l’intérieur ou à leurs services et à des offices qui leur sont subordonnés.[^255]
 
-###### Art. 177a[^252] Conventions internationales
+###### Art. 177a[^256] Conventions internationales
 
 <sup>1</sup> Le Conseil fédéral peut conclure de sa propre compétence des conventions internationales dans le domaine agricole, à l’exception des accords sur le commerce de produits agricoles.
 
@@ -1979,7 +2006,7 @@ Après entente avec les autres offices et services fédéraux concernés, l’OF
 - f. les paiements directs, les mesures de soutien du marché et les contributions de mise en valeur dans des enclaves et dans la Principauté de Liechtenstein, pour autant qu’ils soient liés à l’application de la présente loi ainsi qu’aux prescriptions qui, dans les législations sur les épizooties, sur la protection des animaux, sur la protection des eaux, sur la protection de l’environnement ainsi que sur la protection de la nature et du paysage, sont applicables à l’agriculture;
 - g. des projets réalisés dans le cadre de la recherche agronomique internationale.
 
-###### Art. 177b[^253] Prestations commerciales
+###### Art. 177b[^257] Prestations commerciales
 
 <sup>1</sup>
 
@@ -2001,13 +2028,13 @@ L’OFAG, ses stations de recherches et d’essais (art. 114), et le Haras féd�
 
 <sup>4</sup> Si un canton n’a pas édicté à temps les dispositions d’exécution, le Conseil fédéral les arrête provisoirement.
 
-<sup>5</sup> Pour l’exécution des mesures dans le domaine des paiements directs, les cantons utilisent des données de base définies, enregistrent les surfaces nécessaires et leur utilisation ainsi que les autres objets nécessaires dans le système d’information géographique visé à l’art. 165*e* et calculent les contributions pour chaque exploitation au moyen de ces données.[^254]
+<sup>5</sup> Pour l’exécution des mesures dans le domaine des paiements directs, les cantons utilisent des données de base définies, enregistrent les surfaces nécessaires et leur utilisation ainsi que les autres objets nécessaires dans le système d’information géographique visé à l’art. 165*e* et calculent les contributions pour chaque exploitation au moyen de ces données.[^258]
 
 ###### Art. 179 Haute surveillance de la Confédération
 
 <sup>1</sup> Le Conseil fédéral surveille l’exécution de la loi par les cantons.
 
-<sup>2</sup> La Confédération peut réduire les contributions ou refuser leur octroi à un canton qui n’exécute pas la loi ou l’exécute de manière incorrecte.[^255] Cela vaut également lorsqu’il n’a pas été fait usage du droit de recours visé à l’art. 166, al. 3.
+<sup>2</sup> La Confédération peut réduire les contributions ou refuser leur octroi à un canton qui n’exécute pas la loi ou l’exécute de manière incorrecte.[^259] Cela vaut également lorsqu’il n’a pas été fait usage du droit de recours visé à l’art. 166, al. 3.
 
 ###### Art. 180 Coopération d’organisations et d’entreprises
 
@@ -2019,9 +2046,9 @@ L’OFAG, ses stations de recherches et d’essais (art. 114), et le Haras féd�
 
 ###### Art. 181 Contrôle
 
-<sup>1</sup> Les organes d’exécution ordonnent les mesures de contrôle et les enquêtes nécessaires à l’application de la présente loi, de ses dispositions d’exécution ou des décisions qui en découlent.[^256]
+<sup>1</sup> Les organes d’exécution ordonnent les mesures de contrôle et les enquêtes nécessaires à l’application de la présente loi, de ses dispositions d’exécution ou des décisions qui en découlent.[^260]
 
-<sup>1bis</sup> Le Conseil fédéral peut édicter des dispositions afin de garantir, dans l’exécution de la présente loi et d’autres lois concernant l’agriculture, une activité de contrôle homogène, commune et coordonnée ainsi que l’échange d’informations pertinentes entre les organes de contrôle compétents.[^257]
+<sup>1bis</sup> Le Conseil fédéral peut édicter des dispositions afin de garantir, dans l’exécution de la présente loi et d’autres lois concernant l’agriculture, une activité de contrôle homogène, commune et coordonnée ainsi que l’échange d’informations pertinentes entre les organes de contrôle compétents.[^261]
 
 <sup>2</sup> Toute personne, entreprise ou organisation dont le comportement illicite provoque, entrave ou empêche des contrôles est tenue d’assumer les frais qui en résultent.
 
@@ -2034,15 +2061,15 @@ Il peut fixer des émoluments pour les contrôles qui n’ont pas donné lieu à
 - a. les contrôles phytosanitaires;
 - b. les contrôles de semences et de plants;
 - c. les analyses de contrôle;
-- d. les contrôles des aliments pour animaux.[^258]
+- d. les contrôles des aliments pour animaux.[^262]
 
-<sup>5</sup> Il peut prévoir que l’importateur doit payer un émolument pour des contrôles spéciaux requis en raison de risques connus ou émergents en rapport avec certains moyens de production agricole ou certains végétaux.[^259]
+<sup>5</sup> Il peut prévoir que l’importateur doit payer un émolument pour des contrôles spéciaux requis en raison de risques connus ou émergents en rapport avec certains moyens de production agricole ou certains végétaux.[^263]
 
-<sup>6</sup> Il peut prévoir d’autres émoluments dans la mesure où la Suisse s’est engagée en vertu d’un traité international à en prélever.[^260]
+<sup>6</sup> Il peut prévoir d’autres émoluments dans la mesure où la Suisse s’est engagée en vertu d’un traité international à en prélever.[^264]
 
-###### Art. 182[^261] Répression des fraudes
+###### Art. 182[^265] Répression des fraudes
 
-<sup>1</sup> Le Conseil fédéral coordonne l’exécution de la loi du 9 octobre 1992 sur les denrées alimentaires[^262], de la loi du 18 mars 2005 sur les douanes[^263] et de la présente loi; il peut exiger des renseignements auprès de l’Administration fédérale des contributions.[^264]
+<sup>1</sup> Le Conseil fédéral coordonne l’exécution de la loi du 9 octobre 1992 sur les denrées alimentaires[^266], de la loi du 18 mars 2005 sur les douanes[^267] et de la présente loi; il peut exiger des renseignements auprès de l’Administration fédérale des contributions.[^268]
 
 <sup>2</sup>
 
@@ -2052,15 +2079,15 @@ Le Conseil fédéral institue un service central chargé de détecter les fraude
 - b. l’importation, le transit et l’exportation de produits agricoles;
 - c. la déclaration de la provenance et du mode de production.
 
-###### Art. 183[^265] Obligation de renseigner
+###### Art. 183[^269] Obligation de renseigner
 
 Si l’application de la présente loi, de ses dispositions d’exécution ou des décisions qui en découlent le requiert, toute personne est notamment tenue de fournir aux autorités compétentes les renseignements exigés, de leur remettre temporairement pour examen les pièces justificatives demandées, de leur accorder l’accès à son exploitation, à ses locaux commerciaux et à ses entrepôts, de les laisser consulter ses documents comptables et sa correspondance et de tolérer le prélèvement d’échantillons.
 
-###### Art. 184[^266] Collaboration entre autorités
+###### Art. 184[^270] Collaboration entre autorités
 
 L’OFAG et les autorités de la Confédération, des cantons et des communes s’entraident et échangent toutes les informations utiles à l’accomplissement de leurs tâches.
 
-###### Art. 185 Données indispensables à l’exécution de la loi, suivi et évaluation[^267]
+###### Art. 185 Données indispensables à l’exécution de la loi, suivi et évaluation[^271]
 
 <sup>1</sup>
 
@@ -2071,9 +2098,9 @@ Afin de disposer des éléments indispensables à l’exécution de la loi et au
 - c. l’observation du marché;
 - d. la contribution à l’appréciation des incidences de l’activité agricole sur les ressources naturelles et sur l’entretien du paysage rural.
 
-<sup>1bis</sup> Elle effectue un suivi de la situation économique, écologique et sociale de l’agriculture et des prestations d’intérêt public fournies par l’agriculture.[^268]
+<sup>1bis</sup> Elle effectue un suivi de la situation économique, écologique et sociale de l’agriculture et des prestations d’intérêt public fournies par l’agriculture.[^272]
 
-<sup>1ter</sup> Elle évalue l’efficacité des mesures prises en vertu de la présente loi.[^269]
+<sup>1ter</sup> Elle évalue l’efficacité des mesures prises en vertu de la présente loi.[^273]
 
 <sup>2</sup> Le Conseil fédéral peut prendre les dispositions nécessaires à l’harmonisation du relevé et de l’enregistrement des données, ainsi qu’à l’uniformisation de la statistique agricole.
 
@@ -2081,7 +2108,7 @@ Afin de disposer des éléments indispensables à l’exécution de la loi et au
 
 <sup>4</sup> L’organe fédéral compétent peut traiter les données relevées à des fins statistiques.
 
-<sup>5</sup> et <sup>6</sup>…[^270]
+<sup>5</sup> et <sup>6</sup>…[^274]
 
 ###### Art. 186 Commission consultative
 
@@ -2089,41 +2116,41 @@ Le Conseil fédéral désigne une commission consultative permanente composée d
 
 ## Chapitre 2 Dispositions transitoires
 
-###### Art. 187 Dispositions transitoires concernant la loi sur l’agriculture[^271]
+###### Art. 187 Dispositions transitoires concernant la loi sur l’agriculture[^275]
 
 <sup>1</sup> À l’exception des dispositions relatives à la procédure, les dispositions abrogées restent applicables aux faits survenus pendant qu’elles étaient en vigueur.
 
-<sup>2</sup> à <sup>9</sup>…[^272]
+<sup>2</sup> à <sup>9</sup>…[^276]
 
 <sup>10</sup> L’obligation de prouver que les prestations écologiques requises sont fournies, prévue à l’art. 70, al. 2, sera applicable au plus tard cinq ans à compter de l’entrée en vigueur de la présente loi.
 
-<sup>11</sup> à <sup>13</sup>…[^273]
+<sup>11</sup> à <sup>13</sup>…[^277]
 
-<sup>14</sup> Le Conseil fédéral édicte les dispositions concernant le retrait de l’avance consentie à l’organisme commun au sens de l’art. 1, al. 2, de la loi fédérale du 27 juin 1969[^274] sur la commercialisation du fromage. Les départements et offices désignés à cet effet par le Conseil fédéral sont habilités à donner à l’organisme commun des directives sur la réalisation des actifs et sur les obligations à remplir; les prestations de la Confédération présupposent le respect de ces directives. Le choix des liquidateurs à nommer par l’organisme commun est soumis à approbation du département désigné à cette fin par le Conseil fédéral. La Confédération couvre le coût de la liquidation de l’organisme commun. Le Conseil fédéral veille à ce que les responsables de l’organisme commun ne retirent aucun profit de la liquidation; il décide également dans quelle mesure le capital-actions est remboursé.
+<sup>14</sup> Le Conseil fédéral édicte les dispositions concernant le retrait de l’avance consentie à l’organisme commun au sens de l’art. 1, al. 2, de la loi fédérale du 27 juin 1969[^278] sur la commercialisation du fromage. Les départements et offices désignés à cet effet par le Conseil fédéral sont habilités à donner à l’organisme commun des directives sur la réalisation des actifs et sur les obligations à remplir; les prestations de la Confédération présupposent le respect de ces directives. Le choix des liquidateurs à nommer par l’organisme commun est soumis à approbation du département désigné à cette fin par le Conseil fédéral. La Confédération couvre le coût de la liquidation de l’organisme commun. Le Conseil fédéral veille à ce que les responsables de l’organisme commun ne retirent aucun profit de la liquidation; il décide également dans quelle mesure le capital-actions est remboursé.
 
-<sup>15</sup> L’art. 55 n’entrera en vigueur que lorsque la loi du 20 mars 1959 sur le blé[^275] sera abrogée.
+<sup>15</sup> L’art. 55 n’entrera en vigueur que lorsque la loi du 20 mars 1959 sur le blé[^279] sera abrogée.
 
-###### Art 187a[^276]
+###### Art 187a[^280]
 
-###### Art. 187b[^277] Dispositions transitoires relatives à la modification du 20 juin 2003
+###### Art. 187b[^281] Dispositions transitoires relatives à la modification du 20 juin 2003
 
-<sup>1</sup> à <sup>4</sup> …[^278]
+<sup>1</sup> à <sup>4</sup> …[^282]
 
-<sup>5</sup> L’art. 138 entre en vigueur en même temps que la nouvelle loi du 13 décembre 2002 sur la formation professionnelle[^279].
+<sup>5</sup> L’art. 138 entre en vigueur en même temps que la nouvelle loi du 13 décembre 2002 sur la formation professionnelle[^283].
 
-<sup>6</sup> et <sup>7</sup> …[^280]
+<sup>6</sup> et <sup>7</sup> …[^284]
 
-<sup>8</sup> …[^281]
+<sup>8</sup> …[^285]
 
-###### Art. 187c[^282] Dispositions transitoires relatives à la modification du 22 juin 2007
+###### Art. 187c[^286] Dispositions transitoires relatives à la modification du 22 juin 2007
 
 <sup>1</sup> Les vins des millésimes 2007 et antérieurs peuvent être élaborés et étiquetés selon l’ancien droit. Ils peuvent être remis aux consommateurs jusqu’à épuisement des stocks.
 
-<sup>2</sup> …[^283]
+<sup>2</sup> …[^287]
 
-###### Art. 187d[^284] Dispositions transitoires de la modification du 22 mars 2013
+###### Art. 187d[^288] Dispositions transitoires de la modification du 22 mars 2013
 
-<sup>1</sup> Le Conseil fédéral établit d’ici au 30 juin 2016 un rapport présentant une méthode applicable à l’évaluation de l’utilité des plantes génétiquement modifiées. Cette méthode doit montrer si une plante génétiquement modifiée peut offrir des avantages pour la production, les consommateurs et l’environnement par rapport au produit agricole et aux moyens de production conventionnels. Sur la base de la méthode élaborée, le Conseil fédéral établit un bilan du rapport coût/bénéfice des plantes génétiquement modifiées existant en Suisse au moment de l’entrée en vigueur de la modification du 22 mars 2013 de la présente loi[^285].
+<sup>1</sup> Le Conseil fédéral établit d’ici au 30 juin 2016 un rapport présentant une méthode applicable à l’évaluation de l’utilité des plantes génétiquement modifiées. Cette méthode doit montrer si une plante génétiquement modifiée peut offrir des avantages pour la production, les consommateurs et l’environnement par rapport au produit agricole et aux moyens de production conventionnels. Sur la base de la méthode élaborée, le Conseil fédéral établit un bilan du rapport coût/bénéfice des plantes génétiquement modifiées existant en Suisse au moment de l’entrée en vigueur de la modification du 22 mars 2013 de la présente loi[^289].
 
 <sup>2</sup> Le Conseil fédéral définit, d’ici à fin 2014, en collaboration avec les cantons et les branches, les objectifs et stratégies en matière de dépistage et de surveillance des résistances aux antibiotiques et de réduction de l’utilisation d’antibiotiques.
 
@@ -2145,9 +2172,9 @@ Lors de la formulation des objectifs et stratégies visés à l’al. 2, il faut
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-<sup>3</sup> Les art. 40 à 42 sont applicables jusqu’au 31 décembre 2008.[^286]
+<sup>3</sup> Les art. 40 à 42 sont applicables jusqu’au 31 décembre 2008.[^290]
 
-Date de l’entrée en vigueur:[^287] 1<sup>er</sup> janvier 1999
+Date de l’entrée en vigueur:[^291] 1<sup>er</sup> janvier 1999
 
 Art. 28 à 45 et let. l à n de l’annexe: 1<sup>er</sup> mai 199
 
@@ -2161,24 +2188,24 @@ Annexe
 
 Sont abrogés:
 
-- a. l’arrêté fédéral du 20 juin 1939 allouant une subvention aux cantons de Schwyz et de Glaris pour la construction de la route du Pragel entre Hinterthal et Vorauen[^288];
-- b. l’arrêté fédéral du 25 septembre 1941 allouant une subvention au canton de Saint-Gall pour l’amélioration de la plaine du Rhin[^289];
-- c. la loi du 3 octobre 1951 sur l’agriculture[^290] [^291];
-- d. la loi fédérale du 14 décembre 1979 instituant des contributions à l’exploitation agricole du sol dans des conditions difficiles[^292];
-- e. l’arrêté fédéral du 28 mars 1952 concernant l’allocation de subventions en faveur d’améliorations foncières imposées par des destructions dues aux éléments[^293];
-- f. la loi fédérale du 23 mars 1962 sur les crédits d’investissement dans l’agriculture et l’aide aux exploitations paysannes[^294];
-- g. l’arrêté du 23 juin 1989 sur le sucre[^295];
-- h. l’arrêté du 19 juin 1992 sur la viticulture[^296];
-- i. la loi du 15 juin 1962 sur la vente des bestiaux[^297];
-- k. la loi fédérale du 28 juin 1974 instituant une contribution aux frais des détenteurs de bétail de la région de montagne et de la région préalpine des collines[^298];
-- l. l’arrêté du 29 septembre 1953 sur le statut du lait[^299];
-- m. l’arrêté du 16 décembre 1988 sur l’économie laitière[^300];
-- n. la loi fédérale du 27 juin 1969 sur la commercialisation du fromage (Réglementation du marché du fromage)[^301];
-- o. la loi fédérale du 21 décembre 1960 sur les marchandises à prix protégés et la caisse de compensation des prix des œufs et des produits à base d’œufs[^302].
+- a. l’arrêté fédéral du 20 juin 1939 allouant une subvention aux cantons de Schwyz et de Glaris pour la construction de la route du Pragel entre Hinterthal et Vorauen[^292];
+- b. l’arrêté fédéral du 25 septembre 1941 allouant une subvention au canton de Saint-Gall pour l’amélioration de la plaine du Rhin[^293];
+- c. la loi du 3 octobre 1951 sur l’agriculture[^294] [^295];
+- d. la loi fédérale du 14 décembre 1979 instituant des contributions à l’exploitation agricole du sol dans des conditions difficiles[^296];
+- e. l’arrêté fédéral du 28 mars 1952 concernant l’allocation de subventions en faveur d’améliorations foncières imposées par des destructions dues aux éléments[^297];
+- f. la loi fédérale du 23 mars 1962 sur les crédits d’investissement dans l’agriculture et l’aide aux exploitations paysannes[^298];
+- g. l’arrêté du 23 juin 1989 sur le sucre[^299];
+- h. l’arrêté du 19 juin 1992 sur la viticulture[^300];
+- i. la loi du 15 juin 1962 sur la vente des bestiaux[^301];
+- k. la loi fédérale du 28 juin 1974 instituant une contribution aux frais des détenteurs de bétail de la région de montagne et de la région préalpine des collines[^302];
+- l. l’arrêté du 29 septembre 1953 sur le statut du lait[^303];
+- m. l’arrêté du 16 décembre 1988 sur l’économie laitière[^304];
+- n. la loi fédérale du 27 juin 1969 sur la commercialisation du fromage (Réglementation du marché du fromage)[^305];
+- o. la loi fédérale du 21 décembre 1960 sur les marchandises à prix protégés et la caisse de compensation des prix des œufs et des produits à base d’œufs[^306].
 
 ## Modification du droit en vigueur
 
-…[^303]
+…[^307]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. II 6 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
@@ -2386,100 +2413,104 @@ Sont abrogés:
 [^204]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
 [^205]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
 [^206]: RS 0.916.026.81
-[^207]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^208]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^209]: Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV depuis le 1er janv. 2014.
-[^210]: Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV, depuis le 1er janv. 2014.
-[^211]: Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV, depuis le 1er janv. 2014.
+[^207]: Introduit par le ch. I 3 de la LF du 19 mars 2021 sur la réduction des risques liés à l’utilisation de pesticides, en vigueur depuis le 1er janv. 2024 (RO 2022 263; FF 2020 6323, 6569).
+[^208]: Introduit par le ch. I 3 de la LF du 19 mars 2021 sur la réduction des risques liés à l’utilisation de pesticides, en vigueur depuis le 1er janv. 2024 (RO 2022 263; FF 2020 6323, 6569).
+[^209]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^210]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^211]: Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV depuis le 1er janv. 2014.
 [^212]: Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV, depuis le 1er janv. 2014.
-[^213]: RS 510.62
-[^214]: Introduit par le ch. II de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021, al. 2 en vigueur depuis le 1er janv. 2022 (RO 2020 5749; 2021 680; FF 2019 4013).
-[^215]: RS 916.40
-[^216]: RS 172.220.1
-[^217]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^218]: Introduit par l’annexe ch. II 4 de la loi du 15 déc. 2000 sur les produits chimiques (RO 2004 4763; FF 2000 623). Nouvelle teneur selon l’annexe ch. 125 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^219]: Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^220]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-[^221]: Introduite par le ch. I de la LF du 20 juin 2003 (RO 2003 4217; FF 2002 4395 6735). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^222]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
-[^223]: Introduit par le ch. I de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^224]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^225]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
+[^213]: Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV, depuis le 1er janv. 2014.
+[^214]: Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV, depuis le 1er janv. 2014.
+[^215]: RS 510.62
+[^216]: Introduit par le ch. I 3 de la LF du 19 mars 2021 sur la réduction des risques liés à l’utilisation de pesticides, en vigueur depuis le 1er janv. 2024 (RO 2022 263; FF 2020 6323, 6569).
+[^217]: Nouvelle teneur selon le ch. I 3 de la LF du 19 mars 2021 sur la réduction des risques liés à l’utilisation de pesticides, en vigueur depuis le 1er janv. 2024 (RO 2022 263; FF 2020 6323, 6569).
+[^218]: Introduit par le ch. II de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021, al. 2 en vigueur depuis le 1er janv. 2022 (RO 2020 5749; 2021 680; FF 2019 4013).
+[^219]: RS 916.40
+[^220]: RS 172.220.1
+[^221]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^222]: Introduit par l’annexe ch. II 4 de la loi du 15 déc. 2000 sur les produits chimiques (RO 2004 4763; FF 2000 623). Nouvelle teneur selon l’annexe ch. 125 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^223]: Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^224]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+[^225]: Introduite par le ch. I de la LF du 20 juin 2003 (RO 2003 4217; FF 2002 4395 6735). Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
 [^226]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
-[^227]: RS 251
-[^228]: RS 0.916.026.81
-[^229]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^230]: Phrase introduite par le ch. I de la LF du 22 mars 2013 (RO 2013 3463; FF 2012 1857). Abrogée par le ch. I 33 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^231]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^232]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^233]: Introduite par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^234]: Introduite par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^235]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^236]: Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^237]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-[^238]: Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^239]: Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^227]: Introduit par le ch. I de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^228]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^229]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
+[^230]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
+[^231]: RS 251
+[^232]: RS 0.916.026.81
+[^233]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^234]: Phrase introduite par le ch. I de la LF du 22 mars 2013 (RO 2013 3463; FF 2012 1857). Abrogée par le ch. I 33 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^235]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^236]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^237]: Introduite par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^238]: Introduite par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^239]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 [^240]: Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^241]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^242]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^241]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+[^242]: Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
 [^243]: Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
 [^244]: Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^245]: Introduite par l’annexe ch. 3 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-[^246]: Abrogée par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^247]: RS 313.0
-[^248]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-[^249]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463; FF 2012 1857). Nouvelle teneur selon le ch. I 33 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^250]: RS 616.1
-[^251]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021 relative à l’adaptation de la loi sur l’agriculture suite à la réorganisation de la procédure d’homologation des produits phytosanitaires, en vigueur depuis le 1er janv. 2022 (RO 2021 759).
-[^252]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-[^253]: Introduit par l’annexe ch. 5 de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-[^254]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^255]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^256]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^257]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
+[^245]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^246]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^247]: Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^248]: Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^249]: Introduite par l’annexe ch. 3 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^250]: Abrogée par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^251]: RS 313.0
+[^252]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+[^253]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463; FF 2012 1857). Nouvelle teneur selon le ch. I 33 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^254]: RS 616.1
+[^255]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021 relative à l’adaptation de la loi sur l’agriculture suite à la réorganisation de la procédure d’homologation des produits phytosanitaires, en vigueur depuis le 1er janv. 2022 (RO 2021 759).
+[^256]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+[^257]: Introduit par l’annexe ch. 5 de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
 [^258]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^259]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^260]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^261]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-[^262]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I]. Voir actuellement la L du 20 juin 2014 (RS 817.0).
-[^263]: RS 631.0
-[^264]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^265]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^266]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^267]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^268]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^269]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^270]: Introduits par le ch. I de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^271]: Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, en vigueur depuis le 1er juil. 2001 (RO 2001 1539; FF 1999 8599).
-[^272]: Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^273]: Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^274]: [RO 1969 1070, 1991 857 app. ch. 32, 1993 901 annexe ch. 28. RO 1998 3033 annexe let. n]
-[^275]: Cette loi a été abrogée avec effet au 1er juil. 2001.
-[^276]: Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, (RO 2001 1539; FF 1999 8599). Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^277]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-[^278]: Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^279]: RS 412.10
-[^280]: Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^281]: Introduit par le ch. I 15 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 (RO 2004 1633; FF 2003 5091). Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^282]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
-[^283]: Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^284]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^285]: RO 2013 3463
-[^286]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^287]: ACF du 7 déc. 1998
-[^288]: [RS 4 1094]
-[^289]: [RS 4 1042]
-[^290]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X, art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15]
-[^291]: Sous réserve de l’art. 187 al. 7 de la présente loi (voir les versions allemandes et italiennes).
-[^292]: [RO 1980 679, 1992 2104 ch. II 1, 1991 857 app. ch. 26, 1997 1190 ch. II 1]
-[^293]: [RO 1952 581]
-[^294]: [RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857 appendice ch. 27, 1992 288 annexe ch. 47 2104]
-[^295]: [RO 1989 1904, 1992 288 annexe ch. 50, 1995 1988]
-[^296]: [RO 1992 1986, 1997 1216]
-[^297]: [RO 1962 1185, 1977 2249 ch. I 941, 1978 1407, 1991 857 app. ch. 29, 1992 288 annexe ch. 52, 1993 325 ch. 13]
-[^298]: [RO 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 app. ch. 30, 1992 2104 ch. II 2, 1997 1190 ch. II 3]
-[^299]: [RO 1953 1132, 1957 573 ch. II al. 2, 1962 926, 1969 1077, 1971 1597, 1974 1857 annexe ch. 29, 1979 1414, 1989 504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 1648, 1995 2075]
-[^300]: [RO 1989 504, 1991 857 app. ch. 31, 1992 288 annexe ch. 55, 1993 325 ch. 14, 1994 1634 ch. I 4, 1995 2077]
-[^301]: [RO 1969 1070, 1991 857 app. ch. 32, 1993 901 annexe ch. 28]
-[^302]: [RO 1961 269, 1987 2324, 1993 901 annexe ch. 30, 1995 2097]
-[^303]: Les mod. peuvent être consultées au RO 1998 3033.
+[^259]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^260]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^261]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
+[^262]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^263]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^264]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^265]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+[^266]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I]. Voir actuellement la L du 20 juin 2014 (RS 817.0).
+[^267]: RS 631.0
+[^268]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^269]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^270]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^271]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^272]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^273]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^274]: Introduits par le ch. I de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^275]: Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, en vigueur depuis le 1er juil. 2001 (RO 2001 1539; FF 1999 8599).
+[^276]: Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^277]: Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^278]: [RO 1969 1070, 1991 857 app. ch. 32, 1993 901 annexe ch. 28. RO 1998 3033 annexe let. n]
+[^279]: Cette loi a été abrogée avec effet au 1er juil. 2001.
+[^280]: Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé, (RO 2001 1539; FF 1999 8599). Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^281]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+[^282]: Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^283]: RS 412.10
+[^284]: Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^285]: Introduit par le ch. I 15 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 (RO 2004 1633; FF 2003 5091). Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^286]: Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027)
+[^287]: Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^288]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^289]: RO 2013 3463
+[^290]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+[^291]: ACF du 7 déc. 1998
+[^292]: [RS 4 1094]
+[^293]: [RS 4 1042]
+[^294]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X, art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611, 1992 1860 art. 75 ch.5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2, 1997 1187 1190, 1998 1822 art. 15]
+[^295]: Sous réserve de l’art. 187 al. 7 de la présente loi (voir les versions allemandes et italiennes).
+[^296]: [RO 1980 679, 1992 2104 ch. II 1, 1991 857 app. ch. 26, 1997 1190 ch. II 1]
+[^297]: [RO 1952 581]
+[^298]: [RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857 appendice ch. 27, 1992 288 annexe ch. 47 2104]
+[^299]: [RO 1989 1904, 1992 288 annexe ch. 50, 1995 1988]
+[^300]: [RO 1992 1986, 1997 1216]
+[^301]: [RO 1962 1185, 1977 2249 ch. I 941, 1978 1407, 1991 857 app. ch. 29, 1992 288 annexe ch. 52, 1993 325 ch. 13]
+[^302]: [RO 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 app. ch. 30, 1992 2104 ch. II 2, 1997 1190 ch. II 3]
+[^303]: [RO 1953 1132, 1957 573 ch. II al. 2, 1962 926, 1969 1077, 1971 1597, 1974 1857 annexe ch. 29, 1979 1414, 1989 504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 1648, 1995 2075]
+[^304]: [RO 1989 504, 1991 857 app. ch. 31, 1992 288 annexe ch. 55, 1993 325 ch. 14, 1994 1634 ch. I 4, 1995 2077]
+[^305]: [RO 1969 1070, 1991 857 app. ch. 32, 1993 901 annexe ch. 28]
+[^306]: [RO 1961 269, 1987 2324, 1993 901 annexe ch. 30, 1995 2097]
+[^307]: Les mod. peuvent être consultées au RO 1998 3033.
