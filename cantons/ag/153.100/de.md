@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/3188/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/3378/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.01.2016)
+Vom 26.03.1985 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -79,17 +79,15 @@ beschliesst:
 
 ###### § 5b \* Organisation der beruflichen Vorsorge
 
-<sup>1</sup> Der Grosse Rat kann für die Pensionskassen des kantonalen Personals und der Lehrkräfte der Volksschulen selbstständige öffentliche Anstalten mit eigener Rechtspersönlichkeit schaffen.
+<sup>1</sup> Der Grosse Rat kann für die Pensionskasse des kantonalen Personals und der Lehrkräfte der Volksschulen eine selbstständige öffentliche Anstalt mit eigener Rechtspersönlichkeit schaffen. \*
 
-<sup>2</sup> Die Pensionskassen versichern im Sinne der beruflichen Vorsorge das Alter sowie die Risiken Invalidität und Tod der Mitarbeiterinnen und Mitarbeiter des Kantons und der Lehrkräfte an den Volksschulen. Die beiden Personalkategorien sind gleichwertig zu behandeln.
+<sup>2</sup> Die Pensionskasse versichert im Sinne der beruflichen Vorsorge das Alter sowie die Risiken Invalidität und Tod der Mitarbeitenden des Kantons und der Lehrkräfte an den Volksschulen. Die beiden Personalkategorien sind gleichwertig zu behandeln. \*
 
-<sup>3</sup> Der Grosse Rat regelt Organisation, Verwaltung und Kontrolle der Anstalten sowie die Leistungen, die Finanzierung, das Verhältnis zu den Versicherten und Anspruchsberechtigten sowie die Frage der Aufnahme weiterer Arbeitgeber. Er kann diese Regelung teilweise den Organen der Anstalten überlassen. Die Regelungen der Anstalten bedürfen zu ihrer Gültigkeit der Genehmigung durch den Grossen Rat.
+<sup>3</sup> Der Grosse Rat regelt durch Dekret die Grundzüge der Organisation der Pensionskasse, die Massnahmen zur Behebung einer Unterdeckung sowie die Eckwerte des Kernplans für das kantonale Personal und die Lehrkräfte der Volksschulen. \*
 
-###### § 5c \* Umwandlung der Aargauischen Pensionskasse in eine selbstständige öffentliche Anstalt
+<sup>4</sup> Der Grosse Rat kann zur Abfederung von Senkungen des Umwandlungssatzes Einmaleinlagen in die Pensionskasse des kantonalen Personals und der Lehrkräfte der Volksschulen und Kindergärten beschliessen. Der Anteil der Gemeinden bestimmt sich nach Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten (Gemeindebeteiligungsdekret, GbD) vom 22. Februar 2005[^1]. \*
 
-<sup>1</sup> Die Aargauische Pensionskasse (APK) wird mit ihren Aktiven und Passiven auf den Zeitpunkt des Inkrafttretens von Regelungen gemäss § 5b dieses Gesetzes in die dafür vorgesehene selbstständige öffentliche Anstalt des Kantons umgewandelt.
-
-<sup>2</sup> Bei einer Eingliederung der Personalvorsorgekasse für Lehrpersonen in die APK oder in die dafür vorgesehene selbstständige öffentliche Anstalt ist die Bestimmung von Absatz 1 sinngemäss auf die Aargauische Lehrerwitwen- und -waisenkasse (ALWWK) anwendbar.
+###### § 5c \* …
 
 ###### § 5d \* Organisation der kantonalen Unfallversicherung
 
@@ -113,7 +111,7 @@ beschliesst:
 
 ###### § 9 \* Auslagerung von Vollzugsaufgaben
 
-<sup>1</sup> Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das öffentliche Beschaffungswesen[^1] nicht zur Anwendung kommen, gelten die entsprechenden Bestimmungen über die Arbeits- und Umweltschutzbedingungen sinngemäss.
+<sup>1</sup> Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das öffentliche Beschaffungswesen[^2] nicht zur Anwendung kommen, gelten die entsprechenden Bestimmungen über die Arbeits- und Umweltschutzbedingungen sinngemäss.
 
 <sup>2</sup> Der Regierungsrat überwacht die Erfüllung solcher Aufgaben mittels Kontrolle der Leistungsvereinbarung, mittels Beteiligung oder durch andere geeignete Massnahmen. Er stellt den Rechtsschutz sicher.
 
@@ -135,7 +133,7 @@ beschliesst:
 
 ###### § 12 \* Information
 
-<sup>1</sup> Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^2] zu informieren.
+<sup>1</sup> Der Regierungsrat ist verpflichtet, die Öffentlichkeit nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^3] zu informieren.
 
 ###### § 13 Vollzug und Rechtspflege
 
@@ -183,7 +181,7 @@ beschliesst:
 
 ###### § 19 Ausstand
 
-<sup>1</sup> Für die Verhandlungen des Regierungsrates gelten die Ausstandsvorschriften des Gesetzes über die Verwaltungsrechtspflege[^3].
+<sup>1</sup> Für die Verhandlungen des Regierungsrates gelten die Ausstandsvorschriften des Gesetzes über die Verwaltungsrechtspflege[^4].
 
 <sup>2</sup> Die Mitglieder des Regierungsrates haben sich bei der Behandlung von Angelegenheiten von juristischen Personen, deren Verwaltungsrat sie von Amtes wegen angehören, nicht in den Ausstand zu begeben.
 
@@ -305,7 +303,7 @@ beschliesst:
 | Muri | Muri |
 | Rheinfelden | Rheinfelden |
 | Zofingen | Zofingen |
-| Zurzach | Bad Zurzach[^4] \* |
+| Zurzach | Bad Zurzach[^5] \* |
 
 ###### § 37 Kreise
 
@@ -325,7 +323,7 @@ beschliesst:
 
 ###### § 40a \* Stellvertretung Bezirksämter
 
-<sup>1</sup> Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten[^5]. \*
+<sup>1</sup> Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten[^6]. \*
 
 # 5. Zusammenarbeit in der Verwaltung
 
@@ -351,7 +349,7 @@ beschliesst:
 
 ###### § 44 Verwaltungsrechtspflegegesetz
 
-<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^6] wird wie folgt ergänzt:
+<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^7] wird wie folgt ergänzt:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -363,13 +361,13 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854[^7] ist aufgehoben.
+<sup>2</sup> Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854[^8] ist aufgehoben.
 
-<sup>3</sup> Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969[^8] ist aufgehoben.
+<sup>3</sup> Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969[^9] ist aufgehoben.
 
-<sup>4</sup> Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente vom 17. März 1969[^9] sind mit Ausnahme von § 23[^10] aufgehoben.
+<sup>4</sup> Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente vom 17. März 1969[^10] sind mit Ausnahme von § 23[^11] aufgehoben.
 
-<sup>5</sup> Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929[^11] ist aufgehoben.
+<sup>5</sup> Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929[^12] ist aufgehoben.
 
 ###### § 47 \* …
 
@@ -385,7 +383,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 22. September 1985.*
 
-*Inkrafttreten: 1. Januar 1986*[^12]
+*Inkrafttreten: 1. Januar 1986*[^13]
 
 Bd. 11 S. 565
 
@@ -434,6 +432,11 @@ Bd. 11 S. 565
 | 05.06.2012 | 01.08.2013 | § 9a | eingefügt | 2013/1-09 |
 | 26.08.2014 | 01.03.2015 | § 10 Abs. 3 | eingefügt | 2015/1-03 |
 | 30.06.2015 | 01.01.2016 | § 35 Abs. 1 | geändert | 2015/6-10 |
+| 29.08.2023 | 01.01.2024 | § 5b Abs. 1 | geändert | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 5b Abs. 2 | geändert | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 5b Abs. 3 | geändert | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 5b Abs. 4 | eingefügt | 2023/10-24 |
+| 29.08.2023 | 01.01.2024 | § 5c | aufgehoben | 2023/10-24 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -445,7 +448,12 @@ Bd. 11 S. 565
 | § 2a | 07.06.2011 | 01.01.2012 | eingefügt | 2011/6-11 |
 | § 5a | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 5b | 16.09.1997 | 01.01.1998 | eingefügt | 1997 S. 346 |
+| § 5b Abs. 1 | 29.08.2023 | 01.01.2024 | geändert | 2023/10-24 |
+| § 5b Abs. 2 | 29.08.2023 | 01.01.2024 | geändert | 2023/10-24 |
+| § 5b Abs. 3 | 29.08.2023 | 01.01.2024 | geändert | 2023/10-24 |
+| § 5b Abs. 4 | 29.08.2023 | 01.01.2024 | eingefügt | 2023/10-24 |
 | § 5c | 26.02.2002 | 01.01.2003 | eingefügt | 2002 S. 351 |
+| § 5c | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-24 |
 | § 5d | 19.09.2006 | 01.01.2008 | eingefügt | 2007 S. 174 |
 | § 7 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 226 |
 | § 7 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
@@ -481,15 +489,16 @@ Bd. 11 S. 565
 | § 46 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 47 | 26.02.2002 | 01.01.2003 | aufgehoben | 2002 S. 351 |
 
-[^1]: Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019 (SAR 150.960) sowie Dekret über das öffentliche Beschaffungswesen (DöB) vom 23. März 2021 (SAR 150.920)
-[^2]: SAR 150.700
-[^3]: SAR 271.200
-[^4]: Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 2020-1646)
-[^5]: Materiell überholt aufgrund der mit § 102 der Verfassung des Kantons Aargau (Fassung vom 16. März 2010) aufgehobenen Bezirksämter.
-[^6]: AGS Bd. 7 S. 199
-[^7]: AGS Bd. 1 S. 121
-[^8]: AGS Bd. 7 S. 171
-[^9]: AGS Bd. 7 S. 229, 795
-[^10]: § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
-[^11]: AGS Bd. 2 S. 407
-[^12]: RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
+[^1]: SAR 411.250
+[^2]: Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019 (SAR 150.960) sowie Dekret über das öffentliche Beschaffungswesen (DöB) vom 23. März 2021 (SAR 150.920)
+[^3]: SAR 150.700
+[^4]: SAR 271.200
+[^5]: Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 2020-1646)
+[^6]: Materiell überholt aufgrund der mit § 102 der Verfassung des Kantons Aargau (Fassung vom 16. März 2010) aufgehobenen Bezirksämter.
+[^7]: AGS Bd. 7 S. 199
+[^8]: AGS Bd. 1 S. 121
+[^9]: AGS Bd. 7 S. 171
+[^10]: AGS Bd. 7 S. 229, 795
+[^11]: § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
+[^12]: AGS Bd. 2 S. 407
+[^13]: RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
