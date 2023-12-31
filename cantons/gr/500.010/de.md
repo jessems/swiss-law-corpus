@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/227419/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Verordnung zum Gesundheitsgesetz (VOzGesG)
-Vom 20. Juni 2017 (Stand 1. Februar 2023)
+Vom 20. Juni 2017 (Stand 1. Januar 2024)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 20. Juni 2017
@@ -133,7 +133,9 @@ Impfung gegen Grippe;
 b)
 Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
 c) * alle Folgeimpfungen gemäss Schweizerischem Impfplan;
-d) * Impfung gegen COVID-19.
+d) * Impfung gegen COVID-19;
+e) * Impfung gegen Herpes Zoster bei immunkompetenten Personen, sofern keine
+Lebendimpfstoffe verwendet werden.
 3
 Apothekerinnen und Apotheker, die impfen möchten, müssen sich vorgängig mit
 dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker melden.
@@ -284,6 +286,7 @@ a)
 Lernende des Bildungsganges Fachfrau oder Fachmann Gesundheit (FaGe) im
 Umfang eines Zwanzigstels des für eine angemessene Pflege und Betreuung
 notwendigen Personalbestandes auszubilden;
+
 6
 
 500.010
@@ -436,6 +439,8 @@ kann. *
 9
 
 500.010
+4
+
 Die diensthabende Ärztin oder der diensthabende Arzt hat den Behandlungszeitpunkt auf den medizinischen Zustand der den ärztlichen Notfalldienst beanspruchenden Person abzustimmen. Sofern die den ärztlichen Notfalldienst beanspruchende
 Person nicht in die Arztpraxis kommen kann, hat die medizinische Notfallversorgung mittels Hausbesuch am Ort der betreffenden Person zu erfolgen. *
 5
@@ -449,12 +454,10 @@ Zur Gewährleistung der Versorgungssicherheit kann die Notfalldienstpflicht nach
 Rücksprache mit dem Gesundheitsamt auch ausserhalb der eigenen Notfalldienstregion geleistet werden. *
 8
 Ärztinnen und Ärzte, die auch in anderen Kantonen tätig sind, sind im Kanton entsprechend ihrem Arbeitspensum notfalldienstpflichtig. *
-4
-
 Art. 30a *
 2. Zahnärztlicher Notfalldienst
 1
-Während der effektiven Öffnungszeiten der Praxis ist grundsätzlich jede Zahnärz tin und jeder Zahnarzt für die Notfallbehandlung der eigenen Patientinnen und Patienten zuständig.
+Während der effektiven Öffnungszeiten der Praxis ist grundsätzlich jede Zahnärztin und jeder Zahnarzt für die Notfallbehandlung der eigenen Patientinnen und Patienten zuständig.
 2
 Aufgabe des zahnärztlichen Notfalldienstes ist die Sicherstellung der zahnärztlichen Versorgung der Bevölkerung ausserhalb der Praxisöffnungszeiten bei zahnmedizinischen Problemen. Die Behandlung ist auf den Notfall zu beschränken.
 3
@@ -475,6 +478,8 @@ Verantwortung tätig gewesen sind.
 10
 
 500.010
+7
+
 Zahnärztinnen und Zahnärzte, die in verschiedenen Regionen des Kantons tätig
 sind, sind in jeder Region entsprechend ihrem Arbeitspensum am jeweiligen Arbeitsort notfalldienstpflichtig.
 8
@@ -485,8 +490,6 @@ Zahnärztinnen und Zahnärzte, die auch in anderen Kantonen tätig sind, sind gr
 10
 Das Gesundheitsamt kann in Fällen gemäss Absatz 9 nach Rücksprache mit der
 kantonalen Standesorganisation eine Reduktion der Notfalldienstpflicht bewilligen.
-7
-
 Art. 30b *
 Leistungsvereinbarung mit dem Bündner Ärzteverein
 1
@@ -591,6 +594,8 @@ Beschluss
 24.01.2023
 24.01.2023
 24.01.2023
+19.12.2023
+19.12.2023
 
 Inkrafttreten
 01.01.2018
@@ -623,6 +628,8 @@ Inkrafttreten
 01.02.2023
 01.02.2023
 01.02.2023
+01.01.2024
+01.01.2024
 
 Element
 Erlass
@@ -655,6 +662,8 @@ Art. 30b
 Art. 4 Abs. 1, a)
 Titel 8.
 Art. 36
+Art. 9 Abs. 2, d)
+Art. 9 Abs. 2, e)
 
 Änderung
 Erstfassung
@@ -686,6 +695,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -719,6 +730,8 @@ AGS Fundstelle
 2023-001
 2023-001
 2023-001
+2023-039
+2023-039
 
 13
 
@@ -733,6 +746,8 @@ Art. 4 Abs. 1, abis)
 Art. 9 Abs. 2, c)
 Art. 9 Abs. 2, c)
 Art. 9 Abs. 2, d)
+Art. 9 Abs. 2, d)
+Art. 9 Abs. 2, e)
 Art. 17 Abs. 2
 Art. 18 Abs. 3
 Art. 20 Abs. 1, c)
@@ -767,6 +782,8 @@ Beschluss
 10.02.2020
 26.01.2021
 26.01.2021
+19.12.2023
+19.12.2023
 10.02.2020
 10.02.2020
 10.02.2020
@@ -799,6 +816,8 @@ Inkrafttreten
 01.02.2020
 01.02.2021
 01.02.2021
+01.01.2024
+01.01.2024
 01.02.2020
 01.02.2020
 01.02.2020
@@ -829,6 +848,8 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -863,6 +884,8 @@ AGS Fundstelle
 2020-002
 2021-003
 2021-003
+2023-039
+2023-039
 2020-002
 2020-002
 2020-002
