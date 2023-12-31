@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.212"
 title: "Reglement zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224056/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/243800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34135"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ Kanton Zug
 Reglement
 zum Gesetz über den Feuerschutz
 (Feuerschutzreglement, FSR)
-Vom 24. November 2022 (Stand 1. Januar 2023)
+Vom 24. November 2022 (Stand 1. Januar 2024)
 
 Der Verwaltungsrat der Gebäudeversicherung Zug,
-gestützt auf die §§ 19 Abs. 1, 31a, 37 Abs. 2, 2a und 2b, 49 Abs. 1, 51 Abs.
-1, 51a Abs. 2 und 56 Abs. 3 des Gesetzes über den Feuerschutz vom 15.
-Dezember 1994 (Feuerschutzgesetz, FSG)1) sowie auf § 4 Abs. 1 Ziff. 38
-und § 13 des Kantonsratsbeschlusses über die Gebühren in Verwaltungsund Zivilsachen vom 11. März 1974 (Verwaltungsgebührentarif)2),
+gestützt auf die § 19 Abs. 1, § 31a, § 37 Abs. 2, 2a und 2b, § 49 Abs. 1, § 51
+Abs. 1, § 51a Abs. 2 und § 56 Abs. 3 des Gesetzes über den Feuerschutz
+(Feuerschutzgesetz, FSG) vom 15. Dezember 1994 1) sowie auf § 4 Abs. 1
+Ziff. 38 und § 13 des Kantonsratsbeschlusses über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März 19742), *
 beschliesst:
 
 1. Allgemeines
@@ -50,9 +50,9 @@ GS 2022/070
 1
 
 722.212
-Die Gebäudeversicherung Zug überwacht die Einhaltung der Brandschutzvorschriften und sorgt für deren Durchsetzung. Sie unterstützt die Eigentümer- und Nutzerschaft bei der Wahrnehmung ihrer Eigenverantwortung bezüglich Brandsicherheit.
 2
 
+Die Gebäudeversicherung Zug überwacht die Einhaltung der Brandschutzvorschriften und sorgt für deren Durchsetzung. Sie unterstützt die Eigentümer- und Nutzerschaft bei der Wahrnehmung ihrer Eigenverantwortung bezüglich Brandsicherheit.
 Ziff. 3
 Baulicher Brandschutz
 1
@@ -84,6 +84,8 @@ ein entsprechendes Gesuch einzureichen.
 2
 
 722.212
+2
+
 Die Eigentümerschaft lässt technische Brandschutzsysteme auf ihre
 Kosten nach dem Stand der Technik, den zeitlichen Vorgaben der Errichter
 und auf Grundlage der Brandschutzvorschriften der Vereinigung Kantonaler
@@ -92,8 +94,6 @@ hin kontrollieren. Es gilt jeweils die aktuelle Fassung.
 3
 Die Gebäudeversicherung Zug überprüft, ob die erforderlichen Kontrollen
 der technischen Brandschutzsysteme nach den Vorgaben der Brandschutzvorschriften und Richtlinien der Fachverbände durch die jeweilige Eigentümerschaft vorschriftsgemäss erfolgen.
-2
-
 Ziff. 5
 Feuerwehraufzüge
 1
@@ -113,22 +113,24 @@ festgestellt werden, sind der Gebäudeversicherung durch den Kaminfeger
 oder die Kaminfegerin zu melden.
 
 3. Feuerwehrwesen
-3.1. Organisation - Stützpunktaufgaben (§ 31a FSG1))
+3.1. Organisation - Stützpunktaufgaben (§ 31a FSG4))
 Ziff. 7
 Grundsatz
 1
 In den Ziff. 8 - 37 nachfolgend sind die Stützpunktaufgaben gemäss § 31a
 FSG bezeichnet.
-1)
+
+4)
 
 BGS 722.21
 
 3
 
 722.212
+2
+
 Die Rahmenbedingungen zu den einzelnen Stützpunktaufgaben wie beispielsweise die finanzielle Abgeltung, das Einsatzgebiet, die Vorhalteleistungen und Ressourcen, Vereinbarungen und gesetzliche Grundlagen sind
 in den jeweiligen Leistungsvereinbarungen mit den Trägern der Stützpunktaufgaben festgelegt und beschrieben.
-2
 
 3.1.1. Stützpunktaufgaben - Intervention Brand
 Ziff. 8
@@ -283,7 +285,7 @@ Alarmierung der Gemeindefeuerwehren bei Ausfall der ordentlichen Alarmierung.
 
 722.212
 3.2. Aufgaben und Dienstleistungen - Kosten Hilfe- und
-Dienstleistungen (§ 37 Abs. 2, 2a und 2b FSG)1)
+Dienstleistungen (§ 37 Abs. 2, 2a und 2b FSG)5)
 3.2.1. Verrechenbare Einsätze der Feuerwehren
 Ziff. 38 Grundsatz
 1
@@ -315,13 +317,15 @@ e) Personenbefreiung aus misslicher Lage (insbesondere steckengebliebene Aufzüg
 2
 Die Verrechnung erfolgt aufgrund der nachfolgenden Ansätze gemäss den
 Ziff. 41 bis 44.
-1)
+5)
 
 BGS 722.21
 
 9
 
 722.212
+3
+
 Die Träger von Stützpunktaufgaben gemäss diesem Reglement stellen die
 Einsatzkosten der Gebäudeversicherung Zug in Rechnung, sofern mittels
 Leistungsvereinbarung nichts Anderes festgelegt wurde.
@@ -329,8 +333,6 @@ Leistungsvereinbarung nichts Anderes festgelegt wurde.
 Die Kosten für Einsätze bei Ereignissen mit atomaren, biologischen oder
 chemischen Gefahrenstoffen werden der verursachenden Person durch die
 Gebäudeversicherung Zug in Rechnung gestellt.
-3
-
 Ziff. 41 Grundsatz
 1
 Es werden nur die tatsächlich angefallenen Einsatzkosten und die tatsächlich eingesetzten Ressourcen und Mittel verrechnet.
@@ -383,8 +385,8 @@ Die Einsatzkosten werden durch die Gemeinde (Einsätze der Gemeindefeuerwehr) od
 
 722.212
 4. Finanzielles
-4.1. Gebühren im Bereich des kantonalen Feuerschutzes (§ 49 FSG) 1)
-2)
+4.1. Gebühren im Bereich des kantonalen Feuerschutzes (§ 49 FSG)6)
+7)
 
 4.1.1. Grundsätze
 Ziff. 46
@@ -416,8 +418,8 @@ e) Fassadensanierung
 Die Kategorie 2 umfasst folgende Bauten bzw. Anlagentypen:
 a) Gebäude mit einer Gesamthöhe über 11 m
 b) Parkings mit einer Grundfläche über 600 m²
-1)
-2)
+6)
+7)
 
 12
 
@@ -494,14 +496,14 @@ e) alle übrigen Verrichtungen, welche nicht von den Gebührentarifen gemäss Zi
 2
 Der Stundensatz beträgt für Brandschutz-Experten Fr. 160.–, für Brandschutz-Fachleute Fr. 95.– und für Sachbearbeitende Fr. 70.–.
 
-4.2. Feuerschutzbeiträge (§ 51 Abs. 1 FSG)1)
+4.2. Feuerschutzbeiträge (§ 51 Abs. 1 FSG)8)
 4.2.1. Grundsatz
 Ziff. 52
 1
 Die Beiträge werden ausgerichtet, wenn die Investition bzw. die Anschaffung den von der Gebäudeversicherung Zug festgelegten Anforderungen
 entsprechen. Sie kann die Beiträge kürzen, wenn den Anforderungen und
 Weisungen der Gebäudeversicherung Zug nicht oder nur teilweise entsprochen wird.
-1)
+8)
 
 14
 
@@ -517,6 +519,8 @@ in Reservoiren (Volumen in m³), die Anzahl der verfügten neu erstellten
 Zug jeweils für den ersten Januar übernommenen Baukostenindex (Basis
 100 = Wasserversorgungsindex per 1. Januar 2001) nach folgender Formel:
 (y × 3000) + (z × 700 × 100) / 75 × 10 %
+2
+
 Die Gebäudeversicherung Zug legt die maximale beitragsberechtigte
 Löschwasserreserve fest. Diese ist für die Beitragsberechnung verbindlich,
 auch wenn grössere Löschwasserreserven geschaffen werden bzw. vorhanden sind. Die minimale Grösse einer anrechenbaren Löschwasserreserve beträgt 50 m³. Die Hydranten müssen bei einem Ruhedruck von mindestens
@@ -526,8 +530,6 @@ Die Gebäudeversicherung Zug leistet einen Beitrag von 35 % an netzunabhängige 
 4
 Die entsprechenden Beiträge werden den Wasserversorgungen gestützt auf
 ihre Angaben jeweils per Jahresende erstattet.
-2
-
 Ziff. 54
 
 Beiträge an Ersatzbeschaffungen für die
@@ -550,81 +552,96 @@ Die Gemeinden haben aufgrund ihrer Einteilung in die entsprechende
 Grössenklasse und bei ausgewiesenem Bedarf Anspruch auf die Anzahl der
 in Ziff. 56 nachfolgend aufgeführten Fahrzeuge.
 2
-An deren Anschaffung richtet die Gebäudeversicherung Zug Beiträge von
-40 % des Beschaffungspreises, höchstens aber den in Ziff. 56 nachfolgend
-definierten Höchstbetrag aus.
+An deren Anschaffung richtet die Gebäudeversicherung Zug pauschale
+und vom tatsächlichen Kaufpreis unabhängige Beiträge aus. *
+2a
+Pro Fahrzeugkategorie werden folgende Beiträge ausgerichtet (Stand: 1.
+Januar 2024): *
+a) Tanklöschfahrzeug, Fr. 223'000.–
+b) Atemschutzfahrzeug, Fr. 111'000.–
+c) Pionierfahrzeug, Fr. 200'000.–
+d) Transportfahrzeug, Fr. 45'000.–
+e) Ersteinsatzlöschfahrzeug, Fr. 134'000.–
+2b
+Diese Beiträge sind an die Indexierung der Versicherungswerte der Gebäudeversicherung Zug gebunden. *
+2c
+Die Gebäudeversicherung Zug teilt den Gemeinden und Feuerwehren Ende November die jeweils aktuellen Beitragswerte für das folgende Jahr
+mit. *
 3
-Die Gebäudeversicherung Zug kann Beiträge ausserhalb der Rahmenbedingungen von Ziff. 56 leisten, wenn sie einen Mehrwert für die Intervention in der gesuchstellenden Gemeinde erkennt.
+Die Gebäudeversicherung Zug kann Beiträge ausserhalb der Rahmenbedingungen von Ziff. 55 Abs. 2a und Ziff. 56 leisten, wenn sie einen Mehrwert für die Intervention in der gesuchstellenden Gemeinde erkennt. *
 4
 Fahrzeuge, an welche die Gebäudeversicherung Zug Beiträge geleistet hat,
 müssen bei Bedarf an kantonalen Kursen, Übungen etc. unentgeltlich zur
 Verfügung gestellt werden.
 Ziff. 56
 
-Grössenklassen, Fahrzeugart, Fahrzeuganzahl (in Klammern)
-und Höchstbeträge
+Grössenklassen, Fahrzeugart und Fahrzeuganzahl (in
+Klammern) *
 1
 Grössenklasse 1: Stadt Zug:
-a) Tanklöschfahrzeug, (2), Fr. 650'000.–
-b) Offiziersfahrzeug, (1), Fr. 80'000.–
-c) Dienstfahrzeug, (1), Fr. 80'000.–
-d) Zusatzfahrzeuge für Transporte, (6), Fr. 110'000.– bis 3.5t bzw. Fr.
-140'000.– schwerer als 3.5t
-e) Atemschutzfahrzeug, (1), Fr. 400'000.–
-2
-Grössenklasse 2: Gemeinden Baar und Cham:
-a) Tanklöschfahrzeug, (1), Fr. 650'000.–
-b) Pikettfahrzeug, (1), Fr. 550'000.–
-c) Pionierfahrzeug, (1), Fr. 600'000.–
-d) Atemschutzfahrzeug, (1), Fr. 280'000.–
-e) Verkehrsdienstfahrzeug, (1), Fr. 140'000.–
-f)
-Vorausfahrzeug, (1), Fr. 80'000.–
-g) Einsatzleitfahrzeug, (1), Fr. 200'000.–
-h) Zusatzfahrzeug für Transporte, (5), Fr. 110'000.– bis 3.5t bzw. Fr.
-140'000.– schwerer als 3.5t
-i)
-Ersteinsatz-/Löschfahrzeug Allenwinden, (1, nur Baar), Fr. 300'000.–
+a) * Tanklöschfahrzeug (2)
+b) * …
+c) * …
+d) * Transportfahrzeug (8)
+e) * …
+
 16
 
 722.212
+2
+
+Grössenklasse 2: Gemeinden Baar und Cham:
+a) * Tanklöschfahrzeug (1)
+b) * …
+c) * Pionierfahrzeug (1)
+d) * Atemschutzfahrzeug (1)
+e) * …
+f) * …
+g) * …
+h) * Transportfahrzeug (7)
+i) * Ersteinsatzlöschfahrzeug Allenwinden (1, nur Baar)
+3
 Grössenklasse 3: Hünenberg, Menzingen, Neuheim, Oberägeri, Risch,
 Steinhausen, Unterägeri, Walchwil:
-a) Tanklöschfahrzeug, (1), Fr. 650'000.–
-b) Pikett-/Pionierfahrzeug, (1), Fr. 550'000.–
-c) Atemschutzfahrzeug, (1), Fr. 280'000.–
-d) Vorausfahrzeug, (1), Fr. 80'000.–
-e) Zusatzfahrzeug für Transporte, (5), Fr. 110'000.– bis 3.5t bzw. Fr.
-140'000.– schwerer als 3.5t
-3
-
+a) * Tanklöschfahrzeug (1)
+b) * Pionierfahrzeug (1)
+c) * Atemschutzfahrzeug (1)
+d) * …
+e) * Transportfahrzeug (6)
 Ziff. 57 Ersatzbeschaffungen
 1
 Bei Ersatzbeschaffungen für Feuerwehrfahrzeuge kann ein Beitrag frühestens geltend gemacht werden nach:
-a) 20 Jahren für Fahrzeuge mit einem Gesamtgewicht über 7.5t (Kategorie C);
-b) 15 Jahren für Fahrzeuge mit einem Gesamtgewicht bis 7.5t;
-c) 10 Jahren für Occasionsfahrzeuge und Personenwagen bis 3.5t (Kategorie B)
+a) * 20 Jahren für ein Tanklöschfahrzeug
+b) * 15 Jahren für ein Atemschutzfahrzeug
+c) * 20 Jahren für ein Pionierfahrzeug
+d) * 12 Jahren für ein Transportfahrzeug
+e) * 15 Jahren für ein Ersteinsatzlöschfahrzeug
+1a
+Wird die Dauer für die frühestmögliche Geltendmachung überschritten, so
+wird der Beitrag der Gebäudeversicherung Zug bei der anschliessenden
+Ersatzbeschaffung um den der Überschreitung entsprechenden Anteil erhöht, jedoch maximal bis um die Hälfte des Betrags gemäss
+Ziff. 55 Abs. 2a. Bei der Berechnung der Erhöhung werden allfällige Indexanpassungen im Sinne von Ziff. 55 Abs. 2b mitberücksichtigt. *
 2
-Allfällige Erträge, beispielsweise durch den Eintausch eines Fahrzeugs,
-werden vom Beschaffungspreis (maximal bis zum Höchstbetrag) in Abzug
-gebracht.
+…*
 3
 Wird ein Fahrzeug vor Ablauf der Fristen gemäss Abs. 1 aus dem Verkehr
 gezogen, ist der Beitrag für die nicht genutzten Jahre der Gebäudeversicherung Zug zurückzuerstatten.
+
+17
+
+722.212
 4
+
 Der Beitrag an die Feuerwehrfahrzeuge wird ohne Kürzung ausgerichtet,
-wenn sie im Einsatz oder während der Ausbildung derart beschädigt wurden, dass eine Reparatur nicht mehr in Frage kommt oder dies unwirtschaftlich wäre. Allfällige Versicherungsbeiträge werden vom Beschaffungspreis
-(maximal bis zum Höchstbetrag) in Abzug gebracht.
+wenn sie im Einsatz oder während der Ausbildung derart beschädigt wurden, dass eine Reparatur nicht mehr in Frage kommt oder dies unwirtschaftlich wäre. Allfällige Versicherungsbeiträge werden anteilsmässig vom neuen Beitrag in Abzug gebracht. *
+5
+Dieser Abzug berechnet sich nach der folgenden Formel: *
 
 4.2.3.2. Beiträge an die Fahrzeuge von weiteren Feuerwehren
 Ziff. 58 Fahrzeuge der Betriebsfeuerwehren
 1
 Die Beiträge an die Fahrzeuge der Betriebsfeuerwehren werden durch die
 Gebäudeversicherung Zug im Einzelfall festgelegt.
-
-17
-
-722.212
 Ziff. 59 Regionale Feuerwehrfahrzeuge (§ 28 Abs. 3 FSG)
 1
 Sollen Fahrzeuge durch mehrere Gemeinden gemeinsam beschafft werden,
@@ -641,6 +658,9 @@ Stützpunktaufgaben
 Die Beiträge an Fahrzeuge sind Bestandteil der entsprechenden Leistungsvereinbarung zwischen der Stützpunktfeuerwehr respektive den Trägern
 von Stützpunktaufgaben und der Gebäudeversicherung Zug.
 
+18
+
+722.212
 4.2.3.3. Beiträge an das Material der Feuerwehren
 Ziff. 61 Material der Gemeindefeuerwehren
 1
@@ -658,10 +678,6 @@ Ziff. 62 Material der Betriebsfeuerwehren
 1
 Die Gebäudeversicherung Zug legt die Beiträge an das Material der
 Betriebsfeuerwehren im Einzelfall fest.
-
-18
-
-722.212
 Ziff. 63
 
 Material der Stützpunktfeuerwehr und der Träger von
@@ -680,11 +696,19 @@ beitragsberechtigtem Material dienen, werden bei der Erstellung Beiträge
 im Umfang von maximal 10 % geleistet, und zwar an:
 a) die eigentliche Fahrzeughalle
 b) Kommando-, Führungs-, Theorie-, Atemschutz- und Materialunterhaltsräume
-c) Geräte- und Lagerräume
-d) das Büro für das Kommando
-e) den Raum für die Schlauchpflegeanlage
+19
+
+722.212
+c)
+d)
+e)
 f)
+
+Geräte- und Lagerräume
+das Büro für das Kommando
+den Raum für die Schlauchpflegeanlage
 die sanitären Einrichtungen
+
 Ziff. 65 Bauten und Einrichtungen der Betriebsfeuerwehren
 1
 Die Beiträge an Bauten und Einrichtungen der Betriebsfeuerwehren werden im Einzelfall durch die Gebäudeversicherung Zug festgelegt.
@@ -700,10 +724,8 @@ Ziff. 67 Ersatzbeschaffungen
 Werden Bauten oder Einrichtungen vor Ablauf der üblichen Haltedauer
 aufgegeben oder nicht mehr für Feuerwehrzwecke genutzt, ist der Beitrag
 für die nicht genutzten Jahre der Gebäudeversicherung Zug zurückzuerstatten.
-19
 
-722.212
-4.2.3.5. Beiträge an gemeinsame Feuerwehren (§ 29a FSG) 1)
+4.2.3.5. Beiträge an gemeinsame Feuerwehren (§ 29a FSG)9)
 Ziff. 68
 1
 Für gemeinsame Feuerwehren im Sinne von § 29a FSG legt die Gebäudeversicherung Zug die entsprechenden Beiträge im konkreten Einzelfall zusammen mit den betroffenen Gemeinden fest.
@@ -713,7 +735,15 @@ Ziff. 69
 1
 Die Gebäudeversicherung Zug ist frühzeitig über vorgesehene Beschaffungen zu informieren. Gesuche um Ausrichtung von Beiträgen an Fahrzeuge
 und Bauten sind der Gebäudeversicherung Zug vor der Bestellung einzureichen.
+9)
+
+20
+
+BGS 722.21
+
+722.212
 2
+
 Vorab erstellt die Gemeinde ein Bedarfskonzept, das als Entscheidungsgrundlage für die Gebäudeversicherung Zug dient.
 3
 Danach ist der Gebäudeversicherung Zug ein schriftlicher und durch den
@@ -723,34 +753,24 @@ Bedarfskonzept, das Pflichtenheft, die Offertunterlagen und die Kopie des
 Gemeinderatsbeschlusses.
 4
 In der Folge prüft die Gebäudeversicherung Zug den eingereichten Antrag.
-Sind alle Voraussetzungen für eine Beitragsleistung erfüllt, erfolgt die Beitragszusicherung durch den Verwaltungsrat der Gebäudeversicherung Zug.
+Sind alle Voraussetzungen für eine Beitragsleistung erfüllt, erfolgt die Beitragszusicherung durch die Gebäudeversicherung Zug. *
 5
 Anschaffungen, für die eine Beitragszusicherung vorliegt, können nach der
 Lieferung bzw. Inbetriebnahme abgerechnet werden.
 6
 Die definitiven Beiträge werden aufgrund der Schlussabrechnung berechnet.
 
-4.3. Beiträge zum Schutz vor Elementarschäden (§ 51a FSG) 2)
+4.3. Beiträge zum Schutz vor Elementarschäden (§ 51a FSG)10)
 Ziff. 70 Umfang der Unterstützung
 1
 Die Gebäudeversicherung Zug kann effektive und effiziente Massnahmen
 zum Schutz von Gebäuden gegen die durch sie versicherten Naturgefahren
 unterstützen (sog. Elementarschadenprävention; ESP).
-1)
-2)
-
-20
-
-BGS 722.21
-BGS 722.21
-
-722.212
+2
 Die Unterstützung besteht in der Beratung und in finanziellen Beiträgen
 (ESP-Beiträge) und beschränkt sich in der Regel auf Objektschutzmassnahmen, d.h. auf Massnahmen am einzelnen Gebäude.
 3
 Bei mindestens gleicher Effizienz sind auch Beiträge an Arealschutzmassnahmen möglich (Massnahmen zum Schutz mehrerer Gebäude).
-2
-
 Ziff. 71 Voraussetzungen für Beiträge
 1
 ESP-Beiträge werden für effektive und effiziente Massnahmen zum
@@ -759,7 +779,17 @@ Schutz von bestehenden Gebäuden gewährt.
 Effektiv sind Massnahmen, welche bei einem Gebäude Schäden durch Ereignisse definierter Häufigkeit verhindern oder massgeblich reduzieren. Für
 ESP-Beiträge sind folgende Schutzziele minimal einzuhalten:
 a) gravitative Naturgefahren (Hochwasser/Überschwemmung, Steinschlag, Murgang/Rutschung, Lawinen): 100-jährliches Ereignis
-b) meteorologische Naturgefahren (Hagel, Sturm, Schnee, Starkregen):
+
+10)
+
+BGS 722.21
+
+21
+
+722.212
+b)
+
+meteorologische Naturgefahren (Hagel, Sturm, Schnee, Starkregen):
 50-jährliches Ereignis
 3
 Effizient sind Massnahmen, sofern ihr Nutzen (verhinderte Schäden) über
@@ -784,9 +814,6 @@ Bedingungen in der Schadenvergütung anrechenbar.
 Beiträge unter Fr. 400.– werden nicht ausbezahlt.
 5
 Bei besonders effektiven und effizienten Massnahmen kann die Gebäudeversicherung Zug den Beitragssatz und die minimale Auszahlungshöhe anpassen.
-21
-
-722.212
 Ziff. 73 Verfahren
 1
 Beitragsgesuche sind vor Ausführung der Massnahmen an die Gebäudeversicherung Zug zu stellen.
@@ -795,7 +822,10 @@ Die Massnahmen sind innert zwei Jahren nach der Beitragszusicherung
 durch die Gebäudeversicherung Zug auszuführen und ihr zur Abrechnung
 anzumelden.
 
-4.4. Kursbesoldung (§ 56 Abs. 3 FSG)1)
+22
+
+722.212
+4.4. Kursbesoldung (§ 56 Abs. 3 FSG)11)
 Ziff. 74 Kursbeiträge an Gemeinde- und Betriebsfeuerwehren
 1
 Die Gebäudeversicherung Zug entrichtet Beiträge an die Kursbesoldung
@@ -823,48 +853,434 @@ Ziff. 77 Übergangsbestimmungen
 Für die Anwendung dieses Reglements gelten die Bestimmungen gemäss
 § 65 FSG.
 
-1)
-
-22
+11)
 
 BGS 722.21
 
+23
+
 722.212
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 24.11.2022
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+
+24
 
 Inkrafttreten
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Erlass
+Ingress
+Ziff. 55 Abs. 2
+Ziff. 55 Abs. 2a
+Ziff. 55 Abs. 2b
+Ziff. 55 Abs. 2c
+Ziff. 55 Abs. 3
+Ziff. 56
+Ziff. 56 Abs. 1, a)
+Ziff. 56 Abs. 1, b)
+Ziff. 56 Abs. 1, c)
+Ziff. 56 Abs. 1, d)
+Ziff. 56 Abs. 1, e)
+Ziff. 56 Abs. 2, a)
+Ziff. 56 Abs. 2, b)
+Ziff. 56 Abs. 2, c)
+Ziff. 56 Abs. 2, d)
+Ziff. 56 Abs. 2, e)
+Ziff. 56 Abs. 2, f)
+Ziff. 56 Abs. 2, g)
+Ziff. 56 Abs. 2, h)
+Ziff. 56 Abs. 2, i)
+Ziff. 56 Abs. 3, a)
+Ziff. 56 Abs. 3, b)
+Ziff. 56 Abs. 3, c)
+Ziff. 56 Abs. 3, d)
+Ziff. 56 Abs. 3, e)
+Ziff. 57 Abs. 1, a)
+Ziff. 57 Abs. 1, b)
+Ziff. 57 Abs. 1, c)
+Ziff. 57 Abs. 1, d)
+Ziff. 57 Abs. 1, e)
+Ziff. 57 Abs. 1a
+Ziff. 57 Abs. 2
+Ziff. 57 Abs. 4
+Ziff. 57 Abs. 5
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2022/070
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
 
-23
+722.212
+Beschluss
+23.11.2023
+
+Inkrafttreten
+01.01.2024
+
+Element
+Ziff. 69 Abs. 4
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2023/079
+
+25
 
 722.212
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+Ziff. 55 Abs. 2
+Ziff. 55 Abs. 2a
+Ziff. 55 Abs. 2b
+Ziff. 55 Abs. 2c
+Ziff. 55 Abs. 3
+Ziff. 56
+Ziff. 56 Abs. 1, a)
+Ziff. 56 Abs. 1, b)
+Ziff. 56 Abs. 1, c)
+Ziff. 56 Abs. 1, d)
+Ziff. 56 Abs. 1, e)
+Ziff. 56 Abs. 2, a)
+Ziff. 56 Abs. 2, b)
+Ziff. 56 Abs. 2, c)
+Ziff. 56 Abs. 2, d)
+Ziff. 56 Abs. 2, e)
+Ziff. 56 Abs. 2, f)
+Ziff. 56 Abs. 2, g)
+Ziff. 56 Abs. 2, h)
+Ziff. 56 Abs. 2, i)
+Ziff. 56 Abs. 3, a)
+Ziff. 56 Abs. 3, b)
+Ziff. 56 Abs. 3, c)
+Ziff. 56 Abs. 3, d)
+Ziff. 56 Abs. 3, e)
+Ziff. 57 Abs. 1, a)
+Ziff. 57 Abs. 1, b)
+Ziff. 57 Abs. 1, c)
+Ziff. 57 Abs. 1, d)
+Ziff. 57 Abs. 1, e)
+Ziff. 57 Abs. 1a
+Ziff. 57 Abs. 2
+Ziff. 57 Abs. 4
+Ziff. 57 Abs. 5
 
-24
+26
 
-Beschlussdatum
+Beschluss
 24.11.2022
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
+23.11.2023
 
 Inkrafttreten
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2022/070
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+GS 2023/079
+
+722.212
+Element
+Ziff. 69 Abs. 4
+
+Beschluss
+23.11.2023
+
+Inkrafttreten
+01.01.2024
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2023/079
+
+27
