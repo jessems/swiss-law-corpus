@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/232"
 title: "Legge federale del 23 marzo 2007 concernente l'aiuto alle vittime di reati (LAV)"
 short: "LAV"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2008-232-20190101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-232-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente l’aiuto alle vittime di reati
 
 (LAV)
 
-del 23 marzo 2007 (Stato 1° gennaio 2019)
+del 23 marzo 2007 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -92,6 +92,10 @@ La consulenza, l’aiuto immediato e l’aiuto a più lungo termine fornito dai 
 
 <sup>3</sup> I capoversi 1 e 2 si applicano per analogia ai congiunti della vittima.
 
+###### Art. 8a[^8] Esenzione dall’obbligo di denuncia
+
+I collaboratori dei servizi e delle autorità cantonali che decidono sugli aiuti finanziari, sull’indennizzo o sulla riparazione morale non sottostanno all’obbligo di denuncia.
+
 # Capitolo 2: Prestazioni dei consultori
 
 ## Sezione 1: Consultori
@@ -110,11 +114,11 @@ La consulenza, l’aiuto immediato e l’aiuto a più lungo termine fornito dai 
 
 ###### Art. 11 Obbligo del segreto
 
-<sup>1</sup> Le persone che lavorano per un consultorio devono mantenere il segreto, nei confronti delle autorità e dei privati, circa le loro constatazioni. L’obbligo del segreto sussiste anche dopo la cessazione del lavoro per il consultorio. Sono fatti salvi gli obblighi di testimone secondo il Codice di procedura penale[^8].[^9]
+<sup>1</sup> Le persone che lavorano per un consultorio devono mantenere il segreto, nei confronti delle autorità e dei privati, circa le loro constatazioni. L’obbligo del segreto sussiste anche dopo la cessazione del lavoro per il consultorio. Sono fatti salvi gli obblighi di testimone secondo il Codice di procedura penale[^9].[^10]
 
 <sup>2</sup> L’obbligo del segreto decade se la persona consigliata vi acconsente.
 
-<sup>3</sup> Se l’integrità fisica, psichica o sessuale di un minorenne o di una persona sotto curatela generale è seriamente minacciata, il consultorio può informare l’autorità di protezione dei minori e degli adulti o denunciare il reato all’autorità di perseguimento penale.[^10]
+<sup>3</sup> Se l’integrità fisica, psichica o sessuale di un minorenne o di una persona sotto curatela generale è seriamente minacciata, il consultorio può informare l’autorità di protezione dei minori e degli adulti o denunciare il reato all’autorità di perseguimento penale.[^11]
 
 <sup>4</sup> Chi viola l’obbligo del segreto è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
@@ -124,7 +128,7 @@ La consulenza, l’aiuto immediato e l’aiuto a più lungo termine fornito dai 
 
 <sup>1</sup> I consultori consigliano la vittima e i suoi congiunti e li aiutano a far valere i loro diritti.
 
-<sup>2</sup> Se ricevono un avviso secondo l’articolo 8 capoverso 2 o 3, i consultori si mettono in contatto con la vittima o con i suoi congiunti.
+<sup>2</sup> Se ricevono un avviso secondo l’articolo 8 capoverso 1 o 2, i consultori si mettono in contatto con la vittima o con i suoi congiunti.[^12]
 
 ###### Art. 13 Aiuto immediato e aiuto a più lungo termine
 
@@ -148,7 +152,7 @@ La consulenza, l’aiuto immediato e l’aiuto a più lungo termine fornito dai 
 
 <sup>3</sup> La vittima e i suoi congiunti possono rivolgersi al consultorio di loro scelta.
 
-###### Art. 16[^11] Contributi alle spese per l’aiuto a più lungo termine fornito da terzi
+###### Art. 16[^13] Contributi alle spese per l’aiuto a più lungo termine fornito da terzi
 
 I contributi alle spese per l’aiuto a più lungo termine fornito da terzi coprono i costi:
 
@@ -184,7 +188,7 @@ Se il reato è commesso all’estero, hanno diritto a un aiuto conformemente al 
 
 <sup>1</sup> La vittima e i suoi congiunti hanno diritto a un indennizzo per il danno subito a seguito della lesione o della morte della vittima.
 
-<sup>2</sup> Il danno è stabilito secondo gli articoli 45 (risarcimento in caso di morte) e 46 (risarcimento in caso di lesione corporale) del Codice delle obbligazioni[^12]. Sono fatti salvi i capoversi 3 e 4.
+<sup>2</sup> Il danno è stabilito secondo gli articoli 45 (risarcimento in caso di morte) e 46 (risarcimento in caso di lesione corporale) del Codice delle obbligazioni[^14]. Sono fatti salvi i capoversi 3 e 4.
 
 <sup>3</sup> Non sono considerati i danni materiali e i danni che possono dar luogo a prestazioni di aiuto immediato e di aiuto a più lungo termine secondo l’articolo 13.
 
@@ -199,7 +203,7 @@ Se il reato è commesso all’estero, hanno diritto a un aiuto conformemente al 
 L’indennizzo copre il danno:
 
 - a. integralmente se, conformemente all’articolo 6 capoversi 1 e 2, i redditi determinanti dell’avente diritto non superano l’importo destinato alla copertura del fabbisogno vitale;
-- b. proporzionalmente se, conformemente all’articolo 6 capoversi 1 e 2, i redditi determinanti dell’avente diritto si situano tra l’importo destinato alla copertura del fabbisogno vitale e il quadruplo di tale importo.[^13]
+- b. proporzionalmente se, conformemente all’articolo 6 capoversi 1 e 2, i redditi determinanti dell’avente diritto si situano tra l’importo destinato alla copertura del fabbisogno vitale e il quadruplo di tale importo.[^15]
 
 <sup>3</sup> L’importo dell’indennizzo è di 120 000 franchi al massimo; non è versato un indennizzo se risultasse inferiore a 500 franchi.
 
@@ -216,7 +220,7 @@ L’autorità cantonale accorda un acconto se:
 
 ###### Art. 22 Diritto alla riparazione morale
 
-<sup>1</sup> La vittima e i suoi congiunti hanno diritto a una somma a titolo di riparazione morale se la gravità della lesione lo giustifica; gli articoli 47 e 49 del Codice delle obbligazioni[^14] si applicano per analogia.
+<sup>1</sup> La vittima e i suoi congiunti hanno diritto a una somma a titolo di riparazione morale se la gravità della lesione lo giustifica; gli articoli 47 e 49 del Codice delle obbligazioni[^16] si applicano per analogia.
 
 <sup>2</sup> Il diritto alla riparazione morale non è trasmissibile per successione.
 
@@ -247,7 +251,7 @@ Chiunque intenda far valere il suo diritto a un indennizzo o a una riparazione m
 
 La vittima può presentare la domanda fino al compimento dei 25 anni di età:
 
-- a. per i reati di cui all’articolo 97 capoverso 2 del Codice penale[^15] e all’articolo 55 capoverso 2 del Codice penale militare del 13 giugno 1927[^16];
+- a. per i reati di cui all’articolo 97 capoverso 2 del Codice penale[^17] e all’articolo 55 capoverso 2 del Codice penale militare del 13 giugno 1927[^18];
 - b. per omicidio tentato ai danni di giovani di età inferiore ai 16 anni.
 
 <sup>3</sup> Se hanno fatto valere pretese civili in un procedimento penale prima dello scadere dei termini di cui ai capoversi 1 o 2, la vittima o i suoi congiunti possono ancora presentare una domanda d’indennizzo o riparazione morale entro un anno dalla decisione definitiva concernente le pretese civili o l’abbandono del procedimento penale.
@@ -314,7 +318,7 @@ Il Consiglio federale provvede a far valutare periodicamente l’adeguatezza, l�
 
 # Capitolo 6: …
 
-###### Art. 34 a 44[^17]
+###### Art. 34 a 44[^19]
 
 # Capitolo 7: Disposizioni finali
 
@@ -324,11 +328,11 @@ Il Consiglio federale provvede a far valutare periodicamente l’adeguatezza, l�
 
 <sup>2</sup> Esso emana prescrizioni per il calcolo dei contributi forfettari cantonali di cui all’articolo 18 capoverso 2 e per i rilevamenti statistici necessari a tal fine.
 
-<sup>3</sup> Il Consiglio federale può altresì emanare prescrizioni sulle modalità dei contributi alle spese per l’aiuto a più lungo termine fornito da privati, dell’indennizzo e della riparazione morale; può in particolare introdurre forfait o tariffe per la riparazione morale. In tal ambito, può derogare al disciplinamento previsto dalla LPC[^18] per tener conto della situazione particolare della vittima e dei suoi congiunti.
+<sup>3</sup> Il Consiglio federale può altresì emanare prescrizioni sulle modalità dei contributi alle spese per l’aiuto a più lungo termine fornito da privati, dell’indennizzo e della riparazione morale; può in particolare introdurre forfait o tariffe per la riparazione morale. In tal ambito, può derogare al disciplinamento previsto dalla LPC[^20] per tener conto della situazione particolare della vittima e dei suoi congiunti.
 
 ###### Art. 46 Diritto vigente: abrogazione
 
-La legge federale del 4 ottobre 1991[^19] concernente l’aiuto alle vittime di reati è abrogata.
+La legge federale del 4 ottobre 1991[^21] concernente l’aiuto alle vittime di reati è abrogata.
 
 ###### Art. 47 Modifica del diritto vigente
 
@@ -336,14 +340,14 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 ###### Art. 48 Disposizioni transitorie
 
-Sono retti dal diritto previgente:[^20]
+Sono retti dal diritto previgente:[^22]
 
 - a. il diritto all’indennizzo o alla riparazione morale per reati commessi prima dell’entrata in vigore della presente legge; per il diritto all’indennizzo o alla riparazione morale per reati commessi meno di due anni prima dell’entrata in vigore della presente legge sono determinanti i termini previsti dall’articolo 25;
 - b. le domande pendenti di contributi alle spese presentate prima dell’entrata in vigore della presente legge.
 
-###### Art. 49 Coordinamento della presente legge (nuova LAV) con la legge federale del 6 ottobre 2006[^21] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità<br>(nuova LPC)
+###### Art. 49 Coordinamento della presente legge (nuova LAV) con la legge federale del 6 ottobre 2006[^23] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità<br>(nuova LPC)
 
-Indipendentemente dal fatto che entri in vigore prima la nuova LAV o la nuova LPC, all’atto della seconda di queste entrate in vigore o in caso di entrata in vigore simultanea, le disposizioni della nuova LAV ricevono il seguente tenore:*[^22]*
+Indipendentemente dal fatto che entri in vigore prima la nuova LAV o la nuova LPC, all’atto della seconda di queste entrate in vigore o in caso di entrata in vigore simultanea, le disposizioni della nuova LAV ricevono il seguente tenore:[^24]
 
 …
 
@@ -353,7 +357,7 @@ Indipendentemente dal fatto che entri in vigore prima la nuova LAV o la nuova LP
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2009[^23]
+Data dell’entrata in vigore: 1° gennaio 2009[^25]
 
 Allegato
 
@@ -361,29 +365,31 @@ Allegato
 
 # Modifica del diritto vigente
 
-…[^24]
+…[^26]
 
 [^1]: RS 101
 [^2]: FF 2005 6351
-[^3]: Abrogata dal n. II 10 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^3]: Abrogata dall’all. 1 n. II 10 del Codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^4]: RS 831.30
 [^5]: Vedi art. 49 (Coordinamento con la LPC).
 [^6]: Vedi art. 49 (Coordinamento con la LPC).
-[^7]: Nuovo testo giusta il n. II 8 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^8]: RS 312.0
-[^9]: Per. introdotto dal n. II 10 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^10]: Nuovo testo giusta il n. 3 dall’all. alla LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
-[^11]: Vedi art. 49 (Coordinamento con la LPC)
-[^12]: RS 220
-[^13]: Vedi art. 49 (Coordinamento con la LPC).
+[^7]: Nuovo testo giusta l’all. n. II 8 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^8]: Introdotto dal’all. 1 n. 7 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^9]: RS 312.0
+[^10]: Per. introdotto dall’all. 1 n. II 10 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^11]: Nuovo testo giusta l’all. n. 3 della LF del 15 dic. 2017 (Protezione dei minorenni), in vigore dal 1° gen. 2019 (RU 2018 2947; FF 2015 2751).
+[^12]: Nuovo testo giusta l’all. 1 n. 7 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^13]: Vedi art. 49 (Coordinamento con la LPC)
 [^14]: RS 220
-[^15]: RS 311.0
-[^16]: RS 321.0
-[^17]: Abrogati dal n. II 10 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^18]: RS 831.30
-[^19]: [RU 1992 2465, 1997 2952 n. III, 2002 2997, 2005 5685 all. n. 20]
-[^20]: RU 2009 1263
-[^21]: RS 831.30
-[^22]: La LPC è entrata in vigore il 1° gen. 2008.
-[^23]: DCF del 27 feb. 2008
-[^24]: Le mod. possono essere consultate alla RU 2008 1607.
+[^15]: Vedi art. 49 (Coordinamento con la LPC).
+[^16]: RS 220
+[^17]: RS 311.0
+[^18]: RS 321.0
+[^19]: Abrogati dall’all. 1 n. II 10 del Codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^20]: RS 831.30
+[^21]: [RU 1992 2465, 1997 2952 n. III, 2002 2997, 2005 5685 all. n. 20]
+[^22]: RU 2009 1263
+[^23]: RS 831.30
+[^24]: La LPC è entrata in vigore il 1° gen. 2008.
+[^25]: DCF del 27 feb. 2008
+[^26]: Le mod. possono essere consultate alla RU 2008 1607.

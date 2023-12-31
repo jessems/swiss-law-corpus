@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/232"
 title: "Lescha federala dals 23 da mars 2007 davart l'agid a victimas da delicts (Lescha davart l'agid a victimas, LAVi)"
 short: "LAVi"
 lang: "rm"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20190101/rm/xml/fedlex-data-admin-ch-eli-cc-2008-232-20190101-rm-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-2008-232-20240101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala*<br>*davart l’agid a victimas da delicts
 
 (Lescha davart l’agid a victimas, LAVi)
 
-dals 23 da mars 2007 (versiun dal 1. da schaner 2019)
+dals 23 da mars 2007 (versiun dal 1. da schaner 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -94,6 +94,10 @@ La cussegliaziun, l’agid immediat e l’agid a pli lunga vista furnì dals pos
 
 <sup>3</sup> Ils alineas 1 e 2 vegnan applitgads confurm al senn per ils confamigliars da la victima.
 
+###### Art. 8a[^8] Nagina obligaziun da denunzia
+
+Las collavuraturas ed ils collavuraturs dals posts u da las autoritads chantunalas che decidan davart agids finanzials, indemnisaziuns u satisfacziuns, n’èn betg suttamess a l’obligaziun da denunzia.
+
 # 2. chapitel Prestaziuns dals posts da cussegliaziun
 
 ## 1. secziun Posts da cussegliaziun
@@ -112,13 +116,13 @@ La cussegliaziun, l’agid immediat e l’agid a pli lunga vista furnì dals pos
 
 ###### Art. 11 Obligaziun da mantegnair il secret
 
-<sup>1</sup> Las persunas che lavuran per in post da cussegliaziun ston mantegnair il secret davart lur constataziuns envers las autoritads ed envers las persunas privatas. L’obligaziun da mantegnair il secret vala er suenter la finiziun da questa collavuraziun. Resalvadas restan las obligaziuns da dar perditga tenor il Cudesch da procedura penala[^8].[^9]
+<sup>1</sup> Las persunas che lavuran per in post da cussegliaziun ston mantegnair il secret davart lur constataziuns envers las autoritads ed envers las persunas privatas. L’obligaziun da mantegnair il secret vala er suenter la finiziun da questa collavuraziun. Resalvadas restan las obligaziuns da dar perditga tenor il Cudesch da procedura penala[^9].[^10]
 
 <sup>2</sup> L’obligaziun da mantegnair il secret è annullada, sche la persuna cussegliada dat ses consentiment.
 
-<sup>3</sup> Sche l’integritad corporala, psichica u sexuala d’ina persuna minorenna u d’ina persuna sut curatella cumplessiva è periclitada seriusamain, po il post da cussegliaziun infurmar l’autoritad per la protecziun d’uffants e da creschids u denunziar il delict a l’autoritad da persecuziun penala.[^10]
+<sup>3</sup> Sche l’integritad corporala, psichica u sexuala d’ina persuna minorenna u d’ina persuna sut curatella cumplessiva è periclitada seriusamain, po il post da cussegliaziun infurmar l’autoritad per la protecziun d’uffants e da creschids u denunziar il delict a l’autoritad da persecuziun penala.[^11]
 
-<sup>4</sup> Tgi che violescha l’obligaziun da mantegnair il secret, vegn chastià cun in chasti da detenziun fin a 3 onns u cun in chasti pecuniar.
+<sup>4</sup> Tgi che violescha l’obligaziun da mantegnair il secret, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 ## 2. secziun Agid furnì dals posts da cussegliaziun e contribuziuns als custs
 
@@ -126,7 +130,7 @@ La cussegliaziun, l’agid immediat e l’agid a pli lunga vista furnì dals pos
 
 <sup>1</sup> Ils posts da cussegliaziun cusseglian la victima e ses confamigliars ed als gidan a far valair lur dretgs.
 
-<sup>2</sup> Sch’ils posts da cussegliaziun survegnan in’annunzia tenor l’artitgel 8 alinea 2 u 3, entran els en contact cun la victima u cun ses confamigliars.
+<sup>2</sup> Sch’ils posts da cussegliaziun survegnan in’annunzia tenor l’artitgel 8 alinea 1 u 2, entran els en contact cun la victima u cun ses confamigliars.[^12]
 
 ###### Art. 13 Agid immediat ed agid a pli lunga vista
 
@@ -150,7 +154,7 @@ La cussegliaziun, l’agid immediat e l’agid a pli lunga vista furnì dals pos
 
 <sup>3</sup> La victima e ses confamigliars pon sa drizzar ad in post da cussegliaziun da lur tscherna.
 
-###### Art. 16[^11] Contribuziuns als custs per l’agid a pli lunga vista furnì da terzs
+###### Art. 16[^13] Contribuziuns als custs per l’agid a pli lunga vista furnì da terzs
 
 Ils custs per l’agid a pli lunga vista furnì da terzs vegnan cuvrids sco suonda:
 
@@ -186,7 +190,7 @@ En cas d’in delict commess a l’exteriur han il dretg da survegnir agid tenor
 
 <sup>1</sup> La victima e ses confamigliars ha il dretg d’ina indemnisaziun per il donn ch’els han subì pervia d’ina pregiudicaziun u pervia da la mort da la victima.
 
-<sup>2</sup> Il donn vegn determinà tenor ils artitgels 45 (indemnisaziun en cas da mazzament) e 46 (indemnisaziun en cas da blessura corporala) dal Dretg d’obligaziuns[^12]. Resalvadas restan ils alineas 3 e 4.
+<sup>2</sup> Il donn vegn determinà tenor ils artitgels 45 (indemnisaziun en cas da mazzament) e 46 (indemnisaziun en cas da blessura corporala) dal Dretg d’obligaziuns[^14]. Resalvadas restan ils alineas 3 e 4.
 
 <sup>3</sup> Ils donns materials sco er ils donns che pon chaschunar prestaziuns da l’agid immediat u da l’agid a pli lunga vista tenor l’artitgel 13, na vegnan betg resguardads.
 
@@ -201,7 +205,7 @@ En cas d’in delict commess a l’exteriur han il dretg da survegnir agid tenor
 L’indemnisaziun cuvra il donn:
 
 - a. dal tuttafatg, sche – en il senn da l’artitgel 6 alineas 1 e 2 – las entradas imputablas da la persuna che ha il dretg sin prestaziuns na surpassan betg l’import decisiv per ils bains generals necessaris per viver;
-- b. proporziunalmain, sche – en il senn da l’artitgel 6 alineas 1 e 2 – las entradas imputablas da la persuna che ha il dretg sin prestaziuns sa chattan tranter ina e quatter giadas l’import decisiv per ils bains generals necessaris per viver.[^13]
+- b. proporziunalmain, sche – en il senn da l’artitgel 6 alineas 1 e 2 – las entradas imputablas da la persuna che ha il dretg sin prestaziuns sa chattan tranter ina e quatter giadas l’import decisiv per ils bains generals necessaris per viver.[^15]
 
 <sup>3</sup> L’indemnisaziun importa maximalmain 120 000 francs; sch’ella fiss main che 500 francs, na vegn pajada nagina indemnisaziun.
 
@@ -218,7 +222,7 @@ L’autoritad chantunala cumpetenta conceda in pajament anticipà, sche:
 
 ###### Art. 22 Dretg d’ina prestaziun da satisfacziun morala
 
-<sup>1</sup> La victima e ses confamigliars han il dretg da survegnir ina prestaziun da satisfacziun morala, sche la grevezza da la pregiudicaziun giustifitgescha quai; ils artitgels 47 e 49 dal Dretg d’obligaziuns[^14] èn applitgabels tenor il senn.
+<sup>1</sup> La victima e ses confamigliars han il dretg da survegnir ina prestaziun da satisfacziun morala, sche la grevezza da la pregiudicaziun giustifitgescha quai; ils artitgels 47 e 49 dal Dretg d’obligaziuns[^16] èn applitgabels tenor il senn.
 
 <sup>2</sup> Il dretg da survegnir ina prestaziun da satisfacziun morala n’è betg transmissibel tras ierta.
 
@@ -249,7 +253,7 @@ Tgi che vul far valair il dretg da survegnir ina indemnisaziun u ina prestaziun 
 
 La victima po inoltrar ina dumonda fin ch’ella ha cumplenì il 25. onn da vita:
 
-- a. en cas da delicts tenor l’artitgel 97 alinea 2 dal Cudesch penal[^15] e tenor l’artitgel 55 alinea 2 da la Lescha penala militara dals 13 da zercladur 1927[^16];
+- a. en cas da delicts tenor l’artitgel 97 alinea 2 dal Cudesch penal[^17] e tenor l’artitgel 55 alinea 2 da la Lescha penala militara dals 13 da zercladur 1927[^18];
 - b. en cas da mazzament empruvà vi d’in uffant sut 16 onns.
 
 <sup>3</sup> Sche la victima u ses confamigliars han fatg valair pretensiuns civilas en ina procedura penala avant la scadenza dals termins tenor ils alineas 1 u 2, pon els inoltrar ina dumonda da survegnir ina indemnisaziun u ina prestaziun da satisfacziun morala entaifer 1 onn suenter la decisiun definitiva davart las pretensiuns civilas u suenter la sistida da la procedura penala.
@@ -316,7 +320,7 @@ Il Cussegl federal procura ch’i vegnian evaluadas periodicamain la commensurab
 
 # 6. chapitel ...
 
-###### Art. 34–44[^17]
+###### Art. 34–44[^19]
 
 # 7. chapitel Disposiziuns finalas
 
@@ -326,11 +330,11 @@ Il Cussegl federal procura ch’i vegnian evaluadas periodicamain la commensurab
 
 <sup>2</sup> El decretescha prescripziuns per calcular las contribuziuns pauschalas chantunalas tenor l’artitgel 18 alinea 2 e per far las retschertgas statisticas necessarias per quai.
 
-<sup>3</sup> El po decretar prescripziuns per concepir las contribuziuns als custs per l’agid a pli lunga vista furnì da terzs, l’indemnisaziun e la prestaziun da satisfacziun morala, e po particularmain fixar las pauschalas u las tariffas per la prestaziun da satisfacziun morala. Per quest intent po el divergiar da la regulaziun da la LPS[^18] per tegnair quint da la situaziun speziala da la victima e da ses confamigliars.
+<sup>3</sup> El po decretar prescripziuns per concepir las contribuziuns als custs per l’agid a pli lunga vista furnì da terzs, l’indemnisaziun e la prestaziun da satisfacziun morala, e po particularmain fixar las pauschalas u las tariffas per la prestaziun da satisfacziun morala. Per quest intent po el divergiar da la regulaziun da la LPS[^20] per tegnair quint da la situaziun speziala da la victima e da ses confamigliars.
 
 ###### Art. 46 Aboliziun dal dretg vertent
 
-La Lescha davart l’agid a victimas dals 4 d’october 1991[^19] vegn abolida.
+La Lescha davart l’agid a victimas dals 4 d’october 1991[^21] vegn abolida.
 
 ###### Art. 47 Midada dal dretg vertent
 
@@ -343,9 +347,9 @@ Il dretg vertent vala per:
 - a. ils dretgs d’indemnisaziun u da prestaziun da satisfacziun morala per delicts ch’èn vegnids commess avant l’entrada en vigur da questa lescha; per ils dretgs d’indemnisaziun per delicts ch’èn vegnids commess main che 2 onns avant l’entrada en vigur da questa lescha valan ils termins tenor l’artitgel 25;
 - b. las dumondas da survegnir contribuziuns als custs, ch’èn vegnidas inoltradas avant l’entrada en vigur da questa lescha.
 
-###### Art. 49 Coordinaziun da questa lescha (nova LAVi) cun la Lescha federala dals 6 d’october 2006[^20] davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad (nova LPS)
+###### Art. 49 Coordinaziun da questa lescha (nova LAVi) cun la Lescha federala dals 6 d’october 2006[^22] davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad (nova LPS)
 
-Independentamain dal fatg, sche la nova LPS u la nova LAVi entra en vigur sco emprima, han las disposiziuns qua sutvart da la nova LAVi – il mument da l’entrada en vigur da l’ultima da las duas leschas u il mument da lur entrada en vigur a medem temp – il suandant text:*[^21]*
+Independentamain dal fatg, sche la nova LPS u la nova LAVi entra en vigur sco emprima, han las disposiziuns qua sutvart da la nova LAVi – il mument da l’entrada en vigur da l’ultima da las duas leschas u il mument da lur entrada en vigur a medem temp – il suandant text:[^23]
 
 ...
 
@@ -355,7 +359,7 @@ Independentamain dal fatg, sche la nova LPS u la nova LAVi entra en vigur sco em
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2009[^22]
+Data da l’entrada en vigur: 1. da schaner 2009[^24]
 
 Agiunta
 
@@ -365,7 +369,7 @@ Agiunta
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-...[^23]
+...[^25]
 
 [^1]: SR 101
 [^2]: BBl 2005 7165
@@ -374,19 +378,21 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^5]: Guardar art. 49 (coordinaziun cun la LPS).
 [^6]: Guardar art. 49 (coordinaziun cun la LPS).
 [^7]: Versiun tenor la cifra II 8 da l’agiunta da la Lescha davart l’organisaziun da las autoritads penalas dals 19 da mars 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^8]: SR 312.0
-[^9]: Versiun da la segunda e da la terza frasa tenor la cifra II 10 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^10]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^11]: Guardar l’art. 49 (coordinaziun cun la LPS).
-[^12]: SR 220
-[^13]: Guardar art. 49 (coordinaziun cun la LPS).
+[^8]: Integrà tras la cifra 7 da l’agiunta 1 da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468; BBl 2019 6697).
+[^9]: SR 312.0
+[^10]: Versiun da la segunda e da la terza frasa tenor la cifra II 10 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^11]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^12]: Versiun tenor la cifra 7 da l’agiunta 1 da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 (AS 2023 468, BBl 2019 6697).
+[^13]: Guardar l’art. 49 (coordinaziun cun la LPS).
 [^14]: SR 220
-[^15]: SR 311.0
-[^16]: SR 321.0
-[^17]: Abolì tras la cifra II 10 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^18]: SR 831.30
-[^19]: [AS 1992 2465, 1997 2952 cifra III, 2002 2997, 2005 5685 agiunta cifra 20]
+[^15]: Guardar art. 49 (coordinaziun cun la LPS).
+[^16]: SR 220
+[^17]: SR 311.0
+[^18]: SR 321.0
+[^19]: Abolì tras la cifra II 10 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^20]: SR 831.30
-[^21]: La LPS è entrada en vigur il 1. da schan. 2008.
-[^22]: COCF dals 27 da favr. 2008.
-[^23]: Las midadas pon vegnir consultadas en la AS 2008 1607.
+[^21]: [AS 1992 2465, 1997 2952 cifra III, 2002 2997, 2005 5685 agiunta cifra 20]
+[^22]: SR 831.30
+[^23]: La LPS è entrada en vigur il 1. da schan. 2008.
+[^24]: COCF dals 27 da favr. 2008.
+[^25]: Las midadas pon vegnir consultadas en la AS 2008 1607.
