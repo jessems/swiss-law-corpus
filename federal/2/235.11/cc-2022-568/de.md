@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Verordnung vom 31.August 2022 über den Datenschutz (Datenschutzverordnung, DSV)"
 short: "DSV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2022-568-20230901-de-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Datenschutz
 
 (Datenschutzverordnung, DSV)
 
-vom 31. August 2022 (Stand am 1. September 2023)
+vom 31. August 2022 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -486,11 +486,11 @@ Der EDÖB kann Personendaten, einschliesslich besonders schützenswerter Persone
 
 Der EDÖB erstellt ein Bearbeitungsreglement für sämtliche automatisierten Bearbeitungen; Artikel 6 Absatz 1 ist nicht anwendbar.
 
-###### Art. 41 Zusammenarbeit mit dem NCSC
+###### Art. 41[^3] Zusammenarbeit mit dem Bundesamt für Cybersicherheit
 
-<sup>1</sup> Der EDÖB kann die Meldung einer Verletzung der Datensicherheit mit dem Einverständnis des meldepflichtigen Verantwortlichen zur Analyse des Vorfalls an das Nationale Zentrum für Cybersicherheit (NCSC) weiterleiten. Die Mitteilung kann Personendaten enthalten.
+<sup>1</sup> Der EDÖB kann die Meldung einer Verletzung der Datensicherheit mit dem Einverständnis des meldepflichtigen Verantwortlichen zur Analyse des Vorfalls an das Bundesamt für Cybersicherheit (BACS) weiterleiten. Die Mitteilung kann Personendaten enthalten.
 
-<sup>2</sup> Der EDÖB lädt das NCSC zur Stellungnahme ein, bevor er anordnet, dass das Bundesorgan die Vorkehren nach Artikel 8 DSG trifft.
+<sup>2</sup> Der EDÖB lädt das BACS zur Stellungnahme ein, bevor er anordnet, dass das Bundesorgan die Vorkehren nach Artikel 8 DSG trifft.
 
 ###### Art. 42 Register der Bearbeitungstätigkeiten der Bundesorgane
 
@@ -512,7 +512,7 @@ Wird dem EDÖB ein Verhaltenskodex vorgelegt, so teilt dieser in seiner Stellung
 
 <sup>4</sup> Kann die Dienstleistung des EDÖB von der gebührenpflichtigen Person zu kommerziellen Zwecken weiterverwendet werden, so können Zuschläge bis zu 100 Prozent der Gebühr nach Absatz 2 erhoben werden.
 
-<sup>5</sup> Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004[^3].
+<sup>5</sup> Im Übrigen gilt die Allgemeine Gebührenverordnung vom 8. September 2004[^4].
 
 # 7. Kapitel: Schlussbestimmungen
 
@@ -522,7 +522,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt.
 
 ###### Art. 46 Übergangsbestimmungen
 
-<sup>1</sup> Für Datenbearbeitungen, die nicht in den Anwendungsbereich der Richtlinie (EU) 2016/680[^4] fallen, gilt Artikel 4 Absatz 2 spätestens drei Jahre nach Inkrafttreten dieser Verordnung oder spätestens nach Ende des Lebenszyklus des Systems. In der Zwischenzeit unterliegen diese Bearbeitungen Artikel 4 Absatz 1.
+<sup>1</sup> Für Datenbearbeitungen, die nicht in den Anwendungsbereich der Richtlinie (EU) 2016/680[^5] fallen, gilt Artikel 4 Absatz 2 spätestens drei Jahre nach Inkrafttreten dieser Verordnung oder spätestens nach Ende des Lebenszyklus des Systems. In der Zwischenzeit unterliegen diese Bearbeitungen Artikel 4 Absatz 1.
 
 <sup>2</sup> Artikel 8 Absatz 5 gilt nicht für Beurteilungen, die vor dem Inkrafttreten dieser Verordnung durchgeführt wurden.
 
@@ -545,7 +545,7 @@ Anhang 1
 | 4 | Österreich* |  |
 | 5 | Belgien* |  |
 | 6 | Bulgarien*** |  |
-| 7 | Kanada*** | Ein angemessener Datenschutz gilt als gewährleistet, wenn das kanadische Bundesgesetz «Loi sur la protection des renseignements personnels et les documents électroniques» vom 13. April 2000[^5] im privaten Bereich oder das Gesetz einer kanadischen Provinz, das diesem Bundesgesetz weitgehend entspricht, zur Anwendung gelangt. Das Bundesgesetz gilt für Personendaten, die im Rahmen kommerzieller Tätigkeiten beschafft, bearbeitet oder bekanntgegeben werden, unabhängig davon, ob es sich um Organisationen wie Vereine, Personengesellschaften, Einzelpersonen oder Gewerkschaften oder bundesrechtlich geregelte Unternehmen wie Anlagen, Werke, Unternehmen oder Geschäftstätigkeiten, die in die Gesetzgebungskompetenz des kanadischen Parlaments fallen, handelt. Die Provinzen Québec, British Columbia und Alberta haben ein Gesetz erlassen, das dem Bundesgesetz weitgehend entspricht; die Provinzen Ontario, New Brunswick, Neufundland und Labrador und Neuschottland haben ein Gesetz erlassen, das im Bereich der Gesundheitsdaten diesem Gesetz weitgehend entspricht. In allen kanadischen Provinzen gilt das Bundesgesetz für alle Personendaten, die von bundesrechtlich geregelten Unternehmen beschafft, bearbeitet oder bekanntgegeben werden, einschliesslich der Daten über Angestellte dieser Unternehmen. Das Bundesgesetz gilt auch für Personendaten, die im Rahmen kommerzieller Tätigkeiten in eine andere Provinz oder in ein anderes Land übermittelt werden. |
+| 7 | Kanada*** | Ein angemessener Datenschutz gilt als gewährleistet, wenn das kanadische Bundesgesetz «Loi sur la protection des renseignements personnels et les documents électroniques» vom 13. April 2000[^6] im privaten Bereich oder das Gesetz einer kanadischen Provinz, das diesem Bundesgesetz weitgehend entspricht, zur Anwendung gelangt. Das Bundesgesetz gilt für Personendaten, die im Rahmen kommerzieller Tätigkeiten beschafft, bearbeitet oder bekanntgegeben werden, unabhängig davon, ob es sich um Organisationen wie Vereine, Personengesellschaften, Einzelpersonen oder Gewerkschaften oder bundesrechtlich geregelte Unternehmen wie Anlagen, Werke, Unternehmen oder Geschäftstätigkeiten, die in die Gesetzgebungskompetenz des kanadischen Parlaments fallen, handelt. Die Provinzen Québec, British Columbia und Alberta haben ein Gesetz erlassen, das dem Bundesgesetz weitgehend entspricht; die Provinzen Ontario, New Brunswick, Neufundland und Labrador und Neuschottland haben ein Gesetz erlassen, das im Bereich der Gesundheitsdaten diesem Gesetz weitgehend entspricht. In allen kanadischen Provinzen gilt das Bundesgesetz für alle Personendaten, die von bundesrechtlich geregelten Unternehmen beschafft, bearbeitet oder bekanntgegeben werden, einschliesslich der Daten über Angestellte dieser Unternehmen. Das Bundesgesetz gilt auch für Personendaten, die im Rahmen kommerzieller Tätigkeiten in eine andere Provinz oder in ein anderes Land übermittelt werden. |
 | 8 | Zypern*** |  |
 | 9 | Kroatien*** |  |
 | 10 | Dänemark* |  |
@@ -583,7 +583,7 @@ Anhang 1
 | 42 | Schweden* |  |
 | 43 | Uruguay*** |  |
 
-- * Die Beurteilung der Angemessenheit des Datenschutzes schliesst die Bekanntgabe vonPersonendaten nach der Richtlinie (EU) 2016/680[^6] mit ein.
+- * Die Beurteilung der Angemessenheit des Datenschutzes schliesst die Bekanntgabe vonPersonendaten nach der Richtlinie (EU) 2016/680[^7] mit ein.
 - ** Die Beurteilung der Angemessenheit des Datenschutzes schliesst die Bekanntgabe von Personendaten gemäss einem Durchführungsbeschluss der Europäischen Kommission, mit welchem die Angemessenheit des Datenschutzes nach der Richtlinie (EU) 2016/680 festgestellt wird, mit ein.
 - *** Die Beurteilung der Angemessenheit des Datenschutzes schliesst die Bekanntgabe von Personendaten im Rahmen der von der Richtlinie (EU) 2016/680 vorgesehenen Zusammenarbeit nicht mit ein.
 
@@ -595,19 +595,20 @@ Anhang 2
 
 I
 
-Die Verordnung zum Bundesgesetz über den Datenschutz vom 14. Juni 1993[^7] wird aufgehoben.
+Die Verordnung zum Bundesgesetz über den Datenschutz vom 14. Juni 1993[^8] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^8]
+…[^9]
 
 [^1]: SR 235.1
 [^2]: SR 152.3
-[^3]: SR 172.041.1
-[^4]: Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, Fassung gemäss ABl. L 119 vom 4.5.2016, S. 89.
-[^5]: Der Text des kanadischen Bundesgesetzes ist abrufbar unter https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html.
-[^6]: Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, Fassung gemäss ABl. L 119 vom 4.5.2016, S. 89.
-[^7]: [AS 1993 1962; 2000 1227 Anhang Ziff. II 7; 2006 2331 Anhang 2 Ziff. 3, 4705 Ziff. II 24; 2007 4993; 2008 189; 2010 3399]
-[^8]: Die Änderungen können unter AS 2022 568 und AS 2022 585 Anhang 6 Ziff. II 1 konsultiert werden.
+[^3]: Fassung gemäss Ziff. II 7 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^4]: SR 172.041.1
+[^5]: Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, Fassung gemäss ABl. L 119 vom 4.5.2016, S. 89.
+[^6]: Der Text des kanadischen Bundesgesetzes ist abrufbar unter https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html.
+[^7]: Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, Fassung gemäss ABl. L 119 vom 4.5.2016, S. 89.
+[^8]: [AS 1993 1962; 2000 1227 Anhang Ziff. II 7; 2006 2331 Anhang 2 Ziff. 3, 4705 Ziff. II 24; 2007 4993; 2008 189; 2010 3399]
+[^9]: Die Änderungen können unter AS 2022 568 und AS 2022 585 Anhang 6 Ziff. II 1 konsultiert werden.

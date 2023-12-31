@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Ordonnance du 31 août 2022 sur la protection des données (OPDo)"
 short: "OPDo"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2022-568-20230901-fr-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-568-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection des données
 
 (OPDo)
 
-du 31 août 2022 (État le 1<sup>er</sup> septembre 2023)
+du 31 août 2022 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -486,11 +486,11 @@ Le PFPDT peut traiter les données personnelles, y compris les données sensible
 
 Le PFPDT établit un règlement pour tous les traitements automatisés; l’art. 6, al. 1, ne s’applique pas.
 
-###### Art. 41 Collaboration avec le NCSC
+###### Art. 41[^3] Collaboration avec l’Office fédéral de la cybersécurité
 
-<sup>1</sup> Le PFPDT peut, avec l’accord du responsable du traitement tenu d’annoncer, transmettre l’annonce d’une violation de la sécurité des données au Centre national pour la cybersécurité (NCSC) pour que celui-ci analyse l’incident. La communication peut contenir des données personnelles.
+<sup>1</sup> Le PFPDT peut, avec l’accord du responsable du traitement tenu d’annoncer, transmettre l’annonce d’une violation de la sécurité des données à l’Office fédéral de la cybersécurité (OFCS) pour que celui-ci analyse l’incident. La communication peut contenir des données personnelles.
 
-<sup>2</sup> Le PFPDT invite le NCSC à se prononcer avant d’ordonner à l’organe fédéral de prendre les mesures visées à l’art. 8 LPD.
+<sup>2</sup> Le PFPDT invite l’OFCS à se prononcer avant d’ordonner à l’organe fédéral de prendre les mesures visées à l’art. 8 LPD.
 
 ###### Art. 42 Registre des activités de traitement des organes fédéraux
 
@@ -512,7 +512,7 @@ Si un code de conduite est soumis au PFPDT, celui-ci indique dans sa prise de po
 
 <sup>4</sup> Si la prestation du PFPDT peut être réutilisée à des fins commerciales par la personne assujettie à l’émolument, des suppléments pouvant atteindre 100 % de l’émolument prévu à l’al. 2 peuvent être perçus.
 
-<sup>5</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^3] s’applique pour le reste.
+<sup>5</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^4] s’applique pour le reste.
 
 # Chapitre 7 Dispositions finales
 
@@ -522,7 +522,7 @@ L’abrogation et la modification d’autres actes sont réglées à l’annexe 
 
 ###### Art. 46 Dispositions transitoires
 
-<sup>1</sup> Pour les traitements qui ne sont pas soumis à la directive (UE) 2016/680[^4], l’art. 4, al. 2**,** s’applique au plus tard après trois ans à compter de l’entrée en vigueur de la présente ordonnance ou au plus tard à la fin du cycle de vie du système. Dans l’intervalle, ces traitements sont régis par l’art. 4, al. 1.
+<sup>1</sup> Pour les traitements qui ne sont pas soumis à la directive (UE) 2016/680[^5], l’art. 4, al. 2**,** s’applique au plus tard après trois ans à compter de l’entrée en vigueur de la présente ordonnance ou au plus tard à la fin du cycle de vie du système. Dans l’intervalle, ces traitements sont régis par l’art. 4, al. 1.
 
 <sup>2</sup> L’art. 8, al. 5, ne s’applique pas aux évaluations effectuées avant l’entrée en vigueur de la présente ordonnance.
 
@@ -545,7 +545,7 @@ Annexe 1
 | 4 | Autriche* |  |
 | 5 | Belgique* |  |
 | 6 | Bulgarie*** |  |
-| 7 | Canada*** | Un niveau de protection adéquat est réputé garanti lorsque la loi fédérale canadienne du 13 avril 2000 sur la protection des renseignements personnels et les documents électroniques [^5] ou lorsqu’une loi essentiellement similaire adoptée par une province canadienne s’applique dans le domaine privé. La loi fédérale s’applique aux renseignements personnels recueillis, utilisés ou communiqués dans le cadre d’activités commerciales, que celles-ci relèvent d’organisations telles que des associations, des sociétés de personnes, des personnes individuelles ou des organisations syndicales ou d’entreprises fédérales telles que des installations, des ouvrages, des entreprises ou des secteurs d’activité qui relèvent de la compétence législative du Parlement canadien. Les provinces du Québec, de la Colombie-Britannique et de l’Alberta ont adopté des lois essentiellement similaires à la loi fédérale; l’Ontario, le Nouveau-Brunswick, Terre-Neuve-et-Labrador et la Nouvelle-Écosse ont adopté des lois essentiellement similaires à la loi fédérale dans le domaine des renseignements sur la santé. Dans toutes les provinces du Canada, la loi fédérale s’applique à tous les renseignements personnels recueillis, utilisés ou communiqués par les entreprises fédérales, y compris les renseignements personnels au sujet des employés de celles-ci. La loi fédérale s’applique également aux renseignements personnels qui circulent d’une province ou d’un pays à l’autre dans le cadre d’activités commerciales. |
+| 7 | Canada*** | Un niveau de protection adéquat est réputé garanti lorsque la loi fédérale canadienne du 13 avril 2000 sur la protection des renseignements personnels et les documents électroniques [^6] ou lorsqu’une loi essentiellement similaire adoptée par une province canadienne s’applique dans le domaine privé. La loi fédérale s’applique aux renseignements personnels recueillis, utilisés ou communiqués dans le cadre d’activités commerciales, que celles-ci relèvent d’organisations telles que des associations, des sociétés de personnes, des personnes individuelles ou des organisations syndicales ou d’entreprises fédérales telles que des installations, des ouvrages, des entreprises ou des secteurs d’activité qui relèvent de la compétence législative du Parlement canadien. Les provinces du Québec, de la Colombie-Britannique et de l’Alberta ont adopté des lois essentiellement similaires à la loi fédérale; l’Ontario, le Nouveau-Brunswick, Terre-Neuve-et-Labrador et la Nouvelle-Écosse ont adopté des lois essentiellement similaires à la loi fédérale dans le domaine des renseignements sur la santé. Dans toutes les provinces du Canada, la loi fédérale s’applique à tous les renseignements personnels recueillis, utilisés ou communiqués par les entreprises fédérales, y compris les renseignements personnels au sujet des employés de celles-ci. La loi fédérale s’applique également aux renseignements personnels qui circulent d’une province ou d’un pays à l’autre dans le cadre d’activités commerciales. |
 | 8 | Chypre*** |  |
 | 9 | Croatie*** |  |
 | 10 | Danemark* |  |
@@ -583,7 +583,7 @@ Annexe 1
 | 42 | Suède* |  |
 | 43 | Uruguay*** |  |
 
-- * L’évaluation du niveau de protection adéquat inclut les transferts de données selon la Directive (UE) 2016/680[^6].
+- * L’évaluation du niveau de protection adéquat inclut les transferts de données selon la Directive (UE) 2016/680[^7].
 - ** L’évaluation du niveau de protection adéquat inclut les transferts de données en vertu d’une décision d’exécution de la Commission européenne constatant le caractère adéquat du niveau de protection des données selon la Directive (UE) 2016/680.
 - *** L’évaluation du niveau de protection adéquat n’inclut pas les transferts de données dans le cadre de la coopération prévue par la Directive (UE) 2016/680.
 
@@ -595,19 +595,20 @@ Annexe 2
 
 I
 
-L’ordonnance du 14 juin 1993 relative à loi fédérale sur la protection des données[^7] est abrogée.
+L’ordonnance du 14 juin 1993 relative à loi fédérale sur la protection des données[^8] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^8]
+…[^9]
 
 [^1]: RS 235.1
 [^2]: RS 152.3
-[^3]: RS 172.041.1
-[^4]: Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, JO L 119 du 4.5.2016, p. 89.
-[^5]: La loi fédérale canadienne est disponible à l’adresse suivante: https://laws-lois.justice.gc.ca/fra/lois/P-8.6.textecomplet.html
-[^6]: Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, JO L 119 du 4.5.2016, p. 89.
-[^7]: [RO 1993 1962; 2000 1227 annexe ch. II 7; 2006 2331 annexe 2 ch. 3, 4705 ch. II 24; 2007 4993; 2008 189; 2010 3399]
-[^8]: Les mod. peuvent être consultées au RO 2022 568 et 585 annexe 6 ch. II 1.
+[^3]: Nouvelle teneur selon le ch. II 7 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^4]: RS 172.041.1
+[^5]: Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, JO L 119 du 4.5.2016, p. 89.
+[^6]: La loi fédérale canadienne est disponible à l’adresse suivante: https://laws-lois.justice.gc.ca/fra/lois/P-8.6.textecomplet.html
+[^7]: Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, JO L 119 du 4.5.2016, p. 89.
+[^8]: [RO 1993 1962; 2000 1227 annexe ch. II 7; 2006 2331 annexe 2 ch. 3, 4705 ch. II 24; 2007 4993; 2008 189; 2010 3399]
+[^9]: Les mod. peuvent être consultées au RO 2022 568 et 585 annexe 6 ch. II 1.
