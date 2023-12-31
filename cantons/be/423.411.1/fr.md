@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230763/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’encouragement des activités culturelles (OEAC)
-du 13.11.2013 (état au 01.01.2023)
+du 13.11.2013 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 38 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)1),
@@ -45,13 +45,15 @@ Art. 2
 1
 En règle générale, le canton subventionne les activités culturelles à hauteur
 de 50 pour cent au maximum du besoin de financement avéré.
-Conformément aux conditions posées à l’article 14, alinéa 2 LEAC, il peut octroyer des subventions plus élevées, notamment dans le contexte de l’encouragement du cinéma bernois ou encore lorsque le canton de Berne en tant qu’espace culturel bilingue s’en trouve particulièrement renforcé.
 2
+
+Conformément aux conditions posées à l’article 14, alinéa 2 LEAC, il peut octroyer des subventions plus élevées, notamment dans le contexte de l’encouragement du cinéma bernois ou encore lorsque le canton de Berne en tant qu’espace culturel bilingue s’en trouve particulièrement renforcé.
+
+1)
 
 RSB 423.11
 * Tableaux des modifications à la fin du document
 13-103
-1)
 
 423.411.1
 
@@ -107,9 +109,10 @@ Subventions
 1
 Le canton peut subventionner les bibliothèques si leurs organes responsables
 sont politiquement et confessionnellement neutres.
+2
+
 Il ne subventionne les bibliothèques scolaires d’écoles privées que si l’école
 est elle-même subventionnée par le canton.
-2
 
 3
 
@@ -131,9 +134,10 @@ Art. 7
 Le canton peut, par le biais de subventions appropriées, participer aux coûts
 administratifs des syndicats de communes dans les régions dans lesquelles il
 n’existe pas de conférence régionale.
-Le soutien financier octroyé aux conférences régionales est régi par la loi du
-16 mars 1998 sur les communes (LCo)1).
 2
+
+Le soutien financier octroyé aux conférences régionales est régi par la loi du
+16 mars 1998 sur les communes (LCo)2).
 
 3 Soutien aux institutions culturelles d’importance régionale
 3.1 Généralités
@@ -145,7 +149,7 @@ d’exploitation annuelles.
 Art. 9
 Communes tenues de verser des subventions
 1
-Les périmètres des régions sont définis en annexe 1 à l’ordonnance du 24 octobre 2007 sur les conférences régionales (OCR) 2).
+Les périmètres des régions sont définis en annexe 1 à l’ordonnance du 24 octobre 2007 sur les conférences régionales (OCR)3).
 2
 
 Une institution culturelle est soutenue par l’ensemble des communes de la région ou dans le cadre de sous-régions.
@@ -155,8 +159,8 @@ Institutions culturelles, communes-sièges, sous-régions
 L’annexe 1 définit pour chaque région *
 a
 b
-1)
 2)
+3)
 
 les institutions culturelles recevant des subventions d’exploitation de la
 part du canton et des communes;
@@ -181,14 +185,14 @@ Art. 11
 Les communes d’une région ou d’une sous-région, à l’exclusion de la commune-siège, participent au financement de la part des subventions d’exploitation qui leur incombe en proportion de leur population résidante moyenne des
 trois années précédant la conclusion du contrat déterminée selon la loi du 27
 novembre 2000 sur la péréquation financière et la compensation des charges
-(LPFC)3).
+(LPFC)4).
 2
 
 Si l’organisation régionale représentant les communes n’en décide pas autrement, le montant par habitant ou habitante est échelonné en fonction de l’accessibilité de l’institution culturelle en transports publics ou privés.
-L’organisation régionale représentant les communes peut échelonner ce
-montant en fonction d’autres critères appropriés ou renoncer à un échelonnement.
 3
 
+L’organisation régionale représentant les communes peut échelonner ce
+montant en fonction d’autres critères appropriés ou renoncer à un échelonnement.
 4
 
 Elle peut tenir compte de prestations particulières fournies par certaines communes dans le domaine de l’encouragement des activités culturelles.
@@ -201,11 +205,12 @@ Les contrats de prestations conclus avec les institutions culturelles règlent a
 minimum les points visés à l’article 4 ainsi que les subventions d’exploitation
 versées par chacune des communes et par d’éventuelles autres corporations
 de droit public tenues de participer au financement de ces institutions.
-Si, en lieu et place de subventions d’exploitation aux institutions culturelles, le
-canton verse une subvention à l’organisation régionale représentant les communes (art. 20 LEAC), les modalités de versement des subventions d’exploitation du canton ne figurent plus dans le contrat de prestations.
 2
 
-3)
+Si, en lieu et place de subventions d’exploitation aux institutions culturelles, le
+canton verse une subvention à l’organisation régionale représentant les communes (art. 20 LEAC), les modalités de versement des subventions d’exploitation du canton ne figurent plus dans le contrat de prestations.
+
+4)
 
 RSB 631.1
 
@@ -224,11 +229,11 @@ concernées.
 La commune-siège associe aux travaux, en temps opportun et de manière
 adaptée, le canton, l’organisation régionale représentant les communes ainsi
 que d’autres parties au contrat versant des subventions significatives.
+3
+
 Elle prépare les contrats de prestations prévoyant des subventions de plus
 d’un million de francs par an en collaboration avec le canton et l’organisation
 régionale représentant les communes.
-3
-
 4
 
 Il incombe à l’organisation régionale représentant les communes de préparer
@@ -249,10 +254,10 @@ Principe
 1
 Les subventions cantonales destinées à l’encouragement des activités culturelles, excepté les subventions d’exploitation à des institutions culturelles d’importance nationale ou régionale (art. 17 et 18 LEAC) et d’éventuelles subventions à l’organisation régionale (art. 20 LEAC), sont prélevées sur le Fonds
 d’encouragement des activités culturelles.
-Les demandes de subvention doivent être déposées en temps utile, avant le
-début de l’activité culturelle pour laquelle la subvention est demandée.
 2
 
+Les demandes de subvention doivent être déposées en temps utile, avant le
+début de l’activité culturelle pour laquelle la subvention est demandée.
 3
 
 L’Office de la culture informe de façon appropriée les acteurs et actrices, institutions et organisations culturels de la procédure de traitement des demandes.
@@ -280,10 +285,10 @@ francs.
 Le délégué ou la déléguée aux affaires francophones et bilingues de l’Office
 de la culture octroie, à la place de la section compétente, les subventions d'un
 montant inférieur ou égal à 10'000 francs concernant l'arrondissement administratif de Biel/Bienne. *
-Pour le reste, la législation sur le statut particulier du Jura bernois et sur la minorité francophone de l'arrondissement administratif de Biel/Bienne doit être
-prise en compte s’agissant de la compétence en matière d’octroi de subventions. *
 3
 
+Pour le reste, la législation sur le statut particulier du Jura bernois et sur la minorité francophone de l'arrondissement administratif de Biel/Bienne doit être
+prise en compte s’agissant de la compétence en matière d’octroi de subventions. *
 4
 
 La décision concernant l’octroi des subventions d’un montant supérieur à
@@ -299,10 +304,10 @@ Coordination et information
 L’Office de la culture et l’administration du Fonds de loterie de la Direction de
 la sécurité veillent à assurer un versement coordonné des subventions prélevées sur le Fonds d’encouragement des activités culturelles et sur le Fonds de
 loterie, et à éviter ainsi les doublons. *
-Ils mettent en place une forme de concertation adaptée et se communiquent
-à temps les informations nécessaires.
 2
 
+Ils mettent en place une forme de concertation adaptée et se communiquent
+à temps les informations nécessaires.
 3
 
 a
@@ -327,10 +332,10 @@ Art. 19
 1
 Le service compétent de la Direction compétente peut instituer des comités
 particuliers non permanents pour la préparation de certaines affaires.
-En particulier, il peut mandater un jury pour l’organisation d’un concours et
-l’évaluation des travaux reçus.
 2
 
+En particulier, il peut mandater un jury pour l’organisation d’un concours et
+l’évaluation des travaux reçus.
 3
 
 Les articles 39 à 45 ainsi que l’article 47 s’appliquent par analogie aux comités non permanents pour autant que le service qui les a institués n’ait pas édicté d’autre réglementation.
@@ -371,7 +376,7 @@ Statut juridique
 Sauf dispositions contraires particulières applicables aux institutions et organisations culturelles, le mandat, la limite d’âge et les tâches des représentants
 et des représentantes du canton sont, sous réserve de l’alinéa 2, régies par
 l’ordonnance du 24 août 1994 sur les représentants et les représentantes du
-canton1).
+canton5).
 2
 
 Des personnes peuvent représenter le canton même si elles ont dépassé la limite d’âge fixée par la présente ordonnance lorsqu’un mandat en cours doit
@@ -382,13 +387,13 @@ Art. 22
 Compétences
 1
 Les mesures répondant aux besoins spécifiques des gens du voyage incombent au service compétent de la Direction dont relève l’affaire concernée.
-La responsabilité pour l’octroi de subventions prélevées sur le Fonds d’encouragement des activités culturelles est régie par l’article 16.
 2
 
+La responsabilité pour l’octroi de subventions prélevées sur le Fonds d’encouragement des activités culturelles est régie par l’article 16.
 Art. 23
 Groupe de travail
 1
-La Direction de l’intérieur et de la justice, la Direction de la sécurité, la Direction de la santé, des affaires sociales et de l’intégration et la Direction de l’ins truction publique et de la culture instituent un groupe de travail commun pour la
+La Direction de l’intérieur et de la justice, la Direction de la sécurité, la Direction de la santé, des affaires sociales et de l’intégration et la Direction de l’instruction publique et de la culture instituent un groupe de travail commun pour la
 planification et la mise en œuvre de mesures répondant aux besoins spécifiques des gens du voyage. *
 2
 
@@ -406,9 +411,9 @@ gens du voyage;
 d
 émet une proposition auprès des services compétents pour statuer.
 3
-Il est dirigé par le représentant ou de la représentante de la Direction de l’intérieur et de la justice. Au surplus, il se constitue lui-même. Il peut en cas de be soin s’adjoindre d’autres représentants et représentantes de services cantonaux ou des tiers. *
+Il est dirigé par le représentant ou de la représentante de la Direction de l’intérieur et de la justice. Au surplus, il se constitue lui-même. Il peut en cas de besoin s’adjoindre d’autres représentants et représentantes de services cantonaux ou des tiers. *
 
-1)
+5)
 
 RSB 153.15
 
@@ -467,10 +472,11 @@ soumettent des propositions et suggestions à l’Office, en particulier en ce
 qui concerne des concours, la remise de prix et d’autres distinctions ainsi
 que d’autres mesures particulières.
 3
-L’Office de la culture peut charger les commissions de l’examen ou de la pré paration d’affaires particulières.
+L’Office de la culture peut charger les commissions de l’examen ou de la préparation d’affaires particulières.
+4
+
 Les commissions n’ont aucune compétence décisionnelle et ne peuvent pas
 confier de mandats rémunérés à des tiers.
-4
 
 423.411.1
 
@@ -488,9 +494,9 @@ interdisciplinaires ou transdisciplinaires.
 
 Elles assurent les échanges culturels.
 
-Elles coordonnent leur travail entre elles ainsi qu’avec les commissions cantonales d’experts et les commissions intercantonales chargées des affaires culturelles.
 3
 
+Elles coordonnent leur travail entre elles ainsi qu’avec les commissions cantonales d’experts et les commissions intercantonales chargées des affaires culturelles.
 Art. 27
 Commission des bibliothèques
 1
@@ -531,12 +537,12 @@ public ou pour des bâtiments et des installations publics.
 
 423.411.1
 
+3
+
 La Direction des travaux publics et des transports consulte la commission des
 arts visuels avant d’édicter des réglementations concernant la réalisation
 d’œuvres d’art dans l’espace public ou pour des bâtiments et des installations
 publics. *
-3
-
 Art. 30
 Tâches particulières de la commission de cinéma
 1
@@ -556,10 +562,10 @@ Art. 32
 Nombre de membres
 1
 Les commissions culturelles comprennent cinq à dix membres.
-La Direction de l’instruction publique et de la culture détermine le nombre de
-membres de chacune des commissions. *
 2
 
+La Direction de l’instruction publique et de la culture détermine le nombre de
+membres de chacune des commissions. *
 Art. 33
 Commissions chargées des affaires culturelles générales
 1
@@ -571,9 +577,10 @@ La commission des arts visuels, la commission de musique et la commission
 de cinéma ainsi que les commissions intercantonales de différents domaines
 culturels sont chacune représentées dans la commission francophone chargée
 des affaires culturelles générales par une personne de langue française.
+3
+
 Le Conseil du Jura bernois est compétent pour désigner en plus au maximum
 quatre personnes issues du Jura bernois pour siéger à la commission francophone chargée des affaires culturelles générales.
-3
 
 423.411.1
 
@@ -594,20 +601,20 @@ Commissions d’experts
 1
 Les commissions d’experts se composent de spécialistes des domaines
 culturels dont elles s’occupent.
+2
+
 Un tiers des membres de la commission de cinéma et la majorité des
 membres des autres commissions d’experts sont domiciliés dans le canton de
 Berne ou y exercent une part prépondérante de leur activité professionnelle. *
-2
-
 3
 
 Les acteurs et actrices culturels, les formes d’expression culturelle des différents domaines, les régions et les deux sexes y sont représentés de manière
 appropriée.
+4
+
 La langue française et la culture francophone doivent être représentées de
 manière appropriée dans la commission des arts visuels, la commission de
 musique et la commission de cinéma.
-4
-
 Art. 36
 Incompatibilité
 1
@@ -644,12 +651,12 @@ leur présidente. *
 
 La Direction des travaux publics et des transports participe à la nomination
 des membres de la commission des arts visuels. *
+3
+
 La Direction de l’instruction publique et de la culture consulte le Conseil des
 affaires francophones de l'arrondissement de Biel/Bienne avant la désignation
 des membres de la commission francophone chargée des affaires culturelles
 générales, issus de l'arrondissement administratif de Biel/Bienne. *
-3
-
 4
 
 La Direction de l'instruction publique et de la culture consulte *
@@ -662,10 +669,10 @@ Quorum, décisions
 1
 Dans les commissions culturelles, le quorum est atteint lorsque la majorité
 des membres sont présents.
-Les commissions culturelles prennent les décisions à la majorité des votants.
-Le président ou la présidente vote et, en cas d’égalité des voix, tranche.
 2
 
+Les commissions culturelles prennent les décisions à la majorité des votants.
+Le président ou la présidente vote et, en cas d’égalité des voix, tranche.
 3
 
 Les commissions peuvent arrêter des décisions par voie de circulation si tous
@@ -674,7 +681,7 @@ Art. 40
 Récusation
 1
 L’obligation de récusation est régie par l’article 59 de la loi du 16 septembre
-2004 sur le personnel (LPers)1).
+2004 sur le personnel (LPers)6).
 Art. 41
 Secrétariat
 1
@@ -682,7 +689,7 @@ L’Office de la culture gère le secrétariat pour les commissions culturelles,
 disposition contraire dans la présente ordonnance ou accord contraire au cas
 par cas entre l’Office et la commission concernée.
 
-1)
+6)
 
 RSB 153.01
 
@@ -690,11 +697,11 @@ RSB 153.01
 
 14
 
+2
+
 L’Office des immeubles et des constructions de la Direction des travaux publics et des transports gère le secrétariat de la commission des arts visuels
 lorsque les travaux concernent des mandats relatifs à la réalisation d’œuvres
 d’art dans l’espace public ou pour des bâtiments et installations publics. *
-2
-
 Art. 42
 Rapports avec l’administration
 1
@@ -710,8 +717,9 @@ Constitution
 1
 Les commissions culturelles se constituent elles-mêmes dans le cadre des
 prescriptions énoncées dans la présente ordonnance.
-Elles peuvent édicter pour leur organisation un règlement qui doit être approuvé par la Direction de l’instruction publique et de la culture. *
 2
+
+Elles peuvent édicter pour leur organisation un règlement qui doit être approuvé par la Direction de l’instruction publique et de la culture. *
 
 5.4 Droits et obligations des membres des commissions
 Art. 44
@@ -725,14 +733,14 @@ Indemnités journalières et remboursement des frais
 1
 Les membres des commissions culturelles ont droit à une indemnité journalière et au remboursement des frais conformément à l’ordonnance du 2 juillet
 1980 concernant les indemnités journalières et de déplacement des membres
-des commissions cantonales1).
+des commissions cantonales7).
 2
 
 Les membres des commissions culturelles qui exercent une activité lucrative
 indépendante ou ceux de cette catégorie qui exercent également une activité
 lucrative dépendante à titre accessoire ont droit au double de l’indemnité journalière.
 
-1)
+7)
 
 RSB 152.256
 
@@ -759,12 +767,12 @@ Art. 48
 Subventions d’exploitation, contrats de prestations
 1
 Les subventions d’exploitation aux institutions culturelles d’importance nationale visées à l’article 3 sont versées selon les dispositions de la présente ordonnance dès l’entrée en vigueur de celle-ci.
-Les subventions d’exploitation aux institutions culturelles d’importance régionale dans les différentes régions, visées aux articles 8 ss, sont versées selon
-les dispositions de la présente ordonnance à compter du 1 er janvier 2017 ou à
-compter d’une date antérieure fixée par le Conseil-exécutif (art. 40, al. 3
-LEAC).
 2
 
+Les subventions d’exploitation aux institutions culturelles d’importance régionale dans les différentes régions, visées aux articles 8 ss, sont versées selon
+les dispositions de la présente ordonnance à compter du 1er janvier 2017 ou à
+compter d’une date antérieure fixée par le Conseil-exécutif (art. 40, al. 3
+LEAC).
 3
 
 Jusqu’à la mise en place de la nouvelle réglementation telle que prévue à
@@ -773,9 +781,10 @@ versées aux institutions culturelles concernées, en particulier les ordonnance
 citées à l’article 51, chiffres 3 à 7. Les contrats de subventionnement conclus
 selon l’ancien droit, à l’exception de ceux qui concernent le Zentrum Paul Klee
 et le Musée des Beaux-Arts de Berne, conservent leur validité jusqu’à l’expiration de la période contractuelle convenue, mais au plus tard jusqu’au 31 décembre 2016.
+4
+
 L’article 4 et les articles 11 à 14 s’appliquent aux contrats de prestations
 conclus après l’entrée en vigueur de la présente ordonnance.
-4
 
 423.411.1
 
@@ -799,8 +808,8 @@ Les actes législatifs suivants sont modifiés:
 2.
 
 Ordonnance du 10 juin 1998 sur l’aide financière du canton aux mesures
-prises et aux indemnités versées dans le cadre de l’aménagement du territoire (Ordonnance sur le financement de l’aménagement, OFA) 1)
-Ordonnance du 20 octobre 2004 sur les loteries (OL) 2)
+prises et aux indemnités versées dans le cadre de l’aménagement du territoire (Ordonnance sur le financement de l’aménagement, OFA)8)
+Ordonnance du 20 octobre 2004 sur les loteries (OL)9)
 
 Art. 51
 Abrogation d’actes législatifs
@@ -813,8 +822,9 @@ Les actes législatifs suivants sont abrogés:
 5.
 6.
 7.
-1)
-2)
+
+8)
+9)
 
 Ordonnance du 6 juillet 1988 concernant l’encouragement des bibliothèques scolaires et des bibliothèques communales (RSB 421.224),
 Ordonnance du 7 novembre 2012 sur l’organisation de l’encouragement
@@ -857,11 +867,12 @@ T2 Dispositions transitoires de la modification du 27.11.2019 *
 Art. T2-1 *
 1
 Les subventions d'exploitation allouées aux institutions culturelles visées à
-l'article A1-3, alinéa 2, lettres f et g et à l'article A1-6, alinéa 2, lettre e sont ver sées conformément aux dispositions de la législation sur l'encouragement des
+l'article A1-3, alinéa 2, lettres f et g et à l'article A1-6, alinéa 2, lettre e sont versées conformément aux dispositions de la législation sur l'encouragement des
 activités culturelles à partir du 1er janvier 2021.
+2
+
 Les transferts de charges entre le canton et les communes résultant de la
 présente modification sont imputés à la compensation des charges conformément à l'article 29b LPFC à partir du moment où ils interviennent.
-2
 
 T3 Disposition transitoire de la modification du 08.06.2022 *
 Art. T3-1 *
@@ -879,15 +890,29 @@ l'article A1-1, alinéa 4, lettre k et alinéa 5, lettre c ainsi qu'à l'article
 
 18
 
+3
+
 Les transferts de charges entre le canton et les communes résultant de la
 présente modification sont imputés à la compensation des charges conformément à l'article 29b LPFC à partir du moment où ils interviennent.
-3
+
+T4 Disposition transitoire de la modification du 22.11.2023 *
+Art. T4-1 *
+1
+Les subventions d'exploitation allouées aux institutions culturelles visées à
+l'article A1-2, alinéa 2, lettre f et à l'article A1-5, alinéa 5, lettre g sont versées
+conformément aux dispositions de la présente modification à partir du 1 er janvier 2025.
+2
+
+Les transferts de charges entre le canton et les communes qui sont dus aux
+institutions culturelles supplémentaires mentionnées à l'alinéa 1 sont imputés à
+la compensation des charges conformément à l'article 29b LPFC à partir du
+moment où ils interviennent.
 
 A1 Annexe 1: à l'article 10 *
 Art. A1-1 * Région Biel/Bienne-Seeland-Jura bernois *
 1
 Les communes listées à l'article A1-1, alinéa 2 de l'ordonnance du 24 octobre
-2007 sur les conférences régionales (OCR) 1) forment la région Biel/BienneSeeland-Jura bernois. Cette région est subdivisée en deux sous-régions. *
+2007 sur les conférences régionales (OCR)10) forment la région Biel/BienneSeeland-Jura bernois. Cette région est subdivisée en deux sous-régions. *
 2
 
 La sous-région Biel/Bienne-Seeland se compose des communes suivantes:
@@ -898,6 +923,15 @@ Twann-Tüscherz, Vinelz, Walperswil, Wengi, Worben. *
 3
 
 La sous-région Biel/Bienne-Jura bernois se compose des communes suivantes:
+
+10)
+
+RSB 170.211
+
+19
+
+423.411.1
+
 Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Eschert, Evilard, Grandval, La Ferrière, La
 Neuveville, Loveresse, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte, PéryLa Heutte, Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan (BE),
 Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan,
@@ -910,22 +944,16 @@ b*
 c
 d*
 e*
-1)
+f*
+g*
 
 Théâtre Orchestre Bienne Soleure (commune-siège Biel/Bienne),
 Nebia - Bienne spectaculaire (commune-siège Biel/Bienne),
 Bibliothèque de la Ville de Bienne (commune-siège Biel/Bienne),
 Nouveau Musée Bienne (commune-siège Biel/Bienne),
 Centre d'art Pasquart (commune-siège Biel/Bienne),
-
-RSB 170.211
-
-19
-
-423.411.1
-
-f * Photoforum Pasquart (commune-siège Biel/Bienne),
-g * La Grenouille - Theaterzentrum junges Publikum Biel / Centre théâtre
+Photoforum Pasquart (commune-siège Biel/Bienne),
+La Grenouille - Theaterzentrum junges Publikum Biel / Centre théâtre
 jeune public Bienne (commune-siège Biel/Bienne),
 h
 Journées photographiques de Bienne (commune-siège Biel/Bienne),
@@ -951,8 +979,6 @@ g
 h*
 i*
 k
-l
-m
 
 Centre de culture et de loisirs (commune-siège Saint-Imier),
 Centre culturel de la Prévôté (commune-siège Moutier),
@@ -965,33 +991,35 @@ Musée du Tour automatique et d'Histoire de Moutier (commune-siège
 Moutier),
 Bibliothèque régionale de St-Imier (commune-siège Saint-Imier),
 Bibliothèque régionale de Moutier (commune-siège Moutier),
+
+423.411.1
+l
+m
+
+20
+
 Bibliothèque régionale de Tavannes (commune-siège Tavannes),
 Bibliothèque régionale de La Neuveville (commune-siège La Neuveville).
 
 Art. A1-2 * Région Haute-Argovie
 1
 Les communes listées à l’article A1-2, alinéa 2 OCR forment la région HauteArgovie. *
-Les institutions culturelles suivantes sont soutenues par les communes de la
-région Haute-Argovie:
 2
 
+Les institutions culturelles suivantes sont soutenues par les communes de la
+région Haute-Argovie:
 a
 b
 c*
-d
-e
 
 Museum Langenthal (commune-siège Langenthal),
 Stadttheater Langenthal (commune-siège Langenthal),
 Bibliothek Oberaargau (communes-sièges Herzogenbuchsee, Huttwil,
 Langenthal),
+d
 Kunsthaus Langenthal (commune-siège Langenthal),
-Kulturzentrum Chrämerhuus (commune-siège Langenthal).
-
-423.411.1
-
-20
-
+e * Kulturzentrum Chrämerhuus (commune-siège Langenthal),
+f * KreuzKellerBühne (commune-siège Herzogenbuchsee).
 Art. A1-3 * Région Emmental
 1
 Les communes listées à l’article A1-3, alinéa 2 OCR forment la région Emmental. *
@@ -1018,54 +1046,43 @@ Gotthelf Zentrum Emmental Lützelflüh (commune-siège Lützelflüh).
 Art. A1-4 * Région Berne-Mittelland
 1
 Les communes listées à l’article A1-4, alinéa 2 OCR forment la région BerneMittelland. *
-Les institutions culturelles suivantes sont soutenues par les communes de la
-région Berne-Mittelland:
 2
 
+Les institutions culturelles suivantes sont soutenues par les communes de la
+région Berne-Mittelland:
 a
 b*
 c
 d
-e*
-f*
-g*
-h
-i
-k
-l
-m
-n*
-o*
-p*
-q*
-r*
-s*
-t*
 
 BeJazz (commune-siège Köniz),
 …
 Musée historique de Berne (commune-siège Berne),
 Buskers Bern (commune-siège Berne),
-Camerata Bern (commune-siège Berne),
-Das Theater an der Effingerstrasse (commune-siège Berne),
-Bühnen Bern (commune-siège Berne),
-Kornhausbibliothek (commune-siège Berne),
-Kornhausforum (commune-siège Berne),
-Kulturhof Schloss Köniz (commune-siège Köniz),
-La Cappella (commune-siège Berne),
-Mühle Hunziken (commune-siège Rubigen),
-…
-Swiss Jazz Orchestra (commune-siège Berne),
-Museum Schloss Jegenstorf (commune-siège Jegenstorf),
-Bären Buchsi (commune-siège Münchenbuchsee),
-Heitere Fahne (commune-siège Berne, Köniz),
-Berner Puppen Theater (commune-siège Berne),
-Kulturfabrikbiglen (commune-siège Biglen, Jaberg, Konolfingen, Landiswil, Muri bei Bern, Oberdiessbach, Oberthal).
 
 21
 
 423.411.1
 
+e * Camerata Bern (commune-siège Berne),
+f * Das Theater an der Effingerstrasse (commune-siège Berne),
+g * Bühnen Bern (commune-siège Berne),
+h
+Kornhausbibliothek (commune-siège Berne),
+i
+Kornhausforum (commune-siège Berne),
+k
+Kulturhof Schloss Köniz (commune-siège Köniz),
+l
+La Cappella (commune-siège Berne),
+m–n *
+…
+o * Swiss Jazz Orchestra (commune-siège Berne),
+p * Museum Schloss Jegenstorf (commune-siège Jegenstorf),
+q * Bären Buchsi (commune-siège Münchenbuchsee),
+r * Heitere Fahne (commune-siège Berne, Köniz),
+s * Berner Puppen Theater (commune-siège Berne),
+t * Kulturfabrikbiglen (commune-siège Biglen, Jaberg, Konolfingen, Landiswil, Muri bei Bern, Oberdiessbach, Oberthal).
 Art. A1-5 * Région Thoune-Oberland occidental
 1
 Les communes listées à l’article A1-5, alinéa 2 OCR forment la région
@@ -1075,7 +1092,7 @@ Thoune-Oberland occidental. Cette région est subdivisée en trois sous-régions
 La sous-région Thoune se compose des communes suivantes:
 
 Amsoldingen, Blumenstein, Buchholterberg, Burgistein, Eriz, Fahrni, Forst-Längenbühl, Gurzelen, Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen, Oberhofen am Thunersee, Oberlangenegg, Pohlern, Reutigen, Seftigen, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thoune, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn,
-Wattenwil, Zwieselberg. *
+Wattenwil. *
 3
 
 La sous-région Frutigen-Bas-Simmental se compose des communes suivantes:
@@ -1085,23 +1102,26 @@ Frutigen, Kandergrund, Kandersteg, Krattigen, Oberwil im Simmental, Reichenbach 
 
 La sous-région Haut-Simmental-Gessenay se compose des communes suivantes:
 Boltigen, Gsteig, Lauenen, Lenk, Saanen, St. Stephan, Zweisimmen.
+
+423.411.1
+
+22
+
 5
 
 Les institutions culturelles suivantes sont soutenues par les communes de la
 sous-région Thoune:
 a
-b
-c
-d
-e
-f
-
 Kunstmuseum Thun et Thun-Panorama (commune-siège Thoune),
+b
 Stadtbibliothek Thun (commune-siège Thoune),
-Gastspieltheater der Kunstgesellschaft Thun (commune-siège Thoune),
+c * Theater in Thun (commune-siège Thoune),
+d
 Museumsschloss Thun (commune-siège Thoune),
+e
 Schlosskonzerte Thun (commune-siège Thoune),
-Museum Schloss Oberhofen (commune-siège Oberhofen).
+f * Museum Schloss Oberhofen (commune-siège Oberhofen),
+g * Bachwochen Thun (commune-siège Thoune).
 6
 Les institutions culturelles suivantes sont soutenues par les communes de la
 sous-région Frutigen-Bas-Simmental:
@@ -1114,15 +1134,9 @@ Schloss Spiez (commune-siège Spiez),
 Bibliothek Spiez (commune-siège Spiez),
 Swiss Chamber Music Festival (commune-siège Adelboden),
 Talmuseum Agensteinhaus (commune-siège Erlenbach).
-
-423.411.1
-
-22
-
+7
 Les institutions culturelles suivantes sont soutenues par les communes de la
 sous-région Haut-Simmental-Gessenay:
-7
-
 a
 b
 c
@@ -1147,7 +1161,7 @@ e*
 Kunsthaus Interlaken (commune-siège Interlaken, Matten, Unterseen),
 Interlaken Classics (commune-siège Interlaken, Matten, Unterseen),
 Musikfestwoche Meiringen (commune-siège Meiringen),
-Stiftung Holzbildhauerei Brienz (commune-siège Brienz),
+Schweizer Holzbildhauerei Stiftung Brienz (commune-siège Brienz),
 Bödeli Bibliothek Interlaken (commune-siège Interlaken, Matten, Unterseen).
 
 Berne, le 13 novembre 2013
@@ -1628,6 +1642,16 @@ Décision
 23.11.2022
 23.11.2022
 23.11.2022
+08.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
 
 423.411.1
 Entrée en vigueur
@@ -1643,6 +1667,16 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -1662,6 +1696,16 @@ Art. A1-6 al. 1
 Art. 30 al. 1
 Art. 35 al. 2
 Art. A1-2 al. 2, c
+Art. A1-5 al. 2
+Titre T4
+Art. T4-1
+Art. A1-2 al. 2, e
+Art. A1-2 al. 2, f
+Art. A1-4 al. 2, m
+Art. A1-5 al. 5, c
+Art. A1-5 al. 5, f
+Art. A1-5 al. 5, g
+Art. A1-6 al. 2, d
 
 modifié
 abrogé
@@ -1675,6 +1719,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+abrogé
+modifié
+modifié
+introduit
+modifié
 
 22-048
 22-048
@@ -1688,6 +1742,16 @@ modifié
 22-104
 22-104
 22-104
+23-071
+23-084
+23-084
+23-084
+23-084
+23-084
+23-084
+23-084
+23-084
+23-084
 
 423.411.1
 
@@ -1921,6 +1985,8 @@ Elément
 
 Décision
 
+Titre T4
+Art. T4-1
 Titre A1
 Titre A1
 Art. A1-1
@@ -1947,6 +2013,8 @@ Art. A1-1 al. 6, i
 Art. A1-2
 Art. A1-2 al. 1
 Art. A1-2 al. 2, c
+Art. A1-2 al. 2, e
+Art. A1-2 al. 2, f
 Art. A1-3
 Art. A1-3 al. 1
 Art. A1-3 al. 2, c
@@ -1961,11 +2029,9 @@ Art. A1-4 al. 2, b
 Art. A1-4 al. 2, e
 Art. A1-4 al. 2, f
 Art. A1-4 al. 2, g
-Art. A1-4 al. 2, n
-Art. A1-4 al. 2, n
-Art. A1-4 al. 2, o
-Art. A1-4 al. 2, p
 
+22.11.2023
+22.11.2023
 14.05.2014
 09.09.2015
 17.09.2014
@@ -1992,6 +2058,8 @@ Art. A1-4 al. 2, p
 09.09.2015
 08.06.2022
 23.11.2022
+22.11.2023
+22.11.2023
 09.09.2015
 08.06.2022
 27.11.2019
@@ -2006,12 +2074,10 @@ Art. A1-4 al. 2, p
 08.06.2022
 08.06.2022
 08.06.2022
-23.05.2018
-08.06.2022
-23.05.2018
-23.05.2018
 
 Entrée en vigueur
+01.01.2024
+01.01.2024
 01.07.2014
 01.11.2015
 01.12.2014
@@ -2038,6 +2104,8 @@ Entrée en vigueur
 01.11.2015
 01.08.2022
 01.01.2023
+01.01.2024
+01.01.2024
 01.11.2015
 01.08.2022
 01.04.2020
@@ -2052,15 +2120,13 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
-01.07.2018
-01.08.2022
-01.07.2018
-01.07.2018
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
 introduit
 modifié
 introduit
@@ -2088,6 +2154,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -2101,11 +2169,9 @@ abrogé
 modifié
 modifié
 modifié
-modifié
-abrogé
-introduit
-introduit
 
+23-084
+23-084
 14-50
 15-63
 14-83
@@ -2132,6 +2198,8 @@ introduit
 15-63
 22-048
 22-104
+23-084
+23-084
 15-63
 22-048
 20-001
@@ -2146,10 +2214,6 @@ introduit
 22-048
 22-048
 22-048
-18-041
-22-048
-18-041
-18-041
 
 423.411.1
 
@@ -2159,6 +2223,11 @@ Elément
 
 Décision
 
+Art. A1-4 al. 2, m
+Art. A1-4 al. 2, n
+Art. A1-4 al. 2, n
+Art. A1-4 al. 2, o
+Art. A1-4 al. 2, p
 Art. A1-4 al. 2, p
 Art. A1-4 al. 2, q
 Art. A1-4 al. 2, r
@@ -2167,11 +2236,21 @@ Art. A1-4 al. 2, t
 Art. A1-5
 Art. A1-5 al. 1
 Art. A1-5 al. 2
+Art. A1-5 al. 2
+Art. A1-5 al. 5, c
+Art. A1-5 al. 5, f
+Art. A1-5 al. 5, g
 Art. A1-6
 Art. A1-6 al. 1
 Art. A1-6 al. 2, d
+Art. A1-6 al. 2, d
 Art. A1-6 al. 2, e
 
+22.11.2023
+23.05.2018
+08.06.2022
+23.05.2018
+23.05.2018
 08.06.2022
 08.06.2022
 08.06.2022
@@ -2180,12 +2259,22 @@ Art. A1-6 al. 2, e
 09.09.2015
 08.06.2022
 27.11.2019
+08.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
 09.09.2015
 08.06.2022
 27.11.2019
+22.11.2023
 27.11.2019
 
 Entrée en vigueur
+01.01.2024
+01.07.2018
+01.08.2022
+01.07.2018
+01.07.2018
 01.08.2022
 01.08.2022
 01.08.2022
@@ -2194,15 +2283,25 @@ Entrée en vigueur
 01.11.2015
 01.08.2022
 01.04.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.11.2015
 01.08.2022
 01.04.2020
+01.01.2024
 01.04.2020
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+abrogé
+introduit
+introduit
 modifié
 introduit
 introduit
@@ -2210,12 +2309,22 @@ introduit
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
 modifié
 introduit
 
+23-084
+18-041
+22-048
+18-041
+18-041
 22-048
 22-048
 22-048
@@ -2224,7 +2333,12 @@ introduit
 15-63
 22-048
 20-001
+23-071
+23-084
+23-084
+23-084
 15-63
 22-048
 20-001
+23-084
 20-001
