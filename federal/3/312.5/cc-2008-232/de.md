@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/232"
 title: "Bundesgesetz vom 23. März 2007 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG)"
 short: "OHG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2008-232-20190101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-232-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz *<br>*über die Hilfe an Opfer von Straftaten
 
 (Opferhilfegesetz, OHG)
 
-vom 23. März 2007 (Stand am 1. Januar 2019)
+vom 23. März 2007 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -92,6 +92,10 @@ Die Beratung, die Soforthilfe und die von den Beratungsstellen erbrachte länger
 
 <sup>3</sup> Die Absätze 1 und 2 finden auf Angehörige des Opfers sinngemäss Anwendung.
 
+###### Art. 8a[^8] Entfallen der Anzeigepflicht
+
+Die Mitarbeiterinnen und Mitarbeiter der kantonalen Stellen oder Behörden, die über finanzielle Hilfe, Entschädigung oder Genugtuung entscheiden, unterliegen keiner Anzeigepflicht.
+
 # 2. Kapitel: Leistungen der Beratungsstellen
 
 ## 1. Abschnitt: Beratungsstellen
@@ -110,11 +114,11 @@ Die Beratung, die Soforthilfe und die von den Beratungsstellen erbrachte länger
 
 ###### Art. 11 Schweigepflicht
 
-<sup>1</sup> Personen, die für eine Beratungsstelle arbeiten, haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Die Schweigepflicht gilt auch nach Beendigung dieser Mitarbeit. Vorbehalten bleiben die Zeugnispflichten nach der Strafprozessordnung[^8].[^9]
+<sup>1</sup> Personen, die für eine Beratungsstelle arbeiten, haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Die Schweigepflicht gilt auch nach Beendigung dieser Mitarbeit. Vorbehalten bleiben die Zeugnispflichten nach der Strafprozessordnung[^9].[^10]
 
 <sup>2</sup> Die Schweigepflicht ist aufgehoben, wenn die beratene Person damit einverstanden ist.
 
-<sup>3</sup> Ist die körperliche, psychische oder sexuelle Integrität einer minderjährigen Person oder einer Person unter umfassender Beistandschaft ernsthaft gefährdet, so kann die Beratungsstelle die Kindes- und Erwachsenenschutzbehörde informieren oder bei der Strafverfolgungsbehörde Anzeige erstatten.[^10]
+<sup>3</sup> Ist die körperliche, psychische oder sexuelle Integrität einer minderjährigen Person oder einer Person unter umfassender Beistandschaft ernsthaft gefährdet, so kann die Beratungsstelle die Kindes- und Erwachsenenschutzbehörde informieren oder bei der Strafverfolgungsbehörde Anzeige erstatten.[^11]
 
 <sup>4</sup> Wer die Schweigepflicht verletzt, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
@@ -124,7 +128,7 @@ Die Beratung, die Soforthilfe und die von den Beratungsstellen erbrachte länger
 
 <sup>1</sup> Die Beratungsstellen beraten das Opfer und seine Angehörigen und unterstützen sie bei der Wahrnehmung ihrer Rechte.
 
-<sup>2</sup> Erhalten die Beratungsstellen eine Meldung nach Artikel 8 Absatz 2 oder 3, so nehmen sie mit dem Opfer oder seinen Angehörigen Kontakt auf.
+<sup>2</sup> Erhalten die Beratungsstellen eine Meldung nach Artikel 8 Absatz 1 oder 2, so nehmen sie mit dem Opfer oder seinen Angehörigen Kontakt auf.[^12]
 
 ###### Art. 13 Soforthilfe und längerfristige Hilfe
 
@@ -148,7 +152,7 @@ Die Beratung, die Soforthilfe und die von den Beratungsstellen erbrachte länger
 
 <sup>3</sup> Das Opfer und seine Angehörigen können sich an eine Beratungsstelle ihrer Wahl wenden.
 
-###### Art. 16[^11] Kostenbeiträge für längerfristige Hilfe Dritter
+###### Art. 16[^13] Kostenbeiträge für längerfristige Hilfe Dritter
 
 Die Kosten für längerfristige Hilfe Dritter werden wie folgt gedeckt:
 
@@ -184,7 +188,7 @@ Bei einer Straftat im Ausland haben Anspruch auf Hilfe nach diesem Kapitel:
 
 <sup>1</sup> Das Opfer und seine Angehörigen haben Anspruch auf eine Entschädigung für den erlittenen Schaden infolge Beeinträchtigung oder Tod des Opfers.
 
-<sup>2</sup> Der Schaden wird nach den Artikeln 45 (Schadenersatz bei Tötung) und 46 (Schadenersatz bei Körperverletzung) des Obligationenrechts[^12] festgelegt. Vorbehalten bleiben die Absätze 3 und 4.
+<sup>2</sup> Der Schaden wird nach den Artikeln 45 (Schadenersatz bei Tötung) und 46 (Schadenersatz bei Körperverletzung) des Obligationenrechts[^14] festgelegt. Vorbehalten bleiben die Absätze 3 und 4.
 
 <sup>3</sup> Nicht berücksichtigt werden Sachschaden sowie Schaden, welcher Leistungen der Soforthilfe oder der längerfristigen Hilfe nach Artikel 13 auslösen kann.
 
@@ -199,7 +203,7 @@ Bei einer Straftat im Ausland haben Anspruch auf Hilfe nach diesem Kapitel:
 Die Entschädigung deckt den Schaden:
 
 - a. ganz, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person den massgebenden Betrag für den allgemeinen Lebensbedarf nicht übersteigen;
-- b. anteilsmässig, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person zwischen dem einfachen und dem vierfachen massgebenden Betrag für den allgemeinen Lebensbedarf liegen.[^13]
+- b. anteilsmässig, wenn im Sinne von Artikel 6 Absätze 1 und 2 die anrechenbaren Einnahmen der anspruchsberechtigten Person zwischen dem einfachen und dem vierfachen massgebenden Betrag für den allgemeinen Lebensbedarf liegen.[^15]
 
 <sup>3</sup> Die Entschädigung beträgt höchstens 120 000 Franken; keine Entschädigung wird ausgerichtet, wenn sie weniger als 500 Franken betragen würde.
 
@@ -216,7 +220,7 @@ Die zuständige kantonale Behörde gewährt einen Vorschuss, wenn:
 
 ###### Art. 22 Anspruch
 
-<sup>1</sup> Das Opfer und seine Angehörigen haben Anspruch auf eine Genugtuung, wenn die Schwere der Beeinträchtigung es rechtfertigt; die Artikel 47 und 49 des Obligationenrechts[^14] sind sinngemäss anwendbar.
+<sup>1</sup> Das Opfer und seine Angehörigen haben Anspruch auf eine Genugtuung, wenn die Schwere der Beeinträchtigung es rechtfertigt; die Artikel 47 und 49 des Obligationenrechts[^16] sind sinngemäss anwendbar.
 
 <sup>2</sup> Der Anspruch auf Genugtuung ist nicht vererblich.
 
@@ -247,7 +251,7 @@ Wer Anspruch auf eine Entschädigung oder Genugtuung geltend machen oder einen V
 
 Das Opfer kann bis zum vollendeten 25. Lebensjahr ein Gesuch stellen:
 
-- a. bei Straftaten nach Artikel 97 Absatz 2 des Strafgesetzbuches[^15] und Artikel 55 Absatz 2 des Militärstrafgesetzes vom 13. Juni 1927[^16];
+- a. bei Straftaten nach Artikel 97 Absatz 2 des Strafgesetzbuches[^17] und Artikel 55 Absatz 2 des Militärstrafgesetzes vom 13. Juni 1927[^18];
 - b. bei versuchtem Mord an einem Kind unter 16 Jahren.
 
 <sup>3</sup> Haben das Opfer oder seine Angehörigen in einem Strafverfahren vor Ablauf der Fristen nach Absatz 1 oder 2 Zivilansprüche geltend gemacht, so können sie innert einem Jahr ab endgültigem Entscheid über die Zivilansprüche oder die Einstellung des Strafverfahrens ein Gesuch um Entschädigung und Genugtuung stellen.
@@ -314,7 +318,7 @@ Der Bundesrat sorgt dafür, dass Zweckmässigkeit, Wirksamkeit und Wirtschaftlic
 
 # 6. Kapitel: …
 
-###### Art. 34–44[^17]
+###### Art. 34–44[^19]
 
 # 7. Kapitel: Schlussbestimmungen
 
@@ -324,11 +328,11 @@ Der Bundesrat sorgt dafür, dass Zweckmässigkeit, Wirksamkeit und Wirtschaftlic
 
 <sup>2</sup> Er erlässt Vorschriften für die Berechnung der kantonalen Pauschalbeiträge nach Artikel 18 Absatz 2 und über die dazu nötigen statistischen Erhebungen.
 
-<sup>3</sup> Er kann Vorschriften zur Ausgestaltung der Kostenbeiträge für längerfristige Hilfe Dritter, der Entschädigung und der Genugtuung erlassen und insbesondere Pauschalen oder Tarife für die Genugtuung festsetzen. Er kann dabei von der Regelung im ELG[^18] abweichen, um der besonderen Situation des Opfers und seiner Angehörigen Rechnung zu tragen.
+<sup>3</sup> Er kann Vorschriften zur Ausgestaltung der Kostenbeiträge für längerfristige Hilfe Dritter, der Entschädigung und der Genugtuung erlassen und insbesondere Pauschalen oder Tarife für die Genugtuung festsetzen. Er kann dabei von der Regelung im ELG[^20] abweichen, um der besonderen Situation des Opfers und seiner Angehörigen Rechnung zu tragen.
 
 ###### Art. 46 Aufhebung bisherigen Rechts
 
-Das Opferhilfegesetz vom 4. Oktober 1991[^19] wird aufgehoben.
+Das Opferhilfegesetz vom 4. Oktober 1991[^21] wird aufgehoben.
 
 ###### Art. 47 Änderung bisherigen Rechts
 
@@ -341,9 +345,9 @@ Das bisherige Recht gilt für:
 - a. Ansprüche auf Entschädigung oder Genugtuung für Straftaten, die vor Inkrafttreten dieses Gesetzes verübt worden sind; für Ansprüche aus Straftaten, die weniger als zwei Jahre vor dem Inkrafttreten dieses Gesetzes verübt worden sind, gelten die Fristen nach Artikel 25;
 - b. hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttreten dieses Gesetzes eingereicht wurden.
 
-###### Art. 49 Koordination des vorliegenden Gesetzes (neues OHG) mit dem Bundesgesetz vom 6. Oktober 2006[^20] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (neues ELG)
+###### Art. 49 Koordination des vorliegenden Gesetzes (neues OHG) mit dem Bundesgesetz vom 6. Oktober 2006[^22] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (neues ELG)
 
-Unabhängig davon, ob das neue ELG oder das neue OHG zuerst in Kraft tritt, lauten die nachstehenden Bestimmungen des neuen OHG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt:*[^21]*
+Unabhängig davon, ob das neue ELG oder das neue OHG zuerst in Kraft tritt, lauten die nachstehenden Bestimmungen des neuen OHG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt:[^23]
 
 …
 
@@ -353,7 +357,7 @@ Unabhängig davon, ob das neue ELG oder das neue OHG zuerst in Kraft tritt, laut
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2009[^22]
+Datum des Inkrafttretens: 1. Januar 2009[^24]
 
 Anhang
 
@@ -363,7 +367,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^23]
+…[^25]
 
 [^1]: SR 101
 [^2]: BBl 2005 7165
@@ -372,19 +376,21 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^5]: Siehe Art. 49 (Koordination mit dem ELG)
 [^6]: Siehe Art. 49 (Koordination mit dem ELG)
 [^7]: Fassung gemäss Anhang Ziff. II 8 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^8]: SR 312.0
-[^9]: Fassung zweiter und dritter Satz gemäss Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^10]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^11]: Siehe Art. 49 (Koordination mit dem ELG)
-[^12]: SR 220
+[^8]: Eingefügt durch Anhang 1 Ziff. 7 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^9]: SR 312.0
+[^10]: Fassung zweiter und dritter Satz gemäss Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^11]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^12]: Fassung gemäss Anhang 1 Ziff. 7 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
 [^13]: Siehe Art. 49 (Koordination mit dem ELG)
 [^14]: SR 220
-[^15]: SR 311.0
-[^16]: SR 321.0
-[^17]: Aufgehoben durch Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^18]: SR 831.30
-[^19]: [AS 1992 2465, 1997 2952 Ziff. III, 2002 2997, 2005 5685 Anhang Ziff. 20]
+[^15]: Siehe Art. 49 (Koordination mit dem ELG)
+[^16]: SR 220
+[^17]: SR 311.0
+[^18]: SR 321.0
+[^19]: Aufgehoben durch Anhang 1 Ziff. II 10 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^20]: SR 831.30
-[^21]: Das ELG trat am 1. Jan. 2008 in Kraft.
-[^22]: BRB vom 27. Febr. 2008
-[^23]: Die Änderungen können unter AS 2008 1607 konsultiert werden.
+[^21]: [AS 1992 2465, 1997 2952 Ziff. III, 2002 2997, 2005 5685 Anhang Ziff. 20]
+[^22]: SR 831.30
+[^23]: Das ELG trat am 1. Jan. 2008 in Kraft.
+[^24]: BRB vom 27. Febr. 2008
+[^25]: Die Änderungen können unter AS 2008 1607 konsultiert werden.
