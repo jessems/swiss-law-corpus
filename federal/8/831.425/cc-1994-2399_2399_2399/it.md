@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP)"
 short: "OLP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20220101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
 831.425
 
-Ordinanza<br>sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Ordinanza<br>sul libero passaggio nella previdenza professionale<br>per la vecchiaia, i superstiti e l’invalidità
 
 (Ordinanza sul libero passaggio, OLP)
 
-del 3 ottobre 1994 (Stato 1° gennaio 2022)
+del 3 ottobre 1994 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -65,33 +65,33 @@ Il tasso d’interesse giusta l’articolo 17 capoversi 1 e 4 LFLP equivale al t
 - a. nel caso dei fondi di risparmio: al tasso d’interesse applicato all’avere a risparmio;
 - b. nel caso degli istituti d’assicurazione gestiti secondo il primato dei contributi e degli istituti di previdenza gestiti secondo il primato delle prestazioni: ad un tasso inferiore di 0.5 punti percentuali rispetto al tasso d’interesse minimo stabilito nella LPP.[^9]
 
-<sup>3</sup> Le quote delle prestazioni d’entrata apportate, impiegate per finanziamenti di cui all’articolo 17 capoverso 2 lettere a–c LFLP, non devono essere considerate nel calcolo della prestazione minima.
+<sup>3</sup> Le quote delle prestazioni d’entrata apportate, impiegate per finanziamenti di cui all’articolo 17 capoverso 2 lettere a-c LFLP, non devono essere considerate nel calcolo della prestazione minima.
 
-<sup>4</sup> I contributi destinati al finanziamento delle rendite transitorie AVS possono essere dedotti giusta l’articolo 17 capoverso 2 lettera c LFLP, se tali rendite iniziano a decorrere il più presto cinque anni prima del raggiungimento dell’ordinaria età AVS. Se sufficienti motivi lo giustificano, questo termine può essere prolungato al massimo a dieci anni.
+<sup>4</sup> I contributi destinati al finanziamento delle rendite transitorie AVS possono essere dedotti giusta l’articolo 17 capoverso 2 lettera c LFLP, se tali rendite iniziano a decorrere al più presto cinque anni prima del raggiungimento dell’età di riferimento secondo l’articolo 13 capoverso 1 LPP. Se sufficienti motivi lo giustificano, questo termine può essere esteso al massimo a dieci anni.[^10]
 
 <sup>5</sup> L’aumento di cui all’articolo 17 capoverso 1 LFLP raggiunge il 4 per cento nel 21° anno di età ed in seguito aumenta annualmente del 4 per cento.
 
-###### Art. 6a[^10] Ammissione alle prestazioni regolamentari
+###### Art. 6a[^11] Ammissione alle prestazioni regolamentari
 
-L’articolo 60*a* dell’ordinanza del 18 aprile 1984[^11] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (OPP 2) è applicabile alla limitazione dell’acquisto delle prestazioni regolamentari complete (art. 9 cpv. 2 LFLP).
+L’articolo 60*a* dell’ordinanza del 18 aprile 1984[^12] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (OPP 2) è applicabile alla limitazione dell’acquisto delle prestazioni regolamentari complete (art. 9 cpv. 2 LFLP).
 
-###### Art. 7[^12] Tasso d’interesse di mora
+###### Art. 7[^13] Tasso d’interesse di mora
 
-Il tasso d’interesse di mora equivale al tasso d’interesse minimo stabilito nella LPP, aumentato dell’uno per cento. L’articolo 65*d* capoverso 4 LPP[^13] non è applicabile.
+Il tasso d’interesse di mora equivale al tasso d’interesse minimo stabilito nella LPP, aumentato dell’uno per cento. L’articolo 65*d* capoverso 4 LPP[^14] non è applicabile.
 
-###### Art. 8[^14] Tasso d’interesse tecnico
+###### Art. 8[^15] Tasso d’interesse tecnico
 
 Il tasso d’interesse tecnico è fissato in un intervallo tra l’1,0 e il 3,5 per cento.
 
-###### Art. 8a[^15] Tasso d’interesse in caso di spartizione della prestazione di uscita in seguito a divorzio o a scioglimento dell’unione domestica registrata[^16]
+###### Art. 8a[^16] Tasso d’interesse in caso di spartizione della prestazione di uscita in seguito a divorzio o a scioglimento dell’unione domestica registrata[^17]
 
-<sup>1</sup> In caso di spartizione della prestazione di uscita in seguito a divorzio, secondo l’articolo 22 LFLP, il tasso d’interesse applicabile alle prestazioni di uscita e di libero passaggio acquisite al momento della conclusione del matrimonio e ai versamenti unici dovuti all’atto del divorzio corrisponde al tasso minimo LPP valido nel periodo corrispondente secondo l’articolo 12 OPP 2[^17]. L’articolo 65*d* capoverso 4 LPP[^18] non è applicabile.[^19]
+<sup>1</sup> In caso di spartizione della prestazione di uscita in seguito a divorzio, secondo l’articolo 22 LFLP, il tasso d’interesse applicabile alle prestazioni di uscita e di libero passaggio acquisite al momento della conclusione del matrimonio e ai versamenti unici dovuti all’atto del divorzio corrisponde al tasso minimo LPP valido nel periodo corrispondente secondo l’articolo 12 OPP 2[^18]. L’articolo 65*d* capoverso 4 LPP[^19] non è applicabile.[^20]
 
-<sup>1bis</sup> Il capoverso 1 si applica per analogia in caso di spartizione della prestazione di uscita in caso di scioglimento di un’unione domestica registrata conformemente all’articolo 22*d* LFLP.[^20]
+<sup>1bis</sup> Il capoverso 1 si applica per analogia in caso di spartizione della prestazione di uscita in caso di scioglimento di un’unione domestica registrata conformemente all’articolo 22*d* LFLP.[^21]
 
 <sup>2</sup> Per il periodo anteriore al 1° gennaio 1985, si applica il tasso del 4 per cento.
 
-###### Art. 9[^21]
+###### Art. 9[^22]
 
 # Sezione 2: Mantenimento della previdenza
 
@@ -104,15 +104,15 @@ Il tasso d’interesse tecnico è fissato in un intervallo tra l’1,0 e il 3,5 
 Per polizze di libero passaggio si intendono le assicurazioni di capitale o di rendite, comprese eventuali assicurazioni complementari per morte o invalidità, destinate esclusivamente e irrevocabilmente alla previdenza e stipulate:
 
 - a. presso un istituto assicurativo sottoposto a vigilanza assicurativa ordinaria o presso un gruppo formato da istituti di questo genere; o
-- b. presso un istituto assicurativo di diritto pubblico giusta l’articolo 67 capoverso 1 LPP[^22].
+- b. presso un istituto assicurativo di diritto pubblico giusta l’articolo 67 capoverso 1 LPP[^23].
 
-<sup>3</sup> Per conti di libero passaggio si intendono i contratti speciali destinati esclusivamente e irrevocabilmente alla previdenza e stipulati con una fondazione che adempie le condizioni stabilite dall’articolo 19[^23]. Questi contratti possono essere completati con un’assicurazione invalidità o morte.
+<sup>3</sup> Per conti di libero passaggio si intendono i contratti speciali destinati esclusivamente e irrevocabilmente alla previdenza e stipulati con una fondazione che adempie le condizioni stabilite dall’articolo 19[^24]. Questi contratti possono essere completati con un’assicurazione invalidità o morte.
 
 ###### Art. 11 Riserve per ragioni di salute
 
-Gli articoli 14 LFLP e 331*c*del Codice delle obbligazioni (CO)[^24] sono applicabili per analogia alle polizze di libero passaggio e alle assicurazioni complementari giusta l’articolo 10 capoverso 3 secondo periodo.
+Gli articoli 14 LFLP e 331*c*del Codice delle obbligazioni (CO)[^25] sono applicabili per analogia alle polizze di libero passaggio e alle assicurazioni complementari giusta l’articolo 10 capoverso 3 secondo periodo.
 
-###### Art. 12[^25] Trasferimento
+###### Art. 12[^26] Trasferimento
 
 <sup>1</sup> La prestazione d’uscita può essere trasferita dall’istituto di previdenza finora competente al massimo a due istituti di libero passaggio.
 
@@ -122,13 +122,13 @@ Gli articoli 14 LFLP e 331*c*del Codice delle obbligazioni (CO)[^24] sono applic
 
 <sup>1</sup> L’entità delle prestazioni di vecchiaia, morte e invalidità risulta dal contratto o dal regolamento.
 
-<sup>2</sup> Le prestazioni sono versate conformemente al contratto o al regolamento in forma di rendita o di liquidazione in capitale. Per prestazioni si intendono pure il pagamento in contanti (art. 5 LFLP) e il prelievo anticipato (art. 30*c*LPP[^26] e art. 331*e*CO[^27]).
+<sup>2</sup> Le prestazioni sono versate conformemente al contratto o al regolamento in forma di rendita o di liquidazione in capitale. Per prestazioni si intendono pure il pagamento in contanti (art. 5 LFLP) e il prelievo anticipato (art. 30*c*LPP[^27] e art. 331*e*CO[^28]).
 
 <sup>3</sup> Le rendite per superstiti e d’invalidità devono essere adeguate all’evoluzione dei prezzi in conformità con l’articolo 36 capoverso 1 LPP nei limiti della previdenza minima legale. Quest’ultima è calcolata in base all’avere di vecchiaia acquisito giusta la LPP in caso di libero passaggio.
 
-<sup>4</sup> Per la polizza di libero passaggio, l’ammontare del capitale di previdenza equivale alla riserva matematica.[^28]
+<sup>4</sup> Per la polizza di libero passaggio, l’ammontare del capitale di previdenza equivale alla riserva matematica.[^29]
 
-<sup>5</sup> Per il conto di libero passaggio sotto forma di risparmio puro, l’ammontare del capitale di previdenza equivale alla prestazione d’uscita apportata, unitamente agli interessi; per il conto di libero passaggio sotto forma di risparmio vincolato a investimenti (risparmio in titoli) equivale al valore corrente dell’investimento. Se convenuto per scritto, possono essere dedotte le spese amministrative e le spese per le assicurazioni complementari di cui all’articolo 10 capoverso 3 secondo periodo.[^29]
+<sup>5</sup> Per il conto di libero passaggio sotto forma di risparmio puro, l’ammontare del capitale di previdenza equivale alla prestazione d’uscita apportata, unitamente agli interessi; per il conto di libero passaggio sotto forma di risparmio vincolato a investimenti (risparmio in titoli) equivale al valore corrente dell’investimento. Se convenuto per scritto, possono essere dedotte le spese amministrative e le spese per le assicurazioni complementari di cui all’articolo 10 capoverso 3 secondo periodo.[^30]
 
 ###### Art. 14 Pagamento in contanti
 
@@ -141,32 +141,32 @@ Per il pagamento in contanti si applica per analogia l’articolo 5 LFLP.
 Sono considerati beneficiari per il mantenimento della previdenza:
 
 - a. in caso di sopravvivenza, gli assicurati;
-- b.[^30]
+- b.[^31]
   in caso di decesso, nel seguente ordine:
-  - 1.[^31] i superstiti ai sensi degli articoli 19, 19*a* e 20 LPP[^32];
+  - 1.[^32] i superstiti ai sensi degli articoli 19, 19*a* e 20 LPP[^33];
   - 2. le persone fisiche al cui sostentamento la persona assicurata ha provveduto in modo considerevole oppure la persona che ha convissuto ininterrottamente con quest’ultima durante i cinque anni precedenti il decesso o deve provvedere al sostentamento di uno o più figli comuni;
   - 3. i figli del defunto che non adempiono le condizioni di cui all’articolo 20 LPP, i genitori o i fratelli e le sorelle;
   - 4. gli altri eredi legali, ad esclusione dell’ente pubblico.
 
-<sup>2</sup> Gli assicurati possono specificare nel contratto i diritti dei singoli beneficiari e includere nella cerchia delle persone previste dal capoverso 1 lettera b numero 1 anche quelle del numero 2.[^33]
+<sup>2</sup> Gli assicurati possono specificare nel contratto i diritti dei singoli beneficiari e includere nella cerchia delle persone previste dal capoverso 1 lettera b numero 1 anche quelle del numero 2.[^34]
 
-###### Art. 15a[^34] Riduzione delle prestazioni qualora il beneficiario abbia causato volontariamente la morte dell’assicurato
+###### Art. 15a[^35] Riduzione delle prestazioni qualora il beneficiario abbia causato volontariamente la morte dell’assicurato
 
 <sup>1</sup> Nel proprio regolamento l’istituto di libero passaggio può riservarsi di ridurre o rifiutare la prestazione in favore di un beneficiario nel caso in cui venga a conoscenza del fatto che questi ha causato volontariamente la morte dell’assicurato.
 
 <sup>2</sup> La prestazione divenuta disponibile è attribuita ai beneficiari successivi nell’ordine previsto nell’articolo 15.
 
-###### Art. 16[^35] Pagamento delle prestazioni di vecchiaia
+###### Art. 16[^36] Pagamento delle prestazioni di vecchiaia
 
-<sup>1</sup> Le prestazioni di vecchiaia per polizze e conti di libero passaggio possono essere versate il più presto cinque anni prima e il più tardi cinque anni dopo il raggiungimento dell’età dell’AVS secondo l’articolo 13 capoverso 1 LPP[^36].
+<sup>1</sup> Le prestazioni di vecchiaia per polizze e conti di libero passaggio possono essere versate al più presto cinque anni prima del raggiungimento dell’età di riferimento. Esse diventano esigibili al raggiungimento dell’età di riferimento. Se l’assicurato dimostra che continua a esercitare un’attività lucrativa, la riscossione delle prestazioni può essere rinviata al massimo fino a cinque anni dopo il raggiungimento dell’età di riferimento.[^37]
 
 <sup>2</sup> Se gli assicurati percepiscono una rendita completa d’invalidità dell’assicurazione federale invalidità e il rischio d’invalidità non è coperto a titolo complementare secondo l’articolo 10 capoversi 2 e 3 secondo periodo, la prestazione di vecchiaia è versata anticipatamente su domanda dell’assicurato.
 
-<sup>3</sup> Se l’assicurato è coniugato o vive in unione domestica registrata, il versamento della prestazione di vecchiaia sotto forma di capitale è ammesso soltanto con il consenso scritto del coniuge o del partner registrato. Se l’assicurato non può procurarsi il consenso o quest’ultimo gli è negato, egli può rivolgersi al giudice civile.[^37]
+<sup>3</sup> Se l’assicurato è coniugato o vive in unione domestica registrata, il versamento della prestazione di vecchiaia sotto forma di capitale è ammesso soltanto con il consenso scritto del coniuge o del partner registrato. Se l’assicurato non può procurarsi il consenso o quest’ultimo gli è negato, egli può rivolgersi al giudice civile.[^38]
 
-###### Art. 17[^38] Cessione, costituzione in pegno
+###### Art. 17[^39] Cessione, costituzione in pegno
 
-Il capitale di previdenza o il diritto alle prestazioni non ancora esigibili non può essere ceduto né costituito in pegno. Sono fatti salvi gli articoli 22 e 22*d* LFLP, l’articoli 30*b* LPP[^39] e l’articolo 331*d* CO[^40].
+Il capitale di previdenza o il diritto alle prestazioni non ancora esigibili non può essere ceduto né costituito in pegno. Sono fatti salvi gli articoli 22 e 22*d* LFLP, l’articoli 30*b* LPP[^40] e l’articolo 331*d* CO[^41].
 
 ###### Art. 18 Finanziamento
 
@@ -174,35 +174,35 @@ Il capitale di previdenza o il diritto alle prestazioni non ancora esigibili non
 
 <sup>2</sup> Le spese di copertura supplementare dei rischi morte e invalidità possono essere prelevate dal capitale di previdenza o finanziate con premi supplementari.
 
-###### Art. 19[^41] Norme in materia di investimenti
+###### Art. 19[^42] Norme in materia di investimenti
 
 <sup>1</sup> I fondi dei conti di libero passaggio sotto forma di risparmio puro devono essere investiti come depositi a risparmio presso una banca sottoposta alla vigilanza della Autorità federale di vigilanza sui mercati finanziari (FINMA). L’ammontare del capitale di previdenza deve sempre rispettare le norme di cui all’articolo 13 capoverso 5.
 
-<sup>2</sup> I fondi investiti da una fondazione di libero passaggio a nome proprio presso una banca sono considerati, ai sensi della legge dell’8 novembre 1934[^42] sulle banche, come depositi a risparmio di ogni singolo assicurato.
+<sup>2</sup> I fondi investiti da una fondazione di libero passaggio a nome proprio presso una banca sono considerati, ai sensi della legge dell’8 novembre 1934[^43] sulle banche, come depositi a risparmio di ogni singolo assicurato.
 
-<sup>3</sup> Per l’investimento dei fondi nel settore del libero passaggio, l’istituto collettore è soggetto alle norme in materia di investimenti di cui all’articolo 71 LPP[^43] e agli articoli 49–58 OPP 2[^44]. L’istituto deve in particolare assicurarsi che il patrimonio sia impiegato conformemente agli scopi previsti e che la sicurezza delle prestazioni sia sufficientemente garantita.
+<sup>3</sup> Per l’investimento dei fondi nel settore del libero passaggio, l’istituto collettore è soggetto alle norme in materia di investimenti di cui all’articolo 71 LPP[^44] e agli articoli 49–58 OPP 2[^45]. L’istituto deve in particolare assicurarsi che il patrimonio sia impiegato conformemente agli scopi previsti e che la sicurezza delle prestazioni sia sufficientemente garantita.
 
 <sup>4</sup> L’autorità preposta alla vigilanza sull’istituto collettore può in particolare ordinare l’esecuzione di perizie e simulazioni di crisi (stress test). Se la sicurezza delle prestazioni risulta essere non sufficientemente garantita, prende misure appropriate; può anche esigere modifiche all’investimento del patrimonio.
 
-###### Art. 19a[^45] Norme in materia di investimenti per il risparmio in titoli
+###### Art. 19a[^46] Norme in materia di investimenti per il risparmio in titoli
 
 <sup>1</sup> I rischi legati al risparmio in titoli devono sempre essere segnalati esplicitamente all’assicurato.
 
-<sup>2</sup> Per l’investimento del patrimonio sono applicabili per analogia gli articoli 49–58 OPP 2[^46]. Per la valutazione della capacità di rischio e della diversificazione in diverse categorie di investimenti si può tenere conto dell’ammontare del capitale di previdenza su conti di libero passaggio sotto forma di risparmio puro.
+<sup>2</sup> Per l’investimento del patrimonio sono applicabili per analogia gli articoli 49–58 OPP 2[^47]. Per la valutazione della capacità di rischio e della diversificazione in diverse categorie di investimenti si può tenere conto dell’ammontare del capitale di previdenza su conti di libero passaggio sotto forma di risparmio puro.
 
 <sup>3</sup>
 
-I titoli devono essere depositati presso banche o società di intermediazione mobiliare soggette alla vigilanza della FINMA. Le società di intermediazione mobiliare devono disporre di un’autorizzazione della FINMA alla custodia in deposito. Sono ammessi i seguenti investimenti:[^47]
+I titoli devono essere depositati presso banche o società di intermediazione mobiliare soggette alla vigilanza della FINMA. Le società di intermediazione mobiliare devono disporre di un’autorizzazione della FINMA alla custodia in deposito. Sono ammessi i seguenti investimenti:[^48]
 
 - a. obbligazioni con garanzia diretta o indiretta della Confederazione o dei Cantoni, lettere di pegno svizzere, obbligazioni di cassa e depositi a termine di banche soggette alla vigilanza della FINMA; i crediti devono essere in franchi svizzeri; si può rinunciare ad applicare le limitazioni per i singoli debitori;
 - b. investimenti collettivi di capitale soggetti alla vigilanza della FINMA, distribuiti con la sua autorizzazione o emessi da fondazioni d’investimento svizzere;
-- c.[^48] investimenti nel quadro di un contratto di gestione patrimoniale concluso dalla fondazione di libero passaggio con banche, società di intermediazione mobiliare, direzioni dei fondi o gestori di patrimoni collettivi secondo l’articolo 24 della legge del 15 giugno 2018[^49] sugli istituti finanziari soggetti alla vigilanza della FINMA; la determinazione, l’acquisto e la vendita delle quote di questo tipo di investimenti, gli interessi degli assicurati che vi partecipano e la copertura dei diritti di partecipazione devono essere costantemente chiaramente garantiti; il contratto di gestione patrimoniale deve prevedere esplicitamente il rispetto per analogia degli articoli 49–58 OPP 2.
+- c.[^49] investimenti nel quadro di un contratto di gestione patrimoniale concluso dalla fondazione di libero passaggio con banche, società di intermediazione mobiliare, direzioni dei fondi o gestori di patrimoni collettivi secondo l’articolo 24 della legge del 15 giugno 2018[^50] sugli istituti finanziari soggetti alla vigilanza della FINMA; la determinazione, l’acquisto e la vendita delle quote di questo tipo di investimenti, gli interessi degli assicurati che vi partecipano e la copertura dei diritti di partecipazione devono essere costantemente chiaramente garantiti; il contratto di gestione patrimoniale deve prevedere esplicitamente il rispetto per analogia degli articoli 49–58 OPP 2.
 
-# Sezione 2a:[^50] Ufficio centrale del 2° pilastro
+# Sezione 2a:[^51] Ufficio centrale del 2° pilastro
 
-###### Art. 19a<sup>bis</sup>[^51] Registro delle persone iscritte con averi di previdenza[^52]
+###### Art. 19a<sup>bis</sup>[^52] Registro delle persone iscritte con averi di previdenza[^53]
 
-<sup>1</sup> L’Ufficio centrale del 2° pilastro tiene un registro centrale (registro) nel quale sono iscritte le persone con averi di previdenza, annunciate conformemente all’articolo 24*a* LFLP.[^53]
+<sup>1</sup> L’Ufficio centrale del 2° pilastro tiene un registro centrale (registro) nel quale sono iscritte le persone con averi di previdenza, annunciate conformemente all’articolo 24*a* LFLP.[^54]
 
 <sup>2</sup> Il Fondo di garanzia è responsabile della gestione e dell’amministrazione del registro. Provvede segnatamente all’osservanza delle disposizioni della legislazione sulla protezione dei dati e alla sicurezza dei dati.
 
@@ -213,7 +213,7 @@ Nel registro sono iscritti i seguenti dati:
 - a. cognome e nome, data di nascita e numero AVS, nonché
 - b. il nome degli istituti di previdenza o degli istituti che gestiscono conti o polizze di libero passaggio per gli assicurati interessati.
 
-<sup>4</sup> Nel registro è menzionato se l’istituto di previdenza o di libero passaggio sia ancora in grado o meno di stabilire un contatto con la persona annunciata.[^54]
+<sup>4</sup> Nel registro è menzionato se l’istituto di previdenza o di libero passaggio sia ancora in grado o meno di stabilire un contatto con la persona annunciata.[^55]
 
 ###### Art. 19b Consultazione del registro
 
@@ -221,17 +221,17 @@ Il registro può essere consultato:
 
 - a. dall’Ufficio federale delle assicurazioni sociali (UFAS);
 - b. dalle autorità cantonali di sorveglianza;
-- c.[^55] dalla Commissione di alta vigilanza.
+- c.[^56] dalla Commissione di alta vigilanza.
 
-###### Art. 19c[^56] Averi di previdenza dimenticati e averi di previdenza di persone irreperibili
+###### Art. 19c[^57] Averi di previdenza dimenticati e averi di previdenza di persone irreperibili
 
-<sup>1</sup> Sono considerati averi di previdenza da annunciare quali averi dimenticati conformemente all’articolo 24*d* capoverso 2 LFLP gli averi di persone che hanno raggiunto l’età conferente il diritto alla rendita secondo l’articolo 13 capoverso 1 LPP[^57] e non hanno ancora fatto valere il loro diritto al pagamento delle prestazioni di vecchiaia.
+<sup>1</sup> Sono considerati averi di previdenza da annunciare quali averi dimenticati conformemente all’articolo 24*d* capoverso 2 LFLP gli averi di persone che hanno raggiunto l’età di riferimento e non hanno ancora fatto valere il loro diritto al pagamento delle prestazioni di vecchiaia né hanno dimostrato di continuare a esercitare un’attività lucrativa.[^58]
 
 <sup>2</sup> Sono considerati averi di previdenza di persone irreperibili gli averi di persone con cui l’istituto di previdenza o di libero passaggio non è più in grado di stabilire un contatto.
 
 <sup>3</sup> Quando effettuano l’annuncio di cui all’articolo 24*a* LFLP, gli istituti di previdenza o di libero passaggio comunicano all’Ufficio centrale del 2° pilastro per quali persone fra quelle annunciate essi gestiscono un avere di previdenza di persone irreperibili.
 
-###### Art. 19d[^58] Rilascio di informazioni a assicurati e beneficiari
+###### Art. 19d[^59] Rilascio di informazioni a assicurati e beneficiari
 
 <sup>1</sup> L’Ufficio centrale del 2° pilastro comunica alle persone assicurate che ne fanno richiesta quali istituti hanno annunciato di gestire nel dicembre dell’anno precedente un avere di previdenza a loro nome.
 
@@ -243,27 +243,27 @@ Nel suo rapporto annuale il Fondo di garanzia riferisce in merito all’attivit�
 
 ###### Art. 19f Finanziamento
 
-<sup>1</sup> Il Fondo di garanzia copre i costi dell’Ufficio centrale del 2° pilastro, da contabilizzare separatamente nel rendiconto annuale, con i mezzi di cui all’articolo 12*a* dell’ordinanza del 22 giugno 1998[^59] sul Fondo di garanzia LPP.[^60]
+<sup>1</sup> Il Fondo di garanzia copre i costi dell’Ufficio centrale del 2° pilastro, da contabilizzare separatamente nel rendiconto annuale, con i mezzi di cui all’articolo 12*a* dell’ordinanza del 22 giugno 1998[^60] sul Fondo di garanzia LPP.[^61]
 
 <sup>2</sup> Il Fondo di garanzia può riscuotere dagli istituti che gestiscono conti o polizze di libero passaggio, alla fine di ogni anno civile, un contributo destinato a coprire le spese risultanti dai casi trasmessi.
 
-# Sezione 2b:[^61] Divorzio e scioglimento giudiziale dell’unione domestica registrata
+# Sezione 2b:[^62] Divorzio e scioglimento giudiziale dell’unione domestica registrata
 
 ###### Art. 19g Calcolo della prestazione d’uscita in caso di raggiungimento dell’età di pensionamento durante la procedura di divorzio (art. 22a cpv. 4 LFLP)
 
 <sup>1</sup> Se durante la procedura di divorzio si verifica per il coniuge debitore il caso di previdenza vecchiaia, l’istituto di previdenza può ridurre la parte della prestazione d’uscita da trasferire secondo l’articolo 123 CC e la rendita di vecchiaia. La riduzione corrisponde al massimo all’importo di cui sarebbero ridotti i pagamenti delle rendite fino al passaggio in giudicato della sentenza di divorzio, se fossero stati calcolati sulla base di un avere diminuito della parte della prestazione d’uscita trasferita. La riduzione è divisa a metà tra i coniugi.
 
-<sup><sup>2</sup></sup> Se il coniuge debitore percepisce una rendita d’invalidità e raggiunge l’età di pensionamento stabilita dal regolamento durante la procedura di divorzio, l’istituto di previdenza può ridurre la prestazione d’uscita di cui all’articolo 124 capoverso 1 CC e la rendita. La riduzione corrisponde al massimo all’importo di cui sarebbero ridotti i pagamenti delle rendite tra il raggiungimento dell’età di pensionamento stabilita dal regolamento e il passaggio in giudicato della sentenza di divorzio, se fossero stati calcolati sulla base di un avere diminuito della parte della prestazione d’uscita trasferita. La riduzione è divisa a metà tra i coniugi.
+<sup>2</sup> Se il coniuge debitore percepisce una rendita d’invalidità e raggiunge l’età di riferimento regolamentare durante la procedura di divorzio, l’istituto di previdenza può ridurre la prestazione d’uscita di cui all’articolo 124 capoverso 1 CC e la rendita. La riduzione corrisponde al massimo all’importo di cui sarebbero ridotti i pagamenti delle rendite tra il raggiungimento dell’età di riferimento regolamentare e il passaggio in giudicato della sentenza di divorzio, se fossero stati calcolati sulla base di un avere diminuito della parte della prestazione d’uscita trasferita. La riduzione è divisa a metà tra i coniugi.[^63]
 
 ###### Art. 19h Conversione della parte di rendita in una rendita vitalizia (art. 124a cpv. 3 n. 1 CC)
 
-<sup>1</sup> L’istituto di previdenza del coniuge debitore converte la parte di rendita assegnata al coniuge creditore in una rendita vitalizia applicando la formula indicata nell’allegato. L’UFAS mette a disposizione gratuitamente un programma di conversione elettronico[^62].
+<sup>1</sup> L’istituto di previdenza del coniuge debitore converte la parte di rendita assegnata al coniuge creditore in una rendita vitalizia applicando la formula indicata nell’allegato. L’UFAS mette a disposizione gratuitamente un programma di conversione elettronico[^64].
 
 <sup>2</sup> Il momento determinante per tale conversione è quello del passaggio in giudicato della sentenza di divorzio.
 
-###### Art. 19i Conguaglio in caso di differimento della rendita di vecchiaia (art. 124a cpv. 3 n. 2 CC)
+###### Art. 19i[^65] Conguaglio in caso di differimento della rendita di vecchiaia (art. 124a cpv. 3 n. 2 CC)
 
-Se al momento del promovimento della procedura di divorzio un coniuge ha raggiunto l’età ordinaria di pensionamento stabilita dal regolamento e ha differito la riscossione della prestazione di vecchiaia, l’avere di previdenza disponibile in quel momento va diviso analogamente a una prestazione d’uscita.
+Se al momento del promovimento della procedura di divorzio un coniuge ha raggiunto l’età di riferimento regolamentare e ha differito la riscossione della prestazione di vecchiaia, l’avere di previdenza disponibile in quel momento va diviso analogamente a una prestazione d’uscita.
 
 ###### Art. 19j Modalità del trasferimento di una parte di rendita assegnata a un istituto di previdenza o di libero passaggio (art. 22c cpv. 3 LFLP)
 
@@ -289,42 +289,46 @@ In caso di divorzio, oltre ai dati di cui all’articolo 24 capoverso 3 LFLP, l�
 - f. l’importo della rendita d’invalidità o di vecchiaia;
 - g. se e in che misura una rendita d’invalidità sia ridotta, se sia ridotta a causa del concorso con rendite d’invalidità dell’assicurazione contro gli infortuni o dell’assicurazione militare e, in tal caso, se verrebbe ridotta anche in assenza del diritto a rendite per i figli;
 - h. l’importo della prestazione d’uscita che spetterebbe al beneficiario di una rendita d’invalidità in caso di soppressione della rendita d’invalidità;
-- i. la riduzione della rendita d’invalidità secondo l’articolo 24 capoverso 5 LPP[^63];
+- i. la riduzione della rendita d’invalidità secondo l’articolo 24 capoverso 5 LPP[^66];
 - j. altre informazioni necessarie per l’esecuzione del conguaglio della previdenza professionale.
 
 # Sezione 3: Disposizioni finali
 
-###### Art. 20[^64]
+###### Art. 20[^67]
 
 ###### Art. 21 Diritto previgente: abrogazione
 
-L’ordinanza del 12 novembre 1986[^65] sul mantenimento della previdenza e del libero passaggio è abrogata.
+L’ordinanza del 12 novembre 1986[^68] sul mantenimento della previdenza e del libero passaggio è abrogata.
 
 ###### Art. 22 Modifica del diritto vigente
 
-…[^66]
+…[^69]
 
-###### Art. 23[^67]
+###### Art. 23[^70]
 
-###### Art. 23a[^68]
+###### Art. 23a[^71]
 
 ###### Art. 24 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-# Disposizione finale della modifica del 19 settembre 2008[^69]
+# Disposizione finale della modifica del 19 settembre 2008[^72]
 
-# Disposizione finale della modifica del 17 settembre 2010[^70]
+# Disposizione finale della modifica del 17 settembre 2010[^73]
 
-L’investimento dei fondi delle fondazioni di libero passaggio dev’essere adeguato entro il 1° gennaio 2012 alle disposizioni delle modifiche del 19 settembre 2008[^71] e del 17 settembre 2010.
+L’investimento dei fondi delle fondazioni di libero passaggio dev’essere adeguato entro il 1° gennaio 2012 alle disposizioni delle modifiche del 19 settembre 2008[^74] e del 17 settembre 2010.
 
-# Disposizione transitoria della modifica del 10 giugno 2016[^72]
+# Disposizione transitoria della modifica del 10 giugno 2016[^75]
 
 Nell’anno 2017 gli istituti di previdenza e gli istituti che gestiscono conti o polizze di libero passaggio devono adempiere il loro obbligo d’annuncio di cui all’articolo 24*a* LFLP entro il 31 marzo.
 
-# Disposizione transitoria della modifica del 26 agosto 2020[^73]
+# Disposizione transitoria della modifica del 26 agosto 2020[^76]
 
 Per la conversione della parte di rendita in una rendita vitalizia secondo l’articolo 19*h*, il tasso d’interesse tecnico applicabile è del 2 per cento fino al 31 dicembre 2020.
+
+# Disposizione transitoria della modifica del 30 agosto 2023[^77]
+
+Le persone che dovrebbero percepire le proprie prestazioni di vecchiaia secondo l’articolo 16 capoverso 1 nel periodo 2024–2029, in quanto raggiungono o hanno già raggiunto l’età di riferimento e non esercitano più alcuna attività lucrativa, possono differire la riscossione di queste prestazioni fino al 31 dicembre 2029, ma al massimo fino a cinque anni dopo il raggiungimento dell’età di riferimento.
 
 Allegato
 
@@ -347,7 +351,7 @@ Allegato
 
 [Bild] il rapporto tra l’importo della rendita vedovile stabilita dal regolamento e quello della rendita corrente del coniuge debitore.
 
-3. I valori attuali e le aspettative sono calcolati utilizzando le basi tecniche LPP pertinenti al momento determinante per il calcolo. Sono impiegate le tavole generazionali non consolidate applicabili nell’anno civile del calcolo e la media ponderata dei tassi d’interesse tecnici medi figuranti nell’ultimo rapporto sulla situazione finanziaria degli istituti di previdenza pubblicato dalla Commissione di alta vigilanza della previdenza professionale[^74].
+3. I valori attuali e le aspettative sono calcolati utilizzando le basi tecniche LPP pertinenti al momento determinante per il calcolo. Sono impiegate le tavole generazionali non consolidate applicabili nell’anno civile del calcolo e la media ponderata dei tassi d’interesse tecnici medi figuranti nell’ultimo rapporto sulla situazione finanziaria degli istituti di previdenza pubblicato dalla Commissione di alta vigilanza della previdenza professionale[^78].
 
 [^1]: RS 831.42
 [^2]: RS 210
@@ -358,68 +362,72 @@ Allegato
 [^7]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
 [^8]: RS 831.40
 [^9]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^10]: Introdotto dal n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3086).
-[^11]: RS 831.441.1
-[^12]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^13]: RS 831.40
-[^14]: Nuovo testo giusta il n. I 1 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
-[^15]: Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 1999 3604).
-[^16]: Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^17]: RS 831.441.1
-[^18]: RS 831.40
-[^19]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^20]: Introdotto dal n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^21]: Abrogato dall’all. n. 3 dell’O del 27 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4643).
-[^22]: RS 831.40
-[^23]: Ora: art. 19 e 19a
-[^24]: RS 220
-[^25]: Nuovo testo gisuta il n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3086).
-[^26]: RS 831.40
-[^27]: RS 220
-[^28]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
-[^29]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
-[^30]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^31]: Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^32]: RS 831.40
-[^33]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-[^34]: Introdotto dal n. I 1 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
-[^35]: Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3450).
-[^36]: RS 831.40
-[^37]: Introdotto dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^38]: Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-[^39]: RS 831.40
-[^40]: RS 220
-[^41]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
-[^42]: RS 952.0
-[^43]: RS 831.40
-[^44]: RS 831.441.1
-[^45]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
-[^46]: RS 831.441.1
-[^47]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^10]: Nuovo testo giusta l’all. n. 6 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^11]: Introdotto dal n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3086).
+[^12]: RS 831.441.1
+[^13]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^14]: RS 831.40
+[^15]: Nuovo testo giusta il n. I 1 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
+[^16]: Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 1999 3604).
+[^17]: Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^18]: RS 831.441.1
+[^19]: RS 831.40
+[^20]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^21]: Introdotto dal n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^22]: Abrogato dall’all. n. 3 dell’O del 27 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4643).
+[^23]: RS 831.40
+[^24]: Ora: art. 19 e 19a
+[^25]: RS 220
+[^26]: Nuovo testo gisuta il n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3086).
+[^27]: RS 831.40
+[^28]: RS 220
+[^29]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
+[^30]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
+[^31]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^32]: Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^33]: RS 831.40
+[^34]: Nuovo testo giusta l’all. n. 3 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+[^35]: Introdotto dal n. I 1 dell’O del 26 ago. 2020 concernente modifiche nell’ambito della previdenza professionale, in vigore dal 1° ott. 2020 (RU 2020 3755).
+[^36]: Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997 (RU 1996 3450).
+[^37]: Nuovo testo giusta l’all. n. 6 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^38]: Introdotto dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^39]: Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+[^40]: RS 831.40
+[^41]: RS 220
+[^42]: Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
+[^43]: RS 952.0
+[^44]: RS 831.40
+[^45]: RS 831.441.1
+[^46]: Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
+[^47]: RS 831.441.1
 [^48]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^49]: RS 954.1
-[^50]: Introdotta dal n. I dell’O del 19 apr. 1999, in vigore dal 1° mag. 1999 (RU 1999 1773).
-[^51]: Originario art. 19a.
-[^52]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^49]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^50]: RS 954.1
+[^51]: Introdotta dal n. I dell’O del 19 apr. 1999, in vigore dal 1° mag. 1999 (RU 1999 1773).
+[^52]: Originario art. 19a.
 [^53]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^54]: Introdotto dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^55]: Introdotta dall’all. n. 2 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
-[^56]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^57]: RS 831.40
-[^58]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^59]: RS 831.432.1
-[^60]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^61]: Introdotta dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
-[^62]: Il programma di conversione elettronico è disponibile a partire dal 1° gennaio 2017 all’indirizzo www.ufas.admin.ch/olp19h-conversione.
-[^63]: RS 831.40
-[^64]: Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^65]: [RU 1986 2008]
-[^66]: Le mod. possono essere consultate alla RU 1994 2399.
+[^54]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^55]: Introdotto dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^56]: Introdotta dall’all. n. 2 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
+[^57]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^58]: Nuovo testo giusta l’all. n. 6 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^59]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^60]: RS 831.432.1
+[^61]: Nuovo testo giusta l’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^62]: Introdotta dall’all. n. 1 dell’O del 10 giu. 2016, in vigore dal 1° gen. 2017 (RU 2016 2347).
+[^63]: Nuovo testo giusta l’all. n. 6 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^64]: Il programma di conversione elettronico è disponibile a partire dal 1° gennaio 2017 all’indirizzo www.ufas.admin.ch/olp19h-conversione.
+[^65]: Nuovo testo giusta l’all. n. 6 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^66]: RS 831.40
 [^67]: Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^68]: Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773). Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^69]: RU 2008 4651. Abrogata dal n. I dell’O del 17 set. 2010, con effetto dal 1° gen. 2011 (RU 2010 4431).
-[^70]: RU 2010 4431
-[^71]: RU 2008 4651
-[^72]: RU 2016 2347
-[^73]: RU 2020 3755
-[^74]: Consultabile (in tedesco e in francese) all’indirizzo seguente: www.oak-bv.admin.ch> Temi > Rilevamento situazione finanziaria.
+[^68]: [RU 1986 2008]
+[^69]: Le mod. possono essere consultate alla RU 1994 2399.
+[^70]: Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^71]: Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773). Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^72]: RU 2008 4651. Abrogata dal n. I dell’O del 17 set. 2010, con effetto dal 1° gen. 2011 (RU 2010 4431).
+[^73]: RU 2010 4431
+[^74]: RU 2008 4651
+[^75]: RU 2016 2347
+[^76]: RU 2020 3755
+[^77]: RU 2023 506
+[^78]: Consultabile (in tedesco e in francese) all’indirizzo seguente: www.oak-bv.admin.ch> Temi > Rilevamento situazione finanziaria.
