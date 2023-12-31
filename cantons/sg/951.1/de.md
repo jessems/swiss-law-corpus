@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/3515/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/3574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRP)
 
-vom 16.05.1965 (Stand 01.07.2023)
+vom 16.05.1965 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -633,7 +633,7 @@ als Gesetz:[^2]
 
 ###### Art. 59<sup>bis</sup>\* b) gegen Verwaltungsbehörden
 
-<sup>1</sup> Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Bildungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen, der Organe der Ost – Ostschweizer Fachhochschule, des Verwaltungsrates der Gebäudeversicherung, des Kooperationsgremiums der E‑Government St.Gallen (eGovSG) und des Gesundheitsrates sowie der obersten Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften.\*
+<sup>1</sup> Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Bildungsrates, des Universitätsrates und der Rekurskommission der Universität St.Gallen, des Rates der Pädagogischen Hochschule St.Gallen, der Organe der Ost – Ostschweizer Fachhochschule, des Verwaltungsrates der Gebäudeversicherung, des Kooperationsgremiums der E‑Government St.Gallen (eGovSG) und des Gesundheitsrates sowie der obersten Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften.\*
 
 <sup>2</sup> Die Beschwerde ist unzulässig:
 
@@ -1254,6 +1254,7 @@ nGS 3, 477
 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-003 | 20.11.2018 | 01.01.2019 |
 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-069 | 17.11.2019 | 01.01.2020 |
+| Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2023-063 | 14.11.2023 | 01.01.2024 |
 | Art. 59<sup>bis</sup>, Abs. 2, a), 3. | aufgehoben | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 59<sup>bis</sup>, Abs. 2, a), 3<sup>bis</sup>. | aufgehoben | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 59<sup>bis</sup>, Abs. 2, a), 4. | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
@@ -1558,6 +1559,7 @@ nGS 3, 477
 | 14.06.2022 | 01.07.2023 | Art. 41<sup>quater</sup>, Abs. 1, a) | geändert | 2023-037 |
 | 14.06.2022 | 01.07.2023 | Art. 41<sup>quater</sup>, Abs. 1, a), 3. | aufgehoben | 2023-037 |
 | 14.06.2022 | 01.07.2023 | Art. 41<sup>quater</sup>, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-037 |
+| 14.11.2023 | 01.01.2024 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2023-063 |
 
 [^1]: ABl 1963, 429.
 [^2]: Abgekürzt VRP. nGS 3, 477; nGS 9, 141; nGS 16–35; nGS 19–117; nGS 22–51; nGS 29–43; nGS 32–63; nGS 39–64; nGS 42–56. Vom Grossen Rat erlassen am 3. Februar 1965; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 16. Mai 1965; vom Bundesrat genehmigt am 18. Januar 1966; in Vollzug ab 1. Juli 1966.
