@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.1"
 title: "Gesetz über die Akten der gerichtlichen Polizei"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.1/versions/2645/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.1/versions/3231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19245"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Akten der gerichtlichen Polizei
 
 (GAgPol)
 
-vom 28.06.1984 (Stand 01.01.2018)
+vom 28.06.1984 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -26,6 +26,10 @@ eingesehen die Botschaft des Staatsrates,
 beschliesst:
 
 # 1 Allgemeine Bestimmungen
+
+###### Art. 1a \* Vorbehalt
+
+<sup>1</sup> Die Bearbeitung von Personendaten durch die Polizei zum Zweck der Verhütung, Aufklärung oder Verfolgung von Straftaten oder der Strafvollstreckung, einschliesslich des Schutzes vor und der Abwehr von Gefahren für die öffentliche Sicherheit und die Verhütung solcher Bedrohungen im Rahmen des Schengen-Besitzstands oder in Anwendung von mit der Europäischen Union oder den Schengen-Staaten abgeschlossenen Abkommen, die sich bezüglich Datenschutz auf die Richtlinie (EU) 2016/680 beziehen, richtet sich nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA).
 
 ###### Art. 1 Begriffe
 
@@ -323,12 +327,14 @@ CSW RO/AGS 1984 f 23, 205 | d 23, 217
 | 18.12.2015 | 01.01.2017 | Art. 10 Abs. 2, j) | eingefügt | BO/Abl. 4/2016, 39/2016 |
 | 12.05.2016 | 01.01.2018 | Art. 10 Abs. 2, a) | geändert | BO/Abl. 24/2016, 40/2017 |
 | 12.05.2016 | 01.01.2018 | Art. 10 Abs. 2, e) | aufgehoben | BO/Abl. 24/2016, 40/2017 |
+| 16.03.2023 | 01.01.2024 | Art. 1a | eingefügt | RO/AGS 2023-089 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 28.06.1984 | 01.07.1987 | Erstfassung | RO/AGS 1984 f 23, 205 \| d 23, 217 |
+| Art. 1a | 16.03.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-089 |
 | Art. 3a | 27.06.2000 | 01.01.2001 | eingefügt | BO/Abl. 28/2000, 51/2000 |
 | Art. 3a Abs. 1, a) | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
 | Art. 3a Abs. 2 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |

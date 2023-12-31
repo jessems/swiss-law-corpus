@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.1"
 title: "Gesetz über die Akten der gerichtlichen Polizei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.1/versions/2645/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.1/versions/3231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19245"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>concernant les dossiers de police judiciaire
 
 (LDPolJ)
 
-du 28.06.1984 (état 01.01.2018)
+du 28.06.1984 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -26,6 +26,10 @@ vu le message du Conseil d'Etat,
 décrète:
 
 # 1 Dispositions générales
+
+###### Art. 1a \* Réserve
+
+<sup>1</sup> Le traitement des données personnelles effectué par la police à des fins de prévention, d’élucidation et de poursuite d’infractions ou d’exécution de sanctions pénales, y compris à des fins de protection contre les menaces pour la sécurité publique et de prévention de telles menaces, dans le cadre de l’acquis de Schengen ou de l’application d’accords internationaux conclus avec l’Union européenne ou avec des Etats Schengen et qui renvoient à la directive (UE) 2016/680 pour ce qui est de la protection des données, est régi par la loi sur l’information du public, la protection des données et l’archivage (LIPDA).
 
 ###### Art. 1 Définitions
 
@@ -323,12 +327,14 @@ RCV RO/AGS 1984 f 23, 205 | d 23, 217
 | 18.12.2015 | 01.01.2017 | Art. 10 al. 2, j) | introduit | BO/Abl. 4/2016, 39/2016 |
 | 12.05.2016 | 01.01.2018 | Art. 10 al. 2, a) | modifié | BO/Abl. 24/2016, 40/2017 |
 | 12.05.2016 | 01.01.2018 | Art. 10 al. 2, e) | abrogé | BO/Abl. 24/2016, 40/2017 |
+| 16.03.2023 | 01.01.2024 | Art. 1a | introduit | RO/AGS 2023-089 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 28.06.1984 | 01.07.1987 | première version | RO/AGS 1984 f 23, 205 \| d 23, 217 |
+| Art. 1a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
 | Art. 3a | 27.06.2000 | 01.01.2001 | introduit | BO/Abl. 28/2000, 51/2000 |
 | Art. 3a al. 1, a) | 11.02.2009 | 01.01.2011 | abrogé | BO/Abl. 13/2009, 26/2010 |
 | Art. 3a al. 2 | 11.02.2009 | 01.01.2011 | abrogé | BO/Abl. 13/2009, 26/2010 |
