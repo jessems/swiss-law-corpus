@@ -1,39 +1,37 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d’insaisissabilité pour l’année 2023"
+title: "Normes d’insaisissabilité pour l’année 2024"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224697/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2023 (NI-2023)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2024 (NI-2024)
 
 Source SILGENEVE PUBLIC
 
 Refonte
 
 Normes d’insaisissabilité pour
-l’année 2023
-(NI-2023)
+l’année 2024
+(NI-2024)
 
 E 3 60.04
 
-du 16 novembre 2022
-(Entrée en vigueur : 1er janvier 2023)
+du 20 novembre 2023
+(Entrée en vigueur : 1er janvier 2024)
 
 La Chambre de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
+vu les articles 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, et 7,
+alinéa 3, lettre b, de la loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite, du 29 janvier
+2010;
 vu les « Lignes directrices pour le calcul du minimum d’existence en matière de poursuite (minimum vital) selon
 l’article 93 LP » établies le 1er juillet 2009 par la Conférence des préposés aux poursuites et faillites de Suisse,
-calculées sur l'indice fédéral (indice total) des prix à la consommation (base : décembre 2005 = 100 points) de
-fin décembre 2008 avec un indice de 103.4 points, compensant le renchérissement jusqu'à l'indice de 110
-points et ne prévoyant une nouvelle adaptation des montants que si cet indice dépasse 115 points ou s'établit
-en-dessous de 95 points (BlSchK 2009 p. 192 et ss);
-vu l’article 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889,
 arrête :
-Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2023 sont les suivantes :
+Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2024 sont les suivantes :
 
 I.
 
@@ -82,11 +80,11 @@ Le loyer effectif pour le logement ou une chambre sans les charges pour l’écl
 le gaz pour la cuisine. Si le débiteur est propriétaire d'un immeuble qu'il occupe, les charges immobilières
 doivent être ajoutées au montant de base à la place du loyer. Celles-ci sont composées des intérêts
 hypothécaires (sans l'amortissement), des taxes de droit public et des coûts (moyens) d'entretien.
-Source SILGENEVE PUBLIC, 1
-
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2023 (NI-2023)
 Un loyer disproportionné par rapport à la situation économique et personnelle du débiteur doit être ramené à
 un niveau normal selon l'usage local après expiration du prochain délai de résiliation du contrat de bail; il faudra
+Source SILGENEVE PUBLIC, 1
+
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2024 (NI-2024)
 procéder de manière semblable pour un débiteur propriétaire d'un immeuble qui se trouve confronté à des
 charges d'intérêts hypothécaires disproportionnées (ATF 129 III 526 et ss avec références).
 Dans le cas d'une colocation (y compris enfants majeurs ayant leurs propres revenus professionnels), il convient
@@ -108,13 +106,13 @@ Les primes à payer pour des assurances non obligatoires ne peuvent pas être pr
 4. Dépenses indispensables à l’exercice d’une profession (dans la mesure où l'employeur ne les prend pas
 à sa charge) :
 a) besoins alimentaires accrus en cas de travaux physiques, en équipes et/ou de nuit :
-5,50 francs par journée de travail;
+6 francs par journée de travail;
 b) dépenses pour les repas pris hors du domicile
 sur présentation de justificatifs de dépenses supplémentaires pour les repas pris hors du domicile :
-9 francs à 11 francs par repas principal;
+jusqu’à 13 francs par repas principal;
 c) dépenses supérieures à la moyenne pour l'entretien des vêtements ou de blanchissage, par exemple
 pour le personnel de service, les voyageurs de commerce, etc. :
-jusqu'à 50 francs par mois;
+jusqu'à 55 francs par mois;
 d) déplacements du domicile au lieu de travail
 en cas d’utilisation des transports publics :
 le coût effectif;
@@ -139,17 +137,16 @@ Les dépenses particulières pour la formation des enfants (transports publics, 
 les enfants majeurs sans revenu jusqu'à la fin de la première formation scolaire ou du premier apprentissage,
 jusqu'à la maturité ou diplôme de formation.
 7. Paiements par acomptes ou loyer / leasing pour les objets de stricte nécessité
-
-Source SILGENEVE PUBLIC, 2
-
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2023 (NI-2023)
 Selon le contrat de vente, ils doivent être pris en considération aussi longtemps que le débiteur est tenu
 contractuellement de payer des acomptes et justifie des paiements. A une condition : le vendeur doit s’être
 réservé la propriété de l’objet et ladite réserve doit être inscrite au registre des pactes de réserves de propriété.
+Source SILGENEVE PUBLIC, 2
+
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2024 (NI-2024)
 La même règle est aussi applicable aux objets de stricte nécessité pour lesquels il existe un contrat de
 location / de leasing (ATF 82 III 26 et ss).
 8. Animaux domestiques
-Les frais d'entretien à hauteur d'un montant maximal de 50 francs par mois.
+Les frais d'entretien à hauteur d'un montant maximal de 60 francs par mois.
 9. Dépenses diverses
 Si, au moment de la saisie, le débiteur doit faire face de manière imminente à des dépenses supplémentaires
 tels que frais médicaux, médicaments, franchise, naissance et soins apportés à des membres de sa famille,
@@ -208,23 +205,24 @@ tienne pour justifiées sur la base du cas particulier qui lui est soumis après
 VII.
 
 Saisie des gains
-Source SILGENEVE PUBLIC, 3
-
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2023 (NI-2023)
 
 La saisie de gains (revenu de l’activité indépendante, pourboires dans la restauration, etc.) : les présentes
 normes sont aussi applicables par analogie.
-Genève, le 16 novembre 2022
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2024 (NI-2024)
+
+Genève, le 20 novembre 2023
 Chambre de surveillance des
 Offices des poursuites et des faillites
-La présidente : Verena PEDRAZZINI RIZZI
+Le président : Patrick CHENAUX
 
 RSG
 
 Intitulé
 
 E 3 60.04 Normes d'insaisissabilité pour
-l'année 2023
+l'année 2024
 Modification : néant
 
 Date
@@ -233,8 +231,8 @@ d'adoption
 Entrée en
 vigueur
 
-16.11.2022
+20.11.2023
 
-01.01.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 4
