@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/1339/show_as_json"
+version: "2024-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/1516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (Steuerverordnung)
 
-vom 08.08.2000 (Stand 01.01.2021)
+vom 08.08.2000 (Stand 01.01.2024)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -71,11 +71,7 @@ verordnet:
 
 <sup>3</sup> Die Kantonale Steuerverwaltung erlässt ein Merkblatt, wie der massgebliche Mietwert erhoben wird, wenn keine amtliche Schätzung vorliegt. Der Mietwert von Betriebsleiterwohnungen landwirtschaftlicher Betriebe bestimmt sich nach der eidgenössischen Pachtzinsverordnung. \*
 
-###### Art. 11a \* Einkünfte aus beruflicher Vorsorge (Art. 25 Abs. 2 StG)
-
-<sup>1</sup> Sind die für die direkte Bundessteuer verlangten Voraussetzungen erfüllt, gelten gleichartige Kapitalabfindungen des Arbeitgebers bei definitiver Aufgabe der Erwerbstätigkeit als Einkünfte aus beruflicher Vorsorge.
-
-###### Art. 12–14 \* … \*
+###### Art. 11a–14 \* … \*
 
 ###### Art. 15 Fahrtkosten (Art. 29 Abs. 1 lit. a StG)
 
@@ -464,11 +460,25 @@ verordnet:
 
 ### (1.6.2.) B. Allgemeine Verfahrensgrundsätze
 
+###### Art. 56a \* eSteuern (Art. 160a StG)
+
+<sup>1</sup> Das Verfahren kann elektronisch geführt werden, soweit das gemeinsame Behördenportal von Kanton und Gemeinden entsprechende eServices zur Verfügung stellt.
+
+<sup>2</sup> Die Nutzung der eServices setzt eine durch den Authentifizierungsdienst der Schweizer Behörden AGOV geprüfte elektronische Identität voraus.
+
+<sup>3</sup> Die zuständige Steuerverwaltungsbehörde bestimmt die notwendigen Identitätsdaten und die notwendige Authentifizierungsstufe für die Nutzung der eServices.
+
+<sup>4</sup> Eine elektronische Eingabe gilt als eingereicht, wenn der entsprechende eService die Übermittlung bestätigt hat.
+
+<sup>5</sup> Soweit keine besonderen Bestimmungen bestehen, sind die allgemeinen Bestimmungen über den elektronischen Geschäftsverkehr anwendbar.
+
 ###### Art. 57 \* …
 
-###### Art. 57a \* Auskünfte aus Steuerakten (Art. 153 Abs. 3 StG)
+###### Art. 57a \* Steuerauskünfte (Art. 153 StG) \*
 
 <sup>1</sup> Das Departement kann für bestimmte Auskünfte generelle Ermächtigungen erteilen.
+
+<sup>2</sup> Die Kantonale Steuerverwaltung stellt den Gemeinden zwei Mal jährlich die sie betreffenden Debitorenlisten zu. Der Gemeinderat regelt die Zugriffsberechtigung auf die Debitorenlisten. \*
 
 ###### Art. 58 Meldepflichten (Art. 154 StG)
 
@@ -819,6 +829,10 @@ Lf. Nr. / Abl. 1125
 | 01.12.2020 | 01.01.2021 | Art. 49 Abs. 2 | geändert | 1412 / 04.12.2020 |
 | 01.12.2020 | 01.01.2021 | Art. 49 Abs. 3 | aufgehoben | 1412 / 04.12.2020 |
 | 01.12.2020 | 01.01.2021 | Art. 50a | eingefügt | 1412 / 04.12.2020 |
+| 19.12.2023 | 01.01.2024 | Art. 11a | aufgehoben | 1497 / 22.12.2023 |
+| 19.12.2023 | 01.01.2024 | Art. 56a | eingefügt | 1497 / 22.12.2023 |
+| 19.12.2023 | 01.01.2024 | Art. 57a | Titel geändert | 1497 / 22.12.2023 |
+| 19.12.2023 | 01.01.2024 | Art. 57a Abs. 2 | eingefügt | 1497 / 22.12.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -839,6 +853,7 @@ Lf. Nr. / Abl. 1125
 | Art. 11 Abs. 3 | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 11 Abs. 3 | 11.02.2020 | 01.01.2020 | geändert | 1392 / 2020, S. 180 |
 | Art. 11a | 08.12.2009 | 01.01.2010 | eingefügt | 1124 / 2009, S. 1638 |
+| Art. 11a | 19.12.2023 | 01.01.2024 | aufgehoben | 1497 / 22.12.2023 |
 | Art. 12 | 15.12.2015 | 01.01.2016 | aufgehoben | 1298 / 2015, S. 1475 |
 | Art. 13 | 11.02.2020 | 01.01.2020 | aufgehoben | 1392 / 2020, S. 180 |
 | Art. 14 | 04.12.2012 | 01.01.2013 | Titel geändert | 1244 / 2012, S. 1468 |
@@ -973,8 +988,11 @@ Lf. Nr. / Abl. 1125
 | Art. 55 Abs. 1 | 11.02.2020 | 01.01.2020 | geändert | 1392 / 2020, S. 180 |
 | Art. 56 Abs. 1 | 19.02.2019 | 01.01.2019 | aufgehoben | 1375 / 2019, S. 228 |
 | Art. 56 Abs. 2 | 08.12.2009 | 01.01.2010 | eingefügt | 1124 / 2009, S. 1638 |
+| Art. 56a | 19.12.2023 | 01.01.2024 | eingefügt | 1497 / 22.12.2023 |
 | Art. 57 | 08.12.2009 | 01.01.2010 | aufgehoben | 1124 / 2009, S. 1638 |
 | Art. 57a | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
+| Art. 57a | 19.12.2023 | 01.01.2024 | Titel geändert | 1497 / 22.12.2023 |
+| Art. 57a Abs. 2 | 19.12.2023 | 01.01.2024 | eingefügt | 1497 / 22.12.2023 |
 | Art. 58 Abs. 2, d) | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 59a | 20.12.2016 | 01.01.2017 | eingefügt | 1331 / 2016, S. 1719 |
 | Art. 60 | 19.02.2019 | 01.01.2019 | aufgehoben | 1375 / 2019, S. 228 |
