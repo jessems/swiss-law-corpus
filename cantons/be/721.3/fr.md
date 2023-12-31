@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.3"
 title: "Verordnung über die Begriffe und Messweisen im Bauwesen"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/132998/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/263536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23693"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Ordonnance
 sur les notions et les méthodes de mesure dans le domaine de la
 construction (ONMC)
-du 25.05.2011 (état au 01.07.2019)
+du 25.05.2011 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 1 et 2 de l’Accord intercantonal du 22 septembre 2005 harmonisant la terminologie dans le domaine des constructions (AIHC) 1) et l’article 144,
-alinéa 2, lettre g de la loi du 9 juin 1985 sur les constructions (LC) 2),
+vu les articles 1 et 2 de l’Accord intercantonal du 22 septembre 2005 harmonisant la terminologie dans le domaine des constructions (AIHC)1) et l’article 144,
+alinéa 2, lettre g de la loi du 9 juin 1985 sur les constructions (LC)2),
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 
@@ -39,8 +39,7 @@ Si le terrain est creusé en vue d’un projet de construction, il sert de terra
 référence.
 
 1.2 Constructions (figures 1.1 à 1.4 de l’annexe)
-Art. 2
-Bâtiments
+Art. 2 Bâtiments
 1
 Les bâtiments sont des constructions immobilières pourvues d’une toiture fixe
 et généralement fermée abritant des personnes, des animaux ou des choses.
@@ -57,30 +56,25 @@ RSB 721.0
 
 2
 
-Art. 3
-Petite construction
+Art. 3 Petite construction
 1
 Une petite construction est une construction non accolée à un bâtiment, qui
 ne dépasse pas les dimensions admises et qui ne comprend que des surfaces
 utiles secondaires.
-Art. 4
-Annexe
+Art. 4 Annexe
 1
 Une annexe est une construction accolée à un bâtiment, qui ne dépasse pas
 les dimensions admises et qui ne comprend que des surfaces utiles secondaires.
-Art. 5
-Construction souterraine
+Art. 5 Construction souterraine
 1
 Une construction souterraine est une construction qui, à l’exception de l’accès
 et des garde-corps, se trouve entièrement au-dessous du terrain de référence.
-Art. 6
-Construction partiellement souterraine
+Art. 6 Construction partiellement souterraine
 1
 Une construction partiellement souterraine est une construction qui ne dépasse pas la hauteur admise au-dessus du terrain de référence.
 
 1.3 Eléments de bâtiments (figures 2.1 à 2.5 de l’annexe)
-Art. 7
-Plan des façades
+Art. 7 Plan des façades
 1
 Le plan des façades est la surface enveloppant le bâtiment, définie par les
 lignes verticales comprises entre les angles extérieurs du corps de bâtiment.
@@ -89,18 +83,15 @@ Les plans des façades sont situés au-dessus du terrain de référence.
 
 Les saillies et retraits négligeables ne sont pas pris en considération.
 
-Art. 8
-Pied de façade
+Art. 8 Pied de façade
 1
 Le pied de façade correspond à l’intersection entre le plan de la façade et le
 terrain de référence.
-Art. 9
-Projection du pied de façade
+Art. 9 Projection du pied de façade
 1
 Le pied de façade projeté correspond à la projection du pied de façade sur le
 plan cadastral.
-Art. 10
-Saillies
+Art. 10 Saillies
 1
 Les saillies sont les parties saillantes du plan de façade, à l’exception des
 avant-toits, dont les proportions par rapport à la façade considérée ou la profondeur et la largeur ne dépassent pas les dimensions admises.
@@ -109,41 +100,34 @@ avant-toits, dont les proportions par rapport à la façade considérée ou la p
 
 721.3
 
-Art. 11
-Retraits
+Art. 11 Retraits
 1
 Les retraits sont les parties en retrait par rapport au plan de façade.
 
 1.4 Longueur et largeur (figures 3.1 et 3.2 de l’annexe)
-Art. 12
-Longueur du bâtiment
+Art. 12 Longueur du bâtiment
 1
 La longueur du bâtiment correspond au côté le plus long du plus petit rectangle dans lequel s’inscrit la projection du pied de façade.
-Art. 13
-Largeur du bâtiment
+Art. 13 Largeur du bâtiment
 1
 La largeur du bâtiment correspond au côté le plus court du plus petit rectangle dans lequel s’inscrit la projection du pied de façade.
 
 1.5 Hauteurs (figures 4.1.a à 4.4 de l’annexe)
-Art. 14
-Hauteur totale
+Art. 14 Hauteur totale
 1
 La hauteur totale correspond à la plus grande hauteur entre le point le plus
 haut de la charpente du toit, mesurée à l’aplomb du terrain de référence.
-Art. 15
-Hauteur de façade
+Art. 15 Hauteur de façade
 1
 La hauteur de façade correspond à la plus grande hauteur entre l’intersection
 du plan de la façade et le plan supérieur de la charpente du toit mesurée à
 l’aplomb du pied de façade correspondant.
-Art. 16
-Hauteur du mur de combles
+Art. 16 Hauteur du mur de combles
 1
 La hauteur du mur de combles correspond à la mesure entre le niveau du sol
 brut des combles et l’intersection du plan de façade et du plan supérieur de la
 charpente du toit.
-Art. 17
-Vide d’étage et hauteur d’étage
+Art. 17 Vide d’étage et hauteur d’étage
 1
 Le vide d’étage correspond à la différence de hauteur entre l’arête supérieure
 du plancher fini et l’arête inférieure du plafond fini, ou entre l’arête supérieure
@@ -158,47 +142,39 @@ l’arête supérieure du sol fini de l’étage suivant.
 4
 
 1.6 Niveaux (figures 5.1 à 5.4 de l’annexe)
-Art. 18
-Etages
+Art. 18 Etages
 1
 Les étages correspondent à tous les niveaux d’un bâtiment à l’exception du
 sous-sol, des combles et de l’attique.
 2
 
 Le nombre d’étages est compté indépendamment pour chaque corps de bâtiment.
-Art. 19
-Sous-sol
+Art. 19 Sous-sol
 1
 Le sous-sol correspond au niveau dont le plancher fini de l’étage supérieur ne
 dépasse pas en moyenne la hauteur admise par rapport au pied de façade.
-Art. 20
-Combles
+Art. 20 Combles
 1
 Les combles correspondent au niveau dont la hauteur du mur de combles admise n’est pas dépassée.
-Art. 21
-Attique
+Art. 21 Attique
 1
 L’attique correspond au niveau dont une façade au moins est en retrait de la
 distance admise par rapport au niveau inférieur.
 
 1.7 Distances (figures 6.1 à 6.4 de l’annexe)
-Art. 22
-Distance à la limite
+Art. 22 Distance à la limite
 1
 La distance à la limite correspond à la distance entre la projection du pied de
 façade et la limite de la parcelle.
-Art. 23
-Distance entre bâtiments
+Art. 23 Distance entre bâtiments
 1
 La distance entre bâtiments correspond à la distance entre les projections
 des pieds de façade de deux bâtiments.
-Art. 24
-Alignement
+Art. 24 Alignement
 1
 L’alignement correspond à la limite d’implantation des constructions, dictée
 notamment par des motifs d’urbanisme ou réservant l’espace à des installations existantes ou projetées.
-Art. 25
-Périmètre d’évolution
+Art. 25 Périmètre d’évolution
 1
 Le périmètre d’évolution correspond à la surface constructible délimitée dans
 le cadre d’un plan d’affectation et qui peut s’écarter des règles de distances.
@@ -215,8 +191,7 @@ hauteur de façade du bâtiment; l’ouvrage de maçonnerie brute initial reste 
 bâtiment ainsi que pour le calcul des mesures d’utilisation du sol.
 
 1.9 Mesures d’utilisation du sol (figures 7.1 à 7.4 de l’annexe)
-Art. 27
-Surface de terrain déterminante
+Art. 27 Surface de terrain déterminante
 1
 La surface de terrain déterminante (STd) correspond aux terrains ou aux parties de terrains compris dans la zone à bâtir en question.
 2
@@ -227,8 +202,7 @@ La surface des accès au bâtiment est prise en compte.
 
 Ne sont pas comptées les surfaces de l’équipement général et de détail.
 
-Art. 28
-Indice brut d’utilisation du sol
+Art. 28 Indice brut d’utilisation du sol
 1
 L’indice brut d’utilisation du sol (IBUS) correspond au rapport entre la somme
 des surfaces de plancher (SP) et la surface de terrain déterminante (STd).
@@ -250,11 +224,9 @@ surfaces d’installations (SI).
 3
 Ne sont pas prises en compte les surfaces dont le vide d’étage est inférieur à
 1,5 mètre.
-Art. 29
-Indice de masse
+Art. 29 Indice de masse
 1
-L’indice de masse (IM) est le rapport entre le volume bâti au-dessus du terrain
-de référence (VBr) et la surface de terrain déterminante (STd).
+L’indice de masse (IM) est le rapport entre le volume bâti au-dessus du terrain de référence (VBr) et la surface de terrain déterminante (STd).
 2
 
 Le volume bâti correspond au volume déterminé par les limites extérieures
@@ -267,8 +239,7 @@ Les parties du bâtiment ouvertes sur plus de la moitié du volume sont imputabl
 
 6
 
-Art. 30
-Indice d’occupation du sol
+Art. 30 Indice d’occupation du sol
 1
 L’indice d’occupation du sol (IoS) est le rapport entre la surface déterminante
 d’une construction (SdC) et la surface de terrain déterminante (STd).
@@ -276,16 +247,14 @@ d’une construction (SdC) et la surface de terrain déterminante (STd).
 
 Par surface déterminante d’une construction, il est entendu la surface située à
 l’intérieur de la projection du pied de façade.
-Art. 31
-Indice de surface verte
+Art. 31 Indice de surface verte
 1
 L’indice de surface verte (Sver) est le rapport entre la surface verte déterminante et la surface de terrain déterminante (STd).
 2
 
 La surface verte comprend les surfaces naturelles et/ou végétalisées qui sont
 perméables et ne servent ni au dépôt ni au stationnement.
-Art. 32
-Transfert de l’affectation
+Art. 32 Transfert de l’affectation
 1
 Les propriétaires fonciers concernés peuvent convenir par contrat constitutif
 de servitude que l’affectation d’un bien-fonds qui n’a pas encore été mise à
@@ -304,10 +273,8 @@ au registre foncier avant le début des travaux.
 La commune doit consigner le transfert de l’affectation au cadastre d’utilisation au sens de l’article 33 ou dans un registre particulier des transferts d’affectation.
 5
 
-Le transfert de l’affectation au sens de l’alinéa 1 ne nécessite l’octroi d’aucune
-dérogation.
-Art. 33
-Cadastre d’utilisation
+Le transfert de l’affectation au sens de l’alinéa 1 ne nécessite l’octroi d’aucune dérogation.
+Art. 33 Cadastre d’utilisation
 1
 Le cadastre d’utilisation est la liste des affectations mises à profit et des transferts d’affectation dans la zone à bâtir.
 2
@@ -324,20 +291,19 @@ Il est public et doit pouvoir être consulté par tous les intéressés.
 721.3
 
 2 Dispositions transitoires et dispositions finales
-Art. 34
-Délai transitoire pour les communes
+Art. 34 Délai transitoire pour les communes
 1
 Les communes adaptent leur réglementation fondamentale en matière de
 construction aux dispositions de la présente ordonnance jusqu’au 31 décembre
-2023. *
+2028. *
 2
 
 Les articles 93 à 98, alinéa 1 de l’ordonnance du 6 mars 1985 sur les
-constructions (OC)1) s’appliquent jusqu’à l’adaptation de la réglementation fondamentale conformément à l’alinéa 1. L’alinéa 3 est réservé. *
+constructions (OC)3) s’appliquent jusqu’à l’adaptation de la réglementation fondamentale conformément à l’alinéa 1. L’alinéa 3 est réservé. *
 3
 
-A partir du 1er janvier 2024, les dispositions de la présente ordonnance s’appliquent aux communes qui n’ont pas adapté leur réglementation fondamentale
-dans le délai prévu à l’alinéa 1. *
+À partir du 1er janvier 2029, les dispositions de la présente ordonnance s’appliquent aux communes qui n’ont pas arrêté l'adaptation de leur réglementation
+fondamentale dans le délai prévu à l’alinéa 1. *
 4
 
 L’article 26 s’applique à toutes les communes dès l’entrée en vigueur de la
@@ -347,20 +313,18 @@ présente ordonnance. *
 Les plans de quartier qui ont déjà été adoptés lors de l’entrée en vigueur de la
 présente ordonnance, et les modifications ultérieures, ne sont pas concernés
 par l’adaptation obligatoire.
-Art. 35
-Modification d’un acte législatif
+Art. 35 Modification d’un acte législatif
 1
-L’ordonnance du 6 mars 1985 sur les constructions (OC) 2) est modifiée
+L’ordonnance du 6 mars 1985 sur les constructions (OC)4) est modifiée
 comme suit:
-Art. 36
-Entrée en vigueur
+Art. 36 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er août 2011.
 
 Berne, le 25 mai 2011
 
-1)
-2)
+3)
+4)
 
 RSB 721.1
 RSB 721.1
@@ -381,6 +345,8 @@ Décision
 08.02.2017
 08.05.2019
 08.05.2019
+16.08.2023
+16.08.2023
 
 Entrée en vigueur
 01.08.2011
@@ -389,6 +355,8 @@ Entrée en vigueur
 01.04.2017
 01.07.2019
 01.07.2019
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -402,11 +370,15 @@ Art. 34 al. 4
 Annexe 1
 Art. 34 al. 1
 Art. 34 al. 3
+Art. 34 al. 1
+Art. 34 al. 3
 
 première version
 modifié
 introduit
 Contenu modifié
+modifié
+modifié
 modifié
 modifié
 
@@ -416,6 +388,8 @@ modifié
 17-006
 19-031
 19-031
+23-046
+23-046
 
 9
 
@@ -428,23 +402,29 @@ Décision
 
 Texte législatif
 Art. 34 al. 1
+Art. 34 al. 1
 Art. 34 al. 2
+Art. 34 al. 3
 Art. 34 al. 3
 Art. 34 al. 4
 Annexe 1
 
 25.05.2011
 08.05.2019
+16.08.2023
 26.10.2011
 08.05.2019
+16.08.2023
 26.10.2011
 08.02.2017
 
 Entrée en vigueur
 01.08.2011
 01.07.2019
+01.01.2024
 01.01.2012
 01.07.2019
+01.01.2024
 01.01.2012
 01.04.2017
 
@@ -456,13 +436,17 @@ première version
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 Contenu modifié
 
 11-55
 19-031
+23-046
 11-126
 19-031
+23-046
 11-126
 17-006
 
