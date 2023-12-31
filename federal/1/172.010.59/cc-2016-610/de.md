@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Verordnung vom 19. Oktober 2016 über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV)"
 short: "IAMV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-610-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-610-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bu
 
 (IAMV)
 
-vom 19. Oktober 2016 (Stand am 1. September 2023)
+vom 19. Oktober 2016 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997[^1] (RVOG), <br>auf Artikel 27 Absätze 5 und 6 des Bundespersonalgesetzes vom 24. März 2000[^2] <br>und auf die Artikel 2*a* Absatz 2 und 186 Absätze 1 und 2 des Bundesgesetzes vom 3. Oktober 2008[^3] über militärische und andere Informationssysteme im VBS (MIG),[^4]
+gestützt auf Artikel 26 und 84 Absatz 1 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^1] (ISG), <br>auf das Bundesgesetz vom 17. März 2023[^2] über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG), <br>auf das Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997[^3] (RVOG), <br>auf Artikel 27 Absätze 5 und 6 des Bundespersonalgesetzes vom 24. März 2000[^4] <br>und auf Artikel 186 des Bundesgesetzes vom 3. Oktober 2008[^5] über militärische und andere Informationssysteme im VBS,[^6]
 
 verordnet:
 
@@ -28,20 +28,18 @@ verordnet:
 
 ###### Art. 1 Gegenstand
 
-Diese Verordnung regelt für die Identitätsverwaltungs-Systeme (IAM[^5]-Systeme), die Verzeichnisdienste und den zentralen Identitätsspeicher des Bundes die Zuständigkeiten, die Bearbeitung und Bekanntgabe von Personendaten und die Anforderungen an die Informationssicherheit.
+Diese Verordnung regelt für die Identitätsverwaltungs-Systeme (IAM[^7]-Systeme), die Verzeichnisdienste und den zentralen Identitätsspeicher des Bundes die Zuständigkeiten, die Bearbeitung und Bekanntgabe von Personendaten und die Anforderungen an die Informationssicherheit.
 
-###### Art. 2 Geltungsbereich
+###### Art. 2[^8] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für die Verwaltungseinheiten der zentralen Bundesverwaltung nach Artikel 7 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^6] (RVOV).
+<sup>1</sup>
 
-<sup>2</sup>
+Die Artikel 24 und 25 ISG sowie diese Verordnung gelten für:
 
-Folgende Behörden und Stellen können sich, unter Vorbehalt anders lautender Organisationsbestimmungen des Bundesrechts, durch Vereinbarung verpflichten, diese Verordnung und die darauf gestützten Vorgaben einzuhalten:
+- a. die Verwaltungseinheiten der zentralen Bundesverwaltung nach Artikel 7 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^9] (RVOV);
+- b. die Armee.
 
-- a. Einheiten der dezentralen Bundesverwaltung nach Artikel 7*a* RVOV;
-- b. andere Bundesbehörden;
-- c. Organisationen und Personen des öffentlichen oder privaten Rechts, die nicht der Bundesverwaltung angehören, aber mit Bundesverwaltungsaufgaben betraut sind (Art. 2 Abs. 4 RVOG);
-- d. bundesnahe Institutionen mit öffentlicher Zweckbestimmung, wenn ihre Systeme mit den Systemen der Bundesverwaltung verbunden werden sollen.
+<sup>2</sup> Die Geltung dieser Verordnung für die Verwaltungseinheiten der dezentralen Bundesverwaltung nach Artikel 2 Absatz 3 RVOG und Organisationen nach Artikel 2 Absatz 4 RVOG richtet sich nach Artikel 2 Absätze 2 Buchstabe b und 3 der Informationssicherheitsverordnung vom 8. November 2023[^10] (ISV).
 
 # 2. Abschnitt: Zweck und grundsätzliche Funktion der Systeme
 
@@ -59,29 +57,46 @@ Der Zweck eines Verzeichnisdienstes ist es, Informationen über Benutzerinnen un
 
 # 3. Abschnitt: Verantwortliche Organe
 
-###### Art. 5 IAM-Systeme
+###### Art. 5[^11] IAM-Systeme
 
 <sup>1</sup>
 
-Die für IAM-Systeme verantwortlichen Bundesorgane sind:
+Die folgenden Bundesorgane sind für die nachstehenden IAM-Systeme der zentralen Bundesverwaltung verantwortlich:
 
-- a.[^7] der Bereich digitale Transformation und IKT-Lenkung der Bundeskanzlei (Bereich DTI der BK) für alle als Standarddienste angebotenen oder dem Bereich DTI der BK ausdrücklich zugewiesenen IAM-Systeme;
+- a.
+  der Bereich digitale Transformation und IKT-Lenkung der Bundeskanzlei (Bereich DTI der BK) für:
+  - 1. alle als Standarddienste angebotenen oder dem Bereich DTI der BK ausdrücklich zugewiesenen IAM-Systeme einschliesslich derer Zurverfügungstellung an Kantone und Gemeinden sowie Organisationen und Personen des öffentlichen oder privaten Rechts nach Artikel 11 Absatz 3 EMBAG,
+  - 2. das IAM-System der Supportprozesse Finanzen, Beschaffung, Immobilien und Logistik einschliesslich der Cloud-Anbindungen;
 - b. die Direktion für Ressourcen im Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) für das von der Informatik EDA betriebene IAM-System;
-- c.[^8] das Generalsekretariat des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport für das von der Führungsunterstützungsbasis (FUB) der Schweizer Armee betriebene IAM-System;
-- d. das Generalsekretariat des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF) für das beim Information Service Center WBF (ISCeco) betriebene IAM-System.
+- c. das Generalsekretariat des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport für die von der Gruppe Verteidigung (Gruppe V) betriebenen IAM-Systeme;
+- d. die Eidgenössische Finanzverwaltung für das in der zentralen Ausgleichsstelle betriebene IAM-System zur Versorgung der Sozialversicherungssysteme der 1. Säule und deren Prozessunterstützung;
+- e. das Generalsekretariat des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF) für das beim Information Service Center WBF (ISCeco) betriebene IAM-System;
+- f. das Bundesamt für Strassen für sein IAM-System zum Betrieb der Betriebs- und Sicherheitsausrüstungen der Nationalstrassen.
 
-<sup>2</sup> Die Verantwortung für das nachgelagerte System, insbesondere für den Zugang dazu, bleibt bei der zuständigen Fachstelle.
+<sup>2</sup> Sie sorgen dafür, dass die Bearbeitung der Personendaten in den IAM-Systemen, für die sie verantwortlich sind, mindestens alle vier Jahre von einer externen Stelle überprüft wird.
+
+<sup>3</sup>
+
+Die folgenden Organe sind für die nachstehenden IAM-Systeme verantwortlich:
+
+- a. die Gruppe V für die IAM-Systeme der Armee;
+- b. die jeweiligen Verwaltungseinheiten für die IAM-Systeme der Verwaltungseinheiten der dezentralen Bundesverwaltung;
+- c. die jeweiligen Organisationen für die IAM-Systeme der Organisationen nach Artikel 2 Absatz 4 RVOG.
+
+<sup>4</sup> Verpflichtete Behörden nach Artikel 2 Absatz 1 Buchstaben a und c–e ISG, auf die diese Verordnung gemäss Artikel 84 Absatz 3 ISG anwendbar ist, legen fest, welche die in ihrem Bereich verantwortlichen Bundesorgane sind.
+
+<sup>5</sup> Die Verantwortung für das nachgelagerte System, insbesondere für den Zugang dazu, bleibt bei der Fachstelle, die für dieses zuständig ist.
 
 ###### Art. 6 Verzeichnisdienste
 
 Die für Verzeichnisdienste ausserhalb von IAM-Systemen verantwortlichen Bundesorgane sind:
 
-- a. für die Standarddienste: der Bereich DTI der BK[^9];
+- a. für die Standarddienste: der Bereich DTI der BK[^12];
 - b.
   für die anderen Verzeichnisse: die Informatik-Leistungserbringer, die diese Systeme betreiben, im Einzelnen:
   - 1. die Informatik EDA der Direktion für Ressourcen im EDA,
   - 2. das Informatik Service Center des Eidgenössischen Justiz- und Polizeidepartements (ISC-EJPD),
-  - 3. die FUB,
+  - 3.[^13] die Gruppe V,
   - 4. das Bundesamt für Informatik und Telekommunikation (BIT),
   - 5. das ISCeco.
 
@@ -90,7 +105,10 @@ Die für Verzeichnisdienste ausserhalb von IAM-Systemen verantwortlichen Bundeso
 Die betroffenen Personen machen ihre Rechte in Bezug auf IAM-Systeme und Verzeichnisdienste bei den folgenden Stellen geltend:
 
 - a. ihr Auskunftsrecht: bei den verantwortlichen Organen;
-- b. ihr Berichtigungs- und Vernichtungsrecht: beim Personaldienst ihrer Verwaltungseinheit oder ihrer Organisation oder bei der sonst für die Nachführung ihrer Daten zuständigen Stelle.
+- b.[^14]
+  ihr Berichtigungs- und Vernichtungsrecht:
+  - 1. beim Personaldienst ihrer Verwaltungseinheit oder ihrer Organisation oder bei der sonst für die Nachführung ihrer Daten zuständigen Stelle,
+  - 2. im Falle von Artikel 9 Buchstabe b: bei den verantwortlichen Organen.
 
 # 4. Abschnitt: Bearbeitete Daten, Bezug der Daten und Aufbewahrungsfrist
 
@@ -100,14 +118,14 @@ Die betroffenen Personen machen ihre Rechte in Bezug auf IAM-Systeme und Verzeic
 
 In den IAM-Systemen und den Verzeichnisdiensten können Daten über die folgenden Personen bearbeitet werden:
 
-- a. Angehörige der zentralen Bundesverwaltung nach Artikel 7 RVOV[^10];
+- a. Angehörige der zentralen Bundesverwaltung nach Artikel 7 RVOV[^15];
 - b. Angehörige der dezentralen Bundesverwaltung nach Artikel 7*a* RVOV;
-- c. Mitglieder der Bundesversammlung und Angehörige der Parlamentsdienste nach dem 4. Titel 7. Kapitel des Parlamentsgesetzes vom 13. Dezember 2002[^11];
-- d. von der Bundesversammlung nach Artikel 168 der Bundesverfassung[^12] gewählte Personen;
+- c. Mitglieder der Bundesversammlung und Angehörige der Parlamentsdienste nach dem 4. Titel 7. Kapitel des Parlamentsgesetzes vom 13. Dezember 2002[^16];
+- d. von der Bundesversammlung nach Artikel 168 der Bundesverfassung[^17] gewählte Personen;
 - e. Angehörige des Bundesgerichts, des Bundesverwaltungsgerichts, des Bundesstrafgerichts und des Bundespatentgerichts, soweit die Gesetzgebung nichts anderes vorsieht;
-- f. Angehörige der Bundesanwaltschaft nach den Artikeln 7–22 des Strafbehördenorganisationsgesetzes vom 19. März 2010[^13] (StBOG);
+- f. Angehörige der Bundesanwaltschaft nach den Artikeln 7–22 des Strafbehördenorganisationsgesetzes vom 19. März 2010[^18] (StBOG);
 - g. Angehörige des Sekretariats der Aufsichtsbehörde über die Bundesanwaltschaft nach Artikel 27 Absatz 2 StBOG;
-- h.[^14] Angehörige der Armee und des Zivilschutzes.
+- h.[^19] Angehörige der Armee und des Zivilschutzes.
 
 <sup>2</sup>
 
@@ -130,7 +148,7 @@ Weiter können in den IAM-Systemen und den Verzeichnisdiensten Daten über die f
 In den IAM-Systemen können, zusätzlich zu den Daten nach Artikel 8, Daten der folgenden Personen bearbeitet werden:
 
 - a. von Angehörigen kantonaler oder kommunaler Behörden, wenn diese Personen vom Bund bereitgestellte Informationssysteme benutzen;
-- b. von Privatpersonen und Vertreterinnen oder Vertretern von Organisationen, die auf vom Bund bereitgestellte Informationssysteme, wie E-Government-Anwendungen, zugreifen.
+- b.[^20] von Privatpersonen und Vertreterinnen oder Vertretern von Organisationen, die auf vom Bund oder, für den Vollzug von kantonalem Recht, von Kantonen und Gemeinden sowie Organisationen und Personen des öffentlichen oder privaten Rechts bereitgestellte Informationssysteme, wie E-Government-Anwendungen, zugreifen.
 
 ###### Art. 10 In Verzeichnisdiensten geführte Personen
 
@@ -140,19 +158,21 @@ In den Verzeichnisdiensten können, zusätzlich zu den Daten nach Artikel 8, Dat
 
 <sup>1</sup> In den IAM-Systemen, den Verzeichnisdiensten und dem zentralen Identitätsspeicher nach Artikel 13 dürfen Personendaten gemäss Anhang bearbeitet werden.
 
-<sup>2</sup> …[^15]
+<sup>2</sup> Es darf in diesen Systemen kein Profiling nach Artikel 5 Buchstaben f und g des Datenschutzgesetzes vom 25. September 2020[^21] durchgeführt werden.[^22]
 
-<sup>3</sup> Es dürfen in diesen Systemen, sofern hierfür keine besondere rechtliche Grundlage besteht, keine besonders schützenswerten Personendaten bearbeitet werden.
+<sup>3</sup> Es dürfen in diesen Systemen, sofern hierfür keine besondere rechtliche Grundlage besteht, keine besonders schützenswerten Personendaten bearbeitet werden. Davon ausgenommen ist die Bearbeitung biometrischer Daten durch IAM-Systeme zur risikogerechten Identifizierung von Personen nach den Artikeln 8 und 9 Buchstabe a (Art. 20 Abs. 2 ISG).[^23]
 
 <sup>4</sup> Die im Anhang mit einem Stern gekennzeichneten Daten von Personen nach Artikel 8 dürfen in einem Personenverzeichnis publiziert werden, das allen darin erfassten Personen zugänglich ist.
 
 ###### Art. 12 Bezug von Personendaten
 
-<sup>1</sup> IAM-Systeme und Verzeichnisdienste können Daten der im Informationssystem Personaldatenmanagement (IPDM) geführten Personen nach Artikel 34 der Verordnung vom 22. November 2017[^16] über den Schutz von Personendaten des Bundespersonals automatisch beziehen.[^17]
+<sup>1</sup> IAM-Systeme und Verzeichnisdienste können Daten der im Informationssystem Personaldatenmanagement (IPDM) geführten Personen nach Artikel 34 der Verordnung vom 22. November 2017[^24] über den Schutz von Personendaten des Bundespersonals automatisch beziehen.[^25]
 
-<sup>2</sup> Sie können Daten von nicht im IPDM[^18] erfassten Personen automatisch von den jeweiligen Stellen nach Artikel 8 beziehen, sofern die entsprechende Personengruppe grundsätzlich Zugang zu Informationssystemen oder anderen Ressourcen des Bundes benötigt.
+<sup>2</sup> Sie können Daten von nicht im IPDM[^26] erfassten Personen automatisch von den jeweiligen Stellen nach Artikel 8 beziehen, sofern die entsprechende Personengruppe grundsätzlich Zugang zu Informationssystemen oder anderen Ressourcen des Bundes benötigt.
 
 <sup>3</sup> Sie können Daten von externen Personen mit regelmässigem Zugang zu Ressourcen des Bundes automatisch von den jeweiligen Informationssystemen beziehen.
+
+<sup>4</sup> Sie können Daten von externen Personen automatisch von externen IAM-Systemen beziehen, die nach den Artikeln 21–24 mit den IAM-Systemen des Bundes verbunden sind.[^27]
 
 ###### Art. 13 Zentraler Identitätsspeicher als Verteiler
 
@@ -166,18 +186,18 @@ In den Verzeichnisdiensten können, zusätzlich zu den Daten nach Artikel 8, Dat
 
 Die Daten können weiteren bundesinternen Informationssystemen automatisch zur Übernahme und zum Abgleich bereitgestellt werden, sofern das jeweilige System:
 
-- a. über eine Rechtsgrundlage und ein Bearbeitungsreglement nach Artikel 6 der Datenschutzverordnung vom 31. August 2022[^19] (DSV) verfügt; und
-- b. beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten nach Artikel 12 Absatz 4 des Datenschutzgesetzes vom 25. September 2020[^20] angemeldet wurde.[^21]
+- a.[^28] über eine Rechtsgrundlage, welche die Bearbeitung der bereitzustellenden Daten vorsieht, und ein Bearbeitungsreglement nach Artikel 6 der Datenschutzverordnung vom 31. August 2022[^29] (DSV) verfügt; und
+- b. beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten nach Artikel 12 Absatz 4 des Datenschutzgesetzes vom 25. September 2020[^30] angemeldet wurde.[^31]
 
-<sup>4bis</sup> Die AHV-Nummer wird nur bereitgestellt, sofern ihre Verwendung der Zentralen Ausgleichsstelle nach Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^22] über die Alters- und Hinterlassenenversicherung gemeldet wird.[^23]
+<sup>4bis</sup> Die AHV-Nummer wird nur bereitgestellt, sofern ihre Verwendung der Zentralen Ausgleichsstelle nach Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^32] über die Alters- und Hinterlassenenversicherung gemeldet wird.[^33]
 
-<sup>5</sup> Die für die Publikation des Eidgenössischen Staatskalenders nötigen Daten nach Artikel 5 der Organisationsverordnung vom 29. Oktober 2008[^24] für die Bundeskanzlei werden regelmässig an die Bundeskanzlei übermittelt.
+<sup>5</sup> Die für die Publikation des Eidgenössischen Staatskalenders nötigen Daten nach Artikel 5 der Organisationsverordnung vom 29. Oktober 2008[^34] für die Bundeskanzlei werden regelmässig an die Bundeskanzlei übermittelt.
 
 ###### Art. 14 Aufbewahrungsfrist für Personendaten
 
 <sup>1</sup> Ist eine Person aus dem Geltungsbereich dieser Verordnung ausgeschieden, so werden ihre Daten in den IAM-Systemen und den Verzeichnisdiensten spätestens nach zwei Jahren vernichtet.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen über die Vernichtung von biometrischen Daten nach Artikel 2*a* MIG.[^25]
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen über die Vernichtung von biometrischen Daten nach Artikel 20 Absatz 2 ISG.[^35]
 
 # 5. Abschnitt: Datenbekanntgaben bei IAM-Systemen
 
@@ -195,19 +215,19 @@ Das IAM-System authentifiziert Personen, Maschinen oder Systeme, die den Zugang 
 
 <sup>1</sup> Wird ein Informationssystem des Bundes von einem externen Betreiber im Auftrag des Bundes betrieben oder müssen Personen nach Artikel 8 Absatz 1 oder 3 Buchstabe a auf fremde Informationssysteme zugreifen, so dürfen die dazu notwendigen Personendaten aus Personalinformationssystemen, dem zentralen Identitätsspeicher oder IAM-Systemen automatisiert dem externen Betreiber bekanntgegeben werden.
 
-<sup>2</sup> Dazu erstellt die Stelle, die für das extern betriebene Informationssystem zuständig ist oder den Zugang auf das fremde Informationssystem benötigt, einen schriftlichen Antrag, der den betroffenen Personenkreis nennt, und stellt diesen via die zuständige Datenschutzberaterin oder den zuständigen Datenschutzberater dem für das liefernde Informationssystem zuständigen Bundesorgan zu.[^26]
+<sup>2</sup> Dazu erstellt die Stelle, die für das extern betriebene Informationssystem zuständig ist oder den Zugang auf das fremde Informationssystem benötigt, einen schriftlichen Antrag, der den betroffenen Personenkreis nennt, und stellt diesen via die zuständige Datenschutzberaterin oder den zuständigen Datenschutzberater dem für das liefernde Informationssystem zuständigen Bundesorgan zu.[^36]
 
 <sup>3</sup> Der Antrag enthält die schriftliche Verpflichtung der zuständigen Stelle nach Absatz 2, die Datenschutzgesetzgebung des Bundes einzuhalten, die Daten ausschliesslich für den beabsichtigten Zweck zu verwenden und diese nach dem Stand der Technik zu schützen. Dem für das liefernde Informationssystem zuständigen Bundesorgan ist ein Inspektionsrecht einzuräumen.
 
 <sup>4</sup> Die betroffenen Personen müssen vorgängig informiert werden.
 
-# 6. Abschnitt: Massnahmen zum Schutz der IAM-Systeme
+# 6. Abschnitt: Massnahmen zum Schutz der IAM-Systeme und Verzeichnisdienste[^37]
 
 ###### Art. 18 Anforderungen an die Informationssicherheit
 
-<sup>1</sup> Interne und externe Betreiber von Komponenten eines IAM-Systems müssen über dokumentierte Vorgaben für die Handhabung der Informationssicherheit und der Risiken verfügen. Insbesondere erlässt jedes verantwortliche Organ eines Systems nach dieser Verordnung ein Bearbeitungsreglement nach Artikel 6 DSV[^27].[^28]
+<sup>1</sup> Interne und externe Betreiber von Komponenten eines IAM-Systems oder Verzeichnisdiensts müssen über schriftlich festgehaltene Vorgaben für die Handhabung der Informationssicherheit und der Risiken verfügen. Insbesondere erlässt jedes nach dieser Verordnung verantwortliche Organ eines Systems oder Verzeichnisdiensts ein Bearbeitungsreglement nach Artikel 6 DSV[^38].[^39]
 
-<sup>2</sup> IAM-Systeme, die nicht von Stellen nach Artikel 2 oder in deren Auftrag geführt werden, dürfen nur mit bundesinternen IAM-Systemen verbunden werden, wenn sie die vordefinierten Minimalanforderungen bezüglich der Informationssicherheit erfüllen.
+<sup>2</sup> IAM-Systeme und Verzeichnisdienste, die nicht von Stellen nach Artikel 2 oder in deren Auftrag geführt werden, dürfen nur mit bundesinternen IAM-Systemen oder Verzeichnisdiensten verbunden werden, wenn sie die Minimalanforderungen bezüglich der Informationssicherheit erfüllen.[^40]
 
 <sup>3</sup> Für den Zugang zu bestimmten Informationssystemen können von der zuständigen Stelle oder vom Bereich DTI der BK die Einhaltung höherer Anforderungen und bestimmte Zertifizierungen verlangt werden.
 
@@ -223,15 +243,15 @@ Das IAM-System authentifiziert Personen, Maschinen oder Systeme, die den Zugang 
 
 # 7. Abschnitt: Verbund von IAM-Systemen
 
-###### Art. 20 IAM-Verbund des Bundes
+###### Art. 20[^41] IAM-Gesamtsystem
 
-Die IAM-Systeme der Bundesverwaltung können untereinander und mit den IAM-Systemen der Parlamentsdienste oder der Armee zu einem Gesamtsystem verbunden werden.
+Die IAM-Systeme des Bundes können untereinander und mit den externen IAM-Systemen nach Artikel 21 zu einem Gesamtsystem verbunden werden.
 
 ###### Art. 21 Anschluss externer IAM-Systeme: Voraussetzungen
 
-Nachstehende externe IAM-Systeme können für den Zugang der in ihnen geführten Personen zu den Ressourcen des Bundes an die IAM-Systeme des Bundes angeschlossen werden, sofern sie die Bedingungen und Verfahren nach den Artikeln 22 und 23 einhalten:
+Die nachstehenden externen IAM-Systeme können für den Zugang der in ihnen geführten Personen zu den Ressourcen des Bundes an die IAM-Systeme des Bundes angeschlossen werden, sofern sie die Bedingungen und Verfahren nach den Artikeln 22 und 23 einhalten und ihre Betreiber sich verpflichten, diese Verordnung und die gestützt darauf erlassenen Vorgaben einzuhalten oder im Falle der Kantone diese eine mindestens gleichwertige Informationssicherheit gewährleisten:[^42]
 
-- a. IAM-Systeme mit kantonalen und kommunalen Mitarbeiterinnen und Mitarbeitern nach Artikel 9 Buchstabe a;
+- a.[^43] IAM-Systeme mit kantonalen und kommunalen Mitarbeiterinnen und Mitarbeitern nach Artikel 9 Buchstabe a sowie IAM-Systeme des Fürstentums Liechtenstein;
 - b. vom Bereich DTI der BK anerkannte IAM-Systeme, die für den Identitätsverbund im E‑Government vorgesehen sind;
 - c. ausländische IAM-Systeme oder Identitätsverbunde, deren gegenseitige Anbindung in einem Staatsvertrag vorgesehen ist; oder
 - d. Attribut-Register, die Angaben zu beruflichen Funktionen gemäss Anhang Buchstabe b für den Abruf bereitstellen.
@@ -267,7 +287,10 @@ Der Antrag enthält insbesondere:
 
 IAM-Systeme des Bundes können als Lieferant von Identitäts- und Authentifizierungsinformationen an ein externes IAM-System oder einen externen Identitätsverbund angeschlossen werden, wenn die folgenden Voraussetzungen erfüllt sind:
 
-- a. Der Anschluss dient dazu, Personen nach Artikel 8 oder 9 den Zugang zu im Auftrag des Bundes von Externen betriebenen Informationssystemen oder zu fremden Informationssystemen zu gewähren, auf die sie zur Erfüllung ihrer gesetzlichen Aufgaben zugreifen müssen.
+- a.[^44]
+  Der Anschluss dient dazu, Personen nach Artikel 8 oder 9 den Zugang:
+  - 1. zu im Auftrag des Bundes von Externen betriebenen Informationssystemen oder zu fremden Informationssystemen zu gewähren, auf die sie zur Erfüllung ihrer gesetzlichen Aufgaben zugreifen müssen; oder
+  - 2. zu für den Vollzug von kantonalem Recht von Kantonen und Gemeinden sowie Organisationen und Personen des öffentlichen oder privaten Rechts bereitgestellten Informationssystemen, wie E-Government-Anwendungen, zu gewähren.
 - b. Es besteht eine Vereinbarung zwischen dem Bund und dem Betreiber des empfangenden Informationssystems, welche die Beziehung in rechtlicher, organisatorischer und technischer Hinsicht regelt.
 - c. Die Verbindung ist so konfiguriert, dass sie einzig für den Zugang zu bestimmten, vordefinierten Informationssystemen verwendet werden kann.
 
@@ -281,7 +304,7 @@ IAM-Systeme des Bundes können als Lieferant von Identitäts- und Authentifizier
 
 <sup>1</sup> Das IAM-System protokolliert Authentifizierungen und die Bekanntgabe von Identitätsdaten nur in dem Umfang und nur so lange, wie es für einen sicheren und geordneten Betrieb der eigenen und der nachgelagerten Systeme erforderlich ist.
 
-<sup>2</sup> Protokolldaten werden getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt und spätestens nach zwei Jahren vernichtet. Es werden keine Protokolldaten archiviert.[^29]
+<sup>2</sup> Protokolldaten werden getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt und spätestens nach zwei Jahren vernichtet. Es werden keine Protokolldaten archiviert.[^45]
 
 <sup>3</sup> Vorbehalten bleibt eine umfangreichere Protokollierung, eine längere Aufbewahrung oder eine Archivierung der Protokolldaten für die Zugriffe auf ein bestimmtes Informationssystem auf der Basis einer besonderen rechtlichen Grundlage.
 
@@ -289,7 +312,7 @@ IAM-Systeme des Bundes können als Lieferant von Identitäts- und Authentifizier
 
 <sup>1</sup> Die Betreiber von IAM-Systemen des Bundes dürfen Protokolldaten über Authentifizierungen und über die Bekanntgabe von Identitätsdaten der für das jeweilige nachgelagerte System zuständigen Stelle bekanntgeben.
 
-<sup>2</sup> Dazu ist ein schriftlicher Antrag mit Angabe des Zwecks und der rechtlichen Grundlage via die zuständige Datenschutzberaterin oder den zuständigen Datenschutzberater an das für das IAM-System verantwortliche Organ zu richten. Die Lieferung kann mit den gleichen Angaben auch in der Betriebsvereinbarung zwischen dem verantwortlichen Organ und dem Betreiber des IAM-Systems vereinbart werden.[^30]
+<sup>2</sup> Dazu ist ein schriftlicher Antrag mit Angabe des Zwecks und der rechtlichen Grundlage via die zuständige Datenschutzberaterin oder den zuständigen Datenschutzberater an das für das IAM-System verantwortliche Organ zu richten. Die Lieferung kann mit den gleichen Angaben auch in der Betriebsvereinbarung zwischen dem verantwortlichen Organ und dem Betreiber des IAM-Systems vereinbart werden.[^46]
 
 <sup>3</sup> Die Lieferung kann nach den für den bundesinternen Bezug von Informatikdienstleistungen geltenden Grundsätzen kostenpflichtig sein.
 
@@ -318,7 +341,7 @@ Der Bereich DTI der BK erlässt die administrativen und technischen Weisungen zu
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 6. Dezember 2013[^31] über die vom BIT betriebenen Verzeichnisdienste des Bundes wird aufgehoben.
+Die Verordnung vom 6. Dezember 2013[^47] über die vom BIT betriebenen Verzeichnisdienste des Bundes wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
@@ -326,30 +349,33 @@ Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 Anhang
 
-(Art. 11 Abs. 1 und 4 sowie 13 Abs. 1 und 2)
+(Art. 11 sowie 13 Abs. 1 und 2)
 
 # Datenkategorien
 
 Vorbemerkung: Zur Bedeutung der Sterne (*) siehe Artikel 11 Absatz 4.
 
-|  | Verzeichnis-Dienste | IAM-Systeme, mit Personen nach Art. 8 und 9 Bst. a | IAM-Systeme mit Personen nach Art. 9 Bst. b |
+|  | Verzeichnisdienste | IAM-Systeme mit Personen nach Art. 8 und 9 Bst. a | IAM-Systeme mit Personen nach Art. 9 Bst. b |
 |---|---|---|---|
-| a. Angaben zur Person |  |  |  |
-| 1. derzeitige(r) Familienname(n)* | x | x | x |
-| 2. derzeitige(r) Vorname(n)* | x | x | x |
+| a. Angaben zur Person | [tab] | [tab] | [tab] |
+| 1. Name* | x | x | x |
+| 2. Vornamen* | x | x | x |
 | 3. Geburtsdatum |  | x | x |
-| 4. Geschlecht |  | x | x |
-| 5. Anrede* | x | x | x |
-| 6. Titel* | x | x | x |
-| 7. Initialen* | x | x | x |
-| 8. Lokale Personenidentifikatoren | x | x | x |
-| 9. Berufsbezeichnung* | x | x | x |
-| 10. Korrespondenzsprache* | x | x | x |
-| 11. Gesichtsbild für Ausweise | x | x |  |
-| 12. AHV-Nummer | x | x | x |
+| 4. Geburtsort |  |  | x |
+| 5. Nationalität |  |  | x |
+| 6. Geschlecht |  | x | x |
+| 7. Anrede* | x | x | x |
+| 8. Titel* | x | x | x |
+| 9. Initialen* | x | x | x |
+| 10. lokale Personenidentifikatoren | x | x | x |
+| 11. Berufsbezeichnung* | x | x | x |
+| 12. Korrespondenzsprache* | x | x | x |
+| 13. besondere biometrische Personenmerkmale, insbesondere Irisbild, Retina, Venenscan, Fingerabdruck, Handabdruck, Gesichtsformmerkmale und Stimmprofil | [tab] | x | [tab] |
+| 14. Gesichtsbild | x | x | x |
+| 15. AHV-Nummer | x | x | x |
 | b. Angaben zum Verhältnis zum Arbeit-/Auftraggeber |  |  |  |
 | 1. Anstellungsverhältnis (intern/extern)* | x | x |  |
-| 2. Informationen zur Organisation und <br>zu den Planstellen* | x | x | x |
+| 2. Informationen zur Organisation und zu den Planstellen* | x | x | x |
 | 3. künftige Zuordnung zu einer Organisationseinheit | x | x |  |
 | 4. Personalkategorie |  | x |  |
 | 5. Personalnummer (auch kantonale) | x | x |  |
@@ -357,62 +383,76 @@ Vorbemerkung: Zur Bedeutung der Sterne (*) siehe Artikel 11 Absatz 4.
 | 7. Stellenbezeichnung* | x | x |  |
 | 8. Kennung des Personalinformationssystems (Quelle) | x | x |  |
 | 9. Eintritts- und Austrittsdatum | x | x |  |
-| [tab] |  |  |  |
 | 10. Ausweis- und/oder Badgenummer | x | x | x |
 | c. Kontaktangaben |  |  |  |
 | 1. Arbeitsort und geschäftliche Postadresse* | x | x | x |
-| 2. Büronummer* | x |  |  |
-| 3. geschäftliche Adressierungselemente* wie E‑Mail‑Adresse*, Telefonnummern*, Faxnummer*, VOIP-Adresse* | x | x | x |
-| 4. externe Adressierungselemente* (für Mitarbeiter/innen und Beauftragte*) oder private Adressierungselemente | x | x | x |
+| 2. private Postadresse |  |  | x |
+| 3. Büronummer* | x | x |  |
+| 4. geschäftliche Adressierungselemente* wie E‑Mail‑Adresse*, Telefonnummern*, Faxnummer*, VOIP‑Adresse* | x | x | x |
+| 5. externe Adressierungselemente* <br>(für Mitarbeiter/innen und Beauftragte*) oder private Adressierungselemente | x | x | x |
 | d. Angaben zu beruflichen Funktionen |  |  |  |
 | 1. Einträge aus offiziellen Berufsregistern (Arzt/Ärztin, Urkundsperson, Anwalt/Anwältin usw.) |  | x | x |
 | 2. Funktionen gemäss Handelsregister und weiteren Vertretungsregistern |  | x | x |
 | e. technische Angaben |  |  |  |
-| 1. Zugeordnete Geräte, Anschlüsse, Systeme, Anwendungen usw. | x | x | x |
+| 1. zugeordnete Geräte, Anschlüsse, Systeme, Anwendungen usw. | x | x | x |
 | 2. Adressierungselemente, Kennnummern usw. | x |  |  |
 | 3. Systemsprache der Geräte, Anschlüsse usw. | x | x | x |
 | 4. öffentliche Schlüssel der digitalen Zertifikate* | x | x | x |
 | 5. Berechtigungsgruppen | x | x | x |
-| 6. Namen für Anmeldung an den IT-Systemen | x | x | x |
-| 7. Passwort(e) |  | x | x |
-| 8. Letztes Login |  | x | x |
-| 9. Fehlgeschlagene Login-Versuche |  | x | x |
+| 6. Namen für die Anmeldung an den IT-Systemen | x | x | x |
+| 7. Passwörter (kryptographisch gesichert) |  | x | x |
+| 8. letztes Login |  | x | x |
+| 9. fehlgeschlagene Login-Versuche |  | x | x |
 | 10. Status (aktiv/passiv) |  | x | x |
-| f. Daten über die Personensicherheitsprüfung, sofern diese zu einer auflagenfreien Sicherheitserklärung geführt hat oder die entscheidende Instanz einen positiven Entscheid gefällt hat |  |  |  |
+| [tab]11. Authentisierungsqualität |  | x | x |
+| f. Daten über die Personensicherheitsprüfung, sofern diese zu einer vorbehaltlosen Sicherheitserklärung geführt hat oder die entscheidende Instanz einen positiven Entscheid gefällt hat. |  |  |  |
 | 1. Prüfstufe |  | x |  |
-| 2. Zeitpunkt der nächsten Wiederholung der Personensicherheitsprüfung |  | x |  |
-| [tab] g. Daten, die nur in dem von der Führungsunterstützungsbasis der Schweizer Armee betriebenen IAM-System (Art. 5 Abs. 1 Bst. c) bearbeitet werden dürfen |  |  |  |
-| 1. … |  |  |  |
-| 2. besondere biometrische Personenmerkmale: Irisbild, Venenscan, Fingerabdruck, Handabdruck, Gesichtsformmerkmale und Stimmprofil (Art. 2*a* MIG) |  | x |  |
+| 2. Geltungsdauer der Sicherheitserklärung |  | x |  |
 
-[^1]: SR 172.010
-[^2]: SR 172.220.1
-[^3]: SR 510.91
-[^4]: Fassung gemäss Anhang Ziff. 2 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^5]: IAM = Identity and Access Management
-[^6]: SR 172.010.1
-[^7]: Fassung gemäss Anhang Ziff. 8 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^8]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4739).
-[^9]: Ausdruck gemäss Anhang Ziff. 8 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^10]: SR 172.010.1
-[^11]: SR 171.10
-[^12]: SR 101
-[^13]: SR 173.71
-[^14]: Eingefügt durch Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4739).
-[^15]: Aufgehoben durch Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, mit Wirkung seit 1. Sept. 2023 (AS 2022 568).
-[^16]: SR 172.220.111.4
-[^17]: Fassung gemäss Anhang 8 Ziff. II 1 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
-[^18]: Audruck gemäss Anhang 8 Ziff. II 1 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^19]: SR 235.11
-[^20]: SR 235.1
-[^21]: Fassung gemäss Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^22]: SR 831.101
-[^23]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 282).
-[^24]: SR 172.210.10
-[^25]: Eingefügt durch Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4739).
-[^26]: Fassung gemäss Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^27]: SR 235.11
-[^28]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^29]: Fassung gemäss Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^30]: Fassung gemäss Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^31]: [AS 2013 4553]
+[^1]: SR 128
+[^2]: SR 172.019
+[^3]: SR 172.010
+[^4]: SR 172.220.1
+[^5]: SR 510.91
+[^6]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^7]: IAM = Identity and Access Management
+[^8]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^9]: SR 172.010.1
+[^10]: SR 128.1
+[^11]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^12]: Ausdruck gemäss Anhang Ziff. 8 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^13]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^14]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^15]: SR 172.010.1
+[^16]: SR 171.10
+[^17]: SR 101
+[^18]: SR 173.71
+[^19]: Eingefügt durch Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4739).
+[^20]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^21]: SR 235.1
+[^22]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^23]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^24]: SR 172.220.111.4
+[^25]: Fassung gemäss Anhang 8 Ziff. II 1 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
+[^26]: Audruck gemäss Anhang 8 Ziff. II 1 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^27]: Eingefügt durch Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^28]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^29]: SR 235.11
+[^30]: SR 235.1
+[^31]: Fassung gemäss Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^32]: SR 831.101
+[^33]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 282).
+[^34]: SR 172.210.10
+[^35]: Eingefügt durch Ziff. I der V vom 14. Nov. 2018 (AS 2018 4739). Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^36]: Fassung gemäss Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^37]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^38]: SR 235.11
+[^39]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^40]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^41]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^42]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^43]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^44]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 738).
+[^45]: Fassung gemäss Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^46]: Fassung gemäss Anhang 2 Ziff. II 18 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^47]: [AS 2013 4553]
