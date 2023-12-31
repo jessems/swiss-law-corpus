@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 short: "MWSTG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-615-20230901-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2009-615-20240101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Mehrwertsteuer
 
 (Mehrwertsteuergesetz, MWSTG)
 
-vom 12. Juni 2009 (Stand am 1. September 2023)
+vom 12. Juni 2009 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -373,7 +373,7 @@ Von der Steuer ausgenommen sind:
   - a. zwischen den Organisationseinheiten des gleichen Gemeinwesens,
   - b. zwischen privat- oder öffentlich-rechtlichen Gesellschaften, an denen ausschliesslich Gemeinwesen beteiligt sind, und den an der Gesellschaft beteiligten Gemeinwesen und deren Organisationseinheiten,
   - c. zwischen Anstalten oder Stiftungen, die ausschliesslich von Gemeinwesen gegründet wurden, und den an der Gründung beteiligten Gemeinwesen und deren Organisationseinheiten;
-- [tab] 28<sup>bis</sup>.[^40] das Zurverfügungstellen von Personal durch Gemeinwesen an andere Gemeinwesen;
+- 28<sup>bis</sup>.[^40] das Zurverfügungstellen von Personal durch Gemeinwesen an andere Gemeinwesen;
 - 29. die Ausübung von Funktionen der Schiedsgerichtsbarkeit;
 - 30.[^41] Leistungen zwischen Bildungs- und Forschungsinstitutionen, die an einer Bildungs- und Forschungskooperation beteiligt sind, sofern sie im Rahmen der Kooperation erfolgen, unabhängig davon, ob die Bildungs- und Forschungskooperation als Mehrwertsteuersubjekt auftritt.
 
@@ -465,11 +465,11 @@ Nicht in die Bemessungsgrundlage einbezogen werden:
 
 ###### Art. 25 Steuersätze
 
-<sup>1</sup> Die Steuer beträgt 7,7 Prozent (Normalsatz);[^53] vorbehalten bleiben die Absätze 2 und 3.
+<sup>1</sup> Die Steuer beträgt 8,1 Prozent (Normalsatz); vorbehalten bleiben die Absätze 2 <br>und 3.[^53]
 
 <sup>2</sup>
 
-Der reduzierte Steuersatz von 2,5 Prozent findet Anwendung:[^54]
+Der reduzierte Steuersatz von 2,6 Prozent findet Anwendung:[^54]
 
 - a.
   auf der Lieferung folgender Gegenstände:
@@ -489,7 +489,7 @@ Der reduzierte Steuersatz von 2,5 Prozent findet Anwendung:[^54]
 
 <sup>3</sup> Für Lebensmittel, die im Rahmen von gastgewerblichen Leistungen abgegeben werden, gilt der Normalsatz. Als gastgewerbliche Leistung gilt die Abgabe von Lebensmitteln, wenn die steuerpflichtige Person sie beim Kunden oder bei der Kundin zubereitet beziehungsweise serviert oder wenn sie für deren Konsum an Ort und Stelle besondere Vorrichtungen bereithält. Sind Lebensmittel, mit Ausnahme alkoholischer Getränke, zum Mitnehmen oder zur Auslieferung bestimmt, so findet der reduzierte Steuersatz Anwendung, sofern geeignete organisatorische Massnahmen zur Abgrenzung dieser Leistungen von den gastgewerblichen Leistungen getroffen worden sind; andernfalls gilt der Normalsatz. Werden Lebensmittel, mit Ausnahme alkoholischer Getränke, in Verpflegungsautomaten angeboten, so findet der reduzierte Steuersatz Anwendung.[^58]
 
-<sup>4</sup> Die Steuer auf Beherbergungsleistungen beträgt 3,7 Prozent (Sondersatz). Der Sondersatz gilt bis zum 31. Dezember 2020 oder, sofern die Frist nach Artikel 196 Ziffer 14 Absatz 1 Bundesverfassung verlängert wird, bis längstens zum 31. Dezember 2027. Als Beherbergungsleistung gilt die Gewährung von Unterkunft einschliesslich der Abgabe eines Frühstücks, auch wenn dieses separat berechnet wird.[^59]
+<sup>4</sup> Die Steuer auf Beherbergungsleistungen beträgt 3,8 Prozent (Sondersatz).[^59] Der Sondersatz gilt bis zum 31. Dezember 2020 oder, sofern die Frist nach Artikel 196 Ziffer 14 Absatz 1 Bundesverfassung verlängert wird, bis längstens zum 31. Dezember 2027. Als Beherbergungsleistung gilt die Gewährung von Unterkunft einschliesslich der Abgabe eines Frühstücks, auch wenn dieses separat berechnet wird.[^60]
 
 <sup>5</sup> Der Bundesrat bestimmt die in Absatz 2 bezeichneten Gegenstände und Dienstleistungen näher; dabei beachtet er das Gebot der Wettbewerbsneutralität.
 
@@ -503,7 +503,7 @@ Der reduzierte Steuersatz von 2,5 Prozent findet Anwendung:[^54]
 
 Die Rechnung muss den Leistungserbringer oder die Leistungserbringerin, den Leistungsempfänger oder die Leistungsempfängerin und die Art der Leistung eindeutig identifizieren und in der Regel folgende Elemente enthalten:
 
-- a.[^60] den Namen und den Ort des Leistungserbringers oder der Leistungserbringerin, wie er oder sie im Geschäftsverkehr auftritt, den Hinweis, dass er oder sie im Register der steuerpflichtigen Personen eingetragen ist, sowie die Nummer, unter der er oder sie eingetragen ist;
+- a.[^61] den Namen und den Ort des Leistungserbringers oder der Leistungserbringerin, wie er oder sie im Geschäftsverkehr auftritt, den Hinweis, dass er oder sie im Register der steuerpflichtigen Personen eingetragen ist, sowie die Nummer, unter der er oder sie eingetragen ist;
 - b. den Namen und den Ort des Leistungsempfängers oder der Leistungsempfängerin, wie er oder sie im Geschäftsverkehr auftritt;
 - c. Datum oder Zeitraum der Leistungserbringung, soweit diese nicht mit dem Rechnungsdatum übereinstimmen;
 - d. Art, Gegenstand und Umfang der Leistung;
@@ -521,9 +521,9 @@ Die Rechnung muss den Leistungserbringer oder die Leistungserbringerin, den Leis
 Wer in einer Rechnung eine Steuer ausweist, obwohl er zu deren Ausweis nicht berechtigt ist, oder wer für eine Leistung eine zu hohe Steuer ausweist, schuldet die ausgewiesene Steuer, es sei denn:
 
 - a. es erfolgt eine Korrektur der Rechnung nach Absatz 4; oder
-- b.[^61] er oder sie macht glaubhaft, dass dem Bund kein Steuerausfall entstanden ist; kein Steuerausfall entsteht namentlich, wenn der Rechnungsempfänger oder die Rechnungsempfängerin keinen Vorsteuerabzug vorgenommen hat oder die geltend gemachte Vorsteuer dem Bund zurückerstattet worden ist.
+- b.[^62] er oder sie macht glaubhaft, dass dem Bund kein Steuerausfall entstanden ist; kein Steuerausfall entsteht namentlich, wenn der Rechnungsempfänger oder die Rechnungsempfängerin keinen Vorsteuerabzug vorgenommen hat oder die geltend gemachte Vorsteuer dem Bund zurückerstattet worden ist.
 
-<sup>3</sup> Die Rechtsfolgen von Absatz 2 treten auch bei Gutschriften ein, soweit der Gutschriftsempfänger oder die Gutschriftsempfängerin einer unberechtigt ausgewiesenen Steuer oder einem zu hohen Steuerbetrag nicht schriftlich widerspricht.[^62]
+<sup>3</sup> Die Rechtsfolgen von Absatz 2 treten auch bei Gutschriften ein, soweit der Gutschriftsempfänger oder die Gutschriftsempfängerin einer unberechtigt ausgewiesenen Steuer oder einem zu hohen Steuerbetrag nicht schriftlich widerspricht.[^63]
 
 <sup>4</sup> Die nachträgliche Korrektur einer Rechnung kann innerhalb des handelsrechtlich Zulässigen durch ein empfangsbedürftiges Dokument erfolgen, das auf die ursprüngliche Rechnung verweist und diese widerruft.
 
@@ -539,11 +539,11 @@ Die steuerpflichtige Person kann im Rahmen ihrer unternehmerischen Tätigkeit, u
 - b. die von ihr deklarierte Bezugsteuer (Art. 45–49);
 - c. die von ihr entrichtete oder zu entrichtende Einfuhrsteuer, die mit unbedingter Forderung veranlagt wurde oder die mit bedingter Forderung veranlagt wurde und fällig geworden ist, sowie die von ihr für die Einfuhr von Gegenständen deklarierte Steuer (Art. 52 und 63).
 
-<sup>2</sup> Hat die steuerpflichtige Person bei nicht steuerpflichtigen Landwirten und Landwirtinnen, Forstwirten und Forstwirtinnen, Gärtnern und Gärtnerinnen, Viehhändlern und Viehhändlerinnen und Milchsammelstellen Erzeugnisse der Landwirtschaft, der Forstwirtschaft, der Gärtnerei, Vieh oder Milch im Rahmen ihrer zum Vorsteuerabzug berechtigenden unternehmerischen Tätigkeit bezogen, so kann sie als Vorsteuer 2,5 Prozent des ihr in Rechnung gestellten Betrags abziehen.[^63]
+<sup>2</sup> Hat die steuerpflichtige Person bei nicht steuerpflichtigen Landwirten und Landwirtinnen, Forstwirten und Forstwirtinnen, Gärtnern und Gärtnerinnen, Viehhändlern und Viehhändlerinnen und Milchsammelstellen Erzeugnisse der Landwirtschaft, der Forstwirtschaft, der Gärtnerei, Vieh oder Milch im Rahmen ihrer zum Vorsteuerabzug berechtigenden unternehmerischen Tätigkeit bezogen, so kann sie als Vorsteuer 2,6 Prozent des ihr in Rechnung gestellten Betrags abziehen.[^64]
 
-<sup>3</sup> Der Abzug der Vorsteuer nach Absatz 1 ist zulässig, wenn die steuerpflichtige Person nachweist, dass sie die Vorsteuer bezahlt hat.[^64]
+<sup>3</sup> Der Abzug der Vorsteuer nach Absatz 1 ist zulässig, wenn die steuerpflichtige Person nachweist, dass sie die Vorsteuer bezahlt hat.[^65]
 
-###### Art. 28a[^65] Abzug fiktiver Vorsteuer
+###### Art. 28a[^66] Abzug fiktiver Vorsteuer
 
 <sup>1</sup>
 
@@ -560,13 +560,13 @@ Die steuerpflichtige Person kann eine fiktive Vorsteuer abziehen, wenn:
 
 <sup>1</sup> Kein Anspruch auf Vorsteuerabzug besteht bei Leistungen und bei der Einfuhr von Gegenständen, die für die Erbringung von Leistungen, die von der Steuer ausgenommen sind und für deren Versteuerung nicht optiert wurde, verwendet werden.
 
-<sup>1bis</sup> Der Vorsteuerabzug für Leistungen, die im Ausland erbracht wurden, ist im selben Umfang möglich, wie wenn sie im Inland erbracht worden wären und nach Artikel 22 für deren Versteuerung hätte optiert werden können.[^66]
+<sup>1bis</sup> Der Vorsteuerabzug für Leistungen, die im Ausland erbracht wurden, ist im selben Umfang möglich, wie wenn sie im Inland erbracht worden wären und nach Artikel 22 für deren Versteuerung hätte optiert werden können.[^67]
 
-<sup>2</sup> Ungeachtet von Absatz 1 besteht ein Anspruch auf Vorsteuerabzug im Rahmen der zum Vorsteuerabzug berechtigenden unternehmerischen Tätigkeit für das Erwerben, Halten und Veräussern von Beteiligungen sowie für Umstrukturierungen im Sinne von Artikel 19 oder 61 des BG vom 14. Dezember 1990[^67] über die direkte Bundessteuer (DBG).
+<sup>2</sup> Ungeachtet von Absatz 1 besteht ein Anspruch auf Vorsteuerabzug im Rahmen der zum Vorsteuerabzug berechtigenden unternehmerischen Tätigkeit für das Erwerben, Halten und Veräussern von Beteiligungen sowie für Umstrukturierungen im Sinne von Artikel 19 oder 61 des BG vom 14. Dezember 1990[^68] über die direkte Bundessteuer (DBG).
 
 <sup>3</sup> Beteiligungen sind Anteile am Kapital anderer Unternehmen, die mit der Absicht dauernder Anlage gehalten werden und einen massgeblichen Einfluss vermitteln. Anteile von mindestens 10 Prozent am Kapital gelten als Beteiligung.
 
-<sup>4</sup> Holdinggesellschaften können zur Ermittlung der abziehbaren Vorsteuer auf die zum Vorsteuerabzug berechtigende unternehmerische Tätigkeit der von ihnen gehaltenen Unternehmen abstellen.[^68]
+<sup>4</sup> Holdinggesellschaften können zur Ermittlung der abziehbaren Vorsteuer auf die zum Vorsteuerabzug berechtigende unternehmerische Tätigkeit der von ihnen gehaltenen Unternehmen abstellen.[^69]
 
 ###### Art. 30 Gemischte Verwendung
 
@@ -615,7 +615,7 @@ Eigenverbrauch liegt namentlich vor, wenn die steuerpflichtige Person aus ihrem 
 
 <sup>2</sup> Als Steuerperiode gilt das Kalenderjahr.
 
-<sup>3</sup> Die ESTV gestattet der steuerpflichtigen Person auf Antrag, das Geschäftsjahr als Steuerperiode heranzuziehen.[^69]
+<sup>3</sup> Die ESTV gestattet der steuerpflichtigen Person auf Antrag, das Geschäftsjahr als Steuerperiode heranzuziehen.[^70]
 
 ###### Art. 35 Abrechnungsperiode
 
@@ -639,11 +639,11 @@ Innerhalb der Steuerperiode erfolgt die Abrechnung der Steuer:
 
 ###### Art. 37 Abrechnung nach Saldo- und nach Pauschalsteuersätzen
 
-<sup>1</sup> Wer als steuerpflichtige Person jährlich nicht mehr als 5 005 000 Franken Umsatz aus steuerbaren Leistungen erzielt und im gleichen Zeitraum nicht mehr als 103 000 Franken Steuern, berechnet nach dem für sie massgebenden Saldosteuersatz, zu bezahlen hat, kann nach der Saldosteuersatzmethode abrechnen.[^70]
+<sup>1</sup> Wer als steuerpflichtige Person jährlich nicht mehr als 5 024 000 Franken Umsatz aus steuerbaren Leistungen erzielt und im gleichen Zeitraum nicht mehr als 108 000 Franken Steuern, berechnet nach dem für sie massgebenden Saldosteuersatz, zu bezahlen hat, kann nach der Saldosteuersatzmethode abrechnen.[^71]
 
 <sup>2</sup> Bei Anwendung der Saldosteuersatzmethode wird die Steuerforderung durch Multiplikation des Totals aller in einer Abrechnungsperiode erzielten steuerbaren Entgelte, einschliesslich Steuer, mit dem von der ESTV bewilligten Saldosteuersatz ermittelt.
 
-<sup>3</sup> Die Saldosteuersätze berücksichtigen die branchenübliche Vorsteuerquote. Sie werden von der ESTV nach Konsultation der betroffenen Branchenverbände festgelegt.[^71]
+<sup>3</sup> Die Saldosteuersätze berücksichtigen die branchenübliche Vorsteuerquote. Sie werden von der ESTV nach Konsultation der betroffenen Branchenverbände festgelegt.[^72]
 
 <sup>4</sup> Die Abrechnung nach der Saldosteuersatzmethode ist bei der ESTV zu beantragen und muss während mindestens einer Steuerperiode beibehalten werden. Entscheidet sich die steuerpflichtige Person für die effektive Abrechnungsmethode, so kann sie frühestens nach drei Jahren zur Saldosteuersatzmethode wechseln. Wechsel sind jeweils auf Beginn einer Steuerperiode möglich.
 
@@ -655,8 +655,8 @@ Innerhalb der Steuerperiode erfolgt die Abrechnung der Steuer:
 
 Übersteigt die auf dem Veräusserungspreis zum gesetzlichen Satz berechnete Steuer 10 000 Franken oder erfolgt die Veräusserung an eine eng verbundene Person, so hat die steuerpflichtige Person ihre Abrechnungs- und Steuerentrichtungspflicht in den folgenden Fällen durch Meldung zu erfüllen:
 
-- a.[^72] bei Umstrukturierungen nach Artikel 19 oder 61 DBG[^73];
-- b.[^74] bei anderen Übertragungen eines Gesamt- oder eines Teilvermögens auf eine andere steuerpflichtige Person im Rahmen einer Gründung, einer Liquidation, einer Umstrukturierung, einer Geschäftsveräusserung oder eines im Fusionsgesetz vom 3. Oktober 2003[^75] geregelten Rechtsgeschäfts.
+- a.[^73] bei Umstrukturierungen nach Artikel 19 oder 61 DBG[^74];
+- b.[^75] bei anderen Übertragungen eines Gesamt- oder eines Teilvermögens auf eine andere steuerpflichtige Person im Rahmen einer Gründung, einer Liquidation, einer Umstrukturierung, einer Geschäftsveräusserung oder eines im Fusionsgesetz vom 3. Oktober 2003[^76] geregelten Rechtsgeschäfts.
 
 <sup>2</sup> Der Bundesrat kann bestimmen, in welchen anderen Fällen das Meldeverfahren anzuwenden ist oder angewendet werden kann.
 
@@ -735,7 +735,7 @@ Die Steuerforderung wird rechtskräftig durch:
 
 <sup>1</sup> Die steuerpflichtige Person kann ihre Steuerforderung nach den Vorschriften des Zivilrechts abtreten und verpfänden.
 
-<sup>2</sup> Die Rechte der ESTV, namentlich deren Einreden und die Massnahmen zur Steuersicherung, bleiben durch die Abtretung oder Verpfändung unberührt.[^76]
+<sup>2</sup> Die Rechte der ESTV, namentlich deren Einreden und die Massnahmen zur Steuersicherung, bleiben durch die Abtretung oder Verpfändung unberührt.[^77]
 
 # 3. Titel: Bezugsteuer
 
@@ -745,19 +745,19 @@ Die Steuerforderung wird rechtskräftig durch:
 
 Der Bezugsteuer unterliegen:
 
-- a.[^77] Dienstleistungen, deren Ort sich nach Artikel 8 Absatz 1 im Inland befindet und die erbracht werden durch Unternehmen mit Sitz im Ausland, die nicht im Register der steuerpflichtigen Personen eingetragen sind, mit Ausnahme von Telekommunikations- oder elektronischen Dienstleistungen an nicht steuerpflichtige Empfänger und Empfängerinnen;
+- a.[^78] Dienstleistungen, deren Ort sich nach Artikel 8 Absatz 1 im Inland befindet und die erbracht werden durch Unternehmen mit Sitz im Ausland, die nicht im Register der steuerpflichtigen Personen eingetragen sind, mit Ausnahme von Telekommunikations- oder elektronischen Dienstleistungen an nicht steuerpflichtige Empfänger und Empfängerinnen;
 - b. die Einfuhr von Datenträgern ohne Marktwert mit den darin enthaltenen Dienstleistungen und Rechten (Art. 52 Abs. 2);
-- c.[^78] die Lieferung von unbeweglichen Gegenständen im Inland, die nicht der Einfuhrsteuer unterliegt und die erbracht wird durch Unternehmen mit Sitz im Ausland, die nicht im Register der steuerpflichtigen Personen eingetragen sind, mit Ausnahme des Überlassens solcher Gegenstände zum Gebrauch oder zur Nutzung;
-- d.[^79] die Lieferung von Elektrizität in Leitungen, Gas über das Erdgasverteilnetz und Fernwärme durch Unternehmen mit Sitz im Ausland an steuerpflichtige Personen im Inland.
+- c.[^79] die Lieferung von unbeweglichen Gegenständen im Inland, die nicht der Einfuhrsteuer unterliegt und die erbracht wird durch Unternehmen mit Sitz im Ausland, die nicht im Register der steuerpflichtigen Personen eingetragen sind, mit Ausnahme des Überlassens solcher Gegenstände zum Gebrauch oder zur Nutzung;
+- d.[^80] die Lieferung von Elektrizität in Leitungen, Gas über das Erdgasverteilnetz und Fernwärme durch Unternehmen mit Sitz im Ausland an steuerpflichtige Personen im Inland.
 
 <sup>2</sup>
 
-Steuerpflichtig für Leistungen nach Absatz 1 ist deren Empfänger oder Empfängerin, sofern er oder sie:[^80]
+Steuerpflichtig für Leistungen nach Absatz 1 ist deren Empfänger oder Empfängerin, sofern er oder sie:[^81]
 
 - a. nach Artikel 10 steuerpflichtig ist; oder
-- b.[^81] im Kalenderjahr solche Leistungen für mehr als 10 000 Franken bezieht.
+- b.[^82] im Kalenderjahr solche Leistungen für mehr als 10 000 Franken bezieht.
 
-###### Art. 45a[^82] Nicht der Bezugsteuer unterliegende Leistungen
+###### Art. 45a[^83] Nicht der Bezugsteuer unterliegende Leistungen
 
 Nicht der Bezugsteuer unterliegen Leistungen, die nach Artikel 21 von der Inland-steuer ausgenommen oder nach Artikel 23 von der Inlandsteuer befreit sind.
 
@@ -794,17 +794,17 @@ Für die Steuer auf der Einfuhr von Gegenständen gilt die Zollgesetzgebung, sow
 
 ###### Art. 51 Steuerpflicht
 
-<sup>1</sup> Steuerpflichtig ist, wer nach Artikel 70 Absätze 2 und 3 ZG[^83] Zollschuldner oder Zollschuldnerin ist.
+<sup>1</sup> Steuerpflichtig ist, wer nach Artikel 70 Absätze 2 und 3 ZG[^84] Zollschuldner oder Zollschuldnerin ist.
 
 <sup>2</sup>
 
 Die Solidarhaftung nach Artikel 70 Absatz 3 ZG ist für Personen, die gewerbsmässig Zollanmeldungen ausstellen (Art. 109 ZG), aufgehoben, wenn der Importeur oder die Importeurin:
 
 - a. zum Vorsteuerabzug (Art. 28) berechtigt ist;
-- b.[^84] die Einfuhrsteuerschuld über das Konto des zentralisierten Abrechnungsverfahrens des BAZG[^85] (ZAZ) belastet erhält; und
+- b.[^85] die Einfuhrsteuerschuld über das Konto des zentralisierten Abrechnungsverfahrens des BAZG[^86] (ZAZ) belastet erhält; und
 - c. der Person, die gewerbsmässig Zollanmeldungen ausstellt, einen Auftrag zur direkten Stellvertretung erteilt hat.
 
-<sup>3</sup> Das BAZG kann von der Person, die gewerbsmässig Zollanmeldungen ausstellt, den Nachweis für ihre Vertretungsbefugnis verlangen.[^86]
+<sup>3</sup> Das BAZG kann von der Person, die gewerbsmässig Zollanmeldungen ausstellt, den Nachweis für ihre Vertretungsbefugnis verlangen.[^87]
 
 ###### Art. 52 Steuerobjekt
 
@@ -813,9 +813,9 @@ Die Solidarhaftung nach Artikel 70 Absatz 3 ZG ist für Personen, die gewerbsmä
 Der Steuer unterliegen:
 
 - a. die Einfuhr von Gegenständen einschliesslich der darin enthaltenen Dienstleistungen und Rechte;
-- b. das Überführen von Gegenständen nach Artikel 17 Absatz 1<sup>bis</sup> ZG[^87] in den zollrechtlich freien Verkehr durch Reisende, die im Flugverkehr aus dem Ausland ankommen.[^88]
+- b. das Überführen von Gegenständen nach Artikel 17 Absatz 1<sup>bis</sup> ZG[^88] in den zollrechtlich freien Verkehr durch Reisende, die im Flugverkehr aus dem Ausland ankommen.[^89]
 
-<sup>2</sup> Lässt sich bei der Einfuhr von Datenträgern kein Marktwert feststellen und ist die Einfuhr nicht nach Artikel 53 von der Steuer befreit, so ist hierauf keine Einfuhrsteuer geschuldet und die Bestimmungen über die Bezugsteuer (Art. 45–49) sind anwendbar.[^89]
+<sup>2</sup> Lässt sich bei der Einfuhr von Datenträgern kein Marktwert feststellen und ist die Einfuhr nicht nach Artikel 53 von der Steuer befreit, so ist hierauf keine Einfuhrsteuer geschuldet und die Bestimmungen über die Bezugsteuer (Art. 45–49) sind anwendbar.[^90]
 
 <sup>3</sup> Bei einer Mehrheit von Leistungen gelten die Bestimmungen von Artikel 19.
 
@@ -828,10 +828,10 @@ Von der Steuer befreit ist die Einfuhr von:
 - a. Gegenständen in kleinen Mengen, von unbedeutendem Wert oder mit geringfügigem Steuerbetrag; das EFD erlässt die näheren Bestimmungen;
 - b. menschlichen Organen durch medizinisch anerkannte Institutionen und Spitäler sowie von menschlichem Vollblut durch Inhaber und Inhaberinnen einer hierzu erforderlichen Bewilligung;
 - c. Kunstwerken, die von Kunstmalern und Kunstmalerinnen oder Bildhauern und Bildhauerinnen persönlich geschaffen wurden und von ihnen selbst oder in ihrem Auftrag ins Inland verbracht werden, unter Vorbehalt von Artikel 54 Absatz 1 Buchstabe c;
-- d. Gegenständen, die nach Artikel 8 Absatz 2 Buchstaben b–d, g und i–l ZG[^90] zollfrei sind;
+- d. Gegenständen, die nach Artikel 8 Absatz 2 Buchstaben b–d, g und i–l ZG[^91] zollfrei sind;
 - e. Gegenständen nach Artikel 23 Absatz 2 Ziffer 8, die im Rahmen einer Lieferung von Luftverkehrsunternehmen nach Artikel 23 Absatz 2 Ziffer 8 eingeführt oder die von solchen Luftverkehrsunternehmen ins Inland verbracht werden, sofern diese die Gegenstände vor der Einfuhr im Rahmen einer Lieferung bezogen haben und nach der Einfuhr für eigene zum Vorsteuerabzug berechtigende unternehmerische Tätigkeiten (Art. 28) verwenden;
 - f. Gegenständen, die nach dem Ausfuhrverfahren (Art. 61 ZG) veranlagt worden sind und unverändert an den Absender oder die Absenderin im Inland zurückgesandt werden, sofern sie nicht wegen der Ausfuhr von der Steuer befreit worden sind; ist die Steuer beachtlich, so erfolgt die Steuerbefreiung durch Rückerstattung; die Bestimmungen von Artikel 59 gelten sinngemäss;
-- g.[^91] Elektrizität in Leitungen, Gas über das Erdgasverteilnetz und Fernwärme;
+- g.[^92] Elektrizität in Leitungen, Gas über das Erdgasverteilnetz und Fernwärme;
 - h. Gegenständen, die in völkerrechtlichen Verträgen für steuerfrei erklärt werden;
 - i. Gegenständen, die nach den Artikeln 9 und 58 ZG zur vorübergehenden Verwendung oder nach den Artikeln 12 und 59 ZG zur aktiven Veredelung nach dem Verfahren mit Rückerstattungsanspruch ins Inland eingeführt werden, unter Vorbehalt von Artikel 54 Absatz 1 Buchstabe d;
 - j. Gegenständen, die zur Lohnveredelung im Rahmen eines Werkvertrags von einer im Inland als steuerpflichtig eingetragenen Person vorübergehend ins Inland eingeführt und nach dem Verfahren der aktiven Veredelung mit bedingter Zahlungspflicht (Nichterhebungsverfahren) veranlagt werden (Art. 12 und 59 ZG);
@@ -840,19 +840,19 @@ Von der Steuer befreit ist die Einfuhr von:
 
 <sup>2</sup> Der Bundesrat kann Gegenstände, die er nach Artikel 8 Absatz 2 Buchstabe a ZG für zollfrei erklärt, von der Einfuhrsteuer befreien.
 
-###### Art. 54 Bemessungsgrundlage[^92]
+###### Art. 54 Bemessungsgrundlage[^93]
 
 <sup>1</sup>
 
 Die Steuer wird berechnet:
 
 - a. auf dem Entgelt, wenn die Gegenstände in Erfüllung eines Veräusserungs- oder Kommissionsgeschäfts eingeführt werden;
-- b. auf dem Entgelt für werkvertragliche Lieferungen oder Arbeiten im Sinne von Artikel 3 Buchstabe d Ziffer 2, die unter Verwendung von in den zollrechtlich freien Verkehr übergeführten Gegenständen besorgt (Art. 48 ZG[^93]) und durch eine im Inland nicht als steuerpflichtig eingetragene Person ausgeführt werden;
+- b. auf dem Entgelt für werkvertragliche Lieferungen oder Arbeiten im Sinne von Artikel 3 Buchstabe d Ziffer 2, die unter Verwendung von in den zollrechtlich freien Verkehr übergeführten Gegenständen besorgt (Art. 48 ZG[^94]) und durch eine im Inland nicht als steuerpflichtig eingetragene Person ausgeführt werden;
 - c. auf dem Entgelt für die im Auftrag von Kunstmalern und Kunstmalerinnen sowie Bildhauern und Bildhauerinnen an ihren eigenen Kunstwerken im Ausland besorgten Arbeiten (Art. 3 Bst. d Ziff. 2), sofern die Kunstwerke von ihnen selbst oder in ihrem Auftrag ins Inland verbracht wurden;
 - d. auf dem Entgelt für den Gebrauch von Gegenständen, die nach den Artikeln 9 und 58 ZG zur vorübergehenden Verwendung eingeführt wurden, sofern die Steuer auf diesem Entgelt beachtlich ist; wird für den vorübergehenden Gebrauch kein oder ein ermässigtes Entgelt gefordert, so ist das Entgelt massgebend, das einer unabhängigen Drittperson berechnet würde;
 - e. auf dem Entgelt für die im Ausland besorgten Arbeiten an Gegenständen (Art. 3 Bst. d Ziff. 2), die nach den Artikeln 9 und 58 ZG zur vorübergehenden Verwendung oder die nach den Artikeln 13 und 60 ZG zur passiven Lohnveredelung im Rahmen eines Werkvertrags ausgeführt wurden und an den Absender oder die Absenderin im Inland zurückgesandt werden;
 - f. auf dem Entgelt für die im Ausland besorgten Arbeiten an Gegenständen (Art. 3 Bst. d Ziff. 2), sofern diese zur Lohnveredlung im Rahmen eines Werkvertrags nach dem Ausfuhrverfahren (Art. 61 ZG) ins Ausland verbracht worden sind und an den Absender oder die Absenderin im Inland zurückgesandt werden;
-- g.[^94] auf dem Marktwert in den übrigen Fällen; als Marktwert gilt, was der Importeur oder die Importeurin auf der Stufe, auf der die Einfuhr bewirkt wird, an einen selbstständigen Lieferanten oder eine selbständige Lieferantin im Herkunftsland der Gegenstände zum Zeitpunkt der Entstehung der Einfuhrsteuerschuld nach Artikel 56 unter den Bedingungen des freien Wettbewerbs zahlen müsste, um die gleichen Gegenstände zu erhalten.
+- g.[^95] auf dem Marktwert in den übrigen Fällen; als Marktwert gilt, was der Importeur oder die Importeurin auf der Stufe, auf der die Einfuhr bewirkt wird, an einen selbstständigen Lieferanten oder eine selbständige Lieferantin im Herkunftsland der Gegenstände zum Zeitpunkt der Entstehung der Einfuhrsteuerschuld nach Artikel 56 unter den Bedingungen des freien Wettbewerbs zahlen müsste, um die gleichen Gegenstände zu erhalten.
 
 <sup>2</sup> Richtet sich die Steuerberechnung nach dem Entgelt, so ist das vom Importeur oder der Importeurin oder an seiner oder ihrer Stelle von einer Drittperson entrichtete oder zu entrichtende Entgelt nach Artikel 24 massgebend, unter Vorbehalt von Artikel 18 Absatz 2 Buchstabe h. Bei einer nachträglichen Änderung dieses Entgelts gilt Artikel 41 sinngemäss.
 
@@ -861,21 +861,21 @@ Die Steuer wird berechnet:
 In die Bemessungsgrundlage sind einzubeziehen, soweit nicht bereits darin enthalten:
 
 - a. die ausserhalb des Inlands sowie aufgrund der Einfuhr geschuldeten Steuern, Zölle und sonstigen Abgaben, mit Ausnahme der zu erhebenden Mehrwertsteuer;
-- b.[^95] die Kosten für das Befördern oder Versenden und alle damit zusammenhängenden Leistungen bis zum Bestimmungsort im Inland, an den die Gegenstände zum Zeitpunkt der Entstehung der Einfuhrsteuerschuld nach Artikel 56 zu befördern sind; ist dieser Ort unbekannt, so gilt als Bestimmungsort der Ort, an dem das Umladen nach Entstehung der Einfuhrsteuerschuld im Inland erfolgt.
+- b.[^96] die Kosten für das Befördern oder Versenden und alle damit zusammenhängenden Leistungen bis zum Bestimmungsort im Inland, an den die Gegenstände zum Zeitpunkt der Entstehung der Einfuhrsteuerschuld nach Artikel 56 zu befördern sind; ist dieser Ort unbekannt, so gilt als Bestimmungsort der Ort, an dem das Umladen nach Entstehung der Einfuhrsteuerschuld im Inland erfolgt.
 
 <sup>4</sup> Bestehen Zweifel an der Richtigkeit der Zollanmeldung oder fehlen Wertangaben, so kann das BAZG die Steuerbemessungsgrundlage nach pflichtgemässem Ermessen schätzen.
 
 <sup>5</sup> Für die Ermittlung der Bemessungsgrundlage herangezogene Preis- oder Wertangaben in ausländischer Währung sind nach dem am letzten Börsentag vor der Entstehung der Einfuhrsteuerschuld nach Artikel 56 notierten Devisenkurs (Verkauf) in Schweizerfranken umzurechnen.
 
-###### Art. 55[^96] Steuersätze
+###### Art. 55[^97] Steuersätze
 
-<sup>1</sup> Die Steuer auf der Einfuhr von Gegenständen beträgt 7,7 Prozent; vorbehalten bleibt Absatz 2.
+<sup>1</sup> Die Steuer auf der Einfuhr von Gegenständen beträgt 8,1 Prozent; vorbehalten bleibt Absatz 2.
 
-<sup>2</sup> Auf der Einfuhr von Gegenständen nach Artikel 25 Absatz 2 Buchstaben a und a<sup>bis</sup> beträgt die Steuer 2,5 Prozent.
+<sup>2</sup> Auf der Einfuhr von Gegenständen nach Artikel 25 Absatz 2 Buchstaben a und a<sup>bis</sup> beträgt die Steuer 2,6 Prozent.
 
 ###### Art. 56 Entstehung, Verjährung und Entrichtung der Einfuhrsteuerschuld
 
-<sup>1</sup> Die Einfuhrsteuerschuld entsteht zur gleichen Zeit wie die Zollschuld (Art. 69 ZG[^97]).
+<sup>1</sup> Die Einfuhrsteuerschuld entsteht zur gleichen Zeit wie die Zollschuld (Art. 69 ZG[^98]).
 
 <sup>2</sup> Der steuerpflichtigen Person nach Artikel 51, welche die Einfuhrsteuerschuld über das ZAZ begleicht, steht für die Bezahlung eine Frist von 60 Tagen nach Ausstellung der Rechnung zu; ausgenommen sind Einfuhren im Reiseverkehr, die mündlich zur Zollveranlagung angemeldet werden.
 
@@ -905,20 +905,20 @@ Die Verzugszinspflicht beginnt:
 Kein Verzugszins wird erhoben, wenn:
 
 - a. die Einfuhrsteuerschuld durch Barhinterlage sichergestellt wurde;
-- b. in den zollrechtlich freien Verkehr übergeführte Gegenstände (Art. 48 ZG[^98]) vorerst provisorisch veranlagt werden (Art. 39 ZG) und der Importeur oder die Importeurin im Zeitpunkt der Annahme der Zollanmeldung im Inland als steuerpflichtige Person eingetragen war;
-- c.[^99]
+- b. in den zollrechtlich freien Verkehr übergeführte Gegenstände (Art. 48 ZG[^99]) vorerst provisorisch veranlagt werden (Art. 39 ZG) und der Importeur oder die Importeurin im Zeitpunkt der Annahme der Zollanmeldung im Inland als steuerpflichtige Person eingetragen war;
+- c.[^100]
   bedingt veranlagte Gegenstände (Art. 49, 51 Abs. 2 Bst. b, 58 und 59 ZG) unter Abschluss des Zollverfahrens:
   - 1. wieder ausgeführt werden, oder
   - 2. in ein anderes Zollverfahren übergeführt werden (Art. 47 ZG);
-- c<sup>bis</sup>.[^100] bei bedingt veranlagten Gegenständen der Importeur oder die Importeurin im Zeitpunkt der Annahme der Zollanmeldung im Inland als steuerpflichtige Person eingetragen war;
-- d.[^101] …
+- c<sup>bis</sup>.[^101] bei bedingt veranlagten Gegenständen der Importeur oder die Importeurin im Zeitpunkt der Annahme der Zollanmeldung im Inland als steuerpflichtige Person eingetragen war;
+- d.[^102] …
 - e. die Gegenstände periodisch zum Zollveranlagungsverfahren anzumelden sind (Art. 42 Abs. 1 Bst. c ZG) oder aufgrund eines vereinfachten Zollveranlagungsverfahrens nachträglich veranlagt werden (Art. 42 Abs. 2 ZG) und der Importeur oder die Importeurin im Zeitpunkt der Einfuhr im Inland als steuerpflichtige Person eingetragen war.
 
 ###### Art. 59 Anspruch auf Steuerrückerstattung und Verjährung
 
 <sup>1</sup> Für zu viel erhobene oder nicht geschuldete Steuern besteht ein Anspruch auf Rückerstattung.
 
-<sup>2</sup> Nicht zurückerstattet werden zu viel erhobene, nicht geschuldete sowie wegen nachträglicher Veranlagung der Gegenstände nach den Artikeln 34 und 51 Absatz 3 ZG[^102] oder wegen deren Wiederausfuhr nach den Artikeln 49 Absatz 4, 51 Absatz 3, 58 Absatz 3 und 59 Absatz 4 ZG nicht mehr geschuldete Steuern, wenn der Importeur oder die Importeurin im Inland als steuerpflichtige Person eingetragen ist und die dem BAZG zu entrichtende oder entrichtete Steuer als Vorsteuer nach Artikel 28 abziehen kann.
+<sup>2</sup> Nicht zurückerstattet werden zu viel erhobene, nicht geschuldete sowie wegen nachträglicher Veranlagung der Gegenstände nach den Artikeln 34 und 51 Absatz 3 ZG[^103] oder wegen deren Wiederausfuhr nach den Artikeln 49 Absatz 4, 51 Absatz 3, 58 Absatz 3 und 59 Absatz 4 ZG nicht mehr geschuldete Steuern, wenn der Importeur oder die Importeurin im Inland als steuerpflichtige Person eingetragen ist und die dem BAZG zu entrichtende oder entrichtete Steuer als Vorsteuer nach Artikel 28 abziehen kann.
 
 <sup>3</sup> Der Anspruch verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem er entstanden ist.
 
@@ -946,7 +946,7 @@ Die Steuer wird nur zurückerstattet, wenn:
 
 <sup>3</sup> Die Rückerstattung kann im Einzelfall von der ordnungsgemässen Anmeldung im Einfuhrland abhängig gemacht werden.
 
-<sup>4</sup> Die Anträge auf Rückerstattung sind bei der Anmeldung zum Ausfuhrverfahren zu stellen. Nachträgliche Rückerstattungsanträge können berücksichtigt werden, wenn sie innert 60 Tagen seit Ausstellung des Ausfuhrdokuments, mit dem die Gegenstände nach dem Ausfuhrverfahren (Art. 61 ZG[^103]) veranlagt worden sind, schriftlich beim BAZG eingereicht werden.
+<sup>4</sup> Die Anträge auf Rückerstattung sind bei der Anmeldung zum Ausfuhrverfahren zu stellen. Nachträgliche Rückerstattungsanträge können berücksichtigt werden, wenn sie innert 60 Tagen seit Ausstellung des Ausfuhrdokuments, mit dem die Gegenstände nach dem Ausfuhrverfahren (Art. 61 ZG[^104]) veranlagt worden sind, schriftlich beim BAZG eingereicht werden.
 
 ###### Art. 61 Vergütungszins
 
@@ -956,14 +956,14 @@ Ein Vergütungszins wird bis zur Auszahlung ausgerichtet:
 
 - a. bei Rückerstattung einer zu viel erhobenen oder nicht geschuldeten Steuer nach Artikel 59: ab dem 61. Tag nach Eintreffen der schriftlichen Geltendmachung des Anspruchs beim BAZG;
 - b. bei Rückerstattung der Steuer wegen Wiederausfuhr nach Artikel 60: ab dem 61. Tag nach Eintreffen des Antrages beim BAZG;
-- c. bei Verfahren mit bedingter Zahlungspflicht (Art. 49, 51, 58 und 59 ZG[^104]): ab dem 61. Tag nach ordnungsgemässem Abschluss des Verfahrens.
+- c. bei Verfahren mit bedingter Zahlungspflicht (Art. 49, 51, 58 und 59 ZG[^105]): ab dem 61. Tag nach ordnungsgemässem Abschluss des Verfahrens.
 
 <sup>2</sup>
 
 Die zinslose Frist von 60 Tagen beginnt erst zu laufen, wenn:
 
 - a. sämtliche für die Feststellung des Sachverhalts und die Beurteilung des Begehrens notwendigen Unterlagen beim BAZG eingetroffen sind;
-- b. die Beschwerde gegen die Veranlagungsverfügung den Anforderungen von Artikel 52 des Bundesgesetzes vom 20. Dezember 1968[^105] über das Verwaltungsverfahren (VwVG) genügt;
+- b. die Beschwerde gegen die Veranlagungsverfügung den Anforderungen von Artikel 52 des Bundesgesetzes vom 20. Dezember 1968[^106] über das Verwaltungsverfahren (VwVG) genügt;
 - c. die Grundlagen für die Berechnung der Steuer auf dem Entgelt nach Artikel 54 Absatz 1 Buchstabe d dem BAZG bekannt sind.
 
 <sup>3</sup> Kein Vergütungszins wird ausgerichtet beim Steuererlass nach Artikel 64.
@@ -988,7 +988,7 @@ Die zinslose Frist von 60 Tagen beginnt erst zu laufen, wenn:
 
 Die Einfuhrsteuer kann ganz oder teilweise erlassen werden, wenn:
 
-- a. im Gewahrsam des BAZG stehende oder in ein Transitverfahren (Art. 49 ZG[^106]), ein Zolllagerverfahren (Art. 50–57 ZG), ein Verfahren der vorübergehenden Verwendung (Art. 58 ZG) oder ein Verfahren der aktiven Veredelung (Art. 59 ZG) übergeführte Gegenstände durch Zufall, höhere Gewalt oder mit amtlicher Einwilligung ganz oder teilweise vernichtet werden;
+- a. im Gewahrsam des BAZG stehende oder in ein Transitverfahren (Art. 49 ZG[^107]), ein Zolllagerverfahren (Art. 50–57 ZG), ein Verfahren der vorübergehenden Verwendung (Art. 58 ZG) oder ein Verfahren der aktiven Veredelung (Art. 59 ZG) übergeführte Gegenstände durch Zufall, höhere Gewalt oder mit amtlicher Einwilligung ganz oder teilweise vernichtet werden;
 - b. in den zollrechtlich freien Verkehr übergeführte Gegenstände auf amtliche Verfügung hin ganz oder teilweise vernichtet oder wieder aus dem Inland ausgeführt werden;
 - c. eine Nachforderung im Sinne von Artikel 85 ZG mit Rücksicht auf besondere Verhältnisse die steuerpflichtige Person nach Artikel 51 unverhältnismässig belasten würde;
 - d. die mit der Zollanmeldung beauftragte Person (z. B. der Spediteur) die Steuer wegen Zahlungsunfähigkeit des Importeurs oder der Importeurin nicht weiterbelasten kann und der Importeur oder die Importeurin im Zeitpunkt der Annahme der Zollanmeldung im Inland als steuerpflichtige Person eingetragen war; von der Zahlungsunfähigkeit des Importeurs oder der Importeurin ist auszugehen, wenn die Forderung der beauftragten Person ernsthaft gefährdet erscheint.
@@ -1006,7 +1006,7 @@ Die Frist für die Einreichung eines Gesuchs beträgt:
 
 ## 1. Kapitel: Allgemeine Verfahrensbestimmungen
 
-###### Art. 65 Grundsätze[^107]
+###### Art. 65 Grundsätze[^108]
 
 <sup>1</sup> Die ESTV ist für die Erhebung und den Einzug der Inland- und der Bezugsteuer zuständig.
 
@@ -1018,7 +1018,7 @@ Die Frist für die Einreichung eines Gesuchs beträgt:
 
 <sup>5</sup> Die steuerpflichtige Person darf durch die Steuererhebung nur soweit belastet werden, als dies für die Durchsetzung dieses Gesetzes zwingend erforderlich ist.
 
-###### Art. 65a[^108] Elektronische Verfahren
+###### Art. 65a[^109] Elektronische Verfahren
 
 <sup>1</sup> Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung.
 
@@ -1030,7 +1030,7 @@ Die Frist für die Einreichung eines Gesuchs beträgt:
 
 ###### Art. 66 An- und Abmeldung als steuerpflichtige Person
 
-<sup>1</sup> Personen, die nach Artikel 10 steuerpflichtig werden, haben sich unaufgefordert innert 30 Tagen nach Beginn ihrer Steuerpflicht bei der ESTV schriftlich anzumelden. Diese teilt ihnen eine nicht übertragbare Nummer nach den Vorgaben des Bundesgesetzes vom 18. Juni 2010[^109] über die Unternehmens-Identifikationsnummer zu, die registriert wird.[^110]
+<sup>1</sup> Personen, die nach Artikel 10 steuerpflichtig werden, haben sich unaufgefordert innert 30 Tagen nach Beginn ihrer Steuerpflicht bei der ESTV schriftlich anzumelden. Diese teilt ihnen eine nicht übertragbare Nummer nach den Vorgaben des Bundesgesetzes vom 18. Juni 2010[^110] über die Unternehmens-Identifikationsnummer zu, die registriert wird.[^111]
 
 <sup>2</sup> Endet die Steuerpflicht nach Artikel 14 Absatz 2, so hat sich die steuerpflichtige Person innert 30 Tagen nach der Beendigung der unternehmerischen Tätigkeit, spätestens aber mit dem Abschluss des Liquidationsverfahrens bei der ESTV schriftlich abzumelden.
 
@@ -1058,7 +1058,7 @@ Auf schriftliche Anfrage der steuerpflichtigen Person zu den mehrwertsteuerliche
 
 <sup>1</sup> Die steuerpflichtige Person hat ihre Geschäftsbücher und Aufzeichnungen nach den handelsrechtlichen Grundsätzen zu führen. Die ESTV kann ausnahmsweise darüber hinausgehende Aufzeichnungspflichten erlassen, wenn dies für die ordnungsgemässe Erhebung der Mehrwertsteuer unerlässlich ist.
 
-<sup>2</sup> Die steuerpflichtige Person hat ihre Geschäftsbücher, Belege, Geschäftspapiere und sonstigen Aufzeichnungen bis zum Eintritt der absoluten Verjährung der Steuerforderung (Art. 42 Abs. 6) ordnungsgemäss aufzubewahren. Artikel 958*f*des Obligationenrechts[^111] bleibt vorbehalten.[^112]
+<sup>2</sup> Die steuerpflichtige Person hat ihre Geschäftsbücher, Belege, Geschäftspapiere und sonstigen Aufzeichnungen bis zum Eintritt der absoluten Verjährung der Steuerforderung (Art. 42 Abs. 6) ordnungsgemäss aufzubewahren. Artikel 958*f*des Obligationenrechts[^112] bleibt vorbehalten.[^113]
 
 <sup>3</sup> Geschäftsunterlagen, die im Zusammenhang mit der Berechnung der Einlageentsteuerung und des Eigenverbrauchs von unbeweglichen Gegenständen benötigt werden, sind während 20 Jahren aufzubewahren (Art. 31 Abs. 3 und 32 Abs. 2).
 
@@ -1104,7 +1104,7 @@ Auskunftspflichtige Drittperson ist, wer:
 
 ## 4. Kapitel: Rechte und Pflichten der Behörden
 
-### 1. Abschnitt: Geheimhaltung und Amtshilfe[^113]
+### 1. Abschnitt: Geheimhaltung und Amtshilfe[^114]
 
 ###### Art. 74 Geheimhaltung
 
@@ -1117,48 +1117,48 @@ Keine Geheimhaltungspflicht besteht:
 - a. bei Leistung von Amtshilfe nach Artikel 75 und bei Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen;
 - b. gegenüber Organen der Rechtspflege oder der Verwaltung, wenn die mit dem Vollzug dieses Gesetzes betraute Behörde durch das EFD zur Auskunftserteilung ermächtigt worden ist;
 - c. im Einzelfall gegenüber den Schuldbetreibungs- und Konkursbehörden oder bei der Anzeige von Schuldbetreibungs- und Konkursdelikten zum Nachteil der ESTV;
-- d.[^114] für die folgenden im Register der steuerpflichtigen Personen enthaltenen Informationen: Nummer, unter der er oder sie eingetragen ist, Adresse und wirtschaftliche Tätigkeit sowie Beginn und Ende der Steuerpflicht.
+- d.[^115] für die folgenden im Register der steuerpflichtigen Personen enthaltenen Informationen: Nummer, unter der er oder sie eingetragen ist, Adresse und wirtschaftliche Tätigkeit sowie Beginn und Ende der Steuerpflicht.
 
 ###### Art. 75 Amtshilfe
 
 <sup>1</sup> Die Steuerbehörden des Bundes, der Kantone, Bezirke, Kreise und Gemeinden unterstützen sich gegenseitig in der Erfüllung ihrer Aufgaben; sie haben sich kostenlos die zweckdienlichen Meldungen zu erstatten, die benötigten Auskünfte zu erteilen und Akteneinsicht zu gewähren.
 
-<sup>2</sup> Die Verwaltungsbehörden des Bundes und die autonomen eidgenössischen Anstalten und Betriebe sowie alle sonstigen nicht in Absatz 1 genannten Behörden der Kantone, Bezirke, Kreise und Gemeinden sind gegenüber der ESTV auskunftspflichtig, sofern die verlangten Auskünfte für die Durchführung dieses Gesetzes, für die Einforderung der Steuer gemäss diesem Gesetz sowie für die Erhebung der Unternehmensabgabe gemäss Bundesgesetz vom 24. März 2006[^115] über Radio und Fernsehen von Bedeutung sein können; die Auskunftserteilung hat kostenlos zu erfolgen. Auf Wunsch sind der ESTV Unterlagen kostenlos zuzustellen.[^116]
+<sup>2</sup> Die Verwaltungsbehörden des Bundes und die autonomen eidgenössischen Anstalten und Betriebe sowie alle sonstigen nicht in Absatz 1 genannten Behörden der Kantone, Bezirke, Kreise und Gemeinden sind gegenüber der ESTV auskunftspflichtig, sofern die verlangten Auskünfte für die Durchführung dieses Gesetzes, für die Einforderung der Steuer gemäss diesem Gesetz sowie für die Erhebung der Unternehmensabgabe gemäss Bundesgesetz vom 24. März 2006[^116] über Radio und Fernsehen von Bedeutung sein können; die Auskunftserteilung hat kostenlos zu erfolgen. Auf Wunsch sind der ESTV Unterlagen kostenlos zuzustellen.[^117]
 
 <sup>3</sup> Eine Auskunft darf nur verweigert werden, soweit ihr wesentliche öffentliche Interessen entgegenstehen oder die Auskunft die angefragte Behörde in der Durchführung ihrer Aufgabe wesentlich beeinträchtigen würde. Das Post- und das Fernmeldegeheimnis ist zu wahren.
 
-<sup>4</sup> Über Streitigkeiten betreffend die Auskunftspflicht von Verwaltungsbehörden des Bundes entscheidet der Bundesrat. Über Streitigkeiten betreffend die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden entscheidet das Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005[^117]), sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat.
+<sup>4</sup> Über Streitigkeiten betreffend die Auskunftspflicht von Verwaltungsbehörden des Bundes entscheidet der Bundesrat. Über Streitigkeiten betreffend die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden entscheidet das Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005[^118]), sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat.
 
 <sup>5</sup> Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen haben im Rahmen dieser Aufgaben die gleiche Auskunftspflicht wie die Behörden; Absatz 4 gilt sinngemäss.
 
-###### Art. 75a[^118] Internationale Amtshilfe
+###### Art. 75a[^119] Internationale Amtshilfe
 
 <sup>1</sup> Die ESTV kann im Rahmen ihrer Zuständigkeit ausländischen Behörden auf deren Ersuchen Amtshilfe bei der Erfüllung ihrer Aufgaben leisten, namentlich bei der Sicherstellung der ordnungsgemässen Anwendung des Mehrwertsteuerrechts und bei der Verhütung, Aufdeckung und Verfolgung von Widerhandlungen gegen das Mehrwertsteuerrecht, sofern ein völkerrechtlicher Vertrag dies vorsieht.
 
-<sup>2</sup> Sie vollzieht die Amtshilfe in analoger Anwendung der Artikel 115*a*–115*i* ZG[^119].
+<sup>2</sup> Sie vollzieht die Amtshilfe in analoger Anwendung der Artikel 115*a*–115*i* ZG[^120].
 
-### 2. Abschnitt: Datenschutz[^120]
+### 2. Abschnitt: Datenschutz[^121]
 
-###### Art. 76[^121] Datenbearbeitung
+###### Art. 76[^122] Datenbearbeitung
 
-<sup>1</sup> Die ESTV darf zur Erfüllung ihrer gesetzlichen Aufgaben besonders schützenswerte Personendaten, einschliesslich Daten über verwaltungs- und strafrechtliche Verfolgungen und Sanktionen, bearbeiten.[^122]
+<sup>1</sup> Die ESTV darf zur Erfüllung ihrer gesetzlichen Aufgaben besonders schützenswerte Personendaten, einschliesslich Daten über verwaltungs- und strafrechtliche Verfolgungen und Sanktionen, bearbeiten.[^123]
 
-<sup>2</sup> …[^123]
+<sup>2</sup> …[^124]
 
 <sup>3</sup>
 
-Zur Erfüllung ihrer Aufgaben ist sie überdies zum Profiling, einschliesslich zum Profiling mit hohem Risiko, nach dem Datenschutzgesetz vom 25. September 2020[^124] befugt:
+Zur Erfüllung ihrer Aufgaben ist sie überdies zum Profiling, einschliesslich zum Profiling mit hohem Risiko, nach dem Datenschutzgesetz vom 25. September 2020[^125] befugt:
 
 - a. für die Überprüfung und Kontrolle;
 - b. für die Feststellung der Steuerpflicht;
 - c. für die Erhebung der Steuer;
 - d. für die Verhinderung und Verfolgung von Widerhandlungen;
 - e. für die Analyse und Erstellung von Risikoprofilen;
-- f. für die Erstellung von Statistiken.[^125]
+- f. für die Erstellung von Statistiken.[^126]
 
-###### Art. 76a[^126] Informationssystem
+###### Art. 76a[^127] Informationssystem
 
-<sup>1</sup> Die ESTV betreibt ein Informationssystem zur Bearbeitung von Personendaten einschliesslich besonders schützenswerter Daten über verwaltungs- und strafrechtliche Verfolgungen und Sanktionen.[^127]
+<sup>1</sup> Die ESTV betreibt ein Informationssystem zur Bearbeitung von Personendaten einschliesslich besonders schützenswerter Daten über verwaltungs- und strafrechtliche Verfolgungen und Sanktionen.[^128]
 
 <sup>2</sup>
 
@@ -1186,27 +1186,27 @@ Das Informationssystem kann folgende Personendaten, einschliesslich besonders sc
 - d. Angaben über die Steuerverhältnisse;
 - e. Angaben über die Schuldverhältnisse und Forderungszessionen;
 - f. Angaben über Betreibungs-, Konkurs- und Arrestverfahren;
-- g.[^128] …
+- g.[^129] …
 - h. Angaben über die Befolgung von steuerrechtlichen Pflichten;
 - i. Angaben über Verdacht auf Widerhandlungen;
 - j. Angaben über Straftaten, beschlagnahmte Gegenstände und Beweismittel;
 - k. Angaben über Administrativ- und Strafverfahren sowie Amts- und Rechtshilfeverfahren.
 
-<sup>4</sup> Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte erhält für seine Aufsichtstätigkeit Zugang zum Informationssystem der ESTV.[^129]
+<sup>4</sup> Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte erhält für seine Aufsichtstätigkeit Zugang zum Informationssystem der ESTV.[^130]
 
-###### Art. 76b[^130] Datenbekanntgabe
+###### Art. 76b[^131] Datenbekanntgabe
 
-<sup>1</sup> Die Eidgenössische Finanzkontrolle hat zur Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 10 des Finanzkontrollgesetzes vom 28. Juni 1967[^131] Zugang zum Informationssystem der ESTV.
+<sup>1</sup> Die Eidgenössische Finanzkontrolle hat zur Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 10 des Finanzkontrollgesetzes vom 28. Juni 1967[^132] Zugang zum Informationssystem der ESTV.
 
-<sup>2</sup> Die ESTV darf den im BAZG mit der Erhebung und dem Einzug der Mehrwertsteuer sowie mit der Durchführung von Straf- und Administrativverfahren betrauten Personen die Personendaten aus einem Profiling, einschliesslich aus einem Profiling mit hohem Risiko, nach Artikel 76 Absatz 3 und die Daten nach Artikel 76*a* Absatz 3 bekannt geben oder im Abrufverfahren zugänglich machen, sofern dies für die Erfüllung von dessen Aufgaben nötig ist.[^132]
+<sup>2</sup> Die ESTV darf den im BAZG mit der Erhebung und dem Einzug der Mehrwertsteuer sowie mit der Durchführung von Straf- und Administrativverfahren betrauten Personen die Personendaten aus einem Profiling, einschliesslich aus einem Profiling mit hohem Risiko, nach Artikel 76 Absatz 3 und die Daten nach Artikel 76*a* Absatz 3 bekannt geben oder im Abrufverfahren zugänglich machen, sofern dies für die Erfüllung von dessen Aufgaben nötig ist.[^133]
 
-###### Art. 76c[^133] Aufbewahrung der Daten und Dokumente
+###### Art. 76c[^134] Aufbewahrung der Daten und Dokumente
 
 <sup>1</sup> Daten und Dokumente, die in Anwendung dieses Gesetzes genutzt und bearbeitet werden, sind sorgfältig und systematisch aufzubewahren und vor schädlichen Einwirkungen zu schützen.
 
 <sup>2</sup> Die gestützt auf diese Bestimmung aufbewahrten Dokumente sind den Originalen gleichgestellt.
 
-###### Art. 76d[^134] Ausführungsbestimmungen
+###### Art. 76d[^135] Ausführungsbestimmungen
 
 Der Bundesrat erlässt Ausführungsbestimmungen über:
 
@@ -1217,7 +1217,7 @@ Der Bundesrat erlässt Ausführungsbestimmungen über:
 - e. die Aufbewahrungsdauer der Daten; und
 - f. die Archivierung und Vernichtung der Daten.
 
-### 3. Abschnitt: Sicherstellung der korrekten Steuerentrichtung[^135]
+### 3. Abschnitt: Sicherstellung der korrekten Steuerentrichtung[^136]
 
 ###### Art. 77 Überprüfung
 
@@ -1241,11 +1241,11 @@ Feststellungen, die Dritte betreffen und bei einer Kontrolle nach den Absätzen 
 
 - a. der Schweizerischen Nationalbank;
 - b. einer Pfandbriefzentrale;
-- c. einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934[^136];
-- d. bei einem Finanzinstitut im Sinne des Finanzinstitutsgesetzes vom 15. Juni 2018[^137];
-- e. bei einer Finanzmarktinfrastruktur im Sinne des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^138].[^139]
+- c. einer Bank oder Sparkasse im Sinne des Bankengesetzes vom 8. November 1934[^137];
+- d. bei einem Finanzinstitut im Sinne des Finanzinstitutsgesetzes vom 15. Juni 2018[^138];
+- e. bei einer Finanzmarktinfrastruktur im Sinne des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^139].[^140]
 
-<sup>7</sup> Die Berufsgeheimnisse nach dem Bankengesetz, nach dem Finanzinstitutsgesetz und nach dem Finanzmarktinfrastrukturgesetz sind zu wahren.[^140]
+<sup>7</sup> Die Berufsgeheimnisse nach dem Bankengesetz, nach dem Finanzinstitutsgesetz und nach dem Finanzmarktinfrastrukturgesetz sind zu wahren.[^141]
 
 ###### Art. 79 Ermessenseinschätzung
 
@@ -1261,7 +1261,7 @@ Erwachsen der steuerpflichtigen Person aus der genauen Feststellung einzelner f�
 
 ###### Art. 81 Grundsätze
 
-<sup>1</sup> Die Vorschriften des VwVG[^141] sind anwendbar. Artikel 2 Absatz 1 VwVG findet auf das Mehrwertsteuerverfahren keine Anwendung.
+<sup>1</sup> Die Vorschriften des VwVG[^142] sind anwendbar. Artikel 2 Absatz 1 VwVG findet auf das Mehrwertsteuerverfahren keine Anwendung.
 
 <sup>2</sup> Die Behörden stellen den rechtserheblichen Sachverhalt von Amtes wegen fest.
 
@@ -1302,7 +1302,7 @@ Die ESTV trifft von Amtes wegen oder auf Verlangen der steuerpflichtigen Person 
 
 ###### Art. 85 Revision, Erläuterung und Berichtigung
 
-Auf die Revision, Erläuterung und Berichtigung von Einschätzungsmitteilungen, Verfügungen und Einspracheentscheiden der ESTV sind die Artikel 66–69 VwVG[^142] anwendbar.
+Auf die Revision, Erläuterung und Berichtigung von Einschätzungsmitteilungen, Verfügungen und Einspracheentscheiden der ESTV sind die Artikel 66–69 VwVG[^143] anwendbar.
 
 ## 6. Kapitel: Bezug
 
@@ -1318,9 +1318,9 @@ Auf die Revision, Erläuterung und Berichtigung von Einschätzungsmitteilungen, 
 
 <sup>5</sup> Hat die ESTV den in Betreibung gesetzten provisorisch geschuldeten Steuerbetrag nach pflichtgemässem Ermessen bestimmt, so kann gegen den Einspracheentscheid beim Bundesverwaltungsgericht Beschwerde geführt werden. Die Beschwerde hat keine aufschiebende Wirkung, es sei denn, das Gericht ordne diese auf begründetes Ersuchen hin an. Das Bundesverwaltungsgericht entscheidet endgültig.
 
-<sup>6</sup> Artikel 85*a* des Bundesgesetzes vom 11. April 1889[^143] über Schuldbetreibung und Konkurs (SchKG) ist nicht anwendbar.
+<sup>6</sup> Artikel 85*a* des Bundesgesetzes vom 11. April 1889[^144] über Schuldbetreibung und Konkurs (SchKG) ist nicht anwendbar.
 
-<sup>7</sup> Der Einzug eines Steuerbetrags nach Absatz 2 berührt die Festsetzung nach den Artikeln 72, 78 und 82 der endgültigen Steuerforderung nicht. Unterbleibt die Festsetzung der Steuerforderung wegen Untätigkeit der steuerpflichtigen Person, insbesondere weil diese weder Mängel nach Artikel 72 korrigiert noch eine Verfügung nach Artikel 82 verlangt, so gelten mit Eintritt der Festsetzungsverjährung auch die von der ESTV nach Absatz 2 bestimmten Steuerbeträge als Steuerforderung.[^144]
+<sup>7</sup> Der Einzug eines Steuerbetrags nach Absatz 2 berührt die Festsetzung nach den Artikeln 72, 78 und 82 der endgültigen Steuerforderung nicht. Unterbleibt die Festsetzung der Steuerforderung wegen Untätigkeit der steuerpflichtigen Person, insbesondere weil diese weder Mängel nach Artikel 72 korrigiert noch eine Verfügung nach Artikel 82 verlangt, so gelten mit Eintritt der Festsetzungsverjährung auch die von der ESTV nach Absatz 2 bestimmten Steuerbeträge als Steuerforderung.[^145]
 
 <sup>8</sup> Anstelle einer Zahlung des Steuerbetrags kann die steuerpflichtige Person auch Sicherheiten gemäss Artikel 93 Absatz 7 leisten.
 
@@ -1344,7 +1344,7 @@ Vorbehalten bleiben:
 - b. die Verwendung des Überschusses zur Steuersicherung nach Artikel 94 Absatz 1;
 - c. die Verwendung des Überschusses zur Verrechnung unter Bundesstellen.
 
-<sup>3</sup> Die steuerpflichtige Person kann bezahlte, aber nicht geschuldete Steuern zurückfordern, sofern die Steuerforderung noch nicht rechtskräftig ist.[^145]
+<sup>3</sup> Die steuerpflichtige Person kann bezahlte, aber nicht geschuldete Steuern zurückfordern, sofern die Steuerforderung noch nicht rechtskräftig ist.[^146]
 
 <sup>4</sup> Erfolgt die Auszahlung des Überschusses nach Absatz 1 oder die Rückerstattung nach Absatz 3 später als 60 Tage nach Eintreffen der Steuerabrechnung beziehungsweise der schriftlichen Geltendmachung des Anspruches bei der ESTV, so wird für die Zeit vom 61. Tag bis zur Auszahlung oder Rückerstattung ein Vergütungszins ausgerichtet.
 
@@ -1352,13 +1352,13 @@ Vorbehalten bleiben:
 
 <sup>1</sup> Wird der Anspruch auf Steuern, Zinsen, Kosten und Bussen nicht befriedigt, so leitet die ESTV die Betreibung ein und trifft alle zweckdienlichen zivil- und vollstreckungsrechtlichen Vorkehrungen.
 
-<sup>2</sup> Ist die Steuerforderung noch nicht rechtskräftig und wird sie bestritten, so erlässt die ESTV eine Verfügung. Bis eine rechtskräftige Verfügung vorliegt, unterbleibt die endgültige Kollokation.[^146]
+<sup>2</sup> Ist die Steuerforderung noch nicht rechtskräftig und wird sie bestritten, so erlässt die ESTV eine Verfügung. Bis eine rechtskräftige Verfügung vorliegt, unterbleibt die endgültige Kollokation.[^147]
 
 <sup>3</sup> Wird in der Betreibung Recht vorgeschlagen, so eröffnet die steuerpflichtige Person das Verfahren um Rechtsöffnung. Für die Beseitigung des Rechtsvorschlages ist die ESTV zuständig.
 
-<sup>4</sup> …[^147]
+<sup>4</sup> …[^148]
 
-<sup>5</sup> Die ESTV muss die Steuerforderung in die öffentlichen Inventare oder auf Rechnungsrufe eingeben.[^148]
+<sup>5</sup> Die ESTV muss die Steuerforderung in die öffentlichen Inventare oder auf Rechnungsrufe eingeben.[^149]
 
 <sup>6</sup> Die im Rahmen von Zwangsvollstreckungsverfahren anfallenden Steuern stellen Verwertungskosten dar.
 
@@ -1386,7 +1386,7 @@ Vorbehalten bleiben:
 
 <sup>5</sup> Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des Jahres ein, in dem der Anspruch rechtskräftig geworden ist.
 
-<sup>6</sup> Wird über eine Steuerforderung ein Verlustschein ausgestellt, so richtet sich die Bezugsverjährung nach den Bestimmungen des SchKG[^149].
+<sup>6</sup> Wird über eine Steuerforderung ein Verlustschein ausgestellt, so richtet sich die Bezugsverjährung nach den Bestimmungen des SchKG[^150].
 
 ###### Art. 92 Steuererlass
 
@@ -1406,7 +1406,7 @@ Die ESTV kann rechtskräftig festgesetzte Steuern ganz oder teilweise erlassen, 
 
 <sup>5</sup> Das Steuererlassverfahren ist kostenfrei. Dem Gesuchsteller oder der Gesuchstellerin können indessen die Kosten ganz oder teilweise auferlegt werden, wenn er oder sie ein offensichtlich unbegründetes Gesuch eingereicht hat.
 
-<sup>6</sup> …[^150]
+<sup>6</sup> …[^151]
 
 ## 7. Kapitel: Steuersicherung
 
@@ -1424,7 +1424,7 @@ Die ESTV kann Steuern, Zinsen und Kosten, auch wenn sie weder rechtskräftig fes
 
 <sup>2</sup> Verzichtet die steuerpflichtige Person auf die Befreiung von der Steuerpflicht (Art. 11) oder optiert sie für die Versteuerung von ausgenommenen Leistungen (Art. 22), so kann die ESTV von ihr die Leistung von Sicherheiten gemäss Absatz 7 verlangen.
 
-<sup>3</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG[^151]. Die Einsprache gegen die Sicherstellungsverfügung ist ausgeschlossen.
+<sup>3</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG[^152]. Die Einsprache gegen die Sicherstellungsverfügung ist ausgeschlossen.
 
 <sup>4</sup> Gegen die Verfügung kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
@@ -1481,9 +1481,11 @@ Mit Busse bis zu 800 000 Franken wird bestraft, wer die Steuerforderung zulasten
 
 ###### Art. 97 Strafzumessung und qualifizierte Steuerhinterziehung
 
-1 Die Busse wird in Anwendung von Artikel 106 Absatz 3 des Strafgesetzbuches[^152] (StGB) bemessen; dabei kann Artikel 34 StGB sinngemäss herangezogen werden. Sofern der durch die Tat erzielte Steuervorteil höher ist als die Strafdrohung, kann die Busse bei vorsätzlicher Begehung bis zum Doppelten des Steuervorteils erhöht werden.
+<sup>1</sup> Die Busse wird in Anwendung von Artikel 106 Absatz 3 des Strafgesetzbuches[^153] (StGB) bemessen; dabei kann Artikel 34 StGB sinngemäss herangezogen werden. Sofern der durch die Tat erzielte Steuervorteil höher ist als die Strafdrohung, kann die Busse bei vorsätzlicher Begehung bis zum Doppelten des Steuervorteils erhöht werden.
 
-2 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu zwei Jahren erkannt werden. Als erschwerende Umstände gelten:
+<sup>2</sup>
+
+Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu zwei Jahren erkannt werden. Als erschwerende Umstände gelten:
 
 - a. das Anwerben einer oder mehrerer Personen für eine Widerhandlung gegen das Mehrwertsteuerrecht;
 - b. das gewerbsmässige Verüben von Widerhandlungen gegen das Mehrwertsteuerrecht.
@@ -1508,11 +1510,11 @@ Wer Gegenstände, von denen er weiss oder annehmen muss, dass die darauf geschul
 
 ###### Art. 100 Widerhandlung im Geschäftsbetrieb
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^153] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^154] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 
 ###### Art. 101 Konkurrenz
 
-<sup>1</sup> Die Artikel 7, 9, 11 und 12 Absatz 4 und 13 VStrR[^154] sind nicht anwendbar.
+<sup>1</sup> Die Artikel 7, 9, 11 und 12 Absatz 4 und 13 VStrR[^155] sind nicht anwendbar.
 
 <sup>2</sup> Eine Bestrafung nach Artikel 98 Buchstabe a dieses Gesetzes schliesst eine Bestrafung nach den Artikeln 96 und 97 nicht aus.
 
@@ -1533,19 +1535,19 @@ Zeigt die steuerpflichtige Person eine Widerhandlung gegen dieses Gesetz an, bev
 
 <sup>2</sup> Zeigt eine nicht steuerpflichtige Person, die eine Widerhandlung gegen dieses Gesetz begangen oder an einer solchen teilgenommen hat, die Widerhandlung an, so wird von einer Strafverfolgung abgesehen.
 
-<sup>3</sup> Die Selbstanzeige einer juristischen Person erfolgt durch ihre Organe oder Vertreter und Vertreterinnen. Die Solidarhaftung gemäss Artikel 12 Absatz 3 VStrR[^155] der Organe oder der Vertreter und Vertreterinnen wird aufgehoben und von einer Strafverfolgung wird abgesehen.
+<sup>3</sup> Die Selbstanzeige einer juristischen Person erfolgt durch ihre Organe oder Vertreter und Vertreterinnen. Die Solidarhaftung gemäss Artikel 12 Absatz 3 VStrR[^156] der Organe oder der Vertreter und Vertreterinnen wird aufgehoben und von einer Strafverfolgung wird abgesehen.
 
 <sup>4</sup> Eine Korrektur der Abrechnung nach Artikel 72 Absatz 2 gilt als Selbstanzeige.
 
 ###### Art. 103 Strafverfolgung
 
-<sup>1</sup> Auf die Strafverfolgung ist mit Ausnahme der Artikel 63 Absätze 1 und 2, 69 Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4 das VStrR[^156] anwendbar.
+<sup>1</sup> Auf die Strafverfolgung ist mit Ausnahme der Artikel 63 Absätze 1 und 2, 69 Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4 das VStrR[^157] anwendbar.
 
 <sup>2</sup> Die Strafverfolgung obliegt bei der Inlandsteuer und bei der Bezugsteuer der ESTV, bei der Einfuhrsteuer dem BAZG.
 
 <sup>3</sup> In Strafsachen mit engem Sachzusammenhang, bei denen sowohl die Zuständigkeit der ESTV als auch die des BAZG gegeben ist, kann die ESTV im Einvernehmen mit dem BAZG die Vereinigung der Strafverfolgung bei einer der beiden Behörden beschliessen.
 
-<sup>4</sup> Die Strafverfolgung kann unterbleiben, wenn Schuld und Tatfolgen gering sind (Art. 52 StGB[^157]). In diesen Fällen wird eine Nichtanhandnahme- oder Einstellungsverfügung erlassen.
+<sup>4</sup> Die Strafverfolgung kann unterbleiben, wenn Schuld und Tatfolgen gering sind (Art. 52 StGB[^158]). In diesen Fällen wird eine Nichtanhandnahme- oder Einstellungsverfügung erlassen.
 
 <sup>5</sup> Hat die zuständige Behörde auch andere strafbare Handlungen, für welche das VStrR anwendbar ist, zu untersuchen oder zu beurteilen, so gilt Absatz 1 für alle strafbaren Handlungen.
 
@@ -1566,13 +1568,13 @@ Zeigt die steuerpflichtige Person eine Widerhandlung gegen dieses Gesetz an, bev
 Das Recht, eine Strafuntersuchung einzuleiten, verjährt:
 
 - a. bei Verletzung von Verfahrenspflichten: im Zeitpunkt der Rechtskraft der Steuerforderung, welche im Zusammenhang mit dieser Tat steht;
-- b.[^158]
+- b.[^159]
   im Bereich der Inland- und der Bezugsteuer:
   - 1. bei Übertretungen nach Artikel 96 Absätze 1–3: sechs Monate nach Eintritt der Rechtskraft der entsprechenden Steuerforderung,
   - 2. bei der Steuerhinterziehung nach Artikel 96 Absatz 4: zwei Jahre nach Eintritt der Rechtskraft der entsprechenden Steuerforderung,
-  - 3. bei Vergehen nach Artikel 97 Absatz 2 sowie bei Vergehen nach den Artikeln 14–17 VStrR[^159]: sieben Jahre nach Ablauf der betreffenden Steuerperiode;
-- c.[^160] im Bereich der Einfuhrsteuer: für alle Vergehen und Übertretungen nach den Artikeln 96, 97 Absatz 2 und 99 sowie bei Vergehen nach den Artikeln 14–17 VStrR: in sieben Jahren;
-- d. und e.[^161] …
+  - 3. bei Vergehen nach Artikel 97 Absatz 2 sowie bei Vergehen nach den Artikeln 14–17 VStrR[^160]: sieben Jahre nach Ablauf der betreffenden Steuerperiode;
+- c.[^161] im Bereich der Einfuhrsteuer: für alle Vergehen und Übertretungen nach den Artikeln 96, 97 Absatz 2 und 99 sowie bei Vergehen nach den Artikeln 14–17 VStrR: in sieben Jahren;
+- d. und e.[^162] …
 
 <sup>2</sup> Die Verfolgungsverjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist eine Strafverfügung oder ein erstinstanzliches Urteil ergangen ist.
 
@@ -1587,7 +1589,7 @@ Die Verjährung für die Leistungs- und Rückleistungspflicht gemäss Artikel 12
 
 ###### Art. 106 Bezug und Verjährung der Bussen und Kosten
 
-<sup>1</sup> Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden im Verfahren nach den Artikeln 86–90 bezogen. Artikel 36 StGB[^162] ist anwendbar.
+<sup>1</sup> Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden im Verfahren nach den Artikeln 86–90 bezogen. Artikel 36 StGB[^163] ist anwendbar.
 
 <sup>2</sup> Die Bezugsverjährung richtet sich nach Artikel 91.
 
@@ -1601,9 +1603,9 @@ Die Verjährung für die Leistungs- und Rückleistungspflicht gemäss Artikel 12
 
 Der Bundesrat:
 
-- a. regelt die Entlastung von der Mehrwertsteuer für Begünstigte nach Artikel 2 des Gaststaatgesetzes vom 22. Juni 2007[^163], die von der Steuerpflicht befreit sind;
+- a. regelt die Entlastung von der Mehrwertsteuer für Begünstigte nach Artikel 2 des Gaststaatgesetzes vom 22. Juni 2007[^164], die von der Steuerpflicht befreit sind;
 - b. bestimmt, unter welchen Voraussetzungen den Abnehmern und Abnehmerinnen mit Wohn- oder Geschäftssitz im Ausland die Steuer auf den an sie im Inland ausgeführten Leistungen sowie auf ihren Einfuhren bei Gewährung des Gegenrechts durch das Land ihres Wohn- oder Geschäftssitzes vergütet werden kann; dabei haben grundsätzlich die gleichen Anforderungen zu gelten, wie sie bei inländischen steuerpflichtigen Personen in Bezug auf den Vorsteuerabzug bestehen;
-- c.[^164] regelt die mehrwertsteuerrechtliche Behandlung von Leistungen an Personen, die zum Personal gehören und zugleich eng verbundene Personen sind; er beachtet dabei die Behandlung dieser Leistungen bei der direkten Bundessteuer und kann Ausnahmen von Artikel 24 Absatz 2 festlegen.
+- c.[^165] regelt die mehrwertsteuerrechtliche Behandlung von Leistungen an Personen, die zum Personal gehören und zugleich eng verbundene Personen sind; er beachtet dabei die Behandlung dieser Leistungen bei der direkten Bundessteuer und kann Ausnahmen von Artikel 24 Absatz 2 festlegen.
 
 <sup>2</sup> Der Bundesrat kann von diesem Gesetz abweichende Bestimmungen über die Besteuerung der Umsätze und der Einfuhr von Münz- und Feingold erlassen.
 
@@ -1619,7 +1621,7 @@ Das EFD:
 
 ###### Art. 109 Konsultativgremium
 
-<sup>1</sup> Der Bundesrat kann ein Konsultativgremium, bestehend aus Vertretern und Vertreterinnen der steuerpflichtigen Personen, der Kantone, der Wissenschaft, der Steuerpraxis und der Konsumenten und Konsumentinnen, einsetzen.[^165]
+<sup>1</sup> Der Bundesrat kann ein Konsultativgremium, bestehend aus Vertretern und Vertreterinnen der steuerpflichtigen Personen, der Kantone, der Wissenschaft, der Steuerpraxis und der Konsumenten und Konsumentinnen, einsetzen.[^166]
 
 <sup>2</sup> Das Konsultativgremium berät Anpassungen dieses Gesetzes sowie der gestützt darauf erlassenen Ausführungsbestimmungen und Praxisfestlegungen bezüglich der Auswirkungen auf die steuerpflichtigen Personen und die Volkswirtschaft.
 
@@ -1629,13 +1631,13 @@ Das EFD:
 
 ###### Art. 110 Aufhebung bisherigen Rechts
 
-Das Mehrwertsteuergesetz vom 2. September 1999[^166] wird aufgehoben.
+Das Mehrwertsteuergesetz vom 2. September 1999[^167] wird aufgehoben.
 
 ###### Art. 111 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^167]
+…[^168]
 
 ## 3. Kapitel: Übergangsbestimmungen
 
@@ -1663,11 +1665,11 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 ###### Art. 115 Änderung der Steuersätze
 
-<sup>1</sup> Bei einer Änderung der Steuersätze gelten die Artikel 112 und 113 sinngemäss. Der Bundesrat passt die in Artikel 37 Absatz 1 festgelegten Höchstbeträge angemessen an.[^168]
+<sup>1</sup> Bei einer Änderung der Steuersätze gelten die Artikel 112 und 113 sinngemäss. Der Bundesrat passt die in Artikel 37 Absatz 1 festgelegten Höchstbeträge angemessen an.[^169]
 
 <sup>2</sup> Für die Abrechnung der Steuerbeträge mit den bisherigen Sätzen sind den steuerpflichtigen Personen genügend lange Fristen einzuräumen, die sich nach der Natur der Liefer- und Dienstleistungsverträge richten.
 
-###### Art. 115a[^169] Übergangsbestimmung zur Änderung vom 30. September 2016
+###### Art. 115a[^170] Übergangsbestimmung zur Änderung vom 30. September 2016
 
 Auf Sammlerstücken wie Kunstgegenständen, Antiquitäten und dergleichen, für die bei Inkrafttreten der Änderung vom 30. September 2016 bereits Vorsteuer abgezogen wurde, ist der Vorsteuerabzug nicht rückgängig zu machen, sofern der Verkauf im Inland erfolgt und auf dem gesamten Verkaufspreis die Mehrwertsteuer entrichtet wird.
 
@@ -1675,13 +1677,13 @@ Auf Sammlerstücken wie Kunstgegenständen, Antiquitäten und dergleichen, für 
 
 ###### Art. 116
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^170]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^171]
 
-<sup>2</sup> Es tritt unter Vorbehalt von Absatz 3 am 1. Januar 2010 in Kraft. Der Bundesrat bestimmt das Inkrafttreten der Artikel 34 Absatz 3 und 78 Absatz 4.[^171]
+<sup>2</sup> Es tritt unter Vorbehalt von Absatz 3 am 1. Januar 2010 in Kraft. Der Bundesrat bestimmt das Inkrafttreten der Artikel 34 Absatz 3 und 78 Absatz 4.[^172]
 
 <sup>3</sup> Wird das Referendum ergriffen und wird das Gesetz in der Volksabstimmung angenommen, so bestimmt der Bundesrat das Inkrafttreten.
 
-# Übergangsbestimmung zur Änderung vom 19. März 2010[^172]
+# Übergangsbestimmung zur Änderung vom 19. März 2010[^173]
 
 [^1]: SR 101
 [^2]: BBl 2008 6885
@@ -1735,123 +1737,124 @@ Auf Sammlerstücken wie Kunstgegenständen, Antiquitäten und dergleichen, für 
 [^50]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^51]: Eingefügt durch Ziff. I 2 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zoll-freiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
 [^52]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^53]: Fassung des ersten Teilsatzes gemäss Ziff. I der V vom 8. Nov. 2017 über die befristete Anhebung der Mehrwertsteuersätze zur Finanzierung des Ausbaus der Eisenbahninfrastruktur, in Kraft vom 1. Jan. 2018, längstens bis zum 31. Dez. 2030 (AS 2017 6305).
-[^54]: Fassung gemäss Ziff. I der V vom 8. Nov. 2017 über die befristete Anhebung der Mehrwertsteuersätze zur Finanzierung des Ausbaus der Eisenbahninfrastruktur, in Kraft vom 1. Jan. 2018, längstens bis zum 31. Dez. 2030 (AS 2017 6305).
+[^53]: Fassung gemäss Ziff. I der V vom 9. Dez. 2022 über die Anhebung der Mehrwertsteuer- sätze zur Zusatzfinanzierung der AHV, in Kraft seit 1. Jan. 2024 (AS 2022 863).
+[^54]: Fassung gemäss Ziff. I der V vom 9. Dez. 2022 über die Anhebung der Mehrwertsteuer- sätze zur Zusatzfinanzierung der AHV, in Kraft seit 1. Jan. 2024 (AS 2022 863).
 [^55]: Fassung gemäss Anhang Ziff. II 3 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
 [^56]: SR 817.0
 [^57]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^58]: Fassung gemäss Ziff. IV des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^59]: Fassung gemäss Ziff. II 1 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7667; BBl 2017 3429 3443).
-[^60]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-[^61]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^59]: Fassung gemäss Ziff. I der V vom 9. Dez. 2022 über die Anhebung der Mehrwertsteuer- sätze zur Zusatzfinanzierung der AHV, in Kraft seit 1. Jan. 2024 (AS 2022 863).
+[^60]: Fassung gemäss Ziff. II 1 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7667; BBl 2017 3429 3443).
+[^61]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
 [^62]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^63]: Fassung gemäss Ziff. I der V vom 8. Nov. 2017 über die befristete Anhebung der Mehrwertsteuersätze zur Finanzierung des Ausbaus der Eisenbahninfrastruktur, in Kraft vom 1. Jan. 2018, längstens bis zum 31. Dez. 2030 (AS 2017 6305).
-[^64]: Ursprünglich: Abs. 4. Ursprünglicher Abs. 3 aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^65]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^63]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^64]: Fassung gemäss Ziff. I der V vom 9. Dez. 2022 über die Anhebung der Mehrwertsteuer- sätze zur Zusatzfinanzierung der AHV, in Kraft seit 1. Jan. 2024 (AS 2022 863).
+[^65]: Ursprünglich: Abs. 4. Ursprünglicher Abs. 3 aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^66]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^67]: SR 642.11
-[^68]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^69]: Noch nicht in Kraft (AS 2009 5203).
-[^70]: Fassung gemäss Ziff. I der V vom 8. Nov. 2017 über die befristete Anhebung der Mehrwertsteuersätze zur Finanzierung des Ausbaus der Eisenbahninfrastruktur, in Kraft vom 1. Jan. 2018, längstens bis zum 31. Dez. 2030 (AS 2017 6305).
-[^71]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^72]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^73]: SR 642.11
-[^74]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^75]: SR 221.301
-[^76]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^67]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^68]: SR 642.11
+[^69]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^70]: Noch nicht in Kraft (AS 2009 5203).
+[^71]: Fassung gemäss Ziff. I der V vom 9. Dez. 2022 über die Anhebung der Mehrwertsteuer- sätze zur Zusatzfinanzierung der AHV, in Kraft seit 1. Jan. 2024 (AS 2022 863).
+[^72]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^73]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^74]: SR 642.11
+[^75]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^76]: SR 221.301
 [^77]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^78]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^79]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^80]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^79]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^80]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^81]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^82]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^83]: SR 631.0
-[^84]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^85]: Ausdruck gemäss Ziff. I 18 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^86]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^87]: SR 631.0
-[^88]: Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zoll-freiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
-[^89]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^90]: SR 631.0
-[^91]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^82]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^83]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^84]: SR 631.0
+[^85]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^86]: Ausdruck gemäss Ziff. I 18 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^87]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^88]: SR 631.0
+[^89]: Fassung gemäss Ziff. I 2 des BG vom 17. Dez. 2010 über den Einkauf von Waren in Zoll-freiläden auf Flughäfen, in Kraft seit 1. Juni 2011 (AS 2011 1743; BBl 2010 2169).
+[^90]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^91]: SR 631.0
 [^92]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^93]: SR 631.0
-[^94]: Die Berichtigung der RedK der BVers vom 28. April 2016, veröffentlicht am 10. Mai 2016, betrifft nur den französischen Text (AS 2016 1357).
+[^93]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^94]: SR 631.0
 [^95]: Die Berichtigung der RedK der BVers vom 28. April 2016, veröffentlicht am 10. Mai 2016, betrifft nur den französischen Text (AS 2016 1357).
-[^96]: Fassung gemäss Ziff. I der V vom 8. Nov. 2017 über die befristete Anhebung der Mehrwertsteuersätze zur Finanzierung des Ausbaus der Eisenbahninfrastruktur, in Kraft vom 1. Jan. 2018, längstens bis zum 31. Dez. 2030 (AS 2017 6305).
-[^97]: SR 631.0
+[^96]: Die Berichtigung der RedK der BVers vom 28. April 2016, veröffentlicht am 10. Mai 2016, betrifft nur den französischen Text (AS 2016 1357).
+[^97]: Fassung gemäss Ziff. I der V vom 9. Dez. 2022 über die Anhebung der Mehrwertsteuer- sätze zur Zusatzfinanzierung der AHV, in Kraft seit 1. Jan. 2024 (AS 2022 863).
 [^98]: SR 631.0
-[^99]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^100]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^101]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^102]: SR 631.0
+[^99]: SR 631.0
+[^100]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^101]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^102]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^103]: SR 631.0
 [^104]: SR 631.0
-[^105]: SR 172.021
-[^106]: SR 631.0
-[^107]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^105]: SR 631.0
+[^106]: SR 172.021
+[^107]: SR 631.0
 [^108]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
-[^109]: SR 431.03
-[^110]: Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-[^111]: SR 220
-[^112]: Fassung des zweiten Satzes gemäss Anhang Ziff. 4 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^113]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^114]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-[^115]: SR 784.40
-[^116]: Fassung gemäss Anhang Ziff. 3 des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^117]: SR 173.110
-[^118]: Eingefügt durch Anhang Ziff. 3 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-[^119]: SR 631.0
-[^120]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^121]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^122]: Fassung gemäss Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^123]: Aufgehoben durch Anhang Ziff. 18 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^124]: SR 235.1
-[^125]: Eingefügt durch Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^126]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^127]: Fassung gemäss Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^128]: Aufgehoben durch Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^129]: Eingefügt durch Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^130]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^131]: SR 614.0
-[^132]: Fassung gemäss Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^133]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^109]: Eingefügt durch Ziff. I 2 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^110]: SR 431.03
+[^111]: Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+[^112]: SR 220
+[^113]: Fassung des zweiten Satzes gemäss Anhang Ziff. 4 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^114]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^115]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+[^116]: SR 784.40
+[^117]: Fassung gemäss Anhang Ziff. 3 des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^118]: SR 173.110
+[^119]: Eingefügt durch Anhang Ziff. 3 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+[^120]: SR 631.0
+[^121]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^122]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^123]: Fassung gemäss Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^124]: Aufgehoben durch Anhang Ziff. 18 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^125]: SR 235.1
+[^126]: Eingefügt durch Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^127]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^128]: Fassung gemäss Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^129]: Aufgehoben durch Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^130]: Eingefügt durch Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^131]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^132]: SR 614.0
+[^133]: Fassung gemäss Anhang 1 Ziff. II 49 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^134]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^135]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^136]: SR 952.0
-[^137]: SR 954.1
-[^138]: SR 958.1
-[^139]: Fassung gemäss Anhang Ziff. II 8 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^140]: Eingefügt durch Anhang Ziff. II 8 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^141]: SR 172.021
+[^136]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^137]: SR 952.0
+[^138]: SR 954.1
+[^139]: SR 958.1
+[^140]: Fassung gemäss Anhang Ziff. II 8 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^141]: Eingefügt durch Anhang Ziff. II 8 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^142]: SR 172.021
-[^143]: SR 281.1
-[^144]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^143]: SR 172.021
+[^144]: SR 281.1
 [^145]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
 [^146]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^147]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^148]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^149]: SR 281.1
-[^150]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^151]: SR 281.1
-[^152]: SR 311.0
-[^153]: SR 313.0
+[^147]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^148]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^149]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^150]: SR 281.1
+[^151]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^152]: SR 281.1
+[^153]: SR 311.0
 [^154]: SR 313.0
 [^155]: SR 313.0
 [^156]: SR 313.0
-[^157]: SR 311.0
-[^158]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^159]: SR 313.0
-[^160]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^161]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^162]: SR 311.0
-[^163]: SR 192.12
-[^164]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^165]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^166]: [AS 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 Anhang Ziff. II 5; 2005 4545 Anhang Ziff. 2; 2006 2197 Anhang Ziff. 52, 2673, 5379 Anhang Ziff. II 5; 2007 1411 Anhang Ziff. 7, 3425 Anhang Ziff. 1, 6637 Anhang Ziff. II 5]
-[^167]: Die Änderungen können unter AS 2009 5203 konsultiert werden.
-[^168]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^169]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615). Die Berichtigung der RedK der BVers vom 30. Aug. 2017 betrifft nur den italienischen Text (AS 2017 4857).
-[^170]: Die Referendumsfrist für dieses Gesetz ist am 1. Oktober 2009 unbenützt abgelaufen (BBl 2009 4407).
-[^171]: Art. 78 Abs. 4 tritt am 1. Jan. 2012 in Kraft (AS 2011 4737).
-[^172]: AS 2011 1167; BBl 2008 7733. Gegenstandslos aufgrund von Art. 21 Abs. 2 Ziff. 28 Bst. c hiervor, in Kraft seit 1. Jan. 2018.
+[^157]: SR 313.0
+[^158]: SR 311.0
+[^159]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^160]: SR 313.0
+[^161]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^162]: Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^163]: SR 311.0
+[^164]: SR 192.12
+[^165]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^166]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^167]: [AS 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 Anhang Ziff. II 5; 2005 4545 Anhang Ziff. 2; 2006 2197 Anhang Ziff. 52, 2673, 5379 Anhang Ziff. II 5; 2007 1411 Anhang Ziff. 7, 3425 Anhang Ziff. 1, 6637 Anhang Ziff. II 5]
+[^168]: Die Änderungen können unter AS 2009 5203 konsultiert werden.
+[^169]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^170]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615). Die Berichtigung der RedK der BVers vom 30. Aug. 2017 betrifft nur den italienischen Text (AS 2017 4857).
+[^171]: Die Referendumsfrist für dieses Gesetz ist am 1. Oktober 2009 unbenützt abgelaufen (BBl 2009 4407).
+[^172]: Art. 78 Abs. 4 tritt am 1. Jan. 2012 in Kraft (AS 2011 4737).
+[^173]: AS 2011 1167; BBl 2008 7733. Gegenstandslos aufgrund von Art. 21 Abs. 2 Ziff. 28 Bst. c hiervor, in Kraft seit 1. Jan. 2018.
