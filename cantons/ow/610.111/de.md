@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.111"
 title: "Ausführungsbestimmungen über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton"
 lang: "de"
-version: "2021-10-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/610.111/versions/1723/show_as_json"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/610.111/versions/1845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13325"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen<br>über den Vollzug des Finanzhaushaltsgesetzes durch 
 
 (AB FHG)
 
-vom 27.11.2012 (Stand 01.10.2021)
+vom 27.11.2012 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -69,7 +69,7 @@ beschliesst:
 - b. vor der Bestätigung der materiellen Richtigkeit eines Beleges wird geprüft, ob die Rechnung korrekt auf den Kanton ausgestellt wurde, ob die auf dem Beleg verrechnete Leistung dem Auftrag entsprechend richtig erfolgt ist; geprüft wird auch der verrechnete Preis sowie die Berechtigung von Zuschlägen und Abzügen; bei Zahlungen ohne Gegenleistung erfolgt die materielle Prüfung aufgrund der Rechtsgrundlagen;
 - c. vor der Bestätigung der formellen Richtigkeit wird geprüft, ob der Beleg ordnungsgemäss erstellt ist und zwingend folgende Angaben enthält:
   -  Name, Vorname und vollständige Adresse des Begünstigten bzw. des Kontoinhabers,
-  -  Gültige Kontoverbindung im IBAN-Format,
+  -  Gültige Kontoverbindung im IBAN-Format (QR-IBAN),
   -  Auszahlungsbetrag;
 - d. vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob die Rechenvorgänge stimmen und allfällige Rabatte und Skonti abgezogen worden sind.
 
@@ -84,47 +84,45 @@ beschliesst:
 - e. das Entgelt für die Leistung;
 - f. den anwendbaren Steuersatz und den vom Entgelt geschuldeten Steuerbetrag; schliesst das Entgelt die Steuer ein, so genügt die Angabe des anwendbaren Steuersatzes.
 
-<sup>4</sup> Die Rechnungen werden innerhalb der vereinbarten Zahlungsfrist beglichen. Die Auszahlung erfolgt in der Regel einmal wöchentlich, jeweils am Donnerstag. Rechnungen, die bis am Dienstagmorgen bei der Finanzverwaltung eingehen, werden für den Zahllauf vom Donnerstag berücksichtigt, wenn die Zahlungsfälligkeit gegeben ist.
+<sup>4</sup> Die Rechnungen werden innerhalb der vereinbarten Zahlungsfrist beglichen. Die Auszahlung erfolgt in der Regel einmal wöchentlich, jeweils am Freitag. Rechnungen, die im Kreditorenworkflow bis am Donnerstagabend korrekt kontiert und schlussvisiert sind, werden für den Zahllauf am darauffolgenden Freitag berücksichtigt, wenn die Zahlungsfälligkeit gegeben ist. \*
 
 <sup>5</sup> Die materielle, formelle und rechnerische Richtigkeit wird von den Anweisungsberechtigten auf dem Beleg bzw. der Verfügung mit einem Visum bestätigt. Der Beleg bzw. die Verfügung ist departementsintern gegenzuzeichnen, in der Regel durch die sachbearbeitende oder eine zweite, anweisungsberechtigte Person, sofern er nicht der Departementsvorsteherin oder dem Departementsvorsteher zum Endvisum nach Art. 6 dieser Ausführungsbestimmungen vorgelegt werden muss.
+
+<sup>6</sup> Damit Rechnungsbelege korrekt durch den Kreditorenworkflowprozess laufen, ist bei der Leistungsbestellung der Leistungserbringerin oder dem Leistungserbringer zwingend die Referenz-Nummer anzugeben. Belege können der Finanzverwaltung entweder per E-Mail oder per Post zugestellt werden, vorbehalten bleibt Art. 8 dieser Ausführungsbestimmungen. Elektronische Belege müssen im PDF-Format übermittelt werden. Die gleichzeitige Zustellung desselben Belegs per E-Mail und per Post ist zwingend zu unterlassen. \*
 
 ###### Art. 6 Endvisierung
 
 <sup>1</sup> Die Departementsvorsteherin oder der Departementsvorsteher können darüber hinaus allgemein oder in besonderen Fällen verlangen, dass ihnen Belege zum Endvisum vorgelegt werden. In jedem Fall aber müssen der Departementsvorsteherin oder dem Departementsvorsteher zum Endvisum vorgelegt werden:
 
 - a. Zahlungsanweisungen zugunsten der Amtsleiterinnen und Amtsleiter sowie der Departementssekretärinnen und -sekretäre selbst (d. h. insbesondere Spesenabrechnungen);
-- b. Zahlungsanweisungen betreffend Feierlichkeiten, Empfänge und Ehrenkosten;
+- b. \* …
 - c. Zahlungsanweisungen für gebundene und frei bestimmbare Ausgaben über Fr. 10 000.– im Einzelfall; vorbehalten bleiben weitergehende Ermächtigungen durch die Departementsvorsteherin oder den Departementsvorsteher, welche dem Finanzdepartement und der Finanzkontrolle gemäss Art. 4 Abs. 2 dieser Ausführungsbestimmungen gemeldet werden müssen.
 
 <sup>2</sup> Zahlungsanweisungen zugunsten der Visumsberechtigten selbst (d. h. insbesondere Spesenabrechnungen) müssen der vorgesetzten Person zum Endvisum vorgelegt werden. Davon ausgenommen sind Zahlungsanweisungen zugunsten der Regierungsräte und des Landschreibers.
 
 ## 1.4. Übrige Bereiche
 
-###### Art. 7 Büromaterial und -mobiliar, Druckaufträge sowie Informatikbeschaffung
+###### Art. 7 Büromobiliar und Informatikbeschaffung \*
 
-<sup>1</sup> Die Bestellung von Büromaterial oder Büromaschinen erfolgt über die von der Materialzentrale bezeichneten Lieferanten. Druckaufträge müssen den Anforderungen des „Corporate Designs“ entsprechen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Bestellung von Büromobiliar hat in Absprache mit der Abteilung Hochbau und Energie zu erfolgen.
+<sup>2</sup> Die Bestellung von Büromobiliar hat in Absprache mit dem Hochbauamt zu erfolgen. \*
 
 <sup>3</sup> Für die Informatikbeschaffung, ausgenommen diejenige der Schulen, ist das Informatikleistungszentrum Obwalden/Nidwalden (ILZ) zuständig. Ebenso müssen in der Regel die Peripherie-Geräte (Kabel, Maus, Stecker, Tablet, Smartphones usw.) über das ILZ bezogen oder der Bezug mit dem ILZ abgestimmt werden.
 
 ###### Art. 8 Gehalts- und Spesenabrechnungen
 
-<sup>1</sup> Die Auszahlung erfolgt in der Regel am 25. des Monats. Ist der 25. des Monats kein Bank-Valutatag, erfolgt die Auszahlung am vorhergehenden Valuta-Tag. Damit variable Lohnbelege in der Lohnverarbeitung des entsprechenden Monats berücksichtigt werden, müssen diese bis zum 15. des Monats bei der Finanzverwaltung eintreffen.
+<sup>1</sup> Die Auszahlung erfolgt in der Regel am 25. des Monats. Ist der 25. des Monats kein Bank-Valutatag, erfolgt die Auszahlung am vorhergehenden Valuta-Tag. Damit variable Lohnbelege (keine Spesenabrechnungen) in der Lohnverarbeitung des entsprechenden Monats berücksichtigt werden, müssen diese bis zum 15. des Monats bei der Finanzverwaltung eintreffen. \*
 
-<sup>2</sup> Spesenabrechnungen werden in der Regel quartalsweise mit den Formularen des Personalamtes abgerechnet. Amtsstellen mit weitergehenden Anforderungen können in Absprache mit der Finanzverwaltung eigene Spesenabrechnungsformulare benützen.
+<sup>2</sup> Für Spesenabrechnungen müssen die Formulare des Personalamtes verwendet werden. Der abzurechnende Spesenbeleg ist zusammen mit den dazugehörenden Kaufquittungen und weiteren Nachweisen in einer PDF-Datei zusammenzufassen und digital einzureichen. Die Finanzverwaltung kann Abweichungen davon festlegen. \*
 
-<sup>3</sup> Die Spesenabrechnungen für das letzte Quartal des Jahres müssen gemäss besonderer Weisung anfangs Januar bei der Finanzverwaltung eintreffen.
+<sup>2a</sup> Die Kontierung, Visierung sowie Auszahlung der Spesen erfolgt grundsätzlich über den Kreditorenworkflow der Kreditorenbuchhaltung. Für Auswertungs- sowie Kontrollzwecke sind die Spesenarten Reisekosten und Halbtax separat und detailliert im Kreditorenworkflow zu erfassen. \*
 
-<sup>4</sup> Bei Vereinbarungen mit unselbstständig erwerbenden Dritten gilt bezüglich der Abrechnung mit den Sozialversicherungen:
+<sup>3</sup> Die letzten Spesenabrechnungen des Jahres müssen den Kreditorenworkflowprozess bis am 20. Januar des neuen Jahres durchlaufen haben, damit der Aufwand in das richtige Buchhaltungsjahr verbucht werden kann. \*
 
-- a. bei Entschädigungen unter dem jährlichen AHV-Freibeitrag werden die Abzüge nur getätigt, wenn das Personalamt sowie die Finanzverwaltung eine entsprechende Mitteilung erhalten;
-- b. bei Entschädigungen über dem jährlichen AHV-Freibetrag müssen die Sozialabgaben zwingend abgerechnet werden; in den Vereinbarungen muss darauf hingewiesen werden;
-- c. sobald bei einem Einsatz acht Stunden pro Kalenderwoche erreicht werden, erfolgt die Versicherung gegen Nichtbetriebsunfall;
-- d. bei Entschädigungen von Personen mit öffentlich-rechtlichen Verträgen wird die Krankentaggeld-Versicherung abgerechnet. Bei zivilrechtlichen Verträgen (unter einem Jahr) oder bei Einsätzen ohne schriftlichen Vertrag erfolgt keine Krankentaggeld-Versicherung;
-- e. Die Versicherungspflicht bei der Pensionskasse erfolgt bei Erreichen des Minimalbeitrages und ab einem Arbeitsverhältnis von mehr als drei Monaten gemäss dem Vorsorgereglement der Personalversicherungskasse Obwalden.
+<sup>4</sup> Bei Angestellten mit einem Lohn unter dem jährlichen AHV-Freibetrag werden die Sozialversicherungsbeiträge nur abgerechnet, wenn das Personalamt eine entsprechende Mitteilung erhält. \*
 
-<sup>5</sup> Bei Auftragsleistungen an selbstständig Erwerbende ist eine aktuelle Bestätigung über die selbstständige Erwerbstätigkeit ihrer Ausgleichskasse zu verlangen. Die Sozialabzüge sind durch diese selbst vorzunehmen.
+<sup>5</sup> Selbstständigerwerbende, welche in einem Auftragsverhältnis mit dem Kanton stehen, haben eine aktuelle Bestätigung ihrer Ausgleichskasse beizubringen, wonach sie über die Beträge an die Sozialversicherungen direkt abrechnen. \*
 
 ## 1.5. Finanzvermögen
 
@@ -252,7 +250,8 @@ Geändert durch:
 
 - Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
 - Nachtrag vom 10. April 2018, in Kraft seit 1. Juli 2018 (OGS 2018, 6),
-- AB über das Interne Kontrollsystem IKS vom 21. September 2021, in Kraft seit 1. Oktober 2021 (OGS 2021, 31)
+- AB über das Interne Kontrollsystem IKS vom 21. September 2021, in Kraft seit 1. Oktober 2021 (OGS 2021, 31),
+- Nachtrag vom 5. Dezember 2023, in Kraft seit 1. Januar 2024 (OGS 2023, 36)
 
 OGS 2012, 71
 
@@ -266,12 +265,48 @@ OGS 2012, 71
 | 21.09.2021 | 01.10.2021 | Titel 5. | aufgehoben | OGS 2021, 31 |
 | 21.09.2021 | 01.10.2021 | Art. 20 | aufgehoben | OGS 2021, 31 |
 | 21.09.2021 | 01.10.2021 | Art. 21 | aufgehoben | OGS 2021, 31 |
+| 05.12.2023 | 01.01.2024 | Art. 5 Abs. 1, c., 2. | geändert | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 5 Abs. 4 | geändert | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 5 Abs. 6 | eingefügt | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 6 Abs. 1, b. | aufgehoben | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 7 | Titel geändert | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 7 Abs. 1 | aufgehoben | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 7 Abs. 2 | geändert | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 1 | geändert | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 2 | geändert | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 2a | eingefügt | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 3 | geändert | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 4 | geändert | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 4, a. | aufgehoben | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 4, b. | aufgehoben | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 4, c. | aufgehoben | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 4, d. | aufgehoben | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 4, e. | aufgehoben | OGS 2023, 36 |
+| 05.12.2023 | 01.01.2024 | Art. 8 Abs. 5 | geändert | OGS 2023, 36 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.11.2012 | 01.01.2013 | Erstfassung | OGS 2012, 71 |
+| Art. 5 Abs. 1, c., 2. | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 36 |
+| Art. 5 Abs. 4 | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 36 |
+| Art. 5 Abs. 6 | 05.12.2023 | 01.01.2024 | eingefügt | OGS 2023, 36 |
+| Art. 6 Abs. 1, b. | 05.12.2023 | 01.01.2024 | aufgehoben | OGS 2023, 36 |
+| Art. 7 | 05.12.2023 | 01.01.2024 | Titel geändert | OGS 2023, 36 |
+| Art. 7 Abs. 1 | 05.12.2023 | 01.01.2024 | aufgehoben | OGS 2023, 36 |
+| Art. 7 Abs. 2 | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 36 |
+| Art. 8 Abs. 1 | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 36 |
+| Art. 8 Abs. 2 | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 36 |
+| Art. 8 Abs. 2a | 05.12.2023 | 01.01.2024 | eingefügt | OGS 2023, 36 |
+| Art. 8 Abs. 3 | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 36 |
+| Art. 8 Abs. 4 | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 36 |
+| Art. 8 Abs. 4, a. | 05.12.2023 | 01.01.2024 | aufgehoben | OGS 2023, 36 |
+| Art. 8 Abs. 4, b. | 05.12.2023 | 01.01.2024 | aufgehoben | OGS 2023, 36 |
+| Art. 8 Abs. 4, c. | 05.12.2023 | 01.01.2024 | aufgehoben | OGS 2023, 36 |
+| Art. 8 Abs. 4, d. | 05.12.2023 | 01.01.2024 | aufgehoben | OGS 2023, 36 |
+| Art. 8 Abs. 4, e. | 05.12.2023 | 01.01.2024 | aufgehoben | OGS 2023, 36 |
+| Art. 8 Abs. 5 | 05.12.2023 | 01.01.2024 | geändert | OGS 2023, 36 |
 | Art. 12 Abs. 3 | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
 | Art. 16 Abs. 3 | 10.04.2018 | 01.07.2018 | geändert | OGS 2018, 6 |
 | Titel 5. | 21.09.2021 | 01.10.2021 | aufgehoben | OGS 2021, 31 |
