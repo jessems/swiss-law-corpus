@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/7663/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/7912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DFIN relative à la perception des créances fiscales
 
-du 07.11.2014 (version entrée en vigueur le 01.01.2023)
+du 07.11.2014 (version entrée en vigueur le 01.01.2024)
 
 La Direction des finances
 
@@ -35,11 +35,11 @@ Ordonne:
 
 ###### Art. 1 Intérêt moratoire
 
-<sup>1</sup> Le taux de l'intérêt moratoire est fixé à 3,0 %.
+<sup>1</sup> Le taux de l'intérêt moratoire est fixé à 3,75 %.
 
 ###### Art. 2 Intérêt rémunératoire sur les acomptes
 
-<sup>1</sup> Le taux de l'intérêt rémunératoire bonifié sur les acomptes payés de manière anticipée est fixé à 0 %.
+<sup>1</sup> Le taux de l'intérêt rémunératoire bonifié sur les acomptes payés de manière anticipée est fixé à 0,25 %.
 
 <sup>2</sup> Pour les acomptes, les taux sont appliqués à partir des dates des échéances moyennes.
 
@@ -47,7 +47,7 @@ Ordonne:
 
 ###### Art. 3 Intérêt rémunératoire sur les montants payés en trop
 
-<sup>1</sup> Le taux de l'intérêt rémunératoire bonifié sur les montants payés en trop est fixé à 3,0 %.
+<sup>1</sup> Le taux de l'intérêt rémunératoire bonifié sur les montants payés en trop est fixé à 3,75 %.
 
 ###### Art. 4 …
 
@@ -87,6 +87,9 @@ Ordonne:
 | 06.12.2022 | Préambule | modifié | 01.01.2023 | 2022_127 |
 | 06.12.2022 | Art. 4 | abrogé | 01.01.2023 | 2022_127 |
 | 06.12.2022 | Art. 6 al. 4 | modifié | 01.01.2023 | 2022_127 |
+| 19.12.2023 | Art. 1 al. 1 | modifié | 01.01.2024 | 2023_127 |
+| 19.12.2023 | Art. 2 al. 1 | modifié | 01.01.2024 | 2023_127 |
+| 19.12.2023 | Art. 3 al. 1 | modifié | 01.01.2024 | 2023_127 |
 
 # Tableau des modifications – Par article
 
@@ -94,9 +97,12 @@ Ordonne:
 |---|---|---|---|---|
 | Acte | acte de base | 07.11.2014 | 01.01.2015 | 2014_082 |
 | Préambule | modifié | 06.12.2022 | 01.01.2023 | 2022_127 |
+| Art. 1 al. 1 | modifié | 19.12.2023 | 01.01.2024 | 2023_127 |
 | Art. 2 | modifié | 14.12.2016 | 01.01.2017 | 2016_168 |
 | Art. 2 | modifié | 15.12.2017 | 01.01.2018 | 2017_115 |
 | Art. 2 al. 1 | modifié | 12.12.2018 | 01.01.2019 | 2018_120 |
+| Art. 2 al. 1 | modifié | 19.12.2023 | 01.01.2024 | 2023_127 |
+| Art. 3 al. 1 | modifié | 19.12.2023 | 01.01.2024 | 2023_127 |
 | Art. 4 | abrogé | 06.12.2022 | 01.01.2023 | 2022_127 |
 | Art. 4 al. 1 | modifié | 20.10.2021 | 01.01.2022 | 2021_130 |
 | Art. 6 al. 4 | modifié | 06.12.2022 | 01.01.2023 | 2022_127 |
