@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordonnance du 26 novembre 2003 sur les marchés du bétail de boucherie et de la viande (Ordonnance sur le bétail de boucherie, OBB)"
 short: "OBB"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-791-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-791-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur les marchés du bétail de boucherie et de la viande
 
 (Ordonnance sur le bétail de boucherie, OBB)
 
-du 26 novembre 2003 (État le 1<sup>er</sup> janvier 2023)
+du 26 novembre 2003 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
-vu les art. 21, al. 2, 22, al. 4, 49, 51, al. 1, et 177 de la loi du 29 avril 1998 sur l’agriculture[^1],[^2]
+vu les art. 21, al. 2, 22, al. 4, 49, 51, al. 1, 177 et 180, al. 3, de la loi du 29 avril 1998 sur l’agriculture[^1],[^2]
 
 arrête:
 
@@ -280,7 +280,7 @@ Par période d’importation, on entend:
 
 <sup>4bis</sup> Les périodes d’importation ne doivent ni se chevaucher ni aller au-delà de l’année civile.[^33]
 
-<sup>5</sup> et <sup>6</sup> …[^34]
+<sup>5 et <sup>6</sup></sup> …[^34]
 
 ###### Art. 16a[^35] Raccourcissement et prolongation des périodes d’importation ainsi qu’augmentation des quantités à importer
 
@@ -294,11 +294,11 @@ Par période d’importation, on entend:
 
 <sup>5</sup> Il ne peut prolonger une période d’importation que dans la mesure où elle n’empiète pas sur la période d’importation suivante ni ne va pas au-delà de l’année civile.
 
-###### Art. 16b[^36] Report de parts de contingent non utilisées
+###### Art. 16b[^36] Report de parts de contingent
 
-Sur demande écrite et motivée, l’OFAG peut reporter sur la période d’importation suivante de la même année civile des quantités non utilisées de parts de contingent d’une catégorie de viande, acquises par voie d’adjudication et payées, lorsque:
+En cas de difficultés logistiques lors de l’importation non imputables à l’importateur, dues à un cas de force majeure, l’OFAG peut, sur demande écrite et motivée, reporter sur la période d’importation suivante de la même année civile des quantités non utilisées de parts de contingent acquises par voie d’adjudication et payées, si les conditions suivantes sont réunies:
 
-- a. la quantité s’élève à au moins 500 kg et représente au plus 5 % des parts de contingent attribuées et reportées pour être utilisées, et
+- a. la quantité s’élève au moins à 500 kg et représente au plus 5 % des parts de contingent qui ont été attribuées au total au requérant dans le cadre de la mise en adjudication et reportées pour être utilisées;
 - b. la demande parvient à l’OFAG avant la fin de la période d’importation.
 
 ## Section 2 Attribution des parts de contingent par voie de mise en adjudication
@@ -322,15 +322,21 @@ Les quantités de viande à importer fixées par l’OFAG en vertu de l’art. 1
 
 Des parts de contingent prélevées sur les contingents partiels 5.3 et 5.4 sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés de personnes morales appartenant à la communauté juive:
 
-- a. qui s’engagent à livrer la viande importée exclusivement aux points de vente de viande kascher reconnus, ou
+- a.[^40] qui s’engagent à livrer la viande importée exclusivement à des exploitants de points de vente de viande kascher reconnus, ou
 - b. qui s’engagent à commercialiser la viande importée exclusivement dans leurs propres points de vente de viande kascher reconnus.
 
 <sup>2</sup>
 
-L’OFAG reconnaît un point de vente:
+L’OFAG reconnaît comme points de vente les magasins, les étals et les plateformes de distribution en ligne qui sont accessibles au public et dont les exploitants veillent:
 
-- a. s’il vend, à titre professionnel, exclusivement de la viande kascher et des produits qui en découlent et s’il dispose d’un magasin ou d’un étal accessible au public;
-- b. s’il veille à ce que l’indication «kascher» ou «viande kascher» figure à un endroit bien visible, dans une écriture facilement lisible et indélébile; l’indication doit être rédigée au moins dans une langue officielle, comprise par la majorité de la population du lieu.
+- a. à ce que la viande et les produits à base de viande vendus à titre professionnel soient exclusivement de la viande kasher et des produits à base de viande kasher;
+- b. à ce que la viande kasher et les produits à base de viande qui en découlent ne soient pas revendus par le biais d’un commerce intermédiaire;
+- c.
+  à ce qu’il soit garanti que l’indication «kascher» ou «viande kascher» figure dans au moins une langue officielle de la Confédération, dans une écriture facilement lisible et indélébile:
+  - 1. dans le magasin, sur l’étal ou sur la plateforme de distribution en ligne: à un endroit bien visible, et
+  - 2. dans le cas de produits préemballés: sur chaque emballage.[^41]
+
+<sup>2bis</sup> Si la viande kasher et les produits à base de viande qui en découlent sont vendus par le biais d’une plateforme de distribution en ligne, l’exploitant doit en outre veiller à ce qu’ils soient stockés en Suisse avant la livraison au client. La viande et les produits à base de viande doivent porter l’indication visée à l’al. 2, let. c, et être stockés de manière à ce qu’il soit clairement visible qu’il s’agit de viande kasher et de produits à base de viande kasher.[^42]
 
 <sup>3</sup> La période contingentaire est subdivisée en quatre périodes d’importation, qui correspondent aux trimestres.
 
@@ -338,26 +344,32 @@ L’OFAG reconnaît un point de vente:
 
 Par enchère, 40 % au maximum du contingent partiel total mis aux enchères peuvent être attribués à un détenteur de parts de contingent si:
 
-- a. plus d’un ayant droit à des parts de contingents[^40] participe à la mise aux enchères, et que
-- b. la quantité totale des offres pouvant être prise en considération est supérieure au contingent partiel mis aux enchères.[^41]
+- a. plus d’un ayant droit à des parts de contingents[^43] participe à la mise aux enchères, et que
+- b. la quantité totale des offres pouvant être prise en considération est supérieure au contingent partiel mis aux enchères.[^44]
 
-<sup>5</sup> Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchères n’a pas été entièrement attribué, la quantité restante est immédiatement remise aux enchères et la part de contingent maximale n’est plus appliquée.[^42]
+<sup>5</sup> Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchères n’a pas été entièrement attribué, la quantité restante est immédiatement remise aux enchères et la part de contingent maximale n’est plus appliquée.[^45]
 
-###### Art. 18a[^43] Conditions et dispositions particulières pour l’attribution des parts de contingent de viande halal
+###### Art. 18a[^46] Conditions et dispositions particulières pour l’attribution des parts de contingent de viande halal
 
 <sup>1</sup>
 
 Des parts de contingent prélevées sur les contingents partiels 5.5 et 5.6 sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés de personnes morales appartenant à la communauté musulmane:
 
-- a. qui s’engagent à livrer la viande importée exclusivement aux points de vente de viande halal reconnus, ou
+- a.[^47] qui s’engagent à livrer la viande importée exclusivement à des exploitants de points de vente de viande halal reconnus, ou
 - b. qui s’engagent à commercialiser la viande importée exclusivement dans leurs propres points de vente de viande halal reconnus.
 
 <sup>2</sup>
 
-L’OFAG reconnaît un point de vente:
+L’OFAG reconnaît comme points de vente les magasins, les étals et les plateformes de distribution en ligne qui sont accessibles au public et dont les exploitants veillent:
 
-- a. s’il vend, à titre professionnel, exclusivement de la viande halal et des produits qui en découlent et s’il dispose d’un magasin ou d’un étal accessible au public;
-- b. s’il veille à ce que l’indication «halal» ou «viande halal» figure à un endroit bien visible, dans une écriture facilement lisible et indélébile; l’indication doit être rédigée au moins dans une langue officielle, comprise par la majorité de la population du lieu.
+- a. à ce que la viande et les produits à base de viande vendus à titre professionnel soient exclusivement de la viande halal et des produits à base de viande halal;
+- b. à ce que la viande halal et les produits à base de viande qui en découlent ne soient pas revendus par le biais d’un commerce intermédiaire;
+- c.
+  à ce que l’indication «halal» ou «viande halal» figure dans au moins une langue officielle de la Confédération, dans une écriture facilement lisible et indélébile:
+  - 1. dans le magasin, sur l’étal ou sur la plateforme de distribution en ligne: à un endroit bien visible, et
+  - 2. dans le cas de produits préemballés: sur chaque emballage.[^48]
+
+<sup>2bis</sup> Si la viande halal et les produits à base de viande qui en découlent sont vendus par le biais d’une plateforme de distribution en ligne, l’exploitant doit en outre veiller à ce qu’ils soient stockés en Suisse avant la livraison au client. La viande et les produits à base de viande doivent porter l’indication visée à l’al. 2, let. c, et être stockés de manière à ce qu’il soit clairement visible qu’il s’agit de viande halal et de produits à base de viande halal.[^49]
 
 <sup>3</sup> La période contingentaire est subdivisée en quatre périodes d’importation, qui correspondent aux trimestres.
 
@@ -366,25 +378,25 @@ L’OFAG reconnaît un point de vente:
 Par enchère, 40 % au maximum du contingent partiel total mis aux enchères peuvent être attribués à un détenteur de parts de contingent si:
 
 - a. plus d’un ayant droit à des parts de contingents participe à la mise aux enchères, et que
-- b. la quantité totale des offres pouvant être prise en considération est supérieure au contingent partiel mis aux enchères.[^44]
+- b. la quantité totale des offres pouvant être prise en considération est supérieure au contingent partiel mis aux enchères.[^50]
 
-<sup>5</sup> Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchères n’a pas été entièrement attribué, la quantité restante est immédiatement remise aux enchères et la part de contingent maximale n’est plus appliquée.[^45]
+<sup>5</sup> Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchères n’a pas été entièrement attribué, la quantité restante est immédiatement remise aux enchères et la part de contingent maximale n’est plus appliquée.[^51]
 
-###### Art. 19[^46] Délai de paiement
+###### Art. 19[^52] Délai de paiement
 
-<sup>1</sup> En ce qui concerne les parts de contingent attribuées pour la durée d’une période contingentaire (année civile) et les parts des contingents 101 et 102 selon l’annexe 3 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^47], le délai de paiement est de 90 jours pour le premier tiers du prix de l’adjudication, de 120 jours pour le deuxième tiers et de 150 jours pour le troisième tiers, à compter de la date à laquelle la décision est rendue.
+<sup>1</sup> En ce qui concerne les parts de contingent attribuées pour la durée d’une période contingentaire et les parts des contingents 101 et 102 visés à l’annexe 3 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^53], le délai de paiement est de 90 jours pour le premier tiers du prix de l’adjudication, de 120 jours pour le deuxième tiers et de 150 jours pour le troisième tiers, à compter de la date à laquelle la décision est rendue.[^54]
 
 <sup>2</sup> En ce qui concerne les autres parts de contingent, le délai de paiement est de 30 jours à compter de la date à laquelle la décision est rendue.
 
-###### Art. 20[^48]
+###### Art. 20[^55]
 
-## Section 3[^49] Attribution des parts de contingent selon le nombre d’animaux acquis aux enchères sur des marchés publics surveillés
+## Section 3[^56] Attribution des parts de contingent selon le nombre d’animaux acquis aux enchères sur des marchés publics surveillés
 
 ###### Art. 21 Attribution en fonction du nombre d’animaux acquis aux enchères
 
 <sup>1</sup> Les parts de contingent aux quantités de viande à importer, fixées par l’OFAG en vertu de l’art. 16, pour les catégories de viande et de produits à base de viande 5.71 et 5.74, sont attribuées à raison de 10 % sur la base du nombre d’animaux acquis aux enchères sur les marchés publics surveillés.
 
-<sup>2</sup> L’OFAG attribue les parts de contingent en fonction de la part au nombre d’animaux imputables acquis aux enchères. Les parts sont attribuées en pour-cent. Un permis général d’importation (PGI) visé à l’art. 1 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^50] est nécessaire pour l’attribution.
+<sup>2</sup> L’OFAG attribue les parts de contingent en fonction de la part au nombre d’animaux imputables acquis aux enchères. Les parts sont attribuées en pour-cent. Un permis général d’importation (PGI) visé à l’art. 1 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^57] est nécessaire pour l’attribution.
 
 <sup>3</sup> Est réputée période de référence, l’intervalle allant du 18<sup>e</sup> (1<sup>er</sup> juillet) au 7<sup>e</sup> mois (30 juin) précédant la période contingentaire concernée.
 
@@ -399,19 +411,21 @@ Sont imputables:
 
 <sup>2</sup> Un animal ne peut être considéré comme animal acquis aux enchères qu’une seule fois.
 
-###### Art. 23 Demandes de parts de contingents selon le nombre d’animaux acquis aux enchères
+###### Art. 23[^58] Demandes de parts de contingents selon le nombre d’animaux acquis aux enchères
 
-Les demandes de parts de contingent selon le nombre d’animaux acquis aux enchères doivent être envoyées à l’OFAG, au moyen du formulaire prévu à cet effet, au plus tard le 15 août précédant le début de la période contingentaire.
+<sup>1</sup> Les demandes de parts de contingent selon le nombre d’animaux acquis aux enchères doivent être déposées via l’application en ligne mise à disposition par l’OFAG.
 
-## Section 3a Attribution des parts de contingent selon le nombre d’animaux abattus[^51]
+<sup>2</sup> Elles doivent être déposées avant le début de la période contingentaire, au plus tard le jour ouvré suivant le 15 août.
 
-###### Art. 24[^52] Attribution en fonction du nombre d’animaux abattus
+## Section 3a Attribution des parts de contingent selon le nombre d’animaux abattus[^59]
+
+###### Art. 24[^60] Attribution en fonction du nombre d’animaux abattus
 
 <sup>1</sup> Les parts de contingent pour les catégories de viande et de produits à base de viande 5.71 à 5.75 au sens de l’art. 16 sont attribuées à raison de 40 % sur la base du nombre d’animaux abattus conformément à l’art. 24*a*.
 
-<sup>2</sup> L’abattoir au sens de l’art. 6, let. o, ch. 3, de l’ordonnance du 27 juin 1995 sur les épizooties[^53] est l’ayant droit à une part de contingent.
+<sup>2</sup> L’abattoir au sens de l’art. 6, let. o, ch. 3, de l’ordonnance du 27 juin 1995 sur les épizooties[^61] est l’ayant droit à une part de contingent.
 
-<sup>3</sup> L’abattoir peut transférer son droit à un détenteur d’animaux au sens de l’art. 11*a* de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^54], à une entreprise de marchand de bétail, à une entreprise de transformation de la viande et à une entreprise pratiquant le commerce de viande.
+<sup>3</sup> L’abattoir peut transférer son droit à un détenteur d’animaux au sens de l’art. 11*a* de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^62], à une entreprise de marchand de bétail, à une entreprise de transformation de la viande et à une entreprise pratiquant le commerce de viande.
 
 <sup>4</sup> Pour l’attribution des parts de contingent, il est tenu compte du nombre d’animaux abattus que si l’abattoir a indiqué à la banque de données sur le trafic des animaux, au moment de l’annonce de l’abattage, son propre numéro BDTA ou le numéro BDTA de la personne à qui il transfère son droit.
 
@@ -421,7 +435,7 @@ Les demandes de parts de contingent selon le nombre d’animaux acquis aux ench�
 
 <sup>7</sup> Pour le calcul des parts de contingent, sont déterminantes les données figurant dans la BDTA le 31 août précédant la période contingentaire et les numéros BDTA inscrits à cette date.
 
-###### Art. 24a[^55] Attribution au contingent tarifaire partiel n<sup>o</sup> 5.7
+###### Art. 24a[^63] Attribution au contingent tarifaire partiel n<sup>o</sup> 5.7
 
 Les chiffres suivants sont déterminants pour l’attribution des parts au contingent tarifaire partiel n<sup>o</sup> 5.7:
 
@@ -430,9 +444,9 @@ Les chiffres suivants sont déterminants pour l’attribution des parts au conti
 - c. pour la catégorie de viande et de produits à base de viande 5.74: le nombre d’ovins abattus;
 - d. pour la catégorie de viande et de produits à base de viande 5.75: le nombre de caprins abattus.
 
-###### Art. 24b[^56] Demandes de parts de contingents selon le nombre d’animaux abattus
+###### Art. 24b[^64] Demandes de parts de contingents selon le nombre d’animaux abattus
 
-<sup>1</sup> Pour toute demande de part de contingent selon le nombre d’animaux abattus le numéro du PGI et le numéro BDTA selon l’art. 15, al. 1, de l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux[^57] sont requis.[^58]
+<sup>1</sup> Pour toute demande de part de contingent selon le nombre d’animaux abattus le numéro du PGI et le numéro BDTA selon l’art. 15, al. 1, de l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux[^65] sont requis.[^66]
 
 <sup>2</sup> Les demandes doivent être déposées au plus tard le 31 août précédant le début de la période contingentaire via le portail Internet Agate.
 
@@ -447,24 +461,26 @@ Les chiffres suivants sont déterminants pour l’attribution des parts au conti
 Les produits suivants des contingents n°05 et 06 ne sont pas soumis à une réglementation de l’attribution des parts de contingent:
 
 - a. pâtés et terrines des numéros tarifaires 1602.2071, 1602.4910, 1602.5091, 1602.9011;
-- b. granulés de viande, farine et poudre de viande et autres produits semblables des numéros tarifaires 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.[^59]
+- b. granulés de viande, farine et poudre de viande et autres produits semblables des numéros tarifaires 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.[^67]
 
-<sup>2</sup> La répartition des abats comestibles destinés à la fabrication de conserves pour animaux et de gélatine (ex 0206.3091, ex 0206.4191 et ex 0206.4991) faisant partie du CTP n° 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions de l’art. 14 de la loi du 18 mars 2005 sur les douanes[^60].[^61]
+<sup>2</sup> La répartition des abats comestibles destinés à la fabrication de conserves pour animaux et de gélatine (ex 0206.3091, ex 0206.4191 et ex 0206.4991) faisant partie du CTP n° 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions de l’art. 14 de la loi du 18 mars 2005 sur les douanes[^68].[^69]
 
-## Section 5[^62] Viande bovine de premier choix
+## Section 5[^70] Viande bovine de premier choix
 
 ###### Art. 25a
 
-<sup>1</sup> La viande bovine de premier choix (High Quality Beef) peut être importée dans le cadre du contingent tarifaire partiel n<sup>o</sup> 5.711 lorsque la personne assujettie à l’obligation de déclarer conformément à l’art. 26 de la loi du 18 mars 2005 sur les douanes[^63] présente une attestation au bureau de douane lors de la procédure douanière.
+<sup>1</sup> La viande bovine de premier choix (High Quality Beef) peut être importée dans le cadre des contingents tarifaires partiels n<sup>o</sup> 5.711 et n<sup>o</sup> 5.712 lorsque la personne assujettie à l’obligation de déclarer conformément à l’art. 26 de la loi du 18 mars 2005 sur les douanes[^71] présente une attestation au bureau de douane lors de la procédure douanière.[^72]
 
 <sup>2</sup>
 
 L’attestation doit:
 
-- a. attester qu’il s’agit de High Quality Beef selon les critères du ch. 5 des Obligations du 12 avril 1979 contractées par la Suisse en matière d’importation de viande bovine[^64];
-- b. correspondre au formulaire figurant à l’annexe 1 du Règlement (CE) n<sup>o</sup> 810/2008 de la Commission du 11 août 2008 portant ouverture et mode de gestion des contingents tarifaires pour les viandes bovines de haute qualité, fraîches, réfrigérées ou congelées et pour la viande de buffle congelée[^65] (nouvelle version);
+- a. attester qu’il s’agit de High Quality Beef selon les critères du ch. 5 des Obligations du 12 avril 1979 contractées par la Suisse en matière d’importation de viande bovine[^73];
+- b.[^74] être délivrée au moyen du formulaire mis à disposition par l’OFAG sur son site Web;
 - c. être établie en français, allemand, italien ou en anglais, et
 - d. être signée par l’autorité désignée du pays fournisseur et munie d’un timbre officiel.
+
+<sup>2bis</sup> L’OFAG peut admettre des attestations sous une autre forme que celle prévue à l’al. 2, let. b, en particulier pour permettre la transmission électronique des informations requises pour l’attestation.[^75]
 
 <sup>3</sup> Le bureau de douane contrôle l’attestation.
 
@@ -476,18 +492,18 @@ L’attestation doit:
 
 L’OFAG confie à une ou plusieurs organisations privées les tâches suivantes:
 
-- a.[^66] taxation, sur les marchés publics surveillés, de la qualité des animaux abattus des espèces bovine, porcine, chevaline, ovine et caprine ainsi que des animaux sur pied des espèces bovine et ovine;
-- a<sup>bis</sup>.[^67] le contrôle du pesage des animaux abattus;
+- a.[^76] taxation, sur les marchés publics surveillés, de la qualité des animaux abattus des espèces bovine, porcine, chevaline, ovine et caprine ainsi que des animaux sur pied des espèces bovine et ovine;
+- a<sup>bis</sup>.[^77] le contrôle du pesage des animaux abattus;
 - b. désignation et surveillance des marchés publics pour les animaux sur pied des espèces bovine et ovine, ainsi que dégagement des marchés publics surveillés, et
 - c. organisation de campagnes de stockage et de ventes à prix réduits.
 
-<sup>2</sup> Le transfert des tâches est effectué conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics[^68].[^69]
+<sup>2</sup> Le transfert des tâches est effectué conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics[^78].[^79]
 
 ###### Art. 27 Conventions de prestations
 
 <sup>1</sup> L’OFAG confie les tâches par le biais d’une ou de plusieurs conventions de prestations. Ces conventions règlent la portée, la procédure, les conditions et la rétribution des prestations exigées.
 
-<sup>2</sup> …[^70]
+<sup>2</sup> …[^80]
 
 <sup>3</sup> Les prestataires doivent être indépendants, sur les plans juridique, organisationnel et financier, vis-à-vis de toute organisation ou entreprise de l’économie carnée. Ils ont l’obligation de tenir une comptabilité analytique d’exploitation, comprenant une ventilation par poste de frais et par secteur d’activité de l’exploitation permettant une répartition des charges et produits par secteur de prestations.
 
@@ -501,19 +517,19 @@ L’OFAG est chargé de l’exécution de la présente ordonnance, dans la mesur
 
 ###### Art. 29 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et de la viande[^71] est abrogée.
+L’ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et de la viande[^81] est abrogée.
 
-###### Art. 30[^72] Dispositions transitoires relatives à la modification du 6 novembre 2013
+###### Art. 30[^82] Dispositions transitoires relatives à la modification du 6 novembre 2013
 
 <sup>1</sup> Pour la période contingentaire 2015, l’ensemble des animaux de l’espèce bovine acquis aux enchères sur des marchés publics surveillés sont imputables pour l’attribution selon l’art. 22, al. 1, let. a.
 
 <sup>2</sup> Pour la période contingentaire 2015, la période allant du 1<sup>er</sup> janvier au 30 juin 2014 est valable comme période de référence pour l’attribution selon l’art. 24. Pour l’attribution, il est tenu compte du nombre d’animaux abattus lorsque l’abattoir a indiqué, au moment de l’annonce de l’abattage à la banque de données sur le trafic des animaux, son propre numéro BDTA ou le numéro BDTA de la personne visée à l’art. 24, al. 3.
 
-###### Art. 31 à 35[^73]
+###### Art. 31 à 35[^83]
 
-###### Art. 35a[^74]
+###### Art. 35a[^84]
 
-###### Art. 35b[^75]
+###### Art. 35b[^85]
 
 ###### Art. 36 Entrée en vigueur
 
@@ -526,7 +542,7 @@ L’ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et d
 Annexe
 
 [^1]: RS 910.1
-[^2]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
 [^3]: RS 916.01
 [^4]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5447).
 [^5]: Introduite par le ch. I de l’O du 26 oct. 2011 (RO 2011 5447). Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er juil. 2014 (RO 2013 3977).
@@ -560,43 +576,53 @@ Annexe
 [^33]: Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2539). Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 759).
 [^34]: Abrogés par le ch. I de l’O du 2 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 759).
 [^35]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 759).
-[^36]: Anciennement art. 16a. Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5447).
+[^36]: Anciennement art. 16a. Introduit par le ch. I de l’O du 26 oct. 2011 (RO 2011 5447). Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2539).
-[^40]: Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
-[^41]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
-[^42]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
-[^43]: Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2539).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^42]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^43]: Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
 [^44]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
 [^45]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4569).
-[^47]: RS 632.421.0
-[^48]: Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4569).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
-[^50]: RS 916.01
-[^51]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
-[^53]: RS 916.401
-[^54]: RS 910.91
-[^55]: Introduit par le ch. I de l’O du 6 nov. 2013 (RO 2013 3977). Nouvelle teneur selon l’annexe 3 ch. II 8 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
-[^56]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
-[^57]: RS 916.404.1
-[^58]: Nouvelle teneur selon l’annexe 3 ch. II 8 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
-[^60]: RS 631.0
-[^61]: Nouvelle teneur de la phrase selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6427).
-[^62]: Introduite par l’annexe 3 ch. 3 de l’O du 18 avr. 2007 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux (RO 2007 1847). Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6369).
-[^63]: RS 631.0
-[^64]: RS 0.632.231.53
-[^65]: JO L 219 du 14.8.2008, p. 3
-[^66]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
-[^67]: Introduit par l’art. 62 al. 2 de l’O du 16 déc. 2016 concernant l’abattage d’animaux et le contrôle des viandes, en vigueur depuis le 1er mai 2017 (RO 2017 411).
-[^68]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1. RO 2020 641 annexe 7 ch. I]. Voir actuellement la LF du 21 juin 2019 (RS 172.056.1).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 RO 2011 5447).
-[^70]: Abrogé par le ch. I de l’O du 2 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 759).
-[^71]: [RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495]
-[^72]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
-[^73]: Abrogés par le ch. IV 72 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^74]: Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2539). Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 5447).
-[^75]: Introduit par le ch. I 2 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 1er oct. 2020 (RO 2020 1141).
+[^46]: Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2539).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^49]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^50]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
+[^51]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4569).
+[^53]: RS 632.421.0
+[^54]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^55]: Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4569).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
+[^57]: RS 916.01
+[^58]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^59]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
+[^61]: RS 916.401
+[^62]: RS 910.91
+[^63]: Introduit par le ch. I de l’O du 6 nov. 2013 (RO 2013 3977). Nouvelle teneur selon l’annexe 3 ch. II 8 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^64]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^65]: RS 916.404.1
+[^66]: Nouvelle teneur selon l’annexe 3 ch. II 8 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^68]: RS 631.0
+[^69]: Nouvelle teneur de la phrase selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6427).
+[^70]: Introduite par l’annexe 3 ch. 3 de l’O du 18 avr. 2007 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux (RO 2007 1847). Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6369).
+[^71]: RS 631.0
+[^72]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^73]: RS 0.632.231.53
+[^74]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^75]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 703).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^77]: Introduit par l’art. 62 al. 2 de l’O du 16 déc. 2016 concernant l’abattage d’animaux et le contrôle des viandes, en vigueur depuis le 1er mai 2017 (RO 2017 411).
+[^78]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1. RO 2020 641 annexe 7 ch. I]. Voir actuellement la LF du 21 juin 2019 (RS 172.056.1).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 RO 2011 5447).
+[^80]: Abrogé par le ch. I de l’O du 2 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 759).
+[^81]: [RO 1999 111; 2000 401; 2001 314, 2091 annexe ch. 18 2880; 2002 3495]
+[^82]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^83]: Abrogés par le ch. IV 72 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^84]: Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2539). Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 5447).
+[^85]: Introduit par le ch. I 2 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 1er oct. 2020 (RO 2020 1141).
