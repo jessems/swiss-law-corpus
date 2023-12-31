@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/231233/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3223"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte * (GpR)
-Vom 7. September 1981 (Stand 1. Januar 2023)
+Vom 7. September 1981 (Stand 1. Januar 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 38 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -76,7 +76,7 @@ Die Bürgergemeinde führt ein eigenes Stimmregister. Sie kann diese Aufgabe
 der Einwohnergemeinde übertragen. *
 4
 In das kantonale bzw. kommunale Stimmregister sind einzutragen: *
-a. * alle Schweizer- und Schweizerinnen, die das 18. Altersjahr zurückgelegt
+a. * alle Schweizerinnen und Schweizer, die das 18. Altersjahr zurückgelegt
 haben, in der Gemeinde angemeldet sind und wohnen, sofern sie nicht
 wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft
 stehen oder durch eine vorsorgebeauftragte Person vertreten werden;
@@ -179,6 +179,10 @@ und das Stimmgeheimnis gewahrt werden.
 Der Regierungsrat kann die Ausübung der elektronischen Stimmabgabe örtlich, sachlich und zeitlich eingrenzen.
 4
 Der Regierungsrat regelt die Einzelheiten.
+§ 7b *
+Ausgestaltung der Wahl- und Abstimmungsunterlagen
+1
+Bei der Ausgestaltung der Wahl- und Abstimmungsunterlagen ist auf die Bedürfnisse von Menschen mit Behinderungen Rücksicht zu nehmen.
 
 2 Gemeinsame Bestimmungen für Abstimmungen und Wahlen
 § 8
@@ -193,7 +197,7 @@ Stimm- und Wahlzettel müssen den Willen des Stimmenden eindeutig erkennen lasse
 § 9
 Leere Zettel und Stimmen
 1
-Ein Stimm- bzw. Wahlzettel ist leer, wenn er überhaupt nicht ausgefüllt wor den ist.
+Ein Stimm- bzw. Wahlzettel ist leer, wenn er überhaupt nicht ausgefüllt worden ist.
 2
 Eine Stimme ist leer, wenn auf einem gültigen Stimmzettel eine von mehreren
 Fragen nicht beantwortet ist.
@@ -206,8 +210,6 @@ Ungültige Zettel und Stimmen
 Ein Stimm- bzw. Wahlzettel ist ungültig, wenn er:
 a.
 nicht amtlich ist,
-b. * keine amtliche Kennzeichnung aufweist,
-c. * anders als handschriftlich ausgefüllt oder anders als handschriftlich geändert ist,
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.820
@@ -216,8 +218,12 @@ GS 27.820
 
 120
 
-d.
+b. *
+c. *
 
+keine amtliche Kennzeichnung aufweist,
+anders als handschriftlich ausgefüllt oder anders als handschriftlich geändert ist,
+d.
 ehrverletzende Äusserungen enthält oder offensichtlich gekennzeichnet
 ist.
 2
@@ -259,10 +265,6 @@ Die Landeskanzlei ist ermächtigt, bei technischen Problemen mit der Fachanwendu
 Der Regierungsrat kann Bestimmungen zu weiteren technischen Hilfsmitteln
 für die Ermittlung der Abstimmungs- und Wahlergebnisse erlassen. Sie können
 von diesem Gesetz und der zugehörigen Verordnung abweichen.
-§ 12
-Protokoll
-1
-Das Ergebnis von Abstimmungen und Wahlen ist in einem Protokoll festzuhalten.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -272,6 +274,10 @@ GS 27.820
 
 120
 
+§ 12
+Protokoll
+1
+Das Ergebnis von Abstimmungen und Wahlen ist in einem Protokoll festzuhalten.
 § 13 *
 Veröffentlichung des Ergebnisses
 1
@@ -310,7 +316,6 @@ Der Erwahrungsbeschluss ist im kantonalen Amtsblatt bzw. von der Gemeinde in gee
 Anordnung
 1
 Der Regierungsrat setzt den Abstimmungstag für die kantonalen Abstimmungen, der Gemeinderat für die Gemeindeabstimmungen fest.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.820
@@ -358,7 +363,7 @@ Abstimmungen mit mehr als einer Frage sind nach dem Verfahren mit bedingter Even
 § 21
 Annahme der Vorlage
 1
-Eine Vorlage ist angenommen, wenn auf sie die Mehrheit der gültigen Stim men entfällt.
+Eine Vorlage ist angenommen, wenn auf sie die Mehrheit der gültigen Stimmen entfällt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -876,8 +881,7 @@ i.
 Wahlkreis Sissach, umfassend die Einwohnergemeinden Böckten, Buckten, Diepflingen, Häfelfingen, Itingen, Känerkinden, Läufelfingen, Nusshof, Rümlingen, Sissach, Tenniken, Thürnen, Wintersingen, Wittinsburg
 und Zunzgen;
 k.
-Wahlkreis Gelterkinden, umfassend die Einwohnergemeinden Anwil,
-Buus, Gelterkinden, Hemmiken, Kilchberg, Maisprach, Oltingen, Ormalingen, Rickenbach, Rothenfluh, Rünenberg, Tecknau, Wenslingen und
+Wahlkreis Gelterkinden, umfassend die Einwohnergemeinden Anwil, Buus, Gelterkinden, Hemmiken, Kilchberg, Maisprach, Oltingen, Ormalingen, Rickenbach, Rothenfluh, Rünenberg, Tecknau, Wenslingen und
 Zeglingen;
 l.
 Wahlkreis Waldenburg, umfassend die Einwohnergemeinden Arboldswil,
@@ -1012,10 +1016,14 @@ GS 27.820
 
 120
 
-Sie müssen alle weiteren Angaben machen, die zur Feststellung ihrer Identität nötig sind, wie Geburtsdatum und Adresse. *
+Schreibunfähige Stimmberechtigte können die Eintragung ihres Namenszuges durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese
+setzt ihre eigene Unterschrift zum Namenszug der schreibunfähigen Person
+und bewahrt über den Inhalt der empfangenen Anweisungen Stillschweigen. *
+2
+Die Stimmberechtigten müssen alle weiteren Angaben machen, die zur Feststellung ihrer Identität nötig sind, wie Geburtsdatum und Adresse. *
 3
 Sie dürfen das gleiche Referendumsbegehren nur einmal unterschreiben. *
-2
+1bis
 
 § 57
 Einreichung
@@ -1061,12 +1069,6 @@ Ungültig sind:
 a.
 Unterschriften auf Listen, welche die Erfordernisse der §§ 55 und 58 nicht
 erfüllen;
-b.
-Unterschriften von Unterzeichnenden, welche nicht stimmberechtigt sind
-oder deren Stimmrecht nicht oder zu Unrecht bescheinigt worden ist;
-c.
-Unterschriften auf Listen, die nach Ablauf der Refendumsfrist eingereicht
-worden sind.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.820
@@ -1075,9 +1077,15 @@ GS 27.820
 
 120
 
-Die Landeskanzlei lässt Mängel der Bescheinigung durch die Gemeinden beheben, sofern das Zustandekommen des Referendums davon abhängt.
-3
+b.
 
+Unterschriften von Unterzeichnenden, welche nicht stimmberechtigt sind
+oder deren Stimmrecht nicht oder zu Unrecht bescheinigt worden ist;
+c.
+Unterschriften auf Listen, die nach Ablauf der Refendumsfrist eingereicht
+worden sind.
+3
+Die Landeskanzlei lässt Mängel der Bescheinigung durch die Gemeinden beheben, sofern das Zustandekommen des Referendums davon abhängt.
 § 61
 Verfügung
 1
@@ -1112,11 +1120,6 @@ Mit dem nichtformulierten Begehren wird dem Landrat beantragt, eine Vorlage im S
 2
 Sind die Voraussetzungen gemäss § 64 nicht erfüllt, gilt das Volks- oder
 Gemeindebegehren als nichtformulierte Initiative.
-§ 66 *
-Verfassungsinitiative
-1
-Das Volks- oder Gemeindebegehren auf Totalrevision der Verfassung darf
-weder Richtlinien noch einen Entwurf enthalten.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1126,6 +1129,11 @@ GS 27.820
 
 120
 
+§ 66 *
+Verfassungsinitiative
+1
+Das Volks- oder Gemeindebegehren auf Totalrevision der Verfassung darf
+weder Richtlinien noch einen Entwurf enthalten.
 § 67
 Einheitlicher Regelungsbereich
 1
@@ -1160,20 +1168,20 @@ eine vorbehaltlose Rückzugsklausel;
 d. * den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 des Schweizerischen Strafgesetzbuchs) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB).
 e.
 die Namen und Adressen von mindestens 7 Urhebern der Initiative (Initiativkomitee)
-§ 70
-Zusätzliche Bestimmungen
-1
-Die für das Referendum aufgestellten Bestimmungen über Unterschrift (§ 56),
-Stimmrechtsbescheinigung (§ 58), Verweigerung der Stimmrechtsbescheinigung (§ 59) und Behebung von Mängeln der Bescheinigung (§ 60 Abs. 3) gelten sinngemäss auch für die Volksinitiative.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.820
 
-120
-
 23
 
+120
+
+§ 70
+Zusätzliche Bestimmungen
+1
+Die für das Referendum aufgestellten Bestimmungen über Unterschrift (§ 56),
+Stimmrechtsbescheinigung (§ 58), Verweigerung der Stimmrechtsbescheinigung (§ 59) und Behebung von Mängeln der Bescheinigung (§ 60 Abs. 3) gelten sinngemäss auch für die Volksinitiative.
 § 71
 Einreichung
 1
@@ -1215,6 +1223,13 @@ dem fakultativen Referendum, sofern der Landrat diesen mit mindestens 4/5
 der anwesenden Mitglieder beschliesst und nicht durch separaten Beschluss
 der obligatorischen Volksabstimmung unterstellt. *
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.820
+
+120
+
+24
 6.3 Gemeindeinitiative
 § 75 *
 
@@ -1224,13 +1239,6 @@ der obligatorischen Volksabstimmung unterstellt. *
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.820
-
-120
-
-24
 § 77 *
 
 …
@@ -1263,14 +1271,7 @@ der Regel innert: *
 a. * 6 Monaten bei formulierten Initiativen;
 b. * 12 Monaten bei nichtformulierten Initiativen.
 Bei Initiativen und gegenübergestellten Gegenvorschlägen entfällt das Vernehmlassungsverfahren.
-2bis
-Hat das Volk oder der Landrat beschlossen, dem nichtformulierten Begehren Folge zu geben, unterbreitet der Regierungsrat dem Landrat in der Regel
-innert 12 Monaten seit der Zustimmung eine entsprechende Vorlage. *
-3
-Der Landrat kann im Einvernehmen mit dem Initiativkomitee eine Verlängerung oder Unterbrechung der Behandlungsfristen gemäss § 29 Abs. 2 und 3
-der Kantonsverfassung anordnen. Der Beschluss des Landrats ist endgültig. *
-4
-Der Regierungsrat trifft geeignete Massnahmen zur Wahrung der Behandlungsfristen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.820
@@ -1279,10 +1280,17 @@ GS 27.820
 
 25
 
-Im Falle eines Säumnisses legt das Präsidium des Kantonsgerichts (Abteilung Verfassungs- und Verwaltungsrecht) auf Antrag des Initiativkomitees nach
-Anhören des Regierungsrates und des Landrates den Abstimmungstermin
-fest. *
+Hat das Volk oder der Landrat beschlossen, dem nichtformulierten Begehren Folge zu geben, unterbreitet der Regierungsrat dem Landrat in der Regel
+innert 12 Monaten seit der Zustimmung eine entsprechende Vorlage. *
+3
+Der Landrat kann im Einvernehmen mit dem Initiativkomitee eine Verlängerung oder Unterbrechung der Behandlungsfristen gemäss § 29 Abs. 2 und 3
+der Kantonsverfassung anordnen. Der Beschluss des Landrats ist endgültig. *
+4
+Der Regierungsrat trifft geeignete Massnahmen zur Wahrung der Behandlungsfristen.
 5
+Im Falle eines Säumnisses legt das Präsidium des Kantonsgerichts (Abteilung Verfassungs- und Verwaltungsrecht) auf Antrag des Initiativkomitees nach
+Anhören des Regierungsrats und des Landrats den Abstimmungstermin fest. *
+2bis
 
 § 79 *
 Gegenvorschlag
@@ -1313,15 +1321,10 @@ a.
 die Angabe des Beschlusses, gegen den das Referendum ergriffen wird,
 bzw. den Wortlaut der Initiative;
 b.
-bei Initiativen eine vorbehaltlose Rückzugsklausel; gegebenenfalls die Ermächtigung an den Gemeindrat zum Rückzug der Initiative
+bei Initiativen eine vorbehaltlose Rückzugsklausel; gegebenenfalls die Ermächtigung an den Gemeinderat zum Rückzug der Initiative
 (§ 81c Abs. 2);
 c.
 die Bezeichnung der federführenden Gemeinde.
-§ 81b * Zustandekommen
-1
-Die Landeskanzlei stellt durch eine im Amtsblatt zu veröffentlichende Verfügung fest, ob das Gemeindebegehren zustande gekommen ist.
-2
-Sie ist befugt, formelle Mängel bei den betreffenden Gemeinden direkt beheben zu lassen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.820
@@ -1330,6 +1333,11 @@ GS 27.820
 
 120
 
+§ 81b * Zustandekommen
+1
+Die Landeskanzlei stellt durch eine im Amtsblatt zu veröffentlichende Verfügung fest, ob das Gemeindebegehren zustande gekommen ist.
+2
+Sie ist befugt, formelle Mängel bei den betreffenden Gemeinden direkt beheben zu lassen.
 § 81c * Rückzug der Initiative
 1
 Jede Gemeindeinitiative kann zurückgezogen werden.
@@ -1362,16 +1370,11 @@ Abstimmungen und Wahlen des Kantons und der Gemeinden
 Beim Regierungsrat kann Beschwerde erhoben werden:
 a.
 wegen Verletzung des Stimmrechts;
-b. * wegen mangelhafter Vorbereitung und Durchführung von Abstimmungen
+*
+b.
+wegen mangelhafter Vorbereitung und Durchführung von Abstimmungen
 und Wahlen; vorbehalten bleibt § 88 Abs. 1 Bst. b;
-c. * gegen Zwischenverfügungen der verfahrensleitenden Instanz gemäss
-§ 28 Verwaltungsverfahrensgesetz Basel-Landschaft 6), gestützt auf Bst. a
-und b.
-2
-Gegen Verfügungen der Gemeindeverwaltung über die Vorprüfung einer
-Volksinitiative steht die Beschwerdebefugnis nur der Mehrheit des Initiativkomitees zu.
 5) SGS 180
-6) SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1380,11 +1383,17 @@ GS 27.820
 120
 
 27
+c. *
 
+gegen Zwischenverfügungen der verfahrensleitenden Instanz gemäss
+§ 28 Verwaltungsverfahrensgesetz Basel-Landschaft6), gestützt auf Bst. a
+und b.
+2
+Gegen Verfügungen der Gemeindeverwaltung über die Vorprüfung einer
+Volksinitiative steht die Beschwerdebefugnis nur der Mehrheit des Initiativkomitees zu.
+3
 Die Beschwerde ist innert 3 Tagen seit der Entdeckung des Beschwerdegrundes bzw. seit der Eröffnung der Verfügung einzureichen, spätestens jedoch am
 3. Tag nach der ordnungsgemässen Veröffentlichung des Ergebnisses. *
-3
-
 § 84 *
 
 …
@@ -1407,7 +1416,7 @@ Verwaltungsverfahrensgesetzes vom 13. Juni 19887) kostenlos. *
 § 87
 Abstimmungen und Wahlen des Bundes
 1
-Entscheide des Regierungsrates über Beschwerden bei Abstimmungen und
+Entscheide des Regierungsrats über Beschwerden bei Abstimmungen und
 Wahlen des Bundes sind unter Vorbehalt der bundesrechtlichen Rechtsmittel
 endgültig.
 
@@ -1419,11 +1428,7 @@ Beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) kann
 Beschwerde erhoben werden: *
 a.
 gegen Entscheide des Regierungsrats über Beschwerden gemäss§ 83 Abs. 1;
-b.
-gegen Verfügungen, Handlungen und Unterlassungen des Regierungsrats wegen Verletzung des Stimmrechts oder wegen mangelhafter Vorbereitung und Durchführung von Abstimmungen und Wahlen;
-c.
-gegen Verfügungen der Landeskanzlei nach diesem Gesetz.
-
+6) SGS 175
 7) SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1433,11 +1438,14 @@ GS 27.820
 120
 
 28
+b.
 
+gegen Verfügungen, Handlungen und Unterlassungen des Regierungsrats wegen Verletzung des Stimmrechts oder wegen mangelhafter Vorbereitung und Durchführung von Abstimmungen und Wahlen;
+c.
+gegen Verfügungen der Landeskanzlei nach diesem Gesetz.
+2
 Gegen Verfügungen der Landeskanzlei über die Vorprüfung einer Volks- oder
 Gemeindeinitiative steht die Beschwerdebefugnis nur der Mehrheit des Initiativkomitees bzw. der federführenden Gemeinde zu.
-2
-
 § 89 *
 
 …
@@ -1473,12 +1481,6 @@ tragen.
 
 …
 
-§ 94
-Förderung der Stimmbeteiligung
-1
-Der Regierungsrat kann Projekte zur Hebung der Stimmbeteiligung fördern
-und unterstützen oder selber durchführen. Er kann, unter Wahrung des Stimm geheimnisses, gezielte Untersuchungen über das Wahlverhalten veranlassen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.820
@@ -1487,6 +1489,11 @@ GS 27.820
 
 120
 
+§ 94
+Förderung der Stimmbeteiligung
+1
+Der Regierungsrat kann Projekte zur Hebung der Stimmbeteiligung fördern
+und unterstützen oder selber durchführen. Er kann, unter Wahrung des Stimmgeheimnisses, gezielte Untersuchungen über das Wahlverhalten veranlassen.
 § 95
 Aufhebung bisherigen Rechts
 1
@@ -1505,28 +1512,22 @@ e.
 das Gesetz vom 4. April 196812) über die Wählbarkeit in Behörden und
 Beamtungen;
 f.
-§ 4 des Organisationsgesetzes vom 28. April 1958 13);
+§ 4 des Organisationsgesetzes vom 28. April 195813);
 g.
-die §§ 35–37 des Gesetzes vom 31. August 1891 14) betreffend Einführung
+die §§ 35–37 des Gesetzes vom 31. August 189114) betreffend Einführung
 des Bundesgesetzes über Schuldbetreibung und Konkurs;
 h.
-§ 11 des Gesetzes vom 30. Oktober 1941 15) betreffend die Einführung
+§ 11 des Gesetzes vom 30. Oktober 194115) betreffend die Einführung
 des Schweizerischen Strafgesetzbuches;
 i.
-§ 12 Ziff. 3 des Gesetzes vom 21. September 1961 16) betreffend Zivilprozessordnung (ZPO);
+§ 12 Ziff. 3 des Gesetzes vom 21. September 196116) betreffend Zivilprozessordnung (ZPO);
 k.
 der Landratsbeschluss vom 5. Dezember 1870 17) betreffend Erläuterungen zu Volksabstimmungen über Gesetze.
 § 96
 Änderung des Gemeindegesetzes
 1
 § 8 Abs. 1, § 51 Abs. 1, § 52, § 66 Abs. 3, § 106 Abs. 1, § 123 Abs. 3 und §
-137 Abs. 2 des Gemeindegesetzes vom 28. Mai 1970 18) werden wie folgt geändert: ...19)
-§ 97
-Amtsperiode der Gemeindeorgane
-1
-Für alle Gemeindeorgane, deren Amtsperiode am 31. Dezember 1983 abläuft, wird diese bis zum 30. Juni 1984 verlängert.
-2
-Die Amtsperiode der Wahlbüros beginnt neu am 1. Juli 1984.
+137 Abs. 2 des Gemeindegesetzes vom 28. Mai 197018) werden wie folgt geändert: ...19)
 
 8) GS 21.674
 9) GS 18.1010
@@ -1549,6 +1550,12 @@ GS 27.820
 
 120
 
+§ 97
+Amtsperiode der Gemeindeorgane
+1
+Für alle Gemeindeorgane, deren Amtsperiode am 31. Dezember 1983 abläuft, wird diese bis zum 30. Juni 1984 verlängert.
+2
+Die Amtsperiode der Wahlbüros beginnt neu am 1. Juli 1984.
 § 98 *
 Ausführungsbestimmungen
 1
@@ -1559,7 +1566,7 @@ Inkrafttreten
 Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.20)
 2
 Soweit es Ausführungsbestimmungen zum Bundesrecht enthält, bedarf es
-der Genehmigung durch den Bundesrat. 21)
+der Genehmigung durch den Bundesrat.21)
 § 100 * Übergangsbestimmung zur Änderung vom 16. September 2021
 1
 Die Unterschriftenlisten einer im Amtsblatt bereits veröffentlichten Volksinitiative sind der Landeskanzlei gesamthaft und spätestens 2 Jahre seit Inkrafttreten der Änderung vom 16. September 2021 einzureichen.
@@ -1603,7 +1610,7 @@ GS 27.820
 
 01.01.1994
 
-§ 40 Abs. 1, lit. b.
+§ 40 Abs. 1, Bst. b.
 
 geändert
 
@@ -1613,7 +1620,7 @@ GS 31.470
 
 01.01.1994
 
-§ 48 Abs. 1, lit. f.bis
+§ 48 Abs. 1, Bst. f.bis
 
 geändert
 
@@ -1703,7 +1710,7 @@ GS 30.763
 
 01.01.1992
 
-§ 10 Abs. 1, lit. b.
+§ 10 Abs. 1, Bst. b.
 
 geändert
 
@@ -1883,7 +1890,7 @@ GS 30.763
 
 01.01.1992
 
-§ 39 Abs. 2, lit. b.
+§ 39 Abs. 2, Bst. b.
 
 geändert
 
@@ -1953,7 +1960,7 @@ GS 30.763
 
 01.01.1992
 
-§ 55 Abs. 1, lit. d.
+§ 55 Abs. 1, Bst. d.
 
 geändert
 
@@ -2020,7 +2027,7 @@ GS 30.763
 
 01.01.1992
 
-§ 74 Abs. 2, lit. a.
+§ 74 Abs. 2, Bst. a.
 
 geändert
 
@@ -2200,7 +2207,7 @@ GS 30.763
 
 01.01.1992
 
-§ 91 Abs. 1, lit. a.
+§ 91 Abs. 1, Bst. a.
 
 geändert
 
@@ -2250,7 +2257,7 @@ GS 32.285
 
 01.01.1998
 
-§ 22 Abs. 1, lit. g.
+§ 22 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -2260,7 +2267,7 @@ GS 32.929
 
 01.01.1998
 
-§ 27 Abs. 1, lit. g.
+§ 27 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -2427,7 +2434,7 @@ GS 33.87
 
 01.07.1998
 
-§ 55 Abs. 1, lit. c.
+§ 55 Abs. 1, Bst. c.
 
 geändert
 
@@ -2447,7 +2454,7 @@ GS 33.87
 
 01.07.1998
 
-§ 69 Abs. 1, lit. d.
+§ 69 Abs. 1, Bst. d.
 
 geändert
 
@@ -2587,7 +2594,7 @@ GS 35.934
 
 01.08.2006
 
-§ 10 Abs. 1, lit. c.
+§ 10 Abs. 1, Bst. c.
 
 geändert
 
@@ -2597,7 +2604,7 @@ GS 35.934
 
 01.08.2006
 
-§ 10 Abs. 2, lit. c.
+§ 10 Abs. 2, Bst. c.
 
 geändert
 
@@ -2836,7 +2843,7 @@ Publiziert mit
 
 01.01.2013
 
-§ 3 Abs. 4, lit. a.
+§ 3 Abs. 4, Bst. a.
 
 geändert
 
@@ -2846,7 +2853,7 @@ wg. GS 37.893
 
 01.04.2014
 
-§ 22 Abs. 1, lit. e.
+§ 22 Abs. 1, Bst. e.
 
 geändert
 
@@ -2856,7 +2863,7 @@ wg. GS 38.37
 
 01.04.2014
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 geändert
 
@@ -2976,7 +2983,7 @@ GS 2017.083
 
 01.04.2019
 
-§ 22 Abs. 1, lit. e.
+§ 22 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -2986,7 +2993,7 @@ GS 2018.069
 
 01.04.2019
 
-§ 22 Abs. 1, lit. f.
+§ 22 Abs. 1, Bst. f.
 
 geändert
 
@@ -2996,7 +3003,7 @@ GS 2018.069
 
 01.04.2019
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -3006,7 +3013,7 @@ GS 2018.069
 
 01.04.2019
 
-§ 27 Abs. 1, lit. d.
+§ 27 Abs. 1, Bst. d.
 
 geändert
 
@@ -3046,7 +3053,7 @@ GS 2022.030
 
 14.02.2022
 
-§ 74 Abs. 2, lit. a.
+§ 74 Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -3116,7 +3123,7 @@ GS 2022.030
 
 14.02.2022
 
-§ 78a Abs. 2, lit. a.
+§ 78a Abs. 2, Bst. a.
 
 eingefügt
 
@@ -3126,7 +3133,7 @@ GS 2022.030
 
 14.02.2022
 
-§ 78a Abs. 2, lit. b.
+§ 78a Abs. 2, Bst. b.
 
 eingefügt
 
@@ -3263,7 +3270,7 @@ Publiziert mit
 
 01.01.2023
 
-§ 3 Abs. 4, lit. b.
+§ 3 Abs. 4, Bst. b.
 
 geändert
 
@@ -3313,7 +3320,7 @@ GS 2022.096
 
 01.01.2023
 
-§ 10 Abs. 2, lit. b.
+§ 10 Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -3323,7 +3330,7 @@ GS 2022.096
 
 01.01.2023
 
-§ 10 Abs. 2, lit. c.
+§ 10 Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -3333,7 +3340,7 @@ GS 2022.096
 
 01.01.2023
 
-§ 10 Abs. 2, lit. d.
+§ 10 Abs. 2, Bst. d.
 
 geändert
 
@@ -3633,7 +3640,7 @@ GS 2022.096
 
 01.01.2023
 
-§ 83 Abs. 1, lit. b.
+§ 83 Abs. 1, Bst. b.
 
 geändert
 
@@ -3643,7 +3650,7 @@ GS 2022.096
 
 01.01.2023
 
-§ 83 Abs. 1, lit. c.
+§ 83 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -3676,6 +3683,63 @@ GS 27.820
 120
 
 36
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.01.2023
+
+01.01.2024
+
+§ 7b
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 56 Abs. 1bis
+
+eingefügt
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+§ 56 Abs. 2
+
+geändert
+
+GS 2023.088
+
+26.01.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.088
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.820
+
+120
+
+37
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3778,7 +3842,7 @@ geändert
 
 GS 30.763
 
-§ 3 Abs. 4, lit. a.
+§ 3 Abs. 4, Bst. a.
 
 08.03.2012
 
@@ -3788,7 +3852,7 @@ geändert
 
 wg. GS 37.893
 
-§ 3 Abs. 4, lit. b.
+§ 3 Abs. 4, Bst. b.
 
 15.09.2022
 
@@ -3988,6 +4052,16 @@ eingefügt
 
 GS 2015.057
 
+§ 7b
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
 § 9 Abs. 3
 
 23.05.1991
@@ -3998,7 +4072,7 @@ geändert
 
 GS 30.763
 
-§ 10 Abs. 1, lit. b.
+§ 10 Abs. 1, Bst. b.
 
 23.05.1991
 
@@ -4008,7 +4082,7 @@ geändert
 
 GS 30.763
 
-§ 10 Abs. 1, lit. c.
+§ 10 Abs. 1, Bst. c.
 
 23.03.2006
 
@@ -4028,7 +4102,7 @@ geändert
 
 GS 30.763
 
-§ 10 Abs. 2, lit. b.
+§ 10 Abs. 2, Bst. b.
 
 15.09.2022
 
@@ -4038,7 +4112,7 @@ aufgehoben
 
 GS 2022.096
 
-§ 10 Abs. 2, lit. c.
+§ 10 Abs. 2, Bst. c.
 
 23.03.2006
 
@@ -4048,7 +4122,7 @@ geändert
 
 GS 35.934
 
-§ 10 Abs. 2, lit. c.
+§ 10 Abs. 2, Bst. c.
 
 15.09.2022
 
@@ -4058,23 +4132,13 @@ aufgehoben
 
 GS 2022.096
 
-§ 10 Abs. 2, lit. d.
-
-15.09.2022
-
-01.01.2023
-
-geändert
-
-GS 2022.096
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.820
 
 120
 
-37
+38
 Element
 
 Beschluss
@@ -4084,6 +4148,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 10 Abs. 2, Bst. d.
+
+15.09.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.096
 
 § 10 Abs. 3
 
@@ -4245,7 +4319,7 @@ totalrevidiert
 
 GS 30.763
 
-§ 22 Abs. 1, lit. e.
+§ 22 Abs. 1, Bst. e.
 
 22.03.2012
 
@@ -4255,7 +4329,7 @@ geändert
 
 wg. GS 38.37
 
-§ 22 Abs. 1, lit. e.
+§ 22 Abs. 1, Bst. e.
 
 17.05.2018
 
@@ -4265,7 +4339,7 @@ aufgehoben
 
 GS 2018.069
 
-§ 22 Abs. 1, lit. f.
+§ 22 Abs. 1, Bst. f.
 
 17.05.2018
 
@@ -4275,7 +4349,7 @@ geändert
 
 GS 2018.069
 
-§ 22 Abs. 1, lit. g.
+§ 22 Abs. 1, Bst. g.
 
 26.06.1997
 
@@ -4405,7 +4479,7 @@ eingefügt
 
 GS 2022.096
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 22.03.2012
 
@@ -4415,7 +4489,7 @@ geändert
 
 wg. GS 38.37
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 17.05.2018
 
@@ -4425,7 +4499,7 @@ aufgehoben
 
 GS 2018.069
 
-§ 27 Abs. 1, lit. d.
+§ 27 Abs. 1, Bst. d.
 
 17.05.2018
 
@@ -4435,7 +4509,7 @@ geändert
 
 GS 2018.069
 
-§ 27 Abs. 1, lit. g.
+§ 27 Abs. 1, Bst. g.
 
 26.06.1997
 
@@ -4485,23 +4559,13 @@ geändert
 
 wg. GS 38.37
 
-§ 30 Abs. 1
-
-17.05.2018
-
-01.04.2019
-
-geändert
-
-GS 2018.069
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.820
 
 120
 
-38
+39
 Element
 
 Beschluss
@@ -4511,6 +4575,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 30 Abs. 1
+
+17.05.2018
+
+01.04.2019
+
+geändert
+
+GS 2018.069
 
 § 30 Abs. 2
 
@@ -4802,7 +4876,7 @@ geändert
 
 GS 33.87
 
-§ 39 Abs. 2, lit. b.
+§ 39 Abs. 2, Bst. b.
 
 23.05.1991
 
@@ -4812,7 +4886,7 @@ geändert
 
 GS 30.763
 
-§ 40 Abs. 1, lit. b.
+§ 40 Abs. 1, Bst. b.
 
 06.06.1983
 
@@ -4902,16 +4976,6 @@ geändert
 
 GS 35.934
 
-§ 46 Abs. 1
-
-15.09.2022
-
-01.01.2023
-
-geändert
-
-GS 2022.096
-
 35.953
 
 * Änderungstabellen am Schluss des Erlasses
@@ -4920,7 +4984,7 @@ GS 27.820
 
 120
 
-39
+40
 Element
 
 Beschluss
@@ -4930,6 +4994,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 46 Abs. 1
+
+15.09.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.096
 
 § 46 Abs. 2
 
@@ -4951,7 +5025,7 @@ eingefügt
 
 GS 2022.096
 
-§ 48 Abs. 1, lit. f.bis
+§ 48 Abs. 1, Bst. f.bis
 
 06.06.1983
 
@@ -5051,7 +5125,7 @@ aufgehoben
 
 GS 32.75
 
-§ 55 Abs. 1, lit. c.
+§ 55 Abs. 1, Bst. c.
 
 10.12.1997
 
@@ -5061,7 +5135,7 @@ geändert
 
 GS 33.87
 
-§ 55 Abs. 1, lit. d.
+§ 55 Abs. 1, Bst. d.
 
 23.05.1991
 
@@ -5091,6 +5165,16 @@ geändert
 
 GS 2022.096
 
+§ 56 Abs. 1bis
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.088
+
 § 56 Abs. 2
 
 15.09.2022
@@ -5100,6 +5184,16 @@ GS 2022.096
 geändert
 
 GS 2022.096
+
+§ 56 Abs. 2
+
+26.01.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.088
 
 § 56 Abs. 3
 
@@ -5181,7 +5275,7 @@ geändert
 
 GS 30.763
 
-§ 69 Abs. 1, lit. d.
+§ 69 Abs. 1, Bst. d.
 
 10.12.1997
 
@@ -5201,7 +5295,7 @@ geändert
 
 GS 2022.030
 
-§ 74 Abs. 2, lit. a.
+§ 74 Abs. 2, Bst. a.
 
 23.05.1991
 
@@ -5211,7 +5305,7 @@ geändert
 
 GS 30.763
 
-§ 74 Abs. 2, lit. a.
+§ 74 Abs. 2, Bst. a.
 
 16.09.2021
 
@@ -5311,6 +5405,23 @@ eingefügt
 
 GS 34.402
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.820
+
+120
+
+41
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 78a
 
 16.09.2021
@@ -5341,24 +5452,7 @@ geändert
 
 GS 2022.030
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.820
-
-120
-
-40
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 78a Abs. 2, lit. a.
+§ 78a Abs. 2, Bst. a.
 
 16.09.2021
 
@@ -5368,7 +5462,7 @@ eingefügt
 
 GS 2022.030
 
-§ 78a Abs. 2, lit. b.
+§ 78a Abs. 2, Bst. b.
 
 16.09.2021
 
@@ -5548,7 +5642,7 @@ totalrevidiert
 
 GS 30.763
 
-§ 83 Abs. 1, lit. b.
+§ 83 Abs. 1, Bst. b.
 
 15.09.2022
 
@@ -5558,7 +5652,7 @@ geändert
 
 GS 2022.096
 
-§ 83 Abs. 1, lit. c.
+§ 83 Abs. 1, Bst. c.
 
 15.09.2022
 
@@ -5658,7 +5752,7 @@ totalrevidiert
 
 GS 34.181
 
-§ 91 Abs. 1, lit. a.
+§ 91 Abs. 1, Bst. a.
 
 23.05.1991
 
@@ -5738,6 +5832,23 @@ Inhalt geändert
 
 GS 2017.083
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 27.820
+
+120
+
+42
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 17.05.2018
@@ -5768,15 +5879,17 @@ Inhalt geändert
 
 GS 2022.096
 
+Anhang 1
+
+26.01.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.088
+
 * Änderungstabellen am Schluss des Erlasses
-
-GS 27.820
-
-41
-
-* Änderungstabellen am Schluss des Erlasses
-
-120
 
 GS 27.820
 
@@ -5802,16 +5915,26 @@ In Kraft seit
 
 01.07.1982
 
-> Übersicht Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2. Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+26.01.2023 2023.088
+
+01.01.2024 2022/461, Verfassungsinitiative «Für eine kantonale Behindertengleichstellung»; Gegenvorschlag für ein Gesetz des Kantons BaselLandschaft über die Rechte von Menschen mit
+Behinderungen (Behindertenrechtegesetz BL,
+BRG BL)
 
 15.09.2022 2022.096
 
@@ -5830,6 +5953,10 @@ Prozessrecht
 
 01.01.2018 2017/007, Totalrev. Gesetz über die Organisation des Regierungsrates und der kantonalen
 Verwaltung
+
+1/2
+
+Vademecum SGS 120
 
 01.06.2017 2017.041
 
@@ -5869,10 +5996,6 @@ Vote éléctronique
 36.690
 
 01.09.2008 2007/174, kant. Statistikgesetz
-
-1/2
-
-Vademecum SGS 120
 
 23.03.2006
 
