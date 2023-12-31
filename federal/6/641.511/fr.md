@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058"
 title: "Ordonnance du 20 novembre 1996 sur l'imposition des véhicules automobiles (Oimpauto)"
 short: "Oimpauto"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’imposition des véhicules automobiles
 
 (Oimpauto)
 
-du 20 novembre 1996 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 novembre 1996 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -38,18 +38,18 @@ Est exonérée de l’impôt l’importation:
   - 4. dans le cadre des relations diplomatiques et consulaires;
 - b. de chariots à moteur au sens de l’art. 11, al. 2, let. g, de l’ordonnance du 19 juin 1995[^2] concernant les exigences techniques requises pour les véhicules routiers;
 - c. de véhicules automobiles passibles de la redevance sur le trafic des poids lourds;
-- d. de véhicules automobiles électriques;
+- d.[^3] ...
 - e. de véhicules automobiles dédouanés temporairement à l’exportation;
 - f. de véhicules automobiles en libre pratique, exportés puis réimportés en l’état, pour autant qu’ils n’aient pas été exonérés de l’impôt du fait de l’exportation ou que l’impôt n’ait pas été remboursé lors de l’exportation.
 
-<sup>2</sup> Si, lors de l’importation, le véhicule automobile fait l’objet d’une taxation provisoire ou d’un placement sous le régime de l’entrepôt douanier ou de l’admission temporaire, ou s’il est entreposé dans un dépôt franc sous douane (art. 39, 50 ss, 58 ou 62 ss de la loi du 18 mars 2005 sur les douanes, LD[^3]), l’obligation de payer le montant d’impôt est suspendue. L’autorité fiscale peut exiger que le montant d’impôt soit garanti.[^4]
+<sup>2</sup> Si, lors de l’importation, le véhicule automobile fait l’objet d’une taxation provisoire ou d’un placement sous le régime de l’entrepôt douanier ou de l’admission temporaire, ou s’il est entreposé dans un dépôt franc sous douane (art. 39, 50 ss, 58 ou 62 ss de la loi du 18 mars 2005 sur les douanes, LD[^4]), l’obligation de payer le montant d’impôt est suspendue. L’autorité fiscale peut exiger que le montant d’impôt soit garanti.[^5]
 
 <sup>3</sup>
 
 Sont exonérées de l’impôt en cas de fabrication en Suisse:
 
-- a. la livraison ou l’utilisation en propre de véhicules automobiles visés à l’al. 1, let. a, ch. 2 à 4, let. b, c et d;
-- b. la livraison de véhicules automobiles (à l’exclusion de la mise à disposition à des fins d’usage ou de jouissance) dont il est prouvé qu’ils seront transportés ou expédiés directement à l’étranger.
+- a. la livraison ou l’utilisation en propre de véhicules automobiles visés à l’al. 1, let. a, ch. 2 à 4, let. b et c;
+- b. la livraison de véhicules automobiles dont il est prouvé qu’ils seront transportés ou expédiés directement à l’étranger; n’est pas exonérée de l’impôt la mise à disposition de véhicules automobiles à des fins d’usage ou de jouissance dont il est prouvé qu’ils seront transportés ou expédiés directement à l’étranger.[^6]
 
 <sup>4</sup> Il y a exportation directe au sens de l’al. 3, let. b, lorsque le véhicule automobile est transporté ou expédié à l’étranger soit par la personne assujettie à l’impôt elle-même, soit par l’acquéreur, sans que celui-ci ait auparavant utilisé le véhicule automobile sur le territoire suisse ni qu’il l’ait remis à un tiers sur le territoire suisse dans le cadre d’un contrat entraînant une livraison. Le véhicule automobile peut, avant l’exportation, avoir été façonné par des mandataires de l’acquéreur.
 
@@ -96,9 +96,9 @@ La créance fiscale naît:
 
 ###### Art. 6 Transfert de véhicules de l’enclave douanière suisse dans le territoire douanier suisse
 
-<sup>1</sup> Lors du transfert de véhicules automobiles non taxés ni imposés entre l’enclave douanière suisse et le territoire douanier suisse, la créance fiscale naît en même temps que la dette douanière (art. 69 LD[^5]).[^6]
+<sup>1</sup> Lors du transfert de véhicules automobiles non taxés ni imposés entre l’enclave douanière suisse et le territoire douanier suisse, la créance fiscale naît en même temps que la dette douanière (art. 69 LD[^7]).[^8]
 
-<sup>2</sup> Est assujetti à l’impôt le débiteur de la dette douanière (art. 70 LD).[^7]
+<sup>2</sup> Est assujetti à l’impôt le débiteur de la dette douanière (art. 70 LD).[^9]
 
 <sup>3</sup> La taxation et le paiement de l’impôt sont régis par la législation douanière.
 
@@ -106,7 +106,7 @@ La créance fiscale naît:
 
 ###### Art. 7 Taxes
 
-La perception des taxes est régie par l’annexe de l’ordonnance du 22 août 1984[^8] sur les taxes de l’administration des douanes (tarif des taxes).
+La perception des taxes est régie par l’annexe de l’ordonnance du 22 août 1984[^10] sur les taxes de l’administration des douanes (tarif des taxes).
 
 ###### Art. 8 Dispositions transitoires
 
@@ -128,19 +128,21 @@ Annexe
 
 Sont abrogés:
 
-- a. l’arrêté du Conseil fédéral du 18 novembre 1952[^9] concernant le montage des automobiles.
-- b. l’arrêté du Conseil fédéral du 16 juillet 1929[^10] concernant le dédouanement d’ambulances et de véhicules similaires au taux le plus bas.
+- a. l’arrêté du Conseil fédéral du 18 novembre 1952[^11] concernant le montage des automobiles.
+- b. l’arrêté du Conseil fédéral du 16 juillet 1929[^12] concernant le dédouanement d’ambulances et de véhicules similaires au taux le plus bas.
 
-## 2. à 5. …[^11]
+## 2. à 5. …[^13]
 
 [^1]: RS 641.51
 [^2]: RS 741.41
-[^3]: RS 631.0
-[^4]: Nouvelle teneur selon l’annexe 4 ch. 28 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^5]: RS 631.0
-[^6]: Nouvelle teneur selon l’annexe 4 ch. 28 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^7]: Nouvelle teneur selon l’annexe 4 ch. 28 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^8]: [RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avr. 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières (RS 631.035).
-[^9]: [RO 1952 933; 1959 1690; 1974 894; 1987 2345]
-[^10]: Non publié au RO
-[^11]: Les mod. peuvent être consultées au RO 1996 3058.
+[^3]: Abrogée par le ch. I de l’O du 8 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 651).
+[^4]: RS 631.0
+[^5]: Nouvelle teneur selon l’annexe 4 ch. 28 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 8 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 651).
+[^7]: RS 631.0
+[^8]: Nouvelle teneur selon l’annexe 4 ch. 28 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^9]: Nouvelle teneur selon l’annexe 4 ch. 28 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^10]: [RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avr. 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières (RS 631.035).
+[^11]: [RO 1952 933; 1959 1690; 1974 894; 1987 2345]
+[^12]: Non publié au RO
+[^13]: Les mod. peuvent être consultées au RO 1996 3058.

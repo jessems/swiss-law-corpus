@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058"
 title: "Automobilsteuerverordnung vom 20. November 1996 (AStV)"
 short: "AStV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20220101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Automobilsteuerverordnung
 
 (AStV)
 
-vom 20. November 1996 (Stand am 1. Januar 2022)
+vom 20. November 1996 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -38,18 +38,18 @@ Von der Steuer befreit ist die Einfuhr von:
   - 4. im Rahmen der diplomatischen und konsularischen Beziehungen;
 - b. Motorkarren nach Artikel 11 Absatz 2 Buchstabe g der Verordnung vom 19. Juni 1995[^2] über die technischen Anforderungen an Strassenfahrzeuge;
 - c. Automobilen, die der Schwerverkehrsabgabe unterliegen;
-- d. Elektro-Automobilen;
+- d.[^3] …
 - e. Automobilen, die zur vorübergehenden Ausfuhr abgefertigt worden sind;
 - f. Automobilen, die aus dem freien inländischen Verkehr ausgeführt worden sind und unverändert wieder eingeführt werden, sofern sie nicht wegen der Ausfuhr von der Steuer befreit worden sind oder sofern die Steuer bei der Ausfuhr nicht rückerstattet worden ist.
 
-<sup>2</sup> Unterliegt das Automobil bei der Einfuhr der provisorischen Veranlagung, ist es Gegenstand des Zolllagerverfahrens oder des Verfahrens der vorübergehenden Verwendung oder wird es in einem Zollfreilager eingelagert (Art. 39, 50 ff., 58 oder 62 ff. des Zollgesetzes vom 18. März 2005[^3], ZG), so entfällt die Pflicht zur Bezahlung der Steuer. Die Steuerbehörde kann verlangen, dass der Steuerbetrag sichergestellt wird.[^4]
+<sup>2</sup> Unterliegt das Automobil bei der Einfuhr der provisorischen Veranlagung, ist es Gegenstand des Zolllagerverfahrens oder des Verfahrens der vorübergehenden Verwendung oder wird es in einem Zollfreilager eingelagert (Art. 39, 50 ff., 58 oder 62 ff. des Zollgesetzes vom 18. März 2005[^4], ZG), so entfällt die Pflicht zur Bezahlung der Steuer. Die Steuerbehörde kann verlangen, dass der Steuerbetrag sichergestellt wird.[^5]
 
 <sup>3</sup>
 
 Bei der Herstellung im Inland ist von der Steuer befreit:
 
-- a. die Lieferung oder der Eigengebrauch von Automobilen nach Absatz 1 Buchstaben a Ziffern 2–4 und b–d;
-- b. die Lieferung von Automobilen (mit Ausnahme der Überlassung zum Gebrauch oder zur Nutzung), die nachweislich direkt ins Ausland ausgeführt werden.
+- a. die Lieferung oder der Eigengebrauch von Automobilen nach Absatz 1 Buchstaben a Ziffern 2–4 sowie b und c;
+- b. die Lieferung von Automobilen, die nachweislich direkt ins Ausland ausgeführt werden; nicht von der Steuer befreit ist die Überlassung von Automobilen zum Gebrauch oder zur Nutzung, die nachweislich direkt ins Ausland ausgeführt werden.[^6]
 
 <sup>4</sup> Direkte Ausfuhr im Sinne von Absatz 3 Buchstabe b liegt vor, wenn das Automobil von der steuerpflichtigen Person selbst oder von ihrem Abnehmer ins Ausland befördert oder versandt wird, ohne dass dieser das Automobil im Inland in Gebrauch genommen oder im Inland im Rahmen eines Liefergeschäfts einer Drittperson übergeben hat. Das Automobil kann von Beauftragten des Abnehmers vor der Ausfuhr bearbeitet werden.
 
@@ -96,9 +96,9 @@ Die Steuerforderung entsteht im Zeitpunkt, in dem:
 
 ###### Art. 6 Überführung aus dem Zollausschlussgebiet ins Zollinland
 
-<sup>1</sup> Bei der Überführung von nicht veranlagten und nicht versteuerten Automobilen aus dem Zollausschlussgebiet ins Zollinland entsteht die Steuerforderung gleichzeitig mit der Zollschuld (Art. 69 ZG[^5]).[^6]
+<sup>1</sup> Bei der Überführung von nicht veranlagten und nicht versteuerten Automobilen aus dem Zollausschlussgebiet ins Zollinland entsteht die Steuerforderung gleichzeitig mit der Zollschuld (Art. 69 ZG[^7]).[^8]
 
-<sup>2</sup> Steuerpflichtig ist die Zollschuldnerin oder der Zollschuldner (Art. 70 ZG).[^7]
+<sup>2</sup> Steuerpflichtig ist die Zollschuldnerin oder der Zollschuldner (Art. 70 ZG).[^9]
 
 <sup>3</sup> Veranlagung und Zahlung der Steuer richten sich nach der Zollgesetzgebung.
 
@@ -106,7 +106,7 @@ Die Steuerforderung entsteht im Zeitpunkt, in dem:
 
 ###### Art. 7 Gebühren
 
-Die Gebührenerhebung richtet sich nach dem Anhang zur Verordnung vom 22. August 1984[^8] über die Gebühren der Zollverwaltung (Gebührentarif).
+Die Gebührenerhebung richtet sich nach dem Anhang zur Verordnung vom 22. August 1984[^10] über die Gebühren der Zollverwaltung (Gebührentarif).
 
 ###### Art. 8 Übergangsbestimmungen
 
@@ -128,19 +128,21 @@ Anhang
 
 Die folgenden Bundesratsbeschlüsse werden aufgehoben:
 
-- a. Bundesratsbeschluss vom 18. November 1952[^9] betreffend die Automobilmontage;
-- b. Bundesratsbeschluss vom 16. Juli 1929[^10] betreffend die Verzollung von Krankenautomobilen und dergleichen Fahrzeuge zum niedrigsten Zollansatz.
+- a. Bundesratsbeschluss vom 18. November 1952[^11] betreffend die Automobilmontage;
+- b. Bundesratsbeschluss vom 16. Juli 1929[^12] betreffend die Verzollung von Krankenautomobilen und dergleichen Fahrzeuge zum niedrigsten Zollansatz.
 
-## 2.–5. …[^11]
+## 2.–5. …[^13]
 
 [^1]: SR 641.51
 [^2]: SR 741.41
-[^3]: SR 631.0
-[^4]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^5]: SR 631.0
-[^6]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^7]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^8]: [AS 1984 960; 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit (SR 631.035).
-[^9]: [AS 1952 913, 1959 1637, 1974 894, 1987 2346]
-[^10]: In der AS nicht veröffentlicht.
-[^11]: Die Änderungen können unter AS 1996 3058 konsultiert werden.
+[^3]: Aufgehoben durch Ziff. I der V vom 8. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 651).
+[^4]: SR 631.0
+[^5]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^6]: Fassung gemäss Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 651).
+[^7]: SR 631.0
+[^8]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^9]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^10]: [AS 1984 960; 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit (SR 631.035).
+[^11]: [AS 1952 913; 1959 1637; 1974 894; 1987 2346]
+[^12]: In der AS nicht veröffentlicht.
+[^13]: Die Änderungen können unter AS 1996 3058 konsultiert werden.

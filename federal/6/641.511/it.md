@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058"
 title: "Ordinanza del 20 novembre 1996 sull'imposizione degli autoveicoli (OIAut)"
 short: "OIAut"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’imposizione degli autoveicoli
 
 (OIAut)
 
-del 20 novembre 1996 (Stato 1° gennaio 2022)
+del 20 novembre 1996 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -38,18 +38,18 @@ ordina:
   - 4. nell’ambito delle relazioni diplomatiche e consolari;
 - b. carri con motore secondo l’articolo 11 capoverso 2 lettera g dell’ordinanza del 19 giugno 1995[^2] concernente le esigenze tecniche per i veicoli stradali;
 - c. autoveicoli soggetti alla tassa sul traffico pesante;
-- d. autoveicoli elettrici;
+- d.[^3] ...
 - e. autoveicoli sdoganati temporaneamente all’esportazione;
 - f. autoveicoli in libera pratica, esportati indi reimportati intatti, sempre che non siano stati esonerati dall’imposta per effetto dell’esportazione o l’imposta non sia stata rimborsata all’atto dell’esportazione.
 
-<sup>2</sup> Se all’atto dell’importazione l’autoveicolo è sottoposto all’imposizione provvisoria, sottostà al regime di deposito doganale, al regime dell’ammissione temporanea o è immagazzinato in un deposito franco doganale (art. 39, 50 e segg., 58 o 62 e segg. della L del 18 mar. 2005[^3] sulle dogane, LD), l’obbligo di pagare l’imposta decade. L’autorità fiscale può esigere la garanzia dell’importo d’imposta.[^4]
+<sup>2</sup> Se all’atto dell’importazione l’autoveicolo è sottoposto all’imposizione provvisoria, sottostà al regime di deposito doganale, al regime dell’ammissione temporanea o è immagazzinato in un deposito franco doganale (art. 39, 50 e segg., 58 o 62 e segg. della L del 18 mar. 2005[^4] sulle dogane, LD), l’obbligo di pagare l’imposta decade. L’autorità fiscale può esigere la garanzia dell’importo d’imposta.[^5]
 
 <sup>3</sup>
 
 In caso di fabbricazione in Svizzera sono esenti da imposta:
 
-- a. la fornitura o l’uso proprio di autoveicoli di cui al capoverso 1 lettere a numeri 2–4 e b–d;
-- b. la fornitura di autoveicoli (eccettuata la messa a disposizione per l’uso o il godimento) dei quali è comprovata l’esportazione diretta all’estero.
+- a. la fornitura o l’uso proprio di autoveicoli di cui al capoverso 1 lettere a numeri 2–4 nonché b e c;
+- b. la fornitura di autoveicoli dei quali è comprovata l’esportazione diretta all’estero; non è esente da imposta la messa a disposizione per l’uso o il godimento di autoveicoli dei quali è comprovata l’esportazione diretta all’estero.[^6]
 
 <sup>4</sup> V’è esportazione diretta giusta il capoverso 3 lettera b quando l’autoveicolo è condotto o spedito all’estero dalla persona assoggettata all’imposta o dall’acquirente, senza che quest’ultimo l’abbia dapprima usato o ceduto a terzi in Svizzera nell’ambito d’un contratto di fornitura. Prima dell’esportazione, l’autoveicolo può essere sottoposto a lavorazione da mandatari dell’acquirente.
 
@@ -96,9 +96,9 @@ Il credito fiscale sorge nel momento in cui:
 
 ###### Art. 6 Trasferimento dall’enclave doganale svizzera nel territorio <br>doganale svizzero
 
-<sup>1</sup> All’atto del trasferimento dall’enclave doganale svizzera nel territorio doganale svizzero di autoveicoli che non sono stati tassati né assoggettati all’imposta, il credito fiscale sorge contemporaneamente con l’obbligazione doganale (art. 69 LD[^5]).[^6]
+<sup>1</sup> All’atto del trasferimento dall’enclave doganale svizzera nel territorio doganale svizzero di autoveicoli che non sono stati tassati né assoggettati all’imposta, il credito fiscale sorge contemporaneamente con l’obbligazione doganale (art. 69 LD[^7]).[^8]
 
-<sup>2</sup> Sono assoggettati all’imposta i debitori doganali (art. 70 LD).[^7]
+<sup>2</sup> Sono assoggettati all’imposta i debitori doganali (art. 70 LD).[^9]
 
 <sup>3</sup> La determinazione e il pagamento dell’imposta sono disciplinati dalla legislazione doganale.
 
@@ -106,7 +106,7 @@ Il credito fiscale sorge nel momento in cui:
 
 ###### Art. 7 Tasse
 
-La riscossione di tasse è disciplinata dall’appendice all’ordinanza del 22 agosto 1984[^8] sulle tasse dell’Amministrazione federale delle dogane (tariffa delle tasse).
+La riscossione di tasse è disciplinata dall’appendice all’ordinanza del 22 agosto 1984[^10] sulle tasse dell’Amministrazione federale delle dogane (tariffa delle tasse).
 
 ###### Art. 8 Disposizioni transitorie
 
@@ -128,19 +128,21 @@ Appendice
 
 Sono abrogati:
 
-- a. il decreto del Consiglio federale del 18 novembre 1952[^9] concernente il montaggio delle automobili;
-- b. il decreto del Consiglio federale del 16 luglio 1929[^10] concernente lo sdoganamento di ambulanze e veicoli affini all’aliquota più bassa.
+- a. il decreto del Consiglio federale del 18 novembre 1952[^11] concernente il montaggio delle automobili;
+- b. il decreto del Consiglio federale del 16 luglio 1929[^12] concernente lo sdoganamento di ambulanze e veicoli affini all’aliquota più bassa.
 
-### 2. a 5.[^11] ...
+## 2. a 5.[^13] ...
 
 [^1]: RS 641.51
 [^2]: RS 741.41
-[^3]: RS 631.0
-[^4]: Nuovo testo giusta l’all. 4 n. 28 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^5]: RS 631.0
-[^6]: Nuovo testo giusta l’all. 4 n. 28 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^7]: Nuovo testo giusta l’all. 4 n. 28 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^8]: [RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007 sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini (RS 631.035).
-[^9]: [RU 1952 929, 1959 1690, 1974 894, 1987 2346]
-[^10]: Non pubblicato nella RU.
-[^11]: Le mod. possono essere consultate alla RU 1996 3058.
+[^3]: Abrogata dal n. I dell’O dell’8 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 651).
+[^4]: RS 631.0
+[^5]: Nuovo testo giusta l’all. 4 n. 28 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^6]: Nuovo testo giusta il n. I dell’O dell’8 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 651).
+[^7]: RS 631.0
+[^8]: Nuovo testo giusta l’all. 4 n. 28 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^9]: Nuovo testo giusta l’all. 4 n. 28 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^10]: [RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007 sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini (RS 631.035).
+[^11]: [RU 1952 929, 1959 1690, 1974 894, 1987 2346]
+[^12]: Non pubblicato nella RU.
+[^13]: Le mod. possono essere consultate alla RU 1996 3058.
