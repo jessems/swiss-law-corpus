@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Verordnung vom 25. August 2004 über die Meldestelle für Geldwäscherei (MGwV)"
 short: "MGwV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2004-626-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2004-626-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Meldestelle für Geldwäscherei
 
 (MGwV)
 
-vom 25. August 2004 (Stand am 1. September 2023)
+vom 25. August 2004 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -294,11 +294,11 @@ Das Informationssystem dient der:
 Für die Datensicherheit gelten:
 
 - a.[^89] die Datenschutzverordnung vom 31. August 2022[^90];
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^91].[^92]
+- b.[^91] die Informationssicherheitsverordnung vom 8. November 2023[^92].[^93]
 
-<sup>2</sup> Das Bundesamt für Polizei (fedpol) regelt in einem Datenbearbeitungsreglement die organisatorischen und technischen Massnahmen, die unbefugtes Bearbeiten der Daten verhindern und die automatische Protokollierung der Datenbearbeitung sicherstellen.[^93]
+<sup>2</sup> Das Bundesamt für Polizei (fedpol) regelt in einem Datenbearbeitungsreglement die organisatorischen und technischen Massnahmen, die unbefugtes Bearbeiten der Daten verhindern und die automatische Protokollierung der Datenbearbeitung sicherstellen.[^94]
 
-###### Art. 20[^94] Zugriff auf das Informationssystem
+###### Art. 20[^95] Zugriff auf das Informationssystem
 
 <sup>1</sup>
 
@@ -316,19 +316,19 @@ Die Behörden nach Artikel 35 Absatz 2 GwG haben mittels Abrufverfahren Zugriff 
 
 <sup>3</sup> Wird im Zuge des Abgleichs ein Treffer erzielt, können die Behörden nach Artikel 35 Absatz 2 GwG die Meldestelle ersuchen, weitere Angaben zu übermitteln.
 
-###### Art. 21 und 22[^95]
+###### Art. 21 und 22[^96]
 
-# 5. Kapitel:[^96] Statistische Daten, Jahresbericht und Analysen
+# 5. Kapitel:[^97] Statistische Daten, Jahresbericht und Analysen
 
 ###### Art. 23
 
-<sup>1</sup> Um Informationen über Geldwäscherei, deren Vortaten, organisierte Kriminalität und Terrorismusfinanzierung auszuwerten, erstellt die Meldestelle eine anonymisierte Statistik über:
+<sup>1</sup>
 
-a. Meldungen nach Artikel 2;
+Um Informationen über Geldwäscherei, deren Vortaten, organisierte Kriminalität und Terrorismusfinanzierung auszuwerten, erstellt die Meldestelle eine anonymisierte Statistik über:
 
-b.[^97] Auskunftsbegehren von entsprechenden ausländischen Behörden nach Artikel 13;
-
-c. die auf die Meldungen folgenden Verfahren.
+- a. Meldungen nach Artikel 2;
+- b.[^98] Auskunftsbegehren von entsprechenden ausländischen Behörden nach Artikel 13;
+- c. die auf die Meldungen folgenden Verfahren.
 
 <sup>2</sup>
 
@@ -336,7 +336,7 @@ Die Statistik enthält:
 
 - a. bei Meldungen nach Absatz 1 Buchstabe a: Angaben über Anzahl, Inhalt, Art, Herkunft, Verdachtsfälle, Häufigkeit, Deliktarten und über die Form der Bearbeitung durch die Meldestelle;
 - b. bei Auskunftsbegehren nach Absatz 1 Buchstabe b: Angaben über Anzahl Begehren, Eingangsdatum, Herkunftsland und Zahl der Personen, die Gegenstand des Ersuchens sind;
-- c.[^98] bei Verfahren nach Absatz 1 Buchstabe c: Angaben über die Anzahl der an die Strafverfolgungsbehörden übermittelten Anzeigen und den Verfahrensausgang.
+- c.[^99] bei Verfahren nach Absatz 1 Buchstabe c: Angaben über die Anzahl der an die Strafverfolgungsbehörden übermittelten Anzeigen und den Verfahrensausgang.
 
 <sup>3</sup> Die Meldestelle veröffentlicht einen Jahresbericht und Analyseberichte in Zusammenhang mit der Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung.
 
@@ -344,43 +344,43 @@ Die Statistik enthält:
 
 ###### Art. 24 Kontrolle
 
-Die Personendaten werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^99] auf Verlangen übermittelt, damit diese ihre Kontrollfunktion erfüllen können.
+Die Personendaten werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^100] auf Verlangen übermittelt, damit diese ihre Kontrollfunktion erfüllen können.
 
 ###### Art. 25 Weitergabe von Daten
 
-<sup>1</sup> Bei jeder Weitergabe von Daten sind die Empfängerinnen und Empfänger über die Verlässlichkeit, die Aktualität und Vollständigkeit der Daten aus dem Informationssystem in Kenntnis zu setzen.[^100] Die Empfängerinnen und Empfänger dürfen die Daten nur zu dem Zweck verwenden, für den sie ihnen weitergegeben werden. Sie sind auf die Verwendungsbeschränkung und darauf hinzuweisen, dass sich die Meldestelle vorbehält, Auskunft über die vorgenommene Verwendung zu verlangen.
+<sup>1</sup> Bei jeder Weitergabe von Daten sind die Empfängerinnen und Empfänger über die Verlässlichkeit, die Aktualität und Vollständigkeit der Daten aus dem Informationssystem in Kenntnis zu setzen.[^101] Die Empfängerinnen und Empfänger dürfen die Daten nur zu dem Zweck verwenden, für den sie ihnen weitergegeben werden. Sie sind auf die Verwendungsbeschränkung und darauf hinzuweisen, dass sich die Meldestelle vorbehält, Auskunft über die vorgenommene Verwendung zu verlangen.
 
-<sup>2</sup> Werden Informationen an zuständige nationale oder ausländische Behörden, an Aufsichtsorganisationen oder an Selbstregulierungsorganisationen weitergegeben, so dürfen diese Informationen nur gemäss den von der Meldestelle und vom Dateninhaber verlangten Beschränkungen verwendet werden. Die Meldestelle weist jeweils darauf hin, dass die weitergegebenen Daten lediglich Informationscharakter haben und dass sie ohne schriftliches Einverständnis der Meldestelle nicht an andere Behörden weitergegeben werden dürfen.[^101]
+<sup>2</sup> Werden Informationen an zuständige nationale oder ausländische Behörden, an Aufsichtsorganisationen oder an Selbstregulierungsorganisationen weitergegeben, so dürfen diese Informationen nur gemäss den von der Meldestelle und vom Dateninhaber verlangten Beschränkungen verwendet werden. Die Meldestelle weist jeweils darauf hin, dass die weitergegebenen Daten lediglich Informationscharakter haben und dass sie ohne schriftliches Einverständnis der Meldestelle nicht an andere Behörden weitergegeben werden dürfen.[^102]
 
-###### Art. 26[^102] Einschränkung der Weitergabe von Daten
+###### Art. 26[^103] Einschränkung der Weitergabe von Daten
 
-<sup>1</sup> Bei Weitergabe von Daten aus dem Informationssystem sind Verwendungsverbote zu beachten. Beabsichtigt die Meldestelle, Daten über sich in der Schweiz befindende Asylsuchende, anerkannte Flüchtlinge und Schutzbedürftige an deren Heimat- oder Herkunftsstaat weiterzugeben, so gelten die Voraussetzungen nach Artikel 2 der Asylverordnung 3 vom 11. August 1999[^103]. Die Meldestelle darf Daten von vorläufig aufgenommenen Personen nur nach Massgabe der Artikel 16 und 17 des Datenschutzgesetzes vom 25. September 2020[^104] und erst nach Rücksprache mit dem Staatssekretariat für Migration an deren Heimat- oder Herkunftsstaat weitergeben.[^105]
+<sup>1</sup> Bei Weitergabe von Daten aus dem Informationssystem sind Verwendungsverbote zu beachten. Beabsichtigt die Meldestelle, Daten über sich in der Schweiz befindende Asylsuchende, anerkannte Flüchtlinge und Schutzbedürftige an deren Heimat- oder Herkunftsstaat weiterzugeben, so gelten die Voraussetzungen nach Artikel 2 der Asylverordnung 3 vom 11. August 1999[^104]. Die Meldestelle darf Daten von vorläufig aufgenommenen Personen nur nach Massgabe der Artikel 16 und 17 des Datenschutzgesetzes vom 25. September 2020[^105] und erst nach Rücksprache mit dem Staatssekretariat für Migration an deren Heimat- oder Herkunftsstaat weitergeben.[^106]
 
 <sup>2</sup> Die Meldestelle verweigert die Weitergabe von Daten aus dem Informationssystem, wenn überwiegende öffentliche oder private Interessen entgegenstehen.
 
-###### Art. 27[^106]
+###### Art. 27[^107]
 
 ###### Art. 28 Dauer der Aufbewahrung und Löschen der Daten
 
-<sup>1</sup> Die im Informationssystem gespeicherten Daten werden ab dem Zeitpunkt der Erfassung durch die Meldestelle während höchstens zehn Jahren aufbewahrt. Die Einträge werden einzeln gelöscht.[^107]
+<sup>1</sup> Die im Informationssystem gespeicherten Daten werden ab dem Zeitpunkt der Erfassung durch die Meldestelle während höchstens zehn Jahren aufbewahrt. Die Einträge werden einzeln gelöscht.[^108]
 
 <sup>2</sup> Ist eine Person unter mehreren Einträgen erfasst, löscht die Meldestelle lediglich diejenigen Daten, deren Aufbewahrungsfrist abgelaufen ist. Die personenbezogenen Daten werden gleichzeitig mit dem letzten die Person betreffenden Eintrag gelöscht.
 
 ###### Art. 29 Übergabe der Daten und der Dokumente an das Bundesarchiv
 
-Die Ablieferung von Daten und Unterlagen der Meldestelle an das Bundesarchiv richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^108] und nach seinen Ausführungsvorschriften[^109].
+Die Ablieferung von Daten und Unterlagen der Meldestelle an das Bundesarchiv richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^109] und nach seinen Ausführungsvorschriften[^110].
 
 # 7. Kapitel: Schlussbestimmungen
 
 ###### Art. 30 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. März 1998[^110] über die Meldestelle für Geldwäscherei wird aufgehoben.
+Die Verordnung vom 16. März 1998[^111] über die Meldestelle für Geldwäscherei wird aufgehoben.
 
-###### Art. 30a[^111] Übergangsbestimmung zur Änderung vom 27. November 2019
+###### Art. 30a[^112] Übergangsbestimmung zur Änderung vom 27. November 2019
 
 Nach bisherigem Recht an die Meldestelle gemeldete, im Informationssystem GEWA vorhandene Informationen werden ins neue Informationssystem überführt und mit diesem bearbeitet.
 
-###### Art. 31[^112] Inkrafttreten
+###### Art. 31[^113] Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2004 in Kraft.
 
@@ -687,25 +687,26 @@ Anhang 2
 [^88]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
 [^89]: Fassung gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^90]: SR 235.11
-[^91]: SR 120.73
-[^92]: Fassung gemäss Anhang Ziff. 38 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^93]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^94]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^95]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4819).
-[^96]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^97]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^98]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^99]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^100]: Fassung gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^101]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^102]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^103]: SR 142.314
-[^104]: SR 235.1
-[^105]: Fassung des dritten Satzes gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^106]: Aufgehoben durch Ziff. I der V vom 16. Okt. 2013, mit Wirkung seit 1. Nov. 2013 (AS 2013 3497).
-[^107]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
-[^108]: SR 152.1
-[^109]: SR 152.11/152.12/152.13/152.21
-[^110]: [AS 1998 905, 2000 1369 Art. 30 Ziff. 2, 2002 96 Art. 30 111 Art. 19 Ziff. 2 4362, 2003 3687 Anhang Ziff. II 6]
-[^111]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^112]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^91]: Fassung gemäss Anhang 2 Ziff. II 45 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^92]: SR 128.1
+[^93]: Fassung gemäss Anhang Ziff. 38 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^94]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^95]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^96]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4819).
+[^97]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^98]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^99]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^100]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^101]: Fassung gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^102]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^103]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^104]: SR 142.314
+[^105]: SR 235.1
+[^106]: Fassung des dritten Satzes gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^107]: Aufgehoben durch Ziff. I der V vom 16. Okt. 2013, mit Wirkung seit 1. Nov. 2013 (AS 2013 3497).
+[^108]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
+[^109]: SR 152.1
+[^110]: SR 152.11/152.12/152.13/152.21
+[^111]: [AS 1998 905, 2000 1369 Art. 30 Ziff. 2, 2002 96 Art. 30 111 Art. 19 Ziff. 2 4362, 2003 3687 Anhang Ziff. II 6]
+[^112]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^113]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
