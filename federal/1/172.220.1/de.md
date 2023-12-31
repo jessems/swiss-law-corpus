@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Bundespersonalgesetz vom 24. März 2000 (BPG)"
 short: "BPG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2001-123-20230901-de-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2001-123-20240101-de-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundespersonalgesetz
 
 (BPG)
 
-vom 24. März 2000 (Stand am 1. September 2023)
+vom 24. März 2000 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -103,7 +103,7 @@ Die Arbeitgeber setzen ihr Personal auf zweckmässige, wirtschaftliche und sozia
 
 <sup>2</sup> Er sorgt dafür, dass die Arbeitgeber ein geeignetes Controlling-System anwenden.
 
-<sup>3</sup> und <sup>4</sup> …[^29]
+<sup>3 und <sup>4</sup></sup> …[^29]
 
 ###### Art. 6 Anwendbares Recht
 
@@ -296,9 +296,25 @@ Die Ausführungsbestimmungen:
 
 <sup>2</sup> Während der Dauer des Arbeitsverhältnisses dürfen die Angestellten keine Arbeit gegen Entgelt für Dritte leisten, soweit sie dadurch ihre Treuepflicht verletzen.
 
-###### Art. 20a[^56] Auszug aus dem Strafregister
+###### Art. 20a[^56] Auszug aus dem Strafregister und dem Betreibungsregister
 
-Die Arbeitgeber können von den Stellenbewerberinnen und ‑bewerbern und von den Angestellten verlangen, dass sie einen Auszug aus dem Strafregister vorlegen, sofern dies für die Wahrung der Interessen des Arbeitgebers erforderlich ist.
+Die Arbeitgeber können von Stellenbewerberinnen und Stellenbewerbern sowie von Angestellten verlangen, dass sie einen Auszug aus dem Strafregister und aus dem Betreibungsregister vorlegen, sofern dies zur Wahrung der Interessen des Arbeitgebers erforderlich ist.
+
+###### Art. 20b[^57] Prüfung der Vertrauenswürdigkeit
+
+<sup>1</sup>
+
+Die Arbeitgeber nach Artikel 3 Absatz 1 Buchstaben a, b und e–g sowie Absatz 3 können Stellenbewerberinnen und Stellenbewerber sowie Angestellte auf deren Vertrauenswürdigkeit hin prüfen lassen, wenn diese im Rahmen ihrer Funktion:
+
+- a. die Schweiz im Ausland regelmässig vertreten sollen und dabei das Ansehen des Bundes erheblich beeinträchtigen könnten;
+- b. in wesentlichen Finanz- oder Steuersachen Entscheide fällen oder Aufsichtsaufgaben wahrnehmen sollen und dabei die finanziellen Interessen des Bundes erheblich beeinträchtigen könnten;
+- c. Strafverfolgungs- oder polizeiliche Aufgaben wahrnehmen und dabei die öffentlichen Interessen des Bundes, insbesondere die Sicherheit der Bundesverwaltung, erheblich gefährden könnten.
+
+<sup>2</sup> Sie beschränken sich bei der Prüfung auf das erforderliche Mindestmass.
+
+<sup>3</sup> Die Vertrauenswürdigkeitsprüfungen werden von den Fachstellen nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^58] (ISG) durchgeführt. Das Verfahren richtet sich sinngemäss nach den entsprechenden Bestimmungen des ISG.
+
+<sup>4</sup> Werden die Stellenbewerberinnen und Stellenbewerber sowie die Angestellten gleichzeitig einer Personensicherheitsprüfung nach dem ISG unterzogen, so werden die beiden Verfahren vereinigt.
 
 ###### Art. 21 Verpflichtungen des Personals
 
@@ -306,11 +322,11 @@ Die Arbeitgeber können von den Stellenbewerberinnen und ‑bewerbern und von de
 
 Soweit es für die Aufgabenerfüllung notwendig ist, können die Ausführungsbestimmungen für das Personal die Verpflichtung vorsehen:
 
-- a.[^57] an einem bestimmten Ort zu wohnen und sich an andere Arbeitsorte versetzen zu lassen;
+- a.[^59] an einem bestimmten Ort zu wohnen und sich an andere Arbeitsorte versetzen zu lassen;
 - b. in der zugewiesenen Wohnung zu wohnen; die Ausführungsbestimmungen können das Rechtsverhältnis abweichend von der Gesetzgebung über das Mietrecht regeln;
 - c. bestimmte Geräte, Arbeitskleider und Sicherheitsvorrichtungen zu verwenden;
-- c<sup>bis</sup>.[^58] sich in andere Funktionen beziehungsweise Arbeitsbereiche versetzen zu lassen, sofern das Personal einer Versetzungspflicht gemäss Buchstabe a untersteht;
-- d.[^59] sich an Massnahmen zu beteiligen, die nach einer krankheits- oder unfallbedingten Abwesenheit die Wiedereingliederung in den Arbeitsprozess zum Ziel haben.
+- c<sup>bis</sup>.[^60] sich in andere Funktionen beziehungsweise Arbeitsbereiche versetzen zu lassen, sofern das Personal einer Versetzungspflicht gemäss Buchstabe a untersteht;
+- d.[^61] sich an Massnahmen zu beteiligen, die nach einer krankheits- oder unfallbedingten Abwesenheit die Wiedereingliederung in den Arbeitsprozess zum Ziel haben.
 
 <sup>2</sup> Die Ausführungsbestimmungen können das Personal verpflichten, Einkommen aus Tätigkeiten zu Gunsten Dritter ganz oder teilweise dem Arbeitgeber abzuliefern, wenn es diese auf Grund des Arbeitsverhältnisses ausübt.
 
@@ -324,13 +340,13 @@ Soweit es für die Aufgabenerfüllung notwendig ist, können die Ausführungsbes
 
 <sup>2</sup> Die Ausführungsbestimmungen regeln die Schweigepflicht in Ergänzung der Spezialgesetzgebung.
 
-###### Art. 22a[^60] Anzeigepflichten, Anzeigerechte und Schutz
+###### Art. 22a[^62] Anzeigepflichten, Anzeigerechte und Schutz
 
 <sup>1</sup> Die Angestellten sind verpflichtet, alle von Amtes wegen zu verfolgenden Verbrechen oder Vergehen, die sie bei ihrer amtlichen Tätigkeit festgestellt haben oder die ihnen gemeldet worden sind, den Strafverfolgungsbehörden, ihren Vorgesetzten oder der Eidgenössischen Finanzkontrolle (EFK) anzuzeigen.
 
 <sup>2</sup> Vorbehalten bleiben Anzeigepflichten aus anderen Bundesgesetzen.
 
-<sup>3</sup> Die Anzeigepflicht entfällt für Personen, die nach den Artikeln 113 Absatz 1, 168 und 169 der Strafprozessordnung vom 5. Oktober 2007[^61] zur Aussage- oder Zeugnisverweigerung berechtigt sind.
+<sup>3</sup> Die Anzeigepflicht entfällt für Personen, die nach den Artikeln 113 Absatz 1, 168 und 169 der Strafprozessordnung vom 5. Oktober 2007[^63] zur Aussage- oder Zeugnisverweigerung berechtigt sind.
 
 <sup>4</sup> Die Angestellten sind berechtigt, andere Unregelmässigkeiten, die sie bei ihrer amtlichen Tätigkeit festgestellt haben oder die ihnen gemeldet worden sind, der EFK zu melden. Die EFK klärt den Sachverhalt ab und trifft die notwendigen Massnahmen.
 
@@ -351,7 +367,7 @@ Aus den gleichen Gründen kann er:
 - a. die Niederlassungsfreiheit und die Wirtschaftsfreiheit über die im Gesetz vorgesehenen Einschränkungen hinaus beschränken;
 - b. dem Personal über den Arbeitsvertrag hinausgehende Pflichten auferlegen.
 
-###### Art. 25[^62] Sicherstellung des geordneten Aufgabenvollzugs
+###### Art. 25[^64] Sicherstellung des geordneten Aufgabenvollzugs
 
 <sup>1</sup> Der Arbeitgeber trifft die für den geordneten Vollzug der Aufgaben nötigen Massnahmen.
 
@@ -365,11 +381,11 @@ Er kann insbesondere folgende Massnahmen treffen:
 
 <sup>3</sup> Soweit die Massnahmen den Arbeitsvertrag betreffen, vereinbart er sie schriftlich mit der angestellten Person. Bei Uneinigkeit richtet sich das Verfahren nach den Artikeln 34 und 36.
 
-###### Art. 26[^63]
+###### Art. 26[^65]
 
-# 3a. Abschnitt: Datenbearbeitung[^64]
+# 3a. Abschnitt: Datenbearbeitung[^66]
 
-###### Art. 27[^65] Personaladministration
+###### Art. 27[^67] Personaladministration
 
 <sup>1</sup>
 
@@ -384,7 +400,7 @@ Der Arbeitgeber bearbeitet in Papierform und in einem oder mehreren Informations
 
 <sup>2</sup>
 
-Er kann folgende für die Erfüllung seiner Aufgaben nach Absatz 1 notwendigen Daten seines Personals, einschliesslich besonders schützenswerter Personendaten, bearbeiten:[^66]
+Er kann folgende für die Erfüllung seiner Aufgaben nach Absatz 1 notwendigen Daten seines Personals, einschliesslich besonders schützenswerter Personendaten, bearbeiten:[^68]
 
 - a. Angaben zur Person;
 - b. Angaben zur gesundheitlichen Situation in Bezug auf die Arbeitsfähigkeit;
@@ -408,22 +424,22 @@ Er erlässt Ausführungsbestimmungen über:
 
 <sup>6</sup> Er kann die Bekanntgabe von nicht besonders schützenswerten Daten im Abrufverfahren vorsehen. Er erlässt dazu Ausführungsbestimmungen.
 
-###### Art. 27a–27c[^67]
+###### Art. 27a–27c[^69]
 
-###### Art. 27d[^68] Dossier der Personal- und Sozialberatung
+###### Art. 27d[^70] Dossier der Personal- und Sozialberatung
 
 <sup>1</sup>
 
 Die Personal- und Sozialberatung der Bundesverwaltung (PSB) bearbeitet in Papierform und in einem Informationssystem die Daten der Personen, die an sie gelangen (Klientinnen und Klienten), für:
 
 - a. die Beratung und Unterstützung der Klientinnen und Klienten in den Bereichen Arbeit, Soziales, Gesundheit und Finanzen;
-- b. den Entscheid über Leistungsgesuche nach der Verordnung vom 18. Dezember 2002[^69] über den Unterstützungsfonds für das Bundespersonal;
+- b. den Entscheid über Leistungsgesuche nach der Verordnung vom 18. Dezember 2002[^71] über den Unterstützungsfonds für das Bundespersonal;
 - c. die Mittelzuteilung für die berufliche Integration von Menschen mit Behinderungen in die Bundesverwaltung;
 - d. die Fallführung (*Case Management*).
 
 <sup>2</sup>
 
-Die PSB kann die folgenden zur Erfüllung ihrer Aufgaben notwendigen Personendaten der Klientinnen und Klienten, einschliesslich besonders schützenswerter Personendaten, bearbeiten:[^70]
+Die PSB kann die folgenden zur Erfüllung ihrer Aufgaben notwendigen Personendaten der Klientinnen und Klienten, einschliesslich besonders schützenswerter Personendaten, bearbeiten:[^72]
 
 - a. private Situation;
 - b. gesundheitliche Situation;
@@ -434,7 +450,7 @@ Die PSB kann die folgenden zur Erfüllung ihrer Aufgaben notwendigen Personendat
 
 <sup>4</sup>
 
-Die PSB kann den folgenden Personen und Stellen die in Absatz 2 genannten Personendaten zugänglich machen, sofern sie diese zur Erfüllung ihrer Aufgaben benötigen:[^71]
+Die PSB kann den folgenden Personen und Stellen die in Absatz 2 genannten Personendaten zugänglich machen, sofern sie diese zur Erfüllung ihrer Aufgaben benötigen:[^73]
 
 - a. den direkten Vorgesetzen;
 - b. den Personaldiensten;
@@ -454,7 +470,7 @@ Der Bundesrat erlässt Ausführungsbestimmungen über:
 - c. die Berechtigungen zur Datenbearbeitung;
 - d. die Datenkataloge.
 
-###### Art. 27e[^72]
+###### Art. 27e[^74]
 
 ###### Art. 28 Gesundheitsdaten
 
@@ -464,11 +480,11 @@ Der zuständige ärztliche Dienst bearbeitet diejenigen besonders schützenswert
 
 - a. die Eignungsbeurteilung der Bewerberinnen und Bewerber bei der Anstellung;
 - b. die Eignungsbeurteilung der Angestellten während der Dauer des Arbeitsverhältnisses;
-- c. die Beurteilung der Invaliditäts- und Morbiditätsrisiken der Bewerberinnen und Bewerber bei der Anstellung für sicherheitsrelevante Funktionen.[^73]
+- c. die Beurteilung der Invaliditäts- und Morbiditätsrisiken der Bewerberinnen und Bewerber bei der Anstellung für sicherheitsrelevante Funktionen.[^75]
 
-<sup>1bis</sup> Er kann diese Daten in einem Informationssystem bearbeiten.[^74]
+<sup>1bis</sup> Er kann diese Daten in einem Informationssystem bearbeiten.[^76]
 
-<sup>1ter</sup> Die Angestellten des ärztlichen Dienstes und die für den technischen Support verantwortlichen Dienststellen erhalten Zugriff auf das Informationssystem, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.[^75]
+<sup>1ter</sup> Die Angestellten des ärztlichen Dienstes und die für den technischen Support verantwortlichen Dienststellen erhalten Zugriff auf das Informationssystem, soweit es für die Erfüllung ihrer Aufgaben notwendig ist.[^77]
 
 <sup>1quater</sup>
 
@@ -477,7 +493,7 @@ Der Bundesrat erlässt Ausführungsbestimmungen über:
 - a. die Organisation und den Betrieb des Informationssystems;
 - b. die Bearbeitung der Daten, insbesondere die Beschaffung, Aufbewahrung, Bekanntgabe, Archivierung und Vernichtung;
 - c. die Datenkataloge;
-- d. die technischen und organisatorischen Schutzmassnahmen zur Verhinderung der Bearbeitung von Personendaten durch unberechtigte Dritte.[^76]
+- d. die technischen und organisatorischen Schutzmassnahmen zur Verhinderung der Bearbeitung von Personendaten durch unberechtigte Dritte.[^78]
 
 <sup>2</sup> Er darf den interessierten Stellen über die Schlussfolgerungen aus ärztlichen Feststellungen nur so weit Auskunft erteilen, als das für die Beurteilung der Anstellungs‑, Versicherungs- oder Arbeitstauglichkeit von Bewerberinnen und Bewerbern oder für die Stellungnahme zu Ansprüchen aus dem Arbeitsverhältnis erforderlich ist.
 
@@ -505,11 +521,11 @@ Die Ermächtigung nach Absatz 3 wird verweigert, wenn:
 
 <sup>1</sup> Gegenüber Dritten, die für die Krankheit, den Unfall, die Invalidität oder den Tod haften, tritt der Arbeitgeber im Zeitpunkt des Ereignisses bis zur Höhe seiner Leistungen in die Rechte der angestellten Person und ihrer Hinterbliebenen ein.
 
-<sup>2</sup> Ein Rückgriffsrecht steht dem Arbeitgeber gegen den Ehegatten, die eingetragene Partnerin oder den eingetragenen Partner der angestellten Person, ihre Verwandten in auf- und absteigender Linie oder mit ihr in häuslicher Gemeinschaft lebende Personen nur zu, wenn sie die Arbeitsverhinderung absichtlich oder grobfahrlässig herbeigeführt haben.[^77]
+<sup>2</sup> Ein Rückgriffsrecht steht dem Arbeitgeber gegen den Ehegatten, die eingetragene Partnerin oder den eingetragenen Partner der angestellten Person, ihre Verwandten in auf- und absteigender Linie oder mit ihr in häuslicher Gemeinschaft lebende Personen nur zu, wenn sie die Arbeitsverhinderung absichtlich oder grobfahrlässig herbeigeführt haben.[^79]
 
 ###### Art. 31 Sozialmassnahmen und Sozialleistungen
 
-<sup>1</sup> Der Bundesrat regelt die Leistungen, die den Angestellten für den Unterhalt ihrer Kinder in Ergänzung zu den Familienzulagen nach den Familienzulagenordnungen der Kantone ausgerichtet werden.[^78]
+<sup>1</sup> Der Bundesrat regelt die Leistungen, die den Angestellten für den Unterhalt ihrer Kinder in Ergänzung zu den Familienzulagen nach den Familienzulagenordnungen der Kantone ausgerichtet werden.[^80]
 
 <sup>2</sup> Die Ausführungsbestimmungen können Massnahmen vorsehen, welche die Kinderbetreuung erleichtern. Sie können zu Gunsten von Angestellten, die abhängige Erwerbsbehinderte betreuen oder für solche aufkommen, Massnahmen zur Erleichterung der Betreuung sowie Leistungen vorsehen.
 
@@ -531,9 +547,9 @@ Die Ausführungsbestimmungen können zusätzlich vorsehen:
 - f. die Beschaffung von Unterkünften an Arbeitsorten, an denen kein genügendes Wohnangebot besteht oder wo besondere Arbeitsumstände es erfordern, sowie die Unterstützung beim Kauf und bei der Miete von Wohnraum;
 - g. Vergünstigungen auf Leistungen und Erzeugnissen des Bundes.
 
-# 4b. Abschnitt:[^79] Berufliche Vorsorge
+# 4b. Abschnitt:[^81] Berufliche Vorsorge
 
-###### Art. 32a[^80] Versichertes Personal
+###### Art. 32a[^82] Versichertes Personal
 
 <sup>1</sup> Angestellte der Arbeitgeber nach Artikel 2 Absatz 1 Buchstaben a, b und e–i sind bei PUBLICA gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod versichert.
 
@@ -541,7 +557,7 @@ Die Ausführungsbestimmungen können zusätzlich vorsehen:
 
 ###### Art. 32b Arbeitgeber
 
-<sup>1</sup> Der Bundesrat gilt als Arbeitgeber im Sinne des PUBLICA-Gesetzes vom 20. Dezember 2006[^81] für die Angestellten nach Artikel 32*a*; Absatz 2 ist vorbehalten.
+<sup>1</sup> Der Bundesrat gilt als Arbeitgeber im Sinne des PUBLICA-Gesetzes vom 20. Dezember 2006[^83] für die Angestellten nach Artikel 32*a*; Absatz 2 ist vorbehalten.
 
 <sup>2</sup> Die Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechtspersönlichkeit und eigener Rechnung sind Arbeitgeber für ihre Angestellten.
 
@@ -549,21 +565,21 @@ Die Ausführungsbestimmungen können zusätzlich vorsehen:
 
 ###### Art. 32c Anschluss an PUBLICA
 
-<sup>1</sup> Der Anschluss der Arbeitgeber an PUBLICA nach Artikel 4 Absatz 1 des PUBLICA-Gesetzes vom 20. Dezember 2006[^82] erfolgt über einen öffentlichrechtlichen Anschlussvertrag. Für den Bundesrat erfolgt die Vertragsunterzeichnung durch das EFD.[^83]
+<sup>1</sup> Der Anschluss der Arbeitgeber an PUBLICA nach Artikel 4 Absatz 1 des PUBLICA-Gesetzes vom 20. Dezember 2006[^84] erfolgt über einen öffentlichrechtlichen Anschlussvertrag. Für den Bundesrat erfolgt die Vertragsunterzeichnung durch das EFD.[^85]
 
 <sup>2</sup> Die Vorsorgereglemente bilden Bestandteil des Anschlussvertrages.
 
 <sup>3</sup> Der Abschluss und die Änderung des Anschlussvertrages bedarf der Mitwirkung und der Zustimmung des paritätischen Organs. Anschlussverträge von anderen Arbeitgebern als dem Bundesrat bedürfen zu ihrer Rechtsverbindlichkeit zudem der Genehmigung durch den Bundesrat.
 
-<sup>4</sup> Änderungen von Anschlussverträgen bedürfen der Genehmigung durch den Bundesrat, wenn sie finanzielle Auswirkungen für den Arbeitgeber, die Angestellten, die Rentenbeziehenden oder das Vorsorgewerk haben.[^84]
+<sup>4</sup> Änderungen von Anschlussverträgen bedürfen der Genehmigung durch den Bundesrat, wenn sie finanzielle Auswirkungen für den Arbeitgeber, die Angestellten, die Rentenbeziehenden oder das Vorsorgewerk haben.[^86]
 
 ###### Art. 32d Vorsorgewerke
 
-<sup>1</sup> Die Arbeitgeber bilden zusammen mit ihren Angestellten und den zugeordneten Rentenbeziehenden je eigene Vorsorgewerke. Mehrere Arbeitgeber können mit Zustimmung des Bundesrats ein gemeinschaftliches Vorsorgewerk bilden. Der Bundesrat kann den Zusammenschluss mehrerer Arbeitgeber zu einem gemeinschaftlichen Vorsorgewerk vorschreiben.[^85]
+<sup>1</sup> Die Arbeitgeber bilden zusammen mit ihren Angestellten und den zugeordneten Rentenbeziehenden je eigene Vorsorgewerke. Mehrere Arbeitgeber können mit Zustimmung des Bundesrats ein gemeinschaftliches Vorsorgewerk bilden. Der Bundesrat kann den Zusammenschluss mehrerer Arbeitgeber zu einem gemeinschaftlichen Vorsorgewerk vorschreiben.[^87]
 
-<sup>2</sup> Die Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechtspersönlichkeit und mit eigener Rechnung, die ohne spezialgesetzliche Abweichungen und ohne eigene personalrechtliche Arbeitgeberbefugnisse nach den Artikeln 3 Absatz 2 und 37 Absatz 3 diesem Gesetz unterstellt sind, bilden mit dem Arbeitgeber Bundesrat ein gemeinschaftliches Vorsorgewerk (Vorsorgewerk Bund), sofern die spezialgesetzlichen Vorschriften nichts anderes vorsehen. Verwaltungseinheiten der dezentralen Bundesverwaltung nach Artikel 32*a* Absatz 2 können sich mit Zustimmung des Bundesrates ebenfalls dem Vorsorgewerk Bund anschliessen.[^86] Jeder Arbeitgeber des Vorsorgewerks Bund ist Vertragspartei des gemeinschaftlichen Anschlussvertrages.[^87]
+<sup>2</sup> Die Verwaltungseinheiten der dezentralen Bundesverwaltung mit eigener Rechtspersönlichkeit und mit eigener Rechnung, die ohne spezialgesetzliche Abweichungen und ohne eigene personalrechtliche Arbeitgeberbefugnisse nach den Artikeln 3 Absatz 2 und 37 Absatz 3 diesem Gesetz unterstellt sind, bilden mit dem Arbeitgeber Bundesrat ein gemeinschaftliches Vorsorgewerk (Vorsorgewerk Bund), sofern die spezialgesetzlichen Vorschriften nichts anderes vorsehen. Verwaltungseinheiten der dezentralen Bundesverwaltung nach Artikel 32*a* Absatz 2 können sich mit Zustimmung des Bundesrates ebenfalls dem Vorsorgewerk Bund anschliessen.[^88] Jeder Arbeitgeber des Vorsorgewerks Bund ist Vertragspartei des gemeinschaftlichen Anschlussvertrages.[^89]
 
-<sup>2bis</sup> Legen insbesondere Grösse, Struktur und Aufgaben eines Arbeitgebers den Zusammenschluss nach Absatz 1 oder einen Anschluss an das Vorsorgewerk Bund aus versicherungstechnischen oder vorsorgetechnischen Gründen nahe, so kann der Bundesrat den Zusammenschluss anordnen oder einem Anschlussbegehren zustimmen.[^88]
+<sup>2bis</sup> Legen insbesondere Grösse, Struktur und Aufgaben eines Arbeitgebers den Zusammenschluss nach Absatz 1 oder einen Anschluss an das Vorsorgewerk Bund aus versicherungstechnischen oder vorsorgetechnischen Gründen nahe, so kann der Bundesrat den Zusammenschluss anordnen oder einem Anschlussbegehren zustimmen.[^90]
 
 <sup>3</sup> Die Vorsorgewerke tragen die auf sie entfallenden Kosten selber. Bei gemeinschaftlichen Vorsorgewerken stellt PUBLICA nach Arbeitgebern getrennt Rechnung.
 
@@ -593,7 +609,7 @@ Die Ausführungsbestimmungen können zusätzlich vorsehen:
 
 <sup>3</sup> Die Arbeitgeber- und Arbeitnehmerbeiträge werden nach Alter der Versicherten gestaffelt.
 
-<sup>4</sup> Die Vorsorgereglemente können im Rahmen von Artikel 66 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^89] über die Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und Artikel 331 Absatz 3 OR[^90] Abweichungen von der paritätischen Finanzierung der Risikoleistungen und der Altersleistungen vorsehen.[^91]
+<sup>4</sup> Die Vorsorgereglemente können im Rahmen von Artikel 66 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^91] über die Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und Artikel 331 Absatz 3 OR[^92] Abweichungen von der paritätischen Finanzierung der Risikoleistungen und der Altersleistungen vorsehen.[^93]
 
 <sup>5</sup> Als versicherbarer Lohn gelten der AHV-pflichtige Lohn und die Zuschläge nach Artikel 15. Nicht zum versicherbaren Lohn gehören der Ersatz von Auslagen und Abgeltungen für Leistungen wie Mehrarbeit und Überzeit, Pikett-, Nacht- oder Schichtarbeit.
 
@@ -607,7 +623,7 @@ Die Arbeitgeber erheben die PUBLICA geschuldeten Arbeitgeberbeiträge bei ihren 
 
 ###### Art. 32i Altersvorsorge
 
-<sup>1</sup> Die Beitragspflicht für die Altersvorsorge im Beitragsprimat beginnt am 1. Januar nach dem vollendeten 21. Altersjahr und dauert bis zum Ende der Beitragspflicht gemäss AHVG[^92].
+<sup>1</sup> Die Beitragspflicht für die Altersvorsorge im Beitragsprimat beginnt am 1. Januar nach dem vollendeten 21. Altersjahr und dauert bis zum Ende der Beitragspflicht gemäss AHVG[^94].
 
 <sup>2</sup> Die Vorsorgereglemente können bestimmen, dass die Beiträge an die Altersvorsorge bis zum 70. Altersjahr rentenbildend sind.
 
@@ -619,15 +635,15 @@ Die Arbeitgeber erheben die PUBLICA geschuldeten Arbeitgeberbeiträge bei ihren 
 
 <sup>1</sup> Die Beitragspflicht für die Risiken Tod und Invalidität beginnt am 1. Januar nach dem vollendeten 17. Altersjahr.
 
-<sup>2</sup> Invalidenleistungen werden ausgerichtet, wenn die versicherte Person nach Artikel 23 BVG[^93] anspruchsberechtigt wird und die Lohnzahlungen des Arbeitgebers durch Beendigung des Anstellungsverhältnisses beziehungsweise die sie ersetzenden Versicherungsleistungen aufhören.[^94]
+<sup>2</sup> Invalidenleistungen werden ausgerichtet, wenn die versicherte Person nach Artikel 23 BVG[^95] anspruchsberechtigt wird und die Lohnzahlungen des Arbeitgebers durch Beendigung des Anstellungsverhältnisses beziehungsweise die sie ersetzenden Versicherungsleistungen aufhören.[^96]
 
-<sup>2bis</sup> Liegt keine Invalidität nach Absatz 2 vor und besteht nach medizinischer Untersuchung durch den zuständigen ärztlichen Dienst lediglich eine Berufsinvalidität, so kann PUBLICA auf Antrag des Arbeitgebers Invalidenleistungen ausrichten, wenn Eingliederungsmassnahmen erfolglos geblieben sind. Der Arbeitgeber vergütet PUBLICA das dazu notwendige Deckungskapital.[^95]
+<sup>2bis</sup> Liegt keine Invalidität nach Absatz 2 vor und besteht nach medizinischer Untersuchung durch den zuständigen ärztlichen Dienst lediglich eine Berufsinvalidität, so kann PUBLICA auf Antrag des Arbeitgebers Invalidenleistungen ausrichten, wenn Eingliederungsmassnahmen erfolglos geblieben sind. Der Arbeitgeber vergütet PUBLICA das dazu notwendige Deckungskapital.[^97]
 
-<sup>3</sup> Die Leistungen bei Invalidität und Tod basieren auf dem Altersguthaben, das bis zum Ende der Beitragspflicht gemäss AHVG[^96] erworben werden kann. Die Vorsorgereglemente können für die Ermittlung dieses Guthabens einen Projektionszins vorsehen.[^97]
+<sup>3</sup> Die Leistungen bei Invalidität und Tod basieren auf dem Altersguthaben, das bis zum Ende der Beitragspflicht gemäss AHVG[^98] erworben werden kann. Die Vorsorgereglemente können für die Ermittlung dieses Guthabens einen Projektionszins vorsehen.[^99]
 
-###### Art. 32k[^98] Überbrückungsrenten
+###### Art. 32k[^100] Überbrückungsrenten
 
-<sup>1</sup> Die Ausführungsbestimmungen können eine Überbrückungsrente vorsehen für Fälle, in denen der Altersrücktritt vor dem Rentenalter nach Artikel 21 AHVG[^99] erfolgt. Die Überbrückungsrente wird grundsätzlich durch die Angestellten finanziert. Die Arbeitgeber können sich im Einzelfall mit höchstens 50 Prozent an der Finanzierung der Überbrückungsrente beteiligen.
+<sup>1</sup> Die Ausführungsbestimmungen können eine Überbrückungsrente vorsehen für Fälle, in denen der Altersrücktritt vor dem Rentenalter nach Artikel 21 AHVG[^101] erfolgt. Die Überbrückungsrente wird grundsätzlich durch die Angestellten finanziert. Die Arbeitgeber können sich im Einzelfall mit höchstens 50 Prozent an der Finanzierung der Überbrückungsrente beteiligen.
 
 <sup>2</sup> Die Beteiligung des Arbeitgebers an der Finanzierung der Überbrückungsrente kann bei besonderen Personalkategorien oder aus sozialen Gründen mehr als 50 Prozent betragen.
 
@@ -635,9 +651,9 @@ Die Arbeitgeber erheben die PUBLICA geschuldeten Arbeitgeberbeiträge bei ihren 
 
 <sup>1</sup> Das paritätische Organ des Vorsorgewerks legt die Höhe der Teuerungsanpassung auf den Renten nach dem dafür zur Verfügung stehenden Vermögensertrag fest. Eine Teuerungsanpassung darf erst nach erfolgtem Aufbau einer mindestens 15 %igen Schwankungsreserve erfolgen.
 
-<sup>2</sup> Im Vorsorgewerk Bund gilt der Entscheid des paritätischen Organs für alle Arbeitgeber. Er hat keine Auswirkungen auf die ehemaligen Bundesangestellten, die im Zeitpunkt der Anpassung ihre Rente von einer anderen Vorsorgeeinrichtung als PUBLICA oder von einem anderen zu PUBLICA gehörenden Vorsorgewerk beziehen. Ebenfalls keine Auswirkungen hat der Entscheid auf die Rentnerinnen und Rentner, die einem geschlossenen Rentnerbestand angehören (Art. 23 Abs. 2 zweiter Satz PUBLICA-Gesetz vom 20. Dez. 2006[^100]), solange diese Rentnerinnen und Rentner nicht nach Artikel 24 Absatz 4 des PUBLICA-Gesetzes vom 20. Dezember 2006 in das Vorsorgewerk Bund überführt worden sind.
+<sup>2</sup> Im Vorsorgewerk Bund gilt der Entscheid des paritätischen Organs für alle Arbeitgeber. Er hat keine Auswirkungen auf die ehemaligen Bundesangestellten, die im Zeitpunkt der Anpassung ihre Rente von einer anderen Vorsorgeeinrichtung als PUBLICA oder von einem anderen zu PUBLICA gehörenden Vorsorgewerk beziehen. Ebenfalls keine Auswirkungen hat der Entscheid auf die Rentnerinnen und Rentner, die einem geschlossenen Rentnerbestand angehören (Art. 23 Abs. 2 zweiter Satz PUBLICA-Gesetz vom 20. Dez. 2006[^102]), solange diese Rentnerinnen und Rentner nicht nach Artikel 24 Absatz 4 des PUBLICA-Gesetzes vom 20. Dezember 2006 in das Vorsorgewerk Bund überführt worden sind.
 
-###### Art. 32m[^101] Ausserordentliche Anpassung der Renten an die Teuerung und einmalige Zulagen durch die Arbeitgeber
+###### Art. 32m[^103] Ausserordentliche Anpassung der Renten an die Teuerung und einmalige Zulagen durch die Arbeitgeber
 
 <sup>1</sup> Erlauben die Vermögenserträge des Vorsorgewerks keine oder nur eine ungenügende Anpassung der Renten an die Teuerung, so können die Arbeitgeber auf den Renten ihrer ehemaligen Angestellten eine angemessene ausserordentliche Teuerungsanpassung oder die Ausrichtung einer einmaligen Zulage beschliessen. Für die zum Vorsorgewerk Bund gehörenden Arbeitgeber entscheidet der Bundesrat.
 
@@ -646,7 +662,7 @@ Die Arbeitgeber erheben die PUBLICA geschuldeten Arbeitgeberbeiträge bei ihren 
 Der Beschluss der Arbeitgeber nach Absatz 1 hat keine Auswirkungen:
 
 - a. auf die ehemaligen Angestellten, die im Zeitpunkt des Wirksamwerdens einer Massnahme nach Absatz 1 ihre Rente von einer anderen Vorsorgeeinrichtung als PUBLICA oder von einem anderen zu PUBLICA gehörenden Vorsorgewerk beziehen oder die innerhalb eines gemeinschaftlichen Vorsorgewerks nach Artikel 32*d* Absätze 1 und 2 einem anderen PUBLICA angeschlossenen Arbeitgeber zugeordnet sind; und
-- b. auf die Rentnerinnen und Rentner, die einem geschlossenen Rentnerbestand angehören (Art. 23 Abs. 2 zweiter Satz PUBLICA-Gesetz vom 20. Dez. 2006[^102]).
+- b. auf die Rentnerinnen und Rentner, die einem geschlossenen Rentnerbestand angehören (Art. 23 Abs. 2 zweiter Satz PUBLICA-Gesetz vom 20. Dez. 2006[^104]).
 
 <sup>3</sup> Die Arbeitgeber vergüten PUBLICA das zur Finanzierung der Massnahmen nach Absatz 1 erforderliche Deckungskapital.
 
@@ -664,7 +680,7 @@ Sie konsultieren das Personal und seine Organisationen insbesondere:
 - b. vor dem Erlass von Ausführungsbestimmungen zu diesem Gesetz;
 - c. vor der Schaffung oder Änderung von Systemen zur Bearbeitung von Daten, die das Personal betreffen;
 - d. vor der Übertragung von Teilen der Verwaltung oder eines Betriebes oder Betriebsteils auf einen Dritten;
-- e. im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 1964[^103].
+- e. im Zusammenhang mit Fragen der Arbeitssicherheit und der Gesundheitsvorsorge nach Artikel 6 Absatz 3 des Arbeitsgesetzes vom 13. März 1964[^105].
 
 <sup>3</sup> Sie führen mit den Organisationen des Personals Verhandlungen.
 
@@ -676,17 +692,17 @@ Sie konsultieren das Personal und seine Organisationen insbesondere:
 
 <sup>1</sup> Kommt bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu Stande, so erlässt der Arbeitgeber eine Verfügung.
 
-<sup>1bis</sup> Versetzungsentscheide oder andere dienstliche Anweisungen an das einer Versetzungspflicht unterstehende Personal gemäss Artikel 21 Absatz 1 Buchstaben a und c<sup>bis</sup> stellen keine beschwerdefähigen Verfügungen dar.[^104]
+<sup>1bis</sup> Versetzungsentscheide oder andere dienstliche Anweisungen an das einer Versetzungspflicht unterstehende Personal gemäss Artikel 21 Absatz 1 Buchstaben a und c<sup>bis</sup> stellen keine beschwerdefähigen Verfügungen dar.[^106]
 
-<sup>2</sup> Das erstinstanzliche Verfahren sowie das Beschwerdeverfahren nach Artikel 36 sind kostenlos, ausser bei Mutwilligkeit.[^105]
+<sup>2</sup> Das erstinstanzliche Verfahren sowie das Beschwerdeverfahren nach Artikel 36 sind kostenlos, ausser bei Mutwilligkeit.[^107]
 
-<sup>3</sup> Abgewiesene Stellenbewerberinnen und Stellenbewerber haben keinen Anspruch auf den Erlass einer anfechtbaren Verfügung.[^106]
+<sup>3</sup> Abgewiesene Stellenbewerberinnen und Stellenbewerber haben keinen Anspruch auf den Erlass einer anfechtbaren Verfügung.[^108]
 
-###### Art. 34a[^107] Aufschiebende Wirkung
+###### Art. 34a[^109] Aufschiebende Wirkung
 
 Beschwerden haben nur aufschiebende Wirkung, wenn die Beschwerdeinstanz dies von Amtes wegen oder auf Antrag einer Partei anordnet.
 
-###### Art. 34b[^108] Beschwerdeentscheid bei Kündigungen
+###### Art. 34b[^110] Beschwerdeentscheid bei Kündigungen
 
 <sup>1</sup>
 
@@ -698,32 +714,32 @@ Heisst die Beschwerdeinstanz die Beschwerde gegen eine Verfügung über die Kün
 
 <sup>2</sup> Die Entschädigung nach Absatz 1 Buchstabe a wird von der Beschwerdeinstanz unter Würdigung aller Umstände festgelegt. Sie beträgt in der Regel mindestens sechs Monatslöhne und höchstens einen Jahreslohn.
 
-###### Art. 34c[^109] Weiterbeschäftigung der angestellten Person
+###### Art. 34c[^111] Weiterbeschäftigung der angestellten Person
 
 <sup>1</sup>
 
 Der Arbeitgeber bietet der angestellten Person die bisherige oder, wenn dies nicht möglich ist, eine zumutbare andere Arbeit an, wenn die Beschwerdeinstanz die Beschwerde gegen eine Verfügung über die Kündigung des Arbeitsverhältnisses aus einem der folgenden Gründe gutgeheissen hat:
 
 - a. Die Kündigung wurde ausgesprochen, weil die angestellte Person in guten Treuen eine Anzeige nach Artikel 22*a* Absatz 1 oder eine Meldung nach Artikel 22*a* Absatz 4 erstattet oder weil sie als Zeuge oder Zeugin ausgesagt hat.
-- b. Die Kündigung ist missbräuchlich nach Artikel 336 OR[^110].
+- b. Die Kündigung ist missbräuchlich nach Artikel 336 OR[^112].
 - c. Die Kündigung ist während eines in Artikel 336*c* Absatz 1 OR genannten Zeitraums ausgesprochen worden.
-- d. Die Kündigung ist diskriminierend nach Artikel 3 oder 4 des Gleichstellungsgesetzes vom 24. März 1995[^111].
+- d. Die Kündigung ist diskriminierend nach Artikel 3 oder 4 des Gleichstellungsgesetzes vom 24. März 1995[^113].
 
 <sup>2</sup> Die Beschwerdeinstanz spricht der angestellten Person bei einer Gutheissung der Beschwerde auf deren Gesuch hin anstelle einer Weiterbeschäftigung nach Absatz 1 eine Entschädigung von in der Regel mindestens sechs Monatslöhnen und höchstens einem Jahreslohn zu.
 
-###### Art. 35[^112]
+###### Art. 35[^114]
 
-###### Art. 36[^113] Richterliche Beschwerdeinstanzen
+###### Art. 36[^115] Richterliche Beschwerdeinstanzen
 
-<sup>1</sup> Verfügungen des Arbeitgebers können mit Beschwerde beim Bundesverwaltungsgericht angefochten werden.[^114]
+<sup>1</sup> Verfügungen des Arbeitgebers können mit Beschwerde beim Bundesverwaltungsgericht angefochten werden.[^116]
 
-<sup>2</sup> Beschwerden gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesgericht betreffen, beurteilt eine Rekurskommission bestehend aus den Präsidenten oder Präsidentinnen der Verwaltungsgerichte der Kantone Waadt, Luzern und Tessin. Im Verhinderungsfall kommen die Regeln zur Anwendung, die für das Verwaltungsgericht gelten, an dem das betroffene Mitglied arbeitet. Das Verfahren richtet sich nach dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^115]. Die Kommission wird vom Mitglied präsidiert, dessen Arbeitssprache die Sprache des Verfahrens ist.
+<sup>2</sup> Beschwerden gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesgericht betreffen, beurteilt eine Rekurskommission bestehend aus den Präsidenten oder Präsidentinnen der Verwaltungsgerichte der Kantone Waadt, Luzern und Tessin. Im Verhinderungsfall kommen die Regeln zur Anwendung, die für das Verwaltungsgericht gelten, an dem das betroffene Mitglied arbeitet. Das Verfahren richtet sich nach dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^117]. Die Kommission wird vom Mitglied präsidiert, dessen Arbeitssprache die Sprache des Verfahrens ist.
 
 <sup>3</sup> Beschwerden gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesstrafgericht betreffen, beurteilt das Bundesverwaltungsgericht.
 
 <sup>4</sup> Beschwerden gegen Verfügungen, die ein Arbeitsverhältnis beim Bundesverwaltungsgericht betreffen, beurteilt das Bundesstrafgericht.
 
-###### Art. 36a[^116] Streitigkeiten über leistungsabhängige Lohnanteile
+###### Art. 36a[^118] Streitigkeiten über leistungsabhängige Lohnanteile
 
 In Streitigkeiten über leistungsabhängige Lohnanteile ist die Beschwerde an eine richterliche Instanz (Art. 36) nur zulässig, soweit sie die Gleichstellung der Geschlechter betrifft.
 
@@ -735,20 +751,20 @@ In Streitigkeiten über leistungsabhängige Lohnanteile ist die Beschwerde an ei
 
 <sup>2</sup> Die Ausführungsbestimmungen nach Absatz 1 gelten auch für das Personal der Parlamentsdienste und des Bundesgerichts, soweit die Bundesversammlung oder das Bundesgericht für ihr Personal nicht ergänzende oder abweichende Bestimmungen erlassen.
 
-<sup>3</sup> Die anderen Arbeitgeber erlassen die Ausführungsbestimmungen, soweit dieses Gesetz nicht einzig den Bundesrat dazu ermächtigt.[^117]
+<sup>3</sup> Die anderen Arbeitgeber erlassen die Ausführungsbestimmungen, soweit dieses Gesetz nicht einzig den Bundesrat dazu ermächtigt.[^119]
 
-<sup>3bis</sup> Die Verwaltungseinheiten, denen der Bundesrat Arbeitgeberbefugnisse nach Artikel 3 Absatz 2 übertragen hat, erlassen die Ausführungsbestimmungen unter dem Vorbehalt der Genehmigung durch den Bundesrat.[^118]
+<sup>3bis</sup> Die Verwaltungseinheiten, denen der Bundesrat Arbeitgeberbefugnisse nach Artikel 3 Absatz 2 übertragen hat, erlassen die Ausführungsbestimmungen unter dem Vorbehalt der Genehmigung durch den Bundesrat.[^120]
 
 <sup>4</sup>
 
-Soweit nach Artikel 6 Absatz 2 sinngemäss das OR[^119] gilt, können die Arbeitgeber in ihren Ausführungsbestimmungen abweichen:
+Soweit nach Artikel 6 Absatz 2 sinngemäss das OR[^121] gilt, können die Arbeitgeber in ihren Ausführungsbestimmungen abweichen:
 
 - a. von den nicht zwingenden Bestimmungen des OR;
-- b. von den zwingenden Bestimmungen des OR nur zugunsten des Personals.[^120]
+- b. von den zwingenden Bestimmungen des OR nur zugunsten des Personals.[^122]
 
 ###### Art. 38 Gesamtarbeitsvertrag
 
-<sup>1</sup> Die Schweizerischen Bundesbahnen sowie die weiteren vom Bundesrat dazu ermächtigten Arbeitgeber schliessen für ihren Bereich mit den Personalverbänden Gesamtarbeitsverträge (GAV) ab.[^121]
+<sup>1</sup> Die Schweizerischen Bundesbahnen sowie die weiteren vom Bundesrat dazu ermächtigten Arbeitgeber schliessen für ihren Bereich mit den Personalverbänden Gesamtarbeitsverträge (GAV) ab.[^123]
 
 <sup>2</sup> Der GAV gilt grundsätzlich für sämtliches Personal des betreffenden Arbeitgebers.
 
@@ -758,7 +774,7 @@ Soweit nach Artikel 6 Absatz 2 sinngemäss das OR[^119] gilt, können die Arbeit
 
 Die Vertragsparteien können im GAV insbesondere vorsehen:
 
-- a. Organe, welche an Stelle der ordentlichen staatlichen Organe über Streitigkeiten zwischen den Parteien des GAV entscheiden; soweit der GAV kein vertragliches Streiterledigungsorgan vorsieht, entscheidet das Bundesverwaltungsgericht über Streitigkeiten zwischen den Parteien des GAV endgültig;[^122]
+- a. Organe, welche an Stelle der ordentlichen staatlichen Organe über Streitigkeiten zwischen den Parteien des GAV entscheiden; soweit der GAV kein vertragliches Streiterledigungsorgan vorsieht, entscheidet das Bundesverwaltungsgericht über Streitigkeiten zwischen den Parteien des GAV endgültig;[^124]
 - b. die Erhebung von Beiträgen für den Vollzug des GAV.
 
 <sup>5</sup> Kommt zwischen den Sozialpartnern kein GAV zu Stande, so rufen sie bezüglich der strittigen Fragen eine Schlichtungskommission an. Diese unterbreitet ihnen Lösungsvorschläge.
@@ -767,7 +783,7 @@ Die Vertragsparteien können im GAV insbesondere vorsehen:
 
 ###### Art. 39 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Beamtengesetz vom 30. Juni 1927[^123] wird aufgehoben.
+<sup>1</sup> Das Beamtengesetz vom 30. Juni 1927[^125] wird aufgehoben.
 
 <sup>2</sup> Artikel 48 Absätze 1–5<sup>ter</sup> des Beamtengesetzes vom 30. Juni 1927 bleibt weiterhin in Kraft.
 
@@ -775,7 +791,7 @@ Die Vertragsparteien können im GAV insbesondere vorsehen:
 
 ###### Art. 40 Änderung bisherigen Rechts
 
-…[^124]
+…[^126]
 
 ###### Art. 41 Übergangsbestimmungen
 
@@ -783,19 +799,19 @@ Die Vertragsparteien können im GAV insbesondere vorsehen:
 
 Bis zum Inkrafttreten der zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen nach Artikel 37 oder des GAV nach Artikel 38 richtet sich das Arbeitsverhältnis:
 
-- a. bei den Departementen, der Bundeskanzlei, den eidgenössischen Schieds- und Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 1959[^125];
-- b. bei den Schweizerischen Bundesbahnen nach der Angestelltenordnung der SBB vom 2. Juli 1993[^126];
-- c. bei der Schweizerischen Post nach der Angestelltenordnung Post[^127].
+- a. bei den Departementen, der Bundeskanzlei, den eidgenössischen Schieds- und Rekurskommissionen, beim Bundesgericht sowie bei den Parlamentsdiensten nach der Angestelltenordnung vom 10. November 1959[^127];
+- b. bei den Schweizerischen Bundesbahnen nach der Angestelltenordnung der SBB vom 2. Juli 1993[^128];
+- c. bei der Schweizerischen Post nach der Angestelltenordnung Post[^129].
 
-<sup>2</sup> Der Bundesrat kann weitere Ausführungserlasse, die sich auf das Beamtengesetz vom 30. Juni 1927[^128] stützten, zeitlich begrenzt für anwendbar erklären.
+<sup>2</sup> Der Bundesrat kann weitere Ausführungserlasse, die sich auf das Beamtengesetz vom 30. Juni 1927[^130] stützten, zeitlich begrenzt für anwendbar erklären.
 
 <sup>3</sup> Wurde zu einer Streitigkeit über Ansprüche aus dem Arbeitsverhältnis vor dem Inkrafttreten dieses Gesetzes eine Verfügung erlassen, so richtet sich das Beschwerdeverfahren nach dem alten Recht.
 
 <sup>4</sup> Arbeitsverhältnisse, die vor Inkrafttreten dieses Gesetzes gemäss dem Beamtengesetz vom 30. Juni 1927 bestehen, gelten automatisch nach dem neuen Recht, es sei denn, sie seien durch ordentliche Kündigung oder Nichtwiederwahl gemäss altem Recht aufgelöst worden.
 
-###### Art. 41a[^129] Übergangsbestimmungen zur Änderung vom 20. Dezember 2006
+###### Art. 41a[^131] Übergangsbestimmungen zur Änderung vom 20. Dezember 2006
 
-<sup>1</sup> Die Vorbereitung des Wechsels zum Beitragsprimat richtet sich nach Artikel 26 des PUBLICA-Gesetzes vom 20. Dezember 2006[^130]. Das paritätische Organ beantragt dem EFD rechtzeitig zu Handen des Bundesrates die notwendigen Massnahmen, damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam werden kann.
+<sup>1</sup> Die Vorbereitung des Wechsels zum Beitragsprimat richtet sich nach Artikel 26 des PUBLICA-Gesetzes vom 20. Dezember 2006[^132]. Das paritätische Organ beantragt dem EFD rechtzeitig zu Handen des Bundesrates die notwendigen Massnahmen, damit der Anschlussvertrag einschliesslich der Vorsorgereglemente auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wirksam werden kann.
 
 <sup>2</sup>
 
@@ -804,7 +820,7 @@ Solange für Frauen ein tieferes AHV-Alter als für die Männer gilt, sehen die 
 - a. dass für Frauen, die zwischen dem vollendeten 64. und 65. Altersjahr in Pension gehen, der für das Alter 65 angewendete Umwandlungssatz gilt;
 - b. dass die Projektion der Altersguthaben zur Ermittlung der Leistungen bei Invalidität und Tod für Männer und Frauen bis zum vollendeten 65. Altersjahr erfolgt.
 
-<sup>3</sup> …[^131]
+<sup>3</sup> …[^133]
 
 ###### Art. 42 Inkrafttreten
 
@@ -812,7 +828,7 @@ Solange für Frauen ein tieferes AHV-Alter als für die Männer gilt, sehen die 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten; er kann das Gesetz zeitlich und nach Personalkategorien gestaffelt in Kraft setzen.
 
-Datum des Inkrafttretens: <br>für die SBB: 1. Januar 2001[^132] *<br>*für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, das Bundesgericht und die Parlamentsdienste[^133] sowie die Post[^134]: 1. Januar 2002
+Datum des Inkrafttretens: <br>für die SBB: 1. Januar 2001[^134] *<br>*für die Bundesverwaltung, die dezentralisierten Verwaltungseinheiten, das Bundesgericht und die Parlamentsdienste[^135] sowie die Post[^136]: 1. Januar 2002
 
 [^1]: SR 101
 [^2]: BBl 1999 1597
@@ -869,82 +885,84 @@ Datum des Inkrafttretens: <br>für die SBB: 1. Januar 2001[^132] *<br>*für die 
 [^53]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
 [^54]: SR 220
 [^55]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^56]: Eingefügt durch Anhang 1 Ziff. 1 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^57]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^58]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^59]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^60]: Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^61]: SR 312.0
-[^62]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^63]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^64]: Eingefügt durch Ziff. I 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5583; BBl 2010 7059).
-[^65]: Fassung gemäss Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
-[^66]: Fassung gemäss Anhang 1 Ziff. II 14 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^67]: Eingefügt durch Ziff. I 1 des BG vom 17. Juni 2011 (AS 2011 5583; BBl 2010 7059). Aufgehoben durch Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
-[^68]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^69]: SR 172.222.023
-[^70]: Fassung gemäss Anhang 1 Ziff. II 14 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^71]: Fassung gemäss Anhang 1 Ziff. II 14 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^72]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012 (AS 2013 1493; BBl 2011 6703). Aufgehoben durch Anhang Ziff. 1 des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), mit Wirkung seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
-[^73]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^74]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^75]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^56]: Eingefügt durch Anhang 1 Ziff. 1 des Strafregistergesetzes vom 17. Juni 2016 (AS 2022 600; BBl 2014 5713). Fassung gemäss Anhang 2 Ziff. 2 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^57]: Eingefügt durch Anhang 1 Ziff. 4 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^58]: SR 128
+[^59]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^60]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^61]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^62]: Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^63]: SR 312.0
+[^64]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^65]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^66]: Eingefügt durch Ziff. I 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5583; BBl 2010 7059).
+[^67]: Fassung gemäss Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
+[^68]: Fassung gemäss Anhang 1 Ziff. II 14 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^69]: Eingefügt durch Ziff. I 1 des BG vom 17. Juni 2011 (AS 2011 5583; BBl 2010 7059). Aufgehoben durch Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
+[^70]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^71]: SR 172.222.023
+[^72]: Fassung gemäss Anhang 1 Ziff. II 14 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^73]: Fassung gemäss Anhang 1 Ziff. II 14 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^74]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012 (AS 2013 1493; BBl 2011 6703). Aufgehoben durch Anhang Ziff. 1 des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), mit Wirkung seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+[^75]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
 [^76]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^77]: Fassung gemäss Anhang Ziff. 6 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^78]: Fassung gemäss Anhang Ziff. 1 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
-[^79]: Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit 1. Mai 2007 für Art. 32e Abs. 3 und 1. Juli 2008 für die übrigen Bestimmungen (AS 2007 2239, 2008 577; BBl 2005 5829).
-[^80]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^81]: SR 172.222.1
-[^82]: SR 172.222.1
-[^83]: Fassung des letzten Satzes gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^84]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^85]: Dritter Satz eingefügt durch Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
-[^86]: Zweiter Satz eingefügt durch Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
-[^87]: Ursprünglich: 2. Satz.
-[^88]: Eingefügt durch Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
-[^89]: SR 831.40
-[^90]: SR 220
-[^91]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^92]: SR 831.10
-[^93]: SR 831.40
-[^94]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^95]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^96]: SR 831.10
-[^97]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^98]: Fassung gemäss Ziff. I 2 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^99]: SR 831.10
-[^100]: SR 172.222.1
-[^101]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^77]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^78]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^79]: Fassung gemäss Anhang Ziff. 6 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^80]: Fassung gemäss Anhang Ziff. 1 des Familienzulagengesetzes vom 24. März 2006, in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
+[^81]: Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit 1. Mai 2007 für Art. 32e Abs. 3 und 1. Juli 2008 für die übrigen Bestimmungen (AS 2007 2239, 2008 577; BBl 2005 5829).
+[^82]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^83]: SR 172.222.1
+[^84]: SR 172.222.1
+[^85]: Fassung des letzten Satzes gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^86]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^87]: Dritter Satz eingefügt durch Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
+[^88]: Zweiter Satz eingefügt durch Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
+[^89]: Ursprünglich: 2. Satz.
+[^90]: Eingefügt durch Anhang Ziff. II 2 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7563; BBl 2016 311).
+[^91]: SR 831.40
+[^92]: SR 220
+[^93]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^94]: SR 831.10
+[^95]: SR 831.40
+[^96]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^97]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^98]: SR 831.10
+[^99]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^100]: Fassung gemäss Ziff. I 2 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^101]: SR 831.10
 [^102]: SR 172.222.1
-[^103]: SR 822.11
-[^104]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^105]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^103]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^104]: SR 172.222.1
+[^105]: SR 822.11
 [^106]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^107]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^107]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
 [^108]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
 [^109]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^110]: SR 220
-[^111]: SR 151.1
-[^112]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^113]: Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^114]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^115]: SR 173.32
-[^116]: Eingefügt durch Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^117]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^118]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^119]: SR 220
-[^120]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^121]: Fassung gemäss Anhang Ziff. II 1 des Postorganisationsgesetzes vom 17. Dez. 2010, in Kraft seit 1. Okt. 2012 (AS 2012 5043; BBl 2009 5265).
-[^122]: Fassung des zweiten Teilsatzes gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^123]: [BS 1 489; AS 1958 1413 Art. 27 Bst. c; 1997 2465 Anhang Ziff. 4; 2000 411 Ziff. II, 1853; 2001 2197 Art. 2, 3292 Art. 2. AS 2008 3437 Ziff. I 1]
-[^124]: Die Änderungen können unter AS 2001 894 konsultiert werden.
-[^125]: [AS 1959 1181; 1962 289, 1237; 1968 130, 1674; 1971 101; 1972 192; 1973 157; 1976 2713; 1977 1421; 1979 1290; 1982 49, 945, 1111; 1984 406, 743; 1986 197, 2097; 1987 974; 1988 31; 1989 30, 1223, 1498; 1990 105; 1991 1087, 1090, 1148, 1397, 1642; 1992 6; 1993 820 Anhang Ziff. 2, 1565 Art. 13 Abs. 3, 2819, 2936; 1994 6, 279, 366; 1995 9, 3867 Anhang Ziff. 10, 5099; 1997 237, 305, 804; 1998 732; 2000 457 Anhang, 2958. AS 2001 2197 Anhang Ziff. I 4]
-[^126]: [AS 1993 2915. AS 2003 4209]
-[^127]: [AS 1996 2127. AS 2007 4477 Ziff. III 6–22]
-[^128]: [BS 1 489; AS 1958 1413 Art. 27 Bst. c; 1997 2465 Anhang Ziff. 4; 2000 411 Ziff. II 1853, 2001 2197 Art. 2, 3292 Art. 2. AS 2008 3437 Ziff. I 1]
-[^129]: Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit 1. Mai 2007 für Abs. 1 und 1. Juli 2008 für die übrigen Bestimmungen (AS 2007 2239 2008 577; BBl 2005 5829).
-[^130]: SR 172.222.1
-[^131]: Aufgehoben durch Ziff. I 2 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, mit Wirkung seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^132]: Art. 1 Abs. 1 der V vom 20. Dez. 2000 (AS 2001 917).
-[^133]: Art. 1 Abs. 1 der V vom 3. Juli 2001 (AS 2001 2197).
-[^134]: Art. 1 Abs. 1 der V vom 21. Nov. 2001 (AS 2001 3292).
+[^110]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^111]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^112]: SR 220
+[^113]: SR 151.1
+[^114]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^115]: Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^116]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^117]: SR 173.32
+[^118]: Eingefügt durch Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^119]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^120]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^121]: SR 220
+[^122]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^123]: Fassung gemäss Anhang Ziff. II 1 des Postorganisationsgesetzes vom 17. Dez. 2010, in Kraft seit 1. Okt. 2012 (AS 2012 5043; BBl 2009 5265).
+[^124]: Fassung des zweiten Teilsatzes gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^125]: [BS 1 489; AS 1958 1413 Art. 27 Bst. c; 1997 2465 Anhang Ziff. 4; 2000 411 Ziff. II, 1853; 2001 2197 Art. 2, 3292 Art. 2. AS 2008 3437 Ziff. I 1]
+[^126]: Die Änderungen können unter AS 2001 894 konsultiert werden.
+[^127]: [AS 1959 1181; 1962 289, 1237; 1968 130, 1674; 1971 101; 1972 192; 1973 157; 1976 2713; 1977 1421; 1979 1290; 1982 49, 945, 1111; 1984 406, 743; 1986 197, 2097; 1987 974; 1988 31; 1989 30, 1223, 1498; 1990 105; 1991 1087, 1090, 1148, 1397, 1642; 1992 6; 1993 820 Anhang Ziff. 2, 1565 Art. 13 Abs. 3, 2819, 2936; 1994 6, 279, 366; 1995 9, 3867 Anhang Ziff. 10, 5099; 1997 237, 305, 804; 1998 732; 2000 457 Anhang, 2958. AS 2001 2197 Anhang Ziff. I 4]
+[^128]: [AS 1993 2915. AS 2003 4209]
+[^129]: [AS 1996 2127. AS 2007 4477 Ziff. III 6–22]
+[^130]: [BS 1 489; AS 1958 1413 Art. 27 Bst. c; 1997 2465 Anhang Ziff. 4; 2000 411 Ziff. II 1853, 2001 2197 Art. 2, 3292 Art. 2. AS 2008 3437 Ziff. I 1]
+[^131]: Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit 1. Mai 2007 für Abs. 1 und 1. Juli 2008 für die übrigen Bestimmungen (AS 2007 2239 2008 577; BBl 2005 5829).
+[^132]: SR 172.222.1
+[^133]: Aufgehoben durch Ziff. I 2 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, mit Wirkung seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^134]: Art. 1 Abs. 1 der V vom 20. Dez. 2000 (AS 2001 917).
+[^135]: Art. 1 Abs. 1 der V vom 3. Juli 2001 (AS 2001 2197).
+[^136]: Art. 1 Abs. 1 der V vom 21. Nov. 2001 (AS 2001 3292).
