@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 416.300"
 title: "Reglement betreffend Ausrichtung eines Sportpreises"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/186679/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/240924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4778"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Sportpreis: Reglement
 RiE 416.300
 
 Reglement betreffend Ausrichtung eines Sportpreises
-Vom 10. April 2018 (Stand 1. Mai 2018)
+Vom 10. April 2018 (Stand 1. Januar 2024)
 Der Gemeinderat Riehen,
 gestützt auf § 26 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 1),
 beschliesst:
@@ -95,15 +95,15 @@ RiE 111.100
 Sportpreis: Reglement
 
 § 9
+1
+2
 
 RiE 416.300
 
 Verzicht auf Vergabe
 
-Die Jury kann auf die Vergabe eines Sportpreises verzichten.
-Die nicht ausbezahlte Preissumme steht während eines laufenden Leistungsauftrags für die zusätzli che Vergabe im Folgejahr zur Verfügung.
-1
-2
+Die Jury kann in begründeten Fällen auf die Vergabe eines Sportpreises verzichten. *
+…*
 
 § 10
 
@@ -117,7 +117,7 @@ Genehmigung.
 
 Entscheid
 
-Der Entscheid betreffend Sportpreis wird in der Regel spätestens bis Ende April für das vorangegan gene Kalenderjahr getroffen.
+Der Entscheid betreffend Sportpreis wird in der Regel spätestens bis Ende April für das vorangegangene Kalenderjahr getroffen.
 1
 
 Schlussbestimmung
@@ -125,3 +125,97 @@ Das Reglement wird publiziert. Es tritt am 1. Mai 2018 in Kraft. Auf den gleiche
 Reglement betreffend Ausrichtung eines jährlichen Sportpreises vom 13. Mai 1997 aufgehoben.
 
 2
+
+RiE 416.300
+
+Sportpreis: Reglement
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+10.04.2018
+
+01.05.2018
+
+Erlass
+
+Erstfassung
+
+KB 21.04.2018
+
+19.12.2023
+
+01.01.2024
+
+§ 9 Abs. 1
+
+geändert
+
+KB 23.12.2023
+
+19.12.2023
+
+01.01.2024
+
+§ 9 Abs. 2
+
+aufgehoben
+
+KB 23.12.2023
+
+3
+
+RiE 416.300
+
+Sportpreis: Reglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+10.04.2018
+
+01.05.2018
+
+Erstfassung
+
+KB 21.04.2018
+
+§ 9 Abs. 1
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+KB 23.12.2023
+
+§ 9 Abs. 2
+
+19.12.2023
+
+01.01.2024
+
+aufgehoben
+
+KB 23.12.2023
+
+4
