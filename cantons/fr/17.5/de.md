@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.5"
 title: "Gesetz über die Information und den Zugang zu Dokumenten"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.5/versions/7470/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.5/versions/8413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6424"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Information und den Zugang zu Dokumenten
 
 (InfoG)
 
-vom 09.09.2009 (Fassung in Kraft getreten am 01.01.2022)
+vom 09.09.2009 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -46,7 +46,7 @@ beschliesst:
 <sup>1</sup> Dieses Gesetz gilt für folgende öffentliche Organe:
 
 - a) die Organe des Staates, der Gemeinden und der übrigen juristischen Personen des öffentlichen Rechts;
-- b) Privatpersonen und Organe privater Einrichtungen, die öffentlich-rechtliche Aufgaben erfüllen, soweit sie rechtsetzende Bestimmungen oder Entscheide im Sinne des Gesetzes über die Verwaltungsrechtspflege erlassen können;
+- b) Privatpersonen und Organe privater Einrichtungen, die öffentlich-rechtliche Aufgaben erfüllen, soweit sie rechtsetzende Bestimmungen oder Entscheide im Sinne des Gesetzes über die Verwaltungsrechtspflege[^1] erlassen können;
 - c) Privatpersonen und Organe privater Einrichtungen, die öffentlich-rechtliche Aufgaben im Bereich der Umwelt erfüllen, selbst wenn sie keine rechtsetzende Bestimmungen und keine Entscheide erlassen dürfen.
 
 <sup>2</sup> Die Bestimmungen über den Zugang zu den amtlichen Dokumenten (3. Kap.) gelten ausserdem in Situationen nach Artikel 20 Abs. 1<sup>bis</sup> zu den dort festgesetzten Bedingungen.
@@ -58,7 +58,7 @@ beschliesst:
 <sup>2</sup> Es gilt folgendermassen für die anerkannten Kirchen:
 
 - a) Es gilt für die kirchlichen Körperschaften nur dann, wenn diese keine entsprechenden Bestimmungen erlassen haben.
-- b) Es gilt nicht für die juristischen Personen des Kirchenrechts im Sinne des Gesetzes über die Beziehungen zwischen den Kirchen und dem Staat.
+- b) Es gilt nicht für die juristischen Personen des Kirchenrechts im Sinne des Gesetzes über die Beziehungen zwischen den Kirchen und dem Staat[^2].
 
 # 2 Information der Öffentlichkeit
 
@@ -148,7 +148,7 @@ beschliesst:
 
 <sup>2</sup> Der Staatsrat kann weitere Vermutungen zugunsten des Informationsinteresses der Öffentlichkeit aufstellen.
 
-<sup>3</sup> Die Vermutungen fallen dahin, wenn sensible Daten im Sinne des Gesetzes über den Datenschutz oder ein anderes besonderes Interesse der betroffenen Person berührt sind.
+<sup>3</sup> Die Vermutungen fallen dahin, wenn sensible Daten im Sinne des Gesetzes über den Datenschutz[^3] oder ein anderes besonderes Interesse der betroffenen Person berührt sind.
 
 ###### Art. 13 Register der Interessenbindungen – Grundsätze
 
@@ -162,7 +162,7 @@ beschliesst:
 - d) politische Ämter;
 - e) dauernde Leitungs- oder Beratungstätigkeiten für Interessengruppen.
 
-<sup>3</sup> Das Berufsgeheimnis im Sinne des Strafgesetzbuches bleibt vorbehalten.
+<sup>3</sup> Das Berufsgeheimnis im Sinne des Strafgesetzbuches[^4] bleibt vorbehalten.
 
 ###### Art. 14 Register der Interessenbindungen – Umsetzung
 
@@ -259,7 +259,7 @@ beschliesst:
 
 ###### Art. 24 Unentgeltlichkeit und Gebühren
 
-<sup>1</sup> Der Zugang und das Zugangsverfahren sind in der Regel kostenlos; für das Beschwerdeverfahren vor dem Kantonsgericht gelten jedoch die Kostenvorschriften des Gesetzes über die Verwaltungsrechtspflege, wobei aber kein Kostenvorschuss verlangt werden kann.
+<sup>1</sup> Der Zugang und das Zugangsverfahren sind in der Regel kostenlos; für das Beschwerdeverfahren vor dem Kantonsgericht gelten jedoch die Kostenvorschriften des Gesetzes über die Verwaltungsrechtspflege[^5], wobei aber kein Kostenvorschuss verlangt werden kann.
 
 <sup>2</sup> Der Staatsrat kann für die Abgabe von Kopien, Drucksachen und Informationsträgern oder, wenn die Gewährung des Zugangs einen grossen Arbeitsaufwand erfordert, Ausnahmen von der Unentgeltlichkeit vorsehen; diese Ausnahmen gelten nicht für die Medien.
 
@@ -275,7 +275,7 @@ beschliesst:
 
 <sup>3</sup> Die Bestimmungen der Bundesgesetzgebung und der kantonalen Gesetze, nach denen gewisse Informationen geheim oder nur unter besonderen Voraussetzungen zugänglich sind, bleiben vorbehalten; die allgemeinen Bestimmungen über das Amtsgeheimnis stehen dem Zugangsrecht jedoch nicht entgegen.
 
-<sup>4</sup> Betrifft das Zugangsgesuch Informationen über die Umwelt, so müssen die Ausnahmen beim Zugangsrecht in diesem Gesetz und in der Spezialgesetzgebung im Sinne der Aarhus-Konvention ausgelegt werden.
+<sup>4</sup> Betrifft das Zugangsgesuch Informationen über die Umwelt, so müssen die Ausnahmen beim Zugangsrecht in diesem Gesetz und in der Spezialgesetzgebung im Sinne der Aarhus-Konvention[^6] ausgelegt werden.
 
 ###### Art. 26 Überwiegendes öffentliches Interesse
 
@@ -353,9 +353,9 @@ beschliesst:
 
 ###### Art. 33 Schlichtung und Entscheid
 
-<sup>1</sup> Die gesuchstellende Person und die Dritten, die Einspruch erhoben haben, können innert 30 Tagen nach der Stellungnahme des öffentlichen Organs gegen diese bei der oder dem Beauftragten für Öffentlichkeit und Transparenz einen Schlichtungsantrag stellen.
+<sup>1</sup> Die gesuchstellende Person und die Dritten, die Einspruch erhoben haben, können innert 30 Tagen nach der Stellungnahme des öffentlichen Organs gegen diese bei der oder dem Öffentlichkeits- und Datenschutzbeauftragten (der oder dem Beauftragten) einen Schlichtungsantrag stellen.
 
-<sup>2</sup> Kommt keine Schlichtung zustande, so gibt die oder der Beauftragte für Öffentlichkeit und Transparenz den Parteien eine schriftliche Empfehlung ab.
+<sup>2</sup> Kommt keine Schlichtung zustande, so gibt die oder der Beauftragte den Parteien eine schriftliche Empfehlung ab.
 
 <sup>3</sup> Ist eine Empfehlung abgegeben worden, so trifft das öffentliche Organ von Amtes wegen einen Entscheid; schliesst es sich der Empfehlung an, so kann zur Begründung auf diese verwiesen werden.
 
@@ -417,7 +417,7 @@ beschliesst:
 
 <sup>1</sup> Die übrigen Massnahmen zur Umsetzung des Rechts auf Zugang zu amtlichen Dokumenten werden von der Kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation getroffen; diese übt ausserdem die Aufsicht über diese Umsetzung aus.
 
-<sup>2</sup> Die Kantonale Behörde übt die Aufgaben, die ihr aufgrund dieses Gesetzes übertragen sind, über die kantonale Kommission und die Beauftragte oder den Beauftragten für Öffentlichkeit und Transparenz aus; im Übrigen wird sie unter Vorbehalt der nachfolgenden Bestimmungen durch die Datenschutzgesetzgebung geregelt.
+<sup>2</sup> Die Kantonale Behörde übt die Aufgaben, die ihr aufgrund dieses Gesetzes übertragen sind, über die kantonale Kommission und die Beauftragte oder den Beauftragten aus; im Übrigen wird sie unter Vorbehalt der nachfolgenden Bestimmungen durch die Datenschutzgesetzgebung geregelt.
 
 <sup>3</sup> Die Kantonale Behörde übt ihre Aufgaben auch für die Gemeinden aus.
 
@@ -428,18 +428,18 @@ beschliesst:
 <sup>1</sup> Im Bereich des Rechts auf Zugang zu amtlichen Dokumenten hat die kantonale Öffentlichkeits-, Datenschutz- und Mediationskommission folgende Aufgaben:
 
 - a) Sie stellt die Koordination zwischen der Ausübung des Rechts auf Zugang zu amtlichen Dokumenten und den Erfordernissen des Datenschutzes sicher.
-- b) Sie leitet die Tätigkeit der oder des Beauftragten für Öffentlichkeit und Transparenz .
-- b<sup>bis</sup>) Sie führt das Verfahren zur Ernennung der oder des Beauftragten für Öffentlichkeit und Transparenz für den Staatsrat durch und nimmt zuhanden des Staatsrats Stellung zu den von ihr bevorzugten Kandidatinnen und Kandidaten.
+- b) Sie leitet die Tätigkeit der oder des Beauftragten.
+- b<sup>bis</sup>) …
 - c) Sie äussert sich zu Vorhaben, insbesondere Erlassentwürfen, die sich auf das Recht auf Zugang zu amtlichen Dokumenten auswirken.
 - c<sup>bis</sup>) Sie erlässt die Entscheide über das Zugangsrecht nach Artikel 33a.
 - d) Sie übt die Oberaufsicht über die Fachorgane der Gemeinden aus; diese Organe geben ihr einen Tätigkeitsbericht ab.
 - e) Sie evaluiert regelmässig die Wirksamkeit und die Kosten der Umsetzung des Rechts auf Zugang zu amtlichen Dokumenten und hält das Ergebnis in ihrem Bericht an den Grossen Rat fest.
 
-###### Art. 41 Fachorgane – Die oder der kantonale Beauftragte für Öffentlichkeit und Transparenz
+###### Art. 41 Fachorgane – Die oder der Öffentlichkeits- und Datenschutzbeauftragte
 
-<sup>1</sup> Die oder der kantonale Beauftragte für Öffentlichkeit und Transparenz wird vom Staatsrat ernannt. Dieser holt vorgängig die Stellungnahme der Kommission ein.
+<sup>1</sup> …
 
-<sup>2</sup> Ihre oder seine Aufgaben sind:
+<sup>2</sup> Nach diesem Gesetz hat der oder die Beauftragte im Sinne von Artikel 52 des Gesetzes vom 12. Oktober 2023 über den Datenschutz[^7] insbesondere folgende Aufgaben:
 
 - a) die Bevölkerung und die Personen, die ihr Recht geltend machen möchten, über die Art, das Zugangsrecht auszuüben, zu informieren;
 - b) die Information der öffentlichen Organe über die Anforderungen, die mit der Einführung des Zugangsrechts verbunden sind, und die entsprechende Ausbildung zu gewährleisten;
@@ -456,11 +456,17 @@ beschliesst:
 
 <sup>1</sup> Die betreffenden Organe verfügen über eine Frist von einem Jahr ab Inkrafttreten dieses Gesetzes, um das in den Artikeln 13 und 14 erwähnte Register der Interessenbindungen einzurichten.
 
+###### Art. 42a Übergangsrecht zur Änderung vom 12. Oktober 2023 – Dienstverhältnis der oder des Beauftragten
+
+<sup>1</sup> Bei Inkrafttreten des Gesetzes passt die Anstellungsbehörde den Arbeitsvertrag der Stelleninhaberin oder des Stelleninhabers im Einklang mit der Personalgesetzgebung an die Anforderungen des neuen Gesetzes an.
+
+<sup>2</sup> Wird der Vorschlag zur Umwandlung des Arbeitsvertrags abgelehnt, so wird die Situation gemäss den Bestimmungen über die Abschaffung von Stellen im Sinne der Personalgesetzgebung geregelt.
+
 ###### Art. 43 ...
 
 ###### Art. 44 Änderung bisherigen Rechts
 
-<sup>1</sup> Die folgenden Gesetze werden gemäss dem Anhang[^1], der Bestandteil dieses Gesetzes ist, geändert:
+<sup>1</sup> Die folgenden Gesetze werden gemäss dem Anhang[^8], der Bestandteil dieses Gesetzes ist, geändert:
 
 - 1. das Grossratsgesetz vom 6. September 2006 (GRG) (SGF 121.1);
 - 2. das Gesetz vom 16. Oktober 2001 über die Organisation des Staatsrates und der Verwaltung (SVOG) (SGF 122.0.1);
@@ -482,7 +488,7 @@ beschliesst:
 
 ###### Art. 45 Inkrafttreten und Referendum
 
-<sup>1</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^2]
+<sup>1</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^9]
 
 <sup>2</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
 
@@ -513,6 +519,15 @@ beschliesst:
 | 07.10.2021 | Art. 39 Abs. 1 | geändert | 01.01.2022 | 2021_121 |
 | 07.10.2021 | Art. 40 Abs. 1 | geändert | 01.01.2022 | 2021_121 |
 | 07.10.2021 | Art. 40 Abs. 1, b<sup>bis</sup>) | eingefügt | 01.01.2022 | 2021_121 |
+| 12.10.2023 | Art. 33 Abs. 1 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 33 Abs. 2 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 39 Abs. 2 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 40 Abs. 1, b) | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 40 Abs. 1, b<sup>bis</sup>) | aufgehoben | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 41 | Titel geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 41 Abs. 1 | aufgehoben | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 41 Abs. 2 | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 42a | eingefügt | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -527,6 +542,8 @@ beschliesst:
 | Art. 25 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 27 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 29 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
+| Art. 33 Abs. 1 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 33 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 33a | eingefügt | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 33a Abs. 1 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 34 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
@@ -535,10 +552,24 @@ beschliesst:
 | Art. 36 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 37 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 39 Abs. 1 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 39 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 40 | geändert | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 40 Abs. 1 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 40 Abs. 1, b) | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 40 Abs. 1, b<sup>bis</sup>) | eingefügt | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 40 Abs. 1, b<sup>bis</sup>) | aufgehoben | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 41 | Titel geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 41 Abs. 1 | aufgehoben | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 41 Abs. 2 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 42a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 43 | aufgehoben | 05.10.2016 | 01.01.2017 | 2016_125 |
 
-[^1]: Anhang mit den Änderungen in der SGF nicht wiedergegeben.
-[^2]: Datum des Inkrafttretens: 1. Januar 2011 (StRB 03.11.2009).
+[^1]: SGF 150.1
+[^2]: SGF 190.1
+[^3]: SGF 17.1
+[^4]: SR 311.0
+[^5]: SGF 150.1
+[^6]: SR 0.814.07
+[^7]: SGF 17.1
+[^8]: Anhang mit den Änderungen in der SGF nicht wiedergegeben.
+[^9]: Datum des Inkrafttretens: 1. Januar 2011 (StRB 03.11.2009).
