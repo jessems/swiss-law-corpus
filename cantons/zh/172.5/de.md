@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.5"
 title: "Verordnung über die strategische Führung und den Einsatz der kantonalen Führungsorganisation"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206394/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21703"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. der Kantonspolizei,
 b. des Amtes für Militär und Zivilschutz,
 c. der Kantonalen Feuerwehr,
 d. des Amtes für Abfall, Wasser, Energie und Luft,
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 1
 
@@ -60,7 +60,7 @@ j.
 k.
 
 des Kantonsärztlichen Dienstes,
-des Amtes für Wirtschaft und Arbeit,
+des Amtes für Wirtschaft6,
 der Kommunikationsabteilung des Regierungsrates,
 der Staatskanzlei,
 der für das integrale Risikomanagement zuständigen Stelle,
@@ -128,7 +128,7 @@ tung der KFO.5
 2 Er kann ereignisbezogen einen Ausschuss einsetzen. Diesem gehören die Regierungspräsidentin oder der Regierungspräsident, die Vorsteherin oder der Vorsteher der Sicherheitsdirektion und ein weiteres
 Regierungsmitglied an.
 
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 3
 
@@ -211,8 +211,10 @@ Inkrafttreten: 1. April 2011.
 Kraft seit 1. Mai 2021.
 5 Fassung gemäss RRB vom 17. März 2021 (OS 76, 116; ABl 2021-03-26). In
 Kraft seit 1. Mai 2021.
+6 Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 547; ABl 2023-12-15).
+In Kraft seit 1. Januar 2024.
 2
 
-1. 7. 21 - 113
+1. 1. 24 - 123
 
 5
