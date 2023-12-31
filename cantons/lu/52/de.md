@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/236998/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. August 2023)
+vom 24. September 2002 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -935,6 +935,12 @@ Verlängert sich der Anspruch auf Mutterschaftsentschädigung gemäss Artikel 16
 des Erwerbsersatzgesetzes vom 25. September 19526, weil das Neugeborene unmittelbar
 nach der Geburt ununterbrochen während mindestens zweier Wochen im Spital bleiben
 muss, verlängert sich der Anspruch auf besoldeten Mutterschaftsurlaub entsprechend. *
+1ter
+
+Hat die Angestellte Anspruch auf zusätzliche Taggelder gemäss Artikel 16cbis des Erwerbsersatzgesetzes7, weil der rechtliche andere Elternteil während der sechs Monate
+nach der Geburt des Kindes gestorben ist, besteht Anspruch auf einen besoldeten Urlaub
+für die Zeit des Taggeldbezugs. Der Urlaub ist innert sechs Monaten ab dem Tag nach
+dem Tod wochen- oder tageweise zu beziehen. Der Zeitpunkt des Bezugs ist mit der zuständigen Behörde vorgängig festzulegen. Die Besoldung richtet sich nach dem Beschäftigungsgrad bei der Geburt des Kindes. *
 2
 
 Der Anspruch auf Mutterschaftsurlaub und dessen Besoldung endet bei Wiederaufnahme der Arbeit oder mit der rechtsgültigen Beendigung des Arbeitsverhältnisses.
@@ -946,6 +952,13 @@ Schwangerschaft nach einer Meldung an die vorgesetzte Person verlassen.
 
 Krankheits- und Unfalltage während des Mutterschaftsurlaubs werden an den Mutterschaftsurlaub angerechnet. Besteht bei Beendigung des Mutterschaftsurlaubs eine
 Arbeitsunfähigkeit, so sind die §§ 20 ff. anzuwenden.
+6
+7
+
+SR 834.1
+SR 834.1
+
+Nr. 52
 5
 
 Der Bezug des Mutterschaftsurlaubs kürzt den Ferienanspruch nicht.
@@ -958,23 +971,19 @@ Der Bezug des Mutterschaftsurlaubs kürzt den Ferienanspruch nicht.
 
 …*
 
+17
+
 8
 
 Die Angestellte hat Anspruch auf sechs Monate unbesoldeten Urlaub unmittelbar anschliessend an den besoldeten Mutterschaftsurlaub gemäss Absatz 1. Der Bezug ist spätestens acht Wochen im Voraus anzukündigen. Bei verspäteter Ankündigung kann die
 zuständige Behörde den Urlaub aus betrieblichen Gründen kürzen oder verweigern. *
-6
-
-SR 834.1
-
-Nr. 52
-
-17
 
 § 45 *
 
 Vaterschaftsurlaub
 Der Angestellte hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Vaterschaftsurlaub von zehn Arbeitstagen, welcher innert sechs Monaten nach der
-Geburt tageweise oder am Stück zu beziehen ist. *
+Geburt tageweise oder am Stück zu beziehen ist. Die Besoldung richtet sich nach dem
+Beschäftigungsgrad bei der Geburt des Kindes. *
 1
 
 2
@@ -993,6 +1002,18 @@ Die oder der Angestellte hat Anspruch auf die Urlaube im Sinn von § 45, sofern 
 oder er im Zeitpunkt der Geburt des Kindes mit der leiblichen Mutter beziehungsweise
 dem leiblichen Vater verheiratet ist oder in einer eheähnlichen Lebensgemeinschaft lebt.
 
+§ 45b * Urlaub des rechtlichen anderen Elternteils im Falle des Todes der Mutter
+1
+
+Hat die oder der Angestellte Anspruch auf zusätzliche Taggelder gemäss Artikel 16kbis
+des Erwerbsersatzgesetzes8, weil die Mutter am Tag der Niederkunft oder während der
+97 Tage danach gestorben ist, besteht Anspruch auf einen besoldeten Urlaub für die Zeit
+des Taggeldbezugs. Die Besoldung richtet sich nach dem Beschäftigungsgrad bei Antritt
+des Urlaubs.
+2
+
+Die Bestimmungen von § 44 Absätze 2, 4 und 5 finden sinngemäss Anwendung.
+
 § 46
 
 Adoptionsurlaub *
@@ -1000,6 +1021,14 @@ Die oder der Angestellte hat bei der Begründung eines Pflegekind-Verhältnisses
 Hinblick auf eine spätere Adoption für ein weniger als vier Jahre altes Kind Anspruch
 auf einen besoldeten Adoptionsurlaub von zehn Arbeitstagen. *
 1
+
+8
+
+SR 834.1
+
+18
+
+Nr. 52
 
 2
 
@@ -1014,7 +1043,7 @@ voneinander zu. Der Bezug eines Urlaubs gemäss § 45a schliesst den Bezug eines
 Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich
 schwer beeinträchtigten Kindes
 1
-Hat die oder der Angestellte Anspruch auf eine Betreuungsentschädigung nach den Artikeln 16n–16s des Erwerbsersatzgesetzes7, weil ihr oder sein Kind wegen Krankheit
+Hat die oder der Angestellte Anspruch auf eine Betreuungsentschädigung nach den Artikeln 16n–16s des Erwerbsersatzgesetzes9, weil ihr oder sein Kind wegen Krankheit
 oder Unfall gesundheitlich schwer beeinträchtigt ist, besteht Anspruch auf einen besoldeten Betreuungsurlaub von höchstens 14 Wochen.
 2
 
@@ -1023,14 +1052,6 @@ Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld von einem anspru
 3
 
 Sind beide Elternteile Arbeitnehmende, hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen. Die Eltern können eine abweichende Aufteilung des Urlaubs wählen.
-7
-
-SR 834.1
-
-18
-
-Nr. 52
-
 4
 
 Der Betreuungsurlaub kann tageweise oder am Stück bezogen werden. Der Bezug
@@ -1044,8 +1065,18 @@ Kindes durch mindestens einen Elternteil bestätigt.
 
 § 46b * Anrechnung und Abtretung der Entschädigungen gemäss Erwerbsersatzgesetz
 Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der
-zugesprochenen Entschädigung gemäss Erwerbsersatzgesetz8 § 33 dieser Verordnung. *
+zugesprochenen Entschädigung gemäss Erwerbsersatzgesetz10 § 33 dieser Verordnung. *
 1
+
+9
+10
+
+SR 834.1
+SR 834.1
+
+Nr. 52
+
+19
 
 8 Nebenbeschäftigung
 § 47
@@ -1079,14 +1110,6 @@ ihre Arbeitsleistung beeinträchtigen kann.
 Das Gesuch um Bewilligung der Nebenbeschäftigung ist schriftlich einzureichen.
 1
 
-8
-
-SR 834.1
-
-Nr. 52
-
-19
-
 3
 
 Die zuständige Behörde kann die Nebenbeschäftigung bewilligen, sofern der geordnete
@@ -1113,6 +1136,10 @@ pro Kalenderjahr, welcher in der Regel teilweise oder ganz besoldet ist.
 
 Zusätzliche Urlaubstage für öffentliche Ämter werden nicht besoldet.
 
+20
+
+Nr. 52
+
 3
 
 Die zeitliche Beanspruchung für die Ausübung eines öffentlichen Amtes sowie die Höhe der Entschädigung, die dafür ausgerichtet wird, sind bei der Festsetzung der Dauer
@@ -1130,15 +1157,7 @@ zu beurteilen.
 § 50a *
 1
 
-Zuständige Behörde für die Entbindung von der Geheimhaltungspflicht ist das Verwaltungsorgan, das die Aufsicht über das Organ ausübt, dem die oder der Angestellte angehört. Das Aufsichtsorgan kann diese Kompetenz an die Leiterin oder den Leiter des unterstellten Organs delegieren. Vorbehalten bleiben die Bestimmungen des Kantonsratsgesetzes vom 28. Juni 19769.
-9
-
-SRL Nr. 30
-
-20
-
-Nr. 52
-
+Zuständige Behörde für die Entbindung von der Geheimhaltungspflicht ist das Verwaltungsorgan, das die Aufsicht über das Organ ausübt, dem die oder der Angestellte angehört. Das Aufsichtsorgan kann diese Kompetenz an die Leiterin oder den Leiter des unterstellten Organs delegieren. Vorbehalten bleiben die Bestimmungen des Kantonsratsgesetzes vom 28. Juni 197611.
 2
 
 Sind in der gleichen Angelegenheit mehrere Angestellte verschiedener Organe von der
@@ -1151,11 +1170,19 @@ Die Entbindung von der Geheimhaltungspflicht darf nur verweigert werden, wenn
 
 Für die Entbindung von der Geheimhaltungspflicht nach Beendigung des Arbeitsverhältnisses gilt Absatz 1 sinngemäss.
 
+11
+
+SRL Nr. 30
+
+Nr. 52
+
+21
+
 10 Schutz der Persönlichkeit
 § 51
 
 Schutz der Gesundheit
-Für den Schutz der Gesundheit der Angestellten gelten nach Massgabe des Bundesrechts die entsprechenden Bestimmungen des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 196410.
+Für den Schutz der Gesundheit der Angestellten gelten nach Massgabe des Bundesrechts die entsprechenden Bestimmungen des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 196412.
 1
 
 § 52
@@ -1177,14 +1204,6 @@ Der Personalhilfsfonds wird durch Einlagen im Rahmen des Staatsvoranschlags geä
 Kantons und auf die Lehrpersonen der kommunalen Volksschulen und der Musikschulen sowie die Fachpersonen der schulischen Dienste. *
 1
 
-10
-
-SR 822.11
-
-Nr. 52
-
-21
-
 2
 
 Der Regierungsrat wählt auf Amtsdauer eine Fonds-Kommission für den Personalhilfsfonds zugunsten der Angestellten des Kantons. Diese besteht aus je einer Vertretung der
@@ -1196,6 +1215,14 @@ Fonds-Kommission. *
 
 Der Regierungsrat wählt auf Amtsdauer eine Fonds-Kommission für den Personalhilfsfonds zugunsten der Lehrpersonen der kommunalen Volksschulen und der Musikschulen sowie der Fachpersonen der schulischen Dienste. Diese besteht aus je einer Vertretung der Dienststelle Volksschulbildung und der Personalorganisationen sowie dem
 Departementssekretär oder der Departementssekretärin des Bildungs- und Kulturdepartementes. Die Personalorganisationen haben für die Wahl ihrer Vertretung ein Vorschlagsrecht. *
+12
+
+SR 822.11
+
+22
+
+Nr. 52
+
 3
 
 Die Fonds-Kommissionen begutachten die Hilfsgesuche ihrer Anspruchsgruppen und
@@ -1220,10 +1247,6 @@ Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuch
 nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach den
 persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach
 den zukünftigen Erwerbsmöglichkeiten.
-
-22
-
-Nr. 52
 
 12 Dienststelle Personal
 § 55
@@ -1253,6 +1276,12 @@ h.
 die Lohnverwaltung und -auszahlung,
 i.
 die Organisation und Durchführung der beruflichen Aus- und Weiterbildung,
+1
+
+Nr. 52
+
+23
+
 j.
 die Unterstützung und Begleitung der Beurteilungs- und Fördergespräche,
 k.
@@ -1264,7 +1293,6 @@ n.
 die Berechnung der jährlichen Soll-Arbeitszeit.
 2
 Weitere Aufgaben können sich aus dem vom Regierungsrat genehmigtem Leistungsauftrag der Dienststelle Personal ergeben.
-1
 
 § 56
 
@@ -1278,10 +1306,6 @@ und Mann und die Vereinbarkeit von Beruf und Familie. Sie bereitet entsprechende
 Informationsanspruch der Dienststelle Personal
 Die Angestellten und die mit der Personalführung betrauten Stellen haben der Dienststelle Personal alle für die Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 1
-
-Nr. 52
-
-23
 
 2
 
@@ -1319,7 +1343,13 @@ e.
 Lohnfestlegung infolge einer Funktionsänderung,
 f.
 unbesoldeter Urlaub von mehr als 30 Kalendertagen.
+
+24
+
+Nr. 52
+
 2
+
 Dienststellen und erstinstanzliche Zivil- und Strafgerichte können von der Stellungnahme zu den Entscheiden gemäss Absatz 1a, b und e nur mit Zustimmung des zuständigen
 Departements oder der Staatskanzlei beziehungsweise des obersten Gerichtes abweichen.
 3
@@ -1347,17 +1377,13 @@ Dienststellen zum Vollzug übertragen werden.
 
 Die Dienststelle Personal ist weisungsberechtigt.
 
-24
-
-Nr. 52
-
 § 61a *
 
 Auslagerung von Informatikdienstleistungen
 a. Zulässigkeit
 1
 Die Auslagerung von Informatikdienstleistungen, welche das Personalinformationssystem betreffen, ist zulässig, sofern die Vorschriften über den Datenschutz sowie die Bestimmungen dieser Verordnung und der Informatikverordnung vom 10. Dezember
-200211 eingehalten werden. Die finanzrechtlichen Vorschriften bleiben vorbehalten.
+200213 eingehalten werden. Die finanzrechtlichen Vorschriften bleiben vorbehalten.
 2
 
 Die Auslagerung setzt eine schriftliche Vereinbarung voraus, die mindestens folgende
@@ -1386,7 +1412,14 @@ Archivierung.
 Die Dienststelle Personal stellt durch organisatorische oder technische Massnahmen
 sowie vertraglich sicher, dass die staatliche Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragnehmer Abmachungen nicht
 einhält oder die Geschäftstätigkeit einstellt.
+13
+
+SRL Nr. 39
+
+Nr. 52
 4
+
+25
 
 Die Auslagerung bedarf der Genehmigung des Regierungsrates.
 
@@ -1405,18 +1438,8 @@ den Räumen und Anlagen, die erforderlichen Zugriffsrechte auf die entsprechende
 
 c. Kontrollrechte der betroffenen Person
 Als verantwortlich für die Personendaten im Sinn des Kantonalen Datenschutzgesetzes
-vom 2. Juli 199012 gilt die Dienststelle Personal. *
+vom 2. Juli 199014 gilt die Dienststelle Personal. *
 1
-
-11
-12
-
-SRL Nr. 39
-SRL Nr. 38
-
-Nr. 52
-
-25
 
 2
 
@@ -1450,6 +1473,14 @@ Die vorgesetzte Person teilt der zuständigen Behörde den Beurteilungswert mit.
 zuständige Behörde kann Einsicht in die Unterlagen der Beurteilung nehmen.
 1
 
+14
+
+SRL Nr. 38
+
+26
+
+Nr. 52
+
 2
 
 Entscheide über den Bestand und den Inhalt des Arbeitsverhältnisses, die Zusprechung
@@ -1476,10 +1507,6 @@ Die Vorgesetztenbeurteilung ist ein Instrument der Führungsentwicklung und soll
 vorgesetzten Person helfen, ihre Führungsarbeit zu verbessern.
 1
 
-26
-
-Nr. 52
-
 2
 
 Die Dienststelle Personal berät und unterstützt die Departemente, die Dienststellen und
@@ -1501,6 +1528,10 @@ Wahl, die Beendigung und die Umgestaltung der Arbeitsverhältnisse der Angestell
 der Funktionsgruppe Ia zuständig. *
 1
 
+Nr. 52
+
+27
+
 2
 
 Zuständige Behörden für die Lehrpersonen und die Fachpersonen der schulischen
@@ -1512,24 +1543,14 @@ b. * die Rektorinnen und Rektoren der Kantonsschulen für die weiteren Schulleit
 c. * die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen
 Dienste.
 3
-Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 199513 intern regeln oder übertragen.
+Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 199515 intern regeln oder übertragen.
 
 § 67
 
 Form der personalrechtlichen Entscheide
 
-Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege14 sind auf den Erlass, die Ausfertigung und die Eröffnung der personalrechtlichen Entscheide anzuwenden.
+Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege16 sind auf den Erlass, die Ausfertigung und die Eröffnung der personalrechtlichen Entscheide anzuwenden.
 1
-
-13
-14
-
-SRL Nr. 36
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 52
-
-27
 
 2
 
@@ -1551,6 +1572,16 @@ Zuständigkeit
 Die Schlichtungsstelle kann bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis von den betroffenen Angestellten oder der zuständigen Behörde des Kantons
 angerufen werden.
 1
+
+15
+16
+
+SRL Nr. 36
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+28
+
+Nr. 52
 
 § 69
 
@@ -1588,10 +1619,6 @@ mit beratender Stimme an den Verhandlungen der Schlichtungsstelle teil.
 Einleitung des Verfahrens
 Das Schlichtungsverfahren ist freiwillig.
 
-28
-
-Nr. 52
-
 2
 
 Das Gesuch um Durchführung eines Schlichtungsverfahrens ist schriftlich und begründet beim Sekretariat der Schlichtungsstelle einzureichen. Gleichzeitig muss glaubhaft
@@ -1622,13 +1649,18 @@ a.
 den Ort und die Zeit der Verhandlung,
 b.
 die Zusammensetzung der Schlichtungsstelle,
+
+Nr. 52
 c.
-die Anwesenheit der Parteien und ihrer Vertretungen,
 d.
-die Begehren der Parteien,
 e.
-das Ergebnis der Schlichtungsverhandlung,
 f.
+
+29
+
+die Anwesenheit der Parteien und ihrer Vertretungen,
+die Begehren der Parteien,
+das Ergebnis der Schlichtungsverhandlung,
 die Unterschriften des Präsidenten oder der Präsidentin und der protokollführenden Person.
 
 § 73
@@ -1651,10 +1683,6 @@ Kosten
 Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nicht vergütet.
 1
 
-Nr. 52
-
-29
-
 16 Sonderbestimmungen
 16.1 Sonderbestimmungen für Lehrpersonen sowie für die
 Schulleitungen und die Fachpersonen der schulischen
@@ -1674,6 +1702,12 @@ die Sonderschulen und Sonderschulheime des Kantons.
 Folgende Bestimmungen dieser Verordnung finden für die Angestellten gemäss Absatz 1 keine Anwendung: *
 a.
 § 11 Absätze 1–3 Grundsatz zur Arbeitszeit,
+1
+
+30
+
+Nr. 52
+
 abis. * § 11a Arbeitszeitmodelle,
 ater. * § 11b Gleitzeit und Jahresarbeitszeit,
 b. * § 11c Betrieblich vorgegebene Arbeitszeiten,
@@ -1709,11 +1743,6 @@ e.
 §§ 62–65 Beurteilungs- und Fördergespräch (wobei die Beurteilung nicht lohnwirksam ist).
 4
 Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
-1
-
-30
-
-Nr. 52
 
 § 76 *
 
@@ -1736,6 +1765,11 @@ Volksschulen darf diese angeordnete Anwesenheit 10 Prozent der Soll-Arbeitszeit 
 überschreiten, und davon dürfen maximal zehn Arbeitstage in den Schulferien angesetzt
 werden. Die Schulleitung gibt die vorgegebenen Arbeitszeiten mit Anwesenheitspflicht
 frühzeitig bekannt. *
+
+Nr. 52
+
+31
+
 3
 
 Die Jahresarbeitszeit einer Lehrperson im Vollamt entspricht der von der Dienststelle
@@ -1766,15 +1800,10 @@ Mehrlektionen sind durch Minderlektionen auszugleichen. § 36 Absatz 3 findet si
 3
 
 Mehrlektionen, die aus betrieblichen Gründen nicht ausgeglichen werden können, werden vergütet. Vorbehalten bleibt Absatz 4. § 15 Absatz 5 gilt sinngemäss. *
-
-Nr. 52
-
-31
-
 4
 
 Den Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der
-Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 200515, darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss
+Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 200517, darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss
 § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. *
 
 § 79
@@ -1793,11 +1822,19 @@ die Absätze 3 und 4. *
 3
 
 Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. *
+17
+
+SRL Nr. 74
+
+32
+
+Nr. 52
+
 4
 
 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen
 auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die
-Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 200516, darf
+Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 200518, darf
 die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. *
 
 § 80
@@ -1823,16 +1860,6 @@ zwei Wochen der jährlichen Soll-Arbeitszeit entspricht.
 
 Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, besteht kein Anspruch
 auf Altersentlastung.
-15
-16
-
-SRL Nr. 74
-SRL Nr. 74
-
-32
-
-Nr. 52
-
 3
 
 Über die Ausgestaltung und den Bezug der Altersentlastung entscheidet die zuständige
@@ -1856,8 +1883,16 @@ Die Ferien müssen nach Vorgabe der Schulleitung während der ordentlichen Schul
 § 83
 1
 
+18
+
 Berufliche Weiterbildung *
 Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrperson. *
+
+SRL Nr. 74
+
+Nr. 52
+
+33
 
 2
 
@@ -1885,11 +1920,7 @@ Die Bestimmungen zum Beurteilungs- und Fördergespräch gemäss den §§ 62–65
 
 Schulleiterinnen und Schulleiter und die zuständige Behörde können einvernehmlich
 Vertrauensarbeitszeit vereinbaren. § 11d findet sinngemäss Anwendung.
-
-Nr. 52
 5
-
-33
 
 Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
 
@@ -1906,7 +1937,14 @@ landwirtschaftlichen Betrieben und Haushalten
 
 Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten
 richtet sich nach dem kantonalen Normalarbeitsvertrag für das landwirtschaftliche
-Arbeitsverhältnis vom 5. Mai 200017.
+Arbeitsverhältnis vom 5. Mai 200019.
+19
+
+SRL Nr. 854a
+
+34
+
+Nr. 52
 
 17 Schlussbestimmungen
 § 85
@@ -1914,37 +1952,18 @@ Arbeitsverhältnis vom 5. Mai 200017.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 198918,
+Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 198920,
 b.
-Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 199519.
+Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 199521.
 1
 
 § 86
 
 Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen
 
-Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199920
-wird gemäss Anhang21 geändert.
+Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199922
+wird gemäss Anhang23 geändert.
 1
-
-17
-18
-19
-20
-21
-
-SRL Nr. 854a
-K 1989 1378 und G 1990 77 (SRL Nr. 52)
-G 1995 344 (SRL Nr. 56)
-SRL Nr. 75
-Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die der Regierungsrat
-am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bildet gemäss §
-86 einen Bestandteil dieser Verordnung. Sie wurde in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 375). Bei der vorliegenden
-Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
-
-34
-
-Nr. 52
 
 § 87
 
@@ -1966,6 +1985,19 @@ Die Verordnung tritt für das Staatspersonal am 1. Januar 2003, für die Lehrper
 der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. Oktober 2003 und für die übrigen Lehrpersonen und die Fachpersonen der schulischen
 Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
 1
+
+20
+21
+22
+23
+
+K 1989 1378 und G 1990 77 (SRL Nr. 52)
+G 1995 344 (SRL Nr. 56)
+SRL Nr. 75
+Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die der Regierungsrat
+am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bildet gemäss §
+86 einen Bestandteil dieser Verordnung. Sie wurde in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 375). Bei der vorliegenden
+Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
 
 Nr. 52
 
@@ -2295,6 +2327,7 @@ Element
 § 44
 § 44 Abs. 1
 § 44 Abs. 1bis
+§ 44 Abs. 1ter
 § 44 Abs. 6
 § 44 Abs. 6
 § 44 Abs. 7
@@ -2302,8 +2335,10 @@ Element
 § 44 Abs. 8
 § 45
 § 45 Abs. 1
+§ 45 Abs. 1
 § 45 Abs. 2
 § 45a
+§ 45b
 § 46
 § 46 Abs. 1
 § 46 Abs. 2
@@ -2346,9 +2381,6 @@ Titel 16.1
 § 75 Abs. 2, b.
 § 75 Abs. 2, bbis.
 § 75 Abs. 2, i.
-§ 75 Abs. 3
-§ 76
-§ 77 Abs. 2
 
 Nr. 52
 Beschlussdatum
@@ -2363,6 +2395,7 @@ Beschlussdatum
 07.06.2005
 22.11.2022
 08.06.2021
+12.03.2024
 04.04.2017
 08.06.2021
 08.06.2021
@@ -2370,8 +2403,10 @@ Beschlussdatum
 24.11.2020
 15.05.2007
 24.11.2020
+12.03.2024
 24.11.2020
 12.04.2022
+12.03.2024
 12.04.2022
 12.04.2022
 12.04.2022
@@ -2414,9 +2449,6 @@ Beschlussdatum
 18.09.2018
 18.09.2018
 18.09.2018
-15.01.2019
-10.06.2008
-05.03.2013
 
 Inkrafttreten
 01.01.2007
@@ -2430,6 +2462,7 @@ Inkrafttreten
 01.07.2005
 01.01.2023
 01.07.2021
+01.01.2024
 01.05.2017
 01.07.2021
 01.07.2021
@@ -2437,8 +2470,10 @@ Inkrafttreten
 01.01.2021
 01.07.2007
 01.01.2021
+01.01.2024
 01.01.2021
 01.07.2022
+01.01.2024
 01.07.2022
 01.07.2022
 01.07.2022
@@ -2481,9 +2516,6 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
-01.08.2019
-01.08.2008
-01.04.2013
 
 Änderung
 geändert
@@ -2497,6 +2529,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -2505,6 +2538,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -2548,9 +2583,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-geändert
-geändert
-eingefügt
 
 Fundstelle G
 G 2006 377
@@ -2564,6 +2596,7 @@ G 2020-031
 G 2005 127
 G 2022-072
 G 2021-039
+G 2024-006
 G 2017-053
 G 2021-039
 G 2021-039
@@ -2571,8 +2604,10 @@ G 2007 57
 G 2020-093
 G 2007 57
 G 2020-093
+G 2024-006
 G 2020-093
 G 2022-024
+G 2024-006
 G 2022-024
 G 2022-024
 G 2022-024
@@ -2615,15 +2650,15 @@ G 2018-054
 G 2018-054
 G 2018-054
 G 2018-054
-G 2019-003
-G 2008 225
-G 2013 57
 
 Nr. 52
 
 37
 
 Element
+§ 75 Abs. 3
+§ 76
+§ 77 Abs. 2
 § 77 Abs. 4
 § 77 Abs. 4
 § 77 Abs. 5
@@ -2652,6 +2687,9 @@ Anhang 1
 Anhang 1
 
 Beschlussdatum
+15.01.2019
+10.06.2008
+05.03.2013
 17.06.2005
 04.02.2020
 10.06.2008
@@ -2680,6 +2718,9 @@ Beschlussdatum
 30.06.2020
 
 Inkrafttreten
+01.08.2019
+01.08.2008
+01.04.2013
 01.08.2006
 01.07.2020
 01.08.2008
@@ -2708,6 +2749,9 @@ Inkrafttreten
 01.08.2021
 
 Änderung
+geändert
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2784,6 +2828,9 @@ Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2019-003
+G 2008 225
+G 2013 57
 G 2005 148
 G 2020-011
 G 2008 225
@@ -3543,6 +3590,9 @@ Inhalt geändert
 13.12.2022
 13.12.2022
 13.12.2022
+12.03.2024
+12.03.2024
+12.03.2024
 
 01.01.2021
 01.01.2022
@@ -3575,6 +3625,9 @@ Inhalt geändert
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 
 § 83a Abs. 2
 Anhang 2
@@ -3607,6 +3660,9 @@ Anhang 1
 § 53 Abs. 2bis
 § 53 Abs. 3
 § 53 Abs. 4
+§ 44 Abs. 1ter
+§ 45 Abs. 1
+§ 45b
 
 geändert
 Inhalt geändert
@@ -3636,6 +3692,9 @@ geändert
 Inhalt geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -3678,6 +3737,9 @@ G 2022-083
 G 2022-083
 G 2022-083
 G 2022-083
+G 2024-006
+G 2024-006
+G 2024-006
 
 Nr. 52-A1
 
