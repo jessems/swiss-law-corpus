@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.10"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213404/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11135"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la formation professionnelle (LFP)
 
 Etat au
-1er janvier 2022
+1er janvier 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -152,9 +152,8 @@ formation
 professionnelle
 initiale
 
-Art. 6 1La formation professionnelle initiale assure l'acquisition des savoir-faire,
-des compétences et des connaissances nécessaires à l'exercice d'une activité
-professionnelle.
+Art. 63) 1La formation professionnelle initiale assure l'acquisition des savoirfaire, des compétences et des connaissances nécessaires à l'exercice d'une
+activité professionnelle.
 2
 
 Elle permet notamment à la personne en formation:
@@ -166,7 +165,10 @@ vie;
 c) de développer la culture générale de base qui lui permettra d'accéder au
 monde du travail et de s'y maintenir ainsi que de s'intégrer dans la société;
 d) de favoriser un comportement responsable vis-à-vis d'elle-même, de son
-environnement professionnel et privé ainsi que de la société en général.
+environnement professionnel et privé ainsi que de la société en général;
+e) de développer un sens critique et de faire preuve d’autodétermination,
+notamment en étant sensibilisés et en accédant régulièrement aux activités
+culturelles au sens large.
 3
 
 L'achèvement de la formation professionnelle initiale donne accès à des
@@ -204,7 +206,13 @@ continue à des fins professionnelles suffisante et répondant aux besoins
 Il tient compte des mesures concernant le marché du travail prévues par les
 législations fédérale et cantonale relatives à l'assurance-chômage.
 b) en général
+3)
 
+Teneur selon L du 26 septembre 2023 (FO 2023 N° 42) avec effet au 1 er janvier 2024
+
+3
+
+414.10
 Art. 9 1La formation continue en général permet aux adultes d'acquérir,
 d'entretenir et de développer des connaissances et compétences en vue
 d'organiser en toute autonomie leur vie sociale et personnelle.
@@ -213,9 +221,6 @@ d'organiser en toute autonomie leur vie sociale et personnelle.
 Le canton peut encourager les formations et mesures qui ne pourraient pas être
 proposées sans son soutien et qui présentent un intérêt public particulier.
 
-3
-
-414.10
 TITRE III
 Voies de formation, certifications et validations
 CHAPITRE PREMIER
@@ -282,6 +287,9 @@ couvrant l'ensemble du champ professionnel considéré.
 La formation professionnelle initiale s'adresse aux personnes qui ont les
 capacités nécessaires pour effectuer une formation professionnelle initiale
 complète.
+4
+
+414.10
 3
 
 Elle est définie dans les ordonnances fédérales sur la formation professionnelle
@@ -289,14 +297,10 @@ et dure trois ou quatre ans. Elle peut être écourtée ou prolongée. Elle s'ef
 en entreprise ou en institution formatrice, dans un réseau d'entreprises ou
 d'institutions formatrices ou en école à plein temps. Elle est sanctionnée par un
 certificat fédéral de capacité.
-
-4
-
-414.10
 Formation
 modulaire
 
-Art. 13a3) La formation professionnelle initiale peut également être dispensée
+Art. 13a4) La formation professionnelle initiale peut également être dispensée
 sous forme de modules et s’adresser aux adultes.
 
 Maturité
@@ -341,7 +345,7 @@ du travail, l'opportunité de créer une nouvelle filière lorsque des besoins s
 manifestent dans un domaine professionnel spécifique, ou d'en supprimer
 lorsque leur utilité n'est plus démontrée.
 Formation
-Art. 164) 1La formation continue à des fins professionnelles permet à des
+Art. 165) 1La formation continue à des fins professionnelles permet à des
 continue à des fins adultes d’acquérir, de compléter, d’approfondir et d’actualiser des qualifications
 professionnelles
 
@@ -359,12 +363,8 @@ Elle s’acquiert en principe en intégrant une formation structurée non formel
 
 3
 
-CHAPITRE 2
-Certification et validation
-Principe général
-
-3)
 4)
+5)
 
 Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
 Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
@@ -372,6 +372,10 @@ Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
 5
 
 414.10
+CHAPITRE 2
+Certification et validation
+Principe général
+
 Art. 17 1Toute filière de formation fait l'objet d'une procédure de qualifications
 conduisant au titre correspondant. Les procédures sont organisées
 conformément aux ordonnances et à la réglementation fédérales y relatives.
@@ -439,14 +443,13 @@ dans le canton, sous réserve d'accords intercantonaux.
 
 Elles concluent par écrit un contrat de formation avec l'organe mandaté. Ce
 contrat est soumis au service compétent.
+6
+
+414.10
 3
 
 Au surplus, ces personnes sont soumises à la réglementation de
 l'établissement scolaire qu'elles fréquentent.
-
-6
-
-414.10
 Les personnes en
 formation
 professionnelle
@@ -483,7 +486,7 @@ initiale en
 établissement
 scolaire
 
-Art. 235) 1Les personnes effectuant en établissement scolaire à plein temps
+Art. 236) 1Les personnes effectuant en établissement scolaire à plein temps
 une formation initiale de trois ou quatre ans menant à un certificat fédéral de
 capacité sont les personnes qui suivent des formations en établissement
 scolaire définies aux articles 12 et 13. Elles sont en principe domiciliées dans le
@@ -522,8 +525,7 @@ prévoient.
 
 Ces personnes sont en outre soumises pour cette formation au règlement de
 l'établissement scolaire qu'elles fréquentent.
-
-5)
+6)
 
 Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
 
@@ -619,18 +621,17 @@ filière qu'elle fréquente sous réserve des dispenses accordées;
 b) engage sa responsabilité dans le déroulement de sa formation;
 c) s'implique activement pour atteindre les objectifs de formation.
 
+8
+
+414.10
 CHAPITRE 3
 Mesures d'accompagnement
 Encadrement
 spécialisé
 individuel
 
-8
-
 Art. 30 1Les personnes engagées dans des filières de formation
 professionnelle initiale de deux ans rencontrant des difficultés bénéficient d'un
-
-414.10
 encadrement tenant compte de leur situation si l'autorité désignée, après avoir
 entendu la personne concernée et les prestataires de la formation, le décide.
 2
@@ -694,6 +695,9 @@ professionnelle. La fréquentation de ces cours est limitée à une année.
 Le dispositif mis en place par le canton pour corriger ces déséquilibres a un
 caractère temporaire.
 
+9
+
+414.10
 TITRE V
 Les responsables de la formation professionnelle: attribution et
 qualifications
@@ -705,9 +709,6 @@ préparatoires
 Art. 35 1L'encadrement et l'enseignement dans le cadre des mesures
 préparatoires à la formation professionnelle initiale sont assurés soit par des
 formateur-trice-s, soit par des enseignant-e-s.
-9
-
-414.10
 2
 
 Le canton établit les exigences de formation spécifiques à ces formateur-trices et ces enseignant-e-s dans le respect des prescriptions fédérales.
@@ -785,8 +786,7 @@ formation
 2
 Le canton veille à ce que ces enseignant-e-s possèdent les titres requis et
 professionnelle
-remplissent
-les exigences de formation pédagogique. Il précise au besoin les
+remplissent les exigences de formation pédagogique. Il précise au besoin les
 initiale
 
 exigences de formation.
@@ -795,9 +795,13 @@ la culture générale
 et des branches
 générales
 
+10
+
 Art. 40 1L'enseignement de la culture générale et des branches générales est
 assuré par des enseignant-e-s au bénéfice d'un titre d'une haute école (haute
 école spécialisée ou université).
+
+414.10
 2
 
 Le canton veille à ce que ces enseignant-e-s possèdent les titres requis et
@@ -813,15 +817,12 @@ formation
 une ordonnance fédérale.
 professionnelle
 supérieure
-
-10
-
-414.10
 2
 
 Le canton veille à ce qu'ils-elles remplissent les exigences en matière de
 qualifications professionnelles et de formation pédagogique conformément à
 cette ordonnance. Il précise au besoin les exigences de formation.
+
 Enseignement
 Art. 42 1L'enseignement dans les filières de formation continue à des fins
 dans les filières de professionnelles est assuré par des formateur-trice-s ou des enseignant-e-s.
@@ -881,15 +882,15 @@ notamment au plan salarial.
 Le Conseil d'Etat détermine les conséquences mentionnées à l'alinéa 1 du
 présent article.
 
+11
+
+414.10
 TITRE VI
 Organisation
 CHAPITRE PREMIER
 Principes
 Organisation
 
-11
-
-414.10
 Art. 47 1Les autorités cantonales définies au titre VII de la présente loi sont
 responsables de la formation professionnelle et de la formation continue dans
 son ensemble.
@@ -914,7 +915,7 @@ professionnelle initiale, à la formation professionnelle supérieure et à la
 formation continue sur la base d'accords intercantonaux.
 Encouragement
 
-Art. 496) 1Les autorités cantonales encouragent les formations et mesures qui
+Art. 497) 1Les autorités cantonales encouragent les formations et mesures qui
 présentent un intérêt public particulier et qui ne pourraient pas, ou pas en
 quantité suffisante, être proposées sans son soutien.
 2
@@ -946,11 +947,11 @@ professionnelle et l'égalité des chances;
 c) l'information, la documentation, les statistiques ainsi que la coordination dans
 le domaine de la formation.
 
-6)
+7)
 
 12
 
-Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
+Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022
 
 414.10
 CHAPITRE 2
@@ -1200,7 +1201,7 @@ Direction des
 établissements
 scolaires
 
-Art. 61 1La direction des établissements scolaires de la formation
+Art. 618) 1La direction des établissements scolaires de la formation
 professionnelle est responsable de la gestion plus particulièrement sur les plans
 pédagogiques et administratifs de l'établissement scolaire ainsi que de son
 développement dans le cadre des dispositions légales et réglementaires, des
@@ -1215,6 +1216,10 @@ concernées.
 
 Elle collabore avec les différents partenaires de la formation professionnelle et
 prend en considération leurs besoins dans l'organisation des offres de formation.
+4
+
+La direction générale du CPNE met en place des commissions sur des
+thématiques particulières dans chaque pôle ou site.
 Conseil et
 commissions
 
@@ -1250,18 +1255,16 @@ contributions cantonales, lesquelles comprennent les contributions fédérales e
 autres montants perçus.
 Formation
 modulaire
-
-Art. 63a7) 1L’Etat prend en charge le coût de la formation modulaire qui mène
-à l’obtention d’un premier titre de formation professionnelle initiale, pour les
-formations des prestataires qu’il détermine, lorsque cette mesure apparaît
-
-7)
+8)
 
 16
 
-Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
+Teneur selon L du 26 septembre 2023 (FO 2023 N° 42) avec effet au 1 er janvier 2024
 
 414.10
+Art. 63a9) 1L’Etat prend en charge le coût de la formation modulaire qui mène
+à l’obtention d’un premier titre de formation professionnelle initiale, pour les
+formations des prestataires qu’il détermine, lorsque cette mesure apparaît
 proportionnée et de nature à maintenir ou insérer la personne bénéficiaire dans
 la vie professionnelle.
 L’Etat participe au coût de la formation modulaire pour les personnes déjà au
@@ -1310,7 +1313,7 @@ titre de formation
 professionnelle
 initiale
 
-Art. 64a 8)1L’Etat prend en charge le coût de la formation continue qui mène à
+Art. 64a 10)1L’Etat prend en charge le coût de la formation continue qui mène à
 l’obtention d’un premier titre de formation professionnelle initiale, y compris le
 financement des compétences de base, pour les formations des prestataires
 qu’il détermine, lorsque cette mesure apparaît proportionnée et de nature à
@@ -1339,17 +1342,20 @@ forme d'un forfait versé au canton.
 Le canton octroie en principe des enveloppes financières liées aux mandats de
 prestations attribués aux établissements reconnus de la formation
 professionnelle et de la formation continue.
-3
 
-Le Conseil d'Etat détermine les conditions d'octroi et modalités de financement.
-
-8)
+9)
+10)
 
 Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
+Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022
 
 17
 
 414.10
+3
+
+Le Conseil d'Etat détermine les conditions d'octroi et modalités de financement.
+
 Participation
 financière des
 personnes en
@@ -1359,7 +1365,7 @@ finances de
 cours et
 émoluments
 
-Art. 669) 1Les personnes en formation qui suivent une filière de mesures
+Art. 6611) 1Les personnes en formation qui suivent une filière de mesures
 préparatoires ne paient en principe pas d'écolage.
 2
 
@@ -1384,13 +1390,12 @@ moyens
 d'enseignement moyens d'enseignement qui leur sont nécessaires pour suivre les cours
 
 dispensés au sein de l'établissement scolaire qu'elles fréquentent.
-
 Procédures de
 reconnaissance et
 de validation des
 acquis
 
-Art. 6810) Les procédures de reconnaissance et de validation des acquis sont
+Art. 6812) Les procédures de reconnaissance et de validation des acquis sont
 en principe payantes, toutefois, un financement aux conditions de l’article 64a
 de la présente loi est possible.
 
@@ -1442,17 +1447,16 @@ intercantonaux.
 
 Lorsqu'une personne souhaite effectuer sa formation hors canton alors que,
 selon les dispositions en matière de formation professionnelle, elle devrait
-effectuer cette formation dans le canton, elle prend en charge financièrement,
-
-9)
-10)
+11)
+12)
 
 18
 
-Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
+Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022
 Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
 
 414.10
+effectuer cette formation dans le canton, elle prend en charge financièrement,
 sauf dérogation spéciale, le coût de sa formation tel qu'arrêté par la convention
 intercantonale correspondante.
 4
@@ -1474,7 +1478,7 @@ professionnels
 
 Art. 72 1Le fonds pour la formation et le perfectionnement professionnels est
 réglé par la loi sur le fonds pour la formation et le perfectionnement
-professionnels, du 17 août 199911), et la réglementation y relative.
+professionnels, du 17 août 199913), et la réglementation y relative.
 2
 
 Le versement à ce fonds libère les entreprises ou institutions des prestations
@@ -1485,17 +1489,17 @@ TITRE IX
 Dispositions transitoires et finales
 Voies de droit
 
-Art. 7312) 1Les décisions prises en application de la présente loi peuvent faire
+Art. 7314) 1Les décisions prises en application de la présente loi peuvent faire
 l'objet d'un recours au département puis auprès du Tribunal cantonal.
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197913),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197915),
 s'applique pour le surplus.
 Abrogation
 
 Art. 74 Sont abrogées:
-a) la loi sur la formation professionnelle, du 23 juin 198114);
-b) la loi sur la formation professionnelle élémentaire, du 24 mars 198215).
+a) la loi sur la formation professionnelle, du 23 juin 198116);
+b) la loi sur la formation professionnelle élémentaire, du 24 mars 198217).
 
 Modifications de la Art. 75 La loi sur le fonds pour la formation et le
 loi sur le fonds
@@ -1512,21 +1516,22 @@ Il est constitué un fonds pour l'encouragement de la formation et du
 perfectionnement professionnels en entreprise ou en institution, doté de la
 personnalité juridique.
 Art. 2, al. 1, let. c, e, f, et al. 3
-c) répartir la charge liée à la formation entre toutes les entreprises et
-institutions du canton;
-11)
+
+13)
 
 RSN 414.111
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°5)
 avec effet au 1er janvier 2011
-13) RSN 152.130
-14) RLN VIII 30
-15) RLN VIII 258
-12)
+15) RSN 152.130
+16) RLN VIII 30
+17) RLN VIII 258
+14)
 
 19
 
 414.10
+c) répartir la charge liée à la formation entre toutes les entreprises et
+institutions du canton;
 e) promouvoir et soutenir la formation en entreprise ou en institution;
 f) encourager les entreprises ou institutions qui forment des personnes
 en formation professionnelle initiale;
