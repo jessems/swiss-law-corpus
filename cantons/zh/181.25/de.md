@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.25"
 title: "Verordnung über die Entschädigungen an Mitglieder landeskirchlicher Behörden, Organe und Kommissionen"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/181.25-119.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/181.25-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22696"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,12 +26,13 @@ beschliesst:
 
 Die Entschädigungen für Sitzungen, Abordnungen, Beauftragungen und Reisekosten betragen, soweit diese Verordnung keine Abweichungen enthält[^1]:
 
-| a. Sitzungen: |  |
+| a.<sup>[^6]</sup> Sitzungen: |  |
 |---|---|
-| – für eine Ganztagessitzung | Fr. 240 |
-| – für eine Sitzung bis 6 Stunden | Fr. 200 |
-| – für eine Sitzung bis 4 Stunden / Halbtagessitzung | Fr. 150 |
-| – für eine Sitzung bis 2 Stunden b. spezielle Funktionen: | Fr. 100 |
+| – für eine Ganztagessitzung | Fr. 320 |
+| – für eine Sitzung bis 6 Stunden | Fr. 240 |
+| – für eine Sitzung bis 4 Stunden / Halbtagessitzung | Fr. 160 |
+| – für eine Sitzung bis 2 Stunden | Fr. 110 |
+| b. spezielle Funktionen: |  |
 
 - für die Protokollführung durch ein Kommissions- oder Behördenmitglied oder durch aussenstehende Personen, sofern sie nicht Angestellte der Gesamtkirchlichen Dienste der Landeskirche sind, pro Protokoll doppeltes Sitzungsgeld
 - für die Leitung der Sitzung einschliesslich Vorbereitungsarbeit (nicht bei Subkommissionen) pro Sitzung doppeltes Sitzungsgeld
@@ -51,57 +52,51 @@ Die Entschädigungen für Sitzungen, Abordnungen, Beauftragungen und Reisekosten
 
 <sup>2</sup> Abrechungen erfolgen mit Ausnahme der Fraktionsbeiträge halbjährlich. Letztere sind per Ende September zu überweisen.
 
+###### § 3a[^7] Synodemitglieder
+
+Die Mitglieder der Kirchensynode erhalten neben den Entschädigungen gemäss § 1 für ihre Arbeit sowie für Bürospesen eine jährliche Pauschale von Fr. 500.
+
 # 2. Kirchensynode und Fraktionen
 
-###### § 4 Präsidium
+###### § 4[^6] Präsidium
 
 Die Präsidentin oder der Präsident der Kirchensynode erhält neben den Entschädigungen gemäss § 1 als jährliche Pauschale:
 
-- für die Arbeit zwischen den Synodeversammlungen Fr. 7500
-- für Büro- und Telefonspesen Fr. 1200
+- für die Arbeit zwischen den Synodeversammlungen Fr. 10 000
+- zusätzlich für Bürospesen Fr. 2 000
 
-###### § 5 Vizepräsidium
+###### § 5[^6] Vizepräsidium
 
-Die Vizepräsidentinnen und Vizepräsidenten der Kirchensynode erhalten für die Arbeit zwischen den Synodeversammlungen sowie für Büro- und Telefonspesen neben den Entschädigungen gemäss § 1 lit. a und c eine jährliche Pauschale von Fr. 1200.
+Die Vizepräsidentinnen und Vizepräsidenten der Kirchensynode erhalten für die Arbeit zwischen den Synodeversammlungen sowie für Bürospesen neben den Entschädigungen gemäss § 1 lit. a und c eine jährliche Pauschale von Fr. 2500.
 
-###### § 6 Sekretariat
+###### § 6[^6] Sekretariat
 
 Die Sekretärinnen und Sekretäre der Kirchensynode erhalten neben den Entschädigungen gemäss § 1 lit. a und c:
 
 - a.
   - 1. Sekretärin oder 1. Sekretär:
-  - für eine ganztägige Synodeversammlung einschliesslich Beschlussprotokoll und Bereinigung des Synodeprotokolls Fr. 500
-  - für eine halbtägige Synodeversammlung einschliesslich Beschlussprotokoll und Bereinigung des Synodeprotokolls Fr. 400
+  - für eine ganztägige Synodeversammlung einschliesslich Beschlussprotokoll und Bereinigung des Synodeprotokolls Fr. 550
+  - für eine halbtägige Synodeversammlung einschliesslich Beschlussprotokoll und Bereinigung des Synodeprotokolls Fr. 440
 - b.
   - 2. Sekretärin oder 2. Sekretär:
-  - für das Büroprotokoll einschliesslich Vollzugskorrespondenz pro Sitzung Fr. 500
-  - für Arbeiten im Nachgang zu einer Synodeversammlung pro Sitzung (halb- oder ganztägig) Fr. 350
-  - für Abrechnungen halbjährlich Fr. 500
+  - für Arbeiten im Nachgang zu einer Synodeversammlung pro Sitzung (halb- oder ganztägig) Fr. 380
+  - für Abrechnungen halbjährlich Fr. 550
 
-###### § 7 Synodeprotokoll
+§§ 7 und 8.[^8]
 
-Die Protokollführerin oder der Protokollführer erhält neben den Entschädigungen gemäss § 1 lit. a und c:
+###### § 9[^6] Geschäftsprüfungs- und Finanzkommission
 
-- für das Protokoll einer Ganztagessitzung Fr. 3000
-- für das Protokoll einer Halbtagessitzung Fr. 2000
+<sup>1</sup> Die Präsidentinnen und Präsidenten sowie die Mitglieder der Geschäftsprüfungskommission und der Finanzkommission werden für die Erfüllung von Aufgaben ausserhalb von Sitzungen auf der Grundlage von § 1 lit. a und c entschädigt, sofern dafür ein Auftrag der Kommission oder des Präsidiums vorliegt.
 
-###### § 8 Freier Kredit
+<sup>2</sup> Die Präsidentinnen und Präsidenten der Geschäftsprüfungskommission und der Finanzkommission erhalten für die Erfüllung ihrer Aufgaben sowie für Bürospesen eine jährliche Pauschale von Fr. 1300.
 
-Dem Büro der Kirchensynode steht für besondere Auslagen ein freier Kredit von Fr. 3000 pro Jahr zur Verfügung.
+###### § 10[^6] Fraktionspräsidium
 
-###### § 9 Geschäftsprüfungs- und Rechnungsprüfungskommission
-
-<sup>1</sup> Die Präsidentinnen und Präsidenten sowie die Mitglieder der Geschäftsprüfungskommission und der Rechnungsprüfungskommission werden für die Erfüllung von Aufgaben ausserhalb von Sitzungen auf der Grundlage von § 1 lit. a und c entschädigt, sofern dafür ein Auftrag der Kommission oder des Präsidiums vorliegt.
-
-<sup>2</sup> Die Präsidentinnen und Präsidenten der Geschäftsprüfungskommission und der Rechnungsprüfungskommission erhalten für die Erfüllung ihrer Aufgaben sowie für Büro- und Telefonspesen eine jährliche Pauschale von Fr. 1200.
-
-###### § 10 Fraktionspräsidium
-
-Fraktionspräsidentinnen und Fraktionspräsidenten erhalten für ihre Arbeit sowie für Büro- und Telefonspesen eine jährliche Pauschale von Fr. 1200.
+Fraktionspräsidentinnen und Fraktionspräsidenten erhalten für ihre Arbeit sowie für Bürospesen eine jährliche Pauschale von Fr. 2500.
 
 ###### § 11 Fraktionsbeiträge
 
-<sup>1</sup> Die Fraktionen erhalten für jedes ihrer Mitglieder einen jährlichen Beitrag von Fr. 75.
+<sup>1</sup> Die Fraktionen erhalten für jedes ihrer Mitglieder einen jährlichen Beitrag von Fr. 100.[^6]
 
 <sup>2</sup> Stichtag für die dem Büro zu meldende Anzahl Mitglieder ist der 30. Juni.
 
@@ -111,19 +106,22 @@ Fraktionspräsidentinnen und Fraktionspräsidenten erhalten für ihre Arbeit sow
 
 Die Mitglieder der Landeskirchlichen Rekurskommission erhalten für die Behandlung von Rekursfällen neben den Entschädigungen gemäss § 1 lit. a und c:
 
-- Verfahrensleitung, Ausarbeitung von Referaten und Entscheiden sowie persönliche Vorbereitungszeit (Akten- und Rechtsstudium), einschliesslich Büro-infrastrukturkosten, pro Stunde Fr. 110
-- Erstellung des Sitzungsprotokolls Fr. 160
-- Ausfertigung des Rekursentscheids, pro Entscheid Fr. 160
+- Verfahrensleitung, Ausarbeitung von Referaten und Entscheiden sowie persönliche Vorbereitungszeit (Akten- und Rechtsstudium), einschliesslich Büro-
 
-###### § 12a[^6] Präsidium
+| infrastrukturkosten, pro Stunde | Fr. 110 |
+|---|---|
+| – Erstellung des Sitzungsprotokolls | Fr. 160 |
+| – Ausfertigung des Rekursentscheids, pro Entscheid | Fr. 160 |
+
+###### § 12a[^9] Präsidium
 
 Die Präsidentin oder der Präsident der Rekurskommission erhält neben den Entschädigungen gemäss §§ 1 lit. a und c, 12, 12 b und 12 c für die Erfüllung der mit dem Amt verbundenen Aufgaben eine jährliche Pauschale von Fr. 1000.
 
-###### § 12b[^7] Sekretariatsentschädigung
+###### § 12b[^10] Sekretariatsentschädigung
 
 Die Mitglieder der landeskirchlichen Rekurskommission erhalten neben den Entschädigungen gemäss §§ 1 und 12 eine Entschädigung von Fr. 50 pro Stunde für umfangreichere Sekretariatsarbeiten.
 
-###### § 12c[^7] Auslagenersatz
+###### § 12c[^10] Auslagenersatz
 
 Ausgewiesene Auslagen, namentlich für Büromaterialien, Porti und Telefonspesen, werden aufgrund jährlicher Abrechnungen vergütet.
 
@@ -137,7 +135,7 @@ Ausgewiesene Auslagen, namentlich für Büromaterialien, Porti und Telefonspesen
 
 <sup>3</sup> Der Kirchenrat kann für die Abgeltung von Spesen eine Pauschale festlegen.
 
-###### § 14[^6] Abgangsentschädigung – a. Anspruch
+###### § 14[^9] Abgangsentschädigung – a. Anspruch
 
 <sup>1</sup> Die Mitglieder des Kirchenrates haben bei Nichtwiederwahl für eine weitere Amtsdauer Anspruch auf eine Abgangsentschädigung, sofern sie bei der Beendigung des Amtes das Altersjahr, das den Anspruch auf eine Altersrente der Alters- und Hinterlassenenversicherung begründet, noch nicht vollendet haben.
 
@@ -148,13 +146,13 @@ Ausgewiesene Auslagen, namentlich für Büromaterialien, Porti und Telefonspesen
 - a. invaliditätshalber, altershalber oder bei vorzeitigem Altersrücktritt,
 - b. aufgrund einer schweren Amtspflichtverletzung oder einer rechtskräftigen Verurteilung wegen eines Verbrechens.
 
-###### § 15[^6] b. Bemessung
+###### § 15[^9] b. Bemessung
 
 <sup>1</sup> Die Abgangsentschädigung wird in Monatsbetreffnissen berechnet. Als Monatsbetreffnis gilt ein Zwölftel des Jahres-Bruttolohns im Zeitpunkt der Beendigung des Amtes zuzüglich der ständigen Zulagen. Eine später eintretende Teuerung wird nicht berücksichtigt.
 
 <sup>2</sup> Die Abgangsentschädigung beträgt sechs Monatsbetreffnisse.
 
-###### § 15a[^6] c. Kürzung
+###### § 15a[^9] c. Kürzung
 
 <sup>1</sup> Erzielt das berechtigte Mitglied des Kirchenrates während der Dauer des Anspruchs auf eine Abgangsentschädigung aus einer beruflichen oder amtlichen Tätigkeit ein Einkommen, wird die Abgangsentschädigung gekürzt, wenn diese Tätigkeit und das bisherige Pensum als Mitglied des Kirchenrates zusammen ein volles Pensum übersteigen. Die Abgangsentschädigung wird um so viel gekürzt, wie ein volles Pensum überschritten wird.
 
@@ -175,7 +173,7 @@ Die Mitglieder kirchenrätlicher Kommissionen erhalten die Entschädigungen gem�
 - Verfahrensleitung, persönliche Vorbereitungszeit sowie Ausarbeitung von Referaten und Entscheiden (Akten- und Rechtsstudium), pro Stunde Fr. 85
 - Ausfertigung des Entscheids, pro Entscheid Fr. 160
 
-<sup>3</sup> Jeder Bezirkskirchenpflege steht für das Präsidium und weitere Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt[^8]
+<sup>3</sup> Jeder Bezirkskirchenpflege steht für das Präsidium und weitere Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt[^11]
 
 - a. für Bezirkskirchenpflegen mit 5 Mitgliedern Fr. 7000,
 - b. für Bezirkskirchenpflegen mit 7 Mitgliedern Fr. 10 000,
@@ -207,7 +205,10 @@ Dieses Reglement tritt auf den 15. Juni 2007 in Kraft und ersetzt das Entschädi
 [^3]: LS 181.10.
 [^4]: LS 181.40.
 [^5]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
-[^6]: Eingefügt durch B vom 28. Juni 2022 (OS 77, 529; ABl 2022-09-23). In Kraft seit 1. Januar 2023.
-[^7]: Nummerierung gemäss B vom 28. Juni 2022 (OS 77, 529; ABl 2022-09-23). In Kraft seit 1. Januar 2023.
-[^8]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Januar 2012.
-[^9]: Obsolet.
+[^6]: Fassung gemäss B vom 11. Juli 2023 (OS 78, 386; ABl 2023-07-14). In Kraft seit 1. Januar 2024.
+[^7]: Eingefügt durch B vom 11. Juli 2023 (OS 78, 386; ABl 2023-07-14). In Kraft seit 1. Januar 2024.
+[^8]: Aufgehoben durch B vom 11. Juli 2023 (OS 78, 386; ABl 2023-07-14). In Kraft seit 1. Januar 2024.
+[^9]: Eingefügt durch B vom 28. Juni 2022 (OS 77, 529; ABl 2022-09-23). In Kraft seit 1. Januar 2023.
+[^10]: Nummerierung gemäss B vom 28. Juni 2022 (OS 77, 529; ABl 2022-09-23). In Kraft seit 1. Januar 2023.
+[^11]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Januar 2012.
+[^12]: Obsolet.
