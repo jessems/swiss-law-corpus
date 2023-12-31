@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.4"
 title: "Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219883/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13968"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ergänzende Verordnung über das Arbeitsverhältnis der
 Mittelschul-Lehrpersonen
-vom 15. Juni 2004 (Stand 1. August 2022)
+vom 15. Juni 2004 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -150,9 +150,13 @@ Art. 10*
 
 Funktionszulage
 
-Der Rektorin oder dem Rektor steht je vier Stellenprozente nach Art. 14d Abs. 2
-dieses Erlasses ein jährlicher Betrag von Fr. 538.– zur Gewährung von Funktionszulagen für Schulleitungsmitglieder mit Personalführungsaufgaben zur Verfügung.*
+Der Rektorin oder dem Rektor steht je vier Stellenprozente nach Art. 14d Abs. 1
+und 2 dieses Erlasses ein jährlicher Betrag von Fr. 559.25 zur Gewährung von
+Funktionszulagen für Schulleitungsmitglieder zur Verfügung.*
 1
+
+Beschlüsse der Regierung zur Änderung der Löhne nach Art. 37 des Personalgesetzes vom 25. Januar 20115 werden auf die Funktionszulage angewendet.*
+1bis
 
 Die Rektorin oder der Rektor bestimmt die Funktionszulage im Einzelfall nach
 Ermessen.
@@ -173,13 +177,13 @@ werden, wer gute oder besonders gute Leistungen erbringt. Der Erziehungsrat rege
 
 3
 
-Vorbehalten bleibt Art. 71 der Personalverordnung vom 13. Dezember 2011.5
+Vorbehalten bleibt Art. 71 der Personalverordnung vom 13. Dezember 2011.6
 
 Art. 12
 
 b) fehlende Voraussetzungen*
 
-Wer die Voraussetzungen von Art. 49 des Mittelschulgesetzes vom 12. Juni 19806
+Wer die Voraussetzungen von Art. 49 des Mittelschulgesetzes vom 12. Juni 19807
 nicht erfüllt, kann innerhalb einer Lohnklasse höchstens drei Mal befördert werden.
 1
 
@@ -191,19 +195,20 @@ Bei Erfüllung der Voraussetzungen erfolgt die Einreihung in den nächsthöheren
 Lohn der neuen Laufbahn.
 3
 
-Art. 12bis*
-
 5
 6
+7
 
-…
-
+sGS 143.1.
 sGS 143.11.
 sGS 215.1.
 
 3
 
 143.4
+Art. 12bis*
+
+…
 
 II. Jahresarbeitszeit und Lehrauftrag*
 Art. 13*
@@ -264,6 +269,9 @@ c)* …
 d) in Instrumentalunterricht: 3,36 Stellenprozenten.
 1
 
+4
+
+143.4
 Art. 14c*
 
 c) erweiterter Auftrag
@@ -273,25 +281,25 @@ Bei einem Beschäftigungsgrad von 100 Prozent beträgt der erweiterte Auftrag
 erweiterten Auftrags anteilmässig angepasst.
 1
 
-4
-
-143.4
 Art. 14d*
 
 d) besondere Aufträge
 
 Der Rektorin oder dem Rektor stehen für die Erteilung besonderer Aufträge an
 Lehrpersonen zur Verfügung:
-a) je Klasse: 4 Stellenprozente;
-b) je Schülerin und Schüler der obersten Klassen: 0,9 Stellenprozente.
+a)* je Schule: 80 Stellenprozente, der Kantonsschule am Burggraben St.Gallen 150
+Stellenprozente;
+abis)* je Klasse: 4 Stellenprozente;
+b)* je Schülerin und Schüler der obersten Klassen: 0,9 Stellenprozente;
 1
 
 Der Rektorin oder dem Rektor stehen für die Ausübung von Leitungsfunktionen
 durch Lehrpersonen zudem zur Verfügung:
-1. je Schule: 83 Stellenprozente;
+1.* je Schule: 83 Stellenprozente, der Kantonsschule am Burggraben St.Gallen 200
+Stellenprozente;
 2. je Abteilung: 9 Stellenprozente;
 3. je Klasse: 4 Stellenprozente;
-4. bei mehr als 50 Klassen zusätzlich je Schule: 117 Stellenprozente;
+4.* …
 5. je 10 Lehrpersonen: 1,7 Stellenprozente.
 2
 
@@ -299,8 +307,8 @@ Als Abteilungen gelten:
 1. Untergymnasium;
 2. Gymnasium;
 3. Fachmittelschule;
-4. Wirtschaftsmittelschule mit Schwerpunkt Sprachen;
-5.* Wirtschaftsmittelschule mit Schwerpunkt Informatik;
+4.* Wirtschaftsmittelschule;
+5.* …
 6.* Informatikmittelschule.
 3
 
@@ -321,21 +329,21 @@ Jahresdurchschnitt den vertraglich vereinbarten Beschäftigungsgrad um höchsten
 Art. 14b dieses Erlasses.*
 1
 
+5
+
+143.4
 Abweichungen vom Beschäftigungsgrad werden auf den Lehrauftrag des Folgejahres übertragen.*
 2
 
 Das Amt für Mittelschulen kann in besonderen Fällen:*
 a)* eine im Vergleich zu Abs. 1 dieser Bestimmung weitergehende Über- oder
 Unterschreitung des Beschäftigungsgrads bewilligen. Eine solche ist in der Regel innert zweier Jahre abzubauen;
-3
-
-5
-
-143.4
 b)* die Auszahlung einer Überschreitung des Beschäftigungsgrads bewilligen. Die
 Entschädigung ergibt sich aus dem Betrag des Jahreslohns einschliesslich
-13. Monatslohn, jedoch ohne Sozialzulagen7, geteilt durch die zur Auszahlung
+13. Monatslohn, jedoch ohne Sozialzulagen8, geteilt durch die zur Auszahlung
 bewilligten Stellenprozente.
+3
+
 Art. 16
 
 f) Unterrichtsausfall und Mehrleistungen*
@@ -371,19 +379,17 @@ Bei einem geringeren Beschäftigungsgrad wird die Altersentlastung anteilmässig
 gewährt.*
 3
 
-Rektorinnen und Rektoren beziehen keine Altersentlastung nach Abs. 1 dieser
-Bestimmung. Für sie gilt hingegen Art. 61 der Personalverordnung vom 13. Dezember 20118.*
-4
-
-7
 8
 
 6
 
 Art. 57 der Personalverordnung, sGS 143.11.
-sGS 143.11.
 
 143.4
+Rektorinnen und Rektoren beziehen keine Altersentlastung nach Abs. 1 dieser
+Bestimmung. Für sie gilt hingegen Art. 61 der Personalverordnung vom 13. Dezember 20119.*
+4
+
 Art. 18a*
 
 Besondere Ressourcen
@@ -414,11 +420,14 @@ a) dem Gehalt einer Lehrperson;
 b) der Funktionszulage.
 1
 
-Als jährliche Funktionszulage erhalten:9
-1. die Rektorin oder der Rektor der Kantonsschule am Burggraben St.Gallen:
-Fr. 33 385.–
-2. die Rektorinnen oder Rektoren der übrigen Kantonsschulen: Fr. 29 380.–
+Als jährliche Funktionszulage erhalten:*
+1.* die Rektorin oder der Rektor der Kantonsschule am Burggraben St.Gallen:
+Fr. 38 128.30;
+2.* die Rektorinnen oder Rektoren der übrigen Kantonsschulen: Fr. 33 554.10.
 2
+
+Beschlüsse der Regierung zur Änderung der Löhne nach Art. 37 des Personalgesetzes vom 25. Januar 201110 werden auf die Funktionszulage angewendet.*
+3
 
 Art. 21
 
@@ -431,24 +440,24 @@ im Umfang von rund 25 Prozent des Beschäftigungsgrads.*
 Die Wahlbehörde setzt die Unterrichtsverpflichtung im Einzelfall fest. Zusätzlicher Unterricht wird nicht entschädigt.*
 2
 
+9
+10
+
+sGS 143.11.
+sGS 143.1.
+
+7
+
+143.4
 Die Differenz zwischen dem Beschäftigungsgrad und den für die Unterrichtsverpflichtung eingesetzten Stellenprozenten wird auf die für die Ausübung von Schulleitungsfunktionen zur Verfügung stehende Summe der Stellenprozente nach
 Art. 14d Abs. 2 dieses Erlasses angerechnet.*
 3
 
 IV. Schlussbestimmungen
 Art. 22*
-9
-
-(4.)
 
 …
 
-Ausgeglichener Indexstand vom November 2002 mit 102,3 Punkten (Basis Mai 2000 = 100
-Indexpunkte).
-
-7
-
-143.4
 Art. 23*
 
 …
@@ -461,7 +470,9 @@ Art. 25
 
 Aufhebung bisherigen Rechts
 
-Die Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern und die Lehrer der staatlichen Mittelschulen vom 2. März 198210 wird aufgehoben.
+(4.)
+
+Die Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern und die Lehrer der staatlichen Mittelschulen vom 2. März 198211 wird aufgehoben.
 1
 
 Art. 26
@@ -469,7 +480,7 @@ Art. 26
 
 Dieser Erlass wird ab 1. August 2004 angewendet.
 
-10
+11
 
 8
 
@@ -492,6 +503,8 @@ Art. 5
 Art. 9
 Art. 10
 Art. 10, Abs. 1
+Art. 10, Abs. 1
+Art. 10, Abs. 1bis
 Art. 11
 Art. 12
 Art. 12bis
@@ -512,12 +525,10 @@ Art. 14b, Abs. 1, b)
 Art. 14b, Abs. 1, c)
 Art. 14c
 Art. 14d
-Art. 14d, Abs. 3, 5.
-Art. 14d, Abs. 3, 6.
-Art. 15
-Art. 15
-Art. 15, Abs. 1
-Art. 15, Abs. 2
+Art. 14d, Abs. 1, a)
+Art. 14d, Abs. 1, abis)
+Art. 14d, Abs. 1, b)
+Art. 14d, Abs. 2, 1.
 
 Änderungstyp
 Grunderlass
@@ -531,6 +542,8 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
 Artikeltitel geändert
 Artikeltitel geändert
 eingefügt
@@ -553,8 +566,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-Artikeltitel geändert
 geändert
 geändert
 
@@ -570,6 +581,8 @@ nGS-Fundstelle
 2015-046
 47–62
 2015-046
+2024-012
+2024-012
 47–32
 
 Erlassdatum
@@ -584,6 +597,8 @@ Erlassdatum
 24.03.2015
 27.03.2012
 24.03.2015
+09.04.2024
+09.04.2024
 13.12.2011
 
 Vollzugsbeginn
@@ -598,6 +613,8 @@ keine Angabe
 01.08.2015
 keine Angabe
 01.08.2015
+01.01.2024
+01.01.2024
 keine Angabe
 
 47–32
@@ -643,10 +660,10 @@ keine Angabe
 2022-040
 2015-046
 2015-046
-2017-024
-2017-024
-47–62
-2015-046
+2024-012
+2024-012
+2024-012
+2024-012
 
 24.03.2015
 24.03.2015
@@ -658,10 +675,10 @@ keine Angabe
 28.06.2022
 24.03.2015
 24.03.2015
-25.10.2016
-25.10.2016
-27.03.2012
-24.03.2015
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
 
 01.08.2015
 01.08.2015
@@ -673,24 +690,24 @@ keine Angabe
 01.08.2022
 01.08.2015
 01.08.2015
-01.08.2017
-01.08.2017
-keine Angabe
-01.08.2015
-
-2015-046
-2015-046
-
-24.03.2015
-24.03.2015
-
-01.08.2015
-01.08.2015
+01.08.2023
+01.08.2023
+01.01.2024
+01.01.2024
 
 9
 
 143.4
 Bestimmung
+Art. 14d, Abs. 2, 4.
+Art. 14d, Abs. 3, 4.
+Art. 14d, Abs. 3, 5.
+Art. 14d, Abs. 3, 5.
+Art. 14d, Abs. 3, 6.
+Art. 15
+Art. 15
+Art. 15, Abs. 1
+Art. 15, Abs. 2
 Art. 15, Abs. 3
 Art. 15, Abs. 3, a)
 Art. 15, Abs. 3, b)
@@ -715,16 +732,26 @@ Art. 18a, Abs. 1, b)
 Art. 19
 Art. 19, Abs. 1
 Art. 20
+Art. 20, Abs. 2
+Art. 20, Abs. 2, 1.
+Art. 20, Abs. 2, 2.
+Art. 20, Abs. 3
 Art. 21, Abs. 1
 Art. 21, Abs. 2
 Art. 21, Abs. 3
-Art. 22
-Art. 23
-Art. 24
-Art. 24
-Anhang 1
+
+10
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -752,25 +779,54 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-Artikeltitel geändert
-aufgehoben
-Inhalt geändert
+eingefügt
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
-2015-046
-2015-046
-2015-046
+2024-012
+2024-012
+2017-024
+2024-012
+2017-024
+47–62
 2015-046
 
 Erlassdatum
+09.04.2024
+09.04.2024
+25.10.2016
+09.04.2024
+25.10.2016
+27.03.2012
+24.03.2015
+
+Vollzugsbeginn
+01.01.2024
+01.01.2024
+01.08.2017
+01.01.2024
+01.08.2017
+keine Angabe
+01.08.2015
+
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+
+24.03.2015
+24.03.2015
 24.03.2015
 24.03.2015
 24.03.2015
 24.03.2015
 
-Vollzugsbeginn
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -841,27 +897,61 @@ keine Angabe
 
 2015-046
 47–62
+2024-012
+2024-012
+2024-012
+2024-012
 2015-046
 2015-046
 2015-046
+
+24.03.2015
+27.03.2012
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+keine Angabe
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.08.2015
+01.08.2015
+01.08.2015
+
+143.4
+Bestimmung
+Art. 22
+Art. 23
+Art. 24
+
+Änderungstyp
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+aufgehoben
+Inhalt geändert
+
+Art. 24
+Anhang 1
+
+nGS-Fundstelle
 2015-046
 2015-046
 47–32
 
-24.03.2015
-27.03.2012
-24.03.2015
-24.03.2015
-24.03.2015
+Erlassdatum
 24.03.2015
 24.03.2015
 13.12.2011
 
-01.08.2015
-keine Angabe
-01.08.2015
-01.08.2015
-01.08.2015
+Vollzugsbeginn
 01.08.2015
 01.08.2015
 keine Angabe
@@ -883,22 +973,12 @@ Erlass
 13.12.2011
 keine Angabe
 Art. 11
-
-10
-
-Änderungstyp
-Grunderlass
-Artikeltitel geändert
-
-nGS-Fundstelle
-39–66
-47–32
-
-143.4
-Erlassdatum Vollzugsbeginn Bestimmung
 13.12.2011
+
 keine Angabe
+
 Art. 12
+
 13.12.2011
 13.12.2011
 13.12.2011
@@ -980,19 +1060,7 @@ Art. 14
 24.03.2015
 24.03.2015
 24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
 
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1000,35 +1068,10 @@ Art. 14
 Art. 14, Abs. 1
 Art. 14, Abs. 2
 Art. 14, Abs. 3
-Art. 14, Abs. 4
-Art. 14a
-Art. 14b
-Art. 14c
-Art. 14d
-Art. 15
-
-24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
-24.03.2015
-
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Art. 15, Abs. 1
-Art. 15, Abs. 2
-Art. 15, Abs. 3
-Art. 15, Abs. 3, a)
-Art. 15, Abs. 3, b)
-Art. 16
 
 Änderungstyp
+Grunderlass
+Artikeltitel geändert
 Artikeltitel geändert
 eingefügt
 geändert
@@ -1057,20 +1100,10 @@ Artikeltitel geändert
 aufgehoben
 aufgehoben
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
 
 nGS-Fundstelle
+39–66
+47–32
 47–32
 47–32
 47–32
@@ -1099,18 +1132,6 @@ nGS-Fundstelle
 2015-046
 2015-046
 2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
-2015-046
 
 11
 
@@ -1119,13 +1140,55 @@ Erlassdatum
 24.03.2015
 24.03.2015
 24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
 
 Vollzugsbeginn
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Bestimmung
+Art. 14, Abs. 4
+Art. 14a
+Art. 14b
+Art. 14c
+Art. 14d
+Art. 15
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 15, Abs. 1
+Art. 15, Abs. 2
+Art. 15, Abs. 3
+Art. 15, Abs. 3, a)
+Art. 15, Abs. 3, b)
+Art. 16
+
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+
 Art. 16, Abs. 2
 Art. 17
 Art. 18
@@ -1182,6 +1245,7 @@ Art. 19
 25.10.2016
 28.06.2022
 28.06.2022
+09.04.2024
 
 01.08.2015
 01.08.2015
@@ -1196,6 +1260,7 @@ Art. 19
 01.08.2017
 01.08.2022
 01.08.2022
+01.01.2024
 
 Art. 19, Abs. 1
 Art. 21, Abs. 1
@@ -1210,10 +1275,23 @@ Art. 14d, Abs. 3, 5.
 Art. 14d, Abs. 3, 6.
 Art. 14b, Abs. 1, b)
 Art. 14b, Abs. 1, c)
+Art. 10, Abs. 1
 
 12
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
 eingefügt
 aufgehoben
 Artikeltitel geändert
@@ -1241,8 +1319,21 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
 
 nGS-Fundstelle
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 2015-046
 2015-046
 2015-046
@@ -1270,6 +1361,80 @@ nGS-Fundstelle
 2017-024
 2022-040
 2022-040
+2024-012
+
+143.4
+Erlassdatum
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+09.04.2024
+
+Vollzugsbeginn
+01.01.2024
+01.08.2023
+01.08.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Bestimmung
+Art. 10, Abs. 1bis
+Art. 14d, Abs. 1, a)
+Art. 14d, Abs. 1, abis)
+Art. 14d, Abs. 1, b)
+Art. 14d, Abs. 2, 1.
+Art. 14d, Abs. 2, 4.
+Art. 14d, Abs. 3, 4.
+Art. 14d, Abs. 3, 5.
+Art. 20, Abs. 2
+Art. 20, Abs. 2, 1.
+Art. 20, Abs. 2, 2.
+Art. 20, Abs. 3
+
+Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+2024-012
+
+13
 
 143.4
 Anhang 1
