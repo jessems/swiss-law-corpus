@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.60"
 title: "Reglement der Römisch-katholischen Körperschaft des Kantons Zürich über die Kirchgemeinden (KGR)"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/182.60-099.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/182.60-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24065"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,27 +50,30 @@ Die Kirchgemeinden regeln ihre Angelegenheiten im Rahmen des übergeordneten Rec
 
 <sup>2</sup> Soweit die Kirchgemeinden keine eigenen Regelungen erlassen müssen, können sie beschliessen, das Kirchgemeindereglement direkt anzuwenden.
 
-###### § 5 Kirchgemeindeorgane
+###### § 5[^3] Kirchgemeindeorgane
 
-Die Organe der Kirchgemeinde sind:
+<sup>1</sup> Die Organe der Kirchgemeinde sind:
 
-- a. die Gesamtheit ihrer Stimmberechtigten und die Kirchgemeindeversammlung als Legislative,
-- b. die Kirchenpflege als Exekutive,
-- c. die Rechnungsprüfungskommission.
+- a. die Gesamtheit ihrer Stimmberechtigten,
+- b. die Kirchgemeindeversammlung oder an deren Stelle das Kirchgemeindeparlament,
+- c. die Kirchenpflege,
+- d. die Rechnungsprüfungskommission.
+
+<sup>2</sup> Bei Bestehen eines Kirchgemeindeparlaments ist zusätzlich zur Rechnungsprüfungskommission eine Geschäftsprüfungskommission zu bestellen.
 
 ###### § 6 Protokoll
 
-<sup>1</sup> In Kirchgemeindeversammlungen und in Sitzungen der Behörden wird Protokoll geführt.
+<sup>1</sup> In Kirchgemeindeversammlungen sowie in Sitzungen der Kirchgemeindeparlamente und der Behörden wird Protokoll geführt.[^3]
 
 <sup>2</sup> Das Protokoll der Kirchgemeindeversammlung ist innert zehn Tagen zu erstellen. Es enthält mindestens die Beschlüsse, die Wahlergebnisse und allfällige Beanstandungen zum Verfahren.
 
 <sup>3</sup> Die Präsidentin oder der Präsident prüft innert zehn Tagen nach Vorlage das Kirchgemeindeversammlungsprotokoll auf seine Richtigkeit und bezeugt diese durch Unterschrift. Das Protokoll ist ausserdem durch die Protokollführerin oder den Protokollführer zu unterzeichnen.
 
-<sup>4</sup> Die Protokollierung von Sitzungen der Behörden richtet sich nach der Geschäftsordnung der Behörde.
+<sup>4</sup> Die Protokollierung von Sitzungen der Kirchgemeindeparlamente und der Behörden richtet sich nach deren Geschäftsordnung.[^3]
 
 ###### § 7 Publikation
 
-<sup>1</sup> Beschlüsse der Kirchgemeindeversammlung sowie allgemein verbindliche Beschlüsse der Behörden werden unter Bekanntgabe der Rekursfrist veröffentlicht. Die Veröffentlichung kann sich auf die Bezeichnung des Beschlusses und die Fristansetzung beschränken, mit dem Hinweis, dass der Beschluss im Sekretariat der Kirchgemeinde aufliegt oder elektronisch eingesehen werden kann.
+<sup>1</sup> Beschlüsse der Kirchgemeindeversammlung und des Kirchgemeindeparlaments sowie allgemeinverbindliche Beschlüsse der Behörden werden unter Bekanntgabe der Rekursfrist veröffentlicht. Die Veröffentlichung kann sich auf die Bezeichnung des Beschlusses und die Fristansetzung beschränken, mit dem Hinweis, dass der Beschluss im Sekretariat der Kirchgemeinde aufliegt oder elektronisch eingesehen werden kann.[^3]
 
 <sup>2</sup> Die Kirchgemeindeordnung bezeichnet das Publikationsorgan oder regelt die Zuständigkeit für dessen Bezeichnung.
 
@@ -80,9 +83,13 @@ Die Organe der Kirchgemeinde sind:
 
 Die Information und der Datenschutz richten sich nach den kirchlichen Vorschriften sowie nach der staatlichen Informations- und Datenschutzgesetzgebung.
 
-###### § 9 Schweigepflicht
+###### § 9[^3] Amtsgeheimnis und Entbindung
 
-Behördenmitglieder, Kirchgemeindeangestellte sowie Dritte, die kirchliche Aufgaben erfüllen oder für die Kirche tätig sind, sind über Angelegenheiten, die sie in ihrer amtlichen oder dienstlichen Stellung wahrgenommen haben, zur Verschwiegenheit verpflichtet.
+<sup>1</sup> Mitglieder von Behörden, Organen, Kommissionen und Arbeitsgruppen sind über Angelegenheiten, die sie in ihrer amtlichen oder dienstlichen Stellung wahrgenommen haben, zur Verschwiegenheit verpflichtet, wenn an der Geheimhaltung ein überwiegendes kirchliches, öffentliches oder privates Interesse gemäss dem Gesetz über die Information und den Datenschutz[^4] besteht oder wenn eine besondere Vorschrift dies vorsieht.
+
+<sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Amts- und Dienstverhältnisses bestehen.
+
+<sup>3</sup> Die Aufsichtskommission über Kirchgemeinden und Zweckverbände ist für Personen gemäss Abs. 1 für die Entbindung vom Amtsgeheimnis zuständig.
 
 # 2. Teil: Organisation
 
@@ -104,27 +111,62 @@ Behördenmitglieder, Kirchgemeindeangestellte sowie Dritte, die kirchliche Aufga
 
 ### B. Urnenabstimmungen und -wahlen
 
-###### § 11 Obligatorische Urnenabstimmung
+###### § 11[^3] Obligatorische Urnenabstimmung
 
-Die Kirchgemeindeordnung bezeichnet die Gegenstände, über welche die Stimmberechtigten zwingend an der Urne zu entscheiden haben.
+<sup>1</sup> Die Kirchgemeindeordnung bezeichnet die Gegenstände, über welche die Stimmberechtigten zwingend an der Urne zu entscheiden haben.
+
+<sup>2</sup> In Kirchgemeinden mit Kirchgemeindeparlament beschliessen die Stimmberechtigten an der Urne über die in der Kirchgemeindeordnung bezeichneten Gegenstände. Der Urnenabstimmung (obligatorisches Referendum) unterliegen zwingend:
+
+- a. Gesamtrevisionen der Kirchgemeindeordnung,
+- b. Teilrevisionen der Kirchgemeindeordnung, die das Stimm- und Wahlrecht oder weitere Befugnisse der Stimmberechtigten betreffen.
+
+###### § 11a[^5] Fakultative Urnenabstimmung
+
+<sup>1</sup> In Kirchgemeinden mit Kirchgemeindeparlament können eine fakultative Urnenabstimmung verlangen:
+
+- a. ein Drittel der Mitglieder des Kirchgemeindeparlaments innert 14 Tagen nach der Beschlussfassung (Parlamentsreferendum),
+- b. eine durch die Kirchgemeindeordnung bestimmte Zahl von Stimmberechtigten innert 60 Tagen nach der amtlichen Veröffentlichung des Parlamentsbeschlusses (Volksreferendum). Die erforderliche Unterschriftenzahl darf 3% der Stimmberechtigten nicht übersteigen und zudem nicht grösser sein als 3000.
+
+<sup>2</sup> Keine fakultative Urnenabstimmung findet statt über:
+
+- a. Gegenstände gemäss § 12 Abs. 2,
+- b. Wahlen im Kirchgemeindeparlament,
+- c. die Genehmigung des Geschäftsberichts,
+- d. ablehnende Beschlüsse des Kirchgemeindeparlaments, ausgenommen abgelehnte Volksinitiativen,
+- e. Verfahrensentscheide bei der Behandlung parlamentarischer Vorstösse.
 
 ###### § 12 Nachträgliche Urnenabstimmung
 
 <sup>1</sup> In der Kirchgemeindeversammlung kann ein Drittel der anwesenden Stimmberechtigten verlangen, dass über einen Beschluss nachträglich an der Urne abgestimmt wird.
 
-<sup>2</sup> Ausgenommen sind die Festsetzung des Budgets und des Steuerfusses sowie die Abnahme der Jahresrechnung und der Bauabrechnungen aus Spezialbeschlüssen (§ 22 Abs. 1 lit. b und c).
+<sup>2</sup> Ausgenommen sind:[^3]
 
-###### § 13 Urnenwahl
+- a. die Festsetzung des Budgets und des Steuerfusses (§ 22 Abs. 1 lit. b),
+- b. die Abnahme der Jahresrechnung (§ 22 Abs. 1 lit. c),
+- c. die Abnahme der Bauabrechnungen aus Spezialbeschlüssen (§ 22 Abs. 1 lit. c),
+- d. Wahlen in der Kirchgemeindeversammlung,
+- e. Verfahrensentscheide bei der Behandlung von Initiativen.
 
-An der Urne erfolgen
+###### § 13[^3] Urnenwahl
 
-- a. die Wahl der Mitglieder der Synode, sofern die Voraussetzungen für eine stille Wahl nicht erfüllt sind. Die Wahl findet zwischen Januar und April desjenigen Jahres statt, in dem der Kantonsrat gewählt wird.
-- b. die Bestätigungswahl der Pfarrer gemäss §§ 113–118 des Gesetzes über die politischen Rechte[^3], sofern die Voraussetzungen für eine stille Wahl nicht erfüllt sind.
+<sup>1</sup> An der Urne erfolgen:
+
+- a. die Wahl der Mitglieder der Synode, sofern die Kirchgemeindeordnung nicht eine abweichende Regelung gemäss Art. 21 Abs. 1 der Kirchenordnung (KO)[^6] trifft. Die Wahl findet zwischen November des Vorjahres und Mai desjenigen Jahres statt, in dem der Kantonsrat gewählt wird.
+- b. die Bestätigungswahl der Pfarrer gemäss dem Reglement über die Wahl der Pfarrer und Pfarreibeauftragten[^7], sofern die Voraussetzungen für eine stille Wahl nicht erfüllt sind und die Kirchgemeindeordnung nicht eine abweichende Regelung trifft.
 - c. weitere in der Kirchgemeindeordnung bezeichnete Wahlen.
+
+<sup>2</sup> In Kirchgemeinden mit Kirchgemeindeparlament erfolgen an der Urne zudem:
+
+- a. die Wahl der Mitglieder des Kirchgemeindeparlaments,
+- b. die Wahl der Mitglieder der Kirchenpflege und deren Präsidentin oder Präsidenten,
+- c. die Wahl der Pfarrer,
+- d. die Wahl der Pfarreibeauftragten.
+
+<sup>3</sup> Die Kirchgemeindeordnung kann die Wahl der Mitglieder der Kirchenpflege und deren Präsidentin oder Präsidenten durch das Kirchgemeindeparlament vorsehen.
 
 ###### § 14 Wahlverfahren
 
-Für das Wahlverfahren gelten die Bestimmungen der Kirchenordnung sowie subsidiär das Gesetz über die politischen Rechte.[^3]
+Für das Wahlverfahren gelten die Bestimmungen der Kirchenordnung sowie subsidiär das Gesetz über die politischen Rechte.[^8]
 
 ###### § 15 Wahlleitende Behörde
 
@@ -132,15 +174,17 @@ Die Aufgaben des Wahlbüros sowie der Wahlleitung werden von der politischen Gem
 
 ### C. Initiativen
 
-###### § 16 Gegenstand
+###### § 16[^3] Gegenstand
 
 <sup>1</sup> Initiativen können von mindestens 15 Stimmberechtigten oder von der in der Kirchgemeindeordnung bezeichneten Zahl von Stimmberechtigten über Gegenstände eingereicht werden, die der Abstimmung in der Kirchgemeindeversammlung oder an der Urne unterstehen.
 
-<sup>2</sup> Die Kirchgemeindeordnung kann Einzelinitiativen zulassen.
+<sup>2</sup> In Kirchgemeinden mit Kirchgemeindeparlament können Initiativen von der in der Kirchgemeindeordnung bezeichneten Zahl von Stimmberechtigten über Gegenstände eingereicht werden, die dem obligatorischen oder dem fakultativen Referendum unterstehen.
 
-<sup>3</sup> Die erforderliche Unterschriftenzahl darf 5% der Stimmberechtigten nicht übersteigen.
+<sup>3</sup> Die Kirchgemeindeordnung kann Einzelinitiativen zulassen.
 
-<sup>4</sup> Initiativen werden der Kirchenpflege eingereicht.
+<sup>4</sup> Die erforderliche Unterschriftenzahl darf 5% der Stimmberechtigten nicht übersteigen und nicht grösser als 3000 sein.
+
+<sup>5</sup> Initiativen werden der Kirchenpflege eingereicht.
 
 ###### § 17 Form
 
@@ -156,9 +200,9 @@ Die Aufgaben des Wahlbüros sowie der Wahlleitung werden von der politischen Gem
 
 Die Kirchenpflege beschliesst innert dreier Monate nach Einreichung der Initiative über ihre Gültigkeit.
 
-###### § 19 Beschlussfassung in der Kirchgemeindeversammlung
+###### § 19 Beschlussfassung – a. in der Kirchgemeindeversammlung
 
-<sup>1</sup> Betrifft die Initiative einen Gegenstand, welcher der Abstimmung in der Kirchgemeindeversammlung untersteht, unterbreitet ihr die Kirchenpflege die Initiative innert zwölf Monaten nach ihrer Einreichung zur Beschlussfassung.
+<sup>1</sup> Betrifft die Initiative nach § 16 Abs. 1 einen Gegenstand, welcher der Abstimmung in der Kirchgemeindeversammlung untersteht, unterbreitet ihr die Kirchenpflege die Initiative innert zwölf Monaten nach ihrer Einreichung zur Beschlussfassung.[^3]
 
 <sup>2</sup> Die Kirchenpflege stellt Antrag, ob der Initiative zugestimmt oder ob sie abgelehnt werden soll. Sie kann den Stimmberechtigten einen Gegenvorschlag zur Initiative unterbreiten.
 
@@ -166,13 +210,23 @@ Die Kirchenpflege beschliesst innert dreier Monate nach Einreichung der Initiati
 
 <sup>4</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Initiative bis zur Beschlussfassung in der Kirchgemeindeversammlung zurückziehen.
 
-###### § 20 Beschlussfassung an der Urne
+###### § 20 b. an der Urne
 
-<sup>1</sup> Betrifft die Initiative einen Gegenstand, welcher der Urnenabstimmung untersteht, ordnet die Kirchenpflege innert zwölf Monaten nach ihrer Einreichung die Urnenabstimmung an.
+<sup>1</sup> Betrifft die Initiative nach § 16 Abs. 1 einen Gegenstand, welcher der Urnenabstimmung untersteht, ordnet die Kirchenpflege innert zwölf Monaten nach ihrer Einreichung die Urnenabstimmung an.[^3]
 
 <sup>2</sup> Die Kirchenpflege stellt Antrag, ob der Initiative zugestimmt oder ob sie abgelehnt werden soll. Sie kann den Stimmberechtigten einen Gegenvorschlag zur Initiative unterbreiten.
 
 <sup>3</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Initiative bis zur Anordnung der Urnenabstimmung zurückziehen.
+
+###### § 20a[^5] Behandlung durch das Kirchgemeindeparlament
+
+<sup>1</sup> Hält die Kirchenpflege die Initiative für gültig, erstattet sie dem Kirchgemeindeparlament innert neun Monaten nach ihrer Einreichung Bericht und stellt Antrag über deren Gültigkeit und Inhalt, andernfalls stellt sie Antrag auf Ungültigerklärung. Sie kann einen Gegenvorschlag zur Initiative unterbreiten.
+
+<sup>2</sup> Stimmt das Kirchgemeindeparlament der Initiative ohne Gegenvorschlag zu, gilt das Initiativbegehren als sein eigener Beschluss, der dem Referendum untersteht.
+
+<sup>3</sup> Stimmt das Kirchgemeindeparlament der Initiative zu und beschliesst es einen Gegenvorschlag, findet eine Urnenabstimmung über die beiden Vorlagen statt. Das Kirchgemeindeparlament weist darauf hin, dass es den Gegenvorschlag der Initiative vorzieht.
+
+<sup>4</sup> Lehnt das Kirchgemeindeparlament die Initiative mit oder ohne Gegenvorschlag ab, findet eine Urnenabstimmung statt.
 
 ## 2. Abschnitt: Kirchgemeindeversammlung
 
@@ -200,7 +254,10 @@ Die Kirchgemeindeversammlung ist die Versammlung der Stimmberechtigten.
 - a. Neuwahl der Pfarrer,
 - b. Wahl der Pfarreibeauftragten,
 - c. Wahl der Mitglieder der Kirchenpflege und deren Präsidentin oder Präsidenten, soweit die Kirchgemeindeordnung keine Urnenwahl vorsieht,
-- d. Wahl der Mitglieder der Rechnungsprüfungskommission und deren Präsidentin oder Präsidenten, soweit die Kirchgemeindeordnung keine Urnenwahl vorsieht.
+- d. Wahl der Mitglieder der Rechnungsprüfungskommission und deren Präsidentin oder Präsidenten, soweit die Kirchgemeindeordnung keine Urnenwahl vorsieht,
+- e. [^5] Wahl der Mitglieder der Synode, sofern dies in der Kirchgemeindeordnung vorgesehen ist.
+
+<sup>3</sup> Die Kirchgemeindeversammlung ist für die Bestätigungswahl der Pfarrer zuständig, sofern dies in der Kirchgemeindeordnung vorgesehen ist.[^5]
 
 ###### § 23 Anfragerecht
 
@@ -318,7 +375,7 @@ Die Kirchenpflege ist berechtigt, einen von der Kirchgemeindeversammlung zurück
 
 ###### § 38 Wahlverfahren
 
-<sup>1</sup> Für das Wahlverfahren gelten unter Vorbehalt abweichender Bestimmungen für die Neuwahl der Pfarrer[^4] und die Wahl der Pfarreibeauftragten folgende Vorschriften:
+<sup>1</sup> Für das Wahlverfahren gelten unter Vorbehalt des Reglements über die Wahl der Pfarrer und Pfarreibeauftragten folgende Vorschriften[^3]:
 
 - a. Zur Wahl stehen die von den Stimmberechtigten vorgeschlagenen wählbaren Personen. Wahlvorschläge können vor oder während der Versammlung gemacht werden.
 - b. Die Wahl erfolgt wie folgt:
@@ -332,6 +389,12 @@ Die Kirchenpflege ist berechtigt, einen von der Kirchgemeindeversammlung zurück
 
 <sup>3</sup> Die Wahlen finden in der Regel in der ersten Hälfte desselben Jahres statt wie die Wahlen der politischen Gemeinde.
 
+###### § 38a[^5] Wahl der Mitglieder der Synode
+
+<sup>1</sup> Werden die Mitglieder der Synode durch die Kirchgemeindeversammlung gewählt, richtet sich das Wahlverfahren nach § 38 Abs. 1. Die Wahl findet zwischen November des Vorjahres und Mai desjenigen Jahres statt, in dem der Kantonsrat gewählt wird.
+
+<sup>2</sup> Findet ein zweiter Wahlgang statt, ist gewählt, wer mehr Stimmen erhalten hat. § 38 Abs. 1 lit. b Ziff. 3 findet keine Anwendung.
+
 ###### § 39 Geheime Wahl
 
 <sup>1</sup> Die Kirchgemeindeordnung kann für einzelne Wahlgeschäfte die geheime Wahl vorsehen. Eine geheime Wahl erfolgt stets, wenn ein Viertel der anwesenden Stimmberechtigten eine solche verlangt.
@@ -342,21 +405,107 @@ Die Kirchenpflege ist berechtigt, einen von der Kirchgemeindeversammlung zurück
 
 <sup>4</sup> Im Übrigen richtet sich die Wahl nach § 38.
 
-## 3. Abschnitt: Behörden
+## 3. Abschnitt: Kirchgemeindeparlament[^5]
+
+###### § 39a[^5] Bestand
+
+<sup>1</sup> Die Kirchgemeinden können anstelle der Kirchgemeindeversammlung ein Kirchgemeindeparlament einführen.
+
+<sup>2</sup> Die Kirchgemeindeordnung legt die Zahl der Mitglieder fest.
+
+###### § 39b[^5] Öffentlichkeit der Verhandlungen
+
+<sup>1</sup> Die Verhandlungen des Kirchgemeindeparlaments sind öffentlich.
+
+<sup>2</sup> Das Kirchgemeindeparlament schliesst die Öffentlichkeit von der Behandlung einzelner Geschäfte aus, wenn überwiegende kirchliche, öffentliche oder private Interessen gemäss dem Gesetz über die Information und den Datenschutz[^4] dies erfordern.
+
+###### § 39c[^5] Wahl – a. Wahlverfahren, Wählbarkeits-voraussetzung und Beendigung der Amtsdauer
+
+<sup>1</sup> Die Stimmberechtigten wählen die Mitglieder des Kirchgemeindeparlaments im Verfahren für Mehrheitswahlen an der Urne gemäss dem Gesetz über die politischen Rechte[^8].
+
+<sup>2</sup> Als Mitglied ist wählbar, wer zum Zeitpunkt der Wahl stimm- und wahlberechtigt gemäss § 10 Abs. 2 ist. Es besteht kein Amtszwang.
+
+<sup>3</sup> Die Amtsdauer endet mit dem Wegzug aus der Kirchgemeinde.
+
+<sup>4</sup> Bei Erneuerungswahlen ist die stille Wahl ausgeschlossen. Ersatzwahlen erfolgen in stiller Wahl, sofern die Voraussetzungen gemäss dem Gesetz über die politischen Rechte erfüllt sind.
+
+<sup>5</sup> Die Kirchgemeinde kann durch die Kirchgemeindeordnung in mehrere Wahlkreise aufgeteilt werden.
+
+###### § 39d[^5] b. Wahlvorschläge
+
+<sup>1</sup> Erneuerungswahlen und, soweit die Voraussetzungen für die stille Wahl nicht erfüllt sind, Ersatzwahlen erfolgen mit gedruckten Wahlvorschlägen.
+
+<sup>2</sup> Zur Wahl vorgeschlagene Personen erklären auf dem Wahlvorschlag unterschriftlich, ob sie in der betreffenden Kirchgemeinde als Angestellte oder Angestellter im Dienste dieser Kirchgemeinde stehen.
+
+###### § 39e[^5] c. Wahl von Angestellten
+
+<sup>1</sup> Höchstens ein Drittel der Mitglieder des Kirchgemeindeparlaments darf in einem Arbeitsverhältnis mit der Kirchgemeinde stehen.
+
+<sup>2</sup> Die wahlleitende Behörde weist die gewählten Personen bei der Mitteilung der Wahl auf die Bedingung gemäss Abs. 1 hin.
+
+<sup>3</sup> Ist nach Ablauf der Frist zur Wahlablehnung die Bedingung von Abs. 1 nicht eingehalten, ist die Wahl jener Angestellten, die das absolute Mehr erreicht haben und in der Kirchgemeinde tätig sind, mit den tiefsten Stimmenzahlen ungültig. Haben weitere Personen das absolute Mehr erreicht, rücken diese in der Reihenfolge des erzielten Ergebnisses nach.
+
+<sup>4</sup> Können im Verfahren gemäss Abs. 3 nicht alle Sitze besetzt werden, findet für die freien Sitze ein zweiter Wahlgang statt. Abs. 3 ist sinngemäss anwendbar.
+
+###### § 39f[^5] e. nicht besetzte Stellen
+
+<sup>1</sup> Lehnt eine Person die Wahl ab, gilt diejenige Person als gewählt, die unter den gewählten, aber als überzählig ausgeschiedenen Personen das beste Ergebnis erzielt hat.
+
+<sup>2</sup> Kann ein Sitz nicht besetzt werden, findet ein zweiter Wahlgang statt.
+
+###### § 39g[^5] Geschäftsordnung
+
+<sup>1</sup> Das Kirchgemeindeparlament gibt sich eine Geschäftsordnung.
+
+<sup>2</sup> In der Geschäftsordnung sind insbesondere zu regeln:
+
+- a. die parlamentarischen Kommissionen und ihre Zuständigkeiten,
+- b. die Ausstandspflicht der Parlamentsmitglieder,
+- c. die parlamentarischen Instrumente,
+- d. die Verhandlungen, Abstimmungen und Wahlen.
+
+<sup>3</sup> Enthält die Geschäftsordnung keine entsprechenden Regelungen, richten sich
+
+- a. die Ausstandspflicht nach § 51,
+- b. die parlamentarischen Instrumente nach Art. 29 Abs. 1 der KO,
+- c. das Abstimmungsverfahren nach §§ 36 und 37,
+- d. das Wahlverfahren nach
+
+###### § 38
+
+###### § 39h[^5] Wahl der Mitglieder der Synode
+
+<sup>1</sup> Werden die Mitglieder der Synode durch das Kirchgemeindeparlament gewählt, erfolgt deren Wahl auf Vorschlag der zuständigen parlamentarischen Kommission.
+
+<sup>2</sup> Das Wahlverfahren richtet sich nach § 38 Abs. 1 lit. b. Die Wahl findet zwischen November des Vorjahres und Mai desjenigen Jahres statt, in dem der Kantonsrat gewählt wird.
+
+<sup>3</sup> Findet ein zweiter Wahlgang statt, ist gewählt, wer mehr Stimmen erhalten hat. § 38 Abs. 1 lit. b Ziff. 3 findet keine Anwendung.
+
+###### § 39i[^5] Rechte der Kirchenpflege
+
+<sup>1</sup> Die Kirchenpflege unterbreitet dem Kirchgemeindeparlament Geschäfte zur Beschlussfassung.
+
+<sup>2</sup> Es steht ihr bei allen Geschäften des Kirchgemeindeparlaments ein Antragsrecht oder ein Äusserungsrecht zu.
+
+<sup>3</sup> An den Sitzungen des Kirchgemeindeparlaments nimmt sie mit beratender Stimme und Antragsrecht teil.
+
+<sup>4</sup> Sie kann ihre Vorlagen in den vorberatenden Kommissionen des Kirchgemeindeparlaments durch ein Mitglied vertreten lassen.
+
+## 4. Abschnitt: Behörden[^3]
 
 ### A. Wählbarkeit und Amtsdauer
 
-###### § 40 Wählbarkeitsvoraussetzungen
+###### § 40[^3] Wählbarkeitsvoraussetzungen und Beendigung der Amtsdauer
 
 <sup>1</sup> Als Behördenmitglied ist wählbar, wer zum Zeitpunkt der Wahl stimm- und wahlberechtigt gemäss § 10 Abs. 2 ist. Es besteht kein Amtszwang.
 
-<sup>2</sup> Der Pfarrer, der Diakon, die oder der Pfarreibeauftragte, deren Ehegatten sowie Angestellte der Kirchgemeinde können nicht Mitglied einer Behörde sein.
+<sup>2</sup> Der Pfarrer, die oder der Pfarreibeauftragte und Angestellte der Kirchgemeinde können nicht Mitglied einer Behörde der sie anstellenden Kirchgemeinde sein. Diese Bestimmung gilt auch für Ehegattinnen und Ehegatten und eingetragene Partnerinnen und Partner von Pfarreibeauftragten sowie für Personen, die mit Pfarreibeauftragten in faktischer Lebensgemeinschaft verbunden sind.
 
 <sup>3</sup> Für die Wahl in die Rechnungsprüfungskommission kann die Kirchgemeindeordnung anstelle des Wohnsitzes in der Kirchgemeinde den Wohnsitz in einer anderen römisch-katholischen Kirchgemeinde des Kantons Zürich vorsehen.
 
-<sup>4</sup> Mit dem Wegzug aus der Kirchgemeinde endet die Amtsdauer. Die Kirchgemeindeordnung kann eine andere Regelung vorsehen.
+<sup>4</sup> Mit der Aufgabe des für die Wahl erforderlichen Wohnsitzes endet die Amtsdauer. Die Kirchgemeindeordnung kann Behördenmitgliedern gestatten, die Amtsdauer zu beenden, wenn sie infolge Aufgabe des erforderlichen Wohnsitzes die Wählbarkeit verlieren.
 
-<sup>5</sup> Für die Wiederwahl von Behördenmitgliedern, die zwischenzeitlich ihren Wohnsitz in der Kirchgemeinde aufgegeben haben, kann die Kirchgemeindeordnung Ausnahmen von der Wohnsitzpflicht vorsehen, sofern sie weiterhin Wohnsitz in einer anderen römisch-katholischen Kirchgemeinde des Kantons Zürich haben. Dies gilt nicht für die Präsidentin oder den Präsidenten der Behörde.
+<sup>5</sup> Behördenmitglieder, die zwischenzeitlich den erforderlichen Wohnsitz gemäss Kirchgemeindeordnung aufgegeben haben, können wiedergewählt werden, wenn dies die Kirchgemeindeordnung vorsieht und sie weiterhin Wohnsitz in einer anderen römisch-katholischen Kirchgemeinde des Kantons Zürich haben. Dies gilt nicht für die Präsidentin oder den Präsidenten der Behörde.
 
 ###### § 41 Unvereinbarkeit
 
@@ -368,6 +517,10 @@ Die Kirchenpflege ist berechtigt, einen von der Kirchgemeindeversammlung zurück
 
 <sup>2</sup> Personen in faktischer Lebensgemeinschaft sind den Ehegatten bzw. den eingetragenen Partnerinnen und Partnern gleichgestellt.
 
+###### § 41a[^5] Wahlannahme und -ablehnung
+
+Eine Wahl gilt als angenommen, wenn die gewählte Person gegenüber der wahlleitenden Behörde die Wahl nicht innert fünf Tagen nach der Mitteilung schriftlich ablehnt.
+
 ###### § 42 Konstituierung und Amtsantritt
 
 <sup>1</sup> Die Konstituierung der Behörde sowie der Amtsantritt der Mitglieder erfolgen, sobald die Präsidentin oder der Präsident und die Mehrheit der Mitglieder rechtskräftig gewählt sind.
@@ -376,9 +529,13 @@ Die Kirchenpflege ist berechtigt, einen von der Kirchgemeindeversammlung zurück
 
 <sup>3</sup> Die Behörden regeln bei ihrer Konstituierung die Stellvertretungen ihrer Mitglieder.
 
+<sup>4</sup> Hat sich die Kirchenpflege oder die Rechnungsprüfungskommission bis zum 1. September des Wahljahres nicht konstituiert oder ist das Amt bis zu diesem Datum nicht angetreten, trifft die Aufsichtsbehörde die nötigen Vorkehrungen.[^5]
+
 ###### § 43 Amtsdauer
 
-Die Amtsdauer der Behörden beträgt vier Jahre. Sie beginnt mit der Konstituierung. Auf den gleichen Zeitpunkt endet die Amtsdauer des bisherigen Organs.
+<sup>1</sup> Die Amtsdauer der Behörden beträgt vier Jahre. Sie beginnt mit der Konstituierung. Auf den gleichen Zeitpunkt endet die Amtsdauer des bisherigen Organs.
+
+<sup>2</sup> Die Kirchgemeindeordnung kann eine Amtszeitbeschränkung für Behördenmitglieder festlegen.[^5]
 
 ###### § 44 Amtswechsel
 
@@ -408,7 +565,7 @@ Die Amtsdauer der Behörden beträgt vier Jahre. Sie beginnt mit der Konstituier
 
 <sup>1</sup> Behörden versammeln sich auf Einladung der Präsidentin oder des Präsidenten sowie auf Verlangen von mindestens einem Drittel ihrer Mitglieder.
 
-<sup>2</sup> Der Pfarrer, der Diakon mit Pfarreileitungsfunktion und die oder der Pfarreibeauftragte nehmen an den Sitzungen der Kirchenpflege mit beratender Stimme teil. Stellvertretung ist nur bei längeren Abwesenheiten mit Einverständnis der Präsidentin oder des Präsidenten gestattet. Für einzelne Verhandlungsgegenstände können Gäste und Sachverständige zur Sitzung eingeladen werden.
+<sup>2</sup> Der Pfarrer und die oder der Pfarreibeauftragte nehmen an den Sitzungen der Kirchenpflege mit beratender Stimme teil. Stellvertretung ist nur bei längeren Abwesenheiten mit Einverständnis der Präsidentin oder des Präsidenten gestattet. Für einzelne Verhandlungsgegenstände können Gäste und Sachverständige zur Sitzung eingeladen werden.[^3]
 
 <sup>3</sup> Die Kirchgemeindeordnung kann die Teilnahme von weiteren Angestellten der Kirchgemeinde vorsehen.
 
@@ -471,10 +628,10 @@ Eine Behörde kann zur Vorberatung ihrer Geschäfte beratende Kommissionen einse
 <sup>1</sup> Der Kirchenpflege stehen insbesondere folgende Befugnisse zu:
 
 - a. die Ausführung der ihr durch die Kirchgemeindeordnung übertragenen Aufgaben,
-- b. die Besorgung der Angelegenheiten der Kirchgemeinde, soweit nicht eine andere Behörde oder die Kirchgemeindeversammlung zuständig ist,
-- c. die Vorberatung der an die Kirchgemeindeversammlung zu bringenden Geschäfte und die Antragstellung darüber,
+- b. [^3] die Besorgung der Angelegenheiten der Kirchgemeinde, soweit nicht eine andere Behörde oder ein anderes Organ zuständig ist,
+- c. [^3] die Vorberatung der an die Kirchgemeindeversammlung oder das Kirchgemeindeparlament zu bringenden Geschäfte und die Antragstellung darüber,
 - d. die Vornahme der ihr übertragenen Anstellungen,
-- e. die Erstellung des Budgets zuhanden der Kirchgemeindeversammlung sowie die Führung der Rechnung der Kirchgemeinde,
+- e. [^3] die Erstellung des Budgets zuhanden der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments sowie die Führung der Rechnung der Kirchgemeinde,
 - f. die Bewilligung von Ausgaben nach den Bestimmungen der Kirchgemeindeordnung,
 - g. der Erlass einer Geschäftsordnung.
 
@@ -490,25 +647,45 @@ Die Kirchenpflege bestellt aus ihrer Mitte die Verantwortlichen für die einzeln
 
 <sup>2</sup> Die Aktuarin oder der Aktuar muss nicht Mitglied der Behörde sein.
 
-### E. Rechnungsprüfungskommission
+### E. Rechnungsprüfungs- und Geschäftsprüfungskommission[^3]
 
-###### § 59 Bestand
+###### § 59[^3] Rechnungsprüfungskommission – a. Bestand
 
-<sup>1</sup> Die Rechnungsprüfungskommission besteht aus drei Mitgliedern einschliesslich der Präsidentin oder des Präsidenten.
+<sup>1</sup> Die Kirchgemeinde bestellt eine Rechnungsprüfungskommission aus drei Mitgliedern. Die Kirchgemeindeordnung kann eine höhere Mitgliederzahl vorsehen.
 
-<sup>2</sup> Die Kirchgemeindeordnung kann eine höhere Mitgliederzahl vorsehen.
+<sup>2</sup> In Kirchgemeinden mit Kirchgemeindeparlament wählt das Parlament die Mitglieder aus seiner Mitte.
 
-###### § 60 Aufgaben
+###### § 60 b. Aufgaben
 
 <sup>1</sup> Die Rechnungsprüfungskommission ist zuständig für die Kontrolle des Finanzhaushaltes der Kirchgemeinde. Sie hat die Prüfung des Finanzhaushaltes und des Rechnungswesens nach finanzpolitischen und finanztechnischen Gesichtspunkten sowie der finanziellen Angemessenheit vorzunehmen.
 
-<sup>2</sup> Sie prüft das Budget, die Jahresrechnung sowie alle Geschäfte von finanzieller Tragweite zuhanden der Kirchgemeindeversammlung.
+<sup>2</sup> Sie prüft das Budget und die Jahresrechnung. Zudem prüft sie alle Geschäfte von finanzieller Tragweite, über welche die Stimmberechtigten oder das Kirchgemeindeparlament entscheiden.[^3]
 
-###### § 61 Fachkunde
+###### § 60a[^5] Geschäftsprüfungskommission – a. Bestand
 
-<sup>1</sup> Die finanztechnische Prüfung des Kirchgemeindehaushaltes muss durch eine Person geleitet werden, die über die notwendige Fachkunde verfügt.
+<sup>1</sup> Kirchgemeinden mit Kirchgemeindeparlament sind zur Geschäftsprüfung verpflichtet.
 
-<sup>2</sup> Erfüllt kein Mitglied der Rechnungsprüfungskommission diese Anforderung, ist eine externe Prüfstelle nach den Vorschriften des kantonalen Rechts für die politischen Gemeinden[^3][^5] einzusetzen.
+<sup>2</sup> Das Parlament wählt zu diesem Zweck aus seiner Mitte eine Geschäftsprüfungskommission bestehend aus fünf Mitgliedern. Die Kirchgemeindeordnung kann eine höhere Mitgliederzahl vorsehen.
+
+<sup>3</sup> Die Geschäftsprüfung kann auch von einer Rechnungs- und Geschäftsprüfungskommission wahrgenommen werden. Diese besteht aus fünf Mitgliedern. Die Kirchgemeindeordnung kann eine höhere Mitgliederzahl vorsehen.
+
+###### § 60b[^5] b. Aufgaben
+
+<sup>1</sup> Die Geschäftsprüfungskommission übt die politische Kontrolle über die Geschäftsführung der Kirchgemeinde aus.
+
+<sup>2</sup> Sie prüft insbesondere den Geschäftsbericht und die dem Parlament vorzulegenden Geschäfte, soweit keine andere Kommission dafür zuständig ist.
+
+<sup>3</sup> Die Prüfung erfolgt auf Recht- und Zweckmässigkeit hin.
+
+###### § 60c[^5] Herausgabe von Unterlagen
+
+Die Kirchenpflege schränkt die Herausgabe von Unterlagen und die Erteilung von Auskünften ein, soweit ein überwiegendes öffentliches oder privates Interesse dies gebietet.
+
+###### § 61[^3] Fachkunde
+
+<sup>1</sup> Die finanztechnische Prüfung des Kirchgemeindehaushaltes muss durch eine Person geleitet werden, die über die notwendige Fachkunde verfügt. In Kirchgemeinden mit Kirchgemeindeparlament muss hierfür eine externe Prüfstelle gemäss Abs. 2 eingesetzt werden.
+
+<sup>2</sup> Erfüllt in Kirchgemeinden ohne Kirchgemeindeparlament kein Mitglied der Rechnungsprüfungskommission die Anforderung gemäss Abs. 1 Satz 1, ist eine externe Prüfstelle nach den Vorschriften des Finanzreglements der Kirchgemeinden[^9] einzusetzen.
 
 <sup>3</sup> Die Kirchenpflege und die Rechnungsprüfungskommission bestimmen mit übereinstimmenden Beschlüssen die Prüfstelle. Bei Uneinigkeit entscheidet der Synodalrat.
 
@@ -522,9 +699,11 @@ Die Kirchenpflege bestellt aus ihrer Mitte die Verantwortlichen für die einzeln
 
 <sup>3</sup> Sie üben ihr Amt frei von Weisungen der Kirchgemeinde aus.
 
+<sup>4</sup> Abs. 1 und 2 sind nicht auf Mitglieder der Rechnungs- und Geschäftsprüfungskommissionen in Kirchgemeinden mit Kirchgemeindeparlament anwendbar.[^5]
+
 # 3. Teil: Zusammenarbeit
 
-###### § 63 Zweckverband
+###### § 63[^3] Zweckverband
 
 <sup>1</sup> Die Kirchgemeinden können sich zur gemeinsamen Erfüllung einer oder mehreren Aufgaben zu Zweckverbänden mit eigener Rechtspersönlichkeit zusammenschliessen.
 
@@ -540,9 +719,25 @@ Die Kirchenpflege bestellt aus ihrer Mitte die Verantwortlichen für die einzeln
 
 <sup>3</sup> Die Zweckverbandsstatuten bestimmen, welche Bestimmungen als grundlegend gelten.
 
-<sup>4</sup> Erlass und grundlegende Änderungen der Zweckverbandsstatuten bedürfen der Zustimmung der Kirchgemeindeversammlungen aller Kirchgemeinden. Für die übrigen Änderungen genügt die Zustimmung der Mehrheit der Kirchgemeinden.
+<sup>4</sup> Erlass und grundlegende Änderungen der Zweckverbandsstatuten bedürfen der Zustimmung der Kirchgemeindeversammlungen oder der Kirchgemeindeparlamente aller Kirchgemeinden. Für die übrigen Änderungen genügt die Zustimmung der Mehrheit der Kirchgemeinden.
 
 <sup>5</sup> Erlass und Änderungen der Zweckverbandsstatuten bedürfen der Genehmigung des Synodalrates. Dieser prüft sie auf ihre Rechtmässigkeit.
+
+<sup>6</sup> Die Aufgaben des Wahlbüros sowie der Wahlleitung bei Wahlen und Abstimmungen an der Urne werden von der in den Zweckverbandsstatuten bezeichneten politischen Gemeinde wahrgenommen.
+
+###### § 63a[^5] Juristische Personen des Privatrechts
+
+<sup>1</sup> Kirchgemeinden können zur gemeinsamen Erfüllung einer oder mehrerer Aufgaben
+
+- a. eine juristische Person des Privatrechts errichten,
+- b. sich an einer bestehenden juristischen Person des Privatrechts beteiligen,
+- c. eine oder mehrere Aufgaben einer bestehenden juristischen Person des Privatrechts übertragen.
+
+<sup>2</sup> Die Zusammenarbeit wird in einem Vertrag im Sinne von § 64 Abs. 2 geregelt. Im Vertrag wird bestimmt, welche Punkte als grundlegend gelten.
+
+<sup>3</sup> Es kann ein gemeinsames Aufsichtsorgan vorgesehen werden, in dem jede Kirchgemeinde vertreten ist.
+
+<sup>4</sup> Die Zuständigkeit für den Abschluss und die Änderungen des Vertrags sowie das Genehmigungsverfahren richten sich nach § 63 Abs. 4 und 5.
 
 ###### § 64 Vertragliche Zusammenarbeit
 
@@ -559,25 +754,70 @@ Die Kirchenpflege bestellt aus ihrer Mitte die Verantwortlichen für die einzeln
 
 <sup>3</sup> Im Vertrag wird bestimmt, welche Punkte als grundlegend gelten.
 
-<sup>4</sup> Über den Abschluss und die grundlegenden Änderungen von Verträgen beschliessen die Kirchgemeindeversammlungen der beteiligten Kirchgemeinden. In den übrigen Fällen kann die Kirchgemeindeordnung die Zuständigkeit der Kirchenpflege vorsehen.
+<sup>4</sup> Über den Abschluss und die grundlegenden Änderungen von Verträgen beschliessen die Kirchgemeindeversammlungen oder Kirchgemeindeparlamente der beteiligten Kirchgemeinden. In den übrigen Fällen kann die Kirchgemeindeordnung die Zuständigkeit der Kirchenpflege vorsehen.[^3]
 
 # 4. Teil: Änderungen im Bestand und Gebiet der Kirchgemeinden
 
-###### § 65 Bestandesänderungen
+## 1. Abschnitt: Änderungen im Bestand[^5]
 
-<sup>1</sup> Die Kirchgemeinden sind im Anhang zur Kirchenordnung[^6] aufgeführt.
+###### § 65[^3] Bestandesänderungen
 
-<sup>2</sup> Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden erfolgen durch Beschluss der Synode auf Gesuch der betreffenden Kirchgemeinden an den Synodalrat oder auf Antrag des Synodalrates.
+<sup>1</sup> Die Kirchgemeinden sind in einem Verzeichnis zur Kirchenordnung aufgeführt.
 
-###### § 66 Gebietsveränderungen
+<sup>2</sup> Neubildung, Zusammenschluss und Auflösung von Kirchgemeinden erfolgen durch Beschluss der Synode auf Gesuch der betreffenden Kirchgemeinden an den Synodalrat oder auf Antrag des Synodalrates.
+
+###### § 65a[^5] Zusammenschluss von Kirchgemeinden – a. Initiative zur Prüfung von Zusammenschlüssen
+
+<sup>1</sup> Mit einer Initiative in der Form der allgemeinen Anregung kann von der Kirchenpflege die Prüfung von Zusammenschlüssen verlangt werden.
+
+<sup>2</sup> Bei Annahme der Initiative wird die Kirchenpflege verpflichtet, Zusammenschlüsse zu prüfen und die Kirchgemeindeversammlung oder das Kirchgemeindeparlament darüber zu informieren.
+
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Bestimmungen über die Behandlung von Initiativen nach §§ 16 ff.
+
+###### § 65b[^5] b. Zusammenschlussvertrag
+
+<sup>1</sup> Kirchgemeinden, die sich zusammenschliessen wollen, schliessen einen Vertrag.
+
+<sup>2</sup> Dieser regelt insbesondere:
+
+- a. ob eine neue Kirchgemeinde gebildet wird oder eine Kirchgemeinde andere Kirchgemeinden oder Kirchgemeindeteile aufnimmt,
+- b. die Übergangsordnung,
+- c. den Übergang der Rechtsverhältnisse,
+- d. die Schaffung einer Übergangsbehörde, die zur Kirchgemeindeordnung und zum Budget Antrag stellen kann.
+
+###### § 65c[^5] c. Verfahren
+
+<sup>1</sup> Die Stimmberechtigten jeder beteiligten Kirchgemeinde beschliessen den Vertrag über den Zusammenschluss. Dieser bedarf der Genehmigung des Synodalrates, der ihn auf seine Rechtmässigkeit prüft. Die Genehmigung ist Voraussetzung für das Inkrafttreten des Vertrags.
+
+<sup>2</sup> Die Gesamtheit der Stimmberechtigten der beteiligten Kirchgemeinden beschliesst die Kirchgemeindeordnung der neuen Kirchgemeinde.
+
+###### § 65d[^5] d. Unterstützung
+
+<sup>1</sup> Die Körperschaft kann auf Gesuch hin Zusammenschlüsse von Kirchgemeinden mit Beratung und mit finanziellen Beiträgen unterstützen, wenn durch den Zusammenschluss
+
+- a. eine zweckmässig abgegrenzte Kirchgemeinde entsteht,
+- b. die Interessen der anderen Kirchgemeinden und der Körperschaft berücksichtigt werden.
+
+<sup>2</sup> Die Körperschaft kann folgende finanzielle Beiträge leisten:
+
+- a. Beitrag an die Projektkosten zur Vorbereitung eines Zusammenschlusses,
+- b. Beiträge zum Ausgleich von Einbussen beim Finanzausgleich während längstens vier Jahren.
+
+<sup>3</sup> Die Bemessung des Beitrags gemäss Abs. 2 lit. b berücksichtigt den Unterschied zwischen den Finanzausgleichsbeiträgen vor dem Zusammenschluss, die den beteiligten Kirchgemeinden ausbezahlt wurden und den beteiligten Kirchgemeinden unter der Annahme ihres Zusammenschlusses zugestanden hätten.
+
+<sup>4</sup> Der Synodalrat regelt die Höhe der Beiträge in einem Reglement.
+
+## 2. Abschnitt: Änderungen im Gebiet[^5]
+
+###### § 66[^3] Gebietsveränderungen
 
 <sup>1</sup> Die Kirchgemeinden können im gegenseitigen Einverständnis ihre Grenzen bereinigen oder verändern.
 
 <sup>2</sup> Die Gemeinden regeln den Verlauf der Grenzen und die Rechtsfolgen der Gebietsveränderungen in einem Vertrag.
 
-<sup>3</sup> Die Stimmberechtigten beschliessen an der Kirchgemeindeversammlung über den Vertrag.
+<sup>3</sup> Die Stimmberechtigten beschliessen an der Kirchgemeindeversammlung über den Vertrag. In Kirchgemeinden mit Kirchgemeindeparlament fällt die Gebietsveränderung in dessen Zuständigkeit. Die Kirchgemeindeordnung kann eine andere Regelung vorsehen.
 
-<sup>4</sup> Gebietsveränderungen bedürfen der Genehmigung durch den Synodalrat.
+<sup>4</sup> Der Vertrag bedarf der Genehmigung des Synodalrates. Dieser prüft ihn auf seine Rechtmässigkeit. Die Genehmigung ist Voraussetzung für das Inkrafttreten des Vertrags.
 
 # 5. Teil: Aufsicht und Rechtsschutz
 
@@ -585,7 +825,7 @@ Die Kirchenpflege bestellt aus ihrer Mitte die Verantwortlichen für die einzeln
 
 ###### § 67 Aufsicht über die Kirchgemeinden und Zweckverbände
 
-<sup>1</sup> Die Kirchgemeinden und Zweckverbände unterstehen der allgemeinen Aufsicht der Aufsichtskommission über Kirchgemeinden und Zweckverbände gemäss Art. 42 a KO[^6] und der Oberaufsicht des Synodalrates. Vorbehalten bleibt die Aufsicht des Bezirksrates und des Regierungsrates nach § 11 Abs. 4 des Kirchengesetzes[^7] bei der unmittelbaren Anwendung staatlichen Rechts.
+<sup>1</sup> Die Kirchgemeinden und Zweckverbände unterstehen der allgemeinen Aufsicht der Aufsichtskommission gemäss Art. 42 b KO und der Oberaufsicht des Synodalrates. Vorbehalten bleibt die Aufsicht des Bezirksrates nach § 12 Abs. 2 des Kirchengesetzes[^10] bei der unmittelbaren Anwendung staatlichen Rechts.[^3]
 
 <sup>2</sup> Die Aufsichtskommission über Kirchgemeinden und Zweckverbände wacht insbesondere darüber, dass die Kirchgemeindebehörden und ihre Angestellten sowie die Organe der Zweckverbände ihre Pflichten gemäss den gesetzlichen Vorschriften und im Sinne der Einvernehmlichkeit erfüllen.
 
@@ -598,7 +838,8 @@ Die Kirchenpflege bestellt aus ihrer Mitte die Verantwortlichen für die einzeln
 - a. die Archive, Protokolle, Register und Verzeichnisse,
 - b. die Einhaltung der Anstellungsordnung der Körperschaft,
 - c. die Einhaltung der Vorschriften zur fachkundigen und unabhängigen Prüfung des Finanzhaushaltes und des Rechnungswesens,
-- d. die jährlich einzureichenden Jahresrechnungen. Sie nimmt Stichproben vor.
+- d. die jährlich einzureichenden Jahresrechnungen. Sie nimmt Stichproben vor,
+- e. [^5] die Einhaltung von Sicherheitsvorschriften und Datenschutzrichtlinien insbesondere im IT-Bereich.
 
 ###### § 69 Berichterstattung
 
@@ -624,6 +865,10 @@ Die Aufsichtskommission über Kirchgemeinden und Zweckverbände greift ein, wenn
 - e. ein Behördenmitglied, das Amtspflichten wiederholt oder schwerwiegend verletzt, vorübergehend im Amt einstellen oder des Amtes entheben, wenn dies im öffentlichen Interesse liegt.
 
 <sup>2</sup> Dem Synodalrat bleibt vorbehalten, einer Kirchgemeinde das Recht zur Selbstverwaltung zu entziehen und ein leitendes Organ einzusetzen, sofern die ordnungsgemässe Aufgabenerfüllung nicht anders gewährleistet werden kann. Der Synodalrat entscheidet auf Antrag der Aufsichtskommission über Kirchgemeinden und Zweckverbände oder im Rahmen seiner Oberaufsicht.
+
+###### § 71a[^5] Kosten-auferlegung
+
+Trifft eine körperschaftliche Aufsichtsbehörde Massnahmen, sind die Kosten des Verfahrens und der Massnahmen in der Regel der beaufsichtigten Organisation aufzuerlegen.
 
 ## 2. Abschnitt: Rechtsschutz
 
@@ -655,7 +900,7 @@ Gestützt auf dieses Reglement ergangene Akte können nach Massgabe von Art. 47 
 <sup>2</sup> Kirchgemeinden und Zweckverbände sind rekursberechtigt, wenn sie
 
 - a. durch die Anordnung wie eine Privatperson berührt sind und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung haben,
-- b. die Verletzung von Garantien rügen, die ihnen die Kantons-[^8] oder Bundesverfassung[^9] gewährt,
+- b. die Verletzung von Garantien rügen, die ihnen die Kantons-[^11] oder Bundesverfassung[^12] gewährt,
 - c. bei der Erfüllung von gesetzlichen Aufgaben in ihren schutzwürdigen Interessen anderweitig verletzt sind, insbesondere bei einem wesentlichen Eingriff in ihr Finanz- oder Verwaltungsvermögen.
 
 <sup>3</sup> In Stimmrechtssachen steht der Rekurs jeder Person zu, die in der betreffenden Angelegenheit stimmberechtigt ist. Wird beanstandet, im Rahmen einer Kirchgemeindeversammlung seien Vorschriften über die politischen Rechte verletzt worden, so kann nur eine Person, die an der Versammlung teilgenommen hat und dort die Verletzung gerügt hat, Rekurs erheben.
@@ -672,7 +917,10 @@ Das Rekursverfahren richtet sich nach Art. 48 KO[^6].
 
 ###### § 77 Weiterzug durch die Kirchgemeinde
 
-<sup>1</sup> Ist ein Beschluss der Stimmberechtigten oder der Kirchgemeindeversammlung im Rechtsmittelverfahren aufgehoben oder geändert worden, entscheidet die Kirchenpflege nach Anhörung der Rechnungsprüfungskommission darüber, ob die Kirchgemeinde den Rechtsmittelweg beschreiten soll.
+<sup>1</sup> Ist ein Beschluss der Stimmberechtigten, der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments im Rechtsmittelverfahren aufgehoben oder geändert worden, entscheidet folgendes Organ darüber, ob die Kirchgemeinde ihrerseits den Rechtsmittelweg beschreiten soll:[^3]
+
+- a. in Kirchgemeinden mit Kirchgemeindeparlament das Parlament,
+- b. in Kirchgemeinden mit Kirchgemeindeversammlung die Kirchenpflege nach Anhörung der Rechnungsprüfungskommission.
 
 <sup>2</sup> Der Entscheid kann nachgebracht werden, wenn die Kirchenpflege das Rechtsmittel bereits ergriffen hat.
 
@@ -690,10 +938,15 @@ Dieses Reglement tritt nach Ablauf der Referendumsfrist durch Beschluss des Syno
 
 [^1]: OS 72, 460.
 [^2]: Inkrafttreten: 1. Januar 2018.
-[^3]: LS 161.
-[^4]: LS 182.22.
-[^5]: LS 161.1.
+[^3]: Fassung gemäss B vom 1. Dezember 2022 (OS 78, 442; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
+[^4]: LS 170.4.
+[^5]: Eingefügt durch B vom 1. Dezember 2022 (OS 78, 442; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
 [^6]: LS 182.10.
-[^7]: LS 180.1.
-[^8]: LS 101.
-[^9]: SR 101.
+[^7]: LS 182.22.
+[^8]: LS 161.
+[^9]: LS 182.63.
+[^10]: LS 180.1.
+[^11]: LS 101.
+[^12]: SR 101.
+[^13]: LS 161.1.
+[^14]: Aufgehoben durch B vom 1. Dezember 2022 (OS 78, 442; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
