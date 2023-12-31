@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/862"
 title: "Ordonnance du 21 novembre 2007 sur les prestations de la Confédération dans le domaine de l'exécution des peines et des mesures (OPPM)"
 short: "OPPM"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-862-20160101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/862/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-862-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les prestations de la Confédération<br>dans le domaine de l�
 
 (OPPM)
 
-du 21 novembre 2007 (Etat le 1<sup>er</sup> janvier 2016)
+du 21 novembre 2007 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -40,8 +40,8 @@ Il reconnaît un établissement d’éducation aux conditions suivantes:
 - b. l’organe responsable, l’organisation de l’établissement, son plan pédagogique et son infrastructure (bâtiments et équipements) garantissent une exploitation durable en conformité avec les objectifs de l’établissement;
 - c. l’établissement dispose au minimum d’un groupe de vie socio-éducatif en internat de sept places au moins;
 - d. un tiers au moins de toutes les journées de séjour sont des journées de séjour reconnues; sont reconnues les journées de séjour enregistrées pour des enfants, des adolescents ou des jeunes adultes au sens des art. 5, al. 1, let. b, LPPM et 4 de la présente ordonnance; les journées de séjour des personnes qui reçoivent des contributions de l’assurance-invalidité pour leur séjour ne sont pas reconnues;
-- e. la personne responsable de la direction de l’établissement dispose d’une formation complète reconnue au sens de l’art. 3;
-- f. trois quarts au moins des personnes chargées de tâches éducatives ont une formation reconnue au sens de l’art. 3, la personne responsable de la direction de l’établissement et les collaborateurs qui suivent une formation en cours d’emploi étant inclus dans le calcul; exceptionnellement et à titre provisoire, deux tiers au moins des personnes chargées de tâches éducatives qui disposent d’une formation reconnue peuvent suffire;
+- e.[^3] la personne responsable du secteur socio-éducatif de l’établissement dispose d’une formation complète reconnue au sens de l’art. 3;
+- f.[^4] trois quarts au moins des personnes chargées de tâches socio-éducatives, affectées à l’offre de base et aux offres supplémentaires «admission en urgence, observation» et «phase de progression» conformément à l’art. 9, al. 4, ont une formation reconnue au sens de l’art. 3; la personne responsable du secteur socio-éducatif de l’établissement et les collaborateurs qui suivent une formation en cours d’emploi sont inclus dans le calcul; exceptionnellement et à titre provisoire, deux tiers au moins des personnes chargées de tâches socio-éducatives qui disposent d’une formation reconnue peuvent suffire;
 - g. l’établissement est ouvert aux pensionnaires de différents cantons;
 - h. l’établissement est en conformité avec la législation fédérale.
 
@@ -78,10 +78,10 @@ Sont reconnues les formations suivantes:
 
 ###### Art. 4 Enfantset adolescents dont le comportement social est gravement perturbé
 
-Sont considérés comme enfants et adolescents dont le comportement social est gravement perturbé (art. 2, al. 2, et art. 5, al. 1., let. b, ch. 2, LPPM) les enfants à partir de sept ans et les adolescents:[^3]
+Sont considérés comme enfants et adolescents dont le comportement social est gravement perturbé (art. 2, al. 2, et art. 5, al. 1., let. b, ch. 2, LPPM) les enfants à partir de sept ans et les adolescents:[^5]
 
-- a. qui sont placés dans un établissement d’éducation en vertu de l’art. 310 combiné avec l’art. 314*a* ou en vertu de l’art. 405*a* du code civil[^4] par une autorité s’occupant d’aide à la jeunesse;
-- b.[^5] qui sont placés dans un établissement d’éducation par leurs parents pour une prise en charge de longue durée, à condition qu’une expertise fondée sur des critères familiaux et sociaux recommande le placement et qu’une autorité s’occupant d’aide à la jeunesse ait donné son accord, ou
+- a. qui sont placés dans un établissement d’éducation en vertu de l’art. 310 combiné avec l’art. 314*a* ou en vertu de l’art. 405*a* du code civil[^6] par une autorité s’occupant d’aide à la jeunesse;
+- b.[^7] qui sont placés dans un établissement d’éducation par leurs parents pour une prise en charge de longue durée, à condition qu’une expertise fondée sur des critères familiaux et sociaux recommande le placement et qu’une autorité s’occupant d’aide à la jeunesse ait donné son accord, ou
 - c. dont le trouble du comportement appelle une mise en observation dans un établissement d’éducation.
 
 ###### Art. 5 Conditions supplémentaires requises pour la reconnaissance d’établissements d’éducation privés
@@ -100,13 +100,13 @@ L’OFJ subordonne la reconnaissance à des conditions et charges assurant le fo
 
 <sup>1</sup> L’autorité cantonale compétente communique immédiatement et par écrit à l’OFJ tout changement intervenu dans la situation de fait ou de droit qui peut être déterminant pour la reconnaissance.
 
-<sup>2</sup> L’OFJ adapte la décision de reconnaissance en fonction des changements.[^6]
+<sup>2</sup> L’OFJ adapte la décision de reconnaissance en fonction des changements.[^8]
 
-<sup>3</sup> Il révoque la reconnaissance si les conditions (art. 1, al. 2 et 3) ne sont plus remplies ou si, malgré un avertissement, l’établissement d’éducation ne respecte pas les conditions et charges qui lui sont imposées.[^7]
+<sup>3</sup> Il révoque la reconnaissance si les conditions (art. 1, al. 2 et 3) ne sont plus remplies ou si, malgré un avertissement, l’établissement d’éducation ne respecte pas les conditions et charges qui lui sont imposées.[^9]
 
 <sup>4</sup> Il peut révoquer la reconnaissance si l’établissement a obtenu des subventions en faisant des fausses déclarations ou en dissimulant des faits.
 
-<sup>5</sup> …[^8]
+<sup>5</sup> …[^10]
 
 ###### Art. 8 Commencement et fin du droit aux subventions
 
@@ -117,7 +117,7 @@ L’OFJ subordonne la reconnaissance à des conditions et charges assurant le fo
 Il prend fin:
 
 - a. si le groupe de vie est dissous;
-- b. si l’établissement d’éducation ferme ses portes ou si sa reconnaissance est révoquée.[^9]
+- b. si l’établissement d’éducation ferme ses portes ou si sa reconnaissance est révoquée.[^11]
 
 ## Section 2 Calcul des subventions
 
@@ -125,9 +125,9 @@ Il prend fin:
 
 <sup>1</sup> Les subventions d’exploitation allouées aux établissements d’éducation sont fixées sous la forme de forfaits.
 
-<sup>2</sup> La subvention d’exploitation correspond à 30 % des frais de personnel déterminants de l’établissement.[^10]
+<sup>2</sup> La subvention d’exploitation correspond à 30 % des frais de personnel déterminants de l’établissement.[^12]
 
-<sup>3</sup> Les frais de personnel déterminants correspondent à la dotation en personnel déterminante, multipliée par 94 340 francs par poste à 100 %. Ils sont soumis à une indexation annuelle équivalente à la compensation du renchérissement versé au personnel de la Confédération.[^11]
+<sup>3</sup> Les frais de personnel déterminants correspondent à la dotation en personnel déterminante, multipliée par 94 340 francs par poste à 100 %. Ils sont soumis à une indexation annuelle équivalente à la compensation du renchérissement versé au personnel de la Confédération.[^13]
 
 <sup>4</sup> La dotation en personnel déterminante est calculée comme suit, sur la base des offres donnant droit aux subventions proposées par l’établissement:
 
@@ -145,7 +145,7 @@ Il prend fin:
 | 5. formation professionnelle sans école <br>professionnelle interne | place | 40 % |
 | 6. structure de jour, forfait | groupe | 200 % |
 | 7. phase de progression | place | 25 % |
-| [tab] |  | .[^12] |
+| [tab] |  | .[^14] |
 
 <sup>5</sup> La subvention d’exploitation se calcule en fonction des journées de séjour déterminantes qui ont été enregistrées entre le 1<sup>er</sup> janvier et le 31 décembre de l’année civile précédente. Ces journées sont comprises dans des fourchettes et déterminent le facteur appliqué dans le calcul du montant de la subvention selon les degrés suivants:
 
@@ -157,9 +157,9 @@ Il prend fin:
 | 4 | 85 à 89 % | 87 % |
 | 5 | 80 à 84 % | 82 % |
 
-etc.[^13]
+etc.[^15]
 
-<sup>6</sup> Si la proportion de trois quarts des personnes chargées de tâches socio-éducatives visée à l’art. 1, al. 2, let. f, n’est pas atteinte, le total des frais de personnel déterminants est réduit de 10 % pour la période effective durant laquelle cette condition n’a pas été remplie.[^14]
+<sup>6</sup> Si la proportion de trois quarts des personnes chargées de tâches socio-éducatives visée à l’art. 1, al. 2, let. f, n’est pas atteinte, le total des frais de personnel déterminants est réduit de 10 % pour la période effective durant laquelle cette condition n’a pas été remplie.[^16]
 
 ## Section 3 Convention de prestations
 
@@ -167,18 +167,18 @@ etc.[^13]
 
 <sup>1</sup>
 
-L’OFJ et l’autorité cantonale compétente signent une convention de prestations (art. 7, al. 3, LPPM<sup>bis</sup>). La convention de prestations contient les indications suivantes:[^15]
+L’OFJ et l’autorité cantonale compétente signent une convention de prestations (art. 7, al. 3, LPPM<sup>bis</sup>). La convention de prestations contient les indications suivantes:[^17]
 
-- a.[^16] liste des établissements d’éducation reconnus;
-- b.[^17] pour chaque établissement d’éducation, offres donnant droit aux subventions;
-- c.[^18] frais de personnel déterminants de chaque établissement;
+- a.[^18] liste des établissements d’éducation reconnus;
+- b.[^19] pour chaque établissement d’éducation, offres donnant droit aux subventions;
+- c.[^20] frais de personnel déterminants de chaque établissement;
 - d. fourchette des journées de séjour reconnues;
 - e. pour chaque établissement, forfait annuel alloué au titre de la subvention d’exploitation;
 - f. conséquences en cas de non-respect passager de la proportion prévue à l’art. 1, al. 2, let. f.
 
 <sup>2</sup> La convention de prestations est signée pour une durée de quatre ans. Elle est renouvelée dès le moment où l’OFJ a vérifié les conditions mises à la reconnaissance et s’est assuré qu’elles continuent d’être remplies.
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> ...[^21]
 
 # Chapitre 2 Subventions de construction
 
@@ -210,7 +210,7 @@ Sont considérés comme frais de construction reconnus (art. 4, al. 1, LPPM), le
 
 <sup>3</sup> Les frais secondaires de construction et les frais d’entretien ne sont pas reconnus.
 
-<sup>4</sup> L’OFJ édicte des directives concernant le calcul des frais de construction reconnus.[^20]
+<sup>4</sup> L’OFJ édicte des directives concernant le calcul des frais de construction reconnus.[^22]
 
 ###### Art. 14 Limite inférieure des subventions de construction
 
@@ -218,11 +218,11 @@ La Confédération ne verse pas de subventions de moins de 100 000 francs (art. 
 
 ###### Art. 15 Fixation des forfaits et des suppléments; adaptation à l’évolution des prix et au renchérissement
 
-<sup>1</sup> Le Département fédéral de justice et police (DFJP) fixe les forfaits et les suppléments prévus dans les sections 2 et 3 en accord avec le Département fédéral des finances (DFF). Conformément à l’art. 10 de la loi fédérale du 18 mars 2005 sur la procédure de consultation[^21], les milieux intéressés doivent être consultés au préalable.
+<sup>1</sup> Le Département fédéral de justice et police (DFJP) fixe les forfaits et les suppléments prévus dans les sections 2 et 3 en accord avec le Département fédéral des finances (DFF). Conformément à l’art. 10 de la loi fédérale du 18 mars 2005 sur la procédure de consultation[^23], les milieux intéressés doivent être consultés au préalable.
 
 <sup>2</sup> Il revoit périodiquement les forfaits et suppléments qu’il a fixés et les ajuste en accord avec le DFF. Dans l’intervalle, l’OFJ les adapte chaque année à l’évolution des prix en se fondant sur l’indice suisse des prix de la construction.
 
-<sup>3</sup> Dans certains cas, l’OFJ adapte les frais reconnus au renchérissement selon les directives qu’il a édictées (art. 13, al. 4), à la faveur du dernier paiement effectué au terme de la construction, de l’agrandissement ou de la transformation.[^22]
+<sup>3</sup> Dans certains cas, l’OFJ adapte les frais reconnus au renchérissement selon les directives qu’il a édictées (art. 13, al. 4), à la faveur du dernier paiement effectué au terme de la construction, de l’agrandissement ou de la transformation.[^24]
 
 ## Section 2 Etablissements d’éducation
 
@@ -254,7 +254,7 @@ Le DFJP fixe des suppléments pour les frais suivants:
 - d. construction d’ateliers qui sont indispensables selon le plan pédagogique de l’établissement et qui dépassent les superficies prévues dans les établissements modèles; un autre supplément est octroyé pour les ateliers qui servent à la production et dont les équipements occupent une surface plus grande;
 - e. construction de l’infrastructure minimale nécessaire aux établissements d’éducation de quinze places ou moins; le supplément est calculé en pour-cent;
 - f. travaux d’aménagement extérieur et équipement mobile de nouvelles constructions; les suppléments sont calculés en pour-cent des forfaits par place;
-- <sup>g.</sup> frais supplémentaires qui sont consacrés au renforcement du caractère fermé d’un établissement et qui excèdent le cadre habituel des mesures de sécurité (supplément pour la sécurité); le supplément est fixé par place.[^23]
+- <sup>g.</sup> frais supplémentaires qui sont consacrés au renforcement du caractère fermé d’un établissement et qui excèdent le cadre habituel des mesures de sécurité (supplément pour la sécurité); le supplément est fixé par place.[^25]
 
 <sup>2</sup> En cas de transformation d’un bâtiment, les forfaits par place et le supplément de sécurité alloué le cas échéant sont réduits par un facteur de correction. Celui-ci tient compte du degré d’intervention et de la part de renouvellement. Les subventions pour les aménagements extérieurs et l’équipement mobile correspondent aux frais effectifs reconnus.
 
@@ -270,9 +270,9 @@ Le DFJP fixe des forfaits par place pour les types d’établissements suivants:
 
 - a. établissement fermé;
 - b. établissement ouvert;
-- c. prison.[^24]
+- c. prison.[^26]
 
-<sup>1bis</sup> Les établissements de type fermé et les établissements de type ouvert servent exclusivement à l’exécution des peines et des mesures au sens de la LPPM; les prisons ne servent que partiellement à ces fins.[^25]
+<sup>1bis</sup> Les établissements de type fermé et les établissements de type ouvert servent exclusivement à l’exécution des peines et des mesures au sens de la LPPM; les prisons ne servent que partiellement à ces fins.[^27]
 
 <sup>2</sup> Pour les secteurs déterminants de l’établissement, les forfaits sont fixés en francs pour la surface maximale y donnant droit. Le calcul est réalisé sur la base des frais de construction, déterminés en fonction de normes de référence relevées dans différents établissements témoins.
 
@@ -280,13 +280,13 @@ Le DFJP fixe des forfaits par place pour les types d’établissements suivants:
 
 <sup>4</sup> Le forfait par place alloué pour les nouvelles constructions est versé uniquement si les superficies ne sont pas inférieures aux planchers fixés par le DFJP.
 
-###### Art. 20[^26] Suppléments pour la sécurité
+###### Art. 20[^28] Suppléments pour la sécurité
 
 <sup>1</sup> Un supplément pour la sécurité fixé par place est alloué pour les frais supplémentaires qui sont consacrés au renforcement du caractère fermé d’un établissement et qui excèdent le cadre habituel des mesures de sécurité à prendre par un établissement.
 
 <sup>2</sup> Un supplément est alloué au surplus pour les places situées en secteur de haute sécurité.
 
-###### Art. 20a[^27] Suppléments pour les établissements de petite taille et réduction pour les établissements de grande taille
+###### Art. 20a[^29] Suppléments pour les établissements de petite taille et réduction pour les établissements de grande taille
 
 <sup>1</sup>
 
@@ -297,23 +297,23 @@ Un supplément calculé en pour-cent du prix des secteurs est alloué aux établ
 
 <sup>2</sup> Une réduction calculée en pour-cent du prix des secteurs est accordée aux établissements comptant plus de 200 places.
 
-###### Art. 20b[^28] Suppléments pour les aménagements extérieurs et <br>l’équipement mobile en cas de nouvelles constructions et <br>de transformations
+###### Art. 20b[^30] Suppléments pour les aménagements extérieurs et <br>l’équipement mobile en cas de nouvelles constructions et <br>de transformations
 
 <sup>1</sup> En cas de nouvelle construction, des suppléments sont fixés pour les aménagements extérieurs et l’équipement mobile; ils sont alloués en pour-cent des forfaits par place.
 
 <sup>2</sup> En cas de transformation d’un bâtiment, les forfaits sont réduits par un facteur de correction. Celui-ci tient compte du degré d’intervention et de la part de renouvellement. Les subventions pour les aménagements extérieurs et pour l’équipement mobile correspondent aux frais effectifs reconnus.
 
-###### Art. 20c[^29] Suppléments pour la construction des locaux destinés au sport, <br>à la thérapie et à la formation
+###### Art. 20c[^31] Suppléments pour la construction des locaux destinés au sport, <br>à la thérapie et à la formation
 
 <sup>1</sup> Un supplément calculé en fonction de la surface est alloué pour la construction de bâtiments destinés à la pratique du sport.
 
-<sup>2</sup> Un supplément calculé en fonction de la surface est alloué pour la construction des locaux spécialement affectés à l’exécution, dans les établissements fermés, des mesures thérapeutiques ordonnées en vertu de l’art. 59, al. 3, du code pénal[^30].
+<sup>2</sup> Un supplément calculé en fonction de la surface est alloué pour la construction des locaux spécialement affectés à l’exécution, dans les établissements fermés, des mesures thérapeutiques ordonnées en vertu de l’art. 59, al. 3, du code pénal[^32].
 
 <sup>3</sup> Un supplément calculé en fonction de la surface est alloué pour la construction de locaux destinés à la formation.
 
 <sup>4</sup> La surface de référence correspondant au secteur «travail» est augmentée pour la construction d’exploitations affectées à certains types d’activités nécessitant une plus grande surface.
 
-###### Art. 20d[^31] Forfaits pour les établissements ne servant que partiellement à l’exécution des peines et mesures
+###### Art. 20d[^33] Forfaits pour les établissements ne servant que partiellement à l’exécution des peines et mesures
 
 Les forfaits alloués aux établissements dont une partie seulement de l’activité correspond aux tâches visées à l’art. 2 LPPM sont proportionnels à la part des journées de séjour enregistrées pour des personnes placées en vertu du droit pénal (art. 4, al. 3, LPPM).
 
@@ -337,7 +337,7 @@ La Confédération peut allouer des subventions pour des projets pilotes (art. 8
 
 <sup>3</sup> Une fois écoulée la durée maximale de subventionnement, qui est de cinq ans, les coûts d’analyse doivent être supportés par le requérant.
 
-# Chapitre 4 Subventions au Centre suisse de compétences en matière d’exécution des sanctions pénales[^32]
+# Chapitre 4 Subventions au Centre suisse de compétences en matière d’exécution des sanctions pénales[^34]
 
 ###### Art. 24
 
@@ -432,24 +432,11 @@ Si les crédits annuels ne permettent pas l’octroi de certaines subventions de
 
 ###### Art. 34 Abrogation du droit en vigueur
 
-L’ordonnance du 29 octobre 1986 sur les prestations de la Confédération dans le domaine de l’exécution des peines et des mesures[^33] est abrogée.
+L’ordonnance du 29 octobre 1986 sur les prestations de la Confédération dans le domaine de l’exécution des peines et des mesures[^35] est abrogée.
 
-###### Art. 35 Disposition transitoire
+###### Art. 35[^36] Disposition transitoire de la modification du 22 novembre 2023
 
-<sup>1</sup> Les établissements d’éducation reconnus à l’entrée en vigueur de la présente ordonnance devront, dès le 1<sup>er</sup> janvier 2012 au plus tard, satisfaire à la condition de reconnaissance selon laquelle trois quarts des personnes chargées de tâches éducatives doivent avoir une formation reconnue (art.1, al. 2, let. f, et art. 3); jusque-là, elles restent assujetties à l’ancien droit[^34].
-
-<sup>2</sup> Dans les cinq ans suivant l’entrée en vigueur de la présente ordonnance, les conventions de prestations (art. 10, al. 2) sont conclues pour une durée de un à cinq ans.
-
-<sup>3</sup>
-
-Des subventions de construction sont allouées selon l’ancien droit:
-
-- a.
-  avant la fin de l’année ayant précédé l’entrée en vigueur du nouveau régime:
-  - 1. si une demande de subvention a été déposée,
-  - 2. si les frais de construction sont l’objet d’un devis,
-  - 3. si les autorités cantonales compétentes ont autorisé le financement du projet de construction, et
-- b. si les travaux ont commencé ou commenceront dans les deux ans qui suivent l’entrée en vigueur de la présente ordonnance.
+La modification du 22 novembre 2023 s’applique à toutes les demandes de reconnaissance pendantes au moment de son entrée en vigueur et au calcul des subventions d’exploitation pour l’année 2024.
 
 ###### Art. 36 Entrée en vigueur
 
@@ -457,14 +444,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 
 [^1]: RS 341
 [^2]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^4]: RS 210
+[^3]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 740).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 740).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
+[^6]: RS 210
 [^7]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^8]: Abrogé par le ch. I de l’O du 19 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 4725).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
+[^10]: Abrogé par le ch. I de l’O du 19 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 4725).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
@@ -473,19 +460,21 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 [^16]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^19]: Abrogé par le ch. I de l’O du 19 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 4725).
-[^20]: Nouvelle teneur selon le ch. II de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
-[^21]: RS 172.061
+[^19]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
+[^21]: Abrogé par le ch. I de l’O du 19 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 4725).
 [^22]: Nouvelle teneur selon le ch. II de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^25]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
+[^23]: RS 172.061
+[^24]: Nouvelle teneur selon le ch. II de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^27]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^28]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^29]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^30]: RS 311.0
+[^30]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
 [^31]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
-[^32]: La dénomination a été adaptée au 25 avr. 2017 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
-[^33]: [RO 1986 1941, 1989 1857, 1995 217 ch. I 1, 1996 2243 ch. I 37, 1999 2387 ch. I 1, 2001 2393, 2004 1419]
-[^34]: [RO 1986 1941, 1989 1857, 1995 217 ch. I 1, 1996 2243 ch. I 37, 1999 2387 ch. I 1, 2001 2393, 2004 1419]
+[^32]: RS 311.0
+[^33]: Introduit par le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4725).
+[^34]: La dénomination a été adaptée au 25 avr. 2017 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
+[^35]: [RO 1986 1941; 1989 1857; 1995 217 ch. I 1; 1996 2243 ch. I 37; 1999 2387 ch. I 1; 2001 2393; 2004 1419]
+[^36]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 740).
