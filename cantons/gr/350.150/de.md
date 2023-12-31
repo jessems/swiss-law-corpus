@@ -3,128 +3,70 @@ jurisdiction: "GR"
 number: "350.150"
 title: "Verordnung zur DNA-Profil-Gesetzgebung des Bundes"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/51361/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/263086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9747"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-350.150
-
 Verordnung zur DNA-Profil-Gesetzgebung des Bundes
-Vom 27. November 2007 (Stand 1. Januar 2010)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
-von der Regierung erlassen am 27. November 2007
-Art. 1
-Zentrale Meldestelle für Löschungen
-1
-Die Kantonspolizei (Kriminaltechnischer Dienst) meldet als zentrale Stelle gemäss
-Artikel 12 Absatz 1 der bundesrätlichen DNA-Profil-Verordnung 2) den zuständigen
-Bundesbehörden das Eintreten der gesetzlichen Voraussetzungen für die Löschung
-von Profilen.
-Art. 2
-Meldung von Löschungsereignissen
-1
-Verantwortlich für die Meldung der Löschungsereignisse mit dem Löschungsdatum
-und die Annullierung von Löschungsterminen innert 20 Tagen nach Eintritt des für
-die Löschung oder Annullierung massgeblichen Ereignisses an die zentrale Meldestelle sind als jeweils verfahrensführende Behörden:
-a)
-die Kantonspolizei in den Fällen gemäss Artikel 16 Absatz 1 Litera a und b
-sowie Artikel 18 Litera a und Artikel 19 des DNA-Profil-Gesetzes3);
-b)
-die Staatsanwaltschaft in den Fällen gemäss Artikel 16 Absatz 1 Litera a, b
-und d sowie Artikel 18 Litera a des DNA-Profil-Gesetzes;
-c) * Die Gerichte oder andere urteilende Behörden in den Fällen von Artikel 16
-Absatz 1 Litera a bis f sowie Artikel 18 Litera a des DNA-Profil-Gesetzes;
-d) * Das Amt für Justizvollzug in den Fällen gemäss Artikel 16 Absatz 1 Litera b
-und f sowie Artikel 16 Absatz 4 des DNA-Profil-Gesetzes.
-2
-Für alle übrigen Fälle ist die Staatsanwaltschaft für die Meldung entsprechender
-Löschungsereignisse an die zentrale Meldestelle zuständig.
+Vom 19. Dezember 2023 (Stand 1. Januar 2024)
 
-1)
-2)
-3)
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1]
 
-BR 110.100
-SR 363.1
-SR 363
+von der Regierung erlassen am 19. Dezember 2023
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 1 Identifikation ausserhalb von Strafverfahren
 
-1
+<sup>1</sup> Die Kantonspolizei ist zuständig, um Anordnungen zur Identifikation von Personen ausserhalb von Strafverfahren gemäss Artikel 6 des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz[^2]) zu treffen.
 
-350.150
-Art. 3
-Vernichtung von Proben
-1
-Ist eine der Voraussetzungen gemäss Artikel 9 Absatz 1 des DNA-Profil-Gesetzes4)
-erfüllt, meldet die in diesem Zeitpunkt für das Verfahren zuständige Behörde dies
-der anordnenden Behörde.
-Art. 4
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Januar 2008 in Kraft.
+###### Art. 2 Vernichtung der Proben
 
-4)
+<sup>1</sup> Stellt die für das Verfahren zuständige oder als letzte mit der Sache befasste Behörde fest, dass eine der Voraussetzungen gemäss Artikel 9 Absatz 1 des DNA-Profil-Gesetzes erfüllt ist, meldet sie dies der anordnenden Behörde spätestens 20 Tage nach der Kenntnisnahme.
 
-2
+###### Art. 3 Löschung von DNA-Profilen 1. Zentrale Meldestelle
 
-SR 363
+<sup>1</sup> Die Kantonspolizei (Kriminaltechnischer Dienst) ist als zentrale Meldestelle im Sinne von Artikel 12 Absatz 1 der Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung[^3]) für die Meldung von Löschungsereignissen verantwortlich.
 
-350.150
+###### Art. 4 2. Meldung von Löschungsereignissen
+
+<sup>1</sup> Die folgenden Behörden melden der zentralen Meldestelle Löschungsereignisse mit dem Löschungsdatum und die Annullierung von Löschungsterminen:
+
+- a) die Gerichte in den Fällen gemäss Artikel 18 Litera a des DNA-Profil-Gesetzes;
+- b) die Kantonspolizei in den Fällen gemäss Artikel 16 Absatz 1 Litera a und Litera b, Artikel 18 Litera a und Artikel 19 des DNA-Profil-Gesetzes;
+- c) das Amt für Justizvollzug in den Fällen gemäss Artikel 16 Absatz 1 Litera b und Artikel 16 Absatz 6 des DNA-Profil-Gesetzes;
+- d) die Staatsanwaltschaft in den Fällen gemäss Artikel 16 Absatz 1 Litera a und Litera b und Artikel 18 Litera a des DNA-Profil-Gesetzes sowie in den Fällen, die keiner Behörde zugewiesen sind.
+
+<sup>2</sup> Ist für den Beginn der Löschungsfrist das Datum des Urteils massgebend, erfolgt die Meldung spätestens 20 Tage, nachdem das massgebliche Urteil in Rechtskraft erwachsen ist. In den übrigen Fällen erfolgt die Meldung spätestens 20 Tage nach Eintritt des für die Löschung oder Annullierung massgeblichen Ereignisses.
+
+###### Art. 5 3. Verlängerung der Aufbewahrungsdauer durch die urteilende Behörde
+
+<sup>1</sup> Das Verfahren für die Verlängerung der Aufbewahrungsdauer durch die urteilende Behörde richtet sich nach den strafprozessualen Regelungen zum Erlass einer nachträglichen richterlichen Entscheidung (Art. 363 StPO[^4]).
+
+<sup>2</sup> Die Staatsanwaltschaft und das Amt für Justizvollzug können mit einem Gesuch die Einleitung des Verfahrens beantragen.
+
+<sup>3</sup> Verlängert die urteilende Behörde die Aufbewahrungsdauer, so meldet sie der zentralen Meldestelle diese Entscheidung, sobald sie in Rechtskraft erwachsen ist.
+
+###### Art. 6 Übergangsbestimmungen
+
+<sup>1</sup> Die zentrale Meldestelle meldet dem Bundesamt für Polizei die Löschung von DNA-Profilen, die vor dem Erlass des DNA-Profil-Gesetzes in Strafverfahren erstellt worden sind, die zu einer Verurteilung wegen einer Übertretung geführt haben.
+
+<sup>2</sup> Die Staatsanwaltschaft meldet der zentralen Meldestelle die Löschung von DNA-Profilen, die vor dem Inkrafttreten der Änderung des DNA-Profil-Gesetzes vom 17. Dezember 2021 erstellt und noch nicht gelöscht worden sind, soweit die Löschfristen aufgrund des vormals geltenden Rechts festgelegt wurden. Die zentrale Meldestelle gibt der Staatsanwaltschaft die für die Neufestlegung der Löschfristen erforderlichen Personendaten bekannt.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-27.11.2007
-24.12.2009
-24.12.2009
 
-Inkrafttreten
-01.01.2008
-01.01.2010
-01.01.2010
-
-Element
-Erlass
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, d)
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-AGS Fundstelle
--
-
-3
-
-350.150
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 19.12.2023 | 01.01.2024 | Erlass | Erstfassung | 2023-040 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, d)
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.12.2023 | 01.01.2024 | Erstfassung | 2023-040 |
 
-Beschluss
-27.11.2007
-24.12.2009
-24.12.2009
-
-Inkrafttreten
-01.01.2008
-01.01.2010
-01.01.2010
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-AGS Fundstelle
--
+[^1]: BR 110.100
+[^2]: SR 363
+[^3]: SR 363.1
+[^4]: SR 312.0

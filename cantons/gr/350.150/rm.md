@@ -3,134 +3,70 @@ jurisdiction: "GR"
 number: "350.150"
 title: "Verordnung zur DNA-Profil-Gesetzgebung des Bundes"
 lang: "rm"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/51361/rm"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/263086/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9747"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-350.150
+Ordinaziun tar la legislaziun federala davart ils profils dal DNA
 
-Ordinaziun tar la legislaziun federala davart ils profils dal
-DNA
-dals 27-11-2007 (versiun dals 01-01-2010)
+dals 19-12-2023 (versiun dals 01-01-2024)
 
-sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1)
-relaschada da la regenza ils 27 da november 2007
-Art. 1
-Post central che annunzia las stizzadas
-1
-Sco post central tenor l'artitgel 12 alinea 1 da l'ordinaziun federala davart ils profils
-dal DNA2) annunzia la polizia chantunala (servetschs per la tecnica criminala) a las
-autoritads federalas cumpetentas che las premissas legalas per stizzar profils sajan
-ademplidas.
-Art. 2
-Annunziar eveniments da stizzada
-1
-Per annunziar ils eveniments da stizzada ensemen cun la data da las stizzadas al
-post central che annunzia las stizzadas sco er per annullar termins da stizzada, e quai
-entaifer 20 dis, suenter che l'eveniment ch'è decisiv per la stizzada u per
-l'annullaziun ha gì lieu, èn responsablas – sco autoritads che mainan mintgamai las
-proceduras:
-a)
-la polizia chantunala en ils cas tenor l'artitgel 16 alinea 1 literas a e b, tenor
-l'artitgel 18 litera a sco er tenor l'artitgel 19 da la lescha davart ils profils dal
-DNA3);
-b)
-la procura publica en ils cas tenor l'artitgel 16 alinea 1 literas a, b e d sco er
-tenor l'artitgel 18 litera a da la lescha davart ils profils dal DNA;
-c) * las dretgiras u autras autoritads da giudicament en ils cas tenor l'artitgel 16
-alinea 1 literas a fin f sco er tenor l'artitgel 18 litera a da la lescha davart ils
-profils dal DNA;
-d) * l'uffizi per l'execuziun giudiziala en ils cas tenor l'artitgel 16 alinea 1 literas b
-ed f sco er tenor l'artitgel 16 alinea 4 da la lescha davart ils profils dal DNA.
+Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala[^1]
 
-1)
-2)
-3)
+relaschada da la Regenza ils 19 da december 2023
 
-DG 110.100
-CS 363.1
-CS 363
+###### Art. 1 Identificaziun ordaifer las proceduras penalas
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>1</sup> La Polizia chantunala è cumpetenta per ordinar identificaziuns da persunas ordaifer las proceduras penalas tenor l'artitgel 6 da la Lescha federala davart l'utilisaziun dals profils dal DNA en la procedura penala e per identifitgar persunas nunenconuschentas u sparidas (Lescha davart ils profils dal DNA[^2]).
 
-1
+###### Art. 2 Destrucziun da las emprovas
 
-350.150
-2
+<sup>1</sup> Sche l'autoritad ch'è cumpetenta per la procedura u ch'è s'occupada sco ultima da la chaussa, constatescha ch'ina da las premissas tenor l'artitgel 9 alinea 1 da la Lescha davart ils profils dal DNA è ademplida, annunzia ella quai a l'autoritad ordinanta entaifer 20 dis suenter avair survegnì enconuschientscha da quest fatg.
 
-Per tut ils ulteriurs cas è responsabla la procura publica per annunziar eveniments
-da stizzada correspundents al post central che annunzia las stizzadas.
-Art. 3
-Destrucziun d'emprovas
-1
-Sch'ina da las premissas tenor l'artitgel 9 alinea 1 da la lescha davart ils profils dal
-DNA1) è ademplida, annunzia l'autoritad ch'è responsabla quel mument per la
-procedura, quai a l'autoritad ordinanta.
-Art. 4
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da schaner 2008.
+###### Art. 3 Stizzada da profils dal DNA 1. post d'annunzia central
 
-1)
+<sup>1</sup> Responsabla per annunziar eveniments da stizzada è la Polizia chantunala (Servetsch per la tecnica criminala), quai sco post d'annunzia central en il senn da l'artitgel 12 alinea 1 da l'Ordinaziun davart l'utilisaziun dals profils dal DNA en la procedura penala e per identifitgar persunas nunenconuschentas u sparidas (Ordinaziun davart ils profils dal DNA[^3]).
 
-2
+###### Art. 4 2. annunzia d'eveniments da stizzada
 
-CS 363
+<sup>1</sup> Las suandantas autoritads annunzian al post d'annunzia central ils eveniments da stizzada, inclusiv la data da stizzada, sco er l'annullaziun da termins da stizzada:
 
-350.150
+- a) las dretgiras en ils cas tenor l'artitgel 18 litera a da la Lescha davart ils profils dal DNA;
+- b) la Polizia chantunala en ils cas tenor l'artitgel 16 alinea 1 litera a e litera b, tenor l'artitgel 18 litera a sco er tenor l'artitgel 19 da la Lescha davart ils profils dal DNA;
+- c) l'Uffizi per l'execuziun giudiziala en ils cas tenor l'artitgel 16 alinea 1 litera b e tenor l'artitgel 16 alinea 6 da la Lescha davart ils profils dal DNA;
+- d) la Procura publica en ils cas tenor l'artitgel 16 alinea 1 litera a e litera b e tenor l'artitgel 18 litera a da la Lescha davart ils profils dal DNA sco er en ils cas che n'èn attribuids a nagina autoritad.
+
+<sup>2</sup> Sche la data da la sentenzia è decisiva per il cumenzament dal termin da stizzada, sto l'annunzia vegnir fatga entaifer 20 dis suenter che la sentenzia decisiva ha survegnì forza legala. En ils ulteriurs cas sto l'annunzia vegnir fatga entaifer 20 dis suenter che l'eveniment, ch'è decisiv per la stizzada u per l'annullaziun, ha gì lieu.
+
+###### Art. 5 3. prolungaziun da la durada da conservaziun tras l'autoritad giuditganta
+
+<sup>1</sup> La procedura per la prolungaziun da la durada da conservaziun tras l'autoritad giuditganta sa drizza tenor las regulaziuns da la procedura penala concernent la pronunzia d'ina decisiun giudiziala posteriura (art. 363 CPP[^4]).
+
+<sup>2</sup> A maun d'ina dumonda pon la Procura publica e l'Uffizi per l'execuziun giudiziala pretender l'introducziun da la procedura.
+
+<sup>3</sup> Sche l'autoritad giuditganta prolunghescha la durada da conservaziun, annunzia ella questa decisiun al post d'annunzia central, uschespert che la decisiun ha survegnì forza legala.
+
+###### Art. 6 Disposiziuns transitoricas
+
+<sup>1</sup> Il post d'annunzia central communitgescha a l'Uffizi federal da polizia la stizzada da profils dal DNA, ch'èn vegnids creads en proceduras penalas avant la decretaziun da la Lescha davart ils profils dal DNA, sche questas proceduras penalas han manà ad ina condemnaziun pervia d'in surpassament.
+
+<sup>2</sup> La Procura publica annunzia al post d'annunzia central la stizzada da profils dal DNA ch'èn vegnids creads avant l'entrada en vigur da la midada da la Lescha davart ils profils dal DNA dals 17 da december 2021 e che n'èn anc betg vegnids stizzads, uschenavant ch'ils termins da stizzada èn vegnids fixads sin basa dal dretg anteriur. Il post d'annunzia central communitgescha a la Procura publica las datas persunalas ch'èn necessarias per fixar ils novs termins da stizzada.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-27-11-2007
-24-12-2009
-24-12-2009
 
-Entrada en vigur
-01-01-2008
-01-01-2010
-01-01-2010
-
-Element
-relasch
-Art. 2 al. 1, c)
-Art. 2 al. 1, d)
-
-Modificaziun
-emprima versiun
-midada
-midada
-
-Publicaziun en la CUL
--
-
-3
-
-350.150
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 19-12-2023 | 01-01-2024 | relasch | emprima versiun | 2023-040 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 2 al. 1, c)
-Art. 2 al. 1, d)
 
-4
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 19-12-2023 | 01-01-2024 | emprima versiun | 2023-040 |
 
-Conclus
-27-11-2007
-24-12-2009
-24-12-2009
-
-Entrada en vigur
-01-01-2008
-01-01-2010
-01-01-2010
-
-Modificaziun
-emprima versiun
-midada
-midada
-
-Publicaziun en la CUL
--
+[^1]: DG 110.100
+[^2]: CS 363
+[^3]: CS 363.1
+[^4]: CS 312.0
