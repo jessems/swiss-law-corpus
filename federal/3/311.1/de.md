@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG)"
 short: "JStG"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2006-551-20230123-de-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2006-551-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Jugendstrafrecht
 
 (Jugendstrafgesetz, JStG)
 
-vom 20. Juni 2003 (Stand am 23. Januar 2023)
+vom 20. Juni 2003 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -375,7 +375,9 @@ Die Strafverfolgung verjährt in:
 - b. drei Jahren, wenn die Tat nach dem für Erwachsene anwendbaren Recht mit einer Freiheitsstrafe bis zu drei Jahren bedroht ist;
 - c. einem Jahr, wenn die Tat nach dem für Erwachsene anwendbaren Recht mit einer andern Strafe bedroht ist.
 
-<sup>2</sup> Bei Straftaten nach den Artikeln 111–113, 122, 189–191, 195 und 196 StGB[^33], die sich gegen ein Kind unter 16 Jahren richten, dauert die Verfolgungsverjährung in jedem Fall mindestens bis zum vollendeten 25. Lebensjahr des Opfers. Dies gilt auch, wenn solche Straftaten vor dem Inkrafttreten dieses Gesetzes begangen worden sind und die Verfolgungsverjährung zu diesem Zeitpunkt noch nicht eingetreten ist.
+<sup>1bis</sup> Ist vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen, so tritt die Verjährung nicht mehr ein.[^33]
+
+<sup>2</sup> Bei Straftaten nach den Artikeln 111–113, 122, 182, 189–191 und 195 StGB[^34], die sich gegen ein Kind unter 16 Jahren richten, dauert die Verfolgungsverjährung in jedem Fall mindestens bis zum vollendeten 25. Lebensjahr des Opfers.[^35] Dies gilt auch, wenn solche Straftaten vor dem Inkrafttreten dieses Gesetzes begangen worden sind und die Verfolgungsverjährung zu diesem Zeitpunkt noch nicht eingetreten ist.
 
 ###### Art. 37 Vollstreckungsverjährung
 
@@ -388,9 +390,9 @@ Die Strafen verjähren in:
 
 <sup>2</sup> Der Vollzug jeder nach diesem Gesetz ausgesprochenen Strafe endet spätestens, wenn der verurteilte Jugendliche das 25. Altersjahr vollendet.
 
-# 5. Kapitel: …
+# 5. Kapitel: ...
 
-###### Art. 38–43[^34]
+###### Art. 38–43[^36]
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -398,40 +400,40 @@ Die Strafen verjähren in:
 
 ###### Art. 44
 
-…[^35]
+…[^37]
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
 ###### Art. 45 Kinder im Alter zwischen sieben und zehn Jahren
 
-<sup>1</sup> Erziehungsmassnahmen, besondere Behandlungen und Disziplinarstrafen, die nach den bisherigen Artikeln 84, 85 oder 87 StGB[^36] gegenüber Kindern, die zur Tatzeit das 10. Altersjahr noch nicht vollendet hatten, angeordnet und nicht oder nur teilweise vollzogen wurden, werden nach dem Inkrafttreten dieses Gesetzes nicht mehr vollzogen.
+<sup>1</sup> Erziehungsmassnahmen, besondere Behandlungen und Disziplinarstrafen, die nach den bisherigen Artikeln 84, 85 oder 87 StGB[^38] gegenüber Kindern, die zur Tatzeit das 10. Altersjahr noch nicht vollendet hatten, angeordnet und nicht oder nur teilweise vollzogen wurden, werden nach dem Inkrafttreten dieses Gesetzes nicht mehr vollzogen.
 
-<sup>2</sup> Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so benachrichtigt die vollziehende Behörde die Vormundschaftsbehörde[^37] oder die durch das kantonale Recht bezeichnete Fachstelle für Jugendhilfe.
+<sup>2</sup> Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so benachrichtigt die vollziehende Behörde die Vormundschaftsbehörde[^39] oder die durch das kantonale Recht bezeichnete Fachstelle für Jugendhilfe.
 
 ###### Art. 46 Vollzug des Freiheitsentzugs
 
 <sup>1</sup>
 
-Auf Jugendliche, die nach dem bisherigen Artikel 95 Ziffer 1 Absatz 1 StGB[^38] zu einer Einschliessung verurteilt wurden, sind die folgenden Bestimmungen dieses Gesetzes anwendbar:
+Auf Jugendliche, die nach dem bisherigen Artikel 95 Ziffer 1 Absatz 1 StGB[^40] zu einer Einschliessung verurteilt wurden, sind die folgenden Bestimmungen dieses Gesetzes anwendbar:
 
 - a. Artikel 26 über den Vollzug des Freiheitsentzugs in Form der persönlichen Leistung;
 - b. Artikel 27 Absatz 1 über den Vollzug des Freiheitsentzugs in Form des tageweisen Vollzugs oder der Halbgefangenschaft;
 - c. Artikel 27 Absatz 5 über die Ernennung einer geeigneten Begleitperson;
 - d. die Artikel 28–31 über die bedingte Entlassung.
 
-<sup>2</sup> Bis die Kantone die notwendigen Einrichtungen zum Vollzug des Freiheitsentzuges nach Artikel 27 dieses Gesetzes errichtet haben (Art. 48), bleibt der bisherige Artikel 95 Ziffer 3 Absatz 1 StGB[^39] anwendbar. Der Freiheitsentzug ist soweit als möglich nach Artikel 27 Absätze 2–4 dieses Gesetzes durchzuführen.
+<sup>2</sup> Bis die Kantone die notwendigen Einrichtungen zum Vollzug des Freiheitsentzuges nach Artikel 27 dieses Gesetzes errichtet haben (Art. 48), bleibt der bisherige Artikel 95 Ziffer 3 Absatz 1 StGB[^41] anwendbar. Der Freiheitsentzug ist soweit als möglich nach Artikel 27 Absätze 2–4 dieses Gesetzes durchzuführen.
 
 ###### Art. 47 Anordnung und Vollzug von Schutzmassnahmen
 
 <sup>1</sup> Die Bestimmungen über die Schutzmassnahmen (Art. 10 und 12–20) finden auch Anwendung, wenn eine Tat vor Inkrafttreten dieses Gesetzes begangen oder beurteilt wurde. Schutzmassnahmen enden spätestens mit Vollendung des 20. Altersjahres des Jugendlichen, wenn sie wegen Taten angeordnet wurden, die der Jugendliche vor Vollendung seines 15. Altersjahres und vor Inkrafttreten dieses Gesetzes begangen hat.
 
-<sup>2</sup> Besondere Behandlungen im Sinne der bisherigen Artikel 85 und 92 StGB[^40] werden als ambulante Behandlung (Art. 14) oder als Unterbringung (Art. 15) fortgesetzt. Sind die Voraussetzungen für diese Schutzmassnahmen nicht erfüllt, so benachrichtigt die Vollzugsbehörde die zuständige zivilrechtliche Behörde des Kantons.
+<sup>2</sup> Besondere Behandlungen im Sinne der bisherigen Artikel 85 und 92 StGB[^42] werden als ambulante Behandlung (Art. 14) oder als Unterbringung (Art. 15) fortgesetzt. Sind die Voraussetzungen für diese Schutzmassnahmen nicht erfüllt, so benachrichtigt die Vollzugsbehörde die zuständige zivilrechtliche Behörde des Kantons.
 
 ###### Art. 48 Einrichtungen für den Vollzug der Unterbringung und <br>des Freiheitsentzuges
 
 Die Kantone errichten bis spätestens zehn Jahre nach Inkrafttreten dieses Gesetzes die notwendigen Einrichtungen für den Vollzug der Unterbringung (Art. 15) und des Freiheitsentzugs (Art. 27).
 
-## 2a. Abschnitt:[^41] Übergangsbestimmung zur Änderung vom 19. Juni 2015
+## 2a. Abschnitt:[^43] Übergangsbestimmung zur Änderung vom 19. Juni 2015
 
 ###### Art. 48a
 
@@ -443,11 +445,11 @@ Auf Jugendliche, gegenüber denen vor Inkrafttreten der Änderung vom 19. Juni 2
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Es tritt gleichzeitig mit den Änderungen vom 13. Dezember 2002[^42] des Strafgesetzbuches und denjenigen vom 21. März 2003[^43] des Militärstrafgesetzes in Kraft.
+<sup>2</sup> Es tritt gleichzeitig mit den Änderungen vom 13. Dezember 2002[^44] des Strafgesetzbuches und denjenigen vom 21. März 2003[^45] des Militärstrafgesetzes in Kraft.
 
 <sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2007[^44]
+Datum des Inkrafttretens: 1. Januar 2007[^46]
 
 [^1]: SR 101
 [^2]: BBl 1999 1979
@@ -481,15 +483,17 @@ Datum des Inkrafttretens: 1. Januar 2007[^44]
 [^30]: Eingefügt durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
 [^31]: SR 311.0
 [^32]: SR 311.0
-[^33]: SR 311.0. Heute: nach den Art. 111–113, 122, 182, 189–191 und 195.
-[^34]: Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^35]: Die Änderungen können unter AS 2006 3545 konsultiert werden.
-[^36]: AS 1971 777
-[^37]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindesschutzbehörde.
+[^33]: Eingefügt durch Anhang 1 Ziff. 5 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^34]: SR 311.0
+[^35]: Fassung gemäss Anhang 1 Ziff. 5 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^36]: Aufgehoben durch Anhang Ziff. 1 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^37]: Die Änderungen können unter AS 2006 3545 konsultiert werden.
 [^38]: AS 1971 777
-[^39]: AS 1971 777
+[^39]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindesschutzbehörde.
 [^40]: AS 1971 777
-[^41]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
-[^42]: AS 2006 3459
-[^43]: AS 2006 3389
-[^44]: BRB vom 5. Juli 2006
+[^41]: AS 1971 777
+[^42]: AS 1971 777
+[^43]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Juli 2016 (AS 2016 1249; BBl 2012 4721).
+[^44]: AS 2006 3459
+[^45]: AS 2006 3389
+[^46]: BRB vom 5. Juli 2006
