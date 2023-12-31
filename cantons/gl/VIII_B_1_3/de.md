@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/1/3"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/3/versions/2033/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/3/versions/2448/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7368"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über den Umweltschutz \*
 
 (Kantonales Umweltschutzgesetz, EG USG)
 
-Vom 07.05.1989 (Stand 01.07.2018)
+Vom 07.05.1989 (Stand 01.01.2024)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1989)
 
@@ -109,7 +109,7 @@ Vom 07.05.1989 (Stand 01.07.2018)
 
 <sup>1</sup> Die Gemeinden sorgen im Baubewilligungsverfahren dafür, dass die Vorschriften der eidgenössischen Luftreinhalteverordnung eingehalten werden.
 
-<sup>2</sup> Die Gemeinden sorgen für die Kontrolle der Anlagen in ihrem Zuständigkeitsbereich (Art. 12 Abs. 3).
+<sup>2</sup> Die Gemeinden sorgen für die Kontrolle der Anlagen in ihrem Zuständigkeitsbereich (Art. 12 Abs. 2).
 
 <sup>3</sup> Die Gemeinden können ihre Kontrollaufgaben auch Privaten übertragen. Die von den Gemeinden beauftragten Kontrolleure benötigen eine ausreichende Ausbildung und Ausrüstung sowie eine Zulassung der zuständigen kantonalen Verwaltungsbehörde. \*
 
@@ -117,7 +117,7 @@ Vom 07.05.1989 (Stand 01.07.2018)
 
 <sup>1</sup> Die zuständige kantonale Verwaltungsbehörde
 
-- a. kontrolliert diejenigen Anlagen, welche nach Artikel 12 Absatz 3 nicht von den Gemeinden kontrolliert werden, und ordnet die notwendigen Massnahmen an;
+- a. kontrolliert diejenigen Anlagen, welche nach Artikel 12 Absatz 2 nicht von den Gemeinden kontrolliert werden, und ordnet die notwendigen Massnahmen an;
 - b. koordiniert und überwacht die Kontrolltätigkeit der Gemeinden.
 
 ###### Art. 15 Massnahmen gegen übermässige Immissionen
@@ -309,6 +309,16 @@ Vom 07.05.1989 (Stand 01.07.2018)
 
 <sup>1</sup> Der Regierungsrat kann vorschreiben, dass der Inhaber einer Deponie dem Kanton für die Ablagerung von Abfällen eine Abgabe entsprechend derjenigen von Artikel 32e des Bundesgesetzes entrichtet.[^10] Die Abgaben dürfen nur zur Abgeltung der Kosten für die Sanierung von Deponien oder von anderen durch Abfälle belasteten Standorten verwendet werden.
 
+###### Art. 35a \* Nachsorge von Deponien
+
+<sup>1</sup> Der Kanton kann vom Inhaber einer Deponie eine Abgabe für die Nachsorge erheben.
+
+<sup>2</sup> Die Abgabe kann in jeder Bewilligungsperiode der Deponie oder eines Kompartiments erhoben werden.
+
+<sup>3</sup> Die Abgabe fliesst in einen Nachsorgefonds. Dieser dient der Finanzierung der erforderlichen Nachsorgearbeiten.
+
+<sup>4</sup> Der Regierungsrat legt insbesondere den Abgabesatz, die Zahlungskonditionen sowie die Veranlagungs- und Bezugsbehörde fest und regelt die Ausführung der Nachsorge.
+
 ###### Art. 36 Beiträge des Kantons
 
 <sup>1</sup> Der Kanton kann an die Projektierung, Erstellung und Änderung von Anlagen zur Entsorgung oder Wiederverwertung von Abfällen Beiträge ausrichten oder sich in geeigneter Form daran beteiligen.
@@ -480,6 +490,7 @@ SBE IV/1 68
 | 06.05.2018 | 01.07.2018 | Art. 36b | eingefügt | SBE 2018 20 |
 | 06.05.2018 | 01.07.2018 | Art. 36c | eingefügt | SBE 2018 20 |
 | 06.05.2018 | 01.07.2018 | Art. 39 Abs. 2 | aufgehoben | SBE 2018 20 |
+| 07.05.2023 | 01.01.2024 | Art. 35a | eingefügt | SBE 2023 22 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -553,6 +564,7 @@ SBE IV/1 68
 | Art. 34 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 34 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 34 Abs. 5 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 35a | 07.05.2023 | 01.01.2024 | eingefügt | SBE 2023 22 |
 | Art. 36 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Titel 2.7. | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
 | Art. 36a | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
