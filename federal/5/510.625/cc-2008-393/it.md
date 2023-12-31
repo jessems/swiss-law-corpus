@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/393"
 title: "Ordinanza del 21 maggio 2008 sui nomi geografici (ONGeo)"
 short: "ONGeo"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20170701/it/xml/fedlex-data-admin-ch-eli-cc-2008-393-20170701-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-393-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui nomi geografici
 
 (ONGeo)
 
-del 21 maggio 2008 (Stato 1° luglio 2017)
+del 21 maggio 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -39,12 +39,12 @@ La presente ordinanza disciplina la competenza, la procedura e l’assunzione de
 Ai sensi della presente ordinanza si intendono per:
 
 - a.[^4] *nomi geografici:* nomi di Comuni, località, vie, edifici, stazioni e oggetti topografici;
-- b. *nomi geografici della misurazione ufficiale:*nomi degli oggetti topografici utilizzati nei livelli d’informazione «nomenclatura» (nomi locali, nomi di località e nomi di luogo), «copertura del suolo» e «oggetti singoli»;
+- b.[^5] *nomi geografici della misurazione ufficiale:* nomi degli oggetti topografici secondo i dati della misurazione ufficiale;
 - c. *nomi geografici della misurazione nazionale:*nomi degli oggetti topografici conformemente al modello topografico del paesaggio della misurazione nazionale;
 - d. *Comuni:* le più piccole unità politiche che secondo la legislazione cantonale assumono i compiti dei Comuni politici e sono univocamente definite da un territorio giurisdizionale e un nome;
 - e. *località:* insediamenti abitati geograficamente delimitabili, con un nome e un numero postale d’avviamento propri;
 - f. *vie:* vie, strade, vicoli, piazze e zone provviste di denominazione che servono da indicazione della via per gli indirizzi;
-- g. *stazioni:* stazioni ferroviarie, stazioni, comprese le stazioni a valle, a monte e intermedie nonché le fermate di tutte le corse regolari destinate al trasporto di viaggiatori secondo l’articolo 1 capoverso 2 dell’ordinanza del 25 novembre 1998[^5] sugli orari;
+- g. *stazioni:* stazioni ferroviarie, stazioni, comprese le stazioni a valle, a monte e intermedie nonché le fermate di tutte le corse regolari destinate al trasporto di viaggiatori secondo l’articolo 1 capoverso 2 dell’ordinanza del 25 novembre 1998[^6] sugli orari;
 - h. *oggetti topografici:* acque (p. es. fiumi, ruscelli, laghi, stagni, cascate, sorgenti), ghiacciai, insediamenti (p. es. città, villaggio, quartiere, frazione, fattorie isolate), rilievi (p. es. montagne e colline), paesaggi (p. es. siti, valli, alpi, terreni agricoli, boschi), oggetti culturali (p. es. rocche, castelli, conventi, chiese, cappelle), edifici pubblici (p. es. scuole, ospedali, capanne alpine) e oggetti particolari delle vie di comunicazione (p. es. ponti, passi, gallerie, aeroporti).
 
 ###### Art. 4 Principi
@@ -147,7 +147,7 @@ L’autorità competente secondo il diritto cantonale sottopone all’Ufficio fe
 
 <sup>3</sup> Alla domanda di esame preliminare sono allegati gli atti preparatori. Essi comprendono tutte le indicazioni e i documenti necessari per la valutazione secondo l’articolo 12.
 
-<sup>4</sup> La procedura poggia sugli articoli 62*a–*62*c*, relativi all’accentramento delle procedure decisionali, della legge del 21 marzo 1997[^6] sull’organizzazione del Governo e dell’Amministrazione. Il termine per il parere degli organi federali è di 30 giorni.
+<sup>4</sup> La procedura poggia sugli articoli 62*a–*62*c*, relativi all’accentramento delle procedure decisionali, della legge del 21 marzo 1997[^7] sull’organizzazione del Governo e dell’Amministrazione. Il termine per il parere degli organi federali è di 30 giorni.
 
 ###### Art. 14 Decisione sull’esame preliminare
 
@@ -175,7 +175,7 @@ Il servizio competente secondo il diritto cantonale inoltra all’Ufficio federa
 
 <sup>4</sup> Se il nome del Comune è conforme a quello della decisione sull’esame preliminare, l’Ufficio federale di topografia concede senz’altro l’approvazione. In caso contrario è eseguita una procedura di approvazione completa.
 
-<sup>5</sup> La procedura poggia sugli articoli 62*a–*62*c*, relativi all’accentramento delle procedure decisionali, della legge del 21 marzo 1997[^7] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>5</sup> La procedura poggia sugli articoli 62*a–*62*c*, relativi all’accentramento delle procedure decisionali, della legge del 21 marzo 1997[^8] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 16 Decisione di approvazione
 
@@ -237,7 +237,7 @@ Alla determinazione e alla modifica di un nome di località sono applicabili per
 
 <sup>1</sup> Chi presenta una domanda per la determinazione o la modifica del nome di una località ne assume i costi.
 
-<sup>2</sup> Non sono addebitati costi se la determinazione o la modifica è una conseguenza dello sviluppo dell’insediamento oppure di esigenze aziendali nel quadro del servizio universale di cui agli articoli 2–4 della legge del 30 aprile 1997[^8] sulle poste.
+<sup>2</sup> Non sono addebitati costi se la determinazione o la modifica è una conseguenza dello sviluppo dell’insediamento oppure di esigenze aziendali nel quadro del servizio universale di cui agli articoli 2–4 della legge del 30 aprile 1997[^9] sulle poste.
 
 <sup>3</sup> Nel quadro dell’esame preliminare, l’Ufficio federale di topografia allestisce, unitamente ai servizi interessati della Confederazione e a La Posta, una proposta consolidata e la notifica con la decisione sull’esame preliminare.
 
@@ -249,7 +249,7 @@ L’Ufficio federale di topografia allestisce, gestisce e pubblica l’elenco uf
 
 # Sezione 6: Vie
 
-###### Art. 25[^9] Principi
+###### Art. 25[^10] Principi
 
 <sup>1</sup> Tutte le vie in località e in altri insediamenti abitati sono provviste di un nome.
 
@@ -263,9 +263,9 @@ L’Ufficio federale di topografia allestisce, gestisce e pubblica l’elenco uf
 
 <sup>2</sup> Regolano le competenze e la procedura per la determinazione e l’armonizzazione dei nomi delle vie.
 
-<sup>3</sup> I nomi delle vie stabiliti sono comunicati al servizio cantonale di vigilanza sulle misurazioni, all’Ufficio federale di statistica e agli offerenti di servizi universali secondo gli articoli 2–4 della legge del 30 aprile 1997[^10] sulle poste.
+<sup>3</sup> I nomi delle vie stabiliti sono comunicati al servizio cantonale di vigilanza sulle misurazioni, all’Ufficio federale di statistica e agli offerenti di servizi universali secondo gli articoli 2–4 della legge del 30 aprile 1997[^11] sulle poste.
 
-###### Art. 26a[^11] Elenco ufficiale
+###### Art. 26a[^12] Elenco ufficiale
 
 <sup>1</sup> L’Ufficio federale di topografia tiene l’elenco ufficiale delle vie.
 
@@ -285,7 +285,7 @@ L’elenco contiene per tutte le vie ai sensi dell’articolo 3 lettera f i dati
 
 <sup>4</sup> L’elenco ufficiale delle vie è vincolante per le autorità ad eccezione dei dati di cui al capoverso 2 lettera e.
 
-# Sezione 6a:[^12] Indirizzi degli edifici
+# Sezione 6a:[^13] Indirizzi degli edifici
 
 ###### Art. 26b Principi
 
@@ -359,7 +359,7 @@ Sono oggetto della determinazione:
 
 <sup>1</sup> Alla domanda di determinazione o di modifica del nome di una stazione sono allegati gli atti preparatori. Essi comprendono tutte le indicazioni e i documenti necessari per la valutazione secondo l’articolo 29.
 
-<sup>2</sup> La procedura poggia sugli articoli 62*a–*62*c*, relativi all’accentramento delle procedure decisionali, della legge del 21 marzo 1997[^13] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>2</sup> La procedura poggia sugli articoli 62*a–*62*c*, relativi all’accentramento delle procedure decisionali, della legge del 21 marzo 1997[^14] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 31 Decisione di determinazione
 
@@ -387,9 +387,9 @@ Non sono addebitati costi se la determinazione o la modifica è la conseguenza:
 
 <sup>4</sup> Stabilisce i costi nella decisione.
 
-###### Art. 34[^14] Elenco
+###### Art. 34[^15] Elenco
 
-L’elenco dei nomi delle stazioni è pubblicato nel quadro della pubblicazione ufficiale degli orari secondo gli articoli 9 e 10 dell’ordinanza del 4 novembre 2009[^15] sugli orari.
+L’elenco dei nomi delle stazioni è pubblicato nel quadro della pubblicazione ufficiale degli orari secondo gli articoli 9 e 10 dell’ordinanza del 4 novembre 2009[^16] sugli orari.
 
 # Sezione 8: Coordinamento e partecipazione
 
@@ -409,7 +409,7 @@ In occasione dell’elaborazione di regolamentazioni esecutive, l’Ufficio fede
 
 # Sezione 9: Disposizioni finali
 
-###### Art. 37a[^16] Disposizioni transitorie della modifica del 9 giugno 2017
+###### Art. 37a[^17] Disposizioni transitorie della modifica del 9 giugno 2017
 
 <sup>1</sup> L’elenco ufficiale delle vie (art. 26*a*) e l’elenco ufficiale degli indirizzi degli edifici (art. 26*c*) sono allestiti e resi operativi entro quattro anni dall’entrata in vigore della modifica del 9 giugno 2017.
 
@@ -421,7 +421,7 @@ In occasione dell’elaborazione di regolamentazioni esecutive, l’Ufficio fede
 
 ###### Art. 38 Diritto previgente: abrogazione
 
-L’ordinanza del 30 dicembre 1970[^17] concernente i nomi dei luoghi, dei Comuni e delle stazioni è abrogata.
+L’ordinanza del 30 dicembre 1970[^18] concernente i nomi dei luoghi, dei Comuni e delle stazioni è abrogata.
 
 ###### Art. 39 Entrata in vigore
 
@@ -429,18 +429,19 @@ La presente ordinanza entra in vigore il 1° luglio 2008.
 
 [^1]: RS 431.02
 [^2]: RS 510.62
-[^3]: [RU 1986 1974, 1994 2290 n. V, 1995 3517 n. I 10 4093 all. n. 13, 1998 2856. RU 2009 5597 n. III]. Vedi ora: la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
-[^4]: Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
-[^5]: [RU 1999 698. RU 2009 6055 art. 15]. Vedi ora: l’art. 1 cpv. 1 dell’O dell’11 nov. 2009 sugli orari (RS 745.13).
-[^6]: RS 172.010
+[^3]: [RU 1986 1974; 1994 2290 n. V; 1995 3517 n. I 10, 4093 all. n. 13; 1998 2856. RU 2009 5597 n. III]. Vedi ora: la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
+[^4]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+[^5]: Nuovo testo giusta l’all. n. 8 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^6]: [RU 1999 698. RU 2009 6055 art. 15]. Vedi ora: l’art. 1 cpv. 1 dell’O dell’11 nov. 2009 sugli orari (RS 745.13).
 [^7]: RS 172.010
-[^8]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645. RU 2012 4993 all. n. I]. Ora: all’art. 14 della L del 17 dic. 2010 sulle poste (RS 783.0).
-[^9]: Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
-[^10]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645. RU 2012 4993 all. n. I]. Ora: i fornitori di servizi postali registrati secondo l’art. 4 della L del 17 dic. 2010 sulle poste (RS 783.0).
-[^11]: Introdotto dal n. II 3 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
-[^12]: Introdotta dal n. II 3 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
-[^13]: RS 172.010
-[^14]: Nuovo testo giusta il n. II 3 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
-[^15]: RS 745.13
-[^16]: Introdotto dal n. II 3 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
-[^17]: [RU 1970 1655, 1991 370 all. n. 3, 1997 2779 n. II 28, 1999 704 n. II 14]
+[^8]: RS 172.010
+[^9]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645. RU 2012 4993 all. n. I]. Ora: all’art. 14 della L del 17 dic. 2010 sulle poste (RS 783.0).
+[^10]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+[^11]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645. RU 2012 4993 all. n. I]. Ora: i fornitori di servizi postali registrati secondo l’art. 4 della L del 17 dic. 2010 sulle poste (RS 783.0).
+[^12]: Introdotto dall’all. 2 n. II 3 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+[^13]: Introdotta dall’all. 2 n. II 3 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+[^14]: RS 172.010
+[^15]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+[^16]: RS 745.13
+[^17]: Introdotto dall’all. 2 n. II 3 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+[^18]: [RU 1970 1655, 1991 370 all. n. 3, 1997 2779 n. II 28, 1999 704 n. II 14]
