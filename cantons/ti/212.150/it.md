@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "212.150"
 title: "Regolamento sullo stato civile"
 lang: "it"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219531/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233603/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20057"
 format: "pdf"
 ---
@@ -12,66 +12,76 @@ format: "pdf"
 212.150
 Regolamento
 sullo stato civile
-(del 29 marzo 2011)
+(RSC)1
+del 29 marzo 2011 (stato 1° gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge di applicazione e complemento del Codice civile svizzero del 18 aprile 1911 in
-particolare gli art. 31 e seguenti;1
+particolare gli art. 31 e seguenti;2
 visto l’art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi
 Dipartimenti del 25 giugno 1928,
 decreta:
 Capitolo primo
 Organizzazione
 Delimitazione territoriale dei circondari e del Servizio centrale dello stato civile
-1Il territorio distrettuale forma, per principio, un circondario dello stato civile.
-Art. 1
-2È possibile derogare a questo principio per motivi particolari e giustificati.
-3Le sedi sono poste presso il capoluogo distrettuale; per il distretto di Riviera è situata a Biasca.
-4La sede dell’Ufficio dello stato civile speciale ai sensi dell’art. 2 cpv. 2 dell’ordinanza sullo stato
-civile del 28 aprile 2004 (OSC) è presso il Servizio centrale dello stato civile (di seguito Servizio
-centrale).2
-5La competenza del Servizio centrale è estesa a tutto il territorio cantonale.
+1I circondari dello stato civile sono composti come segue:
+Art. 13
+a) il Servizio circondariale dello stato civile di Bellinzona, con sede nel Comune di Bellinzona,
+comprende il territorio dei distretti di Bellinzona, Blenio, Leventina e Riviera;
+b) il Servizio circondariale dello stato civile di Locarno, con sede nel Comune di Locarno,
+comprende il territorio dei distretti di Locarno e di Vallemaggia;
+c) il Servizio circondariale dello stato civile di Lugano, con sede nel Comune di Lugano,
+comprende il territorio del distretto di Lugano;
+d) il Servizio circondariale dello stato civile di Mendrisio, con sede nel Comune di Mendrisio,
+comprende il territorio del distretto di Mendrisio.
+2Il Servizio centrale dello stato civile (di seguito Servizio centrale) è designato quale Ufficio dello
+stato civile speciale ai sensi dell’art. 2 cpv. 2 dell’ordinanza sullo stato civile del 28 aprile 2004 (OSC)
+con competenza su tutto il territorio cantonale e ha sede a Bellinzona.
+3Per ragioni organizzative e di prossimità le procedure possono essere effettuate su appuntamento
+in locali dislocati appositamente adibiti.
+4Gli ufficiali dello stato civile di un determinato circondario in caso di necessità prestano supplenza
+presso un altro circondario.
 Oneri del circondario sede
-Art. 23
+Art. 24
 Ogni sede di circondario mette a disposizione gratuitamente uno o più locali idonei alla
 celebrazione dei matrimoni e alla conversione cerimoniale delle unioni domestiche registrate,
 nonché l’infrastruttura necessaria alla conduzione delle operazioni di stato civile, all’archiviazione
 dei registri, dei documenti e dei supporti di dati dello stato civile, in particolare con un’adeguata
 protezione dal furto, dal fuoco e dall’acqua.
 Celebrazioni dei matrimoni e conversione cerimoniale delle unioni domestiche registrate presso i
-comuni4
+comuni5
 1L’Ufficio dello stato civile, preso atto del preavviso espresso dal Servizio circondariale
 Art. 3
 dello stato civile (di seguito Servizio circondariale) interessato, può permettere la celebrazione dei
 matrimoni e la conversione cerimoniale delle unioni domestiche registrate presso i comuni del
-circondario che mettono a disposizione locali idonei gratuiti.5
+circondario che mettono a disposizione locali idonei gratuiti.6
 2I comuni che intendono mettere a disposizione locali idonei per la celebrazione dei matrimoni e la
 conversione cerimoniale delle unioni domestiche registrate sul proprio territorio notificano tramite il
 Servizio circondariale interessato, il numero, le particolarità e la documentazione delle sale
-disponibili gratuitamente. In aggiunta a sale gratuite possono essere proposti locali particolari,
-soggetti al pagamento delle spese cagionate dal loro utilizzo.6
-3Le spese per la locazione di locali particolari per la celebrazione dei matrimoni e per la conversione
-cerimoniale, nonché quelle per i relativi disborsi, sono poste a carico dei fidanzati o dei partner
-direttamente dai comuni interessati, se del caso unitamente alle tasse della celebrazione del
-matrimonio effettuata dal Sindaco o dal Vicesindaco.7
-4I fidanzati e i partner devono essere informati al momento della riservazione del locale particolare
-delle spese che saranno poste a loro carico.
-5Il Servizio circondariale regola i dettagli. In caso di contestazioni decide in via definitiva l’Ufficio
-dello stato civile.
 
+Titolo modificato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 414.
 Ingresso modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-3 Art. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-4 Nota marginale modificata dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-5 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+3 Art. modificato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 414; precedente modifica: BU 2022,
+176.
+4 Art. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+5 Nota marginale modificata dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
 6 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-7 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
 1
 2
 
 1
 
 212.150
+disponibili gratuitamente. In aggiunta a sale gratuite possono essere proposti locali particolari,
+soggetti al pagamento delle spese cagionate dal loro utilizzo.7
+3Le spese per la locazione di locali particolari per la celebrazione dei matrimoni e per la conversione
+cerimoniale, nonché quelle per i relativi disborsi, sono poste a carico dei fidanzati o dei partner
+direttamente dai comuni interessati, se del caso unitamente alle tasse della celebrazione del
+matrimonio effettuata dal Sindaco o dal Vicesindaco.8
+4I fidanzati e i partner devono essere informati al momento della riservazione del locale particolare
+delle spese che saranno poste a loro carico.
+5Il Servizio circondariale regola i dettagli. In caso di contestazioni decide in via definitiva l’Ufficio
+dello stato civile.
 Autorità di vigilanza
 Art. 4
 La vigilanza in materia di stato civile è esercitata dall’Ufficio dello stato civile.
@@ -98,7 +108,7 @@ naturalizzazione, per la trascrizione di eventi e decisioni giudiziarie e ammini
 vista di procedure preparatorie al matrimonio o per la registrazione di eventi naturali,
 dichiarazioni del nome, rispettivamente in occasione di riconoscimenti con componenti
 straniere o allorquando il diritto estero è o potrebbe essere applicato al nome (art. 37 LDIP).
-L’Ufficio emana le specifiche direttive riguardo ai singoli casi;8
+L’Ufficio emana le specifiche direttive riguardo ai singoli casi;9
 f) organizza le ispezioni periodiche e straordinarie dei servizi dello stato civile subordinati e vigila
 affinché i registri, i documenti giustificativi ed i supporti elettronici di dati siano conservati in
 luogo sicuro;
@@ -118,9 +128,18 @@ Servizi circondariali dello stato civile
 Art. 7
 I Servizi circondariali svolgono i compiti stabiliti dalle disposizioni federali e che non sono
 attribuiti al Servizio centrale o assunti dall’autorità di vigilanza.
+Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+9 Lett. modificata dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+7
+8
+
+2
+
+212.150
 Ufficiali straordinari
 1I Sindaci e i Vicesindaci (ufficiali straordinari) sono abilitati alla sola celebrazione delle
-Art. 89
+Art. 810
 nozze nel rispettivo comune di nomina (art. 31d LAC); è riservata la loro designazione quali ufficiali
 straordinari in altri comuni in caso di supplenze. Essi non sono vincolati all’ottenimento dell’attestato
 professionale federale di ufficiale dello stato civile, ma sono comunque tenuti a seguire i corsi di
@@ -130,21 +149,11 @@ cerimoniale delle unioni domestiche registrate (art. 75o OSC).
 3L’esecuzione della procedura preparatoria e il ricevimento della dichiarazione di conversione in
 matrimonio dell’unione domestica registrata compete ai soli ufficiali dello stato civile (art. 62 e 75n
 OSC).
-8
-9
-
-2
-
-Lett. modificata dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-Art. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-
-212.150
 4È riservata la designazione dei Sindaci e Vicesindaci quali ufficiali straordinari, anche in altri comuni
 di nomina in caso di supplenze, previa autorizzazione dell’Autorità di vigilanza.
 5Gli ufficiali straordinari non sono vincolati all’ottenimento dell’attestato professionale di ufficiale
 dello stato civile, ma sono comunque tenuti a seguire i corsi di formazione e aggiornamento proposti
 dall’Autorità di vigilanza (art. 96 OSC).
-
 Capitolo terzo
 Cambiamento di nome e adozione
 Cambiamento del nome
@@ -163,6 +172,8 @@ e) copia di un documento di identità valevole.
 4È riservata ogni altra richiesta di prova, in particolare gli atti di stato civile che si renderanno
 necessari nell’ambito della trattazione dell’istanza e per quanto i dati personali utili non siano
 direttamente rilevabili mediante procedura d’accesso al registro dello stato civile.
+5L’Ufficio dello stato civile può sollecitare informazioni da altre autorità comunali e cantonali o da
+terzi utili per verificare i requisiti previsti dalle norme che disciplinano il cambiamento di nome.11
 Adozione
 1Le decisioni in materia di adozione competono all’Ufficio dello stato civile.
 Art. 10
@@ -184,6 +195,14 @@ e) consenso del padre e della madre dell’adottando (estratto del verbale della
 tutoria).
 4È riservata ogni altra richiesta di prova.
 Capitolo quarto
+10
+11
+
+Art. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+Cpv. introdotto dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 414.
+3
+
+212.150
 Disposizioni particolari e speciali
 Lingua ufficiale
 Art. 11
@@ -199,11 +218,7 @@ forma cartacea sono tenuti, sino alla gestione dei dati mediante il registro del
 esemplari.
 2L’originale è tenuto e conservato dal Servizio circondariale; il duplicato è depositato e conservato
 dal Servizio centrale.
-3
-
-212.150
 3Il registro dei riconoscimenti e quello delle legittimazioni sono tenuti e conservati in un solo
-
 esemplare presso il Servizio circondariale.
 Documenti giustificativi dei registri
 1I documenti giustificativi del registro delle famiglie e dei registri particolari tenuti in forma
@@ -248,6 +263,9 @@ ritrovamento.
 a) all’autorità tutoria del luogo di ritrovamento;
 b) all’Ufficio dello stato civile per l’avvio della procedura di accertamento dell’attinenza.
 Nati morti
+4
+
+212.150
 Art. 18
 La notifica di ogni bambino nato morto dev’essere accompagnata dal certificato medico
 attestante che il bambino all’atto della nascita era morto.
@@ -262,14 +280,8 @@ rilascio della carta di passo per il cadavere secondo l’art. 36 OSC; l’autor
 di tali attestati può essere delegata dal Municipio ad un servizio dell’Amministrazione comunale.
 
 Persona nota o ignota
-
-4
-
-212.150
-Art. 20
-La Polizia cantonale notifica la morte o il ritrovamento di un cadavere di una persona
-nota o ignota all’ufficiale dello stato civile del circondario della morte o del ritrovamento e all’Ufficio
-dello stato civile.
+Art. 2012 La Polizia cantonale notifica la morte o il ritrovamento di un cadavere di una persona
+nota o ignota all’ufficiale dello stato civile del circondario della morte o del ritrovamento.
 Persona morta e non ritrovata
 1La Polizia cantonale, a conoscenza di circostanze in cui la morte di una persona
 Art. 21
@@ -297,25 +309,47 @@ un termine per il destinatario sono notificate per lettera raccomandata.
 Comunicazioni di diritto cantonale
 1Le decisioni di cambiamento del nome emanate nel Canton Ticino sono notificate
 Art. 26
-dall’Ufficio dello stato civile, alla Polizia cantonale ed al Servizio di coordinamento cantonale in
-materia di casellario giudiziale; se del caso le stesse sono pure notificate alla Sezione della
-circolazione ed alla Sezione della popolazione, Ufficio della migrazione.
-2Le decisioni di adozione emanate nel Canton Ticino sono notificate alla Commissione tutoria
-regionale, al tutore, all’assistente sociale e se del caso alla Sezione della popolazione, Ufficio della
-migrazione.
+dall’Ufficio dello stato civile alla Polizia cantonale ed al Servizio di coordinamento cantonale in
+materia di casellario giudiziale; se del caso le stesse sono pure notificate al Ministero pubblico, alla
+Sezione della circolazione, all’Ufficio di esecuzione ed alla Sezione della popolazione, Ufficio della
+migrazione.13
+2Le decisioni di adozione emanate nel Canton Ticino sono notificate all’autorità di protezione del
+minore e dell’adulto competente, al tutore, all’assistente sociale e se del caso alla Sezione della
+popolazione, Ufficio della migrazione.14
+2bisLe dichiarazioni di cambiamento di sesso con cambiamento di nome se vi sono elementi che lo
+giustificano sono notificate all’Ufficio di esecuzione, alla Polizia cantonale ed alla Sezione della
+popolazione, Ufficio della migrazione. Le dichiarazioni di cambiamento di sesso senza cambiamento
+di nome se vi sono elementi che lo giustificano sono notificate alle autorità competenti per il rilascio
+dei documenti d’identità.15
 3Le decisioni di cambiamento del nome e di adozione di cui ai capoversi precedenti sono pure
 notificate nei casi previsti dall’art. 2 cpv. 2 dell’OSC.
+
+Art. modificato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 414.
+Cpv. modificato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 414.
+14 Cpv. modificato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 414.
+15 Cpv. introdotto dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 414.
+12
+13
+
+5
+
+212.150
+3bisL’Ufficio
+
+dello stato civile comunica all’autorità cantonale competente in materia di
+naturalizzazione le iscrizioni delle decisioni di divorzio avvenute entro otto anni dalla
+naturalizzazione agevolata.16
 4Le comunicazioni sono effettuate mediante una copia completa o un estratto della decisione, a
 seconda delle necessità.
 Luoghi e orari per la celebrazione dei matrimoni e per la conversione cerimoniale delle unioni
-domestiche registrate10
+domestiche registrate17
 1La celebrazione dei matrimoni e la conversione cerimoniale delle unioni domestiche
 Art. 27
 registrate avviene nei locali appositamente designati conformemente agli art. 2 e 3; le cerimonie
-all’aperto, in veicoli fermi o in movimento non sono consentite.11
+all’aperto, in veicoli fermi o in movimento non sono consentite.18
 2La celebrazione dei matrimoni e la conversione cerimoniale delle unioni domestiche registrate
 devono avvenire durante gli orari di apertura del Servizio circondariale o del Comune, non oltre le
-ore 19.00; esse non possono aver luogo le domeniche e i giorni festivi cantonali riconosciuti.12
+ore 19.00; esse non possono aver luogo le domeniche e i giorni festivi cantonali riconosciuti.19
 3È riservata la procedura d’urgenza di cui agli art. 100 cpv. 2 del Codice civile svizzero, 68 cpv. 2 e
 75a cpv. 3 OSC.
 Capitolo quinto
@@ -325,15 +359,6 @@ Art. 28
 Per quanto non sia disciplinato dalle disposizioni federali sono applicabili le norme del
 presente capitolo.
 Rilascio
-Nota marginale modificata dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-12 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-10
-11
-
-5
-
-212.150
 1Il Servizio circondariale rilascia l’atto d’origine sulla base del registro dello stato civile.
 Art. 29
 2L’atto d’origine è trasmesso al titolare del documento, al suo rappresentante legale o, su sua
@@ -342,7 +367,6 @@ minorenni occorre il consenso del rappresentante legale.
 3Il controllo degli atti d’origine rilasciati è effettuato sulla base del registro dello stato civile o, per gli
 atti rilasciati in base ai registri delle famiglie e per quanto possibile, sulla base dei repertori degli atti
 d’origine precedentemente tenuti dagli uffici dello stato civile comunali.
-
 Deposito
 1L’atto d’origine è depositato presso il Comune di domicilio svizzero; esso può anche
 Art. 30
@@ -365,12 +389,24 @@ dichiari, richiamando l’obbligo di dire la verità, che né lui stesso, né al
 possesso del documento precedente.
 5Ricevuta la relativa attestazione, l’autorità competente rilascia un nuovo atto d’origine.
 Tassa
+
+Cpv. introdotto dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2023, 414.
+Nota marginale modificata dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+18 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+19 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+16
+17
+
+6
+
+212.150
 1Il titolare dell’atto d’origine che sollecita il rilascio, la sostituzione o l’aggiornamento
 Art. 32
 dell’atto d’origine è tenuto al pagamento della tassa stabilita dall’ordinanza sugli emolumenti in
-materia di stato civile del 27 ottobre 1999 (OESC).13
+materia di stato civile del 27 ottobre 1999 (OESC).20
 2Allorquando l’atto d’origine è richiesto dal controllo abitanti, l’incasso della tassa di rilascio, che è
 a carico del titolare del documento, avviene presso il servizio richiedente.
+
 Validità
 Art. 33
 Restano valevoli gli atti d’origine rilasciati precedentemente, sino all’eventuale modifica
@@ -392,17 +428,8 @@ unitamente ai relativi disborsi. E’ riservata l’applicazione dell’art. 13 
 4Le competenze cantonali relative alla rinuncia completa o parziale, rispettivamente all’applicazione
 dei supplementi degli emolumenti per la celebrazione dei matrimoni e la conversione cerimoniale
 dell’unione domestica registrata di cui agli art. 3 cpv. 2 e 6 cpv. 2 OESC, sono delegate ai Municipi
-nei casi di cui all’art. 3 cpv. 3.14
+nei casi di cui all’art. 3 cpv. 3.21
 Ufficio dello stato civile
-13
-14
-
-6
-
-Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
-
-212.150
 Art. 35
 L’Ufficio dello stato civile applica le seguenti tasse:
 a) autorizzazione al cambiamento del nome (art. 30 CCS) fino a un massimo di fr. 700.–;
@@ -416,7 +443,7 @@ Le sanzioni giusta l’art. 91 dell’OSC sono pronunciate dall’Ufficio dello 
 Capitolo ottavo
 Norme finali
 
-Norma transitoria – condizioni di nomina dei funzionari di stato civile già in carica
+Norma transitoria - condizioni di nomina dei funzionari di stato civile già in carica
 Art. 37
 L’Ufficio dello stato civile determina l’obbligatorietà al conseguimento dell’attestato
 professionale federale di ufficiale dello stato civile delle persone attive nel settore dello stato civile
@@ -428,10 +455,12 @@ Art. 38
 Entrata in vigore
 Art. 39
 Il presente regolamento, ottenuta l’approvazione del Consiglio federale, è pubblicato nel
-Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.15
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.22
 Pubblicato nel BU 2011, 293.
+Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+22 Entrata in vigore: 17 maggio 2011 - BU 2011, 293.
+20
+21
 
-15
-
-Entrata in vigore: 17 maggio 2011 - BU 2011, 293.
 7
