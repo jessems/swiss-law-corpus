@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Ordonnance du 29 mars 2017 sur les structures de l'armée (OStrA)"
 short: "OStrA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-218-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-218-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les structures de l’armée
 
 (OStrA)
 
-du 29 mars 2017 (État le 1<sup>er</sup> janvier 2023)
+du 29 mars 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -238,7 +238,7 @@ Annexe 1
 |  |  |  | Bataillon de support sanitaire 9 |
 |  | Domaine sanitaire |  |  |
 |  | État-major des Affaires sanitaires |  |  |
-| Base d’aide au commandement |  |  |  |
+| Commandement Cyber |  |  |  |
 |  | Brigade d’aide au commandement 41 |  |  |
 |  |  |  | Commandement d’aide au commandement système/instruction/support |
 |  |  |  | Brigade d’aide au commandement <br>Bataillon d’état-major 41 |

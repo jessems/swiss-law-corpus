@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Verordnung vom 29. März 2017 über die Strukturen der Armee (VSA)"
 short: "VSA"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-218-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-218-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Strukturen der Armee
 
 (VSA)
 
-vom 29. März 2017 (Stand am 1. Januar 2023)
+vom 29. März 2017 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -237,7 +237,7 @@ Anhang 1
 |  |  |  | Sanitätslogistikbataillon 81 |
 |  |  |  | Sanitätssupportbataillon 9 |
 |  | Stab Sanität |  |  |
-| Führungsunterstützungsbasis |  |  |  |
+| Kommando Cyber |  |  |  |
 |  | Führungsunterstützungsbrigade 41 |  |  |
 |  |  |  | Kommando Führungsunterstützung Systeme/Kurse/Support |
 |  |  |  | Führungsunterstützungsbrigade Stabsbataillon 41 |
