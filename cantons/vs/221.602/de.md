@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.602"
 title: "Beschluss betreffend den Erlass eines Normalarbeitsvertrags für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227008/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/259435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33460"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Beschluss
 betreffend den Erlass eines
 Normalarbeitsvertrags für
 hauswirtschaftliche Arbeitnehmer
-vom 14.04.2021 (Stand 01.01.2023)
+vom 14.04.2021 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 359 bis 360 des Obligationenrechts (OR);
@@ -38,8 +38,7 @@ Er regelt die Arbeitsverhältnisse zwischen den privaten Arbeitgebern und
 allen Arbeitnehmern die eine Vollzeitarbeit oder eine Teilzeitarbeit im hauswirtschaftlichem Bereich ausüben.
 2
 
-Im Sinne dieses Normalarbeitsvertrages gelten alle Personen, mit oder
-ohne Unterkunft die in einem privatem Haushalt angestellt sind namentlich:
+Im Sinne dieses Normalarbeitsvertrages gelten alle Personen, mit oder ohne Unterkunft die in einem privatem Haushalt angestellt sind namentlich:
 Hausangestellte, Haushaltshilfen, Küchenhilfen, Koch-Köchin, Gouvernante,
 Personenbetreuung, Kinderbetreuung, Gärtner-Gärtnerin, Chauffeur, Tierbetreuer-betreuerin.
 3
@@ -347,10 +346,10 @@ c) * qualifizierter Arbeitnehmer mit EBA
 d) * qualifizierter Arbeitnehmer mit EFZ
 5
 
-Fr. 19.50
-Fr. 21.40
-Fr. 21.40
-Fr. 23.55
+Fr. 19.95
+Fr. 21.85
+Fr. 21.85
+Fr. 24.05
 
 Als gelernte gelten Arbeitnehmer:
 
@@ -448,46 +447,61 @@ günstigeren Bedingungen für den Arbeitnehmer.
 
 221.602
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdat
-um
+Änderungstabelle - Nach Beschluss
+Beschluss
 14.04.2021
 08.03.2023
 08.03.2023
 08.03.2023
 08.03.2023
+06.03.2024
+06.03.2024
+06.03.2024
+06.03.2024
 
 Inkrafttreten
-
-Element
-
-Änderung
-
-Quelle Publikation
-
 01.05.2021
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
+Element
 Erlass
 Art. 16 Abs. 4, a)
 Art. 16 Abs. 4, b)
 Art. 16 Abs. 4, c)
 Art. 16 Abs. 4, d)
+Art. 16 Abs. 4, a)
+Art. 16 Abs. 4, b)
+Art. 16 Abs. 4, c)
+Art. 16 Abs. 4, d)
 
+Änderung
 Erstfassung
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
+Quelle Publikation
 RO/AGS 2021-041
 RO/AGS 2023-031
 RO/AGS 2023-031
 RO/AGS 2023-031
 RO/AGS 2023-031
+RO/AGS 2024-031
+RO/AGS 2024-031
+RO/AGS 2024-031
+RO/AGS 2024-031
 
 9
 
@@ -497,40 +511,56 @@ RO/AGS 2023-031
 Element
 Erlass
 Art. 16 Abs. 4, a)
+Art. 16 Abs. 4, a)
+Art. 16 Abs. 4, b)
 Art. 16 Abs. 4, b)
 Art. 16 Abs. 4, c)
+Art. 16 Abs. 4, c)
+Art. 16 Abs. 4, d)
 Art. 16 Abs. 4, d)
 
 10
 
-Beschlussdat
-um
+Beschluss
 14.04.2021
 08.03.2023
+06.03.2024
 08.03.2023
+06.03.2024
 08.03.2023
+06.03.2024
 08.03.2023
+06.03.2024
 
 Inkrafttreten
-
-Änderung
-
-Quelle Publikation
-
 01.05.2021
 01.01.2023
+01.01.2024
 01.01.2023
+01.01.2024
 01.01.2023
+01.01.2024
 01.01.2023
+01.01.2024
 
+Änderung
 Erstfassung
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
+Quelle Publikation
 RO/AGS 2021-041
 RO/AGS 2023-031
+RO/AGS 2024-031
 RO/AGS 2023-031
+RO/AGS 2024-031
 RO/AGS 2023-031
+RO/AGS 2024-031
 RO/AGS 2023-031
+RO/AGS 2024-031

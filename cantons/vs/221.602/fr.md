@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.602"
 title: "Beschluss betreffend den Erlass eines Normalarbeitsvertrags für hauswirtschaftliche Arbeitnehmer"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227008/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/259435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33460"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Arrêté
 édictant un contrat-type de travail pour le
 personnel au service de l'économie
 domestique
-du 14.04.2021 (état 01.01.2023)
+du 14.04.2021 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 359 à 360 du Code des obligations (CO);
@@ -72,7 +72,7 @@ Obligations générales du travailleur
 
 Le travailleur est tenu d'accomplir consciencieusement son travail.
 
-Il doit se conformer aux directives du ménage privé et avoir soin du matériel mis à sa disposition.
+Il doit se conformer aux directives du ménage privé et avoir soin du maté riel mis à sa disposition.
 2
 
 Art. 4
@@ -115,7 +115,7 @@ c)
 d)
 
 durant le temps d'essai, à tout moment moyennant un délai de 7 jours;
-après l'expiration du temps d'essai et jusqu'à la fin de la 1re année de
+après l'expiration du temps d'essai et jusqu'à la fin de la 1 re année de
 service, 1 mois à l'avance pour la fin d'un mois;
 dès la 2e année de service, 2 mois à l'avance pour la fin d'un mois;
 dès la 10e année de service, 3 mois à l'avance pour la fin d'un mois.
@@ -342,10 +342,11 @@ c) * employé qualifié avec AFP
 d) * employé qualifié avec CFC
 5
 
-Fr. 19.50
-Fr. 21.40
-Fr. 21.40
-Fr. 23.55
+Fr. 19.95
+
+Fr. 21.85
+Fr. 21.85
+Fr. 24.05
 
 Sont considérés comme employés qualifiés les travailleurs:
 
@@ -410,7 +411,7 @@ Le travailleur peut demander en tout temps à l'employeur un certificat portant 
 de son travail et sa conduite.
 1
 
-A la demande du travailleur, le certificat ne porte que sur la nature et la durée des rapports de travail.
+A la demande du travailleur, le certificat ne porte que sur la nature et la du rée des rapports de travail.
 2
 
 Art. 21
@@ -440,50 +441,60 @@ les conditions plus favorables aux travailleurs.
 221.602
 
 Tableau des modifications par date de décision
-Date
-d'adoption
+Adoption
 14.04.2021
+08.03.2023
+08.03.2023
+08.03.2023
+08.03.2023
+06.03.2024
+06.03.2024
+06.03.2024
+06.03.2024
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
-
-Modification
-
-Source publication
-
 Acte législatif
-
-RO/AGS 2021-041
-
-08.03.2023
-08.03.2023
-08.03.2023
-08.03.2023
-
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-
+Art. 16 al. 4, a)
+Art. 16 al. 4, b)
+Art. 16 al. 4, c)
+Art. 16 al. 4, d)
 Art. 16 al. 4, a)
 Art. 16 al. 4, b)
 Art. 16 al. 4, c)
 Art. 16 al. 4, d)
 
-première
-version
+Modification
+première version
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 modifié
 
+Source publication
+RO/AGS 2021-041
 RO/AGS 2023-031
 RO/AGS 2023-031
 RO/AGS 2023-031
 RO/AGS 2023-031
+RO/AGS 2024-031
+RO/AGS 2024-031
+RO/AGS 2024-031
+RO/AGS 2024-031
 
 9
 
@@ -492,45 +503,57 @@ RO/AGS 2023-031
 Tableau des modifications par disposition
 Elément
 Acte législatif
-
-Date
-d'adoption
-14.04.2021
-
-Entrée en
-vigueur
-01.05.2021
-
+Art. 16 al. 4, a)
 Art. 16 al. 4, a)
 Art. 16 al. 4, b)
+Art. 16 al. 4, b)
+Art. 16 al. 4, c)
 Art. 16 al. 4, c)
 Art. 16 al. 4, d)
-
-08.03.2023
-08.03.2023
-08.03.2023
-08.03.2023
-
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
+Art. 16 al. 4, d)
 
 10
 
+Adoption
+14.04.2021
+08.03.2023
+06.03.2024
+08.03.2023
+06.03.2024
+08.03.2023
+06.03.2024
+08.03.2023
+06.03.2024
+
+Entrée en vigueur
+01.05.2021
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2024
+
 Modification
+première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Source publication
-
-première
-version
-modifié
-modifié
-modifié
-modifié
-
 RO/AGS 2021-041
 RO/AGS 2023-031
+RO/AGS 2024-031
 RO/AGS 2023-031
+RO/AGS 2024-031
 RO/AGS 2023-031
+RO/AGS 2024-031
 RO/AGS 2023-031
+RO/AGS 2024-031
