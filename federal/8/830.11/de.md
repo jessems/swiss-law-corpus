@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Verordnung vom 11. September 2002 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSV)"
 short: "ATSV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2002-569-20230901-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2002-569-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Allgemeinen Teil<br>des Sozialversicherungsrechts
 
 (ATSV)
 
-vom 11. September 2002 (Stand am 1. September 2023)
+vom 11. September 2002 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -113,11 +113,11 @@ Als zusätzliche Ausgabe werden angerechnet:
 
 <sup>2</sup> Der Verzugszins wird monatlich auf dem bis Ende des Vormonats aufgelaufenen Leistungsanspruch berechnet. Die Zinspflicht beginnt am ersten Tag des Monats, in welchem der Anspruch auf Verzugszinsen entstanden ist, und endet am Ende des Monats, in welchem der Zahlungsauftrag erteilt wird.
 
-<sup>3</sup> Ist die Leistung nur teilweise nach Artikel 6 verzugszinspflichtig, so ist der Verzugszins im Zeitpunkt der Nachzahlung auf der gesamten Leistung zu berechnen und entsprechend dem Anteil der verzugszinspflichtigen Leistung an der gesamten Nachzahlung auszurichten.
+<sup>3</sup> Ist die Leistung nur teilweise nach Artikel 6[^11] verzugszinspflichtig, so ist der Verzugszins im Zeitpunkt der Nachzahlung auf der gesamten Leistung zu berechnen und entsprechend dem Anteil der verzugszinspflichtigen Leistung an der gesamten Nachzahlung auszurichten.
 
 # 2. Kapitel: Allgemeine Verfahrensbestimmungen
 
-## 1. Abschnitt:<sup>[^11]</sup> Anforderungen an Spezialistinnen und Spezialisten, die Observationen durchführen (Art. 43a Abs. 9 Bst. c ATSG)
+## 1. Abschnitt:<sup>[^12]</sup> Anforderungen an Spezialistinnen und Spezialisten, die Observationen durchführen (Art. 43a Abs. 9 Bst. c ATSG)
 
 ###### Art. 7a Bewilligungspflicht
 
@@ -129,8 +129,8 @@ Wer für einen Versicherungsträger Observationen durchführen will, benötigt e
 
 Die Bewilligung wird erteilt, wenn:
 
-- a.[^12] im Privatauszug der gesuchstellenden Person nach Artikel 41 des Strafregistergesetzes vom 17. Juni 2016[^13] kein Delikt aufgeführt ist, das einen Bezug zur bewilligungspflichtigen Tätigkeit erkennen lässt;
-- b. die gesuchstellende Person erklärt, dass gegen sie keine hängigen Strafverfahren und keine hängigen oder in den letzten zehn Jahren abgeschlossenen Zivilverfahren wegen einer Persönlichkeitsverletzung nach den Artikeln 28–28*b*des Zivilgesetzbuchs[^14] vorliegen, die einen Bezug zur bewilligungspflichtigen Tätigkeit erkennen lassen und die Gewähr für eine einwandfreie Ausübung dieser Tätigkeit und den guten Ruf beeinträchtigen können;
+- a.[^13] im Privatauszug der gesuchstellenden Person nach Artikel 41 des Strafregistergesetzes vom 17. Juni 2016[^14] kein Delikt aufgeführt ist, das einen Bezug zur bewilligungspflichtigen Tätigkeit erkennen lässt;
+- b. die gesuchstellende Person erklärt, dass gegen sie keine hängigen Strafverfahren und keine hängigen oder in den letzten zehn Jahren abgeschlossenen Zivilverfahren wegen einer Persönlichkeitsverletzung nach den Artikeln 28–28*b*des Zivilgesetzbuchs[^15] vorliegen, die einen Bezug zur bewilligungspflichtigen Tätigkeit erkennen lassen und die Gewähr für eine einwandfreie Ausübung dieser Tätigkeit und den guten Ruf beeinträchtigen können;
 - c. gegen die gesuchstellende Person keine Verlustscheine bestehen;
 - d. die gesuchstellende Person die für die rechtskonforme Durchführung der Observation erforderlichen Rechtskenntnisse in einer geeigneten Aus- oder Weiterbildung erworben hat;
 - e. die gesuchstellende Person in den letzten zehn Jahren eine polizeiliche oder eine gleichwertige Observationsausbildung oder -weiterbildung erfolgreich absolviert hat; und
@@ -158,7 +158,7 @@ Das Gesuch um Bewilligungserteilung ist dem BSV schriftlich einzureichen. Dem Ge
 Die Bewilligungsinhaberinnen und -inhaber sind dazu verpflichtet, dem BSV unverzüglich zu melden:
 
 - a. jede wesentliche Änderung in den für die Bewilligungserteilung massgebenden Verhältnissen;
-- b. wenn gegen sie ein Strafverfahren oder ein Zivilverfahren wegen einer Persönlichkeitsverletzung nach den Artikeln 28–28*b*des Zivilgesetzbuchs[^15] hängig ist, das einen Bezug zur bewilligungspflichtigen Tätigkeit erkennen lässt und die Gewähr für eine einwandfreie Ausübung dieser Tätigkeit und den guten Ruf beeinträchtigen kann.
+- b. wenn gegen sie ein Strafverfahren oder ein Zivilverfahren wegen einer Persönlichkeitsverletzung nach den Artikeln 28–28*b*des Zivilgesetzbuchs[^16] hängig ist, das einen Bezug zur bewilligungspflichtigen Tätigkeit erkennen lässt und die Gewähr für eine einwandfreie Ausübung dieser Tätigkeit und den guten Ruf beeinträchtigen kann.
 
 <sup>2</sup>
 
@@ -179,13 +179,13 @@ Sie kann entzogen werden, wenn die Bewilligungsinhaberin oder der Bewilligungsin
 
 <sup>1</sup> Das BSV erhebt für die Prüfung des Bewilligungsgesuchs eine Gebühr von 700 Franken pro Gesuch.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^16].
+<sup>2</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^17].
 
 ###### Art. 7g Verzeichnis der Bewilligungsinhaberinnen und -inhaber
 
 Das BSV führt ein Verzeichnis der Bewilligungsinhaberinnen und -inhaber.
 
-## 2. Abschnitt:<sup>[^17]</sup> Durchführung der Observation (Art. 43a und 43b ATSG)
+## 2. Abschnitt:<sup>[^18]</sup> Durchführung der Observation (Art. 43a und 43b ATSG)
 
 ###### Art. 7h Ort der Observation
 
@@ -206,7 +206,7 @@ Ein Ort gilt als nicht von einem allgemein zugänglichen Ort aus frei einsehbar,
 
 <sup>3</sup> Zur Standortbestimmung sind nur Instrumente zulässig, die nach ihrem bestimmungsgemässen Gebrauch der Standortbestimmung dienen, namentlich satellitenbasierte Ortungsgeräte. Es dürfen keine Fluggeräte eingesetzt werden.
 
-## 2a. Abschnitt:[^18] Gutachten
+## 2a. Abschnitt:[^19] Gutachten
 
 ###### Art. 7j Einigungsversuch
 
@@ -241,7 +241,7 @@ Die versicherte Person kann mittels einer schriftlichen Erklärung gegenüber de
 
 ###### Art. 7l Verwendung und Vernichtung der Tonaufnahme des Interviews
 
-<sup>1</sup> Die Tonaufnahme darf nur im Verwaltungsverfahren, im Einspracheverfahren (Art. 52 ATSG), während der Revision und der Wiedererwägung (Art. 53 ATSG), im Rechtspflegeverfahren (Art. 56 und 62 ATSG) sowie im Vorbescheidverfahren nach Artikel 57*a* des Bundesgesetzes vom 19. Juni 1959[^19] über die Invalidenversicherung von der versicherten Person, den Auftrag gebenden Versicherungsträgern und den Entscheidbehörden abgehört werden.
+<sup>1</sup> Die Tonaufnahme darf nur im Verwaltungsverfahren, im Einspracheverfahren (Art. 52 ATSG), während der Revision und der Wiedererwägung (Art. 53 ATSG), im Rechtspflegeverfahren (Art. 56 und 62 ATSG) sowie im Vorbescheidverfahren nach Artikel 57*a* des Bundesgesetzes vom 19. Juni 1959[^20] über die Invalidenversicherung von der versicherten Person, den Auftrag gebenden Versicherungsträgern und den Entscheidbehörden abgehört werden.
 
 <sup>2</sup> Die Eidgenössische Kommission für Qualitätssicherung in der medizinischen Begutachtung kann im Rahmen ihrer Aufgaben nach Artikel 7*p* Absätze 4 und 5 die Tonaufnahme abhören.
 
@@ -253,14 +253,14 @@ Die versicherte Person kann mittels einer schriftlichen Erklärung gegenüber de
 
 Medizinische Sachverständige können Gutachten nach Artikel 44 Absatz 1 ATSG erstellen, wenn sie:
 
-- a. über einen Weiterbildungstitel nach Artikel 2 Absatz 1 Buchstaben b und c der Medizinalberufeverordnung vom 27. Juni 2007[^20] verfügen;
-- b. im Register nach Artikel 51 Absatz 1 des Medizinalberufegesetzes vom 23. Juni 2006[^21] eingetragen sind;
+- a. über einen Weiterbildungstitel nach Artikel 2 Absatz 1 Buchstaben b und c der Medizinalberufeverordnung vom 27. Juni 2007[^21] verfügen;
+- b. im Register nach Artikel 51 Absatz 1 des Medizinalberufegesetzes vom 23. Juni 2006[^22] eingetragen sind;
 - c. eine gültige Berufsausübungsbewilligung besitzen oder ihre Meldepflicht erfüllt haben, sofern dies nach Artikel 34 oder 35 des Medizinalberufegesetzes notwendig ist; und
 - d. über mindestens fünf Jahre klinische Erfahrung verfügen.
 
-<sup>2</sup> Fachärztinnen und Fachärzte der allgemeinen inneren Medizin, der Psychiatrie und Psychotherapie, der Neurologie, der Rheumatologie, der Orthopädie, der orthopädischen Chirurgie und der Traumatologie des Bewegungsapparates müssen über das Zertifikat des Vereins Versicherungsmedizin Schweiz (Swiss Insurance Medicine, SIM) verfügen. Ausgenommen sind Chefärztinnen und Chefärzte sowie leitende Ärztinnen und Ärzte in Universitätskliniken.[^22]
+<sup>2</sup> Fachärztinnen und Fachärzte der allgemeinen inneren Medizin, der Psychiatrie und Psychotherapie, der Neurologie, der Rheumatologie, der Orthopädie, der orthopädischen Chirurgie und der Traumatologie des Bewegungsapparates müssen über das Zertifikat des Vereins Versicherungsmedizin Schweiz (Swiss Insurance Medicine, SIM) verfügen. Ausgenommen sind Chefärztinnen und Chefärzte sowie leitende Ärztinnen und Ärzte in Universitätskliniken.[^23]
 
-<sup>3</sup> Neuropsychologische Sachverständige müssen die Anforderungen nach Artikel 50*b* der Verordnung vom 27. Juni 1995[^23] über die Krankenversicherung (KVV) erfüllen.
+<sup>3</sup> Neuropsychologische Sachverständige müssen die Anforderungen nach Artikel 50*b* der Verordnung vom 27. Juni 1995[^24] über die Krankenversicherung (KVV) erfüllen.
 
 <sup>4</sup> Mit der Einwilligung der versicherten Person kann von einzelnen Anforderungen nach den Absätzen 1–3 abgesehen werden, sofern dies sachlich notwendig ist.
 
@@ -317,46 +317,46 @@ Die Kommission gibt sich eine Geschäftsordnung. Diese regelt namentlich folgend
 
 <sup>4</sup> Die Präsidentin oder der Präsident, die Mitglieder der Kommission sowie die Mitarbeitenden des Sekretariats unterliegen der Schweigepflicht nach Artikel 33 ATSG.
 
-## 3. Abschnitt: Aktenführung, -aufbewahrung, -einsicht und -vernichtung sowie Zustellung der Urteile (Art. 43a Abs. 9 Bst. a, 46 und 47 ATSG)[^24]
+## 3. Abschnitt: Aktenführung, -aufbewahrung, -einsicht und -vernichtung sowie Zustellung der Urteile (Art. 43a Abs. 9 Bst. a, 46 und 47 ATSG)[^25]
 
-###### Art. 8[^25] Aktenführung
+###### Art. 8[^26] Aktenführung
 
 <sup>1</sup> Die Akten müssen systematisch und chronologisch geordnet geführt werden.
 
 <sup>2</sup> Es ist ein vollständiges Aktenverzeichnis zu führen, das klare und eindeutige Hinweise auf den Inhalt der einzelnen Unterlagen liefert.
 
-###### Art. 8a[^26] Aktenaufbewahrung
+###### Art. 8a[^27] Aktenaufbewahrung
 
 <sup>1</sup> Die Akten müssen sicher, sachgemäss und vor schädlichen Einwirkungen geschützt aufbewahrt werden.
 
 <sup>2</sup> Sie müssen durch angemessene bauliche, technische und organisatorische Massnahmen vor unberechtigten Zugriffen, vor unprotokollierten Veränderungen und vor Verlust geschützt werden.
 
-###### Art. 8b[^27] Form der Akteneinsicht[^28]
+###### Art. 8b[^28] Form der Akteneinsicht[^29]
 
 <sup>1</sup> Der Versicherer kann die Gewährung der Akteneinsicht von einem schriftlichen Gesuch abhängig machen.
 
-<sup>2</sup> Die Akteneinsicht wird grundsätzlich am Sitz des Versicherers oder seiner Durchführungsorgane gewährt. Auf Wunsch der gesuchstellenden Person kann der Versicherer Kopien der Akten zustellen. Vorbehalten bleiben Artikel 47 Absatz 2 ATSG und Artikel 16 Absatz 2 der Datenschutzverordnung vom 31. August 2022[^29] (DSV).[^30]
+<sup>2</sup> Die Akteneinsicht wird grundsätzlich am Sitz des Versicherers oder seiner Durchführungsorgane gewährt. Auf Wunsch der gesuchstellenden Person kann der Versicherer Kopien der Akten zustellen. Vorbehalten bleiben Artikel 47 Absatz 2 ATSG und Artikel 16 Absatz 2 der Datenschutzverordnung vom 31. August 2022[^30] (DSV).[^31]
 
 <sup>3</sup>
 
 Der Versicherer hat die Akten oder Kopien davon zur Einsichtnahme zuzustellen:
 
 - a. Behörden;
-- b. den anderen Versicherern sowie den Personen, die nach Artikel 2 des Anwaltsgesetzes vom 23. Juni 2000[^31] Parteien vor Gerichtsbehörden vertreten können.
+- b. den anderen Versicherern sowie den Personen, die nach Artikel 2 des Anwaltsgesetzes vom 23. Juni 2000[^32] Parteien vor Gerichtsbehörden vertreten können.
 
-###### Art. 8c[^32] Einsicht in Observationsmaterial
+###### Art. 8c[^33] Einsicht in Observationsmaterial
 
 <sup>1</sup> Informiert der Versicherungsträger die versicherte Person mündlich in den Räumlichkeiten des Versicherungsträgers über die Observation, so gewährt er ihr Einsicht in das vollständige Observationsmaterial und weist sie darauf hin, dass sie Kopien des vollständigen Observationsmaterials verlangen kann.
 
 <sup>2</sup> Informiert der Versicherungsträger die versicherte Person schriftlich über die Observation, so gibt er ihr die Möglichkeit zur Einsichtnahme in das vollständige Observationsmaterial am Sitz des Versicherungsträgers. Er weist sie darauf hin, dass sie Kopien des vollständigen Observationsmaterials verlangen kann.
 
-###### Art. 9 Kosten der Akteneinsicht[^33]
+###### Art. 9 Kosten der Akteneinsicht[^34]
 
 <sup>1</sup> Die Akteneinsicht ist grundsätzlich unentgeltlich.
 
-<sup>2</sup> Eine Gebühr nach der Verordnung vom 10. September 1969[^34] über Kosten und Entschädigungen im Verwaltungsverfahren kann verlangt werden, wenn die Gewährung der Akteneinsicht mit einem besonders grossen Arbeitsaufwand verbunden ist. Vorbehalten bleibt Artikel 19 DSV[^35].[^36]
+<sup>2</sup> Eine Gebühr nach der Verordnung vom 10. September 1969[^35] über Kosten und Entschädigungen im Verwaltungsverfahren kann verlangt werden, wenn die Gewährung der Akteneinsicht mit einem besonders grossen Arbeitsaufwand verbunden ist. Vorbehalten bleibt Artikel 19 DSV[^36].[^37]
 
-###### Art. 9a[^37] Aktenvernichtung
+###### Art. 9a[^38] Aktenvernichtung
 
 <sup>1</sup> Akten, die nicht archivwürdig sind, müssen nach Ablauf der Aufbewahrungsdauer vernichtet werden, soweit das Gesetz nichts anderes bestimmt.
 
@@ -366,11 +366,11 @@ Der Versicherer hat die Akten oder Kopien davon zur Einsichtnahme zuzustellen:
 
 <sup>4</sup> Observationsakten, die unmittelbar im Anschluss an die Observation nicht als Beweismittel für eine Leistungsänderung benötigt werden, müssen innerhalb von drei Monaten nach Rechtskraft der Verfügung (Art. 43*a* Abs. 8 ATSG) vernichtet werden. Die Vernichtung muss der observierten Person schriftlich bestätigt werden.
 
-###### Art. 9b[^38] Zustellung der Urteile
+###### Art. 9b[^39] Zustellung der Urteile
 
 Die Durchführungsstellen stellen den Sachverständigen nach Artikel 44 ATSG, die ein medizinisches Gutachten erstellt haben, eine Kopie der Urteile der kantonalen Versicherungsgerichte, des Bundesverwaltungsgerichts und des Bundesgerichts zu, bei denen ihr Gutachten als Beweismittel verwendet wurde.
 
-## 4. Abschnitt: Einspracheverfahren (Art. 52 ATSG)[^39]
+## 4. Abschnitt: Einspracheverfahren (Art. 52 ATSG)[^40]
 
 ###### Art. 10 Grundsatz
 
@@ -380,8 +380,8 @@ Die Durchführungsstellen stellen den Sachverständigen nach Artikel 44 ATSG, di
 
 Die Einsprache ist schriftlich zu erheben gegen eine Verfügung, die:
 
-- a. der Einsprache nach Artikel 52 ATSG unterliegt und eine Leistung nach dem Bundesgesetz vom 25. Juni 1982[^40] über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung oder deren Rückforderung zum Gegenstand hat;
-- b. von einem Durchführungsorgan der Arbeitssicherheit im Sinne der Artikel 47–51 der Verordnung vom 19. Dezember 1983[^41] über die Verhütung von Unfällen und Berufskrankheiten erlassen wurde.
+- a. der Einsprache nach Artikel 52 ATSG unterliegt und eine Leistung nach dem Bundesgesetz vom 25. Juni 1982[^41] über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung oder deren Rückforderung zum Gegenstand hat;
+- b. von einem Durchführungsorgan der Arbeitssicherheit im Sinne der Artikel 47–51 der Verordnung vom 19. Dezember 1983[^42] über die Verhütung von Unfällen und Berufskrankheiten erlassen wurde.
 
 <sup>3</sup> In allen übrigen Fällen kann die Einsprache wahlweise schriftlich oder bei persönlicher Vorsprache mündlich erhoben werden.
 
@@ -407,11 +407,11 @@ Die Einsprache hat aufschiebende Wirkung, ausser wenn:
 
 <sup>2</sup> Beabsichtigt er, die Verfügung zu Ungunsten der Einsprache führenden Person abzuändern, gibt er ihr Gelegenheit zum Rückzug der Einsprache.
 
-## 5. Abschnitt:<sup>[^42]</sup> Kosten einer unentgeltlichen Rechtsverbeiständung (Art. 37 Abs. 4 ATSG)[^43]
+## 5. Abschnitt:<sup>[^43]</sup> Kosten einer unentgeltlichen Rechtsverbeiständung (Art. 37 Abs. 4 ATSG)[^44]
 
 ###### Art. 12a
 
-Die Artikel 8–13 des Reglements vom 11. Dezember 2006[^44] über die Kosten und Entschädigungen vor dem Bundesverwaltungsgericht sind sinngemäss auf die Anwaltskosten einer Partei anwendbar, welche die unentgeltliche Rechtsverbeiständung geniesst.
+Die Artikel 8–13 des Reglements vom 11. Dezember 2006[^45] über die Kosten und Entschädigungen vor dem Bundesverwaltungsgericht sind sinngemäss auf die Anwaltskosten einer Partei anwendbar, welche die unentgeltliche Rechtsverbeiständung geniesst.
 
 # 3. Kapitel: Rückgriff
 
@@ -423,15 +423,15 @@ Die Versicherungsträger, denen das Rückgriffsrecht nach den Artikeln 72–75 A
 
 ###### Art. 14 Geltendmachung fürdie AHV/IV
 
-<sup>1</sup> Für die Alters- und Hinterlassenenversicherung sowie die Invalidenversicherung macht das BSV unter Mitwirkung der Ausgleichskassen und der IV-Stellen die Rückgriffsansprüche geltend. Es trifft hiefür die nötigen Vereinbarungen mit den Ausgleichskassen und den IV-Stellen.[^45]
+<sup>1</sup> Für die Alters- und Hinterlassenenversicherung sowie die Invalidenversicherung macht das BSV unter Mitwirkung der Ausgleichskassen und der IV-Stellen die Rückgriffsansprüche geltend. Es trifft hiefür die nötigen Vereinbarungen mit den Ausgleichskassen und den IV-Stellen.[^46]
 
 <sup>2</sup> Üben die Schweizerische Unfallversicherungsanstalt oder die Militärversicherung das Rückgriffsrecht aus, machen sie auch die Rückgriffsansprüche der Alters- und Hinterlassenenversicherung sowie der Invalidenversicherung geltend. Das BSV trifft hiefür mit den beiden Sozialversicherern die nötigen Vereinbarungen.
 
 ###### Art. 15 Geltendmachung für die Arbeitslosenversicherung
 
-Für die Arbeitslosenversicherung macht die gemäss dem Bundesgesetz vom 25. Juni 1982[^46] über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung zuständige Durchführungsstelle der Arbeitslosenversicherung die Rückgriffsansprüche geltend. Die Geltendmachung von Rückgriffsansprüchen kann auch durch das Staatssekretariat für Wirtschaft erfolgen.
+Für die Arbeitslosenversicherung macht die gemäss dem Bundesgesetz vom 25. Juni 1982[^47] über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung zuständige Durchführungsstelle der Arbeitslosenversicherung die Rückgriffsansprüche geltend. Die Geltendmachung von Rückgriffsansprüchen kann auch durch das Staatssekretariat für Wirtschaft erfolgen.
 
-###### Art. 16[^47] Verhältnis mehrerer Sozialversicherungen untereinander
+###### Art. 16[^48] Verhältnis mehrerer Sozialversicherungen untereinander
 
 Sind mehrere Sozialversicherungen am Rückgriff beteiligt, so sind sie einander im Verhältnis der von ihnen erbrachten sowie zu erbringenden kongruenten Leistungen ausgleichspflichtig.
 
@@ -444,7 +444,7 @@ Mehrere am Rückgriff beteiligte Versicherungsträger einigen sich auf eine einz
 - c. durch die Krankenversicherung;
 - d. durch die AHV/IV.
 
-# 3a. Kapitel:[^48] Durchführung internationaler Sozialversicherungsabkommen
+# 3a. Kapitel:[^49] Durchführung internationaler Sozialversicherungsabkommen
 
 ## 1. Abschnitt: Bezeichnung der Zuständigkeiten
 
@@ -455,9 +455,9 @@ Mehrere am Rückgriff beteiligte Versicherungsträger einigen sich auf eine einz
 Zuständige Behörden nach Artikel 75*a* ATSG sind:
 
 - a. für alle Leistungen der sozialen Sicherheit mit Ausnahme der Leistungen bei Arbeitslosigkeit: das BSV;
-- b. für Leistungen bei Arbeitslosigkeit: die Ausgleichsstelle der Arbeitslosenversicherung nach Artikel 83 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^49] (AVIG).
+- b. für Leistungen bei Arbeitslosigkeit: die Ausgleichsstelle der Arbeitslosenversicherung nach Artikel 83 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^50] (AVIG).
 
-<sup>2</sup> Sie können Vereinbarungen abschliessen, wenn die Verordnung (EG) Nr. 883/2004[^50] dies vorsieht, namentlich Vereinbarungen nach den Artikeln 16 Absatz 1, 35 Absatz 3, 41 Absatz 2, 65 Absatz 8 und 84 Absatz 4.
+<sup>2</sup> Sie können Vereinbarungen abschliessen, wenn die Verordnung (EG) Nr. 883/2004[^51] dies vorsieht, namentlich Vereinbarungen nach den Artikeln 16 Absatz 1, 35 Absatz 3, 41 Absatz 2, 65 Absatz 8 und 84 Absatz 4.
 
 <sup>3</sup> Sie vertreten die Schweiz bei der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit, beim Fachausschuss für Datenverarbeitung und beim Rechnungsausschuss nach den Artikeln 72–74 der Verordnung (EG) Nr. 883/2004.
 
@@ -465,17 +465,17 @@ Zuständige Behörden nach Artikel 75*a* ATSG sind:
 
 Verbindungsstellen nach Artikel 75*a* ATSG sind:
 
-- a. für Leistungen bei Krankheit und Mutterschaft: die gemeinsame Einrichtung nach Artikel 18 des Bundesgesetzes vom 18. März 1994[^51] über die Krankenversicherung (KVG), soweit sie nicht bereits nach Artikel 19 der Verordnung vom 27. Juni 1995[^52] über die Krankenversicherung (KVV) Verbindungsstelle ist;
+- a. für Leistungen bei Krankheit und Mutterschaft: die gemeinsame Einrichtung nach Artikel 18 des Bundesgesetzes vom 18. März 1994[^52] über die Krankenversicherung (KVG), soweit sie nicht bereits nach Artikel 19 der Verordnung vom 27. Juni 1995[^53] über die Krankenversicherung (KVV) Verbindungsstelle ist;
 - b.
   für Leistungen bei Invalidität:
-  - 1. im Bereich der Invalidenversicherung: die IV-Stelle für Versicherte im Ausland nach Artikel 56 des Bundesgesetzes vom 19. Juni 1995[^53] über die Invalidenversicherung,
-  - 2. im Bereich der beruflichen Vorsorge: der Sicherheitsfonds nach Artikel 54 Absatz 2 Buchstabe a des Bundesgesetzes vom 25. Juni 1982[^54] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG);
+  - 1. im Bereich der Invalidenversicherung: die IV-Stelle für Versicherte im Ausland nach Artikel 56 des Bundesgesetzes vom 19. Juni 1995[^54] über die Invalidenversicherung,
+  - 2. im Bereich der beruflichen Vorsorge: der Sicherheitsfonds nach Artikel 54 Absatz 2 Buchstabe a des Bundesgesetzes vom 25. Juni 1982[^55] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG);
 - c.
   für Leistungen bei Alter und Tod:
-  - 1. im Bereich der Alters- und Hinterlassenenversicherung: die Schweizerische Ausgleichskasse nach Artikel 113 der Verordnung vom 31. Oktober 1947[^55] über die Alters- und Hinterlassenenversicherung (AHVV),
+  - 1. im Bereich der Alters- und Hinterlassenenversicherung: die Schweizerische Ausgleichskasse nach Artikel 113 der Verordnung vom 31. Oktober 1947[^56] über die Alters- und Hinterlassenenversicherung (AHVV),
   - 2. im Bereich der beruflichen Vorsorge: der Sicherheitsfonds;
-- d. für Leistungen bei Arbeitsunfällen und Berufskrankheiten: die Schweizerische Unfallversicherungsanstalt (Suva) nach Artikel 61 des Bundesgesetzes vom 20. März 1981[^56] über die Unfallversicherung;
-- e. für Leistungen bei Arbeitslosigkeit: die Ausgleichsstelle der Arbeitslosenversicherung nach Artikel 83 AVIG[^57];
+- d. für Leistungen bei Arbeitsunfällen und Berufskrankheiten: die Schweizerische Unfallversicherungsanstalt (Suva) nach Artikel 61 des Bundesgesetzes vom 20. März 1981[^57] über die Unfallversicherung;
+- e. für Leistungen bei Arbeitslosigkeit: die Ausgleichsstelle der Arbeitslosenversicherung nach Artikel 83 AVIG[^58];
 - f. für Familienleistungen: das BSV;
 - g. für die Bestimmung der anwendbaren Rechtsvorschriften: das BSV.
 
@@ -483,7 +483,7 @@ Verbindungsstellen nach Artikel 75*a* ATSG sind:
 
 Zuständige Träger nach Artikel 75*a* ATSG sind:
 
-- a. für Leistungen bei Krankheit und Mutterschaft mit Ausnahme der Mutterschaftsentschädigung: der Versicherer nach dem KVG[^58];
+- a. für Leistungen bei Krankheit und Mutterschaft mit Ausnahme der Mutterschaftsentschädigung: der Versicherer nach dem KVG[^59];
 - b.
   für Leistungen bei Invalidität:
   - 1.
@@ -506,21 +506,21 @@ Zuständige Träger nach Artikel 75*a* ATSG sind:
   für Leistungen bei Arbeitsunfällen und Berufskrankheiten:
   - 1. bei unselbstständig Erwerbstätigen: der Unfallversicherer, dem der Arbeitgeber angeschlossen ist,
   - 2. bei selbstständig Erwerbstätigen: der Unfallversicherer, bei dem die betreffende Person versichert ist;
-- f. für Leistungen bei Arbeitslosigkeit: die von der arbeitslosen Person gewählte Arbeitslosenkasse sowie das zuständige Regionale Arbeitsvermittlungszentrum nach Artikel 85*b* AVIG[^59];
+- f. für Leistungen bei Arbeitslosigkeit: die von der arbeitslosen Person gewählte Arbeitslosenkasse sowie das zuständige Regionale Arbeitsvermittlungszentrum nach Artikel 85*b* AVIG[^60];
 - g.
   für Familienleistungen:
-  - 1. nach dem Familienzulagengesetz vom 24. März 2006[^60] (FamZG): die Familienausgleichskassen nach Artikel 14 FamZG,
-  - 2. nach dem Bundesgesetz vom 20. Juni 1952[^61] über die Familienzulagen in der Landwirtschaft: die AHV-Ausgleichskasse;
-- h. für die Vollstreckung ausländischer Forderungen in der Schweiz: die Zentrale Ausgleichsstelle (ZAS) nach Artikel 71 des Bundesgesetzes vom 20. Dezember 1946[^62] über die Alters- und Hinterlassenenversicherung (AHVG);
+  - 1. nach dem Familienzulagengesetz vom 24. März 2006[^61] (FamZG): die Familienausgleichskassen nach Artikel 14 FamZG,
+  - 2. nach dem Bundesgesetz vom 20. Juni 1952[^62] über die Familienzulagen in der Landwirtschaft: die AHV-Ausgleichskasse;
+- h. für die Vollstreckung ausländischer Forderungen in der Schweiz: die Zentrale Ausgleichsstelle (ZAS) nach Artikel 71 des Bundesgesetzes vom 20. Dezember 1946[^63] über die Alters- und Hinterlassenenversicherung (AHVG);
 - i. für die Bestimmung der anwendbaren Rechtsvorschriften: die AHV-Ausgleichskasse.
 
 ###### Art. 17d Aushelfender Träger
 
 <sup>1</sup>
 
-Aushelfende Träger im Sinne der Rechtsakte der EU, die in Anhang II Abschnitt A Ziffern 1–4 des Abkommens vom 21. Juni 1999[^63] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit in der für die Schweiz verbindlichen Fassung aufgeführt sind, sind:
+Aushelfende Träger im Sinne der Rechtsakte der EU, die in Anhang II Abschnitt A Ziffern 1–4 des Abkommens vom 21. Juni 1999[^64] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit in der für die Schweiz verbindlichen Fassung aufgeführt sind, sind:
 
-- a. für Leistungen bei Krankheit und Mutterschaft: die gemeinsame Einrichtung nach Artikel 18 KVG[^64]; soweit sie nicht bereits nach Artikel 19 KVV[^65] aushelfender Träger ist;
+- a. für Leistungen bei Krankheit und Mutterschaft: die gemeinsame Einrichtung nach Artikel 18 KVG[^65]; soweit sie nicht bereits nach Artikel 19 KVV[^66] aushelfender Träger ist;
 - b. für Leistungen bei Arbeitsunfällen und Berufskrankheiten: die Suva.
 
 <sup>2</sup> Sie übernehmen die Aufgaben nach Absatz 1 auch im Rahmen anderer internationaler Abkommen über die soziale Sicherheit.
@@ -608,9 +608,9 @@ Sind die Träger mittels einer Schnittstelle zu einer Fachanwendung an die elekt
 
 <sup>3</sup> Die Bundesstellen nach Artikel 17*e* stellen die Gebühr den Trägern jährlich in Rechnung.
 
-# 4. Kapitel: Übrige Bestimmungen[^66]
+# 4. Kapitel: Übrige Bestimmungen[^67]
 
-###### Art. 18[^67] Besonderer Aufwand bei der Amts- und Verwaltungshilfe (Art. 32 ATSG)
+###### Art. 18[^68] Besonderer Aufwand bei der Amts- und Verwaltungshilfe (Art. 32 ATSG)
 
 <sup>1</sup>
 
@@ -621,11 +621,15 @@ Amts- und Verwaltungshilfe wird abgegolten, wenn:
 
 <sup>2</sup> In den Fällen nach Artikel 32 Absatz 3 ATSG kann die um Datenbekanntgabe ersuchte Stelle eine Gebühr erheben, wenn die Datenbekanntgabe mit einem besonderen Aufwand verbunden ist oder wenn es sich um systematische Anfragen handelt.
 
-###### Art. 18a[^68] Anwendbarkeit der Allgemeinen Gebührenverordnung
+###### Art. 18a[^69] Elektronischer Datenaustausch
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^69].
+Die Aufsichtsbehörde der jeweiligen Sozialversicherung kann das Format und den Kanal der elektronischen Datenübertragung zwischen den Versicherungsträgern und den Bundesbehörden regeln. Sie berücksichtigt dabei aktuelle anerkannte Standards.
 
-###### Art. 18b[^70] Übergangsbestimmungen zur Änderung vom 7. Juni 2019
+###### Art. 18a<sup>bis</sup>[^70] Anwendbarkeit der Allgemeinen Gebührenverordnung
+
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^71].
+
+###### Art. 18b[^72] Übergangsbestimmungen zur Änderung vom 7. Juni 2019
 
 <sup>1</sup> Bei Fehlen der Aus- und Weiterbildungsvoraussetzung nach Artikel 7*b*Absatz 1 Buchstabe e kann die Bewilligung während sechs Monaten ab Inkrafttreten der Änderung vom 7. Juni 2019 für zwei Jahre erteilt werden, wenn die gesuchstellende Person alle übrigen Bewilligungsvoraussetzungen erfüllt und innerhalb der letzten sieben Jahre vor dem Inkrafttreten der Änderung vom 7. Juni 2019 mindestens zwanzig Personenüberwachungen für Sozialversicherungsträger durchgeführt hat.
 
@@ -635,7 +639,7 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 3. November 2021[^71]
+# Übergangsbestimmung zur Änderung vom 3. November 2021[^73]
 
 Sofern ein Zertifikat der SIM nach Artikel 7*m* Absatz 2 erforderlich ist, muss dieses innerhalb von fünf Jahren nach dem Inkrafttreten der Änderung vom 3. November 2021 erworben werden.
 
@@ -649,64 +653,66 @@ Sofern ein Zertifikat der SIM nach Artikel 7*m* Absatz 2 erforderlich ist, muss 
 [^8]: SR 831.30
 [^9]: Fassung gemäss Anhang Ziff. 1 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^10]: Aufgehoben durch Ziff. II 1 der V vom 28. Sept. 2007, mit Wirkung seit 1. Dez. 2007 (AS 2007 5155).
-[^11]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^12]: Fassung gemäss Anhang 10 Ziff. II 25 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^13]: SR 330
-[^14]: SR 210
+[^11]: [AS 2002 3703]
+[^12]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^13]: Fassung gemäss Anhang 10 Ziff. II 25 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^14]: SR 330
 [^15]: SR 210
-[^16]: SR 172.041.1
-[^17]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^18]: Eingefügt durch Anhang Ziff. 1 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^19]: SR 831.20
-[^20]: SR 811.112.0
-[^21]: SR 811.11
-[^22]: Siehe auch die UeB Änd. 03.11.2021 am Schluss des Textes.
-[^23]: SR 832.102
-[^24]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^25]: Fassung gemäss Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^26]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^27]: Ursprünglich Art. 8.
-[^28]: Fassung gemäss Ziff. II der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
-[^29]: SR 235.11
-[^30]: Fassung des dritten Satzes gemäss Anhang 2 Ziff. II 116 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^31]: SR 935.61
-[^32]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^33]: Fassung gemäss Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^34]: SR 172.041.0
-[^35]: SR 235.11
-[^36]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 116 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^37]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^38]: Ursprünglich Art. 9a. Eingefügt durch Ziff. II der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
-[^39]: Fassung gemäss Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^40]: SR 837.0
-[^41]: SR 832.30
-[^42]: Eingefügt durch Ziff. II der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007 (AS 2007 1075).
-[^43]: Fassung gemäss Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^44]: [AS 2006 5305. AS 2008 2209 Art. 22]. Siehe heute: das R vom 21. Febr. 2008 (SR 173.320.2).
-[^45]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
-[^46]: SR 837.0
-[^47]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
-[^48]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
-[^49]: SR 837.0
-[^50]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, in der für die Schweiz gemäss Anhang II des Abkommens vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (SR 0.142.112.681) jeweils verbindlichen Fassung (eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.1) sowie in der für die Schweiz gemäss Anlage 2 Anhang K des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (SR 0.632.31) jeweils verbindlichen Fassung.
-[^51]: SR 832.10
-[^52]: SR 832.102
-[^53]: SR 831.20
-[^54]: SR 831.40
-[^55]: SR 831.101
-[^56]: SR 832.20
-[^57]: SR 837.0
-[^58]: SR 832.10
-[^59]: SR 837.0
-[^60]: SR 836.2
-[^61]: SR 836.1
-[^62]: SR 831.10
-[^63]: SR 0.142.112.681
-[^64]: SR 832.10
-[^65]: SR 832.102
-[^66]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
+[^16]: SR 210
+[^17]: SR 172.041.1
+[^18]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^19]: Eingefügt durch Anhang Ziff. 1 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^20]: SR 831.20
+[^21]: SR 811.112.0
+[^22]: SR 811.11
+[^23]: Siehe auch die UeB Änd. 03.11.2021 am Schluss des Textes.
+[^24]: SR 832.102
+[^25]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^26]: Fassung gemäss Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^27]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^28]: Ursprünglich Art. 8.
+[^29]: Fassung gemäss Ziff. II der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
+[^30]: SR 235.11
+[^31]: Fassung des dritten Satzes gemäss Anhang 2 Ziff. II 116 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^32]: SR 935.61
+[^33]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^34]: Fassung gemäss Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^35]: SR 172.041.0
+[^36]: SR 235.11
+[^37]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 116 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^38]: Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^39]: Ursprünglich Art. 9a. Eingefügt durch Ziff. II der V vom 19. Sept. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3177).
+[^40]: Fassung gemäss Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^41]: SR 837.0
+[^42]: SR 832.30
+[^43]: Eingefügt durch Ziff. II der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007 (AS 2007 1075).
+[^44]: Fassung gemäss Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^45]: [AS 2006 5305. AS 2008 2209 Art. 22]. Siehe heute: das R vom 21. Febr. 2008 (SR 173.320.2).
+[^46]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
+[^47]: SR 837.0
+[^48]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
+[^49]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
+[^50]: SR 837.0
+[^51]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, in der für die Schweiz gemäss Anhang II des Abkommens vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (SR 0.142.112.681) jeweils verbindlichen Fassung (eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.1) sowie in der für die Schweiz gemäss Anlage 2 Anhang K des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (SR 0.632.31) jeweils verbindlichen Fassung.
+[^52]: SR 832.10
+[^53]: SR 832.102
+[^54]: SR 831.20
+[^55]: SR 831.40
+[^56]: SR 831.101
+[^57]: SR 832.20
+[^58]: SR 837.0
+[^59]: SR 832.10
+[^60]: SR 837.0
+[^61]: SR 836.2
+[^62]: SR 836.1
+[^63]: SR 831.10
+[^64]: SR 0.142.112.681
+[^65]: SR 832.10
+[^66]: SR 832.102
 [^67]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
-[^68]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
-[^69]: SR 172.041.1
-[^70]: Ursprünglich: Art. 18a. Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
-[^71]: AS 2021 706
+[^68]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
+[^69]: Eingefügt gemäss Anhang Ziff. 2 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
+[^70]: Ursprünglich: Art. 18a. Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5149).
+[^71]: SR 172.041.1
+[^72]: Ursprünglich: Art. 18a. Eingefügt durch Ziff. I der V vom 7. Juni 2019, in Kraft seit 1. Okt. 2019 (AS 2019 2833).
+[^73]: AS 2021 706
