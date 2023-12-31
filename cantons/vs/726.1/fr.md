@@ -1,980 +1,244 @@
 ---
 jurisdiction: "VS"
 number: "726.1"
-title: "Gesetz betreffend den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
+title: "Gesetz über den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/97228/fr"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/726.1/versions/3248/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19123"
-format: "pdf"
+format: "lexwork"
 ---
 
 726.1
 
-Loi
-concernant l'adhésion du canton du Valais à
-l'accord intercantonal sur les marchés publics
+Loi<br>concernant l'adhésion du canton du Valais à l'accord intercantonal sur les marchés publics du 15 novembre 2019
+
 (LcAIMP)
-du 08.05.2003 (état 01.01.2012)
+
+du 15.03.2023 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
-en exécution de l'accord GATT sur les marchés publics du 15 avril 1994;
-en exécution de l'accord bilatéral de la Suisse avec l'Union européenne sur
-les marchés publics du 21 juin 1999;
-en exécution de la loi fédérale sur le marché intérieur du 6 octobre 1995;
-vu les articles 31 alinéa 3 lettre a, 42 alinéa 2, 54 et 58 de la Constitution
-cantonale;
+
+vu les articles 31, 32, 38 alinéa 2, 42 et 54 de la Constitution cantonale;
+
+vu l'article 41 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-1 Adhésion
-Art. 1
+# 1 Adhésion et dispositions particulières
 
-Adhésion
+###### Art. 1 Déclaration d'adhésion
 
-Le canton du Valais adhère à l'accord intercantonal sur les marchés publics du 25 novembre 1994 (AIMP), révisé le 15 mars 2001.
-1
+<sup>1</sup> Le canton du Valais adhère à l'accord intercantonal sur les marchés publics du 15 novembre 2019 (AIMP).
 
-Art. 2
+###### Art. 2 Exceptions au champ d'application subjectif
 
-Exécution
+<sup>1</sup> Ne sont pas soumises à l'accord intercantonal:
 
-Le Conseil d'Etat édicte par voie d'ordonnance toutes les prescriptions
-utiles en vue de l'exécution de l'AIMP, en particulier dans les domaines suivants:
-1
+- a) la Banque cantonale du Valais, et
+- b) les institutions de prévoyance de droit public du canton et des communes pour les marchés dépendant de leur patrimoine financier.
 
-a)
-b)
-c)
-d)
+###### Art. 3 Langue de l'appel d'offres public et de l'invitation
 
-l'appel d'offres et l'invitation;
-l'aptitude des soumissionnaires;
-les offres;
-les concours et mandats d'études parallèles;
+<sup>1</sup> L'appel d'offres public des marchés soumis aux accords internationaux doit être rédigé en français et en allemand.
 
-* Tableaux des modifications à la fin du document
+<sup>2</sup> L'appel d'offres public des marchés non soumis aux accords internationaux et l'invitation doivent être rédigés au moins dans la langue officielle du lieu d'exécution.
 
-1
+###### Art. 4 Détermination de la valeur des marchés de travaux de construction non soumis aux accords internationaux
 
-726.1
-e)
-f)
+<sup>1</sup> Pour les marchés de travaux de construction du second œuvre et du gros œuvre non soumis aux accords internationaux, la valeur du marché correspond à la valeur de l’ensemble des prestations comprises dans le code des frais de construction (CFC) jusqu’à 3 chiffres, sauf exceptions fixées dans l'ordonnance.
 
-l'adjudication du marché et la conclusion du contrat;
-la surveillance.
+###### Art. 5 Procédure sur invitation
 
-2 Champ d'application
-Art. 3
-1
+<sup>1</sup> Les règles régissant la procédure ouverte sont applicables par analogie à la procédure sur invitation.
 
-Types de marchés
+<sup>2</sup> L’invitation à présenter une offre contient les indications selon l’article 35 AIMP par analogie.
 
-La présente loi s'applique à tous les types de marchés publics.
+###### Art. 6 Procédure de gré à gré
 
-Art. 4
+<sup>1</sup> Si, dans la procédure de gré à gré, l’adjudicateur demande simultanément ou successivement des offres à des fins de comparaison, il ne devrait pas s’adresser à plus de trois soumissionnaires.
 
-Valeur du marché
+<sup>2</sup> Les rondes de rabais sont interdites.
 
-Pour déterminer si le seuil est atteint, la valeur du marché est calculée séparément par type de marchés, à savoir les marchés de fournitures, de
-services ou de construction.
-1
+###### Art. 7 Concours et mandats d’étude parallèles
 
-Pour tous les types de marchés soumis aux traités internationaux, la notion d'ouvrage est appliquée. La valeur d'un marché de construction est définie par la valeur totale des travaux de construction nécessaires à la réalisation d'un ouvrage.
-2
+<sup>1</sup> En matière de construction, de rénovation ou de transformation d'un bâtiment ou d'un ouvrage d'art ainsi que dans le domaine de l'aménagement du territoire ou de l'urbanisme, tout adjudicateur mentionné à l'article 4 alinéa 1 AIMP établit une étude préliminaire dès que la valeur totale du projet qu'il est envisagé d'acquérir est supérieure à 10 millions de francs.
 
-Pour les marchés soumis aux traités internationaux, les marchés de
-construction qui n'atteignent pas séparément la valeur de deux millions de
-francs et, calculés ensemble, ne dépassent pas 20 pour cent de la valeur
-totale de l'ouvrage, sont passés selon les dispositions applicables aux marchés publics (clause de minimis).
-3
+<sup>2</sup> Cette étude préliminaire est destinée à déterminer si un concours ou des mandats d'étude parallèles doivent être organisés. L'organisation de l'étude préliminaire relève de la seule compétence de l'adjudicateur. L'appréciation de l'adjudicateur suite à l'étude préliminaire n'est pas une décision sujette à recours. Pour le surplus, le contenu de l'étude préliminaire est détaillé par voie d'ordonnance.
 
-Pour les marchés non soumis aux traités internationaux, la notion d'ouvrage n'est pas prise en compte. La valeur du marché est définie par l'ensemble des prestations comprises dans le code de frais de construction
-(CFC) jusqu'à trois chiffres.
-4
+<sup>3</sup> L'adjudicateur n'est pas tenu d'organiser un concours ou des mandats d'étude parallèles suite à l'étude préliminaire, même en cas d'obtention de subventions cantonales pour ladite construction, rénovation ou transformation de bâtiment.
 
-Les règles régissant les marchés publics ne doivent pas être contournées
-en divisant le marché.
-5
+###### Art. 8 Conditions de participation
 
-La valeur du marché englobe toutes les formes de rémunération. La taxe
-sur la valeur ajoutée n'est pas prise en compte.
-6
+<sup>1</sup> L’adjudicateur adjuge un marché public uniquement à un soumissionnaire qui prouve que lui-même et les sous-traitants annoncés dans l'offre respectent les conditions de participation.
 
-2
+<sup>2</sup> Lors du dépôt de l'offre, le soumissionnaire et les sous-traitants annoncés dans l'offre doivent déclarer au moyen d'un document officiel établi par le canton qu'ils remplissent les conditions de participation. La charge administrative pour le soumissionnaire doit être réduite au minimum.
 
-726.1
-Art. 5
+<sup>3</sup> Avant l'adjudication, le soumissionnaire pressenti doit transmettre à l’adjudicateur, pour lui-même ainsi que pour les sous-traitants annoncés dans l'offre, toutes les attestations nécessaires à la vérification du respect des conditions de participation. Le soumissionnaire qui ne remplit pas toutes les conditions de participation doit être exclu de la procédure d'adjudication.
 
-Méthodes de calcul particulières
+<sup>4</sup> Le Conseil d'Etat peut fixer par voie d'ordonnance des exceptions à l'obligation de déposer des attestations, notamment lorsque le respect des conditions de participation peut être démontré par d'autres moyens ou lorsqu'il n'existe aucun organe ou autorité à même de délivrer ces attestations. S'il n'existe aucun organe ou autorité pouvant attester le respect d'une condition de participation, le soumissionnaire et les sous-traitants annoncés dans l'offre doivent fournir une autodéclaration.
 
-Si plusieurs marchés de fournitures ou de prestations de services identiques sont passés ou si un marché de fournitures ou de prestations de services est subdivisé en plusieurs marchés séparés de nature semblable
-(lots), la valeur du marché est calculée comme suit:
-1
+<sup>5</sup> Le respect des conventions collectives de travail est attesté par les commissions professionnelles paritaires instituées. Ces dernières peuvent déléguer leurs tâches à des organes publics ou privés.
 
-a)
-b)
+<sup>6</sup> Pour les marchés de services et de fournitures de peu d'importance passés selon la procédure de gré à gré au sens de l'article 21 alinéa 1 AIMP, l'adjudicateur peut renoncer à exiger le dépôt des documents nécessaires à la vérification du respect des conditions de participation. Il peut également pour ces marchés renoncer à la production du document officiel. Le Conseil d'Etat définit par voie d'ordonnance la notion de marchés de peu d'importance.
 
-soit selon la valeur totale effective des marchés répétitifs passés au
-cours des douze derniers mois;
-soit selon la valeur estimée des marchés répétitifs de l'exercice en
-cours ou dans les douze mois qui suivent le premier marché.
+<sup>7</sup> Le procès-verbal d’ouverture des offres est transmis immédiatement après l'ouverture des offres aux soumissionnaires, aux services cantonaux désignés par le Conseil d’Etat ainsi qu’aux commissions professionnelles paritaires compétentes et, sur demande, aux associations professionnelles.
 
-Si un marché contient des options sur des marchés ultérieurs, la valeur
-globale est déterminante.
-2
+###### Art. 9 Respect des conditions de travail
 
-Pour les marchés de fournitures et de prestations de services sous la
-forme de leasing, location ou location-vente, de même que pour les marchés qui ne prévoient pas expressément un prix global, la valeur du marché est calculée comme suit:
-3
+<sup>1</sup> Les soumissionnaires et les sous-traitants annoncés dans l'offre sont tenus de prouver qu’ils respectent la totalité des dispositions de force obligatoire des conventions collectives de travail, les dispositions normatives des conventions collectives de travail ou les dispositions des contrats-types de travail qui leur sont applicables au lieu de leur siège ou de leur établissement. A défaut, ils sont tenus de respecter celles en vigueur au lieu d’exécution.
 
-a)
+<sup>2</sup> En l'absence de dispositions selon l'alinéa 1, les soumissionnaires et les sous-traitants annoncés dans l'offre sont tenus de respecter les salaires usuels au lieu d'exécution.
 
-b)
+<sup>3</sup> L’adjudicateur veille, pour chaque cas particulier, à ce que l’offre du soumissionnaire pressenti ne constitue pas une sous-enchère salariale vis-à-vis des conditions de rémunération du lieu d’exécution.
 
-pour les contrats de durée déterminée la valeur globale estimée pour
-la durée du contrat, dans la mesure où celle-ci s'élève jusqu'à douze
-mois, ou la valeur globale y compris la valeur résiduelle estimée,
-lorsque la durée s'élève à plus de douze mois;
-pour les contrats de durée indéterminée, la valeur calculée pour
-quatre ans.
+<sup>4</sup> L’article 2 alinéa 1 de la loi fédérale sur les travailleurs détachés demeure réservé.
 
-Art. 6
-1
+###### Art. 10 Listes au sens de l'article 26 alinéa 2 AIMP
 
-Adjudicateurs
+<sup>1</sup> Le canton peut établir, en collaboration avec les commissions professionnelles paritaires et d'autres institutions et organisations concernées, des listes servant au contrôle du respect des conditions de participation. Ces listes peuvent être multiprofessionnelles, couvrir un secteur ou se limiter à une profession. Elles peuvent également ne concerner que l'une ou l'autre des conditions de participation.
 
-Les adjudicateurs au sens de cette loi sont:
+<sup>2</sup> Une procédure de contrôle doit assurer le respect des conditions de participation par les entreprises et prestataires inscrits sur ces listes.
 
-a)
-b)
-c)
+<sup>3</sup> Ces listes valent pour tous les adjudicateurs du canton.
 
-d)
-e)
+<sup>4</sup> Le Conseil d’Etat peut rendre obligatoire l’inscription sur une liste au sens de l’article 26 alinéa 2 AIMP pour les marchés passés selon la procédure sur invitation ou de gré à gré au sens de l'article 21 alinéa 1 AIMP, à l'exception des marchés de services et de fournitures de peu d'importance au sens de l'article 8 alinéa 6 de la présente loi.
 
-le canton, ses établissements de droit public et régies ainsi que les
-collectivités de droit public auxquelles il participe;
-les communes municipales et bourgeoisiales ainsi que les associations de communes;
-les organismes ou entreprises, quelle que soit leur forme juridique,
-opérant dans les secteurs de la santé, du social, de l'eau, de l'énergie, de l'environnement, des transports ou des télécommunications,
-et qui figurent sur une liste établie par le Service social de protection
-des travailleurs et des relations du travail, et approuvée par le Conseil
-d'Etat;
-les délégataires de tâches cantonales ou communales pour autant
-qu'ils ne poursuivent aucun but commercial ou industriel;
-les responsables d'objets et de prestations dont le coût total est subventionné à 50 pour cent et plus par des fonds publics.
-3
+###### Art. 11 Sous-traitance
 
-726.1
-2
+<sup>1</sup> L’adjudicateur peut fixer dans l’appel d’offres public ou l’invitation la limitation ou l’exclusion du recours à la sous-traitance.
 
-La Banque cantonale du Valais n'est pas soumise à l'AIMP.
+<sup>2</sup> Si un soumissionnaire envisage de recourir à un ou plusieurs sous-traitants, il doit indiquer lors du dépôt de son offre le type et la part des prestations qu’il prévoit de sous-traiter ainsi que le nom et le siège ou l’établissement de tous les sous-traitants susceptibles d’être impliqués dans la réalisation des prestations.
 
-Art. 7
+<sup>3</sup> Le soumissionnaire est exclu de la procédure marchés publics si l’un des sous-traitants annoncés dans l'offre ne remplit pas les conditions de participation ou les critères d’aptitude fixés par l’adjudicateur.
 
-Listes permanentes
+<sup>4</sup> L’adjudicataire doit annoncer à l’adjudicateur lequel ou lesquels des sous-traitants indiqués dans son offre participeront à l’exécution des prestations. L’annonce doit être faite par écrit avant le début des prestations sous-traitées.
 
-Le canton établit et tient à jour, en collaboration avec les associations professionnelles, les listes permanentes des entreprises et des prestataires
-qualifiés. Les listes peuvent être multiprofessionnelles, couvrir un secteur
-ou se limiter à une profession.
-1
+<sup>5</sup> Le recours à la sous sous-traitance est interdit. A titre exceptionnel, l’adjudicateur peut autoriser dans l’appel d’offres public ou l’invitation le recours à la sous sous-traitance pour autant qu’elle se justifie pour des raisons techniques ou organisationnelles, notamment pour les marchés adjugés à une entreprise générale ou totale. Dans ce cas, un seul niveau de sous-traitance supplémentaire est autorisé.
 
-Pour être inscrit sur ces listes permanentes, le prestataire, respectivement la personne engageant l'entreprise, doit remplir les exigences d'aptitudes professionnelles requises; en outre, l'entreprise doit prouver qu'elle
-est en règle avec ses obligations relatives au paiement des cotisations et
-contributions sociales, et attester qu'elle respecte les conditions de travail
-contenues dans les conventions collectives de travail ou les contrats-types
-de travail au siège ou domicile de l'entreprise en Suisse.
-2
+<sup>6</sup> Les travaux réalisés par des sous-traitants non indiqués lors du dépôt de l’offre peuvent faire l’objet d’une décision de suspension par l’adjudicateur au sens de l’article 15a alinéa 2 lettre d de la loi cantonale d’application de la loi fédérale sur les travailleurs détachés et la loi fédérale sur le travail au noir.
 
-Une ordonnance du Conseil d'Etat définit les critères, la procédure d'inscription, et la surveillance des soumissionnaires inscrits sur ces listes.
-3
+<sup>7</sup> L’adjudicateur peut prendre en considération la proportion du recours à des sous-traitants comme critère d’adjudication.
 
-3 Types de procédure (voir annexe)
-Art. 8
+###### Art. 12 Main-d'œuvre temporaire
 
-Principes
+<sup>1</sup> L'adjudicateur peut limiter dans les documents d'appel d'offre le recours à la main-d'oeuvre temporaire. Si l'adjudicateur limite le recours à la main-d'oeuvre temporaire, cette limite ne peut pas être inférieure à 30 pour cent de l'effectif total du soumissionnaire, respectivement de ses sous-traitants éventuels, affecté à l'exécution de la prestation.
 
-L'adjudicateur peut toujours choisir une procédure de rang supérieur; il en
-respectera alors toutes les règles et conditions.
-1
+<sup>2</sup> Ne sont pas touchés par la limitation de la main-d'oeuvre temporaire, les engagements dits en "payrolling" existants au moment du dépôt de l'offre.
 
-Les marchés de construction du gros œuvre dont la valeur est inférieure à
-300'000 francs peuvent être passés de gré à gré. A partir de 300'000 francs
-et jusqu’à 500'000 francs, ils peuvent être passés selon la procédure sur invitation. Dès 500'000 francs, ils doivent être passés soit selon la procédure
-ouverte, soit selon la procédure sélective. *
-2
+<sup>3</sup> Si l'adjudicateur a limité la main-d'oeuvre temporaire, le soumissionnaire doit démontrer lors du dépôt de l'offre que lui-même et chacun des sous-traitants annoncés dans l'offre seront en mesure de respecter cette exigence. En cas de non-respect de cette exigence, le soumissionnaire doit être exclu.
 
-Les marchés de construction du second œuvre dont la valeur est inférieure à 150'000 francs peuvent être passés de gré à gré. A partir de
-150'000 francs et jusqu’à 250'000 francs, ils peuvent être passés selon la
-procédure sur invitation. Dès 250'000 francs, ils doivent être passés soit
-selon la procédure ouverte, soit selon la procédure sélective. *
-3
+<sup>4</sup> L'adjudicateur indique dans les documents d'appel d'offres les peines conventionnelles que l'adjudicataire est susceptible d'encourir en cas de non-respect.
 
-Les marchés de services dont la valeur est inférieure à 150'000 francs
-peuvent être passés de gré à gré. A partir de 150'000 francs et jusqu’à
-250'000 francs, ils peuvent être passés selon la procédure sur invitation.
-Dès 250'000 francs, ils doivent être passés soit selon la procédure ouverte,
-soit selon la procédure sélective. *
-4
+<sup>5</sup> Le respect des exigences fixées à l'alinéa 1 peut être contrôlé par l'adjudicateur ou par l'Inspection cantonale de l'emploi. Si l'Inspection cantonale de l'emploi constate une violation des exigences fixées à l'alinéa 1, elle porte ce constat à la connaissance de l'adjudicateur.
 
-4
+<sup>6</sup> En cas de violation des exigences fixées à l'alinéa 1, l'adjudicateur peut réclamer les peines conventionnelles prévues. Demeure réservée la révocation de la décision d'adjudication.
 
-726.1
-5
+<sup>7</sup> L'adjudicateur peut prendre en considération la proportion du recours à la main-d'oeuvre temporaire comme critère d'adjudication.
 
-…*
+###### Art. 13 Listes au sens de l'article 28 AIMP
 
-Les marchés de fournitures dont la valeur est inférieure à 100'000 francs
-peuvent être passés de gré à gré. A partir de 100'000 francs et jusqu’à
-250'000 francs, ils peuvent être passés selon la procédure sur invitation.
-Dès 250'000 francs, ils doivent être passés soit selon la procédure ouverte,
-soit selon la procédure sélective. *
-6
+<sup>1</sup> Le canton peut établir et tenir à jour en collaboration avec les associations professionnelles des listes d’entreprises et de prestataires au sens de l’article 28 AIMP.
 
-Aux conditions prévues à l'article 13, ces marchés peuvent être passés
-selon la procédure de gré à gré exceptionnel.
-7
+<sup>2</sup> Pour être inscrits sur ces listes, les entreprises et prestataires doivent notamment remplir des exigences de formation professionnelle définies par voie d’ordonnance.
 
-Art. 9
+<sup>3</sup> Ces listes valent pour tous les adjudicateurs du canton.
 
-Procédure ouverte
+###### Art. 14 Exigence de qualité minimale
 
-L'adjudicateur lance un appel d'offres pour le marché prévu. Chaque intéressé peut présenter une offre.
-1
+<sup>1</sup> L’adjudicateur peut exclure de la procédure marchés publics un soumissionnaire dont l'offre n’atteint pas une note minimale en rapport avec un ou plusieurs critères d’adjudication permettant d’évaluer la qualité. La note minimale à atteindre doit expressément être mentionnée dans l’appel d’offres public respectivement l’invitation ou dans les documents d’appel d’offres.
 
-Art. 10
+<sup>2</sup> Si l'adjudicateur choisit la méthode des deux enveloppes, il doit obligatoirement prévoir une note minimale à atteindre selon l'alinéa 1.
 
-Procédure sélective
+###### Art. 15 Développement durable
 
-L'adjudicateur lance un appel d'offres pour le marché prévu. La procédure
-comporte deux étapes:
-1
+<sup>1</sup> L’adjudicateur prend en compte le développement durable dans ses marchés publics.
 
-a)
-b)
+<sup>2</sup> Il formule à cette fin des exigences techniques, des critères d’aptitude ou des critères d’adjudication.
 
-la sélection des candidats retenus pour présenter des offres;
-l'évaluation des offres.
+<sup>3</sup> Le canton met à disposition un outil de calcul de bilan carbone applicable au lieu du chantier et aux transports de matériel, machines et personnes pour la réalisation de l'objet soumis au marché qui permet de différencier les offres en fonction de leur impact climatique.
 
-Après avoir reçu les demandes de participation, l'adjudicateur sélectionne
-parmi les soumissionnaires qualifiés ceux qu'il retient pour présenter une
-offre.
-2
+<sup>4</sup> Ces exigences et critères ne doivent pas être discriminatoires ou entraver l’accès au marché.
 
-Le nombre des soumissionnaires retenus pour présenter une offre peut
-être limité lorsque ceci est nécessaire pour la réalisation rationnelle de la
-procédure d'adjudication. Ce nombre ne peut être inférieur à trois, lorsqu'il
-existe suffisamment de soumissionnaires adéquats.
-3
+<sup>5</sup> Par souci d’exemplarité, le Conseil d'Etat édicte une directive précisant la manière dont la dimension environnementale est mise en œuvre dans les procédures marchés publics de l’administration cantonale. Pour ce faire, elle intègre des critères précis, pondérables, vérifiables et légers administrativement, notamment des critères d'utilisation de matériaux circulaires, d'efficacité énergétique et d'émission de gaz à effet de serre.
 
-Art. 11
+###### Art. 16 Notification et publication des décisions d’adjudication
 
-Procédure sur invitation
+<sup>1</sup> Dans une procédure ouverte, sélective, sur invitation et de gré à gré selon l'article 21 alinéa 2 AIMP, la décision d'adjudication est notifiée de manière individuelle aux soumissionnaires. Elle doit en même temps être transmise aux services cantonaux désignés par le Conseil d'Etat.
 
-L'adjudicateur demande sans appel d'offres au moins cinq offres à des
-entreprises ou des prestataires qualifiés.
-1
+<sup>2</sup> Toutes les décisions d'adjudication selon l'alinéa 1 doivent être publiées au plus tard 30 jours après l'adjudication du marché.
 
-Art. 12
+###### Art. 17 Fixation et réduction des délais pour les marchés non soumis aux accords internationaux
 
-Procédure de gré à gré
+<sup>1</sup> Pour les marchés non soumis aux accords internationaux, le délai pour la remise des demandes de participation dans la procédure sélective ne peut être inférieur à 20 jours à compter de la publication de l'appel d'offres public.
 
-L'adjudicateur demande une offre directement à une entreprise ou à un
-prestataire.
-1
+<sup>2</sup> En plus de l'exception prévue à l'article 46 alinéa 4 AIMP pour des prestations largement standardisées, l’adjudicateur peut réduire le délai de remise des offres jusqu'à 10 jours:
 
-2
+- a) en cas d'urgence dûment établie;
+- b) lorsqu'il acquiert des prestations nécessaires périodiquement et qu'il a annoncé cette réduction de délai dans un précédent appel d'offres public ou une précédente invitation.
 
-L'adjudication ne peut faire l'objet d'un recours.
+###### Art. 18 Voies de droit
 
-5
+<sup>1</sup> Toutes les décisions au sens de l’article 53 alinéa 1 AIMP prises dans le cadre d’une procédure marchés publics, à l’exception des procédures selon l’article 21 alinéa 1 AIMP, peuvent faire l’objet d’un recours au Tribunal cantonal, indépendamment de la valeur du marché.
 
-726.1
-Art. 13
+# 2 Surveillance
 
-Procédure de gré à gré exceptionnel
+###### Art. 19 Autorité de surveillance
 
-Un marché peut être passé directement et sans appel d'offres si l'une des
-conditions suivantes est remplie:
-1
+<sup>1</sup> Le Conseil d’Etat est l’autorité de surveillance concernant l’application des dispositions sur les marchés publics.
 
-a)
+<sup>2</sup> Il est compétent pour édicter des instructions conformément à l’article 45 alinéa 4 AIMP.
 
-b)
+###### Art. 20 Contrôles des procédures marchés publics
 
-c)
+<sup>1</sup> Chaque adjudicateur procède à un autocontrôle de ses propres procédures marchés publics conformément aux indications du Conseil d’Etat.
 
-d)
+<sup>2</sup> L’organe de contrôle étatique procède à des contrôles des procédures marchés publics. Il conduit librement ses investigations. Il peut notamment procéder à des enquêtes ainsi qu’à des auditions et exiger de l’adjudicateur contrôlé toutes les pièces et renseignements utiles. Si nécessaire, il peut faire appel à des experts.
 
-e)
+<sup>3</sup> L’adjudicateur contrôlé est tenu de collaborer avec l’organe de contrôle étatique.
 
-f)
+<sup>4</sup> L'organe de contrôle étatique publie chaque année un rapport sur les résultats des contrôles effectués.
 
-g)
+# 3 Dispositions finales
 
-h)
+###### Art. 21 Dispositions d'exécution
 
-i)
-j)
+<sup>1</sup> Le Conseil d’Etat édicte par voie d’ordonnance toutes les prescriptions utiles en vue de l’exécution de l’AIMP et de la présente loi d’adhésion.
 
-6
+<sup>2</sup> Il règle en particulier:
 
-aucune offre n'a été présentée dans le cadre d'une procédure ouverte, sélective ou sur invitation ou aucun soumissionnaire ne remplit
-les critères d'aptitude;
-toutes les offres présentées dans le cadre d'une procédure ouverte,
-sélective ou sur invitation ont été concertées ou ne satisfont pas aux
-exigences essentielles de l'appel d'offres;
-un seul soumissionnaire entre en considération en raison des particularités techniques ou artistiques du marché ou pour des motifs relevant du droit de la propriété intellectuelle et aucune alternative convenable n'existe;
-le marché est si urgent en raison d'événements imprévisibles qu'aucune procédure ouverte, sélective ou sur invitation ne peut être introduite;
-des événements imprévisibles font qu'il est nécessaire, pour achever
-ou compléter un travail de construction adjugé sous le régime de la
-libre concurrence, que des prestations supplémentaires soient fournies et que la séparation du marché initial causerait des difficultés importantes à l'adjudicateur pour des raisons techniques ou économiques. La valeur des prestations supplémentaires ne dépassera pas
-la moitié de la valeur du marché initial;
-des prestations pour remplacer, compléter ou accroître des prestations déjà fournies doivent être adjugées au soumissionnaire initial car
-des prestations qui ne sont pas interchangeables avec le matériel ou
-les services existants sont garanties uniquement par ce moyen;
-l'adjudicateur se procure de nouveaux biens (prototypes) ou de nouvelles prestations de service qui sont découvertes ou développées à
-sa demande dans le cadre d'un marché de recherche, d'essai,
-d'étude, d'innovation ou de nouveaux projets;
-l'adjudicateur attribue un nouveau marché semblable de construction
-mais lié à un marché initial adjugé selon la procédure ouverte, sélective ou sur invitation. L'appel d'offres relatif au projet initial doit mentionner qu'il est possible de recourir à la procédure de gré à gré pour
-de telles prestations;
-l'adjudicateur achète les biens sur le marché de produits de base;
-l'adjudicateur peut acquérir les biens à un prix nettement inférieur aux
-prix usuels à la faveur d'une offre avantageuse limitée dans le temps,
-en particulier lors de liquidation;
+- a) le contenu de l’appel d’offres public respectivement de l’invitation pour les concours et les mandats d’étude parallèles, la détermination de la valeur des concours et des mandats d'étude parallèles, les modalités concernant l’organisation et le déroulement de ces procédures ainsi que le contenu et la publication de la décision du jury, respectivement du collège d’experts;
+- b) les conditions et la procédure d’inscription ainsi que la procédure de contrôle des entreprises et prestataires inscrits sur les listes prévues aux articles 10 et 13;
+- c) d'éventuelles exigences supplémentaires relatives au contenu du procès-verbal d'ouverture des offres;
+- d) d’éventuelles exigences supplémentaires relatives au contenu et à la notification des décisions d’adjudication;
+- e) les modalités relatives à la publication des décisions;
+- f) les modalités de l’autocontrôle et du contrôle des procédures marchés publics.
 
-726.1
-k)
+<sup>3</sup> Il désigne les autorités compétentes, à savoir:
 
-l'accomplissement du contrat par le mandataire n'est objectivement
-plus réalisable.
+- a) les services chargés de conseiller et d'informer les adjudicateurs;
+- b) le service en charge des contrôles des procédures marchés publics;
+- c) le service en charge de la statistique des marchés soumis aux accords internationaux prévue à l’article 50 AIMP ainsi que des adjudications de l'administration cantonale;
+- d) les services en charge de la tenue et de la mise à jour des listes prévues aux articles 10 et 13;
+- e) les services auxquels le procès-verbal d'ouverture des offres ainsi que la décision d’adjudication doivent être transmis;
+- f) le service en charge de la collecte et la transmission des informations au sens de l'article 45 alinéa 3 AIMP.
 
-L'adjudicateur dresse un procès-verbal de chaque marché adjugé de gré
-à gré. Le procès-verbal mentionnera:
-2
+<sup>4</sup> Le Conseil d’Etat peut émettre des recommandations à l’intention des adjudicateurs, notamment en ce qui concerne les critères d’adjudication et leur pondération.
 
-a)
-b)
-c)
-d)
+<sup>5</sup> Le Conseil d’Etat consulte au préalable les partenaires concernés avant toute modification notoire des dispositions d’exécution.
 
-le nom de l'adjudicateur;
-la valeur et la nature de la prestation fournie;
-le pays d'origine de la prestation;
-la disposition de l'alinéa premier en vertu de laquelle le marché a été
-adjugé de gré à gré.
+RCV RO/AGS 2023-116
 
-Art. 14
-1
+# Tableau des modifications par date de décision
 
-Concours et mandats d'études parallèles
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 15.03.2023 | 01.01.2024 | Acte législatif | première version | RO/AGS 2023-116 |
 
-Pour l'attribution de mandats, l'adjudicateur peut organiser:
+# Tableau des modifications par disposition
 
-a)
-b)
-c)
-
-des concours portant sur les études;
-des concours portant sur les études et la réalisation;
-des mandats d'études parallèles.
-
-Un jury qualifié évalue les travaux, octroie les prix ainsi que les indemnités
-et propose les mandataires.
-2
-
-Les règles des concours s'appliquent en principe aussi aux mandats
-d'études parallèles pour autant qu'ils soient évalués par un collège d'experts.
-3
-
-4 Voies de droit
-Art. 15
-
-Décisions
-
-Les décisions (art. 15 AIMP) sont des décisions au sens de l'article 5 de la
-loi sur la procédure et la juridiction administratives du 6 octobre 1976
-(LPJA).
-1
-
-Art. 16
-
-Protection juridique
-
-Les décisions rendues en application de cette loi sont susceptibles de recours auprès du Tribunal cantonal. Celui-ci statue de manière définitive.
-1
-
-Le recours dûment motivé, doit être déposé dans les 10 jours dès la notification de la décision.
-2
-
-7
-
-726.1
-La décision du Tribunal cantonal concernant la restitution de l'effet suspensif à un recours doit être prise dans les 20 jours suivant le dépôt du recours.
-3
-
-4
-
-L'article 79a LPJA n'est pas applicable.
-
-Dans les cas de confiscation, les dispositions ordinaires de la procédure
-pénale sont applicables.
-5
-
-Art. 17
-
-Dommages
-
-L'adjudicateur est responsable des dommages qu'il a causés par une décision dont l'illicéité a été constatée par l'instance de recours.
-1
-
-La responsabilité selon l'alinéa 1 se limite aux dépenses que le soumissionnaire a subies en relation avec la procédure d'adjudication et de recours.
-2
-
-La loi sur la responsabilité des collectivités publiques et de leurs agents
-du 10 mai 1978 est applicable.
-3
-
-Pour les adjudicateurs privés, le Code suisse des obligations est applicable.
-4
-
-5 Surveillance et information
-Art. 18 *
-
-Surveillance et conseils
-
-La surveillance de l’application des dispositions sur les marchés publics
-est assurée par l’Etat.
-1
-
-En outre, chaque adjudicateur procède à un autocontrôle de ses propres
-adjudications.
-2
-
-Dans les secteurs où il existe des conventions collectives de travail, le
-contrôle du respect des dispositions relatives à la protection des travailleurs
-et aux conditions de travail au lieu d’exécution ou domicile de l’entreprise
-en Suisse est effectué par les commissions paritiaires. Dans les autres secteurs, le contrôle du respect des dispositions relatives à la protection des
-travailleurs et aux conditions de travail est assuré par un service de l’Etat.
-Cela est valable tant durant la procédure de passation qu’après l’adjudication.
-3
-
-L’Etat conseille les adjudicateurs au sens de la loi dans des questions juridiques ayant trait au déroulement des procédures d’adjudication.
-4
-
-8
-
-726.1
-Le Conseil d’Etat règle les modalités de la surveillance et de l’autocontrôle.
-5
-
-Art. 19
-
-Mesures et sanctions prises par l'adjudicateur *
-
-En cas de violation des dispositions en matière de marchés publics, l’adjudicateur peut prendre à l’encontre des soumissionnaires les mesures administratives suivantes: *
-1
-
-a)
-b)
-c)
-
-l'exclusion de l'offre;
-la révocation de l'adjudication;
-l'exclusion du soumissionnaire de toute participation à une procédure
-de passation de marché pour une durée maximale de cinq ans.
-d) * …
-e) * …
-En plus des mesures administratives, le canton et les communes municipales peuvent prononcer une amende n’excédant pas 50'000 francs en raison d’agissements allant à l’encontre des objectifs visés par la procédure.
-La négligence est également punissable. *
-2
-
-En outre, le canton et les communes municipales peuvent demander la
-confiscation du bénéfice illicite selon l’article 59 du Code pénal suisse (CP).
-Le produit de la confiscation et des amendes est versé à l’Etat ou à la com mune si l’adjudication relève de son autorité. *
-3
-
-Art. 20
-1
-
-Information
-
-L'appel d'offres et les listes permanentes doivent être entièrement publiés.
-
-Toutes les adjudications, hormis celles passées selon la procédure de gré
-à gré selon l'article 12, doivent être publiées.
-2
-
-Tous les adjudicateurs ont l’obligation d’aviser l’organe de contrôle étatique (art. 18 al. 1) du début de toute procédure sur invitation et de gré à
-gré exceptionnel. *
-3
-
-Les procès-verbaux d’ouverture sont transmis au service de la protection
-des travailleurs et des relations du travail ainsi qu’aux commissions paritaires compétentes. *
-4
-
-Le Conseil d’Etat publie chaque année un rapport sur le résultat des
-contrôles effectués. *
-5
-
-9
-
-726.1
-6 Dispositions finales
-Art. 21
-
-Dispositions transitoires
-
-La loi s'applique aux adjudications dont l'appel d'offres ou l'invitation ont
-été faits après son entrée en vigueur.
-1
-
-Art. 22
-
-Abrogation du droit existant
-
-La loi concernant l'adhésion du canton du Valais à l'accord intercantonal
-sur les marchés publics du 20 mai 1996 et la loi sur les marchés publics du
-23 juin 1998 sont abrogées.
-1
-
-Art. 23
-
-Entrée en vigueur
-
-La présente loi, édictée en application du droit fédéral, n'est pas soumise
-au vote du peuple.
-1
-
-2
-
-Elle entre en vigueur au 1er juin 2003.
-
-A1 Annexe 1
-Art. A1-1 * Seuils pour les marchés publics
-1
-
-Types de
-procédure
-
-Fournitures
-
-Procédure de jusqu'à Fr.
-gré à gré
-100'000
-
-Services
-
-ConstrucConstruction: Second tion: Gros
-œuvre
-œuvre
-
-jusqu'à Fr.
-150'000
-
-jusqu'à Fr.
-150'000
-
-jusqu'à Fr.
-300'000
-
-Procédure
-sur invitation
-
-Fr. 100'000 à Fr. 150'000 à Fr. 150'000 à Fr. 300'000 à
-Fr. 250'000
-Fr. 250'000
-Fr. 250'000
-Fr. 500'000
-
-Procédure
-ouverte/sélective
-
-dès Fr.
-250'000
-
-10
-
-dès Fr.
-250'000
-
-dès Fr.
-250'000
-
-dès Fr.
-500'000
-
-726.1
-
-Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-08.05.2003
-
-Entrée en
-vigueur
-01.06.2003
-
-Acte législatif
-
-BO/Abl. 23/2003
-
-15.09.2011
-
-01.01.2012
-
-Art. 8 al. 2
-
-première
-version
-modifié
-
-15.09.2011
-
-01.01.2012
-
-Art. 8 al. 3
-
-modifié
-
-15.09.2011
-
-01.01.2012
-
-Art. 8 al. 4
-
-modifié
-
-15.09.2011
-
-01.01.2012
-
-Art. 8 al. 5
-
-abrogé
-
-15.09.2011
-
-01.01.2012
-
-Art. 8 al. 6
-
-modifié
-
-15.09.2011
-
-01.01.2012
-
-Art. 18
-
-15.09.2011
-
-01.01.2012
-
-Art. 19
-
-révisé
-totalement
-titre modifié
-
-15.09.2011
-
-01.01.2012
-
-Art. 19 al. 1
-
-modifié
-
-15.09.2011
-
-01.01.2012
-
-Art. 19 al. 1, d)
-
-abrogé
-
-15.09.2011
-
-01.01.2012
-
-Art. 19 al. 1, e)
-
-abrogé
-
-15.09.2011
-
-01.01.2012
-
-Art. 19 al. 2
-
-modifié
-
-15.09.2011
-
-01.01.2012
-
-Art. 19 al. 3
-
-modifié
-
-15.09.2011
-
-01.01.2012
-
-Art. 20 al. 3
-
-introduit
-
-15.09.2011
-
-01.01.2012
-
-Art. 20 al. 4
-
-introduit
-
-15.09.2011
-
-01.01.2012
-
-Art. 20 al. 5
-
-introduit
-
-15.09.2011
-
-01.01.2012
-
-Art. A1-1
-
-révisé
-totalement
-
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-
-11
-
-726.1
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-08.05.2003
-
-Entrée en
-vigueur
-01.06.2003
-
-Modification
-
-Source publication
-BO/Abl. 23/2003
-
-01.01.2012
-
-première
-version
-modifié
-
-Art. 8 al. 2
-
-15.09.2011
-
-Art. 8 al. 3
-
-15.09.2011
-
-01.01.2012
-
-modifié
-
-Art. 8 al. 4
-
-15.09.2011
-
-01.01.2012
-
-modifié
-
-Art. 8 al. 5
-
-15.09.2011
-
-01.01.2012
-
-abrogé
-
-Art. 8 al. 6
-
-15.09.2011
-
-01.01.2012
-
-modifié
-
-Art. 18
-
-15.09.2011
-
-01.01.2012
-
-Art. 19
-
-15.09.2011
-
-01.01.2012
-
-révisé
-totalement
-titre modifié
-
-Art. 19 al. 1
-
-15.09.2011
-
-01.01.2012
-
-modifié
-
-Art. 19 al. 1, d)
-
-15.09.2011
-
-01.01.2012
-
-abrogé
-
-Art. 19 al. 1, e)
-
-15.09.2011
-
-01.01.2012
-
-abrogé
-
-Art. 19 al. 2
-
-15.09.2011
-
-01.01.2012
-
-modifié
-
-Art. 19 al. 3
-
-15.09.2011
-
-01.01.2012
-
-modifié
-
-Art. 20 al. 3
-
-15.09.2011
-
-01.01.2012
-
-introduit
-
-Art. 20 al. 4
-
-15.09.2011
-
-01.01.2012
-
-introduit
-
-Art. 20 al. 5
-
-15.09.2011
-
-01.01.2012
-
-introduit
-
-Art. A1-1
-
-15.09.2011
-
-01.01.2012
-
-révisé
-totalement
-
-12
-
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 15.03.2023 | 01.01.2024 | première version | RO/AGS 2023-116 |
