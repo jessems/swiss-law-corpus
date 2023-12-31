@@ -1,27 +1,25 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2023"
+title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2024"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224267/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Ordonnance concernant la fixation des échelles
-de traitement du personnel de l'Etat pour l'année 2023
-du 12.12.2022 (version entrée en vigueur le 01.01.2023)
+de traitement du personnel de l'Etat pour l'année 2024
+du 12.12.2023 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 81 de la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
 Considérant:
 L'indice suisse des prix à la consommation, qui sert de référence au calcul du
-renchérissement des traitements du personnel de l'Etat s'élève en novembre
-2022 à 112,6 points (base mai 2000). Par rapport au mois de novembre 2010
-(109,6 points), il a progressé de 3 points, ce qui correspond à une augmentation de 2,74 %. Les salaires du personnel de l'Etat seront donc adaptés au
-1er janvier 2023 à hauteur de 2,74 %.
+renchérissement s'élève au mois de novembre 2023 à 114,2 points (base mai
+2000 = 100 pts). Par rapport au mois de novembre 2022 (112,6 pts), il a progressé de 1,6 points, ce qui correspond à une augmentation de 1,42 % environ. Les salaires du personnel de l'Etat seront donc adaptés au 1 er janvier 2024 à hauteur de 1,42 %.
 Sur la proposition de la Direction des finances,
 
 Arrête:
@@ -29,12 +27,12 @@ Art. 1
 Adaptation des échelles de traitement
 1
 L'échelle générale des traitements et l'échelle spéciale des traitements du
-personnel de l'Etat (échelles de traitement) sont adaptées à raison de 2,74 %.
+personnel de l'Etat (échelles de traitements) sont adaptées à raison de 1,42 %.
 Art. 2
-Echelle générale au 1er janvier 2023
+Echelle générale au 1er janvier 2024
 1
 L'échelle générale déterminante pour la fixation du traitement de base du
-personnel de l'Etat au 1er janvier 2023 est consignée dans le tableau suivant:
+personnel de l'Etat au 1er janvier 2024 est consignée dans le tableau suivant:
 Echelle Minimum en Fr. Minimum en Fr. (y c. 13e Maximum en
 salaire)
 Fr.
@@ -44,63 +42,63 @@ Fr. (y c. 13e salaire)
 
 01
 
-42'313.80
+42'915.00
 
-45'839.95
+46'491.25
 
-61'041.00
+61'908.60
 
-66'127.75
+67'067.65
 
 02
 
-43'192.20
+43'806.00
 
-46'791.55
+47'456.50
 
-63'001.20
+63'896.40
 
-68'251.30
+69'221.10
 
 03
 
-44'178.00
+44'806.20
 
-47'859.50
+48'540.05
 
-65'121.60
+66'047.40
 
-70'548.40
+71'551.35
 
 04
 
-45'277.20
+45'921.00
 
-49'050.30
+49'747.75
 
-67'329.00
+68'285.40
 
-72'939.75
+73'975.85
 
 05
 
-46'489.80
+47'150.40
 
-50'363.95
+51'079.60
 
-69'703.80
+70'694.40
 
-75'512.45
+76'585.60
 
 06
 
-47'830.20
+48'510.00
 
-51'816.05
+52'552.50
 
-72'097.80
+73'122.60
 
-78'105.95
+79'216.15
 
 1
 
@@ -116,306 +114,306 @@ Fr. (y c. 13e salaire)
 
 07
 
-49'272.60
+49'972.80
 
-53'378.65
+54'137.20
 
-74'675.40
+75'736.80
 
-80'898.35
+82'048.20
 
 08
 
-50'844.60
+51'567.00
 
-55'081.65
+55'864.25
 
-77'328.00
+78'426.60
 
-83'772.00
+84'962.15
 
 09
 
-52'516.80
+53'263.20
 
-56'893.20
+57'701.80
 
-80'054.40
+81'192.00
 
-86'725.60
+87'958.00
 
 10
 
-54'334.20
+55'106.40
 
-58'862.05
+59'698.60
 
-82'899.00
+84'076.80
 
-89'807.25
+91'083.20
 
 11
 
-56'275.20
+57'075.00
 
-60'964.80
+61'831.25
 
-85'920.60
+87'141.60
 
-93'080.65
+94'403.40
 
 12
 
-58'333.80
+59'163.00
 
-63'194.95
+64'093.25
 
-89'114.40
+90'380.40
 
-96'540.60
+97'912.10
 
 13
 
-60'459.60
+61'318.80
 
-65'497.90
+66'428.70
 
-92'374.80
+93'687.60
 
-100'072.70
+101'494.90
 
 14
 
-62'753.40
+63'645.00
 
-67'982.85
+68'948.75
 
-95'722.20
+97'082.40
 
-103'699.05
+105'172.60
 
 15
 
-65'170.80
+66'097.20
 
-70'601.70
+71'605.30
 
-99'167.40
+100'576.20
 
-107'431.35
+108'957.55
 
 16
 
-67'725.60
+68'688.00
 
-73'369.40
+74'412.00
 
-102'775.80
+104'236.20
 
-111'340.45
+112'922.55
 
 17
 
-70'407.60
+71'408.40
 
-76'274.90
+77'359.10
 
-106'457.40
+107'970.60
 
-115'328.85
+116'968.15
 
 18
 
-73'221.00
+74'261.40
 
-79'322.75
+80'449.85
 
-110'298.00
+111'865.20
 
-119'489.50
+121'187.30
 
 19
 
-76'124.40
+77'206.20
 
-82'468.10
+83'640.05
 
-114'309.60
+115'933.80
 
-123'835.40
+125'594.95
 
 20
 
-79'192.20
+80'317.80
 
-85'791.55
+87'010.95
 
-118'485.60
+120'169.20
 
-128'359.40
+130'183.30
 
 21
 
-82'378.20
+83'548.20
 
-89'243.05
+90'510.55
 
-122'832.60
+124'578.00
 
-133'068.65
+134'959.50
 
 22
 
-85'698.60
+86'916.00
 
-92'840.15
+94'159.00
 
-127'369.80
+129'179.40
 
-137'983.95
+139'944.35
 
 23
 
-89'170.20
+90'437.40
 
-96'601.05
+97'973.85
 
-132'057.60
+133'933.80
 
-143'062.40
+145'094.95
 
 24
 
-92'762.40
+94'080.60
 
-100'492.60
+101'920.65
 
-136'839.00
+138'783.00
 
-148'242.25
+150'348.25
 
 25
 
-96'492.60
+97'863.60
 
-104'533.65
+106'018.90
 
-141'811.80
+143'827.20
 
-153'629.45
+155'812.80
 
 26
 
-100'372.80
+101'799.00
 
-108'737.20
+110'282.25
 
-146'962.20
+149'050.20
 
-159'209.05
+161'471.05
 
 27
 
-104'397.60
+105'881.40
 
-113'097.40
+114'704.85
 
-152'230.20
+154'393.20
 
-164'916.05
+167'259.30
 
 28
 
-108'566.40
+110'109.00
 
-117'613.60
+119'284.75
 
-157'695.60
+159'936.60
 
-170'836.90
+173'264.65
 
 29
 
-112'813.80
+114'417.00
 
-122'214.95
+123'951.75
 
-163'294.80
+165'615.00
 
-176'902.70
+179'416.25
 
 30
 
-117'240.00
+118'906.20
 
-127'010.00
+128'815.05
 
-169'099.20
+171'502.20
 
-183'190.80
+185'794.05
 
 31
 
-121'816.20
+123'547.20
 
-131'967.55
+133'842.80
 
-175'026.60
+177'513.60
 
-189'612.15
+192'306.40
 
 32
 
-126'552.00
+128'350.20
 
-137'098.00
+139'046.05
 
-181'059.60
+183'632.40
 
-196'147.90
+198'935.10
 
 33
 
-131'440.80
+133'308.60
 
-142'394.20
+144'417.65
 
-187'326.60
+189'988.20
 
-202'937.15
+205'820.55
 
 34
 
-136'467.00
+138'406.20
 
-147'839.25
+149'940.05
 
-193'812.00
+196'566.00
 
-209'963.00
+212'946.50
 
 35
 
-141'635.40
+143'647.80
 
-153'438.35
+155'618.45
 
-200'385.60
+203'233.20
 
-217'084.40
+220'169.30
 
 36
 
-146'911.80
+148'999.20
 
-159'154.45
+161'415.80
 
-207'202.20
+210'147.00
 
-224'469.05
+227'659.25
 
 L'échelle correspond à l'indice des prix à la consommation de novembre
-2022, soit 112,6 points (base mai 2000 = 100 pts).
+2023, soit 114,2 points (base mai 2000 = 100 pts).
 2
 
 2
@@ -425,10 +423,10 @@ L'échelle correspond à l'indice des prix à la consommation de novembre
 Personnel de l'Etat, échelles de traitements – O
 
 Art. 3
-Echelle spéciale au 1er janvier 2023
+Echelle spéciale au 1er janvier 2024
 1
 L'échelle spéciale déterminante pour la fixation du traitement de base de
-certaines catégories de personnel de l'Etat au 1er janvier 2023 est consignée
+certaines catégories de personnel de l'Etat au 1er janvier 2024 est consignée
 dans le tableau suivant:
 Echelle Minimum en Fr. Minimum en Fr. (y c. 13e salaire)
 
@@ -439,38 +437,38 @@ Fr. (y c. 13e salaire)
 
 H01
 
-152'374.80
+154'540.20
 
-165'072.70
+167'418.55
 
-214'124.40 231'968.10
+217'167.00 235'264.25
 
 H02
 
-158'015.40
+160'260.60
 
-171'183.35
+173'615.65
 
-221'332.80 239'777.20
+224'477.40 243'183.85
 
 H03
 
-163'791.60
+166'119.00
 
-177'440.90
+179'962.25
 
-228'568.20 247'615.55
+231'816.00 251'134.00
 
 H04
 
-169'720.80
+172'132.80
 
-183'864.20
+186'477.20
 
-236'064.60 255'736.65
+239'419.20 259'370.80
 
 L'échelle correspond à l'indice des prix à la consommation de novembre
-2022, soit 112,6 points (base mai 2000 = 100 pts).
+2023, soit 114,2 points (base mai 2000 = 100 pts).
 2
 
 Art. 4
@@ -489,7 +487,7 @@ Adoption
 
 Elément touché
 
-12.12.2022
+12.12.2023
 
 Acte
 
@@ -499,17 +497,17 @@ acte de base
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
 Source (ROF depuis 2002)
 
-2022_131
+2023_117
 
 Tableau des modifications – Par article
 Elément touché
@@ -520,8 +518,8 @@ modification
 acte de base
 
 Adoption
-12.12.2022
+12.12.2023
 
 4
 
-2022_131
+2023_117
