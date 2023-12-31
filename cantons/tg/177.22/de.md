@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/237248/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Grossen Rates über die Besoldung des
 Staatspersonals (Besoldungsverordnung; BesVO)
-vom 18. November 1998 (Stand 1. Januar 2023)
+vom 18. November 1998 (Stand 1. Januar 2024)
 
 1. Allgemeine Bestimmungen
 1.1. Grundlagen
@@ -1054,6 +1054,10 @@ Polizei-Beamter oder Polizei-Beamtin
 BesVO
 
 Anhang 2: Lohntabelle gemäss § 9 Abs. 2
+
+1)
+
+Stand: 2024
 Lohnklasse
 27
 26
@@ -1083,68 +1087,65 @@ Lohnklasse
 02
 01
 
-1)
-
 Jahresgrundbesoldung inklusive 13. Monatslohn
 Minimum
 Maximum
-Fr. 151'585
-Fr. 224'345
-Fr. 145'211
-Fr. 214'914
-Fr. 136'748
-Fr. 202'380
-Fr. 126'365
-Fr. 187'021
-Fr. 114'845
-Fr. 169'971
-Fr. 107'334
-Fr. 158'850
-Fr. 100'406
-Fr. 148'606
-Fr. 94'017
-Fr. 139'144
-Fr. 88'134
-Fr. 130'435
-Fr. 82'728
-Fr. 122'433
-Fr. 77'751
-Fr. 115'076
-Fr. 73'204
-Fr. 108'347
-Fr. 69'180
-Fr. 102'388
-Fr. 65'494
-Fr. 96'935
-Fr. 62'099
-Fr. 91'913
-Fr. 59'012
-Fr. 87'335
-Fr. 56'232
-Fr. 83'219
-Fr. 53'636
-Fr. 79'379
-Fr. 51'301
-Fr. 75'923
-Fr. 49'289
-Fr. 72'943
-Fr. 47'415
-Fr. 70'179
-Fr. 45'726
-Fr. 67'675
-Fr. 44'236
-Fr. 65'463
-Fr. 42'915
-Fr. 63'512
-Fr. 41'748
-Fr. 61'792
-Fr. 40'734
-Fr. 60'287
-Fr. 39'904
-Fr. 59'058
+Fr. 153'859
+Fr. 227'710
+Fr. 147'390
+Fr. 218'138
+Fr. 138'799
+Fr. 205'416
+Fr. 128'260
+Fr. 189'826
+Fr. 116'567
+Fr. 172'521
+Fr. 108'944
+Fr. 161'233
+Fr. 101'913
+Fr. 150'835
+Fr. 95'427
+Fr. 141'232
+Fr. 89'456
+Fr. 132'392
+Fr. 83'968
+Fr. 124'269
+Fr. 78'917
+Fr. 116'801
+Fr. 74'302
+Fr. 109'973
+Fr. 70'218
+Fr. 103'924
+Fr. 66'476
+Fr. 98'389
+Fr. 63'031
+Fr. 93'291
+Fr. 59'897
+Fr. 88'645
+Fr. 57'075
+Fr. 84'467
+Fr. 54'440
+Fr. 80'570
+Fr. 52'071
+Fr. 77'062
+Fr. 50'029
+Fr. 74'037
+Fr. 48'126
+Fr. 71'231
+Fr. 46'411
+Fr. 68'690
+Fr. 44'900
+Fr. 66'445
+Fr. 43'559
+Fr. 64'465
+Fr. 42'374
+Fr. 62'719
+Fr. 41'345
+Fr. 61'191
+Fr. 40'503
+Fr. 59'944
 
 1) Es handelt sich um die vom Grossen Rat am 18. November 1998 festgelegten Be-
 
-träge, angepasst an die generellen Besoldunganpassungen gemäss § 10a und § 6
-BesVO. Letzte Anpassung mit RRB Nr. 745 vom 13. Dezember 2022 per 1. Januar
-2023.
+träge (LIK 101.8, Basis Mai 1993=100), angepasst an die generellen Besoldungsanpassungen gemäss § 10a und § 6 BesVO.
+Aktuelle Tabelle: https://personalamt.tg.ch/lohntabelle
