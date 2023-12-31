@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "177.410"
 title: "Verordnung über die Honorare der Anwälte"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/177.410/versions/1146/show_as_json"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/177.410/versions/2239/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1359"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Honorare der Anwälte \*
 
 (AnwHV)
 
-vom 07.10.2002 (Stand 01.12.2014)
+vom 07.10.2002 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -33,6 +33,8 @@ beschliesst:
 - b) der Verwaltungsrechtspflege, wenn ein Gericht zuständig ist oder wenn ein gesetzlicher Anspruch auf Ersatz der ausseramtlichen Kosten besteht.
 
 <sup>2</sup> Die Bestimmungen dieser Honorarordnung werden in Steuerstreitigkeiten vor Verwaltungsgericht (Art. 14 VerwGG) auf den eidgenössisch dipl. Steuerexperten[^1] sachgemäss angewendet. \*
+
+<sup>3</sup> Die in dieser Honorarordnung genannten Beträge lauten auf Schweizer Franken. \*
 
 ###### Art. 2 Verbindlichkeit
 
@@ -62,11 +64,11 @@ beschliesst:
 
 ###### Art. 7 Rechtliches Gehör
 
-<sup>1</sup> Die Gegenpartei kann Einsicht in die Honorarnote verlangen.
+<sup>1</sup> … \*
 
-###### Art. 8 Befreiung vom Anwaltsgeheimnis
+<sup>2</sup> Die Gegenpartei kann sich zu einer Honorarnote im schriftlichen Verfahren durch eine Stellungnahme und im mündlichen Verfahren anlässlich der Verhandlung äussern. \*
 
-<sup>1</sup> Der Rechtsanwalt ist vom Anwaltsgeheimnis befreit, soweit dies zur Durchsetzung seiner Ansprüche nach dieser Honorarordnung erforderlich ist.
+###### Art. 8 \* …
 
 # B. Honorarbemessung
 
@@ -80,7 +82,7 @@ beschliesst:
 
 ###### Art. 10 Mittleres Honorar a) im Allgemeinen
 
-<sup>1</sup> Das mittlere Honorar (in Fr.) im Zivilprozess beträgt für einen Streitwert (in Fr.):
+<sup>1</sup> Das mittlere Honorar im Zivilprozess beträgt für einen Streitwert: \*
 
 - a) bis 5'000.--:
 - b) über 5'000.-- bis 20'000.--:
@@ -88,7 +90,7 @@ beschliesst:
 - d) über 50'000.-- bis 100'000.--:
 - e) über 100'000.-- bis 500'000.--:
 - f) über 500'000.-- bis 1'000'000.--:
-- g) über 1'000'000.-- bis 2'000'000.--:
+- g) \* über 1'000'000.-- bis 2'000'000.--:
 - h) über 2'000'000.--:
 
 ###### Art. 11 b) summarisches Verfahren
@@ -107,7 +109,7 @@ beschliesst:
 
 <sup>1</sup> Zum Grundhonorar können Zuschläge erhoben werden für:
 
-- a) die Teilnahme an einer Vorbereitungsverhandlung, Experteninstruktion, Beweiserhebung oder Schlussverhandlung;
+- a) \* die Teilnahme an einer Instruktions- oder Vorverhandlung, Experteninstruktion, Beweiserhebung oder Schlussverhandlung;
 - b) eine vom Richter verlangte oder zugelassene zusätzliche und erhebliche Eingabe;
 - c) einen aussergewöhnlich komplizierten Prozess;
 - d) vorsorgliche Massnahmen im Hauptprozess;
@@ -121,9 +123,14 @@ beschliesst:
 
 <sup>1</sup> Innerhalb des für eine Pauschale gesetzten Rahmens wird das Grundhonorar nach den besonderen Umständen, namentlich nach Art und Umfang der Bemühungen, der Schwierigkeit des Falles und den wirtschaftlichen Verhältnissen der Beteiligten, bemessen.
 
-###### Art. 16 Besondere zivilrechtliche Angelegenheiten \*
+###### Art. 16 Familienrecht \*
 
-<sup>1</sup> In Ehe- und Verwandtschaftssachen sowie in Angelegenheiten des Kindes- und Erwachsenenschutzes sowie der eingetragenen Partnerschaft beträgt das Honorar pauschal Fr. 1'200.-- bis Fr. 6'500.--. \*
+<sup>1</sup> In Familiensachen beträgt das Honorar pauschal: \*
+
+- a) \* für Ehescheidung, Ehetrennung und Auflösung der eingetragenen Partnerschaft:
+- b) \* für Vaterschaft, Kindesunterhalt und Abänderung eines Urteils:
+- c) \* für Eheschutz:
+- d) \* für Angelegenheiten des Kindes- und Erwachsenenschutzes:
 
 <sup>2</sup> Für vorsorgliche Massnahmen kann ein Zuschlag von 10 bis 40% des Grundhonorars erhoben werden.
 
@@ -131,13 +138,17 @@ beschliesst:
 
 <sup>1</sup> Im Strafprozess beträgt das Honorar für die Verteidigung des Angeschuldigten oder die Vertretung des Klägers pauschal:
 
-- a) Fr. 500.-- bis Fr. 3'000.-- , wenn das Verfahren durch Verfügung der Staatsanwaltschaft abgeschlossen wird;
-- b) Fr. 300.-- bis Fr. 1'500.-- , wenn der Einzelrichter zuständig ist;
-- c) Fr. 1'000.-- bis Fr. 10'000.-- , wenn das Bezirksgericht zuständig ist.
+- a) \* 500.-- bis 5'000.-- , wenn das Verfahren durch Verfügung der Staatsanwaltschaft abgeschlossen wird;
+- b) \* 1'000.-- bis 10'000.-- , wenn der Einzelrichter zuständig ist;
+- c) \* 1'500.-- bis 15'000.-- , wenn das Bezirksgericht zuständig ist.
+
+<sup>2</sup> Im Verfahren vor dem Zwangsmassnahmengericht beträgt das Honorar für die Verteidigung pauschal 300.-- bis 3'000.--. \*
 
 ###### Art. 18 Verwaltungsgerichtsverfahren
 
-<sup>1</sup> Im Verfahren vor der verwaltungsgerichtlichen Abteilung des Kantonsgerichts beträgt das Honorar pauschal Fr. 1'000.-- bis Fr. 10'000.--.
+<sup>1</sup> Im Verfahren vor der verwaltungsgerichtlichen Abteilung des Kantonsgerichts beträgt das Honorar pauschal 1'000.-- bis 12'000.--. \*
+
+<sup>2</sup> Für ein aussergewöhnlich kompliziertes oder umfangreiches Verfahren kann das Honorar bis zum Doppelten erhöht werden. \*
 
 ## B.3. Honorar nach Zeitaufwand
 
@@ -148,27 +159,27 @@ beschliesst:
 - a) in Zivilstreitsachen, wenn ein Streitwert nicht oder nur schwierig zu ermitteln ist;
 - b) in Fällen, für die diese Honorarordnung keine besondere Regelung trifft.
 
-<sup>2</sup> In Ehe- und Verwandtschaftssachen sowie in Angelegenheiten des Kindes- und Erwachsenenschutzes sowie der eingetragenen Partnerschaft und im Strafprozess kann der Rechtsanwalt das Honorar nach Zeitaufwand bemessen. \*
+<sup>2</sup> In Familiensachen, in Angelegenheiten des Kindes- und Erwachsenenschutzrechts sowie im Strafprozess kann der Rechtsanwalt das Honorar nach Zeitaufwand bemessen. \*
 
 <sup>3</sup> Unnötiger Aufwand fällt ausser Betracht.
 
 ###### Art. 20 Stundenansatz
 
-<sup>1</sup> Das mittlere Honorar beträgt Fr. 200.-- je Stunde.
+<sup>1</sup> Das mittlere Honorar beträgt 250.-- je Stunde. \*
 
 <sup>2</sup> Es kann zur Berücksichtigung besonderer Umstände um bis zu einem Viertel unter- oder überschritten werden.
 
-<sup>3</sup> In der güterrechtlichen Auseinandersetzung und für die Ausarbeitung von Vermögensverträgen zwischen eingetragenen Partnern kann es erhöht werden für Ansprüche von: \*
+<sup>3</sup> Bei Forderungsstreitigkeiten und der güterrechtlichen Auseinandersetzung kann es erhöht werden für Ansprüche von: \*
 
-- a) über Fr. 250'000.-- auf Fr. 300.--;
-- b) über Fr. 500'000.-- auf Fr. 350.--;
-- c) über Fr. 1'000'000.-- auf Fr. 400.--.
+- a) \* über 250'000.--:
+- b) \* über 500'000.--:
+- c) \* über 1'000'000.--:
 
 ## B.4. Unentgeltliche Rechtspflege oder amtliche Verteidigung
 
 ###### Art. 21 Allgemeiner Grundsatz \*
 
-<sup>1</sup> Bei unentgeltlicher Rechtspflege oder amtlicher Verteidigung beträgt das Honorar Fr. 170.-- je Stunde plus Mehrwertsteuer.
+<sup>1</sup> Bei unentgeltlicher Rechtspflege oder amtlicher Verteidigung beträgt das Honorar 200.-- je Stunde. \*
 
 ###### Art. 22 Honorarpauschale
 
@@ -176,7 +187,7 @@ beschliesst:
 
 <sup>2</sup> In aussergewöhnlichen Fällen kann das Honorar ausnahmsweise nach Zeitaufwand bemessen werden.
 
-<sup>3</sup> Für die unentgeltliche Rechtsberatung in Scheidungssachen, welche zu einer Einigung führt, beträgt das Honorar pauschal Fr. 1'000.-- bis Fr. 3'000.--.
+<sup>3</sup> Für die unentgeltliche Rechtsberatung in Familiensachen, welche zu einer Einigung führt, beträgt das Honorar pauschal 1'000.-- bis 4'000.--. \*
 
 <sup>4</sup> Abs. 1–3 dieses Artikels gelangen in Angelegenheiten der eingetragenen Partnerschaft und deren Auflösung sinngemäss zur Anwendung. \*
 
@@ -225,15 +236,15 @@ beschliesst:
 
 <sup>2</sup> Es können berechnet werden:
 
-- a) Fr. 0.30 je Kopie;
+- a) \* 0.50 je Kopie;
 - b) die Kosten des Bahnbillets 1. Klasse;
-- c) Fr. 0.60 je Kilometer für die Benützung eines Personenwagens.
+- c) \* 0.70 je Kilometer für die Benützung eines Personenwagens.
 
 <sup>3</sup> Die Kosten für Kopien eigener Eingaben, die Anschaffung von Fachliteratur und die Benützung juristischer Datenbanken werden durch das Honorar abgegolten.
 
 ###### Art. 29 b) pauschal
 
-<sup>1</sup> Versand-, Fernmelde- und Kopierkosten können pauschal mit vier Prozent des Honorars, höchstens aber mit Fr. 1'000.-- berechnet werden.
+<sup>1</sup> Versand-, Fernmelde- und Kopierkosten können pauschal mit 4% des Honorars, höchstens aber mit 1'000.-- berechnet werden. \*
 
 <sup>2</sup> Soweit Untersuchungs- oder Parteiakten einen ausserordentlichen Umfang haben, können zusätzliche Kopierkosten berechnet werden.
 
@@ -248,6 +259,10 @@ beschliesst:
 <sup>1</sup> Diese Verordnung findet Anwendung für die Instanz, bei der das Verfahren im Zeitpunkt ihres Inkrafttretens anhängig ist.
 
 ###### Art. 32 \* …
+
+###### Art. 32a \* Übergangsbestimmung zur Revision vom 23. Oktober 2023
+
+<sup>1</sup> Das Honorar für die Instanz, bei der das Verfahren bei Inkrafttreten der Revision dieser Verordnung vom 23. Oktober 2023 anhängig ist, wird nach neuem Recht bemessen.
 
 ###### Art. 33 Inkrafttreten
 
@@ -275,6 +290,37 @@ cGS -
 | 01.12.2014 | 01.12.2014 | Art. 19 Abs. 2 | geändert | - |
 | 01.12.2014 | 01.12.2014 | Art. 25 | geändert | - |
 | 01.12.2014 | 01.12.2014 | Art. 27 Abs. 1 | geändert | - |
+| 23.10.2023 | 01.01.2024 | Art. 1 Abs. 3 | eingefügt | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 7 Abs. 1 | aufgehoben | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 7 Abs. 2 | eingefügt | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 8 | aufgehoben | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 10 Abs. 1 | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 10 Abs. 1, g) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 14 Abs. 1, a) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 16 | Titel geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 16 Abs. 1 | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 16 Abs. 1, a) | eingefügt | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 16 Abs. 1, b) | eingefügt | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 16 Abs. 1, c) | eingefügt | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 16 Abs. 1, d) | eingefügt | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 17 Abs. 1, a) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 17 Abs. 1, b) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 17 Abs. 1, c) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 17 Abs. 2 | eingefügt | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 18 Abs. 1 | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 18 Abs. 2 | eingefügt | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 19 Abs. 2 | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 20 Abs. 1 | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 20 Abs. 3 | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 20 Abs. 3, a) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 20 Abs. 3, b) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 20 Abs. 3, c) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 21 Abs. 1 | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 22 Abs. 3 | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 28 Abs. 2, a) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 28 Abs. 2, c) | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 29 Abs. 1 | geändert | 2023-17 |
+| 23.10.2023 | 01.01.2024 | Art. 32a | eingefügt | 2023-17 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -284,17 +330,48 @@ cGS -
 | Erlasstitel | 23.06.2003 | 23.06.2003 | geändert | - |
 | Ingress | 23.06.2003 | 23.06.2003 | geändert | - |
 | Art. 1 Abs. 2 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 1 Abs. 3 | 23.10.2023 | 01.01.2024 | eingefügt | 2023-17 |
+| Art. 7 Abs. 1 | 23.10.2023 | 01.01.2024 | aufgehoben | 2023-17 |
+| Art. 7 Abs. 2 | 23.10.2023 | 01.01.2024 | eingefügt | 2023-17 |
+| Art. 8 | 23.10.2023 | 01.01.2024 | aufgehoben | 2023-17 |
 | Art. 9 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 10 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 10 Abs. 1, g) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
 | Art. 12 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 14 Abs. 1, a) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
 | Art. 16 | 20.11.2006 | 01.01.2007 | Titel geändert | - |
+| Art. 16 | 23.10.2023 | 01.01.2024 | Titel geändert | 2023-17 |
 | Art. 16 Abs. 1 | 20.11.2006 | 01.01.2007 | geändert | - |
+| Art. 16 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 16 Abs. 1, a) | 23.10.2023 | 01.01.2024 | eingefügt | 2023-17 |
+| Art. 16 Abs. 1, b) | 23.10.2023 | 01.01.2024 | eingefügt | 2023-17 |
+| Art. 16 Abs. 1, c) | 23.10.2023 | 01.01.2024 | eingefügt | 2023-17 |
+| Art. 16 Abs. 1, d) | 23.10.2023 | 01.01.2024 | eingefügt | 2023-17 |
+| Art. 17 Abs. 1, a) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 17 Abs. 1, b) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 17 Abs. 1, c) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 17 Abs. 2 | 23.10.2023 | 01.01.2024 | eingefügt | 2023-17 |
+| Art. 18 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 18 Abs. 2 | 23.10.2023 | 01.01.2024 | eingefügt | 2023-17 |
 | Art. 19 Abs. 2 | 20.11.2006 | 01.01.2007 | geändert | - |
 | Art. 19 Abs. 2 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 19 Abs. 2 | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 20 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
 | Art. 20 Abs. 3 | 20.11.2006 | 01.01.2007 | eingefügt | - |
+| Art. 20 Abs. 3 | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 20 Abs. 3, a) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 20 Abs. 3, b) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 20 Abs. 3, c) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
 | Art. 21 | 22.10.2007 | 01.01.2008 | Titel geändert | - |
+| Art. 21 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 22 Abs. 3 | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
 | Art. 22 Abs. 4 | 20.11.2006 | 01.01.2007 | eingefügt | - |
 | Art. 25 | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 27 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 28 Abs. 2, a) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 28 Abs. 2, c) | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
+| Art. 29 Abs. 1 | 23.10.2023 | 01.01.2024 | geändert | 2023-17 |
 | Art. 32 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
+| Art. 32a | 23.10.2023 | 01.01.2024 | eingefügt | 2023-17 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
