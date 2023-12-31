@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2023-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4134/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung<br>für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz
 
-vom 13.06.2014 (Stand 01.09.2023)
+vom 13.06.2014 (Stand 01.01.2024)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
@@ -534,7 +534,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 ###### Art. A2a-3 \* Bachelor Digital Ideation
 
-<sup>1</sup> Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung Digital Ideation, Schwerpunkt Design, gelten die Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern − Design und Kunst, Art. A4-2, Bachelor Design.
+<sup>1</sup> Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung Digital Ideation, Schwerpunkt Design, gelten die Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern − Design Film Kunst, Art. A4-2, Bachelor Design. \*
 
 <sup>2</sup> Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung Digital Ideation, Schwerpunkt Informatik, gelten die Voraussetzungen für die Zulassung zur Bachelor-Ausbildung Informatik.
 
@@ -598,7 +598,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 <sup>1</sup> Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppenelement und einer schriftlichen Einzelarbeit.
 
-# A4 Anhang 4: Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst
+# A4 Anhang 4: Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design Film Kunst \*
 
 ###### Art. A4-1 \* Bachelor Bildende Kunst, Bachelor Vermittlung von Kunst und Design, Bachelor Film
 
@@ -620,7 +620,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 - b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit Berufsmaturität,
 - c. eine eidgenössisch anerkannte oder gleichwertige, der Studienrichtung verwandte berufliche Grundausbildung mit Berufsmaturität oder
 - d. der Abschluss einer Fachmittelschule mit Fachmaturität,
-- e. sowie in Ergänzung zu a, b und d der Nachweis einer mindestens einjährigen der Studienrichtung verwandten Arbeitspraxis oder der Besuch des einjährigen gestalterischen Vorkurses an der Hochschule Luzern – Design und Kunst oder einer gleichwertigen Vorbildung.
+- e. \* sowie in Ergänzung zu a, b und d der Nachweis einer mindestens einjährigen der Studienrichtung verwandten Arbeitspraxis oder der Besuch des einjährigen gestalterischen Vorkurses an der Hochschule Luzern – Design Film Kunst oder einer gleichwertigen Vorbildung.
 
 <sup>2</sup> In Ergänzung zu den Voraussetzungen gemäss a–d werden zudem dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache vorausgesetzt.
 
@@ -635,11 +635,11 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 ###### Art. A4-4 Eignungsabklärung Bachelor
 
-<sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerisch-gestalterischen Eignungsabklärung an der Hochschule Luzern – Design und Kunst voraus.
+<sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design Film Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerisch-gestalterischen Eignungsabklärung an der Hochschule Luzern – Design Film Kunst voraus. \*
 
 <sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft.
 
-<sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
+<sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design Film Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt. \*
 
 ###### Art. A4-5 \* Bachelor «sur dossier»
 
@@ -699,12 +699,17 @@ G 2014 299
 | Art. A2a-2 | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-2 | 30.08.2019 | 01.09.2019 | geändert | G 2019-037 |
 | Art. A2a-3 | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
+| Art. A2a-3 Abs. 1 | 31.08.2023 | 01.01.2024 | geändert | G 2023-084 |
 | Art. A2a-4 | 30.08.2019 | 01.09.2019 | eingefügt | G 2019-037 |
 | Art. A2a-5 | 30.08.2019 | 01.09.2019 | eingefügt | G 2019-037 |
 | Art. A3-1 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
+| Titel A4 | 31.08.2023 | 01.01.2024 | geändert | G 2023-084 |
 | Art. A4-1 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
 | Art. A4-1 Abs. 1 | 25.11.2021 | 01.01.2022 | geändert | G 2021-089 |
 | Art. A4-1a | 18.06.2020 | 01.09.2020 | aufgehoben | G 2020-048 |
+| Art. A4-2 Abs. 1, e. | 31.08.2023 | 01.01.2024 | geändert | G 2023-084 |
+| Art. A4-4 Abs. 1 | 31.08.2023 | 01.01.2024 | geändert | G 2023-084 |
+| Art. A4-4 Abs. 3 | 31.08.2023 | 01.01.2024 | geändert | G 2023-084 |
 | Art. A4-5 | 01.09.2016 | 01.09.2016 | geändert | G 2016 239 |
 | Art. A5-1 Abs. 1, d. | 25.11.2021 | 01.01.2022 | geändert | G 2021-089 |
 
@@ -750,6 +755,11 @@ G 2014 299
 | 31.08.2023 | 01.09.2023 | Art. A1-1 Abs. 1, f. | eingefügt | G 2023-084 |
 | 31.08.2023 | 01.09.2023 | Art. A1-1 Abs. 3 | eingefügt | G 2023-084 |
 | 31.08.2023 | 01.09.2023 | Art. A2a-1 | Titel geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Art. A2a-3 Abs. 1 | geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Titel A4 | geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Art. A4-2 Abs. 1, e. | geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Art. A4-4 Abs. 1 | geändert | G 2023-084 |
+| 31.08.2023 | 01.01.2024 | Art. A4-4 Abs. 3 | geändert | G 2023-084 |
 
 [^1]: SRL Nr. 520
 [^2]: SR 151.3. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
