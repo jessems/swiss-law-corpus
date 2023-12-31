@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "980.11"
 title: "Verordnung über die Tierseuchenbekämpfung"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/980.11/versions/976/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/980.11/versions/3796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3263"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Tierseuchenbekämpfung
 
-Vom 02.12.1997 (Stand 01.01.2015)
+Vom 02.12.1997 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Landwirtschaftsgesetz vom 8. Januar 1998[^2], \*
 
 beschliesst:
 
@@ -35,10 +35,10 @@ beschliesst:
 
 <sup>1</sup> Organe der Tierseuchenpolizei sind:
 
-- a. Die Kantonstierärztin oder der Kantonstierarzt (Art. 300 der eidgenössischen Tierseuchenverordnung vom 27. Juni 1995[^2], kurz: TSV);
+- a. Die Kantonstierärztin oder der Kantonstierarzt (Art. 300 der eidgenössischen Tierseuchenverordnung vom 27. Juni 1995[^3], kurz: TSV);
 - b. Die amtlichen Tierärztinnen oder amtlichen Tierärzte (Art. 302 TSV);
 - c. Die Kontrolltierärztinnen und Kontrolltierärzte (Art. 304 TSV);
-- d. Die nichtamtlichen Tierärztinnen und Tierärzte (Art. 11 des eidgenössischen Tierseuchengesetzes vom 1. Juli 1966[^3], kurz: TSG);
+- d. Die nichtamtlichen Tierärztinnen und Tierärzte (Art. 11 des eidgenössischen Tierseuchengesetzes vom 1. Juli 1966[^4], kurz: TSG);
 - e. \* ...
 - f. Die kantonale Bieneninspektorin oder der kantonale Bieneninspektor (Art. 308 TSV);
 - g. Die Bieneninspektorinnen und Bieneninspektoren (Art. 308 TSV);
@@ -196,7 +196,7 @@ beschliesst:
 
 ###### § 22 Viehhandel
 
-<sup>1</sup> Für den Viehhandel gelten die Bestimmungen des Viehhandelskonkordates vom 13. September 1943[^4].
+<sup>1</sup> Für den Viehhandel gelten die Bestimmungen des Viehhandelskonkordates vom 13. September 1943[^5].
 
 <sup>2</sup> Die Kantonstierärztin bzw. der Kantonstierarzt vollzieht die Bestimmungen.
 
@@ -206,7 +206,7 @@ beschliesst:
 
 ###### § 23 Tierkörperbeseitigung
 
-<sup>1</sup> Alle tierischen Abfälle im Sinne der Verordnung über die Entsorgung tierischer Abfälle (VETA)[^5], die nicht durch den Inhaber selbst entsorgt werden müssen, sind in eine Tierkörpersammelstelle zu bringen.
+<sup>1</sup> Alle tierischen Abfälle im Sinne der Verordnung über die Entsorgung tierischer Abfälle (VETA)[^6], die nicht durch den Inhaber selbst entsorgt werden müssen, sind in eine Tierkörpersammelstelle zu bringen.
 
 <sup>2</sup> Ausgenommen davon sind tote Tiere, die aufgrund ihrer Grösse nicht in die Tierkörpersammelstelle gebracht werden können und direkt ab Ort entsorgt werden. \*
 
@@ -286,7 +286,7 @@ beschliesst:
 
 ###### § 34 Tierseuchenkasse
 
-<sup>1</sup> Der Veterinärdienst führt die Tierseuchenkasse.
+<sup>1</sup> Das Amt für Lebensmittelsicherheit und Veterinärwesen (ALV) führt die Tierseuchenkasse mit eigenständiger Rechnung. Es weist diese integral in der Rechnung des ALV aus. \*
 
 ###### § 35 Beiträge an Notschlachtungen
 
@@ -318,11 +318,11 @@ beschliesst:
 - a. \* für Tiere der Rindergattung, Schafe, Ziegen, Schweine und Geflügel, je Grossvieheinheit 10.50 Fr.; der Beitrag wird ab 2 Grossvieheinheiten erhoben.
 - b. je Bienenvolk 50 Rp.
 
-<sup>2</sup> Für die Berechnung der Grossvieheinheiten gelten die Bestimmungen der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen[^6].
+<sup>2</sup> Für die Berechnung der Grossvieheinheiten gelten die Bestimmungen der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen[^7].
 
 <sup>3</sup> Für die Beitragserhebung ist der Tierbestand am Zähltag massgebend.
 
-<sup>4</sup> Die Erhebung des Tierbestands richtet sich nach der Verordnung vom 23. Oktober 2013[^7] über Informationssysteme im Bereich der Landwirtschaft. \*
+<sup>4</sup> Die Erhebung des Tierbestands richtet sich nach der Verordnung vom 23. Oktober 2013[^8] über Informationssysteme im Bereich der Landwirtschaft. \*
 
 <sup>5</sup> Die Fragebogen sind von allen Tierhalterinnen und Tierhaltern auszufüllen, die Beiträge an die Tierseuchenkasse entrichten müssen.
 
@@ -330,9 +330,7 @@ beschliesst:
 
 <sup>7</sup> Der Einzug erfolgt durch Rechnungsstellung oder durch die Beauftragten der Gemeinden für die Landwirtschaft oder die Kassiererinnen bzw. die Kassiere der Bienenzüchterorganisationen. \*
 
-###### § 38 Beitrag des Kantons
-
-<sup>1</sup> Der Kanton leistet einen jährlichen Beitrag von 210'000 Fr. in die Tierseuchenkasse. \*
+###### § 38 \* …
 
 # 6 Vollzugsbestimmungen
 
@@ -348,22 +346,22 @@ beschliesst:
 
 ###### § 41 Änderung bisherigen Rechts
 
-<sup>1</sup> Der Regierungsratsbeschluss vom 9. Dezember 1969[^8] zur Interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) wird wie folgt geändert: ...[^9]
+<sup>1</sup> Der Regierungsratsbeschluss vom 9. Dezember 1969[^9] zur Interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) wird wie folgt geändert: ...[^10]
 
 ###### § 43 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. Das Reglement vom 5. Januar 1983[^10] über die Bekämpfung der Rinderkrankheit IBR/IPV;
-- b. Das Reglement vom 23. Dezember 1991[^11] über zusätzliche Massnahmen zum Schutz gegen die ansteckende Pferdemetritis;
-- c. Die Verordnung vom 1. Februar 1971[^12] über die Tierseuchenbekämpfung;
-- d. Der Regierungsratsbeschluss vom 5. Juli 1966[^13] betreffend die Verwendung von Abfallfutter für Schweine und den Impfschutz gegen Tierseuchen.
+- a. Das Reglement vom 5. Januar 1983[^11] über die Bekämpfung der Rinderkrankheit IBR/IPV;
+- b. Das Reglement vom 23. Dezember 1991[^12] über zusätzliche Massnahmen zum Schutz gegen die ansteckende Pferdemetritis;
+- c. Die Verordnung vom 1. Februar 1971[^13] über die Tierseuchenbekämpfung;
+- d. Der Regierungsratsbeschluss vom 5. Juli 1966[^14] betreffend die Verwendung von Abfallfutter für Schweine und den Impfschutz gegen Tierseuchen.
 
 ###### § 44 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt mit Ausnahme von Abschnitt E auf den 1. Januar 1998 in Kraft.
 
-<sup>2</sup> Abschnitt E wird vom Regierungsrat zu einem späteren Zeitpunkt in Kraft gesetzt[^14].
+<sup>2</sup> Abschnitt E wird vom Regierungsrat zu einem späteren Zeitpunkt in Kraft gesetzt[^15].
 
 GS 32.961
 
@@ -401,12 +399,16 @@ GS 32.961
 | 28.10.2014 | 01.01.2015 | § 15 Abs. 1 | geändert | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 15 Abs. 2 | geändert | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 37 Abs. 4 | geändert | GS 2014.107 |
+| 12.12.2023 | 01.01.2024 | Ingress | geändert | GS 2023.087 |
+| 12.12.2023 | 01.01.2024 | § 34 Abs. 1 | geändert | GS 2023.087 |
+| 12.12.2023 | 01.01.2024 | § 38 | aufgehoben | GS 2023.087 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 02.12.1997 | 01.01.1998 | Erstfassung | GS 32.961 |
+| Ingress | 12.12.2023 | 01.01.2024 | geändert | GS 2023.087 |
 | § 1 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 3 Abs. 1, Bst. e. | 12.10.1999 | 01.01.2000 | aufgehoben | GS 33.796 |
 | § 3 Abs. 1, Bst. j. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
@@ -427,6 +429,7 @@ GS 32.961
 | § 25 Abs. 2 | 09.12.2002 | 01.01.2003 | aufgehoben | GS 34.717 |
 | § 26 Abs. 1 | 09.12.2002 | 01.01.2003 | aufgehoben | GS 34.717 |
 | § 26 Abs. 2 | 09.12.2002 | 01.01.2003 | aufgehoben | GS 34.717 |
+| § 34 Abs. 1 | 12.12.2023 | 01.01.2024 | geändert | GS 2023.087 |
 | § 35 Abs. 2 | 12.10.1999 | 01.01.2000 | geändert | GS 33.796 |
 | § 35 Abs. 4 | 12.10.1999 | 01.01.2000 | eingefügt | GS 33.796 |
 | § 36 Abs. 4 | 12.10.1999 | 01.01.2000 | eingefügt | GS 33.796 |
@@ -434,20 +437,22 @@ GS 32.961
 | § 37 Abs. 1, Bst. a. | 11.01.2005 | 01.01.2005 | geändert | GS 35.445 |
 | § 37 Abs. 4 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 37 Abs. 7 | 12.10.1999 | 01.01.2000 | geändert | GS 33.796 |
+| § 38 | 12.12.2023 | 01.01.2024 | aufgehoben | GS 2023.087 |
 | § 38 Abs. 1 | 09.12.2002 | 01.01.2003 | geändert | GS 34.717 |
 | § 38 Abs. 1 | 09.12.2002 | 01.01.2003 | geändert | GS 34.717 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: SR 916.401
-[^3]: SR 916.40
-[^4]: GS 19.63, SGS 562.2
-[^5]: SR 916.441.22
-[^6]: SR 910.91
-[^7]: SR 919.117.71
-[^8]: GS 24.209, SGS 562.21
-[^9]: GS 32.971
-[^10]: GS 28.279, SGS 980.711
-[^11]: GS 31.6, SGS 980.712
-[^12]: GS 24.431, SGS 981.1
-[^13]: GS 23.318, SGS 981.11
-[^14]: Vom Regierungsrat am 16. Juni 1998 auf den 1. Juli 1998 in Kraft gesetzt.
+[^1]: SGS 100
+[^2]: SGS 510
+[^3]: SR 916.401
+[^4]: SR 916.40
+[^5]: GS 19.63, SGS 562.2
+[^6]: SR 916.441.22
+[^7]: SR 910.91
+[^8]: SR 919.117.71
+[^9]: GS 24.209, SGS 562.21
+[^10]: GS 32.971
+[^11]: GS 28.279, SGS 980.711
+[^12]: GS 31.6, SGS 980.712
+[^13]: GS 24.431, SGS 981.1
+[^14]: GS 23.318, SGS 981.11
+[^15]: Vom Regierungsrat am 16. Juni 1998 auf den 1. Juli 1998 in Kraft gesetzt.
