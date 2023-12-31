@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS)"
 short: "EDAV-DS"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-843-20230901-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-843-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ein-, Durch- und Ausfuhr von Tieren <br>und Tierprodukt
 
 (EDAV-DS)
 
-vom 18. November 2015 (Stand am 1. September 2023)
+vom 18. November 2015 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1249,9 +1249,9 @@ Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. 
 
 Das BLV sorgt für die Berichtigung unrichtiger Daten.
 
-###### Art. 102g[^129] Informatiksicherheit
+###### Art. 102g[^129] Informationssicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^130].
+Die Massnahmen zur Gewährleistung der Informationssicherheit richten sich nach der Informationssicherheitsverordnung vom 8. November 2023[^130].
 
 ###### Art. 102h Archivierung und Löschung der Daten
 
@@ -1516,8 +1516,8 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^126]: Fassung gemäss Anhang 2 Ziff. II 130 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^127]: SR 235.1
 [^128]: SR 235.11
-[^129]: Fassung gemäss Anhang Ziff. 35 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^130]: SR 120.73
+[^129]: Fassung gemäss Anhang 2 Ziff. II 41 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^130]: SR 128.1
 [^131]: SR 152.1
 [^132]: SR 916.472
 [^133]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).

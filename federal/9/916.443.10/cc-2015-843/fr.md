@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordonnance du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT)"
 short: "OITE-PT"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-843-20230901-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-843-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>réglant les échanges d’importation, de transit et d’exporta
 
 (OITE-PT)
 
-du 18 novembre 2015 (État le 1<sup>er</sup> septembre 2023)
+du 18 novembre 2015 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -1256,9 +1256,9 @@ L’OSAV veille à ce que les dispositions sur la protection des données soient
 
 L’OSAV veille à la rectification des données erronées.
 
-###### Art. 102g[^132] Sécurité informatique
+###### Art. 102g[^132] Sécurité de l’information
 
-Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^133].
+Les mesures pour garantir la sécurité de l’information sont régies par l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^133].
 
 ###### Art. 102h Archivage et effacement des données
 
@@ -1526,8 +1526,8 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^129]: Nouvelle teneur selon l’annexe 2 ch. II 130 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^130]: RS 235.1
 [^131]: RS 235.11
-[^132]: Nouvelle teneur selon l’annexe ch. 35 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^133]: RS 120.73
+[^132]: Nouvelle teneur selon l’annexe 2 ch. II 41 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^133]: RS 128.1
 [^134]: RS 152.1
 [^135]: RS 916.472
 [^136]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).

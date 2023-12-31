@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT)"
 short: "OITE-PT"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20230901-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente l’importazione, il transito e l’esportazione <br>d
 
 (OITE-PT)
 
-del 18 novembre 2015 (Stato 1° settembre 2023)
+del 18 novembre 2015 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -1251,9 +1251,9 @@ L’USAV provvede affinché le disposizioni in materia di protezione dei dati ve
 
 L’USAV provvede alla rettifica di dati inesatti.
 
-###### Art. 102g[^129] Sicurezza informatica
+###### Art. 102g[^129] Sicurezza delle informazioni
 
-Le misure volte a garantire la sicurezza informatica sono disciplinate dall’ordinanza del 27 maggio 2020[^130] sui ciber-rischi.
+Le misure volte a garantire la sicurezza delle informazioni sono disciplinate dall’ordinanza dell’8 novembre 2023[^130] sulla sicurezza delle informazioni.
 
 ###### Art. 102h Archiviazione e cancellazione dei dati
 
@@ -1518,8 +1518,8 @@ I seguenti atti normativi sono modificati come segue:
 [^126]: Nuovo testo giusta l’all. 2 n. II 130 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^127]: RS 235.1
 [^128]: RS 235.11
-[^129]: Nuovo testo giusta l’all. n. 35 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^130]: RS 120.73
+[^129]: Nuovo testo giusta l’all. 2 n. II 41 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^130]: RS 128.1
 [^131]: RS 152.1
 [^132]: RS 916.472
 [^133]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
