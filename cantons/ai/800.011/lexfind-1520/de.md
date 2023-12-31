@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "800.011"
 title: "Standeskommissionsbeschluss über die Pflegefinanzierung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227111/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1520"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Pflegefinanzierung *
 (StKB Pflegefinanzierung)
-vom 30. November 2010 (Stand 1. Januar 2023)
+vom 30. November 2010 (Stand 1. Januar 2024)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 38b Abs. 1 des Gesundheitsgesetzes vom 26. April 1998
 sowie Art. 12b bis e der Verordnung zum Gesundheitsgesetz vom 27. März
@@ -33,8 +33,11 @@ der Patientenbeteiligung ausgenommen sind Leistungen der Akut- und
 Übergangspflege.
 1
 
-Die Patientenbeteiligung beträgt je Tag höchstens die Hälfte des bundesrechtlichen Maximums, gerundet auf 10 Rappen.
+Die Patientenbeteiligung beträgt je Tag pauschal die Hälfe des nach Bundesrecht zulässigen Maximums, gerundet auf 10 Rappen. *
 2
+
+Für Kinder und Jugendliche bis zum vollendeten 18. Altersjahr besteht keine Beitragspflicht. *
+3
 
 Art. 2
 
@@ -42,10 +45,23 @@ Restkosten und Finanzierung
 
 Die Leistungen nach Art. 7 Abs. 2 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September
 1995 (KLV) sowie die Restkosten und die Finanzierung im Sinne von
-Art. 25a Abs. 1 des Bundesgesetzes über die Krankenversicherung vom
-18. März 1994 (KVG) richten sich nach dem Anhang. *
+Art. 25a des Bundesgesetzes über die Krankenversicherung vom 18. März
+1994 (KVG) richten sich nach dem Anhang. *
 1
 
+1a
+
+1)
+
+Die Restkosten reduzieren sich um den Betrag der Patientenbeteiligung. *
+
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+1
+
+800.011
 2
 
 …*
@@ -58,18 +74,10 @@ Art. 25a Abs. 1 des Bundesgesetzes über die Krankenversicherung vom
 
 …*
 
-1)
-
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-1
-
-800.011
 Art. 3
 
 Kanton Appenzell Innerrhoden
+
 Beiträge an Akut- und Übergangspflege
 
 Der Kanton beteiligt sich an den zwischen Krankenversicherern und Leistungserbringern vereinbarten Vergütungen für die Akut- und Übergangspflege mit 55%. Die Restkosten gehen zu Lasten der Krankenversicherer.
@@ -109,20 +117,20 @@ Kosten für andere Leistungen.
 Die Kosten ambulant erbrachter Leistungen gliedern sich nach:
 
 a)
-b)
 
 2
 
 Gliederung der Kosten
 
 Kosten für Pflegeleistungen und Leistungen der Akut- und Übergangspflege;
-Kosten für nicht-pflegerische Spitex-Leistungen.
 
 Kanton Appenzell Innerrhoden
+b)
 Art. 6
 
 800.011
 
+Kosten für nicht-pflegerische Spitex-Leistungen.
 Leistungsverrechnung
 
 Die Leistungserbringer sind zu einer transparenten Rechnungsstellung gegenüber allen beteiligten Finanzierungspartnern verpflichtet.
@@ -296,6 +304,56 @@ Inhalt geändert
 
 2022-40
 
+20.06.2023
+
+01.01.2024
+
+Art. 1 Abs. 2
+
+geändert
+
+2023-12
+
+20.06.2023
+
+01.01.2024
+
+Art. 1 Abs. 3
+
+eingefügt
+
+2023-12
+
+20.06.2023
+
+01.01.2024
+
+Art. 2 Abs. 1
+
+geändert
+
+2023-12
+
+20.06.2023
+
+01.01.2024
+
+Art. 2 Abs. 1a
+
+eingefügt
+
+2023-12
+
+20.06.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+2023-12
+
 4
 
 800.011
@@ -333,6 +391,26 @@ geändert
 
 2019-48
 
+Art. 1 Abs. 2
+
+20.06.2023
+
+01.01.2024
+
+geändert
+
+2023-12
+
+Art. 1 Abs. 3
+
+20.06.2023
+
+01.01.2024
+
+eingefügt
+
+2023-12
+
 Art. 2 Abs. 1
 
 05.11.2019
@@ -342,6 +420,26 @@ Art. 2 Abs. 1
 geändert
 
 2019-48
+
+Art. 2 Abs. 1
+
+20.06.2023
+
+01.01.2024
+
+geändert
+
+2023-12
+
+Art. 2 Abs. 1a
+
+20.06.2023
+
+01.01.2024
+
+eingefügt
+
+2023-12
 
 Art. 2 Abs. 2
 
@@ -443,6 +541,16 @@ Inhalt geändert
 
 2022-40
 
+Anhang 1
+
+20.06.2023
+
+01.01.2024
+
+Inhalt geändert
+
+2023-12
+
 5
 
 800.011-A1
@@ -450,129 +558,59 @@ Inhalt geändert
 Kanton Appenzell Innerrhoden
 
 Anhang: Kantonale Pflegetarife gemäss Art. 2
-(Stand 1. Januar 2023)
+(Stand 1. Januar 2024)
 
 Art. A-1
 
-Pflegetarife für selbständig erwerbende Krankenpflegefachpersonen (Art. 7 Abs. 1 lit. a KLV) in Fr.:
+Pflegetarife für selbständig erwerbende Krankenpflegefachpersonen und Spitexdienste (Art. 7 Abs. 1 lit. a und b KLV) in Fr.:
 
 Art der Leistung
 
-Anteil Krankenversicherer pro
-Stunde (Art. 7a
-KLV)
-
-Maximaler Anteil
-Patient pro Tag
-(Art. 25a Abs. 5
-KVG)
-
-Anteil Kanton
+Höchstansätze
 pro Stunde
 
-Bedarfsabklärung 84.60 für
-(Art. 7 Abs. 2 lit. a 1. Std./Tag
-KLV)
-76.90 ab
-2. Std./Tag
+OKP-Beiträge
+pro Stunde
+
+Maximale Restkosten pro Stunde
+
+Patientenbeteiligung pauschal
+
+Abklärung und
+Beratung (Art. 7
+Abs. 2 lit. a KLV)
+
+107.00
 
 76.90
 
-7.70
+30.10
 
---
+7.70 pro Tag
 
-Behandlungspflege
-(Art. 7 Abs. 2 lit. b
-KLV)
+Behandlungspflege (Art. 7
+Abs. 2 lit. b KLV)
 
-70.70 für
-1. Std./Tag
-63.00 ab 2.
-Std./Tag
+90.00
 
 63.00
 
-7.70
+27.00
 
---
+7.70 pro Tag
 
 Grundpflege
-60.30 für
-(Art. 7 Abs. 2 lit. c 1. Std./Tag
+76,00
+(Art. 7 Abs. 2 lit. c
 KLV)
-52.60 ab
-2. Std./Tag
 
 52.60
 
-7.70
+23.40
 
---
+7.70 pro Tag
 
 Art. A-2
-
-normativ anrechenbare Pflegekosten pro
-Stunde
-
-Pflegetarife für Spitexdienste (Art. 7 Abs. 1 lit. b KLV) in Fr.:
-
-Art der Leistung
-
-normativ anre- Anteil Krankenversi- Maximal Anteil Pa- Anteil Kanton
-chenbare Pfle- cherer pro Stunde
-tient pro Tag (Art. pro Stunde
-gekosten
-(Art. 7a KLV)
-25a Abs. 5 KVG)
-
-Bedarfsabklärung 84.60 für
-(Art. 7 Abs. 2 lit. a 1. Std./Tag
-KLV)
-76.90 ab
-2. Std./Tag
-
-76.90
-
-7.70
-
-3.20
-
-Behandlungspflege
-(Art. 7 Abs. 2 lit. b
-KLV)
-
-70.70 für
-1. Std./Tag
-63.00 ab
-2. Std./Tag
-
-63.00
-
-7.70
-
-2.70
-
-Grundpflege
-60.30 für
-(Art. 7 Abs. 2 lit. c 1. Std./Tag
-KLV)
-52.60 ab 2.
-Std./Tag
-
-52.60
-
-7.70
-
-2.30
-
-1
-
-800.011-A1
-
-Kanton Appenzell Innerrhoden
-
-Art. A-3
 
 Pflegetarife für Alters- und Pflegeheime (Art. 7 Abs. 1 lit. c KLV)
 in Fr.:
@@ -700,19 +738,38 @@ Kanton pro Tag
 
 138.10
 
+1
+
+800.011-A1
+
+Kanton Appenzell Innerrhoden
+
+Pflegestufe
+(BESA)
+
+Anrechenbare
+Anteil KrankenMaximaler Anteil
+Pflegekosten pro versicherer pro
+Patient pro Tag
+Tag
+Tag (Art. 7a KLV) (Art. 25a KVG)
+
+Maximaler Anteil
+Kanton pro Tag
+
 12
 
 292.10
 
+153.90
+
+Art. A-3
+
+Pflegetarife für spezialisierte stationäre Pflegeleistungen
+
 115.20
 
 23.00
-
-153.90
-
-Art. A-4
-
-Pflegetarife für spezialisierte stationäre Pflegeleistungen
 
 Die anrechenbaren Pflegekosten nach Art. A-3 werden für die intensivere
 Pflege für Menschen in der letzten Lebensphase, sofern dafür ein Leistungsauftrag besteht, um Fr. 66.00 pro Tag erhöht.
