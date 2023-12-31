@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/851.1-119.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/851.1-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -382,14 +382,14 @@ Der Aufenthalt in einem Heim, einem Spital oder einer andern Anstalt und die beh
 
 <sup>3</sup> Es hat einen eigenen Wohnsitz
 
-- a. am Sitz der KESB gemäss § 41 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012[^23],
+- a. am Sitz der KESB gemäss § 41 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012,
 - b. am Ort nach § 34, wenn es erwerbstätig und in der Lage ist, für seinen Lebensunterhalt selber aufzukommen,
 - c. am letzten Wohnsitz nach den Absätzen 1 und 2, wenn es dauernd nicht bei den Eltern oder einem Elternteil wohnt,
 - d. an seinem Aufenthaltsort in den übrigen Fällen.
 
 <sup>4</sup> Erhält das minderjährige Kind einen eigenen Wohnsitz, so wird ihm für die Regelung der Kostenersatzpflicht des Kantons die bisherige Wohnsitzdauer angerechnet.
 
-###### § 38[^24] e. Beendigung
+###### § 38[^23] e. Beendigung
 
 <sup>1</sup> Der Wohnsitz endet mit dem Wegzug aus der Gemeinde.
 
@@ -431,7 +431,7 @@ Bei Widerhandlung gegen das Verbot der Abschiebung bleibt die fehlbare Gemeinde 
 
 <sup>3</sup> Er übernimmt die Kosten der ausserhalb des Kantonsgebiets geleisteten wirtschaftlichen Hilfe an Hilfeempfänger ohne zürcherischen Wohnsitz, soweit den Kanton bundesrechtlich eine Ersatzpflicht trifft.
 
-###### § 45[^25] Staatsbeiträge – a. Für wirtschaftliche Hilfe
+###### § 45[^24] Staatsbeiträge – a. Für wirtschaftliche Hilfe
 
 Der Kanton leistet den Gemeinden einen Kostenanteil von 4% an die beitragsberechtigten Ausgaben der wirtschaftlichen Hilfe.
 
@@ -441,7 +441,7 @@ Der Kanton leistet den Gemeinden einen Kostenanteil von 4% an die beitragsberech
 
 <sup>2</sup> Ausnahmsweise können Beiträge für andere Einrichtungen geleistet werden, die der Betreuung von Hilfebedürftigen dienen.
 
-<sup>3</sup> Die Beitragsgewährung richtet sich nach § 19 des Gesetzes über Invalideneinrichtungen für erwachsene Personen[^26].[^12]
+<sup>3</sup> Die Art der Beitragsgewährung richtet sich nach den Bestimmungen des Gesetzes über den selbstbestimmten Leistungsbezug durch Menschen mit Behinderung vom 28. Februar 2022 (SLBG)[^25].[^26]
 
 <sup>4</sup> Beiträge nach diesem Gesetz sind ausgeschlossen, wenn eine andere kantonale Rechtsgrundlage für Beitragsleistungen besteht.
 
@@ -611,10 +611,10 @@ Die Informationen nach §§ 47 a–47 d sowie die Auskünfte auf Ersuchen nach �
 [^20]: SR 210.
 [^21]: Vgl. auch Art. 6–9 des Zuständigkeitsgesetzes (SR 851.1).
 [^22]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
-[^23]: LS 232.3.
-[^24]: Fassung gemäss Gesetz vom 4. Dezember 1994 (OS 53, 43). In Kraft seit 1. Februar 1995 (OS 53, 45).
-[^25]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^26]: LS 855.2.
+[^23]: Fassung gemäss Gesetz vom 4. Dezember 1994 (OS 53, 43). In Kraft seit 1. Februar 1995 (OS 53, 45).
+[^24]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^25]: LS 831.5.
+[^26]: Fassung gemäss Selbstbestimmungsgesetz vom 28. Febuar 2022 (OS 78, 81; ABl 2021-04-09). In Kraft seit 1. Januar 2024.
 [^27]: Fassung gemäss G vom 15. Juni 2020 (OS 76, 228; ABl 2019-09-20). In Kraft seit 1. Juli 2021.
 [^28]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 337; ABl 2019-04-12). In Kraft seit 1. Juli 2020.
 [^29]: Eingefügt durch G vom 15. Juni 2020 (OS 76, 228; ABl 2019-09-20). In Kraft seit 1. Juli 2021.
@@ -627,5 +627,6 @@ Die Informationen nach §§ 47 a–47 d sowie die Auskünfte auf Ersuchen nach �
 [^36]: Fassung gemäss G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
 [^37]: Text siehe OS 48, 204.
 [^38]: In Kraft seit 1. Januar 1982 (OS 48, 264).
-[^39]: Formale Anpassung der Marginalien gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
-[^40]: Aufgehoben durch G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft seit 1. März 2018.
+[^39]: LS 855.2.
+[^40]: Formale Anpassung der Marginalien gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
+[^41]: Aufgehoben durch G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft seit 1. März 2018.
