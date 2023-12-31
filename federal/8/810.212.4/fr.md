@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Ordonnance du 16 mars 2007 sur l'attribution d'organes destinés à une transplantation (Ordonnance sur l'attribution d'organes)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-281-20230901-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-281-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’attribution d’organes destinés à une transplantation
 
 (Ordonnance sur l’attribution d’organes)
 
-du 16 mars 2007 (État le 1<sup>er</sup> septembre 2023)
+du 16 mars 2007 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -486,20 +486,20 @@ Le service national des attributions est habilité, dans le cadre d’une offre 
 - a. les organisations étrangères d’attribution d’organes;
 - b. FOEDUS EOEO, plateforme d’échange d’organes en Europe.
 
-###### Art. 34i Sécurité des données et documentation
+###### Art. 34i Sécurité des données[^24]
 
 <sup>1</sup>
 
 La sécurité des données est régie par:
 
-- a.[^24] les art. 1 à 4 et 6 de l’ordonnance du 31 août 2022 sur la protection des données[^25];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^26].[^27]
+- a.[^25] les art. 1 à 4 et 6 de l’ordonnance du 31 août 2022 sur la protection des données[^26];
+- b.[^27] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^28].[^29]
 
 <sup>2</sup> Les accès à SOAS sont documentés.
 
 ###### Art. 34j Durée de conservation des données
 
-À l’exception des données visées à l’art. 15*a* de l’ordonnance du 16 mars 2007 sur la transplantation[^28], les données sont conservées durant dix ans dans SOAS.
+À l’exception des données visées à l’art. 15*a* de l’ordonnance du 16 mars 2007 sur la transplantation[^30], les données sont conservées durant dix ans dans SOAS.
 
 ###### Art. 34k Droit d’être renseigné et rectification de données
 
@@ -509,11 +509,11 @@ Les demandes de renseignements portant sur des données personnelles et les dema
 
 <sup>1</sup> À des fins d’évaluation, ou d’organisation et de coordination au niveau national d’activités en lien avec l’attribution d’organes, le service national des attributions peut traiter, sous forme pseudonymisée, les données enregistrées dans SOAS.
 
-<sup>2</sup> Pour attribuer les reins conformément à l’ordonnance du 18 octobre 2017 sur la transplantation croisée[^29], il transfère dans la banque de données *Swiss Kidney Paired Donation System* les données enregistrées dans SOAS qui concernent les personnes admises dans ce programme.
+<sup>2</sup> Pour attribuer les reins conformément à l’ordonnance du 18 octobre 2017 sur la transplantation croisée[^31], il transfère dans la banque de données *Swiss Kidney Paired Donation System* les données enregistrées dans SOAS qui concernent les personnes admises dans ce programme.
 
 ###### Art. 34m Traitement des données à des fins de recherche
 
-<sup>1</sup> L’OFSP est autorisé à traiter à des fins de recherche les données personnelles enregistrées dans SOAS ou à les communiquer, sur demande, à des tiers. Il peut relier ces données ainsi que des données obtenues par des tiers à des données existantes. Les dispositions de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^30] s’appliquent.
+<sup>1</sup> L’OFSP est autorisé à traiter à des fins de recherche les données personnelles enregistrées dans SOAS ou à les communiquer, sur demande, à des tiers. Il peut relier ces données ainsi que des données obtenues par des tiers à des données existantes. Les dispositions de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^32] s’appliquent.
 
 <sup>2</sup>
 
@@ -528,7 +528,7 @@ Il met les données personnelles à disposition sous forme anonymisée à moins 
 
 Si un organe n’a pas trouvé de receveur en Suisse, le service national des attributions le propose à des organismes d’attribution étrangers; il leur communique sous une forme anonymisée les données relatives au donneur visées à l’art. 27, al. 3.
 
-###### Art. 36[^31] Offres d’organes provenant de pays étrangers
+###### Art. 36[^33] Offres d’organes provenant de pays étrangers
 
 <sup>1</sup>
 
@@ -544,7 +544,7 @@ Le service national des attributions accepte un organe provenant de l’étrange
 
 <sup>1</sup> Le service national des attributions peut conclure des accords d’échange d’organes avec des organismes d’attribution étrangers pour les organes qui ne trouvent pas de receveur en Suisse.
 
-<sup>2</sup> S’agissant des patients visés à l’art. 18, al. 2, de la loi du 8 octobre 2004 sur la transplantation, les accords visés à l’al. 1 peuvent être conclus pour tous les organes qui, en Suisse, ne trouvent pas de receveur correspondant à un degré de priorité identique ou supérieur à celui du receveur étranger.[^32]
+<sup>2</sup> S’agissant des patients visés à l’art. 18, al. 2, de la loi du 8 octobre 2004 sur la transplantation, les accords visés à l’al. 1 peuvent être conclus pour tous les organes qui, en Suisse, ne trouvent pas de receveur correspondant à un degré de priorité identique ou supérieur à celui du receveur étranger.[^34]
 
 <sup>3</sup> L’Office fédéral de la santé publique approuve ces accords s’il a la garantie que l’échange d’organes est conforme aux dispositions de l’art. 36.
 
@@ -558,7 +558,7 @@ Le service national des attributions accepte un organe provenant de l’étrange
 
 ###### Art. 39 Protection des données
 
-Le traitement des données personnelles et la sécurité des données sont régis par les art. 48 et 49 de l’ordonnance du 16 mars 2007 sur la transplantation[^33].
+Le traitement des données personnelles et la sécurité des données sont régis par les art. 48 et 49 de l’ordonnance du 16 mars 2007 sur la transplantation[^35].
 
 # Chapitre 6 Entrée en vigueur
 
@@ -589,13 +589,15 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2007.
 [^21]: RS 810.212.3
 [^22]: RS 810.211
 [^23]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^24]: Nouvelle teneur selon l’annexe 2 ch. II 94 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^25]: RS 235.11
-[^26]: RS 120.73
-[^27]: Nouvelle teneur selon l’annexe ch. 30 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^28]: RS 810.211
-[^29]: RS 810.212.3
-[^30]: RS 810.30
-[^31]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5663).
-[^32]: Nouvelle teneur selon le ch. I 2 de l’O du 23 mars 2016 sur l’exécution de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
-[^33]: RS 810.211
+[^24]: Nouvelle teneur selon l’annexe 2 ch. II 37 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^25]: Nouvelle teneur selon l’annexe 2 ch. II 94 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^26]: RS 235.11
+[^27]: Nouvelle teneur selon l’annexe 2 ch. II 37 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^28]: RS 128.1
+[^29]: Nouvelle teneur selon l’annexe ch. 30 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^30]: RS 810.211
+[^31]: RS 810.212.3
+[^32]: RS 810.30
+[^33]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5663).
+[^34]: Nouvelle teneur selon le ch. I 2 de l’O du 23 mars 2016 sur l’exécution de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
+[^35]: RS 810.211

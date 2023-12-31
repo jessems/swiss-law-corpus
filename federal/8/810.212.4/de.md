@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Verordnung vom 16. März 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-281-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-281-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Zuteilung von Organen <br>zur Transplantation
 
 (Organzuteilungsverordnung)
 
-vom 16. März 2007 (Stand am 1. September 2023) (Stand am 1. September 2023)
+vom 16. März 2007 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -484,20 +484,20 @@ Die Nationale Zuteilungsstelle kann im Rahmen eines Organangebots an das Ausland
 - a. ausländischen Zuteilungsorganisationen;
 - b. der europäischen Plattform FOEDUS EOEO für den Organaustausch in Europa.
 
-###### Art. 34i Datensicherheit und Protokollierung
+###### Art. 34i Datensicherheit[^24]
 
 <sup>1</sup>
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a.[^24] die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^25];
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^26].[^27]
+- a.[^25] die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^26];
+- b.[^27] der Informationssicherheitsverordnung vom 8. November 2023[^28].[^29]
 
 <sup>2</sup> Die Zugriffe auf das SOAS werden protokolliert.
 
 ###### Art. 34j Aufbewahrungsdauer der Daten
 
-Mit Ausnahme der Daten nach Artikel 15*a* der Transplantationsverordnung vom 16. März 2007[^28] werden die Daten im SOAS während zehn Jahren aufbewahrt.
+Mit Ausnahme der Daten nach Artikel 15*a* der Transplantationsverordnung vom 16. März 2007[^30] werden die Daten im SOAS während zehn Jahren aufbewahrt.
 
 ###### Art. 34k Auskunfts- und Berichtigungsrecht
 
@@ -507,11 +507,11 @@ Begehren um Auskunft über Personendaten und um Berichtigung sind an das BAG zu 
 
 <sup>1</sup> Die Nationale Zuteilungsstelle kann die im SOAS erfassten Daten in pseudonymisierter Form zu Auswertungszwecken oder zur Organisation und Koordination der mit der Zuteilung zusammenhängenden Tätigkeiten auf nationaler Ebene bearbeiten.
 
-<sup>2</sup> Für die Zuteilung von Nieren nach der Überkreuz-Lebendspende-Verordnung vom 18. Oktober 2017[^29] überträgt sie die Daten zu Personen, die in das Programm aufgenommenen wurden und die bereits im SOAS erfasst sind, in die Datenbank Swiss Kidney Paired Donation System.
+<sup>2</sup> Für die Zuteilung von Nieren nach der Überkreuz-Lebendspende-Verordnung vom 18. Oktober 2017[^31] überträgt sie die Daten zu Personen, die in das Programm aufgenommenen wurden und die bereits im SOAS erfasst sind, in die Datenbank Swiss Kidney Paired Donation System.
 
 ###### Art. 34m Bearbeitung der Daten zu Forschungszwecken
 
-<sup>1</sup> Das BAG kann die im SOAS erfassten Personendaten zu Forschungszwecken bearbeiten oder auf Anfrage Dritten bekanntgeben. Es kann diese Daten sowie Daten, die es von Dritten erhalten hat, mit den bereits vorhandenen Daten verknüpfen. Die Bestimmungen des Humanforschungsgesetzes vom 30. September 2011[^30] sind anwendbar.
+<sup>1</sup> Das BAG kann die im SOAS erfassten Personendaten zu Forschungszwecken bearbeiten oder auf Anfrage Dritten bekanntgeben. Es kann diese Daten sowie Daten, die es von Dritten erhalten hat, mit den bereits vorhandenen Daten verknüpfen. Die Bestimmungen des Humanforschungsgesetzes vom 30. September 2011[^32] sind anwendbar.
 
 <sup>2</sup>
 
@@ -526,7 +526,7 @@ Das BAG stellt die Personendaten in anonymisierter Form zur Verfügung, es sei d
 
 Die Nationale Zuteilungsstelle bietet ein Organ, für das in der Schweiz keine Empfängerin oder kein Empfänger ermittelt werden kann, zusammen mit den erforderlichen anonymisierten Daten der Spenderin oder des Spenders nach Artikel 27 Absatz 3 ausländischen Zuteilungsorganisationen an.
 
-###### Art. 36[^31] Organangebote aus dem Ausland
+###### Art. 36[^33] Organangebote aus dem Ausland
 
 <sup>1</sup>
 
@@ -542,7 +542,7 @@ Die Nationale Zuteilungsstelle darf ein Organangebot aus dem Ausland nur annehme
 
 <sup>1</sup> Die Nationale Zuteilungsstelle kann mit ausländischen Zuteilungsorganisationen Vereinbarungen über den Austausch von Organen abschliessen, für die in der Schweiz keine Empfängerin oder kein Empfänger ermittelt werden kann.
 
-<sup>2</sup> Für Patientinnen und Patienten nach Artikel 18 Absatz 2 des Transplantationsgesetzes vom 8. Oktober 2004 können Vereinbarungen nach Absatz 1 für alle Organe abgeschlossen werden, für die in der Schweiz keine Empfängerin oder kein Empfänger mit der gleichen oder einer höheren Priorität ermittelt werden kann.[^32]
+<sup>2</sup> Für Patientinnen und Patienten nach Artikel 18 Absatz 2 des Transplantationsgesetzes vom 8. Oktober 2004 können Vereinbarungen nach Absatz 1 für alle Organe abgeschlossen werden, für die in der Schweiz keine Empfängerin oder kein Empfänger mit der gleichen oder einer höheren Priorität ermittelt werden kann.[^34]
 
 <sup>3</sup> Das Bundesamt für Gesundheit genehmigt die Vereinbarungen, wenn gewährleistet ist, dass der Organaustausch nach den Voraussetzungen von Artikel 36 erfolgt.
 
@@ -556,7 +556,7 @@ Die Nationale Zuteilungsstelle darf ein Organangebot aus dem Ausland nur annehme
 
 ###### Art. 39 Datenschutz
 
-Für das Bearbeiten von Personendaten und die Datensicherheit gelten die Artikel 48 und 49 der Transplantationsverordnung vom 16. März 2007[^33].
+Für das Bearbeiten von Personendaten und die Datensicherheit gelten die Artikel 48 und 49 der Transplantationsverordnung vom 16. März 2007[^35].
 
 # 6. Kapitel: Inkrafttreten
 
@@ -587,13 +587,15 @@ Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 [^21]: SR 810.212.3
 [^22]: SR 810.211
 [^23]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) angepasst.
-[^24]: Fassung gemäss Anhang 2 Ziff. II 94 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^25]: SR 235.11
-[^26]: SR 120.73
-[^27]: Fassung gemäss Anhang Ziff. 30 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^28]: SR 810.211
-[^29]: SR 810.212.3
-[^30]: SR 810.30
-[^31]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5663).
-[^32]: Fassung gemäss Ziff. I 2 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
-[^33]: SR 810.211
+[^24]: Fassung gemäss Anhang 2 Ziff. II 37 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^25]: Fassung gemäss Anhang 2 Ziff. II 94 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^26]: SR 235.11
+[^27]: Fassung gemäss Anhang 2 Ziff. II 37 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^28]: SR 128.1
+[^29]: Fassung gemäss Anhang Ziff. 30 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^30]: SR 810.211
+[^31]: SR 810.212.3
+[^32]: SR 810.30
+[^33]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 15. Nov. 2017 (AS 2017 5663).
+[^34]: Fassung gemäss Ziff. I 2 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
+[^35]: SR 810.211
