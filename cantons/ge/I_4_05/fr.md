@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2022-03-19"
-source: "https://www.lexfind.ch/tolv/220720/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 19 mars 2022
+Dernières modifications au 1er janvier 2022
 
 Loi générale sur le logement et la
 protection des locataires
@@ -141,14 +141,14 @@ c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par 
 d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, s’il maintient sa volonté
 d’acquérir le bien-fonds et si les conditions légales sont réunies, à la procédure d’expropriation
 conformément à l’article 6.
-
-Source SILGENEVE PUBLIC, 2
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 Si l’avis et la copie de l’acte visés à l’article 4, alinéa 1, parviennent au Conseil d’Etat et à la commune
 intéressée postérieurement à la date du dépôt de l’acte à l'office du registre foncier (48), le délai de 60 jours
 ne commence à courir qu’après réception de cet avis et de la copie de l’acte. (25)
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 2 Dans le cas prévu à l’alinéa 1, lettre a, le Conseil d’Etat avise la commune en même temps que les intéressés.
+
 Celle-ci, dans le délai de 30 jours suivant cette notification, notifie à son tour, de manière séparée, aux parties
 liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
@@ -218,17 +218,15 @@ coopératif
 
 (26)
 
-Art. 10(26)
-
-Constitution et buts
+Art. 10(26) Constitution et buts
+1 La fondation de droit public, nommée « Fondation pour la promotion du logement bon marché et de l’habitat
+coopératif » (ci-après : la Fondation), est créée afin de développer le parc de logements d’utilité publique dans
+le canton.
 Source SILGENEVE PUBLIC, 3
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
-1 La fondation de droit public, nommée « Fondation pour la promotion du logement bon marché et de l’habitat
-
-coopératif » (ci-après : la Fondation), est créée afin de développer le parc de logements d’utilité publique dans
-le canton.
 2 La Fondation poursuit notamment les buts suivants :
+
 a) acquérir ou recevoir des immeubles destinés pour l’essentiel à du logement d’utilité publique;
 b) préparer les immeubles à leur destination finale, notamment en apportant sa collaboration à l’étude et à la
 réalisation des plans d’aménagement de quartiers, à la création de l’équipement et des infrastructures
@@ -246,7 +244,7 @@ constructions d’utilité publique que le Conseil d’Etat ou d’autres collec
 h) favoriser la réalisation d’un programme de logements pour les personnes en formation. (29)
 3 La Fondation est déclarée d’utilité publique. Elle est exonérée de tout impôt cantonal et communal sur le
 bénéfice, le capital, et la liquidation, ainsi que sur l’impôt immobilier complémentaire, de l’impôt sur les gains
-immobiliers, des droits d’enregistrement et de la taxe professionnelle communale.
+immobiliers et des droits d’enregistrement.(52)
 4 Son siège est dans le canton de Genève.
 5 Le Grand Conseil approuve ses statuts et leurs éventuelles modifications.
 6 La Fondation présente un rapport d’activité annuel au Grand Conseil.
@@ -280,14 +278,15 @@ de logements estudiantins.(46)
 séances du conseil de fondation.
 3 En plus des attributions confiées par la loi sur l'organisation des institutions de droit public, du 22 septembre
 2017, le conseil de fondation a les compétences suivantes :
-Source SILGENEVE PUBLIC, 4
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 a) il établit le statut du personnel et fixe les traitements en respectant les limites correspondant au minimum
 de la classe inférieure et au maximum de la classe supérieure de l'échelle des traitements appliquée au
 personnel de l'Etat de Genève;
 b) il nomme et révoque les membres du personnel, sous réserve des décisions en la matière, qu'il délègue à
 la direction.(46)
+Source SILGENEVE PUBLIC, 4
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
+
 Art. 13A(26) Mise à disposition des terrains et immeubles
 1 Un minimum de 70% des surfaces brutes de plancher de logements, existantes ou potentielles des immeubles
 mis à disposition en droit de superficie ou cédé par la Fondation le sera, à parts égales, aux fondations
@@ -329,8 +328,9 @@ aux personnes à revenus modestes.
 2 La Fondation René et Kate Block, créée par la loi concernant la Fondation René et Kate Block, du 9 octobre
 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1 du présent article. (31)
 3 Chaque fondation présente un rapport d’activité annuel au Conseil d’Etat.
+4 Les fondations immobilières visées aux alinéas 1 et 2 sont exonérées de l’impôt immobilier complémentaire. (53)
 Art. 14B(28) Fortune
-1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes. (35)
+1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes.(35)
 2 La dotation peut consister dans l’octroi de crédits ou dans la donation d’immeubles.
 3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à
 l’article 98 de la constitution de la République et canton de Genève, du 14 octobre 2012. (44)
@@ -341,12 +341,12 @@ b) les subventions de l’Etat accordées en application de la présente loi ou 
 des attributions exceptionnelles;
 c) des subventions d’autres corporations de droit public (communes, Confédération);
 d) des rémunérations des mandats qui leur sont confiés par des tiers;
-Source SILGENEVE PUBLIC, 5
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 e) des subsides, dons et legs.
 Art. 14D(28) Administration
 1 Les fondations immobilières sont administrées pour une durée de 5 ans par un conseil désigné comme suit :(46)
+Source SILGENEVE PUBLIC, 5
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 a) 1 membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine
 d’activité de la fondation et élus par le Grand Conseil;
 b) un nombre de membres équivalent à celui prévu sous lettre a, nommés par le Conseil d’Etat pour leurs
@@ -401,17 +401,18 @@ de fondations immobilières ne peuvent notamment recevoir aucun mandat des fonda
 l’exception des contrats d’entreprise soumis à appel d’offres publiques émanant d’une autre fondation.
 Aucun membre des conseils des fondations ou de la commission administrative ne peut accepter un
 mandat allant à l’encontre des intérêts de celles-ci;(46)
-
-Source SILGENEVE PUBLIC, 6
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 h) l’inscription et la gestion des demandes de logements ainsi que la fixation des règles générales d’attribution
 des logements;(46)
 i) la gestion et l’archivage des dossiers techniques, administratifs et financiers des immeubles; (46)
 j) l’observation, l’analyse et la diffusion de l’évolution des techniques et des normes dans le domaine de la
 construction et de la gestion immobilière;(46)
-k) engager des études sur les sujets intéressant l’ensemble des fondations.(46)
-5 Les frais de fonctionnement de la commission administrative et du secrétariat commun sont répartis
+k) engager des études sur les sujets intéressant l’ensemble des fondations. (46)
+Source SILGENEVE PUBLIC, 6
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
+5 Les
+
+frais de fonctionnement de la commission administrative et du secrétariat commun sont répartis
 proportionnellement entre les fondations immobilières, selon des modalités définies entre elles.
 6 La commission administrative désigne des commissions formées par des membres des conseils des
 fondations immobilières afin d’étudier les question générales liées à l’activité des fondations immobilières.
@@ -465,12 +466,7 @@ b) catégorie 2, immeubles d’habitation à loyers modérés (HLM);
 c) (25)
 d) catégorie 4, immeubles d’habitation mixte (HM), comprenant des logements avec subvention
 proportionnelle aux revenus des locataires et des logements sans subvention.
-
-Source SILGENEVE PUBLIC, 7
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 2 L’accès à un logement dans l’une ou l’autre des catégories indiquées à l’alinéa 1 est déterminé en fonction
-
 des conditions relatives aux locataires définies aux articles 30 et suivants.
 
 Section 1
@@ -479,8 +475,13 @@ Aide au financement
 
 § 1 Cautionnement
 Art. 17
+
 Taux
+Source SILGENEVE PUBLIC, 7
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 1 Le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, se porter caution simple de prêts
+
 hypothécaires, pour autant qu’ils soient primés par des prêts de rang préférable atteignant au moins 60% de la
 valeur de l’immeuble, à dire d’expert, dans les cas suivants :
 a) les logements des catégories 1, 2 et 4;
@@ -533,9 +534,6 @@ Les prêts de l’Etat en 2e et 3e rangs sont exempts de tous droits d’enregis
 Section 2
 
 Aide à l’exploitation
-Source SILGENEVE PUBLIC, 8
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 
 § 1 Subventions
 Art. 23(14) Taux des subventions
@@ -543,6 +541,9 @@ Art. 23(14) Taux des subventions
 suivantes :
 a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de
 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de 1/9 tous
+Source SILGENEVE PUBLIC, 8
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 les 2 ans, pour disparaître totalement dès la 21e année; sur demande du propriétaire, l’annuité peut être
 réduite de 1/11, tous les 2 ans, pour disparaître totalement dès la 25e année.
 Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans
@@ -592,9 +593,6 @@ Art. 24A(25) Taux d’imposition
 1 Le Conseil d’Etat peut fixer des taux d’imposition réduits en faveur des propriétaires d’immeubles construits
 au bénéfice de la loi. Ces taux réduits ne concernent que les éléments de taxation relatifs aux immeubles
 soumis à la loi. La réduction de la charge fiscale correspondante ne peut dépasser les pourcentages suivants :
-Source SILGENEVE PUBLIC, 9
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 a) 90% pour les opérations financées par des fonds propres ne dépassant pas 25% du prix de revient des
 immeubles;
 b) 70% lorsque les fonds propres représentent de 26 à 50% du prix de revient des immeubles;
@@ -603,6 +601,9 @@ d) 30% lorsque les fonds propres représentent plus de 75% du prix de revient de
 2 Le pourcentage de réduction accordé initialement est fixe pendant les 10 premières années; il est ensuite
 réduit de moitié pendant les 10 années suivantes pour disparaître totalement dès la 21 e année. Dans les cas
 d’application de l’article 17, alinéa 3, lettre a, et lorsque le financement par des fonds propres ne dépasse pas
+Source SILGENEVE PUBLIC, 9
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 5% du prix de revient des immeubles, le pourcentage de réduction accordé initialement est fixe pendant 20 ans
 pour prendre fin dès la 21e année. La dégressivité ou la suppression du pourcentage de réduction accordé en
 vertu du présent article n’est pas prise en considération pour les modifications de l’état locatif prévues par
@@ -656,20 +657,22 @@ d’entretien.
 3 Si le propriétaire, après avoir été dûment sommé, omet de faire effectuer les travaux jugés nécessaires, le
 département peut les faire exécuter d’office. Leur coût, ainsi que les frais d’expertise, peuvent être recouvrés
 par déduction sur le montant des subventions de l’Etat.
-Source SILGENEVE PUBLIC, 10
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 Art. 29(25)
 
 Section 4
+Art. 30(6)
 
 Conditions relatives aux locataires
 
-Art. 30(6)
-
 Limites de revenu
 Principe
-1 Les logements visés à l’article 16, catégories 1 et 2, sont destinés aux personnes dont le revenu, à la
+
+Source SILGENEVE PUBLIC, 10
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
+1 Les
+
+logements visés à l’article 16, catégories 1 et 2, sont destinés aux personnes dont le revenu, à la
 conclusion du bail, n’excède pas le barème d’entrée et dont le revenu, en cours de bail, n’excède pas le barème
 de sortie. Dans les immeubles de catégorie 4, les 60% au moins des logements sont destinés, lors de la
 première location, à des locataires pouvant bénéficier d’une subvention personnalisée au sens de l’article 30A;
@@ -699,7 +702,7 @@ Barème de sortie
 5 Le barème de sortie correspond au barème d’entrée multiplié par 1,75. (18)
 Art. 30A(21) Subvention personnalisée au logement pour les immeubles HM
 1 La subvention personnalisée au logement est accordée aux locataires proportionnellement à leur revenu, afin
-de ramener leur taux d’effort au niveau de ceux fixés à l’article 30. (25)
+de ramener leur taux d’effort au niveau de ceux fixés à l’article 30.(25)
 2 L’article 31 n’est pas applicable pour les immeubles de la catégorie 4.
 Art. 31(6)
 
@@ -727,15 +730,15 @@ soumis aux limites de revenus fixés aux articles 30 et suivants; en revanche, l
 placés sous le contrôle de l’autorité compétente.
 2 Le Conseil d’Etat peut autoriser le propriétaire d’un immeuble de la catégorie 1 ou 2 à renoncer, pour un
 certain nombre de logements, aux prestations de l’Etat. Les locataires de ces logements ne sont également pas
-Source SILGENEVE PUBLIC, 11
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 soumis aux limites de revenus fixées à l’article 30; en revanche, les loyers de ces logements restent placés
 sous le contrôle de l’autorité compétente.(25)
 3 Le Conseil d’Etat est autorisé à édicter des mesures exceptionnelles permettant de déroger en faveur du
 locataire au barème d’entrée et au barème de sortie, aux conditions d’octroi et au montant de l’allocation de
 logement et de la subvention personnalisée, ainsi que de réduire, voire de supprimer les surtaxes, ou de fixer
 un délai pour appliquer le taux d’effort prévu en cas de sous-occupation, en particulier pour des motifs sociaux.(25)
+Source SILGENEVE PUBLIC, 11
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 Art. 31B(18) Autres conditions relatives aux locataires
 Congé
 1 Le propriétaire de l’immeuble peut être requis par le service compétent de résilier le bail du locataire en cas
@@ -763,7 +766,7 @@ d) taux d’effort : le taux d’effort est le pourcentage minimum du revenu dé
 e) sous-occupation : il y a sous-occupation lorsque le nombre de pièces du logement dépasse de plus de
 deux unités le nombre de personnes occupant le logement;(25)
 f) personnes occupant le logement : sont considérées comme occupant le logement, les personnes ayant un
-domicile légal, déclaré à l’office cantonal de la population et des migrations(42), identique à celui du titulaire
+domicile légal, déclaré à l’office cantonal de la population et des migrations (42), identique à celui du titulaire
 du bail;(25)
 g) garde alternée : les enfants mineurs sont considérés comme occupant les logements respectifs de leurs
 parents de façon simultanée, en dérogation à la lettre f du présent article. Le département règle le cas des
@@ -788,28 +791,28 @@ fondation ou institution publique poursuivant le même but.
 3 Pour le surplus, les articles 11, 12, 13 et 14 s’appliquent par analogie.
 
 Section 6
-Art. 34
 
 Inobservation des conditions
 
+Art. 34
 Sanctions
-Source SILGENEVE PUBLIC, 12
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 1 En cas d’inobservation des conditions légales et réglementaires ou de violation des conditions particulières
-
 de mise au bénéfice de la présente loi, les dettes cautionnées et les prêts accordés par l’Etat deviennent de
 plein droit échus et exigibles, les avantages fiscaux sont rapportés avec effet rétroactif à la date de leur octroi
 et les subventions versées dès l’origine doivent être immédiatement remboursées. (25)
 2 En outre, il est dû, par le propriétaire qui n’a pas observé ces conditions, une amende administrative dont le
 montant peut atteindre 20% du prix de revient total de l’immeuble.
+Source SILGENEVE PUBLIC, 12
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 3 Les créances de l’Etat découlant de l’application du présent article portent intérêt dès la date de mise au
+
 bénéfice de la présente loi.
 4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une
 société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes
 qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise
 individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou
-entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables. (30)
+entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables.(30)
 Art. 35
 Sûretés
 1 Les immeubles admis au bénéfice de la présente loi sont grevés des restrictions de droit public (art. 962 du
@@ -843,7 +846,7 @@ de francs par an, en application des articles 39B et 39C.(25)
 3 La somme totale que le Conseil d’Etat est autorisé à prêter en application des articles 21, 39D et 39E de la
 présente loi ainsi que des lois visées à l’article 51, alinéa 2, ne peut, après déduction des amortissements,
 dépasser 100 millions de francs. Ce montant ne comprend pas les prêts accordés par l’Etat au moyen des fonds
-fournis par la Confédération dans le cadre de l’aide fédérale à la construction des logements.(27)
+fournis par la Confédération dans le cadre de l’aide fédérale à la construction des logements. (27)
 Art. 38(25)
 Art. 39(8) Financements des prestations
 1 Les revenus généraux de l’Etat couvrent notamment :
@@ -855,12 +858,7 @@ d) les allocations de logement versées en vertu des articles 39A à 39C;(18)
 e) les prestations versées en application d’une des lois visées à l’article 51, alinéa 2.
 2 Les produits provenant de l’application de la présente loi, tels que restitutions de subventions, d’exonérations
 fiscales, amendes, notamment, entrent dans les revenus généraux de l’Etat. (18)
-
-Source SILGENEVE PUBLIC, 13
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 3 Le produit de la surtaxe est destiné exclusivement, et en sus des moyens mis à disposition par le budget de
-
 l’Etat, à financer la construction de logements des catégories 1 (HBM) et 2 (HLM), en particulier des logements
 prévus par la loi pour un plan d’urgence-logements, du 21 juin 1991.(18)
 
@@ -874,6 +872,9 @@ Conditions générales
 
 (18)
 
+Source SILGENEVE PUBLIC, 13
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 Art. 39A(18) Principe
 1 Si le loyer d’un immeuble admis au bénéfice de la présente loi constitue pour le locataire une charge
 manifestement trop lourde, eu égard à son revenu et à sa fortune, et si un échange avec un logement moins
@@ -886,7 +887,7 @@ de logement dans les mêmes conditions, pour autant que le logement qu’il occu
 de celle-ci.(23)
 4 Le cumul entre l’allocation de logement et les prestations complémentaires fédérales et cantonales à
 l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre
-l’allocation de logement et les prestations transitoires pour les chômeurs âgés. (51)
+l’allocation de logement et les prestations transitoires pour les chômeurs âgés.(51)
 
 Section 2(18)
 
@@ -931,16 +932,17 @@ cantonal du logement et de la planification foncière(42);
 – l’affectation des sommes prêtées.
 3 Le prêt ne peut être accordé que sur la base d’un plan localisé de quartier ou d’une autorisation préalable ou
 définitive de construire entrés en force. Il doit être remboursé 6 mois au plus tard après la date moyenne de
-Source SILGENEVE PUBLIC, 14
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 prise de possession des logements par leurs locataires. Il peut être dénoncé si le chantier n’a pas été ouvert
 dans les 5 ans à compter de son octroi.
 Art. 39E(27) Prêts à terme consentis aux coopérateurs
 1 Si l’acquisition des parts sociales constitue pour un candidat locataire d’une coopérative d’habitation une
 charge trop lourde eu égard à son revenu et à sa fortune, l’Etat peut accorder un prêt, avec intérêt, garanti par
 le nantissement des parts sociales.
+Source SILGENEVE PUBLIC, 14
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 2 Ce prêt doit être remboursé dans les 5 ans au plus tard, par mensualités fixes, le taux de référence étant le
+
 taux moyen des emprunts de l’Etat.
 3 Ce prêt peut être accordé à la coopérative pour les coopérateurs, sous la responsabilité de la coopérative
 pour l’encaissement et le remboursement à l’Etat.
@@ -1003,17 +1005,17 @@ loyer doit y être jointe.(15)
 8 La formule avise en outre le locataire qu’il est autorisé à consulter, auprès du service compétent, les pièces
 du dossier sur la base desquelles le loyer a été fixé.(6)
 Art. 43(13) Réclamation du propriétaire
-Source SILGENEVE PUBLIC, 15
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 1 Le propriétaire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre
-
 les décisions visées à l’article 42.
 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes les pièces justificatives. Le service
 compétent informe les locataires du dépôt de la réclamation et leur impartit un délai de 10 jours pour intervenir
 à la procédure et faire leurs observation écrites sur la réclamation, s’ils s’y croient fondés, en précisant que la
 décision sur réclamation leur est opposable, qu’ils soient ou non intervenus.
+Source SILGENEVE PUBLIC, 15
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 3 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec
+
 indication de la voie et du délai de recours.
 Art. 44(13) Réclamation du locataire
 1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès
@@ -1043,7 +1045,7 @@ Art. 46
 Procédure
 1 Les juridictions de protection des locataires et la procédure devant celles-ci sont réglées par la loi organisant
 la commission de conciliation en matière de baux et loyers, du 28 novembre 2010, et par les articles 88 et
-suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010. (40)
+suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.(40)
 2 Les réclamations adressées à l’administration et leur suite éventuelle ne privent pas leurs auteurs de leur droit
 à agir devant les autorités judiciaires compétentes.
 Art. 47
@@ -1066,21 +1068,20 @@ Art. 49
 Clause abrogatoire
 Les dispositions suivantes sont abrogées :
 a) loi générale d’encouragement à la construction de logements à caractère social, du 28 juin 1974;
-b) article 8, alinéa 1, chiffre 32° bis, de la loi sur le Tribunal administratif et le Tribunal des conflits, du 29 mai
+b) article 8, alinéa 1, chiffre 32bis, de la loi sur le Tribunal administratif et le Tribunal des conflits, du 29 mai
 1970.
 Art. 50(18) Emoluments
 1 Le département perçoit un émolument pour chaque dossier qu’il traite.
-Source SILGENEVE PUBLIC, 16
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 2 Le Conseil d’Etat fixe le montant de cet émolument.
-
 Art. 51(4)
 
 Dispositions transitoires
 Immeubles
 1 Les immeubles édifiés antérieurement au 1 er janvier 1978, au bénéfice d’une aide de l’Etat en faveur du
 logement, sont soumis aux dispositions de la présente loi, sous réserve des clauses et conditions fixées dans
+Source SILGENEVE PUBLIC, 16
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 les arrêtés du Conseil d’Etat qui leur étaient applicables pour la durée prévue. Les dispositions du chapitre VI
 sont dans tous les cas applicables à ces immeubles.
 2 Les immeubles visés à l’alinéa 1 sont les suivants :
@@ -1114,7 +1115,7 @@ Aide de l’Etat
 Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24
 de la présente loi;
-b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2.(9)
+b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à
 aucun immeuble à caractère social.
 
@@ -1127,16 +1128,20 @@ L générale sur le logement et la
 protection des locataires
 Modifications et commentaires:
 1. n.t. : 48
-2. n.t. : 25-26
+2. n.t. : 25, 26
 a. ad 41/1 : ne saurait viser les immeubles
 propriété privée de l’Etat (ATF 106 Ia
 389)
 3. n. : 41/2b 4°
 4. n.t. : 51
 5. n.t. : 35/2
-6. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8)
-42/2;
+6. n. : 31A, 31B, 31C, (d. : 42/2-7 >> 42/38) 42/2;
 n.t. : 16/2, 30, 31
+7. n.t. : 37
+8. n.t. : 29/1, 31/1, 39
+9. n. : 42/1 phr. 2;
+n.t. : 23/2, 24/1c, 24/2, 51/5b;
+a. : 24/3, 51/5c
 
 Date
 d'adoption
@@ -1166,14 +1171,17 @@ vigueur
 01.01.1982
 01.08.1981
 
+19.03.1982
+24.06.1982
+24.03.1983
+
+15.05.1982
+01.01.1983
+28.05.1983
+
 Source SILGENEVE PUBLIC, 17
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
-7. n.t. : 37
-8. n.t. : 29/1, 31/1, 39
-9. n. : 42/1 phr. 2;
-n.t. : 23/2, 24/1c, 24/2, 51/5b;
-a. : 24/3, 51/5c
 b. ad 41/1 : est fondé sur l’art. 80A Cst.
 pour les immeubles propriété privée de
 l’Etat (cf. a)
@@ -1191,21 +1199,20 @@ les circonstances l’exigent. La durée
 maximum de 20 ans visée à l’article 23A,
 alinéa 3, se calcule dès la mise de
 l’immeuble au bénéfice de la loi.
-13. n.t. : 42/3-7, 43-44
+13. n.t. : 42/3, 42/4, 42/5, 42/6, 42/7, 43, 44
 14. n.t. : 23
 15. n.t. : 42/7
 16. n.t. : 1/3
 17. n.t. : 23A
-18. n. : 31C/1d-e, 39/3, chap. IIIA,
+18. n. : 31C/1d, 31C/1e, 39/3, chap. IIIA,
 section 1 du chap. IIIA, 39A,
-section 2 du chap. IIIA, 39B-39C;
-n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1,
-31/4,
-31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d,
-39/2, 45, 50;
+section 2 du chap. IIIA, 39B, 39C;
+n.t. : 24/1a, 24/1b, 30/1, 30/3, 30/5, 31/1,
+31/4, 31A/2, 31B, 31C/1a, 31C/2, 37/2,
+39/1d, 39/2, 45, 50;
 a. : 30/4, 31/5, 32
 19. n.t. : 13
-20. n.t. : 3/1-2, 4/1-2, 5
+20. n.t. : 3/1, 3/2, 4/1, 4/2, 5
 21. n. : 23B, 24/1d, 30A;
 n.t. : 16, 25/a, 26/d, 30/1, 31A
 22. n.t. : 13
@@ -1214,27 +1221,25 @@ n.t. : 5/1d phr. 1, 5/2d;
 a. : 5/6, 43/4, 44/5
 24. n.t. : 31C/1a
 25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4,
-31B/2-3, 31C/1f-g, 35/3;
-n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2cd, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B,
-paragraphe 2 de la section 2 du chap. III,
-24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1,
-31/4, 31A/2-3, 31C/1a, 31C/1e, 34/1,
-35/2,
-37/2-3, 39/1c, 39A/1, 44/1, 44/5, 45;
+31B/2, 31B/3, 31C/1f, 31C/1g, 35/3;
+n.t. : 1/1, 1/2b, 1/2c, 1/2d, 1/3 phr. 1,
+5/1c, 5/1d, 5/2c, 5/2d, 9/1, 15/2, 17/1,
+17/3a, 19/2, 21, 23B, paragraphe 2 de la
+section 2 du chap. III, 24, 25/a, 26/c, 27,
+30/1, 30/3, 30A/1, 31/4, 31A/2, 31A/3,
+31C/1a, 31C/1e, 34/1, 35/2, 37/2, 37/3,
+39/1c, 39A/1, 44/1, 44/5, 45;
 a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3,
-32A, 37A, 38, chap. IV, 40,
+32A, 37A, 38, chap. IV, 40
 26. n. : chap. IIA, section 1 du chap. IIA,
-11A, 13A-13B;
-n.t. : 10-11, 12-13, 14;
+11A, 13A, 13B;
+n.t. : 10, 11, 12, 13, 14;
 a. : section 5 du chap. II
-
-19.03.1982
-24.06.1982
-24.03.1983
-
-15.05.1982
-01.01.1983
-28.05.1983
+27. n. : chap. IIIB, 39D, 39E; n.t. : 37/3
+28. n. : section 2 du chap. IIA, 14A, 14B,
+14C, 14D, 14E, 14F, 14G
+29. n. : 10/2h, 11/4; n.t. : 13/1
+30. n. : 34/4
 
 10.03.1985
 
@@ -1286,13 +1291,20 @@ a. : section 5 du chap. II
 
 27.10.2001
 
+30.08.2001
+05.10.2001
+
+27.10.2001
+01.12.2001
+
+23.01.2004
+07.10.2005
+
+20.03.2004
+10.12.2005
 Source SILGENEVE PUBLIC, 18
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
-27. n. : chap. IIIB, 39D-39E; n.t. : 37/3
-28. n. : section 2 du chap. IIA, 14A-14G
-29. n. : 10/2h, 11/4; n.t. : 13/1
-30. n. : 34/4
 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5;
 n.t. : 14F/1
 32. n.t. : 4/3
@@ -1320,17 +1332,11 @@ n.t. : 13/1, 14D/1 phr. 1
 49. n.t. : 31C (note), 31C/1g
 50. n.t. : 31B/3
 51. n.t. : 23B/4, 39A/4
+52. n.t. : 10/3
+53. n. : 14A/4
 
-30.08.2001
-05.10.2001
-23.01.2004
-07.10.2005
 17.02.2006
 
-27.10.2001
-01.12.2001
-20.03.2004
-10.12.2005
 29.04.2006
 
 20.05.2007
@@ -1378,9 +1384,13 @@ n.t. : 13/1, 14D/1 phr. 1
 30.10.2020
 02.07.2021
 12.11.2021
+11.05.2023
+21.06.2024
 
 19.12.2020
 19.03.2022
 01.02.2022
+01.01.2024
+01.01.2022
 
 Source SILGENEVE PUBLIC, 19
