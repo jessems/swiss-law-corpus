@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6952/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/7925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les communes
 
 (LCo)
 
-du 25.09.1980 (version entrée en vigueur le 01.01.2022)
+du 25.09.1980 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -936,6 +936,19 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 102 …
 
+###### Art. 102a Systèmes de gestion des affaires
+
+<sup>1</sup> Les communes peuvent gérer des systèmes d'information et de documentation permettant d'assurer le bon déroulement de leurs processus opérationnels ainsi que la gestion de leur correspondance et d'autres documents.
+
+<sup>2</sup> Ces systèmes peuvent contenir des données personnelles, y compris des données personnelles sensibles, dans le but:
+
+- a) de traiter des affaires qui sont du ressort de l'organe concerné;
+- b) d'organiser le déroulement du travail;
+- c) de constater si des données se rapportant à une personne déterminée sont traitées;
+- d) de faciliter l'accès à la documentation.
+
+<sup>3</sup> La législation sur la protection des données est réservée.
+
 ###### Art. 103 Archives
 
 <sup>1</sup> Les communes veillent à la gestion de leurs archives courantes et intermédiaires ainsi qu'à la conservation de leurs archives historiques selon les principes de la législation sur l'archivage et les Archives de l'Etat. Elles peuvent faire appel aux Archives de l'Etat pour en obtenir des conseils et un soutien technique dans le domaine de la gestion de leurs archives.
@@ -1251,7 +1264,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 126 Association de communes – Autres règles
 
-<sup>1</sup> Les dispositions de la présente loi relatives au personnel communal (art. 69 à 76), à la représentation (art. 83), au secret de fonction (art. 83b), à la responsabilité civile (art. 83c), aux actes communaux (art. 84 à 86), aux travaux, fournitures et services (art. 99), aux archives (art. 103) et au droit de consultation (art. 103<sup>bis</sup>) sont applicables aux associations de communes.
+<sup>1</sup> Les dispositions de la présente loi relatives au personnel communal (art. 69 à 76), à la représentation (art. 83), au secret de fonction (art. 83b), à la responsabilité civile (art. 83c), aux actes communaux (art. 84 à 86), aux travaux, fournitures et services (art. 99), à la tenue de systèmes de gestion des affaires (art. 102a), aux archives (art. 103) et au droit de consultation (art. 103<sup>bis</sup>) sont applicables aux associations de communes.
 
 ###### Art. 127 Association de communes – Sortie
 
@@ -2254,6 +2267,8 @@ BL/AGS 1980 f 163 / d 165
 | 20.05.2021 | Art. 60 al. 3, h) | modifié | 01.09.2021 | 2021_053 |
 | 06.10.2021 | Art. 85a | introduit | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 86 al. 1a | introduit | 01.01.2022 | 2021_120 |
+| 12.10.2023 | Art. 102a | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 126 al. 1 | modifié | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -2536,6 +2551,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 101 | abrogé | 24.02.1987 | 01.07.1987 | BL/AGS 1987 f 62 / d 63 |
 | Art. 102 | modifié | 16.09.1986 | 01.01.1987 | BL/AGS 1986 f 252 / d 258 |
 | Art. 102 | abrogé | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 102a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 103 | modifié | 10.09.2015 | 01.01.2016 | 2015_088 |
 | Art. 103<sup>bis</sup> | introduit | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 103<sup>bis</sup> | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
@@ -2633,6 +2649,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 126 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 126 | modifié | 11.02.1998 | 01.07.1998 | BL/AGS 1998 f 76 / d 78 |
 | Art. 126 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 126 al. 1 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 127 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 128 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 130 | modifié | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |

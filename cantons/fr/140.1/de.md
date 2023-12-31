@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6952/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/7925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gemeinden
 
 (GG)
 
-vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2022)
+vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -936,6 +936,19 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 102 …
 
+###### Art. 102a Geschäftsverwaltungssysteme
+
+<sup>1</sup> Die Gemeinden können Informations- und Dokumentationssysteme betreiben, die den reibungslosen Ablauf ihrer Geschäftsprozesse und die Verwaltung von Korrespondenz und anderen Dokumenten ermöglichen.
+
+<sup>2</sup> Diese Systeme können Personendaten, einschliesslich besonders schützenswerter Personendaten, enthalten, für die:
+
+- a) Behandlung von Angelegenheiten, die in den Zuständigkeitsbereich des betroffenen Organs fallen;
+- b) Organisation des Arbeitsablaufs;
+- c) Feststellung, ob Daten bearbeitet werden, die sich auf eine bestimmte Person beziehen;
+- d) Erleichterung des Zugangs zur Dokumentation.
+
+<sup>3</sup> Die Datenschutzgesetzgebung ist vorbehalten.
+
 ###### Art. 103 Archiv
 
 <sup>1</sup> Die Gemeinden gewährleisten die Führung ihres laufenden Archivs und ihres Zwischenarchivs sowie die Aufbewahrung ihres historischen Archivs nach den Grundsätzen der Gesetzgebung über die Archivierung und das Staatsarchiv. Für Beratung und technische Unterstützung im Bereich der Archivführung können sie sich an das Staatsarchiv wenden.
@@ -1251,7 +1264,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 126 Gemeindeverband – Weitere Bestimmungen
 
-<sup>1</sup> Die Bestimmungen dieses Gesetzes über das Gemeindepersonal (Art. 69–76), die Vertretung (Art. 83), das Amtsgeheimnis (Art. 83b), die Haftung (Art. 83c), die Gemeindeerlasse und -verfügungen (Art. 84–86), die Arbeiten, Lieferungen und Dienstleistungen (Art. 99), das Archiv (Art. 103) und das Einsichtsrecht (Art. 103<sup>bis</sup>) gelten auch für Gemeindeverbände.
+<sup>1</sup> Die Bestimmungen dieses Gesetzes über das Gemeindepersonal (Art. 69–76), die Vertretung (Art. 83), das Amtsgeheimnis (Art. 83b), die Haftung (Art. 83c), die Gemeindeerlasse und -verfügungen (Art. 84–86), die Arbeiten, Lieferungen und Dienstleistungen (Art. 99), das Führen von Geschäftsverwaltungssystemen (Art. 102a), das Archiv (Art. 103) und das Einsichtsrecht (Art. 103<sup>bis</sup>) gelten auch für Gemeindeverbände.
 
 ###### Art. 127 Gemeindeverband – Austritt
 
@@ -2248,6 +2261,8 @@ BL/AGS 1980 f 163 / d 165
 | 20.05.2021 | Art. 60 Abs. 3, h) | geändert | 01.09.2021 | 2021_053 |
 | 06.10.2021 | Art. 85a | eingefügt | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 86 Abs. 1a | eingefügt | 01.01.2022 | 2021_120 |
+| 12.10.2023 | Art. 102a | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 126 Abs. 1 | geändert | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2530,6 +2545,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 101 | aufgehoben | 24.02.1987 | 01.07.1987 | BL/AGS 1987 f 62 / d 63 |
 | Art. 102 | geändert | 16.09.1986 | 01.01.1987 | BL/AGS 1986 f 252 / d 258 |
 | Art. 102 | aufgehoben | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 102a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 103 | geändert | 10.09.2015 | 01.01.2016 | 2015_088 |
 | Art. 103<sup>bis</sup> | eingefügt | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 103<sup>bis</sup> | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
@@ -2627,6 +2643,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 126 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 126 | geändert | 11.02.1998 | 01.07.1998 | BL/AGS 1998 f 76 / d 78 |
 | Art. 126 Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 126 Abs. 1 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 127 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 128 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 130 | geändert | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
