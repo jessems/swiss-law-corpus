@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern und die Hospize für Palliative Care"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227625/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ fixant les coûts facturables et les
 contributions résiduelles des pouvoirs
 publics pour les établissements médicosociaux, les lits d’attente hospitaliers et les
 hospices de soins palliatifs
-du 21.12.2022 (état 01.01.2023)
+du 20.12.2023 (état 01.01.2024)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -25,9 +25,8 @@ vu l’ordonnance du Département fédéral de l’intérieur sur les prestation
 dans l’assurance obligatoire des soins en cas de maladie du 29 septembre
 1995 (OPAS);
 vu la loi sur les soins de longue durée du 14 septembre 2011 (LSLD);
-vu la décision du Conseil d'Etat du 24 novembre 2021 d'attribuer, dans l'attente d’un financement spécifique au niveau national, un financement de
-soins de longue durée pour les structures non hospitalières avec mission de
-soins palliatifs de type hospice;
+vu la loi sur les établissements et institutions sanitaires du 13 mars 2014
+(LEIS), en particulier les articles 45a et 45b;
 vu l’ordonnance sur la planification et le financement des soins de longue
 durée du 15 octobre 2014;
 sur la proposition du département en charge de de la santé,
@@ -58,19 +57,20 @@ pour les assurés domiciliés en Valais, au sens de l’article 21 alinéa 3
 et 4 de l’ordonnance sur la planification et le financement des soins de
 longue durée.
 
-Le présent arrêté fixe pour les hospices de soins palliatifs le forfait journalier financé par le canton pour les assurés domiciliés en Valais, selon la décision du Conseil d'Etat du 24 novembre 2021.
+Le présent arrêté fixe pour les hospices de soins palliatifs le forfait journalier financé par le canton pour les assurés domiciliés en Valais, au sens de
+l'article 45b de la loi sur les établissements et institutions sanitaires (LEIS).
 2
 
 Art. 2
 
-Coûts facturables 2023
+Coûts facturables 2024
 
 Pour les établissements médico-sociaux et les lits d’attente hospitaliers, les
 coûts facturables pour les prestations de soins s’élèvent, par jour, à:
 1
 
-a)
-b)
+a) *
+b) *
 c) *
 d) *
 e) *
@@ -97,20 +97,20 @@ plus de 220 minutes de soins requis:
 
 Art. 3
 
-Fr. 16.00
-Fr. 31.00
-Fr. 49.50
-Fr. 68.50
-Fr. 90.00
-Fr. 106.50
-Fr. 126.50
-Fr. 146.00
-Fr. 167.50
-Fr. 187.50
-Fr. 205.50
-Fr. 239.00
+Fr. 16,50
+Fr. 31,50
+Fr. 50,00
+Fr. 69,50
+Fr. 91,50
+Fr. 108,00
+Fr. 128,50
+Fr. 148,50
+Fr. 170,00
+Fr. 190,50
+Fr. 209,00
+Fr. 243,00
 
-Contributions résiduelles 2023
+Contributions résiduelles 2024
 
 Pour les établissements médico-sociaux et les lits d’attente hospitaliers, les
 contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent,
@@ -126,18 +126,18 @@ BESA 1
 
 < Fr. 100'000
 
-4.50
+4,85 *
 
-1.90
+2,05 *
 
 BESA 1
 
 de Fr. 100'000 à
 Fr. 199'999
 
-0.45
+0,80 *
 
-0.20
+0,35 *
 
 2
 
@@ -152,170 +152,170 @@ BESA 1
 de Fr. 200'000 à
 Fr. 499'999
 
-0.00
+0,00
 
-0.00
+0,00
 
 BESA 1
 
 ≥ Fr. 500'000
 
-0.00
+0,00
 
-0.00
+0,00
 
 BESA 2
 
 < Fr. 100'000
 
-8.25
+8,60 *
 
-3.55
+3,70 *
 
 BESA 2
 
 de Fr. 100'000 à
 Fr. 199'999
 
-4.25
+4,60 *
 
-1.80
-
-BESA 2
-
-de Fr. 200'000 à
-Fr. 499'999
-
-0.20
-
-0.10
+1,95 *
 
 BESA 2
 
+de Fr. 200'000 à
+Fr. 499'999
+
+0,55 *
+
+0,25 *
+
+BESA 2
+
 ≥ Fr. 500'000
 
-0.00
+0,00
 
-0.00
+0,00
 
 BESA 3
 
 < Fr. 100'000
 
-14.50 *
+14,85 *
 
-6.20 *
+6,35 *
 
 BESA 3
 
 de Fr. 100'000 à
 Fr. 199'999
 
-10.45 *
+10,80 *
 
-4.50 *
+4,65 *
 
 BESA 3
 
 de Fr. 200'000 à
 Fr. 499'999
 
-6.45 *
+6,80 *
 
-2.75 *
+2,90 *
 
 BESA 3
 
 ≥ Fr. 500'000
 
-0.00
+0,00
 
-0.00
+0,00
 
 BESA 4
 
 < Fr. 100'000
 
-21.05 *
+21,75 *
 
-9.05 *
+9,35 *
 
 BESA 4
 
 de Fr. 100'000 à
 Fr. 199'999
 
-17.05 *
+17,75 *
 
-7.30 *
+7,60 *
 
 BESA 4
 
 de Fr. 200'000 à
 Fr. 499'999
 
-13.00 *
+13,70 *
 
-5.60 *
+5,90 *
 
 BESA 4
 
 ≥ Fr. 500'000
 
-4.95 *
+5,65 *
 
-2.15 *
+2,45 *
 
 BESA 5
 
 < Fr. 100'000
 
-29.40 *
+30,45 *
 
-12.60 *
+13,05 *
 
 BESA 5
 
 de Fr. 100'000 à
 Fr. 199'999
 
-25.40 *
+26,45 *
 
-10.85 *
+11,30 *
 
 BESA 5
 
 de Fr. 200'000 à
 Fr. 499'999
 
-21.35 *
+22,40 *
 
-9.15 *
+9,60 *
 
 BESA 5
 
 ≥ Fr. 500'000
 
-13.30 *
+14,35 *
 
-5.70 *
+6,15 *
 
 BESA 6
 
 < Fr. 100'000
 
-34.25 *
+35,30 *
 
-14.65 *
+15,10 *
 
 BESA 6
 
 de Fr. 100'000 à
 Fr. 199'999
 
-30.20 *
+31,25 *
 
-12.95 *
+13,40 *
 
 3
 
@@ -330,170 +330,170 @@ BESA 6
 de Fr. 200'000 à
 Fr. 499'999
 
-26.20 *
+27,25 *
 
-11.20 *
+11,65 *
 
 BESA 6
 
 ≥ Fr. 500'000
 
-18.15 *
+19,20 *
 
-7.75 *
+8,20 *
 
 BESA 7
 
 < Fr. 100'000
 
-41.50 *
+42,90 *
 
-17.80 *
+18,40 *
 
 BESA 7
 
 de Fr. 100'000 à
 Fr. 199'999
 
-37.50 *
+38,90 *
 
-16.05 *
-
-BESA 7
-
-de Fr. 200'000 à
-Fr. 499'999
-
-33.45 *
-
-14.35 *
+16,65 *
 
 BESA 7
 
+de Fr. 200'000 à
+Fr. 499'999
+
+34,85 *
+
+14,95 *
+
+BESA 7
+
 ≥ Fr. 500'000
 
-25.40 *
+26,80 *
 
-10.90 *
+11,50 *
 
 BESA 8
 
 < Fr. 100'000
 
-48.45 *
+50,20 *
 
-20.75 *
+21,50 *
 
 BESA 8
 
 de Fr. 100'000 à
 Fr. 199'999
 
-44.40 *
+46,15 *
 
-19.05 *
+19,80 *
 
 BESA 8
 
 de Fr. 200'000 à
 Fr. 499'999
 
-40.40 *
+42,15 *
 
-17.30 *
+18,05 *
 
 BESA 8
 
 ≥ Fr. 500'000
 
-32.35 *
+34,10 *
 
-13.85 *
+14,60 *
 
 BESA 9
 
 < Fr. 100'000
 
-56.75 *
+58,50 *
 
-24.35 *
+25,10 *
 
 BESA 9
 
 de Fr. 100'000 à
 Fr. 199'999
 
-52.75 *
+54,50 *
 
-22.60 *
+23,35 *
 
 BESA 9
 
 de Fr. 200'000 à
 Fr. 499'999
 
-48.70 *
+50,45 *
 
-20.90 *
+21,65 *
 
 BESA 9
 
 ≥ Fr. 500'000
 
-40.65 *
+42,40 *
 
-17.45 *
+18,20 *
 
 BESA 10
 
 < Fr. 100'000
 
-64.05 *
+66,15 *
 
-27.45 *
+28,35 *
 
 BESA 10
 
 de Fr. 100'000 à
 Fr. 199'999
 
-60.05 *
+62,15 *
 
-25.70 *
+26,60 *
 
 BESA 10
 
 de Fr. 200'000 à
 Fr. 499'999
 
-56.00 *
+58,10 *
 
-24.00 *
+24,90 *
 
 BESA 10
 
 ≥ Fr. 500'000
 
-47.95 *
+50,05 *
 
-20.55 *
+21,45 *
 
 BESA 11
 
 < Fr. 100'000
 
-69.95 *
+72,40 *
 
-29.95 *
+31,00 *
 
 BESA 11
 
 de Fr. 100'000 à
 Fr. 199'999
 
-65.90 *
+68,35 *
 
-28.25 *
+29,30 *
 
 4
 
@@ -508,51 +508,51 @@ BESA 11
 de Fr. 200'000 à
 Fr. 499'999
 
-61.90 *
+64,35 *
 
-26.50 *
+27,55 *
 
 BESA 11
 
 ≥ Fr. 500'000
 
-53.85 *
+56,30 *
 
-23.05 *
+24,10 *
 
 BESA 12
 
 < Fr. 100'000
 
-86.65 *
+89,45 *
 
-37.15 *
+38,35 *
 
 BESA 12
 
 de Fr. 100'000 à
 Fr. 199'999
 
-82.65 *
+85,45 *
 
-35.40 *
+36,60 *
 
 BESA 12
 
 de Fr. 200'000 à
 Fr. 499'999
 
-78.60 *
+81,40 *
 
-33.70 *
+34,90 *
 
 BESA 12
 
 ≥ Fr. 500'000
 
-70.55 *
+73,35 *
 
-30.25 *
+31,45 *
 
 Ces tarifs ne s’appliquent pas pour les établissements médico-sociaux
 pour personnes handicapées.
@@ -560,10 +560,10 @@ pour personnes handicapées.
 
 Art. 4
 
-Forfait journalier 2023 pour les maisons de soins palliatifs
+Forfait journalier 2024 pour les maisons de soins palliatifs
 
-Pour les maisons de soins palliatifs, les coûts facturables s'élèvent à 635
-francs par journée de soins. Ce montant inclut également le financement résiduel des soins selon la LAMal, de même que le subventionnement spécifique aux EMS.
+Pour les maisons de soins palliatifs, les coûts facturables s'élèvent à 655
+francs par journée de soins. Ce montant inclut également le financement résiduel des soins selon la LAMal, de même que le subventionnement spécifique aux EMS. *
 1
 
 Art. 5
@@ -587,116 +587,114 @@ Modification
 
 Source publication
 
-21.12.2022
+20.12.2023
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
 Acte législatif
 
-RO/AGS 2022-108
+RO/AGS 2023-136
 
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
 
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+Art. 2 al. 1, a)
+Art. 2 al. 1, b)
 Art. 2 al. 1, c)
 Art. 2 al. 1, d)
 Art. 2 al. 1, e)
@@ -708,43 +706,40 @@ Art. 2 al. 1, j)
 Art. 2 al. 1, k)
 Art. 2 al. 1, l)
 Art. 3 al. 1,
-Tableau, "BESA 3"
+Tableau, "BESA 1"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 3"
+Tableau, "BESA 1"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 3"
+Tableau, "BESA 1"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 3"
+Tableau, "BESA 1"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 3"
+Tableau, "BESA 2"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 3"
+Tableau, "BESA 2"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 4"
+Tableau, "BESA 2"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 4"
+Tableau, "BESA 2"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 4"
+Tableau, "BESA 2"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 4"
+Tableau, "BESA 2"
 / "Part communes
 (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 4"
-/ "Part canton (Fr.)"
 
 première
 version
@@ -759,88 +754,92 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 6
 
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
 
 805.110
 Adoption
-01.03.2023
+31.01.2024
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
 Elément
 
@@ -849,6 +848,44 @@ Modification
 Source publication
 
 Art. 3 al. 1,
+Tableau, "BESA 3"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 3"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 3"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 3"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 3"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 3"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 4"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 4"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 4"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 4"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 4"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
 Tableau, "BESA 4"
 / "Part communes
 (Fr.)"
@@ -862,171 +899,132 @@ Tableau, "BESA 4"
 Art. 3 al. 1,
 Tableau, "BESA 5"
 / "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 5"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 5"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 5"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 5"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 5"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 5"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 5"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 6"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 6"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 6"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 6"
-/ "Part communes
-(Fr.)"
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 7
 
 805.110
 Adoption
-01.03.2023
+31.01.2024
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
 8
 
@@ -1037,6 +1035,38 @@ Modification
 Source publication
 
 Art. 3 al. 1,
+Tableau, "BESA 5"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 5"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 5"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 5"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 5"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 5"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 5"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 6"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 6"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
 Tableau, "BESA 6"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
@@ -1051,167 +1081,136 @@ Tableau, "BESA 6"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 6"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 6"
 / "Part communes
 (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 7"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 7"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 7"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 7"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 7"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 7"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 8"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 8"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 8"
-/ "Part canton (Fr.)"
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 805.110
 Adoption
-01.03.2023
+31.01.2024
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
 Elément
 
@@ -1220,6 +1219,37 @@ Modification
 Source publication
 
 Art. 3 al. 1,
+Tableau, "BESA 7"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 7"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 7"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 7"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 7"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 7"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 7"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 7"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 8"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
 Tableau, "BESA 8"
 / "Part communes
 (Fr.)"
@@ -1238,159 +1268,130 @@ Tableau, "BESA 8"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 9"
+Tableau, "BESA 8"
 / "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 9"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 9"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 9"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 9"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 9"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 9"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 9"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part canton
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part
-communes (Fr.)"
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 9
 
 805.110
 Adoption
-01.03.2023
+31.01.2024
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
+
+31.01.2024
+
+01.01.2024
 
 10
 
@@ -1401,6 +1402,38 @@ Modification
 Source publication
 
 Art. 3 al. 1,
+Tableau, "BESA 8"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
 Tableau, "BESA
 10" / "Part canton
 (Fr.)"
@@ -1420,130 +1453,118 @@ Art. 3 al. 1,
 Tableau, "BESA
 10" / "Part canton
 (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part
-communes (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part canton
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part
-communes (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part canton
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part
-communes (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part canton
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part
-communes (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part canton
-(Fr.)"
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
 
 805.110
 Adoption
-01.03.2023
+31.01.2024
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
+
+31.01.2024
+
+01.01.2024
+
+31.01.2024
+
+01.01.2024
+
+31.01.2024
+
+01.01.2024
+
+31.01.2024
+
+01.01.2024
 
 Elément
 
@@ -1553,6 +1574,46 @@ Source publication
 
 Art. 3 al. 1,
 Tableau, "BESA
+10" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
 11" / "Part
 communes (Fr.)"
 Art. 3 al. 1,
@@ -1563,68 +1624,154 @@ Art. 3 al. 1,
 Tableau, "BESA
 12" / "Part
 communes (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-12" / "Part canton
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-12" / "Part
-communes (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-12" / "Part canton
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-12" / "Part
-communes (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-12" / "Part canton
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA
-12" / "Part
-communes (Fr.)"
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
 
 11
+
+805.110
+Adoption
+31.01.2024
+
+Entrée en
+vigueur
+01.01.2024
+
+31.01.2024
+
+01.01.2024
+
+31.01.2024
+
+01.01.2024
+
+31.01.2024
+
+01.01.2024
+
+31.01.2024
+
+01.01.2024
+
+31.01.2024
+
+01.01.2024
+
+31.01.2024
+
+01.01.2024
+
+12
+
+Elément
+
+Modification
+
+Source publication
+
+Art. 3 al. 1,
+Tableau, "BESA
+12" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+12" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+12" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+12" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+12" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+12" / "Part
+communes (Fr.)"
+Art. 4 al. 1
+
+modifié
+
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
+
+modifié
+
+RO/AGS 2024-014
 
 805.110
 
@@ -1635,91 +1782,30 @@ Adoption
 
 Acte législatif
 
-21.12.2022
+20.12.2023
 
 Entrée en
 vigueur
-01.01.2023
-
-Art. 2 al. 1, c)
-Art. 2 al. 1, d)
-Art. 2 al. 1, e)
-Art. 2 al. 1, f)
-Art. 2 al. 1, g)
-Art. 2 al. 1, h)
-Art. 2 al. 1, i)
-Art. 2 al. 1, j)
-Art. 2 al. 1, k)
-Art. 2 al. 1, l)
-Art. 3 al. 1,
-Tableau, "BESA 3"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 3"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 3"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 3"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 3"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 3"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 4"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 4"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 4"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 4"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 4"
-/ "Part canton (Fr.)"
-
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-
-12
+01.01.2024
 
 Modification
 
 Source publication
-RO/AGS 2022-108
+RO/AGS 2023-136
 
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 première
 version
@@ -1734,283 +1820,155 @@ modifié
 modifié
 modifié
 modifié
-
-01.03.2023
-
-01.01.2023
-
+modifié
 modifié
 
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-RO/AGS 2023-027
-
-805.110
-Elément
-
-Adoption
-
-Modification
-
-Source publication
-
-01.03.2023
-
-Entrée en
-vigueur
-01.01.2023
-
+Art. 2 al. 1, a)
+Art. 2 al. 1, b)
+Art. 2 al. 1, c)
+Art. 2 al. 1, d)
+Art. 2 al. 1, e)
+Art. 2 al. 1, f)
+Art. 2 al. 1, g)
+Art. 2 al. 1, h)
+Art. 2 al. 1, i)
+Art. 2 al. 1, j)
+Art. 2 al. 1, k)
+Art. 2 al. 1, l)
 Art. 3 al. 1,
-Tableau, "BESA 4"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 4"
+Tableau, "BESA 1"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 4"
+Tableau, "BESA 1"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 5"
+Tableau, "BESA 1"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 5"
+Tableau, "BESA 1"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 5"
+Tableau, "BESA 2"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 5"
+Tableau, "BESA 2"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 5"
+Tableau, "BESA 2"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 5"
+Tableau, "BESA 2"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 5"
+Tableau, "BESA 2"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 5"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 6"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 6"
-/ "Part communes
-(Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 6"
-/ "Part canton (Fr.)"
-Art. 3 al. 1,
-Tableau, "BESA 6"
+Tableau, "BESA 2"
 / "Part communes
 (Fr.)"
 
-modifié
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
 
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
+RO/AGS 2024-014
 
 13
 
@@ -2020,56 +1978,56 @@ Elément
 Adoption
 
 Art. 3 al. 1,
-Tableau, "BESA 6"
+Tableau, "BESA 3"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 6"
+Tableau, "BESA 3"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 6"
+Tableau, "BESA 3"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 6"
+Tableau, "BESA 3"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 3"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 3"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 4"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 4"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 4"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 4"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 4"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 7"
+Tableau, "BESA 4"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 8"
+Tableau, "BESA 4"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 8"
+Tableau, "BESA 4"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 8"
+Tableau, "BESA 5"
 / "Part canton (Fr.)"
 
 14
@@ -2078,127 +2036,127 @@ Modification
 
 Source publication
 
-01.03.2023
+31.01.2024
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
 
 805.110
 Elément
@@ -2209,182 +2167,181 @@ Modification
 
 Source publication
 
-01.03.2023
+31.01.2024
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
 Art. 3 al. 1,
-Tableau, "BESA 8"
+Tableau, "BESA 5"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 8"
+Tableau, "BESA 5"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 8"
+Tableau, "BESA 5"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 8"
+Tableau, "BESA 5"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 8"
+Tableau, "BESA 5"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 9"
+Tableau, "BESA 5"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 9"
+Tableau, "BESA 5"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 9"
+Tableau, "BESA 6"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 9"
+Tableau, "BESA 6"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 9"
+Tableau, "BESA 6"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 9"
+Tableau, "BESA 6"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 9"
+Tableau, "BESA 6"
 / "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA 9"
+Tableau, "BESA 6"
 / "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part canton
-(Fr.)"
+Tableau, "BESA 6"
+/ "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part
-communes (Fr.)"
+Tableau, "BESA 6"
+/ "Part communes
+(Fr.)"
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
 
 15
 
@@ -2394,57 +2351,57 @@ Elément
 Adoption
 
 Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part canton
+Tableau, "BESA 7"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 7"
+/ "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part
-communes (Fr.)"
+Tableau, "BESA 7"
+/ "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part canton
+Tableau, "BESA 7"
+/ "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part
-communes (Fr.)"
+Tableau, "BESA 7"
+/ "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part canton
+Tableau, "BESA 7"
+/ "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-10" / "Part
-communes (Fr.)"
+Tableau, "BESA 7"
+/ "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part canton
+Tableau, "BESA 7"
+/ "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part
-communes (Fr.)"
+Tableau, "BESA 8"
+/ "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part canton
+Tableau, "BESA 8"
+/ "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part
-communes (Fr.)"
+Tableau, "BESA 8"
+/ "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part canton
+Tableau, "BESA 8"
+/ "Part communes
 (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part
-communes (Fr.)"
+Tableau, "BESA 8"
+/ "Part canton (Fr.)"
 Art. 3 al. 1,
-Tableau, "BESA
-11" / "Part canton
+Tableau, "BESA 8"
+/ "Part communes
 (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 8"
+/ "Part canton (Fr.)"
 
 16
 
@@ -2452,111 +2409,127 @@ Modification
 
 Source publication
 
-01.03.2023
+31.01.2024
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
 
 805.110
 Elément
@@ -2567,12 +2540,220 @@ Modification
 
 Source publication
 
-01.03.2023
+31.01.2024
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
+Art. 3 al. 1,
+Tableau, "BESA 8"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part canton (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA 9"
+/ "Part communes
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part canton
+(Fr.)"
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+17
+
+805.110
+Elément
+
+Adoption
+
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+10" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part canton
+(Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part
+communes (Fr.)"
+Art. 3 al. 1,
+Tableau, "BESA
+11" / "Part canton
+(Fr.)"
 Art. 3 al. 1,
 Tableau, "BESA
 11" / "Part
@@ -2585,6 +2766,134 @@ Art. 3 al. 1,
 Tableau, "BESA
 12" / "Part
 communes (Fr.)"
+
+18
+
+Modification
+
+Source publication
+
+31.01.2024
+
+Entrée en
+vigueur
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+805.110
+Elément
+
+Adoption
+
+Modification
+
+Source publication
+
+31.01.2024
+
+Entrée en
+vigueur
+01.01.2024
+
 Art. 3 al. 1,
 Tableau, "BESA
 12" / "Part canton
@@ -2609,73 +2918,58 @@ Art. 3 al. 1,
 Tableau, "BESA
 12" / "Part
 communes (Fr.)"
+Art. 4 al. 1
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-01.03.2023
+31.01.2024
 
-01.01.2023
-
-modifié
-
-RO/AGS 2023-027
-
-01.03.2023
-
-01.01.2023
+01.01.2024
 
 modifié
 
-RO/AGS 2023-027
+RO/AGS 2024-014
 
-17
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+31.01.2024
+
+01.01.2024
+
+modifié
+
+RO/AGS 2024-014
+
+19
