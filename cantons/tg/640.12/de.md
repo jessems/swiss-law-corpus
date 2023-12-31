@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "640.12"
-title: "Verordnung des Regierungsrates über die Steuerschätzung der Grundstücke"
+title: "Grundstückschätzungsverordnung"
 lang: "de"
-version: "2020-08-08"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.12/versions/2346/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.12/versions/2724/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18110"
 format: "lexwork"
 ---
 
 640.12
 
-Verordnung des Regierungsrates über die Steuerschätzung der Grundstücke
+Grundstückschätzungsverordnung \*
 
-(Schätzungsverordnung; SchäV)
+(SchäV)
 
-vom 24.11.1992 (Stand 08.08.2020)
+vom 24.11.1992 (Stand 01.01.2024)
 
 # 1. Allgemeine Bestimmungen
 
@@ -29,30 +29,32 @@ vom 24.11.1992 (Stand 08.08.2020)
 
 ###### § 3 Gesamthafte Neuschätzung
 
-<sup>1</sup> Jedes nichtlandwirtschaftliche Grundstück im Sinne von § 1 wird in der Regel alle 15 Jahre gesamthaft neu geschätzt. Diese Frist wird durch allfällige Zwischenschätzungen gemäss § 4 und § 5 nicht berührt. \*
+<sup>1</sup> Jedes nichtlandwirtschaftliche Grundstück im Sinne von § 1 wird in der Regel spätestens nach 15 Jahren gesamthaft neu geschätzt. \*
 
 <sup>2</sup> Die Frist beginnt ungeachtet einer späteren Eröffnung in jenem Zeitpunkt zu laufen, in welchem die letzte gesamthafte Neuschätzung tatsächlich durchgeführt worden ist.
 
-###### § 4 \* Zwischenschätzung auf Antrag
+###### § 4 \* Neuschätzung auf Antrag \*
 
-<sup>1</sup> Der Steuerpflichtige ist berechtigt, bei ausserordentlichen und wesentlichen Verhältnissen, die bei der letzten Schätzung noch nicht berücksichtigt worden sind, eine Zwischenschätzung zu verlangen, insbesondere
+<sup>1</sup> Der Steuerpflichtige ist berechtigt, bei ausserordentlichen und wesentlichen Verhältnissen, die bei der letzten Schätzung noch nicht berücksichtigt worden sind, eine Neuschätzung zu verlangen, insbesondere: \*
 
-- 1. bei einer Umzonung;
-- 2. wenn bei einem vermieteten Grundstück die Mietzinseinnahmen seit mindestens einem Jahr unter 75 % der bei der Schätzung des Ertragswertes angenommenen Einnahmen gesunken sind;
-- 3. bei neuen schwerwiegenden Immissionen.
+- 1. bei einer Umzonung
+- 2. wenn bei einem vermieteten Grundstück die Mietzinseinnahmen seit mindestens einem Jahr unter 75 % der bei der Schätzung des Ertragswertes angenommenen Einnahmen gesunken sind
+- 3. bei neuen schwerwiegenden Immissionen
+- 4. \* wenn der bei der Handänderung unter unabhängigen Dritten bezahlte Kaufpreis unter dem steuerlichen Verkehrswert liegt
 
-###### § 5 Zwischenschätzung von Amtes wegen
+###### § 5 Neuschätzung von Amtes wegen \*
 
-<sup>1</sup> Eine Zwischenschätzung ist von Amtes wegen vorzunehmen,
+<sup>1</sup> Eine Neuschätzung ist von Amtes wegen vorzunehmen, \*
 
-- 1. wenn ein als Einheit geschätztes Grundstück durch eine Handänderung aufgeteilt worden ist;
-- 2. wenn ein Grundstück neu dem Baugebiet oder dem Nichtbaugebiet zugewiesen worden ist;
-- 3. bei wesentlichen wertvermehrenden Um-, An- oder Neubauten;
-- 4. wenn land- oder forstwirtschaftlich eingeschätzte Grundstücke der bisherigen Bewirtschaftungsart dauernd entfremdet worden sind;
-- 5. wenn bei land- und forstwirtschaftlichen Grundstücken in wesentlichem Ausmass eine Umstellung auf Intensivkulturen erfolgt oder diese erheblich vermehrt oder vermindert worden sind;
-- 6. wenn Bauten durch Brand oder Abbruch untergegangen sind;
-- 7. \* wenn die Gründe, die nach § 4 Ziff. 2 und Ziff. 3 zu einer Zwischenschätzung Anlass gegeben haben, weggefallen sind.
+- 1. wenn ein als Einheit geschätztes Grundstück durch eine Handänderung aufgeteilt worden ist.
+- 2. wenn ein Grundstück neu dem Baugebiet oder dem Nichtbaugebiet zugewiesen worden ist.
+- 3. bei wesentlichen wertvermehrenden Um-, An- oder Neubauten.
+- 4. wenn land- oder forstwirtschaftlich eingeschätzte Grundstücke der bisherigen Bewirtschaftungsart dauernd entfremdet worden sind.
+- 5. wenn bei land- und forstwirtschaftlichen Grundstücken in wesentlichem Ausmass eine Umstellung auf Intensivkulturen erfolgt oder diese erheblich vermehrt oder vermindert worden sind.
+- 6. wenn Bauten durch Brand oder Abbruch untergegangen sind.
+- 7. \* wenn die Gründe, die nach § 4 Ziff. 2 und Ziff. 3 zu einer Neuschätzung Anlass gegeben haben, weggefallen sind.
 - 8. \* wenn bei land- und forstwirtschaftlichen Grundstücken eine Wertveränderung wesentlichen Ausmasses aufgrund einer Änderung der Anleitung zur Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes, Anhang zur Verordnung über das bäuerliche Bodenrecht (VBB)[^2], stattgefunden hat.
+- 9. \* wenn der bei der Handänderung bezahlte Kaufpreis wesentlich vom Realwert abweicht.
 
 ###### § 6 \* Liegenschaftenschätzer
 
@@ -135,12 +137,12 @@ vorzunehmen.
 
 <sup>2</sup> Bei der Punktierung werden folgende Kriterien bewertet:
 
-- 1. Wirtschaftlichkeit der Produktionsstruktur;
-- 2. Standort, Verkehrserschliessung;
-- 3. Umsatzerwartungen, Absatzrisiken;
-- 4. Anderweitige Verwertbarkeit der Gesamtanlage;
-- 5. Verkäuflichkeit;
-- 6. Entwicklungsmöglichkeit.
+- 1. Wirtschaftlichkeit der Produktionsstruktur
+- 2. Standort, Verkehrserschliessung
+- 3. Umsatzerwartungen, Absatzrisiken
+- 4. Anderweitige Verwertbarkeit der Gesamtanlage
+- 5. Verkäuflichkeit
+- 6. Entwicklungsmöglichkeit
 
 ###### § 18 \* Mehrfamilienhäuser
 
@@ -197,11 +199,20 @@ vorzunehmen.
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 24.11.1992 | 01.01.1993 | Erstfassung | 51/1992 |
+| Erlasstitel | 28.11.2023 | 01.01.2024 | geändert | 48/2023 |
 | § 3 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 3 Abs. 1 | 22.03.2016 | 01.01.2017 | geändert | 13/2016 |
+| § 3 Abs. 1 | 28.11.2023 | 01.01.2024 | geändert | 48/2023 |
 | § 4 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
+| § 4 | 28.11.2023 | 01.01.2024 | Titel geändert | 48/2023 |
+| § 4 Abs. 1 | 28.11.2023 | 01.01.2024 | geändert | 48/2023 |
+| § 4 Abs. 1, 4. | 28.11.2023 | 01.01.2024 | eingefügt | 48/2023 |
+| § 5 | 28.11.2023 | 01.01.2024 | Titel geändert | 48/2023 |
+| § 5 Abs. 1 | 28.11.2023 | 01.01.2024 | geändert | 48/2023 |
 | § 5 Abs. 1, 7. | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 5 Abs. 1, 7. | 28.11.2023 | 01.01.2024 | geändert | 48/2023 |
 | § 5 Abs. 1, 8. | 22.03.2016 | 01.01.2017 | eingefügt | 13/2016 |
+| § 5 Abs. 1, 9. | 28.11.2023 | 01.01.2024 | eingefügt | 48/2023 |
 | § 6 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
 | § 7 | 21.10.2003 | 01.01.2004 | geändert | 42/2003 |
 | § 8 Abs. 1 | 14.12.2004 | 01.01.2005 | geändert | 50/2004 |
