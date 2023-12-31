@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2020-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/7198/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/7918/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'enseignement secondaire supérieur
 
 (LESS)
 
-du 11.12.2018 (version entrée en vigueur le 01.08.2020)
+du 11.12.2018 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -371,7 +371,9 @@ Décrète:
 
 <sup>3</sup> L'utilisation du numéro AVS (NAVS13) est réservée à l'identification des personnes, notamment en lien avec la plate-forme informatique cantonale contenant les données des registres des habitants, ainsi qu'à la transmission des données requises par le système d'information statistique suisse.
 
-<sup>4</sup> Les données personnelles peuvent être rendues accessibles au moyen d'une procédure d'appel électronique au sens de l'article 10 al. 2 de la loi du 25 novembre 1994 sur la protection des données. Le Conseil d'Etat en fixe les modalités d'application.
+<sup>3a</sup> Le numéro AVS (NAVS 13) peut également être transmis à des fins d'identification à la Fédération des services d'identité de l'espace suisse de formation mandatée par la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP). Le Conseil d'Etat édicte les dispositions d'exécution nécessaires.
+
+<sup>4</sup> Les données personnelles peuvent être rendues accessibles au moyen d'une procédure d'appel électronique au sens de l'article 14 al. 4 de la loi du 12 octobre 2023 sur la protection des données. Le Conseil d'Etat en fixe les modalités d'application.
 
 ###### Art. 44 Sanctions disciplinaires
 
@@ -745,6 +747,8 @@ Décrète:
 |---|---|---|---|---|
 | 11.12.2018 | Acte | acte de base | 01.08.2019 | 2018_121 |
 | 15.12.2020 | Art. 34 al. 1 | modifié | 01.08.2020 | 2020_191 |
+| 12.10.2023 | Art. 43 al. 3a | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 43 al. 4 | modifié | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -752,6 +756,8 @@ Décrète:
 |---|---|---|---|---|
 | Acte | acte de base | 11.12.2018 | 01.08.2019 | 2018_121 |
 | Art. 34 al. 1 | modifié | 15.12.2020 | 01.08.2020 | 2020_191 |
+| Art. 43 al. 3a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 43 al. 4 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 
 [^1]: Actuellement: Direction de la formation et des affaires culturelles.
 [^2]: Actuellement: Service de l'enseignement secondaire du deuxième degré.

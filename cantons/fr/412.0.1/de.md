@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2020-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/7198/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/7918/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Mittelschulunterricht
 
 (MSG)
 
-vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2020)
+vom 11.12.2018 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -371,7 +371,9 @@ beschliesst:
 
 <sup>3</sup> Die AHV-Nummer (AHVN13) soll allein zur Personenidentifikation, insbesondere in Verbindung mit der kantonalen Informatikplattform der Einwohnerkontrollregister, und zur Übermittlung der erforderlichen Daten ans Bundesamt für Statistik verwendet werden.
 
-<sup>4</sup> Die Personendaten können über ein Abrufverfahren nach Artikel 10 Abs. 2 des Gesetzes vom 25. November 1994 über den Datenschutz zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
+<sup>3a</sup> Die AHV-Nummer (AHVN13) kann zu Identifikationszwecken auch an die Föderation der Identitätsdienste im Bildungsraum Schweiz, die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) beauftragt wurde, übermittelt werden. Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
+
+<sup>4</sup> Die Personendaten können über ein Abrufverfahren nach Artikel 14 Abs. 4 des Gesetzes vom 12. Oktober 2023 über den Datenschutz zugänglich gemacht werden. Der Staatsrat legt die Ausführungsbestimmungen fest.
 
 ###### Art. 44 Disziplinarmassnahmen
 
@@ -745,6 +747,8 @@ beschliesst:
 |---|---|---|---|---|
 | 11.12.2018 | Erlass | Grunderlass | 01.08.2019 | 2018_121 |
 | 15.12.2020 | Art. 34 Abs. 1 | geändert | 01.08.2020 | 2020_191 |
+| 12.10.2023 | Art. 43 Abs. 3a | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 43 Abs. 4 | geändert | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -752,6 +756,8 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.12.2018 | 01.08.2019 | 2018_121 |
 | Art. 34 Abs. 1 | geändert | 15.12.2020 | 01.08.2020 | 2020_191 |
+| Art. 43 Abs. 3a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 43 Abs. 4 | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 
 [^1]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
 [^2]: Heute: Amt für Unterricht der Sekundarstufe.
