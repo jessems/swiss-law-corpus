@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/113.112/versions/4394/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/113.112/versions/5418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16302"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die politischen Rechte
 
 (VpR)
 
-Vom 28.10.1996 (Stand 01.08.2015)
+Vom 28.10.1996 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -103,8 +103,8 @@ beschliesst:
 
 - a) für den Beweis der Stimmfähigkeit oder des Ausschlusses von der Stimmfähigkeit die Bescheinigungen der zuständigen Behörden;
 - b) für den Beweis der Stimmberechtigung am Orte:
-  -  in der Einwohnergemeinde: der Schriftenempfangsschein oder Wohnsitzausweis;
-  -  in der Bürgergemeinde: ein Ausweis über das Bürgerrecht und über die erfolgte Anmeldung;
+  -  in der Einwohnergemeinde: der Ausweis über die erfolgte Anmeldung zur Niederlassung;
+  -  in der Bürgergemeinde: ein Ausweis über das Bürgerrecht und über die erfolgte Anmeldung zur Niederlassung;
   -  in der Kirchgemeinde: der unter litera a genannte Ausweis und ein Ausweis über die Konfessionsangehörigkeit.
 
 <sup>2</sup> Als Ausweis nach § 14 Absatz 2 des Gesetzes kann der Stimmrechtsausweis der bisherigen Wohngemeinde, auf welchem der Wegzug und die Nichtausübung des Wahl- und Stimmrechts amtlich bescheinigt wurde, vorgewiesen werden.
@@ -319,7 +319,7 @@ beschliesst:
 
 <sup>1</sup> Die Wahl- und Abstimmungsprotokolle werden für eidgenössische und kantonale Urnengänge von der Staatskanzlei, für regionale Urnengänge vom Oberamt und für kommunale Urnengänge von der Gemeinde vorbereitet.
 
-<sup>2</sup> Die Wahl- und Abstimmungsprotokolle sind von sämtlichen Mitgliedern des Wahlbüros, jene der Bezirke und Amteien vom Vorsteher des Oberamtes im Namen des regionalen Wahlbüros zu unterzeichnen.
+<sup>2</sup> Die Wahl- und Abstimmungsprotokolle sind von sämtlichen Mitgliedern des Wahlbüros, jene der Bezirke und Amteien vom Vorsteher oder von der Vorsteherin des Oberamtes, vom stellvertretenden Vorsteher oder von der stellvertretenden Vorsteherin im Namen des regionalen Wahlbüros zu unterzeichnen. Der Vorsteher oder die Vorsteherin des Oberamtes kann Fachmitarbeiter und -mitarbeiterinnen bezeichnen, welche die Wahl- und Abstimmungsprotokolle der Bezirke und Amteien im Namen des regionalen Wahlbüros unterzeichnen können.\*
 
 <sup>3</sup> Entscheide des Wahlbüros über die Gültigkeit von Wahl- und Stimmzetteln, über die Stimmabgabe bei fehlendem Stimmregistereintrag und bei Zuzug sind in den Wahl- und Abstimmungsprotokollen zu vermerken.
 
@@ -422,6 +422,9 @@ GS 93, 1205
 | 24.03.2015 | 01.08.2015 | § 40 Abs. 1<sup>bis</sup> | eingefügt | GS 2015, 10 |
 | 24.03.2015 | 01.08.2015 | § 40 Abs. 2 | eingefügt | GS 2015, 10 |
 | 24.03.2015 | 01.08.2015 | § 40 Abs. 3 | eingefügt | GS 2015, 10 |
+| 10.01.2023 | 01.01.2024 | § 11 Abs. 1, b), 1. | geändert | GS 2023, 1 |
+| 10.01.2023 | 01.01.2024 | § 11 Abs. 1, b), 2. | geändert | GS 2023, 1 |
+| 26.09.2023 | 01.01.2024 | § 43 Abs. 2 | geändert | GS 2023, 43 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -432,6 +435,8 @@ GS 93, 1205
 | § 6 | 02.03.2010 | 01.07.2010 | totalrevidiert | - |
 | § 7 Abs. 5 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 9 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 11 Abs. 1, b), 1. | 10.01.2023 | 01.01.2024 | geändert | GS 2023, 1 |
+| § 11 Abs. 1, b), 2. | 10.01.2023 | 01.01.2024 | geändert | GS 2023, 1 |
 | § 23 | 06.04.2004 | 01.08.2004 | totalrevidiert | - |
 | § 23 | 24.03.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 10 |
 | § 26 | 06.04.2004 | 01.08.2004 | totalrevidiert | - |
@@ -443,6 +448,7 @@ GS 93, 1205
 | § 40 Abs. 1<sup>bis</sup> | 24.03.2015 | 01.08.2015 | eingefügt | GS 2015, 10 |
 | § 40 Abs. 2 | 24.03.2015 | 01.08.2015 | eingefügt | GS 2015, 10 |
 | § 40 Abs. 3 | 24.03.2015 | 01.08.2015 | eingefügt | GS 2015, 10 |
+| § 43 Abs. 2 | 26.09.2023 | 01.01.2024 | geändert | GS 2023, 43 |
 | § 46 Abs. 1 | 06.04.2004 | 01.08.2004 | geändert | - |
 
 [^1]: BGS 111.1
