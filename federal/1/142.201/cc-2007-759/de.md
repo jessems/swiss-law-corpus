@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-759-20230901-de-xml-10.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-759-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Zulassung, Aufenthalt und Erwerbstätigkeit
 
 (VZAE)
 
-vom 24. Oktober 2007 (Stand am 1. September 2023)
+vom 24. Oktober 2007 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -1528,26 +1528,26 @@ Anhang 1
 
 - a. Höchstzahlen für die Kantone: 2000
 
-| Zürich 396 | Schaffhausen 17 |
+| Zürich 399 | Schaffhausen 18 |
 |---|---|
-| Bern 236 | Appenzell A.Rh. 10 |
-| Luzern 93 | Appenzell I.Rh. 3 |
+| Bern 235 | Appenzell A.Rh. 9 |
+| Luzern 93 | Appenzell I.Rh. 4 |
 | Uri 7 | St. Gallen 114 |
-| Schwyz 31 | Graubünden 49 |
+| Schwyz 31 | Graubünden 48 |
 | Obwalden 8 | Aargau 130 |
 | Nidwalden 9 | Thurgau 52 |
 | Glarus 8 | Tessin 94 |
-| Zug 45 | Waadt 180 |
-| Freiburg 57 | Wallis 68 |
-| Solothurn 54 | Neuenburg 42 |
-| Basel-Stadt 74 | Genf 148 |
-| Basel-Landschaft 58 | Jura 17 |
+| Zug 45 | Waadt 181 |
+| Freiburg 58 | Wallis 69 |
+| Solothurn 54 | Neuenburg 41 |
+| Basel-Stadt 72 | Genf 147 |
+| Basel-Landschaft 57 | Jura 17 |
 
 - b. Höchstzahl für den Bund: 2000
 
-2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2023 bis zum 31. Dezember 2023.
+2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2024 bis zum 31. Dezember 2024.
 
-3. Die durch die Änderung vom 24. November 2021<sup>[^245]</sup> dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
+3. Die durch die Änderung vom 23. November 2022[^245] dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 
 4. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19*a* werden insgesamt auf 3000 festgesetzt:
 
@@ -1555,9 +1555,9 @@ Anhang 1
 |---|---|---|---|
 | 750 | 750 | 750 | 750 |
 
-5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2023 bis zum 31. Dezember 2023 und werden quartalsweise freigegeben.
+5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2024 bis zum 31. Dezember 2024 und werden quartalsweise freigegeben.
 
-6. Die durch die Änderung vom 24. November 2021 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
+6. Die durch die Änderung vom 23. November 2022 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
 
 7. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19*b* werden insgesamt auf 1400 festgesetzt:
 
@@ -1565,7 +1565,7 @@ Anhang 1
 |---|---|---|---|
 | 350 | 350 | 350 | 350 |
 
-8. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2023 bis zum 31. Dezember 2023 und werden quartalsweise freigegeben.
+8. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2024 bis zum 31. Dezember 2024 und werden quartalsweise freigegeben.
 
 Anhang 2
 
@@ -1577,26 +1577,26 @@ Anhang 2
 
 - a. Höchstzahlen für die Kantone: 1250
 
-| Zürich 247 | Schaffhausen 11 |
+| Zürich 250 | Schaffhausen 11 |
 |---|---|
-| Bern 148 | Appenzell A.Rh. 6 |
-| Luzern 58 | Appenzell I.Rh. 2 |
+| Bern 147 | Appenzell A.Rh. 7 |
+| Luzern 59 | Appenzell I.Rh. 2 |
 | Uri 4 | St. Gallen 71 |
-| Schwyz 19 | Graubünden 31 |
-| Obwalden 5 | Aargau 81 |
-| Nidwalden 6 | Thurgau 33 |
-| Glarus 5 | Tessin 59 |
-| Zug 28 | Waadt 112 |
-| Freiburg 36 | Wallis 43 |
-| Solothurn 34 | Neuenburg 26 |
-| Basel-Stadt 46 | Genf 92 |
-| Basel-Landschaft 36 | Jura 11 |
+| Schwyz 20 | Graubünden 31 |
+| Obwalden 5 | Aargau 80 |
+| Nidwalden 6 | Thurgau 32 |
+| Glarus 5 | Tessin 58 |
+| Zug 29 | Waadt 112 |
+| Freiburg 36 | Wallis 44 |
+| Solothurn 33 | Neuenburg 26 |
+| Basel-Stadt 45 | Genf 91 |
+| Basel-Landschaft 36 | Jura 10 |
 
 - b. Höchstzahl für den Bund: 3250
 
-2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2023 bis zum 31. Dezember 2023.
+2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2024 bis zum 31. Dezember 2024.
 
-3. Die durch die Änderung vom 24. November 2021<sup>[^246]</sup> dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
+3. Die durch die Änderung vom 23. November 2022[^246] dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 
 4. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20*a* werden insgesamt auf 500 festgesetzt:
 
@@ -1604,9 +1604,9 @@ Anhang 2
 |---|---|---|---|
 | 125 | 125 | 125 | 125 |
 
-5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2023 bis zum 31. Dezember 2023 und werden quartalsweise freigegeben.
+5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2024 bis zum 31. Dezember 2024 und werden quartalsweise freigegeben.
 
-6. Die durch die Änderung vom 24. November 2021 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
+6. Die durch die Änderung vom 23. November 2022 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
 
 7. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20*b* werden insgesamt auf 2100 festgesetzt:
 
@@ -1614,7 +1614,7 @@ Anhang 2
 |---|---|---|---|
 | 525 | 525 | 525 | 525 |
 
-8. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2023 bis zum 31. Dezember 2023 und werden quartalsweise freigegeben.
+8. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2024 bis zum 31. Dezember 2024 und werden quartalsweise freigegeben.
 
 Anhang 3
 
@@ -1888,8 +1888,8 @@ Die Dublin-Assoziierungsabkommen umfassen:
 [^242]: SR 831.30
 [^243]: Eingefügt durch Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5853).
 [^244]: SR 0.142.113.672
-[^245]: AS 2021 841
-[^246]: AS 2021 841
+[^245]: AS 2022 721
+[^246]: AS 2022 721
 [^247]: SR 0.362.31
 [^248]: SR 0.362.1
 [^249]: SR 0.362.11

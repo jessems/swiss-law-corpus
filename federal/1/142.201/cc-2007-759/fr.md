@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-759-20230901-fr-xml-10.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-759-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à l’admission, au séjour et à l’exercice d’une a
 
 (OASA)
 
-du 24 octobre 2007 (État le 1<sup>er</sup> septembre 2023)
+du 24 octobre 2007 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -367,7 +367,7 @@ Afin de permettre à un étranger en séjour irrégulier de suivre une formation
 - b. l’employeur du requérant a déposé une demande conformément à l’art. 18, let. b, LEI;
 - c. les conditions de rémunération et de travail visées à l’art. 22 LEI sont respectées;
 - d.[^65] le requérant remplit les critères d’intégration définis à l’art. 58*a*, al. 1, LEI;
-- e.[^66] ...
+- e.[^66] …
 - f. il justifie de son identité.
 
 <sup>2</sup> L’autorisation peut être prolongée au terme de la formation initiale si les conditions visées à l’art. 31 sont remplies.
@@ -381,7 +381,7 @@ Afin de permettre à un étranger en séjour irrégulier de suivre une formation
 Une autorisation de séjour peut être octroyée dans les cas individuels d’extrême gravité. Lors de l’appréciation, il convient de tenir compte notamment:
 
 - a.[^67] de l’intégration du requérant sur la base des critères d’intégration définis à l’art. 58*a*, al. 1, LEI;
-- b.[^68] ...
+- b.[^68] …
 - c. de la situation familiale, particulièrement de la période de scolarisation et de la durée de la scolarité des enfants;
 - d.[^69] de la situation financière;
 - e. de la durée de la présence en Suisse;
@@ -641,7 +641,7 @@ Si les conditions relevant du droit d’asile (art. 43, al. 1 à 3, LAsi) sont r
 - d. l’ordre de priorité est respecté (art. 21 LEI);
 - e.[^90] ils ne sont pas sous le coup d’une expulsion pénale au sens des art. 66*a* ou 66*a*<sup>bis</sup> du code pénal[^91] ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927[^92] qui est entrée en force.
 
-<sup>2</sup> ...[^93]
+<sup>2</sup> …[^93]
 
 ###### Art. 53[^94] Personnes à protéger (art. 30, al. 1, let. l, LEI et art. 75, al. 2, LAsi)
 
@@ -1524,26 +1524,26 @@ Annexe 1
 
 - a. Nombre maximum pour les cantons: 2000
 
-| Zurich 396 | Schaffhouse 17 |
+| Zurich 399 | Schaffhouse 18 |
 |---|---|
-| Berne 236 | Appenzell Rh.-E. 10 |
-| Lucerne 93 | Appenzell Rh.-I. 3 |
+| Berne 235 | Appenzell Rh.-E. 9 |
+| Lucerne 93 | Appenzell Rh.-I. 4 |
 | Uri 7 | Saint-Gall 114 |
-| Schwyz 31 | Grisons 49 |
+| Schwyz 31 | Grisons 48 |
 | Obwald 8 | Argovie 130 |
 | Nidwald 9 | Thurgovie 52 |
 | Glaris 8 | Tessin 94 |
-| Zoug 45 | Vaud 180 |
-| Fribourg 57 | Valais 68 |
-| Soleure 54 | Neuchâtel 42 |
-| Bâle-Ville 74 | Genève 148 |
-| Bâle-Campagne 58 | Jura 17 |
+| Zoug 45 | Vaud 181 |
+| Fribourg 58 | Valais 69 |
+| Soleure 54 | Neuchâtel 41 |
+| Bâle-Ville 72 | Genève 147 |
+| Bâle-Campagne 57 | Jura 17 |
 
 - b. Nombre maximum pour la Confédération: 2000
 
-2. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2023 au 31 décembre 2023.
+2. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2024 au 31 décembre 2024.
 
-3. Si le nombre maximum d’autorisations fixé par la modification du 24 novembre 2021[^257] de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de la Confédération (ch. 1, let. b).
+3. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre 2022[^257] de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de la Confédération (ch. 1, let. b).
 
 4. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux personnes visées à l’art. 19*a* est fixé à 3000 au total:
 
@@ -1551,9 +1551,9 @@ Annexe 1
 |---|---|---|---|
 | 750 | 750 | 750 | 750 |
 
-5. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2023 au 31 décembre 2023; les autorisations sont accordées trimestriellement.
+5. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2024 au 31 décembre 2024; les autorisations sont accordées trimestriellement.
 
-6. Si le nombre maximum d’autorisations fixé par la modification du 24 novembre 2021 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année suivante.
+6. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre 2022 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année suivante.
 
 7. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux personnes visées à l’art. 19*b* est fixé à 1400 au total:
 
@@ -1561,7 +1561,7 @@ Annexe 1
 |---|---|---|---|
 | 350 | 350 | 350 | 350 |
 
-8. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2023 au 31 décembre 2023; les autorisations sont accordées trimestriellement.
+8. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2024 au 31 décembre 2024; les autorisations sont accordées trimestriellement.
 
 Annexe 2
 
@@ -1573,26 +1573,26 @@ Annexe 2
 
 - a. Nombre maximum pour les cantons: 1250
 
-| Zurich 247 | Schaffhouse 11 |
+| Zurich 250 | Schaffhouse 11 |
 |---|---|
-| Berne 148 | Appenzell Rh.-E. 6 |
-| Lucerne 58 | Appenzell Rh.-I. 2 |
+| Berne 147 | Appenzell Rh.-E. 7 |
+| Lucerne 59 | Appenzell Rh.-I. 2 |
 | Uri 4 | Saint-Gall 71 |
-| Schwyz 19 | Grisons 31 |
-| Obwald 5 | Argovie 81 |
-| Nidwald 6 | Thurgovie 33 |
-| Glaris 5 | Tessin 59 |
-| Zoug 28 | Vaud 112 |
-| Fribourg 36 | Valais 43 |
-| Soleure 34 | Neuchâtel 26 |
-| Bâle-Ville 46 | Genève 92 |
-| Bâle-Campagne 36 | Jura 11 |
+| Schwyz 20 | Grisons 31 |
+| Obwald 5 | Argovie 80 |
+| Nidwald 6 | Thurgovie 32 |
+| Glaris 5 | Tessin 58 |
+| Zoug 29 | Vaud 112 |
+| Fribourg 36 | Valais 44 |
+| Soleure 33 | Neuchâtel 26 |
+| Bâle-Ville 45 | Genève 91 |
+| Bâle-Campagne 36 | Jura 10 |
 
 - b. Nombre maximum pour la Confédération: 3250
 
-2. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2023 au 31 décembre 2023.
+2. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2024 au 31 décembre 2024.
 
-3. Si le nombre maximum d’autorisations fixé par la modification du 24 novembre 2021<sup>[^258]</sup> de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de la Confédération (ch. 1, let. b).
+3. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre 2022[^258] de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont imputées sur le nombre maximum de la Confédération (ch. 1, let. b).
 
 4. Le nombre maximum d’autorisations de séjour délivrées aux personnes visées à l’art. 20*a* est fixé à 500 au total:
 
@@ -1600,9 +1600,9 @@ Annexe 2
 |---|---|---|---|
 | 125 | 125 | 125 | 125 |
 
-5. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2023 au 31 décembre 2023; les autorisations sont accordées trimestriellement.
+5. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2024 au 31 décembre 2024; les autorisations sont accordées trimestriellement.
 
-6. Si le nombre maximum d’autorisations fixé par la modification du 24 novembre 2021 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année suivante.
+6. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre 2022 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année suivante.
 
 7. Le nombre maximum d’autorisations de séjour délivrées aux personnes visées à l’art. 20*b* est fixé à 2100 au total:
 
@@ -1610,7 +1610,7 @@ Annexe 2
 |---|---|---|---|
 | 525 | 525 | 525 | 525 |
 
-8. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2023 au 31 décembre 2023; les autorisations sont accordées trimestriellement.
+8. Ces nombres maximums sont valables du 1<sup>er</sup> janvier 2024 au 31 décembre 2024; les autorisations sont accordées trimestriellement.
 
 Annexe 3
 
@@ -1896,8 +1896,8 @@ Les accords d’association à Dublin comprennent les accords suivants:
 [^254]: RS 831.30
 [^255]: Introduit par le ch. I de l’O du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5853).
 [^256]: RS 0.142.113.672
-[^257]: RO 2021 841
-[^258]: RO 2021 841
+[^257]: RO 2022 721
+[^258]: RO 2022 721
 [^259]: RS 0.362.31
 [^260]: RS 0.362.1
 [^261]: RS 0.362.11
