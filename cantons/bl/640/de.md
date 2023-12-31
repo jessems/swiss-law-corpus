@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2023-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/3776/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/3817/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.10.2023)
+Vom 06.06.2002 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -145,7 +145,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - d. die berufliche Grundbildung in Berufsfachschulen, Lehrbetrieben und Überbetrieblichen Kursen;
 - e. \* die Fachmittelschule;
 - f. das Gymnasium;
-- g. \* die Spezielle Förderung bis zur Beendigung der Sekundarstufe I;
+- g. \* die Spezielle Förderung bis zur Beendigung der Sekundarstufe II;
 - h. die Sonderschulung;
 - i. die Musikschule;
 - j. die Tertiärstufe;
@@ -301,7 +301,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die Einwohnergemeinden können ihre Schulen und den Schulsozialdienst auf der Primarstufe mit anderen Einwohnergemeinden führen. Sie können Teile ihres Unterrichtsangebots an der Musikschule Privatschulen übertragen, sofern diese die an die öffentliche Musikschule gestellten Anforderungen erfüllen. \*
 
-<sup>2</sup> Der Kanton kann Schulen zusammen mit anderen Kantonen führen. Er kann Teile seines Bildungsangebots Privatschulen oder weiteren Leistungserbringenden im Bildungsbereich übertragen, sofern diese die an die öffentlichen Schulen gestellten Anforderungen erfüllen. \*
+<sup>2</sup> Der Kanton kann Schulen sowie bei Bedarf die betriebliche Grundbildung in der Berufsbildung zusammen mit anderen Kantonen führen. Er kann Teile seines Bildungsangebots Privatschulen oder weiteren Leistungserbringenden übertragen, sofern diese die an die öffentlichen Schulen gestellten Anforderungen erfüllen bzw. die Anforderungen an die berufliche Grundbildung gemäss Bundesgesetzgebung erfüllen. \*
+
+<sup>2a</sup> Der Kanton kann Beratungsangebote für Schülerinnen und Schülern mit einer Behinderung sowie für deren Erziehungsberechtige an Private übertragen. \*
 
 <sup>2<sup>bis</sup></sup> Die Einwohnergemeinden können ihre Schulsozialdienste anderen Einwohnergemeinden, dem Kanton oder Privaten übertragen, und der Kanton kann seine Schulsozialdienste Einwohnergemeinden oder Privaten übertragen. \*
 
@@ -597,6 +599,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ## 2.7 Spezielle Förderung
 
+### 2.7.1 Volksschule \*
+
 ###### § 43 Ziel
 
 <sup>1</sup> Die Spezielle Förderung hilft Schülerinnen und Schülern mit einer speziellen Begabung, einer Lernbeeinträchtigung, einem Lernrückstand oder besonderen sozialen bzw. emotionalen Lernbedürfnissen, ihre Fähigkeiten so weit als möglich innerhalb der öffentlichen Schulen zu entwickeln. \*
@@ -649,6 +653,46 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 <sup>4</sup> Zur Förderung von besonders sportbegabten Jugendlichen können Sportklassen geführt werden. \*
 
 <sup>5</sup> Das Angebot und die Aufnahmebedingungen regelt die Verordnung. \*
+
+### 2.7.2 Sekundarstufe II \*
+
+###### § 46a \* Angebot
+
+<sup>1</sup> Die Spezielle Förderung auf der Sekundarstufe II umfasst:
+
+- a. Förderangebot in der beruflichen Grundbildung für besonders befähigte Lernende oder Lernende mit Lernschwierigkeiten bzw. Behinderungen gemäss Art. 18 des Bundesgesetzes über die Berufsbildung[^5] in Verbindung mit Art. 10 der Verordnung über die Berufsbildung[^6];
+- b. Deutsch als Zweitsprache für ausländische bzw. fremdsprachige Schülerinnen, Schüler und Lernende;
+- c. Förderangebot Französisch für Schülerinnen, Schüler und Lernende, die infolge Wohnsitzwechsel nicht über ausreichende Französischkenntnisse verfügen;
+- d. Logopädie;
+- e. Begabungsförderung an den Gymnasien und Fachmittelschulen.
+
+<sup>2</sup> Für Schülerinnen, Schüler und Lernende mit einer Invalidität gelten die Bestimmungen über die erstmalige berufliche Ausbildung der Invalidengesetzgebung (Art. 16 des Bundesgesetzes über die Invalidenversicherung[^7] in Verbindung mit Art. 5 der Verordnung über die Invalidenversicherung[^8]).
+
+<sup>3</sup> Bei Vorliegen einer von der Invalidenversicherung nicht anerkannten Behinderung kann die Bildungs-, Kultur- und Sportdirektion individuelle Unterstützungsangebote vorsehen.
+
+<sup>4</sup> Der Anspruch auf Spezielle Förderung vermittelt keinen Anspruch auf einen bestimmten Bildungsabschluss auf der Sekundarstufe II oder die Erhöhung der Qualifikationsstufe.
+
+<sup>5</sup> Das Nähere regelt die Verordnung.
+
+###### § 46b \* Inanspruchnahme
+
+<sup>1</sup> Die Inanspruchnahme der Logopädie richtet sich nach § 45.
+
+<sup>2</sup> Die weiteren Massnahmen der Speziellen Förderung gemäss § 46a Abs. 1 legt die Schulleitung fest und weist diese zu.
+
+<sup>3</sup> Für Leistungen der Invalidenversicherung gilt der Kriterien- und Bewilligungskatalog der Invalidenversicherung.
+
+<sup>4</sup> Die Aufnahme einer individuellen Unterstützungsmassnahme gemäss § 46a Abs. 3 setzt eine vorherige Abklärung durch eine vom Kanton bestimmte Fachstelle voraus.
+
+<sup>5</sup> Die Abklärung erfolgt im Einverständnis mit den Erziehungsberechtigten oder den volljährigen Schülerinnen, Schülern oder Lernenden.
+
+<sup>6</sup> Über die Aufnahme der Unterstützungsmassnahme entscheidet die Bildungs-, Kultur- und Sportdirektion auf Antrag der Fachstelle. Vorrang haben Massnahmen der Invalidenversicherung.
+
+###### § 46c \* Spezialangebote
+
+<sup>1</sup> Zur Förderung von besonders sportbegabten Jugendlichen können Sportklassen geführt werden.
+
+<sup>2</sup> Die Verordnung regelt das Angebot und die Aufnahmebedingungen.
 
 ## 2.8 Sonderschulung
 
@@ -764,7 +808,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Institutionen des Hochschulbereichs, die über einen Standort oder einen Sitz im Kanton Basel-Landschaft verfügen, müssen gemäss Bundesgesetzgebung akkreditiert sein.
 
-<sup>2</sup> Als Institutionen des Hochschulbereichs gelten die Bezeichnungen gemäss Art. 62 Abs. 1 des Bundesgesetzes vom 30. September 2011[^5] über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) sowie insbesondere die folgenden, namentlich genannten und davon abgeleiteten Bezeichnungen in einer Landessprache oder in einer anderen Sprache:
+<sup>2</sup> Als Institutionen des Hochschulbereichs gelten die Bezeichnungen gemäss Art. 62 Abs. 1 des Bundesgesetzes vom 30. September 2011[^9] über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) sowie insbesondere die folgenden, namentlich genannten und davon abgeleiteten Bezeichnungen in einer Landessprache oder in einer anderen Sprache:
 
 - a. Hochschule,
 - b. Akademie,
@@ -843,7 +887,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 <sup>2</sup> Das Schulprogramm gibt insbesondere Auskunft über:
 
 - a. das pädagogische und organisatorische Konzept der Schule;
-- b. \* die Massnahmen zur Integration;
+- b. \* die Massnahmen zur Umsetzung der Förderung bei besonderem Bildungsbedarf;
 - c. die interne Evaluation;
 - d. den Einsatz der im Rahmen des Budgets zugesprochenen Mittel;
 - e. die Form der Mitsprache der Schülerinnen und Schüler;
@@ -859,7 +903,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion betreibt zur Planung und Verwaltung der unterrichtsbezogenen Organisation der einzelnen Schulen im Rahmen der kantonalen Vorgaben für die öffentlichen Schulen des Kantons Basel-Landschaft die auf Informationstechnologie gestützte Schuladministrationslösung (SAL).
 
-<sup>2</sup> Die SAL bezieht Stammdaten aus dem kantonalen Personenregister sowie aus dem Personalinformationssystem gemäss § 10b des Personalgesetzes vom 25. September 1997[^6], die der eindeutigen Identifikation einer Person dienen.
+<sup>2</sup> Die SAL bezieht Stammdaten aus dem kantonalen Personenregister sowie aus dem Personalinformationssystem gemäss § 10b des Personalgesetzes vom 25. September 1997[^10], die der eindeutigen Identifikation einer Person dienen.
 
 <sup>3</sup> Der Anschluss der Schulen in kantonaler Trägerschaft an die SAL erfolgt auf der Grundlage von Weisungen der Bildungs-, Kultur- und Sportdirektion gegenüber den Schulen.
 
@@ -878,13 +922,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 59c \* Grundsätze der Datenbearbeitung
 
-<sup>1</sup> Für die eindeutige Identifikation von in der SAL registrierten Personen wird die Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 1946[^7] über die Alters- und Hinterlassenenversicherung verwendet.
+<sup>1</sup> Für die eindeutige Identifikation von in der SAL registrierten Personen wird die Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 1946[^11] über die Alters- und Hinterlassenenversicherung verwendet.
 
-<sup>2</sup> Unter Einhaltung der Vorgaben des Informations- und Datenschutzgesetzes[^8] sowie der Fachweisungen und der jeweiligen Zugriffsberechtigungen können von der bearbeitenden Stelle abrufbare Daten zur Erfüllung des Berufsauftrags auch ausserhalb der SAL auf Medien abgespeichert werden, die durch entsprechende kantonale Benutzungsreglemente freigegeben sind.
+<sup>2</sup> Unter Einhaltung der Vorgaben des Informations- und Datenschutzgesetzes[^12] sowie der Fachweisungen und der jeweiligen Zugriffsberechtigungen können von der bearbeitenden Stelle abrufbare Daten zur Erfüllung des Berufsauftrags auch ausserhalb der SAL auf Medien abgespeichert werden, die durch entsprechende kantonale Benutzungsreglemente freigegeben sind.
 
 ###### § 59d \* Bearbeitung
 
-<sup>1</sup> Die berechtigten Stellen dürfen diejenigen Daten in der SAL abfragen oder sich systematisch melden lassen bzw. selber bearbeiten, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes vom 10. Februar 2011[^9] erfüllt sind. \*
+<sup>1</sup> Die berechtigten Stellen dürfen diejenigen Daten in der SAL abfragen oder sich systematisch melden lassen bzw. selber bearbeiten, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes vom 10. Februar 2011[^13] erfüllt sind. \*
 
 <sup>2</sup> Als berechtigte Stellen gelten:
 
@@ -1268,7 +1312,7 @@ Das Weitere regelt die Verordnung.
 - a. Er genehmigt die Zielsetzungen von Bildungskonzepten, welche Inhalt und Gliederung des kantonalen Bildungssystems oder den bisherigen Bildungsauftrag einzelner Schularten grundlegend verändern.
 - b. Er beschliesst, ob vom Regierungsrat veranlasste Schulversuche in eine definitive Regelung überführt werden.
 - c. Er nimmt aufgrund eines diesbezüglichen Berichts des Regierungsrats alle 4 Jahre zur Qualität der öffentlichen Schulen im Kanton Stellung.
-- d. \* Er legt die Schulkreise und die Schulstandorte der Sekundarschule fest.[^10]
+- d. \* Er legt die Schulkreise und die Schulstandorte der Sekundarschule fest.[^14]
 - e. \* Er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe II fest.
 
 # 5 Disziplinar- und Beschwerdewesen
@@ -1345,7 +1389,7 @@ Das Weitere regelt die Verordnung.
 
 - a. an die Einrichtungen und Veranstaltungen der Berufsbildung, welche sich nach der Beitragsgewährung des Bundes richten; vorbehalten bleiben Vereinbarungen mit Firmen und privatrechtlichen Organisationen;
 - b. an die Prüfungskosten bei Zwischen- und Lehrabschlussprüfungen;
-- c. \* an die Kosten von Überbetrieblichen Kursen durch um 100 % erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006[^11] definierten Ansätzen.
+- c. \* an die Kosten von Überbetrieblichen Kursen durch um 100 % erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006[^15] definierten Ansätzen.
 - d. \* …
 
 <sup>2</sup> Der Kanton kann zudem Beiträge leisten:
@@ -1442,15 +1486,15 @@ Das Weitere regelt die Verordnung.
 
 ###### § 103 Änderung des Personalgesetzes
 
-<sup>1</sup> Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^12] wird wie folgt geändert: ...[^13]
+<sup>1</sup> Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^16] wird wie folgt geändert: ...[^17]
 
 ###### § 104 Änderung des Verwaltungsverfahrensgesetzes
 
-<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^14] wird wie folgt geändert: ...[^15]
+<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^18] wird wie folgt geändert: ...[^19]
 
 ###### § 105 Änderung des Gemeindegesetzes
 
-<sup>1</sup> Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970[^16] wird wie folgt geändert: ...[^17]
+<sup>1</sup> Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970[^20] wird wie folgt geändert: ...[^21]
 
 ## 7.2 Aufhebung bisherigen Rechts
 
@@ -1458,10 +1502,10 @@ Das Weitere regelt die Verordnung.
 
 <sup>1</sup> Es werden folgende Gesetze aufgehoben:
 
-- a. Schulgesetz vom 26. April 1979[^18];
-- b. Gesetz über die Berufsbildung vom 10. Juni 1985[^19];
-- c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976[^20];
-- d. Dekret zum Schulgesetz vom 3. Dezember 1979[^21].
+- a. Schulgesetz vom 26. April 1979[^22];
+- b. Gesetz über die Berufsbildung vom 10. Juni 1985[^23];
+- c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976[^24];
+- d. Dekret zum Schulgesetz vom 3. Dezember 1979[^25].
 
 ## 7.3 Übergangsbestimmungen
 
@@ -1485,7 +1529,7 @@ Das Weitere regelt die Verordnung.
 
 ###### § 108 Klassengrössen
 
-<sup>1</sup> Klassen, welche schon in den Schuljahren vor Inkrafttreten des Bildungsgesetzes bestanden haben, können bis zu ihrer ordentlichen Auflösung gemäss den Richt- und Höchstzahlen von § 22 des Schulgesetzes vom 26. April 1979[^22] weitergeführt werden.
+<sup>1</sup> Klassen, welche schon in den Schuljahren vor Inkrafttreten des Bildungsgesetzes bestanden haben, können bis zu ihrer ordentlichen Auflösung gemäss den Richt- und Höchstzahlen von § 22 des Schulgesetzes vom 26. April 1979[^26] weitergeführt werden.
 
 ###### § 109 Unterrichtszeiten
 
@@ -1517,7 +1561,7 @@ Das Weitere regelt die Verordnung.
 
 <sup>3</sup> Die bisherigen Sekundarschulpflegen sind nach Inkrafttreten des Bildungsgesetzes als Schulräte für die aus den bisherigen Real- und Sekundarschulen neu gebildeten Sekundarschulen zuständig.
 
-<sup>4</sup> Die gemäss Schulgesetz vom 26. April 1979[^23] ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
+<sup>4</sup> Die gemäss Schulgesetz vom 26. April 1979[^27] ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
 
 ###### § 111b \* Schulführung der kommunalen Schulen gemäss Änderung des Bildungsgesetzes vom 15. September 2022 [LRV 2021/568]
 
@@ -1629,13 +1673,13 @@ Das Weitere regelt die Verordnung.
 
 ###### § 113 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt mit Beginn des Schuljahres 2003/04[^24] in Kraft.
+<sup>1</sup> Das Gesetz tritt mit Beginn des Schuljahres 2003/04[^28] in Kraft.
 
 GS 34.0637
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18726)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19579)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1924,6 +1968,16 @@ GS 34.0637
 | 15.09.2022 | 01.04.2023 | § 111 Abs. 2 | geändert | GS 2023.018 |
 | 15.09.2022 | 01.04.2023 | § 111b | eingefügt | GS 2023.018 |
 | 15.09.2022 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.018 |
+| 26.01.2023 | 01.01.2024 | § 6 Abs. 1, Bst. g. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 16 Abs. 2 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 16 Abs. 2a | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Titel 2.7.1 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Titel 2.7.2 | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 46a | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 46b | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 46c | eingefügt | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 59 Abs. 2, Bst. b. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
 | 14.09.2023 | 01.10.2023 | § 59b Abs. 1, Bst. a. | geändert | GS 2023.080 |
 | 14.09.2023 | 01.10.2023 | § 59d Abs. 1 | geändert | GS 2023.080 |
 | 14.09.2023 | 01.10.2023 | § 59d Abs. 2 | totalrevidiert | GS 2023.080 |
@@ -1967,6 +2021,7 @@ GS 34.0637
 | § 6 Abs. 1, Bst. e. | 09.12.2009 | 01.08.2010 | geändert | GS 37.52 |
 | § 6 Abs. 1, Bst. e. | 21.03.2019 | 01.08.2020 | geändert | GS 2019.034 |
 | § 6 Abs. 1, Bst. g. | 21.03.2019 | 01.08.2020 | geändert | GS 2019.034 |
+| § 6 Abs. 1, Bst. g. | 26.01.2023 | 01.01.2024 | geändert | GS 2023.088 |
 | § 6 Abs. 2 | 11.06.2020 | 01.08.2021 | geändert | GS 2021.057 |
 | § 7 | 17.06.2010 | 01.01.2012 | totalrevidiert | GS 37.628 |
 | § 7a | 17.06.2010 | 01.08.2014 | eingefügt | GS 2014.069 |
@@ -2002,6 +2057,8 @@ GS 34.0637
 | § 14 Abs. 1, Bst. h. | 11.06.2020 | 01.08.2021 | eingefügt | GS 2021.057 |
 | § 16 Abs. 1 | 19.04.2018 | 01.08.2018 | geändert | GS 2018.053 |
 | § 16 Abs. 2 | 11.06.2020 | 01.08.2021 | geändert | GS 2021.057 |
+| § 16 Abs. 2 | 26.01.2023 | 01.01.2024 | geändert | GS 2023.088 |
+| § 16 Abs. 2a | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
 | § 16 Abs. 2<sup>bis</sup> | 19.04.2018 | 01.08.2018 | eingefügt | GS 2018.053 |
 | § 16 Abs. 2<sup>ter</sup> | 11.06.2020 | 01.08.2021 | eingefügt | GS 2021.057 |
 | § 16 Abs. 3 | 19.04.2018 | 01.08.2018 | geändert | GS 2018.053 |
@@ -2060,6 +2117,7 @@ GS 34.0637
 | § 39 Abs. 1 | 09.12.2009 | 01.08.2010 | geändert | GS 37.52 |
 | § 39 Abs. 1 | 21.03.2019 | 01.08.2020 | geändert | GS 2019.034 |
 | § 41 Abs. 3 | 17.06.2010 | 01.08.2014 | geändert | GS 2014.068 |
+| Titel 2.7.1 | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
 | § 43 Abs. 1 | 11.06.2020 | 01.08.2021 | geändert | GS 2021.057 |
 | § 44 | 11.06.2020 | 01.08.2021 | Titel geändert | GS 2021.057 |
 | § 44 Abs. 1, Bst. a. | 11.06.2020 | 01.08.2021 | geändert | GS 2021.057 |
@@ -2089,6 +2147,10 @@ GS 34.0637
 | § 46 Abs. 2 | 11.06.2020 | 01.08.2021 | geändert | GS 2021.057 |
 | § 46 Abs. 4 | 11.06.2020 | 01.08.2021 | eingefügt | GS 2021.057 |
 | § 46 Abs. 5 | 11.06.2020 | 01.08.2021 | eingefügt | GS 2021.057 |
+| Titel 2.7.2 | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
+| § 46a | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
+| § 46b | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
+| § 46c | 26.01.2023 | 01.01.2024 | eingefügt | GS 2023.088 |
 | § 47 | 17.06.2010 | 01.01.2011 | totalrevidiert | GS 37.297 |
 | § 47 Abs. 1 | 11.06.2020 | 01.08.2021 | geändert | GS 2021.057 |
 | § 47 Abs. 2 | 11.06.2020 | 01.08.2021 | eingefügt | GS 2021.057 |
@@ -2123,6 +2185,7 @@ GS 34.0637
 | § 57 Abs. 1<sup>bis</sup> | 19.04.2018 | 01.08.2018 | eingefügt | GS 2018.053 |
 | § 59 Abs. 2, Bst. b. | 21.03.2019 | 01.08.2020 | geändert | GS 2019.034 |
 | § 59 Abs. 2, Bst. b. | 11.06.2020 | 01.08.2021 | geändert | GS 2021.057 |
+| § 59 Abs. 2, Bst. b. | 26.01.2023 | 01.01.2024 | geändert | GS 2023.088 |
 | § 59 Abs. 2, Bst. f. | 11.09.2008 | 01.01.2008 | geändert | GS 36.848 |
 | Titel 3.1<sup>bis</sup> | 30.06.2016 | 01.08.2016 | eingefügt | GS 2016.049 |
 | § 59a | 30.06.2016 | 01.08.2016 | eingefügt | GS 2016.049 |
@@ -2229,29 +2292,34 @@ GS 34.0637
 | Anhang 1 | 11.06.2020 | 01.12.2020 | Inhalt geändert | GS 2020.086 |
 | Anhang 1 | 11.06.2020 | 01.08.2021 | Inhalt geändert | GS 2021.057 |
 | Anhang 1 | 15.09.2022 | 01.04.2023 | Inhalt geändert | GS 2023.018 |
+| Anhang 1 | 26.01.2023 | 01.01.2024 | Inhalt geändert | GS 2023.088 |
 | Anhang 1 | 14.09.2023 | 01.10.2023 | Inhalt geändert | GS 2023.080 |
 
 [^1]: In der Volksabstimmung vom 22. September 2002 angenommen.
 [^2]: SGS 852
 [^3]: SGS 852
 [^4]: SGS 642.1
-[^5]: SR 414.20
-[^6]: SGS 150
-[^7]: SR 831.10
-[^8]: SGS 162
-[^9]: SGS 162
-[^10]: SGS 642.1
-[^11]: SGS 681.22
-[^12]: SGS 150
-[^13]: GS 34.666
-[^14]: SGS 175
-[^15]: GS 34.666
-[^16]: SGS 180
+[^5]: SR 412.10
+[^6]: SR 412.101
+[^7]: SR 831.20
+[^8]: SR 831.201
+[^9]: SR 414.20
+[^10]: SGS 150
+[^11]: SR 831.10
+[^12]: SGS 162
+[^13]: SGS 162
+[^14]: SGS 642.1
+[^15]: SGS 681.22
+[^16]: SGS 150
 [^17]: GS 34.666
-[^18]: GS 27.169
-[^19]: GS 29.124
-[^20]: GS 26.112
-[^21]: GS 27.245
+[^18]: SGS 175
+[^19]: GS 34.666
+[^20]: SGS 180
+[^21]: GS 34.666
 [^22]: GS 27.169
-[^23]: GS 27.169
-[^24]: 1. August 2003.
+[^23]: GS 29.124
+[^24]: GS 26.112
+[^25]: GS 27.245
+[^26]: GS 27.169
+[^27]: GS 27.169
+[^28]: 1. August 2003.
