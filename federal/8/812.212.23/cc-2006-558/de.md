@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV)"
 short: "VAZV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2006-558-20200701-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2006-558-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>des Schweizerischen Heilmittelinstituts <br>über die vereinfacht
 
 (VAZV)
 
-vom 22. Juni 2006 (Stand am 1. Juli 2020)
+vom 22. Juni 2006 (Stand am 1. Januar 2024)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 
@@ -313,7 +313,7 @@ Das Zulassungsgesuch muss insbesondere enthalten:
 - c. die Zwischenergebnisse von klinischen Studien, die darauf hinweisen, dass von der Anwendung des Arzneimittels ein grosser therapeutischer Nutzen zu erwarten ist;
 - d. Angaben zur Zeit, die bis zur Einreichung eines ordentlichen Zulassungsgesuch nach Artikel 9 Absatz 1 HMG erforderlich ist.
 
-<sup>2</sup> ...[^43]
+<sup>2</sup> …[^43]
 
 ###### Art. 20 Im Ausland zugelassenes Arzneimittel
 
@@ -398,11 +398,11 @@ Radiopharmazeutika und Antidota, die einen Wirkstoff enthalten, der in keinem an
 
 <sup>3</sup> Die Swissmedic kann in begründeten Fällen von der Dokumentationspflicht nach den Artikeln 4 und 5 AMZV absehen. Der Zulassungsentscheid kann an Auflagen und Bedingungen geknüpft werden, die eine systematische Überwachung der Anwendung des Arzneimittels sicherstellen.
 
-## 5. Abschnitt: Eingeführte Arzneimittel (Art. 14 Abs. 2 HMG)
+## 5. Abschnitt: <br>Im Rahmen von Parallelimporten eingeführte Arzneimittel <br>(Art. 14 Abs. 2 und 3 HMG)[^58]
 
-###### Art. 28[^58] Grundsatz
+###### Art. 28[^59] Grundsatz
 
-<sup>1</sup> Ein nach Artikel 14 Absatz 2 HMG eingeführtes Arzneimittel kann vereinfacht zugelassen werden.[^59]
+<sup>1</sup> Ein im Rahmen von Parallelimporten eingeführtes Arzneimittel kann vereinfacht zugelassen werden.[^60]
 
 <sup>2</sup> Die Swissmedic gibt den Gesuchstellerinnen bekannt, welche Länder über ein gleichwertiges Zulassungssystem im Sinne von Artikel 14 Absatz 2 HMG verfügen.
 
@@ -410,16 +410,17 @@ Radiopharmazeutika und Antidota, die einen Wirkstoff enthalten, der in keinem an
 
 <sup>1</sup>
 
-Das Gesuch um Zulassung eines Arzneimittels nach Artikel 28 Absatz 1 muss enthalten:[^60]
+Das Gesuch um Zulassung eines Arzneimittels nach Artikel 28 Absatz 1 muss enthalten:[^61]
 
 - a. einen Nachweis, dass die Gesuchstellerin über eine Herstellungsbewilligung nach Artikel 5 Absatz 1 Buchstabe a HMG oder über eine Bewilligung für die Einfuhr nach Artikel 18 Absatz 1 Buchstabe a HMG verfügt;
-- b.[^61] die Bezeichnung und die Zulassungsnummer des in der Schweiz bereits zugelassenen Arzneimittels;
+- b.[^62] die Bezeichnung und die Zulassungsnummer des in der Schweiz bereits zugelassenen Arzneimittels;
 - c. die Bezeichnung und die Zulassungsnummer des eingeführten Arzneimittels sowie den Namen und die Anschrift der Zulassungsinhaberin im Ausland (Exportland);
 - d. eine Musterpackung des im Ausland zugelassenen Arzneimittels samt Fach- und Patienteninformation im Original sowie in einer beglaubigten Übersetzung in einer Schweizer Amtssprache oder in Englisch, falls das Original in einer anderen Sprache verfasst ist;
 - e. eine Erklärung, wonach ausschliesslich dieses Arzneimittel in die Schweiz eingeführt und vertrieben werden soll;
 - f. Belege dafür, dass die ausländische Bezugsquelle für das eingeführte Arzneimittel über eine gültige Bewilligung des Exportlandes verfügt, welche die Einhaltung der Regeln der guten Vertriebspraxis (GDP) sicherstellt;
-- g. eine detaillierte Beschreibung des Umpackungsverfahrens entsprechend den Regeln der Guten Herstellungspraxis (GMP);
-- h. allgemeine administrative Unterlagen nach Artikel 2 Buchstabe a AMZV[^62].
+- g.[^63] einen Nachweis, dass das Umpackungsverfahren gemäss den Regeln der Guten Herstellungspraxis (GMP) durchgeführt wird;
+- h.[^64] Text- und Abbildungsentwürfe der Etikette mit den für die Schweiz spezifischen Informationen, die auf der Verpackung anzubringen sind, oder eine neue Packung, jeweils nach dem 4. Abschnitt der AMZV[^65];
+- i.[^66] Textentwürfe der Arzneimittelinformation nach dem 4. Abschnitt der AMZV.
 
 <sup>2</sup>
 
@@ -429,9 +430,9 @@ Zudem müssen:
 - b.
   die Fach- und die Patienteninformation einen gut lesbaren Hinweis enthalten, der angibt:
   - 1. dass das eingeführte Arzneimittel gestützt auf Artikel 14 Absatz 2 HMG zugelassen wurde, und
-  - 2. auf welches in der Schweiz bereits zugelassene Arzneimittel, insbesondere dessen Bezeichnung, Zulassungsnummer und Zulassungsinhaberin, sich das eingeführte Arzneimittel bezieht.[^63]
+  - 2. auf welches in der Schweiz bereits zugelassene Arzneimittel, insbesondere dessen Bezeichnung, Zulassungsnummer und Zulassungsinhaberin, sich das eingeführte Arzneimittel bezieht.[^67]
 
-###### Art. 30[^64] Vorlage von Dokumenten betreffend Herstellung und Prüfung im Rahmen der Marktüberwachung
+###### Art. 30[^68] Vorlage von Dokumenten betreffend Herstellung und Prüfung im Rahmen der Marktüberwachung
 
 <sup>1</sup> Die Swissmedic kann von der Zulassungsinhaberin des eingeführten Arzneimittels generelle oder chargenspezifische Dokumente betreffend Herstellung und Prüfung verlangen.
 
@@ -439,7 +440,7 @@ Zudem müssen:
 
 <sup>3</sup> Macht die Zulassungsinhaberin des in der Schweiz bereits zugelassenen Arzneimittels glaubhaft, dass sie nicht in der Lage ist, die verlangten Dokumente zu beschaffen, so wendet sich die Swissmedic zur Erlangung der erforderlichen Unterlagen an die Behörde des Exportlandes.
 
-###### Art. 31[^65] Änderungen
+###### Art. 31[^69] Änderungen
 
 Erfährt das in der Schweiz bereits zugelassene Arzneimittel gesundheitspolizeilich relevante Änderungen, so sind diese auch für das eingeführte Arzneimittel unverzüglich zu beantragen.
 
@@ -454,13 +455,13 @@ Erfährt das in der Schweiz bereits zugelassene Arzneimittel gesundheitspolizeil
 Die Swissmedic kann die Zulassung auf blosse Meldung hin verfügen, sofern:
 
 - a. die Voraussetzungen für ein vereinfachtes Verfahren nach Artikel 14 Absatz 1 HMG erfüllt sind; und
-- b. aufgrund der ihr vorliegenden Erkenntnisse die Vorlage und Prüfung von Unterlagen zur Qualität, Sicherheit und Wirksamkeit des Arzneimittels nicht erforderlich erscheint.[^66]
+- b. aufgrund der ihr vorliegenden Erkenntnisse die Vorlage und Prüfung von Unterlagen zur Qualität, Sicherheit und Wirksamkeit des Arzneimittels nicht erforderlich erscheint.[^70]
 
-<sup>2</sup> Die Gesuchstellerin muss der Swissmedic auf einfache Aufforderung hin jederzeit eine Dokumentation zur Qualität nach Artikel 3 beziehungsweise 7 AMZV[^67] vorlegen können.
+<sup>2</sup> Die Gesuchstellerin muss der Swissmedic auf einfache Aufforderung hin jederzeit eine Dokumentation zur Qualität nach Artikel 3 beziehungsweise 7 AMZV[^71] vorlegen können.
 
 ###### Art. 33 Verfahren
 
-Die Einreichung und Prüfung des Gesuchs (Meldung) richten sich nach Artikel 3 VAM[^68].
+Die Einreichung und Prüfung des Gesuchs (Meldung) richten sich nach Artikel 3 VAM[^72].
 
 ## 2. Abschnitt: Co-Marketing-Arzneimittel
 
@@ -473,7 +474,7 @@ Ein Arzneimittel, das sich auf Grund einer schriftlichen Ermächtigung der Zulas
 Die Meldung an die Swissmedic muss enthalten:
 
 - a. einen Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel 10 Absatz 1 Buchstabe b HMG verfügt;
-- b. allgemeine administrative Angaben nach Artikel 2 Buchstabe a AMZV[^69];
+- b. allgemeine administrative Angaben nach Artikel 2 Buchstabe a AMZV[^73];
 - c. eine schriftliche Erklärung der Zulassungsinhaberin des Basispräparates, mit der die Gesuchstellerin ermächtigt wird, sich vollumfänglich auf die wissenschaftliche Dokumentation zu diesem Präparat zu beziehen;
 - d. eine schriftliche Erklärung der Herstellerin, mit der diese bestätigt, dass das Co-Marketing-Arzneimittel in Bezug auf das Herstellungsverfahren sowie auf die qualitative und quantitative Zusammensetzung mit dem Basispräparat identisch ist.
 
@@ -485,7 +486,7 @@ Die Fach- und Patienteninformation für das Co-Marketing-Arzneimittel muss mit d
 
 Für das Co-Marketing-Arzneimittel dürfen nur Packungsgrössen zugelassen werden, die auch für das Basispräparat zugelassen sind.
 
-###### Art. 38[^70] Änderungen
+###### Art. 38[^74] Änderungen
 
 <sup>1</sup> Erfährt das Basispräparat Änderungen, die auch das Co-Marketing-Arzneimittel betreffen, so sind diese für das Co-Marketing-Arzneimittel zu übernehmen.
 
@@ -493,11 +494,11 @@ Für das Co-Marketing-Arzneimittel dürfen nur Packungsgrössen zugelassen werde
 
 ## 3. Abschnitt: Tierarzneimittel
 
-###### Art. 39[^71] Grundsatz
+###### Art. 39[^75] Grundsatz
 
 <sup>1</sup>
 
-Ein nicht verschreibungspflichtiges Tierarzneimittel für Heimtiere nach Artikel 3 Absatz 1 Buchstabe b TAMV[^72] kann auf blosse Meldung hin zugelassen werden, wenn das Tierarzneimittel ausschliesslich:
+Ein nicht verschreibungspflichtiges Tierarzneimittel für Heimtiere nach Artikel 3 Absatz 1 Buchstabe b TAMV[^76] kann auf blosse Meldung hin zugelassen werden, wenn das Tierarzneimittel ausschliesslich:
 
 - a. für Zierfische, Sing- oder Ziervögel, Brieftauben, Reptilien, Amphibien oder für Kleinsäuger bestimmt ist; und
 - b. Wirkstoffe enthält, die in der Liste gemäss Anhang 2 aufgeführt sind.
@@ -511,17 +512,17 @@ Ein nicht verschreibungspflichtiges Tierarzneimittel für Heimtiere nach Artikel
 Die Meldung an die Swissmedic muss enthalten:
 
 - a. Unterlagen, die zeigen, dass die Anforderungen nach Artikel 39 erfüllt sind; und
-- b. den Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel 10 Absatz 1 Buchstabe b HMG verfügt.[^73]
+- b. den Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel 10 Absatz 1 Buchstabe b HMG verfügt.[^77]
 
 <sup>2</sup> Die Swissmedic kann zusätzliche Auskünfte und Unterlagen verlangen.
 
-###### Art. 41[^74]
+###### Art. 41[^78]
 
 ###### Art. 42 Umwidmung
 
-Tierarzneimittel, die nach diesem Abschnitt auf blosse Meldung hin zugelassen wurden, sind von der Möglichkeit der Umwidmung nach Artikel 6 TAMV[^75] ausgenommen.
+Tierarzneimittel, die nach diesem Abschnitt auf blosse Meldung hin zugelassen wurden, sind von der Möglichkeit der Umwidmung nach Artikel 6 TAMV[^79] ausgenommen.
 
-# 5a. Kapitel:[^76] Zulassung von Verfahren zur Herstellung nichtstandardisierbarer Arzneimittel
+# 5a. Kapitel:[^80] Zulassung von Verfahren zur Herstellung nichtstandardisierbarer Arzneimittel
 
 ###### Art. 42a
 
@@ -531,7 +532,7 @@ Die im Anhang 3 zu dieser Verordnung bezeichneten Arzneimittel und Arzneimittelg
 
 ###### Art. 43 Aufhebung bisherigen Rechts
 
-Die Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001[^77] über die vereinfachte Zulassung und die Meldepflicht von Arzneimitteln wird aufgehoben.
+Die Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001[^81] über die vereinfachte Zulassung und die Meldepflicht von Arzneimitteln wird aufgehoben.
 
 ###### Art. 44 Inkrafttreten
 
@@ -582,13 +583,13 @@ Anhang 2
 
 (Art. 39)
 
-# Zulässige Wirkstoffe für die Zulassung von Tierarzneimitteln im Meldeverfahren[^78]
+# Zulässige Wirkstoffe für die Zulassung von Tierarzneimitteln im Meldeverfahren[^82]
 
 Anhang 3
 
 (Art. 42*a*)
 
-# Arzneimittel und Arzneimittelgruppen mit zulassungspflichtigem Herstellungsverfahren[^79]
+# Arzneimittel und Arzneimittelgruppen mit zulassungspflichtigem Herstellungsverfahren[^83]
 
 [^1]: SR 812.21
 [^2]: SR 946.51
@@ -647,25 +648,29 @@ Anhang 3
 [^55]: SR 812.212.22
 [^56]: SR 812.212.27
 [^57]: Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5677).
-[^58]: Fassung gemäss Ziff. I der V des Institutsrats vom 8. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2437).
-[^59]: Die Berichtigung vom 12. Juni 2019 betrifft nur den französischen Text (AS 2019 1801).
-[^60]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
+[^58]: Fassung gemäss Ziff. I der V des Institutsrats vom 25. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 667).
+[^59]: Fassung gemäss Ziff. I der V des Institutsrats vom 8. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2437).
+[^60]: Fassung gemäss Ziff. I der V des Institutsrats vom 25. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 667).
 [^61]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
-[^62]: SR 812.212.22
-[^63]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
-[^64]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
-[^65]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
-[^66]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
-[^67]: SR 812.212.22
-[^68]: SR 812.212.21
-[^69]: SR 812.212.22
+[^62]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
+[^63]: Fassung gemäss Ziff. I der V des Institutsrats vom 25. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 667).
+[^64]: Fassung gemäss Ziff. I der V des Institutsrats vom 25. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 667).
+[^65]: SR 812.212.22
+[^66]: Eingefügt durch Ziff. I der V des Institutsrats vom 25. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 667).
+[^67]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
+[^68]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
+[^69]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
 [^70]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
-[^71]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
-[^72]: SR 812.212.27
-[^73]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
-[^74]: Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3657).
-[^75]: SR 812.212.27
-[^76]: Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
-[^77]: [AS 2001 3469]
-[^78]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
-[^79]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
+[^71]: SR 812.212.22
+[^72]: SR 812.212.21
+[^73]: SR 812.212.22
+[^74]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
+[^75]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
+[^76]: SR 812.212.27
+[^77]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
+[^78]: Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3657).
+[^79]: SR 812.212.27
+[^80]: Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
+[^81]: [AS 2001 3469]
+[^82]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
+[^83]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 22 juin 2006 sur l'autorisation simplifiée de médicaments et l'autorisation de médicaments fondée sur une déclaration (OASMéd)"
 short: "OASMéd"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2006-558-20200701-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-558-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>de l’Institut suisse des produits thérapeutiques<br>sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments fondée sur une déclaration
 
-(OASMéd)**[^1]**
+(OASMéd)[^1]
 
-du 22 juin 2006 (Etat le 1<sup>er</sup> juillet 2020)
+du 22 juin 2006 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
@@ -311,7 +311,7 @@ La demande d’autorisation contient notamment:
 - c. les résultats intermédiaires des études cliniques indiquant que l’utilisation du médicament procurera un bénéfice thérapeutique notable;
 - d. la mention du temps nécessaire à la préparation du dossier de demande ordinaire selon l’art. 9, al. 1, LPTh.
 
-<sup>2</sup> ...[^48]
+<sup>2</sup> …[^48]
 
 ###### Art. 20 Médicament autorisé à l’étranger
 
@@ -365,7 +365,7 @@ Le registre contient les données suivantes:
 
 <sup>2</sup> Si la demande d’autorisation porte sur une nouvelle indication d’un médicament déjà autorisé, le requérant soumet une demande séparée qui ne porte que sur les indications pour des maladies rares.
 
-###### Art. 25[^58] Evaluations préalables
+###### Art. 25[^58] Évaluations préalables
 
 Avant de déposer sa demande d’autorisation, le requérant peut demander à Swissmedic une évaluation quant aux analyses et aux tests à réaliser au sens des art. 3 à 6 ou, pour les médicaments vétérinaires, au sens des art. 7 à 11 OEMéd[^59] pour démontrer la qualité, la sécurité et l’efficacité d’un médicament.
 
@@ -396,13 +396,13 @@ Les produits radiopharmaceutiques et les antidotes contenant un principe actif q
 
 <sup>3</sup> Lorsque cela se justifie, Swissmedic peut renoncer à l’obligation de présenter une documentation au sens des art. 4 et 5 OEMéd. L’octroi de l’autorisation de mise sur le marché peut être lié à des charges et à des conditions qui garantissent une surveillance systématique de l’utilisation du médicament.
 
-## Section 5 Médicaments importés (art. 14, al. 2, LPTh)
+## Section 5 <br>Médicaments importés dans le cadre d’importations parallèles (art. 14, al. 2 et 3, LPTh)[^65]
 
-###### Art. 28[^65] Principe
+###### Art. 28[^66] Principe
 
-<sup>1</sup> Swissmedic peut autoriser dans le cadre d’une procédure simplifiée d’autorisation tout médicament importé au sens de l’art. 14, al. 2, LPTh.[^66]
+<sup>1</sup> Les médicaments importés dans le cadre d’importations parallèles peuvent bénéficier d’une procédure simplifiée d’autorisation.
 
-<sup>2</sup> Il communique au requérant la liste des pays ayant institué un système équivalent d’autorisation au sens de l’art. 14, al. 2, LPTh.
+<sup>2</sup> Swissmedic communique au requérant la liste des pays ayant institué un système équivalent d’autorisation au sens de l’art. 14, al. 2, LPTh.
 
 ###### Art. 29 Demande
 
@@ -416,8 +416,9 @@ La demande d’autorisation d’un médicament selon l’art. 28, al. 1, doit co
 - d. un emballage témoin du médicament autorisé à l’étranger, y compris les originaux de l’information professionnelle et de l’information destinée aux patients, ainsi qu’une traduction certifiée conforme dans l’une des langues officielles suisses ou en anglais au cas où les textes seraient rédigés dans une autre langue;
 - e. une attestation certifiant que seul ce médicament sera importé et distribué en Suisse;
 - f. des preuves que le fournisseur étranger du médicament importé dispose d’une autorisation valide du pays d’exportation certifiant que les règles des Bonnes pratiques de distribution (BPD) sont respectées;
-- g. une description détaillée du procédé de reconditionnement, celui-ci devant être conforme aux règles des Bonnes pratiques de fabrication (BPF);
-- h. les documents administratifs généraux visés à l’art. 2, let. a, OEMéd[^69].
+- g.[^69] une preuve de la conformité du procédé de reconditionnement aux règles des Bonnes pratiques de fabrication (BPF);
+- h.[^70] des projets de textes et d’illustrations pour les étiquettes, avec les informations spécifiques à la Suisse devant figurer sur l’emballage, ou un nouvel emballage, conformément à la section 4 de l’OEMéd[^71];
+- i.[^72] des projets de textes pour l’information sur le médicament, conformément à la section 4 de l’OEMéd.
 
 <sup>2</sup>
 
@@ -427,9 +428,9 @@ En outre, il faut:
 - b.
   que l’information professionnelle et l’information destinée aux patients comprennent un avertissement qui précise de manière bien lisible:
   - 1. que le médicament importé a été autorisé en application de l’art. 14, al. 2, LPTh, et
-  - 2. à quel médicament déjà autorisé en Suisse le médicament importé se rapporte, notamment sa dénomination, son numéro d’autorisation et le titulaire de l’autorisation.[^70]
+  - 2. à quel médicament déjà autorisé en Suisse le médicament importé se rapporte, notamment sa dénomination, son numéro d’autorisation et le titulaire de l’autorisation.[^73]
 
-###### Art. 30[^71] Présentation de documents sur la fabrication et le contrôle dans le cadre de la surveillance du marché
+###### Art. 30[^74] Présentation de documents sur la fabrication et le contrôle dans le cadre de la surveillance du marché
 
 <sup>1</sup> Swissmedic peut exiger du titulaire de l’autorisation des documents sur la fabrication et le contrôle du médicament importé en général ou sur des lots en particulier.
 
@@ -437,7 +438,7 @@ En outre, il faut:
 
 <sup>3</sup> Si le titulaire de l’autorisation du médicament déjà autorisé en Suisse rend vraisemblable qu’il n’est pas en mesure de produire les documents requis, Swissmedic s’adresse aux autorités compétentes du pays exportateur pour obtenir lesdits documents.
 
-###### Art. 31[^72] Modifications
+###### Art. 31[^75] Modifications
 
 Lorsque le médicament déjà autorisé en Suisse subit des modifications déterminantes du point de vue de la police sanitaire, celles-ci doivent immédiatement faire l’objet d’une demande pour le médicament importé.
 
@@ -452,13 +453,13 @@ Lorsque le médicament déjà autorisé en Suisse subit des modifications déter
 Swissmedic peut décider l’autorisation sur simple déclaration:
 
 - a. si les conditions liées à une procédure simplifiée d’autorisation énoncées à l’art. 14, al. 1 LPTh sont remplies, et
-- b. pour autant qu’au vu de données dont dispose Swissmedic, il ne semble pas nécessaire que soient soumis et analysés des documents sur la qualité, la sécurité et l’efficacité du médicament.[^73]
+- b. pour autant qu’au vu de données dont dispose Swissmedic, il ne semble pas nécessaire que soient soumis et analysés des documents sur la qualité, la sécurité et l’efficacité du médicament.[^76]
 
-<sup>2</sup> Le requérant doit cependant pouvoir présenter à tout moment une documentation sur la qualité telle que définie à l’art. 3 ou 7 OEMéd[^74] si Swissmedic l’exige.
+<sup>2</sup> Le requérant doit cependant pouvoir présenter à tout moment une documentation sur la qualité telle que définie à l’art. 3 ou 7 OEMéd[^77] si Swissmedic l’exige.
 
 ###### Art. 33 Procédure
 
-Le dépôt et l’examen de la demande (déclaration) sont régis par l’art. 3 OMéd[^75].
+Le dépôt et l’examen de la demande (déclaration) sont régis par l’art. 3 OMéd[^78].
 
 ## Section 2 Médicaments en co-marketing
 
@@ -471,7 +472,7 @@ Le dépôt et l’examen de la demande (déclaration) sont régis par l’art. 3
 Font partie intégrante de la déclaration remise à Swissmedic:
 
 - a. une preuve que le requérant est titulaire d’une autorisation au sens de l’art. 10, al. 1, let. b, LPTh;
-- b. les données administratives générales visées à l’art. 2, let. a, OEMéd[^76];
+- b. les données administratives générales visées à l’art. 2, let. a, OEMéd[^79];
 - c. une déclaration écrite du titulaire de l’autorisation de mise sur le marché de la préparation de base habilitant le requérant à se référer à l’intégralité de la documentation scientifique de ladite préparation;
 - d. une déclaration écrite du fabricant certifiant que le médicament en co‑marketing est identique à la préparation de base en ce qui concerne le procédé de fabrication ainsi que la composition qualitative et quantitative.
 
@@ -483,7 +484,7 @@ L’information professionnelle et l’information destinée aux patients du mé
 
 Seuls les conditionnements autorisés pour la préparation de base seront autorisés pour le médicament en co-marketing.
 
-###### Art. 38[^77] Modifications
+###### Art. 38[^80] Modifications
 
 <sup>1</sup> Lorsque la préparation de base subit des modifications qui affectent le médicament en *co-marketing*, celles-ci doivent être reprises pour le médicament *en co-marketing*.
 
@@ -491,11 +492,11 @@ Seuls les conditionnements autorisés pour la préparation de base seront autori
 
 ## Section 3 Médicaments à usage vétérinaire
 
-###### Art. 39[^78] Principe
+###### Art. 39[^81] Principe
 
 <sup>1</sup>
 
-Tout médicament vétérinaire non soumis à ordonnance et destiné aux animaux de compagnie tels que définis à l’art. 3, al. 1, let. b, OMédV[^79] peut être autorisé sur simple déclaration, exclusivement:
+Tout médicament vétérinaire non soumis à ordonnance et destiné aux animaux de compagnie tels que définis à l’art. 3, al. 1, let. b, OMédV[^82] peut être autorisé sur simple déclaration, exclusivement:
 
 - a. s’il est réservé au traitement des poissons d’ornement, des oiseaux chanteurs et des oiseaux d’ornement, des pigeons-voyageurs, des reptiles, des amphibiens et des petits mammifères, et
 - b. s’il contient exclusivement des principes actifs mentionnés dans la liste de l’annexe 2.
@@ -509,17 +510,17 @@ Tout médicament vétérinaire non soumis à ordonnance et destiné aux animaux 
 Font partie intégrante de la déclaration remise à Swissmedic:
 
 - a. les documents prouvant que les exigences posées à l’art. 39 sont remplies, et
-- b. la preuve que le requérant est titulaire d’une autorisation au sens de l’art. 10, al. 1, let. b, LPTh.[^80]
+- b. la preuve que le requérant est titulaire d’une autorisation au sens de l’art. 10, al. 1, let. b, LPTh.[^83]
 
 <sup>2</sup> Swissmedic peut exiger des renseignements et des documents complémentaires.
 
-###### Art. 41[^81]
+###### Art. 41[^84]
 
 ###### Art. 42 Reconversion
 
-Les médicaments qui, en application de la présente section, ont été autorisés sur simple déclaration ne peuvent pas faire l’objet de la reconversion prévue à l’art. 6 OMédV[^82].
+Les médicaments qui, en application de la présente section, ont été autorisés sur simple déclaration ne peuvent pas faire l’objet de la reconversion prévue à l’art. 6 OMédV[^85].
 
-# Chapitre 5a[^83] Autorisation de procédés de fabrication de médicaments qui ne peuvent être standardisés
+# Chapitre 5a[^86] Autorisation de procédés de fabrication de médicaments qui ne peuvent être standardisés
 
 ###### Art. 42a
 
@@ -529,7 +530,7 @@ Les médicaments et les groupes de médicaments cités à l’annexe 3 ne peuven
 
 ###### Art. 43 Abrogation du droit en vigueur
 
-L’ordonnance de l’Institut suisse des produits thérapeutiques du 9 novembre 2001 sur l’autorisation simplifiée et l’annonce obligatoire des médicaments[^84] est abrogée.
+L’ordonnance de l’Institut suisse des produits thérapeutiques du 9 novembre 2001 sur l’autorisation simplifiée et l’annonce obligatoire des médicaments[^87] est abrogée.
 
 ###### Art. 44 Entrée en vigueur
 
@@ -580,13 +581,13 @@ Annexe 2
 
 (art. 39)
 
-# Principes actifs admis pour l’autorisation de médicaments vétérinaires sur déclaration<sup>[^85]</sup>
+# Principes actifs admis pour l’autorisation de médicaments vétérinaires sur déclaration<sup>[^88]</sup>
 
 Annexe 3
 
 (art. 42*a*)
 
-# Médicaments et groupes de médicaments<br>dont le procédé de fabrication est soumis à autorisation<sup>[^86]</sup>
+# Médicaments et groupes de médicaments<br>dont le procédé de fabrication est soumis à autorisation<sup>[^89]</sup>
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
 [^2]: RS 812.21
@@ -652,25 +653,28 @@ Annexe 3
 [^62]: RS 812.212.22
 [^63]: RS 812.212.27
 [^64]: Introduite par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5677).
-[^65]: Nouvelle teneur selon le ch. I de l'O du Conseil de l’institut du 8 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2437).
-[^66]: Erratum du 12 juin 2019 (RO 2019 1801).
+[^65]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 25 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 667).
+[^66]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 25 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 667).
 [^67]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
 [^68]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
-[^69]: RS 812.212.22
-[^70]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
-[^71]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
-[^72]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
+[^69]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 25 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 667).
+[^70]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 25 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 667).
+[^71]: RS 812.212.22
+[^72]: Introduite par le ch. I de l’O du Conseil de l’Institut du 25 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 667).
 [^73]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
-[^74]: RS 812.212.22
-[^75]: RS 812.212.21
-[^76]: RS 812.212.22
-[^77]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
-[^78]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
-[^79]: RS 812.212.27
+[^74]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
+[^75]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
+[^76]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
+[^77]: RS 812.212.22
+[^78]: RS 812.212.21
+[^79]: RS 812.212.22
 [^80]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
-[^81]: Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3657).
+[^81]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
 [^82]: RS 812.212.27
-[^83]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
-[^84]: [RO 2001 3469]
-[^85]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
-[^86]: Le texte de la présente annexe n’est pas publié dans le RO ni dans le RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
+[^83]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
+[^84]: Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3657).
+[^85]: RS 812.212.27
+[^86]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3657).
+[^87]: [RO 2001 3469]
+[^88]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
+[^89]: Le texte de la présente annexe n’est pas publié dans le RO ni dans le RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
