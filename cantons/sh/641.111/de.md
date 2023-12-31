@@ -3,1300 +3,942 @@ jurisdiction: "SH"
 number: "641.111"
 title: "Verordnung über die direkten Steuern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/212833/de"
+version: "2024-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.111/versions/1964/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14267"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.111
 
-Verordnung
-über die direkten Steuern
-vom 26. Januar 2001
+Verordnung über die direkten Steuern
+
+Vom 26.01.2001 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 215 des Gesetzes über die direkten Steuern vom
-20. März 2000,
-verordnet:
 
-Erster Teil: Kantonssteuern
-1.
+gestützt auf Art. 215 des Gesetzes über die direkten Steuern vom 20. März 2000,
 
-Abschnitt: Allgemeine Bestimmungen
+beschliesst:
 
-§ 1
-Das Bundesrecht umfasst neben den Bundeserlassen und den Art. 1 StG
-Staatsverträgen auch die bundesgerichtliche Rechtsprechung zum
-Verbot der interkantonalen Doppelbesteuerung.
-§ 1a 7)
-
-2.
-
-Abschnitt: Besteuerung der natürlichen Personen
-
-§ 2
-Ausserhalb des Kantons erlittene Verluste werden nur insoweit be- Art. 7 Abs. 5
-rücksichtigt, als sie für die Steuerveranlagungsbehörde nachprüfbar StG
-sind.
-
-Amtsblatt 2001, S. 211
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-1
-
-641.111
-
-V über die direkten Steuern
-§ 3 3)
-§ 4
+# 1 Kantonssteuern
 
-Art. 10 Abs. 1
-StG
+## 1.1 Allgemeine Bestimmungen
 
-Eine Ehe, die weder geschieden noch gerichtlich getrennt ist, gilt
-grundsätzlich als ungetrennt. Tatsächlich getrennt ist die Ehe nur,
-wenn der gemeinsame Haushalt aufgehoben ist, zwischen den
-Ehegatten keinerlei Gemeinschaftlichkeit der Mittel für Wohnung und
-Unterhalt mehr besteht und eine allfällige Unterstützung des einen
-Ehegatten durch den anderen nur noch in ziffernmässig bestimmten
-Beträgen geleistet wird.
-
-Art. 10 Abs. 3
-StG
-
-Zum Erwerbseinkommen gehört ausser dem Arbeitseinkommen
-und Lehrlingslohn auch das an deren Stelle getretene Ersatzeinkommen des Kindes.
-2
-Minderjährige Steuerpflichtige haben auf die Abzüge gemäss Art.
-35 und 37 StG Anspruch. Dem Inhaber der elterlichen Sorge stehen
-diese beim Minderjährigen berücksichtigten Abzüge nicht mehr zu.
-
-§ 5
-1
-
-§ 6
-Art. 11 Abs. 1
-StG
-
-Die Erbfolge ist ungewiss, wenn die Erben nicht eindeutig festgestellt
-werden können oder die einzelnen Anteile (nicht die Zuweisungen)
-bestritten sind und dieser Zustand auf unabsehbare Dauer hinaus
-anhält.
-§ 7
+###### § 1 Art. 1 StG
 
-Art. 11 Abs. 2
-StG
-
-Art. 11 Abs. 2 StG findet sinngemäss Anwendung auf alle schweizerischen Personengemeinschaften ohne juristische Persönlichkeit.
-§ 8
-
-Art. 14 Abs. 1
-und 1a StG 4)
+<sup>1</sup> Das Bundesrecht umfasst neben den Bundeserlassen und den Staatsverträgen auch die bundesgerichtliche Rechtsprechung zum Verbot der interkantonalen Doppelbesteuerung.
 
-2
+###### § 1a \* …
 
-Die Gesamtsteuer ist der Steuerbetrag, der für die Zeit geschuldet
-ist, während der die Steuerfaktoren der Ehegatten zusammengerechnet werden.
-2
-Nach erfolgter Scheidung, gerichtlicher oder tatsächlicher Trennung haftet jeder Ehegatte für den auf ihn entfallenden Anteil an der
-Gesamtsteuer.
-1
+## 1.2 Besteuerung der natürlichen Personen
 
-Schaffhauser Rechtsbuch 1997
+###### § 2 Art. 7 Abs. 5 StG
 
-V über die direkten Steuern
+<sup>1</sup> Ausserhalb des Kantons erlittene Verluste werden nur insoweit berücksichtigt, als sie für die Steuerveranlagungsbehörde nachprüfbar sind.
 
-641.111
+###### § 3 \* …
 
-§ 9 30)
-§ 10
-Zum unselbständigen Erwerbseinkommen gehören auch die Leis- Art. 18 StG
-tungen im Sinne von Art. 334 und 334bis ZGB (sogenannte Lidlöhne).
-2 Für die Bemessung des Steuersatzes ist der Lidlohn sinngemäss
-gleich zu behandeln wie die Kapitalabfindungen für wiederkehrende
-Leistungen gemäss Art. 39 StG.
-1
-
-§ 11
-Wohn- und Ökonomiegebäude von Landwirtschaftsbetrieben mit Art. 19 Abs. 2
-weniger als 6 ha landwirtschaftlicher Nutzfläche (Pachtland einge- StG
-rechnet) und üblicher Bewirtschaftung gehören in der Regel zum Privatvermögen.
-§ 12 13)
-Die Steuerbehörde teilt bei einem Aufschub die Anlagekosten den Art. 20 StG
-steuerpflichtigen Personen schriftlich mit.
-§ 13 5)
-Die Beteiligten der Personenunternehmung, die eine Umstrukturie- Art. 21 StG
-rung vornimmt, reichen der Steuerbehörde auf den Stichtag der Umstrukturierung erstellte Bilanzen zu den für die Einkommenssteuer
-massgeblichen Werten und zu Verkehrswerten ein.
-2 Die von den Beteiligten der Personenunternehmung und der Steuerbehörde schriftlich als richtig anerkannten Bilanzen sind für eine
-Nachbesteuerung stiller Reserven verbindlich.
-3 Steuerpflichtige, die eine Beteiligung veräussern oder deren unbeschränkte Steuerpflicht in der Schweiz endet, haben der Steuerbehörde die Veräusserung oder den Wegzug innert 30 Tagen schriftlich anzuzeigen.
-1
-
-§ 14
-1 Als Einkommen aus beweglichem Vermögen gelten alle Vermö- Art. 22 StG
-genserträge, die den Berechtigten durch Zahlung, Überweisung,
-Gutschrift, Verrechnung oder auf eine andere Weise zufliessen.
-2 Die Einkünfte sind dem Einkommen des Jahres zuzurechnen, in
-welchem die Steuerpflichtigen einen unbedingten rechtlichen Anspruch darauf erhalten.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-3
-
-641.111
-
-V über die direkten Steuern
-
-Art. 23 Abs. 2
-und 3 StG 14)
-
-Eine Reduktion des Eigenmietwertes infolge Mindernutzung wird
-gewährt nach dem Wegzug oder Tod von Familienangehörigen, die
-lange Zeit im Eigenheim des Pflichtigen gewohnt haben, oder bei
-Gebrechlichkeit, welche die Nutzung bestimmter Wohnräume verhindert, wenn diese Räume unvermietbar sind.
-2
-Die Wegleitung zur Steuererklärung regelt die Einzelheiten und das
-Verfahren zur Geltendmachung des Mindernutzens.
-3 Bei einem steuerpflichtigen Vermögen bis 500'000 Franken darf der
-Eigenmietwert im Sinne von Art. 23 Abs. 2 StG höchstens einen Drittel der Bareinkünfte betragen. 15)
-
-§ 15
-1
-
-§ 16
-Art. 25 lit. f StG
-
-1 Die Unterhaltsbeiträge, die Steuerpflichtige bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich sowie die unter ihrer elterlichen Sorge stehenden Kinder erhalten, gelten in dem Steuerjahr
-als zugeflossen, in welchem sie tatsächlich ausbezahlt werden.
-2
-Als Einkommen steuerbar sind auch die Leistungen aus Alimentenbevorschussung gemäss Art. 42a des Einführungsgesetzes zum
-ZGB, sofern sie an die Stelle von geschuldeten Alimenten treten.
-
-§ 17
-Art. 26 lit. d
-StG 4)
-
-Werden Prämien an Versicherungen als Gewinnungskosten anerkannt, so gelten die entsprechenden Leistungen dieser Versicherungen, soweit sie nicht reine Kosten ersetzen, als steuerbares Einkommen.
-
-Art. 28 StG
-
-Vorbehältlich abweichender Regelungen in den nachstehenden
-Bestimmungen werden die Berufskosten nach der im Bemessungsjahr gültigen Verordnung des Bundes über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer festgesetzt. Die dort im Anhang festgesetzten Pauschalabzüge sind in der Wegleitung zur Steuererklärung abzudrucken.
-2
-Dieser Abzug ist gegebenenfalls für jeden Ehegatten zulässig. Der
-Lohnausweis, den ein Ehegatte im Betrieb, Geschäft oder Gewerbe
-des andern Ehegatten von diesem erhält, begründet keine Abzugsberechtigung im Sinne von Art. 28 StG.
-
-§ 18
-
-4
-
-1
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-§ 19 16)
-§ 20
-Für Sofortabschreibungen legt die Kantonale Steuerverwaltung die Art. 30 StG
-Voraussetzungen sowie die erforderlichen Ausgleichszuschläge
-fest.
-2
-In der Regel werden die Abschreibungen anhand des Merkblattes
-des Bundes für Abschreibungen auf dem Anlagevermögen geschäftlicher Betriebe anerkannt.
-1
-
-§ 21
-Als verrechenbarer Geschäftsverlust gilt der buchmässig ausgewie- Art. 33 StG
-sene Verlust abzüglich die der Betriebsrechnung belasteten steuerlich nicht zulässigen Aufwendungen. Er kann vom übrigen Einkommen abgezogen werden.
-§ 22 13)
-1 Unter Vorbehalt von Abs. 2 kann die steuerpflichtige Person für Art. 34 Abs. 2
-jede Liegenschaft anstelle der tatsächlichen Kosten und Prämien ei- StG
-nen Pauschalabzug geltend machen; dieser beträgt:
-a) 15 % des Bruttomietertrages bzw. -mietwertes bei einem Alter
-des Gebäudes bis zu 10 Jahren am Ende der Steuerperiode;
-b) 25 % des Bruttomietertrages bzw. -mietwertes bei einem Alter
-des Gebäudes von über 10 Jahren am Ende der Steuerperiode.
-2 Bei Liegenschaften, welche geschäftlich genutzt werden oder deren Bruttomietertrag 90'000 Franken übersteigt, können nur die tatsächlichen Kosten abgezogen werden.
-
-§ 23
-Art. 35 Abs. 1
-Nicht abzugsfähig sind insbesondere:
-lit. a StG
-a) Zinsen mit Anlagekostencharakter wie Baukreditzinsen;
-b) die in Leasingraten enthaltene Zinsquote.
-2 Für die Wertschriftenverwaltung können pauschal 2,5 ‰ vom Steuerwert der durch Dritte verwalteten Wertschriften, maximal 3'000 Fr.
-in Abzug gebracht werden. Für höhere Abzüge sind die tatsächlich
-bezahlten Kosten nachzuweisen.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-5
-
-641.111
-
-V über die direkten Steuern
-§ 24 6)
-§ 25
-
-Art. 35 Abs. 1
-lit. e StG
-
-Beiträge an anerkannte Formen der gebundenen Selbstvorsorge
-müssen die Voraussetzungen erfüllen, wie sie in der Verordnung des
-Bundesrates über die steuerliche Abzugsberechtigung für Beiträge
-an anerkannte Vorsorgeformen vom 13. November 1985 (BVV 3)
-umschrieben sind. Die gebundene Selbstvorsorge im Sinne von Art.
-82 BVG kann den Berechtigten nur anwartschaftliche Ansprüche
-vermitteln, über die sie vor Eintritt des Vorsorgefalles grundsätzlich
-nicht verfügen können. Das Vertragsmodell muss von der Eidgenössischen Steuerverwaltung genehmigt worden sein und von der Vorsorgeeinrichtung oder Bankstiftung als "gebundene Vorsorgepolice"
-bzw. "gebundene Vorsorgevereinbarung" bezeichnet werden.
-2 Diese Beiträge für die 3. Säule dürfen nicht übersteigen:
-- jährlich 8 % des oberen Grenzbetrages nach Art. 8 Abs. 1 BVG,
-wenn der Pflichtige bereits einer Vorsorgeeinrichtung nach Art.
-80 BVG (2. Säule) angehört,
-- jährlich 20 % des Erwerbseinkommens, höchstens aber 40 %
-des oberen Grenzbetrages nach Art. 8 Abs. 1 BVG, wenn der
-Pflichtige keiner Vorsorgeeinrichtung nach Art. 80 BVG (2.
-Säule) angehört.
-3 Sind beide Ehegatten erwerbstätig und leisten sie Beiträge an eine
-anerkannte Vorsorgeform, so können beide diese Abzüge für sich
-geltend machen.
-1
-
-§ 26
-Art. 35 Abs. 1
-lit. g StG
-
-Übernimmt der Arbeitgeber die vollumfängliche Beitragsleistung für
-die Vorsorge des Arbeitnehmers, so kann dieser seine übrigen Versicherungsbeiträge nur gemäss Art. 35 Abs. 1 lit. g ohne Erhöhung
-geltend machen.
-§ 27 6)
-§ 28 13)
-
-Art. 35 Abs. 1
-lit. l StG 13)
-
-6
-
-Nicht als Zuwendungen gelten Mitgliederbeiträge und mitgliederbeitragsähnliche Leistungen.
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-§ 28a 15)
-Ohne Nachweis der tatsächlichen Kosten können Steuerpflichtige, Art. 35 Abs. 1
-die in der gleichen Steuerperiode Einkünfte aus unselbständiger Er- lit. p StG
-werbstätigkeit erzielen, einen Pauschalabzug von 500 Franken geltend machen.
-§ 29
-Als Personen im Sinne von Art. 37 Abs. 1 lit. c StG gelten solche, Art. 37 Abs. 1
-welche altershalber oder zufolge körperlicher oder geistiger Gebre- lit. c StG
-chen nicht oder nicht voll arbeitsfähig sind und die nicht über ausreichendes Einkommen und Vermögen verfügen, um selbst für ihren
-Lebensunterhalt aufkommen zu können.
-§ 30
-Sämtliche unter Art. 40 fallende Kapitalleistungen, die den Steuer- Art. 40 StG
-pflichtigen in derselben Steuerperiode zufliessen, sind zu addieren.
-Aufgrund der Familienbesteuerung werden auch die Kapitalleistungen beider Ehegatten zusammengezählt.
-2 Als einmalige Kapitalzahlung bei Tod oder bleibender körperlicher
-Nachteile gelten auch der sogenannte Besoldungsnachgenuss sowie der Rentennachgenuss.
-3 In den Fällen, in denen der Besoldungs- bzw. Rentennachgenuss
-eine Dauerrente miteinschliesst, ist nur der überschiessende Teil als
-einmalige Zahlung im Sinne von Art. 40 Abs. 1 StG anzusehen.
-1
-
-§ 31
-1 Für an Schweizer Börsen gehandelte Titel ist die Kursliste der eidg. Art. 44 Abs. 1
-lit. c StG
-Steuerverwaltung massgebend.
-2
-Nur an ausländischen Börsen gehandelte Titel werden zum letzten
-Tageskurs der Steuerperiode bewertet unter Berücksichtigung der
-Umrechnungskurse, wie sie in der in Abs. 1 erwähnten Liste festgelegt sind.
-3 Die Bewertung der nicht kotierten Wertpapiere erfolgt auf Grund
-der Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für
-die Vermögenssteuer; sie wird durch die kantonale Steuerverwaltung vorgenommen. 4)
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-7
-
-641.111
-
-V über die direkten Steuern
-§ 32 6)
-§ 33 10)
-§ 34
-
-Art. 50 StG
-
-Die Personalsteuer ist auch zu entrichten, wenn kein Einkommen
-oder Vermögen vorhanden ist.
-2 Werden die Ehegatten getrennt veranlagt, sind beide personalsteuerpflichtig.
-1
-
-§ 35
-Art. 51 StG
-
-Massgeblich für die Bemessung des steuerbaren Einkommens sind
-die in der Steuerperiode (Kalenderjahr) tatsächlich erzielten Einkünfte. Hat die Steuerpflicht nur während eines Teils der Steuerperiode bestanden, sind die während dieses Teils erzielten Einkünfte
-massgeblich.
-2
-Die allgemeinen Abzüge nach Art. 35 StG sowie die Sozialabzüge
-nach Art. 37 StG werden entsprechend der Dauer der Steuerpflicht
-gewährt.
-3
-Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die
-regelmässig fliessenden Einkünfte auf 12 Monate umgerechnet; die
-Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende Einkünfte werden auch für die Satzbestimmung in
-ihrem tatsächlichen Umfang herangezogen und mit dem auf 12 Monate umgerechneten Einkommen zusammengezählt. Die Art. 39 und
-40 StG bleiben vorbehalten.
-1
-
-§ 36
-Art. 52 StG
-
-8
-
-Das Einkommen aus selbständiger Erwerbstätigkeit bemisst sich
-nach dem Ergebnis des oder der in der Steuerperiode abgeschlossenen Geschäftsjahre/s. Dies gilt auch bei Aufnahme oder Aufgabe
-der Erwerbstätigkeit oder bei neuer Festlegung des Zeitpunktes für
-den Geschäftsabschluss, wenn das daraus resultierende Geschäftsjahr mehr oder weniger als 12 Monate umfasst.
-2
-Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen Umfang für die Bemessung des für die Steuerperiode massgeblichen Einkommens herangezogen.
-3
-Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung heranzuziehen. Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr
-werden die ordentlichen Gewinne für die Satzbestimmung auf 12
-Monate umgerechnet; die Umrechnung erfolgt aufgrund der Dauer
-1
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-der Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht, können die ordentlichen Gewinne für die Satzbestimmung nur aufgrund des Geschäftsjahres auf 12 Monate umgerechnet werden.
-4 Die ordentlichen Gewinne eines Geschäftsjahres, das 12 oder
-mehr Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger Steuerpflicht nicht umgerechnet.
-5 Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und
-buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie umgerechnet.
-§ 37
-In jeder Steuerperiode (Kalenderjahr) ist ein Geschäftsabschluss
-zu erstellen. Ein Geschäftsabschluss ist ferner einzureichen, wenn
-die Steuerpflicht kraft persönlicher oder wirtschaftlicher Zugehörigkeit erlischt, in jedem Fall aber bei Aufgabe der selbständigen Erwerbstätigkeit. Wird bei Fortführung der bisherigen Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit Geschäftsvermögen in Privatvermögen, ausländische Betriebe oder Betriebsstätten überführt, genügt die Einreichung eines Zwischenabschlusses.
-2
-Beim gänzlichen oder teilweisen Wegfall der Steuerpflicht oder der
-Aufgabe der selbständigen Erwerbstätigkeit sind alle davon betroffenen bisher unversteuert gebliebenen stillen Reserven zu-sammen
-mit dem Reingewinn des betreffenden Geschäftsjahres zu versteuern.
-1
-
-3.
-
-Abschnitt: Besteuerung der juristischen Personen
-
-§ 38
-Körperschaften und Anstalten des öffentlichen Rechts fallen unter Art. 55 StG
-den Begriff "übrige juristische Personen".
-§ 39
-Art. 60 Abs. 1
-Als Zeitpunkt der Gründung einer juristischen Person gilt:
-StG
-a) das Datum des Eintrages ins Handelsregister bei Kapitalgesellschaften und Genossenschaften;
-b) das Datum der Errichtung der Stiftungsurkunde bei Stiftungen;
-c) das Datum der Errichtung der Statuten bei Vereinen und den übrigen juristischen Personen.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-9
-
-641.111
-
-V über die direkten Steuern
-§ 40 3)
-§ 41
-
-Art. 62 Abs. 1
-lit. d StG
-
-Als Einrichtung der beruflichen Vorsorge im Sinne von Art. 80 BVG
-(2. Säule) gelten solche, welche die Rechte und Pflichten aller von
-ihr Begünstigten statutarisch oder reglementarisch nach den
-Grundsätzen der Planmässigkeit und der kollektiven Solidarität festsetzen. Sondervereinbarungen mit einzelnen Arbeitnehmenden dürfen nicht getroffen werden. Sieht die Vorsorgeeinrichtung vor, dass
-ihre Organe Unterstützungsleistungen an in Not geratene Arbeitnehmende nach Ermessen erbringen können, dürfen diese Leistungen
-gegenüber der eigentlichen beruflichen Vorsorge nur von untergeordneter Bedeutung sein. Personen, die massgeblich an der Stifterfirma beteiligt sind, dürfen keine Leistungen nach Ermessen zukommen.
-§ 42 8)
-
-Art. 62 Abs. 1
-lit. f StG
-
-Ausländische juristische Personen, die lediglich einen formellen Sitz
-ohne eigentliche Tätigkeit in der Schweiz begründen, um ihre Gönner in den Genuss des Steuerabzuges nach Art. 35 Abs. 1 lit. l und
-66 Abs. 1 lit. c zu bringen, erfüllen die Voraussetzungen von Art. 62
-Abs. 1 lit. f StG nicht.
-§ 43
-
-Art. 73 StG
-
-Als Mitgliederbeiträge an Vereine gelten Beiträge der Aktiv- und Passivmitglieder, die statutarisch und für jede Mitgliederkategorie festgelegt sind.
-§ 44
-
-Art. 76 StG
-
-Juristische Personen, die Anspruch auf die Ermässigung (Beteiligungsabzug) erheben, haben nachzuweisen, dass die Voraussetzungen dafür erfüllt sind. Als Beweismittel gelten insbesondere die
-Statuten, die Bilanzen und Gewinn- und Verlustrechnungen nebst
-Unterlagen über die Beteiligung und deren Erträge.
-§ 45 24)
-§ 45a 24)
-§ 46
-
-Art. 90 StG
-
-10
-
-1
-
-Bemessungsgrundlage ist das Kapital nach Gewinnverteilung.
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-Bei über- oder unterjähriger Steuerpflicht bestimmt sich die Höhe
-der Minimalsteuer auf Liegenschaften analog der Kapitalsteuer nach
-der entsprechenden Dauer.
-
-2
-
-4.
-
-Abschnitt: Quellensteuer für natürliche und
-juristische Personen
-
-§ 47
-1 Erhalten bisher der Quellensteuer unterworfene Personen die Nie- Art. 91 StG
-derlassungsbewilligung oder gehen sie die Ehe mit einer Person ein,
-die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung
-besitzt, so werden sie ab Beginn der laufenden Periode im ordentlichen Verfahren besteuert.
-2 Für die Bemessung des steuerbaren Einkommens im ordentlichen
-Verfahren gelten die Vorschriften über die zeitliche Bemessung von
-Einkommen und Vermögen bei den natürlichen Personen (Art. 51 ff.
-StG).
-
-§ 48
-1 Kinder- und Ausbildungszulagen sind steuerbare Einkünfte und zu Art. 92 StG
-versteuern, auch wenn diese direkt an den Arbeitnehmer oder die
-Arbeitnehmerin ausbezahlt werden.
-2 … 27)
-
-§ 48a 28)
-Massgebend für die durchschnittliche Belastung durch die Steuern Art. 93 StG
-des Kantons und der Einwohner- und Kirchgemeinden sind die Steuerfüsse des Kalenderjahres, das dem Steuerjahr vorangeht.
-2
-Über die Kirchensteuerpflicht entscheidet die zuständige Kirchenbehörde.
-3 Über eine Rückerstattung der Feuerwehrpflichtersatzabgabe entscheidet auf Gesuch hin die zuständige Gemeindebehörde. Ist die
-steuerpflichtige Person nicht zur Leistung der Feuerwehrpflichtersatzabgabe verpflichtet, so erstattet ihr die Kantonale Steuerverwaltung diese auf Gesuch hin zurück. Dem Gesuch ist eine Bescheinigung über die vorgenommenen Steuerabzüge an der Quelle beizulegen.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-11
-
-641.111
-
-V über die direkten Steuern
-
-Art. 93 und 96
-ff. StG
-
-Vom Nettoeingang nach Abzug der Bezugsprovision werden die
-direkte Bundessteuer, die Personalsteuer und die Feuerwehrpflichtersatzabgabe ausgeschieden.
-2 Den verbleibenden Betrag teilen sich der Kanton und die Gemeinden einschliesslich der Kirchgemeinden im Verhältnis des Kantonssteuerfusses zum gewogenen Mittel der Gemeindesteuerfüsse.
-3 Die Kantonale Steuerverwaltung erstellt jährlich eine Abrechnung
-für Bund, Kanton und Gemeinden.
-4 Den Gemeinden werden quartalsweise Teilzahlungen zu Lasten ihres Steueranteils vergütet.
-5 Die Gemeinden einschliesslich der Kirchgemeinden leisten dem
-Kanton für die mit der Quellensteuerhebung verbundenen Arbeiten
-und Auslagen eine Entschädigung von 1,75 % des Gemeinde- bzw.
-des Kirchgemeindeanteils gemäss Abs. 2.
-
-§ 48b 28)
-1
-
-§ 49
-Art. 94 StG
-
-Es besteht ein Steuertarif mit und einer ohne Kirchensteuer.
-Änderungen des Zivilstandes (Heirat, Verwitwung, Scheidung,
-Trennung), der Kinderzahl oder der Kirchenzugehörigkeit sind erstmals in der folgenden Lohnperiode zu berücksichtigen. … 27)
-3
-Wohnortswechsel der Quellensteuerpflichtigen sind mit Beginn der
-folgenden Lohnperiode in der Abrechnung zu berücksichtigen.
-4
-Die Verordnung über den Abzug besonderer Berufskosten von sogenannten Expatriates bei der direkten Bundessteuer findet auch auf
-die Quellensteuerveranlagung entsprechend Anwendung.
-1
-2
-
-§ 49a 28)
-Art. 94a Abs. 1
-und Art. 106d
-Abs. 1 StG
-
-12
-
-Übersteigt die Quellensteuer auf Naturalleistungen oder Trinkgeldern die der steuerpflichtigen Person ausbezahlten oder gutgeschriebenen Entschädigungen, so hat der Schuldner bzw. die
-Schuldnerin der steuerbaren Leistung den Mehrbetrag bei der steuerpflichtigen Person einzufordern.
-2
-Haben der Schuldner bzw. die Schuldnerin der steuerbaren Leistung den Steuerabzug vorgenommen und den Steuerbetrag der
-Kantonalen Steuerverwaltung überwiesen, ergibt sich jedoch in der
-Folge, dass die Besteuerung ganz oder teilweise aufzuheben ist, so
-zahlt die Kantonale Steuerverwaltung den zuviel bezahlten Steuerbetrag dem Steuerpflichtigen zurück oder schreibt ihm den Steuerbetrag gut.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-§ 49b 28)
-Haben der Schuldner bzw. die Schuldnerin der steuerbaren Leis- Art. 94a Abs. 3
-Art. 106d
-tung gutgläubig die steuerbaren Leistungen nicht oder nicht richtig und
-Abs. 2 StG
-um die fällig gewordene Steuer gekürzt oder Steuernachforderungen
-unterlassen, ist die Nachzahlung der Steuer zu erlassen, wenn ihnen
-keine Möglichkeit zur Überwälzung auf die Steuerpflichtigen mehr
-offensteht.
-2 Wurde kein Steuerabzug vorgenommen, können auch die Steuerpflichtigen zur Nachzahlung verpflichtet werden.
-1
-
-§ 49c 28)
-1
-Der Schuldner bzw. die Schuldnerin der steuerbaren Leistung ha- Art. 94a Abs. 4
-Art. 106d
-ben mit der Kantonalen Steuerverwaltung auf Ende des Kalender- und
-Abs. 3 und
-quartals abzurechnen. Im Einzelfall können andere Abrechnungspe- 4 StG
-rioden gestattet werden.
-2 Die Ablieferung der Abrechnung für Quellensteuern hat innert 15
-Tagen nach Ablauf der Abrechnungsperiode zu erfolgen, die Zahlung innert zwei Monaten nach Ablauf der Abrechnungsperiode.
-3 Die Kantonale Steuerverwaltung kann Teilablieferungen oder Sicherstellungen verlangen.
-4 Werden die Steuern später als zwei Monate nach Ablauf der Abrechnungsperiode abgerechnet, so ist ein Verzugszins zu entrichten
-und der Anspruch auf die Bezugsprovision entfällt.
-
-§ 50 27)
-§ 51 27)
-§ 52
-Die Quellensteuern gemäss Art. 98 bis 102 StG werden mit der Art. 98 bis
-Auszahlung, Gutschrift oder Verrechnung der steuerbaren Leistung Art. 102 StG
-fällig und sind vom Schuldner bzw. von der Schuldnerin der steuerbaren Leistung innert 15 Tagen mit der Kantonalen Steuerverwaltung abzurechnen und innert 2 Monaten zu bezahlen.
-2 … 27)
-1
-
-§ 53 29)
-1 Der Steuerabzug gemäss Art. 98 bis 102 StG erfolgt ohne Anwen- Art. 105 StG
-dung der Steuerfüsse.
-2 Die zuständige Kirchenbehörde entscheidet über die Kirchensteuerpflicht.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-13
-
-641.111
-
-V über die direkten Steuern
-§ 54 27)
-§ 55 27)
-§ 56 27)
-§ 57 27)
-§ 58 27)
-§ 59 27)
-
-5.
-
-Abschnitt: Grundstückgewinnsteuer
-
-§ 60
-Art. 112 lit. c
-StG
-
-Entschädigungen für Minderzuteilungen und Aufgelder sind steuerbar. Sie werden nicht besteuert, wenn sie weniger als 5'000 Fr. betragen.
-§ 61 10)
-§ 62
-
-Art. 113 Abs. 3
-StG
-
-Wird die Voraussetzung der Reinvestition bzw. Ersatzbeschaffung
-nur für einen Teil des Erlöses erfüllt, so zerfällt der beim Veräusserungsgeschäft erzielte Gewinn in einen steuerpflichtigen und in einen steueraufgeschobenen Teil.
-2 Wurde ein Steueraufschub nach altem Recht gewährt, so ist er
-nachträglich beim Ersatzobjekt im Grundbuch anzumerken.
-1
-
-§ 63
-Art. 114 Abs. 1
-StG
-
-Veräussern mehrere Miteigentümer ihre Eigentumsquoten gesamthaft, ist die Gesamtheit der Miteigentümer Steuersubjekt.
-§ 64 24)
-§ 65
-
-Art. 115 StG
-
-14
-
-Das formale Rechtsgeschäft bildet die Grundlage der Gewinnermittlung. Veräussert eine steuerpflichtige Person mehrere Grund1
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-stücke an eine einzige Person oder Unternehmung, so bildet der Gesamtgewinn die Grundlage für die Steuerberechnung. Ungeachtet
-der vertraglichen Vereinbarung kann vom formalen Rechtsgeschäft
-abgewichen werden, wenn feststeht, dass aus Gründen der Steuereinsparung mehrere Verträge mit der gleichen Person abgeschlossen worden sind.
-2
-Zum Grundstückgewinn nach Art. 115 sind die in Art. 113 Abs. 3
-festgestellten aufgeschobenen Gewinne hinzuzählen.
-§ 66
-Aufwendungen Dritter, für welche die veräussernde Person nicht er- Art. 118 Abs. 4
-satz- oder rückerstattungspflichtig ist, sind nicht als Anlagekosten StG
-anrechenbar.
-
-6.
-
-Abschnitt: Verfahrensrecht
-
-§ 67
-Die Kantonale Steuerverwaltung sorgt durch Weisungen für eine Art. 122 StG
-gleichmässige Anwendung des Steuergesetzes.
-2
-Sie trifft alle notwendigen Massnahmen für einen zweckmässigen
-Arbeitsablauf.
-1
-
-§ 68
-1 Die Leitung der Gemeindesteuerverwaltung hat Gewähr zu bieten
-für die richtige Erfüllung ihrer Aufgaben. Sie ist durch die Kantonale
-Steuerverwaltung in ihren Aufgabenkreis einzuführen und laufend zu
-schulen. Bei Amtsübergaben ist ein Protokoll zu erstellen und eine
-Kopie davon der Kantonalen Steuerverwaltung zuzusenden.
-2 Für den Bezug der Steuern untersteht die Gemeindesteuerverwaltung der Aufsicht des Gemeinderates oder einer von diesem bezeichneten Stelle.
-
-§ 69
-Zu den Vorbereitungen der Steuerveranlagung durch die Gemeindesteuerverwaltung zählen insbesondere:
-a) das Erstellen und Nachführen des Steuerkatasters;
-b) der Versand der Steuerformulare an die Steuerpflichtigen nach
-Anweisungen der Kantonalen Steuerverwaltung;
-c) die Eingangskontrollen der Steuererklärungen und Prüfung auf
-ihre formelle Vollständigkeit und Richtigkeit. Unvollständige
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-15
-
-641.111
-
-V über die direkten Steuern
-oder unrichtig ausgefüllte Steuererklärungen sind zu ergänzen
-oder richtig zu stellen; fehlende Belege sind einzufordern;
-d) die Festsetzung der Steuerfaktoren im Sinne eines Antrages an
-die Kantonale Steuerverwaltung.
-§ 70
-Die Steuer- und Liegenschaftskataster der Gemeinden bilden die
-Informationsbasis für die Tätigkeit der Steuerbehörden.
-2
-Für jede Einwohnergemeinde besteht ein Steuerkataster, in den
-sämtliche steuerpflichtigen Personen mit ihren Steuerfaktoren einzutragen sind. Die Grundstücke werden in den Steuerkataster der
-Gemeinde, in deren Gemarkung sie gelegen sind, sowie in denjenigen des Wohnortes jener Personen, welche Eigentum oder Nutzniessung daran haben, eingetragen.
-1
-
-§ 71
-Der Steuerkataster umfasst:
-a) eine Stammkarte mit den notwendigen Angaben über die steuerpflichtige Person;
-b) die ausgefüllten Steuererklärungen samt Beilagen;
-c) die Kopien der vorläufigen Rechnung, Veranlagungsmitteilung
-und Schlussrechnung;
-d) den Liegenschaftenkataster;
-e) die Mitteilungen des Amtes für Grundstückschätzungen.
-§ 72 11)
-Die kantonale Steuerverwaltung liefert sämtliche für das Steuerwesen erforderlichen Drucksachen. Die Kosten tragen Kanton und Gemeinden je zur Hälfte.
-2 Die Kosten für die Anwenderprogramme gemäss § 4 Abs. 2 des
-Dekretes betreffend die Organisation des Steuerwesens vom 27.
-November 2000 tragen Kanton und Gemeinden je zur Hälfte. Der
-Anteil der Gemeinden setzt sich zusammen aus einem Sockelbeitrag von 2'000 Franken pro Gemeindesteuerverwaltung zuzüglich 22
-Franken je steuerpflichtige natürliche Person (ohne an der Quelle
-besteuerte Personen). Massgebend für die Zahl der steuerpflichtigen Personen ist der Verwaltungsbericht des Regierungsrates für
-das Vorjahr.
-3 Die Besoldung der Angehörigen der Gemeindesteuerverwaltung
-sowie die übrigen aus dem Steuerwesen entstehenden Kosten fallen
-zu Lasten der Gemeinden.
-1
-
-16
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-§ 73
-Die Entschädigung der Gemeinden für die mit der Veranlagung und
-dem Bezug der Kantonssteuern der natürlichen Personen verbundenen Arbeiten und Auslagen beträgt je 18 Fr. für die ersten hundert
-und je 9 Fr. für alle weiteren Steuerpflichtigen sowie 0,8 % der rechtzeitig abgelieferten Kantonssteuerbeträge. Der prozentuale Anteil
-beträgt mindestens 2'000 Fr.
-2 Die Entschädigung der Gemeinden an den Kanton für die mit der
-Veranlagung und dem Bezug der Gemeindesteuern der juristischen
-Personen verbundenen Arbeiten und Auslagen beträgt 1,75 % dieser Steuern. 17)
-3 Bei der Bemessung der Entschädigungen gemäss Absatz 1 fallen
-die der Quellensteuer unterliegenden Steuerpflichtigen ausser Betracht. 17)
-1
-
-§ 74 12)
-§ 75 19)
-Die Kantonale Steuerverwaltung führt eine vom Finanzdepartement Art. 127 StG
-zu genehmigende Liste jener Institutionen, denen aufgrund des öffentlichen Interesses durch die Kantonale Steuerverwaltung oder die
-Gemeindesteuerverwaltung Auskunft aus den Steuerakten erteilt
-werden kann.
-§ 75a 27)
-§ 76
-Als Steuerbehörden gelten auch die sich mit der Erbschaftsteuerver- Art. 128 StG
-anlagung befassenden Erbschaftsbehörden.
-§ 77
-Art. 129 StG
-An die Gemeindesteuerverwaltungen haben zu melden:
-a) die Einwohnerkontrollen alle Veränderungen im Einwohnerbestand, insbesondere jeden Zuzug und Wegzug sowie jede
-Adressänderung;
-b) die Zivilstandsämter jede Geburt, Heirat, Scheidung und jeden
-Todesfall;
-c) das Grundbuchamt jede Handänderung von Grundstücken und
-jede Nutzniessungsbestellung an Grundstücken;
-d) das Amt für Grundstückschätzungen sämtliche Grundstückschätzungen;
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-17
-
-641.111
-
-V über die direkten Steuern
-e) die Kanzleien der Erbschaftsbehörde sämtliche Vermögensübergänge infolge Erbganges, Vermögensabtretung und Schenkung
-unter Lebenden.
-§ 78
-An die Kantonale Steuerverwaltung meldet das Grundbuchamt:
-a) Handänderungen an Grundstücken und Nutzniessungsbestellungen an solchen;
-b) festgestellte oder vermutete Zahlungen für die Einräumung
-oder Übertragung von Kaufsrechten oder für Eintritte in Kaufverträge;
-c) Zahlungen für Haftgeld, Reuegeld, Konventionalstrafen usw. aus
-nicht zum Grundbucheintrag gelangten Verträgen;
-d) Errichtung und Ablösung privatrechtlicher Dienstbarkeiten oder
-öffentlich-rechtlicher Eigentumsbeschränkungen, soweit sie gegen Entgelt erfolgen.
-§ 79
-Die Stiftungsaufsicht meldet sämtliche Reglements- und Statutenänderungen von Einrichtungen der beruflichen Vorsorge der Kantonalen Steuerverwaltung.
-§ 80 8)
-Das Planungs- und Naturschutzamt meldet der Kantonalen Steuerverwaltung jährlich, wem und in welcher Höhe Zusatzverbilligungsbeiträge gemäss der Bundesgesetzgebung über die Wohnbauförderung ausgerichtet wurden.
-§ 80a 20)
-Die zuständigen Verwaltungsbehörden des Kantons und der Gemeinden melden der Kantonalen Steuerverwaltung jährlich, wem
-und in welcher Höhe Beiträge ausgerichtet wurden für Massnahmen,
-die der effizienten Energienutzung, der Nutzung erneuerbarer Energien und der Nutzung von Umgebungs-, Erd- und Abwärme dienen.
-1
-
-§ 80b 20)
-Die Meldepflicht gemäss §§ 78 ff. kann durch eine gleichwertige Zugriffsmöglichkeit auf eine elektronische Datenbank sichergestellt
-werden.
-
-18
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-§ 81
-Erste Unterbrechungshandlung ist die Einleitung der Veranlagung Art. 138 Abs. 3
-durch Aufforderung der steuerpflichtigen Person zur Einreichung ih- StG
-rer Steuererklärung. Weitere Unterbrechungshandlungen sind insbesondere die Zustellung der vorläufigen Steuerrechnung und die
-schriftliche Einforderung von zusätzlichen Unterlagen.
-§ 82
-Die Kantonale Steuerverwaltung setzt die Deklarationsfrist fest. Sie Art. 142 StG
-bestimmt und liefert die Steuererklärungsformulare.
-2
-Aus wichtigen Gründen kann die Frist zur Einreichung der Steuererklärung erstreckt werden.
-1
-
-§ 83
-Das Lohnausweisformular muss von der Arbeitgeberschaft voll- Art. 143 Abs. 1
-lit. a StG
-ständig ausgefüllt und rechtsgültig unterschrieben sein. 4)
-2
-Werden Lohnausweise mittels EDV erstellt, so hat die Arbeitgeberschaft eine für deren Ausfertigung verantwortliche Person zu bezeichnen.
-1
-
-§ 84
-Eine vereinfachte Deklaration können Personen einreichen, die Art. 143 Abs. 2
-Landwirtschaftsbetriebe bis zu 8 ha landwirtschaftlicher Nutzfläche StG
-bewirtschaften und deren Spezialbetriebszweig sich beschränkt auf:
-a) 60 Schweinemastplätze oder 10 Mutterschweine und 500 Legehennen oder
-b) eine Hektar Pflanzenbau.
-2 Sie erfüllen ihre Aufzeichnungspflicht, wenn sie Einnahmen und
-Ausgaben lückenlos nachführen und die entsprechenden Hilfsblätter
-gemäss besonderer Wegleitung ausfüllen und diese der Steuererklärung beilegen.
-1
-
-§ 85
-Die Einsprache ist bei der Amtsstelle einzureichen, von der die Zu- Art. 150 StG
-stellung ausgegangen ist.
-§ 86
-Wer eine Einsprache erhebt, hat Anspruch darauf, von der für die Art. 153 StG
-Veranlagung zuständigen Person persönlich angehört zu werden.
-Das Begehren ist in der Einsprache zu stellen und kurz zu begründen.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-19
-
-641.111
-
-V über die direkten Steuern
-Eine persönliche Anhörung durch die Kantonale Steuerkommission
-findet nicht statt.
-
-2
-
-§ 87 9)
-Art. 154 StG
-
-Ist die Einsprache durch die Kantonale Steuerkommission zu entscheiden, nehmen die beteiligte Gemeindesteuerverwaltung und die
-Kantonale Steuerverwaltung schriftlich zu den Einwendungen Stellung und stellen Antrag.
-§ 88 9)
-
-Art. 155 StG
-
-Der Regierungsrat setzt die Höhe der Entschädigung der verwaltungsunabhängigen Mitglieder der Kantonalen Steuerkommission
-fest. Der Spesensatz richtet sich nach der Verordnung über die Spesenvergütungen beim Kanton Schaffhausen.
-§ 89
-
-Art. 155 Abs. 2
-StG
-
-Die Beschlussfassung auf dem Zirkulationsweg ist ausnahmsweise
-zulässig.
-§ 90 3)
-§ 91
-
-Art. 166 StG
-
-Das Revisionsbegehren muss enthalten:
-a) die genaue Bezeichnung der Revisionsgründe unter Anführung
-der Beweismittel;
-b) den Nachweis, dass seit der Entdeckung des Revisionsgrundes
-nicht mehr als 90 Tage verflossen sind;
-c) einen Antrag, inwieweit der angefochtene Entscheid abzuändern
-oder aufzuheben sei.
-§ 92
-
-Art. 167 StG
-
-Es dürfen nur Faktoren abgeändert werden, die in direktem Zusammenhang mit dem Revisionsgrund stehen.
-§ 93
-
-Art. 168 StG
-
-20
-
-Unter Rechnungsfehler fallen solche, die bei der Berechnung der
-Steuerfaktoren und des Steuerbetrages unterlaufen sind. Keine
-Rechnungsfehler im Sinne des Gesetzes sind solche, die bei der
-Verarbeitung der materiellen Grundlage, z.B. der Geschäftsbücher,
-unterlaufen.
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-§ 94
-Auf Nachsteuern wird ab Verfalltag ein Verzugszins erhoben.
-
-Art. 169 StG
-
-§ 95
-Den Einzug der Nachsteuern der natürlichen Personen besorgt die Art. 171 StG
-Steuerbezugsstelle der Gemeinde, den Einzug der Nachsteuern der
-juristischen Personen die Kantonale Steuerverwaltung.
-2 Wer eine nachsteuerpflichtige Person beerbt, haftet solidarisch für
-die Bezahlung der Nachsteuern bis zur Höhe seines Erbteiles ohne
-Rücksicht darauf, ob ihn an der ungenügenden Versteuerung ein
-Verschulden trifft.
-1
-
-§ 96
-Die Kantonale Steuerverwaltung ist Steuerbezugsstelle für alle Art. 172 Abs. 2
-Steuern, welche von den Gemeindesteuerverwaltungen nicht bezo- StG
-gen werden.
-2
-Der Gemeinderat bezeichnet die Amtsstelle, die den Bezug der
-Kantons- und Gemeindesteuern der natürlichen Personen besorgt.
-3 Die Steuerbezugsstelle der Gemeindesteuerverwaltung erhebt die
-Kantonssteuern nach Massgabe der der Gemeinde zustehenden
-einfachen Gemeindesteuern. Die Personalsteuer wird von der Wohnortsgemeinde der steuerpflichtigen Person erhoben.
-1
-
-§ 97
-1 Die Steuerbezugsstellen ziehen die Kantons- und Gemeindesteuern jeweils zusammen ein und teilen die Eingänge im Verhältnis der
-beiden Steuern zueinander auf.
-2 Über die Steuereingänge wird Buch geführt. Die Kantonssteuereingänge der natürlichen Personen sind je auf Ende des darauf folgenden Kalendermonats an die Staatskasse abzuliefern. Die Gemeindesteuereingänge der juristischen Personen sind je auf Ende des
-darauf folgenden Kalendermonats an die Gemeindekassen abzuliefern.
-3 Bei nicht rechtzeitiger Ablieferung ist die Entschädigung für den
-Steuereinzug angemessen zu kürzen.
-4 Die Kantonale Steuerverwaltung beaufsichtigt den Bezug der Kantonssteuern und erlässt die allgemeinen Weisungen.
-
-§ 98
-Als Verfalltag (mittlerer Verfall) für periodische Steuern gilt der Art. 175 Abs. 2
-StG
-letzte Tag des neunten Monates der Steuerperiode.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-21
-
-641.111
-
-V über die direkten Steuern
-2 Erfolgt der Eintritt in die Steuerpflicht (infolge Zuzug aus dem Ausland oder beim Tod des Ehegatten) nach dem letzten Tag des sechsten Monates der Steuerperiode, gilt der letzte Tag der Steuerperiode
-als Verfalltag. 25)
-3 … 24)
-4
-Verlegt eine steuerpflichtige Person während der Steuerperiode ihren Wohnsitz in einen anderen Kanton, werden auf allen Zahlungen,
-die sie aufgrund einer vorläufigen Steuerrechnung für diese Steuerperiode geleistet hat, bis zu deren Rückzahlung Ausgleichszinsen zu
-ihren Gunsten berechnet. 25)
-
-§ 99
-Art. 177 Abs. 2
-StG
-
-Die drei Raten der vorläufigen ordentlichen Jahressteuer werden
-am 1. Tag des sechsten, des neunten und des zwölften Monates der
-Steuerperiode fällig. Bis sieben Monate vor Ende der Steuerperiode
-ist jeder steuerpflichtigen Person eine vorläufige Steuerrechnung zuzustellen 25).
-2
-Die übrigen Steuerforderungen werden mit der Eröffnung der vorläufigen oder endgültigen Veranlagung fällig.
-1
-
-§ 100
-Art. 178 StG
-
-1 Solange in Rechnung gestellte Beträge auf vorläufig veranlagten
-Steuern beruhen, finden auf sie die Vorschriften betreffend Ausgleichszinsen gemäss Art. 175 StG Anwendung. 13)
-2 Auf in Rechnung gestellte Beträge, welche auf einer endgültigen
-Veranlagung beruhen, wird nach unbenütztem Ablauf der Zahlungsfrist ein Verzugszins geschuldet. 13)
-3 … 30)
-4 … 30)
-
-§ 101
-Für in Rechnung gestellte Bussen und Kosten wird nach Ablauf von
-30 Tagen ein Verzugszins erhoben.
-§ 102
-Art. 179 StG
-
-22
-
-Auf den Bezug von Einzelrechnungen von unter 30 Fr. wird verzichtet.
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-§ 103
-Nach Ablauf der Zahlungsfrist werden die säumigen steuerpflichti- Art. 180 Abs. 1
-gen Personen durch die Steuerbezugsstelle gemahnt, die Steuer in- StG
-nerhalb von 20 Tagen zu entrichten.
-2 Spätestens im fünften Monat nach Ablauf des Steuerjahres wird für
-rückständige Steuern, soweit rechtskräftige Veranlagungen vorliegen, Betreibung eingeleitet. Von der Betreibung wird abgesehen,
-wenn sie nach den wirtschaftlichen Verhältnissen der steuerpflichtigen Person offensichtlich ergebnislos verlaufen würde.
-1
-
-§ 104
-1
-Begehren um Stundung sind spätestens bis zur Fälligkeit des Steu- Art. 181 StG
-erbetrages bei der Steuerbezugsstelle einzureichen.
-2 Ein bewilligter Zahlungsaufschub befreit nicht von der Pflicht, Verzugszinsen zu bezahlen.
-
-§ 105
-Art. 187 StG 14)
-… 16)
-Die Gemeindebehörde leitet ihren Antrag zusammen mit dem Erlassgesuch, den Veranlagungsakten sowie Angaben über Teilzahlungen, Zahlungsaufforderungen, Stundungsbewilligungen und Betreibungshandlungen an die Kantonale Steuerverwaltung weiter. 14)
-
-1
-2
-
-§ 105a 16)
-§ 106
-Abs. 3
-Die Steuerbehörde erlässt in eigener Kompetenz Kantonssteuern Art. 187
-15
-der natürlichen Personen bis 500 Franken pro Jahr; hiervon ausge- StG
-nommen sind Steuern aus Liquidationsgewinnen sowie Nachsteuern und Bussen. 14)
-2 Eine Kopie der Verfügung ist der Kantonalen Steuerverwaltung zuzustellen, die diese sammelt und periodisch an das Finanzdepartement weiterleitet.
-3 … 16)
-1
-
-§ 106a 22)
-1 Die Zustimmung zu einem gerichtlichen Nachlassvertrag, zu einem
-Art. 187 StG
-aussergerichtlichen Nachlassvertrag und zu einer einvernehmlichen
-privaten Schuldenbereinigung sowie der Rückkauf von Verlustscheinen erfolgen durch die Steuerbezugsstelle.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-23
-
-641.111
-
-V über die direkten Steuern
-2 Vor ihrer Zustimmung zum Nachlassvertrag oder zur privaten
-Schuldenbereinigung sowie beim Rückkauf unter dem Nominalwert
-holt die Steuerbezugsstelle der Gemeinde die Zustimmung der kantonalen Steuerverwaltung ein.
-3 Beträgt der durch den Nachlassvertrag oder die private Schuldenbereinigung nicht gedeckte Teil der Kantonssteuer nicht mehr als Fr.
-500 je eingegebene Forderung und beim Rückkauf von Verlustscheinen nicht mehr als Fr. 500 je Verlustschein, entscheidet die Steuerbezugsstelle der Gemeinde ohne Zustimmung der kantonalen Steuerverwaltung.
-
-§ 107
-Art. 189 StG
-
-1 Erfolgt die Bezahlung der Steuern nicht vor dem Wegzug, kann die
-Steuerbezugsstelle Sicherstellung verlangen.
-2
-Die Zustellung der Sicherstellungsverfügung erfolgt durch eingeschriebenen Brief an die steuerpflichtige Person sowie an die Person, welche die sicherzustellenden Vermögensstücke besitzt bzw.
-über die sicherzustellenden Ansprüche verfügungsberechtigt ist.
-3 Die Annahmeverweigerung der Sicherstellungsverfügung sowie die
-Einreichung eines Rekurses gegen diese hemmen die Rechtswirksamkeit nicht.
-
-§ 107a 26)
-Art. 189a StG
-
-24
-
-Die für die Beurkundung bzw. die Pfändung zuständigen Personen
-weisen die Erwerbenden vor jeder Beurkundung von Kauf- und
-Tauschverträgen bzw. vor jeder Liegenschaftsversteigerung auf das
-gesetzliche Pfandrecht und dessen Tragweite hin. Sie halten in der
-Urkunde bzw. im Versteigerungsprotokoll fest, dass der Hinweis erfolgt ist.
-2 Die erwerbende Person kann von der veräussernden Person für
-den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung verlangen.
-3 Hat die veräussernde Person keinen festen Wohnsitz in der
-Schweiz, so hat sie vor der Eintragung in das Grundbuch den mutmasslichen Steuerbetrag sicherzustellen.
-4 Die für die Beurkundung zuständigen Personen können die Sicherstellung des mutmasslichen Steuerbetrages auch verlangen, wenn
-der Bezug der geschuldeten Steuer als gefährdet erscheint.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-§ 107b 29)
-Personen, die der Besteuerung an der Quelle unterworfen sind, wird Art. 192a StG
-die Gutschrift im Rahmen der nachträglichen ordentlichen Veranlagung gewährt.
-
-Zweiter Teil: Gemeindesteuern
-§ 108 4)
-Die Steuerausscheidung für Selbständigerwerbende und juristische Art. 195 StG
-Personen hat die Kantonale Steuerverwaltung, für Unselbständigerwerbende in der Regel die Gemeindesteuerverwaltung der Wohngemeinde vorzunehmen.
-§ 109 4)
-Für landwirtschaftliche Betriebe wird in der Regel keine Steueraus- Art. 195 StG
-scheidung vorgenommen.
-§ 110 4)
-1 Die beteiligten Gemeinden können im Einverständnis mit der steu- Art. 195 StG
-erpflichtigen Person und unter Wahrung der öffentlichen Interessen
-Ausscheidungsvereinbarungen treffen. Die Ausscheidungsvereinbarungen sind schriftlich vorzunehmen und bedürfen der Zustimmung
-der Kantonalen Steuerverwaltung.
-2 Bei Meinungsverschiedenheiten über Steuerausscheidungen bei
-Unselbständigerwerbenden entscheidet die Kantonale Steuerverwaltung.
-3 Die Entscheidung der Kantonalen Steuerverwaltung über die Steuerausscheidung kann schriftlich und begründet innert 30 Tagen von
-der Eröffnung an gerechnet durch die Gemeindesteuerverwaltung
-beim Regierungsrat angefochten werden.
-
-§ 111 4)
-Bei Wohnortswechsel innerhalb des Kantons werden zuviel bezahlte Art. 196 StG
-Steuern an die neue Wohngemeinde weitergeleitet.
-§ 112 4)
-Der Gemeindesteuerfuss oder die Gemeindesteuerfüsse finden, mit Art. 198 StG
-Ausnahme der Steuern gemäss Art. 50 Abs. 1 und Art. 98 bis 102
-StG, für alle nach diesem Gesetz erhobenen Gemeindesteuern Anwendung.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-25
-
-641.111
-
-V über die direkten Steuern
-
-Dritter Teil: Steuerstrafrecht
-§ 113 17)
-Art. 199 StG
-
-Die Gemeindesteuerverwaltungen sind befugt, Bussen gemäss Art.
-199 bis zum Betrag von 500 Fr. auszufällen.
-
-Art. 199 bis 206
-StG 18)
-
-Die nach Art. 199 ausgefällten Bussen bei den natürlichen Personen fallen Gemeinde und Kanton je zur Hälfte zu.
-2
-Die übrigen Bussen bei den natürlichen Personen fallen Gemeinde
-und Kanton im Verhältnis der Steuerfüsse zu.
-3 Die Bussen bei den juristischen Personen fallen dem Kanton zu
-
-§ 114 17)
-1
-
-§ 115 17)
-Art. 199 bis 206
-StG 17)
-
-1
-Die Gemeinden beziehen die Bussen bei den natürlichen Personen.
-2 Der Kanton bezieht die Bussen bei den juristischen Personen.
-
-§ 116 10)
-
-Vierter Teil: Schluss- und
-Übergangsbestimmungen
-§ 117
-Art. 223 StG
-
-Ausserordentliche Einkünfte unter 3'000 Fr. werden nicht besteuert.
-§ 118
-
-Art. 224 StG
-
-Ausserordentliche Aufwendungen für Liegenschaftsunterhalt und
-Verwaltung können nur im Rahmen des Privatvermögens geltend
-gemacht werden.
-§ 119
-Diese Verordnung tritt am 1. Januar 2001 in Kraft.
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-3 Sie ersetzt die gleichnamige Verordnung vom 28. November 1982.
-1
-2
-
-26
-
-Schaffhauser Rechtsbuch 1997
-
-V über die direkten Steuern
-
-641.111
-
-Fussnoten:
-
-1) Amtsblatt 2001, S. 211.
-3) Aufgehoben durch RRB vom 16. Dezember 2003, in Kraft getreten am
-1. Januar 2004 (Amtsblatt 2003, S. 1831).
-4) Fassung gemäss RRB vom 16. Dezember 2003, in Kraft getreten am
-1. Januar 2004 (Amtsblatt 2003, S. 1831).
-5) Fassung gemäss RRB vom 13. Dezember 2005, in Kraft getreten am
-1. Januar 2006 (Amtsblatt 2005, S. 1711).
-6) Aufgehoben durch RRB vom 13. Dezember 2005, in Kraft getreten am
-1. Januar 2006 (Amtsblatt 2005, S. 1711).
-7) Aufgehoben durch RRB vom 8. Januar 2008, in Kraft getreten am
-1. Januar 2008 (Amtsblatt 2008, S. 35).
-8) Fassung gemäss RRB vom 8. Januar 2008, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2008, S. 35).
-9) Fassung gemäss RRB vom 17. Februar 2009, in Kraft getreten am
-1. Januar 2009 (Amtsblatt 2009, S. 288).
-10) Aufgehoben durch RRB vom 17. Februar 2009, in Kraft getreten am
-1. Januar 2009 (Amtsblatt 2009, S. 288).
-11) Fassung gemäss RRB vom 22. Dezember 2009, in Kraft getreten am
-1. Januar 2010 (Amtsblatt 2009, S. 1953).
-12) Aufgehoben durch RRB vom 22. Dezember 2009, in Kraft getreten am
-1. Januar 2010 (Amtsblatt 2009, S. 1953).
-13) Fassung gemäss RRB vom 3. April 2012, in Kraft getreten am 1. April
-2012 (Amtsblatt 2012, S. 501).
-14) Fassung gemäss RRB vom 2. Februar 2016, in Kraft getreten am
-1. Januar 2016 (Amtsblatt 2016, S. 211).
-15) Eingefügt durch RRB vom 2. Februar 2016, in Kraft getreten am 1. Januar 2016 (Amtsblatt 2016, S. 211).
-16) Aufgehoben durch RRB vom 2. Februar 2016, in Kraft getreten am
-1. Januar 2016 (Amtsblatt 2016, S. 211).
-17) Fassung gemäss RRB vom 27. Januar 2015, in Kraft getreten am
-1. Januar 2017 (Amtsblatt 2016, S. 137).
-18) Eingefügt durch RRB vom 27. Januar 2015, in Kraft getreten am 1. Januar 2017 (Amtsblatt 2016, S. 137).
-19) Fassung gemäss RRB vom 13. Dezember 2016, in Kraft getreten am
-1. Januar 2017 (Amtsblatt 2016, S. 2025).
-20) Eingefügt durch RRB vom 13. Dezember 2016, in Kraft getreten am
-1. Januar 2017 (Amtsblatt 2016, S. 2025).
-22) Eingefügt durch RRB vom 19. September 2017, in Kraft getreten am
-1. Januar 2018 (Amtsblatt 2017, S. 1522).
-24) Aufgehoben durch RRB vom 26. November 2019, in Kraft getreten am
-1. Januar 2020 (Amtsblatt 2019, S. 1991).
-25) Fassung gemäss RRB vom 26. November 2019, in Kraft getreten am
-1. Januar 2020 (Amtsblatt 2019, S. 1991).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-27
-
-641.111
-
-V über die direkten Steuern
-26) Eingefügt durch RRB vom 26. November 2019, in Kraft getreten am
-1. Januar 2020 (Amtsblatt 2019, S. 1991).
-27) Aufgehoben durch RRB vom 15. Dezember 2020, in Kraft getreten am
-1. Januar 2021 (Amtsblatt 2020, S. 2243).
-28) Eingefügt durch RRB vom 15. Dezember 2020, in Kraft getreten am
-1. Januar 2021 (Amtsblatt 2020, S. 2243).
-29) Fassung gemäss RRB vom 15. Dezember 2020, in Kraft getreten am
-1. Januar 2021 (Amtsblatt 2020, S. 2243).
-30) Aufgehoben durch RRB vom 7. Dezember 2021, in Kraft getreten am
-1. Januar 2022 (Amtsblatt 2021, S. 2247).
-
-28
-
-Schaffhauser Rechtsbuch 1997
+###### § 4 Art. 10 Abs. 1 StG
+
+<sup>1</sup> Eine Ehe, die weder geschieden noch gerichtlich getrennt ist, gilt grundsätzlich als ungetrennt. Tatsächlich getrennt ist die Ehe nur, wenn der gemeinsame Haushalt aufgehoben ist, zwischen den Ehegatten keinerlei Gemeinschaftlichkeit der Mittel für Wohnung und Unterhalt mehr besteht und eine allfällige Unterstützung des einen Ehegatten durch den anderen nur noch in ziffernmässig bestimmten Beträgen geleistet wird.
+
+###### § 5 Art. 10 Abs. 3 StG
+
+<sup>1</sup> Zum Erwerbseinkommen gehört ausser dem Arbeitseinkommen und Lehrlingslohn auch das an deren Stelle getretene Ersatzeinkommen des Kindes.
+
+<sup>2</sup> Minderjährige Steuerpflichtige haben auf die Abzüge gemäss Art. 35 und 37 StG Anspruch. Dem Inhaber der elterlichen Sorge stehen diese beim Minderjährigen berücksichtigten Abzüge nicht mehr zu.
+
+###### § 6 Art. 11 Abs. 1 StG
+
+<sup>1</sup> Die Erbfolge ist ungewiss, wenn die Erben nicht eindeutig festgestellt werden können oder die einzelnen Anteile (nicht die Zuweisungen) bestritten sind und dieser Zustand auf unabsehbare Dauer hinaus anhält.
+
+###### § 7 Art. 11 Abs. 2 StG
+
+<sup>1</sup> Art. 11 Abs. 2 StG findet sinngemäss Anwendung auf alle schweizerischen Personengemeinschaften ohne juristische Persönlichkeit.
+
+###### § 8 Art. 14 Abs. 1 und 1a StG \*
+
+<sup>1</sup> Die Gesamtsteuer ist der Steuerbetrag, der für die Zeit geschuldet ist, während der die Steuerfaktoren der Ehegatten zusammengerechnet werden.
+
+<sup>2</sup> Nach erfolgter Scheidung, gerichtlicher oder tatsächlicher Trennung haftet jeder Ehegatte für den auf ihn entfallenden Anteil an der Gesamtsteuer.
+
+###### § 9 \* …
+
+###### § 10 Art. 18 StG
+
+<sup>1</sup> Zum unselbständigen Erwerbseinkommen gehören auch die Leistungen im Sinne von Art. 334 und 334<sup>bis</sup> ZGB (sogenannte Lidlöhne).
+
+<sup>2</sup> Für die Bemessung des Steuersatzes ist der Lidlohn sinngemäss gleich zu behandeln wie die Kapitalabfindungen für wiederkehrende Leistungen gemäss Art. 39 StG.
+
+###### § 11 Art. 19 Abs. 2 StG
+
+<sup>1</sup> Wohn- und Ökonomiegebäude von Landwirtschaftsbetrieben mit weniger als 6 ha landwirtschaftlicher Nutzfläche (Pachtland eingerechnet) und üblicher Bewirtschaftung gehören in der Regel zum Privatvermögen.
+
+###### § 12 \* Art. 20 StG
+
+<sup>1</sup> Die Steuerbehörde teilt bei einem Aufschub die Anlagekosten den steuerpflichtigen Personen schriftlich mit.
+
+###### § 13 \* Art. 21 StG
+
+<sup>1</sup> Die Beteiligten der Personenunternehmung, die eine Umstrukturierung vornimmt, reichen der Steuerbehörde auf den Stichtag der Umstrukturierung erstellte Bilanzen zu den für die Einkommenssteuer massgeblichen Werten und zu Verkehrswerten ein.
+
+<sup>2</sup> Die von den Beteiligten der Personenunternehmung und der Steuerbehörde schriftlich als richtig anerkannten Bilanzen sind für eine Nachbesteuerung stiller Reserven verbindlich.
+
+<sup>3</sup> Steuerpflichtige, die eine Beteiligung veräussern oder deren unbeschränkte Steuerpflicht in der Schweiz endet, haben der Steuerbehörde die Veräusserung oder den Wegzug innert 30 Tagen schriftlich anzuzeigen.
+
+###### § 14 Art. 22 StG
+
+<sup>1</sup> Als Einkommen aus beweglichem Vermögen gelten alle Vermögenserträge, die den Berechtigten durch Zahlung, Überweisung, Gutschrift, Verrechnung oder auf eine andere Weise zufliessen.
+
+<sup>2</sup> Die Einkünfte sind dem Einkommen des Jahres zuzurechnen, in welchem die Steuerpflichtigen einen unbedingten rechtlichen Anspruch darauf erhalten.
+
+###### § 15 Art. 23 Abs. 2 und 3 StG \*
+
+<sup>1</sup> Eine Reduktion des Eigenmietwertes infolge Mindernutzung wird gewährt nach dem Wegzug oder Tod von Familienangehörigen, die lange Zeit im Eigenheim des Pflichtigen gewohnt haben, oder bei Gebrechlichkeit, welche die Nutzung bestimmter Wohnräume verhindert, wenn diese Räume unvermietbar sind.
+
+<sup>2</sup> Die Wegleitung zur Steuererklärung regelt die Einzelheiten und das Verfahren zur Geltendmachung des Mindernutzens.
+
+<sup>3</sup> Bei einem steuerpflichtigen Vermögen bis Fr. 500'000.00 darf der Eigenmietwert im Sinne von Art. 23 Abs. 2 StG höchstens einen Drittel der Bareinkünfte betragen. \*
+
+###### § 16 Art. 25 lit. f StG
+
+<sup>1</sup> Die Unterhaltsbeiträge, die Steuerpflichtige bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich sowie die unter ihrer elterlichen Sorge stehenden Kinder erhalten, gelten in dem Steuerjahr als zugeflossen, in welchem sie tatsächlich ausbezahlt werden.
+
+<sup>2</sup> Als Einkommen steuerbar sind auch die Leistungen aus Alimentenbevorschussung gemäss Art. 42a des Einführungsgesetzes zum ZGB, sofern sie an die Stelle von geschuldeten Alimenten treten.
+
+###### § 17 Art. 26 lit. d StG \*
+
+<sup>1</sup> Werden Prämien an Versicherungen als Gewinnungskosten anerkannt, so gelten die entsprechenden Leistungen dieser Versicherungen, soweit sie nicht reine Kosten ersetzen, als steuerbares Einkommen.
+
+###### § 18 Art. 28 StG
+
+<sup>1</sup> Vorbehältlich abweichender Regelungen in den nachstehenden Bestimmungen werden die Berufskosten nach der im Bemessungsjahr gültigen Verordnung des Bundes über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer festgesetzt. Die dort im Anhang festgesetzten Pauschalabzüge sind in der Wegleitung zur Steuererklärung abzudrucken.
+
+<sup>2</sup> Dieser Abzug ist gegebenenfalls für jeden Ehegatten zulässig. Der Lohnausweis, den ein Ehegatte im Betrieb, Geschäft oder Gewerbe des andern Ehegatten von diesem erhält, begründet keine Abzugsberechtigung im Sinne von Art. 28 StG.
+
+###### § 19 \* …
+
+###### § 20 Art. 30 StG
+
+<sup>1</sup> Für Sofortabschreibungen legt die Kantonale Steuerverwaltung die Voraussetzungen sowie die erforderlichen Ausgleichszuschläge fest.
+
+<sup>2</sup> In der Regel werden die Abschreibungen anhand des Merkblattes des Bundes für Abschreibungen auf dem Anlagevermögen geschäftlicher Betriebe anerkannt.
+
+###### § 21 Art. 33 StG
+
+<sup>1</sup> Als verrechenbarer Geschäftsverlust gilt der buchmässig ausgewiesene Verlust abzüglich die der Betriebsrechnung belasteten steuerlich nicht zulässigen Aufwendungen. Er kann vom übrigen Einkommen abgezogen werden.
+
+###### § 22 \* Art. 34 Abs. 2 StG
+
+<sup>1</sup> Unter Vorbehalt von Abs. 2 kann die steuerpflichtige Person für jede Liegenschaft anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen; dieser beträgt:
+
+- a) 15% des Bruttomietertrages bzw. ‑mietwertes bei einem Alter des Gebäudes bis zu 10 Jahren am Ende der Steuerperiode
+- b) 25% des Bruttomietertrages bzw. ‑mietwertes bei einem Alter des Gebäudes von über 10 Jahren am Ende der Steuerperiode
+
+<sup>2</sup> Bei Liegenschaften, welche geschäftlich genutzt werden oder deren Bruttomietertrag Fr. 90'000.00 übersteigt, können nur die tatsächlichen Kosten abgezogen werden.
+
+###### § 23 Art. 35 Abs. 1 lit. a StG
+
+<sup>1</sup> Nicht abzugsfähig sind insbesondere:
+
+- a) Zinsen mit Anlagekostencharakter wie Baukreditzinsen
+- b) die in Leasingraten enthaltene Zinsquote
+
+<sup>2</sup> Für die Wertschriftenverwaltung können pauschal 2.5‰ vom Steuerwert der durch Dritte verwalteten Wertschriften, maximal Fr. 3'000.00 in Abzug gebracht werden. Für höhere Abzüge sind die tatsächlich bezahlten Kosten nachzuweisen.
+
+###### § 24 \* …
+
+###### § 25 Art. 35 Abs. 1 lit. e StG
+
+<sup>1</sup> Beiträge an anerkannte Formen der gebundenen Selbstvorsorge müssen die Voraussetzungen erfüllen, wie sie in der Verordnung des Bundesrates über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen vom 13. November 1985 (BVV 3) umschrieben sind. Die gebundene Selbstvorsorge im Sinne von Art. 82 BVG kann den Berechtigten nur anwartschaftliche Ansprüche vermitteln, über die sie vor Eintritt des Vorsorgefalles grundsätzlich nicht verfügen können. Das Vertragsmodell muss von der Eidgenössischen Steuerverwaltung genehmigt worden sein und von der Vorsorgeeinrichtung oder Bankstiftung als «gebundene Vorsorgepolice» bzw. «gebundene Vorsorgevereinbarung» bezeichnet werden.
+
+<sup>2</sup> Diese Beiträge für die 3. Säule dürfen nicht übersteigen:
+
+- a) jährlich 8% des oberen Grenzbetrages nach Art. 8 Abs. 1 BVG, wenn der Pflichtige bereits einer Vorsorgeeinrichtung nach Art. 80 BVG (2. Säule) angehört
+- b) jährlich 20% des Erwerbseinkommens, höchstens aber 40% des oberen Grenzbetrages nach Art. 8 Abs. 1 BVG, wenn der Pflichtige keiner Vorsorgeeinrichtung nach Art. 80 BVG (2. Säule) angehört
+
+<sup>3</sup> Sind beide Ehegatten erwerbstätig und leisten sie Beiträge an eine anerkannte Vorsorgeform, so können beide diese Abzüge für sich geltend machen.
+
+###### § 26 Art. 35 Abs. 1 lit. g StG
+
+<sup>1</sup> Übernimmt der Arbeitgeber die vollumfängliche Beitragsleistung für die Vorsorge des Arbeitnehmers, so kann dieser seine übrigen Versicherungsbeiträge nur gemäss Art. 35 Abs. 1 lit. g ohne Erhöhung geltend machen.
+
+###### § 27 \* …
+
+###### § 28 \* Art. 35 Abs. 1 lit. l StG
+
+<sup>1</sup> Nicht als Zuwendungen gelten Mitgliederbeiträge und mitgliederbeitragsähnliche Leistungen.
+
+###### § 28a \* Art. 35 Abs. 1 lit. p StG
+
+<sup>1</sup> Ohne Nachweis der tatsächlichen Kosten können Steuerpflichtige, die in der gleichen Steuerperiode Einkünfte aus unselbständiger Erwerbstätigkeit erzielen, einen Pauschalabzug von Fr. 500.00 geltend machen.
+
+###### § 29 Art. 37 Abs. 1 lit. c StG
+
+<sup>1</sup> Als Personen im Sinne von Art. 37 Abs. 1 lit. c StG gelten solche, welche altershalber oder zufolge körperlicher oder geistiger Gebrechen nicht oder nicht voll arbeitsfähig sind und die nicht über ausreichendes Einkommen und Vermögen verfügen, um selbst für ihren Lebensunterhalt aufkommen zu können.
+
+###### § 30 Art. 40 StG
+
+<sup>1</sup> Sämtliche unter Art. 40 fallende Kapitalleistungen, die den Steuerpflichtigen in derselben Steuerperiode zufliessen, sind zu addieren. Aufgrund der Familienbesteuerung werden auch die Kapitalleistungen beider Ehegatten zusammengezählt.
+
+<sup>2</sup> Als einmalige Kapitalzahlung bei Tod oder bleibender körperlicher Nachteile gelten auch der sogenannte Besoldungsnachgenuss sowie der Rentennachgenuss.
+
+<sup>3</sup> In den Fällen, in denen der Besoldungs- bzw. Rentennachgenuss eine Dauerrente miteinschliesst, ist nur der überschiessende Teil als einmalige Zahlung im Sinne von Art. 40 Abs. 1 StG anzusehen.
+
+###### § 31 Art. 44 Abs. 1 lit. c StG
+
+<sup>1</sup> Für an Schweizer Börsen gehandelte Titel ist die Kursliste der eidg. Steuerverwaltung massgebend.
+
+<sup>2</sup> Nur an ausländischen Börsen gehandelte Titel werden zum letzten Tageskurs der Steuerperiode bewertet unter Berücksichtigung der Umrechnungskurse, wie sie in der in Abs. 1 erwähnten Liste festgelegt sind.
+
+<sup>3</sup> Die Bewertung der nicht kotierten Wertpapiere erfolgt auf Grund der Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für die Vermögenssteuer; sie wird durch die kantonale Steuerverwaltung vorgenommen. \*
+
+###### § 32–33 \* …
+
+###### § 34 Art. 50 StG
+
+<sup>1</sup> Die Personalsteuer ist auch zu entrichten, wenn kein Einkommen oder Vermögen vorhanden ist.
+
+<sup>2</sup> Werden die Ehegatten getrennt veranlagt, sind beide personalsteuerpflichtig.
+
+###### § 35 Art. 51 StG
+
+<sup>1</sup> Massgeblich für die Bemessung des steuerbaren Einkommens sind die in der Steuerperiode (Kalenderjahr) tatsächlich erzielten Einkünfte. Hat die Steuerpflicht nur während eines Teils der Steuerperiode bestanden, sind die während dieses Teils erzielten Einkünfte massgeblich.
+
+<sup>2</sup> Die allgemeinen Abzüge nach Art. 35 StG sowie die Sozialabzüge nach Art. 37 StG werden entsprechend der Dauer der Steuerpflicht gewährt.
+
+<sup>3</sup> Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf 12 Monate umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende Einkünfte werden auch für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und mit dem auf 12 Monate umgerechneten Einkommen zusammengezählt. Die Art. 39 und 40 StG bleiben vorbehalten.
+
+###### § 36 Art. 52 StG
+
+<sup>1</sup> Das Einkommen aus selbständiger Erwerbstätigkeit bemisst sich nach dem Ergebnis des oder der in der Steuerperiode abgeschlossenen Geschäftsjahre/s. Dies gilt auch bei Aufnahme oder Aufgabe der Erwerbstätigkeit oder bei neuer Festlegung des Zeitpunktes für den Geschäftsabschluss, wenn das daraus resultierende Geschäftsjahr mehr oder weniger als 12 Monate umfasst.
+
+<sup>2</sup> Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen Umfang für die Bemessung des für die Steuerperiode massgeblichen Einkommens herangezogen.
+
+<sup>3</sup> Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung heranzuziehen. Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die Satzbestimmung auf 12 Monate umgerechnet; die Umrechnung erfolgt aufgrund der Dauer der Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht, können die ordentlichen Gewinne für die Satzbestimmung nur aufgrund des Geschäftsjahres auf 12 Monate umgerechnet werden.
+
+<sup>4</sup> Die ordentlichen Gewinne eines Geschäftsjahres, das 12 oder mehr Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger Steuerpflicht nicht umgerechnet.
+
+<sup>5</sup> Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie umgerechnet.
+
+###### § 37
+
+<sup>1</sup> In jeder Steuerperiode (Kalenderjahr) ist ein Geschäftsabschluss zu erstellen. Ein Geschäftsabschluss ist ferner einzureichen, wenn die Steuerpflicht kraft persönlicher oder wirtschaftlicher Zugehörigkeit erlischt, in jedem Fall aber bei Aufgabe der selbständigen Erwerbstätigkeit. Wird bei Fortführung der bisherigen Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit Geschäftsvermögen in Privatvermögen, ausländische Betriebe oder Betriebsstätten überführt, genügt die Einreichung eines Zwischenabschlusses.
+
+<sup>2</sup> Beim gänzlichen oder teilweisen Wegfall der Steuerpflicht oder der Aufgabe der selbständigen Erwerbstätigkeit sind alle davon betroffenen bisher unversteuert gebliebenen stillen Reserven zusammen mit dem Reingewinn des betreffenden Geschäftsjahres zu versteuern.
+
+## 1.3 Besteuerung der juristischen Personen
+
+###### § 38 Art. 55 StG
+
+<sup>1</sup> Körperschaften und Anstalten des öffentlichen Rechts fallen unter den Begriff «übrige juristische Personen».
+
+###### § 39 Art. 60 Abs. 1 StG
+
+<sup>1</sup> Als Zeitpunkt der Gründung einer juristischen Person gilt:
+
+- a) das Datum des Eintrages ins Handelsregister bei Kapitalgesellschaften und Genossenschaften
+- b) das Datum der Errichtung der Stiftungsurkunde bei Stiftungen
+- c) das Datum der Errichtung der Statuten bei Vereinen und den übrigen juristischen Personen
+
+###### § 40 \* …
+
+###### § 41 Art. 62 Abs. 1 lit. d StG
+
+<sup>1</sup> Als Einrichtung der beruflichen Vorsorge im Sinne von Art. 80 BVG (2. Säule) gelten solche, welche die Rechte und Pflichten aller von ihr Begünstigten statutarisch oder reglementarisch nach den Grundsätzen der Planmässigkeit und der kollektiven Solidarität festsetzen. Sondervereinbarungen mit einzelnen Arbeitnehmenden dürfen nicht getroffen werden. Sieht die Vorsorgeeinrichtung vor, dass ihre Organe Unterstützungsleistungen an in Not geratene Arbeitnehmende nach Ermessen erbringen können, dürfen diese Leistungen gegenüber der eigentlichen beruflichen Vorsorge nur von untergeordneter Bedeutung sein. Personen, die massgeblich an der Stifterfirma beteiligt sind, dürfen keine Leistungen nach Ermessen zukommen.
+
+###### § 42 \* Art. 62 Abs. 1 lit. f StG
+
+<sup>1</sup> Ausländische juristische Personen, die lediglich einen formellen Sitz ohne eigentliche Tätigkeit in der Schweiz begründen, um ihre Gönner in den Genuss des Steuerabzuges nach Art. 35 Abs. 1 lit. l und 66 Abs. 1 lit. c zu bringen, erfüllen die Voraussetzungen von Art. 62 Abs. 1 lit. f StG nicht.
+
+###### § 43 Art. 73 StG
+
+<sup>1</sup> Als Mitgliederbeiträge an Vereine gelten Beiträge der Aktiv- und Passivmitglieder, die statutarisch und für jede Mitgliederkategorie festgelegt sind.
+
+###### § 44 Art. 76 StG
+
+<sup>1</sup> Juristische Personen, die Anspruch auf die Ermässigung (Beteiligungsabzug) erheben, haben nachzuweisen, dass die Voraussetzungen dafür erfüllt sind. Als Beweismittel gelten insbesondere die Statuten, die Bilanzen und Gewinn- und Verlustrechnungen nebst Unterlagen über die Beteiligung und deren Erträge.
+
+###### § 45–45a \* …
+
+###### § 46 Art. 90 StG
+
+<sup>1</sup> Bemessungsgrundlage ist das Kapital nach Gewinnverteilung.
+
+<sup>2</sup> Bei über- oder unterjähriger Steuerpflicht bestimmt sich die Höhe der Minimalsteuer auf Liegenschaften analog der Kapitalsteuer nach der entsprechenden Dauer.
+
+## 1.4 Quellensteuer für natürliche und juristische Personen
+
+###### § 47 Art. 91 StG
+
+<sup>1</sup> Erhalten bisher der Quellensteuer unterworfene Personen die Niederlassungsbewilligung oder gehen sie die Ehe mit einer Person ein, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, so werden sie ab Beginn der laufenden Periode im ordentlichen Verfahren besteuert.
+
+<sup>2</sup> Für die Bemessung des steuerbaren Einkommens im ordentlichen Verfahren gelten die Vorschriften über die zeitliche Bemessung von Einkommen und Vermögen bei den natürlichen Personen (Art. 51 ff. StG).
+
+###### § 48 Art. 92 StG
+
+<sup>1</sup> Kinder- und Ausbildungszulagen sind steuerbare Einkünfte und zu versteuern, auch wenn diese direkt an den Arbeitnehmer oder die Arbeitnehmerin ausbezahlt werden.
+
+<sup>2</sup> … \*
+
+###### § 48a \* Art. 93 StG
+
+<sup>1</sup> Massgebend für die durchschnittliche Belastung durch die Steuern des Kantons und der Einwohner- und Kirchgemeinden sind die Steuerfüsse des Kalenderjahres, das dem Steuerjahr vorangeht.
+
+<sup>2</sup> Über die Kirchensteuerpflicht entscheidet die zuständige Kirchenbehörde.
+
+<sup>3</sup> Über eine Rückerstattung der Feuerwehrpflichtersatzabgabe entscheidet auf Gesuch hin die zuständige Gemeindebehörde. Ist die steuerpflichtige Person nicht zur Leistung der Feuerwehrpflichtersatzabgabe verpflichtet, so erstattet ihr die Kantonale Steuerverwaltung diese auf Gesuch hin zurück. Dem Gesuch ist eine Bescheinigung über die vorgenommenen Steuerabzüge an der Quelle beizulegen.
+
+###### § 48b \* Art. 93 und 96 ff. StG
+
+<sup>1</sup> Vom Nettoeingang nach Abzug der Bezugsprovision werden die direkte Bundessteuer, die Personalsteuer und die Feuerwehrpflichtersatzabgabe ausgeschieden.
+
+<sup>2</sup> Den verbleibenden Betrag teilen sich der Kanton und die Gemeinden einschliesslich der Kirchgemeinden im Verhältnis des Kantonssteuerfusses zum gewogenen Mittel der Gemeindesteuerfüsse.
+
+<sup>3</sup> Die Kantonale Steuerverwaltung erstellt jährlich eine Abrechnung für Bund, Kanton und Gemeinden.
+
+<sup>4</sup> Den Gemeinden werden quartalsweise Teilzahlungen zu Lasten ihres Steueranteils vergütet.
+
+<sup>5</sup> … \*
+
+###### § 49 Art. 94 StG
+
+<sup>1</sup> Es besteht ein Steuertarif mit und einer ohne Kirchensteuer.
+
+<sup>2</sup> Änderungen des Zivilstandes (Heirat, Verwitwung, Scheidung, Trennung), der Kinderzahl oder der Kirchenzugehörigkeit sind erstmals in der folgenden Lohnperiode zu berücksichtigen. \*
+
+<sup>3</sup> Wohnortswechsel der Quellensteuerpflichtigen sind mit Beginn der folgenden Lohnperiode in der Abrechnung zu berücksichtigen.
+
+<sup>4</sup> Die Verordnung über den Abzug besonderer Berufskosten von sogenannten Expatriates bei der direkten Bundessteuer findet auch auf die Quellensteuerveranlagung entsprechend Anwendung.
+
+###### § 49a \* Art. 94a Abs. 1 und Art. 106d Abs. 1 StG
+
+<sup>1</sup> Übersteigt die Quellensteuer auf Naturalleistungen oder Trinkgeldern die der steuerpflichtigen Person ausbezahlten oder gutgeschriebenen Entschädigungen, so hat der Schuldner bzw. die Schuldnerin der steuerbaren Leistung den Mehrbetrag bei der steuerpflichtigen Person einzufordern.
+
+<sup>2</sup> Haben der Schuldner bzw. die Schuldnerin der steuerbaren Leistung den Steuerabzug vorgenommen und den Steuerbetrag der Kantonalen Steuerverwaltung überwiesen, ergibt sich jedoch in der Folge, dass die Besteuerung ganz oder teilweise aufzuheben ist, so zahlt die Kantonale Steuerverwaltung den zuviel bezahlten Steuerbetrag dem Steuerpflichtigen zurück oder schreibt ihm den Steuerbetrag gut.
+
+###### § 49b \* Art. 94a Abs. 3 und Art. 106d Abs. 2 StG
+
+<sup>1</sup> Haben der Schuldner bzw. die Schuldnerin der steuerbaren Leistung gutgläubig die steuerbaren Leistungen nicht oder nicht richtig um die fällig gewordene Steuer gekürzt oder Steuernachforderungen unterlassen, ist die Nachzahlung der Steuer zu erlassen, wenn ihnen keine Möglichkeit zur Überwälzung auf die Steuerpflichtigen mehr offensteht.
+
+<sup>2</sup> Wurde kein Steuerabzug vorgenommen, können auch die Steuerpflichtigen zur Nachzahlung verpflichtet werden.
+
+###### § 49c \* Art. 94a Abs. 4 und Art. 106d Abs. 3 und 4 StG
+
+<sup>1</sup> Der Schuldner bzw. die Schuldnerin der steuerbaren Leistung haben mit der Kantonalen Steuerverwaltung auf Ende des Kalenderquartals abzurechnen. Im Einzelfall können andere Abrechnungsperioden gestattet werden.
+
+<sup>2</sup> Die Ablieferung der Abrechnung für Quellensteuern hat innert 15 Tagen nach Ablauf der Abrechnungsperiode zu erfolgen, die Zahlung innert zwei Monaten nach Ablauf der Abrechnungsperiode.
+
+<sup>3</sup> Die Kantonale Steuerverwaltung kann Teilablieferungen oder Sicherstellungen verlangen.
+
+<sup>4</sup> Werden die Steuern später als zwei Monate nach Ablauf der Abrechnungsperiode abgerechnet, so ist ein Verzugszins zu entrichten und der Anspruch auf die Bezugsprovision entfällt.
+
+###### § 50–51 \* …
+
+###### § 52 Art. 98 bis Art. 102 StG
+
+<sup>1</sup> Die Quellensteuern gemäss Art. 98 bis 102 StG werden mit der Auszahlung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig und sind vom Schuldner bzw. von der Schuldnerin der steuerbaren Leistung innert 15 Tagen mit der Kantonalen Steuerverwaltung abzurechnen und innert 2 Monaten zu bezahlen.
+
+<sup>2</sup> … \*
+
+###### § 53 \* Art. 105 StG
+
+<sup>1</sup> Der Steuerabzug gemäss Art. 98 bis 102 StG erfolgt ohne Anwendung der Steuerfüsse.
+
+<sup>2</sup> Die zuständige Kirchenbehörde entscheidet über die Kirchensteuerpflicht.
+
+###### § 54–59 \* …
+
+## 1.5 Grundstückgewinnsteuer
+
+###### § 60 Art. 112 lit. c StG
+
+<sup>1</sup> Entschädigungen für Minderzuteilungen und Aufgelder sind steuerbar. Sie werden nicht besteuert, wenn sie weniger als Fr. 5'000.00 betragen.
+
+###### § 61 \* …
+
+###### § 62 Art. 113 Abs. 3 StG
+
+<sup>1</sup> Wird die Voraussetzung der Reinvestition bzw. Ersatzbeschaffung nur für einen Teil des Erlöses erfüllt, so zerfällt der beim Veräusserungsgeschäft erzielte Gewinn in einen steuerpflichtigen und in einen steueraufgeschobenen Teil.
+
+<sup>2</sup> Wurde ein Steueraufschub nach altem Recht gewährt, so ist er nachträglich beim Ersatzobjekt im Grundbuch anzumerken.
+
+###### § 63 Art. 114 Abs. 1 StG
+
+<sup>1</sup> Veräussern mehrere Miteigentümer ihre Eigentumsquoten gesamthaft, ist die Gesamtheit der Miteigentümer Steuersubjekt.
+
+###### § 64 \* …
+
+###### § 65 Art. 115 StG
+
+<sup>1</sup> Das formale Rechtsgeschäft bildet die Grundlage der Gewinnermittlung. Veräussert eine steuerpflichtige Person mehrere Grundstücke an eine einzige Person oder Unternehmung, so bildet der Gesamtgewinn die Grundlage für die Steuerberechnung. Ungeachtet der vertraglichen Vereinbarung kann vom formalen Rechtsgeschäft abgewichen werden, wenn feststeht, dass aus Gründen der Steuereinsparung mehrere Verträge mit der gleichen Person abgeschlossen worden sind.
+
+<sup>2</sup> Zum Grundstückgewinn nach Art. 115 sind die in Art. 113 Abs. 3 festgestellten aufgeschobenen Gewinne hinzuzählen.
+
+###### § 66 Art. 118 Abs. 4 StG
+
+<sup>1</sup> Aufwendungen Dritter, für welche die veräussernde Person nicht ersatz- oder rückerstattungspflichtig ist, sind nicht als Anlagekosten anrechenbar.
+
+## 1.6 Verfahrensrecht
+
+###### § 67 Art. 122 StG
+
+<sup>1</sup> Die Kantonale Steuerverwaltung sorgt durch Weisungen für eine gleichmässige Anwendung des Steuergesetzes.
+
+<sup>2</sup> Sie trifft alle notwendigen Massnahmen für einen zweckmässigen Arbeitsablauf.
+
+###### § 68
+
+<sup>1</sup> Die Leitung der Gemeindesteuerverwaltung hat Gewähr zu bieten für die richtige Erfüllung ihrer Aufgaben. Sie ist durch die Kantonale Steuerverwaltung in ihren Aufgabenkreis einzuführen und laufend zu schulen. Bei Amtsübergaben ist ein Protokoll zu erstellen und eine Kopie davon der Kantonalen Steuerverwaltung zuzusenden.
+
+<sup>2</sup> Für den Bezug der Steuern untersteht die Gemeindesteuerverwaltung der Aufsicht des Gemeinderates oder einer von diesem bezeichneten Stelle.
+
+###### § 69
+
+<sup>1</sup> Zu den Vorbereitungen der Steuerveranlagung durch die Gemeindesteuerverwaltung zählen insbesondere:
+
+- a) das Erstellen und Nachführen des Steuerkatasters
+- b) der Versand der Steuerformulare an die Steuerpflichtigen nach Anweisungen der Kantonalen Steuerverwaltung
+- c) die Eingangskontrollen der Steuererklärungen und Prüfung auf ihre formelle Vollständigkeit und Richtigkeit. Unvollständige oder unrichtig ausgefüllte Steuererklärungen sind zu ergänzen oder richtig zu stellen; fehlende Belege sind einzufordern
+- d) die Festsetzung der Steuerfaktoren im Sinne eines Antrages an die Kantonale Steuerverwaltung
+
+###### § 70
+
+<sup>1</sup> Die Steuer- und Liegenschaftskataster der Gemeinden bilden die Informationsbasis für die Tätigkeit der Steuerbehörden.
+
+<sup>2</sup> Für jede Einwohnergemeinde besteht ein Steuerkataster, in den sämtliche steuerpflichtigen Personen mit ihren Steuerfaktoren einzutragen sind. Die Grundstücke werden in den Steuerkataster der Gemeinde, in deren Gemarkung sie gelegen sind, sowie in denjenigen des Wohnortes jener Personen, welche Eigentum oder Nutzniessung daran haben, eingetragen.
+
+###### § 71
+
+<sup>1</sup> Der Steuerkataster umfasst:
+
+- a) eine Stammkarte mit den notwendigen Angaben über die steuerpflichtige Person
+- b) die ausgefüllten Steuererklärungen samt Beilagen
+- c) die Kopien der vorläufigen Rechnung, Veranlagungsmitteilung und Schlussrechnung
+- d) den Liegenschaftenkataster
+- e) die Mitteilungen des Amtes für Grundstückschätzungen
+
+###### § 72 \*
+
+<sup>1</sup> Die kantonale Steuerverwaltung liefert sämtliche für das Steuerwesen erforderlichen Drucksachen. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Besoldung der Angehörigen der Gemeindesteuerverwaltung sowie die übrigen aus dem Steuerwesen entstehenden Kosten fallen zu Lasten der Gemeinden.
+
+###### § 73–74 \* …
+
+###### § 75 \* Art. 127 StG
+
+<sup>1</sup> Die Kantonale Steuerverwaltung führt eine vom Finanzdepartement zu genehmigende Liste jener Institutionen, denen aufgrund des öffentlichen Interesses durch die Kantonale Steuerverwaltung oder die Gemeindesteuerverwaltung Auskunft aus den Steuerakten erteilt werden kann.
+
+###### § 75a \* …
+
+###### § 76 Art. 128 StG
+
+<sup>1</sup> Als Steuerbehörden gelten auch die sich mit der Erbschaftsteuerveranlagung befassenden Erbschaftsbehörden.
+
+###### § 77 Art. 129 StG
+
+<sup>1</sup> An die Gemeindesteuerverwaltungen haben zu melden:
+
+- a) die Einwohnerkontrollen alle Veränderungen im Einwohnerbestand, insbesondere jeden Zuzug und Wegzug sowie jede Adressänderung
+- b) die Zivilstandsämter jede Geburt, Heirat, Scheidung und jeden Todesfall
+- c) das Grundbuchamt jede Handänderung von Grundstücken und jede Nutzniessungsbestellung an Grundstücken
+- d) das Amt für Grundstückschätzungen sämtliche Grundstückschätzungen
+- e) die Kanzleien der Erbschaftsbehörde sämtliche Vermögensübergänge infolge Erbganges, Vermögensabtretung und Schenkung unter Lebenden
+
+###### § 78
+
+<sup>1</sup> An die Kantonale Steuerverwaltung meldet das Grundbuchamt:
+
+- a) Handänderungen an Grundstücken und Nutzniessungsbestellungen an solchen
+- b) festgestellte oder vermutete Zahlungen für die Einräumung oder Übertragung von Kaufsrechten oder für Eintritte in Kaufverträge
+- c) Zahlungen für Haftgeld, Reuegeld, Konventionalstrafen usw. aus nicht zum Grundbucheintrag gelangten Verträgen
+- d) Errichtung und Ablösung privatrechtlicher Dienstbarkeiten oder öffentlich-rechtlicher Eigentumsbeschränkungen, soweit sie gegen Entgelt erfolgen
+
+###### § 79
+
+<sup>1</sup> Die Stiftungsaufsicht meldet sämtliche Reglements- und Statutenänderungen von Einrichtungen der beruflichen Vorsorge der Kantonalen Steuerverwaltung.
+
+###### § 80 \*
+
+<sup>1</sup> Das Planungs- und Naturschutzamt meldet der Kantonalen Steuerverwaltung jährlich, wem und in welcher Höhe Zusatzverbilligungsbeiträge gemäss der Bundesgesetzgebung über die Wohnbauförderung ausgerichtet wurden.
+
+###### § 80a \*
+
+<sup>1</sup> Die zuständigen Verwaltungsbehörden des Kantons und der Gemeinden melden der Kantonalen Steuerverwaltung jährlich, wem und in welcher Höhe Beiträge ausgerichtet wurden für Massnahmen, die der effizienten Energienutzung, der Nutzung erneuerbarer Energien und der Nutzung von Umgebungs-, Erd- und Abwärme dienen.
+
+###### § 80b \*
+
+<sup>1</sup> Die Meldepflicht gemäss §§ 78 ff. kann durch eine gleichwertige Zugriffsmöglichkeit auf eine elektronische Datenbank sichergestellt werden.
+
+###### § 81 Art. 138 Abs. 3 StG
+
+<sup>1</sup> Erste Unterbrechungshandlung ist die Einleitung der Veranlagung durch Aufforderung der steuerpflichtigen Person zur Einreichung ihrer Steuererklärung. Weitere Unterbrechungshandlungen sind insbesondere die Zustellung der vorläufigen Steuerrechnung und die schriftliche Einforderung von zusätzlichen Unterlagen.
+
+###### § 81a \* Art. 139a StG
+
+<sup>1</sup> Die kantonale Steuerverwaltung bestimmt, welche Eingaben der steuerpflichtigen Personen an die Steuerbehörden in elektronischer Form erfolgen und welche Dokumente von den Steuerbehörden den steuerpflichtigen Personen in elektronischer Form zugestellt werden können; sie legt zudem den Kreis der steuerpflichtigen Personen fest, die an den elektronischen Verfahren teilnehmen können.
+
+<sup>2</sup> Die Steuerbehörden können ausnahmsweise auch steuerpflichtigen Personen, die sich mit der elektronischen Zustellung einverstanden erklärt haben, Dokumente in Papierform zustellen.
+
+<sup>3</sup> Die kantonale Steuerverwaltung stellt die Integrität der übermittelten Daten gemäss dem Stand der Technik in angemessener Weise sicher.
+
+###### § 81b \* Art. 139a Abs. 1 und 2 StG
+
+<sup>1</sup> Die kantonale Steuerverwaltung stellt den steuerpflichtigen Personen die für die elektronische Einreichung der Steuererklärung erforderliche Deklarationssoftware zur Verfügung.
+
+<sup>2</sup> Die steuerpflichtigen Personen erhalten zu ihrer Authentifizierung bei der elektronischen Einreichung der Steuererklärung mit dem Steuererklärungsformular einen persönlichen Übermittlungscode; gemeinsam steuerpflichtige Personen erhalten einen gemeinsamen Übermittlungscode.
+
+<sup>3</sup> Die steuerpflichtige Person kann Drittpersonen durch Übergabe des Übermittlungscodes ermächtigen, für sie die Steuererklärung elektronisch einzureichen.
+
+<sup>4</sup> Die kantonale Steuerverwaltung stellt für elektronische Gesuche um Verlängerung der Einreichungsfrist für die Steuererklärung ein Webportal zur Verfügung, auf dem sich die steuerpflichtigen Personen durch Angabe ihrer PID und bei natürlichen Personen zudem ihres Geburtsdatums ausweisen.
+
+<sup>5</sup> Die kantonale Steuerverwaltung stellt ein elektronisches Steuerkonto auf einem Webportal zur Verfügung, auf dem sich die steuerpflichtigen Personen durch elektronischen Identitätsnachweis (eID+) oder mit Benutzernamen und Kennwort ausweisen.
+
+###### § 81c \* Art. 139a Abs. 3 StG
+
+<sup>1</sup> Die elektronische Eröffnung der Schlussrechnung erfolgt durch Übermittlung von der Steuerbehörde in das elektronische Postfach der steuerpflichtigen Person bei dem von ihr bezeichneten Finanzdienstleister.
+
+###### § 82 Art. 142 StG
+
+<sup>1</sup> Die Kantonale Steuerverwaltung setzt die Deklarationsfrist fest. Sie bestimmt und liefert die Steuererklärungsformulare.
+
+<sup>2</sup> Aus wichtigen Gründen kann die Frist zur Einreichung der Steuererklärung erstreckt werden.
+
+###### § 83 Art. 143 Abs. 1 lit. a StG
+
+<sup>1</sup> Das Lohnausweisformular muss von der Arbeitgeberschaft vollständig ausgefüllt und rechtsgültig unterschrieben sein. \*
+
+<sup>2</sup> Werden Lohnausweise mittels EDV erstellt, so hat die Arbeitgeberschaft eine für deren Ausfertigung verantwortliche Person zu bezeichnen.
+
+###### § 84 Art. 143 Abs. 2 StG
+
+<sup>1</sup> Eine vereinfachte Deklaration können Personen einreichen, die Landwirtschaftsbetriebe bis zu 8 ha landwirtschaftlicher Nutzfläche bewirtschaften und deren Spezialbetriebszweig sich beschränkt auf:
+
+- a) 60 Schweinemastplätze oder 10 Mutterschweine und 500 Legehennen oder
+- b) einen Hektar Pflanzenbau
+
+<sup>2</sup> Sie erfüllen ihre Aufzeichnungspflicht, wenn sie Einnahmen und Ausgaben lückenlos nachführen und die entsprechenden Hilfsblätter gemäss besonderer Wegleitung ausfüllen und diese der Steuererklärung beilegen.
+
+###### § 85 Art. 150 StG
+
+<sup>1</sup> Die Einsprache ist bei der Amtsstelle einzureichen, von der die Zustellung ausgegangen ist.
+
+###### § 86 Art. 153 StG
+
+<sup>1</sup> Wer eine Einsprache erhebt, hat Anspruch darauf, von der für die Veranlagung zuständigen Person persönlich angehört zu werden. Das Begehren ist in der Einsprache zu stellen und kurz zu begründen.
+
+<sup>2</sup> Eine persönliche Anhörung durch die Kantonale Steuerkommission findet nicht statt.
+
+###### § 87 \* Art. 154 StG
+
+<sup>1</sup> Ist die Einsprache durch die Kantonale Steuerkommission zu entscheiden, nehmen die beteiligte Gemeindesteuerverwaltung und die Kantonale Steuerverwaltung schriftlich zu den Einwendungen Stellung und stellen Antrag.
+
+###### § 88 Art. 155 StG
+
+<sup>1</sup> Der Regierungsrat setzt die Höhe der Entschädigung der verwaltungsunabhängigen Mitglieder der Kantonalen Steuerkommission fest. Der Spesensatz richtet sich nach der Verordnung über die Spesenvergütungen beim Kanton Schaffhausen.
+
+###### § 89 Art. 155 Abs. 2 StG
+
+<sup>1</sup> Die Beschlussfassung auf dem Zirkulationsweg ist ausnahmsweise zulässig.
+
+###### § 90 \* …
+
+###### § 91 Art. 166 StG
+
+<sup>1</sup> Das Revisionsbegehren muss enthalten:
+
+- a) die genaue Bezeichnung der Revisionsgründe unter Anführung der Beweismittel
+- b) den Nachweis, dass seit der Entdeckung des Revisionsgrundes nicht mehr als 90 Tage verflossen sind
+- c) einen Antrag, inwieweit der angefochtene Entscheid abzuändern oder aufzuheben sei
+
+###### § 92 Art. 167 StG
+
+<sup>1</sup> Es dürfen nur Faktoren abgeändert werden, die in direktem Zusammenhang mit dem Revisionsgrund stehen.
+
+###### § 93 Art. 168 StG
+
+<sup>1</sup> Unter Rechnungsfehler fallen solche, die bei der Berechnung der Steuerfaktoren und des Steuerbetrages unterlaufen sind. Keine Rechnungsfehler im Sinne des Gesetzes sind solche, die bei der Verarbeitung der materiellen Grundlage, z.B. der Geschäftsbücher, unterlaufen.
+
+###### § 94 Art. 169 StG
+
+<sup>1</sup> Auf Nachsteuern wird ab Verfalltag ein Verzugszins erhoben.
+
+###### § 95 Art. 171 StG
+
+<sup>1</sup> Den Einzug der Nachsteuern der natürlichen Personen besorgt die Steuerbezugsstelle der Gemeinde, den Einzug der Nachsteuern der juristischen Personen die Kantonale Steuerverwaltung.
+
+<sup>2</sup> Wer eine nachsteuerpflichtige Person beerbt, haftet solidarisch für die Bezahlung der Nachsteuern bis zur Höhe seines Erbteiles ohne Rücksicht darauf, ob ihn an der ungenügenden Versteuerung ein Verschulden trifft.
+
+###### § 96 Art. 172 Abs. 2 StG
+
+<sup>1</sup> Die Kantonale Steuerverwaltung ist Steuerbezugsstelle für alle Steuern, welche von den Gemeindesteuerverwaltungen nicht bezogen werden.
+
+<sup>2</sup> Der Gemeinderat bezeichnet die Amtsstelle, die den Bezug der Kantons- und Gemeindesteuern der natürlichen Personen besorgt.
+
+<sup>3</sup> Die Steuerbezugsstelle der Gemeindesteuerverwaltung erhebt die Kantonssteuern nach Massgabe der der Gemeinde zustehenden einfachen Gemeindesteuern. Die Personalsteuer wird von der Wohnortsgemeinde der steuerpflichtigen Person erhoben.
+
+###### § 97
+
+<sup>1</sup> Die Steuerbezugsstellen ziehen die Kantons- und Gemeindesteuern jeweils zusammen ein und teilen die Eingänge im Verhältnis der beiden Steuern zueinander auf.
+
+<sup>2</sup> Über die Steuereingänge wird Buch geführt. Die Kantonssteuereingänge der natürlichen Personen sind je auf Ende des darauf folgenden Kalendermonats an die Staatskasse abzuliefern. Die Gemeindesteuereingänge der juristischen Personen sind je auf Ende des darauf folgenden Kalendermonats an die Gemeindekassen abzuliefern.
+
+<sup>3</sup> Bei nicht rechtzeitiger Ablieferung ist die Entschädigung für den Steuereinzug angemessen zu kürzen.
+
+<sup>4</sup> Die Kantonale Steuerverwaltung beaufsichtigt den Bezug der Kantonssteuern und erlässt die allgemeinen Weisungen.
+
+###### § 98 Art. 175 Abs. 2 StG
+
+<sup>1</sup> Als Verfalltag (mittlerer Verfall) für periodische Steuern gilt der letzte Tag des neunten Monates der Steuerperiode.
+
+<sup>2</sup> Erfolgt der Eintritt in die Steuerpflicht (infolge Zuzug aus dem Ausland oder beim Tod des Ehegatten) nach dem letzten Tag des sechsten Monates der Steuerperiode, gilt der letzte Tag der Steuerperiode als Verfalltag. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Verlegt eine steuerpflichtige Person während der Steuerperiode ihren Wohnsitz in einen anderen Kanton, werden auf allen Zahlungen, die sie aufgrund einer vorläufigen Steuerrechnung für diese Steuerperiode geleistet hat, bis zu deren Rückzahlung Ausgleichszinsen zu ihren Gunsten berechnet. \*
+
+###### § 99 Art. 177 Abs. 2 StG
+
+<sup>1</sup> Die drei Raten der vorläufigen ordentlichen Jahressteuer werden am 1. Tag des sechsten, des neunten und des zwölften Monates der Steuerperiode fällig. Bis sieben Monate vor Ende der Steuerperiode ist jeder steuerpflichtigen Person eine vorläufige Steuerrechnung zuzustellen. \*
+
+<sup>2</sup> Die übrigen Steuerforderungen werden mit der Eröffnung der vorläufigen oder endgültigen Veranlagung fällig.
+
+###### § 100 Art. 178 StG
+
+<sup>1</sup> Solange in Rechnung gestellte Beträge auf vorläufig veranlagten Steuern beruhen, finden auf sie die Vorschriften betreffend Ausgleichszinsen gemäss Art. 175 StG Anwendung. \*
+
+<sup>2</sup> Auf in Rechnung gestellte Beträge, welche auf einer endgültigen Veranlagung beruhen, wird nach unbenütztem Ablauf der Zahlungsfrist ein Verzugszins geschuldet. \*
+
+<sup>3–4</sup> … \*
+
+###### § 101
+
+<sup>1</sup> Für in Rechnung gestellte Bussen und Kosten wird nach Ablauf von 30 Tagen ein Verzugszins erhoben.
+
+###### § 102 Art. 179 StG
+
+<sup>1</sup> Auf den Bezug von Einzelrechnungen von unter Fr. 30.00 wird verzichtet.
+
+###### § 103 Art. 180 Abs. 1 StG
+
+<sup>1</sup> Nach Ablauf der Zahlungsfrist werden die säumigen steuerpflichtigen Personen durch die Steuerbezugsstelle gemahnt, die Steuer innerhalb von 20 Tagen zu entrichten.
+
+<sup>2</sup> Spätestens im fünften Monat nach Ablauf des Steuerjahres wird für rückständige Steuern, soweit rechtskräftige Veranlagungen vorliegen, Betreibung eingeleitet. Von der Betreibung wird abgesehen, wenn sie nach den wirtschaftlichen Verhältnissen der steuerpflichtigen Person offensichtlich ergebnislos verlaufen würde.
+
+###### § 104 Art. 181 StG
+
+<sup>1</sup> Begehren um Stundung sind spätestens bis zur Fälligkeit des Steuerbetrages bei der Steuerbezugsstelle einzureichen.
+
+<sup>2</sup> Ein bewilligter Zahlungsaufschub befreit nicht von der Pflicht, Verzugszinsen zu bezahlen.
+
+###### § 105 Art. 187 StG \*
+
+<sup>1</sup> … \*
+
+<sup>2</sup> Die Gemeindebehörde leitet ihren Antrag zusammen mit dem Erlassgesuch, den Veranlagungsakten sowie Angaben über Teilzahlungen, Zahlungsaufforderungen, Stundungsbewilligungen und Betreibungshandlungen an die Kantonale Steuerverwaltung weiter. \*
+
+###### § 105a \* …
+
+###### § 106 Art. 187 Abs. 3 StG \*
+
+<sup>1</sup> Die Steuerbehörde erlässt in eigener Kompetenz Kantonssteuern der natürlichen Personen bis Fr. 500.00 pro Jahr; hiervon ausgenommen sind Steuern aus Liquidationsgewinnen sowie Nachsteuern und Bussen. \*
+
+<sup>2</sup> Eine Kopie der Verfügung ist der Kantonalen Steuerverwaltung zuzustellen, die diese sammelt und periodisch an das Finanzdepartement weiterleitet.
+
+<sup>3</sup> … \*
+
+###### § 106a \* Art. 187 StG
+
+<sup>1</sup> Die Zustimmung zu einem gerichtlichen Nachlassvertrag, zu einem aussergerichtlichen Nachlassvertrag und zu einer einvernehmlichen privaten Schuldenbereinigung sowie der Rückkauf von Verlustscheinen erfolgen durch die Steuerbezugsstelle.
+
+<sup>2</sup> Vor ihrer Zustimmung zum Nachlassvertrag oder zur privaten Schuldenbereinigung sowie beim Rückkauf unter dem Nominalwert holt die Steuerbezugsstelle der Gemeinde die Zustimmung der kantonalen Steuerverwaltung ein.
+
+<sup>3</sup> Beträgt der durch den Nachlassvertrag oder die private Schuldenbereinigung nicht gedeckte Teil der Kantonssteuer nicht mehr als Fr. 500.00 je eingegebene Forderung und beim Rückkauf von Verlustscheinen nicht mehr als Fr. 500.00 je Verlustschein, entscheidet die Steuerbezugsstelle der Gemeinde ohne Zustimmung der kantonalen Steuerverwaltung.
+
+###### § 107 Art. 189 StG
+
+<sup>1</sup> Erfolgt die Bezahlung der Steuern nicht vor dem Wegzug, kann die Steuerbezugsstelle Sicherstellung verlangen.
+
+<sup>2</sup> Die Zustellung der Sicherstellungsverfügung erfolgt durch eingeschriebenen Brief an die steuerpflichtige Person sowie an die Person, welche die sicherzustellenden Vermögensstücke besitzt bzw. über die sicherzustellenden Ansprüche verfügungsberechtigt ist.
+
+<sup>3</sup> Die Annahmeverweigerung der Sicherstellungsverfügung sowie die Einreichung eines Rekurses gegen diese hemmen die Rechtswirksamkeit nicht.
+
+###### § 107a \* Art. 189a StG
+
+<sup>1</sup> Die für die Beurkundung bzw. die Pfändung zuständigen Personen weisen die Erwerbenden vor jeder Beurkundung von Kauf- und Tauschverträgen bzw. vor jeder Liegenschaftsversteigerung auf das gesetzliche Pfandrecht und dessen Tragweite hin. Sie halten in der Urkunde bzw. im Versteigerungsprotokoll fest, dass der Hinweis erfolgt ist.
+
+<sup>2</sup> Die erwerbende Person kann von der veräussernden Person für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung verlangen.
+
+<sup>3</sup> Hat die veräussernde Person keinen festen Wohnsitz in der Schweiz, so hat sie vor der Eintragung in das Grundbuch den mutmasslichen Steuerbetrag sicherzustellen.
+
+<sup>4</sup> Die für die Beurkundung zuständigen Personen können die Sicherstellung des mutmasslichen Steuerbetrages auch verlangen, wenn der Bezug der geschuldeten Steuer als gefährdet erscheint.
+
+###### § 107b \* Art. 192a StG
+
+<sup>1</sup> Personen, die der Besteuerung an der Quelle unterworfen sind, wird die Gutschrift im Rahmen der nachträglichen ordentlichen Veranlagung gewährt.
+
+# 2 Gemeindesteuern
+
+###### § 108 \* Art. 195 StG
+
+<sup>1</sup> Die Steuerausscheidung für Selbständigerwerbende und juristische Personen hat die Kantonale Steuerverwaltung, für Unselbständigerwerbende in der Regel die Gemeindesteuerverwaltung der Wohngemeinde vorzunehmen.
+
+###### § 109 \* Art. 195 StG
+
+<sup>1</sup> Für landwirtschaftliche Betriebe wird in der Regel keine Steuerausscheidung vorgenommen.
+
+###### § 110 \* Art. 195 StG
+
+<sup>1</sup> Die beteiligten Gemeinden können im Einverständnis mit der steuerpflichtigen Person und unter Wahrung der öffentlichen Interessen Ausscheidungsvereinbarungen treffen. Die Ausscheidungsvereinbarungen sind schriftlich vorzunehmen und bedürfen der Zustimmung der Kantonalen Steuerverwaltung.
+
+<sup>2</sup> Bei Meinungsverschiedenheiten über Steuerausscheidungen bei Unselbständigerwerbenden entscheidet die Kantonale Steuerverwaltung.
+
+<sup>3</sup> Die Entscheidung der Kantonalen Steuerverwaltung über die Steuerausscheidung kann schriftlich und begründet innert 30 Tagen von der Eröffnung an gerechnet durch die Gemeindesteuerverwaltung beim Regierungsrat angefochten werden.
+
+###### § 111 \* Art. 196 StG
+
+<sup>1</sup> Bei Wohnortswechsel innerhalb des Kantons werden zuviel bezahlte Steuern an die neue Wohngemeinde weitergeleitet.
+
+###### § 112 \* Art. 198 StG
+
+<sup>1</sup> Der Gemeindesteuerfuss oder die Gemeindesteuerfüsse finden, mit Ausnahme der Steuern gemäss Art. 50 Abs. 1 und Art. 98 bis 102 StG, für alle nach diesem Gesetz erhobenen Gemeindesteuern Anwendung.
+
+# 3 Steuerstrafrecht
+
+###### § 113 \* Art. 199 StG
+
+<sup>1</sup> Die Gemeindesteuerverwaltungen sind befugt, Bussen gemäss Art. 199 bis zum Betrag von Fr. 500.00 auszufällen.
+
+###### § 114 \* Art. 199 bis 206 StG
+
+<sup>1</sup> Die nach Art. 199 ausgefällten Bussen bei den natürlichen Personen fallen Gemeinde und Kanton je zur Hälfte zu.
+
+<sup>2</sup> Die übrigen Bussen bei den natürlichen Personen fallen Gemeinde und Kanton im Verhältnis der Steuerfüsse zu.
+
+<sup>3</sup> Die Bussen bei den juristischen Personen fallen dem Kanton zu.
+
+###### § 115 \* Art. 199 bis 206 StG
+
+<sup>1</sup> Die Gemeinden beziehen die Bussen bei den natürlichen Personen.
+
+<sup>2</sup> Der Kanton bezieht die Bussen bei den juristischen Personen.
+
+###### § 116 \* …
+
+# 4 Schluss- und Übergangsbestimmungen
+
+###### § 117 Art. 223 StG
+
+<sup>1</sup> Ausserordentliche Einkünfte unter Fr. 3'000.00 werden nicht besteuert.
+
+###### § 118 Art. 224 StG
+
+<sup>1</sup> Ausserordentliche Aufwendungen für Liegenschaftsunterhalt und Verwaltung können nur im Rahmen des Privatvermögens geltend gemacht werden.
+
+###### § 119
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+<sup>3</sup> Sie ersetzt die gleichnamige Verordnung vom 28. November 1982.
+
+Abl. 2001, S. 211
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.01.2001 | 01.01.2001 | Erlass | Erstfassung | Abl. 2001, S. 211 |
+| 16.12.2003 | 01.01.2004 | § 1a | eingefügt | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 3 | aufgehoben | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 8 | Titel geändert | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 17 | Titel geändert | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 31 Abs. 3 | geändert | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 40 | aufgehoben | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 83 Abs. 1 | geändert | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 90 | aufgehoben | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 108 | totalrevidiert | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 109 | totalrevidiert | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 110 | totalrevidiert | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 111 | totalrevidiert | Abl. 2003, S. 1831 |
+| 16.12.2003 | 01.01.2004 | § 112 | totalrevidiert | Abl. 2003, S. 1831 |
+| 13.12.2005 | 01.01.2006 | § 13 | totalrevidiert | Abl. 2005, S. 1711 |
+| 13.12.2005 | 01.01.2006 | § 24 | aufgehoben | Abl. 2005, S. 1711 |
+| 13.12.2005 | 01.01.2006 | § 27 | aufgehoben | Abl. 2005, S. 1711 |
+| 13.12.2005 | 01.01.2006 | § 32 | aufgehoben | Abl. 2005, S. 1711 |
+| 08.01.2008 | 01.01.2008 | § 1a | aufgehoben | Abl. 2008, S. 35 |
+| 08.01.2008 | 01.01.2008 | § 42 | totalrevidiert | Abl. 2008, S. 35 |
+| 08.01.2008 | 01.01.2008 | § 80 | totalrevidiert | Abl. 2008, S. 35 |
+| 17.02.2009 | 01.01.2009 | § 33 | aufgehoben | Abl. 2009, S. 288 |
+| 17.02.2009 | 01.01.2009 | § 61 | aufgehoben | Abl. 2009, S. 288 |
+| 17.02.2009 | 01.01.2009 | § 87 | totalrevidiert | Abl. 2009, S. 288 |
+| 17.02.2009 | 01.01.2009 | § 116 | aufgehoben | Abl. 2009, S. 288 |
+| 22.12.2009 | 01.01.2010 | § 72 | totalrevidiert | Abl. 2009, S. 1953 |
+| 22.12.2009 | 01.01.2010 | § 74 | aufgehoben | Abl. 2009, S. 1953 |
+| 03.04.2012 | 01.04.2012 | § 12 | totalrevidiert | Abl. 2012, S. 501 |
+| 03.04.2012 | 01.04.2012 | § 22 | totalrevidiert | Abl. 2012, S. 501 |
+| 03.04.2012 | 01.04.2012 | § 28 | totalrevidiert | Abl. 2012, S. 501 |
+| 03.04.2012 | 01.04.2012 | § 100 Abs. 1 | geändert | Abl. 2012, S. 501 |
+| 03.04.2012 | 01.04.2012 | § 100 Abs. 2 | geändert | Abl. 2012, S. 501 |
+| 03.04.2012 | 01.04.2012 | § 105a | eingefügt | Abl. 2012, S. 501 |
+| 27.01.2015 | 01.01.2017 | § 113 | totalrevidiert | Abl. 2016, S. 137 |
+| 27.01.2015 | 01.01.2017 | § 114 | totalrevidiert | Abl. 2016, S. 137 |
+| 27.01.2015 | 01.01.2017 | § 115 | totalrevidiert | Abl. 2016, S. 137 |
+| 02.02.2016 | 01.01.2016 | § 15 | Titel geändert | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 15 Abs. 3 | eingefügt | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 19 | aufgehoben | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 28a | eingefügt | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 105 | Titel geändert | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 105 Abs. 1 | aufgehoben | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 105 Abs. 2 | geändert | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 105a | aufgehoben | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 106 | Titel geändert | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 106 Abs. 1 | geändert | Abl. 2016, S. 211 |
+| 02.02.2016 | 01.01.2016 | § 106 Abs. 3 | aufgehoben | Abl. 2016, S. 211 |
+| 13.12.2016 | 01.01.2017 | § 75 | totalrevidiert | Abl. 2016, S. 2025 |
+| 13.12.2016 | 01.01.2017 | § 80a | eingefügt | Abl. 2016, S. 2025 |
+| 13.12.2016 | 01.01.2017 | § 80b | eingefügt | Abl. 2016, S. 2025 |
+| 04.04.2017 | 01.01.2018 | § 45a | eingefügt | Abl. 2017, S. 594 |
+| 19.09.2017 | 01.01.2018 | § 106a | eingefügt | Abl. 2017, S. 1522 |
+| 13.03.2018 | 01.07.2018 | § 75a | eingefügt | Abl. 2018, S. 465 |
+| 26.11.2019 | 01.01.2020 | § 45 | aufgehoben | Abl. 2019, S. 1991 |
+| 26.11.2019 | 01.01.2020 | § 45a | aufgehoben | Abl. 2019, S. 1991 |
+| 26.11.2019 | 01.01.2020 | § 64 | aufgehoben | Abl. 2019, S. 1991 |
+| 26.11.2019 | 01.01.2020 | § 98 Abs. 2 | geändert | Abl. 2019, S. 1991 |
+| 26.11.2019 | 01.01.2020 | § 98 Abs. 3 | aufgehoben | Abl. 2019, S. 1991 |
+| 26.11.2019 | 01.01.2020 | § 98 Abs. 4 | geändert | Abl. 2019, S. 1991 |
+| 26.11.2019 | 01.01.2020 | § 99 Abs. 1 | geändert | Abl. 2019, S. 1991 |
+| 26.11.2019 | 01.01.2020 | § 107a | eingefügt | Abl. 2019, S. 1991 |
+| 26.11.2019 | 01.01.2020 | § 107b | eingefügt | Abl. 2019, S. 1991 |
+| 15.12.2020 | 01.01.2021 | § 48 Abs. 2 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 48a | eingefügt | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 48b | eingefügt | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 49 Abs. 2 | geändert | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 49a | eingefügt | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 49b | eingefügt | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 49c | eingefügt | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 50 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 51 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 52 Abs. 2 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 53 | totalrevidiert | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 54 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 55 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 56 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 57 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 58 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 59 | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 75a | aufgehoben | Abl. 2020, S. 2243 |
+| 15.12.2020 | 01.01.2021 | § 107b | totalrevidiert | Abl. 2020, S. 2243 |
+| 07.12.2021 | 01.01.2022 | § 9 | aufgehoben | Abl. 2021, S. 2247 |
+| 07.12.2021 | 01.01.2022 | § 100 Abs. 3 | aufgehoben | Abl. 2021, S. 2247 |
+| 07.12.2021 | 01.01.2022 | § 100 Abs. 4 | aufgehoben | Abl. 2021, S. 2247 |
+| 09.01.2024 | 01.01.2024 | § 48b Abs. 5 | aufgehoben | Abl. 12.01.2024, S. 13 |
+| 09.01.2024 | 01.01.2024 | § 72 Abs. 1 | geändert | Abl. 12.01.2024, S. 13 |
+| 09.01.2024 | 01.01.2024 | § 72 Abs. 2 | aufgehoben | Abl. 12.01.2024, S. 13 |
+| 09.01.2024 | 01.01.2024 | § 73 | aufgehoben | Abl. 12.01.2024, S. 13 |
+| 12.03.2024 | 01.01.2024 | § 81a | eingefügt | Abl. 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2024 | § 81b | eingefügt | Abl. 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2024 | § 81c | eingefügt | Abl. 15.03.2024, S. 11 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.01.2001 | 01.01.2001 | Erstfassung | Abl. 2001, S. 211 |
+| § 1a | 16.12.2003 | 01.01.2004 | eingefügt | Abl. 2003, S. 1831 |
+| § 1a | 08.01.2008 | 01.01.2008 | aufgehoben | Abl. 2008, S. 35 |
+| § 3 | 16.12.2003 | 01.01.2004 | aufgehoben | Abl. 2003, S. 1831 |
+| § 8 | 16.12.2003 | 01.01.2004 | Titel geändert | Abl. 2003, S. 1831 |
+| § 9 | 07.12.2021 | 01.01.2022 | aufgehoben | Abl. 2021, S. 2247 |
+| § 12 | 03.04.2012 | 01.04.2012 | totalrevidiert | Abl. 2012, S. 501 |
+| § 13 | 13.12.2005 | 01.01.2006 | totalrevidiert | Abl. 2005, S. 1711 |
+| § 15 | 02.02.2016 | 01.01.2016 | Titel geändert | Abl. 2016, S. 211 |
+| § 15 Abs. 3 | 02.02.2016 | 01.01.2016 | eingefügt | Abl. 2016, S. 211 |
+| § 17 | 16.12.2003 | 01.01.2004 | Titel geändert | Abl. 2003, S. 1831 |
+| § 19 | 02.02.2016 | 01.01.2016 | aufgehoben | Abl. 2016, S. 211 |
+| § 22 | 03.04.2012 | 01.04.2012 | totalrevidiert | Abl. 2012, S. 501 |
+| § 24 | 13.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1711 |
+| § 27 | 13.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1711 |
+| § 28 | 03.04.2012 | 01.04.2012 | totalrevidiert | Abl. 2012, S. 501 |
+| § 28a | 02.02.2016 | 01.01.2016 | eingefügt | Abl. 2016, S. 211 |
+| § 31 Abs. 3 | 16.12.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1831 |
+| § 32 | 13.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1711 |
+| § 33 | 17.02.2009 | 01.01.2009 | aufgehoben | Abl. 2009, S. 288 |
+| § 40 | 16.12.2003 | 01.01.2004 | aufgehoben | Abl. 2003, S. 1831 |
+| § 42 | 08.01.2008 | 01.01.2008 | totalrevidiert | Abl. 2008, S. 35 |
+| § 45 | 26.11.2019 | 01.01.2020 | aufgehoben | Abl. 2019, S. 1991 |
+| § 45a | 04.04.2017 | 01.01.2018 | eingefügt | Abl. 2017, S. 594 |
+| § 45a | 26.11.2019 | 01.01.2020 | aufgehoben | Abl. 2019, S. 1991 |
+| § 48 Abs. 2 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 48a | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2243 |
+| § 48b | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2243 |
+| § 48b Abs. 5 | 09.01.2024 | 01.01.2024 | aufgehoben | Abl. 12.01.2024, S. 13 |
+| § 49 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | Abl. 2020, S. 2243 |
+| § 49a | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2243 |
+| § 49b | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2243 |
+| § 49c | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2243 |
+| § 50 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 51 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 52 Abs. 2 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 53 | 15.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2243 |
+| § 54 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 55 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 56 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 57 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 58 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 59 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 61 | 17.02.2009 | 01.01.2009 | aufgehoben | Abl. 2009, S. 288 |
+| § 64 | 26.11.2019 | 01.01.2020 | aufgehoben | Abl. 2019, S. 1991 |
+| § 72 | 22.12.2009 | 01.01.2010 | totalrevidiert | Abl. 2009, S. 1953 |
+| § 72 Abs. 1 | 09.01.2024 | 01.01.2024 | geändert | Abl. 12.01.2024, S. 13 |
+| § 72 Abs. 2 | 09.01.2024 | 01.01.2024 | aufgehoben | Abl. 12.01.2024, S. 13 |
+| § 73 | 09.01.2024 | 01.01.2024 | aufgehoben | Abl. 12.01.2024, S. 13 |
+| § 74 | 22.12.2009 | 01.01.2010 | aufgehoben | Abl. 2009, S. 1953 |
+| § 75 | 13.12.2016 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 2025 |
+| § 75a | 13.03.2018 | 01.07.2018 | eingefügt | Abl. 2018, S. 465 |
+| § 75a | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 80 | 08.01.2008 | 01.01.2008 | totalrevidiert | Abl. 2008, S. 35 |
+| § 80a | 13.12.2016 | 01.01.2017 | eingefügt | Abl. 2016, S. 2025 |
+| § 80b | 13.12.2016 | 01.01.2017 | eingefügt | Abl. 2016, S. 2025 |
+| § 81a | 12.03.2024 | 01.01.2024 | eingefügt | Abl. 15.03.2024, S. 11 |
+| § 81b | 12.03.2024 | 01.01.2024 | eingefügt | Abl. 15.03.2024, S. 11 |
+| § 81c | 12.03.2024 | 01.01.2024 | eingefügt | Abl. 15.03.2024, S. 11 |
+| § 83 Abs. 1 | 16.12.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1831 |
+| § 87 | 17.02.2009 | 01.01.2009 | totalrevidiert | Abl. 2009, S. 288 |
+| § 90 | 16.12.2003 | 01.01.2004 | aufgehoben | Abl. 2003, S. 1831 |
+| § 98 Abs. 2 | 26.11.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1991 |
+| § 98 Abs. 3 | 26.11.2019 | 01.01.2020 | aufgehoben | Abl. 2019, S. 1991 |
+| § 98 Abs. 4 | 26.11.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1991 |
+| § 99 Abs. 1 | 26.11.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1991 |
+| § 100 Abs. 1 | 03.04.2012 | 01.04.2012 | geändert | Abl. 2012, S. 501 |
+| § 100 Abs. 2 | 03.04.2012 | 01.04.2012 | geändert | Abl. 2012, S. 501 |
+| § 100 Abs. 3 | 07.12.2021 | 01.01.2022 | aufgehoben | Abl. 2021, S. 2247 |
+| § 100 Abs. 4 | 07.12.2021 | 01.01.2022 | aufgehoben | Abl. 2021, S. 2247 |
+| § 105 | 02.02.2016 | 01.01.2016 | Titel geändert | Abl. 2016, S. 211 |
+| § 105 Abs. 1 | 02.02.2016 | 01.01.2016 | aufgehoben | Abl. 2016, S. 211 |
+| § 105 Abs. 2 | 02.02.2016 | 01.01.2016 | geändert | Abl. 2016, S. 211 |
+| § 105a | 03.04.2012 | 01.04.2012 | eingefügt | Abl. 2012, S. 501 |
+| § 105a | 02.02.2016 | 01.01.2016 | aufgehoben | Abl. 2016, S. 211 |
+| § 106 | 02.02.2016 | 01.01.2016 | Titel geändert | Abl. 2016, S. 211 |
+| § 106 Abs. 1 | 02.02.2016 | 01.01.2016 | geändert | Abl. 2016, S. 211 |
+| § 106 Abs. 3 | 02.02.2016 | 01.01.2016 | aufgehoben | Abl. 2016, S. 211 |
+| § 106a | 19.09.2017 | 01.01.2018 | eingefügt | Abl. 2017, S. 1522 |
+| § 107a | 26.11.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1991 |
+| § 107b | 26.11.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1991 |
+| § 107b | 15.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2243 |
+| § 108 | 16.12.2003 | 01.01.2004 | totalrevidiert | Abl. 2003, S. 1831 |
+| § 109 | 16.12.2003 | 01.01.2004 | totalrevidiert | Abl. 2003, S. 1831 |
+| § 110 | 16.12.2003 | 01.01.2004 | totalrevidiert | Abl. 2003, S. 1831 |
+| § 111 | 16.12.2003 | 01.01.2004 | totalrevidiert | Abl. 2003, S. 1831 |
+| § 112 | 16.12.2003 | 01.01.2004 | totalrevidiert | Abl. 2003, S. 1831 |
+| § 113 | 27.01.2015 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 137 |
+| § 114 | 27.01.2015 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 137 |
+| § 115 | 27.01.2015 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 137 |
+| § 116 | 17.02.2009 | 01.01.2009 | aufgehoben | Abl. 2009, S. 288 |
+
+[^1]: Amtsblatt 2001, S. 211.
