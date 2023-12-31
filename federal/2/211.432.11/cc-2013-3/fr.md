@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/3"
 title: "Ordonnance technique du DFJP et du DDPS du 28 décembre 2012 concernant le registre foncier (OTRF)"
 short: "OTRF"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/3/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-3-20230101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/3/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-3-20240101-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance technique du DFJP et du DDPS concernant le registre foncier
 
 (OTRF)
 
-du 28 décembre 2012 (Etat le 1<sup>er</sup> janvier 2023)
+du 28 décembre 2012 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral de justice et police (DFJP) et <br>le Département fédéral de la défense, de la protection de la population et des sports (DDPS),
 
-vu les art. 949*a*, al. 3, et 949*c* du code civil[^1],<br>vu les art. 19, al. 4, 23*e*, 34*b*, al. 7, 34*c*, al. 5, 40, al. 2, et 41, al. 1, de l’ordonnance du 23 septembre 2011 sur le registre foncier (ORF)[^2],<br>vu l’art. 6*a*, al. 2, de l’ordonnance du 18 novembre 1992 sur la mensuration officielle (OMO)[^3],[^4]
+vu les art. 949*a*, al. 3, et 949*c* du code civil (CC)[^1], <br>vu les art. 19, al. 4, 23*e*, 34*b*, al. 7, 34*c*, al. 5, 40, al. 2, et 41, al. 1, de l’ordonnance du 23 septembre 2011 sur le registre foncier (ORF)[^2],<br>vu les art. 7, al. 5, et 46, al. 1, de l’ordonnance du 18 novembre 1992 <br>sur la mensuration officielle (OMO)[^3],[^4]
 
 arrêtent:
 
@@ -84,9 +84,9 @@ Le DFJP et le DDPS définissent pour l’échange des données entre la mensurat
 
 <sup>2</sup> Il élabore, avec la participation des cantons, des fabricants de systèmes et d’autres participants, une planification pour le développement continu du registre foncier informatisé ainsi que de son interconnexion avec d’autres systèmes. Il adapte annuellement cette planification.
 
-###### Art. 5 OFRF et Direction fédérale des mensurations cadastrales
+###### Art. 5[^17] OFRF et service spécialisé Direction fédérale des mensurations cadastrales
 
-<sup>1</sup> L’OFRF et la Direction fédérale des mensurations cadastrales (D+M) veillent à la diffusion du MD-IMO-RF et de l’IMO-RF, ainsi qu’à celle de la documentation correspondante.
+<sup>1</sup> L’OFRF et le service spécialisé Direction fédérale des mensurations cadastrales veillent à la diffusion du MD-IMO-RF et de l’IMO-RF, ainsi qu’à celle de la documentation correspondante.
 
 <sup>2</sup> Ils assurent, avec la participation des cantons et des fabricants de systèmes, le développement continu du MD-IMO-RF.
 
@@ -98,17 +98,83 @@ Le DFJP et le DDPS définissent pour l’échange des données entre la mensurat
 
 <sup>3</sup> Ils garantissent l’échange des données entre le registre foncier et la mensuration officielle dans la dimension du MD-IMO-RF.
 
-<sup>4</sup> Ils réalisent les interfaces UPI indiquées dans l’annexe 5, pour autant que les offices du registre foncier ne prélèvent pas les données nécessaires à l’enregistrement du numéro AVS d’une source de données selon l’art. 23*b*, let. b, ORF.[^17]
+<sup>4</sup> Ils réalisent les interfaces UPI indiquées dans l’annexe 5, pour autant que les offices du registre foncier ne prélèvent pas les données nécessaires à l’enregistrement du numéro AVS d’une source de données selon l’art. 23*b*, let. b, ORF.[^18]
 
-<sup>5</sup> Ils assurent l’accès aux données du grand livre ayant des effets juridiques et aux données du registre des identifiants de personnes depuis le service de recherche d’immeubles via l’interface IPD-RF.[^18]
+<sup>5</sup> Ils assurent l’accès aux données du grand livre ayant des effets juridiques et aux données du registre des identifiants de personnes depuis le service de recherche d’immeubles via l’interface IPD-RF.[^19]
 
 # Section 3 Langages de description des données
 
 ###### Art. 7
 
-<sup>1</sup> Le MD-eGRIS ainsi que le MD-IMO-RF sont décrits dans le langage de description des données INTERLIS conformément à la norme suisse SN 612031[^19], édition 2006‑05.
+<sup>1</sup> Le MD-eGRIS ainsi que le MD-IMO-RF sont décrits dans le langage de description des données INTERLIS conformément à la norme suisse SN 612031[^20], édition 2006‑05.
 
 <sup>2</sup> L’IPD-RF est décrit en XML.
+
+# Section 3a[^21] Plan du registre foncier
+
+###### Art. 7a Contenu
+
+Le plan du registre foncier prévu par l’art. 7 OMO contient les données de la mensuration officielle suivantes:
+
+- a. les points limites et les limites des biens-fonds et des droits distincts et permanents sur des immeubles différenciés par la surface ainsi que les mines;
+- b. les zones de territoires en mouvement permanent (art. 660*a* CC);
+- c. les points fixes;
+- d. les bâtiments existants selon les art. 2, let. b, et 7, al. 1, let. b, de l’ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements (ORegBL)[^22] de même que les autres constructions et installations existantes;
+- e. la nature de la surface du sol;
+- f. les limites territoriales;
+- g. les adresses de bâtiments selon les art. 26*b* et 26*c* de l’ordonnance du 21 mai 2008 sur les noms géographiques (ONGéo)[^23];
+- h. d’autres objets, à condition qu’ils revêtent de l’importance pour l’utilisation de l’immeuble;
+- i. les noms géographiques.
+
+###### Art. 7b Précision et fiabilité
+
+L’OFRF et le service spécialisé Direction fédérale des mensurations cadastrales définissent dans une directive commune les exigences en matière de précision et de fiabilité applicables au plan du registre foncier pour les limites:
+
+- a. des biens-fonds;
+- b. des droits distincts et permanents sur des immeubles différenciés par la surface;
+- c. des mines;
+- d. des zones de territoires en mouvement permanent.
+
+# Section 3b[^24] Documents de la mensuration officielle pour la tenue du registre foncier
+
+###### Art. 7c État descriptif de l’immeuble
+
+<sup>1</sup>
+
+L’état descriptif de l’immeuble comprend:
+
+- a. le nom de la commune;
+- b. la surface en mètres carrés, le numéro et l’E-GRID de l’immeuble ou du droit distinct et permanent;
+- c. une information adéquate sur la localisation des objets concernés, par exemple le nom local ou le nom de rue;
+- d. les adresses de bâtiments selon les art. 26*b* et 26*c* ONGéo[^25];
+- e. une liste des bâtiments existants selon les art. 2, let. b, et 7, al. 1, let. b, ORegBL[^26] de même que des autres constructions et installations existantes;
+- f. des informations sur la nature de la surface du sol.
+
+<sup>2</sup> L’état descriptif de l’immeuble doit être daté.
+
+###### Art. 7d Documents de mutation
+
+<sup>1</sup> Les documents de mutation se composent du plan et du tableau de mutation. Ils renseignent sur les modifications du tracé des limites des biens-fonds et des droits distincts et permanents sur des immeubles ainsi que sur les modifications dans l’espace des mines.
+
+<sup>2</sup>
+
+Le plan de mutation contient notamment:
+
+- a. le nom de la commune et le numéro de mutation;
+- b. l’ancien et le nouvel état des limites concernées avec mise en évidence graphique des modifications envisagées;
+- c. l’ancien et le nouveau numéro de chaque immeuble;
+- d. une information adéquate sur la localisation, par exemple le nom local ou le nom de rue;
+- e. la direction du nord et l’échelle du plan;
+- f. la date d’exécution et la signature de l’ingénieur géomètre.
+
+<sup>3</sup>
+
+Le tableau de mutation contient notamment:
+
+- a. le nom de la commune et le numéro de mutation;
+- b. les surfaces ajoutées ou retranchées aux biens-fonds et aux droits distincts et permanents concernés en mètres carrés;
+- c. les éventuelles différences d’arrondis;
+- d. la date d’exécution et la signature de l’ingénieur géomètre.
 
 # Section 4 Le modèle de données du registre foncier
 
@@ -126,7 +192,7 @@ Le MD-eGRIS se compose des modèles partiels suivants:
   modèles partiels obligatoires:
   - 1. grand livre et tableaux de codes qui en font partie,
   - 2. journal et tableaux de codes qui en font partie,
-  - 3.[^20] registre des identifiants de personnes et tableaux de codes qui en font partie;
+  - 3.[^27] registre des identifiants de personnes et tableaux de codes qui en font partie;
 - b.
   modèles partiels facultatifs:
   - 1. données de base des personnes,
@@ -134,7 +200,7 @@ Le MD-eGRIS se compose des modèles partiels suivants:
 
 <sup>4</sup> Les modèles partiels obligatoires du MD-eGRIS doivent être introduits et mis à disposition dans leur dernière version dans tous les registres fonciers dans un délai de 24 mois à compter de leur entrée en vigueur.
 
-# Section 4a[^21] Procédure de reprise et de mise à jour des données; journalisation
+# Section 4a[^28] Procédure de reprise et de mise à jour des données; journalisation
 
 ###### Art. 8a Procédure de reprise et de mise à jour des données
 
@@ -180,11 +246,11 @@ Le MD-IMO-RF est composé des modèles partiels suivants:
 L’IPD-RF permet:
 
 - a. la livraison des données qui ont des effets juridiques ainsi que celles qui sont radiées du grand livre, du journal et des pièces justificatives, sous une forme structurée et lisible par une machine;
-- b. l’établissement de l’index national des immeubles, conformément à l’art. 27, al. 3, ORF;
+- b. l’établissement de l’index national des immeubles, conformément à l’art. 27, al. 3, ORF[^29];
 - c. l’exportation, en vue de leur sauvegarde à long terme par la Confédération, des données du grand livre qui ont des effets juridiques ainsi que de celles qui sont radiées;
 - d. les communications et les transactions électroniques avec les offices du registre foncier;
-- e.[^22] l’accès du service de recherche d’immeubles aux données du grand livre ayant des effets juridiques et aux données du registre des identifiants de personnes;
-- f.[^23] la transmission des données d’identification des autorités procédant à des interrogations via le service de recherche d’immeubles.
+- e.[^30] l’accès du service de recherche d’immeubles aux données du grand livre ayant des effets juridiques et aux données du registre des identifiants de personnes;
+- f.[^31] la transmission des données d’identification des autorités procédant à des interrogations via le service de recherche d’immeubles.
 
 <sup>2</sup> S’agissant de leur contenu et de leur degré de précision, les structures des données obéissent au MD-eGRIS.
 
@@ -194,7 +260,7 @@ L’IPD-RF permet:
 
 <sup>5</sup> L’IPD-RF doit être introduit et mis à disposition dans sa dernière version dans tous les systèmes de registre foncier dans un délai de 24 mois à compter de son entrée en vigueur.
 
-# Section 6a[^24] L’interface avec l’index de recherche du service de recherche d’immeubles
+# Section 6a[^32] L’interface avec l’index de recherche du service de recherche d’immeubles
 
 ###### Art. 10a Interface avec l’index de recherche
 
@@ -208,7 +274,7 @@ Le système cantonal transmet via l’interface à l’index de recherche du ser
 
 ###### Art. 11 Définition
 
-L’IMO-RF est défini par le MD-IMO-RF et par le format de transfert résultant du MD-IMO-RF et de la SN 612031, édition 2006-05[^25].
+L’IMO-RF est défini par le MD-IMO-RF et par le format de transfert résultant du MD-IMO-RF et de la SN 612031, édition 2006-05[^33].
 
 ###### Art. 12 Utilisation
 
@@ -262,8 +328,8 @@ Les systèmes informatiques utilisés pour la tenue du registre foncier et la me
 
 Les formats de données autorisés pour les requêtes à l’office du registre foncier sont:
 
-- a.[^26] pour les réquisitions au registre foncier qui ne sont pas déjà contenues dans le justificatif relatif au titre: PDF/A munies de la signature électronique qualifiée conformément à l’art. 14, al. 2<sup>bis</sup>, du code des obligations (CO)[^27]; les données contenues dans la réquisition peuvent en outre être ajoutées en format XML;
-- b.[^28] pour les justificatifs relatifs au titre passés en la forme authentique: les formats prévus par l’ordonnance du DFJP du 8 décembre 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (OAAE-DFJP)[^29];
+- a.[^34] pour les réquisitions au registre foncier qui ne sont pas déjà contenues dans le justificatif relatif au titre: PDF/A munies de la signature électronique qualifiée conformément à l’art. 14, al. 2<sup>bis</sup>, du code des obligations (CO)[^35]; les données contenues dans la réquisition peuvent en outre être ajoutées en format XML;
+- b.[^36] pour les justificatifs relatifs au titre passés en la forme authentique: les formats prévus par l’ordonnance du DFJP du 8 décembre 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique (OAAE-DFJP)[^37];
 - c. pour les justificatifs relatifs au titre en la forme écrite, y compris les annexes: PDF/A munis d’une signature électronique qualifiée conformément à l’art. 14, al. 2<sup>bis</sup>, CO;
 - d. pour les demandes de délivrance d’un extrait du registre foncier ou d’un certificat d’inscription: PDF munies de la signature électronique qualifiée conformément à l’art. 14, al. 2<sup>bis</sup>, CO; demeurent réservées les requêtes émanant de participants authentifiés dans le cadre de procédures de transmission alternatives et de systèmes cantonaux d’informations du registre foncier.
 
@@ -271,14 +337,14 @@ Les formats de données autorisés pour les requêtes à l’office du registre 
 
 Les formats pour les notifications aux parties par l’office du registre foncier sont:
 
-- a. pour les certificats d’inscription et pour les avis relatifs à une écriture du registre foncier: PDF/A ou XML; sur demande du destinataire, le document PDF/A peut être muni d’une signature électronique qualifiée conformément à l’art. 14, al. 2<sup>bis</sup>, CO[^30]; des données en format XML peuvent y être ajoutées;
+- a. pour les certificats d’inscription et pour les avis relatifs à une écriture du registre foncier: PDF/A ou XML; sur demande du destinataire, le document PDF/A peut être muni d’une signature électronique qualifiée conformément à l’art. 14, al. 2<sup>bis</sup>, CO[^38]; des données en format XML peuvent y être ajoutées;
 - b. pour les fixations de délais ou les décisions de rejet: PDF/A munies d’une signature électronique qualifiée conformément à l’art. 14, al. 2<sup>bis</sup>, CO;
-- c.[^31] pour les extraits électroniques officiels: les formats prévus par l’OAAE-DFJP[^32];
-- d.[^33] pour les copies et extraits non légalisés: PDF ou XML; des données en format XML peuvent être ajoutées à l’extrait du registre foncier.
+- c.[^39] pour les extraits électroniques officiels: les formats prévus par l’OAAE-DFJP[^40];
+- d.[^41] pour les copies et extraits non légalisés: PDF ou XML; des données en format XML peuvent être ajoutées à l’extrait du registre foncier.
 
 ###### Art. 20 Formats de données admis
 
-<sup>1</sup> Les versions admises du format de données PDF/A figurent dans l’annexe de l’OAAE-DFJP[^34].[^35]
+<sup>1</sup> Les versions admises du format de données PDF/A figurent dans l’annexe de l’OAAE-DFJP[^42].[^43]
 
 <sup>2</sup> Les formats PDF et XML peuvent être utilisés dans n’importe laquelle de leurs versions courantes.
 
@@ -288,10 +354,10 @@ Les formats pour les notifications aux parties par l’office du registre foncie
 
 Le DFJP reconnaît une plateforme de messagerie alternative pour les communications et les transactions avec l’office du registre foncier lorsque celle-ci:
 
-- a. utilise pour la signature et le cryptage des certificats de machine (certificats SSL) émanant d’un fournisseur reconnu de services de certification (fournisseur reconnu) au sens de la loi du 19 décembre 2003 sur la signature électronique[^36];
+- a. utilise pour la signature et le cryptage des certificats de machine (certificats SSL) émanant d’un fournisseur reconnu de services de certification (fournisseur reconnu) au sens de la loi du 19 décembre 2003 sur la signature électronique[^44];
 - b. est en mesure de prouver quels documents ont été transmis ou utilisés pour la tâche spécifiée;
 - c. protège les requêtes et les notifications de manière appropriée contre des accès non autorisés de tiers;
-- d. est en mesure de communiquer conformément aux règles reconnues en matière de transmission sûre; dans ce cadre, l’état de la technique tel qu’il ressort en particulier des Standards eCH[^37] est pris en compte;
+- d. est en mesure de communiquer conformément aux règles reconnues en matière de transmission sûre; dans ce cadre, l’état de la technique tel qu’il ressort en particulier des Standards eCH[^45] est pris en compte;
 - e dispose de moyens ou de garantie financiers suffisants.
 
 ###### Art. 22 Procédure de reconnaissance
@@ -317,9 +383,9 @@ La demande doit être accompagnée:
 
 <sup>5</sup> Le DFJP retire la reconnaissance lorsqu’il constate que les conditions de reconnaissance ne sont plus remplies.
 
-<sup>6</sup> L’émolument pour la décision est calculé en fonction du temps consacré; le tarif horaire est de 250 francs. Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^38] sont applicables pour le surplus.
+<sup>6</sup> L’émolument pour la décision est calculé en fonction du temps consacré; le tarif horaire est de 250 francs. Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^46] sont applicables pour le surplus.
 
-# Section 11a[^39] Exigences techniques applicables à l’interface d’interrogation par l’intermédiaire du service de recherche d’immeubles et autorisation d’utiliser l’interface
+# Section 11a[^47] Exigences techniques applicables à l’interface d’interrogation par l’intermédiaire du service de recherche d’immeubles et autorisation d’utiliser l’interface
 
 ###### Art. 22a Exigences techniques
 
@@ -337,7 +403,7 @@ La demande d’autorisation d’utiliser l’interface d’interrogation par l�
 
 <sup>2</sup> La livraison comprend soit un seul fichier pour tout le canton, soit plusieurs fichiers relatifs, pour chacun d’entre eux, à une partie du canton (par ex. arrondissement du registre foncier).
 
-<sup>3</sup> La transmission des fichiers a lieu au moyen d’une liaison sécurisée par un programme informatique mis à disposition par la Confédération, par un certificat de signature conforme à la loi du 19 décembre 2003 sur la signature électronique[^40] ainsi que par un certificat d’authentification du même fournisseur.
+<sup>3</sup> La transmission des fichiers a lieu au moyen d’une liaison sécurisée par un programme informatique mis à disposition par la Confédération, par un certificat de signature conforme à la loi du 19 décembre 2003 sur la signature électronique[^48] ainsi que par un certificat d’authentification du même fournisseur.
 
 <sup>4</sup> Pour chacune des unités de son territoire, chaque canton désigne et annonce à l’OFJ une personne chargée de la sauvegarde à long terme des données, qui transmet à la Confédération le fichier qu’elle a signé et qui, par sa signature, confirme qu’il s’agit du lot de données du système du registre foncier à sauvegarder.
 
@@ -355,7 +421,7 @@ La demande d’autorisation d’utiliser l’interface d’interrogation par l�
 
 ###### Art. 25 Abrogation du droit en vigueur
 
-L’ordonnance technique du DFJP et du DDPS du 6 juin 2007 concernant le registre foncier[^41] est abrogée.
+L’ordonnance technique du DFJP et du DDPS du 6 juin 2007 concernant le registre foncier[^49] est abrogée.
 
 ###### Art. 26 Disposition transitoire
 
@@ -368,11 +434,17 @@ Les cantons mettent à disposition dans leurs systèmes informatiques au plus ta
 
 <sup>2</sup> Le DFJP peut prolonger les délais dans des cas motivés.
 
-###### Art. 26a[^42] Dispositions transitoires de la modification du 10 décembre 2021
+###### Art. 26a[^50] Dispositions transitoires de la modification du 10 décembre 2021
 
 <sup>1</sup> En dérogation à l’art. 8, al. 4, le modèle partiel obligatoire du registre des identifiants de personnes visé à l’art. 8, al. 3, let. a, ch. 3, doit avoir été introduit et être disponible au moment de l’entrée en vigueur de la modification du 10 décembre 2021.
 
 <sup>2</sup> En dérogation à l’art. 10, al. 5, les fonctionnalités de l’IPD-RF visées à l’art. 10, al. 1, let. e et f, doivent avoir été introduites et être disponibles au moment de l’entrée en vigueur de la modification du 10 décembre 2021.
+
+###### Art. 26b[^51] Dispositions transitoires relatives à la modification du 29 août 2023
+
+<sup>1</sup> L’OFRF et le service spécialisé Direction fédérale des mensurations cadastrales prescrivent un modèle de géodonnées du plan du registre foncier, applicable dès l’entrée en vigueur de la modification du 29 août 2023. Il s’inscrit dans le cadre du nouveau modèle de géodonnées de la mensuration officielle qui remplace le modèle de données selon l’art. 7 et l’annexe A de l’ordonnance technique du DDPS du 10 juin 1994 sur la mensuration officielle[^52].
+
+<sup>2</sup> Le passage au nouveau modèle de géodonnées doit intervenir le 31 décembre 2027 au plus tard. Le changement de modèle a lieu à la date fixée par le canton pour passer au nouveau modèle de géodonnées de la mensuration officielle. Les bases légales adaptées en conséquence par le canton doivent prendre effet à cette même date. <br>Les dispositions régissant l’ancien modèle de données s’appliquent jusqu’à cette échéance.
 
 ###### Art. 27 Entrée en vigueur
 
@@ -382,7 +454,7 @@ Annexe 1
 
 (art. 1, let. a, 2, al. 1, let. a, et art. 8)
 
-# Modèle de données pour le registre foncier MD-eGRIS, décrit en INTERLIS[^43]
+# Modèle de données pour le registre foncier MD-eGRIS, décrit en INTERLIS[^53]
 
 **Version eGRISDM21**
 
@@ -390,7 +462,7 @@ Annexe 2
 
 (art. 1, let. b, 3, al. 1, let. a, et art. 9)
 
-# Modèle de données pour la mensuration officielle et pour le registre foncier MD-IMO-RF, décrit en INTERLIS[^44]
+# Modèle de données pour la mensuration officielle et pour le registre foncier MD-IMO-RF, décrit en INTERLIS[^54]
 
 **Version MD-IMO-RF05**
 
@@ -398,7 +470,7 @@ Annexe 3
 
 (art. 1, let. c, 2, al. 1, let. c et h, 10)
 
-# Interface pour le prélèvement et l’échange des données du registre foncier IPD-RF, décrite en XML [^45]
+# Interface pour le prélèvement et l’échange des données du registre foncier IPD-RF, décrite en XML [^55]
 
 **GBDBS 2.1**
 
@@ -406,7 +478,7 @@ Annexe 4
 
 (art. 1, let. g, et 2, al. 1, let. d)
 
-# Catalogue de critères pour la reconnaissance de plateformes alternatives[^46]
+# Catalogue de critères pour la reconnaissance de plateformes alternatives[^56]
 
 Annexe 5
 
@@ -414,7 +486,7 @@ Annexe 5
 
 # Interfaces UPI (Unique Person Identification)
 
-| Désignation de l’interface | Norme technique sous-jacente[^47] |
+| Désignation de l’interface | Norme technique sous-jacente[^57] |
 |---|---|
 | «UPI Query Interface» | eCH-0085 |
 | «UPI Compare Interface» | eCH-0086 |
@@ -424,7 +496,7 @@ Annexe 6
 
 (art. 1, let. m, 2, al. 1, let. i, 10*a*, 10*b*)
 
-# Interface avec l’index de recherche du service de recherche d’immeubles[^48]
+# Interface avec l’index de recherche du service de recherche d’immeubles[^58]
 
 **Version 1.2**
 
@@ -432,14 +504,14 @@ Annexe 7
 
 (art. 1, let. n, 2, al. 1, let. j, 22*a*, 22*b*)
 
-# Interface d’interrogation par l’intermédiaire du service de recherche d’immeubles[^49]
+# Interface d’interrogation par l’intermédiaire du service de recherche d’immeubles[^59]
 
 **Version 1.0.0**
 
 [^1]: RS 210
 [^2]: RS 211.432.1
 [^3]: RS 211.432.2
-[^4]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 29 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 528).
 [^5]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
 [^6]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
 [^7]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
@@ -452,36 +524,46 @@ Annexe 7
 [^14]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
 [^15]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
 [^16]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^17]: Introduit par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 29 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 528).
 [^18]: Introduit par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^19]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^20]: Introduit par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^21]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^22]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^23]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^24]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^25]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
-[^26]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^27]: RS 220
-[^28]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^29]: RS 211.435.11
-[^30]: RS 220
-[^31]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^32]: RS 211.435.11
-[^33]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^34]: RS 211.435.11
-[^35]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^36]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
-[^37]: www.eCH.ch
-[^38]: RS 172.041.1
-[^39]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^40]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
-[^41]: [RO 2007 3353]
-[^42]: Introduit par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
-[^43]: La présente annexe n’est publiée ni au RO ni au RS. Elle peut être consultée à l’adresse suivante: www.bj.admin.ch > Thèmes > Economie > Registre foncier et registre des bateaux.
-[^44]: La présente annexe n’est publiée ni au RO ni au RS. Consultation: www.bj.admin.ch > Thèmes > Economie > Registre foncier & registre des bateaux.
-[^45]: La présente annexe n’est publiée ni au RO ni au RS. Elle peut être consultée à l’adresse suivante: www.bj.admin.ch > Thèmes > Economie > Registre foncier et registre des bateaux.
-[^46]: La présente annexe n’est publiée ni au RO ni au RS. Consultation: www.bj.admin.ch > Thèmes > Economie > Registre foncier & registre des bateaux.
-[^47]: Les spécifications peuvent être consultées et obtenues auprès de la Centrale de compensation CdC, Av. Edmond-Vaucher 18, case postale 3000, 1211 Genève 2, www.zas.admin.ch > Partenaires et institutions > Unique Person Identification (UPI) > Interface UPIServices, et auprès de l’association eCH, Mainaustrasse 30, 8008 Zurich, www.ech.ch.
-[^48]: La présente annexe n’est publiée ni au RO ni au RS. Elle peut être consultée à l’adresse suivante: www.bj.admin.ch > Thèmes > Economie > Registre foncier et registre des bateaux.
-[^49]: La présente annexe n’est publiée ni au RO ni au RS. Elle peut être consultée à l’adresse suivante: www.bj.admin.ch > Thèmes > Economie > Registre foncier et registre des bateaux.
+[^19]: Introduit par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^20]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^21]: Introduite par le ch. I de l’O du DFJP et du DDPS du 29 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 528).
+[^22]: RS 431.841
+[^23]: RS 510.625
+[^24]: Introduite par le ch. I de l’O du DFJP et du DDPS du 29 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 528).
+[^25]: RS 510.625
+[^26]: RS 431.841
+[^27]: Introduit par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^28]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^29]: Cet al. a été abrogé, sans être remplacé, avec effet au 1er juillet 2020.
+[^30]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^31]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^32]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^33]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch .
+[^34]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^35]: RS 220
+[^36]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^37]: RS 211.435.11
+[^38]: RS 220
+[^39]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^40]: RS 211.435.11
+[^41]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^42]: RS 211.435.11
+[^43]: Nouvelle teneur selon le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^44]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
+[^45]: www.eCH.ch
+[^46]: RS 172.041.1
+[^47]: Introduite par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^48]: [RO 2004 5085; 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
+[^49]: [RO 2007 3353]
+[^50]: Introduit par le ch. I de l’O du DFJP et du DDPS du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 919).
+[^51]: Introduit par le ch. I de l’O du DFJP et du DDPS du 29 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 528).
+[^52]: RO 1994 1864; 2003 514; 2008 2759
+[^53]: La présente annexe n’est publiée ni au RO ni au RS. Elle peut être consultée à l’adresse suivante: www.bj.admin.ch > Economie > Registre foncier et registre des bateaux > Bases légales.
+[^54]: La présente annexe n’est publiée ni au RO ni au RS. Consultation: www.bj.admin.ch > Economie > Registre foncier et registre des bateaux > Bases légales.
+[^55]: La présente annexe n’est publiée ni au RO ni au RS. Elle peut être consultée à l’adresse suivante: www.bj.admin.ch > Economie > Registre foncier et registre des bateaux > Bases légales.
+[^56]: La présente annexe n’est publiée ni au RO ni au RS. Consultation: www.bj.admin.ch > Economie > Registre foncier et registre des bateaux > Bases légales.
+[^57]: Les spécifications peuvent être consultées et obtenues auprès de la Centrale de compensation CdC, Av. Edmond-Vaucher 18, case postale 3000, 1211 Genève 2, www.zas.admin.ch > Partenaires et institutions > Unique Person Identification (UPI) > Interface UPIServices, et auprès de l’association eCH, Mainaustrasse 30, 8008 Zurich, www.ech.ch .
+[^58]: La présente annexe n’est publiée ni au RO ni au RS. Elle peut être consultée à l’adresse suivante: www.bj.admin.ch > Economie > Registre foncier et registre des bateaux > Bases légales.
+[^59]: La présente annexe n’est publiée ni au RO ni au RS. Elle peut être consultée à l’adresse suivante: www.bj.admin.ch > Economie > Registre foncier et registre des bateaux > Bases légales.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/3"
 title: "Ordinanza tecnica del DFGP e del DDPS del 28 dicembre 2012 sul registro fondiario (OTRF)"
 short: "OTRF"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/3/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2013-3-20230101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/3/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2013-3-20240101-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza tecnica del DFGP e del DDPS<br>sul registro fondiario
 
 (OTRF)
 
-del 28 dicembre 2012 (Stato 1° gennaio 2023)
+del 28 dicembre 2012 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale di giustizia e polizia (DFGP) e <br>il Dipartimento federale della difesa, della protezione della popolazione e <br>dello sport (DDPS),
 
-visti gli articoli 949*a* capoverso 3 e 949*c* del Codice civile[^1];<br>visti gli articoli 19 capoverso 4, 23*e*, 34*b* capoverso 7, 34*c* capoverso 5, 40 capoverso 2 e 41 capoverso 1 dell’ordinanza del 23 settembre 2011[^2] sul registro fondiario (ORF);<br>visto l’articolo 6*a* capoverso 2 dell’ordinanza del 18 novembre 1992[^3] concernente la misurazione ufficiale (OMU)*,*[^4]
+visti gli articoli 949*a* capoverso 3 e 949*c* del Codice civile (CC)[^1]; <br>visti gli articoli 19 capoverso 4, 23*e*, 34*b* capoverso 7, 34*c* capoverso 5, 40 capoverso 2 e 41 capoverso 1 dell’ordinanza del 23 settembre 2011[^2] sul registro fondiario (ORF); <br>visti gli articoli 7 capoverso 5 e 46 capoverso 1 dell’ordinanza del 18 novembre 1992[^3] concernente la misurazione ufficiale (OMU),[^4]
 
 ordinano:
 
@@ -84,9 +84,9 @@ Per lo scambio di dati tra la misurazione ufficiale e il registro fondiario, il 
 
 <sup>2</sup> Con la collaborazione dei Cantoni, dei produttori del sistema e di altri partecipanti, l’UFRF elabora una pianificazione per lo sviluppo del registro fondiario informatizzato e il suo collegamento con altri sistemi. Adegua annualmente tale pianificazione.
 
-###### Art. 5 UFRF e Direzione federale delle misurazioni catastali
+###### Art. 5[^17] UFRF e servizio specializzato Direzione federale delle misurazioni catastali
 
-<sup>1</sup> L’UFRF e la Direzione federale delle misurazioni catastali (D+M) sono incaricati di diffondere il MDMURF e l’IMURF nonché la relativa documentazione.
+<sup>1</sup> L’UFRF e il servizio specializzato Direzione federale delle misurazioni catastali sono incaricati di diffondere il MDMURF e l’IMURF nonché la relativa documentazione.
 
 <sup>2</sup> Garantiscono lo sviluppo del MDMURF, con la collaborazione dei Cantoni e dei produttori del sistema.
 
@@ -98,17 +98,83 @@ Per lo scambio di dati tra la misurazione ufficiale e il registro fondiario, il 
 
 <sup>3</sup> Garantiscono lo scambio di dati tra il registro fondiario e la misurazione ufficiale nella misura prevista dal MDMURF.
 
-<sup>4</sup> Realizzano le interfacce UPI indicate nell’allegato 5 nella misura in cui gli uffici del registro fondiario non ottengano i dati per l’attribuzione del numero AVS da una fonte di dati di cui all’articolo 23*b*lettera b ORF.[^17]
+<sup>4</sup> Realizzano le interfacce UPI indicate nell’allegato 5 nella misura in cui gli uffici del registro fondiario non ottengano i dati per l’attribuzione del numero AVS da una fonte di dati di cui all’articolo 23*b*lettera b ORF.[^18]
 
-<sup>5</sup> Garantiscono l’accesso mediante l’IEDRF da parte del servizio di ricerca di fondi ai dati giuridicamente efficaci iscritti nel libro mastro e ai dati del registro degli identificatori di persone.[^18]
+<sup>5</sup> Garantiscono l’accesso mediante l’IEDRF da parte del servizio di ricerca di fondi ai dati giuridicamente efficaci iscritti nel libro mastro e ai dati del registro degli identificatori di persone.[^19]
 
 # Sezione 3: Linguaggio di descrizione dei dati
 
 ###### Art. 7
 
-<sup>1</sup> L’eGRISMD e il MDMURF sono descritti nel linguaggio di descrizione INTERLIS conformemente alla norma svizzera SN 612031, edizione 2006‑05[^19].
+<sup>1</sup> L’eGRISMD e il MDMURF sono descritti nel linguaggio di descrizione INTERLIS conformemente alla norma svizzera SN 612031, edizione 2006‑05[^20].
 
 <sup>2</sup> L’IEDRF è descritto in XML.
+
+# Sezione 3a:[^21] Piano per il registro fondiario
+
+###### Art. 7a Contenuto
+
+Il piano per il registro fondiario secondo l’articolo 7 OMU contiene i seguenti dati della misurazione ufficiale:
+
+- a. i punti e le linee di confine dei beni immobili, dei diritti per sé stanti e permanenti costituiti sui fondi e differenziati secondo la superficie nonché le miniere;
+- b. i territori interessati da spostamenti di terreno permanenti (art. 660*a* CC);
+- c. i punti fissi;
+- d. gli edifici esistenti secondo gli articoli 2 lettera b e 7 capoverso 1 lettera b dell’ordinanza del 9 giugno 2017[^22] sul Registro federale degli edifici e delle abitazioni (OREA) nonché gli altri impianti e costruzioni esistenti;
+- e. le caratteristiche della superficie terrestre;
+- f. i confini giurisdizionali;
+- g. gli indirizzi degli edifici secondo gli articoli 26*b* e 26*c* dell’ordinanza del 21 maggio 2008[^23] sui nomi geografici (ONGeo);
+- h. altri oggetti, nella misura in cui sono rilevanti per lo sfruttamento del fondo;
+- i. i nomi geografici.
+
+###### Art. 7b Precisione e attendibilità
+
+L’UFRF e il servizio specializzato Direzione federale delle misurazioni catastali stabiliscono in istruzioni comuni i requisiti di precisione e attendibilità del piano per il registro fondiario per i confini di:
+
+- a. beni immobili;
+- b. diritti per sé stanti e permanenti costituiti sui fondi e differenziati secondo la superficie;
+- c. miniere;
+- d. territori interessati da spostamenti di terreno permanenti.
+
+# Sezione 3b:[^24] Documenti della misurazione ufficiale per la tenuta del registro fondiario
+
+###### Art. 7c Descrizione del fondo
+
+<sup>1</sup>
+
+La descrizione del fondo comprende:
+
+- a. il nome del Comune;
+- b. la superficie in metri quadrati, il numero e l’E‑GRID del fondo o del diritto per sé stante e permanente;
+- c. un’informazione adeguata sull’ubicazione degli oggetti interessati, come il nome locale o il nome della via;
+- d. gli indirizzi degli edifici secondo gli articoli 26*b* e 26*c* ONGeo[^25];
+- e. una lista degli edifici esistenti secondo gli articoli 2 lettera b e 7 capoverso 1 lettera b OREA[^26] nonché degli altri impianti e costruzioni esistenti;
+- f. indicazioni sulle caratteristiche della superficie terrestre.
+
+<sup>2</sup> La descrizione del fondo deve essere datata.
+
+###### Art. 7d Documenti di mutazione
+
+<sup>1</sup> I documenti di mutazione sono costituiti dal piano di mutazione e dalla tabella di mutazione. Forniscono informazioni sulle modifiche intervenute nell’andamento dei confini dei beni immobili e dei diritti per sé stanti e permanenti costituiti sui fondi nonché sulle modifiche spaziali delle miniere.
+
+<sup>2</sup>
+
+Il piano di mutazione contiene segnatamente:
+
+- a. il nome del Comune e il numero della mutazione;
+- b. il vecchio e il nuovo stato delle linee di confine con la messa in evidenza grafica delle modifiche previste;
+- c. il vecchio e il nuovo numero del fondo;
+- d. un’informazione adeguata sulla localizzazione, per esempio il nome locale o il nome della strada;
+- e. la direzione del nord, la scala del piano;
+- f. la data d’esecuzione e la firma dell’ingegnere geometra.
+
+<sup>3</sup>
+
+La tabella di mutazione contiene segnatamente:
+
+- a. il nome del Comune e il numero di mutazione;
+- b. le indicazioni sulla superficie aggiunta o tolta ai beni immobili o ai diritti per sé stanti e permanenti, in metri quadrati;
+- c. le eventuali differenze di arrotondamento;
+- d. la data d’esecuzione e la firma dell’ingegnere geometra.
 
 # Sezione 4: Il modello di dati per il registro fondiario
 
@@ -126,7 +192,7 @@ L’eGRISMD comprende i modelli parziali seguenti:
   modelli parziali obbligatori:
   - 1. libro mastro con le pertinenti tabelle dei codici,
   - 2. libro giornale con le pertinenti tabelle dei codici,
-  - 3.[^20] registro degli identificatori di persone con le pertinenti tabelle dei codici;
+  - 3.[^27] registro degli identificatori di persone con le pertinenti tabelle dei codici;
 - b.
   modelli parziali facoltativi:
   - 1. dati personali di base,
@@ -134,7 +200,7 @@ L’eGRISMD comprende i modelli parziali seguenti:
 
 <sup>4</sup> Le parti obbligatorie dell’eGRISMD devono essere installate e messe a disposizione nella loro versione in vigore in tutti i sistemi del registro fondiario entro 24 mesi dall’entrata in vigore.
 
-# Sezione 4a:[^21] Procedura di ripresa e aggiornamento dei dati; protocollazione
+# Sezione 4a:[^28] Procedura di ripresa e aggiornamento dei dati; protocollazione
 
 ###### Art. 8a Procedura di ripresa e aggiornamento dei dati
 
@@ -180,11 +246,11 @@ Il MDMURF è suddiviso nei seguenti modelli parziali:
 L’IEDRF consente:
 
 - a. il trasferimento dei dati giuridicamente efficaci e di quelli cancellati del libro mastro, del libro giornale e dei documenti giustificativi in una forma strutturata ed elettronicamente leggibile;
-- b. l’allestimento dell’indice svizzero dei fondi secondo l’articolo 27 capoverso 3 ORF;
+- b. l’allestimento dell’indice svizzero dei fondi secondo l’articolo 27 capoverso 3 ORF[^29];
 - c. l’esportazione dei dati giuridicamente efficaci e di quelli cancellati del libro mastro per la salvaguardia a lungo termine da parte della Confederazione;
 - d. la comunicazione elettronica con gli uffici del registro fondiario;
-- e.[^22] la consultazione, da parte del servizio di ricerca di fondi, dei dati giuridicamente efficaci iscritti nel libro mastro e dei dati del registro degli identificatori di persone;
-- f.[^23] la trasmissione dei dati d’identificazione dell’autorità che effettua un’interrogazione mediante il servizio di ricerca di fondi.
+- e.[^30] la consultazione, da parte del servizio di ricerca di fondi, dei dati giuridicamente efficaci iscritti nel libro mastro e dei dati del registro degli identificatori di persone;
+- f.[^31] la trasmissione dei dati d’identificazione dell’autorità che effettua un’interrogazione mediante il servizio di ricerca di fondi.
 
 <sup>2</sup> Per quanto concerne il contenuto e il livello di dettaglio, la struttura dei dati è retta dal modello di dati eGRISMD.
 
@@ -194,7 +260,7 @@ L’IEDRF consente:
 
 <sup>5</sup> L’IEDRF deve essere installata e messa a disposizione nella sua versione in vigore in tutti i sistemi del registro fondiario entro 24 mesi dall’entrata in vigore.
 
-# Sezione 6a:[^24] L’interfaccia con l’indice di ricerca del servizio di ricerca di fondi
+# Sezione 6a:[^32] L’interfaccia con l’indice di ricerca del servizio di ricerca di fondi
 
 ###### Art. 10a Interfaccia con l’indice di ricerca
 
@@ -208,7 +274,7 @@ Il sistema cantonale trasmette mediante l’interfaccia all’indice di ricerca 
 
 ###### Art. 11 Definizione
 
-L’IMURF è definita mediante il MDMURF e il formato di trasferimento risultante dal MDMURF e dalla SN 612031, edizione 2006‑05[^25].
+L’IMURF è definita mediante il MDMURF e il formato di trasferimento risultante dal MDMURF e dalla SN 612031, edizione 2006‑05[^33].
 
 ###### Art. 12 Impiego
 
@@ -262,8 +328,8 @@ I sistemi informatici impiegati per la tenuta del registro fondiario e per la mi
 
 I formati di dati ammessi per le richieste destinate all’ufficio del registro fondiario sono:
 
-- a.[^26] per le notificazioni dell’iscrizione nel registro fondiario che non sono già contenute nell’attestazione del titolo giuridico: PDF/A provvisto di firma elettronica qualificata ai sensi dell’articolo 14 capoverso 2<sup>bis</sup> del Codice delle obbligazioni (CO)[^27]; i dati contenuti nella notificazione possono inoltre essere allegati in formato XML;
-- b.[^28] per le attestazioni del titolo giuridico documentate da un atto pubblico: i formati secondo l’ordinanza del DFGP dell’8 dicembre 2017[^29] sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE‑DFGP);
+- a.[^34] per le notificazioni dell’iscrizione nel registro fondiario che non sono già contenute nell’attestazione del titolo giuridico: PDF/A provvisto di firma elettronica qualificata ai sensi dell’articolo 14 capoverso 2<sup>bis</sup> del Codice delle obbligazioni (CO)[^35]; i dati contenuti nella notificazione possono inoltre essere allegati in formato XML;
+- b.[^36] per le attestazioni del titolo giuridico documentate da un atto pubblico: i formati secondo l’ordinanza del DFGP dell’8 dicembre 2017[^37] sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE‑DFGP);
 - c. per le attestazioni del titolo giuridico in forma scritta, allegati inclusi: PDF/A provvisto di firma elettronica qualificata ai sensi dell’articolo 14 capoverso 2<sup>bis</sup> CO;
 - d. per le domande di rilascio di un estratto del registro fondiario o di un’attestazione dell’iscrizione: PDF provvisto di firma elettronica qualificata ai sensi dell’articolo 14 capoverso 2<sup>bis</sup> CO; sono fatte salve le domande di partecipanti autentificati nell’ambito di procedure alternative di trasmissione e di sistemi cantonali d’informazione del registro fondiario.
 
@@ -271,14 +337,14 @@ I formati di dati ammessi per le richieste destinate all’ufficio del registro 
 
 I formati per le notifiche dell’ufficio del registro fondiario alle parti sono:
 
-- a. per le attestazioni dell’iscrizione e gli avvisi delle operazioni effettuate nel registro fondiario: PDF/A o XML; su richiesta del destinatario il documento in formato PDF/A può essere provvisto di firma elettronica qualificata ai sensi dell’articolo 14 capoverso 2<sup>bis</sup> CO[^30]; al documento possono inoltre essere allegati dati in formato XML;
+- a. per le attestazioni dell’iscrizione e gli avvisi delle operazioni effettuate nel registro fondiario: PDF/A o XML; su richiesta del destinatario il documento in formato PDF/A può essere provvisto di firma elettronica qualificata ai sensi dell’articolo 14 capoverso 2<sup>bis</sup> CO[^38]; al documento possono inoltre essere allegati dati in formato XML;
 - b. per fissare i termini e per le decisioni di rifiuto: PDF/A provvisto di firma elettronica qualificata ai sensi dell’articolo 14 capoverso 2<sup>bis</sup> CO;
-- c.[^31] per gli estratti pubblici in forma elettronica: i formati secondo l’OAPuE‑DFGP[^32];
-- d.[^33] per le copie e gli estratti non autenticati: PDF o XML; all’estratto del registro fondiario possono inoltre essere allegati dati in formato XML.
+- c.[^39] per gli estratti pubblici in forma elettronica: i formati secondo l’OAPuE‑DFGP[^40];
+- d.[^41] per le copie e gli estratti non autenticati: PDF o XML; all’estratto del registro fondiario possono inoltre essere allegati dati in formato XML.
 
 ###### Art. 20 Formati ammessi di dati
 
-<sup>1</sup> Le versioni ammesse del formato di dati PDF/A sono rette dall’allegato dell’OAPuE‑DFGP [^34].[^35]
+<sup>1</sup> Le versioni ammesse del formato di dati PDF/A sono rette dall’allegato dell’OAPuE‑DFGP [^42].[^43]
 
 <sup>2</sup> I formati PDF e XML possono essere utilizzati in tutte le versioni in uso.
 
@@ -288,10 +354,10 @@ I formati per le notifiche dell’ufficio del registro fondiario alle parti sono
 
 Una piattaforma alternativa per la comunicazione elettronica con l’ufficio del registro fondiario è riconosciuta se:
 
-- a. per la firma e il criptaggio applica certificati macchina (certificati SSL) che provengono da un prestatore di servizi di certificazione riconosciuto secondo la legge del 19 dicembre 2003[^36] sulla firma elettronica (prestatore riconosciuto);
+- a. per la firma e il criptaggio applica certificati macchina (certificati SSL) che provengono da un prestatore di servizi di certificazione riconosciuto secondo la legge del 19 dicembre 2003[^44] sulla firma elettronica (prestatore riconosciuto);
 - b. può attestare quali documenti sono stati trasmessi o sono stati utilizzati per il disbrigo dei compiti specificati;
 - c. protegge adeguatamente le richieste e le notifiche dall’accesso non autorizzato da parte di terzi;
-- d. è in grado di comunicare conformemente alle regole riconosciute in materia di trasmissione sicura; tiene conto dello stato della tecnica come espresso in particolare negli standard eCH[^37];
+- d. è in grado di comunicare conformemente alle regole riconosciute in materia di trasmissione sicura; tiene conto dello stato della tecnica come espresso in particolare negli standard eCH[^45];
 - e. possiede risorse o garanzie finanziarie sufficienti.
 
 ###### Art. 22 Procedura di riconoscimento
@@ -317,9 +383,9 @@ Alla domanda vanno allegati:
 
 <sup>5</sup> Il DFGP revoca il riconoscimento se constata che le condizioni di riconoscimento non sono più adempiute.
 
-<sup>6</sup> L’emolumento per la decisione è calcolato in base al dispendio di tempo; la tariffa oraria ammonta a 250 franchi. Per il rimanente, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^38] sugli emolumenti.
+<sup>6</sup> L’emolumento per la decisione è calcolato in base al dispendio di tempo; la tariffa oraria ammonta a 250 franchi. Per il rimanente, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^46] sugli emolumenti.
 
-# Sezione 11a:[^39] Requisiti tecnici dell’interfaccia per le interrogazioni mediante il servizio di ricerca di fondi e autorizzazione all’uso dell’interfaccia
+# Sezione 11a:[^47] Requisiti tecnici dell’interfaccia per le interrogazioni mediante il servizio di ricerca di fondi e autorizzazione all’uso dell’interfaccia
 
 ###### Art. 22a Requisiti tecnici
 
@@ -337,7 +403,7 @@ La domanda di autorizzazione dell’uso dell’interfaccia per le interrogazioni
 
 <sup>2</sup> La consegna comprende un file per tutto il Cantone oppure svariati file, ciascuno relativo a una parte del Cantone (p. es. circondario del registro fondiario).
 
-<sup>3</sup> I file sono trasmessi mediante un collegamento sicuro con un programma informatico messo a disposizione dalla Confederazione, mediante un certificato qualificato ai sensi della legge del 19 dicembre 2003[^40] sulla firma elettronica e un certificato di autentificazione del medesimo prestatore.
+<sup>3</sup> I file sono trasmessi mediante un collegamento sicuro con un programma informatico messo a disposizione dalla Confederazione, mediante un certificato qualificato ai sensi della legge del 19 dicembre 2003[^48] sulla firma elettronica e un certificato di autentificazione del medesimo prestatore.
 
 <sup>4</sup> Per ciascuna unità del loro territorio, i Cantoni designano e notificano all’UFG una persona incaricata della salvaguardia a lungo termine dei dati, che trasmette alla Confederazione il file da essa firmato e conferma, con la sua firma, che si tratta dell’insieme di dati del sistema del registro fondiario da salvaguardare.
 
@@ -355,7 +421,7 @@ La domanda di autorizzazione dell’uso dell’interfaccia per le interrogazioni
 
 ###### Art. 25 Diritto previgente: abrogazione
 
-L’ordinanza tecnica del DFGP e del DDPS del 6 giugno 2007[^41] sul registro fondiario è abrogata.
+L’ordinanza tecnica del DFGP e del DDPS del 6 giugno 2007[^49] sul registro fondiario è abrogata.
 
 ###### Art. 26 Disposizione transitoria
 
@@ -368,11 +434,17 @@ I Cantoni devono rendere disponibili nei loro sistemi informatici entro il 1° g
 
 <sup>2</sup> In casi motivati, il DFGP può prorogare i termini.
 
-###### Art. 26a[^42] Disposizioni transitorie della modifica del 10 dicembre 2021
+###### Art. 26a[^50] Disposizioni transitorie della modifica del 10 dicembre 2021
 
 <sup>1</sup> In deroga all’articolo 8 capoverso 4, il modello parziale obbligatorio del registro degli identificatori di persone di cui all’articolo 8 capoverso 3 lettera a numero 3 deve essere stato installato ed essere disponibile al momento dell’entrata in vigore della modifica del 10 dicembre 2021.
 
 <sup>2</sup> In deroga all’articolo 10 capoverso 5, le funzionalità dell’IEDRF di cui all’articolo 10 capoverso 1 lettere e ed f devono essere state installate ed essere disponibili al momento dell’entrata in vigore della modifica del 10 dicembre 2021.
+
+###### Art. 26b[^51] Disposizioni transitorie per la modifica del 29 agosto 2023
+
+<sup>1</sup> L’UFRF e il servizio specializzato Direzione federale delle misurazioni catastali prescrivono, per il momento dell’entrata in vigore della modifica del 29 agosto 2023 nell’ambito del nuovo modello di geodati della misurazione ufficiale, un modello di geodati del piano per il registro fondiario che sostituisce il modello di dati della misurazione ufficiale di cui all’articolo 7 e all’allegato A dell’ordinanza tecnica del DDPS del 10 giugno 1994[^52] sulla misurazione ufficiale.
+
+<sup>2</sup> Il passaggio al nuovo modello di geodati deve essere completato entro il 31 dicembre 2027. La data del cambio di modello corrisponde al momento stabilito dal Cantone per il passaggio al nuovo modello di geodati della misurazione ufficiale. Il Cantone adegua le sue basi legali in tale data. Fino al momento del cambio di modello, continuano a valere le disposizioni relative al modello di dati precedente.
 
 ###### Art. 27 Entrata in vigore
 
@@ -382,7 +454,7 @@ Allegato 1
 
 (art. 1 lett. a, 2 cpv. 1 lett. a e 8)
 
-# Descrizione in INTERLIS del modello di dati per il registro fondiario eGRISMD[^43]
+# Descrizione in INTERLIS del modello di dati per il registro fondiario eGRISMD[^53]
 
 **Versione eGRISDM21**
 
@@ -390,7 +462,7 @@ Allegato 2
 
 (art. 1 lett. b, 3 cpv. 1 lett. a e art. 9)
 
-# Descrizione in INTERLIS del modello di dati per lo scambio di dati tra la misurazione ufficiale e il registro fondiario MDMURF[^44]
+# Descrizione in INTERLIS del modello di dati per lo scambio di dati tra la misurazione ufficiale e il registro fondiario MDMURF[^54]
 
 **Versione MDMURF05**
 
@@ -398,7 +470,7 @@ Allegato 3
 
 (art. 1 lett. c, 2 cpv. 1 lett. c e h, 10)
 
-# Descrizione in XML dell’interfaccia per l’estrazione e lo scambio di dati del registro fondiario IEDRF[^45]
+# Descrizione in XML dell’interfaccia per l’estrazione e lo scambio di dati del registro fondiario IEDRF[^55]
 
 **Versione IEDRF 2.1**
 
@@ -406,7 +478,7 @@ Allegato 4
 
 (art. 1 lett. g e 2 cpv. 1 lett. d)
 
-# Catalogo di criteri per il riconoscimento<br>di piattaforme alternative[^46]
+# Catalogo di criteri per il riconoscimento<br>di piattaforme alternative[^56]
 
 Allegato 5
 
@@ -414,7 +486,7 @@ Allegato 5
 
 # Interfacce UPI (Unique Person Identification)
 
-| Designazione dell’interfaccia | Norme tecniche soggiacenti[^47] |
+| Designazione dell’interfaccia | Norme tecniche soggiacenti[^57] |
 |---|---|
 | «UPI Query Interface» | eCH-0085 |
 | «UPI Compare Interface» | eCH-0086 |
@@ -424,7 +496,7 @@ Allegato 6
 
 (art. 1 lett. m, 2 cpv. 1 lett. i, 10*a*, 10*b*)
 
-# Interfaccia mediante la quale il servizio di ricerca di fondi riceve dai sistemi cantonali i contenuti dell’indice di ricerca[^48]
+# Interfaccia mediante la quale il servizio di ricerca di fondi riceve dai sistemi cantonali i contenuti dell’indice di ricerca[^58]
 
 **Versione 1.2**
 
@@ -432,14 +504,14 @@ Allegato 7
 
 (art. 1 lett. n, 2 cpv. 1 lett. j, 22*a*, 22*b*)
 
-# Interfaccia per le interrogazioni mediante il servizio di ricerca di fondi[^49]
+# Interfaccia per le interrogazioni mediante il servizio di ricerca di fondi[^59]
 
 **Versione 1.0.0**
 
 [^1]: RS 210
 [^2]: RS 211.432.1
 [^3]: RS 211.432.2
-[^4]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^4]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 29 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 528).
 [^5]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
 [^6]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
 [^7]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
@@ -452,36 +524,46 @@ Allegato 7
 [^14]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
 [^15]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
 [^16]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^17]: Introdotto dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^17]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 29 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 528).
 [^18]: Introdotto dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^19]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^20]: Introdotto dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^21]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^22]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^23]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^24]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^25]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^26]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^27]: RS 220
-[^28]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^29]: RS 211.435.11
-[^30]: RS 220
-[^31]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^32]: RS 211.435.11
-[^33]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^34]: RS 211.435.11
-[^35]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^36]: [RU 2004 5085, 2008 3437 II 55. RU 2016 4651 all. n. I]. Vedi ora la L del 18 mar. 2016 (RS 943.03).
-[^37]: www.eCH.ch
-[^38]: RS 172.041.1
-[^39]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^40]: [RU 2004 5085, 2008 3437 II 55. RU 2016 4651 all. n. I]. Vedi ora la L del 18 mar. 2016 (RS 943.03).
-[^41]: [RU 2007 3353]
-[^42]: Introdotto dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
-[^43]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > temi > economia > registro fondiario & registro del naviglio.
-[^44]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > temi > economia > registro fondiario & registro del naviglio.
-[^45]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > temi > economia > registro fondiario & registro del naviglio.
-[^46]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > temi > economia > registro fondiario & registro del naviglio.
-[^47]: La specificazione può essere consultata e ottenuta presso l’Ufficio centrale di compensazione (UCC), Av. Edmond-Vaucher 18, casella postale 3000, 1211 Ginevra 2, www.zas.admin.ch > Partner e Istituzioni > Unique Person Identification (UPI) > Interfaccia UPIServices e presso l’associazione eCH, Mainaustrasse 30, 8008 Zurigo, www.ech.ch.
-[^48]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > temi > economia > registro fondiario & registro del naviglio.
-[^49]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > temi > economia > registro fondiario & registro del naviglio.
+[^19]: Introdotto dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^20]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^21]: Introdotta dal n. I dell’O del DFGP e del DDPS del 29 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 528).
+[^22]: RS 431.841
+[^23]: RS 510.625
+[^24]: Introdotta dal n. I dell’O del DFGP e del DDPS del 29 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 528).
+[^25]: RS 510.625
+[^26]: RS 431.841
+[^27]: Introdotto dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^28]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^29]: Questo cpv. è stato abrogato senza sostituzione con effetto dal 1° luglio 2020.
+[^30]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^31]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^32]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^33]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^34]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^35]: RS 220
+[^36]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^37]: RS 211.435.11
+[^38]: RS 220
+[^39]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^40]: RS 211.435.11
+[^41]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^42]: RS 211.435.11
+[^43]: Nuovo testo giusta il n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^44]: [RU 2004 5085, 2008 3437 II 55. RU 2016 4651 all. n. I]. Vedi ora la L del 18 mar. 2016 (RS 943.03).
+[^45]: www.eCH.ch
+[^46]: RS 172.041.1
+[^47]: Introdotta dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^48]: [RU 2004 5085, 2008 3437 II 55. RU 2016 4651 all. n. I]. Vedi ora la L del 18 mar. 2016 (RS 943.03).
+[^49]: [RU 2007 3353]
+[^50]: Introdotto dal n. I dell’O del DFGP e del DDPS del 10 dic. 2021, in vigore dal 1° gen. 2023 (RU 2021 919).
+[^51]: Introdotto dal n. I dell’O del DFGP e del DDPS del 29 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 528).
+[^52]: RU 1994 1864; 2003 514; 2008 2759
+[^53]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > Economia > Registro fondiario e registro del naviglio > Basi legali.
+[^54]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > Economia > Registro fondiario e registro del naviglio > Basi legali.
+[^55]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > Economia > Registro fondiario e registro del naviglio > Basi legali.
+[^56]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > Economia > Registro fondiario e registro del naviglio > Basi legali.
+[^57]: La specificazione può essere consultata e ottenuta presso l’Ufficio centrale di compensazione (UCC), Av. Edmond-Vaucher 18, casella postale 3000, 1211 Ginevra 2, www.zas.admin.ch > Partner e Istituzioni > Unique Person Identification (UPI) > Interfaccia UPIServices e presso l’associazione eCH, Mainaustrasse 30, 8008 Zurigo, www.ech.ch .
+[^58]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > Economia > Registro fondiario e registro del naviglio > Basi legali.
+[^59]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > Economia > Registro fondiario e registro del naviglio > Basi legali.
