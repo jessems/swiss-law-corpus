@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/727"
 title: "Verordnung vom 23. Oktober 2013 über Höchstbestände in der Fleisch- und Eierproduktion (Höchstbestandesverordnung, HBV)"
 short: "HBV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2013-727-20160101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2013-727-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Höchstbestände in der Fleisch- und Eierproduktion
 
 (Höchstbestandesverordnung, HBV)
 
-vom 23. Oktober 2013 (Stand am 1. Januar 2016)
+vom 23. Oktober 2013 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -67,17 +67,17 @@ Für die Berechnung des zulässigen Gesamtbestandes im Sinne von Artikel 46 Absa
 - a. die zur Remontierung des eigenen Bestandes bestimmten Remonten: bis zu einem Drittel des Zuchtsauenbestandes, jedoch höchstens 80 Tiere;
 - b. Ferkel bis 35 kg, die im eigenen Betrieb produziert werden.
 
-###### Art. 4 Betriebsgemeinschaften und Betriebszweiggemeinschaften
+###### Art. 4[^3] Betriebsgemeinschaften und Betriebszweiggemeinschaften
 
-Bei Betriebsgemeinschaften und Betriebszweiggemeinschaften gelten die Bestände nach den Artikeln 2 und 3 einzeln für jeden beteiligten Betrieb.
+Bei Betriebsgemeinschaften und Betriebszweiggemeinschaften werden für die Berechnung der Höchstbestände und des zulässigen Gesamtbestands die in den Artikeln 2 und 3 genannten Zahlen mit der Anzahl der beteiligten Betriebe multipliziert.
 
 # 3. Abschnitt: Betriebe, die den ökologischen Leistungsnachweis erbringen, <br>ohne dass sie Hofdünger abgeben
 
-###### Art. 5 Zulässige Bestände
+###### Art. 5[^4] Zulässige Bestände
 
-<sup>1</sup> Das BLW bewilligt Betrieben, die den ökologischen Leistungsnachweis erbringen, ohne dass sie Hofdünger abgeben, auf Gesuch hin höhere Bestände als diejenigen nach Artikel 2.
+<sup>1</sup> Das Bundesamt für Landwirtschaft (BLW) bewilligt Betrieben, die den ökologischen Leistungsnachweis erbringen, ohne dass sie Hofdünger abgeben, auf Gesuch hin höhere Bestände als diejenigen nach Artikel 2.
 
-<sup>2</sup> Es bewilligt dem Betrieb höchstens die Bestände, die es ermöglichen, mit dem anfallenden Hofdünger eine Phosphorbilanz nach den Anforderungen von Anhang 1 Ziffern 2.1.4 und 2.1.5 der Direktzahlungsverordnung vom 23. Oktober 2013[^3] einzuhalten.
+<sup>2</sup> Es bewilligt dem Betrieb höchstens die Bestände, die es ermöglichen, mit dem anfallenden Hofdünger eine Phosphorbilanz nach den Anforderungen von Anhang 1 Ziffer 2.1.5 der Direktzahlungsverordnung vom 23. Oktober 2013[^5] einzuhalten.
 
 ###### Art. 6 Gesuch
 
@@ -176,7 +176,7 @@ Ein Entzug der Bewilligung ist jederzeit möglich, wenn Vorschriften des Tier- o
 
 ###### Art. 18
 
-<sup>1</sup> Betriebe, die im Jahr 1994 Beiträge nach der Betriebs-Stilllegungsverordnung vom 13. Januar 1993[^4] erhalten haben, dürfen während 20 Jahren nach dem Abbau der Bestände oder der Stilllegung der Produktion, die Bestände nur aufstocken beziehungsweise die Produktion nur wieder aufnehmen, wenn das BLW dies bewilligt hat.
+<sup>1</sup> Betriebe, die im Jahr 1994 Beiträge nach der Betriebs-Stilllegungsverordnung vom 13. Januar 1993[^6] erhalten haben, dürfen während 20 Jahren nach dem Abbau der Bestände oder der Stilllegung der Produktion, die Bestände nur aufstocken beziehungsweise die Produktion nur wieder aufnehmen, wenn das BLW dies bewilligt hat.
 
 <sup>2</sup> Das BLW kann eine Bewilligung zur Wiederaufstockung der Bestände oder zur Wiederaufnahme der Produktion erteilen, sobald der bei der Stilllegung ausgerichtete Beitrag für die Baukonstruktion anteilsmässig zurückerstattet ist. Dabei werden pro Jahr, das seit der Auszahlung des Beitrages vergangen ist, 5 Prozent erlassen.
 
@@ -218,9 +218,9 @@ Die Abgabe beträgt pro Jahr je zu viel gehaltenes Tier:
 
 # 7. Abschnitt: Bewilligung von Neu- und Umbauten
 
-###### Art. 21
+###### Art. 21[^7]
 
-Die zuständigen kantonalen Behörden bewilligen Neu- und Umbauten maximal für die Bestände nach den Artikeln 2 und 3, es sei denn, das BLW hat vorgängig gestützt auf Artikel 5, 10 oder 12 einen höheren Bestand bewilligt.
+Die zuständigen kantonalen Behörden dürfen Neu- und Umbauten für Bestände, die die Bestände nach den Artikeln 2 und 3 oder, bei einer Betriebsgemeinschaft oder einer Betriebszweiggemeinschaft, jene nach Artikel 4 übersteigen, nur soweit bewilligen, als das BLW vorgängig gestützt auf Artikel 5, 10 oder 12 höhere Bestände bewilligt hat.
 
 # 8. Abschnitt: Schlussbestimmungen
 
@@ -232,11 +232,11 @@ Die zuständigen kantonalen Behörden bewilligen Neu- und Umbauten maximal für 
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
-Die Höchstbestandesverordnung vom 26. November 2003<sup>[^5]</sup> wird aufgehoben.
+Die Höchstbestandesverordnung vom 26. November 2003<sup>[^8]</sup> wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen
 
-<sup>1</sup> Die Ausnahmebewilligungen von Betrieben, die aufgrund der Verfütterung von Schlacht- und Metzgereinebenprodukten sowie Speiseresten gestützt auf die Höchstbestandesverordnung vom 26. November 2003[^6] Bestände halten dürfen, die höher sind als diejenigen nach Artikel 2, bleiben bis zu ihrem Ablauf gültig.
+<sup>1</sup> Die Ausnahmebewilligungen von Betrieben, die aufgrund der Verfütterung von Schlacht- und Metzgereinebenprodukten sowie Speiseresten gestützt auf die Höchstbestandesverordnung vom 26. November 2003[^9] Bestände halten dürfen, die höher sind als diejenigen nach Artikel 2, bleiben bis zu ihrem Ablauf gültig.
 
 <sup>2</sup> Betriebe, die aufgrund des Verbots der Fütterung von Schlacht- und Metzgereinebenprodukten sowie Speiseresten nicht genügend Lebensmittelnebenprodukte gemäss Anhang für die Erteilung einer neuen Bewilligung für die bisherigen Bestände beschaffen können, müssen die Bestände bis zum 31. Dezember 2015 auf die Bestände nach den Artikeln 2 und 3 oder auf die Limiten einer neuen Bewilligung abbauen.
 
@@ -284,7 +284,10 @@ Anhang
 
 [^1]: SR 910.1
 [^2]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4571).
-[^3]: SR 910.13
-[^4]: [AS 1993 865 1598 Anhang 2 Ziff. 5, 1994 784. AS 1995 217 Ziff. I 2]
-[^5]: [AS 2003 4933, 2010 5881, 2011 2407, 2013 679]
-[^6]: AS 2003 4933
+[^3]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 704).
+[^4]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 704).
+[^5]: SR 910.13
+[^6]: [AS 1993 865, 1598 Anhang 2 Ziff. 5; 1994 784. AS 1995 217 Ziff. I 2]
+[^7]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 704).
+[^8]: [AS 2003 4933, 2010 5881, 2011 2407, 2013 679]
+[^9]: AS 2003 4933

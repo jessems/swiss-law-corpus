@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/727"
 title: "Ordinanza del 23 ottobre 2013 concernente gli effettivi massimi per la produzione di carne e di uova (Ordinanza sugli effettivi massimi, OEMas)"
 short: "OEMas"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2013-727-20160101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2013-727-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente gli effettivi massimi per la produzione<br>di carne e d
 
 (Ordinanza sugli effettivi massimi, OEMas)
 
-del 23 ottobre 2013 (Stato 1° gennaio 2016)
+del 23 ottobre 2013 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -68,17 +68,17 @@ Per il calcolo dell’effettivo complessivo autorizzato ai sensi dell’articolo
 - a. le rimonte destinate alla rimonta del proprio effettivo: fino a un terzo dell’effettivo di scrofe da allevamento ma al massimo 80 animali;
 - b. i suinetti fino a 35 kg prodotti nella propria azienda.
 
-###### Art. 4 Comunità aziendali e comunità aziendali settoriali
+###### Art. 4[^3] Comunità aziendali e comunità aziendali settoriali
 
-Nel caso di comunità aziendali e comunità aziendali settoriali gli effettivi di cui agli articoli 2 e 3 si applicano singolarmente per ogni azienda associata.
+Nel caso di comunità aziendali e comunità aziendali settoriali, per il calcolo degli effettivi massimi e dell’effettivo complessivo autorizzato le cifre menzionate negli articoli 2 e 3 vengono moltiplicate per il numero di aziende associate.
 
 # Sezione 3: Aziende che forniscono la prova che le esigenze ecologiche<br>sono rispettate senza cedere concime aziendale a terzi
 
-###### Art. 5 Effettivi consentiti
+###### Art. 5[^4] Effettivi consentiti
 
-<sup>1</sup> L’UFAG, su domanda, autorizza effettivi superiori a quelli di cui all’articolo 2 ad aziende che forniscono la prova che le esigenze ecologiche sono rispettate senza cedere concime aziendale a terzi.
+<sup>1</sup> L’Ufficio federale dell’agricoltura (UFAG), su domanda, autorizza effettivi superiori a quelli di cui all’articolo 2 ad aziende che forniscono la prova che le esigenze ecologiche sono rispettate senza cedere concime aziendale a terzi.
 
-<sup>2</sup> Esso autorizza al massimo gli effettivi che consentono, con il concime aziendale risultante, di rispettare un bilancio fosforico secondo l’allegato 1 numeri 2.1.4 e 2.1.5 dell’ordinanza del 23 ottobre 2013[^3] sui pagamenti diretti.
+<sup>2</sup> Esso autorizza al massimo gli effettivi che consentono, con il concime aziendale risultante, di rispettare un bilancio fosforico secondo l’allegato 1 numero 2.1.5 dell’ordinanza del 23 ottobre 2013[^5] sui pagamenti diretti.
 
 ###### Art. 6 Domanda
 
@@ -177,7 +177,7 @@ La revoca dell’autorizzazione è possibile in ogni momento se le prescrizioni 
 
 ###### Art. 18
 
-<sup>1</sup> Le aziende che nel 1994 hanno ricevuto contributi in virtù dell’ordinanza del 13 gennaio 1993[^4] concernente i contributi per la cessazione dell’esercizio aziendale, possono, durante i 20 anni successivi alla riduzione degli effettivi o alla cessazione della produzione, aumentare gli effettivi o riprendere la produzione soltanto se l’UFAG lo ha autorizzato.
+<sup>1</sup> Le aziende che nel 1994 hanno ricevuto contributi in virtù dell’ordinanza del 13 gennaio 1993[^6] concernente i contributi per la cessazione dell’esercizio aziendale, possono, durante i 20 anni successivi alla riduzione degli effettivi o alla cessazione della produzione, aumentare gli effettivi o riprendere la produzione soltanto se l’UFAG lo ha autorizzato.
 
 <sup>2</sup> L’UFAG può autorizzare un’azienda ad aumentare gli effettivi o a riprendere la produzione non appena il contributo versato all’atto della cessazione dell’esercizio per la costruzione dell’edificio è rimborsato proporzionalmente. In tal caso è accordato un condono del 5 per cento per ogni anno trascorso dal versamento.
 
@@ -197,36 +197,31 @@ La revoca dell’autorizzazione è possibile in ogni momento se le prescrizioni 
 
 Le tasse per animale tenuto in sovrannumero all’anno ammontano:
 
-- a. per gli animali della specie suina:
-
-| 1. scrofe da allevamento, in lattazione o non in lattazione, <br>di oltre 6 mesi | <br>450.— |
-|---|---|
-| 2. suinetti svezzati fino a 35 kg | 75.— |
-| 3. rimonte e suini da ingrasso di oltre 35 kg, di entrambi i sessi | 75.— |
-
-- b. per il pollame da reddito:
-
-| 1. galline ovaiole di oltre 18 settimane | 12.— |
-|---|---|
-| 2. polli da ingrasso oltre 42 giorni di ingrasso | 5.— |
-| 3. polli da ingrasso fino a 42 giorni di ingrasso | 4.30 |
-| 4. polli da ingrasso fino a 35 giorni di ingrasso | 3.80 |
-| 5. polli da ingrasso fino a 28 giorni di ingrasso | 3.40 |
-| 6. tacchini da ingrasso di oltre 6 settimane (finissaggio) | 15.— |
-| 7. tacchini da ingrasso fino a 6 settimane (ingrasso preliminare) | 5.— |
-
-- c. per animali della specie bovina:
-
-| vitelli da ingrasso (ingrasso con latte intero o con succedanei<br>del latte) | <br>200.— |
-|---|---|
+- a.
+  per gli animali della specie suina:
+  - 1. scrofe da allevamento, in lattazione o non in lattazione, <br> di oltre 6 mesi 450.—
+  - 2. suinetti svezzati fino a 35 kg 75.—
+  - 3. rimonte e suini da ingrasso di oltre 35 kg, di entrambi<br> i sessi 75.—
+- b.
+  per il pollame da reddito:
+  - 1. galline ovaiole di oltre 18 settimane 12.—
+  - 2. polli da ingrasso oltre 42 giorni di ingrasso 5.—
+  - 3. polli da ingrasso fino a 42 giorni di ingrasso 4.30
+  - 4. polli da ingrasso fino a 35 giorni di ingrasso 3.80
+  - 5. polli da ingrasso fino a 28 giorni di ingrasso 3.40
+  - 6. tacchini da ingrasso di oltre 6 settimane (finissaggio) 15.—
+  - 7. tacchini da ingrasso fino a 6 settimane (ingrasso preliminare) 5.—
+- c.
+  per animali della specie bovina:
+  - vitelli da ingrasso (ingrasso con latte intero o con succedanei del latte) 200.—
 
 <sup>2</sup> Se il gestore detiene animali di diverse categorie, per il calcolo della tassa ci si basa sulla soluzione più vantaggiosa per il gestore.
 
 # Sezione 7: Autorizzazione per nuovi edifici e lavori di trasformazione
 
-###### Art. 21
+###### Art. 21[^7]
 
-Le competenti autorità cantonali autorizzano la costruzione o la trasformazione di edifici soltanto per gli effettivi di cui agli articoli 2 e 3, a meno che l’UFAG abbia precedentemente garantito un effettivo più elevato in conformità dell’articolo 5, 10<br>o 12.
+Le competenti autorità cantonali possono autorizzare la costruzione o la trasformazione di edifici per effettivi che superano quelli di cui agli articoli 2 e 3 o, nel caso di una comunità aziendale o di una comunità aziendale settoriale, che superano quelli di cui all’articolo 4 soltanto se l’UFAG ha precedentemente autorizzato effettivi più elevati in conformità dell’articolo 5, 10 o 12.
 
 # Sezione 8: Disposizioni finali
 
@@ -238,11 +233,11 @@ Le competenti autorità cantonali autorizzano la costruzione o la trasformazione
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza del 26 novembre 2003[^5] sugli effettivi massimi è abrogata.
+L’ordinanza del 26 novembre 2003[^8] sugli effettivi massimi è abrogata.
 
 ###### Art. 24 Disposizioni transitorie
 
-<sup>1</sup> Le autorizzazioni eccezionali rilasciate alle aziende che possono tenere un effettivo superiore a quello di cui all’articolo 2, poiché usano sottoprodotti della macellazione o di macellerie e resti alimentari a scopo foraggero, conformemente all’ordinanza del 26 novembre 2003[^6] sugli effettivi massimi, restano valide fino alla loro scadenza.
+<sup>1</sup> Le autorizzazioni eccezionali rilasciate alle aziende che possono tenere un effettivo superiore a quello di cui all’articolo 2, poiché usano sottoprodotti della macellazione o di macellerie e resti alimentari a scopo foraggero, conformemente all’ordinanza del 26 novembre 2003[^9] sugli effettivi massimi, restano valide fino alla loro scadenza.
 
 <sup>2</sup> Le aziende che, a causa del divieto di usare sottoprodotti della macellazione o di macellerie e resti alimentari a scopo foraggero, non possono procurarsi sottoprodotti di derrate alimentari di cui all’allegato in quantità sufficiente per ottenere una nuova autorizzazione, devono riportare gli effettivi entro il 31 dicembre 2015 a quelli di cui agli articoli 2 e 3 o ai limiti stabiliti nella nuova autorizzazione.
 
@@ -260,7 +255,7 @@ Allegato
 
 | Denominazione |  | Sottoprodotto della … | SS <br>(g/kg) | EDS<br>(MJ/kg) |
 |---|---|---|---|---|
-| 1. Sottoprodotti provenienti dalla trasformazione del latte:<br> |  |  |  |  |
+| 1. Sottoprodotti provenienti dalla trasformazione del latte: |  |  |  |  |
 | 1.1 | Latticello | Fabbricazione del burro | 65 | 1,1 |
 | 1.2 | Latticello 20 % | Fabbricazione del burro | 200 | 3,4 |
 | 1.3 | Latticello 30 % | Fabbricazione del burro | 300 | 5,1 |
@@ -275,7 +270,7 @@ Allegato
 |  | – 25 % |  | 250 | 3,7 |
 | 1.6 | Permeato | Estrazione di proteine a partire da latte scremato o siero di latte | 40 | 0,6 |
 | 1.7 | Miscele ottenute dal risciacquo di prodotti lattieri | Trasformazione del latte | 80 | 1,6 |
-| 2. Sottoprodotti di derrate alimentari non provenienti dalla trasformazione del latte:<br> |  |  |  |  |
+| 2. Sottoprodotti di derrate alimentari non provenienti dalla trasformazione del latte: |  |  |  |  |
 | 2.1 | Amido di frumento liquido | Fabbricazione dell’amido | 170 | 2,7 |
 | 2.2 | Sottoprodotto della <br>fabbricazione del tofu | Fabbricazione del tofu | 200 | 2,6 |
 | 2.3 | Trebbie di birra fresche | Fabbricazione della birra | 220 | 2.2 |
@@ -290,7 +285,10 @@ Allegato
 
 [^1]: RS 910.1
 [^2]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4571).
-[^3]: RS 910.13
-[^4]: [RU 1993 865 1598 all. 2 n. 5, 1994 784. RU 1995 217]
-[^5]: [RU 2003 4933, 2010 5881, 2011 2407, 2013 679]
-[^6]: RU 2003 4933
+[^3]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 704).
+[^4]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 704).
+[^5]: RS 910.13
+[^6]: [RU 1993 865, 1598 all. 2 n. 5; 1994 784. RU 1995 217]
+[^7]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 704).
+[^8]: [RU 2003 4933, 2010 5881, 2011 2407, 2013 679]
+[^9]: RU 2003 4933
