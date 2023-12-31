@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "it"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218977/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242113/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 150.100
 
 Legge sui diritti politici nel Cantone dei Grigioni (LDPC)
-del 17 giugno 2005 (stato 1 giugno 2022)
+del 17 giugno 2005 (stato 1 gennaio 2024)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti l'art. 9 cpv. 3, l'art. 21 cpv. 2 e 3 e l'art. 31 cpv. 1 della Costituzione cantonale2);
@@ -28,16 +28,14 @@ La legge disciplina:
 a) * le elezioni e votazioni in affari cantonali e regionali;
 b)
 l'esercizio del diritto di referendum e di iniziativa in affari cantonali;
-c) * l'esercizio del diritto di iniziativa in affari regionali e comunali.
+c) * l'esercizio del diritto di iniziativa in affari regionali e comunali;
+d) * il voto elettronico in caso di chiamate alle urne in affari federali, cantonali, re gionali e comunali;
+e) * la procedura di annuncio per elezioni svolte alle urne secondo il sistema maggioritario a livello cantonale, regionale e comunale.
 1bis
 Sono fatte salve le prescrizioni particolari concernenti l'elezione del Gran Consiglio secondo il sistema proporzionale contenute nella legge sull'elezione del Gran
 Consiglio. *
 2
 La legge è applicabile alle votazioni federali e alle elezioni del Consiglio nazionale, nonché all'esercizio del diritto di referendum e di iniziativa in affari federali, nella misura in cui il diritto federale lasci ai Cantoni la facoltà di regolare la procedura.
-3
-La legge si applica per analogia alle votazioni ed elezioni in affari comunali, per
-quanto il diritto comunale non preveda disposizioni al riguardo.
-
 1)
 2)
 3)
@@ -51,6 +49,9 @@ Pagina 3
 1
 
 150.100
+3
+
+Per il resto, la legge si applica per analogia a votazioni ed elezioni in affari comunali, per quanto il diritto comunale non preveda disposizioni al riguardo. *
 Art. 2
 Concetti
 1
@@ -67,9 +68,9 @@ Contenuto, presupposti
 1
 Il diritto di voto e di elezione comprende il diritto di partecipare a votazioni ed ele zioni, di farsi eleggere, nonché di sottoscrivere referendum e iniziative.
 2
-Il diritto di voto e di elezione si conforma alla Costituzione cantonale 1). Restano riservate le prescrizioni sui diritti politici degli Svizzeri all'estero secondo il capoverso 3.
+Il diritto di voto e di elezione si conforma alla Costituzione cantonale 4). Restano riservate le prescrizioni sui diritti politici degli Svizzeri all'estero secondo il capoverso 3.
 3
-Chi ai sensi della legge federale sui diritti politici degli Svizzeri all'estero 2) è autorizzato ad esercitare nel Cantone dei Grigioni i diritti politici in affari federali, lo può
+Chi ai sensi della legge federale sui diritti politici degli Svizzeri all'estero 5) è autorizzato ad esercitare nel Cantone dei Grigioni i diritti politici in affari federali, lo può
 fare anche in questioni cantonali. I presupposti e la procedura si conformano alla
 legge federale sui diritti politici degli Svizzeri all'estero e alla presente legge.
 Art. 4
@@ -79,7 +80,7 @@ Il diritto di voto e di elezione è esercitato nel domicilio politico, ossia nel
 in cui abita ed è notificato l'avente diritto di voto. I nomadi votano nel comune di attinenza.
 2
 Chiunque deposita, invece dell'atto d'origine, un altro documento di legittimazione
-(certificato di cittadinanza, certificato provvisorio ecc.), acquista il domicilio politi co soltanto se prova di non essere iscritto nel catalogo elettorale del luogo in cui è
+(certificato di cittadinanza, certificato provvisorio ecc.), acquista il domicilio politico soltanto se prova di non essere iscritto nel catalogo elettorale del luogo in cui è
 depositato l'atto d'origine.
 3
 Restano riservate le prescrizioni sui diritti politici degli Svizzeri all'estero.
@@ -89,14 +90,9 @@ Catalogo elettorale
 Gli aventi diritto di voto devono essere iscritti nel catalogo elettorale, tenuto dal
 comune, del loro domicilio politico. Iscrizioni e radiazioni devono essere effettuate
 d'ufficio.
-2
-Prima di un'elezione o votazione, le iscrizioni o radiazioni devono essere effettuate
-fino al quinto giorno precedente quello dell'elezione o votazione, se risulta che il
-giorno della votazione sono adempiute le condizioni di partecipazione.
-3
-Il catalogo elettorale può essere consultato dagli aventi diritto di voto.
-1)
-2)
+
+4)
+5)
 
 2
 
@@ -104,6 +100,13 @@ CSC 110.100
 RS 161.5
 
 150.100
+2
+
+Prima di un'elezione o votazione, le iscrizioni o radiazioni devono essere effettuate
+fino al quinto giorno precedente quello dell'elezione o votazione, se risulta che il
+giorno della votazione sono adempiute le condizioni di partecipazione.
+3
+Il catalogo elettorale può essere consultato dagli aventi diritto di voto.
 Art. 6
 Segreto di voto
 1
@@ -126,7 +129,7 @@ Luogo, giorno e tipo di votazione
 Le elezioni e votazioni federali e cantonali nonché le elezioni del Gran Consiglio e
 dei tribunali regionali hanno luogo nel comune lo stesso giorno con voto alle urne. *
 2
-Le elezioni e votazioni in affari regionali hanno luogo nel comune lo stesso gior no. *
+Le elezioni e votazioni in affari regionali hanno luogo nel comune lo stesso giorno. *
 Art. 9
 
 Ufficio elettorale
@@ -138,6 +141,10 @@ può costituirsi essa stessa in ufficio elettorale. *
 2
 L'ufficio elettorale deve essere dotato di un numero sufficiente di persone aventi
 diritto di voto quali scrutatori.
+
+3
+
+150.100
 Art. 10
 2. Obbligo di assumere la carica
 1
@@ -148,10 +155,6 @@ assenza.
 2
 Chiunque senza motivo importante rifiuti di accettare o di esercitare la funzione,
 può essere punito dalla sovrastanza comunale con una multa da 50 a 400 franchi. *
-
-3
-
-150.100
 Art. 11
 3. Incompatibilità
 1
@@ -184,13 +187,14 @@ a) * dal Governo: le elezioni del Governo e del Consiglio degli Stati incluse le
 b) * dalla commissione amministrativa: le elezioni suppletive nel tribunali regionale;
 c) * dal comitato regionale: le votazioni in affari regionali.
 d) * …
-2
-L'autorità che indice le elezioni o le votazioni rende pubblicamente nota la data
-dell'elezione o della votazione ed emana le direttive necessarie per lo svolgimento.
 
 4
 
 150.100
+2
+
+L'autorità che indice le elezioni o le votazioni rende pubblicamente nota la data
+dell'elezione o della votazione ed emana le direttive necessarie per lo svolgimento.
 Art. 16
 
 Date delle elezioni
@@ -198,7 +202,7 @@ Date delle elezioni
 1
 Il rinnovo delle nomine ha luogo nelle seguenti date:
 a) * le elezioni del Governo e del Gran Consiglio per il periodo di carica a partire
-dal 1° gennaio dell'anno seguente per il Governo, dal primo giorno della ses sione di agosto per il Gran Consiglio contemporaneamente di regola a maggio
+dal 1° gennaio dell'anno seguente per il Governo, dal primo giorno della sessione di agosto per il Gran Consiglio contemporaneamente di regola a maggio
 o giugno;
 b) * le elezioni dei tribunali regionali di regola nei mesi di marzo, aprile, maggio o
 giugno per il periodo di carica a partire dal 1° gennaio dell'anno seguente;
@@ -211,7 +215,7 @@ Art. 17
 Se un posto diventa vacante prima dello scadere del periodo di carica, l'autorità
 competente indice entro due mesi un'elezione suppletiva per il periodo di carica rimanente.
 2
-Si rinuncia ad un'elezione suppletiva per il resto del periodo di carica se essa si ren de necessaria soltanto due mesi prima del rinnovo delle nomine o più tardi.
+Si rinuncia ad un'elezione suppletiva per il resto del periodo di carica se essa si rende necessaria soltanto due mesi prima del rinnovo delle nomine o più tardi.
 3
 Si può rinunciare ad elezioni suppletive per il tribunale regionale. *
 4
@@ -219,45 +223,54 @@ Se entro due mesi si devono effettuare più elezioni suppletive, queste possono 
 Art. 18
 Secondo turno elettorale
 1
-Un eventuale secondo turno elettorale deve essere effettuato al più tardi tre settima ne dopo il primo turno.
+Un eventuale secondo turno elettorale deve essere svolto al più tardi nove settimane dopo il primo turno. *
 Art. 19
 Eccezioni
 1
 Per ragioni importanti il Governo può decretare nel singolo caso deroghe ai termini
 suddetti.
 
-2.2.A ELEZIONE TACITA DEI MEMBRI DEI TRIBUNALI
-REGIONALI *
-Art. 19a *
-Campo d'applicazione
-1
-Per le elezioni di rinnovo e per le elezioni suppletive per i membri dei tribunali regionali è possibile un'elezione tacita nel primo e in un eventuale secondo turno elet torale. *
-
 5
 
 150.100
+2.2.A PROCEDURA DI ANNUNCIO PER ELEZIONI SVOLTE
+ALLE URNE SECONDO IL SISTEMA MAGGIORITARIO *
+Art. 19a *
+Principio *
+1
+Per tutte le elezioni cantonali e regionali alle urne (elezioni alle urne) è prevista una
+procedura di annuncio. *
+2
+Per le elezioni comunali alle urne è prevista una procedura di annuncio se per queste il comune ha introdotto il voto elettronico. *
+3
+Sono eleggibili soltanto le persone il cui nome figura su proposte di candidatura
+valide. *
 Art. 19b *
 
 Elezioni di rinnovo
 1. Invito
 1
-La commissione amministrativa del tribunale regionale competente pubblica l'invito all'inoltro di proposte di candidatura nei mezzi di pubblicazione usuali del luogo
-entro il quattordicesimo lunedì precedente il giorno dell'elezione. *
+Entro il quattordicesimo lunedì precedente la data dell'elezione deve essere pubblicato l'invito all'inoltro di proposte di candidatura: *
+a) * in caso di elezioni cantonali da parte della Cancelleria dello Stato;
+b) * …
+c) * in caso di elezioni dei tribunali regionali da parte delle commissioni amministrative dei tribunali regionali;
+d) * in caso di elezioni comunali da parte delle cancellerie comunali.
 2
-Questo contiene segnatamente:
+L'invito comprende: *
 a)
 il luogo e il termine per l'inoltro di proposte di candidatura;
 b)
 la data di un eventuale secondo turno elettorale;
 c)
 il luogo e il termine per l'inoltro di proposte di candidatura per un secondo turno elettorale.
+3
+In caso di elezioni cantonali e regionali l'invito viene pubblicato sul Foglio ufficiale cantonale, in caso di elezioni comunali nelle forme usuali del luogo. *
 Art. 19c *
 
 2. Procedura di annuncio
 a) Proposte di candidatura
 1
-La proposta di candidatura può contenere al massimo un numero di nomi di persone eleggibili pari al numero di seggi da assegnare e non può contenere lo stesso
-nome più di una volta.
+La proposta di candidatura può contenere al massimo un numero di nomi di persone eleggibili pari al numero di seggi da assegnare e non può contenere lo stesso nome più di una volta. Altre proposte di candidatura per le stesse persone sono nulle. *
 2
 La proposta di candidatura deve indicare il cognome e il nome, la data di nascita e
 l'indirizzo della persona proposta.
@@ -265,11 +278,18 @@ l'indirizzo della persona proposta.
 Ogni persona proposta deve confermare di accettare la candidatura apponendo la
 propria firma sulla proposta di candidatura. In assenza di una tale conferma, il nome
 viene cancellato.
+
+6
+
+150.100
 Art. 19d *
 b) Sottoscrizione
 1
-Ogni proposta di candidatura deve essere firmata di proprio pugno da cinque aventi
-diritto di voto domiciliati nel circondario elettorale.
+Ogni proposta di candidatura deve recare la firma autografa di aventi diritto di voto
+con domicilio politico nel circondario elettorale: *
+a) * in caso di elezioni cantonali di almeno 20 aventi diritto di voto;
+b) * in caso di elezioni regionali di almeno 10 aventi diritto di voto;
+c) * in caso di elezioni comunali di almeno 5 aventi diritto di voto.
 2
 Una persona avente diritto di voto non è autorizzata a firmare più di una proposta
 di candidatura. Una volta inoltrata la proposta di candidatura, la firma non può più
@@ -280,17 +300,18 @@ candidatura e una quale suo supplente. Se vi rinunciano, il primo firmatario è 
 Art. 19e *
 c) Inoltro
 1
-Le proposte di candidatura devono pervenire al tribunale regionale competente entro l'ottavo lunedì precedente il giorno dell'elezione. *
+Le proposte di candidatura devono pervenire entro il nono lunedì precedente la data dell'elezione: *
+a) * alla Cancelleria dello Stato, in caso di elezioni cantonali;
+b) * …
+c) * alla commissione amministrativa competente, in caso di elezioni dei tribunali
+regionali;
+d) * alla cancelleria comunale competente, in caso di elezioni comunali.
 2
-Le proposte di candidatura inoltrate dopo questo termine non entrano in considera zione.
-
-6
-
-150.100
+Le proposte di candidatura inoltrate dopo questo termine non entrano in considerazione.
 Art. 19f *
 d) Correzione
 1
-La commissione amministrativa del tribunale regionale competente verifica progressivamente le proposte di candidatura pervenute riguardo ai requisiti formali,
+L'autorità competente per la ricezione delle proposte di candidatura verifica le proposte di candidatura man mano che pervengono riguardo ai requisiti formali,
 all'eleggibilità dei candidati e alla validità delle firme. *
 2
 In caso di vizi, al rappresentante della proposta di candidatura viene fissato immediatamente un breve termine per l'eliminazione degli stessi.
@@ -301,34 +322,59 @@ nome di questa persona.
 4
 Una volta scaduto il termine di annuncio, non è più possibile eliminare vizi.
 Art. 19g *
-e) Pubblicazione
+e) Ritiro *
 1
-La commissione amministrativa del tribunale regionale competente pubblica i nomi
-dei candidati nei mezzi di pubblicazione usuali del luogo. *
+Ritiri di proposte di candidatura devono pervenire all'autorità competente per la ricezione delle proposte di candidatura entro il nono venerdì precedente la data
+dell'elezione. *
+2
+La persona proposta deve acconsentire per iscritto al ritiro della candidatura. *
+
+7
+
+150.100
 Art. 19h *
-3. Applicazione
+f) Pubblicazione *
 1
-Si procede a un'elezione tacita quando il numero delle persone validamente proposte corrisponde al numero di seggi da assegnare. In caso contrario si procede a
-un'elezione pubblica aperta.
+Immediatamente dopo la scadenza del termine di ritiro, l'autorità competente per la
+ricezione delle proposte di candidatura pubblica i nomi dei candidati sul Foglio ufficiale cantonale in caso di elezioni cantonali e regionali, nelle forme usuali del luogo
+in caso di elezioni comunali. *
 2
-La commissione amministrativa del tribunale regionale competente decide senza
-indugio in merito all'applicazione dell'elezione tacita e pubblica la decisione nel Foglio ufficiale cantonale e nei mezzi di pubblicazione usuali del luogo. *
+…*
 Art. 19i *
-4. Secondo turno elettorale
+3. Secondo turno elettorale *
 1
-Le proposte di candidatura possono essere inoltrate al tribunale regionale entro tre
-giorni dopo il primo turno elettorale. Il secondo turno elettorale è aperto. *
+Le proposte di candidatura devono pervenire all'autorità competente per la ricezione delle proposte di candidatura al più tardi il settimo giorno dopo il primo turno.
+Sono ammesse nuove candidature. *
 2
-Per l'ulteriore procedura fanno stato gli articoli 19c-19h.
+Per l'ulteriore procedura fanno stato per analogia gli articoli 19c-19f e l'articolo 19h. *
 Art. 19j *
 Elezioni suppletive
 1
-In caso di elezione suppletiva, la commissione amministrativa del tribunale regionale competente fissa, in osservanza dell'articolo 17 capoverso 1, il termine per
-l'inoltro delle proposte di candidatura. *
+In caso di elezione suppletiva, la procedura si conforma agli articoli 19b-19i.
+L'autorità competente per la ricezione delle proposte di candidatura fissa, in osservanza dell'articolo 17 capoverso 1, il termine per la pubblicazione dell'invito all'inoltro delle proposte di candidatura. *
 2
-Per l'ulteriore procedura fanno stato gli articoli 19b-19i.
+…*
 
-7
+2.2.B ELEZIONE TACITA DEI MEMBRI DEI TRIBUNALI
+REGIONALI *
+Art. 19k *
+Campo d'applicazione
+1
+Per le elezioni di rinnovo e per le elezioni suppletive per i membri dei tribunali regionali è possibile un'elezione tacita nel primo e in un eventuale secondo turno elet torale.
+Art. 19l *
+Procedura
+1
+In caso di elezioni per il rinnovo, la procedura si conforma agli articoli 19b-19i e in
+caso di elezioni suppletive all'articolo 19j.
+Art. 19m *
+Applicazione
+1
+Si procede a un'elezione tacita quando il numero delle persone validamente proposte corrisponde al numero di seggi da assegnare. In caso contrario si procede a
+un'elezione pubblica.
+2
+La commissione amministrativa del tribunale regionale competente decide senza
+indugio in merito all'applicazione dell'elezione tacita e pubblica la decisione nel Foglio ufficiale cantonale e nei mezzi di pubblicazione usuali del luogo.
+8
 
 150.100
 2.3. MATERIALE ELETTORALE E DI VOTO
@@ -375,14 +421,12 @@ I comuni provvedono affinché ogni avente diritto di voto riceva il materiale di
 il voto per corrispondenza) al più presto quattro e al più tardi tre settimane prima del
 giorno della votazione.
 
-8
+9
 
 150.100
 2
 
-Per le elezioni le schede elettorali, la carta di legittimazione e il materiale per il
-voto per corrispondenza devono essere inviati ad ogni avente diritto di voto al più
-presto quattro settimane e al più tardi dieci giorni prima del giorno dell'elezione.
+Per le elezioni le schede elettorali, la carta di legittimazione e il materiale per il vo to per corrispondenza devono essere inviati ad ogni avente diritto di voto al più presto quattro settimane e al più tardi dieci giorni prima del giorno dell'elezione.
 
 2.4. ESERCIZIO DEL DIRITTO DI VOTO
 Art. 25
@@ -396,14 +440,17 @@ dalla ricezione del materiale di voto.
 2
 Gli aventi diritto di voto che per invalidità o altre ragioni sono durevolmente impossibilitati a svolgere personalmente le necessarie operazioni di voto, possono autorizzare una persona avente diritto di voto a loro scelta.
 3
-Il Governo può autorizzare totalmente o parzialmente il voto elettronico nella misura in cui siano soddisfatte le condizioni necessarie per il rilevamento di tutti i voti,
-nonché per la garanzia del segreto di voto e l'esclusione di abusi.
+Il voto elettronico si conforma agli articoli 30a segg. *
 Art. 26
 2. In affari regionali *
 1
 Qualora sia prevista la votazione alle urne, l'esercizio del diritto di voto si conforma all'articolo 25. *
 2
 In caso contrario l'esercizio del diritto di voto avviene nei comuni. *
+Art. 26a *
+3. In affari comunali
+1
+Qualora sia prevista la votazione alle urne, l'esercizio del diritto di voto si conforma all'articolo 25.
 Art. 26b *
 Spese
 1
@@ -424,8 +471,7 @@ Votazione alle urne
 1
 Il giorno della votazione o dell'elezione i seggi devono rimanere aperti almeno
 mezz'ora e venire chiusi al più tardi alle ore 12.
-
-9
+10
 
 150.100
 2
@@ -445,6 +491,63 @@ Locali di voto
 Il locale di voto non può essere utilizzato contemporaneamente per altri scopi. Anche gli accessi al locale di voto non possono essere ostacolati da altre operazioni o
 altri eventi. In particolare è vietata la raccolta di firme.
 
+2.4.A VOTO ELETTRONICO *
+Art. 30a *
+Principio
+1
+Il voto può essere espresso in forma elettronica se sono soddisfatti i presupposti
+tecnici e organizzativi per uno svolgimento conforme alle prescrizioni di legge.
+2
+Il Governo può limitare l'esercizio del voto elettronico a luoghi, date e oggetti determinati.
+3
+I comuni decidono se e in quale misura avvalersi della possibilità di introdurre il
+voto elettronico. La decisione spetta al municipio.
+4
+Il Cantone può erogare contributi una tantum per gli adeguamenti necessari del loro software ai comuni che introducono il voto elettronico.
+Art. 30b *
+Regioni e comuni
+1
+Per chiamate alle urne regionali o comunali, il voto elettronico è di norma possibile
+nelle date di votazione in bianco della Confederazione e al massimo in due date supplementari.
+2
+In caso di chiamate alle urne regionali che si tengono in concomitanza con chiamate alle urne federali, cantonali o comunali, le regioni con comuni che hanno introdotto il voto elettronico devono rendere possibile il voto elettronico.
+3
+I comuni che hanno introdotto il voto elettronico soltanto per le chiamate alle urne
+sovracomunali non possono svolgere le proprie chiamate alle urne comunali in concomitanza con le chiamate alle urne federali, cantonali o regionali.
+
+11
+
+150.100
+Art. 30c *
+Annuncio e revoca, effetti
+1
+Gli aventi diritto di voto che in occasione di votazioni o elezioni intendono esprimere il proprio voto in forma elettronica devono annunciarsi per il voto elettronico.
+2
+È possibile annunciarsi e comunicare la revoca prima di ogni chiamata alle urne.
+3
+Gli aventi diritto di voto annunciati ricevono il materiale elettorale e di voto esclusivamente in forma elettronica, qualora siano soddisfatti i presupposti tecnici e organizzativi per il voto elettronico senza carta. Durante una fase transitoria essi ricevono una carta di legittimazione speciale.
+4
+Gli aventi diritto di voto annunciati possono esprimere il proprio voto tramite le altre forme di espressione del voto (per corrispondenza o alle urne) solo in casi eccezionali.
+5
+Il Governo disciplina gli ulteriori dettagli in un'ordinanza.
+Art. 30d *
+Voto nullo
+1
+Il voto elettronico è nullo se esso:
+a)
+non avviene nella forma e con la codifica previste;
+b)
+non perviene entro la chiusura dell'urna elettronica;
+c)
+non può essere decodificato e letto;
+d)
+è avvenuto abusivamente.
+Art. 30e *
+Verifica
+1
+Il Governo provvede affinché la determinazione dei risultati di qualsiasi chiamata
+alle urne venga verificata da organi indipendenti.
+
 2.5. DETERMINAZIONE DEL RISULTATO DELL'ELEZIONE E
 DELLA VOTAZIONE
 Art. 31
@@ -461,6 +564,10 @@ venire contate a partire dal venerdì. In casi eccezionali, con un'autorizzazion
 Cancelleria dello Stato, lo spoglio può essere iniziato già prima.
 3
 E' consentito l'impiego di strumenti meccanici o elettronici per il rilevamento automatico e la determinazione automatica delle schede elettorali e di voto se queste procedure sono altrettanto affidabili. Il Governo può disporre il loro impiego.
+
+12
+
+150.100
 Art. 32
 2. Valori da rilevare
 1
@@ -476,16 +583,12 @@ in caso di votazioni su oggetti: il numero dei sì e dei no, nonché il risultat
 una eventuale domanda sussidiaria;
 e)
 in caso di elezioni: il numero dei suffragi ottenuti da ciascun candidato.
-
-10
-
-150.100
 Art. 33
 3. Schede elettorali o di voto bianche
 1
-Le schede elettorali o di voto sono considerate bianche se non riportano alcun
-nome rispettivamente alcuna risposta alla domanda posta in votazione. Se una scheda di voto contiene più domande, le domande senza risposta sono considerate come
-voti in bianco.
+Le schede elettorali o di voto sono considerate bianche se non riportano alcun nome rispettivamente alcuna risposta alla domanda posta in votazione. Se una scheda
+di voto contiene più domande, le domande senza risposta sono considerate come voti
+in bianco.
 Art. 34
 4. Schede elettorali o di voto nulle
 1
@@ -515,7 +618,7 @@ la busta di trasmissione non è chiusa;
 d)
 la busta di trasmissione contiene più buste di voto che carte di legittimazione;
 e)
-la busta di trasmissione oppure la busta di voto per la medesima elezione o votazione contiene più schede elettorali o di voto di contenuto diverso, ma sol tanto una carta di legittimazione. Se il loro contenuto è uguale, una di esse è
+la busta di trasmissione oppure la busta di voto per la medesima elezione o votazione contiene più schede elettorali o di voto di contenuto diverso, ma soltanto una carta di legittimazione. Se il loro contenuto è uguale, una di esse è
 valida;
 f)
 in caso di rappresentanza di persone portatrici di handicap (invalidi) il voto
@@ -528,6 +631,9 @@ a)
 viene dato ad una persona non eleggibile;
 b)
 viene dato ad una persona già figurante sulla stessa scheda (cumulazione);
+13
+
+150.100
 c)
 permangono dubbi riguardo alla sua attribuzione.
 2
@@ -540,9 +646,6 @@ Comunicazione dei risultati
 L'ufficio elettorale comunica immediatamente i risultati comunali: *
 a) * alla Cancelleria dello Stato in caso di elezioni e votazioni federali e cantonali
 nonché in caso di elezioni dei membri del Gran Consiglio;
-11
-
-150.100
 b) * al tribunale regionale in caso di elezioni dei tribunali regionali;
 c) * al comitato regionale in caso di votazioni in affari regionali.
 d) * …
@@ -569,7 +672,7 @@ Art. 38
 Valutazione dei risultati
 1. Votazioni su oggetti
 1
-Una proposta in votazione è accolta se il numero dei sì supera quello dei no. Suf fragi in bianco e nulli non entrano in considerazione.
+Una proposta in votazione è accolta se il numero dei sì supera quello dei no. Suffragi in bianco e nulli non entrano in considerazione.
 2
 Se il testo in votazione permette di accettare due proposte alternative ed entrambe
 ottengono più sì rispetto ai no, è determinante una domanda sussidiaria.
@@ -578,20 +681,19 @@ Art. 39
 2. Elezioni
 a) Maggioranza richiesta
 1
-Risulta eletto chi ottiene la maggioranza assoluta nel primo turno elettorale. Il totale di tutti i suffragi validi ottenuti dai candidati viene diviso per il doppio dei seggi
+Risulta eletto chi ottiene la maggioranza assoluta nel primo turno elettorale. Il tota le di tutti i suffragi validi ottenuti dai candidati viene diviso per il doppio dei seggi
 vacanti. Il numero intero immediatamente superiore è la maggioranza assoluta.
 2
 Se più persone ottengono la maggioranza assoluta rispetto ai seggi da occupare,
 vengono eletti i candidati con il numero di voti più alto.
+14
+
+150.100
 Art. 40
 b) Secondo turno elettorale
 1
-Se in un'elezione individuale non viene eletto nessun candidato o se in elezioni col lettive vengono eletti meno candidati rispetto al numero di seggi da occupare, si ef fettua un secondo turno elettorale libero. Vengono eletti quei candidati che hanno
+Se in un'elezione individuale non viene eletto nessun candidato o se in elezioni collettive vengono eletti meno candidati rispetto al numero di seggi da occupare, si effettua un secondo turno elettorale libero. Vengono eletti quei candidati che hanno
 raccolto il maggior numero di suffragi (maggioranza relativa).
-
-12
-
-150.100
 Art. 41
 c) Sorteggio
 1
@@ -602,7 +704,7 @@ b) * dalla commissione amministrativa in caso di elezioni dei tribunali regional
 c) * dal comitato regionale in caso di elezioni dei membri del Gran Consiglio.
 d) * …
 2
-Per quanto possibile gli interessati vengono invitati al sorteggio. Per il resto l'auto rità competente stabilisce la procedura.
+Per quanto possibile gli interessati vengono invitati al sorteggio. Per il resto l'autorità competente stabilisce la procedura.
 
 2.6. CONCLUSIONE DELLA PROCEDURA
 Art. 42
@@ -629,18 +731,17 @@ Il secondo conteggio può venire eseguito in modo centralizzato dalla Cancelleri
 dello Stato in caso di elezioni e votazioni cantonali nonché in caso di elezioni dei
 membri del Gran Consiglio, dal tribunale regionale o dal comitato regionale in caso
 di elezioni dei tribunali regionali rispettivamente di votazioni a livello regionale, oppure nei comuni su disposizione di questi organi. *
+
+15
+
+150.100
 Art. 44
 3. Risultato consolidato
 1
 In base ai verbali dei comuni o a un eventuale secondo conteggio i risultati consolidati delle elezioni e delle votazioni cantonali nonché quelli delle elezioni dei membri
 del Gran Consiglio vengono pubblicati dalla Cancelleria dello Stato nel Foglio ufficiale cantonale con l'indicazione relativa al diritto di ricorso. *
-
-13
-
-150.100
 2
-
-In caso di elezioni dei tribunali regionali e di votazioni a livello regionale la pub blicazione compete al tribunale regionale rispettivamente al comitato regionale nel
+In caso di elezioni dei tribunali regionali e di votazioni a livello regionale la pubblicazione compete al tribunale regionale rispettivamente al comitato regionale nel
 rispettivo organo di pubblicazione. *
 Art. 45
 Accertamento
@@ -651,7 +752,7 @@ delle elezioni dei Consiglieri di Stato. *
 Art. 46
 Accettazione della nomina
 1
-Ha accettato la nomina chi entro otto giorni dalla pubblicazione ufficiale del risultato non la declina con comunicazione scritta al Governo rispettivamente alla com missione amministrativa. *
+Ha accettato la nomina chi entro otto giorni dalla pubblicazione ufficiale del risultato non la declina con comunicazione scritta al Governo rispettivamente alla commissione amministrativa. *
 2
 In caso di incompatibilità fra due cariche l'accettazione della nomina implica la rinuncia alla carica precedente incompatibile con la nuova.
 3
@@ -675,6 +776,10 @@ b)
 ha durevolmente perso la capacità di esercitare il suo ufficio o
 c)
 è stato condannato con sentenza definitiva a causa di un crimine.
+
+16
+
+150.100
 Art. 49
 
 Procedura
@@ -682,12 +787,7 @@ Procedura
 1
 Il Gran Consiglio avvia d'ufficio o su denuncia una procedura di destituzione se
 viene a conoscenza di un motivo di destituzione.
-
-14
-
-150.100
 2
-
 L'istruzione del decreto d'avvio, lo svolgimento dell'istruttoria e l'istruzione della
 decisione finale competono alla Commissione di giustizia e sicurezza.
 Art. 50
@@ -702,7 +802,7 @@ Art. 51
 3. Sospensione
 1
 Se vi sono indizi sufficienti per un motivo di destituzione ai sensi dell'articolo 48, il
-Gran Consiglio può decidere con la maggioranza di tre quarti dei membri una so spensione cautelativa con o senza riduzione o soppressione del versamento del salario.
+Gran Consiglio può decidere con la maggioranza di tre quarti dei membri una sospensione cautelativa con o senza riduzione o soppressione del versamento del salario.
 Art. 52
 4. Decisione
 1
@@ -720,7 +820,11 @@ Art. 54
 Lista delle firme
 1
 L'iniziativa si basa sulla raccolta di singole firme su liste appositamente concepite.
+17
+
+150.100
 2
+
 Ogni lista delle firme deve contenere le seguenti indicazioni:
 a)
 il nome del comune in cui i firmatari della lista hanno diritto di voto;
@@ -728,18 +832,14 @@ b)
 il titolo e il testo dell'iniziativa;
 c)
 la data di pubblicazione nel Foglio ufficiale cantonale;
-15
-
-150.100
 d)
-e)
-
 una clausola di ritiro incondizionata;
+e)
 il nome e l'indirizzo di almeno sette promotori dell'iniziativa aventi diritto di
 voto (comitato d'iniziativa);
 f)
 l'avvertenza secondo cui è punibile chiunque, senza diritto, firmi una domanda
-d'iniziativa o alteri il risultato di una raccolta di firme per un'iniziativa popolare (art. 282 CP)1) oppure chiunque si renda colpevole di corruzione attiva o
+d'iniziativa o alteri il risultato di una raccolta di firme per un'iniziativa popolare (art. 282 CP)6) oppure chiunque si renda colpevole di corruzione attiva o
 passiva nell'ambito della medesima (art. 281 CP);
 g)
 l'attestazione del diritto di voto dei firmatari.
@@ -774,22 +874,22 @@ L'avente diritto di voto deve fornire tutti gli ulteriori dati necessari all'acc
 della sua identità come i nomi, la data di nascita e l'indirizzo.
 4
 L'avente diritto di voto può firmare l'iniziativa una volta soltanto.
+
+6)
+
+18
+
+RS 311.0
+
+150.100
 Art. 58
 Attestazione del diritto di voto
 1
 Le liste delle firme vanno inoltrate in tempo utile prima della decorrenza del termine di raccolta al responsabile del catalogo elettorale del comune in cui i firmatari
 hanno il diritto di voto.
-1)
-
-16
-
-RS 311.0
-
-150.100
 2
-
 Il responsabile del catalogo elettorale attesta che i firmatari del comune annotato
-sulla lista delle firme, hanno diritto di voto in affari cantonali e restituisce immedia tamente le liste ai mittenti. I nomi dei firmatari, che non hanno diritto di voto nel comune, vengono precedentemente cancellati dal responsabile del catalogo elettorale.
+sulla lista delle firme, hanno diritto di voto in affari cantonali e restituisce immediatamente le liste ai mittenti. I nomi dei firmatari, che non hanno diritto di voto nel comune, vengono precedentemente cancellati dal responsabile del catalogo elettorale.
 3
 L'attestazione deve indicare in parole o cifre il numero delle firme valide, essere
 datata, recare la firma autografa del responsabile del catalogo elettorale ed essere
@@ -825,16 +925,17 @@ La Cancelleria dello Stato esamina se le liste delle firme corrispondono a quell
 Essa accerta il numero totale delle firme valide.
 3
 Sono nulle le firme sulle liste che non soddisfano i requisiti di cui agli articoli 54,
-58 capoverso 1 o 60, nonché quelle di firmatari il cui diritto di voto non è stato atte stato o lo è stato invalidamente o a torto.
+58 capoverso 1 o 60, nonché quelle di firmatari il cui diritto di voto non è stato attestato o lo è stato invalidamente o a torto.
 4
 La Cancelleria dello Stato presenta rapporto al Governo sull'esito dell'esame e presenta l'istanza sulla riuscita dell'iniziativa.
-5
-Il Governo decide sulla riuscita dell'iniziativa. La decisione deve essere pubblicata
-nel Foglio ufficiale cantonale.
 
-17
+19
 
 150.100
+5
+
+Il Governo decide sulla riuscita dell'iniziativa. La decisione deve essere pubblicata
+nel Foglio ufficiale cantonale.
 Art. 62
 Ritiro
 1
@@ -881,7 +982,7 @@ pubblicati dalla Cancelleria dello Stato nel Foglio ufficiale cantonale.
 3
 Le decisioni comunali prese prima della pubblicazione dell'iniziativa nel Foglio ufficiale cantonale sono nulle.
 
-18
+20
 
 150.100
 Art. 66
@@ -905,7 +1006,7 @@ Ogni iniziativa dei comuni può essere ritirata.
 2
 Il ritiro dell'iniziativa dei comuni è deciso se la relativa decisione viene ritirata da
 così tanti comuni da non essere più soddisfatto il quorum necessario ai sensi
-dell'articolo 12 capoverso 1 rispettivamente 2 della Costituzione cantonale 1).
+dell'articolo 12 capoverso 1 rispettivamente 2 della Costituzione cantonale7).
 3
 Si applica per analogia l'articolo 62 capoversi 2 e 3.
 
@@ -933,11 +1034,11 @@ Iniziative in forma generica
 1
 Se il Gran Consiglio respinge un'iniziativa in forma generica con o senza controprogetto, si tiene una votazione popolare.
 
-1)
+7)
 
 CSC 110.100
 
-19
+21
 
 150.100
 2
@@ -952,7 +1053,7 @@ Art. 71
 1
 Se il Popolo o il Gran Consiglio approva un'iniziativa in forma generica, il Governo sottopone al Gran Consiglio un progetto elaborato entro un anno dall'approvazione.
 2
-Se il Gran Consiglio approva il progetto senza controprogetto, questo viene consi derato come una decisione propria soggetta a referendum.
+Se il Gran Consiglio approva il progetto senza controprogetto, questo viene considerato come una decisione propria soggetta a referendum.
 3
 Se il Gran Consiglio approva il progetto e presenta un controprogetto, si tiene una
 votazione popolare. Nelle spiegazioni viene esposto che il Gran Consiglio predilige
@@ -986,7 +1087,7 @@ ottiene meno no nella domanda principale se la differenza di voti è uguale.
 5
 Se sia la differenza di voti che il numero dei no sono uguali, decide il sorteggio ef fettuato dal Governo.
 
-20
+22
 
 150.100
 4.2. INIZIATIVA IN AFFARI REGIONALI E COMUNALI *
@@ -1016,7 +1117,7 @@ un controprogetto per un oggetto di sua competenza.
 Art. 76
 Iniziativa in comuni senza assemblea comunale
 1
-Nei comuni senza assemblea comunale l'iniziativa può essere inoltrata alla sovra stanza comunale da almeno il 15 per cento degli aventi diritto di voto.
+Nei comuni senza assemblea comunale l'iniziativa può essere inoltrata alla sovrastanza comunale da almeno il 15 per cento degli aventi diritto di voto.
 2
 Se l'iniziativa contiene una proposta generica su un oggetto di competenza del Po polo, la sovrastanza comunale deve sottoporre l'iniziativa a votazione popolare entro
 un anno dall'inoltro, unitamente ad una perizia ed eventualmente a un controprogetto. Nel caso in cui il dibattito preliminare spetti al consiglio comunale, il termine è di
@@ -1031,9 +1132,9 @@ un anno e mezzo, se il dibattito preliminare spetta al consiglio comunale.
 Art. 77
 Iniziative non conformi al diritto
 1
-Le iniziative di contenuto non conforme al diritto non vengono sottoposte a vota zione popolare.
+Le iniziative di contenuto non conforme al diritto non vengono sottoposte a votazione popolare.
 
-21
+23
 
 150.100
 2
@@ -1067,7 +1168,7 @@ c)
 la domanda d'attuazione di una votazione popolare su tale legge o decreto;
 d)
 l'avvertenza secondo cui è punibile chiunque, senza diritto, partecipi ad un referendum o alteri il risultato di una raccolta di firme per un referendum
-(art. 282 CP)1) oppure chiunque si renda colpevole di corruzione attiva o passiva nell'ambito della medesima (art. 281 CP).
+(art. 282 CP)8) oppure chiunque si renda colpevole di corruzione attiva o passiva nell'ambito della medesima (art. 281 CP).
 Art. 80
 Norme complementari
 1
@@ -1081,9 +1182,9 @@ Le liste delle firme devono essere inoltrate in blocco alla Cancelleria dello St
 entro 90 giorni dalla pubblicazione della legge o del decreto nel Foglio ufficiale cantonale. Con l'inoltro si conclude la raccolta delle firme.
 2
 Le liste delle firme inoltrate non vengono restituite e non possono essere consultate.
-1)
+8)
 
-22
+24
 
 RS 311.0
 
@@ -1095,7 +1196,7 @@ Non è ammesso il ritiro di un referendum.
 Art. 82
 Riuscita
 1
-La Cancelleria dello Stato esamina se le liste delle firme sono state inoltrate nei ter mini e soddisfano le prescrizioni formali.
+La Cancelleria dello Stato esamina se le liste delle firme sono state inoltrate nei termini e soddisfano le prescrizioni formali.
 2
 Essa accerta il numero totale delle firme valide.
 3
@@ -1113,8 +1214,7 @@ sua decisione nel Foglio ufficiale cantonale.
 Art. 84
 Mancata realizzazione
 1
-Se non viene presentato un referendum oppure esso non è valido, il Governo dichiara che la legge o il decreto ha acquistato effetto esecutivo. Questa decisione
-deve essere pubblicata nel Foglio ufficiale cantonale.
+Se non viene presentato un referendum oppure esso non è valido, il Governo dichiara che la legge o il decreto ha acquistato effetto esecutivo. Questa decisione deve essere pubblicata nel Foglio ufficiale cantonale.
 
 5.2. REFERENDUM DEI COMUNI
 Art. 85
@@ -1130,7 +1230,7 @@ La decisione della sovrastanza comunale deve contenere la legge o il decreto del
 Gran Consiglio contro la quale o il quale viene presentato il referendum, nonché il
 nome del comune responsabile.
 
-23
+25
 
 150.100
 Art. 87
@@ -1144,7 +1244,7 @@ Un referendum non può essere ritirato.
 Art. 88
 Riuscita
 1
-Allo scadere del termine di referendum la Cancelleria dello Stato esamina se il re ferendum è stato presentato nei termini e se soddisfa le prescrizioni formali.
+Allo scadere del termine di referendum la Cancelleria dello Stato esamina se il referendum è stato presentato nei termini e se soddisfa le prescrizioni formali.
 2
 Essa presenta rapporto al Governo sull'esito dell'esame e presenta l'istanza sulla
 riuscita del referendum.
@@ -1171,13 +1271,13 @@ nonché la presentazione, l'esclusione del ritiro e la riuscita del referendum s
 Art. 92
 Votazione popolare
 1
-Se il referendum sulla legge dichiarata urgente riesce, il Governo indice la votazione popolare. Questa decisione deve essere pubblicata nel Foglio ufficiale cantonale.
+Se il referendum sulla legge dichiarata urgente riesce, il Governo indice la votazio ne popolare. Questa decisione deve essere pubblicata nel Foglio ufficiale cantonale.
 2
 Se la legge dichiarata urgente viene respinta dal Popolo, essa viene subito abrogata.
 3
 Una legge dichiarata urgente, non approvata in votazione popolare, non può più essere riproposta.
 
-24
+26
 
 150.100
 Art. 93
@@ -1189,7 +1289,7 @@ Se non viene presentato un referendum oppure esso non è valido, la legge dichia
 Art. 94
 Petizione
 1
-Le petizioni ai sensi dell'articolo 33 della Costituzione federale 1) devono essere
+Le petizioni ai sensi dell'articolo 33 della Costituzione federale9) devono essere
 inoltrate per iscritto.
 2
 Se l'inoltro non presenta irregolarità di forma o di contenuto, l'autorità interpellata
@@ -1227,11 +1327,11 @@ Legittimazione
 1
 Ogni avente diritto di voto del relativo circolo di elezione o votazione può presen tare ricorso di diritto di voto, di elezione o di votazione.
 
-1)
+9)
 
 RS 101
 
-25
+27
 
 150.100
 Art. 97
@@ -1278,12 +1378,12 @@ Le decisioni del Governo, del Gran Consiglio e della Commissione competente del
 Gran Consiglio, nonché delle autorità dei tribunali regionali, delle regioni e dei comuni sono soggette al ricorso dinanzi al Tribunale amministrativo per violazione dei
 diritti politici. *
 
-26
+28
 
 150.100
 2
 
-La procedura si conforma alla legge sulla giustizia amministrativa 1). *
+La procedura si conforma alla legge sulla giustizia amministrativa10). *
 
 Art. 103
 Disposizioni penali
@@ -1291,7 +1391,7 @@ Disposizioni penali
 I membri di autorità o uffici elettorali, nonché persone ausiliarie che violano obblighi intenzionalmente o per negligenza grave, che competono loro in base alla presente legge o alle disposizioni esecutive, vengono puniti con una multa.
 2
 Il perseguimento e la valutazione delle infrazioni si conformano alla legge sulla
-giustizia penale2).
+giustizia penale11).
 
 8. Disposizioni finali
 Art. 104
@@ -1322,17 +1422,17 @@ Art. 108
 Abrogazione del diritto previgente
 1
 Al momento dell'entrata in vigore della presente legge viene abrogata la legge
-sull'esercizio dei diritti politici nel Cantone dei Grigioni del 7 ottobre 1962 3).
+sull'esercizio dei diritti politici nel Cantone dei Grigioni del 7 ottobre 1962 12).
 
-1)
-2)
-3)
+10)
 
 CSC 370.100
 CSC 350.000
+12)
 AGS 1962, 185 e modifiche secondo indici AGS
+11)
 
-27
+29
 
 150.100
 Art. 109
@@ -1360,17 +1460,16 @@ Referendum ed entrata in vigore
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Essa viene posta in vigore 2) dal Governo dopo l'accettazione da parte della Confederazione3)
+Essa viene posta in vigore13) dal Governo dopo l'accettazione da parte della Confederazione14)
 
-2)
-
-3)
-
-28
+13)
 
 Il termine di referendum è scaduto inutilizzato il 21 settembre 2005. Posta in vigore il 1°
 gennaio 2006 con DG del 25 ottobre 2005.
+14)
 Approvata dalla Cancelleria federale il 5 ottobre 2005
+
+30
 
 150.100
 
@@ -1677,7 +1776,7 @@ Rimando AGS
 2015-005
 2015-005
 
-29
+31
 
 150.100
 Decisione
@@ -1720,24 +1819,35 @@ Decisione
 02.02.2016
 02.02.2016
 02.02.2016
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-16.02.2021
-08.12.2021
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
 
-30
+32
 
 Entrata in vigore
 01.01.2016
@@ -1779,22 +1889,33 @@ Entrata in vigore
 01.02.2016
 01.02.2016
 01.02.2016
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.06.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elemento
 Art. 105
@@ -1836,22 +1957,33 @@ Art. 43 cpv. 3
 Art. 44 cpv. 2
 Art. 102 cpv. 1
 Art. 109a
-Art. 1 cpv. 1bis
-Art. 2 cpv. 2
-Art. 8 cpv. 1
-Art. 36 cpv. 1, a)
-Art. 36 cpv. 1, c)
-Art. 36 cpv. 3
-Art. 37 cpv. 1
-Art. 37 cpv. 2
-Art. 42 cpv. 1
-Art. 43 cpv. 2
-Art. 43 cpv. 3
-Art. 44 cpv. 1
-Art. 44 cpv. 2
-Art. 45 cpv. 1
-Art. 46 cpv. 1
-Art. 26b
+Art. 1 cpv. 1, c)
+Art. 1 cpv. 1, d)
+Art. 1 cpv. 1, e)
+Art. 1 cpv. 3
+Art. 18 cpv. 1
+Titolo 2.2.a
+Art. 19a
+Art. 19a cpv. 1
+Art. 19a cpv. 2
+Art. 19a cpv. 3
+Art. 19b cpv. 1
+Art. 19b cpv. 1, a)
+Art. 19b cpv. 1, b)
+Art. 19b cpv. 1, c)
+Art. 19b cpv. 1, d)
+Art. 19b cpv. 2
+Art. 19b cpv. 3
+Art. 19c cpv. 1
+Art. 19d cpv. 1
+Art. 19d cpv. 1, a)
+Art. 19d cpv. 1, b)
+Art. 19d cpv. 1, c)
+Art. 19e cpv. 1
+Art. 19e cpv. 1, a)
+Art. 19e cpv. 1, b)
+Art. 19e cpv. 1, c)
+Art. 19e cpv. 1, d)
 
 Cambiamento
 modifica titolo
@@ -1893,21 +2025,32 @@ modifica
 modifica
 modifica
 introduzione
+modifica
+introduzione
 introduzione
 modifica
 modifica
 modifica
+modifica titolo
 modifica
-abrogazione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
 modifica
 modifica
+introduzione
+introduzione
+introduzione
 modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
+introduzione
+introduzione
+introduzione
 introduzione
 
 Rimando AGS
@@ -1950,9 +2093,241 @@ Rimando AGS
 2016-001
 2016-001
 2016-001
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+
+150.100
+Decisione
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+08.12.2021
+
+Entrata in vigore
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.10.2021
+01.10.2021
+01.10.2021
+01.01.2024
+01.01.2024
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.06.2022
+
+Elemento
+Art. 19f cpv. 1
+Art. 19g
+Art. 19g cpv. 1
+Art. 19g cpv. 2
+Art. 19h
+Art. 19h cpv. 1
+Art. 19h cpv. 2
+Art. 19i
+Art. 19i cpv. 1
+Art. 19i cpv. 2
+Art. 19j cpv. 1
+Art. 19j cpv. 2
+Titolo 2.2.b
+Art. 19k
+Art. 19l
+Art. 19m
+Art. 25 cpv. 3
+Art. 26a
+Titolo 2.4.a
+Art. 30a
+Art. 30b
+Art. 30c
+Art. 30d
+Art. 30e
+Art. 1 cpv. 1bis
+Art. 2 cpv. 2
+Art. 8 cpv. 1
+Art. 19b cpv. 1, b)
+Art. 19e cpv. 1, b)
+Art. 36 cpv. 1, a)
+Art. 36 cpv. 1, c)
+Art. 36 cpv. 3
+Art. 37 cpv. 1
+Art. 37 cpv. 2
+Art. 42 cpv. 1
+Art. 43 cpv. 2
+Art. 43 cpv. 3
+Art. 44 cpv. 1
+Art. 44 cpv. 2
+Art. 45 cpv. 1
+Art. 46 cpv. 1
+Art. 26b
+
+Cambiamento
+modifica
+modifica titolo
+modifica
+introduzione
+modifica titolo
+modifica
+abrogazione
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+abrogazione
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+
+Rimando AGS
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
 2021-032
 2021-032
 2021-032
+2023-026
+2023-026
 2021-032
 2021-032
 2021-032
@@ -1967,6 +2342,8 @@ Rimando AGS
 2021-032
 2022-015
 
+33
+
 150.100
 
 Tabella modifiche - Secondo articolo
@@ -1975,7 +2352,11 @@ atto normativo
 Art. 1 cpv. 1, a)
 Art. 1 cpv. 1, a)
 Art. 1 cpv. 1, c)
+Art. 1 cpv. 1, c)
+Art. 1 cpv. 1, d)
+Art. 1 cpv. 1, e)
 Art. 1 cpv. 1bis
+Art. 1 cpv. 3
 Art. 2 cpv. 1
 Art. 2 cpv. 1
 Art. 2 cpv. 2
@@ -2000,45 +2381,47 @@ Art. 16 cpv. 1, b)
 Art. 16 cpv. 1, c)
 Art. 16 cpv. 1, d)
 Art. 17 cpv. 3
+Art. 18 cpv. 1
+Titolo 2.2.a
 Titolo 2.2.a
 Titolo 2.2.a
 Art. 19a
+Art. 19a
 Art. 19a cpv. 1
+Art. 19a cpv. 1
+Art. 19a cpv. 2
+Art. 19a cpv. 3
 Art. 19b
 Art. 19b cpv. 1
+Art. 19b cpv. 1
+Art. 19b cpv. 1, a)
+Art. 19b cpv. 1, b)
+Art. 19b cpv. 1, b)
+Art. 19b cpv. 1, c)
+Art. 19b cpv. 1, d)
+Art. 19b cpv. 2
+Art. 19b cpv. 3
 Art. 19c
+Art. 19c cpv. 1
 Art. 19d
+Art. 19d cpv. 1
+Art. 19d cpv. 1, a)
+Art. 19d cpv. 1, b)
+Art. 19d cpv. 1, c)
 Art. 19e
-Art. 19e cpv. 1
-Art. 19f
-Art. 19f cpv. 1
-Art. 19g
-Art. 19g cpv. 1
-Art. 19h
-Art. 19h cpv. 2
-Art. 19i
-Art. 19i cpv. 1
-Art. 19j
-Art. 19j cpv. 1
-Art. 20 cpv. 1, b)
-Art. 20 cpv. 1, b)
-Art. 20 cpv. 1, c)
-Art. 20 cpv. 1, d)
-Art. 21 cpv. 1, c)
-Art. 21 cpv. 1, c)
-Art. 21 cpv. 1, d)
-Art. 25
-Art. 25
-Art. 26
-Art. 26 cpv. 1
-Art. 26 cpv. 2
+
+34
 
 Decisione
 17.06.2005
 13.01.2015
 02.02.2016
 13.01.2015
+12.02.2018
+12.02.2018
+12.02.2018
 16.02.2021
+12.02.2018
 13.01.2015
 02.02.2016
 02.02.2016
@@ -2063,45 +2446,45 @@ Decisione
 13.01.2015
 13.01.2015
 02.02.2016
+12.02.2018
 27.08.2010
 02.02.2016
+12.02.2018
+27.08.2010
+12.02.2018
+02.02.2016
+12.02.2018
+12.02.2018
+12.02.2018
 27.08.2010
 02.02.2016
+12.02.2018
+12.02.2018
+12.02.2018
+16.02.2021
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
 27.08.2010
-02.02.2016
+12.02.2018
 27.08.2010
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
 27.08.2010
-27.08.2010
-02.02.2016
-27.08.2010
-02.02.2016
-27.08.2010
-02.02.2016
-27.08.2010
-02.02.2016
-27.08.2010
-02.02.2016
-27.08.2010
-02.02.2016
-13.01.2015
-02.02.2016
-13.01.2015
-13.01.2015
-13.01.2015
-02.02.2016
-13.01.2015
-13.01.2015
-02.02.2016
-13.01.2015
-13.01.2015
-13.01.2015
 
 Entrata in vigore
 01.01.2006
 01.01.2016
 01.02.2016
 01.01.2016
+01.01.2024
+01.01.2024
+01.01.2024
 01.10.2021
+01.01.2024
 01.01.2016
 01.02.2016
 01.02.2016
@@ -2126,45 +2509,45 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.02.2016
+01.01.2024
 01.01.2011
 01.02.2016
+01.01.2024
+01.01.2011
+01.01.2024
+01.02.2016
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2011
 01.02.2016
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2011
-01.02.2016
+01.01.2024
 01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2011
-01.01.2011
-01.02.2016
-01.01.2011
-01.02.2016
-01.01.2011
-01.02.2016
-01.01.2011
-01.02.2016
-01.01.2011
-01.02.2016
-01.01.2011
-01.02.2016
-01.01.2016
-01.02.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.02.2016
-01.01.2016
-01.01.2016
-01.02.2016
-01.01.2016
-01.01.2016
-01.01.2016
 
 Cambiamento
 prima versione
 modifica
 modifica
 modifica
+modifica
 introduzione
+introduzione
+introduzione
+modifica
 modifica
 modifica
 modifica
@@ -2189,44 +2572,44 @@ modifica
 modifica
 abrogazione
 modifica
-introduzione
-modifica
-introduzione
-modifica
-introduzione
-modifica
-introduzione
-introduzione
-introduzione
-modifica
-introduzione
-modifica
-introduzione
-modifica
-introduzione
-modifica
-introduzione
 modifica
 introduzione
 modifica
 modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-abrogazione
-modifica titolo
-modifica titolo
+introduzione
 modifica titolo
 modifica
 modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+introduzione
+abrogazione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2015-005
 2016-001
 2015-005
+2023-025
+2023-025
+2023-025
 2021-032
+2023-025
 2015-005
 2016-001
 2016-001
@@ -2250,33 +2633,86 @@ Rimando AGS
 2015-005
 2015-005
 2016-001
+2023-025
 2016-001
+2023-025
+2023-025
 2016-001
+2023-025
+2023-025
+2023-025
 2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2015-005
-2016-001
-2015-005
-2015-005
-2015-005
-2016-001
-2015-005
-2015-005
-2016-001
-2015-005
-2015-005
-2015-005
-
-31
+2023-025
+2023-025
+2023-025
+2023-026
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+-
 
 150.100
 Elemento
+Art. 19e cpv. 1
+Art. 19e cpv. 1
+Art. 19e cpv. 1, a)
+Art. 19e cpv. 1, b)
+Art. 19e cpv. 1, b)
+Art. 19e cpv. 1, c)
+Art. 19e cpv. 1, d)
+Art. 19f
+Art. 19f cpv. 1
+Art. 19f cpv. 1
+Art. 19g
+Art. 19g
+Art. 19g cpv. 1
+Art. 19g cpv. 1
+Art. 19g cpv. 2
+Art. 19h
+Art. 19h
+Art. 19h cpv. 1
+Art. 19h cpv. 2
+Art. 19h cpv. 2
+Art. 19i
+Art. 19i
+Art. 19i cpv. 1
+Art. 19i cpv. 1
+Art. 19i cpv. 2
+Art. 19j
+Art. 19j cpv. 1
+Art. 19j cpv. 1
+Art. 19j cpv. 2
+Titolo 2.2.b
+Art. 19k
+Art. 19l
+Art. 19m
+Art. 20 cpv. 1, b)
+Art. 20 cpv. 1, b)
+Art. 20 cpv. 1, c)
+Art. 20 cpv. 1, d)
+Art. 21 cpv. 1, c)
+Art. 21 cpv. 1, c)
+Art. 21 cpv. 1, d)
+Art. 25
+Art. 25
+Art. 25 cpv. 3
+Art. 26
+Art. 26 cpv. 1
+Art. 26 cpv. 2
+Art. 26a
 Art. 26b
+Titolo 2.4.a
+Art. 30a
+Art. 30b
+Art. 30c
+Art. 30d
+Art. 30e
 Art. 36 cpv. 1
 Art. 36 cpv. 1, a)
 Art. 36 cpv. 1, b)
@@ -2289,6 +2725,278 @@ Art. 36 cpv. 3
 Art. 36 cpv. 4
 Art. 36 cpv. 4
 Art. 37 cpv. 1
+
+Decisione
+02.02.2016
+12.02.2018
+12.02.2018
+12.02.2018
+16.02.2021
+12.02.2018
+12.02.2018
+27.08.2010
+02.02.2016
+12.02.2018
+27.08.2010
+12.02.2018
+02.02.2016
+12.02.2018
+12.02.2018
+27.08.2010
+12.02.2018
+12.02.2018
+02.02.2016
+12.02.2018
+27.08.2010
+12.02.2018
+02.02.2016
+12.02.2018
+12.02.2018
+27.08.2010
+02.02.2016
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+13.01.2015
+02.02.2016
+13.01.2015
+13.01.2015
+13.01.2015
+02.02.2016
+13.01.2015
+13.01.2015
+02.02.2016
+12.02.2018
+13.01.2015
+13.01.2015
+13.01.2015
+12.02.2018
+08.12.2021
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+13.01.2015
+16.02.2021
+13.01.2015
+02.02.2016
+13.01.2015
+16.02.2021
+13.01.2015
+13.01.2015
+16.02.2021
+13.01.2015
+02.02.2016
+16.02.2021
+
+Entrata in vigore
+01.02.2016
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2011
+01.02.2016
+01.01.2024
+01.01.2011
+01.01.2024
+01.02.2016
+01.01.2024
+01.01.2024
+01.01.2011
+01.01.2024
+01.01.2024
+01.02.2016
+01.01.2024
+01.01.2011
+01.01.2024
+01.02.2016
+01.01.2024
+01.01.2024
+01.01.2011
+01.02.2016
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.02.2016
+01.01.2016
+01.01.2016
+01.02.2016
+01.01.2024
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2024
+01.06.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2016
+01.10.2021
+01.01.2016
+01.02.2016
+01.01.2016
+01.10.2021
+01.01.2016
+01.01.2016
+01.10.2021
+01.01.2016
+01.02.2016
+01.10.2021
+
+Cambiamento
+modifica
+modifica
+introduzione
+introduzione
+abrogazione
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+abrogazione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica titolo
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+modifica
+
+Rimando AGS
+2016-001
+2023-025
+2023-025
+2023-025
+2023-026
+2023-025
+2023-025
+2016-001
+2023-025
+2023-025
+2016-001
+2023-025
+2023-025
+2023-025
+2023-025
+2016-001
+2023-025
+2023-025
+2016-001
+2023-025
+2023-025
+2016-001
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2015-005
+2016-001
+2015-005
+2015-005
+2015-005
+2016-001
+2015-005
+2015-005
+2016-001
+2023-025
+2015-005
+2015-005
+2015-005
+2023-025
+2022-015
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2023-025
+2015-005
+2021-032
+2015-005
+2016-001
+2015-005
+2021-032
+2015-005
+2015-005
+2021-032
+2015-005
+2016-001
+2021-032
+
+35
+
+150.100
+Elemento
 Art. 37 cpv. 2
 Art. 37 cpv. 2
 Art. 37 cpv. 2
@@ -2332,22 +3040,9 @@ Art. 106 cpv. 1
 Art. 107
 Art. 109a
 
-32
+36
 
 Decisione
-08.12.2021
-13.01.2015
-16.02.2021
-13.01.2015
-02.02.2016
-13.01.2015
-16.02.2021
-13.01.2015
-13.01.2015
-16.02.2021
-13.01.2015
-02.02.2016
-16.02.2021
 13.01.2015
 02.02.2016
 16.02.2021
@@ -2392,19 +3087,6 @@ Decisione
 02.02.2016
 
 Entrata in vigore
-01.06.2022
-01.01.2016
-01.10.2021
-01.01.2016
-01.02.2016
-01.01.2016
-01.10.2021
-01.01.2016
-01.01.2016
-01.10.2021
-01.01.2016
-01.02.2016
-01.10.2021
 01.01.2016
 01.02.2016
 01.10.2021
@@ -2449,19 +3131,6 @@ Entrata in vigore
 01.02.2016
 
 Cambiamento
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-abrogazione
-modifica
-modifica
-modifica
 modifica
 modifica
 modifica
@@ -2506,19 +3175,6 @@ abrogazione
 introduzione
 
 Rimando AGS
-2022-015
-2015-005
-2021-032
-2015-005
-2016-001
-2015-005
-2021-032
-2015-005
-2015-005
-2021-032
-2015-005
-2016-001
-2021-032
 2015-005
 2016-001
 2021-032
