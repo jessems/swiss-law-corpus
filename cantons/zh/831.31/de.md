@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/831.31-115.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/831.31-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -111,7 +111,15 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>4</sup> Werden die Leistungen durch Personen erbracht, die weder im gleichen Haushalt leben noch von einer anerkannten Spitex-Organisation eingesetzt sind, so werden höchstens Fr. 25 pro Stunde, insgesamt aber nicht mehr als Fr. 4800 pro Kalenderjahr, vergütet.
 
-###### § 12 b. Leistungen durch Familienangehörige
+###### § 11a[^15] b. Verhältnis zum Selbstbestimmungsgesetz
+
+<sup>1</sup> Personen, die Leistungen nach dem Gesetz über den selbstbestimmten Leistungsbezug durch Menschen mit Behinderung vom 28. Februar 2022 (Selbstbestimmungsgesetz, SLBG)[^16] beziehen, haben keinen Anspruch auf Leistungen nach §§ 11 und 12–13
+
+- a. Ausgenommen sind Kosten für Aufenthalte in einem Tagesheim, Tagesspital oder Ambulatorium sowie für vorübergehende Heimaufenthalte.
+
+<sup>2</sup> Für Leistungen zugunsten von Bezügerinnen und Bezügern von Leistungen der IV, die nicht durch eine Spitex-Organisation oder eine Einzelperson mit einer kantonalen Spitex-Bewilligung erbracht werden, werden höchstens die Normtarife gemäss § 34 SLBG, insgesamt nicht mehr als Fr. 4800 pro Kalenderjahr, vergütet.
+
+###### § 12 c. Leistungen durch Familienangehörige
 
 <sup>1</sup> Werden die Leistungen durch Familienangehörige erbracht, werden höchstens die Kosten ihres Erwerbsausfalls vergütet.
 
@@ -120,9 +128,9 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 - a. nicht in der Berechnung der Ergänzungsleistungen der bedürftigen Person eingeschlossen sind und
 - b. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 
-<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1 und 2 vor.[^15]
+<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1 und 2 vor.[^17]
 
-###### § 13 c. Bei direkt angestelltem Pflegepersonal
+###### § 13 d. Bei direkt angestelltem Pflegepersonal
 
 <sup>1</sup> Werden die Leistungen durch direkt angestelltes Pflege- und Betreuungspersonal erbracht und bezieht die hilfsbedürftige Person eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit, wird jener Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex-Organisation im Sinne von Art. 51 KVV[^14] erbracht werden kann.
 
@@ -130,9 +138,9 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>3</sup> Bei Personen ohne Zulassung nach Art. 39 oder Art. 45–49 KVV[^14] werden höchstens Fr. 30 brutto pro Stunde, bei Personen mit Zulassung höchstens Fr. 45 brutto pro Stunde vergütet.
 
-<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1–3 vor.[^15]
+<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1–3 vor.[^17]
 
-###### § 13a[^16] d. Vorübergehende Heimaufenthalte
+###### § 13a[^18] e. Vorübergehende Heimaufenthalte
 
 <sup>1</sup> Die Kosten für vorübergehende Heim- und Spitalaufenthalte werden den Bezügerinnen und Bezügern einer jährlichen Ergänzungsleistung für die Dauer von längstens drei Monaten vergütet.
 
@@ -168,7 +176,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>3</sup> Vergütet werden:
 
-- a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 (HVA)[^17],
+- a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 (HVA)[^19],
 - b. die Kosten für weitere, vom Kantonalen Sozialamt bezeichnete Hilfsmittel, Pflegehilfs- und Behandlungsgeräte,
 - c. die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
 
@@ -206,7 +214,7 @@ Bei Mehrpersonenhaushalten wird der rechnerische Anspruch auf Beihilfe um denjen
 
 <sup>3</sup> Bei Zuschüssen an in anerkannten Pflegeheimen oder Spitälern lebende Personen sind die Karenzfrist von § 13 ZLG betreffend die Wohnsitzdauer im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.[^5]
 
-<sup>4</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^18] sind die Karenzfristen von Art. 5 ELG[^11] und § 13 ZLG betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
+<sup>4</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^20] sind die Karenzfristen von Art. 5 ELG[^11] und § 13 ZLG betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
 
 ###### § 21 Verzicht auf Einkommen und Vermögen
 
@@ -224,13 +232,19 @@ Die Rückerstattung von Zuschüssen richtet sich nach den Bestimmungen für die 
 
 <sup>2</sup> Das Kantonale Sozialamt setzt die Kostenanteile gemäss §§ 33 Abs. 2 und 34 ZLG fest und richtet sie aus.[^5]
 
-<sup>3</sup> Wird der Bundesbeitrag an die Verwaltungskosten gemäss Art. 24 Abs. 2 ELG[^11] gekürzt, stellt das Kantonale Sozialamt den Kürzungsbetrag nach Massgabe der Pflichtwidrigkeit denjenigen Gemeinden in Rechnung, welche die Kürzung verursacht haben.[^16]
+<sup>3</sup> Wird der Bundesbeitrag an die Verwaltungskosten gemäss Art. 24 Abs. 2 ELG[^11] gekürzt, stellt das Kantonale Sozialamt den Kürzungsbetrag nach Massgabe der Pflichtwidrigkeit denjenigen Gemeinden in Rechnung, welche die Kürzung verursacht haben.[^18]
 
 # F. Schlussbestimmung
 
 ###### § 24 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
+
+# Übergangsbestimmung zur Änderung vom 19. April 2023
+
+(OS 78, 299)
+
+Personen, denen vor dem 1. Januar 2027 Leistungen gemäss §§ 12 und 13 zugesprochen wurden, können diese weiterhin beziehen, sofern die entsprechenden Voraussetzungen weiterhin erfüllt sind und ihnen keine Leistungen gemäss dem Selbstbestimmungsgesetz zugesprochen wurden. Die Leistungen können verlängert und einem veränderten Bedarf angepasst werden.
 
 [^1]: OS 63, 108; Begründung siehe ABl 2008, 424.
 [^2]: LS 831.3.
@@ -246,12 +260,14 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 [^12]: Aufgehoben durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09). In Kraft seit 1. Januar 2021.
 [^13]: SR 832.10.
 [^14]: SR 832.102.
-[^15]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
-[^16]: Eingefügt durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09). In Kraft seit 1. Januar 2021.
-[^17]: SR 831.135.1.
-[^18]: SR 831.26.
-[^19]: LS 412.100.
-[^20]: LS 852.21.
-[^21]: Obsolet.
-[^22]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
-[^23]: Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In Kraft seit 1. Januar 2011.
+[^15]: Eingefügt durch RRB vom 19. April 2023 (OS 78, 299; ABl 2023-05-05). In Kraft seit 1. Januar 2024.
+[^16]: LS 831.5.
+[^17]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
+[^18]: Eingefügt durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09). In Kraft seit 1. Januar 2021.
+[^19]: SR 831.135.1.
+[^20]: SR 831.26.
+[^21]: LS 412.100.
+[^22]: LS 852.21.
+[^23]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^24]: Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In Kraft seit 1. Januar 2011.
+[^25]: Fassung gemäss RRB vom 19. April 2023 (OS 78, 299; ABl 2023-05-05). In Kraft seit 1. Januar 2024.
