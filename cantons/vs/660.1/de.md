@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "660.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/225029/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18642"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ausführungsgesetz zum Bundesgesetz über
 die Wehrpflichtersatzabgabe *
 (AGWPEG)
-vom 11.02.1998 (Stand 01.07.2019)
+vom 11.02.1998 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 22 Absatz 4 des Bundesgesetzes über die Wehrpflichtersatzabgabe vom 12. Juni 1959 (WPEG);
@@ -41,8 +41,9 @@ Art. 2
 
 Kantonale Behörden
 
-Das mit dem Militärwesen betraute Departement übt die Oberaufsicht
-über die Tätigkeit der für das Militärwesen zuständigen Dienststelle (nachfolgend: die Dienststelle) aus, unter Vorbehalt der Aufsicht des Bundes. *
+Das mit dem Militärwesen betraute Departement übt die Oberaufsicht über
+die Tätigkeit der für das Militärwesen zuständigen Dienststelle (nachfolgend:
+die Dienststelle) aus, unter Vorbehalt der Aufsicht des Bundes. *
 1
 
 Die allgemeine Leitung betreffend die Anwendung der Bestimmungen über
@@ -81,17 +82,17 @@ Art. 4
 
 Kantonale Rekurskommission
 
-Die kantonale Steuerrekurskommission (nachfolgend: die Kommission) ist
-im Bereich der Ersatzabgabe als kantonale Rekursbehörde tätig. *
+Die steuerrechtliche Abteilung des Kantonsgerichts ist im Bereich der
+Ersatzabgabe als kantonale Rekursbehörde tätig. *
 1
 
-Die Organisation und die Führung der Kommission sind innerhalb der
-Schranken des Bundesrechts durch das Steuergesetz geregelt.
 2
 
-Der Betrag der Verfahrenskosten und der Entschädigungen wird durch
-das Steuergesetz festgelegt.
+…*
+
 3
+
+…*
 
 2 Veranlagung, Eintreibung und Rechtsmittel *
 Art. 5
@@ -104,19 +105,20 @@ betreffend: *
 
 a)
 
-2
-
 die für den Veranlagungsentscheid massgebenden Einkommensbestandteile aufgrund der Einschätzung zur direkten Bundessteuer oder,
 wenn keine solche vorliegt, zur Kantonssteuer;
-
-660.1
 b) * das Ergebnis von Revisionen für die direkte Bundes- oder die
 Kantonssteuer;
-c) * die Eröffnung und das Ergebnis vom Nachsteuerverfahren für die direkte Bundessteuer oder die Kantonssteuer;
+2
+
+660.1
+c) *
+
+die Eröffnung und das Ergebnis vom Nachsteuerverfahren für die direkte Bundessteuer oder die Kantonssteuer;
 d) * jede besteuerbare Kapitalleistung.
 Die kantonale Steuerverwaltung gewährt der Sektion Einsicht in die Akten
-der direkten Bundessteuer und der Kantonssteuer von Ersatzpflichtigen
-und ermöglicht den Zugriff auf alle für die Veranlagung und den Bezug der
+der direkten Bundessteuer und der Kantonssteuer von Ersatzpflichtigen und
+ermöglicht den Zugriff auf alle für die Veranlagung und den Bezug der
 Ersatzabgabe erforderlichen Daten. *
 2
 
@@ -124,21 +126,19 @@ Art. 5a *
 
 Gebühren
 
-Für die Betreibung wird eine Gebühr erhoben gemäss Beschluss des
-Staatrates betreffend den Gebührentarif der kantonalen Steuerverwaltung. *
+Für die Betreibung wird eine Gebühr erhoben gemäss Beschluss des Staatrates betreffend den Gebührentarif der kantonalen Steuerverwaltung. *
 1
 
 Art. 6
 
 Veranlagungsverfahren
 
-Das Verfahren für die Entscheide der Sektion wird durch das Bundesrecht
-geregelt. *
+Das Verfahren für die Entscheide der Sektion wird durch das Bundesgesetz geregelt. Das Steuergesetz ist ergänzend anwendbar. *
 1
 
+Das Verfahren für die Entscheide der steuerrechtlichen Abteilung des
+Kantonsgerichts wird durch das kantonale Recht im Rahmen des Bundesgesetzes geregelt. *
 2
-
-Das Steuergesetz ist ergänzend anwendbar.
 
 Art. 6a *
 1
@@ -163,10 +163,11 @@ Die Veranlagungsentscheide und die Entscheide über die Ersatzabgabebefreiung k�
 1
 
 Die Einspracheentscheide und die Entscheide über den Erlass der Ersatzabgabe können innert 30 Tagen nach der Eröffnung durch Beschwerde bei
-der Kommission angefochten werden. *
+der steuerrechtlichen Abteilung des Kantonsgerichts angefochten werden. *
 2
 
-Die Entscheide der Kommission können innert 30 Tagen nach der Eröffnung beim Bundesgericht angefochten werden. *
+Die Entscheide der steuerrechtlichen Abteilung des Kantonsgerichts können innert 30 Tagen nach der Eröffnung beim Bundesgericht angefochten
+werden. *
 3
 
 3
@@ -188,8 +189,7 @@ Die Staatsanwaltschaft beurteilt mittels Strafbefehl alle Widerhandlungen,
 welche eine Freiheitsstrafe von maximal 6 Monaten nach sich ziehen können. *
 2
 
-Der zuständige Bezirksrichter beurteilt Widerhandlungen im Falle einer
-Einsprache gegen den administrativen Strafentscheid oder den Strafbefehl.
+Der zuständige Bezirksrichter beurteilt Widerhandlungen im Falle einer Einsprache gegen den administrativen Strafentscheid oder den Strafbefehl.
 3
 
 4
@@ -206,8 +206,7 @@ Art. 10
 Aufhebung
 
 Das Gesetz vom 12. Mai 1982 über die Vollziehung des Bundesgesetzes
-vom 12. Juni 1959 betreffend den Militärpflichtersatz, abgeändert am 22.
-Juni 1979 (Abänderung des Gesetzes vom 3. Juli 1961), wird mit dem Inkrafttreten des vorliegenden Gesetzes aufgehoben.
+vom 12. Juni 1959 betreffend den Militärpflichtersatz, abgeändert am 22. Juni 1979 (Abänderung des Gesetzes vom 3. Juli 1961), wird mit dem Inkrafttreten des vorliegenden Gesetzes aufgehoben.
 1
 
 Art. 11
@@ -217,8 +216,7 @@ Inkrafttreten
 
 …*
 
-Der Staatsrat bestimmt das Datum des Inkrafttretens des vorliegenden
-Gesetzes und sorgt für dessen Publikation im Amtsblatt.
+Der Staatsrat bestimmt das Datum des Inkrafttretens des vorliegenden Gesetzes und sorgt für dessen Publikation im Amtsblatt.
 2
 
 4
@@ -226,8 +224,8 @@ Gesetzes und sorgt für dessen Publikation im Amtsblatt.
 660.1
 T1 Übergangsbestimmung der Änderung vom 09.05.2019 *
 Art. T1-1 *
-Für Verfahren, die bei Inkrafttreten dieses Gesetzes rechtshängig sind,
-gilt das bisherige Recht.
+Für Verfahren, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt
+das bisherige Recht.
 1
 
 5
@@ -237,757 +235,467 @@ gilt das bisherige Recht.
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.02.1998
-
-Inkrafttreten
-01.01.1999
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
 04.12.2003
 04.12.2003
 09.05.2019
-
-01.01.2004
-01.01.2004
-01.07.2019
-
-Art. 5 Abs. 1, b)
-Art. 5a
-Erlasstitel
-
-geändert
-eingefügt
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Ingress
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 1 Abs. 1
-
-aufgehoben
-
 09.05.2019
-
-01.07.2019
-
-Art. 1 Abs. 2
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 2 Abs. 1
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 2 Abs. 2
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 2 Abs. 3
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 3
-
-Titel geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 3 Abs. 1
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 3 Abs. 1, a)
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 3 Abs. 1, b)
-
-aufgehoben
-
 09.05.2019
-
-01.07.2019
-
-Art. 3 Abs. 1, c)
-
-eingefügt
-
 09.05.2019
-
-01.07.2019
-
-Art. 3a
-
-eingefügt
-
 09.05.2019
-
-01.07.2019
-
-Art. 4 Abs. 1
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Titel 2
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 5
-
-Titel geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 5 Abs. 1
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 5 Abs. 1, b)
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 5 Abs. 1, c)
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 5 Abs. 1, d)
-
-eingefügt
-
 09.05.2019
-
-01.07.2019
-
-Art. 5 Abs. 2
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 5a Abs. 1
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 6 Abs. 1
-
-geändert
-
 09.05.2019
-
-01.07.2019
-
-Art. 6a
-
-eingefügt
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
 
 6
 
-Quelle Publikation
-RO/AGS 1998 f 174 | d
-187
-BO/Abl. 52/2003
-BO/Abl. 52/2003
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-
-660.1
-Beschluss
-09.05.2019
-
 Inkrafttreten
+01.01.1999
+01.01.2004
+01.01.2004
 01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
+Erlass
+Art. 5 Abs. 1, b)
+Art. 5a
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 3a
+Art. 4 Abs. 1
+Titel 2
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 2
+Art. 5a Abs. 1
+Art. 6 Abs. 1
+Art. 6a
 Art. 7 Abs. 1
-
-Änderung
-geändert
-
-09.05.2019
-
-01.07.2019
-
 Art. 7 Abs. 2
-
-geändert
-
-09.05.2019
-
-01.07.2019
-
+Art. 7 Abs. 3
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 4
+Art. 9
+Art. 11 Abs. 1
+Titel T1
+Art. T1-1
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7 Abs. 2
 Art. 7 Abs. 3
 
+Änderung
+Erstfassung
 geändert
-
-09.05.2019
-
-01.07.2019
-
-Art. 8 Abs. 1
-
-geändert
-
-09.05.2019
-
-01.07.2019
-
-Art. 8 Abs. 2
-
-geändert
-
-09.05.2019
-
-01.07.2019
-
-Art. 8 Abs. 4
-
-aufgehoben
-
-09.05.2019
-
-01.07.2019
-
-Art. 9
-
-aufgehoben
-
-09.05.2019
-
-01.07.2019
-
-Art. 11 Abs. 1
-
-aufgehoben
-
-09.05.2019
-
-01.07.2019
-
-Titel T1
-
 eingefügt
-
-09.05.2019
-
-01.07.2019
-
-Art. T1-1
-
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-
-7
+RO/AGS 1998 f 174 | d 187
+BO/Abl. 52/2003
+BO/Abl. 52/2003
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
 
 660.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 3a
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Titel 2
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 2
+Art. 5a
+Art. 5a Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6a
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 3
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 4
+Art. 9
+Art. 11 Abs. 1
+Titel T1
+Art. T1-1
 
 Beschluss
 11.02.1998
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+11.03.2022
+11.03.2022
+11.03.2022
+09.05.2019
+09.05.2019
+09.05.2019
+04.12.2003
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+04.12.2003
+09.05.2019
+09.05.2019
+11.03.2022
+11.03.2022
+09.05.2019
+09.05.2019
+09.05.2019
+11.03.2022
+09.05.2019
+11.03.2022
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
+09.05.2019
 
 Inkrafttreten
 01.01.1999
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2024
+01.01.2024
+01.01.2024
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2004
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2004
+01.07.2019
+01.07.2019
+01.01.2024
+01.01.2024
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2024
+01.07.2019
+01.01.2024
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Änderung
 Erstfassung
-
-Erlasstitel
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Ingress
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 1 Abs. 1
-
-09.05.2019
-
-01.07.2019
-
 aufgehoben
-
-Art. 1 Abs. 2
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 2 Abs. 1
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 2 Abs. 2
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 2 Abs. 3
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 3
-
-09.05.2019
-
-01.07.2019
-
 Titel geändert
-
-Art. 3 Abs. 1
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 3 Abs. 1, a)
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 3 Abs. 1, b)
-
-09.05.2019
-
-01.07.2019
-
 aufgehoben
-
-Art. 3 Abs. 1, c)
-
-09.05.2019
-
-01.07.2019
-
 eingefügt
-
-Art. 3a
-
-09.05.2019
-
-01.07.2019
-
 eingefügt
-
-Art. 4 Abs. 1
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Titel 2
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 5
-
-09.05.2019
-
-01.07.2019
-
+aufgehoben
+aufgehoben
+geändert
 Titel geändert
-
-Art. 5 Abs. 1
-
-09.05.2019
-
-01.07.2019
-
-geändert
-
-Art. 5 Abs. 1, b)
-Art. 5 Abs. 1, b)
-
-04.12.2003
-09.05.2019
-
-01.01.2004
-01.07.2019
-
 geändert
 geändert
-
-Art. 5 Abs. 1, c)
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 5 Abs. 1, d)
-
-09.05.2019
-
-01.07.2019
-
-eingefügt
-
-Art. 5 Abs. 2
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 5a
-Art. 5a Abs. 1
-
-04.12.2003
-09.05.2019
-
-01.01.2004
-01.07.2019
-
 eingefügt
 geändert
-
-Art. 6 Abs. 1
-
-09.05.2019
-
-01.07.2019
-
-geändert
-
-Art. 6a
-
-09.05.2019
-
-01.07.2019
-
 eingefügt
-
-8
-
-Quelle Publikation
-RO/AGS 1998 f 174 | d
-187
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-BO/Abl. 52/2003
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-BO/Abl. 52/2003
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-
-660.1
-Element
-Art. 7 Abs. 1
-
-Beschluss
-09.05.2019
-
-Inkrafttreten
-01.07.2019
-
-Änderung
 geändert
-
-Art. 7 Abs. 2
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 7 Abs. 3
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 8 Abs. 1
-
-09.05.2019
-
-01.07.2019
-
 geändert
-
-Art. 8 Abs. 2
-
-09.05.2019
-
-01.07.2019
-
+eingefügt
 geändert
-
-Art. 8 Abs. 4
-
-09.05.2019
-
-01.07.2019
-
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
-
-Art. 9
-
-09.05.2019
-
-01.07.2019
-
 aufgehoben
-
-Art. 11 Abs. 1
-
-09.05.2019
-
-01.07.2019
-
 aufgehoben
-
-Titel T1
-
-09.05.2019
-
-01.07.2019
-
 eingefügt
-
-Art. T1-1
-
-09.05.2019
-
-01.07.2019
-
 eingefügt
 
 Quelle Publikation
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
-RO/AGS 2019-085,
-2019-086
+RO/AGS 1998 f 174 | d 187
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+BO/Abl. 52/2003
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+BO/Abl. 52/2003
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2022-102
+RO/AGS 2019-085, 2019-086
+RO/AGS 2022-102
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
+RO/AGS 2019-085, 2019-086
 
-9
+7
