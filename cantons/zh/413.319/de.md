@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/413.319-118.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/413.319-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -107,23 +107,22 @@ Zu den Kosten der kantonalen Stellen der Berufs-, Studien- und Laufbahnberatung 
 
 <sup>3</sup> Veranstaltungsunterlagen werden separat in Rechnung gestellt.
 
-###### § 10[^7] Befreiung von der Gebührenpflicht
+###### § 10 Befreiung von der Gebührenpflicht
 
 <sup>1</sup> Von der Gebührenpflicht für Beratungen befreit sind:
 
 - a. Personen ohne einen vom Bund oder Kanton anerkannten Abschluss auf Sekundarstufe II,
 - b. Personen, denen wirtschaftliche Hilfe gemäss Sozialhilfegesetzgebung gewährt wird,
-- c. [^8] Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
-- d. [^8] Personen, bei denen die Stipendienstelle des Kantons oder eines öffentlichen Organs zur Prüfung ihres Gesuchs um Ausbildungsbeiträge die Abklärung verlangt,
-- e. [^9] Personen über 40 Jahre, die eine Beratung gemäss der vom Bundesrat beschlossenen Massnahme «Kostenlose Standortbestimmung, Potenzialabklärung und Laufbahnberatung für Erwachsene über 40 Jahre ( ST AP AL )» in Anspruch nehmen,
-- f. Personen über 20 Jahre, die eine Beratung im Umfang von höchstens drei Stunden in Anspruch nehmen, wenn sie in den Jahren 2022 oder 2023 einen vom Bund oder Kanton anerkannten Abschluss auf Sekundarstufe II erworben haben.
+- c. [^7] Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
+- d. [^7] Personen, bei denen die Stipendienstelle des Kantons oder eines öffentlichen Organs zur Prüfung ihres Gesuchs um Ausbildungsbeiträge die Abklärung verlangt,
+- e. [^8] Personen über 40 Jahre, die eine Beratung gemäss der vom Bundesrat beschlossenen Massnahme «Kostenlose Standortbestimmung, Potenzialabklärung und Laufbahnberatung für Erwachsene über 40 Jahre ( ST AP AL )» in Anspruch nehmen.
 
 <sup>2</sup> Abweichend von Abs. 1 werden Gebühren erhoben von:
 
-- a. Personen gemäss Abs. 1 lit. a–d und f, wenn sie durch ein Regionales Arbeitsvermittlungszentrum überwiesen worden sind,
+- a. Personen gemäss Abs. 1 lit. a–d, wenn sie durch ein Regionales Arbeitsvermittlungszentrum überwiesen worden sind,
 - b. Personen gemäss Abs. 1 lit. c, wenn sie eine Ausbildung auf der Tertiärstufe abgeschlossen haben.
 
-<sup>3</sup> Beruft sich eine Person auf Abs. 1 lit. b–d oder f, weist sie nach, dass die Voraussetzungen für eine Gebührenbefreiung erfüllt sind.
+<sup>3</sup> Beruft sich eine Person auf Abs. 1 lit. b–d, weist sie nach, dass die Voraussetzungen für eine Gebührenbefreiung erfüllt sind.
 
 ###### § 11 Gebührenhöhe
 
@@ -137,7 +136,7 @@ Das Amt erhebt die in § 42 EG BBG vorgesehenen Gebühren gemäss dem Anhang zu 
 
 <sup>3</sup> Meldet sich jemand weniger als 24 Stunden vor einem Beratungstermin oder einem Test ab, wird eine Stunde in Rechnung gestellt.
 
-<sup>4</sup> Meldet sich jemand von einer Veranstaltung ab, ist die volle Gebühr geschuldet.[^10]
+<sup>4</sup> Meldet sich jemand von einer Veranstaltung ab, ist die volle Gebühr geschuldet.[^9]
 
 <sup>5</sup> Auf die Erhebung von Gebühren kann verzichtet werden, wenn jemand wegen Krankheit oder aus anderen wichtigen Gründen verhindert ist und die Beratungs- oder Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
 
@@ -162,7 +161,6 @@ Pro Veranstaltungsstunde pro Person Fr. 25
 [^4]: Eingefügt durch RRB vom 21. November 2018 (OS 74, 19; ABl 2018-11-30). In Kraft seit 1. Februar 2019.
 [^5]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
 [^6]: LS 413.312.
-[^7]: Fassung gemäss RRB vom 4. Mai 2022 (OS 77, 343; ABl 2022-05-13). In Kraft seit 1. August 2022. Diese Änderung gilt bis zum 31. Dezember 2023.
-[^8]: Fassung gemäss RRB vom 17. Juni 2020 (OS 75, 440; ABl 2020-07-03). In Kraft seit 1. Januar 2021.
-[^9]: Eingefügt durch RRB vom 2. September 2020 (OS 75, 480; ABl 2020-09-11). In Kraft seit 1. Januar 2021. Diese Änderung gilt bis zum 31. Dezember 2024.
-[^10]: Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In Kraft seit 1. März 2014.
+[^7]: Fassung gemäss RRB vom 17. Juni 2020 (OS 75, 440; ABl 2020-07-03). In Kraft seit 1. Januar 2021.
+[^8]: Eingefügt durch RRB vom 2. September 2020 (OS 75, 480; ABl 2020-09-11). In Kraft seit 1. Januar 2021. Diese Änderung gilt bis zum 31. Dezember 2024.
+[^9]: Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In Kraft seit 1. März 2014.
