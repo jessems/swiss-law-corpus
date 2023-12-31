@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 890.800"
 title: "Vertrag zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen betreffend die Aufgabenteilung im Bereich Asyl"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/214582/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/241043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5236"
 format: "pdf"
 ---
@@ -18,58 +18,69 @@ und Riehen betreffend die Aufgabenteilung im Bereich Asyl
 (Asylvertrag)
 1)
 
-Vom 23. Februar 2016 (Stand 1. Januar 2017)
+Vom 22. August 2023 (Stand 1. Januar 2024)
 In Bezug auf die Aufgabenteilung im Asylbereich zwischen dem Kanton Basel-Stadt und den
 Gemeinden Bettingen und Riehen vereinbaren
 1. der Kanton Basel-Stadt, nachstehend Kanton genannt, vertreten durch den Regierungsrat,
 und
-2. die Einwohnergemeinde Bettingen und die Einwohnergemeinde Riehen, nachstehend Gemeinden genannt,
-beide vertreten durch den Gemeinderat, handelnd unter dem Vorbehalt der Genehmigung durch die
-Gemeindeversammlung Bettingen bzw. durch den Einwohnerrat Riehen, gestützt auf § 23 Sozialhilfegesetz vom 29. Juni 2000 2) was folgt:
+2. die Einwohnergemeinde Bettingen und die Einwohnergemeinde Riehen, nachstehend Gemeinden genannt, beide vertreten durch den Gemeinderat, handelnd unter dem Vorbehalt der Genehmigung
+durch die Gemeindeversammlung Bettingen bzw. durch den Einwohnerrat Riehen,
+gestützt auf § 22 Sozialhilfegesetz vom 29. Juni 2000 2), § 21 Abs. 3 lit. i Gemeindeordnung der
+Einwohnergemeinde Riehen vom 27. Februar 2002 3) und § 12 Abs. 1 Ziff. 5 Gemeindeordnung der
+Einwohnergemeinde Bettingen vom 26. April 2016 4) was folgt:
 
 A. Allgemeines
 § 1
 
 Gegenstand
 
-Dieser Vertrag regelt die innerkantonale Aufgabenteilung zwischen dem Kanton Basel-Stadt und den
-Gemeinden Bettingen und Riehen betreffend die Unterbringung, Betreuung und Sozialhilfeunterstützung von vorläufig Aufgenommenen und Flüchtlingen mit Status B oder F, welche im Kanton BaselStadt wohnen, die finanzielle Beteiligung der Gemeinden sowie die innerkantonale Koordination und
-Zusammenarbeit zwischen dem Kanton und den Gemeinden.
+Dieser Vertrag regelt die innerkantonale Aufgabenteilung zwischen dem Kanton und den Gemeinden
+Bettingen und Riehen betreffend die Unterbringung, Betreuung und Sozialhilfeunterstützung sämtlicher Personen aus dem Asylbereich, die finanzielle Beteiligung der Gemeinden an der jährlichen
+kantonalen Asylrechnung sowie die innerkantonale Koordination und Zusammenarbeit zwischen dem
+Kanton und den Gemeinden.
+2
+Personen aus dem Asylbereich umfassen alle Personen, die dem Kanton nach den Vorgaben des
+Asylgesetzes (AsylG) vom 26. Juni 1998 5) und des Bundesgesetzes über die Ausländerinnen und
+Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG) vom 16. Dezember 2005 6) vom Bund zugewiesen werden.
 1
 
 B. Aufgaben von Kanton und Gemeinden
 1. Kanton
 § 2
 
-Zuständigkeit der Sozialhilfe Basel
+Zuständigkeit
 
-Die Sozialhilfe Basel ist in der Regel für die Sozialhilfeunterstützung, die Unterbringung und die
-Betreuung von Personen aus dem Asylbereich zuständig, welche im Kanton Basel-Stadt wohnen.
+Der Kanton ist für die Sozialhilfeunterstützung, die Unterbringung und die Betreuung von Personen
+aus dem Asylbereich im Sinne von § 1 Abs. 2 zuständig.
 2
-In Ausnahmefällen kann zum Wohle unterstützter Personen aus dem Asylbereich mit dem Wohnsitzwechsel in die Gemeinden auch ein Wechsel der sozialhilferechtlichen Zuständigkeit einhergehen. Die
-Sozialhilfe Basel und die Gemeinden verständigen sich vorgängig gemeinsam über einen solchen
-Wechsel.
+In Ausnahmefällen kann zum Wohle Einzelner mit einem Wohnsitzwechsel von der Stadt in die
+Gemeinden auch ein Wechsel der sozialhilferechtlichen Zuständigkeit einhergehen. Der Kanton und
+die Gemeinden verständigen sich vorgängig gemeinsam im Einzelfall über einen solchen Wechsel.
 1
 
 § 3
+
+Dienstleistungen des Kantons
+
+Folgende Leistungen für Personen aus dem Asylbereich im Sinne von § 1 Abs. 2 werden vom
+Kanton erbracht:
+a)
+Administration und Logistik;
 1
 
 1)
 2)
+3)
+4)
+5)
+6)
 
-Dienstleistungen der Sozialhilfe Basel
-
-Folgende Leistungen werden von der Sozialhilfe Basel erbracht:
-a)
-Administration und Logistik,
-b)
-Erstaufnahme der vom Bund an den Kanton Basel-Stadt zugewiesenen Personen aus dem
-Asylbereich,
-c)
-Sozialhilfeunterstützung, Betreuung und Unterbringung von Personen im Verfahren, deren Asylentscheid noch nicht vorliegt (Asylsuchende mit Ausweis N), von vorläufig Aufgenommenen und Flüchtlingen mit Status B oder F mit Wohnsitz im Kanton Basel-Stadt
-– ausgenommen Personen gemäss § 2 Abs. 2,
-Dieser Dieser Erlass trägt ein Doppeldatum und zwar 23.02.2016/25.02.2016. Systembedingt kann nur ein Datum angezeigt werden.
-SG 890.100.
+Dieser Erlass trägt ein Dreifachdatum und zwar 22.08.2023, 18.03.2024 und 20.03.2024. Systembedingt kann nur ein Datum angezeigt werden.
+SG 890.100
+RiE 111.100
+BeE 111.100
+SR 142.31.
+SR 142.20.
 
 1
 
@@ -77,27 +88,30 @@ RiE 890.800
 
 Asylvertrag
 
+b)
+c)
 d)
 e)
 f)
+
 g)
 h)
 
-Sozialhilfeunterstützung, spezifische Betreuung und Unterbringung von besonders verletzlichen Personen,
+Erstaufnahme;
+Sozialhilfeunterstützung, Betreuung und Unterbringung mit Ausnahme von Personen gemäss § 2 Abs. 2;
+Sozialhilfeunterstützung, spezifische Betreuung und Unterbringung von besonders verletzlichen Personen;
 Sozialhilfeunterstützung, spezifische Betreuung und Unterbringung von unbegleiteten
-minderjährigen Asylsuchenden (UMA),
-Arbeitsintegration über die Fachstelle Integration von allen vorläufig Aufgenommenen
-und Flüchtlingen aller Status,
-Rückkehrberatung und Rückkehrhilfe von abgewiesenen Asylsuchenden,
+minderjährigen Asylsuchenden (UMA);
+Arbeitsintegration und soziale Integration von Personen aus dem Asylbereich mit geregeltem Aufenthalt in der Schweiz (Nothilfebeziehende gelten als ungeregelte Aufenthalterinnen und Aufenthalter);
+Rückkehrberatung und Rückkehrhilfe von abgewiesenen Asylsuchenden;
 Unterbringung und Versorgung von Nothilfebeziehenden.
 
 § 4
 
-Zuweisung von Flüchtlingen und vorläufig Aufgenommenen an die Gemeinden
+Zuweisung Personen aus dem Asylbereich an die Gemeinden
 
-Können die Gemeinden Wohnraum anbieten, kann die Sozialhilfe Basel den Gemeinden nach Rücksprache geeignete Flüchtlinge mit Status B oder F und vorläufig Aufgenommene zuweisen, die selbstständig wohnen und den Alltag ohne speziellen Betreuungsaufwand meistern können.
-2
-Die sozialhilferechtliche Zuständigkeit richtet sich nach § 2.
+Können die Gemeinden Wohnraum anbieten, kann der Kanton den Gemeinden nach Rücksprache geeignete Personen aus dem Asylbereich zuweisen, die selbstständig wohnen und im Alltag ohne speziellen Betreuungsaufwand zurechtkommen. Ausgenommen davon sind Personen, deren Asylverfahren
+noch nicht abgeschlossen ist, sowie Nothilfebeziehende.
 1
 
 2. Gemeinden
@@ -105,19 +119,19 @@ Die sozialhilferechtliche Zuständigkeit richtet sich nach § 2.
 
 Zuständigkeit
 
-Die Gemeinden bemühen sich um die Beschaffung von Wohnraum und beteiligen sich an der sozialen Integration der den Gemeinden zugewiesenen Flüchtlinge und vorläufig Aufgenommenen.
+Die Gemeinden bemühen sich um die Beschaffung von Wohnraum und beteiligen sich an der sozialen Integration der den Gemeinden zugewiesenen Personen aus dem Asylbereich.
 2
-Sie sind zuständig für die Sozialhilfeunterstützung von bedürftigen Flüchtlingen und vorläufig Aufgenommenen mit Wohnsitz in den Gemeinden gemäss § 2 Abs. 2.
+Die Zuständigkeit der Gemeinden für die Sozialhilfeunterstützung von Personen aus dem Asylbereich mit Wohnsitz in den Gemeinden richtet sich nach § 2 Abs. 2.
 1
 
 § 6
 
 Wohnraum in den Gemeinden
 
-Die Gemeinden suchen und vermitteln Wohnraum an die Sozialhilfe Basel.
-Die Wohnungen werden von der Sozialhilfe Basel gemietet.
+Die Gemeinden suchen und vermitteln Wohnraum an den Kanton.
+Wohnungen oder Liegenschaften werden vom Kanton gemietet.
 3
-Sollte es zu einer akuten Notlage im Asylbereich kommen, bieten die Gemeinden Hand für weitergehende Massnahmen des Kantons zur Wohnraumbeschaffung auf ihrem Gemeindegebiet. Die Gemeinden werden möglichst frühzeitig in die kantonale Notfallplanung einbezogen.
+Sollte es zu einer akuten Notlage im Asylbereich kommen, bieten die Gemeinden Hand für weiterge hende Massnahmen des Kantons zur Wohnraumbeschaffung auf ihrem Gemeindegebiet. Die Gemeinden werden möglichst frühzeitig in die kantonale Notfallplanung einbezogen.
 1
 2
 
@@ -125,11 +139,10 @@ Sollte es zu einer akuten Notlage im Asylbereich kommen, bieten die Gemeinden Ha
 
 Ansprechstelle Asyl der Gemeinden
 
-Die Gemeinden betreiben in Absprache mit dem Kanton eine Ansprechstelle Asyl, welche die soziale
-Integration der den Gemeinden zugewiesenen Flüchtlinge und vorläufig Aufgenommenen fördert und
-der ansässigen Bevölkerung für Anliegen zur Verfügung zu steht.
+Die Gemeinden betreiben eine Ansprechstelle Asyl, welche die soziale Integration der den Gemeinden zugewiesenen Personen aus dem Asylbereich fördert und der ansässigen Bevölkerung als Kontaktstelle zur Verfügung steht.
 2
-Sie kann gemeinsam mit sozialen Institutionen und Kirchen Projekte zur sozialen Integration lancie ren und vermitteln sowie Arbeitseinsätze und Tagesbeschäftigungen in Zusammenarbeit mit der Fachstelle Integration der Sozialhilfe Basel organisieren und vermitteln.
+Sie können gemeinsam mit sozialen Institutionen und Kirchen Projekte zur sozialen Integration lan cieren und vermitteln sowie Arbeitseinsätze und Tagesbeschäftigungen in Zusammenarbeit mit der
+Fachstelle Arbeitsintegration der Sozialhilfe Basel-Stadt organisieren und vermitteln.
 1
 
 C. Finanzielle Beteiligung der Gemeinden
@@ -137,12 +150,7 @@ C. Finanzielle Beteiligung der Gemeinden
 
 Kostenbeteiligung
 
-Die Gemeinden beteiligen sich jährlich proportional zu ihrer Bevölkerung an der kantonalen Asylabrechnung.
-2
-Die kantonale Asylabrechnung beinhaltet
-a)
-den Ausgabenüberschuss des Departements für Wirtschaft, Soziales und Umwelt (WSU):
-die Kosten für Asylsuchende im Verfahren (Status N), Flüchtlinge (Status B oder F), vorläufig Aufgenommene (Status F) und Nothilfebeziehende des WSU in den Bereichen Unterbringung, Betreuung und Integration, abzüglich aller Bundespauschalen. Die Asylkosten der anderen Departemente werden nicht berücksichtigt.
+Die Gemeinden beteiligen sich jährlich proportional zu ihrer Bevölkerung an der kantonalen Asylrechnung.
 1
 
 2
@@ -150,14 +158,19 @@ die Kosten für Asylsuchende im Verfahren (Status N), Flüchtlinge (Status B ode
 RiE 890.800
 
 Asylvertrag
+2
 
+Die kantonale Asylrechnung beinhaltet:
+a)
+den Ausgabenüberschuss des Departements für Wirtschaft, Soziales und Umwelt (WSU):
+die Kosten für Personen aus dem Asylbereich des WSU in den Bereichen Unterbringung,
+Betreuung und Integration, abzüglich aller in diesen Bereichen ausbezahlten Bundespauschalen (Kosten für Personen aus dem Asylbereich, die in anderen Departementen anfallen, werden hier nicht berücksichtigt);
 b)
+die Kosten der Gemeinden Bettingen und Riehen für die soziale Integration von Personen
+aus dem Asylbereich in den Gemeinden sowie für die Sozialhilfekosten bei Ausnahmefällen gemäss § 2 Abs. 2.
 
-die Kosten der Gemeinden Bettingen und Riehen für die soziale Integration von Flüchtlingen und vorläufig Aufgenommenen in den Gemeinden sowie für die Sozialhilfekosten
-bei Ausnahmefällen gemäss § 2 Abs. 2.
-
-Die Sozialhilfe Basel stellt den Gemeinden die Kosten jeweils nach Abschluss der Jahresrechnung
-Asyl in Rechnung (Berechnung Kostenanteil der Gemeinden siehe Anhang).
+Der Kanton stellt den Gemeinden die Kosten jeweils nach Abschluss der Jahresrechnung Asyl in
+Rechnung (Berechnung Kostenanteil der Gemeinden siehe Anhang).
 4
 Sollte den Gemeinden im Asylbereich eine übermässige finanzielle Belastung - auch aufgrund ande rer Kosten - entstehen, verhandeln der Kanton und die Gemeinden neu.
 3
@@ -172,21 +185,21 @@ Innerkantonale Arbeitsgruppe Asyl
 Kanton und Gemeinden setzen eine gemeinsame Arbeitsgruppe Asyl ein.
 Sie hat folgende Aufgaben:
 a)
-Austausch über die Entwicklung betreffend Flüchtlingssituation und Wohnraumbedarf,
+Austausch über die Entwicklung betreffend Flüchtlingssituation und Wohnraumbedarf;
 b)
 Austausch über die Kostenentwicklung im Asylbereich und über allfällige strategische
-Veränderungen,
+Veränderungen;
 c)
-Beratung und Genehmigung der Asylabrechnung von WSU und Gemeinden,
+Beratung und Genehmigung der Asylrechnung von WSU und Gemeinden;
 d)
-Koordination der Kommunikation gegen innen und aussen,
+Koordination der Kommunikation gegen innen und aussen;
 e)
-Information über die Massnahmen zur Wohnraumbeschaffung,
+Information über die Massnahmen zur Wohnraumbeschaffung;
 f)
-Absprache von Transfers von anerkannten Flüchtlingen und vorläufig Aufgenommen in
-die Gemeinden (inkl. Wohnraumbeschaffung),
+Absprache von Transfers von anerkannten Flüchtlingen, Personen mit Schutzstatus S und
+vorläufig Aufgenommen in die Gemeinden (inkl. Wohnraumbeschaffung);
 g)
-Informeller Austausch, auch Einzelfall bezogen,
+Informeller Austausch, auch Einzelfall bezogen;
 h)
 Jährliche Berichterstattung an den Regierungsrat und die Gemeinderäte.
 
@@ -198,8 +211,7 @@ Zusammensetzung der Arbeitsgruppe Asyl
 
 Die Arbeitsgruppe Asyl setzt sich wie folgt zusammen:
 a)
-Das Departement für Wirtschaft, Soziales und Umwelt delegiert eine Person (Sozialhilfe/
-Asylkoordination).
+Das WSU delegiert eine Person (Sozialhilfe/ Asylkoordination).
 b)
 Der Gemeinderat Riehen delegiert eine Person aus dem Sozialbereich und eine Person
 aus dem Liegenschaftsbereich.
@@ -214,32 +226,33 @@ Die Amtszeit beträgt vier Jahre.
 
 Organisation
 
-Die Arbeitsgruppe trifft sich mindestens einmal im Quartal.
-Die Organisation und Leitung der Sitzung wird jährlich alternierend durch den Kanton bzw. die
-Gemeinden übernommen.
+Die Arbeitsgruppe trifft sich nach Bedarf, aber mindestens einmal im Jahr.
+Die Organisation und Leitung der Sitzung wird alternierend durch den Kanton bzw. die Gemeinden
+übernommen.
 1
 2
 
 E. Schlussbestimmungen
 § 12
+1
 
 Vertragsdauer
 
 Der Vertrag wird auf unbestimmte Zeit abgeschlossen.
-Er kann von jedemVertragspartnern mit eingeschriebenem Brief und unter Beachtung einer Kündigungsfrist von sechs Monaten auf das Ende eines Kalenderjahres gekündigt werden, erstmals per Ende
-2018.
-3
-Kündigt eine der Gemeinden diesen Vertrag, gilt er für die andere Gemeinde weiter.
-4
-Kündigt der Kanton diesen Vertrag, wird er automatisch für beide Gemeinden aufgelöst.
-1
-2
 
 3
 
 RiE 890.800
 
 Asylvertrag
+
+Er kann von jedem Vertragspartner mit eingeschriebenem Brief und unter Beachtung einer Kündigungsfrist von sechs Monaten auf das Ende eines Kalenderjahres gekündigt werden, erstmals per Ende
+2024.
+3
+Kündigt eine der Gemeinden diesen Vertrag, gilt er für die andere Gemeinde weiter.
+4
+Kündigt der Kanton diesen Vertrag, wird er automatisch für beide Gemeinden aufgelöst.
+2
 
 § 13
 
@@ -251,28 +264,84 @@ bieten, die auf Grund veränderter Verhältnisse dringend notwendig sind.
 1
 2
 
-Wirksamkeit
-Dieser Vertrag wird publiziert. Er wird nach allseitiger Unterzeichnung und Genehmigung per 1. Janu ar 2017 wirksam.
-Basel, 23. Februar 2016
+Inkrafttreten
+Dieser Vertrag ist zu publizieren; er tritt nach allseitiger Unterzeichnung und Genehmigung rückwir kend auf den 1. Januar 2024 in Kraft. Auf den gleichen Zeitpunkt wird der Vertrag zwischen dem
+Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen betreffend die Aufgabenteilung im Bereich Asyl (Asylvertrag) vom 23. Februar 2016 aufgehoben.
+Basel, 22. August 2023
 Im Namen des Regierungsrats des Kantons Basel-Stadt
-Der Präsident: Dr. Guy Morin
+Der Regierungspräsident i.V.: Lukas Engelberger
 Die Staatsschreiberin: Barbara Schüpbach-Guggenbühl
-Bettingen, 25. Februar 2016
+Bettingen, 18. März 2024
 Im Namen des Gemeinderats Bettingen
-Der Präsident: Patrick Götsch
+Der Präsident: Nikolai Iwangoff Brodmann
 Die Gemeindeverwalterin: Katharina Näf Widmer
-Genehmigt durch die Gemeindeversammlung Bettingen am 26. April 2016
+Genehmigt durch die Gemeindeversammlung Bettingen am 10. Dezember 2023
 Im Namen der Gemeindeversammlung Bettingen
-Der Präsident: Patrick Götsch
+Der Präsident: Nikolai Iwangoff Brodmann
 Die Gemeindeverwalterin: Katharina Näf Widmer
-Riehen, 23. Februar 2016 Im Namen des Gemeinderats Riehen
-Der Präsident: Hansjörg Wilde
-Der Gemeindeverwalter: Andreas Schuppli
-Genehmigt durch den Einwohnerrat Riehen am 25. Mai 2016
-Der Präsident: Christian Griss
-Die Ratssekretärin: Katja Christ
+Riehen, 20. März 2024
+Im Namen des Gemeinderats Riehen
+Die Präsidentin: Christine Kaufmann
+Der Generalsekretär: Patrick Breitenstein
+Genehmigt durch den Einwohnerrat Riehen am 31. Januar 2024
+Der Präsident: Martin Leschhorn Strebel
+Der Ratssekretär: David Studer Matter
 
 4
+
+RiE 890.800
+
+Asylvertrag
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+22.08.2023
+
+01.01.2024
+
+Erlass
+
+Erstfassung
+
+KB 27.03.2024
+
+5
+
+RiE 890.800
+
+Asylvertrag
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+22.08.2023
+
+01.01.2024
+
+Erstfassung
+
+KB 27.03.2024
+
+6
 
 Asylvertrag
 
