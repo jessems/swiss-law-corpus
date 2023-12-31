@@ -4,8 +4,8 @@ sr: "919.118"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/58"
 title: "Verordnung vom 7. Dezember 1998 über die Beurteilung der Nachhaltigkeit in der Landwirtschaft"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1999-58-20230101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1999-58-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Beurteilung der Nachhaltigkeit <br>in der Landwirtschaft
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2023)
+vom 7. Dezember 1998 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -133,12 +133,12 @@ Das Bundesamt stützt sich für die ökologische Beurteilung auf folgende Indika
 
 Im Vergleich zum Mittelwert der Jahre 2014–2016 werden bis zum Jahr 2030 die Verluste wie folgt reduziert:
 
-- a. Stickstoff: um mindestens 20 Prozent;
+- a.[^7] Stickstoff: um mindestens 15 Prozent;
 - b. Phosphor: um mindestens 20 Prozent.
 
 ###### Art. 10b Methode zur Berechnung der Stickstoff- und Phosphorverluste
 
-Zur Berechnung der Stickstoff- und Phosphorverluste nach Artikel 10*a* wird eine nationale Input-Output-Bilanz-Methode für die Schweizer Landwirtschaft verwendet. Massgebend ist die in der Publikation «Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018»[^7] beschriebene Berechnungsmethode.
+Zur Berechnung der Stickstoff- und Phosphorverluste nach Artikel 10*a* wird eine nationale Input-Output-Bilanz-Methode für die Schweizer Landwirtschaft verwendet. Massgebend ist die in der Publikation «Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018»[^8] beschriebene Berechnungsmethode.
 
 ###### Art. 10c Methode zur Berechnung der Risiken durch den Einsatz von Pflanzenschutzmitteln
 
@@ -179,4 +179,5 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 [^4]: SR 431.012.1
 [^5]: SR 912.1
 [^6]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Jan. 2023 (AS 2022 266).
-[^7]: Agroscope (2020): Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018, Kapitel 2 (Material und Methoden). Agroscope Science Nr. 100 / 2020, abrufbar unter: www.agroscope.admin.ch > Publikationen > Agroscope Science.
+[^7]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 707).
+[^8]: Agroscope (2020): Nährstoffbilanz der schweizerischen Landwirtschaft für die Jahre 1975 bis 2018, Kapitel 2 (Material und Methoden). Agroscope Science Nr. 100 / 2020, abrufbar unter: www.agroscope.admin.ch> Publikationen > Agroscope Science.

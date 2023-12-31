@@ -4,8 +4,8 @@ sr: "919.118"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/58"
 title: "Ordonnance du 7 décembre 1998 sur l'évaluation de la durabilité de l'agriculture"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-58-20230101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/58/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-58-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur l’évaluation de la durabilité de l’agriculture
 
-du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2023)
+du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -133,12 +133,12 @@ L’office se base pour l’évaluation écologique notamment sur les indicateur
 
 D’ici à 2030, les pertes doivent être réduites comme suit par rapport à la valeur moyenne des années 2014 à 2016:
 
-- a. au moins 20 % pour l’azote;
+- a.[^7] au moins 15 % pour l’azote;
 - b. au moins 20 % pour le phosphore.
 
 ###### Art. 10b Méthode de calcul des pertes d’azote et de phosphore
 
-Les pertes d’azote et de phosphore visées à l’art. 10*a* sont calculées à l’aide d’une méthode nationale basée sur le bilan des intrants et des extrants pour l’agriculture suisse. La méthode déterminante est décrite dans la publication «Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018»[^7].
+Les pertes d’azote et de phosphore visées à l’art. 10*a* sont calculées à l’aide d’une méthode nationale basée sur le bilan des intrants et des extrants pour l’agriculture suisse. La méthode déterminante est décrite dans la publication «Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018»[^8].
 
 ###### Art. 10c Méthode de calcul des risques liés à l’utilisation de produits phytosanitaires
 
@@ -179,4 +179,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1999.
 [^4]: RS 431.012.1
 [^5]: RS 912.1
 [^6]: Introduite par le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 266).
-[^7]: Agroscope (2020): Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018, chap. 2 (Matériel et méthodes). Agroscope Science no 100 / 2020, disponible sous www.agroscope.admin.ch > Publications > Agroscope Science.
+[^7]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 707).
+[^8]: Agroscope (2020): Bilan de fumure de l’agriculture suisse pour les années 1975 à 2018, chap. 2 (Matériel et méthodes). Agroscope Science no 100 / 2020, disponible sous www.agroscope.admin.ch > Publications > Agroscope Science.
