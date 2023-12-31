@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 494.400"
 title: "Reglement betreffend Ausrichtung eines Kulturpreises"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/186684/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/240929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4800"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kulturpreis: Reglement
 RiE 494.400
 
 Reglement betreffend Ausrichtung eines Kulturpreises
-Vom 10. April 2018 (Stand 1. Mai 2018)
+Vom 10. April 2018 (Stand 1. Januar 2024)
 Der Gemeinderat Riehen,
 gestützt auf § 26 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 1),
 beschliesst:
@@ -85,16 +85,15 @@ mehrere Auszeichnungen verliehen werden.
 1
 
 § 9
-
-Verzicht auf die Vergabe
-
-Die Jury kann auf die Vergabe eines Kulturpreises verzichten.
-Die nicht ausbezahlte Preissumme steht während eines laufenden Leistungsauftrags für die zusätzli che Vergabe im Folgejahr zur Verfügung.
 1
 2
 
 1)
 
+Verzicht auf die Vergabe
+
+Die Jury kann in begründeten Fällen auf die Vergabe eines Kulturpreises verzichten. *
+…*
 RiE 111.100
 
 1
@@ -124,3 +123,97 @@ Das Reglement wird publiziert. Es tritt am 1. Mai 2018 in Kraft. Auf den gleiche
 Reglement betreffend Ausrichtung eines jährlichen Kulturpreises vom 3. Januar 1995 aufgehoben.
 
 2
+
+RiE 494.400
+
+Kulturpreis: Reglement
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+10.04.2018
+
+01.05.2018
+
+Erlass
+
+Erstfassung
+
+KB 21.04.2018
+
+19.12.2023
+
+01.01.2024
+
+§ 9 Abs. 1
+
+geändert
+
+KB 23.12.2023
+
+19.12.2023
+
+01.01.2024
+
+§ 9 Abs. 2
+
+aufgehoben
+
+KB 23.12.2023
+
+3
+
+RiE 494.400
+
+Kulturpreis: Reglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+10.04.2018
+
+01.05.2018
+
+Erstfassung
+
+KB 21.04.2018
+
+§ 9 Abs. 1
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+KB 23.12.2023
+
+§ 9 Abs. 2
+
+19.12.2023
+
+01.01.2024
+
+aufgehoben
+
+KB 23.12.2023
+
+4
