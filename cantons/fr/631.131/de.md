@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224265/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Verordnung FIND über den Bezug der Steuerforderungen
-vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2023)
+vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2024)
 
 Die Finanzdirektion
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern (DStG);
@@ -30,11 +30,11 @@ Verordnet:
 Art. 1
 Verzugszins
 1
-Der Zinssatz des Verzugszinses beträgt 3,0 %.
+Der Zinssatz des Verzugszinses beträgt 3,75 %.
 Art. 2
 Vergütungszins auf den Akontozahlungen
 1
-Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten Akontozahlungen gutgeschrieben wird, beträgt 0 %.
+Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten Akontozahlungen gutgeschrieben wird, beträgt 0,25 %.
 2
 Für die Akontozahlungen werden die Zinssätze ab den Daten der mittleren
 Verfalltage angewandt.
@@ -54,7 +54,7 @@ erfolgt bei der Schlussabrechnung.
 Art. 3
 Vergütungszins für zu viel bezahlte Beträge
 1
-Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge gutgeschrieben wird, beträgt 3,0 %.
+Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge gutgeschrieben wird, beträgt 3,75 %.
 Art. 4
 
 …
@@ -119,6 +119,9 @@ Beschluss
 06.12.2022
 06.12.2022
 06.12.2022
+19.12.2023
+19.12.2023
+19.12.2023
 
 Berührtes Element
 Erlass
@@ -129,6 +132,9 @@ Art. 4 Abs. 1
 Ingress
 Art. 4
 Art. 6 Abs. 4
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 3 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -139,6 +145,9 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2015
@@ -149,6 +158,9 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle (ASF seit 2002)
 2014_082
@@ -159,13 +171,19 @@ Quelle (ASF seit 2002)
 2022_127
 2022_127
 2022_127
+2023_127
+2023_127
+2023_127
 
 Inkrafttreten
 01.01.2015
 01.01.2023
+01.01.2024
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2024
+01.01.2024
 01.01.2023
 01.01.2022
 01.01.2023
@@ -173,9 +191,12 @@ Inkrafttreten
 Quelle (ASF seit 2002)
 2014_082
 2022_127
+2023_127
 2016_168
 2017_115
 2018_120
+2023_127
+2023_127
 2022_127
 2021_130
 2022_127
@@ -184,15 +205,21 @@ Quelle (ASF seit 2002)
 Berührtes Element
 Erlass
 Ingress
+Art. 1 Abs. 1
 Art. 2
 Art. 2
 Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 3 Abs. 1
 Art. 4
 Art. 4 Abs. 1
 Art. 6 Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -204,9 +231,12 @@ geändert
 Beschluss
 07.11.2014
 06.12.2022
+19.12.2023
 14.12.2016
 15.12.2017
 12.12.2018
+19.12.2023
+19.12.2023
 06.12.2022
 20.10.2021
 06.12.2022

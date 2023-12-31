@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224265/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 631.131
 Ordonnance DFIN relative à la perception des créances
 fiscales
-du 07.11.2014 (version entrée en vigueur le 01.01.2023)
+du 07.11.2014 (version entrée en vigueur le 01.01.2024)
 
 La Direction des finances
 Vu les articles 201 et suivants de la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD);
@@ -33,12 +33,12 @@ Ordonne:
 Art. 1
 Intérêt moratoire
 1
-Le taux de l'intérêt moratoire est fixé à 3,0 %.
+Le taux de l'intérêt moratoire est fixé à 3,75 %.
 Art. 2
 Intérêt rémunératoire sur les acomptes
 1
 Le taux de l'intérêt rémunératoire bonifié sur les acomptes payés de manière
-anticipée est fixé à 0 %.
+anticipée est fixé à 0,25 %.
 2
 Pour les acomptes, les taux sont appliqués à partir des dates des échéances
 moyennes.
@@ -58,7 +58,7 @@ Art. 3
 Intérêt rémunératoire sur les montants payés en trop
 1
 Le taux de l'intérêt rémunératoire bonifié sur les montants payés en trop est
-fixé à 3,0 %.
+fixé à 3,75 %.
 Art. 4
 
 …
@@ -124,6 +124,9 @@ Elément touché
 06.12.2022
 06.12.2022
 06.12.2022
+19.12.2023
+19.12.2023
+19.12.2023
 
 Acte
 Art. 2
@@ -133,6 +136,9 @@ Art. 4 al. 1
 Préambule
 Art. 4
 Art. 6 al. 4
+Art. 1 al. 1
+Art. 2 al. 1
+Art. 3 al. 1
 
 Type de
 modification
@@ -143,6 +149,9 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
 modifié
 
 Entrée en
@@ -155,6 +164,9 @@ vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 
 Source (ROF depuis 2002)
 
@@ -162,9 +174,12 @@ Entrée en
 vigueur
 01.01.2015
 01.01.2023
+01.01.2024
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2024
+01.01.2024
 01.01.2023
 01.01.2022
 01.01.2023
@@ -179,14 +194,20 @@ Source (ROF depuis 2002)
 2022_127
 2022_127
 2022_127
+2023_127
+2023_127
+2023_127
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Préambule
+Art. 1 al. 1
 Art. 2
 Art. 2
 Art. 2 al. 1
+Art. 2 al. 1
+Art. 3 al. 1
 Art. 4
 Art. 4 al. 1
 Art. 6 al. 4
@@ -198,6 +219,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -205,9 +229,12 @@ modifié
 Adoption
 07.11.2014
 06.12.2022
+19.12.2023
 14.12.2016
 15.12.2017
 12.12.2018
+19.12.2023
+19.12.2023
 06.12.2022
 20.10.2021
 06.12.2022
@@ -216,9 +243,12 @@ Adoption
 
 2014_082
 2022_127
+2023_127
 2016_168
 2017_115
 2018_120
+2023_127
+2023_127
 2022_127
 2021_130
 2022_127
