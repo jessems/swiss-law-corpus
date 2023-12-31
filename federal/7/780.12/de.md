@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/36"
 title: "Verordnung vom 15. November 2017 über das Verarbeitungssystem für die Überwachung des Post- und Fernmeldeverkehrs (VVS-ÜPF)"
 short: "VVS-ÜPF"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-36-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-36-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Verarbeitungssystem für die Überwachung<br>des Post- u
 
 (VVS-ÜPF)
 
-vom 15. November 2017 (Stand am 1. September 2023)
+vom 15. November 2017 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -58,9 +58,9 @@ Das Verarbeitungssystem enthält folgende Daten:
 
 Im Verarbeitungssystem können Daten bearbeitet werden:
 
-- a. aus Auskünften (3. Kap. 4.–6. Abschnitt der Verordnung vom 15. November 2017[^2] über die Überwachung des Post- und Fernmeldeverkehrs [VÜPF]);
-- b. aus der Echtzeitüberwachung (3. Kap. 8., 9. und 11. Abschnitt VÜPF);
-- c. aus der rückwirkenden Überwachung (3. Kap. 10. und 11. Abschnitt VÜPF);
+- a.[^2] aus Auskünften (3. Kap. 1. und 4.–6. Abschnitt der Verordnung vom 15. November 2017[^3] über die Überwachung des Post- und Fernmeldeverkehrs [VÜPF]);
+- b.[^4] aus der Echtzeitüberwachung (3. Kap. 1., 8., 9. und 11. Abschnitt VÜPF);
+- c.[^5] aus der rückwirkenden Überwachung (3. Kap. 1., 10. und 11. Abschnitt VÜPF);
 - d. zur Abwicklung und Kontrolle der Geschäfte des Dienstes ÜPF (Art. 6).
 
 ###### Art. 4 Herkunft der Daten
@@ -106,7 +106,7 @@ Für die Geschäftsabwicklung und -kontrolle werden durch den Dienst ÜPF folgen
 - b. falls bekannt Namen, Vornamen, Geburtsdaten, Adressen und Berufe der zu überwachenden Personen und deren Rechtsvertreter;
 - c. der Grund für die Auskünfte und Überwachungen, insbesondere die Angabe der Artikel der Straftaten, deren Begehung damit aufgeklärt werden soll;
 - d. die angeordneten Auskunfts- und Überwachungstypen;
-- e. schriftliche und mündliche Mitteilungen sowie nach Artikel 8 VÜPF[^3] aufgezeichnete Telefonate;
+- e. schriftliche und mündliche Mitteilungen sowie nach Artikel 8 VÜPF[^6] aufgezeichnete Telefonate;
 - f. behördliche Entscheide, wie Anordnungen, Genehmigungen und Verlängerungen, Entscheide zu strafrechtlichen und administrativen Sanktionen sowie Beschwerdeentscheide;
 - g. die in den Artikel 15 Buchstaben h–k und 49 Absatz 1 Buchstaben h–l und Absatz 2 VÜPF aufgeführten Daten;
 - h. die Referenznummern und Fallnamen der Auskünfte und Überwachungen;
@@ -131,17 +131,29 @@ Der Dienst ÜPF erstellt auf Antrag mittels Antragsformulars persönliche Benutz
 
 <sup>3</sup> Er überprüft periodisch, ob die Voraussetzungen für die Zugriffsberechtigungen weiterhin bestehen.
 
-<sup>4</sup> Die Zugriffsberechtigungen auf das Verarbeitungssystem sind im Anhang geregelt. Der Dienst ÜPF präzisiert sie im Bearbeitungsreglement (Art. 6 der Datenschutzverordnung vom 31. August 2022[^4]).[^5]
+<sup>4</sup> Die Zugriffsberechtigungen auf das Verarbeitungssystem sind im Anhang geregelt. Der Dienst ÜPF präzisiert sie im Bearbeitungsreglement (Art. 6 der Datenschutzverordnung vom 31. August 2022[^7]).[^8]
 
 ###### Art. 8 Berechtigung zum Zugriff auf Daten aus einzelnen Überwachungen
 
 <sup>1</sup> Mit der Überwachungsanordnung wird dem Dienst ÜPF mitgeteilt, welche Mitarbeiterinnen und Mitarbeiter der in Artikel 9 Absätze 1–3 BÜPF erwähnten Behörden Zugriff auf die Daten welcher Überwachungen benötigen. Nach der Authentifizierung erhalten diese Zugriff mittels Abrufverfahren auf die in der Anordnung vorgesehenen Überwachungsdaten.
 
-<sup>2</sup> Ein Gesuch auf Zugriff auf die Überwachungsdaten können die nach Artikel 279 der Strafprozessordnung[^6] beziehungsweise nach Artikel 70*j* des Militärstrafprozesses vom 23. März 1979[^7], nach Artikel 33 des Nachrichtendienstgesetzes vom 25. September 2015[^8] , nach den Artikeln 35 und 36 BÜPF und nach dem Datenschutzgesetz vom 25. September 2020[^9] betroffenen Personen sowie ihre Rechtsbeistände bei der nach Artikel 10 Absätze 1–3 BÜPF zuständigen Behörde einreichen.[^10] Sie erhalten über die zuständige Behörde nach deren jeweils anwendbaren Bestimmungen Zugriff auf die Daten, die sie für die Wahrnehmung des ihnen zustehenden Akteneinsichtsrechts beziehungsweise Rechts auf Auskunft über die Daten benötigen.
+<sup>2</sup> Ein Gesuch auf Zugriff auf die Überwachungsdaten können die nach Artikel 279 der Strafprozessordnung[^9] beziehungsweise nach Artikel 70*j* des Militärstrafprozesses vom 23. März 1979[^10], nach Artikel 33 des Nachrichtendienstgesetzes vom 25. September 2015[^11] , nach den Artikeln 35 und 36 BÜPF und nach dem Datenschutzgesetz vom 25. September 2020[^12] betroffenen Personen sowie ihre Rechtsbeistände bei der nach Artikel 10 Absätze 1–3 BÜPF zuständigen Behörde einreichen.[^13] Sie erhalten über die zuständige Behörde nach deren jeweils anwendbaren Bestimmungen Zugriff auf die Daten, die sie für die Wahrnehmung des ihnen zustehenden Akteneinsichtsrechts beziehungsweise Rechts auf Auskunft über die Daten benötigen.
 
-<sup>3</sup> Der Dienst ÜPF berechtigt einzelne Mitarbeiterinnen und Mitarbeiter der Behörden nach Artikel 7 Absatz 2, Zugriffe innerhalb ihrer Behörde und an nach Absatz 2 berechtigte Personen zu vergeben, soweit diese zur Erfüllung der jeweiligen Aufgaben oder zur Wahrnehmung von Rechten von Dritten notwendig sind.
+<sup>3</sup> Der Dienst ÜPF berechtigt einzelne Mitarbeiterinnen und Mitarbeiter nach Artikel 7 Absatz 2, Zugriffe innerhalb ihrer Behörde, an genehmigende Behörden und an nach Absatz 2 berechtigte Personen zu vergeben, soweit der Zugriff zur Erfüllung der jeweiligen Aufgaben oder zur Wahrnehmung von Rechten von Dritten notwendig ist.[^14]
 
-<sup>4</sup> Der Dienst ÜPF präzisiert Absatz 3 im Bearbeitungsreglement.
+<sup>4</sup> Mit der schriftlichen Zustimmung der mit dem Verfahren befassten Behörde kann der Dienst ÜPF seinen Mitarbeiterinnen und Mitarbeitern sowie weiteren Hilfspersonen erlauben, vom Inhalt der Daten aus Überwachungen Kenntnis zu nehmen, wenn dies zur Beratung der betreffenden Behörde oder der betreffenden Mitwirkungspflichtigen, zur Qualitätskontrolle oder zur Sicherstellung des ordnungsgemässen Funktionierens des Verarbeitungssystems notwendig ist.[^15]
+
+<sup>5</sup>
+
+Die Zustimmung ist nicht erforderlich:
+
+- a.
+  zur Sicherstellung des ordnungsgemässen Funktionierens, wenn:
+  - 1. gravierende Funktionsstörungen drohen oder vorliegen, oder
+  - 2. es unmöglich oder unverhältnismässig ist, die betroffene Überwachung ausfindig zu machen oder die für diese zuständige Behörde zu kontaktieren; oder
+- b. wenn es aufgrund der grossen Anzahl der betroffenen Überwachungen unverhältnismässig ist, alle zuständigen Behörden zu kontaktieren.[^16]
+
+<sup>6</sup> Der Dienst ÜPF ergreift angemessene vertragliche, organisatorische und technische Vorkehrungen, um eine weitere Verbreitung der Daten zu verhindern.[^17]
 
 ###### Art. 9 Schnittstellen
 
@@ -167,11 +179,11 @@ Der Dienst ÜPF stellt durch technische und organisatorische Massnahmen insbeson
 
 <sup>3</sup> Er erlässt zur Umsetzung der Massnahmen die nötigen Anweisungen an die Systembenutzerinnen und -benutzer.
 
-<sup>4</sup> Er bewahrt die Protokolle während der gesamten Speicherdauer der jeweiligen Daten aus Auskünften und Überwachungen auf.
+<sup>4</sup> Er bewahrt die Protokolle während der gesamten Aufbewahrungsdauer auf, die für die jeweiligen Daten aus Auskünften und Überwachungen gilt. Die Protokolle der Vernichtung der Daten sind während zwei weiteren Jahren aufzubewahren.[^18]
 
-###### Art. 11 Massnahmen für die Systemsicherheit
+###### Art. 11[^19] Massnahmen für die Systemsicherheit
 
-Der Dienst ÜPF entscheidet bei einer drohenden oder bestehenden Störung des ordentlichen Betriebs des Verarbeitungssystems, welche Massnahmen zu treffen sind. Er tut dies nach Möglichkeit nach Anhörung der anordnenden oder auswertenden Behörde.
+Der Dienst ÜPF entscheidet bei einer drohenden oder bestehenden Störung des ordnungsgemässen Funktionierens des Verarbeitungssystems, welche Massnahmen zu treffen sind. Kann er die Störung einem oder mehreren Verfahren zuordnen, so hört er vorgängig nach Möglichkeit die mit diesen Verfahren befassten Behörden an.
 
 ###### Art. 12 Anonymisierung
 
@@ -189,7 +201,7 @@ Die Überwachungsdaten stehen den Behörden mittels Abrufverfahren mit sämtlich
 - b. sechs Monate nach dem Abschluss der Operation des Nachrichtendienstes des Bundes (NDB);
 - c. sechs Monate nach Abschluss der Notsuche;
 - d. sechs Monate nach Abschluss der Fahndung;
-- d<sup>bis</sup>.[^11] 100 Tage nach Abschluss der Mobilfunklokalisierung einer terroristischen Gefährderin oder eines terroristischen Gefährders gemäss Artikel 23*q* Absatz 3 des Bundesgesetzes vom 21. März 1997[^12] über Massnahmen zur Wahrung der inneren Sicherheit; besteht gemäss Artikel 11 Absatz 4<sup>ter</sup> BÜPF ein konkreter Grund zur Annahme, dass die Daten in einem Strafverfahren benötigt werden, so ist Buchstabe a anwendbar; oder
+- d<sup>bis</sup>.[^20] 100 Tage nach Abschluss der Mobilfunklokalisierung einer terroristischen Gefährderin oder eines terroristischen Gefährders gemäss Artikel 23*q* Absatz 3 des Bundesgesetzes vom 21. März 1997[^21] über Massnahmen zur Wahrung der inneren Sicherheit; besteht gemäss Artikel 11 Absatz 4<sup>ter</sup> BÜPF ein konkreter Grund zur Annahme, dass die Daten in einem Strafverfahren benötigt werden, so ist Buchstabe a anwendbar; oder
 - e. dem Versand der Datenträger oder Dokumente an die Behörde zur Übermittlung an eine ausländische Behörde im Rahmen eines internationalen Rechtshilfeverfahrens.
 
 <sup>2</sup> Anschliessend werden die Daten mit verminderten Bearbeitungsfunktionen bis zum Ende der Aufbewahrungsdauer nach Artikel 11 BÜPF über einen längeren Zeitraum im Verarbeitungssystem aufbewahrt. Die zuständige Behörde kann anordnen, dass die Daten schon früher in dieser Art gehalten werden.
@@ -207,13 +219,13 @@ Die zuletzt mit dem Verfahren befasste Behörde weist den Dienst ÜPF vor Ablauf
 
 <sup>2</sup> Ist die zuständige Behörde nach Ablauf der Aufbewahrungsfrist nicht mehr eruierbar oder gibt sie trotz Aufforderung keine Instruktion, so erstellt der Dienst ÜPF einen Datenträger. Diesen stellt er der obersten kantonalen gerichtlichen Behörde oder dem Bundesstrafgericht zu. Nachdem diese den Empfang und die Lesbarkeit der Daten bestätigt haben, vernichtet er die Daten im System. Er protokolliert den Vorgang.
 
-<sup>3</sup> Die Daten aus Auskünften werden während zwölf Monaten gespeichert, danach mit verminderten Bearbeitungsfunktionen während der Aufbewahrungsfrist gemäss Artikel 11 BÜPF aufbewahrt und anschliessend vernichtet.[^13]
+<sup>3</sup> Die Daten aus Auskünften werden während zwölf Monaten gespeichert, danach mit verminderten Bearbeitungsfunktionen während der Aufbewahrungsfrist gemäss Artikel 11 BÜPF aufbewahrt und anschliessend vernichtet.[^22]
 
 ###### Art. 15 Archivierung
 
 <sup>1</sup> Zur Vernichtung bestimmte archivwürdige Daten des Bundes werden dem Bundesarchiv zur Archivierung angeboten. Nicht archivwürdige Daten werden vernichtet.
 
-<sup>2</sup> Zur Vernichtung bestimmte Daten der Kantone werden der zuständigen kantonalen Behörde angeboten, sofern das kantonale Recht dies vorsieht. Die Archivierung von Daten der Kantone ist gemäss Artikel 4 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^14] Sache der Kantone.
+<sup>2</sup> Zur Vernichtung bestimmte Daten der Kantone werden der zuständigen kantonalen Behörde angeboten, sofern das kantonale Recht dies vorsieht. Die Archivierung von Daten der Kantone ist gemäss Artikel 4 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^23] Sache der Kantone.
 
 # 5. Abschnitt: Schlussbestimmung
 
@@ -248,7 +260,7 @@ Anhang
 | j. Anordnung/Beendigung der Überwachung | D*** | G | G | G |  |  | G |
 | k. Genehmigung der Überwachung | D*** | G | G |  |  |  |  |
 | l. Verlängerung der Überwachung | D*** | G | G |  |  |  |  |
-| m. Bearbeitung von Daten aus Überwachungen |  | D*** |  | D*** |  |  | D*** |
+| m. Bearbeitung von Daten aus Überwachungen | [tab] | [tab]D**** | [tab] | [tab]D**** | [tab] | [tab] | [tab]D**** |
 | n. eingeschränkte materielle Prüfung der Überwachungsanordnung | D | D | G |  |  |  |  |
 | o. formelle Prüfung der Überwachungsanordnung | D |  | G |  |  |  |  |
 | p. Fristenkontrolle | D |  | G |  |  |  |  |
@@ -267,13 +279,14 @@ Anhang
 | ac. Übermittlung von Daten im Abrufverfahren zum polizeilichen Informationssystem-Verbund und zum Informationssystem des NDB | (G) | (G) | (G) | (G) |  |  | P |
 | ad. Archivierung von Daten im BAR vor der Vernichtung | P | P | G | P |  |  | P |
 | ae. Vernichtung von Daten im Verarbeitungssystem |  | D*** | (G) | D*** | (G) |  | D*** |
+| af. Anzeige Betriebslage der Teile des Verarbeitungssystems, auf welche die Person Zugriff hat | [tab]M | [tab]M | [tab]G | [tab]D | [tab]G | [tab]G | [tab]M |
 
 | berechtigte Personengruppen | 2. Berechtigte Behörden |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 | Funktion | 2.1 Organisatons-Administrator (OrgAdmin), Superuser | 2.2 Anordnende Behörde | 2.3 Sachbearbeiter Auskünfte | 2.4 Sachbearbeiter Überwachungen | 2.5 Übersetzer | 2.6 Schulung | 2.7 Genehmigende Behörde | 2.8 Verfahrens-leitende Gerichts-behörde |
 | a. Benutzerverwaltung | D* | D* |  |  |  |  |  |  |
 | b. Systemwartung, ‑reparatur, ‑test und ‑betrieb |  |  |  |  |  |  |  |  |
-| c. Rechnungswesen |  |  |  |  |  |  |  |  |
+| c. Rechnungswesen | [tab]G** | [tab]G** | [tab]G** | [tab]G** | [tab] | [tab] | [tab] | [tab]G** |
 | d. Geschäftskontrolle |  |  |  |  |  |  |  |  |
 | e. Aufbereitung, Anonymisierung und Veröffentlichung der statistischen Daten |  |  |  |  |  |  |  |  |
 | f. Auskunftsgesuch | D* | D* | D* | D* |  |  |  |  |
@@ -302,6 +315,7 @@ Anhang
 | ac. Übermittlung von Daten im Abrufverfahren zum polizeilichen Informationssystem-Verbund und zum Informationssystem des NDB | D** |  | D** | D** |  |  |  |  |
 | ad. Archivierung von Daten im BAR vor der Vernichtung |  |  |  |  |  |  |  |  |
 | ae. Vernichtung von Daten im Verarbeitungssystem |  | Q** |  |  |  |  |  | Q** |
+| af. Anzeige Betriebslage der Teile des Verarbeitungssystems, auf welche die Person Zugriff hat | [tab]G | [tab]G | [tab]G | [tab]G | [tab]G | [tab]G | [tab]G | [tab]G |
 
 | berechtigte Personengruppen Funktion | 3. Betroffene Person und Rechtsbeistand | 4. Mitwirkungspflichtige |
 |---|---|---|
@@ -336,19 +350,29 @@ Anhang
 | ac. Übermittlung von Daten im Abrufverfahren zum polizeilichen Informationssystem-Verbund und zum Informationssystem des NDB |  |  |
 | ad. Archivierung von Daten im BAR vor der Vernichtung |  |  |
 | ae. Vernichtung von Daten im Verarbeitungssystem | G** |  |
-| Legende:G (get) = LesenA (add) = Lesen, ErfassenM (mutate) = Lesen, Erfassen, MutierenD (delete) = Lesen, Erfassen, Mutieren, LöschenP (produce) = ErstellenQ (request) = Gesuch/Anweisung* = nur innerhalb der gleichen Organisationseinheit** = nur Daten der zugewiesenen Überwachungsfälle beziehungsweise Auskünfte*** = nur nach Anweisung der anordnenden, der genehmigenden Behörde oder der verfahrensleitenden Gerichtsbehörde beziehungsweise der von ihr bezeichneten Personen( ) = eingeschränkter Zugriff nur auf Metadaten, beispielsweise welche Art von Daten und welche Datenmenge wann von wo wohin kopiert wurde |  |  |
+| af. Anzeige Betriebslage der Teile des Verarbeitungssystems, auf welche die Person Zugriff hat | [tab] | [tab] |
+| Legende:G (get) = LesenA (add) = Lesen, ErfassenM (mutate) = Lesen, Erfassen, MutierenD (delete) = Lesen, Erfassen, Mutieren, LöschenP (produce) = ErstellenQ (request) = Gesuch/Anweisung* = nur innerhalb der gleichen Organisationseinheit** = nur Daten der zugewiesenen Überwachungsfälle beziehungsweise Auskünfte*** = nur nach Zustimmung der anordnenden, der genehmigenden Behörde oder der verfahrensleitenden Gerichtsbehörde beziehungsweise der von ihr bezeichneten Personen**** = in der Regel nur nach Zustimmung der anordnenden, der genehmigenden Behörde oder der verfahrensleitenden Gerichtsbehörde beziehungsweise der von ihr bezeichneten Personen; bei Funktionsstörungen, Unmöglichkeit und Unverhältnismässigkeit ohne Zustimmung (vgl. Art. 8 Abs. 5)( ) = eingeschränkter Zugriff nur auf Metadaten, beispielsweise welche Art von Daten und welche Datenmenge wann von wo wohin kopiert wurde |  |  |
 
 [^1]: SR 780.1
-[^2]: SR 780.11
+[^2]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 687).
 [^3]: SR 780.11
-[^4]: SR 235.11
-[^5]: Fassung gemäss Anhang 2 Ziff. II 86 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^6]: SR 312.0
-[^7]: SR 322.1
-[^8]: SR 121
-[^9]: SR 235.1
-[^10]: Fassung gemäss Anhang 2 Ziff. II 86 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^11]: Eingefügt durch Ziff. I 14 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^12]: SR 120
-[^13]: Die Berichtigung vom 27. Febr. 2018 betrifft nur den französischen Text (AS 2018 937).
-[^14]: SR 152.1
+[^4]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 687).
+[^5]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 687).
+[^6]: SR 780.11
+[^7]: SR 235.11
+[^8]: Fassung gemäss Anhang 2 Ziff. II 86 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^9]: SR 312.0
+[^10]: SR 322.1
+[^11]: SR 121
+[^12]: SR 235.1
+[^13]: Fassung gemäss Anhang 2 Ziff. II 86 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 687).
+[^15]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 687).
+[^16]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 687).
+[^17]: Eingefügt durch Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 687).
+[^18]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 687).
+[^19]: Fassung gemäss Ziff. I der V vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 687).
+[^20]: Eingefügt durch Ziff. I 14 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^21]: SR 120
+[^22]: Die Berichtigung vom 27. Febr. 2018 betrifft nur den französischen Text (AS 2018 937).
+[^23]: SR 152.1
