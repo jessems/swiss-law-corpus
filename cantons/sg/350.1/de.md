@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "350.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2012-06-26"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/350.1/versions/1174/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/350.1/versions/3541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15639"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Alters-, Hinterlassenen- 
 
 (EG-AHV)
 
-vom 13.01.1994 (Stand 26.06.2012)
+vom 13.01.1994 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -151,9 +151,13 @@ als Gesetz:[^3]
 
 ###### Art. 14 Alters- und Hinterlassenenversicherung
 
-<sup>1</sup> Der Staat übernimmt den Mindestbeitrag für Versicherte, denen die Bezahlung nach der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung[^14] erlassen worden ist.
+<sup>1</sup> Die politischen Gemeinden übernehmen den Mindestbeitrag für Versicherte, denen die Bezahlung nach der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung[^14] erlassen worden ist.\*
 
-<sup>2</sup> Die politische Gemeinde, in welcher der beitragspflichtige Versicherte wohnt, bezeichnet die zuständige Stelle, die vor Erlass des Mindestbeitrags an die Alters- und Hinterlassenenversicherung angehört wird.[^15]
+<sup>1<sup>bis</sup></sup> Die während eines Jahres erlassenen Mindestbeiträge werden proportional auf die politischen Gemeinden verteilt. Der Anteil der politischen Gemeinden ergibt sich aus dem Anteil der in der Gemeinde wohnhaften Sozialhilfebeziehenden im Alter von 20 bis 65 Jahren an den Sozialhilfebeziehenden aller politischen Gemeinden gemäss der Erhebung der Fachstelle für Statistik für das Vorjahr.\*
+
+<sup>1<sup>ter</sup></sup> Die Sozialversicherungsanstalt stellt der politischen Gemeinde jeweils im Januar des Folgejahres ihren Anteil in Rechnung.\*
+
+<sup>2</sup> Die politische Gemeinde, in welcher die oder der beitragspflichtige Versicherte wohnt, bezeichnet die zuständige Stelle, die vor Erlass des Mindestbeitrags an die Alters- und Hinterlassenenversicherung angehört wird.[^15]\*
 
 ###### Art. 15\* …
 
@@ -205,6 +209,10 @@ nGS 29–84
 | Art. 9 | geändert | 47–95 | 26.06.2012 | *keine Angabe* |
 | Art. 10 | geändert | 47–95 | 26.06.2012 | *keine Angabe* |
 | Art. 12 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 14, Abs. 1 | geändert | 2023-052 | 08.08.2023 | 01.01.2024 |
+| Art. 14, Abs. 1<sup>bis</sup> | eingefügt | 2023-052 | 08.08.2023 | 01.01.2024 |
+| Art. 14, Abs. 1<sup>ter</sup> | eingefügt | 2023-052 | 08.08.2023 | 01.01.2024 |
+| Art. 14, Abs. 2 | geändert | 2023-052 | 08.08.2023 | 01.01.2024 |
 | Art. 15 | aufgehoben | 33–104 | 27.09.1998 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -219,6 +227,10 @@ nGS 29–84
 | 26.06.2012 | *keine Angabe* | Art. 7 | geändert | 47–95 |
 | 26.06.2012 | *keine Angabe* | Art. 9 | geändert | 47–95 |
 | 26.06.2012 | *keine Angabe* | Art. 10 | geändert | 47–95 |
+| 08.08.2023 | 01.01.2024 | Art. 14, Abs. 1 | geändert | 2023-052 |
+| 08.08.2023 | 01.01.2024 | Art. 14, Abs. 1<sup>bis</sup> | eingefügt | 2023-052 |
+| 08.08.2023 | 01.01.2024 | Art. 14, Abs. 1<sup>ter</sup> | eingefügt | 2023-052 |
+| 08.08.2023 | 01.01.2024 | Art. 14, Abs. 2 | geändert | 2023-052 |
 
 [^1]: ABl 1993, 864.
 [^2]: BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10; BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
