@@ -4,8 +4,8 @@ sr: "414.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/722"
 title: "Ordonnance du Conseil des hautes écoles du 29 novembre 2019 sur la coordination de l'enseignement dans les hautes écoles suisses"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-722-20200101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/722/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-722-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du Conseil des hautes écoles<br>sur la coordination de l’enseignement <br>dans les hautes écoles suisses
 
-du 29 novembre 2019 (Etat le 1<sup>er</sup> janvier 2020)
+du 29 novembre 2019 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil des hautes écoles,
 
@@ -76,8 +76,9 @@ Les hautes écoles et les autres institutions du domaine des hautes écoles stru
 
 L’admission aux filières d’études de bachelor du ressort de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) est régie par les dispositions des règlements de la CDIP[^5]:
 
-- a. du 28 mars 2019 concernant la reconnaissance des diplômes d’enseignement du degré primaire, du degré secondaire I et pour les écoles de maturité, et
-- b. du 3 novembre 2000 concernant la reconnaissance des diplômes de hautes écoles de logopédie et des diplômes de hautes écoles de psychomotricité.
+- a. du 28 mars 2019 concernant la reconnaissance des diplômes d’enseignement du degré primaire, du degré secondaire I et pour les écoles de maturité;
+- b.[^6] du 22 juin 2023 concernant la reconnaissance des diplômes de hautes écoles de logopédie, et
+- c.[^7] du 22 juin 2023 concernant la reconnaissance des diplômes de hautes écoles de thérapie psychomotrice.
 
 <sup>3</sup> Les mesures visant à limiter l’accès aux études, applicables à tous les candidats, demeurent réservées.
 
@@ -95,7 +96,7 @@ L’admission aux filières d’études de bachelor du ressort de la Conférence
 
 <sup>1</sup> Les titulaires d’un titre de bachelor d’une haute école ou d’une autre institution du domaine des hautes écoles sont admis dans les cursus de master consécutifs d’une branche d’études correspondante sans qu’aucune connaissance ni compétence supplémentaires soient exigées.
 
-<sup>2</sup> La Conférence des recteurs des hautes écoles suisses établit et publie la «Liste des branches d’études des hautes écoles universitaires»[^6], qui règle le passage d’un bachelor dans un cursus de master consécutif.
+<sup>2</sup> La Conférence des recteurs des hautes écoles suisses établit et publie la «Liste des branches d’études des hautes écoles universitaires»[^8], qui règle le passage d’un bachelor dans un cursus de master consécutif.
 
 <sup>3</sup> Les hautes écoles et les autres institutions du domaine des hautes écoles peuvent exiger l’acquisition de connaissances et de compétences supplémentaires comme condition pour l’admission aux cursus de master spécialisé.
 
@@ -105,7 +106,7 @@ L’admission aux filières d’études de bachelor du ressort de la Conférence
 
 <sup>1</sup> Les titulaires d’un titre de bachelor d’une haute école ou d’une autre institution du domaine des hautes écoles sont admis dans les cursus de master d’un autre type de haute école dans une branche apparentée selon la liste de concordance.
 
-<sup>2</sup> La Conférence des recteurs des hautes écoles suisses établit et publie la liste de concordance[^7].
+<sup>2</sup> La Conférence des recteurs des hautes écoles suisses établit et publie la liste de concordance[^9].
 
 <sup>3</sup> Les connaissances et les compétences supplémentaires requises dans le cadre de la liste de concordance ne peuvent pas dépasser 60 crédits.
 
@@ -192,8 +193,8 @@ Les hautes écoles pédagogiques peuvent délivrer les titres suivants:
 
 Sont abrogées:
 
-- 1. les directives de Bologne HEU du 28 mai 2015[^8];
-- 2. les directives de Bologne HES et HEP du 28 mai 2015[^9].
+- 1. les directives de Bologne HEU du 28 mai 2015[^10];
+- 2. les directives de Bologne HES et HEP du 28 mai 2015[^11].
 
 ###### Art. 16 Entrée en vigueur
 
@@ -203,8 +204,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^2]: RS 414.205
 [^3]: ECTS = European Credit Transfer and Accumulation System
 [^4]: RS 412.10
-[^5]: www.edk.ch > Documentation > Documents officiels > Recueil des bases légales de la CDIP > 4.2.2
-[^6]: www.swissuniversities.ch > Thèmes > Enseignement > Ordonnance coordination de l’enseignement > Branches d’études
-[^7]: www.swissuniversities.ch > Thèmes > Enseignement > Ordonnance coordination de l’enseignement > Liste de concordance
-[^8]: [RO 2015 1627]
-[^9]: [RO 2015 1631]
+[^5]: www.edk.ch > Documentation > Réglementations et décisions > Recueil des bases légales > 4.2.2
+[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 684).
+[^7]: Introduite par le ch. I de l’O du Conseil des hautes écoles du 23 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 684).
+[^8]: www.swissuniversities.ch > Thèmes > Enseignement > Ordonnance coordination de l’enseignement > Branches d’études
+[^9]: www.swissuniversities.ch > Thèmes > Enseignement > Ordonnance coordination de l’enseignement > Liste de concordance
+[^10]: [RO 2015 1627]
+[^11]: [RO 2015 1631]
