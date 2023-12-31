@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
 title: "Loi fédérale du 17 juin 2016 sur le casier judiciaire informatique VOSTRA (Loi sur le casier judiciaire, LCJ)"
 short: "LCJ"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/600/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2022-600-20230901-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/600/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-600-20240101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale<br>sur le casier judiciaire informatique VOSTRA[^1]*
 
 (Loi sur le casier judiciaire, LCJ)
 
-du 17 juin 2016 (État le 1<sup>er</sup> septembre 2023)
+du 17 juin 2016 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -718,25 +718,25 @@ Les autorités raccordées suivantes peuvent consulter en ligne toutes les donn�
 | c. les autorités visées à l’art. 9 LRens qui collaborent avec le SRC:[^53] |  | pour détecter à temps et prévenir des menaces pour la sécurité intérieure ou extérieure au sens de l’art. 6, al. 1, LRens, en particulier pour:[^54]– confirmer ou infirmer un soupçon initial en relation avec une menace potentielle– éviter des enquêtes parallèles– vérifier la crédibilité d’une personne interrogée– examiner la réputation d’un informateur, |
 |---|---|---|
 | d. les polices cantonales: |  | 1. pour déceler ou prévenir des infractions, en particulier pour:– confirmer ou infirmer un soupçon initial en relation avec une menace potentielle– éviter des enquêtes parallèles– vérifier la crédibilité d’une personne interrogée– examiner la réputation d’un informateur– protéger un agent infiltré ou affecté à une recherche secrète en contrôlant le contexte de la menace, 2. pour interpréter les données des banques de données policières, 3.[^55] pour déterminer le risque pour la sécurité dans le cadre de la vérification des antécédents visée à l’art. 108*b* de la loi fédérale du 21 décembre 1948 sur l’aviation[^56]; |
-| e.[^57] les autorités fédérales qui mènent les contrôles de sécurité relatifs à des personnes au sens de l’art. 2, al. 2, let. a, LMSI[^58]: |  | pour effectuer des contrôles de sécurité civils et militaires en vertu de la LMSI; |
-| f. le Secrétariat d’État aux migrations: |  | 1. pour mener les procédures de naturalisation et d’annulation de naturalisation au niveau fédéral, 2. pour prendre les décisions relevant de la LEI pour lesquelles des données pénales sont nécessaires, 3. pour prendre les décisions relevant de la loi du 26 juin 1998 sur l’asile (LAsi)[^59] pour lesquelles des données pénales sont nécessaires; |
+| e.[^57] les services spécialisés qui mènent les contrôles de sécurité relatifs aux personnes au sens de l’art. 31, al. 2, de la loi du 18 décembre 2020 sur la sécurité de l’information (LSI)[^58]: |  | 1. pour évaluer le risque dans le cadre de contrôles de sécurité relatifs aux personnes au sens de la LSI,2. pour évaluer le potentiel d’abus ou de dangerosité au sens de la loi du 3 février 1995 sur l’armée[^59],3. pour évaluer le risque dans le cadre d’autres contrôles prévus dans la législation spéciale; |
+| f. le Secrétariat d’État aux migrations: |  | 1. pour mener les procédures de naturalisation et d’annulation de naturalisation au niveau fédéral, 2. pour prendre les décisions relevant de la LEI pour lesquelles des données pénales sont nécessaires, 3. pour prendre les décisions relevant de la loi du 26 juin 1998 sur l’asile (LAsi)[^60] pour lesquelles des données pénales sont nécessaires; |
 | g. les autorités cantonales chargées de l’octroi du droit de cité cantonal: |  | pour mener les procédures d’octroi du droit de cité et d’annulation de naturalisations au niveau cantonal; |
 | h. les services cantonaux des migrations: |  | pour prendre les décisions relevant de la LEI pour lesquelles des données pénales sont nécessaires; |
-| i. le Groupement Défense:[^60] |  | 1. pour prendre les décisions de non-recrutement, d’admission au recrutement, d’exclusion de l’armée ou de réintégration dans l’armée, de dégradation, et pour examiner l’aptitude à une promotion ou à une nomination, en application de la loi du 3 février 1995 sur l’armée (LAAM)[^61], 2. pour examiner les motifs empêchant la remise de l’arme personnelle en application de la LAAM; |
+| i. le Groupement Défense:[^61] |  | 1. pour prendre les décisions de non-recrutement, d’admission au recrutement, d’exclusion de l’armée ou de réintégration dans l’armée, de dégradation, et pour examiner l’aptitude à une promotion ou à une nomination, en application de la loi du 3 février 1995 sur l’armée (LAAM)[^62], 2. pour examiner les motifs empêchant la remise de l’arme personnelle en application de la LAAM; |
 | j. les commandements de police chargés des contrôles de sécurité relatifs aux policiers et aux candidats à des postes de policier en vertu du droit cantonal: |  | pour contrôler les policiers et les candidats à des postes de policier en vue d’un recrutement, d’une nomination, d’une promotion, d’une rétrogradation, d’une exclusion ou d’une réintégration; |
 | k. les services cantonaux chargés d’autoriser des prestations de sécurité privées: |  | pour octroyer les autorisations nécessaires aux personnes qui fournissent des prestations de sécurité privées, pour retirer ces autorisations, et pour autoriser l’exercice de l’activité d’entreprise de sécurité; |
-| l. l’autorité fédérale chargée de l’exécution de la loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l’étranger (LPSP)[^62]: |  | pour contrôler les personnes responsables d’une entreprise au sens de l’art. 2 LPSP ou les personnes qui fournissent des prestations de sécurité privées à l’étranger; |
-| m. l’Office fédéral de la statistique: |  | pour traiter des données conformément à la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^63], en particulier pour:– compléter les données concernant une personne– assurer la qualité en cas de communication à double de jugements; |
+| l. l’autorité fédérale chargée de l’exécution de la loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l’étranger (LPSP)[^63]: |  | pour contrôler les personnes responsables d’une entreprise au sens de l’art. 2 LPSP ou les personnes qui fournissent des prestations de sécurité privées à l’étranger; |
+| m. l’Office fédéral de la statistique: |  | pour traiter des données conformément à la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^64], en particulier pour:– compléter les données concernant une personne– assurer la qualité en cas de communication à double de jugements; |
 | n. les services centraux des cantons chargés des communications en vue de l’effacement des profils d’ADN et autres données signalétiques: |  | pour examiner si les conditions sont réunies pour l’effacement des profils d’ADN au sens des art. 16 à 19 de la loi du 20 juin 2003 sur les profils d’ADN et des données signalétiques au sens de l’art. 354 CP; |
-| o. l’Organe d’exécution du service civil: |  | 1. pour prononcer l’exclusion du service civil ou l’interdiction d’accomplir des périodes de service en vertu de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)[^64], 2. pour examiner la réputation pour certaines affectations en vertu de la LSC. |
+| o. l’Organe d’exécution du service civil: |  | 1. pour prononcer l’exclusion du service civil ou l’interdiction d’accomplir des périodes de service en vertu de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)[^65], 2. pour examiner la réputation pour certaines affectations en vertu de la LSC. |
 
 ###### Art. 47 Autorités ayant un droit de consultation en ligne de l’extrait 3 destiné aux autorités
 
 Les autorités raccordées suivantes peuvent consulter en ligne toutes les données figurant sur l’extrait 3 destiné aux autorités (art. 39), lorsqu’elles leur sont nécessaires pour accomplir les tâches mentionnées ci-après:
 
-| a. les autorités cantonales de circulation routière: |  | pour octroyer ou retirer les permis de conduire et les permis d’élève conducteur en vertu de la loi fédérale du 19 décembre 1958 sur la circulation routière[^65]; |
+| a. les autorités cantonales de circulation routière: |  | pour octroyer ou retirer les permis de conduire et les permis d’élève conducteur en vertu de la loi fédérale du 19 décembre 1958 sur la circulation routière[^66]; |
 |---|---|---|
-| b. les services cantonaux chargés des exclusions du service de protection civile: |  | pour prendre les décisions d’exclusion du service de protection civile en vertu de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^66]; |
+| b. les services cantonaux chargés des exclusions du service de protection civile: |  | pour prendre les décisions d’exclusion du service de protection civile en vertu de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^67]; |
 | c. l’Autorité fédérale de surveillance des marchés financiers (FINMA): |  | pour examiner si les personnes qui doivent obtenir l’autorisation, la reconnaissance ou l’agrément de la FINMA ou qui doivent se faire enregistrer auprès d’elle en vertu des lois régissant les marchés financiers présentent toutes garanties d’une activité irréprochable; |
 | d. l’Autorité fédérale de surveillance en matière de révision: |  | pour octroyer ou retirer des agréments, adresser des avertissements et prendre des mesures à l’encontre des personnes physiques travaillant pour le compte d’une entreprise de révision soumise à la surveillance de l’État. |
 
@@ -744,7 +744,7 @@ Les autorités raccordées suivantes peuvent consulter en ligne toutes les donn�
 
 Les autorités raccordées suivantes peuvent consulter en ligne toutes les données figurant sur l’extrait 4 destiné aux autorités (art. 40), lorsqu’elles leur sont nécessaires pour accomplir les tâches mentionnées ci-après:
 
-| a. les autorités cantonales chargées de l’exécution de la loi du 20 juin 1997 sur les armes (LArm)[^67]: |  | pour octroyer ou retirer des autorisations et pour mettre sous séquestre et confisquer des armes en vertu de la LArm; |
+| a. les autorités cantonales chargées de l’exécution de la loi du 20 juin 1997 sur les armes (LArm)[^68]: |  | pour octroyer ou retirer des autorisations et pour mettre sous séquestre et confisquer des armes en vertu de la LArm; |
 |---|---|---|
 | b. le service compétent de l’Office fédéral de la police: |  | pour octroyer ou retirer des autorisations en vertu de la LArm. |
 
@@ -771,11 +771,11 @@ Les autorités suivantes, non raccordées, peuvent consulter sur demande écrite
 
 | a. les autorités cantonales de protection de l’enfant et de l’adulte: |  | pour ordonner et lever les mesures de protection de l’enfant et de l’adulte; |
 |---|---|---|
-| b. les médecins compétents en vertu de l’art. 429 du code civil (CC)[^68]: |  | pour ordonner un placement à des fins d’assistance; |
+| b. les médecins compétents en vertu de l’art. 429 du code civil (CC)[^69]: |  | pour ordonner un placement à des fins d’assistance; |
 | c. les autorités cantonales qui octroient les autorisations et exercent la surveillance dans le domaine du placement d’enfants au sens de l’art. 316, al. 2, CC: |  | pour examiner la réputation des personnes et des institutions s’occupant d’enfants qui doivent obtenir une autorisation et qui sont soumises à une surveillance en vertu du droit fédéral ou du droit cantonal; |
 | d. les autorités cantonales compétentes en matière d’adoption au sens de l’art 316, al. 1<sup>bis</sup>, CC: |  | pour examiner l’aptitude des futurs parents adoptifs; |
 | e. l’autorité centrale fédérale en matière d’adoption internationale de l’Office fédéral de la justice: |  | pour recueillir et échanger des informations sur les futurs parents adoptifs dans les procédures d’adoption internationale; |
-| f.[^69] les autorités cantonales qui mènent des contrôles de sécurité relatifs à des personnes au sens de l’art. 2, al. 2, let. a, LMSI[^70]: |  | pour effectuer des contrôles de sécurité civils et militaires au sens de la LMSI; |
+| f.[^70] ... |  |  |
 | g. les tribunaux civils: |  | pour administrer les preuves, notamment lorsqu’ils ordonnent ou lèvent les mesures de protection de l’enfant; |
 | h. l’Office fédéral du sport: |  | pour procéder aux examens de réputation en vue de l’attribution, de la suspension ou du retrait d’un certificat de cadre «Jeunesse et sport» en vertu de l’art. 10 de la loi du 17 juin 2011 sur l’encouragement du sport[^71]; |
 | i. les autorités fédérales et cantonales compétentes en matière de grâce: |  | pour conduire des procédures d’octroi des grâces; |
@@ -882,13 +882,13 @@ Le Groupement défense peut utiliser les données communiquées:
 
 ###### Art. 60 Communication aux autorités compétentes en matière de circulation routière
 
-<sup>1</sup> Le Service du casier judiciaire communique à l’autorité du canton de domicile ou de jugement compétente en matière de circulation routière, en vue de leur enregistrement dans le registre des autorisations de conduire (FABER), les jugements suisses saisis dans VOSTRA dans lesquels est prononcée une interdiction de conduire au sens de l’art. 67*e* CP[^87] ou de l’art. 50*e* CPM[^88].
+<sup>1</sup> Le Service du casier judiciaire communique à l’autorité du canton de domicile ou de jugement compétente en matière de circulation routière, en vue de leur enregistrement dans le système d’information relatif à l’admission à la circulation (SIAC)[^87], les jugements suisses saisis dans VOSTRA dans lesquels est prononcée une interdiction de conduire au sens de l’art. 67*e* CP[^88] ou de l’art. 50*e* CPM[^89].
 
 <sup>2</sup> La communication peut avoir lieu par une interface électronique.
 
 ###### Art. 61 Communication au service de l’Office fédéral de la justice chargé du partage des valeurs patrimoniales confisquées
 
-Le Service du casier judiciaire communique au service de l’Office fédéral de la justice chargé du partage des valeurs patrimoniales confisquées les copies électroniques des jugements suisses (art. 22, al. 1) qui lui sont nécessaires pour mener les procédures de partage prévues par la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^89], lorsque la confiscation de valeurs patrimoniales d’un montant brut de 100 000 francs au moins a été ordonnée.
+Le Service du casier judiciaire communique au service de l’Office fédéral de la justice chargé du partage des valeurs patrimoniales confisquées les copies électroniques des jugements suisses (art. 22, al. 1) qui lui sont nécessaires pour mener les procédures de partage prévues par la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^90], lorsque la confiscation de valeurs patrimoniales d’un montant brut de 100 000 francs au moins a été ordonnée.
 
 ###### Art. 62 Communication aux services cantonaux des migrations et au Secrétariat d’État aux migrations
 
@@ -897,7 +897,7 @@ Le Service du casier judiciaire communique au service de l’Office fédéral de
 Lorsqu’elles concernent un étranger, le Service du casier judiciaire communique au service cantonal des migrations compétent les données suivantes dès leur saisie dans VOSTRA:
 
 - a. les jugements suisses (art. 18 et 20);
-- b. les procédures pénales en cours (art. 24).[^90]
+- b. les procédures pénales en cours (art. 24).[^91]
 
 <sup>1bis</sup>
 
@@ -908,21 +908,21 @@ Lorsqu’elles concernent un étranger, le Service du casier judiciaire communiq
 - c. la date de départ effective ou fixée par l’autorité d’exécution (art. 20, al. 3, let. a) et la raison du départ: renvoi, extradition, transfèrement en vue d’une exécution de sanction à l’étranger, départ volontaire;
 - d. le report de l’exécution de l’expulsion;
 - e. la levée du report de l’exécution de l’expulsion;
-- f. les modifications de données communiquées, lorsqu’elles portent sur l’expulsion.[^91]
+- f. les modifications de données communiquées, lorsqu’elles portent sur l’expulsion.[^92]
 
-<sup>2</sup> Les données communiquées ne peuvent être utilisées que si l’exécution de la LEI[^92], de la loi du 20 juin 2014 sur la nationalité suisse[^93] ou de la LAsi[^94] l’exige.[^95]
+<sup>2</sup> Les données communiquées ne peuvent être utilisées que si l’exécution de la LEI[^93], de la loi du 20 juin 2014 sur la nationalité suisse[^94] ou de la LAsi[^95] l’exige.[^96]
 
 <sup>3</sup> Elles sont communiquées avec le numéro AVS.
 
 ###### Art. 63 Communication aux offices cantonaux des armes
 
-<sup>1</sup> Le Service du casier judiciaire communique aux autorités cantonales chargées de l’exécution de la LArm[^96] les jugements suisses (art. 18 et 20) et les procédures pénales en cours (art. 24) dès leur saisie dans VOSTRA, lorsqu’ils concernent une personne inscrite avec indication de son numéro AVS dans le système d’information relatif à l’acquisition et à la possession d’armes à feu visé à l’art. 32*a*, al. 2, LArm.
+<sup>1</sup> Le Service du casier judiciaire communique aux autorités cantonales chargées de l’exécution de la LArm[^97] les jugements suisses (art. 18 et 20) et les procédures pénales en cours (art. 24) dès leur saisie dans VOSTRA, lorsqu’ils concernent une personne inscrite avec indication de son numéro AVS dans le système d’information relatif à l’acquisition et à la possession d’armes à feu visé à l’art. 32*a*, al. 2, LArm.
 
 <sup>2</sup> Les données communiquées ne peuvent être utilisées que si l’exécution de la LArm l’exige.
 
 ###### Art. 64 Communication à l’État d’origine
 
-<sup>1</sup> Le Service du casier judiciaire communique à l’État d’origine, lorsque celui-ci est connu, les jugements et les décisions ultérieures rendus contre des étrangers et saisis dans VOSTRA, en application de la convention européenne d’entraide judiciaire en matière pénale du 20 avril 1959[^97] ou d’autres traités internationaux.
+<sup>1</sup> Le Service du casier judiciaire communique à l’État d’origine, lorsque celui-ci est connu, les jugements et les décisions ultérieures rendus contre des étrangers et saisis dans VOSTRA, en application de la convention européenne d’entraide judiciaire en matière pénale du 20 avril 1959[^98] ou d’autres traités internationaux.
 
 <sup>2</sup>
 
@@ -931,7 +931,7 @@ Ne sont pas communiqués:
 - a. les jugements qui concernent des faits punissables seulement en vertu du droit pénal militaire;
 - b. les jugements en matière fiscale.
 
-<sup>3</sup> Aucune donnée ne doit être communiquée à l’étranger s’il en résulterait un risque de préjudice sérieux pour la vie, l’intégrité corporelle ou la liberté de la personne concernée ou de ses proches au sens de la CEDH[^98] et des autres traités internationaux ratifiés par la Suisse, ou bien un risque de double condamnation.
+<sup>3</sup> Aucune donnée ne doit être communiquée à l’étranger s’il en résulterait un risque de préjudice sérieux pour la vie, l’intégrité corporelle ou la liberté de la personne concernée ou de ses proches au sens de la CEDH[^99] et des autres traités internationaux ratifiés par la Suisse, ou bien un risque de double condamnation.
 
 <sup>4</sup> Si une personne inscrite dans VOSTRA possède plusieurs nationalités, chacun de ses États d’origine habilités à cet effet par un traité international reçoit une communication; si cette personne possède aussi la nationalité suisse, aucune communication n’a lieu.
 
@@ -941,11 +941,11 @@ Ne sont pas communiqués:
 
 # Titre 8 Communication automatique de données à VOSTRA
 
-###### Art. 65[^99]
+###### Art. 65[^100]
 
 ###### Art. 66 Interface avec le registre de l’état civil
 
-<sup>1</sup> Le registre de l’état civil visé à l’art. 45*a* CC[^100] communique à VOSTRA les décès des personnes qui sont inscrites dans les deux banques de données.
+<sup>1</sup> Le registre de l’état civil visé à l’art. 45*a* CC[^101] communique à VOSTRA les décès des personnes qui sont inscrites dans les deux banques de données.
 
 <sup>2</sup> La communication a lieu par une interface électronique entre le registre de l’état civil et VOSTRA. Les données sont sélectionnées et transmises de manière automatisée sur la base du numéro AVS de la personne concernée.
 
@@ -953,7 +953,7 @@ Ne sont pas communiqués:
 
 ###### Art. 67 Dispositions pénales
 
-<sup>1</sup> Quiconque, sans remplir les conditions fixées à l’art. 55, al. 1 à 2, demande à autrui de produire un extrait spécial du casier judiciaire ou, intentionnellement, utilise ou transmet à autrui un tel extrait, est puni de l’amende, à moins qu’il ne commette un acte punissable plus grave réprimé par une autre loi.[^101]
+<sup>1</sup> Quiconque, sans remplir les conditions fixées à l’art. 55, al. 1 à 2, demande à autrui de produire un extrait spécial du casier judiciaire ou, intentionnellement, utilise ou transmet à autrui un tel extrait, est puni de l’amende, à moins qu’il ne commette un acte punissable plus grave réprimé par une autre loi.[^102]
 
 <sup>2</sup> Quiconque donne sciemment de fausses indications sur le formulaire officiel de déclaration prévu à l’art. 55, al. 4, est puni de l’amende, à moins qu’il ne commette un acte punissable plus grave réprimé par une autre loi.
 
@@ -977,7 +977,7 @@ Ne sont pas saisis a posteriori:
 
 - a. les jugements et les décisions ultérieures qui sont entrés en force plus de 10 ans avant l’entrée en vigueur de la présente loi, à moins que l’exécution de la peine ou de la mesure ne soit encore en cours;
 - b. les jugements pour crime ou délit dans lesquels aucune peine n’a été prononcée;
-- c. les jugements rendus contre des mineurs qui sont entrés en force avant le 1<sup>er</sup> janvier 2013 et dans lesquels a été ordonné un traitement ambulatoire au sens de l’art. 14 DPMin[^102] ou un placement au sens de l’art. 15, al. 1, DPMin;
+- c. les jugements rendus contre des mineurs qui sont entrés en force avant le 1<sup>er</sup> janvier 2013 et dans lesquels a été ordonné un traitement ambulatoire au sens de l’art. 14 DPMin[^103] ou un placement au sens de l’art. 15, al. 1, DPMin;
 - d. les jugements étrangers pour contravention.
 
 <sup>4</sup>
@@ -1001,7 +1001,7 @@ La coordination de la présente loi avec d’autres actes est réglée dans l’
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 23 janvier 2023[^103]<br>L’art. 65 entrera en vigueur ultérieurement.
+Date de l’entrée en vigueur: 23 janvier 2023[^104]<br>L’art. 65 entrera en vigueur ultérieurement.
 
 Annexe 1
 
@@ -1011,13 +1011,13 @@ Annexe 1
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^104]
+…[^105]
 
 Annexe 2
 
 (art. 71)
 
-# Dispositions de coordination[^105]
+# Dispositions de coordination[^106]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -1069,26 +1069,26 @@ Annexe 2
 [^48]: Introduit par l’annexe ch. 6 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 23 janv. 2023 (RO 2022 352, 443, 684; FF 2020 153).
 [^49]: RS 941.42
 [^50]: RS 121
-[^51]: Teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
-[^52]: Teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
-[^53]: Teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
-[^54]: Teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
+[^51]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
+[^52]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
+[^53]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
+[^54]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
 [^55]: Introduit par le ch. I 12 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 23 janv. 2023 (RO 2021 565; 2022 321, 681; FF 2019 4541).
 [^56]: RS 748.0
-[^57]: Teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
-[^58]: RS 120
-[^59]: RS 142.31
-[^60]: Teneur selon l’annexe 2 ch. 3, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
-[^61]: RS 510.10
-[^62]: RS 935.41
-[^63]: RS 431.01
-[^64]: RS 824.0
-[^65]: RS 741.01
-[^66]: RS 520.1
-[^67]: RS 514.54
-[^68]: RS 210
-[^69]: Teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
-[^70]: RS 120
+[^57]: Nouvelle teneur selon l’annexe 1 ch. 16 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
+[^58]: RS 128
+[^59]: RS 510.10
+[^60]: RS 142.31
+[^61]: Nouvelle teneur selon l’annexe 2 ch. 3, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
+[^62]: RS 510.10
+[^63]: RS 935.41
+[^64]: RS 431.01
+[^65]: RS 824.0
+[^66]: RS 741.01
+[^67]: RS 520.1
+[^68]: RS 514.54
+[^69]: RS 210
+[^70]: Abrogée par l’annexe 1 ch. 16 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
 [^71]: RS 415.0
 [^72]: RS 0.101
 [^73]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 23 janv. 2023 (RO 2018 3803; 2022 321, 682; FF 2016 5905).
@@ -1096,31 +1096,32 @@ Annexe 2
 [^75]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 23 janv. 2023 (RO 2018 3803; 2022 321, 682; FF 2016 5905).
 [^76]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 23 janv. 2023 (RO 2018 3803; 2022 321, 682; FF 2016 5905).
 [^77]: RS 312.1
-[^78]: Teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
+[^78]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
 [^79]: RS 121
 [^80]: RS 235.1
 [^81]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 25 septembre 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^82]: RS 431.01
-[^83]: Teneur selon l’annexe 2 ch. 3, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
+[^83]: Nouvelle teneur selon l’annexe 2 ch. 3, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
 [^84]: Introduite par l’annexe ch. 3 de la LF du 18 mars 2022, en vigueur depuis le 23 janv. 2023 (RO 2022 725; FF 2021 2198).
 [^85]: RS 510.10
 [^86]: RS 520.1
-[^87]: RS 311.0
-[^88]: RS 321.0
-[^89]: RS 312.4
-[^90]: Nouvelle teneur selon l’annexe de la LF du 18 déc. 2020, en vigueur depuis le 23 janv. 2023 (RO 2022 646, 683; FF 2020 3361).
-[^91]: Introduit par l’annexe de la LF du 18 déc. 2020, en vigueur depuis le 23 janv. 2023 (RO 2022 646, 683; FF 2020 3361).
-[^92]: RS 142.20
-[^93]: RS 141.0
-[^94]: RS 142.31
-[^95]: Teneur selon l’annexe 2 ch. 2, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
-[^96]: RS 514.54
-[^97]: RS 0.351.1
-[^98]: RS 0.101
-[^99]: Entre en vigueur ultérieurement (RO 2022 600).
-[^100]: RS 210
-[^101]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 23 janv. 2023 (RO 2018 3803; 2022 321, 682; FF 2016 5905).
-[^102]: RS 311.1
-[^103]: ACF du 19 oct. 2022
-[^104]: Les mod. peuvent être consultées au RO 2022 600.
-[^105]: Les disp. de coordination peuvent être consultées au RO 2022 600.
+[^87]: La désignation du système d’information a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1)
+[^88]: RS 311.0
+[^89]: RS 321.0
+[^90]: RS 312.4
+[^91]: Nouvelle teneur selon l’annexe de la LF du 18 déc. 2020, en vigueur depuis le 23 janv. 2023 (RO 2022 646, 683; FF 2020 3361).
+[^92]: Introduit par l’annexe de la LF du 18 déc. 2020, en vigueur depuis le 23 janv. 2023 (RO 2022 646, 683; FF 2020 3361).
+[^93]: RS 142.20
+[^94]: RS 141.0
+[^95]: RS 142.31
+[^96]: Nouvelle teneur selon l’annexe 2 ch. 2, en vigueur depuis le 23 janv. 2023 (RO 2022 600).
+[^97]: RS 514.54
+[^98]: RS 0.351.1
+[^99]: RS 0.101
+[^100]: Entre en vigueur ultérieurement (RO 2022 600).
+[^101]: RS 210
+[^102]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2018 (Mise en oeuvre de l’art. 123c Cst.), en vigueur depuis le 23 janv. 2023 (RO 2018 3803; 2022 321, 682; FF 2016 5905).
+[^103]: RS 311.1
+[^104]: ACF du 19 oct. 2022
+[^105]: Les mod. peuvent être consultées au RO 2022 600.
+[^106]: Les disp. de coordination peuvent être consultées au RO 2022 600.
