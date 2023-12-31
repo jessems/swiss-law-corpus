@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/400a/versions/3952/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/400a/versions/4148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Volksschulbildung
 
 (VBG)
 
-vom 22.03.1999 (Stand 01.08.2022)
+vom 22.03.1999 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -413,7 +413,8 @@ beschliesst:
 - h<sup>bis</sup>. \* bezeichnet die Spezialangebote und die ausserkantonalen Angebote im Volksschulbereich,
 - i. arbeitet mit anderen Kantonen im Rahmen von regionalen und schweizerischen Konferenzen zusammen,
 - k. kann eine Gemeinde unter Wahrung ihrer Mitwirkungsrechte dazu verpflichten, das kommunale Volksschulangebot für eine oder mehrere andere Gemeinden gegen Entschädigung der vollen Kosten zu erbringen,
-- l. bezeichnet die für die Volksschulbildung zuständigen Dienststellen.
+- l. \* bezeichnet die für die Volksschulbildung zuständigen Dienststellen,
+- m. \* legt unter aktiver Mitwirkung der Volksschuldelegation die Standardkosten für das kommunale Volksschulangebot fest.
 
 <sup>2</sup> Der Regierungsrat kann Gemeinden die Organisationsautonomie entziehen, wenn sie kantonale Vorgaben nicht erfüllen.
 
@@ -686,15 +687,19 @@ beschliesst:
 
 <sup>3</sup> Die Beiträge gemäss den Absätzen 1 und 2 werden von der Gesamtheit der Gemeinden nach Massgabe der Einwohnerzahl getragen.
 
-<sup>4</sup> Die Gemeinden leisten dem Kanton für Klassen des Kindergartens, der Basisstufe und der Primarschule sowie der Sekundarstufe I, deren Grösse die kantonalen Vorgaben unterschreitet, eine Ausgleichszahlung pro Klasse und Schuljahr von maximal 20 000 Franken. Der Regierungsrat bestimmt die Höhe.
+<sup>4</sup> … \*
 
 ###### § 62 \* Kantonsbeiträge
 
-<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Bei den Betriebskosten der schul- und familienergänzenden Tagesstrukturen sind die Elternbeiträge in Abzug zu bringen. Die Staatsbeiträge decken 50 Prozent der gesamten im Kanton entstehenden Betriebskosten. \*
+<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten für das kommunale Volksschulangebot auf der Grundlage von Standardkosten. \*
 
-<sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-Kopf-Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen. \*
+<sup>1<sup>bis</sup></sup> Die Standardkosten decken bei der erstmaligen Festlegung 50 Prozent der gemäss § 59 Absatz 2 im gesamten Kanton ermittelten kommunalen Betriebskosten. Die Standardkosten werden angepasst, wenn sich kantonale und weitere übergeordnete Vorgaben auf die kommunalen Betriebskosten auswirken. Die Mehr- und Minderkosten werden zu 50 Prozent an die Standardkosten angerechnet. \*
+
+<sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-Kopf-Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der Sekundarschule sowie für Lernende fremder Sprache. \*
 
 <sup>2<sup>bis</sup></sup> Für die Abgeltung der Kosten von Schulen mit einem hohen Anteil fremdsprachiger Lernender entrichtet der Kanton den Gemeinden einen zusätzlichen Beitrag. Dieser wird nach Schulgrösse abgestuft. \*
+
+<sup>2<sup>ter</sup></sup> An die Kosten der schul- und familienergänzenden Tagesstrukturen entrichtet der Kanton jeder Gemeinde einen Beitrag im Umfang von 50 Prozent an die anerkannten Nettobetriebskosten. Dabei sollen auch zusätzliche Ressourcen für die Betreuung von Kindern mit einer Sonderschulmassnahme angemessen berücksichtigt werden. \*
 
 <sup>3</sup> An die Kosten der Sonderschulung gemäss § 7 entrichtet der Kanton Staatsbeiträge im Umfang von 50 Prozent der Betriebskosten. Den Trägerinnen von privaten Sonderschulen richtet er seinen Anteil in Form von Beiträgen pro Lernende oder Lernenden und pro Kalendertag aus. \*
 
@@ -817,6 +822,8 @@ K 1999 745 | G 1999 429
 | § 36 | 08.09.2008 | 01.01.2009 | geändert | G 2008 381 |
 | § 36a | 08.09.2008 | 01.01.2009 | eingefügt | G 2008 381 |
 | § 37 Abs. 1, h<sup>bis</sup>. | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
+| § 37 Abs. 1, l. | 10.05.2021 | 01.01.2024 | geändert | G 2022-002 |
+| § 37 Abs. 1, m. | 10.05.2021 | 01.01.2024 | eingefügt | G 2022-002 |
 | § 38 Abs. 2 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 39 | 08.09.2008 | 01.01.2009 | geändert | G 2008 381 |
 | § 39 Abs. 2, e. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
@@ -888,12 +895,17 @@ K 1999 745 | G 1999 429
 | § 61 Abs. 4 | 24.01.2011 | 01.08.2011 | geändert | G 2011 153 |
 | § 61 Abs. 4 | 18.02.2019 | 01.01.2020 | aufgehoben | G 2019-017 |
 | § 61a | 18.02.2019 | 01.01.2020 | eingefügt | G 2019-017 |
+| § 61a Abs. 4 | 10.05.2021 | 01.01.2024 | aufgehoben | G 2022-002 |
 | § 62 | 05.03.2002 | 01.01.2003 | geändert | G 2002 257 |
 | § 62 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 62 Abs. 1 | 24.01.2011 | 01.08.2011 | geändert | G 2011 153 |
 | § 62 Abs. 1 | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
+| § 62 Abs. 1 | 10.05.2021 | 01.01.2024 | geändert | G 2022-002 |
+| § 62 Abs. 1<sup>bis</sup> | 10.05.2021 | 01.01.2024 | eingefügt | G 2022-002 |
 | § 62 Abs. 2 | 24.01.2011 | 01.08.2011 | geändert | G 2011 153 |
+| § 62 Abs. 2 | 10.05.2021 | 01.01.2024 | geändert | G 2022-002 |
 | § 62 Abs. 2<sup>bis</sup> | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
+| § 62 Abs. 2<sup>ter</sup> | 10.05.2021 | 01.01.2024 | eingefügt | G 2022-002 |
 | § 62 Abs. 3 | 24.01.2011 | 01.08.2011 | geändert | G 2011 153 |
 | § 62 Abs. 3 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 64 Abs. 1 | 08.09.2008 | 01.01.2009 | geändert | G 2008 381 |
@@ -1045,8 +1057,15 @@ K 1999 745 | G 1999 429
 | 10.05.2021 | 01.08.2022 | § 9 Abs. 1, d. | geändert | G 2022-002 |
 | 10.05.2021 | 01.08.2022 | § 9 Abs. 1, e. | eingefügt | G 2022-002 |
 | 10.05.2021 | 01.08.2022 | § 9 Abs. 1<sup>bis</sup> | aufgehoben | G 2022-002 |
+| 10.05.2021 | 01.01.2024 | § 37 Abs. 1, l. | geändert | G 2022-002 |
+| 10.05.2021 | 01.01.2024 | § 37 Abs. 1, m. | eingefügt | G 2022-002 |
 | 10.05.2021 | 01.08.2022 | § 48 Abs. 2, h<sup>bis</sup>. | eingefügt | G 2022-002 |
 | 10.05.2021 | 01.08.2022 | § 55a Abs. 3 | geändert | G 2022-002 |
+| 10.05.2021 | 01.01.2024 | § 61a Abs. 4 | aufgehoben | G 2022-002 |
+| 10.05.2021 | 01.01.2024 | § 62 Abs. 1 | geändert | G 2022-002 |
+| 10.05.2021 | 01.01.2024 | § 62 Abs. 1<sup>bis</sup> | eingefügt | G 2022-002 |
+| 10.05.2021 | 01.01.2024 | § 62 Abs. 2 | geändert | G 2022-002 |
+| 10.05.2021 | 01.01.2024 | § 62 Abs. 2<sup>ter</sup> | eingefügt | G 2022-002 |
 | 10.05.2021 | 01.08.2022 | § 67c | eingefügt | G 2022-002 |
 
 [^1]: GR 1997 1383
