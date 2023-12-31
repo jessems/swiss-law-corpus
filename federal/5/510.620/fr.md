@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20230901-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géoinformation
 
 (OGéo)
 
-du 21 mai 2008 (État le 1<sup>er</sup> septembre 2023)
+du 21 mai 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -124,7 +124,7 @@ Un modèle de géodonnées est déterminé, outre le cadre fixé par les lois sp
 
 ###### Art. 11
 
-<sup>1</sup> Le service spécialisé compétent de la Confédération peut prescrire un ou plusieurs modèles de représentation dans son domaine de spécialité ; le cas échéant, il les décrit. La description définit notamment le degré de spécification, les signes conventionnels et les légendes.
+<sup>1</sup> Le service spécialisé compétent de la Confédération peut prescrire un ou plusieurs modèles de représentation dans son domaine de spécialité; le cas échéant, il les décrit. La description définit notamment le degré de spécification, les signes conventionnels et les légendes.
 
 <sup>2</sup>
 
@@ -488,14 +488,14 @@ Des émoluments forfaitaires sont perçus pour:
 - b.[^21] l’utilisation de prestations et de services particuliers;
 - c. les logiciels;
 - d. les rapports et les études;
-- e. et f.[^22] ...
+- e. et f.[^22] …
 - g. les modifications d’autorisations ou de licences;
 - h. la procédure d’autorisation a posteriori (art. 27);
 - i. la décision de destruction ou de confiscation (art. 33).
 
 <sup>2</sup> Les frais de préparation et les frais de transport peuvent être perçus en complément de l’émolument forfaitaire.[^23]
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> …[^24]
 
 ###### Art. 46a[^25] Tarif des émoluments
 
@@ -592,7 +592,7 @@ Annexe 1
 
 # Catalogue des géodonnées de base relevant du droit fédéral
 
-| Désignation | Base légale | Service compétent (RS *510.62*, art. 8, al. 1) [Service spécialisé de la Confédération] | Géodonnées de référence | Cadastre RDPPF | Niveau d'autorisation d'accès | Service de télé-chargement | Identificateur |
+| Désignation | Base légale | Service compétent (RS *510.62*, art. 8, al. 1) [Service spécialisé de la Confédération] | Géodonnées de référence | Cadastre RDPPF | Niveau d’autorisation d’accès | Service de télé-chargement | Identificateur |
 |---|---|---|---|---|---|---|---|
 | Convention pour la protection du patrimoine mondial culturel et naturel (UNESCO sites naturels) | RS *0.451.41* | OFEV |  |  | A | X | 1 |
 | Convention relative aux zones humides d’importance internationale, particulièrement comme habitats des oiseaux d’eau (Convention de Ramsar) | RS *0.451.45* | OFEV |  |  | A | X | 2 |
@@ -638,23 +638,11 @@ Annexe 1
 | Atlas hydrologique | RS *510.62* art. 22 ss. RS *510.626* art. 23 | OFEV |  |  | A |  | 44 |
 | Cartes géologiques | RS *510.62* art. 22 ss. RS *510.626* art. 23 | swisstopo |  |  | A | X | 46 |
 | Cartes géophysiques | RS *510.62* art. 22 ss. RS *510.626* art. 23 | swisstopo |  |  | A |  | 47 |
-| Cartes géotechniques | RS *510.62* art. 22 ss. et.27 s. RS *510.626* art. 23 RS *510.624* art. 10 | swisstopo |  |  | A |  | 48 |
+| Cartes géotechniques | RS *510.62* art. 22 ss. et 27 s. RS *510.626* art. 23 RS *510.624* art. 10 | swisstopo |  |  | A |  | 48 |
 | Cartes historiques | RS *510.62* art. 22 ss. RS *510.626.1* art. 10 | swisstopo | X |  | A |  | 49 |
 | Géologie nationale (données de base) | RS *510.62* art. 27 ss. RS *510.624*art. 5, let. a | swisstopo |  |  | A |  | 50 |
-| Plan du registre foncier (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 5 | Cantons [D+M] | X |  | A | X | 51 |
-| Plan de base – MO - CH (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 5 | Cantons [D+M] | X |  | A | X | 52 |
+| Plan du registre foncier (extrait de la mensuration officielle) | RS *510.62* art. 29 ss RS *211.432.2* art. 7 | Cantons [OFRF et D+M] | X |  | A | X | 51 |
 | Points fixes (PFP1, PFA1) (mensuration nationale ) | RS *510.62* art. 22 ss. RS 5*10.626* art. 2 | swisstopo | X |  | A | X | 53 |
-| Points fixes (PFP2, PFA2, PFP3, PFA3) (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 54 |
-| Couverture du sol (mensuration officielle) | RS *510.62*, art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 55 |
-| Objets divers (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 56 |
-| Altimétrie (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 57 |
-| Nomenclature (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 58 |
-| Biens-fonds (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 59 |
-| Adresses de bâtiments (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 60 |
-| Territoires en mouvement permanent (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 61 |
-| Limites territoriales (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 62 |
-| Divisions administratives (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 | Cantons [D+M] | X |  | A | X | 63 |
-| Conduites (mensuration officielle) | RS *510.62* art. 29 ss. RS *211.432.2* art. 6 RS *746.1* art. 1 | Cantons [D+M] | X |  | A | X | 64 |
 | Inventaire des biens culturels d’importance nationale | RS *520.31* art. 2 | OFPP |  |  | A |  | 65 |
 | Inventaire de l’approvisionnement en eau potable en temps de crise | RS *531.32*art. 8 RS *814.20* art. 58 | Cantons [OFEV] |  |  | B |  | 66 |
 | Réseaux de voies cyclables | RS *700* art. 3, al. 3, let. c et 6, al. 3 RS *172.217.1*art. 10, al. 3, let. a | Cantons [OFROU] |  |  | A | X | 67 |
@@ -800,6 +788,8 @@ Annexe 1
 | Emplacement et périmètres de protection des installations de transport par conduites – domaine des installations militaires protégées au sens de la loi fédérale concernant la protection des ouvrages militaires | RS *510.518*<br>art. 1 RS *746.12* <br>art. 44, 45 | DDPS [OFEN] |  |  | C |  | 225 |
 | Plan sectoriel des transports, partie Transport souterrain de marchandises | RS *749.1*, art. 7 RS *700.1*, art. 14 ss. | OFT [ARE] |  |  | A | X | 226 |
 | Infrastructures agricoles | RS *913.1**,* <br>art. 59 | Cantons [OFAG] |  |  | A | X | 227 |
+| Mensuration officielle | RS 211.432.2<br>art. 6 | Cantons [D+M] | X |  | A | X | 228 |
+| Projets de grandes installations photovoltaïques visées à l’art. 71*a* LEne | RS *730.01**<br>*art. 9*h* | OFEN |  |  | A | X | 229 |
 
 Annexe 2
 
