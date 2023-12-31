@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)"
 short: "OIBT"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-22-20230101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2002-22-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente gli impianti elettrici a bassa tensione
 
 (Ordinanza sugli impianti a bassa tensione, OIBT)
 
-del 7 novembre 2001 (Stato 1° gennaio 2023)
+del 7 novembre 2001 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -438,7 +438,7 @@ I gestori di rete possono assumere i compiti di un organo di controllo indipende
 
 L’autorizzazione di controllo è accordata a una persona che effettua sotto la propria responsabilità controlli di impianti se:
 
-- a. è del mestiere (art. 8) o ha superato l’esame professionale quale elettricista capo progetto in installazione e sicurezza;
+- a.[^49] è del mestiere (art. 8) o ha superato le parti dell’esame professionale quale elettricista capo progetto in installazione e sicurezza nelle quali sono verificate le competenze relative alla sicurezza;
 - b. il suo livello di formazione corrisponde allo stato della tecnica più recente ed è assicurata la sua formazione continua;
 - c. le direttive di lavoro interne relative alle attività di controllo sono aggiornate;
 - d. dispone di apparecchi di misurazione e di controllo adeguati e calibrati.
@@ -467,9 +467,9 @@ L’autorizzazione di controllo è revocata se:
 - a. le condizioni per il rilascio non sono più soddisfatte;
 - b. nonostante diffida, il titolare dell’autorizzazione o il suo personale infrangono gravemente la presente ordinanza.
 
-<sup>3</sup> L’autorizzazione di controllo accordata a un’impresa si estingue quando quest’ultima non impiega più personale che dispone delle conoscenze tecniche richieste.[^49]
+<sup>3</sup> L’autorizzazione di controllo accordata a un’impresa si estingue quando quest’ultima non impiega più personale che dispone delle conoscenze tecniche richieste.[^50]
 
-<sup>4</sup> L’Ispettorato rende pubblica la revoca di un’autorizzazione di controllo.[^50]
+<sup>4</sup> L’Ispettorato rende pubblica la revoca di un’autorizzazione di controllo.[^51]
 
 ###### Art. 29 Registro delle autorizzazioni di controllo
 
@@ -487,7 +487,7 @@ Chi ha partecipato alla concezione, all’esecuzione, alla modifica o alla ripar
 
 ## Sezione 2: Competenze e compiti degli organi di controllo
 
-###### Art. 32[^51] Controlli tecnici
+###### Art. 32[^52] Controlli tecnici
 
 <sup>1</sup> Gli organi di controllo indipendenti e i servizi d’ispezione accreditatieffettuano controlli tecnici di impianti elettrici su mandato dei proprietari e redigono i relativi rapporti di sicurezza.
 
@@ -502,13 +502,13 @@ Le attività secondo il capoverso 1 devono essere effettuate solo da servizi d�
 
 <sup>4</sup> Le competenze di controllo degli impianti elettrici e i periodi di controllo sono stabiliti nell’allegato.
 
-###### Art. 33[^52] Compiti dei gestori di rete
+###### Art. 33[^53] Compiti dei gestori di rete
 
 <sup>1</sup> I gestori di rete si assicurano che siano depositati i rapporti di sicurezza relativi agli impianti elettrici alimentati dalle loro reti di distribuzione a bassa tensione, nella misura in cui questo compito non spetti all’Ispettorato conformemente all’articolo 34 capoverso 3.
 
-<sup>1bis</sup> Notificano all’Ispettorato il completamento degli impianti di produzione di energia collegati alla loro rete di distribuzione a bassa tensione entro 14 giorni dal deposito dei rapporti di sicurezza di cui all’articolo 35 capoverso 3.[^53]
+<sup>1bis</sup> Notificano all’Ispettorato il completamento degli impianti di produzione di energia collegati alla loro rete di distribuzione a bassa tensione entro 14 giorni dal deposito dei rapporti di sicurezza di cui all’articolo 35 capoverso 3.[^54]
 
-<sup>1ter</sup> L’Ispettorato può concedere o ordinare deroghe all’obbligo di notifica.[^54]
+<sup>1ter</sup> L’Ispettorato può concedere o ordinare deroghe all’obbligo di notifica.[^55]
 
 <sup>2</sup> Verificano con controlli a campione la correttezza dei rapporti di sicurezza e, se del caso, ordinano le misure necessarie per eliminare le lacune.
 
@@ -529,13 +529,13 @@ Tengono un registro degli impianti elettrici che alimentano; questo registro ind
 
 ###### Art. 34 Compiti dell’Ispettorato
 
-<sup>1</sup> L’Ispettorato vigila sugli altri organi di controllo e sui titolari di un’autorizzazione generale d’installazione nonché di un’autorizzazione sostitutiva. Assiste gli altri organi di controllo nell’esecuzione della sorveglianza sul controllo degli impianti e può ordinare i provvedimenti necessari al riguardo.[^55]
+<sup>1</sup> L’Ispettorato vigila sugli altri organi di controllo come anche sui titolari di un’autorizzazione generale d’installazione o di un’autorizzazione sostitutiva. Assiste gli altri organi di controllo nell’esecuzione della sorveglianza sul controllo degli impianti e può ordinare i provvedimenti necessari al riguardo.[^56]
 
-<sup>2</sup> Controlla gli impianti elettrici che non sono controllati né da un organo di controllo indipendente né da un servizio d’ispezione accreditato.[^56]
+<sup>2</sup> Controlla gli impianti elettrici che non sono controllati né da un organo di controllo indipendente né da un servizio d’ispezione accreditato.[^57]
 
 <sup>3</sup> Se i controlli tecnici degli impianti elettrici ai sensi dell’articolo 32 capoverso 2 sono stati affidati a servizi d’ispezione accreditati, l’Ispettorato si procura i rapporti di sicurezza e ne esamina saltuariamente la correttezza. L’articolo 33 capoversi 3 e 4 si applica per analogia.
 
-<sup>3bis</sup> Può attribuire al proprietario di un impianto, dietro sua richiesta, l’incarico di tenere e sorvegliare un elenco dei rapporti di sicurezza depositati.[^57]
+<sup>3bis</sup> Può attribuire al proprietario di un impianto, dietro sua richiesta, l’incarico di tenere e sorvegliare un elenco dei rapporti di sicurezza depositati.[^58]
 
 <sup>4</sup> Nei casi controversi, l’Ispettorato decide se un impianto soddisfa le prescrizioni della presente ordinanza.
 
@@ -548,25 +548,25 @@ Tengono un registro degli impianti elettrici che alimentano; questo registro ind
 Il proprietario che riprende dal realizzatore un impianto elettrico con un periodo di controllo di 20 anni conformemente all’allegato deve presentare al gestore della rete che alimenta l’impianto un rapporto di sicurezza secondo l’articolo 37 che dimostri che l’impianto:
 
 - a. è conforme alle prescrizioni della presente ordinanza e alle regole della tecnica;
-- b. è stato controllato secondo l’articolo 24.[^58]
+- b. è stato controllato secondo l’articolo 24.[^59]
 
 <sup>2</sup> Se si tratta di un impianto di produzione di energia ai sensi dell’articolo 2 capoverso 1 lettera c non collegato a una rete di distribuzione a bassa tensione per l’alimentazione di un impianto fisso, il proprietario consegna il rapporto di sicurezza all’Ispettorato al momento della messa in servizio.
 
-<sup>3</sup> Il proprietario che riprende dal realizzatore un impianto di produzione di energia secondo l’articolo 2 capoverso 1 lettera c collegato a una rete di distribuzione a bassa tensione fa eseguire entro due mesi un collaudo dell’impianto di produzione di energia da parte di un organo di controllo indipendente o di un servizio d’ispezione accreditato. Entro questo termine consegna il rapporto di sicurezza al gestore della rete o, per gli impianti di cui all’articolo 32 capoverso 2, all’Ispettorato.[^59]
+<sup>3</sup> Il proprietario che riprende dal realizzatore un impianto di produzione di energia secondo l’articolo 2 capoverso 1 lettera c collegato a una rete di distribuzione a bassa tensione fa eseguire entro due mesi un collaudo dell’impianto di produzione di energia da parte di un organo di controllo indipendente o di un servizio d’ispezione accreditato. Entro questo termine consegna il rapporto di sicurezza al gestore della rete o, per gli impianti di cui all’articolo 32 capoverso 2, all’Ispettorato.[^60]
 
-<sup>4</sup> Il proprietario che riprende dal realizzatore un impianto elettrico con un periodo di controllo inferiore a 20 anni conformemente all’allegato fa eseguire entro sei mesi un collaudo da parte di un organo di controllo indipendente o di un servizio d’ispezione accreditato. Entro questo termine consegna il rapporto di sicurezza al gestore della rete o, per gli impianti di cui all’articolo 32 capoverso 2, all’Ispettorato.[^60]
+<sup>4</sup> Il proprietario che riprende dal realizzatore un impianto elettrico con un periodo di controllo inferiore a 20 anni conformemente all’allegato fa eseguire entro sei mesi un collaudo da parte di un organo di controllo indipendente o di un servizio d’ispezione accreditato. Entro questo termine consegna il rapporto di sicurezza al gestore della rete o, per gli impianti di cui all’articolo 32 capoverso 2, all’Ispettorato.[^61]
 
 ###### Art. 36 Rapporti periodici
 
 <sup>1</sup> I gestori di rete invitano per scritto, almeno sei mesi prima della scadenza di un periodo di controllo, i proprietari degli impianti alimentati dalle loro reti a presentare un rapporto di sicurezza conformemente all’articolo 37 prima della fine del periodo di controllo.
 
-<sup>1bis</sup> I rappresentanti di raggruppamenti ai fini del consumo proprio (art. 18 cpv. 1 lett. a dell’ordinanza del 1° novembre 2017[^61] sull’energia) notificano al gestore di rete i nominativi dei proprietari degli impianti elettrici partecipanti al raggruppamento. I proprietari sostengono opportunamente i rappresentanti e in particolare li informano di qualsiasi cambiamento di proprietà.[^62]
+<sup>1bis</sup> I rappresentanti di raggruppamenti ai fini del consumo proprio (art. 18 cpv. 1 lett. a dell’ordinanza del 1° novembre 2017[^62] sull’energia) notificano al gestore di rete i nominativi dei proprietari degli impianti elettrici partecipanti al raggruppamento. I proprietari sostengono opportunamente i rappresentanti e in particolare li informano di qualsiasi cambiamento di proprietà.[^63]
 
-<sup>2</sup> L’Ispettorato invita per scritto, almeno sei mesi prima della scadenza del periodo di controllo, i proprietari di impianti speciali secondo il numero 1 dell’allegato e i proprietari di impianti di produzione di energia secondo l’articolo 35 capoverso 2 a presentare il rapporto di sicurezza.[^63]
+<sup>2</sup> L’Ispettorato invita per scritto, almeno sei mesi prima della scadenza del periodo di controllo, i proprietari di impianti speciali secondo il numero 1 dell’allegato e i proprietari di impianti di produzione di energia secondo l’articolo 35 capoverso 2 a presentare il rapporto di sicurezza.[^64]
 
 <sup>3</sup> Questo termine può essere prorogato di un anno al massimo dopo la scadenza del periodo di controllo stabilito. Se, dopo due diffide, il rapporto di sicurezza non è stato presentato entro il termine stabilito, il gestore della rete affida all’Ispettorato l’esecuzione dei controlli periodici.
 
-<sup>3bis</sup> L’Ispettorato invita per scritto i titolari di un’autorizzazione per lavori a impianti propri all’impresa secondo l’articolo 13 a fornire l’attestazione del servizio di ispezione accreditato al quale si sono rivolti almeno sei mesi prima della scadenza di ogni terzo periodo di controllo; i titolari di un’autorizzazione limitata secondo gli articoli 14 e 15 sono invitati a fornire questa attestazione prima della scadenza di ogni periodo di controllo.[^64]
+<sup>3bis</sup> L’Ispettorato invita per scritto i titolari di un’autorizzazione per lavori a impianti propri all’impresa secondo l’articolo 13 a fornire l’attestazione del servizio di ispezione accreditato al quale si sono rivolti almeno sei mesi prima della scadenza di ogni terzo periodo di controllo; i titolari di un’autorizzazione limitata secondo gli articoli 14 e 15 sono invitati a fornire questa attestazione prima della scadenza di ogni periodo di controllo.[^65]
 
 <sup>4</sup> La periodicità dei controlli per i diversi impianti è stabilita nell’allegato. In casi eccezionali, l’Ispettorato può autorizzare deroghe a questi controlli periodici.
 
@@ -577,7 +577,7 @@ Il proprietario che riprende dal realizzatore un impianto elettrico con un perio
 Il rapporto di sicurezza deve contenere almeno le indicazioni seguenti:
 
 - a. indirizzo dell’impianto e del proprietario;
-- b.[^65] descrizione dell’impianto incluse le norme applicate e le sue eventuali particolarità;
+- b.[^66] descrizione dell’impianto incluse le norme applicate e le sue eventuali particolarità;
 - c. periodicità del controllo;
 - d. nome e indirizzo dell’installatore;
 - e. risultati del controllo finale interno all’impresa conformemente all’articolo 24;
@@ -588,7 +588,7 @@ Il rapporto di sicurezza deve contenere almeno le indicazioni seguenti:
 Il rapporto di sicurezza deve essere è firmato:
 
 - a. dalle persone che hanno eseguito il controllo; e
-- b. da una delle persone autorizzate ad eseguire il controllo menzionate nell’autorizzazione d’installazione.[^66]
+- b. da una delle persone autorizzate ad eseguire il controllo menzionate nell’autorizzazione d’installazione.[^67]
 
 <sup>3</sup> Il DATEC stabilisce il contenuto tecnico del rapporto di sicurezza. Sente al riguardo l’Ispettorato e le organizzazioni professionali.
 
@@ -614,17 +614,17 @@ Il rapporto di sicurezza deve essere è firmato:
 
 <sup>3</sup> Se i difetti non sono eliminati o i provvedimenti ordinati non sono eseguiti entro il termine fissato, il gestore della rete ne affida l’esecuzione all’Ispettorato.
 
-<sup>3bis</sup> L’Ispettorato fissa un ulteriore termine per l’eliminazione dei difetti. Se tale termine trascorre senza che i difetti siano stati eliminati, l’Ispettorato può ordinare a terzi di eliminare i difetti a spese del proprietario dell’impianto o interrompere o far interrompere l’alimentazione della parte dell’impianto interessato, nella misura in cui essa non serva a garantire il fabbisogno immediato d’emergenza.[^67]
+<sup>3bis</sup> L’Ispettorato fissa un ulteriore termine per l’eliminazione dei difetti. Se tale termine trascorre senza che i difetti siano stati eliminati, l’Ispettorato può ordinare a terzi di eliminare i difetti a spese del proprietario dell’impianto o interrompere o far interrompere l’alimentazione della parte dell’impianto interessato, nella misura in cui essa non serva a garantire il fabbisogno immediato d’emergenza.[^68]
 
-<sup>4</sup> Può informare altri organi interessati, in particolare le autorità cantonali competenti in materia di protezione contro gli incendi o la competente assicurazione immobiliare, sui difetti degli impianti elettrici e sul rifiuto del proprietario dell’impianto di eliminarli.[^68]
+<sup>4</sup> Può informare altri organi interessati, in particolare le autorità cantonali competenti in materia di protezione contro gli incendi o la competente assicurazione immobiliare, sui difetti degli impianti elettrici e sul rifiuto del proprietario dell’impianto di eliminarli.[^69]
 
-# Capitolo 5: Tasse, disposizioni penali[^69]
+# Capitolo 5: Tasse, disposizioni penali[^70]
 
 ###### Art. 41 Tasse
 
-Per l’attività di controllo e per le decisioni secondo la presente ordinanza, l’Ispettorato preleva tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre 1992[^70] sull’Ispettorato federale degli impianti a corrente forte.
+Per l’attività di controllo e per le decisioni secondo la presente ordinanza, l’Ispettorato preleva tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre 1992[^71] sull’Ispettorato federale degli impianti a corrente forte.
 
-###### Art. 42[^71] Disposizioni penali
+###### Art. 42[^72] Disposizioni penali
 
 È punito secondo l’articolo 55 capoverso 3 LIE chiunque:
 
@@ -644,11 +644,11 @@ Per l’attività di controllo e per le decisioni secondo la presente ordinanza,
 
 ###### Art. 43 Diritto previgente: abrogazione
 
-L’ordinanza del 6 settembre 1989[^72] concernente gli impianti elettrici a bassa tensione è abrogata.
+L’ordinanza del 6 settembre 1989[^73] concernente gli impianti elettrici a bassa tensione è abrogata.
 
 ###### Art. 44 Disposizioni transitorie
 
-<sup>1</sup> e <sup>2</sup> …[^73]
+<sup>1</sup> e <sup>2</sup> …[^74]
 
 <sup>3</sup> Gli attestati di competenza rilasciati secondo il diritto anteriore rimangono validi.
 
@@ -667,9 +667,9 @@ I periodi di controllo fissati in base al diritto anteriore sono mantenuti. Se i
 
 <sup>8</sup> I gestori di rete che non rispondono ai requisiti di cui all’articolo 26 capoverso 3 possono assumere i compiti di un organo di controllo indipendente o di un servizio d’ispezione accreditato per sei mesi al massimo dall’entrata in vigore della presente ordinanza.
 
-###### Art. 44a[^74] Disposizioni transitorie della modifica del 23 agosto 2017
+###### Art. 44a[^75] Disposizioni transitorie della modifica del 23 agosto 2017
 
-<sup>1</sup> I riconoscimenti della qualità di persona del mestiere o dell’autorizzazione di controllo rilasciati prima dell’entrata in vigore della modifica del 23 agosto 2017 o rilasciati in base ai regolamenti dell’ EIT.swiss[^75] sullo svolgimento degli esami professionali del 28 maggio 2003 o degli esami professionali superiori nella professione di installatore elettricista e telematica e del 14 dicembre 2009 rimangono validi.
+<sup>1</sup> I riconoscimenti della qualità di persona del mestiere o dell’autorizzazione di controllo rilasciati prima dell’entrata in vigore della modifica del 23 agosto 2017 o rilasciati in base ai regolamenti dell’ EIT.swiss[^76] sullo svolgimento degli esami professionali del 28 maggio 2003 o degli esami professionali superiori nella professione di installatore elettricista e telematica e del 14 dicembre 2009 rimangono validi.
 
 <sup>2</sup> Le imprese che hanno ricevuto un’autorizzazione d’installazione prima dell’entrata in vigore della modifica del 23 agosto 2017 devono adeguare l’organizzazione dell’impresa alle esigenze di cui all’articolo 9 entro tre anni dall’entrata in vigore di tale modifica.
 
@@ -752,7 +752,7 @@ Allegato
 [^1]: RS 734.0
 [^2]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1375).
 [^3]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^4]: Nuova espr. giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981). Di detta mod. é tenuto conto in tutto il presente testo.
+[^4]: Nuova espressione giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981). Di detta mod. é tenuto conto in tutto il presente testo.
 [^5]: RS 742.141.1
 [^6]: RS 743.011
 [^7]: Nuovo testo giusta il n. II 3 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
@@ -762,7 +762,7 @@ Allegato
 [^11]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^12]: International Elettronical Commission (Commissione elettrotecnica internazionale).
 [^13]: Comité Européen de Normalisation ELECtrotechnique (Comitato europeo di normalizzazione elettrotecnica).
-[^14]: Il testo di tali norme può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^14]: Il testo di tali norme può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
 [^15]: RS 734.5
 [^16]: Nuova espr. giusta l’art. 30 cpv. 2 lett. d dell’O del 25 nov. 2015 sulla compatibilità elettromagnetica, in vigore dal 20 apr. 2016 (RU 2016 119).
 [^17]: Nuovo testo giusta il n. II 5 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
@@ -797,30 +797,31 @@ Allegato
 [^46]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
 [^47]: RS 946.512
 [^48]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^49]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^49]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 766).
 [^50]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^51]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^52]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^53]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^53]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^54]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^55]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^56]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^57]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^58]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^59]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^60]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
-[^61]: RS 730.01
-[^62]: Introdotto dal n. II dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
-[^63]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^64]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^65]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^55]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^56]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 766).
+[^57]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^58]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^59]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^60]: Nuovo testo giusta il n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^61]: Introdotto dal n. I dell’O del 4 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 372).
+[^62]: RS 730.01
+[^63]: Introdotto dal n. II dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^64]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^65]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^66]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^67]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^68]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^67]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^68]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
 [^69]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^70]: RS 734.24
-[^71]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^72]: [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 n. II 20, 2000 762 n. I 4]
-[^73]: Abrogati dal n. IV 24 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^74]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
-[^75]: La designazione dell’unione è stata adattata in applicazione dell’art. 12 cpv. 2 della Legge del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 22 giu. 2019. Di detta modifica è tenuto conto in tutto il presente testo.
+[^70]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^71]: RS 734.24
+[^72]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^73]: [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 n. II 20, 2000 762 n. I 4]
+[^74]: Abrogati dal n. IV 24 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^75]: Introdotto dal n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 4981).
+[^76]: La designazione dell’unione è stata adattata in applicazione dell’art. 12 cpv. 2 della Legge del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 22 giu. 2019. Di detta modifica è tenuto conto in tutto il presente testo.
