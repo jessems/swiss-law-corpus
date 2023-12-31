@@ -1,40 +1,40 @@
 ---
 jurisdiction: "TG"
 number: "412.211"
-title: "Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens"
+title: "Verordnung über die Organisation des Berufsbildungswesens"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214111/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "pdf"
 ---
 
 412.211
 
-Verordnung des Regierungsrates über die Organisation des
-Berufsbildungswesens (BbO)
-vom 25. November 2014 (Stand 1. Januar 2022)
+Verordnung über die Organisation des
+Berufsbildungswesens * (BbO)
+vom 25. November 2014 (Stand 1. Januar 2024)
 
 1. Kantonale Organisation
 § 1
 Departement
 1 Das Departement für Erziehung und Kultur (Departement) nimmt folgende Aufgaben wahr:
 1.
-Aufsicht über das Berufsbildungswesen;
+Aufsicht über das Berufsbildungswesen
 2.
-Bildungssteuerung in Ergänzung zur Arbeit des Bundes;
+Bildungssteuerung in Ergänzung zur Arbeit des Bundes
 3.
-Regelung kantonaler Bildungsangebote;
+Regelung kantonaler Bildungsangebote
 4.
-Entscheid über die Beteiligung des Kantons an Projekten der Berufsbildungsforschung und -planung;
+Entscheid über die Beteiligung des Kantons an Projekten der Berufsbildungsforschung und -planung
 5.
-Entscheide über die Mitgliedschaft bei Institutionen der Weiterbildung;
+Entscheide über die Mitgliedschaft bei Institutionen der Weiterbildung
 6.
-Anerkennung privater Bildungsanbieter;
+Anerkennung privater Bildungsanbieter
 7.
-Unterstützung der Weiterbildung;
+Unterstützung der Weiterbildung
 8.
-Einsetzung von Prüfungs- und Promotionskommissionen.
+Einsetzung von Prüfungs- und Promotionskommissionen
 § 2
 Berufsbildungskommission
 1 Die Berufsbildungskommission setzt sich aus Vertretern und Vertreterinnen von
@@ -46,25 +46,24 @@ stellen.
 3 Sie fördert die duale Berufsbildung durch deren Pflege, ständige Weiterentwicklung und Ausrichtung auf die Bedürfnisse des Wirtschaftsraumes Thurgau.
 4 Sie nimmt insbesondere folgende Aufgaben wahr:
 1.
-Erfahrungsaustausch zwischen Ausbildungs- und Schulbetrieben;
+Erfahrungsaustausch zwischen Ausbildungs- und Schulbetrieben
 2.
 Beobachtung von Bedürfnissen und Entwicklungen bezüglich Berufsberatung
-und dualer Berufsbildung;
+und dualer Berufsbildung
 3.
-Beratung des Departementes betreffend Verbesserungs- und Innovationspotential sowie erkannten Herausforderungen.
+Beratung des Departementes betreffend Verbesserungs- und Innovationspotential sowie erkannten Herausforderungen
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 412.211
-§ 3
 
 BbO
 
+§ 3
 Amt für Berufsbildung und Berufsberatung
-
-Das Amt für Berufsbildung und Berufsberatung (Amt) organisiert und koordiniert
+1 Das Amt für Berufsbildung und Berufsberatung (Amt) organisiert und koordiniert
 das Berufsbildungswesen. Ihm obliegen die Gesamtführung der Bildungszentren und
 die Gesamtplanung.
 2 Das Amt ist die Ansprechstelle des Bundes in Fragen der Berufsbildung und der
@@ -74,44 +73,42 @@ Berufsberatung. Es ist verantwortlich für die Umsetzung der eidgenössischen Vo
 Berufs-, Studien- und Laufbahnberatung:
 1.1
 Beratung Jugendlicher und Erwachsener in Fragen der Berufs- und
-Studienwahl;
+Studienwahl
 1.2
-Dokumentation über die Berufs- und Studienwelt in Informationszentren;
+Dokumentation über die Berufs- und Studienwelt in Informationszentren
 2.
 Lehraufsicht:
 2.1
-Überwachung der Ausbildungsverhältnisse, insbesondere der Einhaltung der Jugendschutzvorschriften;
+Überwachung der Ausbildungsverhältnisse, insbesondere der Einhaltung der Jugendschutzvorschriften
 2.2
-Beratung und Unterstützung der an der beruflichen Bildung Beteiligten;
+Beratung und Unterstützung der an der beruflichen Bildung Beteiligten
 2.3
 Sicherstellung der Qualifikationsverfahren in Zusammenarbeit mit den
-Prüfungskommissionen und den Berufsverbänden;
+Prüfungskommissionen und den Berufsverbänden
 2.4
 Überwachung der Qualitätssicherungsmassnahmen in den Betrieben
-und überbetrieblichen Kursen;
+und überbetrieblichen Kursen
 3.
 Gesamtführung der Bildungszentren:
 3.1
-finanzielle, personelle und administrative Gesamtführung der Bildungszentren;
+finanzielle, personelle und administrative Gesamtführung der Bildungszentren
 3.2
-Leitung der Rektorenkonferenz;
+Leitung der Rektorenkonferenz
 3.3
-Koordination der Planungen und strategischen Arbeiten im Berufsbildungsbereich;
+Koordination der Planungen und strategischen Arbeiten im Berufsbildungsbereich
 3.4
-Koordination der Qualitätsentwicklung und -sicherung in den Bildungszentren;
+Koordination der Qualitätsentwicklung und -sicherung in den Bildungszentren
 3.5
 Zusammenarbeit mit dem Amt für Mittel- und Hochschulen und dem
 Bildungs- und Beratungszentrum Arenenberg in Bildungsgängen, die
-dem Berufsbildungsgesetz unterstellt sind;
+dem Berufsbildungsgesetz unterstellt sind
 3.6
-Zusammenarbeit mit ausserkantonalen und privaten Anbietern.
+Zusammenarbeit mit ausserkantonalen und privaten Anbietern
 4 Für kantonale Angebote der Berufsbildung und Berufsberatung kann das Amt mit
 Angebotsträgern Vereinbarungen abschliessen. *
-1
-
 § 4
 Amt für Mittel- und Hochschulen
-1 Das Amt für Mittel- und Hochschulen ist für die schulisch organisierte Grundbil dung an der Handels- und Informatikmittelschule Frauenfeld zuständig.
+1 Das Amt für Mittel- und Hochschulen ist für die schulisch organisierte Grundbildung an der Handels- und Informatikmittelschule Frauenfeld zuständig.
 
 2
 
@@ -125,28 +122,30 @@ Aufgaben
 1 Die Bildungszentren führen Bildungsangebote gemäss Art. 15 und Art. 16 Abs. 2
 lit. b des Bundesgesetzes über die Berufsbildung 1) und stellen Angebote für die
 berufliche Weiterbildung bereit.
-2 Das Bildungszentrum für Wirtschaft Weinfelden und das Bildungszentrum für Gesundheit und Soziales Weinfelden führen höhere Fachschulen.
+2 Das Bildungszentrum für Wirtschaft Weinfelden, das Bildungszentrum für Gesundheit und Soziales Weinfelden und das Bildungszentrum für Technik Frauenfeld
+führen höhere Fachschulen. *
 3 Das Gewerbliche Bildungszentrum Weinfelden und das Bildungszentrum für Technik Frauenfeld führen Brückenangebote. *
 4 Das Bildungszentrum für Bau und Mode Kreuzlingen führt das niederschwellige
-Ausbildungsangebot. *
-5 Das Gewerbliche Bildungszentrum Weinfelden führt den kantonalen Integrationskurs 1b und das Bildungszentrum für Technik Frauenfeld sowie das Bildungszentrum Arbon führen die kantonalen Integrationskurse 2. *
+Ausbildungsangebot und die niederschwellige Integrationsausbildung. *
+5 Das Gewerbliche Bildungszentrum Weinfelden, das Bildungszentrum für Technik
+Frauenfeld, das Bildungszentrum Arbon und das Bildungszentrum für Bau und Mode Kreuzlingen können die kantonalen Integrationskurse 1b und 2 führen. *
 § 6
 Berufsfachschulkommissionen *
 1 Die Berufsfachschulkommissionen beraten und beaufsichtigen die Bildungszentren. *
 2 Sie erfüllen namentlich folgende Aufgaben:
 1. * Kontrolle über die Umsetzung der eidgenössischen und kantonalen Erlasse,
-insbesondere durch Unterrichtsbesuche und Überprüfung der Bildungsangebote;
+insbesondere durch Unterrichtsbesuche und Überprüfung der Bildungsangebote
 2. * Überprüfung der Umsetzung von Qualitätsvorgaben und Beratung über die
-Qualitätsentwicklung und -sicherung;
-3. * Überprüfung des Schulklimas durch Teilnahme an Schulanlässen, insbesondere Konventen oder Fachausschüssen;
+Qualitätsentwicklung und -sicherung
+3. * Überprüfung des Schulklimas durch Teilnahme an Schulanlässen, insbesondere Konventen oder Fachausschüssen
 4. * …
 5. * Beratung und Unterstützung des Rektors oder der Rektorin und des Chefs
 oder der Chefin des Amtes in schulorganisatorischen, strategischen und fachbezogenen Belangen, wie:
-5.1 * Erarbeitung strategischer Ziele im Zusammenhang mit den Bildungsangeboten;
+5.1 * Erarbeitung strategischer Ziele im Zusammenhang mit den Bildungsangeboten
 5.2 * Anstellung oder Entlassung von Hauptlehrpersonen sowie Rektoren
-und Rektorinnen, Prorektoren und Prorektorinnen;
-5.3 * Standortbestimmung der Lehrpersonen (lohnwirksame Qualifikation);
-5.4 * Vermittlung bei Konflikten.
+und Rektorinnen, Prorektoren und Prorektorinnen
+5.3 * Standortbestimmung der Lehrpersonen (lohnwirksame Qualifikation)
+5.4 * Vermittlung bei Konflikten
 6.–10. * …
 1)
 
@@ -171,27 +170,28 @@ Schulleitung
 50 % einer vollen Beschäftigung betragen.
 § 8
 Rektor oder Rektorin
-1 Der Rektor oder die Rektorin leitet unter Beizug der übrigen Mitglieder der Schulleitung das Bildungszentrum und vertritt es gegenüber Ausbildungsbetrieben, Organisationen der Arbeitswelt, Behörden, Eltern und Öffentlichkeit.
+1 Der Rektor oder die Rektorin leitet unter Beizug der übrigen Mitglieder der Schulleitung das Bildungszentrum und vertritt es gegenüber Ausbildungsbetrieben,
+Organisationen der Arbeitswelt, Behörden, Eltern und Öffentlichkeit.
 2 Die Leitungsfunktion umfasst namentlich folgende Aufgaben:
-1. * Erlass eines Führungskonzeptes unter Anhörung der Berufsfachschulkommission, das vom Departement zu genehmigen ist;
+1. * Erlass eines Führungskonzeptes unter Anhörung der Berufsfachschulkommission, das vom Departement zu genehmigen ist
 2.
-Anstellung und Entlassung von Lehr- und Verwaltungspersonal;
+Anstellung und Entlassung von Lehr- und Verwaltungspersonal
 3.
-Fachlich-pädagogische Führung des Lehrbereichs;
+Fachlich-pädagogische Führung des Lehrbereichs
 4.
-Qualitätsentwicklung und -sicherung;
+Qualitätsentwicklung und -sicherung
 5.
-Organisation des Unterrichts;
+Organisation des Unterrichts
 6.
-Regelung des Absenzenwesens;
+Regelung des Absenzenwesens
 7.
-Leitung der Lehrerkonvente mit Stimmrecht;
+Leitung der Lehrerkonvente mit Stimmrecht
 8.
-Leitung der Administration;
+Leitung der Administration
 9.
-Aufsicht über die Führung der Mensa und weiterer Nebenbetriebe;
+Aufsicht über die Führung der Mensa und weiterer Nebenbetriebe
 10. Förderung des Informationsflusses und des Netzwerkes insbesondere zu den
-Ausbildungsbetrieben und den Organisationen der Arbeitswelt.
+Ausbildungsbetrieben und den Organisationen der Arbeitswelt
 3 In Schulen ohne Prorektoren und Prorektorinnen kann der Rektor oder die Rektorin
 die Leitungsfunktion unter Zuzug von Lehrpersonen mit Führungsfunktionen wahrnehmen.
 § 9
@@ -200,9 +200,9 @@ Lehrerkonvent
 die Organisation und die Teilnahme.
 2 Dem Konvent obliegen folgende Aufgaben:
 1.
-Austausch über Schulfragen von grundsätzlicher Bedeutung;
+Austausch über Schulfragen von grundsätzlicher Bedeutung
 2.
-Wahl der Lehrervertretung in Kommissionen und Konferenzen;
+Wahl der Lehrervertretung in Kommissionen und Konferenzen
 
 4
 
@@ -213,8 +213,8 @@ BbO
 3. *
 
 Vernehmlassung zu Fragen von grundsätzlicher Bedeutung zu Handen der
-Berufsfachschulkommission, soweit sie die gesamte Schule betreffen;
-Vorschläge für Schulanlässe.
+Berufsfachschulkommission, soweit sie die gesamte Schule betreffen
+Vorschläge für Schulanlässe
 
 4.
 
@@ -247,28 +247,25 @@ Aufgabe des Amtes
 5
 
 412.211
-§ 14
 
 BbO
 
+§ 14
 Grundangebot
-
-Die Berufs-, Studien- und Laufbahnberatung umfasst:
+1 Die Berufs-, Studien- und Laufbahnberatung umfasst:
 1.
 Beratung und Unterstützung von Einzelpersonen (Jugendliche und Erwachsene) und Institutionen in Fragen der Bildung, der Berufs- und Studienwahl, der Weiterbildung und der Laufbahnplanung sowie der Validierung von
-Lernleistungen;
+Lernleistungen
 2.
 Informationen über das Bildungssystem und alle Bildungsbereiche sowie die
-Bereitstellung von Informationsmitteln und Medien;
+Bereitstellung von Informationsmitteln und Medien
 3.
-Dienstleistungen im Rahmen des Case Management Berufsbildung;
+Dienstleistungen im Rahmen des Case Management Berufsbildung
 4.
-Führen des kantonalen Lehrstellennachweises.
-1
-
+Führen des kantonalen Lehrstellennachweises
 § 15
 Freiwilligkeit
-1 Der Besuch der Berufs-, Studien- und Laufbahnberatung ist freiwillig. Die Beratung ist dem Wohl der nachsuchenden Person verpflichtet und vertraulich. Sie för dert die Eigenverantwortung.
+1 Der Besuch der Berufs-, Studien- und Laufbahnberatung ist freiwillig. Die Beratung ist dem Wohl der nachsuchenden Person verpflichtet und vertraulich. Sie fördert die Eigenverantwortung.
 § 16
 Kosten
 1 Dienstleistungen, welche über das Grundangebot hinausgehen, wie Laufbahnberatung, Realisierung des Beratungsergebnisses, Potentialabklärungen, Kurse und Seminare für Erwachsene sind kostenpflichtig. *
@@ -283,9 +280,13 @@ BbO
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 3 Abs. 4
+§ 5 Abs. 2
 § 5 Abs. 3
 § 5 Abs. 4
+§ 5 Abs. 4
+§ 5 Abs. 5
 § 5 Abs. 5
 §6
 § 6 Abs. 1
@@ -316,10 +317,14 @@ Erlass
 
 Beschluss
 25.11.2014
+05.12.2023
 21.12.2021
+05.12.2023
 08.08.2016
 05.12.2017
+05.12.2023
 05.12.2017
+05.12.2023
 05.12.2017
 05.12.2017
 05.12.2017
@@ -331,10 +336,14 @@ Beschluss
 
 Inkrafttreten
 01.01.2015
+01.01.2024
 01.01.2022
+01.01.2024
 01.08.2016
 01.01.2018
+01.01.2024
 01.01.2018
+01.01.2024
 01.01.2018
 01.01.2018
 01.01.2018
@@ -346,10 +355,14 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
-eingefügt
+geändert
 Titel geändert
 geändert
 geändert
@@ -361,10 +374,14 @@ eingefügt
 
 Amtsblatt
 48/2014
+49/2023
 51/2021
+49/2023
 32/2016
 49/2017
+49/2023
 49/2017
+49/2023
 49/2017
 49/2017
 49/2017
