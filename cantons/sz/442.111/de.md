@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.111"
 title: "Strassenverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/230401/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf-layout"
 ---
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3 Konkretisierung der Kriterien
 
-<sup>1</sup> Strassen im Sinne von § 6 des Strassengesetzes können als Verbindungs stras sen bezeichnet werden, wenn sie
+<sup>1</sup> Strassen im Sinne von § 6 des Strassengesetzes können als Verbindungsstrassen bezeichnet werden, wenn sie
 
 - a) Ortschaften mit einander verbinden,
 - b) eine Fahrbahnbreite von mindestens 5.0 Metern auf mindestens 50 Prozent der Länge ausweisen und
@@ -279,16 +279,13 @@ Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über den V
 
 Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung[^19] wird wie folgt geändert:
 
-| Nr. | Anlagetyp | Massgebliches Verfahren | Zuständige Behörde |
-|---|---|---|---|
-
-# 1 Verkehr:
-
-| 11 Strassenverkehr |  |
-|---|---|
-| 11.2 Hauptstrassen (§ 5 StraG): | Projektgenehmigungs- Regierungsrat verfahren (§ 18 StraG) (§§ 14, 15 ff. StraG) |
-| 11.3 Verbindungsstras- | Projektgenehmigungs- Gemeinde-/Bezirksrat |
-| sen (§ 6 StraG) | verfahren (§ 21 StraG) (§§ 14, 15 ff. StraG) |
+| Nr. Anlagetyp | Massgebliches Verfahren | Zuständige Behörde |
+|---|---|---|
+| 1 Verkehr: |  |  |
+| 11 Strassenverkehr |  |  |
+| 11.2 Hauptstrassen (§ 5 StraG): | Projektgenehmigungsverfahren (§§ 14, 15 ff. StraG) | Regierungsrat (§ 18 StraG) |
+| 11.3 Verbindungsstras- | Projektgenehmigungs- | Gemeinde-/Bezirksrat |
+| sen (§ 6 StraG) | verfahren (§§ 14, 15 ff. StraG) | (§ 21 StraG) |
 
 ###### § 31 Inkrafttreten
 
@@ -300,69 +297,105 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 
 |  | Anfangspunkt: | Endpunkt: | Länge in m[^1]: |
 |---|---|---|---|
-| Bezirk Schwyz[^21] Hauptplatz Schwyz (Verbindungsstück der | Schmiedgasse | Herrengasse | 36 |
-| Hauptstrasse Nr. 8) Steinerstrasse | Hauptstrasse Nr. 8 (Eglismatt, Schwyz) | Hauptstrasse Nr. 371 (Schutt, Goldau) | 8770 |
+| Bezirk Schwyz[^21] Hauptplatz Schwyz (Verbindungsstück der Hauptstrasse Nr. 8) | Schmiedgasse | Herrengasse | 36 |
+| Steinerstrasse | Kreisel Feld, Seewen | Hauptstrasse Nr. 371 (Schutt, Goldau) | 7420 |
 | Pragelstrasse | Hauptstrasse Nr. 387 (Hinterthal) | Einmündung Bisisthalerstrasse (Stützli) | 224 |
-| Morschacherstrasse | Axenstrasse (Wolfssprung) | Katastergrenze Gemeindestrasse Morschach | 1715 10745 |
-| Bezirk March Giessenstrasse | Hauptstrasse Nr. 3 (Reichenburg) | Kantonsgrenze SZ/SG | 1689 |
+| Morschacherstrasse | Axenstrasse (Wolfssprung) | Katastergrenze Gemeindestrasse Morschach | 1715 9395 |
+
+| Bezirk March[^22] Speerstrasse | Autobahnzubringer Reichenburg | Knoten Speer-/Benknerstrasse | 905 |
+|---|---|---|---|
+| Benknerstrasse | Knoten Speer-/Benknerstrasse | Kantonsgrenze SZ/SG | 605 |
 | Mühlenenstrasse | Hauptstrasse Nr. 3 (Schübelbach) | Hauptstrasse Nr. 390 (Tuggen) | 3089 |
 | Bahnhofstrasse | Hauptstrasse Nr. 3 (Siebnen) | Hauptstrasse Nr. 390 (Wangen) | 1884 |
-| Wägitalstrasse | Abzweigung Satteleggstrasse (Vorderthal) | Post Innerthal | 4774 11436 |
-| Bezirk Einsiedeln[^22] Bennauer-/Burgern-/ | SOB-Übergang | Hauptstrasse Nr. 386.1 | 3396 |
+| Wägitalstrasse | Abzweigung Satteleggstrasse (Vorderthal) | Post Innerthal | 4774 11 257 |
+
+| Bezirk Einsiedeln[^23] Bennauer-/Burgern-/ | SOB-Übergang | Hauptstrasse Nr. 386.1 | 3396 |
+|---|---|---|---|
 | Schnabelsbergstrasse | Biberbrugg | (Einsiedeln) |  |
 | Langrüti-/Trachslauer-/ | Dorfplatz Einsiedeln | Gemeindegrenze Alpthal | 4765 |
-| Alpthalerstrasse |  |  |  |
-| Bahnhofplatz/ | Hauptstrasse Nr. 386.1 | Grosser Herrgott | 666 |
-| Eisenbahnstrasse | (Bahnhof Einsiedeln) |  |  |
+| Alpthalerstrasse Bahnhofplatz/Eisenbahn- | Hauptstrasse Nr. 386.1 | Grosser Herrgott | 666 |
+| strasse | (Bahnhof Einsiedeln) |  |  |
 | Birchlistrasse | Grosser Herrgott | Verkehrsknoten Birchli | 996 |
 | Etzelstrasse | Grosser Herrgott | Hühnermattdamm (exklusiv) | 1485 |
 | Alte Etzelstrasse | Hauptstrasse Nr. 386 (Horgenberg) | Etzelstrasse | 405 |
-| Staumauer-/ | Staumauer (exklusiv) | Hauptstrasse Nr. 386 | 2774 |
-| Rabenneststrasse |  | (Horgenberg) |  |
-| Staumauer-/Sulzelstrasse Staumauer (exklusiv) |  | Viaduktstrasse (Willerzell) | 3369 |
+| Staumauer-/Rabennest- | Staumauer (exklusiv) | Hauptstrasse Nr. 386 (Hor- | 2774 |
+| strasse |  | genberg) |  |
+| Staumauer-/Sulzelstrasse | Staumauer (exklusiv) | Viaduktstrasse (Willerzell) | 3369 |
 | Seestrasse | Kirche Willerzell | Hauptstrasse Nr. 386 (Steinbachviadukt) | 3332 |
 | Eggerstrasse | Verkehrsknoten Langrüti | Kirche Egg | 1574 |
 | Studenstrasse | Hauptstrasse Nr. 386 (Höhbort) | Gemeindegrenze Unteriberg | 2094 24856 |
-| Bezirk Küssnacht Bahnhof-/Haltikerstrasse | Hauptstrasse Nr. 2 | Kantonsgrenze SZ/LU | 3044 |
-| Verbindung Vollanschluss | Verkehrskreisel | Einmündung Gsteigstrasse | 83 |
-| Baer | Bahnhofstrasse |  |  |
-| Eichlistrasse | Hauptstrasse Nr. 2 (Post) | Dorfplatz Immensee | 545 3672 |
-| Gemeinde Schwyz Bienenheimstrasse | Hauptstrasse Nr. 2 (Seewen) | Steinerstrasse | 548 |
-| Gemeinde Muotathal[^23] Bisisthalerstrasse | Stützli | Gasthaus Schönenboden | 6118 |
+
+| Bezirk Küssnacht Bahnhof-/Haltikerstrasse | Hauptstrasse Nr. 2 Kantonsgrenze SZ/LU | 3044 |
+|---|---|---|
+| Verbindung Vollanschluss | Verkehrskreisel Bahnhof- Einmündung Gsteigstrasse | 83 |
+| Baer | strasse |  |
+| Eichlistrasse | Hauptstrasse Nr. 2 (Post) Dorfplatz Immensee | 545 3672 |
+
+Gemeinde Schwyz[^24]
+
+| Gemeinde Muotathal[^25] Bisisthalerstrasse | Stützli | Gasthaus Schönenboden | 6118 |
+|---|---|---|---|
+
 | Gemeinde Steinen Rossbergstrasse | Dorfplatz | Gemeindegrenze Sattel | 2873 |
+|---|---|---|---|
+
 | Gemeinde Sattel Steinerstrasse | Hauptstrasse Nr. 371 (Ecce Homo) | Gemeindegrenze Steinen | 202 |
-| Gemeinde Unteriberg[^24] Studenstrasse | Bezirksgrenze Einsiedeln | Sihlbrücke Studen (inklusive) | 85 |
+|---|---|---|---|
+
+| Gemeinde Unteriberg[^26] Studenstrasse | Bezirksgrenze Einsiedeln | Sihlbrücke Studen (inklusive) | 85 |
+|---|---|---|---|
 | Waagtalstrasse | Hauptstrasse Nr. 386 | Weglosen | 4449 4534 |
 | Gemeinde Morschach Morschacherstrasse | Katastergrenze Bezirksstrasse | Post Morschach | 331 |
+
 | Gemeinde Alpthal Alpthalerstrasse | Bezirksgrenze Einsiedeln | Brunni | 5725 |
+|---|---|---|---|
+
 | Gemeinde Illgau Illgauerstrasse | Hauptstrasse Nr. 387 | Schulhaus Illgau | 3426 |
+|---|---|---|---|
+
 | Gemeinde Riemenstalden Riemenstaldenstrasse | Kantonsgrenze UR/SZ | Kirche Riemenstalden | 5147 |
+|---|---|---|---|
+
 | Gemeinde Wangen Seestrasse | Hauptstrasse Nr. 390 (Knoten Wangen) | Kollegium Nuolen | 2160 |
+|---|---|---|---|
+
+| Gemeinde Reichenburg[^27] Allmeindli- und Benk- | Hauptstrasse Nr. 3 | Knoten Speer-/Benknerstrasse | 1084 |
+|---|---|---|---|
+| nerstrasse | (Reichenburg) |  |  |
+
 | Gemeinde Wollerau Bächerstrasse | Hauptstrasse Nr. 389 | Hauptstrasse Nr. 3 (Bäch) | 1430 |
+|---|---|---|---|
 | Roosstrasse | Hauptstrasse Nr. 389 (Dorfplatz) | A3-Zubringer | 421 |
-| Samstagernstrasse | Hauptstrasse Nr. 389 (Fürti) | Kantonsgrenze SZ/ZH | 1756 |
+| Samstagernstrasse | Hauptstrasse Nr. 389 | Kantonsgrenze SZ/ZH | 1756 |
+|  | (Fürti) |  |  |
 | Verenastrasse | A3-Zubringer | Roosstrasse | 222 |
 | Wilenstrasse | Hauptstrasse Nr. 389 (Weingarten) | Gemeindegrenze Freienbach | 152 3981 |
+
 | Gemeinde Freienbach Wilenstrasse | Hauptstrasse Nr. 3 (Freienbach) | Gemeindegrenze Wollerau | 2823 |
+|---|---|---|---|
+
 | Gemeinde Feusisberg Brandstrasse | Hauptstrasse Nr. 8 (Verkehrskreisel Chrüzstrasse) | Kirche Feusisberg | 1735 |
+|---|---|---|---|
 
-Oberallmeindkorporation Schwyz[^25]
+Oberallmeindkorporation Schwyz[^28]
 
-Genossame Muotathal[^26]
+Genossame Muotathal[^29]
 
-Elektrizitätswerk des Bezirkes Schwyz[^27]
+Elektrizitätswerk des Bezirkes Schwyz[^30]
 
-Etzelwerk AG, Altendorf[^28]
+Etzelwerk AG, Altendorf[^31]
 
 | Strassenkonsortium Studen-Ochsenboden Studenstrasse | Sihlbrücke (exklusiv) | Dorfeingang Studen | 253 |
 |---|---|---|---|
-| Schweizerische Südostbahn, Wädenswil SOB-Übergang Radschuh in Steinen (Rossbergstrasse) |  |  | 30 |
-| SOB-Übergang Schutt in |  |  | 15 |
-| Goldau (Steinerstrasse) SOB-Übergang Waldschloss in Biberbrugg (Bennauerstrasse) |  |  | 11 |
-| SOB-Übergang in Wilen (Wilenstrasse) |  |  | 25 81 |
-| Total Länge |  |  | 90 646 |
 
-[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 22-19e), vom 16. Dezember 2008 (GS 22-53), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 22. März 2022 (PolV, GS 26-72b).
+| Schweizerische Südostbahn, Wädenswil SOB-Übergang Radschuh in Steinen (Rossbergstrasse) | 30 |
+|---|---|
+| SOB-Übergang Schutt in | 15 |
+| Goldau (Steinerstrasse) SOB-Übergang Waldschloss in Biberbrugg (Bennauerstrasse) | 11 |
+| SOB-Übergang in Wilen (Wilenstrasse) | 25 81 |
+| Total Länge[^32] | 89 653 |
+
+[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90), vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 22-19e), vom 16. Dezember 2008 (GS 22-53), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 22. März 2022 (PolV, GS 26-72b), vom 23. Mai 2023 (GS 27-7) und vom 29. August 2023 (GS 27-15).
 [^2]: SRSZ 442.110.
 [^3]: SRSZ 400.100.
 [^4]: Fassung vom 7. Januar 2002.
@@ -381,12 +414,16 @@ Etzelwerk AG, Altendorf[^28]
 [^17]: Neu eingefügt am 11. Dezember 2007.
 [^18]: GS 15-110.
 [^19]: SRSZ 711.114.
-[^20]: Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 22. März 2022 am 1. April 2022 (Abl 2022 851) in Kraft getreten.
-[^21]: Fassung vom 16. Dezember 2008.
-[^22]: Fassung vom 16. Dezember 2008.
-[^23]: Fassung vom 29. November 2005.
-[^24]: Fassung vom 24. Oktober 2006.
-[^25]: Aufgehoben am 29. November 2005.
-[^26]: Aufgehoben am 29. November 2005.
-[^27]: Aufgehoben am 29. November 2005.
-[^28]: Aufgehoben am 24. Oktober 2006.
+[^20]: Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 22. März 2022 am 1. April 2022 (Abl 2022 851), vom 23. Mai 2023 am 1. Januar 2024 (Abl 2023 1187) und vom 29. August 2023 am 1. Januar 2024 (Abl 2023 1986) in Kraft getreten.
+[^21]: Fassung vom 29. August 2023.
+[^22]: Fassung vom 23. Mai 2023.
+[^23]: Fassung vom 16. Dezember 2008.
+[^24]: Aufgehoben am 29. August 2023.
+[^25]: Fassung vom 29. November 2005.
+[^26]: Fassung vom 24. Oktober 2006.
+[^27]: Neu eingefügt am 23. Mai 2023.
+[^28]: Aufgehoben am 29. November 2005.
+[^29]: Aufgehoben am 29. November 2005.
+[^30]: Aufgehoben am 29. November 2005.
+[^31]: Aufgehoben am 24. Oktober 2006.
+[^32]: Fassung vom 29. August 2023.
