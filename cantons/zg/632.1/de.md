@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200620/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/243497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20298"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ Kanton Zug
 632.1
 
 Steuergesetz
-Vom 25. Mai 2000 (Stand 1. Januar 2021)
+Vom 25. Mai 2000 (Stand 1. Januar 2024)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 15 und § 74 der Kantonsverfassung1), *
+gestützt auf § 15 und § 74 der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 18941), *
 beschliesst:
 § 1
 Steuerarten
@@ -37,9 +37,7 @@ Die Einwohnergemeinden erheben gemäss den §§ 187 ff. Grundstückgewinnsteuern
 § 2
 Steuerfuss
 1
-Die Einkommens-, Vermögens-, Gewinn- und Kapitalsteuern, die aufgrund
-der in diesem Gesetz festgelegten Steuersätze berechnet werden, gelten als
-einfache Steuer und basieren auf einem Steuerfuss von 100 Prozent.
+Die Einkommens-, Vermögens-, Gewinn- und Kapitalsteuern, die aufgrund der in diesem Gesetz festgelegten Steuersätze berechnet werden, gelten als einfache Steuer und basieren auf einem Steuerfuss von 100 Prozent.
 2
 Der gesetzliche Steuerfuss für die Kantonssteuer beträgt 82 Prozent der
 einfachen Steuer. Der Kantonsrat kann den gesetzlichen Steuerfuss jeweils
@@ -147,8 +145,7 @@ bleiben die Vorschriften von Doppelbesteuerungsabkommen. *
 Im interkommunalen Verhältnis werden die Einkünfte aus einer ausserhalb
 der Wohnsitzgemeinde gelegenen Einzelunternehmung oder einfachen Gesellschaft je zur Hälfte der Wohnsitzgemeinde und der Sitzgemeinde zugewiesen. *
 5
-Steuerpflichtige Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt
-in der Schweiz haben für Geschäftsbetriebe und Betriebsstätten das im
+Steuerpflichtige Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz haben für Geschäftsbetriebe und Betriebsstätten das im
 Kanton erzielte Einkommen und das im Kanton gelegene Vermögen zu versteuern. *
 § 6
 Steuerberechnung bei beschränkter Steuerpflicht
@@ -197,8 +194,8 @@ Für den Steuersatz ist unter Anwendung des Verheiratetentarifs und der
 Sozialabzüge für Verheiratete auf das gesamte eheliche Einkommen und
 Vermögen abzustellen.
 3
-Einkommen und Vermögen von Kindern unter elterlicher Sorge werden bis
-zum Beginn des Jahres, in dem sie volljährig werden, der Inhaberin oder
+Einkommen und Vermögen von Kindern unter elterlicher Sorge werden
+bis zum Beginn des Jahres, in dem sie volljährig werden, der Inhaberin oder
 dem Inhaber dieser elterlichen Sorge zugerechnet. Bei Kindern unter
 gemeinsamer Sorge nicht gemeinsam besteuerter Eltern erfolgt die Zurechnung bei demjenigen Elternteil, dem der Kinderabzug im Sinn von
 § 33 Abs. 1 Ziff. 2 zusteht. Vorbehalten bleibt das Erwerbseinkommen, für
@@ -327,7 +324,8 @@ Die Steuern werden nach den ordentlichen Steuertarifen bei der Einkommens- und d
 Die Steuer nach dem Aufwand muss mindestens gleich hoch sein wie die
 Summe der nach den ordentlichen Tarifen berechneten Einkommens- und
 Vermögenssteuern vom gesamten Bruttobetrag *
-a) des in der Schweiz gelegenen unbeweglichen Vermögens und von dessen Einkünften;
+a) des in der Schweiz gelegenen unbeweglichen Vermögens und von
+dessen Einkünften;
 b) der in der Schweiz gelegenen Fahrnis und von deren Einkünften;
 c) des in der Schweiz angelegten beweglichen Kapitalvermögens, einschliesslich der grundpfändlich gesicherten Forderungen, und von dessen Einkünften;
 d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen
@@ -347,7 +345,7 @@ des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommens
 § 14bis * Steuerbefreiung
 1
 Die von der Steuerpflicht ausgenommenen begünstigten Personen nach
-Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007 1) (GSG) werden
+Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 20072) (GSG) werden
 insoweit nicht besteuert, als das Bundesrecht eine Steuerbefreiung vorsieht.
 
 1.1.2. Einkommenssteuer
@@ -357,7 +355,7 @@ Allgemeines
 1
 Der Einkommenssteuer unterliegen alle wiederkehrenden und einmaligen
 Einkünfte.
-1)
+2)
 
 SR 192.12
 
@@ -394,7 +392,8 @@ Unselbstständige Erwerbstätigkeit – Einkünfte aus echten
 Mitarbeiterbeteiligungen
 1
 Geldwerte Vorteile aus echten Mitarbeiterbeteiligungen, ausser aus gesperrten oder nicht börsenkotierten Optionen, sind im Zeitpunkt des Erwerbs als Einkommen aus unselbstständiger Erwerbstätigkeit steuerbar. Die
-steuerbare Leistung entspricht deren Verkehrswert, vermindert um einen allfälligen Erwerbspreis.
+steuerbare Leistung entspricht deren Verkehrswert, vermindert um einen
+allfälligen Erwerbspreis.
 
 10
 
@@ -417,7 +416,8 @@ Unselbstständige Erwerbstätigkeit – Anteilmässige Besteuerung
 1
 Hatte die steuerpflichtige Person nicht während der gesamten Zeitspanne
 zwischen Erwerb und Entstehen des Ausübungsrechts der gesperrten Mitarbeiteroptionen (§ 16b Abs. 3) steuerrechtlichen Wohnsitz oder Aufenthalt in
-der Schweiz, so werden die geldwerten Vorteile daraus anteilmässig im Verhältnis zwischen der gesamten und der in der Schweiz verbrachten Zeitspanne besteuert.
+der Schweiz, so werden die geldwerten Vorteile daraus anteilmässig im
+Verhältnis zwischen der gesamten und der in der Schweiz verbrachten Zeitspanne besteuert.
 § 17
 Selbstständige Erwerbstätigkeit – Grundsatz
 1
@@ -502,7 +502,9 @@ mit überwiegender Einmalverzinsung (globalverzinsliche Obligationen, Diskontobl
 c)
 
 Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte
-Vorteile aus Beteiligungen aller Art (einschliesslich Gratisaktien, Gratisnennwerterhöhungen usw.). Ein bei der Rückgabe von Beteiligungsrechten im Sinne der Bundesgesetzgebung über die Verrechnungssteuer an die Kapitalgesellschaft oder Genossenschaft erzielter Liquidationsüberschuss gilt in dem Jahre als realisiert, in welchem die Verrechnungssteuerforderung entsteht;
+Vorteile aus Beteiligungen aller Art (einschliesslich Gratisaktien, Gratisnennwerterhöhungen usw.). Ein bei der Rückgabe von Beteiligungsrechten im Sinne der Bundesgesetzgebung über die Verrechnungssteuer an die Kapitalgesellschaft oder Genossenschaft erzielter
+Liquidationsüberschuss gilt in dem Jahre als realisiert, in welchem die
+Verrechnungssteuerforderung entsteht;
 d) Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger
 Nutzung beweglicher Sachen oder nutzbarer Rechte;
 e) * Einkünfte aus Anteilen an kollektiven Kapitalanlagen, soweit die Gesamterträge die Erträge aus direktem Grundbesitz übersteigen;
@@ -549,6 +551,10 @@ steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz
 zwischen diesem Anteil und der Rückzahlung, höchstens aber im Umfang
 der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf
 diese Beteiligungsrechte entfallen. *
+8
+Abs. 3 gilt für Einlagen und Aufgelder, die während eines Kapitalbands
+nach den Art. 653s ff. des Obligationenrechts (OR)3) geleistet werden, nur
+soweit sie die Rückzahlungen von Reserven im Rahmen dieses Kapitalbands übersteigen. *
 § 19bis * Besondere Fälle
 1
 Als Vermögensertrag im Sinne von § 19 Absatz 1 Buchstabe c gilt auch:
@@ -559,6 +565,10 @@ Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Betei
 werden; ausgeschüttete Substanz wird bei der veräussernden Person
 gegebenenfalls im Verfahren nach §§ 144 Absatz 1, 145 und 146
 nachträglich besteuert;
+
+3)
+
+SR 220
 
 15
 
@@ -653,7 +663,7 @@ k) die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zu
 l)
 die Beiträge der Hilflosenentschädigungen der IV/AHV/UV;
 m) * die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Bundesgesetz über Geldspiele vom 29. September
-2017 (BGS)1) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
+2017 (BGS)4) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
 mbis) * die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der
 Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und
 aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS
@@ -664,16 +674,18 @@ zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e BGS diesem nicht unt
 überschritten wird;
 n) * der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 8000
 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der
-Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen);
-ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
+Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung und dergleichen);
+ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 o) * …
-1)
+4)
 
 18
 
 SR 935.51
 
 632.1
+p) * Einkünfte aufgrund des Bundesgesetzes vom 19. Juni 2020 über Überbrückungsleistungen für ältere Arbeitslose (ÜLG)5).
+
 1.1.2.3. Ermittlung des Reineinkommens
 § 24
 Grundsatz
@@ -697,33 +709,45 @@ Selbstständige Erwerbstätigkeit – Allgemeines
 1
 Bei selbstständiger Erwerbstätigkeit werden die geschäfts- oder berufsmässig begründeten Kosten abgezogen.
 2
-Dazu gehören insbesondere:
+Dazu gehören insbesondere *
 a) die ausgewiesenen Abschreibungen des Geschäftsvermögens;
 b) die verbuchten Rückstellungen für Verpflichtungen, deren Höhe noch
-unbestimmt ist, oder für unmittelbar drohende Verlustrisiken sowie die
-Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte bis zu
-10 Prozent des steuerbaren Geschäftsertrages, insgesamt jedoch
+unbestimmt ist, oder für unmittelbar drohende Verlustrisiken sowie
+die Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte bis
+zu 10 Prozent des steuerbaren Geschäftsertrages, insgesamt jedoch
 höchstens bis zu 1 Million Franken;
 c) die eingetretenen und verbuchten Verluste auf dem Geschäftsvermögen;
 d) die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen
 Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
-e) * Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen
-nach § 17 Abs. 2 entfallen;
-f) * die Kosten der berufsorientierten Aus- und Weiterbildung des eigenen
-Personals, einschliesslich Umschulungskosten.
+5)
+
+SR 837.2
 
 19
 
 632.1
+e) * Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen
+nach § 17 Abs. 2 entfallen;
+f) * die Kosten der berufsorientierten Aus- und Weiterbildung des eigenen
+Personals, einschliesslich Umschulungskosten;
+g) * gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 3
-
-Nicht abziehbar sind Zahlungen von Bestechungsgeldern, soweit sie auch
-nach Bundessteuerrecht nicht abzugsfähig sind.
+Nicht abziehbar sind insbesondere *
+a) * Zahlungen von Bestechungsgeldern im Sinne des schweizerischen
+Strafrechts;
+b) * Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+c) * Bussen und Geldstrafen;
+d) * finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+4
+Sind Sanktionen nach Abs. 3 Bst. c und d von einer ausländischen Strafoder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn *
+a) die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+b) die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare
+unternommen hat, um sich rechtskonform zu verhalten.
 § 26bis * Selbstständige Erwerbstätigkeit – Abschreibungen
 1
 Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig,
 soweit sie buchmässig oder, bei vereinfachter Buchführung nach Art. 957
-Abs. 2 des Obligationenrechts1), in besonderen Abschreibungstabellen ausgewiesen sind. *
+Abs. 2 des Obligationenrechts6), in besonderen Abschreibungstabellen ausgewiesen sind. *
 2
 Abschreibungen werden in der Regel nach dem tatsächlichen Wert des
 Vermögensteils und nach der voraussichtlichen Gebrauchsdauer festgelegt.
@@ -736,6 +760,14 @@ Selbstständige Erwerbstätigkeit – Abzug von Forschungs- und
 Entwicklungsaufwand
 1
 Für den Abzug von Forschungs- und Entwicklungsaufwand bei selbstständiger Erwerbstätigkeit ist § 60a sinngemäss anwendbar.
+
+6)
+
+20
+
+SR 220
+
+632.1
 § 27
 Selbstständige Erwerbstätigkeit – Ersatzbeschaffungen
 1
@@ -752,14 +784,6 @@ Ersatzobjekt zu verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
 3
 Als betriebsnotwendig gilt nur das Geschäftsvermögen, welches dem
 Betrieb unmittelbar dient; ausgeschlossen sind insbesondere Vermögensteile, die dem Unternehmen nur als Vermögensanlage oder nur durch ihren Ertrag dienen.
-
-1)
-
-20
-
-SR 220
-
-632.1
 § 28
 Selbstständige Erwerbstätigkeit – Verluste
 1
@@ -781,7 +805,12 @@ werden. Den Unterhaltskosten sind Investitionen gleichgestellt, die dem
 Energiesparen, dem Umweltschutz sowie der Denkmalpflege dienen, soweit
 sie bei der direkten Bundessteuer abziehbar sind. Unter der gleichen Voraussetzung abgezogen werden können auch Rückbaukosten im Hinblick auf
 einen Ersatzneubau. *
+
+21
+
+632.1
 2a
+
 Investitionen für Energiesparen und Umweltschutz sowie Rückbaukosten
 im Hinblick auf einen Ersatzneubau nach Abs. 2 sind in den zwei nachfolgenden Steuerperioden abziehbar, soweit sie in der laufenden Steuerperiode,
 in welcher die Aufwendungen angefallen sind, steuerlich nicht vollständig
@@ -797,13 +826,7 @@ Von den Einkünften werden abgezogen *
 a) * die privaten Schuldzinsen im Umfang des nach §§ 19, 19bis und 20
 steuerbaren Vermögensertrages und weiterer 50’000 Franken;
 b) die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten;
-
-21
-
-632.1
-c)
-
-die Unterhaltsbeiträge an den geschiedenen, gerichtlich oder tatsächlich getrennt lebenden Eheteil sowie die Unterhaltsbeiträge an einen
+c) die Unterhaltsbeiträge an den geschiedenen, gerichtlich oder tatsächlich getrennt lebenden Eheteil sowie die Unterhaltsbeiträge an einen
 Elternteil für die unter dessen elterlicher Sorge oder Obhut stehenden
 Kinder, nicht jedoch Leistungen in Erfüllung anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten;
 d) * die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge;
@@ -819,7 +842,13 @@ leben; 3000 Franken für die übrigen steuerpflichtigen Personen. Für
 steuerpflichtige Personen ohne Beiträge gemäss den Bst. d und e erhöhen sich diese Ansätze um die Hälfte. Diese Abzüge erhöhen sich um
 1000 Franken für jedes Kind oder jede unterstützungsbedürftige Person, für welche die steuerpflichtige Person einen Abzug gemäss
 § 33 Abs. 1 geltend machen kann;
-h) bis zu 4000 Franken pro Jahr vom niedrigeren der beiden Erwerbseinkommen von in ungetrennter Ehe lebenden Eheleuten. Bei Mitarbeit
+
+22
+
+632.1
+h)
+
+bis zu 4000 Franken pro Jahr vom niedrigeren der beiden Erwerbseinkommen von in ungetrennter Ehe lebenden Eheleuten. Bei Mitarbeit
 des einen Eheteils im Beruf, Geschäft oder Gewerbe des andern Eheteils werden vom selbstständigen Erwerbseinkommen der Eheleute
 höchstens 4000 Franken nicht besteuert. Die beiden Abzüge können
 nicht gleichzeitig geltend gemacht werden;
@@ -835,13 +864,9 @@ im Parteienregister nach Artikel 76a des Bundesgesetzes vom
 sind,
 2.
 in einem kantonalen Parlament vertreten sind, oder
-22
-
-632.1
 3.
-
 in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben;
-l) * die nachgewiesenen Kosten, jedoch höchstens 6000 Franken, für die
+l) * die nachgewiesenen Kosten, jedoch höchstens 25'000 Franken, für die
 Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht
 vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung
 oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
@@ -855,6 +880,10 @@ ein erster Abschluss auf der Sekundarstufe II vorliegt; oder
 2.
 das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II
 handelt.
+
+23
+
+632.1
 § 31
 Allgemeine Abzüge – abhängig von der Einkommenshöhe
 1
@@ -867,10 +896,6 @@ an den Bund, die Kantone und die Gemeinden sowie deren Anstalten
 und an andere juristische Personen mit Sitz in der Schweiz, die im
 Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der
 Steuerpflicht befreit sind, wenn die Zuwendungen in der Steuerperiode 100 Franken erreichen und insgesamt 20 Prozent des massgebenden Reineinkommens nicht übersteigen.
-
-23
-
-632.1
 § 32
 Nicht abziehbare Kosten und Aufwendungen
 1
@@ -888,14 +913,18 @@ Vom Reineinkommen werden abgezogen:
 1.
 als persönlicher Abzug:
 a) * für Steuerpflichtige, die in ungetrennter Ehe leben, sowie für getrennt lebende, geschiedene, verwitwete oder ledige Steuerpflichtige, die mit Kindern, für die ein Kinderabzug gemäss Ziff.
-2 gewährt wird, zusammenleben: Fr. 13 000.–
-b) * für die anderen Steuerpflichtigen: Fr. 6 500.–
+2 gewährt wird, zusammenleben: Fr. 22 400.–
+b) * für die anderen Steuerpflichtigen: Fr. 11 200.–
 1a. * Für die Steuerjahre 2021 bis 2023 betragen die Abzüge nach Ziff. 1
 Bst. a Fr. 22 200.– und nach Ziff. 1 Bst. b Fr. 11 100.–.
+
+24
+
+632.1
 2. * als Kinderabzug (Dieser Abzug erhöht sich ab der Steuerperiode, in
-der das Kind das 15. Altersjahr vollendet, um 6000 Franken.):
+der das Kind das 15. Altersjahr vollendet, um 12 000 Franken):
 a) * für minderjährige unter der elterlichen Sorge oder Obhut der
-steuerpflichtigen Person oder für volljährige und in der beruflichen Ausbildung stehende Kinder, für deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt: Fr. 11 000.–.
+steuerpflichtigen Person oder für volljährige und in der beruflichen Ausbildung stehende Kinder, für deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt: Fr. 12 000.–.
 3.
 als AHV-/IV-Rentenabzug: für Steuerpflichtige mit Anspruch auf
 AHV-/IV-Renten mit einem Reinvermögen von höchstens 250 000
@@ -909,22 +938,17 @@ oder § 30 Bst. c gewährt wird.):
 a) für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an
 deren Unterhalt die steuerpflichtige Person mindestens in der
 Höhe des Abzuges beiträgt: Fr. 3 000.–
-
-24
-
-632.1
-5. * als Mieterabzug für die selbstbewohnte Wohnung der steuerpflichtigen
-Person an ihrem Wohnsitz im Kanton Zug:
+5. * als Mieterabzug für die selbstbewohnte Wohnung der steuerpflichtigen Person an ihrem Wohnsitz im Kanton Zug:
 a) * 30 Prozent der Wohnungsmiete (exkl. Nebenkosten), höchstens
 jedoch 10 000 Franken im Jahr.
 b) * …
 2
 Für jedes am Ende der Steuerperiode weniger als 15 Jahre alte Kind, für
 das ein Abzug gemäss Abs. 1 Ziff. 2 geltend gemacht werden kann, können
-6’000 Franken für die eigene Betreuung abgezogen werden. *
+12 000 Franken für die eigene Betreuung abgezogen werden. *
 2bis
 Eine Kumulation der Abzüge von § 30 Bst. l und von § 33 Abs. 2 ist
-nicht möglich. Erreicht der Abzug von § 30 Bst. l den Betrag von 6000
+nicht möglich. Erreicht der Abzug von § 30 Bst. l den Betrag von 12 000
 Franken nicht, kann der Abzug von § 33 Abs. 2 geltend gemacht werden. *
 2ter
 ... *
@@ -937,7 +961,9 @@ Der Mietzinsabzug endet mit der Abschaffung der Eigenmietwertbesteuerung.
 § 34 *
 
 ...
+25
 
+632.1
 1.1.2.4. Steuerberechnung
 § 35 *
 Steuertarife
@@ -947,39 +973,32 @@ a) 0,5 %
 für die ersten Fr. 1 100.–
 b) 1,0 %
 für die weiteren Fr. 2 200.–
-c) 2,0 %
-für die weiteren Fr. 2 700.–
-d) 3,0 %
-für die weiteren Fr. 3 700.–
-e) 3,25 %
-für die weiteren Fr. 4 800.–
-f)
-3,5 %
-für die weiteren Fr. 5 400.–
-g) 4,0 %
-für die weiteren Fr. 5 400.–
-h) 4,5 %
-für die weiteren Fr. 7 500.–
-i)
-5,5 %
-für die weiteren Fr. 10 800.–
-j)
-5,5 %
-für die weiteren Fr. 12 400.–
-k) 8,0 %
-für die weiteren Fr. 14 000.–
-25
-
-632.1
-l)
-11,5 %
-für die weiteren Fr. 18 900.–
-m) 11,75 %
-für die weiteren Fr. 23 700.–
-n) 10,0 %
-für die weiteren Fr. 28 000.–
-o) 8,0 %
-für Einkommen über Fr. 140 600.–
+c) * 2,0 %
+für die weiteren Fr. 2 800.–
+d) * 3,0 %
+für die weiteren Fr. 3 800.–
+e) * 3,25 %
+für die weiteren Fr. 5 000.–
+f) * 3,5 %
+für die weiteren Fr. 5 600.–
+g) * 4,0 %
+für die weiteren Fr. 5 600.–
+h) * 4,5 %
+für die weiteren Fr. 7 800.–
+i) * 5,5 %
+für die weiteren Fr. 11 100.–
+j) * 5,5 %
+für die weiteren Fr. 12 900.–
+k) * 6,5 %
+für die weiteren Fr. 14 500.–
+l) * 8,0 %
+für die weiteren Fr. 19 500.–
+m) * 10,0 %
+für die weiteren Fr. 24 500.–
+n) * 9,0 %
+für die weiteren Fr. 28 900.–
+o) * 8,0 %
+für Einkommen über Fr. 145 300.–
 2
 Für Eheleute, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie bei verwitweten, gerichtlich oder tatsächlich getrennt lebenden, geschiedenen und ledigen steuerpflichtigen Personen, die allein mit eigenen
 Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, beträgt die
@@ -988,37 +1007,37 @@ a) 0,5 %
 für die ersten Fr. 2 200.–
 b) 1,0 %
 für die weiteren Fr. 4 400.–
-c) 2,0 %
-für die weiteren Fr. 5 400.–
-d) 3,0 %
-für die weiteren Fr. 7 400.–
-e) 3,25 %
-für die weiteren Fr. 9 600.–
-f)
-3,5 %
-für die weiteren Fr. 10 800.–
-g) 4,0 %
-für die weiteren Fr. 10 800.–
-h) 4,5 %
-für die weiteren Fr. 15 000.–
-i)
-5,5 %
-für die weiteren Fr. 21 600.–
-j)
-5,5 %
-für die weiteren Fr. 24 800.–
-k) 8,0 %
-für die weiteren Fr. 28 000.–
-l)
-11,5 %
-für die weiteren Fr. 37 800.–
-m) 11,75 %
-für die weiteren Fr. 47 400.–
-n) 10,0 %
-für die weiteren Fr. 56 000.–
-o) 8,0 %
-für Einkommen über Fr. 281 200.–
+c) * 2,0 %
+für die weiteren Fr. 5 600.–
+d) * 3,0 %
+für die weiteren Fr. 7 600.–
+e) * 3,25 %
+für die weiteren Fr. 10 000.–
+f) * 3,5 %
+für die weiteren Fr. 11 200.–
+g) * 4,0 %
+für die weiteren Fr. 11 200.–
+h) * 4,5 %
+für die weiteren Fr. 15 600.–
+i) * 5,5 %
+für die weiteren Fr. 22 200.–
+j) * 5,5 %
+für die weiteren Fr. 25 800.–
+k) * 6,5 %
+für die weiteren Fr. 29 000.–
+l) * 8,0 %
+für die weiteren Fr. 39 000.–
+m) * 10,0 %
+für die weiteren Fr. 49 000.–
+n) * 9,0 %
+für die weiteren Fr. 57 800.–
+o) * 8,0 %
+für Einkommen über Fr. 290 600.–
+26
+
+632.1
 3
+
 Diese Steuertarife können in besonderen Fällen im Zusammenhang mit
 ausländischen Beziehungen erhöht werden. *
 4
@@ -1032,10 +1051,6 @@ Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, s
 Einkünfte und der zulässigen Abzüge zu dem Steuersatz berechnet, der sich
 ergäbe, wenn anstelle der einmaligen Leistung eine entsprechende jährliche
 Leistung ausgerichtet würde.
-
-26
-
-632.1
 § 37
 Sonderfälle – Kapitalleistungen aus Vorsorge
 1
@@ -1053,9 +1068,18 @@ Mehrere in einem Kalenderjahr ausbezahlte Kapitalzahlungen oder Entschädigungen
 Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die
 Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben; Voraussetzung ist, dass die Arbeitgebenden die Steuer im Rahmen des vereinfachten
 Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes über
-Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 20051) entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinden
+Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 20057) entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinden
 abgegolten. Die Finanzdirektion regelt die Verteilung.
+
+7)
+
+SR 822.41
+
+27
+
+632.1
 2
+
 Die Arbeitgebenden sind verpflichtet, bei Fälligkeit von Geldleistungen
 die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer von
 den Arbeitnehmenden einzufordern; sie liefern die Steuern periodisch der
@@ -1070,15 +1094,7 @@ kantonale Steuerverwaltung die eingegangenen Steuerbeträge der Steuerbehörde d
 5
 Hat die zuständige AHV-Ausgleichskasse ihren Sitz nicht im Kanton, sind
 jedoch Arbeitnehmende im Kanton steuerpflichtig, erstattet ihnen die kantonale Steuerverwaltung zu viel bezogene Steuern zurück oder fordert von ihnen zu wenig bezogene Steuern nach.
-1)
-
-SR 822.41
-
-27
-
-632.1
 6
-
 Vorbehalten bleibt die direkte Abrechnung zwischen der zuständigen
 AHV-Ausgleichskasse und der Steuerbehörde des Wohnsitzkantons.
 7
@@ -1091,12 +1107,17 @@ Einkaufsbeiträge gemäss § 30 Bst. d sind abziehbar. Werden keine solchen
 Einkäufe vorgenommen, so wird die Steuer auf dem Betrag der realisierten
 stillen Reserven, für den die steuerpflichtige Person die Zulässigkeit eines
 Einkaufs gemäss § 30 Bst. d nachweist, zum Tarif für Kapitalleistungen aus
-Vorsorge nach § 37 berechnet; allfällige Kapitalleistungen aus Vorsorge, die
-in der gleichen Steuerperiode anfallen, werden mit diesem fiktiven Einkauf
-zusammengerechnet und gesamthaft besteuert. Für die Bestimmung des auf
-den Restbetrag der realisierten stillen Reserven anwendbaren Satzes ist ein
-Fünftel dieses Restbetrages massgebend.
+Vorsorge nach § 37 berechnet; allfällige Kapitalleistungen aus Vorsorge,
+die in der gleichen Steuerperiode anfallen, werden mit diesem fiktiven
+Einkauf zusammengerechnet und gesamthaft besteuert. Für die Bestimmung
+des auf den Restbetrag der realisierten stillen Reserven anwendbaren Satzes
+ist ein Fünftel dieses Restbetrages massgebend.
+
+28
+
+632.1
 2
+
 Absatz 1 gilt auch für den überlebenden Eheteil, die anderen Erbenden und
 die Vermächtnisnehmenden, sofern sie das übernommene Unternehmen
 nicht fortführen; die steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre nach Ablauf des Todesjahres der Erblasserin oder des Erblassers.
@@ -1113,10 +1134,6 @@ Bei Anteilen an kollektiven Kapitalanlagen mit direktem Grundbesitz ist
 die Wertdifferenz zwischen den Gesamtaktiven der kollektiven Kapitalanlage und deren direktem Grundbesitz steuerbar. *
 4
 Hausrat und persönliche Gebrauchsgegenstände werden nicht besteuert.
-
-28
-
-632.1
 § 39
 Bewertung – Grundsatz
 1
@@ -1135,8 +1152,14 @@ Rentenversicherungen
 1
 Lebens- und Rentenversicherungen unterliegen der Vermögenssteuer mit
 ihrem jeweiligen Rückkaufswert. *
+
+29
+
+632.1
 § 41a *
-Bewertung – Bewegliches Vermögen – Mitarbeiterbeteiligungen
+
+Bewertung – Bewegliches Vermögen –
+Mitarbeiterbeteiligungen
 1
 Mitarbeiterbeteiligungen nach § 16b Abs. 1 sind zum Verkehrswert einzusetzen. Allfällige Sperrfristen sind in Anwendung von § 16b Abs. 2 zu berücksichtigen.
 2
@@ -1147,12 +1170,7 @@ Bewertung – Grundstücke
 1
 Der Steuerwert von Grundstücken entspricht dem Verkehrswert. Dabei ist
 der Ertragswert angemessen zu berücksichtigen.
-
-29
-
-632.1
 2
-
 Von der Eigentümerin oder vom Eigentümer bzw. deren oder dessen Eheteil land- oder forstwirtschaftlich genutzte sowie den bundesrechtlichen
 Vorschriften über die landwirtschaftliche Pacht unterstellten Grundstücke
 werden zum Ertragswert besteuert. Grundstücke, die wegen ihrer Grösse,
@@ -1170,35 +1188,35 @@ Steuertarif
 1
 Vom Reinvermögen sind steuerfrei:
 1. * für Eheleute, die in rechtlich und tatsächlich ungetrennter Ehe leben:
-Fr. 200 000.–
-2. * für die übrigen Steuerpflichtigen: Fr. 100 000.–
+Fr. 400 000.–
+2. * für die übrigen Steuerpflichtigen: Fr. 200 000.–
 3. * für jedes minderjährige Kind, für das ein Abzug gemäss
-§ 33 Abs. 1 Ziff. 2 geltend gemacht werden kann: Fr. 50 000.–
+§ 33 Abs. 1 Ziff. 2 geltend gemacht werden kann: Fr. 100 000.–
 2
 Die Vermögenssteuer beträgt: *
-a) 0,5 ‰
-für die ersten Fr. 162 000.–
-b) 1,0 ‰
-für die weiteren Fr. 162 000.–
-c) 1,5 ‰
-für die weiteren Fr. 162 000.–
-d) 2,0 ‰
-für Vermögensteile über Fr. 486 000.–
+a) * 0,425 ‰
+für die ersten Fr. 250 000.–
+30
+
+632.1
+b) * 0,850 ‰
+für die weiteren Fr. 250 000.–
+c) * 1,275 ‰
+für die weiteren Fr. 250 000.–
+d) * 1,7 ‰
+für Vermögensteile über Fr. 750 000.–
 2bis
 ... *
 3
 Der anwendbare Tarif richtet sich nach den Verhältnissen am Ende der
 Steuerperiode oder der Steuerpflicht.
 
-30
-
-632.1
 1.1.4. Ausgleich der kalten Progression
 § 45
 Ausgleich der Folgen der kalten Progression
 1
-Die kantonale Steuerverwaltung passt die Tarifstufen bei der Einkommenssteuer und der Vermögenssteuer und die Abzüge gemäss § 30 Bst. g, h und
-l, § 33 Abs. 1 und 2 sowie § 44 jährlich an den Landesindex der Konsumentenpreise an. Massgebend ist der Indexstand am 30. Juni vor Beginn der
+Die kantonale Steuerverwaltung passt die Tarifstufen bei der Einkommenssteuer und der Vermögenssteuer und die Abzüge gemäss § 30 Bst. g, h
+und l, § 33 Abs. 1 und 2 sowie § 44 jährlich an den Landesindex der Konsumentenpreise an. Massgebend ist der Indexstand am 30. Juni vor Beginn der
 Steuerperiode. Die Beträge sind auf 100 Franken (Einkommenssteuer) bzw.
 auf 1’000 Franken (Vermögenssteuer) auf- oder abzurunden. Bei negativem
 Teuerungsverlauf ist eine Anpassung ausgeschlossen. Der auf eine negative
@@ -1227,17 +1245,17 @@ Für die Abzüge gilt Abs. 3 sinngemäss.
 Bemessungsperiode
 1
 Das steuerbare Einkommen bemisst sich nach den Einkünften in der Steuerperiode.
+31
+
+632.1
 2
+
 Für die Ermittlung des Einkommens aus selbstständiger Erwerbstätigkeit
 ist das Ergebnis der in die Steuerperiode fallenden Geschäftsabschlüsse
 massgebend.
 3
 Steuerpflichtige Personen mit selbstständiger Erwerbstätigkeit müssen in
 jeder Steuerperiode und am Ende der Steuerpflicht einen Geschäftsabschluss erstellen. Kein Geschäftsabschluss ist zu erstellen, wenn die Erwerbstätigkeit erst im letzten Quartal der Steuerperiode aufgenommen wird.
-
-31
-
-632.1
 § 48
 Vermögensbesteuerung
 1
@@ -1251,15 +1269,15 @@ Steuerperiode abgeschlossenen Geschäftsjahres.
 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, so
 wird die diesem Zeitraum entsprechende Steuer erhoben.
 4
-Erbt die steuerpflichtige Person während der Steuerperiode Vermögen oder
-entfällt die wirtschaftliche Zugehörigkeit zu einem anderen Kanton während
-der Steuerperiode, gilt Abs. 3 sinngemäss.
+Erbt die steuerpflichtige Person während der Steuerperiode Vermögen
+oder entfällt die wirtschaftliche Zugehörigkeit zu einem anderen Kanton
+während der Steuerperiode, gilt Abs. 3 sinngemäss.
 § 49
 Volljährigkeit; Begründung und Auflösung der Ehe
 1
 Steuerpflichtige Personen werden erstmals für die Steuerperiode, in der sie
-volljährig werden, selbstständig veranlagt. Vorbehalten bleibt eine selbstständige Veranlagung, soweit sie ein Erwerbseinkommen erzielen oder nicht
-unter elterlicher Sorge stehen.
+volljährig werden, selbstständig veranlagt. Vorbehalten bleibt eine selbstständige Veranlagung, soweit sie ein Erwerbseinkommen erzielen oder
+nicht unter elterlicher Sorge stehen.
 2
 Bei Heirat werden für die entsprechende Steuerperiode beide Eheteile
 gemeinsam veranlagt.
@@ -1271,6 +1289,9 @@ Bei Tod eines Eheteils werden die Eheleute bis zum Todestag gemeinsam
 besteuert. Der Tod gilt als Beendigung der Steuerpflicht beider Eheteile und
 als Beginn der Steuerpflicht des überlebenden Eheteils.
 
+32
+
+632.1
 1.2. Besteuerung juristischer Personen
 1.2.1. Steuerpflicht
 § 50
@@ -1280,9 +1301,6 @@ Als juristische Personen werden besteuert:
 a) die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung), die Genossenschaften und Stiftungen mit überwiegend kommerzieller Tätigkeit;
 b) die Vereine, die Stiftungen und die übrigen juristischen Personen;
 c) Korporationen und mit diesen vergleichbare Personengemeinschaften;
-32
-
-632.1
 d) * …
 2
 Ausländische juristische Personen sowie nach § 10 Abs. 2 steuerpflichtige,
@@ -1308,7 +1326,12 @@ b) im Kanton Betriebsstätten unterhalten;
 c) * an Grundstücken im Kanton Eigentum, dingliche Rechte oder diesen
 wirtschaftlich gleichkommende persönliche Nutzungsrechte haben;
 d) * mit im Kanton gelegenen Grundstücken handeln.
+
+33
+
+632.1
 2
+
 Juristische Personen mit Sitz oder tatsächlicher Verwaltung im Ausland
 sind ausserdem steuerpflichtig, wenn sie
 a) Gläubigerinnen und Gläubiger bzw. Nutzniessende von Forderungen
@@ -1321,17 +1344,12 @@ Steuerliche Zugehörigkeit – Umfang der Steuerpflicht und
 Steuerausscheidung
 1
 Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke ausserhalb des Kantons.
-33
-
-632.1
 2
-
 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf
 die Teile des Gewinns und Kapitals, für die nach diesem Gesetz eine Steuerpflicht im Kanton besteht.
 3
 Die Steuerausscheidung für Geschäftsbetriebe, Betriebsstätten und Grundstücke erfolgt
-a) im Verhältnis zu andern Kantonen nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung; die gemäss Schlechterstellungsverbot vorläufig übernommenen, aus einer
-ausserkantonalen Kapitalanlageliegenschaft resultierenden Aufwandüberschüsse oder Verluste werden nachträglich in dem Umfang besteuert, als diese in den folgenden sieben Jahren im Belegenheitskanton mit Gewinnen verrechnet werden;
+a) * im Verhältnis zu andern Kantonen nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung;
 b) im Verhältnis zum Ausland objektmässig. Verluste aus ausländischen
 Betriebsstätten können vorbehältlich von solchen aus Liegenschaften
 mit inländischen Gewinnen verrechnet werden. Verzeichnet diese
@@ -1350,13 +1368,14 @@ Voraussetzung bildet ein besonderes öffentliches und gesamtwirtschaftliches Int
 3
 Eine wesentliche Änderung der betrieblichen Tätigkeit eines Unternehmens, das bereits im Kanton besteuert wird, kann einer Neueröffnung
 gleichgestellt werden.
-4
-Der Regierungsrat regelt in der Vollziehungsverordnung die Voraussetzungen für die ausnahmsweise Gewährung von Steuererleichterungen. Die
-Steuererleichterungen sind zu widerrufen, wenn die Bedingungen nicht erfüllt werden.
 
 34
 
 632.1
+4
+
+Der Regierungsrat regelt in der Vollziehungsverordnung die Voraussetzungen für die ausnahmsweise Gewährung von Steuererleichterungen. Die
+Steuererleichterungen sind zu widerrufen, wenn die Bedingungen nicht erfüllt werden.
 § 55 *
 Beginn und Ende der Steuerpflicht
 1
@@ -1367,9 +1386,10 @@ Kanton oder mit dem Erwerb von im Kanton steuerbaren Werten.
 Die Steuerpflicht endet mit dem Abschluss der Liquidation, mit der Verlegung des Sitzes oder der tatsächlichen Verwaltung aus dem Kanton oder mit
 dem Wegfall der im Kanton steuerbaren Werte.
 3
-Verlegt eine juristische Person während einer Steuerperiode ihren Sitz oder
-die tatsächliche Verwaltung von einem Kanton in einen anderen Kanton, so
-ist sie in den beteiligten Kantonen für die gesamte Steuerperiode steuerpflichtig.
+Verlegt eine juristische Person während einer Steuerperiode ihren Sitz
+oder die tatsächliche Verwaltung von einem Kanton in einen anderen
+Kanton, so ist sie in den beteiligten Kantonen für die gesamte Steuerperiode
+steuerpflichtig.
 4
 Eine Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit in einem anderen Kanton als demjenigen des Sitzes oder der tatsächlichen Verwaltung besteht für die gesamte Steuerperiode, auch wenn sie während der Steuerperiode begründet, verändert oder aufgehoben wird.
 5
@@ -1389,14 +1409,16 @@ nach den Umständen gebotene Sorgfalt angewendet hat.
 Für die Steuern einer aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtigen juristischen Person haften solidarisch bis zum Betrag des Reinerlöses
 Personen, die
 a) Geschäftsbetriebe oder Betriebsstätten im Kanton auflösen;
-b) Grundstücke im Kanton oder durch solche Grundstücke gesicherte
-Forderungen veräussern oder verwerten.
-3
-Für die Steuern ausländischer Handelsgesellschaften und anderer ausländischer Personengesamtheiten ohne juristische Persönlichkeit haften die Teilhabenden solidarisch.
 
 35
 
 632.1
+b)
+
+Grundstücke im Kanton oder durch solche Grundstücke gesicherte
+Forderungen veräussern oder verwerten.
+3
+Für die Steuern ausländischer Handelsgesellschaften und anderer ausländischer Personengesamtheiten ohne juristische Persönlichkeit haften die Teilhabenden solidarisch.
 § 57
 Ausnahmen von der Steuerpflicht
 1
@@ -1429,7 +1451,7 @@ und unwiderruflich diesen Zwecken gewidmet sind;
 i) * die ausländischen Staaten für ihre inländischen, ausschliesslich dem
 unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht
 befreiten institutionellen Begünstigten nach Artikel 2 Absatz 1 des
-Gaststaatgesetzes vom 22. Juni 20071) (GSG) für die Liegenschaften,
+Gaststaatgesetzes vom 22. Juni 2007 8) (GSG) für die Liegenschaften,
 die Eigentum der institutionellen Begünstigten sind und die von deren
 Dienststellen benützt werden;
 j) * die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren
@@ -1455,13 +1477,12 @@ dem Saldo der Erfolgsrechnung;
 allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen Teilen des Geschäftsergebnisses, die nicht zur Deckung von geschäftsmässig begründetem Aufwand verwendet werden, wie insbesondere:
 a) Kosten für die Anschaffung, Herstellung oder Wertvermehrung
 von Gegenständen des Anlagevermögens;
-b) geschäftsmässig nicht oder nicht mehr begründete Abschreibungen, Wertberichtigungen, Rückstellungen und Rücklagen gemäss
-§ 60 Bst. e;
+b) geschäftsmässig nicht oder nicht mehr begründete Abschreibungen, Wertberichtigungen, Rückstellungen und Rücklagen gemäss § 60 Bst. e;
 c) Einlagen in die Reserven;
 d) Einzahlungen auf das Eigenkapital aus Mitteln der juristischen
 Person, soweit sie nicht aus als Gewinn versteuerten Reserven
 erfolgen;
-1)
+8)
 
 SR 192.12
 
@@ -1520,7 +1541,7 @@ voneinander, die Dokumentationspflichten, den Beginn und das Ende der
 ermässigten Besteuerung sowie die Behandlung der Verluste aus Patenten
 und vergleichbaren Rechten gelten Art. 24a Abs. 1 und 2 sowie Art. 24b
 Abs. 4 des Bundesgesetzes über die Harmonisierung der direkten Steuern
-der Kantone und Gemeinden1) sowie die bundesrätlichen Ausführungsbestimmungen sinngemäss.
+der Kantone und Gemeinden9) sowie die bundesrätlichen Ausführungsbestimmungen sinngemäss.
 § 59b *
 Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
 1
@@ -1529,7 +1550,7 @@ diese nicht der Gewinnsteuer. Nicht aufgedeckt werden dürfen stille Reserven ei
 mindestens 10 Prozent am Grund- oder Stammkapital oder am Gewinn und
 an den Reserven einer anderen Gesellschaft.
 
-1)
+9)
 
 SR 642.14
 
@@ -1563,8 +1584,8 @@ oder der tatsächlichen Verwaltung ins Ausland.
 Berechnung des Reingewinns – Geschäftsmässig begründeter
 Aufwand
 1
-Zum geschäftsmässig begründeten Aufwand gehören auch:
-a) sämtliche Steuern, nicht aber Steuerbussen;
+Zum geschäftsmässig begründeten Aufwand gehören auch *
+a) * sämtliche Steuern;
 b) die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen
 Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 c) * die freiwilligen Leistungen von Geld und übrigen Vermögenswerten
@@ -1581,7 +1602,20 @@ Dritte bis zu 10 Prozent des steuerbaren Reingewinns, insgesamt jedoch höchsten
 
 632.1
 f) * die Kosten der berufsorientierten Aus- und Weiterbildung des eigenen
-Personals, einschliesslich Umschulungskosten.
+Personals, einschliesslich Umschulungskosten;
+g) * gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
+2
+Nicht zum geschäftsmässig begründeten Aufwand gehören insbesondere *
+a) Zahlungen von Bestechungsgeldern im Sinne des schweizerischen
+Strafrechts;
+b) Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+c) Bussen;
+d) finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+3
+Sind Sanktionen nach Abs. 2 Bst. c und d von einer ausländischen Strafoder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn *
+a) die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+b) die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare
+unternommen hat, um sich rechtskonform zu verhalten.
 § 60a *
 Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
 1
@@ -1591,7 +1625,7 @@ Prozent über den geschäftsmässig begründeten Forschungs- und Entwicklungsauf
 Für die Definition des Forschungs- und Entwicklungsaufwands sowie der
 zum erhöhten Abzug berechtigenden Aufwendungen gelten Art. 25a Absatz
 1–3 des Bundesgesetzes über die Harmonisierung der direkten Steuern der
-Kantone und Gemeinden1) sinngemäss.
+Kantone und Gemeinden10) sinngemäss.
 3
 Ist die Auftraggeberin oder der Auftraggeber der Forschung und Entwicklung abzugsberechtigt, so steht der Auftragnehmerin oder dem Auftragnehmer dafür kein Abzug zu.
 § 60b *
@@ -1601,7 +1635,16 @@ Die gesamte steuerliche Ermässigung nach § 59a, § 60a und § 240a Abs. 2
 beträgt maximal 70 Prozent des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag nach § 67 ausgeklammert wird,
 und vor Abzug der vorgenommenen Ermässigungen. Es dürfen zudem weder aus den einzelnen Ermässigungen noch aus der gesamten steuerlichen
 Ermässigung Verlustvorträge resultieren.
+
+10)
+
+SR 642.14
+
+41
+
+632.1
 2
+
 Allfällige Abzugsüberschüsse gemäss Abs. 1 sind in folgender Reihenfolge zu kürzen:
 1.
 Zusätzlicher Abzug für Forschungs- und Entwicklungsaufwand
@@ -1617,17 +1660,7 @@ Kein steuerbarer Reingewinn entsteht durch:
 a) Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich Aufgelder und Leistungen à fonds perdu;
 b) Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder
 einer Betriebsstätte innerhalb der Schweiz, soweit keine Veräusserungen oder buchmässigen Aufwertungen vorgenommen werden;
-1)
-
-SR 642.14
-
-41
-
-632.1
-c)
-
-Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
-
+c) Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
 § 62 *
 Umwandlungen, Zusammenschlüsse, Teilungen
 1
@@ -1636,15 +1669,19 @@ insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, sowe
 Gewinnsteuer massgeblichen Werte übernommen werden:
 a) bei der Umwandlung in eine Personenunternehmung oder in eine
 andere juristische Person;
-b) bei der Auf- oder Abspaltung einer juristischen Person, sofern ein oder
-mehrere Betriebe oder Teilbetriebe übertragen werden und soweit die
-nach der Spaltung bestehenden juristischen Personen einen Betrieb
-oder Teilbetrieb weiterführen;
+b) bei der Auf- oder Abspaltung einer juristischen Person, sofern ein
+oder mehrere Betriebe oder Teilbetriebe übertragen werden und soweit die nach der Spaltung bestehenden juristischen Personen einen
+Betrieb oder Teilbetrieb weiterführen;
 c) beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
 d) bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische
 Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20 Prozent am Grund- oder
 Stammkapital beteiligt ist.
+
+42
+
+632.1
 2
+
 Bei einer Übertragung auf eine Tochtergesellschaft nach § 62 Abs.1 Bst. d
 werden die übertragenen stillen Reserven im Verfahren nach den §§ 144 ff.
 nachträglich besteuert, soweit während den der Umstrukturierung folgenden
@@ -1656,15 +1693,10 @@ indirekt gehaltene Beteiligungen von mindestens 20 Prozent am Grundoder Stammkap
 Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen werden. Vorbehalten bleiben:
 a) * die Übertragung auf eine Tochtergesellschaft nach § 62 Abs. 1 Bst. d.
 b) * …
-42
-
-632.1
 4
-
 Werden im Fall einer Übertragung nach § 62 Abs. 3 während der nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder wird
 während dieser Zeit die einheitliche Leitung aufgegeben, so werden die
-übertragenen stillen Reserven im Verfahren nach den §§ 144 ff. nachträglich
-besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen. Die im
+übertragenen stillen Reserven im Verfahren nach den §§ 144 ff. nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen. Die im
 Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für
 die Nachsteuer solidarisch.
 5
@@ -1675,8 +1707,16 @@ allfälliger Buchgewinn auf der Beteiligung wird besteuert.
 1
 Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig,
 soweit sie buchmässig oder, bei vereinfachter Buchführung nach Art. 957
-Abs. 2 des Obligationenrechts1), in besonderen Abschreibungstabellen ausgewiesen sind. *
+Abs. 2 des Obligationenrechts11), in besonderen Abschreibungstabellen ausgewiesen sind. *
+11)
+
+SR 220
+
+43
+
+632.1
 2
+
 Abschreibungen werden in der Regel nach dem tatsächlichen Wert des
 Vermögensteils und nach der voraussichtlichen Gebrauchsdauer festgelegt.
 3
@@ -1684,8 +1724,7 @@ Abschreibungen auf Aktiven, die zum Ausgleich von Verlusten aufgewertet wurden, 
 nach § 65 verrechenbar gewesen wären.
 4
 Wertberichtigungen sowie Abschreibungen auf den Gestehungskosten von
-Beteiligungen, welche die Voraussetzungen von § 67 Abs. 4 Bst. b) erfüllen,
-werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr begründet sind. *
+Beteiligungen, welche die Voraussetzungen von § 67 Abs. 4 Bst. b) erfüllen, werden dem steuerbaren Gewinn zugerechnet, soweit sie nicht mehr begründet sind. *
 § 63
 Ersatzbeschaffungen
 1
@@ -1694,15 +1733,7 @@ so können die stillen Reserven auf die als Ersatz erworbenen Anlagegüter
 übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in
 der Schweiz befinden. Vorbehalten bleibt die Besteuerung beim Ersatz von
 Liegenschaften durch Gegenstände des beweglichen Vermögens. *
-1)
-
-SR 220
-
-43
-
-632.1
 1bis
-
 Beim Ersatz von Beteiligungen können die stillen Reserven auf eine
 neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung
 mindestens 10 Prozent des Grund- oder Stammkapitals oder mindestens
@@ -1727,7 +1758,11 @@ Mitgliederbeiträge an Vereine und Einlagen in das Vermögen von Stiftungen werd
 Von den steuerbaren Erträgen der Vereine können die zu deren Erzielung
 erforderlichen Aufwendungen in vollem Umfang abgezogen werden, andere
 Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.
+44
+
+632.1
 3
+
 Die kollektiven Kapitalanlagen mit direktem Grundbesitz unterliegen der
 Gewinnsteuer für den Ertrag aus direktem Grundbesitz. *
 § 64a *
@@ -1740,12 +1775,7 @@ Verluste
 1
 Vom Reingewinn der Steuerperiode können Verluste aus sieben der Steuerperiode vorangegangenen Geschäftsjahren abgezogen werden, soweit sie
 bei der Berechnung des steuerbaren Reingewinnes dieser Jahre nicht berücksichtigt werden konnten.
-
-44
-
-632.1
 2
-
 Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung, die nicht Kapitaleinlagen gemäss § 61 Bst. a sind, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden sind
 und noch nicht mit Gewinnen verrechnet werden konnten.
 3
@@ -1768,7 +1798,11 @@ b) * …
 2
 Bei beschränkter Steuerpflicht gemäss § 53 werden die im Kanton steuerbaren Werte zu dem Steuersatz besteuert, der dem gesamten Gewinn und
 Kapital entspricht. Vorbehalten bleibt Abs. 3.
+45
+
+632.1
 3
+
 Steuerpflichtige ohne Sitz oder tatsächliche Verwaltung in der Schweiz
 entrichten die Steuern für Geschäftsbetriebe und Betriebsstätten im Kanton
 zu dem Steuersatz, der dem im Kanton erzielten Gewinn und dem im
@@ -1777,10 +1811,6 @@ Kanton gelegenen Kapital entspricht.
 Die Gewinnsteuer der Vereine, Stiftungen, Korporationen und mit diesen
 vergleichbaren Personengemeinschaften sowie der übrigen juristischen Personen beträgt 3,5 Prozent des Reingewinns. Gewinne unter 10'000 Franken
 werden nicht besteuert. *
-
-45
-
-632.1
 § 67
 
 Gesellschaften mit Beteiligungen – Gemischte
@@ -1790,7 +1820,10 @@ Ist eine Kapitalgesellschaft oder Genossenschaft zu mindestens 10 Prozent
 am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer
 anderen Gesellschaft beteiligt oder haben ihre Beteiligungsrechte einen Verkehrswert von mindestens 1 Million Franken, so ermässigt sich die Gewinnsteuer im Verhältnis des Nettoertrages aus den Beteiligungsrechten zum gesamten Reingewinn. *
 2
-Der Nettoertrag aus Beteiligungen entspricht dem Ertrag dieser Beteiligungen, vermindert um die anteiligen Finanzierungskosten sowie um die anteiligen Verwaltungskosten von 5 Prozent; der Nachweis der tatsächlichen Verwaltungskosten bleibt vorbehalten. Als Finanzierungskosten gelten Schuldzinsen sowie weitere Kosten, die wirtschaftlich den Schuldzinsen gleichzustellen sind.
+Der Nettoertrag aus Beteiligungen entspricht dem Ertrag dieser Beteiligungen, vermindert um die anteiligen Finanzierungskosten sowie um die anteiligen Verwaltungskosten von 5 Prozent; der Nachweis der tatsächlichen
+Verwaltungskosten bleibt vorbehalten. Als Finanzierungskosten gelten
+Schuldzinsen sowie weitere Kosten, die wirtschaftlich den Schuldzinsen
+gleichzustellen sind.
 3
 Der Ertrag aus einer Beteiligung wird bei der Berechnung der Ermässigung nur berücksichtigt, soweit auf der gleichen Beteiligung zu Lasten des
 steuerbaren Reingewinnes keine Abschreibung vorgenommen wird, die mit
@@ -1798,19 +1831,19 @@ der Gewinnausschüttung im Zusammenhang steht.
 4
 Kapitalgewinne werden bei der Berechnung der Ermässigung berücksichtigt,
 a) soweit der Veräusserungserlös die Gestehungskosten übersteigt;
-b) * wenn die veräusserte Beteiligung mindestens 10 Prozent des Grundoder Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines
-Jahres im Besitz der veräussernden Kapitalgesellschaft oder Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, so kann die Ermässigung für jeden folgenden Teilveräusserungsgewinn nur beansprucht werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem Verkauf einen Verkehrswert
-von mindestens 1 Million Franken hatten.
-Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn
-des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten.
 
 46
 
 632.1
+b) * wenn die veräusserte Beteiligung mindestens 10 Prozent des Grundoder Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines
+Jahres im Besitz der veräussernden Kapitalgesellschaft oder Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung
+unter 10 Prozent, so kann die Ermässigung für jeden folgenden Teilveräusserungsgewinn nur beansprucht werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem Verkauf einen Verkehrswert
+von mindestens 1 Million Franken hatten.
+Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn
+des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten.
 5
-
 Bei Konzernobergesellschaften von systemrelevanten Banken nach Art. 7
-Abs. 1 des Bundesgesetzes über die Banken und Sparkassen vom 8. November 1934 (BankG)1) werden für die Berechnung des Nettoertrags nach
+Abs. 1 des Bundesgesetzes über die Banken und Sparkassen vom 8. November 1934 (BankG)12) werden für die Berechnung des Nettoertrags nach
 Abs. 2 die Finanzierungskosten und die Forderung in der Bilanz aus konzernintern weitergegebenen Mitteln folgender Anleihen nicht berücksichtigt: *
 a) Pflichtwandelanleihen und Anleihen mit Forderungsverzicht nach Art.
 11 Abs. 4 BankG; und
@@ -1834,6 +1867,13 @@ Sinne der Art. 28–32 BankG.
 Grundsatz
 1
 Gegenstand der Kapitalsteuer ist das Eigenkapital.
+12)
+
+SR 952.0
+
+47
+
+632.1
 § 72
 
 Kapitalgesellschaften, Genossenschaften und kommerziell
@@ -1850,13 +1890,6 @@ nach § 59a sowie auf Darlehen an Konzerngesellschaften entfällt, wird mit
 2 Prozent in die Bemessung einbezogen. *
 2
 Steuerbar ist mindestens das einbezahlte Aktien-, Grund- oder Stammkapital, einschliesslich des einbezahlten Partizipationskapitals.
-1)
-
-SR 952.0
-
-47
-
-632.1
 § 73
 
 Kapitalgesellschaften, Genossenschaften und kommerziell
@@ -1883,9 +1916,14 @@ Steuertarife
 1
 Die Kapitalsteuer beträgt für Kapitalgesellschaften, Genossenschaften und
 Stiftungen mit überwiegend kommerzieller Tätigkeit 0,5 Promille des steuerbaren Eigenkapitals. *
+
+48
+
+632.1
 2
+
 Die Kapitalsteuer der Vereine, Stiftungen, Korporationen und mit diesen
-vergleichbaren Personengemeinschaften sowie der übrigen juristischen Personen beträgt 0,5 Promille. Vom Eigenkapital sind 80 000 Franken steuerfrei.
+vergleichbaren Personengemeinschaften sowie der übrigen juristischen Personen beträgt 0,5 Promille. Vom Eigenkapital sind 200 000 Franken steuerfrei. *
 
 1.2.4. Zeitliche Bemessung
 § 76
@@ -1894,12 +1932,7 @@ Steuerperiode
 Die Steuern vom Reingewinn und vom Eigenkapital werden für jede Steuerperiode festgesetzt und erhoben.
 2
 Als Steuerperiode gilt das Geschäftsjahr.
-
-48
-
-632.1
 3
-
 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden. Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung des Sitzes, der
 Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland
 sowie bei Abschluss der Liquidation.
@@ -1907,6 +1940,9 @@ sowie bei Abschluss der Liquidation.
 Bemessung des Reingewinns
 1
 Der steuerbare Reingewinn bemisst sich nach dem Ergebnis der Steuerperiode.
+1a
+Lautet der Geschäftsabschluss auf eine ausländische Währung, ist der
+steuerbare Reingewinn in Franken umzurechnen. Massgebend ist der durchschnittliche Devisenkurs (Verkauf) der Steuerperiode. *
 2
 Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die Verwaltung, einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland, so
 werden die noch nicht als Gewinn versteuerten stillen Reserven zusammen
@@ -1916,9 +1952,14 @@ Bemessung des Eigenkapitals
 1
 Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der
 Steuerperiode.
+1a
+Lautet der Geschäftsabschluss auf eine ausländische Währung, ist das
+steuerbare Eigenkapital in Franken umzurechnen. Massgebend ist der Devisenkurs (Verkauf) am Ende der Steuerperiode. *
 2
 Die Kapitalsteuer wird auf der Grundlage eines ordentlichen Geschäftsjahres von 12 Monaten festgelegt. Bei über- oder unterjährigen Geschäftsabschlüssen wird eine der Dauer des Geschäftsjahres entsprechende anteilsmässige Kapitalsteuer erhoben.
+49
 
+632.1
 1.2.5. Mindeststeuer *
 § 78a *
 Mindeststeuer
@@ -1928,17 +1969,13 @@ kommerzieller Tätigkeit entrichten eine jährliche Mindeststeuer (einfache
 Kantonssteuer) von 250 Franken, soweit ihre Steuerleistung gemäss den
 vorstehenden Bestimmungen die Höhe dieser Mindeststeuer nicht erreicht.
 
-49
-
-632.1
 1.3. Quellensteuer für natürliche und juristische Personen
 1.3.1. Natürliche Personen mit steuerrechtlichem Wohnsitz oder
 Aufenthalt im Kanton
 § 79
 Geltungsbereich
 1
-Arbeitnehmende ohne Niederlassungsbewilligung, die im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen
-aus unselbstständiger Erwerbstätigkeit der Quellensteuer. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 37bis unterstehen. *
+Arbeitnehmende ohne Niederlassungsbewilligung, die im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit der Quellensteuer. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 37bis unterstehen. *
 2
 Eheleute, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn ein Eheteil das Schweizer Bürgerrecht
 oder die Niederlassungsbewilligung besitzt. *
@@ -1954,8 +1991,17 @@ Arbeitgebenden getragenen Kosten der berufsorientierten Aus- und
 Weiterbildung nach § 16 Abs. 1a;
 b) * die Ersatzeinkünfte; und
 c) * die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung
-(AHVG)1).
+(AHVG)13).
+
+13)
+
+50
+
+SR 831.10
+
+632.1
 3
+
 Naturalleistungen und Trinkgelder werden in der Regel nach den für die
 eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen
 bewertet.
@@ -1963,15 +2009,7 @@ bewertet.
 Quellensteuerabzug – Grundlage *
 1
 Die kantonale Steuerverwaltung berechnet den Quellensteuerabzug entsprechend den für die Einkommenssteuer geltenden Steuersätzen und Steuerfüssen. Er erhöht sich um die entsprechenden Ansätze für die direkte Bundessteuer. *
-1)
-
-50
-
-SR 831.10
-
-632.1
 2
-
 Der Anteil für die Gemeindesteuern berechnet sich nach dem gewogenen
 Mittel der Gemeindesteuern im Kanton.
 3
@@ -1990,13 +2028,20 @@ und Abzüge nach Abs. 1 sowie der Abzug bei Erwerbstätigkeit beider Eheteile (�
 Die Pauschalen nach Abs. 1 und Abs. 2 werden veröffentlicht. *
 3
 Die Berücksichtigung des 13. Monatslohns, von Gratifikationen, unregelmässiger Beschäftigung, Beschäftigung im Stundenlohn, Teilzeit- oder
-Nebenerwerb, Leistungen nach Art. 18 Abs. 3 AHVG 1) und satzbestimmenden Elementen erfolgt nach den Vorgaben der Eidgenössischen Steuerverwaltung (ESTV). Dies gilt ebenfalls für das Verfahren bei Tarifwechseln,
+Nebenerwerb, Leistungen nach Art. 18 Abs. 3 AHVG14) und satzbestimmenden Elementen erfolgt nach den Vorgaben der Eidgenössischen Steuerverwaltung (ESTV). Dies gilt ebenfalls für das Verfahren bei Tarifwechseln,
 rückwirkenden Gehaltsanpassungen und -korrekturen sowie bei Leistungen
 vor Beginn und nach Beendigung der Anstellung. *
 § 83 *
 
+14)
+
 …
 
+SR 831.10
+
+51
+
+632.1
 § 84
 
 Pflichten der Schuldnerin oder des Schuldners der steuerbaren
@@ -2007,17 +2052,7 @@ a) bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten u
 und Trinkgeldern) die geschuldete Steuer von der oder dem Arbeitnehmenden einzufordern;
 b) der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung
 über den Steuerabzug auszustellen;
-
-1)
-
-SR 831.10
-
-51
-
-632.1
-c)
-
-die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern,
+c) die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern,
 mit ihr hierüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren.
 2
 Der Quellensteuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem anderen Kanton steuerpflichtig ist. *
@@ -2041,7 +2076,12 @@ Finanzdepartement festgelegten Betrag erreicht oder übersteigt; oder
 b) * sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
 2
 Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer Person nach Abs. 1 in rechtlich und tatsächlich ungetrennter Ehe lebt. *
+
+52
+
+632.1
 3
+
 Personen mit Vermögen und Einkünften nach Abs. 1 Bst. b müssen das
 Formular für die Steuererklärung bis am 31. März des auf das Steuerjahr
 folgenden Jahres bei der kantonalen Steuerverwaltung verlangen. *
@@ -2053,13 +2093,9 @@ Die an der Quelle erhobene Steuer wird zinslos angerechnet. *
 Nachträgliche ordentliche Veranlagung – auf Antrag *
 1
 Personen, die nach § 79 Abs. 1 der Quellensteuer unterliegen und keine
-der Voraussetzungen nach § 86 Abs. 1 erfüllen, werden auf Antrag hin nachträglich im ordentlichen Verfahren veranlagt. *
-
-52
-
-632.1
+der Voraussetzungen nach § 86 Abs. 1 erfüllen, werden auf Antrag hin
+nachträglich im ordentlichen Verfahren veranlagt. *
 2
-
 Der Antrag erstreckt sich auch auf den Eheteil, der mit der Antragstellerin
 oder dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt. *
 3
@@ -2067,9 +2103,9 @@ Der Antrag muss bis am 31. März des auf das Steuerjahr folgenden Jahres
 eingereicht werden. Für Personen, die die Schweiz verlassen, endet die Frist
 für die Einreichung des Antrags im Zeitpunkt der Abmeldung. *
 4
-Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt die
-Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden
-Steuern des Bundes, des Kantons und der Gemeinde auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt. *
+Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt
+die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Bundes, des Kantons und der Gemeinde auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge
+gewährt. *
 5
 § 86 Abs. 4 und 5 ist anwendbar. *
 
@@ -2089,22 +2125,18 @@ Schiffes oder eines Luftfahrzeugs oder bei einem Transport auf der Strasse
 Lohn oder andere Vergütungen von einer oder einem Arbeitgebenden mit
 Sitz oder Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die
 Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffs. *
-3
-Steuerbar sind auch Leistungen nach Art. 18 Abs. 3 AHVG1). *
-4
-Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 37bis unterstehen. *
-
-1)
-
-SR 831.10
-
 53
 
 632.1
+3
+
+Steuerbar sind auch Leistungen nach Art. 18 Abs. 3 AHVG15). *
+4
+Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 37bis unterstehen. *
 § 89
 
-Kunstschaffende, Sportlerinnen und Sportler, Referentinnen und
-Referenten
+Kunstschaffende, Sportlerinnen und Sportler, Referentinnen
+und Referenten
 1
 Im Ausland wohnhafte Kunstschaffende (Bühne, Film, Rundfunk oder
 Fernsehen usw.), Musikerinnen und Musiker, Artistinnen und Artisten,
@@ -2142,16 +2174,20 @@ steuerpflichtig. *
 2
 Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung ausländischer Unternehmungen, welche im Kanton Betriebsstätten unterhalten, sind für die ihnen zu Lasten dieser Betriebsstätte ausgerichteten
 Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig. *
+15)
+
+54
+
+SR 831.10
+
+632.1
 3
+
 Als steuerbare Leistungen gelten die Bruttoeinkünfte einschliesslich aller
 Zulagen und Nebenbezüge. Dazu gehören auch die Entschädigungen, die
 nicht der steuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
 4
 Die Steuer beträgt 20 Prozent der Bruttoeinkünfte. *
-
-54
-
-632.1
 § 91
 Hypothekargläubigerinnen und -gläubiger
 1
@@ -2189,6 +2225,9 @@ aus privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannte
 im Kanton sind für diese Leistungen steuerpflichtig.
 2
 Die Steuer beträgt bei Renten 7 Prozent der Bruttoeinkünfte und bei Kapitalleistungen 5 Prozent der Leistung.
+55
+
+632.1
 § 93a *
 Empfängerinnen und Empfänger von Mitarbeiterbeteiligungen
 1
@@ -2196,9 +2235,6 @@ Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus
 Mitarbeiteroptionen gemäss § 16b Abs. 3 im Ausland wohnhaft sind, werden für den geldwerten Vorteil anteilmässig nach § 16d steuerpflichtig.
 2
 Die Steuer beträgt 20 Prozent des geldwerten Vorteils. *
-55
-
-632.1
 § 93b *
 Nachträgliche ordentliche Veranlagung auf Antrag
 1
@@ -2225,6 +2261,10 @@ Nachträgliche ordentliche Veranlagung von Amtes wegen
 Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, kann die kantonale Steuerverwaltung von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person verlangen.
 2
 Die Voraussetzungen nach Abs. 1 richten sich nach den Vorgaben des Eidgenössischen Finanzdepartements.
+
+56
+
+632.1
 § 94
 Abgegoltene Steuer
 1
@@ -2233,9 +2273,6 @@ Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge
 gewährt. *
 2
 Bei Zweiverdienerehepaaren kann eine Korrektur des steuersatzbestimmenden Erwerbseinkommens für den Eheteil vorgesehen werden. *
-56
-
-632.1
 § 95
 
 Pflichten der Schuldnerin oder des Schuldners der steuerbaren
@@ -2263,7 +2300,11 @@ Haftung
 1
 Die Schuldnerin oder der Schuldner der steuerbaren Leistung haftet für die
 Entrichtung der Quellensteuer.
+57
+
+632.1
 2
+
 Die mit der Organisation der Darbietungen gemäss § 89 Abs. 1 beauftragten Veranstaltenden sind für die Steuer solidarisch haftbar.
 § 97
 Verteilung der Steuer
@@ -2272,9 +2313,7 @@ Der Steuerbetrag wird nach Abzug der direkten Bundessteuer zwischen
 dem Kanton sowie der betreffenden Einwohner- und Kirchgemeinde im
 Verhältnis des kantonalen und der mittleren gemeindlichen Steuerfüsse zum
 Gesamtsteuerfuss aufgeteilt. *
-57
 
-632.1
 1.3.2.A. Örtliche Zuständigkeit und interkantonales Verhältnis *
 § 98
 Örtliche Zuständigkeit *
@@ -2294,7 +2333,8 @@ Kantons, in dem die Betriebstätte liegt;
 c) * für Personen nach § 89: nach dem Recht jenes Kantons, in dem die
 Person ihre Tätigkeit ausübt.
 2
-Ist die oder der Arbeitnehmende nach § 88 Wochenaufenthalterin oder Wochenaufenthalter, gilt Abs. 1 Bst. a sinngemäss. *
+Ist die oder der Arbeitnehmende nach § 88 Wochenaufenthalterin oder
+Wochenaufenthalter, gilt Abs. 1 Bst. a sinngemäss. *
 3
 Die Schuldnerin oder der Schuldner der steuerbaren Leistung überweist
 die Quellensteuer an den nach Abs. 1 zuständigen Kanton. *
@@ -2302,19 +2342,23 @@ die Quellensteuer an den nach Abs. 1 zuständigen Kanton. *
 Für die nachträgliche ordentliche Veranlagung ist zuständig: *
 a) für Arbeitnehmende nach Abs. 1 Bst. a: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht
 steuerrechtlichen Wohnsitz oder Aufenthalt hatte;
-b) für Personen nach Abs. 1 Bst. b: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht erwerbstätig war;
-c) für Arbeitnehmende nach Abs. 2: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht Wochenaufenthalt hatte.
+
+58
+
+632.1
+b)
+c)
+
+für Personen nach Abs. 1 Bst. b: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht erwerbstätig war;
+für Arbeitnehmende nach Abs. 2: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht Wochenaufenthalt hatte.
+
 § 99
 Interkantonales Verhältnis *
 1
 Der nach § 98 Abs. 4 zuständige Kanton hat Anspruch auf allfällige im
 Kalenderjahr an andere Kantone überwiesene Quellensteuerbeträge. Zu viel
 bezogene Steuern werden der oder dem Arbeitnehmenden zinslos zurückerstattet, zu wenig bezogene Steuern zinslos nachgefordert. *
-58
-
-632.1
 2
-
 Die Kantone leisten einander bei der Erhebung der Quellensteuer unentgeltliche Amts- und Rechtshilfe. *
 3
 …*
@@ -2335,6 +2379,10 @@ Stellenantritt auf dem hierfür vorgesehenen Formular zu melden. Bei elektronisc
 3
 Von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland
 kann verlangt werden, dass sie eine Vertretung in der Schweiz bezeichnet. *
+
+59
+
+632.1
 § 101
 Verfügung *
 1
@@ -2354,10 +2402,6 @@ der Steuerpflicht verlangen. *
 3
 Die Schuldnerin oder der Schuldner der steuerbaren Leistung bleibt bis
 zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben. *
-
-59
-
-632.1
 § 102
 Nachforderung und Rückerstattung
 1
@@ -2381,6 +2425,9 @@ Gegen einen Entscheid über die Quellensteuer können die steuerpflichtige
 Person und die Schuldnerin oder der Schuldner der steuerbaren Leistung
 Rechtsmittel gemäss den Bestimmungen der ordentlichen Veranlagung erheben (§§ 132 ff. und §§ 136 ff.).
 
+60
+
+632.1
 1.4. Verfahrensrecht
 1.4.1. Steuerbehörden
 § 104
@@ -2388,7 +2435,8 @@ Vollzug – Allgemein
 1
 Der Vollzug dieses Gesetzes obliegt, soweit nicht besondere Behörden bezeichnet sind, der kantonalen Steuerverwaltung.
 2
-Die Einwohnergemeinden arbeiten bei der Vorbereitung der Steuerveranlagungsgrundlagen gemäss Weisungen der kantonalen Steuerverwaltung mit.
+Die Einwohnergemeinden arbeiten bei der Vorbereitung der Steuerveranlagungsgrundlagen gemäss Weisungen der kantonalen Steuerverwaltung
+mit.
 3
 Die kantonale Steuerverwaltung untersteht der Aufsicht der Finanzdirektion.
 § 105
@@ -2396,11 +2444,7 @@ Vollzug – Direkte Bundessteuer
 1
 Die kantonale Steuerverwaltung vollzieht als kantonale Verwaltung für die
 direkte Bundessteuer das Bundesgesetz über die direkte Bundessteuer, soweit der Regierungsrat nicht andere Behörden bezeichnet.
-60
-
-632.1
 2
-
 Soweit das Verfahren nicht bundesrechtlich geregelt ist, gelten sinngemäss
 die Bestimmungen dieses Gesetzes.
 § 106
@@ -2422,6 +2466,9 @@ wirken auf Anfrage hin mit.
 3
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 
+61
+
+632.1
 1.4.2. Allgemeine Verfahrensgrundsätze
 § 107
 Amtspflichten – Ausstand
@@ -2439,10 +2486,6 @@ werden.
 3
 Ist ein Ausstandsgrund streitig, so entscheidet die vorgesetzte Behörde, bei
 Kollegialbehörden die Kollegialbehörde.
-
-61
-
-632.1
 § 108 *
 Amtspflichten – Geheimhaltungspflicht
 1
@@ -2458,7 +2501,12 @@ ist. Über entsprechende Begehren entscheidet die Finanzdirektion.
 Folgenden Behörden dürfen generell schriftliche Auskünfte aus den Steuerakten erteilt werden:
 a) den inländischen Strafuntersuchungsbehörden, den von diesen beauftragten Polizeiorganen bei Strafuntersuchungen sowie den inländischen Strafgerichten,
 b) den inländischen Zivilgerichten zur Beurteilung finanzieller Ansprüche bei ehe- und familienrechtlichen Verfahren,
-c) den inländischen Sozialdiensten zur Abklärung der Unterstützungspflicht von Verwandten,
+
+62
+
+632.1
+c) * den inländischen Sozialdiensten zur Abklärung der Unterstützungspflicht von Verwandten und zur Abklärung der Rückerstattungspflicht
+bezogener Sozialhilfe,
 d) den inländischen Gerichten zur Abklärung betr. Nachzahlung gestundeter oder Rückerstattung erlassener Prozesskosten zufolge Gewährung der unentgeltlichen Rechtspflege,
 e) den Organen der AHV, IV, EO, ALV und EL zur Abklärung der Beitragspflicht und der Leistungsansprüche,
 f)
@@ -2469,15 +2517,7 @@ sind, zur Abklärung der Bedürftigkeit.
 Die Auskunftserteilung in den Fällen von Abs. 4 Bst. e und f kann auch in
 elektronischer Form erfolgen.
 6
-Bei Abs. 2 bis 5 kommt § 5 des Datenschutzgesetzes 1) nicht zur Anwendung.
-
-1)
-
-62
-
-BGS 157.1
-
-632.1
+Bei Abs. 2 bis 5 kommt § 5 des Datenschutzgesetzes16) nicht zur Anwendung.
 § 109
 Amtspflichten – Amtshilfe unter Steuerbehörden
 1
@@ -2496,6 +2536,14 @@ den Steuerbehörden Mitteilung machen, wenn sie vermuten, dass eine unvollständ
 2
 Die gleiche Pflicht zur Amtshilfe haben Organe von Körperschaften und
 Anstalten, soweit sie Aufgaben der öffentlichen Verwaltung wahrnehmen.
+
+16)
+
+BGS 157.1
+
+63
+
+632.1
 § 110bis * Datenbearbeitung
 1
 Die Steuerverwaltung betreibt zur Erfüllung ihrer Aufgaben ein Informationssystem. Dieses kann auch besonders schützenswerte Personendaten enthalten, die steuerrechtlich wesentlich sind.
@@ -2504,24 +2552,24 @@ Zur Gewährung der Amtshilfe im Sinne der §§ 108 bis 110 können Daten
 einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt werden.
 Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden.
 3
-Bei Amtshilfe unter oder an Steuerbehörden sind alle diejenigen Daten von
-steuerpflichtigen Personen kostenlos weiterzugeben, die zur Veranlagung
-und Erhebung der Steuern dienen können, namentlich:
+Bei Amtshilfe unter oder an Steuerbehörden sind alle diejenigen Daten
+von steuerpflichtigen Personen kostenlos weiterzugeben, die zur Veranlagung und Erhebung der Steuern dienen können, namentlich:
 a) die Personalien;
 b) Angaben über den Zivilstand, den Wohn- und Aufenthaltsort, die Aufenthaltsbewilligung und die Erwerbstätigkeit;
 c) Rechtsgeschäfte;
 d) Leistungen des Gemeinwesens.
 4
 Im Übrigen sind, soweit dieses Gesetz keine abweichenden Vorschriften
-enthält, die Bestimmungen des kantonalen Datenschutzgesetzes 1) anwendbar.
-
-1)
-
-BGS 157.1
-
-63
-
-632.1
+enthält, die Bestimmungen des kantonalen Datenschutzgesetzes 17) anwendbar.
+§ 110ter * Elektronische Verfahren
+1
+Die Steuerverwaltung bietet die Einreichung der Steuererklärung sowie
+weiterer Eingaben in elektronischer Form an. Wo die Unterzeichnung gesetzlich vorgesehen ist, kann anstelle der Unterzeichnung eine elektronische
+Bestätigung der Angaben durch die steuerpflichtige Person erfolgen.
+2
+Mit dem Einverständnis der steuerpflichtigen Person kann ihr die Steuerverwaltung Dokumente in elektronischer Form zustellen.
+3
+Das elektronische Verfahren, insbesondere die Sicherstellung der Authentizität und Integrität der übermittelten Daten, richtet sich nach § 121 Abs. 1.
 § 111
 Verfahrensrechtliche Stellung der Eheleute
 1
@@ -2530,7 +2578,15 @@ nach diesem Gesetz der steuerpflichtigen Person zukommenden Verfahrensrechte und
 2
 Sie unterschreiben die Steuererklärung gemeinsam. Ist diese nur von einem der beiden Eheteile unterzeichnet, so wird dem nichtunterzeichnenden
 Eheteil eine Frist eingeräumt. Nach deren unbenutztem Ablauf wird die vertragliche Vertretung unter Eheleuten angenommen.
+17)
+
+64
+
+BGS 157.1
+
+632.1
 3
+
 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn
 ein Eheteil innert Frist handelt.
 4
@@ -2561,10 +2617,6 @@ Die von der steuerpflichtigen Person angebotenen Beweise müssen abgenommen werd
 2
 Auf Verlangen der steuerpflichtigen Person ist dieser die Gelegenheit zu
 geben, ihre Begehren mündlich zu begründen und die Beweise vorzulegen.
-
-64
-
-632.1
 § 114
 
 Verfahrensrechte der steuerpflichtigen Person – Eröffnung von
@@ -2576,6 +2628,9 @@ Ist der Aufenthalt einer steuerpflichtigen Person unbekannt oder befindet
 sie sich im Ausland, ohne in der Schweiz eine Vertretung zu haben, so kann
 ihr eine Verfügung oder ein Entscheid rechtswirksam durch Publikation im
 kantonalen Amtsblatt eröffnet werden.
+65
+
+632.1
 § 115
 
 Verfahrensrechte der steuerpflichtigen Person – Vertragliche
@@ -2601,23 +2656,21 @@ Vertretung
 1
 Die Steuerbehörden können von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie eine Vertretung in der Schweiz
 bezeichnet.
-
-65
-
-632.1
 § 117
 Fristen – Allgemein
 1
 In diesem Gesetz vorgesehene Fristen beginnen mit dem auf die Eröffnung
-der Verfügung oder des Entscheides folgenden Tage. Sie gilt als eingehalten,
-wenn die Eingabe am letzten Tag der Frist bei der Veranlagungsbehörde eingegangen ist oder der schweizerischen Post übergeben wurde.
+der Verfügung oder des Entscheides folgenden Tage. Sie gilt als eingehalten, wenn die Eingabe am letzten Tag der Frist bei der Veranlagungsbehörde eingegangen ist oder der schweizerischen Post übergeben wurde.
 2
 Fällt der letzte Tag auf einen Samstag, Sonntag oder staatlich anerkannten
 Feiertag, so läuft die Frist am nächstfolgenden Werktag ab.
 3
 Eine unzuständige Amtsstelle überweist die bei ihr eingereichten Eingaben
-ohne Verzug der zuständigen Behörde. Die Frist zur Einreichung der Eingabe gilt als eingehalten, wenn diese am letzten Tag der Frist bei der unzuständigen Amtsstelle eingegangen ist oder der schweizerischen Post übergeben
-wurde.
+ohne Verzug der zuständigen Behörde. Die Frist zur Einreichung der Eingabe gilt als eingehalten, wenn diese am letzten Tag der Frist bei der unzuständigen Amtsstelle eingegangen ist oder der schweizerischen Post übergeben wurde.
+
+66
+
+632.1
 § 118
 Fristen – Rechtsmittelfristen
 1
@@ -2645,12 +2698,7 @@ auferlegt.
 2
 Der obsiegenden steuerpflichtigen Person werden die Kosten ganz oder
 teilweise auferlegt, wenn sie bei pflichtgemässem Verhalten schon im Veranlagungs- oder Einspracheverfahren zu ihrem Recht gekommen wäre.
-
-66
-
-632.1
 3
-
 Der obsiegenden steuerpflichtigen Person wird für die Vertretung durch
 eine Fachperson eine angemessene Entschädigung zugesprochen.
 4
@@ -2660,15 +2708,17 @@ Vorbehalt des Verwaltungsrechtspflegegesetzes
 1
 Die Bestimmungen des Gesetzes über die Rechtspflege in Verwaltungssachen sind unter Vorbehalt der Regelung in diesem Gesetz sinngemäss anwendbar.
 2
-Die Bestimmungen des Gesetzes über die Rechtspflege in Verwaltungssachen über die elektronische Übermittlung von Eingaben und Entscheiden,
-den Zugriff auf eigene Geschäftsfälle und Daten sowie die elektronische
-Akteneinsicht sind unmittelbar anwendbar. *
+…*
 § 122
 Verjährung – Veranlagungsverjährung
 1
 Das Recht, eine Steuer zu veranlagen, verjährt fünf Jahre nach Ablauf der
 Steuerperiode.
+67
+
+632.1
 2
+
 Die Verjährung beginnt nicht oder steht still
 a) während eines Einsprache-, Rekurs-, Beschwerde- oder Revisionsverfahrens;
 b) solange die Steuerforderung sichergestellt oder gestundet ist;
@@ -2683,10 +2733,6 @@ c) der Einreichung eines Erlassgesuches;
 d) der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung oder wegen Steuervergehens.
 4
 Das Recht, eine Steuer zu veranlagen, ist 15 Jahre nach Ablauf der Steuerperiode auf jeden Fall verjährt.
-
-67
-
-632.1
 § 123
 Verjährung – Bezugsverjährung
 1
@@ -2705,7 +2751,12 @@ Aufgaben der Veranlagungsbehörden
 Die Veranlagungsbehörden stellen zusammen mit der steuerpflichtigen
 Person die für eine vollständige und richtige Besteuerung massgebenden
 tatsächlichen und rechtlichen Verhältnisse fest.
+
+68
+
+632.1
 2
+
 Sie können insbesondere Sachverständige beiziehen, Augenscheine durchführen, Geschäftsbücher und Belege an Ort und Stelle einsehen sowie mit
 deren Einverständnis Zeuginnen und Zeugen einvernehmen.
 § 125
@@ -2715,22 +2766,16 @@ Die steuerpflichtige Person wird durch öffentliche Bekanntgabe oder Zustellung 
 steuerpflichtige Person, die kein Formular erhält, muss es bei der zuständigen Behörde verlangen.
 2
 Das Formular für die Steuererklärung ist wahrheitsgemäss und vollständig
-auszufüllen und mit der persönlichen Unterschrift der steuerpflichtigen Person oder derjenigen der Vertretung zu versehen sowie samt den vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde einzureichen. Zulässig
-ist auch die Einreichung der Steuererklärung in anderer, von der kantonalen
-Steuerverwaltung autorisierten Form.
+auszufüllen und samt den vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde einzureichen. Zulässig ist auch die Einreichung der Steuererklärung in anderer, von der kantonalen Steuerverwaltung autorisierten
+Form. Bei Einreichung in Papierform ist die Steuererklärung mit der persönlichen Unterschrift der steuerpflichtigen Person oder derjenigen der Vertretung zu versehen. Der Regierungsrat regelt die Einzelheiten der elektronischen Einreichung der Steuererklärung. *
 3
 Die steuerpflichtige Person, welche die Steuererklärung nicht oder mangelhaft ausgefüllt einreicht, wird aufgefordert, das Versäumte innert angemessener Frist nachzuholen.
-
-68
-
-632.1
 4
-
 Bei verspäteter Einreichung und bei verspäteter Rückgabe einer der steuerpflichtigen Person zur Ergänzung zurückgesandten Steuererklärung ist die
 Fristversäumnis zu entschuldigen, wenn die steuerpflichtige Person nachweist, dass sie durch Militärdienst, Landesabwesenheit, Krankheit oder
 andere erhebliche Gründe an der rechtzeitigen Einreichung oder Rückgabe
-verhindert war und dass sie das Versäumte innert 30 Tagen nach Wegfall der
-Hinderungsgründe nachgeholt hat.
+verhindert war und dass sie das Versäumte innert 30 Tagen nach Wegfall
+der Hinderungsgründe nachgeholt hat.
 § 126
 
 Pflichten der steuerpflichtigen Person – Beilagen zur
@@ -2739,15 +2784,20 @@ Steuererklärung
 Natürliche Personen müssen der Steuererklärung insbesondere beilegen:
 a) Lohnausweise über alle Einkünfte aus unselbstständiger Erwerbstätigkeit;
 b) Ausweise über Rentenbezüge;
-c) Ausweise über Bezüge als Mitglied der Verwaltung oder eines anderen
-Organs einer juristischen Person;
+c) Ausweise über Bezüge als Mitglied der Verwaltung oder eines anderen Organs einer juristischen Person;
 d) Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden;
-e) Bescheinigungen über geleistete Beiträge an Einrichtungen der beruflichen Vorsorge und an die ihr gleichgestellten anderen Vorsorgeformen, sofern diese nicht mit dem Lohnausweis bescheinigt sind.
+
+69
+
+632.1
+e)
+
+Bescheinigungen über geleistete Beiträge an Einrichtungen der beruflichen Vorsorge und an die ihr gleichgestellten anderen Vorsorgeformen, sofern diese nicht mit dem Lohnausweis bescheinigt sind.
 2
 Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit
 und juristische Personen müssen der Steuererklärung die unterzeichneten
 Jahresrechnungen (Bilanzen inkl. gesetzlich vorgeschriebenem Anhang, Erfolgsrechnungen) der Steuerperiode oder, bei vereinfachter Buchführung
-nach Art. 957 Abs. 2 des Obligationenrechts1), Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen
+nach Art. 957 Abs. 2 des Obligationenrechts18), Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen
 und Privateinlagen der Steuerperiode beilegen. *
 § 127
 
@@ -2759,20 +2809,11 @@ Die steuerpflichtige Person muss alles tun, um eine vollständige und richtige V
 Sie muss auf Verlangen der Veranlagungsbehörde insbesondere mündlich
 oder schriftlich Auskunft erteilen und Geschäftsbücher, Belege und weitere
 Bescheinigungen sowie Urkunden über den Geschäftsverkehr vorlegen.
-
-1)
-
-SR 220
-
-69
-
-632.1
 3
-
 Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit
 und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren.
 Die Art und Weise der Führung und der Aufbewahrung richtet sich nach
-dem Obligationenrecht2) (Art. 957, 957a, 958 und 958a bis 958f OR). *
+dem Obligationenrecht19) (Art. 957, 957a, 958 und 958a bis 958f OR). *
 § 128
 Bescheinigungspflicht Dritter
 1
@@ -2787,8 +2828,19 @@ c) Gläubigerinnen und Gläubiger sowie Schuldnerinnen und Schuldner
 d) Versichernde über den Rückkaufswert von Versicherungen und über
 die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten
 Leistungen;
-e) Stiftungen über die Leistungen an Begünstigte;
+18)
+19)
+
+70
+
+SR 220
+SR 220
+
+632.1
+e)
 f)
+
+Stiftungen über die Leistungen an Begünstigte;
 Einrichtungen der beruflichen Vorsorge, Versicherungseinrichtungen
 und Bankstiftungen über Beiträge und Leistungen aufgrund von Vorsorgeverhältnissen;
 g) Treuhänderinnen und Treuhänder, Vermögensverwaltende, Pfandgläubigerinnen und -gläubiger, Beauftragte und andere Personen, die Vermögen der steuerpflichtigen Person in Besitz oder in Verwaltung haben oder hatten, über dieses Vermögen und seine Erträgnisse;
@@ -2802,27 +2854,24 @@ Auskunfts- und Meldepflicht Dritter
 Gesellschafterinnen und Gesellschafter, Mit- und Gesamteigentümerinnen
 oder -eigentümer müssen auf Verlangen den Steuerbehörden über ihr
 Rechtsverhältnis zur steuerpflichtigen Person Auskunft erteilen, insbesondere über deren Anteile, Ansprüche und Bezüge.
-2)
-
-70
-
-SR 220
-
-632.1
 2
-
 Der kantonalen Steuerverwaltung müssen für jede Steuerperiode eine Bescheinigung einreichen:
-a) die juristischen Personen über die den Mitgliedern der Verwaltung und
-anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten Leistungen ein;
+a) die juristischen Personen über die den Mitgliedern der Verwaltung
+und anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten
+Leistungen ein;
 b) die Einrichtungen der beruflichen Vorsorge und der gebundenen
 Selbstvorsorge über die den Vorsorgenehmenden oder Begünstigten
 erbrachten Leistungen;
 c) die einfachen Gesellschaften und Personengesellschaften über alle
-Verhältnisse, die für die Veranlagung der Teilhabenden von Bedeutung
-sind, insbesondere über ihren Anteil an Einkommen und Vermögen
-der Gesellschaft;
-d) * die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgebend sind;
-e) * die Arbeitgebenden, die ihren Arbeitnehmenden Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben; die vom Bundesrat gestützt auf Art. 129 Abs. 1 lit. d des Bundesgesetzes über die direkte Bundessteuer1) erlassenen Bestimmungen
+Verhältnisse, die für die Veranlagung der Teilhabenden von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft;
+d) * die kollektiven Kapitalanlagen mit direktem Grundbesitz über die
+Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und
+dessen Erträge massgebend sind;
+
+71
+
+632.1
+e) * die Arbeitgebenden, die ihren Arbeitnehmenden Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben; die vom Bundesrat gestützt auf Art. 129 Abs. 1 lit. d des Bundesgesetzes über die direkte Bundessteuer 20) erlassenen Bestimmungen
 gelten sinngemäss.
 
 1.4.3.2. Veranlagung
@@ -2836,15 +2885,8 @@ Die steuerpflichtige Person ist berechtigt, ihre Steuererklärung vor der
 kantonalen Steuerverwaltung mündlich zu vertreten.
 3
 Hat die steuerpflichtige Person trotz Mahnung ihre Verfahrenspflichten
-nicht erfüllt oder können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, so nimmt die kantonale Steuerverwaltung die Veranlagung nach pflichtgemässem Ermessen vor. Sie kann dabei Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand der steuerpflichtigen Person berücksichtigen.
-
-1)
-
-SR 642.11
-
-71
-
-632.1
+nicht erfüllt oder können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, so nimmt die kantonale Steuerverwaltung die Veranlagung nach pflichtgemässem Ermessen vor. Sie kann dabei Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand der
+steuerpflichtigen Person berücksichtigen.
 § 131
 Eröffnung
 1
@@ -2857,10 +2899,17 @@ Abweichungen von der Steuererklärung gibt sie der steuerpflichtigen Person spä
 § 132
 Einsprache
 1
-Gegen die Veranlagungsverfügung kann die steuerpflichtige Person bei der
-kantonalen Steuerverwaltung innert 30 Tagen schriftlich Einsprache erheben.
+Gegen die Veranlagungsverfügung kann die steuerpflichtige Person bei
+der kantonalen Steuerverwaltung innert 30 Tagen schriftlich Einsprache erheben.
 2
 Eine Veranlagung nach pflichtgemässem Ermessen kann die steuerpflichtige Person nur wegen offensichtlicher Unrichtigkeit anfechten. Die Einsprache ist zu begründen und muss allfällige Beweismittel nennen.
+20)
+
+72
+
+SR 642.11
+
+632.1
 § 133
 Inhalt
 1
@@ -2887,11 +2936,7 @@ Entscheid
 Die kantonale Steuerverwaltung entscheidet gestützt auf die Untersuchung
 über die Einsprache. Sie kann alle Steuerfaktoren neu festsetzen und, nach
 Anhören der steuerpflichtigen Person, die Veranlagung auch zu deren Nachteil abändern.
-72
-
-632.1
 2
-
 Der Entscheid wird begründet und der steuerpflichtigen Person zugestellt.
 
 1.4.4. Rekursverfahren
@@ -2908,6 +2953,10 @@ Der Rekurs muss einen Antrag und eine Begründung enthalten. Die notwendigen Bew
 4
 Genügt ein Rekurs diesen Anforderungen nicht, ist eine angemessene Frist
 zur Verbesserung anzusetzen unter Androhung des Nichteintretens bei Unterlassung.
+
+73
+
+632.1
 § 137
 Entscheid
 1
@@ -2920,9 +2969,8 @@ kann alle Steuerfaktoren neu festsetzen und, nach Anhören der steuerpflichtigen
 Einem Rückzug des Rekurses wird keine Folge gegeben, wenn nach den
 Umständen anzunehmen ist, dass der angefochtene Einspracheentscheid unrichtig war.
 4
-Ausnahmsweise kann es zwecks Wahrung des gesetzlichen Instanzenzuges
-die Sache zur Neubeurteilung an die Vorinstanz zurückweisen, namentlich
-wenn zu Unrecht noch kein materieller Entscheid getroffen wurde oder dieser an einem schwerwiegenden Verfahrensmangel leidet.
+Ausnahmsweise kann es zwecks Wahrung des gesetzlichen Instanzenzuges die Sache zur Neubeurteilung an die Vorinstanz zurückweisen, namentlich wenn zu Unrecht noch kein materieller Entscheid getroffen wurde oder
+dieser an einem schwerwiegenden Verfahrensmangel leidet.
 § 138
 
 Beschwerde in öffentlich-rechtlichen Angelegenheiten ans
@@ -2930,12 +2978,7 @@ Bundesgericht *
 1
 Gegen Entscheide des Verwaltungsgerichts betreffend die in § 1 vorgesehenen Steuern können die steuerpflichtigen Personen und die kantonale
 Steuerverwaltung gestützt auf Art. 73 StHG Beschwerde beim Bundesgericht erheben. *
-
-73
-
-632.1
 2
-
 Im Quellensteuerverfahren steht das Beschwerderecht auch der Schuldnerin oder dem Schuldner der steuerbaren Leistung zu.
 3
 In Grundstückgewinnsteuerverfahren steht das Beschwerderecht auch der
@@ -2951,7 +2994,12 @@ a) wenn erhebliche Tatsachen oder entscheidende Beweismittel entdeckt
 werden;
 b) wenn die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder bekannt sein mussten,
 ausser Acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze verletzt hat;
-c) wenn ein Verbrechen oder ein Vergehen die Verfügung oder den Entscheid beeinflusst hat.
+74
+
+632.1
+c)
+
+wenn ein Verbrechen oder ein Vergehen die Verfügung oder den Entscheid beeinflusst hat.
 2
 Die Revision ist ausgeschlossen, wenn die antragstellende Person als Revisionsgrund vorbringt, was sie bei der ihr zumutbaren Sorgfalt schon im ordentlichen Verfahren hätte geltend machen können.
 § 140
@@ -2971,10 +3019,6 @@ und wie neu zu entscheiden sei.
 3
 Die Beweismittel für die Revisionsgründe sind dem Revisionsbegehren
 beizulegen oder genau zu bezeichnen.
-
-74
-
-632.1
 § 142
 Revision – Verfahren und Entscheid
 1
@@ -2994,6 +3038,10 @@ Entscheiden können innert fünf Jahren nach Eröffnung auf Antrag oder von
 Amtes wegen von der Behörde, der sie unterlaufen sind, berichtigt werden.
 2
 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen die Verfügung oder den Entscheid ergriffen werden.
+
+75
+
+632.1
 § 144
 Nachsteuern – Ordentliche Nachsteuer *
 1
@@ -3015,9 +3063,6 @@ Selbstanzeige sowie die Eröffnung der Strafverfolgung wegen Steuerhinterziehung
 3
 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der
 Steuerperiode, auf die sie sich bezieht.
-75
-
-632.1
 § 146
 Nachsteuern – Verfahren
 1
@@ -3031,6 +3076,10 @@ Das Verfahren, das beim Tod der steuerpflichtigen Person noch nicht eingeleitet 
 eingeleitet oder fortgesetzt.
 3
 Im Übrigen sind die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Beschwerdeverfahren sinngemäss anwendbar.
+
+76
+
+632.1
 § 146bis * Nachsteuern – Vereinfachte Nachbesteuerung von Erbenden
 1
 Alle Erbenden haben unabhängig voneinander Anspruch auf eine vereinfachte Nachbesteuerung der vom Erblasser hinterzogenen Bestandteile von
@@ -3053,12 +3102,7 @@ Inventarpflicht
 1
 Nach dem Tod einer steuerpflichtigen Person wird innert zwei Wochen ein
 amtliches Inventar aufgenommen.
-
-76
-
-632.1
 2
-
 Die Inventaraufnahme kann unterbleiben, wenn anzunehmen ist, dass kein
 Vermögen vorhanden ist.
 § 148
@@ -3067,7 +3111,12 @@ Gegenstand
 In das Inventar wird das am Todestag bestehende Vermögen der Erblasserin oder des Erblassers, seines in ungetrennter Ehe lebenden Eheteils und
 der unter seiner elterlichen Sorge stehenden minderjährigen Kinder aufgenommen.
 2
-Tatsachen, die für die Steuerveranlagung von Bedeutung sind, werden festgestellt und im Inventar vorgemerkt.
+Tatsachen, die für die Steuerveranlagung von Bedeutung sind, werden
+festgestellt und im Inventar vorgemerkt.
+
+77
+
+632.1
 § 149
 Sicherung der Inventaraufnahme
 1
@@ -3090,26 +3139,25 @@ Erbende sowie deren gesetzliche Vertretung, die mit der Erblasserin oder
 dem Erblasser in häuslicher Gemeinschaft gelebt oder Vermögensgegenstände der Erblasserin oder des Erblassers verwahrt oder verwaltet haben,
 müssen auch Einsicht in ihre Räume und Behältnisse gewähren.
 3
-Erhält eine Erbin oder ein Erbe bzw. deren gesetzliche Vertretung, eine mit
-der Erbschaftsverwaltung oder der Willensvollstreckung beauftragte Person
-nach Aufnahme des Inventars Kenntnis von Gegenständen des Nachlasses,
-die nicht im Inventar verzeichnet sind, so muss sie oder er diese innert zehn
-Tagen der Inventarbehörde bekanntgeben.
-77
-
-632.1
+Erhält eine Erbin oder ein Erbe bzw. deren gesetzliche Vertretung, eine
+mit der Erbschaftsverwaltung oder der Willensvollstreckung beauftragte
+Person nach Aufnahme des Inventars Kenntnis von Gegenständen des
+Nachlasses, die nicht im Inventar verzeichnet sind, so muss sie oder er diese
+innert zehn Tagen der Inventarbehörde bekanntgeben.
 4
-
 Der Inventaraufnahme müssen mindestens eine handlungsfähige Erbin
-bzw. ein handlungsfähiger Erbe sowie die gesetzliche Vertretung minderjähriger oder unter umfassender Beistandschaft stehender Erbinnen und Erben
-oder die vorsorgebeauftragte Person beiwohnen. *
+bzw. ein handlungsfähiger Erbe sowie die gesetzliche Vertretung minderjähriger oder unter umfassender Beistandschaft stehender Erbinnen und Erben oder die vorsorgebeauftragte Person beiwohnen. *
 § 151
 Auskunfts- und Bescheinigungspflicht
 1
-Dritte, die Vermögenswerte der Erblasserin oder des Erblassers verwahrten
-oder verwalteten oder denen gegenüber die Erblasserin oder der Erblasser
-geldwerte Rechte oder Ansprüche hatte, sind verpflichtet, den Erbenden zuhanden der Inventarbehörde auf Verlangen schriftlich alle damit zusammenhängenden Auskünfte zu erteilen.
+Dritte, die Vermögenswerte der Erblasserin oder des Erblassers verwahrten oder verwalteten oder denen gegenüber die Erblasserin oder der Erblasser geldwerte Rechte oder Ansprüche hatte, sind verpflichtet, den Erbenden
+zuhanden der Inventarbehörde auf Verlangen schriftlich alle damit zusammenhängenden Auskünfte zu erteilen.
+
+78
+
+632.1
 2
+
 Stehen der Erfüllung dieser Auskunftspflicht wichtige Gründe entgegen,
 so kann die Drittperson die verlangten Angaben direkt der Inventarbehörde
 bekanntgeben.
@@ -3141,15 +3189,16 @@ Steuerbefreiung noch gegeben sind.
 3
 Die Bestimmungen des Verfahrensrechts gelten sinngemäss.
 
-78
-
-632.1
 1.5. Steuerbezug und Steuersicherung
 1.5.1. Steuerbezug
 § 154
 Bezug
 1
 Die Steuern und Bussen gemäss diesem Gesetz werden durch die kantonale Steuerverwaltung bezogen.
+
+79
+
+632.1
 § 155
 Periodische Steuern – Provisorische und Schlussrechnung
 1
@@ -3162,8 +3211,8 @@ juristischen Personen.
 Vorbehalten bleiben Steuersicherungsmassnahmen.
 2
 Grundlage der provisorischen Steuerrechnung bilden die Steuerfaktoren
-der letzten Steuererklärung, der letzten rechtskräftigen Veranlagung oder der
-mutmassliche Steuerbetrag für die laufende Steuerperiode.
+der letzten Steuererklärung, der letzten rechtskräftigen Veranlagung oder
+der mutmassliche Steuerbetrag für die laufende Steuerperiode.
 3
 Die provisorische Steuerrechnung ist unter Vorbehalt der aufgrund der
 Veranlagung vorzunehmenden Korrekturen rechtlich der definitiven Steuerrechnung gleichgestellt.
@@ -3175,12 +3224,7 @@ Periodische Steuern – Fälligkeit, Zahlungstermine
 1
 Die Vollziehungsverordnung bestimmt die Fälligkeitstermine und Zahlungsfristen, einen allfälligen Skonto sowie das Mahn- und Bezugsverfahren einschliesslich der Rechtsfolgen bei verspäteter Zahlung.
 2
-Auf dem Steuerbetrag wird nach Ablauf der Zahlungsfrist ungeachtet eines
-allfälligen Einsprache-, Rekurs- oder Beschwerdeverfahrens ein Verzugszins geschuldet.
-
-79
-
-632.1
+Auf dem Steuerbetrag wird nach Ablauf der Zahlungsfrist ungeachtet eines allfälligen Einsprache-, Rekurs- oder Beschwerdeverfahrens ein Verzugszins geschuldet.
 § 157
 Periodische Steuern – Zinsausgleich
 1
@@ -3194,11 +3238,14 @@ in der Vollziehungsverordnung geregelt.
 2
 Für vorzeitige Zahlungen werden in der Regel und für Steuerrückerstattungen in jedem Fall Vergütungszinsen berechnet. Für verspätete Zahlungen
 werden Verzugszinsen erhoben.
+
+80
+
+632.1
 § 159
 Festlegung der Zinssätze
 1
-Die Finanzdirektion legt die Zinssätze fest. Sie bestimmt zudem die Voraussetzungen, bei deren Vorhandensein auf Zins zugunsten wie zuungunsten
-der steuerpflichtigen Person verzichtet wird.
+Die Finanzdirektion legt die Zinssätze fest. Sie bestimmt zudem die Voraussetzungen, bei deren Vorhandensein auf Zins zugunsten wie zuungunsten der steuerpflichtigen Person verzichtet wird.
 § 160
 Rechtskraft und Vollstreckung
 1
@@ -3208,8 +3255,8 @@ Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe
 § 161
 Zahlungserleichterungen
 1
-Die kantonale Steuerverwaltung kann bei Vorliegen besonderer Verhältnisse fällige Akontozahlungen, Steuern, Ausgleichszinsen, Bussen und Kosten
-vorübergehend stunden oder Ratenzahlungen bewilligen.
+Die kantonale Steuerverwaltung kann bei Vorliegen besonderer Verhältnisse fällige Akontozahlungen, Steuern, Ausgleichszinsen, Bussen und
+Kosten vorübergehend stunden oder Ratenzahlungen bewilligen.
 2
 Auch für die Zeit der Stundung oder Ratenzahlung werden die Ausgleichsund Verzugszinsen geschuldet. Ist die Bezahlung der Zinsen mit einer erheblichen Härte verbunden, so kann die Bezugsbehörde darauf verzichten,
 wegen eines Zahlungsaufschubes Zinsen zu berechnen.
@@ -3220,9 +3267,6 @@ Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen
 wegfallen oder wenn die Bedingungen, an die sie geknüpft sind, nicht erfüllt werden.
 5
 Gegen Entscheide der kantonalen Steuerverwaltung betreffend Zahlungserleichterungen kann kein Rechtsmittel ergriffen werden. *
-80
-
-632.1
 § 162
 Steuerrückerstattungen – an ungetrennt lebende Eheleute
 1
@@ -3238,7 +3282,11 @@ Eheleute
 Steuerrückerstattungen an nach der Bezahlung der provisorischen oder
 Schlussrechnung geschiedene oder getrennt lebende Eheleute erfolgen je
 zur Hälfte an jeden der beiden Eheteile.
+81
+
+632.1
 2
+
 Solche Steuerrückerstattungen können entweder mit provisorischen oder
 Schlussrechnungen zuhanden beider Eheleute oder je zur Hälfte zuhanden
 jedes Eheteils verrechnet werden.
@@ -3264,17 +3312,19 @@ Gegen den Entscheid der kantonalen Steuerverwaltung kann die steuerpflichtige Pe
 Mit dem Rekurs können die unrichtige oder ungenügende Feststellung des
 Sachverhalts und Rechtsverletzungen gerügt werden. Der Rekurs hat keine
 aufschiebende Wirkung.
-
-81
-
-632.1
 5
-
 Gegen Entscheide des Verwaltungsgerichts können die steuerpflichtigen
 Personen, die kantonale Steuerverwaltung sowie die Eidgenössische Steuerverwaltung nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005
-1)
+21)
 Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Bundesgericht erheben. *
 
+21)
+
+82
+
+SR173.110
+
+632.1
 1.5.3. Steuersicherung
 § 165
 Sicherstellung
@@ -3304,13 +3354,6 @@ Eine juristische Person darf im Handelsregister erst dann gelöscht werden,
 wenn die kantonale Steuerverwaltung dem Handelsregisteramt angezeigt
 hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
 
-1)
-
-82
-
-SR173.110
-
-632.1
 2. Gemeindesteuern
 2.1. Allgemeine Gemeindesteuern
 § 168
@@ -3318,6 +3361,9 @@ Steuerarten – Einwohnergemeinden
 1
 Die Einwohnergemeinden erheben nach den Bestimmungen dieses Gesetzes Steuern wie der Kanton und Grundstückgewinnsteuern. Sie können
 Hundesteuern erheben.
+83
+
+632.1
 § 169
 Steuerarten – Kirchgemeinden
 1
@@ -3349,10 +3395,6 @@ Eheleute in ungetrennter Ehe haben an dem Ort die Steuern zu entrichten,
 dessen Bürgerrecht sie beide haben. Besitzt ein Eheteil kein zugerisches
 Bürgerrecht, so ist der andere Eheteil mit der halben Steuer für das gesamte
 Einkommen und Vermögen steuerpflichtig.
-
-83
-
-632.1
 § 171
 Steuerpflicht bei Verlegung des Wohnsitzes oder Sitzes
 1
@@ -3362,6 +3404,9 @@ wirtschaftliche Zugehörigkeit im interkommunalen Verhältnis, sind die Bestimmu
 2
 Auch bei den Kirchen- und den Bürgersteuern bestimmt sich die Steuerpflicht nach den Verhältnissen am Ende der Steuerperiode. *
 
+84
+
+632.1
 2.2. Erbschafts- und Schenkungssteuer
 2.2.1. Steuerpflicht
 § 172
@@ -3388,14 +3433,9 @@ und Zuwendungen) kraft gesetzlichen Erbrechts oder aufgrund einer Verfügung von
 Zu den steuerbaren Vermögensübergängen gehören insbesondere solche
 aufgrund von Erbeinsetzung, Vermächtnis, Erbvertrag, Schenkung auf den
 Todesfall, Errichtung einer Stiftung auf den Todesfall und Nacherbeneinsetzung.
-
-84
-
-632.1
 3
-
-Zuwendungen von Versicherungsbeträgen, die mit oder nach dem Tode der
-Erblasserin oder des Erblassers fällig werden, unterliegen der Erbschaftssteuer, soweit sie nicht als Einkommen besteuert werden.
+Zuwendungen von Versicherungsbeträgen, die mit oder nach dem Tode
+der Erblasserin oder des Erblassers fällig werden, unterliegen der Erbschaftssteuer, soweit sie nicht als Einkommen besteuert werden.
 § 174
 Steuertatbestand – Schenkungssteuer
 1
@@ -3405,14 +3445,18 @@ ohne entsprechende Gegenleistung bereichert wird.
 Zu den steuerbaren Zuwendungen gehören insbesondere Vorempfänge in
 Anrechnung an die künftige Erbschaft, Schenkungen unter Lebenden an Erbende oder Nichterbende, Zuwendungen zum Zweck der Errichtung einer
 Stiftung oder an eine bestehende Stiftung.
+85
+
+632.1
 3
+
 Zuwendungen von Versicherungsbeträgen, die zu Lebzeiten der Schenkerin oder des Schenkers fällig werden, sind der Schenkungssteuer unterworfen, soweit sie nicht als Einkommen besteuert werden.
 § 175
 Steuerbefreiung
 1
-Von der Steuerpflicht sind der andere Eheteil, die Lebenspartnerin oder der
-Lebenspartner, die direkten Nachkommen und die Stiefkinder sowie die Eltern und Stiefeltern der Erblasserin oder des Erblassers bzw. der Schenkerin
-oder des Schenkers befreit.
+Von der Steuerpflicht sind der andere Eheteil, die Lebenspartnerin oder
+der Lebenspartner, die direkten Nachkommen und die Stiefkinder sowie die
+Eltern und Stiefeltern der Erblasserin oder des Erblassers bzw. der Schenkerin oder des Schenkers befreit.
 2
 Steuerfrei sind Vermögensübergänge an juristische Personen des öffentlichen und privaten Rechts in der Schweiz, die nach Gesetz von der Steuerpflicht befreit sind. Gemeinnützige Zuwendungen ins Ausland sind steuerfrei, wenn die oder der Leistende den Nachweis erbringt, dass die Zuwendung ausschliesslich für gemeinnützige Zwecke verwendet wird.
 3
@@ -3424,10 +3468,6 @@ b) Zuwendungen an Pflegekinder, Patenkinder und Dienstpersonal bis
 zum Betrag von 10 000 Franken;
 c) übliche Gelegenheitsgeschenke und einmalige Zuwendungen von Todes wegen, sofern sie den Wert von 5000 Franken nicht übersteigen;
 d) Hausrat der Erblasserin oder des Erblassers.
-
-85
-
-632.1
 § 176
 Steuersubjekt
 1
@@ -3443,9 +3483,16 @@ Zeitpunkt der Entstehung des Steueranspruches
 1
 Der Steueranspruch entsteht bei Vermögensübergängen
 a) auf den Todesfall zum Zeitpunkt, an dem der Erbgang eröffnet wird;
-b) aus Nacherbschaft zum Zeitpunkt, an dem die Vorerbschaft endigt;
-c) aus Schenkung zum Zeitpunkt des Vollzugs der Schenkung;
-d) mit aufschiebender Bedingung zum Zeitpunkt des Eintritts der Bedingung.
+86
+
+632.1
+b)
+c)
+d)
+
+aus Nacherbschaft zum Zeitpunkt, an dem die Vorerbschaft endigt;
+aus Schenkung zum Zeitpunkt des Vollzugs der Schenkung;
+mit aufschiebender Bedingung zum Zeitpunkt des Eintritts der Bedingung.
 
 2.2.2. Steuerbemessung
 § 178
@@ -3458,15 +3505,10 @@ Für die Bewertung sind die §§ 39 ff. sinngemäss anwendbar. Vorbehalten
 bleibt:
 a) Grundstücke, für die keine Schatzung vorliegt oder deren letzte Schatzung mehr als vier Jahre zurückliegt, werden neu bewertet.
 b) Für Nutzniessungen, Renten oder andere wiederkehrende Leistungen
-ist der Kapitalwert massgebend. Ist das übergehende Vermögen mit einer Nutzniessung oder einer Verpflichtung zu einer wiederkehrenden
-Leistung belastet, wird der Kapitalwert der Belastung abgezogen.
+ist der Kapitalwert massgebend. Ist das übergehende Vermögen mit
+einer Nutzniessung oder einer Verpflichtung zu einer wiederkehrenden Leistung belastet, wird der Kapitalwert der Belastung abgezogen.
 c) Bei einer Nacherbeneinsetzung, die sich nicht auf den Überrest beschränkt, ist beim Vermögensübergang auf die Vorerbenden der Kapitalwert der Vorerbschaft massgebend.
-d) Bei Vermögensübergängen aus Versicherungsvertrag ist für die Bewertung der Rückkaufswert oder die ausbezahlte Versicherungssumme
-massgebend.
-
-86
-
-632.1
+d) Bei Vermögensübergängen aus Versicherungsvertrag ist für die Bewertung der Rückkaufswert oder die ausbezahlte Versicherungssumme massgebend.
 § 179
 Abzüge
 1
@@ -3483,7 +3525,11 @@ Steuertarife
 1
 Die Erbschafts- und Schenkungssteuer beträgt:
 a) für die ersten Fr. 40 000.–
+
 10,0 %
+87
+
+632.1
 b) für die weiteren Fr. 40 000.–
 11,0 %
 c) für die weiteren Fr. 60 000.–
@@ -3521,11 +3567,7 @@ Berechnungsregeln
 Bei mehrmaligen Zuwendungen an eine Person durch die nämliche Erblasserin oder den nämlichen Erblasser bzw. Schenkerin oder Schenker wird für
 die Steuerberechnung auf den Gesamtbetrag abgestellt. Die steuerfreien Beträge gemäss § 175 Abs. 3 Bst. a und b werden insgesamt nur einmal
 gewährt unter Anrechnung auf die erste oder die ersten Zuwendungen.
-87
-
-632.1
 2
-
 Ist eine Empfängerin oder ein Empfänger nur für einen Teil des Vermögensüberganges im Kanton steuerpflichtig, bestimmt sich die Steuer nach
 dem Steuersatz für die gesamte Zuwendung.
 3
@@ -3534,6 +3576,9 @@ dem Nachlass überbunden bzw. von der Schenkerin oder dem Schenker
 selbst übernommen, erhöhen sich die für die Berechnung massgebenden
 Anfälle und Zuwendungen um die entsprechenden Steuerbeträge.
 
+88
+
+632.1
 2.2.3. Verfahren
 § 182
 Allgemein
@@ -3555,8 +3600,7 @@ Steuerveranlagung und -bezug
 1
 Die Erbschafts- und Schenkungssteuer wird durch die kantonale Steuerverwaltung veranlagt und bezogen.
 2
-Die Erbschaftssteuer wird für jede Erbin oder jeden Erben bzw. jede Vermächtnisnehmerin oder jeden Vermächtnisnehmer einzeln berechnet, jedoch
-gesamthaft von der Erbmasse bezogen.
+Die Erbschaftssteuer wird für jede Erbin oder jeden Erben bzw. jede Vermächtnisnehmerin oder jeden Vermächtnisnehmer einzeln berechnet, jedoch gesamthaft von der Erbmasse bezogen.
 3
 Die Schenkungssteuer wird von der oder dem Beschenkten bezogen.
 § 185
@@ -3564,18 +3608,19 @@ Haftung
 1
 Für die Erbschaftssteuer haften Erbende sowie Vermächtnisnehmerinnen
 und -nehmer solidarisch bis zum Betrag der Bereicherung.
-88
-
-632.1
 2
-
 Für die Schenkungssteuer haftet die Schenkerin oder der Schenker solidarisch mit der oder dem Steuerpflichtigen.
 § 186
 Veranlagungsverjährung
 1
 Das Recht, die Steuer zu veranlagen, verjährt zehn Jahre nach Entstehung
 des Steueranspruches.
+
+89
+
+632.1
 2
+
 Die Verjährung beginnt nicht oder steht still während der Dauer eines Prozesses, dessen Ausgang für die Steuerveranlagung von Bedeutung sein
 kann.
 
@@ -3583,7 +3628,8 @@ kann.
 § 187
 Allgemeine Bestimmung, Veranlagung
 1
-Die Bestimmungen dieses Gesetzes über die Kantonssteuer sind unter Vorbehalt der nachfolgenden Abweichungen sinngemäss anwendbar.
+Die Bestimmungen dieses Gesetzes über die Kantonssteuer sind unter
+Vorbehalt der nachfolgenden Abweichungen sinngemäss anwendbar.
 2
 Die Vorbereitung und Veranlagung erfolgt durch die Einwohnergemeinden.
 3
@@ -3604,15 +3650,16 @@ Zugehör fällt ausser Betracht.
 § 189
 Steuertatbestand
 1
-Der Grundstückgewinnsteuer unterliegen die Gewinne, die aus der Veräusserung von Grundstücken des Privatvermögens oder von Anteilen an solchen erzielt werden.
-89
-
-632.1
+Der Grundstückgewinnsteuer unterliegen die Gewinne, die aus der Veräusserung von Grundstücken des Privatvermögens oder von Anteilen an
+solchen erzielt werden.
 2
-
 Der Grundstückgewinnsteuer unterliegen ausserdem:
 a) Gewinne aus Veräusserung land- und forstwirtschaftlicher Grundstücke natürlicher Personen;
 b) * …
+
+90
+
+632.1
 c) * Gewinne aus Veräusserung von Grundstücken juristischer Personen,
 die gemäss § 57 Abs. 1 Bst. e – h und j dieses Gesetzes von der Steuerpflicht befreit sind.
 3
@@ -3635,7 +3682,7 @@ c) * Landumlegungen zwecks Güterzusammenlegung, Nutzungs- und
 Sondernutzungsplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen in einem Enteignungsverfahren oder angesichts drohender Enteignung;
 d) * Umstrukturierungen im Sinne von § 62 dieses Gesetzes von juristischen Personen, die nach § 57 Bst. e – h dieses Gesetzes von der Steuerpflicht befreit sind.
 
-90
+91
 
 632.1
 § 191
@@ -3653,7 +3700,9 @@ Veräusserungserlös in der Regel innert 2 Jahren vor oder nach der
 Handänderung zum Erwerb oder zum Bau einer gleichgenutzten
 Ersatzliegenschaft in der Schweiz verwendet wird.
 2
-Soweit der Gewinn nach Anrechnung der bisherigen Anlagekosten und allfälliger Drittleistungen nicht gemäss Abs. 1 verwendet wird, erfolgt für diesen Teil des Gewinnes eine Besteuerung zum Steuersatz des Gesamtgewinnes.
+Soweit der Gewinn nach Anrechnung der bisherigen Anlagekosten und
+allfälliger Drittleistungen nicht gemäss Abs. 1 verwendet wird, erfolgt für
+diesen Teil des Gewinnes eine Besteuerung zum Steuersatz des Gesamtgewinnes.
 § 192
 Steuersubjekt
 1
@@ -3676,7 +3725,7 @@ Steuerobjekt – Erlös
 1
 Als Erlös gilt der Kaufpreis mit allen weiteren Leistungen der erwerbenden Person. Wird kein oder ein offensichtlich zu tiefer Kaufpreis festgelegt
 oder liegt ein Tausch vor, so gilt der Verkehrswert im Zeitpunkt der Veräusserung als Erlös.
-91
+92
 
 632.1
 § 195
@@ -3712,7 +3761,7 @@ Ausgewiesene Mäklerprovisionen für den Erwerb und die Veräusserung sowie die 
 Verkauf;
 g) Mit der Handänderung verbundene Abgaben;
 h) Kosten für die Ausarbeitung von Verträgen wie insbesondere Vorverträge, Hauptverträge, Stockwerkeigentümerreglemente, Begründungsakte für Stockwerkeigentum;
-92
+93
 
 632.1
 i)
@@ -3720,7 +3769,7 @@ i)
 Früher bereits von der Grundstückgewinnsteuer gemäss § 191 Abs. 2
 erfasste Gewinne;
 k) * Die gemäss bundesgerichtlicher Rechtsprechung vom Liegenschaftenkanton im interkantonalen Verhältnis zu übernehmenden Aufwendungen, soweit sich deren Anrechnung nicht schon aufgrund der vorstehenden Vorschriften ergibt;
-l) * Die Mehrwertabgabe gemäss §§ 52a ff. des Planungs- und Baugesetzes1).
+l) * Die Mehrwertabgabe gemäss §§ 52a ff. des Planungs- und Baugesetzes22).
 2
 Nicht anrechenbar sind:
 a) der Wert der eigenen Arbeit, der nicht als Einkommen während einer
@@ -3754,11 +3803,11 @@ Steuertarife
 Der Steuersatz entspricht dem auf ein Jahr umgerechneten prozentualen
 Verhältnis des Grundstückgewinnes zu den Anlagekosten.
 
-1)
+22)
+
+94
 
 BGS 721.11
-
-93
 
 632.1
 2
@@ -3799,7 +3848,7 @@ Die steuerpflichtige Person und die Käuferin oder der Käufer des Grundstückes
 Bei der öffentlichen Beurkundung ist ein Depot in der Höhe des mutmasslichen Steuerbetrages zu leisten oder eine entsprechende Sicherheitsleistung
 zu erbringen.
 
-94
+95
 
 632.1
 3. Steuerstrafrecht
@@ -3826,8 +3875,7 @@ c) wer als steuerpflichtige oder als zum Steuerabzug an der Quelle verpflichtete
 Rückerstattung oder einen ungerechtfertigten Erlass erwirkt.
 2
 Die Busse beträgt in der Regel das Einfache der hinterzogenen Steuer. Sie
-kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem
-Verschulden bis auf das Dreifache erhöht werden.
+kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem Verschulden bis auf das Dreifache erhöht werden.
 3
 Zeigt die steuerpflichtige Person erstmals eine Steuerhinterziehung selbst
 an, so wird von einer Strafverfolgung abgesehen (straflose Selbstanzeige),
@@ -3835,7 +3883,7 @@ wenn *
 a) die Hinterziehung keiner Steuerbehörde bekannt ist;
 b) sie die Steuerbehörden bei der Feststellung der hinterzogenen Vermögens- und Einkommenselemente vorbehaltlos unterstützt; und
 c) sie sich ernsthaft um die Bezahlung der geschuldeten Nachsteuer bemüht.
-95
+96
 
 632.1
 4
@@ -3851,10 +3899,7 @@ Die Busse beträgt zwei Drittel der Busse, die bei vorsätzlicher und vollendete
 Mitwirkung Dritter
 1
 Wer vorsätzlich zu einer Steuerhinterziehung anstiftet, Hilfe leistet oder
-als Vertretung der steuerpflichtigen Person eine Steuerhinterziehung bewirkt
-oder an einer solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit der
-steuerpflichtigen Person mit Busse bestraft und haftet überdies solidarisch
-für die hinterzogene Steuer.
+als Vertretung der steuerpflichtigen Person eine Steuerhinterziehung bewirkt oder an einer solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit der steuerpflichtigen Person mit Busse bestraft und haftet überdies solidarisch für die hinterzogene Steuer.
 2
 Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder bei
 Rückfall bis zu 50 000 Franken.
@@ -3877,7 +3922,7 @@ Rückfall bis zu 50 000 Franken.
 Der Versuch einer Verheimlichung oder Beiseiteschaffung von Nachlasswerten ist ebenfalls strafbar. Die Strafe kann milder sein als bei vollendeter
 Begehung.
 
-96
+97
 
 632.1
 4
@@ -3919,7 +3964,7 @@ bleibt vorbehalten.
 Bei Körperschaften und Anstalten des ausländischen Rechts und bei ausländischen Personengesamtheiten ohne juristische Persönlichkeit gelten die
 Abs. 1–3 sinngemäss.
 
-97
+98
 
 632.1
 § 210bis * Selbstanzeige
@@ -3938,8 +3983,7 @@ c) nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung
 (Art. 29 Bst. b FusG) durch die weiterbestehende juristische Person
 für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 3
-Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese
-Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
+Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
 4
 Zeigt ein ausgeschiedenes Organmitglied oder ein ausgeschiedener Vertreter der juristischen Person diese wegen Steuerhinterziehung erstmals an und
 ist die Steuerhinterziehung keiner Steuerbehörde bekannt, so wird von einer
@@ -3950,7 +3994,7 @@ Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach A
 Nach Beendigung der Steuerpflicht einer juristischen Person in der
 Schweiz kann keine Selbstanzeige mehr eingereicht werden.
 
-98
+99
 
 632.1
 3.1.4. Verjährung
@@ -3992,7 +4036,7 @@ wird auf ihr Recht hingewiesen, die Aussage und ihre Mitwirkung zu verweigern. *
 Die Einleitung des Strafverfahrens wegen Verletzung von Verfahrenspflichten und bei Selbstanzeige kann direkt durch Erlass eines Strafbefehls
 erfolgen.
 
-99
+100
 
 632.1
 § 214
@@ -4027,14 +4071,15 @@ einvernommen werden.
 1bis
 Beweismittel aus einem Nachsteuerverfahren dürfen nur dann verwendet
 werden, wenn sie weder unter Androhung einer Veranlagung nach pflichtgemässem Ermessen (§ 130 Abs. 3) mit Umkehr der Beweislast nach
-§ 132 Abs. 2 noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden. *
+§ 132 Abs. 2 noch unter Androhung einer Busse wegen Verletzung von
+Verfahrenspflichten beschafft wurden. *
 2
 Die angeschuldigte Person kann in die Akten Einsicht nehmen, sobald dies
 ohne Gefährdung des Untersuchungszweckes möglich ist. Im Übrigen gelten die im ordentlichen Veranlagungsverfahren anwendbaren Bestimmungen über die Verfahrensrechte der steuerpflichtigen Person und die Mitwirkungspflichten von Drittpersonen und Amtsstellen sinngemäss.
 3
 Über die wesentlichen Verhandlungen und die Verfügungen werden Protokolle geführt, welche über Inhalt, Ort und Zeit der Handlungen und die Namen der anwesenden Personen Auskunft geben.
 
-100
+101
 
 632.1
 § 217
@@ -4078,7 +4123,7 @@ Die Einsprache bewirkt die Aufhebung des Strafbefehls.
 Die kantonale Steuerverwaltung kann im Falle einer Einsprache weitere
 Untersuchungen durchführen und bei veränderter Sach- oder Rechtslage anstelle des bisherigen einen neuen Strafbefehl erlassen.
 
-101
+102
 
 632.1
 § 221
@@ -4125,13 +4170,15 @@ Gründen erlassen.
 2
 Bleibt die angeschuldigte Person der Verhandlung fern, ohne dass ihr das
 Erscheinen erlassen worden ist, wird der Rückzug ihres Begehrens um gerichtliche Beurteilung angenommen.
-102
+103
 
 632.1
 3
 
-War die angeschuldigte Person unverschuldet an der Teilnahme der Hauptverhandlung verhindert, kann sie beim Verwaltungsgericht innert fünf Tagen
-seit Wegfall des Hindernisses erneut das Begehren um gerichtliche Beurteilung stellen.
+War die angeschuldigte Person unverschuldet an der Teilnahme der
+Hauptverhandlung verhindert, kann sie beim Verwaltungsgericht innert fünf
+Tagen seit Wegfall des Hindernisses erneut das Begehren um gerichtliche
+Beurteilung stellen.
 § 226
 Verweis auf das Rekursverfahren
 1
@@ -4160,7 +4207,7 @@ zu 10'000 Franken verbunden werden. *
 2
 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
-103
+104
 
 632.1
 3
@@ -4175,8 +4222,8 @@ Veruntreuung von Quellensteuern
 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu ihrem oder seinem bzw. einer oder eines andern Nutzen verwendet,
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10'000 Franken verbunden werden. *
 2
-Werden Quellensteuern im Geschäftsbereich einer juristischen Person, eines Personenunternehmens, einer Körperschaft oder Anstalt des öffentlichen
-Rechts veruntreut, ist Abs. 1 auf die Personen anwendbar, die für sie gehandelt haben oder hätten handeln sollen.
+Werden Quellensteuern im Geschäftsbereich einer juristischen Person, eines Personenunternehmens, einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Abs. 1 auf die Personen anwendbar, die für sie
+gehandelt haben oder hätten handeln sollen.
 3
 Liegt eine straflose Selbstanzeige wegen Veruntreuung der Quellensteuervor, so wird auch von einer Strafverfolgung wegen allen anderen Straftaten
 abgesehen, die zum Zweck der Veruntreuung der Quellensteuer begangen
@@ -4188,7 +4235,7 @@ Anwendbares Recht
 Die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches
 sind anwendbar, soweit das Steuergesetz nichts anderes vorschreibt.
 2
-Das Verfahren richtet sich nach der eidgenössischen Strafprozessordnung1). *
+Das Verfahren richtet sich nach der eidgenössischen Strafprozessordnung23). *
 3
 Letztinstanzliche kantonale Urteile unterliegen der Beschwerde in Strafsachen an das Bundesgericht. *
 § 232
@@ -4199,11 +4246,11 @@ Die Strafverfolgung der Steuervergehen verjährt 15 Jahre nachdem die Täterin o
 Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist
 ein erstinstanzliches Urteil ergangen ist. *
 
-1)
-
-104
+23)
 
 SR 312.0
+
+105
 
 632.1
 4. Übergangs- und Schlussbestimmungen
@@ -4240,7 +4287,7 @@ und b sind die Leistungen von Angehörigen gleichgestellt; dasselbe gilt für
 die Leistungen von Dritten, wenn die steuerpflichtige Person den Versicherungsanspruch durch Erbgang, Vermächtnis oder Schenkung erworben
 hat.
 
-105
+106
 
 632.1
 § 236
@@ -4282,7 +4329,7 @@ oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung und Subst
 c) Lotteriegewinne und realisierte stille Reserven wie Kapital- und Aufwertungsgewinne auf geschäftlichen Vermögenswerten;
 d) ausserordentliche Erträge aus selbstständiger Erwerbstätigkeit wie
 z.B. die Auflösung von Rückstellungen und die Unterlassung geschäftsmässig begründeter Abschreibungen und Rückstellungen.
-106
+107
 
 632.1
 4
@@ -4310,10 +4357,12 @@ oder dafür nicht mehr qualifizieren und die keinen Antrag nach Abs. 2 stellen, 
 besteuert werden. Der einfache Sondersteuersatz beträgt 0,8 Prozent für das
 Steuerjahr 2020, 1,0 Prozent für das Steuerjahr 2021, 1,2 Prozent für das
 Steuerjahr 2022, 1,4 Prozent für das Steuerjahr 2023 und 1,6 Prozent für das
-Steuerjahr 2024. Der Antrag muss mit der Steuererklärung für die erste Periode nach Wegfall des Steuerstatus bei der Steuerverwaltung schriftlich eingereicht werden. Der Antrag hat die nötigen Angaben für die Bewertung der
-stillen Reserven einschliesslich des selbstgeschaffenen Mehrwerts zu enthalten.
+Steuerjahr 2024. Der Antrag muss mit der Steuererklärung für die erste Periode nach Wegfall des Steuerstatus bei der Steuerverwaltung schriftlich
+eingereicht werden. Der Antrag hat die nötigen Angaben für die Bewertung
+der stillen Reserven einschliesslich des selbstgeschaffenen Mehrwerts zu
+enthalten.
 
-107
+108
 
 632.1
 2
@@ -4353,7 +4402,7 @@ der betroffenen Person gelöscht.
 § 146bis findet auf Erbgänge Anwendung, die nach dem 31. Dezember
 2009 eröffnet werden.
 
-108
+109
 
 632.1
 2
@@ -4373,7 +4422,7 @@ Besteuerung nach dem Aufwand
 Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung
 vom 25. Juni 2015 nach dem Aufwand besteuert werden, gilt während der
 gleichen Dauer wie gemäss Art. 205d des Bundesgesetzes über die direkte
-Bundessteuer 1) weiterhin § 14 des bisherigen Rechts.
+Bundessteuer 24) weiterhin § 14 des bisherigen Rechts.
 § 243sexies *
 1
 Für die Beurteilung von Straftaten, die in den Steuerperioden vor 2017 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als
@@ -4381,31 +4430,31 @@ das in jenen Steuerperioden geltende Recht.
 § 244
 Aufhebung bisherigen Rechts
 1
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind die damit im Widerspruch stehenden Gesetze und Bestimmungen aufgehoben, insbesondere:
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind die damit im
+Widerspruch stehenden Gesetze und Bestimmungen aufgehoben, insbesondere:
 1.
 Gesetz über die Kantons- und Gemeindesteuern vom 7. Dezember
-1946, mit Ausnahme von § 120 Abs. 3;2)
+1946, mit Ausnahme von § 120 Abs. 3;25)
 2.
-Gesetz über die Grundstückgewinnsteuer vom 2. November 1990;3)
+Gesetz über die Grundstückgewinnsteuer vom 2. November 1990;26)
 3.
 Gesetz betreffend Steuerberechtigung der Kirchgemeinden des
-Kantons Zug vom 12. November 1908.4)
+Kantons Zug vom 12. November 1908.27)
 § 245
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 2001 in Kraft.
-
-1)
-2)
-3)
-4)
+24)
 
 SR 642.11
 GS 15, 469
+26)
 GS 23, 665
+27)
 GS 9, 345
+25)
 
-109
+110
 
 632.1
 
@@ -4447,8 +4496,6 @@ Beschluss
 30.03.2006
 30.03.2006
 30.03.2006
-
-110
 
 Inkrafttreten
 01.01.2001
@@ -4602,6 +4649,8 @@ GS 28, 859
 GS 28, 859
 GS 28, 859
 
+111
+
 632.1
 Beschluss
 29.08.2006
@@ -4643,6 +4692,8 @@ Beschluss
 28.08.2008
 28.08.2008
 27.08.2009
+
+112
 
 Inkrafttreten
 01.01.2007
@@ -4808,8 +4859,6 @@ GS 29, 933
 GS 29, 933
 GS 30, 307
 
-111
-
 632.1
 Beschluss
 27.08.2009
@@ -4851,8 +4900,6 @@ Beschluss
 25.08.2011
 25.08.2011
 25.08.2011
-
-112
 
 Inkrafttreten
 01.01.2010
@@ -5018,6 +5065,8 @@ GS 31, 289
 GS 31, 289
 GS 31, 289
 
+113
+
 632.1
 Beschluss
 25.08.2011
@@ -5059,6 +5108,8 @@ Beschluss
 25.06.2015
 25.06.2015
 25.06.2015
+
+114
 
 Inkrafttreten
 01.01.2012
@@ -5224,8 +5275,6 @@ GS 2015/042
 GS 2015/042
 GS 2015/042
 
-113
-
 632.1
 Beschluss
 25.06.2015
@@ -5267,8 +5316,6 @@ Beschluss
 25.06.2015
 25.06.2015
 25.06.2015
-
-114
 
 Inkrafttreten
 01.01.2016
@@ -5434,6 +5481,8 @@ GS 2015/042
 GS 2015/042
 GS 2015/042
 
+115
+
 632.1
 Beschluss
 31.08.2017
@@ -5475,6 +5524,8 @@ Beschluss
 27.06.2019
 27.06.2019
 27.06.2019
+
+116
 
 Inkrafttreten
 11.11.2017
@@ -5640,8 +5691,6 @@ GS 2019/052
 GS 2019/052
 GS 2019/052
 
-115
-
 632.1
 Beschluss
 27.06.2019
@@ -5683,8 +5732,6 @@ Beschluss
 02.07.2020
 02.07.2020
 02.07.2020
-
-116
 
 Inkrafttreten
 01.01.2020
@@ -5833,212 +5880,6 @@ GS 2019/052
 GS 2019/052
 GS 2019/052
 GS 2019/052
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-
-632.1
-Beschluss
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-
-Inkrafttreten
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Element
-§ 80 Abs. 2, b)
-§ 80 Abs. 2, c)
-§ 81
-§ 81 Abs. 1
-§ 81 Abs. 3
-§ 82
-§ 82 Abs. 1
-§ 82 Abs. 2
-§ 82 Abs. 2a
-§ 82 Abs. 3
-§ 83
-§ 84 Abs. 2
-§ 84 Abs. 3
-§ 86
-§ 86 Abs. 1
-§ 86 Abs. 1, a)
-§ 86 Abs. 1, b)
-§ 86 Abs. 2
-§ 86 Abs. 3
-§ 86 Abs. 4
-§ 86 Abs. 5
-§ 87
-§ 87 Abs. 1
-§ 87 Abs. 2
-§ 87 Abs. 3
-§ 87 Abs. 4
-§ 87 Abs. 5
-Titel 1.3.2.
-§ 88 Abs. 1
-§ 88 Abs. 2
-§ 88 Abs. 3
-§ 88 Abs. 4
-§ 89 Abs. 3
-§ 89 Abs. 3, a)
-§ 89 Abs. 3, b)
-§ 89 Abs. 4
-§ 93b
-§ 93c
-§ 94 Abs. 1
-
-Änderung
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-
-GS Fundstelle
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
 GS 2020/060
 GS 2020/060
 GS 2020/060
@@ -6086,13 +5927,19 @@ Beschluss
 02.07.2020
 02.07.2020
 02.07.2020
-27.08.2020
-27.08.2020
-27.08.2020
-27.08.2020
-27.08.2020
-27.08.2020
-27.08.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
 
 118
 
@@ -6130,6 +5977,218 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+§ 80 Abs. 2, b)
+§ 80 Abs. 2, c)
+§ 81
+§ 81 Abs. 1
+§ 81 Abs. 3
+§ 82
+§ 82 Abs. 1
+§ 82 Abs. 2
+§ 82 Abs. 2a
+§ 82 Abs. 3
+§ 83
+§ 84 Abs. 2
+§ 84 Abs. 3
+§ 86
+§ 86 Abs. 1
+§ 86 Abs. 1, a)
+§ 86 Abs. 1, b)
+§ 86 Abs. 2
+§ 86 Abs. 3
+§ 86 Abs. 4
+§ 86 Abs. 5
+§ 87
+§ 87 Abs. 1
+§ 87 Abs. 2
+§ 87 Abs. 3
+§ 87 Abs. 4
+§ 87 Abs. 5
+Titel 1.3.2.
+§ 88 Abs. 1
+§ 88 Abs. 2
+§ 88 Abs. 3
+§ 88 Abs. 4
+§ 89 Abs. 3
+§ 89 Abs. 3, a)
+§ 89 Abs. 3, b)
+§ 89 Abs. 4
+§ 93b
+§ 93c
+§ 94 Abs. 1
+
+Änderung
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+
+632.1
+Beschluss
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+27.08.2020
+27.08.2020
+27.08.2020
+27.08.2020
+27.08.2020
+27.08.2020
+27.08.2020
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 § 94 Abs. 2
@@ -6165,6 +6224,12 @@ Titel 1.3.2.A.
 § 33 Abs. 1, 5.
 § 33 Abs. 1, 5., a)
 § 33 Abs. 1, 5., b)
+Ingress
+§ 19 Abs. 8
+§ 23 Abs. 1, n)
+§ 23 Abs. 1, p)
+§ 26 Abs. 2
+§ 26 Abs. 2, f)
 
 Änderung
 eingefügt
@@ -6200,6 +6265,12 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 2020/060
@@ -6235,12 +6306,352 @@ GS 2021/015
 GS 2021/015
 GS 2021/015
 GS 2021/015
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+
+119
+
+632.1
+Beschluss
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+
+120
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Element
+§ 26 Abs. 2, g)
+§ 26 Abs. 3
+§ 26 Abs. 3, a)
+§ 26 Abs. 3, b)
+§ 26 Abs. 3, c)
+§ 26 Abs. 3, d)
+§ 26 Abs. 4
+§ 30 Abs. 1, l)
+§ 33 Abs. 1, 1., a)
+§ 33 Abs. 1, 1., b)
+§ 33 Abs. 1, 2.
+§ 33 Abs. 1, 2., a)
+§ 33 Abs. 2
+§ 33 Abs. 2bis
+§ 35 Abs. 1, c)
+§ 35 Abs. 1, d)
+§ 35 Abs. 1, e)
+§ 35 Abs. 1, f)
+§ 35 Abs. 1, g)
+§ 35 Abs. 1, h)
+§ 35 Abs. 1, i)
+§ 35 Abs. 1, j)
+§ 35 Abs. 1, k)
+§ 35 Abs. 1, l)
+§ 35 Abs. 1, m)
+§ 35 Abs. 1, n)
+§ 35 Abs. 1, o)
+§ 35 Abs. 2, c)
+§ 35 Abs. 2, d)
+§ 35 Abs. 2, e)
+§ 35 Abs. 2, f)
+§ 35 Abs. 2, g)
+§ 35 Abs. 2, h)
+§ 35 Abs. 2, i)
+§ 35 Abs. 2, j)
+§ 35 Abs. 2, k)
+§ 35 Abs. 2, l)
+§ 35 Abs. 2, m)
+§ 35 Abs. 2, n)
+
+Änderung
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+
+632.1
+Beschluss
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Element
+§ 35 Abs. 2, o)
+§ 44 Abs. 1, 1.
+§ 44 Abs. 1, 2.
+§ 44 Abs. 1, 3.
+§ 44 Abs. 2, a)
+§ 44 Abs. 2, b)
+§ 44 Abs. 2, c)
+§ 44 Abs. 2, d)
+§ 53 Abs. 3, a)
+§ 60 Abs. 1
+§ 60 Abs. 1, a)
+§ 60 Abs. 1, f)
+§ 60 Abs. 1, g)
+§ 60 Abs. 2
+§ 60 Abs. 3
+§ 75 Abs. 2
+§ 77 Abs. 1a
+§ 78 Abs. 1a
+§ 108 Abs. 4, c)
+§ 110ter
+§ 121 Abs. 2
+§ 125 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+
+GS Fundstelle
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+
+121
 
 632.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 Ingress
 § 2 Abs. 2a
@@ -6275,12 +6686,14 @@ Ingress
 § 14 Abs. 5
 § 14 Abs. 6
 § 14 Abs. 7
-§ 14bis
+
+122
 
 Beschluss
 25.05.2000
 30.10.2014
 25.06.2015
+06.07.2023
 27.08.2020
 31.08.2006
 29.03.2007
@@ -6313,12 +6726,12 @@ Beschluss
 25.06.2015
 25.06.2015
 25.06.2015
-25.08.2011
 
 Inkrafttreten
 01.01.2001
 01.01.2016
 01.01.2016
+01.01.2024
 01.01.2021
 01.01.2007
 01.01.2007
@@ -6351,10 +6764,10 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2012
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 eingefügt
@@ -6389,12 +6802,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 GS Fundstelle
 GS 26, 755
 GS 2015/046
 GS 2015/042
+GS 2023/076
 GS 2021/015
 GS 28, 819
 GS 29, 203
@@ -6427,12 +6840,10 @@ GS 2015/042
 GS 2015/042
 GS 2015/042
 GS 2015/042
-GS 31, 289
-
-119
 
 632.1
 Element
+§ 14bis
 § 16
 § 16 Abs. 1
 § 16 Abs. 1a
@@ -6452,6 +6863,7 @@ Element
 § 19 Abs. 5
 § 19 Abs. 6
 § 19 Abs. 7
+§ 19 Abs. 8
 § 19bis
 § 19bis Abs. 1, b)
 § 20 Abs. 2
@@ -6465,17 +6877,14 @@ Element
 § 23 Abs. 1, mquater)
 § 23 Abs. 1, n)
 § 23 Abs. 1, n)
+§ 23 Abs. 1, n)
 § 23 Abs. 1, o)
 § 23 Abs. 1, o)
+§ 23 Abs. 1, p)
 § 25 Abs. 1, a)
-§ 25 Abs. 1, c)
-§ 25 Abs. 1, d)
-§ 25 Abs. 2
-§ 26 Abs. 2, e)
-
-120
 
 Beschluss
+25.08.2011
 25.06.2015
 25.06.2015
 25.06.2015
@@ -6495,6 +6904,7 @@ Beschluss
 27.06.2019
 27.06.2019
 27.06.2019
+06.07.2023
 29.05.2008
 27.06.2019
 25.06.2015
@@ -6508,15 +6918,14 @@ Beschluss
 02.07.2020
 25.06.2015
 02.07.2020
+06.07.2023
 25.06.2015
 02.07.2020
+06.07.2023
 29.11.2018
-25.06.2015
-25.06.2015
-29.11.2018
-25.06.2015
 
 Inkrafttreten
+01.01.2012
 01.01.2016
 01.01.2016
 01.01.2016
@@ -6536,6 +6945,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2024
 01.01.2009
 01.01.2020
 01.01.2016
@@ -6549,15 +6959,14 @@ Inkrafttreten
 01.01.2021
 01.01.2016
 01.01.2021
+01.01.2024
 01.01.2016
 01.01.2021
+01.01.2024
 01.01.2020
-01.01.2016
-01.01.2016
-01.01.2020
-01.01.2016
 
 Änderung
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -6578,6 +6987,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -6590,15 +7000,14 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
+eingefügt
 geändert
 
 GS Fundstelle
+GS 31, 289
 GS 2015/042
 GS 2015/042
 GS 2015/042
@@ -6618,6 +7027,7 @@ GS 2019/052
 GS 2019/052
 GS 2019/052
 GS 2019/052
+GS 2023/076
 GS 29, 989
 GS 2019/052
 GS 2015/042
@@ -6631,17 +7041,30 @@ GS 2020/060
 GS 2020/060
 GS 2015/042
 GS 2020/060
+GS 2023/076
 GS 2015/042
 GS 2020/060
+GS 2023/076
 GS 2019/072
-GS 2015/042
-GS 2015/042
-GS 2019/072
-GS 2015/042
+
+123
 
 632.1
 Element
+§ 25 Abs. 1, c)
+§ 25 Abs. 1, d)
+§ 25 Abs. 2
+§ 26 Abs. 2
+§ 26 Abs. 2, e)
 § 26 Abs. 2, f)
+§ 26 Abs. 2, f)
+§ 26 Abs. 2, g)
+§ 26 Abs. 3
+§ 26 Abs. 3, a)
+§ 26 Abs. 3, b)
+§ 26 Abs. 3, c)
+§ 26 Abs. 3, d)
+§ 26 Abs. 4
 § 26bis
 § 26bis Abs. 1
 § 26ter
@@ -6657,6 +7080,7 @@ Element
 § 30 Abs. 1, k)
 § 30 Abs. 1, l)
 § 30 Abs. 1, l)
+§ 30 Abs. 1, l)
 § 30 Abs. 1, m)
 § 30 Abs. 1, m)
 § 30 Abs. 1, n)
@@ -6664,9 +7088,182 @@ Element
 § 31 Abs. 1, b)
 § 32 Abs. 1, b)
 § 33 Abs. 1, 1., a)
+§ 33 Abs. 1, 1., a)
+§ 33 Abs. 1, 1., b)
+
+124
+
+Beschluss
+25.06.2015
+25.06.2015
+29.11.2018
+06.07.2023
+25.06.2015
+25.06.2015
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+30.03.2006
+25.06.2015
+27.06.2019
+25.08.2011
+27.06.2019
+25.08.2011
+27.06.2019
+27.06.2019
+02.07.2020
+25.08.2011
+29.05.2008
+30.03.2006
+25.08.2011
+25.08.2011
+25.06.2015
+06.07.2023
+25.06.2015
+02.07.2020
+25.06.2015
+30.03.2006
+30.03.2006
+25.06.2015
+27.08.2020
+06.07.2023
+27.08.2020
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2020
+01.01.2024
+01.01.2016
+01.01.2016
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2007
+01.01.2016
+01.01.2020
+01.01.2012
+01.01.2020
+01.01.2012
+01.01.2020
+01.01.2020
+01.01.2021
+01.01.2012
+01.01.2009
+01.01.2007
+01.01.2012
+01.01.2012
+01.01.2016
+01.01.2024
+01.01.2016
+01.01.2021
+01.01.2016
+01.01.2007
+01.01.2007
+01.01.2016
+01.01.2021
+01.01.2024
+01.01.2021
+
+Änderung
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2015/042
+GS 2015/042
+GS 2019/072
+GS 2023/076
+GS 2015/042
+GS 2015/042
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 28, 859
+GS 2015/042
+GS 2019/052
+GS 31, 289
+GS 2019/052
+GS 31, 289
+GS 2019/052
+GS 2019/052
+GS 2020/060
+GS 31, 289
+GS 29, 989
+GS 28, 859
+GS 31, 289
+GS 31, 289
+GS 2015/042
+GS 2023/076
+GS 2015/042
+GS 2020/060
+GS 2015/042
+GS 28, 859
+GS 28, 859
+GS 2015/042
+GS 2021/015
+GS 2023/076
+GS 2021/015
+
+632.1
+Element
 § 33 Abs. 1, 1., b)
 § 33 Abs. 1, 1a.
 § 33 Abs. 1, 2.
+§ 33 Abs. 1, 2.
+§ 33 Abs. 1, 2., a)
 § 33 Abs. 1, 2., a)
 § 33 Abs. 1, 5.
 § 33 Abs. 1, 5.
@@ -6674,121 +7271,121 @@ Element
 § 33 Abs. 1, 5., a)
 § 33 Abs. 1, 5., b)
 § 33 Abs. 2
+§ 33 Abs. 2
+§ 33 Abs. 2bis
 § 33 Abs. 2bis
 § 33 Abs. 2ter
 § 34
 § 35
-§ 35 Abs. 3
-§ 35 Abs. 4
+§ 35 Abs. 1, c)
+§ 35 Abs. 1, d)
+§ 35 Abs. 1, e)
+§ 35 Abs. 1, f)
+§ 35 Abs. 1, g)
+§ 35 Abs. 1, h)
+§ 35 Abs. 1, i)
+§ 35 Abs. 1, j)
+§ 35 Abs. 1, k)
+§ 35 Abs. 1, l)
+§ 35 Abs. 1, m)
+§ 35 Abs. 1, n)
+§ 35 Abs. 1, o)
+§ 35 Abs. 2, c)
+§ 35 Abs. 2, d)
+§ 35 Abs. 2, e)
+§ 35 Abs. 2, f)
+§ 35 Abs. 2, g)
+§ 35 Abs. 2, h)
+§ 35 Abs. 2, i)
+§ 35 Abs. 2, j)
 
 Beschluss
-25.06.2015
-30.03.2006
-25.06.2015
-27.06.2019
+06.07.2023
+27.08.2020
 25.08.2011
-27.06.2019
-25.08.2011
-27.06.2019
-27.06.2019
-02.07.2020
-25.08.2011
+06.07.2023
 29.05.2008
-30.03.2006
-25.08.2011
-25.08.2011
-25.06.2015
-25.06.2015
-02.07.2020
-25.06.2015
-30.03.2006
-30.03.2006
-25.06.2015
-27.08.2020
-27.08.2020
-27.08.2020
-25.08.2011
-29.05.2008
+06.07.2023
 25.08.2011
 27.08.2020
 29.05.2008
 27.08.2020
 27.08.2020
 25.08.2011
+06.07.2023
 25.08.2011
+06.07.2023
 25.08.2011
 25.08.2011
 27.08.2009
-30.03.2006
-25.08.2011
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
 
 Inkrafttreten
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2020
-01.01.2012
-01.01.2020
-01.01.2012
-01.01.2020
-01.01.2020
+01.01.2024
 01.01.2021
 01.01.2012
+01.01.2024
 01.01.2009
-01.01.2007
-01.01.2012
-01.01.2012
-01.01.2016
-01.01.2016
-01.01.2021
-01.01.2016
-01.01.2007
-01.01.2007
-01.01.2016
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2012
-01.01.2009
+01.01.2024
 01.01.2012
 01.01.2021
 01.01.2009
 01.01.2021
 01.01.2021
 01.01.2012
+01.01.2024
 01.01.2012
+01.01.2024
 01.01.2012
 01.01.2012
 01.01.2010
-01.01.2007
-01.01.2012
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Änderung
-eingefügt
-eingefügt
 geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -6796,59 +7393,87 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
 totalrevidiert
-eingefügt
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
-GS 2015/042
-GS 28, 859
-GS 2015/042
-GS 2019/052
+GS 2023/076
+GS 2021/015
 GS 31, 289
-GS 2019/052
-GS 31, 289
-GS 2019/052
-GS 2019/052
-GS 2020/060
-GS 31, 289
+GS 2023/076
 GS 29, 989
-GS 28, 859
-GS 31, 289
-GS 31, 289
-GS 2015/042
-GS 2015/042
-GS 2020/060
-GS 2015/042
-GS 28, 859
-GS 28, 859
-GS 2015/042
-GS 2021/015
-GS 2021/015
-GS 2021/015
-GS 31, 289
-GS 29, 989
+GS 2023/076
 GS 31, 289
 GS 2021/015
 GS 29, 989
 GS 2021/015
 GS 2021/015
 GS 31, 289
+GS 2023/076
 GS 31, 289
+GS 2023/076
 GS 31, 289
 GS 31, 289
 GS 30, 307
-GS 28, 859
-GS 31, 289
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
 
-121
+125
 
 632.1
 Element
+§ 35 Abs. 2, k)
+§ 35 Abs. 2, l)
+§ 35 Abs. 2, m)
+§ 35 Abs. 2, n)
+§ 35 Abs. 2, o)
+§ 35 Abs. 3
+§ 35 Abs. 4
 § 37 Abs. 2
 § 37bis
 § 37ter
@@ -6858,9 +7483,16 @@ Element
 § 41a
 § 42 Abs. 2
 § 44 Abs. 1, 1.
+§ 44 Abs. 1, 1.
+§ 44 Abs. 1, 2.
 § 44 Abs. 1, 2.
 § 44 Abs. 1, 3.
+§ 44 Abs. 1, 3.
 § 44 Abs. 2
+§ 44 Abs. 2, a)
+§ 44 Abs. 2, b)
+§ 44 Abs. 2, c)
+§ 44 Abs. 2, d)
 § 44 Abs. 2bis
 § 45 Abs. 1
 § 45 Abs. 2
@@ -6869,18 +7501,194 @@ Element
 § 52 Abs. 1, c)
 § 52 Abs. 1, d)
 § 52 Abs. 2, b)
+§ 53 Abs. 3, a)
 § 55
 § 57 Abs. 1, d)
 § 57 Abs. 1, i)
 § 57 Abs. 1, j)
+
+126
+
+Beschluss
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+30.03.2006
+25.08.2011
+27.08.2009
+29.05.2008
+25.08.2011
+29.05.2008
+25.08.2011
+25.06.2015
+25.06.2015
+25.08.2011
+29.05.2008
+06.07.2023
+29.05.2008
+06.07.2023
+29.05.2008
+06.07.2023
+27.08.2009
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+25.08.2011
+25.08.2011
+25.08.2011
+29.05.2008
+29.05.2008
+27.06.2019
+27.06.2019
+27.06.2019
+06.07.2023
+30.03.2006
+25.06.2015
+25.08.2011
+29.05.2008
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2007
+01.01.2012
+01.01.2010
+01.01.2009
+01.01.2012
+01.01.2009
+01.01.2012
+01.01.2016
+01.01.2016
+01.01.2012
+01.01.2009
+01.01.2024
+01.01.2009
+01.01.2024
+01.01.2009
+01.01.2024
+01.01.2010
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2009
+01.01.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2024
+01.01.2007
+01.01.2016
+01.01.2012
+01.01.2009
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 28, 859
+GS 31, 289
+GS 30, 307
+GS 29, 989
+GS 31, 289
+GS 29, 989
+GS 31, 289
+GS 2015/042
+GS 2015/042
+GS 31, 289
+GS 29, 989
+GS 2023/076
+GS 29, 989
+GS 2023/076
+GS 29, 989
+GS 2023/076
+GS 30, 307
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 31, 289
+GS 31, 289
+GS 31, 289
+GS 29, 989
+GS 29, 989
+GS 2019/052
+GS 2019/052
+GS 2019/052
+GS 2023/076
+GS 28, 859
+GS 2015/042
+GS 31, 289
+GS 29, 989
+
+632.1
+Element
 § 57 Abs. 2
 § 59 Abs. 1, 3.
 § 59a
 § 59b
 § 59c
+§ 60 Abs. 1
+§ 60 Abs. 1, a)
 § 60 Abs. 1, c)
 § 60 Abs. 1, e)
 § 60 Abs. 1, f)
+§ 60 Abs. 1, f)
+§ 60 Abs. 1, g)
+§ 60 Abs. 2
+§ 60 Abs. 3
 § 60a
 § 60b
 § 62
@@ -6888,175 +7696,6 @@ Element
 § 62 Abs. 3, b)
 § 62bis
 § 62bis Abs. 1
-
-122
-
-Beschluss
-27.08.2009
-29.05.2008
-25.08.2011
-29.05.2008
-25.08.2011
-25.06.2015
-25.06.2015
-25.08.2011
-29.05.2008
-29.05.2008
-29.05.2008
-27.08.2009
-25.08.2011
-25.08.2011
-25.08.2011
-29.05.2008
-29.05.2008
-27.06.2019
-27.06.2019
-27.06.2019
-30.03.2006
-25.06.2015
-25.08.2011
-29.05.2008
-29.05.2008
-27.06.2019
-27.06.2019
-27.06.2019
-27.06.2019
-30.03.2006
-25.06.2015
-25.06.2015
-27.06.2019
-27.06.2019
-30.03.2006
-27.06.2019
-27.06.2019
-30.03.2006
-25.06.2015
-
-Inkrafttreten
-01.01.2010
-01.01.2009
-01.01.2012
-01.01.2009
-01.01.2012
-01.01.2016
-01.01.2016
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2007
-01.01.2016
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2020
-01.01.2020
-01.01.2007
-01.01.2020
-01.01.2020
-01.01.2007
-01.01.2016
-
-Änderung
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-aufgehoben
-eingefügt
-geändert
-
-GS Fundstelle
-GS 30, 307
-GS 29, 989
-GS 31, 289
-GS 29, 989
-GS 31, 289
-GS 2015/042
-GS 2015/042
-GS 31, 289
-GS 29, 989
-GS 29, 989
-GS 29, 989
-GS 30, 307
-GS 31, 289
-GS 31, 289
-GS 31, 289
-GS 29, 989
-GS 29, 989
-GS 2019/052
-GS 2019/052
-GS 2019/052
-GS 28, 859
-GS 2015/042
-GS 31, 289
-GS 29, 989
-GS 29, 989
-GS 2019/052
-GS 2019/052
-GS 2019/052
-GS 2019/052
-GS 28, 859
-GS 2015/042
-GS 2015/042
-GS 2019/052
-GS 2019/052
-GS 28, 859
-GS 2019/052
-GS 2019/052
-GS 28, 859
-GS 2015/042
-
-632.1
-Element
 § 62bis Abs. 4
 § 63 Abs. 1
 § 63 Abs. 1bis
@@ -7075,6 +7714,175 @@ Element
 § 67 Abs. 1
 § 67 Abs. 4, b)
 § 67 Abs. 5
+
+Beschluss
+29.05.2008
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+06.07.2023
+06.07.2023
+30.03.2006
+25.06.2015
+25.06.2015
+06.07.2023
+06.07.2023
+06.07.2023
+06.07.2023
+27.06.2019
+27.06.2019
+30.03.2006
+27.06.2019
+27.06.2019
+30.03.2006
+25.06.2015
+25.08.2011
+25.08.2011
+25.08.2011
+29.05.2008
+29.05.2008
+27.06.2019
+30.03.2006
+27.06.2019
+25.08.2011
+27.06.2019
+27.06.2019
+27.06.2019
+25.08.2011
+27.06.2019
+27.06.2019
+25.08.2011
+25.08.2011
+02.07.2020
+
+Inkrafttreten
+01.01.2009
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2020
+01.01.2020
+01.01.2007
+01.01.2020
+01.01.2020
+01.01.2007
+01.01.2016
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2009
+01.01.2009
+01.01.2020
+01.01.2007
+01.01.2020
+01.01.2012
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2012
+01.01.2020
+01.01.2020
+01.01.2012
+01.01.2012
+01.01.2021
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 29, 989
+GS 2019/052
+GS 2019/052
+GS 2019/052
+GS 2019/052
+GS 2023/076
+GS 2023/076
+GS 28, 859
+GS 2015/042
+GS 2015/042
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2019/052
+GS 2019/052
+GS 28, 859
+GS 2019/052
+GS 2019/052
+GS 28, 859
+GS 2015/042
+GS 31, 289
+GS 31, 289
+GS 31, 289
+GS 29, 989
+GS 29, 989
+GS 2019/052
+GS 28, 859
+GS 2019/052
+GS 31, 289
+GS 2019/052
+GS 2019/052
+GS 2019/052
+GS 31, 289
+GS 2019/052
+GS 2019/052
+GS 31, 289
+GS 31, 289
+GS 2020/060
+
+127
+
+632.1
+Element
 § 68
 § 69
 § 70
@@ -7084,6 +7892,9 @@ Element
 § 75 Abs. 1
 § 75 Abs. 1
 § 75 Abs. 1
+§ 75 Abs. 2
+§ 77 Abs. 1a
+§ 78 Abs. 1a
 Titel 1.2.5.
 § 78a
 § 79 Abs. 1
@@ -7096,175 +7907,6 @@ Titel 1.2.5.
 § 81
 § 81 Abs. 1
 § 81 Abs. 3
-
-Beschluss
-25.08.2011
-25.08.2011
-25.08.2011
-29.05.2008
-29.05.2008
-27.06.2019
-30.03.2006
-27.06.2019
-25.08.2011
-27.06.2019
-27.06.2019
-27.06.2019
-25.08.2011
-27.06.2019
-27.06.2019
-25.08.2011
-25.08.2011
-02.07.2020
-27.06.2019
-27.06.2019
-27.06.2019
-27.06.2019
-27.06.2019
-29.05.2008
-30.03.2006
-29.11.2018
-27.06.2019
-29.11.2018
-29.11.2018
-29.05.2008
-02.07.2020
-02.07.2020
-25.06.2015
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-29.05.2008
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2020
-01.01.2007
-01.01.2020
-01.01.2012
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2012
-01.01.2020
-01.01.2020
-01.01.2012
-01.01.2012
-01.01.2021
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2009
-01.01.2007
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2009
-01.01.2021
-01.01.2021
-01.01.2016
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2009
-
-Änderung
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 31, 289
-GS 31, 289
-GS 31, 289
-GS 29, 989
-GS 29, 989
-GS 2019/052
-GS 28, 859
-GS 2019/052
-GS 31, 289
-GS 2019/052
-GS 2019/052
-GS 2019/052
-GS 31, 289
-GS 2019/052
-GS 2019/052
-GS 31, 289
-GS 31, 289
-GS 2020/060
-GS 2019/052
-GS 2019/052
-GS 2019/052
-GS 2019/052
-GS 2019/052
-GS 29, 989
-GS 28, 859
-GS 2019/073
-GS 2019/052
-GS 2019/073
-GS 2019/073
-GS 29, 989
-GS 2020/060
-GS 2020/060
-GS 2015/042
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 29, 989
-
-123
-
-632.1
-Element
 § 81 Abs. 3
 § 82
 § 82 Abs. 1
@@ -7280,6 +7922,175 @@ Element
 § 86 Abs. 1, a)
 § 86 Abs. 1, b)
 § 86 Abs. 2
+
+128
+
+Beschluss
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+27.06.2019
+29.05.2008
+30.03.2006
+29.11.2018
+27.06.2019
+06.07.2023
+06.07.2023
+06.07.2023
+29.11.2018
+29.11.2018
+29.05.2008
+02.07.2020
+02.07.2020
+25.06.2015
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+29.05.2008
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+30.03.2006
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2009
+01.01.2007
+01.01.2020
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2020
+01.01.2020
+01.01.2009
+01.01.2021
+01.01.2021
+01.01.2016
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2007
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2019/052
+GS 2019/052
+GS 2019/052
+GS 2019/052
+GS 2019/052
+GS 29, 989
+GS 28, 859
+GS 2019/073
+GS 2019/052
+GS 2023/076
+GS 2023/076
+GS 2023/076
+GS 2019/073
+GS 2019/073
+GS 29, 989
+GS 2020/060
+GS 2020/060
+GS 2015/042
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 29, 989
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 28, 859
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+
+632.1
+Element
 § 86 Abs. 3
 § 86 Abs. 4
 § 86 Abs. 5
@@ -7304,25 +8115,23 @@ Titel 1.3.2.
 § 90 Abs. 4
 § 90 Abs. 4
 § 93a
-
-124
+§ 93a Abs. 2
+§ 93b
+§ 93c
+§ 94 Abs. 1
+§ 94 Abs. 2
+§ 95 Abs. 1
+§ 95 Abs. 1, c)
+§ 95 Abs. 1, d)
+§ 95 Abs. 2
+§ 95 Abs. 3
+§ 95 Abs. 3
+§ 97 Abs. 1
+Titel 1.3.2.A.
+§ 98
+§ 98 Abs. 1
 
 Beschluss
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-30.03.2006
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
 02.07.2020
 02.07.2020
 02.07.2020
@@ -7347,23 +8156,23 @@ Beschluss
 29.05.2008
 29.11.2018
 25.06.2015
+29.11.2018
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+25.06.2015
+25.06.2015
+25.06.2015
+02.07.2020
+30.03.2006
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
+02.07.2020
 
 Inkrafttreten
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2007
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -7388,23 +8197,23 @@ Inkrafttreten
 01.01.2009
 01.01.2020
 01.01.2016
+01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2021
+01.01.2007
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -7429,23 +8238,23 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 
 GS Fundstelle
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 28, 859
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
 GS 2020/060
 GS 2020/060
 GS 2020/060
@@ -7470,24 +8279,26 @@ GS 2015/042
 GS 29, 989
 GS 2019/074
 GS 2015/042
+GS 2019/075
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2015/042
+GS 2015/042
+GS 2015/042
+GS 2020/060
+GS 28, 859
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+GS 2020/060
+
+129
 
 632.1
 Element
-§ 93a Abs. 2
-§ 93b
-§ 93c
-§ 94 Abs. 1
-§ 94 Abs. 2
-§ 95 Abs. 1
-§ 95 Abs. 1, c)
-§ 95 Abs. 1, d)
-§ 95 Abs. 2
-§ 95 Abs. 3
-§ 95 Abs. 3
-§ 97 Abs. 1
-Titel 1.3.2.A.
-§ 98
-§ 98 Abs. 1
 § 98 Abs. 1, a)
 § 98 Abs. 1, b)
 § 98 Abs. 1, c)
@@ -7512,23 +8323,25 @@ Titel 1.3.2.A.
 § 106bis
 § 107 Abs. 1, b)
 § 108
+§ 108 Abs. 4, c)
+§ 108 Abs. 4, g)
+§ 110bis
+§ 110ter
+§ 121 Abs. 2
+§ 121 Abs. 2
+§ 125 Abs. 2
+§ 126 Abs. 2
+§ 127 Abs. 3
+§ 127 Abs. 3
+§ 129 Abs. 2, d)
+§ 129 Abs. 2, d)
+§ 129 Abs. 2, e)
+§ 138
+§ 138 Abs. 1
+
+130
 
 Beschluss
-29.11.2018
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-25.06.2015
-25.06.2015
-25.06.2015
-02.07.2020
-30.03.2006
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
-02.07.2020
 02.07.2020
 02.07.2020
 02.07.2020
@@ -7553,23 +8366,23 @@ Beschluss
 25.08.2011
 29.03.2007
 29.05.2008
+06.07.2023
+27.10.2011
+30.03.2006
+06.07.2023
+30.10.2014
+06.07.2023
+06.07.2023
+25.06.2015
+30.03.2006
+25.06.2015
+29.05.2008
+25.06.2015
+25.06.2015
+31.08.2017
+28.08.2008
 
 Inkrafttreten
-01.01.2020
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2021
-01.01.2007
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -7594,23 +8407,23 @@ Inkrafttreten
 01.01.2012
 01.01.2007
 01.01.2009
+01.01.2024
+01.01.2012
+01.01.2007
+01.01.2024
+01.01.2016
+01.01.2024
+01.01.2024
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2009
+01.01.2016
+01.01.2016
+11.11.2017
+01.01.2009
 
 Änderung
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
 eingefügt
 eingefügt
 eingefügt
@@ -7635,23 +8448,23 @@ eingefügt
 eingefügt
 geändert
 totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 
 GS Fundstelle
-GS 2019/075
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2015/042
-GS 2015/042
-GS 2015/042
-GS 2020/060
-GS 28, 859
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
-GS 2020/060
 GS 2020/060
 GS 2020/060
 GS 2020/060
@@ -7676,22 +8489,24 @@ GS 2020/060
 GS 31, 289
 GS 29, 203
 GS 29, 989
-
-125
+GS 2023/076
+GS 31, 389
+GS 28, 859
+GS 2023/076
+GS 2015/046
+GS 2023/076
+GS 2023/076
+GS 2015/042
+GS 28, 859
+GS 2015/042
+GS 29, 989
+GS 2015/042
+GS 2015/042
+GS 2017/047
+GS 29, 933
 
 632.1
 Element
-§ 108 Abs. 4, g)
-§ 110bis
-§ 121 Abs. 2
-§ 126 Abs. 2
-§ 127 Abs. 3
-§ 127 Abs. 3
-§ 129 Abs. 2, d)
-§ 129 Abs. 2, d)
-§ 129 Abs. 2, e)
-§ 138
-§ 138 Abs. 1
 § 138 Abs. 3
 § 144
 § 146 Abs. 1bis
@@ -7720,21 +8535,19 @@ Element
 § 197 Abs. 1
 § 204 Abs. 3
 § 204 Abs. 4
-
-126
+§ 206 Abs. 3
+§ 207 Abs. 4
+§ 208
+§ 209 Abs. 1
+§ 209 Abs. 2
+§ 209 Abs. 3
+§ 210
+§ 210bis
+§ 211 Abs. 1, a)
+§ 211 Abs. 1, b)
+§ 211 Abs. 1, b), 1.
 
 Beschluss
-27.10.2011
-30.03.2006
-30.10.2014
-25.06.2015
-30.03.2006
-25.06.2015
-29.05.2008
-25.06.2015
-25.06.2015
-31.08.2017
-28.08.2008
 31.08.2017
 25.08.2011
 29.05.2008
@@ -7763,19 +8576,19 @@ Beschluss
 30.03.2006
 25.08.2011
 25.08.2011
+25.08.2011
+25.08.2011
+30.03.2006
+29.05.2008
+29.05.2008
+29.05.2008
+25.08.2011
+25.08.2011
+27.06.2019
+27.06.2019
+27.06.2019
 
 Inkrafttreten
-01.01.2012
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2016
-01.01.2009
-01.01.2016
-01.01.2016
-11.11.2017
-01.01.2009
 11.11.2017
 01.01.2012
 01.01.2009
@@ -7804,19 +8617,19 @@ Inkrafttreten
 01.01.2007
 01.01.2012
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2012
+01.01.2012
+01.01.2020
+01.01.2020
+01.01.2020
 
 Änderung
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
 eingefügt
 Titel geändert
 eingefügt
@@ -7845,19 +8658,19 @@ eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+eingefügt
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
-GS 31, 389
-GS 28, 859
-GS 2015/046
-GS 2015/042
-GS 28, 859
-GS 2015/042
-GS 29, 989
-GS 2015/042
-GS 2015/042
-GS 2017/047
-GS 29, 933
 GS 2017/047
 GS 31, 289
 GS 29, 989
@@ -7886,20 +8699,22 @@ GS 2019/034
 GS 28, 859
 GS 31, 289
 GS 31, 289
+GS 31, 289
+GS 31, 289
+GS 28, 859
+GS 29, 989
+GS 29, 989
+GS 29, 989
+GS 31, 289
+GS 31, 289
+GS 2019/052
+GS 2019/052
+GS 2019/052
+
+131
 
 632.1
 Element
-§ 206 Abs. 3
-§ 207 Abs. 4
-§ 208
-§ 209 Abs. 1
-§ 209 Abs. 2
-§ 209 Abs. 3
-§ 210
-§ 210bis
-§ 211 Abs. 1, a)
-§ 211 Abs. 1, b)
-§ 211 Abs. 1, b), 1.
 § 211 Abs. 1, b), 2.
 § 211 Abs. 2
 § 213 Abs. 1
@@ -7923,18 +8738,9 @@ Element
 § 243quinquies
 § 243sexies
 
+132
+
 Beschluss
-25.08.2011
-25.08.2011
-30.03.2006
-29.05.2008
-29.05.2008
-29.05.2008
-25.08.2011
-25.08.2011
-27.06.2019
-27.06.2019
-27.06.2019
 27.06.2019
 27.06.2019
 29.05.2008
@@ -7959,17 +8765,6 @@ Beschluss
 27.06.2019
 
 Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2012
-01.01.2020
-01.01.2020
-01.01.2020
 01.01.2020
 01.01.2020
 01.01.2009
@@ -7995,17 +8790,6 @@ Inkrafttreten
 
 Änderung
 eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 eingefügt
@@ -8029,17 +8813,6 @@ eingefügt
 eingefügt
 
 GS Fundstelle
-GS 31, 289
-GS 31, 289
-GS 28, 859
-GS 29, 989
-GS 29, 989
-GS 29, 989
-GS 31, 289
-GS 31, 289
-GS 2019/052
-GS 2019/052
-GS 2019/052
 GS 2019/052
 GS 2019/052
 GS 29, 989
@@ -8062,5 +8835,3 @@ GS 31, 289
 GS 31, 289
 GS 2015/042
 GS 2019/052
-
-127
