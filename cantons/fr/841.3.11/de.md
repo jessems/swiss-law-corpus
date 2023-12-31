@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225057/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ausführungsverordnung zum Gesetz vom 16. November
 1965 über die Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung, abgeändert
 durch das Gesetz vom 11. November 1970 (AVEL)
-vom 19.03.1971 (Fassung in Kraft getreten am 01.01.2023)
+vom 19.03.1971 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch
@@ -110,50 +110,32 @@ Fr. 160
 b) Anerkannte Sondereinrichtungen:
 Fr. 140
 c) Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind
-(OKP-Pflegeheime) 1):
-Fr. 138.10
-2)
-d) Andere Einrichtungen :
+(OKP-Pflegeheime):
+Fr. 139.50
+d) Andere Einrichtungen:
 Fr. 116.50
 2
 Innerhalb der Höchstgrenzen nach Absatz 1 gelten auch die folgenden Kriterien:
 a) Für alle Pflegeheime wird der Beitrag der Bewohnerinnen und Bewohner an die Pflegekosten in Artikel 2 Abs. 1 des Ausführungsgesetzes
 vom 9. Dezember 2010 zum Bundesgesetz über die Neuordnung der
 Pflegefinanzierung bestimmt.
-b) Für anerkannte Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zu einer Referenz-Tagestaxe von 108 Franken 3) für alle Pflegestufen zugelassen;
-die Betreuungskosten werden bis zum Preis, der gemäss Artikel 25 Abs.
-2 des Ausführungsreglements vom 23. Januar 2018 über die sozialmedizinischen Leistungen festgelegt wird, berücksichtigt.
+b) Für anerkannte Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zu einer Referenz-Tagestaxe von 108 Franken für alle Pflegestufen zugelassen; die
+Betreuungskosten werden bis zum Preis, der gemäss Artikel 25 Abs. 2
+des Ausführungsreglements vom 23. Januar 2018 über die sozialmedizinischen Leistungen festgelegt wird, berücksichtigt.
 c) Für anerkannte Sondereinrichtungen im Sinne des Gesetzes für Hilfe an
 Sonderheime für Behinderte oder Schwererziehbare wird die von der
 Direktion für Gesundheit und Soziales festgelegte Referenz-Tagestaxe
 berücksichtigt.
-
-1)
-
-2)
-
-3)
-
-Dieser Betrag wurde angepasst, um den Anstieg der Energiekosten für 2023 zu berücksichtigen. Er tritt am 1. Januar 2023 in Kraft und bleibt bis zum 31. Dezember 2023 in Kraft (vgl.
-ROF 2022_114).
-Dieser Betrag wurde angepasst, um den Anstieg der Energiekosten für 2023 zu berücksichtigen. Er tritt am 1. Januar 2023 in Kraft und bleibt bis zum 31. Dezember 2023 in Kraft (vgl.
-ROF 2022_114).
-Dieser Betrag wurde angepasst, um den Anstieg der Energiekosten für 2023 zu berücksichtigen. Er tritt am 1. Januar 2023 in Kraft und bleibt bis zum 31. Dezember 2023 in Kraft (vgl.
-ROF 2022_114).
+d) Für die OKP-Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zur HöchstTagestaxe gemäss Absatz 1 Bst. d für alle Pflegestufen zugelassen.
+e) Für die übrigen Einrichtungen im Sinne von Absatz 1 Bst. d können
+Pflegekosten für Bewohnerinnen und Bewohner mit einer Hilflosenentschädigung der AHV, der IV oder der Unfallversicherung zusätzlich zur
+festgelegten Grenze bis zum Betrag der besagten Entschädigung übernommen werden.
 
 3
 
 841.3.11
 
 Ergänzungsleistungen zur AHV/IV – V
-
-d)
-e)
-
-Für die OKP-Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zur HöchstTagestaxe gemäss Absatz 1 Bst. d für alle Pflegestufen zugelassen.
-Für die übrigen Einrichtungen im Sinne von Absatz 1 Bst. d können
-Pflegekosten für Bewohnerinnen und Bewohner mit einer Hilflosenentschädigung der AHV, der IV oder der Unfallversicherung zusätzlich zur
-festgelegten Grenze bis zum Betrag der besagten Entschädigung übernommen werden.
 
 Art. 5quinquies Angerechneter Vermögensanteil
 1
@@ -189,14 +171,7 @@ Viertel ihres Anteils für das Vorjahr entspricht.
 Der Saldo ist innert drei Monaten nach Vorlegung der Jahresrechnung zu
 entrichten.
 4
-
-841.3.11
-
-Ergänzungsleistungen zur AHV/IV – V
-4
-
 Die AHV-Kasse reicht der Finanzverwaltung ihre Vorschussbegehren ein.
-
 Art. 10
 
 …
@@ -204,6 +179,12 @@ Art. 10
 Art. 11
 
 …
+
+4
+
+841.3.11
+
+Ergänzungsleistungen zur AHV/IV – V
 
 Art. 12
 Inkrafttreten
@@ -520,6 +501,9 @@ Beschluss
 08.11.2022
 08.11.2022
 08.11.2022
+12.12.2023
+12.12.2023
+12.12.2023
 
 Berührtes Element
 Art. 5quater
@@ -544,6 +528,9 @@ Art. 6 Abs. 1
 Art. 10
 Art. 11
 Art. 13
+Art. 5quater Abs. 1, c)
+Art. 5quater Abs. 1, d)
+Art. 5quater Abs. 2, b)
 Art. 5quater Abs. 1, c)
 Art. 5quater Abs. 1, d)
 Art. 5quater Abs. 2, b)
@@ -574,6 +561,9 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2011
@@ -601,6 +591,9 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle (ASF seit 2002)
 2010_131
@@ -628,6 +621,9 @@ Quelle (ASF seit 2002)
 2022_149
 2022_149
 2022_149
+2023_121
+2023_121
+2023_121
 
 Inkrafttreten
 01.01.1971
@@ -647,9 +643,6 @@ Inkrafttreten
 01.01.2003
 01.01.2009
 01.01.2011
-01.01.1976
-01.01.1980
-01.01.1983
 
 Quelle (ASF seit 2002)
 BL/AGs 1971 f 75 / d 76
@@ -669,9 +662,6 @@ BL/AGs 1971 f 75 / d 76
 2002_120
 2009_004
 2010_087
-BL/AGS 1975 f 107 / d 108
-BL/AGS 1979 f 235 / d 238
-BL/AGS 1982 f 124 / d 125
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -692,9 +682,6 @@ Art. 4
 Art. 5
 Art. 5
 Art. 5
-Art. 5bis
-Art. 5bis
-Art. 5bis
 
 Änderungstyp
 Grunderlass
@@ -714,9 +701,6 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-geändert
-geändert
 
 Beschluss
 19.03.1971
@@ -736,9 +720,6 @@ Beschluss
 14.11.2002
 13.01.2009
 06.09.2010
-12.05.1975
-19.11.1979
-07.09.1982
 
 7
 
@@ -754,6 +735,9 @@ Art. 5bis
 Art. 5bis
 Art. 5bis
 Art. 5bis
+Art. 5bis
+Art. 5bis
+Art. 5bis
 Art. 5ter
 Art. 5ter
 Art. 5ter
@@ -783,8 +767,11 @@ Art. 5quater
 Art. 5quater
 Art. 5quater Abs. 1, c)
 Art. 5quater Abs. 1, c)
+Art. 5quater Abs. 1, c)
 Art. 5quater Abs. 1, d)
 Art. 5quater Abs. 1, d)
+Art. 5quater Abs. 1, d)
+Art. 5quater Abs. 2, b)
 Art. 5quater Abs. 2, b)
 Art. 5quater Abs. 2, b)
 Art. 5quinquies
@@ -792,14 +779,11 @@ Art. 6 Abs. 1
 Art. 7
 Art. 8
 Art. 9
-Art. 9
-Art. 9
-Art. 9
-Art. 10
-Art. 11
-Art. 13
 
 Änderungstyp
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -841,19 +825,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
 
 Beschluss
+12.05.1975
+19.11.1979
+07.09.1982
 19.09.1983
 03.09.1985
 03.11.1986
@@ -891,25 +875,25 @@ Beschluss
 23.01.2018
 10.12.2018
 08.11.2022
+12.12.2023
 10.12.2018
 08.11.2022
+12.12.2023
 10.12.2018
 08.11.2022
+12.12.2023
 09.11.1993
 10.12.2018
 14.11.2002
 14.11.2002
 12.05.1975
-14.11.2002
-08.04.2003
-04.10.2010
-10.12.2018
-10.12.2018
-23.01.2018
 
 8
 
 Inkrafttreten
+01.01.1976
+01.01.1980
+01.01.1983
 01.01.1984
 01.01.1986
 01.01.1987
@@ -947,23 +931,23 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2023
+01.01.2024
 01.01.2019
 01.01.2023
+01.01.2024
 01.01.2019
 01.01.2023
+01.01.2024
 01.01.1994
 01.01.2019
 01.01.2003
 01.01.2003
 01.01.1976
-01.01.2003
-01.01.2003
-01.01.2011
-01.01.2019
-01.01.2019
-01.01.2018
 
 Quelle (ASF seit 2002)
+BL/AGS 1975 f 107 / d 108
+BL/AGS 1979 f 235 / d 238
+BL/AGS 1982 f 124 / d 125
 BL/AGS 1983 f 339 / d 344
 BL/AGS 1985 f 269 / d 273
 BL/AGS 1986 f 313 / d 321
@@ -1001,36 +985,51 @@ BL/AGS 2001 f 660 / d 673
 2018_006
 2018_117
 2022_149
+2023_121
 2018_117
 2022_149
+2023_121
 2018_117
 2022_149
+2023_121
 BL/AGS 1993 f 538 / d 544
 2018_117
 2002_120
 2002_120
 BL/AGS 1975 f 107 / d 108
-2002_120
-2003_054
-2010_101
-2018_117
-2018_117
-2018_006
 
 841.3.11
 
 Ergänzungsleistungen zur AHV/IV – V
 Berührtes Element
+Art. 9
+Art. 9
+Art. 9
+Art. 10
+Art. 11
+Art. 13
 Art. 13
 Abschnitt A1
 Abschnitt A1
 
 Änderungstyp
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
 
 Beschluss
+14.11.2002
+08.04.2003
+04.10.2010
+10.12.2018
+10.12.2018
+23.01.2018
 10.12.2018
 27.05.2014
 23.01.2018
@@ -1038,11 +1037,23 @@ Beschluss
 9
 
 Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2018
 01.01.2019
 01.05.2014
 01.01.2018
 
 Quelle (ASF seit 2002)
+2002_120
+2003_054
+2010_101
+2018_117
+2018_117
+2018_006
 2018_117
 2014_053
 2018_006
