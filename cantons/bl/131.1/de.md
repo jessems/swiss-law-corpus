@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/221824/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 1. April 2022)
+Vom 21. November 1994 (Stand 1. Januar 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Abs. 2 der Kantonsverfassung1),
 beschliesst:
@@ -94,7 +94,7 @@ anderer Seite durchgeführt werden. *
 Zusammensetzung und Höhe der Entschädigung
 1
 Die Entschädigung setzt sich zusammen aus einem jährlichen Grundbetrag
-von CHF 4'400.–, einem Sitzungsgeld von CHF 50.– pro Stunde und einer Wegentschädigung von CHF 0.70 pro Kilometer. *
+von CHF 4'700.–, einem Sitzungsgeld von CHF 55.– pro Stunde und einer Wegentschädigung von CHF 0.70 pro Kilometer. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -123,7 +123,7 @@ Kommissionen und Subkommissionen das doppelte Sitzungsgeld. *
 Das Landratspräsidium bezieht zusätzlich eine jährliche Repräsentationsentschädigung von CHF 6‘000.–. *
 3
 Die Fraktionspräsidien erhalten eine zusätzliche Entschädigung von
-CHF 2‘000.– jährlich. *
+CHF 2‘150.– jährlich. *
 4
 Über Entschädigungen für andere ausserordentliche Beanspruchungen entscheidet die Geschäftsleitung. *
 § 11 *
@@ -131,11 +131,10 @@ Fraktionsentschädigungen
 1
 Den Fraktionen werden folgende Beiträge ausgerichtet:
 a. * Grundbetrag pro Fraktion und Jahr
-b.
-Zusatzbetrag pro Mitglied und Jahr
+b. * Zusatzbetrag pro Mitglied und Jahr
 
-CHF 15'000.–;
-CHF 500.–.
+CHF 16'000.–;
+CHF 700.–.
 
 § 11a * Anpassung der Entschädigungen
 1
@@ -866,9 +865,9 @@ Vorlage auf die Gemeinden;
 f.
 einen Hinweis auf die Übereinstimmung oder Nichtübereinstimmung mit
 dem Regierungsprogramm oder mit dem Jahresprogramm;
-g.
-Ausführungen über die Behandlung parlamentarischer Vorstösse.
-h. * Ausführungen über allfällige Auswirkungen im Informatikbereich.
+g. * Ausführungen über die Behandlung parlamentarischer Vorstösse;
+h. * Ausführungen über allfällige Auswirkungen im Informatikbereich;
+i. * Ausführungen über allfällige Auswirkungen auf die Verwirklichung der Behindertengleichstellung.
 2
 Vorlagen zu Informatikprojekten müssen Auskunft geben über: *
 a.
@@ -887,7 +886,6 @@ g.
 das interne und externe Projektcontrolling;
 h.
 die Risiken und den Umgang mit Risiken.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1373,8 +1371,8 @@ GS 32.77
 
 27
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1771,7 +1769,7 @@ GS 32.77
 131.1
 
 28
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2198,7 +2196,7 @@ GS 32.77
 131.1
 
 29
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2625,7 +2623,7 @@ GS 32.77
 131.1
 
 30
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3052,7 +3050,7 @@ GS 32.77
 131.1
 
 31
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3479,7 +3477,7 @@ GS 32.77
 131.1
 
 32
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3906,11 +3904,118 @@ GS 32.77
 131.1
 
 33
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+26.01.2023
+
+01.01.2024
+
+§ 58 Abs. 1, lit. g.
+
+geändert
+
+GS 2023.090
+
+26.01.2023
+
+01.01.2024
+
+§ 58 Abs. 1, lit. h.
+
+geändert
+
+GS 2023.090
+
+26.01.2023
+
+01.01.2024
+
+§ 58 Abs. 1, lit. i.
+
+eingefügt
+
+GS 2023.090
+
+26.01.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.090
+
+14.12.2023
+
+01.01.2024
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2023.101
+
+14.12.2023
+
+01.01.2024
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2023.101
+
+14.12.2023
+
+01.01.2024
+
+§ 11 Abs. 1, lit. a.
+
+geändert
+
+GS 2023.101
+
+14.12.2023
+
+01.01.2024
+
+§ 11 Abs. 1, lit. b.
+
+geändert
+
+GS 2023.101
+
+14.12.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.101
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+34
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4098,6 +4203,16 @@ geändert
 
 GS 2019.046
 
+§ 9 Abs. 1
+
+14.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.101
+
 § 9 Abs. 3
 
 10.04.2014
@@ -4218,6 +4333,16 @@ geändert
 
 GS 2019.046
 
+§ 10 Abs. 3
+
+14.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.101
+
 § 10 Abs. 4
 
 10.04.2014
@@ -4248,6 +4373,26 @@ geändert
 
 GS 2014.100
 
+§ 11 Abs. 1, lit. a.
+
+14.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.101
+
+§ 11 Abs. 1, lit. b.
+
+14.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.101
+
 § 11a
 
 01.12.2005
@@ -4257,6 +4402,23 @@ GS 2014.100
 eingefügt
 
 GS 35.762
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+35
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 11a Abs. 1
 
@@ -4297,23 +4459,6 @@ GS 2014.100
 aufgehoben
 
 GS 2014.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-34
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 12 Abs. 1, lit. d.
 
@@ -4685,6 +4830,23 @@ geändert
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+36
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 27 Abs. 2
 
 15.06.2017
@@ -4724,23 +4886,6 @@ GS 35.762
 geändert
 
 GS 36.632
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-35
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 30 Abs. 2
 
@@ -5112,6 +5257,23 @@ geändert
 
 GS 2017.035
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+37
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 45 Abs. 2bis
 
 13.02.2014
@@ -5151,23 +5313,6 @@ GS 34.329
 geändert
 
 GS 2014.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-36
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 46 Abs. 1bis
 
@@ -5459,6 +5604,16 @@ eingefügt
 
 GS 36.263
 
+§ 58 Abs. 1, lit. g.
+
+26.01.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.090
+
 § 58 Abs. 1, lit. h.
 
 01.12.2005
@@ -5468,6 +5623,26 @@ GS 36.263
 eingefügt
 
 GS 35.762
+
+§ 58 Abs. 1, lit. h.
+
+26.01.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.090
+
+§ 58 Abs. 1, lit. i.
+
+26.01.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.090
 
 § 58 Abs. 2
 
@@ -5508,6 +5683,23 @@ GS 2017.065
 geändert
 
 GS 37.384
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+38
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 60 Abs. 2
 
@@ -5578,23 +5770,6 @@ GS 2017.035
 geändert
 
 GS 2018.061
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-37
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 64 Abs. 1bis
 
@@ -5936,6 +6111,23 @@ eingefügt
 
 GS 2017.058
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+39
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 80 Abs. 1, lit. dbis.
 
 15.06.2017
@@ -6005,23 +6197,6 @@ GS 2017.035
 geändert
 
 GS 2014.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-38
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 83 Abs. 3
 
@@ -6363,6 +6538,23 @@ Inhalt geändert
 
 GS 2017.035
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+40
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 17.05.2018
@@ -6433,15 +6625,27 @@ Inhalt geändert
 
 GS 2022.010
 
+Anhang 1
+
+26.01.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.090
+
+Anhang 1
+
+14.12.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.101
+
 * Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-39
-
-* Änderungstabellen am Schluss des Erlasses
-
-131.1
 
 GS 32.77
 
@@ -6461,22 +6665,38 @@ GS-Nr.
 
 Erlassdatum
 
-21.11.1994 (Tr. 2, 91/294, Landratsgesetz und Dekret)
+21.11.1994 (91/294, Landratsgesetz und Dekret)
 
 In Kraft seit
 
 01.07.1995
 
-> Übersicht Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Protokoll der 2. Lesung betr.
+die jeweilige Gesetzesänderung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+- Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit Bemerkungen
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+14.12.2023 2023.101
+
+01.01.2024 2023/331, Anpassung Landratsentschädigung
+
+26.01.2023 2023.090
+
+01.01.2024 2022/461, Kantonale Verfassungsinitiative
+«Für eine kantonale Behindertengleichstellung»; Gegenvorschlag für ein Gesetz des
+Kantons Basel-Landschaft über die Rechte
+von Menschen mit Behinderungen (Behindertenrechtegesetz BL, BRG BL)
 
 13.01.2022 2022.010
 
@@ -6495,6 +6715,9 @@ Krisensituationen
 13.02.2020 2020.015
 
 01.07.2020 2019/589, Berücksichtigung Klima in Vorlagen
+1/3
+
+Vademecum SGS 131.1
 
 29.08.2019 2019.046
 
@@ -6526,9 +6749,6 @@ betr. Familien
 08.09.2016 2016.041
 
 08.09.2016 2016/087, Erhöhung Anzahl stv. Kommissionsmitglieder
-1/3
-
-Vademecum SGS 131.1
 
 16.06.2016 2016.021
 
@@ -6605,6 +6825,12 @@ und Berichtswesen
 
 01.07.2007 2007/186, Anpassungen Entschädigungen LR
 
+Fraktionspräsi-
+
+2/3
+
+Vademecum SGS 131.1
+
 21.06.2007
 
 36.263
@@ -6644,12 +6870,6 @@ Parlament und Verwaltung
 34.521
 
 01.07.2002 2002/058, Einreichefrist für Budgetanträge
-
-Fraktionspräsi-
-
-2/3
-
-Vademecum SGS 131.1
 
 07.02.2002
 
