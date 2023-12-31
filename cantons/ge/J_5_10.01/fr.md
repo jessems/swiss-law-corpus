@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2023-07-12"
-source: "https://www.lexfind.ch/tolv/231092/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 12 juillet 2023
+Dernières modifications au 1er janvier 2024
 
 Règlement d’exécution de la loi
 sur les allocations familiales
@@ -165,7 +165,7 @@ de ces conditions.(2)
 Art. 7
 Devoir d'information des caisses d'allocations familiales privées (art. 16 de la loi)
 1 Les caisses portent sans délai à la connaissance du département toutes les modifications des statuts et
-règlements, ainsi que tous les changements dans la liste de leurs représentants. (2)
+règlements, ainsi que tous les changements dans la liste de leurs représentants.(2)
 2 Les caisses privées au sens de l'article 14, alinéa 1, de la loi, lui remettent, dans le délai prévu à l’article 17,
 alinéa 3, de la loi, la liste de leurs affiliés et indiquent le nombre de salariés occupés par ces derniers.
 Art. 8
@@ -224,8 +224,8 @@ Couverture financière
 
 Art. 12
 Taux de contribution et taux de frais de gestion (art. 27 de la loi)
-1 Le taux de contribution s'élève à 2,34% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa
-3, du présent règlement est réservé.(19)
+1 Le taux de contribution s'élève à 2,28% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa
+3, du présent règlement est réservé.(22)
 2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS, à l'exception
 de celui de la caisse d'allocations familiales des administrations et institutions publiques (CAFAC), qui s'élève
 à 0,075% des salaires et/ou revenus soumis à cotisation AVS, de celui du service cantonal d'allocations
@@ -311,7 +311,7 @@ a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
 3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du
-recours auprès de la chambre des assurances sociales de la Cour de justice(3).
+recours auprès de la chambre des assurances sociales de la Cour de justice (3).
 
 Chapitre VIII
 
@@ -398,6 +398,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 19. n.t. : 12/1
 20. n.t. : 3A
 21. n.t. : 3A
+22. n.t. : 12/1
 
 15.02.2014
 12.11.2014
@@ -411,6 +412,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 19.10.2022
 09.11.2022
 05.07.2023
+01.11.2023
 
 15.02.2014
 01.01.2015
@@ -424,5 +426,6 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 01.01.2023
 12.11.2022
 12.07.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 6
