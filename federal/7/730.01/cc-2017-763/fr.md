@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-763-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-763-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’énergie
 
 (OEne)
 
-du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> septembre 2023)
+du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -57,7 +57,7 @@ Ne sont pas soumis à ces obligations les producteurs d’électricité dont les
 - a. sont exploitées pendant 50 heures par an au plus;
 - b. ne sont raccordées ni directement ni indirectement au réseau d’électricité (installations isolées);
 - c.[^5] ont une puissance nominale côté courant alternatif de 30 kVA au plus;
-- d.[^6] sont classifiées conformément à l’ordonnance du 4 juillet 2007 concernant la protection des informations[^7], ou
+- d.[^6] sont classifiées conformément à l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^7], ou
 - e.[^8] sont protégées en vertu des art. 1 et 2 de l’ordonnance du 2 mai 1990 sur la protection des ouvrages[^9].
 
 ###### Art. 3 Annulation
@@ -265,6 +265,8 @@ Les producteurs d’énergie visés à l’art. 15 LEne et les gestionnaires de 
 
 <sup>3</sup> Si l’al. 2 est respecté, les gestionnaires du réseau sont tenus de relier l’installation de production d’énergie au point de raccordement au réseau le plus avantageux techniquement et économiquement, de manière à garantir l’injection et le prélèvement d’énergie. Les coûts de mise en place des lignes de desserte nécessaires jusqu’au point de raccordement au réseau et les éventuels coûts de transformation requis sont à la charge du producteur. La compensation des coûts du renforcement nécessaire du réseau est régie par l’art. 22, al. 3, OApEl[^27].
 
+<sup>4</sup> Moyennant un préavis d’un mois pour la fin d’un trimestre, les producteurs peuvent annoncer au gestionnaire de réseau s’ils entendent faire valoir ou pas leur droit de reprise et de rétribution pour l’énergie qu’ils produisent.[^28]
+
 ###### Art. 11 Électricité à reprendre et à rétribuer
 
 <sup>1</sup>
@@ -285,23 +287,25 @@ Les gestionnaires de réseau sont tenus de reprendre et de rétribuer:
 
 <sup>2</sup> Dans le cas de la rétribution de l’électricité issue d’installations de couplage chaleur-force à combustibles fossiles et en partie fossiles, le prix du marché résulte des tarifs horaires sur le marché spot pour le commerce du jour d’avant (day-ahead) concernant le marché suisse.
 
+<sup>3</sup> Pour une installation produisant de l’électricité et dont les travaux d’installation ne sont pas soumis au régime de l’autorisation visé à l’art. 6 de l’ordonnance du 7 novembre 2001 sur les installations à basse tension[^29] et qui n’est pas équipée d’un système de mesure intelligent au sens de l’art. 8*a* OApEl[^30], le gestionnaire de réseau peut prévoir, en dérogation à l’art. 11 et aux al. 1 et 2, un forfait annuel approprié pour rétribuer l’électricité injectée.[^31]
+
 ###### Art. 13 Puissance de l’installation
 
-<sup>1</sup> La puissance d’une installation photovoltaïque est calculée en fonction de la puissance DC (courant continu) maximale normée de la face avant du générateur d’électricité solaire.[^28]
+<sup>1</sup> La puissance d’une installation photovoltaïque est calculée en fonction de la puissance DC (courant continu) maximale normée de la face avant du générateur d’électricité solaire.[^32]
 
-<sup>2</sup> La puissance d’une installation hydroélectrique se rapporte à la puissance théorique moyenne. Elle est calculée en se fondant sur l’art. 51 de la loi du 22 décembre 1916 sur l’utilisation des forces hydrauliques[^29].
+<sup>2</sup> La puissance d’une installation hydroélectrique se rapporte à la puissance théorique moyenne. Elle est calculée en se fondant sur l’art. 51 de la loi du 22 décembre 1916 sur l’utilisation des forces hydrauliques[^33].
 
 <sup>3</sup> La puissance des installations de biomasse, des éoliennes et des installations de géothermie est calculée en fonction de la puissance nominale du générateur d’électricité.
 
 ## Section 2 Consommation propre
 
-###### Art. 14[^30] Lieu de production
+###### Art. 14[^34] Lieu de production
 
 <sup>1</sup> Le lieu de production correspond à la propriété sur laquelle se situe l’installation de production.
 
 <sup>2</sup> Le lieu de production peut comprendre d’autres propriétés, pour autant que l’électricité produite sur place puisse être consommée sur celles-ci sans utilisation du réseau de distribution.
 
-###### Art. 15[^31] Condition du regroupement dans le cadre de la consommation propre
+###### Art. 15[^35] Condition du regroupement dans le cadre de la consommation propre
 
 <sup>1</sup> Le regroupement dans le cadre de la consommation propre est permis, pour autant que la puissance de production de l’installation ou des installations soit au moins de 10% de la puissance de raccordement du regroupement.
 
@@ -316,15 +320,15 @@ Les gestionnaires de réseau sont tenus de reprendre et de rétribuer:
 Le propriétaire foncier facture les coûts aux différents locataires et preneurs à bail selon les principes suivants:
 
 - a. l’électricité soutirée à l’extérieur est facturée en fonction de la consommation; cette facturation inclut, toutes redevances comprises, les coûts de l’énergie, de l’utilisation du réseau et de la mesure au point de mesure du regroupement;
-- b. l’électricité produite en interne et les coûts de la mesure interne, de la mise à disposition des données, de l’administration et de la facturation dans le cadre du regroupement (coûts internes) peuvent être facturés selon un forfait correspondant à 80 % au maximum du montant qui serait dû en cas de non-participation au regroupement, pour l’achat de la même quantité d’électricité sous la forme du produit électrique standard extérieur.[^32]
+- b. l’électricité produite en interne et les coûts de la mesure interne, de la mise à disposition des données, de l’administration et de la facturation dans le cadre du regroupement (coûts internes) peuvent être facturés selon un forfait correspondant à 80 % au maximum du montant qui serait dû en cas de non-participation au regroupement, pour l’achat de la même quantité d’électricité sous la forme du produit électrique standard extérieur.[^36]
 
-<sup>1bis</sup> …[^33]
+<sup>1bis</sup> …[^37]
 
-<sup>2</sup> Pour les coûts internes, le propriétaire foncier peut facturer, en lieu et place du forfait précisé à l’al. 1, let. b, les coûts effectifs, déduction faite des recettes provenant de l’électricité injectée.[^34]
+<sup>2</sup> Pour les coûts internes, le propriétaire foncier peut facturer, en lieu et place du forfait précisé à l’al. 1, let. b, les coûts effectifs, déduction faite des recettes provenant de l’électricité injectée.[^38]
 
-<sup>2bis</sup> …[^35]
+<sup>2bis</sup> …[^39]
 
-<sup>3</sup> S’il facture l’électricité produite en interne conformément à l’al. 2, le propriétaire foncier ne peut pas facturer un montant excédant celui qui serait dû pour l’achat de la même quantité d’électricité sous la forme du produit électrique standard extérieur. Si les coûts internes sont inférieurs aux coûts du produit électrique standard extérieur, il peut facturer, en plus des coûts internes, au maximum la moitié des économies réalisées.[^36]
+<sup>3</sup> S’il facture l’électricité produite en interne conformément à l’al. 2, le propriétaire foncier ne peut pas facturer un montant excédant celui qui serait dû pour l’achat de la même quantité d’électricité sous la forme du produit électrique standard extérieur. Si les coûts internes sont inférieurs aux coûts du produit électrique standard extérieur, il peut facturer, en plus des coûts internes, au maximum la moitié des économies réalisées.[^40]
 
 <sup>4</sup>
 
@@ -343,7 +347,7 @@ Les locataires et les preneurs à bail peuvent seulement mettre fin à la partic
 
 <sup>6</sup> Le départ du regroupement doit être notifié au propriétaire foncier trois mois à l’avance, par écrit et avec indication des motifs.
 
-<sup>7</sup> Les propriétaires fonciers auxquels incombe l’approvisionnement en électricité de locataires et de preneurs à bail sont libérés de l’obligation de publier les tarifs et de tenir une comptabilité par unité d’imputation au sens de l’art. 4 OApEl[^37].
+<sup>7</sup> Les propriétaires fonciers auxquels incombe l’approvisionnement en électricité de locataires et de preneurs à bail sont libérés de l’obligation de publier les tarifs et de tenir une comptabilité par unité d’imputation au sens de l’art. 4 OApEl[^41].
 
 ###### Art. 17 Utilisation d’accumulateurs électriques s’agissant de regroupements dans le cadre de la consommation propre
 
@@ -353,7 +357,7 @@ Les locataires et les preneurs à bail peuvent seulement mettre fin à la partic
 
 <sup>3</sup> Les accumulateurs électriques qui soit soutirent uniquement de l’électricité du réseau de distribution, soit en injectent uniquement dans ce dernier ne doivent pas être mesurés séparément.
 
-<sup>4</sup> Le gestionnaire de réseau doit exploiter les appareils de mesure au point de mesure visé à l’art. 2, al. 1, let. c, OApEl[^38] en cumulant toutes les phases.
+<sup>4</sup> Le gestionnaire de réseau doit exploiter les appareils de mesure au point de mesure visé à l’art. 2, al. 1, let. c, OApEl[^42] en cumulant toutes les phases.
 
 ###### Art. 18 Rapport avec le gestionnaire de réseau
 
@@ -361,18 +365,18 @@ Les locataires et les preneurs à bail peuvent seulement mettre fin à la partic
 
 Les propriétaires fonciers doivent communiquer trois mois à l’avance au gestionnaire de réseau:
 
-- a.[^39] la formation d’un regroupement dans le cadre de la consommation propre, l’identité du représentant de ce regroupement ainsi que celle des locataires et des preneurs à bail qui y participent, lesquels ne seront plus considérés comme des consommateurs finaux après la formation dudit regroupement;
+- a.[^43] la formation d’un regroupement dans le cadre de la consommation propre, l’identité du représentant de ce regroupement ainsi que celle des locataires et des preneurs à bail qui y participent, lesquels ne seront plus considérés comme des consommateurs finaux après la formation dudit regroupement;
 - b. la dissolution d’un regroupement;
 - c. l’utilisation d’un accumulateur et la nature de cette utilisation;
-- d.[^40] la non-atteinte de la valeur prescrite à l’art. 15, al. 1.
+- d.[^44] la non-atteinte de la valeur prescrite à l’art. 15, al. 1.
 
-<sup>2</sup> Les propriétaires fonciers doivent aviser immédiatement le gestionnaire de réseau de la fin de la participation d’un locataire ou d’un preneur à bail au regroupement. Le gestionnaire de réseau doit intégrer le locataire ou le preneur à bail en question dans un délai de trois mois dans l’approvisionnement de base visé aux art. 6 ou 7 de la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)[^41].
+<sup>2</sup> Les propriétaires fonciers doivent aviser immédiatement le gestionnaire de réseau de la fin de la participation d’un locataire ou d’un preneur à bail au regroupement. Le gestionnaire de réseau doit intégrer le locataire ou le preneur à bail en question dans un délai de trois mois dans l’approvisionnement de base visé aux art. 6 ou 7 de la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)[^45].
 
 <sup>3</sup> Si le propriétaire foncier n’est pas en mesure d’approvisionner en électricité les membres et les participants du regroupement, le gestionnaire de réseau doit immédiatement assurer l’approvisionnement.
 
 <sup>4</sup> Le propriétaire foncier doit supporter les coûts correspondants du gestionnaire de réseau en vertu des al. 2 et 3.
 
-# Chapitre 5 Appels d’offres publics pour les mesures d’efficacité, garanties pour la géothermie et indemnisation de mesures d’assainissement dans le cas d’installations hydroélectriques[^42]
+# Chapitre 5 Appels d’offres publics pour les mesures d’efficacité, garanties pour la géothermie et indemnisation de mesures d’assainissement dans le cas d’installations hydroélectriques[^46]
 
 ## Section 1 Appels d’offres publics pour les mesures d’efficacité
 
@@ -419,9 +423,9 @@ L’OFEN publie chaque année les indications suivantes concernant les appels d�
 
 <sup>2</sup> Dans le respect des secrets d’affaires et de fabrication, il peut par ailleurs publier les données fournies par les responsables de projet et de programme ainsi que les rapports intermédiaires et les rapports finaux.
 
-## Section 2 Garanties pour la géothermie[^43]
+## Section 2 Garanties pour la géothermie[^47]
 
-###### Art. 23[^44] Conditions d’octroi et demande
+###### Art. 23[^48] Conditions d’octroi et demande
 
 <sup>1</sup> Des garanties pour la géothermie peuvent être accordées si un projet remplit les exigences fixées à l’annexe 2.
 
@@ -433,9 +437,9 @@ L’OFEN publie chaque année les indications suivantes concernant les appels d�
 
 <sup>2</sup> Le groupe d’experts évalue les demandes et émet à l’intention de l’OFEN une recommandation pour l’appréciation du projet. Le représentant cantonal ne peut se prononcer sur la recommandation à l’intention de l’OFEN. Le groupe d’experts peut faire appel à des spécialistes supplémentaires afin de remplir ses tâches.
 
-<sup>3</sup> La procédure est régie par l’annexe 2, ch. 3.[^45]
+<sup>3</sup> La procédure est régie par l’annexe 2, ch. 3.[^49]
 
-<sup>4</sup> Si les conditions d’octroi d’une garantie pour la géothermie sont remplies, la Confédération conclut un contrat de droit administratif avec le requérant. Ce contrat définit notamment les conditions de la restitution au sens de l’art. 27.[^46]
+<sup>4</sup> Si les conditions d’octroi d’une garantie pour la géothermie sont remplies, la Confédération conclut un contrat de droit administratif avec le requérant. Ce contrat définit notamment les conditions de la restitution au sens de l’art. 27.[^50]
 
 ###### Art. 25 Ordre de prise en compte
 
@@ -450,9 +454,9 @@ La garantie pour la géothermie est versée sur demande si un projet est consid�
 - a. en cas de succès partiel;
 - b. en cas d’échec si le projet est utilisé à d’autres fins et génère ainsi des gains,
 
-###### Art. 27[^47] Restitution
+###### Art. 27[^51] Restitution
 
-<sup>1</sup> Les art. 28 à 30 de la loi du 5 octobre 1990 sur les subventions (LSu)[^48] s’appliquent par analogie à la restitution des garanties pour la géothermie.
+<sup>1</sup> Les art. 28 à 30 de la loi du 5 octobre 1990 sur les subventions (LSu)[^52] s’appliquent par analogie à la restitution des garanties pour la géothermie.
 
 <sup>2</sup> Si le projet est utilisé à d’autres fins et génère ainsi des gains, l’OFEN peut ordonner par décision la restitution complète ou partielle des garanties pour la géothermie qui ont été versées.
 
@@ -468,9 +472,9 @@ Avant une éventuelle modification d’utilisation ou une cession, il convient d
 
 ###### Art. 28 Demande
 
-<sup>1</sup> Pour des mesures prises conformément à l’art. 83*a* de la loi du 24 janvier 1991 sur la protection des eaux (LEaux)[^49] ou à l’art. 10 de la loi du 21 juin 1991 sur la pêche (LFSP)[^50], le détenteur d’une installation hydroélectrique peut adresser une demande de remboursement des coûts à l’autorité cantonale compétente.
+<sup>1</sup> Pour des mesures prises conformément à l’art. 83*a* de la loi du 24 janvier 1991 sur la protection des eaux (LEaux)[^53] ou à l’art. 10 de la loi du 21 juin 1991 sur la pêche (LFSP)[^54], le détenteur d’une installation hydroélectrique peut adresser une demande de remboursement des coûts à l’autorité cantonale compétente.
 
-<sup>2</sup> Cette demande doit être présentée avant le début des travaux de construction ou la préparation d’acquisitions d’une certaine importance (art. 26, al. 1, LSu[^51]).
+<sup>2</sup> Cette demande doit être présentée avant le début des travaux de construction ou la préparation d’acquisitions d’une certaine importance (art. 26, al. 1, LSu[^55]).
 
 <sup>3</sup> Les conditions requises sont régies par l’annexe 3, ch. 1.
 
@@ -529,7 +533,7 @@ Après réception de la demande, l’autorité cantonale communique immédiateme
 
 ###### Art. 34 Applicabilité de la loi sur les subventions
 
-Pour le reste, le chap. 3 LSu[^52] est applicable par analogie.
+Pour le reste, le chap. 3 LSu[^56] est applicable par analogie.
 
 # Chapitre 6 Supplément
 
@@ -539,7 +543,7 @@ Pour le reste, le chap. 3 LSu[^52] est applicable par analogie.
 
 <sup>1</sup> Le supplément s’élève à 2,3 centimes/kWh.
 
-<sup>2</sup> L’organe d’exécution facture le supplément au moins une fois par trimestre aux gestionnaires de réseau et aux consommateurs finaux directement raccordés au réseau de transport, en fonction de la quantité d’énergie électrique soutirée par les consommateurs finaux, et le verse immédiatement dans le fonds alimenté par le supplément.[^53]
+<sup>2</sup> L’organe d’exécution facture le supplément au moins une fois par trimestre aux gestionnaires de réseau et aux consommateurs finaux directement raccordés au réseau de transport, en fonction de la quantité d’énergie électrique soutirée par les consommateurs finaux, et le verse immédiatement dans le fonds alimenté par le supplément.[^57]
 
 <sup>3</sup> Si la réglementation de l’art. 38 LEne entraîne une modification des besoins financiers d’au moins 0,05 centime/kWh, le DETEC soumet au Conseil fédéral une proposition en vue de redéfinir un montant correspondant du supplément. Il indique dans sa proposition la répartition attendue du supplément entre les différents types d’utilisation.
 
@@ -565,7 +569,7 @@ L’existence ou non du droit au remboursement, dévolu à un consommateur final
 
 <sup>1</sup> Quiconque souhaite demander le remboursement du supplément doit élaborer une proposition de convention d’objectifs en collaboration avec un tiers mandaté visé à l’art. 49, al. 1, let. a, et la soumettre à l’OFEN pour examen, au plus tard trois mois avant la clôture de l’exercice pour lequel il demande le remboursement.
 
-<sup>1bis</sup> La convention d’objectifs inclut toutes les mesures ayant une durée d’amortissement de six ans au plus. Pour les mesures relatives aux infrastructures, notamment les mesures touchant les bâtiments ou les installations dont la durée de vie est longue ou qui comprennent plusieurs produits ou processus, une durée d’amortissement de douze ans au plus s’applique.[^54]
+<sup>1bis</sup> La convention d’objectifs inclut toutes les mesures ayant une durée d’amortissement de six ans au plus. Pour les mesures relatives aux infrastructures, notamment les mesures touchant les bâtiments ou les installations dont la durée de vie est longue ou qui comprennent plusieurs produits ou processus, une durée d’amortissement de douze ans au plus s’applique.[^58]
 
 <sup>2</sup> La convention d’objectifs a une durée d’au moins dix ans et débute le 1<sup>er</sup> janvier. Elle doit comprendre chaque exercice dans sa totalité pour lequel un remboursement est demandé.
 
@@ -627,9 +631,9 @@ Dans le cas des consommateurs finaux visés à l’art. 39, al. 3, 2<sup>e</sup>
 
 <sup>4</sup> Outre les éléments de preuve et les documents visés aux al. 2 et 3, l’OFEN peut exiger d’autres preuves et documents.
 
-###### Art. 43[^55] Valeur ajoutée brute
+###### Art. 43[^59] Valeur ajoutée brute
 
-<sup>1</sup> La valeur ajoutée brute doit être établie sur la base des comptes annuels de l’entreprise soumise à l’obligation de tenir une comptabilité et de présenter des comptes en vertu de l’art. 957, al. 1, du code des obligations (CO)[^56].
+<sup>1</sup> La valeur ajoutée brute doit être établie sur la base des comptes annuels de l’entreprise soumise à l’obligation de tenir une comptabilité et de présenter des comptes en vertu de l’art. 957, al. 1, du code des obligations (CO)[^60].
 
 <sup>2</sup> Si l’entreprise est tenue de dresser des états financiers selon une norme reconnue en vertu de l’art. 962 CO, la valeur ajoutée brute doit être établie sur la base de ces comptes.
 
@@ -845,7 +849,7 @@ Pour l’encouragement des mesures de construction suivantes, un CECB Plus n’e
 
 ###### Art. 59 Rapport
 
-<sup>1</sup> Les cantons adressent à l’OFEN, pour le 15 mars de l’année suivante, un rapport relatif à l’exécution de leurs programmes bénéficiant du soutien de contributions globales.[^57]
+<sup>1</sup> Les cantons adressent à l’OFEN, pour le 15 mars de l’année suivante, un rapport relatif à l’exécution de leurs programmes bénéficiant du soutien de contributions globales.[^61]
 
 <sup>2</sup>
 
@@ -932,7 +936,7 @@ Les demandes de contributions globales doivent comporter toutes les données et 
 - a. une description du programme promotionnel cantonal et l’indication des bases légales correspondantes;
 - b. le montant du crédit cantonal accordé ou proposé.
 
-<sup>1bis</sup> Les éventuelles participations de tiers au crédit cantonal visé à l’al. 1, let. b, doivent être indiquées séparément. Elles doivent être mises à disposition du programme promotionnel du canton de manière contraignante et irrévocable et pour l’ensemble de son territoire.[^58]
+<sup>1bis</sup> Les éventuelles participations de tiers au crédit cantonal visé à l’al. 1, let. b, doivent être indiquées séparément. Elles doivent être mises à disposition du programme promotionnel du canton de manière contraignante et irrévocable et pour l’ensemble de son territoire.[^62]
 
 <sup>2</sup>
 
@@ -978,13 +982,13 @@ Lorsqu’une demande d’aide financière liée à un objet présente pour les c
 
 ###### Art. 68
 
-<sup>1</sup> Le DETEC est autorisé à conclure des traités internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^59] en matière de coopération en recherche énergétique dans le cadre de l’Agence internationale de l’énergie et de l’Agence pour l’énergie nucléaire de l’Organisation de coopération et de développement économiques.
+<sup>1</sup> Le DETEC est autorisé à conclure des traités internationaux de portée mineure au sens de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^63] en matière de coopération en recherche énergétique dans le cadre de l’Agence internationale de l’énergie et de l’Agence pour l’énergie nucléaire de l’Organisation de coopération et de développement économiques.
 
 <sup>2</sup> Il peut déléguer cette compétence à l’OFEN et à l’Inspection fédérale de la sécurité nucléaire.
 
 <sup>3</sup> L’organe d’exécution représente la Suisse au niveau international dans le domaine des garanties d’origine lors de la collaboration avec les autorités partenaires concernées, en particulier auprès de l’Association des organismes émetteurs (Association of Issuing Bodies, AIB).
 
-# Chapitre 10 <br>Analyses des impacts, géodonnées et traitement des données[^60]
+# Chapitre 10 <br>Analyses des impacts, géodonnées et traitement des données[^64]
 
 ###### Art. 69 Suivi
 
@@ -1005,7 +1009,7 @@ Dans le cadre du suivi, l’OFEN observe notamment les domaines suivants:
 
 <sup>3</sup> L’OFEN se procure les données nécessaires au suivi, pour autant qu’elles ne puissent pas être reprises des statistiques fédérales existantes, auprès des autres autorités fédérales, des cantons et des communes ainsi qu’auprès d’autres personnes morales de droit public et renonce dans la mesure du possible à des enquêtes directes supplémentaires. Il peut par ailleurs convenir avec les services visés à l’art. 56 LEne que ces derniers collectent aussi, dans le cadre de leurs enquêtes, les données dont il a besoin pour mener à bien sa tâche de surveillance.
 
-###### Art. 69a[^61] Aperçu géographique des installations de production d’électricité
+###### Art. 69a[^65] Aperçu géographique des installations de production d’électricité
 
 <sup>1</sup> Conformément aux exigences de l’OFEN, l’organe d’exécution documente les installations de production d’électricité enregistrées sous forme de géodonnées qu’il transmet à l’OFEN.
 
@@ -1023,7 +1027,7 @@ L’OFEN établit et publie une vue d’ensemble contenant en particulier les in
 
 <sup>4</sup> Si l’organe d’exécution dispose d’indications sur l’orientation et l’inclinaison des modules des installations photovoltaïques, l’OFEN les publie également.
 
-###### Art. 70[^62] Traitement des données personnelles et des données des personnes morales
+###### Art. 70[^66] Traitement des données personnelles et des données des personnes morales
 
 Les données personnelles, ainsi que les données des personnes morales, y compris les données sensibles sur des poursuites administratives ou pénales et sur des sanctions, peuvent être conservées pendant dix ans au plus.
 
@@ -1065,9 +1069,9 @@ Les données personnelles, ainsi que les données des personnes morales, y compr
 
 <sup>1</sup> L’exercice comptable correspond à l’année civile.
 
-<sup>2</sup> Les comptes annuels doivent être établis conformément aux dispositions du CO[^63] relatives à la comptabilité commerciale et à la présentation des comptes ainsi que conformément aux «Recommandations relatives à la présentation des comptes» (Swiss GAAP RPC)[^64] de la Fondation pour les recommandations relatives à la présentation des comptes.
+<sup>2</sup> Les comptes annuels doivent être établis conformément aux dispositions du CO[^67] relatives à la comptabilité commerciale et à la présentation des comptes ainsi que conformément aux «Recommandations relatives à la présentation des comptes» (Swiss GAAP RPC)[^68] de la Fondation pour les recommandations relatives à la présentation des comptes.
 
-###### Art. 76[^65] Rapport
+###### Art. 76[^69] Rapport
 
 L’organe d’exécution transmet à l’OFEN les données requises pour les rapports financiers de l’administration fédérale le 6 janvier de l’année suivante au plus tard.
 
@@ -1087,7 +1091,7 @@ L’abrogation et la modification d’autres actes législatifs sont réglées �
 
 <sup>2</sup> Le marquage de l’électricité pour les contrats pluriannuels conclus avant le 1<sup>er</sup> novembre 2017 peut être effectué jusqu’à l’année de livraison 2020, conformément à l’ancien droit.
 
-<sup>3</sup> Le mix du fournisseur peut être publié selon la règle fixée à l’art. 4, al. 3, jusqu’à fin 2019 pour l’année de livraison 2018.[^66]
+<sup>3</sup> Le mix du fournisseur peut être publié selon la règle fixée à l’art. 4, al. 3, jusqu’à fin 2019 pour l’année de livraison 2018.[^70]
 
 ###### Art. 80 Disposition transitoire concernant le remboursement du supplément
 
@@ -1107,7 +1111,7 @@ Annexe 2
 
 ## 1 Exigences minimales
 
-- Les garanties pour la géothermie peuvent seulement être accordées si l’installation planifiée satisfait vraisemblablement aux exigences minimales de l’annexe 1.4, ch. 3, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^67].
+- Les garanties pour la géothermie peuvent seulement être accordées si l’installation planifiée satisfait vraisemblablement aux exigences minimales de l’annexe 1.4, ch. 3, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^71].
 
 ## 2 Coûts d’investissement imputables
 
@@ -1178,12 +1182,12 @@ Annexe 2
 - 3.4.5 Sur demande, l’OFEN établit si le projet est un succès, une réussite partielle ou un échec et fixe le cas échéant par décision le montant à verser sur la base de la garantie pour la géothermie. Il se fonde pour ce faire sur les critères recommandés par le groupe d’experts et sur le rapport de celui-ci.
 - 3.5 Calcul du montant versé
 - 3.5.1 En cas de versement au prorata, l’OFEN calcule le montant du versement à effectuer sur la base d’une évaluation de la valeur actuelle nette de toutes les entrées et sorties de trésorerie escomptées.
-- 3.5.2 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’annexe 3 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^68].
+- 3.5.2 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’annexe 3 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^72].
 
 ## 4 Géodonnées
 
 - 4.1 Le requérant met gratuitement à la disposition de swisstopo et du canton d’implantation, au plus tard six mois après leur relevé, les géodonnées correspondantes, conformément aux prescriptions techniques de swisstopo.
-- 4.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^69] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^70]; les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
+- 4.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^73] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^74]; les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
 - 4.3 Lorsque la garantie pour la géothermie est payée, swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public.
 
 Annexe 3
@@ -1214,7 +1218,7 @@ Annexe 3
 
 -
   L’autorité cantonale compétente et l’OFEV évaluent la demande en fonction des critères suivants:
-  - a. le respect des exigences selon les art. 39*a* et 43*a* LEaux[^71] et selon l’art. 10 LFSP[^72];
+  - a. le respect des exigences selon les art. 39*a* et 43*a* LEaux[^75] et selon l’art. 10 LFSP[^76];
   - b. le caractère économique des mesures.
 
 ## 3 Coûts imputables
@@ -1253,7 +1257,7 @@ Annexe 5
 
 # Calcul de la valeur ajoutée brute
 
-Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO[^73] (art. 43, al. 1), la valeur ajoutée brute est calculée comme suit:
+Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO[^77] (art. 43, al. 1), la valeur ajoutée brute est calculée comme suit:
 
 - a. Selon l’approche de la production:
 
@@ -1302,21 +1306,21 @@ Annexe 7
 
 I
 
-L’ordonnance du 7 décembre 1998 sur l’énergie[^74] est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’énergie[^78] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^75]
+…[^79]
 
 [^1]: RS 730.0
 [^2]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
-[^7]: RS 510.411
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 36 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^7]: RS 128.1
 [^8]: Introduite par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
 [^9]: RS 510.518.1
 [^10]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
@@ -1337,51 +1341,55 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^25]: Introduite par le ch. I de l’O du 17 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 143).
 [^26]: RS 700
 [^27]: RS 734.71
-[^28]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
-[^29]: RS 721.80
-[^30]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
+[^28]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 762).
+[^29]: RS 734.27
+[^30]: RS 734.71
+[^31]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 762).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
-[^33]: Introduit par le ch. I de l’O du 27 fév. 2019 (RO 2019 913). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 783).
+[^33]: RS 721.80
 [^34]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
-[^35]: Introduit par le ch. I de l’O du 24 nov. 2021 (RO 2021 828). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 783).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
-[^37]: RS 734.71
-[^38]: RS 734.71
-[^39]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 828).
-[^40]: Introduite par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
-[^41]: RS 734.7
-[^42]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
+[^37]: Introduit par le ch. I de l’O du 27 fév. 2019 (RO 2019 913). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 783).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
+[^39]: Introduit par le ch. I de l’O du 24 nov. 2021 (RO 2021 828). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 783).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
+[^41]: RS 734.71
+[^42]: RS 734.71
+[^43]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 828).
+[^44]: Introduite par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
+[^45]: RS 734.7
 [^46]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
-[^48]: RS 616.1
-[^49]: RS 814.20
-[^50]: RS 923.0
-[^51]: RS 616.1
+[^48]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
 [^52]: RS 616.1
-[^53]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
-[^54]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 828).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3465).
-[^56]: RS 220
-[^57]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 828).
+[^53]: RS 814.20
+[^54]: RS 923.0
+[^55]: RS 616.1
+[^56]: RS 616.1
+[^57]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
 [^58]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 828).
-[^59]: RS 172.010
-[^60]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
-[^61]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
-[^62]: Nouvelle teneur selon l’annexe 2 ch. II 74 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^63]: RS 220
-[^64]: www.fer.ch
-[^65]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
-[^66]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
-[^67]: RS 730.03
-[^68]: RS 730.03
-[^69]: RS 510.62
-[^70]: RS 510.624
-[^71]: RS 814.20
-[^72]: RS 923.0
-[^73]: RS 220
-[^74]: [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2, 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125 ch. II, 2011 1955 annexe ch. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 annexe ch. 2 4593 art. 62 al. 2 ch. 2, 2014 611 2193 ch. II 2229 3683, 2015 1415 4781, 2016 2479 ch. II 2729 2871 4617]
-[^75]: Les mod. peuvent être consultées au RO 2017 6889.
+[^59]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3465).
+[^60]: RS 220
+[^61]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 828).
+[^62]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 828).
+[^63]: RS 172.010
+[^64]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
+[^65]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
+[^66]: Nouvelle teneur selon l’annexe 2 ch. II 74 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^67]: RS 220
+[^68]: www.fer.ch
+[^69]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
+[^70]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
+[^71]: RS 730.03
+[^72]: RS 730.03
+[^73]: RS 510.62
+[^74]: RS 510.624
+[^75]: RS 814.20
+[^76]: RS 923.0
+[^77]: RS 220
+[^78]: [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2, 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125 ch. II, 2011 1955 annexe ch. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 annexe ch. 2 4593 art. 62 al. 2 ch. 2, 2014 611 2193 ch. II 2229 3683, 2015 1415 4781, 2016 2479 ch. II 2729 2871 4617]
+[^79]: Les mod. peuvent être consultées au RO 2017 6889.
