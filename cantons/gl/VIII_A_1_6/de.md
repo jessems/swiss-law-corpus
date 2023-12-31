@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/6"
 title: "Pflege- und Betreuungsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224441/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/243599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34104"
 format: "pdf"
 ---
@@ -12,8 +12,7 @@ format: "pdf"
 VIII A/1/6
 Pflege- und Betreuungsverordnung
 (PBV)
-
-Vom 29. November 2022 (Stand 1. Januar 2023)
+Vom 29. November 2022 (Stand 1. Januar 2024)
 
 Der Regierungsrat,
 gestützt auf das Pflege- und Betreuungsgesetz (PBG) 1) und die Artikel 23,
@@ -25,18 +24,16 @@ Art. 1
 
 Gegenstand
 
-1
-
 Diese Verordnung regelt den Vollzug:
 a.
 des Pflege- und Betreuungsgesetzes;
 b.
 der Pflegefinanzierung gemäss den Artikeln 22–24a EG KVG.
+1
+
 Art. 2
 
 Geltungsbereich
-
-1
 
 Diese Verordnung gilt für Einrichtungen, die Pflegeleistungen anbieten und
 dem PBG unterstehen.
@@ -50,11 +47,11 @@ b.
 Bezugspersonen von pflege- und betreuungsbedürftigen Personen (Art. 35–37).
 3
 Die Bestimmungen zur Versorgung (Ziff. 3) gelten mit Ausnahme des Artikels 31 nur für Einrichtungen mit einer Leistungsvereinbarung gemäss Artikel 11 PBG.
+1
+
 Art. 3
 
 Zuständiges Departement
-
-1
 
 Zuständiges Departement ist das Departement Volkswirtschaft und Inneres
 (Departement).
@@ -62,6 +59,8 @@ Zuständiges Departement ist das Departement Volkswirtschaft und Inneres
 Es ist für die Erteilung der Betriebsbewilligungen und die Aufsicht über die
 bewilligungspflichtigen Einrichtungen zuständig. Im Übrigen übt es die Aufgaben nach dieser Verordnung und die unmittelbare Aufsicht über den
 Vollzug aus.
+1
+
 1)
 2)
 
@@ -77,15 +76,13 @@ Art. 4
 
 Fachstelle Pflege und Betreuung
 
-1
-
 Die Fachstelle Pflege und Betreuung (Fachstelle) vollzieht das PBG und
 diese Verordnung, soweit diese nichts anderes bestimmen.
+1
+
 Art. 5
 
 Kommission Pflege und Betreuung
-
-1
 
 Die Kommission «Pflege und Betreuung» (Kommission) berät den Regierungsrat bei der Sicherstellung einer bedarfsgerechten Pflege- und Betreuungsversorgung.
 2
@@ -109,7 +106,7 @@ des Kantonsspitals Glarus;
 h.
 der Informations- und Beratungsstelle gemäss Artikel 34.
 3
-Das Departement entscheidet nach Anhörung der betroffenen Organisationen über die konkrete Zusammensetzung. Es kann bei Bedarf weitere Fach personen beiziehen.
+Das Departement entscheidet nach Anhörung der betroffenen Organisationen über die konkrete Zusammensetzung. Es kann bei Bedarf weitere Fachpersonen beiziehen.
 4
 Die Kommission:
 a.
@@ -122,10 +119,10 @@ c.
 und schlägt Massnahmen zu deren Verbesserung vor;
 d.
 nimmt die Berichterstattung zur Zusammenarbeit gemäss Artikel 25 Absatz 4 ab.
+1
 
 2. Bewilligung und Aufsicht
 Art. 6
-1
 
 Erteilung der Bewilligung und Zulassung
 
@@ -134,6 +131,8 @@ Die Betriebsbewilligung wird erteilt, sofern die Bewilligungsvoraussetzungen gem
 Die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung wird erteilt, sofern die Zulassungsvoraussetzungen gemäss dem
 eidgenössischen Krankenversicherungsrecht und die in Artikel 7–14 geregelten Voraussetzungen erfüllt sind. Vorbehalten bleibt die Aufnahme auf die
 Pflegeheimliste bei Pflegeheimen.
+1
+
 2
 
 VIII A/1/6
@@ -152,8 +151,6 @@ Der Betrieb darf erst aufgenommen werden, wenn die Bewilligung vorliegt.
 Art. 7
 
 Gesuchsunterlagen
-
-1
 
 Das Gesuch um Erteilung einer Betriebsbewilligung und einer Zulassung
 zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung muss
@@ -184,7 +181,7 @@ k.
 Angaben zur pharmazeutischen Versorgung (bei ambulanten Einrichtungen nur sofern eine Hausapotheke geführt wird);
 l.
 Nachweis des Anschlusses an eine zertifizierte Gemeinschaft oder
-Stammgemeinschaft nach Artikel 11 Buchstabe a des Bundesgesetzes über das elektronische Patientendossier (EPDG) 1);
+Stammgemeinschaft nach Artikel 11 Buchstabe a des Bundesgesetzes über das elektronische Patientendossier (EPDG)3);
 m.
 Notfallkonzept (bei stationären und intermediären Einrichtungen);
 n.
@@ -193,8 +190,9 @@ o.
 Bestätigung über den Anschluss an eine Ombudsstelle;
 p.
 Nachweis der Haftpflichtversicherung.
+1
 
-1)
+3)
 
 SR 816.1
 
@@ -204,8 +202,6 @@ VIII A/1/6
 Art. 8
 
 Pflegepersonal
-
-1
 
 Die Einrichtungen gewährleisten eine angemessene Pflege und Betreuung,
 indem sie:
@@ -224,14 +220,14 @@ und
 e.
 mit den Bezugspersonen strukturierte Gespräche führen.
 2
-Der Stellenplan und die Einsatzplanung für das Pflegepersonal sind in Bezug auf die Stellenprozente und die beruflichen Qualifikationen auf das Leis tungsangebot der Einrichtung abgestimmt.
+Der Stellenplan und die Einsatzplanung für das Pflegepersonal sind in Bezug auf die Stellenprozente und die beruflichen Qualifikationen auf das Leistungsangebot der Einrichtung abgestimmt.
 3
 Das Departement erlässt entsprechende Mindestvoraussetzungen (Richtstellenplan). In begründeten Fällen kann es Abweichungen davon bewilligen.
+1
+
 Art. 9
 
 Infrastruktur
-
-1
 
 Bei stationären und intermediären Einrichtungen sind die für Benutzung
 durch die Leistungsbezügerinnen und die Leistungsbezüger vorgesehenen
@@ -242,13 +238,14 @@ Geschützte bzw. geschlossene Abteilungen oder Einrichtungen verfügen
 frei zugänglichen geschützten Aussenbereich.
 3
 Die Einrichtungen orientieren sich bei Um- und Neubauten an den Vorgaben der Schweizerischen Fachstelle für behindertengerechtes Bauen.
-Art. 10
 1
+
+Art. 10
 
 Ärztliche Betreuung
 
 Jede Einrichtung bezeichnet eine beratende Ärztin bzw. einen beratenden
-Arzt. Die Ärztin bzw. der Arzt verfügt über eine Bewilligung zur Berufsaus übung in eigener fachlicher Verantwortung im Kanton Glarus.
+Arzt. Die Ärztin bzw. der Arzt verfügt über eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung im Kanton Glarus.
 2
 Mit der beratenden Ärztin bzw. dem beratenden Arzt ist durch schriftliche
 Vereinbarung sicherzustellen, dass sie bzw. er bei medizinischen Fragen,
@@ -257,6 +254,7 @@ bzw. er das Personal bei spezifischen medizinischen Fragen berät.
 3
 Die Leistungsbezügerinnen und Leistungsbezüger können ihre Ärztin bzw.
 ihren Arzt frei wählen.
+1
 
 4
 
@@ -265,19 +263,17 @@ Art. 11
 
 Pharmazeutische Versorgung
 
-1
-
 Die pharmazeutische Versorgung entspricht dem Leistungsangebot der
 Einrichtung und den Bestimmungen des Heilmittelrechts.
+1
+
 Art. 12
 
 Qualitätssicherung
 
-1
-
-Die Einrichtungen halten sich an die Regeln zur Qualitätsentwicklung gemäss Artikel 58a des Bundesgesetzes über die Krankenversicherung (KVG) 1).
+Die Einrichtungen halten sich an die Regeln zur Qualitätsentwicklung gemäss Artikel 58a des Bundesgesetzes über die Krankenversicherung (KVG)4).
 Sie erfüllen die Qualitätsanforderungen gemäss Artikel 58d bzw. 58g der
-Verordnung über die Krankenversicherung (KVV) 2).
+Verordnung über die Krankenversicherung (KVV)5).
 2
 Die Einrichtungen führen zum Schutz der Patientendaten ein Informationssicherheits-Managementsystem.
 3
@@ -285,18 +281,18 @@ Sie stellen sicher, dass mit Reklamationen und Verbesserungsvorschlägen
 von Leistungsbezügerinnen und Leistungsbezügern sowie deren Bezugspersonen sachgerecht umgegangen wird.
 4
 Das Departement kann Vorgaben für Qualitätskontrollen festlegen.
+1
+
 Art. 13
 
 Elektronisches Patientendossier
 
+Die Einrichtungen sind einer zertifizierten Gemeinschaft oder Stammgemeinschaft nach Artikel 11 Buchstabe a EPDG angeschlossen.
 1
 
-Die Einrichtungen sind einer zertifizierten Gemeinschaft oder Stammgemeinschaft nach Artikel 11 Buchstabe a EPDG angeschlossen.
 Art. 14
 
 Vorbereitungen für besondere und ausserordentliche Lagen
-
-1
 
 Die Einrichtungen treffen betriebliche Vorbereitungen für besondere und
 ausserordentliche Lagen, insbesondere im Hinblick auf eine Pandemie und
@@ -304,11 +300,11 @@ Energie-Mangellagen. Sie berücksichtigen dabei die übergeordneten Vorgaben von
 2
 Sie sind verpflichtet, die für eine Dauer von drei Monaten im Regelbetrieb
 benötigten Bestände an Schutzmaterialien zu halten.
+1
+
 Art. 15
 
 Meldepflicht
-
-1
 
 Änderungen von bewilligungs- oder zulassungsrelevanten Tatbeständen
 sind der Fachstelle unverzüglich und unaufgefordert schriftlich unter Beilage
@@ -317,9 +313,10 @@ der erforderlichen Unterlagen zu melden.
 Als bewilligungs- oder zulassungsrelevante Tatbestände gelten insbesondere die in Artikel 7 genannten Angaben.
 3
 Das Departement nimmt aufgrund der gemeldeten Änderung eine Neubeurteilung der Bewilligung oder Zulassung vor oder passt diese, soweit erforderlich, an.
+1
 
-1)
-2)
+4)
+5)
 
 SR 832.10
 SR 832.102
@@ -331,12 +328,11 @@ Art. 16
 
 Aufsicht
 
-1
-
 Die Fachstelle besucht mindestens alle vier Jahre die bewilligten Einrichtungen. Sie prüft, ob die Bewilligungsvoraussetzungen eingehalten und das
 Wohlergehen der Leistungsbezügerinnen und Leistungsbezüger gewährleistet sind.
 2
-Der Fachstelle ist jederzeit Einsicht in die für die Wahrnehmung der Auf sicht erforderlichen Akten zu geben.
+Der Fachstelle ist jederzeit Einsicht in die für die Wahrnehmung der Aufsicht erforderlichen Akten zu geben.
+1
 
 3. Versorgung
 3.1. Angebot
@@ -344,11 +340,9 @@ Art. 17
 
 Pflegeleistungen und Leistungen der Akut- und Übergangspflege
 
-1
-
 Das Angebot an Pflegeleistungen umfasst:
 a.
-die Pflegeleistungen gemäss Artikel 7 Absatz 2 der KrankenpflegeLeistungsverordnung (KLV) 1);
+die Pflegeleistungen gemäss Artikel 7 Absatz 2 der KrankenpflegeLeistungsverordnung (KLV)6);
 b.
 die Leistungen der Akut- und Übergangspflege gemäss Artikel 7 Absätze 2 und 3 KLV.
 2
@@ -356,11 +350,11 @@ Die Pflegeheime, welche gestützt auf Artikel 39 Absatz 3 KVG, Artikel 9
 PBG und Artikel 25 EG KVG zur Abrechnung von Pflegeleistungen zulasten
 der obligatorischen Krankenpflegeversicherung zugelassen sind, sind im
 Anhang (Pflegeheimliste) aufgeführt.
+1
+
 Art. 18
 
 Betreuungsleistungen
-
-1
 
 Das Angebot an Betreuungsleistungen umfasst Leistungen in den folgenden Bereichen:
 a.
@@ -378,8 +372,9 @@ Organisation kultureller und gesellschaftlicher Anlässe, die allen
 Leistungsbezügerinnen und Leistungsbezügern offenstehen;
 b.
 Förderung von sozialen Kontakten und Aktivierung.
+1
 
-1)
+6)
 
 6
 
@@ -391,8 +386,6 @@ Art. 19
 Hauswirtschaftliche Leistungen zu Hause und im betreuten
 Wohnen
 
-1
-
 Das Angebot an hauswirtschaftlichen Leistungen zu Hause und im betreuten Wohnen umfasst:
 a.
 Unterstützung beim Einkaufen;
@@ -402,6 +395,8 @@ c.
 Reinigung der Wohnung;
 d.
 Besorgung der Wäsche.
+1
+
 Art. 20
 
 Mahlzeitendienst
@@ -414,8 +409,6 @@ Art. 21
 
 Unterkunft und Verpflegung in Pflegeheimen und in Tages- und
 Nachtstätten
-
-1
 
 Das Angebot an Unterkunft und Verpflegung bei stationärem Aufenthalt
 umfasst insbesondere:
@@ -437,11 +430,11 @@ täglich drei bedarfsgerechte Mahlzeiten, davon mindestens eine warm;
 genügend warme und kalte Getränke während und zwischen den Mahlzeiten.
 2
 Absatz 1 gilt für Tages- und Nachtstätten sinngemäss.
+1
+
 Art. 22
 
 Anspruchsberechtigung
-
-1
 
 Leistungen gemäss den Artikeln 17–21 können beanspruchen:
 a.
@@ -452,6 +445,7 @@ Kindes;
 c.
 Personen, die sich in einer vorübergehenden physischen oder
 psychischen Notlage befinden.
+1
 
 7
 
@@ -491,11 +485,9 @@ Art. 24
 
 Umgang mit Leistungsbezügerinnen und Leistungsbezügern
 
-1
-
 Die Leistungserbringer:
 a.
-beachten die Rechtsstellung der Patienten (Art. 40–52 Gesundheitsgesetz1));
+beachten die Rechtsstellung der Patienten (Art. 40–52 Gesundheitsgesetz7));
 b.
 schützen die Persönlichkeit und die Privatsphäre der Leistungsbezügerinnen und Leistungsbezüger;
 c.
@@ -508,8 +500,9 @@ Person nehmen Bezugspersonen an der Besprechung teil. Das Ergebnis der
 Besprechung wird dokumentiert und zu den Akten genommen.
 3
 Die Leistungserbringer informieren die Leistungsbezügerinnen und Leistungsbezüger über wichtige Änderungen der Versorgung und deren Finanzierung.
+1
 
-1)
+7)
 
 8
 
@@ -519,8 +512,6 @@ VIII A/1/6
 Art. 25
 
 Zusammenarbeit
-
-1
 
 Die Leistungserbringer bzw. deren Verbände regeln Grundsätze zur Zusammenarbeit mit vor- und nachgelagerten Leistungserbringern im Gesundheitswesen sowie weiteren relevanten Partnerorganisationen.
 2
@@ -538,11 +529,11 @@ fest.
 4
 Die Leistungserbringer bzw. deren Verbände erstatten der Kommission
 jährlich Bericht über die Zusammenarbeit und über die Umsetzung der Vereinbarung.
+1
+
 Art. 26
 
 Befreiung von der Versorgungspflicht
-
-1
 
 Ein Leistungserbringer kann von der Fachstelle von der Versorgungspflicht
 befreit werden:
@@ -557,11 +548,11 @@ Er trifft in diesen Fällen geeignete Massnahmen oder hilft bei der Suche
 nach einem geeigneten Leistungserbringer.
 3
 In dringenden Fällen kann der Leistungserbringer seine Leistungen unmittelbar einstellen. Er informiert umgehend die Fachstelle.
+1
+
 Art. 27
 
 Nichteinhaltung der Leistungsvereinbarung
-
-1
 
 Kann ein Leistungserbringer die in der Leistungsvereinbarung geregelten
 Leistungen nicht mehr wie vereinbart erbringen, informiert er umgehend das
@@ -572,6 +563,7 @@ Massnahmen, damit die Leistungsvereinbarung möglichst rasch wieder eingehalten 
 3
 Soweit die Nichteinhaltung der Leistungsvereinbarung durch eigenes Verhalten des Leistungserbringers verursacht und nicht auf äussere Umstände
 zurückgeführt werden kann, bleiben Sanktionen gemäss Artikel 11 Absatz 2 Buchstabe d PBG vorbehalten.
+1
 
 9
 
@@ -581,16 +573,14 @@ Art. 28
 
 Bedarfsabklärung
 
-1
-
 Das Departement kann die Anwendung von bestimmten Bedarfsabklärungsinstrumenten vorschreiben.
 2
 Es hört die betroffenen Leistungserbringer vorher an.
+1
+
 Art. 29
 
 Tarifgestaltung
-
-1
 
 Die in der Leistungsvereinbarung zu regelnden Tarife gemäss Artikel 11 Absatz 2 Buchstabe b und Artikel 11 Absatz 5 PBG dürfen höchstens:
 a.
@@ -605,11 +595,11 @@ gemäss Artikel 38 vorhanden ist.
 Absatz 1 Buchstabe b ist erfüllt, wenn der Tarif für die jeweilige Leistung
 nicht mehr als fünf Prozent über dem nach Leistungseinheiten gewichteten
 Mittelwert der Kosten aller Leistungserbringer mit Versorgungspflicht liegt.
+1
+
 Art. 30
 
 Massgebende Kosten
-
-1
 
 Für die Tarifherleitung des laufenden Jahres sind in der Regel die Kosten
 des vorletzten Jahres massgebend.
@@ -617,8 +607,9 @@ des vorletzten Jahres massgebend.
 Seit dem vorletzten Jahr eingetretene, wesentliche, erforderliche sowie bestimmbare Veränderungen der Lohn- und Sachkosten sind zu berücksichtigen.
 3
 Das Departement kann Richtwerte für die zu berücksichtigenden Kostenentwicklungen festlegen, insbesondere im Bereich der Lohnentwicklung.
-Art. 31
 1
+
+Art. 31
 
 Restfinanzierung
 
@@ -631,20 +622,18 @@ bei der ambulanten Krankenpflege nach der Art der Leistung gemäss Artikel 7 Abs
 b.
 bei der Krankenpflege im Pflegeheim linear nach den Pflegebedarfsstufen gemäss Artikel 7a Absatz 3 KLV.
 3
-Bei Leistungserbringern ohne Versorgungspflicht, welche die Anforderungen gemäss Artikel 29 Absatz 2 und Artikel 38 erfüllen, entsprechen die
-Restfinanzierungsbeiträge den ausgewiesenen Kosten, jedoch maximal
-85 Prozent der Kosten des gemäss Artikel 29 Absatz 3 gewichteten Mittelwerts der Leistungserbringer mit Versorgungspflicht.
+Bei Leistungserbringern ohne Versorgungspflicht entsprechen die Restfinanzierungsbeiträge 80 Prozent der Kosten des gemäss Artikel 29 Absatz 3
+gewichteten Mittelwerts der Leistungserbringer mit Versorgungspflicht. *
+4
+…*
+5
+Das Departement legt für spezialisierte Pflegeleistungen Zuschläge gemäss Artikel 23 Absatz 1a EG KVG fest. Es definiert die Voraussetzungen für
+die Zuschläge und deren Höhe.
+1
 
 10
 
 VIII A/1/6
-Bei Leistungserbringern ohne Versorgungspflicht, welche die Anforderungen gemäss Artikel 29 Absatz 2 und Artikel 38 nicht erfüllen, entsprechen
-die Restfinanzierungsbeiträge 75 Prozent der Kosten des gemäss Artikel 29 Absatz 3 gewichteten Mittelwerts der Leistungserbringer mit Versorgungspflicht.
-5
-Das Departement legt für spezialisierte Pflegeleistungen Zuschläge gemäss Artikel 23 Absatz 1a EG KVG fest. Es definiert die Voraussetzungen für
-die Zuschläge und deren Höhe.
-4
-
 Art. 32
 
 Mitfinanzierung ambulanter Leistungen
@@ -652,14 +641,12 @@ Mitfinanzierung ambulanter Leistungen
 Der Kanton übernimmt 50 Prozent der Kosten von Leistungserbringern mit
 einer Leistungsvereinbarung gemäss Artikel 11 PBG für ambulant erbrachte
 Betreuungsleistungen (Art. 18) und hauswirtschaftliche Leistungen (Art. 19)
-bis zu einem Umfang von maximal 15 Stunden pro Woche, sofern die Vor aussetzungen gemäss den Artikeln 22–25 erfüllt sind.
+bis zu einem Umfang von maximal 15 Stunden pro Woche, sofern die Voraussetzungen gemäss den Artikeln 22–25 erfüllt sind.
 1
 
 Art. 33
 
 Rechnungen
-
-1
 
 Die Leistungserbringer stellen den Leistungsbezügerinnen bzw. den Leistungsbezügern und dem Kanton eine detaillierte und verständliche Rechnung zu. Diese hat alle Angaben zu enthalten, die benötigt werden, um die
 Berechnung der Vergütung der Leistung überprüfen zu können.
@@ -686,22 +673,22 @@ Beitrag der Leistungsbezügerin bzw. des Leistungsbezügers;
 b.
 Beitrag des Kantons.
 7
-Die Fachstelle definiert die Anforderungen an die Rechnungsstellung gegenüber dem Kanton für die Restfinanzierung (Art. 31) und die Mitfinanzie rung ambulanter Leistungen (Art. 32).
+Die Fachstelle definiert die Anforderungen an die Rechnungsstellung gegenüber dem Kanton für die Restfinanzierung (Art. 31) und die Mitfinanzierung ambulanter Leistungen (Art. 32).
+1
 
-11
-
-VIII A/1/6
 3.3. Information und Beratung
 Art. 34
 
 Informations- und Beratungsstelle
 
-1
-
 Das Departement Finanzen und Gesundheit betreibt unter dem Namen
 «Koordination Gesundheit (KOGE)» die Informations- und Beratungsstelle
 gemäss Artikel 14 PBG.
-2
+1
+
+11
+
+VIII A/1/6
 Die Informations- und Beratungsstelle kann im Rahmen des bewilligten
 Budgets Massnahmen, die ein aktives und selbstbestimmtes Leben von
 pflege- oder betreuungsbedürftigen Personen zu Hause ermöglichen, mit
@@ -711,7 +698,7 @@ die pflege- oder betreuungsbedürftige Person ihren Wohnsitz im
 Kanton Glarus hat;
 b.
 die Person glaubhaft macht, dass sie die Massnahme nicht selber
-finanzieren kann und auch Beiträge Dritter nicht bzw. nur mit ei nem unverhältnismässigen Aufwand erhältlich sind;
+finanzieren kann und auch Beiträge Dritter nicht bzw. nur mit einem unverhältnismässigen Aufwand erhältlich sind;
 c.
 die Massnahme mit einem Beratungsgespräch verbunden ist; und
 d.
@@ -719,11 +706,11 @@ die Massnahme geeignet ist, pflegende- oder betreuende Bezugspersonen zu entlast
 ganz zu vermeiden.
 3
 Über Beiträge an Massnahmen gemäss Absatz 2 von mehr als 3000 Franken entscheidet das Departement Finanzen und Gesundheit.
+2
 
 4. Förderung der Selbsthilfe und Unterstützung von
 Bezugspersonen
 Art. 35
-1
 
 Beiträge an Kurse in der Grundpflege und Betreuung für Bezugspersonen
 
@@ -752,22 +739,23 @@ e.
 Pflegen zu Hause SRK;
 f.
 Grundkurs Demenz für Angehörige SRK;
-12
-
-VIII A/1/6
 g.
 weitere durch das Departement anerkannte Kurse.
 4
 Der Kantonsbeitrag wird an die gesuchstellende Person ausbezahlt, sofern
 diese die Voraussetzungen gemäss Absatz 2 nachweist und eine Anmeldebestätigung eines anerkannten Kurses vorlegt.
-5
+1
+
+12
+
+VIII A/1/6
 Nach Abschluss des Kurses ist der Fachstelle eine Bestätigung über die
 erfolgreiche Absolvierung einzureichen. Der Kantonsbeitrag ist vollumfänglich zu erstatten, falls der Kurs nicht oder nicht vollständig absolviert wurde.
+5
+
 Art. 36
 
 Beiträge für pflegende und betreuende Bezugspersonen
-
-1
 
 Der Kanton richtet an pflegende und betreuende Bezugspersonen einen
 Beitrag von 500 Franken monatlich als Anerkennung aus.
@@ -783,11 +771,11 @@ einen Zeitraum von mehr als zwei Monaten beträgt und auf einer
 c.
 die Bezugsperson den Kurs Pflegen zu Hause SRK absolviert hat
 oder eine hohe pflegerische Praxiskompetenz nachweist.
+1
+
 Art. 37
 
 Beitragsgewährung
-
-1
 
 Beiträge gemäss Artikel 35 und 36 sind durch die Bezugspersonen bei der
 Fachstelle mit dem dafür vorgesehenen Formular zu beantragen.
@@ -799,25 +787,29 @@ ein erneuter Antrag zu stellen.
 4
 Die Bezugspersonen sind verpflichtet, sämtliche Änderungen der Beitragsvoraussetzungen der Fachstelle zu melden. Allfällige zu Unrecht ausbezahlte
 Beiträge sind dem Kanton zurückzuerstatten.
+1
 
 5. Weitere Bestimmungen
 Art. 38
 
 Kosten- und Leistungsrechnung
 
+Für Organisationen der Hilfe und Pflege zu Hause (Spitex) und Pflegefachpersonen, die ihren Beruf in eigener fachlicher Verantwortung ausüben, ist
+das Handbuch zum Rechnungswesen für Spitex-Organisationen (Finanzmanual, Version 2020) von Spitex Schweiz für die Kosten- und Leistungsrechnung verbindlich.
+2
+Für Pflegeheime sowie Tages- und Nachtstätten sind verbindlich:
+a.
+Artikel 9, 10 Absätze 3-5, 10a und 11 der Verordnung über die
+Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL)8);
 1
 
-Für Organisationen der Hilfe und Pflege zu Hause (Spitex) und Pflegefach personen, die ihren Beruf in eigener fachlicher Verantwortung ausüben, ist
-das Handbuch zum Rechnungswesen für Spitex-Organisationen (Finanzmanual, Version 2020) von Spitex Schweiz für die Kosten- und Leistungsrechnung verbindlich.
+8)
+
+SR 832.104
 
 13
 
 VIII A/1/6
-Für Pflegeheime sowie Tages- und Nachtstätten sind verbindlich:
-a.
-Artikel 9, 10 Absätze 3-5, 10a und 11 der Verordnung über die
-Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL) 1);
-b.
 Handbuch Kostenrechnung und Leistungsstatistik für Alters- und
 Pflegeheime (Version 2019) von Curaviva Schweiz;
 c.
@@ -832,13 +824,11 @@ einheitlichen Kosten- und Leistungsrechnung erlassen;
 b.
 für spezialisierte Leistungserbringer andere Vorgaben für die
 Kosten- und Leistungsrechnung anerkennen oder eigene Vorgaben erlassen.
-2
+b.
 
 Art. 39
 
 Datenerhebung
-
-1
 
 Die Leistungserbringer mit Leistungsvereinbarung sind verpflichtet, der
 Fachstelle jährlich bis Ende April des Folgejahres folgende Unterlagen einzureichen:
@@ -848,11 +838,11 @@ b.
 den Jahresbericht;
 c.
 die Kosten- und Leistungsrechnung gemäss Artikel 38.
+1
+
 Art. 40
 
 Datenbearbeitung
-
-1
 
 Die Software der Fachstelle darf zum Zweck der Überprüfung der Rechnungen gemäss Artikel 31–33 und der Beiträge gemäss Artikel 35–37 mittels
 automatischem Abgleichverfahren mit der kantonalen Datenplattform der
@@ -860,32 +850,31 @@ Einwohnerregister verknüpft werden.
 2
 Der automatisierte Zugriff und Abgleich betrifft die Personendaten der
 Merkmalsgruppen 1–4 und 6 gemäss Anhang 1 der Verordnung zum Betrieb
-einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz2).
+einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz9).
+1
+
 Art. 41
 
 Haftung
 
-1
-
-Die Geltendmachung von Haftungsbegehren im Sinne von Artikel 11 Absatz 1 des Staatshaftungsgesetzes 3) gegen öffentlich beauftragte Organisationen des Privatrechts erfolgt bei dessen leitendem Organ.
-1)
-2)
-3)
-
-14
-
-SR 832.104
-GS I C/21/3
-GS II F/2
-
-VIII A/1/6
+Die Geltendmachung von Haftungsbegehren im Sinne von Artikel 11 Absatz 1 des Staatshaftungsgesetzes10) gegen öffentlich beauftragte Organisationen des Privatrechts erfolgt bei dessen leitendem Organ.
+2
 Das leitende Organ entscheidet binnen sechs Monaten durch Verfügung
 über die Begehren der geschädigten Person. Diese Frist kann im Einverständnis mit der geschädigten Person verlängert werden.
 3
 Die geschädigte Person kann innert 30 Tagen beim Departement Beschwerde führen, namentlich wenn das leitende Organ seinen Anspruch
 ganz oder teilweise bestritten oder nicht innert Frist entschieden hat.
-2
+1
 
+9)
+10)
+
+GS I C/21/3
+GS II F/2
+
+14
+
+VIII A/1/6
 Art. 42
 
 Gebühren
@@ -914,17 +903,16 @@ Art. 43
 
 Übergangsbestimmungen
 
-1
-
 Die Anforderungen für eine effiziente Leistungserbringung gemäss Artikel 29 Absatz 3 sind spätestens drei Jahre nach Inkrafttreten dieser Verordnung zu erfüllen.
 2
 Bis dahin orientieren sich die Tarife lediglich an den transparent ausgewiesenen Kosten der Leistung (Art. 29 Abs. 2).
+1
 
 A1. Anhang: Pflegeheimliste (Art. 17 Abs. 2)
 Art. A1-1 Pflegeheimliste
+Die folgenden Pflegeheime sind gemäss Artikel 17 Absatz 2 zur Abrechnung von Pflegeleistungen zulasten der obligatorischen Krankenpflegeversicherung zugelassen:
 1
 
-Die folgenden Pflegeheime sind gemäss Artikel 17 Absatz 2 zur Abrechnung von Pflegeleistungen zulasten der obligatorischen Krankenpflegeversicherung zugelassen:
 Gemeinde Organisation
 
 Standort
@@ -956,25 +944,84 @@ Glarus
 Fridlihuus
 Glarus
 16
+Glarus Süd Alters- und Pflegeheime Glarus Süd Schwanden 149
+Glarus Süd Alters- und Pflegeheime Glarus Süd Linthal
+49
+Glarus Süd Alters- und Pflegeheime Glarus Süd Elm
+35
+Glarus Süd Glarnersteg
+Schwanden 28
+Total
+762
 
 15
 
 VIII A/1/6
-Gemeinde Organisation
-Glarus Süd Alters- und Pflegeheime Glarus Süd
-Glarus Süd Alters- und Pflegeheime Glarus Süd
-Glarus Süd Alters- und Pflegeheime Glarus Süd
-Glarus Süd Glarnersteg
-Total
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+21.11.2023
+
+01.01.2024
+
+Art. 31 Abs. 3
+
+geändert
+
+SBE 2023 39
+
+21.11.2023
+
+01.01.2024
+
+Art. 31 Abs. 4
+
+aufgehoben
+
+SBE 2023 39
 
 16
 
-Standort
-Bewilligte Betten
-Schwanden 149
-Linthal
-49
-Elm
-35
-Schwanden 28
-762
+VIII A/1/6
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 31 Abs. 3
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+SBE 2023 39
+
+Art. 31 Abs. 4
+
+21.11.2023
+
+01.01.2024
+
+aufgehoben
+
+SBE 2023 39
+
+17
