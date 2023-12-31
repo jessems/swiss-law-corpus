@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.11"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/232476/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12652"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum Planungs- und Baugesetz1)
 (Planungs- und Bauverordnung, PBV)
-vom 25. November 2014 (Stand 1. November 2020)
+vom 25. November 2014 (Stand 1. Januar 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 173
@@ -1384,21 +1384,14 @@ Diese übertragenen anrechenbaren Gebäudeflächen ergeben sich mittels Division
 durch die im Zeitpunkt der Übertragung zulässige Anzahl Vollgeschosse.
 3
 
-§ 63
+§ 62b *
 
-Änderung bisherigen Rechts
-1. Regierungsratsverordnung
+Übergangsbestimmungen zur Änderung vom 12. Dezember 2023 betreffend die Bewilligung für Photovoltaik-Grossanlagen
+1. Gegenstand
 
-Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz
-über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)21) wird wie folgt geändert: …
-1
-
-§ 64
-
-2. Gebührenverordnung
-
-Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung) 22) wird wie folgt
-geändert: …
+Diese Übergangsbestimmungen regeln die Zuständigkeit und das Verfahren für die Bewilligung von Photovoltaik-Grossanlagen gemäss Art.
+71a des eidgenössischen Energiegesetzes (EnG) 21). Nicht erfasst sind
+Anschlussleitungen und Anlagenteile, die eine Genehmigung des Bundes bedürfen.
 1
 
 Abs. 2 und 3 bereits in Kraft
@@ -1406,43 +1399,108 @@ NG 611.1
 20)
 NG 611.1
 21)
-NG 152.11
-22)
-NG 265.51
+SR 730.0
 18)
 19)
 
 23
 
 611.11
+§ 62c *
+
+2. Zuständigkeit
+
+Der Regierungsrat ist Bewilligungsinstanz für Photovoltaik-Grossanlagen gemäss Art. 9g der eidgenössischen Energieverordnung (EnV) 22).
+1
+
+2
+
+Die Direktion führt das Bewilligungsverfahren durch.
+
+§ 62d *
+1
+
+3. Verfahren
+
+Das Baugesuch ist bei der Direktion einzureichen.
+
+Neben den Unterlagen gemäss § 42 f. muss das Baugesuch zusätzlich
+enthalten:
+1.
+die Angaben gemäss Art. 9h Abs. 2 EnV23);
+2.
+ein Konzept einschliesslich einer Kostenschätzung zum vollständigen Rückbau und zur Wiederherstellung der Ausgangslage.
+2
+
+Die Direktion veröffentlicht das Baugesuch und legt es sowohl auf der
+Direktion als auch in den Standortgemeinden öffentlich auf.
+3
+
+Sie holt die Zustimmung der Standortgemeinde gemäss Art. 71a Abs.
+3 EnG24) ein.
+4
+
+§ 63
+
+Änderung bisherigen Rechts
+1. Regierungsratsverordnung
+
+Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz
+über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)25) wird wie folgt geändert: …
+1
+
+§ 64
+
+2. Gebührenverordnung
+
+Der Anhang der Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung) 26) wird wie folgt
+geändert: …
+1
+
 § 65
 
 3. Landratsbeschluss Moorschutz
 
 Der Landratsbeschluss vom 15. Dezember 1999 über den Schutz der
-Moore von nationaler Bedeutung23) wird wie folgt geändert: …
+Moore von nationaler Bedeutung27) wird wie folgt geändert: …
 1
 
+SR 730.01
+SR 730.01
+24)
+SR 730.0
+25)
+NG 152.11
+26)
+NG 265.51
+27)
+NG 332.13
+22)
+23)
+
+24
+
+611.11
 § 66
 
 4. Landschaftsschutzverordnung
 
 Die Verordnung vom 1. April 1998 über die Landschaftsschutzzonen
-(Landschaftsschutzverordnung)24) wird wie folgt geändert: …
+(Landschaftsschutzverordnung)28) wird wie folgt geändert: …
 1
 
 § 67
 
 5. Kantonale Energieverordnung
 
-Die Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)25) wird wie folgt geändert: …
+Die Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)29) wird wie folgt geändert: …
 1
 
 § 68
 
 6. Kantonale Umweltschutzverordnung
 
-Die Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV) 26) wird wie
+Die Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV) 30) wird wie
 folgt geändert: …
 1
 
@@ -1450,7 +1508,7 @@ folgt geändert: …
 
 7. Kantonale Landwirtschaftsverordnung
 
-Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV)27) wird wie folgt
+Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV)31) wird wie folgt
 geändert: …
 1
 
@@ -1458,7 +1516,7 @@ geändert: …
 
 8. Kantonale Waldverordnung
 
-Die Vollzugsverordnung vom 25, Mai 2003 zum kantonalen Waldgesetz (Kantonale Waldverordnung)28) wird wie folgt geändert: …
+Die Vollzugsverordnung vom 25, Mai 2003 zum kantonalen Waldgesetz (Kantonale Waldverordnung)32) wird wie folgt geändert: …
 1
 
 § 71
@@ -1468,28 +1526,26 @@ Inkrafttreten
 
 Die §§ 1–5, 8 und 40–71 treten am 1. Januar 2015 in Kraft.
 
-Die übrigen Bestimmungen treten gestützt auf Art. 207 Abs. 2 PBG 29)
-gemeindeweise in Kraft30).
+Die übrigen Bestimmungen treten gestützt auf Art. 207 Abs. 2 PBG 33)
+gemeindeweise in Kraft34).
 2
 
-NG 332.13
 NG 332.21
-25)
 NG 641.11
-26)
-NG 721.11
-27)
-NG 821.11
-28)
-NG 831.11
-29)
-NG 611.1
 30)
+NG 721.11
+31)
+NG 821.11
+32)
+NG 831.11
+33)
+NG 611.1
+34)
 Gemeindeweises Inkrafttreten gemäss NG 611.111
-23)
-24)
+28)
+29)
 
-24
+25
 
 611.11
 A1 Anhang
@@ -1506,7 +1562,7 @@ i.V.m. Art. 102 Abs. 3 PBG; § 32 PBV):
 
 Giebeldach (Art. 103 PBG; § 32 PBV):
 
-25
+26
 
 611.11
 
@@ -1521,11 +1577,11 @@ kommunale Bebauungsvorschriften, wie die Überbauungsziffer, sind in
 der Skizze nicht berücksichtigt.
 5
 
-26
+27
 
 611.11
 
-27
+28
 
 611.11
 Änderungstabelle - Nach Beschluss
@@ -1889,7 +1945,7 @@ geändert
 
 A 2018, 1611
 
-28
+29
 
 611.11
 Beschluss
@@ -1962,7 +2018,37 @@ aufgehoben
 
 A 2020, 2031
 
-29
+12.12.2023
+
+01.01.2024
+
+§ 62b
+
+eingefügt
+
+2023-048
+
+12.12.2023
+
+01.01.2024
+
+§ 62c
+
+eingefügt
+
+2023-048
+
+12.12.2023
+
+01.01.2024
+
+§ 62d
+
+eingefügt
+
+2023-048
+
+30
 
 611.11
 Änderungstabelle - Nach Artikel
@@ -2326,7 +2412,7 @@ geändert
 
 A 2018, 1611
 
-30
+31
 
 611.11
 Element
@@ -2399,4 +2485,34 @@ eingefügt
 
 A 2018, 1611
 
-31
+§ 62b
+
+12.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-048
+
+§ 62c
+
+12.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-048
+
+§ 62d
+
+12.12.2023
+
+01.01.2024
+
+eingefügt
+
+2023-048
+
+32
