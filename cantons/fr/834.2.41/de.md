@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/232353/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 834.2.41
 Verordnung über die Liste der Pflegeheime des Kantons
 Freiburg
-vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2023)
+vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die
@@ -46,7 +46,7 @@ Les Bonnesfontaines, Résidence bourgeoisiale,
 1
 
 142 Betten
-92 Betten
+111 Betten
 83 Betten
 87 Betten
 
@@ -190,7 +190,7 @@ b) OKP-Pflegeheimbetten für Langzeitaufenthalte
 1.
 Foyer Saint-Germain, 1663 Gruyères:
 2.
-Foyer Saint-Joseph, 1642 Sorens:
+…
 3.
 Foyer Saint-Joseph, 1638 Morlon:
 c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
@@ -198,9 +198,10 @@ c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
 Home Vallée de la Jogne, 1637 Charmey:
 2.
 EMS de la Sionge, 1628 Vuadens:
-d) Betreuungsplätze im Tagesheim
-1.
-Home Vallée de la Jogne, 1637 Charmey:
+3.
+Foyer Saint-Germain, 1663 Gruyères:
+4.
+Foyer Saint-Joseph, 1642 Sorens:
 
 3
 
@@ -218,18 +219,26 @@ Home Vallée de la Jogne, 1637 Charmey:
 47 Betten
 44 Betten
 71 Betten
-31 Betten
-35 Betten
-5 Betten
+28 Betten
+37 Betten
 5 Betten
 26 Betten
 2 Betten
 3 Betten
-8 Plätze
+3 Betten
+3 Betten
 
 834.2.41
 
 Liste der Pflegeheime – V
+
+d)
+
+Betreuungsplätze im Tagesheim
+1.
+Home Vallée de la Jogne, 1637 Charmey:
+2.
+Foyers de la Ville de Bulle, 1630 Bulle:
 
 Art. 4
 Pflegeheime des Seebezirks
@@ -278,9 +287,11 @@ b) OKP-Pflegeheimbetten für Langzeitaufenthalte:
 c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
 1.
 Réseau Santé Glâne, 1681 Billens:
-d) Betreuungsplätze im Tagesheim:
 
 4
+
+8 Plätze
+8 Plätze
 
 65 Betten
 46 Betten
@@ -295,30 +306,35 @@ d) Betreuungsplätze im Tagesheim:
 3 Betten
 8 Plätze
 
-223 Betten
+228 Betten
 Kein Bett
 
 5 Betten
-Kein Platz
+
+Liste der Pflegeheime – V
 
 834.2.41
 
-Liste der Pflegeheime – V
+d)
+
+Kein Platz
+
+Betreuungsplätze im Tagesheim:
 
 Art. 6
 Pflegeheime des Broyebezirks
 1
 Liste der Pflegeheime des Broyebezirks:
-a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte:
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
 EMS Les Grèves du Lac, 1544 Gletterens:
 2.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
-b) OKP-Pflegeheimbetten für Langzeitaufenthalte:
+b) OKP-Pflegeheimbetten für Langzeitaufenthalte
 1.
 EMS Les Grèves du Lac, 1544 Gletterens:
 2.
-Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
+…
 c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
 1.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
@@ -345,11 +361,10 @@ d) Betreuungsplätze im Tagesheim
 Maison Saint-Joseph, 1618 Châtel-Saint-Denis:
 
 37 Betten
-173 Betten
+182 Betten
 3 Betten
-4 Betten
 
-11 Betten
+6 Betten
 
 7 Plätze
 
@@ -368,8 +383,7 @@ a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
 EMS Les Camélias, 1633 Marsens:
 15 Betten
-2.
-…
+
 5
 
 834.2.41
@@ -382,6 +396,8 @@ c)
 
 d)
 
+2.
+…
 3.
 EMS Les Grèves du Lac, 1544 Gletterens:
 OKP-Pflegeheimbetten für Langzeitaufenthalte
@@ -396,7 +412,7 @@ Anerkannte Pflegeheimbetten für Kurzaufenthalte
 1.
 La Famille au Jardin, 1717 St. Ursen:
 2.
-EMS La Providence, 1700 Freiburg:
+…
 3.
 Pflegeheimabteilung HFR, Palliativhospiz, 1752
 Villars-sur-Glâne:
@@ -404,19 +420,22 @@ Villars-sur-Glâne:
 Pflegeheimabteilung HFR, 1752 Villars-surGlâne:
 5.
 Pflegeheimabteilung HIB, 1470 Estavayer-leLac:
+6.
+Réseau Santé Glâne, 1681 Billens:
 Betreuungsplätze im Tagesheim
 1.
 La Famille au Jardin, 1717 St. Ursen:
 
 10 Betten
 
-58 Betten
+56 Betten
 
 2 Betten
-19 Betten
+
 6 Betten
 17 Betten
 5 Betten
+12 Betten
 14 Plätze
 
 Art. 9
@@ -732,6 +751,22 @@ Beschluss
 12.09.2023
 12.09.2023
 12.09.2023
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
 
 Berührtes Element
 Art. 1 Abs. 1, a), 9.
@@ -762,6 +797,22 @@ Art. 8 Abs. 1, b), 3.
 Art. 8 Abs. 1, c), 4.
 Art. 8 Abs. 1, c), 5.
 Art. 8 Abs. 1, d), 1.
+Art. 1 Abs. 1, a), 2.
+Art. 3 Abs. 1, a), 8.
+Art. 3 Abs. 1, a), 10.
+Art. 3 Abs. 1, b), 2.
+Art. 3 Abs. 1, c), 3.
+Art. 3 Abs. 1, c), 4.
+Art. 3 Abs. 1, d), 2.
+Art. 5 Abs. 1, a), 1.
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, a), 2.
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, b), 2.
+Art. 6 Abs. 1, c), 1.
+Art. 8 Abs. 1, b), 1.
+Art. 8 Abs. 1, c), 2.
+Art. 8 Abs. 1, c), 6.
 
 Änderungstyp
 geändert
@@ -792,6 +843,22 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
 
 Inkrafttreten
 01.01.2023
@@ -822,6 +889,22 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle (ASF seit 2002)
 2023_075
@@ -852,49 +935,45 @@ Quelle (ASF seit 2002)
 2023_075
 2023_075
 2023_075
-
-Inkrafttreten
-01.01.2018
-01.11.2020
-01.11.2020
-01.11.2020
-01.01.2019
-01.01.2023
-01.01.2023
-01.01.2019
-01.01.2023
-01.01.2019
-01.01.2023
-01.01.2023
-01.01.2023
-01.11.2020
-01.01.2022
-01.01.2023
-01.01.2022
-
-Quelle (ASF seit 2002)
-2018_007
-2020_131
-2020_131
-2020_131
-2019_011
-2023_075
-2023_075
-2019_011
-2023_075
-2019_011
-2023_075
-2023_075
-2023_075
-2020_131
-2022_033
-2023_075
-2022_033
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+30.01.2018
+
+8
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2018
+2018_007
+
+834.2.41
+
+Liste der Pflegeheime – V
+Berührtes Element
 Art. 1 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 2.
 Art. 1 Abs. 1, a), 3.
 Art. 1 Abs. 1, a), 5.
 Art. 1 Abs. 1, a), 7.
@@ -910,51 +989,6 @@ Art. 1 Abs. 1, c), 1.
 Art. 2 Abs. 1, a), 1.
 Art. 2 Abs. 1, a), 1.
 Art. 2 Abs. 1, a), 3.
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-30.01.2018
-12.10.2020
-12.10.2020
-12.10.2020
-12.02.2019
-12.09.2023
-12.09.2023
-12.02.2019
-12.09.2023
-12.02.2019
-12.09.2023
-12.09.2023
-12.09.2023
-12.10.2020
-21.03.2022
-12.09.2023
-21.03.2022
-
-8
-
-834.2.41
-
-Liste der Pflegeheime – V
-Berührtes Element
 Art. 2 Abs. 1, a), 3.
 Art. 2 Abs. 1, a), 4.
 Art. 2 Abs. 1, a), 4.
@@ -971,35 +1005,270 @@ Art. 2 Abs. 1, c), 4.
 Art. 2 Abs. 1, c), 5.
 Art. 2 Abs. 1, c), 5.
 Art. 3 Abs. 1, a), 7.
+Art. 3 Abs. 1, a), 8.
 Art. 3 Abs. 1, a), 9.
 Art. 3 Abs. 1, a), 10.
 Art. 3 Abs. 1, a), 10.
+Art. 3 Abs. 1, a), 10.
+Art. 3 Abs. 1, b), 2.
 Art. 3 Abs. 1, b), 2.
 Art. 3 Abs. 1, b), 2.
 Art. 3 Abs. 1, c), 2.
+Art. 3 Abs. 1, c), 3.
+Art. 3 Abs. 1, c), 4.
 Art. 3 Abs. 1, d), 1.
+Art. 3 Abs. 1, d), 2.
 Art. 4 Abs. 1, a), 1.
 Art. 4 Abs. 1, a), 1.
 Art. 4 Abs. 1, a), 3.
 Art. 4 Abs. 1, a), 3.
 Art. 4 Abs. 1, a), 4.
 Art. 4 Abs. 1, a), 5.
+
+Änderungstyp
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+12.10.2020
+14.05.2024
+12.10.2020
+12.10.2020
+12.02.2019
+12.09.2023
+12.09.2023
+12.02.2019
+12.09.2023
+12.02.2019
+12.09.2023
+12.09.2023
+12.09.2023
+12.10.2020
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+12.02.2019
+12.02.2019
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+12.10.2020
+14.05.2024
+12.10.2020
+21.03.2022
+12.09.2023
+14.05.2024
+21.03.2022
+12.09.2023
+14.05.2024
+12.10.2020
+14.05.2024
+14.05.2024
+12.09.2023
+14.05.2024
+13.03.2020
+12.10.2020
+21.12.2021
+12.09.2023
+12.02.2019
+12.02.2019
+
+9
+
+Inkrafttreten
+01.11.2020
+01.01.2024
+01.11.2020
+01.11.2020
+01.01.2019
+01.01.2023
+01.01.2023
+01.01.2019
+01.01.2023
+01.01.2019
+01.01.2023
+01.01.2023
+01.01.2023
+01.11.2020
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2019
+01.01.2019
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.11.2020
+01.01.2024
+01.11.2020
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2022
+01.01.2023
+01.01.2024
+01.11.2020
+01.01.2024
+01.01.2024
+01.01.2023
+01.01.2024
+16.03.2020
+01.11.2020
+01.11.2021
+01.01.2023
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2020_131
+2024_036
+2020_131
+2020_131
+2019_011
+2023_075
+2023_075
+2019_011
+2023_075
+2019_011
+2023_075
+2023_075
+2023_075
+2020_131
+2022_033
+2023_075
+2022_033
+2023_075
+2022_033
+2023_075
+2022_033
+2023_075
+2019_011
+2019_011
+2022_033
+2023_075
+2022_033
+2023_075
+2022_033
+2023_075
+2022_033
+2023_075
+2020_131
+2024_036
+2020_131
+2022_033
+2023_075
+2024_036
+2022_033
+2023_075
+2024_036
+2020_131
+2024_036
+2024_036
+2023_075
+2024_036
+2020_027
+2020_131
+2021_188
+2023_075
+2019_011
+2019_011
+
+834.2.41
+
+Liste der Pflegeheime – V
+Berührtes Element
 Art. 4 Abs. 1, a), 6.
 Art. 4 Abs. 1, b), 1.
 Art. 4 Abs. 1, b), 2.
 Art. 4 Abs. 1, b), 3.
+Art. 5 Abs. 1, a), 1.
 Art. 5 Abs. 1, a), 1.
 Art. 5 Abs. 1, b)
 Art. 5 Abs. 1, b)
 Art. 5 Abs. 1, b), 1.
 Art. 5 Abs. 1, b), 1.
 Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, a)
 Art. 6 Abs. 1, a), 1.
 Art. 6 Abs. 1, a), 1.
 Art. 6 Abs. 1, a), 2.
+Art. 6 Abs. 1, a), 2.
+Art. 6 Abs. 1, b)
 Art. 6 Abs. 1, b)
 Art. 6 Abs. 1, b), 1.
 Art. 6 Abs. 1, b), 2.
+Art. 6 Abs. 1, b), 2.
+Art. 6 Abs. 1, c), 1.
 Art. 6 Abs. 1, d), 1.
 Art. 6 Abs. 1, d), 1.
 Art. 7 Abs. 1, a), 1.
@@ -1007,245 +1276,57 @@ Art. 7 Abs. 1, c), 2.
 Art. 8 Abs. 1, a), 2.
 Art. 8 Abs. 1, a), 2.
 Art. 8 Abs. 1, a), 3.
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-
-Beschluss
-12.09.2023
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-12.02.2019
-12.02.2019
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-12.10.2020
-12.10.2020
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-12.10.2020
-12.09.2023
-13.03.2020
-12.10.2020
-21.12.2021
-12.09.2023
-12.02.2019
-12.02.2019
-12.09.2023
-12.02.2019
-12.02.2019
-12.09.2023
-21.03.2022
-12.02.2019
-21.03.2022
-12.02.2019
-21.03.2022
-21.12.2021
-12.10.2020
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.03.2022
-12.09.2023
-12.09.2023
-12.09.2023
-12.10.2020
-21.12.2021
-21.12.2021
-
-9
-
-Inkrafttreten
-01.01.2023
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.01.2019
-01.01.2019
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.11.2020
-01.11.2020
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.11.2020
-01.01.2023
-16.03.2020
-01.11.2020
-01.11.2021
-01.01.2023
-01.01.2019
-01.01.2019
-01.01.2023
-01.01.2019
-01.01.2019
-01.01.2023
-01.01.2022
-01.01.2019
-01.01.2022
-01.01.2019
-01.01.2022
-01.11.2021
-01.11.2020
-01.11.2021
-01.11.2021
-01.11.2021
-01.11.2021
-01.11.2021
-01.01.2022
-01.01.2023
-01.01.2023
-01.01.2023
-01.11.2020
-01.11.2021
-01.11.2021
-
-Quelle (ASF seit 2002)
-2023_075
-2022_033
-2023_075
-2022_033
-2023_075
-2019_011
-2019_011
-2022_033
-2023_075
-2022_033
-2023_075
-2022_033
-2023_075
-2022_033
-2023_075
-2020_131
-2020_131
-2022_033
-2023_075
-2022_033
-2023_075
-2020_131
-2023_075
-2020_027
-2020_131
-2021_188
-2023_075
-2019_011
-2019_011
-2023_075
-2019_011
-2019_011
-2023_075
-2022_033
-2019_011
-2022_033
-2019_011
-2022_033
-2021_188
-2020_131
-2021_188
-2021_188
-2021_188
-2021_188
-2021_188
-2022_033
-2023_075
-2023_075
-2023_075
-2020_131
-2021_188
-2021_188
-
-834.2.41
-
-Liste der Pflegeheime – V
-Berührtes Element
+Art. 8 Abs. 1, b), 1.
 Art. 8 Abs. 1, b), 1.
 Art. 8 Abs. 1, b), 2.
 Art. 8 Abs. 1, b), 2.
 Art. 8 Abs. 1, b), 3.
 Art. 8 Abs. 1, b), 3.
+Art. 8 Abs. 1, c), 2.
 Art. 8 Abs. 1, c), 3.
 Art. 8 Abs. 1, c), 4.
 Art. 8 Abs. 1, c), 5.
+Art. 8 Abs. 1, c), 6.
 Art. 8 Abs. 1, d), 1.
 
 Änderungstyp
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1253,35 +1334,131 @@ geändert
 
 Beschluss
 12.09.2023
+12.02.2019
+12.02.2019
+12.09.2023
+21.03.2022
+14.05.2024
+12.02.2019
+21.03.2022
+12.02.2019
+21.03.2022
+21.12.2021
+14.05.2024
+12.10.2020
+21.12.2021
+21.12.2021
+14.05.2024
+21.12.2021
+14.05.2024
+21.12.2021
+21.12.2021
+14.05.2024
+14.05.2024
+21.03.2022
+12.09.2023
+12.09.2023
+12.09.2023
+12.10.2020
+21.12.2021
+21.12.2021
+12.09.2023
+14.05.2024
 21.12.2021
 12.09.2023
 21.03.2022
 12.09.2023
+14.05.2024
 21.12.2021
 12.09.2023
 12.09.2023
+14.05.2024
 12.09.2023
 
 10
 
 Inkrafttreten
 01.01.2023
+01.01.2019
+01.01.2019
+01.01.2023
+01.01.2022
+01.01.2024
+01.01.2019
+01.01.2022
+01.01.2019
+01.01.2022
+01.11.2021
+01.01.2024
+01.11.2020
+01.11.2021
+01.11.2021
+01.01.2024
+01.11.2021
+01.01.2024
+01.11.2021
+01.11.2021
+01.01.2024
+01.01.2024
+01.01.2022
+01.01.2023
+01.01.2023
+01.01.2023
+01.11.2020
+01.11.2021
+01.11.2021
+01.01.2023
+01.01.2024
 01.11.2021
 01.01.2023
 01.01.2022
 01.01.2023
+01.01.2024
 01.11.2021
 01.01.2023
 01.01.2023
+01.01.2024
 01.01.2023
 
 Quelle (ASF seit 2002)
 2023_075
+2019_011
+2019_011
+2023_075
+2022_033
+2024_036
+2019_011
+2022_033
+2019_011
+2022_033
+2021_188
+2024_036
+2020_131
+2021_188
+2021_188
+2024_036
+2021_188
+2024_036
+2021_188
+2021_188
+2024_036
+2024_036
+2022_033
+2023_075
+2023_075
+2023_075
+2020_131
+2021_188
+2021_188
+2023_075
+2024_036
 2021_188
 2023_075
 2022_033
 2023_075
+2024_036
 2021_188
 2023_075
 2023_075
+2024_036
 2023_075

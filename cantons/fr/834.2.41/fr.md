@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/232353/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 834.2.41
 Ordonnance fixant la liste des établissements médico-sociaux
 du canton de Fribourg
-du 30.01.2018 (version entrée en vigueur le 01.01.2023)
+du 30.01.2018 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 39 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie;
@@ -36,7 +36,7 @@ Home médicalisé de la Sarine, 1752 Villars-surGlâne:
 142 lits
 2.
 EMS La Providence, 1700 Fribourg:
-92 lits
+111 lits
 3.
 Résidence des Chênes, 1700 Fribourg:
 83 lits
@@ -196,18 +196,17 @@ EMS de la Sionge, 1628 Vuadens:
 71 lits
 8.
 Foyer Saint-Germain, 1663 Gruyères:
-31 lits
+28 lits
 9.
 …
 10. Foyer Saint-Joseph, 1642 Sorens:
-35 lits
+37 lits
 b) Lits EMS long séjour AOS
 1.
 Foyer Saint-Germain, 1663 Gruyères:
 5 lits
 2.
-Foyer Saint-Joseph, 1642 Sorens:
-5 lits
+…
 3.
 Foyer Saint-Joseph, 1638 Morlon:
 26 lits
@@ -218,15 +217,28 @@ Home Vallée de la Jogne, 1637 Charmey:
 2.
 EMS de la Sionge, 1628 Vuadens:
 3 lits
-d) Places en foyer de jour
-1.
-Home Vallée de la Jogne, 1637 Charmey:
-8 places
+3.
+Foyer Saint-Germain, 1663 Gruyères:
+3 lits
+4.
+Foyer Saint-Joseph, 1642 Sorens:
+3 lits
 3
 
 834.2.41
 
 Liste des établissements médico-sociaux – O
+
+d)
+
+Places en foyer de jour
+1.
+Home Vallée de la Jogne, 1637 Charmey:
+2.
+Foyers de la Ville de Bulle, 1630 Bulle:
+
+8 places
+8 places
 
 Art. 4
 Etablissements du district du Lac
@@ -280,23 +292,28 @@ La liste des établissements médico-sociaux du district de la Glâne est la sui
 a) Lits EMS long séjour reconnus
 1.
 Réseau Santé Glâne, 1681 Billens:
-223 lits
+228 lits
 b) Lits EMS long séjour AOS:
 Aucun lit
 1.
 …
-c) Lits EMS court séjour reconnus
-1.
-Réseau Santé Glâne, 1681 Billens:
-5 lits
-d) Places en foyer de jour:
-Aucune place
 
 4
 
 834.2.41
 
 Liste des établissements médico-sociaux – O
+
+c)
+d)
+
+Lits EMS court séjour reconnus
+1.
+Réseau Santé Glâne, 1681 Billens:
+Places en foyer de jour:
+
+5 lits
+Aucune place
 
 Art. 6
 Etablissements du district de la Broye
@@ -308,18 +325,17 @@ EMS Les Grèves du Lac, 1544 Gletterens:
 37 lits
 2.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
-173 lits
+182 lits
 b) Lits EMS long séjour AOS
 1.
 EMS Les Grèves du Lac, 1544 Gletterens:
 3 lits
 2.
-Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
-4 lits
+…
 c) Lits EMS court séjour reconnus
 1.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
-11 lits
+6 lits
 d) Places en foyer de jour
 1.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac:
@@ -373,7 +389,7 @@ b) Lits EMS long séjour AOS
 1.
 Institution de santé pour religieux de Fribourg,
 1700 Fribourg:
-58 lits
+56 lits
 2.
 …
 3.
@@ -383,8 +399,7 @@ c) Lits EMS court séjour reconnus
 La Famille au Jardin, 1717 St. Ursen:
 2 lits
 2.
-EMS La Providence, 1700 Fribourg:
-19 lits
+…
 3.
 Lits EMS HFR, Résidence palliative, 1752 Villars-sur-Glâne:
 6 lits
@@ -394,6 +409,9 @@ Lits EMS HFR, 1752 Villars-sur-Glâne:
 5.
 Lits EMS HIB, 1470 Estavayer-le-Lac:
 5 lits
+6.
+Réseau Santé Glâne, 1681 Billens:
+12 lits
 d) Places en foyer de jour
 1.
 La Famille au Jardin, 1717 St. Ursen:
@@ -573,6 +591,8 @@ abrogé
 modifié
 introduit
 
+7
+
 Entrée en
 vigueur
 01.01.2018
@@ -624,8 +644,6 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
-
-7
 
 Source (ROF depuis 2002)
 2018_007
@@ -714,6 +732,22 @@ Elément touché
 12.09.2023
 12.09.2023
 12.09.2023
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
+14.05.2024
 
 Art. 1 al. 1, a), 7.
 Art. 1 al. 1, a), 9.
@@ -744,6 +778,22 @@ Art. 8 al. 1, b), 3.
 Art. 8 al. 1, c), 4.
 Art. 8 al. 1, c), 5.
 Art. 8 al. 1, d), 1.
+Art. 1 al. 1, a), 2.
+Art. 3 al. 1, a), 8.
+Art. 3 al. 1, a), 10.
+Art. 3 al. 1, b), 2.
+Art. 3 al. 1, c), 3.
+Art. 3 al. 1, c), 4.
+Art. 3 al. 1, d), 2.
+Art. 5 al. 1, a), 1.
+Art. 6 al. 1, a)
+Art. 6 al. 1, a), 2.
+Art. 6 al. 1, b)
+Art. 6 al. 1, b), 2.
+Art. 6 al. 1, c), 1.
+Art. 8 al. 1, b), 1.
+Art. 8 al. 1, c), 2.
+Art. 8 al. 1, c), 6.
 
 Type de
 modification
@@ -776,6 +826,24 @@ abrogé
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+introduit
+
+8
 
 Entrée en
 vigueur
@@ -808,62 +876,78 @@ vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Source (ROF depuis 2002)
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2023_075
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
+2024_036
 
-Entrée en
-vigueur
-01.01.2018
-01.11.2020
-01.11.2020
-01.11.2020
-01.01.2019
-01.01.2023
-01.01.2023
-01.01.2019
-01.01.2023
-01.01.2019
-01.01.2023
-01.01.2023
-01.01.2023
-01.11.2020
+834.2.41
 
-Source (ROF depuis 2002)
-
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-2023_075
-
+Liste des établissements médico-sociaux – O
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 1, a), 1.
+Art. 1 al. 1, a), 2.
 Art. 1 al. 1, a), 3.
 Art. 1 al. 1, a), 5.
 Art. 1 al. 1, a), 7.
@@ -876,61 +960,6 @@ Art. 1 al. 1, b), 1.
 Art. 1 al. 1, b), 2.
 Art. 1 al. 1, b), 3.
 Art. 1 al. 1, c), 1.
-
-Type de
-modification
-acte de base
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-modifié
-modifié
-
-Adoption
-30.01.2018
-12.10.2020
-12.10.2020
-12.10.2020
-12.02.2019
-12.09.2023
-12.09.2023
-12.02.2019
-12.09.2023
-12.02.2019
-12.09.2023
-12.09.2023
-12.09.2023
-12.10.2020
-
-8
-
-2018_007
-2020_131
-2020_131
-2020_131
-2019_011
-2023_075
-2023_075
-2019_011
-2023_075
-2019_011
-2023_075
-2023_075
-2023_075
-2020_131
-
-834.2.41
-
-Liste des établissements médico-sociaux – O
-Elément touché
 Art. 2 al. 1, a), 1.
 Art. 2 al. 1, a), 1.
 Art. 2 al. 1, a), 3.
@@ -950,15 +979,234 @@ Art. 2 al. 1, c), 4.
 Art. 2 al. 1, c), 5.
 Art. 2 al. 1, c), 5.
 Art. 3 al. 1, a), 7.
+Art. 3 al. 1, a), 8.
 Art. 3 al. 1, a), 9.
 Art. 3 al. 1, a), 10.
 Art. 3 al. 1, a), 10.
+Art. 3 al. 1, a), 10.
+Art. 3 al. 1, b), 2.
 Art. 3 al. 1, b), 2.
 Art. 3 al. 1, b), 2.
 Art. 3 al. 1, c), 2.
+Art. 3 al. 1, c), 3.
+Art. 3 al. 1, c), 4.
 Art. 3 al. 1, d), 1.
+Art. 3 al. 1, d), 2.
 Art. 4 al. 1, a), 1.
 Art. 4 al. 1, a), 1.
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+
+Adoption
+30.01.2018
+12.10.2020
+14.05.2024
+12.10.2020
+12.10.2020
+12.02.2019
+12.09.2023
+12.09.2023
+12.02.2019
+12.09.2023
+12.02.2019
+12.09.2023
+12.09.2023
+12.09.2023
+12.10.2020
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+12.02.2019
+12.02.2019
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+21.03.2022
+12.09.2023
+12.10.2020
+14.05.2024
+12.10.2020
+21.03.2022
+12.09.2023
+14.05.2024
+21.03.2022
+12.09.2023
+14.05.2024
+12.10.2020
+14.05.2024
+14.05.2024
+12.09.2023
+14.05.2024
+13.03.2020
+12.10.2020
+
+9
+
+Entrée en
+vigueur
+01.01.2018
+01.11.2020
+01.01.2024
+01.11.2020
+01.11.2020
+01.01.2019
+01.01.2023
+01.01.2023
+01.01.2019
+01.01.2023
+01.01.2019
+01.01.2023
+01.01.2023
+01.01.2023
+01.11.2020
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2019
+01.01.2019
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.01.2022
+01.01.2023
+01.11.2020
+01.01.2024
+01.11.2020
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2022
+01.01.2023
+01.01.2024
+01.11.2020
+01.01.2024
+01.01.2024
+01.01.2023
+01.01.2024
+16.03.2020
+01.11.2020
+
+Source (ROF depuis 2002)
+2018_007
+2020_131
+2024_036
+2020_131
+2020_131
+2019_011
+2023_075
+2023_075
+2019_011
+2023_075
+2019_011
+2023_075
+2023_075
+2023_075
+2020_131
+2022_033
+2023_075
+2022_033
+2023_075
+2022_033
+2023_075
+2022_033
+2023_075
+2019_011
+2019_011
+2022_033
+2023_075
+2022_033
+2023_075
+2022_033
+2023_075
+2022_033
+2023_075
+2020_131
+2024_036
+2020_131
+2022_033
+2023_075
+2024_036
+2022_033
+2023_075
+2024_036
+2020_131
+2024_036
+2024_036
+2023_075
+2024_036
+2020_027
+2020_131
+
+834.2.41
+
+Liste des établissements médico-sociaux – O
+Elément touché
 Art. 4 al. 1, a), 3.
 Art. 4 al. 1, a), 3.
 Art. 4 al. 1, a), 4.
@@ -968,315 +1216,231 @@ Art. 4 al. 1, b), 1.
 Art. 4 al. 1, b), 2.
 Art. 4 al. 1, b), 3.
 Art. 5 al. 1, a), 1.
+Art. 5 al. 1, a), 1.
 Art. 5 al. 1, b)
 Art. 5 al. 1, b)
 Art. 5 al. 1, b), 1.
 Art. 5 al. 1, b), 1.
 Art. 6 al. 1, a)
+Art. 6 al. 1, a)
 Art. 6 al. 1, a), 1.
 Art. 6 al. 1, a), 1.
 Art. 6 al. 1, a), 2.
+Art. 6 al. 1, a), 2.
+Art. 6 al. 1, b)
 Art. 6 al. 1, b)
 Art. 6 al. 1, b), 1.
 Art. 6 al. 1, b), 2.
+Art. 6 al. 1, b), 2.
+Art. 6 al. 1, c), 1.
 Art. 6 al. 1, d), 1.
 Art. 6 al. 1, d), 1.
 Art. 7 al. 1, a), 1.
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-
-Adoption
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-12.02.2019
-12.02.2019
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-12.10.2020
-12.10.2020
-21.03.2022
-12.09.2023
-21.03.2022
-12.09.2023
-12.10.2020
-12.09.2023
-13.03.2020
-12.10.2020
-21.12.2021
-12.09.2023
-12.02.2019
-12.02.2019
-12.09.2023
-12.02.2019
-12.02.2019
-12.09.2023
-21.03.2022
-12.02.2019
-21.03.2022
-12.02.2019
-21.03.2022
-21.12.2021
-12.10.2020
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.03.2022
-12.09.2023
-12.09.2023
-
-9
-
-Entrée en
-vigueur
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.01.2019
-01.01.2019
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.11.2020
-01.11.2020
-01.01.2022
-01.01.2023
-01.01.2022
-01.01.2023
-01.11.2020
-01.01.2023
-16.03.2020
-01.11.2020
-01.11.2021
-01.01.2023
-01.01.2019
-01.01.2019
-01.01.2023
-01.01.2019
-01.01.2019
-01.01.2023
-01.01.2022
-01.01.2019
-01.01.2022
-01.01.2019
-01.01.2022
-01.11.2021
-01.11.2020
-01.11.2021
-01.11.2021
-01.11.2021
-01.11.2021
-01.11.2021
-01.01.2022
-01.01.2023
-01.01.2023
-
-Source (ROF depuis 2002)
-2022_033
-2023_075
-2022_033
-2023_075
-2022_033
-2023_075
-2022_033
-2023_075
-2019_011
-2019_011
-2022_033
-2023_075
-2022_033
-2023_075
-2022_033
-2023_075
-2022_033
-2023_075
-2020_131
-2020_131
-2022_033
-2023_075
-2022_033
-2023_075
-2020_131
-2023_075
-2020_027
-2020_131
-2021_188
-2023_075
-2019_011
-2019_011
-2023_075
-2019_011
-2019_011
-2023_075
-2022_033
-2019_011
-2022_033
-2019_011
-2022_033
-2021_188
-2020_131
-2021_188
-2021_188
-2021_188
-2021_188
-2021_188
-2022_033
-2023_075
-2023_075
-
-834.2.41
-
-Liste des établissements médico-sociaux – O
-Elément touché
 Art. 7 al. 1, c), 2.
 Art. 8 al. 1, a), 2.
 Art. 8 al. 1, a), 2.
 Art. 8 al. 1, a), 3.
 Art. 8 al. 1, b), 1.
+Art. 8 al. 1, b), 1.
 Art. 8 al. 1, b), 2.
 Art. 8 al. 1, b), 2.
 Art. 8 al. 1, b), 3.
 Art. 8 al. 1, b), 3.
+Art. 8 al. 1, c), 2.
 Art. 8 al. 1, c), 3.
 Art. 8 al. 1, c), 4.
 Art. 8 al. 1, c), 5.
+Art. 8 al. 1, c), 6.
 Art. 8 al. 1, d), 1.
 
 Type de
 modification
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 abrogé
 introduit
+modifié
 modifié
 introduit
 abrogé
 introduit
 abrogé
+abrogé
+introduit
 introduit
 introduit
 introduit
 modifié
 
 Adoption
+21.12.2021
+12.09.2023
+12.02.2019
+12.02.2019
+12.09.2023
+12.02.2019
+12.02.2019
+12.09.2023
+21.03.2022
+14.05.2024
+12.02.2019
+21.03.2022
+12.02.2019
+21.03.2022
+21.12.2021
+14.05.2024
+12.10.2020
+21.12.2021
+21.12.2021
+14.05.2024
+21.12.2021
+14.05.2024
+21.12.2021
+21.12.2021
+14.05.2024
+14.05.2024
+21.03.2022
+12.09.2023
+12.09.2023
 12.09.2023
 12.10.2020
 21.12.2021
 21.12.2021
 12.09.2023
+14.05.2024
 21.12.2021
 12.09.2023
 21.03.2022
 12.09.2023
+14.05.2024
 21.12.2021
 12.09.2023
 12.09.2023
+14.05.2024
 12.09.2023
 
 10
 
 Entrée en
 vigueur
+01.11.2021
+01.01.2023
+01.01.2019
+01.01.2019
+01.01.2023
+01.01.2019
+01.01.2019
+01.01.2023
+01.01.2022
+01.01.2024
+01.01.2019
+01.01.2022
+01.01.2019
+01.01.2022
+01.11.2021
+01.01.2024
+01.11.2020
+01.11.2021
+01.11.2021
+01.01.2024
+01.11.2021
+01.01.2024
+01.11.2021
+01.11.2021
+01.01.2024
+01.01.2024
+01.01.2022
+01.01.2023
+01.01.2023
 01.01.2023
 01.11.2020
 01.11.2021
 01.11.2021
 01.01.2023
+01.01.2024
 01.11.2021
 01.01.2023
 01.01.2022
 01.01.2023
+01.01.2024
 01.11.2021
 01.01.2023
 01.01.2023
+01.01.2024
 01.01.2023
 
 Source (ROF depuis 2002)
+2021_188
+2023_075
+2019_011
+2019_011
+2023_075
+2019_011
+2019_011
+2023_075
+2022_033
+2024_036
+2019_011
+2022_033
+2019_011
+2022_033
+2021_188
+2024_036
+2020_131
+2021_188
+2021_188
+2024_036
+2021_188
+2024_036
+2021_188
+2021_188
+2024_036
+2024_036
+2022_033
+2023_075
+2023_075
 2023_075
 2020_131
 2021_188
 2021_188
 2023_075
+2024_036
 2021_188
 2023_075
 2022_033
 2023_075
+2024_036
 2021_188
 2023_075
 2023_075
+2024_036
 2023_075
