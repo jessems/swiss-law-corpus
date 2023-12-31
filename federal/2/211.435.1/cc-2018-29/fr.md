@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/29"
 title: "Ordonnance du 8 décembre 2017 sur l'établissement d'actes authentiques électroniques et la légalisation électronique (OAAE)"
 short: "OAAE"
 lang: "fr"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2018-29-20231001-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-29-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur l’établissement d’actes authentiques électroniques et la
 
 (OAAE)
 
-du 8 décembre 2017 (État le 1<sup>er</sup> octobre 2023)
+du 8 décembre 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
-vu les art. 48, al. 5, du code civil[^1] et 55*a*, al. 4, titre final, du code civil,<br>vu les art. 929 et 929*a* du code des obligations[^2],
+vu les art. 48, al. 5, du code civil et 55*a*, al. 4, du titre final du code civil[^1], <br>vu les art. 929 et 929*a*, du code des obligations[^2], <br>vu l’art. 33, al. 3, let. b, de la loi du 5 octobre 2007 sur la géoinformation[^3],[^4]
 
 arrête:
 
@@ -30,7 +30,7 @@ arrête:
 
 <sup>1</sup>
 
-La présente ordonnance règle, dans le domaine du droit privé, les exigences techniques ainsi que la procédure relatives à:
+La présente ordonnance règle, dans le domaine du droit privé et de la mensuration officielle, les exigences techniques ainsi que la procédure relatives à:[^5]
 
 - a. l’établissement des actes authentiques électroniques, y compris les extraits, attestations et certificats électroniques officiels tirés des registres publics;
 - b. la légalisation électronique de copies et de signatures;
@@ -40,17 +40,16 @@ La présente ordonnance règle, dans le domaine du droit privé, les exigences t
 
 ###### Art. 2 Définitions
 
-<sup>1</sup>
-
 Au sens de la présente ordonnance, on entend par:
 
 - a. *officier public:* une personne à laquelle le droit fédéral ou le droit cantonal octroie officiellement la compétence d’établir des actes authentiques électroniques ou de procéder à une légalisation électronique, soit
   - 1. un notaire indépendant,
   - 2. un notaire de fonction,
-  - 3. un collaborateur d’une autorité du registre foncier, du registre du commerce ou de l’état civil;
+  - 3. un collaborateur d’une autorité du registre foncier, du registre du commerce ou de l’état civil,
+  - 4.[^6] un ingénieur géomètre inscrit au registre des géomètres, habilité par le canton en vertu de l’art. 46*a*, al. 1, de l’ordonnance du 18 novembre 1992 sur la mensuration officielle[^7];
 - b. *confirmation d’admission*: une preuve électronique que la personne qui établit un acte authentique électronique ou procède à une légalisation électronique dispose de la compétence de le faire au moment de cet établissement;
 - c. *formule de verbalisation*: formule par laquelle l’officier public verbalise ce qu’il constate lors de l’établissement d’un acte authentique électronique et d’une légalisation électronique.
-- d. *certificat*: certificat numérique d’un fournisseur de services de certification reconnu conformément à la loi fédérale du 18 mars 2016 sur la signature électronique (SCSE)[^3].
+- d. *certificat*: certificat numérique d’un fournisseur de services de certification reconnu conformément à la loi fédérale du 18 mars 2016 sur la signature électronique (SCSE)[^8].
 
 ###### Art. 3 Equivalence des formes
 
@@ -93,7 +92,7 @@ Les officiers publics sont inscrits dans le RegOP avec les données suivantes:
 - b. la date de naissance;
 - c. la nationalité;
 - d. la désignation de la profession ou de la fonction conformément au droit déterminant ainsi que la désignation du canton ou de l’autorité fédérale concerné;
-- e. le numéro d’identification des entreprises (IDE) en application de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises (LIDE)[^4] et, le cas échéant, le numéro cantonal utilisé par l’officier public;
+- e. le numéro d’identification des entreprises (IDE) en application de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises (LIDE)[^9] et, le cas échéant, le numéro cantonal utilisé par l’officier public;
 - f. l’adresse de l’étude ou de l’office conformément à l’inscription dans le registre IDE (art. 6 LIDE);
 - g. la date d’octroi de la compétence officielle;
 - h. le cas échéant, la date d’extinction de la compétence officielle;
@@ -134,7 +133,7 @@ Pour établir un acte authentique électronique ou procéder à une légalisatio
 - a. il établit le document électronique;
 - b. il ajoute au document la formule de verbalisation correspondante sur une page à part (page de verbalisation);
 - c. il enregistre le document dans un format électronique reconnu;
-- d. il signe le document au moyen d’une signature électronique qualifiée avec horodatage électronique qualifié au sens de la SCSE[^5];
+- d. il signe le document au moyen d’une signature électronique qualifiée avec horodatage électronique qualifié au sens de la SCSE[^10];
 - e. il obtient en ligne la confirmation d’admission auprès du RegOP et l’insère sur la page de verbalisation; la confirmation d’admission se réfère uniquement au document concerné signé par l’officier public.
 
 <sup>2</sup>
@@ -151,7 +150,7 @@ La confirmation d’admission contient:
   - 6. la description de la compétence octroyée à l’officier public par le droit déterminant d’établir des actes authentiques électroniques et de procéder à une légalisation électronique;
 - b. un cachet électronique réglementé avec horodatage électronique qualifié conformément à l’art. 2, let. d, SCSE.
 
-<sup>2bis</sup> En cas de dérangement technique, une autre signature électronique avancée d’un fournisseur de services de certification reconnu conformément à la SCSE peut être utilisée pour la confirmation d’admission au lieu d’un cachet électronique réglementé.[^6]
+<sup>2bis</sup> En cas de dérangement technique, une autre signature électronique avancée d’un fournisseur de services de certification reconnu conformément à la SCSE peut être utilisée pour la confirmation d’admission au lieu d’un cachet électronique réglementé.[^11]
 
 <sup>3</sup> Les cantons peuvent prévoir que soient insérés, sur la page de verbalisation, des éléments complémentaires tels qu’un cachet électronique réglementé avec horodatage électronique qualifié conformément à l’art. 2, let. d, SCSE ainsi que d’autres éléments visibles ou invisibles. Ces éléments complémentaires n’affectent pas, sur le plan du droit fédéral, la validité des actes authentiques électroniques et des légalisations électroniques.
 
@@ -202,7 +201,7 @@ Si le document produit est signé électroniquement, l’officier public examine
 - a. l’intégrité du document;
 - b. l’identité du signataire;
 - c. la validité et la qualité de la signature, y compris ses attributs éventuels;
-- d. le moment de la signature et la présence d’un horodatage électronique qualifié sur le document, conformément à l’art. 2, let. j, SCSE[^7].
+- d. le moment de la signature et la présence d’un horodatage électronique qualifié sur le document, conformément à l’art. 2, let. j, SCSE[^12].
 
 <sup>3</sup> Il constate le résultat de l’examen ainsi que d’éventuels attributs contenus dans la signature dans la formule de verbalisation.
 
@@ -215,7 +214,7 @@ L’officier public légalise électroniquement une signature autographe ou un p
 
 ###### Art. 16 Légalisation électronique d’une signature électronique
 
-L’officier public légalise de manière électronique une signature électronique en joignant au document électronique la formule de verbalisation constatant que la signature électronique;
+L’officier public légalise de manière électronique une signature électronique en joignant au document électronique la formule de verbalisation constatant que la signature électronique:
 
 - a. a été apposée en sa présence par le signataire, ou
 - b. a été reconnue par le signataire comme étant une signature électronique qu’il a lui-même insérée.
@@ -236,7 +235,7 @@ L’officier public légalise de manière électronique une signature électroni
 
 ###### Art. 18
 
-L’OFJ met à disposition un programme ou des parties de programme qui comprennent les fonctions de programme en lien avec la vérification ainsi que l’obtention et l’insertion des confirmations d’admission.[^8]
+L’OFJ met à disposition un programme ou des parties de programme qui comprennent les fonctions de programme en lien avec la vérification ainsi que l’obtention et l’insertion des confirmations d’admission.[^13]
 
 # Section 6 Système de validation
 
@@ -283,7 +282,7 @@ Le DFJP règle les détails, en particulier:
 
 ###### Art. 22 Application de l’ordonnance générale sur les émoluments
 
-Dans la mesure où la présente ordonnance ne prévoit pas de règle particulière, les dispositions prévues par l’ordonnance générale du 8 septembre 2004 sur les émoluments[^9] sont applicables.
+Dans la mesure où la présente ordonnance ne prévoit pas de règle particulière, les dispositions prévues par l’ordonnance générale du 8 septembre 2004 sur les émoluments[^14] sont applicables.
 
 ###### Art. 23 Facturation et effets de la demeure
 
@@ -310,13 +309,13 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 Le DFJP règle le moyen par lequel les offices du registre du commerce et les offices du registre foncier examinent la validité des actes authentiques électroniques et des légalisations électroniques établis entre le 1<sup>er</sup> août 2013 et le 31 décembre 2013.
 
-###### Art. 27 Disposition transitoire relative à l’art. 166, al. 6, de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^10]
+###### Art. 27 Disposition transitoire relative à l’art. 166, al. 6, de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^15]
 
 <sup>1</sup>
 
-En dérogation aux art. 10 et 13, les règles suivantes peuvent être appliquées à l’établissement d’une copie électronique légalisée d’un document sur papier à des fins de conservation jusqu'au 31 décembre 2022:
+En dérogation aux art. 10 et 13, les règles suivantes peuvent être appliquées à l’établissement d’une copie électronique légalisée d’un document sur papier à des fins de conservation jusqu’au 31 décembre 2022:
 
-- a. les copies électroniques issues de la numérisation des documents sur papier doivent être munies d’une signature électronique qualifiée au sens de l’art. 2, let. e et j, SCSE[^11].
+- a. les copies électroniques issues de la numérisation des documents sur papier doivent être munies d’une signature électronique qualifiée au sens de l’art. 2, let. e et j, SCSE[^16].
 - b.
   les certificats qualifiés utilisés par les offices du registre du commerce pour les légalisations doivent contenir les éléments suivants:
   - 1. les noms et les prénoms ainsi que la désignation de la fonction officielle du titulaire du certificat,
@@ -340,24 +339,29 @@ Annexe
 
 I
 
-L’ordonnance du 23 septembre 2011 sur l’acte authentique électronique[^12] est abrogée.
+L’ordonnance du 23 septembre 2011 sur l’acte authentique électronique[^17] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^13]
+…[^18]
 
 [^1]: RS 210
 [^2]: RS 220
-[^3]: RS 943.03
-[^4]: RS 431.03
-[^5]: RS 943.03
-[^6]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 479).
-[^7]: RS 943.03
-[^8]: Le programme ou les parties de programme peuvent être obtenus auprès de l’OFJ sous www.openegov.admin.ch > Produits Open eGov > Signature.
-[^9]: RS 172.041.1
-[^10]: RS 221.411
-[^11]: RS 943.03
-[^12]: [RO 2011 4779; 2012 5433; 2016 4667 II 11]
-[^13]: Les mod. peuvent être consultées au RO 2018 89.
+[^3]: RS 510.62
+[^4]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^5]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^6]: Introduit par l’annexe ch. 3 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^7]: RS 211.432.2
+[^8]: RS 943.03
+[^9]: RS 431.03
+[^10]: RS 943.03
+[^11]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 479).
+[^12]: RS 943.03
+[^13]: Le programme ou les parties de programme peuvent être obtenus auprès de l’OFJ sous www.openegov.admin.ch > Produits Open eGov > Signature.
+[^14]: RS 172.041.1
+[^15]: RS 221.411
+[^16]: RS 943.03
+[^17]: [RO 2011 4779; 2012 5433; 2016 4667 II 11]
+[^18]: Les mod. peuvent être consultées au RO 2018 89.
