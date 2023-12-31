@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
 title: "Ordinanza del 19 ottobre 2022 sul casellario giudiziale informatizzato VOSTRA (Ordinanza sul casellario giudiziale, OCaGi)"
 short: "OCaGi"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2022-698-20230123-it-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2022-698-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul casellario giudiziale informatizzato VOSTRA
 
 (Ordinanza sul casellario giudiziale, OCaGi)
 
-del 19 ottobre 2022 (Stato 23 gennaio 2023)
+del 19 ottobre 2022 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -162,7 +162,7 @@ Il collegamento di un’applicazione specializzata esterna a un’interfaccia st
 Per garantire la sicurezza dei dati si applicano in particolare:
 
 - a. l’ordinanza del 31 agosto 2022[^5] sulla protezione dei dati (OPDa);
-- b. l’ordinanza del 27 maggio 2020[^6] sui ciber-rischi.
+- b.[^6] l’ordinanza dell’8 novembre 2023[^7] sulla sicurezza delle informazioni.
 
 <sup>2</sup> Le autorità collegate prendono, nel proprio settore, provvedimenti adeguati di ordine organizzativo e tecnico a garanzia della sicurezza dei dati. Segnatamente, le autorità cantonali collegate provvedono affinché nel loro settore di competenza siano attuati requisiti minimi per la sicurezza delle informazioni (protezione di base delle TIC) equivalenti a quelli dell’Amministrazione federale.
 
@@ -176,13 +176,13 @@ Per garantire la sicurezza dei dati si applicano in particolare:
 
 ###### Art. 13 Verbalizzazione
 
-<sup>1</sup> Ogni trattamento di dati in VOSTRA viene verbalizzato secondo l’articolo 4 OPDa[^7].
+<sup>1</sup> Ogni trattamento di dati in VOSTRA viene verbalizzato secondo l’articolo 4 OPDa[^8].
 
-<sup>2</sup> La verbalizzazione secondo l’articolo 25 LCaGi si aggiunge a quella secondo l’articolo 4 OPDa[^8].
+<sup>2</sup> La verbalizzazione secondo l’articolo 25 LCaGi si aggiunge a quella secondo l’articolo 4 OPDa[^9].
 
 ###### Art. 14 Comunicazione di dati anonimizzati (art. 15 LCaGi)
 
-<sup>1</sup> Il trattamento di dati personali anonimizzati di VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 39 della legge federale del 25 settembre 2020[^9] sulla protezione dei dati.
+<sup>1</sup> Il trattamento di dati personali anonimizzati di VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 39 della legge federale del 25 settembre 2020[^10] sulla protezione dei dati.
 
 <sup>2</sup> Il Servizio del casellario giudiziale decide sulle richieste corrispondenti.
 
@@ -198,7 +198,7 @@ L’allegato 1 disciplina i dati e i relativi campi di dati riguardanti i dati i
 
 ###### Art. 16 Condizioni per l’iscrizione di reati sanzionati da una condanna con rinuncia alla pena (art. 18 cpv. 1 lett. c n. 1 e n. 3 terzo trattino, nonché cpv. 2 LCaGi)
 
-<sup>1</sup> Se un crimine o un delitto viene sanzionato da una condanna con rinuncia alla pena poiché la colpa e le conseguenze del fatto sono di lieve entità, non vengono iscritti in VOSTRA né il reato né le conseguenze giuridiche, indipendentemente dal fatto che si prescinda dalla pena in applicazione dell’articolo 52 CP[^10] o di un’analoga norma di una legge speciale.
+<sup>1</sup> Se un crimine o un delitto viene sanzionato da una condanna con rinuncia alla pena poiché la colpa e le conseguenze del fatto sono di lieve entità, non vengono iscritti in VOSTRA né il reato né le conseguenze giuridiche, indipendentemente dal fatto che si prescinda dalla pena in applicazione dell’articolo 52 CP[^11] o di un’analoga norma di una legge speciale.
 
 <sup>2</sup> Se una contravvenzione viene sanzionata da una condanna con rinuncia alla pena poiché la colpa e le conseguenze del fatto sono di lieve entità, non vengono iscritti in VOSTRA né il reato né le conseguenze giuridiche, anche se la contravvenzione è oggetto di una sentenza originaria concernente altri reati che devono essere iscritti.
 
@@ -233,13 +233,13 @@ Se nessuna delle condizioni di cui al capoverso 1 è soddisfatta, al posto del r
 
 <sup>3</sup> La categoria di riferimento funge da aiuto per l’interpretazione dei moduli di comunicazione, per lo più redatti in lingua straniera, e contiene una tipologia approssimativa delle fattispecie estere sanzionate nella sentenza.
 
-<sup>4</sup> La categoria di riferimento è definita dal Servizio del casellario giudiziale sulla base dei titoli del CP[^11] e del CPM[^12] nonché degli ambiti del diritto.
+<sup>4</sup> La categoria di riferimento è definita dal Servizio del casellario giudiziale sulla base dei titoli del CP[^12] e del CPM[^13] nonché degli ambiti del diritto.
 
 <sup>5</sup> Per le sentenze originarie straniere iscritte in VOSTRA prima dell’entrata in vigore della LCaGi non è indicata alcuna categoria di riferimento.
 
 ###### Art. 20 Iscrizione delle sanzioni (art. 20 cpv. 1 lett. f LCaGi)
 
-<sup>1</sup> Se una sentenza originaria soddisfa le condizioni per l’iscrizione, sono soggette all’obbligo d’iscrizione tutte le sanzioni menzionate dal CP[^13], dal CPM[^14] e dal DPMin[^15] nonché le pene accessorie previste da altre leggi federali, fatto salvo il capoverso 2.
+<sup>1</sup> Se una sentenza originaria soddisfa le condizioni per l’iscrizione, sono soggette all’obbligo d’iscrizione tutte le sanzioni menzionate dal CP[^14], dal CPM[^15] e dal DPMin[^16] nonché le pene accessorie previste da altre leggi federali, fatto salvo il capoverso 2.
 
 <sup>2</sup>
 
@@ -267,7 +267,7 @@ L’allegato 2 disciplina i dati e i relativi campi di dati delle sentenze origi
 
 Devono essere iscritte in VOSTRA le seguenti decisioni successive:
 
-- a. la liberazione condizionale dall’esecuzione di una pena detentiva o privativa della libertà, compresi i casi di commutazione (art. 86 CP[^16], art. 28 cpv. 1 DPMin[^17]);
+- a. la liberazione condizionale dall’esecuzione di una pena detentiva o privativa della libertà, compresi i casi di commutazione (art. 86 CP[^17], art. 28 cpv. 1 DPMin[^18]);
 - b.
   le seguenti decisioni relative al periodo di prova di una liberazione condizionale dalla pena secondo la lettera a:
   - 1. la revoca della liberazione condizionale (art. 89 cpv. 1 CP, art. 89 cpv. 2 quarto periodo CP in combinato disposto con l’art. 95 cpv. 5 CP, art. 89 cpv. 3 CP in combinato disposto con l’art. 95 cpv. 5 CP, art. 95 cpv. 5 CP, art. 31 cpv. 1 DPMin),
@@ -301,7 +301,7 @@ Devono essere iscritte in VOSTRA le seguenti decisioni successive:
   - 13. la revoca della misura con ordine d’esecuzione della pena detentiva (art. 62*a* cpv. 1 lett. c CP);
 - e.
   la liberazione definitiva da:
-  - 1. la pena detentiva interamente eseguita (art. 88 CP), se la relativa sentenza originaria o una decisione successiva riferita ad essa dispongono un’interdizione di esercitare un’attività o un divieto di avere contatti e di accedere ad aree determinate ai sensi del CP o del CPM [^18]e se nell’esecuzione di tale sentenza originaria è stata revocata la sospensione parziale o totale dell’esecuzione della pena detentiva,
+  - 1. la pena detentiva interamente eseguita (art. 88 CP), se la relativa sentenza originaria o una decisione successiva riferita ad essa dispongono un’interdizione di esercitare un’attività o un divieto di avere contatti e di accedere ad aree determinate ai sensi del CP o del CPM [^19]e se nell’esecuzione di tale sentenza originaria è stata revocata la sospensione parziale o totale dell’esecuzione della pena detentiva,
   - 2. la misura terapeutica stazionaria (art. 62*b* cpv. 1 CP, art. 62*b* cpv. 2 CP, art. 47 cpv. 1 CPM),
   - 3. l’internamento (art. 64*a* cpv. 5 CP);
 - f.
@@ -349,12 +349,12 @@ Devono essere iscritte in VOSTRA le seguenti decisioni successive:
   - 12. la revoca di una norma di condotta (art. 67*c* cpv. 8 CP in combinato disposto con l’art. 95 cpv. 4 lett. c CP, art. 50*c* cpv. 8 CPM in combinato disposto con l’art. 95 cpv. 4 lett. c CP),
   - 13. la modifica di una norma di condotta (art. 67*c* cpv. 8 CP in combinato disposto con l’art. 95 cpv. 4 lett. c CP, art. 50*c* cpv. 8 CPM in combinato disposto con l’art. 95 cpv. 4 lett. c CP);
 - m. la grazia (art. 383 CP, art. 232*a* CPM) e l’amnistia (art. 384 CP, art. 232*e* CPM);
-- n. la dichiarazione di esecutività in Svizzera della sentenza originaria (art. 106 della legge federale del 20 marzo 1981[^19] sull’assistenza internazionale in materia penale);
+- n. la dichiarazione di esecutività in Svizzera della sentenza originaria (art. 106 della legge federale del 20 marzo 1981[^20] sull’assistenza internazionale in materia penale);
 - o.
   le seguenti decisioni relative all’espulsione:
   - 1. la sospensione dell’esecuzione dell’espulsione (art. 66*d* CP),
   - 2. la revoca della sospensione dell’esecuzione dell’espulsione (art. 66*d* CP);
-- p. la pronuncia a posteriori di una pena secondo l’articolo 100<sup>ter</sup> numero 4 CP nella versione del 18 marzo 1971[^20].
+- p. la pronuncia a posteriori di una pena secondo l’articolo 100<sup>ter</sup> numero 4 CP nella versione del 18 marzo 1971[^21].
 
 <sup>2</sup> L’allegato 3 disciplina i dati e i relativi campi di dati riguardanti le decisioni successive soggette all’obbligo d’iscrizione e visibili in un profilo di consultazione.
 
@@ -400,7 +400,7 @@ I dati di sistema e i relativi campi di dati che risultano visibili in un profil
 | c. un avviso settimanale ai sensi dell’articolo 23 capoverso 1 lettera c LCaGi alle autorità cui compete l’esecuzione delle misure, se, nel caso di misure stazionarie o di trattamenti ambulatoriali, dopo cinque anni da quando la misura è stata ordinata non è stata registrata la fine della stessa in VOSTRA; l’avviso è ripetuto ogni cinque anni se necessario: | per controllare se la misura è ancora effettivamente in corso di esecuzione e iscrivere a posteriori decisioni successive mancanti relative alla fine della misura le quali sono necessarie per calcolare i termini entro i quali le sentenze originarie figurano sull’estratto secondo l’articolo 30 capoverso 3 lettera b oppure l’articolo 38 capoverso 4 lettera b LCaGi; |
 | d. un avviso annuale al Servizio del casellario giudiziale, se una persona iscritta in VOSTRA ha compiuto 80, 85, 90 o 95 anni d’età nell’anno a cui fa riferimento l’avviso: | per verificare conformemente all’articolo 29 capoverso 3 LCaGi se questa persona è ancora in vita ed eliminare l’incarto secondo l’articolo 29 capoverso 1 LCaGi; |
 | e. un avviso immediato ai sensi dell’articolo 23 capoverso 1 lettera d LCaGi al Servizio del casellario giudiziale, se l’Ufficio centrale di compensazione (UCC) nega l’assegnazione automatica di un numero AVS a un’identità principale iscritta in VOSTRA o la modifica di singoli attributi principali: | per correggere i dati identificativi della persona o per riassegnare i dati penali a un’altra persona; |
-| f. un avviso settimanale ai sensi dell’articolo 23 capoverso 1 lettera e LCaGi a tutte le autorità di esecuzione delle sentenze originarie o delle decisioni successive iscritte che riguardano una sanzione privativa della libertà, se la persona interessata è colpita da un’interdizione di esercitare un’attività o un divieto di avere contatti e di accedere ad aree determinate ai sensi del CP[^21] o del CPM[^22] pronunciati in Svizzera e iscritti di recente in VOSTRA, a meno che l’interdizione di esercitare un’attività sia stata pronunciata a vita e non sia limitata nel tempo secondo l’articolo 67 capoverso 3 o 4 CP o l’articolo 50 capoverso 3 o 4 CPM, oppure se tale interdizione è già presente, non appena è stata iscritta in VOSTRA la pronuncia o la fine dell’esecuzione di una sanzione privativa della libertà: | con la richiesta che per tutte le sanzioni privative della libertà in questo incarto siano iscritti in VOSTRA i periodi di esecuzione ai sensi secondo l’articolo 20 capoverso 2 LCaGi, in modo che VOSTRA possa calcolare la sospensione dell’interdizione di esercitare un’attività o del divieto di avere contatti e di accedere ad aree determinate secondo l’articolo 67*c* capoverso 2 CP o l’articolo 50*c* capoverso 2 CPM; |
+| f. un avviso settimanale ai sensi dell’articolo 23 capoverso 1 lettera e LCaGi a tutte le autorità di esecuzione delle sentenze originarie o delle decisioni successive iscritte che riguardano una sanzione privativa della libertà, se la persona interessata è colpita da un’interdizione di esercitare un’attività o un divieto di avere contatti e di accedere ad aree determinate ai sensi del CP[^22] o del CPM[^23] pronunciati in Svizzera e iscritti di recente in VOSTRA, a meno che l’interdizione di esercitare un’attività sia stata pronunciata a vita e non sia limitata nel tempo secondo l’articolo 67 capoverso 3 o 4 CP o l’articolo 50 capoverso 3 o 4 CPM, oppure se tale interdizione è già presente, non appena è stata iscritta in VOSTRA la pronuncia o la fine dell’esecuzione di una sanzione privativa della libertà: | con la richiesta che per tutte le sanzioni privative della libertà in questo incarto siano iscritti in VOSTRA i periodi di esecuzione ai sensi secondo l’articolo 20 capoverso 2 LCaGi, in modo che VOSTRA possa calcolare la sospensione dell’interdizione di esercitare un’attività o del divieto di avere contatti e di accedere ad aree determinate secondo l’articolo 67*c* capoverso 2 CP o l’articolo 50*c* capoverso 2 CPM; |
 | g. un avviso settimanale<br>al Servizio del casellario giudiziale, <br>se viene eliminato un incarto in cui è inclusa l’indicazione secondo l’allegato 2 numero 3.4.5.5: | con la richiesta di distruggere i documenti conservati presso il Servizio del casellario giudiziale relativi all’approvazione della domanda di computo del termine per l’eliminazione della sentenza originaria secondo l’articolo 30 capoverso 2 lettera n seconda frase LCaGi; |
 | h. un avviso almeno annuale di tutte le sentenze originarie con espulsione alle autorità competenti per l’esecuzione dell’espulsione, se per tali sentenze originarie dopo cinque anni dalla pronuncia dell’espulsione non è ancora stata iscritta una data di partenza in VOSTRA: | per registrare in VOSTRA i dati di esecuzione relativi all’inizio della durata dell’espulsione (all. 2 n. 3.4.5.2 e 3.4.5.3); |
 | i. un avviso settimanale al Servizio del casellario giudiziale, se è stata iscritta in VOSTRA una nuova confisca: | per controllare i requisiti di iscrizione secondo l’articolo 20 capoverso 2 lettera b della presente ordinanza e trasmettere copie elettroniche delle sentenze secondo l’articolo 61 LCaGi e l’articolo 57 della presente ordinanza; |
@@ -477,7 +477,7 @@ Le seguenti sentenze originarie e decisioni successive e i seguenti dati d’ese
 | d. la traduzione nelle altre lingue utilizzate in VOSTRA del contenuto di un’interdizione di esercitare un’attività e di un divieto di avere contatti e di accedere ad aree determinate che è stato inizialmente registrato soltanto nella lingua originale: | entro dieci giorni lavorativi dal ricevimento della sentenza originaria da parte del competente servizio di traduzione della Confederazione; |
 | e. le copie elettroniche secondo l’articolo 22 LCaGi: | contemporaneamente ai dati strutturati ai quali si riferiscono; |
 | f. le copie elettroniche delle decisioni motivate soltanto dopo il passaggio in giudicato ai sensi dell’articolo 23 capoverso 2: | entro dieci giorni lavorativi dalla loro creazione; |
-| g. i periodi di sospensione secondo l’articolo 20 capoverso 2 LCaGi: | entro dieci giorni lavorativi dopo l’inizio della sanzione privativa della libertà o dopo la fine della stessa oppure dal ricevimento del corrispondente avviso di sistema, se l’autorità competente viene a conoscenza soltanto successivamente della pronuncia di un’interdizione di esercitare un’attività o di un divieto di avere contatti e di accedere ad aree determinate ai sensi del CP[^23] o del CPM[^24]; |
+| g. i periodi di sospensione secondo l’articolo 20 capoverso 2 LCaGi: | entro dieci giorni lavorativi dopo l’inizio della sanzione privativa della libertà o dopo la fine della stessa oppure dal ricevimento del corrispondente avviso di sistema, se l’autorità competente viene a conoscenza soltanto successivamente della pronuncia di un’interdizione di esercitare un’attività o di un divieto di avere contatti e di accedere ad aree determinate ai sensi del CP[^24] o del CPM[^25]; |
 | h. i dati di esecuzione secondo l’articolo 20 capoverso 3 lettera a LCaGi necessari per il calcolo della durata di un’espulsione svizzera: | entro dieci giorni lavorativi dopo che l’autorità competente ha preso conoscenza del motivo della partenza; |
 | i. l’approvazione della richiesta per il computo del termine per l’eliminazione della sentenza originaria secondo l’articolo 30 capoverso 2 lettera n seconda frase LCaGi: | immediatamente. |
 
@@ -658,7 +658,7 @@ Gli allegati 1‒4 disciplinano quali dati di sistema generati automaticamente d
 
 ###### Art. 48 Estratti per privati ed estratti specifici per privati con firma elettronica
 
-Il richiedente può chiedere che, invece di un estratto per privati o un estratto specifico per privati stampato, gli sia inviato un estratto corredato di una firma elettronica regolamentata o di un sigillo elettronico regolamentato secondo la legge del 18 marzo 2016[^25] sulla firma elettronica.
+Il richiedente può chiedere che, invece di un estratto per privati o un estratto specifico per privati stampato, gli sia inviato un estratto corredato di una firma elettronica regolamentata o di un sigillo elettronico regolamentato secondo la legge del 18 marzo 2016[^26] sulla firma elettronica.
 
 ###### Art. 49 Convalida degli estratti per privati e degli estratti specifici per privati che non contengono sentenze originarie
 
@@ -672,7 +672,7 @@ Il richiedente può chiedere che, invece di un estratto per privati o un estratt
 
 <sup>1</sup>
 
-Le autorità cantonali della migrazione e la Segreteria di Stato della migrazione (SEM) possono utilizzare i dati di VOSTRA visibili ai fini dell’esecuzione della legge federale del 16 dicembre 2005[^26] sugli stranieri e la loro integrazione (LStrI) in applicazione dell’articolo 46 lettera f numero 2 e lettera h LCaGi per i seguenti scopi:
+Le autorità cantonali della migrazione e la Segreteria di Stato della migrazione (SEM) possono utilizzare i dati di VOSTRA visibili ai fini dell’esecuzione della legge federale del 16 dicembre 2005[^27] sugli stranieri e la loro integrazione (LStrI) in applicazione dell’articolo 46 lettera f numero 2 e lettera h LCaGi per i seguenti scopi:
 
 - a. per verificare le condizioni di entrata in Svizzera e per il rilascio di visti;
 - b. per verificare il rilascio, la proroga e la revoca dei permessi di soggiorno di breve durata, di dimora, di domicilio e per frontalieri;
@@ -680,12 +680,12 @@ Le autorità cantonali della migrazione e la Segreteria di Stato della migrazion
 - d. per rilasciare le autorizzazioni a esercitare un’attività lucrativa o a partecipare a un programma occupazionale per richiedenti l’asilo;
 - e. per verificare la pronuncia o la sospensione di un divieto d’entrata in Svizzera;
 - f. per verificare la concessione o la revoca dell’ammissione provvisoria;
-- g. per l’esecuzione dell’allontanamento e dell’espulsione ai sensi dell’articolo 68 LStrI e dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^27] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^28], in particolare per verificare le misure coercitive;
+- g. per l’esecuzione dell’allontanamento e dell’espulsione ai sensi dell’articolo 68 LStrI e dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^28] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^29], in particolare per verificare le misure coercitive;
 - h. per verificare le richieste di rilascio di documenti di viaggio e di visti di ritorno.
 
 <sup>2</sup>
 
-La SEM può utilizzare i dati di VOSTRA visibili ai fini dell’esecuzione della legge federale del 26 giugno 1998[^29] sull’asilo in applicazione dell’articolo 46 lettera f numero 3 LCaGi per i seguenti scopi:
+La SEM può utilizzare i dati di VOSTRA visibili ai fini dell’esecuzione della legge federale del 26 giugno 1998[^30] sull’asilo in applicazione dell’articolo 46 lettera f numero 3 LCaGi per i seguenti scopi:
 
 - a. per verificare la concessione, la revoca e il termine dell’asilo o il riconoscimento, la revoca del riconoscimento o il termine della qualità di rifugiato;
 - b. per verificare la concessione, la revoca e il termine della protezione provvisoria;
@@ -751,13 +751,13 @@ Per le seguenti prestazioni, l’emolumento è maggiorato come segue:
 
 - a. per l’invio tramite posta raccomandata, di 5 franchi per invio;
 - b. per la spedizione all’estero tramite corriere, di 40 franchi per invio;
-- c. per la legalizzazione degli estratti da parte della Cancelleria federale, dell’importo per estratto determinato secondo l’articolo 18 dell’ordinanza del 10 settembre 1969[^30] sulle tasse e spese nella procedura amministrativa.
+- c. per la legalizzazione degli estratti da parte della Cancelleria federale, dell’importo per estratto determinato secondo l’articolo 18 dell’ordinanza del 10 settembre 1969[^31] sulle tasse e spese nella procedura amministrativa.
 
 <sup>4</sup> Gli emolumenti includono tutte le altre spese, segnatamente i costi per i terzi che forniscono prestazioni nelle operazioni di pagamento, di incasso e nell’ambito della trasmissione, della comunicazione e del disbrigo delle richieste.
 
 <sup>5</sup> Gli emolumenti versati non sono rimborsati.
 
-<sup>6</sup> Per il resto è applicabile l’ordinanza generale dell’8 settembre 2004[^31] sugli emolumenti.
+<sup>6</sup> Per il resto è applicabile l’ordinanza generale dell’8 settembre 2004[^32] sugli emolumenti.
 
 ## Sezione 4: Comunicazione automatica dei dati di VOSTRA alle autorità
 
@@ -776,7 +776,7 @@ Sulla base di questo elenco, VOSTRA comunica quotidianamente a PISA, in forma st
 
 ###### Art. 56 Comunicazione alle autorità competenti in materia di circolazione stradale (art. 60 LCaGi)
 
-<sup>1</sup> VOSTRA comunica quotidianamente al Servizio del casellario giudiziale le sentenze originarie svizzere in cui è stato iscritto o modificato un divieto di condurre ai sensi dell’articolo 67*e* CP[^32] o dell’articolo 50*e* CPM[^33].
+<sup>1</sup> VOSTRA comunica quotidianamente al Servizio del casellario giudiziale le sentenze originarie svizzere in cui è stato iscritto o modificato un divieto di condurre ai sensi dell’articolo 67*e* CP[^33] o dell’articolo 50*e* CPM[^34].
 
 <sup>2</sup> La comunicazione figura in VOSTRA insieme agli avvisi di sistema di cui all’articolo 25.
 
@@ -831,7 +831,7 @@ VOSTRA comunica quotidianamente alla SEM, tramite un’interfaccia elettronica c
 
 ###### Art. 60 Comunicazione alle autorità cantonali competenti in materia di armi (art. 63 LCaGi)
 
-<sup>1</sup> Il sistema d’informazione armonizzato sull’acquisto e il possesso di armi da fuoco secondo l’articolo 32*a* capoverso 3 della legge del 20 giugno 1997[^34] sulle armi (LArm) comunica quotidianamente a VOSTRA, tramite un’interfaccia elettronica, un elenco aggiornato dei numeri AVS delle persone iscritte nel sistema d’informazione con tale numero, indicando i Cantoni le cui autorità competenti in materia di armi elaborano i dati delle persone elencate.
+<sup>1</sup> Il sistema d’informazione armonizzato sull’acquisto e il possesso di armi da fuoco secondo l’articolo 32*a* capoverso 3 della legge del 20 giugno 1997[^35] sulle armi (LArm) comunica quotidianamente a VOSTRA, tramite un’interfaccia elettronica, un elenco aggiornato dei numeri AVS delle persone iscritte nel sistema d’informazione con tale numero, indicando i Cantoni le cui autorità competenti in materia di armi elaborano i dati delle persone elencate.
 
 <sup>2</sup>
 
@@ -1136,10 +1136,10 @@ Allegato 2
 | 3.3.4.2 Disposizioni aggiuntive durante il periodo di prova<br>con indicazione se assistenza riabilitativa, accompagnatore, norma di condotta o trattamento ambulatoriale | — | A1–A4 | Tutti |
 | 3.3.5 Inoltre, soltanto in caso di pena con condizionale parziale:<br>durata della parte della pena con la condizionale (analogamente alla durata complessiva secondo i n. 3.3.1 e 3.3.2); | — | A1–A4 | Tutti |
 | 3.3.6 Inoltre, soltanto per le multe:<br>pena detentiva sostitutiva ordinata nella SO con durata complessiva secondo n. 3.3.1 | — | A1–A4 | Tutti |
-| 3.3.7 Inoltre, soltanto in caso di ammonizione qualificata ai sensi dell’art. 22 cpv. 1 DPMin[^35]:<br>informazioni sul periodo di prova secondo il n. 3.3.4.1 e<br>indicazione se accompagnatore o norma di condotta | — | A1–A4 | Tutti |
-| 3.3.8 Inoltre, per l’interdizione dell’esercizio di una professione secondo l’art. 54 cpv. 1 CP nella versione del 5 ott. 1950[^36]:<br>indicazioni secondo n. 3.4.4 | — | A1–A4 | Tutti |
+| 3.3.7 Inoltre, soltanto in caso di ammonizione qualificata ai sensi dell’art. 22 cpv. 1 DPMin[^36]:<br>informazioni sul periodo di prova secondo il n. 3.3.4.1 e<br>indicazione se accompagnatore o norma di condotta | — | A1–A4 | Tutti |
+| 3.3.8 Inoltre, per l’interdizione dell’esercizio di una professione secondo l’art. 54 cpv. 1 CP nella versione del 5 ott. 1950[^37]:<br>indicazioni secondo n. 3.4.4 | — | A1–A4 | Tutti |
 | 3.4 Indicazioni complementari in caso di misure<br>(oltre alle informazioni secondo n. 3.1) |  |  |  |
-| 3.4.1 Per tutte le misure terapeutiche per adulti, per l’internamento secondo l’art. 43 n. 1 cpv. 2 CP nella versione del 18 marzo 1971[^37] nonché per le misure ai sensi degli art. 12‒15 DPMin:<br>indicazione se «sospensione dell’esecuzione della pena in favore della misura» | — | A1–A4 | Tutti |
+| 3.4.1 Per tutte le misure terapeutiche per adulti, per l’internamento secondo l’art. 43 n. 1 cpv. 2 CP nella versione del 18 marzo 1971[^38] nonché per le misure ai sensi degli art. 12‒15 DPMin:<br>indicazione se «sospensione dell’esecuzione della pena in favore della misura» | — | A1–A4 | Tutti |
 | 3.4.2 Per il trattamento ambulatoriale:<br>indicazione se assistenza riabilitativa, accompagnatore, norma di condotta | — | A1–A4 | Tutti |
 | 3.4.3 Per il divieto di condurre:<br>durata del divieto in anni, mesi, giorni | — | A1–A4 | Tutti |
 | 3.4.4 Per l’interdizione di esercitare un’attività o il divieto di avere contatti e di accedere ad aree determinate: |  |  |  |
@@ -1149,7 +1149,7 @@ Allegato 2
 | 3.4.4.2 Informazioni sulla durata dell’interdizione di esercitare un’attività e del divieto di avere contatti e di accedere ad aree determinate: |  |  |  |
 | 3.4.4.2.1 Durata di riferimento come da dispositivo della sentenza con numero di anni, mesi, settimane, giorni, ore o a vita o durata indefinita | — | A1–A4 | Tutti |
 | 3.4.4.2.2 Informazioni sull’effetto dell’interdizione/del divieto<br>con la data di inizio validità (data del passaggio in giudicato)<br>con la data di fine validità, come da dispositivo della sentenza | — | A1–A4 | Tutti |
-| 3.4.4.2.3 Eventuali indicazioni sui periodi di sospensione dell’interdizione/del divieto secondo l’art. 67*c* cpv. 2 CP risp. art. 50*c* cpv. 2 CPM[^38] con data di inizio, data di fine dell’esecuzione, autorità che iscrive i dati | — | A1<br>(i periodi di sospensione rilevanti sono visibili anche nella sezione Informazioni complementari dell’identità principale secondo l’allegato 1 n. 1.4.7.3.2) | No |
+| 3.4.4.2.3 Eventuali indicazioni sui periodi di sospensione dell’interdizione/del divieto secondo l’art. 67*c* cpv. 2 CP risp. art. 50*c* cpv. 2 CPM[^39] con data di inizio, data di fine dell’esecuzione, autorità che iscrive i dati | — | A1<br>(i periodi di sospensione rilevanti sono visibili anche nella sezione Informazioni complementari dell’identità principale secondo l’allegato 1 n. 1.4.7.3.2) | No |
 | 3.4.4.2.4 Eventuale nuovo inizio dell’interdizione/del divieto rilevante per il computo dei termini secondo l’art. 67*c* cpv. 3 CP risp. art. 50*c* cpv. 3 CPM con data | X | —<br>(visibile tramite la sezione Informazioni complementari dell’identità principale secondo l’allegato 1 n. 1.4.7.3.1) | No |
 | 3.4.4.2.5 Data prevista per la fine dell’interdizione/del divieto<br>con la data alla quale, tenendo conto di tutte le indicazioni esistenti, l’interdizione/il divieto non vale più <br>o indicazione che la data di fine non può essere calcolata | X | —<br>(visibile tramite la sezione Informazioni complementari dell’identità principale secondo l’allegato 1 n. 1.4.7.3.3) | Tutti |
 | 3.4.4.3 Disposizioni aggiuntive (durante l’interdizione/il divieto)<br>con indicazione se assistenza riabilitativa, accompagnatore, norma di condotta | — | A1–A4 | Tutti |
@@ -1233,7 +1233,7 @@ Allegato 3
 | 2.1 Se nella DS è indicata la pena residua:<br>durata della pena residua<br>con indicazione di anni, mesi, settimane, giorni | — | A1–A4 | Tutti |
 | 2.2 Se nella DS non è indicata la pena residua:<br>nota secondo cui «non sono state trovate informazioni» | — | A1–A4 | No |
 | 3.**Per DS «Amnistia»:** |  |  |  |
-| 3.1 Indicazione «L’amnistia comporta il rilascio immediato»<br>(per calcolare la nuova decorrenza del termine secondo l’art. 67*c* cpv. 3 CP[^39]) | — | A1–A4 | Tutti |
+| 3.1 Indicazione «L’amnistia comporta il rilascio immediato»<br>(per calcolare la nuova decorrenza del termine secondo l’art. 67*c* cpv. 3 CP[^40]) | — | A1–A4 | Tutti |
 | 4. **Per DS «Modifica della misura»:****<br>**(per la revoca e la disposizione contemporanee di misure; non adatta a un’interdizione di esercitare un’attività o a un divieto di avere contatti e di accedere ad aree determinate) |  |  |  |
 | 4.1 Designazione della misura revocata | — | A1–A4 | Tutti |
 | 4.2 Designazione della nuova misura disposta | — | A1–A4 | Tutti |
@@ -1335,7 +1335,7 @@ Allegato 3
 | 27.1 Designazione della nuova misura pronunciata | — | A1–A4 | Tutti |
 | 27.2 Effetti sull’esecuzione della pena residua<br>con indicazione se sospensione dell’esecuzione in favore della misura, rinuncia all’esecuzione della pena residua, esecuzione della pena residua o se non sono state trovate informazioni | — | A1–A4 | Tutti<br>(tranne se: «Non sono state trovate informazioni») |
 | 27.3 Disposizioni aggiuntive<br>indicazione se assistenza riabilitativa, accompagnatore, norma di condotta | — | A1–A4 | Tutti |
-| 28. **Per DS «Pena successiva secondo l’art. 100****<sup>ter</sup>****n. 4 vCP»:**<br>(DS secondo il diritto previgente; **CP nella versione del 18 marzo 1971**[^40]) |  |  |  |
+| 28. **Per DS «Pena successiva secondo l’art. 100****<sup>ter</sup>****n. 4 vCP»:**<br>(DS secondo il diritto previgente; **CP nella versione del 18 marzo 1971**[^41]) |  |  |  |
 | 28.1 Durata della pena detentiva secondo il diritto previgente senza condizionale <br>con indicazione di anni, mesi, settimane, giorni | — | A1–A4 | Tutti |
 | 29. **Per DS «Nessuna revoca»:****<br>**(si riferisce alla rinuncia alla revoca dell’esecuzione di una pena o di una misura con sospensione condizionale totale o parziale nonostante l’insuccesso del periodo di prova) |  |  |  |
 | 29.1 Designazione della sanzione a cui si fa riferimento | — | A1–A4 | Tutti |
@@ -1746,53 +1746,54 @@ Allegato 10
 
 I
 
-L’ordinanza del 29 settembre 2006[^41] sul casellario giudiziale è abrogata.
+L’ordinanza del 29 settembre 2006[^42] sul casellario giudiziale è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^42]
+...[^43]
 
 [^1]: RS 330
 [^2]: RS 311.0
 [^3]: RS 311.1
 [^4]: RS 321.0
 [^5]: RS 235.11. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° set. 2023.
-[^6]: RS 120.73
-[^7]: RS 235.11. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° set. 2023.
-[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° set. 2023.
-[^9]: RS 235.1.Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° set. 2023.
-[^10]: RS 311.0
+[^6]: Nuovo testo giusta l’all. 2 n. II 15 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^7]: RS 128.1
+[^8]: RS 235.11. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° set. 2023.
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° set. 2023.
+[^10]: RS 235.1.Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° set. 2023.
 [^11]: RS 311.0
-[^12]: RS 321.0
-[^13]: RS 311.0
-[^14]: RS 321.0
-[^15]: RS 311.1
-[^16]: RS 311.0
-[^17]: RS 311.1
-[^18]: RS 321.0
-[^19]: RS 351.1
-[^20]: RU 1971 777
-[^21]: RS 311.0
-[^22]: RS 321.0
-[^23]: RS 311.0
-[^24]: RS 321.0
-[^25]: RS 943.03
-[^26]: RS 142.20
-[^27]: RS 311.0
-[^28]: RS 321.0
-[^29]: RS 142.31
-[^30]: RS 172.041.0
-[^31]: RS 172.041.1
-[^32]: RS 311.0
-[^33]: RS 321.0
-[^34]: RS 514.54
-[^35]: RS 311.1
-[^36]: RU 1951 1
-[^37]: RU 1971 777
-[^38]: RS 321.0
-[^39]: RS 311.0
-[^40]: RU 1971 777
-[^41]: [RU 2006 4503; 2008 51, 6305 all. n. 13; 2009 6937 all. 4 n. II 13; 2010 5971 n. I 2; 2011 1031 all. 3 n. 3, 3637 all. n. II 2; 2012 6071 II; 2014 4461; 2017 563 n. I 10, 4151 all. 4 n. II 4; 2018 4779; 2020 2929 art. 55; 2021 132 all. n 15]
-[^42]: Le mod. possono essere consultate alla RU 2022 698.
+[^12]: RS 311.0
+[^13]: RS 321.0
+[^14]: RS 311.0
+[^15]: RS 321.0
+[^16]: RS 311.1
+[^17]: RS 311.0
+[^18]: RS 311.1
+[^19]: RS 321.0
+[^20]: RS 351.1
+[^21]: RU 1971 777
+[^22]: RS 311.0
+[^23]: RS 321.0
+[^24]: RS 311.0
+[^25]: RS 321.0
+[^26]: RS 943.03
+[^27]: RS 142.20
+[^28]: RS 311.0
+[^29]: RS 321.0
+[^30]: RS 142.31
+[^31]: RS 172.041.0
+[^32]: RS 172.041.1
+[^33]: RS 311.0
+[^34]: RS 321.0
+[^35]: RS 514.54
+[^36]: RS 311.1
+[^37]: RU 1951 1
+[^38]: RU 1971 777
+[^39]: RS 321.0
+[^40]: RS 311.0
+[^41]: RU 1971 777
+[^42]: [RU 2006 4503; 2008 51, 6305 all. n. 13; 2009 6937 all. 4 n. II 13; 2010 5971 n. I 2; 2011 1031 all. 3 n. 3, 3637 all. n. II 2; 2012 6071 II; 2014 4461; 2017 563 n. I 10, 4151 all. 4 n. II 4; 2018 4779; 2020 2929 art. 55; 2021 132 all. n 15]
+[^43]: Le mod. possono essere consultate alla RU 2022 698.
