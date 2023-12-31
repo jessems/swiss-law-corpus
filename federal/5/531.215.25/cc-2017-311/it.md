@@ -4,8 +4,8 @@ sr: "531.215.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/311"
 title: "Ordinanza del 10 maggio 2017 concernente la costituzione di scorte obbligatorie di concimi"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-311-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-311-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente la costituzione di scorte<br>obbligatorie di concimi
 
-del 10 maggio 2017 (Stato 1° gennaio 2022)
+del 10 maggio 2017 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -109,7 +109,7 @@ Allegato
 | ex 2827.1000 | Cloruro di ammonio, per concimazione |
 | ex 2834.2100 | Nitrato di potassio, per concimazione |
 | ex 2834.2900 | Nitrato di magnesio e nitrato di calcio, per concimazione |
-| 3102.1000/9090 | Concimi azotati |
+| 3102.1000/9000 | Concimi azotati |
 | ex 3105.2000/5900, 9000 | Prodotti contenenti azoto, fosfati e potassio |
 
 ## 2 Quantitativi soglia per la conclusione di un contratto per la costituzione di scorte obbligatorie

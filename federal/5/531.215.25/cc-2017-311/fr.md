@@ -4,8 +4,8 @@ sr: "531.215.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/311"
 title: "Ordonnance du 10 mai 2017 sur le stockage obligatoire d'engrais"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-311-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-311-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le stockage obligatoire d’engrais
 
-du 10 mai 2017 (Etat le 1<sup>er</sup> janvier 2022)
+du 10 mai 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -109,7 +109,7 @@ Annexe
 | ex 2827.1000 | chlorure d’ammonium utilisé comme engrais |
 | ex 2834.2100 | nitrate de potassium utilisé comme engrais |
 | ex 2834.2900 | nitrate de magnésium et nitrate de calcium utilisés comme engrais |
-| 3102.1000/9090 | engrais azotés |
+| 3102.1000/9000 | engrais azotés |
 | ex 3105.2000/5900, 9000 | produits azotés, phosphatés et potassiques |
 
 ## 2 Quantité-seuil impliquant l’obligation de contracter
