@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/847"
 title: "Ordinanza del 3 dicembre 2021 sugli obblighi di diligenza e trasparenza in relazione a minerali e metalli originari di zone di conflitto e al lavoro minorile (ODiT)"
 short: "ODiT"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/847/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-847-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/847/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-847-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sugli obblighi di diligenza e trasparenza <br>in relazione a miner
 
 (ODiT)
 
-del 3 dicembre 2021 (Stato 1° gennaio 2022)
+del 3 dicembre 2021 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -248,9 +248,9 @@ Allegato 1
 |---|---|---|
 | Ossidi e idrossidi di tungsteno | ex 2825 90 00 | 100 000 |
 | Ossidi e idrossidi di stagno | ex 2825 90 00 | 3 600 |
-| Cloruro di stagno | ex 2827 39 90 | 10 000 |
+| Cloruro di stagno | 2827 39 00 | 10 000 |
 | Tungstati | 2841 80 00 | 100 000 |
-| Tantalati | ex 2841 90 90 | 30 |
+| Tantalati | 2841 90 00 | 30 |
 | Carburi di tungsteno | ex 2849 90 00 | 10 000 |
 | Carburi di tantalio | ex 2849 90 00 | 770 |
 | Oro greggio o semilavorato oppure in polvere | ex 7108 | 100 |
@@ -263,7 +263,7 @@ Allegato 1
 | Fili di tungsteno | 8101 96 00 | 250 |
 | Tungsteno; altri semilavorati <br>e articoli | 8101 99 00 | 350 |
 | Tantalio greggio, comprese le barre, ottenute semplicemente per sinterizzazione; polveri | 8103 20 00 | 2 500 |
-| Tantalio; altri semilavorati e articoli | 8103 90 00 | 150 |
+| Tantalio; altri semilavorati e articoli | 8103 91 00/<br>8103 99 00 | 150 |
 
 Allegato 2
 
