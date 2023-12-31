@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "832.10"
-title: "Verordnung zum Gesetz über die Krankenversicherung"
+title: "Krankenversicherungsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227470/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237395/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17636"
 format: "pdf"
 ---
 
 832.10
 
-Verordnung zum Gesetz über die Krankenversicherung *
-(TG KVV)
-vom 20. Dezember 2011 (Stand 1. Januar 2023)
+Krankenversicherungsverordnung * (TG KVV)
+vom 20. Dezember 2011 (Stand 1. Januar 2024)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -24,18 +23,17 @@ Zuständigkeit
 1 Das Departement für Finanzen und Soziales leitet und beaufsichtigt den Vollzug.
 2 Soweit nicht anders bestimmt, obliegt der Vollzug dem Amt für Gesundheit. Es erteilt den beauftragten Stellen die erforderlichen Weisungen und amtet als Ausstandsmeldestelle der Leistungserbringer. *
 3 Für die Durchführung der Bestimmungen über die Versicherungspflicht sind die
-Politischen Gemeinden (nachfolgend: Gemeinde) zuständig. *
+Politischen Gemeinden (nachfolgend: Gemeinden) zuständig. Dies umfasst die Prüfung der obligatorischen Krankenpflegeversicherung und allfällige Befreiungsgesuche, die Individuelle Prämienverbilligung sowie die Bestimmungen zur Vollstreckung der Prämienzahlungspflicht. *
 4 Das Departement beauftragt die kantonale Ausgleichskasse als kantonale Durchführungsstelle auf der Grundlage von Leistungsvereinbarungen mit Vollzugsaufgaben in den Bereichen Prämienverbilligung, Pflegefinanzierung und Versicherungspflicht. *
-5 Das Departement beauftragt die kantonale Dienststelle für Statistik auf der Grundlage einer Leistungsvereinbarung mit der Bearbeitung von Daten der Leistungserbringer gemäss Art. 59a KVG. *
+5 Es beauftragt die kantonale Dienststelle für Statistik auf der Grundlage einer Leistungsvereinbarung mit der Bearbeitung von Daten der Leistungserbringer zur Qualitätsentwicklung. *
 
-2. Versicherungspflicht
-§ 3
-Zuweisung
-1 Bei der Zuweisung von Personen, die der Versicherungspflicht nicht nachkommen,
-ist auf eine angemessene Verteilung auf die Versicherer zu achten.
+2. Vollstreckung der Prämienzahlungspflicht *
+§ 3–4 *
 
 1)
 2)
+
+…
 
 SR 832.10
 RB 832.1
@@ -45,11 +43,8 @@ RB 832.1
 1
 
 832.10
-§ 4*
 
 TG KVV
-
-…
 
 § 5
 Verlustscheine und gleichwertige Rechtstitel
@@ -71,18 +66,20 @@ Verfügung betreffend Einstellung des Konkursverfahrens mangels Aktiven
 gemäss Art. 230 SchKG
 § 6
 Beiträge an Verlustscheine und gleichwertige Rechtstitel
-1 Die Gemeinde übernimmt nach Massgabe des KVG die in der Schlussabrechnung
-des Versicherers ausgewiesenen Forderungen aus der obligatorischen Krankenpflegeversicherung, die zur Ausstellung eines Verlustscheins geführt haben. *
-2 Rückvergütungen nach KVG werden den Gemeinden erstattet, die Forderungen gemäss Abs. 1 übernommen haben. *
-3 Die Gemeinde, die Forderungen gemäss Abs. 1 übernommen hat, hat gegenüber
-früheren Wohnsitz- und Aufenthaltsgemeinden im Kanton das Rückgriffsrecht anteilmässig für dort entstandene Forderungen, die in den Verlustscheinen und gleichwertigen Rechtstiteln zusammengefasst wurden. Rückvergütungen gemäss Abs. 2
-sind anteilmässig zurückzuerstatten. *
+1–2 … *
+3 Die Gemeinde, die Forderungen für Verlustscheine und gleichwertige Rechtstitel
+übernommen hat, hat gegenüber früheren Wohnsitz- und Aufenthaltsgemeinden im
+Kanton das Rückgriffsrecht anteilmässig für dort entstandene Forderungen. Rückvergütungen sind anteilmässig zurückzuerstatten. Massgebend ist der Zeitpunkt der
+Forderungsentstehung. *
+4 Ist die Forderung ausserkantonal entstanden, ist das Datum des Verlustscheines
+oder des gleichwertigen Rechtstitels massgebend. *
 § 7
-Rückgriffsrecht, Rückerstattung von übernommenen Ausständen *
-1 Übernimmt die Gemeinde die gesamten ausstehenden Prämienrückstände, Kostenbeteiligungen, Verzugszinsen und Betreibungskosten, hat sie gegenüber früheren
-Wohnsitz- und Aufenthaltsgemeinden im Kanton das Rückgriffsrecht für dort entstandene Prämienrückstände und Kostenbeteiligungen, abzüglich die bezogenen
-Entschädigungen gemäss § 8 Abs. 2. *
+Rückgriffsrecht von übernommenen Ausständen *
+1 Übernimmt die Gemeinde ausstehende Prämien, Kostenbeteiligungen, Verzugszinsen und Betreibungskosten vor Entstehung von Forderungen für einen Verlustschein
+oder gleichwertigen Rechtstitel, hat sie gegenüber früheren Wohnsitz- und Aufenthaltsgemeinden im Kanton das Rückgriffsrecht für dort entstandene Ausstände. Beiträge aus der Prämienverbilligung sind anzurechnen. Massgebend ist der Zeitpunkt
+der Forderungsentstehung. *
 2 Von der Gemeinde übernommene Ausstände sind vom Versicherten zurückzuerstatten. *
+
 1)
 
 2
@@ -94,29 +91,44 @@ SR 281.1
 TG KVV
 
 § 8
-
 Beiträge aus der Prämienverbilligung
-
-Zur Abgeltung der von den Gemeinden übernommenen Ausstände von Versicherten wird aus den Mitteln der Prämienverbilligung ein vom Regierungsrat jährlich
-festzulegender Betrag zur Verfügung gestellt. An die Beiträge der Gemeinden für
-Verlustscheine und gleichwertige Rechtstitel aus Vorjahren erfolgt keine Mitfinanzierung. *
+1 Der Regierungsrat legt jährlich einen Betrag fest, der zur Abgeltung der von den
+Gemeinden vor der Entstehung von Forderungen aus Verlustscheinen oder gleichwertigen Rechtstiteln übernommenen Ausstände von Versicherten verwendet wird.
+An die Beiträge der Gemeinden für Verlustscheine und gleichwertige Rechtstitel aus
+Vorjahren erfolgt keine Mitfinanzierung. *
 2 Liegen die Aufwendungen der Gemeinden über dem Betrag gemäss Abs. 1, werden
 die Gemeinden für ihre Aufwendungen anteilmässig entschädigt. *
-3 Die Gemeinden reichen dem Kanton die Abrechnungen der von ihnen im Kalenderjahr übernommenen Aufwendungen bis zum 15. Januar des Folgejahres ein.
-1
-
+3 Die Gemeinden reichen dem Kanton die Abrechnungen der von ihnen im Kalenderjahr übernommenen Aufwendungen bis zum 15. Januar des Folgejahres ein. Ansonsten ist der Anspruch verwirkt. *
 § 9
 Liste der säumigen Prämienzahler *
-1 Die kantonale Durchführungsstelle führt eine Liste von volljährigen Personen, die
-ihrer Prämienpflicht nicht nachkommen. Sie betreibt dafür eine elektronische Applikation und macht die Liste den Berechtigten zugänglich. *
+1 Die kantonale Durchführungsstelle führt die Liste in einer elektronischen Applikation und macht sie den Berechtigten zugänglich. *
 2 Zum Zugriff auf die elektronische Applikation berechtigt sind die kantonale Durchführungsstelle, die Gemeinden des Kantons sowie das Amt für Gesundheit. *
 3 Zur Einsicht in die Liste der säumigen Prämienzahler berechtigt sind die Stellen
 gemäss Abs. 2 und die zur obligatorischen Krankenpflegeversicherung zugelassenen
 Leistungserbringer, sofern sie über eine Zahlstellennummer der Versicherer verfügen. *
+§ 9a *
+Mutationen
+1 Die kantonale Durchführungsstelle nimmt den Eintrag in die Liste der säumigen
+Prämienzahler vor, wenn innert 30 Tagen nach Betreibungsmeldung weder die vollständige Bezahlung der ausstehenden Forderungen noch die Einstellung des Betreibungsverfahrens zu verzeichnen ist und die Ausstände im Kanton Thurgau entstanden sind. Massgebend ist der Zeitpunkt der Forderungsentstehung.
+2 Der Listeneintrag wird mit der Mitteilung des Versicherers oder einem anderweitigen Nachweis, dass die ausstehenden Forderungen vollständig bezahlt sind, gelöscht. Der Leistungsaufschub wird aufgehoben.
+3 Der Listeneintrag wird gelöscht und der Leistungsaufschub sistiert:
+1.
+mit der Verlegung des zivilrechtlichen Wohnsitzes oder des gewöhnlichen
+Aufenthaltes in einen anderen Kanton oder einen anderen Staat oder im Todesfall
+2.
+bei Beendigung der Grenzgängertätigkeit im Kanton
 § 10
-Datenerfassung
 1 … *
-2 Die kantonale Durchführungsstelle erfasst Personen mit offenen Forderungen aus
+
+Datenerfassung
+
+3
+
+832.10
+
+TG KVV
+
+Die kantonale Durchführungsstelle erfasst Personen mit offenen Forderungen aus
 der obligatorischen Krankenpflegeversicherung in der elektronischen Applikation
 und erstattet dem Versicherer Meldung. Sie setzt die zuständige Gemeinde über die
 Erfassung sowie den Leistungsaufschub des Versicherers in Kenntnis. *
@@ -127,58 +139,42 @@ Gemeinde. *
 verantwortlich. *
 5 Die kantonale Durchführungsstelle entscheidet auf Antrag der betroffenen Person
 über die Rechtmässigkeit des Listeneintrages. *
+2
 
-3
-
-832.10
 § 11
-
-TG KVV
-
 Case Management
-
-Die Gemeinden setzen Versicherte mit Leistungsaufschub über die Eintragung auf
-der Liste der säumigen Prämienzahler und die damit verbundenen Folgen in Kenntnis. *
-2 Sie betreiben ein Case Management mit dem Ziel, den Versicherungsschutz wieder
-vollumfänglich herzustellen und die Entstehung von Verlustscheinen zu vermeiden. *
+1 Die Gemeinden setzen Versicherte mit Leistungsaufschub über die Eintragung auf
+der Liste der säumigen Prämienzahler und die damit verbundenen Folgen sowie über
+die Löschung des Listeneintrages schriftlich in Kenntnis. *
+2 … *
 3 Versicherte mit Leistungsaufschub sind zur Mitwirkung im Case Management verpflichtet.
-1
-
-§ 12
-Verlustscheine
-1 Die kantonale Durchführungsstelle erfasst die Verlustscheinmeldungen der Versicherer in der elektronischen Applikation. *
-2 Sie erstellt die Schlussabrechnung über die im Vorjahr angefallenen Verlustscheine
-und gleichwertigen Rechtstitel zur Weiterverrechnung an die Gemeinden bis zum
-31. August. *
-§ 13 *
-
-…
+§ 12–13 * …
 
 3. Prämienverbilligung
 § 14
 Ansätze
 1 Die Prämienverbilligungen betragen:
-1. * Fr. 2'868 bis zum Steuerbetrag von Fr. 400 einfache satzbestimmende Steuer
+1. * Fr. 3'180 bis zum Steuerbetrag von Fr. 400 einfache satzbestimmende Steuer
 zu 100 % und ohne steuerbares Vermögen
-2. * Fr. 2'148 bis zum Steuerbetrag von Fr. 600 einfache satzbestimmende Steuer
+2. * Fr. 2'388 bis zum Steuerbetrag von Fr. 600 einfache satzbestimmende Steuer
 zu 100 % und ohne steuerbares Vermögen
-3. * Fr. 1'428 bis zum Steuerbetrag von Fr. 800 einfache satzbestimmende Steuer
+3. * Fr. 1'596 bis zum Steuerbetrag von Fr. 800 einfache satzbestimmende Steuer
 zu 100 % und ohne steuerbares Vermögen
 4. * …
-5. * Fr. 1'080 für Kinder bis zum Steuerbetrag von Fr. 1'600 einfache satzbestimmende Steuer zu 100 % und ohne steuerbares Vermögen der Eltern
-6. * Fr. 5'160 für erwachsene Sozialhilfeempfänger
-7. * Fr. 1'080 für Sozialhilfeempfänger bis zum 18. Altersjahr
-§ 15
-Bemessung *
-1 Die Bezugsberechtigten werden per 1. Januar aufgrund der Steuerdaten des Vorjahres ermittelt. *
+5. * Fr. 1'164 für Kinder bis zum Steuerbetrag von Fr. 1'600 einfache satzbestimmende Steuer zu 100 % und ohne steuerbares Vermögen der Eltern
+6. * Fr. 5'724 für erwachsene Sozialhilfeempfänger
+7. * Fr. 1'164 für Sozialhilfeempfänger bis zum 18. Altersjahr
 
 4
 
-832.10
-
 TG KVV
 
-Können nachträglich veränderte wirtschaftliche Verhältnisse nachgewiesen werden, kann die versicherte Person innerhalb von 30 Tagen ab rechtskräftiger Feststellung der veränderten Verhältnisse eine Neubemessung der Prämienverbilligung beantragen, insbesondere gestützt auf: *
+832.10
+
+§ 15
+Bemessung *
+1 Die Bezugsberechtigten werden per 1. Januar aufgrund der Steuerdaten des Vorjahres ermittelt. *
+2 Können nachträglich veränderte wirtschaftliche Verhältnisse nachgewiesen werden, kann die versicherte Person innerhalb von 30 Tagen ab rechtskräftiger Feststellung der veränderten Verhältnisse eine Neubemessung der Prämienverbilligung beantragen, insbesondere gestützt auf: *
 1. * die definitive Steuerschlussrechnung
 2. * die EL-Rückforderungsverfügung
 3. * den Entscheid zum Bezug von Sozialhilfe
@@ -186,8 +182,6 @@ Können nachträglich veränderte wirtschaftliche Verhältnisse nachgewiesen wer
 2bis Differenzbeträge von weniger als Fr. 30 werden weder ausbezahlt noch zurückgefordert. *
 3 Eine Neubemessung ist ausgeschlossen, wenn der Anspruch gemäss § 9 Abs. 2 des
 Gesetzes verfallen ist. *
-2
-
 § 16
 Bemessung für Kurzaufenthalter und Grenzgänger
 1 Bemessungsgrundlage für Kurzaufenthalter und Grenzgänger, die eine Prämienverbilligung beantragen, bildet das gesamte Einkommen und Vermögen der antragstellenden Person und ihrer Familienmitglieder. *
@@ -209,24 +203,24 @@ Ausstände überweisen lassen. *
 Kinder *
 1 Bei leiblichen Eltern im Konkubinat sind die steuerlichen Verhältnisse der Mutter
 massgebend. *
-2–3 … *
-§ 19 *
-
-…
 
 5
 
 832.10
-§ 20
+2–3
 
 TG KVV
 
+…*
+
+§ 19 *
+
+…
+
+§ 20
 Empfänger von Ergänzungsleistungen
-
-Personen, die Ergänzungsleistungen zur AHV/IV erhalten, werden die Ansätze gemäss Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie deren Ausführungsbestimmungen ausgerichtet. *
+1 Personen, die Ergänzungsleistungen zur AHV/IV erhalten, werden die Ansätze gemäss Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie deren Ausführungsbestimmungen ausgerichtet. *
 2 … *
-1
-
 § 21 *
 
 …
@@ -248,18 +242,13 @@ Pflegeheimliste
 
 6
 
-832.10
-
 TG KVV
 
-§ 25a *
+832.10
 
-Abgabestelle für Mittel und Gegenstände
-
-Pflegeheime der Pflegeheimliste sind als Abgabestelle für Mittel und Gegenstände
+§ 25a * Abgabestelle für Mittel und Gegenstände
+1 Pflegeheime der Pflegeheimliste sind als Abgabestelle für Mittel und Gegenstände
 gemäss Art. 55 der Verordnung über die Krankenversicherung (KVV)1) zugelassen.
-1
-
 § 26
 Rechnungslegung
 1 Die Pflegeheime führen eine Leistungserfassung sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Zur Ermittlung
@@ -294,15 +283,12 @@ SR 832.102
 7
 
 832.10
-§ 27
 
 TG KVV
 
+§ 27
 Bedarfserfassungssysteme
-
-Die Pflegeheime verwenden für die Bedarfserfassung der stationären Langzeitpflege die aktuellen Bedarfsabklärungssysteme BESA oder RAI / RUG NH.
-1
-
+1 Die Pflegeheime verwenden für die Bedarfserfassung der stationären Langzeitpflege die aktuellen Bedarfsabklärungssysteme BESA oder RAI / RUG NH.
 § 28
 Datenerhebung
 1 Die Pflegeheime sind verpflichtet, die für die Festlegung der Normkostenbeiträge
@@ -372,15 +358,12 @@ Ausgleichskasse innert 30 Tagen schriftlich Einsprache erhoben werden. Die Einsp
 9
 
 832.10
-§ 36
 
 TG KVV
 
+§ 36
 Rechtsmittel
-
-Zur Beurteilung von Rekursen gegen Einspracheentscheide der kantonalen Ausgleichskasse ist das Departement für Finanzen und Soziales zuständig.
-1
-
+1 Zur Beurteilung von Rekursen gegen Einspracheentscheide der kantonalen Ausgleichskasse ist das Departement für Finanzen und Soziales zuständig.
 § 37
 Rückforderung
 1 Zu Unrecht ausgerichtete Beiträge für die Restfinanzierung sind zurückzuerstatten.
@@ -412,21 +395,17 @@ Abs. 2 KVG ist als separater Kostenträger zu führen. *
 
 RB 810.1
 
-832.10
-
 TG KVV
 
+832.10
+
 § 41
-
 Bedarfserfassungssysteme
-
-Die Leistungserbringer verwenden für die Bedarfsabklärung der ambulanten
+1 Die Leistungserbringer verwenden für die Bedarfsabklärung der ambulanten
 Langzeitpflege das Bedarfsabklärungssystem interRAI HC Schweiz oder ein vergleichbares, von unabhängiger Seite validiertes Bedarfserfassungssystem. Ausgenommen sind Leistungen der isolierten Wundbehandlung, der Wochenbettbetreuung, der Stillberatung sowie die in separaten Tarifverträgen abschliessend bezeichneten speziellen Leistungen der Ligen. *
 2 Für die Leistungserfassung im Tagesheim und in bewilligten Tages- und Nachtstrukturen im Pflegeheim ist ein vereinfachtes Bedarfsabklärungssystem zu verwenden. Die Restfinanzierung gemäss Art. 25a Abs. 5 KVG ist geschuldet, wenn das
 Bedarfsabklärungssystem RAI D/N oder weitere, von unabhängiger Seite validierte
 Bedarfsabklärungssysteme verwendet werden. *
-1
-
 § 42
 Datenerhebung
 1 Die Leistungserbringer geben die für die Festlegung der anrechenbaren Kosten und
@@ -497,15 +476,12 @@ Versorgungskette sicher.
 
 12
 
-832.10
-
 TG KVV
 
-§ 44b *
+832.10
 
-Abrechnungen der beitragsberechtigten Organisationen
-
-Die Organisation führt für die Beiträge der Gemeinden gemäss § 25 TG KVG und
+§ 44b * Abrechnungen der beitragsberechtigten Organisationen
+1 Die Organisation führt für die Beiträge der Gemeinden gemäss § 25 TG KVG und
 gemäss § 44 in der periodischen Rechnungsstellung als elektronische Zusammenstellung für die administrative Rechnungsprüfung durch die Gemeinde auf:
 1.
 Name, Vorname, Adresse und Geburtsdatum der Leistungsbezügerinnen und
@@ -521,8 +497,6 @@ Rechnungsstellung sowie auf eine Zusammenstellung für das Gesamtjahr teilweise
 oder vollständig verzichten.
 4 Dienststellen und Kontrollorgane der Gemeinden haben uneingeschränktes Einsichtsrecht in alle Dokumente, die in Zusammenhang mit ihren Beitragsleistungen
 stehen.
-1
-
 § 44c *
 Berechnung Kantonsbeitrag
 1 Zur Geltendmachung des Kantonsbeitrags reicht die Gemeinde der kantonalen Finanzverwaltung das Erhebungsformular elektronisch und in Papierform bis zum
@@ -585,25 +559,21 @@ die Zusammenarbeit mit der örtlichen Spitex, den Pflegeheimen, den betreuenden 
 
 14
 
-832.10
-
 TG KVV
 
+832.10
+
 § 48
-
 Ambulante Leistungserbringer
-
-Ambulante Leistungserbringer verfügen über besondere Kenntnisse und Erfahrung
+1 Ambulante Leistungserbringer verfügen über besondere Kenntnisse und Erfahrung
 in der Erbringung der Akut- und Übergangspflege. Sie richten ihre Tätigkeit speziell
 auf diese aus.
 2 Sie koordinieren ihre Leistungen mit der örtlichen Spitex.
 3 Für die Erbringung der Akut- und Übergangspflege sind die Spitex-Richtlinien des
 Kantons Thurgau massgebend.
-1
-
 § 49
 Einrichtungen der Akut- und Übergangspflege *
-1 Einrichtungen, welche Leistungen der Akut- und Übergangspflege erbringen, bedürfen der Aufnahme auf die Pflegeheimliste mit der entsprechenden Anzahl Pflegebetten in der Kategorie Akut- und Übergangspflege. Für die Aufnahme auf die Pfle geheimliste ist ein Angebot an Akut- und Übergangspflege mit mindestens vier Betten erforderlich. *
+1 Einrichtungen, welche Leistungen der Akut- und Übergangspflege erbringen, bedürfen der Aufnahme auf die Pflegeheimliste mit der entsprechenden Anzahl Pflegebetten in der Kategorie Akut- und Übergangspflege. Für die Aufnahme auf die Pflegeheimliste ist ein Angebot an Akut- und Übergangspflege mit mindestens vier Betten erforderlich. *
 2 Davon ausgenommen sind Pflegeheime, welche die Akut- und Übergangspflege im
 Bedarfsfall nur für Heimbewohner und Heimbewohnerinnen anbieten, welche bereits vor dem Eintritt in ein Spital in diesem Pflegeheim wohnten.
 3 Die Einrichtungen der Akut- und Übergangspflege koordinieren ihre Leistungen
@@ -784,8 +754,8 @@ Notfallbehandlung
 1.
 Leistungserbringer mit Standort ausserhalb des Kantons: Ein Notfall liegt vor,
 wenn der Zustand der zu behandelnden Person es nicht erlaubt, diese in ein innerkantonales Listenspital zu transportieren
-2. * Massgebend für die Behandlung von Notfällen sind die Bestimmungen gemäss Art. 64a Abs. 7 KVG in Verbindung mit § 9 dieser Verordnung über die
-Liste der säumigen Prämienzahler
+2. * Für Personen mit einem Leistungsaufschub beurteilen die Leistungserbringer
+abschliessend, ob ein Notfall nach Art. 64a Abs. 7 KVG vorliegt
 2 Notfälle sind dem kantonsärztlichen Dienst innert drei Tagen zu melden, sofern
 Anspruch auf Entschädigungen gestellt werden, die höher sind als die geltenden Referenztarife.
 3 Der kantonsärztliche Dienst prüft die Behandlung auf ihre medizinische Notwendigkeit hin und trifft den Kostengutsprache- beziehungsweise Indikationsentscheid
@@ -793,12 +763,12 @@ betreffend des anwendbaren Tarifs.
 4 Für Behandlungen von Personen mit Leistungsaufschub des Krankenversicherers,
 die über Abs. 1 hinaus gehen, kommt der Kanton nicht auf. Die Behandlungskosten
 sind dem Patienten oder der Patientin in Rechnung zu stellen.
-5 Wird der Kanton in diesen Fällen dennoch für Behandlungskosten in Anspruch genommen, steht ihm das Rückgriffsrecht auf den Patienten oder die Patientin zu.
+5 … *
 § 63
 Investitionen
 1 Betriebsnotwendige Investitionen gemäss Art. 8 Abs. 1 der Verordnung über die
 Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und
-Pflegeheime in der Krankenversicherung 1) sind über den rechtsgültigen Tarif durch
+Pflegeheime in der Krankenversicherung1) sind über den rechtsgültigen Tarif durch
 den Kanton und den Krankenversicherer abgegolten.
 2 Die Betriebsnotwendigkeit definiert sich aus dem Leistungsauftrag gemäss Art. 39
 KVG beziehungsweise dem Leistungsspektrum gemäss Art. 58e Abs. 2 KVV.
@@ -806,25 +776,22 @@ KVG beziehungsweise dem Leistungsspektrum gemäss Art. 58e Abs. 2 KVV.
 eine zweckmässige Investitionsplanung zu führen.
 4 Die Investitionsplanung ist dem Amt für Gesundheit jeweils spätestens bis zum
 31. Mai einzureichen. *
+
 1)
 
 20
 
 SR 832.104
 
-832.10
-
 TG KVV
 
+832.10
+
 § 64
-
 Universitäre Lehre und Forschung
-
-Die Abgeltung von Leistungen für universitäre Lehre und Forschung gemäss § 37
+1 Die Abgeltung von Leistungen für universitäre Lehre und Forschung gemäss § 37
 des Gesetzes erfolgt nach Massgabe der Ostschweizer Spitalvereinbarung vom
 17. August 2011.
-1
-
 § 65
 Nicht universitäre Aus- und Weiterbildung
 1 Die zugelassenen Leistungserbringer haben gesamthaft mindestens ihren Bedarf an
@@ -896,18 +863,14 @@ Verordnete Medikamente
 
 …
 
-832.10
-
 TG KVV
 
+832.10
+
 § 72
-
 Bundesrechtliche Tarife
-
-Es gelten die vom Bundesrat festgesetzten Beiträge an die Pflegeleistungen ab Inkrafttreten dieser Verordnung.
+1 Es gelten die vom Bundesrat festgesetzten Beiträge an die Pflegeleistungen ab Inkrafttreten dieser Verordnung.
 2 Die vorher geltenden Tarife werden aufgehoben. Die Tarifverträge bleiben im Übrigen bestehen, soweit sie nicht gekündigt werden oder den neuen rechtlichen Bestimmungen nicht widersprechen.
-1
-
 § 73
 Festlegung der Tarife durch die Gemeinden
 1 Die Gemeinden legen die Pflegetarife gemäss § 25 des Gesetzes innert drei Jahren
@@ -948,142 +911,142 @@ TG KVV
 Element
 Erlass
 Erlasstitel
+Erlasstitel
 § 2 Abs. 2
 § 2 Abs. 2
+§ 2 Abs. 3
 § 2 Abs. 3
 § 2 Abs. 4
 § 2 Abs. 4
 § 2 Abs. 4
 § 2 Abs. 5
+§ 2 Abs. 5
+Titel 2.
+§3
 §4
 § 4 Abs. 1
 § 5 Abs. 1
 § 5 Abs. 1, 1.
 § 6 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 2
 § 6 Abs. 2
 § 6 Abs. 3
 § 6 Abs. 3
 § 6 Abs. 3
+§ 6 Abs. 3
+§ 6 Abs. 4
 §7
+§7
+§ 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 2
 § 8 Abs. 1
+§ 8 Abs. 1
 § 8 Abs. 2
+§ 8 Abs. 3
 §9
 § 9 Abs. 1
 § 9 Abs. 1
 § 9 Abs. 1
+§ 9 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 2
-§ 9 Abs. 3
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 10 Abs. 3
-§ 10 Abs. 4
-§ 10 Abs. 5
-§ 10 Abs. 5
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 12 Abs. 1
-§ 12 Abs. 1
-§ 12 Abs. 2
 
 24
 
 Beschluss
 20.12.2011
 14.06.2022
+05.12.2023
 18.11.2014
 14.06.2022
 14.06.2022
+05.12.2023
 10.12.2013
 29.11.2016
 14.06.2022
 11.12.2018
+05.12.2023
+05.12.2023
+05.12.2023
 14.06.2022
 29.11.2016
 14.06.2022
 14.06.2022
 14.06.2022
+05.12.2023
 14.06.2022
+05.12.2023
 10.12.2013
 29.11.2016
 14.06.2022
+05.12.2023
+05.12.2023
 29.11.2016
+05.12.2023
 14.06.2022
+05.12.2023
 29.11.2016
 28.11.2017
+05.12.2023
 10.12.2013
+05.12.2023
 29.11.2016
 29.11.2016
 23.06.2020
 14.06.2022
+05.12.2023
 18.11.2014
 29.11.2016
 14.06.2022
-29.11.2016
-14.06.2022
-29.11.2016
-14.06.2022
-29.11.2016
-14.06.2022
-14.06.2022
-29.11.2016
-14.06.2022
-29.11.2016
-14.06.2022
-29.11.2016
-14.06.2022
-18.11.2014
 
 Inkrafttreten
 01.01.2012
 01.01.2023
+01.01.2024
 01.01.2015
 01.01.2023
 01.01.2023
+01.01.2024
 01.01.2014
 01.01.2017
 01.01.2023
 01.01.2019
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2023
 01.01.2017
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
 01.01.2023
+01.01.2024
 01.01.2014
 01.01.2017
 01.01.2023
+01.01.2024
+01.01.2024
 01.01.2017
+01.01.2024
 01.01.2023
+01.01.2024
 01.01.2017
 01.01.2018
+01.01.2024
 01.01.2014
+01.01.2024
 01.01.2017
 01.01.2017
 01.01.2021
 01.01.2023
+01.01.2024
 01.01.2015
 01.01.2017
 01.01.2023
-01.01.2017
-01.01.2023
-01.01.2017
-01.01.2023
-01.01.2017
-01.01.2023
-01.01.2023
-01.01.2017
-01.01.2023
-01.01.2017
-01.01.2023
-01.01.2017
-01.01.2023
-01.01.2015
 
 Änderung
 Erstfassung
@@ -1091,39 +1054,39 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 aufgehoben
 geändert
-geändert
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1134,54 +1097,72 @@ geändert
 Amtsblatt
 ABl. 51/2011
 24/2022
+49/2023
 47/2014
 24/2022
 24/2022
+49/2023
 50/2013
 48/2016
 24/2022
 50/2018
+49/2023
+49/2023
+49/2023
 24/2022
 48/2016
 24/2022
 24/2022
 24/2022
+49/2023
 24/2022
+49/2023
 50/2013
 48/2016
 24/2022
+49/2023
+49/2023
 48/2016
+49/2023
 24/2022
+49/2023
 48/2016
 48/2017
+49/2023
 50/2013
+49/2023
 48/2016
 48/2016
 26/2020
 24/2022
+49/2023
 47/2014
 48/2016
 24/2022
-48/2016
-24/2022
-48/2016
-24/2022
-48/2016
-24/2022
-24/2022
-48/2016
-24/2022
-48/2016
-24/2022
-48/2016
-24/2022
-47/2014
 
 832.10
 
 TG KVV
 
 Element
+§ 9 Abs. 3
+§ 9a
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 3
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 10 Abs. 5
+§ 11 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 2
+§ 12
+§ 12 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
 § 12 Abs. 2
 § 12 Abs. 2
 § 13
@@ -1195,6 +1176,8 @@ Element
 § 14 Abs. 1, 1.
 § 14 Abs. 1, 1.
 § 14 Abs. 1, 1.
+§ 14 Abs. 1, 1.
+§ 14 Abs. 1, 2.
 § 14 Abs. 1, 2.
 § 14 Abs. 1, 2.
 § 14 Abs. 1, 2.
@@ -1208,29 +1191,27 @@ Element
 § 14 Abs. 1, 3.
 § 14 Abs. 1, 3.
 § 14 Abs. 1, 3.
-§ 14 Abs. 1, 3.
-§ 14 Abs. 1, 3.
-§ 14 Abs. 1, 3.
-§ 14 Abs. 1, 3.
-§ 14 Abs. 1, 3.
-§ 14 Abs. 1, 4.
-§ 14 Abs. 1, 4.
-§ 14 Abs. 1, 4.
-§ 14 Abs. 1, 4.
-§ 14 Abs. 1, 4.
-§ 14 Abs. 1, 4.
-§ 14 Abs. 1, 5.
-§ 14 Abs. 1, 5.
-§ 14 Abs. 1, 5.
-§ 14 Abs. 1, 5.
-§ 14 Abs. 1, 5.
-§ 14 Abs. 1, 5.
-§ 14 Abs. 1, 5.
-§ 14 Abs. 1, 5.
-§ 14 Abs. 1, 5.
 
 Beschluss
 29.11.2016
+05.12.2023
+14.06.2022
+29.11.2016
+14.06.2022
+29.11.2016
+14.06.2022
+14.06.2022
+29.11.2016
+14.06.2022
+29.11.2016
+05.12.2023
+14.06.2022
+05.12.2023
+05.12.2023
+29.11.2016
+14.06.2022
+18.11.2014
+29.11.2016
 14.06.2022
 14.06.2022
 18.11.2014
@@ -1243,6 +1224,7 @@ Beschluss
 01.12.2020
 07.12.2021
 29.11.2022
+05.12.2023
 18.11.2014
 24.11.2015
 29.11.2016
@@ -1252,33 +1234,32 @@ Beschluss
 01.12.2020
 07.12.2021
 29.11.2022
+05.12.2023
 18.11.2014
 24.11.2015
 29.11.2016
 28.11.2017
-11.12.2018
-03.12.2019
-01.12.2020
-07.12.2021
-29.11.2022
-10.12.2013
-18.11.2014
-29.11.2016
-28.11.2017
-11.12.2018
-03.12.2019
-10.12.2013
-18.11.2014
-29.11.2016
-28.11.2017
-11.12.2018
-03.12.2019
-01.12.2020
-07.12.2021
-29.11.2022
 
 Inkrafttreten
 01.01.2017
+01.01.2024
+01.01.2023
+01.01.2017
+01.01.2023
+01.01.2017
+01.01.2023
+01.01.2023
+01.01.2017
+01.01.2023
+01.01.2017
+01.01.2024
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2017
+01.01.2023
+01.01.2015
+01.01.2017
 01.01.2023
 01.01.2023
 01.01.2015
@@ -1291,6 +1272,7 @@ Inkrafttreten
 01.01.2021
 01.01.2022
 01.01.2023
+01.01.2024
 01.01.2015
 01.01.2016
 01.01.2017
@@ -1300,33 +1282,32 @@ Inkrafttreten
 01.01.2021
 01.01.2022
 01.01.2023
+01.01.2024
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2014
-01.01.2015
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2014
-01.01.2015
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2023
 
 Änderung
 geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -1345,24 +1326,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -1375,6 +1338,24 @@ geändert
 
 Amtsblatt
 48/2016
+49/2023
+24/2022
+48/2016
+24/2022
+48/2016
+24/2022
+24/2022
+48/2016
+24/2022
+48/2016
+49/2023
+24/2022
+49/2023
+49/2023
+48/2016
+24/2022
+47/2014
+48/2016
 24/2022
 24/2022
 47/2014
@@ -1387,6 +1368,7 @@ Amtsblatt
 49/2020
 49/2021
 48/2022
+49/2023
 47/2014
 48/2015
 48/2016
@@ -1396,35 +1378,38 @@ Amtsblatt
 49/2020
 49/2021
 48/2022
+49/2023
 47/2014
 48/2015
 48/2016
 48/2017
-50/2018
-49/2019
-49/2020
-49/2021
-48/2022
-50/2013
-47/2014
-48/2016
-48/2017
-50/2018
-49/2019
-50/2013
-47/2014
-48/2016
-48/2017
-50/2018
-49/2019
-49/2020
-49/2021
-48/2022
 
 25
 
 832.10
 Element
+§ 14 Abs. 1, 3.
+§ 14 Abs. 1, 3.
+§ 14 Abs. 1, 3.
+§ 14 Abs. 1, 3.
+§ 14 Abs. 1, 3.
+§ 14 Abs. 1, 3.
+§ 14 Abs. 1, 4.
+§ 14 Abs. 1, 4.
+§ 14 Abs. 1, 4.
+§ 14 Abs. 1, 4.
+§ 14 Abs. 1, 4.
+§ 14 Abs. 1, 4.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 5.
 § 14 Abs. 1, 6.
 § 14 Abs. 1, 6.
 § 14 Abs. 1, 6.
@@ -1435,6 +1420,8 @@ Element
 § 14 Abs. 1, 6.
 § 14 Abs. 1, 6.
 § 14 Abs. 1, 6.
+§ 14 Abs. 1, 6.
+§ 14 Abs. 1, 7.
 § 14 Abs. 1, 7.
 § 14 Abs. 1, 7.
 § 14 Abs. 1, 7.
@@ -1447,6 +1434,208 @@ Element
 § 15
 § 15 Abs. 1
 § 15 Abs. 2
+
+26
+
+TG KVV
+
+Beschluss
+11.12.2018
+03.12.2019
+01.12.2020
+07.12.2021
+29.11.2022
+05.12.2023
+10.12.2013
+18.11.2014
+29.11.2016
+28.11.2017
+11.12.2018
+03.12.2019
+10.12.2013
+18.11.2014
+29.11.2016
+28.11.2017
+11.12.2018
+03.12.2019
+01.12.2020
+07.12.2021
+29.11.2022
+05.12.2023
+10.12.2013
+18.11.2014
+24.11.2015
+29.11.2016
+28.11.2017
+11.12.2018
+03.12.2019
+01.12.2020
+07.12.2021
+29.11.2022
+05.12.2023
+10.12.2013
+18.11.2014
+29.11.2016
+28.11.2017
+11.12.2018
+03.12.2019
+01.12.2020
+07.12.2021
+29.11.2022
+05.12.2023
+14.06.2022
+14.06.2022
+18.11.2014
+
+Inkrafttreten
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2014
+01.01.2015
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2014
+01.01.2015
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2014
+01.01.2015
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2023
+01.01.2023
+01.01.2015
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+Amtsblatt
+50/2018
+49/2019
+49/2020
+49/2021
+48/2022
+49/2023
+50/2013
+47/2014
+48/2016
+48/2017
+50/2018
+49/2019
+50/2013
+47/2014
+48/2016
+48/2017
+50/2018
+49/2019
+49/2020
+49/2021
+48/2022
+49/2023
+50/2013
+47/2014
+48/2015
+48/2016
+48/2017
+50/2018
+49/2019
+49/2020
+49/2021
+48/2022
+49/2023
+50/2013
+47/2014
+48/2016
+48/2017
+50/2018
+49/2019
+49/2020
+49/2021
+48/2022
+49/2023
+24/2022
+24/2022
+47/2014
+
+832.10
+
+TG KVV
+
+Element
 § 15 Abs. 2
 § 15 Abs. 2, 1.
 § 15 Abs. 2, 2.
@@ -1471,34 +1660,30 @@ Element
 § 18 Abs. 3
 § 18 Abs. 3
 § 18 Abs. 3
-
-26
-
-TG KVV
+§ 18 Abs. 3
+§ 18 Abs. 3
+§ 18 Abs. 3
+§ 19
+§ 19 Abs. 1
+§ 19 Abs. 1
+§ 19 Abs. 1
+§ 20 Abs. 1
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 2
+§ 20 Abs. 2
+§ 20 Abs. 2
+§ 21
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 22 Abs. 4
+§ 22a
 
 Beschluss
-10.12.2013
-18.11.2014
-24.11.2015
-29.11.2016
-28.11.2017
-11.12.2018
-03.12.2019
-01.12.2020
-07.12.2021
-29.11.2022
-10.12.2013
-18.11.2014
-29.11.2016
-28.11.2017
-11.12.2018
-03.12.2019
-01.12.2020
-07.12.2021
-29.11.2022
-14.06.2022
-14.06.2022
-18.11.2014
 14.06.2022
 14.06.2022
 14.06.2022
@@ -1523,30 +1708,30 @@ Beschluss
 27.11.2012
 10.12.2013
 18.11.2014
+24.11.2015
+29.11.2016
+26.03.2019
+14.06.2022
+10.12.2013
+24.11.2015
+29.11.2016
+10.12.2013
+14.06.2022
+10.12.2013
+18.11.2014
+01.12.2020
+14.06.2022
+14.06.2022
+14.06.2022
+29.11.2016
+14.06.2022
+29.11.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Inkrafttreten
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2014
-01.01.2015
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2015
 01.01.2023
 01.01.2023
 01.01.2023
@@ -1571,30 +1756,30 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2017
+01.04.2019
+01.01.2023
+01.01.2014
+01.01.2016
+01.01.2017
+01.01.2014
+01.01.2023
+01.01.2014
+01.01.2015
+01.01.2021
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2017
+01.01.2023
+01.01.2017
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
 
 Änderung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
 geändert
 eingefügt
 eingefügt
@@ -1619,30 +1804,30 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 
 Amtsblatt
-50/2013
-47/2014
-48/2015
-48/2016
-48/2017
-50/2018
-49/2019
-49/2020
-49/2021
-48/2022
-50/2013
-47/2014
-48/2016
-48/2017
-50/2018
-49/2019
-49/2020
-49/2021
-48/2022
-24/2022
-24/2022
-47/2014
 24/2022
 24/2022
 24/2022
@@ -1667,34 +1852,33 @@ Amtsblatt
 48/2012
 50/2013
 47/2014
+48/2015
+48/2016
+13/2019
+24/2022
+50/2013
+48/2015
+48/2016
+50/2013
+24/2022
+50/2013
+47/2014
+49/2020
+24/2022
+24/2022
+24/2022
+48/2016
+24/2022
+48/2016
+24/2022
+24/2022
+24/2022
+24/2022
+
+27
 
 832.10
-
-TG KVV
-
 Element
-§ 18 Abs. 3
-§ 18 Abs. 3
-§ 18 Abs. 3
-§ 19
-§ 19 Abs. 1
-§ 19 Abs. 1
-§ 19 Abs. 1
-§ 20 Abs. 1
-§ 20 Abs. 1
-§ 20 Abs. 2
-§ 20 Abs. 2
-§ 20 Abs. 2
-§ 20 Abs. 2
-§ 21
-§ 22
-§ 22 Abs. 1
-§ 22 Abs. 1
-§ 22 Abs. 2
-§ 22 Abs. 2
-§ 22 Abs. 3
-§ 22 Abs. 4
-§ 22a
 § 23
 § 24
 § 24
@@ -1719,30 +1903,34 @@ Titel 4.1.
 § 31 Abs. 1, 2.
 § 31 Abs. 2
 § 31 Abs. 3
+§ 39
+§ 39
+§ 39 Abs. 1
+§ 39 Abs. 1
+§ 40 Abs. 2
+§ 41 Abs. 1
+§ 41 Abs. 1
+§ 41 Abs. 2
+§ 42 Abs. 1
+§ 43
+§ 43 Abs. 1
+§ 44
+§ 44 Abs. 1
+§ 44 Abs. 1
+§ 44 Abs. 3
+§ 44 Abs. 4
+§ 44 Abs. 5
+§ 44a
+§ 44b
+§ 44c
+§ 47 Abs. 1
+§ 49
+
+28
+
+TG KVV
 
 Beschluss
-24.11.2015
-29.11.2016
-26.03.2019
-14.06.2022
-10.12.2013
-24.11.2015
-29.11.2016
-10.12.2013
-14.06.2022
-10.12.2013
-18.11.2014
-01.12.2020
-14.06.2022
-14.06.2022
-14.06.2022
-29.11.2016
-14.06.2022
-29.11.2016
-14.06.2022
-14.06.2022
-14.06.2022
-14.06.2022
 14.06.2022
 10.12.2013
 14.06.2022
@@ -1767,30 +1955,30 @@ Beschluss
 20.09.2022
 20.09.2022
 24.10.2017
+02.10.2012
+30.06.2015
+30.06.2015
+15.12.2020
+11.12.2018
+30.06.2015
+11.12.2018
+24.10.2017
+11.12.2018
+11.12.2018
+11.12.2018
+02.10.2012
+30.06.2015
+03.12.2019
+03.12.2019
+03.12.2019
+03.12.2019
+30.06.2015
+03.12.2019
+03.12.2019
+24.10.2017
+24.10.2017
 
 Inkrafttreten
-01.01.2016
-01.01.2017
-01.04.2019
-01.01.2023
-01.01.2014
-01.01.2016
-01.01.2017
-01.01.2014
-01.01.2023
-01.01.2014
-01.01.2015
-01.01.2021
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2017
-01.01.2023
-01.01.2017
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
 01.01.2023
 01.01.2014
 01.01.2023
@@ -1815,30 +2003,30 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2018
+01.01.2013
+01.07.2015
+01.07.2015
+01.01.2021
+01.01.2019
+01.07.2015
+01.01.2019
+01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2013
+01.07.2015
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.07.2015
+01.01.2020
+01.01.2020
+01.01.2018
+01.01.2018
 
 Änderung
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
 aufgehoben
 Titel geändert
 aufgehoben
@@ -1863,30 +2051,30 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
 
 Amtsblatt
-48/2015
-48/2016
-13/2019
-24/2022
-50/2013
-48/2015
-48/2016
-50/2013
-24/2022
-50/2013
-47/2014
-49/2020
-24/2022
-24/2022
-24/2022
-48/2016
-24/2022
-48/2016
-24/2022
-24/2022
-24/2022
-24/2022
 24/2022
 50/2013
 24/2022
@@ -1911,203 +2099,6 @@ Amtsblatt
 38/2022
 38/2022
 43/2017
-
-27
-
-832.10
-Element
-§ 39
-§ 39
-§ 39 Abs. 1
-§ 39 Abs. 1
-§ 40 Abs. 2
-§ 41 Abs. 1
-§ 41 Abs. 1
-§ 41 Abs. 2
-§ 42 Abs. 1
-§ 43
-§ 43 Abs. 1
-§ 44
-§ 44 Abs. 1
-§ 44 Abs. 1
-§ 44 Abs. 3
-§ 44 Abs. 4
-§ 44 Abs. 5
-§ 44a
-§ 44b
-§ 44c
-§ 47 Abs. 1
-§ 49
-§ 49 Abs. 1
-§ 49 Abs. 3
-§ 50 Abs. 2
-§ 54 Abs. 3
-§ 56 Abs. 3
-§ 57 Abs. 1
-§ 57 Abs. 1
-§ 58 Abs. 1
-§ 59 Abs. 6
-§ 60 Abs. 2
-§ 62 Abs. 1, 2.
-§ 63 Abs. 4
-§ 65 Abs. 2
-§ 66 Abs. 1, 7.
-§ 66 Abs. 1, 8.
-§ 67 Abs. 1
-§ 68 Abs. 2
-§ 69 Abs. 1
-§ 69 Abs. 2
-§ 71
-§ 75
-§ 76
-§ 77
-
-28
-
-TG KVV
-
-Beschluss
-02.10.2012
-30.06.2015
-30.06.2015
-15.12.2020
-11.12.2018
-30.06.2015
-11.12.2018
-24.10.2017
-11.12.2018
-11.12.2018
-11.12.2018
-02.10.2012
-30.06.2015
-03.12.2019
-03.12.2019
-03.12.2019
-03.12.2019
-30.06.2015
-03.12.2019
-03.12.2019
-24.10.2017
-24.10.2017
-24.10.2017
-24.10.2017
-11.12.2018
-18.11.2014
-18.11.2014
-18.11.2014
-11.12.2018
-24.10.2017
-11.12.2018
-18.11.2014
-11.12.2018
-18.11.2014
-11.12.2018
-13.09.2016
-13.09.2016
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-14.06.2022
-03.12.2019
-03.12.2019
-05.10.2021
-
-Inkrafttreten
-01.01.2013
-01.07.2015
-01.07.2015
-01.01.2021
-01.01.2019
-01.07.2015
-01.01.2019
-01.01.2018
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2013
-01.07.2015
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.07.2015
-01.01.2020
-01.01.2020
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2019
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2019
-01.01.2018
-01.01.2019
-01.01.2015
-01.01.2019
-01.01.2015
-01.01.2019
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2023
-01.01.2020
-01.01.2020
-01.10.2021
-
-Änderung
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-
-Amtsblatt
 40/2012
 27/2015
 27/2015
@@ -2130,41 +2121,93 @@ Amtsblatt
 49/2019
 43/2017
 43/2017
-43/2017
-43/2017
-50/2018
-47/2014
-47/2014
-47/2014
-50/2018
-43/2017
-50/2018
-47/2014
-50/2018
-47/2014
-50/2018
-37/2016
-37/2016
-47/2014
-47/2014
-47/2014
-47/2014
-24/2022
-49/2019
-49/2019
-40/2021
 
 832.10
 
 TG KVV
 
 Element
+§ 49 Abs. 1
+§ 49 Abs. 3
+§ 50 Abs. 2
+§ 54 Abs. 3
+§ 56 Abs. 3
+§ 57 Abs. 1
+§ 57 Abs. 1
+§ 58 Abs. 1
+§ 59 Abs. 6
+§ 60 Abs. 2
+§ 62 Abs. 1, 2.
+§ 62 Abs. 1, 2.
+§ 62 Abs. 5
+§ 63 Abs. 4
+§ 65 Abs. 2
+§ 66 Abs. 1, 7.
+§ 66 Abs. 1, 8.
+§ 67 Abs. 1
+§ 68 Abs. 2
+§ 69 Abs. 1
+§ 69 Abs. 2
+§ 71
+§ 75
+§ 76
+§ 77
 Anhang 1
 
 Beschluss
+24.10.2017
+24.10.2017
+11.12.2018
+18.11.2014
+18.11.2014
+18.11.2014
+11.12.2018
+24.10.2017
+11.12.2018
+18.11.2014
+11.12.2018
+05.12.2023
+05.12.2023
+18.11.2014
+11.12.2018
+13.09.2016
+13.09.2016
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+14.06.2022
+03.12.2019
+03.12.2019
+05.10.2021
 27.11.2012
 
 Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2019
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2019
+01.01.2018
+01.01.2019
+01.01.2015
+01.01.2019
+01.01.2024
+01.01.2024
+01.01.2015
+01.01.2019
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2023
+01.01.2020
+01.01.2020
+01.10.2021
 01.01.2013
 
 Anhang 1
@@ -2225,15 +2268,37 @@ Anhang 2
 01.01.2019
 
 Anhang 2
-Anhang 2
 
 01.09.2020
-05.10.2021
 
 01.01.2021
-01.10.2021
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 Name und Inhalt
 geändert
 Name und Inhalt
@@ -2256,9 +2321,33 @@ geändert
 Name und Inhalt
 geändert
 Inhalt geändert
-aufgehoben
 
 Amtsblatt
+43/2017
+43/2017
+50/2018
+47/2014
+47/2014
+47/2014
+50/2018
+43/2017
+50/2018
+47/2014
+50/2018
+49/2023
+49/2023
+47/2014
+50/2018
+37/2016
+37/2016
+47/2014
+47/2014
+47/2014
+47/2014
+24/2022
+49/2019
+49/2019
+40/2021
 48/2012
 39/2013
 39/2014
@@ -2274,9 +2363,28 @@ Amtsblatt
 32/2018
 35/2018
 36/2020
-40/2021
 
 29
+
+832.10
+Element
+Anhang 2
+
+30
+
+TG KVV
+
+Beschluss
+05.10.2021
+
+Inkrafttreten
+01.10.2021
+
+Änderung
+aufgehoben
+
+Amtsblatt
+40/2021
 
 832.10
 
