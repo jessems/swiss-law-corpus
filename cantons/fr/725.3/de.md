@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.3"
 title: "Gesetz über die Hundehaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.3/versions/7126/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.3/versions/7839/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6275"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Hundehaltung
 
 (HHG)
 
-vom 02.11.2006 (Fassung in Kraft getreten am 01.01.2022)
+vom 02.11.2006 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -91,15 +91,17 @@ beschliesst:
 
 <sup>1</sup> Als Handel gilt der gewerbsmässige An- und Verkauf, der gewerbsmässige Tausch und die Vermittlung von Hunden. Eine Ausnahme bilden die als gemeinnützig anerkannten Institutionen, die mit der Platzierung von Hunden beauftragt sind.
 
-###### Art. 11 Ausbildnerinnen und Ausbildner
+###### Art. 11 Ausbilderinnen und Ausbilder
 
-<sup>1</sup> Als Hundeausbilderinnen oder -ausbilder gelten Personen, die Hundehalterinnen und -haltern den Sachkundeausweis nach Bundesgesetzgebung ausstellen dürfen.
+<sup>1</sup> Als Hundeausbilderinnen oder -ausbilder gelten Personen, die über eine Ausbildung im Sinne von Artikel 34 dieses Gesetzes verfügen.
 
 ###### Art. 12 Halterinnen und Halter
 
 <sup>1</sup> Als Halterinnen und Halter gelten Personen, die einen Hund vorübergehend oder ständig in ihrer Obhut haben.
 
 <sup>2</sup> Als ordentliche Halterin oder ordentlicher Halter gilt die Person, die tatsächlich und ständig die Verfügungsgewalt und die Obhut über den Hund innehat.
+
+<sup>3</sup> Als neue Halterin oder neuer Halter gilt eine Person, die noch nie einen Hund gehalten hat oder seit zehn Jahren keinen Hund gehalten hat.
 
 ###### Art. 13 Gefährliche Hunde
 
@@ -143,19 +145,7 @@ beschliesst:
 
 ## 4.2 Haltungsbewilligung und -verbot
 
-###### Art. 19 Haltungsbewilligung
-
-<sup>1</sup> Wer einen Hund einer vom Staatsrat bezeichneten Rasse, eines vom Staatsrat bezeichneten Rassetyps oder aus einer Kreuzung mit mindestens einer dieser Rassen züchten, halten, verwenden oder einführen will, benötigt eine Bewilligung. Davon ausgenommen ist das vorübergehende Verbringen in das Kantonsgebiet für einen Aufenthalt von höchstens 90 Tagen, unter der Voraussetzung, dass das Tier an der Leine gehalten wird und einen Maulkorb trägt.
-
-<sup>2</sup> Für die Haltung von mehr als vier über 1 Jahr alten Hunden braucht es unabhängig von deren Rasse eine Bewilligung.
-
-<sup>3</sup> Das Gesuch muss beim Amt mindestens 30 Tage vor der Aufnahme einer Tätigkeit nach Absatz 1 oder 2 oder der Geburt des Hundes eingereicht werden.
-
-<sup>4</sup> Das Amt erteilt die Bewilligung, wenn die Gesuchstellerin oder der Gesuchsteller mindestens 18 Jahre alt ist, den Nachweis erbringt, dass sie oder er die erforderlichen Kenntnisse über die Haltung dieser Hunde und den Umgang mit ihnen hat, und über einen einwandfreien Leumund verfügt.
-
-<sup>5</sup> Das Amt kann an die Bewilligung Auflagen an die Ausbildung der Hundehalterin oder des Hundehalters und an die Erziehung des Hundes knüpfen und Anforderungen an die Haltung festlegen.
-
-<sup>6</sup> …
+###### Art. 19 …
 
 ###### Art. 20 Verbot bestimmter Hunde
 
@@ -252,6 +242,18 @@ beschliesst:
 <sup>3</sup> Der Staatsrat regelt den Zugriff auf die Daten dieser Liste und ihre Verwendung.
 
 ## 4.4 Vorbeugende Massnahmen
+
+###### Art. 28a Theoriekurs und Beurteilung der Führbarkeit
+
+<sup>1</sup> Die neuen Halterinnen und Halter müssen vor der Haltung des Hundes einen obligatorischen Theoriekurs besuchen.
+
+<sup>2</sup> Jeder neu gehaltene Hund wird einer praktischen Beurteilung der Führbarkeit unterzogen. Besteht das Tier die Beurteilung der Führbarkeit nicht, so kann das Amt erzieherische Massnahmen oder Massnahmen für die öffentliche Sicherheit anordnen. Artikel 27 Abs. 1 gilt sinngemäss.
+
+<sup>3</sup> Das Amt kann die Massnahmen nach Artikel 27 ergreifen, wenn der obligatorische Theoriekurs nicht besucht wurde oder wenn der neu gehaltene Hund nicht einer praktischen Beurteilung der Führbarkeit unterzogen wurde.
+
+<sup>4</sup> Der Staatsrat legt die Modalitäten und die möglichen Ausnahmen fest.
+
+<sup>5</sup> Die damit verbundenen Kosten gehen zu Lasten der Hundehalterin oder des Hundehalters.
 
 ###### Art. 29 Sensibilisierung und Information
 
@@ -363,7 +365,7 @@ beschliesst:
 
 ###### Art. 44 Übertretungen
 
-<sup>1</sup> Wer absichtlich gegen die Bestimmungen der Artikel 16, 19 Abs. 1–3, 20 Abs. 1, 21 Abs. 1, 25 Abs. 1, 26 Abs. 3, 31, 34 Abs. 1, 35 Abs. 1 und 39 verstösst, wird mit Busse bestraft.
+<sup>1</sup> Wer absichtlich oder fahrlässig gegen die Bestimmungen der Artikel 16, 20 Abs. 1, 21 Abs. 1 und 3, 25 Abs. 1, 26 Abs. 3, 28a, 31, 34 Abs. 1, 35 Abs. 1 und 39 verstösst, wird mit Busse bestraft.
 
 <sup>2</sup> Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
 
@@ -449,6 +451,14 @@ beschliesst:
 
 <sup>2</sup> Halterinnen und Halter eines Hundes nach Artikel 20 Abs. 1 Bst. c oder eines Hundes, der auf der vom Staatsrat nach Artikel 19 Abs. 1 erlassenen Liste steht, melden ihren Hund innert 3 Monaten nach Inkrafttreten dieses Gesetzes dem Amt. Dieses führt die nötigen Untersuchungen durch und entscheidet innerhalb von 6 Monaten, ob eine Haltebewilligung erteilt werden kann oder welche Massnahmen nach Artikel 27 ergriffen werden müssen.
 
+###### Art. 56a Übergangsrecht – Änderung vom 8. Februar 2023 – Theoriekurs und Beurteilung der Führbarkeit
+
+<sup>1</sup> Die Beurteilung der Führbarkeit gilt für neu gehaltene Hunde, die nach dem Inkrafttreten dieser Änderung geboren werden.
+
+<sup>2</sup> Hunde, für die zuvor eine Haltungsbewilligung mit Sicherheitsauflagen entsprechend ihrer Rasse nötig war, müssen einer offiziellen Beurteilung der Führbarkeit unterzogen werden, die vom Amt innerhalb von zwei Jahren nach Inkrafttreten der Änderung durchgeführt wird.
+
+<sup>3</sup> Hunde, für die zuvor eine Haltungsbewilligung mit Ausbildungsauflagen nötig war, oder Hunde, deren Bewilligungsverfahren entsprechend der Rasse nicht abgeschlossen ist, müssen einer Beurteilung der Führbarkeit unterzogen werden, die von einer Ausbilderin oder einem Ausbilder innerhalb von zwei Jahren nach Inkrafttreten der Änderung durchgeführt wird.
+
 ###### Art. 57 Änderung bisherigen Rechts – Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 <sup>1</sup> Das Einführungsgesetz vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1) wird wie folgt geändert:
@@ -510,6 +520,13 @@ beschliesst:
 | 06.10.2021 | Art. 44d | aufgehoben | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 44e Abs. 1 | geändert | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 44e Abs. 2 | aufgehoben | 01.01.2022 | 2021_120 |
+| 08.02.2023 | Art. 11 | Titel geändert | 01.01.2024 | 2023_013 |
+| 08.02.2023 | Art. 11 Abs. 1 | geändert | 01.01.2024 | 2023_013 |
+| 08.02.2023 | Art. 12 Abs. 3 | eingefügt | 01.01.2024 | 2023_013 |
+| 08.02.2023 | Art. 19 | aufgehoben | 01.01.2024 | 2023_013 |
+| 08.02.2023 | Art. 28a | eingefügt | 01.01.2024 | 2023_013 |
+| 08.02.2023 | Art. 44 Abs. 1 | geändert | 01.01.2024 | 2023_013 |
+| 08.02.2023 | Art. 56a | eingefügt | 01.01.2024 | 2023_013 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -519,15 +536,21 @@ beschliesst:
 | Art. 1 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 7 | geändert | 03.12.2012 | 01.01.2013 | 2012_115 |
 | Art. 11 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
+| Art. 11 | Titel geändert | 08.02.2023 | 01.01.2024 | 2023_013 |
+| Art. 11 Abs. 1 | geändert | 08.02.2023 | 01.01.2024 | 2023_013 |
+| Art. 12 Abs. 3 | eingefügt | 08.02.2023 | 01.01.2024 | 2023_013 |
 | Art. 16 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 19 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
+| Art. 19 | aufgehoben | 08.02.2023 | 01.01.2024 | 2023_013 |
 | Art. 20 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 25 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
+| Art. 28a | eingefügt | 08.02.2023 | 01.01.2024 | 2023_013 |
 | Art. 32 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 33 | aufgehoben | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 34 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 44 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 44 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44 Abs. 1 | geändert | 08.02.2023 | 01.01.2024 | 2023_013 |
 | Art. 44 Abs. 2 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 44a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 44a | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
@@ -544,6 +567,7 @@ beschliesst:
 | Art. 47 | geändert | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 51 | aufgehoben | 16.06.2016 | 01.01.2017 | 2016_082 |
 | Art. 55 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 56a | eingefügt | 08.02.2023 | 01.01.2024 | 2023_013 |
 
 [^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 [^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
