@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/5022/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/5424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 04.04.1954 (Stand 01.01.2021)
+Vom 04.04.1954 (Stand 01.01.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -1639,6 +1639,8 @@ beschliesst:
 - b) den Verkehrswert des enteigneten Rechtes, inbegriffen den Minderwert der verbleibenden Rechte;
 - c) irgendwelche dem Enteigneten in diesem Zusammenhang erwachsenden Nachteile.
 
+<sup>1<sup>bis</sup></sup> Bei der Enteignung von Kulturland im Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991[^77] ist als Verkehrswert zusätzlich zum ermittelten Höchstpreis nach Artikel 66 BGBB[^78] der betriebswirtschaftliche Verlust nach kantonsüblicher Bewirtschaftung zu entschädigen, soweit nicht Realersatz geleistet wird. Der Regierungsrat regelt die Einzelheiten in einer Verordnung und kann sich in dieser auf die Berechnungshilfe der Konferenz der Landwirtschaftsämter oder eine andere anerkannte und gleichwertige Publikation stützen.\*
+
 <sup>2</sup> Die besonderen Vorteile, die dem Enteigneten aus dem Unternehmen erwachsen, sind dabei anzurechnen.
 
 <sup>3</sup> Beträgt die Entschädigung für eine materielle Enteignung mehr als die Hälfte des Verkehrswertes, sind das entschädigungspflichtige Gemeinwesen und der Eigentümer berechtigt, die formelle Enteignung geltend zu machen. Das Verfahren richtet sich nach den §§ 228 ff hievor.\*
@@ -1690,7 +1692,7 @@ beschliesst:
 
 <sup>4</sup> Der Anspruch auf Rückübertragung des Eigentums verjährt ein Jahr nach Ablauf der Frist, im Falle von Absatz 1 litera b in einem Jahr, nachdem der Enteignete von der geplanten Zweckentfremdung Kenntnis erhalten hat.
 
-<sup>5</sup> Über die Rückübertragung und Fristverlängerung entscheidet diejenige Behörde, die die Enteignung bewilligt hat[^77].
+<sup>5</sup> Über die Rückübertragung und Fristverlängerung entscheidet diejenige Behörde, die die Enteignung bewilligt hat[^79].
 
 ###### § 237\* VIII. Materielle Enteignung 1. Grundsatz
 
@@ -1822,7 +1824,7 @@ beschliesst:
 
 ###### § 257 b) Bestehende Waldungen
 
-<sup>1</sup> Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement[^78] verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei Gemeidestrassen der Gemeinderat.\*
+<sup>1</sup> Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement[^80] verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei Gemeidestrassen der Gemeinderat.\*
 
 <sup>2</sup> Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung zu entrichten, die mangels Einigung im Schätzungsverfahren festgelegt wird.\*
 
@@ -1996,8 +1998,8 @@ beschliesst:
 
 <sup>1</sup> Nach kantonalem Recht entsteht mit Fälligkeit der zugrunde liegenden Forderung ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht:\*
 
-- a)\* zugunsten des Staates für die Handänderungssteuer[^79], die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten der Grundbuchvermessung und der Katasterschätzung;
-- b) zugunsten der Gemeinden und ihrer Wasserversorgungsunternehmen für den letzten verfallenen Jahreswasserzins;
+- a)\* zugunsten des Staates für die Handänderungssteuer[^81], die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten der Grundbuchvermessung und der Katasterschätzung;
+- b)\* zugunsten der Gemeinden, der Wasserversorgungsunternehmen sowie der Abwasserbeseitigungsunternehmen für die letzten verfallenen jährlichen Benützungsgebühren;
 - c) in den von der Spezialgesetzgebung bezeichneten Fällen.
 
 ###### § 283<sup>bis</sup>\* 2. Verfahren
@@ -2101,7 +2103,7 @@ beschliesst:
 
 <sup>2</sup> Gegen eine vom Grundbuchamt erlassene Verfügung kann innert 30 Tagen seit Zustellung Beschwerde beim Obergericht erhoben werden.\*
 
-<sup>3</sup> Das Beschwerdeverfahren richtet sich unter Vorbehalt abweichender Vorschriften des Bundesrechts nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 15. November 1970[^80] über das Verfahren vor den Verwaltungsgerichtsbehörden.\*
+<sup>3</sup> Das Beschwerdeverfahren richtet sich unter Vorbehalt abweichender Vorschriften des Bundesrechts nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 15. November 1970[^82] über das Verfahren vor den Verwaltungsgerichtsbehörden.\*
 
 ###### § 299 D. Anmerkung öffentlich-rechtlicher Beschränkungen Art. 962 ZGB\*
 
@@ -2171,7 +2173,7 @@ beschliesst:
 
 <sup>1</sup> Forderungen für Wirtszeche und Forderungen aus dem Kleinverkauf geistiger Getränke sind nach Ablauf von 30 Tagen nicht mehr klagbar; ausgenommen sind die Forderungen für Gastmähler und an logierende Durchreisende sowie an Pensionäre.
 
-###### § 311 [^81]
+###### § 311 [^83]
 
 ###### § 312 B. Grundstückkauf Art. 216 OR I. Öffentliche Beurkundung
 
@@ -2185,7 +2187,7 @@ beschliesst:
 
 ###### § 314 C. Freiwillige Versteigerung Art. 236 OR I. Grundstücke, Handelswaren und Vieh 1. Bewilligung
 
-<sup>1</sup> Wer Handelswaren oder Viehware zur freiwilligen Versteigerung bringen will, bedarf der Bewilligung des Amtschreibers[^82].
+<sup>1</sup> Wer Handelswaren oder Viehware zur freiwilligen Versteigerung bringen will, bedarf der Bewilligung des Amtschreibers[^84].
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn der Versteigerer sein Handelsgeschäft oder seinen Landwirtschaftsbetrieb aufgeben will oder wenn die Versteigerung aus anderen Gründen notwendig erscheint.
 
@@ -2267,7 +2269,7 @@ beschliesst:
 
 ###### § 328 A. Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 
-<sup>1</sup> Vereinbarungen zwischen Verbänden der Arbeitgeber und Arbeitnehmer über Fragen des Arbeitsverhältnisses können nach Massgabe bundesrechtlicher Vorschriften[^83] allgemeinverbindlich erklärt werden.
+<sup>1</sup> Vereinbarungen zwischen Verbänden der Arbeitgeber und Arbeitnehmer über Fragen des Arbeitsverhältnisses können nach Massgabe bundesrechtlicher Vorschriften[^85] allgemeinverbindlich erklärt werden.
 
 <sup>2</sup> Für den Vollzug der bundesrechtlichen Bestimmungen über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen sind der Regierungsrat und das Volkswirtschaftsdepartement zuständig.
 
@@ -2277,7 +2279,7 @@ beschliesst:
 
 ###### § 330 C. Lehrvertrag, Aufsicht über Ausführung
 
-<sup>1</sup> Die Aufsicht über die Ausführung der Bestimmungen über den Lehrvertrag wird durch den Regierungsrat oder das von ihm bezeichnete Departement ausgeübt.[^84]
+<sup>1</sup> Die Aufsicht über die Ausführung der Bestimmungen über den Lehrvertrag wird durch den Regierungsrat oder das von ihm bezeichnete Departement ausgeübt.[^86]
 
 ###### § 331 D. Schlichtung von Streitigkeiten
 
@@ -2527,7 +2529,7 @@ beschliesst:
 
 <sup>1</sup> Auf die im Zeitpunkt des Inkrafttretens des neuen Rechtes hängigen Verfahren finden die neuen Bestimmungen Anwendung.
 
-<sup>2</sup> Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952[^85] ist der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
+<sup>2</sup> Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952[^87] ist der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
 
 ###### § 368<sup>ter</sup>\* B. Aufhebung von Vorschriften
 
@@ -2535,8 +2537,8 @@ beschliesst:
 
 <sup>2</sup> Namentlich sind aufgehoben:
 
-- a) die §§ 72-106 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^86];
-- b) die Verordnung zur Einführung des Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches (Revision des Adoptionsrechts; Bezeichnung der zuständigen kantonalen Behörden) vom 14. November 1972[^87];
+- a) die §§ 72-106 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^88];
+- b) die Verordnung zur Einführung des Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches (Revision des Adoptionsrechts; Bezeichnung der zuständigen kantonalen Behörden) vom 14. November 1972[^89];
 - c) die Weisung des Obergerichtes vom 20. August 1973 über die Anwendung des summarischen Verfahrens für Begehren nach Artikel 321, 321a und 321b des Bundesgesetzes vom 30. Juni 1972 über die Änderung des Schweizerischen Zivilgesetzbuches, in Kraft seit 1. April 1973, das Adoptionswesens betreffend.
 
 ###### § 368<sup>quater</sup>\* C. Änderung und Ergänzung der ZPO
@@ -2591,7 +2593,7 @@ beschliesst:
 
 ###### § 370 B. Eisenbahntransportgesetz
 
-<sup>1</sup> Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893[^88].
+<sup>1</sup> Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893[^90].
 
 <sup>2</sup> Mit der Feststellung des Tatbestandes nach Artikel 24 des Transportgesetzes kann der Amtsgerichtspräsident in geringfügigen Fällen den Friedensrichter betrauen.
 
@@ -2611,10 +2613,10 @@ beschliesst:
 
 - a) das Gesetz vom 10. Dezember 1911 über die Einführung des Schweizerischen Zivilgesetzbuches mit den durch das Gesetz vom 2. Mai 1926 vorgenommenen Änderungen, unter Vorbehalt von § 363 dieses Gesetzes und mit Ausnahme der Bestimmungen über das summarische Verfahren (§§ 3-5), die besonderen Prozessverfahren für Ehescheidung (§§ 46-60), Feststellung der Vaterschaft (§§ 100-114 und 116) und Entmündigung (§§ 136-143), die bis zum Inkrafttreten der neuen Zivilprozessordnung in Kraft bleiben, und der in § 363 Absatz 3 dieses Gesetzes genannten Bestimmungen;
 - b) das Gesetz über den Betrieb von Geld- und Betreibungsgeschäften (Wuchergesetz) vom 19. Januar 1879;
-- c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906[^89];
+- c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906[^91];
 - d) die Verordnung des Kantonsrates vom 1. Juni 1937 über die Einführung des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel XXIV bis XXXIII des Obligationenrechtes;
-- e) die Verordnung des Regierungsrates vom 30. Juni 1942[^90] über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und 9;
-- f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919.[^91]
+- e) die Verordnung des Regierungsrates vom 30. Juni 1942[^92] über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und 9;
+- f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919.[^93]
 
 ###### § 374 F. Inkrafttreten
 
@@ -3236,6 +3238,8 @@ GS 79, 186
 | 05.11.2019 | 01.03.2020 | § 331 Abs. 1 | geändert | GS 2019, 45 |
 | 09.09.2020 | 01.01.2021 | Titel 6.2.11. | aufgehoben | GS 2020, 53 |
 | 09.09.2020 | 01.01.2021 | § 352 | aufgehoben | GS 2020, 53 |
+| 06.09.2023 | 01.01.2024 | § 232 Abs. 1<sup>bis</sup> | eingefügt | GS 2023, 37 |
+| 06.09.2023 | 01.01.2024 | § 283 Abs. 1, b) | geändert | GS 2023, 37 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3708,6 +3712,7 @@ GS 79, 186
 | § 227<sup>ter</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
 | § 227<sup>quater</sup> | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 230 | 04.05.1997 | 01.07.1997 | totalrevidiert | - |
+| § 232 Abs. 1<sup>bis</sup> | 06.09.2023 | 01.01.2024 | eingefügt | GS 2023, 37 |
 | § 232 Abs. 3 | 17.05.1992 | 01.07.1992 | eingefügt | - |
 | § 232<sup>bis</sup> | 03.12.1978 | 01.07.1979 | eingefügt | - |
 | § 233<sup>bis</sup> | 03.12.1978 | 01.07.1979 | eingefügt | - |
@@ -3753,6 +3758,7 @@ GS 79, 186
 | § 283 | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 19 |
 | § 283 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
 | § 283 Abs. 1, a) | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
+| § 283 Abs. 1, b) | 06.09.2023 | 01.01.2024 | geändert | GS 2023, 37 |
 | § 283<sup>bis</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 19 |
 | § 284 | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 19 |
 | § 284 Abs. 1, c) | 20.05.1979 | 01.01.1980 | geändert | - |
@@ -3924,18 +3930,20 @@ GS 79, 186
 [^74]: SR 272.
 [^75]: SR 272.
 [^76]: Heute das Verwaltungsgericht.
-[^77]: Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
-[^78]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-[^79]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
-[^80]: BGS 124.11
-[^81]: Aufgehoben durch Art. 227 a-i OR.
-[^82]: Fassung vom 20. Mai 1979.
-[^83]: Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 (SR 221.215.311).
-[^84]: Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. § 33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
-[^85]: SR 141.0.
-[^86]: GS 79, 186.
-[^87]: GS 85, 1063.
-[^88]: Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11. März 1948 (SR 742.40).
-[^89]: Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
-[^90]: GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
-[^91]: Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
+[^77]: SR 211.412.11.
+[^78]: SR 211.412.11.
+[^79]: Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
+[^80]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+[^81]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
+[^82]: BGS 124.11
+[^83]: Aufgehoben durch Art. 227 a-i OR.
+[^84]: Fassung vom 20. Mai 1979.
+[^85]: Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 (SR 221.215.311).
+[^86]: Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. § 33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
+[^87]: SR 141.0.
+[^88]: GS 79, 186.
+[^89]: GS 85, 1063.
+[^90]: Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11. März 1948 (SR 742.40).
+[^91]: Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
+[^92]: GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
+[^93]: Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
