@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/815"
 title: "Ordinanza del 7 novembre 2012 sulla protezione extraprocessuale dei testimoni (OPTes)"
 short: "OPTes"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-815-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2012-815-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione extraprocessuale dei testimoni
 
 (OPTes)
 
-del 7 novembre 2012 (Stato 1° settembre 2023)
+del 7 novembre 2012 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -69,11 +69,11 @@ La corrispondenza con il Servizio di protezione dei testimoni avviene:
 - c. mediante il competente corpo cantonale di polizia;
 - d. elettronicamente o via fax con una trasmissione cifrata o protetta.
 
-<sup>2</sup> Per il resto si applicano le disposizioni dell’ordinanza del 4 luglio 2007[^4] sulla protezione delle informazioni.
+<sup>2</sup> Per il resto si applicano le disposizioni dell’ordinanza dell’8 novembre 2023[^4] sulla sicurezza delle informazioni.[^5]
 
 # Sezione 3: Fine del programma di protezione dei testimoni
 
-###### Art. 5 Fine su richiesta della persona da proteggere[^5]
+###### Art. 5 Fine su richiesta della persona da proteggere[^6]
 
 <sup>1</sup> Se intende porre fine al programma di protezione dei testimoni, la persona da proteggere deve presentare una domanda scritta e firmata di proprio pugno al Servizio di protezione dei testimoni.
 
@@ -81,15 +81,15 @@ La corrispondenza con il Servizio di protezione dei testimoni avviene:
 
 <sup>3</sup> Alla persona da proteggere è concesso un periodo di riflessione di 30 giorni. Se la persona da proteggere e il Servizio di protezione dei testimoni concordano sulla fine del programma di protezione dei testimoni, il periodo di riflessione può terminare al più presto dopo 10 giorni.
 
-<sup>4</sup> Al termine del periodo di riflessione il direttore dell’Ufficio federale di polizia pone fine al programma di protezione dei testimoni.[^6]
+<sup>4</sup> Al termine del periodo di riflessione il direttore dell’Ufficio federale di polizia pone fine al programma di protezione dei testimoni.[^7]
 
-###### Art. 5a[^7] Fine su richiesta del Servizio di protezione dei testimoni
+###### Art. 5a[^8] Fine su richiesta del Servizio di protezione dei testimoni
 
 <sup>1</sup> Se la persona interessata non è più minacciata o viola gli obblighi concordati, il direttore dell’Ufficio federale di polizia pone fine, su richiesta del Servizio di protezione dei testimoni, al programma di protezione dei testimoni.
 
 <sup>2</sup> Fino a quando un procedimento penale non è chiuso con decisione passata in giudicato, prima di porre fine al programma di protezione dei testimoni occorre consultare chi dirige il procedimento; se il procedimento si trova nella procedura dibattimentale o in quella di ricorso, occorre consultare anche il pubblico ministero.
 
-###### Art. 5b[^8] Comunicazione della fine
+###### Art. 5b[^9] Comunicazione della fine
 
 Il Servizio di protezione dei testimoni notifica la fine del programma di protezione dei testimoni alla persona interessata mediante decisione. La notifica avviene in presenza della persona interessata. Se ciò non è possibile, il Servizio di protezione dei testimoni cerca di informare in altro modo la persona interessata della fine del programma.
 
@@ -129,7 +129,7 @@ Hanno accesso a ZEUSS esclusivamente:
 Per adempiere i compiti di cui all’articolo 26 LPTes, in ZEUSS sono trattati i dati seguenti:
 
 - a. le generalità complete e gli altri dati necessari della persona da proteggere, nonché delle persone ad essa vicine, che devono essere raccolti nell’ambito dell’esame della richiesta di cui all’articolo 7 LPTes;
-- b. le generalità complete delle persone che hanno facoltà di non deporre secondo l’articolo 168 capoversi 1 e 3 CPP[^9];
+- b. le generalità complete delle persone che hanno facoltà di non deporre secondo l’articolo 168 capoversi 1 e 3 CPP[^10];
 - c. le generalità complete dell’autore della minaccia e delle persone ad esso vicine, nonché informazioni su procedimenti penali conclusi e in corso e su procedure di polizia concernenti tali persone;
 - d. le informazioni necessarie su debitori e creditori della persona da proteggere, in particolare le generalità complete delle persone fisiche e i nomi delle persone giuridiche;
 - e. le informazioni necessarie su persone giuridiche o fisiche con cui la persona da proteggere intrattiene contatti professionali o stretti legami sociali, in particolare le generalità complete delle persone fisiche e i nomi delle persone giuridiche, nonché le circostanze e i rapporti alla base di tali contatti e legami;
@@ -183,7 +183,7 @@ In occasione di ogni trasmissione di dati il Servizio di protezione dei testimon
 - a. sulla natura, l’affidabilità e l’attualità dei dati registrati in ZEUSS;
 - b. sulle restrizioni d’uso dei dati e sul fatto che il Servizio di protezione dei testimoni si riserva il diritto di informarsi in merito all’impiego di tali dati.
 
-<sup>4</sup> Il trattamento dei dati da parte del destinatario sottostà alle disposizioni dell’ordinanza del 4 luglio 2007[^10] sulla protezione delle informazioni.
+<sup>4</sup> Il trattamento dei dati da parte del destinatario sottostà alle disposizioni dell’ordinanza dell’8 novembre 2023[^11] sulla sicurezza delle informazioni.[^12]
 
 <sup>5</sup> La trasmissione di dati, il destinatario, l’oggetto e il motivo della richiesta d’informazione devono essere registrati in ZEUSS.
 
@@ -191,7 +191,7 @@ In occasione di ogni trasmissione di dati il Servizio di protezione dei testimon
 
 <sup>1</sup> Ogni trattamento di dati in ZEUSS è registrato.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^11]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^13]
 
 <sup>3</sup> Esse sono accessibili esclusivamente agli organi responsabili del rispetto delle prescrizioni sulla protezione dei dati.
 
@@ -209,9 +209,9 @@ In occasione di ogni trasmissione di dati il Servizio di protezione dei testimon
 
 Per garantire la sicurezza dei dati si applicano:
 
-- a.[^12] l’ordinanza del 31 agosto 2022[^13] sulla protezione dei dati;
-- b.[^14] l’ordinanza del 27 maggio 2020[^15] sui ciber-rischi;
-- c.[^16] ...
+- a.[^14] l’ordinanza del 31 agosto 2022[^15] sulla protezione dei dati;
+- b.[^16] l’ordinanza dell’8 novembre 2023[^17] sulla sicurezza delle informazioni;
+- c.[^18] ...
 
 <sup>2</sup> Il Servizio di protezione dei testimoni adotta le ulteriori misure organizzative e tecniche necessarie per impedire che persone non autorizzate accedano ai dati.
 
@@ -233,9 +233,9 @@ Per garantire la sicurezza dei dati si applicano:
 
 <sup>3</sup> Informa l’autorità richiedente, dopo essersi consultato con essa, in merito ai costi previsti nel caso in questione.
 
-###### Art. 18[^17]
+###### Art. 18[^19]
 
-###### Art. 19[^18] Spese di gestione del Servizio di protezione dei testimoni
+###### Art. 19[^20] Spese di gestione del Servizio di protezione dei testimoni
 
 <sup>1</sup> Il Dipartimento federale di giustizia e polizia concorda con i Cantoni la ripartizione delle spese di gestione del Servizio di protezione dei testimoni.
 
@@ -252,7 +252,7 @@ Sono considerate spese di gestione del Servizio di protezione dei testimoni:
 - e. le restanti spese di gestione;
 - f. gli ammortamenti su nuovi acquisti e acquisti di sostituzione.
 
-###### Art. 20[^19] Prestazioni di consulenza e di sostegno di ampia portata
+###### Art. 20[^21] Prestazioni di consulenza e di sostegno di ampia portata
 
 <sup>1</sup> Per prestazioni di consulenza e di sostegno di ampia portata ai sensi dell’articolo 35 capoverso 1 LPTes s’intendono le prestazioni di cui all’articolo 23 capoverso 1 lettera e LPTes la cui entità, durata, natura o complessità superano ampiamente la misura consueta delle prestazioni fornite alle autorità cantonali nel quadro dell’assistenza amministrativa generale in materia di polizia.
 
@@ -263,17 +263,17 @@ Esse possono comprendere in particolare le prestazioni seguenti:
 - a. gli impieghi di collaboratori del Servizio di protezione dei testimoni per fornire consulenza e sostegno all’autorità richiedente;
 - b. le prestazioni di terzi quali la locazione di veicoli o gli alloggi.
 
-###### Art. 21[^20] Indennizzo delle prestazioni di consulenza e di sostegno di ampia portata
+###### Art. 21[^22] Indennizzo delle prestazioni di consulenza e di sostegno di ampia portata
 
 <sup>1</sup> Le prestazioni del Servizio di protezione dei testimoni ai sensi dell’articolo 20 capoverso 2 lettera a sono indennizzate in base a una tariffa di 150 franchi per persona e per ora; l’indennizzo massimo per persona e per giorno è tuttavia di 1000 franchi.
 
 <sup>2</sup> Per le prestazioni di terzi è indennizzato l’importo da essi fatturato.
 
-###### Art. 22[^21] Prestazioni di consulenza e di sostegno di ampia portata fornite prima dell’attuazione di programmi di protezione dei testimoni
+###### Art. 22[^23] Prestazioni di consulenza e di sostegno di ampia portata fornite prima dell’attuazione di programmi di protezione dei testimoni
 
 Se una persona da proteggere è ammessa a un programma di protezione dei testimoni, le prestazioni di consulenza e di sostegno di ampia portata fornite in precedenza dal Servizio di protezione dei testimoni non sono fatturate. Sono fatte salve le prestazioni di terzi ai sensi dell’articolo 20 capoverso 2 lettera b.
 
-###### Art. 23[^22] Computo delle prestazioni indennizzate
+###### Art. 23[^24] Computo delle prestazioni indennizzate
 
 Le prestazioni di consulenza e di sostegno indennizzate dai Cantoni sono detratte dalle spese di gestione dovute dal Cantone in questione.
 
@@ -284,7 +284,7 @@ Le prestazioni di consulenza e di sostegno indennizzate dai Cantoni sono detratt
 L’Ufficio federale di polizia rilascia le fatture:
 
 - a. per le spese generate dal programma di protezione dei testimoni (art. 34 cpv. 1 LPTes): direttamente all’autorità richiedente;
-- b.[^23] per le spese di gestione dovute (art. 34 cpv. 3 LPTes): direttamente alle autorità cantonali competenti;
+- b.[^25] per le spese di gestione dovute (art. 34 cpv. 3 LPTes): direttamente alle autorità cantonali competenti;
 - c. per le prestazioni di consulenza e di sostegno di ampia portata (art. 35 cpv. 1 LPTes): direttamente all’autorità richiedente.
 
 <sup>2</sup>
@@ -292,7 +292,7 @@ L’Ufficio federale di polizia rilascia le fatture:
 Il Servizio di protezione dei testimoni allega alle fatture:
 
 - a. un rendiconto dei costi generati dal caso specifico;
-- b.[^24] un conteggio delle spese di gestione dovute;
+- b.[^26] un conteggio delle spese di gestione dovute;
 - c. un elenco delle prestazioni di cui all’articolo 20 capoverso 2 con indicazione della durata dell’impiego e del numero di persone impiegate.
 
 <sup>3</sup> La fatturazione alle autorità interessate avviene nell’anno civile in cui sono stati generati i costi o fornite le prestazioni.
@@ -315,30 +315,32 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^25]
+...[^27]
 
 [^1]: RS 312.2
 [^2]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^3]: RS 312.0
-[^4]: RS 510.411
-[^5]: Introdotto dal n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^6]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^7]: Introdotto dal n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^4]: RS 128.1
+[^5]: Nuovo testo giusta l’all. 2 n. II 13 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^6]: Introdotto dal n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^7]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^8]: Introdotto dal n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^9]: RS 312.0
-[^10]: RS 510.411
-[^11]: Nuovo testo giusta l’all. 2 n. II 36 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^12]: Nuovo testo giusta l’all. 2 n. II 36 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^13]: RS 235.11
-[^14]: Nuovo testo giusta l’all. n. 14 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^15]: RS 120.73
-[^16]: Abrogata dall’all. n. 14 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^17]: Abrogato dal n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
-[^18]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^19]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^9]: Introdotto dal n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^10]: RS 312.0
+[^11]: RS 128.1
+[^12]: Nuovo testo giusta l’all. 2 n. II 13 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^13]: Nuovo testo giusta l’all. 2 n. II 36 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^14]: Nuovo testo giusta l’all. 2 n. II 36 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^15]: RS 235.11
+[^16]: Nuovo testo giusta l’all. 2 n. II 13 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^17]: RS 128.1
+[^18]: Abrogata dall’all. n. 14 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^19]: Abrogato dal n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
 [^20]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^21]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^22]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^23]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^24]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^25]: Le mod. possono essere consultate alla RU 2012 6731.
+[^25]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^26]: Nuovo testo giusta il n. I 7 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^27]: Le mod. possono essere consultate alla RU 2012 6731.
