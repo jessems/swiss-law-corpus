@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Federal Act of 24 March 2006 on Radio and Television (RTVA)"
 short: "RTVA"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2007-150-20230901-en-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2007-150-20240101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Radio and Television
 
 (RTVA)
 
-of 24 March 2006 (Status as of 1 September 2023)
+of 24 March 2006 (Status as of 1 January 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -112,20 +112,20 @@ The Federal Council may require television broadcasters, within a framework of p
 - a. to reserve a substantial proportion of the relevant broadcasting time for Swiss and other European works;
 - b. to reserve an appropriate amount of broadcasting time or programme costs in their television programme services for the broadcasting of Swiss and European works by independent producers.
 
-<sup>2</sup> Television broadcasters with a national or regional-language programme service which broadcast films in their programme service must spend at least 4 per cent of their gross revenue on the purchase, production or co-production of Swiss films or pay a corresponding support fee not exceeding 4 per cent. This obligation also applies to broadcasters of a national or regional-language programme service window in a foreign television programme service which broadcasts films. However, it does not apply to the SRG SSR.[^14]
+<sup>2</sup> The requirement that television broadcasters which broadcast films in their programme service spend part of their revenues on independent Swiss film production is governed by the Film Act of 14 December 2001[^14].[^15]
 
 <sup>3</sup> Television broadcasters with a national or regional-language programme service must prepare an appropriate proportion of programmes in a form suitable for the hard of hearing and the visually impaired.
 
-<sup>4</sup> Licensed regional television broadcasters shall subtitle their main information programmes. The Federal Council shall determine the extent of this obligation. The cost of processing programmes for persons hard of hearing is funded in full from the radio and television fee (Art. 68*a*).[^15]
+<sup>4</sup> Licensed regional television broadcasters shall subtitle their main information programmes. The Federal Council shall determine the extent of this obligation. The cost of processing programmes for persons hard of hearing is funded in full from the radio and television fee (Art. 68*a*).[^16]
 
 ###### Art. 8 Publication obligations
 
 <sup>1</sup>
 
-SRG SSR and the broadcasters with a licence under Article 38 paragraph 1 letter a or Article 43 paragraph 1 letter a must:[^16]
+SRG SSR and the broadcasters with a licence under Article 38 paragraph 1 letter a or Article 43 paragraph 1 letter a must:[^17]
 
 - a. insert in their programme services without delay urgent police messages which are indispensable to the maintenance of public order and safety or the safety of persons, as well as official alerts and instructions;
-- b.[^17] inform the public of decisions of the Confederation which are published urgently under Article 7 paragraph 3 of the Publications Act of 18 June 2004[^18] (PublA) or by means of extraordinary publication under Article 7 paragraph 4 PublA.
+- b.[^18] inform the public of decisions of the Confederation which are published urgently under Article 7 paragraph 3 of the Publications Act of 18 June 2004[^19] (PublA) or by means of extraordinary publication under Article 7 paragraph 4 PublA.
 
 <sup>2</sup> The authority requiring the broadcasts in accordance with paragraph 1 is responsible for them.
 
@@ -148,8 +148,8 @@ SRG SSR and the broadcasters with a licence under Article 38 paragraph 1 letter 
 Advertising for the following is prohibited:
 
 - a. tobacco goods;
-- b.[^19] alcoholic beverages which are subject to the Alcohol Act of 21 June 1932[^20]; the Federal Council shall impose further restrictions for the protection of health and young people;
-- c.[^21] ...
+- b.[^20] alcoholic beverages which are subject to the Alcohol Act of 21 June 1932[^21]; the Federal Council shall impose further restrictions for the protection of health and young people;
+- c.[^22] ...
 - d. political parties, persons holding political office or candidates for such offices and matters which are the subject of a popular vote;
 - e. religious beliefs and the institutions and persons representing them.
 
@@ -157,7 +157,7 @@ Advertising for the following is prohibited:
 
 The following are prohibited:
 
-- a. advertising for therapeutic products in accordance with the Federal Act of 15 December 2000[^22] on Therapeutic Products;
+- a. advertising for therapeutic products in accordance with the Federal Act of 15 December 2000[^23] on Therapeutic Products;
 - b. sales offers for therapeutic products and medical treatments.
 
 <sup>3</sup> Surreptitious advertising and subliminal advertising are prohibited.
@@ -177,7 +177,7 @@ Advertising which:
 
 <sup>1</sup> Advertising must as a principle be inserted between individual programmes and must be broadcast in blocks. The Federal Council determines when deviations from this principle are possible. Deviations may not prejudice the integrity and the value of the programme concerned.
 
-<sup>2</sup> Advertising may not in principle occupy more than 20 per cent of one hour’s transmission time. The Federal Council shall determine the exceptions.[^23]
+<sup>2</sup> Advertising may not in principle occupy more than 20 per cent of one hour’s transmission time. The Federal Council shall determine the exceptions.[^24]
 
 <sup>3</sup>
 
@@ -215,15 +215,15 @@ When determining deviations from the principles in paragraphs 1 and 2, the Feder
 
 <sup>1</sup> Advertising is prohibited in the radio programme services of the SRG SSR. The Federal Council may provide for exceptions for self-promotion.
 
-<sup>2</sup> ...[^24]
+<sup>2</sup> ...[^25]
 
-<sup>3</sup> The Federal Council may partially or wholly restrict advertising and sponsorship in the SRG SSR’s radio and television programme services and in other journalistic services which are necessary for the fulfilment of its programme service mandate and which are financed by the radio and television fees[^25] (Art. 25 para. 3 let. b).
+<sup>3</sup> The Federal Council may partially or wholly restrict advertising and sponsorship in the SRG SSR’s radio and television programme services and in other journalistic services which are necessary for the fulfilment of its programme service mandate and which are financed by the radio and television fees[^26] (Art. 25 para. 3 let. b).
 
 ### Section 4 Notification, Information, Reporting and Recording Obligations
 
 ###### Art. 15 Notification of revenue from advertising and sponsorship
 
-Licensed broadcasters of Swiss programme services must notify OFCOM[^26] of the gross revenue from advertising and sponsorship.
+Licensed broadcasters of Swiss programme services must notify OFCOM[^27] of the gross revenue from advertising and sponsorship.
 
 ###### Art. 16 Notification of holdings
 
@@ -231,7 +231,7 @@ Broadcasters of Swiss programme services must notify OFCOM of any changes in cap
 
 ###### Art. 17 Obligation to provide information
 
-<sup>1</sup> Broadcasters are obliged to provide the licensing and supervisory authorities free of charge with the information and to produce the documents that the authorities require for their supervisory activity and for the assessment of any risks to diversity of opinion and programming (Art. 74 and 75).[^27]
+<sup>1</sup> Broadcasters are obliged to provide the licensing and supervisory authorities free of charge with the information and to produce the documents that the authorities require for their supervisory activity and for the assessment of any risks to diversity of opinion and programming (Art. 74 and 75).[^28]
 
 <sup>2</sup>
 
@@ -242,9 +242,9 @@ The obligation to provide information also applies to legal and natural persons:
 - c. which produce a major part of the programme service concerned for the broadcaster;
 - d. which organise a public event in accordance with Article 72;
 - e. which are active in the radio and television market and which occupy a dominant position in one or more media-related markets;
-- f.[^28] that are active in one or more media-relevant markets in terms of Article 74 in which a risk to diversity of opinion and programming is assessed insofar as the information is required to assess a dominant position in the market.
+- f.[^29] that are active in one or more media-relevant markets in terms of Article 74 in which a risk to diversity of opinion and programming is assessed insofar as the information is required to assess a dominant position in the market.
 
-<sup>3</sup> The right to refuse to provide information or produce documents is governed by Article 16 of the Federal Act of 20 December 1968[^29]<sup><sup></sup></sup> on Administrative Procedure (APA).
+<sup>3</sup> The right to refuse to provide information or produce documents is governed by Article 16 of the Federal Act of 20 December 1968[^30]<sup><sup></sup></sup> on Administrative Procedure (APA).
 
 ###### Art. 18 Annual report and annual accounts
 
@@ -269,7 +269,7 @@ OFCOM produces statistics in cooperation with the Federal Statistical Office. Th
 
 <sup>4</sup> The Federal Council regulates the details; in particular, it lays down the principles regarding data collection, individual surveys, the use of the collected data and the publication of statistical results.
 
-###### Art. 20[^30] Recording and retention of programmes and contributions as part of the other journalistic services from SRG SSR
+###### Art. 20[^31] Recording and retention of programmes and contributions as part of the other journalistic services from SRG SSR
 
 <sup>1</sup> Broadcasters of Swiss programme services must record all programmes and keep the recordings and the relevant material and documentation for at least four months. The Federal Council may exempt certain categories of broadcasters from this obligation.
 
@@ -283,7 +283,7 @@ OFCOM produces statistics in cooperation with the Federal Statistical Office. Th
 
 <sup>2</sup> The Federal Council determines which programme services must be conserved and regulates the compensation of broadcasters as well as the delivery, archiving and availability of recordings. In particular, it may issue technical regulations concerning the nature and format of the data media and designate the bodies which coordinate the necessary work and select the programme services to be conserved.
 
-<sup>3</sup> Where the revenue from the charge for accessing the recorded programme services and for their continued use is not sufficient, the expenditure of the bodies under paragraph 2 and the compensation for broadcasters in accordance with paragraph 1 is financed from the radio and television fee.[^31]
+<sup>3</sup> Where the revenue from the charge for accessing the recorded programme services and for their continued use is not sufficient, the expenditure of the bodies under paragraph 2 and the compensation for broadcasters in accordance with paragraph 1 is financed from the radio and television fee.[^32]
 
 <sup>4</sup> In order to assure the long-term use of the archives, the Federal Council may take support measures for the conservation of the corresponding playback equipment.
 
@@ -291,7 +291,7 @@ OFCOM produces statistics in cooperation with the Federal Statistical Office. Th
 
 ###### Art. 22
 
-<sup>1</sup> Licensed broadcasters of Swiss programme services pay an annual fee for their licence. The revenue from the licence fee is used primarily to promote research projects in the radio and television sector (Art. 77), and secondarily for new broadcasting technologies (Art. 58).[^32]
+<sup>1</sup> Licensed broadcasters of Swiss programme services pay an annual fee for their licence. The revenue from the licence fee is used primarily to promote research projects in the radio and television sector (Art. 77), and secondarily for new broadcasting technologies (Art. 58).[^33]
 
 <sup>2</sup> The fee amounts to a maximum of 1 per cent of the gross revenue from advertising and sponsorship. The Federal Council determines the amount of the fee and an exemption amount.
 
@@ -342,9 +342,9 @@ The licence determines in particular:
 - b. the scope of the further editorial programming which is necessary to fulfil the programme service mandate at the level of the linguistic region, as well as at national and international level and which is financed from radio and television fees;
 - c. the details of the inclusion of Swiss literature, music and film in accordance with Article 24 paragraph 4 letter b; it may set down corresponding minimum quotas.
 
-<sup>4</sup> The SRG SSR may offer certain programme services in cooperation with other broadcasters. The cooperation is regulated in agreements which require the consent of the Federal Department of the Environment, Transport, Energy and Communications (DETEC).[^33]
+<sup>4</sup> The SRG SSR may offer certain programme services in cooperation with other broadcasters. The cooperation is regulated in agreements which require the consent of the Federal Department of the Environment, Transport, Energy and Communications (DETEC).[^34]
 
-<sup>5</sup> DETEC[^34] may amend individual provisions of the licence before its term expires if the actual or legal conditions have changed and the amendment is necessary to safeguard important interests. The SRG SSR will be paid appropriate compensation.
+<sup>5</sup> DETEC[^35] may amend individual provisions of the licence before its term expires if the actual or legal conditions have changed and the amendment is necessary to safeguard important interests. The SRG SSR will be paid appropriate compensation.
 
 <sup>6</sup>
 
@@ -359,7 +359,7 @@ DETEC may restrict the SRG SSR’s licence or partially suspend it if:
 
 <sup>1</sup> The SRG SSR is prohibited from broadcasting regional programme services.
 
-<sup>2</sup> The SRG SSR may with the approval of DETEC insert time-limited regional windows in its radio programme services. Sponsorship is prohibited in such windows. These regional windows must be limited to a maximum of one hour per day.[^35]
+<sup>2</sup> The SRG SSR may with the approval of DETEC insert time-limited regional windows in its radio programme services. Sponsorship is prohibited in such windows. These regional windows must be limited to a maximum of one hour per day.[^36]
 
 ###### Art. 27 Programme production
 
@@ -428,11 +428,11 @@ The SRG SSR is mainly financed by radio and television fees. Other sources of fi
 
 <sup>1</sup> The SRG SSR and the undertakings controlled by it shall conduct their financial accounting in accordance with the recognised principles of best practice. They shall conduct themselves cost-effectively, use their resources in accordance with the provisions and ensure the long-term maintenance of their assets with regard to the fulfilment of their mandate.
 
-<sup>2</sup> The SRG SSR shall use the share of fees[^36] allocated to it solely to cover the costs resulting from the broadcasting of radio and television programme services and the costs of the other journalistic services (Art. 25 para. 3 let. b).
+<sup>2</sup> The SRG SSR shall use the share of fees[^37] allocated to it solely to cover the costs resulting from the broadcasting of radio and television programme services and the costs of the other journalistic services (Art. 25 para. 3 let. b).
 
-<sup>3</sup> If it ceases to carry out an activity that was a major element when the fees were set, DETEC may require SRG SSR to build up reserves in the amount of the corresponding sum, which will be taken into account during the subsequent fee adjustment.[^37]
+<sup>3</sup> If it ceases to carry out an activity that was a major element when the fees were set, DETEC may require SRG SSR to build up reserves in the amount of the corresponding sum, which will be taken into account during the subsequent fee adjustment.[^38]
 
-<sup>4</sup> The Federal Council shall ensure that the provisions of Article 6*a* paragraphs 1–5 of the Federal Personnel Act of 24 March 2000[^38] are applied accordingly in the SRG SSR and in the undertakings controlled by it for the members of the managing bodies, members of management staff and other personnel who are remunerated in a similar way.
+<sup>4</sup> The Federal Council shall ensure that the provisions of Article 6*a* paragraphs 1–5 of the Federal Personnel Act of 24 March 2000[^39] are applied accordingly in the SRG SSR and in the undertakings controlled by it for the members of the managing bodies, members of management staff and other personnel who are remunerated in a similar way.
 
 ###### Art. 36 Financial supervision
 
@@ -456,7 +456,7 @@ DETEC may carry out audits on the premises of the SRG SSR and the undertakings c
 - a. reporting is inadequate and the SRG SSR does not provide adequate information within the required time despite a request by DETEC; or
 - b. there are well-founded suspicions that the SRG SSR or one of the undertakings controlled by it has not fulfilled the obligations stated in Article 35 paragraph 1.
 
-<sup>6</sup> Subject to the requirements of paragraph 5, DETEC may entrust the Federal Audit Office or other experts with the financial audit. The Federal Audit Office Act of 28 June 1967[^39] is not applicable.
+<sup>6</sup> Subject to the requirements of paragraph 5, DETEC may entrust the Federal Audit Office or other experts with the financial audit. The Federal Audit Office Act of 28 June 1967[^40] is not applicable.
 
 <sup>7</sup> Audits on grounds of pure expediency are not permitted.
 
@@ -489,7 +489,7 @@ The licence specifies as a minimum:
 - b. the required programme services and the operational and organisational requirements necessary for these;
 - c. other requirements and conditions which the licensee must fulfil.
 
-<sup>5</sup> ...[^40]
+<sup>5</sup> ...[^41]
 
 ###### Art. 39 Coverage areas
 
@@ -515,17 +515,17 @@ Coverage areas in accordance with Article 38 paragraph 1 letter a must be define
 The share of fees for broadcasters receiving a share of fees in terms of Article 68*a* paragraph 1 letter b amounts to 4 to 6 per cent of the revenue from radio and television fees. The Federal Council decides:
 
 - a. when fixing the amount of the fee, on the respective shares allocated to radio and television, taking account of the need to fulfil the performance mandates in accordance with Article 38 paragraph 1;
-- b. the maximum percentage which the share of fees may make to the operating costs of the individual broadcaster.[^41]
+- b. the maximum percentage which the share of fees may make to the operating costs of the individual broadcaster.[^42]
 
 <sup>2</sup> DETEC lays down each licensee’s share of the revenue from radio and television fees for a specific period. It takes into consideration the size and economic potential of the coverage area as well as the expenditure which the licensee must incur to fulfil the performance mandate including transmission costs.
 
-<sup>3</sup> The provisions of the Subsidies Act of 5 October 1990[^42] apply.
+<sup>3</sup> The provisions of the Subsidies Act of 5 October 1990[^43] apply.
 
 ###### Art. 41 Obligations of broadcasters with fee-sharing licences
 
 <sup>1</sup> Broadcasters which hold a fee-sharing licence must fulfil the performance mandate defined in the licence. In order to ensure the fulfilment of the performance mandate and of independent programme production, the Federal Council may impose other obligations. In particular, it may oblige the broadcasters to produce a mission statement and editorial statutes.
 
-<sup>2</sup> Broadcasters with a fee-sharing licence must use the financial resources economically and in accordance with the regulations. Distribution of profits is not permitted. Broadcasting of the fee-supported programme service must be separated in the accounts from any other economic activities carried out by the licensee. If an undertaking which is economically controlled by the licensee carries out activities in connection with the programme service, the licensee shall ensure that these activities are kept separate in the accounts from other activities.[^43]
+<sup>2</sup> Broadcasters with a fee-sharing licence must use the financial resources economically and in accordance with the regulations. Distribution of profits is not permitted. Broadcasting of the fee-supported programme service must be separated in the accounts from any other economic activities carried out by the licensee. If an undertaking which is economically controlled by the licensee carries out activities in connection with the programme service, the licensee shall ensure that these activities are kept separate in the accounts from other activities.[^44]
 
 <sup>3</sup> Cooperation with other broadcasters must not jeopardise the fulfilment of the performance mandate or the independence of programme production.
 
@@ -564,23 +564,23 @@ A licence may be awarded if the candidate:
 - d. guarantees that it complies with the employment law regulations and the working conditions of the industry, the applicable law and in particular the obligations and conditions associated with the licence;
 - e. separates editorial activity from economic activities;
 - f. is a natural person with residence in Switzerland or a legal person domiciled in Switzerland;
-- g.[^44] ...
+- g.[^45] ...
 
 <sup>2</sup> In the absence of any international obligations to the contrary, a legal person controlled from abroad, a domestic legal person with foreign participation or a natural person without Swiss citizenship may be refused the licence if the corresponding foreign state does not guarantee reciprocal rights to a similar extent.
 
-<sup>3</sup> A broadcaster or the undertaking to which it belongs may acquire a maximum of two television licences and two radio licences. The Federal Council may permit exceptions for the introduction of new broadcasting technologies.[^45]
+<sup>3</sup> A broadcaster or the undertaking to which it belongs may acquire a maximum of two television licences and two radio licences. The Federal Council may permit exceptions for the introduction of new broadcasting technologies.[^46]
 
 ###### Art. 45 Licensing procedure
 
 <sup>1</sup> Licences are awarded by DETEC. As a rule, OFCOM puts the licences out to tender; it may consult interested parties.
 
-<sup>1bis</sup> Licences may be extended with a public tendering process, in particular where the situation in the coverage areas or technological changes pose significant challenges to broadcasters. In reaching a decision, account is taken of previous fulfilment of the performance mandate.[^46]
+<sup>1bis</sup> Licences may be extended with a public tendering process, in particular where the situation in the coverage areas or technological changes pose significant challenges to broadcasters. In reaching a decision, account is taken of previous fulfilment of the performance mandate.[^47]
 
 <sup>2</sup> The Federal Council may provide for a special procedure for the award of short-term licences.
 
 <sup>3</sup> If there are several candidates for one licence, preference is given to the candidate that is best able to fulfil the performance mandate. If several candidates are essentially equivalent from this viewpoint, preference is given to the candidate which best enhances to the diversity of opinion and the diversity of programming.
 
-<sup>4</sup> Licences for wireless terrestrial transmission of programme services are as a rule awarded before the invitation to tender for the corresponding radiocommunication licences in accordance with Article 22*a* TCA[^47].[^48]
+<sup>4</sup> Licences for wireless terrestrial transmission of programme services are as a rule awarded before the invitation to tender for the corresponding radiocommunication licences in accordance with Article 22*a* TCA[^48].[^49]
 
 ###### Art. 46 Term and expiry of licences
 
@@ -641,7 +641,7 @@ The licensee has a claim to compensation if DETEC:
 
 <sup>2</sup> The broadcasting services are provided on fair, reasonable and non-discriminatory terms.
 
-<sup>3</sup> Article 47 TCA[^49] concerning communication in extraordinary situations is applicable to broadcasters which transmit their programme services themselves.
+<sup>3</sup> Article 47 TCA[^50] concerning communication in extraordinary situations is applicable to broadcasters which transmit their programme services themselves.
 
 ###### Art. 52 Restrictions
 
@@ -655,7 +655,7 @@ OFCOM may restrict or prohibit the transmission of a programme service using tel
 
 <sup>2</sup> Both the broadcaster of the programme service in question and the telecommunications service provider which broadcasts the programme service or feeds the signal for broadcasting may object to the decision of OFCOM.
 
-<sup>3</sup> ...[^50]
+<sup>3</sup> ...[^51]
 
 ## Chapter 2 Wireless Terrestrial Broadcasting of Programme Services
 
@@ -666,13 +666,13 @@ The following are access-entitled for wireless terrestrial broadcasting within t
 - a. the programme services of the SRG SSR;
 - b. the programme services of broadcasters which hold a licence with a performance mandate.
 
-###### Art. 54[^51] Frequencies for programme services
+###### Art. 54[^52] Frequencies for programme services
 
 <sup>1</sup> The Federal Council shall ensure that sufficient frequencies are made available to fulfil the constitutional performance mandate of radio and television (Art. 93 para. 2 FC). In particular, it shall ensure that access-entitled programme services can be transmitted using wireless terrestrial technology in the intended coverage area and shall specify the relevant principles.
 
 <sup>2</sup>
 
-For frequencies or frequency blocks which are used in accordance with the national frequency allocation plan (Art. 25 TCA[^52]) for the broadcasting of radio and television programme services, it determines:
+For frequencies or frequency blocks which are used in accordance with the national frequency allocation plan (Art. 25 TCA[^53]) for the broadcasting of radio and television programme services, it determines:
 
 - a. the broadcasting area;
 - b. the number of radio or television programme services which are to be broadcast, or the transmission capacities which are to be reserved for the broadcasting of programme services.
@@ -683,7 +683,7 @@ For frequencies or frequency blocks which are used in accordance with the nation
 
 <sup>1</sup> Any person acquiring a radiocommunication licence for the utilisation of a frequency which is intended for the broadcasting of an access-entitled programme service must broadcast the latter in adequate quality and respect the provisions of the licence with regard to programme services and of the radiocommunication licence with regard to telecommunications law.
 
-<sup>2</sup> Broadcasters pay the owner of a radiocommunication licence cost-based compensation for the broadcasting of access-entitled programme services. The Federal Council determines the chargeable costs. If the radiocommunication licence is awarded in a bidding procedure, the award price as mentioned in Article 39 paragraph 4 TCA[^53] is not included in the chargeable costs.
+<sup>2</sup> Broadcasters pay the owner of a radiocommunication licence cost-based compensation for the broadcasting of access-entitled programme services. The Federal Council determines the chargeable costs. If the radiocommunication licence is awarded in a bidding procedure, the award price as mentioned in Article 39 paragraph 4 TCA[^54] is not included in the chargeable costs.
 
 <sup>3</sup> The Federal Council may extend the transmission obligation to services which are coupled with access-entitled programme services.
 
@@ -695,7 +695,7 @@ For frequencies or frequency blocks which are used in accordance with the nation
 
 <sup>3</sup> For the period from the submission of the application to the legally-enforceable decision, it may order transmission on an interim basis and fix the financial conditions.
 
-<sup>4</sup> The procedure and the obligation to provide information are based, *mutatis mutandis*, on the provisions of the TCA on the granting of access by dominant providers (Art. 11, 11*a* and 11*b* TCA[^54]).[^55]
+<sup>4</sup> The procedure and the obligation to provide information are based, *mutatis mutandis*, on the provisions of the TCA on the granting of access by dominant providers (Art. 11, 11*a* and 11*b* TCA[^55]).[^56]
 
 ###### Art. 57 Support for the broadcasting of radio programme services
 
@@ -703,7 +703,7 @@ For frequencies or frequency blocks which are used in accordance with the nation
 
 <sup>2</sup> The Federal Council shall regulate the conditions and calculation criteria by which OFCOM pays the contributions.
 
-###### Art. 58[^56] Promoting new broadcasting technologies
+###### Art. 58[^57] Promoting new broadcasting technologies
 
 <sup>1</sup> OFCOM may for a limited period subsidise the introduction of new technologies for broadcasting programme services by contributing to the cost of constructing and operating transmitter networks, provided that insufficient funding options are available in the corresponding coverage area.
 
@@ -755,7 +755,7 @@ On application by a broadcaster, OFCOM shall require a telecommunications servic
 
 In the case of the broadcasting of programme services not regulated by Articles 59 and 60, the telecommunications service provider decides on the basis of its capacities for transmitting programme services. In particular, the economic benefit of the broadcasting service to the broadcaster may be taken into account in the payment of the broadcasting costs.
 
-###### Art. 61a[^57] Time-delayed television viewing
+###### Art. 61a[^58] Time-delayed television viewing
 
 <sup>1</sup> Time-delayed television viewing is defined as the television programme service of a broadcaster that is transmitted and recorded by a telecommunications service provider and which the telecommunications service provider makes available to its end customers for viewing in its entirety for a limited period of time in compliance with the provisions on copyright.
 
@@ -815,7 +815,7 @@ The cantons may in specific areas prohibit the erection of outdoor antennas if:
 
 <sup>2</sup> The erection of an outdoor antenna for the reception of additional programme services must be approved by way of exception if the interest in receiving the programme services overrides the interest in protecting the local and national landscape.
 
-## Chapter 2[^58] Radio and Television Fee
+## Chapter 2[^59] Radio and Television Fee
 
 ### Section 1 General
 
@@ -865,7 +865,7 @@ The Federal Council shall determine the amount of the fee for households and for
 
 The following persons are jointly and severally liable for payment of the household fee:
 
-- a. adults for whom the household is their main residence, in analogous terms to the definition of the commune of residence in Article 3 letter b of the Register Harmonisation Act of 23 June 2006[^59] (RHA); or
+- a. adults for whom the household is their main residence, in analogous terms to the definition of the commune of residence in Article 3 letter b of the Register Harmonisation Act of 23 June 2006[^60] (RHA); or
 - b. adults who have no main residence in Switzerland and for whom the household is their secondary residence, in analogous terms to the definition of the commune of residence in Article 3 letter c RHA.
 
 <sup>4</sup> Each person’s liability extends to the amount due from the fee periods at the start of which the person is a member of the household.
@@ -878,8 +878,8 @@ The following persons are jointly and severally liable for payment of the househ
 
 The following persons are exempted from the obligation to pay the fee:
 
-- a. on application, persons who receive annual benefits under Article 3 paragraph 1 letter a of the Federal Act of 6 October 2006[^60] on Benefits supplementary to the Old Age, Survivors' and Invalidity Insurance; the exemption applies retrospectively from the date on which supplementary benefits were first claimed, but at the earliest from a date five years prior to receipt of the application by the collection agency;
-- b. persons entitled to privileges, immunities and facilities under Article 2 paragraph 2 of the Host State Act of 22 June 2007[^61] (HSA) and who enjoy diplomatic status, provided they do not hold Swiss citizenship; the Federal Council shall regulate the exemption of other persons enjoying privileges, immunities and facilities and the members of staff of institutional beneficiaries under Article 2 paragraph 1 letters d, e and f HSA, provided they do not hold Swiss citizenship.
+- a. on application, persons who receive annual benefits under Article 3 paragraph 1 letter a of the Federal Act of 6 October 2006[^61] on Benefits supplementary to the Old Age, Survivors' and Invalidity Insurance; the exemption applies retrospectively from the date on which supplementary benefits were first claimed, but at the earliest from a date five years prior to receipt of the application by the collection agency;
+- b. persons entitled to privileges, immunities and facilities under Article 2 paragraph 2 of the Host State Act of 22 June 2007[^62] (HSA) and who enjoy diplomatic status, provided they do not hold Swiss citizenship; the Federal Council shall regulate the exemption of other persons enjoying privileges, immunities and facilities and the members of staff of institutional beneficiaries under Article 2 paragraph 1 letters d, e and f HSA, provided they do not hold Swiss citizenship.
 
 <sup>2</sup> Where one member of a private household meets the requirements for an exemption under paragraph 1, all members of the household concerned are exempted from the obligation to pay.
 
@@ -906,7 +906,7 @@ The collection agency may issue administrative rulings:
 - a. to fee payers: on the obligation to pay;
 - b. to the cantons and communes: on the payments made under Article 69*g* paragraph 4.
 
-<sup>2</sup> The collection agency acts as an authority as defined in Article 1 paragraph 2 letter e APA[^62]. It may dismiss an objection in debt enforcement proceedings in accordance with Article 79 of the Federal Act of 11 April 1889[^63] on Debt Enforcement and Bankruptcy (DEBA) and is deemed to be an administrative authority in terms of Article 80 paragraph 2 number 2 DEBA.
+<sup>2</sup> The collection agency acts as an authority as defined in Article 1 paragraph 2 letter e APA[^63]. It may dismiss an objection in debt enforcement proceedings in accordance with Article 79 of the Federal Act of 11 April 1889[^64] on Debt Enforcement and Bankruptcy (DEBA) and is deemed to be an administrative authority in terms of Article 80 paragraph 2 number 2 DEBA.
 
 <sup>3</sup> It may not pursue any economic activity other than that delegated to it under this Act.
 
@@ -914,7 +914,7 @@ The collection agency may issue administrative rulings:
 
 ###### Art. 69f Data processing by the collection agency
 
-<sup>1</sup> In order to assess eligibility for an exemption from the fee under Article 69*b* paragraph 1 letter, the collection agency may process data that allows conclusions to be drawn as to a person’s health or social assistance claims. The data processing is governed by provisions of the Data Protection Act of 25 September 2020[^64] (FADP) that apply to federal bodies.[^65]
+<sup>1</sup> In order to assess eligibility for an exemption from the fee under Article 69*b* paragraph 1 letter, the collection agency may process data that allows conclusions to be drawn as to a person’s health or social assistance claims. The data processing is governed by provisions of the Data Protection Act of 25 September 2020[^65] (FADP) that apply to federal bodies.[^66]
 
 <sup>2</sup> The collection agency shall take the organisational and technical measures required to secure the data against unauthorised processing. It may only process data that it obtained in connection with its activities under this Act for the purpose of collecting and enforcing payment of the fee and may only pass on the data to third parties for these purposes.
 
@@ -928,7 +928,7 @@ The collection agency may issue administrative rulings:
 
 The collection agency shall obtain the data on households and their members required for collecting the fee from the following registers:
 
-- a. the register of residents (Art. 2 para. 2 let. a RHA[^66]);
+- a. the register of residents (Art. 2 para. 2 let. a RHA[^67]);
 - b. the Ordipro information system of the Federal Department of Foreign Affairs (Art. 2 para. 1 let. c RHA).
 
 <sup>2</sup> It shall obtain the data via the Federal Information and Communication Platform in accordance with Article 10 paragraph 3 RHA.
@@ -939,7 +939,7 @@ The collection agency shall obtain the data on households and their members requ
 
 <sup>5</sup>
 
-The collection agency may systematically use the OASI number[^67] in terms of Article 50*c* of the Federal Act of 20 December 1946[^68] on Old-Age and Survivors’ Insurance (OASIA):
+The collection agency may systematically use the OASI number[^68] in terms of Article 50*c* of the Federal Act of 20 December 1946[^69] on Old-Age and Survivors’ Insurance (OASIA):
 
 - a. to fulfil its tasks in connection with collecting the fee;
 - b. in the case of queries to communes and cantons related to transmitted data.
@@ -950,9 +950,9 @@ The collection agency may systematically use the OASI number[^67] in terms of Ar
 
 ###### Art. 70 Undertaking’s obligation to pay
 
-<sup>1</sup> A corporate undertaking is required to pay the fee if it reached the minimum turnover fixed by the Federal Council in the tax period that ended in the previous calendar year in accordance with Article 34 of the Value Added Tax Act of 12 June 2009[^69] (VATA).
+<sup>1</sup> A corporate undertaking is required to pay the fee if it reached the minimum turnover fixed by the Federal Council in the tax period that ended in the previous calendar year in accordance with Article 34 of the Value Added Tax Act of 12 June 2009[^70] (VATA).
 
-<sup>2</sup> An undertaking is any entity entered in the FTA register of persons liable to pay VAT and which has its registered office, domicile or permanent establishment in Switzerland. A simple partnership under Article 530 of the Code of Obligations[^70] is not deemed to be an undertaking.[^71]
+<sup>2</sup> An undertaking is any entity entered in the FTA register of persons liable to pay VAT and which has its registered office, domicile or permanent establishment in Switzerland. A simple partnership under Article 530 of the Code of Obligations[^71] is not deemed to be an undertaking.[^72]
 
 <sup>3</sup> Turnover in terms of paragraph 1 is defined as the total turnover excluding VAT achieved by an undertaking that must be declared in accordance with the VATA, irrespective of whether it qualifies for VAT liability. Where group taxation applies, the total turnover of the VAT group is decisive.
 
@@ -974,15 +974,15 @@ The collection agency may systematically use the OASI number[^67] in terms of Ar
 
 <sup>1</sup> The fee becomes due for payment 60 days after it is invoiced and the debt prescribes five years after the due date. In the event of late payment, default interest of 5 per cent per annum becomes due without prior notice.
 
-<sup>2</sup> If a person liable to pay the fee files an objection in debt enforcement proceedings, the FTA shall issue a ruling on the amount of the fee due and at the same time dismiss the objection in accordance with Article 79 DEBA[^72].
+<sup>2</sup> If a person liable to pay the fee files an objection in debt enforcement proceedings, the FTA shall issue a ruling on the amount of the fee due and at the same time dismiss the objection in accordance with Article 79 DEBA[^73].
 
 <sup>3</sup> In the event of any dispute, the ranking of creditors is postponed until an enforceable ruling has been issued.
 
 <sup>4</sup> Any fees that are due or have been invoiced may be offset against refunds of VAT.
 
-<sup>5</sup> Security for the fee is governed by Articles 93–95 VATA[^73]. Joint liability and succession to liability are governed by Articles 15 and 16 VATA.
+<sup>5</sup> Security for the fee is governed by Articles 93–95 VATA[^74]. Joint liability and succession to liability are governed by Articles 15 and 16 VATA.
 
-<sup>6</sup> The procedure is governed by the APA[^74].
+<sup>6</sup> The procedure is governed by the APA[^75].
 
 ###### Art. 70c Reporting by the FTA
 
@@ -992,13 +992,13 @@ The collection agency may systematically use the OASI number[^67] in terms of Ar
 
 ###### Art. 70d Confidentiality and data processing
 
-<sup>1</sup> The FTA shall process data required to carry out its activities in accordance with this Act. The provisions of the VATA[^75] on data processing apply.
+<sup>1</sup> The FTA shall process data required to carry out its activities in accordance with this Act. The provisions of the VATA[^76] on data processing apply.
 
 <sup>2</sup> The duty of confidentiality and its exceptions under Article 74 VATA also apply to collecting and enforcing payment of the fee.
 
-## Chapter 3 Fees for Wireless Terrestrial Reception[^76]
+## Chapter 3 Fees for Wireless Terrestrial Reception[^77]
 
-###### Art. 71 ...[^77]
+###### Art. 71 ...[^78]
 
 The cantons may provide for fees for the reception of radio and television programme services which are transmitted using wireless terrestrial technology on the basis of a public supply contract.
 
@@ -1027,9 +1027,9 @@ They shall give interested broadcasters:
 
 <sup>2</sup> DETEC drafts a list of international and national events of major importance to society and updates it regularly.
 
-<sup>3</sup> For broadcasters of Swiss television programme services, the lists drafted by the member states of the European Convention on Transfrontier Television of 5 May 1989[^78] are binding in the state concerned with regard to free access.
+<sup>3</sup> For broadcasters of Swiss television programme services, the lists drafted by the member states of the European Convention on Transfrontier Television of 5 May 1989[^79] are binding in the state concerned with regard to free access.
 
-## Chapter 2 Measures to prevent Risks to the Diversity of Opinion and Programming[^79]
+## Chapter 2 Measures to prevent Risks to the Diversity of Opinion and Programming[^80]
 
 ###### Art. 74 Risks to diversity of opinion and programming
 
@@ -1040,7 +1040,7 @@ A risk to diversity of opinion and programming exists if:
 - a. a broadcaster abuses its dominant position in the relevant market;
 - b. a broadcaster or another undertaking active in the radio and television market abuses its dominant position in one or more media-related markets.
 
-<sup>2</sup> DETEC shall consult the Competition Commission to assess the dominant position as defined in Article 4 paragraph 2 of the Cartel Act of 6 October 1995[^80]. The Competition Commission shall apply the principles of competition law and may publish its comments.[^81]
+<sup>2</sup> DETEC shall consult the Competition Commission to assess the dominant position as defined in Article 4 paragraph 2 of the Cartel Act of 6 October 1995[^81]. The Competition Commission shall apply the principles of competition law and may publish its comments.[^82]
 
 ###### Art. 75 Measures
 
@@ -1054,7 +1054,7 @@ It may demand that the broadcaster or the undertaking concerned:
 - b. takes measures against corporate journalism, such as issuing editorial statutes to ensure editorial freedom;
 - c. should such measures prove to be clearly inadequate, adapts the business and organisational structure of the undertaking.
 
-## Chapter 3 Basic and Continuing Education and Training of Programme Services Producers[^82]
+## Chapter 3 Basic and Continuing Education and Training of Programme Services Producers[^83]
 
 ###### Art. 76
 
@@ -1086,7 +1086,7 @@ The Federal Council regulates the requirements and calculation criteria in accor
 
 <sup>1</sup> The Foundation regulates its organisation and its activities by means of regulations which must be approved by DETEC.
 
-<sup>2</sup> The board of the Foundation comprises the same number of representatives from the SRG SSR as from other Swiss broadcasters. In addition, other persons are appointed to the Foundation board. Account is taken of the need for language regions and sexes to be represented fairly.[^83]
+<sup>2</sup> The board of the Foundation comprises the same number of representatives from the SRG SSR as from other Swiss broadcasters. In addition, other persons are appointed to the Foundation board. Account is taken of the need for language regions and sexes to be represented fairly.[^84]
 
 <sup>3</sup> DETEC selects the foundation board. In doing so, it takes account of the proposals of those concerned.
 
@@ -1096,7 +1096,7 @@ The Federal Council regulates the requirements and calculation criteria in accor
 
 <sup>2</sup> The Federal Council determines the amount of the contribution when determining the amount of the radio and television fees.
 
-<sup>3</sup> The Subsidies Act of 5 October 1990[^84] applies. Activities in accordance with Articles 78 and 79 shall be separated from any other activities in the accounts of the foundation and of any subsidiary companies.
+<sup>3</sup> The Subsidies Act of 5 October 1990[^85] applies. Activities in accordance with Articles 78 and 79 shall be separated from any other activities in the accounts of the foundation and of any subsidiary companies.
 
 # Title 6 Independent Complaints Authority for Radio and Television
 
@@ -1122,7 +1122,7 @@ The following may not belong to the Complaints Authority:
 
 The Complaints Authority is competent for:
 
-- a.<sup>[^85]</sup> dealing with complaints about the content of editorial publications and the refusal of access to the programme service or other journalistic services from SRG SSR (Art. 94);
+- a.<sup>[^86]</sup> dealing with complaints about the content of editorial publications and the refusal of access to the programme service or other journalistic services from SRG SSR (Art. 94);
 - b. the selection and supervision of the ombudsman services (Art. 91).
 
 <sup>2</sup> It produces an activity report annually for the Federal Council.
@@ -1133,7 +1133,7 @@ The Complaints Authority is independent and is not bound by any directives from 
 
 ###### Art. 85 Organisation
 
-<sup>1</sup> Unless the Federal Council provides to the contrary, the Committees Ordinance of 3 June 1996[^86] applies.
+<sup>1</sup> Unless the Federal Council provides to the contrary, the Committees Ordinance of 3 June 1996[^87] applies.
 
 <sup>2</sup> The Complaints Authority organises itself. It shall draw up regulations on its organisation and management. The regulations are subject to the approval of the Federal Council.
 
@@ -1147,15 +1147,15 @@ The Complaints Authority is independent and is not bound by any directives from 
 
 ###### Art. 86 Principles
 
-<sup>1</sup> OFCOM shall ensure that this Act and its implementing provisions, the licence and relevant international agreements are complied with. The Complaints Authority is responsible for dealing with complaints about the content of editorial publications and refusal of access to the programme service or other journalistic services from SRG SSR (Art. 83 para. 1 let. a and Art. 94–98).[^87]
+<sup>1</sup> OFCOM shall ensure that this Act and its implementing provisions, the licence and relevant international agreements are complied with. The Complaints Authority is responsible for dealing with complaints about the content of editorial publications and refusal of access to the programme service or other journalistic services from SRG SSR (Art. 83 para. 1 let. a and Art. 94–98).[^88]
 
-<sup>2</sup> Supervisory measures relating to the production and preparation of programme services and the other journalistic services from SRG SSR and on the grounds of simple expediency are not permitted.[^88]
+<sup>2</sup> Supervisory measures relating to the production and preparation of programme services and the other journalistic services from SRG SSR and on the grounds of simple expediency are not permitted.[^89]
 
-<sup>3</sup> The provisions of the APA[^89] apply to the supervisory procedure unless this Act provides otherwise.
+<sup>3</sup> The provisions of the APA[^90] apply to the supervisory procedure unless this Act provides otherwise.
 
-<sup>4</sup> No provisional measures are permitted in the Complaints Authority’s supervision procedure (Art. 91–98).[^90]
+<sup>4</sup> No provisional measures are permitted in the Complaints Authority’s supervision procedure (Art. 91–98).[^91]
 
-<sup>5</sup> The Complaints Authority only evaluates complaints against published editorial publications and complaints about refusal of access to the programme service or to other journalistic services from SRG SSR. It does not act *ex officio*.[^91]
+<sup>5</sup> The Complaints Authority only evaluates complaints against published editorial publications and complaints about refusal of access to the programme service or to other journalistic services from SRG SSR. It does not act *ex officio*.[^92]
 
 ###### Art. 87 Information for the public
 
@@ -1167,7 +1167,7 @@ The Complaints Authority is independent and is not bound by any directives from 
 
 <sup>1</sup> The supervisory authorities may process sensitive personal data if this is necessary for the performance of the duties imposed by this Act.
 
-<sup>2</sup> Data processing is governed by the provisions of the FADP[^92] which apply to federal bodies.[^93]
+<sup>2</sup> Data processing is governed by the provisions of the FADP[^93] which apply to federal bodies.[^94]
 
 ### Section 2 Measures in the event of Infringements
 
@@ -1184,7 +1184,7 @@ If the supervisory authority establishes an infringement of the law, it may:
   - 3. to surrender to the Confederation the revenue achieved as a result of the infringement;
 - b. request DETEC to make the licence subject to conditions, or to restrict, suspend or withdraw the licence.
 
-<sup>2</sup> At the request of the Complaints Authority (Art. 97 para. 4), DETEC may ban the programme service or allow it only under certain conditions.[^94]
+<sup>2</sup> At the request of the Complaints Authority (Art. 97 para. 4), DETEC may ban the programme service or allow it only under certain conditions.[^95]
 
 ###### Art. 90 Administrative penalties
 
@@ -1199,7 +1199,7 @@ The supervisory authority may impose a penalty not exceeding 10 per cent of its 
 - e. fails to comply with the obligation to guarantee the right of short reporting of public events (Art. 72);
 - f. fails to guarantee free access to events of major importance to society (Art. 73);
 - g. violates measures as defined in Article 75 (media concentration);
-- h.[^95] ...
+- h.[^96] ...
 
 <sup>2</sup>
 
@@ -1222,7 +1222,7 @@ Any person who fails to comply with, or belated or incompletely complies with on
 
 <sup>3</sup> When assessing the penalty, the supervisory authority shall take particular account of the seriousness of the infringement and the financial circumstances of the penalised legal or natural person.
 
-## Chapter 2 Supervision by the Complaints Authority[^96]
+## Chapter 2 Supervision by the Complaints Authority[^97]
 
 ### Section 1 Report Procedure of the Ombudsman Service
 
@@ -1237,12 +1237,12 @@ Any person who fails to comply with, or belated or incompletely complies with on
 The ombudsman service deals with reports about:
 
 - a. editorial programmes that have been broadcast, where the report relates to violations of Articles 4 and 5 of this Act or of international law binding on Swiss broadcasters;
-- a<sup>bis</sup>.[^97] published contributions produced by the editorial staff as part of the other journalistic services from SRG SSR where the report relates to an infringement of Article 5*a*;
-- b.[^98] refusal to grant access to the programme services of Swiss broadcasters or to the part of the other journalistic services from SRG SSR produced by the editorial staff.
+- a<sup>bis</sup>.[^98] published contributions produced by the editorial staff as part of the other journalistic services from SRG SSR where the report relates to an infringement of Article 5*a*;
+- b.[^99] refusal to grant access to the programme services of Swiss broadcasters or to the part of the other journalistic services from SRG SSR produced by the editorial staff.
 
 <sup>4</sup> The regional-language ombudsman services are subject to the supervision of the Complaints Authority.
 
-###### Art. 92[^99] Reports
+###### Art. 92[^100] Reports
 
 <sup>1</sup>
 
@@ -1278,20 +1278,20 @@ The ombudsman service examines the case and mediates between the parties concern
 
 <sup>5</sup> The ombudsman service bills the broadcaster after the report has been dealt with. In the event of a vexatious report, at the request of the ombudsman service or the broadcaster the Complaints Authority may award procedural costs against the person submitting the report.
 
-### Section 2 Complaints Procedure of the Complaints Authority[^100]
+### Section 2 Complaints Procedure of the Complaints Authority[^101]
 
 ###### Art. 94 Right to submit a complaint
 
 <sup>1</sup>
 
-Complaints against an editorial publication that has appeared or against refusal to grant access may be submitted by any person who:[^101]
+Complaints against an editorial publication that has appeared or against refusal to grant access may be submitted by any person who:[^102]
 
 - a. was involved in the report procedure before the ombudsman service; and
-- b.[^102] demonstrates a close relationship with the subject of the disputed editorial publication or whose application for access (Art. 91 para. 3 let. b) has been rejected.
+- b.[^103] demonstrates a close relationship with the subject of the disputed editorial publication or whose application for access (Art. 91 para. 3 let. b) has been rejected.
 
-<sup>2</sup> Natural persons who do not have a close relationship with the subject of the disputed editorial publication may also submit a complaint if the complaint is signed by a minimum of 20 persons.[^103]
+<sup>2</sup> Natural persons who do not have a close relationship with the subject of the disputed editorial publication may also submit a complaint if the complaint is signed by a minimum of 20 persons.[^104]
 
-<sup>3</sup> Natural persons who submit a complaint in accordance with paragraph 2 must be at least 18 years old and hold Swiss citizenship or hold a permanent or temporary residence permit.[^104]
+<sup>3</sup> Natural persons who submit a complaint in accordance with paragraph 2 must be at least 18 years old and hold Swiss citizenship or hold a permanent or temporary residence permit.[^105]
 
 <sup>4</sup> Complaints may also be submitted by DETEC, in which case the provisions of paragraph 1 do not apply.
 
@@ -1306,7 +1306,7 @@ Complaints against an editorial publication that has appeared or against refusal
 In the complaint, a brief statement of grounds must be provided explaining:
 
 - a. how the editorial publication which is the subject of the complaint has violated provisions concerning content in Articles 4, 5 and 5*a* of this Act or of international law binding on Swiss broadcasters; or
-- b. why the refusal to grant access is unlawful.[^105]
+- b. why the refusal to grant access is unlawful.[^106]
 
 ###### Art. 96 Consideration of the complaint and correspondence
 
@@ -1325,21 +1325,21 @@ In the complaint, a brief statement of grounds must be provided explaining:
 The Complaints Authority determines whether:
 
 - a. the contested editorial publications have violated provisions concerning content laid down in Articles 4, 5 and 5*a* or relevant international law; or
-- b. an unlawful refusal to grant access (Art. 91 para. 3 let. b) has occurred.[^106]
+- b. an unlawful refusal to grant access (Art. 91 para. 3 let. b) has occurred.[^107]
 
 <sup>3</sup> If it establishes that a violation has occurred, it may take or apply for the measures provided for in Article 89.
 
-<sup>4</sup> In the event of repeated serious violations of the obligations in Article 4 paragraphs 1 and 3 and Article 5 in the programme service or of the obligations in relation to other journalistic services from SRG SSR (Art. 5*a*), the Complaints Authority may apply to DETEC for a programme ban (Art. 89 para. 2).[^107]
+<sup>4</sup> In the event of repeated serious violations of the obligations in Article 4 paragraphs 1 and 3 and Article 5 in the programme service or of the obligations in relation to other journalistic services from SRG SSR (Art. 5*a*), the Complaints Authority may apply to DETEC for a programme ban (Art. 89 para. 2).[^108]
 
 ###### Art. 98 Costs
 
 <sup>1</sup> Proceedings of the Complaints Authority are free of charge.
 
-<sup>2</sup> The complainant may be charged the procedural costs for vexatious complaints. APA[^108] applies.
+<sup>2</sup> The complainant may be charged the procedural costs for vexatious complaints. APA[^109] applies.
 
 ## Chapter 3 Legal Remedies
 
-###### Art. 99[^109]
+###### Art. 99[^110]
 
 <sup>1</sup> Legal remedies are based on the general provisions on the administration of federal justice.
 
@@ -1368,7 +1368,7 @@ The competent authority charges administrative fees, in particular for:
 
 ###### Art. 101 Offences
 
-<sup>1</sup> ...[^110]
+<sup>1</sup> ...[^111]
 
 <sup>2</sup> Any person who wilfully violates a legally enforceable decision of the competent supervisory authority or of the legal authorities is liable to a fine not exceeding CHF 100,000.
 
@@ -1378,9 +1378,9 @@ The competent authority charges administrative fees, in particular for:
 
 ###### Art. 102 Jurisdiction and procedures
 
-<sup>1</sup> OFCOM has jurisdiction to prosecute and adjudicate on offences. The Federal Act of 22 March 1974[^111] on Administrative Criminal Law applies.
+<sup>1</sup> OFCOM has jurisdiction to prosecute and adjudicate on offences. The Federal Act of 22 March 1974[^112] on Administrative Criminal Law applies.
 
-<sup>2</sup> ...[^112]
+<sup>2</sup> ...[^113]
 
 # Title 10 Final Provisions
 
@@ -1390,23 +1390,23 @@ The competent authority charges administrative fees, in particular for:
 
 The Federal Council shall implement this Act unless the duties hereunder are assigned to another authority. It shall enact the implementing provisions. It may delegate the task of issuing administrative and technical regulations to DETEC.
 
-###### Art. 104 International agreements[^113]
+###### Art. 104 International agreements[^114]
 
 <sup>1</sup> The Federal Council may conclude agreements of restricted scope under international law which fall within the scope of this Act.
 
-<sup>2</sup> In the case of international agreements with technical or administrative content, it may delegate this power to DETEC or OFCOM.[^114]
+<sup>2</sup> In the case of international agreements with technical or administrative content, it may delegate this power to DETEC or OFCOM.[^115]
 
 ###### Art. 105 Repeal and amendment of existing legislation
 
 The repeal and amendment of existing legislation is regulated in the Annex.
 
-###### Art. 106 Coordination with the Amendment of 24 March 2006[^115] of the Telecommunications Act of 30 April 1997 and with the Amendment of 24 March 2006 of the Federal Supreme Court Act of 17 June 2005
+###### Art. 106 Coordination with the Amendment of 24 March 2006[^116] of the Telecommunications Act of 30 April 1997 and with the Amendment of 24 March 2006 of the Federal Supreme Court Act of 17 June 2005
 
-<sup>1.</sup> Irrespective of whether this Act (RTVA) or the amendment of 24 March 2006 to the Telecommunications Act of 30 April 1997[^116] comes into force first, Article 56 paragraph 4 RTVA[^117] reads on the entry into force of the act which comes into force later or on simultaneous entry into force of both acts as follows:
+<sup>1.</sup> Irrespective of whether this Act (RTVA) or the amendment of 24 March 2006 to the Telecommunications Act of 30 April 1997[^117] comes into force first, Article 56 paragraph 4 RTVA[^118] reads on the entry into force of the act which comes into force later or on simultaneous entry into force of both acts as follows:
 
 ...
 
-<sup>2.</sup> and 3.[^118]
+<sup>2.</sup> and 3.[^119]
 
 ...
 
@@ -1414,7 +1414,7 @@ The repeal and amendment of existing legislation is regulated in the Annex.
 
 ###### Art. 107 Radio and television licences
 
-<sup>1</sup> Licences for radio and television programme services which have been awarded on the basis of the Federal Act of 21 June 1991[^119] on Radio and Television (RTVA 1991) continue to be valid subject to paragraph 2 until their expiry unless broadcasters expressly declare that they do not wish to make use of them.
+<sup>1</sup> Licences for radio and television programme services which have been awarded on the basis of the Federal Act of 21 June 1991[^120] on Radio and Television (RTVA 1991) continue to be valid subject to paragraph 2 until their expiry unless broadcasters expressly declare that they do not wish to make use of them.
 
 <sup>2</sup> Following the commencement this Act, the Federal Council may cancel the licences of SRG SSR, swissinfo/SRI, Teletext AG and of those broadcasters which broadcast their programme services in cooperation with the SRG SSR in accordance with Article 31 paragraph 3 RTVA 1991 at the end of any calendar year, subject to nine months’ notice.
 
@@ -1428,11 +1428,11 @@ The repeal and amendment of existing legislation is regulated in the Annex.
 
 ###### Art. 108 Transmitter network plan
 
-The Federal Council may extend the directives for transmitter network planning in terms of Article 8 paragraph 1 RTVA 1991[^120] by a maximum of five years from the commencement of this Act or amend them after consultation with the Communications Commission.
+The Federal Council may extend the directives for transmitter network planning in terms of Article 8 paragraph 1 RTVA 1991[^121] by a maximum of five years from the commencement of this Act or amend them after consultation with the Communications Commission.
 
 ###### Art. 109 Contributions from radio and television fees
 
-<sup>1</sup> Broadcasters of radio and television programme services which at the time of the commencement of this Act receive a proportion of radio and television fees in accordance with Article 17 paragraph 2 RTVA 1991[^121] may continue to claim a share of the fees until the expiry of their licence in accordance with Article 107. The entitlement to a proportion of the fees and the calculation of the proportion are based on Article 17 paragraph 2 of the RTVA 1991 and on Article 10 of the Ordinance of 6 October 1997[^122] on Radio and Television.
+<sup>1</sup> Broadcasters of radio and television programme services which at the time of the commencement of this Act receive a proportion of radio and television fees in accordance with Article 17 paragraph 2 RTVA 1991[^122] may continue to claim a share of the fees until the expiry of their licence in accordance with Article 107. The entitlement to a proportion of the fees and the calculation of the proportion are based on Article 17 paragraph 2 of the RTVA 1991 and on Article 10 of the Ordinance of 6 October 1997[^123] on Radio and Television.
 
 <sup>2</sup> Within the framework of the conditions in paragraph 1, OFCOM may arrange a share of fees for broadcasters which have a licence in accordance with RTVA 1991 and which have commenced transmission operations after the commencement of this Act.
 
@@ -1440,7 +1440,7 @@ The Federal Council may extend the directives for transmitter network planning i
 
 <sup>4</sup> The transitional arrangements in paragraph 1 end at the time when the fee-sharing licences in accordance with Articles 38–42 are awarded, but at the latest five years after the commencement of this Act.
 
-###### Art. 109a[^123] Surpluses from the share of fees
+###### Art. 109a[^124] Surpluses from the share of fees
 
 <sup>1</sup>
 
@@ -1455,11 +1455,11 @@ Surpluses from the share of fees for broadcasters of local or regional programme
 
 <sup>4</sup> OFCOM shall grant individual contributions in accordance with paragraph 1 on application. The Federal Council shall regulate the conditions and calculation criteria by which OFCOM pays the contributions.
 
-###### Art. 109b[^124] Introduction of the radio and television fee
+###### Art. 109b[^125] Introduction of the radio and television fee
 
 <sup>1</sup> The Federal Council shall determine the date from which the new radio and television fee will be charged.
 
-<sup>2</sup> Until that date, the reception fee for private and commercial reception will be charged in accordance with the previous law (Art. 68–70 and Art. 101 para. 1 of the Federal Act of 24 March 2006[^125] on Radio and Television).
+<sup>2</sup> Until that date, the reception fee for private and commercial reception will be charged in accordance with the previous law (Art. 68–70 and Art. 101 para. 1 of the Federal Act of 24 March 2006[^126] on Radio and Television).
 
 <sup>3</sup> The use of the revenue from the reception fee is governed by the provisions of the new law on the radio and television fee.
 
@@ -1467,7 +1467,7 @@ Surpluses from the share of fees for broadcasters of local or regional programme
 
 <sup>5</sup> It may decide on an assessment period for the first period of the corporate fee that differs from that in Article 70 paragraph 1.
 
-###### Art. 109c[^126] Private households with no means of reception
+###### Art. 109c[^127] Private households with no means of reception
 
 <sup>1</sup> Members of a private household in which no device suitable for receiving radio or television programme services is available or in operation shall be exempted from the paying the free for one fee period.
 
@@ -1485,7 +1485,7 @@ Surpluses from the share of fees for broadcasters of local or regional programme
 
 ###### Art. 110 Licences for retransmission by wire
 
-<sup>1</sup> Existing licences for the retransmission by wire of radio and television programme services in accordance with Article 39 RTVA 1991[^127] (wire licences) retain their validity until their owner obtains a telecommunications services licence in accordance with Articles 4 ff. TCA[^128], but at the latest up to two years after the commencement of this Act.
+<sup>1</sup> Existing licences for the retransmission by wire of radio and television programme services in accordance with Article 39 RTVA 1991[^128] (wire licences) retain their validity until their owner obtains a telecommunications services licence in accordance with Articles 4 ff. TCA[^129], but at the latest up to two years after the commencement of this Act.
 
 <sup>2</sup>
 
@@ -1498,7 +1498,7 @@ Wire licences continue to be subject to:
 
 ###### Art. 111 Relay licences
 
-Existing licences for the wireless retransmission of radio and television programme services in accordance with Article 43 RTVA 1991[^129] (relay licences) retain their validity until their owner obtains a radio and telecommunications services licence in accordance with Articles 4 ff. or Articles 22 ff. TCA[^130] respectively, but at the latest two years after the commencement of the act.
+Existing licences for the wireless retransmission of radio and television programme services in accordance with Article 43 RTVA 1991[^130] (relay licences) retain their validity until their owner obtains a radio and telecommunications services licence in accordance with Articles 4 ff. or Articles 22 ff. TCA[^131] respectively, but at the latest two years after the commencement of the act.
 
 ###### Art. 112 Organisational structure of the SRG SSR
 
@@ -1506,9 +1506,9 @@ The SRG SSR shall implement the organisational structure (Art. 31–33) at the t
 
 ###### Art. 113 Pending supervisory procedures
 
-<sup>1</sup> Procedures in accordance with Articles 56 ff. and 70 ff. of the RTVA 1991[^131] pending at the time of commencement of this Act shall be assessed by the competent authority in accordance with the new act. The new procedural law shall be applied.
+<sup>1</sup> Procedures in accordance with Articles 56 ff. and 70 ff. of the RTVA 1991[^132] pending at the time of commencement of this Act shall be assessed by the competent authority in accordance with the new act. The new procedural law shall be applied.
 
-<sup>2</sup> If a case relating to supervisory law has arisen before the commencement of this Act and if a procedure is pending, RTVA 1991 is applicable. If a case continues after the commencement of this Act and if a procedure is pending, the violations which occurred before the commencement of this Act shall be assessed on the basis of RTVA 1991. Application of Article 2 paragraph 2 of the Criminal Code[^132] is reserved.
+<sup>2</sup> If a case relating to supervisory law has arisen before the commencement of this Act and if a procedure is pending, RTVA 1991 is applicable. If a case continues after the commencement of this Act and if a procedure is pending, the violations which occurred before the commencement of this Act shall be assessed on the basis of RTVA 1991. Application of Article 2 paragraph 2 of the Criminal Code[^133] is reserved.
 
 ###### Art. 114 Referendum and commencement
 
@@ -1516,7 +1516,7 @@ The SRG SSR shall implement the organisational structure (Art. 31–33) at the t
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 April 2007[^133]
+Commencement date: 1 April 2007[^134]
 
 Annex
 
@@ -1526,13 +1526,13 @@ Annex
 
 I
 
-The Federal Act of 21 June 1991[^134] on Radio and Television (RTVA) is repealed.
+The Federal Act of 21 June 1991[^135] on Radio and Television (RTVA) is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-...[^135]
+...[^136]
 
 [^1]: SR 101
 [^2]: BBl 2003 1569
@@ -1547,91 +1547,91 @@ The following federal acts are amended as follows:
 [^11]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^12]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^13]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^14]: Sentence amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^15]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^16]: Amended by Annex No 6 of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^14]: SR 443.1
+[^15]: Amended by No II of the FA of 1 Oct. 2021, in force since 1 Jan. 2024 (AS 2023 531; BBl 2020 3131).
+[^16]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^17]: Amended by Annex No 6 of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^18]: SR 170.512
-[^19]: Amended by No I of the Federal Act of 25 Sept. 2009, in force since 1 Feb. 2010 (AS 2010 371; BBl 2008 9105).
-[^20]: SR 680
-[^21]: Repealed by No I of the Federal Act of 25 Sept. 2009, with effect from 1 Feb. 2010 (AS 2010 371; BBl 2008 9105).
-[^22]: SR 812.21
-[^23]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^24]: Repealed by No I of the Federal Act of 25 Sept. 2009, with effect from 1 Feb. 2010 (AS 2010 371; BBl 2008 9105).
-[^25]: Expression in accordance with No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975). This amendment has been made throughout the text.
+[^18]: Amended by Annex No 6 of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^19]: SR 170.512
+[^20]: Amended by No I of the Federal Act of 25 Sept. 2009, in force since 1 Feb. 2010 (AS 2010 371; BBl 2008 9105).
+[^21]: SR 680
+[^22]: Repealed by No I of the Federal Act of 25 Sept. 2009, with effect from 1 Feb. 2010 (AS 2010 371; BBl 2008 9105).
+[^23]: SR 812.21
+[^24]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^25]: Repealed by No I of the Federal Act of 25 Sept. 2009, with effect from 1 Feb. 2010 (AS 2010 371; BBl 2008 9105).
 [^26]: Expression in accordance with No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975). This amendment has been made throughout the text.
-[^27]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^28]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^29]: SR 172.021
-[^30]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^27]: Expression in accordance with No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975). This amendment has been made throughout the text.
+[^28]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^29]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^30]: SR 172.021
 [^31]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^32]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^33]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^34]: Expression in accordance with No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975). This amendment has been made throughout the text.
-[^35]: Sentence inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^36]: Expression in accordance with No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975). This amendment has been made throughout the text.
-[^37]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^38]: SR 172.220.1
-[^39]: SR 614.0
-[^40]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^41]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^42]: SR 616.1
-[^43]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^44]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^45]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^46]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^47]: SR 784.10
-[^48]: Amended by Annex No 6 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^49]: SR 784.10
-[^50]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^51]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^52]: SR 784.10
+[^34]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^35]: Expression in accordance with No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975). This amendment has been made throughout the text.
+[^36]: Sentence inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^37]: Expression in accordance with No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975). This amendment has been made throughout the text.
+[^38]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^39]: SR 172.220.1
+[^40]: SR 614.0
+[^41]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^42]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^43]: SR 616.1
+[^44]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^45]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^46]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^47]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^48]: SR 784.10
+[^49]: Amended by Annex No 6 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^50]: SR 784.10
+[^51]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^52]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^53]: SR 784.10
 [^54]: SR 784.10
-[^55]: See also Art. 106 No 1 below.
-[^56]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^57]: Inserted by Annex No 6 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^58]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^59]: SR 431.02
-[^60]: SR 831.30
-[^61]: SR 192.12
-[^62]: SR 172.021
-[^63]: SR 281.1
-[^64]: SR 235.1
-[^65]: Second sentence amended by Annex 1 No II 69 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^66]: SR 431.02
-[^67]: Term in accordance with Annex No 16 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^68]: SR 831.10
-[^69]: SR 641.20
-[^70]: SR 220
-[^71]: Amended by No I of the FA of 18 Dec. 2020 (Undertaking’s obligation to pay), in force since 1 Jan. 2021 (AS 2021 239; BBl 2020 4485).
-[^72]: SR 281.1
-[^73]: SR 641.20
-[^74]: SR 172.021
-[^75]: SR 641.20
-[^76]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^77]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^78]: SR 0.784.405
-[^79]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^80]: SR 251
-[^81]: Sentence amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^82]: The amendment in accordance with the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 relates only to the Italian text (AS 2016 689; BBl 2013 3729).
-[^83]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^84]: SR 616.1
-[^85]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^86]: [AS 1996 1651; 2000 1157; 2008 5949 No II. AS 2009 6137 No II 1]. See now: Art. 8a ff. of the Government and Administration Organisation Ordinance of 25 November 1998 (SR 172.010.1).
-[^87]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^55]: SR 784.10
+[^56]: See also Art. 106 No 1 below.
+[^57]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^58]: Inserted by Annex No 6 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^59]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^60]: SR 431.02
+[^61]: SR 831.30
+[^62]: SR 192.12
+[^63]: SR 172.021
+[^64]: SR 281.1
+[^65]: SR 235.1
+[^66]: Second sentence amended by Annex 1 No II 69 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^67]: SR 431.02
+[^68]: Term in accordance with Annex No 16 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^69]: SR 831.10
+[^70]: SR 641.20
+[^71]: SR 220
+[^72]: Amended by No I of the FA of 18 Dec. 2020 (Undertaking’s obligation to pay), in force since 1 Jan. 2021 (AS 2021 239; BBl 2020 4485).
+[^73]: SR 281.1
+[^74]: SR 641.20
+[^75]: SR 172.021
+[^76]: SR 641.20
+[^77]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^78]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^79]: SR 0.784.405
+[^80]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^81]: SR 251
+[^82]: Sentence amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^83]: The amendment in accordance with the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 relates only to the Italian text (AS 2016 689; BBl 2013 3729).
+[^84]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^85]: SR 616.1
+[^86]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^87]: [AS 1996 1651; 2000 1157; 2008 5949 No II. AS 2009 6137 No II 1]. See now: Art. 8a ff. of the Government and Administration Organisation Ordinance of 25 November 1998 (SR 172.010.1).
 [^88]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^89]: SR 172.021
-[^90]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^89]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^90]: SR 172.021
 [^91]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^92]: SR 235.1
-[^93]: Amended by Annex 1 No II 69 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^94]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^95]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^96]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^97]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^98]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^92]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^93]: SR 235.1
+[^94]: Amended by Annex 1 No II 69 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^95]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^96]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^97]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^98]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^99]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^100]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^101]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
@@ -1641,31 +1641,32 @@ The following federal acts are amended as follows:
 [^105]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^106]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^107]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^108]: SR 172.021
-[^109]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^110]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^111]: SR 313.0
-[^112]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^113]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^108]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^109]: SR 172.021
+[^110]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^111]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^112]: SR 313.0
+[^113]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^114]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^115]: AS 2007 921
-[^116]: SR 784.10
-[^117]: Text entered above.
-[^118]: The amendments may be consulted under AS 2007 737.
-[^119]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
+[^115]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^116]: AS 2007 921
+[^117]: SR 784.10
+[^118]: Text entered above.
+[^119]: The amendments may be consulted under AS 2007 737.
 [^120]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
 [^121]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
-[^122]: [AS 1997 2903; 2004 4531; 2006 4395]
-[^123]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^122]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
+[^123]: [AS 1997 2903; 2004 4531; 2006 4395]
 [^124]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^125]: AS 2007 737
-[^126]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^127]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3, 2006 1039 Art. 2]
-[^128]: SR 784.10
-[^129]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
-[^130]: SR 784.10
-[^131]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
-[^132]: SR 311.0
-[^133]: BRB of 9 March 2007.
-[^134]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
-[^135]: The amendments may be consulted under AS 2007 737.
+[^125]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^126]: AS 2007 737
+[^127]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^128]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3, 2006 1039 Art. 2]
+[^129]: SR 784.10
+[^130]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
+[^131]: SR 784.10
+[^132]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
+[^133]: SR 311.0
+[^134]: BRB of 9 March 2007.
+[^135]: [AS 1992 601; 1993 3354; 1997 2187 Annex No 4; 2000 1891 No VIII 2; 2001 2790 Annex No 2;2002 1904 Art. 36 No 2; 2004 297 No I 3, 1633 No I 9, 4929 Art. 21 No 3; 2006 1039 Art. 2]
+[^136]: The amendments may be consulted under AS 2007 737.

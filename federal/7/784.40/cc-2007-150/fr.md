@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)"
 short: "LRTV"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-150-20230901-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-150-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la radio et la télévision<sup>[^1]</sup>
 
 (LRTV)
 
-du 24 mars 2006 (État le 1<sup>er</sup> septembre 2023)
+du 24 mars 2006 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -110,7 +110,7 @@ Le Conseil fédéral peut, chaque fois que cela est réalisable et par des moyen
 - a. réserver une partie substantielle de leur temps d’émission à des œuvres suisses ou européennes;
 - b. réserver une proportion appropriée de leur temps d’émission ou de leurs coûts de production à des œuvres suisses ou européennes de producteurs indépendants.
 
-<sup>2</sup> Les diffuseurs de programmes de télévision nationaux ou de programmes destinés aux régions linguistiques (régionaux-linguistiques) qui diffusent des films doivent affecter 4 % au moins de leurs recettes brutes à l’acquisition, la production ou la coproduction de films suisses, ou acquitter une taxe d’encouragement de 4 % au plus de leurs recettes brutes.[^15] Sont également astreints à cette obligation les diffuseurs de programmes de télévision étrangers qui proposent des fenêtres de programmes nationales ou destinées aux régions linguistiques et diffusent des films dans leurs programmes. La SSR n’est pas soumise à cette obligation.[^16]
+<sup>2</sup> L’obligation pour les diffuseurs de programmes de télévision qui diffusent des films d’affecter une partie des recettes à la création cinématographique suisse indépendante est régie par la loi du 14 décembre 2001 sur le cinéma[^15].[^16]
 
 <sup>3</sup> Les diffuseurs proposant des programmes nationaux ou régionaux-linguistiques doivent rendre accessible aux malentendants et aux malvoyants une proportion appropriée de leurs émissions.
 
@@ -147,7 +147,7 @@ Est interdite la publicité pour:
 
 - a. les produits du tabac;
 - b.[^21] les boissons alcoolisées régies par la loi fédérale du 21 juin 1932 sur l’alcool[^22]; le Conseil fédéral édicte d’autres dispositions visant à protéger la santé et la jeunesse;
-- c.[^23] *...*
+- c.[^23] *…*
 - d. les partis politiques, les personnes occupant des fonctions officielles ou candidates à des fonctions officielles et les objets des votations populaires;
 - e. une appartenance religieuse ainsi que les institutions et les personnes qui la représentent.
 
@@ -212,7 +212,7 @@ En réglant les dérogations aux al. 1 et 2, le Conseil fédéral tient compte n
 
 <sup>1</sup> La publicité est interdite dans les programmes de radio de la SSR. Le Conseil fédéral peut prévoir des exceptions pour l’autopromotion.
 
-<sup>2</sup> ... [^26]
+<sup>2</sup> … [^26]
 
 <sup>3</sup> Le Conseil fédéral peut limiter ou interdire la publicité et le parrainage dans les programmes de radio et de télévision de la SSR ainsi que dans les autres services journalistiques nécessaires à l’exécution de son mandat et financés par la redevance de radio-télévision[^27] (art. 25, al. 3, let. b).
 
@@ -486,7 +486,7 @@ La concession fixe au moins:
 - b. les prestations exigées en matière de programmes et les exigences en matière d’exploitation et d’organisation;
 - c. les autres exigences et charges.
 
-<sup>5</sup> ...[^41]
+<sup>5</sup> …[^41]
 
 ###### Art. 39 Zones de desserte
 
@@ -561,7 +561,7 @@ Pour obtenir une concession, le requérant doit:
 - d. garantir qu’il respectera le droit du travail, les conditions de travail usuelles dans la branche et le droit applicable, notamment les charges et les obligations liées à la concession;
 - e. séparer ses activités rédactionnelles de ses activités économiques;
 - f. être une personne physique domiciliée en Suisse ou une personne morale ayant son siège en Suisse;
-- g.[^45] ...
+- g.[^45] …
 
 <sup>2</sup> Pour autant qu’aucune obligation internationale ne s’y oppose, la concession peut être refusée à une personne morale sous contrôle étranger, à une personne morale suisse dotée d’une participation étrangère ou à une personne physique qui ne possède pas la nationalité suisse si la réciprocité n’est pas garantie.
 
@@ -652,7 +652,7 @@ L’OFCOM peut limiter ou interdire la transmission d’un programme au moyen de
 
 <sup>2</sup> La décision de l’OFCOM peut faire l’objet d’un recours du diffuseur du programme concerné et du fournisseur de services de télécommunication qui diffuse le programme ou achemine le signal de diffusion.
 
-<sup>3</sup> ...[^51]
+<sup>3</sup> …[^51]
 
 ## Chapitre 2 Diffusion de programmes par voie hertzienne terrestre
 
@@ -995,7 +995,7 @@ L’organe de perception peut utiliser systématiquement le numéro AVS[^68] au 
 
 ## Chapitre 3 Redevance pour la réception par voie hertzienne terrestre[^77]
 
-###### Art. 71 ...[^78]
+###### Art. 71 …[^78]
 
 Les cantons peuvent prévoir une redevance pour la réception de programmes de radio et de télévision diffusés par voie hertzienne terrestre sur la base d’un mandat de desserte public.
 
@@ -1196,7 +1196,7 @@ L’autorité de surveillance peut exiger le paiement d’un montant pouvant all
 - e. contrevient à l’obligation de fournir un extrait lors d’événements publics (art. 72);
 - f. n’accorde pas le libre accès aux événements d’une importance majeure pour la société (art. 73);
 - g. contrevient à des mesures contre la concentration des médias (art. 75);
-- h.[^96] ...
+- h.[^96] …
 
 <sup>2</sup>
 
@@ -1365,7 +1365,7 @@ L’autorité compétente perçoit des émoluments, en particulier pour:
 
 ###### Art. 101 Contraventions
 
-<sup>1</sup> ...[^111]
+<sup>1</sup> …[^111]
 
 <sup>2</sup> Est puni d’une amende de 100 000 francs au plus celui qui contrevient intentionnellement à une décision exécutoire de l’autorité de surveillance compétente ou des instances de recours.
 
@@ -1377,7 +1377,7 @@ L’autorité compétente perçoit des émoluments, en particulier pour:
 
 <sup>1</sup> La poursuite et le jugement des infractions incombent à l’OFCOM. La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^112] est applicable.
 
-<sup>2</sup> ...[^113]
+<sup>2</sup> …[^113]
 
 # Titre 10 Dispositions finales
 
@@ -1401,7 +1401,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>1.</sup> Quel que soit l’ordre dans lequel la présente loi (LRTV) et la modification du 24 mars 2006 de la loi fédérale du 30 avril 1997 sur les télécommunications[^117] (LTC) entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 56, al. 4, LRTV[^118], a la teneur suivante:
 
-<sup>2.</sup> et 3....[^119]
+<sup>2.</sup> et 3….[^119]
 
 ## Chapitre 2 Dispositions transitoires
 
@@ -1525,7 +1525,7 @@ II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-...[^136]
+…[^136]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -1541,8 +1541,8 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^12]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^13]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^14]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^15]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^16]: Nouvelle teneur de la phrase selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[^15]: RS 443.1
+[^16]: Nouvelle teneur selon le ch. II de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2024 (RO 2023 531; FF 2020 3037).
 [^17]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^18]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^19]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
@@ -1613,7 +1613,7 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^84]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^85]: RS 616.1
 [^86]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
-[^87]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement les art. 8a ss de l'O du 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
+[^87]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement les art. 8a ss de l’O du 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
 [^88]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^89]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 [^90]: RS 172.021
