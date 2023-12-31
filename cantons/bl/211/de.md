@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211/versions/3660/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211/versions/3811/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2911"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Zivilgesetzbuches
 
 (EG ZGB)
 
-Vom 16.11.2006 (Stand 01.01.2023)
+Vom 16.11.2006 (Stand 01.01.2024)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -143,8 +143,8 @@ beschliesst:[^4]
 
 <sup>3</sup> Der Regierungsrat ist zuständig für:
 
-- a. die Oberaufsicht über die Stiftungen der Gemeinden (Art. 84 ZGB);
-- b. die Änderungen von deren Organisation (Art. 85 ZGB) oder Zweck (Art. 86 und 86a ZGB),
+- a. \* …
+- b. \* die Änderungen der Organisation (Art. 85 ZGB) oder des Zwecks (Art. 86 und 86a ZGB) der Stiftungen der Gemeinden,
 - c. die Aufhebung der Stiftungen der Gemeinden (Art. 88 Abs. 1 ZGB).
 
 <sup>4</sup> Der Gemeinderat kann die Aufsicht über die von ihm beaufsichtigten Stiftungen an die BVG- und Stiftungsaufsicht beider Basel (BSABB) übertragen.
@@ -249,7 +249,7 @@ beschliesst:[^4]
 
 <sup>2</sup> Jeder Spruchkörper:
 
-- a. umfasst 3–5 Mitglieder, die ihre Tätigkeit im Anstellungsverhältnis mit einem Arbeitspensum ausüben, das ihrer Aufgabe angemessen ist; vorbehalten bleibt Abs. 3;
+- a. \* umfasst 3–8 Mitglieder, die ihre Tätigkeit im Anstellungsverhältnis mit einem Arbeitspensum ausüben, das ihrer Aufgabe angemessen ist; vorbehalten bleibt Abs. 3;
 - b. ist zwingend mit einem oder einer Sachverständigen aus dem Bereich der Rechtswissenschaft besetzt; überdies ist er mit Sachverständigen namentlich aus den Bereichen Sozialarbeit, Psychologie, Pädagogik, Medizin, Finanzwesen oder Kindes- und Erwachsenenschutzwesen besetzt;
 - c. umfasst ein Präsidium.
 
@@ -286,10 +286,11 @@ beschliesst:[^4]
 - l. Gewährung der Akteneinsicht und Einschränkung des Akteneinsichtsrechts (Art. 449b ZGB);
 - m. Entscheid über Informationsberechtigung (Art. 451 Abs. 2 ZGB);
 - n. Genehmigung des Abschlusses und der einvernehmlichen Abänderung eines Unterhaltsvertrags (Art. 134 Abs. 3, Art. 287 Abs. 1 ZGB);
-- o. Anordnung der Beistandschaft und Ernennung der Beiständin bzw. des Beistands zur Feststellung sowie Anfechtung des Kindesverhältnisses (Art. 306 Abs. 2, Art. 309 Abs. 1 und 2 ZGB);
+- o. \* Anordnung der Beistandschaft und Ernennung der Beiständin bzw. des Beistands zur Feststellung sowie Anfechtung des Kindesverhältnisses (Art. 306 Abs. 2, Art. 308 Abs. 2 ZGB);
 - p. Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3, Art. 322 Abs. 2 ZGB);
 - q. Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
 - r. Anordnung der Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB).
+- s. \* Handlungen nach der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft (VBVV) vom 4. Juli 2012[^22], soweit sie nicht unter Art. 416 ZGB fallen oder gemäss Art. 417 ZGB im Einzelfall der Zustimmungsbedürftigkeit durch die Kindes- und Erwachsenenschutzbehörde unterstellt wurden.
 
 ###### § 65 \* Aufsichtsbehörde
 
@@ -388,11 +389,7 @@ beschliesst:[^4]
 
 <sup>6</sup> Werden die Rechnung und der Bericht nicht fristgerecht vorgelegt, kann die Kindes- und Erwachsenenschutzbehörde diese auf Kosten der Mandatsträgerin bzw. des Mandatsträgers durch eine Drittperson erstellen lassen. Das Gleiche gilt bei mangelhafter Rechnungsablage und Berichterstattung.
 
-###### § 75 \* Kontrolle der Buchhaltung der Berufsbeistandschaften
-
-<sup>1</sup> Die Einwohnergemeinden kontrollieren periodisch bei den Berufsbeistandschaften die Buchhaltung und Gesamtbilanz sowie die Einhaltung der Vorschriften des Bundes über die Anlage und Aufbewahrung der Vermögen.
-
-<sup>2</sup> Der Regierungsrat regelt die Anforderungen an die Personen, welche Kontrollen im Sinne von Abs. 1 vornehmen können.
+###### § 75 \* …
 
 # 4.2.4 Pflegekinderwesen, Unterhaltskosten \*
 
@@ -416,11 +413,11 @@ beschliesst:[^4]
 
 ###### § 79 \* Fürsorgerische Unterbringung ohne Gefahr im Verzuge, Verfahren
 
-<sup>1</sup> Liegt keine Gefahr im Verzuge, klärt die Erwachsenenschutzbehörde die persönlichen Verhältnisse der betroffenen Person umfassend ab.
+<sup>1</sup> Liegt keine Gefahr im Verzuge, klärt die Erwachsenenschutzbehörde die persönlichen Verhältnisse der betroffenen Person umfassend ab, unter anderem auf der Grundlage von Berichten oder Gutachten von Sachverständigen. \*
 
 <sup>2</sup> Der Spruchkörper der Erwachsenenschutzbehörde hört in der Regel als Kollegium die betroffene Person persönlich an.
 
-<sup>3</sup> Nötigenfalls ist der Bericht oder das Gutachten von Sachverständigen einzuholen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Ist eine psychiatrische Begutachtung unerlässlich und kann diese nicht ambulant durchgeführt werden, weist die Erwachsenenschutzbehörde die betroffene Person zur Begutachtung in eine geeignete Einrichtung ein. Die Bestimmungen über das Verfahren bei fürsorgerischer Unterbringung sind sinngemäss anwendbar.
 
@@ -786,7 +783,7 @@ beschliesst:[^4]
 
 ###### § 128 Grabungen und Bauten
 
-<sup>1</sup> In Bezug auf Grabungen, Aufschüttungen und Bauten sind die Vorschriften des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^22] anzuwenden.
+<sup>1</sup> In Bezug auf Grabungen, Aufschüttungen und Bauten sind die Vorschriften des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^23] anzuwenden.
 
 ###### § 129 Nachbarliche Zutrittsrechte
 
@@ -800,7 +797,7 @@ beschliesst:[^4]
 
 <sup>1</sup> Grünhecken dürfen gegen den Willen der nachbarlichen Grundeigentümerschaft nicht näher als 60 cm von der Grenze und nicht höher als ihre 3-fache Distanz von derselben gehalten werden.
 
-<sup>2</sup> Für andere Einfriedungen gelten die Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^23] (RBG).
+<sup>2</sup> Für andere Einfriedungen gelten die Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^24] (RBG).
 
 ###### § 131 Pflanzen
 
@@ -870,7 +867,7 @@ beschliesst:[^4]
 
 ###### § 141 Enteignung von Quellen
 
-<sup>1</sup> Für den Anspruch auf Abtretung von Quellen und dergleichen zu Wasserversorgungen oder anderen Unternehmungen des allgemeinen Wohls besteht zugunsten von Gemeinden und Kanton das Recht auf Enteignung. Das Verfahren richtet sich nach dem Gesetz vom 19. Juni 1950[^24] über die Enteignung.
+<sup>1</sup> Für den Anspruch auf Abtretung von Quellen und dergleichen zu Wasserversorgungen oder anderen Unternehmungen des allgemeinen Wohls besteht zugunsten von Gemeinden und Kanton das Recht auf Enteignung. Das Verfahren richtet sich nach dem Gesetz vom 19. Juni 1950[^25] über die Enteignung.
 
 ###### § 142 Duldung notwendiger Arbeiten bei Bodenverbesserungen
 
@@ -916,21 +913,21 @@ beschliesst:[^4]
 <sup>1</sup> Ein gesetzliches Grundpfandrecht besteht, ohne Eintragung im Grundbuch und allen anderen Pfandrechten vorgehend, für:
 
 - a. die auf die Grundstücke entfallende Vermögenssteuer zugunsten von Kanton und Gemeinden, für das vergangene und für das laufende Jahr;
-- b. die Immobiliensteuern gemäss § 70 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 7. Februar 1974[^25];
-- c. die Erbschafts- und Schenkungssteuern gemäss § 23 des Gesetzes über die Erbschafts- und die Schenkungssteuer vom 7. Januar 1980[^26];
+- b. die Immobiliensteuern gemäss § 70 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 7. Februar 1974[^26];
+- c. die Erbschafts- und Schenkungssteuern gemäss § 23 des Gesetzes über die Erbschafts- und die Schenkungssteuer vom 7. Januar 1980[^27];
 - d. die Beurkundungs- und Grundbuchgebühren für Grundstückgeschäfte sowie die Vermessungskosten für Kanton und Gemeinden;
-- e. \* die obligatorisch basierten Teile der Gesamtabgabe gemäss dem Gebäudeversicherungsgesetz vom 24. März 2022[^27];
-- f. für Kosten, Beiträge und Gebühren zugunsten des Kantons und der Gemeinden sowie für Kosten im Zusammenhang mit Ersatzvornahmen, gestützt auf die §§ 16, 19, 32 und 34 des Gesetzes über den Wasserbau und die Nutzung der Gewässer vom 1. April 2004[^28] ;
+- e. \* die obligatorisch basierten Teile der Gesamtabgabe gemäss dem Gebäudeversicherungsgesetz vom 24. März 2022[^28];
+- f. für Kosten, Beiträge und Gebühren zugunsten des Kantons und der Gemeinden sowie für Kosten im Zusammenhang mit Ersatzvornahmen, gestützt auf die §§ 16, 19, 32 und 34 des Gesetzes über den Wasserbau und die Nutzung der Gewässer vom 1. April 2004[^29] ;
 - g. den Wasser- und Abwasserzins, welchen eine Gemeinde von der Grundeigentümerschaft für das vergangene und für das laufende Jahr zu fordern hat;
 - h. die an Kanton oder Gemeinden zu bezahlenden Beiträge an Wasserleitungen und Kanalisationen;
-- i. \* die an den Kanton und die Gemeinden zu bezahlenden Beiträge und Anschlussgebühren an öffentliche Erschliessungswerke gemäss § 94 des Gesetzes über die Enteignung vom 19. Juni 1950[^29] ;
-- j. die Umlegungskosten und Ausgleichszahlungen gemäss § 71 und für die Kosten der Ersatzvornahme gemäss § 138 des Raumplanungs- und Baugesetzes (RBG) vom 8. Januar 1998[^30];
+- i. \* die an den Kanton und die Gemeinden zu bezahlenden Beiträge und Anschlussgebühren an öffentliche Erschliessungswerke gemäss § 94 des Gesetzes über die Enteignung vom 19. Juni 1950[^30] ;
+- j. die Umlegungskosten und Ausgleichszahlungen gemäss § 71 und für die Kosten der Ersatzvornahme gemäss § 138 des Raumplanungs- und Baugesetzes (RBG) vom 8. Januar 1998[^31];
 - k. \* die Restkosten bei Bodenverbesserungen zugunsten der durchführenden Körperschaft sowie für die Unterhaltsbeiträge zugunsten der Unterhaltsgenossenschaft;
-- l. \* die Mehrwertabgabe gemäss § 3 des Gesetzes über die Abgeltung von Planungsmehrwerten vom 27. September 2018[^31].
+- l. \* die Mehrwertabgabe gemäss § 3 des Gesetzes über die Abgeltung von Planungsmehrwerten vom 27. September 2018[^32].
 
 ###### § 149 Gesetzliche Grundpfandrechte, Rangordnung, Verwertung
 
-<sup>1</sup> Die gesetzlichen Grundpfandrechte stehen unter sich alle im gleichen Rang und gehen den anderen eingetragenen Belastungen vor. Ausgenommen von dieser Rangordnung bleibt das gesetzliche Grundpfandrecht gemäss § 23 des Gesetzes über die Erbschafts- und die Schenkungssteuer vom 7. Januar 1980[^32] , das allen anderen auch gesetzlichen Pfandrechten vorgeht.
+<sup>1</sup> Die gesetzlichen Grundpfandrechte stehen unter sich alle im gleichen Rang und gehen den anderen eingetragenen Belastungen vor. Ausgenommen von dieser Rangordnung bleibt das gesetzliche Grundpfandrecht gemäss § 23 des Gesetzes über die Erbschafts- und die Schenkungssteuer vom 7. Januar 1980[^33] , das allen anderen auch gesetzlichen Pfandrechten vorgeht.
 
 <sup>2</sup> Soweit die gesetzlichen Grundpfandrechte verfallene Forderungen betreffen, werden diese gerechnet im Falle der Grundpfandverwertung von der Stellung des Verwertungsbegehrens, im Falle des Konkurses von der Konkurseröffnung.
 
@@ -1156,11 +1153,11 @@ beschliesst:[^4]
 
 ###### § 177a \* Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster)
 
-<sup>1</sup> Der Regierungsrat regelt die Organisation des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 16 des Bundesgesetzes über die Geoinformation (GeoIG) vom 5. Oktober 2007[^33].
+<sup>1</sup> Der Regierungsrat regelt die Organisation des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 16 des Bundesgesetzes über die Geoinformation (GeoIG) vom 5. Oktober 2007[^34].
 
 <sup>2</sup> Er erlässt Ausführungsbestimmungen insbesondere zu den Einzelheiten des Verfahrens für die Aufnahme von Daten in den Kataster, zur Beglaubigung von Auszügen und zum einfachen und unentgeltlichen Zugang zum Kataster.
 
-<sup>3</sup> Er legt fest, welche Geobasisdaten des kantonalen Rechts im Sinne von Art. 16 Abs. 3 GeoIG[^34] Gegenstand des Katasters sind.
+<sup>3</sup> Er legt fest, welche Geobasisdaten des kantonalen Rechts im Sinne von Art. 16 Abs. 3 GeoIG[^35] Gegenstand des Katasters sind.
 
 <sup>4</sup> Das Amt für Geoinformation ist die für den Kataster verantwortliche Stelle.
 
@@ -1174,7 +1171,7 @@ beschliesst:[^4]
 
 ###### § 179 Bisherige Fähigkeitsausweise der Notarinnen und Notare
 
-<sup>1</sup> Die gemäss den §§ 18 Abs. 2, 19 und 133 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 30. Mai 1911[^35] erworbenen Fähigkeitsausweise berechtigen weiterhin zur Übernahme oder Ausübung eines Amtes als Notarin oder Notar.
+<sup>1</sup> Die gemäss den §§ 18 Abs. 2, 19 und 133 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 30. Mai 1911[^36] erworbenen Fähigkeitsausweise berechtigen weiterhin zur Übernahme oder Ausübung eines Amtes als Notarin oder Notar.
 
 ###### § 179a \* Übergangsbestimmung betreffend das Amtsnotariat
 
@@ -1184,7 +1181,7 @@ beschliesst:[^4]
 
 ###### § 180 Bisherige Viehversicherungskassen und Zuchtgenossenschaften
 
-<sup>1</sup> Die gemäss § 29 Bst. a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 30. Mai 1911[^36] entstandenen Viehversicherungskassen und Zuchtgenossenschaften bleiben weiterhin als dem kantonalen Recht unterstehende Genossenschaften bestehen.
+<sup>1</sup> Die gemäss § 29 Bst. a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 30. Mai 1911[^37] entstandenen Viehversicherungskassen und Zuchtgenossenschaften bleiben weiterhin als dem kantonalen Recht unterstehende Genossenschaften bestehen.
 
 ###### § 181 Übergangsbestimmung betreffend Anstalten und Körperschaften des kantonalen Rechts
 
@@ -1196,11 +1193,11 @@ beschliesst:[^4]
 
 ###### § 183 Bisheriger Grenzabstand betreffend Waldbäume
 
-<sup>1</sup> Der bisherige Grenzabstand von 3 m gemäss § 81 Abs. 2 des Gesetzes betreffend die Einführung des Zivilgesetzbuches (EG ZGB) vom 30. Mai 1911[^37] für bestehende Waldbäume an öffentlichen Plätzen in Ortschaften und in Gartenanlagen um Wohnhäuser richtet sich weiterhin nach dem bisherigen Recht.
+<sup>1</sup> Der bisherige Grenzabstand von 3 m gemäss § 81 Abs. 2 des Gesetzes betreffend die Einführung des Zivilgesetzbuches (EG ZGB) vom 30. Mai 1911[^38] für bestehende Waldbäume an öffentlichen Plätzen in Ortschaften und in Gartenanlagen um Wohnhäuser richtet sich weiterhin nach dem bisherigen Recht.
 
 ###### § 184 Übergangsbestimmung betreffend bisherige Kreisgeometerbüros
 
-<sup>1</sup> Die gemäss § 150 des Gesetzes betreffend die Einführung des Zivilgesetzbuches (EG ZGB) vom 30. Mai 1911[^38] bestehenden Kreisgeometerbüros sind für die Nachführung der ihnen verbleibenden amtlichen Vermessungen weiterhin bis spätestens 31. Dezember 2014 zuständig.
+<sup>1</sup> … \*
 
 ###### § 184a \* Einführung der Neuorganisation der Behörden im Kindes- und Erwachsenenschutzbereich gemäss Änderung vom ...
 
@@ -1215,6 +1212,10 @@ beschliesst:[^4]
 <sup>5</sup> Die Amtsvormundschaften haben ihre Berichterstattung über die von ihnen geführten Mandate den neuen Mandatsträgerinnen und Mandatsträgern zu übergeben.
 
 <sup>6</sup> Die Amtsperiode der besonderen Vormundschaftsbehörden, die am 30. Juni 2012 enden würde, dauert bis zum 31. Dezember 2012.
+
+###### § 184b \* Übergangsbestimmung betreffend Kontrolle der Buchhaltung der Berufsbeistandschaften
+
+<sup>1</sup> Die Einwohnergemeinden stellen alle Kontrollberichte über die Buchhaltung der Berufsbeistandschaften fertig, die sich auf Kontrollen beziehen, welche während dem Geltungszeitraum der entsprechenden Bestimmung (§ 75) erfolgt sind.
 
 # 9.2 Änderung bisherigen Rechts
 
@@ -1283,7 +1284,7 @@ GS 36.0153
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16770)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19512)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1430,6 +1431,18 @@ GS 36.0153
 | 27.09.2018 | 01.05.2019 | Anhang 1 | Inhalt geändert | GS 2019.019 |
 | 24.03.2022 | 01.01.2023 | § 148 Abs. 1, Bst. e. | geändert | GS 2022.106 |
 | 24.03.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.106 |
+| 26.01.2023 | 01.01.2024 | § 63 Abs. 2, Bst. a. | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 79 Abs. 1 | geändert | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | § 79 Abs. 3 | aufgehoben | GS 2023.088 |
+| 26.01.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.088 |
+| 14.09.2023 | 01.01.2024 | § 52 Abs. 3, Bst. a. | aufgehoben | GS 2023.082 |
+| 14.09.2023 | 01.01.2024 | § 52 Abs. 3, Bst. b. | geändert | GS 2023.082 |
+| 14.09.2023 | 01.01.2024 | § 64 Abs. 2, Bst. o. | geändert | GS 2023.082 |
+| 14.09.2023 | 01.01.2024 | § 64 Abs. 2, Bst. s. | eingefügt | GS 2023.082 |
+| 14.09.2023 | 01.01.2024 | § 75 | aufgehoben | GS 2023.082 |
+| 14.09.2023 | 01.01.2024 | § 184 Abs. 1 | aufgehoben | GS 2023.082 |
+| 14.09.2023 | 01.01.2024 | § 184b | eingefügt | GS 2023.082 |
+| 14.09.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | GS 2023.082 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1451,6 +1464,8 @@ GS 36.0153
 | § 51 Abs. 1 | 08.03.2012 | 01.01.2013 | geändert | GS 37.893 |
 | § 51 Abs. 1 | 08.03.2012 | 01.01.2013 | geändert | GS 37.893 |
 | § 52 | 17.11.2011 | 01.01.2012 | totalrevidiert | GS 37.817 |
+| § 52 Abs. 3, Bst. a. | 14.09.2023 | 01.01.2024 | aufgehoben | GS 2023.082 |
+| § 52 Abs. 3, Bst. b. | 14.09.2023 | 01.01.2024 | geändert | GS 2023.082 |
 | § 54 Abs. 1 | 16.05.2013 | 01.01.2015 | geändert | GS 38.0273 |
 | § 54 Abs. 1, Bst. c. | 16.05.2013 | 01.01.2015 | geändert | GS 38.0273 |
 | § 54 Abs. 1, Bst. e. | 17.11.2011 | 01.01.2011 | eingefügt | GS 37.877 |
@@ -1469,10 +1484,13 @@ GS 36.0153
 | § 61 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 62 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 63 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
+| § 63 Abs. 2, Bst. a. | 26.01.2023 | 01.01.2024 | geändert | GS 2023.088 |
 | § 63 Abs. 3 | 16.06.2016 | 01.01.2017 | geändert | GS 2016.040 |
 | § 63 Abs. 3<sup>bis</sup> | 16.06.2016 | 01.01.2017 | eingefügt | GS 2016.040 |
 | § 63 Abs. 3<sup>ter</sup> | 16.06.2016 | 01.01.2017 | eingefügt | GS 2016.040 |
 | § 64 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
+| § 64 Abs. 2, Bst. o. | 14.09.2023 | 01.01.2024 | geändert | GS 2023.082 |
+| § 64 Abs. 2, Bst. s. | 14.09.2023 | 01.01.2024 | eingefügt | GS 2023.082 |
 | § 65 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 66 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | Titel 4.2.2 | 08.03.2012 | 01.01.2013 | geändert | GS 37.893 |
@@ -1486,12 +1504,15 @@ GS 36.0153
 | § 73 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 74 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 75 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
+| § 75 | 14.09.2023 | 01.01.2024 | aufgehoben | GS 2023.082 |
 | Titel 4.2.4 | 08.03.2012 | 01.01.2013 | geändert | GS 37.893 |
 | § 76 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 77 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | Titel 4.2.5 | 08.03.2012 | 01.01.2013 | geändert | GS 37.893 |
 | § 78 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 79 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
+| § 79 Abs. 1 | 26.01.2023 | 01.01.2024 | geändert | GS 2023.088 |
+| § 79 Abs. 3 | 26.01.2023 | 01.01.2024 | aufgehoben | GS 2023.088 |
 | § 80 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 81 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 82 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
@@ -1567,7 +1588,9 @@ GS 36.0153
 | § 177a | 15.06.2017 | 01.10.2017 | eingefügt | GS 2017.040 |
 | § 178 | 08.03.2012 | 01.01.2013 | totalrevidiert | GS 37.893 |
 | § 179a | 22.03.2012 | 01.01.2014 | eingefügt | GS 37.1072 |
+| § 184 Abs. 1 | 14.09.2023 | 01.01.2024 | aufgehoben | GS 2023.082 |
 | § 184a | 08.03.2012 | 01.01.2013 | eingefügt | GS 37.893 |
+| § 184b | 14.09.2023 | 01.01.2024 | eingefügt | GS 2023.082 |
 | Anhang 1 | 16.05.2013 | 01.01.2015 | Inhalt geändert | GS 38.0273 |
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 | Anhang 1 | 16.06.2016 | 01.01.2017 | Inhalt geändert | GS 2016.040 |
@@ -1576,6 +1599,8 @@ GS 36.0153
 | Anhang 1 | 31.05.2018 | 01.09.2018 | Inhalt geändert | GS 2018.056 |
 | Anhang 1 | 27.09.2018 | 01.05.2019 | Inhalt geändert | GS 2019.019 |
 | Anhang 1 | 24.03.2022 | 01.01.2023 | Inhalt geändert | GS 2022.106 |
+| Anhang 1 | 26.01.2023 | 01.01.2024 | Inhalt geändert | GS 2023.088 |
+| Anhang 1 | 14.09.2023 | 01.01.2024 | Inhalt geändert | GS 2023.082 |
 
 [^1]: SR 210
 [^2]: SR 211.231
@@ -1598,20 +1623,20 @@ GS 36.0153
 [^19]: SGS 930
 [^20]: SGS 930
 [^21]: SGS 180
-[^22]: SGS 400
+[^22]: SR 211.223.11
 [^23]: SGS 400
-[^24]: SGS 410
-[^25]: SGS 331
-[^26]: SGS 334
-[^27]: SGS 350
-[^28]: SGS 445
-[^29]: SGS 410
-[^30]: SGS 400
-[^31]: SGS 404
-[^32]: SGS 334
-[^33]: SR 510.62
+[^24]: SGS 400
+[^25]: SGS 410
+[^26]: SGS 331
+[^27]: SGS 334
+[^28]: SGS 350
+[^29]: SGS 445
+[^30]: SGS 410
+[^31]: SGS 400
+[^32]: SGS 404
+[^33]: SGS 334
 [^34]: SR 510.62
-[^35]: GS 16.104
+[^35]: SR 510.62
 [^36]: GS 16.104
 [^37]: GS 16.104
 [^38]: GS 16.104
