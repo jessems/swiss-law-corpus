@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "710.51"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224480/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den öffentlichen Verkehr
-vom 8. Dezember 2015 (Stand 1. Januar 2023)
+vom 8. Dezember 2015 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -117,7 +117,7 @@ a) Fr. 300 000.– je Standplatz;
 b) Fr. 300 000.– für die Überdachung eines Standplatzes.
 1
 
-Der Beitrag in Höhe von höchstens 50 Prozent der anrechenbaren Kosten 6 wird
+Der Beitrag in Höhe von höchstens 50 Prozent der anrechenbaren Kosten6 wird
 als Pauschalbeitrag gewährt.
 2
 
@@ -243,12 +243,13 @@ d)* anlässlich der Automatisierung des Betriebs erfolgen und insgesamt nur zu
 geringfügigen Mehrkosten führen;
 e)* eine Linie betreffen, die:
 1. wenigstens die Mindestvorgaben erfüllt und
-2. Teil eines Gesamtsystems nach Anhang 1 dieses Erlasses ist und das Gesamtsystem als Ganzes die Zielvorgaben derjenigen Linie des Gesamtsystems mit der höchsten Angebotsstufe erfüllt.
+2.* Teil eines Gesamtsystems nach Anhang 1 dieses Erlasses ist und das Gesamtsystem als Ganzes die Zielvorgaben derjenigen Linie des Gesamtsystems mit der höchsten Angebotsstufe erfüllt;
 3
 
 4
 
 710.51
+f)* ein reines Nachtangebot betreffen.
 
 IV. Beteiligung der politischen Gemeinden an den Beiträgen
 Art. 15
@@ -326,7 +327,7 @@ Art. 19
 
 c) Einwohnerzahl
 
-Als Einwohnerzahl gilt die ständige Bevölkerung nach der eidgenössischen Statistik des jährlichen Bevölkerungsstands. 9
+Als Einwohnerzahl gilt die ständige Bevölkerung nach der eidgenössischen Statistik des jährlichen Bevölkerungsstands.9
 1
 
 Art. 20
@@ -378,6 +379,8 @@ Art. 14, Abs. 3, b)
 Art. 14, Abs. 3, c)
 Art. 14, Abs. 3, d)
 Art. 14, Abs. 3, e)
+Art. 14, Abs. 3, e), 2.
+Art. 14, Abs. 3, f)
 Art. 16, Abs. 2
 Art. 16, Abs. 2bis
 Art. 16, Abs. 3
@@ -389,6 +392,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 3
@@ -411,7 +416,11 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -436,6 +445,8 @@ nGS-Fundstelle
 2022-066
 2022-066
 2022-066
+2023-085
+2023-085
 2022-066
 2022-066
 2022-066
@@ -447,8 +458,10 @@ nGS-Fundstelle
 2020-079
 2021-086
 2022-066
+2023-085
 2018-071
 2022-066
+2023-085
 2017-009
 2020-079
 2022-066
@@ -465,6 +478,8 @@ Erlassdatum
 06.12.2022
 06.12.2022
 06.12.2022
+12.12.2023
+12.12.2023
 06.12.2022
 06.12.2022
 06.12.2022
@@ -476,8 +491,10 @@ Erlassdatum
 20.10.2020
 16.11.2021
 06.12.2022
+12.12.2023
 21.08.2018
 06.12.2022
+12.12.2023
 15.11.2016
 20.10.2020
 06.12.2022
@@ -494,6 +511,8 @@ Vollzugsbeginn
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
 01.01.2023
 01.01.2023
 01.01.2023
@@ -505,8 +524,10 @@ Vollzugsbeginn
 01.01.2021
 01.01.2022
 01.01.2023
+01.01.2024
 01.01.2019
 01.01.2023
+01.01.2024
 01.01.2017
 01.01.2021
 01.01.2023
@@ -515,47 +536,27 @@ Vollzugsbeginn
 Grunderlass
 Inhalt geändert
 Inhalt geändert
-eingefügt
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 2016-016
 2017-009
 2017-009
-2018-071
-2018-071
-2018-071
-2018-071
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 08.12.2015
 15.11.2016
 15.11.2016
-21.08.2018
-21.08.2018
-21.08.2018
-21.08.2018
 
 Vollzugsbeginn
 01.01.2016
 01.01.2017
 01.01.2017
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 
 Bestimmung
 Erlass
 Anhang 1
 Anhang 3
-Art. 5, Abs. 2
-Art. 8, Abs. 2
-Art. 9, Abs. 1
-Art. 14, Abs. 2
 
 7
 
@@ -565,6 +566,10 @@ Erlassdatum
 21.08.2018
 21.08.2018
 21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
+21.08.2018
 19.11.2019
 20.10.2020
 20.10.2020
@@ -582,9 +587,11 @@ Erlassdatum
 06.12.2022
 06.12.2022
 
-8
-
 Vollzugsbeginn
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -607,6 +614,10 @@ Vollzugsbeginn
 01.01.2023
 
 Bestimmung
+Art. 5, Abs. 2
+Art. 8, Abs. 2
+Art. 9, Abs. 1
+Art. 14, Abs. 2
 Art. 14, Abs. 3
 Art. 16, Abs. 4
 Anhang 1
@@ -628,7 +639,28 @@ Anhang 1
 Anhang 2
 Anhang 3
 
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Art. 14, Abs. 3, e), 2.
+Art. 14, Abs. 3, f)
+Anhang 1
+Anhang 2
+
+8
+
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 Inhalt geändert
@@ -649,8 +681,16 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2018-071
+2018-071
+2018-071
+2018-071
 2018-071
 2018-071
 2018-071
@@ -671,6 +711,10 @@ nGS-Fundstelle
 2022-066
 2022-066
 2022-066
+2023-085
+2023-085
+2023-085
+2023-085
 
 710.51
 Anhang 1
@@ -729,24 +773,28 @@ Linie Nr.
 Linie/Strecke
 
 70.885
-72.521
-72.524
-80.0911
-80.0922
-80.120
-80.121
+72.5131
+72.5212
+72.5243
+80.0914
+80.0925
 
 Rapperswil–Rüti ZH–Wald ZH–Goldingen–Atzmännig
-Uznach–Sieben–Wangen–Reichenburg
-Ziegelbrücke–Buttikon–Galgenen–Pfäffikon SZ
+Ziegelbrücke–Bilten–Reichenburg
+Uznach–Sieben–Wangen–Lachen SZ–Pfäffikon SZ
+…
 St.Gallen–Obersteinach (Nachtangebot)
 St.Gallen–Abtwil/St.Josefen (Nachtangebot)
-Engelburg–St.Gallen–Eggersriet–Heiden
-Engelburg–St.Gallen–Rehetobel–Heiden
 
 1
 2
+3
+4
+5
 
+Eingefügt durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Aufgehoben durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 
@@ -755,8 +803,11 @@ Linie Nr.
 
 Linie/Strecke
 
-80.1323
-
+80.120
+Engelburg–St.Gallen–Eggersriet–Heiden
+80.121
+Engelburg–St.Gallen–Rehetobel–Heiden
+80.1326
 Waldkirch–Hohfirst–Engelburg
 80.151
 Gossau–St.Gallen Arena–Bahnhof–Spisertor
@@ -767,7 +818,7 @@ Engelburg–Bernhardzell–Waldkirch–Arnegg
 80.155
 Gossau Bahnhof–Walter Zoo
 Herisau–St.Gallen Arena–Abtwil–Engelburg
-80.1584
+80.1587
 80.159
 Gossau–Arnegg–Andwil–Mettendorf
 80.180
@@ -790,10 +841,12 @@ St.Gallen–Arbon (Schnellkurse)
 St.Gallen–Wittenbach–Arbon (Nachtangebot)
 80.205
 Häggenschwil-Winden–Lömmenschwil–Wittenbach
+Arbon–Berg–Wittenbach
+80.2078
 St.Gallen–Mörschwil–Tübach–Obersteinach–Steinach–Arbon
-80.2105
+80.2109
 St.Gallen–Mörschwil–Tübach–Horn–Steinach–Arbon
-80.2116
+80.21110
 80.222
 Heiden–Rheineck
 80.223
@@ -807,34 +860,30 @@ Heiden–Heerbrugg
 80.227
 Heiden–Altstätten
 …
-80.2407
+80.24011
 …
-80.2418
+80.24112
 80.242
 Rheineck–Rorschach–Goldach–Untereggen–St.Gallen
 Rorschach–Rorschacherberg–Rorschach Stadt–Goldach–
-80.2549	
+80.25413	
 St.Gallen Kantonsschule
 80.300
 Altstätten–Buchs
 80.301
 Heerbrugg–Marbach–Altstätten
-80.302
-Heerbrugg–Berneck
-80.303
-Heerbrugg–Diepoldsau–Hohenems
-80.304
-Heerbrugg–St.Margrethen–Rheineck
-3
-4
-5
 6
 7
 8
 9
+10
+11
+12
+13
 
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+Eingefügt durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Aufgehoben durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
@@ -846,9 +895,14 @@ Linie Nr.
 
 Linie/Strecke
 
-80.30510
-
+80.302
+Heerbrugg–Berneck
+80.303
+Heerbrugg–Diepoldsau–Hohenems
+80.304
+Heerbrugg–St.Margrethen–Rheineck
 Rheineck–Altenrhein
+80.30514
 80.331
 Altstätten–Eichberg
 80.332
@@ -857,6 +911,7 @@ Altstätten–Kriessern–Oberriet–Kobelwald
 Altstätten–Landmark–St.Anton
 80.351
 Heerbrugg–Widnau–Lustenau–Dornbirn
+80.352/35315 Heerbrugg–Widnau–Heerbrugg
 80.400
 Buchs–Sevelen–Sargans
 80.401
@@ -867,8 +922,8 @@ Buchs–Grabs–Gams
 Sennwald–Gams–Bendern
 80.412
 Grabs–Grabserberg–Voralp
-Buchs–Haag–Salez–Frümsen–Gams
-80.41311	
+…
+80.41316	
 80.420
 Trübbach–Oberschan–Gonzen Palfris–Weite
 80.429/430
@@ -890,7 +945,7 @@ Walenstadt–Walenstadtberg
 80.444
 Walenstadt–Unterterzen–Murg
 Unterterzen–Quarten–Oberterzen
-80.44512
+80.44517
 80.451
 Bad Ragaz–Vättis–Gigerwald
 80.452
@@ -901,76 +956,43 @@ Bad Ragaz–Altes Bad Pfäfers
 Pfäfers–St.Margrethenberg
 80.456
 Bad Ragaz Bidems–Bahnhof–Pizolbahn
-80.621
-Rapperswil–Buech Industrie
+…
+80.621 18
 80.622
 Rapperswil–Eschenbach–Wattwil
 80.623
 Rapperswil–Uznach–Ricken–Rapperswil (Nachtangebot)
 80.628
 Gommiswald–Gebertingen–Ricken
-80.630
-Benken–Uznach–Eschenbach–Goldingen–Atzmännig
-80.631
-Kaltbrunn–Uznach–Neuhaus–Eschenbach–Rüti ZH
-80.632
-Uznach–Gommiswald–Ricken
-80.633
-Uznach–Ernetschwil–Gommiswald–Rieden
-80.635
-Benken–Kaltbrunn–Schänis–Ziegelbrücke
-80.650
-Ziegelbrücke–Weesen–Amden
-Wil–Hosenruck–Weinfelden
-80.72213
-10
-11
-12
-13
+Uznach–Eschenbach–Goldingen–Atzmännig
+80.63019
+14
+15
+16
+17
+18
+19
 
 Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
-Eingefügt durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
+Eingefügt durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Aufgehoben durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Eingefügt durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
-Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
+Aufgehoben durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 
 710.51
 Linie Nr.
 
 Linie/Strecke
 
-80.724
-80.725
-80.726
-80.727
-80.728
-80.729
-80.730
-80.732
-80.733
-80.734
-80.735
-80.737
-80.738
-80.740
-80.741
-80.750
-80.751
-80.761
-80.765
-80.76614
-80.767
-80.768
-80.770
-80.770N15
-80.771
-80.772
-80.780
-80.790
-80.792
-80.942
-90.022
-90.03016
+80.63120
 
+Uznach–Neuhaus–Eschenbach–Rüti ZH
+Uznach–Gommiswald–Ricken
+Uznach–Ernetschwil–Gommiswald–Rieden
+Benken–Kaltbrunn–Schänis–Ziegelbrücke
+Ziegelbrücke–Weesen–Amden
+Wil–Hosenruck–Weinfelden
 Wil–Züberwangen–Zuzwil–Niederbüren
 Wil–Zuzwil–Niederhelfenschwil
 Wil–Zuzwil–Henau–Uzwil Bahnhof–Waldhof
@@ -1004,10 +1026,51 @@ Amriswil–Muolen
 Bad Ragaz–Fläsch–Maienfeld–Jenins–Landquart
 Chur–Bad Ragaz–Sargans–Buchs–Gams (Nachtangebot)
 
-14
-15
-16
+80.632
+80.633
+80.635
+80.650
+80.72221
+80.724
+80.725
+80.726
+80.727
+80.728
+80.729
+80.730
+80.732
+80.733
+80.734
+80.735
+80.737
+80.738
+80.740
+80.741
+80.750
+80.751
+80.761
+80.765
+80.76622
+80.767
+80.768
+80.770
+80.770N23
+80.771
+80.772
+80.780
+80.790
+80.792
+80.942
+90.022
+90.03024
+20
+21
+22
+23
+24
 
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
 Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
 Eingefügt durch V. Nachtrag vom 16. November 2021, nGS 2021-086.
 Geändert durch III. Nachtrag vom 19. November 2019, nGS 2019-085.
@@ -1041,8 +1104,8 @@ Linie/Strecke
 St.Gallen Winkeln–Bahnhof–Stephanshorn
 80.002
 St.Gallen Wolfganghof–Bahnhof–Neudorf–Guggeien
-80.003	Abtwil St.Josefen–Säntispark–St.Gallen Bahnhof–Olma Messen–
-Heiligkreuz
+80.00325	Abtwil St.Josefen–Säntispark–St.Gallen Bahnhof–Olma Messen–
+Heiligkreuzstrasse–Wittenbach
 80.004	Abtwil Säntispark–St.Gallen Bahnhof–Heiligkreuzstrasse–
 Wittenbach
 80.005
@@ -1060,32 +1123,47 @@ St.Gallen Oberhofstetten–Bahnhof–Rosenberg–Bahnhof
 80.011
 St.Gallen Bahnhof–Abacus-Platz
 Abtwil Sonnenberg–St.Gallen Spisegg–Bahnhof
-80.01217
-
-17
-
-Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
-
-710.51
+80.01226
 Wil
 Linie Nr.
 
 Linie/Strecke
 
-80.70018
-80.701
-80.70219
-80.70320
+80.70027
+80.70128
+80.70229
+80.70330
 80.704
-80.705
-80.706
-80.73121
 
 On-Demand-Angebot SALÜ
-Wil Bahnhof–Neulanden
+Wil Bahnhof–Neulanden–Spital
 Wilen bei Wil–Wil Bahnhof–Rossrüti
 Wil Reuttistrasse–Bahnhof–Neugruben
 Wil Bahnhof–Wilerwald
+
+25
+26
+27
+28
+29
+30
+
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
+Eingefügt durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
+Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
+
+710.51
+Linie Nr.
+
+Linie/Strecke
+
+80.705
+80.706
+80.73131
+
 Wil Bahnhof–Bildfeld–Bronschhofen Himmelrich
 Wil Bahnhof–Bronschhofen–Braunau
 Wil Bahnhof–Rickenbach–Kirchberg Fetzhof
@@ -1096,47 +1174,49 @@ Linie Nr.
 Linie/Strecke
 
 70.991
-70.992
-70.993
-70.994
-70.995
-
 Rapperswil Bahnhof Süd–Südquartier–Jona Bahnhof
-Rapperswil Cityplatz–Sonnenhof–Südquartier–Jona Bahnhof
-Rapperswil Bahnhof–Hanfländer–Vogelau–Tägernau Rank
+70.99232	Rapperswil Glärnischstrasse–Kreuzliplatz–Oberseeplatz–
+Jona Geberit–Feldlistrasse–Bahnhof
+70.99333	Rapperswil Bahnhof–Kreuzliplatz–Jona Altersheim Meienberg–
+Neuhof–Rankstrasse–Tägernau
+70.994
 Rapperswil Bahnhof–Kempraten–Jona Wohnheim Balm–Bahnhof
-Rapperswil Bahnhof–Jona Kreuz–Hummelberg
-
+Jona Bahnhof–Hummelberg–Buechstrasse Ost
+70.99534
+70.99635	Rapperswil Bahnhof Süd–Oberseeplatz–Jona Geberit–Feldlistrasse–
+Bahnhof
 Rorschach / Goldach / Rorschacherberg
 Linie Nr.
 
 Linie/Strecke
 
-80.25122	Goldach Bahnhof–Klosterstrasse–Rorschach Stadt Bahnhof–
+80.25136	Goldach Bahnhof–Klosterstrasse–Rorschach Stadt Bahnhof–
 Hauptbahnhof Süd–Rorschacherberg–Altenrhein
-80.25223	Goldach Bahnhof–Rorschacherberg Sonnenhof/MZH–Rorschach
+80.25237	Goldach Bahnhof–Rorschacherberg Sonnenhof/MZH–Rorschach
 Stadt Bahnhof–Tübach Tennishalle
-80.25324	Goldach Bahnhof–Kronenplatz–Rietli
-80.25425	Rorschach Hauptbahnhof Süd–Rorschacherberg Seehalde–
-Rosenegg–Rorschach Stadt Bahnhof–Goldach TZM/Kellen
+80.25338	Goldach Bahnhof–Kronenplatz–Rietli
+80.25439	Rorschach Hauptbahnhof Süd–Rorschacherberg Seehalde–
+Rosenegg–Rorschach Stadt Bahnhof–Goldach Bahnhof
 
-18
-19
-20
-21
-22
-23
-24
-25
+31
+32
+33
+34
+35
+36
+37
+38
+39
 
-Eingefügt durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
-Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
-Geändert durch IV. Nachtrag vom 20. Oktober 2020, nGS 2020-079.
 Eingefügt durch V. Nachtrag vom 16. November 2021, nGS 2021-086.
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Eingefügt durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
 Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
 Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
-Eingefügt durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
+Geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 
 710.51
 Anhang 2
@@ -1151,21 +1231,31 @@ Angebotsstufe 5:	90 und mehr Kurspaare pro Tag (Kursfolgezeit 10 Minuten
 oder weniger).
 Die Angebotsstufe einer Linie richtet sich nach der Fahrplandichte, die der Offerte
 des Transportunternehmens zugrunde liegt.
-2. Mindestvorgaben
+2. Mindestvorgaben5
 Verkehrsmittel
 
 Bahn
 
-Bus, Schiff und
-Seilbahn
+Bus mit fossilem
+Antrieb, Schiff
+und Seilbahn
+
+Bus mit
+fossilfreiem Antrieb
 
 1
 2
 3
 4
+5
 
 Angebotsstufe
 
+5
+4
+3
+2
+1
 5
 4
 3
@@ -1192,6 +1282,11 @@ Linienbelastung
 30 %
 25 %
 20 %
+35 %
+30 %
+25 %
+20 %
+20 %
 
 18
 12
@@ -1203,23 +1298,38 @@ Linienbelastung
 3
 2
 1
+6
+4
+3
+2
+1
 
 Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
 Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
 Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
 Geändert durch VI. Nachtrag vom 6. Dezember 2022, nGS 2022-066.
+Tabelle geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 
 710.51
-3. Zielvorgaben
+3. Zielvorgaben 6
 Verkehrsmittel
 
 Bahn
 
-Bus, Schiff und
-Seilbahn
+Bus mit fossilem
+Antrieb, Schiff
+und Seilbahn
+
+Bus mit
+fossilfreiem Antrieb
 
 Angebotsstufe
 
+5
+4
+3
+2
+1
 5
 4
 3
@@ -1246,6 +1356,11 @@ Linienbelastung
 40 %
 35 %
 30 %
+45 %
+40 %
+35 %
+30 %
+25 %
 
 30
 24
@@ -1257,6 +1372,21 @@ Linienbelastung
 5
 4
 3
+10
+8
+5
+4
+3
+
+4. Linien mit verschieden angetriebenen Bussen7
+Linien mit verschieden angetriebenen Bussen gelten als fossilfrei, wenn der Anteil
+fossilfrei angetriebener Busse wenigstens einen Drittel erreicht.
+
+6
+7
+
+Tabelle geändert durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
+Eingefügt durch VII. Nachtrag vom 12. Dezember 2023, nGS 2023-085.
 
 710.51
 Anhang 3
