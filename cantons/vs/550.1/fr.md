@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2021-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2974/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/3541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la police cantonale
 
 (LPol)
 
-du 11.11.2016 (état 01.10.2021)
+du 11.11.2016 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -544,6 +544,8 @@ ordonne:[^1]
 
 <sup>3</sup> Le traitement des données servant ou ayant servi à l’accomplissement des tâches de la police judiciaire est réglé dans le CPP, la loi d’application du CPP, le concordat réglant la coopération en matière de police en Suisse romande et dans la loi concernant les dossiers de police judiciaire.
 
+<sup>4</sup> Le traitement de données personnelles effectué par la police à des fins de prévention, d’élucidation et de poursuites d’infractions ou d’exécution de sanctions pénales, y compris à des fins de protection contre les menaces pour la sécurité publique et de prévention de telles menaces, dans le cadre de l’acquis de Schengen ou de l’application d’accords internationaux conclus avec l’Union européenne ou avec des Etats Schengen et qui renvoient à la directive (UE) 2016/680 pour ce qui est de la protection des données, est régi par la LIPDA. \*
+
 ###### Art. 51 Données de police
 
 <sup>1</sup> On entend par données de police les données personnelles ou sensibles nécessaires à la police cantonale dans l’accomplissement des tâches qui lui incombent en vertu de la présente loi.
@@ -952,6 +954,7 @@ RCV BO/Abl. 49/2016, 49/2017
 | 10.06.2021 | 01.10.2021 | Art. 59 al. 4, b) | introduit | RO/AGS 2021-141, 2021-142 |
 | 10.06.2021 | 01.10.2021 | Art. 59 al. 5 | introduit | RO/AGS 2021-141, 2021-142 |
 | 10.06.2021 | 01.10.2021 | Art. 59a | introduit | RO/AGS 2021-141, 2021-142 |
+| 16.03.2023 | 01.01.2024 | Art. 50 al. 4 | introduit | RO/AGS 2023-089 |
 
 # Tableau des modifications par disposition
 
@@ -959,6 +962,7 @@ RCV BO/Abl. 49/2016, 49/2017
 |---|---|---|---|---|
 | Acte législatif | 11.11.2016 | 01.01.2018 | première version | BO/Abl. 49/2016, 49/2017 |
 | Art. 31 al. 1 | 08.06.2021 | 01.09.2021 | modifié | RO/AGS 2021-101, 2021-102 |
+| Art. 50 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
 | Art. 59 | 10.06.2021 | 01.10.2021 | titre modifié | RO/AGS 2021-141, 2021-142 |
 | Art. 59 al. 1 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
 | Art. 59 al. 2 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
