@@ -3,457 +3,611 @@ jurisdiction: "SH"
 number: "611.103"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214537/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/246738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32123"
 format: "pdf"
 ---
 
+Kanton Schaffhausen
+
 611.103
 
 Finanzhaushaltsverordnung
-vom 12. Dezember 2017
-
+Vom 12. Dezember 2017 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf das Finanzhaushaltsgesetz vom 20. Februar 2017,
 beschliesst:
 
-1.
+1 Allgemeine Bestimmungen und Begriffe
+§ 1
 
-Allgemeine Bestimmungen und Begriffe
+Zweck und Geltungsbereich
 
-§1
-1 Diese Verordnung vollzieht und ergänzt die gesetzlichen RegelunZweck und Gelgen zur Haushaltführung von Kanton und Gemeinden für die kanto- tungsbereich
-nale Verwaltung.
-2 Sie gilt für den Kantonsrat, die Gerichte und die Spezialverwaltungen unter Vorbehalt abweichender gesetzlicher Bestimmungen sinngemäss.
+Diese Verordnung vollzieht und ergänzt die gesetzlichen Regelungen zur
+Haushaltführung von Kanton und Gemeinden für die kantonale Verwaltung.
+1
+
+Sie gilt für den Kantonsrat, die Gerichte und die Spezialverwaltungen unter
+Vorbehalt abweichender gesetzlicher Bestimmungen sinngemäss.
+2
+
+§ 8 Abs. 1 und 2 (Regelwerk und Kontenplan) und § 11 (Abschreibung des
+Verwaltungsvermögens) dieser Verordnung gelten auch für die Gemeinden.
+Für die Anstalten des kommunalen Rechts, die Zweckverbände, die übrigen
+der Zusammenarbeit der Gemeinden dienenden öffentlich-rechtlichen Organisationen sowie die eigenwirtschaftlich betriebenen Verwaltungsbereiche
+gelten sie, soweit nicht besondere Bestimmungen gelten. Diese bedürfen zu
+ihrer Gültigkeit der Genehmigung des für Gemeindeangelegenheiten zuständigen Departementes. *
 3
-§ 8 Abs. 1 und 2 (Regelwerk und Kontenplan) und § 11 (Abschreibung des Verwaltungsvermögens) dieser Verordnung gelten auch
-für die Gemeinden. Für die Anstalten des kommunalen Rechts, die
-Zweckverbände, die übrigen der Zusammenarbeit der Gemeinden
-dienenden öffentlich-rechtlichen Organisationen sowie die eigenwirtschaftlich betriebenen Verwaltungsbereiche gelten sie, soweit nicht
-besondere Bestimmungen gelten. 2) Diese bedürfen zu ihrer Gültigkeit der Genehmigung des für Gemeindeangelegenheiten zuständigen Departementes.
 
-§2
+§ 2
+
+Weisungen und Richtlinien
+
+Der Regierungsrat erlässt ergänzende Weisungen über die Erstellung des
+Budgets und des Finanzplans.
 1
-Der Regierungsrat erlässt ergänzende Weisungen über die Erstel- Weisungen und
-Richtlinien
-lung des Budgets und des Finanzplans.
 
-Amtsblatt 2017, S. 1991
-Schaffhauser Rechtsbuch 1997
+Die Finanzverwaltung erlässt ergänzende Weisungen über den Abschluss
+der Jahresrechnung sowie zur Steuerung des Rechnungswesens. Diese bedürfen zu ihrer Gültigkeit der Genehmigung des Finanzdepartementes.
+2
 
-1/2020
+Die Staatskanzlei erlässt ergänzende Weisungen zur Beschaffung von
+Drucksachen und Büromaterialien, ITSH erlässt ergänzende Weisungen zur
+Beschaffung von Informatikmitteln. Diese bedürfen zu ihrer Gültigkeit der
+Genehmigung des Regierungsrates. *
+3
 
 1
+* Änderungstabellen am Schluss des Erlasses
 
 611.103
 
-Finanzhaushaltsverordnung
-Die Finanzverwaltung erlässt ergänzende Weisungen über den Abschluss der Jahresrechnung sowie zur Steuerung des Rechnungswesens. Diese bedürfen zu ihrer Gültigkeit der Genehmigung des
-Finanzdepartementes.
-3 Die Staatskanzlei erlässt ergänzende Weisungen zur Beschaffung
-von Drucksachen und Büromaterialien, KSD erlässt ergänzende
-Weisungen zur Beschaffung von Informatikmitteln. Diese bedürfen
-zu ihrer Gültigkeit der Genehmigung des Regierungsrates.
-4 Die Verwaltungseinheiten können für ihren Finanzbereich Weisungen erlassen. Sie sind der Finanzkontrolle mitzuteilen.
-2
+Kanton Schaffhausen
 
-§3
+Die Verwaltungseinheiten können für ihren Finanzbereich Weisungen erlassen. Sie sind der Finanzkontrolle mitzuteilen.
+4
+
+§ 3
+
 Verwaltungseinheiten
 
-Verwaltungseinheiten im Sinne des Finanzhaushaltsgesetzes sind
-die Staatskanzlei, die Dienststellen und die unselbständigen Anstalten.
+Verwaltungseinheiten im Sinne des Finanzhaushaltsgesetzes sind die
+Staatskanzlei, die Dienststellen und die unselbständigen Anstalten.
+1
 
-2.
+2 Ausgaben und Kredite
+§ 4
 
-Ausgaben und Kredite
-
-§4
 Ausgabenbefugnis
 
+Die Ausgabenbefugnis ist das Recht, im Rahmen des genehmigten Budgetkredits finanzielle Verpflichtungen einzugehen.
 1
-Die Ausgabenbefugnis ist das Recht, im Rahmen des genehmigten
-Budgetkredits finanzielle Verpflichtungen einzugehen.
-2 Unter Vorbehalt abweichender Regelungen steht die Ausgabenbefugnis zu:
-a) dem Regierungsrat,
-b) den Departementen bei Ausgaben bis 100'000 Franken pro Geschäftsvorfall in ihrem Zuständigkeitsbereich,
-c) den Verwaltungseinheiten bei Ausgaben bis 30'000 Franken pro
-Geschäftsvorfall in ihrem Zuständigkeitsbereich.
-3 Die Ausgabenbefugnis kann von der jeweils zuständigen Stelle im
-Sinne von Abs. 2 an bestimmte Personen einer untergeordneten
-Verwaltungseinheit delegiert werden. Die Delegation ist der Finanzverwaltung mitzuteilen. 3)
 
-§5
-Verpflichtungsund Zusatzkredit
+Unter Vorbehalt abweichender Regelungen steht die Ausgabenbefugnis
+zu:
+2
+
+a)
+b)
+c)
+
+dem Regierungsrat
+den Departementen bei Ausgaben bis Fr. 100'000.00 pro Geschäftsvorfall in ihrem Zuständigkeitsbereich
+den Verwaltungseinheiten bei Ausgaben bis Fr. 30'000.00 pro Geschäftsvorfall in ihrem Zuständigkeitsbereich
+
+Die Ausgabenbefugnis kann von der jeweils zuständigen Stelle im Sinne
+von Abs. 2 an bestimmte Personen einer untergeordneten Verwaltungseinheit delegiert werden. Die Delegation ist der Finanzverwaltung mitzuteilen. *
+3
+
+§ 5
+
+Verpflichtungs- und Zusatzkredit
+
+Ein Verpflichtungs- oder Zusatzkredit ist zu beantragen für neue, einmalige
+Ausgaben, die sich auf mehrere Jahre verteilen. *
+1
+
+Verpflichtungs- und Zusatzkredite sind dem Kantonsrat mit separatem Bericht zu unterbreiten, wenn sie dem obligatorischen Finanzreferendum unterstehen. Unterliegen sie dem fakultativen Referendum oder fallen sie in die
+abschliessende Zuständigkeit des Kantonsrates, können sie mit dem Bericht
+und Antrag zum Budget oder zur Jahresrechnung unterbreitet werden. *
+2
+
+Verpflichtungs- und Zusatzkredite sind innert zweier Jahre, nachdem das
+Vorhaben ausgeführt ist und allfällige Beiträge Dritter definitiv festgelegt
+sind, abzurechnen.
+3
 
 2
 
-Ein Verpflichtungs- oder Zusatzkredit ist zu beantragen für neue,
-einmalige Ausgaben, die sich auf mehrere Jahre verteilen. 2)
-2 Verpflichtungs- und Zusatzkredite sind dem Kantonsrat mit separatem Bericht zu unterbreiten, wenn sie dem obligatorischen Finanzreferendum unterstehen. Unterliegen sie dem fakultativen Referen1
-
-Schaffhauser Rechtsbuch 1997
-
-Finanzhaushaltsverordnung
+Kanton Schaffhausen
+§ 6
 
 611.103
 
-dum oder fallen sie in die abschliessende Zuständigkeit des Kantonsrates, können sie mit dem Bericht und Antrag zum Budget oder
-zur Jahresrechnung unterbreitet werden 2).
-3 Verpflichtungs- und Zusatzkredite sind innert zweier Jahre, nachdem das Vorhaben ausgeführt ist und allfällige Beiträge Dritter definitiv festgelegt sind, abzurechnen.
-§6
-Ein Nachtragskredit ist zu beantragen, wenn eine neue einmalige Nachtrags- und
-Ausgabe Mehrkosten von über 100'000 Franken oder neue jährlich Exekutivkredit
-wiederkehrende Ausgaben Mehrkosten von über 20'000 Franken
-verursacht.
-2 Ein Exekutivkredit ist für Ausgaben von mehr als 10'000 Franken
-zu beantragen, wenn der genehmigte Budgetkredit um mehr als 10
-Prozent überschritten wird. 2)
-3 Es sind Angaben zu machen:
-a) zu den Ursachen und der Notwendigkeit der Krediterhöhung,
-b) zur zeitlichen Dringlichkeit und
-c) zum Einfluss auf den Kreditbedarf der Finanzplanjahre.
-4
-Gesammelt vor dem Jahresabschluss zu beantragen sind Exekutivkredite 3)
-a) wenn es sich um gebundene Ausgaben handelt;
-b) wenn die Ausgaben auf einer anderen Finanzposition budgetiert
-wurden;
-c) wenn den Ausgaben im gleichen Rechnungsjahr entsprechende
-sachbezogene Einnahmen gegenüberstehen.
+Nachtrags- und Exekutivkredit
+
+Ein Nachtragskredit ist zu beantragen, wenn eine neue einmalige Ausgabe
+Mehrkosten von über Fr. 100'000.00 oder neue jährlich wiederkehrende
+Ausgaben Mehrkosten von über Fr. 20'000.00 verursacht.
 1
 
-§7
-Über Exekutivkredite ist der Kantonsrat im Bericht zur Jahresrech- Informationspflicht
-nung in geeigneter Form zu orientieren.
+Ein Exekutivkredit ist für Ausgaben von mehr als Fr. 10'000.00 zu beantragen, wenn der genehmigte Budgetkredit um mehr als 10 Prozent überschritten wird. *
+2
 
-3.
+3
 
-Rechnungslegung
+Es sind Angaben zu machen:
 
-§8
-1 Anzuwendendes Regelwerk für die Rechnungslegung ist das HarRegelwerk und
-monisierte Rechnungsmodell für die Kantone und Gemeinden Kontenplan
-(HRM2) der kantonalen Finanzdirektorinnen und Finanzdirektoren
-vom 25. Januar 2008 in der gültigen Fassung. Abweichungen vom
-HRM2 sind im Anhang zur Jahresrechnung auszuweisen.
-2 Die ersten vier Positionen des Kontenrahmens gemäss dem HRM2
-sind für den Kontenplan verbindlich.
+a)
+b)
+c)
 
-Schaffhauser Rechtsbuch 1997
+zu den Ursachen und der Notwendigkeit der Krediterhöhung
+zur zeitlichen Dringlichkeit und
+zum Einfluss auf den Kreditbedarf der Finanzplanjahre
 
-1/2023
+Gesammelt vor dem Jahresabschluss zu beantragen sind Exekutivkredite: *
+4
+
+a)
+b)
+c)
+
+§ 7
+
+wenn es sich um gebundene Ausgaben handelt
+wenn die Ausgaben auf einer anderen Finanzposition budgetiert wurden
+wenn den Ausgaben im gleichen Rechnungsjahr entsprechende
+sachbezogene Einnahmen gegenüberstehen
+Informationspflicht
+
+Über Exekutivkredite ist der Kantonsrat im Bericht zur Jahresrechnung in
+geeigneter Form zu orientieren.
+1
+
+3 Rechnungslegung
+§ 8
+
+Regelwerk und Kontenplan
+
+Anzuwendendes Regelwerk für die Rechnungslegung ist das Harmonisierte Rechnungsmodell für die Kantone und Gemeinden (HRM2) der kantonalen Finanzdirektorinnen und Finanzdirektoren vom 25. Januar 2008 in der
+gültigen Fassung. Abweichungen vom HRM2 sind im Anhang zur Jahresrechnung auszuweisen.
+1
+
+Die ersten vier Positionen des Kontenrahmens gemäss dem HRM2 sind für
+den Kontenplan verbindlich.
+2
+
+Die Finanzverwaltung legt den Kontenplan nach Anhörung der betroffenen
+Verwaltungseinheiten fest.
+3
 
 3
 
 611.103
+§ 9
 
-Finanzhaushaltsverordnung
-3 Die Finanzverwaltung legt den Kontenplan nach Anhörung der betroffenen Verwaltungseinheiten fest.
-
-§9
+Kanton Schaffhausen
 Periodenabgrenzung
+
+Die Aufwände und Erträge der Erfolgsrechnung sowie die Ausgaben und
+Einnahmen der Investitionsrechnung sind grundsätzlich in derjenigen Periode (Rechnungsjahr) zu erfassen, in der sie verursacht werden.
+1
+
+Rechnungsabgrenzungen sind grundsätzlich vorzunehmen, wenn der einzelne Geschäftsvorfall mehr als Fr. 10'000.00 beträgt. Auf Abgrenzungen
+kann bei Schul- und Studiengeldern verzichtet werden. *
+2
+
+3
+
+Rückstellungen sind zu bilden, wenn:
+
+a)
+b)
+c)
+4
+
+die Höhe der Verpflichtung schätzbar ist und mehr als Fr. 100'000.00
+beträgt
+der Ursprung der Verpflichtung in einem Ereignis vor dem Bilanzstichtag liegt und
+der Mittelabfluss zur Erfüllung der Verpflichtung wahrscheinlich ist
+
+…*
+
+§ 10 *
 
 Steuerabgrenzung
 
+Steuern sind grundsätzlich nach dem Soll-Prinzip abzugrenzen. Für Quellensteuern gilt das Kassaprinzip, für die Direkten Bundessteuern das jeweils
+für den Bund geltende Prinzip.
 1
-Die Aufwände und Erträge der Erfolgsrechnung sowie die Ausgaben und Einnahmen der Investitionsrechnung sind grundsätzlich in
-derjenigen Periode (Rechnungsjahr) zu erfassen, in der sie verursacht werden.
-2 Rechnungsabgrenzungen sind grundsätzlich vorzunehmen, wenn
-der einzelne Geschäftsvorfall mehr als 10'000 Franken beträgt. Auf
-Abgrenzungen kann bei Schul- und Studiengeldern verzichtet werden. 7)
-3 Rückstellungen sind zu bilden, wenn:
-a) die Höhe der Verpflichtung schätzbar ist und mehr als 100'000
-Franken beträgt;
-b) der Ursprung der Verpflichtung in einem Ereignis vor dem Bilanzstichtag liegt und
-c) der Mittelabfluss zur Erfüllung der Verpflichtung wahrscheinlich
-ist.
-4 Rückstellungen können für Mehraufwände infolge des aktuellen
-Bemessungsjahres im Ressourcenausgleich des Nationalen Finanzausgleichs im Vergleich zum aktuellen Referenzjahr gebildet werden, soweit dies nicht zu einem negativen Jahresergebnis führt. 5)
 
-§ 10 6)
-1
-Steuern sind grundsätzlich nach dem Soll-Prinzip abzugrenzen.
-Für Quellensteuern gilt das Kassaprinzip, für die Direkten Bundessteuern das jeweils für den Bund geltende Prinzip.
-2 Steuerrelevante Informationen sind mindestens bis zum Stichtag
-vom 15. Dezember des jeweiligen Rechnungsjahres für die Steuerabgrenzung nach dem Soll-Prinzip zu berücksichtigen.
+Steuerrelevante Informationen sind mindestens bis zum Stichtag vom
+15. Dezember des jeweiligen Rechnungsjahres für die Steuerabgrenzung
+nach dem Soll-Prinzip zu berücksichtigen.
+2
+
 § 11
 
-Abschreibung
-des Verwaltungsvermögens
+Abschreibung des Verwaltungsvermögens
 
+Die Anlagen des Verwaltungsvermögens werden linear über die folgende
+Nutzungsdauer abgeschrieben:
+1
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i) *
 4
 
-1 Die Anlagen des Verwaltungsvermögens werden linear über die
-folgende Nutzungsdauer abgeschrieben:
-a) Gebäude, Hochbauten: 25 Jahre
-b) Tiefbauten: 40 Jahre
-c) Abwasseranlagen: 15 Jahre
-d) Abfallanlagen: 30 Jahre
-e) Mobilien, Ausstattungen, Maschinen und allgemeine Motorfahrzeuge: 5 Jahre
+Gebäude, Hochbauten:
+Tiefbauten:
+Abwasseranlagen:
+Abfallanlagen:
+Mobilien, Ausstattungen, Maschinen und allgemeine
+Motorfahrzeuge:
+Spezialfahrzeuge:
+Immaterielle Anlagen:
+Informatik- und Kommunikationssysteme:
+Investitionsbeiträge Wirtschaftsförderung:
 
-Schaffhauser Rechtsbuch 1997
+25 Jahre
+40 Jahre
+15 Jahre
+30 Jahre
+5 Jahre
+15 Jahre
+5 Jahre
+5 Jahre
+5 Jahre
 
-Finanzhaushaltsverordnung
+Kanton Schaffhausen
 
 611.103
 
-f) Spezialfahrzeuge: 15 Jahre
-g) Immaterielle Anlagen: 5 Jahre
-h) Informatik- und Kommunikationssysteme: 5 Jahre
-i) Investitionsbeiträge Wirtschaftsförderung: 5 Jahre 3)
-2 Nicht abgeschrieben werden Grund und Boden, Wald, Anlagen im
-Bau, Darlehen, Beteiligungen und Grundkapitalien.
-3 Investitionsbeiträge sind während derjenigen Nutzungsdauer abzuschreiben, die für die Anlage gilt, für die sie ausgerichtet werden. Die
-Nutzungsdauer kann von den Nutzungsdauern gemäss Abs. 1 abweichen. 3) Massgebend sind die zugrundeliegenden Subventionsbestimmungen. 3)
+Nicht abgeschrieben werden Grund und Boden, Wald, Anlagen im Bau,
+Darlehen, Beteiligungen und Grundkapitalien.
+2
+
+Investitionsbeiträge sind während derjenigen Nutzungsdauer abzuschreiben, die für die Anlage gilt, für die sie ausgerichtet werden. Die Nutzungsdauer kann von den Nutzungsdauern gemäss Abs. 1 abweichen.Massgebend sind die zugrundeliegenden Subventionsbestimmungen. *
+3
+
+Die Abschreibungen beginnen im Jahr der Nutzung der Anlage. Im ersten
+Jahr der Nutzung wird eine ganze Jahresabschreibung vorgenommen.
 4
-Die Abschreibungen beginnen im Jahr der Nutzung der Anlage. Im
-ersten Jahr der Nutzung wird eine ganze Jahresabschreibung vorgenommen.
+
 § 12
-Die Rechnungen der selbständigen Verwaltungsorganisationen des Konsolidierte
-kantonalen öffentlichen Rechts werden im Beteiligungs- und Ge- Rechnung
-währleistungsspiegel im Anhang der Rechnung aufgeführt.
 
-4.
+Konsolidierte Rechnung
 
-Rechnungs- und Verwaltungsführung
+Die Rechnungen der selbständigen Verwaltungsorganisationen des kantonalen öffentlichen Rechts werden im Beteiligungs- und Gewährleistungsspiegel im Anhang der Rechnung aufgeführt.
+1
 
+4 Rechnungs- und Verwaltungsführung
 § 13
-1 Zahlungen dürfen nur vorgenommen werden, wenn die finanzielle
-ZahlungsanweiVerpflichtung von einer ausgabenbefugten Person angewiesen wor- sung
-den ist.
-2 Die ausgabenbefugten Personen sind für ihren Zuständigkeitsbereich auch anweisungsberechtigt. Sie können weitere anweisungsberechtigte Personen bestimmen. Diese sind der Finanzverwaltung
-bekannt zu geben.
-3 Wer mit der Anweisung begünstigt wird, darf die Unterschrift für die
-Anweisung nicht selbst erteilen.
-4 Für die Anweisung von zugesicherten oder durchlaufenden Beiträgen sowie gesetzlich oder vertraglich bezüglich Zweck, Höhe, Auszahlungsjahr und Empfänger feststehenden finanziellen Verpflichtungen sind die zuständigen Verwaltungseinheiten befugt.
 
-Schaffhauser Rechtsbuch 1997
+Zahlungsanweisung
 
-1/2023
+Zahlungen dürfen nur vorgenommen werden, wenn die finanzielle Verpflichtung von einer ausgabenbefugten Person angewiesen worden ist.
+1
 
-5
+Die ausgabenbefugten Personen sind für ihren Zuständigkeitsbereich auch
+anweisungsberechtigt. Sie können weitere anweisungsberechtigte Personen
+bestimmen. Diese sind der Finanzverwaltung bekannt zu geben.
+2
 
-611.103
+Wer mit der Anweisung begünstigt wird, darf die Unterschrift für die Anweisung nicht selbst erteilen.
+3
 
-Finanzhaushaltsverordnung
+Für die Anweisung von zugesicherten oder durchlaufenden Beiträgen sowie gesetzlich oder vertraglich bezüglich Zweck, Höhe, Auszahlungsjahr und
+Empfänger feststehenden finanziellen Verpflichtungen sind die zuständigen
+Verwaltungseinheiten befugt.
+4
+
 § 14
 
 Buchungsbeleg
 
-Die Anweisung für eine Buchung zulasten oder zugunsten eines
-Kontos der Erfolgsrechnung, der Investitionsrechnung oder Bilanz
-bedarf eines Belegs mit einer Unterschrift einer anweisungsberechtigten Person.
-2 Mit der Unterschrift wird die Richtigkeit der Buchung bestätigt bezüglich:
-a) Lieferung der Güter respektive Erbringung der Dienstleistungen
-an den Kanton;
-b) Übereinstimmung mit dem Auftrag;
-c) Übereinstimmung mit den Rechtsgrundlagen im Fall von Zahlungen ohne Gegenleistungen;
-d) ausreichendem Budgetkredit und vorliegender Ausgabenbefugnis;
-e) korrekter Berechnung des Endbetrags inklusive Abzug allfälliger
-Rabatte und Skonti;
-f) Richtigkeit der Kontierung.
-3
-Die Finanzverwaltung ist befugt, in Absprache mit den anweisungsberechtigten Personen Korrekturbuchungen vorzunehmen.
+Die Anweisung für eine Buchung zulasten oder zugunsten eines Kontos
+der Erfolgsrechnung, der Investitionsrechnung oder Bilanz bedarf eines Belegs mit einer Unterschrift einer anweisungsberechtigten Person.
 1
 
+5
+
+611.103
+2
+
+Kanton Schaffhausen
+
+Mit der Unterschrift wird die Richtigkeit der Buchung bestätigt bezüglich:
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+Lieferung der Güter respektive Erbringung der Dienstleistungen an
+den Kanton
+Übereinstimmung mit dem Auftrag
+Übereinstimmung mit den Rechtsgrundlagen im Fall von Zahlungen
+ohne Gegenleistungen
+ausreichendem Budgetkredit und vorliegender Ausgabenbefugnis
+korrekter Berechnung des Endbetrags inklusive Abzug allfälliger Rabatte und Skonti
+Richtigkeit der Kontierung
+
+Die Finanzverwaltung ist befugt, in Absprache mit den anweisungsberechtigten Personen Korrekturbuchungen vorzunehmen.
+3
+
 § 15
-Elektronische
-Belege
 
-Belege können elektronisch ausgestellt und aufbewahrt werden,
-wenn die Sicherheit vor Verlust und Beschädigung, die Integrität, die
-Authentizität und die Verfügbarkeit sichergestellt sind.
+Elektronische Belege
 
-Forderungsund Verlustscheinbewirtschaftung
-
-Forderungen werden nach Massgabe ihrer Höhe sowie des Verjährungsdatums bewirtschaftet.
-2 Die Finanzverwaltung ist befugt, gerichtliche und aussergerichtliche Nachlassverträge zu schliessen und einvernehmliche private
-Schuldenbereinigungen zu treffen.
-3 Sie kann Verlustscheine unter Nominalwert zurückkaufen, wenn
-die Voraussetzungen für den Forderungsverzicht ausgewiesen sind.
-Bei Beträgen von mehr als 100'000 Franken ist die Zustimmung des
-Finanzdepartementes einzuholen.
-4
-Sie kann Forderungen mit Zustimmung des Finanzdepartementes
-abschreiben.
-5 Vorbehalten bleiben in den Fällen gemäss Abs. 2 bis 4 spezialgesetzliche Bestimmungen der Verwaltungseinheiten zum Inkasso.
+Belege können elektronisch ausgestellt und aufbewahrt werden, wenn die
+Sicherheit vor Verlust und Beschädigung, die Integrität, die Authentizität und
+die Verfügbarkeit sichergestellt sind.
+1
 
 § 16
 
-6
+Forderungs- und Verlustscheinbewirtschaftung
 
+Forderungen werden nach Massgabe ihrer Höhe sowie des Verjährungsdatums bewirtschaftet.
 1
 
-Schaffhauser Rechtsbuch 1997
+Die Finanzverwaltung ist befugt, gerichtliche und aussergerichtliche Nachlassverträge zu schliessen und einvernehmliche private Schuldenbereinigungen zu treffen.
+2
 
-Finanzhaushaltsverordnung
+Sie kann Verlustscheine unter Nominalwert zurückkaufen, wenn die Voraussetzungen für den Forderungsverzicht ausgewiesen sind. Bei Beträgen
+von mehr als Fr. 100'000.00 ist die Zustimmung des Finanzdepartementes
+einzuholen.
+3
+
+Sie kann Forderungen mit Zustimmung des Finanzdepartementes
+abschreiben.
+4
+
+Vorbehalten bleiben in den Fällen gemäss Abs. 2 bis 4 spezialgesetzliche
+Bestimmungen der Verwaltungseinheiten zum Inkasso.
+5
+
+6
+
+Kanton Schaffhausen
+§ 17
+1
 
 611.103
 
-§ 17
+Kosten- und Leistungsrechnung
+
 Eine Kosten- und Leistungsrechnung führen können:
-a) Amt für Geoinformation,
-b) IKL,
-c) KSD,
-d) Strassenverkehrs- und Schifffahrtsamt,
-e) Tiefbauamt.
 
-Kosten- und
-Leistungsrechnung
-
+a)
+b)
+c) *
+d)
+e)
 § 18
-1 Risiken, die nicht von Gesetzes wegen zu versichern sind, werden
-Versicherungen
-grundsätzlich versichert, wenn das Schadenpotenzial mehr als
-100'000 Franken beträgt. Auf eine Versicherung kann verzichtet
-werden, wenn die Eintretenswahrscheinlichkeit des Schadensereignisses tief oder das Preis-Leistungs-Verhältnis unbefriedigend ist.
-2 Die Finanzverwaltung koordiniert die Sachversicherungen und
-schliesst Policen ab. Die Verwaltungseinheiten haben Risiken mit
-Schadenpotential von mehr als 100'000 Franken und die Eintretenswahrscheinlichkeit eines Schadenereignisses in ihrem Zuständigkeitsbereich der Finanzverwaltung zu melden.
 
-§ 19
-Dem Finanzdepartement zur Vorprüfung zuzustellen sind:
-Finanzieller Mita) Anträge mit erheblichen Auswirkungen auf den Finanzhaushalt bericht
-des Kantons,
-b) Antworten auf parlamentarische Aufträge und Anfragen mit erheblicher Kostenfolge für den Kanton,
-c) grundsätzliche Fragen zur Anwendung des Finanzhaushaltsrechts und zur Regelung von finanziell relevanten Zuständigkeiten.
-2 Erheblich sind einmalige Ausgaben von mehr als 100'000 Franken
-und wiederkehrende Ausgaben von mehr als 20'000 Franken.
-3 Die Frist zur Stellungnahme beträgt mindestens 10 Arbeitstage.
+Amt für Geoinformation
+IKL
+ITSH
+Strassenverkehrs- und Schifffahrtsamt
+Tiefbauamt
+Versicherungen
+
+Risiken, die nicht von Gesetzes wegen zu versichern sind, werden grundsätzlich versichert, wenn das Schadenpotenzial mehr als Fr. 100'000.00 beträgt. Auf eine Versicherung kann verzichtet werden, wenn die Eintretenswahrscheinlichkeit des Schadensereignisses tief oder das Preis-LeistungsVerhältnis unbefriedigend ist.
 1
 
-5.
+Die Finanzverwaltung koordiniert die Sachversicherungen und schliesst
+Policen ab. Die Verwaltungseinheiten haben Risiken mit Schadenpotential
+von mehr als Fr. 100'000.00 und die Eintretenswahrscheinlichkeit eines
+Schadenereignisses in ihrem Zuständigkeitsbereich der Finanzverwaltung
+zu melden.
+2
 
-Zuständigkeiten
+§ 19
+1
 
-§ 20
-1 Die Verwaltungseinheiten:
-Aufgaben der
-a) kontrollieren laufend die Beanspruchung der Kredite, ein- Verwaltungseinheiten
-schliesslich der noch nicht zur Zahlung gelangten finanziellen
-Verpflichtungen, und sind für deren Einhaltung verantwortlich;
+Finanzieller Mitbericht
 
-Schaffhauser Rechtsbuch 1997
+Dem Finanzdepartement zur Vorprüfung zuzustellen sind:
 
-1/2023
+a)
+b)
+c)
+
+Anträge mit erheblichen Auswirkungen auf den Finanzhaushalt des
+Kantons
+Antworten auf parlamentarische Aufträge und Anfragen mit erheblicher Kostenfolge für den Kanton
+grundsätzliche Fragen zur Anwendung des Finanzhaushaltsrechts
+und zur Regelung von finanziell relevanten Zuständigkeiten
+
+Erheblich sind einmalige Ausgaben von mehr als Fr. 100'000.00 und wiederkehrende Ausgaben von mehr als Fr. 20'000.00.
+2
+
+3
+
+Die Frist zur Stellungnahme beträgt mindestens 10 Arbeitstage.
 
 7
 
 611.103
 
-Finanzhaushaltsverordnung
-b) stellen sicher, dass ihre Ausgaben und Einnahmen auf einer genügenden Rechtsgrundlage beruhen;
-c) stellen die Einhaltung der Haushaltsgrundsätze bei der Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte
-sicher;
-d) führen über die Rückstellungen und die Eventualverpflichtungen
-Kontrolle;
-e) machen die finanziellen Ansprüche gegenüber Dritten geltend;
-f) führen ein Inventar der bedeutenden Vermögenswerte;
-g) erstellen und kontrollieren die Rechnungsbelege auf ihre materielle und rechnerische Richtigkeit.
+Kanton Schaffhausen
+
+5 Zuständigkeiten
+§ 20
+1
+
+Aufgaben der Verwaltungseinheiten
+
+Die Verwaltungseinheiten:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+
+kontrollieren laufend die Beanspruchung der Kredite, einschliesslich
+der noch nicht zur Zahlung gelangten finanziellen Verpflichtungen,
+und sind für deren Einhaltung verantwortlich
+stellen sicher, dass ihre Ausgaben und Einnahmen auf einer genügenden Rechtsgrundlage beruhen
+stellen die Einhaltung der Haushaltsgrundsätze bei der Verwendung
+ihrer Kredite und der ihnen anvertrauten Vermögenswerte sicher
+führen über die Rückstellungen und die Eventualverpflichtungen
+Kontrolle
+machen die finanziellen Ansprüche gegenüber Dritten geltend
+führen ein Inventar der bedeutenden Vermögenswerte
+erstellen und kontrollieren die Rechnungsbelege auf ihre materielle
+und rechnerische Richtigkeit
+
+Die Kontrolle über die Einhaltung der Ausgabenbefugnis obliegt der ermächtigten Verwaltungseinheiten.
 2
-Die Kontrolle über die Einhaltung der Ausgabenbefugnis obliegt der
-ermächtigten Verwaltungseinheiten.
+
 § 21
 
-Aufgaben der
-Finanzverwaltung
+Aufgaben der Finanzverwaltung
 
-Die Finanzverwaltung besorgt grundsätzlich den Zahlungsverkehr,
-die Führung von Kassen, Post- und Bankkonten für die Verwaltungseinheiten.
-2
-Kassenbestände sind zweimal monatlich abzustimmen und unter
-sicherem Verschluss getrennt von anderen Vermögenswerten aufzubewahren.
-3 Über Post- und Bankkonten darf nur mit Kollektivunterschrift verfügt
-werden. Das Finanzdepartement erteilt die Zeichnungsberechtigungen.
+Die Finanzverwaltung besorgt grundsätzlich den Zahlungsverkehr, die Führung von Kassen, Post- und Bankkonten für die Verwaltungseinheiten.
 1
+
+Kassenbestände sind zweimal monatlich abzustimmen und unter sicherem
+Verschluss getrennt von anderen Vermögenswerten aufzubewahren.
+2
+
+Über Post- und Bankkonten darf nur mit Kollektivunterschrift verfügt werden. Das Finanzdepartement erteilt die Zeichnungsberechtigungen.
+3
 
 § 22
+
 Spezielle Zuständigkeiten
 
-Für den Unterhalt der Gebäude und Anlagen, den ausserordentlichen baulichen Unterhalt und die Anschaffung von Mobiliar ist das
-Hochbauamt zuständig.
-2
-Für die Beschaffung von Informatikmitteln ist KSD zuständig.
-3
-Für finanzrelevante Belange des Personalwesens ist das Einverständnis des Personalamtes erforderlich.
+Für den Unterhalt der Gebäude und Anlagen, den ausserordentlichen baulichen Unterhalt und die Anschaffung von Mobiliar ist das Hochbauamt zuständig.
 1
 
-6.
+2
 
-Übergangs- und Schlussbestimmungen
+Für die Beschaffung von Informatikmitteln ist ITSH zuständig. *
 
-§ 23
-Jahresrechnung
-und Bilanzanpassung
+Für finanzrelevante Belange des Personalwesens ist das Einverständnis
+des Personalamtes erforderlich.
+3
 
 8
 
-Die Jahresrechnung ist nach dem während dem Kalenderjahr geltenden Recht abzuschliessen.
-
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Finanzhaushaltsverordnung
+Kanton Schaffhausen
+§ 22bis *
 
 611.103
 
-2 Das per 31. Dezember 2017 bestehende Verwaltungsvermögen ist
-mit Ausnahme der Beteiligungen grundsätzlich nicht neu zu bewerten. Es ist linear über die im Anhang zu dieser Verordnung festgelegte Restnutzungsdauer abzuschreiben.
-3 Das Beteiligungen im Verwaltungsvermögen werden in der Regel
-zu Nominalwerten bewertet.
-4 Nach altem Recht gebildete Rückstellungen gelten längstens zwei
-Jahre.
+Verkauf von Sachen
 
-§ 24 4)
-Während einer Übergangsfrist von fünf Jahren ab Inkraftsetzung des KSD und IKL
-Finanzhaushaltsgesetzes gelten für KSD die besonderen Bestimmungen gemäss der Vereinbarung über die E-Government- und Informatikstrategie sowie den gemeinsamen Informatikbetrieb vom
-9. November 2010 / 16. November 2010 und für das IKL die besonderen Bestimmungen gemäss der Vereinbarung über eine gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden,
-Appenzell Innerrhoden, Glarus und Schaffhausen vom 15. Dezember 2009.
-§ 25
-Diese Verordnung tritt am 1. Januar 2018 in Kraft.
-Inkrafttreten
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+Nicht mehr benötigte Sachen dürfen zu marktüblichen Konditionen ohne
+vertragliche Garantie an Mitarbeitende oder Dritte verkauft werden, wobei
+sich die Zuständigkeiten nach dem Restwert der Sache richten:
 1
+
+a)
+b)
+c)
+
+bis Fr. 5'000.00 Zustimmung der zuständigen Dienststellenleitung
+über Fr. 5'000.00 bis Fr. 30'000.00 Zustimmung des zuständigen Departementes
+über Fr. 30'000.00 Zustimmung des Regierungsrates
+
+Kommt keine Eigentumsübertragung zustande, ist die Sache kostenlos einer wohltätigen Organisation zu überlassen oder fachgerecht zu entsorgen.
 2
 
-Fussnoten:
+Der Verkaufserlös ist ohne Verzug bei der Finanzverwaltung zu Gunsten
+der jeweiligen Dienststelle einzuzahlen.
+3
 
-1) Amtsblatt 2017, S. 1991.
-2) Fassung gemäss RRB vom 17. Dezember 2019, in Kraft getreten am
-1. Januar 2020 (Amtsblatt 2019, S. 2187).
-3) Eingefügt durch RRB vom 17. Dezember 2019, in Kraft getreten am
-1. Januar 2020 (Amtsblatt 2019, S. 2187).
-4) Fassung gemäss RRB vom 17. Dezember 2019, in Kraft getreten am
-31. Dezember 2019 (Amtsblatt 2019, S. 2187, Amtsblatt 2020,
-S. 475).
-5) Eingefügt durch RRB vom 14. Dezember 2021, in Kraft getreten am
-31. Dezember 2021 (Amtsblatt 2021, S. 2316).
-6) Fassung gemäss RRB vom 14. Dezember 2021, in Kraft getreten am
-31. Dezember 2021 (Amtsblatt 2021, S. 2316).
-7) Fassung gemäss RRB vom 22. Februar 2022, in Kraft getreten am
-1. Januar 2022 (Amtsblatt 2022, S. 351).
+6 Übergangs- und Schlussbestimmungen
+§ 23
 
-Schaffhauser Rechtsbuch 1997
+Jahresrechnung und Bilanzanpassung
 
-1/2023
+Die Jahresrechnung ist nach dem während dem Kalenderjahr geltenden
+Recht abzuschliessen.
+1
+
+Das per 31. Dezember 2017 bestehende Verwaltungsvermögen ist mit
+Ausnahme der Beteiligungen grundsätzlich nicht neu zu bewerten. Es ist linear über die im Anhang zu dieser Verordnung festgelegte Restnutzungsdauer abzuschreiben.
+2
+
+Das Beteiligungen im Verwaltungsvermögen werden in der Regel zu Nominalwerten bewertet.
+3
+
+4
+
+Nach altem Recht gebildete Rückstellungen gelten längstens zwei Jahre.
+
+§ 24 *
+
+…
+
+§ 25
+
+Inkrafttreten
+
+1
+
+Diese Verordnung tritt am 1. Januar 2018 in Kraft.
+
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+2
+
+1)
+
+Amtsblatt 2017, S. 1991.
 
 9
 
 611.103
 
-Finanzhaushaltsverordnung
-Anhang
-Konto
-nach HRM1
+Kanton Schaffhausen
+
+A1 Anhang 1: Restnutzungsdauer
+§ A1-1
+1
+
+Restnutzungsdauer:
+
+Konto nach HRM1 Bezeichnung / Inhalt
+
+Restnutzungsdauer in
+Jahren
+
+141.0100
+
+Strassen, Radwege, Kunstbauten, Agglomerationsprogramme
+
+10
+
+143.0100
+
+Verwaltungsliegenschaften / Sanierungen
+und Umbauten
+
+10
 
 143.0300
 
-Strassen, Radwege, Kunstbauten, Agglomerationsprogramme
-Verwaltungsliegenschaften / Sanierungen
-und Umbauten
-Liegenschaften Herrenacker 3/4 und
-Frauengasse 20/22
+Liegenschaften Herrenacker 3/4 und Frau- 10
+engasse 20/22
 
 143.1400
 
@@ -475,15 +629,14 @@ Hochbau: Brandschutzmassnahmen
 
 146.4000
 
+Polycom
+
 2
 
 146.5000
 
-Polycom
-Erneuerung amtliche Vermessung
-2. Etappe
-
-10
+Erneuerung amtliche Vermessung 2. Etap- 10
+pe
 
 162.0100
 
@@ -527,18 +680,378 @@ Energieförderprogramm
 
 10
 
-141.0100
-143.0100
-
 10
 
-Restnutzungsdauer
-in Jahren
+611.103
 
-Bezeichnung / Inhalt
+Kanton Schaffhausen
 
-10
-10
-10
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-Schaffhauser Rechtsbuch 1997
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+12.12.2017
+
+01.01.2018
+
+Erlass
+
+Erstfassung
+
+Abl. 2017, S. 1991
+
+17.12.2019
+
+01.01.2020
+
+§ 1 Abs. 3
+
+geändert
+
+Abl. 2019, S. 2187
+
+17.12.2019
+
+01.01.2020
+
+§ 4 Abs. 3
+
+eingefügt
+
+Abl. 2019, S. 2187
+
+17.12.2019
+
+01.01.2020
+
+§ 5 Abs. 1
+
+geändert
+
+Abl. 2019, S. 2187
+
+17.12.2019
+
+01.01.2020
+
+§ 5 Abs. 2
+
+geändert
+
+Abl. 2019, S. 2187
+
+17.12.2019
+
+01.01.2020
+
+§ 6 Abs. 2
+
+geändert
+
+Abl. 2019, S. 2187
+
+17.12.2019
+
+01.01.2020
+
+§ 6 Abs. 4
+
+eingefügt
+
+Abl. 2019, S. 2187
+
+17.12.2019
+
+01.01.2020
+
+§ 11 Abs. 1, i)
+
+eingefügt
+
+Abl. 2019, S. 2187
+
+17.12.2019
+
+01.01.2020
+
+§ 11 Abs. 3
+
+geändert
+
+Abl. 2019, S. 2187
+
+14.12.2021
+
+31.12.2021
+
+§ 10
+
+totalrevidiert
+
+Abl. 2021, S. 2316
+
+22.02.2022
+
+01.01.2022
+
+§ 9 Abs. 2
+
+geändert
+
+Abl. 2022, S. 351
+
+12.12.2023
+
+01.01.2024
+
+§ 2 Abs. 3
+
+geändert
+
+Abl. 2023, S. 2189
+
+12.12.2023
+
+01.01.2024
+
+§ 9 Abs. 4
+
+aufgehoben
+
+Abl. 2023, S. 2189
+
+12.12.2023
+
+01.01.2024
+
+§ 17 Abs. 1, c)
+
+geändert
+
+Abl. 2023, S. 2189
+
+12.12.2023
+
+01.01.2024
+
+§ 22 Abs. 2
+
+geändert
+
+Abl. 2023, S. 2189
+
+12.12.2023
+
+01.01.2024
+
+§ 22bis
+
+eingefügt
+
+Abl. 2023, S. 2189
+
+12.12.2023
+
+01.01.2024
+
+§ 24
+
+aufgehoben
+
+Abl. 2023, S. 2189
+
+11
+
+611.103
+
+Kanton Schaffhausen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+12.12.2017
+
+01.01.2018
+
+Erstfassung
+
+Abl. 2017, S. 1991
+
+§ 1 Abs. 3
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+Abl. 2019, S. 2187
+
+§ 2 Abs. 3
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+Abl. 2023, S. 2189
+
+§ 4 Abs. 3
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+Abl. 2019, S. 2187
+
+§ 5 Abs. 1
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+Abl. 2019, S. 2187
+
+§ 5 Abs. 2
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+Abl. 2019, S. 2187
+
+§ 6 Abs. 2
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+Abl. 2019, S. 2187
+
+§ 6 Abs. 4
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+Abl. 2019, S. 2187
+
+§ 9 Abs. 2
+
+22.02.2022
+
+01.01.2022
+
+geändert
+
+Abl. 2022, S. 351
+
+§ 9 Abs. 4
+
+12.12.2023
+
+01.01.2024
+
+aufgehoben
+
+Abl. 2023, S. 2189
+
+§ 10
+
+14.12.2021
+
+31.12.2021
+
+totalrevidiert
+
+Abl. 2021, S. 2316
+
+§ 11 Abs. 1, i)
+
+17.12.2019
+
+01.01.2020
+
+eingefügt
+
+Abl. 2019, S. 2187
+
+§ 11 Abs. 3
+
+17.12.2019
+
+01.01.2020
+
+geändert
+
+Abl. 2019, S. 2187
+
+§ 17 Abs. 1, c)
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+Abl. 2023, S. 2189
+
+§ 22 Abs. 2
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+Abl. 2023, S. 2189
+
+§ 22bis
+
+12.12.2023
+
+01.01.2024
+
+eingefügt
+
+Abl. 2023, S. 2189
+
+§ 24
+
+12.12.2023
+
+01.01.2024
+
+aufgehoben
+
+Abl. 2023, S. 2189
+
+12
