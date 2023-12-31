@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.81"
 title: "Gesetz über das Sozialversicherungsgericht"
 lang: "de"
-version: "2021-07-01"
-source: "https://zh.odat.ch/cc/212.81-113.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/212.81-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22135"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -284,7 +284,7 @@ Die Verhandlungen des Gerichts sind öffentlich. Das Gericht kann die Öffentlic
 Ergänzend finden sinngemäss Anwendung:
 
 - a. die Zivilprozessordnung,
-- b. §§ 121 f., 124
+- b. §§ 121f., 124
 - f. und 132–136 GOG[^29].
 
 # D. Revision
@@ -315,13 +315,13 @@ Das Revisionsverfahren richtet sich im Übrigen sinngemäss nach der Zivilprozes
 
 # E. Kosten und Entschädigungen
 
-###### § 33[^3] Kosten
+###### § 33 Kosten
 
-<sup>1</sup> Das Verfahren ist kostenlos, soweit dies von andern Gesetzen so vorgeschrieben ist.
+<sup>1</sup> Das Verfahren ist kostenlos. Besondere gesetzliche Bestimmungen bleiben vorbehalten.[^36]
 
 <sup>2</sup> Einer Partei, die sich mutwillig oder leichtsinnig verhält, kann in kostenlosen Verfahren jedoch eine Gerichtskostenpauschale auferlegt werden.[^1]
 
-<sup>3</sup> Wenn die Umstände es rechtfertigen, werden in kostenpflichtigen Verfahren keine Kosten auferlegt.[^36]
+<sup>3</sup> Wenn die Umstände es rechtfertigen, werden in kostenpflichtigen Verfahren keine Kosten auferlegt.[^37]
 
 ###### § 33a[^15] Sicherstellung der Gerichtskosten
 
@@ -519,9 +519,10 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^33]: LS 175.2.
 [^34]: SR 173.110.
 [^35]: SR 0.101.
-[^36]: Eingefügt durch G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In Kraft seit 1. Juni 2020.
-[^37]: LS 832.01.
-[^38]: LS 836.1.
-[^39]: Text siehe OS 59, 398.
-[^40]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^41]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^36]: Fassung gemäss G vom 20. März 2023 (OS 78, 465; ABl 2022-03-18). In Kraft seit 1. Januar 2024.
+[^37]: Eingefügt durch G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In Kraft seit 1. Juni 2020.
+[^38]: LS 832.01.
+[^39]: LS 836.1.
+[^40]: Text siehe OS 59, 398.
+[^41]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^42]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
