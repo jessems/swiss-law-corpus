@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.319.2"
 title: "Verordnung über die Aufsicht über stationäre Einrichtungen und ambulante Leistungen für Kinder"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213551/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33696"
 format: "pdf"
 ---
@@ -16,19 +16,18 @@ format: "pdf"
 Ordonnance
 sur la surveillance des institutions résidentielles et des prestations
 ambulatoires destinées aux enfants (OSIPE)
-du 23.06.2021 (état au 01.01.2022)
+du 23.06.2021 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne
 vu l’article 316 du Code civil suisse (CC)1), l’ordonnance fédérale du 19 octobre
 1977 sur le placement d'enfants (OPE)2) et les articles 8, alinéa 3, 9, alinéa 2,
 30, alinéa 3 et 40, alinéa 1 de la loi du 3 décembre 2020 sur les prestations
-particulières d’encouragement et de protection destinées aux enfants (LPEP) 3),
+particulières d’encouragement et de protection destinées aux enfants (LPEP)3),
 sur proposition de la Direction de l’intérieur et de la justice,
 arrête:
 
 1 Dispositions générales
-Art. 1
-But et champ d’application
+Art. 1 But et champ d’application
 1
 La présente ordonnance a pour but l'encouragement et la protection des enfants au bénéfice de prestations soumises au régime de l’autorisation ou de
 l’annonce conformément aux dispositions ci-après.
@@ -44,8 +43,7 @@ placement chez des parents nourriciers,
 institutions résidentielles pour les enfants (placement en institution),
 prestations ambulatoires pour les enfants.
 
-Art. 2
-Garantie du bien-être de l'enfant
+Art. 2 Garantie du bien-être de l'enfant
 1
 Les personnes qui fournissent des prestations soumises au régime de l’autorisation ou de l’annonce selon la présente ordonnance,
 a
@@ -81,8 +79,7 @@ proches.
 
 2 Placement chez des parents nourriciers
 2.1 Dispositions générales
-Art. 3
-Régime de l'autorisation
+Art. 3 Régime de l'autorisation
 1
 Toute personne qui accueille chez elle des enfants pour en prendre soin et
 les éduquer (placement chez des parents nourriciers) doit requérir une autorisation conformément à l’article 8 LPEP.
@@ -102,8 +99,7 @@ de plusieurs enfants lors d’une situation de crise (intervention de crise),
 s’il s’agit d’une fratrie.
 3
 Toute personne qui accueille gratuitement et de manière uniquement occasionnelle des enfants chez elle n’est pas soumise au régime de l’autorisation.
-Art. 4
-Compétence
+Art. 4 Compétence
 1
 Une autorisation du service compétent de la Direction de l’intérieur et de la
 justice est requise pour accueillir un enfant au sens de l’article 4 OPE ou en
@@ -123,8 +119,7 @@ qualité.
 
 213.319.2
 
-Art. 5
-Formes d'autorisation
+Art. 5 Formes d'autorisation
 1
 L’autorité d’octroi de l’autorisation atteste de l’aptitude générale des personnes souhaitant accueillir des enfants en tant que parents nourriciers si les
 conditions prévues à l’article 6 sont remplies.
@@ -132,8 +127,7 @@ conditions prévues à l’article 6 sont remplies.
 
 Si un enfant déterminé doit être placé pour une durée supérieure à six mois,
 une autorisation d’accueil de cet enfant est requise (adéquation).
-Art. 6
-Conditions d’octroi de l’autorisation
+Art. 6 Conditions d’octroi de l’autorisation
 1
 L’autorisation d’accueillir des enfants en tant que parents nourriciers ne peut
 être délivrée que si
@@ -153,14 +147,56 @@ b
 le bien-être des autres enfants dans la famille n’est pas menacé.
 2
 Elle peut être délivrée pour une durée limitée et être assortie de charges.
-Art. 7
-Placement en cas d’intervention de crise
+Art. 7 Placement en cas d’intervention de crise
 1
 Si le placement en cas d’intervention de crise dure plus d’une semaine, l’autorité d’octroi de l’autorisation doit immédiatement en être informée.
+Art. 7a * Rétribution des prestations
+1
+Les tâches déléguées, conformément à l’article 4, alinéa 2 ainsi qu’à l’article
+12, alinéa 2, au moyen d’un contrat de prestations à un service communal ou à
+un organe privé approprié donnent lieu à une rétribution sous la forme de forfaits par cas.
+2
+
+a
+b
+
+Le montant des forfaits et des indemnités est le suivant:
+3077 francs par mandat pour la conduite d’enquêtes en vue de l’octroi
+d’une autorisation générale valable pour le placement d’enfants auprès de
+parents nourriciers,
+754 francs par mandat pour la conduite d’enquêtes en vue du placement
+d’un enfant déterminé (adéquation),
+
+213.319.2
+
+4
+
+c
+
+754 francs par placement pour l’exercice de la surveillance du placement
+d’enfants au sens de l’article 10 OPE,
+d
+754 francs par famille d’accueil dans le domaine de l’intervention de crise
+pour l’exercice de la surveillance du placement d’enfants au sens de l’article 10 OPE,
+e
+127 francs l’heure pour le temps et les frais de déplacement liés à une visite de surveillance ou requis par une enquête qui dépassent une demiheure de trajet effectif, l’indemnité étant calculée par quart d’heure entamé.
+3
+Le service compétent de la Direction de l’intérieur et de la justice
+a
+
+fixe dans le contrat de prestations les modalités de la livraison de données et le jour de référence déterminant pour le calcul du nombre de cas,
+du temps et des frais de déplacement selon l'alinéa 2, lettre e;
+b
+fixe le montant à verser en se basant sur la moyenne du nombre de cas
+annoncés au cours des deux dernières années ainsi que sur le temps et
+les frais de déplacement selon l'alinéa 2, la lettre e annoncés l'année précédente et le communique par écrit aux prestataires.
+4
+La Direction de l'intérieur et de la justice adapte chaque année les forfaits et
+les indemnités selon l’alinéa 1 à la progression des traitements décidée pour le
+personnel cantonal.
 
 2.2 Placement d’enfants de nationalité étrangère
-Art. 8
-Conditions d’octroi de l’autorisation
+Art. 8 Conditions d’octroi de l’autorisation
 1
 Le placement d’un enfant de nationalité étrangère, qui a vécu jusqu’alors à
 l’étranger, implique que les conditions prévues à l’article 6 de la présente ordonnance et à l’article 6 OPE soient remplies.
@@ -173,12 +209,11 @@ moyens financiers pour assumer l’obligation prévue à l’article 6, alinéa 
 En règle générale, une enquête est effectuée dans le pays d’origine de l’enfant pour établir l’existence d’un motif important au sens de l’article 6, alinéa 1
 OPE.
 
+5
+
 213.319.2
 
-4
-
-Art. 9
-Motif important
+Art. 9 Motif important
 1
 Il existe un motif important au sens de l’article 6, alinéa 1 OPE notamment
 lorsque
@@ -195,8 +230,7 @@ l’accueil ne doit pas viser essentiellement la formation de l’enfant et que
 les futurs parents nourriciers entretiennent déjà une relation avec l’enfant
 à accueillir.
 
-Art. 10
-Représentation légale
+Art. 10 Représentation légale
 1
 Après l’entrée en Suisse de l’enfant, l’autorité d’octroi de l’autorisation demande à l’autorité de protection de l’enfant et de l’adulte de charger une personne de la représentation légale de l’enfant.
 
@@ -208,33 +242,31 @@ de son adoption doit être déposée par les futurs parents adoptifs auprès du
 service compétent de la Direction de l’intérieur et de la justice.
 2
 
-La procédure est régie par l’ordonnance fédérale du 29 juin 2011 sur l’adoption (ordonnance sur l’adoption, OAdo)1).
+La procédure est régie par l’ordonnance fédérale du 29 juin 2011 sur l’adoption (ordonnance sur l’adoption, OAdo)4).
 
 2.4 Surveillance
-Art. 12
-Compétence
+Art. 12 Compétence
 1
 Le service compétent de la Direction de l’intérieur et de la justice assure la
 surveillance sur les rapports de placement chez les parents nourriciers et sur
 les rapports de placement en vue d’une adoption.
 2
 
-Il peut transférer des tâches déterminées à un service communal ou à un organe privé approprié au moyen d’un contrat de prestations.
+Il peut transférer des tâches déterminées à un service communal ou à un organe privé approprié au moyen d’un contrat de prestations. *
 3
 
 Le contrat de prestations selon l’alinéa 2 contient des précisions sur la nature,
 la quantité et la qualité des prestations, sur leur rétribution et la garantie de la
 qualité.
-1)
+4)
 
 RS 211.221.36
 
-5
-
 213.319.2
 
-Art. 13
-Tâches
+6
+
+Art. 13 Tâches
 1
 L’autorité de surveillance examine si les conditions auxquelles le placement
 est subordonné sont remplies.
@@ -243,8 +275,7 @@ est subordonné sont remplies.
 Un ou une spécialiste, sur mandat de l’autorité de surveillance, fait des visites
 aussi fréquentes que nécessaire au domicile des parents nourriciers, mais au
 moins une fois par an, et en rend compte dans un procès-verbal.
-Art. 14
-Régime de l'annonce
+Art. 14 Régime de l'annonce
 1
 Les parents nourriciers annoncent sans délai à l’autorité de surveillance tout
 changement important qui affecte les conditions de placement ou tout événement important au sens de l’article 9 OPE.
@@ -258,8 +289,7 @@ b
 des accidents ou des maladies graves des enfants placés,
 des comportements transgressifs au sein de la famille d’accueil.
 
-Art. 15
-Révocation de l'autorisation
+Art. 15 Révocation de l'autorisation
 1
 L’autorité de surveillance révoque l’autorisation conformément aux articles 11
 OPE ou 10 OAdo.
@@ -279,18 +309,16 @@ placement chez les parents nourriciers.
 
 3 Placement dans des institutions résidentielles
 3.1 Octroi de l'autorisation
-Art. 16
-Régime de l'autorisation
+Art. 16 Régime de l'autorisation
 1
 Sont soumises à autorisation, selon l’article 9 LPEP, les institutions qui s’occupent d’accueillir plus de trois enfants, pour la journée et la nuit, aux fins de
 prendre soin d’eux, de les éduquer, de leur donner une formation, de les soumettre à observation ou de leur faire suivre un traitement.
 
+7
+
 213.319.2
 
-6
-
-Art. 17
-Compétence et contenus
+Art. 17 Compétence et contenus
 1
 Le service compétent de la Direction de l’intérieur et de la justice octroie l’autorisation aux personnes responsables de la direction opérationnelle (personnes assumant la direction) et informe le cas échéant l’organisme responsable de l’institution résidentielle.
 2
@@ -310,8 +338,7 @@ charge des enfants (coefficient d’encadrement).
 3
 Elle peut être délivrée à titre d’essai ou être limitée dans le temps et assortie
 de charges et de conditions.
-Art. 18
-Conditions d'octroi de l'autorisation
+Art. 18 Conditions d'octroi de l'autorisation
 1
 L’autorisation peut être accordée si, notamment,
 a
@@ -335,8 +362,7 @@ un service indépendant de réception des annonces a été désigné (art.
 2
 Le service compétent de la Direction de l’intérieur et de la justice élabore des
 directives relatives aux conditions d’octroi de l’autorisation selon l’alinéa 1.
-Art. 19
-Programme d'exploitation
+Art. 19 Programme d'exploitation
 1
 Les institutions résidentielles disposent d’un programme d’exploitation écrit
 exposant les principes organisationnels et pédagogiques.
@@ -345,12 +371,11 @@ exposant les principes organisationnels et pédagogiques.
 Si les institutions appliquent des mesures restreignant la liberté des personnes qu’elles accueillent, ces mesures doivent figurer dans un programme
 que l’autorité d’octroi de l’autorisation approuve séparément.
 
-7
-
 213.319.2
 
-Art. 20
-Personnes assumant la direction
+8
+
+Art. 20 Personnes assumant la direction
 1
 Les personnes assumant la direction doivent apporter la preuve qu’elles sont
 à même, du point de vue de leur personnalité, de leur santé, de leur aptitude
@@ -370,8 +395,7 @@ institution sociale.
 3
 Pour les institutions dans lesquelles l’accent est mis essentiellement sur les
 soins, des diplômes de niveau tertiaire dans le domaine de la santé sont également admis, en dérogation à l’alinéa 2, lettre a.
-Art. 21
-Collaborateurs et collaboratrices
+Art. 21 Collaborateurs et collaboratrices
 1
 Les personnes assumant la direction veillent à ce que tous les collaborateurs
 et toutes les collaboratrices remplissent les conditions professionnelles, éducatives, personnelles et de santé nécessaires à l’exercice de leurs tâches.
@@ -379,8 +403,7 @@ et toutes les collaboratrices remplissent les conditions professionnelles, éduc
 
 Le coefficient d’encadrement et la qualification des personnes prenant les enfants en charge sont fixés par l’autorité d’octroi de l’autorisation en fonction de
 l’offre de prestations et du nombre de places accordées.
-Art. 22
-Extraits du casier judiciaire
+Art. 22 Extraits du casier judiciaire
 1
 Les personnes travaillant dans une institution résidentielle ne doivent ni être
 impliquées dans une procédure pénale en cours ni avoir été condamnées pour
@@ -396,24 +419,22 @@ b
 extrait destiné à des particuliers et extrait spécial destiné à des particuliers, qui soient actuels, pour les collaborateurs et collaboratrices majeurs,
 extrait spécial destiné à des particuliers, qui soit actuel, pour les collaborateurs et collaboratrices mineurs.
 
-213.319.2
+9
 
-8
+213.319.2
 
 3
 
 Ils obligent contractuellement les personnes travaillant pour eux à les informer
 sans délai au sujet des procédures pénales en cours.
-Art. 23
-Locaux
+Art. 23 Locaux
 1
 Les locaux de l’institution résidentielle et ses environs doivent correspondre
 aux besoins des enfants à accueillir et favoriser la mise en œuvre du programme d’exploitation.
 2
 
 Ils doivent répondre aux prescriptions en matière de construction et de protection contre l’incendie ainsi qu’aux consignes du contrôle des denrées alimentaires.
-Art. 24
-Surveillance interne
+Art. 24 Surveillance interne
 1
 L’organisme responsable de l’institution résidentielle ou un autre service adéquat, qui soit indépendant de par sa composition, assure la surveillance interne.
 2
@@ -424,8 +445,7 @@ d’exploitation et conseille les personnes assumant la direction au sujet notam
 
 L’organe de surveillance interne documente son activité et, sur demande, rapporte les résultats à l’autorité de surveillance. Si nécessaire, il se charge de
 l’annonce obligatoire prévue à l’article 27.
-Art. 25
-Service de réception des annonces
+Art. 25 Service de réception des annonces
 1
 L’institution résidentielle dispose d’un service de réception des annonces, qui
 est indépendant de sa direction opérationnelle et auquel il est possible de recourir de manière informelle en cas de conflits ou de situations problématiques.
@@ -444,13 +464,12 @@ les collaborateurs et collaboratrices.
 Le service de réception des annonces entend les personnes qui s’adressent à
 lui, les conseille et peut jouer un rôle d’intermédiaire en cas de conflits.
 
-9
-
 213.319.2
 
+10
+
 3.2 Surveillance
-Art. 26
-Compétence et tâche
+Art. 26 Compétence et tâche
 1
 Le service compétent de la Direction de l’intérieur et de la justice surveille les
 institutions résidentielles et s’assure que les conditions légales requises pour
@@ -470,8 +489,7 @@ en effectuant des visites de surveillance inopinées,
 en faisant appel à des spécialistes externes (médecins, psychologues,
 police du feu, inspecteurs ou inspectrices des denrées alimentaires, etc.).
 
-Art. 27
-Obligation d'annoncer
+Art. 27 Obligation d'annoncer
 1
 La direction de l’institution résidentielle ou son organisme responsable doit
 communiquer sans délai à l’autorité de surveillance tous les changements importants concernant les conditions d’exploitation, notamment
@@ -487,9 +505,8 @@ le non-respect du coefficient d’encadrement prescrit.
 2
 En outre, tous les événements particuliers, notamment des comportements
 transgressifs qui émanent des collaborateurs ou collaboratrices ou des enfants
-ou alors qui sont dirigés contre eux doivent être annoncés sans délai à l’autori té de surveillance.
-Art. 28
-Mesures
+ou alors qui sont dirigés contre eux doivent être annoncés sans délai à l’autorité de surveillance.
+Art. 28 Mesures
 1
 Si l’autorité de surveillance constate des manquements qui mettent en danger
 le bien-être des enfants ou nuisent à l’exploitation de l’institution résidentielle,
@@ -503,9 +520,9 @@ Elle peut notamment décider des interventions suivantes:
 supervisions,
 suivi professionnel des personnes assumant la direction,
 
-213.319.2
+11
 
-10
+213.319.2
 
 c
 
@@ -517,8 +534,7 @@ gel des admissions d'enfants.
 3
 Elle peut transformer une autorisation de durée illimitée en une autorisation
 de durée limitée ou l’assortir de charges et de conditions.
-Art. 29
-Révocation de l’autorisation
+Art. 29 Révocation de l’autorisation
 1
 Le service compétent de la Direction de l’intérieur et de la justice peut décider
 la révocation de l’autorisation
@@ -530,8 +546,7 @@ si les dispositions de la présente ordonnance, de l’OPE ou des décisions
 fondées sur ces actes législatifs ont été violées de manière répétée ou
 grave.
 
-Art. 30
-Information des personnes concernées
+Art. 30 Information des personnes concernées
 1
 S'il révoque une autorisation ou interdit l’exercice de l’activité, conformément
 à l’article 1, alinéa 2 OPE, le service compétent de la Direction de l’intérieur et
@@ -543,17 +558,12 @@ les commanditaires de la prestation ainsi que la personne détentrice de
 l’autorité parentale,
 d’autres autorités ou personnes concernées par la révocation de l'autorisation.
 
-11
-
-213.319.2
-
 4 Prestations de type ambulatoire
-Art. 31
-Obligation d'annoncer
+Art. 31 Obligation d'annoncer
 1
 Toute personne offrant des prestations de type ambulatoire selon l’article 3 de
 l’ordonnance du 30 juin 2021 sur les prestations particulières d’encouragement
-et de protection destinées aux enfants (OPEP) 1) est tenue, selon l'article 20a
+et de protection destinées aux enfants (OPEP)5) est tenue, selon l'article 20a
 OPE, de l’annoncer au service compétent de la Direction de l’intérieur et de la
 justice.
 2
@@ -565,13 +575,21 @@ L’annonce doit intervenir dans le mois qui suit le début de l’activité.
 Elle doit être accompagnée des documents écrits suivants:
 
 a
+
+5)
+
+les indications sur la forme juridique et, s’il s’agit d’une personne morale,
+les statuts et l’organigramme;
+RSB 213.319.1
+
+213.319.2
 b
 c
 
 d
 
-les indications sur la forme juridique et, s’il s’agit d’une personne morale,
-les statuts et l’organigramme;
+12
+
 l’identité et les qualifications professionnelles des personnes assumant la
 direction et de celles chargées de fournir la prestation;
 l’extrait du casier judiciaire de la personne assumant la direction et sa déclaration indiquant que les personnes chargées de fournir la prestation
@@ -580,15 +598,13 @@ régulièrement pendant toute la durée de leur engagement;
 le programme des prestations proposées comportant les principes relatifs
 à l’organisation et à la pédagogie.
 
-Art. 32
-Bien-être de l'enfant
+Art. 32 Bien-être de l'enfant
 1
 Les personnes assumant la direction ainsi que leurs collaborateurs et collaboratrices ayant une fonction d’encadrement doivent avoir une personnalité, une
 formation et une expérience professionnelle adéquates pour les prestations
 ambulatoires qu’ils fournissent et offrir la garantie que l’exercice de leur activité
 sert le bien-être des enfants bénéficiaires des prestations.
-Art. 33
-Modification des conditions
+Art. 33 Modification des conditions
 1
 Les prestataires annoncent dans les meilleurs délais et spontanément à l’autorité de surveillance les modifications importantes de leur activité, notamment
 celles qui font l’objet de l’annonce obligatoire selon l’article 31, alinéa 3; l’article
@@ -598,16 +614,7 @@ celles qui font l’objet de l’annonce obligatoire selon l’article 31, alin�
 En outre, tout événement particulier qui a trait à la santé ou à la sécurité des
 enfants pris en charge doit être annoncé, notamment les comportements transgressifs qui émanent des collaborateurs ou collaboratrices ou des enfants ou
 alors qui sont dirigés contre eux.
-1)
-
-RSB 213.319.1
-
-213.319.2
-
-12
-
-Art. 34
-Surveillance
+Art. 34 Surveillance
 1
 Le service compétent de la Direction de l’intérieur et de la justice examine périodiquement si les prestations ambulatoires sont fournies de manière
 conforme au droit et si d’éventuelles instructions des autorités sont respectées.
@@ -620,6 +627,11 @@ Art. 35
 1
 Toute personne peut dénoncer les faits qui semblent requérir une intervention
 de l’autorité de surveillance.
+
+13
+
+213.319.2
+
 2
 
 Dans le cadre d’une procédure relevant du droit de la surveillance, la personne qui a dénoncé n’a pas de droits de partie, mais elle peut demander que
@@ -627,19 +639,16 @@ des informations sur la liquidation de sa dénonciation lui soient fournies.
 
 6 Dispositions transitoires et dispositions finales
 6.1 Dispositions transitoires
-Art. 36
-
-Compétence en matière de placement chez des parents nourriciers
+Art. 36 Compétence en matière de placement chez des parents nourriciers
 1
 Les articles 4 et 12 sont applicables deux ans après l'entrée en vigueur de la
 présente ordonnance.
 2
 
 Dans l’intervalle, ce sont les dispositions des articles 42 à 45 LPEP qui s’appliquent.
-Art. 37
-Autorisations accordées en vertu de l’ancien droit
+Art. 37 Autorisations accordées en vertu de l’ancien droit
 1
-Les autorisations qui ont été accordées avant l’entrée en vigueur de la pré sente ordonnance pour le placement d’enfants chez des parents nourriciers
+Les autorisations qui ont été accordées avant l’entrée en vigueur de la présente ordonnance pour le placement d’enfants chez des parents nourriciers
 (art. 3) ou pour l’exploitation d’une institution résidentielle (art. 16) conservent
 leur validité.
 2
@@ -648,57 +657,58 @@ Les autorisations qui ont été accordées à l’organisme responsable d’inst
 présente ordonnance si, dans l’intervalle, aucune autorisation n’a été octroyée
 aux personnes assumant la direction.
 
-13
-
-213.319.2
-
 6.2 Dispositions finales
-Art. 38
-Modification d’actes législatifs
+Art. 38 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
 b
 
 ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (ordonnance sur les émoluments; OEmo) 1),
+cantonale (ordonnance sur les émoluments; OEmo)6),
 ordonnance du 18 septembre 1996 sur les foyers et les ménages privés
 prenant en charge des personnes tributaires de soins (ordonnance sur les
-foyers, OFoy)2).
+foyers, OFoy)7).
 
-Art. 39
-Abrogation d'un acte législatif
+Art. 39 Abrogation d'un acte législatif
 1
-L'ordonnance du 4 juillet 1979 réglant le placement d'enfants 3) est abrogée.
-Art. 40
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2022.
-
-Berne, le 23 juin 2021
-
-1)
-2)
-3)
+L'ordonnance du 4 juillet 1979 réglant le placement d'enfants8) est abrogée.
+6)
+7)
+8)
 
 RSB 154.21
 RSB 862.51
 RSB 213.223
 
-Au nom du Conseil-exécutif,
-la présidente: Simon
-le chancelier: Auer
-
 213.319.2
 
 14
 
+Art. 40 Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er janvier 2022.
+
+Berne, le 23 juin 2021
+
+Au nom du Conseil-exécutif,
+la présidente: Simon
+le chancelier: Auer
+
+15
+
+213.319.2
+
 Tableau des modifications par date de décision
 Décision
 23.06.2021
+21.06.2023
+21.06.2023
 
 Entrée en vigueur
 01.01.2022
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -707,14 +717,20 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 7a
+Art. 12 al. 2
 
 première version
+introduit
+modifié
 
 21-060
-
-15
+23-036
+23-036
 
 213.319.2
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -722,16 +738,26 @@ Elément
 Décision
 
 Texte législatif
+Art. 7a
+Art. 12 al. 2
 
 23.06.2021
+21.06.2023
+21.06.2023
 
 Entrée en vigueur
 01.01.2022
+01.01.2024
+01.01.2024
 
 Modification
 
 Référence ROB
 
 première version
+introduit
+modifié
 
 21-060
+23-036
+23-036
