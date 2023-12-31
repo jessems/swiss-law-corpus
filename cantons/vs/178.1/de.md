@@ -3,2757 +3,1303 @@ jurisdiction: "VS"
 number: "178.1"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2022-01-07"
-source: "https://www.lexfind.ch/tolv/213484/de"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.1/versions/3257/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18790"
-format: "pdf"
+format: "lexwork"
 ---
 
 178.1
 
 Notariatsgesetz
+
 (NG)
-vom 15.12.2004 (Stand 07.01.2022)
+
+vom 15.12.2004 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen Artikel 55 des Schlusstitels des Schweizerischen Zivilgesetzbuches;
-eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der
-Kantonsverfassung;
+
+eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der Kantonsverfassung;
+
 eingesehen Artikel 196 Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1 Die Organisation des Notariats
-1.1 Allgemeine Bestimmungen
-Art. 1
-1
+# 1 Die Organisation des Notariats
 
-Geltungsbereich
+## 1.1 Allgemeine Bestimmungen
 
-Das vorliegende Gesetz ist anwendbar:
+###### Art. 1 Geltungsbereich
 
-a)
-b)
-c)
+<sup>1</sup> Das vorliegende Gesetz ist anwendbar:
 
-auf die zur Berufsausübung berechtigten Notare;
-auf die Inhaber des Notariatsdiploms, welche eine Berufsausübungsbewilligung verlangen;
-auf die Inhaber eines Lizentiates, eines Doktorats in Rechtswissenschaften oder eines gleichwertigen akademischen Titels, welche ein
-Notariatspraktikum absolvieren.
+- a) auf die zur Berufsausübung berechtigten Notare;
+- b) auf die Inhaber des Notariatsdiploms, welche eine Berufsausübungsbewilligung verlangen;
+- c) auf die Inhaber eines Lizentiates, eines Doktorats in Rechtswissenschaften oder eines gleichwertigen akademischen Titels, welche ein Notariatspraktikum absolvieren.
 
-Das im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vorgesehene vereinfachte öffentliche Beurkundungsverfahren wird nicht geregelt.
-2
+<sup>2</sup> Das im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vorgesehene vereinfachte öffentliche Beurkundungsverfahren wird nicht geregelt.
 
-Die Bestimmungen des Bundesrechts über die öffentliche Beurkundung
-bleiben vorbehalten.
-3
+<sup>3</sup> Die Bestimmungen des Bundesrechts über die öffentliche Beurkundung bleiben vorbehalten.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 2 Zweck
 
-1
+<sup>1</sup> Das vorliegende Gesetz will die mit der öffentlichen Beurkundung verbundenen Garantien sowie den Schutz von Treu und Glauben im Geschäftsverkehr gewährleisten.
 
-178.1
-Art. 2
+###### Art. 3 Rechtsstatus des Notars \*
 
-Zweck
+<sup>1</sup> Der Notar ist ein Organ der freiwilligen Gerichtsbarkeit und übt eine staatliche Funktion aus.
 
-Das vorliegende Gesetz will die mit der öffentlichen Beurkundung verbundenen Garantien sowie den Schutz von Treu und Glauben im Geschäftsverkehr gewährleisten.
-1
+<sup>2</sup> Er ist eine Amtsperson, die ihre Amtstätigkeit unabhängig unter staatlicher Aufsicht ausübt; er ist kein Staatsbeamter.
 
-Art. 3
+<sup>3</sup> Ein Notar kann seinen Beruf ausüben als Angestellter: \*
 
-Rechtsstatut des Notars
+- a) eines anderen Notars, der im Kanton zugelassen ist;
+- b) einer Kapitalgesellschaft (Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung) gemäss den in den Artikeln 23a und 23b genannten Bedingungen.
 
-Der Notar ist ein Organ der freiwilligen Gerichtsbarkeit und übt eine staatliche Funktion aus.
-1
+###### Art. 4 Sachliche und örtliche Zuständigkeit
 
-Er ist eine Amtsperson, die ihre Amtstätigkeit unabhängig unter staatlicher
-Aufsicht ausübt; er ist kein Staatsbeamter.
-2
+<sup>1</sup> Unter Vorbehalt der durch die Gesetzgebung anderen Urkundspersonen oder Behörden übertragenen Befugnisse sind die Notare ausschliesslich zuständig, die öffentliche Beurkundung von Willenserklärungen und Feststellungen vorzunehmen, denen die Beteiligten einen öffentlichen Charakter verleihen wollen oder verleihen müssen.
 
-Art. 4
+<sup>2</sup> Der in Anwendung des vorliegenden Gesetzes zur Berufsausübung zugelassene Notar kann Beurkundungen im ganzen Kantonsgebiet vornehmen.
 
-Sachliche und örtliche Zuständigkeit
+<sup>3</sup> Der Notar kann ausserhalb des Kantons einen Akt beurkunden, wenn er durch die zuständige Behörde des Beurkundungsortes oder durch das Gesetz dazu ermächtigt wurde. \*
 
-Unter Vorbehalt der durch die Gesetzgebung anderen Urkundspersonen
-oder Behörden übertragenen Befugnisse sind die Notare ausschliesslich zuständig, die öffentliche Beurkundung von Willenserklärungen und Feststellungen vorzunehmen, denen die Beteiligten einen öffentlichen Charakter
-verleihen wollen oder verleihen müssen.
-1
+<sup>4</sup> … \*
 
-Der in Anwendung des vorliegenden Gesetzes zur Berufsausübung zugelassene Notar kann Beurkundungen im ganzen Kantonsgebiet vornehmen.
-2
+###### Art. 5 Zivilrechtliche Verantwortlichkeit - Grundsätze
 
-Der Notar kann ausserhalb des Kantons einen Akt beurkunden, wenn er
-durch die zuständige Behörde des Beurkundungsortes dazu ermächtigt wurde.
-3
+<sup>1</sup> Der Notar haftet zivilrechtlich für jeden Schaden, den er entweder rechtswidrig, vorsätzlich oder fahrlässig oder in Verletzung seiner vertraglichen Verpflichtungen verursacht, auch dann, wenn er von einem anderen Notar angestellt ist oder wenn die Kanzlei in der Form einer Kapitalgesellschaft betrieben wird: \*
 
-Ohne diese Bewilligung kann er ausserhalb des Kantons die in seiner örtlichen Zuständigkeit liegenden dinglichen Grundstücksakte beurkunden.
-4
+- a) in Ausübung seiner amtlichen Tätigkeit;
+- b) in Ausübung seiner mit der amtlichen Tätigkeit zusammenhängenden beruflichen Tätigkeit.
 
-Art. 5
+<sup>2</sup> Er haftet für die Handlungen seiner Hilfspersonen.
 
-Zivilrechtliche Verantwortlichkeit - Grundsätze
+<sup>3</sup> Bei der Beglaubigung von Unterschriften oder Kopien haftet er nicht für den Inhalt der Urkunden, ausser wenn es sich um eine Urkunde handelt, die er selber beurkundet hat oder zu deren Errichtung er beigetragen hat.
 
-Der Notar haftet zivilrechtlich für jeden Schaden, den er entweder rechtswidrig, vorsätzlich oder fährlässig, oder in Verletzung seiner vertraglichen
-Verpflichtungen verursacht:
-1
+<sup>4</sup> Der Staat haftet nicht für die zivilrechtlichen Folgen der vom Notar begangenen Fehler.
 
-a)
-b)
-2
+<sup>5</sup> Vorbehalten bleibt die Verantwortlichkeit des Notars, der als Hilfsperson der Gerichtsbarkeit handelt.
 
-2
+###### Art. 6 Zivilrechtliche Verantwortlichkeit - Anwendbare Bestimmungen und Verfahren
 
-in Ausübung seiner amtlichen Tätigkeit;
-in Ausübung seiner mit der amtlichen Tätigkeit zusammenhängenden
-beruflichen Tätigkeit.
+<sup>1</sup> Die Zivilklagen aus der amtlichen oder beruflichen Verantwortlichkeit des Notars sind den Bestimmungen des Obligationenrechts über die vertragliche Haftung des Beauftragten (Art. 97 ff., 127 ff., 394 ff. OR) unterstellt, welche ergänzendes kantonales Recht bilden.
 
-Er haftet für die Handlungen seiner Hilfspersonen.
+<sup>2</sup> Der Zivilrichter beurteilt die Verantwortlichkeitsklage. Die Schweizerische Zivilprozessordnung ist anwendbar. \*
 
-178.1
-Bei der Beglaubigung von Unterschriften oder Kopien haftet er nicht für den
-Inhalt der Urkunden, ausser wenn es sich um eine Urkunde handelt, die er
-selber beurkundet hat oder zu deren Errichtung er beigetragen hat.
-3
+###### Art. 7 Walliser Notarenverband - Aufsichtskammer
 
-Der Staat haftet nicht für die zivilrechtlichen Folgen der vom Notar begangenen Fehler.
-4
+<sup>1</sup> Der Verband der Walliser Notare besteht aus sämtlichen im Kanton praktizierenden Notaren. Seine Statuten werden dem Staatsrat zur Genehmigung unterbreitet.
 
-Vorbehalten bleibt die Verantwortlichkeit des Notars, der als Hilfsperson
-der Gerichtsbarkeit handelt.
-5
+<sup>2</sup> Er wacht über die Wahrung der allgemeinen Belange und die Würde des Berufsstandes; er nimmt zu allen ihm vom Staatsrat unterbreiteten Fragen betreffend die Rechtsstellung der Notare und die Ausübung des Notariats Stellung.
 
-Art. 6
+<sup>3</sup> Er erhebt von seinen Mitgliedern einen Jahresbeitrag. Gemäss Artikel 7 Absatz 5 und Artikel 12 Absatz 6 dient ein Teil dieser Beiträge der Finanzierung der Weiterbildung.
 
-Zivilrechtliche Verantwortlichkeit - Anwendbare Bestimmungen
-und Verfahren
+<sup>4</sup> Er bestellt eine Aufsichtskammer aus fünf bis sieben Mitgliedern, welche ihre Ernennung für einen Zeitraum von vier Jahren annehmen müssen. Im Übrigen wird die Organisation der Aufsichtskammer durch ein Reglement des Staatsrats und die Statuten bestimmt.
 
-Die Zivilklagen aus der amtlichen oder beruflichen Verantwortlichkeit des
-Notars sind den Bestimmungen des Obligationenrechts über die vertragliche
-Haftung des Beauftragten (Art. 97 ff., 127 ff., 394 ff. OR) unterstellt, welche
-ergänzendes kantonales Recht bilden.
-1
+<sup>5</sup> Er gewährleistet die Weiterbildung seiner Mitglieder.
 
-Der Zivilrichter beurteilt die Verantwortlichkeitsklage. Die Schweizerische
-Zivilprozessordnung ist anwendbar. *
-2
+###### Art. 8 Allgemeine Zuständigkeit und Verfahren
 
-Art. 7
+<sup>1</sup> Unter Vorbehalt gegenteiliger Bestimmungen sorgt das für die Notare zuständige Departement (nachstehend: Departement) für die Anwendung dieses Gesetzes und der Ausführungsgesetzgebung.
 
-Walliser Notarenverband - Aufsichtskammer
+<sup>2</sup> Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege ist anwendbar.
 
-Der Verband der Walliser Notare besteht aus sämtlichen im Kanton praktizierenden Notaren. Seine Statuten werden dem Staatsrat zur Genehmigung
-unterbreitet.
-1
+###### Art. 9 Veröffentlichung im Amtsblatt
 
-Er wacht über die Wahrung der allgemeinen Belange und die Würde des
-Berufsstandes; er nimmt zu allen ihm vom Staatsrat unterbreiteten Fragen
-betreffend die Rechtsstellung der Notare und die Ausübung des Notariats
-Stellung.
-2
+<sup>1</sup> Die Bewilligung zur Ausübung des Notariats, der Verzicht auf die Notariatstätigkeit, der Entzug der Ausübungsbewilligung, die Einstellung und die Amtsenthebung sind im Amtsblatt zu veröffentlichen.
 
-Er erhebt von seinen Mitgliedern einen Jahresbeitrag. Gemäss Artikel 7
-Absatz 5 und Artikel 12 Absatz 6 dient ein Teil dieser Beiträge der Finanzierung der Weiterbildung.
-3
+###### Art. 10 Gleichstellung von Mann und Frau
 
-Er bestellt eine Aufsichtskammer aus fünf bis sieben Mitgliedern, welche
-ihre Ernennung für einen Zeitraum von vier Jahren annehmen müssen. Im
-Übrigen wird die Organisation der Aufsichtskammer durch ein Reglement
-des Staatsrats und die Statuten bestimmt.
-4
+<sup>1</sup> Jede im vorliegenden Gesetz benutzte Bezeichnung einer Person, eines Statuts, einer Funktion oder eines Berufes wird für Mann und Frau im gleichen Sinne verwendet.
 
-5
+## 1.2 Zulassung zum Beruf und Beendigung der Tätigkeit
 
-Er gewährleistet die Weiterbildung seiner Mitglieder.
+### 1.2.1 Praktikum und Examen
 
-3
+###### Art. 11 Praktikum - Grundsätze
 
-178.1
-Art. 8
+<sup>1</sup> Niemand kann ein Notariatspraktikum ohne Bewilligung des Departements absolvieren; diese wird jenem Kandidaten erteilt, der:
 
-Allgemeine Zuständigkeit und Verfahren
+- a) über die volle Handlungsfähigkeit verfügt;
+- b) \* ein Rechtsstudium an einer schweizerischen Universität mit einem Lizentiat oder einem Bachelor und einem Master oder einem Doktorat abgeschlossen hat oder über einen gleichwertigen akademischen Titel verfügt;
+- c) die in Artikel 17 Buchstaben b und c vorgesehenen Bedingungen erfüllt;
+- d) die Bestätigung eines im Kanton praktizierenden Notars vorweist, womit dieser seinen Willen bekräftigt, den Kandidaten auszubilden.
 
-Unter Vorbehalt gegenteiliger Bestimmungen sorgt das für die Notare zuständige Departement (nachstehend: Departement) für die Anwendung dieses Gesetzes und der Ausführungsgesetzgebung.
-1
+<sup>2</sup> Das Praktikum dient grundsätzlich der beruflichen Ausbildung des Notars.
 
-Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege ist anwendbar.
-2
+<sup>3</sup> Es kann nicht mit dem Anwaltspraktikum verbunden werden.
 
-Art. 9
+###### Art. 12 Modalitäten des Praktikums
 
-Veröffentlichung im Amtsblatt
+<sup>1</sup> Das Notariatspraktikum dauert mindestens 12 Monate, grundsätzlich ohne Unterbruch. \*
 
-Die Bewilligung zur Ausübung des Notariats, der Verzicht auf die Notariatstätigkeit, der Entzug der Ausübungsbewilligung, die Einstellung und die
-Amtsenthebung sind im Amtsblatt zu veröffentlichen.
-1
+<sup>2</sup> Ein zusammenhängender Unterbruch von mehr als acht Wochen wird an die Praktikumsdauer nicht angerechnet.
 
-Art. 10
+<sup>3</sup> Nur vollständig innerhalb der 5 Jahre vor der Prüfung absolvierte Praktika werden für die Zulassung zur Prüfung berücksichtigt. \*
 
-Gleichstellung von Mann und Frau
+<sup>4</sup> Das Praktikum wird in der Kanzlei eines oder nacheinander mehrerer Notare des Kantons absolviert.
 
-Jede im vorliegenden Gesetz benutzte Bezeichnung einer Person, eines
-Statuts, einer Funktion oder eines Berufes wird für Mann und Frau im gleichen Sinne verwendet.
-1
+<sup>5</sup> Ein Teil des Praktikums muss je in einem Grundbuch- und in einem Handelsregisteramt absolviert werden. Im Übrigen kann ein Teil des Praktikums in einer kantonalen Dienststelle geleistet werden, deren Aufgabenbereich einen direkten Bezug zur amtlichen Tätigkeit des Notars hat. \*
 
-1.2 Zulassung zum Beruf und Beendigung der Tätigkeit
-1.2.1 Praktikum und Examen
-Art. 11
+<sup>6</sup> Um zum Examen zugelassen zu werden, muss der Praktikant Weiterbildungskurse besucht haben, welche vom Notarenverband in Zusammenarbeit mit dem Departement organisiert werden. Die Finanzierung dieser Kurse erfolgt zu 30 Prozent durch die Praktikanten und zu 70 Prozent durch den Notarenverband.
 
-Praktikum - Grundsätze
+<sup>7</sup> Das Reglement des Staatsrates legt die Dauer und die Modalitäten der obligatorischen Praktika fest.
 
-Niemand kann ein Notariatspraktikum ohne Bewilligung des Departements
-absolvieren; diese wird jenem Kandidaten erteilt, der:
-1
+###### Art. 13 Prüfungen - Grundsätze
 
-a)
-über die volle Handlungsfähigkeit verfügt;
-b) * ein Rechtsstudium an einer schweizerischen Universität mit einem Lizentiat oder einem Bachelor und einem Master oder einem Doktorat
-abgeschlossen hat oder über einen gleichwertigen akademischen Titel
-verfügt;
-c)
-die in Artikel 17 Buchstaben b und c vorgesehenen Bedingungen erfüllt;
-d)
-die Bestätigung eines im Kanton praktizierenden Notars vorweist, womit dieser seinen Willen bekräftigt, den Kandidaten auszubilden.
-2
+<sup>1</sup> Das Notariatsexamen erstreckt sich auf die erforderlichen Rechtskenntnisse und die Berufsregeln.
 
-Das Praktikum dient grundsätzlich der beruflichen Ausbildung des Notars.
+<sup>2</sup> Es umfasst ein schriftliches und mündliches Examen.
 
-3
+<sup>3</sup> Das dritte Nichtbestehen der Prüfung ist endgültig. \*
 
-Es kann nicht mit dem Anwaltspraktikum verbunden werden.
+<sup>4</sup> Die Prüfungen werden von einer kantonalen Examenskommission abgenommen, welche vom Staatsrat ernannt wird. Die Kommission entscheidet in erster Instanz. Die Entscheide können mit Beschwerde an das Kantonsgericht weiter gezogen werden. Das Reglement bestimmt die Zusammensetzung und die Organisation der Examenskommission wie auch die Kognition der Beschwerdeinstanz. \*
 
-4
+<sup>5</sup> Gemäss dem vom Staatsrat bestimmten Tarif wird eine Prüfungsgebühr erhoben. Diese Gebühr ist nicht höher als die Gerichtsgebühr, die von einem Departement in einer nicht geldwerten Verwaltungsangelegenheit erhoben wird.
 
-178.1
-Art. 12
+###### Art. 14 Prüfungsstoff
 
-Modalitäten des Praktikums
+<sup>1</sup> Die schriftliche Prüfung umfasst die Abfassung von vier öffentlichen oder nicht öffentlichen Urkunden oder Verträgen.
 
-Das Notariatspraktikum dauert mindestens 12 Monate, grundsätzlich ohne
-Unterbruch. *
-1
+<sup>2</sup> Das mündliche Examen erstreckt sich über folgende Bereiche:
 
-Ein zusammenhängender Unterbruch von mehr als acht Wochen wird an
-die Praktikumsdauer nicht angerechnet.
-2
+- a) das Notariatsrecht, die Standesregeln und die Führung einer Kanzlei;
+- b) das öffentliche Bundes- und Kantonsrecht;
+- c) das Zivilrecht des Bundes und des Kantons;
+- d) das Schuldbetreibungs- und Konkursrecht;
+- e) das internationale Privatrecht;
+- f) das kantonale Verwaltungs- und Zivilverfahren;
+- g) die allgemeinen Begriffe der kaufmännischen Buchführung.
 
-Nur vollständig innerhalb der 5 Jahre vor der Prüfung absolvierte Praktika
-werden für die Zulassung zur Prüfung berücksichtigt. *
-3
+<sup>3</sup> Die Examenskommission erstellt für jedes Examen eine detaillierte Liste des Prüfungsstoffes.
 
-Das Praktikum wird in der Kanzlei eines oder nacheinander mehrerer Notare des Kantons absolviert.
-4
+###### Art. 15 Fähigkeitszeugnis
 
-Ein Teil des Praktikums muss in einem Grundbuch- oder Handelsregisteramt absolviert werden. Im Übrigen kann ein Teil des Praktikums in einer
-kantonalen Dienststelle geleistet werden, welche einen direkt mit der notariellen Tätigkeit zusammenhängenden Aufgabenbereich hat.
-5
+<sup>1</sup> Das Notariatsdiplom erhält, wer das Praktikum absolviert und das Examen bestanden hat.
 
-Um zum Examen zugelassen zu werden, muss der Praktikant Weiterbildungskurse besucht haben, welche vom Notarenverband in Zusammenarbeit mit dem Departement organisiert werden. Die Finanzierung dieser
-Kurse erfolgt zu 30 Prozent durch die Praktikanten und zu 70 Prozent durch
-den Notarenverband.
-6
+<sup>2</sup> Im Weiteren bestimmt der Staatsrat durch ein Reglement die Modalitäten und den Ablauf des Praktikums und des Examens.
 
-Das Reglement des Staatsrates legt die Dauer und die Modalitäten der obligatorischen Praktika fest.
-7
+### 1.2.2 Berufsausübungsbewilligung
 
-Art. 13
+###### Art. 16 Grundsatz
 
-Prüfungen - Grundsätze
+<sup>1</sup> Die Ausübung des Notariats erfordert eine durch den Staatsrat auf Bericht des Departements erteilte Bewilligung. Aus dem Bericht muss sich ergeben, dass der Gesuchsteller die für die Ausübung des Notariats erforderlichen Bedingungen erfüllt.
 
-Das Notariatsexamen erstreckt sich auf die erforderlichen Rechtskenntnisse und die Berufsregeln.
-1
+<sup>2</sup> Die Berufsausübungsbewilligung, welche das Statut einer Amtsperson verleiht, wird in der Staatsratssitzung, in der der Notar den Eid leistet, erteilt. Das Reglement regelt das Vereidigungsverfahren.
 
-2
+<sup>3</sup> Der zur Berufsausübung berechtigte Notar erhält ein amtliches Siegel, dessen Gebrauch durch das Reglement festgelegt wird.
 
-Es umfasst ein schriftliches und mündliches Examen.
+<sup>4</sup> Das Departement publiziert jährlich im Amtsblatt die Liste der amtlichen Notare.
 
-3
+###### Art. 17 Bedingungen für die Notariatsausübung
 
-Das dritte Nichtbestehen der Prüfung ist endgültig. *
+<sup>1</sup> Wer die Bewilligung zur Ausübung des Notariats beantragt, muss folgende Bedingungen erfüllen: \*
 
-Die Prüfungen werden von einer kantonalen Examenskommission abgenommen, welche vom Staatsrat ernannt wird. Die Kommission entscheidet
-in erster Instanz. Die Entscheide können mit Beschwerde an das Kantonsgericht weiter gezogen werden. Das Reglement bestimmt die Zusammensetzung und die Organisation der Examenskommission wie auch die Kognition
-der Beschwerdeinstanz. *
-4
+- a) Schweizerbürger sein und die volle Handlungsfähigkeit besitzen;
+- b) nicht strafrechtlich verurteilt sein wegen Handlungen, die mit der Ausübung oder der Würde des Berufs nicht zu vereinbaren sind und deren Eintrag im Strafregister nicht gelöscht ist;
+- c) sich weder im Konkurs befinden noch von einem provisorischen oder definitiven Verlustschein betroffen sein;
+- d) \* während der Ausübung der amtlichen Tätigkeit im Kanton wohnhaft sein; andernfalls wird davon ausgegangen, dass die Kanzlei als Wohnsitz für alle amtlichen und beruflichen Angelegenheiten gewählt wurde;
+- d<sup>bis</sup>) \* über eine Kanzlei im Kanton verfügen oder bei dieser angestellt sein;
+- e) Inhaber des Walliser Notariatsdiploms sein;
+- f) eine genügende Berufshaftpflichtversicherung abgeschlossen und die vom Gesetz vorgesehene Sicherheit geleistet haben;
+- g) Mitglied des Walliser Notarenverbandes sein.
 
-Gemäss dem vom Staatsrat bestimmten Tarif wird eine Prüfungsgebühr erhoben. Diese Gebühr ist nicht höher als die Gerichtsgebühr, die von einem
-Departement in einer nicht geldwerten Verwaltungsangelegenheit erhoben
-wird.
-5
+###### Art. 18 Kanzlei
 
-5
+<sup>1</sup> Der Notar muss über eine der Öffentlichkeit zugängliche und für die Berufsausübung geeignete Kanzlei verfügen, die von jedem anderen Büro, Anwaltskanzleien ausgenommen, getrennt ist. \*
 
-178.1
-Art. 14
+<sup>2</sup> Er kann über eine zweite Kanzlei verfügen, wenn das öffentliche Interesse dies rechtfertigt. \*
 
-Prüfungsstoff
+###### Art. 19 Berufshaftpflichtversicherung und Sicherheiten
 
-Die schriftliche Prüfung umfasst die Abfassung von vier öffentlichen oder
-nicht öffentlichen Urkunden oder Verträgen.
-1
+<sup>1</sup> Zur Sicherstellung allfälliger sich aus der amtlichen oder mit dieser zusammenhängenden beruflichen Tätigkeit ergebenden Schadensersatzansprüche hat der Notar:
 
-2
+- a) eine genügende Berufshaftpflichtversicherung abzuschliessen;
+- b) zusätzliche genügende Garantien in Form von Sicherheiten zu leisten.
 
-Das mündliche Examen erstreckt sich über folgende Bereiche:
+<sup>2</sup> Der Staatsrat legt:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+- a) den minimalen Deckungsbetrag der Berufshaftpflichtversicherung fest;
+- b) den Betrag und die Modalitäten der Sicherheiten, die Regelung der Ansprüche gegenüber den Sicherheiten im Falle mehrerer Geschädigter und die Rückgabefrist für die Sicherheiten nach Beendigung der Berufstätigkeit fest.
 
-das Notariatsrecht, die Standesregeln und die Führung einer Kanzlei;
-das öffentliche Bundes- und Kantonsrecht;
-das Zivilrecht des Bundes und des Kantons;
-das Schuldbetreibungs- und Konkursrecht;
-das internationale Privatrecht;
-das kantonale Verwaltungs- und Zivilverfahren;
-die allgemeinen Begriffe der kaufmännischen Buchführung.
+###### Art. 20 Unvereinbarkeiten - Grundsatz
 
-Die Examenskommission erstellt für jedes Examen eine detaillierte Liste
-des Prüfungsstoffes.
-3
+<sup>1</sup> Die notarielle Tätigkeit ist mit jeder anderen überwiegend gewinnbringenden Tätigkeit unvereinbar, ausgenommen jener des Anwalts. Vorbehalten bleiben Artikel 21 und 22.
 
-Art. 15
+<sup>2</sup> Der Notar darf keine Urkunde errichten, die direkt eine Angelegenheit betrifft, in der er selbst oder einer seiner Büropartner als Anwalt tätig war.
 
-Fähigkeitszeugnis
+###### Art. 21 Unvereinbarkeitsgründe
 
-Das Notariatsdiplom erhält, wer das Praktikum absolviert und das Examen
-bestanden hat.
-1
+<sup>1</sup> Mit der notariellen Tätigkeit sind unvereinbar:
 
-Im Weiteren bestimmt der Staatsrat durch ein Reglement die Modalitäten
-und den Ablauf des Praktikums und des Examens.
-2
+- a) die Funktionen und Anstellungen, die bei Gemeinwesen und öffentlichen Körperschaften sowie deren Anstalten ausgeübt werden;
+- b) die Funktion als Vorsteher oder Angestellter eines Betreibungs- und Konkursamtes, eines Grundbuchamtes oder eines Handelsregisteramtes;
+- c) der Verkauf, der Handel und die gewerbsmässige Vermittlung von Immobilien;
+- d) die gewerbsmässigen Bankgeschäfte und die gewerbsmässige Vermögensverwaltung;
+- e) der Erhalt einer vollständigen Ruhegehaltsleistung der 2. Säule durch eine öffentliche Kasse oder durch eine private Kasse, welche vom öffentlichen Gemeinwesen finanziert wird;
+- f) der Erhalt einer Ruhegehaltsrente der 2. Säule nach Vollendung des 65. Lebensjahrs durch eine öffentliche Kasse oder durch eine private Kasse, welche vom öffentlichen Gemeinwesen finanziert wird.
 
-1.2.2 Berufsausübungsbewilligung
-Art. 16
+###### Art. 22 Vereinbare Tätigkeiten
 
-Grundsatz
+<sup>1</sup> Die notarielle Tätigkeit ist namentlich vereinbar mit der gleichzeitigen Ausübung:
 
-Die Ausübung des Notariats erfordert eine durch den Staatsrat auf Bericht
-des Departements erteilte Bewilligung. Aus dem Bericht muss sich ergeben,
-dass der Gesuchsteller die für die Ausübung des Notariats erforderlichen
-Bedingungen erfüllt.
-1
+- a) eines nebenamtlichen Lehrauftrags;
+- b) eines politischen Mandats in Teilzeit;
+- c) der Funktion des Gemeinderichters oder des Suppleanten eines Gerichtsmagistraten oder als Mitglied einer kommunalen, kantonalen oder eidgenössischen Verwaltungskommission;
+- d) \* der Funktion eines juristischen Schreibers einer kommunalen oder interkommunalen Behörde und einer Kindes- und Erwachsenenschutzbehörde.
 
-Die Berufsausübungsbewilligung, welche das Statut einer Amtsperson verleiht, wird in der Staatsratssitzung, in der der Notar den Eid leistet, erteilt.
-Das Reglement regelt das Vereidigungsverfahren.
-2
+<sup>2</sup> Sofern er in eigenem Namen handelt, ist der Notar im Übrigen ermächtigt, amtlich oder in privatem Auftrag Immobilien und Güter zu verwalten.
 
-Der zur Berufsausübung berechtigte Notar erhält ein amtliches Siegel, dessen Gebrauch durch das Reglement festgelegt wird.
-3
+###### Art. 23 Kanzleigemeinschaft
 
-Das Departement publiziert jährlich im Amtsblatt die Liste der amtlichen
-Notare.
-4
+<sup>1</sup> Unabhängig von der Gesellschaftsform ist es dem Notar verboten, sich mit einem Vertreter eines anderen Berufs zusammenzuschliessen, ausgenommen jenes des Notars oder Anwalts.
 
-6
+<sup>2</sup> Jeder Notar übt seine Tätigkeit in eigener Verantwortung aus.
 
-178.1
-Art. 17
+<sup>3</sup> Im Falle einer Kanzleigemeinschaft hat der Notar: \*
 
-Bedingungen für die Notariatsausübung
+- a) \* seine Verzeichnisse, Urschriften, die ihm anvertrauten handschriftlichen Testamente und andere Dokumente sowie die Kopien der im Original ausgehändigten Urkunden separat zu führen. Er bewahrt als Beilage zu seinen Urkunden alle darin erwähnten Belege auf.
+- b) \* …
 
-Wer die Bewilligung zur Ausübung des Notariats verlangt, muss folgende
-Bedingungen erfüllen:
-1
+###### Art. 23a \* Kapitalgesellschaft – Ausübungsbedingungen
 
-a)
-b)
+<sup>1</sup> Wird eine Kanzlei in Form einer Kapitalgesellschaft betrieben, finden die nachfolgenden Zusatzbestimmungen Anwendung:
 
-c)
-d)
-e)
-f)
-g)
+- a) am Kapital der Gesellschaft beteiligt sein dürfen ausschliesslich ein oder mehrere im Kanton Wallis zur Berufsausübung zugelassene Notare oder eine Gesellschaft, an der wiederum ausschliesslich ein oder mehrere im Kanton Wallis zur Berufsausübung zugelassene Notare beteiligt sind;
+- b) die Kapitalgesellschaft hat ihren Sitz im Kanton Wallis;
+- c) die Gesellschaft bezweckt die Erbringung von Dienstleistungen, die mit dem Betrieb einer Kanzlei verbunden sind;
+- d) nur der oder die am Kapital der Gesellschaft beteiligten Notare können im Verwaltungsrat Einsitz nehmen, die Funktion eines Generaldirektors innehaben oder als Geschäftsführer der Gesellschaft tätig sein;
+- e) ein Notar darf keine Beteiligungen an anderen Kapitalgesellschaften mit dem gleichen Zweck halten;
+- f) die Veräusserung von Stammanteilen oder Aktien unterliegt den in den Artikeln 685a und 685b OR vorgesehenen Beschränkungen;
+- g) die Gründungsurkunde und die Statuten der Kapitalgesellschaft wurden dem Departement zur Prüfung vorgelegt.
 
-Schweizerbürger sein und die volle Handlungsfähigkeit besitzen;
-nicht strafrechtlich verurteilt sein wegen Handlungen, die mit der Ausübung oder der Würde des Berufs nicht zu vereinbaren sind und deren
-Eintrag im Strafregister nicht gelöscht ist;
-sich weder im Konkurs befinden noch von einem provisorischen oder
-definitiven Verlustschein betroffen sein;
-im Wallis wohnsässig sein und daselbst eine Kanzlei führen;
-Inhaber des Walliser Notariatsdiploms sein;
-eine genügende Berufshaftpflichtversicherung abgeschlossen und die
-vom Gesetz vorgesehene Sicherheit geleistet haben;
-Mitglied des Walliser Notarenverbandes sein.
+<sup>2</sup> Das Reglement des Staatrates bezeichnet die weiteren zweckdienlichen Unterlagen und Dokumente, für die in Absatz 1 Buchstabe g vorgesehene Prüfung durch das Departement.
 
-Art. 18
+<sup>3</sup> Wenn ein oder mehrere Notare ein Notariat in Form einer Kapitalgesellschaft betreiben und gleichzeitig den Beruf des Rechtsanwalts ausüben, können sie beide Berufstätigkeiten innerhalb der gleichen Kapitalgesellschaft ausüben.
 
-Kanzlei
+###### Art. 23b \* Kapitalgesellschaft – Prüfung
 
-Der Notar muss eine der Öffentlichkeit zugängliche und für die Berufsausübung geeignete Kanzlei führen, welche von jedem anderen Büro, Anwaltskanzleien ausgenommen, getrennt ist.
-1
+<sup>1</sup> Der Notar meldet dem Departement unverzüglich alle Änderungen betreffend die in Artikel 23a vorgesehenen Bedingungen.
 
-Er kann eine zweite Kanzlei führen, wenn dass öffentliche Interesse dies
-rechtfertigt.
-2
+<sup>2</sup> Die Einhaltung dieser Bedingungen wird im Rahmen der eingeschränkten Revision überprüft, zu der Notare, die ihre Tätigkeit im Rahmen einer Kapitalgesellschaft ausüben, verpflichtet sind. Der Notar übermittelt die Ergebnisse dieser Revision zusammen mit dem Revisionsbericht an das Departement.
 
-Art. 19
+### 1.2.3 Ende der Berufsausübung
 
-Berufshaftpflichtversicherung und Sicherheiten
+###### Art. 24 Gründe
 
-Zur Sicherstellung allfälliger sich aus der amtlichen oder mit dieser zusammenhängenden beruflichen Tätigkeit ergebenden Schadensersatzansprüche
-hat der Notar:
-1
+<sup>1</sup> Der Notar kann jederzeit auf die Berufsausübung verzichten. Die Verzichtserklärung hat uneingeschränkt zu erfolgen. Er benachrichtigt darüber schriftlich das Departement und den Notarenverband.
 
-a)
-b)
-2
+<sup>2</sup> Im Übrigen wird die Berufsausübung bei Erreichen des 70. Altersjahrs, im Todesfall, beim Entzug der Berufsausübungsbewilligung oder bei der Amtsenthebung beendet.
 
-eine genügende Berufshaftpflichtversicherung abzuschliessen;
-zusätzliche genügende Garantien in Form von Sicherheiten zu leisten.
+###### Art. 25 Amtliche Massnahmen
 
-Der Staatsrat legt:
+<sup>1</sup> Bei Beendigung der Berufsausübung hat das Departement:
 
-a)
-b)
+- a) die notwendigen Publikationen im Amtsblatt anzuordnen;
+- b) den Inspektor zu ernennen, der für die Sicherstellung der Akten und das Liquidationsverfahren verantwortlich ist.
 
-den minimalen Deckungsbetrag der Berufshaftpflichtversicherung fest;
-den Betrag und die Modalitäten der Sicherheiten, die Regelung der
-Ansprüche gegenüber den Sicherheiten im Falle mehrerer Geschädigter und die Rückgabefrist für die Sicherheiten nach Beendigung der
-Berufstätigkeit fest.
+<sup>2</sup> Unter Vorbehalt der dem Departement und dem Liquidationsnotar übertragenen Aufgaben erlässt der Inspektor die erforderlichen Anordnungen hinsichtlich:
 
-7
+- a) der Sicherstellung der Verzeichnisse, der Urschriften, der handschriftlichen Testamente oder der anderen anvertrauten Akten, der Kopien der im Original ausgehändigten Urkunden sowie aller in diesen Urkunden erwähnten Belege;
+- b) der Befugnis zur Auflösung der Kanzlei.
 
-178.1
-Art. 20
+<sup>3</sup> In allen Fällen und unverzüglich hat der Inspektor:
 
-Unvereinbarkeiten - Grundsatz
+- a) eine Feststellung über die Führung der Verzeichnisse und der Buchhaltung zu treffen;
+- b) das Inventar der nicht eingetragenen Urkunden und der hängigen Fälle zu erstellen;
+- c) zuhanden des Departements einen Bericht zu erstellen.
 
-Die notarielle Tätigkeit ist mit jeder anderen überwiegend gewinnbringenden Tätigkeit unvereinbar, ausgenommen jener des Anwalts. Vorbehalten
-bleiben Artikel 21 und 22.
-1
+<sup>4</sup> Gestützt auf den Schlussbericht des Inspektors oder des Liquidationsnotars stellt das Departement mittels Entscheid fest, dass das Liquidationsverfahren beendet ist.
 
-Der Notar darf keine Urkunde errichten, die direkt eine Angelegenheit
-betrifft, in der er selbst oder einer seiner Büropartner als Anwalt tätig war.
-2
+###### Art. 26 Pflichten des Notars
 
-Art. 21
-1
+<sup>1</sup> Bei Beendigung der Berufsausübung muss der Notar:
 
-Unvereinbarkeitsgründe
+- a) \* seine Kanzlei schliessen oder seine Beteiligung an der Kapitalgesellschaft veräussern;
+- b) die nicht eingetragenen Urkunden innert nützlicher Frist erledigen;
+- c) die Rechnung der Kanzlei abschliessen;
+- d) dem Departement das amtliche Siegel und die Berufsausübungsbewilligung zurückgeben;
+- e) mit dem Inspektor und dem Liquidationsnotar zusammenarbeiten.
 
-Mit der notariellen Tätigkeit sind unvereinbar:
+<sup>2</sup> Er muss dem Staatsarchiv Wallis innert der vom Departement festgelegten Frist und unter Aufsicht des Inspektors die Verzeichnisse, die Urschriften, die ihm anvertrauten handschriftlichen Testamente oder anderen Dokumente, die Kopien der im Original ausgehändigten Urkunden sowie alle darin erwähnten Belege aushändigen; die Akten müssen in Archivschachteln in der Reihenfolge der Nummerierung der Verzeichnisse versorgt werden. \*
 
-a)
-b)
+<sup>3</sup> Im Todesfall müssen die Rechtsnachfolger alle Handlungen hinsichtlich der Auflösung der Kanzlei zulassen.
 
-c)
-d)
-e)
+###### Art. 27 Liquidationsnotar - Grundsätze
 
-f)
+<sup>1</sup> Das Departement bestimmt einen Liquidationsnotar:
 
-die Funktionen und Anstellungen, die bei Gemeinwesen und öffentlichen Körperschaften sowie deren Anstalten ausgeübt werden;
-die Funktion als Vorsteher oder Angestellter eines Betreibungs- und
-Konkursamtes, eines Grundbuchamtes oder eines Handelsregisteramtes;
-der Verkauf, der Handel und die gewerbsmässige Vermittlung von Immobilien;
-die gewerbsmässigen Bankgeschäfte und die gewerbsmässige Vermögensverwaltung;
-der Erhalt einer vollständigen Ruhegehaltsleistung der 2. Säule durch
-eine öffentliche Kasse oder durch eine private Kasse, welche vom öffentlichen Gemeinwesen finanziert wird;
-der Erhalt einer Ruhegehaltsrente der 2. Säule nach Vollendung des
-65. Lebensjahrs durch eine öffentliche Kasse oder durch eine private
-Kasse, welche vom öffentlichen Gemeinwesen finanziert wird.
+- a) wenn der Notar seinen Pflichten bei der Beendigung seiner Berufstätigkeit nicht nachkommt;
+- b) wenn die Beendigung der Berufstätigkeit auf den Todesfall, den Entzug der Ausübungsbewilligung oder die Amtsenthebung zurückzuführen ist.
 
-Art. 22
+<sup>2</sup> Ausser beim Vorliegen wichtiger Gründe ist jeder praktizierende Notar verpflichtet, das Amt des Liquidationsnotars anzunehmen.
 
-Vereinbare Tätigkeiten
+<sup>3</sup> Der Liquidationsnotar übt seine Tätigkeit im Namen und auf Rechnung des ersetzten Notars oder dessen Rechtsnachfolger aus. Letztere können sich Liquidationshandlungen nicht widersetzen oder solche selber gültig vornehmen. Der Liquidationsnotar ist namentlich befugt, zu quittieren und Konti zu saldieren.
 
-Die notarielle Tätigkeit ist namentlich vereinbar mit der gleichzeitigen Ausübung:
-1
+<sup>4</sup> Er ist für jeden Schaden zivilrechtlich verantwortlich, den er schuldhaft in Ausübung seiner Aufgabe verursacht; seine Berufshaftpflichtversicherung erstreckt sich ebenfalls auf seine Tätigkeit als Liquidationsnotar.
 
-a)
-b)
-c)
+###### Art. 28 Aufgabe des Liquidationsnotars
 
-d)
+<sup>1</sup> Der Liquidationsnotar hat die amtliche Aufgabe, die Urkunden sicherzustellen und aufzubewahren. Sie besteht insbesondere in:
 
-8
+- a) der Erfüllung aller Formalitäten zur Wahrung des öffentlichen Interesses;
+- b) der Sicherung der Titel, Dokumente und Werte;
+- c) der Erledigung der laufenden Geschäfte, insbesondere der Vornahme der auf die Beurkundung folgenden Formalitäten;
+- d) der Aushändigung der Abschriften an die Rechtsnachfolger und der Beglaubigung von Kopien;
+- e) der Nachführung der Verzeichnisse;
+- f) dem Inkasso der tarifkonformen Gebühren für die hängigen Urkunden;
+- g) der Entnahme des für die Eintragung einer bestimmten Urkunde vorgeschossenen Betrages aus dem Betriebskonto;
+- h) der Führung der Buchhaltung betreffend das hängige Verfahren.
 
-eines nebenamtlichen Lehrauftrags;
-eines politischen Mandats in Teilzeit;
-der Funktion des Gemeinderichters oder des Suppleanten eines Gerichtsmagistraten oder als Mitglied einer kommunalen, kantonalen oder
-eidgenössischen Verwaltungskommission;
-der Funktion eines juristischen Schreibers einer Gemeindebehörde, einer interkommunalen Behörde oder der Vormundschaftskammer.
+<sup>2</sup> Am Ende seiner Tätigkeit erstattet der Liquidationsnotar dem Departement Bericht. Dieses befreit ihn von seinem Auftrag mit der Genehmigung des Berichtes.
 
-178.1
-Sofern er in eigenem Namen handelt, ist der Notar im Übrigen ermächtigt,
-amtlich oder in privatem Auftrag Immobilien und Güter zu verwalten.
-2
+###### Art. 29 Entschädigung des Liquidationsnotars
 
-Art. 23
+<sup>1</sup> Der Liquidationsnotar hat für jene Handlungen, die er selber vornimmt, Anspruch auf die tarifgemässen Gebühren.
 
-Kanzleigemeinschaft
+<sup>2</sup> Im Übrigen hat er Anspruch auf Rückerstattung seiner Kosten und eine nach Schwierigkeit und Umfang des Auftrags sowie der notwendig aufgewendeten Zeit festgesetzten Entschädigung.
 
-Unabhängig von der Gesellschaftsform ist es dem Notar verboten, sich mit
-einem Vertreter eines anderen Berufs zusammenzuschliessen, ausgenommen jenes des Notars oder Anwalts.
-1
+<sup>3</sup> Das Departement legt den Anspruch des Liquidationsnotars aufgrund einer Abrechnung des Liquidationsnotars über seine Kosten und seine Honorare und nach Anhörung der Interessierten im Sinne von Absatz 2 fest.
 
-2
+<sup>4</sup> Der Liquidationsnotar verlangt die Bezahlung beim ersetzten Notar oder dessen Rechtsnachfolger. Bei Zahlungsunfähigkeit des Schuldners:
 
-Jeder Notar übt seine Tätigkeit in eigener Verantwortung aus.
+- a) bezahlt das Departement dem Liquidationsnotar seine Kosten und Honorare;
+- b) kann es vom ersetzten Notar oder dessen Rechtsnachfolger die Rückzahlung der erbrachten Leistung verlangen. Die Rückforderungsklage verjährt mit Ablauf von zehn Jahren seit dem Departementsentscheid, mit welchem der Liquidationsnotar von seinem Auftrag befreit wird.
 
-3
+###### Art. 30 Dauerhafte Verhinderung
 
-Im Falle der Kanzleigemeinschaft hat der Notar
+<sup>1</sup> Ist ein Notar dauernd verhindert seine Tätigkeit auszuüben, sind die Bestimmungen über die Beendigung der Berufsausübung analog anwendbar.
 
-a)
+###### Art. 31 Einstellung der Berufstätigkeit
 
-b)
+<sup>1</sup> Der im Amt eingestellte Notar behält das amtliche Siegel, die Verzeichnisse, die Urschriften, die handschriftlichen Testamente oder die anderen anvertrauten Akten, die Kopien der im Original ausgehändigten Akten sowie die in diesen Urkunden erwähnten Belege; er kann Abschriften erstellen.
 
-seine Verzeichnisse, Urkunden, die ihm anvertrauten handschriftlichen
-Testamente und andere Dokumente sowie die Kopien der im Original
-ausgehändigten Urkunden separat zu führen. Er bewahrt als Beilage
-zu seinen Urkunden alle darin erwähnten Belege auf;
-die Buchhaltung seiner amtlichen und beruflichen Tätigkeit (Art. 42 und
-43) getrennt zu führen.
+<sup>2</sup> Die Bestimmungen über die Beendigung der Berufsausübung sind analog auf die Beendigung der hängigen Geschäfte anwendbar.
 
-1.2.3 Ende der Berufsausübung
-Art. 24
+## 1.3 Allgemeine Pflichten des Notars
 
-Gründe
+###### Art. 32 Grundsätze
 
-Der Notar kann jederzeit auf die Berufsausübung verzichten. Die Verzichtserklärung hat uneingeschränkt zu erfolgen. Er benachrichtigt darüber schriftlich das Departement und den Notarenverband.
-1
+<sup>1</sup> Die Sorgfaltspflicht verlangt vom Notar ein bestimmtes Mass an Aufmerksamkeit gegenüber den Urkundsparteien und exakte Ausführung, um jede Nachlässigkeit, jeden Fehler oder jede Unterlassung in der Ausübung seiner amtlichen Tätigkeit und unter Einhaltung der Rechtsordnung zu verhindern.
 
-Im Übrigen wird die Berufsausübung bei Erreichen des 70. Altersjahrs, im
-Todesfall, beim Entzug der Berufsausübungsbewilligung oder bei der Amtsenthebung beendet.
-2
+<sup>2</sup> Vorbehalten bleiben die speziellen mit dem Beurkundungsverfahren verbundenen Pflichten.
 
-Art. 25
-1
+###### Art. 33 Die freie Notarswahl
 
-Amtliche Massnahmen
+<sup>1</sup> Der Notar unterlässt jede Art von Kundenakquisition und öffentlicher Werbung. Ausgenommen sind:
 
-Bei Beendigung der Berufsausübung hat das Departement:
+- a) die üblichen erlaubten Anzeigen, namentlich bei Kanzleieröffnung, Adressenwechsel oder Änderungen in der Bürogemeinschaft;
+- b) die durch den Notarenverband im Interesse des Berufes organisierte gemeinsame Werbung.
 
-a)
-b)
+<sup>2</sup> Er enthält sich ebenfalls jeglicher Art von Abmachungen, welche Klienten an der freien Notarswahl hindern.
 
-die notwendigen Publikationen im Amtsblatt anzuordnen;
-den Inspektor zu ernennen, der für die Sicherstellung der Akten und
-das Liquidationsverfahren verantwortlich ist.
+###### Art. 34 Urkundspflicht - Grundsatz
 
-9
+<sup>1</sup> Der Notar ist verpflichtet seine Dienste anzubieten, wenn er darum ersucht wird und der Gegenstand in seine Zuständigkeit fällt.
 
-178.1
-Unter Vorbehalt der dem Departement und dem Liquidationsnotar übertragenen Aufgaben erlässt der Inspektor die erforderlichen Anordnungen hinsichtlich:
-2
+###### Art. 35 Urkundspflicht - Ausnahmen
 
-a)
+<sup>1</sup> Der Notar muss seine Dienste verweigern:
 
-b)
-3
+- a) wenn ihm das Gesetz diese verbietet;
+- b) wenn der Urkundeninhalt rechtswidrig ist, gegen die öffentliche Ordnung oder die guten Sitten verstösst, wenn es sich um ein Scheingeschäft handelt oder die Urkunde Rechte Dritter verletzt;
+- c) wenn eine zur Teilnahme an der Beurkundung verpflichtete Person offensichtlich urteilsunfähig ist.
 
-der Sicherstellung der Verzeichnisse, der Urschriften, der handschriftlichen Testamente oder der anderen anvertrauten Akten, der Kopien
-der im Original ausgehändigten Urkunden sowie aller in diesen Urkunden erwähnten Belege;
-der Befugnis zur Auflösung der Kanzlei.
+<sup>2</sup> Der Notar kann seine Dienste verweigern, wenn ihn objektive und wichtige Gründe an der Beurkundung hindern. Es handelt sich namentlich um Verhinderungen im Zusammenhang mit der Erfüllung gesetzlicher Verpflichtungen, Krankheit oder begründeter Absenz.
 
-In allen Fällen und unverzüglich hat der Inspektor:
+###### Art. 36 Urkundspflicht - Prüfung der persönlichen Zuständigkeit
 
-a)
-b)
-c)
+<sup>1</sup> Dem Notar ist es verboten eine Urkunde zu errichten:
 
-eine Feststellung über die Führung der Verzeichnisse und der Buchhaltung zu treffen;
-das Inventar der nicht eingetragenen Urkunden und der hängigen Fälle
-zu erstellen;
-zuhanden des Departements einen Bericht zu erstellen.
+- a) bei der er selbst Beteiligter, Vertreter oder Vollmachtgeber ist, als Bevollmächtigter diese Vollmacht an Dritte substituiert, oder wenn die Urkunde eine Bestimmung zu seinen Gunsten enthält. Vorbehalten bleibt der Auftrag zur Vornahme der mit der Beurkundung zusammenhängenden Folgehandlungen oder seine Bezeichnung als Testamentsvollstrecker;
+- b) in welcher Verwandte oder Verschwägerte des Notars in gerader Linie in allen Graden und in der Seitenlinie bis zum dritten Grad einschliesslich beteiligt sind. Der Vormund, Beirat und Bevollmächtigte gilt nicht als beteiligte Person;
+- c) betreffend eine Kollektiv- oder Kommanditgesellschaft, der er als Gesellschafter angehört oder wenn einer der Gesellschafter ein Verwandter oder Verschwägerter bis zum dritten Grad einschliesslich ist;
+- d) betreffend eine juristische Person, deren Verwaltung oder Vertretung nach aussen ihm allein oder zusammen mit anderen Personen zukommt;
+- e) wenn ihn die Urkunde als Exekutivorgan eines öffentlichen Gemeinwesens betrifft.
 
-Gestützt auf den Schlussbericht des Inspektors oder des Liquidationsnotars stellt das Departement mittels Entscheid fest, dass das Liquidationsverfahren beendet ist.
-4
+<sup>2</sup> Der Notar kann keine Gesellschaftsbeschlüsse beurkunden, wenn er selber abstimmen will oder wenn er für Dritte als gesetzlicher Vertreter oder gestützt auf eine Vollmacht handelt; im Übrigen bleibt der Ausstandsgrund von Absatz 1 Buchstabe d vorbehalten.
 
-Art. 26
-1
+<sup>3</sup> Bei öffentlichen Versteigerungen gelten die Ausstandsgründe nur in Bezug auf den Verkäufer. Ein Notar kann im Übrigen in einer öffentlichen Versteigerung, die er beurkundet, nicht selber Ersteigerer oder dessen Vertreter sein.
 
-Pflichten des Notars
+<sup>4</sup> Die Bestimmungen über den Ausstand sind auf die Unterschriftsbeglaubigung nicht anwendbar; er kann jedoch seine eigene Unterschrift nicht beglaubigen.
 
-Bei Beendigung der Berufsausübung muss der Notar:
+<sup>5</sup> Bei gesetzlich vorgesehenem Ausstand ist die Teilung der Gebühren zulässig.
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 37 Wahrheitspflicht
 
-seine Kanzlei schliessen;
-die nicht eingetragenen Urkunden innert nützlicher Frist erledigen;
-die Rechnung der Kanzlei abschliessen;
-dem Departement das amtliche Siegel und die Berufsausübungsbewilligung zurückgeben;
-mit dem Inspektor und dem Liquidationsnotar zusammenarbeiten.
+<sup>1</sup> Der Notar kann nur Willenserklärungen und Tatsachen beurkunden, die er selbst gemäss den gesetzlichen Bestimmungen wahrgenommen hat.
 
-Er muss dem Inspektor innert der vom Departement angesetzten Frist die
-Verzeichnisse, die Urschriften, die handschriftlichen Testamente oder die
-anderen anvertrauten Akten, die Kopien der im Original ausgehändigten Urkunden sowie alle in diesen Urkunden erwähnten Belege aushändigen.
-2
+<sup>2</sup> Er muss insbesondere unter Verwendung der geeigneten Mittel:
 
-Im Todesfall müssen die Rechtsnachfolger alle Handlungen hinsichtlich der
-Auflösung der Kanzlei zulassen.
-3
+- a) die Identität der Parteien und deren Handlungsfähigkeit prüfen;
+- b) die Identität, die Fähigkeit und die Vollmachten der Vertreter oder eventuell Beteiligter prüfen;
+- c) den wirklichen Parteiwillen abklären und diesen genau abfassen;
+- d) jede Feststellung unterlassen, von der er weiss, dass sie ungenau ist.
 
-10
+<sup>3</sup> Die Urkunde ist wahrheitsgetreu und klar abzufassen.
 
-178.1
-Art. 27
-1
+###### Art. 38 Informations- und Beratungspflicht
 
-Liquidationsnotar - Grundsätze
+<sup>1</sup> Der Notar informiert die Parteien über die Form, die Natur, die Bedeutung, den Inhalt und die rechtliche Wirkung der Urkunde; er macht sie auf die Steueraspekte sowie die Notariatsgebühren und die Kosten der Einregistrierung der von den Parteien unterzeichneten Urkunde aufmerksam. Bei Beurkundung eines Eigentumsübergangs klärt er die Parteien über den Inhalt und die Folgen der nicht eingetragenen gesetzlichen Grundpfandrechte betreffend den verurkundeten Akt auf.
 
-Das Departement bestimmt einen Liquidationsnotar:
+<sup>2</sup> Er macht sie auf seine Verpflichtung aufmerksam, der Walliser Testamentenzentrale und dem Zentralen Testamentenregister alle von ihm verurkundeten oder erhaltenen Testamente oder errichteten Erbverträge anzumelden.
 
-a)
-b)
+<sup>3</sup> Er macht sie auf die straf- und steuerrechtlichen Folgen der Erschleichung einer falschen Beurkundung aufmerksam.
 
-wenn der Notar seinen Pflichten bei der Beendigung seiner Berufstätigkeit nicht nachkommt;
-wenn die Beendigung der Berufstätigkeit auf den Todesfall, den Entzug der Ausübungsbewilligung oder die Amtsenthebung zurückzuführen ist.
+<sup>4</sup> Der Notar hat gegenüber den Parteien eine Beratungspflicht.
 
-Ausser beim Vorliegen wichtiger Gründe ist jeder praktizierende Notar verpflichtet, das Amt des Liquidationsnotars anzunehmen.
-2
+###### Art. 39 Pflicht zur Unparteilichkeit
 
-Der Liquidationsnotar übt seine Tätigkeit im Namen und auf Rechnung des
-ersetzten Notars oder dessen Rechtsnachfolger aus. Letztere können sich
-Liquidationshandlungen nicht widersetzen oder solche selber gültig vornehmen. Der Liquidationsnotar ist namentlich befugt, zu quittieren und Konti zu
-saldieren.
-3
+<sup>1</sup> Der Notar muss die Interessen der Parteien gleichmässig und unparteiisch wahren.
 
-Er ist für jeden Schaden zivilrechtlich verantwortlich, den er schuldhaft in
-Ausübung seiner Aufgabe verursacht; seine Berufshaftpflichtversicherung
-erstreckt sich ebenfalls auf seine Tätigkeit als Liquidationsnotar.
-4
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die Ausstandspflicht.
 
-Art. 28
+###### Art. 40 Berufsgeheimnis
 
-Aufgabe des Liquidationsnotars
+<sup>1</sup> Der Notar hat über Tatsachen und Erklärungen, die ihm von den Parteien anvertraut wurden oder von denen er im Rahmen der Beurkundung für diese erfahren hat, Stillschweigen zu bewahren. Er darf unbefugten Dritten keine Einsicht in Schriftstücke gewähren, welche solche Tatsachen oder Erklärungen enthalten.
 
-Der Liquidationsnotar hat die amtliche Aufgabe, die Urkunden sicherzustellen und aufzubewahren. Sie besteht insbesondere in:
-1
+<sup>2</sup> Die Mitarbeiter des Notars, die Sachverständigen, die Dolmetscher und die Übersetzer sind dem Berufsgeheimnis ebenfalls unterstellt. Der Notar überwacht dies.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
+<sup>3</sup> Das Berufsgeheimnis entfällt:
 
-der Erfüllung aller Formalitäten zur Wahrung des öffentlichen Interesses;
-der Sicherung der Titel, Dokumente und Werte;
-der Erledigung der laufenden Geschäfte, insbesondere der Vornahme
-der auf die Beurkundung folgenden Formalitäten;
-der Aushändigung der Abschriften an die Rechtsnachfolger und der
-Beglaubigung von Kopien;
-der Nachführung der Verzeichnisse;
-dem Inkasso der tarifkonformen Gebühren für die hängigen Urkunden;
-der Entnahme des für die Eintragung einer bestimmten Urkunde vorgeschossenen Betrages aus dem Betriebskonto;
-der Führung der Buchhaltung betreffend das hängige Verfahren.
+- a) wenn sämtliche Beteiligten den Notar davon entbinden;
+- b) \* wenn der Notar auf sein Gesuch hin vom Departement vom Berufsgeheimnis entbunden wurde. Diese Bewilligung wird nur erteilt, wenn die Entbindung zum Schutze eines überwiegenden öffentlichen oder privaten Interesses zwingend erforderlich ist;
+- c) wenn die richtige Erfüllung seiner beruflichen Verpflichtungen die Bekanntgabe an Dritte erfordert.
 
-Am Ende seiner Tätigkeit erstattet der Liquidationsnotar dem Departement
-Bericht. Dieses befreit ihn von seinem Auftrag mit der Genehmigung des Berichtes.
-2
+###### Art. 41 Anträge
 
-11
+<sup>1</sup> Der Notar hat von Amtes wegen für die Vornahme der Handlungen, Eintragungen, Genehmigungen und Zustimmungen zu sorgen, welche die von ihm beurkundeten Verträge mit sich bringen oder notwendig machen, um volle Rechtswirkung zu erlangen.
 
-178.1
-Art. 29
+<sup>2</sup> Die Dauer der gesetzlichen Vertretung für die Anmeldung beträgt drei Jahre (Art. 963 Abs. 3 ZGB). Nach Ablauf dieser Frist müssen die Urkundsparteien die Anmeldungen bestätigen.
 
-Entschädigung des Liquidationsnotars
+<sup>3</sup> Nachdem die Beurkundung vollständig ist, haben die Anmeldungen innert einer Frist von höchstens 30 Tagen zu erfolgen.
 
-Der Liquidationsnotar hat für jene Handlungen, die er selber vornimmt, Anspruch auf die tarifgemässen Gebühren.
-1
+###### Art. 42 Buchführungspflicht
 
-Im Übrigen hat er Anspruch auf Rückerstattung seiner Kosten und eine
-nach Schwierigkeit und Umfang des Auftrags sowie der notwendig aufgewendeten Zeit festgesetzten Entschädigung.
-2
+<sup>1</sup> Jegliche notarielle Tätigkeit ist Gegenstand einer Buchführung in kaufmännischer Form. Darin ist der gesamte Zahlungsverkehr für Dritte in einer separaten Rubrik auszuweisen. Sie wird per 31. Dezember abgeschlossen. \*
 
-Das Departement legt den Anspruch des Liquidationsnotars aufgrund einer
-Abrechnung des Liquidationsnotars über seine Kosten und seine Honorare
-und nach Anhörung der Interessierten im Sinne von Absatz 2 fest.
-3
+<sup>2</sup> Die dem Notar anvertrauten Mittel werden unter ihrer Rubrik auf ein Klientengelder-Konto der Kanzlei einbezahlt. \*
 
-Der Liquidationsnotar verlangt die Bezahlung beim ersetzten Notar oder
-dessen Rechtsnachfolger. Bei Zahlungsunfähigkeit des Schuldners:
-4
+<sup>3</sup> Der Notar achtet darauf, dass zu Gunsten des Kanzleikontos eine Verrechnungsausschlussklausel seitens der Bank besteht.
 
-a)
-b)
+<sup>4</sup> Die Buchhaltungsbelege sind während zehn Jahren aufzubewahren. Der Staatsrat kann spezielle Vorschriften über die Buchführung und die dem Notar in Ausübung seiner amtlichen Tätigkeit zur Aufbewahrung anvertrauten Werte erlassen.
 
-bezahlt das Departement dem Liquidationsnotar seine Kosten und
-Honorare;
-kann es vom ersetzten Notar oder dessen Rechtsnachfolger die Rückzahlung der erbrachten Leistung verlangen. Die Rückforderungsklage
-verjährt mit Ablauf von zehn Jahren seit dem Departementsentscheid,
-mit welchem der Liquidationsnotar von seinem Auftrag befreit wird.
+<sup>5</sup> Die Buchhaltung wird alle zwei Jahre einer Prüfung im Sinne der eingeschränkten Revision gemäss Artikel 727a OR und gemäss den im Reglement aufgeführten Grundsätzen unterzogen. Die eingeschränkte Revision wird von einem zugelassenen Revisor vorgenommen. Auf diese Revision kann nicht verzichtet werden. \*
 
-Art. 30
+###### Art. 43 Klientengelder-Konti \*
 
-Dauerhafte Verhinderung
+<sup>1</sup> Der Gegenwert der dem Notar aus irgendeinem Grund anvertrauten Gelder muss jederzeit in liquider Form verfügbar sein (Kasse, Kontokorrentkonto oder Postscheckkonto). Er kann auf einem speziellen Konto deponiert werden, welches vom Notarenverband eröffnet wurde.
 
-Ist ein Notar dauernd verhindert seine Tätigkeit auszuüben, sind die Bestimmungen über die Beendigung der Berufsausübung analog anwendbar.
-1
+<sup>2</sup> Bank- oder Postscheckkonti des Notars, auf die Klientengelder einbezahlt werden, dürfen nicht der Verrechnung unterliegen und müssen ausdrücklich als ''Klientengelder-Konto'' bezeichnet werden.
 
-Art. 31
+<sup>3</sup> Ohne anders lautende präzise Instruktionen des Klienten hat die Rückerstattung der Gelder nach Erledigung des Geschäfts von Amtes wegen zu erfolgen.
 
-Einstellung der Berufstätigkeit
+###### Art. 44 Notar - Hilfsperson der Gerichtsbarkeit
 
-Der im Amt eingestellte Notar behält das amtliche Siegel, die Verzeichnisse, die Urschriften, die handschriftlichen Testamente oder die anderen anvertrauten Akten, die Kopien der im Original ausgehändigten Akten sowie
-die in diesen Urkunden erwähnten Belege; er kann Abschriften erstellen.
-1
+<sup>1</sup> Der Notar handelt als Hilfsperson der Gerichtsbarkeit, wenn er auf Gesuch des Richters oder der Vormundschaftsbehörde diese im Verfahren unterstützt.
 
-Die Bestimmungen über die Beendigung der Berufsausübung sind analog
-auf die Beendigung der hängigen Geschäfte anwendbar.
-2
+<sup>2</sup> Für die Verantwortlichkeit des Notars als Hilfsperson der Gerichtsbarkeit gelten die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger.
 
-12
+###### Art. 45 Information der Öffentlichkeit
 
-178.1
-1.3 Allgemeine Pflichten des Notars
-Art. 32
+<sup>1</sup> Der Notarenverband oder das Departement informieren die Öffentlichkeit periodisch über die allgemeinen Pflichten des Notars.
 
-Grundsätze
+## 1.4 Entschädigung der Notare
 
-Die Sorgfaltspflicht verlangt vom Notar ein bestimmtes Mass an Aufmerksamkeit gegenüber den Urkundsparteien und exakte Ausführung, um jede
-Nachlässigkeit, jeden Fehler oder jede Unterlassung in der Ausübung seiner
-amtlichen Tätigkeit und unter Einhaltung der Rechtsordnung zu verhindern.
-1
+###### Art. 46 Entschädigungsarten
 
-Vorbehalten bleiben die speziellen mit dem Beurkundungsverfahren verbundenen Pflichten.
-2
+<sup>1</sup> Der Notar hat Anspruch auf:
 
-Art. 33
+- a) eine verhältnismässige oder feste Grundgebühr;
+- b) eine Stundengebühr für Vorkehren, Handlungen und Formalitäten, welche ausnahmsweise für die Beurkundung einer komplexen Urkunde erforderlich sind;
+- c) die Rückerstattung seiner Auslagen;
+- d) die Leistung eines Kostenvorschusses für seine Entschädigung;
+- e) einen Auslagenvorschuss für die geschuldeten öffentlichen Abgaben.
 
-Die freie Notarswahl
+<sup>2</sup> Vorbehalten bleibt die Entschädigung der nicht amtlichen Tätigkeiten des Notars. \*
 
-Der Notar unterlässt jede Art von Kundenakquisition und öffentlicher Werbung. Ausgenommen sind:
-1
+<sup>3</sup> Der Staatsrat erlässt den Tarif der Gebühren und Auslagen im Rahmen des vorliegenden Gesetzes.
 
-a)
-b)
+###### Art. 47 Grundgebühr - Grundsätze
 
-die üblichen erlaubten Anzeigen, namentlich bei Kanzleieröffnung,
-Adressenwechsel oder Änderungen in der Bürogemeinschaft;
-die durch den Notarenverband im Interesse des Berufes organisierte
-gemeinsame Werbung.
+<sup>1</sup> Die im Staatsratstarif vorgesehene Grundgebühr enthält die Vorbereitungsarbeiten, die Redaktion der Urkunde, deren Beurkundung und Aufbewahrung sowie die Eintragungsbegehren und die Aushändigung der ersten Abschriften für die Parteien.
 
-Er enthält sich ebenfalls jeglicher Art von Abmachungen, welche Klienten
-an der freien Notarswahl hindern.
-2
+<sup>2</sup> Die verhältnismässige Gebühr beträgt mindestens 200 Franken.
 
-Art. 34
+<sup>3</sup> Die verhältnismässige Gebühr berechnet sich in Promillen von einem Referenzwert gemäss einer abnehmenden Skala von 5 bis 1 Promille. Der Staatsrat bestimmt die Referenzwerte der der öffentlichen Beurkundung unterliegenden Urkunden, sowie die Umstände, welche eine Reduktion der verhältnismässigen Gebühr erfordern.
 
-Urkundspflicht - Grundsatz
+<sup>4</sup> Die feste Gebühr darf 3'000 Franken nicht übersteigen.
 
-Der Notar ist verpflichtet seine Dienste anzubieten, wenn er darum ersucht
-wird und der Gegenstand in seine Zuständigkeit fällt.
-1
+###### Art. 48 Abweichungen vom Tarif
 
-Art. 35
-1
+<sup>1</sup> Es ist dem Notar untersagt, von den Tarifnormen abzuweichen.
 
-Urkundspflicht - Ausnahmen
+<sup>2</sup> Unter den im Reglement vorgesehenen Voraussetzungen kann das Departement mittels begründeten Entscheids, welcher dem Notarenverband zur Information mitgeteilt wird, die Gebühr erlassen.
 
-Der Notar muss seine Dienste verweigern:
+###### Art. 49 Stundengebühr
 
-a)
-b)
+<sup>1</sup> Der Notar kann im Rahmen von Artikel 46 Absatz 1 Buchstabe b eine übliche Stundengebühr verlangen.
 
-c)
+<sup>2</sup> Die Stundengebühr ist geschuldet, selbst wenn die entsprechende Urkunde nicht beurkundet wurde.
 
-wenn ihm das Gesetz diese verbietet;
-wenn der Urkundeninhalt rechtswidrig ist, gegen die öffentliche Ordnung oder die guten Sitten verstösst, wenn es sich um ein Scheingeschäft handelt oder die Urkunde Rechte Dritter verletzt;
-wenn eine zur Teilnahme an der Beurkundung verpflichtete Person offensichtlich urteilsunfähig ist.
+###### Art. 50 Maximalgebühr
 
-13
+<sup>1</sup> Die Maximalgebühr, welche gleichzeitig die Grundgebühr und die Stundengebühr beinhaltet, darf 100'000 Franken nicht überschreiten.
 
-178.1
-Der Notar kann seine Dienste verweigern, wenn ihn objektive und wichtige
-Gründe an der Beurkundung hindern. Es handelt sich namentlich um Verhinderungen im Zusammenhang mit der Erfüllung gesetzlicher Verpflichtungen,
-Krankheit oder begründeter Absenz.
-2
+###### Art. 51 Vertragliche Gebühr
 
-Art. 36
-1
+<sup>1</sup> Für Urkunden, die der Form der öffentlichen Beurkundung nicht bedürfen, denen aber die Parteien diese Form geben wollen, werden die Gebühren vor der Beurkundung vertraglich und gemäss den Schwierigkeiten des Rechtsgeschäftes festgelegt.
 
-Urkundspflicht - Prüfung der persönlichen Zuständigkeit
+###### Art. 52 Anpassung der Gebühren
 
-Dem Notar ist es verboten eine Urkunde zu errichten:
+<sup>1</sup> Der Staatsrat kann auf dem Beschlussweg die Höhe der Gebühren dem Schweizerischen Landesindex der Konsumentenpreise anpassen.
 
-a)
+###### Art. 53 Auslagen
 
-b)
+<sup>1</sup> Der Notar hat Anspruch auf die Rückerstattung der tarifgemässen Auslagen.
 
-c)
+<sup>2</sup> Unter Auslagen des Notars werden seine eigenen Kosten verstanden, namentlich Kosten für Kopien, Porto und Reiseentschädigungen. Sie unterscheiden sich von den durch eine Beurkundung verursachten öffentlichen Abgaben, insbesondere von den Handänderungs- und Stempelgebühren sowie den Gebühren für eingeholte Bewilligungen.
 
-d)
+###### Art. 54 Kostennote
 
-e)
+<sup>1</sup> Nach Abschluss der Tätigkeit übergibt der Notar dem Klienten seine Abrechnung über die Gebühren, die Stundengebühren sowie die Auslagen. Allfällige an eine Behörde geleistete Kostenvorschüsse werden in der Kostennote berücksichtigt.
 
-bei der er selbst Beteiligter, Vertreter oder Vollmachtgeber ist, als Bevollmächtigter diese Vollmacht an Dritte substituiert, oder wenn die Urkunde eine Bestimmung zu seinen Gunsten enthält. Vorbehalten bleibt
-der Auftrag zur Vornahme der mit der Beurkundung zusammenhängenden Folgehandlungen oder seine Bezeichnung als Testamentsvollstrecker;
-in welcher Verwandte oder Verschwägerte des Notars in gerader Linie
-in allen Graden und in der Seitenlinie bis zum dritten Grad einschliesslich beteiligt sind. Der Vormund, Beirat und Bevollmächtigte gilt nicht
-als beteiligte Person;
-betreffend eine Kollektiv- oder Kommanditgesellschaft, der er als Gesellschafter angehört oder wenn einer der Gesellschafter ein Verwandter oder Verschwägerter bis zum dritten Grad einschliesslich ist;
-betreffend eine juristische Person, deren Verwaltung oder Vertretung
-nach aussen ihm allein oder zusammen mit anderen Personen zukommt;
-wenn ihn die Urkunde als Exekutivorgan eines öffentlichen Gemeinwesens betrifft.
+<sup>2</sup> Die Rechnung präzisiert:
 
-Der Notar kann keine Gesellschaftsbeschlüsse beurkunden, wenn er selber abstimmen will oder wenn er für Dritte als gesetzlicher Vertreter oder gestützt auf eine Vollmacht handelt; im Übrigen bleibt der Ausstandsgrund von
-Absatz 1 Buchstabe d vorbehalten.
-2
+- a) die Bezeichnung der Urkunde, die entscheidenden Vertragswerte und die angewendete Grundgebühr;
+- b) die Stundengebühr nach Zeitaufwand;
+- c) die Auslagen.
 
-Bei öffentlichen Versteigerungen gelten die Ausstandsgründe nur in Bezug
-auf den Verkäufer. Ein Notar kann im Übrigen in einer öffentlichen Versteigerung, die er beurkundet, nicht selber Ersteigerer oder dessen Vertreter
-sein.
-3
+###### Art. 54a \* Abtretung des Anspruchs auf Gebühren und Auslagen
 
-Die Bestimmungen über den Ausstand sind auf die Unterschriftsbeglaubigung nicht anwendbar; er kann jedoch seine eigene Unterschrift nicht beglaubigen.
-4
+<sup>1</sup> Der Notar kann seinen Anspruch auf Gebühren und Auslagen wie folgt abtreten:
 
-Bei gesetzlich vorgesehenem Ausstand ist die Teilung der Gebühren zulässig.
-5
+- a) an einen anderen Notar der gleichen Kanzlei, deren Angestellter er ist;
+- b) an die Kapitalgesellschaft, bei der er angestellt ist.
 
-14
+###### Art. 55 Zahlung der Gebühren, Stundengebühren und Auslagen
 
-178.1
-Art. 37
+<sup>1</sup> Die Parteien haften dem Notar solidarisch für die Bezahlung der Gebühren, Stundengebühren und Auslagen.
 
-Wahrheitspflicht
+###### Art. 56 Streitigkeiten - Grundsätze
 
-Der Notar kann nur Willenserklärungen und Tatsachen beurkunden, die er
-selbst gemäss den gesetzlichen Bestimmungen wahrgenommen hat.
-1
+<sup>1</sup> Der Zivilrichter beurteilt die Klage des Notars betreffend Gebühren, Auslagen oder Rückerstattung von Kostenvorschüssen. \*
 
-2
+<sup>2</sup> Die Schweizerische Zivilprozessordnung ist anwendbar. \*
 
-Er muss insbesondere unter Verwendung der geeigneten Mittel:
+<sup>3</sup> … \*
 
-a)
-b)
-c)
-d)
-3
+<sup>4</sup> … \*
 
-die Identität der Parteien und deren Handlungsfähigkeit prüfen;
-die Identität, die Fähigkeit und die Vollmachten der Vertreter oder
-eventuell Beteiligter prüfen;
-den wirklichen Parteiwillen abklären und diesen genau abfassen;
-jede Feststellung unterlassen, von der er weiss, dass sie ungenau ist.
+###### Art. 57 \* …
 
-Die Urkunde ist wahrheitsgetreu und klar abzufassen.
+###### Art. 58 \* …
 
-Art. 38
+## 1.5 Verwaltungsaufsicht
 
-Informations- und Beratungspflicht
+###### Art. 59 Geltungsbereich
 
-Der Notar informiert die Parteien über die Form, die Natur, die Bedeutung,
-den Inhalt und die rechtliche Wirkung der Urkunde; er macht sie auf die
-Steueraspekte sowie die Notariatsgebühren und die Kosten der Einregistrierung der von den Parteien unterzeichneten Urkunde aufmerksam. Bei Beurkundung eines Eigentumsübergangs klärt er die Parteien über den Inhalt
-und die Folgen der nicht eingetragenen gesetzlichen Grundpfandrechte
-betreffend den verurkundeten Akt auf.
-1
+<sup>1</sup> Der Verwaltungsaufsicht unterliegen:
 
-Er macht sie auf seine Verpflichtung aufmerksam, der Walliser Testamentenzentrale und dem Zentralen Testamentenregister alle von ihm verurkundeten oder erhaltenen Testamente oder errichteten Erbverträge anzumelden.
-2
+- a) die Zulassungsbedingungen zum Beruf;
+- b) die Führung der Verzeichnisse, die Aushändigung von Abschriften und die Aufbewahrung der Urschriften, handschriftlichen Testamente oder die anderen anvertrauten Akten, die Kopien der im Original ausgehändigten Urkunden sowie die in diesen Urkunden erwähnten Belege;
+- c) die Kontrolle der Urkunden, deren Eintragung nicht verlangt wurde;
+- d) \* die Kontrolle der Buchführung und der Aufbewahrung der im Rahmen der amtlichen Tätigkeit anvertrauten Wertsachen;
+- e) \* die Kontrolle der gemäss Artikel 23a vorgesehenen Bedingungen, falls der Notar seine Tätigkeit in einer Kapitalgesellschaft ausübt.
 
-Er macht sie auf die straf- und steuerrechtlichen Folgen der Erschleichung
-einer falschen Beurkundung aufmerksam.
-3
+<sup>2</sup> Vorbehalten bleiben:
 
-4
+- a) die disziplinarische Aufsicht;
+- b) die Standesaufsicht;
+- c) die Kontrolle des Grundbuchverwalters über die Gültigkeit des Titels (Art. 965 Abs. 3 ZGB).
 
-Der Notar hat gegenüber den Parteien eine Beratungspflicht.
+###### Art. 60 Ausübung der Aufsicht
 
-Art. 39
+<sup>1</sup> Das Departement übt die Verwaltungsaufsicht aus:
 
-Pflicht zur Unparteilichkeit
+- a) wenn es eine entsprechende Information erhält;
+- b) auf Klage hin;
+- c) nach Erhalt des Berichts des Inspektors.
 
-Der Notar muss die Interessen der Parteien gleichmässig und unparteiisch
-wahren.
-1
+<sup>2</sup> Die Dienststelle für Grundbuchämter nimmt die Inspektionen vor; sie verfügt hierzu über Inspektoren mit Notariatsdiplom. Die Anzahl hängt von den Aufgaben ab, welche das Gesetz diesen überträgt.
 
-Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die Ausstandspflicht.
-2
+<sup>3</sup> Sie erstattet dem Departement Bericht.
 
-15
+###### Art. 61 Gegenstand der Inspektion
 
-178.1
-Art. 40
+<sup>1</sup> Die Inspektion dient der Überprüfung, ob:
 
-Berufsgeheimnis
+- a) der Notar die Bedingungen für die Berufsausübung erfüllt;
+- b) die Organisation der Kanzlei, die Geheimhaltung und eine würdige Ausübung der amtlichen Tätigkeit gewährleistet sind;
+- c) die Urkunden aufbewahrt und die Verzeichnisse in der vorgeschriebenen Form geführt werden;
+- d) \* für die nicht eingetragenen Urkunden sachliche Gründe vorliegen;
+- e) \* der Notar stets über eine genügende Haftpflichtversicherung verfügt.
 
-Der Notar hat über Tatsachen und Erklärungen, die ihm von den Parteien
-anvertraut wurden oder von denen er im Rahmen der Beurkundung für diese
-erfahren hat, Stillschweigen zu bewahren. Er darf unbefugten Dritten keine
-Einsicht in Schriftstücke gewähren, welche solche Tatsachen oder Erklärungen enthalten.
-1
+<sup>2</sup> Im Übrigen prüft der Inspektor stichprobenweise ob der Notar:
 
-Die Mitarbeiter des Notars, die Sachverständigen, die Dolmetscher und die
-Übersetzer sind dem Berufsgeheimnis ebenfalls unterstellt. Der Notar überwacht dies.
-2
+- a) die Abschriften gemäss der ihm obliegenden Pflicht raschmöglichst zustellt;
+- b) die Gebühren tarifkonform berechnet;
+- c) die Bestimmungen des vorliegenden Gesetzes betreffend die Führung der Buchhaltung und die Aufbewahrung der ihm im Rahmen seiner amtlichen Tätigkeit anvertrauten Wertgegenstände einhält.
 
-3
+###### Art. 62 Inspektionsmodalitäten
 
-Das Berufsgeheimnis entfällt:
+<sup>1</sup> Die Inspektion findet jedes Jahr für das vergangene Jahr statt; sie muss 30 Tage im Voraus angekündigt werden. Sie findet in der Kanzlei des Notars statt.
 
-a)
-wenn sämtliche Beteiligten den Notar davon entbinden;
-b) * wenn der Notar auf sein Gesuch hin vom Departement vom Berufsgeheimnis entbunden wurde. Diese Bewilligung wird nur erteilt, wenn die
-Entbindung zum Schutze eines überwiegenden öffentlichen oder privaten Interesses zwingend erforderlich ist;
-c)
-wenn die richtige Erfüllung seiner beruflichen Verpflichtungen die Bekanntgabe an Dritte erfordert.
-Art. 41
+<sup>2</sup> Der Notar muss bei der Inspektion persönlich anwesend sein und alle verlangten Auskünfte erteilen und Unterlagen aushändigen.
 
-Anträge
+<sup>3</sup> Er muss seine Verzeichnisse, Urschriften, handschriftlichen Testamente oder anderen anvertrauten Akten, Kopien der im Original ausgehändigten Urkunden sowie alle in diesen Urkunden erwähnten Belege vorlegen, sowie jede Kontrolle, die Feststellungen betreffend die Kanzleiführung ermöglicht, zulassen. Bei dieser Gelegenheit übergibt er dem Inspektor ein unterzeichnetes Doppel seiner Verzeichnisse.
 
-Der Notar hat von Amtes wegen für die Vornahme der Handlungen, Eintragungen, Genehmigungen und Zustimmungen zu sorgen, welche die von ihm
-beurkundeten Verträge mit sich bringen oder notwendig machen, um volle
-Rechtswirkung zu erlangen.
-1
+<sup>4</sup> Das Reglement des Staatsrates legt die anderen Modalitäten der Inspektion fest.
 
-Die Dauer der gesetzlichen Vertretung für die Anmeldung beträgt drei Jahre (Art. 963 Abs. 3 ZGB). Nach Ablauf dieser Frist müssen die Urkundsparteien die Anmeldungen bestätigen.
-2
+###### Art. 63 Inspektionsbericht
 
-Nachdem die Beurkundung vollständig ist, haben die Anmeldungen innert
-einer Frist von höchstens 30 Tagen zu erfolgen.
-3
+<sup>1</sup> Der Inspektor stellt dem Departement und dem betroffenen Notar spätestens 30 Tage nach erfolgter Kontrolle den ordentlichen Inspektionsbericht zu.
 
-Art. 42
+<sup>2</sup> Auf Gesuch des Departements oder von Amtes wegen erstellt er einen Zusatzbericht oder einen Spezialbericht.
 
-Buchführungspflicht
+<sup>3</sup> Der Bericht informiert über das Resultat der Inspektion und erwähnt eingehend jede Nichtbeachtung des Gesetzes oder seines Ausführungsreglementes.
 
-Der Notar führt Buchhaltung über seine amtliche und berufliche Tätigkeit,
-wie auch über jeglichen Zahlungsverkehr für einen Dritten; er führt getrennte
-Konti über die Gebühren, die Auslagen, die Kostenvorschüsse, die Auslagenvorschüsse und die Beträge, die er aufgrund seiner mit der amtlichen
-Tätigkeit zusammenhängenden beruflichen Tätigkeit einkassiert.
-1
+<sup>4</sup> Nach Prüfung des Berichts klassiert das Departement diesen oder eröffnet:
 
-Die dem Notar ohne Bezug zu seiner amtlichen Tätigkeit anvertrauten Mittel dürfen nicht in der Buchhaltung der Kanzlei enthalten sein.
-2
+- a) ein administratives Verfahren zur Einhaltung des Gesetzes (Art. 65);
+- b) ein Disziplinarverfahren (Art. 67 ff.).
 
-16
+###### Art. 64 Spezielle Prüfung der Zahlungsfähigkeit und der Ehrenhaftigkeit
 
-178.1
-Der Notar achtet darauf, dass zu Gunsten des Kanzleikontos eine Verrechnungsausschlussklausel seitens der Bank besteht.
-3
+<sup>1</sup> Der Vorsteher des Schuldbetreibungs- und Konkursamtes, bzw. der Richter, teilt dem Departement unverzüglich jeden provisorischen oder definitiven Verlustschein, jedes Konkursurteil und jedes Gesuch um Bewilligung eines Nachlassvertrages betreffend einen Notar mit.
 
-Die Buchhaltungsbelege sind während zehn Jahren aufzubewahren. Der
-Staatsrat kann spezielle Vorschriften über die Buchführung und die dem Notar in Ausübung seiner amtlichen Tätigkeit zur Aufbewahrung anvertrauten
-Werte erlassen.
-4
+<sup>2</sup> Die mit dem Strafvollzug betraute Dienststelle unterrichtet das Departement unverzüglich über jede Verurteilung eines Notars wegen Handlungen, die mit der Berufsausübung nicht vereinbar sind.
 
-Art. 43
+<sup>3</sup> Zu diesem Zweck überweist das Departement regelmässig der übergeordneten Instanz die Liste der zur Berufsausübung berechtigten Notare.
 
-Depot
+###### Art. 65 Aufsichtsmassnahmen
 
-Der Gegenwert der dem Notar aus irgendeinem Grund anvertrauten Gelder
-muss jederzeit in liquider Form verfügbar sein (Kasse, Kontokorrentkonto
-oder Postscheckkonto). Er kann auf einem speziellen Konto deponiert werden, welches vom Notarenverband eröffnet wurde.
-1
+<sup>1</sup> Um die Einhaltung des Gesetzes zu garantieren, kann das Departement die eine oder andere der folgenden Massnahmen anordnen:
 
-Bank- oder Postscheckkonti des Notars, auf die Klientengelder einbezahlt
-werden, dürfen nicht der Verrechnung unterliegen und müssen ausdrücklich
-als ''Klientengelder-Konto'' bezeichnet werden.
-2
+- a) die Verwarnung;
+- b) die Aufforderung zu einer Handlung oder Unterlassung;
+- c) die Aufforderung zu einer Handlung oder Unterlassung, verbunden mit einer strafrechtlichen Sanktion im Falle der Nichtbeachtung im Sinne von Artikel 292 des Schweizerischen Strafgesetzbuches;
+- d) den Entzug der Berufausübungsbewilligung;
+- e) die zwangsweise Vornahme im Sinne der Artikel 37 und folgende des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
-Ohne anders lautende präzise Instruktionen des Klienten hat die Rückerstattung der Gelder nach Erledigung des Geschäfts von Amtes wegen zu erfolgen.
-3
+###### Art. 66 Vorsorgliche Massnahme
 
-Art. 44
+<sup>1</sup> Das Departement kann ausnahmsweise vorsorglich die Berufsausübungsbewilligung entziehen, wenn sich der Notar offensichtlich in einer Situation befindet, die mit der Ausübung der ihm anvertrauten amtlichen Tätigkeit nicht mehr vereinbar ist, namentlich aufgrund:
 
-Notar - Hilfsperson der Gerichtsbarkeit
+- a) eines Entmündigungsverfahrens;
+- b) einer Strafverfolgung wegen gravierenden Handlungen (Art. 17 Bst. b) , auf Vorschlag des Staatsanwaltes;
+- c) eines Gesuchs um Nachlassstundung, bis zum Entscheid darüber.
 
-Der Notar handelt als Hilfsperson der Gerichtsbarkeit, wenn er auf Gesuch
-des Richters oder der Vormundschaftsbehörde diese im Verfahren unterstützt.
-1
+## 1.6 Disziplinarische Aufsicht
 
-Für die Verantwortlichkeit des Notars als Hilfsperson der Gerichtsbarkeit
-gelten die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger.
-2
+###### Art. 67 Disziplinarische Verantwortlichkeit
 
-Art. 45
+<sup>1</sup> Der Notar, der vorsätzlich oder fahrlässig gegen die Bestimmungen des vorliegenden Gesetzes oder der Ausführungsgesetzgebung verstösst, kann unabhängig von den Folgen seiner zivil- oder strafrechtlichen Verantwortlichkeit disziplinarisch bestraft werden.
 
-Information der Öffentlichkeit
+<sup>2</sup> Vorbehalten bleibt die Standeskontrolle durch die Aufsichtskammer der Notare.
 
-Der Notarenverband oder das Departement informieren die Öffentlichkeit
-periodisch über die allgemeinen Pflichten des Notars.
-1
+<sup>3</sup> Der Verzicht auf die Ausübung des Notariats beendet die disziplinarische Verantwortlichkeit nicht.
 
-17
+###### Art. 68 Disziplinarsanktionen
 
-178.1
-1.4 Entschädigung der Notare
-Art. 46
-1
+<sup>1</sup> Die Disziplinarbehörde kann folgende Sanktionen aussprechen:
 
-Entschädigungsarten
+- a) einen Verweis;
+- b) eine Busse bis 10'000 Franken;
+- c) eine Geldstrafe bis zum fünffachen des zu viel erhobenen oder nicht erhobenen Betrages im Falle des unlauteren Wettbewerbs bei der Anwendung des Gebührentarifs;
+- d) die Einstellung der Berufstätigkeit von sechs Monaten bis zu zwei Jahren;
+- e) die endgültige Amtsenthebung.
 
-Der Notar hat Anspruch auf:
+<sup>2</sup> Die disziplinarische Sanktion wird aufgrund der Schwere des Verschuldens des Notars, seines Vorlebens und der gefährdeten oder verletzten Interessen festgesetzt.
 
-a)
-b)
+<sup>3</sup> Mehrere Sanktionen können miteinander verbunden werden.
 
-c)
-d)
-e)
+<sup>4</sup> In der Regel kann die Amtsenthebung nur für schwere Verfehlungen des Notars und im Wiederholungsfall ausgesprochen werden.
 
-eine verhältnismässige oder feste Grundgebühr;
-eine Stundengebühr für Vorkehren, Handlungen und Formalitäten,
-welche ausnahmsweise für die Beurkundung einer komplexen Urkunde erforderlich sind;
-die Rückerstattung seiner Auslagen;
-die Leistung eines Kostenvorschusses für seine Entschädigung;
-einen Auslagenvorschuss für die geschuldeten öffentlichen Abgaben.
+<sup>5</sup> In einem leichten Fall kann auf jegliche disziplinarische Sanktion verzichtet werden, wenn vermutlich ein einfacher Hinweis zur Ordnung genügt, um die künftig einwandfreie Amtsausübung durch den Notar zu gewährleisten.
 
-Vorbehalten bleiben die gestützt auf einen Auftrag geschuldeten Honorare
-für nicht amtliche Tätigkeiten. Diese müssen Gegenstand einer eigenen Abrechnung sein.
-2
+###### Art. 69 Verfahren
 
-Der Staatsrat erlässt den Tarif der Gebühren und Auslagen im Rahmen
-des vorliegenden Gesetzes.
-3
+<sup>1</sup> Das Departement ist die erstinstanzliche Disziplinarbehörde.
 
-Art. 47
+<sup>2</sup> Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege ist auf das Disziplinarverfahren anwendbar.
 
-Grundgebühr - Grundsätze
+<sup>3</sup> Der Richter und die Verwaltungsbehörde zeigen dem Departement jeden Notar an, der gegen das vorliegende Gesetz oder die Ausführungsgesetzgebung verstossen hat.
 
-Die im Staatsratstarif vorgesehene Grundgebühr enthält die Vorbereitungsarbeiten, die Redaktion der Urkunde, deren Beurkundung und Aufbewahrung sowie die Eintragungsbegehren und die Aushändigung der ersten Abschriften für die Parteien.
-1
+<sup>4</sup> Ein Dritter kann das Departement auf das Verhalten eines Notars aufmerksam machen. Der Anzeiger ist im Verfahren nicht Partei und hat kein Beschwerderecht.
 
-2
+<sup>5</sup> Ist das öffentliche Interesse nicht tangiert oder beschreitet der Anzeiger den Rechtsweg zur Durchsetzung seiner Interessen, so kann das Disziplinarverfahren aufgeschoben werden.
 
-Die verhältnismässige Gebühr beträgt mindestens 200 Franken.
+###### Art. 70 Verjährung der Disziplinarverfolgung
 
-Die verhältnismässige Gebühr berechnet sich in Promillen von einem Referenzwert gemäss einer abnehmenden Skala von 5 bis 1 Promille. Der
-Staatsrat bestimmt die Referenzwerte der der öffentlichen Beurkundung unterliegenden Urkunden, sowie die Umstände, welche eine Reduktion der
-verhältnismässigen Gebühr erfordern.
-3
+<sup>1</sup> Die Disziplinarverfolgung verjährt mit Ablauf eines Jahres seit Kenntnis des Verstosses und spätestens nach Ablauf von fünf Jahren seit der Tat.
 
-4
+<sup>2</sup> Die Verjährung wird durch jede Untersuchungs- oder Verfahrenshandlung unterbrochen.
 
-Die feste Gebühr darf 3'000 Franken nicht übersteigen.
+<sup>3</sup> Wenn die der disziplinarischen Verfolgung zugrunde liegenden Tatsachen Gegenstand eines Zivil- oder Strafverfahrens bilden, kann eine disziplinarische Sanktion auch noch nach Ablauf der in Absatz 1 vorgesehenen Fristen, innert zwei Jahren seit Beendigung des Gerichtsverfahrens, ausgesprochen werden.
 
-Art. 48
-1
+###### Art. 71 Standesaufsicht
 
-Abweichungen vom Tarif
+<sup>1</sup> Die Aufsichtskammer über die Notare ergreift, auf eine Beschwerde hin oder von Amtes wegen, alle Massnahmen, die ihr zur Verhinderung oder Ahndung von Verletzungen der Berufswürde geeignet erscheinen. Zu diesem Zweck kann sie bei schuldhaftem Verhalten folgende Sanktionen vorsehen:
 
-Es ist dem Notar untersagt, von den Tarifnormen abzuweichen.
+- a) einen Verweis;
+- b) eine Busse bis zu 10'000 Franken, welche auf das Konto des Kantons zu überweisen ist;
+- c) die Einstellung der Berufsausübung von sechs Monaten bis zu zwei Jahren;
+- d) den Ausschluss aus dem Notarenverband.
 
-Unter den im Reglement vorgesehenen Voraussetzungen kann das Departement mittels begründeten Entscheids, welcher dem Notarenverband zur
-Information mitgeteilt wird, die Gebühr erlassen.
-2
+<sup>2</sup> Die Bestimmungen des vorliegenden Gesetzes über das Disziplinarverfahren und seine Verwirkung sind analog anwendbar.
 
-18
+<sup>3</sup> Der Notar, der mit derselben Handlung sowohl gegen das Gesetz als auch das Ansehen des Notariatsstandes verstösst, bildet Gegenstand eines einzigen vom Departement geführten Disziplinarverfahrens. Das Departement hört die Aufsichtskammer an.
 
-178.1
-Art. 49
+# 2 Das Beurkundungsverfahren
 
-Stundengebühr
+## 2.1 Die öffentliche Urkunde
 
-Der Notar kann im Rahmen von Artikel 46 Absatz 1 Buchstabe b eine übliche Stundengebühr verlangen.
-1
+###### Art. 72 Definition
 
-Die Stundengebühr ist geschuldet, selbst wenn die entsprechende Urkunde nicht beurkundet wurde.
-2
+<sup>1</sup> Jede vom Notar erstellte Urkunde ist eine öffentliche Urkunde, einschliesslich die Urkunde über die Feststellung einer Tatsache.
 
-Art. 50
+###### Art. 73 Beurkundungsverfahren
 
-Maximalgebühr
+<sup>1</sup> Unter Vorbehalt anderer bundes- und kantonsrechtlicher Bestimmungen muss die öffentliche Urkunde gemäss den in diesem Gesetz vorgesehenen Verfahren errichtet werden.
 
-Die Maximalgebühr, welche gleichzeitig die Grundgebühr und die Stundengebühr beinhaltet, darf 100'000 Franken nicht überschreiten.
-1
+###### Art. 74 Urschrift
 
-Art. 51
+<sup>1</sup> Unter Urschrift versteht man die öffentliche Urkunde, deren Original samt den dazugehörenden Belegen beim Notar verwahrt wird.
 
-Vertragliche Gebühr
+###### Art. 75 Im Original ausgelieferte Urkunde
 
-Für Urkunden, die der Form der öffentlichen Beurkundung nicht bedürfen,
-denen aber die Parteien diese Form geben wollen, werden die Gebühren vor
-der Beurkundung vertraglich und gemäss den Schwierigkeiten des Rechtsgeschäftes festgelegt.
-1
+<sup>1</sup> Unter einer im Original ausgelieferten Urkunde versteht man jene öffentliche Urkunde, deren Original den Berechtigten ausgehändigt wird.
 
-Art. 52
+<sup>2</sup> Nur folgende Urkunden dürfen im Original ausgeliefert werden:
 
-Anpassung der Gebühren
+- a) die Wechselproteste;
+- b) die Streichungen;
+- c) die Quittungen;
+- d) die Hinterlegungsurkunden;
+- e) die Unterschriftenbeglaubigungen;
+- f) die beglaubigten Kopien;
+- g) die Vollmachten;
+- h) die Feststellungen;
+- i) die Offenkundigkeitsurkunden;
+- j) die eidesstattlichen Erklärungen.
 
-Der Staatsrat kann auf dem Beschlussweg die Höhe der Gebühren dem
-Schweizerischen Landesindex der Konsumentenpreise anpassen.
-1
+###### Art. 76 Ort der Beurkundung
 
-Art. 53
+<sup>1</sup> In der Regel findet die öffentliche Beurkundung in der Kanzlei des Notars statt.
 
-Auslagen
+<sup>2</sup> In jedem Fall muss der Beurkundungsort für die Ausübung des Notariats geeignet sein und eine ausgewogene Interessenwahrung der Parteien gewährleisten.
 
-Der Notar hat Anspruch auf die Rückerstattung der tarifgemässen Auslagen.
-1
+###### Art. 77 Zeitliche Einschränkung der Beurkundung
 
-Unter Auslagen des Notars werden seine eigenen Kosten verstanden, namentlich Kosten für Kopien, Porto und Reiseentschädigungen. Sie unterscheiden sich von den durch eine Beurkundung verursachten öffentlichen
-Abgaben, insbesondere von den Handänderungs- und Stempelgebühren sowie den Gebühren für eingeholte Bewilligungen.
-2
+<sup>1</sup> Der Notar darf am Sonntag und an anderen, im kantonalen Arbeitsgesetz vorgesehenen Feiertagen keine öffentliche Urkunde errichten.
 
-Art. 54
+<sup>2</sup> Ausnahmen gelten für:
 
-Kostennote
+- a) Urkunden, welche letztwillige Verfügungen enthalten;
+- b) Urkunden, die krankheitshalber dringlich sind. In diesem Fall muss ein der Urkunde beigelegtes Arztzeugnis die Dringlichkeit bescheinigen.
 
-Nach Abschluss der Tätigkeit übergibt der Notar dem Klienten seine Abrechnung über die Gebühren, die Stundengebühren sowie die Auslagen. Allfällige an eine Behörde geleistete Kostenvorschüsse werden in der Kostennote berücksichtigt.
-1
+###### Art. 78 Sprache - Grundsatz
 
-19
+<sup>1</sup> Die Urschrift muss in Deutsch oder Französisch (Amtssprachen) abgefasst sein.
 
-178.1
-2
+<sup>2</sup> Im Original auslieferte Urkunden können in einer anderen, vom Notar und der ihn beiziehenden Partei beherrschten Sprache abgefasst sein.
 
-Die Rechnung präzisiert:
+###### Art. 79 Errichtung von öffentlichen Urkunden in fremder Sprache
 
-a)
-b)
-c)
+<sup>1</sup> Eine Partei kann die Errichtung einer öffentlichen Urkunde in einer fremden Sprache verlangen (Art. 55 Abs. 2 Schlusstitel ZGB). In diesem Fall hat die Beurkundung ebenfalls in einer Amtssprache zu erfolgen.
 
-die Bezeichnung der Urkunde, die entscheidenden Vertragswerte und
-die angewendete Grundgebühr;
-die Stundengebühr nach Zeitaufwand;
-die Auslagen.
+Die in einer fremden Sprache verfasste Urkunde ist vom Dolmetscher zu unterzeichnen, der damit deren Übereinstimmung mit einer Amtssprache bestätigt. Dieser Vorgang sowie das ihm voraus gehende zweimalige Verlesen der Urkunde ist vom Notar zu beurkunden. Wird die Übersetzung vom Notar oder einem Zeugen vorgenommen, so ist dieser Umstand ebenfalls zu beurkunden.
 
-Art. 55
+<sup>2</sup> Wenn eine Partei es verlangt oder wenn sie keiner der Amtssprachen kundig ist, hat die Beurkundung ebenfalls in einer für die Partei verständlichen Sprache zu erfolgen.
 
-Zahlung der Gebühren, Stundengebühren und Auslagen
+Der Beizug eines Dolmetschers ist erforderlich, wenn der Notar oder ein diese Sprache beherrschender Zeuge nicht die exakte Übersetzung der Urkunde zusichern können. Das Verlesen der Urkunde in einer Amtssprache geht der Übersetzung der Urkunde in die andere Sprache voraus. Dieser Umstand sowie der Beizug des Dolmetschers sind zu beurkunden.
 
-Die Parteien haften dem Notar solidarisch für die Bezahlung der Gebühren,
-Stundengebühren und Auslagen.
-1
+<sup>3</sup> Urkunden in einer Amtssprache und die in einer anderen Sprache verfassten Urkunden haben die gleiche Beweiskraft.
 
-Art. 56
+###### Art. 80 Inhalt
 
-Streitigkeiten - Grundsätze
+<sup>1</sup> Die öffentliche Urkunde muss nebst dem öffentlich zu beurkundenden Gegenstand enthalten:
 
-Der Zivilrichter beurteilt die Klage des Notars betreffend Gebühren, Auslagen oder Rückerstattung von Kostenvorschüssen. *
-1
+- a) den Vornamen und Namen des Notars sowie den Sitz seiner Kanzlei;
+- b) den Ort und das Datum (Tag, Monat, Jahr) der Beurkundung;
+- c) den Vornamen, den Namen, das Geburtsdatum, den Namen des Vaters, den Zivilstand, den Burgerort oder die Nationalität, den Wohnsitz und die Adresse der Parteien;
+- d) die Gesellschaftsform, den Sitz und die Rechtsform der juristischen Personen gemäss beigelegtem Auszug des Handelsregisters oder der Statuten;
+- e) den Vornamen, den Namen, das Geburtsdatum und den Wohnsitz der Vertreter mit Angabe des Vertretungsverhältnisses sowie den Vornamen, den Namen, das Geburtsdatum und den Wohnsitz der Zeugen und der Nebenpersonen des Notars;
+- f) die Erwähnung der Vollmachten sowie der Bewilligungen, Registerauszüge und anderen notwendigen Dokumente;
+- g) die Willenserklärungen der Parteien oder die festgestellten Tatsachen;
+- h) die Bestätigung der Erfüllung der für die Beurkundung von Willenserklärungen vorgesehenen Formalitäten;
+- i) die Unterschrift aller an der Beurkundung beteiligten Personen, ausser in den gesetzlich vorgesehenen Ausnahmen.
 
-2
+<sup>2</sup> Wenn die Urkunde ein Grundstück betrifft, muss diese im Akt genau bezeichnet werden.
 
-Die Schweizerische Zivilprozessordnung ist anwendbar. *
+###### Art. 81 Form
 
-3
+<sup>1</sup> Die öffentliche Urkunde wird vom Notar in unveränderbaren Schriftzeichen, von Hand oder auf jede andere Weise, auf Papier erstellt.
 
-…*
+<sup>2</sup> Die in der Urkunde erwähnten Belege werden dieser im Original oder in Kopie beigelegt.
 
-4
+<sup>3</sup> Die öffentliche Urkunde wird zusammenhängend in einem Mal errichtet.
 
-…*
+<sup>4</sup> Das Datum der Urkunde und die numerischen Angaben zur Umschreibung des Urkundsgegenstandes, die Verpflichtungen und Leistungen der Parteien müssen mindestens einmal in Buchstaben voll ausgeschrieben und zugleich in Ziffern erwähnt werden. Wenn die Urkunde rechnerische Vorgänge enthält, ist nur das Resultat in Buchstaben auszuschreiben.
 
-Art. 57 *
+<sup>5</sup> Die üblichen Abkürzungen sind erlaubt.
 
-…
+<sup>6</sup> Jede zur Unterschrift verpflichtete Partei paraphiert am Rande jeder Urkundenseite.
 
-Art. 58 *
+<sup>7</sup> Vorbehalten bleiben das Reglement des Staatsrates sowie die Weisungen des Departements, des Grundbuchamtes und des Handelsregisters betreffend die für die Errichtung der Urkunde erforderlichen Unterlagen.
 
-…
+###### Art. 82 Änderungen
 
-1.5 Verwaltungsaufsicht
-Art. 59
-1
+<sup>1</sup> Zu entfernende Worte sind zu streichen. Die gestrichenen Worte müssen lesbar bleiben.
 
-Der Verwaltungsaufsicht unterliegen:
+<sup>2</sup> Wörter werden durch Randbemerkungen oder Nachträge unmittelbar vor dem Schlussverbal hinzugefügt.
 
-a)
-b)
+<sup>3</sup> Die Beifügungen, die Streichungen, die Randbemerkungen und Nachträge, welche nicht der Form dieses Artikels entsprechen, werden als nicht zur öffentlichen Urkunde gehörend betrachtet.
 
-c)
-d)
+<sup>4</sup> Der Notar und die Parteien paraphieren jede vorgenommene Änderung.
 
-20
+###### Art. 83 Korrekturen
 
-Geltungsbereich
+<sup>1</sup> Der Notar kann jederzeit in eigener Verantwortung Ungenauigkeiten, die offensichtlich auf Unaufmerksamkeit beruhen, sowie Schreib- oder Rechnungsfehler korrigieren, sofern dadurch keine Änderung des Parteiwillens bewirkt wird.
 
-die Zulassungsbedingungen zum Beruf;
-die Führung der Verzeichnisse, die Aushändigung von Abschriften und
-die Aufbewahrung der Urschriften, handschriftlichen Testamente oder
-die anderen anvertrauten Akten, die Kopien der im Original ausgehändigten Urkunden sowie die in diesen Urkunden erwähnten Belege;
-die Kontrolle der Urkunden, deren Eintragung nicht verlangt wurde;
-die Kontrolle der Buchführung und der Aufbewahrung der im Rahmen
-der amtlichen Tätigkeit anvertrauten Wertsachen.
+<sup>2</sup> Diese Korrekturen werden, allenfalls mit Angabe der Rechtfertigung, nach dem Schlussverbal und den Unterschriften erwähnt. Sie werden nie in den Text der Urkunde eingeführt.
 
-178.1
-2
+<sup>3</sup> Der Notar bestätigt deren Rechtsgültigkeit mit seinem Siegel und seiner Unterschrift.
 
-Vorbehalten bleiben:
+<sup>4</sup> Bei Nichtbeachtung der Absätze 2 und 3 gelten die Korrekturen als nicht geschrieben.
 
-a)
-b)
-c)
+###### Art. 84 Erstellung der Urkunde
 
-die disziplinarische Aufsicht;
-die Standesaufsicht;
-die Kontrolle des Grundbuchverwalters über die Gültigkeit des Titels
-(Art. 965 Abs. 3 ZGB).
+<sup>1</sup> Die verschiedenen Blätter einer Urkunde sowie die in der Urkunde erwähnten Belege müssen in einem Dokument vereinigt sein und ein Ganzes bilden.
 
-Art. 60
-1
+###### Art. 85 Nichtbeachtung der öffentlichen Beurkundungsform - im Allgemeinen
 
-Ausübung der Aufsicht
+<sup>1</sup> Die notarielle Urkunde wird nicht öffentlich:
 
-Das Departement übt die Verwaltungsaufsicht aus:
+- a) wenn sie von einem nicht zur Berufsausübung berechtigten oder suspendierten Notar beurkundet wird;
+- b) wenn sie von einem Notar errichtet wird, der nicht zuständig ist im Sinne von Artikel 4;
+- c) wenn die Bestimmungen der Artikel 78, 79 Absätze 1 und 2 zweiter Paragraph, 80, 81 Absatz 1, 87 Absatz 2, 90, 92, 93, 96 Absätze 1 und 2, 97 Absätze 1, 2 und 6 sowie Artikel 98 nicht beachtet wurden, oder wenn Artikel 195 Absatz 4 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch nicht beachtet wurde.
 
-a)
-b)
-c)
+<sup>2</sup> Die von einem im Sinne von Artikel 36 Absatz 1, 2 und 4 nicht ermächtigten Notar oder in Verletzung der Artikel 79 Absatz 2 erster Paragraph, 88 Absatz 2 und 89 Absatz 2 errichtete notarielle Urkunde kann gerichtlich, auf Gesuch einer Partei oder deren Rechtsnachfolger innert der Frist von zwei Jahren seit der Beurkundung, annulliert werden.
 
-wenn es eine entsprechende Information erhält;
-auf Klage hin;
-nach Erhalt des Berichts des Inspektors.
+<sup>3</sup> Die Verletzung einer Formvorschrift bewirkt die Verantwortlichkeit des Notars, unabhängig von der Gültigkeit der Urkunde.
 
-Die Dienststelle für Grundbuchämter nimmt die Inspektionen vor; sie verfügt hierzu über Inspektoren mit Notariatsdiplom. Die Anzahl hängt von den
-Aufgaben ab, welche das Gesetz diesen überträgt.
-2
+<sup>4</sup> … \*
 
-3
+###### Art. 86 Nichtbeachtung der öffentlichen Beurkundungsform - besondere Fälle
 
-Sie erstattet dem Departement Bericht.
+<sup>1</sup> Die öffentliche Beurkundungsform ist trotzdem eingehalten:
 
-Art. 61
-1
+- a) wenn der Beurkundungsort und das Beurkundungsdatum nicht gesetzeskonform bezeichnet werden, die Urkunde aber räumlich und zeitlich so bestimmt werden kann, dass jeder Zweifel ausgeschlossen ist;
+- b) wenn der Urkundsgegenstand oder die an der Beurkundung beteiligten Personen nicht gesetzeskonform, jedoch genügend genau bezeichnet sind, um jeden diesbezüglichen Zweifel auszuschliessen;
+- c) wenn die Vorschrift von Artikel 80 Absatz 1 Buchstabe f nicht eingehalten wurde.
 
-Die Inspektion dient der Überprüfung, ob:
+## 2.2 Die an der Urkunde beteiligten Personen
 
-a)
-b)
-c)
-d)
-2
+###### Art. 87 Parteien und Vertreter
 
-Gegenstand der Inspektion
+<sup>1</sup> Urkundspartei ist jene, welche sich durch ihre Erklärungen verpflichten oder Rechte erwerben möchte.
 
-der Notar die Bedingungen für die Berufsausübung erfüllt;
-die Organisation der Kanzlei, die Geheimhaltung und eine würdige
-Ausübung der amtlichen Tätigkeit gewährleistet sind;
-die Urkunden aufbewahrt und die Verzeichnisse in der vorgeschriebenen Form geführt werden;
-für die nicht eingetragenen Urkunden sachliche Gründe vorliegen.
+<sup>2</sup> Die Parteien müssen persönlich bei der Beurkundung anwesend sein oder sich dabei vertreten lassen.
 
-Im Übrigen prüft der Inspektor stichprobenweise ob der Notar:
+<sup>3</sup> Der Vertreter handelt aufgrund einer vorgelegten oder vorzulegenden Vollmacht. Diese untersteht den im Bundesrecht vorgesehenen Formvorschriften.
 
-a)
-b)
-c)
+<sup>4</sup> Handelt der Vertreter für eine Person, deren Handlungsfähigkeit im Sinne des Kindes- und Erwachsenenschutzrechts eingeschränkt ist, so legt er den ihn ernennenden Entscheid vor. \*
 
-die Abschriften gemäss der ihm obliegenden Pflicht raschmöglichst zustellt;
-die Gebühren tarifkonform berechnet;
-die Bestimmungen des vorliegenden Gesetzes betreffend die Führung
-der Buchhaltung und die Aufbewahrung der ihm im Rahmen seiner
-amtlichen Tätigkeit anvertrauten Wertgegenstände einhält.
+<sup>5</sup> Die Vollmacht wird der Urkunde im Original oder in beglaubigter Kopie beigelegt.
 
-21
+<sup>6</sup> Vorbehalten bleiben die Fälle gesetzlicher Vertretung.
 
-178.1
-Art. 62
+###### Art. 88 Zeugen
 
-Inspektionsmodalitäten
+<sup>1</sup> Der Beizug von Zeugen ist nur in den vom Gesetz vorgesehenen Fällen notwendig.
 
-Die Inspektion findet jedes Jahr für das vergangene Jahr statt; sie muss 30
-Tage im Voraus angekündigt werden. Sie findet in der Kanzlei des Notars
-statt.
-1
+<sup>2</sup> Als Zeugen können nicht auftreten:
 
-Der Notar muss bei der Inspektion persönlich anwesend sein und alle verlangten Auskünfte erteilen und Unterlagen aushändigen.
-2
+- a) Personen, die nicht handlungsfähig sind;
+- b) Personen, die weder lesen noch schreiben können;
+- c) die Nachkommen, Vorfahren, Brüder und Schwestern der Parteien, deren Ehegatten und die Ehegatten der Parteien oder Komparenten.
 
-Er muss seine Verzeichnisse, Urschriften, handschriftlichen Testamente
-oder anderen anvertrauten Akten, Kopien der im Original ausgehändigten
-Urkunden sowie alle in diesen Urkunden erwähnten Belege vorlegen, sowie
-jede Kontrolle, die Feststellungen betreffend die Kanzleiführung ermöglicht,
-zulassen. Bei dieser Gelegenheit übergibt er dem Inspektor ein unterzeichnetes Doppel seiner Verzeichnisse.
-3
+###### Art. 89 Nebenpersonen des Notars
 
-Das Reglement des Staatsrates legt die anderen Modalitäten der Inspektion fest.
-4
+<sup>1</sup> Der Übersetzer und der Dolmetscher können den Notar bei der Ausübung seines Amtes unterstützen.
 
-Art. 63
+<sup>2</sup> Sie müssen dieselben Fähigkeitsanforderungen wie die Zeugen erfüllen.
 
-Inspektionsbericht
+<sup>3</sup> Der Notar muss sich auf zweckmässige Weise über die Fähigkeiten dieser Nebenpersonen vergewissern und diese auf deren Pflichten aufmerksam machen.
 
-Der Inspektor stellt dem Departement und dem betroffenen Notar spätestens 30 Tage nach erfolgter Kontrolle den ordentlichen Inspektionsbericht
-zu.
-1
+## 2.3 Beurkundung von Willenserklärungen
 
-Auf Gesuch des Departements oder von Amtes wegen erstellt er einen Zusatzbericht oder einen Spezialbericht.
-2
+###### Art. 90 Lesung und Genehmigung der Urkunde
 
-Der Bericht informiert über das Resultat der Inspektion und erwähnt eingehend jede Nichtbeachtung des Gesetzes oder seines Ausführungsreglementes.
-3
+<sup>1</sup> Der Notar liest die Urkunde den Komparenten vor oder gibt sie diesen in seiner Gegenwart zum Lesen und vergewissert sich, dass sie gelesen wird.
 
-4
+<sup>2</sup> Nach erfolgter Lesung bestätigen die Komparenten, dass die Urkunde ihrem Willen entspreche und unterzeichnen diese mit dem Notar.
 
-Nach Prüfung des Berichts klassiert das Departement diesen oder eröffnet:
+<sup>3</sup> Wenn ein Komparent erklärt, nicht unterzeichnen zu können, so erwähnt dies der Notar in der Urkunde unter Angabe der Gründe. In diesem Fall stipuliert der Notar die Urkunde in Gegenwart von zwei Zeugen, welche mit den Komparenten und dem Notar unterzeichnen.
 
-a)
-b)
+<sup>4</sup> Wenn die wesentlichen Bestimmungen einer Urkunde von dieser formell getrennt in einem anderen Dokument enthalten sind, auf welches die Urkunde verweist, sind diese nur gültig beurkundet, sofern die Formalitäten gemäss den Absätzen 1 bis 3 in diesem Artikel eingehalten wurden. Der Notar muss dies in der Urkunde bestätigen.
 
-ein administratives Verfahren zur Einhaltung des Gesetzes (Art. 65);
-ein Disziplinarverfahren (Art. 67 ff.).
+###### Art. 91 Eidesstattliche Erklärung
 
-Art. 64
+<sup>1</sup> Der Verfasser einer schriftlichen Erklärung, der diese unter Eid bestätigen will, tut dies persönlich in Gegenwart des Notars und nach Unterzeichnung der Erklärung.
 
-Spezielle Prüfung der Zahlungsfähigkeit und der Ehrenhaftigkeit
+<sup>2</sup> Der Notar ergänzt die Erklärung des Komparenten mit einer Bestätigung, wonach dieser die Erklärung unterzeichnet und unter Eid als wahr bezeichnet hat.
 
-Der Vorsteher des Schuldbetreibungs- und Konkursamtes, bzw. der Richter, teilt dem Departement unverzüglich jeden provisorischen oder definitiven
-Verlustschein, jedes Konkursurteil und jedes Gesuch um Bewilligung eines
-Nachlassvertrages betreffend einen Notar mit.
-1
+<sup>3</sup> Die Form des Eides wird in einem Reglement des Staatsrates festgelegt.
 
-Die mit dem Strafvollzug betraute Dienststelle unterrichtet das Departement unverzüglich über jede Verurteilung eines Notars wegen Handlungen,
-die mit der Berufsausübung nicht vereinbar sind.
-2
+###### Art. 92 Behinderte Komparenten
 
-22
+<sup>1</sup> Wenn ein Komparent weder die Lesung der Urkunde hören noch diese selber vornehmen kann, so gibt ihm ein Übersetzer davon in Gegenwart des Notars Kenntnis.
 
-178.1
-Zu diesem Zweck überweist das Departement regelmässig der übergeordneten Instanz die Liste der zur Berufsausübung berechtigten Notare.
-3
+<sup>2</sup> Der Komparent erklärt anschliessend dem Notar, dass er von der Urkunde Kenntnis erhalten hat und diese ihrem Willen entspricht.
 
-Art. 65
+<sup>3</sup> Wenn ein Komparent nicht sprechen kann, bestätigt der Übersetzer mit seiner Unterschrift, dass der Komparent von der Urkunde Kenntnis erhalten hat und der Urkunde zustimmt.
 
-Aufsichtsmassnahmen
+<sup>4</sup> Im Übrigen wird gemäss Artikel 90 verfahren.
 
-Um die Einhaltung des Gesetzes zu garantieren, kann das Departement
-die eine oder andere der folgenden Massnahmen anordnen:
-1
+###### Art. 93 Einheit der Urkunde
 
-a)
-b)
-c)
+<sup>1</sup> Unter Vorbehalt gegenteiliger gesetzlicher Bestimmungen, insbesondere Artikel 501 und 502 des Schweizerischen Zivilgesetzbuches, müssen die an der Beurkundung beteiligten Personen während der ganzen Dauer der Beurkundung anwesend sein.
 
-d)
-e)
+<sup>2</sup> Die Lesung und die Unterzeichnung der Urkunde folgen sich ohne Unterbruch in Gegenwart aller Komparenten.
 
-die Verwarnung;
-die Aufforderung zu einer Handlung oder Unterlassung;
-die Aufforderung zu einer Handlung oder Unterlassung, verbunden mit
-einer strafrechtlichen Sanktion im Falle der Nichtbeachtung im Sinne
-von Artikel 292 des Schweizerischen Strafgesetzbuches;
-den Entzug der Berufausübungsbewilligung;
-die zwangsweise Vornahme im Sinne der Artikel 37 und folgende des
-Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
+## 2.4 Beurkundung von Feststellungen
 
-Art. 66
+###### Art. 94 Beglaubigung von Unterschriften
 
-Vorsorgliche Massnahme
+<sup>1</sup> Die Beglaubigung von Unterschriften wird im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch geregelt.
 
-Das Departement kann ausnahmsweise vorsorglich die Berufsausübungsbewilligung entziehen, wenn sich der Notar offensichtlich in einer Situation
-befindet, die mit der Ausübung der ihm anvertrauten amtlichen Tätigkeit
-nicht mehr vereinbar ist, namentlich aufgrund:
-1
+###### Art. 95 Beglaubigung von Kopien
 
-a)
-b)
-c)
+<sup>1</sup> Die Beglaubigung einer Kopie besteht in einer Bestätigung des Notars, dass sie ein ihm vorgewiesenes Dokument vollständig und richtig wiedergibt. Enthält die Kopie nur einen Auszug, so ist dieser Umstand zu vermerken.
 
-eines Entmündigungsverfahrens;
-einer Strafverfolgung wegen gravierenden Handlungen (Art. 17 Bst.
-b) , auf Vorschlag des Staatsanwaltes;
-eines Gesuchs um Nachlassstundung, bis zum Entscheid darüber.
+<sup>2</sup> Die Bestätigung vermerkt die Art des Dokumentes (Original, Abschrift, bereits beglaubigte Kopie oder nicht), sofern dies nicht bereits aus der Kopie hervorgeht.
 
-1.6 Disziplinarische Aufsicht
-Art. 67
+###### Art. 96 Feststellung eines Datums oder einer Tatsache
 
-Disziplinarische Verantwortlichkeit
+<sup>1</sup> Die Feststellung des Datums einer Privaturkunde wird auf dieser Urkunde angebracht und vermerkt den Ort und das Datum der Feststellung sowie den Namen der Auftrag gebenden Person.
 
-Der Notar, der vorsätzlich oder fahrlässig gegen die Bestimmungen des
-vorliegenden Gesetzes oder der Ausführungsgesetzgebung verstösst, kann
-unabhängig von den Folgen seiner zivil- oder strafrechtlichen Verantwortlichkeit disziplinarisch bestraft werden.
-1
+<sup>2</sup> Die Tatsachenfeststellung enthält eine genaue Beschreibung der Tatsache und gibt den Ort, das Datum und nötigenfalls die Stunde der Feststellung an. Im Weiteren gibt sie die Identität des Gesuchstellers an.
 
-Vorbehalten bleibt die Standeskontrolle durch die Aufsichtskammer der Notare.
-2
+<sup>3</sup> Betrifft die Feststellung ein Grundstück, so wird dieses genau bezeichnet.
 
-23
+###### Art. 97 Protokoll - ordentliche Beurkundung
 
-178.1
-Der Verzicht auf die Ausübung des Notariats beendet die disziplinarische
-Verantwortlichkeit nicht.
-3
+<sup>1</sup> Der mit der Bestätigung von Versammlungsbeschlüssen beauftragte Notar nimmt an der Versammlung persönlich teil.
 
-Art. 68
-1
+<sup>2</sup> Die Urkunde über eine Versammlung enthält:
 
-Disziplinarsanktionen
+- a) den Ort, das Datum und die Tageszeit, während welcher der Notar an der Versammlung teilgenommen hat;
+- b) die Feststellung des Vorsitzenden über die Einberufung, Konstituierung und Beschlussfähigkeit der Versammlung sowie die allfälligen Einwendungen gegen die Durchführung der Versammlung;
+- c) die Beschlüsse unter Angabe der Art des Abstimmungsverfahrens und der Abstimmungsresultate. Anträge und andere Erklärungen sind nur auf Verlangen des betreffenden Teilnehmers oder auf Beschluss der Versammlung in die Urkunde aufzunehmen.
 
-Die Disziplinarbehörde kann folgende Sanktionen aussprechen:
+<sup>3</sup> Das Protokoll wird vom Notar, dem Vorsitzenden und dem Sekretär der Versammlung unterzeichnet.
 
-a)
-b)
-c)
+<sup>4</sup> Die Urkunde über die Versammlung kann im Anschluss an diese errichtet werden; der Notar vermerkt diese Tatsache in der Urkunde.
 
-d)
-e)
+<sup>5</sup> Wenn neben dem öffentlich beurkundeten Protokoll der Versammlung noch ein weiteres errichtet wird, so vermerkt der Notar dies in der Urkunde.
 
-einen Verweis;
-eine Busse bis 10'000 Franken;
-eine Geldstrafe bis zum fünffachen des zu viel erhobenen oder nicht
-erhobenen Betrages im Falle des unlauteren Wettbewerbs bei der Anwendung des Gebührentarifs;
-die Einstellung der Berufstätigkeit von sechs Monaten bis zu zwei
-Jahren;
-die endgültige Amtsenthebung.
+<sup>6</sup> Die Bestimmungen dieses Artikels gelten analog für die Beurkundung von Entscheiden des Verwaltungsrates.
 
-Die disziplinarische Sanktion wird aufgrund der Schwere des Verschuldens
-des Notars, seines Vorlebens und der gefährdeten oder verletzten Interessen festgesetzt.
-2
+###### Art. 98 Protokoll - Fernbeurkundung
 
-3
+<sup>1</sup> Das Protokoll einer Generalversammlung oder einer Verwaltungsratssitzung kann gültig durch eine Fernbeurkundung öffentlich errichtet werden. Ein Reglement des Staatsrates regelt die Modalitäten der Fernbeurkundung.
 
-Mehrere Sanktionen können miteinander verbunden werden.
+## 2.5 Verzeichnisse, Aufbewahrung und Abschriften
 
-In der Regel kann die Amtsenthebung nur für schwere Verfehlungen des
-Notars und im Wiederholungsfall ausgesprochen werden.
-4
+###### Art. 99 Verzeichnisse - Rechtsnatur
 
-In einem leichten Fall kann auf jegliche disziplinarische Sanktion verzichtet
-werden, wenn vermutlich ein einfacher Hinweis zur Ordnung genügt, um die
-künftig einwandfreie Amtsausübung durch den Notar zu gewährleisten.
-5
+<sup>1</sup> Die Verzeichnisse, die der Notar über die von ihm errichteten öffentlichen Urkunden führen muss, stellen ihrerseits öffentliche Urkunden dar.
 
-Art. 69
-1
+###### Art. 100 Verzeichnisse - Arten
 
-Verfahren
+<sup>1</sup> Der Notar führt folgende Verzeichnisse:
 
-Das Departement ist die erstinstanzliche Disziplinarbehörde.
+- a) das Verzeichnis der Urschriften, in welchem alle Urkunden, deren Originale in seinem Besitz bleiben, eingetragen sind;
+- b) das Verzeichnis der im Original ausgehändigten Urkunden, in welchem er alle Urkunden, deren Originale an den Berechtigten übergeben wurden, eingetragen sind;
+- c) das Verzeichnis der letztwilligen Verfügungen, in welchem er alle öffentlichen Testamente, die Erbverträge und die ihm zur Aufbewahrung anvertrauten handschriftlichen Testamente einträgt.
 
-Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege ist auf das Disziplinarverfahren anwendbar.
-2
+<sup>2</sup> Die beglaubigte Kopie, welche der Verwaltung übergeben wurde, sowie diejenige, deren Original im Besitz des Notars bleibt, muss nicht ins Verzeichnis der im Original ausgehändigten Urkunden eingetragen werden.
 
-Der Richter und die Verwaltungsbehörde zeigen dem Departement jeden
-Notar an, der gegen das vorliegende Gesetz oder die Ausführungsgesetzgebung verstossen hat.
-3
+###### Art. 101 Form und Inhalt der Verzeichnisse
 
-Ein Dritter kann das Departement auf das Verhalten eines Notars aufmerksam machen. Der Anzeiger ist im Verfahren nicht Partei und hat kein Beschwerderecht.
-4
+<sup>1</sup> Die Verzeichnisse werden auf gewöhnlichem Papier im Format A4 und gebunden geführt.
 
-24
+<sup>2</sup> Die Führung in elektronischer Form ist gestattet, sofern jeder Eintrag entsprechend den Bestimmungen dieses Gesetzes unterzeichnet ist.
 
-178.1
-Ist das öffentliche Interesse nicht tangiert oder beschreitet der Anzeiger
-den Rechtsweg zur Durchsetzung seiner Interessen, so kann das Disziplinarverfahren aufgeschoben werden.
-5
+<sup>3</sup> Die Verzeichnisse enthalten:
 
-Art. 70
+- a) die Ordnungsnummer der Urkunde gemäss chronologischer Reihenfolge;
+- b) das Beurkundungsdatum;
+- c) die Personalien der Parteien;
+- d) einen kurzen Beschrieb des Urkundsgegenstandes;
+- e) den Stipulationswert;
+- f) die für die Beurkundung bezogenen Gebühren. Falls diese Gebühren aufgeteilt werden, muss der Notar den Grund und den Empfänger erwähnen.
 
-Verjährung der Disziplinarverfolgung
+<sup>4</sup> Im Übrigen vermerkt der Notar im vorgeschriebenen Verzeichnis:
 
-Die Disziplinarverfolgung verjährt mit Ablauf eines Jahres seit Kenntnis des
-Verstosses und spätestens nach Ablauf von fünf Jahren seit der Tat.
-1
+- a) das Datum der Eintragung im Grundbuch für die sich auf dingliche Rechte beziehenden Urkunden;
+- b) das Datum der Anzeige an die Walliser Testamentenzentrale und an das Zentrale Testamentenregister der Urkunden betreffend die letztwilligen Verfügungen;
+- c) das Einregistrierungsdatum für alle anderen Urkunden.
 
-Die Verjährung wird durch jede Untersuchungs- oder Verfahrenshandlung
-unterbrochen.
-2
+<sup>5</sup> Im Weiteren legt ein Reglement des Staatsrates die Vorschriften betreffend Form und Inhalt der Verzeichnisse fest.
 
-Wenn die der disziplinarischen Verfolgung zugrunde liegenden Tatsachen
-Gegenstand eines Zivil- oder Strafverfahrens bilden, kann eine disziplinarische Sanktion auch noch nach Ablauf der in Absatz 1 vorgesehenen Fristen,
-innert zwei Jahren seit Beendigung des Gerichtsverfahrens, ausgesprochen
-werden.
-3
+###### Art. 102 Eintragung
 
-Art. 71
+<sup>1</sup> Sobald die Beurkundung abgeschlossen ist, nummeriert der Notar die Urkunde in chronologischer Reihenfolge, trägt diese ohne Unterbruch ins vorgeschriebene Verzeichnis ein und unterzeichnet die Eintragung.
 
-Standesaufsicht
+<sup>2</sup> Die Unterschriftenbeglaubigungen, die Beglaubigungen von Kopien und die auf mehreren Exemplaren desselben Dokuments angebrachten Feststellungen bilden Gegenstand einer einzigen Eintragung mit Angabe der Anzahl der überprüften Exemplare.
 
-Die Aufsichtskammer über die Notare ergreift, auf eine Beschwerde hin
-oder von Amtes wegen, alle Massnahmen, die ihr zur Verhinderung oder
-Ahndung von Verletzungen der Berufswürde geeignet erscheinen. Zu diesem Zweck kann sie bei schuldhaftem Verhalten folgende Sanktionen vorsehen:
-1
+<sup>3</sup> Solange die Urkunden im vorgeschriebenen Register nicht eingetragen sind, dürfen im Zusammenhang mit öffentlichen Urkunden keine Handlungen vorgenommen werden.
 
-a)
-b)
-c)
-d)
+<sup>4</sup> Bei Verlust des Originals gilt die Eintragung als Beweis für den Bestand der Urkunde.
 
-einen Verweis;
-eine Busse bis zu 10'000 Franken, welche auf das Konto des Kantons
-zu überweisen ist;
-die Einstellung der Berufsausübung von sechs Monaten bis zu zwei
-Jahren;
-den Ausschluss aus dem Notarenverband.
+###### Art. 103 Aufbewahrung - Grundsätze
 
-Die Bestimmungen des vorliegenden Gesetzes über das Disziplinarverfahren und seine Verwirkung sind analog anwendbar.
-2
+<sup>1</sup> Der Notar verwahrt die Urschrift der als Abschriften ausgehändigten Urkunden. Er behält eine beglaubigte Kopie der im Original ausgehändigten Urkunden.
 
-Der Notar, der mit derselben Handlung sowohl gegen das Gesetz als auch
-das Ansehen des Notariatsstandes verstösst, bildet Gegenstand eines einzigen vom Departement geführten Disziplinarverfahrens. Das Departement
-hört die Aufsichtskammer an.
-3
+<sup>2</sup> Er bewahrt alle Belege, die in den Urschriften und in den Kopien der im Original ausgehändigten Urkunden erwähnt sind, als Beilage zur Urschrift oder zur Kopie auf.
 
-25
+<sup>3</sup> Über die ihm zur Aufbewahrung anvertrauten Dokumente erstellt er einen Depotschein, welcher das Dokument summarisch umschreibt. Eine Kopie dieses Scheins wird dem hinterlegten Dokument beigefügt.
 
-178.1
-2 Das Beurkundungsverfahren
-2.1 Die öffentliche Urkunde
-Art. 72
+###### Art. 104 Art der Aufbewahrung
 
-Definition
+<sup>1</sup> Die Verzeichnisse, Urschriften, die Kopien der im Original ausgehändigten Urkunden sowie alle in diesen Urkunden erwähnten Belege sind dem Notar anvertrautes öffentliches Eigentum.
 
-Jede vom Notar erstellte Urkunde ist eine öffentliche Urkunde, einschliesslich die Urkunde über die Feststellung einer Tatsache.
-1
+<sup>2</sup> Sie werden zweckmässig aufbewahrt. Die elektronische Archivierung der öffentlichen Urkunden erfolgt unter den im Reglement festgelegten Bedingungen.
 
-Art. 73
+<sup>3</sup> Das Reglement des Staatsrates legt die Aufbewahrungsmodalitäten fest.
 
-Beurkundungsverfahren
+###### Art. 105 Verbot der Aushändigung der Urschrift
 
-Unter Vorbehalt anderer bundes- und kantonsrechtlicher Bestimmungen
-muss die öffentliche Urkunde gemäss den in diesem Gesetz vorgesehenen
-Verfahren errichtet werden.
-1
+<sup>1</sup> Der Notar darf die Urschrift oder die ihr beiliegenden Dokumente nur zur Vorlegung beim Grundbuch- oder Einregistrierungsamt aushändigen.
 
-Art. 74
+<sup>2</sup> Im Übrigen kann er sie mit Entscheid der Aufsichtsbehörde oder des Richters aushändigen.
 
-Urschrift
+<sup>3</sup> Vor der Aushändigung der Urschrift erstellt der Notar eine Abschrift, welche die Urschrift bis zu deren Rückgabe ersetzt. Diese Abschrift erwähnt das Datum und die Person, an welche die Urschrift ausgehändigt wurde.
 
-Unter Urschrift versteht man die öffentliche Urkunde, deren Original samt
-den dazugehörenden Belegen beim Notar verwahrt wird.
-1
+<sup>4</sup> Der Verfasser eines Testamentes kann die Urschrift jederzeit zurückverlangen. Die Rückgabeerklärung bildet Gegenstand einer öffentlichen Feststellung, welche das Testament ersetzt.
 
-Art. 75
+###### Art. 106 Abschriften - Rechtsnatur und Form
 
-Im Original ausgelieferte Urkunde
+<sup>1</sup> Die Abschrift ist der ausgehändigte Titel zum Beweis der durch die Urkunde verliehenen Rechte oder Pflichten oder der festgestellten Tatsachen.
 
-Unter einer im Original ausgelieferten Urkunde versteht man jene öffentliche Urkunde, deren Original den Berechtigten ausgehändigt wird.
-1
+<sup>2</sup> Sie besteht aus einer beglaubigten Kopie der Urschrift und wird als Abschrift bezeichnet.
 
-2
+<sup>3</sup> Die im Original angebrachten Abänderungen oder Korrekturen werden in den Text der Abschrift integriert, sofern die Wiedergabemittel dies erlauben. Im Übrigen sind die für Abänderungen und Korrekturen vorgesehenen Formen auch auf die Abschriften anwendbar.
 
-Nur folgende Urkunden dürfen im Original ausgeliefert werden:
+<sup>4</sup> Es können Teilabschriften erstellt werden, welche als solche zu bezeichnen sind.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
+<sup>5</sup> Belege zur Urschrift sind der Abschrift in beglaubigten Kopien oder Auszügen nachzutragen oder beizufügen, soweit es für den Zweck der Abschrift erforderlich oder durch andere Bestimmungen vorgeschrieben ist.
 
-26
+###### Art. 107 Verfasser der Abschriften und beglaubigten Kopien \*
 
-die Wechselproteste;
-die Streichungen;
-die Quittungen;
-die Hinterlegungsurkunden;
-die Unterschriftenbeglaubigungen;
-die beglaubigten Kopien;
-die Vollmachten;
-die Feststellungen;
-die Offenkundigkeitsurkunden;
-die eidesstattlichen Erklärungen.
+<sup>1</sup> Nur der Notar, der die Urschrift unterzeichnet hat, oder der Liquidationsnotar können Abschriften aushändigen.
 
-178.1
-Art. 76
+<sup>2</sup> Der Staatsarchivar händigt, allenfalls mit der Unterstützung der für das Grundbuch zuständigen Dienststelle, beglaubigte Kopien der beim Walliser Staatsarchiv hinterlegten Urkunden aus, mit Ausnahme der Inhaberobligationen mit Grundpfandverschreibung. \*
 
-Ort der Beurkundung
+###### Art. 108 Empfänger der Abschriften
 
-In der Regel findet die öffentliche Beurkundung in der Kanzlei des Notars
-statt.
-1
+<sup>1</sup> Grundsätzlich händigt der Notar all jenen Personen eine erste Abschrift aus, welchen die Urkunde Rechte oder Pflichten verleiht. Bei Schuldtiteln hingegen darf dem(n) Gläubiger(n) insgesamt nur eine Abschrift ausgehändigt werden.
 
-In jedem Fall muss der Beurkundungsort für die Ausübung des Notariats
-geeignet sein und eine ausgewogene Interessenwahrung der Parteien
-gewährleisten.
-2
+<sup>2</sup> Bei Testamenten oder Erbverträgen wird eine Abschrift nur dem Verfügenden oder den Vertragsschliessenden ausgehändigt.
 
-Art. 77
+<sup>3</sup> Die Abschrift erwähnt die Einregistrierung oder gegebenenfalls die Eintragung im Grundbuch.
 
-Zeitliche Einschränkung der Beurkundung
+<sup>4</sup> Der Notar erwähnt auf jeder Abschrift die Person, an welche diese ausgehändigt wird.
 
-Der Notar darf am Sonntag und an anderen, im kantonalen Arbeitsgesetz
-vorgesehenen Feiertagen keine öffentliche Urkunde errichten.
-1
+<sup>5</sup> Er vermerkt auf der Urschrift die Errichtung jeder Abschrift mit dem Namen des Empfängers und dem Datum der Aushändigung.
 
-2
+###### Art. 109 Andere Abschriften
 
-Ausnahmen gelten für:
+<sup>1</sup> Der Notar kann weitere Abschriften aushändigen, soweit ein schutzwürdiges Interesse glaubhaft gemacht wird und kein Missbrauch zu befürchten ist.
 
-a)
-b)
+<sup>2</sup> Handelt es sich bei der Abschrift um einen Schuldtitel, so kann eine weitere Abschrift nur auf gerichtlichen Entscheid hin ausgehändigt werden. Die neue Abschrift erwähnt, dass es sich um einen Ersatztitel handelt.
 
-Urkunden, welche letztwillige Verfügungen enthalten;
-Urkunden, die krankheitshalber dringlich sind. In diesem Fall muss ein
-der Urkunde beigelegtes Arztzeugnis die Dringlichkeit bescheinigen.
+<sup>3</sup> Die Bestimmungen über die Wertpapiere bleiben vorbehalten.
 
-Art. 78
+# 3 Straf-, Schluss- und Übergangsbestimmungen
 
-Sprache - Grundsatz
+###### Art. 110 Anmassung der Berufsbezeichnung
 
-Die Urschrift muss in Deutsch oder Französisch (Amtssprachen) abgefasst
-sein.
-1
+<sup>1</sup> Wer ohne Berechtigung den Titel eines Notars führt, wird mit Busse bestraft.
 
-Im Original auslieferte Urkunden können in einer anderen, vom Notar und
-der ihn beiziehenden Partei beherrschten Sprache abgefasst sein.
-2
+<sup>2</sup> Die erstinstanzliche Zuständigkeit liegt beim Departement.
 
-Art. 79
+<sup>3</sup> Das Urteil kann veröffentlicht werden.
 
-Errichtung von öffentlichen Urkunden in fremder Sprache
+###### Art. 111 Übergangsbestimmungen - Grundsätze
 
-Eine Partei kann die Errichtung einer öffentlichen Urkunde in einer fremden
-Sprache verlangen (Art. 55 Abs. 2 Schlusstitel ZGB). In diesem Fall hat die
-Beurkundung ebenfalls in einer Amtssprache zu erfolgen.
-1
+<sup>1</sup> Ohne gegenteilige Bestimmung ist das vorliegende Gesetz ab seinem Inkrafttreten anwendbar.
 
-Die in einer fremden Sprache verfasste Urkunde ist vom Dolmetscher zu unterzeichnen, der damit deren Übereinstimmung mit einer Amtssprache bestätigt. Dieser Vorgang sowie das ihm voraus gehende zweimalige Verlesen
-der Urkunde ist vom Notar zu beurkunden. Wird die Übersetzung vom Notar
-oder einem Zeugen vorgenommen, so ist dieser Umstand ebenfalls zu beurkunden.
-Wenn eine Partei es verlangt oder wenn sie keiner der Amtssprachen kundig ist, hat die Beurkundung ebenfalls in einer für die Partei verständlichen
-Sprache zu erfolgen.
-2
+<sup>2</sup> Das Diplom und die Ausübungsbewilligung nach altem Recht bleiben unter Vorbehalt der Artikel 115 und 116 erhalten.
 
-27
+<sup>3</sup> Eine vom Notar nach vor Inkrafttreten des vorliegenden Gesetzes errichtete Urkunde gilt als öffentlich, wenn sie die Gültigkeitsvoraussetzungen nach altem Recht oder aufgrund des vorliegenden Gesetzes erfüllt.
 
-178.1
-Der Beizug eines Dolmetschers ist erforderlich, wenn der Notar oder ein diese Sprache beherrschender Zeuge nicht die exakte Übersetzung der Urkunde zusichern können. Das Verlesen der Urkunde in einer Amtssprache geht
-der Übersetzung der Urkunde in die andere Sprache voraus. Dieser Umstand sowie der Beizug des Dolmetschers sind zu beurkunden.
-Urkunden in einer Amtssprache und die in einer anderen Sprache verfassten Urkunden haben die gleiche Beweiskraft.
-3
+###### Art. 112 Übergangsbestimmungen - Notarspraktikant
 
-Art. 80
+<sup>1</sup> Der Notariatspraktikant, der sein Praktikum vor Inkrafttreten des vorliegenden Gesetzes begonnen hat, wird dem alten Recht unterstellt.
 
-Inhalt
+###### Art. 113 Übergangsbestimmungen - Berufshaftpflicht und Sicherheiten
 
-Die öffentliche Urkunde muss nebst dem öffentlich zu beurkundenden Gegenstand enthalten:
-1
+<sup>1</sup> Der Notar hat innert Jahresfrist nach Inkrafttreten des vorliegenden Gesetzes eine den Anforderungen von Artikel 19 genügende Berufshaftpflichtversicherung abzuschliessen und Sicherheiten zu hinterlegen.
 
-a)
-b)
-c)
+###### Art. 114 Übergangsbestimmungen - Unvereinbarkeiten
 
-d)
+<sup>1</sup> Der Notar hat innert drei Jahren nach Inkrafttreten des vorliegenden Gesetzes:
 
-e)
+- a) eine mit dem Notariatsberuf nicht mehr vereinbare Tätigkeit zu beenden;
+- b) im Rahmen von Artikel 21 Buchstaben e und f auf eine Ruhegehaltsrente der zweiten Säule, die von einer öffentlichen Kasse oder einer privaten Kasse, welche vom öffentlichen Gemeinwesen finanziert wird, zu verzichten.
 
-f)
-g)
-h)
-i)
+###### Art. 115 Übergangsbestimmungen - Disziplinarische Aufsicht
 
-den Vornamen und Namen des Notars sowie den Sitz seiner Kanzlei;
-den Ort und das Datum (Tag, Monat, Jahr) der Beurkundung;
-den Vornamen, den Namen, das Geburtsdatum, den Namen des Vaters, den Zivilstand, den Burgerort oder die Nationalität, den Wohnsitz
-und die Adresse der Parteien;
-die Gesellschaftsform, den Sitz und die Rechtsform der juristischen
-Personen gemäss beigelegtem Auszug des Handelsregisters oder der
-Statuten;
-den Vornamen, den Namen, das Geburtsdatum und den Wohnsitz der
-Vertreter mit Angabe des Vertretungsverhältnisses sowie den Vornamen, den Namen, das Geburtsdatum und den Wohnsitz der Zeugen
-und der Nebenpersonen des Notars;
-die Erwähnung der Vollmachten sowie der Bewilligungen, Registerauszüge und anderen notwendigen Dokumente;
-die Willenserklärungen der Parteien oder die festgestellten Tatsachen;
-die Bestätigung der Erfüllung der für die Beurkundung von Willenserklärungen vorgesehenen Formalitäten;
-die Unterschrift aller an der Beurkundung beteiligten Personen, ausser
-in den gesetzlich vorgesehenen Ausnahmen.
+<sup>1</sup> Die Nichtbeachtung von Bestimmungen zur Notariatsausübung wird nach dem zum Zeitpunkt der Tat geltenden Recht beurteilt. Wenn das vorliegende Gesetz eine weniger strenge Sanktion vorsieht, so ist es auch auf Taten, die vor dessen Inkrafttreten begangen wurden, anwendbar.
 
-Wenn die Urkunde ein Grundstück betrifft, muss diese im Akt genau bezeichnet werden.
-2
+###### Art. 116 Aufhebungen
 
-Art. 81
+<sup>1</sup> Aufgehoben sind alle dem vorliegenden Gesetz widersprechenden Bestimmungen, insbesondere das Gesetz über das Notariat vom 15. Mai 1942.
 
-Form
+###### Art. 117 Inkrafttreten
 
-Die öffentliche Urkunde wird vom Notar in unveränderbaren Schriftzeichen,
-von Hand oder auf jede andere Weise, auf Papier erstellt.
-1
+<sup>1</sup> Das vorliegende Gesetz ist dem fakultativen Referendum unterstellt.
 
-28
+<sup>2</sup> Der Staatsrat ist mit der Ausführung des vorliegenden Gesetzes beauftragt und bestimmt dessen Inkrafttreten. Das Inkrafttreten der Alterslimite wird für drei Jahre aufgeschoben.
 
-178.1
-Die in der Urkunde erwähnten Belege werden dieser im Original oder in
-Kopie beigelegt.
-2
+# T1 Übergangsbestimmungen der Änderungen vom 9. September 2021 \*
 
-3
+###### Art. T1-1 \* Zulassungen zum Praktikum vor der Änderung vom 9. September 2021
 
-Die öffentliche Urkunde wird zusammenhängend in einem Mal errichtet.
+<sup>1</sup> Zulassungen zum Praktikum, die vor Inkrafttreten dieser Änderung erteilt wurden, unterliegen dem bisherigen Recht.
 
-Das Datum der Urkunde und die numerischen Angaben zur Umschreibung
-des Urkundsgegenstandes, die Verpflichtungen und Leistungen der Parteien
-müssen mindestens einmal in Buchstaben voll ausgeschrieben und zugleich
-in Ziffern erwähnt werden. Wenn die Urkunde rechnerische Vorgänge enthält, ist nur das Resultat in Buchstaben auszuschreiben.
-4
+###### Art. T1-2 \* Frist für das Bestehen der Prüfung
 
-5
+<sup>1</sup> Personen, die vor Inkrafttreten der Gesetzesänderung zum Praktikum zugelassen wurden, können während einer Übergangsfrist von 5 Jahren das alte Recht in Anspruch nehmen, um die Prüfung zu bestehen.
 
-Die üblichen Abkürzungen sind erlaubt.
+# T2 Übergangsbestimmung zur Änderung vom 15. Juni 2023 \*
 
-Jede zur Unterschrift verpflichtete Partei paraphiert am Rande jeder Urkundenseite.
-6
+###### Art. T2-1 \*
 
-Vorbehalten bleiben das Reglement des Staatsrates sowie die Weisungen
-des Departements, des Grundbuchamtes und des Handelsregisters betreffend die für die Errichtung der Urkunde erforderlichen Unterlagen.
-7
+<sup>1</sup> Anweisungen, die Kandidaten erteilt wurden, die ihr Praktikum vor dem Inkrafttreten der Änderung von Artikel 12 Absatz 5 begonnen haben, behalten für sie Gültigkeit.
 
-Art. 82
+CSW BO/Abl. 2/2005, 46/2005
 
-Änderungen
+# Änderungstabelle - Nach Beschluss
 
-Zu entfernende Worte sind zu streichen. Die gestrichenen Worte müssen
-lesbar bleiben.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 15.12.2004 | 01.01.2006 | Erlass | Erstfassung | BO/Abl. 2/2005, 46/2005 |
+| 09.11.2006 | 01.07.2007 | Art. 40 Abs. 3, b) | geändert | BO/Abl. 48/2006, 22/2007 |
+| 11.02.2009 | 01.01.2011 | Art. 6 Abs. 2 | geändert | BO/Abl. 13/2009, 26/2010 |
+| 11.02.2009 | 01.01.2011 | Art. 56 Abs. 1 | geändert | BO/Abl. 13/2009, 26/2010 |
+| 11.02.2009 | 01.01.2011 | Art. 56 Abs. 2 | geändert | BO/Abl. 13/2009, 26/2010 |
+| 11.02.2009 | 01.01.2011 | Art. 56 Abs. 3 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| 11.02.2009 | 01.01.2011 | Art. 56 Abs. 4 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| 11.02.2009 | 01.01.2011 | Art. 57 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| 11.02.2009 | 01.01.2011 | Art. 58 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| 11.02.2009 | 01.01.2011 | Art. 85 Abs. 4 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| 15.11.2013 | 01.03.2014 | Art. 13 Abs. 4 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 09.09.2021 | 07.01.2022 | Art. 11 Abs. 1, b) | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 12 Abs. 1 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 12 Abs. 3 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 13 Abs. 3 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Titel T1 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T1-1 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T1-2 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 15.06.2023 | 01.01.2024 | Art. 3 | Titel geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 3 Abs. 3 | eingefügt | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 4 Abs. 3 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 4 Abs. 4 | aufgehoben | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 5 Abs. 1 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 12 Abs. 5 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 17 Abs. 1 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 17 Abs. 1, d) | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 17 Abs. 1, d<sup>bis</sup>) | eingefügt | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 18 Abs. 1 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 18 Abs. 2 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 22 Abs. 1, d) | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 23 Abs. 3 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 23 Abs. 3, a) | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 23 Abs. 3, b) | aufgehoben | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 23a | eingefügt | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 23b | eingefügt | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 26 Abs. 1, a) | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 26 Abs. 2 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 42 Abs. 1 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 42 Abs. 2 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 42 Abs. 5 | eingefügt | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 43 | Titel geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 46 Abs. 2 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 54a | eingefügt | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 59 Abs. 1, d) | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 59 Abs. 1, e) | eingefügt | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 61 Abs. 1, d) | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 61 Abs. 1, e) | eingefügt | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 87 Abs. 4 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 107 | Titel geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. 107 Abs. 2 | geändert | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Titel T2 | eingefügt | RO/AGS-124 |
+| 15.06.2023 | 01.01.2024 | Art. T2-1 | eingefügt | RO/AGS-124 |
 
-Wörter werden durch Randbemerkungen oder Nachträge unmittelbar vor
-dem Schlussverbal hinzugefügt.
-2
+# Änderungstabelle - Nach Artikel
 
-Die Beifügungen, die Streichungen, die Randbemerkungen und Nachträge,
-welche nicht der Form dieses Artikels entsprechen, werden als nicht zur öffentlichen Urkunde gehörend betrachtet.
-3
-
-4
-
-Der Notar und die Parteien paraphieren jede vorgenommene Änderung.
-
-Art. 83
-
-Korrekturen
-
-Der Notar kann jederzeit in eigener Verantwortung Ungenauigkeiten, die
-offensichtlich auf Unaufmerksamkeit beruhen, sowie Schreib- oder Rechnungsfehler korrigieren, sofern dadurch keine Änderung des Parteiwillens
-bewirkt wird.
-1
-
-Diese Korrekturen werden, allenfalls mit Angabe der Rechtfertigung, nach
-dem Schlussverbal und den Unterschriften erwähnt. Sie werden nie in den
-Text der Urkunde eingeführt.
-2
-
-Der Notar bestätigt deren Rechtsgültigkeit mit seinem Siegel und seiner
-Unterschrift.
-3
-
-29
-
-178.1
-Bei Nichtbeachtung der Absätze 2 und 3 gelten die Korrekturen als nicht
-geschrieben.
-4
-
-Art. 84
-
-Erstellung der Urkunde
-
-Die verschiedenen Blätter einer Urkunde sowie die in der Urkunde erwähnten Belege müssen in einem Dokument vereinigt sein und ein Ganzes bilden.
-1
-
-Art. 85
-1
-
-Nichtbeachtung der öffentlichen Beurkundungsform - im Allgemeinen
-
-Die notarielle Urkunde wird nicht öffentlich:
-
-a)
-b)
-c)
-
-wenn sie von einem nicht zur Berufsausübung berechtigten oder suspendierten Notar beurkundet wird;
-wenn sie von einem Notar errichtet wird, der nicht zuständig ist im Sinne von Artikel 4;
-wenn die Bestimmungen der Artikel 78, 79 Absätze 1 und 2 zweiter
-Paragraph, 80, 81 Absatz 1, 87 Absatz 2, 90, 92, 93, 96 Absätze 1 und
-2, 97 Absätze 1, 2 und 6 sowie Artikel 98 nicht beachtet wurden, oder
-wenn Artikel 195 Absatz 4 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch nicht beachtet wurde.
-
-Die von einem im Sinne von Artikel 36 Absatz 1, 2 und 4 nicht ermächtigten Notar oder in Verletzung der Artikel 79 Absatz 2 erster Paragraph, 88
-Absatz 2 und 89 Absatz 2 errichtete notarielle Urkunde kann gerichtlich, auf
-Gesuch einer Partei oder deren Rechtsnachfolger innert der Frist von zwei
-Jahren seit der Beurkundung, annulliert werden.
-2
-
-Die Verletzung einer Formvorschrift bewirkt die Verantwortlichkeit des Notars, unabhängig von der Gültigkeit der Urkunde.
-3
-
-4
-
-…*
-
-Art. 86
-1
-
-Die öffentliche Beurkundungsform ist trotzdem eingehalten:
-
-a)
-
-30
-
-Nichtbeachtung der öffentlichen Beurkundungsform - besondere
-Fälle
-
-wenn der Beurkundungsort und das Beurkundungsdatum nicht gesetzeskonform bezeichnet werden, die Urkunde aber räumlich und zeitlich
-so bestimmt werden kann, dass jeder Zweifel ausgeschlossen ist;
-
-178.1
-b)
-
-c)
-
-wenn der Urkundsgegenstand oder die an der Beurkundung beteiligten
-Personen nicht gesetzeskonform, jedoch genügend genau bezeichnet
-sind, um jeden diesbezüglichen Zweifel auszuschliessen;
-wenn die Vorschrift von Artikel 80 Absatz 1 Buchstabe f nicht eingehalten wurde.
-
-2.2 Die an der Urkunde beteiligten Personen
-Art. 87
-
-Parteien und Vertreter
-
-Urkundspartei ist jene, welche sich durch ihre Erklärungen verpflichten
-oder Rechte erwerben möchte.
-1
-
-Die Parteien müssen persönlich bei der Beurkundung anwesend sein oder
-sich dabei vertreten lassen.
-2
-
-Der Vertreter handelt aufgrund einer vorgelegten oder vorzulegenden Vollmacht. Diese untersteht den im Bundesrecht vorgesehenen Formvorschriften.
-3
-
-Wenn der Vertreter für eine Person handelt, deren Rechtsfähigkeit im Sinne des Vormundschaftsrechts eingeschränkt ist, so legt er den ihn ernennenden Entscheid vor.
-4
-
-Die Vollmacht wird der Urkunde im Original oder in beglaubigter Kopie beigelegt.
-5
-
-6
-
-Vorbehalten bleiben die Fälle gesetzlicher Vertretung.
-
-Art. 88
-
-Zeugen
-
-Der Beizug von Zeugen ist nur in den vom Gesetz vorgesehenen Fällen
-notwendig.
-1
-
-2
-
-Als Zeugen können nicht auftreten:
-
-a)
-b)
-c)
-
-Personen, die nicht handlungsfähig sind;
-Personen, die weder lesen noch schreiben können;
-die Nachkommen, Vorfahren, Brüder und Schwestern der Parteien,
-deren Ehegatten und die Ehegatten der Parteien oder Komparenten.
-
-Art. 89
-
-Nebenpersonen des Notars
-
-Der Übersetzer und der Dolmetscher können den Notar bei der Ausübung
-seines Amtes unterstützen.
-1
-
-31
-
-178.1
-2
-
-Sie müssen dieselben Fähigkeitsanforderungen wie die Zeugen erfüllen.
-
-Der Notar muss sich auf zweckmässige Weise über die Fähigkeiten dieser
-Nebenpersonen vergewissern und diese auf deren Pflichten aufmerksam
-machen.
-3
-
-2.3 Beurkundung von Willenserklärungen
-Art. 90
-
-Lesung und Genehmigung der Urkunde
-
-Der Notar liest die Urkunde den Komparenten vor oder gibt sie diesen in
-seiner Gegenwart zum Lesen und vergewissert sich, dass sie gelesen wird.
-1
-
-Nach erfolgter Lesung bestätigen die Komparenten, dass die Urkunde ihrem Willen entspreche und unterzeichnen diese mit dem Notar.
-2
-
-Wenn ein Komparent erklärt, nicht unterzeichnen zu können, so erwähnt
-dies der Notar in der Urkunde unter Angabe der Gründe. In diesem Fall stipuliert der Notar die Urkunde in Gegenwart von zwei Zeugen, welche mit
-den Komparenten und dem Notar unterzeichnen.
-3
-
-Wenn die wesentlichen Bestimmungen einer Urkunde von dieser formell
-getrennt in einem anderen Dokument enthalten sind, auf welches die Urkunde verweist, sind diese nur gültig beurkundet, sofern die Formalitäten gemäss den Absätzen 1 bis 3 in diesem Artikel eingehalten wurden. Der Notar
-muss dies in der Urkunde bestätigen.
-4
-
-Art. 91
-
-Eidesstattliche Erklärung
-
-Der Verfasser einer schriftlichen Erklärung, der diese unter Eid bestätigen
-will, tut dies persönlich in Gegenwart des Notars und nach Unterzeichnung
-der Erklärung.
-1
-
-Der Notar ergänzt die Erklärung des Komparenten mit einer Bestätigung,
-wonach dieser die Erklärung unterzeichnet und unter Eid als wahr bezeichnet hat.
-2
-
-3
-
-Die Form des Eides wird in einem Reglement des Staatsrates festgelegt.
-
-Art. 92
-
-Behinderte Komparenten
-
-Wenn ein Komparent weder die Lesung der Urkunde hören noch diese selber vornehmen kann, so gibt ihm ein Übersetzer davon in Gegenwart des
-Notars Kenntnis.
-1
-
-32
-
-178.1
-Der Komparent erklärt anschliessend dem Notar, dass er von der Urkunde
-Kenntnis erhalten hat und diese ihrem Willen entspricht.
-2
-
-Wenn ein Komparent nicht sprechen kann, bestätigt der Übersetzer mit seiner Unterschrift, dass der Komparent von der Urkunde Kenntnis erhalten hat
-und der Urkunde zustimmt.
-3
-
-4
-
-Im Übrigen wird gemäss Artikel 90 verfahren.
-
-Art. 93
-
-Einheit der Urkunde
-
-Unter Vorbehalt gegenteiliger gesetzlicher Bestimmungen, insbesondere
-Artikel 501 und 502 des Schweizerischen Zivilgesetzbuches, müssen die an
-der Beurkundung beteiligten Personen während der ganzen Dauer der Beurkundung anwesend sein.
-1
-
-Die Lesung und die Unterzeichnung der Urkunde folgen sich ohne Unterbruch in Gegenwart aller Komparenten.
-2
-
-2.4 Beurkundung von Feststellungen
-Art. 94
-
-Beglaubigung von Unterschriften
-
-Die Beglaubigung von Unterschriften wird im Einführungsgesetz zum
-Schweizerischen Zivilgesetzbuch geregelt.
-1
-
-Art. 95
-
-Beglaubigung von Kopien
-
-Die Beglaubigung einer Kopie besteht in einer Bestätigung des Notars,
-dass sie ein ihm vorgewiesenes Dokument vollständig und richtig wiedergibt.
-Enthält die Kopie nur einen Auszug, so ist dieser Umstand zu vermerken.
-1
-
-Die Bestätigung vermerkt die Art des Dokumentes (Original, Abschrift, bereits beglaubigte Kopie oder nicht), sofern dies nicht bereits aus der Kopie
-hervorgeht.
-2
-
-Art. 96
-
-Feststellung eines Datums oder einer Tatsache
-
-Die Feststellung des Datums einer Privaturkunde wird auf dieser Urkunde
-angebracht und vermerkt den Ort und das Datum der Feststellung sowie den
-Namen der Auftrag gebenden Person.
-1
-
-33
-
-178.1
-Die Tatsachenfeststellung enthält eine genaue Beschreibung der Tatsache
-und gibt den Ort, das Datum und nötigenfalls die Stunde der Feststellung an.
-Im Weiteren gibt sie die Identität des Gesuchstellers an.
-2
-
-3
-
-Betrifft die Feststellung ein Grundstück, so wird dieses genau bezeichnet.
-
-Art. 97
-
-Protokoll - ordentliche Beurkundung
-
-Der mit der Bestätigung von Versammlungsbeschlüssen beauftragte Notar
-nimmt an der Versammlung persönlich teil.
-1
-
-2
-
-Die Urkunde über eine Versammlung enthält:
-
-a)
-b)
-
-c)
-
-den Ort, das Datum und die Tageszeit, während welcher der Notar an
-der Versammlung teilgenommen hat;
-die Feststellung des Vorsitzenden über die Einberufung, Konstituierung und Beschlussfähigkeit der Versammlung sowie die allfälligen
-Einwendungen gegen die Durchführung der Versammlung;
-die Beschlüsse unter Angabe der Art des Abstimmungsverfahrens und
-der Abstimmungsresultate. Anträge und andere Erklärungen sind nur
-auf Verlangen des betreffenden Teilnehmers oder auf Beschluss der
-Versammlung in die Urkunde aufzunehmen.
-
-Das Protokoll wird vom Notar, dem Vorsitzenden und dem Sekretär der
-Versammlung unterzeichnet.
-3
-
-Die Urkunde über die Versammlung kann im Anschluss an diese errichtet
-werden; der Notar vermerkt diese Tatsache in der Urkunde.
-4
-
-Wenn neben dem öffentlich beurkundeten Protokoll der Versammlung noch
-ein weiteres errichtet wird, so vermerkt der Notar dies in der Urkunde.
-5
-
-Die Bestimmungen dieses Artikels gelten analog für die Beurkundung von
-Entscheiden des Verwaltungsrates.
-6
-
-Art. 98
-
-Protokoll - Fernbeurkundung
-
-Das Protokoll einer Generalversammlung oder einer Verwaltungsratssitzung kann gültig durch eine Fernbeurkundung öffentlich errichtet werden.
-Ein Reglement des Staatsrates regelt die Modalitäten der Fernbeurkundung.
-1
-
-34
-
-178.1
-2.5 Verzeichnisse, Aufbewahrung und Abschriften
-Art. 99
-
-Verzeichnisse - Rechtsnatur
-
-Die Verzeichnisse, die der Notar über die von ihm errichteten öffentlichen
-Urkunden führen muss, stellen ihrerseits öffentliche Urkunden dar.
-1
-
-Art. 100
-1
-
-Verzeichnisse - Arten
-
-Der Notar führt folgende Verzeichnisse:
-
-a)
-b)
-
-c)
-
-das Verzeichnis der Urschriften, in welchem alle Urkunden, deren Originale in seinem Besitz bleiben, eingetragen sind;
-das Verzeichnis der im Original ausgehändigten Urkunden, in welchem
-er alle Urkunden, deren Originale an den Berechtigten übergeben wurden, eingetragen sind;
-das Verzeichnis der letztwilligen Verfügungen, in welchem er alle öffentlichen Testamente, die Erbverträge und die ihm zur Aufbewahrung
-anvertrauten handschriftlichen Testamente einträgt.
-
-Die beglaubigte Kopie, welche der Verwaltung übergeben wurde, sowie
-diejenige, deren Original im Besitz des Notars bleibt, muss nicht ins Verzeichnis der im Original ausgehändigten Urkunden eingetragen werden.
-2
-
-Art. 101
-
-Form und Inhalt der Verzeichnisse
-
-Die Verzeichnisse werden auf gewöhnlichem Papier im Format A4 und gebunden geführt.
-1
-
-Die Führung in elektronischer Form ist gestattet, sofern jeder Eintrag entsprechend den Bestimmungen dieses Gesetzes unterzeichnet ist.
-2
-
-3
-
-Die Verzeichnisse enthalten:
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-die Ordnungsnummer der Urkunde gemäss chronologischer Reihenfolge;
-das Beurkundungsdatum;
-die Personalien der Parteien;
-einen kurzen Beschrieb des Urkundsgegenstandes;
-den Stipulationswert;
-die für die Beurkundung bezogenen Gebühren. Falls diese Gebühren
-aufgeteilt werden, muss der Notar den Grund und den Empfänger erwähnen.
-35
-
-178.1
-4
-
-Im Übrigen vermerkt der Notar im vorgeschriebenen Verzeichnis:
-
-a)
-b)
-
-c)
-
-das Datum der Eintragung im Grundbuch für die sich auf dingliche
-Rechte beziehenden Urkunden;
-das Datum der Anzeige an die Walliser Testamentenzentrale und an
-das Zentrale Testamentenregister der Urkunden betreffend die letztwilligen Verfügungen;
-das Einregistrierungsdatum für alle anderen Urkunden.
-
-Im Weiteren legt ein Reglement des Staatsrates die Vorschriften betreffend
-Form und Inhalt der Verzeichnisse fest.
-5
-
-Art. 102
-
-Eintragung
-
-Sobald die Beurkundung abgeschlossen ist, nummeriert der Notar die Urkunde in chronologischer Reihenfolge, trägt diese ohne Unterbruch ins vorgeschriebene Verzeichnis ein und unterzeichnet die Eintragung.
-1
-
-Die Unterschriftenbeglaubigungen, die Beglaubigungen von Kopien und die
-auf mehreren Exemplaren desselben Dokuments angebrachten Feststellungen bilden Gegenstand einer einzigen Eintragung mit Angabe der Anzahl
-der überprüften Exemplare.
-2
-
-Solange die Urkunden im vorgeschriebenen Register nicht eingetragen
-sind, dürfen im Zusammenhang mit öffentlichen Urkunden keine Handlungen vorgenommen werden.
-3
-
-Bei Verlust des Originals gilt die Eintragung als Beweis für den Bestand der
-Urkunde.
-4
-
-Art. 103
-
-Aufbewahrung - Grundsätze
-
-Der Notar verwahrt die Urschrift der als Abschriften ausgehändigten Urkunden. Er behält eine beglaubigte Kopie der im Original ausgehändigten Urkunden.
-1
-
-Er bewahrt alle Belege, die in den Urschriften und in den Kopien der im
-Original ausgehändigten Urkunden erwähnt sind, als Beilage zur Urschrift
-oder zur Kopie auf.
-2
-
-Über die ihm zur Aufbewahrung anvertrauten Dokumente erstellt er einen
-Depotschein, welcher das Dokument summarisch umschreibt. Eine Kopie
-dieses Scheins wird dem hinterlegten Dokument beigefügt.
-3
-
-36
-
-178.1
-Art. 104
-
-Art der Aufbewahrung
-
-Die Verzeichnisse, Urschriften, die Kopien der im Original ausgehändigten
-Urkunden sowie alle in diesen Urkunden erwähnten Belege sind dem Notar
-anvertrautes öffentliches Eigentum.
-1
-
-Sie werden zweckmässig aufbewahrt. Die elektronische Archivierung der
-öffentlichen Urkunden erfolgt unter den im Reglement festgelegten Bedingungen.
-2
-
-3
-
-Das Reglement des Staatsrates legt die Aufbewahrungsmodalitäten fest.
-
-Art. 105
-
-Verbot der Aushändigung der Urschrift
-
-Der Notar darf die Urschrift oder die ihr beiliegenden Dokumente nur zur
-Vorlegung beim Grundbuch- oder Einregistrierungsamt aushändigen.
-1
-
-Im Übrigen kann er sie mit Entscheid der Aufsichtsbehörde oder des Richters aushändigen.
-2
-
-Vor der Aushändigung der Urschrift erstellt der Notar eine Abschrift, welche
-die Urschrift bis zu deren Rückgabe ersetzt. Diese Abschrift erwähnt das
-Datum und die Person, an welche die Urschrift ausgehändigt wurde.
-3
-
-Der Verfasser eines Testamentes kann die Urschrift jederzeit zurückverlangen. Die Rückgabeerklärung bildet Gegenstand einer öffentlichen Feststellung, welche das Testament ersetzt.
-4
-
-Art. 106
-
-Abschriften - Rechtsnatur und Form
-
-Die Abschrift ist der ausgehändigte Titel zum Beweis der durch die Urkunde verliehenen Rechte oder Pflichten oder der festgestellten Tatsachen.
-1
-
-Sie besteht aus einer beglaubigten Kopie der Urschrift und wird als Abschrift bezeichnet.
-2
-
-Die im Original angebrachten Abänderungen oder Korrekturen werden in
-den Text der Abschrift integriert, sofern die Wiedergabemittel dies erlauben.
-Im Übrigen sind die für Abänderungen und Korrekturen vorgesehenen Formen auch auf die Abschriften anwendbar.
-3
-
-Es können Teilabschriften erstellt werden, welche als solche zu bezeichnen sind.
-4
-
-Belege zur Urschrift sind der Abschrift in beglaubigten Kopien oder Auszügen nachzutragen oder beizufügen, soweit es für den Zweck der Abschrift
-erforderlich oder durch andere Bestimmungen vorgeschrieben ist.
-5
-
-37
-
-178.1
-Art. 107
-
-Verfasser der Abschriften
-
-Nur der Notar, der die Urschrift unterzeichnet hat, oder der Liquidationsnotar können Abschriften aushändigen.
-1
-
-Der Archivar händigt Abschriften der archivierten Urkunden aus, mit Ausnahme der Inhaberobligationen mit Grundpfandverschreibung.
-2
-
-Art. 108
-
-Empfänger der Abschriften
-
-Grundsätzlich händigt der Notar all jenen Personen eine erste Abschrift
-aus, welchen die Urkunde Rechte oder Pflichten verleiht. Bei Schuldtiteln
-hingegen darf dem(n) Gläubiger(n) insgesamt nur eine Abschrift ausgehändigt werden.
-1
-
-Bei Testamenten oder Erbverträgen wird eine Abschrift nur dem Verfügenden oder den Vertragsschliessenden ausgehändigt.
-2
-
-Die Abschrift erwähnt die Einregistrierung oder gegebenenfalls die Eintragung im Grundbuch.
-3
-
-Der Notar erwähnt auf jeder Abschrift die Person, an welche diese ausgehändigt wird.
-4
-
-Er vermerkt auf der Urschrift die Errichtung jeder Abschrift mit dem Namen
-des Empfängers und dem Datum der Aushändigung.
-5
-
-Art. 109
-
-Andere Abschriften
-
-Der Notar kann weitere Abschriften aushändigen, soweit ein schutzwürdiges Interesse glaubhaft gemacht wird und kein Missbrauch zu befürchten ist.
-1
-
-Handelt es sich bei der Abschrift um einen Schuldtitel, so kann eine weitere
-Abschrift nur auf gerichtlichen Entscheid hin ausgehändigt werden. Die neue
-Abschrift erwähnt, dass es sich um einen Ersatztitel handelt.
-2
-
-3
-
-Die Bestimmungen über die Wertpapiere bleiben vorbehalten.
-
-3 Straf-, Schluss- und Übergangsbestimmungen
-Art. 110
-
-Anmassung der Berufsbezeichnung
-
-Wer ohne Berechtigung den Titel eines Notars führt, wird mit Busse bestraft.
-1
-
-2
-
-38
-
-Die erstinstanzliche Zuständigkeit liegt beim Departement.
-
-178.1
-3
-
-Das Urteil kann veröffentlicht werden.
-
-Art. 111
-
-Übergangsbestimmungen - Grundsätze
-
-Ohne gegenteilige Bestimmung ist das vorliegende Gesetz ab seinem Inkrafttreten anwendbar.
-1
-
-Das Diplom und die Ausübungsbewilligung nach altem Recht bleiben unter
-Vorbehalt der Artikel 115 und 116 erhalten.
-2
-
-Eine vom Notar nach vor Inkrafttreten des vorliegenden Gesetzes errichtete Urkunde gilt als öffentlich, wenn sie die Gültigkeitsvoraussetzungen nach
-altem Recht oder aufgrund des vorliegenden Gesetzes erfüllt.
-3
-
-Art. 112
-
-Übergangsbestimmungen - Notarspraktikant
-
-Der Notariatspraktikant, der sein Praktikum vor Inkrafttreten des vorliegenden Gesetzes begonnen hat, wird dem alten Recht unterstellt.
-1
-
-Art. 113
-
-Übergangsbestimmungen - Berufshaftpflicht und Sicherheiten
-
-Der Notar hat innert Jahresfrist nach Inkrafttreten des vorliegenden Gesetzes eine den Anforderungen von Artikel 19 genügende Berufshaftpflichtversicherung abzuschliessen und Sicherheiten zu hinterlegen.
-1
-
-Art. 114
-
-Übergangsbestimmungen - Unvereinbarkeiten
-
-Der Notar hat innert drei Jahren nach Inkrafttreten des vorliegenden Gesetzes:
-1
-
-a)
-b)
-
-eine mit dem Notariatsberuf nicht mehr vereinbare Tätigkeit zu beenden;
-im Rahmen von Artikel 21 Buchstaben e und f auf eine Ruhegehaltsrente der zweiten Säule, die von einer öffentlichen Kasse oder einer
-privaten Kasse, welche vom öffentlichen Gemeinwesen finanziert wird,
-zu verzichten.
-
-Art. 115
-
-Übergangsbestimmungen - Disziplinarische Aufsicht
-
-Die Nichtbeachtung von Bestimmungen zur Notariatsausübung wird nach
-dem zum Zeitpunkt der Tat geltenden Recht beurteilt. Wenn das vorliegende
-Gesetz eine weniger strenge Sanktion vorsieht, so ist es auch auf Taten, die
-vor dessen Inkrafttreten begangen wurden, anwendbar.
-1
-
-39
-
-178.1
-Art. 116
-
-Aufhebungen
-
-Aufgehoben sind alle dem vorliegenden Gesetz widersprechenden Bestimmungen, insbesondere das Gesetz über das Notariat vom 15. Mai 1942.
-1
-
-Art. 117
-1
-
-Inkrafttreten
-
-Das vorliegende Gesetz ist dem fakultativen Referendum unterstellt.
-
-Der Staatsrat ist mit der Ausführung des vorliegenden Gesetzes beauftragt
-und bestimmt dessen Inkrafttreten. Das Inkrafttreten der Alterslimite wird für
-drei Jahre aufgeschoben.
-2
-
-T1 Übergangsbestimmungen der Änderungen vom 9.
-September 2021 *
-Art. T1-1 * Zulassungen zum Praktikum vor der Änderung vom 9. September 2021
-Zulassungen zum Praktikum, die vor Inkrafttreten dieser Änderung erteilt
-wurden, unterliegen dem bisherigen Recht.
-1
-
-Art. T1-2 * Frist für das Bestehen der Prüfung
-Personen, die vor Inkrafttreten der Gesetzesänderung zum Praktikum zugelassen wurden, können während einer Übergangsfrist von 5 Jahren das
-alte Recht in Anspruch nehmen, um die Prüfung zu bestehen.
-1
-
-40
-
-178.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-15.12.2004
-
-Inkrafttreten
-01.01.2006
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-09.11.2006
-
-01.07.2007
-
-Art. 40 Abs. 3, b)
-
-geändert
-
-11.02.2009
-
-01.01.2011
-
-Art. 6 Abs. 2
-
-geändert
-
-11.02.2009
-
-01.01.2011
-
-Art. 56 Abs. 1
-
-geändert
-
-11.02.2009
-
-01.01.2011
-
-Art. 56 Abs. 2
-
-geändert
-
-11.02.2009
-
-01.01.2011
-
-Art. 56 Abs. 3
-
-aufgehoben
-
-11.02.2009
-
-01.01.2011
-
-Art. 56 Abs. 4
-
-aufgehoben
-
-11.02.2009
-
-01.01.2011
-
-Art. 57
-
-aufgehoben
-
-11.02.2009
-
-01.01.2011
-
-Art. 58
-
-aufgehoben
-
-11.02.2009
-
-01.01.2011
-
-Art. 85 Abs. 4
-
-aufgehoben
-
-15.11.2013
-
-01.03.2014
-
-Art. 13 Abs. 4
-
-geändert
-
-09.09.2021
-
-07.01.2022
-
-Art. 11 Abs. 1, b)
-
-geändert
-
-09.09.2021
-
-07.01.2022
-
-Art. 12 Abs. 1
-
-geändert
-
-09.09.2021
-
-07.01.2022
-
-Art. 12 Abs. 3
-
-geändert
-
-09.09.2021
-
-07.01.2022
-
-Art. 13 Abs. 3
-
-geändert
-
-09.09.2021
-
-07.01.2022
-
-Titel T1
-
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Art. T1-1
-
-eingefügt
-
-09.09.2021
-
-07.01.2022
-
-Art. T1-2
-
-eingefügt
-
-Quelle Publikation
-BO/Abl. 2/2005,
-46/2005
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-
-41
-
-178.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-15.12.2004
-
-Inkrafttreten
-01.01.2006
-
-Änderung
-Erstfassung
-
-Art. 6 Abs. 2
-
-11.02.2009
-
-01.01.2011
-
-geändert
-
-Art. 11 Abs. 1, b)
-
-09.09.2021
-
-07.01.2022
-
-geändert
-
-Art. 12 Abs. 1
-
-09.09.2021
-
-07.01.2022
-
-geändert
-
-Art. 12 Abs. 3
-
-09.09.2021
-
-07.01.2022
-
-geändert
-
-Art. 13 Abs. 3
-
-09.09.2021
-
-07.01.2022
-
-geändert
-
-Art. 13 Abs. 4
-
-15.11.2013
-
-01.03.2014
-
-geändert
-
-Art. 40 Abs. 3, b)
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
-Art. 56 Abs. 1
-
-11.02.2009
-
-01.01.2011
-
-geändert
-
-Art. 56 Abs. 2
-
-11.02.2009
-
-01.01.2011
-
-geändert
-
-Art. 56 Abs. 3
-
-11.02.2009
-
-01.01.2011
-
-aufgehoben
-
-Art. 56 Abs. 4
-
-11.02.2009
-
-01.01.2011
-
-aufgehoben
-
-Art. 57
-
-11.02.2009
-
-01.01.2011
-
-aufgehoben
-
-Art. 58
-
-11.02.2009
-
-01.01.2011
-
-aufgehoben
-
-Art. 85 Abs. 4
-
-11.02.2009
-
-01.01.2011
-
-aufgehoben
-
-Titel T1
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-Art. T1-1
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-Art. T1-2
-
-09.09.2021
-
-07.01.2022
-
-eingefügt
-
-42
-
-Quelle Publikation
-BO/Abl. 2/2005,
-46/2005
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
-RO/AGS 2022-005,
-2022-006
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 15.12.2004 | 01.01.2006 | Erstfassung | BO/Abl. 2/2005, 46/2005 |
+| Art. 3 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS-124 |
+| Art. 3 Abs. 3 | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
+| Art. 4 Abs. 3 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 4 Abs. 4 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS-124 |
+| Art. 5 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 6 Abs. 2 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
+| Art. 11 Abs. 1, b) | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 12 Abs. 1 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 12 Abs. 3 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 12 Abs. 5 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 13 Abs. 3 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 13 Abs. 4 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 17 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 17 Abs. 1, d) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 17 Abs. 1, d<sup>bis</sup>) | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
+| Art. 18 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 18 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 22 Abs. 1, d) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 23 Abs. 3 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 23 Abs. 3, a) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 23 Abs. 3, b) | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS-124 |
+| Art. 23a | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
+| Art. 23b | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
+| Art. 26 Abs. 1, a) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 26 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 40 Abs. 3, b) | 09.11.2006 | 01.07.2007 | geändert | BO/Abl. 48/2006, 22/2007 |
+| Art. 42 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 42 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 42 Abs. 5 | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
+| Art. 43 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS-124 |
+| Art. 46 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 54a | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
+| Art. 56 Abs. 1 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
+| Art. 56 Abs. 2 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
+| Art. 56 Abs. 3 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| Art. 56 Abs. 4 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| Art. 57 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| Art. 58 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| Art. 59 Abs. 1, d) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 59 Abs. 1, e) | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
+| Art. 61 Abs. 1, d) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 61 Abs. 1, e) | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
+| Art. 85 Abs. 4 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| Art. 87 Abs. 4 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Art. 107 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS-124 |
+| Art. 107 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS-124 |
+| Titel T1 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. T1-1 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. T1-2 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Titel T2 | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
+| Art. T2-1 | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS-124 |
