@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "832.115.1"
-title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2023"
+title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2024"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224664/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8647"
 format: "pdf"
 ---
@@ -12,28 +12,25 @@ format: "pdf"
 832.115.1
 
 Arrêté
-concernant la réduction des primes dans l'assurancemaladie pour l'année 2023
-du 25 octobre 2022
+concernant la réduction des primes dans l'assurancemaladie pour l'année 2024
+du 10 octobre 2023
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 7 à 9 de l'ordonnance du 25 octobre 2011 concernant la
 réduction des primes dans l'assurance-maladie1),
 arrête :
 
-.
-
 Article premier 1 Le revenu imposable taxé définitivement pour l'année
-fiscale 2021 sert de base de calcul.
+fiscale 2022 sert de base de calcul.
 2 Par revenu imposable au sens du présent article, on entend le revenu
 
-déterminant pour le taux, soit le revenu suisse et étranger (revenu
-mondial).
+déterminant pour le taux, soit le revenu suisse et étranger (revenu mondial).
 3
 
 Le revenu imposable selon avis de taxation (chiffre 690) subit les
 corrections suivantes :
-a) diminution du rendement de la fortune immobilière (chiffres 300, 320
-et 320c);
+a) diminution du rendement de la fortune immobilière (chiffres 300, 320 et
+320c);
 b) augmentation de l'excédent de dépenses concernant la propriété
 immobilière (chiffres 310, 330 et 330c);
 c) augmentation de l'excédent de dépenses concernant les successions
@@ -41,12 +38,12 @@ non partagées, copropriétés (chiffre 390);
 d) augmentation des intérêts passifs (chiffres 530 et 535);
 e) augmentation de la perte des exercices commerciaux (chiffres 140,
 140c, 150, 150c, 160, 160c, 170 et 170c);
-f) augmentation de la perte reportée d'exercices commerciaux
-antérieurs (chiffres 180 et 180c);
+f) augmentation de la perte reportée d'exercices commerciaux antérieurs
+(chiffres 180 et 180c);
 g) augmentation de la perte de liquidation (chiffres 188 et 188c);
-h) augmentation de la part du rendement immobilier excédant les
-intérêts passifs (chiffres 300, 320 et 320c, moins chiffres 530, 535,
-310, 330, 330c et 390).
+h) augmentation de la part du rendement immobilier excédant les intérêts
+passifs (chiffres 300, 320 et 320c, moins chiffres 530, 535, 310, 330,
+330c et 390).
 
 1
 
@@ -96,10 +93,10 @@ pour les enfants entre 16 et 18 ans révolus qui ne sont pas en
 formation
  pour les enfants de moins de 18 ans révolus
 
-42 %
-44 %
-53 %
 43 %
+44 %
+50 %
+38 %
 80 %
 
 2 La réduction maximale s'élève mensuellement aux montants suivants :
@@ -111,7 +108,7 @@ d) pour les enfants entre 16 et 18 ans révolus qui ne sont pas
 en formation
 e) pour les enfants de moins de 18 ans révolus
 
-fr. 200.fr. 150.fr. 180.fr. 45.fr. 83.-
+fr. 225.fr. 160.fr. 180.fr. 45.fr. 94.-
 
 2
 
@@ -121,32 +118,31 @@ Art. 3 Le montant maximal du revenu déterminant donnant droit aux
 réductions de primes, ainsi que les réductions mensuelles et annuelles
 accordées en fonction des différents paliers du revenu déterminant, sont
 fixés dans le tableau joint en annexe2) au présent arrêté.
-1 Une réduction de prime supplémentaire est allouée
-Art. 4
-mensuellement aux parents ayant un ou des enfants à charge en 2023 et
-une activité professionnelle principale (correspondant aux revenus figurant
-aux chiffres 100, 100c, 140, 140c, 150, 150c, 160 et 160c de l'avis de
-taxation), dont le revenu déterminant est inférieur à 15 000 francs.
+Art. 4 1 Une réduction de prime supplémentaire est allouée mensuellement
+aux parents ayant un ou des enfants à charge en 2024 et une activité
+professionnelle principale (correspondant aux revenus figurant aux chiffres
+100, 100c, 140, 140c, 150, 150c, 160 et 160c de l'avis de taxation), dont le
+revenu déterminant est inférieur à 15 000 francs.
 2 Les montants mensuels et annuels par adulte accordés en fonction des
 
 différents paliers du revenu déterminant sont fixés pour les familles
-monoparentales et biparentales conformément au tableau joint en
-annexe2) au présent arrêté.
-Art. 5 Le présent arrêté entre en vigueur le 1er janvier 2023 et déploie ses
-effets jusqu'au 31 décembre 2023.
-Delémont, le 25 octobre 2022
+monoparentales et biparentales conformément au tableau joint en annexe 2)
+au présent arrêté.
+Art. 5 Le présent arrêté entre en vigueur le 1er janvier 2024 et déploie ses
+effets jusqu'au 31 décembre 2024.
+Delémont, le 10 octobre 2023
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le vice-président : Jacques Gerber
+Le président : Jacques Gerber
 Le chancelier : Jean-Baptiste Maître
 
 1)
 2)
 
 RSJU 832.115
-Ce tableau n'est pas publié dans le Recueil systématique du droit jurassien, mais il
-se trouve dans le Journal officiel 2022, n° 39, p. 800-801.
+Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais
+elle se trouve dans le Journal officiel 2023, n° 38, p. 844-845.
 
 3
 
