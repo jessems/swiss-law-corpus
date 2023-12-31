@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Verordnung vom 7. November 2018 über Geldspiele (Geldspielverordnung, VGS)"
 short: "VGS"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-796-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-796-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Geldspiele
 
 (Geldspielverordnung, VGS)
 
-vom 7. November 2018 (Stand am 1. September 2023)
+vom 7. November 2018 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -945,6 +945,12 @@ Die Spielbank oder die Veranstalterin von Grossspielen trägt folgende Angaben �
 
 <sup>4</sup> Gesperrte Personen können den Eintrag im Register von sie betreffenden Daten bei der Spielbank oder der Veranstalterin von Grossspielen bestreiten.
 
+###### Art. 85a[^9] Weitergabe von Daten und Übertragung von Zuständigkeiten bei der Einstellung der Tätigkeit einer Spielbank oder einer Veranstalterin von Grossspielen
+
+<sup>1</sup> Übt eine Spielbank oder eine Veranstalterin von Grossspielen ihre Tätigkeit nicht mehr aus, so werden ihre im Register der gesperrten Personen eingetragenen Daten an die am nächsten gelegene Spielbank beziehungsweise an die Veranstalterin von Lotterien und Sportwetten weitergegeben, deren Sitz am nächsten liegt.
+
+<sup>2</sup> Anträge auf Aufhebung der Spielsperre nach Artikel 81 BGS werden von der Spielbank oder der Veranstalterin von Lotterien und Sportwetten bearbeitet, an welche die Daten weitergegeben wurden.
+
 ###### Art. 86 Bericht zum Sozialschutz (Art. 84 BGS)
 
 <sup>1</sup> Die zuständige Aufsichtsbehörde kontrolliert den Bericht nach Artikel 84 BGS und prüft, ob daraus hervorgeht, dass die von der Spielbank oder der Veranstalterin von Grossspielen getroffenen Massnahmen zum Schutz der Spielerinnen und Spieler wirksam sind. Zu diesem Zweck kann sie externe Fachpersonen beiziehen.
@@ -1007,7 +1013,7 @@ Die Veranstalterin von Online-Spielen stellt der Spielerin oder dem Spieler auf 
 
 ###### Art. 92 Frist für die Sperrung
 
-Die Anbieterinnen von Internetzugängen[^9] sperren den Zugang zu den von der ESBK und der interkantonalen Behörde gemeldeten Spielangeboten innert höchstens fünf Arbeitstagen.
+Die Anbieterinnen von Internetzugängen[^10] sperren den Zugang zu den von der ESBK und der interkantonalen Behörde gemeldeten Spielangeboten innert höchstens fünf Arbeitstagen.
 
 ###### Art. 93 Sperrmethode
 
@@ -1083,7 +1089,7 @@ Sie kann insbesondere folgende Personendaten, einschliesslich besonders schütze
 
 <sup>3</sup> Die ESBK gewährleistet, dass die elektronisch oder in Papierform aufbewahrten Daten angemessen gesichert sind.
 
-<sup>4</sup> Nach Ablauf der Frist nach Absatz 1 stellt die ESBK die Vernichtung der Daten sicher. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^10] bleiben vorbehalten.
+<sup>4</sup> Nach Ablauf der Frist nach Absatz 1 stellt die ESBK die Vernichtung der Daten sicher. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^11] bleiben vorbehalten.
 
 ###### Art. 99 Register
 
@@ -1140,7 +1146,7 @@ Die ESBK kann Zuschläge bis zu 50 Prozent der Gebühren erheben für Dienstleis
 
 ###### Art. 108 Fälligkeit, Zinsen und Verjährung
 
-Fälligkeit, Zinsen und Verjährung richten sich sinngemäss nach der Allgemeinen Gebührenverordnung vom 8. September 2004[^11].
+Fälligkeit, Zinsen und Verjährung richten sich sinngemäss nach der Allgemeinen Gebührenverordnung vom 8. September 2004[^12].
 
 ## 4. Abschnitt: Interkantonale Aufsichts- und Vollzugsbehörde
 
@@ -1150,7 +1156,7 @@ Die interkantonale Behörde macht zu Forschungszwecken die im Rahmen ihrer Aufsi
 
 ###### Art. 110 Bekämpfung der Manipulation von Sportwettkämpfen
 
-<sup>1</sup> Die interkantonale Behörde wird als nationale Plattform nach Artikel 13 des Übereinkommens des Europarats vom 18. September 2014[^12] gegen die Manipulation von Sportwettbewerben bezeichnet.
+<sup>1</sup> Die interkantonale Behörde wird als nationale Plattform nach Artikel 13 des Übereinkommens des Europarats vom 18. September 2014[^13] gegen die Manipulation von Sportwettbewerben bezeichnet.
 
 <sup>2</sup> Sie nimmt als Informationsdrehscheibe Informationen mit Bezug zur Bekämpfung der Manipulation von Sportwettkämpfen, insbesondere über irreguläre und verdächtige Wetten entgegen, sammelt und bearbeitet sie und gibt sie nach Artikel 73 weiter.
 
@@ -1289,7 +1295,7 @@ Zur Überprüfung des Bruttospielertrags protokollieren die Spielbanken täglich
 
 <sup>2</sup> Auf zu viel bezogenen Akontozahlungen und Abgaben wird ab Fälligkeit der Abgaben ein Rückerstattungszins gewährt.
 
-<sup>3</sup> Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den Sätzen, die das Eidgenössische Finanzdepartement gestützt auf die Artikel 162–164 des Bundesgesetzes vom 14. Dezember 1990[^13] über die direkte Bundessteuer festlegt.
+<sup>3</sup> Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den Sätzen, die das Eidgenössische Finanzdepartement gestützt auf die Artikel 162–164 des Bundesgesetzes vom 14. Dezember 1990[^14] über die direkte Bundessteuer festlegt.
 
 ###### Art. 126 Veranlagung und Erhebung der kantonalen Abgabe (Art. 123 Abs. 2 BGS)
 
@@ -1317,11 +1323,11 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 2 geregelt.
 
 ###### Art. 129 Altrechtliche Spielsperren
 
-Personen, die in Anwendung von Artikel 22 Absatz 1 Buchstaben a und b und Absatz 4 des Spielbankengesetzes vom 18. Dezember 1998[^14] (SBG) im Register der Spielbanken über die Spielsperren nach Artikel 22 Absatz 5 SBG eingetragen sind, werden in das Register der gesperrten Personen nach Artikel 82 BGS eingetragen.
+Personen, die in Anwendung von Artikel 22 Absatz 1 Buchstaben a und b und Absatz 4 des Spielbankengesetzes vom 18. Dezember 1998[^15] (SBG) im Register der Spielbanken über die Spielsperren nach Artikel 22 Absatz 5 SBG eingetragen sind, werden in das Register der gesperrten Personen nach Artikel 82 BGS eingetragen.
 
 ###### Art. 130 Altrechtlich qualifizierte Geschicklichkeitsspielautomaten
 
-Geschicklichkeitsspielautomaten, die gestützt auf das SBG[^15] von der ESBK rechtskräftig als solche qualifiziert worden sind, gelten als automatisiert durchgeführte Geschicklichkeitsspiele nach dem BGS.
+Geschicklichkeitsspielautomaten, die gestützt auf das SBG[^16] von der ESBK rechtskräftig als solche qualifiziert worden sind, gelten als automatisiert durchgeführte Geschicklichkeitsspiele nach dem BGS.
 
 ###### Art. 131 Inkrafttreten
 
@@ -1330,7 +1336,7 @@ Geschicklichkeitsspielautomaten, die gestützt auf das SBG[^15] von der ESBK rec
 Diese Verordnung tritt unter Vorbehalt von Absatz 2 mit folgenden Ausnahmen am 1. Januar 2019 in Kraft:
 
 - a. Die Artikel 92–95 treten am 1. Juli 2019 in Kraft.
-- b. Die Artikel 41*a* und 41*c* von Anhang 2 Ziffer II 3 treten gleichzeitig mit den Artikeln 11 Absatz 1, 16 Absatz 2<sup>bis</sup> Buchstabe a<sup>bis</sup>, 20*a*, 38 Absatz 3 und 64 Absatz 1 Buchstabe d der Änderung vom 28. September 2018[^16] des Verrechnungssteuergesetzes vom 13. Oktober 1965[^17] in Kraft.
+- b. Die Artikel 41*a* und 41*c* von Anhang 2 Ziffer II 3 treten gleichzeitig mit den Artikeln 11 Absatz 1, 16 Absatz 2<sup>bis</sup> Buchstabe a<sup>bis</sup>, 20*a*, 38 Absatz 3 und 64 Absatz 1 Buchstabe d der Änderung vom 28. September 2018[^17] des Verrechnungssteuergesetzes vom 13. Oktober 1965[^18] in Kraft.
 
 <sup>2</sup> Erfolgt die Erwahrung der Ergebnisse der Volksabstimmung vom 10. Juni 2018 erst nach dem 24. Dezember 2018, so tritt diese Verordnung mit folgenden Ausnahmen am 1. Januar 2020 in Kraft: Die Artikel 41*a* und 41*c* von Anhang 2 Ziffer II 3 treten gleichzeitig mit den Artikeln 11 Absatz 1, 16 Absatz 2<sup>bis</sup> Buchstabe a<sup>bis</sup>, 20*a*, 38 Absatz 3 und 64 Absatz 1 Buchstabe d der Änderung des Verrechnungssteuergesetzes vom 28. September 2018 in Kraft.
 
@@ -1359,14 +1365,14 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 27. Mai 1924[^18] zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten;
-- 2. Spielbankenverordnung vom 24. September 2004[^19].
+- 1. Verordnung vom 27. Mai 1924[^19] zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten;
+- 2. Spielbankenverordnung vom 24. September 2004[^20].
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^20]
+…[^21]
 
 [^1]: SR 935.51
 [^2]: SR 946.231
@@ -1376,15 +1382,16 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^6]: SR 235.1
 [^7]: Fassung gemäss Anhang 2 Ziff. II 134 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^8]: SR 415.0
-[^9]: Ausdruck gemäss Anhang Ziff. 1 der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^10]: SR 152.1
-[^11]: SR 172.041.1
-[^12]: SR 0.415.4
-[^13]: SR 642.11
-[^14]: [AS 2000 677; 2006 2197 Anhang Ziff. 133, 5599 Ziff. I 15. AS 2018 5103 Anhang Ziff. I 2]
+[^9]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 799).
+[^10]: Ausdruck gemäss Anhang Ziff. 1 der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^11]: SR 152.1
+[^12]: SR 172.041.1
+[^13]: SR 0.415.4
+[^14]: SR 642.11
 [^15]: [AS 2000 677; 2006 2197 Anhang Ziff. 133, 5599 Ziff. I 15. AS 2018 5103 Anhang Ziff. I 2]
-[^16]: BBl 2018 6047
-[^17]: SR 642.21
-[^18]: [BS 10 267; AS 1948 1173 Art. 1; 1997 2779 Ziff. II 63; 2006 4705 Ziff. II 105; 2007 4477 Ziff. IV 79; 2011 4913 Art. 4]
-[^19]: [AS 2004 4395; 2007 3989 Anhang Ziff. II 9, 4477 Ziff. IV 80; 2009 5037; 2010 5545; 2015 4019 Anhang Ziff. 4; 2017 27]
-[^20]: Die Änderungen können unter AS 2018 5155 konsultiert werden.
+[^16]: [AS 2000 677; 2006 2197 Anhang Ziff. 133, 5599 Ziff. I 15. AS 2018 5103 Anhang Ziff. I 2]
+[^17]: BBl 2018 6047
+[^18]: SR 642.21
+[^19]: [BS 10 267; AS 1948 1173 Art. 1; 1997 2779 Ziff. II 63; 2006 4705 Ziff. II 105; 2007 4477 Ziff. IV 79; 2011 4913 Art. 4]
+[^20]: [AS 2004 4395; 2007 3989 Anhang Ziff. II 9, 4477 Ziff. IV 80; 2009 5037; 2010 5545; 2015 4019 Anhang Ziff. 4; 2017 27]
+[^21]: Die Änderungen können unter AS 2018 5155 konsultiert werden.

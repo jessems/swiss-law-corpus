@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Ordinanza del 7 novembre 2018 sui giochi in denaro (OGD)"
 short: "OGD"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-796-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-796-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui giochi in denaro
 
 (OGD)
 
-del 7 novembre 2018 (Stato 1° settembre 2023)
+del 7 novembre 2018 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -947,6 +947,12 @@ Per le persone escluse dal gioco secondo l’articolo 80 LGD, la casa da gioco o
 
 <sup>4</sup> Le persone escluse dal gioco possono contestare presso la casa da gioco o presso l’organizzatore di giochi di grande estensione l’iscrizione nel registro di dati che le riguardano.
 
+###### Art. 85a[^9] Trasmissione dei dati e competenza in caso di cessazione dell’attività di una casa da gioco o di un organizzatore di giochi di grande estensione
+
+<sup>1</sup> Se una casa da gioco o un organizzatore di giochi di grande estensione cessa la propria attività, i dati che ha iscritto nel registro delle persone escluse sono trasmessi alla casa da gioco o all’organizzatore di lotterie e scommesse sportive avente la sede più vicina.
+
+<sup>2</sup> Le richieste di revoca dell’esclusione dal gioco secondo l’articolo 81 LGD sono trattate dalla casa da gioco o dall’organizzatore di lotterie e scommesse sportive cui sono stati trasmessi i dati.
+
 ###### Art. 86 Rapporto sulle misure di protezione sociale (art. 84 LGD)
 
 <sup>1</sup> L’autorità di vigilanza competente controlla il rapporto di cui all’articolo 84 LGD e verifica se dallo stesso si desume che le misure adottate dalla casa da gioco o dall’organizzatore di giochi di grande estensione per proteggere i giocatori sono efficaci. A tal fine può ricorrere a esperti esterni.
@@ -1009,7 +1015,7 @@ L’organizzatore di giochi in linea mette a disposizione del giocatore, in modo
 
 ###### Art. 92 Termine per il blocco
 
-I fornitori di servizi d’accesso a Internet[^9] bloccano l’accesso alle offerte di gioco comunicate dalla CFCG e dall’Autorità intercantonale al più tardi entro cinque giorni lavorativi.
+I fornitori di servizi d’accesso a Internet[^10] bloccano l’accesso alle offerte di gioco comunicate dalla CFCG e dall’Autorità intercantonale al più tardi entro cinque giorni lavorativi.
 
 ###### Art. 93 Metodo di blocco
 
@@ -1085,7 +1091,7 @@ Può in particolare trattare i seguenti dati personali, compresi i dati degni di
 
 <sup>3</sup> La CFCG garantisce che i dati conservati in forma elettronica o cartacea siano protetti adeguatamente.
 
-<sup>4</sup> Trascorso il termine di cui al capoverso 1, la CFCG garantisce la distruzione dei dati. Sono fatte salve le disposizioni della legge federale del 26 giugno 1998[^10] sull’archiviazione.
+<sup>4</sup> Trascorso il termine di cui al capoverso 1, la CFCG garantisce la distruzione dei dati. Sono fatte salve le disposizioni della legge federale del 26 giugno 1998[^11] sull’archiviazione.
 
 ###### Art. 99 Registro
 
@@ -1142,7 +1148,7 @@ La CFCG può riscuotere un supplemento degli emolumenti fino al 50 per cento per
 
 ###### Art. 108 Scadenza, interessi e prescrizione
 
-La scadenza, gli interessi e la prescrizione sono retti per analogia dall’ordinanza generale dell’8 settembre 2004[^11] sugli emolumenti.
+La scadenza, gli interessi e la prescrizione sono retti per analogia dall’ordinanza generale dell’8 settembre 2004[^12] sugli emolumenti.
 
 ## Sezione 4: Autorità intercantonale di vigilanza e d’esecuzione
 
@@ -1152,7 +1158,7 @@ Per scopi di ricerca e su domanda motivata, l’Autorità intercantonale rende a
 
 ###### Art. 110 Lotta contro la manipolazione di competizioni sportive
 
-<sup>1</sup> L’Autorità intercantonale è designata quale piattaforma nazionale secondo l’articolo 13 della Convenzione del Consiglio d’Europa del 18 settembre 2014[^12] sulla manipolazione delle competizioni sportive.
+<sup>1</sup> L’Autorità intercantonale è designata quale piattaforma nazionale secondo l’articolo 13 della Convenzione del Consiglio d’Europa del 18 settembre 2014[^13] sulla manipolazione delle competizioni sportive.
 
 <sup>2</sup> Quale piattaforma informativa riceve le informazioni sulla lotta contro la manipolazione di competizioni sportive, in particolare su scommesse atipiche o sospette, le raccoglie, le tratta e le trasmette conformemente all’articolo 73.
 
@@ -1291,7 +1297,7 @@ Per consentire la verifica del prodotto lordo dei giochi in linea, le case da gi
 
 <sup>2</sup> A partire dall’esigibilità della tassa, sugli acconti e sulle tasse riscossi in eccesso è concesso un interesse rimunerativo sulle eccedenze d’imposta da restituire.
 
-<sup>3</sup> Le aliquote degli interessi di mora e degli interessi rimunerativi sulle eccedenze d’imposta da restituire corrispondono alle aliquote stabilite dal Dipartimento federale delle finanze in virtù degli articoli 162–164 della legge federale del 14 dicembre 1990[^13] sull’imposta federale diretta.
+<sup>3</sup> Le aliquote degli interessi di mora e degli interessi rimunerativi sulle eccedenze d’imposta da restituire corrispondono alle aliquote stabilite dal Dipartimento federale delle finanze in virtù degli articoli 162–164 della legge federale del 14 dicembre 1990[^14] sull’imposta federale diretta.
 
 ###### Art. 126 Tassazione e riscossione della tassa cantonale (art. 123 cpv. 2 LGD)
 
@@ -1319,11 +1325,11 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 129 Esclusioni dal gioco secondo il vecchio diritto
 
-Le persone, che, in applicazione dell’articolo 22 capoverso 1 lettere a e b e capoverso 4 della legge del 18 dicembre 1998[^14] sulle case da gioco (LCG), sono iscritte nel registro delle persone escluse dal gioco allestito dalle case da gioco ai sensi dell’articolo 22 capoverso 5 LCG, sono iscritte nel registro delle persone escluse dal gioco secondo l’articolo 82 LGD.
+Le persone, che, in applicazione dell’articolo 22 capoverso 1 lettere a e b e capoverso 4 della legge del 18 dicembre 1998[^15] sulle case da gioco (LCG), sono iscritte nel registro delle persone escluse dal gioco allestito dalle case da gioco ai sensi dell’articolo 22 capoverso 5 LCG, sono iscritte nel registro delle persone escluse dal gioco secondo l’articolo 82 LGD.
 
 ###### Art. 130 Apparecchi automatici per i giochi di destrezza qualificati secondo il vecchio diritto
 
-Gli apparecchi automatici per i giochi di destrezza qualificati in modo definitivo dalla CFCG in virtù della LCG[^15] sono considerati giochi di destrezza automatizzati ai sensi della LGD.
+Gli apparecchi automatici per i giochi di destrezza qualificati in modo definitivo dalla CFCG in virtù della LCG[^16] sono considerati giochi di destrezza automatizzati ai sensi della LGD.
 
 ###### Art. 131 Entrata in vigore
 
@@ -1332,7 +1338,7 @@ Gli apparecchi automatici per i giochi di destrezza qualificati in modo definiti
 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2019, eccettuate le seguenti disposizioni:
 
 - a. gli articoli 92–95 entrano in vigore il 1° luglio 2019;
-- b. gli articoli 41*a* e 41*c* dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2<sup>bis</sup> lettera a<sup>bis</sup>, 20*a*, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 2018[^16] della legge federale del 13 ottobre 1965[^17] sull’imposta preventiva.
+- b. gli articoli 41*a* e 41*c* dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2<sup>bis</sup> lettera a<sup>bis</sup>, 20*a*, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 2018[^17] della legge federale del 13 ottobre 1965[^18] sull’imposta preventiva.
 
 <sup>2</sup> Se i risultati della votazione del 10 giugno 2018 sono omologati soltanto dopo il 24 dicembre 2018, la presente ordinanza entra in vigore il 1° gennaio 2020, eccettuate le seguenti disposizioni: gli articoli 41*a* e 41*c* dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2<sup>bis</sup> lettera a<sup>bis</sup>, 20*a*, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 2018 della legge federale del 13 ottobre 1965 sull’imposta preventiva.
 
@@ -1361,14 +1367,14 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 27 maggio 1924[^18] relativa alla legge federale concernente le lotterie e le scommesse professionalmente organizzate;
-- 2. l’ordinanza del 24 settembre 2004[^19] sulle case da gioco.
+- 1. l’ordinanza del 27 maggio 1924[^19] relativa alla legge federale concernente le lotterie e le scommesse professionalmente organizzate;
+- 2. l’ordinanza del 24 settembre 2004[^20] sulle case da gioco.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^20]
+...[^21]
 
 [^1]: RU 2018 5155 RS 935.51
 [^2]: RS 946.231
@@ -1378,15 +1384,16 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^6]: RS 235.1
 [^7]: Nuovo testo giusta l’all. 2 n. II 134 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^8]: RS 415.0
-[^9]: Nuova espr. giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183). Di detta mod. é tenuto conto in tutto il presente testo.
-[^10]: RS 152.1
-[^11]: RS 172.041.1
-[^12]: RS 0.415.4
-[^13]: RS 642.11
-[^14]: [RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+[^9]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 799).
+[^10]: Nuova espr. giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183). Di detta mod. é tenuto conto in tutto il presente testo.
+[^11]: RS 152.1
+[^12]: RS 172.041.1
+[^13]: RS 0.415.4
+[^14]: RS 642.11
 [^15]: [RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
-[^16]: FF 2018 5121
-[^17]: RS 642.21
-[^18]: [CS 10 262; RU 1948 1135 art. 1, 1997 2779 n. II 63, 2006 4705 n. II 105, 2007 4477 n. IV 79, 2011 4913 art. 4]
-[^19]: [RU 2004 4395, 2007 3989 all. n. II 9 n. IV 80, 2009 5037, 2010 5545, 2015 4019 all. n. 4, 2017 27]
-[^20]: Le mod. possono essere consultate alla RU 2018 5155.
+[^16]: [RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+[^17]: FF 2018 5121
+[^18]: RS 642.21
+[^19]: [CS 10 262; RU 1948 1135 art. 1, 1997 2779 n. II 63, 2006 4705 n. II 105, 2007 4477 n. IV 79, 2011 4913 art. 4]
+[^20]: [RU 2004 4395, 2007 3989 all. n. II 9 n. IV 80, 2009 5037, 2010 5545, 2015 4019 all. n. 4, 2017 27]
+[^21]: Le mod. possono essere consultate alla RU 2018 5155.
