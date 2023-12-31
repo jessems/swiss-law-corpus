@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "291.150"
 title: "Dekret über die Entschädigung der Anwälte"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/291.150/versions/2915/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/291.150/versions/3625/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/137"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Entschädigung der Anwälte
 
 (Anwaltstarif)
 
-Vom 10.11.1987 (Stand 01.01.2021)
+Vom 10.11.1987 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -143,21 +143,21 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Der Stundenansatz beträgt in der Regel Fr. 220.– und kann in einfachen Fällen bis auf Fr. 180.– reduziert und in schwierigen Fällen bis auf Fr. 250.– erhöht werden. Auslagen und Mehrwertsteuer werden separat entschädigt. \*
+<sup>2<sup>bis</sup></sup> Der Stundenansatz beträgt in der Regel Fr. 240.– und kann in einfachen Fällen bis auf Fr. 200.– reduziert und in schwierigen Fällen bis auf Fr. 270.– erhöht werden. Auslagen und Mehrwertsteuer werden separat entschädigt. \*
 
 <sup>2<sup>ter</sup></sup> Beim Einsatz von Anwaltspraktikantinnen und -praktikanten wird der Stundenansatz gemäss Absatz 2<sup>bis</sup> angemessen reduziert. \*
 
 <sup>3</sup> Die Entschädigung in Strafsachen gilt auch für die Vertretung der Privatklägerschaft. \*
 
-<sup>3<sup>bis</sup></sup> Bei der amtlichen Verteidigung und der unentgeltlichen Vertretung der Privatklägerschaft beträgt der Stundenansatz in der Regel Fr. 200.– und kann in einfachen Fällen bis auf Fr. 180.– reduziert werden. Auslagen und Mehrwertsteuer werden separat entschädigt. \*
+<sup>3<sup>bis</sup></sup> Bei der amtlichen Verteidigung und der unentgeltlichen Vertretung der Privatklägerschaft beträgt der Stundenansatz in der Regel Fr. 220.– und kann in einfachen Fällen bis auf Fr. 200.– reduziert werden. Auslagen und Mehrwertsteuer werden separat entschädigt. \*
 
-<sup>3<sup>ter</sup></sup> Der amtlichen Verteidigung ist auf Gesuch hin eine Akontozahlung auszurichten, wenn die amtliche Vertretung zwölf Monate gedauert hat und der Honoraraufwand mindestens Fr. 10'000.– beträgt. Die Verfahrensleitung legt die Höhe der Akontozahlung durch Verfügung fest. \*
+<sup>3<sup>ter</sup></sup> … \*
 
-<sup>3<sup>quater</sup></sup> Die amtliche Verteidigung hat ein Nachforderungsrecht gemäss Art. 135 Abs. 4 lit. b StPO. Der nachforderbare Betrag ergibt sich aus der Differenz zwischen der amtlichen Entschädigung und dem Honorar gemäss Anwaltstarif. \*
+<sup>3<sup>quater</sup></sup> … \*
 
-<sup>3<sup>quinquies</sup></sup> Das Honorar gemäss Absatz 3<sup>quater</sup> wird auf Gesuch hin im Nachentscheidverfahren gemäss den Art. 363–365 StPO durch Urteil oder Verfügung festgesetzt. Liegt die Zuständigkeit bei der Staatsanwaltschaft, erfolgt die Festsetzung durch die Oberstaatsanwaltschaft. \*
+<sup>3<sup>quinquies</sup></sup> … \*
 
-<sup>4</sup> Die Tätigkeiten des Anwaltes der ersten Stunde werden nach den Ansätzen in Absatz 2<sup>bis</sup> durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist. Art. 135 Abs. 4 und 5 StPO gelten sinngemäss. \*
+<sup>4</sup> Die Tätigkeiten des Anwaltes der ersten Stunde werden gemäss den Ansätzen in Absatz 2<sup>bis</sup> durch den Kanton entschädigt, wenn sich nach einer vorläufigen Festnahme durch die Polizei erweist, dass keine amtliche Verteidigung zu gewähren ist oder ein anderer Anwalt mit der amtlichen Verteidigung beauftragt wird. Art. 135 Abs. 4 und 5 StPO gelten sinngemäss. \*
 
 # 4. Unentgeltliche Rechtsvertretung \*
 
@@ -189,7 +189,7 @@ beschliesst:
 
 <sup>1</sup> Neben der Entschädigung sind dem Anwalt sämtliche notwendigen Auslagen (Gerichts- und Betreibungskosten, Vorschüsse, Reisespesen, Porti, Telefon-, Telex- und Telefaxgebühren, Kopien usw.) zu ersetzen. Die Entscheidbehörde kann für den Auslagenersatz eine Pauschale festsetzen. \*
 
-<sup>2</sup> Die Entschädigung für jeden gefahrenen Kilometer wird gemäss Verordnung über die Entschädigung von Funktionären des Staates für die Benützung von Privatautomobilen und Privatmotorrädern zu Dienstfahrten (Autoverordnung) vom 18. Dezember 1972[^4] verrechnet.
+<sup>2</sup> Die Entschädigung für jeden gefahrenen Kilometer wird gemäss Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen (Spesenverordnung, SpesenV) vom 31. Januar 2001[^4] verrechnet. \*
 
 <sup>3</sup> Die Entschädigung für eine kopierte Seite beträgt Fr. –.50. \*
 
@@ -330,6 +330,13 @@ Bd. 12 S. 466
 | 15.09.2020 | 01.01.2021 | § 9 Abs. 3<sup>quinquies</sup> | eingefügt | 2020/15-10 |
 | 15.09.2020 | 01.01.2021 | § 12 Abs. 1 | geändert | 2020/15-10 |
 | 15.09.2020 | 01.01.2021 | § 12 Abs. 2 | aufgehoben | 2020/15-10 |
+| 19.09.2023 | 01.01.2024 | § 9 Abs. 2<sup>bis</sup> | geändert | 2023/10-09 |
+| 19.09.2023 | 01.01.2024 | § 9 Abs. 3<sup>bis</sup> | geändert | 2023/10-09 |
+| 19.09.2023 | 01.01.2024 | § 9 Abs. 3<sup>ter</sup> | aufgehoben | 2023/10-09 |
+| 19.09.2023 | 01.01.2024 | § 9 Abs. 3<sup>quater</sup> | aufgehoben | 2023/10-09 |
+| 19.09.2023 | 01.01.2024 | § 9 Abs. 3<sup>quinquies</sup> | aufgehoben | 2023/10-09 |
+| 19.09.2023 | 01.01.2024 | § 9 Abs. 4 | geändert | 2023/10-09 |
+| 19.09.2023 | 01.01.2024 | § 13 Abs. 2 | geändert | 2023/10-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -393,14 +400,20 @@ Bd. 12 S. 466
 | § 9 Abs. 2 | 26.08.2003 | 01.01.2004 | eingefügt | 2003 S. 303 |
 | § 9 Abs. 2 | 10.05.2011 | 01.07.2011 | aufgehoben | 2011/3-26 |
 | § 9 Abs. 2<sup>bis</sup> | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-26 |
+| § 9 Abs. 2<sup>bis</sup> | 19.09.2023 | 01.01.2024 | geändert | 2023/10-09 |
 | § 9 Abs. 2<sup>ter</sup> | 08.12.2015 | 01.01.2016 | eingefügt | 2015/6-33 |
 | § 9 Abs. 3 | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-26 |
 | § 9 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | 2015/6-33 |
 | § 9 Abs. 3<sup>bis</sup> | 08.12.2015 | 01.01.2016 | eingefügt | 2015/6-33 |
+| § 9 Abs. 3<sup>bis</sup> | 19.09.2023 | 01.01.2024 | geändert | 2023/10-09 |
 | § 9 Abs. 3<sup>ter</sup> | 15.09.2020 | 01.01.2021 | eingefügt | 2020/15-10 |
+| § 9 Abs. 3<sup>ter</sup> | 19.09.2023 | 01.01.2024 | aufgehoben | 2023/10-09 |
 | § 9 Abs. 3<sup>quater</sup> | 15.09.2020 | 01.01.2021 | eingefügt | 2020/15-10 |
+| § 9 Abs. 3<sup>quater</sup> | 19.09.2023 | 01.01.2024 | aufgehoben | 2023/10-09 |
 | § 9 Abs. 3<sup>quinquies</sup> | 15.09.2020 | 01.01.2021 | eingefügt | 2020/15-10 |
+| § 9 Abs. 3<sup>quinquies</sup> | 19.09.2023 | 01.01.2024 | aufgehoben | 2023/10-09 |
 | § 9 Abs. 4 | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-26 |
+| § 9 Abs. 4 | 19.09.2023 | 01.01.2024 | geändert | 2023/10-09 |
 | Titel 4. | 10.05.2011 | 01.07.2011 | geändert | 2011/3-26 |
 | § 10 Abs. 1 | 10.05.2011 | 01.07.2011 | geändert | 2011/3-26 |
 | § 10 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | 2015/6-33 |
@@ -414,6 +427,7 @@ Bd. 12 S. 466
 | § 12a | 10.11.1998 | 01.01.1999 | eingefügt | 1998 S. 264 |
 | § 13 Abs. 1 | 26.08.2003 | 01.01.2004 | geändert | 2003 S. 303 |
 | § 13 Abs. 1 | 10.05.2011 | 01.07.2011 | geändert | 2011/3-26 |
+| § 13 Abs. 2 | 19.09.2023 | 01.01.2024 | geändert | 2023/10-09 |
 | § 13 Abs. 3 | 20.12.2000 | 01.02.2001 | geändert | 2001 S. 12 |
 | § 14 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 14 Abs. 2 | 26.08.2003 | 01.01.2004 | geändert | 2003 S. 303 |
@@ -426,7 +440,7 @@ Bd. 12 S. 466
 [^1]: SR 272
 [^2]: SR 312.0
 [^3]: SAR 290.100
-[^4]: AGS Bd. 8 S. 414; aufgehoben (AGS 2001 S. 20)
+[^4]: SAR 165.171
 [^5]: AGS Bd. 3 S. 607; Bd. 5 S. 245
 [^6]: AGS Bd. 8 S. 71
 [^7]: AGS Bd. 10 S. 345
