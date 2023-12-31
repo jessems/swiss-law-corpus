@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer)"
 short: "LATer"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230901-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2001-422-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui medicamenti e i dispositivi medici
 
 (Legge sugli agenti terapeutici, LATer)
 
-del 15 dicembre 2000 (Stato 1° settembre 2023)
+del 15 dicembre 2000 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -321,7 +321,7 @@ L’Istituto prevede una procedura semplificata d’omologazione per le richiest
 - a. detto medicamento corrisponde alle medesime esigenze poste ai medicamenti già omologati in Svizzera, in particolare a quelle in materia di caratterizzazione del prodotto e di informazione sul medicamento di cui all’articolo 11;
 - b. tale altro richiedente dell’immissione in commercio è in grado di garantire in modo durevole che i medicamenti omologati da lui distribuiti adempiono le medesime esigenze di sicurezza e di qualità poste al primo richiedente.
 
-<sup>3</sup> ...[^58]
+<sup>3</sup> Per i medicamenti oggetto di importazioni parallele, nell’ambito della procedura di omologazione l’Istituto prevede agevolazioni per quanto concerne le esigenze in materia di caratterizzazione del prodotto e di informazione sul medicamento.[^58]
 
 ###### Art. 14a[^59] Domanda di omologazione con procedura semplificata
 
@@ -1987,7 +1987,7 @@ I seguenti testi di legge sono modificati come segue:
 [^55]: Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^56]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^57]: Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
-[^58]: Abrogato dal n. II della LF del 19 dic. 2008, con effetto dal 1° lug. 2007 (RU 2009 2615; FF 2008 247).
+[^58]: Nuovo testo giusta l’all. n. 1 della LF del 30 set. 2022 (Misure di contenimento dei costi – Pacchetto 1b), in vigore dal 1° gen. 2024 (RU 2023 630; FF 2019 4981).
 [^59]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^60]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^61]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).

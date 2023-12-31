@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Federal Act of 15 December 2000 on Medicinal Products and Medical Devices (Therapeutic Products Act, TPA)"
 short: "TPA"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230901-en-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2001-422-20240101-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Medicinal Products and Medical Devices
 
 (Therapeutic Products Act, TPA)
 
-of 15 December 2000 (Status as of 1 September 2023)
+of 15 December 2000 (Status as of 1 January 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -324,7 +324,7 @@ The Agency shall make provision for a simplified authorisation procedure in the 
 - a. if the medicinal product satisfies the same requirements as the medicinal product already authorised in Switzerland, in particular in regard to the labelling and the medical information mentioned in Article 11;
 - b. if the other person responsible for placing the medicinal product on the market can continue to guarantee that all the authorised medicinal products that he distributes fulfil the same requirements of safety and quality as those of the first applicant.
 
-<sup>3</sup> …[^57]
+<sup>3</sup> As part of the authorisation procedure for medicinal products that are imported as parallel imports, the Agency shall make provision for simplified rules with regard to labelling and the information supplied about the medicinal product.[^57]
 
 ###### Art. 14a[^58] Application for a marketing authorisation under the simplified authorisation procedure
 
@@ -1077,7 +1077,7 @@ Any person manufacturing or distributing ready-to-use therapeutic products must 
 
 <sup>2</sup> Any person manufacturing or distributing therapeutic products must furthermore notify the Agency of any quality defects and any further findings and assessments which could influence the basis of evaluation.
 
-<sup>3</sup> Any person who professionally dispenses therapeutic products or administers them to humans or animals or who is entitled to do so as medical personnel must notify the Agency of any serious and previously unknown adverse effects and incidents, observations of other serious and previously unknown facts or quality defects that are of significance for drug safety.[^138]
+<sup>3</sup> Any person who professionally dispenses therapeutic products or administers them to humans or animals or who is entitled to do so as medical personnel must notify the Agency of any serious or previously unknown adverse effects and incidents, observations of other serious or previously unknown facts or quality defects that are of significance for drug safety.[^138]
 
 3<sup>bis</sup> Any person who manufactures or places on the market therapeutic products must report to the Agency any suspicion of illegal trading in therapeutic products by third parties that come to its knowledge in connection with its activities, its products or their components.[^139]
 
@@ -1989,7 +1989,7 @@ The following enactments are amended as follows:
 [^54]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^55]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^56]: Amended by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010 (AS 2008 4873, 2010 4027; BBl 2007 2393).
-[^57]: Repealed by No II of the FA of 19 Dec. 2008, with effect from 1 July 2009 (AS 2009 2615; BBl 2008 303).
+[^57]: Amended by Annex No 1 of the FA of 30 Sept. 2022 (Cost Containment Measures – Package 1b), in force since 1 Jan. 2024 (AS 2023 630; BBl 2019 6071).
 [^58]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^59]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^60]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
@@ -2204,4 +2204,4 @@ The following enactments are amended as follows:
 [^269]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^270]: FCD of 28 Sept. 2001.
 [^271]: [AS 1990 570]
-[^272]: The amendments may be consulted under AS 2001 2790.
+[^272]: The amendments may be consulted under AS 2001 2790..
