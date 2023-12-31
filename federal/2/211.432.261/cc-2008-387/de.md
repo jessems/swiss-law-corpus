@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/387"
 title: "Verordnung vom 21. Mai 2008 über die Ingenieur-Geometerinnen und Ingenieur-Geometer (Geometerverordnung, GeomV)"
 short: "GeomV"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2008-387-20230123-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-387-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ingenieur-Geometerinnen und <br>Ingenieur-Geometer
 
 (Geometerverordnung, GeomV)
 
-vom 21. Mai 2008 (Stand am 23. Januar 2023)
+vom 21. Mai 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -327,6 +327,19 @@ Die im Geometerregister eingetragenen Ingenieur-Geometerinnen und -Geometer habe
 
 <sup>3</sup> Absatz 1 Buchstaben f und j gelten nicht für Personen nach Absatz 2, die Funktionen der Vermessungsaufsicht ausüben.
 
+###### Art. 22a[^4] Ausstand
+
+<sup>1</sup>
+
+Die im Geometerregister eingetragenen Ingenieur-Geometerinnen und -Geometer treten bei der Bearbeitung von Geschäften in den Ausstand, an denen:
+
+- a. sie unmittelbar ein eigenes Interesse haben;
+- b. ihre Ehefrau, ihr Ehemann, ihre eingetragene Partnerin, ihr eingetragener Partner oder eine Person, zu der sie in einem engen Verwandtschafts-, Schwägerschafts-, Pflicht- oder Abhängigkeitsverhältnis stehen, ein unmittelbares Interesse haben.
+
+<sup>2</sup> Weitergehende Regelungen für Personen, die Arbeiten der amtlichen Vermessung als Angestellte im öffentlichen Dienst ausüben, bleiben vorbehalten.
+
+<sup>3</sup> Wenn die Zuständigkeit nicht anderweitig geregelt ist, entscheidet die Geometerkommission über einen bestrittenen Ausstand.
+
 ###### Art. 23 Inspektionsrecht
 
 Die Geometerkommission kann jederzeit Inspektionen durchführen. Sie kann diese Aufgabe im Einzelfall an die für die Vermessungsaufsicht zuständige kantonale Behörde übertragen.
@@ -390,13 +403,13 @@ Bei Verletzung der Berufspflichten oder Verweigerung des Inspektionsrechts kann 
 
 # 6. Abschnitt: Geometerkommission
 
-###### Art. 29 …[^4]
+###### Art. 29 …[^5]
 
 <sup>1</sup> Zur Erfüllung der Aufgaben nach Artikel 41 Absatz 2 GeoIG und nach dieser Verordnung wird eine Eidgenössische Kommission für Ingenieur-Geometerinnen und ‑Geometer (Geometerkommission) eingesetzt.
 
-<sup>2</sup> Die Kommission ist beschlussfähig, wenn mindestens fünf Mitglieder anwesend sind.[^5]
+<sup>2</sup> Die Kommission ist beschlussfähig, wenn mindestens fünf Mitglieder anwesend sind.[^6]
 
-###### Art. 30–34[^6]
+###### Art. 30–34[^7]
 
 # 7. Abschnitt: Gebühren
 
@@ -427,7 +440,7 @@ Gebühren sind innert 30 Tagen seit Rechnungsstellung zu bezahlen.
 
 ###### Art. 39 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^7].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^8].
 
 # 8. Abschnitt: Schlussbestimmungen
 
@@ -435,8 +448,8 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 Folgende Verordnungen werden aufgehoben:
 
-- a. Verordnung vom 16. November 1994[^8] über das eidgenössische Patent für Ingenieur-Geometerinnen und -Geometer;
-- b. Verordnung vom 6. Oktober 1980[^9] über Prüfungsgebühren für Vermessungstechniker.
+- a. Verordnung vom 16. November 1994[^9] über das eidgenössische Patent für Ingenieur-Geometerinnen und -Geometer;
+- b. Verordnung vom 6. Oktober 1980[^10] über Prüfungsgebühren für Vermessungstechniker.
 
 ###### Art. 41 Übergangsbestimmungen
 
@@ -457,9 +470,10 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^1]: SR 510.62
 [^2]: Fassung gemäss Anhang 10 Ziff. II 10 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
 [^3]: Fassung gemäss Anhang 10 Ziff. II 10 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^4]: Aufgehoben durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
-[^5]: Eingefügt durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^6]: Aufgehoben durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
-[^7]: SR 172.041.1
-[^8]: [AS 1995 881; 1997 1678; 2005 1095; 2006 4705 Ziff. II 20]
-[^9]: [AS 1980 1517]
+[^4]: Eingefügt durch Anhang Ziff. 2 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^5]: Aufgehoben durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
+[^6]: Eingefügt durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^7]: Aufgehoben durch Ziff. I 4.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
+[^8]: SR 172.041.1
+[^9]: [AS 1995 881; 1997 1678; 2005 1095; 2006 4705 Ziff. II 20]
+[^10]: [AS 1980 1517]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/387"
 title: "Ordonnance du 21 mai 2008 concernant les ingénieurs géomètres (Ordonnance sur les géomètres, OGéom)"
 short: "OGéom"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2008-387-20230123-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/387/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-387-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les ingénieurs géomètres
 
 (Ordonnance sur les géomètres, OGéom)
 
-du 21 mai 2008 (État le 23 janvier 2023)
+du 21 mai 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -324,6 +324,19 @@ Les ingénieurs géomètres inscrits au registre des géomètres sont soumis aux
 
 <sup>3</sup> L’al. 1, let. f et j, ne s’applique pas aux personnes visées à l’al. 2, qui exercent des fonctions de surveillance de la mensuration officielle.
 
+###### Art. 22a[^4] Récusation
+
+<sup>1</sup>
+
+Les ingénieurs géomètres inscrits au registre des géomètres se récusent dès lors que les affaires à traiter présentent un intérêt direct:
+
+- a. pour eux-mêmes;
+- b. pour leur conjoint, leur partenaire enregistré ou pour une personne avec laquelle ils se trouvent dans un rapport étroit de parenté ou d’alliance, d’obligation ou de dépendance.
+
+<sup>2</sup> Sont réservées les dispositions plus strictes applicables aux personnes exécutant des travaux de la mensuration officielle en qualité d’employés du secteur public.
+
+<sup>3</sup> Les litiges en matière de récusation relèvent de la Commission des géomètres, pour autant que la compétence ne soit pas régie par d’autres dispositions.
+
 ###### Art. 23 Droit d’inspection
 
 La commission des géomètres peut procéder à des inspections à tout moment. Dans certains cas, elle peut déléguer cette tâche à l’autorité cantonale chargée de la surveillance de la mensuration officielle.
@@ -387,13 +400,13 @@ En cas de violation des obligations professionnelles ou de refus d’accorder le
 
 # Section 6 Commission des géomètres
 
-###### Art. 29 …[^4]
+###### Art. 29 …[^5]
 
 <sup>1</sup> Une commission fédérale des ingénieurs géomètres (commission des géomètres) est instituée pour accomplir les tâches visées à l’art. 41, al. 2, LGéo et dans la présente ordonnance.
 
-<sup>2</sup> Le quorum est atteint lorsque 5 membres au moins sont présents. [^5]
+<sup>2</sup> Le quorum est atteint lorsque 5 membres au moins sont présents. [^6]
 
-###### Art. 30 à 34[^6]
+###### Art. 30 à 34[^7]
 
 # Section 7 Émoluments
 
@@ -424,7 +437,7 @@ Les émoluments doivent être payés dans un délai de 30 jours à compter de la
 
 ###### Art. 39 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^7] s’appliquent, pour autant que la présente ordonnance ne contienne aucune disposition particulière.
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^8] s’appliquent, pour autant que la présente ordonnance ne contienne aucune disposition particulière.
 
 # Section 8 Dispositions finales
 
@@ -432,8 +445,8 @@ Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu
 
 Les ordonnances suivantes sont abrogées:
 
-- a. ordonnance du 16 novembre 1994 concernant le brevet fédéral d’ingénieur géomètre[^8];
-- b. ordonnance du 6 octobre 1980 concernant les émoluments perçus pour l’examen de technicien géomètre[^9].
+- a. ordonnance du 16 novembre 1994 concernant le brevet fédéral d’ingénieur géomètre[^9];
+- b. ordonnance du 6 octobre 1980 concernant les émoluments perçus pour l’examen de technicien géomètre[^10].
 
 ###### Art. 41 Dispositions transitoires
 
@@ -454,9 +467,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2008.
 [^1]: RS 510.62
 [^2]: Nouvelle teneur selon l’annexe 10 ch. II 10 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
 [^3]: Nouvelle teneur selon l’annexe 10 ch. II 10 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
-[^4]: Abrogé par le ch. I 4.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
-[^5]: Introduit par le ch. I 4.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^6]: Abrogés par le ch. I 4.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
-[^7]: RS 172.041.1
-[^8]: [RO 1995 881, 1997 1678, 2005 1095, 2006 4705 ch. II 20]
-[^9]: [RO 1980 1517]
+[^4]: Introduit par l’annexe ch. 2 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^5]: Abrogé par le ch. I 4.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
+[^6]: Introduit par le ch. I 4.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^7]: Abrogés par le ch. I 4.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), avec effet au 1er janv. 2012 (RO 2011 5227).
+[^8]: RS 172.041.1
+[^9]: [RO 1995 881, 1997 1678, 2005 1095, 2006 4705 ch. II 20]
+[^10]: [RO 1980 1517]
