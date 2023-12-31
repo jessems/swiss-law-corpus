@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7640/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/7982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la Feuille officielle
 
-du 21.12.2010 (version entrée en vigueur le 01.01.2023)
+du 21.12.2010 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,13 +29,17 @@ Arrête:
 
 ###### Art. 1 Forme
 
-<sup>1</sup> La Feuille officielle fait l'objet d'une publication sur papier ainsi que d'une publication sous forme électronique.
+<sup>1</sup> La Feuille officielle est publiée sous les formes suivantes:
+
+- a) en ligne sur internet;
+- b) au format PDF sur internet également;
+- c) sur papier.
 
 ###### Art. 2 Contenu
 
 <sup>1</sup> La Feuille officielle contient la publication des décisions et communications des autorités cantonales ainsi que des actes ou communications des autres autorités prescrits par la loi ou justifiés par un intérêt général suffisant; elle contient également de la publicité.
 
-<sup>2</sup> Sous réserve des limites fixées par la législation sur la protection des données, le contenu de la publication sous forme électronique est identique à celui de la publication sur papier.
+<sup>2</sup> Le contenu de la publication sur papier est identique à celui de la publication au format électronique.
 
 ###### Art. 3 Publicité commerciale
 
@@ -44,6 +48,8 @@ Arrête:
 - a) touchant le domaine politique, qu'il s'agisse d'élections, de votations ou de toute autre question;
 - b) contraires aux lois et règlements en vigueur;
 - c) contraires aux bonnes mœurs, à la décence ou à l'ordre public.
+
+<sup>2</sup> Les annonces publicitaires ne peuvent être publiées que dans la version imprimée et dans la version PDF.
 
 ###### Art. 4 Surveillance
 
@@ -58,32 +64,43 @@ Arrête:
 <sup>1</sup> Les prix pour la Feuille officielle sont les suivants:
 
 - a) Abonnement annuel papier: Fr. 97
-- b) Abonnement annuel numérique (version électronique + version e-paper): Fr. 78
-- c) Abonnement annuel combiné (papier + numérique): Fr. 97
-- d) Vente au numéro individuel de la version papier: Fr. 2
+- b) …
+- c) …
+- d) …
 
 <sup>2</sup> Le prix à payer pour les insertions dans la Feuille officielle est fixé en accord avec la Chancellerie d'Etat.
 
-<sup>3</sup> Le prix de vente des autres publications officielles est fixé par la Chancellerie d'Etat. Pour le Bulletin officiel des séances du Grand Conseil, il l'est sur la proposition du Secrétariat du Grand Conseil.
+<sup>3</sup> Le prix de vente des autres publications officielles est fixé par la Chancellerie d'Etat.
 
 ###### Art. 4c Gratuité
 
-<sup>1</sup> Obtiennent d'office un abonnement gratuit à la Feuille officielle:
+<sup>1</sup> Obtiennent, sur demande, un abonnement gratuit à la Feuille officielle sous forme imprimée:
 
-- a) les communes du canton ainsi que l'Association des communes fribourgeoises;
-- b) les préfectures et l'Autorité cantonale de la transparence, de la protection des données et de la médiation;
-- c) les autorités judiciaires du canton.
+- a) les autorités judiciaires du canton;
+- b) les préfectures;
+- c) les communes.
 
-<sup>2</sup> Obtiennent, sur demande, un abonnement gratuit à la Feuille officielle:
+###### Art. 4d Protection des données
 
-- a) les membres du Conseil d'Etat et du Grand Conseil;
-- b) le Secrétariat du Grand Conseil;
-- c) les personnes du canton élues aux Chambres fédérales;
-- d) les associations de communes et les agglomérations;
-- e) la Chancellerie fédérale, les tribunaux fédéraux et les offices fédéraux intéressés;
-- f) les universités suisses.
+<sup>1</sup> Une publication contenant des données personnelles ne doit pas être accessible en ligne au delà du délai défini par l'organe qui l'a effectuée.
 
-<sup>3</sup> Les Directions et leurs unités administratives reçoivent, sur demande, un abonnement numérique gratuit.
+<sup>2</sup> Chaque édition de la Feuille officielle au format PDF est accessible sur internet durant les 3 mois qui suivent sa parution; elle en est ensuite retirée. La fonction de recherche du site de la Feuille officielle ne doit pas s'étendre au contenu du fichier PDF.
+
+<sup>3</sup> Les requêtes ou contestations relatives au traitement de données personnelles dans la Feuille officielle doivent être adressées à l'organe qui a fait procéder à leur publication ou, à défaut, à la Chancellerie d'Etat.
+
+###### Art. 4e Mesures de sécurité
+
+<sup>1</sup> La Chancellerie d'Etat détermine quels organes sont habilités à effectuer des publications dans la Feuille officielle en ligne et ont ainsi un accès au système de rédaction et de gestion des publications.
+
+<sup>2</sup> L'intégrité et l'authenticité de la Feuille officielle électronique sont assurées notamment par:
+
+- a) l'utilisation d'un protocole de transfert hypertexte sécurisé (https);
+- b) la sécurisation de l'accès au système de rédaction et de gestion des publications dans la Feuille officielle par une procédure de contrôle des accès.
+
+<sup>3</sup> Les données publiées dans la Feuille officielle doivent:
+
+- a) être hébergées exclusivement en Suisse;
+- b) être copiées sur des supports de données appartenant à l'Etat dans un format permettant leur réutilisation et leur versement aux archives historiques.
 
 ###### Art. 5 Modification
 
@@ -104,17 +121,39 @@ Arrête:
 | 21.12.2010 | Acte | acte de base | 01.01.2011 | 2010_163 |
 | 30.11.2015 | Art. 4a | introduit | 01.01.2016 | 2015_124 |
 | 27.11.2018 | Art. 4b | introduit | 01.01.2019 | 2018_110 |
-| 27.11.2018 | Art. 4c | introduit | 01.01.2019 | 2018_110 |
-| 31.01.2022 | Art. 4c al. 1, b) | modifié | 01.01.2022 | 2022_010 |
 | 14.11.2022 | Art. 4b al. 1, a) | modifié | 01.01.2023 | 2022_115 |
+| 12.12.2023 | Art. 1 al. 1 | modifié | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 1 al. 1, a) | introduit | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 1 al. 1, b) | introduit | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 1 al. 1, c) | introduit | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 2 al. 2 | modifié | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 3 al. 2 | introduit | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 4b al. 1, b) | abrogé | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 4b al. 1, c) | abrogé | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 4b al. 1, d) | abrogé | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 4b al. 3 | modifié | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 4c | modifié | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 4d | introduit | 01.01.2024 | 2023_123 |
+| 12.12.2023 | Art. 4e | introduit | 01.01.2024 | 2023_123 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.12.2010 | 01.01.2011 | 2010_163 |
+| Art. 1 al. 1 | modifié | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 1 al. 1, a) | introduit | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 1 al. 1, b) | introduit | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 1 al. 1, c) | introduit | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 2 al. 2 | modifié | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 3 al. 2 | introduit | 12.12.2023 | 01.01.2024 | 2023_123 |
 | Art. 4a | introduit | 30.11.2015 | 01.01.2016 | 2015_124 |
 | Art. 4b | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 4b al. 1, a) | modifié | 14.11.2022 | 01.01.2023 | 2022_115 |
-| Art. 4c | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
-| Art. 4c al. 1, b) | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 4b al. 1, b) | abrogé | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 4b al. 1, c) | abrogé | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 4b al. 1, d) | abrogé | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 4b al. 3 | modifié | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 4c | modifié | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 4d | introduit | 12.12.2023 | 01.01.2024 | 2023_123 |
+| Art. 4e | introduit | 12.12.2023 | 01.01.2024 | 2023_123 |
