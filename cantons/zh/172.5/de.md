@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.5"
 title: "Verordnung über die strategische Führung und den Einsatz der kantonalen Führungsorganisation"
 lang: "de"
-version: "2021-05-01"
-source: "https://zh.odat.ch/cc/172.5-113.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/172.5-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21703"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -51,7 +51,7 @@ Diese Verordnung regelt
 - c. der Kantonalen Feuerwehr,
 - d. des Amtes für Abfall, Wasser, Energie und Luft,
 - e. des Kantonsärztlichen Dienstes,
-- f. des Amtes für Wirtschaft und Arbeit,
+- f. des Amtes für Wirtschaft[^6],
 - g. der Kommunikationsabteilung des Regierungsrates,
 - h. der Staatskanzlei,
 - i. der für das integrale Risikomanagement zuständigen Stelle,
@@ -169,3 +169,4 @@ Besteht bei einer ausserordentlichen Lage in den Städten Zürich oder Winterthu
 [^3]: LS 520.
 [^4]: Eingefügt durch RRB vom 17. März 2021 (OS 76, 116; ABl 2021-03-26). In Kraft seit 1. Mai 2021.
 [^5]: Fassung gemäss RRB vom 17. März 2021 (OS 76, 116; ABl 2021-03-26). In Kraft seit 1. Mai 2021.
+[^6]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 547; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
