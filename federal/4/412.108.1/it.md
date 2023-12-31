@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Ordinanza del 15 settembre 2017 concernente i sistemi d'informazione nella formazione professionale e nel settore universitario (O-SIFPU)"
 short: "O-SIFPU"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-574-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-574-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i sistemi d’informazione<br>nella formazione professi
 
 (O-SIFPU)
 
-del 15 settembre 2017 (Stato 1° settembre 2023)
+del 15 settembre 2017 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -296,10 +296,10 @@ I diritti delle persone interessate, in particolare il diritto d’accesso e il 
 
 <sup>1</sup>
 
-La sicurezza dei dati e la sicurezza informatica sono disciplinate:
+La sicurezza dei dati e la sicurezza delle informazioni sono disciplinate:[^19]
 
-- a.[^19] dalla legge federale del 25 settembre 2020<sup>[^20]</sup> sulla protezione dei dati e dalle sue disposizioni esecutive;
-- b. dall’ordinanza del 27 maggio 2020[^21] sui ciber-rischi.[^22]
+- a.[^20] dalla legge federale del 25 settembre 2020<sup>[^21]</sup> sulla protezione dei dati e dalle sue disposizioni esecutive;
+- b.[^22] dall’ordinanza dell’8 novembre 2023[^23] sulla sicurezza delle informazioni.
 
 <sup>2</sup> La SEFRI stabilisce in un piano delle funzioni e degli accessi la propria organizzazione interna, le procedure di trattamento dei dati e di controllo e le misure di sicurezza.
 
@@ -333,7 +333,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^16]: Introdotta n. I dell’O del 16 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3225).
 [^17]: Nuovo testo giusta l’all. 2 n. II 49 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^18]: RS 235.1
-[^19]: Nuovo testo giusta l’all. 2 n. II 49 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^20]: RS 235.1
-[^21]: RS 120.73
-[^22]: Nuovo testo giusta l’all. n. 24 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^19]: Nuovo testo giusta l’all. 2 n. II 24 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^20]: Nuovo testo giusta l’all. 2 n. II 49 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^21]: RS 235.1
+[^22]: Nuovo testo giusta l’all. 2 n. II 24 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^23]: RS 128.1
