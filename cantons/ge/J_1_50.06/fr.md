@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.06"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur de l'assistance au sol aux compagnies aériennes"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225238/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33930"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.06: Contrat-type de travail avec salaires minimaux impératifs pour 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 1er janvier 2024
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -94,24 +94,24 @@ fr.x12 fr.x13
 
 fr./h.
 
-4 407,98 4 068,90
+4 466,96 4 123,35
 
-24,66
+24,99
 
-36,55
+37,04
 
-33,74
+34,19
 
-0,20
+0,21
 
 Agent d'escale
-« enregistrement » 4 483,05 4 138,20
+« enregistrement » 4 542,04 4 192,65
 
-25,08
+25,41
 
-38,64
+39,16
 
-35,67
+36,14
 
 0,22
 
@@ -119,52 +119,52 @@ Agent d'escale
 « enregistrement
 gate »
 
-4 708,28 4 346,10
+4 770,84 4 403,85
 
-26,34
+26,69
 
-40,73
+41,27
 
-37,60
+38,10
 
 0,23
 
 Agent d'escale
 « litigesbagages »
 
-4 640,35 4 283,40
+4 702,91 4 341,15
 
-25,96
+26,31
 
-41,78
+42,33
 
-38,56
+39,07
 
-0,23
+0,24
 
 Agent d'escale
 « ticketing »
 
-4 879,88 4 504,50
+4 944,23 4 563,90
 
-27,30
+27,66
 
-41,78
+42,33
 
-38,56
+39,07
 
-0,23
+0,24
 
 Agent d'escale
 « salons »
 
-4 483,05 4 138,20
+4 542,04 4 192,65
 
-25,08
+25,41
 
-38,64
+39,16
 
-35,67
+36,14
 
 0,22
 
@@ -173,51 +173,51 @@ Agent d'escale
 mobilité réduite
 (PMR) »
 
-4 468,75 4 125,00
+4 527,74 4 179,45
 
-25,00
+25,33
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Agent d'escale
 « ambulancier »
 
-4 667,16 4 308,15
+4 729,73 4 365,90
 
-26,11
+26,46
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Coordinateur
 « PMR »
 
-4 667,16 4 308,15
+4 729,73 4 365,90
 
-26,11
+26,46
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Bagagiste
 
-4 290,00 3 960,00
+4 347,20 4 012,80
 
-24,00
+24,32
 
-35,51
+35,98
 
-32,78
+33,21
 
 0,20
 
@@ -225,67 +225,67 @@ Superviseur
 « check-in/gate »
 et/ou « litigesbagages »
 
-5 332,11 4 921,95
+5 403,61 4 987,95
 
-29,83
+30,23
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Superviseur
 « ticketing »
 
-5 501,93 5 078,70
+5 575,21 5 146,35
 
-30,78
+31,19
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Superviseur
 « litigesbagages »
 
-5 264,19 4 859,25
+5 333,90 4 923,60
 
-29,45
+29,84
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Superviseur
 « salons »
 
-5 264,19 4 859,25
+5 333,90 4 923,60
 
-29,45
+29,84
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Superviseur
 « PMR »
 
-5 090,80 4 699,20
+5 158,73 4 761,90
 
-28,48
+28,86
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Agent d'escale
 « floor walker »
@@ -307,67 +307,67 @@ fr.x12 fr.x13
 fr./h.
 
 Chargeur –
-manutentionnaire 4 407,98 4 068,90
+manutentionnaire 4 466,96 4 123,35
 
-24,66
+24,99
 
-36,55
+37,04
 
-33,74
+34,19
 
-0,20
+0,21
 
 Chargeur –
 machiniste
 (roulage)
 
-4 652,86 4 294,95
+4 715,43 4 352,70
 
-26,03
+26,38
 
-38,64
+39,16
 
-35,67
+36,14
 
 0,22
 
 Chef d'équipe
 
-4 912,05 4 534,20
+4 978,19 4 595,25
 
-27,48
+27,85
 
-40,73
+41,27
 
-37,60
+38,10
 
 0,23
 
 Disposant /
 dispatcher
 
-5 251,68 4 847,70
+5 321,39 4 912,05
 
-29,38
+29,77
 
-44,91
+45,51
 
-41,45
+42,01
 
 0,25
 
 Superviseur
 « chargement »
 
-5 534,10 5 108,40
+5 607,39 5 176,05
 
-30,96
+31,37
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 fr.x12
 
@@ -393,52 +393,52 @@ fr.x12 fr.x13
 
 fr./h.
 
-Manutentionnaire 4 407,98 4 068,90
+Manutentionnaire 4 466,96 4 123,35
 
-24,66
+24,99
 
-36,55
+37,04
 
-33,74
+34,19
 
-0,20
+0,21
 
 Chargeur –
 machiniste
 
-4 595,66 4 242,15
+4 656,44 4 298,25
 
-25,71
+26,05
 
-38,64
+39,16
 
-35,67
+36,14
 
 0,22
 
 Chef d'équipe
 
-4 822,68 4 451,70
+4 887,03 4 511,10
 
-26,98
+27,34
 
-42,82
+43,39
 
-39,53
+40,05
 
 0,24
 
 Superviseur « tribagages »
 
-5 444,73 5 025,90
+5 518,01 5 093,55
 
-30,46
+30,87
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Opérations & Trafic
 Fonctions
@@ -459,13 +459,13 @@ fr./h.
 Agent d'escale
 « trafic »
 
-4 981,76 4 598,55
+5 047,90 4 659,60
 
-27,87
+28,24
 
-43,86
+44,45
 
-40,49
+41,03
 
 0,25
 
@@ -473,28 +473,28 @@ Coordinateur
 « opérations
 (OPS) »
 
-5 208,78 4 808,10
+5 278,49 4 872,45
 
-29,14
+29,53
 
-44,91
+45,51
 
-41,45
+42,01
 
 0,25
 
 Superviseur
 « OPS »
 
-5 491,20 5 068,80
+5 564,49 5 136,45
 
-30,72
+31,13
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Fret
 Fonctions
@@ -517,37 +517,37 @@ fr./h.
 
 Manutentionnaire
 
-4 407,98 4 068,90
+4 466,96 4 123,35
 
-24,66
+24,99
 
-36,55
+37,04
 
-33,74
+34,19
 
-0,20
+0,21
 
 Rouleur
 
-4 652,86 4 294,95
+4 715,43 4 352,70
 
-26,03
+26,38
 
-39,69
+40,21
 
-36,63
+37,12
 
 0,22
 
 Chef d'équipe
 
-5 069,35 4 679,40
+5 137,28 4 742,10
 
-28,36
+28,74
 
-42,82
+43,39
 
-39,53
+40,05
 
 0,24
 
@@ -555,54 +555,54 @@ Agent de sécurité
 « cargo
 screener »
 
-4 652,86 4 294,95
+4 715,43 4 352,70
 
-26,03
+26,38
 
-41,78
+42,33
 
-38,56
+39,07
 
-0,23
+0,24
 
 Agent fret
 administration
 (DGR)
 
-4 652,86 4 294,95
+4 715,43 4 352,70
 
-26,03
+26,38
 
-41,78
+42,33
 
-38,56
+39,07
 
-0,23
+0,24
 
 Superviseur
 « warehouse
 (halle dépôt) »
 
-5 464,39 5 044,05
+5 537,68 5 111,70
 
-30,57
+30,98
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26
+0,27
 
 Superviseur
-« administration » 5 464,39 5 044,05
+« administration » 5 537,68 5 111,70
 
-30,57
+30,98
 
-47,00
+47,62
 
-43,38
+43,96
 
-0,26(1)
+0,27(2)
 
 fr.x12
 
@@ -618,7 +618,7 @@ la prise d'emploi.
 5 L'annuité n'est pas due lorsqu'une baisse de plus de 5% du trafic passager global de la plateforme
 aéroportuaire est constatée pour l'année précédente.
 6 Le caractère impératif des salaires s'étend aux articles 5 à 8 du présent contrat-type de travail; il est valable
-jusqu’au 31 décembre 2023.(1)
+jusqu’au 31 décembre 2026.(2)
 Art. 5
 Frais d'équipement et d'entretien
 1 Lorsque l'employeur ne prend pas en charge les chaussures d'uniforme ou l'entretien de l'uniforme, il verse
@@ -686,7 +686,7 @@ c) Lundi de Pâques;
 d) Ascension;
 e) Lundi de Pentecôte;
 f) 1er Août;
-g) Jeûne genevois;
+g) Jeûne genevois(b);
 h) Noël;
 i) 31 Décembre.
 2 Les jours fériés n’entraînent aucune réduction du salaire des travailleurs payés au mois.
@@ -699,7 +699,7 @@ Absences justifiées (art. 329, al. 3, CO)
 1 En plus des jours fériés, l’employeur accorde au personnel concerné, sans réduction du salaire :(1)
 a) 3 jours de congé en cas de mariage de l'employé ou d’enregistrement de partenariat;
 b) 3 jours de congé lors de la naissance ou de l'adoption d’un enfant, si les conditions d'un congé maternité,
-paternité ou adoption au sens de l'alinéa 3 ne sont pas réalisées; (1)
+paternité ou adoption au sens de l'alinéa 3 ne sont pas réalisées;(1)
 c) 3 jours de congé en cas de décès du conjoint, d'un partenaire enregistré, d’un père, d’une mère ou d’un
 enfant;
 d) 2 jours de congé en cas de décès d’un frère, d’une sœur ou de leur conjoint, des grands-parents, ainsi que
@@ -841,10 +841,16 @@ l'assistance au sol aux
 compagnies aériennes
 a. contrat-type édicté par la Chambre des
 relations collectives de travail
+b. ad 19/2g : le Jeûne genevois est fixé au
+jeudi qui suit le premier dimanche du
+mois de septembre (loi additionnelle à la
+loi du 28.12.1821 sur les jours de fête
+légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n. : 4/1bis;
 n.t. : 4/1, 4/6, 12/1 phr. 1, 12/1b, 12/3,
 12/4
+2. n.t. : 4/1, 4/6
 
 Date
 d'adoption
@@ -859,5 +865,9 @@ vigueur
 15.12.2022
 
 01.01.2023
+
+14.11.2023
+
+01.01.2024
 
 Source SILGENEVE PUBLIC, 7
