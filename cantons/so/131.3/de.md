@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/232230/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-Vom 28. Oktober 1997 (Stand 1. September 2023)
+Vom 28. Oktober 1997 (Stand 1. Januar 2024)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom
-8. Juni 1986
+gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom 8. Juni 1986
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 12. August 1997
 beschliesst:
@@ -114,6 +113,8 @@ Drei Höfe (ohne Bürgergemeinde Winistorf)
 Kriegstetten
 5.*
 Oekingen
+6.*
+Hüniken
 Bezirk Gäu
 1.*
 Oberbuchsiten
@@ -158,8 +159,6 @@ Oberdorf
 Riedholz
 13.
 Rüttenen
-14.
-Selzach
 2
 
 131.3
@@ -167,8 +166,8 @@ c)
 
 d)
 
-e)
-
+14.
+Selzach
 Bezirk Bucheggberg
 1.*
 …
@@ -193,8 +192,7 @@ Biezwil
 12.* Lüsslingen-Nennigkofen
 13
 Lüterkofen-Ichertswil
-14.
-Lüterswil-Gächliwil
+14.* …
 15.* …
 16.* …
 17.* …
@@ -225,8 +223,7 @@ Halten
 10.* …
 11.
 Horriwil
-12.
-Hüniken
+12.* …
 13.* …
 14.
 Lohn-Ammannsegg
@@ -242,12 +239,11 @@ Recherswil
 Subingen
 21.
 Zuchwil
-Bezirk Thal
-1.*
-…
+
 3
 
 131.3
+e)
 
 f)
 
@@ -257,6 +253,9 @@ h)
 
 4
 
+Bezirk Thal
+1.*
+…
 2.
 Balsthal
 3.*
@@ -338,16 +337,16 @@ Obergösgen
 …
 10.
 Trimbach
-11.
-Winznau
-12.
-Wisen
 
 131.3
 i)
 
 k)
 
+11.
+Winznau
+12.
+Wisen
 Bezirk Dorneck
 1.*
 …
@@ -423,19 +422,20 @@ Langendorf
 Lommiswil
 10.
 Niederwil
-11.
-Oberdorf
-12.
-Riedholz
 5
 
 131.3
+
 c)
 
 d)
 
 6
 
+11.
+Oberdorf
+12.
+Riedholz
 13.
 Rüttenen
 14.
@@ -502,8 +502,7 @@ Halten
 11.* …
 12.
 Horriwil
-13.
-Hüniken
+13.* …
 14.* …
 15.
 Lohn
@@ -512,11 +511,9 @@ Luterbach
 17.
 Obergerlafingen
 18.* …
-19.
-Recherswil
-20.* …
 
 131.3
+
 e)
 
 f)
@@ -525,6 +522,9 @@ g)
 
 h)
 
+19.
+Recherswil
+20.* …
 21.
 Subingen
 22.
@@ -605,10 +605,6 @@ Lostorf
 …
 5.
 Niedergösgen
-6.
-Obererlinsbach
-7.
-Obergösgen
 7
 
 131.3
@@ -617,6 +613,10 @@ i)
 
 k)
 
+6.
+Obererlinsbach
+7.
+Obergösgen
 8.*
 …
 9.*
@@ -685,13 +685,10 @@ Solothurn (Solothurn: exkl. Ortsteil Steingrubenquartier)
 Bellach (Bellach)
 3.
 Bettlach (Bettlach)
-4.*
-Flumenthal-Hubersdorf (Flumenthal, Hubersdorf, Kammersrohr: exkl. Ortsteile vorderer und hinterer Mattenhof)
 8
 
 131.3
-5.
-6.*
+4.*
 
 b)
 
@@ -701,7 +698,10 @@ d)
 
 e)
 
+Flumenthal-Hubersdorf (Flumenthal, Hubersdorf, Kammersrohr: exkl. Ortsteile vorderer und hinterer Mattenhof)
+5.
 Grenchen (Grenchen)
+6.*
 Günsberg-Niederwil-Balm (Balm bei Günsberg, Günsberg,
 Kammersrohr: Ortsteile vorderer und hinterer Mattenhof,
 Riedholz: Ortsteil Niederwil)
@@ -730,9 +730,7 @@ Luterbach (Luterbach)
 Subingen (Subingen)
 7.bis* Wasseramt West - Bucheggberg (Biberist, Biezwil, Buchegg,
 Drei Höfe: Ortsteile Heinrichswil und Hersiwil, Gerlafingen,
-Halten, Horriwil, Kriegstetten, Lohn-Ammannsegg, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil, Lüterswil-Gächliwil,
-Messen, Obergerlafingen, Oekingen, Recherswil, Schnottwil,
-Unterramsern)
+Halten, Horriwil, Kriegstetten, Lohn-Ammannsegg, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil, Messen, Obergerlafingen, Oekingen, Recherswil, Schnottwil, Unterramsern)
 8.
 Zuchwil (Zuchwil)
 Bezirk Thal
@@ -775,11 +773,10 @@ Wolfwil (Wolfwil)
 Bezirk Olten
 1.
 Dulliken (Dulliken)
-2.
-Fulenbach (Fulenbach)
 9
 
 131.3
+2.
 3.*
 4.
 5.*
@@ -795,6 +792,7 @@ h)
 
 10
 
+Fulenbach (Fulenbach)
 Gretzenbach-Däniken (Däniken, Gretzenbach)
 Gunzgen (Gunzgen)
 Hägendorf-Rickenbach (Hägendorf, Rickenbach)
@@ -871,10 +869,8 @@ Meltingen (Meltingen)
 10.
 Oberkirch (Nunningen, Zullwil)
 
-4.2. Christkatholische Kirchgemeinden
-
 131.3
-
+4.2. Christkatholische Kirchgemeinden
 § 5
 1
 Im Kanton Solothurn bestehen folgende christkatholische Kirchgemeinden:
@@ -882,9 +878,7 @@ a)*
 Bezirke Solothurn, Lebern, Bucheggberg und Wasseramt
 1.*
 Solothurn (Aeschi, Balm bei Günsberg, Bellach, Biberist, Biezwil, Bolken, Buchegg, Deitingen, Derendingen, Drei Höfe, Etziken, Feldbrunnen-St. Niklaus, Flumenthal, Gerlafingen,
-Günsberg, Halten, Horriwil, Hubersdorf, Hüniken, Kammersrohr, Kriegstetten, Langendorf, Lohn-Ammannsegg, Lommiswil, Luterbach, Lüterkofen-Ichertswil, Lüterswil-Gächliwil,
-Lüsslingen-Nennigkofen, Messen, Oberdorf, Obergerlafingen,
-Oekingen, Recherswil, Riedholz, Rüttenen, Schnottwil, Solothurn, Subingen, Unterramsern, Zuchwil)
+Günsberg, Halten, Horriwil, Hubersdorf, Hüniken, Kammersrohr, Kriegstetten, Langendorf, Lohn-Ammannsegg, Lommiswil, Luterbach, Lüterkofen-Ichertswil, Lüsslingen-Nennigkofen, Messen, Oberdorf, Obergerlafingen, Oekingen, Recherswil, Riedholz, Rüttenen, Schnottwil, Solothurn, Subingen, Unterramsern, Zuchwil)
 2.*
 Grenchen/Bettlach/Selzach (Bettlach, Grenchen, Selzach)
 b)
@@ -937,18 +931,15 @@ f)
 
 g)
 
-12
-
-Messen (Bernische Gemeinden Fraubrunnen: Ortsteile Etzelkofen und Mülchi, Rapperswil: Ortsteil Ruppoldsried; solothurnische Gemeinden Lüterswil-Gächliwil: Ortsteil Gächliwil,
-Messen)
+Messen (Bernische Gemeinden Fraubrunnen: Ortsteile Etzelkofen und Mülchi, Rapperswil: Ortsteil Ruppoldsried; solothurnische Gemeinden Buchegg: Ortsteil Gächliwil, Messen)
 4.*
-Oberwil (Bernische Gemeinde Oberwil bei Büren; solothurnische Gemeinden Biezwil, Buchegg: Ortsteile Bibern und Gossliwil, Lüterswil-Gächliwil: Ortsteil Lüterswil, Schnottwil)
+Oberwil (Bernische Gemeinde Oberwil bei Büren; solothurnische Gemeinden Biezwil, Buchegg: Ortsteile Bibern, Gossliwil
+und Lüterswil, Schnottwil)
 Bezirk Wasseramt
 1.*
 Biberist-Gerlafingen (Biberist, Gerlafingen, Lohn-Ammannsegg, Obergerlafingen)
 2.*
-Wasseramt (Aeschi, Bolken, Deitingen, Derendingen, Drei
-Höfe, Etziken, Halten, Horriwil, Hüniken, Kriegstetten, Luterbach, Oekingen, Recherswil, Subingen, Zuchwil)
+Wasseramt (Aeschi, Bolken, Deitingen, Derendingen, Drei Höfe, Etziken, Halten, Horriwil, Hüniken, Kriegstetten, Luterbach, Oekingen, Recherswil, Subingen, Zuchwil)
 Bezirk Thal
 1.*
 Thal (Aedermannsdorf, Balsthal, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, WelschenrohrGänsbrunnen)
@@ -989,12 +980,12 @@ Zullwil)
 Kleinlützel (Kleinlützel)
 
 5. Inkrafttreten und Referendum
-
-131.3
-
 § 7
 1
 Dieser Beschluss tritt rückwirkend auf den 1. Januar 1997 in Kraft und unterliegt dem fakultativen Referendum.
+12
+
+131.3
 Die Referendumsfrist ist am 19. Februar 1998 unbenutzt abgelaufen.
 
 13
@@ -2651,6 +2642,38 @@ Inkrafttreten
 
 01.09.2023
 
+27.06.2023
+
+01.01.2024
+
+27.06.2023
+
+01.01.2024
+
+27.06.2023
+
+01.01.2024
+
+13.09.2023
+
+01.01.2024
+
+13.09.2023
+
+01.01.2024
+
+13.09.2023
+
+01.01.2024
+
+13.09.2023
+
+01.01.2024
+
+13.09.2023
+
+01.01.2024
+
 20
 
 Element
@@ -2678,6 +2701,22 @@ Element
 4.
 § 6 Abs. 1, e),
 5.
+§ 1 Abs. 1, g),
+6.
+§ 2 Abs. 1, d),
+12.
+§ 3 Abs. 1, d),
+13.
+§ 2 Abs. 1, c),
+14.
+§ 4 Abs. 1, b),
+7.bis
+§ 5 Abs. 1, a),
+1.
+§ 6 Abs. 1, b),
+3.
+§ 6 Abs. 1, b),
+4.
 
 Änderung
 geändert
@@ -2728,6 +2767,38 @@ GS 2023, 14
 geändert
 
 GS 2023, 14
+
+eingefügt
+
+GS 2023, 33
+
+aufgehoben
+
+GS 2023, 33
+
+aufgehoben
+
+GS 2023, 33
+
+aufgehoben
+
+GS 2023, 39
+
+geändert
+
+GS 2023, 39
+
+geändert
+
+GS 2023, 39
+
+geändert
+
+GS 2023, 39
+
+geändert
+
+GS 2023, 39
 
 131.3
 * Änderungstabelle - Nach Artikel
@@ -2986,6 +3057,8 @@ Element
 4.
 § 1 Abs. 1, g),
 5.
+§ 1 Abs. 1, g),
+6.
 § 1 Abs. 1, h)
 § 1 Abs. 1, h),
 1.
@@ -3013,6 +3086,8 @@ Element
 § 2 Abs. 1, c),
 12.
 § 2 Abs. 1, c),
+14.
+§ 2 Abs. 1, c),
 15.
 § 2 Abs. 1, c),
 16.
@@ -3025,13 +3100,9 @@ Element
 § 2 Abs. 1, d),
 10.
 § 2 Abs. 1, d),
+12.
+§ 2 Abs. 1, d),
 13.
-§ 2 Abs. 1, d),
-17.
-§ 2 Abs. 1, d),
-19.
-§ 2 Abs. 1, e),
-1.
 
 22
 
@@ -3062,6 +3133,14 @@ GS 2021, 65
 eingefügt
 
 GS 2021, 65
+
+27.06.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023, 33
 
 11.03.2008
 11.03.2008
@@ -3162,6 +3241,14 @@ geändert
 
 GS 2012, 40
 
+13.09.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023, 39
+
 24.06.2009
 
 01.01.2010
@@ -3210,6 +3297,14 @@ aufgehoben
 
 -
 
+27.06.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023, 33
+
 15.12.2021
 
 01.01.2022
@@ -3217,33 +3312,15 @@ aufgehoben
 aufgehoben
 
 GS 2021, 65
-
-15.12.2021
-
-01.01.2022
-
-aufgehoben
-
-GS 2021, 65
-
-15.05.2007
-
-01.01.2007
-
-aufgehoben
-
--
-
-17.03.2004
-
-01.01.2004
-
-aufgehoben
-
--
 
 131.3
 Element
+§ 2 Abs. 1, d),
+17.
+§ 2 Abs. 1, d),
+19.
+§ 2 Abs. 1, e),
+1.
 § 2 Abs. 1, e),
 3.
 § 2 Abs. 1, e),
@@ -3292,23 +3369,41 @@ Element
 11.
 § 3 Abs. 1, c),
 15.
-§ 3 Abs. 1, c),
-17.
-§ 3 Abs. 1, c),
-21.
-§ 3 Abs. 1, d),
-10.
 
 Beschluss
-06.05.2003
+15.12.2021
 
 Inkrafttreten
-01.01.2003
+01.01.2022
 
 Änderung
 aufgehoben
 
 GS Fundstelle
+GS 2021, 65
+
+15.05.2007
+
+01.01.2007
+
+aufgehoben
+
+-
+
+17.03.2004
+
+01.01.2004
+
+aufgehoben
+
+-
+
+06.05.2003
+
+01.01.2003
+
+aufgehoben
+
 -
 
 24.09.2002
@@ -3489,36 +3584,20 @@ geändert
 
 -
 
-15.05.2007
-
-01.01.2007
-
-aufgehoben
-
--
-
-26.06.2013
-
-01.01.2014
-
-eingefügt
-
-GS 2013, 27
-
-05.11.2003
-
-01.07.2003
-
-aufgehoben
-
--
-
 23
 
 131.3
 Element
+§ 3 Abs. 1, c),
+17.
+§ 3 Abs. 1, c),
+21.
+§ 3 Abs. 1, d),
+10.
 § 3 Abs. 1, d),
 11.
+§ 3 Abs. 1, d),
+13.
 § 3 Abs. 1, d),
 14.
 § 3 Abs. 1, d),
@@ -3561,28 +3640,52 @@ Element
 8.
 § 3 Abs. 1, k),
 9.
-§ 3 Abs. 1, k),
-10.
-§ 4 Abs. 1, a),
-1.
-§ 4 Abs. 1, a),
-4.
-§ 4 Abs. 1, a),
-4.
 
 24
 
 Beschluss
-11.03.2008
+15.05.2007
 
 Inkrafttreten
-01.01.2008
+01.01.2007
 
 Änderung
 aufgehoben
 
 GS Fundstelle
 -
+
+26.06.2013
+
+01.01.2014
+
+eingefügt
+
+GS 2013, 27
+
+05.11.2003
+
+01.07.2003
+
+aufgehoben
+
+-
+
+11.03.2008
+
+01.01.2008
+
+aufgehoben
+
+-
+
+27.06.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023, 33
 
 15.12.2021
 
@@ -3746,40 +3849,16 @@ geändert
 
 GS 2017, 57
 
-03.09.2019
-
-01.01.2020
-
-aufgehoben
-
-GS 2019, 28
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
-10.05.2023
-
-01.09.2023
-
-geändert
-
-GS 2023, 14
-
 131.3
 Element
+§ 3 Abs. 1, k),
+10.
+§ 4 Abs. 1, a),
+1.
+§ 4 Abs. 1, a),
+4.
+§ 4 Abs. 1, a),
+4.
 § 4 Abs. 1, a),
 6.
 § 4 Abs. 1, a),
@@ -3796,6 +3875,8 @@ Element
 5.
 § 4 Abs. 1, b),
 5.
+§ 4 Abs. 1, b),
+7.bis
 § 4 Abs. 1, b),
 7.bis
 § 4 Abs. 1, c), 3.
@@ -3824,27 +3905,49 @@ Element
 § 4 Abs. 1, e),
 10.
 § 4 Abs. 1, f), 1.
-§ 4 Abs. 1, f), 7.
-§ 4 Abs. 1, f), 8.
-§ 4 Abs. 1, f),
-10.
-§ 4 Abs. 1, g),
-6.
-§ 4 Abs. 1, g),
-6.
-§ 4 Abs. 1, g),
-9.
 
 Beschluss
-12.12.2017
+03.09.2019
 
 Inkrafttreten
-01.01.2018
+01.01.2020
 
 Änderung
-geändert
+aufgehoben
 
 GS Fundstelle
+GS 2019, 28
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+10.05.2023
+
+01.09.2023
+
+geändert
+
+GS 2023, 14
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
 GS 2017, 57
 
 10.05.2023
@@ -3910,6 +4013,14 @@ GS 2020, 19
 eingefügt
 
 GS 2020, 19
+
+13.09.2023
+
+01.01.2024
+
+geändert
+
+GS 2023, 39
 
 09.11.2016
 12.12.2017
@@ -4012,53 +4123,27 @@ geändert
 GS 2023, 14
 
 12.12.2017
-01.07.2020
-12.12.2017
-12.12.2017
-
-01.01.2018
-01.01.2021
-01.01.2018
-01.01.2018
-
-geändert
-geändert
-geändert
-aufgehoben
-
-GS 2017, 57
-GS 2020, 40
-GS 2017, 57
-GS 2017, 57
-
-12.12.2017
 
 01.01.2018
 
 geändert
 
 GS 2017, 57
-
-01.07.2020
-
-01.01.2020
-
-geändert
-
-GS 2020, 40
-
-10.05.2023
-
-01.09.2023
-
-geändert
-
-GS 2023, 14
 
 25
 
 131.3
 Element
+§ 4 Abs. 1, f), 7.
+§ 4 Abs. 1, f), 8.
+§ 4 Abs. 1, f),
+10.
+§ 4 Abs. 1, g),
+6.
+§ 4 Abs. 1, g),
+6.
+§ 4 Abs. 1, g),
+9.
 § 4 Abs. 1, h),
 3.
 § 4 Abs. 1, h),
@@ -4066,6 +4151,8 @@ Element
 § 4 Abs. 1, h),
 7.
 § 5 Abs. 1, a)
+§ 5 Abs. 1, a),
+1.
 § 5 Abs. 1, a),
 1.
 § 5 Abs. 1, a),
@@ -4100,30 +4187,59 @@ Element
 3.
 § 6 Abs. 1, b),
 3.
-§ 6 Abs. 1, b),
-4.
-§ 6 Abs. 1, c), 1.
-§ 6 Abs. 1, c), 2.
-§ 6 Abs. 1, c), 2.
-§ 6 Abs. 1, d),
-1.
-§ 6 Abs. 1, d),
-1.
-§ 6 Abs. 1, d),
-1.
 
 26
 
 Beschluss
+01.07.2020
+12.12.2017
 12.12.2017
 
 Inkrafttreten
+01.01.2021
+01.01.2018
 01.01.2018
 
 Änderung
 geändert
+geändert
+aufgehoben
 
 GS Fundstelle
+GS 2020, 40
+GS 2017, 57
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+01.07.2020
+
+01.01.2020
+
+geändert
+
+GS 2020, 40
+
+10.05.2023
+
+01.09.2023
+
+geändert
+
+GS 2023, 14
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
 GS 2017, 57
 
 10.05.2023
@@ -4153,6 +4269,14 @@ geändert
 
 GS 2017, 57
 GS 2017, 57
+
+13.09.2023
+
+01.01.2024
+
+geändert
+
+GS 2023, 39
 
 10.05.2023
 
@@ -4282,6 +4406,61 @@ geändert
 
 GS 2019, 16
 
+131.3
+Element
+§ 6 Abs. 1, b),
+3.
+§ 6 Abs. 1, b),
+4.
+§ 6 Abs. 1, b),
+4.
+§ 6 Abs. 1, c), 1.
+§ 6 Abs. 1, c), 2.
+§ 6 Abs. 1, c), 2.
+§ 6 Abs. 1, d),
+1.
+§ 6 Abs. 1, d),
+1.
+§ 6 Abs. 1, d),
+1.
+§ 6 Abs. 1, d),
+2.
+§ 6 Abs. 1, e),
+1.
+§ 6 Abs. 1, e),
+1.
+§ 6 Abs. 1, e),
+3.
+§ 6 Abs. 1, e),
+4.
+§ 6 Abs. 1, e),
+5.
+§ 6 Abs. 1, e),
+5.
+§ 6 Abs. 1, e),
+6.
+§ 6 Abs. 1, e),
+6.
+§ 6 Abs. 1, e),
+6.
+§ 6 Abs. 1, e),
+7.
+§ 6 Abs. 1, f), 2.
+§ 6 Abs. 1, f), 3.
+§ 6 Abs. 1, f), 4.
+
+Beschluss
+13.09.2023
+
+Inkrafttreten
+01.01.2024
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2023, 39
+
 12.12.2017
 
 01.01.2018
@@ -4289,6 +4468,14 @@ GS 2019, 16
 geändert
 
 GS 2017, 57
+
+13.09.2023
+
+01.01.2024
+
+geändert
+
+GS 2023, 39
 
 12.12.2017
 11.03.2008
@@ -4325,44 +4512,12 @@ geändert
 
 GS 2020, 88
 
-131.3
-Element
-§ 6 Abs. 1, d),
-2.
-§ 6 Abs. 1, e),
-1.
-§ 6 Abs. 1, e),
-1.
-§ 6 Abs. 1, e),
-3.
-§ 6 Abs. 1, e),
-4.
-§ 6 Abs. 1, e),
-5.
-§ 6 Abs. 1, e),
-5.
-§ 6 Abs. 1, e),
-6.
-§ 6 Abs. 1, e),
-6.
-§ 6 Abs. 1, e),
-6.
-§ 6 Abs. 1, e),
-7.
-§ 6 Abs. 1, f), 2.
-§ 6 Abs. 1, f), 3.
-§ 6 Abs. 1, f), 4.
-
-Beschluss
 24.01.2006
 
-Inkrafttreten
 01.01.2006
 
-Änderung
 aufgehoben
 
-GS Fundstelle
 -
 
 12.12.2017
