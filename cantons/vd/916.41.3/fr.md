@@ -3,360 +3,179 @@ jurisdiction: "VD"
 number: "916.41.3"
 title: "RÈGLEMENT fixant le tarif des indemnités versées aux médecins-vétérinaires pour la lutte contre les épizooties et d'autres missions officielles"
 lang: "fr"
-version: "2003-11-01"
-source: "https://www.lexfind.ch/tolv/195078/fr"
+version: "2024-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/916.41.3?id=638cc2a6-0dc3-4b29-898b-cf7bf64b2a48"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18419"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.11.2003 (Actuelle)
-Document généré le : 27.01.2021
-
 RÈGLEMENT
-916.41.3
-fixant le tarif des indemnités versées aux médecinsvétérinaires pour la lutte contre les épizooties et d'autres
-missions officielles
+
+fixant le tarif des indemnités versées aux médecins-vétérinaires pour la lutte contre les épizooties et d'autres missions officielles
+
 (Ri-Vét)
-du 22 octobre 2003
+
+du 20 décembre 2023
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi fédérale du 1er juillet 1966 sur les épizooties [A]
-vu l'ordonnance fédérale du 27 juin 1995 sur les épizooties [B]
-vu la loi du 25 mai 1970 d'application de la législation fédérale [C]
-vu le règlement du 15 juin 1970 d'exécution de la loi d'application de la législation fédérale sur
-les épizooties [D]
+
+vu la loi fédérale du 1er juillet 1966 sur les épizooties[^1]
+
+vu l'ordonnance fédérale du 27 juin 1995 sur les épizooties[^2]
+
+vu la loi du 25 mai 1970 d'application de la législation fédérale[^3]
+
+vu le règlement du 15 juin 1970 d'exécution de la loi d'application de la législation fédérale sur les épizooties[^4]
+
+vu le préavis du Département des finances et de l'agriculture
+
 arrête
-[A] Loi fédérale du 01.07.1966 sur les épizooties (RS 916.40)
-[B] Ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
-[C] Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
-[D] Règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
 
-Chapitre I
+###### Art. 1 Champ d'application
 
-Dispositions générales
+<sup>1</sup> Le présent règlement détermine les indemnités versées aux vétérinaires chargés d'accomplir des activités ordonnées par le service vétérinaire cantonal[^5] (ci-après : le service).
 
-Art. 1
-1 Le tarif des indemnités est déterminé en points.
-2 La valeur du point se fonde sur l'indice suisse des prix à la consommation.
-3 Sert de base de calcul la valeur indicative du point fixée à fr. 1.40. Celle-ci est adaptée à l'indice des
+###### Art. 2 Calcul de l'indemnité
 
-prix à la consommation, pour autant qu'il ait varié de 5 % au moins.
+<sup>1</sup> Le tarif des indemnités est déterminé en points.
 
-1
+<sup>2</sup> La valeur du point se fonde sur l'indice suisse des prix à la consommation.
 
-Art. 2
-1 Les indemnités auxquelles les vétérinaires ont droit pour les travaux de leur art se calculent selon le
+<sup>3</sup> Sert de base de calcul la valeur indicative du point fixée à fr. 1.57. Celle-ci est adaptée à l'indice des prix à la consommation, pour autant qu'il ait varié de 5 % au moins au premier janvier de chaque année.
 
-tarif suivant :
+<sup>4</sup> Lorsque des interventions sont généralisées dans une région, elles peuvent faire l'objet d'un mode de calcul spécial décidé par le Conseil d'État.
 
-Taxe de base (indemnité de route comprise)
+###### Art. 3 Indemnité de base
 
-Points
+<sup>1</sup> Les indemnités de base comprennent la préparation, le déplacement et le transport.
 
-1.1 Taxe de base par visite et exploitation (jusqu'à 2 sites de production par commune)
-- zone de plaine
+<sup>2</sup> Elles se calculent selon le tarif suivant :
 
-21
+|  | Points |
+|---|---|
+| a. par visite et exploitation (jusqu'à 2 sites de production par commune) |  |
+| 1. zone de plaine | 23 |
+| 2. zone de montagne 52 et 53 du cadastre de la production agricole | 28 |
+| b. pour des soins et travaux en série dans une région : montant de base par visite et exploitation (jusqu'à 2 sites de production par commune) |  |
+| 1. zone de plaine | 18 |
+| 2. zone de montagne 52 et 53 du cadastre de la production agricole | 23 |
 
-- zone de montagne 52 et 53 du cadastre de la production agricole
+<sup>3</sup> Une indemnité pour marche à pied est versée lorsque l'exploitation est inaccessible en véhicule. Elle est calculée sur la base de 100 points par heure de marche.
 
-26
+<sup>4</sup> Les rémunérations prévues à l'alinéa 2, lettre a, et l'alinéa 3 sont majorées de 50 % pour les interventions spéciales ordonnées par le service entre 20 h et 7 h ainsi que le dimanche et les jours fériés.
 
-1.2 Marche à pied (par heure de marche en sus)
+<sup>5</sup> D'entente préalable avec le service, la rémunération prévue à l'alinéa 2, lettre a, peut être triplée si le déplacement, trajet simple, sur le lieu de mission excède 45 minutes.
 
-100
+###### Art. 4 Indemnités pour prestations particulières20
 
-1.3 Soins et travaux en série dans une région: taxe de base par visite et exploitation
-(jusqu'à 2 sites de production par commune)
-- zone de plaine
+<sup>1</sup> Les indemnités pour prestations particulières comprennent l'identification des animaux, la rédaction des rapports, l'emballage des échantillons ainsi que l'envoi du rapport et de l'échantillon prélevé. Le matériel de prélèvement ainsi que les enveloppes préadressées et préaffranchies sont fournis par l'Institut Galli-Valerio.
 
-16
+<sup>2</sup> Elles se calculent selon le tarif suivant :
 
-- zone de montagne 52 et 53 du cadastre de la production agricole
+|  | points |
+|---|---|
+| a. Prélèvement de sang |  |
+| 1. Bovin, à l'exception des catégories citée ci-dessous (par animal) |  |
+| animal unique | 12 |
+| plusieurs animaux | 7 |
+| 2. Vache allaitante, taureau et bufflonne (par animal) |  |
+| animal unique | 12 |
+| plusieurs animaux | 11 |
+| 3. Cheval et camélidé du Nouveau-Monde (par animal) | 16 |
+| 4. Porc (par animal) | 11 |
+| 5. Chèvre, mouton (par animal) |  |
+| animal unique | 11 |
+| plusieurs animaux | 6 |
+| 6. Volaille (par animal) | 6 |
+| b. Autres prélèvements |  |
+| 1. Prélèvement de lait (par prélèvement) | 5 |
+| 2. Prélèvement d'arrière-faix (avec ou sans fœtus) | 13 |
+| 3. Prélèvement d'organes ou de tissus par animal (hors abattoir) | 25 |
+| 4. Frottis, écouvillons ou prélèvement de matière fécale (par prélèvement) | 5 |
+| 5. Prélèvement de matière dans l'environnement (par heure) | 110 |
+| c. Autres actes |  |
+| 1. Tuberculinisation (jusqu'à 2 sites d'injection) | 5 |
+| 2. Lecture par animal | 5 |
+| 3. Vaccination, toutes voies confondues, par animal | 3 |
+| 4. Euthanasie, par animal |  |
+| NAC | 10 |
+| Chien | 30 |
+| Volaille | 5 |
+| Chèvre, mouton, porc, veaux | 20 |
+| Bovin, cheval, camélidé du Nouveau-Monde | 30 |
+| 5. Téléanesthésie |  |
+| Indemnité de base | 70 |
+| par heure en sus | 11 |
 
-21
+<sup>3</sup> Pour les prestations indiquées à l'alinéa 2, lettre c, chiffre 4 et 5, le produit est facturé séparément au prix de vente hors taxe en fonction de la quantité utilisée.
 
-La rémunération prévue sous les chiffres 1.1 et 1.2 est majorée de 50 % pour les
-interventions spéciales ordonnées par le vétérinaire cantonal entre 20 et 7 heures
-ainsi que le dimanche et les jours fériés.
-Prestations particulières
-Les indemnités indiquées ci-dessous comprennent l'identification des animaux, la
-rédaction des rapports, l'emballage et l'envoi du rapport et du matériel prélevé.
-Lors d'interventions généralisées dans une région, un tarif spécial est décidé par le
-Conseil d'Etat.
-2.1 Prélèvement de sang
-Bovins (à l'exception des catégories citées ci-dessous)
-a)animal unique
+###### Art. 5 Indemnités pour contrôles
 
-11
+<sup>1</sup> Les indemnités pour les contrôles comprennent la préparation des contrôles, la rédaction et l'envoi des rapports.
 
-b)plusieurs animaux
-- 1 à 30 animaux
+<sup>2</sup> Elles se calculent selon le tarif suivant :
 
-6
+|  | Points |
+|---|---|
+| a. Contrôle de production primaire animale |  |
+| 1. Contrôle de base ou de vérification (par contrôle) | 240 |
+| 2. Contrôle dans le cadre de la commission d'alpage (par demi-journée) | 240 |
 
-- par animal en sus
+<sup>3</sup> Pour les contrôles, il n'est pas alloué d'indemnité de base au sens de l'article 3. Seule l'indemnité kilométrique liée au contrôle ou à la tournée peut être facturée.
 
-5
+###### Art. 6 Indemnités de formation
 
-- taureau d'élevage (dès 18 mois)
+<sup>1</sup> Les indemnités de formation et d'instruction comprennent le temps de formation, les frais d'écolage et le déplacement.
 
-12
+<sup>2</sup> Elles se calculent selon le tarif suivant :
 
-Exploitations de vaches allaitantes et taureaux à l'engrais (en stabulation libre)
-a)animal unique
+|  | Points |
+|---|---|
+| a. heures | 85 |
+| b. demi-journée (durée de 2 h 10 à 3 h 40) | 185 |
+| c. journée entière (durée de > 5 h 10) | 311 |
+| d. écolage | Selon facture |
 
-11
+<sup>3</sup> Pour la formation qualifiante au sens de l'ordonnance fédérale concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public, seuls les frais d'écolage et de déplacement son pris en charge.
 
-2
+###### Art. 7 Autres vacations
 
-b)plusieurs animaux
-- 1 à 30 animaux
+<sup>1</sup> Pour les autres vacations, y compris l'engagement sur un foyer d'épizootie hautement contagieuse, les indemnités suivantes sont allouées :
 
-10
+|  | Points |
+|---|---|
+| a. heures | 110 |
+| b. demi-journée (durée de 2 h 10 à 3 h 40) | 250 |
+| c. journée entière (durée > 5 h) | 400 |
+| d. entretiens téléphoniques avec les détenteurs non suivis d'un déplacement | 6 |
+| e. établissement de certificats ou rapports (par page) | 6 |
 
-- par animal en sus
+<sup>2</sup> Pour les prestations en dehors de l'horaire de travail normal (entre 20 h et 7 h ainsi que le dimanche et les jours fériés), un supplément de 50 % est accordé.
 
-7
+<sup>3</sup> Pour les déplacements en véhicule, une indemnité de 0.5 point le kilomètre est versée.
 
-Porcs (par animal)
+<sup>4</sup> Les frais de déplacement en transports publics 2<sup>e</sup> classe sont remboursés sur présentation de la quittance.
 
-10
+###### Art. 8 Procédure d'indemnisation
 
-Chévres, moutons, buffles, cervidés, lamas
-a)animal unique
+<sup>1</sup> Une note d'honoraires doit être établie pour chaque mandat. Elle doit être remplie selon les instructions du service et lui être adressée dans les trois mois qui suivent l'exécution de la prestation requise.
 
-11
+<sup>2</sup> Les notes qui concernent le quatrième trimestre doivent lui être envoyées jusqu'au 10 janvier de l'année suivante.
 
-b)plusieurs animaux
-- 1 à 30 animaux
+<sup>3</sup> Lorsque le service estime qu'une note d'honoraires est contestable, il procède aux corrections nécessaires et en informe l'intéressé.
 
-6
+<sup>4</sup> Les décisions du service peuvent faire l'objet d'un recours au Département en charge des affaires vétérinaires[^5] (ci-après : le département), qui statue définitivement.
 
-- par animal en sus
+###### Art. 9 Abrogation
 
-5
+<sup>1</sup> Le règlement du 22 octobre 2003 fixant le tarif des indemnités versées aux médecins-vétérinaires pour la lutte contre les épizooties et d'autres missions officielles est abrogé.
 
-Volailles ( par animal)
+###### Art. 10 Exécution est entrée en vigueur
 
-6
+<sup>1</sup> Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2024.
 
-2.2 Prélèvement de sang dans les abattoirs (toutes catégories d'animaux)
-- dans les petits abattoirs
-
-6
-
-- dans les grands abattoirs
-
-3
-
-Taxe de base comprise, si prélèvement dans le cadre du contrôle des viandes.
-2.3 Prélèvement de lait
-- prélèvement de lait (test de Schalm compris), par animal
-
-5
-
-- échantillons de lait du tank ou de la boille (par tank ou boille)
-
-5
-
-- prélèvement de lait du troupeau, par exploitation
-
-12
-
-2.4 Prélèvement d'arrière-faix (avec ou sans foetus)
-
-13
-
-2.5 Prélèvement de matière fécale ou de frottis
-- 1 à 10 animaux
-
-6
-
-- par animal en sus
-
-4
-
-- matières fécales et frottis pour l'ensemble du troupeau
-
-10
-
-2.6 Tuberculinisation, y compris contrôle (par animal)
-- 1 à 30 animaux
-
-7
-
-- par animal en sus
-
-5
-3
-
-2.7 Traitement contre le varron, par animal
-- injection sous-cutanée
-
-2
-
-- spot on (application du produit sur le dos de l'animal)
-
-2
-
-Dans le cadre d'un traitement généralisé dans une commune
-
-1.85
-
-2.8 Vaccinations (fièvre aphteuse, charbon symptomatique, etc.) et traitement par
-injection intramusculaire
-- 1 à 30 animaux
-
-3
-
-- par animal en sus
-
-2
-
-2.9 Prélèvement d'échantillons d'organes, de viande et pour l'ESB
-a)prélèvement d'organes et de viandes
-- dans les petis abattoirs / chez le détenteur
-
-25
-
-- dans les grands abattoirs
-
-8
-
-Taxe de base comprise, si prélèvement dans le cadre du contrôle des viandes
-b)prélèvement à la cuillère (ESB), par animal
-- dans les petits abattoirs ou les centres collecteurs, sans contrôle des viandes
-
-25
-
-- dans les petits abattoirs et grands abattoirs
-
-8
-
-Taxe de base comprise, si prélèvement dans le cadre du contrôle des viandes
-c) charbon symptomatique, par animal
-
-25
-
-2.10Autopsie, y compris prélèvement d'échantillons
-- menu bétail
-
-26
-
-- gros bétail
-
-52
-
-2.11Examens des poumons de porcs (EP / APP, pneumonies enzootiques)
-Dans les petits et grands abattoirs (taxe de base comprise)
-- lors de résultats négatifs
-
-11
-
-- lors de résultats positifs (rapport et envoi compris)
-
-15
-
-4
-
-3.
-
-Planification et surveillance annuelle d'exploitation dans le cadre de l'assainissement
-de surface EP / APP
-- par visite et contrôle ordonné d'une exploitation, y compris taxe de base, rédaction
-et envoi du rapport
-
-4.
-
-66
-
-Autres activités officielles sur ordre de l'autorité
-
-4.1 Cours d'instruction et formation
-- heures
-
-85
-
-- demi-journée (max.)
-
-185
-
-- journée entière (max.)
-
-311
-
-- frais de déplacement, km ou billet CFF 1ère classe
-
-0.5
-
-4.2 Activités spéciales (vacations pratiques)
-- heures
-
-110
-
-- demi-journée (max.)
-
-250
-
-- journée entière (max.)
-
-400
-
-- frais de déplacement, km ou billet CFF 1ère classe
-
-0.5
-
-Pour les prestations en dehors de l'horaire de travail normal (entre 20 et 7 heures
-ainsi que le dimanche et les jours fériés), il est accordé un supplément de 50 %.
-5.
-
-Divers
-a)Certificats ou rapports spéciaux
-
-6
-
-b)Port
-- frais de port pour colis
-
-- envoi exprès
-
-préaffranch
-i ou sur
-quittance
-sur
-quittance
-
-Art. 3
-1 Une note d'honoraires doit être établie pour chaque mandat et sur la base de la formule disponible
-
-auprès du Service vétérinaire. Elle doit être adressée au Service vétérinaire, dans les trois mois qui
-suivent l'exécution de la prestation requise.
-
-2 Celles qui concernent le quatrième trimestre doivent être adressées jusqu'au 10 janvier de l'année
-
-suivante.
-
-5
-
-Art. 4
-1 Lorsque l'autorité requérante estime qu'une note d'honoraires est contestable, elle peut la soumettre à
-
-l'appréciation du Service vétérinaire. Avant toute décision de réduction, l'intéressé est préalablement
-invité à s'expliquer.
-
-2 Les décisions du Service vétérinaire peuvent faire l'objet d'un recours au Département de l'économie,
-
-qui statue définitivement. Le règlement fixant la procédure de recours devant les autorités
-administratives inférieures est applicable.
-
-Art. 5
-1 Le règlement du 9 janvier 1991 fixant le tarif des indemnités dues aux médecins-vétérinaires requis
-
-par les autorités judiciaires ou administratives est abrogé.
-
-Art. 6
-1 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le
-
-1er novembre 2003.
-
-6
+[^1]: Loi fédérale du 01.07.1966 sur les épizooties, RS 916.40
+[^2]: Ordonnance du 27.06.1995 sur les épizooties, RS 916.401
+[^3]: Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
+[^4]: Règlementdu 15.06.1970 d'exécution de la loi d'application de la législation fédérale sur les épizooties (BLV 916.41.1)
+[^5]: Voir l'organigramme de l'Etat de Vaud
