@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2023-11-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/4133/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/4143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.11.2023)
+vom 06.05.2003 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -123,7 +123,7 @@ beschliesst:
 - h. Organisation und Durchführung von Wahlen und Abstimmungen,
 - i. Bürgerrechts- und Zivilstandswesen,
 - j. \* Zivilsachen,
-- k. Handelsregisterwesen,
+- k. \* Handelsregisterwesen und Legalisationen,
 - l. Archivwesen,
 - m. Schutz und Sicherheit der Bevölkerung und ihrer Güter sowie Gewährleistung von Ruhe und Ordnung,
 - n. Gewerbepolizei,
@@ -150,7 +150,7 @@ beschliesst:
 - e. Koordination von departementsübergreifenden Geschäften gemäss besonderen Weisungen des Regierungsrates,
 - f. Herausgabe der amtlichen Publikationen,
 - g. Organisation der offiziellen Anlässe des Regierungsrates und des Kantonsrates (Protokolldienst),
-- h. Rechtskraftbescheinigungen und Legalisationen,
+- h. \* Rechtskraftbescheinigungen,
 - i. zentrale Dienste (Postdienst, Telefonzentrale).
 
 # 3 Gliederung der Departemente in Dienststellen
@@ -242,8 +242,10 @@ G 2003 127
 | § 6 Abs. 1, e. | 24.11.2015 | 01.01.2016 | aufgehoben | G 2015 341 |
 | § 6 Abs. 1, g. | 16.03.2007 | 01.07.2007 | geändert | G 2007 33 |
 | § 6 Abs. 1, j. | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
+| § 6 Abs. 1, k. | 14.11.2023 | 01.01.2024 | geändert | G 2023-089 |
 | § 7 Abs. 1, b<sup>bis</sup>. | 01.09.2015 | 01.10.2015 | eingefügt | G 2015 224 |
 | § 7 Abs. 1, b<sup>bis</sup>. | 19.11.2019 | 01.01.2020 | aufgehoben | G 2019-057 |
+| § 7 Abs. 1, h. | 14.11.2023 | 01.01.2024 | geändert | G 2023-089 |
 | § 8 Abs. 1, a. | 13.02.2004 | 01.04.2004 | geändert | G 2004 76 |
 | § 8 Abs. 1, a., 3. | 29.10.2013 | 01.01.2014 | geändert | G 2013 567 |
 | § 8 Abs. 1, a., 6. | 05.06.2007 | 01.01.2008 | aufgehoben | G 2007 177 |
@@ -332,6 +334,8 @@ G 2003 127
 | 19.11.2019 | 01.01.2020 | § 7 Abs. 1, b<sup>bis</sup>. | aufgehoben | G 2019-057 |
 | 23.08.2021 | 01.09.2021 | § 8 Abs. 1, f., 1. | geändert | G 2021-055 |
 | 15.11.2022 | 01.11.2023 | § 8 Abs. 1, b., 5. | geändert | G 2022-067 |
+| 14.11.2023 | 01.01.2024 | § 6 Abs. 1, k. | geändert | G 2023-089 |
+| 14.11.2023 | 01.01.2024 | § 7 Abs. 1, h. | geändert | G 2023-089 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 20
