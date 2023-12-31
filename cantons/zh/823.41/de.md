@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "823.41"
 title: "Verordnung über die tripartite Kommission für arbeitsmarktliche Aufgaben und die Kontrollbehörde gemäss Entsendegesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://zh.odat.ch/cc/823.41-107.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/823.41-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21877"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,9 +32,9 @@ Der Regierungsrat beschliesst:
 
 ###### § 2 Vorsitz
 
-<sup>1</sup> Die Kommission steht unter dem Vorsitz der Chefin oder des Chefs des Amtes für Wirtschaft und Arbeit.
+<sup>1</sup> Die Kommission steht unter dem Vorsitz der Chefin oder des Chefs des Amtes für Wirtschaft (AWI)[^6].
 
-<sup>2</sup> Der Regierungsrat wählt aus dem Kreis der Vertreterinnen und Vertreter von Staat und Gemeinden eine stellvertretende Vorsitzende oder einen stellvertretenden Vorsitzenden.[^6]
+<sup>2</sup> Der Regierungsrat wählt aus dem Kreis der Vertreterinnen und Vertreter von Staat und Gemeinden eine stellvertretende Vorsitzende oder einen stellvertretenden Vorsitzenden.[^7]
 
 ###### § 3 Zusammenarbeit
 
@@ -45,15 +45,15 @@ Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über eine gemeinsame
 <sup>1</sup> Die tripartite Kommission nimmt die Aufgaben wahr, die sich aus folgenden Gesetzesbestimmungen ergeben:
 
 - a. [^1] Art. 85 d des Arbeitslosenversicherungsgesetzes[^5],
-- b. Art. 360 a und 360b OR[^7],
-- c. Art. 1 a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^8],
-- d. [^1] Art. 7 Abs. 1 lit. b des Entsendegesetzes[^9].
+- b. Art. 360 a und 360b OR[^8],
+- c. Art. 1 a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^9],
+- d. [^1] Art. 7 Abs. 1 lit. b des Entsendegesetzes[^10].
 
 <sup>2</sup> Der Regierungsrat kann der tripartiten Kommission im Einverständnis mit den Sozialpartnern Aufgaben nach Art. 85 des Arbeitslosenversicherungsgesetzes[^5] übertragen.
 
 ###### § 5[^4] Streitfälle
 
-Die Volkswirtschaftsdirektion entscheidet Streitfälle im Sinne von Art. 360 b Abs. 5 OR[^7].
+Die Volkswirtschaftsdirektion entscheidet Streitfälle im Sinne von Art. 360 b Abs. 5 OR[^8].
 
 ###### § 6[^1] Reglement
 
@@ -63,11 +63,11 @@ Die Kommission erlässt ein Reglement, das ihre Arbeitsweise und das Abstimmungs
 
 Die Volkswirtschaftsdirektion stellt das Sekretariat und trägt die Kosten der Kommission.
 
-# B.[^4] Kantonale Kontrollbehörde gemäss Entsendegesetz[^9]
+# B.[^4] Kantonale Kontrollbehörde gemäss Entsendegesetz[^10]
 
 ###### § 8[^4]
 
-Das Amt für Wirtschaft und Arbeit (AWA) ist kantonale Kontrollbehörde im Sinne von Art. 7 Abs. 1 lit. d Entsendegesetz[^9].
+Das AWI[^6] ist kantonale Kontrollbehörde im Sinne von Art. 7 Abs. 1 lit. d Entsendegesetz[^10].
 
 # C.[^4] Schlussbestimmung
 
@@ -80,7 +80,8 @@ Diese Verordnung tritt am 1. Dezember 2002 in Kraft.
 [^3]: Vom Bund genehmigt am 21. November 2002.
 [^4]: Eingefügt durch RRB vom 30. Juni 2004 (OS 59, 175). In Kraft seit 1. Juni 2004.
 [^5]: SR 837.0.
-[^6]: Fassung gemäss RRB vom 30. Oktober 2019 (OS 74, 615; ABl 2019-11-08). In Kraft seit 1. Januar 2020.
-[^7]: SR 220.
-[^8]: SR 221.215.311.
-[^9]: SR 823.20.
+[^6]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 556; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
+[^7]: Fassung gemäss RRB vom 30. Oktober 2019 (OS 74, 615; ABl 2019-11-08). In Kraft seit 1. Januar 2020.
+[^8]: SR 220.
+[^9]: SR 221.215.311.
+[^10]: SR 823.20.
