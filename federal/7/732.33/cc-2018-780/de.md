@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/780"
 title: "Verordnung vom 14. November 2018 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung, NFSV)"
 short: "NFSV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-780-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-780-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Notfallschutz in der Umgebung von Kernanlagen
 
 (Notfallschutzverordnung, NFSV)
 
-vom 14. November 2018 (Stand am 1. Januar 2023)
+vom 14. November 2018 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -302,7 +302,7 @@ Anhang 3
 
 # Den Notfallschutzzonen 1 und 2 zugeordnete Gemeinden und Gemeindeteile sowie spezielle Gefährdungszone PSI/ZWILAG (Zone 1)
 
-## 1. Gemeinden der Notfallschutzzonen 1 und 2 <br>inklusive der Gefahrensektoren[^11]
+## 1. Gemeinden der Notfallschutzzonen 1 und 2 inklusive der Gefahrensektoren[^11]
 
 Bezeichnungen der Kernkraftwerke:
 
@@ -325,7 +325,7 @@ Bezeichnungen der Kernkraftwerke:
 | Auenstein | Brugg | AG | G |  | X | X |  |  |  |  |
 | Avenches | La Broye-Vully | VD | M |  |  |  | X | X |  |  |
 | Bachs | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
-| Baden | Baden | AG | B/L |  |  | X | X |  |  |  |
+| Baden[^12] | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Bargen (BE) | Seeland | BE | M |  |  |  |  | X | X | X |
 | Belfaux (nur Cutterwil) | La Sarine | FR | M |  |  |  | X | X |  |  |
 | Bellmund | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
@@ -354,7 +354,7 @@ Bezeichnungen der Kernkraftwerke:
 | Böztal | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Bremgarten bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Brittnau | Zofingen | AG | G |  |  | X | X | X |  |  |
-| Brugg[^12] | Brugg | AG | B/L |  |  | X | X | X |  |  |
+| Brugg[^13] | Brugg | AG | B/L |  |  | X | X | X |  |  |
 | Brugg (nur ehem. Gde. Schinznach-Bad) | Brugg | AG | G |  | X |  |  |  |  | X |
 | Brügg | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Brunegg | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
@@ -403,8 +403,8 @@ Bezeichnungen der Kernkraftwerke:
 | Erlinsbach (SO) (nur ehem. Gde. Obererlinsbach) | Gösgen | SO | G |  | X | X |  |  | X | X |
 | Evilard / Leubringen | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Faoug | La Broye-Vully | VD | M |  |  |  | X | X |  |  |
-| Ferenbalm <br>(nur Weiler Haselhof) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
-| Ferenbalm <br>(ohne Weiler Haselhof) | Bern-Mittelland | BE | M |  |  | X | X | X | X |  |
+| Ferenbalm (nur Weiler Haselhof) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Ferenbalm (ohne Weiler Haselhof) | Bern-Mittelland | BE | M |  |  | X | X | X | X |  |
 | Finsterhennen | Seeland | BE | M |  |  |  |  | X | X |  |
 | Fisibach | Zurzach | AG | B/L |  | X | X |  |  |  |  |
 | Fislisbach | Baden | AG | B/L |  |  | X | X |  |  |  |
@@ -447,8 +447,8 @@ Bezeichnungen der Kernkraftwerke:
 | Hendschiken | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Hermrigen | Seeland | BE | M |  |  |  |  |  | X | X |
 | Hersberg | Liestal | BL | G |  |  |  |  |  | X | X |
-| Herznach-Ueken[^13] | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
-| Herznach-Ueken[^14] | Laufenburg | AG | G |  | X |  |  |  |  | X |
+| Herznach-Ueken | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
+| Herznach-Ueken | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Hirschthal | Aarau | AG | G |  | X | X | X |  |  |  |
 | Holderbank (AG) | Lenzburg | AG | B/L |  |  |  | X | X |  |  |
 | Holderbank (AG) | Lenzburg | AG | G |  | X | X |  |  |  |  |
@@ -535,7 +535,7 @@ Bezeichnungen der Kernkraftwerke:
 | Mühleberg (nördlich der Bahnlinie) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
 | Mühleberg (südlich der Bahnlinie) | Bern-Mittelland | BE | M |  | X | X | X | X |  |  |
 | Mülligen | Brugg | AG | B/L |  |  | X | X |  |  |  |
-| Münchenbuchsee[^15] | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
+| Münchenbuchsee | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Münchenwiler | Bern-Mittelland | BE | M |  |  |  | X | X |  |  |
 | Münchwilen (AG) | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Münchwilen (AG) | Laufenburg | AG | G |  |  |  |  |  | X | X |
@@ -585,7 +585,7 @@ Bezeichnungen der Kernkraftwerke:
 | Pfaffnau | Willisau | LU | G |  |  |  | X | X |  |  |
 | Plateau de Diesse (nur ehem. Gde. Prêles) | Berner Jura | BE | M |  |  |  |  | X | X |  |
 | Port | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
-| Radelfingen <br>(nur Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M | X |  |  |  |  |  |  |
+| Radelfingen (nur Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M | X |  |  |  |  |  |  |
 | Radelfingen (ohne Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M |  | X |  |  | X | X | X |
 | Ramlinsburg | Liestal | BL | G |  |  |  |  | X | X |  |
 | Rapperswil (BE) | Seeland | BE | M |  | X |  |  |  |  | X |
@@ -665,7 +665,6 @@ Bezeichnungen der Kernkraftwerke:
 | Triengen | Sursee | LU | G |  |  | X | X |  |  |  |
 | Trimbach | Gösgen | SO | G |  |  |  | X | X | X |  |
 | Tschugg | Seeland | BE | M |  |  |  |  | X | X |  |
-| Turgi | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Twann-Tüscherz | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Ueberstorf | Sense | FR | M |  |  | X | X |  |  |  |
 | Uerkheim | Zofingen | AG | G |  |  | X | X |  |  |  |
@@ -703,8 +702,8 @@ Bezeichnungen der Kernkraftwerke:
 | Wittinsburg | Sissach | BL | G |  |  |  |  |  | X | X |
 | Wittnau | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Wittnau | Laufenburg | AG | G |  | X |  |  |  | X | X |
-| Wohlen bei Bern (teilweise)[^16] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
-| Wohlen bei Bern (teilweise)[^17] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
+| Wohlen bei Bern (teilweise)[^14] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Wohlen bei Bern (teilweise)[^15] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Wohlenschwil | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Wölflinswil | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
 | Wölflinswil | Laufenburg | AG | G |  | X |  |  |  |  | X |
@@ -721,15 +720,14 @@ Bezeichnungen der Kernkraftwerke:
 | Zofingen | Zofingen | AG | G |  |  | X | X | X |  |  |
 | Zollikofen | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Zunzgen | Sissach | BL | G |  |  |  |  |  | X | X |
-| Zurzach[^18] | Zurzach | AG | B/L |  | X | X | X |  |  |  |
+| Zurzach[^16] | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Zuzgen | Rheinfelden | AG | G |  |  |  |  |  | X | X |
 | Zuzwil (BE) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 
-## 2. Spezielle Gefährdungszone PSI/ZWILAG (Zone 1)[^19]
+## 2. Spezielle Gefährdungszone PSI/ZWILAG (Zone 1)[^17]
 
-2.1 Die spezielle Gefährdungszone PSI/ZWILAG umfasst die Gemeinden Döttingen Gebiet südlich der Surb, Böttstein ohne Ortsteile Kleindöttingen und Burlen, Untersiggenthal Gebiet Siggenthal Station, Villigen und Würenlingen.
-
-2.2 Die Gebiete werden gemäss der Geoinformationsverordnung vom 21. Mai 2008[^20] vom ENSI erhoben, nachgeführt und verwaltet.
+- 2.1 Die spezielle Gefährdungszone PSI/ZWILAG umfasst die Gemeinden Döttingen Gebiet südlich der Surb, Böttstein ohne Ortsteile Kleindöttingen und Burlen, Untersiggenthal Gebiet Siggenthal Station, Villigen und Würenlingen.
+- 2.2 Die Gebiete werden gemäss der Geoinformationsverordnung vom 21. Mai 2008[^18] vom ENSI erhoben, nachgeführt und verwaltet.
 
 Anhang 4
 
@@ -737,8 +735,8 @@ Anhang 4
 
 # Planungsgebiete
 
-- 1. Das Planungsgebiet für die Verteilung der Jodtabletten umfasst die gesamte Schweiz. Verteilung, Lagerung, Abgabe und Kontrollen richten sich nach den Artikeln 3–9 der Jodtabletten-Verordnung vom 22. Januar 2014[^21]30.
-- 2. Die Anordnung der Einnahme von Jodtabletten richtet sich nach dem Dosis-Massnahmenkonzept nach Anhang 2 der der Bevölkerungsschutzverordnung vom 11. November 2020[^22].
+- 1. Das Planungsgebiet für die Verteilung der Jodtabletten umfasst die gesamte Schweiz. Verteilung, Lagerung, Abgabe und Kontrollen richten sich nach den Artikeln 3–9 der Jodtabletten-Verordnung vom 22. Januar 2014[^19]30.
+- 2. Die Anordnung der Einnahme von Jodtabletten richtet sich nach dem Dosis-Massnahmenkonzept nach Anhang 2 der der Bevölkerungsschutzverordnung vom 11. November 2020[^20].
 
 Anhang 5
 
@@ -748,13 +746,13 @@ Anhang 5
 
 I
 
-Die Notfallschutzverordnung vom 20. Oktober 2010[^23] wird aufgehoben.
+Die Notfallschutzverordnung vom 20. Oktober 2010[^21] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^24]
+…[^22]
 
 [^1]: SR 732.1
 [^2]: [AS 2003 4187, 4327; 2005 2881 Ziff. II Abs. 1 Bst. c; 2006 2197 Anhang Ziff. 47; 2009 6617 Anhang Ziff. 3; 2010 6015 Anhang Ziff. 4; 2011 5891; 2014 3545 Art. 23; 2015 187; 2016 4277 Anhang Ziff. 7; 2018 5343 Anhang Ziff. 7. AS 2020 4995 Anhang Ziff. I]. Siehe heute: das BG vom 20. Dezember 2019 (SR 520.1).
@@ -767,16 +765,14 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^9]: SR 520.12
 [^10]: Fassung gemäss Anhang 3 Ziff. II 6 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
 [^11]: Die Zuordnung der Gemeinden zu den Zonen ist einsehbar unter www.ensi.ch/de > Notfallschutz > Notfallschutz und Zonenpläne.
-[^12]: Die ehemalige Gemeinde Schinznach-Bad ist nur den Sektoren 3 und 4 zugeordnet.
-[^13]: Fusion der Gemeinden Herznach und Ueken.
-[^14]: Fusion der Gemeinden Herznach und Ueken.
-[^15]: Fusion der Gemeinden Diemerswil und Münchenbuchsee.
-[^16]: Nur Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
-[^17]: Ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
-[^18]: Die ehemaligen Gemeinden Kaiserstuhl, Rekingen, Rümikon und Wislikofen sind nur den Sektoren 1 und 2 zugeordnet.
-[^19]: Die spezielle Gefährdungszone PSI/ZWILAG ist einsehbar unter www.ensi.ch/de > Notfallschutz > Notfallschutz und Zonenpläne.
-[^20]: SR 510.620
-[^21]: 30 SR 814.52
-[^22]: SR 520.12
-[^23]: [AS 2010 5191; 2018 4335]
-[^24]: Die Änderungen können unter AS 2018 4953 konsultiert werden.
+[^12]: Fusion der Gemeinden Baden und Turgi.
+[^13]: Die ehemalige Gemeinde Schinznach-Bad ist nur den Sektoren 3 und 4 zugeordnet.
+[^14]: Nur Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^15]: Ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^16]: Die ehemaligen Gemeinden Kaiserstuhl, Rekingen, Rümikon und Wislikofen sind nur den Sektoren 1 und 2 zugeordnet.
+[^17]: Die spezielle Gefährdungszone PSI/ZWILAG ist einsehbar unter www.ensi.ch/de > Notfallschutz > Notfallschutz und Zonenpläne.
+[^18]: SR 510.620
+[^19]: 30 SR 814.52
+[^20]: SR 520.12
+[^21]: [AS 2010 5191; 2018 4335]
+[^22]: Die Änderungen können unter AS 2018 4953 konsultiert werden.
