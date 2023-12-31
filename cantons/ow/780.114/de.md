@@ -1,144 +1,134 @@
 ---
 jurisdiction: "OW"
 number: "780.114"
-title: "Ausführungsbestimmungen über die Emissionskontrollen bei Feuerungsanlagen"
+title: "Ausführungsbestimmungen zur Luftreinhalte-Verordnung"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/227881/de"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/780.114/versions/1842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13655"
-format: "pdf"
+format: "lexwork"
 ---
 
 780.114
-Ausführungsbestimmungen
-über die Emissionskontrollen bei
-Feuerungsanlagen
-vom 4. September 2007 (Stand 1. Oktober 2007)
+
+Ausführungsbestimmungen<br>zur Luftreinhalte-Verordnung
+
+(AB LRV)
+
+vom 05.12.2023 (Stand 01.01.2024)
+
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 11, 16 ff., 36 und 48 des Umweltschutzgesetzes
-(USG) vom 7. Oktober 19831), Artikel 7 ff. der Luftreinhalte-Verordnung
-(LRV) vom 16. Dezember 1985 2), Artikel 3 Absatz 4 der kantonalen Umweltschutzverordnung vom 16. März 2006 3) sowie des Allgemeinen Gebührengesetzes vom 21. April 20054),
-gestützt auf Artikel 12 Buchstabe c der kantonalen Umweltschutzverordnung vom 16. März 20065),
+
+in Ausführung von Artikel 11, 16 ff., 38 und 48 des Umweltschutzgesetzes vom 7. Oktober 1983[^1], Artikel 7 ff. und Artikel 26a f. der Luftreinhalte-Verordnung vom 16. Dezember 1985[^2],
+
+gestützt auf Artikel 75 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai 1968[^3] und Artikel 12 Buchstaben c und d der kantonalen Umweltschutzverordnung vom 16. März 2006[^4],
+
 beschliesst:
-Art. 1
 
-Vereinbarungen des Kantons
+# 1. Emissionskontrollen bei Feuerungsanlagen
 
-Das Volkswirtschaftsdepartement schliesst mit der Geschäftsstelle
-Feuerungskontrolle (GFK), Luzern, Vereinbarungen über den Vollzug der
-Emissionskontrollen für die Öl-, Gas- und Holzfeuerungsanlagen ab.
-1
+###### Art. 1 Vereinbarung des Kantons
 
-Die Vereinbarungen regeln die Aufgaben der Geschäftsstelle und die
-Aufsicht des Kantons.
-2
+<sup>1</sup> Das Volkswirtschaftsdepartement kann mit der Geschäftsstelle Feuerungskontrolle eine Vereinbarung über den Vollzug der Emissionskontrollen für die Öl-, Gas- und Holzfeuerungsanlagen abschliessen.
 
-3
+<sup>2</sup> Die Vereinbarung regelt die Aufgaben der Geschäftsstelle Feuerungskontrolle und die Aufsicht des Kantons.
 
-Ein Anteil aus dem Erlös der Vignetten deckt die Kosten.
+<sup>3</sup> Die Kosten werden durch eine verursachergerechte Gebühr gedeckt.
 
-Art. 2
+###### Art. 2 Vereinbarungen der Gemeinde
 
-Vereinbarungen der Gemeinden
+<sup>1</sup> Die Einwohnergemeinden können mit einer Administrationsstelle Feuerungskontrolle Vereinbarungen über die Emissionskontrollen für die Öl-, Gas- und Holzfeuerungsanlagen abschliessen.
 
-Die Einwohnergemeinden schliessen mit der Administrationsstelle
-Feuerungskontrolle Obwalden Vereinbarungen über die Emissionskontrollen für die Öl-, Gas- und Holzfeuerungsanlagen ab.
-1
+<sup>2</sup> Die Vereinbarungen regeln die Aufgaben der Administrationsstelle. Diese sind in einem Pflichtenheft festzulegen. Die Administrationsstelle arbeitet mit der Geschäftsstelle Feuerungskontrolle zusammen.
 
-1)
-2)
-3)
-4)
-5)
+<sup>3</sup> Die Kosten werden durch eine verursachergerechte Gebühr gedeckt.
 
-SR 814.01
-SR 814.318.142.1
-GDB 780.11
-GDB 643.1
-GDB 780.11
+###### Art. 3 Aufwand der Kontrollperson
 
-OGS 2007, 52
+<sup>1</sup> Die von der Betreiberin oder vom Betreiber einer Öl-, Gas- oder Holzfeuerungsanlage beauftragte Kontrollperson stellt für die Kontrolle gemäss Aufwand Rechnung und verrechnet je kontrollierte Anlage eine Gebühr.
 
-780.114
-Die Vereinbarungen regeln die Aufgaben der Administrationsstelle
-Feuerungskontrolle Obwalden. Die Administrationsstelle arbeitet mit der
-Geschäftsstelle Feuerungskontrolle Luzern zusammen.
-2
+###### Art. 4 Festlegung der Kontrollgebühr
 
-3
+<sup>1</sup> Das Aufsichtsorgan der Zentralschweizer Kantone über die Geschäftsstelle Feuerungskontrolle legt die Höhe der Kontrollgebühr (Vignette) fest.
 
-Ein Anteil aus dem Erlös der Vignetten deckt die Kosten.
+# 2. Emissionsbegrenzung bei grossen Holzfeuerungsanlagen
 
-Art. 3
+###### Art. 5 Qualitätsanforderungen
 
-Aufwand der Kontrollperson
+<sup>1</sup> Die Neuerstellung und der Ersatz von Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 Kilowatt (kW) sind baubewilligungspflichtig und nur zulässig, wenn die Anlage nach den anerkannten Regeln des Immissionsschutzes geplant und realisiert wird. Als Nachweis gilt der Prüfbescheid gemäss dem Qualitäts-Management-System der «Holzenergie Schweiz» (QM Holzheizwerke) oder gleichwertiger Instrumente.
 
-Die von der Betreiberin oder vom Betreiber einer Öl-, Gas- oder Holzfeuerungsanlage beauftragte Kontrollperson stellt für die Kontrolle gemäss Aufwand Rechnung und verrechnet je kontrollierte Anlage eine Vignette.
-1
+###### Art. 6 Nachweis
 
-Art. 4
+<sup>1</sup> Der Nachweis ist zusammen mit dem Baugesuch bei der Einwohnergemeinde einzureichen.
 
-Gebühr der Vignette
+<sup>2</sup> Die Beurteilung erfolgt im Baubewilligungsverfahren durch das Amt für Landwirtschaft und Umwelt.
 
-Die Gebühr der Vignette für Öl-, Gas- und Holzfeuerungen beträgt
-Fr. 35.–, zuzüglich Mehrwertsteuer.
-1
+<sup>3</sup> Am Ende des ersten Betriebsjahres hat der Betreiber der Holzfeuerungsanlage die Betriebsdaten der Anlage bei der Geschäftsstelle QM Holzheizwerke einzureichen. Der Abschlussbericht der Geschäftsstelle QM Holzheizwerke ist unaufgefordert beim Amt für Landwirtschaft und Umwelt einzureichen.
 
-Art. 5
-1
+# 3. Verbrennen von Grünabfällen
 
-2
+###### Art. 7 Begriffe
 
-Inkrafttreten
+<sup>1</sup> Als Grünabfälle werden natürliche Wald-, Feld- und Gartenabfälle bezeichnet.
 
-Diese Ausführungsbestimmungen treten am 1. Oktober 2007 in Kraft.
+<sup>2</sup> Als Anlagen für die Verbrennung von Grünabfällen gelten Feuerungsanlagen zur Wärmegewinnung, die für die Verbrennung von Grünabfällen eingerichtet sind.
 
-780.114
+###### Art. 8 Verbot
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>1</sup> Das Verbrennen von Grünabfällen ausserhalb von Anlagen für die Verbrennung von Grünabfällen ist verboten.
 
-Inkrafttreten
+###### Art. 9 Ausnahmen
 
-Element
+<sup>1</sup> Grill- und Brauchtumsfeuer mit naturbelassenem und trockenem Holz sind gestattet.
 
-Änderung
+<sup>2</sup> Ausnahmen vom Verbot des Verbrennens von Grünabfällen können auf schriftliches Gesuch hin vom Amt für Landwirtschaft und Umwelt bewilligt werden, sofern ein überwiegendes Interesse besteht und keine übermässigen Immissionen entstehen, insbesondere:
 
-Fundstelle
+- a. zur Bekämpfung von gefährlichen Pflanzenschädlingen und Pflanzenkrankheiten (phytosanitarische Massnahmen);
+- b. zur Verhinderung von Verklausungen bei Fliessgewässern in schwer zugänglichen Gebieten;
+- c. in weiteren Ausnahmesituationen.
 
-04.09.2007
+# 4. Dieselbetriebene Maschinen im stationären Einsatz
 
-01.10.2007
+###### Art. 10 Partikelfilter
 
-Erlass
+<sup>1</sup> Maschinen mit Dieselmotor und einer Leistung von mehr als 37 kW dürfen nur mit Partikelfiltersystemen betrieben werden.
 
-Erstfassung
+<sup>2</sup> Die Partikelfiltersysteme haben den Anforderungen von Anhang 4 Ziff. 32 und 33 LRV zu genügen.
 
-OGS 2007, 52
+###### Art. 11 Ausnahmen und Nachrüstung
 
-3
+<sup>1</sup> Von der Ausrüstungspflicht ausgenommen sind Maschinen mit weniger als 50 Betriebsstunden pro Jahr und Maschinen, die ausschliesslich in der Landwirtschaft eingesetzt werden.
 
-780.114
+<sup>2</sup> Das Amt für Landwirtschaft und Umwelt kann mit Betreibern spezielle Regelungen vereinbaren.
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>3</sup> Für die Nachrüstung bestehender Maschinen gelten die Bestimmungen gemäss der Allgemeinverfügung des Amts für Landwirtschaft und Umwelt vom 14. Januar 2015, publiziert im Amtsblatt Nr. 3 vom 15. Januar 2015, S. 80.
 
-Beschluss
+**Informationen zum Erlass**
 
-Inkrafttreten
+Ursprüngliche Fundstelle: OGS 2023, 38
 
-Änderung
+Ursprüngliches Inkrafttreten: 1. Januar 2024
 
-Fundstelle
+Aufgehobene Erlasse:
 
-Erlass
+- Ausführungsbestimmungen über die Emissionskontrollen bei Feuerungsanlagen vom 4. September 2007 (OGS 2007, 52)
+- Ausführungsbestimmungen über das Verbot des Verbrennens von Grünabfällen vom 16. Dezemnber 2008 (OGS 2008, 122)
 
-04.09.2007
+OGS 2023, 38
 
-01.10.2007
+# Änderungstabelle - Nach Beschluss
 
-Erstfassung
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.12.2023 | 01.01.2024 | Erlass | Erstfassung | OGS 2023, 38 |
 
-OGS 2007, 52
+# Änderungstabelle - Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.12.2023 | 01.01.2024 | Erstfassung | OGS 2023, 38 |
+
+[^1]: SR 814.01
+[^2]: SR 814.318.142.1
+[^3]: GDB 101.0
+[^4]: GDB 780.11
