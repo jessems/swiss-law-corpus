@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.110"
 title: "Personal- und Besoldungsgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/231849/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17115"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Besetzung offener Stellen
 
 Anstellungsbehörde kann in begründeten Fällen auf die öffentliche Ausschreibung verzichten.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 1
 
@@ -169,14 +169,14 @@ c) Anforderungen
 1 Die Begründung eines Arbeitsverhältnisses setzt die fachliche und persönliche
 
 Eignung für die Stelle voraus.
-SRSZ 1.2.2023
+2 Die Gesetzgebung und die Anstellungsbehörde können weitere Voraussetzungen
+
+für die Anstellung verlangen, die in die Ausschreibung aufzunehmen sind.
+SRSZ 1.2.2024
 
 3
 
 145.110
-2 Die Gesetzgebung und die Anstellungsbehörde können weitere Voraussetzungen
-
-für die Anstellung verlangen, die in die Ausschreibung aufzunehmen sind.
 § 15 21
 
 Dauer
@@ -191,7 +191,9 @@ Probezeit
 2 Die Probezeit kann durch schriftliche Vereinbarung oder durch Entscheid der
 
 Anstellungsbehörde auf höchstens sechs Monate verlängert werden.
-3 Während der ersten drei Monate der Probezeit kann das Arbeitsverhältnis jederzeit mit einer Kündigungsfrist von sieben Tagen gekündigt werden. Danach beträgt
+3 Während der ersten drei Monate der Probezeit kann das Arbeitsverhältnis jeder-
+
+zeit mit einer Kündigungsfrist von sieben Tagen gekündigt werden. Danach beträgt
 die Kündigungsfrist 14 Tage.
 § 18 24
 
@@ -229,13 +231,12 @@ b) Fristen
 
 a) im ersten Anstellungsjahr ein Monat;
 b) ab zweitem Anstellungsjahr drei Monate.
+2 Im Anstellungsvertrag kann in begründeten Fällen eine längere Kündigungsfrist
+von maximal sechs Monaten vereinbart werden.
+3 Das Arbeitsverhältnis kann jeweils auf Ende eines Monats beendigt werden.
 4
 
 145.110
-2 Im Anstellungsvertrag kann in begründeten Fällen eine längere Kündigungsfrist
-
-von maximal sechs Monaten vereinbart werden.
-3 Das Arbeitsverhältnis kann jeweils auf Ende eines Monats beendigt werden.
 § 21 27
 
 Kündigungsschutz
@@ -246,6 +247,7 @@ a) Verfahren
 rechtliche Gehör zu gewähren.
 2 Die Kündigung ist von der Anstellungsbehörde schriftlich zu begründen.
 3 Bevor einem Mitarbeiter nach Ablauf der Probezeit gekündigt werden kann, der
+
 nicht geeignet ist, seine Aufgabe zu erfüllen oder dessen Leistung und Verhalten
 nicht befriedigen, sind ihm die Beanstandungen vorzuhalten und ist ihm eine Bewährungsfrist von mindestens drei Monaten anzusetzen. Auf die Ansetzung einer
 Bewährungsfrist kann verzichtet werden, wenn diese ihren Zweck nicht erfüllen
@@ -265,9 +267,10 @@ Leistung und sein Verhalten nicht befriedigen;
 c) ein Mitarbeiter seine Pflichten aus dem Arbeitsverhältnis schwer oder wiederholt verletzt hat;
 d) ein Mitarbeiter eine strafbare Handlung begangen hat, die nach Treu und
 Glauben mit der ordnungsgemässen Aufgabenerfüllung nicht vereinbar ist;
-e) eine Stelle aufgehoben oder in Bezug auf den Aufgaben-, Kompetenz- oder Verantwortungsbereich umgestaltet wird und der Mitarbeiter nicht bereit ist, die
-umgestaltete Stelle oder eine andere zumutbare Stelle anzunehmen oder wenn
-es nicht möglich ist, dem Mitarbeiter eine andere zumutbare Stelle anzubieten.
+e) eine Stelle aufgehoben oder in Bezug auf den Aufgaben-, Kompetenz- oder
+Verantwortungsbereich umgestaltet wird und der Mitarbeiter nicht bereit ist,
+die umgestaltete Stelle oder eine andere zumutbare Stelle anzunehmen oder
+wenn es nicht möglich ist, dem Mitarbeiter eine andere zumutbare Stelle anzubieten.
 § 21b 29
 
 c) zeitlicher Kündigungsschutz
@@ -284,13 +287,13 @@ c) während 30 Tagen im ersten Dienstjahr, während 90 Tagen ab zweitem bis
 und mit fünftem Dienstjahr und während 180 Tagen ab sechstem Dienstjahr
 im Fall unverschuldeter ganzer oder teilweiser Arbeitsunfähigkeit wegen
 Krankheit oder Unfall, ausser bei einem laufenden Kündigungsverfahren aufgrund von § 21a Abs. 2 Bst. b bis d;
-SRSZ 1.2.2023
+d) während der Schwangerschaft einer Mitarbeiterin und in den 16 Wochen nach
+der Niederkunft;
+SRSZ 1.2.2024
 
 5
 
 145.110
-d) während der Schwangerschaft einer Mitarbeiterin und in den 16 Wochen nach
-der Niederkunft;
 e) solange der Anspruch auf Betreuungsurlaub besteht, längstens aber während
 sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen beginnt.
 2 Ist die Kündigung vor Beginn einer Sperrfrist erfolgt, aber die Kündigungsfrist
@@ -304,6 +307,7 @@ Auflösung aus wichtigen Gründen
 
 Die Auflösung hat schriftlich und mit Begründung zu erfolgen.
 2 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu
+
 und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
 § 21d 31
 
@@ -333,13 +337,13 @@ kann keine AHV-Ersatzrente gewährt werden.
 Folgen einer unzulässigen Kündigung oder Auflösung
 
 1 Eine Kündigung, die während einer Sperrfrist nach § 21b ausgesprochen wird,
-
 ist nichtig und entfaltet keine Rechtswirkung.
 2 Ist eine Kündigung missbräuchlich nach den Bestimmungen des Obligationenrechts, ist eine Kündigung ohne sachlich zureichenden Grund nach § 21a Abs. 2
 oder in Missachtung der Verfahrensvorschriften nach § 21 ausgesprochen worden
 oder ist eine fristlose Entlassung nach § 21c ohne wichtigen Grund erfolgt, entstehen finanzielle Ansprüche nach § 21g, sofern der betroffene Mitarbeiter nicht
 wiedereingestellt wird. Hingegen kann in diesen Fällen kein Anspruch auf die
 Fortführung des Arbeitsverhältnisses abgeleitet werden.
+
 6
 
 145.110
@@ -385,7 +389,7 @@ des Obligationenrechts und setzt einen sachlich zureichenden Grund gemäss
 g) Ist eine Nichtwiederwahl in Missachtung der Anhörungsfrist gemäss Bst. e
 erfolgt, hat die auf Amtsdauer gewählte Person Anspruch auf eine anteilsmässige Abfindung in der Höhe der geltenden Kündigungsfrist gemäss § 20.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 7
 
@@ -454,6 +458,7 @@ Mitwirkung
 
 betrieblichen und beruflichen Angelegenheiten Vorschläge zu machen.
 2 Die Personalorganisationen werden über Änderungen von Personalvorschriften
+
 vorzeitig informiert und haben das Recht, dazu Stellung zu nehmen.
 § 27
 
@@ -501,7 +506,7 @@ ressen des Kantons zu wahren und seine Aufgaben rechtmässig, loyal, wirtschaftl
 3 Der Mitarbeiter untersteht im Rahmen der Gesetzgebung dem dienstlichen und
 fachlichen Weisungsrecht seiner Vorgesetzten.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 9
 
@@ -551,6 +556,7 @@ b) Überstunden
 
 Überstunden zu leisten.
 2 In den Vollzugserlassen wird die Kompensation als Regelfall und die Vergütung
+
 von Überstunden als Ausnahme geregelt.
 § 34 48
 
@@ -626,7 +632,7 @@ Bestandteile
 Die Besoldung setzt sich aus dem Jahreslohn gemäss §§ 44 f. sowie allfälligen
 Zulagen gemäss §§ 52 und 53 zusammen.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 11
 
@@ -640,8 +646,9 @@ Lohnsystem
 3 Die
 
 Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von
-164.2 Punkten (Basisindex Dezember 1982 = 100).
+166.5 Punkten (Basisindex Dezember 1982 = 100).
 § 43 57
+
 § 44 58
 
 Einreihung und Festlegung des Lohns
@@ -731,7 +738,7 @@ Dienstaltersgeschenk
 
 geschenk von 3% der Jahresbesoldung ausgerichtet. Nach je fünf weiteren Dienstjahren wird ihm ein jeweils um 1% höheres Dienstaltersgeschenk ausgerichtet.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 13
 
@@ -747,7 +754,7 @@ Arbeitsmarktzulage
 1 Zur Gewinnung oder Erhaltung eines besonders qualifizierten Mitarbeiters kön-
 
 nen der Regierungsrat und die Gerichte ausnahmsweise eine Arbeitsmarktzulage
-bis zu 20 % des Jahreslohnes zusprechen.
+bis zu 20% des Jahreslohnes zusprechen.
 2 Sie überprüfen periodisch, ob die Arbeitsmarktzulage weiterhin ausgerichtet,
 gekürzt oder gestrichen wird.
 § 52a 69
@@ -758,7 +765,7 @@ Funktionszulage
 
 zusätzliche Funktion oder erheblich erweiterte Aufgaben, können ihm der Regierungsrat und die Gerichte für die Dauer der Mehrbelastung eine Funktionszulage
 gewähren.
-2 Die Funktionszulage beträgt höchstens 20 % des Jahreslohnes. Sie bemisst sich
+2 Die Funktionszulage beträgt höchstens 20% des Jahreslohnes. Sie bemisst sich
 nach der Art, dem Umfang und den Anforderungen der übernommenen Funktion
 oder Aufgaben.
 3 Dauert die Übernahme der zusätzlichen Funktion oder erheblich erweiterten
@@ -787,11 +794,11 @@ b) Anteilmässige Besoldung
 Ein anteilmässiger Besoldungsanspruch auf die Leistungen nach §§ 44 f., 49 und
 51 bis 53 besteht, wenn:
 a) eine Teilzeitarbeit geleistet wird;
-b) das Arbeitsverhältnis nicht während eines ganzen Kalenderjahres besteht;
-c) während eines Kalenderjahres ein unbesoldeter Urlaub bezogen wird.
 14
 
 145.110
+b) das Arbeitsverhältnis nicht während eines ganzen Kalenderjahres besteht;
+c) während eines Kalenderjahres ein unbesoldeter Urlaub bezogen wird.
 § 55a 74
 § 56 75
 
@@ -839,6 +846,12 @@ a) der Ersatz der Kosten für die öffentlichen Verkehrsmittel als Regelfall;
 b) der Ersatz der Kosten für ein Privatfahrzeug als Ausnahmefall;
 c) der Ersatz der Mehrkosten für auswärtige Verpflegung;
 d) der Ersatz der Kosten für auswärtige Übernachtung;
+
+SRSZ 1.2.2024
+
+15
+
+145.110
 e) der Ersatz der Telefon- und Postgebühren;
 f) der Ersatz der Kosten für einen angeordneten Umzug.
 § 61
@@ -846,11 +859,6 @@ f) der Ersatz der Kosten für einen angeordneten Umzug.
 Naturalleistungen
 
 Der Regierungsrat regelt die Anrechnung von Naturalleistungen an den Lohn.
-SRSZ 1.2.2023
-
-15
-
-145.110
 § 61a 78
 
 VI. Rechtsschutz
@@ -877,10 +885,9 @@ Forderungen aus dem Arbeitsverhältnis zwischen dem Kanton und den Mitarbeitern 
 
 VII. Übergangs- und Schlussbestimmungen
 § 64 81
+1 Die
 
 Anpassung der Arbeitsverhältnisse
-
-1 Die
 
 öffentlich-rechtlichen Arbeitsverhältnisse der Mitarbeiter werden auf den
 1. Januar 1992 dem neuen Recht angepasst.
@@ -889,6 +896,10 @@ Anpassung der Arbeitsverhältnisse
 2000 als unbefristet angestellt, ohne dass ein schriftlicher Vertrag abgeschlossen
 werden muss. Vorbehalten bleibt die Auflösung des Dienstverhältnisses vor oder
 auf diesen Zeitpunkt nach bisherigem Recht.
+
+16
+
+145.110
 § 65 82
 
 Übergangsbestimmungen zur Änderung vom 25. Mai 2022
@@ -899,11 +910,7 @@ a) Garantie des Besitzstandes
 Inkrafttretens des neuen Rechts den Lohnbändern gemäss Anhang zu. Der bisherige Jahreslohn der einzelnen Mitarbeiter wird übernommen.
 2 Ist der bisherige Jahreslohn geringer als der Minimallohn des der Funktion des
 Mitarbeiters zugeordneten Lohnbandes, so wird der Lohn auf das Minimum angehoben.
-16
-
-145.110
 3 Ist der bisherige Jahreslohn grösser als der Maximallohn des der Funktion des
-
 Mitarbeiters zugeordneten Lohnbandes, so wird der Jahreslohn beibehalten bis er
 innerhalb des Lohnbandes liegt.
 § 65a 83
@@ -913,7 +920,9 @@ b) Überbrückungsrente
 1 Überbrückungsrenten, welche vor Inkrafttreten dieser Änderung zugesprochen
 
 wurden, werden weiterhin nach altem Recht ausgerichtet.
-2 Mitarbeiter, deren Arbeitsverhältnis innerhalb von drei Jahren seit dem Inkrafttreten dieser Änderung endet, und welche die Voraussetzungen für eine Überbrückungsrente nach altem Recht erfüllen, behalten ihren Anspruch auf eine Überbrückungsrente.
+2 Mitarbeiter, deren Arbeitsverhältnis innerhalb von drei Jahren seit dem Inkraft-
+
+treten dieser Änderung endet, und welche die Voraussetzungen für eine Überbrückungsrente nach altem Recht erfüllen, behalten ihren Anspruch auf eine Überbrückungsrente.
 § 65b 84
 
 c) Dienstaltersgeschenk
@@ -932,10 +941,18 @@ mit Ausnahme der §§ 15 bis 20 aufgehoben.
 Die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom
 17. März 199987 wird wie folgt geändert:
 § 3 Abs. 2
-2 Zu diesem Zweck enthält die Verordnung besondere Instrumente, Zuständigkeiten und Verfahren, die von den allgemeinen Vorschriften über die Organisation
+diesem Zweck enthält die Verordnung besondere Instrumente, Zuständigkeiten und Verfahren, die von den allgemeinen Vorschriften über die Organisation
 und den Finanzhaushalt abweichen.
+2 Zu
+
 §§ 19 bis 22
 werden aufgehoben.
+
+SRSZ 1.2.2024
+
+17
+
+145.110
 § 67 88
 
 Referendum, Publikation, Inkrafttreten
@@ -946,139 +963,78 @@ verfassung.
 2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
 des Inkrafttretens. 89
-
-SRSZ 1.2.2023
-
-17
-
-145.110
 § 68 90
+
 Anhang: Lohntabelle 91
-Lohntabelle (Index 164.2)
+Lohntabelle (Index 166.5)
 Lohnband
-
-Minimum
-
 01
-
-50 994
-
-Maximum
-73 941
-
 02
-
-53 579
-
-80 369
-
 03
-
-56 333
-
-87 316
-
 04
-
-59 268
-
-93 644
-
 05
-
-62 397
-
-98 588
-
 06
 
-65 736
+Minimum
+51 708
+54 329
+57 122
+60 098
+63 271
+66 657
 
-103 862
+Maximum
+74 977
+81 495
+88 539
+94 956
+99 969
+105 317
 
 07
-
-69 299
-
-109 492
-
 08
-
-73 103
-
-115 503
-
 09
-
-77 168
-
-121 925
-
 10
-
-81 512
-
-128 789
-
 11
-
-86 158
-
-136 130
-
 12
-
-91 130
-
-143 985
-
 13
-
-96 452
-
-152 394
-
 14
-
-102 152
-
-161 400
-
 15
-
-108 261
-
-171 052
-
 16
-
-114 810
-
-181 400
-
 17
-
-121 837
-
-192 502
-
 18
-
-129 378
-
-204 418
-
 19
-
-137 788
-
-217 705
-
 20
 
-147 433
+70 270
+74 127
+78 249
+82 654
+87 365
+92 406
+97 803
+103 583
+109 777
+116 418
+123 544
+131 190
+139 718
+149 498
 
-232 944
+111 026
+117 121
+123 633
+130 593
+138 037
+146 002
+154 529
+163 661
+173 448
+183 941
+195 198
+207 281
+220 754
+236 208
 
 1 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 
@@ -1088,7 +1044,11 @@ vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember
 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember
 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47), vom 12. Dezember 2006 (GS 21102), vom 25. April 2007 (GS 21-125), vom 11. Dezember 2007 (GS 21-157), vom 10. Dezember
 2008 (GS 22-48), vom 14. Dezember 2010 (GS 22-132), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 247a), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10a), vom 25. Mai 2022
-(GS 26-79), vom 25. Mai 2022 (MaG, GS 26-80c) und vom 6. Dezember 2022 (GS 26-93).
+(GS 26-79), vom 25. Mai 2022 (MaG, GS 26-80c), vom 6. Dezember 2022 (GS 26-93) und vom
+5. Dezember 2023 (GS 27-25).
+18
+
+145.110
 2 Abs. 1 in der Fassung vom 22. März 2000; Abs. 2 in der Fassung vom 25. Mai 2022.
 3 Abs. 1 in der Fassung vom 22. März 2000; Überschrift in der Fassung vom 25. Mai 2022.
 4 Aufgehoben am 25. Mai 2022.
@@ -1096,9 +1056,6 @@ vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember
 6 Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 25. Mai 2022.
 7 Fassung vom 22. März 2000.
 8 Gliederungstitel in der Fassung vom 25. Mai 2022.
-18
-
-145.110
 9 Überschrift und Abs. 1 in der Fassung vom 22. März 2000.
 10 Gliederungstitel in der Fassung vom 25. Mai 2022.
 11 Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
@@ -1116,15 +1073,19 @@ vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember
 25. Mai 2022.
 22 Aufgehoben am 25. Mai 2022.
 23 Abs. 1 und 2 in der Fassung vom 25. April 2007 (Abs. 2 und 3 neu); Überschrift und Abs. 3 in
+
 der Fassung vom 25. Mai 2022.
 24 Abs. 1 bis 3 in der Fassung vom 22. März 2000 (Abs. 3 neu); Abs. 4 neu eingefügt am 25. Mai
+
 2022.
 25 Fassung vom 22. März 2000.
 26 Abs. 2 in der Fassung vom 25. April 2007 und Abs. 3 neu eingefügt am 22. März 2000.
 27 Abs. 1 und 2 in der Fassung vom 22. März 2000 (Abs. 3 neu); Abs. 3 in der Fassung vom
+
 25. Mai 2022.
 28 Neu eingefügt am 22. März 2000.
 29 Neu eingefügt am 22. März 2000; Abs.1 Bst. c in der Fassung vom und Bst. e neu eingefügt am
+
 25. Mai 2022.
 30 Neu eingefügt am 22. März 2000.
 31 Abs. 1 in der Fassung vom 19. Mai 2004; Überschrift in der Fassung vom 25. Mai 2022.
@@ -1149,21 +1110,24 @@ aufgehoben am 25. Mai 2022.
 48 Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde» ersetzt).
 49 Fassung vom 22. März 2000.
 50 Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 25. Mai 2022, Abs. 2 in der Fassung des gleichentags erlassenen MaG (GS 26-80c).
-51 Aufgehoben am 22. März 2000.
-52 Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde»
-ersetzt).
-53 Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde»
-ersetzt).
-54 Überschrift und Abs. 1 in der Fassung vom 25. April 2007.
-55 Fassung vom 25. Mai 2022.
-SRSZ 1.2.2023
+
+SRSZ 1.2.2024
 
 19
 
 145.110
+51 Aufgehoben am 22. März 2000.
+52 Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde»
+
+ersetzt).
+53 Abs. 1 in der Fassung vom 22. März 2000 (Begriff «Wahlbehörde» durch «Anstellungsbehörde»
+
+ersetzt).
+54 Überschrift und Abs. 1 in der Fassung vom 25. April 2007.
+55 Fassung vom 25. Mai 2022.
 56 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 4 und 5 aufgehoben am 25. Mai 2022;
 
-Abs. 3 in der Fassung vom 6. Dezember 2022.
+Abs. 3 in der Fassung vom 5. Dezember 2023.
 57 Aufgehoben am 25. Mai 2022.
 58 Überschrift, Abs. 1 und 2 in der Fassung vom 25. Mai 2022.
 59 Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. Mai 2022.
@@ -1207,9 +1171,9 @@ vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2298 und 23
 10. Dezember 2008 am 1. Januar 2009 (Abl 2008 2628), vom 14. Dezember 2010 am 1. Januar
 2011 (Abl 2010 2771), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom
 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906, 2178), vom 25. Mai 2022 am 1. Januar 2023
-(Abl 2022 3081), vom 25. Mai 2022 (GS 26-80c) am 1. Januar 2023 (Abl 2022 3159) und vom
-6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3082) in Kraft getreten.
+(Abl 2022 3081), vom 25. Mai 2022 (GS 26-80c) am 1. Januar 2023 (Abl 2022 3159), vom
+6. Dezember 2022 am 1. Januar 2023 (Abl 2022 3082) und vom 5. Dezember 2023 am 1. Januar 2024 (Abl 2023 2885) in Kraft getreten.
 90 Aufgehoben am 17. Dezember 2013.
-91 Fassung vom 6. Dezember 2022.
+91 Fassung vom 5. Dezember 2023.
 
 20
