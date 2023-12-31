@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2023-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/3461/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/4015/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonale Asylverordnung
 
 (kAV)
 
-Vom 16.10.2007 (Stand 01.04.2023)
+Vom 16.10.2007 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie auf die §§ 6 Abs. 3 und 32 Abs. 3 des Gesetzes über die Sozial- und die Jugendhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 2001[^2], \*
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Gesetz über die Sozial- und die Jugendhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 2001[^2], \*
 
 beschliesst:
 
@@ -63,20 +63,24 @@ beschliesst:
 
 ###### § 4 \* Eingliederung
 
-<sup>1</sup> Die Gemeinden vollziehen gegenüber den Personen gemäss § 1 Bst. b und c die Integrationsmassnahmen gemäss § 16 des Sozialhilfegesetzes. \*
+<sup>1</sup> Die Gemeinden vollziehen gegenüber den Personen gemäss § 1 Abs. 1 Bst. b und c die Integrationsmassnahmen gemäss § 16 des Sozialhilfegesetzes. \*
 
 - a. \* …
 - b. \* …
 
-<sup>2</sup> Die Gemeinden vollziehen gegenüber den Personen gemäss § 1 Bst. a, d und e die Beschäftigungsprogramme gemäss § 16 Abs. 2 Bst. d des Sozialhilfegesetzes. \*
+<sup>2</sup> Die Gemeinden vollziehen gegenüber den Personen gemäss § 1 Abs. 1 Bst. a, d und e die Beschäftigungsprogramme gemäss § 16 Abs. 2 Bst. d des Sozialhilfegesetzes. \*
 
 <sup>3</sup> Die Entschädigungen des Kantons an die Gemeinden richten sich in Abweichung von § 34 SHG nach § 18 Abs. 3 Bst. a und a<sup>bis</sup>. \*
 
-###### § 4a \* Assessmentcenter
+<sup>4</sup> Der Kanton kann zur Umsetzung der bundesrechtlichen Programme Leistungsvereinbarungen mit Dritten abschliessen. \*
 
-<sup>1</sup> Für vorläufig Aufgenommene, vorläufig aufgenommene Flüchtlinge und Personen mit einem positiven Asylentscheid stellt der Kanton Assessmentcenter zur Verfügung.
+###### § 4a \* Zentrum Integrationsförderung (ZIF) \*
 
-<sup>2</sup> Die Gemeinden sind verpflichtet, die Personen gemäss Abs. 1 den Assessmentcentern zuzuweisen und die entsprechenden Empfehlungen zu berücksichtigen.
+<sup>1</sup> Für vorläufig Aufgenommene, vorläufig aufgenommene Flüchtlinge und Personen mit einem positiven Asylentscheid stellt der Kanton ein Zentrum Integrationsförderung (ZIF) zur Verfügung. Das ZIF kann auch weiteren Personengruppen zur Verfügung stehen. \*
+
+<sup>2</sup> Die Gemeinden sind verpflichtet, die Personen gemäss Abs. 1 dem ZIF zuzuweisen und die entsprechenden Empfehlungen zu berücksichtigen. \*
+
+<sup>3</sup> In Einzelfällen kann der Kanton spezifische Integrationsmassnahmen direkt finanzieren. \*
 
 ###### § 5 Zuständigkeiten
 
@@ -98,7 +102,7 @@ beschliesst:
 
 ###### § 8 Mass des Grundbedarfs in einer Individualunterkunft \*
 
-<sup>1</sup> Die Unterstützungen an bedürftige Personen gemäss § 1 Bst. a, b und c in Individualunterkünften betragen pro Haushalt und Monat bei: \*
+<sup>1</sup> Die Unterstützungen an bedürftige Personen gemäss § 1 Abs. 1 Bst. a, b und c in Individualunterkünften betragen pro Haushalt und Monat bei: \*
 
 - a. \* 1 Person CHF 609.–;
 - b. \* 2 Personen CHF 993.–;
@@ -117,7 +121,7 @@ beschliesst:
 
 ###### § 9 Mass des Grundbedarfs in einer Kollektivunterkunft \*
 
-<sup>1</sup> Die Unterstützung an bedürftige Personen gemäss § 1 Bst. a, b und c in Kollektivunterkünften beträgt pro Person und Monat CHF 426.–, jedoch höchstens die Beträge gemäss § 8 Abs. 1. \*
+<sup>1</sup> Die Unterstützung an bedürftige Personen gemäss § 1 Abs. 1 Bst. a, b und c in Kollektivunterkünften beträgt pro Person und Monat CHF 426.–, jedoch höchstens die Beträge gemäss § 8 Abs. 1. \*
 
 <sup>2</sup> Sie deckt pauschal alle Aufwendungen ab, so insbesondere für Nahrung, Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
 
@@ -127,7 +131,7 @@ beschliesst:
 
 ###### § 10 Mass des Grundbedarfs für Personen gemäss § 1 Bst. d und e \*
 
-<sup>1</sup> Die Unterstützung an bedürftige Personen gemäss § 1 Bst. d und e beträgt pro Person und Tag CHF 8.30. \*
+<sup>1</sup> Die Unterstützung an bedürftige Personen gemäss § 1 Abs. 1 Bst. d und e beträgt pro Person und Tag CHF 8.30. \*
 
 <sup>2</sup> Sie deckt pauschal alle Aufwendungen für den Lebensunterhalt ab und ist nach Möglichkeit in Form von Sachleistungen abzugeben.
 
@@ -137,7 +141,7 @@ beschliesst:
 
 <sup>1</sup> Bei Personen in einer Pflegefamilie, in einem Heim, in einer Klinik oder in einer ähnlichen Einrichtung richtet sich das Mass der Unterstützung an die Aufwendungen für den Grundbedarf nach den aktuellen Bedürfnissen.
 
-<sup>2</sup> Das Mass der Unterstützung beträgt monatlich höchstens CHF 207.– für Personen gemäss § 1 Bst. a, b und c und monatlich höchstens CHF 83.– für Personen gemäss § 1 Bst. d und e. \*
+<sup>2</sup> Das Mass der Unterstützung beträgt monatlich höchstens CHF 207.– für Personen gemäss § 1 Abs. 1 Bst. a, b und c und monatlich höchstens CHF 83.– für Personen gemäss § 1 Abs. 1 Bst. d und e. \*
 
 <sup>3</sup> Das Mass der Unterstützung deckt pauschal alle Aufwendungen ab, so insbesondere für Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
 
@@ -153,7 +157,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton gewährt in Ausnahmefällen bedürftigen Personen gemäss § 1 Unterstützungen an die Aufwendungen für absolut unerlässliche medizinische Behandlung und Pflege, die durch die obligatorische Kranken- und Unfallversicherung nicht gedeckt sind. Vorbehalten bleibt Abs. 2.
 
-<sup>2</sup> Bei bedürftigen Personen gemäss § 1 Bst. b, die länger als 7 Jahre seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss Abs. 1.
+<sup>2</sup> Bei bedürftigen Personen gemäss § 1 Abs. 1 Bst. b, die länger als 7 Jahre seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss Abs. 1.
 
 ###### § 13 Verfahren bei medizinischen Behandlungen \*
 
@@ -163,29 +167,19 @@ beschliesst:
 
 <sup>3</sup> Der Kanton trägt die Kosten der Überprüfung, sofern sie nicht von der Kranken- und Unfallversicherung der gesuchstellenden Person übernommen werden.
 
-###### § 14 Zahnbehandlungen, Kostenvoranschlag
+###### § 14 Zahnbehandlungen \*
 
 <sup>1</sup> Die Gemeinden gewähren bedürftigen Personen gemäss § 1 Unterstützungen an die Aufwendungen für schmerzstillende Zahnbehandlungen.
 
 <sup>2</sup> Sie gewähren bedürftigen Personen gemäss § 1 Bst. b Unterstützungen für einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen des Sozialversicherungstarifs.
 
-<sup>3</sup> Die gesuchstellende Person hat vor Durchführung einer Behandlung einen Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig vorzunehmender, schmerzstillender Zahnbehandlungen. \*
+<sup>3</sup> … \*
 
-###### § 15 Verfahren bei Zahnbehandlungen \*
-
-<sup>1</sup> Gesuche um Unterstützung gemäss § 14 sind der Sozialhilfebehörde einzureichen.
-
-<sup>2</sup> Die Sozialhilfebehörde entscheidet über die Gesuche bis CHF 300.– direkt. Höhere Gesuche leitet sie an das Amt weiter.
-
-<sup>3</sup> Das Amt unterbreitet die Gesuche der zuständigen zahnärztlichen Person gemäss § 14 Abs. 3 der Sozialhilfeverordnung[^4]. Die zahnärztliche Person erstattet dem Amt Bericht nach Massgabe des Vertrags gemäss § 14 Abs. 3 der Sozialhilfeverordnung. \*
-
-<sup>4</sup> Das Amt kann von der gesuchstellenden Person eine Überprüfung durch den Vertrauenszahnarzt seiner Wahl verlangen. Die Kosten der Überprüfung trägt der Kanton.
-
-<sup>5</sup> Das Amt leitet den Bericht der zahnärztlichen Person sowie gegebenenfalls des Vertrauenszahnarztes an die Sozialhilfebehörde zum Entscheid über das Gesuch weiter. \*
+###### § 15 \* … \*
 
 ###### § 15a \* Zuschüsse und Abzüge (§ 6<sup>bis</sup> und 6<sup>ter</sup> SHG)
 
-<sup>1</sup> Personen gemäss § 1 Bst. d und e haben keinen Anspruch auf Einkommensfreibeträge.
+<sup>1</sup> Personen gemäss § 1 Abs. 1 Bst. d und e haben keinen Anspruch auf Einkommensfreibeträge.
 
 <sup>2</sup> Personen gemäss § 1 erhalten keine pauschale Minderung.
 
@@ -195,7 +189,7 @@ beschliesst:
 
 ###### § 16 Herabsetzung
 
-<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 30 % der Unterstützungen gemäss den §§ 8 und 9 herabgesetzt werden. Im Übrigen gelten die Bestimmungen der §§ 17a und 18 der Sozialhilfeverordnung[^5] sowie die diesbezügliche Bestimmung in der Bundesasylgesetzgebung sinngemäss. \*
+<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 30 % der Unterstützungen gemäss den §§ 8 und 9 herabgesetzt werden. Im Übrigen gelten die Bestimmungen der §§ 17a und 18 der Sozialhilfeverordnung[^4] sowie die diesbezügliche Bestimmung in der Bundesasylgesetzgebung sinngemäss. \*
 
 ###### § 17 Überprüfung von Arztzeugnissen durch den Vertrauensarzt
 
@@ -209,13 +203,13 @@ beschliesst:
 
 <sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten für die Betreuung, Unterbringung, Unterstützung und Verwaltung: \*
 
-- a. \* der bedürftigen Personen gemäss § 1 Bst. a, b und c pauschal mit CHF 37.50 pro Person und Tag,
-- b. \* der bedürftigen Personen gemäss § 1 Bst. d und e pauschal mit CHF 26.– pro Person und Tag.
+- a. \* der bedürftigen Personen gemäss § 1 Abs. 1 Bst. a, b und c pauschal mit CHF 37.50 pro Person und Tag,
+- b. \* der bedürftigen Personen gemäss § 1 Abs. 1 Bst. d und e pauschal mit CHF 26.– pro Person und Tag.
 
 <sup>1 <sup>bis</sup></sup> Er entschädigt die Gemeinden für die Kosten der obligatorischen Kranken- und Unfallversicherung der bedürftigen Personen gemäss § 1 \*
 
 - a. \* für die Prämien pauschal in der Höhe von 90 % der regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und Kinder pro Person und Tag gemäss dem Eidgenössischen Departement des Innern;
-- b. \* für die Franchisen und Selbstbehalte pauschal nach Massgabe von Art. 103 Abs. 1 bzw. 2 der Verordnung vom 27. Juni 1995[^6] über die Krankenversicherung (KVV) für die Altersgruppe pro Person und Tag.
+- b. \* für die Franchisen und Selbstbehalte pauschal nach Massgabe von Art. 103 Abs. 1 bzw. 2 der Verordnung vom 27. Juni 1995[^5] über die Krankenversicherung (KVV) für die Altersgruppe pro Person und Tag.
 
 <sup>2</sup> Von den Beträgen gemäss Abs. 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
 
@@ -235,10 +229,10 @@ beschliesst:
 
 <sup>1</sup> Der Kanton richtet die Entschädigungen wie folgt aus:
 
-- a. für Personen gemäss § 1 Bst. a längstens bis zum Tag der Wegweisung,
-- b. \* für Personen gemäss § 1 Bst. b diejenigen gemäss § 18 Abs. 1 Bst. a, Abs. 1<sup>bis</sup> sowie Abs. 3 Bst. b und c längstens während 7 Jahren seit Einreise in die Schweiz,
-- c. für Personen gemäss § 1 Bst. b diejenige gemäss § 4 Abs. 2 längstens bis zur Erteilung einer kantonalen Aufenthaltsbewilligung,
-- d. für Personen gemäss § 1 Bst. c längstens bis zur Erteilung einer kantonalen Aufenthaltsbewilligung und danach die Hälfte längstens bis zur Erteilung einer Niederlassungsbewilligung,
+- a. für Personen gemäss § 1 Abs. 1 Bst. a längstens bis zum Tag der Wegweisung,
+- b. \* für Personen gemäss § 1 Abs. 1 Bst. b diejenigen gemäss § 18 Abs. 1 Bst. a, Abs. 1<sup>bis</sup> sowie Abs. 3 Bst. b und c längstens während 7 Jahren seit Einreise in die Schweiz,
+- c. für Personen gemäss § 1 Abs. 1 Bst. b diejenige gemäss § 4 Abs. 2 längstens bis zur Erteilung einer kantonalen Aufenthaltsbewilligung,
+- d. für Personen gemäss § 1 Abs. 1 Bst. c längstens bis zur Erteilung einer kantonalen Aufenthaltsbewilligung und danach die Hälfte längstens bis zur Erteilung einer Niederlassungsbewilligung,
 - e. für Personen gemäss § 1 Bst. d und e für die Dauer der erfolgten Unterstützung.
 
 ###### § 19<sup>bis</sup> \* Entschädigung für Privatunterbringung
@@ -270,11 +264,11 @@ In der pauschalen Entschädigung sind anfallende Wohnnebenkosten von unterstütz
 
 ###### § 20 Änderung der Sozialhilfeverordnung
 
-<sup>1</sup> Die Sozialhilfeverordnung (SHV) vom 25. September 2001[^7] wird wie folgt geändert: ...[^8]
+<sup>1</sup> Die Sozialhilfeverordnung (SHV) vom 25. September 2001[^6] wird wie folgt geändert: ...[^7]
 
 ###### § 21 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Kantonale Asylverordnung (kAV) vom 20. Februar 2001[^9] wird aufgehoben.
+<sup>1</sup> Die Kantonale Asylverordnung (kAV) vom 20. Februar 2001[^8] wird aufgehoben.
 
 ###### § 22 Inkrafttreten
 
@@ -356,6 +350,15 @@ GS 36.0303
 | 29.11.2022 | 01.01.2023 | § 10a Abs. 2 | geändert | GS 2022.093 |
 | 29.11.2022 | 01.04.2023 | § 15a | eingefügt | GS 2022.093 |
 | 29.11.2022 | 01.04.2023 | § 15b | eingefügt | GS 2022.093 |
+| 12.12.2023 | 01.01.2024 | Ingress | geändert | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 4 Abs. 4 | eingefügt | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 4a | Titel geändert | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 4a Abs. 1 | geändert | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 4a Abs. 2 | geändert | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 4a Abs. 3 | eingefügt | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 14 | Titel geändert | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 14 Abs. 3 | aufgehoben | GS 2023.086 |
+| 12.12.2023 | 01.01.2024 | § 15 | aufgehoben | GS 2023.086 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -363,6 +366,7 @@ GS 36.0303
 |---|---|---|---|---|
 | Erlass | 16.10.2007 | 01.01.2008 | Erstfassung | GS 36.0303 |
 | Ingress | 14.06.2022 | 01.07.2022 | geändert | GS 2022.060 |
+| Ingress | 12.12.2023 | 01.01.2024 | geändert | GS 2023.086 |
 | § 1a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 2 Abs. 1 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 2 Abs. 2 | 29.10.2013 | 01.01.2014 | geändert | GS 38.290 |
@@ -376,7 +380,12 @@ GS 36.0303
 | § 4 Abs. 1, Bst. b. | 25.10.2022 | 01.01.2023 | aufgehoben | GS 2022.080 |
 | § 4 Abs. 2 | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
 | § 4 Abs. 3 | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
+| § 4 Abs. 4 | 12.12.2023 | 01.01.2024 | eingefügt | GS 2023.086 |
 | § 4a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 4a | 12.12.2023 | 01.01.2024 | Titel geändert | GS 2023.086 |
+| § 4a Abs. 1 | 12.12.2023 | 01.01.2024 | geändert | GS 2023.086 |
+| § 4a Abs. 2 | 12.12.2023 | 01.01.2024 | geändert | GS 2023.086 |
+| § 4a Abs. 3 | 12.12.2023 | 01.01.2024 | eingefügt | GS 2023.086 |
 | § 7 | 29.11.2022 | 01.04.2023 | aufgehoben | GS 2022.093 |
 | § 7 Abs. 3 | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.290 |
 | § 8 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
@@ -405,8 +414,11 @@ GS 36.0303
 | § 11 | 27.09.2011 | 01.11.2011 | totalrevidiert | GS 37.645 |
 | § 11 Abs. 1 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 13 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
+| § 14 | 12.12.2023 | 01.01.2024 | Titel geändert | GS 2023.086 |
 | § 14 Abs. 3 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
+| § 14 Abs. 3 | 12.12.2023 | 01.01.2024 | aufgehoben | GS 2023.086 |
 | § 15 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
+| § 15 | 12.12.2023 | 01.01.2024 | aufgehoben | GS 2023.086 |
 | § 15 Abs. 3 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1106 |
 | § 15 Abs. 5 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1106 |
 | § 15a | 29.11.2022 | 01.04.2023 | eingefügt | GS 2022.093 |
@@ -436,8 +448,7 @@ GS 36.0303
 [^2]: SGS 850
 [^3]: SGS 850.11
 [^4]: SGS 850.11
-[^5]: SGS 850.11
-[^6]: SR 832.102
-[^7]: SGS 850.11
-[^8]: GS 36.308
-[^9]: GS 34.49, SGS 850.19
+[^5]: SR 832.102
+[^6]: SGS 850.11
+[^7]: GS 36.308
+[^8]: GS 34.49, SGS 850.19
