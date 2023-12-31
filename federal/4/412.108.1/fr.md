@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Ordonnance du 15 septembre 2017 sur les systèmes d'information dans le domaine de la formation professionnelle et des hautes écoles (OSFPrHE)"
 short: "OSFPrHE"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-574-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-574-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes d’information dans le domaine de la formation 
 
 (OSFPrHE)
 
-du 15 septembre 2017 (État le 1<sup>er</sup> septembre 2023)
+du 15 septembre 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -298,10 +298,10 @@ Les droits des personnes concernées, notamment le droit d’accès et le droit 
 
 <sup>1</sup>
 
-La sécurité des données et la sécurité informatique sont régies par:
+La sécurité des données et de l’information est régie par:[^19]
 
-- a.[^19] la loi fédérale du 25 septembre 2020 sur la protection des données[^20] et ses dispositions d’exécution;
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^21].[^22]
+- a.[^20] la loi fédérale du 25 septembre 2020 sur la protection des données[^21] et ses dispositions d’exécution;
+- b.[^22] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^23].
 
 <sup>2</sup> Le SEFRI édicte un concept de rôles et d’accès dans lequel il définit son organisation interne, les procédures de traitement des données et de contrôle, et les mesures de sécurité.
 
@@ -335,7 +335,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^16]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
 [^17]: Nouvelle teneur selon l’annexe 2 ch. II 49 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^18]: RS 235.1
-[^19]: Nouvelle teneur selon l’annexe 2 ch. II 49 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^20]: RS 235.1
-[^21]: RS 120.73
-[^22]: Nouvelle teneur selon l’annexe ch. 24 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^19]: Nouvelle teneur selon l’annexe 2 ch. II 24 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^20]: Nouvelle teneur selon l’annexe 2 ch. II 49 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^21]: RS 235.1
+[^22]: Nouvelle teneur selon l’annexe 2 ch. II 24 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^23]: RS 128.1
