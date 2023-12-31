@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2022-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5186/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5315/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.07.2022)
+Vom 08.03.2016 (Stand 01.01.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -1225,18 +1225,18 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für das Ausstellen eines Jagdpasses betragen für den\*
 
-- a)\* Jahresjagdpass für Jagdpächter mit Wohnsitz im Kanton
-- b)\* Jahresjagdpass für Jagdpächter mit Wohnsitz ausserhalb des Kantons
-- c)\* Jahresjagdpass für Jagdgäste mit Wohnsitz im Kanton
-- d)\* Jahresjagdpass für Jagdgäste mit Wohnsitz ausserhalb des Kantons
+- a)\* Jahresjagdpass für Jagdpächter mit Niederlassung im Kanton
+- b)\* Jahresjagdpass für Jagdpächter mit Niederlassung ausserhalb des Kantons
+- c)\* Jahresjagdpass für Jagdgäste mit Niederlassung im Kanton
+- d)\* Jahresjagdpass für Jagdgäste mit Niederlassung ausserhalb des Kantons
   -  …
   -  …
   -  …
-- e)\* Mehrjahresjagdpass für Jagdpächter mit Wohnsitz im Kanton (pro Jahr)
+- e)\* Mehrjahresjagdpass für Jagdpächter mit Niederlassung im Kanton (pro Jahr)
   -  …
   -  …
   -  …
-- f)\* Mehrjahresjagdpass für Jagdpächter mit Wohnsitz ausserhalb des Kantons (pro Jahr)
+- f)\* Mehrjahresjagdpass für Jagdpächter mit Niederlassung ausserhalb des Kantons (pro Jahr)
 - g)\* Jagdpass für Auszubildende
 - h)\* Tagesjagdpass
 
@@ -1282,7 +1282,7 @@ beschliesst:
 - f) Jugend-Wochenpatent
 - g) Jugend-Tagespatent
 
-<sup>2</sup> Für Personen mit Wohnsitz ausserhalb des Kantons Solothurn kann ein Zuschlag auf die Patentgebühren von bis zu 100 Prozent erhoben werden.
+<sup>2</sup> Für Personen mit Niederlassung ausserhalb des Kantons Solothurn kann ein Zuschlag auf die Patentgebühren von bis zu 100 Prozent erhoben werden.\*
 
 <sup>3</sup> Die Gebühren, die für andere fischereiliche Bewilligungen erhoben werden, betragen für
 
@@ -1693,6 +1693,13 @@ GS 2016, 8
 | 08.09.2020 | 01.08.2021 | § 94 Abs. 1, c), 1. | eingefügt | GS 2020, 50 |
 | 08.09.2020 | 01.08.2021 | § 94 Abs. 1, c), 2. | eingefügt | GS 2020, 50 |
 | 31.08.2021 | 01.07.2022 | § 140<sup>bis</sup> | eingefügt | GS 2021, 39 |
+| 07.09.2022 | 01.01.2024 | § 123 Abs. 1, a) | geändert | GS 2022, 36 |
+| 07.09.2022 | 01.01.2024 | § 123 Abs. 1, b) | geändert | GS 2022, 36 |
+| 07.09.2022 | 01.01.2024 | § 123 Abs. 1, c) | geändert | GS 2022, 36 |
+| 07.09.2022 | 01.01.2024 | § 123 Abs. 1, d) | geändert | GS 2022, 36 |
+| 07.09.2022 | 01.01.2024 | § 123 Abs. 1, e) | geändert | GS 2022, 36 |
+| 07.09.2022 | 01.01.2024 | § 123 Abs. 1, f) | geändert | GS 2022, 36 |
+| 07.09.2022 | 01.01.2024 | § 126 Abs. 2 | geändert | GS 2022, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1767,23 +1774,30 @@ GS 2016, 8
 | § 118<sup>bis</sup> | 17.05.2017 | 01.10.2017 | eingefügt | GS 2017, 27 |
 | § 123 Abs. 1 | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
 | § 123 Abs. 1, a) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, a) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
 | § 123 Abs. 1, b) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, b) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
 | § 123 Abs. 1, c) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, c) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
 | § 123 Abs. 1, d) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, d) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
 | § 123 Abs. 1, d), 1. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
 | § 123 Abs. 1, d), 2. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
 | § 123 Abs. 1, d), 3. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
 | § 123 Abs. 1, e) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
+| § 123 Abs. 1, e) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
 | § 123 Abs. 1, e), 1. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
 | § 123 Abs. 1, e), 2. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
 | § 123 Abs. 1, e), 3. | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
 | § 123 Abs. 1, f) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
+| § 123 Abs. 1, f) | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
 | § 123 Abs. 1, g) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
 | § 123 Abs. 1, h) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
 | § 123 Abs. 2 | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
 | § 123 Abs. 3 | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 39 |
 | § 123 Abs. 4, a) | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 39 |
 | § 125 Abs. 1, d) | 09.11.2016 | 01.01.2018 | eingefügt | GS 2016, 39 |
+| § 126 Abs. 2 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
 | § 140<sup>bis</sup> | 31.08.2021 | 01.07.2022 | eingefügt | GS 2021, 39 |
 | Titel 3.1<sup>bis</sup>. | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
 | § 143<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 37 |
