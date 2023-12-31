@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.10"
 title: "Règlement d'exécution de la loi sur la police"
 lang: "fr"
-version: "2022-12-05"
-source: "https://www.lexfind.ch/tolv/225171/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11797"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur la police (RELPol)
 
 Etat au
-5 décembre 2022
+1er janvier 2024
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police (LPol), du 4 novembre 20141);
@@ -320,31 +320,13 @@ désigne son remplaçant parmi les membres du comité de direction.
 Comité de
 direction
 
-Art. 22
-suit:
+Art. 222)
 
-1
-
-Le comité de direction de la police neuchâteloise est composé comme
-
-a) le commandant;
-b) l'adjoint du commandant;
-c) le chef de l'Etat-major opérationnel;
-d) le chef de la police judiciaire.
-2
-
-Sur décision du commandant de la police neuchâteloise, le comité de direction
-peut être élargi selon les besoins.
-3
-
-Le comité de direction traite des questions stratégiques de la police
-neuchâteloise, notamment dans le cadre des relations avec le chef de
-département, le pouvoir judiciaire et les médias.
 Direction de la
 police
 neuchâteloise
 
-Art. 232)
+Art. 233)
 
 1
 
@@ -357,26 +339,40 @@ d) des chefs des unités opérationnelles de police-secours, de la police de
 proximité, de la police de circulation et de la police judiciaire.
 2
 
-La direction de la police neuchâteloise coordonne l'activité opérationnelle et
-traite toutes les affaires d'importance relatives à sa gestion et à son bon
-fonctionnement.
+La direction de la police neuchâteloise traite des questions stratégiques de la
+police neuchâteloise, notamment dans le cadre des relations avec le chef de
+département, le pouvoir judiciaire et les médias. Elle coordonne l'activité
+opérationnelle et traite toutes les affaires d'importance relatives à sa gestion et
+à son bon fonctionnement.
+3
+
+Sur décision du commandant de la police neuchâteloise, la direction peut être
+élargie selon les besoins.
 Services de
 soutien
 
+Art. 244) Les services de soutien de la police neuchâteloise sont composés de
+l’office du commandement et de l'état-major opérationnel. Ils regroupent les
+entités suivantes :
+a) le secteur des ressources humaines;
+b) le secteur juridique et des autorités administratives;
+c) le secteur finances, logistique et infrastructures;
 2)
+3)
 
-Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
+4)
+
+Abrogé par A du 17 avril 2024 (FO 2024 N° 16) avec effet au 1 er janvier 2024
+Teneur selon A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat et A du 17 avril
+2024 (FO 2024 N°16) avec effet au 1er janvier 2024
+Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat,A du 5 décembre
+2022 (FO 2022 No 49) avec effet immédiat et A du 17 avril 2024 (FO 2024 N°16) avec effet au
+1er janvier 2024
 
 5
 
 561.10
-Art. 243) Les services de soutien de la police neuchâteloise sont composés des
-secteurs du commandement et de l'état-major opérationnel. Ils regroupent les
-entités suivantes:
-a) le secteur des ressources humaines;
-b) le secteur juridique et des autorités administratives;
-c) le secteur finances, logistique et infrastructures;
-d) le secteur communication et prévention;
+d) le secteur information et prévention;
 e) le secteur informatique et de télécommunication;
 f) le secteur de documentation et de signalement;
 g) le centre de formation de la police;
@@ -386,7 +382,7 @@ j) la centrale neuchâteloise d’urgence (ci-après: CNU).
 Opérateurs de la
 centrale
 
-Art. 254) Les opérateurs font partie du personnel administratif de la police
+Art. 255) Les opérateurs font partie du personnel administratif de la police
 neuchâteloise et portent l'uniforme.
 
 Armement et
@@ -414,7 +410,7 @@ Ils sont nommés par le Conseil d'Etat.
 
 Les gendarmes
 
-Art. 285) 1La hiérarchie des officiers s'établit conformément à l'article 27, lettre
+Art. 286) 1La hiérarchie des officiers s'établit conformément à l'article 27, lettre
 a du présent règlement.
 La hiérarchie des sous-officiers s’établit comme suit: adjudant, sergent-major
 chef, sergent-major, sergent-chef.
@@ -426,7 +422,7 @@ La hiérarchie des membres de la gendarmerie sans commandement s'établit
 comme suit: sergent, caporal, appointé, gendarme et aspirant de police.
 Les inspecteurs
 
-Art. 296) 1La hiérarchie des officiers s'établit conformément à l'article 27, lettre
+Art. 297) 1La hiérarchie des officiers s'établit conformément à l'article 27, lettre
 b du présent règlement.
 2
 
@@ -437,22 +433,6 @@ inspecteur.
 
 La hiérarchie des inspecteurs s'applique par analogie aux inspecteurs
 scientifiques et aux inspecteurs techniques.
-
-3)
-
-4)
-5)
-6)
-
-6
-
-Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat et A du 5 décembre
-2022 (FO 2022 No 49) avec effet immédiat
-Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat
-Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
-Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
-
-561.10
 Les assistants de
 sécurité publique
 cantonaux
@@ -465,7 +445,18 @@ Centrale
 neuchâteloise
 d’urgence
 
-Art. 317) 1Le chef de la CNU est un officier. Il s’inscrit dans la hiérarchie définie
+5)
+6)
+7)
+
+6
+
+Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat
+Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
+Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
+
+561.10
+Art. 318) 1Le chef de la CNU est un officier. Il s’inscrit dans la hiérarchie définie
 à l’article 27, lettre a du présent règlement.
 2
 
@@ -484,7 +475,7 @@ opérationnelles
 1. Subordination
 et organisation
 
-Art. 328) 1Les chefs des quatre unités opérationnelles de la police
+Art. 329) 1Les chefs des quatre unités opérationnelles de la police
 neuchâteloise, soit police secours, police de proximité, police de circulation et
 police judiciaire, sont directement subordonnés au commandant de la police
 neuchâteloise.
@@ -499,8 +490,8 @@ cantonaux (ci-après: assistants) peuvent être amenés à agir en tout temps au
 profit d'une autre unité opérationnelle de la police neuchâteloise.
 2. Composition
 
-Art. 339) 1La gendarmerie est composée de gendarmes, d'assistants, ainsi que
-de collaborateurs administratifs.
+Art. 3310) 1La gendarmerie est composée de gendarmes, d'assistants, ainsi
+que de collaborateurs administratifs.
 2
 
 La police judiciaire est composée d'inspecteurs, d'inspecteurs scientifiques,
@@ -518,7 +509,7 @@ Police secours est organisée en centres d'intervention régionaux (CIR).
 
 2. Stationnement
 
-Art. 3510)
+Art. 3511)
 
 1
 
@@ -532,21 +523,23 @@ manière autonome par le poste de proximité stationné à Fleurier.
 
 La section administrative et de transport (SAT) est rattachée à police secours.
 
-7)
+Section 3: police de proximité
+Police de proximité Art. 3612) 1L'unité opérationnelle de la police de proximité est placée sous les
+1. Organisation
+ordres du chef de l'unité.
+
+8)
 
 Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat et A du 13 décembre
 2017 (FO 2017 N° 50) avec effet rétroactif au 18 octobre 2017
-8) Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
 9) Teneur selon A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat
 10) Teneur selon A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat
+11) Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
+12) Teneur selon A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat
 
 7
 
 561.10
-Section 3: police de proximité
-Police de proximité Art. 3611) 1L'unité opérationnelle de la police de proximité est placée sous les
-1. Organisation
-ordres du chef de l'unité.
 2
 
 La police de proximité est constituée de deux régions organisées en postes.
@@ -561,21 +554,21 @@ Police de
 circulation
 Organisation
 
-Art. 38 1L'unité opérationnelle de la police de circulation est placée sous les
+Art. 3813) 1L'unité opérationnelle de la police de circulation est placée sous les
 ordres du chef de l'unité.
 2
 
 Elle comprend les groupes suivants: éducation et prévention routières, gestion
-du trafic, technique accident et technique véhicule.
+du trafic, technique routier.
 
-Section 5: police mobile12)
-Art. 3913)
+Section 5: police mobile14)
+Art. 3915)
 
 Section 6: police judiciaire
 Police judiciaire
 Organisation
 
-Art. 4014) 1L'unité opérationnelle de la police judiciaire est placée sous les
+Art. 4016) 1L'unité opérationnelle de la police judiciaire est placée sous les
 ordres du chef de l'unité.
 Elle est constituée de quatre commissariats d’enquête:
 
@@ -599,30 +592,31 @@ Assistants
 Art. 41 Conformément à l'article 24, alinéa 2 LPol, les assistants exécutent les
 tâches suivantes:
 a) dénonciation des infractions soumises à la loi fédérale sur les amendes
-d’ordre (LAO), du 24 juin 197015);
+d’ordre (LAO), du 24 juin 197017);
 b) contrôle du trafic en mouvement par le biais d’installations fixes ou mobiles
 de surveillance du trafic;
+c) dénonciation des infractions à la loi sur la circulation routière (LCR), du 19
+décembre 195818), pouvant être sanctionnées par une amende tarifée
+conformément à l'arrêté du procureur général concernant les infractions
+pouvant être sanctionnées selon un tarif19);
+13)
 
-11)
-
-Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
+Teneur selon A du 17 avril 2024 (FO 2024 N°16) avec effet au 1 er janvier 2024
 Abrogée par A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
-13) Abrogé par A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat
-14) Teneur selon A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat
-15) RS 741.03
-12)
+15) Abrogé par A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat
+16) Teneur selon A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat
+17) RS 741.03
+18) RS 741.01
+19) RSN 322.00
+14)
 
 8
 
 561.10
-c) dénonciation des infractions à la loi sur la circulation routière (LCR), du 19
-décembre 195816), pouvant être sanctionnées par une amende tarifée
-conformément à l'arrêté du procureur général concernant les infractions
-pouvant être sanctionnées selon un tarif17);
 d) dénonciation de détention et de consommation de stupéfiants ayant des
 effets de type cannabique sanctionnées par une amende d'ordre,
 conformément aux articles 19a chiffres 1 et 28b de la loi fédérale sur les
-stupéfiants (LStup), du 3 octobre 195118);
+stupéfiants (LStup), du 3 octobre 195120);
 e) participation aux constats d'accidents de circulation;
 f) gestion manuelle du trafic;
 g) prise de déclarations des plaignants et enregistrement des plaintes;
@@ -636,7 +630,7 @@ Dispositions générales
 Autorités de
 nomination
 
-Art. 42 1Les membres de la police neuchâteloise, à l'exception des fonctions
+Art. 4221) 1Les membres de la police neuchâteloise, à l'exception des fonctions
 spécifiquement nommées par le Conseil d'Etat, sont nommés par le chef du
 département.
 2Le
@@ -649,7 +643,7 @@ ressources humaines des engagements conclus.
 3
 
 Les compétences d'engagement du commandant de la police neuchâteloise
-mentionnées au précédent alinéa peuvent être déléguées au chef du service
+mentionnées au précédent alinéa peuvent être déléguées au chef du secteur
 des ressources humaines de la police neuchâteloise.
 Assermentation
 
@@ -668,25 +662,24 @@ des citoyens, d'observer strictement la Constitution et les lois
 constitutionnelles et de remplir fidèlement et consciencieusement les
 devoirs de ma charge."
 
-16)
-
-RS 741.01
-RSN 322.00
-18) RS 812.121
-17)
-
-9
-
-561.10
 CHAPITRE 2
 Conditions d'admission à la police neuchâteloise
 Section 1: généralités
 Traitement des
 candidatures
+20)
+21)
 
-Art. 44 1Les candidatures sont adressées au service des ressources humaines
-de la police neuchâteloise qui transmet les dossiers au commandant de la police
-neuchâteloise. Celui-ci procède à l'engagement provisoire ou, éventuellement,
+RS 812.121
+Teneur selon A du 17 avril 2024 (FO 2024 N°16) avec effet au 1er janvier 2024
+
+9
+
+561.10
+Art. 4422) 1Les candidatures sont adressées au secteur des ressources
+humaines de la police neuchâteloise. La décision sur le choix du candidat revient
+au commandant de la police neuchâteloise. Celui-ci procède à l'engagement
+provisoire par une décision d’engagement de droit public ou, éventuellement,
 par contrat de droit privé.
 2
 
@@ -738,7 +731,11 @@ e) être au bénéfice d'une bonne instruction attestée par un certificat féd�
 capacité (CFC) ou d'une formation jugée équivalente;
 f) avoir une taille d'au moins 160cm;
 
+22)
+
 10
+
+Teneur selon A du 17 avril 2024 (FO 2024 N°16) avec effet au 1 er janvier 2024
 
 561.10
 g) avoir suivi avec succès une formation d'assistant et obtenu le diplôme ou un
@@ -754,14 +751,14 @@ Autorité
 compétente et
 procédure
 
-Art. 4819) 1Les aspirants de police (ci-après: les aspirants) sont engagés par le
+Art. 4823) 1Les aspirants de police (ci-après: les aspirants) sont engagés par le
 commandant de la police neuchâteloise qui procède au préalable à une offre
 publique d'emploi.
 2
 
-Leur engagement fait l'objet d'un contrat de droit privé d'une durée de deux ans,
-équivalant à la période de formation auprès du centre interrégional de formation
-de police (CIFPOL).
+Leur engagement fait l'objet d'un contrat de droit privé d'une durée maximale
+d’un an, équivalant à la période de formation auprès du centre interrégional de
+formation de police (CIFPOL).
 3
 
 En cas d'échec à l'examen, le contrat peut être renouvelé pour une période
@@ -786,14 +783,22 @@ police neuchâteloise.
 
 Ce dernier informe le commandant de la police neuchâteloise de leur aptitude
 à servir au sein du corps.
-Engagement
+Engagement –
+Policiers en
+formation
 
-Art. 51 1Au terme de leur formation réussie, les aspirants sont engagés à titre
-provisoire à la police neuchâteloise pendant une année, en qualité de gendarme.
+Art. 5124) 1En cas de réussite de l’école, les aspirants sont engagés à titre
+provisoire à la police neuchâteloise pendant une année, en qualité de gendarme
+ou d’inspecteur.
+Au terme de l'engagement provisoire, ils sont nommés à la condition d’avoir
+réussi l’examen du brevet fédéral, pour autant que leur travail et leur conduite
+donnent entière satisfaction.
 2
 
-Au terme de l'engagement provisoire, ils sont nommés à la condition que leur
-travail et leur conduite aient donné entière satisfaction.
+En cas d'échec à l'examen du brevet fédéral, l’engagement provisoire peut être
+prolongé pour une période d'une année.
+3
+
 Fin de
 l'engagement
 durant la formation
@@ -804,24 +809,22 @@ partie moyennant un délai de congé de sept jours durant les trois premiers moi
 
 Après ce terme, le délai de résiliation est d'un mois, pour la fin d'un mois, jusqu'à
 la fin de la formation.
-Départ anticipé
-1. Pénalité
 
-Art. 5320) 1En cas de refus de poursuivre sa formation au sein de la police
-neuchâteloise ou de démission pour un motif étranger à un cas de force majeure
-avant l'expiration d’un délai de quatre ans à partir de l’obtention de l’examen
+23)
 
-19)
-20)
-
-Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
-Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018, A du 29 mars
-2021 (FO 2021 N° 13) avec effet immédiat et A du 5 décembre 2022 (FO 2022 No 49) avec
-effet immédiat
+Teneur selon A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat et A du 17 avril
+2024 (FO 2024 N°16) avec effet au 1er janvier 2024
+24) Teneur selon A du 17 avril 2024 (FO 2024 N°16) avec effet au 1 er janvier 2024
 
 11
 
 561.10
+Départ anticipé
+1. Pénalité
+
+Art. 5325) 1En cas de refus de poursuivre sa formation au sein de la police
+neuchâteloise ou de démission pour un motif étranger à un cas de force majeure
+avant l'expiration d’un délai de quatre ans à partir de l’obtention de l’examen
 préliminaire, l’agent de police est tenu de rembourser à l’Etat tout ou partie des
 frais relatifs à sa formation.
 2
@@ -831,13 +834,13 @@ est de 100'800.00 francs au maximum, répartis sur une période de quatre ans,
 au prorata des mois de service manquant jusqu’à l’échéance des quatre ans.
 2. Forfait
 
-Art. 5421) En cas de circonstances particulières, le montant à rembourser à la
+Art. 5426) En cas de circonstances particulières, le montant à rembourser à la
 police neuchâteloise par l’agent de police qui démissionne avant le délai de
 quatre ans peut être fixé de manière forfaitaire par le Conseil d’Etat.
 
 3. Assistant
 
-Art. 5522) Les principes et obligations découlant des articles 51 et 52
+Art. 5527) Les principes et obligations découlant des articles 51 et 52
 s'appliquent par analogie aux assistants qui sont engagés par la police
 neuchâteloise. Le montant de la mensualité à rembourser est calculé selon les
 modalités de l’article 53, alinéa 2, sous réserve de la période de remboursement
@@ -877,22 +880,25 @@ l'exercice de la fonction (niveau B1).
 insuffisance de candidatures qualifiées en provenance de la gendarmerie, une
 postulation publique sera ouverte.
 
-CHAPITRE 3
-Promotions
-Grades sans
-commandement
+25)
 
-21)
-
-Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet immédiat et A du 5 décembre
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018, A du 29 mars
+2021 (FO 2021 N° 13) avec effet immédiat et A du 5 décembre 2022 (FO 2022 No 49) avec
+effet immédiat
+26) Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet immédiat et A du 5 décembre
 2022 (FO 2022 No 49) avec effet immédiat
-22) Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet immédiat et A du 5 décembre
+27) Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet immédiat et A du 5 décembre
 2022 (FO 2022 No 49) avec effet immédiat
 
 12
 
 561.10
-Art. 5923) 1A la condition que le travail et la conduite du collaborateur aient
+CHAPITRE 3
+Promotions
+Grades sans
+commandement
+
+Art. 5928) 1A la condition que le travail et la conduite du collaborateur aient
 donné entière satisfaction, le chef de département peut le nommer à un grade
 supérieur tous les cinq, dix et quinze ans afin de reconnaître l'expérience
 cumulée dans la fonction, y compris dans un autre corps de police. Les grades
@@ -910,9 +916,8 @@ Prime de grades
 sans
 commandement
 
-Art. 60 1Les personnes ayant bénéficié d'un grade sans commandement au
-sens de l'article 59 ont droit à une prime de 2.000 francs non indexée, à
-l'exception de celles qui ont pu bénéficier d'un échelon discrétionnaire à ce titre.
+Art. 6029) 1Les personnes ayant bénéficié d'un grade sans commandement au
+sens de l'article 59 ont droit à une prime de 2.000 francs non indexée.
 2Cette prime est versée trois fois au maximum.
 
 Cadres policiers
@@ -945,6 +950,15 @@ donné entière satisfaction.
 Cette prime est versée une seule fois au cours de la carrière au sein de la police
 neuchâteloise.
 
+28)
+
+Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat et A du 13 décembre
+2017 (FO 2017 N° 50) avec effet rétroactif au 18 octobre 2017
+29) Teneur selon A du 17 avril 2024 (FO 2024 N°16) avec effet au 1er janvier 2024
+
+13
+
+561.10
 CHAPITRE 4
 Obligations
 Maintien des
@@ -953,15 +967,6 @@ d'admission
 
 Art. 64 1Les conditions d'admission des articles 46 et 47 du présent règlement
 doivent perdurer durant toute la durée de l'engagement
-
-23)
-
-Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat et A du 13 décembre
-2017 (FO 2017 N° 50) avec effet rétroactif au 18 octobre 2017
-
-13
-
-561.10
 2
 
 Tout membre de la police neuchâteloise informe sans délai le commandant de
@@ -974,6 +979,27 @@ du présent règlement.
 
 Le non-respect des conditions d'admission peut entraîner des mesures
 disciplinaires pouvant aller jusqu'à la révocation des rapports de service.
+Formation
+continue
+
+Art. 64a30) 1Le programme de formation continue du personnel de la police
+neuchâteloise est validé par le commandant et mis en œuvre par le centre de
+formation.
+2
+
+Le centre de formation a pour mission de concevoir et dispenser, seul ou en
+partenariat avec d’autres structures, des sessions et modules de formation,
+notamment dans les domaines suivants:
+a) formations relatives à l’intervention professionnelle;
+b) formations pour les spécialistes;
+c) formations pour les cadres;
+d) formations relatives à l’éthique professionnelle et au code de déontologie de
+la police neuchâteloise;
+e) formations visant à l’élargissement des compétences tranverses.
+3
+
+Les membres de la police neuchâteloise sont tenus de suivre les cours de
+formation continue propres à l’accomplissement de leurs missions.
 Exercice de la
 fonction
 
@@ -1001,6 +1027,14 @@ du service.
 
 Les chefs des diverses unités fixent les horaires de travail de leurs
 collaborateurs en fonction des évènements et des besoins.
+
+30)
+
+14
+
+Introduit par A du 17 avril 2024 (FO 2024 N°16) avec effet au 1 er janvier 2024
+
+561.10
 2. Cas particuliers
 
 Art. 67 1En dehors de l'horaire normal, les membres de la police neuchâteloise
@@ -1009,7 +1043,7 @@ peuvent être astreints à des services de piquet ou de permanence.
 
 Lorsqu'ils sont astreints à un service de piquet, ils sont soumis à l'arrêté réglant
 les modalités de validation et de rémunération du service de piquet dans
-l'administration cantonale24).
+l'administration cantonale31).
 Service de piquet
 et de permanence
 
@@ -1022,7 +1056,7 @@ Le commandant de la police neuchâteloise édicte les modalités de calcul et es
 compétent pour statuer sur les éventuelles dérogations.
 Domicile
 
-Art. 6925) 1Le commandant de la police neuchâteloise est tenu de prendre
+Art. 6932) 1Le commandant de la police neuchâteloise est tenu de prendre
 domicile sur le territoire cantonal.
 2
 
@@ -1034,15 +1068,6 @@ de leur domicile privé.
 
 Les agents de police, les assistants et les opérateurs doivent être à même de
 gagner un des CIR, sur appel, dans un délai de 60 minutes.
-24)
-25)
-
-14
-
-RSN 152.511.102
-Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat
-
-561.10
 4
 
 Le commandant édicte les modalités de calcul et est compétent pour statuer
@@ -1059,7 +1084,7 @@ tient compte, dans la mesure du possible, de leur situation personnelle et
 familiale.
 Dons
 
-Art. 71 1Conformément à l'article 24 LSt26), les dons et autres avantages de
+Art. 71 1Conformément à l'article 24 LSt33), les dons et autres avantages de
 nature à compromettre l'indépendance des membres de la police neuchâteloise
 sont interdits.
 2
@@ -1072,7 +1097,7 @@ Armement,
 habillement et
 équipement
 
-Art. 7227) 1L'armement, l'habillement et l'équipement individuels sont fournis
+Art. 7234) 1L'armement, l'habillement et l'équipement individuels sont fournis
 par l'Etat et remis à titre de prêt. Ils sont incessibles.
 2
 
@@ -1082,6 +1107,17 @@ sauf décision contraire du commandant de la police neuchâteloise.
 
 En cas de départ à la retraite, l'agent reçoit à titre de souvenir son arme de
 service personnelle, ainsi que sa carte de légitimation et sa plaque rendues
+31)
+
+RSN 152.511.102
+Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat
+33) RSN 152.510
+34) Teneur selon A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat
+32)
+
+15
+
+561.10
 inutilisables, conformément aux directives du commandant. Il peut acquérir son
 smartphone, au prix du marché.
 Dédommagements Art. 73
@@ -1094,7 +1130,7 @@ services de la police neuchâteloise sont les suivants:
 a) pour l'utilisation d'une automobile ou motocyclette privée pour les besoins du
 service, l'indemnité est celle prévue pour les titulaires de la fonction publique
 au sens du règlement concernant les indemnités versées aux titulaires des
-fonctions publiques, du 20 décembre 200228);
+fonctions publiques, du 20 décembre 200235);
 b) pour les agents de police en charge de chiens de police utilisés pour les
 besoins du service, l'indemnité prévue est de 5 francs par jour pour autant
 que l'animal ait moins de quatre ans, ou s'il est plus âgé, pour autant qu'il soit
@@ -1108,16 +1144,6 @@ du lieu de domicile, les indemnités sont celles prévues pour les titulaires de
 la fonction publique;
 e) une indemnité relative aux frais de téléphonie mobile est octroyée aux
 membres de la police neuchâteloise équipés d'un téléphone mobile
-26)
-
-RSN 152.510
-Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
-28) RSN 152.511.2
-27)
-
-15
-
-561.10
 professionnel. Le montant de l'indemnité est fixé annuellement par le chef de
 département sur proposition du commandant de la police neuchâteloise.
 Cette indemnité est évaluée en fonction du coût de l'abonnement, des frais
@@ -1151,13 +1177,19 @@ présent règlement, ont droit aux dédommagements mentionnés à l'article 73,
 alinéa 1, lettre c à raison de 250 francs par mois.
 
 Autres
-Art. 7629) Les autres dédommagements forfaitaires sont les suivants:
 dédommagements
 forfaitaires
-a) officiers de police: 190 francs par mois;
+35)
 
+16
+
+RSN 152.511.2
+
+561.10
+Art. 7636) Les autres dédommagements forfaitaires sont les suivants:
+a) officiers de police: 190 francs par mois;
 b) chef du secteur finances, logistique et infrastructures, chef du secteur des
-ressources humaines, chef de la section psychologique, chef du secteur
+ressources humaines, chef du secteur psychologique, chef du secteur
 juridique et des autorités administratives, responsable du bureau des armes:
 190 francs par mois;
 c) personnel travaillant au service de la logistique: 85 francs par mois;
@@ -1173,9 +1205,9 @@ administratif
 2. Aspirants de
 police
 
-Art. 78 1Les aspirants ont droit, lorsqu'ils sont en stage à la gendarmerie ou à
-la police judiciaire, aux dédommagements et aux indemnités prévus aux articles
-73 et 80 du présent règlement.
+Art. 7837) 1Les aspirants ont droit, lorsqu'ils sont en stage à la gendarmerie ou
+à la police judiciaire aux indemnités prévues aux articles 73, alinéa 1, lettres d
+et e, et 80 du présent règlement.
 2Ils ont droit à des indemnités dont le montant est fixé par le Conseil d'Etat
 
 lorsqu'ils ont des enfants.
@@ -1185,13 +1217,6 @@ stagiaires
 Art. 79 Les apprentis et stagiaires de la police neuchâteloise ont droit aux
 indemnités prévues pour les titulaires de la fonction publique.
 
-29)
-
-16
-
-Teneur selon A du 5 décembre 2022 (FO 2022 No 49) avec effet immédiat
-
-561.10
 Indemnités
 1. Indemnités
 horaires
@@ -1211,7 +1236,7 @@ Compensation
 horaire
 1. veilles
 
-Art. 80a30) Les collaborateurs de la police neuchâteloise effectuant un horaire
+Art. 80a38) Les collaborateurs de la police neuchâteloise effectuant un horaire
 de nuit avec veille (V3) bénéficient d'une compensation horaire de 30 minutes
 par heure de veille.
 
@@ -1219,16 +1244,27 @@ Compensation
 horaire
 2. horaires de nuit
 
-Art. 80b31) Les collaborateurs de la police neuchâteloise effectuant plus de 32
+Art. 80b39) Les collaborateurs de la police neuchâteloise effectuant plus de 32
 heures dans la tranche horaire 20h – 7h dans le même mois civil, bénéficient
 d'une compensation horaire de 15 minutes par heure entière effectuée, dès la
 33ème heure.
 
+36)
+
+Teneur selon A du 5 décembre 2022 (FO 2022 N o 49) avec effet immédiat et A du 17 avril
+2024 (FO 2024 N°16) avec effet au 1er janvier 2024
+37) Teneur selon A du 17 avril 2024 (FO 2024 N°16) avec effet au 1 er janvier 2024
+38) Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 er décembre 2016
+39) Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 er décembre 2016
+
+17
+
+561.10
 2. Indemnités
 spéciales
 a) Principe
 
-Art. 8132) 1Les membres des groupes spécialisés de la police neuchâteloise
+Art. 8140) 1Les membres des groupes spécialisés de la police neuchâteloise
 ont droit aux indemnités suivantes, non cumulables entre elles:
 a) membres permanents du groupe d'intervention (GI) et membres non
 permanents : 3’900 francs, respectivement 1’320 francs, par an;
@@ -1241,15 +1277,13 @@ f) membres du groupe des aides de commandement: 1’320 francs par an;
 g) membres du groupe des formateurs d’adulte pour les policiers en formation:
 1’320 francs par an;
 h) gendarmes observateurs: 1'320 francs par an.
-2L'indemnité n'est pas versée lorsque l'ayant droit est absent durant une période
+2Abrogé.
 
-continue de plus de 30 jours (maladie, accident, service militaire, etc.) jusqu'à
-son retour.
 b) Extinction du
 droit à
 l'indemnité
 
-Art. 82 1L'indemnité de spécialiste est maintenue pour les membres de la
+Art. 8241) 1L'indemnité de spécialiste est maintenue pour les membres de la
 police neuchâteloise qui, après avoir exercé durant cinq ans au moins une
 fonction donnant droit à l'indemnité au sens de l'article 81 du présent règlement,
 ont été affectés, sans faute de leur part, dans une fonction n'y donnant plus droit.
@@ -1258,16 +1292,6 @@ ont été affectés, sans faute de leur part, dans une fonction n'y donnant plus
 Le montant de l'indemnité versée est réduit proportionnellement, lors de la
 fixation de salaire dans la nouvelle fonction et à chaque augmentation salariale,
 afin de faire correspondre le traitement du titulaire dans sa nouvelle fonction, y
-30)
-
-Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1er décembre 2016
-Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 er décembre 2016
-32) Teneur selon A du 9 septembre 2020 (FO 2020 N° 38) avec effet au 1 er janvier 2021
-31)
-
-17
-
-561.10
 compris les dédommagements forfaitaires des articles 73 à 76, à celui qu'il
 percevait dans sa fonction antérieure, au moment du changement, y compris les
 mêmes éléments plus l'indemnité de spécialiste.
@@ -1277,7 +1301,7 @@ Dans tous les cas, l'indemnité, même réduite, s'éteint cinq ans après le
 changement d'affectation.
 4
 
-L'alinéa 2 de l'article 81 du présent règlement est au surplus applicable.
+Abrogé.
 
 Assistance
 juridique
@@ -1298,6 +1322,16 @@ de tiers responsable en mesure de réparer le dommage.
 
 Le montant maximal de la réparation est, en principe, fixé à 1.000 francs. Le
 commandant gère les exceptions.
+
+40)
+
+Teneur selon A du 9 septembre 2020 (FO 2020 N° 38) avec effet au 1er janvier 2021 et A du
+17 avril 2024 (FO 2024 N°16) avec effet au 1 er janvier 2024
+41) Teneur selon A du 17 avril 2024 (FO 2024 N°16) avec effet au 1 er janvier 2024
+
+18
+
+561.10
 3
 
 Cette disposition n'est pas applicable lorsque le fonctionnaire a causé le
@@ -1321,9 +1355,9 @@ Dispositions
 abrogées
 
 Art. 86 Sont abrogés les textes suivants:
-a) le règlement d'exécution de la police neuchâteloise, du 13 mai 200933);
+a) le règlement d'exécution de la police neuchâteloise, du 13 mai 200942);
 b) l'arrêté relatif à la facturation des contrats de prestations de la police
-neuchâteloise, du 25 juin 201234).
+neuchâteloise, du 25 juin 201243).
 
 Entrée en vigueur
 
@@ -1334,13 +1368,13 @@ Publication
 Art. 88 Le présent règlement est publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-33)
-34)
-
-18
+42)
+43)
 
 FO 2009 N° 19
 FO 2012 N° 26
+
+19
 
 561.10
 Annexe
@@ -1364,9 +1398,6 @@ relevé des horodateurs et automates, octroi et
 administration des cartes de stationnement);
 Dénonciation d'infractions LCR commises par le
 conducteur d'un véhicule en mouvement;
-
-X
-
 Délivrance
 d'autorisations
 exceptionnelles
@@ -1395,7 +1426,9 @@ communales;
 Contrôle de la signalisation des chantiers urbains;
 Formation et contrôle des patrouilleurs scolaires;
 
-19
+20
+
+X
 
 561.10
 devant
@@ -1459,11 +1492,12 @@ Notification d'actes judiciaires;
 Retrait de plaques pour le Service cantonal des
 automobiles et de la navigation et de permis de
 circulation de bateaux;
-Contrôle des habitants et des étrangers;
-
-20
 
 X
+
+Contrôle des habitants et des étrangers;
+
+21
 
 561.10
 devant
@@ -1517,6 +1551,6 @@ déchets (LTD);
 Contrôle et pose de scellés de la mise en bière pour le
 transport à l'étranger.
 
-X
+22
 
-21
+X
