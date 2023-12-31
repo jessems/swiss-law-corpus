@@ -3,368 +3,229 @@ jurisdiction: "BE"
 number: "162.627"
 title: "Geschäftsreglement der Bodenverbesserungskommission"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132873/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23669"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-162.627
-
 Geschäftsreglement der Bodenverbesserungskommission (GeschR BVK)
-vom 08.10.2010 (Stand 01.01.2011)
+
+vom 08.10.2010 (Stand 01.01.2024)
 
 Die Bodenverbesserungskommission des Kantons Bern,
-in Ausführung von Artikel 12 des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG 1)),
+
+in Ausführung von Artikel 12 des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG[^1]),
+
 beschliesst:
 
-1 Zuständigkeit, Stellung und Sitz
-Art. 1
-Zuständigkeit und Stellung
-1
-Die Bodenverbesserungskommission entscheidet über Einsprachen gegen
-das Beizugsgebiet von Boden- oder Waldverbesserungen und über Beschwerden gegen Einspracheverfügungen der Trägerin einer Boden- oder Waldverbesserung.
-2
+# 1 Zuständigkeit, Stellung und Sitz
 
-Sie wird vom Grossen Rat gewählt und ist verwaltungsunabhängig.
+###### Art. 1 Zuständigkeit und Stellung
 
-3
+<sup>1</sup> Die Bodenverbesserungskommission entscheidet über Einsprachen gegen das Beizugsgebiet von Boden- oder Waldverbesserungen und über Beschwerden gegen Einspracheverfügungen der Trägerin einer Boden- oder Waldverbesserung.
 
-Sie steht administrativ unter der Aufsicht des Verwaltungsgerichts.
+<sup>2</sup> Sie wird vom Grossen Rat gewählt und ist verwaltungsunabhängig.
 
-Art. 2
-Sitz
-1
-Die Bodenverbesserungskommission hat ihren Sitz in Bern.
+<sup>3</sup> Sie steht administrativ unter der Aufsicht des Verwaltungsgerichts.
 
-2 Aufgaben
-Art. 3
-Präsidentin oder Präsident
-1
-Die Präsidentin oder der Präsident führt die Bodenverbesserungskommission.
-2
+###### Art. 2 Sitz
 
-a
-b
-c
-d
-e
+<sup>1</sup> Die Bodenverbesserungskommission hat ihren Sitz in Bern.
 
-1)
+# 2 Aufgaben
 
-Ihr oder ihm obliegen insbesondere
-die Leitung von Sitzungen,
-die Vertretung der Bodenverbesserungskommission gegen aussen,
-der Abschluss der Ressourcenvereinbarungen mit dem Verwaltungsgericht,
-die Leitung des Instruktionsverfahrens und
-der Vorsitz an den Verhandlungen.
+###### Art. 3 Präsidentin oder Präsident
 
-BSG 161.1
-* Änderungstabellen am Schluss des Erlasses
-11-17
+<sup>1</sup> Die Präsidentin oder der Präsident führt die Bodenverbesserungskommission.
 
-162.627
+<sup>2</sup> Ihr oder ihm obliegen insbesondere
 
-2
+- a die Leitung von Sitzungen,
+- b die Vertretung der Bodenverbesserungskommission gegen aussen,
+- c der Abschluss der Ressourcenvereinbarungen mit dem Verwaltungsgericht,
+- d die Leitung des Instruktionsverfahrens und
+- e der Vorsitz an den Verhandlungen.
 
-Art. 4
-Vizepräsidentin oder Vizepräsident
-1
-Der Vizepräsidentin oder dem Vizepräsidenten obliegen insbesondere
-a
-b
-c
+###### Art. 4 Vizepräsidentin oder Vizepräsident
 
-die Stellvertretung der Präsidentin oder des Präsidenten bezüglich der
-Aufgaben gemäss Artikel 3 Absatz 1 und Absatz 2 Buchstaben a bis c,
-die Leitung des Instruktionsverfahrens und
-der Vorsitz an den Verhandlungen.
+<sup>1</sup> Der Vizepräsidentin oder dem Vizepräsidenten obliegen insbesondere
 
-Art. 5
-Fachrichterinnen und Fachrichter
-1
-Den Fachrichterinnen und Fachrichtern obliegen insbesondere
-a
-b
+- a die Stellvertretung der Präsidentin oder des Präsidenten bezüglich der Aufgaben gemäss Artikel 3 Absatz 1 und Absatz 2 Buchstaben a bis c,
+- b die Leitung des Instruktionsverfahrens und
+- c der Vorsitz an den Verhandlungen.
 
-die Teilnahme an den Verhandlungen der Bodenverbesserungskommission sowie
-die Mitwirkung bei der Beratung und beim Entscheid über Einsprachen
-und Beschwerden.
+###### Art. 5 Fachrichterinnen und Fachrichter
 
-Art. 6
-Gerichtsschreiberin oder Gerichtsschreiber
-1
-Die Gerichtsschreiberin oder der Gerichtsschreiber betreut das juristische und
-das administrative Sekretariat der Bodenverbesserungskommission.
-2
+<sup>1</sup> Den Fachrichterinnen und Fachrichtern obliegen insbesondere
 
-a
+- a die Teilnahme an den Verhandlungen der Bodenverbesserungskommission sowie
+- b die Mitwirkung bei der Beratung und beim Entscheid über Einsprachen und Beschwerden.
 
-Ihr oder ihm obliegen insbesondere
+###### Art. 6 Gerichtsschreiberin oder Gerichtsschreiber
 
-die Arbeiten ausserhalb der Rechtsmittelverfahren wie Korrespondenz,
-die Vorbereitung von Vernehmlassungen, Stellungnahmen und Wahlgeschäften sowie die Information und Weiterbildung,
-b
-die Entgegennahme von Rechtsmitteleingaben und die Erstellung und
-Verteilung der Dossiers,
-c
-die Verfahrensinstruktion im Auftrag der oder des Vorsitzenden,
-d
-die Organisation der Verhandlungen,
-e
-die Protokollführung und die Motivierung der Entscheide,
-f
-die Abrechnung der Entschädigungen,
-g
-die Geschäftskontrolle und die Archivierung sowie
-h
-die Erledigung aller übrigen Aufgaben, die ihr oder ihm von der Gesetzgebung zugewiesen oder von der Bodenverbesserungskommission übertragen werden.
-3
-Sie oder er kann einzelfallweise eine Stellvertretung bestimmen.
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber betreut das juristische und das administrative Sekretariat der Bodenverbesserungskommission.
 
-3
+<sup>2</sup> Ihr oder ihm obliegen insbesondere
 
-162.627
+- a die Arbeiten ausserhalb der Rechtsmittelverfahren wie Korrespondenz, die Vorbereitung von Vernehmlassungen, Stellungnahmen und Wahlgeschäften sowie die Information und Weiterbildung,
+- b die Entgegennahme von Rechtsmitteleingaben und die Erstellung und Verteilung der Dossiers,
+- c die Verfahrensinstruktion im Auftrag der oder des Vorsitzenden,
+- d die Organisation der Verhandlungen,
+- e die Protokollführung und die Motivierung der Entscheide,
+- f die Abrechnung der Entschädigungen,
+- g die Geschäftskontrolle und die Archivierung sowie
+- h die Erledigung aller übrigen Aufgaben, die ihr oder ihm von der Gesetzgebung zugewiesen oder von der Bodenverbesserungskommission übertragen werden.
 
-3 Organisation und Verfahren
-Art. 7
-Geschäftsverteilung
-1
-Die Gerichtsschreiberin oder der Gerichtsschreiber teilt die Geschäfte der
-Präsidentin oder dem Präsidenten oder der Vizepräsidentin oder dem Vizepräsidenten zu und übermittelt ihr oder ihm die Akten.
-2
+<sup>3</sup> Sie oder er kann einzelfallweise eine Stellvertretung bestimmen.
 
-Es ist auf eine gleichmässige Verteilung der Geschäftslast und auf Synergien
-bei der Geschäftsbehandlung zu achten.
-Art. 8
-Schriftenwechsel und Instruktion
-1
-Die oder der Vorsitzende bestimmt das Instruktionsverfahren.
-2
+# 3 Organisation und Verfahren
 
-Es werden ein Schriftenwechsel und in der Regel eine Instruktionsverhandlung durchgeführt. Soweit erforderlich können weitere Schriftenwechsel durchgeführt werden.
-Art. 9
-Bildung des Spruchkörpers
-1
-Die Gerichtsschreiberin oder der Gerichtsschreiber setzt nach Absprache mit
-der oder dem Vorsitzenden für jeden zu behandelnden Rechtsmittelfall in der
-Regel zwei Fachrichterinnen und Fachrichter ein. Bei der Einsetzung ist auf die
-fachlichen und örtlichen Kenntnisse der eingesetzten Personen zur Beurteilung
-des Rechtsmittelfalls zu achten.
-2
+###### Art. 7 Geschäftsverteilung
 
-Die oder der Vorsitzende und die eingesetzten Fachrichterinnen und Fachrichter bilden den Spruchkörper. Die Gerichtsschreiberin oder der Gerichtsschreiber wirkt mit beratender Stimme mit.
-Art. 10
-Sitzungen
-1
-Die Bodenverbesserungskommission tagt, sooft es der Geschäftsgang erfordert.
-2
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber teilt die Geschäfte der Präsidentin oder dem Präsidenten oder der Vizepräsidentin oder dem Vizepräsidenten zu und übermittelt ihr oder ihm die Akten.
 
-In der Regel werden jährlich 18 Sitzungsdaten reserviert.
+<sup>2</sup> Es ist auf eine gleichmässige Verteilung der Geschäftslast und auf Synergien bei der Geschäftsbehandlung zu achten.
 
-3
+###### Art. 8 Schriftenwechsel und Instruktion
 
-Die Gerichtsschreiberin oder der Gerichtsschreiber bestimmt die Sitzungsdaten im Einvernehmen mit der oder dem Vorsitzenden und den eingesetzten
-Fachrichterinnen und Fachrichtern. Die Fachrichterinnen und Fachrichter erhalten Kopien der Aktendossiers in der Regel spätestens 14 Tage vor der Sitzung.
-4
+<sup>1</sup> Die oder der Vorsitzende bestimmt das Instruktionsverfahren.
 
-Die Präsidentin, der Präsident, die Vizepräsidentin oder der Vizepräsident
-leitet die Sitzungen.
+<sup>2</sup> Es werden ein Schriftenwechsel und in der Regel eine Instruktionsverhandlung durchgeführt. Soweit erforderlich können weitere Schriftenwechsel durchgeführt werden.
 
-162.627
+###### Art. 9 Bildung des Spruchkörpers
 
-4
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber setzt nach Absprache mit der oder dem Vorsitzenden die mitwirkenden zwei Fachrichterinnen und Fachrichter ein. Bei der Einsetzung ist auf die fachlichen und örtlichen Kenntnisse der eingesetzten Personen zur Beurteilung des Rechtsmittelfalls zu achten. \*
 
-Art. 11
-Entscheid
-1
-Die Bodenverbesserungskommission berät ihre Entscheide unter Ausschluss
-der Öffentlichkeit. Die Beratung kann im Anschluss an eine Verhandlung stattfinden.
-2
+<sup>2</sup> Die oder der Vorsitzende und die eingesetzten Fachrichterinnen und Fachrichter bilden den Spruchkörper. Die Gerichtsschreiberin oder der Gerichtsschreiber wirkt mit beratender Stimme mit.
 
-Einfache und klare Fälle können auf dem Zirkulationsweg erledigt werden.
-Stimmt ein Mitglied nicht zu oder wünscht es eine Beratung, so setzt die oder
-der Vorsitzende eine Sitzung an.
-3
+<sup>3</sup> Die Bodenverbesserungskommission urteilt in Dreierbesetzung. Die Präsidentin, der Präsident, die Vizepräsidentin oder der Vizepräsident entscheidet als Einzelrichterin oder als Einzelrichter, wenn eine Einsprache oder eine Beschwerde zurückgezogen oder gegenstandslos wird oder nicht darauf eingetreten werden kann. \*
 
-Die Bodenverbesserungskommission entscheidet mit der Mehrheit der Stimmen. Stimmenthaltung ist nicht zulässig.
-Art. 12
-Protokoll
-1
-Die Gerichtsschreiberin oder der Gerichtsschreiber führt über alle Verhandlungen ein Protokoll.
-2
+###### Art. 10 Sitzungen
 
-Das Protokoll enthält insbesondere
+<sup>1</sup> Die Bodenverbesserungskommission tagt, sooft es der Geschäftsgang erfordert.
 
-a
-b
-c
-d
-e
-f
+<sup>2</sup> In der Regel werden jährlich 18 Sitzungsdaten reserviert.
 
-den Ort und die Zeit der Verhandlung,
-die Namen aller anwesenden Personen,
-die Anträge der Parteien im Wortlaut,
-den wesentlichen Inhalt der Aussagen der anwesenden Personen,
-allfällige wesentliche Feststellungen anlässlich eines Augenscheins sowie
-allfällige Fotografien und Skizzen.
-3
-Es wird von der Gerichtsschreiberin oder dem Gerichtsschreiber verlesen und
-von den Personen, die Aussagen gemacht haben, sowie der Gerichtsschreiberin oder dem Gerichtsschreiber unterzeichnet.
-Art. 13
-Unterschriftsregelung
-1
-Instruktionsverfügungen werden in der Regel im Auftrag der oder des Vorsitzenden durch die Gerichtsschreiberin oder den Gerichtsschreiber unterzeichnet.
-2
+<sup>3</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber bestimmt die Sitzungsdaten im Einvernehmen mit der oder dem Vorsitzenden und den eingesetzten Fachrichterinnen und Fachrichtern. Die Fachrichterinnen und Fachrichter erhalten Kopien der Aktendossiers in der Regel spätestens 14 Tage vor der Sitzung.
 
-Die Entscheide werden von der oder dem Vorsitzenden und der Gerichtsschreiberin oder dem Gerichtsschreiber unterzeichnet.
-Art. 14
-Verfahren
-1
-Das Verfahren vor der Bodenverbesserungskommission richtet sich nach den
-Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG1)).
-1)
+<sup>4</sup> Die Präsidentin, der Präsident, die Vizepräsidentin oder der Vizepräsident leitet die Sitzungen.
 
-BSG 155.21
+###### Art. 11 Entscheid
 
-5
+<sup>1</sup> Die Bodenverbesserungskommission berät ihre Entscheide unter Ausschluss der Öffentlichkeit. Die Beratung kann im Anschluss an eine Verhandlung stattfinden.
 
-162.627
+<sup>2</sup> Einfache und klare Fälle können auf dem Zirkulationsweg erledigt werden. Stimmt ein Mitglied nicht zu oder wünscht es eine Beratung, so setzt die oder der Vorsitzende eine Sitzung an.
 
-Art. 15
-Geschäftsleitung
-1
-Die Präsidentin oder der Präsident und die Gerichtsschreiberin oder der Gerichtsschreiber bilden die Geschäftsleitung.
-Art. 16
-Geschäftskontrolle
-1
-Die Gerichtsschreiberin oder der Gerichtsschreiber führt eine Geschäftskontrolle über alle bei der Bodenverbesserungskommission eingehenden Geschäfte.
-2
+<sup>3</sup> Die Bodenverbesserungskommission entscheidet mit der Mehrheit der Stimmen. Stimmenthaltung ist nicht zulässig.
 
-Die eingehenden Geschäfte werden fortlaufend nummeriert. Es wird eine
-Kontrolle nach Aktennummern geführt, die insbesondere über den Stand des
-Verfahrens und dessen Dauer informiert.
-Art. 17
-Geschäftsbericht
-1
-Die Geschäftsleitung verfasst jährlich einen Geschäftsbericht zuhanden der
-Aufsichtsbehörde. Der Berichtszeitraum umfasst ein Kalenderjahr.
-Art. 18
-Ressourcen
-1
-Die Geschäftsleitung beschliesst über die Leistungsziele, Indikatoren und
-Standards der Bodenverbesserungskommission.
-2
+<sup>4</sup> Abschreibungsverfügungen und Nichteintretensentscheide werden von der oder dem Vorsitzenden als Einzelrichterin oder als Einzelrichter entschieden. \*
 
-Sie plant den Ressourcenbedarf der Kommission.
+###### Art. 12 Protokoll
 
-Art. 19
-Entschädigungen
-1
-Die Entschädigung der Präsidentin oder des Präsidenten, der Vizepräsidentin
-oder des Vizepräsidenten, der Fachrichterinnen und Fachrichter sowie der Gerichtsschreiberin oder des Gerichtsschreibers richtet sich nach dem Dekret
-vom 9. Juni 2010 über die Entschädigung der nebenamtlichen Richterinnen
-und Richter (EnRD1)).
-2
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber führt über alle Verhandlungen ein Protokoll.
 
-Der Ersatz der Auslagen richtet sich sinngemäss nach den entsprechenden
-Vorschriften der Personalgesetzgebung.
-Art. 20
-Archivierung
-1
-Die Gerichtsschreiberin oder der Gerichtsschreiber archiviert die Akten.
-2
+<sup>2</sup> Das Protokoll enthält insbesondere
 
-Die Akten der Rechtsmitteleingaben werden nach Eintritt der Rechtskraft der
-Urteile zehn Jahre lang im Archiv der Bodenverbesserungskommission aufbewahrt. Anschliessend werden sie dem Staatsarchiv angeboten.
+- a den Ort und die Zeit der Verhandlung,
+- b die Namen aller anwesenden Personen,
+- c die Anträge der Parteien im Wortlaut,
+- d den wesentlichen Inhalt der Aussagen der anwesenden Personen,
+- e allfällige wesentliche Feststellungen anlässlich eines Augenscheins sowie
+- f allfällige Fotografien und Skizzen.
 
-1)
+<sup>3</sup> Es wird von der Gerichtsschreiberin oder dem Gerichtsschreiber verlesen und von den Personen, die Aussagen gemacht haben, sowie der Gerichtsschreiberin oder dem Gerichtsschreiber unterzeichnet.
 
-BSG 166.1
+###### Art. 13 Unterschriftsregelung
 
-162.627
+<sup>1</sup> Instruktionsverfügungen werden in der Regel im Auftrag der oder des Vorsitzenden durch die Gerichtsschreiberin oder den Gerichtsschreiber unterzeichnet.
 
-6
+<sup>2</sup> Die Entscheide werden von der oder dem Vorsitzenden und der Gerichtsschreiberin oder dem Gerichtsschreiber unterzeichnet.
 
-4 Information und Öffentlichkeit
-Art. 21
-Öffentlichkeit der Urteile
-1
-Die Geschäftsleitung sorgt für einen zweckmässigen Zugang der Öffentlichkeit zu wichtigen Urteilen der Bodenverbesserungskommission.
-2
+###### Art. 14 Verfahren
 
-Die Urteile können in anonymisierter Fassung im Internet oder in Zeitschriften
-veröffentlich werden.
-Art. 22
-Herausgabe der Urteile
-1
-Auf Gesuch hin werden Urteile in anonymisierter Form an interessierte Dritte
-gegen Gebühr herausgegeben.
-Art. 23
-Auskunft, Akteneinsicht
-1
-Auskunft über hängige oder abgeschlossene Fälle erteilt im Rahmen der gesetzlichen Vorschriften die Gerichtsschreiberin oder der Gerichtsschreiber.
-2
+<sup>1</sup> Das Verfahren vor der Bodenverbesserungskommission richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG[^2]).
 
-Über Gesuche um Akteneinsicht entscheidet in hängigen Fällen die oder der
-Vorsitzende. Bei abgeschlossenen Fällen entscheidet die Geschäftsleitung.
+###### Art. 15 Geschäftsleitung
 
-5 Schlussbestimmung
-Art. 24
-1
-Dieses Reglement tritt am 1. Januar 2011 in Kraft.
-2
+<sup>1</sup> Die Präsidentin oder der Präsident und die Gerichtsschreiberin oder der Gerichtsschreiber bilden die Geschäftsleitung.
 
-Es wird in die Gesetzessammlung aufgenommen.
+###### Art. 16 Geschäftskontrolle
 
-Bern, 8. Oktober 2010
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber führt eine Geschäftskontrolle über alle bei der Bodenverbesserungskommission eingehenden Geschäfte.
 
-Im Namen der Bodenverbesserungskommission
-Der Präsident: Schnidrig
-Der Sekretär: Schibler
+<sup>2</sup> Die eingehenden Geschäfte werden fortlaufend nummeriert. Es wird eine Kontrolle nach Aktennummern geführt, die insbesondere über den Stand des Verfahrens und dessen Dauer informiert.
+
+###### Art. 17 Geschäftsbericht
+
+<sup>1</sup> Die Geschäftsleitung verfasst jährlich einen Geschäftsbericht zuhanden der Aufsichtsbehörde. Der Berichtszeitraum umfasst ein Kalenderjahr.
+
+###### Art. 18 Ressourcen
+
+<sup>1</sup> Die Geschäftsleitung beschliesst über die Leistungsziele, Indikatoren und Standards der Bodenverbesserungskommission.
+
+<sup>2</sup> Sie plant den Ressourcenbedarf der Kommission.
+
+###### Art. 19 Entschädigungen
+
+<sup>1</sup> Die Entschädigung der Präsidentin oder des Präsidenten, der Vizepräsidentin oder des Vizepräsidenten, der Fachrichterinnen und Fachrichter sowie der Gerichtsschreiberin oder des Gerichtsschreibers richtet sich nach dem Dekret vom 9. Juni 2010 über die Entschädigung der nebenamtlichen Richterinnen und Richter (EnRD[^3]).
+
+<sup>2</sup> Der Ersatz der Auslagen richtet sich sinngemäss nach den entsprechenden Vorschriften der Personalgesetzgebung.
+
+###### Art. 20 Archivierung
+
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber archiviert die Akten.
+
+<sup>2</sup> Die Akten der Rechtsmitteleingaben werden nach Eintritt der Rechtskraft der Urteile zehn Jahre lang im Archiv der Bodenverbesserungskommission aufbewahrt. Anschliessend werden sie dem Staatsarchiv angeboten.
+
+# 4 Information und Öffentlichkeit
+
+###### Art. 21 Öffentlichkeit der Urteile
+
+<sup>1</sup> Die Geschäftsleitung sorgt für einen zweckmässigen Zugang der Öffentlichkeit zu wichtigen Urteilen der Bodenverbesserungskommission.
+
+<sup>2</sup> Die Urteile können in anonymisierter Fassung im Internet oder in Zeitschriften veröffentlich werden.
+
+###### Art. 22 Herausgabe der Urteile
+
+<sup>1</sup> Auf Gesuch hin werden Urteile in anonymisierter Form an interessierte Dritte gegen Gebühr herausgegeben.
+
+###### Art. 23 Auskunft, Akteneinsicht
+
+<sup>1</sup> Auskunft über hängige oder abgeschlossene Fälle erteilt im Rahmen der gesetzlichen Vorschriften die Gerichtsschreiberin oder der Gerichtsschreiber.
+
+<sup>2</sup> Über Gesuche um Akteneinsicht entscheidet in hängigen Fällen die oder der Vorsitzende. Bei abgeschlossenen Fällen entscheidet die Geschäftsleitung.
+
+# 5 Schlussbestimmung
+
+###### Art. 24
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+
+<sup>2</sup> Es wird in die Gesetzessammlung aufgenommen.
+
+Bern, 8. Oktober 2010 Im Namen der Bodenverbesserungskommission Der Präsident: Schnidrig Der Sekretär: Schibler
 
 Genehmigt durch das Verwaltungsgericht am 2. Dezember 2010
 
-7
-
-162.627
-
 Änderungstabelle - nach Beschluss
-Beschluss
-08.10.2010
 
-Inkrafttreten
-01.01.2011
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-11-17
-
-162.627
-
-8
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 08.10.2010 | 01.01.2011 | Erlass | Erstfassung | 11-17 |
+| 31.10.2023 | 01.01.2024 | Art. 9 Abs. 1 | geändert | 23-114 |
+| 31.10.2023 | 01.01.2024 | Art. 9 Abs. 3 | eingefügt | 23-114 |
+| 31.10.2023 | 01.01.2024 | Art. 11 Abs. 4 | eingefügt | 23-114 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-08.10.2010
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.10.2010 | 01.01.2011 | Erstfassung | 11-17 |
+| Art. 9 Abs. 1 | 31.10.2023 | 01.01.2024 | geändert | 23-114 |
+| Art. 9 Abs. 3 | 31.10.2023 | 01.01.2024 | eingefügt | 23-114 |
+| Art. 11 Abs. 4 | 31.10.2023 | 01.01.2024 | eingefügt | 23-114 |
 
-Inkrafttreten
-01.01.2011
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-11-17
+[^1]: BSG 161.1
+[^2]: BSG 155.21
+[^3]: BSG 166.1
