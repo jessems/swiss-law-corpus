@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.217"
 title: "Verordnung über die gemeinwirtschaftlichen Leistungen"
 lang: "de"
-version: "2023-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.217/versions/3324/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.217/versions/3645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33108"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die gemeinwirtschaftlichen Leistungen
 
 (GWLV)
 
-Vom 11.11.2020 (Stand 01.07.2023)
+Vom 11.11.2020 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -49,7 +49,8 @@ beschliesst:
 - l) \* Nachdiplomstudiengänge Anästhesie-, Intensiv- und Notfallpflege (NDS AIN),
 - m) \* medizinische Versorgung nach Genitalbeschneidungen,
 - n) \* Hausarztmentoring,
-- o) \* Weiterbildung in Hausarztpraxen (Praxisassistenz).
+- o) \* Weiterbildung in Hausarztpraxen (Praxisassistenz),
+- p) \* Dolmetscherkosten.
 
 ###### § 4 Abgeltung von GWL
 
@@ -60,24 +61,26 @@ beschliesst:
 - a) \* Betrieb der Sanitätsnotrufzentrale: Fr. 2,208 Mio.,
 - b) Massnahmen des Kindes- und Erwachsenenschutzrechts: Fr. 0,5 Mio.,
 - c) \* Bereitstellung und Unterhalt von geschützten Operationssälen (GOPS): In Abhängigkeit der Grösse Fr. 20'000.– oder Fr. 30'000.–,
-- d) \* Spitalseelsorge: Fr. 0,5 Mio. pro Jahr.
+- d) \* Spitalseelsorge: Fr. 0,5 Mio. pro Jahr,
+- e) \* Weiterbildung in Hausarztpraxen (Praxisassistenz): Fr. 50'000.– pro halbes Jahr (Lohnkosten und Lohnadministrativkosten).
 
 <sup>3</sup> Nachfolgende Leistungen werden mit einer Abgeltung pro erbrachte Leistungseinheit in genannter Höhe abgegolten:
 
-- a) \* ärztliche Weiterbildung: Fr. 15'000.– pro weiterzubildende Assistenzärztin oder weiterzubildenden Assistenzarzt und Jahr; oder pro Psychologin oder Psychologen in postgradualer Weiterbildung, die Weiterbildungsplätze besetzen, die nicht mit weiterzubildenden Assistenzärztinnen oder weiterzubildenden Assistenzärzten belegt werden konnten und Jahr,
+- a) \* ärztliche Weiterbildung: Fr. 20'000.– pro weiterzubildende Assistenzärztin oder weiterzubildenden Assistenzarzt und Jahr; oder pro Psychologin oder Psychologen in postgradualer Weiterbildung, die Weiterbildungsplätze besetzen, die nicht mit weiterzubildenden Assistenzärztinnen oder weiterzubildenden Assistenzärzten belegt werden konnten und Jahr. Erfolgt die Weiterbildung im Rahmen einer sogenannten Rotationsassistenzstelle für angehende Hausärztinnen und Hausärzte, beträgt der Betrag Fr. 30'000.–. Diese Rotationsassistenzstellen müssen in Zusammenhang mit dem Hausarztcurriculum stehen und sind auf 14 pro Jahr begrenzt,
 - b) Massnahmen des Kindesschutzes: Fr. 1'500.– pro betreutes Kind,
 - c) Betrieb einer Heroinabgabestelle: Fr. 339.– pro Woche und Fall,
-- d) \* universitäre Lehre: Fr. 500.– pro Blockstudentin oder Blockstudent und Tag sowie Fr. 8'000.– pro Unterassistentin oder Unterassistent und Jahr,
+- d) \* universitäre Lehre: Fr. 1'000.– pro Blockstudentin oder Blockstudent und Tag sowie Fr. 15'000.– pro Unterassistentin oder Unterassistent und Jahr,
 - e) \* Vorhalteleistungen Intensivstationen (IPS): Fr. 155'223.– pro neu geschaffenem und zertifiziertem Intensivbett und Jahr, solange es eine Vorhalteleistung darstellt und nicht den Bedarf abdeckt,
-- f) \* NDS AIN: Fr. 15'000.– pro absolviertem NDS an der Aargauischen Fachschule für Anästhesie-, Intensiv- und Notfallpflege (afsain),
+- f) \* NDS AIN: maximal Fr. 15'000.– pro absolviertem NDS für Kurskosten und Prüfungsgebühren an der Aargauischen Fachschule für Anästhesie-, Intensiv- und Notfallpflege (afsain) sowie für die Nachdiplomstudiengänge Notfallpflege Schwerpunkt Pädiatrie NDS HF und Intensivpflege Schwerpunkt Pädiatrie/Neonatologie (IPP) NDS HF in ausserkantonalen zertifizierten Weiterbildungsstätten,
 - g) \* medizinische Versorgung nach Genitalbeschneidungen: effektiv entstandene Kosten,
-- h) \* Hausarztmentoring: Fr. 100'000.– pro Mentorin oder Mentor und Jahr,
-- i) \* Weiterbildung in Hausarztpraxen (Praxisassistenz): 75 % der effektiven Lohnkosten pro Praxisassistentin oder Praxisassistent und Lohnadministrativkosten, maximal jedoch Fr. 50'000.– pro halbes Jahr.
+- h) \* Hausarztmentoring: Fr. 50'000.– pro 20 Stellenprozent einer Mentorin oder eines Mentors,
+- i) \* …
 
 <sup>4</sup> Die Abgeltung der folgenden Leistungen erfolgt situationsbezogen und innerhalb eines Kostendachs:
 
 - a) Forschung: Kostendach Fr. 2,5 Mio. pro Jahr,
-- b) Betrieb einer Kinderklinik (ungedeckte Betriebskosten): Kostendach Fr. 5 Mio. pro Jahr.
+- b) \* Betrieb einer Kinderklinik (ungedeckte Betriebskosten): Kostendach Fr. 5 Mio. pro Jahr,
+- c) \* Dolmetscherkosten: 50 % der effektiven externen Dolmetscherkosten. Kostendach Fr. 1 Mio. pro Jahr.
 
 ###### § 5 Verträge zwischen Kanton und Spitälern gemäss § 17 SpiG
 
@@ -128,6 +131,17 @@ Trivigno
 | 21.12.2022 | 27.12.2022 | § 4 Abs. 3, lit. i) | eingefügt | 2023/01-02 |
 | 21.12.2022 | 27.12.2022 | § 6 Abs. 1 | geändert | 2023/01-02 |
 | 31.05.2023 | 01.07.2023 | § 4 Abs. 2, lit. a) | geändert | 2023/05-08 |
+| 29.11.2023 | 01.01.2024 | § 3 Abs. 1, lit. o) | geändert | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 3 Abs. 1, lit. p) | eingefügt | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 4 Abs. 2, lit. d) | geändert | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 4 Abs. 2, lit. e) | eingefügt | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 4 Abs. 3, lit. a) | geändert | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 4 Abs. 3, lit. d) | geändert | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 4 Abs. 3, lit. f) | geändert | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 4 Abs. 3, lit. h) | geändert | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 4 Abs. 3, lit. i) | aufgehoben | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 4 Abs. 4, lit. b) | geändert | 2023/10-23 |
+| 29.11.2023 | 01.01.2024 | § 4 Abs. 4, lit. c) | eingefügt | 2023/10-23 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -141,16 +155,27 @@ Trivigno
 | § 3 Abs. 1, lit. m) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
 | § 3 Abs. 1, lit. n) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
 | § 3 Abs. 1, lit. o) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
+| § 3 Abs. 1, lit. o) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
+| § 3 Abs. 1, lit. p) | 29.11.2023 | 01.01.2024 | eingefügt | 2023/10-23 |
 | § 4 Abs. 2, lit. a) | 31.05.2023 | 01.07.2023 | geändert | 2023/05-08 |
 | § 4 Abs. 2, lit. c) | 21.12.2022 | 27.12.2022 | geändert | 2023/01-02 |
 | § 4 Abs. 2, lit. d) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
+| § 4 Abs. 2, lit. d) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
+| § 4 Abs. 2, lit. e) | 29.11.2023 | 01.01.2024 | eingefügt | 2023/10-23 |
 | § 4 Abs. 3, lit. a) | 21.12.2022 | 27.12.2022 | geändert | 2023/01-02 |
+| § 4 Abs. 3, lit. a) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
 | § 4 Abs. 3, lit. d) | 21.12.2022 | 27.12.2022 | geändert | 2023/01-02 |
+| § 4 Abs. 3, lit. d) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
 | § 4 Abs. 3, lit. e) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
 | § 4 Abs. 3, lit. f) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
+| § 4 Abs. 3, lit. f) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
 | § 4 Abs. 3, lit. g) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
 | § 4 Abs. 3, lit. h) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
+| § 4 Abs. 3, lit. h) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
 | § 4 Abs. 3, lit. i) | 21.12.2022 | 27.12.2022 | eingefügt | 2023/01-02 |
+| § 4 Abs. 3, lit. i) | 29.11.2023 | 01.01.2024 | aufgehoben | 2023/10-23 |
+| § 4 Abs. 4, lit. b) | 29.11.2023 | 01.01.2024 | geändert | 2023/10-23 |
+| § 4 Abs. 4, lit. c) | 29.11.2023 | 01.01.2024 | eingefügt | 2023/10-23 |
 | § 6 Abs. 1 | 21.12.2022 | 27.12.2022 | geändert | 2023/01-02 |
 
 [^1]: SAR 331.200
