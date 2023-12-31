@@ -4,8 +4,8 @@ sr: "172.327.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/1"
 title: "Ordonnance du 9 décembre 2005 sur la Commission de la politique économique"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/1/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-1-20150101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/1/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-1-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur la Commission de la politique économique
 
-du 9 décembre 2005 (Etat le 1<sup>er</sup> janvier 2015)
+du 9 décembre 2005 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -27,11 +27,13 @@ La Commission de la politique économique (commission) est une commission consul
 
 ###### Art. 2 Tâches
 
-<sup>1</sup> La commission conseille le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^5] et le Secrétariat d’Etat à l’économie (SECO) pour toutes les questions ayant trait à une politique économique novatrice, axée sur la compétitivité et créatrice d’emploi, et à ses conditions générales. Elle tient compte des réalités suisses, de l’environnement européen et mondial et des exigences du développement durable.
+<sup>1</sup> La commission conseille le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^5] et le Secrétariat d’État à l’économie (SECO) pour toutes les questions ayant trait à une politique économique novatrice, axée sur la compétitivité et créatrice d’emploi, et à ses conditions générales. Elle tient compte des réalités suisses, de l’environnement européen et mondial et des exigences du développement durable.
 
 <sup>2</sup> Elle émet des avis sur les questions fondamentales relatives au marché du travail.
 
 <sup>3</sup> Elle se prononce sur les questions essentielles touchant à la politique économique extérieure.
+
+<sup>4</sup> Elle assume les tâches qui lui sont attribuées par la loi du 9 octobre 1986 sur le tarif des douanes[^6], la loi fédérale du 15 décembre 2017 sur l’importation de produits agricoles transformés[^7] et la loi du 9 octobre 1981 sur les préférences tarifaires[^8].[^9]
 
 ###### Art. 3 Composition et nomination
 
@@ -41,7 +43,7 @@ La Commission de la politique économique (commission) est une commission consul
 
 <sup>3</sup> Lors du choix des membres de la commission, le Conseil fédéral tient compte de la représentation des milieux économiques, des associations (y compris des associations d’employeurs et de travailleurs), des cantons, des milieux scientifiques et de l’administration fédérale.
 
-<sup>4</sup> Les dispositions de l’ordonnance du 3 juin 1996 sur les commissions[^6] s’appliquent à la durée du mandat, à la durée de la fonction et à l’âge limite des membres.
+<sup>4</sup> Les dispositions de l’ordonnance du 3 juin 1996 sur les commissions[^10] s’appliquent à la durée du mandat, à la durée de la fonction et à l’âge limite des membres.
 
 ###### Art. 4 Fonctionnement et secrétariat
 
@@ -61,7 +63,7 @@ La Commission de la politique économique (commission) est une commission consul
 
 ###### Art. 6 Indemnités et financement
 
-<sup>1</sup> Les indemnités perçues par les membres de la commission sont régies par l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^7].[^8]
+<sup>1</sup> Les indemnités perçues par les membres de la commission sont régies par l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^11].[^12]
 
 <sup>2</sup> Les frais de la commission sont supportés par le DEFR. Ce dernier fixe un plafond annuel.
 
@@ -74,6 +76,10 @@ La présente ordonnance entre en vigueur le 15 janvier 2006.
 [^3]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4459).
 [^4]: RS 172.010.1
 [^5]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]
-[^7]: RS 172.010.1
-[^8]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4459).
+[^6]: RS 632.10
+[^7]: RS 632.111.72
+[^8]: RS 632.91
+[^9]: Introduit par le ch. I 2 de l’O du 9 déc. 2022 portant adaptation d’ordonnances à la suite du réexamen de 2022 des commissions extraparlementaires, en vigueur depuis le 1er janv. 2024 (RO 2022 842).
+[^10]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]
+[^11]: RS 172.010.1
+[^12]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4459).
