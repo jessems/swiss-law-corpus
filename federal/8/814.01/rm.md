@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Lescha federala dals 7 d'october 1983 davart la protecziun da l'ambient (Lescha davart la protecziun da l'ambient, LPAmb)"
 short: "LPAmb"
 lang: "rm"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20220101-rm-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20240101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la protecziun da l’ambient
 
 (Lescha davart la protecziun da l’ambient, LPAmb)
 
-dals 7 d’october 1983 (versiun dal 1. da schaner 2022)
+dals 7 d’october 1983 (versiun dal 1. da schaner 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1373,7 +1373,7 @@ Data da l’entrada en vigur: 1. da schaner 1985[^184]
 [^9]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^10]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^11]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^12]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
+[^12]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293; BBl 2000 687).
 [^13]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^14]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^15]: Integrà tras la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -1381,11 +1381,11 @@ Data da l’entrada en vigur: 1. da schaner 1985[^184]
 [^17]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^18]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^19]: Integrà tras l’art. 2 cifra 1 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en vigur dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
-[^20]: Integrà tras l’agiunta da la LF dals 21 da mars 2014 (AS 2016 2661; BBl 2013 5737 5783). Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^21]: Abolì tras la cifra I da la LF dals 20 da dec. 2006, cun effect dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^20]: Integrà tras l’agiunta da la LF dals 21 da mars 2014 (AS 2016 2661; BBl 2013 5737, 5783). Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023, prolungà fin ils 31 da dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^21]: Abolì tras la cifra I da la LF dals 20 da dec. 2006, cun effect dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^22]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^23]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^24]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^24]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^25]: Versiun tenor l’art. 2 cifra 1 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en vigur dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
 [^26]: Integrà tras l’art. 2 cifra 1 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en vigur dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
 [^27]: SR 152.3
@@ -1397,7 +1397,7 @@ Data da l’entrada en vigur: 1. da schaner 1985[^184]
 [^33]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^34]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^35]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^36]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763, 2005 2293 art. 1; BBl 2000 687).
+[^36]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
 [^37]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^38]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^39]: SR 814.91
@@ -1412,20 +1412,20 @@ Data da l’entrada en vigur: 1. da schaner 1985[^184]
 [^48]: Integrà tras la cifra II da la LF dals 20 da zer. 1997, en vigur dapi il 1. da nov. 1997 (AS 1997 2243; BBl 1996 IV 1217).
 [^49]: Oriundamain: art. 32a.
 [^50]: La designaziun da l’unitad administrativa è vegnida adattada applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937). Questa adattaziun è vegnida fatga en tut il text.
-[^51]: Integrà tras la cifra I da la LF dals 16 da dec. 2005, en vigur dapi il 1. da nov. 2006 (AS 2006 2677; BBl 2003 5008 5043).
-[^52]: Versiun tenor la cifra I da la LF dals 16 da dec. 2005, en vigur dapi il 1. da nov. 2006 (AS 2006 2677; BBl 2003 5008 5043).
-[^53]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da nov. 2013, al. 3 e 4 en vigur dapi il 1. da fan. 2014 (AS 2013 3241; BBl 2012 9391 9403).
-[^54]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673 3685).
-[^55]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673 3685).
-[^56]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673 3685).
-[^57]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673 3685).
-[^58]: Versiun tenor la cifra I da la LF dals 20 da mars 2009 (indemnisaziun per la sanaziun d’implants da tir), en vigur dapi il 1. d’oct. 2009 (AS 2009 4739; BBl 2008 9213 9223).
-[^59]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da mars 2020 (AS 2020 513; BBl 2019 3257 3269).
-[^60]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da mars 2020 (AS 2020 513; BBl 2019 3257 3269).
-[^61]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673 3685).
-[^62]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673 3685).
-[^63]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673 3685).
-[^64]: Versiun tenor la cifra I da la LF dals 20 da mars 2009 (indemnisaziun per la sanaziun d’implants da tir), en vigur dapi il 1. d’oct. 2009 (AS 2009 4739; BBl 2008 9213 9223).
+[^51]: Integrà tras la cifra I da la LF dals 16 da dec. 2005, en vigur dapi il 1. da nov. 2006 (AS 2006 2677; BBl 2003 5008, 5043).
+[^52]: Versiun tenor la cifra I da la LF dals 16 da dec. 2005, en vigur dapi il 1. da nov. 2006 (AS 2006 2677; BBl 2003 5008, 5043).
+[^53]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da nov. 2013, al. 3 e 4 en vigur dapi il 1. da fan. 2014 (AS 2013 3241; BBl 2012 9391, 9403).
+[^54]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^55]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^56]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^57]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^58]: Versiun tenor la cifra I da la LF dals 20 da mars 2009 (indemnisaziun per la sanaziun d’implants da tir), en vigur dapi il 1. d’oct. 2009 (AS 2009 4739; BBl 2008 9213, 9223).
+[^59]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da mars 2020 (AS 2020 513; BBl 2019 3257, 3269).
+[^60]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da mars 2020 (AS 2020 513; BBl 2019 3257, 3269).
+[^61]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^62]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^63]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
+[^64]: Versiun tenor la cifra I da la LF dals 20 da mars 2009 (indemnisaziun per la sanaziun d’implants da tir), en vigur dapi il 1. d’oct. 2009 (AS 2009 4739; BBl 2008 9213, 9223).
 [^65]: Oriundamain: 4. chap. Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^66]: SR 814.20
 [^67]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -1439,20 +1439,20 @@ Data da l’entrada en vigur: 1. da schaner 1985[^184]
 [^75]: Versiun tenor la cifra 6 da l’agiunta 2 da la LF dals 21 da zer. 1996 davart la taglia sin il petroli, en vigur dapi il 1. da schan. 1997 (AS 1996 3371; BBl 1995 III 137).
 [^76]: Versiun tenor la cifra 6 da l’agiunta 2 da la LF dals 21 da zer. 1996 davart la taglia sin il petroli, en vigur dapi il 1. da schan. 1997 (AS 1996 3371; BBl 1995 III 137).
 [^77]: Integrà tras la cifra 6 da l’agiunta 2 da la LF dals 21 da zer. 1996 davart la taglia sin il petroli (AS 1996 3371; BBl 1995 III 137). Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^78]: Integrà tras l’agiunta da la LF dals 21 da mars 2014, en vigur dapi il 1. d’avust 2016 (AS 2016 2661; BBl 2013 5737 5783).
+[^78]: Integrà tras l’agiunta da la LF dals 21 da mars 2014, en vigur dapi il 1. d’avust 2016 (AS 2016 2661; BBl 2013 5737, 5783).
 [^79]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2022 (AS 2021 614; BBl 2019 1251).
-[^80]: Integrà tras la cifra II da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^81]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^80]: Integrà tras la cifra II da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023, prolungà fin ils 31 da dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^81]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023, prolungà fin ils 31 da dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^82]: SR 641.61
 [^83]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2022 (AS 2021 614; BBl 2019 1251).
-[^84]: Versiun tenor la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701, 2012 2389; BBl 2005 5351 5391).
-[^85]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. da schan. 2005 (AS 2004 4763, 2005 2293 art. 1; BBl 2000 687).
-[^86]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763, 2005 2293 art. 1; BBl 2000 687).
-[^87]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763, 2005 2293 art. 1; BBl 2000 687).
+[^84]: Versiun tenor la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; 2012 2389; BBl 2005 5351, 5391).
+[^85]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. da schan. 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
+[^86]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
+[^87]: Integrà tras la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
 [^88]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^89]: Abolì tras l’art. 12 cifra 2 da la Lescha da consultaziun dals 18 da mars 2005, cun effect dapi il 1. da sett. 2005 (AS 2005 4099; BBl 2004 533).
 [^90]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 6 d’oct. 1995 davart las barrieras tecnicas per il commerzi, en vigur dapi il 1. da fan. 1996 (AS 1996 1725; BBl 1995 II 521).
-[^91]: Versiun tenor la cifra II da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^91]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2022 (AS 2021 614; BBl 2019 1251).
 [^92]: SR 172.010
 [^93]: Versiun tenor la cifra I 14 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^94]: Versiun tenor la cifra I 14 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
@@ -1468,7 +1468,7 @@ Data da l’entrada en vigur: 1. da schaner 1985[^184]
 [^104]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^105]: Versiun tenor l’art. 2 cifra 1 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), en vigur dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
 [^106]: Abolì tras l’art. 2 cifra 1 dal COF dals 27 da sett. 2013 (Convenziun d’Aarhus), cun effect dapi il 1. da zer. 2014 (AS 2014 1021; BBl 2012 4323).
-[^107]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763, 2005 2293 art. 1; BBl 2000 687).
+[^107]: Versiun tenor la cifra II 2 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas chemicas, en vigur dapi il 1. d’avust 2005 (AS 2004 4763; 2005 2293 art. 1; BBl 2000 687).
 [^108]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^109]: Versiun tenor la cifra 18 da l’agiunta da la LF dals 5 d’oct. 1990 davart agids finanzials ed indemnisaziuns (Lescha da subvenziuns), en vigur dapi il 1. d’avr. 1991 (AS 1991 857; BBl 1987 I 369). La midada tenor la LF dals 20 da zer. 2014 davart la furmaziun supplementara, en vigur dapi il 1. da schan. 2017, concerna mo il text franzos e talian (AS 2016 689; BBl 2013 3729).
 [^110]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -1477,22 +1477,22 @@ Data da l’entrada en vigur: 1. da schaner 1985[^184]
 [^113]: SR 725.116.2
 [^114]: Abolì tras la cifra I 10 da la LF dals 19 da mars 2021 davart facilitaziuns administrativas e mesiras da distgargia da las finanzas federalas, cun effect dapi il 1. da schan. 2022 (AS 2021 654; BBl 2020 6985).
 [^115]: Abolì tras la cifra 18 da l’agiunta da la Lescha da subvenziuns dals 5 d’oct. 1990 (AS 1991 857; BBl 1987 I 369). Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4061; BBl 2002 7911).
-[^116]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^116]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^117]: Versiun tenor la cifra 91 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^118]: Abolì tras la cifra I da la LF dals 20 da dec. 2006, cun effect dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^119]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^120]: Versiun tenor la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). La disposiziun davart l’activitad economica en l’al. 1 lit. b entra en vigur il 1. da fan. 2010 (guardar cifra III al. 3 da la midada menziunada).
-[^121]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^122]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^118]: Abolì tras la cifra I da la LF dals 20 da dec. 2006, cun effect dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^119]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^120]: Versiun tenor la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391). La disposiziun davart l’activitad economica en l’al. 1 lit. b entra en vigur il 1. da fan. 2010 (guardar cifra III al. 3 da la midada menziunada).
+[^121]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^122]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^123]: SR 711
-[^124]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^124]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^125]: SR 172.021
-[^126]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^127]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^128]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^129]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^126]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^127]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^128]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^129]: Integrà tras la cifra I da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^130]: Versiun tenor la cifra I 14 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^131]: Abolì tras la cifra 91 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^131]: Abolì tras la cifra 91 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
 [^132]: Versiun tenor la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^133]: SR 711
 [^134]: Versiun tenor la cifra 17 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4085; BBl 2018 4713).
@@ -1529,20 +1529,20 @@ Data da l’entrada en vigur: 1. da schaner 1985[^184]
 [^165]: Pli baud: examinaziuns dals tips e designaziuns.
 [^166]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
 [^167]: Integrà tras la cifra I da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^168]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^168]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023, prolungà fin ils 31 da dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^169]: Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^170]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^171]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^170]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023, prolungà fin ils 31 da dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^171]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023, prolungà fin ils 31 da dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^172]: Expressiun tenor la cifra I 31 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
-[^173]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^173]: Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023, prolungà fin ils 31 da dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^174]: Expressiun tenor la cifra I 31 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
-[^175]: Integrà tras l’agiunta da la LF dals 21 da mars 2014 (AS 2016 2661; BBl 2013 5737 5783). Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^175]: Integrà tras l’agiunta da la LF dals 21 da mars 2014 (AS 2016 2661; BBl 2013 5737, 5783). Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023, prolungà fin ils 31 da dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^176]: SR 313.0
-[^177]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^177]: Integrà tras la cifra I da la LF dals 21 da dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Versiun tenor la cifra I 3 da la LF dals 20 da dec. 2019 davart la prolungaziun da la limitaziun temporara da las facilitaziuns fiscalas per gas natiral, per gas liquid e per carburants biogens e davart la midada da la Lescha federala davart la reducziun da las emissiuns da CO2, en vigur dal 1. da fan. 2020 fin ils 31 da dec. 2023, prolungà fin ils 31 da dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^178]: Oriundamain: 5. tit.
 [^179]: Abolì tras la cifra II 32 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
 [^180]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^181]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673 3685).
+[^181]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2015 (AS 2015 865; BBl 2014 3673, 3685).
 [^182]: SR 616.1
 [^183]: Las midadas pon vegnir consultadas en la AS 1984 1122.
 [^184]: COCF dals 12 da sett. 1984.

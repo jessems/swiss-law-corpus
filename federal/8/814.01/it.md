@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb)"
 short: "LPAmb"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20240101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Legge federale <br>sulla protezione dell’ambiente
 
-(Legge sulla protezione dell’ambiente, LPAmb**[^1]**)
+(Legge sulla protezione dell’ambiente, LPAmb[^1])
 
-del 7 ottobre 1983 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 7 ottobre 1983 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 74 capoverso 1 della Costituzione federale[^2];[^3]<sup><br></sup>visto il messaggio del Consiglio federale del 31 ottobre 1979[^4],
+visto l’articolo 74 capoverso 1 della Costituzione federale[^2];[^3] <sup><br></sup>visto il messaggio del Consiglio federale del 31 ottobre 1979[^4],
 
 decreta:
 
@@ -1380,7 +1380,7 @@ Data dell’entrata in vigore: 1° gennaio 1985[^188]
 [^18]: Introdotto dal n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
 [^19]: Introdotto dal n. I della LF del 21 dic. 1995 (RU 1997 1155; FF 1993 II 1213). Nuovo testo giusta l’all. n. 4 della L del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 [^20]: Introdotto dall’art. 2 n. 1 del DF del 27 set. 2013 (Convenzione di Aarhus), in vigore dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
-[^21]: Introdotto dall’all. della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^21]: Introdotto dall’all. della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262; FF 2019 4719, 4827; 2021 2252, 2254).
 [^22]: Abrogato dal n. I della LF del 20 dic. 2006, con effetto dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817).
 [^23]: Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
 [^24]: Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
@@ -1440,8 +1440,8 @@ Data dell’entrata in vigore: 1° gennaio 1985[^188]
 [^78]: Introdotto dall’all. 2 n. 6 della LF del 21 giu. 1996 sull’imposizione degli oli minerali (RU 1996 3371; FF 1995 III 137). Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4215; FF 2002 5762).
 [^79]: Introdotto dall’all. della LF del 21 mar. 2014, in vigore dal 1° ago. 2016 (RU 2016 2661; FF 2013 4963 5007).
 [^80]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore dal 1° gen. 2022 (RU 2021 614; FF 2019 1123).
-[^81]: Introdotto dal n. II della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^82]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^81]: Introdotto dal n. II della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262; FF 2019 4719 4827; 2021 2252, 2254).
+[^82]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262; FF 2019 4719 4827; 2021 2252, 2254).
 [^83]: RS 641.61
 [^84]: Introdotta dal n. I della LF del 27 set. 2019, in vigore dal 1° gen. 2022 (RU 2021 614; FF 2019 1123).
 [^85]: Nuovo testo giusta il n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701, 2012 2389; FF 2005 4777 4817).
@@ -1450,7 +1450,7 @@ Data dell’entrata in vigore: 1° gennaio 1985[^188]
 [^88]: Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
 [^89]: Abrogato dall’art. 12 n. 2 della L del 18 mar. 2005 sulla consultazione, con effetto dal 1° set. 2005 (RU 2005 4099; FF 2004 453).
 [^90]: Nuovo testo giusta l’all. n. II 2 della LF del 6 ott. 1995 sugli ostacoli tecnici al commercio, in vigore dal 1° lug. 1996 (RU 1996 1725; FF 1995 II 393).
-[^91]: Nuovo testo giusta il n. II della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^91]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore dal 1° gen. 2022 (RU 2021 614; FF 2019 1123).
 [^92]: RS 172.010
 [^93]: Nuovo testo giusta il n. I 14 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
 [^94]: Introdotto dal n. I 14 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
@@ -1531,16 +1531,16 @@ Data dell’entrata in vigore: 1° gennaio 1985[^188]
 [^169]: Nuovo testo giusta il n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
 [^170]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
 [^171]: Introdotto dal n. I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
-[^172]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^172]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262; FF 2019 4719 4827; 2021 2252, 2254).
 [^173]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4215; FF 2002 5762).
-[^174]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^175]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^174]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262; FF 2019 4719 4827; 2021 2252, 2254).
+[^175]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262; FF 2019 4719 4827; 2021 2252, 2254).
 [^176]: Nuova espr. giusta il n. I 31 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^177]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^177]: Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262; FF 2019 4719 4827; 2021 2252, 2254).
 [^178]: Nuova espr. giusta il n. I 31 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^179]: Introdotto dall’all. della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^179]: Introdotto dall’all. della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262; FF 2019 4719 4827; 2021 2252, 2254).
 [^180]: RS 313.0
-[^181]: Introdotto dal n. I della LF del 21 dic. 1995 (RU 1997 1155; FF 1993 II 1213). Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^181]: Introdotto dal n. I della LF del 21 dic. 1995 (RU 1997 1155; FF 1993 II 1213). Nuovo testo giusta il n. I 3 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262; FF 2019 4719 4827; 2021 2252, 2254).
 [^182]: Originario Tit. 5.
 [^183]: Abrogato dal n. II 32 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^184]: Nuovo testo giusta l’all. n. 4 della LF del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).

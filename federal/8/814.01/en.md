@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Federal Act of 7 October 1983 on the Protection of the Environment (Environmental Protection Act, EPA)"
 short: "EPA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20220101-en-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20240101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Protection of the Environment
 
 (Environmental Protection Act, EPA)
 
-of 7 October 1983 (Status as of 1 January 2022)
+of 7 October 1983 (Status as of 1 January 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1381,7 +1381,7 @@ Commencement date: 1 January 1985[^184]
 [^17]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^18]: Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^19]: Inserted by Art. 2 No I of the FD of 27 Sept. 2013 (Aarhus Convention), in force since 1 June 2014 (AS 2014 1021; BBl 2012 4323).
-[^20]: Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737 5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^20]: Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737 5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023, extended to 31 Dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^21]: Repealed by No I of the FA of 20 Dec. 2006, with effect from 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
 [^22]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^23]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
@@ -1440,9 +1440,9 @@ Commencement date: 1 January 1985[^184]
 [^76]: Amended by Annex 2 No 6 of the Mineral Oil Tax Act of 21 June 1996, in force since 1 Jan. 1997 (AS 1996 3371; BBl 1995 III 137).
 [^77]: Inserted by Annex 2 No 6 of the Mineral Oil Tax Act of 21 June 1996 (AS 1996 3371; BBl 1995 III 137). Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004 (AS 2003 4215; BBl 2002 6464).
 [^78]: Inserted by the Annex to the FA of 21 March 2014, in force since 1 August 2016 (AS 2016 2661; BBl 2013 5737 5783).
-[^79]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
-[^80]: Inserted by No II of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^81]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^79]: Amended by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^80]: Inserted by No II of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023, extended to 31 Dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^81]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023, extended to 31 Dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^82]: SR 641.61
 [^83]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
 [^84]: Amended by No I of the FA of 20 December 2006, in force since 1 July 2007 (AS 2007 2701, 2012 2389; BBl 2005 5351 5391).
@@ -1529,16 +1529,16 @@ Commencement date: 1 January 1985[^184]
 [^165]: Previously: type approval testing and labelling
 [^166]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^167]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^168]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^168]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023, extended to 31 Dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^169]: Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^170]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^171]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^170]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023, extended to 31 Dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^171]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023, extended to 31 Dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^172]: Name in accordance with No I 31 of the Ordinance of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^173]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 AS 2020 1269; BBl 2019 5679 5813).
+[^173]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023, extended to 31 Dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^174]: Name in accordance with No I 31 of the Ordinance of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^175]: Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737 5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^175]: Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737 5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023, extended to 31 Dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^176]: SR 313.0
-[^177]: Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended by the Annex to the FA of 21 March 2014 Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^177]: Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended by the Annex to the FA of 21 March 2014 Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023, extended to 31 Dec. 2024 (AS 2020 1269; 2022 262; BBl 2019 5679, 5813; 2021 2252, 2254).
 [^178]: Originally Title 5.
 [^179]: Repealed by No II 32 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 [^180]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).

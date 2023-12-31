@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Loi fédérale du 7 octobre 1983 sur la protection de l'environnement (Loi sur la protection de l'environnement, LPE)"
 short: "LPE"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20240101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale <br>sur la protection de l’environnement
 
 (Loi sur la protection de l’environnement, LPE)
 
-du 7 octobre 1983 (Etat le 1<sup>er</sup> janvier 2022)
+du 7 octobre 1983 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 74, al. 1, de la Constitution[^1],[^2]<br>vu le message du Conseil fédéral du 31 octobre 1979[^3],
+vu l’art. 74, al. 1, de la Constitution[^1],[^2] <br>vu le message du Conseil fédéral du 31 octobre 1979[^3],
 
 arrête:
 
@@ -496,13 +496,13 @@ Il prescrit notamment que les déchets spéciaux:
 
 <sup>3</sup> Ces autorisations ne sont délivrées que s’il est garanti que les déchets seront éliminés d’une manière respectueuse de l’environnement.
 
-<sup>4</sup> ...[^48]
+<sup>4</sup> …[^48]
 
 ###### Art. 30g Mouvements d’autres déchets
 
 <sup>1</sup> Le Conseil fédéral peut édicter des prescriptions au sens de l’art. 30*f*, al. 1 et 2, sur les mouvements d’autres déchets, s’il n’est pas garanti que ces derniers seront éliminés d’une manière respectueuse de l’environnement.
 
-<sup>2</sup> ...[^49]
+<sup>2</sup> …[^49]
 
 ###### Art. 30h Installations d’élimination des déchets
 
@@ -930,7 +930,7 @@ Il peut conclure des accords internationaux relatifs à:
 - d. des banques de données et des enquêtes;
 - e. la recherche et la formation.
 
-<sup>3</sup> ...[^91]
+<sup>3</sup> …[^91]
 
 ###### Art. 40[^92] Mise sur le marché d’installations fabriquées en série
 
@@ -1011,7 +1011,7 @@ Le Conseil fédéral peut prescrire des contrôles réguliers d’installations 
 
 ###### Art. 47 Secret de fonction[^107]
 
-<sup>1</sup> et <sup>2</sup> ...[^108]
+<sup>1</sup> et <sup>2</sup> …[^108]
 
 <sup>3</sup> Toutes les personnes chargées de l’application de la présente loi, de même que les experts ou les membres de commissions et groupes de travail, sont tenus de respecter le secret de fonction.
 
@@ -1069,7 +1069,7 @@ La Confédération peut accorder des contributions:
 
 ### Section 1 Voies de droit[^118]
 
-###### Art. 54[^119] ...[^120]
+###### Art. 54[^119] …[^120]
 
 La procédure de recours est régie par les dispositions générales de la procédure fédérale.
 
@@ -1153,7 +1153,7 @@ Une organisation de protection de l’environnement a qualité pour recourir con
 
 <sup>2</sup> Les cantons ont le même droit de recours lorsque des atteintes émanant d’un canton voisin affectent leur territoire.
 
-<sup>3</sup> ...[^133]
+<sup>3</sup> …[^133]
 
 ###### Art. 57 Droit de recours des communes
 
@@ -1275,7 +1275,7 @@ Sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 - i.[^160] aura mis dans le commerce des organismes dont il savait ou devait savoir que certaines utilisations contreviendraient aux principes définis à l’art. 29*a*, al. 1 (art. 29*d*, al. 1);
 - j.[^161] aura mis dans le commerce des organismes sans fournir au preneur les informations et instructions nécessaires (art. 29*e*, al. 1);
 - k.[^162] aura utilisé des organismes sans observer les instructions (art. 29*e*, al. 2);
-- l.[^163] ...
+- l.[^163] …
 - m. aura aménagé ou exploité une décharge sans autorisation (art. 30*e*, al. 2);
 - n. n’aura pas désigné comme tels les déchets spéciaux pour la remise (art. 30*f*, al. 2, let. a) ou aura remis de tels déchets à une entreprise non titulaire d’une autorisation (art. 30*f,* al. 2, let. b);
 - o. aura, sans autorisation, pris en charge, importé ou exporté des déchets spéciaux (art. 30*f*, al. 2, let. c et d);
@@ -1320,7 +1320,7 @@ Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:
 
 <sup>3</sup> La tentative d’infraction au sens des al. 1 et 2 est punissable.[^175]
 
-<sup>4</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^176] est l’autorité de poursuite et de jugement. [^177]
+<sup>4</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^176] est l’autorité de poursuite et de jugement.[^177]
 
 <sup>5</sup> Si l’acte constitue simultanément une infraction au sens des al. 1 à 3 et une infraction à un autre acte législatif fédéral que l’OFDF[^178] est chargé de poursuivre, la peine applicable est celle prévue pour l’infraction la plus grave; cette peine peut être aggravée de manière appropriée.[^179]
 
@@ -1350,7 +1350,7 @@ Si les mesures ont commencé d’être mises en œuvre avant l’entrée en vigu
 
 ###### Art. 66 Modification de lois fédérales
 
-...[^187]
+…[^187]
 
 ###### Art. 67 Délai référendaire et entrée en vigueur
 
@@ -1379,11 +1379,11 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^188]
 [^17]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^18]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^19]: Introduit par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
-[^20]: Introduit par l’annexe de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^21]: Abrogé par le ch. I de la LF du 20 déc. 2006, avec effet au 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^20]: Introduit par l’annexe de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163, 5211). Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262; FF 2019 5451, 5575; 2021 2252, 2254).
+[^21]: Abrogé par le ch. I de la LF du 20 déc. 2006, avec effet au 1er juil. 2007 (RO 2007 2701; FF 2005 5041, 5081).
 [^22]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^23]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^24]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^24]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041, 5081).
 [^25]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
 [^26]: Introduit par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
 [^27]: RS 152.3
@@ -1413,20 +1413,20 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^188]
 [^51]: Introduit par le ch. II de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2243; FF 1996 IV 1213).
 [^52]: Anciennement art. 32a.
 [^53]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^54]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006 (RO 2006 2677; FF 2003 4527 4562).
-[^55]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006 (RO 2006 2677; FF 2003 4527 4562).
-[^56]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er nov. 2013 pour les al. 1 et 2 et depuis le 1er juil. 2014 pour les al. 3 et 4 (RO 2013 3241; FF 2012 8671 8683).
-[^57]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505 3517).
-[^58]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505 3517).
-[^59]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505 3517).
-[^60]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505 3517).
-[^61]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739; FF 2008 8253 8263).
+[^54]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006 (RO 2006 2677; FF 2003 4527, 4562).
+[^55]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006 (RO 2006 2677; FF 2003 4527, 4562).
+[^56]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er nov. 2013 pour les al. 1 et 2 et depuis le 1er juil. 2014 pour les al. 3 et 4 (RO 2013 3241; FF 2012 8671, 8683).
+[^57]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^58]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^59]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^60]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^61]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739; FF 2008 8253, 8263).
 [^62]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er mars 2020 (RO 2020 513; FF 2019 3191 3203).
-[^63]: Introduite par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er mars 2020 (RO 2020 513; FF 2019 3191 3203).
-[^64]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505 3517).
-[^65]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505 3517).
-[^66]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505 3517).
-[^67]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739; FF 2008 8253 8263).
+[^63]: Introduite par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er mars 2020 (RO 2020 513; FF 2019 3191, 3203).
+[^64]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^65]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^66]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^67]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009 (Indemnisation pour l’assainissement de stands de tir), en vigueur depuis le 1er oct. 2009 (RO 2009 4739; FF 2008 8253, 8263).
 [^68]: Anciennement chap. 4. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^69]: RS 814.20
 [^70]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
@@ -1434,7 +1434,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^188]
 [^72]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^73]: Nouvelle teneur selon l’annexe 2 ch. 6 de la LF du 21 juin 1996 sur l’imposition des huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
 [^74]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4215; FF 2002 6004).
-[^75]: [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7, 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir actuellement art. 70 de la LF du 18 mars 2005 sur les douanes (RS 631.0).
+[^75]: [RS 6 469; RO 1956 635; 1959 1397 art. 11 ch. III; 1973 644; 1974 1857 annexe ch. 7; 1980 1793 ch. I 1; 1992 1670 ch. III; 1994 1634 ch. I 3; 1995 1816; 1996 3371 annexe 2 ch. 2; 1997 2465 appendice ch. 13; 2000 1300 art. 92, 1891 ch. VI 6; 2002 248 ch. I 1 art. 41; 2004 4763 annexe ch. II 1; 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir actuellement art. 70 de la LF du 18 mars 2005 sur les douanes (RS 631.0).
 [^76]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4215; FF 2002 6004).
 [^77]: RS 641.61
 [^78]: Nouvelle teneur selon l’annexe 2 ch. 6 de la LF du 21 juin 1996 sur l’imposition des huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
@@ -1442,8 +1442,8 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^188]
 [^80]: Introduit par l’annexe 2 ch. 6 de la LF du 21 juin 1996 sur l’imposition des huiles minérales (RO 1996 3371; FF 1995 III 133). Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4215; FF 2002 6004).
 [^81]: Introduit par l’annexe de la LF du 21 mars 2014, en vigueur depuis le 1er août 2016 (RO 2016 2661; FF 2013 5163 5211).
 [^82]: Nouvelle teneur selon ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2022 (RO 2021 614; FF 2019 1229).
-[^83]: Introduit par le ch. II de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^84]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^83]: Introduit par le ch. II de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262; FF 2019 5451, 5575; 2021 2252, 2254).
+[^84]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262; FF 2019 5451 5575; 2021 2252, 2254).
 [^85]: RS 641.61
 [^86]: Introduite par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2022 (RO 2021 614; FF 2019 1229).
 [^87]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701, 2012 2389; FF 2005 5041 5081).
@@ -1452,7 +1452,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^188]
 [^90]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^91]: Abrogé par l’art. 12 ch. 2 de la LF du 18 mars 2005 sur la consultation, avec effet au 1er sept. 2005 (RO 2005 4099; FF 2004 485).
 [^92]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 6 oct. 1995 sur les entraves techniques au commerce, en vigueur depuis le 1er juil. 1996 (RO 1996 1725; FF 1995 II 489).
-[^93]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^93]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2022 (RO 2021 614; FF 2019 1229).
 [^94]: RS 172.010
 [^95]: Nouvelle teneur selon le ch. I 14 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^96]: Nouvelle teneur selon le ch. I 14 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
@@ -1531,20 +1531,20 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^188]
 [^169]: Anciennement: expertises des types et marques d’épreuve.
 [^170]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
 [^171]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^172]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^172]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262; FF 2019 5451, 5575; 2021 2252, 2254).
 [^173]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4215; FF 2002 6004).
-[^174]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^175]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^174]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262; FF 2019 5451, 5575; 2021 2252, 2254).
+[^175]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262; FF 2019 5451, 5575; 2021 2252, 2254).
 [^176]: Nouvelle expression selon le ch. I 31 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^177]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^177]: Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262; FF 2019 5451, 5575; 2021 2252, 2254).
 [^178]: Nouvelle expression selon le ch. I 31 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^179]: Introduit par l’annexe de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^179]: Introduit par l’annexe de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163, 5211). Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262; FF 2019 5451, 5575; 2021 2252, 2254).
 [^180]: RS 313.0
-[^181]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^181]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon le ch. I 3 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262; FF 2019 545,1 5575; 2021 2252, 2254).
 [^182]: Anciennement tit. cinquième.
 [^183]: Abrogé par le ch. II 32 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^184]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^185]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505 3517).
+[^185]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
 [^186]: RS 616.1
 [^187]: Les mod. peuvent être consultées au RO 1984 1122.
 [^188]: ACF du 12 sept. 1984
