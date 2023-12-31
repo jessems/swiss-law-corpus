@@ -4,8 +4,8 @@ sr: "510.518.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/854_854_854"
 title: "Ordinanza del 2 maggio 1990 concernente la protezione delle opere militari"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20050701/it/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20050701-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>concernente la protezione delle opere militari
 
-del 2 maggio 1990 (Stato 1° luglio 2005)
+del 2 maggio 1990 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -125,7 +125,7 @@ L’uso delle armi si fonda sull’ordinanza del 26 ottobre 1994[^8] concernente
 
 ###### Art. 8 Misurazione ufficiale delle opere
 
-<sup>1</sup> Le misurazioni catastali ufficiali (nuove misurazioni e aggiornamenti) comprendono, oltre ai rilievi dei termini dei fondi della Confederazione, anche quelli delle opere militari generalmente visibili che vi si trovano. La Confederazione Svizzera va indicata come proprietaria fondiaria o titolare del diritto di superficie. Le opere o le parti d’opera non visibili non possono figurare nei documenti di misurazione. Tale divieto è parimenti applicabile all’elaborazione elettronica dei dati.
+<sup>1</sup> La misurazione ufficiale comprende le opere militari o le parti d’opera generalmente visibili. La Confederazione Svizzera va indicata come proprietaria fondiaria o titolare del diritto di superficie. Le opere o le parti d’opera non visibili non possono né essere registrate né figurare nelle componenti della misurazione ufficiale.[^9]
 
 <sup>2</sup> Informazioni sullo scopo militare delle opere non possono essere né registrate né trasmesse a terzi.
 
@@ -137,14 +137,14 @@ L’uso delle armi si fonda sull’ordinanza del 26 ottobre 1994[^8] concernente
 
 <sup>1</sup>
 
-I Cantoni e i Comuni comunicano alla Segreteria generale del DDPS[^9] o a un servizio da essa designato le loro attività d’incidenza territoriale e le misure di pianificazione in prossimità delle opere militari. Essi le sottopongono segnatamente:
+I Cantoni e i Comuni comunicano alla Segreteria generale del DDPS[^10] o a un servizio da essa designato le loro attività d’incidenza territoriale e le misure di pianificazione in prossimità delle opere militari. Essi le sottopongono segnatamente:
 
 - a. 60 giorni prima della prima pubblicazione: i piani direttori cantonali e i piani d’utilizzazione comunali nonché altre pianificazioni pubbliche come il catasto delle zone di protezione delle acque e il catasto delle condotte, i piani concernenti l’approvvigionamento e l’evacuazione, i piani per le bandite e le riserve protette;
-- b. prima dell’autorizzazione di costruzione: le domande di costruzione e di deroga secondo gli articoli 22 e 24 della legge del 22 giugno 1979[^10] sulla pianificazione del territorio, nonché le domande di concessione, di sussidio, di disboscamento e le servitù concernenti l’altezza delle opere.
+- b. prima dell’autorizzazione di costruzione: le domande di costruzione e di deroga secondo gli articoli 22 e 24 della legge del 22 giugno 1979[^11] sulla pianificazione del territorio, nonché le domande di concessione, di sussidio, di disboscamento e le servitù concernenti l’altezza delle opere.
 
 <sup>2</sup>
 
-I Cantoni e i Comuni comunicano all’Aggruppamento armasuisse del DDPS[^11] tutte le trasformazioni e nuove costruzioni, nel settore delle opere militari, relative a:
+I Cantoni e i Comuni comunicano all’Aggruppamento armasuisse del DDPS[^12] tutte le trasformazioni e nuove costruzioni, nel settore delle opere militari, relative a:
 
 - a. autostrade e semiautostrade;
 - b. strade cantonali e comunali;
@@ -165,7 +165,7 @@ Il capo dell'esercito designa le singole opere secondo l’articolo 2 e le iscri
 
 ###### Art. 12 Organizzazione della protezione
 
-Il capo dell'esercito emana istruzioni per la protezione delle opere militari e ne sorveglia l’osservanza. Egli designa un servizio specialistico[^12] per le questioni inerenti alla sicurezza.
+Il capo dell'esercito emana istruzioni per la protezione delle opere militari e ne sorveglia l’osservanza. Egli designa un servizio specialistico[^13] per le questioni inerenti alla sicurezza.
 
 ###### Art. 13 Esecuzione
 
@@ -175,7 +175,7 @@ Il capo dell'esercito emana istruzioni per la protezione delle opere militari e 
 
 ###### Art. 14 Diritto previgente: abrogazione. Entrata in vigore
 
-<sup>1</sup> Il decreto del Consiglio federale del 28 dicembre 1950[^13] concernente la protezione delle opere militari è abrogato.
+<sup>1</sup> Il decreto del Consiglio federale del 28 dicembre 1950[^14] concernente la protezione delle opere militari è abrogato.
 
 <sup>2</sup> La presente ordinanza entra in vigore il 1° gennaio 1991.
 
@@ -187,8 +187,9 @@ Il capo dell'esercito emana istruzioni per la protezione delle opere militari e 
 [^6]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
 [^7]: Nuovo testo giusta l’art. 19 dell’O del 26 ott. 1994 concernente i poteri di polizia dell’esercito, in vigore dal 1o gen. 1995 (RU 1995 40).
 [^8]: RS 510.32
-[^9]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
-[^10]: RS 700
-[^11]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
-[^12]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347). Di detta mod. é stato tenuto conto in tutto il presente testo.
-[^13]: [RU 1950 1488, 1962 931]
+[^9]: Nuovo testo giusta il n. 5 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^10]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
+[^11]: RS 700
+[^12]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347).
+[^13]: Nuova espr. giusta il n. I dell’O del 25 mag. 2005, in vigore dal 1° lug. 2005 (RU 2005 2347). Di detta mod. é stato tenuto conto in tutto il presente testo.
+[^14]: [RU 1950 1488, 1962 931]

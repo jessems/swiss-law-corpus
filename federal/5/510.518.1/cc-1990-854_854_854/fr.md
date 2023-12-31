@@ -4,14 +4,10 @@ sr: "510.518.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/854_854_854"
 title: "Ordonnance du 2 mai 1990 concernant la protection des ouvrages militaires (Ordonnance sur la protection des ouvrages)"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20050701/fr/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20050701-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/854_854_854/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1990-854_854_854-20240101-fr-xml-4.xml"
 format: "akn"
 ---
-
-[^1]¶ (Etat le 21 juin 2005)
-
-510.518.1<br>
 
 510.518.1
 
@@ -19,11 +15,11 @@ Ordonnance <br>concernant la protection des ouvrages militaires
 
 (Ordonnance sur la protection des ouvrages)
 
-du 2 mai 1990 (Etat le 21 juin 2005)
+du 2 mai 1990 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
-vu les art. 1, 6 et 10 de la loi fédérale du 23 juin 1950 concernant la protection des ouvrages militaires[^2] (loi),
+vu les art. 1, 6 et 10 de la loi fédérale du 23 juin 1950 concernant la protection des ouvrages militaires[^1] (loi),
 
 arrête:
 
@@ -47,7 +43,7 @@ Sont considérés comme ouvrages militaires au sens de la loi:
 - a. les constructions et les installations de la défense nationale, avec leurs accessoires, qui servent aux transmissions, à la défense aérienne ou à la logistique;
 - b. les ouvrages fortifiés et les ouvrages de commandement;
 - c. les parties d’ouvrages à usage militaire appartenant à des tiers, en vertu d’accords particuliers.
-- d. d’autres installations et constructions soumises à la présente ordonnance par le chef de l’Armée[^3].
+- d. d’autres installations et constructions soumises à la présente ordonnance par le chef de l’Armée[^2].
 
 <sup>2</sup> Sont également considérés comme ouvrages militaires les ouvrages de commandement soumis à la loi par le Conseil fédéral.
 
@@ -94,9 +90,9 @@ Il y a lieu de distinguer les zones protégées ci-après ainsi que les mesures 
 
 <sup>4</sup> Les appareils et accessoires introduits sans droit ou ayant servi illicitement à prendre des vues ou à faire des levés peuvent être confisqués avec les vues et les levés (films et cassettes compris).
 
-<sup>5</sup> Ce qui peut être connu de l’extérieur, sans moyens auxiliaires particuliers ni procédés spéciaux, peut faire l’objet de prises de vues ou de levés sans autorisation ou être publié; la publication ne doit toutefois pas permettre l’identification de l’emplacement ou l’usage auquel l’ouvrage est destiné. Sont réservées les dispositions du code pénal[^4] sur le service de renseignements militaires.[^5]
+<sup>5</sup> Ce qui peut être connu de l’extérieur, sans moyens auxiliaires particuliers ni procédés spéciaux, peut faire l’objet de prises de vues ou de levés sans autorisation ou être publié; la publication ne doit toutefois pas permettre l’identification de l’emplacement ou l’usage auquel l’ouvrage est destiné. Sont réservées les dispositions du code pénal[^3] sur le service de renseignements militaires.[^4]
 
-<sup>6</sup> Les autorisations d’accès aux ouvrages que le Conseil fédéral a soumis à la loi, selon l’art. 2, al. 2, sont délivrées par la chancelière ou le chancelier [^6] de la Confédération.
+<sup>6</sup> Les autorisations d’accès aux ouvrages que le Conseil fédéral a soumis à la loi, selon l’art. 2, al. 2, sont délivrées par la chancelière ou le chancelier [^5] de la Confédération.
 
 ###### Art. 5 Autorisations
 
@@ -112,7 +108,7 @@ Il y a lieu de distinguer les zones protégées ci-après ainsi que les mesures 
 
 La surveillance ou la garde des ouvrages peuvent être assurées par les organes ci-après:
 
-- a. les agents du Département fédéral de la défense, de la protection de la population et des sports (DDPS) [^7];
+- a. les agents du Département fédéral de la défense, de la protection de la population et des sports (DDPS) [^6];
 - b. des personnes ou des entreprises engagées à cet effet par contrat;
 - c. des troupes;
 - d. le corps des gardes-frontière et les organes de police de la Confédération, des cantons et des communes.
@@ -121,17 +117,17 @@ La surveillance ou la garde des ouvrages peuvent être assurées par les organes
 
 <sup>4</sup> Les organes de la garde doivent, sur demande, justifier de leur qualité.
 
-<sup>5</sup> Les personnes suspectes doivent être appréhendées et remises sans retard à la police civile. Il y a lieu d’en informer immédiatement le Service de la protection des informations et des objets, Etat-major du chef de l’Armée,[^8] 3003 Berne, ainsi que le supérieur.
+<sup>5</sup> Les personnes suspectes doivent être appréhendées et remises sans retard à la police civile. Il y a lieu d’en informer immédiatement le Service de la protection des informations et des objets, État-major du chef de l’Armée,[^7] 3003 Berne, ainsi que le supérieur.
 
-###### Art. 7[^9] Recours aux armes
+###### Art. 7[^8] Recours aux armes
 
-Le recours aux armes se fonde sur l’ordonnance du 26 octobre 1994 concernant les pouvoirs de police de l’armée[^10].
+Le recours aux armes se fonde sur l’ordonnance du 26 octobre 1994 concernant les pouvoirs de police de l’armée[^9].
 
 # Section 3 Protection des ouvrages lors de mensurations et de travaux<br>de planification
 
 ###### Art. 8 Mensurations officielles des ouvrages
 
-<sup>1</sup> Les mensurations cadastrales officielles (nouvelles mensurations et conservations) se rapportent aux limites des terrains de la Confédération, ainsi qu’aux ouvrages militaires normalement visibles qui s’y trouvent. Il y a lieu de mentionner la Confédération suisse en sa qualité de propriétaire foncier et de détenteur du droit de superficie. Les ouvrages ou les parties d’ouvrages qui ne sont pas visibles ne doivent pas figurer dans les documents de mensuration. Cette interdiction s’applique également à l’enregistrement électronique des données.
+<sup>1</sup> La mensuration officielle saisit les ouvrages ou les parties d’ouvrages militaires normalement visibles. Il y a lieu de mentionner la Confédération suisse en sa qualité de propriétaire foncier ou de détenteur du droit de superficie. Les ouvrages ou les parties d’ouvrages qui ne sont pas visibles ne doivent ni être saisis ni être représentés dans les éléments de la mensuration officielle.[^10]
 
 <sup>2</sup> Aucune indication sur l’affectation des ouvrages militaires ne doit être enregistrée ni transmise à des tiers.
 
@@ -165,7 +161,7 @@ Les offices fédéraux du DDPS chargés de la gestion des ouvrages militaires or
 
 # Section 5 Dispositions finales
 
-###### Art. 11 Etat des ouvrages militaires
+###### Art. 11 État des ouvrages militaires
 
 Le chef de l’Armée désigne les différents ouvrages militaires selon l’art. 2 et tient un état de ceux-ci.
 
@@ -175,7 +171,7 @@ Le chef de l’Armée émet des directives pour la protection des ouvrages milit
 
 ###### Art. 13 Exécution
 
-<sup>1</sup> A moins que d’autres offices ne soient expressément désignés, le DDPS est chargé de l’exécution de la présente ordonnance.
+<sup>1</sup> À moins que d’autres offices ne soient expressément désignés, le DDPS est chargé de l’exécution de la présente ordonnance.
 
 <sup>2</sup> Le chef de l’Armée ou le service compétent pour les questions de sécurité qu’il a désigné émet les prescriptions techniques de sécurité.
 
@@ -185,18 +181,18 @@ Le chef de l’Armée émet des directives pour la protection des ouvrages milit
 
 <sup>2</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1991.
 
-[^1]: RO 1990 854
-[^2]: RS 510.518
-[^3]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2347). Il a été tenu compte de cette modification dans tout le présent texte.
-[^4]: RS 311.0
-[^5]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2347).
-[^6]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2347).
-[^7]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2347). Il a été tenu compte de cette modification dans tout le présent texte.
-[^8]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2347).
-[^9]: Nouvelle teneur selon le l’art. 19 de l’O du 26 oct. 1994 concernant les pouvoirs de police de l’armée, en vigueur depuis le 1er janv. 1995 (RS 510.32).
-[^10]: RS 510.32
-[^11]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2347).
+[^1]: RS 510.518
+[^2]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347). Il a été tenu compte de cette mod.dans tout le texte.
+[^3]: RS 311.0
+[^4]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil.2005 (RO 2005 2347).
+[^5]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347).
+[^6]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347). Il a été tenu compte de cette mod. dans tout le texte.
+[^7]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347).
+[^8]: Nouvelle teneur selon le l’art. 19 de l’O du 26 oct. 1994 concernant les pouvoirs de police de l’armée, en vigueur depuis le 1er janv. 1995 (RS 510.32).
+[^9]: RS 510.32
+[^10]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^11]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347).
 [^12]: RS 700
-[^13]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2347).
-[^14]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juillet 2005 (RO 2005 2347). Il a été tenu compte de cette modification dans tout le présent texte.
-[^15]: [RO 1950 1523, 1962 930]
+[^13]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347).
+[^14]: Nouvelle expression selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2347). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: [RO 1950 1523; 1962 930]
