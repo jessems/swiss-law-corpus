@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Ordinanza del 31 ottobre 2018 concernente il sistema d'informazione sugli antibiotici nella medicina veterinaria (O-SIAMV)"
 short: "O-SIAMV"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-702-20230901-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-702-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il sistema d’informazione sugli antibiotici <br>nell
 
 (O-SIAMV)
 
-del 31 ottobre 2018 (Stato 1° settembre 2023)
+del 31 ottobre 2018 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -190,13 +190,13 @@ L’USAV provvede affinché siano rispettate le disposizioni in materia di prote
 
 <sup>3</sup> Qualora i detentori di animali da reddito constatino di aver notificato dati sull’uso inesatti relativi alla loro azienda di detenzione, possono richiederne la rettifica al veterinario.
 
-###### Art. 15 Sicurezza informatica
+###### Art. 15[^28] Sicurezza delle informazioni
 
-Le misure atte a garantire la sicurezza informatica sono rette dalle direttive emanate dal Consiglio federale in virtù dell’articolo 14 lettera e dell’ordinanza del 9 dicembre 2011[^28] sull’informatica nell’Amministrazione federale.
+Le misure atte a garantire la sicurezza delle informazioni sono rette dall’ordinanza dell’8 novembre 2023[^29] sulla sicurezza delle informazioni.
 
 ###### Art. 16 Archiviazione e distruzione dei dati
 
-<sup>1</sup> L’archiviazione dei dati è retta dalle prescrizioni della legge del 26 giugno 1998[^29] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati è retta dalle prescrizioni della legge del 26 giugno 1998[^30] sull’archiviazione.
 
 <sup>2</sup> La distruzione dei dati avviene dopo al massimo 30 anni.
 
@@ -215,11 +215,11 @@ L’USAV emana direttive tecniche in particolare su:
 
 <sup>2</sup> Per le notifiche di cui all’articolo 4 capoversi 1 e 2 mette a disposizione modelli di moduli elettronici.
 
-###### Art. 18[^30] Accesso ai dati del SI AMV
+###### Art. 18[^31] Accesso ai dati del SI AMV
 
 <sup>1</sup> I sistemi d’informazione ASAN, ARES e Fleko possono accedere ai dati del SI AMV.
 
-<sup>2</sup> I dati del SI AMV relativi agli studi veterinari e alle cliniche veterinarie possono essere utilizzati per il confronto elettronico con i dati notificati secondo gli articoli 7‒7b dell’ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario nell’ambito di una notifica o di una domanda di autorizzazione.[^31]
+<sup>2</sup> I dati del SI AMV relativi agli studi veterinari e alle cliniche veterinarie possono essere utilizzati per il confronto elettronico con i dati notificati secondo gli articoli 7‒7b dell’ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario nell’ambito di una notifica o di una domanda di autorizzazione.[^32]
 
 ###### Art. 19 Modifica dell’allegato
 
@@ -227,7 +227,7 @@ Il Dipartimento federale dell’interno può apportare modifiche tecniche all’
 
 ###### Art. 20 Modifica di altri atti normativi
 
-...[^32]
+...[^33]
 
 ###### Art. 21 Entrata in vigore
 
@@ -399,7 +399,7 @@ Allegato
 - 1. Titolare dell’omologazione
 - 2. Denominazione del preparato
 - 3. Numero di omologazione
-- 4. Codice ATCvet[^33]
+- 4. Codice ATCvet[^34]
 - 5. Specie animale di destinazione
 - 6. Forma galenica
 - 7. Quantità di principio attivo per unità
@@ -444,9 +444,10 @@ Allegato
 [^25]: RS 235.1
 [^26]: RS 235.11
 [^27]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 350).
-[^28]: [RU 2011 6093; 2015 4873 n. III 2; 2016 1783, 3445; 2018 1093 all. 3 n. II 1; 2020 2107 all. n. 1. RU 2020 5871 art. 35 cpv. 1]. Vedi ora l’O del 25 nov. 2020 sulla trasformazione digitale e l'informatica (RS 172.010.58)
-[^29]: RS 152.1
-[^30]: Nuovo testo giusta l’all. 4 n. II 3 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
-[^31]: Introdotto dal n. III 3 dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^32]: Le mod. possono essere consultate alla RU 2018 4353.
-[^33]: Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) è disponibile in inglese (versione ufficiale) sul sito Internet del WHO Collaborating Centre for Drug Statistics Methodology al seguente indirizzo: www.whocc.no/ATCvet > ATCvet Index
+[^28]: Nuovo testo giusta l’all. 2 n. II 38 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^29]: RS 128.1
+[^30]: RS 152.1
+[^31]: Nuovo testo giusta l’all. 4 n. II 3 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^32]: Introdotto dal n. III 3 dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^33]: Le mod. possono essere consultate alla RU 2018 4353.
+[^34]: Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) è disponibile in inglese (versione ufficiale) sul sito Internet del WHO Collaborating Centre for Drug Statistics Methodology al seguente indirizzo: www.whocc.no/ATCvet > ATCvet Index
