@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.1"
 title: "Kantonalbankgesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219382/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22175"
 format: "pdf"
 ---
@@ -19,12 +19,15 @@ Erster Abschnitt: Allgemeines
 § 1. Die Zürcher Kantonalbank ist eine selbstständige Anstalt Rechtsform
 und Sitz
 des kantonalen Rechts mit Sitz in Zürich.
-§ 2. 1 Die Bank hat den Zweck, zur Lösung der volkswirtschaft- Zweck
-lichen und sozialen Aufgaben im Kanton beizutragen. Sie unterstützt
-eine umweltverträgliche Entwicklung im Kanton.
-2 Sie befriedigt die Anlage- und Finanzierungsbedürfnisse durch
-eine auf Kontinuität ausgerichtete Geschäftspolitik. Dabei berücksichtigt sie insbesondere die Anliegen der kleinen und mittleren Unternehmungen, der Arbeitnehmerinnen und der Arbeitnehmer, der Landwirtschaft und der öffentlichrechtlichen Körperschaften. Sie fördert
-das Wohneigentum und den preisgünstigen Wohnungsbau.
+§ 2.20 1 Die Bank hat den Zweck, zur Lösung der volkswirtschaft- Zweck
+lichen, sozialen und ökologischen Aufgaben des Kantons beizutragen,
+und unterstützt damit eine nachhaltige Entwicklung.
+2 Sie befriedigt die Anlage- und Finanzierungsbedürfnisse durch eine
+auf Kontinuität ausgerichtete Geschäftspolitik. Dabei berücksichtigt sie
+insbesondere die Anliegen der kleinen und mittleren Unternehmungen,
+der Arbeitnehmerinnen und der Arbeitnehmer, der Landwirtschaft und
+der öffentlich-rechtlichen Körperschaften. Sie fördert das Wohneigentum
+und den preisgünstigen Wohnungsbau sowie die Erreichung der Treibhausgasneutralität.
 § 3. Die Bank ist nach kaufmännischen Grundsätzen zu führen Führung nach
 kaufmännischen
 und hat einen angemessenen Gewinn anzustreben.
@@ -32,14 +35,10 @@ Grundsätzen
 
 Zweiter Abschnitt: Eigene Mittel und Staatsgarantie
 § 4.15 Das Grundkapital besteht aus dem Dotationskapital.
-14
 
 Grundkapital
 
-1
-
-§ 4 a.
-Der Kanton stellt der Bank das Dotationskapital zur Dotationskapital
+§ 4 a.14 1 Der Kanton stellt der Bank das Dotationskapital zur Dotationskapital
 Verfügung.
 2 Der Bankrat kann das Dotationskapital bis zum vom Kantonsrat
 festgesetzten Rahmen ganz oder in Teilbeträgen abrufen.
@@ -51,10 +50,8 @@ soweit ihre eigenen Mittel nicht ausreichen.
 2 Die Haftung erfasst nachrangige Verbindlichkeiten nicht.
 3 Die Bank entschädigt den Kanton jährlich für die Staatsgarantie.
 Die Entschädigung wird als Aufwand verbucht.
-4 Der Bankrat erlässt ein Reglement über die Entschädigung, welches
-vom Kantonsrat zu genehmigen ist.
 
-1. 7. 22 - 117
+1. 1. 24 - 123
 
 1
 
@@ -62,6 +59,8 @@ vom Kantonsrat zu genehmigen ist.
 
 Kantonalbankgesetz
 
+4 Der Bankrat erlässt ein Reglement über die Entschädigung, welches
+vom Kantonsrat zu genehmigen ist.
 5 Die Entschädigung wird bei der Berechnung des mittelfristigen
 Ausgleichs der Rechnung des Kantons nicht berücksichtigt.
 6 Der Regierungsrat weist die Summe aller von der Kantonalbank
@@ -73,6 +72,8 @@ Geschäfte
 § 7. 1 Die Bank tätigt die Geschäfte einer Universalbank.
 2 Sie schliesst keine Eigengeschäfte ab, bei denen unverhältnismässige Risiken eingegangen werden.
 3 Sie betreibt eine Pfandleihkasse.
+4 Sie trägt aktiv dazu bei, die kantonalen Klimaziele zu erreichen,
+insbesondere bei energetischen Gebäudesanierungen.19
 
 Geschäftsbereich
 
@@ -102,24 +103,15 @@ der Geschäftstätigkeit
 § 10.15 Der Bankrat regelt die Einzelheiten der Geschäftstätigkeit
 im Organisationsreglement3.
 
-Vierter Abschnitt: Oberaufsicht
-§ 11.8
-
-Kantonsrat
-
 2
-
-1
-
-Die Bank steht unter der Oberaufsicht des Kantonsrates.
 
 Kantonalbankgesetz
 
 951.1
 
-2
-
-Dem Kantonsrat obliegt:
+Vierter Abschnitt: Oberaufsicht
+§ 11.8 1 Die Bank steht unter der Oberaufsicht des Kantonsrates. Kantonsrat
+2 Dem Kantonsrat obliegt:
 1. die Wahl der Mitglieder des Bankrates und des Bankpräsidiums,
 2.15 die Festsetzung des Rahmens des Dotationskapitals,
 3. die Genehmigung von Richtlinien, welche die Erfüllung des Leistungsauftrags im Einzelnen umschreiben,
@@ -152,9 +144,8 @@ Staatsgarantie,
 6. die Überwachung der Erfüllung des Leistungsauftrags,
 7. die Überwachung der Einhaltung der Entschädigungsregelung für
 die Mitglieder des Bankrats.
-4 Die Kommission verfügt über die Informationsrechte der Aufsichtskommissionen gemäss Kantonsratsgesetz2. Die Bank erteilt der Kommission die Auskünfte und gibt ihr die Unterlagen heraus, die sie zur
-Erfüllung ihrer Aufgaben benötigt.17
-1. 7. 22 - 117
+
+1. 1. 24 - 123
 
 3
 
@@ -162,16 +153,19 @@ Erfüllung ihrer Aufgaben benötigt.17
 
 Kantonalbankgesetz
 
+4 Die Kommission verfügt über die Informationsrechte der Aufsichtskommissionen gemäss Kantonsratsgesetz2. Die Bank erteilt der Kommission die Auskünfte und gibt ihr die Unterlagen heraus, die sie zur
+Erfüllung ihrer Aufgaben benötigt.17
+
 § 13.16
 
 Fünfter Abschnitt: Organisation
 Bankorgane
 
 § 14.8 1 Die Organe der Bank sind:
-a. der Bankrat
-b. das Bankpräsidium
-c. die Generaldirektion
-d. die Revisionsstelle
+der Bankrat
+das Bankpräsidium
+die Generaldirektion
+die Revisionsstelle
 2 Der Kantonsrat erlässt ein Reglement über die Vorbereitung und
 Durchführung der Wahlen für die Mitglieder des Bankrates und des
 Bankpräsidiums.14
@@ -181,6 +175,10 @@ Steuerbeamte und für andere Banken tätige Personen dürfen dem
 Bankrat und dem Bankpräsidium nicht angehören. Vereinbar mit der
 Zugehörigkeit zu einem Bankorgan ist dagegen die Tätigkeit in Finanzinstituten, an denen die Bank beteiligt ist.13
 4 Im Übrigen werden die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte9 sinngemäss angewendet.
+a.
+b.
+c.
+d.
 
 Bankrat
 
@@ -194,7 +192,6 @@ Amtsdauer erfolgt eine Ersatzwahl.
 1. die Oberleitung der Bank, insbesondere die Festlegung von Grundsätzen für die Unternehmenspolitik, des Leitbilds, der Geschäftsstrategie und der Organisation der Bank,
 2. die Oberaufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze und
 Reglemente,
-3. die Wahl der Präsidentin oder des Präsidenten und der Stellvertreterin oder des Stellvertreters, der Sekretärin oder des Sekretärs des Bankrates sowie von zwei Ersatzleuten des Bankpräsidiums,
 
 4
 
@@ -202,9 +199,10 @@ Kantonalbankgesetz
 
 951.1
 
-4.
+3.
 
-die Ernennung und Abberufung der Mitglieder der Generaldirektion und deren Stellvertreterinnen und Stellvertreter, der Leiterinnen und Leiter der Geschäftsstellen im Direktionsrang sowie
+die Wahl der Präsidentin oder des Präsidenten und der Stellvertreterin oder des Stellvertreters, der Sekretärin oder des Sekretärs des Bankrates sowie von zwei Ersatzleuten des Bankpräsidiums,
+4. die Ernennung und Abberufung der Mitglieder der Generaldirektion und deren Stellvertreterinnen und Stellvertreter, der Leiterinnen und Leiter der Geschäftsstellen im Direktionsrang sowie
 der Chefinspektorin oder des Chefinspektors und der Stellvertreterin oder des Stellvertreters der Chefinspektorin oder des Chefinspektors,
 5. das Antragsrecht für die Wahl der Revisionsstelle,
 6. der Erlass des Organisationsreglements,
@@ -227,15 +225,16 @@ Bereich der Oberleitung und der Oberaufsicht überträgt. Die Aufgaben und Befug
 2. ein Entschädigungsausschuss,
 3. ein Risiko-Management-Ausschuss,
 4.14 ein IT-Ausschuss.
-3 Die Mitglieder des Bankpräsidiums dürfen dem Prüfungsausschuss nicht angehören.
 
-1. 7. 22 - 117
+1. 1. 24 - 123
 
 5
 
 951.1
 
 Kantonalbankgesetz
+
+3 Die Mitglieder des Bankpräsidiums dürfen dem Prüfungsausschuss nicht angehören.
 
 Bankpräsidium
 
@@ -274,14 +273,13 @@ Sie berichtet zuhanden des Kantonsrates schriftlich über das Ergebnis
 ihrer Prüfung und empfiehlt Abnahme, mit oder ohne Einschränkung,
 oder Rückweisung der Jahresrechnung. Sie erstattet den Spezialbericht
 im Sinne von § 12 Abs. 3 Ziff. 5 zuhanden der kantonsrätlichen Kommission. Als Prüfgesellschaft im Sinne von Art. 24 Abs. 1 des Bundesgesetzes vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht
-(FINMAG)5 führt sie die gemäss den Finanzmarktgesetzen vorgeschriebenen Prüfungen durch.
-
 6
 
 Kantonalbankgesetz
 
 951.1
 
+(FINMAG)5 führt sie die gemäss den Finanzmarktgesetzen vorgeschriebenen Prüfungen durch.
 § 19.8 1 Die interne Revision wird durch ein von der General- Inspektorat
 direktion unabhängiges, dem Bankrat direkt unterstelltes Inspektorat
 durchgeführt. Das Inspektorat berichtet dem Bankpräsidium und dem
@@ -310,20 +308,23 @@ dem Kanton sowie den Gläubigerinnen und den Gläubigern nachrangiger Verbindlic
 (Art. 752–760 OR4). Ansprüche aus dieser Haftung sind beim Verwaltungsgericht geltend zu machen. Kanton und Bank werden dabei vom
 Kantonsrat vertreten.
 
-Achter Abschnitt: Gewinnverteilung
-§ 26.15 Aus dem Bilanzgewinn oder dafür gebildeten Reserven Bilanzgewinn
-kann dem Kanton für die Bereitstellung des Dotationskapitals eine
-Dividende ausgerichtet werden.
-
-1. 7. 22 - 117
+1. 1. 24 - 123
 
 7
 
 951.1
-Verwendung
-der Dividende
 
 Kantonalbankgesetz
+
+Achter Abschnitt: Gewinnverteilung
+Bilanzgewinn
+
+§ 26.15 Aus dem Bilanzgewinn oder dafür gebildeten Reserven
+kann dem Kanton für die Bereitstellung des Dotationskapitals eine
+Dividende ausgerichtet werden.
+
+Verwendung
+der Dividende
 
 § 26 a.14 Der Kanton verwendet die Dividende zunächst zur Bestreitung der Kapitalkosten für die Refinanzierung des Dotationskapitals. Vom verbleibenden Betrag steht ein Drittel den politischen Gemeinden im Verhältnis zur Einwohnerzahl zu.
 
@@ -385,6 +386,10 @@ seit 1. Januar 2015.
 seit 1. Mai 2020.
 18 Fassung gemäss G vom 15. November 2021 (OS 77, 249; ABl 2020-06-12). In
 Kraft seit 1. Juli 2022.
-1. 7. 22 - 117
+19 Eingefügt durch G vom 27. März 2023 (OS 78, 411; ABl 2022-12-02). In Kraft
+seit 1. Januar 2024.
+20 Fassung gemäss G vom 27. März 2023 (OS 78, 411; ABl 2022-12-02). In Kraft
+seit 1. Januar 2024.
+1. 1. 24 - 123
 
 9
