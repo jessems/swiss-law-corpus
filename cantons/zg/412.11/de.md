@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/2028/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/2554/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Schulgesetz \*
 
 (SchulG)
 
-Vom 27. September 1990 (Stand 1. Januar 2020)
+Vom 27. September 1990 (Stand 1. Januar 2024)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 4 und § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
+gestützt auf § 4 und § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], \*
 
 beschliesst:
 
@@ -309,6 +309,14 @@ beschliesst:
 
 <sup>6</sup> Alle übrigen Datenbekanntgaben benötigen die Zustimmung der Erziehungsberechtigten.
 
+###### § 23b \* Kantonale Leistungstests
+
+<sup>1</sup> Es werden kantonale Leistungstests in der Primarschule und in der Oberstufe durchgeführt.
+
+<sup>2</sup> Die Veröffentlichung der Ergebnisse von kantonalen Leistungstests, welche Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen, Klassen und Schulen ermöglichen, ist untersagt.
+
+<sup>3</sup> Ranglisten gestützt auf die Ergebnisse von kantonalen Leistungstests auf der Ebene Schülerinnen und Schüler, Klasse und Schule sind untersagt.
+
 ###### § 24 Disziplinarmassnahmen
 
 <sup>1</sup> Gegen Schüler, deren Verhalten zu Beanstandungen Anlass gibt, können Disziplinarmassnahmen angeordnet werden.
@@ -437,6 +445,8 @@ zu führen.
 <sup>2</sup> Der Schulpsychologische Dienst trifft, allenfalls unter Beizug weiterer Fachpersonen, die notwendigen Abklärungen. Er bezieht alle Beteiligten, insbesondere den Rektor und die Erziehungsberechtigten, in eine Gesamtbeurteilung mit ein und stellt der Direktion für Bildung und Kultur Antrag für eine Mitfinanzierung.
 
 <sup>3</sup> Der Kanton entscheidet über die Mitfinanzierung der Sonderschulung. \*
+
+<sup>3a</sup> Der Kanton übernimmt die Kosten der logopädischen Therapie für Jugendliche bzw. Erwachsene im Alter von 16 bis 20 Jahren, die bereits logopädische Unterstützung benötigten. \*
 
 <sup>4</sup> Die Wohnsitzgemeinde entscheidet über die Zuweisung eines Kindes in Kenntnis des Antrags des Schulpsychologischen Dienstes und des kantonalen Mitfinanzierungsentscheids. \*
 
@@ -878,7 +888,7 @@ zu führen.
 
 <sup>1</sup> Wenn eine Gemeinde Kinder zur Erfüllung der Schulpflicht einer Privatschule zuweist, gewährt der Kanton der Gemeinde die Normpauschale. \*
 
-<sup>2</sup> Anerkannten Privatschulen, die im Kanton Zug den Unterricht der obligatorischen Schulzeit anbieten, können Beiträge gewährt werden, um die Schulgeldbeiträge der Zuger Schülerinnen und Schüler zu reduzieren. Der Kantonsbeitrag pro Schülerin bzw. Schüler beträgt pro Jahr 1000 Franken auf der Kindergarten- und Primarstufe sowie 2000 Franken auf der Sekundarstufe I. \*
+<sup>2</sup> Anerkannten Privatschulen, die im Kanton Zug den Unterricht der obligatorischen Schulzeit anbieten, können Beiträge gewährt werden, um die Schulgeldbeiträge der Zuger Schülerinnen und Schüler zu reduzieren. Der Kantonsbeitrag pro Schülerin bzw. Schüler entspricht einer halben Normpauschale pro Schulkind. \*
 
 <sup>3</sup> Diese Schulen können die obligatorischen kantonalen Lehrmittel für die Zuger Schüler zu den gleichen Bedingungen beziehen wie die gemeindlichen Schulen. \*
 
@@ -1302,6 +1312,10 @@ GS 23, 693
 | 29.11.2018 | 01.01.2020 | § 66 Abs. 3, p) | aufgehoben | GS 2019/068 |
 | 29.11.2018 | 01.01.2020 | § 75 Abs. 3 | geändert | GS 2019/069 |
 | 29.11.2018 | 01.01.2020 | § 82 Abs. 4 | aufgehoben | GS 2019/068 |
+| 25.01.2024 | 01.01.2024 | Ingress | geändert | GS 2024/025 |
+| 25.01.2024 | 01.01.2024 | § 23b | eingefügt | GS 2024/025 |
+| 25.01.2024 | 01.01.2024 | § 34 Abs. 3a | eingefügt | GS 2024/025 |
+| 25.01.2024 | 01.01.2024 | § 78 Abs. 2 | geändert | GS 2024/025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1310,6 +1324,7 @@ GS 23, 693
 | Erlass | 27.09.1990 | 01.08.1991 | Erstfassung | GS 23, 693 |
 | Erlasstitel | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | Ingress | 02.04.2015 | 01.08.2016 | geändert | GS 2015/065 |
+| Ingress | 25.01.2024 | 01.01.2024 | geändert | GS 2024/025 |
 | § 3 Abs. 3 | 03.05.2007 | 01.08.2007 | eingefügt | GS 29, 255 |
 | § 3 Abs. 3 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 5 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 255 |
@@ -1379,6 +1394,7 @@ GS 23, 693
 | § 21 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 255 |
 | § 22 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 255 |
 | § 23a | 23.05.2013 | 01.08.2013 | eingefügt | GS 2013/046 |
+| § 23b | 25.01.2024 | 01.01.2024 | eingefügt | GS 2024/025 |
 | § 24 Abs. 3 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 255 |
 | § 24 Abs. 3 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 24 Abs. 4 | 03.05.2007 | 01.08.2007 | eingefügt | GS 29, 255 |
@@ -1423,6 +1439,7 @@ GS 23, 693
 | § 33<sup>bis</sup> Abs. 5 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 34 | 06.05.2010 | 17.07.2010 | totalrevidiert | GS 30, 531 |
 | § 34 Abs. 3 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
+| § 34 Abs. 3a | 25.01.2024 | 01.01.2024 | eingefügt | GS 2024/025 |
 | § 34 Abs. 4 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 34<sup>bis</sup> | 06.05.2010 | 17.07.2010 | eingefügt | GS 30, 531 |
 | § 34<sup>bis</sup> Abs. 2 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
@@ -1579,6 +1596,7 @@ GS 23, 693
 | § 78 Abs. 2 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 370 |
 | § 78 Abs. 2 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 78 Abs. 2 | 31.08.2017 | 01.01.2018 | geändert | GS 2017/054 |
+| § 78 Abs. 2 | 25.01.2024 | 01.01.2024 | geändert | GS 2024/025 |
 | § 78 Abs. 3 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 370 |
 | § 79 Abs. 2 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 255 |
 | § 79 Abs. 2 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
