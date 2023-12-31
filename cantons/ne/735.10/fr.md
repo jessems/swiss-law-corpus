@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.10"
 title: "Loi sur les routes et voies publiques"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188092/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/250200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10082"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les routes et voies publiques (LRVP)
 
 État au
-1er janvier 2020
+1er janvier 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les routes nationales (LRN), du 8 mars 19601) ;
@@ -47,8 +47,8 @@ communales, ainsi qu'aux routes privées qui servent à un usage commun.
 2
 
 Il y a usage commun quand chacun peut, dans les limites des lois et
-règlements, utiliser les voies de communication conformément à leur
-destination et dans le respect des droits d’autrui.
+règlements, utiliser les voies de communication conformément à leur destination
+et dans le respect des droits d’autrui.
 3
 
 Elle ne s'applique pas :
@@ -63,8 +63,7 @@ directives
 Art. 3 Pour autant que cela soit économiquement et environnementalement
 supportable ou techniquement réalisable, les routes et voies publiques sont
 planifiées, construites, aménagées, restaurées, entretenues, exploitées,
-utilisées et déconstruites conformément aux règles de l'art et à l'état de la
-technique, afin d'assurer la sécurité des usagers et des riverains de la route.
+
 FO 2020 No 6
 1) RS 725.11
 2) RS 741.01
@@ -75,10 +74,12 @@ FO 2020 No 6
 1
 
 735.10
+utilisées et déconstruites conformément aux règles de l'art et à l'état de la
+technique, afin d'assurer la sécurité des usagers et des riverains de la route.
 Les projets liés à la construction, à l'aménagement, à l’entretien
 constructif et à l'entretien courant des routes cantonales, n'émargeant pas au
-budget de fonctionnement de l'État, sont déclarés d'utilité publique par décret
-du Grand Conseil.
+budget de fonctionnement de l'État, sont déclarés d'utilité publique par décret du
+Grand Conseil.
 
 Déclaration d'utilité Art. 4
 publique
@@ -103,9 +104,8 @@ Art. 5
 
 La présente loi vise à :
 
-a) maintenir et à développer les réseaux routiers de manière à accueillir tous
-les types de mobilités, en limitant l’impact sur l’environnement et le
-paysage ;
+a) maintenir et à développer les réseaux routiers de manière à accueillir tous les
+types de mobilités, en limitant l’impact sur l’environnement et le paysage ;
 b) concentrer le trafic routier motorisé sur les routes collectrices, afin de libérer
 les zones résidentielles des nuisances qu’il génère ;
 c) répondre aux besoins et à la sécurité des usagers et des riverains de la
@@ -124,8 +124,8 @@ Ces objectifs sont harmonisés entre eux et réalisés de façon économiquement
 et environnementalement supportable.
 4
 
-Les atteintes nuisibles ou incommodantes liées à la mobilité sont réduites
-dans la mesure où cela est réalisable sur les plans technique et financier, en
+Les atteintes nuisibles ou incommodantes liées à la mobilité sont réduites dans
+la mesure où cela est réalisable sur les plans technique et financier, en
 application du droit fédéral.
 Définitions
 
@@ -134,9 +134,9 @@ a) aménagement routier : ensemble des infrastructures et équipements
 destinés aux usagers et riverains de la route ;
 b) chaussée : partie de la route qui sert à la circulation des véhicules, au sens
 de la législation sur la circulation routière ;
-c) entretien : ensemble des mesures destinées à assurer le bon
-fonctionnement des routes publiques et leur exploitation, visant à les tenir
-en bon état et à les conserver ;
+c) entretien : ensemble des mesures destinées à assurer le bon fonctionnement
+des routes publiques et leur exploitation, visant à les tenir en bon état et à les
+conserver ;
 – entretien courant : ensemble des mesures visant à garantir la viabilité et
 la sécurité du réseau routier et de ses parties intégrantes (ouvrages et
 couches de roulement inclus) ;
@@ -158,18 +158,18 @@ sur l'aménagement du territoire ;
 g) plan du réseau routier : document sur lequel figure l'ensemble des routes du
 réseau routier cantonal. Il mentionne la numérotation des différents axes
 selon leur classification ;
-h) plans et listes d'emprises : documents indiquant, sur une situation
-cadastrale, les surfaces approximatives nécessaires à acquérir pour les
-besoins de réalisation d'un projet routier. Ces plans sont accompagnés
-d'une liste citant nominativement les propriétaires concernés, les numéros
-d'articles cadastraux et les surfaces d'emprises définitives et provisoires ;
-i) plan routier : ensemble des pièces qui constituent un dossier définissant
-une géométrie routière en situation (plan de situation, cadastre souterrain),
-en altimétrie (profil en long) et transversalement (profils en travers). Des
-profils types définissent les éléments constitutifs de la route (coffre de
-chaussée, couches d'enrobés bitumineux, dévers transversaux). Un plan
-d'évacuation des eaux de chaussées et un plan de signalisation routière
-complètent les pièces du dossier ;
+h) plans et listes d'emprises : documents indiquant, sur une situation cadastrale,
+les surfaces approximatives nécessaires à acquérir pour les besoins de
+réalisation d'un projet routier. Ces plans sont accompagnés d'une liste citant
+nominativement les propriétaires concernés, les numéros d'articles
+cadastraux et les surfaces d'emprises définitives et provisoires ;
+i) plan routier : ensemble des pièces qui constituent un dossier définissant une
+géométrie routière en situation (plan de situation, cadastre souterrain), en
+altimétrie (profil en long) et transversalement (profils en travers). Des profils
+types définissent les éléments constitutifs de la route (coffre de chaussée,
+couches d'enrobés bitumineux, dévers transversaux). Un plan d'évacuation
+des eaux de chaussées et un plan de signalisation routière complètent les
+pièces du dossier ;
 j) réclames routières : toutes les formes de publicité et autres annonces faites
 par l’écriture, l’image, la lumière, le son ou autre, qui sont situées dans le
 champ de perception des conducteurs, au sens de la législation sur la
@@ -179,8 +179,8 @@ déplacement des usagers par la route ;
 l) route : voie de communication utilisée par des véhicules automobiles, des
 véhicules sans moteur et/ou des piétons ;
 m) signalisation : ensemble des signaux fixes et variables, installations de
-signalisation lumineuse, marques, barrages, dispositifs de balisage et
-autres installations, destinés à gérer ou diriger le trafic ;
+signalisation lumineuse, marques, barrages, dispositifs de balisage et autres
+installations, destinés à gérer ou diriger le trafic ;
 n) trottoir : aire de circulation destinée principalement aux piétons, présentant
 une différence de niveau par rapport à la chaussée ;
 o) voie : subdivision de la chaussée, délimitée en général par un marquage,
@@ -247,8 +247,8 @@ Statut et renvoi
 
 Art. 12 Les réseaux, aménagements et mesures de mobilité douce font partie
 intégrante des voies publiques. Toutefois, leur planification, leur réalisation, la
-signalisation, le balisage et l’entretien, ainsi que leur financement, sont régis
-par des lois cantonales spécifiques.
+signalisation, le balisage et l’entretien, ainsi que leur financement, sont régis par
+des lois cantonales spécifiques.
 
 Coordination
 
@@ -272,8 +272,8 @@ b) les routes privées affectées à l'usage commun, avec l'accord de leur
 propriétaire.
 2
 
-Les routes publiques sont classées selon leur destination et leur importance
-en routes nationales, routes cantonales et routes communales.
+Les routes publiques sont classées selon leur destination et leur importance en
+routes nationales, routes cantonales et routes communales.
 Parties intégrantes Art. 15
 
 Font partie intégrante des routes publiques toutes les constructions,
@@ -298,13 +298,13 @@ a) les routes principales suisses, désignées par la Confédération ;
 b) les routes cantonales.
 2
 
-En principe, chaque localité est desservie par une route cantonale, selon le
-plan du réseau routier cantonal.
+En principe, chaque localité est desservie par une route cantonale, selon le plan
+du réseau routier cantonal.
 Routes
 communales
 
-Art. 18 Les routes communales sont destinées au trafic local
-intercommunal et répondent aux besoins d'urbanisation des communes.
+Art. 18 Les routes communales sont destinées au trafic local et intercommunal
+et répondent aux besoins d'urbanisation des communes.
 
 Routes
 d'approvisionnement
@@ -313,9 +313,6 @@ Art. 19 1Le réseau des routes d’approvisionnement désigne les tronçons de
 routes publiques que les propriétaires doivent entretenir de manière à garantir
 une charge utile et un gabarit d’espace libre déterminés, en vue de
 l'acheminement des biens et services d'importance vitale pour la population.
-
-et
-
 Le Conseil d'État fixe, dans le règlement d’exécution de la présente loi, les
 types de routes d’approvisionnement, en fonction des gabarits ou charges
 admissibles. Il adopte par voie d’arrêté la carte du réseau des routes
@@ -354,8 +351,8 @@ prépondérant.
 
 5
 
-Tout accès ou desserte locale sis sur fonds privé sans maître est placé sous
-la responsabilité de la commune concernée.
+Tout accès ou desserte locale sis sur fonds privé sans maître est placé sous la
+responsabilité de la commune concernée.
 Changement de
 propriété
 
@@ -392,9 +389,9 @@ d'expropriation, conformément à la législation en la matière.
 Remaniement
 parcellaire
 
-Art. 24 Le département ou le conseil communal peut introduire une
-procédure en remaniement parcellaire pour l’acquisition des terrains
-nécessaires à la construction, à l'extension ou à la transformation d'une route.
+Art. 24 Le département ou le conseil communal peut introduire une procédure
+en remaniement parcellaire pour l’acquisition des terrains nécessaires à la
+construction, à l'extension ou à la transformation d'une route.
 
 Participation aux
 coûts
@@ -410,9 +407,9 @@ Envoi en
 possession
 anticipé
 
-Art. 26 Si des travaux de construction d’une route cantonale doivent
-s'effectuer avant la fin de la procédure de remaniement, le département peut
-requérir l'envoi en possession anticipé.
+Art. 26 Si des travaux de construction d’une route cantonale doivent s'effectuer
+avant la fin de la procédure de remaniement, le département peut requérir l'envoi
+en possession anticipé.
 
 Acquisition à titre
 prévisionnel
@@ -441,11 +438,11 @@ Les communes assument les coûts liés à :
 
 a) la planification, la construction, l'entretien et l’aménagement des routes
 communales ;
-b) la construction et l’entretien des aménagements de sécurité et de
-modération de trafic de sa compétence, sur routes cantonales et
-communales ;
+b) la construction et l’entretien des aménagements de sécurité et de modération
+de trafic de sa compétence, sur routes cantonales et communales ;
 c) la construction et l'entretien des trottoirs, des arrêts de bus et de leurs
 équipements (quai, abris, etc.) sur l’ensemble de leur territoire.
+
 6
 
 735.10
@@ -456,8 +453,8 @@ ce qui concerne la participation des propriétaires aux frais d'équipement des
 communes.
 4
 
-Les dispositions relatives au financement de la signalisation restent
-réservées.
+Les dispositions relatives au financement de la signalisation restent réservées.
+
 Ressources
 
 Art. 29 1Le financement des routes cantonales est assuré par les budgets
@@ -470,10 +467,10 @@ c) des crédits d’engagement octroyés par l’autorité compétente.
 2
 
 Le Fonds pour les routes principales suisses (le Fonds) est un financement
-spécial au sens de l'article 48 de la loi sur les finances de l'État et des
-communes (LFinEC), du 24 juin 20146) alimenté par les recettes visées à
-l'article 29, alinéa 1, lettre a ci-dessus et destiné à couvrir tout ou partie des
-dépenses cantonales :
+spécial au sens de l'article 48 de la loi sur les finances de l'État et des communes
+(LFinEC), du 24 juin 20146) alimenté par les recettes visées à l'article 29,
+alinéa 1, lettre a ci-dessus et destiné à couvrir tout ou partie des dépenses
+cantonales :
 a) de fonctionnement relatives à l'entretien des routes principales suisses au
 sens de l'article 17, alinéa 1, lettre a ;
 b) d’investissement relatives aux projets planifiés sur lesdites routes
@@ -488,14 +485,13 @@ Participation aux
 charges des
 communes
 
-Art. 30 1Un pourcentage de la taxe des véhicules automobiles, des
+Art. 307) 1Un pourcentage de la taxe des véhicules automobiles, des
 remorques et des bateaux est attribué aux communes, conformément à la
 législation qui régit cette taxe. Le montant versé est affecté aux routes.
 2
 
 La part de la taxe versée annuellement à chaque commune est calculée en
-fonction des valeurs pondérées de l’altitude et de la longueur de ses routes
-communales :
+fonction de la valeur pondérée de la longueur de ses routes communales :
 a) revêtues, ouvertes à la circulation en et hors localité, ainsi que ;
 b) des pistes cyclables utilitaires revêtues figurant dans le plan directeur de la
 mobilité cyclable.
@@ -511,9 +507,12 @@ Objectifs
 Art. 31 1La planification des routes publiques a pour but de répondre aux
 besoins de la population et de l'économie, en matière de voies de
 communication, tous modes de déplacement confondus.
+
 6)
+7)
 
 RSN 601
+Teneur selon L du 31 octobre 2023 (FO 2024 N° 50) avec effet rétroactif au 1 er janvier 2024
 
 7
 
@@ -527,8 +526,8 @@ par le plan directeur cantonal et répond aux normes environnementales.
 Le canton et les communes coordonnent leur planification de manière
 cohérente avec le système global de mobilité figurant dans le plan directeur
 cantonal et celui des cantons limitrophes et de la France voisine.
-Le Conseil d’État est compétent pour définir le réseau des routes cantonales
-et établir le plan routier correspondant.
+Le Conseil d’État est compétent pour définir le réseau des routes cantonales et
+établir le plan routier correspondant.
 4
 
 Compétences
@@ -565,8 +564,8 @@ Art. 35 1Les communes peuvent établir un plan des routes publiques
 communales et des routes privées à usage commun.
 2
 
-Les communes donnent aux routes un nom de rue et numérotent les
-immeubles qui les bordent.
+Les communes donnent aux routes un nom de rue et numérotent les immeubles
+qui les bordent.
 Plans de charge
 du trafic - cantonal
 et communal
@@ -590,8 +589,8 @@ Générateur de
 trafic
 
 Art. 38 1Le propriétaire d’une route touchée par un plan d’affectation ou un
-projet, générateurs de trafic, peut requérir une enquête de trafic, une
-campagne de comptage ou une étude de circulation.
+projet, générateurs de trafic, peut requérir une enquête de trafic, une campagne
+de comptage ou une étude de circulation.
 2
 
 Le générateur de trafic :
@@ -612,19 +611,19 @@ CHAPITRE 7
 Construction, entretien constructif et aménagement des routes
 Généralités
 
-Art. 40 1La construction et l'aménagement des routes publiques répondent
-aux normes techniques et environnementales, de manière économiquement
+Art. 40 1La construction et l'aménagement des routes publiques répondent aux
+normes techniques et environnementales, de manière économiquement
 supportable.
 2
 
 Les routes publiques sont construites et aménagées conformément aux
-législations fédérale et cantonale et dans le respect des planifications
-cantonale et communale.
+législations fédérale et cantonale et dans le respect des planifications cantonale
+et communale.
 3
 
-Les projets de construction et de réaménagement des routes publiques
-peuvent être soumis à une étude d'impact sur l'environnement, en application
-du droit fédéral.
+Les projets de construction et de réaménagement des routes publiques peuvent
+être soumis à une étude d'impact sur l'environnement, en application du droit
+fédéral.
 Compétences
 
 Art. 41
@@ -642,8 +641,8 @@ cantonales en et hors localité, conformément à leurs besoins, sous réserve d
 l’approbation du service.
 3
 
-Les projets communaux, le long et aux abords des routes cantonales en et
-hors localité, sont coordonnés avec le canton.
+Les projets communaux, le long et aux abords des routes cantonales en et hors
+localité, sont coordonnés avec le canton.
 4
 
 Les mesures infrastructurelles liées aux besoins des transports publics sur les
@@ -651,20 +650,19 @@ réseaux cantonaux et communaux sont coordonnées entre les autorités
 compétentes.
 Standards
 
-Art. 42 1Les standards à respecter dans le cadre de la construction des
-routes publiques sont définis dans le règlement d’exécution de la présente loi.
+Art. 42 1Les standards à respecter dans le cadre de la construction des routes
+publiques sont définis dans le règlement d’exécution de la présente loi.
 Le réseau des routes cantonales n’est, par principe, pas éclairé, excepté dans
 les tunnels qui le nécessitent.
 2
 
 3
 
-Les carrefours et les giratoires du réseau routier cantonal, hors localité,
-peuvent être éclairés.
+Les carrefours et les giratoires du réseau routier cantonal, hors localité, peuvent
+être éclairés.
 Au moment de l'élaboration d’un projet cantonal, les communes peuvent
-requérir d'autres aménagements, supplémentaires ou plus onéreux,
-moyennant la prise en charge des surcoûts et sous réserve de l'approbation du
-service.
+requérir d'autres aménagements, supplémentaires ou plus onéreux, moyennant
+la prise en charge des surcoûts et sous réserve de l'approbation du service.
 4
 
 Croisements
@@ -685,10 +683,10 @@ découlent, sont fixées par convention.
 735.10
 Places d’arrêt pour Art. 44 1Les places d’arrêt sur chaussée ou en encoche, ainsi que les quais
 les transports
-sont réalisés conformément au droit fédéral et aux normes de construction en
+sont réalisés conformément au droit fédéral et aux normes de construction en la
 publics
 
-la matière, pour autant que les conditions locales le permettent.
+matière, pour autant que les conditions locales le permettent.
 2
 
 Les services compétents et les entreprises de transport concessionnaires se
@@ -704,13 +702,13 @@ déplacement d'une route existante au-delà des alignements existants.
 2
 
 Si les travaux de construction ou de correction d'une route cantonale
-s'exécutent à l'intérieur d'alignements existants, la procédure applicable est
-celle de l'adoption des plans routiers.
+s'exécutent à l'intérieur d'alignements existants, la procédure applicable est celle
+de l'adoption des plans routiers.
 3
 
 Si les travaux de construction ou de correction d'une route communale
-s'exécutent à l'intérieur d'alignements existants, la procédure applicable est
-celle du permis de construire.
+s'exécutent à l'intérieur d'alignements existants, la procédure applicable est celle
+du permis de construire.
 Plans routiers
 cantonaux :
 a) mise à
@@ -718,16 +716,16 @@ l'enquête
 publique
 
 Art. 46 1La procédure d’adoption des plans routiers cantonaux consiste à
-mettre à l’enquête les plans de construction des routes publiques, pendant
-trente jours, dans les communes intéressées.
+mettre à l’enquête les plans de construction des routes publiques, pendant trente
+jours, dans les communes intéressées.
 2
 
 L'avis de mise à l'enquête est publié deux fois dans la Feuille officielle et dans
 les journaux locaux.
 3
 
-Les intéressés et les communes concernées peuvent faire une opposition
-écrite et motivée au département pendant le délai de mise à l'enquête.
+Les intéressés et les communes concernées peuvent faire une opposition écrite
+et motivée au département pendant le délai de mise à l'enquête.
 4
 
 Le chef du département sanctionne les plans routiers cantonaux.
@@ -750,8 +748,8 @@ c) si le plan d'alignement cantonal incorpore au minimum le tracé, la largeur e
 le niveau des chaussées ainsi que les trottoirs ;
 d) si des modifications de plans de moindre importance ont été apportées au
 projet suite à sa mise à l'enquête publique ;
-e) pour l'entretien courant et l’entretien constructif d'une route, ainsi que pour
-la mise en place d'éléments amovibles dans le cadre d'essais de gestion du
+e) pour l'entretien courant et l’entretien constructif d'une route, ainsi que pour la
+mise en place d'éléments amovibles dans le cadre d'essais de gestion du
 trafic à durée limitée.
 Accès aux routes
 publiques :
@@ -766,8 +764,8 @@ Le service est compétent pour :
 10
 
 735.10
-a) préaviser la création, la modification ou la suppression des accès aux
-routes publiques ;
+a) préaviser la création, la modification ou la suppression des accès aux routes
+publiques ;
 b) étendre ou restreindre l'usage d'un accès.
 3
 
@@ -780,9 +778,9 @@ règlement d’exécution de la présente loi.
 b) exception
 
 Art. 49 1Les communes disposant des connaissances techniques spécifiques
-en matière de circulation routière peuvent être dispensées du préavis du
-service cantonal désigné. Dans ce cas, l'autorisation d'accès est accordée par
-le conseil communal.
+en matière de circulation routière peuvent être dispensées du préavis du service
+cantonal désigné. Dans ce cas, l'autorisation d'accès est accordée par le conseil
+communal.
 2Les
 
 communes dispensées du préavis du service sont néanmoins tenues
@@ -794,8 +792,8 @@ Ouverture d'une
 route à la
 circulation
 
-Art. 50 Une route publique n'est ouverte à la circulation qu'au moment où
-l'état des travaux et les mesures de sécurité prises le permettent.
+Art. 50 Une route publique n'est ouverte à la circulation qu'au moment où l'état
+des travaux et les mesures de sécurité prises le permettent.
 
 CHAPITRE 8
 Entretien courant des routes
@@ -827,8 +825,8 @@ défaillant.
 
 L'entretien se fait de manière économiquement supportable et dans le respect
 des normes environnementales. Les produits phytosanitaires de synthèse sont
-interdits pour l’entretien des routes cantonales et communales, sous réserve
-de droit fédéral.
+interdits pour l’entretien des routes cantonales et communales, sous réserve de
+droit fédéral.
 6
 
 Le fauchage est pratiqué de manière raisonnée.
@@ -856,8 +854,8 @@ l’accomplissement de certaines tâches d'entretien.
 Service hivernal
 
 Art. 55 1Pendant la période hivernale, le propriétaire d'une route peut décider
-de ne pas ouvrir à la circulation, momentanément ou durablement, des
-tronçons de routes publiques déterminés lui appartenant.
+de ne pas ouvrir à la circulation, momentanément ou durablement, des tronçons
+de routes publiques déterminés lui appartenant.
 
 confier
 
@@ -869,8 +867,8 @@ tiers
 
 2
 
-Le service hivernal cantonal ne comprend pas le maintien des accès latéraux
-à la route cantonale.
+Le service hivernal cantonal ne comprend pas le maintien des accès latéraux à
+la route cantonale.
 3
 
 Il ne prévoit pas l'évacuation de la neige.
@@ -922,9 +920,9 @@ Pour les routes d'approvisionnement, le canton peut prescrire une hauteur
 allant jusqu'à 5,50 mètres.
 3
 
-L'espace surplombant les trottoirs, chemins pour piétons et pistes cyclables
-doit être maintenu libre sur une hauteur de 2,50 mètres au moins, sauf
-exceptions fixées dans le règlement d’exécution de la présente loi.
+L'espace surplombant les trottoirs, chemins pour piétons et pistes cyclables doit
+être maintenu libre sur une hauteur de 2,50 mètres au moins, sauf exceptions
+fixées dans le règlement d’exécution de la présente loi.
 4
 
 La largeur libre doit être au moins de 0,50 mètre hors localité et de 0,30 mètre
@@ -957,8 +955,8 @@ b) routes communales :
 
 7,50 mètres
 
-La distance minimale à la route est calculée par rapport à l’axe de la
-chaussée.
+La distance minimale à la route est calculée par rapport à l’axe de la chaussée.
+
 2
 
 Dérogations
@@ -973,31 +971,27 @@ L'autorité compétente peut accorder une dérogation aux distances
 a) les constructions nouvelles de peu d'importance telles que les places de
 stationnement, les annexes et les garages ;
 b) les transformations et les agrandissements de constructions existantes qui
-n’entravent pas la circulation routière, ne portent pas atteinte à la sécurité
-des usagers de la route, ni ne rendent plus difficile l’extension de la route.
+n’entravent pas la circulation routière, ne portent pas atteinte à la sécurité des
+usagers de la route, ni ne rendent plus difficile l’extension de la route.
 2La dérogation peut être accordée uniquement à la condition que l’ouvrage soit
 
-autorisé à titre précaire et que la précarité fasse l'objet d'une mention au
-registre foncier.
+autorisé à titre précaire et que la précarité fasse l'objet d'une mention au registre
+foncier.
 3
 
 Le Conseil d'État arrête la procédure de dérogation et peut prévoir que, pour
 les routes communales, les communes disposant des moyens de contrôle
 suffisants accorde les dérogations aux distances minimales fixées ci-dessus.
-Garantie des droits Art. 62
+Garantie des droits Art. 62 1Les constructions, installations, plantes ou arbres, autorisés avant
 acquis
-
-1
-
-Les constructions, installations, plantes ou arbres, autorisés avant
 l'entrée en vigueur de la présente loi, sont tolérés en l’état.
 2
 
 Si la sécurité du trafic le requiert, les constructions, installations, plantes ou
 arbres ainsi que d’autres dispositifs contrevenant au gabarit d’espace libre, aux
-distances de visibilité selon les normes techniques en vigueur, ou à
-l’interdiction d’entraver, doivent être éliminés ou adaptés dans un délai
-raisonnable, fixé par le propriétaire de la route concernée.
+distances de visibilité selon les normes techniques en vigueur, ou à l’interdiction
+d’entraver, doivent être éliminés ou adaptés dans un délai raisonnable, fixé par
+le propriétaire de la route concernée.
 Obligation de
 tolérer
 
@@ -1007,9 +1001,9 @@ notamment la pose d'installations diverses telles que canalisations, signaux
 routiers, dispositifs de sécurité, pare-neige.
 2
 
-Les propriétaires riverains sont tenus de tolérer temporairement, sur leur
-fonds les passages, dépôts et travaux nécessaires à l’entretien et à la
-surveillance des routes.
+Les propriétaires riverains sont tenus de tolérer temporairement, sur leur fonds
+les passages, dépôts et travaux nécessaires à l’entretien et à la surveillance des
+routes.
 Le maître d’ouvrage assure la remise en état à la fin des travaux.
 
 3
@@ -1026,13 +1020,13 @@ service ou la commune a le droit d’exécuter, sur un fonds voisin, les travaux
 urgents nécessaires en vue de sa préservation.
 2
 
-Lorsque l'intégrité de la route ou de ses abords est menacée par un danger
-de glissement, d’érosion de terrain, de chute de pierres ou de glace, le service
+Lorsque l'intégrité de la route ou de ses abords est menacée par un danger de
+glissement, d’érosion de terrain, de chute de pierres ou de glace, le service ou
+la commune somme le propriétaire du fonds avoisinant ou le tiers concerné, de
+procéder aux travaux nécessaires.
 13
 
 735.10
-ou la commune somme le propriétaire du fonds avoisinant ou le tiers concerné,
-de procéder aux travaux nécessaires.
 Cette règle est applicable par analogie lorsqu’une construction ou un ouvrage
 défectueux crée un danger pour la route, ses usagers ou les riverains.
 3
@@ -1072,14 +1066,14 @@ Toute autre décision ou convention demeure réservée et fait l'objet d'une
 inscription au registre foncier, sauf dispositions légales contraires.
 3
 
-Si la sécurité routière, l'intégrité de la route ou ses abords sont menacés et
-que le propriétaire n'intervient pas, l'autorité compétente a le droit d’exécuter,
-par substitution et à l'entière charge du propriétaire, les travaux nécessaires au
+Si la sécurité routière, l'intégrité de la route ou ses abords sont menacés et que
+le propriétaire n'intervient pas, l'autorité compétente a le droit d’exécuter, par
+substitution et à l'entière charge du propriétaire, les travaux nécessaires au
 maintien de l'usage de la route.
 4
 
-Cas échéant, l'autorité peut remplacer l'ouvrage existant ou ce qu'il en reste
-par un talus, ceci sans dédommagement.
+Cas échéant, l'autorité peut remplacer l'ouvrage existant ou ce qu'il en reste par
+un talus, ceci sans dédommagement.
 Le règlement d’exécution de la présente loi fixe les distances et hauteurs à
 observer.
 5
@@ -1099,22 +1093,22 @@ observer.
 Plantations en
 bordure de route
 
-Art. 68 1Le propriétaire de la route est compétent en matière de plantations
-au bord de ses routes.
+Art. 68 1Le propriétaire de la route est compétent en matière de plantations au
+bord de ses routes.
 2
 
 Les propriétaires riverains peuvent procéder à des plantations en bordure de
 route, en respectant les hauteurs prescrites, le gabarit d'espace libre et la
 distance à la limite de propriété, définis dans le règlement d’exécution de la
 présente loi, ainsi que les distances de visibilité.
+3
+
+Ils sont tenus de les tailler tous les ans du côté de la route de manière à ne pas
+nuire à la sécurité du trafic, notamment par une diminution de la visibilité.
 
 14
 
 735.10
-3
-
-Ils sont tenus de les tailler tous les ans du côté de la route de manière à ne
-pas nuire à la sécurité du trafic, notamment par une diminution de la visibilité.
 Réclames
 
 Art. 69 1Les réclames aux abords ou sur les routes ouvertes à la circulation
@@ -1144,8 +1138,8 @@ l'autorisation accordée doivent être supprimées par et aux frais du bénéfic
 eaux
 a) principe
 
-Art. 70 1La construction et l'aménagement des routes publiques répondent
-aux normes techniques en matière d'évacuation des eaux.
+Art. 70 1La construction et l'aménagement des routes publiques répondent aux
+normes techniques en matière d'évacuation des eaux.
 2
 
 Les eaux en provenance des routes sont évacuées conformément au droit
@@ -1154,10 +1148,13 @@ Il est interdit d’obstruer les fossés, les caniveaux et ouvrages destinés à
 l’écoulement des eaux des routes.
 3
 
-b) écoulement des Art. 71 1Les propriétaires des fonds contigus à la route sont tenus de recevoir
+b) écoulement des Art. 71
 eaux
-les eaux de pluie, de fonte de neige ou de sources, du fait de la création et du
 
+1
+
+Les propriétaires des fonds contigus à la route sont tenus de recevoir
+les eaux de pluie, de fonte de neige ou de sources, du fait de la création et du
 maintien de la route.
 Les propriétaires des fonds contigus pourvoient à l’écoulement ou à
 l’évacuation des eaux reçues, le cas échéant par des installations appropriées,
@@ -1167,8 +1164,8 @@ dont ils assurent l’entretien.
 3
 
 Les propriétaires des routes, chemins, issues, places ou autres dégagements
-riverains, jouxtant ou aboutissant à une route, sont tenus, à leur intersection,
-de recueillir leurs eaux, à leurs frais.
+riverains, jouxtant ou aboutissant à une route, sont tenus, à leur intersection, de
+recueillir leurs eaux, à leurs frais.
 c) écoulement
 canalisé
 
@@ -1218,17 +1215,17 @@ Art. 74 1Toute utilisation d’une route publique au-delà de l’usage commun e
 soumise à autorisation.
 L’autorité compétente octroie une autorisation d’usage accru si aucun intérêt
 prépondérant, public ou privé, ne s’y oppose. Cette autorisation est de durée
-limitée, fixe le prix de la mise à disposition et peut être assortie de charges et
-de conditions. Entre collectivités publiques, la mise à disposition est gratuite.
+limitée, fixe le prix de la mise à disposition et peut être assortie de charges et de
+conditions. Entre collectivités publiques, la mise à disposition est gratuite.
 2
 
-L’autorisation d’usage accru peut être modifiée ou retirée sans indemnité si
-les circonstances ont changé ou si les prescriptions, conditions ou charges
-n’ont pas été observées.
+L’autorisation d’usage accru peut être modifiée ou retirée sans indemnité si les
+circonstances ont changé ou si les prescriptions, conditions ou charges n’ont
+pas été observées.
 3
 
-Les dispositions relatives à l’utilisation du domaine public demeurent
-réservées.
+Les dispositions relatives à l’utilisation du domaine public demeurent réservées.
+
 4
 
 Usage privatif
@@ -1238,15 +1235,14 @@ notamment pour des installations situées dans, en-dessus ou en-dessous de la
 route.
 L’usage privatif est soumis à concession délivrée par l’autorité compétente. La
 concession fixe le prix de la mise à disposition et peut être assortie de charges
-ou de conditions. Entre collectivités publiques, la mise à disposition est
-gratuite.
+ou de conditions. Entre collectivités publiques, la mise à disposition est gratuite.
 2
 
+La concession est de durée limitée et peut être accordée, pour autant qu’aucun
+intérêt prépondérant, public ou privé, ne s’y oppose. Dans ce cas, elle peut être
+révoquée en tout temps moyennant indemnité.
 3
 
-La concession est de durée limitée et peut être accordée, pour autant
-qu’aucun intérêt prépondérant, public ou privé, ne s’y oppose. Dans ce cas,
-elle peut être révoquée en tout temps moyennant indemnité.
 La concession accordée sur une route privée affectée à l’usage commun
 nécessite l’accord du propriétaire.
 4
@@ -1269,15 +1265,14 @@ de régulation de la circulation sont régies par le droit fédéral.
 
 Elles ne donnent droit à aucune indemnité, ni pour les riverains ni pour les
 usagers de la route.
-
-16
-
-735.10
 Le responsable d’une déviation routière lors de mesures temporaires ou
 urgentes de circulation supporte le dommage éventuel consécutif, causé à la
 route mise à contribution.
 3
 
+16
+
+735.10
 Cas particuliers :
 1. conduites
 industrielles
@@ -1295,28 +1290,28 @@ La mise en place de conduites industrielles dans les routes publiques est
 soumise à autorisation du propriétaire de la route. L’autorisation fixe le coût de
 la mise à disposition. Entre collectivités publiques, la mise à disposition est
 gratuite.
-Si l’installation ou le renouvellement de conduites industrielles génère des
-coûts supplémentaires lors de la construction ou de l’entretien des routes, le
+Si l’installation ou le renouvellement de conduites industrielles génère des coûts
+supplémentaires lors de la construction ou de l’entretien des routes, le
 propriétaire desdites conduites les assume.
 3
 
 4
 
-Si des travaux entrepris sur la route exigent une adaptation ou un
-déplacement des conduites industrielles, le propriétaire de ces dernières est
-tenu de les adapter ou de les déplacer à ses frais.
+Si des travaux entrepris sur la route exigent une adaptation ou un déplacement
+des conduites industrielles, le propriétaire de ces dernières est tenu de les
+adapter ou de les déplacer à ses frais.
 En dérogation aux alinéas 3 et 4 ci-avant, l’adaptation ou le déplacement de
-lignes aériennes utiles aux transports publics, ainsi que les mesures de
-sécurité et de protection nécessaires, doivent être inclus dans le coût des
-travaux routiers.
+lignes aériennes utiles aux transports publics, ainsi que les mesures de sécurité
+et de protection nécessaires, doivent être inclus dans le coût des travaux
+routiers.
 5
 
 2. souillures,
 déversements,
 endommagements
 
-Art. 78 1Toute souillure d'une route publique est nettoyée sans délai, à
-charge de son auteur.
+Art. 78 1Toute souillure d'une route publique est nettoyée sans délai, à charge
+de son auteur.
 Il est interdit de répandre de l’eau ou tout autre liquide sur les routes.
 
 2
@@ -1345,21 +1340,22 @@ disposition par le service pour approuver un itinéraire et délivrer une
 autorisation.
 3
 
-Les données routières à prendre en considération pour délivrer une
-autorisation sont fixées dans le règlement d'exécution de la présente loi.
+Les données routières à prendre en considération pour délivrer une autorisation
+sont fixées dans le règlement d'exécution de la présente loi.
 5. travaux
 
 Art. 81 1Les travaux sur et aux abords des routes publiques sont soumis à
 autorisation des propriétaires de ces routes.
-17
-
-735.10
 2
 
 Les demandes de travaux doivent être adressées suffisamment tôt pour
 permettre de garantir la sécurité de la circulation, des usagers et des riverains.
-Sont réservés les cas d’interventions urgentes, pour lesquels le propriétaire
-de la route est informé dans les plus brefs délais.
+
+17
+
+735.10
+Sont réservés les cas d’interventions urgentes, pour lesquels le propriétaire de
+la route est informé dans les plus brefs délais.
 3
 
 Lorsqu’une route doit être utilisée en tant qu’itinéraire de déviation de la
@@ -1412,31 +1408,31 @@ Toute convention contraire liée au périmètre des routes nationales reste
 réservée.
 3
 
-Les frais de mise en place et d'entretien de la signalisation temporaire sont à
-la charge du maître de l'ouvrage.
+Les frais de mise en place et d'entretien de la signalisation temporaire sont à la
+charge du maître de l'ouvrage.
 Signalisations
 particulières
 
 Art. 84 1La signalisation touristique et les indicateurs de direction pour
 entreprises et hôtels sont soumis à autorisation du service, sur préavis
 communal.
-Le règlement d’exécution de la présente loi fixe la répartition des frais entre
-les intéressés.
+Le règlement d’exécution de la présente loi fixe la répartition des frais entre les
+intéressés.
 2
 
 Miroirs routiers
 
-18
-
 Art. 85 1Le service délivre les autorisations de pose de miroirs routiers, sur
 l'ensemble des routes, après préavis communal.
-
-735.10
 2
 
 Pour ce qui concerne les routes communales, le service peut déléguer cette
 tâche aux communes pour autant qu’elles disposent des connaissances
 techniques spécifiques en matière de circulation routière.
+
+18
+
+735.10
 L’entier des frais relatifs à la procédure d’autorisation, à l’acquisition, à la mise
 en place et à l’entretien de ces miroirs est à la charge du requérant.
 3
@@ -1461,18 +1457,18 @@ a) de la commune, si elles répondent à un besoin lié à l'urbanisation ;
 b) du propriétaire de l'infrastructure routière dans les autres cas.
 Stationnement
 
-Art. 87 1Le stationnement relève de la compétence du conseil communal
-pour toutes les routes sises sur son territoire, à l'exception des places et routes
-hors localité appartenant au domaine public cantonal pour lesquelles
-l’approbation du service est nécessaire lorsqu’il s’agit d’en restreindre l’usage.
+Art. 87 1Le stationnement relève de la compétence du conseil communal pour
+toutes les routes sises sur son territoire, à l'exception des places et routes hors
+localité appartenant au domaine public cantonal pour lesquelles l’approbation
+du service est nécessaire lorsqu’il s’agit d’en restreindre l’usage.
 2
 
 Le stationnement de longue durée est considéré comme un usage accru de la
 route publique, au sens de l’article 74, alinéa 2, ci-dessus.
 3
 
-L'article 83, alinéa 1, est applicable aux restrictions du stationnement
-signalées et/ou marquées.
+L'article 83, alinéa 1, est applicable aux restrictions du stationnement signalées
+et/ou marquées.
 La planification des aires de stationnement et des parkings d’échange
 intermodaux est assurée conjointement par le canton et les communes.
 4
@@ -1498,8 +1494,8 @@ conformément à la loi sur la procédure et la juridiction administratives.
 Dispositions
 pénales
 
-Art. 89 1À moins qu'elles ne soient réprimées par la législation fédérale ou
-par d'autres textes de droit cantonal, les infractions à la présente loi et à ses
+Art. 89 1À moins qu'elles ne soient réprimées par la législation fédérale ou par
+d'autres textes de droit cantonal, les infractions à la présente loi et à ses
 dispositions d'exécution sont punies de l'amende d'un montant maximum de
 40'000 francs.
 2
@@ -1522,14 +1518,14 @@ communales
 
 Art. 90 1À l’entrée en vigueur de la loi, le fonds des routes communales est
 dissout. Le solde figurant dans les comptes est versé aux communes recevant
-des routes cantonales déclassées, qui affectent la somme reçue à l’entretien
-de leur domaine routier.
+des routes cantonales déclassées, qui affectent la somme reçue à l’entretien de
+leur domaine routier.
 Le Conseil d’État sollicite du Grand Conseil le crédit d’engagement nécessaire
 pour compléter le solde du fonds visé à l’alinéa précédent.
 2
 
-Le droit aux subventions du fonds des routes communales s’éteint avec
-l’entrée en vigueur de la présente loi.
+Le droit aux subventions du fonds des routes communales s’éteint avec l’entrée
+en vigueur de la présente loi.
 3
 
 Abrogation et
@@ -1564,7 +1560,7 @@ L’entrée en vigueur est fixée avec effet rétroactif au 1er janvier 2020.
 735.10
 ANNEXE
 Les actes législatifs suivants sont modifiés comme suit :
-1. La loi sur les routes et voies publiques (LRVP), du 21 août 18497), est
+1. La loi sur les routes et voies publiques (LRVP), du 21 août 18498), est
 abrogée
 2. Loi cantonale
 2 octobre 1991
@@ -1592,10 +1588,10 @@ Art. 22, al. 2
 2
 
 Si les travaux de construction ou de correction d'une route s'exécutent à
-l'intérieur d'alignements existants, la procédure de permis de construire
-ne s'applique pas et la procédure d'adoption des plans routiers
-cantonaux selon la procédure de la loi sur les routes et voies publiques
-(LRVP), du 21 janvier 2020, suffit.
+l'intérieur d'alignements existants, la procédure de permis de construire ne
+s'applique pas et la procédure d'adoption des plans routiers cantonaux
+selon la procédure de la loi sur les routes et voies publiques (LRVP), du
+21 janvier 2020, suffit.
 3. Loi d'introduction de la loi fédérale sur les chemins pour piétons et les
 chemins de randonnée pédestre (LI-LCPR), du 25 janvier 1989
 Art. 25
@@ -1604,20 +1600,20 @@ Abrogé
 Art. 3, al. 2
 2
 
-La procédure des plans routiers cantonaux est régie par loi sur les
-routes et voies publiques (LRVP), du 21 janvier 2020.
+La procédure des plans routiers cantonaux est régie par loi sur les routes
+et voies publiques (LRVP), du 21 janvier 2020.
 5. Loi sur les routes nationales, ainsi que sur les routes principales et
-autres routes bénéficiant de contributions de la Confédération
-(LRNRP), du 6 novembre 2007
+autres routes bénéficiant de contributions de la Confédération (LRNRP),
+du 6 novembre 2007
 Art. premier, al. 2
 2
 
 Sont réservées les dispositions de loi sur les routes et voies publiques
 (LRVP), du 21 janvier 2020 … (suite inchangée).
-6. Loi d'introduction des prescriptions fédérales sur la circulation
-routière (LI-LCR), du 1er octobre 1968
+6. Loi d'introduction des prescriptions fédérales sur la circulation routière
+(LI-LCR), du 1er octobre 1968
 
-7)
+8)
 
 RLN I 29
 
@@ -1633,11 +1629,11 @@ bateaux (LTVRB), du 6 octobre 1992
 Art. 16, al. 1
 1
 
-Les 3% du produit des taxes, y compris les droits supplémentaires
-perçus en vertu de l'article précédent, sont versés aux communes qui
-affectent le montant perçu à la planification, la construction, l’entretien
-constructif, l'aménagement, l'entretien courant et l'exploitation des routes
-sous leur responsabilité.
+Les 3% du produit des taxes, y compris les droits supplémentaires perçus
+en vertu de l'article précédent, sont versés aux communes qui affectent le
+montant perçu à la planification, la construction, l’entretien constructif,
+l'aménagement, l'entretien courant et l'exploitation des routes sous leur
+responsabilité.
 8. Loi sur la protection et la gestion des eaux (LPGE), du 2 octobre 2012
 Art. 124, al. 2
 2
