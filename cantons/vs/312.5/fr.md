@@ -3,19 +3,19 @@ jurisdiction: "VS"
 number: "312.5"
 title: "Ausführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "fr"
-version: "2009-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.5/versions/1699/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.5/versions/3240/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19334"
 format: "lexwork"
 ---
 
 312.5
 
-Loi<br>d'application de la loi fédérale sur l'aide aux victimes d'infractions
+Loi<br>d'application de la loi fédérale sur l'aide aux victimes d'infractions \*
 
 (LALAVI)
 
-du 10.04.2008 (état 01.01.2009)
+du 10.04.2008 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -68,7 +68,7 @@ ordonne:
 - a) de donner aux victimes des informations et des conseils sur l'aide aux victimes d'infractions;
 - b) de fournir aux victimes, dans un délai approprié, l'aide immédiate prévue par la LAVI;
 - c) d'offrir, en cas de besoin, l'aide à plus long terme prévue par la LAVI;
-- d) d'assurer la tâche d'accompagnement prévue à l'article 36 alinéa 1 LAVI.
+- d) \* d'assurer le rôle de personne de confiance prévu par le code de procédure pénale.
 
 <sup>2</sup> Les centres de consultation fournissent aux victimes l'assistance médicale, psychologique, sociale, matérielle et juridique appropriée dont elles ont besoin, soit eux-mêmes, soit en recourant à des tiers publics ou privés, désignés ou reconnus.
 
@@ -148,7 +148,7 @@ ordonne:
 
 ###### Art. 16 Instruction et jugement des infractions contre l'intégrité sexuelle
 
-<sup>1</sup> En cas de besoin, le Tribunal cantonal désigne, sur requête du juge d'instruction pénale ou du président du tribunal saisi, un juge ad hoc pour garantir l'application de l'article 35 lettres a et b LAVI.
+<sup>1</sup> … \*
 
 # 6 Dispositions finales
 
@@ -186,9 +186,15 @@ RCV BO/Abl. 26/2008
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 10.04.2008 | 01.01.2009 | Acte législatif | première version | BO/Abl. 26/2008 |
+| 11.05.2023 | 01.01.2024 | Titre de l'acte législatif | modifié | RO/AGS 2023-103 |
+| 11.05.2023 | 01.01.2024 | Art. 6 al. 1, d) | modifié | RO/AGS 2023-103 |
+| 11.05.2023 | 01.01.2024 | Art. 16 al. 1 | abrogé | RO/AGS 2023-103 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 10.04.2008 | 01.01.2009 | première version | BO/Abl. 26/2008 |
+| Titre de l'acte législatif | 11.05.2023 | 01.01.2024 | modifié | RO/AGS 2023-103 |
+| Art. 6 al. 1, d) | 11.05.2023 | 01.01.2024 | modifié | RO/AGS 2023-103 |
+| Art. 16 al. 1 | 11.05.2023 | 01.01.2024 | abrogé | RO/AGS 2023-103 |
