@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2023-08-29"
-source: "https://www.lexfind.ch/tolv/231783/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2023
+Dernières modifications au 1er janvier 2024
 
 Loi sur la profession d’avocat
 (LPAv)
@@ -36,6 +36,9 @@ Activités
 1 L’avocat assiste et représente les justiciables et les administrés devant les autorités judiciaires et
 administratives.
 2 Il représente ses mandants à l’égard des tiers et donne des conseils en matière juridique.
+3 Il conseille son client sur le mode de résolution de conflits le plus approprié à sa situation. Dans la mesure où
+l’intérêt de son client le justifie, il envisage et encourage à tout moment des modes alternatifs de résolution de
+conflits.(19)
 Art. 2
 Intervention en justice
 L’avocat peut seul recevoir mandat d’assister les parties, de procéder et de plaider pour elles devant les
@@ -65,13 +68,14 @@ Clerc d’avocat
 1 L’avocat peut, sous sa responsabilité, se faire remplacer, sauf pour plaider, aux audiences des juridictions
 civiles et administratives, par un employé majeur qui a l’exercice de ses droits civils et qui est titulaire du certificat
 de fin d’apprentissage de clerc ou du brevet professionnel de clerc.
-2 L’autorisation de pratiquer est délivrée par la commission du barreau sur proposition de l’avocat employeur.
-La commission du barreau tient un tableau des clercs autorisés, qui mentionne pour chacun d’eux le nom de
-son employeur.
 
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+2 L’autorisation de pratiquer est délivrée par la commission du barreau sur proposition de l’avocat employeur.
+
+La commission du barreau tient un tableau des clercs autorisés, qui mentionne pour chacun d’eux le nom de
+son employeur.
 Art. 7
 Incompatibilités
 L’exercice de la profession d’avocat est incompatible avec :
@@ -108,7 +112,7 @@ Suppléance
 1 En cas d’empêchement majeur, d’absence prolongée, de maladie grave ou de décès, ainsi qu’en cas
 d’interdiction, temporaire ou définitive, de pratiquer, la sauvegarde des intérêts des clients doit être confiée à
 un autre avocat inscrit au registre cantonal, qui est désigné par l’avocat intéressé avec l’accord du président de
-la commission du barreau ou, à défaut, par ledit président, après consultation de cet avocat ou de sa famille.(2)
+la commission du barreau ou, à défaut, par ledit président, après consultation de cet avocat ou de sa famille. (2)
 2 Sous réserve des mesures conservatoires nécessaires, le suppléant doit obtenir l’accord des clients.
 3 L’avocat suppléant est indemnisé par l’avocat suppléé ou ses ayants droit, ou encore par les clients, à
 condition que ces derniers en soient avisés sans délai.
@@ -127,13 +131,13 @@ Domicile professionnel
 est dans le canton.
 2 Cette disposition n’est cependant pas applicable aux avocats inscrits au registre d’un autre canton ou aux
 avocats étrangers autorisés.
+Source SILGENEVE PUBLIC, 2
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 Art. 12
 Secret professionnel
 1 L’avocat est soumis au secret professionnel pour toutes les affaires qui lui sont confiées par ses clients dans
 l’exercice de sa profession ou dont il a connaissance dans l’exercice de celle-ci. Cette obligation n’est pas
-Source SILGENEVE PUBLIC, 2
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 limitée dans le temps et est applicable à l’égard des tiers. Il veille à ce que ses auxiliaires respectent le secret
 professionnel.
 2 Sans en avoir l’obligation, l’avocat peut toutefois révéler un secret si l’intéressé y consent.
@@ -191,12 +195,13 @@ Art. 18(7) Récusation
 Les cas de récusation des membres de la commission sont les mêmes que ceux prévus par le code de
 procédure civile suisse pour la récusation des juges. La commission statue sur les demandes de récusation.
 Art. 19
+
 Suppléance
-En cas d’empêchement, de demande de récusation ou de récusation admise, les membres de la commission
-sont remplacés par un suppléant.
 Source SILGENEVE PUBLIC, 3
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+En cas d’empêchement, de demande de récusation ou de récusation admise, les membres de la commission
+sont remplacés par un suppléant.
 Art. 20
 Réunion
 1 La commission est convoquée par son président.
@@ -227,7 +232,7 @@ requise, à la commission du barreau.
 2 L’article 21, alinéa 2, est applicable par analogie.
 Art. 23
 Avocats étrangers non membres de l’UE ou de l’AELE
-1 Le département des institutions et du numérique(19) (ci-après : département) peut autoriser un avocat d'un Etat
+1 Le département des institutions et du numérique(20) (ci-après : département) peut autoriser un avocat d'un Etat
 non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie
 devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur
 présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce
@@ -261,12 +266,12 @@ européenne de libre échange; à défaut, être titulaire d'un permis de séjou
 moins;
 b) avoir une connaissance suffisante de la langue française;
 c) avoir l'exercice des droits civils;
-d) ne pas avoir fait l'objet d'une condamnation pénale pour des faits incompatibles avec l'exercice de la
-profession, à moins que cette condamnation ne figure plus sur l'extrait privé du casier judiciaire;
-e) ne pas faire l'objet d'un acte de défaut de biens;
 Source SILGENEVE PUBLIC, 4
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+d) ne pas avoir fait l'objet d'une condamnation pénale pour des faits incompatibles avec l'exercice de la
+profession, à moins que cette condamnation ne figure plus sur l'extrait privé du casier judiciaire;
+e) ne pas faire l'objet d'un acte de défaut de biens;
 f) être titulaire d’une licence en droit suisse, d’un bachelor en droit suisse délivré par une université suisse
 ou avoir obtenu 180 crédits ECTS en droit, dont 120 crédits ECTS en droit suisse, ces derniers ayant été
 délivrés par une université suisse et acquis dans le cadre de la formation de base.
@@ -317,15 +322,19 @@ l’examen approfondi ou final.
 à reprendre la formation et être inscrit sur le registre. La commission prend sa décision après avoir examiné les
 conditions dans lesquelles la formation a été abandonnée et elle décide, le cas échéant, de la mesure dans
 laquelle l’intéressé peut demeurer au bénéfice de la période de stage accomplie.
-Art. 30(2) Formation approfondie
-1 La formation approfondie comporte un enseignement dans les domaines procéduraux et de la pratique du
-droit, dispensés par des membres du corps professoral de la faculté de droit de l'Université de Genève ou des
-enseignants titulaires du brevet d'avocat chargés d'enseignement ou de cours de cette faculté.
+Art. 30(2)
+
+Formation approfondie
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
-2 Cette formation est d'une durée d'un semestre universitaire et validée par un examen approfondi, comportant
+1 La formation approfondie comporte un enseignement dans les domaines procéduraux et de la pratique du
 
+droit, ainsi qu’en matière de règlement amiable des différends, dispensés par des membres du corps
+professoral de la faculté de droit de l’Université de Genève ou des enseignants titulaires du brevet d’avocat
+chargés d’enseignement ou de cours de cette faculté.(19)
+2 Cette formation est d'une durée d'un semestre universitaire et validée par un examen approfondi, comportant
 des épreuves écrites et orales; toutes les épreuves doivent être présentées lors de la session qui suit
 immédiatement la fin des enseignements.
 3 Le candidat à l'examen approfondi peut se représenter une fois en cas d'échec, lors de la session suivant
@@ -334,7 +343,7 @@ Art. 30A(2) Ecole d'avocature
 1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté
 de droit de l'Université de Genève.
 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de
-l'instruction publique, de la formation et de la jeunesse (16), du département des institutions et du numérique(19),
+l'instruction publique, de la formation et de la jeunesse(16), du département des institutions et du numérique(20),
 du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 francs par semestre
 et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole.
@@ -364,7 +373,7 @@ civile professionnelle, dans le cadre des mandats d’office, est couverte par u
 chef de l’étude ou par une assurance collective contractée par l’Etat.
 Art. 33(2) Intervention en justice
 L’avocat stagiaire ne peut faire des actes de procédure et d’instruction, se présenter ou plaider au civil, au pénal
-et en matière administrative qu’au nom et sous la responsabilité de l’avocat chez lequel il accomplit son stage.(8)
+et en matière administrative qu’au nom et sous la responsabilité de l’avocat chez lequel il accomplit son stage. (8)
 Art. 33A(2) Examen final
 1 Pour être admis à l'examen final, le candidat doit :
 a) avoir obtenu une licence en droit ou un master en droit délivré par une université suisse ou un diplôme
@@ -376,11 +385,11 @@ c) avoir accompli le stage.
 de la commission doivent être titulaires du brevet d'avocat.
 3 L'examen final est un examen professionnel vérifiant la maîtrise des compétences juridiques théoriques et
 pratiques des avocats stagiaires.
-4 Le candidat à l'examen final peut se représenter deux fois en cas d'échec.
-5 La taxe d'inscription à l'examen final s'élève à 500 francs par tentative.
 Source SILGENEVE PUBLIC, 6
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+4 Le candidat à l'examen final peut se représenter deux fois en cas d'échec.
+5 La taxe d'inscription à l'examen final s'élève à 500 francs par tentative.
 6 L’organisation
 
 de la commission d'examens et les modalités d’examen sont fixées par le règlement
@@ -432,14 +441,16 @@ procédure ou la quantité du travail qu’elle implique sont importants, la com
 Art. 38(8)
 Art. 39(8) Transaction
 Si les parties acceptent de transiger, la commission dresse un procès-verbal d’accord.
-Art. 40(8) Arbitrage
-Si les parties en ont convenu ou le requièrent, les membres de la commission se constituent en tribunal arbitral
-et statuent sur l’existence et le montant de la créance.
-Art. 41(8)
+Art. 40(8)
+
+Arbitrage
+
 Source SILGENEVE PUBLIC, 7
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
-
+Si les parties en ont convenu ou le requièrent, les membres de la commission se constituent en tribunal arbitral
+et statuent sur l’existence et le montant de la créance.
+Art. 41(8)
 Art. 41A(11) Garantie de l’indemnisation du défenseur de permanence
 L’Etat garantit à l’avocat intervenant dans le cadre de la permanence visée à l’article 8A une indemnité pour
 ses honoraires basée sur le tarif de l’assistance juridique majoré de 50%.
@@ -496,17 +507,17 @@ donnée. Il n’a pas accès au dossier. La commission lui communique la sanctio
 cas de la mesure dans laquelle il se justifie de lui donner connaissance des considérants.
 
 Chapitre VII
+Art. 49
 
 Procédure et recours
 
-Art. 49
 Procédure
-La loi sur la procédure administrative, du 12 septembre 1985, s’applique à la présente loi, dans la mesure où
-cette dernière n’y déroge pas.
-Art. 49A(2) Frais et émoluments
 Source SILGENEVE PUBLIC, 8
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+La loi sur la procédure administrative, du 12 septembre 1985, s’applique à la présente loi, dans la mesure où
+cette dernière n’y déroge pas.
+Art. 49A(2) Frais et émoluments
 Le règlement d’application de la présente loi fixe les frais et émoluments de procédure, de tenue du registre et
 la rémunération des membres de la commission du barreau.
 Art. 50(7)
@@ -553,7 +564,7 @@ que lesdits stagiaires ne se soient encore présentés, au moment de leur inscri
 aucune tentative des épreuves intermédiaires prévues par le règlement d’application de la présente loi, dans
 sa teneur au 1er janvier 2009.(2)
 6 Les avocats stagiaires s’étant présentés déjà au moins une fois, avant le 30 septembre 2010, à l’ensemble
-des épreuves intermédiaires prévues par le règlement d’application de la présente loi, dans sa teneur au 1 er
+des épreuves intermédiaires prévues par le règlement d’application de la présente loi, dans sa teneur au 1er
 janvier 2009, ont le choix irrévocable et définitif, pour autant qu’ils ne se soient, à cette dernière date, pas encore
 présentés à une tentative de l’examen final du brevet d’avocat prévu par ledit règlement :
 a) soit de poursuivre et terminer leur parcours sous le régime dudit règlement, y compris en ce qui concerne
@@ -565,15 +576,17 @@ irrévocable et définitive au moment de l’inscription à l’Ecole d’avocat
 selon les termes et modalités fixés par le règlement d’application de la présente loi. (2)
 7 En tous les cas, les avocats stagiaires ayant prêté serment avant le 1 er janvier 2011 effectuent un stage d’une
 durée de 24 mois et peuvent se voir confier des nominations d’office. (2)
-8 Les avocats stagiaires s’étant déjà présentés, avant le 1er janvier 2011, à une tentative ou plus de l’examen
+
+Source SILGENEVE PUBLIC, 9
+
+rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+8 Les avocats stagiaires s’étant déjà présentés, avant le 1 er janvier 2011, à une tentative ou plus de l’examen
+
 final de brevet d’avocat terminent leur parcours sous le régime du règlement d’application de la présente loi,
 dans sa teneur au 1er janvier 2009.(2)
 9 L’examen final du brevet d’avocat mentionné à l’alinéa 6, lettre a, et à l’alinéa 8 ci-dessus est organisé par la
 commission constituée à cet effet par le Conseil d’Etat et autonome de l’Ecole d’avocature. Cette commission
 sera dissoute de plein droit lorsqu’il n’y aura plus de candidat. En dérogation à l’article 8, alinéa 1, lettre a, de
-Source SILGENEVE PUBLIC, 9
-
-rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 la loi sur les commissions officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger
 au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur les commissions
 officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la
@@ -608,10 +621,6 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 21.
 
 22.
-23.
-
-24.
-25.
 
 CP, art. 111 (meurtre)
 CP, art. 112 (assassinat)
@@ -655,16 +664,14 @@ CP, art. 140 ch. 1 (brigandage) en-dessous du plancher de
 étranger et titulaire d'un titre de séjour
 CP, art. 140 ch. 1 (brigandage) avec plancher de
 100 000 francs
-CP, art. 140 ch. 2 (brigandage lorsque l’auteur s’est muni
-d’une arme à feu ou d’une autre arme
-dangereuse)
-CP, art. 140 ch. 3 (brigandage en bande ou auteur
-particulièrement dangereux)
-CP, art. 140 ch. 4 (brigandage lorsque l’auteur a mis la
-victime en danger de mort, lui a fait subir
+
 Source SILGENEVE PUBLIC, 10
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+23.
+
+24.
+25.
 
 26.
 27.
@@ -699,11 +706,14 @@ rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 50.
 51.
 52.
-53.
-54.
-55.
-56.
 
+CP, art. 140 ch. 2 (brigandage lorsque l’auteur s’est muni
+d’une arme à feu ou d’une autre arme
+dangereuse)
+CP, art. 140 ch. 3 (brigandage en bande ou auteur
+particulièrement dangereux)
+CP, art. 140 ch. 4 (brigandage lorsque l’auteur a mis la
+victime en danger de mort, lui a fait subir
 une lésion corporelle grave ou l’a traitée
 avec cruauté)
 CP, art. 144 al. 3 (dommages à la propriété)
@@ -755,15 +765,13 @@ CP, art. 185 (prise d’otage)
 CP, art. 187 (actes d’ordre sexuel avec des enfants)
 CP, art. 188 (actes d’ordre sexuel avec des personnes
 dépendantes)
-CP, art. 189 (contrainte sexuelle)
-CP, art. 190 (viol)
-CP, art. 191 (actes d’ordre sexuel commis sur une personne
-incapable de discernement ou de résistance)
-CP, art. 192 (actes d’ordre sexuel avec des personnes
-hospitalisées, détenues ou prévenues)
 Source SILGENEVE PUBLIC, 11
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+53.
+54.
+55.
+56.
 57.
 58.
 59.
@@ -798,9 +806,13 @@ rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 82.
 83.
 84.
-85.
-86.
 
+CP, art. 189 (contrainte sexuelle)
+CP, art. 190 (viol)
+CP, art. 191 (actes d’ordre sexuel commis sur une personne
+incapable de discernement ou de résistance)
+CP, art. 192 (actes d’ordre sexuel avec des personnes
+hospitalisées, détenues ou prévenues)
 CP, art. 193 (abus de la détresse)
 CP, art. 195 (encouragement à la prostitution)
 CP, art. 197 al. 4, 2e phrase (pornographie) lorsque le
@@ -852,15 +864,12 @@ CP, art. 260 quater (mise en danger de la sécurité publique
 au moyen d’armes)
 CP, art. 260 quinquies al. 1 (financement du terrorisme)
 CP, art. 264 (génocide)
-CP, art. 264a (crimes contre l’humanité) lorsque le prévenu
-est étranger et titulaire d'un titre de séjour
-CP, art. 264c (infractions graves aux conventions de
-Genève) lorsque le prévenu est étranger et
-titulaire d'un titre de séjour
-
 Source SILGENEVE PUBLIC, 12
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+85.
+86.
+
 87.
 
 88.
@@ -893,8 +902,11 @@ rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
 113.
 114.
 
-115.
-
+CP, art. 264a (crimes contre l’humanité) lorsque le prévenu
+est étranger et titulaire d'un titre de séjour
+CP, art. 264c (infractions graves aux conventions de
+Genève) lorsque le prévenu est étranger et
+titulaire d'un titre de séjour
 CP, art. 264d à 264h (autres crimes de guerre) lorsque le
 prévenu est étranger et titulaire d'un titre
 de séjour
@@ -947,19 +959,20 @@ LStup, art. 19 al. 2 avec moins de 70 gr pour la cocaïne, de
 cannabis et de 1 000 pilules pour l'ecstasy
 lorsque le prévenu est étranger et titulaire
 d'un titre de séjour
-LStup, art. 19 al. 2 avec plancher de la quantité de 70 g pour
-la cocaïne, de 120 g pour l’héroïne, de
-100 kg pour le cannabis et de 1 000 pilules
-pour l’ecstasy
-
 Source SILGENEVE PUBLIC, 13
 
 rsGE E 6 10: Loi sur la profession d’avocat (LPAv)
+115.
+
 116.
 117.
 
 RSG
 
+LStup, art. 19 al. 2 avec plancher de la quantité de 70 g pour
+la cocaïne, de 120 g pour l’héroïne, de
+100 kg pour le cannabis et de 1 000 pilules
+pour l’ecstasy
 LStup, art. 20 al. 2 lorsque le prévenu est étranger et titulaire
 d'un titre de séjour
 fraude fiscale, détournement de l’impôt à la source ou autre
@@ -1002,7 +1015,8 @@ n.t. : 41A
 (23/1, 30A/2)
 18. n.t. : rectification selon 7C/1, B 2 05
 (23/1, 30A/2)
-19. n.t. : rectification selon 7C/1, B 2 05
+19. n. : 1/3; n.t. : 30/1
+20. n.t. : rectification selon 7C/1, B 2 05
 (23/1, 30A/2)
 
 Date
@@ -1068,8 +1082,10 @@ vigueur
 
 31.08.2021
 
+27.01.2023
 29.08.2023
 
+01.01.2024
 29.08.2023
 
 Source SILGENEVE PUBLIC, 14
