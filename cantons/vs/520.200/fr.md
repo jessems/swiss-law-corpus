@@ -3,35 +3,39 @@ jurisdiction: "VS"
 number: "520.200"
 title: "Verordnung über den kantonalen Ersatzbeitragsfonds zugunsten der Zivilschutzbauten"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/520.200/versions/1885/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.200/versions/3477/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19476"
 format: "lexwork"
 ---
 
 520.200
 
-Ordonnance<br>sur le fonds cantonal des contributions de remplacement en faveur des constructions de protection civile
+Ordonnance<br>sur le fonds cantonal des contributions de remplacement en faveur des constructions de protection civile \*
 
-du 21.03.2012 (état 01.01.2012)
+(OFCR)
+
+du 21.03.2012 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les articles 57 de la Constitution cantonale et 88 de la loi sur l’organisation des Conseils et les rapports entre les pouvoirs;
+vu l'article 57 de la Constitution cantonale;
 
-vu les articles 47 et 75 de la loi fédérale sur la protection de la population et sur la protection civile du 4 octobre 2002;
+vu l'article 89 de la loi sur l’organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
+
+vu les articles 62 et 96 de la loi fédérale sur la protection de la population et sur la protection civile du 20 décembre 2019 (LPPCi);
 
 vu la loi concernant la mise en oeuvre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération, le canton et les commune du 16 juin 2010;
 
-vu l'article 9 de la loi sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980;
+vu l'article 9 de la loi sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980 (LGCAF);
 
-vu les articles 32, 33, 39, 40 et 54 de la loi cantonale sur la protection civile du 10 septembre 2010;
+vu les articles 32, 33, 39 et 54 de la loi d'application de la législation fédérale sur la protection civile du 10 septembre 2010 (LALPCi);
 
-vu l’article 43 et 49 de l’ordonnance d’exécution de la loi sur la protection civile du 26 janvier 2011;
+vu l’article 43 et 49 de l’ordonnance de la loi d'application de la législation fédérale sur la protection civile du 26 janvier 2011 (OLALPCi);
 
-sur la proposition du Département de la sécurité, des affaires sociales et de l'intégration,
+sur la proposition du département en charge de la sécurité, \*
 
-arrête:
+ordonne:
 
 # 1 Dispositions générales
 
@@ -39,16 +43,18 @@ arrête:
 
 <sup>1</sup> La présente ordonnance crée un fonds spécial cantonal destiné à recevoir les contributions de remplacement encaissées par le canton en cas de non réalisation de places protégées en application des dispositions fédérales et cantonales y relatives et à recevoir la contribution financière perçue en cas de désaffectation d'abris de la protection civile.
 
+<sup>2</sup> Ce fonds est également destiné à recevoir les fonds des communes constitués des contributions de remplacement encaissées par celles-ci jusqu'au 31 décembre 2011, selon les modalités fixées par la loi d'application de la législation fédérale sur la protection civile. \*
+
 ###### Art. 2 Objectifs du fonds
 
 <sup>1</sup> Le présent fonds vise notamment:
 
 - a) à la construction d'abris publics dans les zones où le nombre de places protégées est insuffisant;
 - b) à l'équipement et à la modernisation des abris publics;
-- c) à la couverture des coûts d'exploitation et d'entretien des constructions protégées qui dépassent la subvention allouée par la Confédération;
-- d) au financement des frais relatifs aux contrôles périodiques, à la classification qualitative et à la désaffectation des abris publics;
+- c) \* à la couverture des coûts d'entretien des constructions protégées qui dépassent la subvention allouée par la Confédération;
+- d) \* au financement des frais relatifs au changement d'affectation des constructions protégées;
 - e) à la modernisation des abris privés;
-- f) au financement de tout ou partie du budget des OPC;
+- f) \* …
 - g) au financement d'autres mesures de protection civile, dans les limites de la législation fédérale et cantonale.
 
 # 2 Organisation
@@ -59,12 +65,12 @@ arrête:
 
 ###### Art. 4 Compétences
 
-<sup>1</sup> Sous réserve des articles 29 et suivants de la loi sur le contrôle et la gestion administratives et financières du canton et de l'ordonnance concernant la délégation de compétences financières du Conseil d'Etat aux départements et aux services, le service est responsable de la gestion du fonds. Il doit notamment:
+<sup>1</sup> Sous réserve des articles 29 et suivants de la loi sur la gestion et le contrôle administratifs et financiers du canton et de l'ordonnance concernant la délégation de compétences financières du Conseil d'Etat aux départements et aux services, le service est responsable de la gestion du fonds. Il doit notamment: \*
 
 - a) proposer au Conseil d'Etat le budget du fonds;
 - b) traiter les affaires en relation avec la protection civile valaisanne;
 - c) traiter les affaires en relation avec les fonds spéciaux de contributions de remplacement de la protection civile des communes;
-- d) traiter les demandes d'aides financières aux conditions prévues par le droit fédéral et la loi cantonale sur la protection civile et assurer les paiements y relatifs;
+- d) \* traiter les demandes d'aides financières aux conditions prévues par le droit fédéral et cantonal sur la protection civile et assurer les paiements y relatifs;
 - e) proposer au Conseil d'Etat l'adaptation du montant des émoluments administratifs permettant de couvrir les frais d'encaissement et d'administration du présent fonds.
 
 ###### Art. 5 Organe de contrôle
@@ -82,6 +88,7 @@ arrête:
 <sup>1</sup> Les ressources du fonds sont constituées par:
 
 - a) les contributions de remplacement encaissées en cas de non réalisation de places protégées;
+- a<sup>bis</sup>) \* les fonds des communes constitués des contributions de remplacement encaissées par celles-ci jusqu'au 31 décembre 2011;
 - b) le produit des interventions en faveur de la collectivité, facturées conformément à la loi;
 - c) les éventuelles subventions fédérales;
 - d) l'intérêt rémunératoire du fonds et les intérêts moratoires;
@@ -115,7 +122,7 @@ arrête:
 
 <sup>2</sup> Les décisions du Conseil d'Etat peuvent faire l'objet d'un recours au Tribunal cantonal dans un délai de 30 jours à compter de la notification de la décision.
 
-<sup>3</sup> La loi sur la procédure et la juridiction administratives du 6 octobre 1976 est applicable pour le surplus.
+<sup>3</sup> La loi sur la procédure et la juridiction administratives est applicable pour le surplus.
 
 ###### Art. 12 Dispositions transitoires
 
@@ -138,9 +145,27 @@ RCV BO/Abl. 13/2012
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 21.03.2012 | 01.01.2012 | Acte législatif | première version | BO/Abl. 13/2012 |
+| 20.03.2024 | 01.01.2024 | Titre de l'acte législatif | modifié | RO/AGS 2024-033 |
+| 20.03.2024 | 01.01.2024 | Préambule | modifié | RO/AGS 2024-033 |
+| 20.03.2024 | 01.01.2024 | Art. 1 al. 2 | introduit | RO/AGS 2024-033 |
+| 20.03.2024 | 01.01.2024 | Art. 2 al. 1, c) | modifié | RO/AGS 2024-033 |
+| 20.03.2024 | 01.01.2024 | Art. 2 al. 1, d) | modifié | RO/AGS 2024-033 |
+| 20.03.2024 | 01.01.2024 | Art. 2 al. 1, f) | abrogé | RO/AGS 2024-033 |
+| 20.03.2024 | 01.01.2024 | Art. 4 al. 1 | modifié | RO/AGS 2024-033 |
+| 20.03.2024 | 01.01.2024 | Art. 4 al. 1, d) | modifié | RO/AGS 2024-033 |
+| 20.03.2024 | 01.01.2024 | Art. 7 al. 1, a<sup>bis</sup>) | introduit | RO/AGS 2024-033 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 21.03.2012 | 01.01.2012 | première version | BO/Abl. 13/2012 |
+| Titre de l'acte législatif | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-033 |
+| Préambule | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-033 |
+| Art. 1 al. 2 | 20.03.2024 | 01.01.2024 | introduit | RO/AGS 2024-033 |
+| Art. 2 al. 1, c) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-033 |
+| Art. 2 al. 1, d) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-033 |
+| Art. 2 al. 1, f) | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-033 |
+| Art. 4 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-033 |
+| Art. 4 al. 1, d) | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-033 |
+| Art. 7 al. 1, a<sup>bis</sup>) | 20.03.2024 | 01.01.2024 | introduit | RO/AGS 2024-033 |
