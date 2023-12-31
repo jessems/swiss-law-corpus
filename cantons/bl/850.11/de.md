@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229704/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "pdf"
 ---
@@ -14,17 +14,17 @@ format: "pdf"
 1
 
 Sozialhilfeverordnung (SHV)
-Vom 25. September 2001 (Stand 1. April 2023)
+Vom 25. September 2001 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Abs. 2 der Kantonsverfassung1) sowie gestützt auf die
-§§ 4c Abs. 3, 6 Abs. 3, 7 Abs. 3, 11 Abs. 4, 18 Abs. 1, 33 Abs. 4, 34 Abs. 2
-und 42a Abs. 8 des Sozialhilfegesetzes (SHG) vom 21. Juni 20012), *
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Gesetz über die Sozial- und die Jugendhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 20012), *
 beschliesst:
+
 1 Allgemeine Bestimmungen
 § 1
 Regelungsbereich
 1
-Diese Verordnung regelt den Vollzug des Sozialhilfegesetzes 3) in den Bereichen Beratung, Unterstützung und Eingliederung bedürftiger Personen.
+Diese Verordnung regelt den Vollzug des Sozialhilfegesetzes3) in den Bereichen Beratung, Unterstützung und Eingliederung bedürftiger Personen.
 2
 Sie findet auch Anwendung auf Personen, die der Asylgesetzgebung unterstehen und eine Aufenthaltsbewilligung haben (anerkannte Flüchtlinge und
 Schutzbedürftige mit Aufenthaltsbewilligung).
@@ -226,10 +226,13 @@ der Krankenversicherung der unterstützten oder gesuchstellenden Person
 Verfahren bei Zahnarztkosten
 1
 Für Unterstützungen an die Aufwendungen für Zahnbehandlungen und
-Zahnsanierungen gemäss § 13 Bst. c und d ist der Sozialhilfebehörde ein
-Kostenvoranschlag einzureichen.
+Zahnsanierungen gemäss § 13 Bst. c und d und § 14 kAV ist der Sozialhilfebehörde vor der Durchführung der Behandlung ein Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig vorzunehmender, schmerzstillender Zahnbehandlungen. *
 2
-Die Sozialhilfebehörde reicht den Kostenvoranschlag der zuständigen zahnärztlichen Person zur Plausibilitätsprüfung ein. *
+Die Sozialhilfebehörde entscheidet über die Gesuche bis CHF 300.– direkt.
+Höhere Kostenvoranschläge reicht die Sozialhilfebehörde der zuständigen
+zahnärztlichen Person zur Plausibilitätsprüfung ein. Die zahnärztliche Person
+erstattet der Sozialhilfebehörde Bericht nach Massgabe des Vertrags gemäss
+Abs. 3. *
 3
 Die Finanz- und Kirchendirektion und die Volkswirtschafts- und Gesundheitsdirektion bestimmen gemeinsam die für die Sozialhilfebehörden zuständigen
 zahnärztlichen Personen aus dem Kreis der im Kanton praktizierenden Zahnärztinnen und Zahnärzte. Sie schliessen mit diesen einen Vertrag mit mindestens folgendem Inhalt ab: *
@@ -256,10 +259,6 @@ Als Tagesbetreuung gilt die entgeltliche Fremdbetreuung tagsüber von Kindern un
 
 …
 
-§ 14d * Familienstützende Massnahmen (§ 6 Abs. 1 SHG)
-1
-Als familienstützende Massnahmen gelten entgeltliche, ambulante sozialpädagogische Interventionen zugunsten der Familie.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -268,6 +267,9 @@ GS 34.0262
 
 850.11
 
+§ 14d * Familienstützende Massnahmen (§ 6 Abs. 1 SHG)
+1
+Als familienstützende Massnahmen gelten entgeltliche, ambulante sozialpädagogische Interventionen zugunsten der Familie.
 § 15
 Weitere notwendige Aufwendungen (§ 6 Abs. 1 SHG)
 1
@@ -278,14 +280,10 @@ b.
 zweckmässige Wohnausstattung,
 c.
 ausserordentliche Erwerbsunkosten,
-bis *
-c . ausserordentliche Aufwendungen für die Teilnahme an Integrationsmassnahmen;
-*
-d.
-Aufwendungen für Freizeitaktivitäten von Kindern bis maximal CHF 600.–
+cbis. * ausserordentliche Aufwendungen für die Teilnahme an Integrationsmassnahmen;
+d. * Aufwendungen für Freizeitaktivitäten von Kindern bis maximal CHF 600.–
 pro Kind und Jahr,
-bis *
-d . Aufwendungen von Kindern für notwendige schulische Belange,
+dbis. * Aufwendungen von Kindern für notwendige schulische Belange,
 dter. * Aufwendungen für den Besuch von Spielgruppen,
 e. * ...
 f.
@@ -299,8 +297,7 @@ Gemeinde,
 k. * bei Wegzug aus der Gemeinde angemessene Umzugskosten,
 l*
 Prämien für die Haftpflicht- und Hausratversicherung,
-*
-m. Gebühren für Personalausweise.
+m. * Gebühren für Personalausweise.
 2
 Als weitere notwendige Aufwendungen gilt: *
 a.
@@ -317,7 +314,14 @@ CHF 100.– pro Person pro Monat.
 3
 Die Höhe des Beschäftigungszuschusses nach § 6bis Abs. 4 SHG beträgt
 CHF 80.– pro Person pro Monat.
-4
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+7
+
+850.11
+
 Die Höhe der Gefälligkeitszuwendungen von Dritten nach § 6bis Abs. 5 SHG
 beträgt höchstens CHF 50.– pro Person pro Monat.
 5
@@ -329,13 +333,7 @@ einen
 Motivationszuschuss
 nach
 § 6bis Abs. 3 Bst. a SHG haben, erhalten diesen rückwirkend nach erfolgreichem Abschluss der Massnahme ausbezahlt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-850.11
-
-7
+4
 
 § 15b * Langzeitbezug (§ 6ter SHG)
 1
@@ -392,17 +390,16 @@ Der Vermögensfreibetrag wird nur einmal pro Unterstützungsperiode, in der
 Regel bei Unterstützungsbeginn, gewährt. *
 5
 Als freie Vermögensbeträge gelten unabhängig von Abs. 2–4 ein angemessenes Mass von Genugtuungssummen und Integritätsentschädigungen. *
-§ 17 *
-
-…
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
 
-8
-
 850.11
+
+8
+§ 17 *
+
+…
 
 § 17a * Pflichten der unterstützten Person (§ 11 Abs. 2 SHG)
 1
@@ -426,10 +423,10 @@ g.
 sich um eine Erwerbstätigkeit zu bemühen;
 h.
 eine zumutbare Arbeitsstelle anzunehmen;
-i. * an angeordneten Förderungsprogrammen, Sprachförderungsprogrammen und Grundkompetenzkursen teilzunehmen oder angeordnete Beschäftigungen auszuüben;
-bis *
-i
-an angeordneten Massnahmen der sozialen Integration und Massnahmen der früher Sprachförderung teilzunehmen;
+*
+i.
+an angeordneten Förderungsprogrammen, Sprachförderungsprogrammen und Grundkompetenzkursen teilzunehmen oder angeordnete Beschäftigungen auszuüben;
+ibis * an angeordneten Massnahmen der sozialen Integration und Massnahmen der früher Sprachförderung teilzunehmen;
 j.
 ihre Einkünfte sowie die ausgerichtete Unterstützung bestimmungsgemäss zu verwenden;
 k.
@@ -450,9 +447,6 @@ b.
 die Pflichtverletzung andauert oder erneut Pflichten verletzt werden, und
 c.
 die Herabsetzung auf Nothilfe angedroht wurde.
-4
-Verletzen unterstützte Personen schuldhaft ihre Pflichten gemäss
-§ 17a Bst. c, f, h und i, wird die Unterstützung nach vorgängiger Androhung direkt auf Nothilfe herabgesetzt. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -462,11 +456,14 @@ GS 34.0262
 
 9
 
+Verletzen unterstützte Personen schuldhaft ihre Pflichten gemäss
+§ 17a Bst. c, f, h und i, wird die Unterstützung nach vorgängiger Androhung direkt auf Nothilfe herabgesetzt. *
+5
 Neben den Kosten für eine angemessene Unterbringung und den Kosten gemäss § 13 umfasst die Nothilfe gemäss den Abs. 3 und 4 pro Person und Tag
 CHF 10.30 für die Aufwendungen an den Lebensunterhalt. *
 6
 Auf besondere Bedürfnisse ist Rücksicht zu nehmen. *
-5
+4
 
 § 18a * Nothilfe (§ 4c Abs. 2 SHG)
 1
@@ -505,9 +502,6 @@ Flüchtlinge und die Schutzbedürftigen mit Aufenthaltsbewilligung mit pauschal
 CHF 42.– pro Person und Tag. *
 a. * …
 b. * …
-c. * …
-d. * …
-e. * …
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -516,6 +510,14 @@ GS 34.0262
 
 850.11
 
+c. *
+d. *
+e. *
+
+…
+…
+…
+1bis
 Die Gemeinden finanzieren mit dieser Pauschale: *
 a.
 den Grundbedarf,
@@ -575,13 +577,6 @@ Der Kanton entrichtet den Gemeinden die Kosten quartalsweise. *
 2ter
 Die Abrechnung für die Aufwendungen gemäss Abs. 1sexies ist spätestens 3 Monate nach Quartalsende dem Kanton inklusive aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen gelten die Verfügungen und
 die Rechnungsbelege der Leistungserbringenden. Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. *
-2quater
-Bei nicht fristgemässer Einreichung der Abrechnung gemäss Abs. 2ter verwirkt der Anspruch. *
-2quinquies
-Die Entschädigung für die Eingliederung erfolgt unter Vorbehalt einer
-möglichen Rückerstattungspflicht gegenüber dem Bund. *
-1bis
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -590,10 +585,15 @@ GS 34.0262
 
 11
 
+Bei nicht fristgemässer Einreichung der Abrechnung gemäss Abs. 2ter verwirkt der Anspruch. *
+2quinquies
+Die Entschädigung für die Eingliederung erfolgt unter Vorbehalt einer
+möglichen Rückerstattungspflicht gegenüber dem Bund. *
+3
 Reicht die Pauschale gemäss Abs. 1 über die Dauer von jeweils 3 Jahren
 nachweislich nicht aus, um die Aufwendungen gemäss Abs. 1bis zu finanzieren,
 wird diese Unterdeckung durch den Kanton entschädigt, sofern die Unterdeckung nicht mit Mitteln aus dem Fonds finanziert werden kann. *
-3
+2quater
 
 § 22 *
 
@@ -636,15 +636,7 @@ g.
 Vermögenserträge;
 h.
 Unterhaltsansprüche.
-5
-Anerkannte Ausgaben gemäss Abs. 2 sind: *
-a.
-allgemeiner Lebensbedarf pro Jahr:
-1. * alleinstehend
-CHF 19'610.–;
-2. * verheiratet, eingetragene Partnerschaft, gefestigtes
-Konkubinat
-CHF 29'415.–;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -653,23 +645,36 @@ GS 34.0262
 
 850.11
 
-3. * 1. Kind (0-10 Jahre)
+Anerkannte Ausgaben gemäss Abs. 2 sind: *
+a.
+allgemeiner Lebensbedarf pro Jahr:
+1. * alleinstehend
+CHF 19'610.–;
+*
+2.
+verheiratet, eingetragene Partnerschaft, gefestigtes
+Konkubinat
+CHF 29'415.–;
+*
+3.
+1. Kind (0-10 Jahre)
 CHF 7'200.–;
 4. * 2. Kind (0-10 Jahre)
 CHF 6'000.–;
 5. * 3. Kind (0-10 Jahre)
 CHF 5'000.–;
-*
-6.
-4. Kind (0-10 Jahre)
+6. * 4. Kind (0-10 Jahre)
 CHF 4'165.–;
-7. * jedes weitere Kind (0-10 Jahre)
+*
+7.
+jedes weitere Kind (0-10 Jahre)
 CHF 3'470.–;
 8. * erste 2 Kinder (11-25 Jahre) je
 CHF 10'260.–;
 9. * weitere 2 Kinder (11-25 Jahre) je
 CHF 6'840.–;
-10. * jedes weitere Kind (11-25 Jahre)
+*
+10. jedes weitere Kind (11-25 Jahre)
 CHF 3'420.–;
 b.
 Mietzins inkl. Nebenkosten;
@@ -695,7 +700,9 @@ Bundes-, Staats- und Gemeindesteuern.
 Für die Rückerstattung wird das Vermögen abzüglich der Freibeträge berücksichtigt. Als Freibeträge gelten: *
 a. * bei alleinstehenden Personen
 CHF 30'000.–;
-b. * bei Ehepaaren, eingetragener Partnerschaft, gefestigten
+*
+b.
+bei Ehepaaren, eingetragener Partnerschaft, gefestigten
 Konkubinatspaaren
 CHF 50'000.–;
 c.
@@ -706,18 +713,14 @@ Im Rahmen der Rückerstattungsüberprüfung gilt die Mitwirkungspflicht der
 unterstützten Person gemäss § 11 Ab. 2 SHG sinngemäss. *
 8
 Es kommt das im Zeitpunkt der Überprüfung geltende Recht zur Anwendung.
-Ausgeschlossen sind Rückforderungen, die nach Massgabe des bis
-Ende 2015 geltenden Rechts bereits verjährt waren. *
+Ausgeschlossen sind Rückforderungen, die nach Massgabe des bis Ende 2015 geltenden Rechts bereits verjährt waren. *
 9
 Die Rückerstattung kann auch mit einer Vereinbarung erfolgen. *
+5
+
 § 24a * Aufwandsentschädigung (§ 33 Abs. 4 SHG) *
 1
 Der Tarif nach Zeitaufwand beträgt CHF 90.– pro Stunde. *
-2
-Auslagen für Porti und Kopien werden zusätzlich in Rechnung gestellt. Für
-Fotokopien wird CHF 1.– pro Kopie erhoben. Die Auslagen für Porti werden
-nach effektiven Kosten festgelegt. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -725,6 +728,11 @@ GS 34.0262
 13
 
 850.11
+
+Auslagen für Porti und Kopien werden zusätzlich in Rechnung gestellt. Für
+Fotokopien wird CHF 1.– pro Kopie erhoben. Die Auslagen für Porti werden
+nach effektiven Kosten festgelegt. *
+2
 
 3 Eingliederung
 § 25 *
@@ -757,11 +765,11 @@ Die Obergrenze der Kantonsvergütungen beträgt pro unterstützte Person und
 Monat bei: *
 a. * Förderungsprogrammen
 CHF 750.–;
-*
-b.
-Sprachförderungskursen
+b. * Sprachförderungskursen
 CHF 750.–;
-c. * Grundkompetenzkursen
+*
+c.
+Grundkompetenzkursen
 CHF 400.–;
 d. * Beschäftigungsprogrammen
 CHF 250.–;
@@ -773,12 +781,6 @@ Massnahmen der frühen Sprachförderung
 CHF 200.–.
 3
 Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. *
-4
-Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inklusive aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen
-gelten die Verfügungen und die Rechnungsbelege der Leistungserbringenden.
-Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. *
-5
-Bei nicht fristgemässer Einreichung verwirkt der Anspruch. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -787,6 +789,13 @@ GS 34.0262
 850.11
 
 14
+
+Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inklusive aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen
+gelten die Verfügungen und die Rechnungsbelege der Leistungserbringenden.
+Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. *
+5
+Bei nicht fristgemässer Einreichung verwirkt der Anspruch. *
+4
 
 § 25c * Kompetenzzentrum
 1
@@ -820,23 +829,28 @@ a. * …
 b. * …
 c. * …
 d. * …
-e. * alle Verfügungen betreffend Drogentherapien gemäss § 21 SHG sowie
-alle Verfügungen und/oder geeignete Belege, bei denen der Kanton
-Kostenträger ist.
-2
-…*
-2bis
-…*
-3
-…*
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
 
+15
+
 850.11
 
-15
+e. *
+
+alle Verfügungen betreffend Drogentherapien gemäss § 21 SHG sowie
+alle Verfügungen und/oder geeignete Belege, bei denen der Kanton
+Kostenträger ist.
+
+…*
+…*
+3
+…*
+2
+
+2bis
+
 § 28 *
 
 …
@@ -878,13 +892,6 @@ c.
 die Ergebnisse der bereits erfolgten Abklärungen;
 d.
 eine klare Umschreibung der erforderlichen Abklärungen und der Beweismittel, die eingesetzt werden dürfen;
-e.
-bei Beweismittel gemäss § 42a Abs. 6 SHG) eine zeitliche Begrenzung.
-4
-Treten im Verlauf einer Leistungsabklärung neue Verdachtsmomente auf, die
-ebenfalls anhand einer Leistungsabklärung abgeklärt werden sollen, so ist dafür ein neuer Auftrag erforderlich.
-5
-Die Personen, die mit der Leistungsabklärung betraut sind, erstatten der Sozialhilfebehörde Bericht, übergeben die verwertbaren Beweismittel und vernichten die untauglichen unverzüglich.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
@@ -893,6 +900,14 @@ GS 34.0262
 
 850.11
 
+e.
+bei Beweismittel gemäss § 42a Abs. 6 SHG) eine zeitliche Begrenzung.
+4
+Treten im Verlauf einer Leistungsabklärung neue Verdachtsmomente auf, die
+ebenfalls anhand einer Leistungsabklärung abgeklärt werden sollen, so ist dafür ein neuer Auftrag erforderlich.
+5
+Die Personen, die mit der Leistungsabklärung betraut sind, erstatten der Sozialhilfebehörde Bericht, übergeben die verwertbaren Beweismittel und vernichten die untauglichen unverzüglich.
+6
 Die betroffene Person wird von der Sozialhilfebehörde nach Abschluss der
 Leistungsabklärung über die gesammelten Daten informiert.
 7
@@ -901,7 +916,6 @@ Die Sozialhilfebehörden erstatten dem Kantonalen Sozialamt jährlich Bericht
 8
 Der Bericht enthält Angaben über die Anzahl der Leistungsabklärungen, die
 Ergebnisse, die Sanktionen, die Dauer und Kosten der Abklärungen, eingereichte Strafanzeigen sowie gegebenenfalls die Namen der beauftragten Dritten.
-6
 
 5 Übergangs- und Schlussbestimmungen *
 § 31b * Übergangsbestimmung der Änderung vom 11. Dezember 2018
@@ -924,19 +938,8 @@ ins Eigenkapital überführt werden, oder
 c.
 in einen Fonds gemäss § 19 Absatz 2 der Verordnung vom 24. November
 19987) über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) überführt werden.
-§ 33
-Änderung der Genehmigungsverordnung
-1
-Die Verordnung vom 9. März 1999 8) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ... 9)
-§ 34
-Änderung der Dienstordnung der Finanz- und Kichendirektion
-1
-Die Dienstordnung vom 21. Dezember 1999 10) der Finanz- und Kirchendirektion wird wie folgt geändert: ... 11)
+
 7) GS 33.414, SGS 180.10
-8) GS 33.0634, SGS 140.25
-9) GS 34.271
-10) GS 33.0996, SGS 142.11
-11) GS 34.271
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -946,17 +949,25 @@ GS 34.0262
 
 850.11
 
+§ 33
+Änderung der Genehmigungsverordnung
+1
+Die Verordnung vom 9. März 1999 8) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...9)
+§ 34
+Änderung der Dienstordnung der Finanz- und Kichendirektion
+1
+Die Dienstordnung vom 21. Dezember 199910) der Finanz- und Kirchendirektion wird wie folgt geändert: ...11)
 § 35
 Änderung der Personalverordnung
 1
-Die Verordnung vom 19. Dezember 2000 12) zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...13)
+Die Verordnung vom 19. Dezember 200012) zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...13)
 § 36
 Änderung von Bezeichnungen in weiteren Erlassen
 1
 Die Bezeichnung «Fürsorgeamt» wird in folgenden Bestimmungen durch
 "Kantonales Sozialamt" ersetzt:
 a.
-§ 1 der Verordnung vom 6. April 1999 14) über die Zuordnung der Dienststellen,
+§ 1 der Verordnung vom 6. April 199914) über die Zuordnung der Dienststellen,
 b.
 §§ 11, 15 und 16 der Kantonalen Asylverordnung vom 20. Februar
 200115).
@@ -969,19 +980,11 @@ Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss 
 Die Verordnung vom 24. November 1998 17) über den Finanzhaushalt und das
 Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird wie folgt
 geändert: ...18)
-§ 38
-Änderung der Finanzausgleichsverordnung
-1
-Die Regierungsratsverordnung vom 21. Dezember 1982 19) über die Durchführung des Finanzausgleichs wird wie folgt geändert: ... 20)
-§ 39
-Aufhebung bisherigen Rechts
-1
-Die Verordnung vom 25. November 1997 21) über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
-§ 40
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
+8) GS 33.0634, SGS 140.25
+9) GS 34.271
+10) GS 33.0996, SGS 142.11
+11) GS 34.271
 12) GS 33.1471, SGS 150.11
 13) GS 34.272
 14) GS 33.0641
@@ -989,6 +992,28 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 16) A 1951 I 106
 17) GS 33.414
 18) GS 34.272
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+18
+
+850.11
+
+§ 38
+Änderung der Finanzausgleichsverordnung
+1
+Die Regierungsratsverordnung vom 21. Dezember 198219) über die Durchführung des Finanzausgleichs wird wie folgt geändert: ...20)
+§ 39
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 25. November 199721) über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
+§ 40
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
 19) GS 28.274
 20) GS 34.273
 21) GS 32.950, SGS 851.12
@@ -999,7 +1024,7 @@ GS 34.0262
 
 850.11
 
-18
+19
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1046,7 +1071,7 @@ GS 34.1067
 
 01.07.2003
 
-§ 15 Abs. 1, lit. e.
+§ 15 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -1086,7 +1111,7 @@ GS 34.1067
 
 01.07.2003
 
-§ 27 Abs. 2, lit. a.bis
+§ 27 Abs. 2, Bst. a.bis
 
 eingefügt
 
@@ -1096,7 +1121,7 @@ GS 34.1067
 
 01.07.2003
 
-§ 27 Abs. 2, lit. a.ter
+§ 27 Abs. 2, Bst. a.ter
 
 eingefügt
 
@@ -1136,7 +1161,7 @@ GS 35.654
 
 01.01.2006
 
-§ 16 Abs. 1, lit. a.
+§ 16 Abs. 1, Bst. a.
 
 geändert
 
@@ -1146,7 +1171,7 @@ GS 35.654
 
 01.01.2006
 
-§ 16 Abs. 1, lit. b.
+§ 16 Abs. 1, Bst. b.
 
 geändert
 
@@ -1236,7 +1261,7 @@ GS 35.1011
 
 01.01.2007
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 geändert
 
@@ -1286,7 +1311,7 @@ GS 36.308
 
 01.01.2008
 
-§ 21 Abs. 1, lit. e.
+§ 21 Abs. 1, Bst. e.
 
 geändert
 
@@ -1356,7 +1381,7 @@ GS 37.66
 
 01.07.2010
 
-§ 15 Abs. 1, lit. a.
+§ 15 Abs. 1, Bst. a.
 
 geändert
 
@@ -1398,7 +1423,7 @@ GS 34.0262
 
 850.11
 
-19
+20
 Beschluss
 
 Inkraft seit
@@ -1443,7 +1468,7 @@ GS 37.604
 
 01.11.2011
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 geändert
 
@@ -1523,7 +1548,7 @@ GS 38.301
 
 01.01.2014
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 geändert
 
@@ -1533,7 +1558,7 @@ GS 38.301
 
 01.01.2014
 
-§ 15 Abs. 1, lit. cbis.
+§ 15 Abs. 1, Bst. cbis.
 
 eingefügt
 
@@ -1543,7 +1568,7 @@ GS 38.301
 
 01.01.2014
 
-§ 16 Abs. 1, lit. d.
+§ 16 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -1603,7 +1628,7 @@ GS 38.301
 
 01.01.2014
 
-§ 27 Abs. 2, lit. a4.
+§ 27 Abs. 2, Bst. a4.
 
 eingefügt
 
@@ -1633,7 +1658,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 geändert
 
@@ -1643,7 +1668,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 geändert
 
@@ -1653,7 +1678,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 geändert
 
@@ -1663,7 +1688,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 9 Abs. 1, lit. d.
+§ 9 Abs. 1, Bst. d.
 
 geändert
 
@@ -1673,7 +1698,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 9 Abs. 1, lit. e.
+§ 9 Abs. 1, Bst. e.
 
 geändert
 
@@ -1683,7 +1708,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 9 Abs. 1, lit. f.
+§ 9 Abs. 1, Bst. f.
 
 geändert
 
@@ -1693,7 +1718,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 9 Abs. 1, lit. g.
+§ 9 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -1703,7 +1728,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 9 Abs. 1, lit. h.
+§ 9 Abs. 1, Bst. h.
 
 aufgehoben
 
@@ -1813,7 +1838,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 15 Abs. 1, lit. d.
+§ 15 Abs. 1, Bst. d.
 
 geändert
 
@@ -1825,7 +1850,7 @@ GS 34.0262
 
 850.11
 
-20
+21
 Beschluss
 
 Inkraft seit
@@ -1840,7 +1865,7 @@ Publiziert mit
 
 01.01.2016
 
-§ 15 Abs. 1, lit. dbis.
+§ 15 Abs. 1, Bst. dbis.
 
 eingefügt
 
@@ -1850,7 +1875,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 15 Abs. 1, lit. dter.
+§ 15 Abs. 1, Bst. dter.
 
 eingefügt
 
@@ -1860,7 +1885,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 15 Abs. 1, lit. i.
+§ 15 Abs. 1, Bst. i.
 
 geändert
 
@@ -1870,7 +1895,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 15 Abs. 1, lit. k.
+§ 15 Abs. 1, Bst. k.
 
 geändert
 
@@ -1880,7 +1905,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 15 Abs. 1, lit. l
+§ 15 Abs. 1, Bst. l
 
 eingefügt
 
@@ -1890,7 +1915,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 15 Abs. 1, lit. m.
+§ 15 Abs. 1, Bst. m.
 
 eingefügt
 
@@ -1910,7 +1935,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 16 Abs. 2, lit. a.
+§ 16 Abs. 2, Bst. a.
 
 geändert
 
@@ -1920,7 +1945,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 16 Abs. 2, lit. b.
+§ 16 Abs. 2, Bst. b.
 
 geändert
 
@@ -1930,7 +1955,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 16 Abs. 2, lit. c.
+§ 16 Abs. 2, Bst. c.
 
 geändert
 
@@ -1940,7 +1965,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 16 Abs. 2, lit. d.
+§ 16 Abs. 2, Bst. d.
 
 geändert
 
@@ -1950,7 +1975,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 16 Abs. 2, lit. e.
+§ 16 Abs. 2, Bst. e.
 
 geändert
 
@@ -2090,7 +2115,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 24 Abs. 1, lit. a.
+§ 24 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -2100,7 +2125,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 24 Abs. 1, lit. b.
+§ 24 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -2120,7 +2145,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 24 Abs. 2, lit. a.
+§ 24 Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -2130,7 +2155,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 24 Abs. 2, lit. b.
+§ 24 Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -2252,7 +2277,7 @@ GS 34.0262
 
 850.11
 
-21
+22
 Beschluss
 
 Inkraft seit
@@ -2267,7 +2292,7 @@ Publiziert mit
 
 01.01.2016
 
-§ 27 Abs. 1, lit. a.
+§ 27 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -2277,7 +2302,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 27 Abs. 1, lit. b.
+§ 27 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -2287,7 +2312,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -2297,7 +2322,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 27 Abs. 1, lit. d.
+§ 27 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -2307,7 +2332,7 @@ GS 2015.072
 
 01.01.2016
 
-§ 27 Abs. 1, lit. e.
+§ 27 Abs. 1, Bst. e.
 
 eingefügt
 
@@ -2387,7 +2412,7 @@ GS 2016.038
 
 08.04.2017
 
-§ 27 Abs. 1, lit. a.
+§ 27 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -2397,7 +2422,7 @@ GS 2017.002
 
 08.04.2017
 
-§ 27 Abs. 1, lit. b.
+§ 27 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -2407,7 +2432,7 @@ GS 2017.002
 
 08.04.2017
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -2417,7 +2442,7 @@ GS 2017.002
 
 08.04.2017
 
-§ 27 Abs. 1, lit. e.
+§ 27 Abs. 1, Bst. e.
 
 geändert
 
@@ -2617,7 +2642,7 @@ GS 2018.080
 
 01.01.2021
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 geändert
 
@@ -2627,7 +2652,7 @@ GS 2020.043
 
 01.01.2021
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 geändert
 
@@ -2637,7 +2662,7 @@ GS 2020.043
 
 01.01.2021
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 geändert
 
@@ -2647,7 +2672,7 @@ GS 2020.043
 
 01.01.2021
 
-§ 9 Abs. 1, lit. d.
+§ 9 Abs. 1, Bst. d.
 
 geändert
 
@@ -2657,7 +2682,7 @@ GS 2020.043
 
 01.01.2021
 
-§ 9 Abs. 1, lit. e.
+§ 9 Abs. 1, Bst. e.
 
 geändert
 
@@ -2667,7 +2692,7 @@ GS 2020.043
 
 01.01.2021
 
-§ 9 Abs. 1, lit. f.
+§ 9 Abs. 1, Bst. f.
 
 geändert
 
@@ -2679,7 +2704,7 @@ GS 34.0262
 
 850.11
 
-22
+23
 Beschluss
 
 Inkraft seit
@@ -2734,7 +2759,7 @@ GS 2020.090
 
 01.01.2021
 
-§ 21 Abs. 1, lit. a.
+§ 21 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -2744,7 +2769,7 @@ GS 2020.090
 
 01.01.2021
 
-§ 21 Abs. 1, lit. b.
+§ 21 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -2754,7 +2779,7 @@ GS 2020.090
 
 01.01.2021
 
-§ 21 Abs. 1, lit. c.
+§ 21 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -2764,7 +2789,7 @@ GS 2020.090
 
 01.01.2021
 
-§ 21 Abs. 1, lit. d.
+§ 21 Abs. 1, Bst. d.
 
 aufgehoben
 
@@ -2774,7 +2799,7 @@ GS 2020.090
 
 01.01.2021
 
-§ 21 Abs. 1, lit. e.
+§ 21 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -2924,7 +2949,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 15 Abs. 1, lit. cbis.
+§ 15 Abs. 1, Bst. cbis.
 
 geändert
 
@@ -2934,7 +2959,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 15 Abs. 1, lit. k.
+§ 15 Abs. 1, Bst. k.
 
 geändert
 
@@ -2954,7 +2979,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 17a Abs. 1, lit. i.
+§ 17a Abs. 1, Bst. i.
 
 geändert
 
@@ -2964,7 +2989,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 17a Abs. 1, lit. ibis
+§ 17a Abs. 1, Bst. ibis
 
 eingefügt
 
@@ -3004,7 +3029,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 1.
+§ 24 Abs. 5, Bst. a., 1.
 
 geändert
 
@@ -3014,7 +3039,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 2.
+§ 24 Abs. 5, Bst. a., 2.
 
 geändert
 
@@ -3024,7 +3049,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 3.
+§ 24 Abs. 5, Bst. a., 3.
 
 geändert
 
@@ -3034,7 +3059,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 4.
+§ 24 Abs. 5, Bst. a., 4.
 
 geändert
 
@@ -3044,7 +3069,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 5.
+§ 24 Abs. 5, Bst. a., 5.
 
 geändert
 
@@ -3054,7 +3079,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 6.
+§ 24 Abs. 5, Bst. a., 6.
 
 eingefügt
 
@@ -3064,7 +3089,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 7.
+§ 24 Abs. 5, Bst. a., 7.
 
 eingefügt
 
@@ -3074,7 +3099,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 8.
+§ 24 Abs. 5, Bst. a., 8.
 
 eingefügt
 
@@ -3084,7 +3109,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 9.
+§ 24 Abs. 5, Bst. a., 9.
 
 eingefügt
 
@@ -3094,7 +3119,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 5, lit. a., 10.
+§ 24 Abs. 5, Bst. a., 10.
 
 eingefügt
 
@@ -3106,7 +3131,7 @@ GS 34.0262
 
 850.11
 
-23
+24
 Beschluss
 
 Inkraft seit
@@ -3121,7 +3146,7 @@ Publiziert mit
 
 01.01.2023
 
-§ 24 Abs. 6, lit. a.
+§ 24 Abs. 6, Bst. a.
 
 geändert
 
@@ -3131,7 +3156,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 24 Abs. 6, lit. b.
+§ 24 Abs. 6, Bst. b.
 
 geändert
 
@@ -3221,7 +3246,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 25b Abs. 2, lit. a.
+§ 25b Abs. 2, Bst. a.
 
 geändert
 
@@ -3231,7 +3256,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 25b Abs. 2, lit. b.
+§ 25b Abs. 2, Bst. b.
 
 geändert
 
@@ -3241,7 +3266,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 25b Abs. 2, lit. c.
+§ 25b Abs. 2, Bst. c.
 
 eingefügt
 
@@ -3251,7 +3276,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 25b Abs. 2, lit. d.
+§ 25b Abs. 2, Bst. d.
 
 eingefügt
 
@@ -3261,7 +3286,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 25b Abs. 2, lit. e.
+§ 25b Abs. 2, Bst. e.
 
 eingefügt
 
@@ -3271,7 +3296,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 25b Abs. 2, lit. f.
+§ 25b Abs. 2, Bst. f.
 
 eingefügt
 
@@ -3331,7 +3356,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 27 Abs. 1, lit. d.
+§ 27 Abs. 1, Bst. d.
 
 aufgehoben
 
@@ -3341,7 +3366,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 27 Abs. 1, lit. e.
+§ 27 Abs. 1, Bst. e.
 
 geändert
 
@@ -3351,7 +3376,7 @@ GS 2022.080
 
 01.01.2023
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 geändert
 
@@ -3361,7 +3386,7 @@ GS 2022.093
 
 01.01.2023
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 geändert
 
@@ -3371,7 +3396,7 @@ GS 2022.093
 
 01.01.2023
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 geändert
 
@@ -3381,7 +3406,7 @@ GS 2022.093
 
 01.01.2023
 
-§ 9 Abs. 1, lit. d.
+§ 9 Abs. 1, Bst. d.
 
 geändert
 
@@ -3391,7 +3416,7 @@ GS 2022.093
 
 01.01.2023
 
-§ 9 Abs. 1, lit. e.
+§ 9 Abs. 1, Bst. e.
 
 geändert
 
@@ -3401,7 +3426,7 @@ GS 2022.093
 
 01.01.2023
 
-§ 9 Abs. 1, lit. f.
+§ 9 Abs. 1, Bst. f.
 
 geändert
 
@@ -3471,7 +3496,7 @@ GS 2022.093
 
 01.04.2023
 
-§ 16 Abs. 2, lit. a.
+§ 16 Abs. 2, Bst. a.
 
 geändert
 
@@ -3481,7 +3506,7 @@ GS 2022.093
 
 01.04.2023
 
-§ 16 Abs. 2, lit. b.
+§ 16 Abs. 2, Bst. b.
 
 geändert
 
@@ -3491,7 +3516,7 @@ GS 2022.093
 
 01.04.2023
 
-§ 16 Abs. 2, lit. c.
+§ 16 Abs. 2, Bst. c.
 
 geändert
 
@@ -3501,7 +3526,7 @@ GS 2022.093
 
 01.04.2023
 
-§ 16 Abs. 2, lit. d.
+§ 16 Abs. 2, Bst. d.
 
 geändert
 
@@ -3511,7 +3536,7 @@ GS 2022.093
 
 01.04.2023
 
-§ 16 Abs. 2, lit. e.
+§ 16 Abs. 2, Bst. e.
 
 geändert
 
@@ -3533,7 +3558,7 @@ GS 34.0262
 
 850.11
 
-24
+25
 Beschluss
 
 Inkraft seit
@@ -3574,13 +3599,43 @@ geändert
 
 GS 2022.093
 
+12.12.2023
+
+01.01.2024
+
+Ingress
+
+geändert
+
+GS 2023.086
+
+12.12.2023
+
+01.01.2024
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2023.086
+
+12.12.2023
+
+01.01.2024
+
+§ 14 Abs. 2
+
+geändert
+
+GS 2023.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
 
 850.11
 
-25
+26
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3622,6 +3677,16 @@ Ingress
 geändert
 
 GS 2015.072
+
+Ingress
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.086
 
 § 2 Abs. 2
 
@@ -3743,7 +3808,7 @@ geändert
 
 GS 37.604
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 24.11.2015
 
@@ -3753,7 +3818,7 @@ geändert
 
 GS 2015.072
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 12.05.2020
 
@@ -3763,7 +3828,7 @@ geändert
 
 GS 2020.043
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 29.11.2022
 
@@ -3773,7 +3838,7 @@ geändert
 
 GS 2022.093
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 24.11.2015
 
@@ -3783,7 +3848,7 @@ geändert
 
 GS 2015.072
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 12.05.2020
 
@@ -3793,7 +3858,7 @@ geändert
 
 GS 2020.043
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 29.11.2022
 
@@ -3803,7 +3868,7 @@ geändert
 
 GS 2022.093
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 24.11.2015
 
@@ -3813,7 +3878,7 @@ geändert
 
 GS 2015.072
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 12.05.2020
 
@@ -3823,7 +3888,7 @@ geändert
 
 GS 2020.043
 
-§ 9 Abs. 1, lit. c.
+§ 9 Abs. 1, Bst. c.
 
 29.11.2022
 
@@ -3833,7 +3898,7 @@ geändert
 
 GS 2022.093
 
-§ 9 Abs. 1, lit. d.
+§ 9 Abs. 1, Bst. d.
 
 24.11.2015
 
@@ -3843,7 +3908,7 @@ geändert
 
 GS 2015.072
 
-§ 9 Abs. 1, lit. d.
+§ 9 Abs. 1, Bst. d.
 
 12.05.2020
 
@@ -3853,7 +3918,7 @@ geändert
 
 GS 2020.043
 
-§ 9 Abs. 1, lit. d.
+§ 9 Abs. 1, Bst. d.
 
 29.11.2022
 
@@ -3863,7 +3928,7 @@ geändert
 
 GS 2022.093
 
-§ 9 Abs. 1, lit. e.
+§ 9 Abs. 1, Bst. e.
 
 24.11.2015
 
@@ -3873,7 +3938,7 @@ geändert
 
 GS 2015.072
 
-§ 9 Abs. 1, lit. e.
+§ 9 Abs. 1, Bst. e.
 
 12.05.2020
 
@@ -3883,7 +3948,7 @@ geändert
 
 GS 2020.043
 
-§ 9 Abs. 1, lit. e.
+§ 9 Abs. 1, Bst. e.
 
 29.11.2022
 
@@ -3893,7 +3958,7 @@ geändert
 
 GS 2022.093
 
-§ 9 Abs. 1, lit. f.
+§ 9 Abs. 1, Bst. f.
 
 24.11.2015
 
@@ -3903,7 +3968,7 @@ geändert
 
 GS 2015.072
 
-§ 9 Abs. 1, lit. f.
+§ 9 Abs. 1, Bst. f.
 
 12.05.2020
 
@@ -3913,7 +3978,7 @@ geändert
 
 GS 2020.043
 
-§ 9 Abs. 1, lit. f.
+§ 9 Abs. 1, Bst. f.
 
 29.11.2022
 
@@ -3923,7 +3988,7 @@ geändert
 
 GS 2022.093
 
-§ 9 Abs. 1, lit. g.
+§ 9 Abs. 1, Bst. g.
 
 24.11.2015
 
@@ -3933,7 +3998,7 @@ aufgehoben
 
 GS 2015.072
 
-§ 9 Abs. 1, lit. h.
+§ 9 Abs. 1, Bst. h.
 
 24.11.2015
 
@@ -3963,23 +4028,13 @@ geändert
 
 GS 2015.072
 
-§ 9 Abs. 2bis
-
-24.11.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.072
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0262
 
 850.11
 
-26
+27
 Element
 
 Beschluss
@@ -3989,6 +4044,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 9 Abs. 2bis
+
+24.11.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.072
 
 § 9 Abs. 2bis
 
@@ -4160,7 +4225,7 @@ eingefügt
 
 GS 2015.072
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 27.09.2011
 
@@ -4170,7 +4235,7 @@ geändert
 
 GS 37.644
 
-§ 13 Abs. 1, lit. a.
+§ 13 Abs. 1, Bst. a.
 
 19.11.2013
 
@@ -4180,7 +4245,7 @@ geändert
 
 GS 38.301
 
-§ 13 Abs. 1, lit. b.
+§ 13 Abs. 1, Bst. b.
 
 24.10.2006
 
@@ -4200,6 +4265,16 @@ eingefügt
 
 GS 35.1011
 
+§ 14 Abs. 1
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.086
+
 § 14 Abs. 2
 
 26.05.2009
@@ -4209,6 +4284,16 @@ GS 35.1011
 geändert
 
 GS 36.1105
+
+§ 14 Abs. 2
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.086
 
 § 14 Abs. 3
 
@@ -4280,7 +4365,7 @@ geändert
 
 GS 2016.038
 
-§ 15 Abs. 1, lit. a.
+§ 15 Abs. 1, Bst. a.
 
 27.04.2010
 
@@ -4290,7 +4375,7 @@ geändert
 
 GS 37.66
 
-§ 15 Abs. 1, lit. cbis.
+§ 15 Abs. 1, Bst. cbis.
 
 19.11.2013
 
@@ -4300,7 +4385,7 @@ eingefügt
 
 GS 38.301
 
-§ 15 Abs. 1, lit. cbis.
+§ 15 Abs. 1, Bst. cbis.
 
 25.10.2022
 
@@ -4310,7 +4395,7 @@ geändert
 
 GS 2022.080
 
-§ 15 Abs. 1, lit. d.
+§ 15 Abs. 1, Bst. d.
 
 24.11.2015
 
@@ -4320,7 +4405,7 @@ geändert
 
 GS 2015.072
 
-§ 15 Abs. 1, lit. dbis.
+§ 15 Abs. 1, Bst. dbis.
 
 24.11.2015
 
@@ -4330,7 +4415,7 @@ eingefügt
 
 GS 2015.072
 
-§ 15 Abs. 1, lit. dter.
+§ 15 Abs. 1, Bst. dter.
 
 24.11.2015
 
@@ -4340,7 +4425,7 @@ eingefügt
 
 GS 2015.072
 
-§ 15 Abs. 1, lit. e.
+§ 15 Abs. 1, Bst. e.
 
 03.06.2003
 
@@ -4350,7 +4435,7 @@ aufgehoben
 
 GS 34.1067
 
-§ 15 Abs. 1, lit. i.
+§ 15 Abs. 1, Bst. i.
 
 24.11.2015
 
@@ -4360,43 +4445,13 @@ geändert
 
 GS 2015.072
 
-§ 15 Abs. 1, lit. k.
+§ 15 Abs. 1, Bst. k.
 
 24.11.2015
 
 01.01.2016
 
 geändert
-
-GS 2015.072
-
-§ 15 Abs. 1, lit. k.
-
-25.10.2022
-
-01.01.2023
-
-geändert
-
-GS 2022.080
-
-§ 15 Abs. 1, lit. l
-
-24.11.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.072
-
-§ 15 Abs. 1, lit. m.
-
-24.11.2015
-
-01.01.2016
-
-eingefügt
 
 GS 2015.072
 
@@ -4406,7 +4461,7 @@ GS 34.0262
 
 850.11
 
-27
+28
 Element
 
 Beschluss
@@ -4416,6 +4471,36 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 15 Abs. 1, Bst. k.
+
+25.10.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.080
+
+§ 15 Abs. 1, Bst. l
+
+24.11.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.072
+
+§ 15 Abs. 1, Bst. m.
+
+24.11.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.072
 
 § 15 Abs. 2
 
@@ -4467,7 +4552,7 @@ aufgehoben
 
 GS 2022.093
 
-§ 16 Abs. 1, lit. a.
+§ 16 Abs. 1, Bst. a.
 
 06.09.2005
 
@@ -4477,7 +4562,7 @@ geändert
 
 GS 35.654
 
-§ 16 Abs. 1, lit. b.
+§ 16 Abs. 1, Bst. b.
 
 06.09.2005
 
@@ -4487,7 +4572,7 @@ geändert
 
 GS 35.654
 
-§ 16 Abs. 1, lit. d.
+§ 16 Abs. 1, Bst. d.
 
 19.11.2013
 
@@ -4507,7 +4592,7 @@ geändert
 
 GS 2015.072
 
-§ 16 Abs. 2, lit. a.
+§ 16 Abs. 2, Bst. a.
 
 24.11.2015
 
@@ -4517,7 +4602,7 @@ geändert
 
 GS 2015.072
 
-§ 16 Abs. 2, lit. a.
+§ 16 Abs. 2, Bst. a.
 
 29.11.2022
 
@@ -4527,7 +4612,7 @@ geändert
 
 GS 2022.093
 
-§ 16 Abs. 2, lit. b.
+§ 16 Abs. 2, Bst. b.
 
 24.11.2015
 
@@ -4537,7 +4622,7 @@ geändert
 
 GS 2015.072
 
-§ 16 Abs. 2, lit. b.
+§ 16 Abs. 2, Bst. b.
 
 29.11.2022
 
@@ -4547,7 +4632,7 @@ geändert
 
 GS 2022.093
 
-§ 16 Abs. 2, lit. c.
+§ 16 Abs. 2, Bst. c.
 
 24.11.2015
 
@@ -4557,7 +4642,7 @@ geändert
 
 GS 2015.072
 
-§ 16 Abs. 2, lit. c.
+§ 16 Abs. 2, Bst. c.
 
 29.11.2022
 
@@ -4567,7 +4652,7 @@ geändert
 
 GS 2022.093
 
-§ 16 Abs. 2, lit. d.
+§ 16 Abs. 2, Bst. d.
 
 24.11.2015
 
@@ -4577,7 +4662,7 @@ geändert
 
 GS 2015.072
 
-§ 16 Abs. 2, lit. d.
+§ 16 Abs. 2, Bst. d.
 
 29.11.2022
 
@@ -4587,7 +4672,7 @@ geändert
 
 GS 2022.093
 
-§ 16 Abs. 2, lit. e.
+§ 16 Abs. 2, Bst. e.
 
 24.11.2015
 
@@ -4597,7 +4682,7 @@ geändert
 
 GS 2015.072
 
-§ 16 Abs. 2, lit. e.
+§ 16 Abs. 2, Bst. e.
 
 29.11.2022
 
@@ -4667,7 +4752,7 @@ eingefügt
 
 GS 2015.072
 
-§ 17a Abs. 1, lit. i.
+§ 17a Abs. 1, Bst. i.
 
 25.10.2022
 
@@ -4677,7 +4762,7 @@ geändert
 
 GS 2022.080
 
-§ 17a Abs. 1, lit. ibis
+§ 17a Abs. 1, Bst. ibis
 
 25.10.2022
 
@@ -4797,6 +4882,23 @@ geändert
 
 GS 2022.093
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+29
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 19
 
 16.10.2007
@@ -4826,23 +4928,6 @@ GS 37.66
 eingefügt
 
 GS 2018.080
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-850.11
-
-28
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 20 Abs. 3
 
@@ -4894,7 +4979,7 @@ geändert
 
 GS 2020.090
 
-§ 21 Abs. 1, lit. a.
+§ 21 Abs. 1, Bst. a.
 
 17.11.2020
 
@@ -4904,7 +4989,7 @@ aufgehoben
 
 GS 2020.090
 
-§ 21 Abs. 1, lit. b.
+§ 21 Abs. 1, Bst. b.
 
 17.11.2020
 
@@ -4914,7 +4999,7 @@ aufgehoben
 
 GS 2020.090
 
-§ 21 Abs. 1, lit. c.
+§ 21 Abs. 1, Bst. c.
 
 17.11.2020
 
@@ -4924,7 +5009,7 @@ aufgehoben
 
 GS 2020.090
 
-§ 21 Abs. 1, lit. d.
+§ 21 Abs. 1, Bst. d.
 
 17.11.2020
 
@@ -4934,7 +5019,7 @@ aufgehoben
 
 GS 2020.090
 
-§ 21 Abs. 1, lit. e.
+§ 21 Abs. 1, Bst. e.
 
 16.10.2007
 
@@ -4944,7 +5029,7 @@ geändert
 
 GS 36.308
 
-§ 21 Abs. 1, lit. e.
+§ 21 Abs. 1, Bst. e.
 
 17.11.2020
 
@@ -5204,7 +5289,7 @@ geändert
 
 GS 2015.072
 
-§ 24 Abs. 1, lit. a.
+§ 24 Abs. 1, Bst. a.
 
 24.11.2015
 
@@ -5214,7 +5299,7 @@ aufgehoben
 
 GS 2015.072
 
-§ 24 Abs. 1, lit. b.
+§ 24 Abs. 1, Bst. b.
 
 24.11.2015
 
@@ -5223,6 +5308,23 @@ GS 2015.072
 aufgehoben
 
 GS 2015.072
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 24 Abs. 2
 
@@ -5244,7 +5346,7 @@ geändert
 
 GS 2015.072
 
-§ 24 Abs. 2, lit. a.
+§ 24 Abs. 2, Bst. a.
 
 24.11.2015
 
@@ -5254,24 +5356,7 @@ aufgehoben
 
 GS 2015.072
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-850.11
-
-29
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 24 Abs. 2, lit. b.
+§ 24 Abs. 2, Bst. b.
 
 24.11.2015
 
@@ -5321,7 +5406,7 @@ eingefügt
 
 GS 2015.072
 
-§ 24 Abs. 5, lit. a., 1.
+§ 24 Abs. 5, Bst. a., 1.
 
 25.10.2022
 
@@ -5331,7 +5416,7 @@ geändert
 
 GS 2022.080
 
-§ 24 Abs. 5, lit. a., 2.
+§ 24 Abs. 5, Bst. a., 2.
 
 25.10.2022
 
@@ -5341,7 +5426,7 @@ geändert
 
 GS 2022.080
 
-§ 24 Abs. 5, lit. a., 3.
+§ 24 Abs. 5, Bst. a., 3.
 
 25.10.2022
 
@@ -5351,7 +5436,7 @@ geändert
 
 GS 2022.080
 
-§ 24 Abs. 5, lit. a., 4.
+§ 24 Abs. 5, Bst. a., 4.
 
 25.10.2022
 
@@ -5361,7 +5446,7 @@ geändert
 
 GS 2022.080
 
-§ 24 Abs. 5, lit. a., 5.
+§ 24 Abs. 5, Bst. a., 5.
 
 25.10.2022
 
@@ -5371,7 +5456,7 @@ geändert
 
 GS 2022.080
 
-§ 24 Abs. 5, lit. a., 6.
+§ 24 Abs. 5, Bst. a., 6.
 
 25.10.2022
 
@@ -5381,7 +5466,7 @@ eingefügt
 
 GS 2022.080
 
-§ 24 Abs. 5, lit. a., 7.
+§ 24 Abs. 5, Bst. a., 7.
 
 25.10.2022
 
@@ -5391,7 +5476,7 @@ eingefügt
 
 GS 2022.080
 
-§ 24 Abs. 5, lit. a., 8.
+§ 24 Abs. 5, Bst. a., 8.
 
 25.10.2022
 
@@ -5401,7 +5486,7 @@ eingefügt
 
 GS 2022.080
 
-§ 24 Abs. 5, lit. a., 9.
+§ 24 Abs. 5, Bst. a., 9.
 
 25.10.2022
 
@@ -5411,7 +5496,7 @@ eingefügt
 
 GS 2022.080
 
-§ 24 Abs. 5, lit. a., 10.
+§ 24 Abs. 5, Bst. a., 10.
 
 25.10.2022
 
@@ -5431,7 +5516,7 @@ eingefügt
 
 GS 2015.072
 
-§ 24 Abs. 6, lit. a.
+§ 24 Abs. 6, Bst. a.
 
 25.10.2022
 
@@ -5441,7 +5526,7 @@ geändert
 
 GS 2022.080
 
-§ 24 Abs. 6, lit. b.
+§ 24 Abs. 6, Bst. b.
 
 25.10.2022
 
@@ -5631,7 +5716,7 @@ geändert
 
 GS 2022.080
 
-§ 25b Abs. 2, lit. a.
+§ 25b Abs. 2, Bst. a.
 
 25.10.2022
 
@@ -5641,43 +5726,13 @@ geändert
 
 GS 2022.080
 
-§ 25b Abs. 2, lit. b.
+§ 25b Abs. 2, Bst. b.
 
 25.10.2022
 
 01.01.2023
 
 geändert
-
-GS 2022.080
-
-§ 25b Abs. 2, lit. c.
-
-25.10.2022
-
-01.01.2023
-
-eingefügt
-
-GS 2022.080
-
-§ 25b Abs. 2, lit. d.
-
-25.10.2022
-
-01.01.2023
-
-eingefügt
-
-GS 2022.080
-
-§ 25b Abs. 2, lit. e.
-
-25.10.2022
-
-01.01.2023
-
-eingefügt
 
 GS 2022.080
 
@@ -5687,7 +5742,7 @@ GS 34.0262
 
 850.11
 
-30
+31
 Element
 
 Beschluss
@@ -5698,7 +5753,37 @@ Wirkung
 
 Publiziert mit
 
-§ 25b Abs. 2, lit. f.
+§ 25b Abs. 2, Bst. c.
+
+25.10.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.080
+
+§ 25b Abs. 2, Bst. d.
+
+25.10.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.080
+
+§ 25b Abs. 2, Bst. e.
+
+25.10.2022
+
+01.01.2023
+
+eingefügt
+
+GS 2022.080
+
+§ 25b Abs. 2, Bst. f.
 
 25.10.2022
 
@@ -5868,7 +5953,7 @@ geändert
 
 GS 2015.072
 
-§ 27 Abs. 1, lit. a.
+§ 27 Abs. 1, Bst. a.
 
 24.11.2015
 
@@ -5878,7 +5963,7 @@ eingefügt
 
 GS 2015.072
 
-§ 27 Abs. 1, lit. a.
+§ 27 Abs. 1, Bst. a.
 
 10.01.2017
 
@@ -5888,7 +5973,7 @@ aufgehoben
 
 GS 2017.002
 
-§ 27 Abs. 1, lit. b.
+§ 27 Abs. 1, Bst. b.
 
 24.11.2015
 
@@ -5898,7 +5983,7 @@ eingefügt
 
 GS 2015.072
 
-§ 27 Abs. 1, lit. b.
+§ 27 Abs. 1, Bst. b.
 
 10.01.2017
 
@@ -5908,7 +5993,7 @@ aufgehoben
 
 GS 2017.002
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 24.11.2015
 
@@ -5918,7 +6003,7 @@ eingefügt
 
 GS 2015.072
 
-§ 27 Abs. 1, lit. c.
+§ 27 Abs. 1, Bst. c.
 
 10.01.2017
 
@@ -5928,7 +6013,7 @@ aufgehoben
 
 GS 2017.002
 
-§ 27 Abs. 1, lit. d.
+§ 27 Abs. 1, Bst. d.
 
 24.11.2015
 
@@ -5938,7 +6023,7 @@ eingefügt
 
 GS 2015.072
 
-§ 27 Abs. 1, lit. d.
+§ 27 Abs. 1, Bst. d.
 
 25.10.2022
 
@@ -5948,7 +6033,7 @@ aufgehoben
 
 GS 2022.080
 
-§ 27 Abs. 1, lit. e.
+§ 27 Abs. 1, Bst. e.
 
 24.11.2015
 
@@ -5958,7 +6043,7 @@ eingefügt
 
 GS 2015.072
 
-§ 27 Abs. 1, lit. e.
+§ 27 Abs. 1, Bst. e.
 
 10.01.2017
 
@@ -5968,7 +6053,7 @@ geändert
 
 GS 2017.002
 
-§ 27 Abs. 1, lit. e.
+§ 27 Abs. 1, Bst. e.
 
 25.10.2022
 
@@ -5988,7 +6073,7 @@ aufgehoben
 
 GS 2015.072
 
-§ 27 Abs. 2, lit. a.bis
+§ 27 Abs. 2, Bst. a.bis
 
 03.06.2003
 
@@ -5998,7 +6083,7 @@ eingefügt
 
 GS 34.1067
 
-§ 27 Abs. 2, lit. a.ter
+§ 27 Abs. 2, Bst. a.ter
 
 03.06.2003
 
@@ -6008,7 +6093,7 @@ eingefügt
 
 GS 34.1067
 
-§ 27 Abs. 2, lit. a4.
+§ 27 Abs. 2, Bst. a4.
 
 19.11.2013
 
@@ -6078,6 +6163,23 @@ geändert
 
 GS 2015.072
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0262
+
+850.11
+
+32
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 30 Abs. 1
 
 10.01.2017
@@ -6107,23 +6209,6 @@ GS 2017.002
 geändert
 
 GS 2017.002
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0262
-
-850.11
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 31a
 
