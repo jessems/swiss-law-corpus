@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "552.5"
 title: "Kantonale Sprengstoffverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/552.5-115.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/552.5-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22126"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -35,11 +35,11 @@ Der Vollzug der Bestimmungen über pyrotechnische Gegenstände für Vergnügungs
 Fabrikationsbetriebe für Sprengmittel und pyrotechnische Gegenstände, einschliesslich Herstellerlager, die sich auf dem Betriebsareal befinden, werden wie folgt überwacht:
 
 - a. im Bereich des Brandschutzes durch die Kantonale Feuerpolizei,
-- b. in den übrigen Bereichen durch das Amt für Wirtschaft und Arbeit.
+- b. in den übrigen Bereichen durch das Amt für Wirtschaft[^7].
 
 ###### § 6 Arbeitnehmerschutz (Art. 23 SprstG)
 
-Im Bereich des Arbeitnehmerschutzes werden die Betriebe und Unternehmen vom Amt für Wirtschaft und Arbeit überwacht. Dieses arbeitet dabei mit der Schweizerischen Unfallversicherungsanstalt zusammen.
+Im Bereich des Arbeitnehmerschutzes werden die Betriebe und Unternehmen vom Amt für Wirtschaft[^7] überwacht. Dieses arbeitet dabei mit der Schweizerischen Unfallversicherungsanstalt zusammen.
 
 ###### § 7 Zuverlässigkeitsbescheinigungen (Art. 55 Abs. 1 SprstV)
 
@@ -65,3 +65,4 @@ Die Strafverfolgung von Übertretungen des Sprengstoffrechts des Bundes obliegt 
 [^4]: SR 941.411.
 [^5]: LS 861.1 ff.
 [^6]: Aufgehoben durch RRB vom 7. Juli 2021 (OS 76, 397; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^7]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 549; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
