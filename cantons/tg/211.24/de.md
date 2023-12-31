@@ -1,21 +1,23 @@
 ---
 jurisdiction: "TG"
 number: "211.24"
-title: "Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz"
+title: "Kindes- und Erwachsenenschutzverordnung"
 lang: "de"
-version: "2023-06-17"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/2666/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/2823/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18547"
 format: "lexwork"
 ---
 
 211.24
 
-Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz
+Kindes- und Erwachsenenschutzverordnung \*
 
-(Kindes- und Erwachsenenschutzverordnung, KESV)
+(KESV)
 
-vom 22.10.2012 (Stand 17.06.2023)
+vom 22.10.2012 (Stand 01.01.2024)
+
+Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a Abs. 2, § 16d Abs. 2, § 51 und § 83 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB)[^1].
 
 # 1. Organisation der Kindes- und Erwachsenenschutzbehörden
 
@@ -157,7 +159,7 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 <sup>3</sup> Praktikantinnen und Praktikanten unterstehen dem Amtsgeheimnis; sie sind auf die entsprechenden Pflichten ausdrücklich aufmerksam zu machen.
 
-<sup>4</sup> Für Volontariate gilt § 88 der Verordnung über die Zivil- und Strafrechtspflege (ZSRV)[^1] sinngemäss.
+<sup>4</sup> Für Volontariate gilt § 88 der Verordnung über die Zivil- und Strafrechtspflege (ZSRV)[^2] sinngemäss.
 
 ###### § 16 Erfahrungsaustausch
 
@@ -185,7 +187,7 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 ###### § 19 Ausstand
 
-<sup>1</sup> Für die Mitglieder sowie die Mitarbeiterinnen und Mitarbeiter der Kindes- und Erwachsenenschutzbehörde gelten die Ausstandsregeln gemäss der Zivilprozessordnung (ZPO)[^2].
+<sup>1</sup> Für die Mitglieder sowie die Mitarbeiterinnen und Mitarbeiter der Kindes- und Erwachsenenschutzbehörde gelten die Ausstandsregeln gemäss der Zivilprozessordnung (ZPO)[^3].
 
 <sup>2</sup> Die Mitwirkung in einem früheren Verfahren der Kindes- und Erwachsenenschutzbehörde bildet für sich allein keinen Ausstandsgrund.
 
@@ -261,7 +263,7 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 ###### § 29 Anwendbares Recht
 
-<sup>1</sup> Für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor der Beschwerdeinstanz finden die Bestimmungen des Zivilgesetzbuchs (ZGB)[^3] und des Einführungsgesetzes zum Zivilgesetzbuch (EG ZGB)[^4] Anwendung. Sinngemäss gelten ausserdem, soweit keine besonderen Vorschriften bestehen, die Bestimmungen der ZPO[^5], des Gesetzes über die Zivil- und Strafrechtspflege (ZSRG)[^6] und der ZSRV[^7].
+<sup>1</sup> Für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor der Beschwerdeinstanz finden die Bestimmungen des Zivilgesetzbuchs (ZGB)[^4] und des Einführungsgesetzes zum Zivilgesetzbuch (EG ZGB)[^5] Anwendung. Sinngemäss gelten ausserdem, soweit keine besonderen Vorschriften bestehen, die Bestimmungen der ZPO[^6], des Gesetzes über die Zivil- und Strafrechtspflege (ZSRG)[^7] und der ZSRV[^8].
 
 <sup>2</sup> Insbesondere finden sinngemässe Anwendung die Bestimmungen über:
 
@@ -314,7 +316,7 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 ###### § 36 Information von Gerichten und anderen Behörden
 
-<sup>1</sup> Soweit keine besonderen Vorschriften bestehen, richtet sich die Auskunftserteilung und die Gewährung der Einsicht in Entscheide und Akten gegenüber Gerichten und Verwaltungsbehörden sinngemäss nach § 24 ff. der Verordnung des Obergerichts über die Information in Zivil- und Strafgerichtsverfahren und die Akteneinsicht durch Dritte (Informationsverordnung)[^8]. \*
+<sup>1</sup> Soweit keine besonderen Vorschriften bestehen, richtet sich die Auskunftserteilung und die Gewährung der Einsicht in Entscheide und Akten gegenüber Gerichten und Verwaltungsbehörden sinngemäss nach § 24 ff. der Verordnung des Obergerichts über die Information in Zivil- und Strafgerichtsverfahren und die Akteneinsicht durch Dritte (Informationsverordnung)[^9]. \*
 
 ## 2.2 Verfahren vor der Kindes- und Erwachsenenschutzbehörde
 
@@ -389,14 +391,14 @@ vom 22.10.2012 (Stand 17.06.2023)
 - 27. Antrag auf Verschollenerklärung (Art. 550 ZGB)
 - 28. Anordnung der Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB)
 - 29. \* …
-- 30. \* Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52f<sup>bis</sup> der Verordnung über die Alters- und Hinterlassenenversicherung[^9])
+- 30. \* Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52f<sup>bis</sup> der Verordnung über die Alters- und Hinterlassenenversicherung[^10])
 - 31. \* Antrag zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 lit. b ZPO)
 
 ###### § 40 Angeordnete Vertretung
 
 <sup>1</sup> Die Verfahrensleitung der Kindes- und Erwachsenenschutzbehörde prüft von Amtes wegen, ob die betroffene Person oder das betroffene Kind im Verfahren vor der Behörde eine Vertreterin oder einen Vertreter benötigt.
 
-<sup>2</sup> Wird von Amtes wegen eine Vertretung eingesetzt, richtet sich deren Entschädigung bei Anwältinnen oder Anwälten nach § 13 Abs. 2 der Verordnung über den Anwaltstarif in Zivil- und Strafsachen[^10], bei anderen Personen nach dem Stundenansatz für Beiständinnen und Beistände. Die vorgesehene Entschädigung ist im Ernennungsentscheid zu regeln.
+<sup>2</sup> Wird von Amtes wegen eine Vertretung eingesetzt, richtet sich deren Entschädigung bei Anwältinnen oder Anwälten nach § 13 Abs. 2 der Verordnung über den Anwaltstarif in Zivil- und Strafsachen[^11], bei anderen Personen nach dem Stundenansatz für Beiständinnen und Beistände. Die vorgesehene Entschädigung ist im Ernennungsentscheid zu regeln.
 
 ###### § 41 Mitwirkungspflicht
 
@@ -602,14 +604,14 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 <sup>2</sup> Mitteilungen an Amtsstellen und an Drittpersonen können auf dem Korrespondenzweg oder mit Formular erfolgen, insbesondere in den Fällen von Art. 413 Abs. 3 und Art. 452 Abs. 2 ZGB sowie an: \*
 
-- 1. das Betreibungsamt gemäss Art. 68c und Art. 68d des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^11]
+- 1. das Betreibungsamt gemäss Art. 68c und Art. 68d des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^12]
 - 2. das Grundbuchamt gemäss Art. 395 Abs. 4 ZGB
 - 3. die Banken und andere Institute gemäss Art. 395 Abs. 3 ZGB
-- 4. \* das Zivilstandsamt gemäss Art. 449c ZGB und Art. 42 Abs. 1 lit. c der Zivilstandsverordnung[^12]
-- 5. das kantonale Migrationsamt gemäss Art. 82 Abs. 2 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)[^13]
-- 6. die Kantonale Ausweisstelle gemäss Art. 13 Abs. 1 lit. c des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (AwG)[^14]
-- 7. den zuständigen konsularischen Posten gemäss Art. 37 lit. b des Wiener Übereinkommens über die konsularischen Beziehungen[^15]
-- 8. die Zentrale Ausgleichskasse gemäss Art. 18c der Verordnung über die Familienzulagen (FamZV)[^16]
+- 4. \* das Zivilstandsamt gemäss Art. 449c ZGB und Art. 42 Abs. 1 lit. c der Zivilstandsverordnung[^13]
+- 5. das kantonale Migrationsamt gemäss Art. 82 Abs. 2 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)[^14]
+- 6. die Kantonale Ausweisstelle gemäss Art. 13 Abs. 1 lit. c des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (AwG)[^15]
+- 7. den zuständigen konsularischen Posten gemäss Art. 37 lit. b des Wiener Übereinkommens über die konsularischen Beziehungen[^16]
+- 8. die Zentrale Ausgleichskasse gemäss Art. 18c der Verordnung über die Familienzulagen (FamZV)[^17]
 - 9. \* die Sozialen Dienste der Politischen Gemeinde, in welcher die betroffene Person ihren Wohnsitz oder Aufenthalt hat, soweit es um die Anordnung und Aufhebung von Massnahmen oder um den Verzicht auf Massnahmen geht
 - 10. \* die zuständige Schulbehörde, wenn durch den Entscheid schulpflichtige Kinder betroffen sind und diese Behörde vom Entscheid Kenntnis haben muss
 - 11.–12. \* …
@@ -763,11 +765,11 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 ###### § 77a \* Verfahren
 
-<sup>1</sup> Ansprüche aus Art. 454 Abs. 1 bis Abs. 3 ZGB sind im Klageverfahren nach § 64 ff. des Gesetzes über die Verwaltungsrechtspflege (VRG)[^17] beim Verwaltungsgericht geltend zu machen. Es ist durch die Kindes- und Erwachsenenschutzbehörde kein Entscheid zu erlassen und das Beschwerdeverfahren steht nicht zur Verfügung.
+<sup>1</sup> Ansprüche aus Art. 454 Abs. 1 bis Abs. 3 ZGB sind im Klageverfahren nach § 64 ff. des Gesetzes über die Verwaltungsrechtspflege (VRG)[^18] beim Verwaltungsgericht geltend zu machen. Es ist durch die Kindes- und Erwachsenenschutzbehörde kein Entscheid zu erlassen und das Beschwerdeverfahren steht nicht zur Verfügung.
 
 ###### § 77b \* Regress
 
-<sup>1</sup> Ob Regress auf die fehlbare Beistandsperson nach Art. 454 Abs. 4 ZGB und § 9 des Verantwortlichkeitsgesetzes[^18] genommen wird, entscheidet der Kanton.
+<sup>1</sup> Ob Regress auf die fehlbare Beistandsperson nach Art. 454 Abs. 4 ZGB und § 9 des Verantwortlichkeitsgesetzes[^19] genommen wird, entscheidet der Kanton.
 
 # 3. Beistandschaften
 
@@ -817,7 +819,7 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 <sup>3</sup> Hat die Beiständin oder der Beistand das Inventar aufgenommen, gelten bei Mängeln des Inventars oder bei Verzug bei dessen Erstellung die Bestimmungen von § 86 sinngemäss.
 
-<sup>4</sup> Ordnet das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde ein öffentliches Inventar an, gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss, insbesondere die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung)[^19]. Das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde entscheidet anstelle der Einzelrichterin oder des Einzelrichters des Bezirksgerichts.
+<sup>4</sup> Ordnet das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde ein öffentliches Inventar an, gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss, insbesondere die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung)[^20]. Das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde entscheidet anstelle der Einzelrichterin oder des Einzelrichters des Bezirksgerichts.
 
 ###### § 83a \* Budget
 
@@ -881,7 +883,7 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 <sup>4</sup> Erfordert die Beistandschaft den Einsatz einer privaten Fachperson, kann diese nach den üblichen Ansätzen oder Berufstarifen entschädigt werden.
 
-<sup>5</sup> Spesen und Auslagen, wie insbesondere Fahrspesen für Besuche bei der betroffenen Person im Rahmen der persönlichen Fürsorge, sind zusätzlich zu ersetzen; die entsprechenden Kosten sind soweit möglich zu belegen. Massgebend für die Spesenansätze sind die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)[^20]. Bei geringem Spesenaufwand können pauschale Spesen von Fr. 100 bis Fr. 400 pro Jahr zugesprochen werden.
+<sup>5</sup> Spesen und Auslagen, wie insbesondere Fahrspesen für Besuche bei der betroffenen Person im Rahmen der persönlichen Fürsorge, sind zusätzlich zu ersetzen; die entsprechenden Kosten sind soweit möglich zu belegen. Massgebend für die Spesenansätze sind die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)[^21]. Bei geringem Spesenaufwand können pauschale Spesen von Fr. 100 bis Fr. 400 pro Jahr zugesprochen werden.
 
 <sup>6</sup> Wird die Tätigkeit als Beiständin oder Beistand in Erfüllung einer sittlichen Pflicht geleistet, kann die Entschädigung auf Spesen und Auslagen beschränkt werden.
 
@@ -961,7 +963,7 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 <sup>2</sup> Die betroffene Person kann für die Dauer der ambulanten Massnahmen oder der Nachbetreuung in sinngemässer Anwendung von Art. 432 ZGB eine Person ihres Vertrauens beiziehen. Der beigezogenen Person steht für ihre Tätigkeit keine Entschädigung zu.
 
-<sup>3</sup> Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Art. 128 ZPO Ordnungsbussen verhängen, nach Art. 292 des Strafgesetzbuchs (StGB)[^21] vorgehen oder nach vorgängiger Androhung die zwangsweise Vollstreckung anordnen.
+<sup>3</sup> Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Art. 128 ZPO Ordnungsbussen verhängen, nach Art. 292 des Strafgesetzbuchs (StGB)[^22] vorgehen oder nach vorgängiger Androhung die zwangsweise Vollstreckung anordnen.
 
 <sup>4</sup> Die Anordnung von ambulanten Massnahmen oder von Massnahmen zur Nachbetreuung ist in der Regel auf die Dauer von zwei Jahren zu beschränken; sie kann jeweils für höchstens zwei Jahre verlängert werden.
 
@@ -989,7 +991,7 @@ vom 22.10.2012 (Stand 17.06.2023)
 
 ###### § 102a \* Zuständigkeit
 
-<sup>1</sup> Für die Aufgaben gemäss Art. 6 bis Art. 8 des Bundesgesetzes über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)[^22] ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person zuständig. Art. 442 Abs. 1 ZGB findet sinngemässe Anwendung.
+<sup>1</sup> Für die Aufgaben gemäss Art. 6 bis Art. 8 des Bundesgesetzes über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)[^23] ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person zuständig. Art. 442 Abs. 1 ZGB findet sinngemässe Anwendung.
 
 ###### § 102b \* Meldungen
 
@@ -1014,22 +1016,28 @@ vom 22.10.2012 (Stand 17.06.2023)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 22.10.2012 | 01.01.2013 | Erstfassung | 45/2012 |
+| Erlasstitel | 11.07.2024 | 01.01.2024 | geändert | 32/2024​ |
 | § 1 Abs. 1, 1. | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 1 Abs. 1, 2. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
 | § 1 Abs. 1, 2. | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 1 Abs. 1, 3. | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 1 Abs. 1, 3. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 1 Abs. 1, 3. | 11.07.2024 | 01.01.2024 | geändert | 32/2024​ |
 | § 1 Abs. 1, 4. | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 1 Abs. 1, 5. | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 2 Abs. 1, 1. | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 2 Abs. 1, 1. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 2 Abs. 1, 1. | 11.07.2024 | 01.01.2024 | geändert | 32/2024​ |
 | § 2 Abs. 1, 2. | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 2 Abs. 1, 2. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
 | § 2 Abs. 1, 2. | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
+| § 2 Abs. 1, 2. | 11.07.2024 | 01.01.2024 | geändert | 32/2024​ |
 | § 2 Abs. 1, 3. | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 2 Abs. 1, 3. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 2 Abs. 1, 3. | 11.07.2024 | 01.01.2024 | geändert | 32/2024​ |
 | § 2 Abs. 1, 4. | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 2 Abs. 1, 4. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 2 Abs. 1, 4. | 11.07.2024 | 01.01.2024 | geändert | 32/2024​ |
 | § 2 Abs. 1, 5. | 23.08.2018 | 01.10.2018 | geändert | 38/2018 |
 | § 2 Abs. 1, 5. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
 | § 2a | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
@@ -1172,25 +1180,26 @@ vom 22.10.2012 (Stand 17.06.2023)
 | § 103 | 21.04.2016 | 01.06.2016 | aufgehoben | 20/2016 |
 | § 105 | 21.03.2023 | 01.04.2023 | aufgehoben | 14/2023 |
 
-[^1]: RB 271.11
-[^2]: SR 272
-[^3]: SR 210
-[^4]: RB 210.1
-[^5]: SR 272
-[^6]: RB 271.1
-[^7]: RB 271.11
-[^8]: RB 271.31
-[^9]: SR 831.101
-[^10]: RB 176.31
-[^11]: SR 281.1
-[^12]: SR 211.112.2
-[^13]: SR 142.201
-[^14]: SR 143.1
-[^15]: SR 0.191.02
-[^16]: SR 836.21
-[^17]: RB 170.1
-[^18]: RB 170.3
-[^19]: RB 211.34
-[^20]: RB 177.112
-[^21]: SR 311.0
-[^22]: SR 211.111.1
+[^1]: RB 210.1
+[^2]: RB 271.11
+[^3]: SR 272
+[^4]: SR 210
+[^5]: RB 210.1
+[^6]: SR 272
+[^7]: RB 271.1
+[^8]: RB 271.11
+[^9]: RB 271.31
+[^10]: SR 831.101
+[^11]: RB 176.31
+[^12]: SR 281.1
+[^13]: SR 211.112.2
+[^14]: SR 142.201
+[^15]: SR 143.1
+[^16]: SR 0.191.02
+[^17]: SR 836.21
+[^18]: RB 170.1
+[^19]: RB 170.3
+[^20]: RB 211.34
+[^21]: RB 177.112
+[^22]: SR 311.0
+[^23]: SR 211.111.1
