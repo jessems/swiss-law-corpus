@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225027/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Januar 2023)
+Vom 13. Dezember 2005 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
 Gemeindesteuern (Steuergesetz),
@@ -436,7 +436,7 @@ können steuerfreie Rücklagen für Zwecke der wissenschaftlichen oder technisch
 Die Bildung von steuerfreien Rücklagen setzt eine ordnungsgemäss geführte
 Buchhaltung voraus. Die Rücklagen für Forschung und die Rücklagen für
 Betriebsumstellungen und Betriebsumstrukturierungen sind in der Bilanz offen
-und gesondert unter den Passiven auszuweisen und gelten, soweit sie steuer lich zulässig sind, nicht als steuerbares Vermögen oder Eigenkapital.
+und gesondert unter den Passiven auszuweisen und gelten, soweit sie steuerlich zulässig sind, nicht als steuerbares Vermögen oder Eigenkapital.
 3
 Rücklagen für Forschung sind zulässig, wenn tatsächlich Forschungsarbeiten
 (Grundlagenforschung und angewandte Forschung) betrieben werden. Im einzelnen Geschäftsjahr können Forschungsrücklagen bis höchstens 20 % des
@@ -646,7 +646,7 @@ Die gesamthaft zu besteuernden Personengemeinschaften und Vermögensmassen ohne 
 5
 Das Personal der Schiffahrt, welches gemäss Doppelbesteuerungsabkommen im Kanton der Steuerpflicht unterliegt, ist im Zusammenhang mit der
 Schiffahrtsunternehmung durch die kantonale Steuerverwaltung zu veranlagen.
-Die Veranlagung von Mitgliedern des diplomatischen Corps sowie von im Aus land wohnhaften Personen, die im Dienste eines Bundesbetriebes sind, erfolgt
+Die Veranlagung von Mitgliedern des diplomatischen Corps sowie von im Ausland wohnhaften Personen, die im Dienste eines Bundesbetriebes sind, erfolgt
 in Verbindung mit den eidgenössischen Instanzen durch die kantonale Steuerverwaltung.
 6
 Gesuche um Verlängerung der Frist für die Abgabe der Steuererklärung sind
@@ -696,7 +696,10 @@ Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
 Vergütung für Veranlagung (§ 107a StG)
 1
 Die Vergütung gemäss § 107a des Steuergesetzes2) für die Einschätzung der
-Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 30.– pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen der Steuerperioden 2021 und 2022. *
+Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 35.– pro veranlagte steuerpflichtige Person und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen in den Kalenderjahren 2024 und 2025. *
+2
+Für die Bearbeitung der Steuererklärungen im Kalenderjahr 2023 beträgt die
+Vergütung CHF 30.–. *
 § 15
 
 Katasterschätzung, Zonenkategorien, Ertragswertlimiten
@@ -743,14 +746,6 @@ Weiden
 10–15 Rp.
 5–10 Rp.
 
-§ 16
-Katasterschätzung, Wertschriften (§ 121 Abs. 4 StG)
-1
-Verkehrswert und Ertragswert von Grund und Boden sind wie folgt zu gewichten:
-a.
-6/7 Verkehrswert und 1/7 Ertragswert: Sehr gut verwertbares, vollständig
-erschlossenes Land an bevorzugter Lage, sehr hohe Nutzungsintensität
-bei Vorhandensein gewerblicher oder industrieller Bauten.
 2) SGS 331
 
 * Änderungstabellen am Schluss des Erlasses
@@ -761,29 +756,32 @@ GS 35.0784
 
 331.11
 
+§ 16
+Katasterschätzung, Wertschriften (§ 121 Abs. 4 StG)
+1
+Verkehrswert und Ertragswert von Grund und Boden sind wie folgt zu gewichten:
+a.
+6/7 Verkehrswert und 1/7 Ertragswert: Sehr gut verwertbares, vollständig
+erschlossenes Land an bevorzugter Lage, sehr hohe Nutzungsintensität
+bei Vorhandensein gewerblicher oder industrieller Bauten.
 b.
-
 5/7 Verkehrswert und 2/7 Ertragswert: Gut verwertbares, vollständig
 erschlossenes Land an guter Lage, hohe Nutzungsintensität bei Vorhandensein gewerblicher oder industrieller Bauten.
+c.
 4/7 Verkehrswert und 3/7 Ertragswert: Teilweise erschlossenes Land an
 guter Lage, durchschnittliche Ertragsintensität bei Vorhandensein
 gewerblicher oder industrieller Bauten.
+d.
 3/7 Verkehrswert und 4/7 Ertragswert: Unerschlossenes Land im Baugebiet, schlechte Ertragsintensität bei Vorhandensein gewerblicher oder industrieller Bauten (Fabrikation sperriger Güter, grosse Deponieflächen
 und dergleichen).
+e.
 2/7 Verkehrswert und 5/7 Ertragswert: Unerschlossenes Land ausserhalb
 des engeren Baugebietes, aber innerhalb des generellen Kanalisationsprojektes, gewerblichen oder industriellen Zwecken dienendes Land mit
 sehr schlechter Ertragsintensität wie z. B. Reserveland.
+f.
 1/7 Verkehrswert und 6/7 Ertragswert: Unerschlossenes Land ausserhalb
 des generellen Kanalisationsprojektes, mit Bauverbot belegtes Land,
 Sonderfälle gewerblich oder industriell genutzten Landes mit extrem niedriger Ertragsintensität.
-
-c.
-d.
-
-e.
-
-f.
-
 § 17
 
 Katasterschätzung; Limiten der gewerblich oder industriell genutzten Gebäude (§ 121 Abs. 4 StG)
@@ -806,7 +804,6 @@ Dies ergibt eine Spanne von 150–300 % des Brandlagers.
 3
 Bei gewerblichen und industriellen Bauten mit Wohnungen ist ein diesen Umstand in angemessener Weise berücksichtigender Zuschlag zum ordentlichen
 Mittelwert hinzuzurechnen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -848,14 +845,11 @@ Nebengebäude
 Transformatorenhäuschen und Kraftstatio- 225 %
 nen, öffentlichen Zwecken dienende Gebäude
 
-Altersklasse 2 (20–50
+Altersklasse 2 (20–50 Altersklasse 3 (über 50
+Jahre)
 Jahre)
 225–300 %
-
-Altersklasse 3 (über 50
-Jahre)
 180–255 %
-
 270–405 %
 360–420 %
 240–300 %
@@ -878,28 +872,28 @@ Gemeinden die Höchstsätze.
 Vergütungs- und Verzugszins (§§ 135a und 135b StG)
 1
 Der Vergütungszins beträgt: *
-a. * für das Kalenderjahr 2020
-0,2 %;
+a. * für das Kalenderjahr 2021
+0,20 %;
+b. * für das Kalenderjahr 2022
+0,20 %;
 *
-b.
-für das Kalenderjahr 2021
-0,2 %;
-c. * für das Kalenderjahr 2022
-0,2 %;
-d. * für das Kalenderjahr 2023
-0,2 %.
+c.
+für das Kalenderjahr 2023
+0,20 %;
+d. * für das Kalenderjahr 2024
+0,80 %.
 2
 Der Verzugszins beträgt: *
-a. * für das Kalenderjahr 2020
-6,0 %;
+a. * für das Kalenderjahr 2021
+5,00 %;
 *
 b.
-für das Kalenderjahr 2021
-5,0 %;
-c. * für das Kalenderjahr 2022
-5,0 %;
-d. * für das Kalenderjahr 2023
-5,0 %.
+für das Kalenderjahr 2022
+5,00 %;
+c. * für das Kalenderjahr 2023
+5,00 %;
+d. * für das Kalenderjahr 2024
+4,75 %.
 3
 Die Berechnung der Zinsen gemäss den Abs. 1 und 2 wird auf der Basis eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
 
@@ -950,8 +944,8 @@ GS 35.0784
 
 15
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1015,7 +1009,7 @@ GS 36.292
 
 01.01.2008
 
-§ 3 Abs. 1, lit. d.
+§ 3 Abs. 1, Bst. d.
 
 geändert
 
@@ -1025,7 +1019,7 @@ GS 36.292
 
 01.01.2008
 
-§ 12 Abs. 2, lit. f.
+§ 12 Abs. 2, Bst. f.
 
 geändert
 
@@ -1035,7 +1029,7 @@ GS 36.292
 
 01.01.2008
 
-§ 12 Abs. 2, lit. g.
+§ 12 Abs. 2, Bst. g.
 
 eingefügt
 
@@ -1045,7 +1039,7 @@ GS 36.292
 
 01.01.2009
 
-§ 3 Abs. 1, lit. a., 2.
+§ 3 Abs. 1, Bst. a., 2.
 
 geändert
 
@@ -1055,7 +1049,7 @@ GS 36.779
 
 01.01.2009
 
-§ 3 Abs. 1, lit. a., 3.
+§ 3 Abs. 1, Bst. a., 3.
 
 geändert
 
@@ -1075,7 +1069,7 @@ GS 36.779
 
 21.10.2009
 
-§ 3 Abs. 1, lit. b.
+§ 3 Abs. 1, Bst. b.
 
 geändert
 
@@ -1085,7 +1079,7 @@ GS 36.1214
 
 21.10.2009
 
-§ 3 Abs. 1, lit. c., 1.
+§ 3 Abs. 1, Bst. c., 1.
 
 geändert
 
@@ -1315,7 +1309,7 @@ GS 2018.081
 
 01.01.2019
 
-§ 19 Abs. 1, lit. a.
+§ 19 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -1325,7 +1319,7 @@ GS 2018.081
 
 01.01.2019
 
-§ 19 Abs. 1, lit. b.
+§ 19 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -1348,7 +1342,7 @@ GS 35.0784
 331.11
 
 16
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1362,7 +1356,7 @@ Publiziert mit
 
 01.01.2019
 
-§ 19 Abs. 2, lit. a.
+§ 19 Abs. 2, Bst. a.
 
 eingefügt
 
@@ -1372,7 +1366,7 @@ GS 2018.081
 
 01.01.2019
 
-§ 19 Abs. 2, lit. b.
+§ 19 Abs. 2, Bst. b.
 
 eingefügt
 
@@ -1382,7 +1376,7 @@ GS 2018.081
 
 01.01.2020
 
-§ 19 Abs. 1, lit. c.
+§ 19 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -1392,7 +1386,7 @@ GS 2019.070
 
 01.01.2020
 
-§ 19 Abs. 2, lit. c.
+§ 19 Abs. 2, Bst. c.
 
 eingefügt
 
@@ -1412,7 +1406,7 @@ GS 2019.076
 
 01.01.2021
 
-§ 19 Abs. 1, lit. d.
+§ 19 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -1422,7 +1416,7 @@ GS 2020.095
 
 01.01.2021
 
-§ 19 Abs. 2, lit. d.
+§ 19 Abs. 2, Bst. d.
 
 eingefügt
 
@@ -1432,7 +1426,7 @@ GS 2020.095
 
 01.01.2022
 
-§ 3 Abs. 1, lit. a., 4.
+§ 3 Abs. 1, Bst. a., 4.
 
 eingefügt
 
@@ -1452,7 +1446,7 @@ GS 2021.092
 
 01.01.2022
 
-§ 19 Abs. 1, lit. a.
+§ 19 Abs. 1, Bst. a.
 
 geändert
 
@@ -1462,7 +1456,7 @@ GS 2021.105
 
 01.01.2022
 
-§ 19 Abs. 1, lit. b.
+§ 19 Abs. 1, Bst. b.
 
 geändert
 
@@ -1472,7 +1466,7 @@ GS 2021.105
 
 01.01.2022
 
-§ 19 Abs. 1, lit. c.
+§ 19 Abs. 1, Bst. c.
 
 geändert
 
@@ -1482,7 +1476,7 @@ GS 2021.105
 
 01.01.2022
 
-§ 19 Abs. 1, lit. d.
+§ 19 Abs. 1, Bst. d.
 
 geändert
 
@@ -1492,7 +1486,7 @@ GS 2021.105
 
 01.01.2022
 
-§ 19 Abs. 2, lit. a.
+§ 19 Abs. 2, Bst. a.
 
 geändert
 
@@ -1502,7 +1496,7 @@ GS 2021.105
 
 01.01.2022
 
-§ 19 Abs. 2, lit. b.
+§ 19 Abs. 2, Bst. b.
 
 geändert
 
@@ -1512,7 +1506,7 @@ GS 2021.105
 
 01.01.2022
 
-§ 19 Abs. 2, lit. c.
+§ 19 Abs. 2, Bst. c.
 
 geändert
 
@@ -1522,7 +1516,7 @@ GS 2021.105
 
 01.01.2022
 
-§ 19 Abs. 2, lit. d.
+§ 19 Abs. 2, Bst. d.
 
 geändert
 
@@ -1532,7 +1526,7 @@ GS 2021.105
 
 01.01.2023
 
-§ 19 Abs. 1, lit. a.
+§ 19 Abs. 1, Bst. a.
 
 geändert
 
@@ -1542,7 +1536,7 @@ GS 2022.099
 
 01.01.2023
 
-§ 19 Abs. 1, lit. b.
+§ 19 Abs. 1, Bst. b.
 
 geändert
 
@@ -1552,7 +1546,7 @@ GS 2022.099
 
 01.01.2023
 
-§ 19 Abs. 1, lit. c.
+§ 19 Abs. 1, Bst. c.
 
 geändert
 
@@ -1562,7 +1556,7 @@ GS 2022.099
 
 01.01.2023
 
-§ 19 Abs. 1, lit. d.
+§ 19 Abs. 1, Bst. d.
 
 geändert
 
@@ -1572,7 +1566,7 @@ GS 2022.099
 
 01.01.2023
 
-§ 19 Abs. 2, lit. a.
+§ 19 Abs. 2, Bst. a.
 
 geändert
 
@@ -1582,7 +1576,7 @@ GS 2022.099
 
 01.01.2023
 
-§ 19 Abs. 2, lit. b.
+§ 19 Abs. 2, Bst. b.
 
 geändert
 
@@ -1592,7 +1586,7 @@ GS 2022.099
 
 01.01.2023
 
-§ 19 Abs. 2, lit. c.
+§ 19 Abs. 2, Bst. c.
 
 geändert
 
@@ -1602,7 +1596,7 @@ GS 2022.099
 
 01.01.2023
 
-§ 19 Abs. 2, lit. d.
+§ 19 Abs. 2, Bst. d.
 
 geändert
 
@@ -1618,6 +1612,106 @@ eingefügt
 
 GS 2023.003
 
+21.11.2023
+
+01.01.2024
+
+§ 19 Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.078
+
+21.11.2023
+
+01.01.2024
+
+§ 19 Abs. 1, Bst. b.
+
+geändert
+
+GS 2023.078
+
+21.11.2023
+
+01.01.2024
+
+§ 19 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.078
+
+21.11.2023
+
+01.01.2024
+
+§ 19 Abs. 1, Bst. d.
+
+geändert
+
+GS 2023.078
+
+21.11.2023
+
+01.01.2024
+
+§ 19 Abs. 2, Bst. a.
+
+geändert
+
+GS 2023.078
+
+21.11.2023
+
+01.01.2024
+
+§ 19 Abs. 2, Bst. b.
+
+geändert
+
+GS 2023.078
+
+21.11.2023
+
+01.01.2024
+
+§ 19 Abs. 2, Bst. c.
+
+geändert
+
+GS 2023.078
+
+21.11.2023
+
+01.01.2024
+
+§ 19 Abs. 2, Bst. d.
+
+geändert
+
+GS 2023.078
+
+12.12.2023
+
+01.01.2024
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2023.085
+
+12.12.2023
+
+01.01.2024
+
+§ 14 Abs. 2
+
+eingefügt
+
+GS 2023.085
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1629,7 +1723,7 @@ GS 35.0784
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1707,7 +1801,7 @@ aufgehoben
 
 GS 36.292
 
-§ 3 Abs. 1, lit. a., 2.
+§ 3 Abs. 1, Bst. a., 2.
 
 23.09.2008
 
@@ -1717,7 +1811,7 @@ geändert
 
 GS 36.779
 
-§ 3 Abs. 1, lit. a., 3.
+§ 3 Abs. 1, Bst. a., 3.
 
 23.09.2008
 
@@ -1727,7 +1821,7 @@ geändert
 
 GS 36.779
 
-§ 3 Abs. 1, lit. a., 4.
+§ 3 Abs. 1, Bst. a., 4.
 
 22.06.2021
 
@@ -1737,7 +1831,7 @@ eingefügt
 
 GS 2021.052
 
-§ 3 Abs. 1, lit. b.
+§ 3 Abs. 1, Bst. b.
 
 20.10.2009
 
@@ -1747,7 +1841,7 @@ geändert
 
 GS 36.1214
 
-§ 3 Abs. 1, lit. c., 1.
+§ 3 Abs. 1, Bst. c., 1.
 
 20.10.2009
 
@@ -1757,7 +1851,7 @@ geändert
 
 GS 36.1214
 
-§ 3 Abs. 1, lit. d.
+§ 3 Abs. 1, Bst. d.
 
 25.09.2007
 
@@ -1837,7 +1931,7 @@ eingefügt
 
 GS 37.718
 
-§ 12 Abs. 2, lit. f.
+§ 12 Abs. 2, Bst. f.
 
 25.09.2007
 
@@ -1847,7 +1941,7 @@ geändert
 
 GS 36.292
 
-§ 12 Abs. 2, lit. g.
+§ 12 Abs. 2, Bst. g.
 
 25.09.2007
 
@@ -1906,6 +2000,26 @@ GS 2019.076
 geändert
 
 GS 2021.092
+
+§ 14 Abs. 1
+
+12.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.085
+
+§ 14 Abs. 2
+
+12.12.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.085
 
 § 19
 
@@ -1967,7 +2081,7 @@ geändert
 
 GS 2018.081
 
-§ 19 Abs. 1, lit. a.
+§ 19 Abs. 1, Bst. a.
 
 11.12.2018
 
@@ -1977,7 +2091,7 @@ eingefügt
 
 GS 2018.081
 
-§ 19 Abs. 1, lit. a.
+§ 19 Abs. 1, Bst. a.
 
 30.11.2021
 
@@ -1987,7 +2101,7 @@ geändert
 
 GS 2021.105
 
-§ 19 Abs. 1, lit. a.
+§ 19 Abs. 1, Bst. a.
 
 06.12.2022
 
@@ -1996,26 +2110,6 @@ GS 2021.105
 geändert
 
 GS 2022.099
-
-§ 19 Abs. 1, lit. b.
-
-11.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.081
-
-§ 19 Abs. 1, lit. b.
-
-30.11.2021
-
-01.01.2022
-
-geändert
-
-GS 2021.105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2026,7 +2120,7 @@ GS 35.0784
 18
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2034,7 +2128,37 @@ Wirkung
 
 Publiziert mit
 
-§ 19 Abs. 1, lit. b.
+§ 19 Abs. 1, Bst. a.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.078
+
+§ 19 Abs. 1, Bst. b.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.081
+
+§ 19 Abs. 1, Bst. b.
+
+30.11.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.105
+
+§ 19 Abs. 1, Bst. b.
 
 06.12.2022
 
@@ -2044,7 +2168,17 @@ geändert
 
 GS 2022.099
 
-§ 19 Abs. 1, lit. c.
+§ 19 Abs. 1, Bst. b.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.078
+
+§ 19 Abs. 1, Bst. c.
 
 03.12.2019
 
@@ -2054,7 +2188,7 @@ eingefügt
 
 GS 2019.070
 
-§ 19 Abs. 1, lit. c.
+§ 19 Abs. 1, Bst. c.
 
 30.11.2021
 
@@ -2064,7 +2198,7 @@ geändert
 
 GS 2021.105
 
-§ 19 Abs. 1, lit. c.
+§ 19 Abs. 1, Bst. c.
 
 06.12.2022
 
@@ -2074,7 +2208,17 @@ geändert
 
 GS 2022.099
 
-§ 19 Abs. 1, lit. d.
+§ 19 Abs. 1, Bst. c.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.078
+
+§ 19 Abs. 1, Bst. d.
 
 24.11.2020
 
@@ -2084,7 +2228,7 @@ eingefügt
 
 GS 2020.095
 
-§ 19 Abs. 1, lit. d.
+§ 19 Abs. 1, Bst. d.
 
 30.11.2021
 
@@ -2094,7 +2238,7 @@ geändert
 
 GS 2021.105
 
-§ 19 Abs. 1, lit. d.
+§ 19 Abs. 1, Bst. d.
 
 06.12.2022
 
@@ -2103,6 +2247,16 @@ GS 2021.105
 geändert
 
 GS 2022.099
+
+§ 19 Abs. 1, Bst. d.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.078
 
 § 19 Abs. 2
 
@@ -2154,7 +2308,7 @@ geändert
 
 GS 2018.081
 
-§ 19 Abs. 2, lit. a.
+§ 19 Abs. 2, Bst. a.
 
 11.12.2018
 
@@ -2164,7 +2318,7 @@ eingefügt
 
 GS 2018.081
 
-§ 19 Abs. 2, lit. a.
+§ 19 Abs. 2, Bst. a.
 
 30.11.2021
 
@@ -2174,7 +2328,7 @@ geändert
 
 GS 2021.105
 
-§ 19 Abs. 2, lit. a.
+§ 19 Abs. 2, Bst. a.
 
 06.12.2022
 
@@ -2184,7 +2338,17 @@ geändert
 
 GS 2022.099
 
-§ 19 Abs. 2, lit. b.
+§ 19 Abs. 2, Bst. a.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.078
+
+§ 19 Abs. 2, Bst. b.
 
 11.12.2018
 
@@ -2194,7 +2358,7 @@ eingefügt
 
 GS 2018.081
 
-§ 19 Abs. 2, lit. b.
+§ 19 Abs. 2, Bst. b.
 
 30.11.2021
 
@@ -2204,7 +2368,7 @@ geändert
 
 GS 2021.105
 
-§ 19 Abs. 2, lit. b.
+§ 19 Abs. 2, Bst. b.
 
 06.12.2022
 
@@ -2214,7 +2378,17 @@ geändert
 
 GS 2022.099
 
-§ 19 Abs. 2, lit. c.
+§ 19 Abs. 2, Bst. b.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.078
+
+§ 19 Abs. 2, Bst. c.
 
 03.12.2019
 
@@ -2224,7 +2398,7 @@ eingefügt
 
 GS 2019.070
 
-§ 19 Abs. 2, lit. c.
+§ 19 Abs. 2, Bst. c.
 
 30.11.2021
 
@@ -2234,7 +2408,7 @@ geändert
 
 GS 2021.105
 
-§ 19 Abs. 2, lit. c.
+§ 19 Abs. 2, Bst. c.
 
 06.12.2022
 
@@ -2244,7 +2418,17 @@ geändert
 
 GS 2022.099
 
-§ 19 Abs. 2, lit. d.
+§ 19 Abs. 2, Bst. c.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.078
+
+§ 19 Abs. 2, Bst. d.
 
 24.11.2020
 
@@ -2254,7 +2438,7 @@ eingefügt
 
 GS 2020.095
 
-§ 19 Abs. 2, lit. d.
+§ 19 Abs. 2, Bst. d.
 
 30.11.2021
 
@@ -2264,7 +2448,7 @@ geändert
 
 GS 2021.105
 
-§ 19 Abs. 2, lit. d.
+§ 19 Abs. 2, Bst. d.
 
 06.12.2022
 
@@ -2273,6 +2457,16 @@ GS 2021.105
 geändert
 
 GS 2022.099
+
+§ 19 Abs. 2, Bst. d.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.078
 
 § 19 Abs. 3
 
