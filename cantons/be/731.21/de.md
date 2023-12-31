@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224187/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Verordnung
 zur Interkantonalen Vereinbarung über das öffentliche
 Beschaffungswesen (IVöBV)
-vom 17.11.2021 (Stand 01.01.2023)
+vom 17.11.2021 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 8 des Gesetzes vom 8. Juni 2021 über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG) 1),
+gestützt auf Artikel 8 des Gesetzes vom 8. Juni 2021 über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG)1),
 auf Antrag der Finanzdirektion,
 beschliesst:
 
@@ -28,8 +28,7 @@ Art. 1
 Gegenrecht (Art. 6 Abs. 2 und 3 sowie Art. 52 Abs. 3 IVöB)
 1
 Die Liste der Staaten, die sich gegenüber der Schweiz zur Gewährung des
-Marktzutritts verpflichtet haben, wird vom Staatssekretariat für Wirtschaft
-(SECO) geführt.
+Marktzutritts verpflichtet haben, wird vom Staatssekretariat für Wirtschaft (SECO) geführt.
 2
 
 Sie wird auf der vom Bund und den Kantonen betriebenen Internetplattform
@@ -43,11 +42,12 @@ Erweiterung des Geltungsbereichs der IVöB
 1
 Die Interkantonale Vereinbarung vom 15. November 2019 über das öffentliche Beschaffungswesen (IVöB)2) findet auch Anwendung auf Aufträge an Organisationen der Arbeitsintegration.
 
+1)
+
 BSG 731.2
 BSG 731.2-1
 * Änderungstabellen am Schluss des Erlasses
 21-111
-1)
 2)
 
 731.21
@@ -76,18 +76,18 @@ Meldestelle Missstände (Art. 11 Abs. 1 Bst. b IVöB) *
 Der Auftraggeber stellt sicher, dass sich seine Mitarbeiterinnen und Mitarbeiter an eine von ihren Vorgesetzten unabhängige Meldestelle wenden können,
 um Verstösse gegen Vorschriften des öffentlichen Beschaffungswesens zu
 melden.
-Die Meldestelle behandelt solche Meldungen vertraulich. Den Mitarbeiterinnen und Mitarbeitern dürfen wegen ihrer Meldungen keine Nachteile entstehen.
 2
 
+Die Meldestelle behandelt solche Meldungen vertraulich. Den Mitarbeiterinnen und Mitarbeitern dürfen wegen ihrer Meldungen keine Nachteile entstehen.
 3
 
 Gemeinden und andere kommunale Auftraggeber können darauf verzichten,
 eine Meldestelle gemäss Absatz 1 einzurichten. In diesem Fall ist die Regierungsstatthalterin oder der Regierungsstatthalter die Meldestelle.
-Die Finanzkontrolle ist nach Massgabe von Artikel 40 bis 43 des Kantonalen
-Finanzkontrollgesetzes vom 7. März 2022 (KFKG) 2) die Meldestelle gemäss
-Absatz 1 für Mitarbeiterinnen und Mitarbeiter des Kantons. *
 4
 
+Die Finanzkontrolle ist nach Massgabe von Artikel 40 bis 43 des Kantonalen
+Finanzkontrollgesetzes vom 7. März 2022 (KFKG)3) die Meldestelle gemäss
+Absatz 1 für Mitarbeiterinnen und Mitarbeiter des Kantons. *
 Art. 5
 
 Konventionalstrafe gegen unzulässige Wettbewerbsabreden (Art.
@@ -97,7 +97,7 @@ Der Auftraggeber sieht im Vertrag mit dem Auftragnehmer vor, dass dieser
 ihm eine Konventionalstrafe schuldet, wenn
 a
 
-2)
+3)
 
 der Auftragnehmer im Zusammenhang mit dem Auftrag unzulässige Wettbewerbsabreden trifft, wobei die Konventionalstrafe mindestens zehn Prozent der bereinigten Angebotssumme beträgt,
 BSG 622.1
@@ -157,11 +157,12 @@ Der Auftraggeber kann unter Berücksichtigung des konkreten Auftrags weitere Nac
 
 4
 
+4
+
 Anbieter können bei der Zentralen Koordinationsstelle Beschaffung (ZKB) ein
 Zertifikat über das Erbringen der Nachweise gemäss Anhang 1 beziehen. Die
 Nachweise sind in digitaler Form einzureichen, und das Zertifikat wird in digitaler Form ausgestellt. Es gilt bis zum Erreichen des Höchstalters eines der
 Nachweise gemäss Anhang 1.
-4
 
 3 Vergabeverfahren
 Art. 8
@@ -174,10 +175,10 @@ zum Dialog einlädt.
 Der Ablauf des Dialogs einschliesslich Dauer, Fristen, Entschädigung und
 Nutzung der Immaterialgüterrechte werden in einer Dialogvereinbarung festgelegt. Die Zustimmung zur Dialogvereinbarung bildet eine Voraussetzung für die
 Teilnahme am Dialog.
-Während eines Dialogs und auch nach der Zuschlagserteilung dürfen ohne
-schriftliche Zustimmung der betroffenen Anbieter keine Informationen über Lösungen und Vorgehensweisen der einzelnen Anbieter weitergegeben werden.
 3
 
+Während eines Dialogs und auch nach der Zuschlagserteilung dürfen ohne
+schriftliche Zustimmung der betroffenen Anbieter keine Informationen über Lösungen und Vorgehensweisen der einzelnen Anbieter weitergegeben werden.
 Art. 9
 Fragen zu den Ausschreibungsunterlagen (Art. 36 IVöB)
 1
@@ -194,10 +195,10 @@ Entschädigung der Anbieter (Art. 24 Abs. 3 Bst. c und Art. 36 Abs.
 1
 Anbieter haben keinen Anspruch auf eine Entschädigung für die Teilnahme
 an einem Verfahren.
-Verlangt der Auftraggeber Vorleistungen, die über den gewöhnlichen Aufwand hinausgehen, so gibt er in den Ausschreibungsunterlagen bekannt, ob
-und wie er diese Vorleistungen entschädigt.
 2
 
+Verlangt der Auftraggeber Vorleistungen, die über den gewöhnlichen Aufwand hinausgehen, so gibt er in den Ausschreibungsunterlagen bekannt, ob
+und wie er diese Vorleistungen entschädigt.
 Art. 11
 Subunternehmer (Art. 26, 31 IVöB)
 1
@@ -207,10 +208,10 @@ Der Anbieter muss allfällige Subunternehmer im Angebot bezeichnen.
 
 731.21
 
-Der Auftraggeber kann in der Ausschreibung oder in der Einladung vorsehen,
-dass
 2
 
+Der Auftraggeber kann in der Ausschreibung oder in der Einladung vorsehen,
+dass
 a
 b
 
@@ -227,9 +228,9 @@ IVöB)
 1
 Die Öffnung und die Evaluation der Angebote werden durch den Auftraggeber
 so dokumentiert, dass sie nachvollziehbar sind.
-Das Protokoll der Angebotsbereinigung enthält mindestens folgende Angaben:
 2
 
+Das Protokoll der Angebotsbereinigung enthält mindestens folgende Angaben:
 a
 b
 c
@@ -252,10 +253,10 @@ Form sind nicht erforderlich.
 
 Er wendet seine allgemeinen Geschäftsbedingungen (AGB) an, es sei denn,
 die Art der Leistung erfordere besondere Vertragsbedingungen.
-Verfügt er nicht über eigene AGB, wendet er die AGB des Kantons an
-(www.be.ch/agb).
 3
 
+Verfügt er nicht über eigene AGB, wendet er die AGB des Kantons an
+(www.be.ch/agb).
 Art. 14
 Veröffentlichungen (Art. 48 IVöB)
 1
@@ -271,13 +272,13 @@ Verlangen hin ein Gespräch (Debriefing).
 
 6
 
-Im Debriefing werden insbesondere die wesentlichen Gründe für die Nichtberücksichtigung des Angebots bekanntgegeben. Die Vertraulichkeit gemäss Artikel 51 Absatz 4 IVöB ist zu beachten.
 2
 
+Im Debriefing werden insbesondere die wesentlichen Gründe für die Nichtberücksichtigung des Angebots bekanntgegeben. Die Vertraulichkeit gemäss Artikel 51 Absatz 4 IVöB ist zu beachten.
 Art. 16
 Ausbildung
 1
-Auftraggeber, die regelmässig oﬀene oder selektive Vergabeverfahren durch führen, stellen sicher, dass die dafür verantwortlichen Personen oder Organisationen mindestens über die folgenden Kompetenzen verfügen:
+Auftraggeber, die regelmässig oﬀene oder selektive Vergabeverfahren durchführen, stellen sicher, dass die dafür verantwortlichen Personen oder Organisationen mindestens über die folgenden Kompetenzen verfügen:
 a
 
 Sie kennen die Grundsätze, Verfahren, Schwellenwerte sowie Verhaltensund Rechtsschutzregeln des öﬀentlichen Beschaﬀungsrechts.
@@ -319,10 +320,12 @@ mehrere Verwaltungskreise mit unterschiedlichen Amtssprachen betroffen
 sind,
 
 7
+
+731.21
+
 b
 c
 
-731.21
 ein örtlicher Anknüpfungspunkt fehlt oder
 von der Sache her der Verwaltungskreis Biel/Bienne betroffen ist.
 
@@ -330,9 +333,9 @@ Art. 18
 Sprache der Einladung oder Ausschreibung
 1
 Die Einladung oder Ausschreibung erfolgt in der Sprache des Verfahrens.
-Ist der Verwaltungskreis Biel/Bienne betroffen, erfolgt sie in beiden Amtssprachen.
 2
 
+Ist der Verwaltungskreis Biel/Bienne betroffen, erfolgt sie in beiden Amtssprachen.
 3
 
 Im offenen oder selektiven Verfahren fügt der Auftraggeber der Ausschreibung eine Zusammenfassung in der anderen Amtssprache bei. Die Zusammenfassung enthält mindestens die Angaben gemäss Artikel 48 Absatz 4 IVöB.
@@ -341,10 +344,10 @@ Sprache des Angebots
 1
 Das Angebot oder der Antrag auf Teilnahme am selektiven Verfahren ist in
 der Sprache des Verfahrens einzureichen.
-Beilagen können in Deutsch, Französisch oder Englisch eingereicht werden.
-Nachweise können in Deutsch, Französisch, Italienisch oder Englisch eingereicht werden.
 2
 
+Beilagen können in Deutsch, Französisch oder Englisch eingereicht werden.
+Nachweise können in Deutsch, Französisch, Italienisch oder Englisch eingereicht werden.
 3
 
 Die Einladung oder die Ausschreibung kann die Sprache des Angebots oder
@@ -358,19 +361,22 @@ Die internen Kontrollorgane der Auftraggeber überwachen die Einhaltung der
 Gesetzgebung über das öffentliche Beschaffungswesen.
 2
 
+Für die Aufsicht sind zuständig
+
 a
 b
-c
+c*
 d
 
-1)
+4)
 
-Für die Aufsicht sind zuständig
 die Direktionen und die Staatskanzlei für die Aufträge der ihnen unterstellten Organisationseinheiten,
 der Regierungsrat für die Aufträge der Direktionen und der Staatskanzlei,
-die Justizleitung für die Aufträge der Gerichtsbehörden und der Staatsanwaltschaft,
+die Justizverwaltungsleitung für die Aufträge der Gerichtsbehörden und
+der Staatsanwaltschaft,
 der Regierungsrat, auf Antrag der für den betreffenden Aufgabenbereich
-zuständigen Direktion oder der Staatskanzlei, für die Aufträge der anderen Trägerinnen und Träger kantonaler Aufgaben (Art. 95 Abs. 3 der Verfassung des Kantons Bern1)),
+zuständigen Direktion oder der Staatskanzlei, für die Aufträge der anderen Trägerinnen und Träger kantonaler Aufgaben (Art. 95 Abs. 3 der Verfassung des Kantons Bern4)),
+
 BSG 101.1
 
 731.21
@@ -381,7 +387,7 @@ e
 
 die Regierungsstatthalterinnen und Regierungsstatthalter für die Aufträge
 der Gemeinden (Art. 87 des Gemeindegesetzes vom 16. März 1998
-[GG]1)),
+[GG]5)),
 f
 die Gemeinden für die Aufträge der Trägerinnen und Träger kommunaler
 Aufgaben (Art. 65 Abs. 2 und Art. 69 Abs. 1 GG).
@@ -399,7 +405,7 @@ die Berichterstattung über die Erfüllung dieser Pflicht.
 Art. 21
 Vollzug
 1
-Die Organe gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV) 2) sowie die Auftraggeber
+Die Organe gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)6) sowie die Auftraggeber
 vollziehen die Gesetzgebung über das öffentliche Beschaffungswesen.
 
 5a Anwendung der IVöB als kantonales Gesetzesrecht *
@@ -417,8 +423,8 @@ Art. 22a * Anwendbares Recht
 1
 Artikel 64 Absatz 1 IVöB ist anwendbar.
 
-1)
-2)
+5)
+6)
 
 BSG 170.11
 BSG 731.22
@@ -435,20 +441,20 @@ a
 b
 c
 
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)3),
-Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)2),
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)7),
+Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)8),
 Verordnung vom 10 September 1997 über das Angebot im öffentlichen
-Verkehr (Angebotsverordnung; AGV)3).
+Verkehr (Angebotsverordnung; AGV)9).
 
 Art. 24
 Aufhebung eines Erlasses
 1
-Die Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV)4) wird aufgehoben.
+Die Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV)10) wird aufgehoben.
 Art. 25
 Inkrafttreten
 1
 Diese Verordnung tritt zusammen mit dem Gesetz vom 8. Juni 2021 über den
-Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG)5) in Kraft.
+Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG)11) in Kraft.
 
 A1 Anhang 1 zu Artikel 7 Absätze 1 und 4
 Art. A1-1
@@ -457,17 +463,17 @@ Nachweise
 
 1
 
-3)
-2)
-3)
-4)
-5)
+7)
 
 BSG 154.21
 BSG 731.22
+9)
 BSG 762.412
+10)
 BSG 731.21
+11)
 BSG 731.2; 1. Februar 2022
+8)
 
 731.21
 
@@ -598,8 +604,6 @@ die Mehrwertsteuer zuständigen Bundesbehörde.
 Finanzielle
 Stabilität
 
-Alle Anbieter
-
 Kein laufendes Auszug aus
 Pfändungsdem Betreioder Konkurs- bungsregister
 verfahren und
@@ -609,7 +613,12 @@ verjährten Verlustscheine.
 5
 
 Keine
+Alle Anbieter
 Schwarzarbeit
+
+12)
+
+SR 822.41
 
 Alle Anbieter
 
@@ -622,11 +631,7 @@ dem Bundesgesetz vom
 Bekämpfung
 der Schwarzarbeit (Bundesgesetz gegen die
 Schwarzarbeit,
-BGSA)1).
-
-1)
-
-SR 822.41
+BGSA)12).
 
 Höchstalter
 des Nachweises
@@ -645,7 +650,8 @@ gemäss Art.
 13 BGSA des
 Staatssekretariates für
 Wirtschaft
-(www.seco.admin.ch) nicht
+(www.seco.ad
+min.ch) nicht
 verzeichnet.
 
 731.21
@@ -680,7 +686,7 @@ vom 24. März
 1995 über die
 Gleichstellung
 von Frau und
-Mann (Gleichstellungsgesetz, GlG)2)
+Mann (Gleichstellungsgesetz, GlG)13)
 zur Durchführung einer
 Lohngleichheitsanalyse
 verpflichtet
@@ -746,7 +752,7 @@ ZKB
 
 Bern, 17. November 2021
 
-2)
+13)
 
 SR 151.1
 
@@ -775,9 +781,11 @@ Inkrafttreten
 
 16.11.2022
 16.11.2022
+25.10.2023
 
 01.01.2023
 01.01.2023
+01.01.2024
 
 Element
 Erlass
@@ -788,6 +796,7 @@ Art. A1-1 Abs. 1,
 Tabelle, "6" / "Inhalt des Nachweises"
 Art. 4
 Art. 4 Abs. 4
+Art. 20 Abs. 2, c
 
 Änderung
 Erstfassung
@@ -805,9 +814,11 @@ BAG-Fundstelle
 
 Titel geändert
 geändert
+geändert
 
 22-099
 22-099
+23-068
 
 731.21
 
@@ -818,6 +829,7 @@ Element
 Erlass
 Art. 4
 Art. 4 Abs. 4
+Art. 20 Abs. 2, c
 Titel 5a
 Art. 21a
 Art. 22a
@@ -828,6 +840,7 @@ Beschluss
 17.11.2021
 16.11.2022
 16.11.2022
+25.10.2023
 21.09.2022
 21.09.2022
 21.09.2022
@@ -837,6 +850,7 @@ Inkrafttreten
 01.02.2022
 01.01.2023
 01.01.2023
+01.01.2024
 01.11.2022
 01.11.2022
 01.11.2022
@@ -845,6 +859,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 Titel geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -855,6 +870,7 @@ BAG-Fundstelle
 21-111
 22-099
 22-099
+23-068
 22-085
 22-085
 22-085

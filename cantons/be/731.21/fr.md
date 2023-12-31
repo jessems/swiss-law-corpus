@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224187/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Ordonnance
 concernant l’accord intercantonal sur les marchés publics (OAIMP)
-du 17.11.2021 (état au 01.01.2023)
+du 17.11.2021 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 8 de la loi du 8 juin 2021 concernant l'adhésion à l'accord intercanto nal sur les marchés publics (LAIMP)1),
+vu l'article 8 de la loi du 8 juin 2021 concernant l'adhésion à l'accord intercantonal sur les marchés publics (LAIMP)1),
 sur proposition de la Direction des finances,
 arrête:
 
@@ -52,6 +52,8 @@ Les collaborateurs et collaboratrices d’un adjudicateur et les tiers mandatés
 par ce dernier qui participent à une procédure d'adjudication sont tenus
 a
 
+1)
+
 de déclarer leurs activités accessoires, leurs autres mandats et les liens
 d’intérêts susceptibles de mener à un conflit d’intérêts lors de la procédure d'adjudication et
 
@@ -59,7 +61,6 @@ RSB 731.2
 RSB 731.2-1
 * Tableaux des modifications à la fin du document
 21-111
-1)
 2)
 
 731.21
@@ -81,15 +82,15 @@ s'adresser à un service indépendant de leur hiérarchie pour signaler des manq
 2
 
 Le service d'enregistrement des irrégularités traite les signalements d'irrégularités de manière confidentielle. Ces signalements ne doivent pas porter préjudice aux collaborateurs et collaboratrices qui les ont effectués.
+3
+
 Les communes ou d'autres adjudicateurs communaux peuvent renoncer à
 créer un service d'enregistrement des irrégularités au sens de l'alinéa 1. Dans
 ce cas, le préfet ou la préfète assume la fonction de service d'enregistrement
 des irrégularités.
-3
-
 4
 
-Le Contrôle des finances est, conformément aux articles 40 à 43 de la loi cantonale du 7 mars 2022 sur le Contrôle des finances (LCCF) 2), le service d'enregistrement des irrégularités au sens de l'alinéa 1 pour les collaborateurs et collaboratrices du canton. *
+Le Contrôle des finances est, conformément aux articles 40 à 43 de la loi cantonale du 7 mars 2022 sur le Contrôle des finances (LCCF)3), le service d'enregistrement des irrégularités au sens de l'alinéa 1 pour les collaborateurs et collaboratrices du canton. *
 Art. 5
 
 Peine conventionnelle contre les accords illicites affectant la
@@ -100,7 +101,7 @@ soit redevable d'une peine conventionnelle si
 a
 b
 
-2)
+3)
 
 l'adjudicataire conclut en lien avec le marché des accords illicites affectant
 la concurrence, la peine conventionnelle représentant dans ce cas au minimum dix pour cent du montant final de l'offre;
@@ -114,10 +115,10 @@ RSB 622.1
 
 731.21
 
-La peine conventionnelle n’a pas lieu d’être dans les situations visées aux
-lettres a et b, et elle est réduite de moitié dans la situation visée à la lettre c si
 2
 
+La peine conventionnelle n’a pas lieu d’être dans les situations visées aux
+lettres a et b, et elle est réduite de moitié dans la situation visée à la lettre c si
 a
 
 l'adjudicataire a prévu dans le contrat conclu avec son sous-traitant ou
@@ -154,10 +155,11 @@ des justificatifs équivalents de l'Etat étranger où leur siège est établi.
 3
 L'adjudicateur peut demander d'autres justificatifs compte tenu du marché
 concret.
+4
+
 Les soumissionnaires peuvent demander au Bureau central de coordination
 des achats (BCCA) d’établir un certificat attestant qu’ils ont fourni les justificatifs requis à l’annexe 1. Ces justificatifs doivent être remis, et le certificat doit
 être établi, sous forme numérique. Celui-ci est valable jusqu'à la limite de validité de l'un des justificatifs conformément à l'annexe 1.
-4
 
 731.21
 
@@ -174,11 +176,11 @@ un dialogue.
 Le déroulement du dialogue, sa durée, les délais ainsi que les questions de
 l’indemnisation et de l’utilisation des droits de propriété intellectuelle sont réglés dans une convention. L’acceptation de la convention régissant le dialogue
 est une condition de participation au dialogue.
+3
+
 Durant le dialogue avec un soumissionnaire et après l’adjudication du marché, aucune information concernant les solutions ou les procédés proposés par
 les autres soumissionnaires ne peut être communiquée à ce dernier sans avoir
 obtenu le consentement écrit des soumissionnaires concernés.
-3
-
 Art. 9
 Questions sur les documents d'appel d'offres (art. 36 AIMP)
 1
@@ -197,11 +199,11 @@ al. 1, lit. h AIMP)
 1
 Les soumissionnaires n’ont droit à aucune indemnité pour leur participation à
 une procédure.
+2
+
 Lorsque l’adjudicateur exige des prestations préalables qui vont au-delà de la
 charge de travail habituelle, il indique dans les documents d’appel d’offres si, et
 le cas échéant comment, les soumissionnaires sont indemnisés pour ces prestations.
-2
-
 Art. 11
 Sous-traitants (art. 26 et 31 AIMP)
 1
@@ -219,10 +221,10 @@ que pour les sous-traitants, les justificatifs prévus à l'article 7 soient fou
 
 731.21
 
-Les alinéas 1 et 2 s'appliquent aussi aux sous-traitants des sous-traitants,
-ainsi qu'à tous les sous-traitants suivants.
 3
 
+Les alinéas 1 et 2 s'appliquent aussi aux sous-traitants des sous-traitants,
+ainsi qu'à tous les sous-traitants suivants.
 Art. 12
 
 Obligations en matière de documentation (art. 37, 38, 39, al. 4 et
@@ -250,10 +252,10 @@ Conclusion du contrat (art. 42 AIMP)
 1
 L’adjudicateur conclut le contrat par écrit. Il n'est pas exigé que le contrat
 conclu sous forme numérique porte une signature manuscrite ou électronique.
-L’adjudicateur applique ses conditions générales, sauf si la nature du marché
-exige l’application de conditions contractuelles particulières.
 2
 
+L’adjudicateur applique ses conditions générales, sauf si la nature du marché
+exige l’application de conditions contractuelles particulières.
 3
 
 S'il n'a pas de conditions générales qui lui sont propres, il applique celles du
@@ -268,10 +270,11 @@ Débriefing (art. 51 AIMP)
 1
 Si un soumissionnaire non retenu le demande, l’adjudicateur procède avec lui
 à un entretien (débriefing).
+2
+
 Ce débriefing consiste en particulier à communiquer au soumissionnaire
 concerné les principales raisons pour lesquelles son offre a été écartée. Les
-règles de confidentialité définies à l’article 51, alinéa 4 AIMP doivent être ob servées.
-2
+règles de confidentialité définies à l’article 51, alinéa 4 AIMP doivent être observées.
 
 731.21
 
@@ -346,11 +349,11 @@ L'invitation ou l'appel d'offres est rédigé dans la langue de la procédure.
 
 Si l'arrondissement administratif de Biel/Bienne est concerné, l'invitation ou
 l'appel d'offres est rédigé dans les deux langues officielles.
+3
+
 Dans une procédure ouverte ou sélective, l'adjudicateur joint à l'appel d'offres
 un résumé dans l'autre langue officielle qui contient au minimum les indications
 prévues à l'article 48, alinéa 4 AIMP.
-3
-
 Art. 19
 Langue de l'offre
 1
@@ -360,9 +363,10 @@ L'offre ou la demande de participation à une procédure sélective doit être r
 Les annexes peuvent être fournies en allemand, en français ou en anglais.
 Les justificatifs peuvent être remis en allemand, en français, en italien ou en
 anglais.
+3
+
 L'invitation ou l'appel d'offres peut prévoir une réglementation différente pour
 la langue de l'offre ou des annexes.
-3
 
 5 Surveillance et exécution
 Art. 20
@@ -372,27 +376,28 @@ Les organes de contrôle internes des adjudicateurs surveillent le respect de la
 législation sur les marchés publics.
 2
 
+La surveillance est exercée par
+
 a
 b
-c
+c*
 d
 
 e
-1)
-2)
+4)
+5)
 
-La surveillance est exercée par
 les Directions et la Chancellerie d'Etat pour les marchés passés par des
 services qui leur sont subordonnés,
 le Conseil-exécutif pour les marchés des Directions et de la Chancellerie
 d'Etat,
-la Direction de la magistrature pour les marchés des autorités judiciaires
-et du Ministère public,
+la Direction administrative de la magistrature pour les marchés des autorités judiciaires et du Ministère public,
 le Conseil-exécutif, à la demande de la Direction compétente pour le domaine d'activité concerné ou de la Chancellerie d'Etat, pour les marchés
 des autres organisations chargées de tâches publiques (art. 95, al. 3 de la
-Constitution cantonale1)),
+Constitution cantonale4)),
 les préfets et préfètes pour les marchés des communes (art. 87 de la loi
-du 16 mars 1998 sur les communes [LCo]2)),
+du 16 mars 1998 sur les communes [LCo]5)),
+
 RSB 101.1
 RSB 170.11
 
@@ -419,7 +424,7 @@ Art. 21
 Exécution
 1
 Les organes prévus dans l'ordonnance du 5 novembre 2014 sur l'organisation
-des marchés publics (OOMP)1) et les adjudicateurs exécutent la législation sur
+des marchés publics (OOMP)6) et les adjudicateurs exécutent la législation sur
 les marchés publics.
 
 5a Application de l'AIMP en tant que droit cantonal ayant le rang
@@ -446,11 +451,11 @@ Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 a
 
-1)
-2)
+6)
+7)
 
 ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments; OEmo) 2),
+cantonale (ordonnance sur les émoluments; OEmo)7),
 RSB 731.22
 RSB 154.21
 
@@ -461,22 +466,23 @@ RSB 154.21
 b
 
 ordonnance du 5 novembre 2014 sur l'organisation des marchés publics
-(OOMP)2),
+(OOMP)8),
 ordonnance du 10 septembre 1997 sur l'offre de transports publics
-(OOT)3).
+(OOT)9).
 
 c
 
 Art. 24
 Abrogation d'un acte législatif
 1
-L'ordonnance du 16 octobre 2002 sur les marchés publics (OCMP) 4) est abrogée.
+L'ordonnance du 16 octobre 2002 sur les marchés publics (OCMP)10) est
+abrogée.
 Art. 25
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur en même temps que la loi du 8 juin
 2021 concernant l’adhésion à l’accord intercantonal sur les marchés publics
-(LAIMP)5).
+(LAIMP)11).
 
 A1 Annexe 1 à l'article 7, alinéas 1 et 4
 Art. A1-1
@@ -531,15 +537,15 @@ conformité à la
 CCT a été
 prouvée».
 
-2)
-3)
-4)
-5)
+8)
 
 RSB 731.22
 RSB 762.412
+10)
 RSB 731.21
+11)
 RSB 731.2; 1er février 2022
+9)
 
 Forme du jus- Ancienneté
 tificatif
@@ -651,7 +657,7 @@ Objet du justificatif
 
 5
 
-1)
+12)
 
 RS 822.41
 
@@ -688,7 +694,8 @@ matière d’annonce et d’autorisation prévues dans la
 loi fédérale du
 17 juin 2005
 sur le travail
-au noir (LTN)1)
+au noir
+(LTN)12)
 
 1. Déclaration Date de l'offre
 spontanée sur
@@ -697,7 +704,8 @@ du BCCA, 2.
 Le soumissionnaire ne figure pas sur la
 liste du Secrétariat d’Etat à
 l’économie
-(www.seco.admin.ch) des
+(www.seco.ad
+min.ch) des
 employeurs
 faisant l’objet
 d’une décision
@@ -723,6 +731,11 @@ justificatif
 Contenu du
 justificatif
 
+Forme du jus- Ancienneté
+tificatif
+maximale du
+justificatif
+
 6
 
 Egalité salariale entre
@@ -743,26 +756,32 @@ l’égalité entre
 femmes et
 hommes (loi
 sur l’égalité,
-LEg)1)
+LEg)13)
 
-L'égalité sala- 1. Analyse de
-riale est gal’égalité des
-rantie. Une
-salaires
+L'égalité salariale est garantie. Une
 analyse de
-conformément
-l'égalité salaaux articles
-riale, réalisée 13a ss LEg et
+l'égalité salariale, réalisée
 avec l'outil
-2. Justificatif
 d'analyse
+standard de la
+Confédération
+«Logib», doit
+montrer que le
+seuil de tolérance n'est
+pas dépassé. *
+
+1. Analyse de
+l’égalité des
+salaires
+conformément
+aux articles
+13a ss LEg et
+2. Justificatif
 de vérification
-standard de la de l’analyse si
-Confédération cette vérifica«Logib», doit
-tion est nécesmontrer que le saire en vertu
-seuil de toléde l’article 13d
-rance n'est
-LEg ou 3. Atpas dépassé. * testation de
+de l’analyse si
+cette vérification est nécessaire en vertu
+de l’article 13d
+LEg ou 3. Attestation de
 contrôle d’un
 organe de
 l’Etat conformément à l’article 13b LEg.
@@ -782,8 +801,7 @@ cipation ou
 obligations
 des soumissionnaires prévues par la loi
 
-Selon le formulaire de déclaration spontanée du
-BCCA
+Selon le formulaire de déclaration spontanée du BCCA
 
 Déclaration
 Date de l'offre
@@ -795,14 +813,9 @@ du BCCA
 
 Berne, le 17 novembre 2021
 
-1)
+13)
 
 RS 151.1
-
-Forme du jus- Ancienneté
-tificatif
-maximale du
-justificatif
 
 Au nom du Conseil-exécutif,
 la présidente: Simon
@@ -835,9 +848,11 @@ Entrée en vigueur
 
 16.11.2022
 16.11.2022
+25.10.2023
 
 01.01.2023
 01.01.2023
+01.01.2024
 
 Elément
 
@@ -854,6 +869,7 @@ Tableau, "6" /
 "Contenu du justificatif"
 Art. 4
 Art. 4 al. 4
+Art. 20 al. 2, c
 
 première version
 introduit
@@ -869,9 +885,11 @@ modifié
 
 titre modifié
 modifié
+modifié
 
 22-099
 22-099
+23-068
 
 731.21
 
@@ -885,6 +903,7 @@ Décision
 Texte législatif
 Art. 4
 Art. 4 al. 4
+Art. 20 al. 2, c
 Titre 5a
 Art. 21a
 Art. 22a
@@ -895,6 +914,7 @@ Tableau, "6" /
 17.11.2021
 16.11.2022
 16.11.2022
+25.10.2023
 21.09.2022
 21.09.2022
 21.09.2022
@@ -904,6 +924,7 @@ Entrée en vigueur
 01.02.2022
 01.01.2023
 01.01.2023
+01.01.2024
 01.11.2022
 01.11.2022
 01.11.2022
@@ -916,6 +937,7 @@ Référence ROB
 première version
 titre modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -924,6 +946,7 @@ modifié
 21-111
 22-099
 22-099
+23-068
 22-085
 22-085
 22-085
