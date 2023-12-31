@@ -1,37 +1,37 @@
 ---
 jurisdiction: "TG"
 number: "142.151"
-title: "Verordnung des Regierungsrates zum Gesetz über das Einwohnerregister sowie kantonale Register"
+title: "Einwohnerregisterverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/214250/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18499"
 format: "pdf"
 ---
 
 142.151
 
-Verordnung des Regierungsrates zum Gesetz über das
-Einwohnerregister sowie kantonale Register * (ErV)
-vom 30. Juni 2009 (Stand 1. August 2013)
+Einwohnerregisterverordnung * (ErV)
+vom 30. Juni 2009 (Stand 1. Januar 2024)
 
 1. Einwohnerregister *
 § 1
 Zuständigkeit
 1 Zuständige Stelle im Sinne von § 2 Abs. 2 des Gesetzes ist die Dienststelle für Statistik.
-§ 2
-Heimatschein
-1 Der Heimatschein wird am Hauptwohnsitz beim Einwohneramt hinterlegt.
-2 Dieses bestätigt die Hinterlegung kostenlos mit einer Meldebestätigung.
+§ 2*
+
+…
+
 § 3
 Heimatausweis
 1 Wer einen Nebenwohnsitz begründen will, hat Anspruch auf einen kostenlosen
-Heimatausweis. Im Heimatausweis wird bestätigt, dass der Heimatschein hinterlegt
-ist oder ausgestellt werden kann.
+Heimatausweis. *
 2 Der Heimatausweis wird am Nebenwohnsitz beim Einwohneramt hinterlegt. Dieses bestätigt die Hinterlegung kostenlos mit einer Meldebestätigung.
 § 4
+
 Befristung des Heimatausweises
-1 Dauert der Aufenthalt am Nebenwohnsitz ein Jahr oder weniger lang, aber eine
+
+Dauert der Aufenthalt am Nebenwohnsitz ein Jahr oder weniger lang, aber eine
 zum voraus bestimmte Zeit, ist die Gültigkeit des Heimatausweises auf diese Dauer
 zu befristen.
 2 Dauert der Aufenthalt am Nebenwohnsitz voraussichtlich länger als ein Jahr, ist die
@@ -40,30 +40,27 @@ um die zum voraus bestimmte Zeit oder um jeweils ein weiteres Jahr zu verlänger
 3 Bei Heimaufenthalten kann der Heimatausweis unbefristet ausgestellt werden.
 4 Hinterlegte Heimatausweise sind vor Ablauf rechtzeitig zu erneuern oder durch
 neue Ausweise zu ersetzen. Die Kontrolle obliegt der Aufenthaltsgemeinde.
+1
+
+§ 5*
+
+…*
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 142.151
-§ 5
 
 ErV
-
-Meldepflicht für Minderjährige *
-
-Minderjährige, die bei ihren Eltern leben und das gleiche Bürgerrecht wie diese
-besitzen, müssen in der Regel keine Ausweisschriften hinterlegen. *
-2 Im Jahr, in dem sie das 18. Altersjahr vollenden, haben sie innert 30 Tagen nach
-der Aufforderung durch das Einwohneramt eigene Ausweisschriften zu hinterlegen.
-1
 
 § 6
 
 Meldepflicht für Schweizerinnen und Schweizer ohne Hauptwohnsitz in
 der Schweiz
 1 Schweizerinnen und Schweizer mit ausländischem zivilrechtlichem Wohnsitz werden in der Schweiz meldepflichtig, wenn sie sich hier länger als drei Monate oder
-während dreier Monate innerhalb eines Jahres aufhalten, auch wenn sie keine Absicht des dauernden Verbleibens haben. Sie haben sich mit ihrem Heimatschein anzumelden. Der schweizerische Wohnsitz gilt als Nebenwohnsitz.
+während dreier Monate innerhalb eines Jahres aufhalten, auch wenn sie keine Absicht des dauernden Verbleibens haben. Der schweizerische Wohnsitz gilt als
+Nebenwohnsitz. *
 § 7
 Persönliche Meldepflicht
 1 Die meldepflichtige Person dokumentiert ihre Angaben zur Erfassung der im
@@ -84,30 +81,28 @@ des vorangegangenen Jahres seit mindestens drei Monaten im Kollektivhaushalt auf
 2 Das Einwohneramt führt eine Liste der Kollektivhaushalte im Gebiet der Politischen Gemeinde.
 3 Das Einwohneramt fordert die Leiterinnen und Leiter spätestens Ende November
 zur Datenlieferung nach Abs. 1 auf.
-
-2
-
-142.151
-
-ErV
-
 § 10
-1
-
 Datenaustausch
-
-Der Datenaustausch gemäss § 11 des Gesetzes erfolgt in verschlüsselter Form.
-
+1 Der Datenaustausch gemäss § 11 des Gesetzes erfolgt in verschlüsselter Form.
 § 11
 Administrative und physische Wohnungsnummerierung
 1 Bei Gebäuden mit mehr als drei Wohnungen auf einem Stockwerk und pro Adresse
 ist eine administrative Wohnungsnummer zu führen.
-2 Die Gemeinden sind berechtigt, Wohnungsnummern für einen grösseren Kreis von
+
+2
+
+ErV
+
+142.151
+
+Die Gemeinden sind berechtigt, Wohnungsnummern für einen grösseren Kreis von
 Gebäuden als in Abs. 1 umschrieben einzuführen und eine physische Anbringung
 der Wohnungsnummer anzuordnen.
 3 Die physische Wohnungsnummerierung ist gut sichtbar ausserhalb der Wohnung
 anzubringen. Die Gemeinde regelt, wie sie beschaffen sein muss und wo sie angebracht wird.
 4 Das Nummerierungssystem richtet sich nach den Empfehlungen des Bundes.
+2
+
 § 12
 Nachführung Wohnungsnummerierung
 1 Die Gemeinden führen die administrative oder physische Wohnungsnummer im
@@ -125,20 +120,20 @@ Verfügung. Sie geben dem Einwohneramt auf Verlangen die Wohnungs- und Bewohnerl
 Rückgabe und Aufbewahrung Ausweisschriften
 1 Wer aus einer Gemeinde wegzieht, hat Anspruch auf Rückgabe der hinterlegten
 Schriften.
+2 Die hinterlegten Ausweisschriften sind geschützt aufzubewahren.
 
 3
 
 142.151
-2
 
 ErV
-
-Die hinterlegten Ausweisschriften sind geschützt aufzubewahren.
 
 2. Kantonale Register *
 § 14a * Zuständigkeiten
 1 Das Departement für Finanzen und Soziales ist das für kantonale Register zuständige Departement. Es regelt die Zusammenarbeit mit kantonalen Stellen und Dritten.
-2 Es kann nach Rücksprache mit den betroffenen kantonalen Stellen und dem Datenschutzbeauftragten Weisungen erlassen, insbesondere über
+2 Es kann nach Rücksprache mit den betroffenen kantonalen Stellen und dem oder
+der Datenschutz- und Öffentlichkeitsbeauftragten Weisungen erlassen, insbesondere
+über *
 1.
 besonders schützenswerte Personendaten;
 2.
@@ -169,6 +164,8 @@ Listenabfragen aufgrund von Selektionskriterien aus der Liste der zulässigen
 Merkmale;
 5.
 elektronischer Export der Daten aus der Personensuche oder aus Listenabfragen;
+6.
+Empfang und Nutzung von definierten Mutationsmeldungen aus den kantonalen Registern in fachspezifische Applikationen und deren Verarbeitung.
 
 4
 
@@ -176,11 +173,10 @@ ErV
 
 142.151
 
-6.
-
-Empfang und Nutzung von definierten Mutationsmeldungen aus den kantonalen Registern in fachspezifische Applikationen und deren Verarbeitung.
-6 Für Einwohnerämter besteht ein Anspruch auf Zugriff zu Daten, die in ihren Registern geführt werden. Die Gemeinden erhalten kostenlos Zugriff auf Daten, welche
+Für Einwohnerämter besteht ein Anspruch auf Zugriff zu Daten, die in ihren Registern geführt werden. Die Gemeinden erhalten kostenlos Zugriff auf Daten, welche
 zur Erfüllung ihrer gesetzlichen Aufgaben benötigt werden.
+6
+
 § 14c *
 Aufgaben der Fachstelle
 1 Die Fachstelle ist zuständig für die Führung der Register, insbesondere
@@ -216,27 +212,12 @@ die korrekte Nachführung der kantonalen Register gewährleistet und für die Da
 5
 
 142.151
-
-ErV
-
-3. Schlussbestimmungen *
-§ 16
-
-...1)
-
-§ 17
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates zum Gesetz über Niederlassung und Aufenthalt der Schweizerbürger vom 1. Juli 1985 wird aufgehoben.
-§ 18
-Inkrafttreten
-1 Diese Verordnung und das Gesetz über das Einwohnerregister vom 25. Februar
-2009 treten auf den 1. August 2009 in Kraft.
-
-1)
+3. … *
+§ 16–18 * …
 
 6
 
-Änderung bisherigen Rechtes, ABl. 2009, S. 1702
+ErV
 
 142.151
 
@@ -246,11 +227,17 @@ ErV
 Element
 Erlass
 Erlasstitel
+Erlasstitel
 Titel 1.
+§2
+§ 3 Abs. 1
+§5
 §5
 § 5 Abs. 1
+§ 6 Abs. 1
 Titel 2.
 § 14a
+§ 14a Abs. 2
 § 14b
 § 14c
 § 14d
@@ -260,14 +247,26 @@ Titel 2.
 § 15 Abs. 2
 § 15a
 Titel 3.
+Titel 3.
+§ 16
+§ 17
+§ 18
 Anhang 1
 
 Beschluss
 30.06.2009
 02.07.2013
+05.12.2023
 02.07.2013
+05.12.2023
+05.12.2023
 04.12.2012
+05.12.2023
 04.12.2012
+05.12.2023
+02.07.2013
+02.07.2013
+05.12.2023
 02.07.2013
 02.07.2013
 02.07.2013
@@ -277,16 +276,26 @@ Beschluss
 02.07.2013
 02.07.2013
 02.07.2013
-02.07.2013
-02.07.2013
+05.12.2023
+05.12.2023
+05.12.2023
+05.12.2023
 02.07.2013
 
 Inkrafttreten
 01.08.2009
 01.08.2013
+01.01.2024
 01.08.2013
+01.01.2024
+01.01.2024
 01.01.2013
+01.01.2024
 01.01.2013
+01.01.2024
+01.08.2013
+01.08.2013
+01.01.2024
 01.08.2013
 01.08.2013
 01.08.2013
@@ -296,18 +305,26 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.08.2013
-01.08.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.08.2013
 
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
+aufgehoben
+geändert
 Titel geändert
+aufgehoben
+geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -317,14 +334,26 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 
 Amtsblatt
 ABl. 27/2009
 27/2013
+49/2023
 27/2013
+49/2023
+49/2023
 49/2012
+49/2023
 49/2012
+49/2023
+27/2013
+27/2013
+49/2023
 27/2013
 27/2013
 27/2013
@@ -334,8 +363,10 @@ ABl. 27/2009
 27/2013
 27/2013
 27/2013
-27/2013
-27/2013
+49/2023
+49/2023
+49/2023
+49/2023
 27/2013
 
 7
