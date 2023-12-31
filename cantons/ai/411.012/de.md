@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/411.012/versions/1989/show_as_json"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/411.012/versions/2258/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landesschulkommissionsbeschluss zum Schulgesetz \*
 
 (LSKB SchG)
 
-vom 18.05.2005 (Stand 01.08.2022)
+vom 18.05.2005 (Stand 01.01.2024)
 
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 
@@ -870,7 +870,7 @@ Die Probezeit gilt als bestanden, wenn der Schüler im Durchschnitt der Prüfung
 
 Die Durchschnittsnote wird ermittelt:
 
-Schnitt von (3 x Deutsch + 2 x Französisch + 2 x Englisch + 3 x Arithmetik + 2 x Geometrie + Geschichte + Geografie + Biologie + Physik/Chemie) \*
+Schnitt von 2 x Deutsch + 1 x Französisch + 1 x Natur und Technik + 1 x Englisch + 3 x Mathematik + 1 x Räume, Zeiten, Gesellschaft \*
 
 <sup>2</sup> Die Lehrperson ist verpflichtet, während der Probezeit ein Elterngespräch zu führen. Bei einer Gefährdung der Promotion ist dieses Gespräch in der ersten Hälfte des Monats November durchzuführen. \*
 
@@ -1817,6 +1817,7 @@ cGS -
 | 16.12.2021 | 01.08.2022 | Art. 72 Abs. 2 | geändert | 2021-53 |
 | 16.12.2021 | 01.08.2022 | Art. 72 Abs. 3 | geändert | 2021-53 |
 | 16.12.2021 | 01.08.2022 | Art. 72 Abs. 4 | eingefügt | 2021-53 |
+| 01.02.2024 | 01.01.2024 | Art. 68 Abs. 1 | geändert | 2024-2 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2146,6 +2147,7 @@ cGS -
 | Art. 67 Abs. 6, c) | 19.12.2018 | 01.01.2019 | geändert | --- |
 | Art. 67 Abs. 7 | 18.06.2008 | 01.08.2008 | aufgehoben | - |
 | Art. 68 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | --- |
+| Art. 68 Abs. 1 | 01.02.2024 | 01.01.2024 | geändert | 2024-2 |
 | Art. 68 Abs. 2 | 13.01.2010 | 01.08.2010 | geändert | - |
 | Art. 68 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | --- |
 | Art. 68 Abs. 3 | 19.12.2018 | 01.01.2019 | geändert | --- |
