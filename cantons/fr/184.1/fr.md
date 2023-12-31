@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.1"
 title: "E-Government-Gesetz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.1/versions/7472/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.1/versions/8623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33324"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la cyberadministration
 
 (LCyb)
 
-du 18.12.2020 (version entrée en vigueur le 01.01.2022)
+du 18.12.2020 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -53,9 +53,9 @@ Décrète:
 - b) «usager» ou «usagère» désigne la personne physique ou morale ainsi que les collectivités qui ont passé un contrat d'utilisation du guichet virtuel;
 - c) «transaction» désigne une transmission électronique de données entre un usager ou une usagère et une autorité administrative, ou entre autorités administratives;
 - d) «prestation» désigne une activité ou un résultat fourni par une autorité administrative à la suite d'un processus déclenché par une transaction;
-- e) «guichet virtuel» désigne l'infrastructure sécurisée s'appuyant sur les technologies de l'information et de la communication par laquelle les usagers et usagères obtiennent des informations ou des prestations de l'administration.
+- e) «guichet virtuel» désigne l'infrastructure sécurisée s'appuyant sur les technologies de l'information et de la communication par laquelle les usagers et usagères obtiennent des informations ou des prestations de l'administration;
 - f) «cyberadministration» désigne l'utilisation des technologies de l'information et de la communication aussi bien dans le fonctionnement et l'organisation des collectivités publiques que dans leurs relations avec les tiers;
-- g) «externalisation» désigne une forme de sous-traitance impliquant la délocalisation du traitement de données ou de la gestion d'outils informatiques sur les infrastructures du sous-traitant;
+- g) «externalisation» désigne une forme qualifiée de sous-traitance impliquant l'utilisation de ressources informatiques accessibles à distance, via un réseau de communication, pour stocker, traiter et partager des données;
 - h) «sous-traitant» désigne une personne privée ou un organe public relevant d'une autre collectivité qui traite des données ou gère des outils informatiques pour le compte d'une autorité administrative.
 
 # 2 Guichet virtuel
@@ -282,9 +282,9 @@ Décrète:
 - c) elle ne confie pas au sous-traitant des traitements qu'elle ne serait pas en droit d'effectuer elle-même;
 - d) elle veille à ce que les données et les outils informatiques concernés par une externalisation puissent être récupérés en tout temps, notamment dans le but de changer de sous-traitant, de procéder à leur réinternalisation ou de les verser aux archives historiques.
 
-<sup>2</sup> Lorsque l'externalisation concerne plusieurs autorités différentes au sein d'une même collectivité publique, une autorité principalement responsable est désignée.
+<sup>2</sup> Au sein de l'administration cantonale, la responsabilité de la mise en œuvre et du suivi des règles de la présente section est assumée conjointement par l'autorité administrative et par le service en charge de l'informatique[^1]. Sont réservés les cas dans lesquels l'autorité administrative gère de manière autonome tout ou partie de ses systèmes informatiques.
 
-<sup>3</sup> Au sein de l'administration cantonale, la responsabilité de la mise en œuvre et du suivi des règles de la présente section est assumée conjointement par l'autorité administrative et par le service en charge de l'informatique[^1]. Sont réservés les cas dans lesquels l'autorité administrative gère de manière autonome ses systèmes informatiques.
+<sup>3</sup> Lorsque l'externalisation concerne plusieurs autorités différentes au sein d'une même collectivité publique, une autorité principalement responsable est désignée. L'alinéa 2 s'applique pour le surplus.
 
 # 5 Développement de la cyberadministration
 
@@ -323,9 +323,35 @@ Décrète:
 
 <sup>4</sup> Le Conseil d'Etat règle les modalités par voie d'ordonnance.
 
-###### Art. 35 Dérogation en matière de protection des données
+###### Art. 35 Projets pilotes – Principes
 
-<sup>1</sup> Le traitement automatisé de données personnelles sensibles dans des projets pilotes ou pendant la phase d'adoption ou d'adaptation des bases légales est régi par la loi sur la protection des données.
+<sup>1</sup> Dans le but d'expérimenter l'intégration de nouveaux processus électroniques et/ou de nouvelles technologies dans le fonctionnement et l'organisation de l'administration, le Conseil d'Etat est autorisé par le biais d'une ordonnance pilote à déroger temporairement et de manière limitée à une règle de droit qui entrerait en conflit avec la poursuite de l'expérimentation.
+
+<sup>2</sup> La réalisation d'un projet pilote est soumise aux conditions suivantes:
+
+- a) le projet sert à l'accomplissement d'une tâche décrite dans une loi au sens formel, poursuit un intérêt public avéré et/ou fait partie d'un projet stratégique mené conjointement entre les organes de la Confédération, des cantons et/ou des communes;
+- b) des mesures appropriées sont prises aux fins de prévenir les risques d'atteinte aux droits fondamentaux des personnes concernées;
+- c) une phase d'essai s'avère indispensable avant l'entrée en vigueur de la loi au sens formel, en particulier pour des raisons organisationnelles et/ou techniques;
+- d) le projet pilote fait l'objet d'un dossier complet qui décrit son but, son périmètre, le besoin d'évaluation, les normes auxquelles il déroge, les mesures prises pour prévenir les éventuels risques d'atteinte aux droits fondamentaux des personnes concernées, l'organe responsable, la planification et les conséquences financières envisagées.
+
+<sup>3</sup> Le traitement automatisé de données personnelles dans des projets pilotes est en outre régi par la loi sur la protection des données, en particulier son article 22.
+
+###### Art. 35a Projets pilotes – Phase d'essai
+
+<sup>1</sup> Une phase d'essai peut être considérée comme indispensable lorsque:
+
+- a) l'accomplissement d'une tâche nécessite des innovations techniques dont les effets doivent d'abord être évalués, ou
+- b) l'accomplissement d'une tâche requiert des mesures organisationnelles ou techniques importantes dont l'efficacité doit d'abord être évaluée, notamment dans le cadre de la collaboration entre organes publics.
+
+<sup>2</sup> L'organe responsable transmet, au plus tard deux ans après la mise en œuvre de la phase d'essai, un rapport d'évaluation au Conseil d'Etat. Dans ce rapport, il lui propose la poursuite ou l'interruption de l'expérimentation.
+
+<sup>3</sup> Si le Conseil d'Etat autorise la poursuite de l'expérimentation, il engage immédiatement la procédure législative visant à adopter les bases légales formelles nécessaires. Il transmet au Grand Conseil un projet de loi, en principe, dans un délai de cinq ans suivant le début du projet pilote.
+
+###### Art. 35b Projets pilotes – Dispositions diverses
+
+<sup>1</sup> Dans la mesure où elle est exigée, l'article 35 vaut base légale au sens de l'article 54 de la Constitution cantonale sur l'accomplissement de tâches par des tiers pour toute la durée du projet.
+
+<sup>2</sup> Des essais pilotes peuvent également être menés par les communes aux mêmes conditions. La réalisation d'un essai pilote doit être prévue dans un règlement de portée générale.
 
 # 6 Disposition transitoire
 
@@ -343,12 +369,30 @@ Décrète:
 |---|---|---|---|---|
 | 18.12.2020 | Acte | acte de base | 01.03.2021 | 2020_195 |
 | 07.10.2021 | Art. 21 al. 2 | modifié | 01.01.2022 | 2021_121 |
+| 12.10.2023 | Art. 3 al. 1, g) | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 30 al. 2 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 30 al. 3 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 35 | titre modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 35 al. 1 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 35 al. 2 | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 35 al. 3 | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 35a | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 35b | introduit | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2020 | 01.03.2021 | 2020_195 |
+| Art. 3 al. 1, g) | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 21 al. 2 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 30 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 30 al. 3 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 35 | titre modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 35 al. 1 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 35 al. 2 | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 35 al. 3 | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 35a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 35b | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 
 [^1]: Actuellement: Service de l'informatique et des télécommunications.
