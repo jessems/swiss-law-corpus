@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/165"
 title: "Verordnung vom 23. Februar 2022 über die internationale Zusammenarbeit und Mobilität in der Bildung (VIZMB)"
 short: "VIZMB"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2022-165-20220401-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2022-165-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die internationale Zusammenarbeit <br>und Mobilität in der
 
 (VIZMB)
 
-vom 23. Februar 2022 (Stand am 1. April 2022)
+vom 23. Februar 2022 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -267,6 +267,46 @@ Einer Person kann unabhängig von ihrer Nationalität ein Stipendium zugesproche
 
 Die Kandidatin oder der Kandidat muss sich direkt bei der Hochschulinstitution nach deren Vorgaben um das Stipendium bewerben.
 
+###### Art. 19a[^2] Datenbearbeitung
+
+<sup>1</sup> Für die Vergabe der Stipendien kann das SBFI elektronisch auf die betreffenden Bewerbungsdossiers zugreifen.
+
+<sup>2</sup>
+
+Es bearbeitet dazu die folgenden Personendaten über die Kandidatin oder den Kandidaten:
+
+- a. Name und Vorname;
+- b. Heimatort;
+- c. Adresse;
+- d. Telefonnummer und E-Mail-Adresse;
+- e. Geschlecht;
+- f. Geburtsdatum;
+- g. Nationalität;
+- h. Korrespondenzsprache;
+- i. Passnummer;
+- j. Bankverbindung zur Überweisung der Beiträge;
+- k. schulischer und beruflicher Werdegang;
+- l. Bildungsabschlüsse und akademischer Titel;
+- m. Forschungs- und Auslandaufenthalte;
+- n. Motivation und Empfehlungsschreiben;
+- o. Hochschulinstitut mit Fachrichtung und akademischem Jahr.
+
+<sup>3</sup>
+
+Es bearbeitet betreffend die Empfehlungsschreiben die folgenden Personendaten über die Referenzpersonen:
+
+- a. Name und Vorname;
+- b. akademischer Titel;
+- c. E-Mail-Adresse;
+- d. Arbeitgeber;
+- e. Bezug der Referenzperson zur Kandidatin oder zum Kandidaten.
+
+###### Art. 19b[^3] Datenaufbewahrung und Löschung
+
+<sup>1</sup> Die Daten betreffend das Collège d’Europe werden fünf Jahre und die Daten betreffend das EUI zehn Jahre nach dem Entscheid über die Vergabe eines Stipendiums anonymisiert oder gelöscht.
+
+<sup>2</sup> Für die Evaluation der Wirksamkeit der Massnahme können Name, Vorname, Korrespondenzsprache, E-Mail-Adresse sowie Hochschulinstitut mit Fachrichtung und akademischem Jahr bis maximal 20 Jahre aufbewahrt werden.
+
 ###### Art. 20 Vergabe
 
 <sup>1</sup> Es werden Vollstipendien für die Dauer eines akademischen Jahres vergeben.
@@ -294,7 +334,7 @@ Das SBFI legt die Höhe der Stipendien gestützt auf die folgenden Kostenpauscha
 
 <sup>5</sup> Stimmt das SBFI dem Bezug nicht zu, so wird das Stipendium anteilsmässig nicht ausbezahlt oder zurückgefordert.
 
-###### Art. 22 Institutsbeiträge
+###### Art. 22 Institutsbeiträge und Studiengebühren[^4]
 
 <sup>1</sup> Das SBFI verfügt und entrichtet die Institutsbeiträge an das Collège d’Europe und an das EUI jährlich auf deren Antrag hin.
 
@@ -302,7 +342,7 @@ Das SBFI legt die Höhe der Stipendien gestützt auf die folgenden Kostenpauscha
 
 <sup>3</sup> Für das Collège d’Europe gilt das vom Verwaltungsrat des Collège d’Europe verabschiedete Budget während den vorangehenden vier Förderjahren.
 
-<sup>4</sup> Der Institutsbeitrag an das EUI wird aufgrund der Anzahl bewilligter Stipendien pro Kohorte und Jahr festgelegt. Er enthält die Studiengebühren von 12 000 Euro pro Stipendium.
+<sup>4</sup> Der Institutsbeitrag an das EUI wird auf der Grundlage der Anzahl bewilligter Stipendien pro Kohorte und Jahr festgelegt. Er wird mittels einer pauschalen Studiengebühr pro Stipendiaten und Stipendiatin in der Höhe von 12 000 Euro berechnet. Der Beitrag an die Studiengebühren kann jährlich an die Teuerung in Italien angepasst werden.[^5]
 
 ###### Art. 23 Auszahlung
 
@@ -423,7 +463,7 @@ Sie besteht aus den folgenden Mitgliedern:
 
 ###### Art. 34
 
-<sup>1</sup> Das WBF ist befugt, im Rahmen der internationalen Zusammenarbeit in der Bildung völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2] abzuschliessen.
+<sup>1</sup> Das WBF ist befugt, im Rahmen der internationalen Zusammenarbeit in der Bildung völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^6] abzuschliessen.
 
 <sup>2</sup> Es kann diese Kompetenz dem SBFI übertragen.
 
@@ -431,11 +471,11 @@ Sie besteht aus den folgenden Mitgliedern:
 
 ###### Art. 35 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 18. September 2015[^3] über die internationale Zusammenarbeit im Bereich der Bildung, der Berufsbildung, der Jugend und der Mobilitätsförderung wird aufgehoben.
+Die Verordnung vom 18. September 2015[^7] über die internationale Zusammenarbeit im Bereich der Bildung, der Berufsbildung, der Jugend und der Mobilitätsförderung wird aufgehoben.
 
 ###### Art. 36 Änderung eines anderen Erlasses
 
-…[^4]
+…[^8]
 
 ###### Art. 37 Inkrafttreten
 
@@ -543,6 +583,10 @@ Anhang
 | Pro Mobilität für Einzelpersonen mit besonderen Bedürfnissen (effektive Kosten, maximal) | 12 000 |
 
 [^1]: SR 414.51
-[^2]: SR 172.010
-[^3]: [AS 2015 3923]
-[^4]: Die Änderung kann unter AS 2022 165 konsultiert werden.
+[^2]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
+[^3]: Eingefügt durch Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
+[^4]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
+[^5]: Fassung gemäss Ziff. I der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 712).
+[^6]: SR 172.010
+[^7]: [AS 2015 3923]
+[^8]: Die Änderung kann unter AS 2022 165 konsultiert werden.
