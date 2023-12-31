@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "528.1"
 title: "Verordnung über den ABC-Schutz"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/528.1-115.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/528.1-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23420"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -242,7 +242,7 @@ Das AWEL
 - g. unterstützt die Feuerwehr und das Veterinäramt bei Dekontaminations- und Inaktivierungsmassnahmen,
 - h. stellt die Triage und die Diagnostik von Umweltproben sicher,
 - i. stellt bei Gefährdung durch Organismen die Überwachung (Monitoring) sicher,
-- j. arbeitet zum Schutz der Einsatzkräfte vor Gefährdung durch Mikroorganismen mit dem Amt für Wirtschaft und Arbeit zusammen.
+- j. arbeitet zum Schutz der Einsatzkräfte vor Gefährdung durch Mikroorganismen mit dem Amt für Wirtschaft[^21] zusammen.
 
 ###### § 27 Aufgaben der B-Fachberatenden
 
@@ -276,7 +276,7 @@ Das Veterinäramt stellt den Einsatzkräften für die Inaktivierung von freigese
 - c. die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte,
 - d. die Massnahmen zur Inaktivierung der Organismen.
 
-<sup>3</sup> Bei Tätigkeiten der Klasse 3 und höher gemäss Art. 7 der Einschliessungsverordnung sind die nach der Störfallverordnung vom 27. Februar 1991[^21] erforderlichen Massnahmen zu treffen. Die Betriebsinhaberinnen und Betriebsinhaber erstellen zusammen mit der Feuerwehr und dem AWEL insbesondere eine Einsatzplanung im Sinne von Anhang 3.2 lit. d Störfallverordnung. Die Einsatzplanung gibt zudem im Sinne von Abs. 2 lit. c Auskunft über die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte.
+<sup>3</sup> Bei Tätigkeiten der Klasse 3 und höher gemäss Art. 7 der Einschliessungsverordnung sind die nach der Störfallverordnung vom 27. Februar 1991[^22] erforderlichen Massnahmen zu treffen. Die Betriebsinhaberinnen und Betriebsinhaber erstellen zusammen mit der Feuerwehr und dem AWEL insbesondere eine Einsatzplanung im Sinne von Anhang 3.2 lit. d Störfallverordnung. Die Einsatzplanung gibt zudem im Sinne von Abs. 2 lit. c Auskunft über die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte.
 
 <sup>4</sup> Die Betriebsinhaberinnen und Betriebsinhaber reichen die Betriebs-Einsatzdokumentation B und die Einsatzplanung dem AWEL ein und sorgen für die dauernde Aktualität und Richtigkeit der Angaben.
 
@@ -323,7 +323,7 @@ Die Vorbereitung von Einsätzen bei C-Ereignissen und die Bewältigung von C-Ere
 
 ###### § 37 Chemiefachberatende
 
-<sup>1</sup> Das Forensische Institut Zürich stellt einen Bereitschaftsdienst mit Chemiefachberatenden sicher (Primärpikett).[^22]
+<sup>1</sup> Das Forensische Institut Zürich stellt einen Bereitschaftsdienst mit Chemiefachberatenden sicher (Primärpikett).[^23]
 
 <sup>2</sup> Die GVZ stellt einen ergänzenden Bereitschaftsdienst mit Chemiefachberatenden sicher (Sekundärpikett), der zum Einsatz kommt, wenn das Primärpikett nicht ausreicht.
 
@@ -337,11 +337,11 @@ Die Vorbereitung von Einsätzen bei C-Ereignissen und die Bewältigung von C-Ere
 
 ###### § 39 Messung und Untersuchung von Schadstoffen
 
-<sup>1</sup> Das Gewässerschutzlabor des AWEL stellt in den ihm gemäss § 6 der Verordnung über den Gewässerschutz[^23] zugewiesenen Bereichen die Analyse von umweltrelevanten Schadstoffen sicher.
+<sup>1</sup> Das Gewässerschutzlabor des AWEL stellt in den ihm gemäss § 6 der Verordnung über den Gewässerschutz[^24] zugewiesenen Bereichen die Analyse von umweltrelevanten Schadstoffen sicher.
 
 <sup>2</sup> Das Kantonale Labor Zürich, das Veterinäramt und das Amt für Landschaft und Natur stellen in den ihnen gemäss §§ 3 und 4 der Verordnung zum eidgenössischen Lebensmittelgesetz vom 28. Juni 1995[^16] zugewiesenen Bereichen die Messung und Beurteilung von schadstoffbelasteten Lebens- und Futtermitteln und von schadstoffbelastetem Trinkwasser sicher und ordnen die notwendigen Massnahmen an.
 
-<sup>3</sup> Das Forensische Institut Zürich stellt die Untersuchung anderer Schadstoffe sicher.[^22]
+<sup>3</sup> Das Forensische Institut Zürich stellt die Untersuchung anderer Schadstoffe sicher.[^23]
 
 ###### § 40 Aufgaben der Gemeinden
 
@@ -353,7 +353,7 @@ Die Vorbereitung von Einsätzen bei C-Ereignissen und die Bewältigung von C-Ere
 
 <sup>1</sup> Grössere öffentliche oder private Betriebe, bei denen ein erhöhtes Risiko eines C-Ereignisses besteht, organisieren eine Betriebsfeuerwehr und rüsten diese mit chemiewehrtauglichem, betriebsspezifischem Material aus. Die GVZ bestimmt diese Betriebe.
 
-<sup>2</sup> Die Inhaberinnen und Inhaber von Betrieben im Geltungsbereich der Störfallverordnung vom 27. Februar 1991[^21] erstellen eine Einsatzplanung für die Bewältigung von C-Ereignissen.
+<sup>2</sup> Die Inhaberinnen und Inhaber von Betrieben im Geltungsbereich der Störfallverordnung vom 27. Februar 1991[^22] erstellen eine Einsatzplanung für die Bewältigung von C-Ereignissen.
 
 <sup>3</sup> Sie reichen die Einsatzplanung der Feuerwehr ein (zuständige Stützpunkt- und Ortsfeuerwehr) und sorgen für die dauernde Aktualität und Richtigkeit der Angaben.
 
@@ -385,6 +385,7 @@ Diese Verordnung tritt am 1. April 2007 in Kraft.
 [^18]: SR 814.911.
 [^19]: SR 814.912.
 [^20]: Fassung gemäss Berichtigung vom 28. März 2007 (OS 62, 95).
-[^21]: SR 814.012.
-[^22]: Fassung gemäss RRB vom 7. Juli 2021 (OS 76, 393; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
-[^23]: LS 711.11.
+[^21]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 548; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
+[^22]: SR 814.012.
+[^23]: Fassung gemäss RRB vom 7. Juli 2021 (OS 76, 393; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^24]: LS 711.11.
