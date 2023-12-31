@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.100"
 title: "Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/44930/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237936/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8356"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Legge sull'assicurazione malattie e la riduzione dei premi
 (LAMRP)
-del 26 novembre 1995 (stato 1 gennaio 2014)
+del 26 novembre 1995 (stato 1 gennaio 2024)
 
 accettata dal Popolo il 26 novembre 19951)
-in base all'art. 97 della legge federale sull'assicurazione malattie del 18 marzo 1994 2)
+in base all'art. 97 della legge federale sull'assicurazione malattie del 18 marzo 19942)
 
 1. Obbligo d'assicurazione
 Art. 1
@@ -26,8 +26,8 @@ Competenza
 1
 I comuni sono competenti per l'esecuzione dell'obbligo d'assicurazione.
 2
-Essi provvedono affinché ogni persona soggetta all'obbligo sia assicurata per le
-cure medico-sanitarie. Essi affiliano a un assicuratore le persone che non hanno assolto tempestivamente il loro obbligo di assicurarsi.
+Essi provvedono affinché ogni persona soggetta all'obbligo sia assicurata per le cure medico-sanitarie. Essi affiliano a un assicuratore le persone che non hanno assolto
+tempestivamente il loro obbligo di assicurarsi.
 3
 Il Governo può fissare altre competenze per determinate categorie di persone. *
 Art. 2 *
@@ -37,7 +37,7 @@ L'Istituto delle assicurazioni sociali del Cantone dei Grigioni (IAS GR) è, ai 
 dell'articolo 64a LAMal, l'autorità cantonale competente per la comunicazione delle
 pretese degli assicuratori risultanti dall'assicurazione obbligatoria delle cure medicosanitarie che hanno condotto al rilascio di un attestato di carenza di beni o di un tito lo giuridico equivalente.
 2
-Esso si assume a carico del Cantone la quota prescritta dal diritto federale alle pre tese degli assicuratori confermate dall'organo di revisione.
+Esso si assume a carico del Cantone la quota prescritta dal diritto federale alle pretese degli assicuratori confermate dall'organo di revisione.
 Art. 2a *
 Comunicazione degli assicurati morosi
 1
@@ -110,13 +110,13 @@ Premi determinanti
 Il Governo stabilisce i premi determinanti per la riduzione dei premi. A tale scopo
 esso si basa sui premi medi per l'assicurazione malattie obbligatoria, in considerazione della riduzione dei premi conseguibile tramite forme assicurative con scelta limitata dei fornitori di prestazioni. Esso differenzia i premi determinanti a seconda delle
 categorie di persone e delle regioni. I premi determinanti possono essere al massimo
-del 15 per cento inferiori ai premi medi dell'assicurazione malattie obbligatoria sta biliti dalla Confederazione. *
+del 15 per cento inferiori ai premi medi dell'assicurazione malattie obbligatoria stabiliti dalla Confederazione. *
 2
 Per persone domiciliate in un Paese membro della Comunità europea sono determinanti i premi medi fissati dalla Confederazione. *
 Art. 8 *
 Calcolo della riduzione dei premi
 1
-I premi determinanti vengono ridotti nella misura in cui essi superino una franchi gia differenziata a seconda delle categorie di reddito.
+I premi determinanti vengono ridotti nella misura in cui essi superino una franchigia differenziata a seconda delle categorie di reddito.
 2
 L'aliquota ammonta al 5 per cento per redditi computabili fino a 10 000 franchi, al
 6,5 per cento fino a 20 000 franchi e all'8 per cento fino a 30 000 franchi. Essa aumenta per ciascuna successiva categoria di reddito di 10 000 franchi di 1 punto percentuale fino a raggiungere il 10 per cento. *
@@ -137,7 +137,7 @@ compiuti.
 Viene versato l'importo più alto dei due importi calcolati secondo i capoversi 2 e
 3. *
 5
-Se oltre il 30 per cento delle persone soggette all'obbligo di assicurazione nel Cantone che hanno più di 25 anni ha diritto alla riduzione, il Gran Consiglio può aumen tare l'aliquota secondo il capoverso 2 di al massimo il 2 per cento per ogni categoria
+Se oltre il 30 per cento delle persone soggette all'obbligo di assicurazione nel Cantone che hanno più di 25 anni ha diritto alla riduzione, il Gran Consiglio può aumentare l'aliquota secondo il capoverso 2 di al massimo il 2 per cento per ogni categoria
 di reddito o ridurre di al massimo 5000 franchi ognuna delle categorie di reddito del
 capoverso 3. *
 Art. 8a *
@@ -171,7 +171,7 @@ g)
 le tasse sociali e le assegnazioni a partiti politici secondo l'imposizione fiscale
 per l'imposta cantonale.
 2
-Nel caso di persone che hanno un diritto globale, i redditi computabili vengono ad dizionati.
+Nel caso di persone che hanno un diritto globale, i redditi computabili vengono addizionati.
 3
 Qualora i dati fiscali disponibili non corrispondano all'attuale capacità economica,
 il reddito computabile viene stabilito secondo doveroso apprezzamento in base ad
@@ -202,7 +202,7 @@ sussidi maternità.
 Le persone aventi diritto, le quali non sottostanno all'obbligo di assicurazione durante l'intero anno civile, hanno diritto alla riduzione dei premi in modo proporzionale.
 4
 Per la determinazione del reddito computabile di persone assoggettate all'imposta
-alla fonte, i redditi lordi soggetti all'imposta alla fonte determinanti per un anno civi le vengono presi in considerazione forfettariamente nella misura in cui essi rispecchino la situazione economica di persone tassate in via ordinaria.
+alla fonte, i redditi lordi soggetti all'imposta alla fonte determinanti per un anno civile vengono presi in considerazione forfettariamente nella misura in cui essi rispecchino la situazione economica di persone tassate in via ordinaria.
 5
 Per il calcolo e per il pagamento della riduzione del premio di persone assicurate
 con domicilio in un Paese membro dell'Unione europea il Governo può emanare prescrizioni particolari. A tal fine prende ad esempio la procedura della Confederazione
@@ -225,7 +225,7 @@ Versamento della riduzione dei premi
 1
 Se al momento dell'esame del diritto alla riduzione dei premi non sono disponibili i
 dati fiscali definitivi dell'anno precedente, all'assicuratore malattia della persona
-avente diritto viene versato un anticipo, se il diritto alla riduzione dei premi viene di mostrato in altro modo. L'anticipo viene calcolato in modo tale che la persona avente
+avente diritto viene versato un anticipo, se il diritto alla riduzione dei premi viene dimostrato in altro modo. L'anticipo viene calcolato in modo tale che la persona avente
 diritto non sarà probabilmente tenuta a un rimborso.
 2
 Se l'anticipo supera la riduzione dei premi, la persona avente diritto è tenuta a rim borsare la differenza. Il rimborso viene fatto valere dalla Cassa di compensazione
@@ -291,7 +291,7 @@ Art. 17 *
 2. Collaborazione dell'Amministrazione cantonale delle imposte
 1
 Tramite una procedura di richiamo, l'Amministrazione cantonale delle imposte
-mette i dati del programma informatico di tassazione, necessari per l'esecuzione del la riduzione dei premi, a disposizione della Cassa di compensazione AVS.
+mette i dati del programma informatico di tassazione, necessari per l'esecuzione della riduzione dei premi, a disposizione della Cassa di compensazione AVS.
 Art. 18 *
 3. Collaborazione dei comuni
 1
@@ -324,8 +324,96 @@ del tumore al seno, conformemente alle prescrizioni della Confederazione, se gli
 Art. 19b *
 Trasmissione dei dati
 1
-I comuni devono mettere gratuitamente a disposizione dell'organizzazione alla quale il Cantone ha affidato l'attuazione del programma i dati personali necessari in for ma elettronica.
+I comuni devono mettere gratuitamente a disposizione dell'organizzazione alla quale il Cantone ha affidato l'attuazione del programma i dati personali necessari in forma elettronica.
 
+3a. Autorizzazione a esercitare a carico dell'assicurazione
+obbligatoria delle cure medico-sanitarie *
+Art. 19c *
+Rilascio dell'autorizzazione
+1
+L'autorizzazione a esercitare a carico dell'assicurazione obbligatoria delle cure medico-sanitarie conformemente all'articolo 36 LAMal1) viene rilasciata dall'ufficio
+competente.
+2
+L'autorizzazione decade:
+a)
+se il suo titolare non ne fa uso entro sei mesi dal rilascio, tranne nel caso in cui
+il termine non possa essere rispettato per motivi fondati quali malattia, infortunio o perfezionamento professionale. L'autorizzazione decade indipendentemente dalla presenza di motivi fondati, se il suo titolare non ne fa uso entro
+dodici mesi dal rilascio;
+b)
+con dichiarazione scritta di rinuncia all'autorizzazione;
+c)
+con la rinuncia all'esercizio della professione oppure con la cessazione
+dell'attività dell'organizzazione nel Cantone dei Grigioni;
+d)
+con il compimento del 70° anno d'età, se non viene prodotto un certificato del
+medico delegato dal quale risulti che non sussistono motivi di ordine fisico o
+psichico in contrasto con l'esercizio della professione. Il certificato deve essere presentato ogni due anni.
+
+1)
+
+RS 832.10
+
+7
+
+542.100
+Art. 19d *
+Vigilanza
+1
+L'Ufficio esercita la vigilanza conformemente all'articolo 38 LAMal2).
+2
+I controlli ordinari vengono svolti su appuntamento. A tale scopo l'Ufficio o terzi
+da esso incaricati devono poter accedere ai locali, alle attrezzature e alle registrazioni e devono essere fornite loro le informazioni necessarie.
+3
+Se vi è il sospetto che le condizioni d'autorizzazione non siano più soddisfatte o
+che l'autorizzazione sia decaduta, la persona interessata rispettivamente l'organizzazione interessata deve concedere all'Ufficio o a terzi da esso incaricati l'accesso ai
+locali, alle attrezzature e alle registrazioni in ogni momento e senza preavviso.
+4
+L'Ufficio può disporre il sequestro di atti od oggetti.
+Art. 19e *
+Limitazione dell'autorizzazione di medici
+1
+Il Governo è competente per la limitazione del numero di medici conformemente
+all'articolo 55a LAMal2) e all'ordinanza sulla determinazione di numeri massimi di
+medici nel settore ambulatoriale3).
+2
+Esso può:
+a)
+determinare numeri massimi per l'autorizzazione di medici in campi di specializzazione medica che non rientrano nell'assistenza di base;
+b)
+sospendere il rilascio di autorizzazioni a medici dei campi di specializzazione
+medica che presentano un aumento dei costi al di sopra della media ai sensi
+dell'articolo 55a capoverso 6 LAMal.
+3
+Prima di determinare i numeri massimi, il Governo sente le associazioni dei fornitori di prestazioni, degli assicuratori e degli assicurati nonché i comuni e le regioni
+di assistenza sanitaria interessati.
+Art. 19f *
+Determinazione dei numeri massimi di medici
+1
+Nella determinazione dei numeri massimi di medici, il Governo tiene conto della
+raggiungibilità dei fornitori di prestazioni e della garanzia di un'assistenza sanitaria
+decentralizzata.
+2
+Esso determina i numeri massimi di medici per regione di assistenza sanitaria rispettivamente sottoregione oppure congiuntamente per più regioni di assistenza sanitaria confinanti.
+3
+Esso può determinare i numeri massimi di medici a livello sovracantonale dopo essersi coordinato con i Cantoni interessati.
+4
+Nella determinazione dei numeri massimi esso stabilisce il fattore di ponderazione
+da tenere in considerazione conformemente all'articolo 5 capoverso 2 dell'ordinanza
+sulla determinazione di numeri massimi di medici nel settore ambulatoriale 4) per
+campo di specializzazione medica e regione di assistenza sanitaria.
+2)
+2)
+3)
+4)
+
+8
+
+RS 832.10
+RS 832.10
+RS 832.107
+RS 832.107
+
+542.100
 4. Disposizioni finali e transitorie *
 Art. 20 *
 
@@ -335,10 +423,10 @@ Art. 21
 Abrogazione di atti legislativi
 1
 Viene abrogata la legge sull'assicurazione contro le malattie del 26 settembre
-19931).
+19932).
 Art. 21a *
 
-Modifica di atti normativi2)
+Modifica di atti normativi3)
 
 Art. 22 *
 
@@ -352,27 +440,21 @@ vigore della presente revisione parziale, si applica la procedura secondo il dir
 previgente.
 2
 I diritti alla riduzione dei premi pendenti al momento dell'entrata in vigore della revisione parziale vengono calcolati ed evasi secondo il diritto previgente. *
-
-1)
-2)
-
-AGS 1993, 2860
-Le modifiche del diritto previgente non vengono indicate.
-
-7
-
-542.100
 Art. 23
 Entrata in vigore
 1
 La legge viene dichiarata in vigore dal Governo dopo l'accettazione da parte del
-Popolo e l'approvazione della Confederazione. 3)
+Popolo e l'approvazione della Confederazione.4)
 
+2)
 3)
+4)
 
-8
-
+AGS 1993, 2860
+Le modifiche del diritto previgente non vengono indicate.
 Entrata in vigore il 1o gen. 1996 con DG del 5 dic. 1995
+
+9
 
 542.100
 
@@ -426,6 +508,13 @@ Decisione
 28.08.2013
 28.08.2013
 28.08.2013
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+
+10
 
 Entrata in vigore
 01.01.1996
@@ -476,6 +565,11 @@ Entrata in vigore
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elemento
 atto normativo
@@ -526,6 +620,11 @@ Art. 20
 Art. 21a
 Art. 22
 Art. 22a cpv. 2
+Titolo 3a.
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
 
 Cambiamento
 prima versione
@@ -576,12 +675,19 @@ abrogazione
 revisione totale
 abrogazione
 introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2006, 3318
--
-
-9
+2023-035
+2023-035
+2023-035
+2023-035
+2023-035
 
 542.100
 
@@ -629,14 +735,17 @@ Art. 19 cpv. 2
 Titolo 3.
 Art. 19a
 Art. 19b
+Titolo 3a.
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
 Titolo 4.
 Art. 20
 Art. 21a
 Art. 22
 Art. 22a
 Art. 22a cpv. 2
-
-10
 
 Decisione
 26.11.1995
@@ -681,6 +790,11 @@ Decisione
 27.08.2009
 27.08.2009
 27.08.2009
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
 27.08.2009
 28.08.2013
 28.08.2013
@@ -731,6 +845,11 @@ Entrata in vigore
 01.04.2010
 01.04.2010
 01.04.2010
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.04.2010
 01.01.2014
 01.01.2014
@@ -781,6 +900,11 @@ modifica
 introduzione
 introduzione
 introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 modifica
 abrogazione
 revisione totale
@@ -790,4 +914,11 @@ introduzione
 
 Rimando AGS
 2006, 3318
+2023-035
+2023-035
+2023-035
+2023-035
+2023-035
 -
+
+11

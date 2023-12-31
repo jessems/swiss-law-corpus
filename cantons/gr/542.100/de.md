@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.100"
 title: "Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/44930/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8356"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Krankenversicherung und die
 Prämienverbilligung (KPVG)
-Vom 26. November 1995 (Stand 1. Januar 2014)
+Vom 26. November 1995 (Stand 1. Januar 2024)
 
 Gestützt auf Art. 97 des Bundesgesetzes über die Krankenversicherung vom
 18. März 19941)
@@ -54,7 +54,7 @@ B vom 7. März 1995, 46; GRP 1995/96, 15, 97
 Art. 2a *
 Bekanntgabe von säumigen Versicherten
 1
-Die Versicherer haben der SVA die Schuldnerinnen und Schuldner bekanntzuge ben, die betrieben werden.
+Die Versicherer haben der SVA die Schuldnerinnen und Schuldner bekanntzugeben, die betrieben werden.
 
 2. Prämienverbilligung
 2.1. SYSTEM
@@ -63,7 +63,8 @@ Zweck
 1
 Durch die Verbilligung der Prämien für die Krankenpflege-Grundversicherung soll
 den beitragsberechtigten Personen in bescheidenen wirtschaftlichen Verhältnissen
-ein angemessener Versicherungsschutz zu finanziell tragbaren Bedingungen gewährleistet werden.
+ein angemessener Versicherungsschutz zu finanziell tragbaren Bedingungen
+gewährleistet werden.
 Art. 4
 Subsidiäres Recht
 1
@@ -76,7 +77,7 @@ Anspruch auf Prämienverbilligung haben: *
 a)
 Personen mit Wohnsitz im Kanton Graubünden;
 b)
-Personen mit einer Aufenthaltsbewilligung im Kanton Graubünden, die mindestens drei Monaten gültig ist, sofern sie der obligatorischen Krankenpflege versicherung unterstehen;
+Personen mit einer Aufenthaltsbewilligung im Kanton Graubünden, die mindestens drei Monaten gültig ist, sofern sie der obligatorischen Krankenpflegeversicherung unterstehen;
 c)
 Personen, die aufgrund des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten über die Freizügigkeit sowie seinem Anhang II der obligatorischen Krankenpflegeversicherung unterstellt sind und für die gemäss Zuständigkeitsregelung des Bundes der Kanton Graubünden zuständig ist.
 2
@@ -108,7 +109,7 @@ Die Regierung legt die für die Prämienverbilligung massgebenden Prämien fest.
 Sie orientiert sich dabei an den Durchschnittsprämien für die obligatorische Krankenpflegeversicherung unter Berücksichtigung der durch Versicherungsformen mit
 eingeschränkter Wahl des Leistungserbringers erzielbaren Prämienreduktion. Sie
 stuft die massgebenden Prämien nach Personenkategorien und Regionen ab. Die
-massgebenden Prämien dürfen maximal 15 Prozent tiefer als die vom Bund festge legten Durchschnittsprämien der obligatorischen Krankenpflegeversicherung festgelegt werden. *
+massgebenden Prämien dürfen maximal 15 Prozent tiefer als die vom Bund festgelegten Durchschnittsprämien der obligatorischen Krankenpflegeversicherung festgelegt werden. *
 2
 Für Personen mit Wohnsitz in einem Mitgliedstaat der europäischen Gemeinschaft
 sind die vom Bund festgelegten Durchschnittsprämien massgebend. *
@@ -208,8 +209,9 @@ Für die Ermittlung des anrechenbaren Einkommens von quellensteuerpflichtigen
 Personen werden die für ein Kalenderjahr massgebenden quellensteuerpflichtigen
 Bruttoeinkünfte pauschal soweit berücksichtigt, als sie die wirtschaftlichen Verhältnisse von ordentlich besteuerten Personen wiedergeben.
 5
-Für die Berechnung und Auszahlung der Prämienverbilligung von versicherten Personen mit Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft kann die
-Regierung besondere Vorschriften erlassen. Sie orientiert sich dabei am Bundesverfahren und an den entsprechenden Verfahren anderer Kantone. *
+Für die Berechnung und Auszahlung der Prämienverbilligung von versicherten
+Personen mit Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft kann
+die Regierung besondere Vorschriften erlassen. Sie orientiert sich dabei am Bundesverfahren und an den entsprechenden Verfahren anderer Kantone. *
 3
 
 Art. 10
@@ -225,7 +227,7 @@ d) * die Ermächtigung zur Auskunftserteilung verweigert wird.
 Art. 11 *
 Auszahlung der Prämienverbilligung
 1
-Liegen die definitiven Steuerdaten des Vorjahres bei der Bearbeitung des Prämien verbilligungsanspruchs nicht vor, so wird dem Krankenversicherer der anspruchsberechtigten Person eine Vorschusszahlung ausgerichtet, wenn der Anspruch auf Prämienverbilligung anderweitig ausgewiesen ist. Diese ist so zu bemessen, dass die anspruchsberechtigte Person voraussichtlich nicht rückerstattungspflichtig wird.
+Liegen die definitiven Steuerdaten des Vorjahres bei der Bearbeitung des Prämienverbilligungsanspruchs nicht vor, so wird dem Krankenversicherer der anspruchsberechtigten Person eine Vorschusszahlung ausgerichtet, wenn der Anspruch auf Prämienverbilligung anderweitig ausgewiesen ist. Diese ist so zu bemessen, dass die anspruchsberechtigte Person voraussichtlich nicht rückerstattungspflichtig wird.
 2
 Übersteigt die Vorschusszahlung die Prämienverbilligung, wird die anspruchsberechtigte Person für die Differenz rückerstattungspflichtig. Die Rückerstattung wird
 von der AHV-Ausgleichskasse gegenüber dem zuständigen Krankenversicherer geltend gemacht. Dieser rechnet den zurückzuerstattenden Betrag mit der versicherten
@@ -295,7 +297,8 @@ Die Regierung kann die Auszahlung geringfügiger Beträge ausschliessen. *
 Art. 17 *
 2. Mitwirkung der kantonalen Steuerverwaltung
 1
-Die kantonale Steuerverwaltung stellt der AHV-Ausgleichskasse über ein Abrufverfahren die für den Vollzug der Prämienverbilligung notwendigen Daten des EDVVeranlagungsprogrammes zur Verfügung.
+Die kantonale Steuerverwaltung stellt der AHV-Ausgleichskasse über ein Abrufverfahren die für den Vollzug der Prämienverbilligung notwendigen Daten des
+EDV-Veranlagungsprogrammes zur Verfügung.
 Art. 18 *
 3. Mitwirkung der Gemeinden
 1
@@ -326,26 +329,116 @@ Datenlieferung
 Die Gemeinden haben der vom Kanton mit der Durchführung des Programms
 betrauten Organisation unentgeltlich die erforderlichen Personendaten in elektronischer Form zuzustellen.
 
+7
+
+542.100
+3a. Zulassung zur Tätigkeit zulasten der obligatorischen
+Krankenpflegeversicherung *
+Art. 19c *
+Erteilung der Zulassung
+1
+Die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung gemäss Artikel 36 KVG1) wird vom zuständigen Amt erteilt.
+2
+Die Zulassung verfällt:
+a)
+wenn ihre Inhaberin oder ihr Inhaber nicht innert sechs Monaten nach der Erteilung von ihr Gebrauch macht, ausser wenn die Frist aus berechtigten Gründen wie Krankheit, Unfall oder Weiterbildung nicht eingehalten werden kann.
+Die Zulassung verfällt unabhängig vom Vorliegen berechtigter Gründe, wenn
+ihre Inhaberin oder ihr Inhaber nicht innert zwölf Monaten nach der Erteilung
+von ihr Gebrauch macht;
+b)
+mit schriftlich erklärtem Verzicht auf die Zulassung;
+c)
+mit Aufgabe der Berufsausübung oder mit Einstellung des Betriebs der Organisation im Kanton Graubünden;
+d)
+mit Erfüllung des 70. Altersjahrs, sofern nicht der amtsärztliche Nachweis erbracht wird, dass keine physischen oder psychischen Gründe gegen die Berufsausübung vorliegen. Der Nachweis ist alle zwei Jahre zu erbringen.
+Art. 19d *
+Aufsicht
+1
+Das Amt übt die Aufsicht gemäss Artikel 38 KVG2) aus.
+2
+Die ordentlichen Kontrollen erfolgen nach Terminabsprache. Dazu ist dem Amt
+oder den von ihm beauftragten Dritten der Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen Auskünfte zu erteilen.
+3
+Bei Verdacht auf nachträgliche Nichterfüllung der Zulassungsvoraussetzungen
+oder auf Verfall der Zulassung hat die betreffende Person beziehungsweise die
+betreffende Organisation dem Amt oder den von ihm beauftragten Dritten jederzeit
+und unangemeldet Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren.
+4
+Das Amt kann Akten oder Gegenstände beschlagnahmen.
+Art. 19e *
+Beschränkung der Zulassung von Ärztinnen und Ärzten
+1
+Die Regierung ist für die Beschränkung der Anzahl Ärztinnen und Ärzte gemäss
+Artikel 55a KVG3) und der Verordnung über die Festlegung der Höchstzahlen für
+Ärztinnen und Ärzte im ambulanten Bereich4) zuständig.
+1)
+2)
+3)
+4)
+
+8
+
+SR 832.10
+SR 832.10
+SR 832.10
+SR 832.107
+
+542.100
+2
+
+Sie kann:
+a)
+in medizinischen Fachgebieten, die nicht zur Grundversorgung gehören,
+Höchstzahlen für die Zulassung von Ärztinnen und Ärzten festlegen;
+b)
+in medizinischen Fachgebieten mit einem überdurchschnittlichen Kostenwachstum nach Artikel 55a Absatz 6 KVG die Erteilung von Zulassungen an
+Ärztinnen und Ärzten des betroffenen Fachgebiets sistieren.
+3
+Vor der Festlegung der Höchstzahlen hört die Regierung die Verbände der Leistungserbringer, der Versicherer und der Versicherten sowie die betroffenen Gemeinden und Gesundheitsversorgungsregionen an.
+Art. 19f *
+Festlegung der Höchstzahlen für Ärztinnen und Ärzte
+1
+Die Regierung berücksichtigt bei der Festlegung der Höchstzahlen für Ärztinnen
+und Ärzte die Erreichbarkeit der Leistungserbringer und die Gewährleistung einer
+dezentralen Gesundheitsversorgung.
+2
+Sie legt die Höchstzahlen für Ärztinnen und Ärzte pro Gesundheitsversorgungsregion beziehungsweise Subregion oder für mehrere benachbarte Gesundheitsversorgungsregionen gemeinsam fest.
+3
+Sie kann die Höchstzahlen für Ärztinnen und Ärzte nach Koordination mit den
+betroffenen Kantonen kantonsübergreifend festlegen.
+4
+Sie legt den bei der Festlegung der Höchstzahlen zu berücksichtigenden Gewichtungsfaktor gemäss Artikel 5 Absatz 2 der Verordnung über die Festlegung der
+Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich 1) pro medizinisches
+Fachgebiet und Gesundheitsversorgungsregion fest.
+
 4. Schluss- und Übergangsbestimmungen *
 Art. 20 *
 
 …
 
-7
-
-542.100
 Art. 21
 Aufhebung von Erlassen
 1
-Das Gesetz über die Krankenversicherung vom 26. September 19931) wird aufgehoben.
+Das Gesetz über die Krankenversicherung vom 26. September 19932) wird aufgehoben.
 Art. 21a *
 
-Änderung von Erlassen2)
+Änderung von Erlassen3)
 
 Art. 22 *
 
 …
 
+1)
+2)
+3)
+
+SR 832.107
+AGS 1993, 2860
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+9
+
+542.100
 Art. 22a *
 Anwendung bisherigen Rechts
 1
@@ -357,16 +450,12 @@ Art. 23
 Inkrafttreten
 1
 Das Gesetz wird nach der Annahme durch das Volk und der Genehmigung durch
-den Bund von der Regierung in Kraft gesetzt 3).
+den Bund von der Regierung in Kraft gesetzt3).
 
-1)
-2)
 3)
 
-8
+10
 
-AGS 1993, 2860
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 Mit RB vom 5. Dezember 1995 auf den 1. Januar 1996 in Kraft gesetzt.
 
 542.100
@@ -421,6 +510,11 @@ Beschluss
 28.08.2013
 28.08.2013
 28.08.2013
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
 
 Inkrafttreten
 01.01.1996
@@ -471,6 +565,11 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Erlass
@@ -521,6 +620,11 @@ Art. 20
 Art. 21a
 Art. 22
 Art. 22a Abs. 2
+Titel 3a.
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
 
 Änderung
 Erstfassung
@@ -571,12 +675,21 @@ aufgehoben
 totalrevidiert
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 3318
--
+2023-035
+2023-035
+2023-035
+2023-035
+2023-035
 
-9
+11
 
 542.100
 
@@ -624,6 +737,11 @@ Art. 19 Abs. 2
 Titel 3.
 Art. 19a
 Art. 19b
+Titel 3a.
+Art. 19c
+Art. 19d
+Art. 19e
+Art. 19f
 Titel 4.
 Art. 20
 Art. 21a
@@ -631,7 +749,7 @@ Art. 22
 Art. 22a
 Art. 22a Abs. 2
 
-10
+12
 
 Beschluss
 26.11.1995
@@ -676,6 +794,11 @@ Beschluss
 27.08.2009
 27.08.2009
 27.08.2009
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
 27.08.2009
 28.08.2013
 28.08.2013
@@ -726,6 +849,11 @@ Inkrafttreten
 01.04.2010
 01.04.2010
 01.04.2010
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.04.2010
 01.01.2014
 01.01.2014
@@ -776,6 +904,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 aufgehoben
 totalrevidiert
@@ -785,4 +918,9 @@ eingefügt
 
 AGS Fundstelle
 2006, 3318
+2023-035
+2023-035
+2023-035
+2023-035
+2023-035
 -
