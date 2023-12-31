@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.1/versions/7484/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.1/versions/7926/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Justizgesetz
 
 (JG)
 
-vom 31.05.2010 (Fassung in Kraft getreten am 01.01.2022)
+vom 31.05.2010 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -465,6 +465,19 @@ beschliesst:
 
 <sup>3</sup> Im Gesamtgericht entscheidet bei Stimmengleichheit die Stimme der vorsitzenden Person.
 
+###### Art. 46a Ansprechperson für den Datenschutz
+
+<sup>1</sup> Das Kantonsgericht bezeichnet eine Ansprechperson für den Datenschutz im Sinne von Artikel 45 des Gesetzes vom 12. Oktober 2023 über den Datenschutz (DSchG).
+
+<sup>2</sup> Sie hat folgende Aufgaben:
+
+- a) sie berät und sensibilisiert die Höfe und die zentralen Dienste des Kantonsgerichts im Bereich des Datenschutzes;
+- b) sie arbeitet bei der Erstellung von Folgenabschätzungen im Sinne der Datenschutzgesetzgebung mit;
+- c) sie bearbeitet Anfragen von betroffenen Personen zur Bearbeitung ihrer Daten;
+- d) sie beantwortet Anfragen der kantonalen Aufsichtsbehörde im Datenschutzbereich.
+
+<sup>3</sup> Die Ansprechperson für den Datenschutz greift nicht in laufende Gerichtsverfahren ein.
+
 ###### Art. 47 Einheitliche Rechtsprechung
 
 <sup>1</sup> Das Kantonsgericht sorgt für eine einheitliche Rechtsprechung der Gerichtshöfe; dies gilt insbesondere für die Anwendung des Verfahrensrechts.
@@ -689,6 +702,19 @@ beschliesst:
 <sup>1</sup> Die auf dem Gebiet der Jugendkriminalität spezialisierten Staatsanwältinnen und Staatsanwälte bilden die Jugendstaatsanwaltschaft. Sie nehmen alle Befugnisse wahr, die nach der Jugendstrafprozessordnung der Jugendstaatsanwaltschaft zustehen. Sie können insbesondere gegen Strafbefehle Einsprache erheben und Nichtanhandnahme-, Sistierungs- und Einstellungsverfügungen genehmigen.
 
 <sup>2</sup> Sie können auch Verfahren gegen Erwachsene führen.
+
+###### Art. 71a Ansprechperson für den Datenschutz
+
+<sup>1</sup> Die Staatsanwaltschaft ernennt eine Ansprechperson für den Datenschutz im Sinne von Artikel 45 DSchG.
+
+<sup>2</sup> Sie hat folgende Aufgaben:
+
+- a) sie berät und sensibilisiert das Personal der Staatsanwaltschaft im Bereich des Datenschutzes;
+- b) sie arbeitet bei der Erstellung von Folgenabschätzungen im Sinne der Datenschutzgesetzgebung mit;
+- c) sie bearbeitet Anfragen von betroffenen Personen zur Bearbeitung ihrer Daten;
+- d) sie beantwortet Anfragen der kantonalen Aufsichtsbehörde im Datenschutzbereich.
+
+<sup>3</sup> Die Ansprechperson für den Datenschutz greift nicht in laufende Gerichtsverfahren ein.
 
 ### 4.4.4 Zwangsmassnahmengericht
 
@@ -1269,9 +1295,9 @@ beschliesst:
 
 <sup>1</sup> Die Bearbeitung und Aufbewahrung von Daten nach Abschluss des Strafverfahrens richtet sich nach Bundesrecht und überdies nach:
 
-- a) dem Gesetz über den Datenschutz (DSchG);
-- b) dem Reglement über die Sicherheit der Personendaten (DSR);
-- c) den Richtlinien des Kantonsgerichts über die Vorarchivierung von Gerichtsakten.
+- a) der kantonalen Datenschutzgesetzgebung;
+- b) der kantonalen Gesetzgebung zur Informationssicherheit;
+- c) der kantonalen Gesetzgebung über die Archivierung, einschliesslich der einschlägigen Richtlinien des Kantonsgerichts.
 
 ###### Art. 141 Parteieigenschaft (Art. 104 Abs. 2 StPO)
 
@@ -1649,6 +1675,11 @@ beschliesst:
 | 09.09.2021 | Art. 115 Abs. 5 | eingefügt | 01.01.2022 | 2021_111 |
 | 09.09.2021 | Art. 119 Abs. 1 | geändert | 01.01.2022 | 2021_111 |
 | 09.09.2021 | Art. 163 Abs. 3 | eingefügt | 01.01.2022 | 2021_111 |
+| 12.10.2023 | Art. 46a | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 71a | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 140 Abs. 1, a) | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 140 Abs. 1, b) | geändert | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 140 Abs. 1, c) | geändert | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1676,6 +1707,7 @@ beschliesst:
 | Art. 44 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 44 Abs. 2 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 45 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 46a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 47 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 51 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 51 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1693,6 +1725,7 @@ beschliesst:
 | Art. 66 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 67 Abs. 4 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 71 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 71a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 73 Abs. 1 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 74 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 75 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1718,6 +1751,9 @@ beschliesst:
 | Abschnitt 7.3 | geändert | 16.07.2010 | 01.01.2011 | 2010_066a |
 | Art. 135 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 139 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 140 Abs. 1, a) | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 140 Abs. 1, b) | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 140 Abs. 1, c) | geändert | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 144 | geändert | 16.07.2010 | 01.01.2011 | 2010_066a |
 | Art. 145 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 145a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |

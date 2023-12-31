@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.1/versions/7484/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.1/versions/7926/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la justice
 
 (LJ)
 
-du 31.05.2010 (version entrée en vigueur le 01.01.2022)
+du 31.05.2010 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -465,6 +465,19 @@ Décrète:
 
 <sup>3</sup> Dans le Tribunal plénier, la voix du président ou de la présidente est prépondérante en cas d'égalité.
 
+###### Art. 46a Correspondant ou correspondante à la protection des données
+
+<sup>1</sup> Le Tribunal cantonal désigne un correspondant ou une correspondante à la protection des données au sens de l'article 45 de la loi du 12 octobre 2023 sur la protection des données (LPrD).
+
+<sup>2</sup> Il ou elle a pour tâches de:
+
+- a) conseiller et sensibiliser les cours et les services centraux du Tribunal cantonal en matière de protection des données;
+- b) collaborer à l'élaboration des analyses d'impact au sens de la législation sur la protection des données;
+- c) traiter les demandes des personnes concernées relatives au traitement de leurs données;
+- d) répondre aux demandes de l'Autorité cantonale de surveillance en matière de protection des données.
+
+<sup>3</sup> Le correspondant ou la correspondante à la protection des données n'intervient pas dans les affaires juridictionnelles en cours.
+
 ###### Art. 47 Unité de la jurisprudence
 
 <sup>1</sup> Le Tribunal cantonal veille à assurer l'unité de la jurisprudence entre les cours, en particulier dans l'application du droit de procédure.
@@ -689,6 +702,19 @@ Décrète:
 <sup>1</sup> Les procureur-e-s spécialisés en matière de délinquance juvénile forment le Ministère public des mineurs. Ils exercent toutes les tâches qui incombent à ce dernier conformément à la procédure pénale applicable aux mineurs. Ils peuvent notamment former opposition contre les ordonnances pénales et approuvent les ordonnances de non-entrée en matière, de suspension et de classement.
 
 <sup>2</sup> Ils peuvent également conduire des procédures contre des adultes.
+
+###### Art. 71a Correspondant ou correspondante à la protection des données
+
+<sup>1</sup> Le Ministère public désigne un correspondant ou une correspondante à la protection des données au sens de l'article 45 LPrD.
+
+<sup>2</sup> Il ou elle a pour tâches de:
+
+- a) conseiller et sensibiliser le personnel du Ministère public en matière de protection des données;
+- b) collaborer à l'élaboration des analyses d'impact au sens de la législation sur la protection des données;
+- c) traiter les demandes des personnes concernées relatives au traitement de leurs données;
+- d) répondre aux demandes de l'Autorité cantonale de surveillance en matière de protection des données.
+
+<sup>3</sup> Le correspondant ou la correspondante à la protection des données n'intervient pas dans les affaires juridictionnelles en cours.
 
 ### 4.4.4 Tribunal des mesures de contrainte
 
@@ -1269,9 +1295,9 @@ Décrète:
 
 <sup>1</sup> Après la clôture de la procédure pénale, le traitement et la conservation des données sont régis par les dispositions fédérales et au surplus:
 
-- a) par la loi cantonale sur la protection des données (LPrD);
-- b) par le règlement cantonal sur la sécurité des données personnelles (RSD);
-- c) par les directives du Tribunal cantonal sur le préarchivage des dossiers judiciaires.
+- a) par la législation cantonale sur la protection des données;
+- b) par la législation cantonale sur la sécurité de l'information;
+- c) par la législation cantonale sur l'archivage, y compris les directives du Tribunal cantonal dans ce domaine.
 
 ###### Art. 141 Qualité de partie (art. 104 al. 2 CPP)
 
@@ -1649,6 +1675,11 @@ Décrète:
 | 09.09.2021 | Art. 115 al. 5 | introduit | 01.01.2022 | 2021_111 |
 | 09.09.2021 | Art. 119 al. 1 | modifié | 01.01.2022 | 2021_111 |
 | 09.09.2021 | Art. 163 al. 3 | introduit | 01.01.2022 | 2021_111 |
+| 12.10.2023 | Art. 46a | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 71a | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 140 al. 1, a) | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 140 al. 1, b) | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 140 al. 1, c) | modifié | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -1676,6 +1707,7 @@ Décrète:
 | Art. 44 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 44 al. 2 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 45 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 46a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 47 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 51 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 51 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1693,6 +1725,7 @@ Décrète:
 | Art. 66 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 67 al. 4 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 71 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 71a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 73 al. 1 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 74 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 75 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1718,6 +1751,9 @@ Décrète:
 | Section 7.3 | modifié | 16.07.2010 | 01.01.2011 | 2010_066a |
 | Art. 135 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 139 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 140 al. 1, a) | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 140 al. 1, b) | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 140 al. 1, c) | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 144 | modifié | 16.07.2010 | 01.01.2011 | 2010_066a |
 | Art. 145 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 145a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
