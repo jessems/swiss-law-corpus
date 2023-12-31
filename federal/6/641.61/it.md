@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli oli minerali (LIOm)"
 short: "LIOm"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20230901-it-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposizione degli oli minerali
 
 (LIOm)
 
-del 21 giugno 1996 (Stato 1° settembre 2023)
+del 21 giugno 1996 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -573,6 +573,10 @@ Le domande di restituzione per le merci assoggettate all’aliquota di favore e 
 
 Data dell’entrata in vigore: 1° gennaio 1997[^43]
 
+# Disposizione transitoria relativa alla modifica del 23 marzo 2007[^44]
+
+Gli articoli 12*a*, 12*b*, 12*c* e 20*a*, nonché l’allegato 1*a* hanno effetto per al massimo dodici anni dall’entrata in vigore della presente modifica.
+
 Allegato 1
 
 (art. 12 cpv. 1)
@@ -786,7 +790,7 @@ Allegato 1a
 
 # Tariffa d’imposta per il gas naturale e il gas liquido utilizzati come carburante
 
-| Voce di tariffa<sup>[^44]</sup> | Designazione della merce | Imposizione fiscale<sup>[^45]</sup> (art. 12) | Agevolazione fiscale (art. 12*a*) | Imposizione fiscale (art. 12*a*) | Imposta sugli oli minerali | Supplemento fiscale sugli oli minerali |
+| Voce di tariffa<sup>[^45]</sup> | Designazione della merce | Imposizione fiscale<sup>[^46]</sup> (art. 12) | Agevolazione fiscale (art. 12*a*) | Imposizione fiscale (art. 12*a*) | Imposta sugli oli minerali | Supplemento fiscale sugli oli minerali |
 |---|---|---|---|---|---|---|
 |  |  | Fr. | Fr. | Fr. | Fr. | Fr. |
 |  |  | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg |
@@ -820,7 +824,7 @@ Allegato 2
 
 # Diritto vigente: modifica
 
-...[^46]
+...[^47]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
@@ -830,15 +834,15 @@ Allegato 2
 [^6]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 30 giu. 2021 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2022 (RU 2021 445).
 [^7]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
 [^8]: Introdotta dall’all. 3 n. 1 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
-[^9]: Introdotta dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^10]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^9]: Introdotta dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogata al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
+[^10]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
 [^11]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^12]: Introdotto dal n. I della L del 23 mar. 2007, in vigore dal 1° lug. (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^13]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^14]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^15]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^12]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
+[^13]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
+[^14]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
+[^15]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
 [^16]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2028 (RU 2020 1269; FF 2019 4719 4827).
-[^17]: Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^17]: Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
 [^18]: Introdotta dall’all. n. II 6 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 [^19]: RS 192.12
 [^20]: Introdotta dall’all. n. II 6 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
@@ -847,8 +851,8 @@ Allegato 2
 [^23]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
 [^24]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
 [^25]: Nuovo testo giusta il n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2020 07 (RU 2007 2693; FF 2006 2283 2305).
-[^26]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^27]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^26]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
+[^27]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
 [^28]: RS 235.1
 [^29]: Introdotto dall’all. 1 n. II 52 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^30]: RS 281.1
@@ -865,6 +869,7 @@ Allegato 2
 [^41]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^42]: Abrogato dall’all. n. 9 della L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 [^43]: DCF del 20 nov. 1996.
-[^44]: RS 632.10 Allegato; giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il testo può essere consultato all’indirizzo www.ezv.admin.ch. Le modifiche sono pure riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.
-[^45]: Imposta sugli oli minerali e supplemento fiscale sugli oli minerali.
-[^46]: Le mod. possono essere consultate alla RU 1996 3371.
+[^44]: RU 2008 579, FF 2006 3889
+[^45]: RS 632.10 Allegato; giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il testo può essere consultato all’indirizzo www.ezv.admin.ch. Le modifiche sono pure riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.
+[^46]: Imposta sugli oli minerali e supplemento fiscale sugli oli minerali.
+[^47]: Le mod. possono essere consultate alla RU 1996 3371.
