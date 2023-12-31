@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192724/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (RVzEGzStPO)
-Vom 21. Dezember 2010 (Stand 1. Januar 2021)
+Vom 21. Dezember 2010 (Stand 1. Januar 2024)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) sowie Art. 7 Abs. 4,
 Art. 11 Abs. 2, Art. 29 Abs. 2, Art. 34 Abs. 1 lit. c und d, Art. 34 Abs. 2,
@@ -27,12 +27,8 @@ Gliederung
 1
 Die Staatsanwaltschaft gliedert sich in:
 a)
-Erste
-Staatsanwältin/Erster
-Staatsanwalt
-und
-deren/dessen
-Stellvertreterin/Stellvertreter;
+Erste Staatsanwältin/Erster Staatsanwalt und deren/dessen Stellvertreterin/
+Stellvertreter;
 b)
 Kanzlei;
 c)
@@ -93,7 +89,7 @@ ihre oder seine Stellvertretung oder hinsichtlich der jeweiligen Abteilung an di
 Leitende Staatsanwältin oder den Leitenden Staatsanwalt beziehungsweise an die
 Leitende Jugendanwältin oder den Leitenden Jugendanwalt übertragen.
 3
-Die Stellvertretung der Ersten Staatsanwältin oder des Erstes Staatsanwalts übt de ren oder dessen Aufgaben aus, wenn:
+Die Stellvertretung der Ersten Staatsanwältin oder des Erstes Staatsanwalts übt deren oder dessen Aufgaben aus, wenn:
 a)
 eine Aufgabe ihr oder ihm im Einzelfall oder generell übertragen worden ist;
 b)
@@ -114,8 +110,8 @@ Archivierung der Akten des Strafverfahrens;
 e)
 Betreuung der Bibliothek;
 f)
-Erledigung weiterer administrativer Arbeiten im Zusammenhang mit Strafverfahren oder dem Personalwesen auf Anweisung der Ersten Staatsanwältin oder
-des Ersten Staatsanwalts und der Kanzleichefin oder des Kanzleichefs.
+Erledigung weiterer administrativer Arbeiten im Zusammenhang mit Strafverfahren oder dem Personalwesen auf Anweisung der Ersten Staatsanwältin
+oder des Ersten Staatsanwalts und der Kanzleichefin oder des Kanzleichefs.
 
 2
 
@@ -127,14 +123,22 @@ Die kantonale Koordinationsstelle für das Strafregister wird nach Massgabe des
 Bundesrechts von der Staatsanwaltschaft geführt.
 2
 Ihr obliegen auch die weiteren Aufgaben gemäss der bundesrätlichen Verordnung
-über das Strafregister1).
+über das Strafregister3).
+Art. 5a *
+Automatisiertes Fingerabdruck-Identifikationssystem
+1
+Die Kantonspolizei (Kriminaltechnischer Dienst) ist als zentrale Stelle (zentrale
+Meldestelle) im Sinne von Artikel 22 Absatz 3 der Verordnung über die Bearbeitung
+biometrischer erkennungsdienstlicher Daten4) für die Meldung von Löschungsereignissen verantwortlich.
+2
+Die meldepflichtigen Behörden melden der zentralen Meldestelle Löschungsereignisse spätestens 20 Tage nach Eintritt des für die Löschung massgeblichen Ereignisses.
 
 2. Ergänzende Bestimmungen
 Art. 6
 Mitteilung von Strafentscheiden
 1
 Der Staatsanwaltschaft sind alle Entscheide in Strafsachen mitzuteilen, auf welche
-die Bestimmungen der Strafprozessordnung2) Anwendung gefunden haben.
+die Bestimmungen der Strafprozessordnung5) Anwendung gefunden haben.
 2
 Dem Amt für Justizvollzug sind die Entscheide in Strafsachen mitzuteilen, für deren Vollzug es zuständig ist.
 3
@@ -146,12 +150,24 @@ Dem Amt für Migration und Zivilrecht sind die rechtskräftigen Entscheide mitzu
 Geldspielrecht betreffen. *
 6
 Der Kantonspolizei sind Verurteilungen, Freisprüche, Einstellungen und Nichtanhandnahmeverfügungen mitzuteilen. *
+
+3)
+4)
+5)
+
+SR 331
+SR 361.3
+SR 312.0
+
+3
+
+350.110
 Art. 7
 
 Meldung von Strafverfahren und Urteilen an Behörden
 1. Allgemeines
 1
-Ausserstrafrechtliche Massnahmen im Sinn des Einführungsgesetzes 3) sind insbesondere:
+Ausserstrafrechtliche Massnahmen im Sinn des Einführungsgesetzes 6) sind insbesondere:
 a)
 der Entzug oder das Verweigern einer Berufsausübungsbewilligung;
 b)
@@ -159,25 +175,13 @@ das Aussprechen eines Berufsausübungsverbotes;
 c)
 der Entzug eines Fähigkeitsausweises;
 d)
-die Beendigung eines Arbeitsverhältnisses oder einer ehrenamtlichen Tätigkeit
-wegen Verletzung von Berufspflichten oder wegen eines strafbaren Verhaltens, das die Berufsausübung beziehungsweise die ehrenamtliche Tätigkeit beeinträchtigen könnte;
+die Beendigung eines Arbeitsverhältnisses oder einer ehrenamtlichen Tätigkeit wegen Verletzung von Berufspflichten oder wegen eines strafbaren Verhaltens, das die Berufsausübung beziehungsweise die ehrenamtliche Tätigkeit
+beeinträchtigen könnte;
 e)
 andere disziplinar- oder aufsichtsrechtliche Massnahmen;
 f)
 der Entzug einer ausländerrechtlichen Bewilligung oder andere ausländerrechtliche Massnahmen.
-1)
-2)
-3)
-
-SR 331
-SR 312.0
-Art. 29 EGzStPO, BR 350.100
-
-3
-
-350.110
 2
-
 Die Meldepflicht setzt einen sachlichen Zusammenhang zwischen strafbarem Verhalten und ausserstrafrechtlicher Massnahme voraus. Die Staatsanwaltschaft und die
 jeweilige Aufsichtsbehörde verständigen sich über die entsprechenden Sachverhalte
 sowie die Form und den Umfang der Meldung.
@@ -218,6 +222,13 @@ e)
 die Landwirtschaftsgesetzgebung;
 f)
 die Tierschutzgesetzgebung;
+6)
+
+4
+
+Art. 29 EGzStPO, BR 350.100
+
+350.110
 g)
 die Veterinärgesetzgebung;
 h)
@@ -230,25 +241,14 @@ Art. 9
 Amtliche Sachverständige
 1. Institutionen
 1
-Als amtliche oder dauernd bestellte Sachverständige im Sinn der Strafprozessordnung1) und der kantonalen Einführungsgesetzgebung2) werden bezeichnet:
+Als amtliche oder dauernd bestellte Sachverständige im Sinn der Strafprozessordnung7) und der kantonalen Einführungsgesetzgebung8) werden bezeichnet:
 a)
 als rechtsmedizinisches Institut: die Abteilung für Rechtsmedizin des Kantonsspitals Graubünden;
 b) * als Institution für Kinder- und Jugendpsychiatrie: die Psychiatrischen Dienste
 Graubünden, Kinder- und Jugendpsychiatrie;
-1)
-2)
-
-4
-
-SR 312.0
-Art. 34 EGzStPO, BR 350.100
-
-350.110
 c)
-
 als Institution für Kindesschutz: die Kindesschutzgruppe des Kantonsspitals
 Graubünden.
-
 Art. 10
 2. Fachbereiche
 1
@@ -284,11 +284,22 @@ Institution für Kinder- und Jugendpsychiatrie:
 1.
 psychiatrische und/oder psychologische Abklärungen von Kindern und
 Jugendlichen.
+7)
+8)
+
+SR 312.0
+Art. 34 EGzStPO, BR 350.100
+
+5
+
+350.110
 e)
+
 Institution für Kindesschutz:
 1.
 Betreuung bei Kindern und Jugendlichen, bei denen der Verdacht auf
 jegliche Art von Misshandlung besteht.
+
 Art. 10a *
 Lernprogramme gegen Gewalt
 1
@@ -296,9 +307,6 @@ Die Beratungsstelle für Gewalt ausübende Personen führt die von der Staatsanw
 2
 Sie verlangt für diese Leistung eine Gebühr von 50 bis 500 Franken.
 
-5
-
-350.110
 3. Gebühren für Verfahren vor Verwaltungsbehörden und der
 Staatsanwaltschaft
 Art. 11
@@ -323,20 +331,30 @@ Fr. 200.– bis 20 000.–
 e)
 Erlass von nachträglichen und selbstständigen Entscheiden Fr. 50.– bis 2000.–
 2
-In Strafverfahren nach der Jugendstrafprozessordnung1) ist der Gebührenrahmen
+In Strafverfahren nach der Jugendstrafprozessordnung9) ist der Gebührenrahmen
 um die Hälfte zu reduzieren.
 3
 In Strafverfahren von ausserordentlichem Umfang, von besonderer Schwierigkeit
 oder mit mehreren beschuldigten Personen können die Maximalgebühren entsprechend erhöht werden.
 4
 Ausserhalb des Strafverfahrens richten sich die Gebühren der Staatsanwaltschaft
-nach den für das Verwaltungsverfahren geltenden Bestimmungen 2).
+nach den für das Verwaltungsverfahren geltenden Bestimmungen10).
 Art. 12
 2. Verwaltungsbehörden
 1
 Die Gebühr zur Deckung des Aufwands von Strafverfahren vor Verwaltungsbehörden setzt sich aus einer Staatsgebühr und den Gebühren für Ausfertigung und Mitteilungen zusammen.
 2
-Die Gebührenansätze richten sich nach den für das Verwaltungsverfahren geltenden Bestimmungen3).
+Die Gebührenansätze richten sich nach den für das Verwaltungsverfahren geltenden Bestimmungen11).
+9)
+10)
+
+6
+
+SR 312.1
+Art. 72 VRG. BR 370.100 und VO über die Kosten in Verwaltungsverfahren (VKV) BR
+370.120
+
+350.110
 Art. 13
 Zeugenentschädigung
 1
@@ -347,23 +365,8 @@ Wird ein höherer Erwerbsausfall geltend gemacht, ist dieser von der Zeugin oder
 dem Zeugen nachzuweisen. Die Entschädigung beträgt höchstens 500 Franken pro
 Tag.
 3
-Spesen nach kantonalem Personalrecht4) werden auf Verlangen ausgerichtet.
-1)
-2)
+Spesen nach kantonalem Personalrecht12) werden auf Verlangen ausgerichtet.
 
-3)
-
-4)
-
-6
-
-SR 312.1
-Art. 72 VRG. BR 370.100 und VO über die Kosten in Verwaltungsverfahren (VKV) BR
-370.120
-VO über die Kosten in Verwaltungsverfahren, BR 370.120 oder spezialgesetzliche Regelung
-Art. 26 ff. PV, BR 170.410
-
-350.110
 4. Rechnungswesen
 Art. 14
 Staatsanwaltschaft
@@ -389,41 +392,37 @@ darf erst erfolgen, wenn der Schuldner erfolglos betrieben worden oder die Einle
 4
 Die Entschädigung für die amtliche Verteidigung ist durch die Regionalgerichtskasse auszuzahlen. *
 
+11)
+
+VO über die Kosten in Verwaltungsverfahren, BR 370.120 oder spezialgesetzliche Regelung
+12)
+Art. 26 ff. PV, BR 170.410
+
+7
+
+350.110
 5. Schlussbestimmungen
 Art. 16
 Aufhebung von Erlassen
 1
 Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
 a)
-Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft vom 16. Dezember 19741);
+Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft vom 16. Dezember 197413);
 b)
 Verordnung über die Erhebung von Ordnungsbussen auf der Stelle vom
-11. November 19742);
+11. November 197414);
 c)
-Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen vom 16. Dezember 19743);
+Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen vom 16. Dezember 197415);
 d)
-Verordnung über die schriftliche Mitteilung von Strafentscheiden vom 24. Februar 19754).
-1)
-2)
-3)
-4)
-
-AGS 1974, 682
-AGS 1974, 628
-AGS 1974, 687
-AGS 1975, 723
-
-7
-
-350.110
+Verordnung über die schriftliche Mitteilung von Strafentscheiden vom 24. Februar 197516).
 2
-
 Verweisen geltende Erlasse auf Bestimmungen, die durch diese Verordnung aufgehoben werden, so finden die entsprechenden Bestimmungen der Schweizerischen
-Strafprozessordnung1) beziehungsweise Jugendstrafprozessordnung2) und der kantonalen Einführungsgesetzgebung3) dazu Anwendung.
+Strafprozessordnung17) beziehungsweise Jugendstrafprozessordnung18) und der
+kantonalen Einführungsgesetzgebung19) dazu Anwendung.
 Art. 17
 Änderung bisherigen Rechts
 1
-Die Änderung von Regierungsverordnungen wird im Anhang4) geregelt.
+Die Änderung von Regierungsverordnungen wird im Anhang20) geregelt.
 Art. 18
 Zuständigkeit von Verwaltungsstrafbehörden
 1
@@ -433,17 +432,25 @@ Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 
-1)
-2)
-3)
-4)
+13)
+
+AGS 1974, 682
+AGS 1974, 628
+15)
+AGS 1974, 687
+16)
+AGS 1975, 723
+17)
+SR 312.0
+18)
+SR 312.1
+19)
+BR 350.100
+20)
+Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 4814 ff.
+14)
 
 8
-
-SR 312.0
-SR 312.1
-BR 350.100
-Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 4814 ff.
 
 350.110
 
@@ -462,6 +469,7 @@ Beschluss
 12.11.2019
 12.11.2019
 15.12.2020
+19.12.2023
 
 Inkrafttreten
 01.01.2011
@@ -477,6 +485,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2021
+01.01.2024
 
 Element
 Erlass
@@ -492,6 +501,7 @@ Art. 1 Abs. 1, d)
 Art. 9 Abs. 1, b)
 Art. 10a
 Art. 6 Abs. 5
+Art. 5a
 
 Änderung
 Erstfassung
@@ -507,6 +517,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 
 AGS Fundstelle
 2015-019
@@ -520,6 +531,7 @@ AGS Fundstelle
 2019-025
 2019-025
 2020-063
+2023-040
 
 9
 
@@ -530,6 +542,7 @@ Element
 Erlass
 Art. 1 Abs. 1, d)
 Art. 2 Abs. 2
+Art. 5a
 Art. 6 Abs. 5
 Art. 6 Abs. 5
 Art. 6 Abs. 6
@@ -547,6 +560,7 @@ Beschluss
 21.12.2010
 12.11.2019
 26.11.2013
+19.12.2023
 20.09.2016
 15.12.2020
 18.12.2018
@@ -562,6 +576,7 @@ Inkrafttreten
 01.01.2011
 01.01.2020
 01.01.2014
+01.01.2024
 01.10.2016
 01.01.2021
 01.01.2019
@@ -578,6 +593,7 @@ Erstfassung
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -590,6 +606,7 @@ geändert
 
 AGS Fundstelle
 2019-025
+2023-040
 2016-021
 2020-063
 2018-024
