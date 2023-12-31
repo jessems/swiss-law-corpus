@@ -1,37 +1,37 @@
 ---
 jurisdiction: "VS"
 number: "520.110"
-title: "Beschluss betreffend den Betrag der Ersatz- und Einkaufsbeiträge für Schutzräume"
+title: "Beschluss über den Betrag der Ersatzbeiträge für Schutzräume"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/520.110/versions/1032/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.110/versions/3302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19350"
 format: "lexwork"
 ---
 
 520.110
 
-Arrêté<br>fixant le montant des contributions de remplacement et de rachat pour les abris de la protection civile
+Arrêté<br>fixant le montant des contributions de remplacement pour les abris de la protection civile \*
 
-du 10.08.2016 (état 01.01.2012)
+du 10.08.2016 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l'article 57 de la Constitution cantonale;
 
-vu les articles 46, 47 et 48 de la loi fédérale sur la protection de la population et sur la protection civile du 4 octobre 2002;
+vu les articles 61, 62 et 63 de la loi fédérale sur la protection de la population et sur la protection civile du 20 décembre 2019 (LPPCi);
 
-vu l'article 21 de l'ordonnance fédérale sur la protection civile du 5 décembre 2003;
+vu l'article 75 de l'ordonnance fédérale sur la protection civile du 11 novembre 2020 (OPCi);
 
-vu les articles 26, 31 et 32 de la loi cantonale sur la protection civile du 10 septembre 2010;
+vu les articles 26, 31 et 32 de la loi d'application de la législation fédérale sur la protection civile du 10 septembre 2010 (LALPCi);
 
-sur la proposition du Département de la sécurité, des affaires sociales et de l'intégration,
+sur la proposition du département en charge de la sécurité, \*
 
 arrête:
 
 ###### Art. 1 But
 
-<sup>1</sup> Le présent arrêté fixe le montant de la contribution de remplacement dû en cas de non réalisation de places protégées ainsi que celui relatif à la contribution de rachat ou à la sûreté exigée en cas de réalisation d'un abri commun de protection civile.
+<sup>1</sup> Le présent arrêté fixe le montant de la contribution de remplacement dû en cas de non réalisation de places protégées ainsi que celui relatif à la sûreté exigée en cas de réalisation d'un abri commun de protection civile. \*
 
 ###### Art. 2 Contributions de remplacement
 
@@ -55,9 +55,7 @@ arrête:
 - p) ce montant est réduit à 500 francs par place jusqu'à 74 places;
 - q) ce montant est réduit à 495 francs par place dès 75 places.
 
-###### Art. 3 Contributions de rachat
-
-<sup>1</sup> Le montant fixé à l'article 2 s'applique par analogie aux contributions de rachat destinées à la réalisation d'abris communs.
+###### Art. 3 \* …
 
 ###### Art. 4 Sûretés
 
@@ -76,9 +74,17 @@ RCV BO/Abl. 34/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 10.08.2016 | 01.01.2012 | Acte législatif | première version | BO/Abl. 34/2016 |
+| 20.03.2024 | 01.01.2024 | Titre de l'acte législatif | modifié | RO/AGS 2024-035 |
+| 20.03.2024 | 01.01.2024 | Préambule | modifié | RO/AGS 2024-035 |
+| 20.03.2024 | 01.01.2024 | Art. 1 al. 1 | modifié | RO/AGS 2024-035 |
+| 20.03.2024 | 01.01.2024 | Art. 3 | abrogé | RO/AGS 2024-035 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 10.08.2016 | 01.01.2012 | première version | BO/Abl. 34/2016 |
+| Titre de l'acte législatif | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-035 |
+| Préambule | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-035 |
+| Art. 1 al. 1 | 20.03.2024 | 01.01.2024 | modifié | RO/AGS 2024-035 |
+| Art. 3 | 20.03.2024 | 01.01.2024 | abrogé | RO/AGS 2024-035 |

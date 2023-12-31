@@ -1,154 +1,90 @@
 ---
 jurisdiction: "VS"
 number: "520.110"
-title: "Beschluss betreffend den Betrag der Ersatz- und Einkaufsbeiträge für Schutzräume"
+title: "Beschluss über den Betrag der Ersatzbeiträge für Schutzräume"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/98848/de"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.110/versions/3302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19350"
-format: "pdf"
+format: "lexwork"
 ---
 
 520.110
 
-Beschluss
-betreffend den Betrag der Ersatz- und
-Einkaufsbeiträge für Schutzräume
-vom 10.08.2016 (Stand 01.01.2012)
+Beschluss<br>über den Betrag der Ersatzbeiträge für Schutzräume \*
+
+vom 10.08.2016 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen Artikel 57 der Kantonsverfassung;
-eingesehen die Artikel 46, 47 und 48 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002;
-eingesehen Artikel 21 der Verordnung über den Zivilschutz vom 5. Dezem ber 2003;
-eingesehen die Artikel 26, 31 und 32 des kantonales Gesetz über den Zivilschutz vom 10. September 2010;
-auf Antrag des Departements für Sicherheit, Sozialwesen und Integration,
+
+eingesehen die Artikel 61, 62 und 63 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 20. Dezember 2019 (BZG);
+
+eingesehen Artikel 75 der Verordnung über den Zivilschutz vom 11. November 2020 (ZSV);
+
+eingesehen die Artikel 26, 31 und 32 des Ausführungsgesetzes zur Bundesgesetzgebung über den Zivilschutz vom 10. September 2010 (AGZSG);
+
+auf Antrag des für die Sicherheit zuständigen Departements, \*
+
 beschliesst:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-Der vorliegende Beschluss legt die Höhe des Ersatzbeitrages fest, der bei
-nicht Verwirklichung der Schutzplätze geschuldet ist, sowie denjenigen bezüglich dem Einkaufsbeitrag oder der verlangten Sicherheit bei Verwirklichung eines gemeinsamen Schutzraumes.
-1
+<sup>1</sup> Der vorliegende Beschluss legt die Höhe des Ersatzbeitrages fest, der bei nicht Verwirklichung der Schutzplätze geschuldet ist, sowie denjenigen bezüglich der verlangten Sicherheit bei Verwirklichung eines gemeinsamen Schutzraumes. \*
 
-Art. 2
-1
+###### Art. 2 Ersatzbeiträge
 
-Ersatzbeiträge
+<sup>1</sup> Die Höhe des Ersatzbeitrages wird wie folgt festgelegt:
 
-Die Höhe des Ersatzbeitrages wird wie folgt festgelegt:
+- a) 800 Franken je Platz bis zum 12. obligatorischen Schutzplatz;
+- b) bis zum 15. Platz ist dieser Beitrag auf 740 Franken pro Platz reduziert;
+- c) bis zum 17. Platz ist dieser Beitrag auf 720 Franken pro Platz reduziert;
+- d) bis zum 20. Platz ist dieser Beitrag auf 680 Franken pro Platz reduziert;
+- e) bis zum 23. Platz ist dieser Beitrag auf 650 Franken pro Platz reduziert;
+- f) bis zum 26. Platz ist dieser Beitrag auf 625 Franken pro Platz reduziert;
+- g) bis zum 29. Platz ist dieser Beitrag auf 605 Franken pro Platz reduziert;
+- h) bis zum 32. Platz ist dieser Beitrag auf 585 Franken pro Platz reduziert;
+- i) bis zum 35. Platz ist dieser Beitrag auf 570 Franken pro Platz reduziert;
+- j) bis zum 38. Platz ist dieser Beitrag auf 555 Franken pro Platz reduziert;
+- k) bis zum 41. Platz ist dieser Beitrag auf 545 Franken pro Platz reduziert;
+- l) bis zum 44. Platz ist dieser Beitrag auf 535 Franken pro Platz reduziert;
+- m) bis zum 47. Platz ist dieser Beitrag auf 525 Franken pro Platz reduziert;
+- n) bis zum 50. Platz ist dieser Beitrag auf 515 Franken pro Platz reduziert;
+- o) bis zum 53. Platz ist dieser Beitrag auf 505 Franken pro Platz reduziert;
+- p) bis zum 74. Platz ist dieser Beitrag auf 500 Franken pro Platz reduziert;
+- q) ab dem 75. Platz ist dieser Beitrag auf 495 Franken pro Platz reduziert.
 
-a)
-b)
-c)
-d)
+###### Art. 3 \* …
 
-800 Franken je Platz bis zum 12. obligatorischen Schutzplatz;
-bis zum 15. Platz ist dieser Beitrag auf 740 Franken pro Platz redu ziert;
-bis zum 17. Platz ist dieser Beitrag auf 720 Franken pro Platz redu ziert;
-bis zum 20. Platz ist dieser Beitrag auf 680 Franken pro Platz redu ziert;
+###### Art. 4 Sicherheiten
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Der zu hinterlegende Betrag der Sicherheitsleistungen bei der Verwirklichung gemeinsamer Schutzräume entspricht den Ersatzbeiträgen.
 
-1
+###### Art. 5 Übergangs- und Schlussbestimmungen
 
-520.110
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-n)
-o)
-p)
-q)
+<sup>1</sup> Der vorliegende Beschluss hebt den gleich lautenden Beschluss vom 21. Dezember 2011 auf.
 
-bis zum 23. Platz ist dieser Beitrag auf 650 Franken pro Platz redu ziert;
-bis zum 26. Platz ist dieser Beitrag auf 625 Franken pro Platz redu ziert;
-bis zum 29. Platz ist dieser Beitrag auf 605 Franken pro Platz redu ziert;
-bis zum 32. Platz ist dieser Beitrag auf 585 Franken pro Platz redu ziert;
-bis zum 35. Platz ist dieser Beitrag auf 570 Franken pro Platz redu ziert;
-bis zum 38. Platz ist dieser Beitrag auf 555 Franken pro Platz redu ziert;
-bis zum 41. Platz ist dieser Beitrag auf 545 Franken pro Platz redu ziert;
-bis zum 44. Platz ist dieser Beitrag auf 535 Franken pro Platz redu ziert;
-bis zum 47. Platz ist dieser Beitrag auf 525 Franken pro Platz redu ziert;
-bis zum 50. Platz ist dieser Beitrag auf 515 Franken pro Platz redu ziert;
-bis zum 53. Platz ist dieser Beitrag auf 505 Franken pro Platz redu ziert;
-bis zum 74. Platz ist dieser Beitrag auf 500 Franken pro Platz redu ziert;
-ab dem 75. Platz ist dieser Beitrag auf 495 Franken pro Platz reduziert.
+<sup>2</sup> Der vorliegende Beschluss tritt nach seiner Publikation im Amtsblatt rückwirkend am 1. Januar 2012 in Kraft.
 
-Art. 3
+CSW BO/Abl. 34/2016
 
-Einkaufsbeitrag
+# Änderungstabelle - Nach Beschluss
 
-Der in Artikel 2 festgelegte Betrag wird analog für die Einkaufsbeiträge
-angewendet, die für die Erstellung gemeinsamer Schutzräume bestimmt
-sind.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.08.2016 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 34/2016 |
+| 20.03.2024 | 01.01.2024 | Erlasstitel | geändert | RO/AGS 2024-035 |
+| 20.03.2024 | 01.01.2024 | Ingress | geändert | RO/AGS 2024-035 |
+| 20.03.2024 | 01.01.2024 | Art. 1 Abs. 1 | geändert | RO/AGS 2024-035 |
+| 20.03.2024 | 01.01.2024 | Art. 3 | aufgehoben | RO/AGS 2024-035 |
 
-Art. 4
+# Änderungstabelle - Nach Artikel
 
-Sicherheiten
-
-Der zu hinterlegende Betrag der Sicherheitsleistungen bei der Verwirklichung gemeinsamer Schutzräume entspricht den Ersatzbeiträgen.
-1
-
-2
-
-520.110
-Art. 5
-
-Übergangs- und Schlussbestimmungen
-
-Der vorliegende Beschluss hebt den gleich lautenden Beschluss vom 21.
-Dezember 2011 auf.
-1
-
-Der vorliegende Beschluss tritt nach seiner Publikation im Amtsblatt rückwirkend am 1. Januar 2012 in Kraft.
-2
-
-3
-
-520.110
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.08.2016
-
-4
-
-Inkrafttreten
-01.01.2012
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 34/2016
-
-520.110
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-10.08.2016
-
-Inkrafttreten
-01.01.2012
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 34/2016
-
-5
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.08.2016 | 01.01.2012 | Erstfassung | BO/Abl. 34/2016 |
+| Erlasstitel | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-035 |
+| Ingress | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-035 |
+| Art. 1 Abs. 1 | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-035 |
+| Art. 3 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-035 |
