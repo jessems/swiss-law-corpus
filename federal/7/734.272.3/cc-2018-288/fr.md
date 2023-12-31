@@ -4,8 +4,8 @@ sr: "734.272.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/288"
 title: "Ordonnance du DETEC du 30 avril 2018 sur les installations électriques à basse tension"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-288-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/288/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-288-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DETEC<br>sur les installations électriques à basse tension
 
-du 30 avril 2018 (État le 1<sup>er</sup> janvier 2023)
+du 30 avril 2018 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
@@ -87,7 +87,7 @@ La commission d’examen se compose:
 
 - a. du directeur de l’Inspection fédérale des installations à courant fort (Inspection);
 - b. de deux collaborateurs de l’Inspection nommés par le directeur, qui sont du métier ou qui sont habilités à effectuer les contrôles;
-- c. de deux représentants des organisations du monde du travail (Ortra) de la branche, qui sont du métier ou qui sont habilités à effectuer les contrôles.
+- c.[^3] de deux représentants des organisations du monde du travail (Ortra) de la branche, qui disposent de l’expertise requise.
 
 <sup>2</sup> La commission d’examen est présidée par le directeur de l’Inspection.
 
@@ -118,15 +118,15 @@ L’examen porte sur:
 - b. l’utilisation de l’électricité en toute sécurité;
 - c. les normes et prescriptions d’installation;
 - d. le contrôle de l’installation et la métrologie;
-- e. les techniques de raccordement et la connaissance du matériel.[^3]
+- e. les techniques de raccordement et la connaissance du matériel.[^4]
 
-<sup>3</sup> La commission d’examen fixe la durée des différentes parties de l’examen.[^4]
+<sup>3</sup> La commission d’examen fixe la durée des différentes parties de l’examen.[^5]
 
 ###### Art. 8 Examen de montage d’installations électriques spéciales et de raccordement de matériels électriques
 
 <sup>1</sup> Le candidat à l’examen de montage d’installations électriques spéciales ou de raccordement de matériels électriques doit prouver qu’il possède les capacités et les connaissances requises pour procéder au montage d’installations électriques spéciales et au raccordement de matériels électriques.
 
-<sup>2</sup> L’art. 7, al. 2 et 3, s’applique par analogie au contenu de l’examen et à la durée de ses différentes parties.[^5]
+<sup>2</sup> L’art. 7, al. 2 et 3, s’applique par analogie au contenu de l’examen et à la durée de ses différentes parties.[^6]
 
 <sup>3</sup> Les exigences et les sujets sont fixés par la commission d’examen en fonction du genre de travaux que le candidat se propose d’exécuter.
 
@@ -134,9 +134,9 @@ L’examen porte sur:
 
 <sup>1</sup> La commission d’examen organise les examens au moins une fois par année.
 
-<sup>2</sup> L’inscription à l’examen peut s’effectuer par écrit ou par voie électronique. La demande doit être accompagnée des pièces prouvant que les conditions d’admission sont remplies, en particulier des certificats de capacité, des diplômes et des certificats de travail attestant la pratique du candidat.[^6]
+<sup>2</sup> L’inscription à l’examen peut s’effectuer par écrit ou par voie électronique. La demande doit être accompagnée des pièces prouvant que les conditions d’admission sont remplies, en particulier des certificats de capacité, des diplômes et des certificats de travail attestant la pratique du candidat.[^7]
 
-<sup>3</sup> La commission d’examen décide de l’admission et en informe le candidat par écrit au plus tard quatre semaines avant la session d’examen. Si le candidat a accepté d’être informé par voie électronique, il est possible de lui notifier son admission à l’examen par ce biais.[^7]
+<sup>3</sup> La commission d’examen décide de l’admission et en informe le candidat par écrit au plus tard quatre semaines avant la session d’examen. Si le candidat a accepté d’être informé par voie électronique, il est possible de lui notifier son admission à l’examen par ce biais.[^8]
 
 <sup>4</sup> Les examens ont lieu en allemand, en français ou en italien.
 
@@ -212,9 +212,9 @@ Il est établi pour les contrôles suivants:
 
 # Section 5 Émoluments
 
-###### Art. 15[^8]
+###### Art. 15[^9]
 
-<sup>1</sup> L’Inspection perçoit des émoluments pour l’organisation des examens conformément aux art. 9 et 10 de l’ordonnance du 7 décembre 1992 sur l’Inspection fédérale des installations à courant fort[^9]. Lors de l’inscription, elle demande le paiement anticipé de l’émolument.
+<sup>1</sup> L’Inspection perçoit des émoluments pour l’organisation des examens conformément aux art. 9 et 10 de l’ordonnance du 7 décembre 1992 sur l’Inspection fédérale des installations à courant fort[^10]. Lors de l’inscription, elle demande le paiement anticipé de l’émolument.
 
 <sup>2</sup> L’émolument est réduit si des motifs valables survenus après l’inscription empêchent le candidat de se présenter à l’examen. Dans ce cas, la partie du paiement anticipé correspondant aux frais d’examen est remboursée.
 
@@ -222,7 +222,7 @@ Il est établi pour les contrôles suivants:
 
 ###### Art. 16 Abrogation
 
-L’ordonnance du DETEC du 15 mai 2002 sur les installations électriques à basse tension[^10] est abrogée.
+L’ordonnance du DETEC du 15 mai 2002 sur les installations électriques à basse tension[^11] est abrogée.
 
 ###### Art. 17 Entrée en vigueur
 
@@ -230,11 +230,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2018.
 
 [^1]: RS 734.27
 [^2]: RS 412.101
-[^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
-[^4]: Introduit par le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
-[^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 767).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
+[^5]: Introduit par le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
 [^6]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
 [^7]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
 [^8]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
-[^9]: RS 734.24
-[^10]: [RO 2002 1367; 2004 2147]
+[^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 801).
+[^10]: RS 734.24
+[^11]: [RO 2002 1367; 2004 2147]
