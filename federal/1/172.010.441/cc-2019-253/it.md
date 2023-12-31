@@ -4,8 +4,8 @@ sr: "172.010.441"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/253"
 title: "Ordinanza del 3 aprile 2019 sulla gestione elettronica degli affari nell'Amministrazione federale (Ordinanza GEVER)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/253/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2019-253-20230901-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/253/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2019-253-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla gestione elettronica degli affari <br>nell’Amministrazione 
 
 (Ordinanza GEVER)
 
-del 3 aprile 2019 (Stato 1° settembre 2023)
+del 3 aprile 2019 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -121,11 +121,11 @@ Le informazioni prive di valore archivistico possono essere distrutte alla scade
 
 # Sezione 3: Protezione delle informazioni e dei dati
 
-###### Art. 11 Trattamento di informazioni classificate
+###### Art. 11[^8] Trattamento di informazioni classificate
 
-<sup>1</sup> Le informazioni classificate CONFIDENZIALE conformemente all’articolo 6 ordinanza del 4 luglio 2007[^8] sulla protezione delle informazioni sono crittate nel sistema di gestione degli affari.
+<sup>1</sup> Le informazioni classificate CONFIDENZIALE conformemente all’articolo 19 dell’ordinanza dell’8 novembre 2023[^9] sulla sicurezza delle informazioni sono crittate nel sistema di gestione degli affari.
 
-<sup>2</sup> Le informazioni classificate SEGRETO conformemente all’articolo 5 dell’ordinanza sulla protezione delle informazioni non possono essere trattate nei sistemi di gestione degli affari.
+<sup>2</sup> Le informazioni classificate SEGRETO conformemente all’articolo 20 dell’ordinanza sulla sicurezza delle informazioni non possono essere trattate nei sistemi di gestione degli affari.
 
 ###### Art. 12 Responsabilità in materia di protezione dei dati
 
@@ -139,19 +139,19 @@ I sistemi di gestione degli affari registrano gli accessi alle informazioni, la 
 
 I sistemi di gestione degli affari consentono di associare conferme elettroniche alle informazioni, in particolare per attestarne la presa di conoscenza oppure per ottenere o concedere un’autorizzazione.
 
-# Sezione 4: Strategia GEVER e competenzenell’Amministrazione federale[^9]
+# Sezione 4: Strategia GEVER e competenzenell’Amministrazione federale[^10]
 
-###### Art. 15[^10] Strategia GEVER
+###### Art. 15[^11] Strategia GEVER
 
 <sup>1</sup> Su proposta del settore Trasformazione digitale e governance delle TIC della Cancelleria federale (settore TDT della CaF) e dopo aver sentito la Conferenza dei segretari generali (CSG), il cancelliere della Confederazione definisce la strategia della Confederazione in materia di gestione degli affari dell’Amministrazione federale (strategia GEVER).
 
 <sup>2</sup> L’elaborazione e la realizzazione della strategia GEVER sono coordinate dal settore TDT della CaF.
 
-###### Art. 16[^11]
+###### Art. 16[^12]
 
 ###### Art. 17 Gruppo tecnico GEVER Confederazione
 
-<sup>1</sup> Il Gruppo tecnico GEVER Confederazione (Gruppo tecnico) si compone di un rappresentante del Servizio GEVER Confederazione e di un rappresentante di ogni dipartimento e della Cancelleria federale. Il rappresentante del Servizio GEVER Confederazione presiede il Gruppo tecnico.[^12]
+<sup>1</sup> Il Gruppo tecnico GEVER Confederazione (Gruppo tecnico) si compone di un rappresentante del Servizio GEVER Confederazione e di un rappresentante di ogni dipartimento e della Cancelleria federale. Il rappresentante del Servizio GEVER Confederazione presiede il Gruppo tecnico.[^13]
 
 <sup>2</sup>
 
@@ -163,7 +163,7 @@ I rappresentanti dei dipartimenti e della Cancelleria federale:
 
 <sup>3</sup> Ogni membro del Gruppo tecnico dispone di un voto. In caso di parità di voti, il voto del presidente è preponderante.
 
-<sup>4</sup> Partecipano alle sedute con voto consultivo un rappresentante dell’Archivio federale svizzero e un rappresentante del Centro servizi informatici del Dipartimento federale dell’economia, della formazione e della ricerca (ISCeco). In casi specifici il Gruppo tecnico può far capo alla consulenza di altre persone.[^13]
+<sup>4</sup> Partecipano alle sedute con voto consultivo un rappresentante dell’Archivio federale svizzero e un rappresentante del Centro servizi informatici del Dipartimento federale dell’economia, della formazione e della ricerca (ISCeco). In casi specifici il Gruppo tecnico può far capo alla consulenza di altre persone.[^14]
 
 <sup>5</sup>
 
@@ -173,7 +173,7 @@ Il Gruppo tecnico sostiene il Servizio GEVER per:
 - b. la valutazione e il consolidamento dei requisiti relativi agli affari del sistema GEVER standardizzato;
 - c. la redazione e l’aggiornamento della guida di GEVER.
 
-<sup>6</sup> Il Gruppo tecnico prepara le decisioni del settore TDT della CaF relative a GEVER standardizzato, segnatamente le decisioni relative alla configurazione specialistica e all’ordine di priorità dei requisiti relativi agli affari.[^14]
+<sup>6</sup> Il Gruppo tecnico prepara le decisioni del settore TDT della CaF relative a GEVER standardizzato, segnatamente le decisioni relative alla configurazione specialistica e all’ordine di priorità dei requisiti relativi agli affari.[^15]
 
 ###### Art. 18 Servizio GEVER Confederazione
 
@@ -183,8 +183,8 @@ Il Gruppo tecnico sostiene il Servizio GEVER per:
 
 Esso ha segnatamente i compiti seguenti:
 
-- a.[^15] prepara gli affari del Gruppo tecnico ed esegue i mandati che questo gli affida;
-- b. e c.[^16] *...*
+- a.[^16] prepara gli affari del Gruppo tecnico ed esegue i mandati che questo gli affida;
+- b. e c.[^17] *...*
 - d. riunisce i requisiti richiesti dai dipartimenti e dalla Cancelleria federale relativi agli affari per il sistema GEVER standardizzato, li valuta in particolare sotto il profilo del loro contributo all’attuazione della strategia GEVER, li consolida e li ordina per priorità all’indirizzo del Gruppo tecnico. Nell’attuazione dei requisiti relativi agli affari in seno al servizio standard TIC tiene conto degli interessi in campo dal punto di vista degli affari;
 - e. inizia, accompagna e coordina progetti volti all’identificazione e all’attuazione di processi di gestione di affari tra unità amministrative nonché di progetti in materia di governo elettronico, che possono essere realizzati parzialmente o integralmente con il sistema GEVER standardizzato. Sostiene le unità amministrative nei relativi progetti di attuazione e garantisce in particolare l’aggiornamento delle necessarie configurazioni del sistema GEVER standardizzato;
 - f. riunisce i requisiti richiesti dai dipartimenti e dalla Cancelleria federale relativi alla configurazione specializzata in uso a livello federale per il sistema GEVER standardizzato e formula proposte di modifica all’indirizzo del Gruppo tecnico. Nell’attuazione della configurazione specializzata nel sistema GEVER standardizzato tiene conto degli interessi in campo;
@@ -204,14 +204,14 @@ Esso ha segnatamente i compiti seguenti:
 
 Sono abrogate:
 
-- a. l’ordinanza GEVER del 30 novembre 2012[^17];
-- b. le istruzioni del DFI del 13 giugno 1999[^18] sulla gestione degli atti nell’amministrazione federale.
+- a. l’ordinanza GEVER del 30 novembre 2012[^18];
+- b. le istruzioni del DFI del 13 giugno 1999[^19] sulla gestione degli atti nell’amministrazione federale.
 
 ###### Art. 20 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^19]
+...[^20]
 
 ###### Art. 21 Disposizione transitoria
 
@@ -235,15 +235,16 @@ La presente ordinanza entra in vigore il 1° aprile 2020.
 [^5]: Nuovo testo giusta l’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
 [^6]: RS 172.010.1
 [^7]: Nuovo testo giusta l’all. 2 n. II 15 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^8]: RS 510.411
-[^9]: Nuovo testo giusta l’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^8]: Nuovo testo giusta l’all. 2 n. II 8 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^9]: RS 128.1
 [^10]: Nuovo testo giusta l’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^11]: Abrogato dall’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, con effetto dal 1° gen. 2021 (RU 2020 5871).
-[^12]: Nuovo testo giusta l’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^11]: Nuovo testo giusta l’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^12]: Abrogato dall’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, con effetto dal 1° gen. 2021 (RU 2020 5871).
 [^13]: Nuovo testo giusta l’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
 [^14]: Nuovo testo giusta l’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
 [^15]: Nuovo testo giusta l’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^16]: Abrogati dall’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, con effetto dal 1° gen. 2021 (RU 2020 5871).
-[^17]: [RU 2012 6669, 2014 723]
-[^18]: [FF 1999 4679]
-[^19]: Le mod. possono essere consultate alla RU 2019 1311.
+[^16]: Nuovo testo giusta l’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^17]: Abrogati dall’all. n. 6 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, con effetto dal 1° gen. 2021 (RU 2020 5871).
+[^18]: [RU 2012 6669, 2014 723]
+[^19]: [FF 1999 4679]
+[^20]: Le mod. possono essere consultate alla RU 2019 1311.
