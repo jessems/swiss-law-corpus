@@ -3,17 +3,19 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/1974/show_as_json"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/2257/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "lexwork"
 ---
 
 640.011
 
-Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung
+Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung \*
 
-vom 05.12.2000 (Stand 01.01.2022)
+(StKB Steuern)
+
+vom 05.12.2000 (Stand 01.01.2024)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -106,7 +108,7 @@ beschliesst:
 
 <sup>1</sup> Bei unselbständiger Nebenerwerbstätigkeit werden die notwendigen Berufskosten nach den für die direkte Bundessteuer massgebenden Pauschalansätzen abgezogen.
 
-<sup>2</sup> Nebenamtliche Behördenmitglieder von Kanton, Bezirk und Gemeinden können pro Jahr für allgemeine und besondere Aufwendungen pauschal 20% des entsprechenden Nettoeinkommens (Entschädigungen, Sitzungsgelder etc.) abziehen. Der Abzug beträgt höchstens Fr. 10'000.--.
+<sup>2</sup> Nebenamtliche Behördenmitglieder von Kanton, Bezirk und Gemeinden können pro Jahr für allgemeine und besondere Aufwendungen pauschal 20% des entsprechenden Nettoeinkommens (Funktionsentschädigungen etc., ohne Sitzungsgelder) abziehen. Der Abzug beträgt höchstens Fr. 10'000.--. \*
 
 <sup>3</sup> Der Pauschalabzug gemäss Abs. 1 und 2 ist ausgeschlossen, wenn die tatsächlichen Aufwendungen von der Geschäftsrechnung des Steuerpflichtigen oder vom Arbeitgeber getragen werden. Der Nachweis höherer Kosten bleibt vorbehalten.
 
@@ -171,7 +173,7 @@ beschliesst:
 
 <sup>2</sup> Für Grundstücke, die dem bäuerlichen Bodenrecht unterstellt sind und alle übrigen Grundstücke gilt die amtliche Verkehrswertschätzung unverändert.
 
-<sup>3</sup> Der für die jeweilige Steuerperiode anwendbare Steuerwert wird den Liegenschaftseigentümern mittels Liegenschaftsblatt jährlich im Rahmen des Steuererklärungsversands mitgeteilt. \*
+<sup>3</sup> … \*
 
 ###### Art. 13 \* Wechsel vom Quellensteuerabzug zur ordentlichen Veranlagung (Art. 38 Abs. 2 StV) \*
 
@@ -296,6 +298,50 @@ beschliesst:
 - h) die Erbschaftsämter: die Verfügungen von Todes wegen;
 - i) Gerichte und alle Amtsstellen von Staat und Bezirken: Tatsachen, die Anlass für die Einleitung eines Nachsteuerverfahrens sein können.
 
+###### Art. 21<sup>bis</sup> \* Elektronische Steuerdeklarationslösung (Art. 123<sup>ter</sup> StG)
+
+<sup>1</sup> Die elektronische Eingabe von Steuererklärungen muss mit einer von der Steuerverwaltung zur Verfügung gestellten Steuerdeklarationslösung vorgenommen werden. \*
+
+<sup>2</sup> Das Finanzdepartement kann die Verwendung anderer elektronischer Lösungen bewilligen. Es kann für deren Einsatz Auflagen anordnen und das Erforderliche festlegen.
+
+<sup>3</sup> Steuerpflichtige, die im Kanton nur aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig sind, können eine Kopie der Steuererklärung des Wohnsitzkantons über die zugelassene Steuerdeklarationslösung einreichen.
+
+<sup>4</sup> Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz können zur Erfüllung ihrer Deklarationspflicht die Steuererklärung des Kantons mit dem grössten Teil der steuerbaren Werte elektronisch einlesen, sofern dies technisch möglich ist.
+
+###### Art. 21<sup>ter</sup> \* Authentifizierung
+
+<sup>1</sup> Die persönliche Mitteilung zur Einreichung der elektronischen Steuererklärung enthält den persönlichen Zugangscode für die elektronische Einreichung.
+
+<sup>2</sup> Für die Nutzung der Steuerdeklarationslösung ist eine Authentifizierung mit dem persönlichen Zugangscode erforderlich. Es können weitere Authentifizierungsmerkmale verlangt werden (Multifaktor-Authentifizierung). \*
+
+<sup>3</sup> Die Zugangsdaten dürfen für die Bearbeitung und Einreichung der Steuererklärung an damit beauftragte Personen weitergegeben werden, müssen aber ansonsten vertraulich behandelt und sicher aufbewahrt werden. \*
+
+###### Art. 21<sup>quater</sup> \* Einreichefrist
+
+<sup>1</sup> Die Steuererklärung muss samt Beilagen in der von der kantonalen Steuerverwaltung vorgegebenen Frist elektronisch eingereicht werden.
+
+<sup>2</sup> Sie gilt mit dem Erhalt der Übermittlungsquittung als eingereicht.
+
+<sup>3</sup> Die Bestimmungen über die verspätete Einreichung und die Fristerstreckung für die in Papierform eingereichte Steuererklärung gelten auch für die elektronisch eingereichte Steuererklärung.
+
+###### Art. 21<sup>quinquies</sup> \* Übermittlung und Übermittlungsquittung
+
+<sup>1</sup> Nach erfolgreicher Übermittlung der Steuererklärung erhalten die Steuerpflichtigen auf elektronischem Weg umgehend eine Meldung über den Eingang und eine Übermittlungsquittung. Die Meldung und die Quittung sind zu kontrollieren. \*
+
+<sup>2</sup> Ist die Übermittlung fehlgeschlagen und danach die Einreichungsfrist abgelaufen, gilt die Frist auch dann noch als gewahrt, wenn die Steuererklärung innert zehn Arbeitstagen nach dem fristgerechten Übermittlungsversuch mit dem amtlichen Steuererklärungsformular physisch nachgereicht wird. Der Ausdruck aus der webbasierten Steuerdeklarationslösung gilt nicht als amtliches Steuererklärungsformular. \*
+
+###### Art. 21<sup>sexies</sup> \* Korrektur der Steuererklärung
+
+<sup>1</sup> Nach der erfolgreichen Übermittlung haben die Steuerpflichtigen 72 Stunden Zeit, um ihre Steuererklärung elektronisch zu korrigieren und erneut zu übermitteln. Als Einreichungszeitpunkt gilt der Zeitpunkt der Erstübermittlung. \*
+
+<sup>2</sup> Nach Ablauf der 72 Stunden sind allfällige Änderungen an der elektronisch eingereichten Steuererklärung nur noch mittels schriftlicher Meldung an die kantonale Steuerverwaltung möglich. \*
+
+###### Art. 21<sup>septies</sup> \* Datenhaltung und Verschlüsselung (Art. 123<sup>quater</sup> StG)
+
+<sup>1</sup> Die von den Steuerpflichtigen übermittelten Daten werden während 72 Stunden nach der ersten elektronischen Übermittlung (Korrekturfrist) verschlüsselt gespeichert.
+
+<sup>2</sup> Nach Ablauf dieser Frist werden die Daten verschlüsselt an den Kanton zur Weiterverarbeitung zugestellt.
+
 ###### Art. 22 Rückerstattung des Kirchensteueranteils (Art. 148 Abs. 3 StG)
 
 <sup>1</sup> Gehört der Steuerpflichtige keiner staatlich anerkannten Kirchgemeinde an, so hat ihm die kantonale Steuerverwaltung auf Gesuch hin die Kirchensteuer zurückzuerstatten. Dem Gesuch ist eine Bescheinigung über eine andere Religionszugehörigkeit oder den Austritt aus der bisherigen Kirchgemeinde beizulegen.
@@ -361,7 +407,9 @@ Die Inventarbehörde ergänzt im Bedarfsfall diese Zusammenstellungen.
 
 ###### Art. 30 Zinsen und Bezugsuntergrenze (Art. 160 StG)
 
-<sup>1</sup> Die Standeskommission setzt periodisch die Sätze für den Ausgleichs- und den Verzugszins aufgrund der Marktverhältnisse durch besonderen Beschluss fest.
+<sup>1</sup> Der Ausgleichszins zugunsten und zulasten der Steuerpflichtigen beträgt 1,0 Prozent. \*
+
+<sup>1<sup>bis</sup></sup> Der Verzugszins sowie der Vergütungszins betragen 4,5 Prozent. Dies gilt auch für die im Sinne von Art. 161 StG gestundeten Forderungen. \*
 
 <sup>2</sup> Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung sowie Verzugszinsen werden nicht bezogen bzw. nicht vergütet, wenn sie pro betroffene Steuerperiode nicht mehr als Fr. 40.-- betragen.
 
@@ -491,12 +539,31 @@ cGS -
 | 17.11.2020 | 01.01.2021 | Art. 19 | Titel geändert | 2020-56 |
 | 17.11.2020 | 01.01.2021 | Art. 23 Abs. 1 | geändert | 2020-56 |
 | 07.12.2021 | 01.01.2022 | Art. 3<sup>bis</sup> | eingefügt | 2021-42 |
+| 19.12.2023 | 01.01.2024 | Erlasstitel | geändert | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 8 Abs. 2 | geändert | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 12<sup>ter</sup> Abs. 3 | aufgehoben | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 21<sup>bis</sup> | eingefügt | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 21<sup>ter</sup> | eingefügt | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 21<sup>quater</sup> | eingefügt | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 21<sup>quinquies</sup> | eingefügt | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 21<sup>sexies</sup> | eingefügt | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 21<sup>septies</sup> | eingefügt | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 30 Abs. 1 | geändert | 2023-25 |
+| 19.12.2023 | 01.01.2024 | Art. 30 Abs. 1<sup>bis</sup> | eingefügt | 2023-25 |
+| 23.01.2024 | 01.01.2024 | Art. 21<sup>bis</sup> Abs. 1 | geändert | 2024-1 |
+| 23.01.2024 | 01.01.2024 | Art. 21<sup>ter</sup> Abs. 2 | geändert | 2024-1 |
+| 23.01.2024 | 01.01.2024 | Art. 21<sup>ter</sup> Abs. 3 | geändert | 2024-1 |
+| 23.01.2024 | 01.01.2024 | Art. 21<sup>quinquies</sup> Abs. 1 | geändert | 2024-1 |
+| 23.01.2024 | 01.01.2024 | Art. 21<sup>quinquies</sup> Abs. 2 | geändert | 2024-1 |
+| 23.01.2024 | 01.01.2024 | Art. 21<sup>sexies</sup> Abs. 1 | geändert | 2024-1 |
+| 23.01.2024 | 01.01.2024 | Art. 21<sup>sexies</sup> Abs. 2 | geändert | 2024-1 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 05.12.2000 | 01.01.2001 | Erstfassung | - |
+| Erlasstitel | 19.12.2023 | 01.01.2024 | geändert | 2023-25 |
 | Art. 1 | 12.09.2006 | 01.01.2007 | geändert | - |
 | Art. 1 | 17.11.2020 | 01.01.2021 | Titel geändert | 2020-56 |
 | Art. 1<sup>bis</sup> | 12.09.2006 | 01.01.2007 | eingefügt | - |
@@ -513,6 +580,7 @@ cGS -
 | Art. 3<sup>bis</sup> | 07.12.2021 | 01.01.2022 | eingefügt | 2021-42 |
 | Art. 7 | 07.11.2006 | 01.01.2007 | Titel geändert | - |
 | Art. 7 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-56 |
+| Art. 8 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | 2023-25 |
 | Art. 12 | 22.06.2010 | 01.01.2011 | geändert | - |
 | Art. 12<sup>bis</sup> | 22.06.2010 | 01.01.2011 | eingefügt | - |
 | Art. 12<sup>bis</sup> Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-56 |
@@ -520,6 +588,7 @@ cGS -
 | Art. 12<sup>bis</sup> Abs. 2 | 17.11.2020 | 01.01.2021 | geändert | 2020-56 |
 | Art. 12<sup>ter</sup> | 21.11.2017 | 01.01.2018 | eingefügt | - |
 | Art. 12<sup>ter</sup> Abs. 3 | 17.03.2020 | 01.01.2020 | eingefügt | 2020-8 |
+| Art. 12<sup>ter</sup> Abs. 3 | 19.12.2023 | 01.01.2024 | aufgehoben | 2023-25 |
 | Art. 13 | 12.09.2006 | 01.01.2007 | geändert | - |
 | Art. 13 | 17.11.2020 | 01.01.2021 | Titel geändert | 2020-56 |
 | Art. 13 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-56 |
@@ -559,10 +628,25 @@ cGS -
 | Art. 18 | 12.11.2013 | 01.01.2014 | geändert | - |
 | Art. 18 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-56 |
 | Art. 19 | 17.11.2020 | 01.01.2021 | Titel geändert | 2020-56 |
+| Art. 21<sup>bis</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
+| Art. 21<sup>bis</sup> Abs. 1 | 23.01.2024 | 01.01.2024 | geändert | 2024-1 |
+| Art. 21<sup>ter</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
+| Art. 21<sup>ter</sup> Abs. 2 | 23.01.2024 | 01.01.2024 | geändert | 2024-1 |
+| Art. 21<sup>ter</sup> Abs. 3 | 23.01.2024 | 01.01.2024 | geändert | 2024-1 |
+| Art. 21<sup>quater</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
+| Art. 21<sup>quinquies</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
+| Art. 21<sup>quinquies</sup> Abs. 1 | 23.01.2024 | 01.01.2024 | geändert | 2024-1 |
+| Art. 21<sup>quinquies</sup> Abs. 2 | 23.01.2024 | 01.01.2024 | geändert | 2024-1 |
+| Art. 21<sup>sexies</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
+| Art. 21<sup>sexies</sup> Abs. 1 | 23.01.2024 | 01.01.2024 | geändert | 2024-1 |
+| Art. 21<sup>sexies</sup> Abs. 2 | 23.01.2024 | 01.01.2024 | geändert | 2024-1 |
+| Art. 21<sup>septies</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
 | Art. 23 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-56 |
 | Art. 24 Abs. 2, a) | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 27 Abs. 4 | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 29 Abs. 2 | 16.09.2014 | 16.09.2014 | geändert | - |
+| Art. 30 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | 2023-25 |
+| Art. 30 Abs. 1<sup>bis</sup> | 19.12.2023 | 01.01.2024 | eingefügt | 2023-25 |
 | Art. 30a | 17.09.2019 | 01.01.2020 | eingefügt | 2019-23 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
