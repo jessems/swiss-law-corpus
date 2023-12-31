@@ -3,129 +3,87 @@ jurisdiction: "SH"
 number: "180.110"
 title: "Dekret über die Besoldung der Richterinnen und Richter"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224556/de"
+version: "2024-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.110/versions/1535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14121"
-format: "pdf"
+format: "lexwork"
 ---
 
 180.110
 
-Dekret
-über die Besoldung der Richterinnen und
-Richter
-vom 3. Mai 2004
+Dekret über die Besoldung der Richterinnen und Richter
+
+Vom 03.05.2004 (Stand 01.01.2024)
 
 Der Kantonsrat Schaffhausen,
+
 gestützt auf Art. 19 Abs. 6 des Personalgesetzes vom 3. Mai 2004,
-beschliesst als Dekret:
-§ 1
-Die nachstehenden Richterfunktionen werden im Rahmen ihrer Obergericht und
-Pensen wie folgt besoldet, wobei sich die Angaben auf die jeweilig Kantonsgericht
-geltende Besoldungsordnung für das Staatspersonal beziehen:
-a) Obergericht 4)
-1. Obergerichtspräsidentin oder -präsident
-100 bis 105 % des Maximums des obersten Lohnbandes
-2. Obergerichtsvizepräsidentin oder -präsident und Oberrichterinnen oder -richter, die einer Kammer vorsitzen
-95 % bis Maximum des obersten Lohnbandes
-3. Oberrichterinnen oder -richter
-95 % bis Maximum des zweitobersten Lohnbandes
-b) Kantonsgericht 8)
-1. Kantonsgerichtspräsidentin oder -präsident
-95 % bis Maximum des obersten Lohnbandes
-2. Kantonsrichterinnen und -richter, die einer Kammer vorsitzen oder vorwiegend Einzelrichtertätigkeiten wahrnehmen
-95 % bis Maximum des zweitobersten Lohnbandes
-3. Kantonsrichterinnen und -richter
-95 % bis Maximum des drittobersten Lohnbandes
-2 Bei Eintritt richtet sich die Besoldung nach dem niedrigsten Prozentwert. Danach erfolgt jährlich auf Beginn des Kalenderjahres eine Erhöhung um ein Prozent bis zum Erreichen des maximalen
-1
 
-Amtsblatt 2005, S. 1275.
-Schaffhauser Rechtsbuch 1997
+beschliesst:
 
-1/2023
+###### § 1 Obergericht und Kantonsgericht
 
-1
+<sup>1</sup> Die nachstehenden Richterfunktionen werden im Rahmen ihrer Pensen wie folgt besoldet, wobei sich die Angaben auf die jeweilig geltende Besoldungsordnung für das Staatspersonal beziehen:
 
-180.110
+- a) \* Obergericht:
+  -  Obergerichtspräsidentin oder ‑präsident: 100 bis 105% des Maximums des obersten Lohnbandes
+  -  Obergerichtsvizepräsidentin oder ‑präsident und Oberrichterinnen oder ‑richter, die einer Kammer vorsitzen: 95% bis Maximum des obersten Lohnbandes
+  -  Oberrichterinnen oder ‑richter: 95% bis Maximum des zweitobersten Lohnbandes
+- b) \* Kantonsgericht:
+  -  Kantonsgerichtspräsidentin oder ‑präsident: 95% bis Maximum des obersten Lohnbandes
+  -  Kantonsrichterinnen und ‑richter, die einer Kammer vorsitzen oder vorwiegend Einzelrichtertätigkeiten wahrnehmen: 95% bis Maximum des zweitobersten Lohnbandes
+  -  Kantonsrichterinnen und ‑richter: 95% bis Maximum des drittobersten Lohnbandes
 
-D über die Besoldung der Richterinnen und Richter
-Wertes. Erfolgt der Eintritt in der zweiten Jahreshälfte, so tritt die
-erste Erhöhung auf Beginn des übernächsten Kalenderjahres ein.
-§ 2 9)
+<sup>2</sup> Bei Eintritt richtet sich die Besoldung nach dem niedrigsten Prozentwert. Danach erfolgt jährlich auf Beginn des Kalenderjahres eine Erhöhung um ein Prozent bis zum Erreichen des maximalen Wertes. Erfolgt der Eintritt in der zweiten Jahreshälfte, so tritt die erste Erhöhung auf Beginn des übernächsten Kalenderjahres ein.
 
-Ersatzrichterinnen und
--richter
+###### § 2 \* Ersatzrichterinnen und ‑richter
 
-Die fallweise beschäftigten Ersatzrichterinnen und -richter erhalten
-folgende Vergütungen:
-a) Obergericht
-1. pro Sitzung (Aktenstudium und Referate inbegriffen)
-2. für ganztägige Sitzung
-3. für Vertretung/Teilnahme bei einzelnen Geschäften,
-die nicht eine ordentliche Sitzung beanspruchen
-b) Kantonsgericht
-1. pro Sitzung (Aktenstudium und Referate inbegriffen)
-2. für ganztägige Sitzung
-3. für Vertretung/Teilnahme bei einzelnen Geschäften,
-die nicht eine ordentliche Sitzung beanspruchen
+<sup>1</sup> Die fallweise beschäftigten Ersatzrichterinnen und ‑richter erhalten folgende Vergütungen:
 
-Fr.
-365.15
-564.30
-188.10
-343.00
-542.15
-177.10
+- a) Obergericht:
+  -  pro Sitzung (Aktenstudium und Referate inbegriffen):
+  -  für ganztägige Sitzung:
+  -  für Vertretung / Teilnahme bei einzelnen Geschäften, die nicht eine ordentliche Sitzung beanspruchen:
+- b) Kantonsgericht:
+  -  pro Sitzung (Aktenstudium und Referate inbegriffen):
+  -  für ganztägige Sitzung:
+  -  für Vertretung / Teilnahme bei einzelnen Geschäften, die nicht eine ordentliche Sitzung beanspruchen:
 
-§ 3
-Teuerung
+###### § 3 Teuerung
 
-Die Besoldungen werden im gleichen Umfang an die Teuerung angepasst wie für das Staatspersonal. Der Regierungsrat passt § 2
-jeweils an.
+<sup>1</sup> Die Besoldungen werden im gleichen Umfang an die Teuerung angepasst wie für das Staatspersonal. Der Regierungsrat passt § 2 jeweils an.
 
-Weitere Richterfunktionen und
-Entschädigungen
+###### § 4 Weitere Richterfunktionen und Entschädigungen
 
-Die Besoldungen der weiteren richterlichen Funktionen werden
-auf Vorschlag des Obergerichtes durch den Regierungsrat festgesetzt.
-2 Für ausserordentliche richterliche Tätigkeit, die wesentlich über
-den nach Regelansätzen zu vergütenden Aufwand hinausgeht,
-setzt der Regierungsrat auf Vorschlag des Obergerichtes die Entschädigung fest.
+<sup>1</sup> Die Besoldungen der weiteren richterlichen Funktionen werden auf Vorschlag des Obergerichtes durch den Regierungsrat festgesetzt.
 
-§ 4
-1
+<sup>2</sup> Für ausserordentliche richterliche Tätigkeit, die wesentlich über den nach Regelansätzen zu vergütenden Aufwand hinausgeht, setzt der Regierungsrat auf Vorschlag des Obergerichtes die Entschädigung fest.
 
-§ 5
-In-Kraft-Treten
+###### § 5
 
-2
+<sup>1</sup> Dieses Dekret tritt auf einen vom Regierungsrat festzulegenden Zeitpunkt in Kraft[^1].
 
-Dieses Dekret tritt auf einen vom Regierungsrat festzulegenden
-Zeitpunkt in Kraft 1).
-2
-Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
-1
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen[^2] und in die kantonale Gesetzessammlung aufzunehmen.
 
-Schaffhauser Rechtsbuch 1997
+Abl. 2005, S. 1275
 
-D über die Besoldung der Richterinnen und Richter
+# Änderungstabelle - Nach Beschluss
 
-180.110
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.05.2004 | 01.11.2005 | Erlass | Erstfassung | Abl. 2005, S. 1275 |
+| 20.03.2006 | 01.07.2006 | § 1 Abs. 1, a) | geändert | Abl. 2006, S. 849 |
+| 06.12.2010 | 01.01.2011 | § 1 Abs. 1, b) | geändert | Abl. 2010, S. 1768 |
+| 12.12.2023 | 01.01.2024 | § 2 | totalrevidiert | Abl. 2023, S. 2192 |
 
-Fussnoten:
+# Änderungstabelle - Nach Artikel
 
-1) In Kraft getreten am 1. November 2005 (Amtsblatt 2005, S. 1277).
-2) Amtsblatt 2005, S. 1275.
-4) Fassung gemäss D vom 20. März 2006, in Kraft getreten am 1. Juli
-2006 (Amtsblatt 2006, S. 849).
-8) Fassung gemäss D vom 6. Dezember 2010, in Kraft getreten am
-1. Januar 2011 (Amtsblatt 2010, S. 1768).
-9) Fassung gemäss RRB vom 13. Dezember 2022, in Kraft getreten am
-1. Januar 2023 (Amtsblatt 2022, S. 2319).
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.05.2004 | 01.11.2005 | Erstfassung | Abl. 2005, S. 1275 |
+| § 1 Abs. 1, a) | 20.03.2006 | 01.07.2006 | geändert | Abl. 2006, S. 849 |
+| § 1 Abs. 1, b) | 06.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1768 |
+| § 2 | 12.12.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 2192 |
 
-Schaffhauser Rechtsbuch 1997
-
-1/2023
-
-3
+[^1]: In Kraft getreten am 1. November 2005 (Amtsblatt 2005, S. 1277).
+[^2]: Amtsblatt 2005, S. 1275.
