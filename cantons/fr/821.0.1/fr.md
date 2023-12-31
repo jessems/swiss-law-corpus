@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/220422/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
 
 821.0.1
 Loi sur la santé (LSan)
-du 16.11.1999 (version entrée en vigueur le 01.07.2020)
+du 16.11.1999 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d'Etat du 23 mars 1999;
@@ -909,9 +909,8 @@ santé exclusivement pour son usage personnel, ni aux données concernant
 des tiers couvertes par le secret professionnel.
 3
 Si le ou la professionnel-le de la santé a des raisons de craindre que la
-consultation du dossier ne puisse avoir de graves conséquences pour le patient ou la patiente, il ou elle peut demander que la consultation n'ait lieu
-qu'en sa présence ou celle d'un ou d'une autre professionnel-le désigné-e par
-le patient ou la patiente.
+consultation du dossier ne puisse avoir de graves conséquences pour le patient ou la patiente, il ou elle peut proposer que la consultation n'ait lieu qu'en
+sa présence ou celle d'un ou d'une autre professionnel-le désigné-e par le patient ou la patiente.
 4.4
 4.4.1
 
@@ -2995,6 +2994,7 @@ Elément touché
 30.03.2018
 16.10.2019
 16.10.2019
+12.10.2023
 
 Art. 87
 Art. 90a
@@ -3022,6 +3022,7 @@ Art. 98
 Art. 105
 Art. 90a
 Art. 90a al. 2, a1)
+Art. 60 al. 3
 
 Type de
 modification
@@ -3051,6 +3052,7 @@ modifié
 modifié
 titre modifié
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -3080,6 +3082,7 @@ vigueur
 01.01.2018
 01.07.2020
 01.07.2020
+01.01.2024
 
 Source (ROF depuis 2002)
 
@@ -3101,7 +3104,6 @@ vigueur
 01.01.2018
 01.01.2018
 01.04.2010
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -3131,6 +3133,7 @@ Source (ROF depuis 2002)
 2017_098a
 2019_082
 2019_082
+2023_087
 
 Tableau des modifications – Par article
 Elément touché
@@ -3150,7 +3153,6 @@ Art. 10
 Art. 10a
 Art. 11
 Art. 12
-Art. 15
 
 Type de
 modification
@@ -3168,7 +3170,6 @@ modifié
 modifié
 modifié
 introduit
-modifié
 modifié
 modifié
 
@@ -3189,7 +3190,6 @@ Adoption
 16.11.2017
 16.11.2017
 08.05.2009
-14.11.2002
 
 50
 
@@ -3209,12 +3209,12 @@ BL/AGS 1999 f 430 / d 439
 2017_098
 2017_098
 2009_051
-2002_120
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 15
 Art. 15
 Art. 16
 Art. 17
@@ -3251,6 +3251,7 @@ Art. 54a
 Art. 57
 Art. 57
 Art. 59
+Art. 60 al. 3
 Section 4.4.1
 Art. 61
 Art. 62
@@ -3264,25 +3265,14 @@ Art. 67
 Art. 67
 Art. 67
 Art. 68
-Art. 68
-Art. 68
 
 Type de
 modification
 modifié
 modifié
 modifié
-introduit
-modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
 modifié
 modifié
 introduit
@@ -3291,6 +3281,16 @@ modifié
 modifié
 introduit
 modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
 modifié
 modifié
 abrogé
@@ -3305,9 +3305,10 @@ introduit
 modifié
 modifié
 modifié
-abrogé
 modifié
 abrogé
+modifié
+abrogé
 abrogé
 abrogé
 abrogé
@@ -3318,10 +3319,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
 
 Adoption
+14.11.2002
 08.05.2009
 08.05.2009
 08.05.2009
@@ -3358,6 +3358,7 @@ Adoption
 08.05.2009
 16.11.2017
 16.11.2017
+12.10.2023
 08.05.2009
 08.05.2009
 08.05.2009
@@ -3371,13 +3372,12 @@ Adoption
 15.06.2012
 16.11.2017
 08.05.2009
-15.06.2012
-16.11.2017
 
 51
 
 Entrée en
 vigueur
+01.01.2003
 01.01.2012
 01.04.2010
 01.04.2010
@@ -3414,6 +3414,7 @@ vigueur
 01.04.2010
 01.01.2018
 01.01.2018
+01.01.2024
 01.04.2010
 01.04.2010
 01.04.2010
@@ -3427,10 +3428,9 @@ vigueur
 01.01.2013
 01.01.2018
 01.04.2010
-01.01.2013
-01.01.2018
 
 Source (ROF depuis 2002)
+2002_120
 2009_051
 2009_051
 2009_051
@@ -3467,6 +3467,7 @@ Source (ROF depuis 2002)
 2009_051
 2017_098
 2017_098
+2023_087
 2009_051
 2009_051
 2009_051
@@ -3480,13 +3481,13 @@ Source (ROF depuis 2002)
 2012_052
 2017_098
 2009_051
-2012_052
-2017_098
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 68
+Art. 68
 Art. 69
 Art. 69
 Art. 70
@@ -3536,11 +3537,11 @@ Art. 96
 Art. 98
 Art. 99
 Art. 99
-Art. 100
-Art. 100
 
 Type de
 modification
+modifié
+abrogé
 modifié
 abrogé
 modifié
@@ -3590,10 +3591,10 @@ abrogé
 modifié
 modifié
 modifié
-modifié
-modifié
 
 Adoption
+15.06.2012
+16.11.2017
 08.05.2009
 16.11.2017
 08.05.2009
@@ -3643,13 +3644,13 @@ Adoption
 30.03.2018
 08.05.2009
 16.11.2017
-08.05.2009
-16.11.2017
 
 52
 
 Entrée en
 vigueur
+01.01.2013
+01.01.2018
 01.04.2010
 01.01.2018
 01.04.2010
@@ -3699,10 +3700,10 @@ vigueur
 01.01.2018
 01.04.2010
 01.01.2018
-01.04.2010
-01.01.2018
 
 Source (ROF depuis 2002)
+2012_052
+2017_098
 2009_051
 2017_098
 2009_051
@@ -3752,13 +3753,13 @@ Source (ROF depuis 2002)
 2017_098a
 2009_051
 2017_098
-2009_051
-2017_098
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 100
+Art. 100
 Art. 100a
 Art. 100a
 Art. 105
@@ -3808,11 +3809,11 @@ Art. 127i
 Art. 128
 Art. 128
 Art. 128
-Art. 128
-Art. 128
 
 Type de
 modification
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -3862,10 +3863,10 @@ introduit
 modifié
 modifié
 modifié
-modifié
-modifié
 
 Adoption
+08.05.2009
+16.11.2017
 08.05.2009
 16.11.2017
 27.06.2006
@@ -3915,13 +3916,13 @@ Adoption
 06.10.2006
 20.06.2008
 08.05.2009
-31.05.2010
-16.11.2017
 
 53
 
 Entrée en
 vigueur
+01.04.2010
+01.01.2018
 01.04.2010
 01.01.2018
 01.01.2007
@@ -3971,10 +3972,10 @@ vigueur
 01.01.2007
 01.07.2009
 01.04.2010
-01.01.2011
-01.01.2018
 
 Source (ROF depuis 2002)
+2009_051
+2017_098
 2009_051
 2017_098
 2006_060
@@ -4024,13 +4025,13 @@ Source (ROF depuis 2002)
 2006_120
 2008_071
 2009_051
-2010_066
-2017_098
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 128
+Art. 128
 Section 9a
 Art. 129
 Art. 129
@@ -4041,6 +4042,8 @@ Art. 131
 
 Type de
 modification
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -4050,6 +4053,8 @@ abrogé
 abrogé
 
 Adoption
+31.05.2010
+16.11.2017
 08.05.2009
 08.05.2009
 16.11.2017
@@ -4062,6 +4067,8 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2011
+01.01.2018
 01.04.2010
 01.04.2010
 01.01.2018
@@ -4071,6 +4078,8 @@ vigueur
 01.01.2018
 
 Source (ROF depuis 2002)
+2010_066
+2017_098
 2009_051
 2009_051
 2017_098

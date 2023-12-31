@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/220422/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
 
 821.0.1
 Gesundheitsgesetz (GesG)
-vom 16.11.1999 (Fassung in Kraft getreten am 01.07.2020)
+vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 nach Einsicht in die Botschaft des Staatsrats vom 23. März 1999;
@@ -883,8 +883,8 @@ Dieser Anspruch erstreckt sich weder auf die von der Gesundheitsfachperson zum p
 3
 Muss die Gesundheitsfachperson befürchten, dass die Einsichtnahme
 schwerwiegende Folgen für die Patientin oder den Patienten haben könnte, so
-kann sie verlangen, dass die Einsichtnahme nur in ihrer Gegenwart oder in
-Gegenwart einer anderen, von der Patientin oder dem Patienten bezeichneten
+kann sie vorschlagen, dass die Einsichtnahme nur in ihrer Gegenwart oder in
+Gegenwart einer anderen, von der Patientin oder vom Patienten bezeichneten
 Gesundheitsfachperson erfolgt.
 4.4 Besondere medizinische Massnahmen
 4.4.1
@@ -2993,6 +2993,7 @@ Beschluss
 30.03.2018
 16.10.2019
 16.10.2019
+12.10.2023
 
 Berührtes Element
 Art. 99
@@ -3018,6 +3019,7 @@ Art. 98
 Art. 105
 Art. 90a
 Art. 90a Abs. 2, a1)
+Art. 60 Abs. 3
 
 Änderungstyp
 geändert
@@ -3043,6 +3045,7 @@ geändert
 geändert
 Titel geändert
 eingefügt
+geändert
 
 Inkrafttreten
 01.01.2018
@@ -3068,6 +3071,7 @@ Inkrafttreten
 01.01.2018
 01.07.2020
 01.07.2020
+01.01.2024
 
 Quelle (ASF seit 2002)
 2017_098
@@ -3093,6 +3097,7 @@ Quelle (ASF seit 2002)
 2017_098a
 2019_082
 2019_082
+2023_087
 
 Inkrafttreten
 01.01.2001
@@ -3115,7 +3120,6 @@ Inkrafttreten
 01.01.2012
 01.04.2010
 01.04.2010
-01.01.2008
 01.01.2008
 
 Quelle (ASF seit 2002)
@@ -3140,7 +3144,6 @@ BL/AGS 1999 f 430 / d 439
 2009_051
 2009_051
 2007_135
-2006_116
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3165,7 +3168,6 @@ Art. 15
 Art. 16
 Art. 17
 Art. 17a
-Art. 20
 
 Änderungstyp
 Grunderlass
@@ -3189,7 +3191,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 Beschluss
 16.11.1999
@@ -3213,7 +3214,6 @@ Beschluss
 08.05.2009
 08.05.2009
 13.12.2007
-05.10.2006
 
 52
 
@@ -3221,6 +3221,7 @@ Beschluss
 
 Gesundheitsgesetz
 Berührtes Element
+Art. 20
 Art. 20
 Art. 20a
 Art. 23
@@ -3252,6 +3253,7 @@ Art. 54a
 Art. 57
 Art. 57
 Art. 59
+Art. 60 Abs. 3
 Abschnitt 4.4.1
 Art. 61
 Art. 62
@@ -3271,16 +3273,9 @@ Art. 69
 Art. 69
 Art. 70
 Art. 70
-Abschnitt 4.4.3
-Art. 71
 
 Änderungstyp
 geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 geändert
 eingefügt
 geändert
@@ -3288,17 +3283,11 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3307,11 +3296,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 geändert
 geändert
@@ -3319,16 +3303,33 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-geändert
 
 Beschluss
+05.10.2006
 08.05.2009
 08.05.2009
 08.05.2009
@@ -3360,6 +3361,7 @@ Beschluss
 08.05.2009
 16.11.2017
 16.11.2017
+12.10.2023
 08.05.2009
 08.05.2009
 08.05.2009
@@ -3379,12 +3381,11 @@ Beschluss
 16.11.2017
 08.05.2009
 16.11.2017
-08.05.2009
-14.11.2002
 
 53
 
 Inkrafttreten
+01.01.2008
 01.04.2010
 01.04.2010
 01.04.2010
@@ -3416,6 +3417,7 @@ Inkrafttreten
 01.04.2010
 01.01.2018
 01.01.2018
+01.01.2024
 01.04.2010
 01.04.2010
 01.04.2010
@@ -3435,10 +3437,9 @@ Inkrafttreten
 01.01.2018
 01.04.2010
 01.01.2018
-01.04.2010
-01.01.2003
 
 Quelle (ASF seit 2002)
+2006_116
 2009_051
 2009_051
 2009_051
@@ -3470,6 +3471,7 @@ Quelle (ASF seit 2002)
 2009_051
 2017_098
 2017_098
+2023_087
 2009_051
 2009_051
 2009_051
@@ -3489,13 +3491,13 @@ Quelle (ASF seit 2002)
 2017_098
 2009_051
 2017_098
-2009_051
-2002_120
 
 821.0.1
 
 Gesundheitsgesetz
 Berührtes Element
+Abschnitt 4.4.3
+Art. 71
 Art. 71
 Art. 71a
 Art. 71b
@@ -3546,10 +3548,10 @@ Art. 100a
 Art. 105
 Art. 105
 Art. 105
-Art. 105
-Art. 106
 
 Änderungstyp
+aufgehoben
+geändert
 geändert
 eingefügt
 eingefügt
@@ -3600,10 +3602,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 Beschluss
+08.05.2009
+14.11.2002
 08.05.2009
 08.05.2009
 08.05.2009
@@ -3654,12 +3656,12 @@ Beschluss
 27.06.2006
 13.12.2007
 16.11.2017
-30.03.2018
-16.11.2017
 
 54
 
 Inkrafttreten
+01.04.2010
+01.01.2003
 01.04.2010
 01.04.2010
 01.04.2010
@@ -3710,10 +3712,10 @@ Inkrafttreten
 01.01.2007
 01.01.2008
 01.01.2018
-01.01.2018
-01.01.2018
 
 Quelle (ASF seit 2002)
+2009_051
+2002_120
 2009_051
 2009_051
 2009_051
@@ -3764,13 +3766,13 @@ Quelle (ASF seit 2002)
 2006_060
 2007_135
 2017_098
-2017_098a
-2017_098
 
 821.0.1
 
 Gesundheitsgesetz
 Berührtes Element
+Art. 105
+Art. 106
 Art. 107
 Art. 107
 Abschnitt 7
@@ -3821,7 +3823,6 @@ Art. 129
 Art. 129a
 Art. 129a
 Art. 130
-Art. 131
 
 Änderungstyp
 geändert
@@ -3836,6 +3837,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3873,10 +3876,11 @@ geändert
 geändert
 eingefügt
 geändert
-aufgehoben
 aufgehoben
 
 Beschluss
+30.03.2018
+16.11.2017
 08.05.2009
 16.11.2017
 08.05.2009
@@ -3927,11 +3931,12 @@ Beschluss
 08.05.2009
 16.11.2017
 16.11.2017
-16.11.2017
 
 55
 
 Inkrafttreten
+01.01.2018
+01.01.2018
 01.04.2010
 01.01.2018
 01.04.2010
@@ -3982,9 +3987,10 @@ Inkrafttreten
 01.04.2010
 01.01.2018
 01.01.2018
-01.01.2018
 
 Quelle (ASF seit 2002)
+2017_098a
+2017_098
 2009_051
 2017_098
 2009_051
@@ -4035,4 +4041,21 @@ Quelle (ASF seit 2002)
 2009_051
 2017_098
 2017_098
+
+821.0.1
+
+Gesundheitsgesetz
+Berührtes Element
+Art. 131
+
+Änderungstyp
+aufgehoben
+
+Beschluss
+16.11.2017
+
+56
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2018
 2017_098
