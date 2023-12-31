@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230901-it-xml-14.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20240101-it-xml-16.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° settembre 2023)
+del 25 novembre 1998 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -233,9 +233,9 @@ Un superamento è giustificato in particolare se:
 La decisione istitutiva deve in particolare:
 
 - a. motivare la necessità della commissione e definirne in modo dettagliato i compiti;
-- b.[^21] ...
+- b.[^21] …
 - c.[^22] citare il numero dei membri e motivare, se del caso, un superamento del numero massimo di membri previsto dalla legge;
-- d.[^23] ...
+- d.[^23] …
 - e. disciplinare l’organizzazione della commissione;
 - f. disciplinare il modo in cui la commissione riferisce sulle sue attività e informa il pubblico;
 - g. disciplinare l’obbligo di mantenere il segreto;
@@ -369,7 +369,7 @@ L’elenco contiene i seguenti dati sulle persone di cui al capoverso 1:
 - f.[^48] relazioni d’interesse;
 - g.[^49] Cantone secondo l’indirizzo di corrispondenza.
 
-<sup>3</sup> ...[^50]
+<sup>3</sup> …[^50]
 
 <sup>4</sup> I dati possono essere consultati in linea dalla nomina a membro sino alle dimissioni della persona interessata.
 
@@ -466,7 +466,7 @@ Per quanto concerne l’indennizzo dei loro membri, le commissioni di vigilanza 
 
 I membri delle commissioni extraparlamentari possono essere indennizzati soltanto in base agli importi applicabili alla loro commissione. Un ulteriore indennizzo per le attività svolte in relazione con il mandato della commissione è escluso.
 
-## Sezione 2: ...
+## Sezione 2: …
 
 ###### Art. 9 a 10c [^61]
 
@@ -905,7 +905,7 @@ I dipartimenti e la Cancelleria federale emanano propri regolamenti interni. Vi 
 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 
 - a. la preparazione degli affari del Consiglio federale;
-- b.[^97] ...
+- b.[^97] …
 - c. la struttura di messaggi e rapporti del Consiglio federale alle Camere federali;
 - d. l’elaborazione e l’impostazione di atti legislativi della Confederazione;
 - e. i principi dell’attribuzione delle competenze al livello adeguato;
@@ -930,11 +930,11 @@ Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 
 <sup>3</sup> Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai dipartimenti cointeressati.[^103]
 
-## Sezione 3: ...
+## Sezione 3: …
 
 ###### Art. 32[^104]
 
-## Sezione 4: ...
+## Sezione 4: …
 
 ###### Art. 33[^105]
 
@@ -988,7 +988,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Confederazione:** |  |
 |  |  |  | Nessuna |  |
 | B. | Departemente <br>Départements <br>Dipartimenti <br>Departaments |  |  |  |
-|  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) Département fédéral des affaires étrangères (DFAE)<br>Dipartimento federale degli affari esteri (DFAE)<br>Departament federal d'affars exteriurs (DFAE) |  |  |
+|  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) Département fédéral des affaires étrangères (DFAE)<br>Dipartimento federale degli affari esteri (DFAE)<br>Departament federal d’affars exteriurs (DFAE) |  |  |
 |  |  | **1.** | **Unità amministrative dell’Amministrazione federale** centrale**:** |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDA) Secrétariat général (SG-DFAE) Segreteria generale (SG-DFAE) Secretariat general (SG-DFAE) |
 |  |  |  | 1.2 | Staatssekretariat EDA Secrétariat d’Etat du DFAE Segreteria di Stato del DFAE Secretariat da stadi dal DFAE |
@@ -1048,18 +1048,20 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |---|---|---|---|---|---|
 |  |  | **1.** | **Unità amministrative dell’Amministrazione federale** centrale**:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-VBS) Secrétariat général (SG-DDPS) Segreteria generale (SG-DDPS) Secretariat general (SG-DDPS) |  |
+|  |  |  | 1.1*a* | Staatssekretariat für Sicherheitspolitik (SEPOS) Secrétariat d’Etat à la politique de sécurité (SEPOS) Segreteria di Stato della politica di sicurezza (SEPOS) Secretariat da stadi per la politica da segirezza (SEPOS) |  |
 |  |  |  | 1.2 | Nachrichtendienst des Bundes (NDB) Service de renseignement de la Confédération (SRC) Servizio delle attività informative della Confederazione (SIC) Servetsch d’infurmaziun da la Confederaziun (SIC) |  |
 |  |  |  | 1.3 | Oberauditorat (OA) Office de l’auditeur en chef (OAC) Ufficio dell’uditore in capo (UUC) Auditorat superiur (AS) |  |
 |  |  |  | 1.4 | Gruppe Verteidigung Groupement Défense Aggruppamento Difesa Gruppa da defensiun |  |
 |  |  |  |  | 1.4.1 | Armeestab (A Stab) Etat-major de l’armée (EM A) Stato maggiore dell’esercito (SM Es) Stab da l’armada (StA) |
 |  |  |  |  | 1.4.2 | Kommando Operationen (Kdo Op) Commandement des Opérations (Cdmt Op) Comando Operazioni (Cdo Op) Commando d’operaziuns (Cdo Op) |
 |  |  |  |  | 1.4.3 | Logistikbasis der Armee (LBA) Base logistique de l’armée (BLA) Base logistica dell’esercito (BLEs) Basa da logistica da l’armada (BLA) |
-|  |  |  |  | 1.4.4 | Führungsunterstützungsbasis (FUB) Base d’aide au commandement (BAC) Base d’aiuto alla condotta (BAC) Basa d’agid al commando (BAC) |
+|  |  |  |  | 1.4.4 | Kommando Cyber (Kdo Cy) Commandement Cyber (cdmt Cyber) Comando Ciber (Cdo Ci) Commando Cyber (Cdo Cy) |
 |  |  |  |  | 1.4.5 | Kommando Ausbildung (Kdo Ausb) Commandement de l’Instruction (Cdmt Instr) Comando Istruzione (Cdo Istr) Commando d’instrucziun (Cdo Instr) |
 |  |  |  | 1.5 | Bundesamt für Rüstung (armasuisse) Office fédéral de l’armement (armasuisse) Ufficio federale dell’armamento (armasuisse) Uffizi federal da l’armament (armasuisse) |  |
 |  |  |  | 1.5*a* | Bundesamt für Landestopografie (swisstopo) Office fédéral de topographie (swisstopo) Ufficio federale di topografia (swisstopo) Uffizi federal da topografia (swisstopo) |  |
 |  |  |  | 1.6 | Bundesamt für Bevölkerungsschutz (BABS) Office fédéral de la protection de la population (OFPP) Ufficio federale della protezione della popolazione (UFPP) Uffizi federal da protecziun da la populaziun (UFPP) |  |
 |  |  |  | 1.7 | Bundesamt für Sport (BASPO) Office fédéral du sport (OFSPO) Ufficio federale dello sport (UFSPO) Uffizi federal da sport (UFSPO) |  |
+|  |  |  | 1.8 | Bundesamt für Cybersicherheit (BACS) Office fédéral de la cybersécurité (OFCS) Ufficio federale della cibersicurezza (UFCS) Uffizi federal da la cybersegirezza (UFCS) |  |
 |  |  | **2.** | **Unità amministrative dell’Amministrazione federale**<br>decentralizzata**:** |  |  |
 |  |  |  | 2.1 | Unità amministrative senza personalità giuridica autonome sul piano organizzativo: |  |
 |  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten Autorité de surveillance indépendante des activités de renseignement Autorità di vigilanza indipendente sulle attività informative. |
@@ -1171,10 +1173,10 @@ Allegato 2
 | Dipartimento competente | Commissione extraparlamentare |
 |---|---|
 | DFAE | Commissione consultiva per la cooperazione internazionale Commissione svizzera per l’UNESCO |
-| DFI | Commissione di sorveglianza della Collezione Oskar Reinhart <br>Am Römerholz a Winterthur Commissione federale dei medicamenti Commissione federale del design Commissione federale per la nutrizione Commissione federale del cinema Commissione federale della fondazione Gottfried Keller Commissione federale delle prestazioni generali e delle questioni fondamentali Commissione federale delle analisi, dei mezzi e degli apparecchi Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità Commissione federale della previdenza professionale Commissione federale per le questioni femminili Commissione federale per le vaccinazioni Commissione federale per l’infanzia e la gioventù Commissione federale per la preparazione e la risposta alle pandemie Commissione federale per le questioni relative alle infezioni sessualmente trasmissibili Commissione federale contro il razzismo Commissione federale per le questioni familiari Commissione federale delle belle arti Commissione peritale per il fondo per la prevenzione del tabagismo Commissione di esperti per la promozione cinematografica Commissione della Biblioteca nazionale svizzera Commissione della statistica federale Commissione per la diffusione della formazione svizzera all’estero Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie CITES Commissione per gli impianti di stabulazione Commissione federale per le questioni relative alle dipendenze e alla prevenzione delle malattie non trasmissibili |
-| DFF | Commissione per l’armonizzazione delle imposte dirette della Confederazione, dei Cantoni e dei Comuni Commissione di conciliazione secondo la legge sulla parità dei sessi Organo consultivo per l’imposta sul valore aggiunto |
+| DFI | Commissione di sorveglianza della Collezione Oskar Reinhart <br>Am Römerholz a Winterthur Commissione federale dei medicamenti Commissione federale del design Commissione federale per la nutrizione Commissione federale del cinema Commissione federale della fondazione Gottfried Keller Commissione federale delle prestazioni generali e delle questioni fondamentali Commissione federale delle analisi, dei mezzi e degli apparecchi Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità Commissione federale della previdenza professionale Commissione federale per le questioni femminili Commissione federale per le vaccinazioni Commissione federale per l’infanzia e la gioventù Commissione federale per la preparazione alle pandemie[^112] Commissione federale per le questioni relative alle infezioni sessualmente trasmissibili Commissione federale contro il razzismo Commissione federale per le questioni familiari Commissione federale delle belle arti Commissione peritale per il fondo per la prevenzione del tabagismo Commissione di esperti per la promozione cinematografica Commissione della Biblioteca nazionale svizzera Commissione della statistica federale Commissione per la diffusione della formazione svizzera all’estero Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie CITES Commissione per gli impianti di stabulazione Commissione federale per le questioni relative alle dipendenze e alla prevenzione delle malattie non trasmissibili |
+| DFF | Commissione di conciliazione secondo la legge sulla parità dei sessi Organo consultivo per l’imposta sul valore aggiunto |
 | DFGP | Commissione federale della migrazione Commissione federale degli esperti del registro di commercio Commissione incaricata di esaminare le domande di sussidio per progetti sperimentali Commissione federale in materia di esecuzione e fallimento Commissione consultiva per le misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 |
-| DEFR | Commissione consultiva per l’agricoltura Commissione federale tripartita inerente alle attività dell’OIL Commissione federale del lavoro Commissione federale della formazione professionale Commissione federale del consumo Commissione federale dell’abitazione Commissione federale di accreditamento Commissione federale di maturità professionale Ufficio federale di conciliazione per i conflitti collettivi di lavoro Commissione federale per le questioni spaziali Commissione federale delle borse per studenti stranieri Forum PMI Commissione per la politica economica Commissione degli appalti pubblici Confederazione-Cantoni Consiglio della ricerca agronomica Comitato nazionale svizzero per la FAO Commissione tripartita federale per le misure accompagnatorie alla libera circolazione delle persone Commissione peritale per le questioni relative alle tariffe doganali Commissione federale per la consulenza al Punto di contatto nazionale per le Linee guida dell’OCSE destinate alle imprese multinazionali |
+| DEFR | Commissione consultiva per l’agricoltura Commissione federale tripartita inerente alle attività dell’OIL Commissione federale del lavoro Commissione federale della formazione professionale Commissione federale del consumo Commissione federale dell’abitazione Commissione federale di accreditamento Commissione federale di maturità professionale Ufficio federale di conciliazione per i conflitti collettivi di lavoro Commissione federale per le questioni spaziali Commissione federale delle borse per studenti stranieri Forum PMI Commissione per la politica economica Commissione degli appalti pubblici Confederazione-Cantoni Consiglio della ricerca agronomica Comitato nazionale svizzero per la FAO Commissione tripartita federale per le misure accompagnatorie alla libera circolazione delle persone Commissione federale per la consulenza al Punto di contatto nazionale per le Linee guida dell’OCSE destinate alle imprese multinazionali |
 | DATEC | Commissione federale della legge sulla durata del lavoro Commissione peritale per la tassa d’incentivazione sui COV Commissione per la ricerca nel settore stradale |
 | DDPS | Commissione federale delle inchieste presso i giovani e le reclute Commissione federale per la telematica in ambito di salvataggio e sicurezza Commissione dell’armamento |
 
@@ -1199,7 +1201,7 @@ Allegato 3
 
 # Attribuzione delle unità rese autonome al dipartimento con il più stretto legame ed esercizio congiunto con l’AFF dei diritti del proprietario
 
-| Unità resa autonoma | Dipartimento con il più stretto legame con l’unità resa autonoma e unità amministrativa competente | Esercizio congiunto <br>dei diritti del proprietario |
+| Unità resa autonoma | Dipartimento con il più stretto legame con l’unità resa autonoma e unità amministrativa competente | Esercizio congiunto dei diritti del proprietario |
 |---|---|---|
 | MNS | DFI (SG) |  |
 | Pro Helvetia | DFI (SG) |  |
@@ -1216,13 +1218,13 @@ Allegato 3
 | Identitas AG | DFI (SG) / DEFR (SG) |  |
 | Innosuisse | DEFR (SG) |  |
 | RUAG MRO Holding SA | DDPS (SG) | DFF (AFF) |
-| RUAG International Holding SA | DFF (AFF) | DDPS (SG) |
+| RUAG International Holding SA | DFF (AFF) |  |
 | Swisscom SA | DATEC (SG) | DFF (AFF) |
 | La Posta Svizzera SA | DATEC (SG) | DFF (AFF) |
 | FFS SA | DATEC (SG) | DFF (AFF) |
 | Skyguide | DATEC (SG) / DDPS (SG) | DFF (AFF) |
 | IFSN | DATEC (SG) |  |
-| Servizio di assegnazione <br>delle tracce | DATEC (SG) |  |
+| Servizio di assegnazione delle tracce | DATEC (SG) |  |
 
 [^1]: RS 172.010
 [^2]: RS 172.220.1
@@ -1335,3 +1337,4 @@ Allegato 3
 [^109]: RU 2009 6137
 [^110]: RU 2010 3175
 [^111]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021.
+[^112]: La designazione della commissione è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2024.

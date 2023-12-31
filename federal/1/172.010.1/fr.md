@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230901-fr-xml-14.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20240101-fr-xml-16.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du gouvernement et de l’administration
 
 (OLOGA)
 
-du 25 novembre 1998 (État le 1<sup>er</sup> septembre 2023)
+du 25 novembre 1998 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -1051,18 +1051,20 @@ L’administration fédérale se compose des unités suivantes:
 |---|---|---|---|---|---|
 |  |  | **1.** | **Unités de l’administration fédérale**centrale**:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-VBS) Secrétariat général (SG-DDPS) Segreteria generale (SG-DDPS) Secretariat general (SG-DDPS) |  |
+|  |  |  | 1.1*a* | Staatssekretariat für Sicherheitspolitik (SEPOS) Secrétariat d’État à la politique de sécurité (SEPOS) Segreteria di Stato della politica di sicurezza (SEPOS) Secretariat da stadi per la politica da segirezza (SEPOS) |  |
 |  |  |  | 1.2 | Nachrichtendienst des Bundes (NDB) Service de renseignement de la Confédération (SRC) Servizio delle attività informative della Confederazione (SIC) Servetsch d’infurmaziun da la Confederaziun (SIC) |  |
 |  |  |  | 1.3 | Oberauditorat (OA) Office de l’auditeur en chef (OAC) Ufficio dell’uditore in capo (UUC) Auditorat superiur (AS) |  |
 |  |  |  | 1.4 | Gruppe Verteidigung Groupement Défense Aggruppamento Difesa Gruppa da defensiun |  |
 |  |  |  |  | 1.4.1 | Armeestab (A Stab) État-major de l’armée (EM A) Stato maggiore dell’esercito (SM Es) Stab da l’armada (StA) |
 |  |  |  |  | 1.4.2 | Kommando Operationen (Kdo Op) Commandement des Opérations (cdmt Op) Comando Operazioni (Cdo Op) Commando d’operaziuns (Cdo Op) |
 |  |  |  |  | 1.4.3 | Logistikbasis der Armee (LBA) Base logistique de l’armée (BLA) Base logistica dell’esercito (BLEs) Basa da logistica da l’armada (BLA) |
-|  |  |  |  | 1.4.4 | Führungsunterstützungsbasis (FUB) Base d’aide au commandement (BAC) Base d’aiuto alla condotta (BAC) Basa d’agid al commando (BAC) |
+|  |  |  |  | 1.4.4 | Kommando Cyber (Kdo Cy) Commandement Cyber (cdmt Cyber) Comando Ciber (Cdo Ci) Commando Cyber (Cdo Cy) |
 |  |  |  |  | 1.4.5 | Kommando Ausbildung (Kdo Ausb) Commandement de l’Instruction (cdmt Instr) Comando Istruzione (Cdo Istr) Commando d’instrucziun (Cdo Instr) |
 |  |  |  | 1.5 | Bundesamt für Rüstung (armasuisse) Office fédéral de l’armement (armasuisse) Ufficio federale dell’armamento (armasuisse) Uffizi federal da l’armament (armasuisse) |  |
 |  |  |  | 1.5*a* | Bundesamt für Landestopografie (swisstopo) Office fédéral de topographie (swisstopo) Ufficio federale di topografia (swisstopo) Uffizi federal da topografia (swisstopo) |  |
 |  |  |  | 1.6 | Bundesamt für Bevölkerungsschutz (BABS) Office fédéral de la protection de la population (OFPP) Ufficio federale della protezione della popolazione (UFPP) Uffizi federal da protecziun da la populaziun (UFPP) |  |
 |  |  |  | 1.7 | Bundesamt für Sport (BASPO) Office fédéral du sport (OFSPO) Ufficio federale dello sport (UFSPO) Uffizi federal da sport (UFSPO) |  |
+|  |  |  | 1.8 | Bundesamt für Cybersicherheit (BACS) Office fédéral de la cybersécurité (OFCS) Ufficio federale della cibersicurezza (UFCS) Uffizi federal da la cybersegirezza (UFCS) |  |
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
 |  |  |  | 2.1 | Unités administratives sans personnalité juridique devenues autonomes sur le plan organisationnel: |  |
 |  |  |  |  | 2.1.1 | Unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten Autorité de surveillance indépendante des activités de renseignement Autorità di vigilanza indipendente sulle attività informative Autoritad da surveglianza independenta davart las activitads d’infurmaziun |
@@ -1172,12 +1174,12 @@ Annexe 2
 | Département compétent | Commission |
 |---|---|
 | DDPS | Commission de l’armement Commission fédérale des enquêtes auprès de la jeunesse et des recrues Commission fédérale de la télématique dans le domaine du sauvetage et de la sécurité |
-| DEFR | Comité national suisse de la FAO Commission consultative pour l’agriculture Commission d’experts pour les questions de tarifs douaniers Commission de la politique économique Commission des marchés publics Confédération-cantons Commission fédérale d’accréditation Commission fédérale de la consommation Commission fédérale de la formation professionnelle Commission fédérale de maturité professionnelle Commission fédérale des bourses pour étudiants étrangers Commission fédérale du logement Commission fédérale du travail Commission fédérale pour les affaires spatiales Commission fédérale tripartite pour les affaires de l’OIT Commission tripartite fédérale pour les mesures d’accompa-gnement à la libre circulation des personnes Conseil de la recherche agronomique Forum PME Office fédéral de conciliation en matière de conflits collectifs du travail Commission fédérale consultative du Point de contact national pour les Principes directeurs de l’OCDE à l’intention des entreprises multinationales |
+| DEFR | Comité national suisse de la FAO Commission consultative pour l’agriculture Commission de la politique économique Commission des marchés publics Confédération-cantons Commission fédérale d’accréditation Commission fédérale de la consommation Commission fédérale de la formation professionnelle Commission fédérale de maturité professionnelle Commission fédérale des bourses pour étudiants étrangers Commission fédérale du logement Commission fédérale du travail Commission fédérale pour les affaires spatiales Commission fédérale tripartite pour les affaires de l’OIT Commission tripartite fédérale pour les mesures d’accompa-gnement à la libre circulation des personnes Conseil de la recherche agronomique Forum PME Office fédéral de conciliation en matière de conflits collectifs du travail Commission fédérale consultative du Point de contact national pour les Principes directeurs de l’OCDE à l’intention des entreprises multinationales |
 | DETEC | Commission d’experts pour la taxe d’incitation sur les COV Commission de la recherche en matière de routes Commission fédérale de la loi sur la durée du travail |
 | DFAE | Commission consultative de la coopération internationale Commission suisse pour l’UNESCO |
-| DFF | Commission de conciliation selon la loi sur l’égalité Commission pour l’harmonisation des impôts directs de la Confédération, des cantons et des communes Organe consultatif en matière de taxe sur la valeur ajoutée |
-| DFI | Commission d’experts du fonds de prévention du tabagisme Commission d’experts pour l’encouragement du cinéma Commission de la Bibliothèque nationale suisse Commission de la statistique fédérale Commission de surveillance de la Collection Oskar Reinhart Am Römerholz à Winterthour Commission fédérale contre le racisme Commission fédérale pour les questions familiales Commission fédérale de la nutrition Commission fédérale de l’assurance-vieillesse, survivants et invalidité Commission fédérale de la fondation Gottfried Keller Commission fédérale de la prévoyance professionnelle Commission fédérale des analyses, moyens et appareils Commission fédérale des beaux-arts Commission fédérale des médicaments Commission fédérale des prestations générales et des principes Commission fédérale du cinéma Commission fédérale du design Commission fédérale pour l’enfance et la jeunesse Commission fédérale pour la préparation et la gestion en cas de pandémie Commission fédérale pour les questions liées aux addictions et à la prévention des maladies non transmissibles[^112] Commission fédérale pour les questions liées aux infections sexuellement transmissibles Commission fédérale pour les affaires relatives à la Convention sur la conservation des espèces CITES Commission fédérale pour les questions féminines Commission fédérale pour les vaccinations Commission pour la diffusion de la formation suisse à l’étranger Commission pour les aménagements d’étables |
-| DFJP | Commission chargée d’examiner les demandes de subventions pour des projets pilotes Commission consultative sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981 Commission fédérale d’experts en matière de registre de commerce Commission fédérale en matière de poursuite et de faillite Commission fédérale des migrations[^113] |
+| DFF | Commission de conciliation selon la loi sur l’égalité Organe consultatif en matière de taxe sur la valeur ajoutée |
+| DFI | Commission d’experts du fonds de prévention du tabagisme Commission d’experts pour l’encouragement du cinéma Commission de la Bibliothèque nationale suisse Commission de la statistique fédérale Commission de surveillance de la Collection Oskar Reinhart Am Römerholz à Winterthour Commission fédérale contre le racisme Commission fédérale pour les questions familiales Commission fédérale de la nutrition Commission fédérale de l’assurance-vieillesse, survivants et invalidité Commission fédérale de la fondation Gottfried Keller Commission fédérale de la prévoyance professionnelle Commission fédérale des analyses, moyens et appareils Commission fédérale des beaux-arts Commission fédérale des médicaments Commission fédérale des prestations générales et des principes Commission fédérale du cinéma Commission fédérale du design Commission fédérale pour l’enfance et la jeunesse Commission fédérale pour la préparation en cas de pandémie[^112] Commission fédérale pour les questions liées aux addictions et à la prévention des maladies non transmissibles[^113] Commission fédérale pour les questions liées aux infections sexuellement transmissibles Commission fédérale pour les affaires relatives à la Convention sur la conservation des espèces CITES Commission fédérale pour les questions féminines Commission fédérale pour les vaccinations Commission pour la diffusion de la formation suisse à l’étranger Commission pour les aménagements d’étables |
+| DFJP | Commission chargée d’examiner les demandes de subventions pour des projets pilotes Commission consultative sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981 Commission fédérale d’experts en matière de registre de commerce Commission fédérale en matière de poursuite et de faillite Commission fédérale des migrations[^114] |
 
 ## 2. Commissions extraparlementaires de suivi du marché: types de commission, montant de l’indemnité et département compétent
 
@@ -1217,13 +1219,13 @@ Annexe 3
 | Identitas AG | DFI (SG) / DEFR (SG) |  |
 | Innosuisse | DEFR (SG) |  |
 | RUAG MRO Holding SA | DDPS (SG) | DFF (AFF) |
-| RUAG International Holding SA | DFF (AFF) | DDPS (SG) |
+| RUAG International Holding SA | DFF (AFF) |  |
 | Swisscom SA | DETEC (SG) | DFF (AFF) |
 | La Poste Suisse SA | DETEC (SG) | DFF (AFF) |
 | CFF SA | DETEC (SG) | DFF (AFF) |
 | Skyguide | DETEC (SG) / DDPS (SG) | DFF (AFF) |
 | IFSN | DETEC (SG) |  |
-| Service d’attribution des sillons | DETEC (SG) |  |
+| Service d’attribution<br>des sillons | DETEC (SG) |  |
 
 [^1]: RS 172.010
 [^2]: RS 172.220.1
@@ -1336,5 +1338,6 @@ Annexe 3
 [^109]: RO 2009 6137
 [^110]: RO 2010 3175
 [^111]: La dénomination de l’unité administrative a été adaptée au 1er août 2021 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^112]: La désignation de la commission a été adaptée en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2020.
-[^113]: La désignation de la commission a été adaptée en application de l’art. 16, al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2016.
+[^112]: La désignation de la commission a été adaptée en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2024.
+[^113]: La désignation de la commission a été adaptée en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2020.
+[^114]: La désignation de la commission a été adaptée en application de l’art. 16, al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2016.
