@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements (ORegBL)"
 short: "ORegBL"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20230901-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Registre fédéral des bâtiments et des logements
 
 (ORegBL)
 
-du 9 juin 2017 (État le 1<sup>er</sup> septembre 2023)
+du 9 juin 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -261,9 +261,9 @@ L’OFS publie sur Internet les données du RegBL du niveau d’accès A selon l
 La sécurité des données est régie par:
 
 - a.[^10] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^11];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^12].
+- b.[^12] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^13].
 
-<sup>2</sup> L’OPDo s’applique par analogie à la sécurité des données des personnes morales.[^13]
+<sup>2</sup> L’OPDo s’applique par analogie à la sécurité des données des personnes morales.[^14]
 
 # Section 5 Dispositions finales
 
@@ -292,7 +292,7 @@ Annexe 1
 | Numéro du bâtiment attribué par le canton ou la commune | A |
 | Commune politique | A |
 | Référence aux biens-fonds | A |
-| Indication d’adressage selon art. 26*a* et 26*b* ONGéo[^14] | A |
+| Indication d’adressage selon art. 26*a* et 26*b* ONGéo[^15] | A |
 | Catégorie du bâtiment | A |
 | Statut du bâtiment (projeté, achevé, démoli) | A |
 | Date ou période de construction et de démolition du bâtiment | A |
@@ -311,7 +311,7 @@ Annexe 1
 | Dimensions du logement (surface) | A |
 | Structure du logement (nombre de pièces, installation de cuisine, multiniveau) | A |
 | Affectation du logement | B |
-| Restriction d’utilisation du logement (au sens de la LRS[^15]) | B |
+| Restriction d’utilisation du logement (au sens de la LRS[^16]) | B |
 | Informations concernant les projets de construction |  |
 | Identificateur du projet attribué par l’OFS (EPROID) | B |
 | Commune politique | B |
@@ -333,13 +333,13 @@ Annexe 2
 
 I
 
-L’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements[^16] est abrogée.
+L’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements[^17] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^17]
+…[^18]
 
 [^1]: RS 431.01
 [^2]: RS 700
@@ -352,9 +352,10 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^9]: Nouvelle teneur selon l’annexe ch. 25 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^10]: Nouvelle teneur selon l’annexe 2 ch. II 55 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^11]: RS 235.11
-[^12]: RS 120.73
-[^13]: Introduit par l’annexe 2 ch. II 55 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^14]: RS 510.625
-[^15]: RS 702
-[^16]: [RO 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 annexe ch. 7; 2012 4707]
-[^17]: Les mod. peuvent être consultées au RO 2017 3459.
+[^12]: Nouvelle teneur selon l’annexe 2 ch. II 26 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^13]: RS 128.1
+[^14]: Introduit par l’annexe 2 ch. II 55 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^15]: RS 510.625
+[^16]: RS 702
+[^17]: [RO 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 annexe ch. 7; 2012 4707]
+[^18]: Les mod. peuvent être consultées au RO 2017 3459.
