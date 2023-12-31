@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG)"
 short: "StBOG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2010-444-20230701-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2010-444-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Organisation der Strafbehörden des Bundes
 
 (Strafbehördenorganisationsgesetz, StBOG)
 
-vom 19. März 2010 (Stand am 1. Juli 2023)
+vom 19. März 2010 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -447,7 +447,7 @@ Dem Bundesstrafgericht dürfen nicht gleichzeitig als Richter oder Richterinnen 
 
 <sup>3</sup> Sie dürfen keine amtliche Funktion für einen ausländischen Staat ausüben und keine Titel und Orden ausländischer Behörden annehmen.
 
-<sup>4</sup> Sie dürfen Dritte nicht berufsmässig vor Gericht vertreten.
+<sup>4</sup> Sie dürfen nicht berufsmässig Dritte vor Gericht vertreten. Für nebenamtliche Richter und Richterinnen gilt dieses Verbot nur vor dem Bundesstrafgericht.[^35]
 
 <sup>5</sup> Richter und Richterinnen mit einem vollen Pensum dürfen kein Amt eines Kantons bekleiden und keine andere Erwerbstätigkeit ausüben. Sie dürfen auch nicht als Mitglied der Geschäftsleitung, der Verwaltung, der Aufsichtsstelle oder der Revisionsstelle eines wirtschaftlichen Unternehmens tätig sein.
 
@@ -475,7 +475,7 @@ Dem Bundesstrafgericht dürfen nicht gleichzeitig als Richter oder Richterinnen 
 
 <sup>1</sup> Die Amtsdauer der Richter und Richterinnen beträgt sechs Jahre.
 
-<sup>2</sup> Richter und Richterinnen scheiden am Ende des Jahres aus ihrem Amt aus, in dem sie das 68. Altersjahr vollenden.[^35]
+<sup>2</sup> Richter und Richterinnen scheiden am Ende des Jahres aus ihrem Amt aus, in dem sie das 68. Altersjahr vollenden.[^36]
 
 <sup>3</sup> Frei gewordene Stellen werden für den Rest der Amtsdauer wieder besetzt.
 
@@ -486,7 +486,7 @@ Die Bundesversammlung kann einen Richter oder eine Richterin vor Ablauf der Amts
 - a. vorsätzlich oder grob fahrlässig Amtspflichten schwer verletzt hat; oder
 - b. die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
 
-###### Art. 50[^36]
+###### Art. 50[^37]
 
 ### 6. Abschnitt: Organisation und Verwaltung
 
@@ -517,12 +517,12 @@ Die Bundesversammlung wählt auf Vorschlag des Gesamtgerichts aus den ordentlich
 
 Es ist zuständig für:
 
-- a.[^37] den Erlass von Reglementen über die Organisation und die Verwaltung des Gerichts, die Geschäftsverteilung, die Information, die Verfahrenskosten sowie die Entschädigungen nach Artikel 73;
+- a.[^38] den Erlass von Reglementen über die Organisation und die Verwaltung des Gerichts, die Geschäftsverteilung, die Information, die Verfahrenskosten sowie die Entschädigungen nach Artikel 73;
 - b. den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin;
 - c. Entscheide über Veränderungen des Beschäftigungsgrades der Richter und Richterinnen während der Amtsdauer;
 - d. die Verabschiedung des Geschäftsberichts zuhanden der Bundesversammlung;
-- e.[^38] die Bestellung der Straf- und der Beschwerdekammern sowie die Wahl der Präsidenten und Präsidentinnen und der Vizepräsidenten und Vizepräsidentinnen der Kammern auf Antrag der Verwaltungskommission;
-- f.[^39] die Zuteilung der nebenamtlichen Richter und Richterinnen an die Straf- und an die Beschwerdekammern auf Antrag der Verwaltungskommission;
+- e.[^39] die Bestellung der Straf- und der Beschwerdekammern sowie die Wahl der Präsidenten und Präsidentinnen und der Vizepräsidenten und Vizepräsidentinnen der Kammern auf Antrag der Verwaltungskommission;
+- f.[^40] die Zuteilung der nebenamtlichen Richter und Richterinnen an die Straf- und an die Beschwerdekammern auf Antrag der Verwaltungskommission;
 - g. die Anstellung des Generalsekretärs oder der Generalsekretärin und des Stellvertreters oder der Stellvertreterin auf Antrag der Verwaltungskommission;
 - h. die Vernehmlassung zu Erlassentwürfen;
 - i. Beschlüsse betreffend den Beitritt zu internationalen Vereinigungen;
@@ -554,19 +554,19 @@ Die Verwaltungskommission trägt die Verantwortung für die Gerichtsverwaltung. 
 - b. den Erlass von Verfügungen über das Arbeitsverhältnis der Richter und Richterinnen, soweit das Gesetz nicht eine andere Behörde als zuständig bezeichnet;
 - c. die Anstellung der Gerichtsschreiber und Gerichtsschreiberinnen und deren Zuteilung an die Kammern auf Antrag der Kammern;
 - d. die Bereitstellung genügender wissenschaftlicher und administrativer Dienstleistungen;
-- e.[^40] eine angemessene Weiterbildung des Personals;
+- e.[^41] eine angemessene Weiterbildung des Personals;
 - f. die Bewilligung für Beschäftigungen der ordentlichen Richter und Richterinnen ausserhalb des Gerichts;
 - g. sämtliche weiteren Verwaltungsgeschäfte, die nicht in die Zuständigkeit des Gesamtgerichts fallen.
 
 ###### Art. 55 Bestellung der Kammern
 
-<sup>1</sup> Das Gesamtgericht bestellt jeweils für zwei Jahre die Straf- und die Beschwerdekammern. Es macht die Zusammensetzung aller Kammern öffentlich bekannt.[^41]
+<sup>1</sup> Das Gesamtgericht bestellt jeweils für zwei Jahre die Straf- und die Beschwerdekammern. Es macht die Zusammensetzung aller Kammern öffentlich bekannt.[^42]
 
 <sup>2</sup> Bei der Bestellung sind die Amtssprachen angemessen zu berücksichtigen.
 
-<sup>3</sup> Die Richter und Richterinnen der Straf- und der Beschwerdekammern sind innerhalb dieser Kammern zur Aushilfe verpflichtet. Soweit erforderlich helfen die Richter und Richterinnen der Beschwerdekammern in der Berufungskammer aus; vorbehalten bleiben die Artikel 21 Absatz 2 und 56 Buchstabe b StPO[^42].[^43]
+<sup>3</sup> Die Richter und Richterinnen der Straf- und der Beschwerdekammern sind innerhalb dieser Kammern zur Aushilfe verpflichtet. Soweit erforderlich helfen die Richter und Richterinnen der Beschwerdekammern in der Berufungskammer aus; vorbehalten bleiben die Artikel 21 Absatz 2 und 56 Buchstabe b StPO[^43].[^44]
 
-###### Art. 56[^44] Kammervorsitz
+###### Art. 56[^45] Kammervorsitz
 
 <sup>1</sup> Das Gesamtgericht wählt die Präsidenten und Präsidentinnen und die Vizepräsidenten und Vizepräsidentinnen der Kammern für zwei Jahre; zweimalige Wiederwahl ist möglich.
 
@@ -612,9 +612,9 @@ Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung ei
 
 <sup>3</sup> Für die Einzelheiten der Zusammenarbeit zwischen dem Bundesstrafgericht und dem EFD schliesst das Bundesstrafgericht mit dem Bundesrat eine Vereinbarung ab.
 
-###### Art. 62a[^45] Datenschutz bei der Benutzung der elektronischen Infrastruktur
+###### Art. 62a[^46] Datenschutz bei der Benutzung der elektronischen Infrastruktur
 
-<sup>1</sup> Für die Benutzung der elektronischen Infrastruktur des Bundesstrafgerichts finden im Rahmen seiner Verwaltungstätigkeit die Artikel 57*i*–57*q* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^46] sinngemäss Anwendung.
+<sup>1</sup> Für die Benutzung der elektronischen Infrastruktur des Bundesstrafgerichts finden im Rahmen seiner Verwaltungstätigkeit die Artikel 57*i*–57*q* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^47] sinngemäss Anwendung.
 
 <sup>2</sup> Das Bundesstrafgericht erlässt die Ausführungsbestimmungen.
 
@@ -630,7 +630,7 @@ Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung ei
 
 ###### Art. 64 Öffentlichkeitsprinzip
 
-<sup>1</sup> Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^47] gilt sinngemäss für das Bundesstrafgericht, soweit dieses administrative Aufgaben erfüllt.
+<sup>1</sup> Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^48] gilt sinngemäss für das Bundesstrafgericht, soweit dieses administrative Aufgaben erfüllt.
 
 <sup>2</sup> Das Bundesstrafgericht kann vorsehen, dass kein Schlichtungsverfahren nach den Artikeln 13–15 des Öffentlichkeitsgesetzes vom 17. Dezember 2004 durchgeführt wird. In diesem Fall erlässt es die Stellungnahme zu einem Gesuch um Zugang zu amtlichen Dokumenten in Form einer beschwerdefähigen Verfügung.
 
@@ -638,7 +638,7 @@ Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung ei
 
 ###### Art. 65
 
-<sup>1</sup> Die kantonalen Zwangsmassnahmengerichte am Sitz der Bundesanwaltschaft oder ihrer Zweigstellen entscheiden in Fällen der Bundesgerichtsbarkeit über alle Zwangsmassnahmen gemäss Artikel 18 Absatz 1 StPO[^48].
+<sup>1</sup> Die kantonalen Zwangsmassnahmengerichte am Sitz der Bundesanwaltschaft oder ihrer Zweigstellen entscheiden in Fällen der Bundesgerichtsbarkeit über alle Zwangsmassnahmen gemäss Artikel 18 Absatz 1 StPO[^49].
 
 <sup>2</sup> Zuständig ist das kantonale Zwangsmassnahmengericht am Ort, wo das Verfahren geführt wird.
 
@@ -711,18 +711,18 @@ Es gilt ein Gebührenrahmen von 200–100 000 Franken für jedes der folgenden V
 
 Die Kantone vollziehen die folgenden Strafen und Massnahmen, die von den Strafbehörden des Bundes angeordnet wurden:
 
-- a.[^49] …
+- a.[^50] …
 - b. Freiheitsstrafen;
 - c. therapeutische Massnahmen;
 - d. Verwahrung;
 - e. Geldstrafen;
 - f. Bussen;
 - g. Friedensbürgschaften;
-- g<sup>bis</sup>.[^50] Landesverweisungen;
-- h.[^51] Tätigkeitsverbote, Kontakt- und Rayonverbote;
+- g<sup>bis</sup>.[^51] Landesverweisungen;
+- h.[^52] Tätigkeitsverbote, Kontakt- und Rayonverbote;
 - i. Fahrverbote.
 
-<sup>2</sup> Die Strafbehörde des Bundes bestimmt in Anwendung der Artikel 31–36 StPO[^52] im Entscheid, welcher Kanton für den Vollzug zuständig ist.
+<sup>2</sup> Die Strafbehörde des Bundes bestimmt in Anwendung der Artikel 31–36 StPO[^53] im Entscheid, welcher Kanton für den Vollzug zuständig ist.
 
 <sup>3</sup> Der zuständige Kanton erlässt die Verfügungen über den Vollzug.
 
@@ -755,7 +755,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>1</sup> Die Amtsdauer der Mitglieder der Bundesanwaltschaft, die vom Bundesrat nach bisherigem Recht gewählt worden sind, richtet sich nach bisherigem Recht.
 
-<sup>2</sup> Für die Zusammenarbeit zwischen dem Bundesstrafgericht und dem EFD gilt bis zum Abschluss der Vereinbarung nach Artikel 62 Absatz 3 sinngemäss die gestützt auf Artikel 25*a* Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 2005[^53] abgeschlossene Vereinbarung vom 6. Juli 2007[^54] zwischen dem Bundesgericht und dem Bundesrat über die Zusammenarbeit im Bereich der Infrastruktur.
+<sup>2</sup> Für die Zusammenarbeit zwischen dem Bundesstrafgericht und dem EFD gilt bis zum Abschluss der Vereinbarung nach Artikel 62 Absatz 3 sinngemäss die gestützt auf Artikel 25*a* Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 2005[^54] abgeschlossene Vereinbarung vom 6. Juli 2007[^55] zwischen dem Bundesgericht und dem Bundesrat über die Zusammenarbeit im Bereich der Infrastruktur.
 
 ###### Art. 79 Referendum und Inkrafttreten
 
@@ -763,7 +763,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 2011[^55]
+Inkrafttreten: 1. Januar 2011[^56]
 
 Anhang
 
@@ -775,14 +775,14 @@ I
 
 Die nachstehenden Bundesgesetze werden aufgehoben:
 
-- 1. Bundesstrafgerichtsgesetz vom 4. Oktober 2002[^56];
-- 2. Bundesgesetz vom 21. Juni 2002[^57] über den Sitz des Bundesstrafgerichts und des Bundesverwaltungsgerichts.
+- 1. Bundesstrafgerichtsgesetz vom 4. Oktober 2002[^57];
+- 2. Bundesgesetz vom 21. Juni 2002[^58] über den Sitz des Bundesstrafgerichts und des Bundesverwaltungsgerichts.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^58]
+…[^59]
 
 [^1]: SR 101
 [^2]: BBl 2008 8125
@@ -818,27 +818,28 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^32]: Fassung gemäss Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
 [^33]: Eingefügt durch Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
 [^34]: Eingefügt durch Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^35]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2012 (Änderung des Höchstalters für Richter und Richterinnen), in Kraft seit 1. Dez. 2012 (AS 2012 5647; BBl 2011 8995 9013).
-[^36]: Aufgehoben durch Anhang Ziff. 6 des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-[^37]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-[^38]: Fassung gemäss Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^35]: Fassung gemäss Anhang 1 Ziff. 3 des BG vom 17. Juni 2022, in Kraft seit 1. Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^36]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2012 (Änderung des Höchstalters für Richter und Richterinnen), in Kraft seit 1. Dez. 2012 (AS 2012 5647; BBl 2011 8995 9013).
+[^37]: Aufgehoben durch Anhang Ziff. 6 des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+[^38]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
 [^39]: Fassung gemäss Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^40]: Fassung gemäss Anhang Ziff. 7 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^41]: Fassung gemäss Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^42]: SR 312.0
-[^43]: Fassung gemäss Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^40]: Fassung gemäss Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^41]: Fassung gemäss Anhang Ziff. 7 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^42]: Fassung gemäss Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^43]: SR 312.0
 [^44]: Fassung gemäss Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^45]: Eingefügt durch Ziff. II 3 des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
-[^46]: SR 172.010
-[^47]: SR 152.3
-[^48]: SR 312.0
-[^49]: Aufgehoben durch Ziff. I 1 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, mit Wirkung seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
-[^50]: Eingefügt durch Anhang Ziff. 4 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
-[^51]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
-[^52]: SR 312.0
-[^53]: SR 173.110
-[^54]: BBl 2007 5259
-[^55]: BRB vom 31. März 2010
-[^56]: [AS 2003 2133, 2131, 3543; 2006 1205, 2197, 4213; 2010 1881]
-[^57]: [AS 2003 2163; 2005 4603]
-[^58]: Die Änderungen können unter AS 2010 3267 konsultiert werden.
+[^45]: Fassung gemäss Ziff. I des BG vom 17. März 2017 (Schaffung einer Berufungskammer am Bundesstrafgericht), in Kraft seit 1. Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^46]: Eingefügt durch Ziff. II 3 des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
+[^47]: SR 172.010
+[^48]: SR 152.3
+[^49]: SR 312.0
+[^50]: Aufgehoben durch Ziff. I 1 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, mit Wirkung seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^51]: Eingefügt durch Anhang Ziff. 4 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+[^52]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^53]: SR 312.0
+[^54]: SR 173.110
+[^55]: BBl 2007 5259
+[^56]: BRB vom 31. März 2010
+[^57]: [AS 2003 2133, 2131, 3543; 2006 1205, 2197, 4213; 2010 1881]
+[^58]: [AS 2003 2163; 2005 4603]
+[^59]: Die Änderungen können unter AS 2010 3267 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Loi fédérale du 19 mars 2010 sur l'organisation des autorités pénales de la Confédération (Loi sur l'organisation des autorités pénales, LOAP)"
 short: "LOAP"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-444-20230701-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-444-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’organisation des autorités pénales de la Confédéra
 
 (Loi sur l’organisation des autorités pénales, LOAP)[^1]*
 
-du 19 mars 2010 (État le 1<sup>er</sup> juillet 2023)
+du 19 mars 2010 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -447,7 +447,7 @@ Ne peuvent être en même temps juges au Tribunal pénal fédéral:
 
 <sup>3</sup> Ils ne peuvent exercer aucune fonction officielle pour un État étranger ni accepter des titres ou des décorations octroyés par des autorités étrangères.
 
-<sup>4</sup> Ils ne peuvent pas représenter des tiers à titre professionnel devant les tribunaux.
+<sup>4</sup> Ils ne peuvent pas représenter des tiers à titre professionnel devant les tribunaux. Pour les juges suppléants cette règle ne s’applique que devant le Tribunal pénal fédéral.[^36]
 
 <sup>5</sup> Les juges à plein temps ne peuvent exercer aucune fonction au service d’un canton ni exercer aucune autre activité lucrative. Ils ne peuvent pas non plus être membres de la direction, de l’administration, de l’organe de surveillance ou de l’organe de révision d’une entreprise commerciale.
 
@@ -475,7 +475,7 @@ Ne peuvent être en même temps juges au Tribunal pénal fédéral:
 
 <sup>1</sup> La période de fonction des juges est de six ans.
 
-<sup>2</sup> Lorsqu’un juge atteint l’âge de 68 ans, sa période de fonction s’achève à la fin de l’année civile.[^36]
+<sup>2</sup> Lorsqu’un juge atteint l’âge de 68 ans, sa période de fonction s’achève à la fin de l’année civile.[^37]
 
 <sup>3</sup> Les sièges vacants sont repourvus pour le reste de la période.
 
@@ -486,7 +486,7 @@ L’Assemblée fédérale peut révoquer un juge avant la fin de sa période de 
 - a. s’il a violé gravement ses devoirs de fonction de manière intentionnelle ou par négligence grave;
 - b. s’il a durablement perdu la capacité d’exercer sa fonction.
 
-###### Art. 50[^37]
+###### Art. 50[^38]
 
 ### Section 6 Organisation et administration
 
@@ -517,12 +517,12 @@ L’Assemblée fédérale élit parmi les juges ordinaires, sur proposition de l
 
 Elle est chargée:
 
-- a.[^38] d’édicter les règlements relatifs à l’organisation et à l’administration du tribunal, à la répartition des affaires, à l’information, aux frais de procédure et aux dépens et indemnités prévus à l’art. 73;
+- a.[^39] d’édicter les règlements relatifs à l’organisation et à l’administration du tribunal, à la répartition des affaires, à l’information, aux frais de procédure et aux dépens et indemnités prévus à l’art. 73;
 - b. de faire une proposition à l’Assemblée fédérale pour l’élection des candidats à la présidence et à la vice-présidence;
 - c. de statuer sur les demandes de modification du taux d’occupation des juges pendant leur période de fonction;
 - d. d’adopter le rapport de gestion et de le transmettre à l’Assemblée fédérale;
-- e.[^39] de constituer les cours des affaires pénales et les cours des plaintes ainsi que de nommer le président et le vice-président de chaque cour, sur proposition de la Commission administrative;
-- f.[^40] d’affecter les juges suppléants aux cours des affaires pénales et aux cours des plaintes sur proposition de la Commission administrative;
+- e.[^40] de constituer les cours des affaires pénales et les cours des plaintes ainsi que de nommer le président et le vice-président de chaque cour, sur proposition de la Commission administrative;
+- f.[^41] d’affecter les juges suppléants aux cours des affaires pénales et aux cours des plaintes sur proposition de la Commission administrative;
 - g. de nommer le secrétaire général et son suppléant sur proposition de la Commission administrative;
 - h. de prendre position sur les projets d’actes normatifs;
 - i. de statuer sur l’adhésion à des associations internationales;
@@ -554,19 +554,19 @@ La Commission administrative est responsable de l’administration du tribunal. 
 - b. de prendre les décisions sur les rapports de travail des juges, pour autant que la loi n’attribue pas cette compétence à une autre autorité;
 - c. d’engager les greffiers et de les affecter aux cours sur proposition de celles-ci;
 - d. de veiller à ce que les prestations des services scientifiques et administratifs répondent aux besoins du tribunal;
-- e.[^41] de garantir une formation continue adéquate du personnel;
+- e.[^42] de garantir une formation continue adéquate du personnel;
 - f. d’accorder les autorisations pour les activités des juges ordinaires en dehors du tribunal;
 - g. de traiter toutes les autres affaires administratives qui ne relèvent pas de la compétence de la Cour plénière.
 
 ###### Art. 55 Constitution des cours
 
-<sup>1</sup> La Cour plénière constitue les cours des affaires pénales et les cours des plaintes pour deux ans. Elle rend publique la composition de toutes les cours.[^42]
+<sup>1</sup> La Cour plénière constitue les cours des affaires pénales et les cours des plaintes pour deux ans. Elle rend publique la composition de toutes les cours.[^43]
 
 <sup>2</sup> Lors de la constitution des cours, elle tient compte de la représentation des langues officielles.
 
-<sup>3</sup> Tout juge des cours des affaires pénales ou des plaintes peut être appelé à siéger dans une autre de ces cours. Si nécessaire, les juges des cours des plaintes siègent à la Cour d’appel, sous réserve des art. 21, al. 2, et 56, let. b, CPP[^43].[^44]
+<sup>3</sup> Tout juge des cours des affaires pénales ou des plaintes peut être appelé à siéger dans une autre de ces cours. Si nécessaire, les juges des cours des plaintes siègent à la Cour d’appel, sous réserve des art. 21, al. 2, et 56, let. b, CPP[^44].[^45]
 
-###### Art. 56[^45] Présidence des cours
+###### Art. 56[^46] Présidence des cours
 
 <sup>1</sup> La Cour plénière nomme les présidents et les vice-présidents des cours pour deux ans; elle peut les reconduire deux fois dans leur fonction.
 
@@ -612,9 +612,9 @@ Le secrétaire général dirige l’administration du tribunal, y compris les se
 
 <sup>3</sup> Le Tribunal pénal fédéral et le Conseil fédéral règlent les modalités de la collaboration entre le Tribunal pénal fédéral et le Département fédéral des finances dans une convention.
 
-###### Art. 62a[^46] Protection des données lors de l’utilisation de l’infrastructure électronique
+###### Art. 62a[^47] Protection des données lors de l’utilisation de l’infrastructure électronique
 
-<sup>1</sup> Les art. 57*i* à 57*q* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^47] s’appliquent par analogie à l’utilisation de l’infrastructure électronique du Tribunal pénal fédéral dans le cadre de son activité administrative.
+<sup>1</sup> Les art. 57*i* à 57*q* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^48] s’appliquent par analogie à l’utilisation de l’infrastructure électronique du Tribunal pénal fédéral dans le cadre de son activité administrative.
 
 <sup>2</sup> Le Tribunal pénal fédéral édicte les dispositions d’exécution.
 
@@ -630,7 +630,7 @@ Le secrétaire général dirige l’administration du tribunal, y compris les se
 
 ###### Art. 64 Principe de la transparence
 
-<sup>1</sup> La loi du 17 décembre 2004 sur la transparence[^48] s’applique par analogie au Tribunal pénal fédéral dans la mesure où il exécute des tâches concernant son administration.
+<sup>1</sup> La loi du 17 décembre 2004 sur la transparence[^49] s’applique par analogie au Tribunal pénal fédéral dans la mesure où il exécute des tâches concernant son administration.
 
 <sup>2</sup> Le Tribunal pénal fédéral peut exclure la procédure de médiation prévue aux art. 13 à 15 de la loi du 17 décembre 2004 sur la transparence. Dans ce cas, il rend sa prise de position sur la demande d’accès sous la forme d’une décision directement sujette à recours.
 
@@ -638,7 +638,7 @@ Le secrétaire général dirige l’administration du tribunal, y compris les se
 
 ###### Art. 65
 
-<sup>1</sup> Les tribunaux des mesures de contrainte des cantons où le Ministère public de la Confédération a son siège ou une antenne statuent sur toutes les mesures de contrainte mentionnées à l’art. 18, al. 1, CPP[^49] dans les affaires relevant de la juridiction fédérale.
+<sup>1</sup> Les tribunaux des mesures de contrainte des cantons où le Ministère public de la Confédération a son siège ou une antenne statuent sur toutes les mesures de contrainte mentionnées à l’art. 18, al. 1, CPP[^50] dans les affaires relevant de la juridiction fédérale.
 
 <sup>2</sup> Le tribunal des mesures de contrainte du lieu où est menée la procédure est compétent.
 
@@ -711,18 +711,18 @@ La fourchette des émoluments est de 200 à 100 000 francs pour chacune des proc
 
 Les cantons sont chargés de l’exécution des peines et mesures suivantes ordonnées par les autorités pénales de la Confédération:
 
-- a.[^50] …
+- a.[^51] …
 - b. peines privatives de liberté;
 - c. mesures thérapeutiques;
 - d. internement;
 - e. peines pécuniaires;
 - f. amendes;
 - g. cautionnements préventifs;
-- g<sup>bis</sup>.[^51] expulsions;
-- h.[^52] interdictions d’exercer une activité, interdictions de contact et interdictions géographiques;
+- g<sup>bis</sup>.[^52] expulsions;
+- h.[^53] interdictions d’exercer une activité, interdictions de contact et interdictions géographiques;
 - i. interdictions de conduire.
 
-<sup>2</sup> L’autorité pénale de la Confédération désigne dans son prononcé le canton compétent en matière d’exécution, en application des art. 31 à 36 CPP[^53].
+<sup>2</sup> L’autorité pénale de la Confédération désigne dans son prononcé le canton compétent en matière d’exécution, en application des art. 31 à 36 CPP[^54].
 
 <sup>3</sup> Le canton compétent rend les ordonnances en matière d’exécution.
 
@@ -755,7 +755,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>1</sup> La période de fonction des membres du Ministère public de la Confédération qui ont été nommés par le Conseil fédéral sur la base de l’ancien droit est déterminée selon l’ancien droit.
 
-<sup>2</sup> La convention du 6 juillet 2007 entre le Tribunal fédéral et le Conseil fédéral sur la collaboration dans le domaine de l’infrastructure[^54] visée à l’art. 25*a*, al. 3, de la loi du 17 juin 2005 sur le Tribunal fédéral[^55] règle par analogie la collaboration entre le Tribunal pénal fédéral et le Département fédéral des finances jusqu’à la conclusion de la convention visée à l’art. 62, al. 3, de la présente loi.
+<sup>2</sup> La convention du 6 juillet 2007 entre le Tribunal fédéral et le Conseil fédéral sur la collaboration dans le domaine de l’infrastructure[^55] visée à l’art. 25*a*, al. 3, de la loi du 17 juin 2005 sur le Tribunal fédéral[^56] règle par analogie la collaboration entre le Tribunal pénal fédéral et le Département fédéral des finances jusqu’à la conclusion de la convention visée à l’art. 62, al. 3, de la présente loi.
 
 ###### Art. 79 Référendum et entrée en vigueur
 
@@ -763,7 +763,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^56]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^57]
 
 Annexe
 
@@ -775,14 +775,14 @@ I
 
 Les lois mentionnées ci-après sont abrogées:
 
-- 1. la loi du 4 octobre 2002 sur le Tribunal pénal fédéral[^57];
-- 2. la loi fédérale du 21 juin 2002 sur le siège du Tribunal pénal fédéral et celui du Tribunal administratif fédéral[^58].
+- 1. la loi du 4 octobre 2002 sur le Tribunal pénal fédéral[^58];
+- 2. la loi fédérale du 21 juin 2002 sur le siège du Tribunal pénal fédéral et celui du Tribunal administratif fédéral[^59].
 
 II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^59]
+…[^60]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -819,27 +819,28 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^33]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
 [^34]: Introduit par le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
 [^35]: Introduit par le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
-[^36]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2012 (Augmentation de l’âge maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255 8273).
-[^37]: Abrogé par l’annexe ch. 6 de la LF du 17 juin 2011 (Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-[^38]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^39]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
+[^36]: Nouvelle teneur selon l’annexe 1 ch. 3 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^37]: Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2012 (Augmentation de l’âge maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255 8273).
+[^38]: Abrogé par l’annexe ch. 6 de la LF du 17 juin 2011 (Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+[^39]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 [^40]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
-[^41]: La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017, ne concerne que les textes allemand et italien (RO 2016 689; FF 2013 3265).
-[^42]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
-[^43]: RS 312.0
-[^44]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
+[^41]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
+[^42]: La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017, ne concerne que les textes allemand et italien (RO 2016 689; FF 2013 3265).
+[^43]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
+[^44]: RS 312.0
 [^45]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
-[^46]: Introduit par le ch. II 3 de la LF du 1er oct. 2010, en vigueur depuis le 1er avril 2012 (RO 2012 941; FF 2009 7693).
-[^47]: RS 172.010
-[^48]: RS 152.3
-[^49]: RS 312.0
-[^50]: Abrogée par le ch. I 1 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, avec effet au 1er juil. 2023 (RO 2023 254; FF 2018 2889).
-[^51]: Introduite par l’annexe ch. 4 de la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^52]: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
-[^53]: RS 312.0
-[^54]: FF 2007 4991
-[^55]: RS 173.110
-[^56]: ACF du 31 mars 2010
-[^57]: [RO 2003 2133 2131 art. 3 3543 annexe ch. II 4 let. C, 2006 1205 annexe ch. 4 2197 annexe ch. 14 4213 ch. I 2, 2010 1881 annexe 1 ch. II 4]
-[^58]: [RO 2003 2163, 2005 4603 art. 5 ch. 2]
-[^59]: Les mod. peuvent être consultées au RO 2010 3267.
+[^46]: Nouvelle teneur selon le ch. I de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1er janv. 2019 (RO 2017 5769; FF 2013 6375, 2016 5983).
+[^47]: Introduit par le ch. II 3 de la LF du 1er oct. 2010, en vigueur depuis le 1er avril 2012 (RO 2012 941; FF 2009 7693).
+[^48]: RS 172.010
+[^49]: RS 152.3
+[^50]: RS 312.0
+[^51]: Abrogée par le ch. I 1 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, avec effet au 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^52]: Introduite par l’annexe ch. 4 de la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^53]: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^54]: RS 312.0
+[^55]: FF 2007 4991
+[^56]: RS 173.110
+[^57]: ACF du 31 mars 2010
+[^58]: [RO 2003 2133 2131 art. 3 3543 annexe ch. II 4 let. C, 2006 1205 annexe ch. 4 2197 annexe ch. 14 4213 ch. I 2, 2010 1881 annexe 1 ch. II 4]
+[^59]: [RO 2003 2163, 2005 4603 art. 5 ch. 2]
+[^60]: Les mod. peuvent être consultées au RO 2010 3267.
