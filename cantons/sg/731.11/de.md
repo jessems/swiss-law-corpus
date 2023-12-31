@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.11"
 title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226417/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14688"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Planungs- und Baugesetz
-vom 27. Juni 2017 (Stand 1. März 2023)
+vom 27. Juni 2017 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
-in Ausführung des Planungs- und Baugesetzes vom 5. Juli 2016 1
+in Ausführung des Planungs- und Baugesetzes vom 5. Juli 20161
 als Verordnung:2
 
 I. Raumplanung
@@ -136,6 +136,12 @@ Amt für Raumentwicklung und Geoinformation.
 2
 
 731.11
+Art. 9a*
+
+Anlagen zur Gewinnung erneuerbarer Energien
+
+Zuständig für die Erteilung der Baubewilligung für Anlagen zur Gewinnung erneuerbarer Energien ist, sofern dem Kanton von Bundesrechts wegen die Bewilligungskompetenz zukommt, die Regierung.
+1
 
 III. Natur- und Heimatschutz
 1. Baudenkmäler und archäologische Denkmäler
@@ -175,6 +181,13 @@ Ortsbildprägende Bauten nach Bundesrecht
 Die politischen Gemeinden können in der Schutzverordnung oder im Schutzinventar die ortsbildprägenden Bauten nach Art. 6 der eidgenössischen Zweitwohnungsverordnung vom 4. Dezember 20153 bezeichnen.
 1
 
+3
+
+SR 702.1.
+
+3
+
+731.11
 Art. 13
 
 Verfahren bei Bauvorhaben im Bereich von archäologischen
@@ -187,15 +200,8 @@ Fristen.
 
 2
 
-3
-
 Kommt keine Einigung zustande, entscheidet das Amt für Kultur.
 
-SR 702.1.
-
-3
-
-731.11
 Art. 14
 
 Kostenbeteiligung der politischen Gemeinde an der Sicherung und
@@ -242,6 +248,9 @@ Fristen für erstinstanzliche Entscheide (Art. 131 PBG)
 Die erstinstanzlich entscheidenden Behörden halten die in Anhang 1 dieses Erlasses bezeichneten Entscheidfristen ein.
 1
 
+4
+
+731.11
 Art. 17
 
 Fristen für Rechtsmittelentscheide (Art. 131 PBG)
@@ -250,20 +259,17 @@ In Rechtsmittelverfahren vor Verwaltungsbehörden gilt eine Entscheidfrist von
 21 Wochen nach Abschluss des Schriftenwechsels.
 1
 
-4
-
-731.11
 Art. 18
 
 Ausnahmen (Art. 131 PBG)
 
 Keine Entscheidfristen gelten für:
-a) Verfahren zur Verleihung von Wassernutzungsrechten nach Art. 13 des Gesetzes über die Gewässernutzung vom 5. Dezember 1960 4, ausgenommen zur
+a) Verfahren zur Verleihung von Wassernutzungsrechten nach Art. 13 des Gesetzes über die Gewässernutzung vom 5. Dezember 19604, ausgenommen zur
 Errichtung von Wärmepumpen nach Art. 13 Abs. 1 Ziff. 3 GNG;
 b) Verfahren zur Bewilligung von Hafenanlagen nach Art. 9 GNG;
-c) Konzessionsverfahren nach dem Gesetz über den Bergbau vom 7. April 1919 5;
-d) Einspracheverfahren nach dem Strassengesetz vom 12. Juni 1988 6;
-e) Einspracheverfahren nach dem Wasserbaugesetz vom 17. Mai 2009 7.
+c) Konzessionsverfahren nach dem Gesetz über den Bergbau vom 7. April 19195;
+d) Einspracheverfahren nach dem Strassengesetz vom 12. Juni 19886;
+e) Einspracheverfahren nach dem Wasserbaugesetz vom 17. Mai 20097.
 1
 
 Art. 19
@@ -291,17 +297,6 @@ In offensichtlichen Fällen kann die federführende kantonale Stelle das Gesuch 
 abweisen.
 3
 
-3. Baubewilligungsverfahren
-Art. 21
-
-(4.3.)
-
-Baugesuchsunterlagen (Art. 137 PBG)
-
-Gesuchstellende verwenden für das Baugesuch das Formular des Bau- und Umweltdepartementes. Das Baugesuch muss die für die Beurteilung notwendigen Unterlagen wie Situationsplan, Grundriss, Ansichten, Schnitte und Kanalisationspläne enthalten. Es wird von der Bauherrschaft und den Grundeigentümerinnen
-oder Grundeigentümern unterzeichnet.*
-1
-
 4
 5
 6
@@ -315,6 +310,17 @@ sGS 734.1.
 5
 
 731.11
+3. Baubewilligungsverfahren
+Art. 21
+
+(4.3.)
+
+Baugesuchsunterlagen (Art. 137 PBG)
+
+Gesuchstellende verwenden für das Baugesuch das Formular des Bau- und Umweltdepartementes. Das Baugesuch muss die für die Beurteilung notwendigen Unterlagen wie Situationsplan, Grundriss, Ansichten, Schnitte und Kanalisationspläne enthalten. Es wird von der Bauherrschaft und den Grundeigentümerinnen
+oder Grundeigentümern unterzeichnet.*
+1
+
 Die Bewilligungsbehörden sind berechtigt, weitere für die Beurteilung erforderliche Unterlagen einzufordern.
 2
 
@@ -357,6 +363,9 @@ Die Baubehörde ist berechtigt, jederzeit auf Baustellen oder in bestehenden Bau
 und Unterlagen einzufordern. Kontrollen in bewohnten Räumen gegen den Willen der Bewohnerinnen und Bewohner erfolgen aufgrund einer anfechtbaren Verfügung des Rates der politischen Gemeinde.
 1
 
+6
+
+731.11
 Die politischen Gemeinden können die Bauherrschaft zur Selbstdeklaration verpflichten. Sie verwenden dafür das Selbstdeklarationsformular des Bau- und Umweltdepartementes.*
 2
 
@@ -368,9 +377,6 @@ Die Bauherrschaft meldet der Baubehörde Abweichungen von den bewilligten
 Plänen vor der Ausführung und lässt die Abweichungen bewilligen.
 4
 
-6
-
-731.11
 4. Rechtsmittel*
 Art. 25*
 
@@ -394,6 +400,7 @@ Erlass
 Art. 3
 Art. 3, Abs. 2
 Art. 5, Abs. 1
+Art. 9a
 Art. 20, Abs. 2
 Art. 21, Abs. 1
 Art. 24, Abs. 2
@@ -405,6 +412,7 @@ Grunderlass
 Artikeltitel geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -423,6 +431,7 @@ Erlassdatum Vollzugsbeginn
 
 2018-055
 2021-066
+2023-087
 2021-066
 2021-066
 2021-066
@@ -431,6 +440,7 @@ Erlassdatum Vollzugsbeginn
 
 03.07.2018
 29.06.2021
+12.12.2023
 29.06.2021
 29.06.2021
 29.06.2021
@@ -439,6 +449,7 @@ Erlassdatum Vollzugsbeginn
 
 01.07.2018
 01.10.2021
+01.01.2024
 01.10.2021
 01.10.2021
 01.10.2021
@@ -460,6 +471,7 @@ Art. 3
 29.06.2021
 13.12.2022
 13.12.2022
+12.12.2023
 
 8
 
@@ -470,6 +482,7 @@ Art. 3
 01.10.2021
 01.03.2023
 01.03.2023
+01.01.2024
 
 Art. 3, Abs. 2
 Art. 5, Abs. 1
@@ -478,6 +491,7 @@ Art. 21, Abs. 1
 Art. 24, Abs. 2
 Gliederungstitel 4.4.
 Art. 25
+Art. 9a
 
 Änderungstyp
 Grunderlass
@@ -487,6 +501,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -500,6 +515,7 @@ nGS-Fundstelle
 2021-066
 2022-075
 2022-075
+2023-087
 
 731.11
 Anhang 1
