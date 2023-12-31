@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226455/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.03.2023)
+du 22.02.1995 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -583,16 +583,16 @@ par des particuliers qui accomplissent des tâches publiques;
 dans les cas concernant des subventions cantonales.
 
 Art. 30
-Consultation de documents officiels
+Accès aux informations *
 1
-La consultation de documents officiels conformément à l'article 30 de la loi sur
-l'information1) est en principe gratuite.
+La procédure au sens de l'article 30 de la loi du 2 novembre 1993 sur l'information et l'aide aux médias (LIAM)1) pour avoir accès à des informations est en
+principe gratuite. *
 2
 
-Les travaux extraordinaires (recherches spéciales, traitement de dossiers volumineux, etc.) sont facturés en fonction du temps requis.
-La consultation des documents officiels est gratuite une fois la procédure de
-consultation achevée. *
+Tout travail particulier occasionné (recherches approfondies, traitement d'informations volumineuses, etc.) est facturé en fonction du temps requis. *
 3
+
+…*
 
 Art. 31
 
@@ -1295,9 +1295,9 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
+01.08.2001
 01.01.2002
 01.01.2001
-01.08.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1610,8 +1610,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 abrogé
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2972,6 +2972,13 @@ Décision
 23.11.2022
 23.11.2022
 23.11.2022
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+22.11.2023
 
 28
 Entrée en vigueur
@@ -2980,6 +2987,13 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -2992,9 +3006,23 @@ Annexe 01
 Annexe 03A
 Annexe 05A
 Annexe 05C
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Annexe 01
+Annexe 03A
+Annexe 03A
 
 introduit
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+titre modifié
+modifié
+modifié
+abrogé
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -3004,6 +3032,13 @@ Contenu modifié
 22-105
 22-109
 22-109
+23-075
+23-075
+23-075
+23-075
+23-075
+23-077
+23-087
 
 29
 
@@ -3393,6 +3428,10 @@ Art. 25 al. 1, Tableau, "273 à
 308" / "Points"
 Art. 25 al. 1, Tableau, "plus de
 308" / "Points"
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
 Art. 30 al. 3
 Art. 30 al. 3
 Art. 32
@@ -3416,7 +3455,6 @@ Annexe 01
 Annexe 01
 Annexe 01
 Annexe 01
-Annexe 02A
 
 modifié
 
@@ -3462,8 +3500,12 @@ modifié
 
 09-57
 
+15.11.2023
+15.11.2023
+15.11.2023
 26.06.1996
 17.05.2006
+15.11.2023
 22.10.2008
 09.11.2011
 18.10.1995
@@ -3485,10 +3527,13 @@ modifié
 22.09.2010
 09.11.2011
 16.11.2022
-23.10.2019
 
+01.01.2024
+01.01.2024
+01.01.2024
 01.08.1996
 01.08.2006
+01.01.2024
 01.01.2009
 01.01.2012
 01.01.1996
@@ -3510,10 +3555,41 @@ modifié
 01.01.2011
 01.01.2012
 01.01.2023
-01.01.2020
 
+titre modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
+23-075
+23-075
+23-075
 96-49
 06-63
+23-075
 08-119
 11-134
 95-86
@@ -3535,47 +3611,6 @@ modifié
 10-71
 11-134
 22-099
-19-062
-
-23.10.1996
-23.10.1996
-
-01.01.1997
-01.01.1997
-
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Contenu modifié
-
-Annexe 02B
-Annexe 02B
-
-96-96
-96-97
 
 154.21
 
@@ -3585,6 +3620,16 @@ Elément
 
 Décision
 
+Annexe 01
+Annexe 02A
+
+15.11.2023
+23.10.2019
+
+Entrée en vigueur
+01.01.2024
+01.01.2020
+
 Annexe 02B
 Annexe 02B
 Annexe 02B
@@ -3618,11 +3663,8 @@ Annexe 02B
 Annexe 02B
 Annexe 02B
 Annexe 02B
-Annexe 02C
-Annexe 02C
-Annexe 02C
-Annexe 02C
-Annexe 02C
+Annexe 02B
+Annexe 02B
 Annexe 02C
 Annexe 02C
 Annexe 02C
@@ -3630,6 +3672,8 @@ Annexe 02C
 Annexe 02C
 Annexe 02C
 
+23.10.1996
+23.10.1996
 11.12.1996
 26.11.1997
 21.10.1998
@@ -3669,13 +3713,9 @@ Annexe 02C
 21.10.1998
 27.10.1999
 25.10.2000
-24.10.2001
-20.10.2004
-09.11.2011
-16.10.2013
-16.10.2013
 
-Entrée en vigueur
+01.01.1997
+01.01.1997
 01.01.1997
 01.02.1998
 01.04.1999
@@ -3702,8 +3742,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2014
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2019
@@ -3715,19 +3755,14 @@ Entrée en vigueur
 01.01.1999
 01.01.2000
 01.01.2001
-01.01.2002
-01.01.2005
-01.01.2012
-01.01.2014
-01.01.2014
 
 Modification
 
 Référence ROB
 
 Contenu modifié
-Contenu modifié
-Contenu modifié
+Titre et contenu
+modifiés
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -3770,6 +3805,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+23-075
+19-062
+96-96
+96-97
 97-10
 98-2
 98-75
@@ -3809,11 +3848,6 @@ Contenu modifié
 98-75
 99-92
 00-114
-01-75
-04-77
-11-134
-13-83
-13-83
 
 33
 
@@ -3826,12 +3860,27 @@ Décision
 Annexe 02C
 Annexe 02C
 Annexe 02C
+Annexe 02C
+Annexe 02C
+Annexe 02C
+Annexe 02C
+Annexe 02C
 
+24.10.2001
+20.10.2004
+09.11.2011
+16.10.2013
+16.10.2013
 21.10.2015
 21.10.2015
 23.10.2019
 
 Entrée en vigueur
+01.01.2002
+01.01.2005
+01.01.2012
+01.01.2014
+01.01.2014
 01.01.2016
 01.01.2016
 01.01.2020
@@ -3937,27 +3986,12 @@ Annexe 02H
 
 Annexe 02I
 Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
 
 24.08.2022
 29.10.1997
-26.11.1997
-17.06.1998
-18.11.1998
-24.01.2001
-24.10.2001
 
 01.10.2022
 01.01.1998
-01.02.1998
-01.09.1998
-01.02.1999
-01.02.2001
-01.01.2002
 
 Modification
 
@@ -3965,9 +3999,15 @@ Référence ROB
 
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 introduit
+Contenu modifié
 Contenu modifié
 abrogé
 Contenu modifié
@@ -3984,7 +4024,6 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 Titre et contenu
 modifiés
 Contenu modifié
@@ -4001,13 +4040,13 @@ introduit
 Titre et contenu
 modifiés
 introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 Contenu modifié
 
+01-75
+04-77
+11-134
+13-83
+13-83
 15-81
 15-82
 19-062
@@ -4044,11 +4083,6 @@ Contenu modifié
 22-074
 22-074
 97-103
-98-2
-98-44
-99-1
-01-16
-01-79
 
 154.21
 
@@ -4074,7 +4108,17 @@ Annexe 03
 Annexe 03
 Annexe 03
 Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
 
+26.11.1997
+17.06.1998
+18.11.1998
+24.01.2001
+24.10.2001
 19.06.2002
 11.12.2002
 18.12.2002
@@ -4093,6 +4137,11 @@ Annexe 03
 23.10.2019
 
 Entrée en vigueur
+01.02.1998
+01.09.1998
+01.02.1999
+01.02.2001
+01.01.2002
 01.09.2002
 01.01.2003
 01.01.2003
@@ -4111,6 +4160,8 @@ Entrée en vigueur
 01.01.2020
 
 Annexe 03
+Annexe 03A
+Annexe 03A
 Annexe 03A
 Annexe 03A
 Annexe 03A
@@ -4133,6 +4184,8 @@ Annexe 04A
 30.06.2021
 24.11.2021
 23.11.2022
+15.11.2023
+22.11.2023
 25.10.1995
 20.10.1999
 25.10.2000
@@ -4152,6 +4205,8 @@ Annexe 04A
 01.08.2021
 01.01.2022
 01.01.2023
+01.01.2024
+01.01.2024
 01.01.1996
 01.01.2000
 01.01.2001
@@ -4168,36 +4223,20 @@ Annexe 04A
 01.01.2020
 
 Annexe 04A
-Annexe 04B
-Annexe 04B
-Annexe 04B
-Annexe 04B
-Annexe 04B
-Annexe 04B
-Annexe 04B
 
 23.06.2021
-29.08.2007
-14.10.2009
-09.11.2011
-04.09.2013
-03.09.2014
-03.09.2014
-24.06.2020
 
 01.01.2022
-01.11.2007
-01.01.2010
-01.01.2012
-01.01.2014
-01.01.2015
-01.01.2015
-01.08.2020
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4232,17 +4271,17 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+98-2
+98-44
+99-1
+01-16
+01-79
 02-40
 03-9
 03-11
@@ -4263,6 +4302,8 @@ Contenu modifié
 21-057
 21-123
 22-105
+23-077
+23-087
 95-102
 99-90
 00-110
@@ -4278,13 +4319,6 @@ Contenu modifié
 18-081
 19-062
 21-060
-07-93
-09-119
-11-134
-13-72
-14-77
-14-77
-20-066
 
 35
 
@@ -4294,6 +4328,13 @@ Elément
 
 Décision
 
+Annexe 04B
+Annexe 04B
+Annexe 04B
+Annexe 04B
+Annexe 04B
+Annexe 04B
+Annexe 04B
 Annexe 05A
 Annexe 05A
 Annexe 05A
@@ -4313,6 +4354,13 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 
+29.08.2007
+14.10.2009
+09.11.2011
+04.09.2013
+03.09.2014
+03.09.2014
+24.06.2020
 20.12.1995
 29.05.1996
 28.04.1999
@@ -4333,6 +4381,13 @@ Annexe 05A
 23.10.2019
 
 Entrée en vigueur
+01.11.2007
+01.01.2010
+01.01.2012
+01.01.2014
+01.01.2015
+01.01.2015
+01.08.2020
 01.03.1996
 01.08.1996
 01.07.1999
@@ -4384,13 +4439,6 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
-Annexe 05B
 
 23.11.2022
 20.12.1995
@@ -4403,13 +4451,6 @@ Annexe 05B
 20.10.2004
 17.05.2006
 25.10.2006
-20.08.2008
-12.08.2009
-11.01.2012
-19.02.2014
-03.12.2014
-10.02.2016
-25.04.2018
 
 01.01.2023
 01.03.1996
@@ -4422,13 +4463,6 @@ Annexe 05B
 01.01.2005
 01.01.2007
 01.11.2006
-01.11.2008
-01.11.2009
-01.04.2012
-01.05.2014
-01.02.2015
-01.04.2016
-01.06.2018
 
 Modification
 
@@ -4451,6 +4485,13 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 Titre et contenu
@@ -4460,13 +4501,6 @@ Titre et contenu
 modifiés
 Titre et contenu
 modifiés
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4479,6 +4513,13 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+07-93
+09-119
+11-134
+13-72
+14-77
+14-77
+20-066
 96-11
 96-41
 99-42
@@ -4512,13 +4553,6 @@ Contenu modifié
 04-84
 06-66
 06-114
-08-94
-09-91
-12-15
-14-29
-15-4
-16-016
-18-036
 
 154.21
 
@@ -4530,6 +4564,13 @@ Décision
 
 Annexe 05B
 Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
 Annexe 05C
 Annexe 05C
 Annexe 05C
@@ -4556,13 +4597,6 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
-Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4573,6 +4607,13 @@ Annexe 07
 Annexe 07
 Annexe 07
 
+20.08.2008
+12.08.2009
+11.01.2012
+19.02.2014
+03.12.2014
+10.02.2016
+25.04.2018
 20.11.2019
 01.12.2021
 26.02.1997
@@ -4610,15 +4651,15 @@ Annexe 07
 25.06.2003
 23.06.2004
 30.06.2004
-05.04.2005
-07.11.2007
-07.05.2008
-09.11.2011
-21.05.2014
-26.10.2016
-08.02.2017
 
 Entrée en vigueur
+01.11.2008
+01.11.2009
+01.04.2012
+01.05.2014
+01.02.2015
+01.04.2016
+01.06.2018
 01.01.2020
 01.01.2022
 01.05.1997
@@ -4656,18 +4697,18 @@ Entrée en vigueur
 01.08.2003
 01.08.2004
 01.09.2004
-01.08.2005
-01.08.2008
-01.08.2008
-01.01.2012
-01.08.2014
-01.01.2017
-01.04.2017
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Titre modifié
@@ -4705,14 +4746,14 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+08-94
+09-91
+12-15
+14-29
+15-4
+16-016
+18-036
 19-076
 21-127
 97-28
@@ -4750,13 +4791,6 @@ Contenu modifié
 03-68
 04-54
 04-55
-05-32
-08-9
-08-57
-11-134
-14-52
-16-069
-17-006
 
 37
 
@@ -4769,12 +4803,33 @@ Décision
 Annexe 07
 Annexe 07
 Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
+Annexe 07
 
+05.04.2005
+07.11.2007
+07.05.2008
+09.11.2011
+21.05.2014
+26.10.2016
+08.02.2017
 20.09.2017
 22.08.2018
 23.10.2019
 
 Entrée en vigueur
+01.08.2005
+01.08.2008
+01.08.2008
+01.01.2012
+01.08.2014
+01.01.2017
+01.04.2017
 01.02.2018
 01.10.2018
 01.01.2020
@@ -4812,13 +4867,6 @@ Annexe 08
 Annexe 08
 Annexe 09
 Annexe 09
-Annexe 09
-Annexe 09
-Annexe 09
-Annexe 09
-Annexe 09
-Annexe 09
-Annexe 09
 
 24.11.2021
 17.09.1997
@@ -4853,13 +4901,6 @@ Annexe 09
 30.10.2019
 25.10.1995
 20.12.1995
-01.04.1998
-12.05.1999
-05.07.2000
-18.09.2002
-14.10.2009
-24.10.2012
-05.12.2012
 
 01.01.2022
 01.01.1998
@@ -4894,18 +4935,18 @@ Annexe 09
 01.01.2020
 01.01.1996
 01.03.1996
-01.07.1998
-01.08.1999
-01.10.2000
-22.08.2002
-01.01.2010
-01.01.2013
-01.04.2013
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Titre et contenu
@@ -4943,14 +4984,14 @@ Titre modifié
 Contenu modifié
 abrogé
 introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+05-32
+08-9
+08-57
+11-134
+14-52
+16-069
+17-006
 17-044
 18-059
 19-062
@@ -4987,13 +5028,6 @@ Contenu modifié
 19-065
 95-101
 96-11
-98-20
-99-51
-00-60
-02-58
-09-119
-12-97
-13-7
 
 154.21
 
@@ -5007,9 +5041,23 @@ Annexe 09
 Annexe 09
 Annexe 09
 Annexe 09
+Annexe 09
+Annexe 09
+Annexe 09
+Annexe 09
+Annexe 09
+Annexe 09
+Annexe 09
 Annexe 10
 Annexe 10
 
+01.04.1998
+12.05.1999
+05.07.2000
+18.09.2002
+14.10.2009
+24.10.2012
+05.12.2012
 05.12.2012
 08.02.2017
 14.11.2018
@@ -5018,6 +5066,13 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.07.1998
+01.08.1999
+01.10.2000
+22.08.2002
+01.01.2010
+01.01.2013
+01.04.2013
 01.04.2013
 01.04.2017
 01.01.2019
@@ -5033,9 +5088,23 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 introduit
 Contenu modifié
 
+98-20
+99-51
+00-60
+02-58
+09-119
+12-97
+13-7
 13-7
 17-006
 18-078
@@ -5048,7 +5117,7 @@ Contenu modifié
 154.21-A1
 
 Annexe 1: Émoluments de la Chancellerie d'Etat
-(état au 01.01.2023)
+(état au 01.01.2024)
 
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
 obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
@@ -5106,8 +5175,8 @@ cas de besoin attesté, plusieurs abonnements gratuits:
 a la Confédération suisse;
 b les membres bernois des Chambres fédérales;
 c les partis politiques représentés au Grand Conseil;
-d les universités, pour autant que les cantons concernés assurent la réciprocité;
-e les journalistes accrédités.
+d les universités, pour autant que les cantons concernés assurent la réciprocité.
+e ….
 Annuaire officiel
 L'annuaire officiel peut être obtenu par abonnement ou acheté au numéro auprès de la
 Chancellerie d'Etat
@@ -7070,9 +7139,9 @@ gratuit
 
 154.21-A3A
 
-Annexe 3A: Emoluments de la Direction de la santé, des affaires sociales
+Annexe 3A: Émoluments de la Direction de la santé, des affaires sociales
 et de l’intégration
-(état au 01.01.2023)
+(état au 01.01.2024)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
 obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -7148,12 +7217,11 @@ gratuit
 154.21-A3A
 Points
 
-2.7
 3.
 
-Carnet à souches pour la prescription de stupéfiants, par pièce (anciennement
+Carnets à souches pour la prescription de stupéfiants, par pièce (anciennement
 OPHC)
-Carnet à souches pour la prescription de stupéfiants, par envoi (anciennement
+Carnets à souches pour la prescription de stupéfiants, par envoi (anciennement
 OPHC)
 Contrôle des médicaments fabriqués selon une formule propre, par médicament
 annoncé
@@ -7176,6 +7244,14 @@ Autorisations d’exploiter délivrées aux foyers
 Autorisations délivrées aux ménages privés accueillant des personnes ayant besoin
 de soutien en raison d’une addiction
 Autorisations délivrées aux crèches
+Autorisation et surveillance dans le domaine de l’accueil familial de jour et des
+organisations d’accueil familial de jour
+Admission à la procédure d’évaluation des besoins selon l’article 10 de la loi du
+13 juin 2023 sur les prestations de soutien aux personnes en situation de handicap
+(LPHand)3
+Garanties de prestations délivrées aux personnes en situation de handicap
+Reconnaissance selon l’article 4 de la loi fédérale du 6 octobre 2006 sur les
+institutions destinées à promouvoir l’intégration des personnes invalides (LIPPI) 4
 Dispositions communes
 
 3.1
@@ -7185,6 +7261,12 @@ Renouvellement ou modification d’autorisations
 3.2
 
 Révocation et retrait d’autorisations
+
+3.3
+
+Autorisations pour la mise en place de programmes d’action sociale selon l’article
+15, alinéa 2, lettre d de la loi du 9 mars 2021 sur les programmes d’action sociale
+(LPASoc)5
 
 1.5.3
 1.5.4
@@ -7200,29 +7282,22 @@ Révocation et retrait d’autorisations
 2.4
 2.5
 2.6
-
-3.3
-
-3.4
-4.
-4.1
+2.7
+2.8
+2.9
+2.10
+2.11
 
 1
 2
 3
-
-Autorisations pour la mise en place de programmes d’action sociale selon l’article
-15, alinéa 2, lettre d de la loi du 9 mars 2021 sur les programmes d’action sociale
-(LPASoc)3
-Inspections prescrites par la législation spéciale, à la charge de la personne ou de
-l’établissement inspecté (en principe en fonction du travail et du temps requis, mais
-possibilité de forfait)
-Secrétariat général
-Attestations d’entrée en force délivrées aux personnes privées qui rendent des
-décisions dans l’exécution des tâches cantonales qui leur sont confiées
+4
+5
 
 RSB 811.111
 RS 312.5
+RSB 860.3
+RS 831.26
 RSB 860.2
 
 5
@@ -7240,11 +7315,33 @@ gratuit
 200 à 2000
 100 à 300
 300 à 700
+200 à 600
+gratuit
+gratuit
+200 à 1000
+
 même barème que
 pour l’octroi
 selon le temps
 requis
 gratuit
+
+3
+
+154.21-A3A
+
+3.4
+4.
+4.1
+
+Inspections prescrites par la législation spéciale, à la charge de la personne ou de
+l’établissement inspecté (en principe en fonction du travail et du temps requis, mais
+possibilité de forfait)
+Secrétariat général
+Attestations d’entrée en force délivrées aux personnes privées qui rendent des
+décisions dans l’exécution des tâches cantonales qui leur sont confiées
+
+Points
 selon la charge de
 travail et le temps
 requis
