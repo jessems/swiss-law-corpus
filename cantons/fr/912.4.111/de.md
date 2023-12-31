@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.4.111"
 title: "Verordnung ILFD über die Reben und den Wein"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.111/versions/7446/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.111/versions/7909/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Reben und den Wein
 
-vom 01.10.2009 (Fassung in Kraft getreten am 01.01.2022)
+vom 01.10.2009 (Fassung in Kraft getreten am 01.01.2024)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -126,6 +126,8 @@ beschliesst:
 
 - a) für den Rebberg Vully die Bezeichnung «Vully Appellation d'origine contrôlée»;
 - b) für den Rebberg Cheyres/Font die Bezeichnung «Cheyres Appellation d'origine contrôlée».
+
+<sup>2</sup> Die Angabe «Appellation d'origine contrôlée» oder ihre Abkürzung «AOC» muss auf der Etikette stehen.
 
 ###### Art. 14 Kontrollierte Ursprungsbezeichnung (KUB/AOC) – Rebsorten
 
@@ -292,9 +294,7 @@ beschliesst:
 
 <sup>3</sup> Den Flächen, auf denen vor Inkrafttreten dieser Verordnung rechtmässig gewerblicher Weinbau betrieben wurde, wird jedoch eine Bewilligung erteilt.
 
-###### Art. 35a Anerkannte Bezeichnungen
-
-<sup>1</sup> Die Bezeichnungen «Vully AOC» und «Cheyres AOC» dürfen für Weine aus der Weinlese 2009 und aus früheren Weinlesen verwendet werden, bis die Vorräte aufgebraucht sind.
+###### Art. 35a …
 
 ###### Art. 35b Methoden der Weinbereitung und Bezeichnung der Weisswein-Sorten
 
@@ -342,7 +342,9 @@ Doral
 
 Elbling
 
-Freiburger
+Floreal
+
+Freiburger / Freisamer
 
 Gewürztraminer
 
@@ -400,11 +402,13 @@ Viognier
 
 Ancellotta
 
+Cabaret noir
+
 Cabernello
 
 Cabernet Cortis
 
-Cabernet dorsa
+Cabernet Dorsa
 
 Cabernet franc
 
@@ -413,6 +417,8 @@ Cabernet Jura
 Cabernet noir
 
 Cabernet-Sauvignon
+
+Cabertin
 
 Carminoir
 
@@ -458,11 +464,15 @@ Mondeuse
 
 Nerolo
 
+Pinotin
+
 Pinot noir
 
 Regent
 
 Saint-Laurent
+
+Satin noir
 
 Siramé
 
@@ -567,6 +577,10 @@ Zweigelt
 | 26.11.2021 | Art. 29b Abs. 1 | geändert | 01.01.2022 | 2021_161 |
 | 26.11.2021 | Art. 32 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
 | 26.11.2021 | Art. 35 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 22.12.2023 | Art. 13 Abs. 2 | eingefügt | 01.01.2024 | 2023_124 |
+| 22.12.2023 | Art. 35a | aufgehoben | 01.01.2024 | 2023_124 |
+| 22.12.2023 | Art. A1-1 Abs. 1 | geändert | 01.01.2024 | 2023_124 |
+| 22.12.2023 | Art. A1-2 Abs. 1 | totalrevidiert | 01.01.2024 | 2023_124 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -581,6 +595,7 @@ Zweigelt
 | Art. 11 Abs. 3 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 12 Abs. 1 | geändert | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. 13 | geändert | 11.03.2010 | 01.10.2009 | 2010_040 |
+| Art. 13 Abs. 2 | eingefügt | 22.12.2023 | 01.01.2024 | 2023_124 |
 | Art. 14 | geändert | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Art. 15 | geändert | 01.07.2011 | 01.07.2011 | 2011_060 |
 | Art. 16 | geändert | 01.07.2011 | 01.07.2011 | 2011_060 |
@@ -609,10 +624,13 @@ Zweigelt
 | Art. 34 | aufgehoben | 25.04.2018 | 01.07.2018 | 2018_028 |
 | Art. 35 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 35a | eingefügt | 11.03.2010 | 01.10.2009 | 2010_040 |
+| Art. 35a | aufgehoben | 22.12.2023 | 01.01.2024 | 2023_124 |
 | Art. 35b | eingefügt | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Abschnitt A1 | eingefügt | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. A1-1 | eingefügt | 27.03.2020 | 01.04.2020 | 2020_036 |
+| Art. A1-1 Abs. 1 | geändert | 22.12.2023 | 01.01.2024 | 2023_124 |
 | Art. A1-2 | eingefügt | 27.03.2020 | 01.04.2020 | 2020_036 |
+| Art. A1-2 Abs. 1 | totalrevidiert | 22.12.2023 | 01.01.2024 | 2023_124 |
 | Abschnitt A2 | eingefügt | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. A2-1 | eingefügt | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. A2-2 | eingefügt | 27.03.2020 | 01.04.2020 | 2020_036 |
