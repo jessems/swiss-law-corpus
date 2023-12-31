@@ -1,400 +1,299 @@
 ---
 jurisdiction: "BE"
 number: "161.111.1"
-title: "Reglement der Justizleitung"
+title: "Reglement der Justizverwaltungsleitung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/132735/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23645"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Reglement der Justizverwaltungsleitung \* (JLR)
 
-161.111.1
-
-Reglement
-der Justizleitung (JLR)
-vom 26.05.2010 (Stand 01.07.2017)
+vom 26.05.2010 (Stand 01.01.2024)
 
 Die Justizleitung des Kantons Bern,
-in Ausführung von Artikel 12 und Artikel 17 Absatz 3 des Gesetzes vom 11. Juni
-2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft
-(GSOG)1), Artikel 22 des Gesetzes vom 2. November 1993 über die Information
-der Bevölkerung (Informationsgesetz, IG) 2) und Artikel 7 des Personalgesetzes
-vom 16. September 2004 (PG)3)
+
+in Ausführung von Artikel 12 und Artikel 17 Absatz 3 des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG)[^1], Artikel 22 des Gesetzes vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz, IG)[^2] und Artikel 7 des Personalgesetzes vom 16. September 2004 (PG)[^3]
+
 beschliesst:
 
-1 Stellung, Auftrag und Sitz
-Art. 1
-Stellung
-1
-Die Justizleitung ist das gemeinsame Organ von Obergericht, Verwaltungsgericht und Generalstaatsanwaltschaft.
-Art. 2
-Auftrag
-1
-Die Justizleitung vertritt die Gerichtsbehörden und die Staatsanwaltschaft
-(Justiz) gegen aussen.
-2
+# 1 Stellung, Auftrag und Sitz
 
-Sie gewährleistet die koordinierte und vernetzte Aufgabenerfüllung in der Gerichtsbarkeit und der Strafverfolgung im Bestreben, die Qualität und Effizienz
-der Aufgabenerfüllung zu fördern.
-Art. 3
-Sitz
-1
-Die Justizleitung hat ihren Sitz in Bern.
+###### Art. 1 Stellung
 
-2 Aufgaben
-Art. 4
-Allgemeines
-1
-Die Justizleitung
-a
-1)
+<sup>1</sup> Die Justizverwaltungsleitung ist das gemeinsame Organ von Obergericht, Verwaltungsgericht und Generalstaatsanwaltschaft. \*
 
-nimmt die Aufgaben gemäss Artikel 18 Absatz 1 GSOG wahr,
+###### Art. 2 Auftrag
 
-BSG 161.1
-BSG 107.1
-3)
-BSG 153.01
-* Änderungstabellen am Schluss des Erlasses
-10-88
-2)
+<sup>1</sup> Die Justizverwaltungsleitung vertritt die Gerichtsbehörden und die Staatsanwaltschaft (Justiz) gegen aussen. \*
 
-161.111.1
-b
-c
-d
-e
+<sup>2</sup> Sie gewährleistet die koordinierte und vernetzte Aufgabenerfüllung in der Gerichtsbarkeit und der Strafverfolgung im Bestreben, die Qualität und Effizienz der Aufgabenerfüllung zu fördern.
 
-2
+###### Art. 3 Sitz
 
-weist die Zuständigkeiten im Personal-, Finanz- und Rechnungswesen sowie bezüglich Informatikausstattung und -management den Steuerungsebenen zu,
-beschliesst über die externe Erfüllung von Verwaltungsaufgaben,
-sorgt für eine kohärente Öffentlichkeitsarbeit der Justiz,
-erlässt die erforderlichen Reglemente und Weisungen und trifft die nötigen
-Massnahmen.
+<sup>1</sup> Die Justizverwaltungsleitung hat ihren Sitz in Bern. \*
 
-Art. 5
-Personal
-1
-Die Justizleitung
-a
-b
-c
-d
-e
-f
-g
+# 2 Aufgaben
 
-legt die Personalstrategie für die Justiz auf der Grundlage der regierungsrätlichen Personalpolitik fest, sorgt für deren Umsetzung und definiert das
-Controlling,
-legt die Grundsätze und Ziele der Aus- und Weiterbildung für die Mitarbeiterinnen und Mitarbeiter der Justiz fest,
-führt die Personalkosten- und Stellenplanung,
-beantragt im Rahmen des Voranschlags die Schaffung neuer Stellen für
-Richterinnen, Richter, Staatsanwältinnen, Staatsanwälte, Jugendanwältinnen und Jugendanwälte,
-beschliesst über die Schaffung neuer unbefristeter Stellen für das übrige
-Personal,
-beantragt die Bewilligung von Nebenbeschäftigungen gemäss Artikel 30
-Absatz 2 Buchstabe a GSOG,
-sichert die Koordination bezüglich Rekrutierung, Einreihung und Einstufung, Integration, Entwicklung und Administration.
+###### Art. 4 Allgemeines
 
-Art. 6
-Finanz- und Rechnungswesen
-1
-Die Justizleitung
-a
-b
-c
-d
+<sup>1</sup> Die Justizverwaltungsleitung \*
 
-legt die Finanzstrategie der Justiz fest und sorgt für deren Umsetzung,
-regelt die Art und Weise der Rechnungsführung und die Ausgabenbefugnisse durch besonderes Reglement,
-zeichnet verantwortlich für den Voranschlag sowie den Aufgaben- und Finanzplan der Justiz,
-führt das Finanz- und Rechnungswesen der Justiz und definiert das Controlling.
+- a nimmt die Aufgaben gemäss Artikel 18 Absatz 1 GSOG wahr,
+- b weist die Zuständigkeiten im Personal-, Finanz- und Rechnungswesen sowie bezüglich Informatikausstattung und -management den Steuerungsebenen zu,
+- c beschliesst über die externe Erfüllung von Verwaltungsaufgaben,
+- d sorgt für eine kohärente Öffentlichkeitsarbeit der Justiz,
+- e erlässt die erforderlichen Reglemente und Weisungen und trifft die nötigen Massnahmen.
 
-3
+###### Art. 5 Personal
 
-161.111.1
+<sup>1</sup> Die Justizverwaltungsleitung \*
 
-Art. 7
-Infrastruktur
-1
-Die Justizleitung
-a
-b
+- a legt die Personalstrategie für die Justiz auf der Grundlage der regierungsrätlichen Personalpolitik fest, sorgt für deren Umsetzung und definiert das Controlling,
+- b \* legt die Grundsätze und Ziele der Aus- und Weiterbildung für die Mitarbeiterinnen und Mitarbeiter der Justiz fest,
+- c führt die Personalkosten- und Stellenplanung,
+- d \* beantragt im Rahmen des Budgets die Schaffung neuer Stellen für Richterinnen, Richter, Staatsanwältinnen, Staatsanwälte, Assistenzstaatsanwältinnen, Assistenzstaatsanwälte, Jugendanwältinnen, Jugendanwälte, Assistenzjugendanwältinnen und Assistenzjugendanwälte,
+- e beschliesst über die Schaffung neuer unbefristeter Stellen für das übrige Personal,
+- f beantragt die Bewilligung von Nebenbeschäftigungen gemäss Artikel 30 Absatz 2 Buchstabe a GSOG,
+- g sichert die Koordination bezüglich Rekrutierung, Einreihung und Einstufung, Integration, Entwicklung und Administration.
 
-legt die Strategien für die verschiedenen Bereiche der Infrastruktur und
-den Bedarf der von der Justiz benötigten Grundstücke und Gebäude sowie Informatik- und Kommunikationsmittel fest,
-wahrt die Interessen der Justiz gegenüber den zuständigen kantonalen
-Direktionen.
+###### Art. 6 Finanz- und Rechnungswesen
 
-Art. 8
-Öffentlichkeitsarbeit
-1
-Die Justizleitung
-a
+<sup>1</sup> Die Justizverwaltungsleitung \*
 
-informiert nach den Grundsätzen der Verfassung und des Informationsgesetzes über Gegenstände, welche die Justiz als Ganzes betreffen,
-b
-regelt die Öffentlichkeitsarbeit der Justiz und koordiniert die Akkreditierung
-von Gerichtsjournalistinnen und -journalisten.
-2
-Über Rechtsprechung und Strafverfolgung informieren die Gerichts- und
-Strafverfolgungsbehörden nach der Informations- und Prozessgesetzgebung.
-Art. 9
-Aufsicht
-1
-Die Justizleitung koordiniert die Wahrnehmung der Aufsicht über die Gerichtsbehörden durch das Obergericht und das Verwaltungsgericht.
+- a legt die Finanzstrategie der Justiz fest und sorgt für deren Umsetzung,
+- b regelt die Art und Weise der Rechnungsführung und die Ausgabenbefugnisse durch besonderes Reglement,
+- c \* zeichnet verantwortlich für das Budget sowie den Aufgaben- und Finanzplan der Justiz,
+- d führt das Finanz- und Rechnungswesen der Justiz und definiert das Controlling.
 
-3 Organisation und Verfahren
-Art. 10
-Zusammensetzung
-1
-Die Justizleitung setzt sich aus den Präsidentinnen oder Präsidenten des
-Obergerichts und des Verwaltungsgerichts sowie aus der Generalstaatsanwältin oder dem Generalstaatsanwalt zusammen.
-2
+###### Art. 7 Infrastruktur
 
-Die Leiterin oder der Leiter der Stabsstelle für Ressourcen nimmt an den Sit zungen der Justizleitung mit beratender Stimme teil.
-Art. 11
-Vorsitz
-1
-Die Mitglieder der Justizleitung wählen aus ihren Reihen die Vorsitzende oder
-den Vorsitzenden.
-2
-3
+<sup>1</sup> Die Justizverwaltungsleitung \*
 
-Die Amtsdauer beträgt zwei Jahre. Wiederwahl ist zulässig. *
+- a legt die Strategien für die verschiedenen Bereiche der Infrastruktur und den Bedarf der von der Justiz benötigten Grundstücke und Gebäude sowie Informatik- und Kommunikationsmittel fest,
+- b wahrt die Interessen der Justiz gegenüber den zuständigen kantonalen Direktionen.
 
-Die oder der Vorsitzende vertritt die Justizleitung gegen aussen und insbesondere gegenüber dem Grossen Rat im Sinn von Artikel 18 Absatz 1 Buchstabe f GSOG.
+###### Art. 8 Öffentlichkeitsarbeit
 
-161.111.1
+<sup>1</sup> Die Justizverwaltungsleitung \*
 
-4
+- a informiert nach den Grundsätzen der Verfassung und des Informationsgesetzes über Gegenstände, welche die Justiz als Ganzes betreffen,
+- b regelt die Öffentlichkeitsarbeit der Justiz und koordiniert die Akkreditierung von Gerichtsjournalistinnen und -journalisten.
 
-4
+<sup>2</sup> Über Rechtsprechung und Strafverfolgung informieren die Gerichts- und Strafverfolgungsbehörden nach der Informations- und Prozessgesetzgebung.
 
-Sie oder er sorgt dafür, dass die Aufgaben der Justizleitung zeitgerecht,
-zweckmässig und koordiniert aufgenommen und abgeschlossen werden.
-Art. 12
-Vertretung
-1
-Die Mitglieder der Justizleitung wählen aus ihren Reihen die Stellvertreterin
-oder den Stellvertreter der oder des Vorsitzenden.
-2
+###### Art. 9 Aufsicht
 
-Die Amtsdauer beträgt ein Jahr. Wiederwahl ist zulässig. *
+<sup>1</sup> Die Justizverwaltungsleitung koordiniert die Wahrnehmung der Aufsicht über die Gerichtsbehörden durch das Obergericht und das Verwaltungsgericht. \*
 
-3
+# 3 Organisation und Verfahren
 
-Die Stellvertreterin oder der Stellvertreter unterstützt und entlastet die oder
-den Vorsitzenden in allen Funktionen und übernimmt im Verhinderungsfall die
-Stellvertretung.
-Art. 13
-Sitzungen
-1
-Die Justizleitung tagt, so oft es die Geschäfte erfordern.
-2
+###### Art. 10 Zusammensetzung
 
-Die oder der Vorsitzende lädt schriftlich zu den Sitzungen ein.
+<sup>1</sup> Die Justizverwaltungsleitung setzt sich aus den Präsidentinnen oder Präsidenten des Obergerichts und des Verwaltungsgerichts sowie aus der Generalstaatsanwältin oder dem Generalstaatsanwalt zusammen. \*
 
-3
+<sup>2</sup> Die Leiterin oder der Leiter der Stabsstelle für Ressourcen nimmt an den Sitzungen der Justizverwaltungsleitung mit beratender Stimme teil. \*
 
-Traktandenliste und Unterlagen sind in der Regel mindestens zehn Tage vor
-der Sitzung zuzustellen.
-4
+###### Art. 11 Vorsitz
 
-Die Mitglieder der Justizleitung können jederzeit verlangen, dass eine Sitzung
-einberufen wird.
-5
+<sup>1</sup> Die Mitglieder der Justizverwaltungsleitung wählen aus ihren Reihen die Vorsitzende oder den Vorsitzenden. \*
 
-Die Sitzungen der Justizleitung sind nicht öffentlich.
+<sup>2</sup> Die Amtsdauer beträgt zwei Jahre. Wiederwahl ist zulässig. \*
 
-Art. 14
-Erweiterte Sitzungen
-1
-Die Justizleitung kann zu ihren Sitzungen interne oder externe Personen beiziehen.
-Art. 15
-Verhinderung
-1
-Die Mitglieder der Justizleitung lassen sich im Verhinderungsfall an Sitzungen
-der Justizleitung durch ihre ordentlichen Stellvertreterinnen oder Stellvertreter
-vertreten.
-2
+<sup>3</sup> Die oder der Vorsitzende vertritt die Justizverwaltungsleitung gegen aussen und insbesondere gegenüber dem Grossen Rat im Sinn von Artikel 6a Absatz 2 GSOG. \*
 
-Sind auch die ordentlichen Stellvertreterinnen oder Stellvertreter verhindert,
-bestimmt das verhinderte Mitglied eine ausserordentliche Vertreterin oder
-einen ausserordentlichen Vertreter.
-Art. 16
-Beschlussfassung
-1
-Die Justizleitung fasst ihre Beschlüsse einstimmig.
-2
+<sup>4</sup> Sie oder er sorgt dafür, dass die Aufgaben der Justizverwaltungsleitung zeitgerecht, zweckmässig und koordiniert aufgenommen und abgeschlossen werden. \*
 
-Die Beschlussfassung der Justizleitung erfordert die Anwesenheit aller drei
-Mitglieder bzw. derer Stellvertreterinnen oder Stellvertreter.
+###### Art. 12 Vertretung
 
-5
+<sup>1</sup> Die Mitglieder der Justizverwaltungsleitung wählen aus ihren Reihen die Stellvertreterin oder den Stellvertreter der oder des Vorsitzenden. \*
 
-161.111.1
+<sup>2</sup> Die Amtsdauer beträgt ein Jahr. Wiederwahl ist zulässig. \*
 
-3
+<sup>3</sup> Die Stellvertreterin oder der Stellvertreter unterstützt und entlastet die oder den Vorsitzenden in allen Funktionen und übernimmt im Verhinderungsfall die Stellvertretung. \*
 
-Die Justizleitung kann ausnahmsweise einen Beschluss im Zirkulationsverfahren fassen, sofern keines der Mitglieder die ordentliche Behandlung des Geschäfts verlangt.
-Art. 17
-Protokoll
-1
-Über die Sitzungen der Justizleitung wird ein Protokoll geführt.
-Art. 18
-Unterschriftsregelung
-1
-In Geschäften, welche in die Zuständigkeit der Justizleitung fallen, zeichnen
-die oder der Vorsitzende der Justizleitung und die Leiterin oder der Leiter der
-Stabsstelle für Ressourcen gemeinsam.
-Art. 19
-Ausschüsse und Kommissionen
-1
-Die Justizleitung kann Ausschüsse bilden und ständige oder nicht ständige
-Kommissionen einsetzen.
-2
+###### Art. 13 Sitzungen
 
-Die Einsetzung ständiger Kommissionen erfolgt durch Reglement.
+<sup>1</sup> Die Justizverwaltungsleitung tagt, so oft es die Geschäfte erfordern. \*
 
-3
+<sup>2</sup> Die oder der Vorsitzende lädt schriftlich zu den Sitzungen ein. \*
 
-Die Sitzungen der Ausschüsse und Kommissionen sind nicht öffentlich.
+<sup>3</sup> Traktandenliste und Unterlagen sind in der Regel mindestens zehn Tage vor der Sitzung zuzustellen.
 
-4 Stabsstelle für Ressourcen
-Art. 20
-Stabsaufgaben
-1
-Die Stabsstelle für Ressourcen
-a
-b
-c
-d
-e
-f
-g
+<sup>4</sup> Die Mitglieder der Justizverwaltungsleitung können jederzeit verlangen, dass eine Sitzung einberufen wird. \*
 
-führt das Sekretariat der Justizleitung,
-berät und unterstützt die Justizleitung bei der Erfüllung ihrer Aufgaben,
-prüft zuhanden der Justizleitung die Anträge und Vorlagen, welche das
-Obergericht, das Verwaltungsgericht oder die Staatsanwaltschaft der Justizleitung unterbreiten,
-bearbeitet zusammen mit den zuständigen Stellen der Gerichtsbehörden
-und der Staatsanwaltschaft Fragen, welche für die Justiz von grundsätzlicher Bedeutung sind,
-koordiniert die Information der Öffentlichkeit über die Tätigkeit der Justiz,
-stellt auf Stabsebene die Verbindung der Justiz gegen aussen sicher,
-sorgt im Rahmen dieses Reglements für sinnvolle Abläufe.
+<sup>5</sup> Die Sitzungen der Justizverwaltungsleitung sind nicht öffentlich. \*
 
-Art. 21
-Querschnitts- und Dienstleistungsaufgaben
-1
-Die Stabsstelle für Ressourcen
-a
+###### Art. 14 Erweiterte Sitzungen
 
-sichert Planung, Vollzug, Controlling und Berichterstattung bezüglich der
-Aufgaben und Ressourcen der Justiz,
+<sup>1</sup> Die Justizverwaltungsleitung kann zu ihren Sitzungen interne oder externe Personen beiziehen. \*
 
-161.111.1
-b
-c
-d
-e
+###### Art. 15 Verhinderung
 
-6
+<sup>1</sup> Die Mitglieder der Justizverwaltungsleitung lassen sich im Verhinderungsfall an Sitzungen der Justizverwaltungsleitung durch ihre ordentlichen Stellvertreterinnen oder Stellvertreter vertreten. \*
 
-betreut das Finanz- und Rechnungswesen der Justiz,
-betreut das zentrale Personalwesen der Justiz,
-koordiniert die Aufgaben und Bedürfnisse im Bereich Infrastruktur,
-nimmt sich den Belangen der Zweisprachigkeit sowie der Gleichstellung
-von Frau und Mann innerhalb der Justiz an.
+<sup>2</sup> Sind auch die ordentlichen Stellvertreterinnen oder Stellvertreter verhindert, bestimmt das verhinderte Mitglied eine ausserordentliche Vertreterin oder einen ausserordentlichen Vertreter. \*
 
-Art. 22
-Organisation
-1
-Die Mitarbeiterinnen und Mitarbeiter der Stabsstelle für Ressourcen sind der
-Leiterin oder dem Leiter der Stabsstelle für Ressourcen unterstellt.
-2
+###### Art. 16 Beschlussfassung
 
-Sie werden von der Justizleitung auf Vorschlag der Leiterin oder des Leiters
-der Stabsstelle für Ressourcen angestellt.
-3
+<sup>1</sup> Die Justizverwaltungsleitung fasst ihre Beschlüsse einstimmig. \*
 
-Die Leiterin oder der Leiter der Stabsstelle für Ressourcen legt die Aufgaben
-und die Zuständigkeiten der Mitarbeiterinnen und Mitarbeiter schriftlich fest und
-regelt die Organisation und die Abläufe in einer Geschäftsordnung.
+<sup>2</sup> Die Beschlussfassung der Justizverwaltungsleitung erfordert die Anwesenheit aller drei Mitglieder bzw. derer Stellvertreterinnen oder Stellvertreter. \*
 
-5 Schlussbestimmung
-Art. 23
-1
-Dieses Reglement tritt am 1. Januar 2011 in Kraft und wird in die Bernische
-Amtliche Gesetzessammlung aufgenommen.
+<sup>3</sup> Die Justizverwaltungsleitung kann ausnahmsweise einen Beschluss im Zirkulationsverfahren fassen, sofern keines der Mitglieder die ordentliche Behandlung des Geschäfts verlangt. \*
 
-Bern, 26. Mai 2010
+###### Art. 17 Protokoll
 
-Im Namen der Justizleitung
-Der Vorsitzende: Trenkel
-Der Leiter der Stabsstelle für Ressourcen:
-Cappis
+<sup>1</sup> Über die Sitzungen der Justizverwaltungsleitung wird ein Protokoll geführt. \*
 
-7
+###### Art. 18 Unterschriftsregelung
 
-161.111.1
+<sup>1</sup> In Geschäften, welche in die Zuständigkeit der Justizverwaltungsleitung fallen, zeichnen die oder der Vorsitzende der Justizverwaltungsleitung und die Leiterin oder der Leiter der Stabsstelle für Ressourcen gemeinsam. \*
+
+###### Art. 19 Ausschüsse und Kommissionen
+
+<sup>1</sup> Die Justizverwaltungsleitung kann Ausschüsse bilden und ständige oder nicht ständige Kommissionen einsetzen. \*
+
+<sup>2</sup> Die Einsetzung ständiger Kommissionen erfolgt durch Reglement.
+
+<sup>3</sup> Die Sitzungen der Ausschüsse und Kommissionen sind nicht öffentlich.
+
+# 4 Stabsstelle für Ressourcen
+
+###### Art. 20 Stabsaufgaben
+
+<sup>1</sup> Die Stabsstelle für Ressourcen
+
+- a \* führt das Sekretariat der Justizverwaltungsleitung,
+- b \* berät und unterstützt die Justizverwaltungsleitung bei der Erfüllung ihrer Aufgaben,
+- c \* prüft zuhanden der Justizverwaltungsleitung die Anträge und Vorlagen, welche das Obergericht, das Verwaltungsgericht oder die Staatsanwaltschaft der Justizverwaltungsleitung unterbreiten,
+- d bearbeitet zusammen mit den zuständigen Stellen der Gerichtsbehörden und der Staatsanwaltschaft Fragen, welche für die Justiz von grundsätzlicher Bedeutung sind,
+- e koordiniert die Information der Öffentlichkeit über die Tätigkeit der Justiz,
+- f stellt auf Stabsebene die Verbindung der Justiz gegen aussen sicher,
+- g sorgt im Rahmen dieses Reglements für sinnvolle Abläufe.
+
+###### Art. 21 Querschnitts- und Dienstleistungsaufgaben
+
+<sup>1</sup> Die Stabsstelle für Ressourcen
+
+- a sichert Planung, Vollzug, Controlling und Berichterstattung bezüglich der Aufgaben und Ressourcen der Justiz,
+- b betreut das Finanz- und Rechnungswesen der Justiz,
+- c betreut das zentrale Personalwesen der Justiz,
+- d koordiniert die Aufgaben und Bedürfnisse im Bereich Infrastruktur,
+- e nimmt sich den Belangen der Zweisprachigkeit sowie der Gleichstellung von Frau und Mann innerhalb der Justiz an.
+
+###### Art. 22 Organisation
+
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Stabsstelle für Ressourcen sind der Leiterin oder dem Leiter der Stabsstelle für Ressourcen unterstellt. \*
+
+<sup>2</sup> Sie werden von der Justizverwaltungsleitung auf Vorschlag der Leiterin oder des Leiters der Stabsstelle für Ressourcen angestellt. \*
+
+<sup>3</sup> Die Leiterin oder der Leiter der Stabsstelle für Ressourcen legt die Aufgaben und die Zuständigkeiten der Mitarbeiterinnen und Mitarbeiter schriftlich fest und regelt die Organisation und die Abläufe in einer Geschäftsordnung. \*
+
+# 5 Schlussbestimmung
+
+###### Art. 23
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2011 in Kraft und wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
+
+Bern, 26. Mai 2010 Im Namen der Justizleitung Der Vorsitzende: Trenkel Der Leiter der Stabsstelle für Ressourcen: Cappis
 
 Änderungstabelle - nach Beschluss
-Beschluss
-26.05.2010
-12.01.2017
-12.01.2017
 
-Inkrafttreten
-01.01.2011
-01.07.2017
-01.07.2017
-
-Element
-Erlass
-Art. 11 Abs. 2
-Art. 12 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-BAG-Fundstelle
-10-88
-17-005
-17-005
-
-161.111.1
-
-8
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 26.05.2010 | 01.01.2011 | Erlass | Erstfassung | 10-88 |
+| 12.01.2017 | 01.07.2017 | Art. 11 Abs. 2 | geändert | 17-005 |
+| 12.01.2017 | 01.07.2017 | Art. 12 Abs. 2 | geändert | 17-005 |
+| 09.11.2023 | 01.01.2024 | Erlasstitel | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 1 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 2 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 3 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 4 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 5 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 5 Abs. 1, b | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 5 Abs. 1, d | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 6 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 6 Abs. 1, c | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 7 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 8 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 9 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 10 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 10 Abs. 2 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 11 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 11 Abs. 3 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 11 Abs. 4 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 12 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 12 Abs. 3 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 13 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 13 Abs. 2 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 13 Abs. 4 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 13 Abs. 5 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 14 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 15 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 15 Abs. 2 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 16 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 16 Abs. 2 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 16 Abs. 3 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 17 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 18 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 19 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 20 Abs. 1, a | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 20 Abs. 1, b | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 20 Abs. 1, c | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 22 Abs. 1 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 22 Abs. 2 | geändert | 23-094 |
+| 09.11.2023 | 01.01.2024 | Art. 22 Abs. 3 | geändert | 23-094 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 11 Abs. 2
-Art. 12 Abs. 2
 
-Beschluss
-26.05.2010
-12.01.2017
-12.01.2017
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.05.2010 | 01.01.2011 | Erstfassung | 10-88 |
+| Erlasstitel | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 1 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 2 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 3 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 4 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 5 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 5 Abs. 1, b | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 5 Abs. 1, d | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 6 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 6 Abs. 1, c | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 7 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 8 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 9 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 10 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 10 Abs. 2 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 11 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 11 Abs. 2 | 12.01.2017 | 01.07.2017 | geändert | 17-005 |
+| Art. 11 Abs. 3 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 11 Abs. 4 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 12 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 12 Abs. 2 | 12.01.2017 | 01.07.2017 | geändert | 17-005 |
+| Art. 12 Abs. 3 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 13 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 13 Abs. 2 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 13 Abs. 4 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 13 Abs. 5 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 14 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 15 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 15 Abs. 2 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 16 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 16 Abs. 2 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 16 Abs. 3 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 17 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 18 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 19 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 20 Abs. 1, a | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 20 Abs. 1, b | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 20 Abs. 1, c | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 22 Abs. 1 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 22 Abs. 2 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
+| Art. 22 Abs. 3 | 09.11.2023 | 01.01.2024 | geändert | 23-094 |
 
-Inkrafttreten
-01.01.2011
-01.07.2017
-01.07.2017
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-BAG-Fundstelle
-10-88
-17-005
-17-005
+[^1]: BSG 161.1
+[^2]: BSG 107.1
+[^3]: BSG 153.01
