@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "916.125.2"
 title: "RÈGLEMENT sur les vins vaudois"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/233009/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18379"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.04.2021 jusqu'au 31.12.2023 (Actuelle)
-Document généré le : 05.12.2023
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 01.01.2024
 
 RÈGLEMENT
 sur les vins vaudois
@@ -723,15 +723,17 @@ Art. 22
 
 Conditions particulières
 
-Désignation des appellations d'origine contrôlée
+Désignation des appellations d'origine contrôlée (AOC) 9
 
-1 La mention "Appellation d'origine contrôlée" doit figurer en toutes lettres sur l'étiquette.
+1 La mention « Appellation d'origine contrôlée » et/ou son acronyme « AOC » doit figurer sur l'étiquette.
 
 5
 8
+9
 
 Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
 Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+Modifié par le règlement du 29.11.2023 entré en vigueur le 01.01.2024
 
 10
 
@@ -762,7 +764,7 @@ l'exception des vins du Vully, pour lesquels cette proportion peut être inféri
 
 Art. 23a
 
-Désignation des cépages rouges 3, 5
+Désignation des cépages rouges 3, 5, 9
 
 1 Lorsqu'il y a désignation d'un cépage unique, celui-ci doit prédominer dans une proportion d'au moins
 
@@ -772,7 +774,7 @@ Désignation des cépages rouges 3, 5
 
 pondérale décroissant.
 
-3 L'ensemble des cépages mentionnés doit représenter au moins 85% de l'ssemblage.
+3 L'ensemble des cépages mentionnés doit représenter au moins 85% de l'assemblage.
 4 La mention d'un cépage n'est autorisée que s'il représente au moins 15% de l'assemblage, à
 
 l'exception des vins du Vully, pour lesquels cette proportion peut être inférieure.
@@ -801,12 +803,13 @@ l'exception des vins du Vully, pour lesquels cette proportion peut être inféri
 6 L'"œil de Perdrix", vin rosé issu de raisins du cépage Pinot noir, peut être coupé uniquement avec du
 
 Pinot gris ou du Pinot blanc, jusqu'à concurrence de 10%.
-
 5
 3
+9
 
 Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
 Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
+Modifié par le règlement du 29.11.2023 entré en vigueur le 01.01.2024
 
 11
 
