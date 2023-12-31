@@ -4,8 +4,8 @@ sr: "412.101.221.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/865"
 title: "Verordnung des SBFI vom 27. Oktober 2010 über die berufliche Grundbildung Bäckerin-Konditorin-Confiseurin/Bäcker-Konditor-Confiseur mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/865/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2010-865-20180101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/865/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2010-865-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Bäckerin-Konditorin-Confiseurin/Bäcker-Konditor-Confiseur <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 27. Oktober 2010 (Stand am 1. Januar 2018)
+vom 27. Oktober 2010 (Stand am 1. Januar 2024)
 
 | 21104 | Bäckerin-Konditorin-Confiseurin EFZ/ Bäcker-Konditor-Confiseur EFZ Boulangère-pâtissière-confiseuse CFC/ Boulanger-pâtissier-confiseur CFC Panettiera-pasticciera-confettiera AFC/ Panettiere-pasticciere-confettiere AFC |
 |---|---|
@@ -278,6 +278,8 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Bäckerin-Konditorin-Confiseurin EFZ» oder «Bäcker-Konditor-Confiseur EFZ» zu führen.[^27]
 
+<sup>2bis</sup> Es führt die Fachrichtung auf.[^28]
+
 <sup>3</sup>
 
 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so wird im Notenausweis aufgeführt:
@@ -286,7 +288,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote;
 - c. die Fachrichtung.
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität der Produktionsberufe der Bäckerei-Konditorei-Confiserie[^28]
+# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität der Produktionsberufe der Bäckerei-Konditorei-Confiserie[^29]
 
 ###### Art. 23
 
@@ -298,7 +300,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität der Produktio
 - b. einer Vertreterin oder einem Vertreter der Richemont-Fachschule;
 - c. einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
 - d. einer Vertreterin oder einem Vertreter des Schweizer Bäckerei- und Konditorei-Personal-Verbands (sbkpv);
-- e. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.[^29]
+- e. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.[^30]
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
@@ -314,7 +316,7 @@ Sie hat insbesondere folgende Aufgaben:
 - d.
   Sie nimmt Stellung zu:
   - 1. den Instrumenten für die Validierung von Bildungsleistungen,
-  - 2. den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^30]
+  - 2. den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^31]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -324,10 +326,10 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 20. August 1997[^31] über die Ausbildung und die Lehr-abschlussprüfung der gelernten Bäckerin-Konditorin/des gelernten Bäcker-Konditors;
-- b. der Lehrplan vom 20. August 1997[^32] für den beruflichen Unterricht der gelernten Bäckerin-Konditorin/des gelernten Bäcker-Konditors;
-- c. das Reglement vom 5. Februar 2001[^33] über die Ausbildung und die Lehr-abschlussprüfung der gelernten Konditorin-Confiseurin/des gelernten Konditor-Confiseurs;
-- d. der Lehrplan vom 5. Februar 2001[^34] für den beruflichen Unterricht der gelernten Konditorin-Confiseurin/des gelernten Konditor-Confiseurs.
+- a. das Reglement vom 20. August 1997[^32] über die Ausbildung und die Lehr-abschlussprüfung der gelernten Bäckerin-Konditorin/des gelernten Bäcker-Konditors;
+- b. der Lehrplan vom 20. August 1997[^33] für den beruflichen Unterricht der gelernten Bäckerin-Konditorin/des gelernten Bäcker-Konditors;
+- c. das Reglement vom 5. Februar 2001[^34] über die Ausbildung und die Lehr-abschlussprüfung der gelernten Konditorin-Confiseurin/des gelernten Konditor-Confiseurs;
+- d. der Lehrplan vom 5. Februar 2001[^35] für den beruflichen Unterricht der gelernten Konditorin-Confiseurin/des gelernten Konditor-Confiseurs.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 24. November 1988 über die Einführungskurse für Bäcker- und Bäcker-Konditoren-Lehrlinge wird widerrufen.
 
@@ -339,7 +341,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Bäckerin-Konditorin/Bäcker-Konditor und Konditorin-Confiseurin/Konditor-Confiseur bis zum 31. Dezember 2015 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 25a[^35] Übergangsbestimmungen zur Änderung vom 1. November 2017
+###### Art. 25a[^36] Übergangsbestimmungen zur Änderung vom 1. November 2017
 
 <sup>1</sup> Lernende, die ihre Bildung als Bäckerin-Konditorin-Confiseurin oder Bäcker-Konditor-Confiseur vor dem Inkrafttreten der Änderung vom 1. November 2017 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2022.
 
@@ -380,11 +382,12 @@ Es werden aufgehoben:
 [^25]: SR 412.101.241
 [^26]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6569).
 [^27]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6569).
-[^28]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6569).
+[^28]: Eingefügt durch Ziff. I der V des SBFI vom 26. Okt. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 637).
 [^29]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6569).
 [^30]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6569).
-[^31]: BBl 1997 IV1288
+[^31]: Fassung gemäss Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6569).
 [^32]: BBl 1997 IV1288
-[^33]: BBl 2001 1492
+[^33]: BBl 1997 IV1288
 [^34]: BBl 2001 1492
-[^35]: Eingefügt durch Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6569).
+[^35]: BBl 2001 1492
+[^36]: Eingefügt durch Ziff. I der V des SBFI vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6569).
