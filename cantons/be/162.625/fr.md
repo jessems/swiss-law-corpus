@@ -3,378 +3,226 @@ jurisdiction: "BE"
 number: "162.625"
 title: "Geschäftsreglement der Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern"
 lang: "fr"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192146/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23671"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Règlement d’organisation de la Commission de recours contre les mesures administratives prononcées en vertu de la loi sur la circulation routière (ROr CRMLCR)
 
-162.625
-
-Règlement
-d’organisation de la Commission de recours contre les mesures
-administratives prononcées en vertu de la loi sur la circulation routière
-(ROr CRMLCR)
-du 16.09.2020 (état au 01.12.2020)
+du 16.09.2020 (état au 01.01.2024)
 
 La Commission de recours du canton de Berne contre les mesures administratives prononcées en vertu de la loi sur la circulation routière,
-en application de l’article 12 de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)1),
+
+en application de l’article 12 de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)[^1],
+
 arrête:
 
-1 Compétence, statut et siège
-Art. 1
-Compétence et statut
-1
-La Commission de recours du canton de Berne contre les mesures administratives prononcées en vertu de la loi sur la circulation routière (CRMLCR) statue sur les recours formés contre des mesures administratives prononcées à
-l’égard des conducteurs et conductrices de véhicules ainsi que contre le résultat d’examens de conduite et de courses de contrôle.
-2
+# 1 Compétence, statut et siège
 
-Elle est indépendante de l’administration et statue en qualité de dernière instance cantonale.
-3
+###### Art. 1 Compétence et statut
 
-Du point de vue administratif, elle est soumise à la surveillance du Tribunal
-administratif.
-Art. 2
-Siège
-1
-Le siège de la CRMLCR se trouve à Berne.
+<sup>1</sup> La Commission de recours du canton de Berne contre les mesures administratives prononcées en vertu de la loi sur la circulation routière (CRMLCR) statue sur les recours formés contre des mesures administratives prononcées à l’égard des conducteurs et conductrices de véhicules ainsi que contre le résultat d’examens de conduite et de courses de contrôle.
 
-2 Tâches
-Art. 3
-Président ou présidente
-1
-Le président ou la présidente dirige la CRMLCR et exécute les tâches qui lui
-sont attribuées par la loi ou le règlement.
-1)
+<sup>2</sup> Elle est indépendante de l’administration et statue en qualité de dernière instance cantonale.
 
-RSB 161.1
-* Tableaux des modifications à la fin du document
-20-109
+<sup>3</sup> Du point de vue administratif, elle est soumise à la surveillance du Tribunal administratif.
 
-162.625
-2
+###### Art. 2 Siège
 
-2
+<sup>1</sup> Le siège de la CRMLCR se trouve à Berne.
 
-Il lui incombe en particulier
+# 2 Tâches
 
-a
-b
-c
-d
+###### Art. 3 Président ou présidente
 
-de diriger la procédure d’instruction;
-de présider les débats;
-d'adopter les préavis au Tribunal fédéral;
-d'établir les préavis sur les projets de loi.
-3
-Il ou elle est membre permanent de l’autorité appelée à statuer.
-Art. 4
-Vice-président ou vice-présidente
-1
-Le vice-président ou la vice-présidente représente et assiste le président ou
-la présidente dans l’accomplissement de ses tâches.
-2
+<sup>1</sup> Le président ou la présidente dirige la CRMLCR et exécute les tâches qui lui sont attribuées par la loi ou le règlement.
 
-Il ou elle est membre permanent de l’autorité appelée à statuer.
+<sup>2</sup> Il lui incombe en particulier
 
-Art. 5
-Juges spécialisés
-1
-Les juges spécialisés sont rapporteurs et rapporteuses dans les cas qui leur
-sont attribués.
-2
+- a de diriger la procédure d’instruction;
+- b de présider les débats;
+- c d'adopter les préavis au Tribunal fédéral;
+- d d'établir les préavis sur les projets de loi.
 
-Lors des séances de la CRMLCR, ils font une proposition à l’autorité appelée
-à statuer et la motivent.
-3
+<sup>3</sup> Il ou elle est membre permanent de l’autorité appelée à statuer.
 
-Ils statuent dans les cas qui leur sont attribués en tant que rapporteurs et rapporteuses, ainsi que dans les autres cas, dans la mesure où ils font partie de
-l’autorité appelée à statuer.
-Art. 6
-Greffiers et greffières
-1
-Les greffiers et greffières assument en particulier les tâches
-a
+###### Art. 4 Vice-président ou vice-présidente
 
-de procéder à l’instruction des affaires sur ordre du président ou de la présidente;
-b
-de participer aux séances avec voix consultative;
-c
-de tenir le procès-verbal lors des séances et des débats;
-d
-de motiver les jugements;
-e
-de rédiger les préavis au Tribunal fédéral;
-f
-d’établir les attestations d’entrée en force.
-2
-Ils ou elles peuvent se voir attribuer d’autres tâches par le président ou la présidente.
-Art. 7
-Responsable du secrétariat
-1
-Le président ou la présidente désigne un greffier ou une greffière responsable
-du secrétariat.
+<sup>1</sup> Le vice-président ou la vice-présidente représente et assiste le président ou la présidente dans l’accomplissement de ses tâches.
 
-3
-2
+<sup>2</sup> Il ou elle est membre permanent de l’autorité appelée à statuer.
 
-162.625
-Il lui incombe en particulier
+###### Art. 5 Juges spécialisés
 
-a
-b
-c
+<sup>1</sup> Les juges spécialisés sont rapporteurs et rapporteuses dans les cas qui leur sont attribués.
 
-de diriger le secrétariat;
-de gérer le contrôle des affaires et l’archivage;
-de surveiller le recouvrement des frais de procédure, avec la compétence,
-dans des cas justifiés, d’accorder un sursis au paiement ou d’autoriser le
-paiement par acomptes;
-d
-d’établir le décompte des indemnités;
-e
-de gérer la bibliothèque.
-3
-Il ou elle peut se voir attribuer d’autres tâches par le président ou la présidente.
-4
+<sup>2</sup> Lors des séances de la CRMLCR, ils font une proposition à l’autorité appelée à statuer et la motivent.
 
-Il ou elle peut au cas par cas nommer un remplaçant ou une remplaçante et
-recourir à des tiers pour des tâches administratives.
+<sup>3</sup> Ils statuent dans les cas qui leur sont attribués en tant que rapporteurs et rapporteuses, ainsi que dans les autres cas, dans la mesure où ils font partie de l’autorité appelée à statuer.
 
-3 Organisation et procédure
-Art. 8
+###### Art. 6 Greffiers et greffières
 
-Répartition des affaires et constitution de l’autorité appelée à statuer
-1
-Le président ou la présidente attribue les affaires à traiter aux membres de la
-CRMLCR en vue d’un rapport et définit la composition de l’autorité appelée à
-statuer.
-2
+<sup>1</sup> Les greffiers et greffières assument en particulier les tâches
 
-Dans ce contexte, il ou elle prend en considération les questions spécifiques
-à traiter de même que les connaissances spécialisées des membres de la
-CRMLCR et veille à l’équilibre de la charge des affaires.
-Art. 9
-Autorité appelée à statuer
-1
-La CRMLCR statue habituellement dans une composition de trois juges.
-2
+- a de procéder à l’instruction des affaires sur ordre du président ou de la présidente;
+- b de participer aux séances avec voix consultative;
+- c de tenir le procès-verbal lors des séances et des débats;
+- d de motiver les jugements;
+- e de rédiger les préavis au Tribunal fédéral;
+- f d’établir les attestations d’entrée en force.
 
-Lors de litiges d’une importance fondamentale, la CRMLCR statue dans une
-composition de cinq juges.
-3
+<sup>2</sup> Ils ou elles peuvent se voir attribuer d’autres tâches par le président ou la présidente.
 
-a
-b
+###### Art. 7 Responsable du secrétariat
 
-Le président ou la présidente connaît en qualité de juge unique des recours
+<sup>1</sup> Le président ou la présidente désigne un greffier ou une greffière responsable du secrétariat.
 
-qui ont été retirés ou sont devenus sans objet;
-contre des mesures provisionnelles.
-4
-Lorsque les circonstances de droit ou de fait le justifient, il ou elle peut définir
-pour le traitement des recours selon l’alinéa 3 une composition au sens de l’alinéa 1 ou 2.
+<sup>2</sup> Il lui incombe en particulier
 
-162.625
+- a de diriger le secrétariat;
+- b de gérer le contrôle des affaires et l’archivage;
+- c de surveiller le recouvrement des frais de procédure, avec la compétence, dans des cas justifiés, d’accorder un sursis au paiement ou d’autoriser le paiement par acomptes;
+- d d’établir le décompte des indemnités;
+- e de gérer la bibliothèque.
 
-4
+<sup>3</sup> Il ou elle peut se voir attribuer d’autres tâches par le président ou la présidente.
 
-Art. 10
-Séances
-1
-La CRMLCR siège aussi souvent que l’exige le règlement des affaires, en
-règle générale une fois par mois.
-2
+<sup>4</sup> Il ou elle peut au cas par cas nommer un remplaçant ou une remplaçante et recourir à des tiers pour des tâches administratives.
 
-Le président ou la présidente décide des dates des séances d’entente avec
-les membres de la commission.
-3
+# 3 Organisation et procédure
 
-Il ou elle fixe l’ordre du jour, désigne les rapporteurs ou les rapporteuses et
-règle la consultation des dossiers entre les membres de l’autorité appelée à
-statuer.
-4
+###### Art. 8 Répartition des affaires et constitution de l’autorité appelée à statuer
 
-Le président ou la présidente dirige la séance.
+<sup>1</sup> Le président ou la présidente attribue les affaires à traiter aux membres de la CRMLCR en vue d’un rapport et définit la composition de l’autorité appelée à statuer.
 
-Art. 11
-Jugement
-1
-La CRMLCR statue à la majorité des voix.
-2
+<sup>2</sup> Dans ce contexte, il ou elle prend en considération les questions spécifiques à traiter de même que les connaissances spécialisées des membres de la CRMLCR et veille à l’équilibre de la charge des affaires.
 
-L’abstention est exclue.
+###### Art. 9 Autorité appelée à statuer
 
-3
+<sup>1</sup> La CRMLCR statue habituellement dans une composition de trois juges.
 
-Les cas simples et clairs peuvent être liquidés par voie de circulation. Si un
-membre de l’autorité appelée à statuer n’est pas d’accord ou souhaite une délibération, le président ou la présidente convoque une séance.
-Art. 12
-Procès-verbal
-1
-Les séances de la CRMLCR font l’objet d’un procès-verbal. En règle générale, il s’agit d’un procès-verbal de décision.
-Art. 13
-Réglementation des signatures
-1
-Les décisions et les jugements doivent être signés par le président ou la présidente et par le greffier ou la greffière participant à la décision ou au jugement.
-2
+<sup>2</sup> Lors de litiges d’une importance fondamentale, la CRMLCR statue dans une composition de cinq juges.
 
-Les ordonnances de procédure sont en règle générale signées sur ordre du
-président ou de la présidente par un greffier ou une greffière.
-Art. 14
-Contrôle des affaires
-1
-Le contrôle des affaires fournit les données nécessaires pour gérer la fourniture des prestations.
-Art. 15
-Directoire
-1
-Le président ou la présidente et le ou la responsable du secrétariat constituent le directoire.
-2
+<sup>3</sup> Le président ou la présidente connaît en qualité de juge unique des recours introduits contre des décisions incidentes ou des décisions sur opposition incidentes ainsi que des recours \*
 
-Le directoire rédige chaque année un rapport de gestion à l’intention du Tribunal administratif.
+- a qui ont été retirés ou sont devenus sans objet;
+- b \*…
+- c \* sur lesquels il ne peut être entré en matière.
 
-5
+<sup>4</sup> Lorsque les circonstances de droit ou de fait le justifient, il ou elle peut définir pour le traitement des recours selon l’alinéa 3 une composition au sens de l’alinéa 1 ou 2.
 
-162.625
+###### Art. 10 Séances
 
-3
+<sup>1</sup> La CRMLCR siège aussi souvent que l’exige le règlement des affaires, en règle générale une fois par mois.
 
-Il conclut chaque année avec le Tribunal administratif une convention sur la
-gestion des ressources (art. 14 LOJM).
-Art. 16
-Indemnisation
-1
-L’indemnisation des membres de la CRMLCR est régie par le décret du 9 juin
-2010 sur l’indemnisation des juges à titre accessoire (DInJ) 1).
-Art. 17
-Archivage
-1
-L’archivage des dossiers est régi par la loi du 31 mars 2009 sur l’archivage
-(LArch)2) et la législation d’exécution.
+<sup>2</sup> Le président ou la présidente décide des dates des séances d’entente avec les membres de la commission.
 
-4 Personnel
-Art. 18
-1
-Le président ou la présidente est compétente pour les décisions en matière
-de personnel concernant le ou la responsable du secrétariat.
-2
+<sup>3</sup> Il ou elle fixe l’ordre du jour, désigne les rapporteurs ou les rapporteuses et règle la consultation des dossiers entre les membres de l’autorité appelée à statuer.
 
-Le directoire est compétent pour les décisions en matière de personnel
-concernant les autres membres du secrétariat. Cette tâche peut être déléguée
-au ou à la responsable du secrétariat.
-3
+<sup>4</sup> Le président ou la présidente dirige la séance.
 
-Au surplus, les questions en matière de personnel sont réglées selon les directives de la Direction de la magistrature et du Tribunal administratif.
+###### Art. 11 Jugement
 
-5 Information et publicité
-Art. 19
-Publicité des jugements
-1
-Les jugements d’importance fondamentale peuvent être publiés en version
-anonymisée. Le président ou la présidente décide des jugements à publier.
-2
+<sup>1</sup> La CRMLCR statue à la majorité des voix.
 
-Sur demande et moyennant émolument, les jugements peuvent être mis à la
-disposition de tiers intéressés en version anonymisée.
-Art. 20
-Publicité des séances de la commission
-1
-La CMRLCR délibère et rend ses décisions en l’absence des parties ainsi
-qu’à huis clos.
+<sup>2</sup> L’abstention est exclue.
 
-1)
-2)
+<sup>3</sup> Les cas simples et clairs peuvent être liquidés par voie de circulation. Si un membre de l’autorité appelée à statuer n’est pas d’accord ou souhaite une délibération, le président ou la présidente convoque une séance.
 
-RSB 166.1
-RSB 108.1
+###### Art. 12 Procès-verbal
 
-162.625
+<sup>1</sup> Les séances de la CRMLCR font l’objet d’un procès-verbal. En règle générale, il s’agit d’un procès-verbal de décision.
 
-6
+###### Art. 13 Réglementation des signatures
 
-2
+<sup>1</sup> Les décisions et les jugements doivent être signés par le président ou la présidente et par le greffier ou la greffière participant à la décision ou au jugement.
 
-Les débats au sens de l’article 6, chiffre 1 de la convention de sauvegarde
-des droits de l’homme et des libertés fondamentales du 4 novembre 1950
-(CEDH)1) sont publics, sous réserve des motifs d’exclusion prévus par la
-convention.
+<sup>2</sup> Les ordonnances de procédure sont en règle générale signées sur ordre du président ou de la présidente par un greffier ou une greffière.
 
-6 Dispositions finales
-Art. 21
-Abrogation d’un acte législatif
-1
-Le règlement d'organisation de la Commission de recours contre les mesures
-administratives prononcées en vertu de la loi sur la circulation routière du 1 er
-octobre 2010 (ROr CRMLCR)2) est abrogé.
-Art. 22
-Entrée en vigueur et publication
-1
-Le présent règlement entre en vigueur le 1er décembre 2020.
-2
+###### Art. 14 Contrôle des affaires
 
-Il est publié dans le Recueil officiel des lois bernoises.
+<sup>1</sup> Le contrôle des affaires fournit les données nécessaires pour gérer la fourniture des prestations.
 
-Berne, le 16 septembre 2020
+###### Art. 15 Directoire
 
-Au nom de la Commission de recours du
-canton de Berne contre les mesures administratives prononcées en vertu de la loi sur
-la circulation routière,
-le président: Wollmann
+<sup>1</sup> Le président ou la présidente et le ou la responsable du secrétariat constituent le directoire.
+
+<sup>2</sup> Le directoire rédige chaque année un rapport de gestion à l’intention du Tribunal administratif.
+
+<sup>3</sup> Il conclut chaque année avec le Tribunal administratif une convention sur la gestion des ressources (art. 14 LOJM).
+
+###### Art. 16 Indemnisation
+
+<sup>1</sup> L’indemnisation des membres de la CRMLCR est régie par le décret du 9 juin 2010 sur l’indemnisation des juges à titre accessoire (DInJ)[^2].
+
+###### Art. 17 Archivage
+
+<sup>1</sup> L’archivage des dossiers est régi par la loi du 31 mars 2009 sur l’archivage (LArch)[^3] et la législation d’exécution.
+
+# 4 Personnel
+
+###### Art. 18
+
+<sup>1</sup> Le président ou la présidente est compétente pour les décisions en matière de personnel concernant le ou la responsable du secrétariat.
+
+<sup>2</sup> Le directoire est compétent pour les décisions en matière de personnel concernant les autres membres du secrétariat. Cette tâche peut être déléguée au ou à la responsable du secrétariat.
+
+<sup>3</sup> Au surplus, les questions en matière de personnel sont réglées selon les directives de la Direction administrative de la magistrature et du Tribunal administratif. \*
+
+# 5 Information et publicité
+
+###### Art. 19 Publicité des jugements
+
+<sup>1</sup> Les jugements d’importance fondamentale peuvent être publiés en version anonymisée. Le président ou la présidente décide des jugements à publier.
+
+<sup>2</sup> Sur demande et moyennant émolument, les jugements peuvent être mis à la disposition de tiers intéressés en version anonymisée.
+
+###### Art. 20 Publicité des séances de la commission
+
+<sup>1</sup> La CMRLCR délibère et rend ses décisions en l’absence des parties ainsi qu’à huis clos.
+
+<sup>2</sup> Les débats au sens de l’article 6, chiffre 1 de la convention de sauvegarde des droits de l’homme et des libertés fondamentales du 4 novembre 1950 (CEDH)[^4] sont publics, sous réserve des motifs d’exclusion prévus par la convention.
+
+# 6 Dispositions finales
+
+###### Art. 21 Abrogation d’un acte législatif
+
+<sup>1</sup> Le règlement d'organisation de la Commission de recours contre les mesures administratives prononcées en vertu de la loi sur la circulation routière du 1<sup>er</sup> octobre 2010 (ROr CRMLCR)[^5] est abrogé.
+
+###### Art. 22 Entrée en vigueur et publication
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> décembre 2020.
+
+<sup>2</sup> Il est publié dans le Recueil officiel des lois bernoises.
+
+Berne, le 16 septembre 2020 Au nom de la Commission de recours du canton de Berne contre les mesures administratives prononcées en vertu de la loi sur la circulation routière, le président: Wollmann
 
 Approuvé par le Tribunal administratif le 17 septembre 2020
 
-1)
-2)
-
-RS 0.101
-RSB 162.625
-
-7
-
-162.625
-
 Tableau des modifications par date de décision
-Décision
-16.09.2020
 
-Entrée en vigueur
-01.12.2020
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-20-109
-
-162.625
-
-8
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 16.09.2020 | 01.12.2020 | Texte législatif | première version | 20-109 |
+| 15.11.2023 | 01.01.2024 | Art. 9 al. 3 | modifié | 23-113 |
+| 15.11.2023 | 01.01.2024 | Art. 9 al. 3, b | abrogé | 23-113 |
+| 15.11.2023 | 01.01.2024 | Art. 9 al. 3, c | introduit | 23-113 |
+| 15.11.2023 | 01.01.2024 | Art. 18 al. 3 | modifié | 23-113 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 16.09.2020 | 01.12.2020 | première version | 20-109 |
+| Art. 9 al. 3 | 15.11.2023 | 01.01.2024 | modifié | 23-113 |
+| Art. 9 al. 3, b | 15.11.2023 | 01.01.2024 | abrogé | 23-113 |
+| Art. 9 al. 3, c | 15.11.2023 | 01.01.2024 | introduit | 23-113 |
+| Art. 18 al. 3 | 15.11.2023 | 01.01.2024 | modifié | 23-113 |
 
-Texte législatif
-
-16.09.2020
-
-Entrée en vigueur
-01.12.2020
-
-Modification
-
-Référence ROB
-
-première version
-
-20-109
+[^1]: RSB 161.1
+[^2]: RSB 166.1
+[^3]: RSB 108.1
+[^4]: RS 0.101
+[^5]: RSB 162.625
