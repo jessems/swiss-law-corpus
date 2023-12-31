@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20230101-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1*<br>*über Verfahrensfragen
 
 (Asylverordnung 1, AsylV 1)
 
-vom 11. August 1999 (Stand am 1. Januar 2023)
+vom 11. August 1999 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -761,12 +761,12 @@ Anhang 3
 | Appenzell IR | 0,2 | Schaffhausen | 1,0 |
 | Basel-Landschaft | 3,4 | Schwyz | 1,9 |
 | Basel-Stadt | 2,2 | Solothurn | 3,2 |
-| Bern | 12,0 | St. Gallen | 5,9 |
+| Bern | 11,9 | St. Gallen | 6,0 |
 | Freiburg | 3,8 | Tessin | 4,0 |
 | Genf | 5,8 | Thurgau | 3,3 |
 | Glarus | 0,5 | Uri | 0,4 |
 | Graubünden | 2,3 | Waadt | 9,4 |
-| Jura | 0,9 | Wallis | 4,0 |
+| Jura | 0,8 | Wallis | 4,1 |
 | Luzern | 4,8 | Zug | 1,5 |
 | Neuenburg | 2,0 | Zürich | 17,9 |
 
