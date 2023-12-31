@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 153.840"
 title: "Gebührenreglement der Zentralen Dienste"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.840/versions/5799/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.840/versions/6078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5088"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 153.840
 
 Gebührenreglement der Zentralen Dienste
 
-Vom 4. Februar 2014 (Stand 1. Januar 2020)
+Vom 4. Februar 2014 (Stand 1. Januar 2024)
 
 Der Bürgerrat der Stadt Basel,
 
@@ -41,15 +41,15 @@ beschliesst:
 - a) für die Entlassung aus dem Gemeindebürgerrecht
 - b) bei gleichzeitiger Entlassung aus dem Schweizer Bürgerrecht
 
-###### § 3 Sprachnachweis fide \*
+###### § 3 fide-Test \*
 
-<sup>1</sup> Die Zentralen Dienste führen den Sprachnachweis fide durch. Für diesen Sprachnachweis werden folgende Teilnahmegebühren erhoben: \*
+<sup>1</sup> Die Zentralen Dienste führen den fide-Test durch. Für diesen Sprachnachweis werden folgende Teilnahmegebühren erhoben: \*
 
 - a) \* Teilnahmegebühr beide Teile
 - b) \* Teilnahmegebühr Sprechen und Verstehen
 - c) \* Teilnahmegebühr Lesen und Schreiben
 
-<sup>2</sup> Bei Rückzug der Anmeldung bis zwei Wochen vor dem Durchführungstermin wird eine Bearbeitungsgebühr von CHF 30 erhoben. Bei späterem Rückzug der Anmeldung oder bei Nichterscheinen zum Durchführungstermin erfolgt keine Rückerstattung der Teilnahmegebühren. \*
+<sup>2</sup> Bei Rückzug der Anmeldung bis 20 Tage vor dem Durchführungstermin wird eine Bearbeitungsgebühr von CHF 100 erhoben. Bei späterem Rückzug der Anmeldung oder bei Nichterscheinen zum Durchführungstermin erfolgt keine Rückerstattung der Teilnahmegebühren. Die Anmeldung ist verbindlich und muss sofort bei Erhalt der Rechnung bezahlt werden. \*
 
 ###### § 3a \* Kurse
 
@@ -67,14 +67,14 @@ beschliesst:
 
 ###### § 4 Vorauszahlungspflicht
 
-<sup>1</sup> Die in diesem Reglement genannten Gebühren für die ordentliche Einbürgerung und den Sprachnachweis fide sind im Voraus zu bezahlen. \*
+<sup>1</sup> Die in diesem Reglement genannten Gebühren für die ordentliche Einbürgerung und den fide-Test sind im Voraus zu bezahlen. \*
 
 ###### § 5 Weitere Gebühren
 
 <sup>1</sup> Es werden folgende weitere Gebühren erhoben für:
 
 - a) jede zusätzliche Vorladung vor die Einbürgerungskommission
-  -  infolge Rückstellung von Gesuchen ausländischer Bürgerrechtsbewerbenden über 25 Jahren
+  -  infolge Rückstellung von Gesuchen ausländischer Bürgerrechtsbewerbenden ab 25 Jahren
   -  infolge Rückstellung von Gesuchen ausländischer Bürgerrechtsbewerbenden unter 25 Jahren
   -  infolge Fernbleiben ohne triftigen Grund oder ohne vorherige Abmeldung
 - b) die zusätzliche Schulung durch Organe der Bürgergemeinde
@@ -94,8 +94,10 @@ beschliesst:
 
 <sup>1</sup> Wird das Einbürgerungsgesuch von der oder dem Gesuchstellenden zurückgezogen, wird folgender Betrag zurückerstattet:
 
-- a) bei ausländischen Bürgerrechtsbewerbenden über 25 Jahren
-- b) bei ausländischen Bürgerrechtsbewerbenden unter 25 Jahren
+- a) \* bei ausländischen Bürgerrechtsbewerbenden ab 25 Jahren
+  -  Einzelperson
+  -  Ehepaare, eingetragene Paare, Familien, Einzelperson mit Kind/ern
+- b) \* bei ausländischen Bürgerrechtsbewerbenden unter 25 Jahren
 - c) bei Schweizer Bürgerrechtsbewerbenden
 
 # IV. Übergangs- und Schlussbestimmungen
@@ -107,6 +109,10 @@ beschliesst:
 ###### § 9 \* Übergangsbestimmung zur Änderung vom 12. November 2019
 
 <sup>1</sup> Die Gebühren für die ordentliche Einbürgerung gemäss § 1 gelten für alle Gesuche, die ab dem 1. Januar 2020 bei der Bürgergemeinde eingehen.
+
+###### § 10 \* Übergangsbestimmung zur Änderung vom 31. Oktober 2023
+
+<sup>1</sup> Die Gebühren gelten für alle Gesuche und Anmeldungen zum fide-Test, die ab dem 1. Januar 2024 bei der Bürgergemeinde eingehen.
 
 Schlussbestimmung
 
@@ -134,6 +140,19 @@ KB 24.04.2014
 | 12.11.2019 | 01.01.2020 | § 1 Abs. 1, lit. c) | geändert | KB 16.11.2019 |
 | 12.11.2019 | 01.01.2020 | § 1 Abs. 1, lit. d) | geändert | KB 17.02.2021 |
 | 12.11.2019 | 01.01.2020 | § 9 | eingefügt | KB 16.11.2019 |
+| 31.10.2023 | 01.01.2024 | § 1 Abs. 1, lit. a), aa) | geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 1 Abs. 1, lit. a), ab) | geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 1 Abs. 1, lit. c) | geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 3 | Titel geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 3 Abs. 1 | geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 3 Abs. 2 | geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 4 Abs. 1 | geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 5 Abs. 1, lit. a), 1. | geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 7 Abs. 1, lit. a) | geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 7 Abs. 1, lit. a), 1. | eingefügt | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 7 Abs. 1, lit. a), 2. | eingefügt | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 7 Abs. 1, lit. b) | geändert | KB 06.12.2023 |
+| 31.10.2023 | 01.01.2024 | § 10 | eingefügt | KB 06.12.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -142,19 +161,32 @@ KB 24.04.2014
 | Erlass | 04.02.2014 | 25.04.2014 | Erstfassung | KB 24.04.2014 |
 | § 1 Abs. 1, lit. a) | 12.11.2019 | 01.01.2020 | geändert | KB 16.11.2019 |
 | § 1 Abs. 1, lit. a), aa) | 12.11.2019 | 01.01.2020 | eingefügt | KB 16.11.2019 |
+| § 1 Abs. 1, lit. a), aa) | 31.10.2023 | 01.01.2024 | geändert | KB 06.12.2023 |
 | § 1 Abs. 1, lit. a), ab) | 12.11.2019 | 01.01.2020 | eingefügt | KB 16.11.2019 |
+| § 1 Abs. 1, lit. a), ab) | 31.10.2023 | 01.01.2024 | geändert | KB 06.12.2023 |
 | § 1 Abs. 1, lit. b) | 12.11.2019 | 01.01.2020 | geändert | KB 16.11.2019 |
 | § 1 Abs. 1, lit. c) | 12.11.2019 | 01.01.2020 | geändert | KB 16.11.2019 |
+| § 1 Abs. 1, lit. c) | 31.10.2023 | 01.01.2024 | geändert | KB 06.12.2023 |
 | § 1 Abs. 1, lit. d) | 12.11.2019 | 01.01.2020 | geändert | KB 17.02.2021 |
 | § 3 | 05.02.2019 | 18.02.2019 | Titel geändert | KB 13.02.2018 |
+| § 3 | 31.10.2023 | 01.01.2024 | Titel geändert | KB 06.12.2023 |
 | § 3 Abs. 1 | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
+| § 3 Abs. 1 | 31.10.2023 | 01.01.2024 | geändert | KB 06.12.2023 |
 | § 3 Abs. 1, lit. a) | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
 | § 3 Abs. 1, lit. b) | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
 | § 3 Abs. 1, lit. c) | 05.02.2019 | 18.02.2019 | eingefügt | KB 13.02.2018 |
 | § 3 Abs. 2 | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
+| § 3 Abs. 2 | 31.10.2023 | 01.01.2024 | geändert | KB 06.12.2023 |
 | § 3a | 19.12.2017 | 01.07.2018 | eingefügt | KB 09.05.2018 |
 | § 4 Abs. 1 | 05.02.2019 | 18.02.2019 | geändert | KB 13.02.2018 |
+| § 4 Abs. 1 | 31.10.2023 | 01.01.2024 | geändert | KB 06.12.2023 |
+| § 5 Abs. 1, lit. a), 1. | 31.10.2023 | 01.01.2024 | geändert | KB 06.12.2023 |
+| § 7 Abs. 1, lit. a) | 31.10.2023 | 01.01.2024 | geändert | KB 06.12.2023 |
+| § 7 Abs. 1, lit. a), 1. | 31.10.2023 | 01.01.2024 | eingefügt | KB 06.12.2023 |
+| § 7 Abs. 1, lit. a), 2. | 31.10.2023 | 01.01.2024 | eingefügt | KB 06.12.2023 |
+| § 7 Abs. 1, lit. b) | 31.10.2023 | 01.01.2024 | geändert | KB 06.12.2023 |
 | § 9 | 12.11.2019 | 01.01.2020 | eingefügt | KB 16.11.2019 |
+| § 10 | 31.10.2023 | 01.01.2024 | eingefügt | KB 06.12.2023 |
 
 [^1]: SG 121.100.
 [^2]: SG 153.800.
