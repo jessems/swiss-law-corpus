@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.10"
 title: "Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.10/versions/5001/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.10/versions/5385/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15551"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern
 
-Vom 05.07.1994 (Stand 01.01.2021)
+Vom 05.07.1994 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -39,17 +39,21 @@ beschliesst:
 
 # 2. Fälligkeit
 
-###### § 3 1. Direkte Staatssteuern a) Verfalltag und Fälligkeitstermine\*
+###### § 3 1. Direkte Staatssteuern a) Verfalltage und Fälligkeitstermine\*
 
-<sup>1</sup> Die direkten Staatssteuern der natürlichen Personen verfallen am 31. Juli der Steuerperiode, jene der juristischen Personen am 31. Juli des Kalenderjahres, in welchem die Steuerperiode endet (Verfalltag).\*
+<sup>1</sup> Die direkten Staatssteuern der natürlichen Personen werden während der Steuerperiode in drei Raten erhoben. Sie verfallen je zu einem Drittel am 31. Mai, 30. September und am 31. Dezember (Verfalltage).\*
+
+<sup>1<sup>bis</sup></sup> Bei einem Zuzug nach dem 30. April verfallen die direkten Staatssteuern der natürlichen Personen am 31. Dezember (Verfalltag), frühestens aber 30 Tage ab Zustellung der provisorischen oder definitiven Rechnung (Fälligkeitstermin).\*
+
+<sup>1<sup>ter</sup></sup> Die direkten Staatssteuern der juristischen Personen verfallen am 31. Juli des Kalenderjahres, in welchem die Steuerperiode endet (Verfalltag), frühestens aber 30 Tage ab Zustellung der provisorischen oder definitiven Rechnung (Fälligkeitstermin). \*
 
 <sup>2</sup> Vorbehalten sind die besonderen Fälligkeitstermine nach § 177 Absätze 3-5 des Gesetzes.
 
-<sup>3</sup> Steuerbeträge, die nach dem Verfalltag in Rechnung gestellt werden, werden mit der Zustellung der provisorischen oder definitiven Rechnung zur Zahlung fällig.\*
+<sup>3</sup> Steuerbeträge, die nach dem jeweiligen Verfalltag oder Fälligkeitstermin in Rechnung gestellt werden, sind innert 30 Tagen ab Zustellung der provisorischen oder definitiven Rechnung zu bezahlen.\*
 
 ###### § 4\* b) Vorbezug und Abrechnung
 
-<sup>1</sup> Als Vorbezug wird der Steuerbetrag gemäss der letzten Veranlagung oder der mutmasslich geschuldete Betrag in Rechnung gestellt. Natürliche und juristische Personen erhalten die Vorbezugsrechnung bis Ende April der Steuerperiode, bei Zuzug im Verlaufe der Steuerperiode innert vier Monaten seit Zuzug. Vorbezüge unter 300 Franken werden nicht in Rechnung gestellt.\*
+<sup>1</sup> Als Vorbezug wird der Steuerbetrag gemäss der letzten Veranlagung oder der mutmasslich geschuldete Betrag in Rechnung gestellt. Natürliche und juristische Personen erhalten die Vorbezugsrechnung bis Ende März. Bei Zuzug im Verlaufe der Steuerperiode erhalten natürliche Personen die Vorbezugsrechnung innert vier Monaten seit Zuzug, bei juristischen Personen erfolgt der Steuerbezug mit Zustellung der provisorischen oder definitiven Veranlagung. Vorbezüge unter 300 Franken werden nicht in Rechnung gestellt.\*
 
 <sup>2</sup> Die Steuerpflichtigen erhalten Gelegenheit, den Vorbezug auf einmal oder in drei Raten zu bezahlen.
 
@@ -79,13 +83,13 @@ beschliesst:
 
 ###### § 11\* 2. Verzugszins a) Grundsatz
 
-<sup>1</sup> Wird der Steuerbetrag nicht bis zum Verfalltag oder innert 30 Tagen seit der Zustellung der Rechnung entrichtet (§ 179 Absätze 2 und 3 des Gesetzes), wird ein Verzugszins erhoben.
+<sup>1</sup> Wird der Steuerbetrag nicht bis zum jeweiligen Verfalltag oder innert 30 Tagen seit der Zustellung der Rechnung entrichtet (§ 179 Absätze 2 und 3 des Gesetzes), wird ein Verzugszins erhoben.\*
 
 ###### § 12\* b) Berechnung
 
-<sup>1</sup> Der Verzugszins wird vom Tage nach dem Verfalltag oder nach dem Ablauf der Zahlungsfrist bis zum Tage des Zahlungseinganges berechnet.
+<sup>1</sup> Der Verzugszins wird vom Tage nach dem jeweiligen Verfalltag oder nach dem Ablauf der Zahlungsfrist bis zum Tage des Zahlungseinganges berechnet.\*
 
-<sup>2</sup> Für Nachsteuern beginnt die Zinspflicht am Tage nach dem Verfalltag der betreffenden Steuerperiode.
+<sup>2</sup> Für Nachsteuern beginnt die Zinspflicht am 1. Januar des auf die Steuerperiode folgenden Kalenderjahres.\*
 
 ###### § 13 c) Zinssatz
 
@@ -175,6 +179,15 @@ GS 94, 203
 | 22.09.2020 | 01.01.2021 | § 10 | aufgehoben | GS 2020, 56 |
 | 22.09.2020 | 01.01.2021 | § 13 Abs. 1 | geändert | GS 2020, 56 |
 | 22.09.2020 | 01.01.2021 | § 17 Abs. 1 | geändert | GS 2020, 56 |
+| 08.05.2023 | 01.01.2024 | § 3 | Sachüberschrift geändert | GS 2023, 13 |
+| 08.05.2023 | 01.01.2024 | § 3 Abs. 1 | geändert | GS 2023, 13 |
+| 08.05.2023 | 01.01.2024 | § 3 Abs. 1<sup>bis</sup> | eingefügt | GS 2023, 13 |
+| 08.05.2023 | 01.01.2024 | § 3 Abs. 1<sup>ter</sup> | eingefügt | GS 2023, 13 |
+| 08.05.2023 | 01.01.2024 | § 3 Abs. 3 | geändert | GS 2023, 13 |
+| 08.05.2023 | 01.01.2024 | § 4 Abs. 1 | geändert | GS 2023, 13 |
+| 08.05.2023 | 01.01.2024 | § 11 Abs. 1 | geändert | GS 2023, 13 |
+| 08.05.2023 | 01.01.2024 | § 12 Abs. 1 | geändert | GS 2023, 13 |
+| 08.05.2023 | 01.01.2024 | § 12 Abs. 2 | geändert | GS 2023, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -187,11 +200,17 @@ GS 94, 203
 | § 2<sup>bis</sup> | 29.10.2007 | 01.01.2008 | eingefügt | - |
 | § 2<sup>ter</sup> | 29.10.2019 | 01.01.2020 | eingefügt | GS 2019, 40 |
 | § 3 | 04.07.2000 | 01.01.2001 | Sachüberschrift geändert | - |
+| § 3 | 08.05.2023 | 01.01.2024 | Sachüberschrift geändert | GS 2023, 13 |
 | § 3 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
 | § 3 Abs. 1 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
+| § 3 Abs. 1 | 08.05.2023 | 01.01.2024 | geändert | GS 2023, 13 |
+| § 3 Abs. 1<sup>bis</sup> | 08.05.2023 | 01.01.2024 | eingefügt | GS 2023, 13 |
+| § 3 Abs. 1<sup>ter</sup> | 08.05.2023 | 01.01.2024 | eingefügt | GS 2023, 13 |
 | § 3 Abs. 3 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 3 Abs. 3 | 08.05.2023 | 01.01.2024 | geändert | GS 2023, 13 |
 | § 4 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
 | § 4 Abs. 1 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
+| § 4 Abs. 1 | 08.05.2023 | 01.01.2024 | geändert | GS 2023, 13 |
 | § 5 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
 | § 7 | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 56 |
 | § 7 Abs. 1, a) | 04.07.2000 | 01.01.2001 | geändert | - |
@@ -202,7 +221,10 @@ GS 94, 203
 | § 9 Abs. 1 | 24.08.2009 | 01.01.2010 | geändert | - |
 | § 10 | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 56 |
 | § 11 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 11 Abs. 1 | 08.05.2023 | 01.01.2024 | geändert | GS 2023, 13 |
 | § 12 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 12 Abs. 1 | 08.05.2023 | 01.01.2024 | geändert | GS 2023, 13 |
+| § 12 Abs. 2 | 08.05.2023 | 01.01.2024 | geändert | GS 2023, 13 |
 | § 13 Abs. 1 | 24.08.2009 | 01.01.2010 | geändert | - |
 | § 13 Abs. 1 | 22.09.2020 | 01.01.2021 | geändert | GS 2020, 56 |
 | § 15 Abs. 2 | 04.07.2000 | 01.01.2001 | aufgehoben | - |
