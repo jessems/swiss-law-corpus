@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (Droit pénal des mineurs, DPMin)"
 short: "DPMin"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2006-551-20230123-fr-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-551-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>régissant la condition pénale des mineurs
 
 (Droit pénal des mineurs, DPMin)
 
-du 20 juin 2003 (État le 23 janvier 2023)
+du 20 juin 2003 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -375,7 +375,9 @@ L’action pénale se prescrit:
 - b. par trois ans si l’infraction est passible d’une peine privative de liberté de trois ans au plus en vertu du droit applicable aux adultes;
 - c. par un an si l’infraction est passible d’une autre peine en vertu du droit applicable aux adultes.
 
-<sup>2</sup> En cas d’infractions prévues aux art. 111 à 113, 122, 189 à 191, 195 et 196 CP[^31] dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court en tout cas jusqu’au jour où la victime a 25 ans. Il en va de même lorsqu’elles sont commises avant l’entrée en vigueur de la présente loi si la prescription de l’action pénale n’est pas encore échue à cette date.
+<sup>1bis</sup> La prescription ne court plus si, avant son échéance, un jugement de première instance a été rendu.[^31]
+
+<sup>2</sup> En cas d’infraction contre un enfant de moins de 16 ans au sens des art. 111 à 113, 122, 182, 189 à 191 ou 195 CP[^32], la prescription de l’action pénale court au moins jusqu’au jour où la victime a 25 ans.[^33] Il en va de même lorsqu’elles sont commises avant l’entrée en vigueur de la présente loi si la prescription de l’action pénale n’est pas encore échue à cette date.
 
 ###### Art. 37 Prescription de la peine
 
@@ -390,7 +392,7 @@ La peine se prescrit:
 
 # Chapitre 5 …
 
-###### Art. 38 à 43[^32]
+###### Art. 38 à 43[^34]
 
 # Chapitre 6 Dispositions finales
 
@@ -398,40 +400,40 @@ La peine se prescrit:
 
 ###### Art. 44
 
-…[^33]
+…[^35]
 
 ## Section 2 Dispositions transitoires
 
 ###### Art. 45 Enfants âgés de 7 à 10 ans
 
-<sup>1</sup> Si les mesures éducatives, les traitements spéciaux et les punitions disciplinaires ordonnées en vertu des anciens art. 84, 85 et 87 CP[^34] à l’égard d’enfants qui avaient moins de dix ans le jour de l’infraction n’ont pas été exécutés ou ne l’ont été que partiellement, ils ne sont plus exécutés après l’entrée en vigueur de la présente loi.
+<sup>1</sup> Si les mesures éducatives, les traitements spéciaux et les punitions disciplinaires ordonnées en vertu des anciens art. 84, 85 et 87 CP[^36] à l’égard d’enfants qui avaient moins de dix ans le jour de l’infraction n’ont pas été exécutés ou ne l’ont été que partiellement, ils ne sont plus exécutés après l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> S’il apparaît que l’enfant a besoin d’une aide particulière, l’autorité d’exécution en informe l’autorité tutélaire[^35] ou le service d’aide à la jeunesse désigné par le droit cantonal.
+<sup>2</sup> S’il apparaît que l’enfant a besoin d’une aide particulière, l’autorité d’exécution en informe l’autorité tutélaire[^37] ou le service d’aide à la jeunesse désigné par le droit cantonal.
 
 ###### Art. 46 Exécution de la privation de liberté
 
 <sup>1</sup>
 
-Les dispositions ci-après s’appliquent au mineur condamné à la détention en vertu de l’ancien art. 95, ch. 1, al. 1, CP[^36]:
+Les dispositions ci-après s’appliquent au mineur condamné à la détention en vertu de l’ancien art. 95, ch. 1, al. 1, CP[^38]:
 
 - a. art. 26, en ce qui concerne l’exécution de la privation de liberté sous forme de prestation personnelle;
 - b. art. 27, al. 1, en ce qui concerne l’exécution de la privation de liberté par journées séparées ou sous forme de semi-détention;
 - c. art. 27, al. 5, en ce qui concerne la désignation d’une personne d’accompagnement;
 - d. art. 28 à 31, en ce qui concerne la libération conditionnelle.
 
-<sup>2</sup> L’ancien art. 95, ch. 3, al. 1, CP[^37] reste applicable jusqu’à ce que les cantons aient mis en place les établissements destinés à l’exécution de la privation de liberté prévue à l’art. 27 de la présente loi (art. 48). La privation de liberté est exécutée dans la mesure du possible conformément à l’art. 27, al. 2 à 4, de la présente loi.
+<sup>2</sup> L’ancien art. 95, ch. 3, al. 1, CP[^39] reste applicable jusqu’à ce que les cantons aient mis en place les établissements destinés à l’exécution de la privation de liberté prévue à l’art. 27 de la présente loi (art. 48). La privation de liberté est exécutée dans la mesure du possible conformément à l’art. 27, al. 2 à 4, de la présente loi.
 
 ###### Art. 47 Prononcé et exécution des mesures de protection
 
 <sup>1</sup> Les dispositions relatives aux mesures de protection (art. 10 et 12 à 20) sont applicables également aux actes commis ou jugés avant l’entrée en vigueur de la présente loi. Les mesures de protection ordonnées pour des actes commis avant l’entrée en vigueur de la présente loi par des mineurs de moins de 15 ans prennent fin au plus tard lorsqu’ils atteignent l’âge de 20 ans.
 
-<sup>2</sup> Les traitements spéciaux visés aux anciens art. 85 et 92 CP[^38] sont poursuivis sous forme de traitement ambulatoire (art. 14) ou de placement (art. 15). Si les conditions d’application de ces mesures ne sont pas remplies, l’autorité d’exécution avise l’autorité civile compétente du canton.
+<sup>2</sup> Les traitements spéciaux visés aux anciens art. 85 et 92 CP[^40] sont poursuivis sous forme de traitement ambulatoire (art. 14) ou de placement (art. 15). Si les conditions d’application de ces mesures ne sont pas remplies, l’autorité d’exécution avise l’autorité civile compétente du canton.
 
 ###### Art. 48 Etablissements d’exécution du placement et de la privation de liberté
 
 Les cantons créent les établissements nécessaires à l’exécution du placement (art. 15) et de la privation de liberté (art. 27) au plus tard dix ans après l’entrée en vigueur de la présente loi.
 
-## Section 2a[^39] Disposition transitoire relative à la modification du 19 juin 2015
+## Section 2a[^41] Disposition transitoire relative à la modification du 19 juin 2015
 
 ###### Art. 48a
 
@@ -443,11 +445,11 @@ L’art. 19, al. 2, dans sa version du 19 juin 2015, s’applique aux mineurs qu
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Elle entre en vigueur en même temps que les modifications du 13 décembre 2002 du code pénal[^40] et du 21 mars 2003 du code pénal militaire[^41].
+<sup>2</sup> Elle entre en vigueur en même temps que les modifications du 13 décembre 2002 du code pénal[^42] et du 21 mars 2003 du code pénal militaire[^43].
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^42]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^44]
 
 [^1]: RS 101
 [^2]: FF 1999 1787
@@ -479,15 +481,17 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^42]
 [^28]: Introduit par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
 [^29]: RS 311.0
 [^30]: RS 311.0
-[^31]: RS 311.0. Actuellement «aux art. 111 à 113, 122, 182, 189 à 191 et 195».
-[^32]: Abrogé par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^33]: Les mod. peuvent être consultées au RO 2006 3545.
-[^34]: RO 1971 777
-[^35]: Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité de protection de l’enfant.
+[^31]: Introduit par l’annexe 1 ch. 5 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^32]: RS 311.0
+[^33]: Nouvelle teneur selon l’annexe 1 ch. 5 de la LF du 17 juin 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 468; FF 2019 6351).
+[^34]: Abrogés par l’annexe ch. 1 de la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^35]: Les mod. peuvent être consultées au RO 2006 3545.
 [^36]: RO 1971 777
-[^37]: RO 1971 777
+[^37]: Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité de protection de l’enfant.
 [^38]: RO 1971 777
-[^39]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
-[^40]: RO 2006 3459
-[^41]: RO 2006 3389
-[^42]: ACF du 5 juil. 2006
+[^39]: RO 1971 777
+[^40]: RO 1971 777
+[^41]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er juil. 2016 (RO 2016 1249; FF 2012 4385).
+[^42]: RO 2006 3459
+[^43]: RO 2006 3389
+[^44]: ACF du 5 juil. 2006
