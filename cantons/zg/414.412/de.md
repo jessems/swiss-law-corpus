@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.412"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.412/versions/1417/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.412/versions/2570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21544"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Pädagogischen Hochschule Zug
 
 (PHGeb)
 
-Vom 9. Juli 2013 (Stand 1. August 2015)
+Vom 9. Juli 2013 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -68,6 +68,10 @@ beschliesst:
 
 <sup>2</sup> Sofern kein Studienunterbruch erfolgt, wird bei einem Wechsel des Studiengangs keine zusätzliche Einschreibegebühr erhoben.
 
+###### § 7a \* Bearbeitung von Gesuchen zur Anerkennung von Vorleistungen
+
+<sup>1</sup> Die Gebühr für die Bearbeitung von Gesuchen zur Anerkennung von Vorleistungen beträgt je nach Aufwand zwischen Fr. 200.– und Fr. 300.–.
+
 ###### § 8 Studium
 
 <sup>1</sup> Die Gebühren für immatrikulierte Studierende der Studiengänge sowie der Studienprogramme zur Stufen- und Facherweiterung betragen Fr. 650.– pro Semester.
@@ -95,7 +99,7 @@ beschliesst:
 
 <sup>1</sup> Die Prüfungsgebühren betragen
 
-- a) für die Bachelorprüfung: Fr. 400.–;
+- a) \* für die Bachelor‑ oder Masterprüfung: Fr. 400.–;
 - b) für die Studienprogrammprüfung zur Stufen- oder Facherweiterung pro Fach: Fr. 200.–.
 
 <sup>2</sup> Im Wiederholungsfall wird die Hälfte der Gebühr gemäss Abs. 1 erhoben.
@@ -104,7 +108,7 @@ beschliesst:
 
 <sup>1</sup> Die Kanzleigebühren betragen für die Ausstellung von
 
-- a) \* Abschlussdiplomen (Bachelor und Stufen- oder Facherweiterung): Fr. 220.–;
+- a) \* Abschlussdiplomen (Bachelor, Master und Stufen- oder Facherweiterung): Fr. 220.–;
 - b) Ausbildungsbestätigungen: Fr. 150.–;
 - c) Duplikaten pro Stück: Fr. 50.–.
 
@@ -173,11 +177,9 @@ beschliesst:
 
 <sup>3</sup> Ab der zweiten Mahnung wird eine Mahngebühr von Fr. 20.– erhoben.
 
-# 7. Schlussbestimmung
+# 7. … \*
 
-###### § 21 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt am 1. August 2013 in Kraft.
+###### § 21 \* …
 
 GS 2013/040
 
@@ -193,6 +195,11 @@ GS 2013/040
 | 03.03.2015 | 01.08.2015 | § 5 | Titel geändert | GS 2015/008 |
 | 03.03.2015 | 01.08.2015 | § 5 Abs. 3 | eingefügt | GS 2015/008 |
 | 03.03.2015 | 01.08.2015 | § 12 Abs. 1, a) | geändert | GS 2015/008 |
+| 07.05.2024 | 01.01.2024 | § 7a | eingefügt | GS 2024/034 |
+| 07.05.2024 | 01.01.2024 | § 11 Abs. 1, a) | geändert | GS 2024/034 |
+| 07.05.2024 | 01.01.2024 | § 12 Abs. 1, a) | geändert | GS 2024/034 |
+| 07.05.2024 | 01.01.2024 | Titel 7. | aufgehoben | GS 2024/034 |
+| 07.05.2024 | 01.01.2024 | § 21 | aufgehoben | GS 2024/034 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -205,4 +212,9 @@ GS 2013/040
 | § 3 Abs. 1, b) | 01.07.2014 | 01.08.2014 | geändert | GS 2014/036 |
 | § 5 | 03.03.2015 | 01.08.2015 | Titel geändert | GS 2015/008 |
 | § 5 Abs. 3 | 03.03.2015 | 01.08.2015 | eingefügt | GS 2015/008 |
+| § 7a | 07.05.2024 | 01.01.2024 | eingefügt | GS 2024/034 |
+| § 11 Abs. 1, a) | 07.05.2024 | 01.01.2024 | geändert | GS 2024/034 |
 | § 12 Abs. 1, a) | 03.03.2015 | 01.08.2015 | geändert | GS 2015/008 |
+| § 12 Abs. 1, a) | 07.05.2024 | 01.01.2024 | geändert | GS 2024/034 |
+| Titel 7. | 07.05.2024 | 01.01.2024 | aufgehoben | GS 2024/034 |
+| § 21 | 07.05.2024 | 01.01.2024 | aufgehoben | GS 2024/034 |
