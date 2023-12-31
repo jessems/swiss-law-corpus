@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.110"
 title: "Regolamento di applicazione della legge edilizia"
 lang: "it"
-version: "2023-06-15"
-source: "https://www.lexfind.ch/tolv/230623/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233602/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20644"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 di applicazione della legge edilizia
 (RLE)
-del 9 dicembre 1992 (stato 15 giugno 2023)
+del 9 dicembre 1992 (stato 1° gennaio 2024)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge edilizia cantonale del 13 marzo 1991,
@@ -27,11 +27,20 @@ impedimento di diritto pubblico si oppone all’esecuzione dei lavori previsti.
 2La licenza non procura al suo titolare alcun diritto nuovo; esso non lo protegge in principio dalle
 conseguenze di un nuovo diritto, salvo che la legge disponga espressamente il contrario.
 Autorità competenti
-1La licenza edilizia è concessa dal Municipio, previo avviso dei Servizi generali del
-Art. 2
-Dipartimento del territorio (in seguito SG) ai sensi degli art. 3 e 7 LE nei casi previsti dalla
-legislazione di cui all’allegato 1.1
-2Ai Municipi è delegata la competenza di applicare le norme che la legge affida all'autorità cantonale
+1La licenza è concessa dal Municipio previo avviso cantonale ai sensi degli art. 3 cpv. 1
+Art. 21
+e 7 LE nei casi previsti dalla legislazione di cui all’allegato 1. L’avviso cantonale è emanato:
+a) dai Servizi generali per le domande di costruzione fuori zona edificabile e per le domande che
+comprendono una ponderazione degli interessi;
+b) dall’Ufficio delle domande di costruzione negli altri casi.
+2L’Ufficio delle domande di costruzione (UDC) cura l’allestimento e deve in particolare:
+a) gestire la procedura relativa alle domande di costruzione ai sensi della legislazione edilizia
+cantonale e federale;
+b) eliminare, dopo ponderazione e verifica della pratica da parte del servizio interessato, possibili
+contraddizioni che si dovessero riscontrare in tale ambito;
+c) non tenere in considerazione preavvisi sprovvisti di una sufficiente base legale;
+d) sottoporre la proposta di avviso cantonale ai Servizi generali.
+3Ai Municipi è delegata la competenza di applicare le norme che la legge affida all'autorità cantonale
 nelle materie indicate nell'allegato 2.
 Lavori non soggetti a licenza
 1Non soggiacciono a licenza edilizia:
@@ -52,7 +61,17 @@ g) la sistemazione di orti e giardini con le usuali attrezzature di arredo;
 h) gli scavi e colmate con materiale terroso per una confacente sistemazione del terreno fino
 all’altezza di m 1.00 e una superficie di mq 500, per un massimo di mc 200, nella zona
 edificabile secondo il piano regolatore approvato dal Consiglio di Stato;3
+Art. modificato dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 381; precedente modifica: BU 2007,
+70.
+2 Art. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+3 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
+1
+
+1
+
+705.110
 i)
+
 le costruzioni provvisorie, ossia le costruzioni destinate a soddisfare un bisogno contingente,
 la cui durata è prestabilita, come le baracche di cantiere per deposito materiali e attrezzi, le
 tende da circo e per manifestazioni;
@@ -63,19 +82,7 @@ il deposito di materiali inerti per un periodo non superiore a tre mesi, ritenut
 deposito non interessi biotopi protetti o degni di protezione e sia fuori dall'area forestale;
 m) gli impianti solari sufficientemente adattati ai tetti situati nelle zone edificabili e nelle zone
 agricole (art. 18a della legge federale sulla pianificazione del territorio del 22 giugno 1979);4
-Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-Art. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-3 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-4 Lett. reintrodotta dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282.
-1
-2
-
-1
-
-705.110
-n)
-
-gli impianti solari posati su tetti piani nelle zone di produzione intensiva di beni o servizi (art. 27
+n) gli impianti solari posati su tetti piani nelle zone di produzione intensiva di beni o servizi (art. 27
 cifra II del regolamento della legge sullo sviluppo territoriale del 20 dicembre 2011 e art. 18a
 della legge federale sulla pianificazione del territorio del 22 giugno 1979);5
 o) la sostituzione di serramenti posati su edifici abitativi dopo il 1° gennaio 1991, previo annuncio
@@ -116,30 +123,32 @@ piazzali per la vendita di automobili e di altri beni mobili;
 d) l'apertura di cave per l'estrazione di materiali di ogni genere, scavi e colmate;
 e) il deposito rifiuti, materiali e macchinari di qualsiasi natura;
 f) i campeggi;
-g) impianti per la telecomunicazione mobile e fissa senza filo e le loro modifiche ai sensi del
+
+Lett. reintrodotta dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282.
+Lett. introdotta dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282.
+6 Lett. introdotta dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
+7 Lett. modificata dal R 7.6.2023; in vigore dal 15.6.2023 - BU 2023, 244; precedente modifica: BU 2022,
+297.
+8 Art. introdotto dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282.
+4
+5
+
+2
+
+705.110
+g)
+h)
+
+impianti per la telecomunicazione mobile e fissa senza filo e le loro modifiche ai sensi del
 regolamento di applicazione dell’ordinanza federale sulla protezione da radiazioni non
 ionizzanti (RORNI);9
-h) la sostituzione di serramenti e la posa di impianti solari nei nuclei, nelle zone di protezione del
+la sostituzione di serramenti e la posa di impianti solari nei nuclei, nelle zone di protezione del
 paesaggio (art. 95 e seguenti della legge sullo sviluppo territoriale del 21 giugno 2011), nel
 Piano di utilizzazione cantonale dei paesaggi con edifici ed impianti protetti (PUC-PEIP), negli
 insediamenti elencati nell’inventario federale degli insediamenti svizzeri da proteggere
 d’importanza nazionale (ISOS) e nei perimetri di rispetto dei beni culturali (art. 22 legge sulla
 protezione dei beni culturali del 13 maggio 1997).10
 
-Lett. introdotta dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282.
-Lett. introdotta dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-7 Lett. modificata dal R 7.6.2023; in vigore dal 15.6.2023 - BU 2023, 244; precedente modifica: BU 2022,
-297.
-8 Art. introdotto dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282.
-9 Lett. introdotto dal R 26.6.2001; in vigore dal 3.7.2001 - BU 2001, 175.
-10 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedente modifica: BU 2014,
-282.
-5
-6
-
-2
-
-705.110
 a) procedura ordinaria
 1In quanto non siano esplicitamente soggette alla procedura della notifica (art. 6), tutti gli
 Art. 5
@@ -185,6 +194,18 @@ Municipio.
 2La domanda e i progetti devono essere firmati dalla persona che chiede la licenza, dal proprietario
 del fondo e dal progettista.
 b) contenuto
+Lett. introdotto dal R 26.6.2001; in vigore dal 3.7.2001 - BU 2001, 175.
+Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedente modifica: BU 2014,
+282.
+11 Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+12 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+9
+
+10
+
+3
+
+705.110
 Art. 9
 La domanda deve contenere:
 a) il nome e l’indirizzo della persona che chiede la licenza, del proprietario del fondo, del
@@ -199,24 +220,10 @@ h) il preventivo delle spese secondo le norme SIA;
 i)
 a seconda della natura dell’opera:
 – il calcolo particolareggiato degli indici d’occupazione e di sfruttamento;
-Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-13 Lett. modificata dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
-11
-12
-
-3
-
-705.110
-–
-–
-–
-–
-
-il calcolo dell’isolamento termico;
-il volume degli edifici o impianti;
-il modo di approvvigionamento idrico e di evacuazione delle acque di scarico;
-negli edifici o impianti artigianali o industriali, il numero delle persone che vi saranno
+– il calcolo dell’isolamento termico;
+– il volume degli edifici o impianti;
+– il modo di approvvigionamento idrico e di evacuazione delle acque di scarico;
+– negli edifici o impianti artigianali o industriali, il numero delle persone che vi saranno
 presumibilmente occupate;
 – gli atti richiesti da leggi speciali, in particolare l’esame dell’impatto sull’ambiente secondo la
 relativa ordinanza federale, le dichiarazioni inerenti le emissioni atmosferiche, le sostanze
@@ -254,6 +261,20 @@ natura e l'estensione delle opere oggetto della domanda.
 2Si possono prevedere soluzioni varianti o alternative.
 3L’autorità può all’occorrenza chiedere informazioni o completamenti; in casi particolari può essere
 chiesto anche l’allestimento di studi speciali, come perizie geologiche, di meccanica delle terre,
+Lett. modificata dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
+Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedenti modifiche: BU
+2006, 128; BU 2013, 391.
+15 Lett. modificata dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97.
+16 Lett. introdotta dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97.
+17 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedente modifica: BU 2016,
+334.
+18 Lett. modificata dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+13
+14
+
+4
+
+705.110
 idrografiche o del traffico, foniche e simili, o perizie sull’uso o sullo smaltimento di sostanze, prodotti
 o materiali potenzialmente pericolosi o nocivi per la salute.19
 4Eventuali contestazioni circa la necessità di allestire studi speciali o perizie ai sensi del cpv. 3 sono
@@ -265,19 +286,6 @@ a) la pianta di ogni piano, con le misure principali e la destinazione di ogni v
 b) una o più sezioni per ogni corpo dell'edificio, da cui si possa dedurre l'altezza dell'edificio e
 quella dei singoli piani, il livello del terreno naturale e quello delle strade pubbliche adiacenti;
 nelle sezioni devono inoltre chiaramente figurare eventuali sporgenze sull'area pubblica;
-14 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedenti modifiche: BU
-2006, 128; BU 2013, 391.
-15 Lett. modificata dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97.
-16 Lett. introdotta dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97.
-17 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedente modifica: BU 2016,
-334.
-18 Lett. modificata dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-19 Cpv. modificato dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 128.
-20 Cpv. introdotto dal R 22.8.2006; in vigore dal 25.8.2006 - BU 2006, 308.
-
-4
-
-705.110
 b1) per gli edifici;21
 c) l'indicazione del volume del materiale di scavo e/o delle demolizioni, del materiale riportato in
 loco e della destinazione del materiale esuberante;
@@ -321,7 +329,20 @@ c) per le canalizzazioni
 1I progetti delle canalizzazioni devono comprendere:
 Art. 13
 a) il piano di situazione (di regola in scala 1:500);
-b) le piante e il profilo longitudinale delle canalizzazioni, con i manufatti di trattamento delle acque,
+Cpv. modificato dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 128.
+Cpv. introdotto dal R 22.8.2006; in vigore dal 25.8.2006 - BU 2006, 308.
+21 Lett. introdotta dal R 7.11.2012; in vigore dal 9.11.2012 - BU 2012, 520.
+22 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
+23 Art. introdotto dal R 7.11.2012; in vigore dal 9.11.2012 - BU 2012, 520.
+19
+20
+
+5
+
+705.110
+b)
+
+le piante e il profilo longitudinale delle canalizzazioni, con i manufatti di trattamento delle acque,
 i pozzetti di raccolta e d'ispezione, i manufatti per lo smaltimento delle acque di scarico, le aree
 a dispersione superficiale, come pure il punto di allacciamento alla fognatura pubblica;
 c) i particolari costruttivi dei manufatti speciali di trattamento, evacuazione e smaltimento delle
@@ -334,28 +355,12 @@ d) per serbatoi di carburanti e oli combustibili
 1I progetti per la posa di serbatoi, impianti di deposito carburante, oli combustibili o altri
 Art. 14
 liquidi nocivi alle acque devono indicare:
-Lett. introdotta dal R 7.11.2012; in vigore dal 9.11.2012 - BU 2012, 520.
-Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-23 Art. introdotto dal R 7.11.2012; in vigore dal 9.11.2012 - BU 2012, 520.
-21
-22
-
-5
-
-705.110
-a)
-b)
-c)
-d)
-e)
-f)
-
-l'ubicazione esatta degli impianti di deposito, dei serbatoi e delle costruzioni adiacenti;
-il settore di protezione delle acque (S, A, B, C) in cui è ubicato il deposito o il serbatoio;
-la natura dei liquidi contenuti nell'impianto di deposito o nel serbatoio;
-la caratteristica degli impianti e dei serbatoi (capacità, tipo);
-le misure di prevenzione e di lotta contro gli incendi;
-una relazione tecnica che indichi:
+a) l'ubicazione esatta degli impianti di deposito, dei serbatoi e delle costruzioni adiacenti;
+b) il settore di protezione delle acque (S, A, B, C) in cui è ubicato il deposito o il serbatoio;
+c) la natura dei liquidi contenuti nell'impianto di deposito o nel serbatoio;
+d) la caratteristica degli impianti e dei serbatoi (capacità, tipo);
+e) le misure di prevenzione e di lotta contro gli incendi;
+f) una relazione tecnica che indichi:
 - le misure di protezione contro l'inquinamento delle acque;
 - vasche di contenimento, vaschette, sistemi di sicurezza e di allarme, tipo di rivestimento,
 misure di protezione contro la corrosione, ecc.;
@@ -392,7 +397,18 @@ g) il termine per le opposizioni.
 fuori delle zone edificabili è pure dato avviso nel Foglio ufficiale.26
 3La pubblicazione non può avvenire prima che le mutazioni dei luoghi conseguenti all'opera siano
 state adeguatamente indicate sul terreno con picchetti e modine.
+
+Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+26 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+24
+25
+
+6
+
+705.110
 4Per i lavori soggetti alla procedura della notifica non è richiesta la pubblicazione nel Foglio ufficiale;
+
 il Municipio può altresì prescindere dalla pubblicazione negli albi comunali e dall'avviso ai vicini se
 è escluso il coinvolgimento di interessi pubblici o privati particolari.
 Trasmissione atti al Dipartimento
@@ -404,20 +420,7 @@ pacco iscritto.27
 l’utilizzo dell’applicativo GIPE (gestione informatizzata delle procedure edilizie). Per il termine di
 trenta giorni di cui all’art. 7 cpv. 1 LE fa comunque stato la ricezione degli atti trasmessi per via
 postale.28
-
-Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-26 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-27 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-28 Cpv. introdotto dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-24
-25
-
-6
-
-705.110
 2Entro cinque giorni al più tardi dalla scadenza del termine di pubblicazione, il sindaco o altra
-
 persona incaricata dal Municipio informa l’UDC, per lettera raccomandata, se sono o non sono
 pervenute opposizioni; delle opposizioni pervenute viene allegata copia con eventuali
 osservazioni.29
@@ -456,6 +459,20 @@ rumori, come pure sulle modalità d’uso o di smaltimento di sostanze, material
 potenzialmente pericolosi o nocivi per la salute.
 3L’impresa di costruzione esecutrice dei lavori è tenuta a far sì che sul cantiere venga installata e
 mantenuta durante tutto il periodo d’esecuzione dei lavori una tavola di dimensioni non inferiori a
+Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
+Cpv. introdotto dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
+29 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
+30 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
+31 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+32 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+33 Art. modificato dal R 30.3.2010; in vigore dal 2.4.2010 - BU 2010, 133; precedente modifica: BU 2006,
+128.
+27
+28
+
+7
+
+705.110
 metri 1 di larghezza e metri 0.5 di altezza, collocata in luogo ben visibile entro cinque giorni dall’inizio
 dei lavori. Tanto la tavola quanto il sistema di sostegno dovranno essere eseguiti con materiali di
 adeguata resistenza e di decoroso aspetto. La tavola dovrà recare impresse a colori indelebili la
@@ -469,19 +486,6 @@ vicine; oppure
 d) sono state gettate le fondamenta dell’edificio o impianto.
 5Trascorso il periodo di due anni senza che i lavori siano stati iniziati, il permesso non può più essere
 utilizzato prima dell’ottenimento del rinnovo (art. 14 LE).
-
-Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-31 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-32 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-33 Art. modificato dal R 30.3.2010; in vigore dal 2.4.2010 - BU 2010, 133; precedente modifica: BU 2006,
-128.
-29
-30
-
-7
-
-705.110
 b) revoca
 1Il permesso può essere revocato, previa diffida, se i lavori non vengono proseguiti nei
 Art. 24
@@ -523,6 +527,18 @@ Tasse e spese
 Art. 29
 Per la concessione della licenza di costruzione non si possono prelevare tasse e spese
 oltre quelle stabilite dall'art. 19 LE; è riservato il prelevamento di tasse previste da leggi speciali.
+Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+Art. modificato dal R 4.3.1998; in vigore dal 10.3.1998 - BU 1998, 65; introdotto dal R 13.11.1996 - BU
+1996, 377.
+36 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
+37 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
+34
+35
+
+8
+
+705.110
+
 CAPITOLO II
 Norme edilizie generali
 Sicurezza e igiene degli edifici e impianti
@@ -536,21 +552,9 @@ professionisti della strada (VSS).
 2L'altezza, il volume, l'insolazione, l'illuminazione, l'aerazione, l'isolamento termico e fonico dei locali
 destinati all'abitazione e al lavoro devono corrispondere alle esigenze dell'igiene, tenuto conto delle
 condizioni locali.
-Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Art. modificato dal R 4.3.1998; in vigore dal 10.3.1998 - BU 1998, 65; introdotto dal R 13.11.1996 - BU
-1996, 377.
-36 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-37 Cpv. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-34
-35
-
-8
-
-705.110
 3Devono inoltre essere ossequiate le disposizioni speciali, in particolare della legislazione sulla
 protezione dell'ambiente e delle acque, della legislazione sanitaria, del lavoro, della polizia del fuoco,
 della prevenzione degli infortuni e del risparmio energetico.
-
 Sicurezza sui cantieri
 Art. 31
 Oltre ai provvedimenti di sicurezza per gli addetti ai lavori prescritti dalla legislazione
@@ -590,6 +594,19 @@ c) superficie di cabina troppo ampia rispetto alla portata (n. 38);
 d) cabina senza porte (n. 40);
 e) nessuna o inadeguata illuminazione di emergenza nella cabina (n. 46);
 f) nessuno o inadeguati ammortizzatori (n. 56);
+Art. abrogato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+Art. abrogato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 147; precedente modifica: BU 2007,
+70.
+40 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+41 Nota marginale modificata dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
+42 Art. modificato dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282; precedenti modifiche: BU 2006,
+28; BU 2013, 391.
+38
+39
+
+9
+
+705.110
 g) nessuno o inadeguato dispositivo di allarme (n. 71).
 4Il rispetto di tali requisiti dev’essere certificato da un installatore che soddisfi gli obblighi di cui al
 punto 2 degli allegati 8, 9 o 10 dell’ordinanza oppure da un ente accreditato presso il Servizio di
@@ -604,22 +621,7 @@ quiete dai rumori:
 a) le macchine impiegate nelle costruzioni devono di regola essere azionate elettricamente; nelle
 vicinanze di ospedali, asili, scuole, istituti scientifici, chiese e cimiteri, possono essere usate
 altre macchine solo quando l'impiego dell'elettricità non è ragionevolmente esigibile;
-Art. abrogato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-Art. abrogato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 147; precedente modifica: BU 2007,
-70.
-40 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-41 Nota marginale modificata dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
-42 Art. modificato dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282; precedenti modifiche: BU 2006,
-28; BU 2013, 391.
-38
-39
-
-9
-
-705.110
-b)
-
-i lavori rumorosi, come la lavorazione del legno o dei metalli, devono essere fatti di norma in
+b) i lavori rumorosi, come la lavorazione del legno o dei metalli, devono essere fatti di norma in
 baracche o locali chiusi;
 c) l'uso di battipali e l'infissione di palancole di ferro sono ammessi solo allorché altri sistemi non
 sono possibili o la loro spesa risulti sproporzionata.
@@ -646,17 +648,27 @@ sotterranei, non accessibili al pubblico e che non servono per il lavoro.
 2Nell'indice di occupazione non vengono computati i balconi non calcolati nella distanza dal confine.
 3Per il computo della superficie utile lorda, edificabile e edificata, lo spessore dei muri perimetrali
 con isolamento termico dei nuovi edifici è considerato nella misura di 35 centimetri al massimo.44
-4Il bonus sulla superficie utile lorda ai sensi dell’art. 40a cpv. 3 della legge, è concesso soltanto per
+4Il bonus sulla superficie utile lorda ai sensi dell’art. 40a cpv. 3 della legge è concesso soltanto per
 la realizzazione di nuovi edifici certificati almeno con la classe AB secondo la Certificazione
-energetica cantonale degli edifici (CECE) ai sensi dell’art. 36 del Regolamento sull’utilizzazione
-dell’energia o che hanno ottenuto un certificato provvisorio Minergie-P. Nell’ambito della
-ristrutturazione di edifici esistenti è sufficiente una certificazione CECE di classe BB oppure un
-certificato provvisorio Minergie. In ogni caso, la certificazione CECE o il certificato provvisorio
-Minergie devono essere prodotti assieme alla domanda di costruzione.45
+energetica cantonale degli edifici (CECE) o che hanno ottenuto un certificato provvisorio MinergieP. Nell’ambito della ristrutturazione di edifici esistenti è sufficiente una certificazione CECE di classe
+BB oppure un certificato provvisorio Minergie. In ogni caso, la certificazione CECE o il certificato
+provvisorio Minergie devono essere prodotti assieme alla domanda di costruzione.45
 Registri degli indici
 Art. 40a46 I Comuni esercitano il controllo delle quantità edificatorie tramite un registro ufficiale
 allestito secondo i disposti dell'art. 38b) della Legge edilizia.
 Modo di misurare le distanze
+
+Art. abrogato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 147; precedente modifica: BU 2011,
+648.
+44 Cpv. introdotto dalla L 14.12.2010; in vigore dal 1.1.2011 - BU 2010, 535.
+45 Cpv. modificato dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 389; precedente modifica: BU 2010,
+535.
+46 Art. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
+43
+
+10
+
+705.110
 1La distanza è misurata nel punto in cui l'edificio o l'impianto più si avvicina al confine,
 Art. 41
 dall'estremità dei corpi sporgenti, escluse le gronde e i balconi che hanno una sporgenza fino a m
@@ -664,6 +676,7 @@ dall'estremità dei corpi sporgenti, escluse le gronde e i balconi che hanno una
 2Se i confini sono irregolari si può prendere una distanza media.
 3I balconi chiusi ai lati sono considerati come corpi sporgenti, indipendentemente dalla loro
 larghezza.
+
 Edifici e impianti sotterranei
 1Se il regolamento edilizio o il piano regolatore non dispongano altrimenti, le distanze dal
 Art. 42
@@ -675,219 +688,21 @@ Art. 43
 
 Gli attici sono computati nell'altezza degli edifici.
 
-Art. abrogato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 147; precedente modifica: BU 2011,
-648.
-44 Cpv. introdotto dalla L 14.12.2010; in vigore dal 1.1.2011 - BU 2010, 535.
-45 Cpv. introdotto dalla L 14.12.2010; in vigore dal 1.1.2011 - BU 2010, 535.
-46 Art. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
-43
-
-10
-
-705.110
 Numero dei piani
 Art. 44
 I piani semi-interrati, sporgenti più di m 1.50 dal terreno sistemato almeno su una
 facciata, e sottotetti sono computati come piano quando la loro superficie supera i due terzi della
 superficie di un piano intero.
 CAPITOLO IV
-Polizia del fuoco
-Competenze:
-a) Municipi
-Art. 44a47 1In qualità di autorità di protezione antincendio il Municipio vigila sul rispetto delle
-prescrizioni di protezione antincendio.
-2In particolare esso:
-a) ai fini del rilascio delle licenze edilizie verifica dal profilo formale gli attestati di conformità
-progettuale antincendio allestiti dai tecnici riconosciuti di cui all’art. 44bbis; in questo contesto
-esso può chiedere chiarimenti, esigere complementi e, in casi di gravi mancanze, rifiutare un
-documento;
-b) effettua, a scadenze regolari, controlli sul rispetto delle prescrizioni, sull’efficienza e sul
-funzionamento dei dispositivi antincendio, esigendo, se del caso, i provvedimenti necessari al
-ripristino della situazione legale;
-c) riceve il certificato di collaudo ai sensi dell’art. 44e ai fini del rilascio del permesso di abitabilità
-(art. 49 cpv. 2 LE).
-3…48
-4Le spese per le consulenze e i controlli supplementari e/o successivi alla prima verifica sono a
-carico dell’istante conformemente all’art. 19 cpv. 2 della legge.
-b) Commissione cantonale per la protezione antincendio
-Art. 44b49 1La Commissione cantonale per la protezione antincendio (in seguito CCPA) è nominata
-dal Consiglio di Stato per un periodo di quattro anni ed è composta da un presidente e otto membri
-rappresentanti dei seguenti enti o associazioni:
-–
-Associazione Svizzera d’Assicurazioni;
-–
-Associazione Tecnici Riconosciuti Antincendio;
-–
-Federazione cantonale ticinese dei corpi pompieri;
-–
-Società Svizzera Specialisti per la Protezione antincendio e per la Sicurezza;
-–
-Scuola Universitaria Professionale della Svizzera Italiana;
-–
-Conferenza delle Associazioni Tecniche del Cantone Ticino;
-–
-Comuni.
-Della stessa possono inoltre far parte rappresentanti del Dipartimento del territorio e del
-Dipartimento delle finanze e dell’economia.
-2In seduta plenaria la CCPA:
-a) designa al suo interno i rappresentanti cantonali nei gremi specialistici federali e
-intercantonali;
-b) costituisce una sottocommissione tecnica e una giuridica, nonché eventuali gruppi di lavoro su
-temi particolari;
-c) decide su tutte le questioni in materia di protezione antincendio di competenza cantonale che
-non sono espressamente attribuite alle sottocommissioni.
-3La sottocommissione tecnica:
-a) …;50
-b) promuove e coordina la formazione nell’ambito della protezione antincendio;
-c) formula pareri su questioni di natura tecnica attinenti alla protezione antincendio.
-Alle sedute della sottocommissione tecnica partecipa di diritto il Delegato cantonale per la polizia
-del fuoco.
-4La sottocommissione giuridica:
-a) emana direttive e raccomandazioni sentendo la sottocommissione tecnica;
-Art. modificato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208; precedenti modifiche: BU 1996,
-377; BU 2012, 97.
-48 Cpv. abrogato dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-49 Art. modificato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208; precedenti modifiche: BU 1996,
-377; BU 2007, 70; BU 2012, 97.
-50 Lett. abrogata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-47
+…47
+Art. 44a-44i
 
-11
-
-705.110
-b)
-
-decide l’iscrizione dei tecnici riconosciuti ai sensi dell’art. 44bbis in un apposito elenco, cura la
-tenuta a giorno del medesimo e provvede alle necessarie pubblicazioni;
-c) coadiuva l’autorità cantonale nelle tematiche attinenti alla protezione antincendio e nei compiti
-di vigilanza di cui all’art. 48 della legge per quanto attiene la protezione antincendio.
-5Le spese per perizie o verifiche supplementari o particolari eseguite dalla CCPA sono a carico
-dell’istante conformemente all’art. 19 cpv. 2 della legge. Esse sono prelevate dal Municipio e
-successivamente accreditate al Cantone sul conto Stato-Comune a cura della stessa CCPA.
-c) Tecnico riconosciuto
-1Dispongono della qualifica di tecnico riconosciuto ai sensi dell’art. 41d LE gli
-Art. 44bbis51
-ingegneri ed architetti abilitati alla professione giusta l’art. 5 cpv. 1 della legge cantonale
-sull’esercizio delle professioni di ingegnere e di architetto del 24 marzo 2004, che esercitano da
-almeno tre anni nel campo dell’edilizia e che sono in possesso del diploma CFPA e del certificato di
-specialista antincendio rilasciato da un ente accreditato secondo le norme SN EN ISO/IEC 17024 o
-di esperto antincendio rilasciato dall’Associazione degli istituti cantonali di assicurazione antincendio
-AICAA.
-2Per gli edifici e gli impianti che non figurano nell’allegato 3 è richiesta la qualifica di tecnico
-riconosciuto in possesso di entrambi i certificati di specialista antincendio rilasciato da un ente
-accreditato secondo le norme SN EN ISO/IEC 17024 e di esperto antincendio AICAA.
-3Il tecnico riconosciuto:
-–
-esamina i documenti concernenti la protezione antincendio e certifica al Municipio, mediante
-apposito attestato di conformità, la loro completezza, tracciabilità e plausibilità;
-–
-allestisce i certificati di collaudo, preavvisando al Municipio il rilascio del permesso di
-occupazione/messa in esercizio;
-–
-elabora le perizie di valutazione del rischio d’incendio.
-Esso non può essere attivo su oggetti per i quali è già coinvolto quale proprietario o istante.52
-4Il tecnico riconosciuto è responsabile personalmente per la redazione dei documenti di sua
-competenza.
-d) Garante della qualità
-1Il garante della qualità ai sensi delle prescrizioni antincendio assicura la qualità dei
-Art. 44bter53
-lavori durante la progettazione, il concorso d’appalto e la realizzazione di tutte le misure della
-protezione antincendio costruttiva, tecnica, organizzativa e difensiva.
-2In particolare esso:
-a) è responsabile della preparazione di tutti i documenti relativi alla protezione antincendio;
-b) prima del rilascio del certificato di collaudo, conferma al tecnico riconosciuto, con una
-dichiarazione di concordanza, la completa e ineccepibile attuazione di tutte le misure
-antincendio pianificate e richieste;
-c) svolge altri compiti particolari ad esso attribuiti dalle prescrizioni antincendio.
-3I requisiti richiesti per il ruolo di garante della qualità sono disciplinati dalle prescrizioni antincendio.
-4In ogni procedura il ruolo del garante della qualità può essere svolto dal tecnico riconosciuto
-chiamato a rilasciare i documenti di cui agli art. 44d e 44e.
-Norme tecniche applicabili
-Art. 44c54 1Sono applicabili le prescrizioni di protezione antincendio dichiarate vincolanti nel settore
-specifico dal concordato intercantonale concernente l’eliminazione degli ostacoli tecnici al
-commercio del 23 ottobre 1998 (CIOTC). Nei campi specifici, sono pure applicabili le normative
-emanate da associazioni professionali dichiarate vincolanti dalla AICAA.
-2In caso di contrasto fra diverse norme e direttive tecniche, fa stato quella che offre il maggior grado
-di sicurezza. In caso di contestazione la CCPA decide in merito, sentite le parti, entro 30 giorni.
-3…
-Attestato di conformità
-
-Art. introdotto dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
-Cpv. modificato dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-53 Art. introdotto dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
-54 Art. modificato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208; precedenti modifiche: BU 1996,
-377; BU 2002, 335; BU 2007, 70; BU 2012, 97.
-51
-52
-
-12
-
-705.110
-Art. 44d55 1L’attestato di conformità con le prescrizioni antincendio deve far parte della
-documentazione presentata al momento dell’inoltro della domanda di costruzione relativa agli edifici
-e impianti di cui all’allegato 4 del presente regolamento.
-2Tale documento, rilasciato da un tecnico riconosciuto ai sensi dell’art. 44bbis, deve attestare la
-conformità del progetto con le norme tecniche vigenti, nonché la completezza, la tracciabilità e la
-plausibilità dei concetti antincendio rilevanti e delle comprove.
-Certificato di collaudo
-Art. 44e56 1Prima dell’occupazione di ogni edificio o della messa in esercizio di ogni impianto, il
-Municipio deve richiedere al proprietario di certificare che l’edificio o l’impianto è stato realizzato
-secondo le prescrizioni antincendio.
-2Il certificato di collaudo deve essere sottoscritto da un tecnico riconosciuto nel campo specifico
-della polizia del fuoco, secondo le competenze stabilite dall’art. 44bbis RLE. Il Municipio procede ad
-un controllo formale del documento.57
-3Per edifici ed impianti dove è obbligatoria l’installazione di un impianto rivelazione incendio o
-sprinkler il tecnico riconosciuto, prima di rilasciare il certificato di collaudo antincendio, deve essere
-in possesso del rapporto di collaudo di prima ispezione di detti impianti.
-4Nel caso di edifici e impianti di cui all’art. 44d il Municipio deve trasmettere al Dipartimento copia
-del certificato di collaudo.
-Manutenzione/controlli
-Art. 44f58 1Il proprietario dell’edificio e dell’impianto deve mantenere costantemente efficienti i
-dispositivi e gli attrezzi per la prevenzione e la sicurezza contro gli incendi.
-2In particolare egli provvede affinché ditte abilitate secondo la norma ISO/IEC 17020 effettuino
-controlli periodici delle apparecchiature tecniche per la prevenzione contro gli incendi, imposte dalle
-normative in vigore.
-3Per la pulizia e il controllo degli impianti calorici a combustione sono applicabili le norme dello
-specifico regolamento.59
-Edifici ed impianti esistenti ad uso collettivo
-Art. 44g60 1Il proprietario degli edifici e impianti di cui all’art. 44d, realizzati prima dell’1.1.1997, che
-costituiscono un reale pericolo per le cose e le persone secondo il diritto precedente, deve adattare
-i medesimi secondo un concetto di protezione che renda accettabile il rischio residuo.
-2Il Municipio può concedere esenzioni all’adeguamento unicamente sulla base di una perizia che
-certifichi che il rischio residuo presente sia accettabile.
-3Il Municipio, nel caso di interventi parziali su edifici esistenti, previa presentazione da parte del
-proprietario di una perizia che certifichi che il rischio residuo presente risulta accettabile, può
-esentare dall’adeguamento la parte di edificio non oggetto dell’intervento.
-Art. 44h
-Art. 44i
-
-…61
-…62
-Capitolo IVa63
+…48
+CAPITOLO IVa49
 Abitazioni secondarie
 
-Art. modificato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208; precedenti modifiche: BU 1996,
-377; BU 2007, 70; BU 2012, 97.
-56 Art. modificato dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97; precedente modifica: BU 1996,
-377.
-57 Cpv. modificato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
-58 Art. modificato dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97; precedente modifica: BU 1996,
-377.
-59 Cpv. introdotto dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
-60 Art. modificato dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97; precedente modifica: BU 1996,
-377.
-61 Art. abrogato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208; precedenti modifiche: BU 1996,
-377; BU 2012, 97.
-62 Art. abrogato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208; precedenti modifiche: BU 2002,
-335; BU 2012, 97.
-63 Capitolo introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
-55
-
-13
-
-705.110
 Competenze
-Art. 44l64 1I municipi sono competenti per l’applicazione della legge federale sulle abitazioni
+Art. 44l50 1I municipi sono competenti per l’applicazione della legge federale sulle abitazioni
 secondarie del 20 marzo 2015 (LASec) nell’ambito della procedura di rilascio della licenza edilizia,
 riservato il cpv. 2.
 2La Sezione dello sviluppo territoriale attesta l’adempimento dei presupposti di cui all’art. 9 LASec
@@ -901,13 +716,26 @@ procedure edilizie essa è esercitata secondo i disposti dell’art. 52.
 5L’Ufficio del registro fondiario notifica al Municipio le iscrizioni ai sensi dell’art. 16 cpv. 2 LASec con
 i dati dell’acquirente conformemente all’art. 970 cpv. 2 del Codice civile svizzero.
 Nuove abitazioni secondarie in edifici protetti o tipici del sito
-Art. 44m65 1Ai sensi dell’art. 9 LASec sono protetti tutti gli edifici tutelati quali beni culturali cantonali
+Art. 44m51 1Ai sensi dell’art. 9 LASec sono protetti tutti gli edifici tutelati quali beni culturali cantonali
 o locali in base alla legge sulla protezione dei beni culturali del 13 maggio 1997.
 2Per edifici tipici ai sensi dell’art. 9 cpv. 1 LASec e dell’art. 6 cpv. 1 dell’ordinanza sulle abitazioni
 secondarie del 4 dicembre 2015 (OASec) si intendono le costruzioni tradizionali meritevoli di essere
 conservate nella loro identità in quanto, per tipologia costruttiva, caratteristiche architettoniche,
 materiali e posizione nel tessuto insediativo, contribuiscono in maniera essenziale a determinare e
 a qualificare il carattere del sito in cui si collocano.
+
+Capitolo abrogato dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2024, 357.
+Art. abrogati dal R 6.12.2023; in vigore dal 1.1.2024 - BU 2024, 357; precedenti modifiche: BU 1996,
+377; BU 2002, 355; BU 2007, 70; BU 2012, 97; BU 2015, 208; BU 2017, 174.
+49 Capitolo introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
+50 Art. introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
+51 Art. introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
+47
+48
+
+11
+
+705.110
 3La tipicità e la relazione dell’edificio rispetto al sito è verificata nell’ambito della procedura edilizia.
 A tale scopo l’istante è tenuto a produrre la documentazione (rapporto, piani, fotografie) che
 descriva:
@@ -915,6 +743,7 @@ a) le caratteristiche e il valore dell’insediamento in cui si colloca l’edif
 b) l’edificio stesso, la sua tipologia costruttiva, le caratteristiche architettoniche, il suo stato di
 conservazione;
 c) le relazioni tra l’edificio, gli spazi liberi e le altre costruzioni presenti nei suoi dintorni.
+
 CAPITOLO V
 Opere abusive e contravvenzioni
 Opere abusive
@@ -939,22 +768,11 @@ Art. 46
 Le violazioni formali della legge sono sanate mediante licenza posteriore, riservata la
 procedura di contravvenzione.
 c) violazioni materiali
-
-64
-65
-
-14
-
-Art. introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
-Art. introdotto dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334.
-
-705.110
 1Prima di ordinare la demolizione o la rettifica di edifici o impianti fuori delle zone
 Art. 47
 edificabili il Municipio deve chiedere l'avviso al Dipartimento; l'avviso riguarda il diritto di competenza
 cantonale.
 2La demolizione non esclude la procedura di contravvenzione.
-
 d) richiesta di aiuto
 Art. 48
 Il Municipio può chiedere l'intervento della polizia cantonale quando, in determinati casi,
@@ -968,15 +786,23 @@ modificate per accordo delle parti, nemmeno col consenso dell'autorità, tranne 
 espressamente previsti dalla legge, dai piani o dai regolamenti.
 2Le restrizioni di diritto pubblico sussistono anche senza iscrizione nel registro fondiario.
 Ritrovamenti archeologici
-Art. 5066 Chiunque, scavando nel proprio terreno o nell’altrui terreno, scopre oggetti archeologici,
+Art. 5052 Chiunque, scavando nel proprio terreno o nell’altrui terreno, scopre oggetti archeologici,
 reliquie o altre costruzioni antiche, deve sospendere lo scavo, provvedere perché nessuno
 manometta i ritrovamenti e darne immediata notizia al Municipio e all’Ufficio dei beni culturali.
 Notifica delle decisioni al Dipartimento
-Art. 5167 Tutte le decisioni di concessione della licenza edilizia, siano esse nella forma della
+
+52
+
+12
+
+Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
+
+705.110
+Art. 5153 Tutte le decisioni di concessione della licenza edilizia, siano esse nella forma della
 procedura ordinaria (art. 4 ss. LE), di sospensione lavori (art. 42 cpv. 1 LE), di demolizione (art. 43
 LE) e di sanzione pecuniaria (art. 44 LE) devono essere notificate anche all’UDC.
 Vidimazione dei piani
-Art. 51a68 Nell’ambito delle procedure riguardanti edifici o impianti situati fuori zona edificabile,
+Art. 51a54 Nell’ambito delle procedure riguardanti edifici o impianti situati fuori zona edificabile,
 l’UDC vidima con un timbro i piani della domanda di costruzione che sono stati oggetto di un esame
 sfociato in un preavviso favorevole.
 Vigilanza
@@ -984,7 +810,7 @@ Art. 52
 Il Dipartimento vigila sull'osservanza della legge nei Comuni, facendone rapporto al
 Consiglio di Stato nei casi in cui si giustifichi l'intervento d'ufficio previsto dall'art. 48 cpv. 2 LE.
 Prestazioni del Dipartimento ai Comuni
-Art. 52a69 1Le prestazioni fornite dal Dipartimento o dai suoi servizi a favore dei Comuni
+Art. 52a55 1Le prestazioni fornite dal Dipartimento o dai suoi servizi a favore dei Comuni
 conformemente all’art. 3 cpv. 2 della legge sono remunerate in funzione della classe di stipendio dei
 funzionari coinvolti e secondo il seguente tariffario:
 Classe stipendio
@@ -999,36 +825,35 @@ fr. 122.-2I Comuni richiedenti sono inoltre tenuti a rifondere al Dipartimento l
 trasferte ed altri costi.
 3Le tasse e le spese di cui al presente articolo sono addebitate direttamente sul conto StatoComune.
 Tassa per l’esame delle notifiche
-
-Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70.
-Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70; precedente modifica: BU 1996,
-377.
-68 Art. introdotto dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-69 Art. introdotto dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
-66
-67
-
-15
-
-705.110
-Art. 52b70 1Per l’esame delle notifiche ai sensi dell’art. 6 cpv. 2 la tassa cantonale ammonta a fr.
+Art. 52b56 1Per l’esame delle notifiche ai sensi dell’art. 6 cpv. 2 la tassa cantonale ammonta a fr.
 50.-- per ogni preavviso.
 2Essa è prelevata dal Municipio ed è successivamente accreditata al Cantone sul conto StatoComune a cura del servizio cantonale che ha rilasciato il preavviso.
+Rappresentanza
+Art. 52c57 L’UDC rappresenta il Cantone per tutto quanto attiene la gestione di procedure edilizie
+secondo la legislazione edilizia cantonale e federale, incluse le relative vertenze.
 Disposizioni finali
 1Il regolamento di applicazione della legge edilizia, del 22 gennaio 1974 è abrogato.
 Art. 53
 2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra
 in vigore il 1° gennaio 1993.
 Pubblicato nel BU 1993, 10.
-Allegato 171
+Allegato 158
 Elenco della legislazione che prevede competenze cantonali
-1. - Legge federale sulla pianificazione del territorio (LPT) del 22 giugno 1979: art. 24/25 cpv. 1:
-edifici e impianti fuori delle zone edificabili;
-- Ordinanza federale sulla pianificazione del territorio (OPT) del 2 ottobre 1989;
-- Legge cantonale di applicazione della Legge federale sulla pianificazione del territorio;
-- Regolamento della Legge cantonale di applicazione della legge federale sulla pianificazione
-del territorio;
-2. -
+
+Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 70; precedente modifica: BU 1996,
+377.
+54 Art. introdotto dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
+55 Art. introdotto dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
+56 Art. introdotto dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
+57 Art. introdotto dal R 13.12.2023; in vigore dal 1.1.2024 - BU 2023, 381.
+58 Allegato modificato dal R 26.6.2001; in vigore dal 3.7.2001 - BU 2001, 175; precedente modifica: BU
+1996, 384.
+53
+
+13
+
+705.110
+1. 2. -
 
 Legge federale sulla protezione dell'ambiente (LPA) del 7 ottobre 1983: art. 9 esame
 dell'impatto sull'ambiente;
@@ -1068,23 +893,22 @@ Legge cantonale d'applicazione della Legge federale 11.10.1902-13.3.1903, del 26
 Legge federale sulla protezione delle acque (LPAc) del 24 gennaio 1991;
 Ordinanza federale generale sulla protezione delle acque (OGen) del 19 giugno 1972;
 Ordinanza federale sull'immissione delle acque di rifiuto dell'8 dicembre 1975;
-
-Art. introdotto dal R 17.9.2013; in vigore dal 1.1.2014 - BU 2013, 391.
-Allegato modificato dal R 26.6.2001; in vigore dal 3.7.2001 - BU 2001, 175; precedente modifica: BU
-1996, 384.
-
-70
-71
-
-16
-
-705.110
-6. 7. -
-
 Ordinanza federale contro l'inquinamento delle acque con liquidi nocivi (Oliq) del 28
 settembre 1981;
 Legge cantonale di applicazione della LF sulla protezione delle acque dall'inquinamento, del
 2 aprile 1975: art. 80 ogni intervento che possa avere effetto sulle acque;
+
+6. 7. -
+
+14
+
+Legge federale sulla pianificazione del territorio (LPT) del 22 giugno 1979: art. 24/25 cpv. 1:
+edifici e impianti fuori delle zone edificabili;
+Ordinanza federale sulla pianificazione del territorio (OPT) del 2 ottobre 1989;
+Legge cantonale di applicazione della Legge federale sulla pianificazione del territorio;
+Regolamento della Legge cantonale di applicazione della legge federale sulla pianificazione
+del territorio;
+
 Ordinanza federale sul rilascio della concessione agli impianti di trasporto a fune dell'8
 novembre 1978;
 Ordinanza federale sulle funivie esenti dalla concessione federale e le sciovie del 22 marzo
@@ -1100,6 +924,7 @@ Legge di applicazione della legge federale sulla protezione degli animali del 10
 Regolamento di applicazione della legge cantonale sulla protezione degli animali del 30
 giugno 1987 (RL 482.110);
 
+705.110
 8. -
 
 Legge sull'organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura
@@ -1160,11 +985,9 @@ Legge sui cinematografi del 26.5.1986: art. 1;
 
 Legge sul raggruppamento e la permuta dei terreni, del 23 novembre 1970 (RL 702.100):
 art. 6: modificazioni dello stato fisico dei fondi nel periodo intercorrente fra l'approvazione
-17
-
-705.110
 del progetto di massima e la definitiva approvazione del nuovo riparto dei fondi; art. 79:
 rimborso sussidi;
+
 18. -
 
 Legge cantonale di applicazione, della Legge federale sull'edilizia di protezione civile, del 7
@@ -1193,24 +1016,24 @@ Regolamento sull'igiene delle acque balneabili del 13.4.1994: art. 8, piscine co
 22. -
 
 Legge federale sulle strade nazionali dell'8 marzo 1960;
-Legge cantonale di applicazione della Legge federale sulle strade nazionali;
-Legge sulle strade del 23 marzo 1983;
+15
 
+705.110
 23. -
 
+Legge cantonale di applicazione della Legge federale sulle strade nazionali;
+Legge sulle strade del 23 marzo 1983;
 Legge federale sul lavoro nell'industria, nell'artigianato e nel commercio del 13 marzo 1964
 (RS 822.11);
 Legge cantonale sul lavoro dell'11 novembre 1968 (RL 841.100).
 
--
-
-Allegato 272
+Allegato 259
 Elenco delle competenze delegate ai Municipi
 a) applicazione della legge federale sulle abitazioni secondarie (LASec) del 20 marzo 2015,
 riservato l’art. 44l;
 b) applicazione dell’art. 6 della legge sul raggruppamento e la permuta dei terreni del 23 novembre
 1970, previo avviso del geometra assuntore.
-Allegato 373
+Allegato 360
 Edifici e impianti che non richiedono la qualifica di tecnico riconosciuto in possesso di
 entrambi i certificati di specialista antincendio rilasciato da un ente accreditato secondo le
 norme SN EN ISO/IEC 17024 e di esperto antincendio AICAA
@@ -1227,25 +1050,12 @@ c) negozi sino a 1200 mq e con capienza massima di 100 persone;
 d) ristoranti e edifici/impianti con locali con capienza massima di 100 persone;
 e) scuole, asili, sale multiuso con locali con capienza massima di 100 persone;
 f) edifici amministrativi con superficie complessiva massima di 600 mq;
-Allegato modificato dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334; precedente modifica: BU
-2012, 616.
-73 Allegato modificato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208; precedente modifica: BU
-1996, 384.
-72
-
-18
-
-705.110
-g)
-h)
-i)
-
-attività di alloggio limitatamente al tipo b ai sensi dell’art. 13 cpv. 2 della Norma antincendio
+g) attività di alloggio limitatamente al tipo b ai sensi dell’art. 13 cpv. 2 della Norma antincendio
 AICAA 2015;
-edifici abitativi;
+h) edifici abitativi;
+i)
 edifici in legno, solo se a destinazione abitativa.
-
-Allegato 474
+Allegato 461
 Edifici e impianti che richiedono la presentazione di un attestato di conformità antincendio
 in base all’art. 44d
 1) Edifici e impianti ad uso collettivo, quali ad esempio esercizi alberghieri e di ristorazione ai sensi
@@ -1259,8 +1069,11 @@ metri), edifici amministrativi con una superficie complessiva maggiore a 600 mq,
 superficie complessiva maggiore a 600 mq.
 4) Costruzioni prevalentemente sotterranee indipendenti da un edificio.
 5) Impianti per il deposito di carburante e gas.
+Allegato modificato dal R 6.7.2016; in vigore dal 8.7.2016 - BU 2016, 334; precedente modifica: BU
+2012, 616.
+60 Allegato modificato dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208; precedente modifica: BU
+1996, 384.
+61 Allegato introdotto dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
+59
 
-74
-
-Allegato introdotto dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
-19
+16
