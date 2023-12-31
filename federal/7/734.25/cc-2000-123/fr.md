@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Ordonnance du 2 février 2000 sur la procédure d'approbation des plans d'installations électriques (OPIE)"
 short: "OPIE"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-123-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-123-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la procédure d’approbation des plans des installations éle
 
 (OPIE)
 
-du 2 février 2000 (État le 1<sup>er</sup> janvier 2023)
+du 2 février 2000 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -323,7 +323,9 @@ Si l’exécution d’un plan entreprise à temps est interrompue durant plus d�
 
 ###### Art. 12 Mise en service
 
-L’entreprise doit notifier par écrit à l’inspection l’achèvement de l’installation et joindre une confirmation du constructeur mentionnant que l’installation correspond aux prescriptions de la législation et aux règles reconnues de la technique.
+<sup>1</sup> L’entreprise doit notifier par écrit à l’inspection l’achèvement de l’installation et joindre une confirmation du constructeur mentionnant que l’installation correspond aux prescriptions de la législation et aux règles reconnues de la technique.
+
+<sup>2</sup> Elle doit informer le service cantonal du cadastre de toute modification de l’installation rendant nécessaire une mise à jour de la mensuration officielle. Elle confirme l’avoir informé, au moyen de la notification visée à l’al.1.[^49]
 
 ###### Art. 13 Contrôle
 
@@ -345,17 +347,17 @@ L’inspection contrôle, en général au cours de l’année suivant l’achèv
 
 <sup>3</sup> Les mesures prises ou prévues par suite de modifications des conditions sont soumises à l’approbation de l’inspection, avec les documents y relatifs.
 
-# Section 5 Frais de publication[^49]
+# Section 5 Frais de publication[^50]
 
-###### Art. 16[^50]
+###### Art. 16[^51]
 
-###### Art. 17 …[^51]
+###### Art. 17 …[^52]
 
 Les frais de publication de la demande sont à la charge du requérant. Ils sont encaissés directement par l’organe de publication auprès de ce dernier.
 
 # Section 6 Dispositions finales
 
-###### Art. 17a[^52] Dispositions transitoires relatives à la modification du 9 octobre 2013
+###### Art. 17a[^53] Dispositions transitoires relatives à la modification du 9 octobre 2013
 
 <sup>1</sup> Les art. 1*b* à 1*d* s’appliquent uniquement pour les procédures de plan sectoriel pour lesquelles les documents visés à l’art. 1*b*, al. 3, de la présente ordonnance sont déposés après l’entrée en vigueur de la présente modification. Toutes les autres procédures de plan sectoriel continuent d’être menées en vertu du droit précédemment en vigueur.
 
@@ -363,11 +365,11 @@ Les frais de publication de la demande sont à la charge du requérant. Ils sont
 
 ###### Art. 18 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort[^53] est abrogée.
+L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort[^54] est abrogée.
 
 ###### Art. 19 Modification du droit en vigueur
 
-…[^54]
+…[^55]
 
 ###### Art. 20 Entrée en vigueur
 
@@ -421,9 +423,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2000.
 [^46]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
 [^47]: RS 711
 [^48]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^49]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
-[^50]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
+[^49]: Introduit par l’annexe ch. 11 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^50]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
 [^51]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
-[^52]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^53]: [RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe ch. 3, 1999 704 ch. II 19 754 annexe ch. 2]
-[^54]: Les mod. peuvent être consultées au RO 2000 734.
+[^52]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
+[^53]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^54]: [RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe ch. 3, 1999 704 ch. II 19 754 annexe ch. 2]
+[^55]: Les mod. peuvent être consultées au RO 2000 734.
