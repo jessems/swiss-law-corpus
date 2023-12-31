@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/667"
 title: "Ordonnance du 23 septembre 2011 sur le registre foncier (ORF)"
 short: "ORF"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-667-20230101-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-667-20240101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le registre foncier
 
 (ORF)
 
-du 23 septembre 2011 (Etat le 1<sup>er</sup> janvier 2023)
+du 23 septembre 2011 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -248,9 +248,11 @@ L’état descriptif de l’immeuble peut contenir les données telles que:
 
 <sup>4</sup> Les mentions et observations figurant dans l’état descriptif de l’immeuble au moment de l’entrée en vigueur de la présente ordonnance conservent leur validité.
 
-###### Art. 21 Représentation des immeubles sur le plan du registre foncier
+###### Art. 21[^17] Représentation des immeubles sur le plan du registre foncier
 
-Les biens-fonds et les droits distincts et permanents portant sur une surface délimitée destinés à être immatriculés au registre foncier sont saisis, administrés et représentés conformément aux règles de la mensuration officielle.
+<sup>1</sup> Les points limites et le tracé des limites des biens-fonds et des droits distincts et permanents sur des immeubles différenciés par la surface ainsi que les mines sont saisis, administrés, mis à jour et représentés conformément aux règles de la mensuration officielle.
+
+<sup>2</sup> La modification du tracé des limites des biens-fonds et des droits distincts et permanents différenciés par la surface ainsi que la modification spatiale des mines ne peuvent être inscrites au registre foncier que sur présentation de documents de mutation signés par l’ingénieur géomètre compétent (art. 46*a* OMO[^18]).
 
 ###### Art. 22 Immatriculation des droits distincts et permanents et des mines
 
@@ -261,7 +263,7 @@ Les droits suivants sont immatriculés comme immeubles au registre foncier sur d
 - a.
   les droits distincts et permanents sur les immeubles, soit:
   - 1. les servitudes cessibles constituées pour 30 ans au moins ou pour une durée indéterminée telles que les droits de superficie et les droits à une source (art. 943, al. 1, ch. 2, CC),
-  - 2. les concessions de droits d’eau octroyées pour 30 ans au moins (art. 59 de la loi du 22 déc. 1916 sur les forces hydrauliques[^17]);
+  - 2. les concessions de droits d’eau octroyées pour 30 ans au moins (art. 59 de la loi du 22 déc. 1916 sur les forces hydrauliques[^19]);
 - b. les mines.
 
 <sup>2</sup> Pour procéder à l’immatriculation, il y a lieu d’ouvrir un feuillet au grand livre et de dresser l’état descriptif en désignant l’immeuble grevé et en indiquant, le cas échéant, la durée du droit.
@@ -301,7 +303,7 @@ Le feuillet du grand livre de la part à immatriculer indique:
 - b. en cas de copropriété: la quote-part de l’immeuble de base;
 - c. en cas de copropriété en propriété par étages: l’indication qu’il s’agit d’une part de copropriété en propriété par étages ainsi que la quote-part.
 
-## Chapitre 4a[^18] Identification des personnes physiques titulaires de droits <br>sur des immeubles au moyen du numéro AVS
+## Chapitre 4a[^20] Identification des personnes physiques titulaires de droits <br>sur des immeubles au moyen du numéro AVS
 
 ###### Art. 23a Registre des identifiants de personnes
 
@@ -322,7 +324,7 @@ Le registre des identifiants de personnes contient, pour toute personne inscrite
 
 Pour la tenue du registre des identifiants de personnes, l’office du registre foncier acquiert les données mentionnées à l’art. 23*a*, al. 3, let. a et b, depuis l’une des sources suivantes:
 
-- a. le registre des assurés tenu par la Centrale de compensation (CdC), selon une des procédures visées à l’art. 134<sup>quater</sup>, al. 2 à 4, du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^19];
+- a. le registre des assurés tenu par la Centrale de compensation (CdC), selon une des procédures visées à l’art. 134<sup>quater</sup>, al. 2 à 4, du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^21];
 - b. les systèmes cantonaux qui comparent régulièrement ces données avec la CdC.
 
 ###### Art. 23c Enregistrement du numéro AVS lors de la procédure de traitement
@@ -336,7 +338,7 @@ Pour la tenue du registre des identifiants de personnes, l’office du registre 
 S’il ne peut identifier la personne concernée de manière suffisamment fiable en interrogeant les sources de données, il procède à des investigations supplémentaires. Il peut:
 
 - a. demander à la personne concernée de lui donner tous les renseignements et de lui fournir toutes les pièces appropriées et nécessaires pour l’enregistrement du numéro AVS comme identifiant univoque;
-- b. vérifier individuellement le numéro AVS en collaboration avec la CdC (art. 134<sup>quarter</sup>, al. 4 et 5, RAVS[^20]).
+- b. vérifier individuellement le numéro AVS en collaboration avec la CdC (art. 134<sup>quarter</sup>, al. 4 et 5, RAVS[^22]).
 
 <sup>4</sup> S’il constate que la CdC n’a pas encore attribué de numéro AVS à la personne concernée, il lui demande de le faire.
 
@@ -346,7 +348,7 @@ S’il ne peut identifier la personne concernée de manière suffisamment fiable
 
 ###### Art. 23d Vérification périodique
 
-<sup>1</sup> L’office du registre foncier reprend du registre des identifiants de personnes les résultats des vérifications périodiques de l’exactitude des numéros AVS faites par la CdC (art. 134<sup>quinquies</sup>, al. 3, RAVS[^21]).
+<sup>1</sup> L’office du registre foncier reprend du registre des identifiants de personnes les résultats des vérifications périodiques de l’exactitude des numéros AVS faites par la CdC (art. 134<sup>quinquies</sup>, al. 3, RAVS[^23]).
 
 <sup>2</sup> À l’exception de la radiation des numéros AVS annulés par la CdC, la mise à jour des données dans le registre des identifiants de personnes est effectuée automatiquement.
 
@@ -387,31 +389,31 @@ Toute personne a le droit, sans être tenue de rendre vraisemblable un intérêt
 - c.
   les mentions, à l’exception:
   - 1. des blocages du registre foncier prévus par les art. 55, al. 1, et 56,
-  - 2. des restrictions du droit d’aliéner destinées à garantir le but de la prévoyance prévues à l’art. 30*e*, al. 2, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^22],
+  - 2. des restrictions du droit d’aliéner destinées à garantir le but de la prévoyance prévues à l’art. 30*e*, al. 2, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^24],
   - 3. des restrictions de la propriété ayant pour but de garantir le maintien de la destination selon les dispositions fédérales et cantonales encourageant la construction et la propriété du logement,
   - 4. des restrictions de la propriété basées sur le droit cantonal comparables aux droits de gage.
 
 <sup>2</sup> Un renseignement ou un extrait ne peut être délivré qu’en relation avec un immeuble déterminé.
 
-###### Art. 27 Accès en ligne[^23]
+###### Art. 27 Accès en ligne[^25]
 
-<sup>1</sup> Les cantons peuvent prévoir de rendre publiques en ligne les données du grand livre que toute personne peut consulter sans être tenue de rendre vraisemblable un intérêt conformément à l’art. 26, al. 1, let. a.[^24]
+<sup>1</sup> Les cantons peuvent prévoir de rendre publiques en ligne les données du grand livre que toute personne peut consulter sans être tenue de rendre vraisemblable un intérêt conformément à l’art. 26, al. 1, let. a.[^26]
 
 <sup>2</sup> Ils garantissent que l’accès aux données ne pourra avoir lieu qu’en relation avec un immeuble déterminé et que le système d’informations sera protégé contre les appels en série.
 
-<sup>3</sup> ...[^25]
+<sup>3</sup> ...[^27]
 
 <sup>4</sup> Les cantons mettent les données à disposition par l’intermédiaire de l’interface uniforme visée à l’art. 949*a*, al. 3, CC.
 
-###### Art. 28[^26] Accès étendu en ligne: titulaires du droit
+###### Art. 28[^28] Accès étendu en ligne: titulaires du droit
 
 <sup>1</sup>
 
 Les cantons peuvent prévoir de rendre accessible en ligne les données du grand livre, du journal, des registres accessoires et des pièces justificatives aux personnes et autorités ci-après sans qu’elles soient tenues de rendre vraisemblable un intérêt en l’espèce:
 
 - a. les personnes habilitées à dresser des actes authentiques et leurs auxiliaires, les ingénieurs géomètres inscrits au registre des géomètres et leurs auxiliaires, les autorités fiscales et d’autres autorités fédérales, cantonales et communales, s’agissant des données dont ils ont besoin pour accomplir leurs tâches légales;
-- b.[^27] les banques, les institutions de prévoyance, les assurances, les institutions reconnues par la Confédération conformément à l’art. 76, al. 1, let. a, de la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^28] et la Société suisse de crédit hôtelier selon la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement[^29], s’agissant des données dont elles ont besoin pour accomplir leurs tâches dans le domaine hypothécaire;
-- b<sup>bis</sup>.[^30] les institutions de prévoyance, s’agissant des données dont elles ont besoin pour assurer le but de la prévoyance prévu à l’art. 30*e*, al. 2, LPP[^31];
+- b.[^29] les banques, les institutions de prévoyance, les assurances, les institutions reconnues par la Confédération conformément à l’art. 76, al. 1, let. a, de la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^30] et la Société suisse de crédit hôtelier selon la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement[^31], s’agissant des données dont elles ont besoin pour accomplir leurs tâches dans le domaine hypothécaire;
+- b<sup>bis</sup>.[^32] les institutions de prévoyance, s’agissant des données dont elles ont besoin pour assurer le but de la prévoyance prévu à l’art. 30*e*, al. 2, LPP[^33];
 - c. les avocats inscrits au registre des avocats, s’agissant des données nécessaires à l’exercice de leur profession, en rapport avec les actes juridiques concernant des immeubles;
 - d.
   d’autres personnes, s’agissant des données concernant les immeubles:
@@ -419,11 +421,11 @@ Les cantons peuvent prévoir de rendre accessible en ligne les données du grand
   - 2. sur lesquels elles ont des droits, pour autant que ces données soient nécessaires à l’exercice de leur activité ou à la défense de leurs intérêts;
 - e. les gérances immobilières habilitées à effectuer des consultations en tant qu’auxiliaires des personnes visées à la let. d.
 
-<sup>2</sup> Ils ne peuvent donner un accès aux pièces justificatives qu’aux titulaires du droit au sens de l’al. 1, let. a et d, ch. 1. Ils prennent des mesures pour assurer le respect de l’art. 949*b*, al. 2, CC et la confidentialité des pièces justificatives.[^32]
+<sup>2</sup> Ils ne peuvent donner un accès aux pièces justificatives qu’aux titulaires du droit au sens de l’al. 1, let. a et d, ch. 1. Ils prennent des mesures pour assurer le respect de l’art. 949*b*, al. 2, CC et la confidentialité des pièces justificatives.[^34]
 
-<sup>3</sup> Sont exclus de l’accès les documents joints pour l’identification conformément à l’art. 51, al. 1, let. a.[^33]
+<sup>3</sup> Sont exclus de l’accès les documents joints pour l’identification conformément à l’art. 51, al. 1, let. a.[^35]
 
-###### Art. 29[^34] Accès étendu en ligne: modalités
+###### Art. 29[^36] Accès étendu en ligne: modalités
 
 <sup>1</sup>
 
@@ -438,7 +440,7 @@ Les cantons règlent les modalités de l’accès étendu en ligne, en particuli
 
 <sup>2</sup> Ils publient les informations relatives aux droits d’accès sous une forme appropriée.
 
-###### Art. 30[^35] Accès étendu en ligne: journalisation, retrait du droit d’accès en cas d’utilisation abusive
+###### Art. 30[^37] Accès étendu en ligne: journalisation, retrait du droit d’accès en cas d’utilisation abusive
 
 <sup>1</sup> Le système enregistre automatiquement les consultations effectuées au moyen d’un accès étendu en ligne. Les fichiers journaux indiquent au moins l’identité et la fonction de la personne ou la désignation de l’autorité qui effectue la consultation, le numéro de l’immeuble, la date et l’heure de la consultation. Ils sont conservés pendant deux ans.
 
@@ -448,9 +450,9 @@ Les cantons règlent les modalités de l’accès étendu en ligne, en particuli
 
 <sup>4</sup> Le canton ou le délégataire privé retire immédiatement le droit d’accès lorsqu’il constate un traitement illicite des données, notamment un accès non autorisé.
 
-###### Art. 30a[^36] Relevés statistiques
+###### Art. 30a[^38] Relevés statistiques
 
-L’obligation faite aux offices du registre foncier de collaborer aux relevés de l’Office fédéral de la statistique est régie par la loi du 9 octobre 1992 sur la statistique fédérale[^37] et ses dispositions d’exécution.
+L’obligation faite aux offices du registre foncier de collaborer aux relevés de l’Office fédéral de la statistique est régie par la loi du 9 octobre 1992 sur la statistique fédérale[^39] et ses dispositions d’exécution.
 
 ###### Art. 31 Contenu des extraits du registre foncier
 
@@ -473,13 +475,13 @@ Il contient en outre:
 
 <sup>5</sup> Des extraits du journal, des registres accessoires et des pièces justificatives sont également délivrés.
 
-###### Art. 32[^38] Établissement d’extraits officiels
+###### Art. 32[^40] Établissement d’extraits officiels
 
 <sup>1</sup> Les extraits sur papier du registre foncier informatisé sont établis par impression des données figurant dans le système et délivrés par la personne compétente de l’office du registre foncier, munis de la date ainsi que de sa signature.
 
 <sup>2</sup> Les extraits sur papier du registre foncier tenu sur papier sont établis sous la forme de copies ou de transcriptions et délivrés par la personne compétente de l’office du registre foncier, munis de la date ainsi que de sa signature. Lorsque rien ne s’y oppose, les extraits délivrés sous forme de copie du feuillet du grand livre peuvent contenir des données radiées.
 
-<sup>3</sup> Les extraits officiels électroniques du registre foncier informatisé sont établis conformément à l’OAAE[^39].
+<sup>3</sup> Les extraits officiels électroniques du registre foncier informatisé sont établis conformément à l’OAAE[^41].
 
 <sup>4</sup> Les cantons peuvent proposer des extraits officiels électroniques du registre foncier tenu sur papier. Dans un tel cas, leur établissement obéit à l’OAAE.
 
@@ -491,7 +493,7 @@ Il contient en outre:
 
 Les cantons peuvent rendre publiques sous forme électronique les données destinées à la publication conformément à l’art. 970*a*, al. 1, CC.
 
-## Chapitre 6a[^40] Recherche d’immeubles à l’échelle nationale par les autorités habilitées
+## Chapitre 6a[^42] Recherche d’immeubles à l’échelle nationale par les autorités habilitées
 
 ###### Art. 34a Principe
 
@@ -610,13 +612,13 @@ Les fichiers journaux contiennent les données suivantes:
 
 <sup>3</sup> Ils sont conservés pendant deux ans.
 
-<sup>4</sup> La consultation des fichiers journaux est régie par la loi du 19 juin 1992 sur la protection des données [^41].
+<sup>4</sup> La consultation des fichiers journaux est régie par la loi du 19 juin 1992 sur la protection des données [^43].
 
 ###### Art. 34g Contrôle des accès par les cantons et droit des propriétaires fonciers d’obtenir des renseignements
 
 <sup>1</sup> Les recherches effectuées au moyen du service de recherche d’immeubles sont journalisées automatiquement par le système cantonal interrogé. Si le système cantonal ne permet pas une telle journalisation, le service de recherche d’immeubles met à la disposition du canton qui le demande les extraits du fichier journal prévu à l’art. 34*f*le concernant.
 
-<sup>2</sup> Si le canton constate que les recherches effectuées par une autorité sont de nature à susciter des doutes quant à l’utilisation des données aux fins de l’accomplissement de sa tâche légale, il en informe l’OFRF sans délai.[^42]
+<sup>2</sup> Si le canton constate que les recherches effectuées par une autorité sont de nature à susciter des doutes quant à l’utilisation des données aux fins de l’accomplissement de sa tâche légale, il en informe l’OFRF sans délai.[^44]
 
 <sup>3</sup> Le droit des propriétaires fonciers d’obtenir des renseignements est régi par l’art. 30, al. 2.
 
@@ -645,7 +647,7 @@ Il peut retirer l’autorisation d’accès:
 
 <sup>5</sup> L’OFRF perçoit un émolument en fonction du temps consacré aux autorisations visées à l’art. 34*b*, al. 3. Le taux horaire est de 250 francs.
 
-<sup>6</sup> Pour le surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^43] sont applicables.
+<sup>6</sup> Pour le surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^45] sont applicables.
 
 ## Chapitre 7 Sécurité des données et obligation de conserver
 
@@ -704,16 +706,16 @@ Les communications et les transactions avec l’office du registre foncier compr
 
 <sup>1</sup> Les cantons peuvent habiliter leurs offices du registre foncier à communiquer et à conduire des transactions par voie électronique.
 
-<sup>2</sup> Pour autant que le droit du registre foncier n’en dispose pas autrement, les communications et les transactions électroniques avec les offices du registre foncier sont régies, par analogie, par l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^44].
+<sup>2</sup> Pour autant que le droit du registre foncier n’en dispose pas autrement, les communications et les transactions électroniques avec les offices du registre foncier sont régies, par analogie, par l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^46].
 
 ###### Art. 40 Transmission
 
 <sup>1</sup>
 
-Les requêtes électroniques peuvent être transmises aux offices du registre foncier par l’intermédiaire de plateformes de messagerie conformément aux art. 2 et 4 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^45], ou par l’intermédiaire des pages Internet de la Confédération ou des cantons pour autant que celles-ci:
+Les requêtes électroniques peuvent être transmises aux offices du registre foncier par l’intermédiaire de plateformes de messagerie conformément aux art. 2 et 4 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^47], ou par l’intermédiaire des pages Internet de la Confédération ou des cantons pour autant que celles-ci:
 
 - a. garantissent la confidentialité (cryptage), et
-- b.[^46] délivrent une quittance de réception munie d’un cachet électronique réglementé et d’un horodatage électronique au sens de l’art. 2, let. d et i, de la loi du 18 mars 2016 sur la signature électronique (SCSE)[^47].
+- b.[^48] délivrent une quittance de réception munie d’un cachet électronique réglementé et d’un horodatage électronique au sens de l’art. 2, let. d et i, de la loi du 18 mars 2016 sur la signature électronique (SCSE)[^49].
 
 <sup>2</sup> Le DFJP peut réglementer le déroulement et l’automatisation des communications et des transactions électroniques, notamment au moyen de formulaires, de formats de données, de structures des données, de processus et de procédures de transmission d’autre nature.
 
@@ -733,13 +735,13 @@ Les requêtes sont réputées être parvenues à l’office au moment indiqué d
 
 ###### Art. 44 Notification par l’office du registre foncier
 
-<sup>1</sup> La notification par l’office du registre foncier doit être munie d’une signature électronique qualifiée avec horodatage électronique qualifié au sens de l’art. 2, let. e et j, SCSE[^48].[^49]
+<sup>1</sup> La notification par l’office du registre foncier doit être munie d’une signature électronique qualifiée avec horodatage électronique qualifié au sens de l’art. 2, let. e et j, SCSE[^50].[^51]
 
-<sup>1bis</sup> Lorsque le document à notifier consiste en un acte authentique électronique ou une légalisation électronique conformément à l’OAAE[^50], les dispositions correspondantes sont applicables.[^51]
+<sup>1bis</sup> Lorsque le document à notifier consiste en un acte authentique électronique ou une légalisation électronique conformément à l’OAAE[^52], les dispositions correspondantes sont applicables.[^53]
 
 <sup>2</sup>
 
-Les certificats doivent contenir les éléments suivants:[^52]
+Les certificats doivent contenir les éléments suivants:[^54]
 
 - a. le nom et prénom ainsi que la désignation de la fonction officielle du titulaire du certificat;
 - b. la désignation de l’organisation et le nom du canton.
@@ -818,10 +820,10 @@ L’exécuteur testamentaire qui peut justifier de sa qualité par une attestati
 
 Les pièces justificatives accompagnant la réquisition doivent contenir les indications suivantes, relatives aux personnes du disposant et de l’acquéreur:
 
-- a.[^53]
+- a.[^55]
   pour les personnes physiques: le nom, les prénoms, la date de naissance, le sexe, le lieu de domicile, le lieu d’origine ou la nationalité; doivent être joints aux pièces justificatives accompagnant la réquisition une copie du passeport ou de la carte d’identité ainsi que l’un des documents suivants:
-  - 1. une copie du certificat d’assurance visé à l’art. 135<sup>bis</sup> RAVS[^54],
-  - 2. une copie de la carte d’assuré visée à l’art. 1 de l’ordonnance du <br> 14 février 2007 sur la carte d’assuré pour l’assurance obligatoire de soins[^55],
+  - 1. une copie du certificat d’assurance visé à l’art. 135<sup>bis</sup> RAVS[^56],
+  - 2. une copie de la carte d’assuré visée à l’art. 1 de l’ordonnance du <br> 14 février 2007 sur la carte d’assuré pour l’assurance obligatoire de soins[^57],
   - 3. une déclaration écrite de la personne indiquant son lieu de naissance, son nom de famille, son numéro AVS, les prénoms de ses parents et, si elle est mariée, son nom de célibataire;
 - b. pour les personnes morales ainsi que pour les sociétés en nom collectif et en commandite: la raison sociale ou le nom, le siège, la forme juridique lorsque la raison sociale ou le nom n’en font pas état, ainsi que le numéro d’identification des entreprises (IDE);
 - c. pour les autres sociétés et communautés dont les membres sont liés entre eux par une disposition légale ou un contrat et sont propriétaires en main commune: les données mentionnées à la let. a ou b pour chacun d’eux.
@@ -872,32 +874,32 @@ Les restrictions de droit public de la propriété et les autres obligations de 
 
 <sup>4</sup> Les représentants ou les autorités peuvent requérir la mention de la représentation prévue à l’art. 962*a* CC.
 
-<sup>5</sup> Un descendant du bailleur d’une entreprise agricole est légitimé à requérir la mention de son droit de préaffermage (art. 5 de la LF du 4 oct. 1985 sur le bail à ferme agricole[^56]).
+<sup>5</sup> Un descendant du bailleur d’une entreprise agricole est légitimé à requérir la mention de son droit de préaffermage (art. 5 de la LF du 4 oct. 1985 sur le bail à ferme agricole[^58]).
 
 ###### Art. 55 Restrictions du droit de disposer prévues par le droit fédéral
 
-<sup>1</sup> Le tribunal compétent ou le conjoint ou le partenaire enregistré au bénéfice d’une décision exécutoire est légitimé à requérir la mention de la restriction du droit de disposer d’un immeuble prévue à l’art. 178, al. 3, CC ou à l’art. 22, al. 2, de la loi fédérale du 18 juin 2004 sur le partenariat enregistré[^57].
+<sup>1</sup> Le tribunal compétent ou le conjoint ou le partenaire enregistré au bénéfice d’une décision exécutoire est légitimé à requérir la mention de la restriction du droit de disposer d’un immeuble prévue à l’art. 178, al. 3, CC ou à l’art. 22, al. 2, de la loi fédérale du 18 juin 2004 sur le partenariat enregistré[^59].
 
-<sup>2</sup> Les institutions de prévoyance ne peuvent requérir la mention d’une restriction du droit d’aliéner destinée à garantir le but de la prévoyance en cas d’encouragement à la propriété du logement conformément à l’art. 30*e*, al. 2, LPP[^58] qu’avec le consentement du propriétaire.
+<sup>2</sup> Les institutions de prévoyance ne peuvent requérir la mention d’une restriction du droit d’aliéner destinée à garantir le but de la prévoyance en cas d’encouragement à la propriété du logement conformément à l’art. 30*e*, al. 2, LPP[^60] qu’avec le consentement du propriétaire.
 
-<sup>3</sup> Le tribunal de la faillite ou du concordat ainsi que l’office des poursuites ou des faillites compétent sont légitimés à requérir les mentions prévues par les art. 176, al. 2, 296, 319 et 345 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^59] ainsi que par l’art. 23*a* de l’ordonnance du 23 avril 1920 sur la réalisation forcée des immeubles[^60].
+<sup>3</sup> Le tribunal de la faillite ou du concordat ainsi que l’office des poursuites ou des faillites compétent sont légitimés à requérir les mentions prévues par les art. 176, al. 2, 296, 319 et 345 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^61] ainsi que par l’art. 23*a* de l’ordonnance du 23 avril 1920 sur la réalisation forcée des immeubles[^62].
 
 ###### Art. 56 Blocage du registre foncier
 
 Le propriétaire ou l’autorité compétente peut requérir la mention de blocage du registre foncier lorsqu’une décision exécutoire a été rendue concernant:
 
-- a. un séquestre dans une procédure pénale (art. 266, al. 3, du code de procédure pénale[^61]) et dans une procédure de droit pénal administratif (art. 46 de la LF du 22 mars 1974 sur le droit pénal administratif[^62]);
-- b. une mesure provisionnelle dans une procédure civile (art. 262, let. c, du code de procédure civile[^63]), sous réserve des cas où le CC prévoit une annotation (art. 960, 961 CC);
-- c. les mesures provisionnelles ordonnées par l’autorité compétente en application de la loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des personnes à l’étranger[^64];
+- a. un séquestre dans une procédure pénale (art. 266, al. 3, du code de procédure pénale[^63]) et dans une procédure de droit pénal administratif (art. 46 de la LF du 22 mars 1974 sur le droit pénal administratif[^64]);
+- b. une mesure provisionnelle dans une procédure civile (art. 262, let. c, du code de procédure civile[^65]), sous réserve des cas où le CC prévoit une annotation (art. 960, 961 CC);
+- c. les mesures provisionnelles ordonnées par l’autorité compétente en application de la loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles par des personnes à l’étranger[^66];
 - d. les mesures provisionnelles ordonnées par l’autorité compétente en application du droit cantonal dans la mesure où la procédure suit les règles du droit cantonal.
 
 ###### Art. 57 Droit foncier rural
 
-L’autorité compétente prévue par l’art. 80 de la LDFR[^65] est légitimée à requérir la mention de l’assujettissement ou du non-assujettissement de l’immeuble à cette législation (art. 86 LDFR, art. 3 de l’ordonnance du 4 octobre 1993 sur le droit foncier rural[^66]).
+L’autorité compétente prévue par l’art. 80 de la LDFR[^67] est légitimée à requérir la mention de l’assujettissement ou du non-assujettissement de l’immeuble à cette législation (art. 86 LDFR, art. 3 de l’ordonnance du 4 octobre 1993 sur le droit foncier rural[^68]).
 
 ###### Art. 58 Lien avec un trust
 
-La mention d’un lien avec un trust (art. 149*d* de la LF du 18 déc. 1987 sur le droit international privé[^67]) a lieu:
+La mention d’un lien avec un trust (art. 149*d* de la LF du 18 déc. 1987 sur le droit international privé[^69]) a lieu:
 
 - a. sur réquisition du constituant inscrit au registre foncier dans le cadre de l’apport de l’immeuble dans le trust;
 - b. sur réquisition du trustee inscrit au registre foncier;
@@ -912,7 +914,7 @@ La mention du versement de l’indemnité de l’expropriation des droits de voi
 
 ###### Art. 60 Modification des frontières nationales
 
-<sup>1</sup> Lorsque la frontière nationale doit être modifiée, le service cantonal du cadastre visé à l’art. 42, al. 1, OMO[^68] en requiert la mention auprès de l’office du registre foncier de l’arrondissement concerné.
+<sup>1</sup> Lorsque la frontière nationale doit être modifiée, le service cantonal du cadastre visé à l’art. 42, al. 1, OMO[^70] en requiert la mention auprès de l’office du registre foncier de l’arrondissement concerné.
 
 <sup>2</sup> L’office du registre foncier porte la mention aux feuillets du grand livre des immeubles désignés.
 
@@ -952,7 +954,7 @@ Lorsque l’inscription au registre foncier a un effet constitutif pour l’acqu
 - a. en cas de convention de droit privé: dans un acte authentique ou dans un contrat dans la forme prescrite par le droit fédéral;
 - b. en cas de partage successoral: dans une déclaration écrite constatant le consentement unanime des héritiers ou dans un acte de partage dressé en la forme écrite;
 - c. en cas d’exécution d’un legs: dans une copie légalisée de la disposition pour cause de mort et dans une déclaration constatant l’acceptation du légataire;
-- d. en cas d’exercice d’un droit de préemption: dans le contrat de vente et dans la déclaration d’exercice du titulaire du droit de préemption; lorsqu’il s’agit d’un droit de préemption contractuel qui n’est pas annoté, le pacte de préemption (art. 216, al. 2 et 3, CO[^69]) doit en outre être produit;
+- d. en cas d’exercice d’un droit de préemption: dans le contrat de vente et dans la déclaration d’exercice du titulaire du droit de préemption; lorsqu’il s’agit d’un droit de préemption contractuel qui n’est pas annoté, le pacte de préemption (art. 216, al. 2 et 3, CO[^71]) doit en outre être produit;
 - e. en cas d’exercice d’un droit d’emption ou de réméré: dans la déclaration d’exercice du titulaire de ce droit; lorsqu’il s’agit d’un droit d’emption ou de réméré contractuel qui n’est pas annoté, le pacte d’emption ou de réméré doit en outre être produit;
 - f. en cas de traité international ou de contrat de droit administratif passé entre des organismes de droit public dotés de la personnalité juridique concernant le transfert d’immeubles du patrimoine administratif: dans une copie légalisée du traité ou du contrat;
 - g. en cas de décision d’une autorité administrative: dans la décision entrée en force;
@@ -1116,10 +1118,10 @@ Le justificatif relatif au titre doit prouver que le propriétaire a reconnu le 
 Pour l’annotation des droits personnels conventionnels suivants, le justificatif relatif au titre doit revêtir la forme authentique:
 
 - a. droits d’emption et de réméré;
-- b. droits de préemption à un prix fixé à l’avance (art. 216, al. 2, CO[^70], art. 712*c*, al. 1, CC);
+- b. droits de préemption à un prix fixé à l’avance (art. 216, al. 2, CO[^72], art. 712*c*, al. 1, CC);
 - c. droits de retour du donateur (art. 247 CO);
 - d. interdiction du partage (art. 650, al. 2, CC);
-- e. suppression ou modification du droit d’attribution dans le droit foncier rural (art. 39 LDFR[^71]);
+- e. suppression ou modification du droit d’attribution dans le droit foncier rural (art. 39 LDFR[^73]);
 - f. suppression ou modification des droits de préemption légaux attachés à un immeuble (art. 681*b* CC);
 - g. droits des créanciers postérieurs de profiter des cases libres (art. 814, al. 3, CC);
 - h. annotations liées à des servitudes (art. 740*a*, 779*a*, al. 2, CC).
@@ -1193,7 +1195,7 @@ Il contrôle:
 
 <sup>1</sup> Lorsque la réquisition émane du propriétaire inscrit, l’office du registre foncier s’assure que la personne qui présente la réquisition et la personne inscrite sont identiques.
 
-<sup>2</sup> Lorsque la réquisition émane d’une personne ayant acquis le droit avant l’inscription (art. 656, al. 2, 665, al. 2 et 3, 836, 963, al. 2, CC, art. 34, al. 3, LDFR[^72], art. 22, al. 1, 52 et 73, al. 2, LFus), l’office du registre foncier s’assure que la personne qui présente la réquisition et l’ayant droit sont identiques.
+<sup>2</sup> Lorsque la réquisition émane d’une personne ayant acquis le droit avant l’inscription (art. 656, al. 2, 665, al. 2 et 3, 836, 963, al. 2, CC, art. 34, al. 3, LDFR[^74], art. 22, al. 1, 52 et 73, al. 2, LFus), l’office du registre foncier s’assure que la personne qui présente la réquisition et l’ayant droit sont identiques.
 
 <sup>3</sup> Lorsque la réquisition émane de l’ayant droit résultant de l’écriture (art. 964, al. 1, CC), l’office du registre foncier s’assure que la personne qui présente la réquisition et l’ayant droit sont identiques.
 
@@ -1207,7 +1209,7 @@ Lorsque la réquisition émane d’une autorité ou d’une personne investie d�
 
 <sup>2</sup> La signature de la personne qui présente la réquisition n’a pas besoin d’être légalisée lorsque la légalisation figure déjà dans un acte authentique.
 
-<sup>3</sup> La légalisation électronique d’une signature électronique obéit à l’OAAE[^73], en particulier à son art. 16.[^74]
+<sup>3</sup> La légalisation électronique d’une signature électronique obéit à l’OAAE[^75], en particulier à son art. 16.[^76]
 
 ###### Art. 87 Requêtes imparfaites
 
@@ -1521,7 +1523,7 @@ L’art. 110 est applicable par analogie lorsque, conformément à l’art. 798,
 
 ###### Art. 114 Transfert légal des droits du créancier d’une créance partielle
 
-<sup>1</sup> Lorsque les droits du créancier d’une créance partielle passent de par la loi à un nouveau créancier (art. 110 CO[^75]), un droit de gage partiel de même montant et de même case hypothécaire est inscrit à la requête des créanciers qui y sont partie sous réduction correspondante du droit de gage actuel.
+<sup>1</sup> Lorsque les droits du créancier d’une créance partielle passent de par la loi à un nouveau créancier (art. 110 CO[^77]), un droit de gage partiel de même montant et de même case hypothécaire est inscrit à la requête des créanciers qui y sont partie sous réduction correspondante du droit de gage actuel.
 
 <sup>2</sup> Dans la mesure où le droit de gage partiel est de rang postérieur au droit de gage actuel, la case hypothécaire est divisée.
 
@@ -1562,8 +1564,6 @@ L’inscription indique:
 <sup>2</sup> Lorsque l’amélioration du sol a été exécutée sans subside de l’État, il faut ajouter en outre l’observation «amortissement par annuités de ... %».
 
 ###### Art. 120 Hypothèques légales des artisans et entrepreneurs et hypothèques légales en matière de droit de superficie
-
-<sup>1</sup>
 
 Outre les énonciations prévues à l’art. 101, l’inscription des hypothèques légales suivantes contient:
 
@@ -1979,11 +1979,11 @@ Le DFJP autorise le canton à tenir le registre foncier informatisé lorsque:
 
 <sup>2</sup> En même temps que l’autorisation, le DFJP approuve les dispositions cantonales d’exécution lorsque celles-ci doivent encore être approuvées.
 
-<sup>3</sup> Pour le surplus, la procédure est régie par les art. 27*k* à 27*n* de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^76].
+<sup>3</sup> Pour le surplus, la procédure est régie par les art. 27*k* à 27*n* de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^78].
 
 <sup>4</sup> Lorsque le système ne satisfait pas aux conditions légales ou que les dispositions cantonales d’exécution ne peuvent être approuvées sans réserve, le DFJP renvoie la demande.
 
-###### Art. 160a[^77] Remplacement, renouvellement complet et modifications essentielles du système
+###### Art. 160a[^79] Remplacement, renouvellement complet et modifications essentielles du système
 
 <sup>1</sup> Les art. 159 et 160 s’appliquent par analogie lorsqu’un canton, après avoir obtenu une autorisation de tenir le registre foncier informatisé, remplace le système, le renouvelle complètement ou y apporte des modifications essentielles (art. 15).
 
@@ -1991,7 +1991,7 @@ Le DFJP autorise le canton à tenir le registre foncier informatisé lorsque:
 
 ###### Art. 161 Abrogation du droit en vigueur
 
-L’ordonnance du 22 février 1910 sur le registre foncier[^78] est abrogée.
+L’ordonnance du 22 février 1910 sur le registre foncier[^80] est abrogée.
 
 ###### Art. 162 Modification du droit en vigueur
 
@@ -2005,9 +2005,9 @@ Les gages immobiliers inscrits au registre foncier comme cédules hypothécaires
 
 Les restrictions de droit public de la propriété ordonnées et entrées en force avant le 1<sup>er</sup> janvier 2012 n’ont pas besoin d’être mentionnées au registre foncier.
 
-###### Art. 164a[^79] Dispositions transitoires de la modification du 10 décembre 2021 enregistrement du numéro AVS des personnes déjà inscrites au grand livre
+###### Art. 164a[^81] Dispositions transitoires de la modification du 10 décembre 2021 enregistrement du numéro AVS des personnes déjà inscrites au grand livre
 
-<sup>1</sup> L’office du registre foncier enregistre les numéros AVS des personnes physiques titulaires d’un droit sur un immeuble qui sont déjà inscrites au grand livre au moment de l’entrée en vigueur de la modification du 10 décembre 2021 selon la procédure standard pour les collections de données entières visée à l’art. 134<sup>quater</sup>, al. 2, RAVS[^80].
+<sup>1</sup> L’office du registre foncier enregistre les numéros AVS des personnes physiques titulaires d’un droit sur un immeuble qui sont déjà inscrites au grand livre au moment de l’entrée en vigueur de la modification du 10 décembre 2021 selon la procédure standard pour les collections de données entières visée à l’art. 134<sup>quater</sup>, al. 2, RAVS[^82].
 
 <sup>2</sup> À cet effet, il transmet en bloc à la CdC les données relatives à ces personnes mentionnées à l’art. 90, al. 1, let. a. La transmission initiale doit avoir lieu dans les deux ans qui suivent l’entrée en vigueur de cette modification.
 
@@ -2023,17 +2023,17 @@ Les cantons veillent à ce que les personnes déjà inscrites au grand livre soi
 - b. pour les personnes inscrites entre le 1<sup>er</sup> janvier 1948 et le 31 décembre 2011: dans les cinq ans qui suivent l’entrée en vigueur de cette modification;
 - c. pour les personnes inscrites avant le 1<sup>er</sup> janvier 1948: dans les sept ans qui suivent l’entrée en vigueur de cette modification.
 
-###### Art. 164b[^81] Dispositions transitoires de la modification du 10 décembre 2021 accès du service de recherche d’immeubles aux données du grand livre ayant des effets juridiques et transmission des données à l’index de recherche
+###### Art. 164b[^83] Dispositions transitoires de la modification du 10 décembre 2021 accès du service de recherche d’immeubles aux données du grand livre ayant des effets juridiques et transmission des données à l’index de recherche
 
 <sup>1</sup> Les cantons veillent à ce que l’interface permettant d’accéder aux données depuis le service de recherche d’immeubles (art. 34*c*, al. 1) soit opérationnelle dans un délai d’un an après l’entrée en vigueur de la modification du 10 décembre 2021.
 
 <sup>2</sup> Ils procèdent dans le même délai à la transmission initiale et intégrale des données visées à l’art. 34*b*, al. 5 et 6, à l’index de recherche du service de recherche d’immeubles.
 
-###### Art. 164c[^82] Dispositions transitoires de la modification du 10 décembre 2021 émoluments
+###### Art. 164c[^84] Dispositions transitoires de la modification du 10 décembre 2021 émoluments
 
 Aucun émolument n’est perçu pour l’utilisation du service de recherche d’immeubles au cours de la première année qui suit l’entrée en vigueur de la modification du 10 décembre 2021.
 
-###### Art. 164d[^83] Dispositions transitoires de la modification du 10 décembre 2021 prolongation des délais en cas de remplacement ou de renouvellement complet du système
+###### Art. 164d[^85] Dispositions transitoires de la modification du 10 décembre 2021 prolongation des délais en cas de remplacement ou de renouvellement complet du système
 
 Si, au cours des deux années qui ont précédé l’entrée en vigueur de la modification du 10 décembre 2021, un canton a remplacé le système utilisé pour le registre foncier informatisé, l’a complètement renouvelé ou s’il a décidé de le remplacer ou de le renouveler, il peut prévoir dans sa législation une prolongation appropriée des délais prévus à l’art. 164*a*, al. 2 et 5, ainsi qu’à l’art. 164*b*.
 
@@ -2049,7 +2049,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^84]
+...[^86]
 
 [^1]: RS 210
 [^2]: RS 221.301
@@ -2067,71 +2067,73 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^14]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
 [^15]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^17]: RS 721.80
-[^18]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^19]: RS 831.101
-[^20]: RS 831.101
+[^17]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^18]: RS 211.432.2
+[^19]: RS 721.80
+[^20]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
 [^21]: RS 831.101
-[^22]: RS 831.40
-[^23]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
-[^25]: Abrogé par le ch. I de l’O du 20 sept. 2019, avec effet au 1er juil. 2020 (RO 2019 3049).
+[^22]: RS 831.101
+[^23]: RS 831.101
+[^24]: RS 831.40
+[^25]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^28]: RS 211.412.11
-[^29]: RS 935.12
-[^30]: Introduite par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^31]: RS 831.40
-[^32]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^33]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
-[^36]: Introduit par le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
-[^37]: RS 431.01
-[^38]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^39]: RS 211.435.1
-[^40]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^41]: RS 235.1
-[^42]: Erratum du 3 mars 2022 (RO 2022 148).
-[^43]: RS 172.041.1
-[^44]: RS 272.1
-[^45]: RS 272.1
-[^46]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^47]: RS 943.03
-[^48]: RS 943.03
-[^49]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^50]: RS 211.435.1
-[^51]: Introduit par l’annexe ch. II 3 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^52]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^54]: RS 831.101
-[^55]: RS 832.105
-[^56]: RS 221.213.2
-[^57]: RS 211.231
-[^58]: RS 831.40
-[^59]: RS 281.1
-[^60]: RS 281.42
-[^61]: RS 312.0
-[^62]: RS 313.0
-[^63]: RS 272
-[^64]: RS 211.412.41
-[^65]: RS 211.412.11
-[^66]: RS 211.412.110
-[^67]: RS 291
-[^68]: RS 211.432.2
-[^69]: RS 220
-[^70]: RS 220
-[^71]: RS 211.412.11
-[^72]: RS 211.412.11
-[^73]: RS 211.435.1
-[^74]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
-[^75]: RS 220
-[^76]: RS 172.010.1
-[^77]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^78]: [RS 2 514; RO 1964 409, 1965 471 1268, 1987 1600, 1988 876, 1993 2904 art. 7 ch. 1, 1995 14, 1996 3106, 2004 2669 annexe ch. II, 2005 1343, 2006 2923 annexe 2 ch. 3 4705 ch. II 19, 2008 2745 annexe ch. I , 2009 4723 annexe ch. I]
+[^27]: Abrogé par le ch. I de l’O du 20 sept. 2019, avec effet au 1er juil. 2020 (RO 2019 3049).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
+[^30]: RS 211.412.11
+[^31]: RS 935.12
+[^32]: Introduite par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
+[^33]: RS 831.40
+[^34]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
+[^35]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
+[^38]: Introduit par le ch. I de l’O du 20 sept. 2019, en vigueur depuis le 1er juil. 2020 (RO 2019 3049).
+[^39]: RS 431.01
+[^40]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^41]: RS 211.435.1
+[^42]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
+[^43]: RS 235.1
+[^44]: Erratum du 3 mars 2022 (RO 2022 148).
+[^45]: RS 172.041.1
+[^46]: RS 272.1
+[^47]: RS 272.1
+[^48]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^49]: RS 943.03
+[^50]: RS 943.03
+[^51]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^52]: RS 211.435.1
+[^53]: Introduit par l’annexe ch. II 3 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^54]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
+[^56]: RS 831.101
+[^57]: RS 832.105
+[^58]: RS 221.213.2
+[^59]: RS 211.231
+[^60]: RS 831.40
+[^61]: RS 281.1
+[^62]: RS 281.42
+[^63]: RS 312.0
+[^64]: RS 313.0
+[^65]: RS 272
+[^66]: RS 211.412.41
+[^67]: RS 211.412.11
+[^68]: RS 211.412.110
+[^69]: RS 291
+[^70]: RS 211.432.2
+[^71]: RS 220
+[^72]: RS 220
+[^73]: RS 211.412.11
+[^74]: RS 211.412.11
+[^75]: RS 211.435.1
+[^76]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^77]: RS 220
+[^78]: RS 172.010.1
 [^79]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^80]: RS 831.101
+[^80]: [RS 2 514; RO 1964 409, 1965 471 1268, 1987 1600, 1988 876, 1993 2904 art. 7 ch. 1, 1995 14, 1996 3106, 2004 2669 annexe ch. II, 2005 1343, 2006 2923 annexe 2 ch. 3 4705 ch. II 19, 2008 2745 annexe ch. I , 2009 4723 annexe ch. I]
 [^81]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^82]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
+[^82]: RS 831.101
 [^83]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
-[^84]: Les mod. peuvent être consultées au RO 2011 4659.
+[^84]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
+[^85]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 918).
+[^86]: Les mod. peuvent être consultées au RO 2011 4659.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/667"
 title: "Grundbuchverordnung vom 23. September 2011 (GBV)"
 short: "GBV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2011-667-20230101-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/667/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2011-667-20240101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Grundbuchverordnung
 
 (GBV)
 
-vom 23. September 2011 (Stand am 1. Januar 2023)
+vom 23. September 2011 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -248,11 +248,13 @@ Die Grundstücksbeschreibung enthält Angaben wie:
 
 <sup>4</sup> Beim Inkrafttreten dieser Verordnung bestehende Anmerkungen und Bemerkungen in der Grundstücksbeschreibung behalten ihre Gültigkeit.
 
-###### Art. 21 Darstellung von Grundstücken im Plan für das Grundbuch
+###### Art. 21[^17] Darstellung von Grundstücken im Plan für das Grundbuch
 
-Liegenschaften und flächenmässig ausgeschiedene, im Grundbuch aufzunehmende selbstständige und dauernde Rechte werden nach den Vorschriften über die amtliche Vermessung erfasst, verwaltet und dargestellt.
+<sup>1</sup> Die Grenzpunkte und Grenzlinien der Liegenschaften und der flächenmässig ausgeschiedenen selbstständigen und dauernden Rechte an Grundstücken sowie die Bergwerke werden nach den Vorschriften über die amtliche Vermessung erhoben, verwaltet, nachgeführt und dargestellt.
 
-###### Art. 22 Aufnahme von selbstständigen und dauernden Rechten<br>und Bergwerken
+<sup>2</sup> Die Veränderung der Grenzlinien von Liegenschaften, von flächenmässig ausgeschiedenen selbstständigen und dauernden Rechten sowie die räumliche Veränderung von Bergwerken im Grundbuch setzen das Vorliegen von Mutationsurkunden voraus, die von dem zuständigen Ingenieur-Geometer oder der zuständigen Ingenieur-Geometerin (Art. 46*a* VAV[^18]) unterzeichnet sind.
+
+###### Art. 22 Aufnahme von selbstständigen und dauernden Rechten <br>und Bergwerken
 
 <sup>1</sup>
 
@@ -261,7 +263,7 @@ Die folgenden Rechte werden auf schriftliches Begehren der berechtigten Person a
 - a.
   selbstständige und dauernde Rechte an Grundstücken:
   - 1. auf mindestens 30 Jahre oder auf unbestimmte Zeit begründete und übertragbare Dienstbarkeiten wie Baurechte und Quellenrechte (Art. 943 Abs. 1 Ziff. 2 ZGB),
-  - 2. auf mindestens 30 Jahre verliehene Wasserrechte an öffentlichen Gewässern (Art. 59 des Wasserrechtsgesetzes vom 22. Dez. 1916[^17]);
+  - 2. auf mindestens 30 Jahre verliehene Wasserrechte an öffentlichen Gewässern (Art. 59 des Wasserrechtsgesetzes vom 22. Dez. 1916[^19]);
 - b. Bergwerke.
 
 <sup>2</sup> Die Aufnahme geschieht durch Eröffnung eines Hauptbuchblatts und durch eine Grundstücksbeschreibung, unter Angabe der Bezeichnung des belasteten Grundstücks und gegebenenfalls der Dauer des Rechts.
@@ -301,7 +303,7 @@ Das Hauptbuchblatt des aufzunehmenden Anteils enthält folgende Angaben:
 - b. bei Miteigentum: den Anteil am Stammgrundstück;
 - c. bei Stockwerkeigentum: die Bezeichnung des Eigentumsverhältnisses als Stockwerkeigentum und die Wertquote.
 
-## 4a. Kapitel:[^18] Identifikation von natürlichen Personen mit Rechten an Grundstücken durch Zuordnung der AHV-Nummer
+## 4a. Kapitel:[^20] Identifikation von natürlichen Personen mit Rechten an Grundstücken durch Zuordnung der AHV-Nummer
 
 ###### Art. 23a Personenidentifikationsregister
 
@@ -322,7 +324,7 @@ Das Personenidentifikationsregister enthält die folgenden Daten zu den erfasste
 
 Das Grundbuchamt bezieht für das Personenidentifikationsregister die Angaben nach Artikel 23*a* Absatz 3 Buchstaben a und b aus:
 
-- a. dem von der Zentralen Ausgleichsstelle (ZAS) geführten Versichertenregister in einem Verfahren nach Artikel 134<sup>quater</sup> Absätze 2–4 der Verordnung vom 31. Oktober 1947[^19] über die Alters- und Hinterlassenenversicherung (AHVV);
+- a. dem von der Zentralen Ausgleichsstelle (ZAS) geführten Versichertenregister in einem Verfahren nach Artikel 134<sup>quater</sup> Absätze 2–4 der Verordnung vom 31. Oktober 1947[^21] über die Alters- und Hinterlassenenversicherung (AHVV);
 - b. kantonalen Systemen, die diese Angaben regelmässig mit der ZAS abgleichen.
 
 ###### Art. 23c Zuordnung der AHV-Nummer im Bearbeitungsverfahren
@@ -336,7 +338,7 @@ Das Grundbuchamt bezieht für das Personenidentifikationsregister die Angaben na
 Kann es durch Abfrage der Datenquellen die Person nicht mit ausreichender Sicherheit identifizieren, so nimmt es zusätzliche Abklärungen vor. Es kann:
 
 - a. die betroffene Person auffordern, Auskunft über alle Tatsachen zu erteilen und Belege zu liefern, die geeignet und erforderlich sind, um die AHV-Nummer eindeutig zuzuordnen;
-- b. in Zusammenarbeit mit der ZAS eine individuelle Verifizierung der <br> AHV-Nummer vornehmen (Art. 134<sup>quater</sup> Abs. 4 und 5 AHVV[^20]).
+- b. in Zusammenarbeit mit der ZAS eine individuelle Verifizierung der <br> AHV-Nummer vornehmen (Art. 134<sup>quater</sup> Abs. 4 und 5 AHVV[^22]).
 
 <sup>4</sup> Stellt es fest, dass die ZAS der Person noch keine AHV-Nummer zugewiesen hat, so ersucht es die ZAS, dieser Person eine AHV-Nummer zuzuweisen.
 
@@ -346,7 +348,7 @@ Kann es durch Abfrage der Datenquellen die Person nicht mit ausreichender Sicher
 
 ###### Art. 23d Periodische Überprüfung
 
-<sup>1</sup> Das Grundbuchamt übernimmt die Ergebnisse der periodischen Überprüfungen der Richtigkeit der erfassten AHV-Nummern durch die ZAS (Art. 134<sup>quinquies</sup> Abs. 3 AHVV[^21]) in das Personenidentifikationsregister.
+<sup>1</sup> Das Grundbuchamt übernimmt die Ergebnisse der periodischen Überprüfungen der Richtigkeit der erfassten AHV-Nummern durch die ZAS (Art. 134<sup>quinquies</sup> Abs. 3 AHVV[^23]) in das Personenidentifikationsregister.
 
 <sup>2</sup> Mit Ausnahme der Löschung von durch die ZAS annullierten AHV-Nummern erfolgt die Aktualisierung von Daten im Personenidentifikationsregister automatisch.
 
@@ -387,31 +389,31 @@ Jede Person kann vom Grundbuchamt, ohne ein Interesse glaubhaft zu machen, Ausku
 - c.
   die Anmerkungen mit Ausnahme von:
   - 1. Grundbuchsperren nach den Artikeln 55 Absatz 1 und 56,
-  - 2. Veräusserungsbeschränkungen zur Sicherung des Vorsorgezwecks nach Artikel 30*e* Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^22] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
+  - 2. Veräusserungsbeschränkungen zur Sicherung des Vorsorgezwecks nach Artikel 30*e* Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^24] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
   - 3. Eigentumsbeschränkungen zur Sicherung der Zweckerhaltung nach den Vorschriften des Bundes und der Kantone zur Förderung des Wohnbaus und des Wohneigentums,
   - 4. auf kantonalem Recht beruhenden, mit Pfandrechten vergleichbaren Eigentumsbeschränkungen.
 
 <sup>2</sup> Eine Auskunft oder ein Auszug darf nur für ein bestimmtes Grundstück abgegeben werden.
 
-###### Art. 27 Elektronischer Zugang[^23]
+###### Art. 27 Elektronischer Zugang[^25]
 
-<sup>1</sup> Die Kantone können vorsehen, dass die nach Artikel 26 Absatz 1 Buchstabe a ohne Interessennachweis einsehbaren Daten des Hauptbuchs elektronisch öffentlich zugänglich gemacht werden.[^24]
+<sup>1</sup> Die Kantone können vorsehen, dass die nach Artikel 26 Absatz 1 Buchstabe a ohne Interessennachweis einsehbaren Daten des Hauptbuchs elektronisch öffentlich zugänglich gemacht werden.[^26]
 
 <sup>2</sup> Sie stellen sicher, dass die Daten nur grundstücksbezogen abgerufen werden können und dass die Auskunftssysteme vor Serienabfragen geschützt sind.
 
-<sup>3</sup> …[^25]
+<sup>3</sup> …[^27]
 
 <sup>4</sup> Die Kantone stellen die Daten über die Schnittstelle nach Artikel 949*a* Absatz 3 ZGB zur Verfügung.
 
-###### Art. 28[^26] Erweiterter elektronischer Zugang: Zugriffsberechtigung
+###### Art. 28[^28] Erweiterter elektronischer Zugang: Zugriffsberechtigung
 
 <sup>1</sup>
 
 Die Kantone können vorsehen, dass die Daten des Hauptbuchs, des Tagebuchs und der Hilfsregister den folgenden Personen und Behörden ohne Interessennachweis im Einzelfall elektronisch zugänglich gemacht werden:
 
 - a. Urkundspersonen und ihren Hilfspersonen, im Geometerregister eingetragenen Ingenieur-Geometerinnen und -Geometern und ihren Hilfspersonen, Steuerbehörden und anderen Behörden des Bundes, der Kantone und der Gemeinden die Daten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen;
-- b.[^27] Banken, Vorsorgeeinrichtungen, Versicherungen und vom Bund anerkannten Institutionen nach Artikel 76 Absatz 1 Buchstabe a des Bundesgesetzes vom 4. Oktober 1991[^28] über das bäuerliche Bodenrecht (BGBB) sowie der Schweizerischen Gesellschaft für Hotelkredit nach dem Bundesgesetz vom 20. Juni 2003[^29] über die Förderung der Beherbergungswirtschaft die Daten, die sie zur Erfüllung ihrer Aufgaben im Hypothekargeschäft benötigen;
-- b<sup>bis</sup>.[^30] Vorsorgeeinrichtungen die Daten, die sie zur Sicherung des Vorsorgezwecks nach Artikel 30*e* Absatz 2 BVG[^31] benötigen;
+- b.[^29] Banken, Vorsorgeeinrichtungen, Versicherungen und vom Bund anerkannten Institutionen nach Artikel 76 Absatz 1 Buchstabe a des Bundesgesetzes vom 4. Oktober 1991[^30] über das bäuerliche Bodenrecht (BGBB) sowie der Schweizerischen Gesellschaft für Hotelkredit nach dem Bundesgesetz vom 20. Juni 2003[^31] über die Förderung der Beherbergungswirtschaft die Daten, die sie zur Erfüllung ihrer Aufgaben im Hypothekargeschäft benötigen;
+- b<sup>bis</sup>.[^32] Vorsorgeeinrichtungen die Daten, die sie zur Sicherung des Vorsorgezwecks nach Artikel 30*e* Absatz 2 BVG[^33] benötigen;
 - c. im Anwaltsregister eingetragenen Rechtsanwältinnen und Rechtsanwälten die Daten, die sie zur Ausübung des Berufs im Zusammenhang mit grundstücksbezogenen Geschäften benötigen;
 - d.
   weiteren Personen die Daten der Grundstücke:
@@ -419,11 +421,11 @@ Die Kantone können vorsehen, dass die Daten des Hauptbuchs, des Tagebuchs und d
   - 2. an denen ihnen Rechte zustehen, sofern sie die Daten zur Ausübung ihrer Geschäftstätigkeit oder zur Wahrnehmung ihrer Rechte benötigen;
 - e. Immobilienverwalterinnen und -verwaltern, die durch Personen nach Buchstabe d als Hilfspersonen zum Zugang ermächtigt worden sind.
 
-<sup>2</sup> Zugang zu den Belegen können sie nur den Berechtigten nach Absatz 1 Buchstaben a und d Ziffer 1 gewähren. Sie treffen Massnahmen zur Einhaltung von Artikel 949*b* Absatz 2 ZGB sowie zur Gewährleistung der Vertraulichkeit der Belege.[^32]
+<sup>2</sup> Zugang zu den Belegen können sie nur den Berechtigten nach Absatz 1 Buchstaben a und d Ziffer 1 gewähren. Sie treffen Massnahmen zur Einhaltung von Artikel 949*b* Absatz 2 ZGB sowie zur Gewährleistung der Vertraulichkeit der Belege.[^34]
 
-<sup>3</sup> Vom Zugang ausgeschlossen sind die zur Identifizierung beigelegten Dokumente nach Artikel 51 Absatz 1 Buchstabe a.[^33]
+<sup>3</sup> Vom Zugang ausgeschlossen sind die zur Identifizierung beigelegten Dokumente nach Artikel 51 Absatz 1 Buchstabe a.[^35]
 
-###### Art. 29[^34] Erweiterter elektronischer Zugang: Modalitäten
+###### Art. 29[^36] Erweiterter elektronischer Zugang: Modalitäten
 
 <sup>1</sup>
 
@@ -438,7 +440,7 @@ Die Kantone regeln die Modalitäten des erweiterten elektronischen Zugangs, insb
 
 <sup>2</sup> Sie geben die Zugriffberechtigungen in geeigneter Form öffentlich bekannt.
 
-###### Art. 30[^35] Erweiterter elektronischer Zugang: Protokollierung, Entzug der Zugriffsberechtigung bei Missbrauch
+###### Art. 30[^37] Erweiterter elektronischer Zugang: Protokollierung, Entzug der Zugriffsberechtigung bei Missbrauch
 
 <sup>1</sup> Beim erweiterten elektronischen Zugang werden Zugriffe vom System automatisch protokolliert. Die Protokolle enthalten mindestens folgende Angaben: Identität und Funktion der Person oder Behörde, die auf das System zugreift, sowie Grundstücksnummer und Zugriffszeitpunkt. Sie werden während zwei Jahren aufbewahrt.
 
@@ -448,9 +450,9 @@ Die Kantone regeln die Modalitäten des erweiterten elektronischen Zugangs, insb
 
 <sup>4</sup> Stellt der Kanton oder der private Aufgabenträger eine unrechtmässige Datenbearbeitung fest, insbesondere einen unbefugten Datenzugriff, so entzieht er die Zugriffsberechtigung unverzüglich.
 
-###### Art. 30a[^36] Statistische Datenerhebung
+###### Art. 30a[^38] Statistische Datenerhebung
 
-Die Mitwirkungspflichten der Grundbuchämter bei den Erhebungen des Bundesamtes für Statistik richten sich nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^37] und seinen Ausführungsbestimmungen.
+Die Mitwirkungspflichten der Grundbuchämter bei den Erhebungen des Bundesamtes für Statistik richten sich nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^39] und seinen Ausführungsbestimmungen.
 
 ###### Art. 31 Inhalt von Auszügen aus dem Grundbuch
 
@@ -473,13 +475,13 @@ Er enthält zudem:
 
 <sup>5</sup> Auszüge werden auch aus dem Tagebuch, den Hilfsregistern und den Belegen erstellt.
 
-###### Art. 32[^38] Erstellung von amtlichen Auszügen
+###### Art. 32[^40] Erstellung von amtlichen Auszügen
 
 <sup>1</sup> Papierauszüge aus dem informatisierten Grundbuch werden als Ausdrucke aus dem System erstellt und durch die zuständige Person des Grundbuchamts mit Datum und Unterschrift beglaubigt.
 
 <sup>2</sup> Papierauszüge aus dem Papiergrundbuch werden als Kopien oder Abschriften erstellt und durch die zuständige Person des Grundbuchamts mit Datum und Unterschrift beglaubigt. Erfordern die Umstände nichts anderes, so können Auszüge, die durch Kopie eines Hauptbuchblatts erstellt werden, auch gelöschte Daten wiedergeben.
 
-<sup>3</sup> Die Erstellung von elektronischen amtlichen Auszügen aus dem informatisierten Grundbuch richtet sich nach der Verordnung vom 8. Dezember 2017[^39] über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (EÖBV).
+<sup>3</sup> Die Erstellung von elektronischen amtlichen Auszügen aus dem informatisierten Grundbuch richtet sich nach der Verordnung vom 8. Dezember 2017[^41] über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (EÖBV).
 
 <sup>4</sup> Die Kantone können elektronische amtliche Auszüge aus dem Papiergrundbuch anbieten. Die Erstellung richtet sich nach der EÖBV.
 
@@ -491,7 +493,7 @@ Das Grundbuchamt kann zu Informationszwecken auch nichtbeglaubigte Ausdrucke aus
 
 Die Kantone können die Daten, die sie nach Artikel 970*a* Absatz 1 ZGB zur Veröffentlichung vorsehen, in elektronischer Form öffentlich zugänglich machen.
 
-## 6a. Kapitel:[^40] Landesweite Grundstücksuche der berechtigten Behörden
+## 6a. Kapitel:[^42] Landesweite Grundstücksuche der berechtigten Behörden
 
 ###### Art. 34a Grundsatz
 
@@ -610,7 +612,7 @@ Die Protokolle enthalten folgende Angaben:
 
 <sup>3</sup> Sie werden während zwei Jahren aufbewahrt.
 
-<sup>4</sup> Die Einsicht in die Protokolle richtet sich nach dem Bundesgesetz vom 19. Juni 1992[^41] über den Datenschutz.
+<sup>4</sup> Die Einsicht in die Protokolle richtet sich nach dem Bundesgesetz vom 19. Juni 1992[^43] über den Datenschutz.
 
 ###### Art. 34g Zugriffskontrolle durch die Kantone, Auskunftsrechte der Grundeigentümerinnen und Grundeigentümer
 
@@ -645,7 +647,7 @@ Es kann die Zugriffsberechtigung entziehen, wenn:
 
 <sup>5</sup> Das EGBA erhebt für Bewilligungen nach Artikel 34*b*Absatz 3 eine Gebühr nach Zeitaufwand. Der Stundenansatz beträgt 250 Franken.
 
-<sup>6</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^42].
+<sup>6</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^44].
 
 ## 7. Kapitel: Datensicherheit und Aufbewahrungspflicht
 
@@ -704,16 +706,16 @@ Der Geschäftsverkehr mit dem Grundbuchamt umfasst:
 
 <sup>1</sup> Die Kantone können für ihre Grundbuchämter den elektronischen Geschäftsverkehr zulassen.
 
-<sup>2</sup> Soweit das Grundbuchrecht nichts Abweichendes bestimmt, richtet sich der elektronische Geschäftsverkehr sinngemäss nach der Verordnung vom 18. Juni 2010[^43] über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren.
+<sup>2</sup> Soweit das Grundbuchrecht nichts Abweichendes bestimmt, richtet sich der elektronische Geschäftsverkehr sinngemäss nach der Verordnung vom 18. Juni 2010[^45] über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren.
 
 ###### Art. 40 Übermittlung
 
 <sup>1</sup>
 
-Elektronische Eingaben an die Grundbuchämter können über die Zustellplattformen nach den Artikeln 2 und 4 der Verordnung vom 18. Juni 2010[^44] über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren oder über Internetseiten des Bundes oder der Kantone erfolgen, sofern diese:
+Elektronische Eingaben an die Grundbuchämter können über die Zustellplattformen nach den Artikeln 2 und 4 der Verordnung vom 18. Juni 2010[^46] über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren oder über Internetseiten des Bundes oder der Kantone erfolgen, sofern diese:
 
 - a. die Vertraulichkeit (Verschlüsselung) gewährleisten; und
-- b.[^45] eine mit einem geregelten elektronischen Siegel und einem elektronischen Zeitstempel nach Artikel 2 Buchstaben d und i des Bundesgesetzes vom 18. März 2016[^46] über die elektronische Signatur (ZertES) versehene Quittung über die Eingabe ausstellen.
+- b.[^47] eine mit einem geregelten elektronischen Siegel und einem elektronischen Zeitstempel nach Artikel 2 Buchstaben d und i des Bundesgesetzes vom 18. März 2016[^48] über die elektronische Signatur (ZertES) versehene Quittung über die Eingabe ausstellen.
 
 <sup>2</sup> Das EJPD kann die Abwicklung und Automatisierung des elektronischen Geschäftsverkehrs regeln, namentlich in Bezug auf Formulare, Datenformate, Datenstrukturen, Geschäftsprozesse und alternative Übermittlungsverfahren.
 
@@ -733,13 +735,13 @@ Eingaben gelten in dem Zeitpunkt als beim Grundbuchamt eingegangen, den die Quit
 
 ###### Art. 44 Zustellungen durch das Grundbuchamt
 
-<sup>1</sup> Zustellungen des Grundbuchamts müssen mit einer qualifizierten elektronischen Signatur mit qualifiziertem elektronischem Zeitstempel nach Artikel 2 Buchstaben e und j ZertES[^47] unterzeichnet sein.[^48]
+<sup>1</sup> Zustellungen des Grundbuchamts müssen mit einer qualifizierten elektronischen Signatur mit qualifiziertem elektronischem Zeitstempel nach Artikel 2 Buchstaben e und j ZertES[^49] unterzeichnet sein.[^50]
 
-<sup>1bis</sup> Handelt es sich beim zuzustellenden Dokument um eine elektronische öffentliche Urkunde oder eine elektronische Beglaubigung gemäss EÖBV[^49], so finden die entsprechenden Bestimmungen Anwendung.[^50]
+<sup>1bis</sup> Handelt es sich beim zuzustellenden Dokument um eine elektronische öffentliche Urkunde oder eine elektronische Beglaubigung gemäss EÖBV[^51], so finden die entsprechenden Bestimmungen Anwendung.[^52]
 
 <sup>2</sup>
 
-Die Zertifikate müssen folgende Attribute enthalten:[^51]
+Die Zertifikate müssen folgende Attribute enthalten:[^53]
 
 - a. den Namen und Vornamen sowie die offizielle Funktionsbezeichnung der Zertifikatinhaberin oder des Zertifikatinhabers;
 - b. die Bezeichnung der Organisation und den Kantonsnamen.
@@ -818,10 +820,10 @@ Wer sich mit einer Bestätigung der zuständigen Behörde als Willensvollstrecke
 
 Die Anmeldungsbelege müssen folgende Angaben über die verfügende Person und die erwerbende Person enthalten:
 
-- a.[^52]
+- a.[^54]
   für natürliche Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, den Wohnort, den Heimatort oder die Staatsangehörigkeit; den Anmeldungsbelegen sind zur Identifizierung eine Kopie des Passes oder der Identitätskarte sowie eines der nachfolgenden Dokumente beizulegen:
-  - 1. eine Kopie des Versicherungsausweises nach Artikel 135<sup>bis</sup> AHVV[^53],
-  - 2. eine Kopie der Versichertenkarte nach Artikel 1 der Verordnung vom 14. Februar 2007[^54] über die Versichertenkarte für die obligatorische Krankenversicherung,
+  - 1. eine Kopie des Versicherungsausweises nach Artikel 135<sup>bis</sup> AHVV[^55],
+  - 2. eine Kopie der Versichertenkarte nach Artikel 1 der Verordnung vom 14. Februar 2007[^56] über die Versichertenkarte für die obligatorische Krankenversicherung,
   - 3. eine schriftliche Erklärung der Person, aus welcher ihr Geburtsort, ihr Familienname, ihre AHV-Nummer und die Vornamen der Eltern sowie bei Verheirateten ihr Ledigname hervorgehen;
 - b. für juristische Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz, die Rechtsform, wenn diese nicht aus der Firma oder dem Namen hervorgeht, sowie die Unternehmens-Identifikationsnummer (UID);
 - c. für andere Gesellschaften und Gemeinschaften, in denen die beteiligten Personen durch Gesetzesvorschrift oder Vertrag verbunden und Gesamteigentümer sind: die Angaben über die daran beteiligten Personen nach Buchstabe a oder b.
@@ -872,32 +874,32 @@ Zur Anmeldung der Anmerkung einer Eigentumsbeschränkung befugt ist:
 
 <sup>4</sup> Die vertretungsberechtigten Personen und die Behörden können die Anmerkung einer Vertretung nach Artikel 962*a* ZGB anmelden.
 
-<sup>5</sup> Nachkommen des Verpächters oder der Verpächterin eines landwirtschaftlichen Gewerbes können die Anmerkung des Vorpachtrechts (Art. 5 des BG vom 4. Okt. 1985[^55] über die landwirtschaftliche Pacht) anmelden.
+<sup>5</sup> Nachkommen des Verpächters oder der Verpächterin eines landwirtschaftlichen Gewerbes können die Anmerkung des Vorpachtrechts (Art. 5 des BG vom 4. Okt. 1985[^57] über die landwirtschaftliche Pacht) anmelden.
 
 ###### Art. 55 bundesrechtliche Verfügungsbeschränkungen
 
-<sup>1</sup> Die zuständige richterliche Behörde oder gestützt auf deren vollstreckbare Anordnung der Ehegatte, die Ehegattin, der eingetragene Partner oder die eingetragene Partnerin kann die Anmerkung einer Beschränkung der Verfügungsbefugnis über ein Grundstück nach Artikel 178 Absatz 3 ZGB oder Artikel 22 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^56] anmelden.
+<sup>1</sup> Die zuständige richterliche Behörde oder gestützt auf deren vollstreckbare Anordnung der Ehegatte, die Ehegattin, der eingetragene Partner oder die eingetragene Partnerin kann die Anmerkung einer Beschränkung der Verfügungsbefugnis über ein Grundstück nach Artikel 178 Absatz 3 ZGB oder Artikel 22 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^58] anmelden.
 
-<sup>2</sup> Vorsorgeeinrichtungen dürfen die Anmerkung einer Veräusserungsbeschränkung zur Sicherung des Vorsorgezwecks nach Artikel 30*e* Absatz 2 BVG[^57] nur mit Zustimmung des Eigentümers oder der Eigentümerin anmelden.
+<sup>2</sup> Vorsorgeeinrichtungen dürfen die Anmerkung einer Veräusserungsbeschränkung zur Sicherung des Vorsorgezwecks nach Artikel 30*e* Absatz 2 BVG[^59] nur mit Zustimmung des Eigentümers oder der Eigentümerin anmelden.
 
-<sup>3</sup> Das Konkurs- oder Nachlassgericht und das zuständige Betreibungs- oder Konkursamt können die in den Artikeln 176 Absatz 2, 296, 319 und 345 des Bundesgesetzes vom 11. April 1889[^58] über Schuldbetreibung und Konkurs sowie in Artikel 23*a* der Verordnung vom 23. April 1920[^59] über die Zwangsverwertung von Grundstücken vorgesehenen Anmerkungen anmelden.
+<sup>3</sup> Das Konkurs- oder Nachlassgericht und das zuständige Betreibungs- oder Konkursamt können die in den Artikeln 176 Absatz 2, 296, 319 und 345 des Bundesgesetzes vom 11. April 1889[^60] über Schuldbetreibung und Konkurs sowie in Artikel 23*a* der Verordnung vom 23. April 1920[^61] über die Zwangsverwertung von Grundstücken vorgesehenen Anmerkungen anmelden.
 
 ###### Art. 56 Grundbuchsperre
 
 Der Eigentümer, die Eigentümerin oder die zuständige Behörde kann die Anmerkung einer Grundbuchsperre anmelden, wenn ein vollstreckbarer Entscheid ergangen ist betreffend:
 
-- a. eine Beschlagnahme im Strafverfahren (Art. 266 Abs. 3 der Strafprozessordnung[^60]) und im Verwaltungsstrafverfahren (Art. 46 des BG vom 22. März 1974[^61] über das Verwaltungsstrafrecht);
-- b. eine vorsorgliche Massnahme im Zivilprozess (Art. 262 Bst. c der Zivilprozessordnung[^62]) mit Ausnahme der Fälle, in denen das ZGB eine Vormerkung vorsieht (Art. 960, 961 ZGB);
-- c. vorsorgliche Massnahmen, die von der zuständigen Behörde in Anwendung des Bundesgesetzes vom 16. Dezember 1983[^63] über den Erwerb von Grundstücken durch Personen im Ausland angeordnet wurden;
+- a. eine Beschlagnahme im Strafverfahren (Art. 266 Abs. 3 der Strafprozessordnung[^62]) und im Verwaltungsstrafverfahren (Art. 46 des BG vom 22. März 1974[^63] über das Verwaltungsstrafrecht);
+- b. eine vorsorgliche Massnahme im Zivilprozess (Art. 262 Bst. c der Zivilprozessordnung[^64]) mit Ausnahme der Fälle, in denen das ZGB eine Vormerkung vorsieht (Art. 960, 961 ZGB);
+- c. vorsorgliche Massnahmen, die von der zuständigen Behörde in Anwendung des Bundesgesetzes vom 16. Dezember 1983[^65] über den Erwerb von Grundstücken durch Personen im Ausland angeordnet wurden;
 - d. vorsorgliche Massnahmen, die von der zuständigen Behörde in Anwendung von kantonalem Recht angeordnet wurden, sofern sich das Verfahren nach kantonalem Recht richtet.
 
 ###### Art. 57 Bäuerliches Bodenrecht
 
-Die nach Artikel 80 BGBB[^64] zuständige Behörde meldet die Anmerkung der Unterstellung oder Nichtunterstellung eines Grundstücks unter das bäuerliche Bodenrecht an (Art. 86 BGBB, Art. 3 der V vom 4. Okt. 1993[^65] über das bäuerliche Bodenrecht).
+Die nach Artikel 80 BGBB[^66] zuständige Behörde meldet die Anmerkung der Unterstellung oder Nichtunterstellung eines Grundstücks unter das bäuerliche Bodenrecht an (Art. 86 BGBB, Art. 3 der V vom 4. Okt. 1993[^67] über das bäuerliche Bodenrecht).
 
 ###### Art. 58 Trustverhältnis
 
-Die Anmerkung eines Trustverhältnisses (Art. 149*d* des BG vom 18. Dez. 1987[^66] über das Internationale Privatrecht) wird eingetragen gestützt auf:
+Die Anmerkung eines Trustverhältnisses (Art. 149*d* des BG vom 18. Dez. 1987[^68] über das Internationale Privatrecht) wird eingetragen gestützt auf:
 
 - a. eine Anmeldung des im Grundbuch eingetragenen Begründers oder der im Grundbuch eingetragenen Begründerin im Zusammenhang mit dem Einbringen des Grundstücks in den Trust;
 - b. eine Anmeldung von im Grundbuch eingetragenen Trustees;
@@ -912,7 +914,7 @@ Die Auszahlung einer Entschädigung für die Enteignung von Nachbarrechten wird 
 
 ###### Art. 60 Änderungen der Landesgrenze
 
-<sup>1</sup> Soll die Landesgrenze geändert werden, so meldet die kantonale Vermessungsaufsicht nach Artikel 42 Absatz 1 VAV[^67] dem Grundbuchamt des Kreises die Änderung zur Anmerkung an.
+<sup>1</sup> Soll die Landesgrenze geändert werden, so meldet die kantonale Vermessungsaufsicht nach Artikel 42 Absatz 1 VAV[^69] dem Grundbuchamt des Kreises die Änderung zur Anmerkung an.
 
 <sup>2</sup> Das Grundbuchamt merkt den Tatbestand auf den Hauptbuchblättern der betroffenen Grundstücke an.
 
@@ -952,7 +954,7 @@ Ist für den Erwerb des Eigentums die Eintragung in das Grundbuch konstitutiv (A
 - a. bei einem privatrechtlichen Vertrag: durch eine öffentliche Urkunde oder einen Vertrag in der vom Bundesrecht vorgesehenen Form;
 - b. bei der Erbteilung: durch die schriftliche Zustimmungserklärung aller Miterbinnen und Miterben oder durch einen schriftlichen Teilungsvertrag;
 - c. bei einem Vermächtnis: durch eine beglaubigte Kopie der Verfügung von Todes wegen und die Annahmeerklärung des Vermächtnisnehmers oder der Vermächtnisnehmerin;
-- d. bei der Ausübung eines Vorkaufsrechts: durch den Kaufvertrag und die Ausübungserklärung der vorkaufsberechtigten Person; bei einem vertraglichen Vorkaufsrecht, das nicht vorgemerkt ist, zudem durch den Vorkaufsvertrag (Art. 216 Abs. 2 und 3 OR[^68]);
+- d. bei der Ausübung eines Vorkaufsrechts: durch den Kaufvertrag und die Ausübungserklärung der vorkaufsberechtigten Person; bei einem vertraglichen Vorkaufsrecht, das nicht vorgemerkt ist, zudem durch den Vorkaufsvertrag (Art. 216 Abs. 2 und 3 OR[^70]);
 - e. bei der Ausübung eines Kaufs- oder Rückkaufsrechts: durch die Ausübungserklärung der berechtigten Person; bei einem vertraglichen Kaufs- oder Rückkaufsrecht, das nicht vorgemerkt ist, zudem durch den Kaufrechts- oder Rückkaufsrechtsvertrag;
 - f. bei einem völkerrechtlichen Vertrag oder einem verwaltungsrechtlichen Vertrag zwischen öffentlich-rechtlichen Organisationen mit Rechtspersönlichkeit über die Übertragung von Grundstücken des Verwaltungsvermögens: durch eine beglaubigte Kopie dieses Vertrags;
 - g. bei einer Verfügung einer Verwaltungsbehörde: durch die rechtskräftige Verfügung;
@@ -1116,10 +1118,10 @@ In den folgenden Fällen ist als Rechtsgrundausweis ein schriftlicher Nachweis e
 Der Rechtsgrundausweis zur Vormerkung vertraglich vereinbarter persönlicher Rechte bedarf der öffentlichen Beurkundung bei:
 
 - a. Kaufs- und Rückkaufsrechten;
-- b. Vorkaufsrechten mit zum Voraus bestimmtem Preis (Art. 216 Abs. 2 OR[^69], Art. 712*c* Abs. 1 ZGB);
+- b. Vorkaufsrechten mit zum Voraus bestimmtem Preis (Art. 216 Abs. 2 OR[^71], Art. 712*c* Abs. 1 ZGB);
 - c. Rückfallsrechten bei Schenkungen (Art. 247 OR);
 - d. Aufhebung des Teilungsanspruchs (Art. 650 Abs. 2 ZGB);
-- e. Aufhebung oder Abänderung des Zuweisungsanspruchs im bäuerlichen Bodenrecht (Art. 39 BGBB[^70]);
+- e. Aufhebung oder Abänderung des Zuweisungsanspruchs im bäuerlichen Bodenrecht (Art. 39 BGBB[^72]);
 - f. Aufhebung oder Abänderung gesetzlicher Vorkaufsrechte an Grundstücken (Art. 681*b* ZGB);
 - g. Nachrückungsrechten von Grundpfandgläubigern und -gläubigerinnen (Art. 814 Abs. 3 ZGB);
 - h. Vormerkungen im Zusammenhang mit Dienstbarkeiten (Art. 740*a*, 779*a* Abs. 2 ZGB).
@@ -1193,7 +1195,7 @@ Es prüft:
 
 <sup>1</sup> Geht die Anmeldung vom eingetragenen Eigentümer oder von der eingetragenen Eigentümerin aus, so prüft das Grundbuchamt, ob die anmeldende mit der eingetragenen Person identisch ist.
 
-<sup>2</sup> Geht die Anmeldung von einer Person aus, die ein Recht schon vor der Eintragung erworben hat (Art. 656 Abs. 2, 665 Abs. 2 und 3, 836, 963 Abs. 2 ZGB, Art. 34 Abs. 3 BGBB[^71], Art. 22 Abs. 1, 52 und 73 Abs. 2 FusG), so prüft es, ob die anmeldende mit der berechtigten Person identisch ist.
+<sup>2</sup> Geht die Anmeldung von einer Person aus, die ein Recht schon vor der Eintragung erworben hat (Art. 656 Abs. 2, 665 Abs. 2 und 3, 836, 963 Abs. 2 ZGB, Art. 34 Abs. 3 BGBB[^73], Art. 22 Abs. 1, 52 und 73 Abs. 2 FusG), so prüft es, ob die anmeldende mit der berechtigten Person identisch ist.
 
 <sup>3</sup> Geht die Anmeldung von der aus dem Eintrag berechtigten Person aus (Art. 964 Abs. 1 ZGB), so prüft es, ob die anmeldende mit der berechtigten Person identisch ist.
 
@@ -1207,7 +1209,7 @@ Erfolgt die Anmeldung durch eine Behörde oder eine Person mit öffentlichen Auf
 
 <sup>2</sup> Die Unterschrift der anmeldenden Person muss nicht beglaubigt werden, wenn die Beglaubigung schon in einer öffentlichen Urkunde enthalten ist.
 
-<sup>3</sup> Die elektronische Beglaubigung einer elektronischen Signatur richtet sich nach der EÖBV[^72], insbesondere nach deren Artikel 16 EÖBV.[^73]
+<sup>3</sup> Die elektronische Beglaubigung einer elektronischen Signatur richtet sich nach der EÖBV[^74], insbesondere nach deren Artikel 16 EÖBV.[^75]
 
 ###### Art. 87 Mangelhafte Anträge
 
@@ -1521,7 +1523,7 @@ Artikel 110 gilt sinngemäss, wenn nachträglich noch andere Grundstücke nach A
 
 ###### Art. 114 Gesetzlicher Übergang der Gläubigerrechte einer Teilforderung
 
-<sup>1</sup> Gehen die Gläubigerrechte für eine Teilforderung von Gesetzes wegen auf einen neuen Gläubiger oder eine neue Gläubigerin über (Art. 110 OR[^74]), so wird auf Antrag der beteiligten Gläubiger und Gläubigerinnen unter entsprechender Reduktion des bisherigen Pfandrechts ein Teilpfandrecht in diesem Betrag und an derselben Pfandstelle eingetragen.
+<sup>1</sup> Gehen die Gläubigerrechte für eine Teilforderung von Gesetzes wegen auf einen neuen Gläubiger oder eine neue Gläubigerin über (Art. 110 OR[^76]), so wird auf Antrag der beteiligten Gläubiger und Gläubigerinnen unter entsprechender Reduktion des bisherigen Pfandrechts ein Teilpfandrecht in diesem Betrag und an derselben Pfandstelle eingetragen.
 
 <sup>2</sup> Geht das Teilpfandrecht dem bisherigen Pfandrecht im Rang nach, so wird die Pfandstelle geteilt.
 
@@ -1977,11 +1979,11 @@ Das EJPD ermächtigt den Kanton zur Führung des informatisierten Grundbuchs, we
 
 <sup>2</sup> Mit der Ermächtigung genehmigt das EJPD die kantonalen Ausführungsbestimmungen, wenn diese noch der Genehmigung bedürfen.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Artikeln 27*k*–27*n* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^75].
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Artikeln 27*k*–27*n* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^77].
 
 <sup>4</sup> Entspricht das System den gesetzlichen Anforderungen nicht oder können die kantonalen Ausführungsbestimmungen nicht ohne Vorbehalt genehmigt werden, so weist das EJPD das Gesuch zurück.
 
-###### Art. 160a[^76] Austausch, vollständige Erneuerung und wesentliche Änderungen am System
+###### Art. 160a[^78] Austausch, vollständige Erneuerung und wesentliche Änderungen am System
 
 <sup>1</sup> Die Artikel 159 und 160 gelten sinngemäss, wenn ein Kanton, nachdem er eine Ermächtigung zur Führung des informatisierten Grundbuchs erhalten hat, das System austauscht oder vollständig erneuert oder am System wesentliche Änderungen vornimmt (Art. 15).
 
@@ -1989,7 +1991,7 @@ Das EJPD ermächtigt den Kanton zur Führung des informatisierten Grundbuchs, we
 
 ###### Art. 161 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. Februar 1910[^77] betreffend das Grundbuch wird aufgehoben.
+Die Verordnung vom 22. Februar 1910[^79] betreffend das Grundbuch wird aufgehoben.
 
 ###### Art. 162 Änderung bisherigen Rechts
 
@@ -2003,9 +2005,9 @@ Die im Grundbuch vor dem 1. Januar 2012 eingetragenen, als Schuldbrief bezeichne
 
 Öffentlich-rechtliche Eigentumsbeschränkungen, die vor dem 1. Januar 2012 rechtskräftig angeordnet wurden, müssen im Grundbuch nicht angemerkt werden.
 
-###### Art. 164a[^78] Übergangsbestimmungen zur Änderung vom 10. Dezember 2021: Zuordnung der AHV-Nummern bereits im Hauptbuch eingetragener Personen
+###### Art. 164a[^80] Übergangsbestimmungen zur Änderung vom 10. Dezember 2021: Zuordnung der AHV-Nummern bereits im Hauptbuch eingetragener Personen
 
-<sup>1</sup> Das Grundbuchamt ordnet den natürlichen Personen, denen ein Recht an einem Grundstück zusteht und die bei Inkrafttreten der Änderung vom 10. Dezember 2021 bereits im Hauptbuch eingetragen sind, ihre AHV-Nummern im Standardverfahren für ganze Datenbestände nach Artikel 134<sup>quater</sup> Absatz 2 AHVV[^79] zu.
+<sup>1</sup> Das Grundbuchamt ordnet den natürlichen Personen, denen ein Recht an einem Grundstück zusteht und die bei Inkrafttreten der Änderung vom 10. Dezember 2021 bereits im Hauptbuch eingetragen sind, ihre AHV-Nummern im Standardverfahren für ganze Datenbestände nach Artikel 134<sup>quater</sup> Absatz 2 AHVV[^81] zu.
 
 <sup>2</sup> Zu diesem Zweck übermittelt es der ZAS den Bestand der Daten nach Artikel 90 Absatz 1 Buchstabe a zu diesen Personen. Die erstmalige Übermittlung ist innert zwei Jahren nach Inkrafttreten dieser Änderung vorzunehmen.
 
@@ -2021,17 +2023,17 @@ Die Kantone sorgen dafür, dass den im Hauptbuch bereits eingetragenen natürlic
 - b. den Personen, die zwischen dem 1. Januar 1948 und dem 31. Dezember 2011 in das Hauptbuch eingetragen worden sind: innert fünf Jahren nach Inkrafttreten dieser Änderung;
 - c. den Personen, die vor dem 1. Januar 1948 in das Hauptbuch eingetragen worden sind: innert sieben Jahren nach Inkrafttreten dieser Änderung.
 
-###### Art. 164b[^80] Übergangsbestimmungen zur Änderung vom 10. Dezember 2021: Zugang des Grundstücksuchdienstes zu den rechtswirksamen Daten des Hauptbuchs und Übermittlung von Daten an den Suchindex
+###### Art. 164b[^82] Übergangsbestimmungen zur Änderung vom 10. Dezember 2021: Zugang des Grundstücksuchdienstes zu den rechtswirksamen Daten des Hauptbuchs und Übermittlung von Daten an den Suchindex
 
 <sup>1</sup> Die Kantone stellen innert einem Jahr nach Inkrafttreten der Änderung vom 10. Dezember 2021 die Funktionsfähigkeit der Schnittstelle für den Datenabruf durch den Grundstücksuchdienst (Art. 34*c*Abs. 1) sicher.
 
 <sup>2</sup> Innerhalb derselben Frist liefern sie dem Suchindex des Grundstücksuchdienstes erstmalig den gesamten Bestand der Daten nach Artikel 34*b* Absätze 5 und 6.
 
-###### Art. 164c[^81] Übergangsbestimmungen zur Änderung vom 10. Dezember 2021: Gebühren
+###### Art. 164c[^83] Übergangsbestimmungen zur Änderung vom 10. Dezember 2021: Gebühren
 
 Im ersten Jahr nach Inkrafttreten der Änderung vom 10. Dezember 2021 werden für die Nutzung des Grundstücksuchdienstes keine Gebühren erhoben.
 
-###### Art. 164d[^82] Übergangsbestimmungen zur Änderung vom 10. Dezember 2021: Fristverlängerungen bei Austausch oder vollständiger Erneuerung des Systems
+###### Art. 164d[^84] Übergangsbestimmungen zur Änderung vom 10. Dezember 2021: Fristverlängerungen bei Austausch oder vollständiger Erneuerung des Systems
 
 Hat ein Kanton innerhalb der letzten zwei Jahre vor Inkrafttreten der Änderung vom 10. Dezember 2021 das für das informatisierte Grundbuch verwendete System durch ein neues System ausgetauscht, vollständig erneuert oder den Austausch oder die Erneuerung beschlossen, so kann er in seiner Gesetzgebung eine angemessene Verlängerung der in Artikel 164*a* Absätze 2 und 5 sowie in Artikel 164*b* vorgesehenen Fristen vorsehen.
 
@@ -2047,7 +2049,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^83]
+…[^85]
 
 [^1]: SR 210
 [^2]: SR 221.301
@@ -2065,70 +2067,72 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^14]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
 [^15]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
 [^16]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^17]: SR 721.80
-[^18]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^19]: SR 831.101
-[^20]: SR 831.101
+[^17]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^18]: SR 211.432.2
+[^19]: SR 721.80
+[^20]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
 [^21]: SR 831.101
-[^22]: SR 831.40
-[^23]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
-[^24]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
-[^25]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Juli 2020 (AS 2019 3049).
+[^22]: SR 831.101
+[^23]: SR 831.101
+[^24]: SR 831.40
+[^25]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
 [^26]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
-[^27]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^28]: SR 211.412.11
-[^29]: SR 935.12
-[^30]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^31]: SR 831.40
-[^32]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^33]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^34]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
-[^35]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
-[^36]: Eingefügt durch Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
-[^37]: SR 431.01
-[^38]: Fassung gemäss Anhang Ziff. II 3 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^39]: SR 211.435.1
-[^40]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^41]: SR 235.1
-[^42]: SR 172.041.1
-[^43]: SR 272.1
-[^44]: SR 272.1
-[^45]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-[^46]: SR 943.03
-[^47]: SR 943.03
-[^48]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-[^49]: SR 211.435.1
-[^50]: Eingefügt durch Anhang Ziff. II 3 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^51]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-[^52]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^53]: SR 831.101
-[^54]: SR 832.105
-[^55]: SR 221.213.2
-[^56]: SR 211.231
-[^57]: SR 831.40
-[^58]: SR 281.1
-[^59]: SR 281.42
-[^60]: SR 312.0
-[^61]: SR 313.0
-[^62]: SR 272
-[^63]: SR 211.412.41
-[^64]: SR 211.412.11
-[^65]: SR 211.412.110
-[^66]: SR 291
-[^67]: SR 211.432.2
-[^68]: SR 220
-[^69]: SR 220
-[^70]: SR 211.412.11
-[^71]: SR 211.412.11
-[^72]: SR 211.435.1
-[^73]: Fassung gemäss Anhang Ziff. II 3 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^74]: SR 220
-[^75]: SR 172.010.1
-[^76]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^77]: [BS 2 530; AS 1964 413, 456; 1965 467, 1255; 1987 1600; 1988 876; 1993 2904 Art. 7 Ziff. 1; 1995 14; 1996 3106; 2004 2669 Anhang Ziff. 2; 2005 1343; 2006 2923 Anhang 2 Ziff. 3, 4705 Ziff. II 19; 2008 2745 Anhang Ziff. I; 2009 4723 Anhang Ziff. I]
+[^27]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2019, mit Wirkung seit 1. Juli 2020 (AS 2019 3049).
+[^28]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
+[^29]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
+[^30]: SR 211.412.11
+[^31]: SR 935.12
+[^32]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
+[^33]: SR 831.40
+[^34]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
+[^35]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
+[^36]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
+[^37]: Fassung gemäss Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
+[^38]: Eingefügt durch Ziff. I der V vom 20. Sept. 2019, in Kraft seit 1. Juli 2020 (AS 2019 3049).
+[^39]: SR 431.01
+[^40]: Fassung gemäss Anhang Ziff. II 3 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
+[^41]: SR 211.435.1
+[^42]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
+[^43]: SR 235.1
+[^44]: SR 172.041.1
+[^45]: SR 272.1
+[^46]: SR 272.1
+[^47]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^48]: SR 943.03
+[^49]: SR 943.03
+[^50]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^51]: SR 211.435.1
+[^52]: Eingefügt durch Anhang Ziff. II 3 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
+[^53]: Fassung gemäss Anhang Ziff. II 3 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^54]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
+[^55]: SR 831.101
+[^56]: SR 832.105
+[^57]: SR 221.213.2
+[^58]: SR 211.231
+[^59]: SR 831.40
+[^60]: SR 281.1
+[^61]: SR 281.42
+[^62]: SR 312.0
+[^63]: SR 313.0
+[^64]: SR 272
+[^65]: SR 211.412.41
+[^66]: SR 211.412.11
+[^67]: SR 211.412.110
+[^68]: SR 291
+[^69]: SR 211.432.2
+[^70]: SR 220
+[^71]: SR 220
+[^72]: SR 211.412.11
+[^73]: SR 211.412.11
+[^74]: SR 211.435.1
+[^75]: Fassung gemäss Anhang Ziff. II 3 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
+[^76]: SR 220
+[^77]: SR 172.010.1
 [^78]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^79]: SR 831.101
+[^79]: [BS 2 530; AS 1964 413, 456; 1965 467, 1255; 1987 1600; 1988 876; 1993 2904 Art. 7 Ziff. 1; 1995 14; 1996 3106; 2004 2669 Anhang Ziff. 2; 2005 1343; 2006 2923 Anhang 2 Ziff. 3, 4705 Ziff. II 19; 2008 2745 Anhang Ziff. I; 2009 4723 Anhang Ziff. I]
 [^80]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^81]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
+[^81]: SR 831.101
 [^82]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
-[^83]: Die Änd. können unter AS 2011 4659 konsultiert werden.
+[^83]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
+[^84]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Jan. 2023 (AS 2021 918).
+[^85]: Die Änd. können unter AS 2011 4659 konsultiert werden.
