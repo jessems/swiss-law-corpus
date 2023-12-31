@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Loi fédérale du 15 décembre 2000 sur la protection contre les substances et les préparations dangereuses (Loi sur les produits chimiques, LChim)"
 short: "LChim"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2004-724-20230701-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-724-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection contre les substances et<br>les préparation
 
 (Loi sur les produits chimiques, LChim)
 
-du 15 décembre 2000 (État le 1<sup>er</sup> juillet 2023)
+du 15 décembre 2000 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -149,6 +149,12 @@ L’autorisation de mise sur le marché est octroyée si, pour l’usage prévu,
 <sup>3</sup> L’autorisation de mise sur le marché peut être refusée ou révoquée si les risques pour la santé suscitent des craintes et s’il existe un autre principe actif, autorisé pour le même type de produit biocide, qui présente un risque considérablement plus faible pour la santé et ne présente pas de désavantages importants pour l’usager sur les plans économique et pratique.
 
 <sup>4</sup> Le Conseil fédéral détermine les types et les procédures d’autorisation, ainsi que les dérogations au régime de l’autorisation applicables aux produits biocides. L’autorisation de mise sur le marché a une durée limitée.
+
+###### Art. 10a[^3] Obligation de communiquer concernant les produits biocides
+
+<sup>1</sup> Quiconque met sur le marché des produits biocides est tenu de communiquer à ce propos des données à la Confédération.
+
+<sup>2</sup> Le Conseil fédéral règle en particulier quelles données sont à saisir et à quelle instance elles doivent être communiquées.
 
 ###### Art. 11 Autorisation de mise sur le marché de produits phytosanitaires
 
@@ -289,9 +295,21 @@ Le Conseil fédéral édicte des dispositions réglant la procédure à suivre e
 
 ###### Art. 25 Mesures dans les entreprises et les établissements d’enseignement
 
-<sup>1</sup> Quiconque utilise des substances ou des préparations à titre professionnel ou commercial est tenu de prendre toutes mesures utiles à la protection de la vie et de la santé du personnel et dont la nécessité a été démontrée par l’expérience, que l’état de la technique permet d’appliquer et qui sont adaptées aux conditions de l’entreprise. Sous réserve des art. 42 et 45, l’exécution de la présente disposition est régie par la loi du 13 mars 1964 sur le travail[^3] et par la loi du 20 mars 1981 sur l’assurance-accidents[^4].
+<sup>1</sup> Quiconque utilise des substances ou des préparations à titre professionnel ou commercial est tenu de prendre toutes mesures utiles à la protection de la vie et de la santé du personnel et dont la nécessité a été démontrée par l’expérience, que l’état de la technique permet d’appliquer et qui sont adaptées aux conditions de l’entreprise. Sous réserve des art. 42 et 45, l’exécution de la présente disposition est régie par la loi du 13 mars 1964 sur le travail[^4] et par la loi du 20 mars 1981 sur l’assurance-accidents[^5].
 
 <sup>2</sup> Les entreprises et les établissements d’enseignement dans lesquels des substances ou des préparations dangereuses sont utilisées, à titre professionnel ou commercial, doivent désigner une personne qui réponde d’une utilisation réglementaire et soit capable de fournir aux autorités d’exécution tous les renseignements nécessaires (art. 42, al. 2). Cette personne doit posséder les qualifications nécessaires tant sur le plan technique qu’en matière d’exploitation. Son nom doit être communiqué à l’autorité cantonale compétente.
+
+###### Art. 25a[^6] Réduction des risques liés à l’utilisation de produits biocides
+
+<sup>1</sup> Les risques pour l’être humain, les animaux et l’environnement liés à l’utilisation de produits biocides doivent être réduits et la qualité de l’eau potable, des eaux de surface et des eaux souterraines doit être améliorée.
+
+<sup>2</sup>
+
+Le Conseil fédéral définit jusqu’en 2023:
+
+- a. les domaines à risque;
+- b. les objectifs de réduction des risques non acceptables dans ces domaines à risque;
+- c. la méthode selon laquelle la réalisation des objectifs est calculée.
 
 # Chapitre 4 Documentation et information
 
@@ -361,7 +379,7 @@ Elle coordonne les mesures d’exécution des cantons lorsqu’une exécution un
 - a. obliger les cantons à l’informer des mesures d’exécution qu’ils ont prises;
 - b. prescrire aux cantons des mesures visant à unifier l’exécution;
 - c. ordonner aux cantons de prendre des mesures d’exécution spéciales lors de circonstances extraordinaires;
-- d.[^5] promouvoir la formation et la formation continue des autorités d’exécution.
+- d.[^7] promouvoir la formation et la formation continue des autorités d’exécution.
 
 ###### Art. 34 Mise en œuvre
 
@@ -421,7 +439,7 @@ Le Conseil fédéral édicte les dispositions d’exécution. Il les réunit dan
 
 ###### Art. 40 Coopération internationale
 
-<sup>1</sup> Le Conseil fédéral peut, en complément de l’art. 18 de la loi du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^6], prévoir notamment la reconnaissance d’essais, d’inspections et d’évaluations effectués à l’étranger ou de rapports et de certificats établis à l’étranger.
+<sup>1</sup> Le Conseil fédéral peut, en complément de l’art. 18 de la loi du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^8], prévoir notamment la reconnaissance d’essais, d’inspections et d’évaluations effectués à l’étranger ou de rapports et de certificats établis à l’étranger.
 
 <sup>2</sup> Il peut, dans les limites des attributions que lui confère la présente loi, conclure des accords internationaux allant au-delà de ceux prévus à l’art. 14, al. 1, LETC.
 
@@ -494,15 +512,15 @@ Le Conseil fédéral fixe les émoluments perçus par les autorités fédérales
 
 # Chapitre 6 …
 
-###### Art. 48[^7]
+###### Art. 48[^9]
 
 # Chapitre 7 Dispositions pénales
 
-###### Art. 49 Crimes et délits[^8]
+###### Art. 49 Crimes et délits[^10]
 
 <sup>1</sup>
 
-Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire le fabricant qui, intentionnellement:[^9]
+Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire le fabricant qui, intentionnellement:[^11]
 
 - a. met sur le marché des substances ou des préparations destinées à un usage dont il sait ou doit savoir qu’il met directement en danger la vie ou la santé (art. 5, al. 1);
 - b. classe, emballe ou étiquette incorrectement des substances ou des préparations (art. 5, al. 1), ou n’établit pas de fiche technique de sécurité ou y inscrit de fausses indications ou des indications incomplètes (art. 7);
@@ -515,11 +533,11 @@ Est passible d’une peine privative de liberté de trois ans au plus ou d’une
 - e. enfreint des dispositions relatives aux substances et préparations (art. 19, al. 2, let. a à c, e et g);
 - f. contrevient à des mesures ordonnées en application de la clause de sauvegarde (art. 41).
 
-<sup>2</sup> ...[^10]
+<sup>2</sup> ...[^12]
 
 <sup>3</sup>
 
-Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^11]
+Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^13]
 
 - a. met sur le marché des substances ou des préparations dangereuses sans informer l’acquéreur, conformément aux dispositions y relatives, de leurs propriétés et des mesures de précaution et de protection à prendre ou sans lui remettre la fiche technique de sécurité (art. 7);
 - b. enfreint son devoir de diligence lors de l’utilisation de substances ou de préparations dangereuses et met ainsi sciemment en danger la vie ou la santé d’autres personnes (art. 8, 21, 23 et 25, al. 1);
@@ -531,15 +549,15 @@ Est passible d’une peine privative de liberté de trois ans au plus ou d’une
 - h. enfreint l’obligation de garder le secret (art. 30, al. 4, 43 et 44);
 - i. contrevient à des mesures ordonnées en application de la clause de sauvegarde (art. 41).
 
-<sup>4</sup> L’auteur est passible d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire s’il met des personnes gravement en danger en commettant une des infractions prévues à l’al. 1 ou 3.[^12]
+<sup>4</sup> L’auteur est passible d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire s’il met des personnes gravement en danger en commettant une des infractions prévues à l’al. 1 ou 3.[^14]
 
-<sup>5</sup> Il est puni d’une peine pécuniaire s’il agit par négligence.[^13]
+<sup>5</sup> Il est puni d’une peine pécuniaire s’il agit par négligence.[^15]
 
 ###### Art. 50 Contraventions
 
 <sup>1</sup>
 
-Est passible d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^14]
+Est passible d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^16]
 
 - a. enfreint les dispositions relatives au contrôle autonome (art. 5);
 - b. enfreint son devoir de diligence lors de l’utilisation de substances ou de préparations (art. 8, 21, 23 et 25, al. 1);
@@ -558,15 +576,15 @@ Est passible d’une amende de 20 000 francs au plus quiconque, intentionnelleme
 S’agissant d’un acte qui n’est pas punissable en vertu de l’al. 1 ou de l’art. 49, le Conseil fédéral peut réprimer les infractions aux dispositions d’exécution:
 
 - a. par une amende de 20 000 francs au plus si l’auteur agit intentionnellement;
-- b. par une amende si l’auteur agit par négligence.[^15]
+- b. par une amende si l’auteur agit par négligence.[^17]
 
 <sup>4</sup> La tentative et la complicité sont punissables.
 
-<sup>5</sup> et <sup>6</sup> ...[^16]
+<sup>5</sup> et <sup>6</sup> ...[^18]
 
 ###### Art. 51 Infractions commises dans les entreprises
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^17] s’appliquent aux infractions à la présente loi.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^19] s’appliquent aux infractions à la présente loi.
 
 ###### Art. 52 Poursuite et dénonciation
 
@@ -582,7 +600,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 ###### Art. 54 Dispositions transitoires
 
-<sup>1</sup> Les données collectées par le centre de documentation selon l’ancien droit (art. 18 de la loi du 21 mars 1969 sur les toxiques[^18]), notamment celles de la liste des toxiques (art. 4 de la loi sur les toxiques) peuvent être reprises dans le registre des produits (art. 27) et utilisées pour autant qu’elles soient nécessaires à l’exécution de la présente loi.
+<sup>1</sup> Les données collectées par le centre de documentation selon l’ancien droit (art. 18 de la loi du 21 mars 1969 sur les toxiques[^20]), notamment celles de la liste des toxiques (art. 4 de la loi sur les toxiques) peuvent être reprises dans le registre des produits (art. 27) et utilisées pour autant qu’elles soient nécessaires à l’exécution de la présente loi.
 
 <sup>2</sup> A compter de l’entrée en vigueur de la présente loi, le fabricant peut continuer à mettre sur le marché intérieur, pendant une année, des substances et des préparations emballées et étiquetées selon l’ancien droit et à les livrer à l’utilisateur final pendant deux ans. L’élaboration des fiches techniques de sécurité de ces substances et préparations et leur remise sont régies par l’ancien droit.
 
@@ -598,9 +616,9 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> août 2005[^19]
+Date de l’entrée en vigueur: 1<sup>er</sup> août 2005[^21]
 
-Art. 19, al. 2, let. a et d, 34, al. 1, let. e, 38, 49, al. 3, let. e, annexe ch. II 2 (art. 39, al. 1<sup>bis</sup>, de la loi sur la protection de l’environnement): 1<sup>er</sup> janvier 2005[^20]
+Art. 19, al. 2, let. a et d, 34, al. 1, let. e, 38, 49, al. 3, let. e, annexe ch. II 2 (art. 39, al. 1<sup>bis</sup>, de la loi sur la protection de l’environnement): 1<sup>er</sup> janvier 2005[^22]
 
 Annexe
 
@@ -608,33 +626,35 @@ Annexe
 
 I
 
-La loi du 21 mars 1969 sur les toxiques[^21] est abrogée.
+La loi du 21 mars 1969 sur les toxiques[^23] est abrogée.
 
 II
 
 Les textes législatifs suivants sont modifiés comme suit:
 
-…[^22]
+…[^24]
 
 [^1]: RS 101
 [^2]: FF 2000 623
-[^3]: RS 822.11
-[^4]: RS 832.20
-[^5]: Nouvelle teneur selon l’annexe ch. 30 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
-[^6]: RS 946.51
-[^7]: Abrogé par l’annexe ch. 90 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^8]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^9]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^10]: Abrogé par le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^3]: Introduit par le ch. I 1 de la LF du 19 mars 2021 sur la réduction des risques liés à l’utilisation de pesticides, en vigueur depuis le 1er janv. 2024 (RO 2022 263; 2023 708; FF 2020 6323, 6569).
+[^4]: RS 822.11
+[^5]: RS 832.20
+[^6]: Introduit par le ch. I 1 de la LF du 19 mars 2021 sur la réduction des risques liés à l’utilisation de pesticides, en vigueur depuis le 1er janv. 2024 (RO 2022 263; 2023 708; FF 2020 6323, 6569).
+[^7]: Nouvelle teneur selon l’annexe ch. 30 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^8]: RS 946.51
+[^9]: Abrogé par l’annexe ch. 90 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^10]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^11]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^12]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^12]: Abrogé par le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^13]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^14]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^15]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^16]: Abrogés par le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^17]: RS 313.0
-[^18]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7. RO 2004 4763 annexe ch. I]
-[^19]: O du 18 mai 2005 (RO 2005 2293).
-[^20]: ACF du 10 nov. 2004.
-[^21]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7]
-[^22]: Les mod. peuvent être consultées au RO 2004 4763.
+[^16]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^17]: Nouvelle teneur selon le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^18]: Abrogés par le ch. I 31 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^19]: RS 313.0
+[^20]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7. RO 2004 4763 annexe ch. I]
+[^21]: O du 18 mai 2005 (RO 2005 2293).
+[^22]: ACF du 10 nov. 2004.
+[^23]: [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4, 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7]
+[^24]: Les mod. peuvent être consultées au RO 2004 4763.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG)"
 short: "ChemG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2004-724-20230701-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2004-724-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Schutz vor gefährlichen Stoffen <br>und Zubereitunge
 
 (Chemikaliengesetz, ChemG)
 
-vom 15. Dezember 2000 (Stand am 1. Juli 2023)
+vom 15. Dezember 2000 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -149,6 +149,12 @@ Ein Biozidprodukt wird zugelassen, wenn es bei der vorgesehenen Verwendung insbe
 <sup>3</sup> Die Zulassung kann verweigert oder widerrufen werden, wenn die Risiken für die Gesundheit Anlass zur Besorgnis geben und wenn für dieselbe Art von Biozidprodukten ein anderer Wirkstoff zugelassen ist, von dem ein erheblich geringeres Risiko für die Gesundheit ausgeht und der für den Benutzer oder die Benutzerin keine wesentlichen wirtschaftlichen und praktischen Nachteile mit sich bringt.
 
 <sup>4</sup> Der Bundesrat legt die Zulassungsarten und -verfahren sowie die Ausnahmen von der Zulassungspflicht für Biozidprodukte fest. Die Zulassungen sind befristet.
+
+###### Art. 10a[^3] Mitteilungspflicht für Biozidprodukte
+
+<sup>1</sup> Wer Biozidprodukte in Verkehr bringt, ist verpflichtet, dem Bund Daten über das Inverkehrbringen mitzuteilen.
+
+<sup>2</sup> Der Bundesrat regelt insbesondere, welche Daten zu erfassen und welcher Stelle diese zu melden sind.
 
 ###### Art. 11 Zulassung für Pflanzenschutzmittel
 
@@ -289,9 +295,21 @@ Der Bundesrat erlässt Bestimmungen über Massnahmen, die nach einem Diebstahl, 
 
 ###### Art. 25 Massnahmen in Betrieben und Bildungsstätten
 
-<sup>1</sup> Wer beruflich oder gewerblich mit Stoffen oder Zubereitungen umgeht, muss zum Schutz von Leben und Gesundheit der Beschäftigten alle Massnahmen treffen, die nach der Erfahrung notwendig, nach dem Stand der Technik anwendbar und den Verhältnissen des Betriebes angemessen sind. Der Vollzug dieser Bestimmung richtet sich unter Vorbehalt der Artikel 42 und 45 nach dem Arbeitsgesetz vom 13. März 1964[^3] und dem Bundesgesetz vom 20. März 1981[^4] über die Unfallversicherung.
+<sup>1</sup> Wer beruflich oder gewerblich mit Stoffen oder Zubereitungen umgeht, muss zum Schutz von Leben und Gesundheit der Beschäftigten alle Massnahmen treffen, die nach der Erfahrung notwendig, nach dem Stand der Technik anwendbar und den Verhältnissen des Betriebes angemessen sind. Der Vollzug dieser Bestimmung richtet sich unter Vorbehalt der Artikel 42 und 45 nach dem Arbeitsgesetz vom 13. März 1964[^4] und dem Bundesgesetz vom 20. März 1981[^5] über die Unfallversicherung.
 
 <sup>2</sup> In Betrieben und Bildungsstätten, in denen beruflich oder gewerblich mit gefährlichen Stoffen oder Zubereitungen umgegangen wird, ist eine Person zu bezeichnen, die für Fragen des vorschriftsgemässen Umgangs zuständig ist und die den Vollzugsbehörden die erforderlichen Auskünfte (Art. 42 Abs. 2) erteilen kann. Sie muss über die nötigen fachlichen Qualifikationen und betrieblichen Kompetenzen verfügen. Ihr Name ist der zuständigen kantonalen Vollzugsbehörde mitzuteilen.
+
+###### Art. 25a[^6] Verminderung der Risiken durch den Einsatz von Biozidprodukten
+
+<sup>1</sup> Die Risiken durch den Einsatz von Biozidprodukten für Mensch, Tier und Umwelt sollen vermindert und die Qualität des Trinkwassers, der Oberflächengewässer und des Grundwassers soll verbessert werden.
+
+<sup>2</sup>
+
+Der Bundesrat bestimmt bis 2023:
+
+- a. die massgeblichen Risikobereiche;
+- b. die Ziele zur Verminderung der nicht annehmbaren Risiken in diesen Bereichen;
+- c. die Methode, mit der die Erreichung der Ziele berechnet wird.
 
 # 4. Kapitel: Dokumentation und Information
 
@@ -361,7 +379,7 @@ Er koordiniert die Vollzugsmassnahmen der Kantone, soweit ein Interesse an einem
 - a. die Kantone verpflichten, den Bund über Vollzugsmassnahmen zu informieren;
 - b. den Kantonen Massnahmen für einen einheitlichen Vollzug vorschreiben;
 - c. bei ausserordentlichen Verhältnissen die Kantone anweisen, bestimmte Vollzugsmassnahmen zu treffen;
-- d.[^5] die Aus- und Weiterbildung der Vollzugsbehörden fördern.
+- d.[^7] die Aus- und Weiterbildung der Vollzugsbehörden fördern.
 
 ###### Art. 34 Vollzugskompetenzen des Bundes
 
@@ -421,7 +439,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen. Er fasst diese nach Möglic
 
 ###### Art. 40 Internationale Zusammenarbeit
 
-<sup>1</sup> Der Bundesrat kann, ergänzend zu Artikel 18 des Bundesgesetzes vom 6. Oktober 1995[^6] über die technischen Handelshemmnisse (THG), die Anerkennung namentlich von im Ausland durchgeführten Prüfungen, Inspektionen oder Bewertungen sowie von ausländischen Berichten oder Bescheinigungen vorsehen.
+<sup>1</sup> Der Bundesrat kann, ergänzend zu Artikel 18 des Bundesgesetzes vom 6. Oktober 1995[^8] über die technischen Handelshemmnisse (THG), die Anerkennung namentlich von im Ausland durchgeführten Prüfungen, Inspektionen oder Bewertungen sowie von ausländischen Berichten oder Bescheinigungen vorsehen.
 
 <sup>2</sup> Er kann im Rahmen der Befugnisse, die ihm dieses Gesetz erteilt, über Artikel 14 Absatz 1 THG hinaus völkerrechtliche Vereinbarungen abschliessen.
 
@@ -494,15 +512,15 @@ Der Bundesrat setzt die Gebühren für den Vollzug durch die Bundesbehörden fes
 
 # 6. Kapitel: …
 
-###### Art. 48[^7]
+###### Art. 48[^9]
 
 # 7. Kapitel: Strafbestimmungen
 
-###### Art. 49 Verbrechen und Vergehen[^8]
+###### Art. 49 Verbrechen und Vergehen[^10]
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer als Herstellerin vorsätzlich:[^9]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer als Herstellerin vorsätzlich:[^11]
 
 - a. Stoffe oder Zubereitungen für eine Verwendung in Verkehr bringt, von welcher sie weiss oder wissen muss, dass diese das Leben oder die Gesundheit unmittelbar gefährdet (Art. 5 Abs. 1);
 - b. Stoffe oder Zubereitungen nicht richtig einstuft, verpackt oder kennzeichnet (Art. 5 Abs. 1) oder kein Sicherheitsdatenblatt erstellt oder darin unrichtige oder unvollständige Angaben macht (Art. 7);
@@ -515,11 +533,11 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer als He
 - e. stoffbezogene Vorschriften missachtet (Art. 19 Abs. 2 Bst. a–c, e und g);
 - f. gegen Massnahmen verstösst, die in Anwendung der Schutzklausel angeordnet worden sind (Art. 41).
 
-<sup>2</sup> …[^10]
+<sup>2</sup> …[^12]
 
 <sup>3</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^11]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^13]
 
 - a. gefährliche Stoffe oder Zubereitungen in Verkehr bringt, ohne den Abnehmer oder die Abnehmerin vorschriftsgemäss über die Eigenschaften der Stoffe oder Zubereitungen oder die erforderlichen Vorsichts- und Schutzmassnahmen zu informieren oder ohne dem Abnehmer oder der Abnehmerin ein Sicherheitsdatenblatt abzugeben (Art. 7);
 - b. die Sorgfaltspflicht beim Umgang mit gefährlichen Stoffen oder Zubereitungen verletzt und dadurch wissentlich das Leben oder die Gesundheit anderer Menschen gefährdet (Art. 8, Art. 21, Art. 23 und Art. 25 Abs. 1);
@@ -531,15 +549,15 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsä
 - h. die Schweigepflicht verletzt (Art. 30 Abs. 4, Art. 43 und Art. 44);
 - i. gegen Massnahmen verstösst, die in Anwendung der Schutzklausel angeordnet worden sind (Art. 41).
 
-<sup>4</sup> Die Strafe ist Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe, wenn durch eine Handlung nach Absatz 1 oder 3 Menschen in schwere Gefahr gebracht werden.[^12]
+<sup>4</sup> Die Strafe ist Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe, wenn durch eine Handlung nach Absatz 1 oder 3 Menschen in schwere Gefahr gebracht werden.[^14]
 
-<sup>5</sup> Wer fahrlässig handelt, wird mit Geldstrafe bestraft.[^13]
+<sup>5</sup> Wer fahrlässig handelt, wird mit Geldstrafe bestraft.[^15]
 
 ###### Art. 50 Übertretungen
 
 <sup>1</sup>
 
-Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:[^14]
+Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:[^16]
 
 - a. Vorschriften über die Selbstkontrolle verletzt (Art. 5);
 - b. die Sorgfaltspflicht beim Umgang mit Stoffen oder Zubereitungen verletzt (Art. 8, Art. 21, Art. 23 und Art. 25 Abs. 1);
@@ -558,15 +576,15 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:[^14]
 Soweit nicht eine strafbare Handlung nach Absatz 1 oder nach Artikel 49 vorliegt, kann der Bundesrat für Widerhandlungen gegen seine Ausführungsbestimmungen androhen:
 
 - a. Busse bis zu 20 000 Franken bei vorsätzlicher Begehung;
-- b. Busse bei fahrlässiger Begehung.[^15]
+- b. Busse bei fahrlässiger Begehung.[^17]
 
 <sup>4</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>5</sup> und <sup>6</sup> …[^16]
+<sup>5</sup> und <sup>6</sup> …[^18]
 
 ###### Art. 51 Widerhandlungen in Geschäftsbetrieben
 
-Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^17] über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
+Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^19] über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
 
 ###### Art. 52 Strafverfolgung und Strafanzeige
 
@@ -582,7 +600,7 @@ Die Aufhebung und die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### Art. 54 Übergangsbestimmungen
 
-<sup>1</sup> Die Daten, die nach bisherigem Recht von der toxikologischen Dokumentationsstelle (Art. 18 des Giftgesetzes vom 21. März 1969[^18]) erhoben worden sind, insbesondere diejenigen der Giftliste (Art. 4 des Giftgesetzes), dürfen in das Produkteregister (Art. 27) übernommen und weiterverwendet werden, soweit sie für den Vollzug dieses Gesetzes von Bedeutung sind.
+<sup>1</sup> Die Daten, die nach bisherigem Recht von der toxikologischen Dokumentationsstelle (Art. 18 des Giftgesetzes vom 21. März 1969[^20]) erhoben worden sind, insbesondere diejenigen der Giftliste (Art. 4 des Giftgesetzes), dürfen in das Produkteregister (Art. 27) übernommen und weiterverwendet werden, soweit sie für den Vollzug dieses Gesetzes von Bedeutung sind.
 
 <sup>2</sup> Stoffe und Zubereitungen, die nach bisherigem Recht verpackt und gekennzeichnet sind, dürfen nach Inkrafttreten dieses Gesetzes von der Herstellerin noch während eines Jahres im Inland in Verkehr gebracht und während zwei Jahren an die Endverbraucherin oder den Endverbraucher abgegeben werden. Für diese Stoffe und Zubereitungen richtet sich die Bereitstellung und Abgabe von Sicherheitsdatenblättern nach dem bisherigen Recht.
 
@@ -598,7 +616,7 @@ Die Aufhebung und die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 2005[^19]<br>Art. 19 Abs. 2 Bst. a und d, 34 Abs. 1 Bst. e, 38, 49 Abs. 3 Bst. e und Anhang Ziff. II 2 <br>(Art. 39 Abs. 1<sup>bis</sup>des Umweltschutzgesetzes): 1. Januar 2005[^20]
+Datum des Inkrafttretens: 1. August 2005[^21]<br>Art. 19 Abs. 2 Bst. a und d, 34 Abs. 1 Bst. e, 38, 49 Abs. 3 Bst. e und Anhang Ziff. II 2 <br>(Art. 39 Abs. 1<sup>bis</sup>des Umweltschutzgesetzes): 1. Januar 2005[^22]
 
 Anhang
 
@@ -606,33 +624,35 @@ Anhang
 
 I
 
-Das Giftgesetz vom 21. März 1969[^21] wird aufgehoben.
+Das Giftgesetz vom 21. März 1969[^23] wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^22]
+…[^24]
 
 [^1]: SR 101
 [^2]: BBl 2000 687
-[^3]: SR 822.11
-[^4]: SR 832.20
-[^5]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
-[^6]: SR 946.51
-[^7]: Aufgehoben durch Anhang Ziff. 90 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^8]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^9]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^10]: Aufgehoben durch Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^3]: Eingefügt durch Ziff. I 1 des BG vom 19. März 2021 über die Verminderung der Risiken durch den Einsatz von Pestiziden, in Kraft seit 1. Jan. 2024 (AS 2022 263; 2023 708; BBl 2020 6323, 6569).
+[^4]: SR 822.11
+[^5]: SR 832.20
+[^6]: Eingefügt durch Ziff. I 1 des BG vom 19. März 2021 über die Verminderung der Risiken durch den Einsatz von Pestiziden, in Kraft seit 1. Jan. 2024 (AS 2022 263; 2023 708; BBl 2020 6323, 6569).
+[^7]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
+[^8]: SR 946.51
+[^9]: Aufgehoben durch Anhang Ziff. 90 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^10]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^11]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^12]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^12]: Aufgehoben durch Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^13]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^14]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^15]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^16]: Aufgehoben durch Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^17]: SR 313.0
-[^18]: [AS 1972 430; 1977 2249 Ziff. I 541; 1982 1676 Anhang Ziff. 10; 1984 1122 Art. 66 Ziff. 4; 1985 660 Ziff. I 41; 1991 362 Ziff. II 403; 1997 1155 Anhang Ziff. 4; 1998 3033 Anhang Ziff. 7]
-[^19]: V vom 18. Mai 2005 (AS 2005 2293).
-[^20]: BRB vom 10. Nov. 2004
-[^21]: [AS 1972 430; 1977 2249 Ziff. I 541; 1982 1676 Anhang Ziff. 10; 1984 1122 Art. 66 Ziff. 4; 1985 660 Ziff. I 41; 1991 362 Ziff. II 403; 1997 1155 Anhang Ziff. 4; 1998 3033 Anhang Ziff. 7]
-[^22]: Die Änderungen können unter AS 2004 4763 konsultiert werden.
+[^16]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^17]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^18]: Aufgehoben durch Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^19]: SR 313.0
+[^20]: [AS 1972 430; 1977 2249 Ziff. I 541; 1982 1676 Anhang Ziff. 10; 1984 1122 Art. 66 Ziff. 4; 1985 660 Ziff. I 41; 1991 362 Ziff. II 403; 1997 1155 Anhang Ziff. 4; 1998 3033 Anhang Ziff. 7]
+[^21]: V vom 18. Mai 2005 (AS 2005 2293).
+[^22]: BRB vom 10. Nov. 2004
+[^23]: [AS 1972 430; 1977 2249 Ziff. I 541; 1982 1676 Anhang Ziff. 10; 1984 1122 Art. 66 Ziff. 4; 1985 660 Ziff. I 41; 1991 362 Ziff. II 403; 1997 1155 Anhang Ziff. 4; 1998 3033 Anhang Ziff. 7]
+[^24]: Die Änderungen können unter AS 2004 4763 konsultiert werden.
