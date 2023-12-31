@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230746/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation und die Verwaltung der
 Gemeinden * (Gemeindegesetz, GemG)
-Vom 28. Mai 1970 (Stand 1. Juli 2023)
+Vom 28. Mai 1970 (Stand 1. Januar 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 45 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -493,8 +493,7 @@ c.
 die eigene Rechnungs- und Geschäftsprüfung;
 d.
 die Bereitstellung der berufsmässigen Führung von Mandaten;
-e.
-die Kontrolle der Buchhaltung der Berufsbeistandschaft;
+e. * …
 f.
 die Kostenverteilung unter den Gemeinden insbesondere für:
 1.
@@ -900,6 +899,7 @@ die Kehrichtbeseitigung,
 die Wasserversorgung,
 7.
 die Abwasserbeseitigung.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -1115,7 +1115,7 @@ GS 24.293
 
 180
 
-17. * Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung 14);
+17. * Gemeindebegehren gemäss § 49 Absatz 1 der Kantonsverfassung14);
 17bis. *
 Auftrag an den Gemeinderat zur Aufnahme von Verhandlungen über den
 Zusammenschluss mit einer anderen Einwohnergemeinde;
@@ -1141,7 +1141,8 @@ Obligatorisches Referendum
 Nach dem Beschluss der Gemeindeversammlung unterliegen der Urnenabstimmung:
 a.
 die Gemeindeordnung sowie deren Änderungen,
-abis. * der Vertrag über eine gemeinsame Behörde
+bis *
+a . der Vertrag über eine gemeinsame Behörde
 b. * der Vertrag über den Zusammenschluss mit einer anderen Einwohnergemeinde;
 c.
 die Aufteilung oder die Erweiterung der Einwohnergemeinde,
@@ -1419,7 +1420,7 @@ unmittelbar nach dem Mehrheitsantrag begründet werden. *
 § 63
 Eintretensdebatte
 1
-Es steht jedem bzw. jeder Stimmberechtigten frei, einen Antrag auf Nicht-Ein treten zu stellen. Vorbehalten bleibt § 68 Absatz 4bis. *
+Es steht jedem bzw. jeder Stimmberechtigten frei, einen Antrag auf Nicht-Eintreten zu stellen. Vorbehalten bleibt § 68 Absatz 4bis. *
 2
 Wird von dieser Möglichkeit Gebrauch gemacht, so wird zunächst über das
 Eintreten diskutiert und abgestimmt.
@@ -1465,7 +1466,7 @@ Fall an einer der nächsten Gemeindeversammlungen nochmals vorzulegen.
 § 66 *
 Abstimmungen
 1
-Abstimmungen sind in der Regel offen. Wird ein Antrag auf geheime Abstimmung gestellt, so ist ihm stattzugeben, wenn 1/4 der anwesenden Stimmbe rechtigten dies beschliesst.
+Abstimmungen sind in der Regel offen. Wird ein Antrag auf geheime Abstimmung gestellt, so ist ihm stattzugeben, wenn 1/4 der anwesenden Stimmberechtigten dies beschliesst.
 2
 Die Mitglieder des Gemeinderates können mitstimmen. Ausgenommen sind
 Beschlüsse über die Rechnungsabnahme und über die Oberaufsicht.
@@ -1741,7 +1742,7 @@ findet keine Anhörung statt, und die Bussenverfügung wird definitiv und
 rechtskräftig.
 4
 Wird die Busse samt den Urteilsgebühren nicht oder nicht vollständig innert
-der gesetzten Frist bezahlt oder wird sie bestritten, fällt die provisorische Bus senverfügung dahin, und es ist das Verfahren gemäss § 81 durchzuführen.
+der gesetzten Frist bezahlt oder wird sie bestritten, fällt die provisorische Bussenverfügung dahin, und es ist das Verfahren gemäss § 81 durchzuführen.
 3
 
 § 81b * Vollzug der Gemeindestrafen
@@ -1859,7 +1860,7 @@ Stellung
 Der Gemeindepräsident bzw. die Gemeindepräsidentin ist Vorsteher bzw.
 Vorsteherin der Gemeinde. *
 2
-Er oder sie übt ausserdem staatliche Funktionen nach Massgabe der Gesetz gebung aus. *
+Er oder sie übt ausserdem staatliche Funktionen nach Massgabe der Gesetzgebung aus. *
 § 86
 
 Aufgaben des Gemeindepräsidenten oder der Gemeindepräsidentin *
@@ -2943,7 +2944,7 @@ Beschränkung oder Aufhebung der Selbstverwaltung gemäss den gesetzlichen Besti
 4 * Kürzung oder Verweigerung des Finanzausgleichs.
 Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporationen.
 2
-In dem nicht in den Autonomiebereich fallenden Teil des übertragenen Wir kungskreises steht den zuständigen Organen des Kantons das allgemeine
+In dem nicht in den Autonomiebereich fallenden Teil des übertragenen Wirkungskreises steht den zuständigen Organen des Kantons das allgemeine
 Weisungsrecht zu. *
 
 * Änderungstabellen am Schluss des Erlasses
@@ -3331,14 +3332,14 @@ GS 24.293
 Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 41) wird wie folgt geändert: ...42)
 § 182d * Änderung des EG ZGB
 1
-Das Gesetz vom 30. Mai 1911 43) über die Einführung des Zivilgesetzbuches
+Das Gesetz vom 30. Mai 191143) über die Einführung des Zivilgesetzbuches
 (EG ZGB) wird wie folgt geändert: ...44)
 § 182e * Änderung des Schulgesetzes
 1
 Das Schulgesetz vom 26. April 197945) wird wie folgt geändert: ...46)
 § 182f * Änderung des Feuerschutzgesetzes
 1
-Das Gesetz vom 12. Januar 1981 47) über den Feuerschutz wird wie folgt geändert: ...48)
+Das Gesetz vom 12. Januar 198147) über den Feuerschutz wird wie folgt geändert: ...48)
 § 182g * Änderung des Fürsorgegesetzes
 1
 Das Fürsorgegesetz vom 6. Mai 197449) wird wie folgt geändert: ...50)
@@ -3434,7 +3435,7 @@ das Gesetz betreffend die Organisation und Verwaltung der Gemeinden
 vom 14. März 188159), mit Ausnahme der §§ 92–11260)
 2.
 §§ 74 und 75 Absatz 4 des Gesetzes betreffend die Einführung des
-Schweizerischen Strafgesetzbuches vom 30. Oktober 1941 61)
+Schweizerischen Strafgesetzbuches vom 30. Oktober 194161)
 3.
 § 82 des Gesetzes über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und
 der Bezirke vom 28. April 195862)
@@ -3458,8 +3459,8 @@ Landrates in Kraft.65)
 62) GS 21.303
 63) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
 64) GS 12.296
-65) Durch LRB vom 19. Oktober 1970 wie folgt in Kraft gesetzt: 1. Die Bestimmung über die Einführung des Frauenstimm rechts, die Übergangsbestimmung betreffend die Gemeinden Benken und Biel sowie die Bestimmungen über die
-Gemeindeordnung, soweit sie sich auf den Inhalt, die Ausarbeitung, die Beschlussfassung und die Genehmigung beziehen, treten am 1. November 1970 in Kraft. - 2. Die Neuwahlen für die Amtsperiode 1972–1975 erfolgen nach den Bestim mungen des neuen Gemeindegesetzes. - 3. Im übrigen tritt das Gesetz am 1. Januar 1972 in Kraft.
+65) Durch LRB vom 19. Oktober 1970 wie folgt in Kraft gesetzt: 1. Die Bestimmung über die Einführung des Frauenstimmrechts, die Übergangsbestimmung betreffend die Gemeinden Benken und Biel sowie die Bestimmungen über die
+Gemeindeordnung, soweit sie sich auf den Inhalt, die Ausarbeitung, die Beschlussfassung und die Genehmigung beziehen, treten am 1. November 1970 in Kraft. - 2. Die Neuwahlen für die Amtsperiode 1972–1975 erfolgen nach den Bestimmungen des neuen Gemeindegesetzes. - 3. Im übrigen tritt das Gesetz am 1. Januar 1972 in Kraft.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -9588,6 +9589,26 @@ Inhalt geändert
 
 GS 2023.032
 
+14.09.2023
+
+01.01.2024
+
+§ 34bbis Abs. 2, lit. e.
+
+aufgehoben
+
+GS 2023.082
+
+14.09.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.082
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -10334,6 +10355,16 @@ eingefügt
 
 wg. GS 37.893
 
+§ 34bbis Abs. 2, lit. e.
+
+14.09.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023.082
+
 § 34bbis Abs. 4, lit. c.
 
 01.06.2017
@@ -10404,16 +10435,6 @@ eingefügt
 
 GS 34.1211
 
-§ 34h
-
-19.06.2003
-
-01.01.2004
-
-eingefügt
-
-GS 34.1211
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -10430,6 +10451,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 34h
+
+19.06.2003
+
+01.01.2004
+
+eingefügt
+
+GS 34.1211
 
 § 34h Abs. 2
 
@@ -10831,16 +10862,6 @@ aufgehoben
 
 GS 2014.045
 
-§ 44 Abs. 1, lit. 3.
-
-16.01.2014
-
-01.01.2015
-
-aufgehoben
-
-GS 2014.045
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -10857,6 +10878,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 44 Abs. 1, lit. 3.
+
+16.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.045
 
 § 44 Abs. 1, lit. 4.
 
@@ -11258,16 +11289,6 @@ eingefügt
 
 GS 2017.041
 
-§ 46b Abs. 2
-
-01.06.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.041
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -11284,6 +11305,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 46b Abs. 2
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.041
 
 § 46b Abs. 2, lit. a.
 
@@ -11685,16 +11716,6 @@ aufgehoben
 
 GS 2023.032
 
-§ 49a
-
-12.06.1995
-
-01.01.1996
-
-eingefügt
-
-GS 32.266
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -11711,6 +11732,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 49a
+
+12.06.1995
+
+01.01.1996
+
+eingefügt
+
+GS 32.266
 
 § 49a
 
@@ -12112,16 +12143,6 @@ aufgehoben
 
 GS 2017.041
 
-§ 58 Abs. 1
-
-12.06.1995
-
-01.01.1996
-
-geändert
-
-GS 32.266
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -12138,6 +12159,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 58 Abs. 1
+
+12.06.1995
+
+01.01.1996
+
+geändert
+
+GS 32.266
 
 § 58 Abs. 2
 
@@ -12539,16 +12570,6 @@ eingefügt
 
 GS 37.749
 
-§ 70b
-
-23.10.2014
-
-01.07.2015
-
-Titel geändert
-
-GS 2015.038
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -12565,6 +12586,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 70b
+
+23.10.2014
+
+01.07.2015
+
+Titel geändert
+
+GS 2015.038
 
 § 70b Abs. 1
 
@@ -12966,16 +12997,6 @@ geändert
 
 GS 2015.038
 
-§ 81b
-
-16.01.2014
-
-01.01.2015
-
-eingefügt
-
-GS 2014.045
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -12992,6 +13013,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 81b
+
+16.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.045
 
 § 81c
 
@@ -13393,16 +13424,6 @@ geändert
 
 GS 32.266
 
-§ 95 Abs. 2
-
-12.06.1995
-
-01.01.1996
-
-geändert
-
-GS 32.266
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -13419,6 +13440,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 95 Abs. 2
+
+12.06.1995
+
+01.01.1996
+
+geändert
+
+GS 32.266
 
 § 96
 
@@ -13820,16 +13851,6 @@ geändert
 
 GS 32.266
 
-§ 109 Abs. 2
-
-12.06.1995
-
-01.01.1996
-
-geändert
-
-GS 32.266
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -13846,6 +13867,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 109 Abs. 2
+
+12.06.1995
+
+01.01.1996
+
+geändert
+
+GS 32.266
 
 § 109 Abs. 3
 
@@ -14247,16 +14278,6 @@ eingefügt
 
 GS 31.470
 
-§ 137 Abs. 2
-
-19.06.2003
-
-01.01.2004
-
-geändert
-
-GS 34.1211
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -14273,6 +14294,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 137 Abs. 2
+
+19.06.2003
+
+01.01.2004
+
+geändert
+
+GS 34.1211
 
 § 138 Abs. 1
 
@@ -14674,16 +14705,6 @@ totalrevidiert
 
 GS 37.749
 
-§ 159 Abs. 1
-
-01.06.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.041
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -14700,6 +14721,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 159 Abs. 1
+
+01.06.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.041
 
 § 159 Abs. 2
 
@@ -15101,16 +15132,6 @@ geändert
 
 GS 2017.041
 
-§ 170
-
-12.06.1995
-
-01.01.1996
-
-aufgehoben
-
-GS 32.266
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -15127,6 +15148,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 170
+
+12.06.1995
+
+01.01.1996
+
+aufgehoben
+
+GS 32.266
 
 § 171 Abs. 1
 
@@ -15528,16 +15559,6 @@ totalrevidiert
 
 GS 32.266
 
-§ 182e
-
-12.06.1995
-
-01.01.1996
-
-totalrevidiert
-
-GS 32.266
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -15554,6 +15575,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 182e
+
+12.06.1995
+
+01.01.1996
+
+totalrevidiert
+
+GS 32.266
 
 § 182f
 
@@ -15715,6 +15746,16 @@ Inhalt geändert
 
 GS 2023.032
 
+Anhang 1
+
+14.09.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.082
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -15742,10 +15783,14 @@ In Kraft seit
 
 01.01.1972
 
-> Übersicht Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweis:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2. Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
@@ -15753,9 +15798,10 @@ GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
-09.02.2023 2023.032
+14.09.2023 2023.082
 
-01.07.2023 2022/588, Sammelvorlage zu Vorstössen
+01.01.2024 2023/232, KESB-Zuständigkeiten von Kanton
+und Einwohnergemeinden
 
 15.09.2022 2023.018
 
@@ -15786,6 +15832,10 @@ und kant. Verwaltung)
 23.10.2014 2015.038
 
 01.07.2015 2014/113 LRV
+
+1/3
+
+Vademecum SGS 180
 
 16.01.2014 2014.045
 
@@ -15820,9 +15870,6 @@ und kant. Verwaltung)
 37.270
 
 01.01.2011 mit EG JStPO
-1/2
-
-Vademecum SGS 180
 
 12.03.2009
 
@@ -15944,12 +15991,20 @@ Vademecum SGS 180
 
 01.01.1983 80/126/126a, Aufgaben-/Lastenverteilung Kanton-Gemeinden
 
+2/3
+
+Vademecum SGS 180
+
 07.09.1981
 
 27.840
 
 01.07.1982 80/26/26a/26b,
 und Wahlrecht
+
+Neuordnung
+
+Abstimmungs-
 
 26.04.1979
 
@@ -15963,8 +16018,4 @@ und Wahlrecht
 
 01.01.1979 221/221a, Gesetz über die öffentliche Beurkundung
 
-Neuordnung
-
-Abstimmungs-
-
-2/2
+3/3
