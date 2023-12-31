@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.3"
 title: "Zusatzleistungsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/831.3-117.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/831.3-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22527"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -110,7 +110,11 @@ Die Revisionsstelle der SVA[^1] prüft auch die Erfüllung jener Aufgaben, welch
 
 ## A. Ergänzungsleistungen
 
-###### § 8[^15]
+###### § 8[^15][^16] Verhältnis zum SLBG
+
+<sup>1</sup> Leistungen gemäss § 9 lit. b des Gesetzes über den selbstbestimmten Leistungsbezug durch Menschen mit Behinderung vom 28. Februar 2022 (SLBG)[^17] gehen den Leistungen für Begleitung und Betreuung nach Art. 14 ELG vor.
+
+<sup>2</sup> Die individuelle Bedarfsermittlung gemäss §§ 12 und 13 SLBG ist bindend für Leistungen für Begleitung und Betreuung nach Art. 14 ELG.
 
 ###### § 9[^5] Krankheits- und Behinderungskosten
 
@@ -120,7 +124,7 @@ Die Revisionsstelle der SVA[^1] prüft auch die Erfüllung jener Aufgaben, welch
 
 <sup>3</sup> Die Verordnung des Regierungsrates bestimmt das Nähere.
 
-###### § 10[^15]
+###### § 10[^16]
 
 ###### § 11[^5] Ansätze bei Heim- oder Spitalaufenthalt
 
@@ -130,7 +134,7 @@ Die Revisionsstelle der SVA[^1] prüft auch die Erfüllung jener Aufgaben, welch
 
 <sup>3</sup> Der Vermögensverzehr für Personen in Heimen und Spitälern nach Art. 11 Abs. 1 lit. c und Abs. 2 ELG beträgt bei Altersrentnerinnen und -rentnern einen Fünftel, bei den übrigen Personen einen Fünfzehntel.
 
-###### § 12[^16] Koordination mit der Krankenversicherung
+###### § 12[^18] Koordination mit der Krankenversicherung
 
 <sup>1</sup> Die SVA zahlt für jede Person, die in die Bedarfsberechnung gemäss Art. 9–11 a ELG einbezogen wird, folgende Beträge aus:
 
@@ -147,19 +151,19 @@ Die Revisionsstelle der SVA[^1] prüft auch die Erfüllung jener Aufgaben, welch
 
 <sup>2</sup> Der Wohnsitz im Kanton darf in den letzten zwei Jahren vor Ausrichtung der Beihilfe nicht aufgegeben worden sein; ausgenommen hievon sind frühere Bezüger, welche in den Kanton zurückkehren.
 
-<sup>3</sup> Bei der Berechnung der Karenzfrist werden angerechnet:[^17]
+<sup>3</sup> Bei der Berechnung der Karenzfrist werden angerechnet:[^19]
 
 - a. dem überlebenden Ehegatten die Wohnsitzdauer des verstorbenen Ehegatten,
 - b. der überlebenden eingetragenen Partnerin oder dem überlebenden eingetragenen Partner die Wohnsitzdauer der verstorbenen Partnerin oder des verstorbenen Partners,
 - c. einer Waise die Wohnsitzdauer ihrer Mutter oder ihres Vaters.
 
-<sup>4</sup> Kein Anspruch auf Beihilfen besteht, wenn das gemäss ELG ermittelte Reinvermögen folgende Beträge übersteigt:[^16]
+<sup>4</sup> Kein Anspruch auf Beihilfen besteht, wenn das gemäss ELG ermittelte Reinvermögen folgende Beträge übersteigt:[^18]
 
 - a. Fr. 37 500 bei Einzelpersonen,
 - b. Fr. 60 000 bei Ehepaaren,
 - c. Fr. 15 000 bei rentenberechtigten Waisen und bei Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV haben.
 
-###### § 14[^18]
+###### § 14[^20]
 
 ###### § 15[^5] Anwendbare Bestimmungen des ELG
 
@@ -167,7 +171,7 @@ Die Vorschriften, die für die jährliche Ergänzungsleistung nach Art. 9 ff. EL
 
 ###### § 16 Umfang der Beihilfe
 
-<sup>1</sup> Der jährliche Höchstanspruch auf Beihilfe beträgt für Alleinstehende 2420 Franken und für Ehepaare sowie für Paare in eingetragener Partnerschaft 3630 Franken. Er beträgt für minderjährige Waisen und Kinder 1210 Franken. Für volljährige Waisen und Kinder beträgt er 2420 Franken.[^19]
+<sup>1</sup> Der jährliche Höchstanspruch auf Beihilfe beträgt für Alleinstehende 2420 Franken und für Ehepaare sowie für Paare in eingetragener Partnerschaft 3630 Franken. Er beträgt für minderjährige Waisen und Kinder 1210 Franken. Für volljährige Waisen und Kinder beträgt er 2420 Franken.[^21]
 
 <sup>2</sup> Der Regierungsrat kann jeweils auf den Zeitpunkt einer Anpassung der Ergänzungsleistungen durch den Bund den Höchstbetrag der Beihilfen der Preisentwicklung anpassen. Massgebend ist der Landesindex der Konsumentenpreise.
 
@@ -180,13 +184,13 @@ Die Vorschriften, die für die jährliche Ergänzungsleistung nach Art. 9 ff. EL
 
 <sup>2</sup> Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben, wird ein Fehlbetrag in der Bedarfsrechnung, welcher durch die jährliche Ergänzungsleistung nicht gedeckt wird, bis zum Höchstbetrag der Beihilfe gedeckt.
 
-###### § 17a[^20]
+###### § 17a[^22]
 
 ###### § 18[^1] Fehlender Bedarf
 
 Die Beihilfe kann gekürzt oder verweigert werden, soweit sie für den Unterhalt nicht benötigt wird.
 
-###### § 19[^17] Rückerstattung
+###### § 19[^19] Rückerstattung
 
 <sup>1</sup> Rechtmässig bezogene Beihilfen sind in der Regel zurückzuerstatten,
 
@@ -199,13 +203,13 @@ Die Beihilfe kann gekürzt oder verweigert werden, soweit sie für den Unterhalt
 
 <sup>4</sup> Rückerstattungsansprüche verjähren nach Ablauf von fünf Jahren, seitdem das mit der Durchführung betraute Organ von ihrem Entstehen Kenntnis erhalten hat, in jedem Fall aber nach Ablauf von zehn Jahren seit der letzten Beihilfezahlung.
 
-<sup>5</sup> Unrechtmässig bezogene Beihilfen sind zurückzuerstatten. Art. 25 Abs. 1 und 2 des Bundesgesetzes vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^21] sowie Art. 2–5 der Verordnung vom 11. September 2002 über den Allgemeinen Teil des Sozialversicherungsrechts[^22] finden sinngemäss Anwendung.[^23]
+<sup>5</sup> Unrechtmässig bezogene Beihilfen sind zurückzuerstatten. Art. 25 Abs. 1 und 2 des Bundesgesetzes vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^23] sowie Art. 2–5 der Verordnung vom 11. September 2002 über den Allgemeinen Teil des Sozialversicherungsrechts[^24] finden sinngemäss Anwendung.[^25]
 
 ## C. Zuschüsse[^4]
 
 ###### § 19a Zuschüsse
 
-<sup>1</sup> Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital gemäss ELG leben und deren Ergänzungsleistungen und Beihilfen nicht ausreichen, wird der fehlende Bedarf durch Zuschüsse gedeckt, sofern die Vermögensfreibeträge nach Art. 11 Abs. 1 lit. c und Art. 11 Abs. 1<sup>bis</sup> ELG nicht überschritten werden.[^24]
+<sup>1</sup> Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital gemäss ELG leben und deren Ergänzungsleistungen und Beihilfen nicht ausreichen, wird der fehlende Bedarf durch Zuschüsse gedeckt, sofern die Vermögensfreibeträge nach Art. 11 Abs. 1 lit. c und Art. 11 Abs. 1<sup>bis</sup> ELG nicht überschritten werden.[^26]
 
 <sup>2</sup> Die Verordnung des Regierungsrates regelt das Nähere, insbesondere die Karenzfrist und die Anrechnung von Vermögen und Vermögens- und Einkommensentäusserungen. Die Gemeinden und der Fachverband für Zusatzleistungen werden vorgängig angehört.
 
@@ -219,7 +223,7 @@ Die Beihilfe kann gekürzt oder verweigert werden, soweit sie für den Unterhalt
 
 <sup>2</sup> An Gemeindezuschüsse werden keine Beiträge im Sinne von § 34 gewährt.[^5]
 
-###### § 20a[^16] Anwendbares Recht
+###### § 20a[^18] Anwendbares Recht
 
 Soweit für die Gemeindezuschüsse nichts Abweichendes bestimmt ist, gelten für diese die allgemeinen Verfahrensbestimmungen des ATSG (Art. 27–61 ATSG).
 
@@ -229,11 +233,11 @@ Soweit für die Gemeindezuschüsse nichts Abweichendes bestimmt ist, gelten für
 
 <sup>1</sup> Die Zusatzleistungen sind von der Gemeinde zu gewähren, in welcher der Gesuchsteller seinen zivilrechtlichen Wohnsitz hat.
 
-<sup>2</sup> Der Aufenthalt in einem Heim, einem Spital oder einer anderen Anstalt und die behördliche Platzierung einer volljährigen Person in Familienpflege begründen keine neue Zuständigkeit.[^19]
+<sup>2</sup> Der Aufenthalt in einem Heim, einem Spital oder einer anderen Anstalt und die behördliche Platzierung einer volljährigen Person in Familienpflege begründen keine neue Zuständigkeit.[^21]
 
-<sup>3</sup> ...[^12][^15]
+<sup>3</sup> ...[^12][^16]
 
-###### § 21a[^16] Betrag für die obligatorische Krankenpflegeversicherung – a. Aufgaben der Durchführungsstellen
+###### § 21a[^18] Betrag für die obligatorische Krankenpflegeversicherung – a. Aufgaben der Durchführungsstellen
 
 <sup>1</sup> Die Durchführungsstellen melden der SVA die Angaben, die gemäss Weisung der zuständigen Direktion des Regierungsrates für die Auszahlung des Betrags für die obligatorische Krankenpflegeversicherung erforderlich sind. Dazu gehören neben den Angaben gemäss Bundesrecht insbesondere:
 
@@ -247,7 +251,7 @@ Soweit für die Gemeindezuschüsse nichts Abweichendes bestimmt ist, gelten für
 - a. geben der SVA die Angaben bekannt, die für die Auszahlung gemäss Art. 21 a ELG erforderlich sind,
 - b. informieren die SVA über rückwirkende Anspruchsveränderungen und verfügte Rückerstattungen von unrechtmässig ausbezahlten Leistungen.
 
-###### § 21b[^16] b. Aufgaben der SVA
+###### § 21b[^18] b. Aufgaben der SVA
 
 <sup>1</sup> Die SVA nimmt folgende Aufgaben wahr:
 
@@ -268,7 +272,7 @@ Soweit für die Gemeindezuschüsse nichts Abweichendes bestimmt ist, gelten für
 
 <sup>1</sup> Ergänzungsleistungen und Beihilfen sind gleichzeitig auszuzahlen.
 
-<sup>2</sup> Die zuständige Gemeinde oder bei Vorliegen einer Anschlussvereinbarung gemäss § 7a die SVA[^1] richtet die Zusatzleistungen in monatlichen Raten des Jahresbetreffnisses aus.[^25]
+<sup>2</sup> Die zuständige Gemeinde oder bei Vorliegen einer Anschlussvereinbarung gemäss § 7 a die SVA[^1] richtet die Zusatzleistungen in monatlichen Raten des Jahresbetreffnisses aus.[^27]
 
 <sup>3</sup> Im Übrigen richtet sich die Auszahlung der Zusatzleistungen nach dem Ergänzungsleistungsrecht des Bundes.[^7]
 
@@ -282,15 +286,15 @@ Soweit für die Gemeindezuschüsse nichts Abweichendes bestimmt ist, gelten für
 
 # Fünfter Abschnitt: Verfahren
 
-###### § 24[^26] Gesuch
+###### § 24[^28] Gesuch
 
 Das Gesuch um Ausrichtung von Beihilfe setzt voraus, dass gleichzeitig ein Gesuch um Ergänzungsleistungen gestellt wird.
 
 §§ 25–27.[^12]
 
-###### § 28[^26] Vollstreckbarkeit von Rückerstattungsverfügungen
+###### § 28[^28] Vollstreckbarkeit von Rückerstattungsverfügungen
 
-Verfügungen und Einspracheentscheide über Rückerstattungen, die gemäss Art. 54 ATSG[^21] vollstreckbar sind, sind vollstreckbaren Gerichtsurteilen im Sinne von Art. 80 Abs. 2 Ziff. 3 SchKG[^27] gleichgestellt.
+Verfügungen und Einspracheentscheide über Rückerstattungen, die gemäss Art. 54 ATSG[^23] vollstreckbar sind, sind vollstreckbaren Gerichtsurteilen im Sinne von Art. 80 Abs. 2 Ziff. 3 SchKG[^29] gleichgestellt.
 
 ###### § 29[^5] Ergänzende Vorschriften
 
@@ -318,19 +322,19 @@ Verfügungen und Einspracheentscheide über Rückerstattungen, die gemäss Art. 
 
 <sup>2</sup> Die Gemeinden tragen die Verwaltungskosten selber. Der Kanton richtet den Gemeinden mindestens zwei Drittel seines Anteils an den Verwaltungskosten nach Art. 24 ELG aus.[^5]
 
-<sup>3</sup> Die Gemeinden tragen die durch sie verursachten Kürzungen des Bundesbeitrages an die Verwaltungskosten gemäss Art. 24 Abs. 2 ELG. Der Regierungsrat regelt die Einzelheiten.[^23]
+<sup>3</sup> Die Gemeinden tragen die durch sie verursachten Kürzungen des Bundesbeitrages an die Verwaltungskosten gemäss Art. 24 Abs. 2 ELG. Der Regierungsrat regelt die Einzelheiten.[^25]
 
-###### § 34[^28] Beiträge des Kantons
+###### § 34[^30] Beiträge des Kantons
 
 <sup>1</sup> Der Kanton leistet den Gemeinden einen Kostenanteil von 70% an den anrechenbaren Teil der von ihnen ausbezahlten Zusatzleistungen. Anrechenbar sind höchstens 125% der durchschnittlichen Bruttokosten pro Kopf der Gesamtbevölkerung.
 
-<sup>2</sup> Der Kanton kürzt oder verweigert den Kostenanteil für Zusatzleistungen, die vorschriftswidrig ausbezahlt oder gegenüber dem Kanton nicht richtig abgerechnet wurden.[^29]
+<sup>2</sup> Der Kanton kürzt oder verweigert den Kostenanteil für Zusatzleistungen, die vorschriftswidrig ausbezahlt oder gegenüber dem Kanton nicht richtig abgerechnet wurden.[^31]
 
-<sup>3</sup> Erfolgt der Vollzug oder die Abrechnung gegenüber dem Kanton nicht fristgerecht, kann der Kanton den Kostenanteil bis zur Behebung der Mängel zurückbehalten und nach erfolgloser Mahnung verweigern.[^29]
+<sup>3</sup> Erfolgt der Vollzug oder die Abrechnung gegenüber dem Kanton nicht fristgerecht, kann der Kanton den Kostenanteil bis zur Behebung der Mängel zurückbehalten und nach erfolgloser Mahnung verweigern.[^31]
 
-###### § 35[^30]
+###### § 35[^32]
 
-###### § 36[^31]
+###### § 36[^33]
 
 # Achter Abschnitt: Strafbestimmungen
 
@@ -340,7 +344,7 @@ Die Bestrafung von Widerhandlungen gegen die Vorschriften über die Ergänzungsl
 
 ###### § 38 b. Beihilfen
 
-<sup>1</sup> Wer vorsätzlich durch unwahre oder unvollständige Angaben oder in anderer Weise unrechtmässig für sich oder einen andern eine Beihilfe erwirkt oder zu erwirken versucht, wer vorsätzlich durch Unterlassung einer Änderungsmeldung unrechtmässig eine Beihilfe weiter bezieht, wird, sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch[^32] vorliegt, mit Busse bis zu 500 Franken bestraft.
+<sup>1</sup> Wer vorsätzlich durch unwahre oder unvollständige Angaben oder in anderer Weise unrechtmässig für sich oder einen andern eine Beihilfe erwirkt oder zu erwirken versucht, wer vorsätzlich durch Unterlassung einer Änderungsmeldung unrechtmässig eine Beihilfe weiter bezieht, wird, sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch[^34] vorliegt, mit Busse bis zu 500 Franken bestraft.
 
 <sup>2</sup> Wer auskunftspflichtig ist und vorsätzlich einem Durchführungsorgan die Erteilung einer Auskunft verweigert, wird mit Busse bis zu 200 Franken bestraft.
 
@@ -354,7 +358,7 @@ Die Bestrafung von Widerhandlungen gegen die Vorschriften über die Ergänzungsl
 
 ###### § 40 Zuständigkeit und Verfolgungsverjährung bei Übertretungen
 
-<sup>1</sup> Zur Verfolgung und Beurteilung der Übertretungen nach den Vorschriften des Bundes und dieses Gesetzes sind die Statthalterämter zuständig.[^33]
+<sup>1</sup> Zur Verfolgung und Beurteilung der Übertretungen nach den Vorschriften des Bundes und dieses Gesetzes sind die Statthalterämter zuständig.[^35]
 
 <sup>2</sup> Die Verfolgung von Übertretungen im Sinne von § 38 Abs. 1 und 2 verjährt in einem Jahr.
 
@@ -384,7 +388,7 @@ Durch dieses Gesetz werden das Gesetz über die Zusatzleistungen zur eidgenössi
 
 ###### § 45 Inkrafttreten
 
-Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach dem Kantonsratsbeschluss über die Erwahrung am Tage nach der amtlichen Veröffentlichung der Genehmigung der die Ergänzungsleistungen betreffenden Vorschriften durch den Bund[^34] mit Wirkung ab 1. Januar 1971 in Kraft.
+Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach dem Kantonsratsbeschluss über die Erwahrung am Tage nach der amtlichen Veröffentlichung der Genehmigung der die Ergänzungsleistungen betreffenden Vorschriften durch den Bund[^36] mit Wirkung ab 1. Januar 1971 in Kraft.
 
 # Übergangsbestimmungen zur Änderung vom 8. Januar 2007
 
@@ -412,27 +416,28 @@ Für Bezügerinnen und Bezüger von Zusatzleistungen, für die während der drei
 [^12]: Aufgehoben durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
 [^13]: Aufgehoben durch G über das Sozialversicherungsgericht vom 7. März 1993 (OS 52, 420). In Kraft seit 1. Januar 1995 (OS 53, 34).
 [^14]: Aufgehoben durch G vom 29. November 2004 (OS 60, 82). In Kraft seit 1. April 2005.
-[^15]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 575; ABl 2007, 898). In Kraft seit 1. Januar 2008.
-[^16]: Fassung gemäss G vom 14. September 2020 (OS 75, 536; ABl 2020-04-09). In Kraft seit 1. Januar 2021.
-[^17]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
-[^18]: Aufgehoben durch G vom 7. Juli 2003 (OS 58, 239). In Kraft seit 1. Januar 2004 (OS 58, 267).
-[^19]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-[^20]: Aufgehoben durch G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In Kraft seit 1. Januar 2014.
-[^21]: SR 830.1.
-[^22]: SR 830.11.
-[^23]: Eingefügt durch G vom 14. September 2020 (OS 75, 536; ABl 2020-04-09). In Kraft seit 1. Januar 2021.
-[^24]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
-[^25]: Fassung gemäss G vom 29. November 2004 (OS 60, 82). In Kraft seit 1. April 2005.
-[^26]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^27]: SR 281.1.
-[^28]: Fassung gemäss G vom 28. Oktober 2019 (OS 76, 226; ABl 2019-05-03). In Kraft seit 1. Januar 2022.
-[^29]: Fassung gemäss Berichtigung vom 25. Mai 2022 (OS 77, 246). In Kraft seit 1. Januar 2022.
-[^30]: Aufgehoben durch G vom 1. Oktober 2007; Berichtigung (OS 63, 62; ABl 2007, 898). In Kraft seit 1. Januar 2008.
-[^31]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^32]: SR 311.0.
-[^33]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^34]: Vom Eidgenössischen Departement des Innern genehmigt.
-[^35]: LS 832.01.
-[^36]: Eingefügt durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^37]: Eingefügt durch G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In Kraft seit 1. Januar 2014.
-[^38]: Eingefügt durch G vom 3. April 2017 (OS 72, 433; ABl 2016-07-08). In Kraft seit 1. Januar 2018.
+[^15]: Eingefügt durch Selbstbestimmungsgesetz vom 28. Febuar 2022 (OS 78, 81; ABl 2021-04-09). In Kraft seit 1. Januar 2024.
+[^16]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 575; ABl 2007, 898). In Kraft seit 1. Januar 2008.
+[^17]: LS 831.5.
+[^18]: Fassung gemäss G vom 14. September 2020 (OS 75, 536; ABl 2020-04-09). In Kraft seit 1. Januar 2021.
+[^19]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+[^20]: Aufgehoben durch G vom 7. Juli 2003 (OS 58, 239). In Kraft seit 1. Januar 2004 (OS 58, 267).
+[^21]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^22]: Aufgehoben durch G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In Kraft seit 1. Januar 2014.
+[^23]: SR 830.1.
+[^24]: SR 830.11.
+[^25]: Eingefügt durch G vom 14. September 2020 (OS 75, 536; ABl 2020-04-09). In Kraft seit 1. Januar 2021.
+[^26]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
+[^27]: Fassung gemäss G vom 29. November 2004 (OS 60, 82). In Kraft seit 1. April 2005.
+[^28]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^29]: SR 281.1.
+[^30]: Fassung gemäss G vom 28. Oktober 2019 (OS 76, 226; ABl 2019-05-03). In Kraft seit 1. Januar 2022.
+[^31]: Fassung gemäss Berichtigung vom 25. Mai 2022 (OS 77, 246). In Kraft seit 1. Januar 2022.
+[^32]: Aufgehoben durch G vom 1. Oktober 2007; Berichtigung (OS 63, 62; ABl 2007, 898). In Kraft seit 1. Januar 2008.
+[^33]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^34]: SR 311.0.
+[^35]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^36]: Vom Eidgenössischen Departement des Innern genehmigt.
+[^37]: Eingefügt durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^38]: Eingefügt durch G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In Kraft seit 1. Januar 2014.
+[^39]: Eingefügt durch G vom 3. April 2017 (OS 72, 433; ABl 2016-07-08). In Kraft seit 1. Januar 2018.
