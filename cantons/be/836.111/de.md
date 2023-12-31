@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211431/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 836.111
 
 Arbeitsmarktverordnung (AMV)
-vom 29.10.2003 (Stand 01.01.2022)
+vom 29.10.2003 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 41 Absatz 2 des Bundesgesetzes vom 6. Oktober 1989
@@ -94,7 +94,7 @@ eines ausgeglichenen Arbeitsmarktes. *
 Art. 4
 Übertragung von Aufgaben
 1
-Die KAMKO kann Rahmenvereinbarungen abschliessen, in denen insbesondere das Verfahren für die Durchführung der Aufträge nach Artikel 4 AMG 1), deren Umfang und die Entschädigung zu regeln sind.
+Die KAMKO kann Rahmenvereinbarungen abschliessen, in denen insbesondere das Verfahren für die Durchführung der Aufträge nach Artikel 4 AMG 3), deren Umfang und die Entschädigung zu regeln sind.
 Art. 5
 Zusammenarbeit
 1
@@ -112,7 +112,7 @@ Das Amt für Wirtschaft (AWI) führt das Sekretariat. *
 Das Sekretariat nimmt die Aufgaben gemäss Artikel 4 Absatz 1 Buchstabe d
 AMG wahr. *
 
-1)
+3)
 
 BSG 836.11
 
@@ -124,7 +124,7 @@ Art. 7
 Entschädigung
 1
 Die Mitglieder der KAMKO werden gemäss der Verordnung vom 2. Juli 1980
-über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen2) entschädigt.
+über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen4) entschädigt.
 2
 
 Expertinnen und Experten, beauftragte Personen sowie Vertreterinnen und
@@ -170,7 +170,7 @@ Es dokumentiert Gesamtarbeitsverträge sowie Branchenvereinbarungen und
 
 Zur Beurteilung von Einzelfällen kann es Daten für einzelne Regionen,
 Wirtschaftssektoren oder Branchen erheben.
-2)
+4)
 
 BSG 152.256
 
@@ -185,70 +185,80 @@ Art. 15–17 *
 …*
 
 2.1a Interinstitutionelle Zusammenarbeit (IIZ) *
-Art. 17a * Aufgaben und Zusammensetzung der Steuerungsgruppe
+Art. 17a * Ziel und Aufgaben der Steuerungsgruppe *
 1
 Für die interinstitutionelle Zusammenarbeit (IIZ) gemäss Artikel 13 Absatz 2
-AMG1) wird eine Steuerungsgruppe eingesetzt, die insbesondere
+AMG5) wird eine Steuerungsgruppe mit dem Ziel eingesetzt, *
+a–e *
+…
+f * die Wirkung durch eine zweckmässige Zusammenarbeit der einzelnen Institutionen zu erhöhen,
+g * die Schnittstellen zwischen den Institutionen wirksam zu koordinieren,
+h * Ausbildungs- und Arbeitsintegration bei Personen zu fördern, bei denen
+eine solche aufgrund unterschiedlicher Faktoren erschwert ist.
+1a
+Die Steuerungsgruppe *
 a
-
-Strategie und Umfang der IIZ unter Berücksichtigung der Geschlechtergerechtigkeit bestimmt,
 b
-Angebote der Wiedereingliederung und der Integration steuert,
+
+bestimmt die Strategie der IIZ,
+initiiert, genehmigt und priorisiert Projekte und nimmt deren Monitoring
+wahr,
 c
-Massnahmen zugunsten einzelner Personen koordiniert,
-d
-über die IIZ informiert und
-e
-das Controlling durchführt.
+dient als Austausch- und Informationsgremium in Bezug auf IIZ-Themen.
 2
-Die Beschlüsse der Steuerungsgruppe sind für die beteiligten Behörden verbindlich.
+Die Beschlüsse der Steuerungsgruppe sind für die Institutionen gemäss Artikel 17a1 Absatz 2 verbindlich. *
 3
 
-Die Steuerungsgruppe setzt sich aus den Leiterinnen und Leitern folgender
-Behörden zusammen:
-a*
-b*
-c*
-d
-e*
-f*
-g*
+…*
 
+Art. 17a1 * Zusammensetzung der Steuerungsgruppe
+1
+Die Steuerungsgruppe setzt sich aus stimmberechtigten und beratenden Mitgliedern zusammen.
+2
+
+a
+b
+c
+d
+e
+f
+5)
+
+Die folgenden Institutionen delegieren je ein stimmberechtigtes Mitglied:
 Amt für Arbeitslosenversicherung (AVA),
 Mittelschul- und Berufsbildungsamt (MBA),
-Berufs-, Studien- und Laufbahnberatung (BIZ) des MBA,
-IV-Stelle Bern (IVB),
+IV-Stelle Kanton Bern (IVBE),
 Amt für Integration und Soziales (AIS),
-Sozialamt der Stadt Bern,
-Amt für Bevölkerungsdienste (ABEV).
-
-Art. 17b * Organisation der Steuerungsgruppe
-1
-Die Steuerungsgruppe konstituiert sich selber.
-2
-
-Sie kann ständige oder projektbezogene Arbeitsgruppen einsetzen.
-
-3
-
-Das AVA führt das Sekretariat der Steuerungsgruppe. *
-
-Art. 17c *
-
-1)
-
+Berner Konferenz für Sozialhilfe, Kindes- und Erwachsenenschutz
+(BKSE),
+Amt für Sozialversicherungen (ASV).
 BSG 836.11
-
-…
 
 5
 
 836.111
 
-Art. 17d * Datenbearbeitung
+3
+
+Die Steuerungsgruppe legt die beratenden Mitglieder im Organisationsreglement gemäss Artikel 17b Absatz 1 fest.
+Art. 17b * Organisation der Steuerungsgruppe
 1
-Die fallführende Stelle holt für die Datenbearbeitung und Datenbekanntgabe
-eine Einwilligungserklärung bei der zu beurteilenden Person ein.
+Die Steuerungsgruppe konstituiert sich selbst und erlässt ein Organisationsreglement. *
+2
+
+Sie kann ständige oder projektbezogene Arbeitsgruppen einsetzen und Fachpersonen beiziehen. *
+3
+
+Das AVA führt die Geschäftsstelle der Steuerungsgruppe. *
+
+Art. 17c *
+
+…
+
+Art. 17d * Datenbearbeitung und -bekanntgabe *
+1
+Die fallführende Stelle holt für die Datenbearbeitung und -bekanntgabe eine
+Einwilligungserklärung bei der zu beurteilenden Person ein. *
 2
 
 Die Institutionen gemäss Artikel 14 AMG übermitteln der fallführenden Stelle
@@ -269,11 +279,15 @@ Das AVA holt vor der Aufzeichnung der Gespräche die schriftliche Einwilligung a
 2
 
 Vor jedem aufzuzeichnenden Gespräch sind die betroffenen Kundinnen und
-Kunden darauf hinzuweisen, dass die Einwilligung freiwillig ist und jederzeit
-ohne Begründung widerrufen werden kann.
+Kunden darauf hinzuweisen, dass die Einwilligung freiwillig ist und jederzeit ohne Begründung widerrufen werden kann.
 3
 
 Den beteiligten Personen darf kein Nachteil erwachsen, wenn sie nicht einwilligen oder die Einwilligung widerrufen.
+
+836.111
+
+6
+
 Art. 17g * Vernichtung der Aufzeichnungen
 1
 Die Aufzeichnungen sind
@@ -291,16 +305,13 @@ Das AWI ist insbesondere berechtigt, *
 a
 b
 c*
+d*
 
 sich die Bücher vorlegen zu lassen,
 Inspektionen vorzunehmen,
 …
+für Untersuchungen und Abklärungen die Kantonspolizei und die Ortspolizeibehörden beizuziehen.
 
-836.111
-
-6
-
-d * für Untersuchungen und Abklärungen die Kantonspolizei und die Ortspolizeibehörden beizuziehen.
 Art. 19
 Kaution
 1
@@ -321,6 +332,11 @@ Die bundesrechtlichen Bestimmungen über Kosten und Dauer arbeitsmarktlicher Mas
 
 Ausnahmen sind zulässig, sofern sie für die berufliche Eingliederung nötig
 sind.
+
+7
+
+836.111
+
 Art. 21
 Beiträge an Organisationen und Firmen
 1
@@ -336,15 +352,12 @@ Firmen für innerbetriebliche Umschulungen zur Vermeidung von Entlassungen.
 2
 Es besteht kein Rechtsanspruch auf einen Beitrag.
 3
-4
 
 Beiträge können mit Auflagen und Bedingungen verbunden werden.
 
+4
+
 Wiederkehrende Beiträge werden in der Regel gestützt auf einen Leistungsvertrag ausgerichtet.
-
-7
-
-836.111
 
 4 Einsprachen, Zusammenarbeitsverträge und Kontierung
 Art. 22 *
@@ -354,7 +367,7 @@ Art. 22 *
 Art. 23
 Abschluss von Zusammenarbeitsverträgen
 1
-Die Wirtschafts-, Energie- und Umweltdirektion ist befugt, Zusammenarbeitsverträge im Sinne von Artikel 32 Absatz 1 AMG 1) abzuschliessen und die entsprechenden Beitragsverpflichtungen einzugehen. *
+Die Wirtschafts-, Energie- und Umweltdirektion ist befugt, Zusammenarbeitsverträge im Sinne von Artikel 32 Absatz 1 AMG6) abzuschliessen und die entsprechenden Beitragsverpflichtungen einzugehen. *
 Art. 24 *
 
 …
@@ -372,8 +385,18 @@ Recht zu beurteilen.
 3
 
 Die Aufgabendelegation gemäss Artikel 5 der Verordnung vom 3. März 1982
-über die Zulassung ausländischer Erwerbstätiger 2) an die Gemeinden Bern,
-Biel und Thun kann längstens bis zum 31.Dezember 2004 weitergeführt werden.
+über die Zulassung ausländischer Erwerbstätiger7) an die Gemeinden Bern, Biel und Thun kann längstens bis zum 31.Dezember 2004 weitergeführt werden.
+
+6)
+7)
+
+BSG 836.11
+Aufgehoben, siehe Art. 26
+
+836.111
+
+8
+
 Art. 26
 Aufhebung von Erlassen
 1
@@ -390,16 +413,6 @@ Art. 27
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-1)
-2)
-
-BSG 836.11
-Aufgehoben, siehe Art. 26
-
-836.111
-
-8
 
 A1 Anhang 1 *
 Bern, 29. Oktober 2003
@@ -652,6 +665,25 @@ Beschluss
 17.11.2021
 17.11.2021
 17.11.2021
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 10
 Inkrafttreten
@@ -670,6 +702,25 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Art. 14 Abs. 1
@@ -687,6 +738,25 @@ Titel 2.1b
 Art. 17e
 Art. 17f
 Art. 17g
+Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 1, a
+Art. 17a Abs. 1, b
+Art. 17a Abs. 1, c
+Art. 17a Abs. 1, d
+Art. 17a Abs. 1, e
+Art. 17a Abs. 1, f
+Art. 17a Abs. 1, g
+Art. 17a Abs. 1, h
+Art. 17a Abs. 1a
+Art. 17a Abs. 2
+Art. 17a Abs. 3
+Art. 17a1
+Art. 17b Abs. 1
+Art. 17b Abs. 2
+Art. 17b Abs. 3
+Art. 17d
+Art. 17d Abs. 1
 
 Änderung
 geändert
@@ -704,6 +774,25 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 
 BAG-Fundstelle
 21-016
@@ -721,6 +810,25 @@ BAG-Fundstelle
 21-105
 21-105
 21-105
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
 
 11
 
@@ -755,21 +863,21 @@ Art. 16
 Art. 17
 Titel 2.1a
 Art. 17a
+Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 1, a
+Art. 17a Abs. 1, b
+Art. 17a Abs. 1, c
+Art. 17a Abs. 1, d
+Art. 17a Abs. 1, e
+Art. 17a Abs. 1, f
+Art. 17a Abs. 1, g
+Art. 17a Abs. 1, h
+Art. 17a Abs. 1a
+Art. 17a Abs. 2
+Art. 17a Abs. 3
 Art. 17a Abs. 3, a
 Art. 17a Abs. 3, b
-Art. 17a Abs. 3, b
-Art. 17a Abs. 3, c
-Art. 17a Abs. 3, c
-Art. 17a Abs. 3, e
-Art. 17a Abs. 3, f
-Art. 17a Abs. 3, g
-Art. 17a Abs. 3, g
-Art. 17b
-Art. 17b Abs. 3
-Art. 17c
-Art. 17c
-Art. 17d
-Titel 2.1b
 
 Beschluss
 29.10.2003
@@ -799,21 +907,21 @@ Beschluss
 12.09.2012
 19.09.2007
 19.09.2007
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
 17.02.2021
 26.10.2016
-17.02.2021
-26.10.2016
-17.02.2021
-17.02.2021
-26.10.2016
-26.10.2016
-17.02.2021
-19.09.2007
-17.02.2021
-19.09.2007
-26.10.2016
-26.10.2016
-17.11.2021
 
 Inkrafttreten
 01.01.2004
@@ -843,21 +951,21 @@ Inkrafttreten
 01.01.2013
 01.01.2008
 01.01.2008
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.04.2021
 01.01.2017
-01.04.2021
-01.01.2017
-01.04.2021
-01.04.2021
-01.01.2017
-01.01.2017
-01.04.2021
-01.01.2008
-01.04.2021
-01.01.2008
-01.01.2017
-01.01.2017
-01.01.2022
 
 Änderung
 Erstfassung
@@ -887,21 +995,21 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
 
 BAG-Fundstelle
 03-99
@@ -931,24 +1039,43 @@ BAG-Fundstelle
 12-69
 07-100
 07-100
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
+23-076
 21-016
 16-069
-21-016
-16-069
-21-016
-21-016
-16-069
-16-069
-21-016
-07-100
-21-016
-07-100
-16-069
-16-069
-21-105
 
 836.111
 Element
+Art. 17a Abs. 3, b
+Art. 17a Abs. 3, c
+Art. 17a Abs. 3, c
+Art. 17a Abs. 3, e
+Art. 17a Abs. 3, f
+Art. 17a Abs. 3, g
+Art. 17a Abs. 3, g
+Art. 17a1
+Art. 17b
+Art. 17b Abs. 1
+Art. 17b Abs. 2
+Art. 17b Abs. 3
+Art. 17b Abs. 3
+Art. 17c
+Art. 17c
+Art. 17d
+Art. 17d
+Art. 17d Abs. 1
+Titel 2.1b
 Art. 17e
 Art. 17f
 Art. 17g
@@ -967,6 +1094,25 @@ Titel A1
 
 12
 Beschluss
+17.02.2021
+26.10.2016
+17.02.2021
+17.02.2021
+26.10.2016
+26.10.2016
+17.02.2021
+15.11.2023
+19.09.2007
+15.11.2023
+15.11.2023
+17.02.2021
+15.11.2023
+19.09.2007
+26.10.2016
+26.10.2016
+15.11.2023
+15.11.2023
+17.11.2021
 17.11.2021
 17.11.2021
 17.11.2021
@@ -984,6 +1130,25 @@ Beschluss
 12.09.2012
 
 Inkrafttreten
+01.04.2021
+01.01.2017
+01.04.2021
+01.04.2021
+01.01.2017
+01.01.2017
+01.04.2021
+01.01.2024
+01.01.2008
+01.01.2024
+01.01.2024
+01.04.2021
+01.01.2024
+01.01.2008
+01.01.2017
+01.01.2017
+01.01.2024
+01.01.2024
+01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1001,6 +1166,25 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1018,6 +1202,25 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+21-016
+16-069
+21-016
+21-016
+16-069
+16-069
+21-016
+23-076
+07-100
+23-076
+23-076
+21-016
+23-076
+07-100
+16-069
+16-069
+23-076
+23-076
+21-105
 21-105
 21-105
 21-105
