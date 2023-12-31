@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "721.1"
 title: "Immobilienverordnung"
 lang: "de"
-version: "2023-07-01"
-source: "https://zh.odat.ch/cc/721.1-121.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/721.1-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21878"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -329,7 +329,7 @@ Das Immobilienamt ist zuständig für die Planung und Umsetzung der übrigen Pro
 
 <sup>1</sup> Das Immobilienamt verrechnet die Nutzungskosten der Immobilien vierteljährlich zulasten der Buchungskreise. Aus wichtigen Gründen kann die Verrechnung zulasten einer anderen Einheit erfolgen. Die Nutzungskosten enthalten anteilmässig die Kosten für mehrfach genutzte und allgemeine Flächen.
 
-<sup>2</sup> Für gemietete Immobilien, die das Amt für Wirtschaft und Arbeit nutzt und die vom Bund refinanziert werden, verrechnet das Immobilienamt der Volkswirtschaftsdirektion die tatsächlichen Mietzinsen und Nebenkosten gemäss Mietvertrag.
+<sup>2</sup> Für gemietete Immobilien, die das Amt für Arbeit[^6] nutzt und die vom Bund refinanziert werden, verrechnet das Immobilienamt der Volkswirtschaftsdirektion die tatsächlichen Mietzinsen und Nebenkosten gemäss Mietvertrag.
 
 <sup>3</sup> Von der Verrechnung ausgenommen sind die Mietzinsen und Nebenkosten gemäss Mietvertrag für vom Sozialamt gemietete Asylunterkünfte.
 
@@ -394,3 +394,4 @@ Die Betreiberorganisation kann die Erbringung ihrer Leistungen Dritten übertrag
 [^3]: LS 172.1.
 [^4]: SR 210.
 [^5]: Fassung gemäss RRB vom 2. November 2022 (OS 78, 226; ABl 2022-11-11). In Kraft seit 1. Juli 2023.
+[^6]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 553; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
