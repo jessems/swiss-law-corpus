@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/847"
 title: "Ordonnance du 3 décembre 2021 sur les devoirs de diligence et de transparence en matière de minerais et de métaux provenant de zones de conflit et en matière de travail des enfants (ODiTr)"
 short: "ODiTr"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/847/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-847-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/847/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-847-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les devoirs de diligence et de transparence <br>en matière de
 
 (ODiTr)
 
-du 3 décembre 2021 (Etat le 1<sup>er</sup> janvier 2022)
+du 3 décembre 2021 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -52,7 +52,8 @@ Au sens de la présente ordonnance, on entend par:
     pour le travail accompli sur le territoire d’un État qui n’a pas ratifié la convention n<sup>o</sup>138 de l’OIT, de plus:
     - – toute forme de travail accompli dans le cadre ou en dehors de rapports de travail par des personnes soumises à la scolarité obligatoire ou âgées de moins de 15 ans, et
     - – toute forme de travail accompli dans le cadre ou en dehors de rapports de travail par des personnes de moins de 18 ans qui, par sa nature ou les conditions dans lesquelles il s’exerce, est susceptible de compromettre leur santé, leur sécurité ou leur moralité.
-- [tab] <sup>2</sup> Le travail des enfants au sens de l’al. 1, let. f, n’inclut ni les activités effectuées dans le cadre d’une formation professionnelle ni les travaux légers au sens des art. 6 et 7 de la convention n<sup>o</sup>138 de l’OIT.
+
+<sup>2</sup> Le travail des enfants au sens de l’al. 1, let. f, n’inclut ni les activités effectuées dans le cadre d’une formation professionnelle ni les travaux légers au sens des art. 6 et 7 de la convention n<sup>o</sup>138 de l’OIT.
 
 # Chapitre 2 Champ d’application des devoirs de diligence et de l’obligation de faire rapport en matière de minerais et de métaux
 
@@ -247,9 +248,9 @@ Annexe 1
 |---|---|---|
 | Oxydes et hydroxydes de tungstène | ex 2825 90 00 | 100 000 |
 | Oxydes et hydroxydes d’étain | ex 2825 90 00 | 3 600 |
-| Chlorure d’étain | ex 2827 39 90 | 10 000 |
+| Chlorure d’étain | 2827 39 00 | 10 000 |
 | Tungstates | 2841 80 00 | 100 000 |
-| Tantalates | ex 2841 90 90 | 30 |
+| Tantalates | 2841 90 00 | 30 |
 | Carbures de tungstène | ex 2849 90 00 | 10 000 |
 | Carbures de tantale | ex 2849 90 00 | 770 |
 | Or brut, mi-ouvré ou en poudre | ex 7108 | 100 |
@@ -262,7 +263,7 @@ Annexe 1
 | Tungstène en fils | 8101 96 00 | 250 |
 | Autres produits mi-ouvrés et ouvrages en tungstène | 8101 99 00 | 350 |
 | Tantale brut, y compris les barres simplement obtenues par frittage, ou en poudre | 8103 20 00 | 2 500 |
-| Autres produits mi-ouvrés et ouvrages en tantale | 8103 90 00 | 150 |
+| Autres produits mi-ouvrés et ouvrages en tantale | 8103 91 00/ 8103 99 00 | 150 |
 
 Annexe 2
 
@@ -282,8 +283,7 @@ Les entreprises doivent respecter les réglementations suivantes pour être exem
 Les entreprises doivent respecter les réglementations suivantes pour être exemptées des devoirs de diligence et de l’obligation de faire rapport en application de l’art. 9:
 
 - 1. les conventions n<sup>o</sup>138[^9] et 182[^10] de l’OIT et l’outil d’orientation du BIT et de l’OIE du 15 décembre 2015 sur le travail des enfants à l’intention des entreprises[^11], et
-
-2. le Guide OCDE du 30 mai 2018 sur le devoir de diligence pour une conduite responsable des entreprises[^12] ou les Principes directeurs des Nations Unies relatifs aux entreprises et aux droits de l’homme[^13].
+- 2. le Guide OCDE du 30 mai 2018 sur le devoir de diligence pour une conduite responsable des entreprises[^12] ou les Principes directeurs des Nations Unies relatifs aux entreprises et aux droits de l’homme[^13].
 
 [^1]: Les renvois au CO a été adaptés au 1er janv. 2022 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^2]: RS 220
