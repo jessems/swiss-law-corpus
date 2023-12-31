@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI)"
 short: "OMAI"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20200701/it/xml/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20200701-it-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulla consegna di mezzi ausiliari da parte dell’assicuraz
 
 (OMAI)[^2]
 
-del 29 novembre 1976 (Stato 1° luglio 2020)
+del 29 novembre 1976 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -44,7 +44,7 @@ ordina: [^4]
 
 <sup>4</sup> L’assicurato ha diritto soltanto a mezzi ausiliari di tipo semplice, adeguato ed economico. Se desidera un modello più sofisticato, la differenza è a suo carico. Se nell’elenco in allegato non è menzionato alcuno degli strumenti previsti dall’articolo 21<sup>quater</sup> LAI[^8], sono rimborsate le spese effettive.[^9]
 
-<sup>5</sup> Se un assicurato ha diritto a un mezzo ausiliario figurante nell’elenco allegato ma si accontenta di un altro mezzo più economico, che ha la stessa funzione, quest’ultimo dev’essergli consegnato anche se non è menzionato nell’elenco.[^10]
+<sup>5</sup> ...[^10]
 
 ###### Art. 3[^11] Forma della consegna
 
@@ -89,13 +89,15 @@ I mezzi ausiliari consegnati in prestito cui l’assicurato non ha più diritto 
 
 <sup>2</sup> In assenza di un terzo responsabile, l’assicurazione assume le spese di riparazioni, adeguamenti o sostituzioni parziali divenuti necessari nonostante l’utilizzazione ineccepibile del mezzo ausiliario. All’assicurato può essere richiesta una partecipazione alle spese. L’importo della partecipazione è fissato nell’allegato.
 
+<sup>2bis</sup> Se le spese per un mezzo ausiliario più caro rispetto a quello menzionato nell’elenco sono assunte secondo l’articolo 21<sup>bis</sup> capoverso 2 LAI[^18], le spese di riparazione sono assunte nella stessa misura percentuale.[^19]
+
 <sup>3</sup> Ove non altrimenti disposto dall’allegato, per le spese d’uso e di manutenzione dei mezzi ausiliari l’assicurazione eroga un sussidio annuo corrispondente alle spese effettive fino a un massimo di 485 franchi. Le spese d’uso e di manutenzione dei veicoli a motore non sono assunte dall’assicurazione.
 
 <sup>4</sup> Per le spese di mantenimento di cani da guida per ciechi l’assicurazione assegna un sussidio mensile. L’importo del sussidio è fissato nell’allegato.
 
 # Sezione 3: Le prestazioni sostitutive
 
-###### Art. 8[^18] Diritto al rimborso delle spese per mezzi ausiliari
+###### Art. 8[^20] Diritto al rimborso delle spese per mezzi ausiliari
 
 <sup>1</sup> L’assicurato che ha acquistato a proprio carico un mezzo ausiliario figurante nell’elenco allegato o che fa eseguire a sue spese un adeguamento dovuto all’invalidità ha diritto al risarcimento delle spese che l’assicurazione avrebbe dovuto assumere se avesse provveduto a tale acquisto o a tale adeguamento.
 
@@ -109,29 +111,35 @@ I mezzi ausiliari consegnati in prestito cui l’assicurato non ha più diritto 
 
 - a. recarsi al lavoro;
 - b. esercitare un’attività lucrativa;
-- c. acquisire particolari attitudini che permettono di mantenere i contatti con il proprio ambiente.[^19]
+- c. acquisire particolari attitudini che permettono di mantenere i contatti con il proprio ambiente.[^21]
 
-<sup>2</sup> Il rimborso mensile non può superare né l’importo del reddito mensile dell’attività lucrativa svolta dell’assicurato, né quello pari a una volta e mezzo l’importo minimo della rendita ordinaria di vecchiaia.[^20]
+<sup>2</sup> Il rimborso annuo non può superare né l’importo del reddito annuo dell’attività lucrativa svolta dall’assicurato, né quello pari a una volta e mezzo l’importo minimo annuo della rendita completa di cui all’articolo 34 della legge federale del 20 dicembre 1946[^22] su l’assicurazione per la vecchiaia e per i superstiti (LAVS).[^23]
 
 # Sezione 4: Disposizione finale
 
 ###### Art. 10
 
-<sup>1</sup> L’ordinanza del 4 agosto 1972[^21] sulla consegna in casi speciali di mezzi ausiliari da parte dell’assicurazione per l’invalidità (OMA) è abrogata.
+<sup>1</sup> L’ordinanza del 4 agosto 1972[^24] sulla consegna in casi speciali di mezzi ausiliari da parte dell’assicurazione per l’invalidità (OMA) è abrogata.
 
 <sup>2</sup> La presente ordinanza entra in vigore il 10 gennaio 1977.
 
-# Disposizione transitoria della modifica del 22 novembre 2007[^22]
+# Disposizione transitoria della modifica del 22 novembre 2007[^25]
 
-# Disposizione transitoria della modifica del 25 maggio 2011[^23]
+# Disposizione transitoria della modifica del 25 maggio 2011[^26]
 
 Per le richieste di protesizzazione con apparecchi acustici inoltrate prima dell’entrata in vigore della modifica del 25 maggio 2011, quest’ultima si applica alla scadenza di un periodo di sei anni a contare dalla consegna dell’apparecchio.
 
-# Disposizioni transitorie della modifica del 28 novembre 2012[^24]
+# Disposizioni transitorie della modifica del 28 novembre 2012[^27]
 
 <sup>1</sup> Le richieste di macchine da scrivere, apparecchi telefonici scriventi, telefoni cellulari con programma speciale o fax inoltrate prima dell’entrata in vigore della modifica del 28 novembre 2012 sono valutate secondo il diritto anteriore.
 
 <sup>2</sup> In caso di sostituzione o di riparazione degli apparecchi accordati, le spese sono assunte dall’assicurazione conformemente all’articolo 7 capoverso 2, anche dopo l’entrata in vigore della modifica del 28 novembre 2012.
+
+# Disposizioni transitorie della modifica del 14 novembre 2023[^28]
+
+<sup>1</sup> I sussidi di ammortamento per i ciclomotori, i motocicli leggeri e i motocicli acquistati prima dell’entrata in vigore della modifica del 14 novembre 2023 sono versati secondo il diritto anteriore.
+
+<sup>2</sup> Alle richieste di assunzione delle spese per un cane d’assistenza alla mobilità, un cane d’allerta per epilettici o un cane d’accompagnamento per autistici utilizzato definitivamente quale cane d’accompagnamento dall’assicurato già prima dell’entrata in vigore della modifica del 14 novembre 2023 è applicabile il diritto anteriore.
 
 Allegato
 
@@ -181,7 +189,7 @@ Rimborso secondo la convenzione tariffale conclusa con il «Verband Fuss & Schuh
 | 5.07 | Apparecchi acustici in caso d’ipoacusia se, grazie a questo apparecchio, l’acutezza uditiva può essere migliorata considerevolmente e l’assicurato può comunicare più facilmente con l’ambiente circostante. L’assicurato ha diritto a un rimborso forfettario che può richiedere al massimo ogni 6 anni, a meno che una modifica sostanziale dell’acutezza uditiva renda necessaria la sostituzione dell’apparecchio prima del termine. Gli apparecchi acustici devono essere consegnati da specialisti. Il forfait ammonta a 840 franchi per la protesizzazione con apparecchi monoauricolari e a 1650 per la protesizzazione con apparecchi biauricolari, escluse le spese per le riparazioni e le batterie. Il forfait annuo per le batterie ammonta a 40 franchi per gli apparecchi monoauricolari e a 80 per gli apparecchi biauricolari. Il forfait per le riparazioni da parte del fabbricante ammonta a 200 franchi per danni elettronici e a 130 per tutti gli altri danni. Entrambi gli importi forfettari sono concessi al più presto a partire dal secondo anno d’uso dell’apparecchio. L’Ufficio federale delle assicurazioni sociali allestisce un elenco degli apparecchi acustici che rispondono ai requisiti dell’assicurazione e per i quali è ammesso il versamento di un forfait. Per l’acquisto e la riparazione degli apparecchi acustici, gli importi forfettari sono versati dietro presentazione dell’importo totale della fattura e dei relativi documenti giustificativi. |
 | 5.07.1 | Apparecchi acustici impiantati o ad ancoraggio osseo L’Ufficio federale delle assicurazioni sociali stabilisce la partecipazione dell’assicurazione alle componenti esterne degli apparecchi acustici impiantati o ad ancoraggio osseo e agli impianti dell’orecchio medio. Il forfait di prestazione per l’adattamento e le prestazioni successive degli apparecchi acustici ad ancoraggio osseo e degli impianti dell’orecchio medio ammonta per gli adulti a 1000 franchi per gli apparecchi monoauricolari e a 1500 franchi per gli apparecchi biauricolari. Il forfait di prestazione per gli assicurati di età inferiore ai 18 anni ammonta a 1300 franchi per gli apparecchi monoauricolari e a 1950 franchi per gli apparecchi biauricolari. Il forfait è versato dietro presentazione dell’importo totale della fattura e dei relativi documenti giustificativi. Forfait annuo per le batterie per impianti cocleari: 400 franchi per gli apparecchi monoauricolari, 800 per gli apparecchi biauricolari. Il forfait annuo per le batterie per gli apparecchi acustici ad ancoraggio osseo e per gli impianti dell’orecchio medio ammonta a 60 franchi per gli apparecchi monoauricolari e a 120 per gli apparecchi biauricolari. |
 | 5.07.2* | Regolamentazione dei casi di rigore L’Ufficio federale delle assicurazioni sociali definisce in quali casi possono essere versati forfait superiori all’importo previsto al N. 5.07 per la protesizzazione con apparecchi monoauricolari e biauricolari. |
-| 5.07.3 | Apparecchi acustici per assicurati di età inferiore ai 18 anni L’importo massimo per l’apparecchio e la successiva assistenza è di 2830 franchi (IVA inclusa) per la protesizzazione con apparecchi monoauricolari e di 4170 franchi (IVA inclusa) per la protesizzazione con apparecchi biauricolari. Il contributo può essere chiesto al massimo ogni 6 anni, a meno che una modifica sostanziale dell’acutezza uditiva renda necessaria la sostituzione dell’apparecchio prima del termine. Il contributo è versato direttamente agli audioprotesisti specializzati in acustica pediatrica abilitati conformemente all’ordinanza del 25 maggio 2011[^25] sull’abilitazione degli audioprotesisti specializzati in acustica pediatrica. Il sussidio annuo per le batterie ammonta a 60 franchi per gli apparecchi monoauricolari e a 120 per gli apparecchi biauricolari. Le spese per le riparazioni sono rimborsate conformemente al N. 5.07. |
+| 5.07.3 | Apparecchi acustici per assicurati di età inferiore ai 18 anni L’importo massimo per l’apparecchio e la successiva assistenza è di 2830 franchi (IVA inclusa) per la protesizzazione con apparecchi monoauricolari e di 4170 franchi (IVA inclusa) per la protesizzazione con apparecchi biauricolari. Il contributo può essere chiesto al massimo ogni 6 anni, a meno che una modifica sostanziale dell’acutezza uditiva renda necessaria la sostituzione dell’apparecchio prima del termine. Il contributo è versato direttamente agli audioprotesisti specializzati in acustica pediatrica abilitati conformemente all’ordinanza del 25 maggio 2011[^29] sull’abilitazione degli audioprotesisti specializzati in acustica pediatrica. Il sussidio annuo per le batterie ammonta a 60 franchi per gli apparecchi monoauricolari e a 120 per gli apparecchi biauricolari. Le spese per le riparazioni sono rimborsate conformemente al N. 5.07. |
 | 5.08 | Apparecchi ortofonici dopo laringectomia |
 
 ## 6 …
@@ -190,7 +198,7 @@ Rimborso secondo la convenzione tariffale conclusa con il «Verband Fuss & Schuh
 
 | 7.01* | Occhiali se costituiscono un complemento importante di provvedimenti sanitari d’integrazione. L’importo massimo per la montatura è di 150 franchi (IVA inclusa). |
 |---|---|
-| 7.02* | Lenti a contatto[^26] in caso di sostituzione indispensabile di occhiali e se sono subordinate alla condizione di costituire un complemento importante di provvedimenti sanitari d’integrazione. |
+| 7.02* | Lenti a contatto[^30] in caso di sostituzione indispensabile di occhiali e se sono subordinate alla condizione di costituire un complemento importante di provvedimenti sanitari d’integrazione. |
 
 ## 8 ...
 
@@ -206,8 +214,8 @@ Rimborso secondo la convenzione tariffale conclusa con la Federazione delle asso
 
 |  | forniti ad assicurati esercitanti, per una durata presumibilmente lunga, un’attività lucrativa sufficiente per il loro sostentamento a condizione che ne necessitino per recarsi al lavoro. |
 |---|---|
-| 10.01* | Ciclomotori a due, tre o quattro ruote il sussidio di ammortamento annuo ammonta a 480 franchi per i ciclomotori a due ruote e a 2500 franchi per quelli a tre o a quattro ruote. |
-| 10.02* | Motocicli leggeri e motocicli il sussidio di ammortamento annuo ammonta a 750 franchi. |
+| 10.01* | … |
+| 10.02* | … |
 | 10.03* | … |
 | 10.04* | Automobili il sussidio di ammortamento annuo ammonta a 3000 franchi. Il sussidio per una porta di garage automatica è di 1500 franchi. |
 | 10.05 | Modifiche di veicoli a motore rese necessarie dall’invalidità. |
@@ -218,7 +226,9 @@ Rimborso secondo la convenzione tariffale conclusa con la Federazione delle asso
 |---|---|
 | 11.02 | Cani da guida per ciechi Se è comprovato che l’assicurato sa occuparsi di un cane da guida e grazie a quest’ultimo può spostarsi da solo fuori di casa sua. L’assicurazione assume le spese secondo la convenzione tariffale con le scuole di addestramento di cani da guida. Il sussidio mensile per le spese per il cibo ammonta a 80 franchi, quello per le spese veterinarie a 30 franchi. Se le spese annue per il veterinario superano i 360 franchi, la differenza è rimborsata soltanto dietro presentazione dei documenti giustificativi. |
 | 11.03 | … |
+
 | 11.04 | Apparecchi per la riproduzione di supporti sonori destinati ai ciechi e alle persone fortemente menomate alla vista per riprodurre testi registrati su nastro magnetico. L’importo massimo è di 200 franchi (IVA inclusa). |
+|---|---|
 | 11.05* | Apparecchi per la riproduzione di supporti sonori destinati ai ciechi e alle persone fortemente menomate alla vista se l’invalidità rende necessari tali apparecchi per svolgere un’attività lucrativa o per compiere le mansioni consuete. |
 | 11.06 | Sistemi di lettura e scrittura per ciechi o persone fortemente menomate alla vista che possono leggere solo con un tale sistema o cui un tale sistema facilita notevolmente il contatto con l’ambiente e dispongono delle capacità intellettuali necessarie al suo uso. Le spese di apprendimento della dattilografia sono a carico dell’assicurato. Consegna in prestito. |
 | 11.07 | Occhiali-lente, binocoli e lenti filtranti se solo con questo ausilio le persone colpite da forte ambliopia riescono a leggere o il medesimo ne migliora notevolmente le capacità visive. |
@@ -243,10 +253,12 @@ Rimborso secondo la convenzione tariffale conclusa con la Federazione delle asso
 | 14.01 | Installazioni di WC-doccia e WC-essiccazione come pure complementi alle installazioni sanitarie esistenti se gli assicurati non sono altrimenti in grado di attendere da soli all’igiene del corpo. Consegna in prestito. |
 |---|---|
 | 14.02 | Elevatori per malati per l’uso a domicilio. Consegna in prestito. |
-| 14.03 | Letti azionati elettricamente (con staffa ma senza materasso e altri accessori) per l’uso nell’ambito privato. Consegna in prestito. Non hanno diritto a questa prestazione gli assicurati durevolmente degenti. Vengono rimborsate le spese d’acquisto di un letto fino a un importo massimo di 2500 franchi (IVA inclusa). L’importo massimo per le spese di fornitura del letto azionato elettricamente è di 250 franchi (IVA inclusa). |
+| 14.03 | *Letti azionati elettricamente (con staffa ma senza materasso**e altri accessori)* per l’uso nell’ambito privato. Per gli assicurati che devono ricorrere a questo mezzo per coricarsi e per alzarsi. Consegna in prestito. Non hanno diritto a questa prestazione gli assicurati durevolmente degenti. Vengono rimborsate le spese d’acquisto di un letto fino a un importo massimo di 2500 franchi (IVA inclusa). L’importo massimo per le spese di fornitura del letto azionato elettricamente è di 250 franchi (IVA inclusa). |
 | 14.04 | Modifiche architettoniche nell’abitazione dell’assicurato rese necessarie dall’invalidità. Adeguamento della sala da bagno, della doccia e del WC, spostamento o soppressione di pareti divisorie, ampliamento o cambiamento di porte dell’abitazione o dello stabile, installazione di sbarre d’appoggio, di corrimano, di maniglie supplementari e di apriporta per le porte dell’abitazione o dello stabile, soppressione di soglie o costruzione di rampe di soglie, installazione di impianti segnaletici per sordi e persone affette da ipoacusia grave e per sordomuti. L’importo massimo per gli impianti segnaletici è di 1300 franchi (IVA inclusa). |
 | 14.05 | Piattaforme elevatrici, elevatori per scale e rampe, rimozione o modifica di elementi architettonici all’interno dell’abitazione e attorno ad essa e sul luogo di lavoro o di formazione scolastica o professionale per gli assicurati che senza questi apparecchi non possono lasciare il luogo in questione. Il diritto non sussiste in caso di soggiorno in istituto. Consegna di piattaforme elevatrici, elevatori per scale e rampe in prestito. |
-| 14.06 | Cani d’accompagnamento per disabili motori se è comprovato che l’assicurato sa occuparsi di un cane d’accompagnamento e grazie a quest’ultimo può vivere a casa sua in modo più autonomo. Vi hanno diritto soltanto gli adulti disabili motori che ricevono un assegno per grandi invalidi almeno di grado lieve, con bisogno di aiuto comprovato in almeno due delle categorie seguenti: spostarsi/intrattenere contatti sociali; alzarsi/sedersi/sdraiarsi; vestirsi/svestirsi. Al momento della consegna del cane d’accompagnamento da parte di un organo certificato dall’organizzazione Assistance Dogs International (ADI) l’assicurazione versa un sussidio forfettario di 15 500 franchi, suddiviso nel modo seguente: 12 500 franchi per l’acquisto del cane d’accompagnamento e 3000 franchi per le spese per il cibo e il veterinario. La prestazione dell’assicurazione può essere richiesta al massimo ogni otto anni, ma una sola volta per lo stesso cane. |
+| 14.06 14.06.1 | *Cani d’accompagnamento* *Cani d’assistenza alla mobilità per disabili motori a partire dai 16 anni* se è comprovato che l’assicurato sa occuparsi di un cane d’accompagnamento e grazie a quest’ultimo può vivere a casa sua in modo più autonomo. Vi hanno diritto soltanto i disabili motori che ricevono un assegno per grandi invalidi almeno di grado lieve, con bisogno di aiuto comprovato in almeno due delle categorie seguenti: spostarsi/intrattenere contatti sociali; alzarsi/sedersi/sdraiarsi; vestirsi/svestirsi. Il centro di consegna del cane d’assistenza alla mobilità deve essere certificato dall’organizzazione Assistance Dogs International (ADI). Al momento della consegna del cane d’assistenza alla mobilità l’assicurazione versa un sussidio forfettario di 20 280 franchi. L’importo è suddiviso nel modo seguente: 15 000 franchi per l’acquisto del cane d’assistenza alla mobilità e 5280 franchi per le spese per il cibo e il veterinario. La prestazione dell’assicurazione può essere richiesta al massimo ogni otto anni, ma una sola volta per lo stesso cane. |
+| 14.06.2 | *Cani d’allerta per epilettici per bambini a partire dai quattro anni e per adulti* se il centro di consegna attesta che l’assicurato o il detentore dell’autorità parentale sa occuparsi di un cane d’allerta. Il diritto sussiste soltanto se l’epilessia è diagnosticata da un medico specialista. Inoltre, grazie al cane gli adulti devono essere in grado di raggiungere un obiettivo d’integrazione secondo l’articolo 21 capoversi 1 e 2 LAI[^31]. Il centro di consegna del cane d’allerta per epilettici deve essere certificato dall’organizzazione Assistance Dogs International (ADI). L’assicurazione versa un sussidio forfettario di 14 280 franchi. L’importo è suddiviso nel modo seguente: 9000 franchi per l’acquisto del cane d’allerta e 5280 franchi per le spese per il cibo e il veterinario. La prestazione dell’assicurazione può essere richiesta al massimo ogni otto anni, ma una sola volta per lo stesso cane. |
+| 14.06.3 | *Cani d’accompagnamento per bambini autistici tra i quattro e i nove anni* se il centro di consegna attesta che l’assicurato o il detentore dell’autorità parentale sa occuparsi di un cane. Il diritto sussiste soltanto in presenza di un disturbo dello spettro dell’autismo ai sensi del numero 405 dell’ordinanza del DFI del 3 novembre 2021[^32] sulle infermità congenite senza controindicazioni mediche alla detenzione di un cane e se l’utilizzo del cane serve per imparare a spostarsi in modo sicuro nello spazio pubblico. Il centro di consegna del cane d’accompagnamento per bambini autistici deve essere certificato dall’organizzazione Assistance Dogs International (ADI). L’assicurazione versa un sussidio forfettario di 20 280 franchi. L’importo è suddiviso nel modo seguente: 15 000 franchi per l’acquisto del cane d’accompagnamento e 5280 franchi per le spese per il cibo e il veterinario. La prestazione può essere richiesta una sola volta. |
 
 ## 15 Mezzi ausiliari per stabilire contatti con l’ambiente
 
@@ -271,7 +283,7 @@ Rimborso secondo la convenzione tariffale conclusa con la Federazione delle asso
 [^7]: Nuovo testo giusta il n. I dell’O del DFI del 21 set. 1982, in vigore dal 1° gen. 1983 (RU 1982 1931).
 [^8]: RS 831.20
 [^9]: Nuovo testo giusta il n. I dell’O del DFI del 28 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6849).
-[^10]: Introdotto dal n. I dell’O del DFI del 24 nov. 1988 (RU 1988 2236). Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).
+[^10]: Introdotto dal n. I dell’O del DFI del 24 nov. 1988 (RU 1988 2236). Abrogato dal n. I dell’O del DFI del 14 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 677).
 [^11]: Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).
 [^12]: Introdotto dal n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).
 [^13]: RS 831.20
@@ -279,12 +291,18 @@ Rimborso secondo la convenzione tariffale conclusa con la Federazione delle asso
 [^15]: Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).
 [^16]: Introdotto dal n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).
 [^17]: Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).
-[^18]: Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).
-[^19]: Nuovo testo giusta il n. I dell’O del DFI del 13 nov. 1985, in vigore dal 1° gen. 1986 (RU 1985 2010).
-[^20]: Nuovo testo giusta il n. I dell’O del DFI del 6 nov. 1998, in vigore dal 1° gen. 1999 (RU 1998 3024).
-[^21]: [RU 1972 1956]
-[^22]: RU 2007 6039. Abrogata dal n. I dell’O del DFI del 28 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6849).
-[^23]: RU 2011 2665
-[^24]: RU 2012 6849
-[^25]: RS 831.201.26
-[^26]: RU 1996 2448
+[^18]: RS 831.20
+[^19]: Introdotto dal n. I dell’O del DFI del 14 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 677).
+[^20]: Nuovo testo giusta il n. I dell’O del DFI del 22 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6039).
+[^21]: Nuovo testo giusta il n. I dell’O del DFI del 13 nov. 1985, in vigore dal 1° gen. 1986 (RU 1985 2010).
+[^22]: RS 831.10
+[^23]: Nuovo testo giusta il n. I dell’O del DFI del 14 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 677).
+[^24]: [RU 1972 1956]
+[^25]: RU 2007 6039. Abrogata dal n. I dell’O del DFI del 28 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6849).
+[^26]: RU 2011 2665
+[^27]: RU 2012 6849
+[^28]: RU 2023 677
+[^29]: RS 831.201.26
+[^30]: RU 1996 2448
+[^31]: RS 831.20
+[^32]: RS 831.232.211
