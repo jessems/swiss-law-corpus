@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227488/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über Beitragsleistungen an die
 Schulgemeinden * (Beitragsverordnung)
-vom 28. September 2010 (Stand 1. Januar 2023)
+vom 28. September 2010 (Stand 1. Januar 2024)
 
 1. Beiträge an den Besoldungsaufwand
 1.1. Besoldungspauschale
@@ -23,7 +23,7 @@ Durchschnittliche Lehrerbesoldung pro Lektion
 Lektion dient die gesamte Bruttolohnsumme des Kantons pro Stufe. Die entsprechende Besoldung wird durch das erteilte Pensum pro Stufe dividiert.
 2 Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich
 fest.
-3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19.8 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
+3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19.6 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
 § 2
 Lektionenfaktor
 1 Zur Berechnung des Lektionenfaktors werden folgende Grössen verwendet:
@@ -42,7 +42,7 @@ Kindergarten:
 2. * Primarschule:
 1.72
 3. * Sekundarschule:
-2.10
+2.11
 § 3
 Besoldung Schulleitung
 1 Als anrechenbare Besoldung der Schulleitung gilt die Lohnklasse 22, Aufstiegszone 135 %. *
@@ -224,10 +224,12 @@ Erlasstitel
 § 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 3
+§ 1 Abs. 3
 § 2 Abs. 1, 3.
 § 2 Abs. 2
 § 2 Abs. 2, 2.
 § 2 Abs. 2, 2.
+§ 2 Abs. 2, 3.
 § 2 Abs. 2, 3.
 § 3 Abs. 1
 § 3 Abs. 3
@@ -259,8 +261,6 @@ Erlasstitel
 § 13a
 § 15
 § 16 Abs. 2
-§ 18 Abs. 1
-§ 18 Abs. 2
 
 6
 
@@ -272,11 +272,13 @@ Beschluss
 17.12.2019
 15.12.2020
 20.12.2022
+12.12.2023
 12.08.2014
 20.12.2011
 06.12.2016
 11.12.2018
 12.08.2014
+12.12.2023
 17.12.2019
 18.12.2012
 12.12.2017
@@ -307,8 +309,6 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
-17.12.2013
-17.12.2013
 
 Inkrafttreten
 01.01.2011
@@ -318,11 +318,13 @@ Inkrafttreten
 01.01.2020
 01.01.2021
 01.01.2023
+01.01.2024
 01.01.2015
 01.01.2012
 01.01.2017
 01.01.2019
 01.01.2015
+01.01.2024
 01.01.2020
 01.01.2013
 01.01.2018
@@ -353,11 +355,11 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2014
-01.01.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -399,8 +401,6 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
-geändert
-geändert
 
 Amtsblatt
 ABl. 39/2010
@@ -410,11 +410,13 @@ ABl. 39/2010
 51/2019
 51/2020
 51/2022
+50/2023
 33/2014
 51/2011
 49/2016
 50/2018
 33/2014
+50/2023
 51/2019
 51/2012
 50/2017
@@ -445,14 +447,14 @@ ABl. 39/2010
 49/2016
 49/2016
 49/2016
-51/2013
-51/2013
 
 411.611
 
 Beitragsverordnung
 
 Element
+§ 18 Abs. 1
+§ 18 Abs. 2
 § 18 Abs. 3
 § 19
 § 20
@@ -470,6 +472,8 @@ Titel 5.
 § 25
 
 Beschluss
+17.12.2013
+17.12.2013
 15.12.2020
 15.12.2020
 15.12.2020
@@ -487,6 +491,8 @@ Beschluss
 15.12.2020
 
 Inkrafttreten
+01.01.2014
+01.01.2014
 01.01.2021
 01.01.2021
 01.01.2021
@@ -505,6 +511,8 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -521,6 +529,8 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
+51/2013
+51/2013
 51/2020
 51/2020
 51/2020
