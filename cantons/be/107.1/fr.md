@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "107.1"
-title: "Gesetz über die Information der Bevölkerung"
+title: "Gesetz über die Information und die Medienförderung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/129850/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23090"
 format: "pdf"
 ---
@@ -14,88 +14,132 @@ format: "pdf"
 107.1
 
 Loi
-sur l'information du public (Loi sur l'information; LIn)
-du 02.11.1993 (état au 01.01.2020)
+sur l'information et l'aide aux médias * (LIAM)
+du 02.11.1993 (état au 01.01.2024)
 
 Le Grand Conseil du canton de Berne,
-sur proposition du Conseil-exécutif,
+vu les articles 46 et 70 de la Constitution cantonale1),
+sur proposition du Conseil-exécutif, *
 arrête:
 
 1 Dispositions générales
-1.1 Objet
-Art. 1
+1.1 Objet et but *
+Art. 1 Objet *
 1
-La présente loi règle les principes et la procédure d'information du public sur
-l'activité des autorités, notamment le principe de la transparence, le droit à l'information et le droit de consulter des dossiers.
+La présente loi règle *
+a*
+b*
+c*
+d*
+e*
+f*
+
+l'information du public sur l'activité des autorités,
+la communication avec le public,
+le droit d'accéder aux informations officielles,
+l'aide aux médias,
+la promotion des compétences médiatiques,
+la promotion de la formation politique.
+
+Art. 1a * But
+1
+La présente loi a pour but
+a
+b
+c
+
+d'assurer la transparence de l'action de l'Etat;
+de promouvoir la libre formation de l'opinion et l'exercice des droits politiques;
+de faciliter le contrôle de l'action de l'Etat.
 
 1.2 Domaine d'application
 Art. 2
 1
 La présente loi s'applique à toutes les autorités du canton, des communes et
 des Eglises nationales. *
+1)
+
+RSB 101.1
+* Tableaux des modifications à la fin du document
+94-36
+
+107.1
+2
+
 2
 
 Sont réputés autorités
 
-a
-b*
-
-les organes de l'Etat, de ses établissements et de ses collectivités,
-les organes des communes, de leurs établissements et des collectivités
-soumises à la loi sur les communes,
+a * les organes du canton, de ses établissements et de ses collectivités,
+b * les organes des communes, de leurs établissements et des collectivités
+soumises à la loi du 16 mars 1998 sur les communes (LCo)2),
 b1 * les organes des Eglises nationales et de leurs entités régionales, ainsi
 que
 c
 les personnes privées, lorsqu'elles agissent dans l'accomplissement de
 tâches de droit public à elles confiées.
 3
-Sont réservées les dispositions des lois et codes réglant la procédure devant
-les autorités judiciaires.
+Pour les procédures devant les autorités de justice, les dispositions particulières des prescriptions procédurales applicables au domaine en question sont
+réservées. *
 
-* Tableaux des modifications à la fin du document
-94-36
-
-107.1
-
+1.3 Définitions *
+Art. 2a * Information
+1
+Est considéré comme information au sens de la présente loi tout enregistrement concernant l’accomplissement d’une tâche publique, indépendamment de
+sa présentation ou de son support.
 2
+
+Ne sont pas visés par l'alinéa 1 les enregistrements à l'état de projet ou destinés à un usage exclusivement personnel.
+Art. 2b * Média
+1
+Est considéré comme média au sens de la présente loi, indépendamment du
+modèle d'affaires, toute personne ou organisation proposant une offre d'information
+a
+b
+c
+
+accessible au grand public,
+élaborée selon des principes rédactionnels et éditoriaux et
+élaborée dans le respect des règles de la pratique journalistique.
 
 2 Publicité des séances
 2.1 Grand Conseil
-Art. 3 *
-Séances plénières
+Art. 3 * Séances plénières
 1
 Les séances et les documents faisant l’objet des délibérations du Grand
 Conseil sont en principe publics.
-Art. 4 *
-Séances des commissions
+
+2)
+
+RSB 170.11
+
+3
+
+107.1
+
+Art. 4 * Séances des commissions
 1
 Les séances et les documents faisant l’objet des délibérations des commissions et d’autres organes du Grand Conseil ne sont en principe pas publics.
-Art. 5 *
-
-…
-
-Art. 6 *
-Protection de la personnalité
+Art. 5 * …
+Art. 6 * Information *
 1
-La protection de la personnalité de tiers est régie par la législation sur le
-Grand Conseil.
+Les dispositions spéciales de la législation sur le Grand Conseil relatives à
+l'information par le Grand Conseil sont réservées. *
 
 2.2 Conseil-exécutif et commissions par lui instituées
-Art. 7
-Conseil-exécutif
+Art. 7 Conseil-exécutif
 1
-Les séances du Conseil-exécutif, de ses comités et de ses délégations ne
-sont pas publiques.
-Art. 8
-Commissions
+Les séances du Conseil-exécutif et de ses comités ainsi que les procédures
+de prise de décision immédiatement antérieures aux réunions ne sont pas publiques. *
+Art. 8 Commissions
 1
 Les séances des commissions instituées par le Conseil-exécutif ne sont en
 principe pas publiques.
 2
 
-a
-
 Sont publiques
+
+a
 
 les séances de commissions d'experts en relation avec des révisions de
 la Constitution et
@@ -103,69 +147,73 @@ b
 les séances d'autres commissions dont le Conseil-exécutif arrête le caractère public.
 3
 Il appartient aux commissions de veiller à la protection de la personnalité et
-au maintien du secret de fonction. Elles peuvent prendre l'avis du ou de la Délégué(e) cantonal(e) à la protection des données.
+au maintien du secret de fonction. Elles peuvent prendre l'avis de l'autorité de
+surveillance de la protection des données. *
 
-3
+2.3 Autorités de justice *
+Art. 9
+1
+Les audiences devant les autorités de justice sont publiques, à moins que la
+législation spéciale ne prévoie le huis clos. *
+
+2.4 Assemblées et autorités communales
+Art. 10 Assemblées communales
+1
+Les assemblées communales sont publiques.
 
 107.1
 
-2.3 Autorités judiciaires
-Art. 9
-1
-Les audiences des autorités judiciaires sont publiques, sauf dispositions
-contraires des lois et codes de procédure.
+4
 
-2.4 Assemblées et autorités communales
-Art. 10
-Assemblées communales
-1
-Les assemblées communales sont publiques.
 2
 
 La décision d'autoriser les prises de vue et de sons ou leurs retransmissions
 appartient à l'assemblée communale. Toute personne ayant le droit de vote
 peut exiger que ses interventions et ses votes ne soient pas enregistrés.
-Art. 11
-Séances
+Art. 11 Séances
 1
 Les séances du conseil général ou du conseil de ville ainsi que celles de l'assemblée régionale d'une conférence régionale sont publiques. *
 2
 
-Les prises de vues et de sons ou leurs retransmissions par les journalistes
-accrédités sont autorisées. Elles ne doivent pas perturber le déroulement des
-débats du conseil.
+Les prises de vues et de sons ou leurs retransmissions par le conseil luimême ou par les journalistes sont autorisées. Elles ne doivent pas perturber le
+déroulement des débats du conseil. *
 3
 
-Les séances du conseil communal, du directoire et du secrétariat d'une conférence régionale ainsi que des commissions, tout comme les procès-verbaux
-des délibérations, ne sont pas publics, sauf dispositions contraires d'un acte législatif communal ou décision de l'autorité d'institution. *
-Art. 12 *
-Documents
+Ne sont pas publics, sauf dispositions contraires d'un acte législatif communal
+ou décision de l'autorité d'institution, *
+a * les séances du conseil communal ainsi que la procédure de prise de décision immédiatement antérieure à celles-ci,
+b * les séances du directoire et du secrétariat d'une conférence régionale,
+c * les séances des commissions,
+d * les procès-verbaux des délibérations des séances selon les lettres a à c.
+Art. 12 * Documents
 1
 Les communes garantissent l'accès aux documents servant de base de décision des assemblées communales, du conseil général, du conseil de ville ou
-de l'assemblée régionale d'une conférence régionale. L'article 5 est applicable
-par analogie.
+de l'assemblée régionale d'une conférence régionale. *
 
 2.5 Groupements de communes
 Art. 13
 1
 Les organes des groupements de communes sont assujettis aux mêmes principes de publicité que les communes.
 
-107.1
-
-4
-
 2.6 Eglises nationales *
 Art. 13a *
 1
 Les organes des Eglises nationales et de leurs entités régionales sont assujettis aux mêmes principes de publicité que les organes du canton.
 
-3 Information du public
+5
+
+107.1
+
+3 Information du public *
 3.1 Principes
-Art. 14
-Généralités
+Art. 14 Généralités
 1
-Les autorités informent sur leurs activités, créant ainsi les conditions d'une
-libre formation de l'opinion.
+Les autorités informent le public sur leurs activités, créant ainsi les conditions
+d'une libre formation de l'opinion. *
+1a
+
+Elles assurent la communication avec la population dans les limites de leurs
+possibilités. *
 2
 
 Les autorités cantonales prennent en compte les besoins régionaux et les exigences découlant du caractère bilingue du canton.
@@ -173,50 +221,120 @@ Les autorités cantonales prennent en compte les besoins régionaux et les exige
 
 L'information est fournie d'office ou sur demande.
 
-Art. 15
-Besoins des médias
+Art. 14a *
+Accessibilité et accès sans obstacles
 1
-Il convient d'aider, dans la mesure du possible, les journalistes et les partis représentés au Grand Conseil dans leurs recherches et leurs enquêtes.
+Dans la mesure du possible et pour autant que cela soit opportun, l'accessibilité et l'intelligibilité des informations et des offres de communication doivent
+également être garanties pour les personnes en situation de handicap et les
+personnes aux connaissances linguistiques limitées.
 2
 
-Lors du choix de la date et de la nature de l'information, les autorités prennent
-en considération, dans la mesure du possible, les besoins des médias.
-
-3.2 Information d'office
-Art. 16
-Autorités cantonales
+L'accessibilité des prestations numériques est régie par la loi du 7 mars 2022
+sur l'administration numérique (LAN)3).
+Art. 15 Besoins des médias
 1
-Les autorités du canton informent sur toutes les activités d'intérêt général
-dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose.
+Dans leurs relations avec les médias, les autorités respectent le principe de
+l'égalité de traitement. *
 2
 
-L'information est donnée en fonction des circonstances, rapidement, de manière complète, en conformité aux faits et de façon claire.
+Lors du choix de la date et de la nature de l'information, elles prennent en
+considération, dans la mesure du possible, les besoins des médias. *
 3
 
-Les médias sont traités de manière égale.
+Dans la mesure du possible, elles soutiennent les recherches des journalistes
+et des partis représentés dans les parlements. *
+Art. 15a *
+Accréditation de journalistes
+1
+Les journalistes ne sont soumis à aucune obligation d'accréditation. L'alinéa 3
+est réservé.
+2
 
-4
+Le service compétent de la Chancellerie d'Etat peut restreindre la participation à des conférences de presse aux représentantes et représentants des médias au sens de l'article 2b.
+3)
 
-Lorsque les circonstances l'exigent, le public peut être informé directement.
-
-5
+RSB 109.1
 
 107.1
 
-Art. 17
-Alertes
+6
+
+3
+
+Les autorités de justice, les communes et les Eglises nationales peuvent régler de manière autonome l'accréditation de journalistes.
+Art. 15b *
+Communication de données personnelles sur Internet
 1
-Le Conseil-exécutif désigne les autorités et les services qui, en application de
-l'article 6 de la loi fédérale sur la radio et la télévision 1), sont habilités à faire diffuser des alertes émanant des autorités et des communiqués urgents de la police.
-Art. 18
-Grand Conseil
-1
-Les débats parlementaires sont consignés dans le Journal du Grand Conseil.
+Dans la mesure où cela est nécessaire pour remplir leur mandat d'information
+selon l'article 16, alinéa 1, lettre a, les autorités sont habilitées à communiquer
+des données personnelles sous forme électronique et en particulier sur Internet.
 2
 
-Le public est informé des débats des commissions conformément aux dispositions de la loi sur le Grand Conseil.
-Art. 19
-Entreprises publiques
+Lorsqu’il n’existe plus d’intérêt public à rendre accessibles ces données, elles
+doivent être retirées.
+3
+
+Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
+
+3.2 Information d'office
+Art. 16 Principes *
+1
+Les autorités *
+a * informent sur toutes les activités d'intérêt général dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose;
+b * informent de manière adéquate, complète, claire et rapide, en fonction du
+contexte;
+c * utilisent à cet effet des canaux appropriés, de préférence Internet.
+2
+Elles s'efforcent d'adapter leur langage textuel et iconographique au public
+cible et appliquent des principes reconnus en matière de langue non discriminatoire. *
+3–4
+
+…*
+
+Art. 16a *
+Conseil-exécutif et administration cantonale
+1
+Le Conseil-exécutif et l'administration cantonale publient sur Internet les informations visées à l'article 16, alinéa 1, lettre a à moins que des dispositions légales ou des considérations d'efficacité ne s'y opposent.
+2
+
+Ils communiquent avec la population et prévoient des canaux d'échange interactif.
+3
+
+L'information et la communication s'appuient sur des textes, des images et du
+son.
+4
+
+Les informations qui concernent l'ensemble du canton sont, dans toute la mesure du possible, publiées simultanément dans les deux langues officielles. Le
+Conseil-exécutif règle les détails par voie d'ordonnance.
+
+7
+
+107.1
+
+Art. 17 Alertes et communiqués urgents de la police *
+1
+Le Conseil-exécutif désigne les autorités et les services qui, en application de
+l'article 6 de la loi fédérale du 24 mars 2006 sur la radio et la télévision
+(LRTV)4), sont habilités à faire diffuser des alertes émanant des autorités et des
+communiqués urgents de la police. *
+2
+
+Les communiqués urgents de la police sont régis par l'article 9, alinéa 1, lettre
+d de la loi du 10 février 2019 sur la police (LPol)5). *
+Art. 18 Grand Conseil
+1
+Le public est informé des débats en séance plénière du Grand Conseil, en
+particulier par l'intermédiaire du Journal du Grand Conseil. *
+2
+
+Il est informé des débats des commissions conformément aux dispositions de
+la législation sur le Grand Conseil. *
+3
+
+L'article 16a, alinéa 3 s'applique par analogie. *
+
+Art. 19 Entreprises publiques et personnes privées accomplissant une tâche
+publique *
 1
 Les entreprises publiques et les personnes privées accomplissant une tâche
 publique informent sur ce champ de leurs activités selon les mêmes critères
@@ -229,164 +347,161 @@ manière objective et adaptée.
 
 Elles s'interdisent d'exercer une quelconque influence lors d'élections et d'apporter un quelconque soutien à des partis, à des comités formés en vue des
 votations ou à d'autres groupes d'intérêt politiques.
-Art. 20
-Rapports et expertises
+Art. 20 Rapports, études et expertises *
 1
-Les rapports, études et expertises sont diffusés dans la mesure où aucun intérêt public ou privé prépondérant ne s'oppose à leur publication.
-Art. 21
-Services d'information
+Les rapports, études et expertises sont diffusés dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose. *
+Art. 21 Services d'information
 1
-Il incombe au service compétent de la Chancellerie d'Etat de fournir au public
-l'information adaptée aux besoins des médias sur les activités des autorités
-cantonales. *
+Le service compétent de la Chancellerie d'Etat planifie et coordonne les activités d'information et de communication envers le public pour l'ensemble de
+l'administration cantonale en étroite collaboration avec les services compétents
+des Directions et les Services parlementaires. *
+4)
+5)
+
+RS 784.40
+RSB 551.1
+
+107.1
+
+8
+
 2
 
 La législation peut prévoir des services d'information officiels spécifiques pour
 des secteurs déterminés.
-
-1)
-
-RS 784.40
-
-107.1
-
-6
-
-Art. 22 *
-Autorités judiciaires et Ministère public
+Art. 22 * Autorités judiciaires et Ministère public
 1
 Les autorités judiciaires et le Ministère public informent conformément aux
-prescriptions particulières énoncées dans la présente loi, les lois et codes de
-procédure ainsi que la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)2) dans la mesure où aucun intérêt public
-ou privé prépondérant ne s’y oppose. L’article 29 est applicable par analogie.
+prescriptions particulières de la présente loi, des prescriptions procédurales applicables au domaine en question et de la loi du 11 juin 2009 sur l’organisation
+des autorités judiciaires et du Ministère public (LOJM) 6) dans la mesure où aucun intérêt public ou privé prépondérant ne s’y oppose. L’article 29 est applicable par analogie. *
 2
 
 Les tribunaux suprêmes informent le public sur leur jurisprudence. Les jugements sont en principe publiés sous une forme anonyme.
+2a
+
+Le traitement rédactionnel et la publication des arrêts de principe du Tribunal
+administratif peuvent être confiés à un organisme privé sur la base d'un contrat
+de prestations. L’utilisation des contenus ayant fait l’objet d’un traitement rédactionnel peut être soumise à une participation financière. *
 3
 
 Les journalistes accrédités sont informés en temps utile des dates des audiences et des affaires dont les autorités judiciaires ont à connaître.
-Art. 23
-Procédures en cours
+Art. 23 Procédures en cours
 1
-Les procédures en cours font l'objet d'une information si cela répond à un intérêt public particulier, notamment
-a
-b
-c
-d
-
-lorsque la collaboration du public s'impose pour éclaircir une affaire délictueuse;
-lorsque, en présence d'affaires particulièrement graves ou ayant un caractère sensationnel, une information immédiate est indiquée;
-s'il est indiqué d'éviter la diffusion d'informations erronées ou de corriger
+Les procédures en cours font l'objet d'une information si cela répond à un intérêt public particulier, notamment *
+a * lorsque la collaboration du public s'impose pour éclaircir une affaire délictueuse;
+b * lorsque, en présence d'affaires particulièrement graves ou ayant un caractère sensationnel, une information immédiate est indiquée;
+c * s'il est indiqué d'éviter la diffusion d'informations erronées ou de corriger
 de telles informations ou pour tranquilliser le public;
-si la protection ou la mise en garde du public l'exigent.
-
-Art. 24 *
-Procédures closes
+d * si la protection ou la mise en garde du public l'exigent.
+Art. 24 * Procédures closes
 1
 Après la clôture d'une procédure, le public est informé des décisions lorsque
-a
-b
+a * l'information présente un intérêt public;
+b * les décisions rendues revêtent un intérêt jurisprudentiel;
 c
-
-l'information présente un intérêt public;
-les décisions rendues revêtent un intérêt jurisprudentiel;
 l'information est diffusée à des fins scientifiques.
-2
-La diffusion d’autres informations, dans les limites de l’article 22, alinéa 2, est
-réservée.
-Art. 25
-Police
-1
-Le Commandement de la police informe le public des incidents dont l'intérêt
-public commande qu'ils soient rendus publics sans délai.
-2
 
-Les prérogatives des autorités judiciaires dans les procédures d'enquête préliminaire et d'instruction sont réservées.
-2)
+6)
 
 RSB 161.1
 
-7
+9
 
 107.1
 
-Art. 26
-Autorités communales
+2
+
+La diffusion d’autres informations, dans les limites de l’article 22, alinéa 2, est
+réservée. *
+Art. 25 Police cantonale *
+1
+La Police cantonale informe le public des incidents dont l'intérêt public commande qu'ils soient rendus publics sans délai. *
+2
+
+Les prérogatives des autorités judiciaires dans les procédures d'enquête préliminaire et d'instruction sont réservées.
+Art. 26 Autorités communales
 1
 Les autorités communales informent sur les affaires communales dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose.
+1a
+
+Les communications officielles et les informations publiées dans les feuilles
+officielles d'avis sont régies par la législation sur les communes. *
 2
 
 Les communes s'organisent en fonction de leurs possibilités pour garantir l'information.
-Art. 26a * Organes des Eglises nationales
+Art. 26a *
+Organes des Eglises nationales
 1
 Les organes des Eglises nationales et de leurs entités régionales informent
 sur les affaires ecclésiastiques dans la mesure où aucun intérêt public ou privé
 prépondérant ne s'y oppose.
 2
 
-Ils s'organisent en fonction de leurs besoins et de leurs possibilités pour ga rantir l'information.
+Ils s'organisent en fonction de leurs besoins et de leurs possibilités pour garantir l'information.
 
 3.3 Information sur demande
-Art. 27
-Principe
+Art. 27 Principes *
 1
-Toute personne a le droit de consulter des dossiers officiels dans la mesure
-où aucun intérêt public ou privé prépondérant ne s'y oppose. Est réservée la
-protection accrue des données personnelles prévue dans la législation spéciale.
+Toute personne a le droit d'accéder à des informations dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose. Est réservée la protection accrue des données personnelles prévue dans la législation spéciale. *
+1a
+
+Lorsqu'une information est publiée dans un organe de publication officiel ou
+sur le site Internet d'une autorité, le droit d'accès au titre de l'alinéa 1 est réputé
+respecté. L'autorité peut se limiter à indiquer comment accéder à l'information. *
 2
 
-Le droit de consultation des dossiers établis ou gérés sur mandat de la
+Le droit d'accéder aux informations enregistrées ou gérées sur mandat de la
 Confédération est régi par la présente loi dans la mesure où le droit fédéral
-n'en dispose pas autrement.
+n'en dispose pas autrement. *
+
+107.1
+
+10
+
 3
 
 Les dispositions particulières de la procédure sont applicables aux procédures administratives et judiciaires non closes par une décision entrée en
 force.
-Art. 28
-Données personnelles particulièrement dignes de protection
+Art. 28 Données personnelles particulièrement dignes de protection
 1
-La consultation de dossiers contenant des données personnelles particulièrement dignes de protection ne peut avoir lieu sans l'accord exprès de la personne concernée.
-Art. 29
-Intérêts prépondérants
+L'accès aux données personnelles particulièrement dignes de protection selon l'article 3 de la loi du 19 février 1986 sur la protection des données (LCPD)7)
+ne peut avoir lieu sans l'accord exprès de la personne concernée. *
+Art. 29 Intérêts prépondérants
 1
 Des intérêts publics prépondérants sont en cause en particulier lorsque
-a
-
-la publication prématurée de documents de travail internes, de propositions, de projets et de documents semblables est susceptible de perturber
-considérablement le processus de décision;
-
-107.1
-
-8
-
-b
-
-l'information nuirait d'autre manière au public, notamment en compromettant la sécurité publique;
+a * la publication prématurée de documents de travail internes, de propositions ou de documents semblables est susceptible de perturber considérablement le processus de décision;
+b * l'information nuirait d'autre manière au public, notamment en compromettant la sécurité publique;
 c
 le travail occasionné à l'autorité serait disproportionné.
 2
 Sont réputés intérêts privés prépondérants en particulier
-a
-b
-
-la protection de la sphère privée;
-la protection de la personnalité dans des procédures administratives ou
-judiciaires non closes par une décision entrée en force, sauf si la consultation de dossiers se justifie en vertu des dispositions de l'article 24 ou découle des dispositions des lois ou codes de procédure applicables;
+a * la protection de données personnelles particulièrement dignes de protection selon l'article 3 LCPD;
+b * la protection de la personnalité dans des procédures administratives ou
+judiciaires non closes par une décision entrée en force, sauf si l'accès aux
+informations se justifie en vertu des articles 23 ou 24 ou découle des
+prescriptions procédurales applicables au domaine en question;
 c
 le secret commercial ou le secret professionnel.
 3
-Ces exceptions se rapportent uniquement à la partie digne de protection d'un
-document ou d'un renseignement et restent valables aussi longtemps que subsiste l'intérêt prépondérant motivant la confidentialité.
-Art. 30
-Procédure
+Ces exceptions se rapportent uniquement à la partie digne de protection
+d'une information et restent valables aussi longtemps que subsiste l'intérêt prépondérant motivant la confidentialité. *
+Art. 30 Procédure
 1
-Les demandes de consultation de dossier sont présentées par écrit.
+Les demandes d'accès à des informations sont présentées par écrit. *
 2
 
 L'autorité peut percevoir un émolument lorsque la demande occasionne un
 travail particulier.
-Art. 31
-Demandes informelles
+
+7)
+
+RSB 152.04
+
+11
+
+107.1
+
+Art. 31 Demandes informelles
 1
 Des renseignements concernant les domaines d'activité de l'administration
 peuvent être demandés auprès des autorités du canton, des communes ainsi
@@ -399,49 +514,188 @@ Les réponses sont fournies aussi rapidement que possible.
 
 Il n'est pas perçu d'émolument pour ce type de demande.
 
-4 Organisation
-4.1 Accréditation des journalistes
-Art. 32
-Canton
+Art. 31a *
+Compétence
 1
-Les journalistes qui suivent régulièrement les affaires bernoises peuvent prétendre à être accrédités par le service compétent de la Chancellerie d'Etat. *
+Est compétente pour le traitement des demandes d'accès à des informations
+et de demandes informelles l'autorité qui a enregistré les informations souhaitées ou qui les a reçues en qualité de destinataire principal de la part de tiers
+qui ne sont pas soumis à la présente loi.
 2
 
-La Chancellerie d'Etat peut, sur proposition du service compétent et après audition des organisations professionnelles de journalistes, retirer l'accréditation
-d'un ou d'une journaliste pour une durée limitée si celui-ci ou celle-ci s'est procuré des informations au mépris des règles professionnelles reconnues par les
-organisations professionnelles de journalistes ou en a fait un usage abusif. *
+Le Conseil-exécutif désigne, par voie d'ordonnance, l'autorité compétente
+pour les cas où plusieurs autorités détiennent les mêmes informations.
+3
 
-9
+Les communes peuvent régler les compétences internes pour le traitement de
+demandes d'accès à des informations et de demandes informelles différemment de l'alinéa 1 par voie d'acte législatif.
+
+4…*
+4.1 … *
+Art. 32–34 *
+
+…*
+
+4a Mesures de soutien dans les domaines des médias et de la
+formation politique *
+4a.1 Mesures de soutien aux médias *
+Art. 34a *
+But
+1
+Les mesures de soutien au bénéfice des médias facilitent la création et le
+maintien d'une offre d'informations diversifiée et de haute qualité sur des sujets
+cantonaux, régionaux et locaux présentant un intérêt politique.
+2
+
+Elles contribuent ainsi à la libre formation de l’opinion et facilitent l’exercice
+des droits politiques aux niveaux cantonal, régional et local.
+Art. 34b *
+Principes
+1
+Le canton veille au principe de l'indépendance des médias lorsqu'il déploie
+des mesures de soutien aux médias.
+
+107.1
+
+12
+
+2
+
+L'aide directe à des médias ou à des offres médiatiques spécifiques est exclue. L'aide aux médias d'expression française au titre de la législation sur le
+statut particulier du Jura bernois et sur la minorité francophone de l'arrondissement administratif de Biel/Bienne est réservée.
+3
+
+Nul ne peut prétendre à bénéficier d'une aide.
+
+Art. 34c *
+Mesures de soutien
+1
+L'aide aux médias peut prendre la forme d'aides financières accordées à
+a
+b
+c
+
+d
+
+des institutions qui soutiennent les médias par le biais de contenus rédactionnels sur des sujets cantonaux, régionaux ou locaux;
+des organismes responsables d'infrastructures numériques pour l'acquisition, la création, la diffusion ou l'accessibilité d'offres journalistiques sur
+des sujets cantonaux, régionaux ou locaux;
+des institutions qui soutiennent des médias ou des journalistes, par
+exemple en contribuant à la formation ou au perfectionnement, en finançant des pourcentages de postes ou par des soutiens financiers de durée
+limitée à des offres médiatiques nouvelles ou liées à un projet;
+des institutions qui mènent un projet de recherche axée sur la pratique et
+portant sur le potentiel de développement et d'innovation des médias cantonaux, régionaux ou locaux et sur la transition vers des offres médiatiques dans l'espace numérique et sur la mise en place de telles offres,
+pour autant que le projet de recherche ne relève pas d'un mandat de
+prestation du canton.
+
+Art. 34d *
+Aides financières
+1
+Les aides financières sont octroyées sur demande et pour une durée limitée.
+2
+
+Elles sont déterminées sur la base d'un contrat de prestations pour les contributions d’exploitation et par une décision pour l'aide à des projets.
+Art. 34e *
+Exécution
+1
+Le Conseil-exécutif règle par voie d'ordonnance les modalités de détail des
+mesures de l'aide aux médias, en particulier les conditions, les bases de calcul
+et le montant des aides financières.
+2
+
+Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent à l’octroi d’aides financières.
+
+13
 
 107.1
 
 3
 
-Une ordonnance du Conseil-exécutif règle les modalités de détail, notamment
-les droits et les formalités liés à l'accréditation.
-Art. 33
-Autorités judiciaires
+L'octroi d'aides financières est régi par la législation sur les subventions cantonales. L'article 7a de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)8) s'applique par analogie aux médias bénéficiaires finaux.
+
+4a.2 Mesures de promotion des compétences médiatiques *
+Art. 34f *
 1
-Les autorités judiciaires règlent de façon autonome les modalités d'accréditation des journalistes.
-Art. 34
-Communes et Eglises nationales *
+Afin de promouvoir les compétences médiatiques, le canton peut adopter ou
+financer des mesures qui facilitent l'accès à des offres médiatiques.
+
+4a.3 Mesures de promotion de la formation politique *
+Art. 34g *
+But
 1
-Les communes et les Eglises nationales peuvent réglementer l'accréditation
-des journalistes. *
+Les mesures de promotion de la formation politique ont pour but de
+a
+b
+c
+
+contribuer à la transmission des connaissances sur la politique et la démocratie;
+susciter l'intérêt pour l'action de l'Etat et pour les processus politiques;
+faciliter l'acquisition des compétences nécessaires à une participation active à la vie politique de la Confédération, du canton et des communes.
+
+Art. 34h *
+Principes
+1
+Les mesures de promotion de la formation politique doivent être ciblées et
+respecter la neutralité politique.
+2
+
+Elles tiennent compte en particulier des intérêts et des besoins des jeunes. La
+formation politique dans le cadre de l'enseignement scolaire relève de la législation spéciale.
+3
+
+Nul ne peut prétendre à la promotion de la formation politique.
+
+Art. 34i *
+Mesures de promotion
+1
+Le canton peut mettre en place ses propres offres de formation politique ou
+subventionner des offres d'information et des projets de tiers. Il tient compte à
+cet égard des besoins des personnes en situation de handicap.
+Art. 34k *
+Aides financières
+1
+L'octroi d'aides financières est régi par l'article 34d.
+
+8)
+
+RSB 641.1
+
+107.1
+
+14
+
+Art. 34l *
+Exécution
+1
+Le Conseil-exécutif règle par voie d’ordonnance les modalités de détail de la
+promotion de la formation politique, en particulier les conditions, les bases de
+calcul et le montant des aides financières.
+2
+
+Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent à l’octroi d’aides financières.
+
+4a.4 Evaluation *
+Art. 34m *
+1
+Le Conseil-exécutif vérifie périodiquement l'économicité et l'efficacité des mesures de promotion visées aux sous-sections 4a.1 à 4a.3.
+2
+
+Il informe la commission compétente du Grand Conseil des mesures d'encouragement prises et des moyens engagés.
 
 5 Procédure et voies de droit
 Art. 35
 1
 La procédure de recours et les compétences en la matière sont régies par les
-dispositions de la loi sur la procédure et la juridiction administratives.
+dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA).9) *
 2
 
-a
-b
+Dans le cadre de la présente loi, *
 
-Dans le cadre de la présente loi
-la Cour d'appel de la Cour suprême connaît des recours contre les décisions des autorités de la juridiction civile et
-la Chambre d'accusion connaît des recours contre les décisions des autorités de la juridiction pénale.
+a * la Section civile de la Cour suprême connaît des recours contre les décisions des autorités de la juridiction civile;
+b * la Section pénale de la Cour suprême connaît des recours contre les décisions des autorités de la juridiction pénale.
+3
+Les recours contre les décisions des établissements et des collectivités du
+canton ou de personnes privées qui assument des tâches publiques cantonales doivent être adressés à la Direction qui assume la surveillance ou à celle
+dont le champ d’activité est le plus proche de l’objet du dossier. *
 
 6 Exécution
 Art. 36
@@ -449,29 +703,29 @@ Art. 36
 Le Conseil-exécutif édicte les prescriptions d'exécution nécessaires.
 2
 
-Les modalités de détail de l'information par les tribunaux civils et pénaux, les
-juges d'instruction et les autorités de poursuite et faillite sont réglées dans une
-ordonnance de la Cour suprême.
+Les autorités judiciaires et le Ministère public fixent les modalités de détail par
+voie de règlement. *
+9)
+
+RSB 155.21
+
+15
 3
 
-Le Tribunal administratif édicte un règlement relatif à l'information donnée par
-ses trois cours.
+107.1
+
+…*
+
 4
 
 Les Eglises nationales peuvent édicter des prescriptions d'exécution de détail
 ou complémentaires. *
 
-107.1
-
-10
-
 7 Dispositions finales
-Art. 37
-Modification d'un texte législatif
+Art. 37 Modification d'un texte législatif
 1
-La loi du 8 novembre 1988 sur le Grand Conseil 1) est modifiée comme suit:
-Art. 38
-Entrée en vigueur
+La loi du 8 novembre 1988 sur le Grand Conseil10) est modifiée comme suit:
+Art. 38 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
@@ -483,13 +737,13 @@ le chancelier: Nuspliger
 
 ACE n° 1147 du 13 avril 1994: entrée en vigueur le 1er janvier 1995
 
-1)
+10)
 
 Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
 
-11
-
 107.1
+
+16
 
 Tableau des modifications par date de décision
 Décision
@@ -516,6 +770,7 @@ Décision
 21.03.2018
 21.03.2018
 21.03.2018
+05.09.2022
 
 Entrée en vigueur
 01.01.1995
@@ -541,6 +796,41 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2024
+
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -571,6 +861,23 @@ Art. 31 al. 1
 Art. 34
 Art. 34 al. 1
 Art. 36 al. 4
+Titre de l'acte législatif
+Préambule
+Titre 1.1
+Art. 1
+Art. 1 al. 1
+Art. 1 al. 1, a
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 1 al. 1, d
+Art. 1 al. 1, e
+Art. 1 al. 1, f
+Art. 1a
+Art. 2 al. 2, a
+Art. 2 al. 2, b
+Art. 2 al. 3
+Titre 1.3
+Art. 2a
 
 première version
 modifié
@@ -595,6 +902,7 @@ modifié
 titre modifié
 modifié
 introduit
+modifié
 
 94-36
 07-103
@@ -619,137 +927,1320 @@ introduit
 18-062
 18-062
 18-062
+23-073
+
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+
+17
+Décision
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+
+107.1
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 2b
+Art. 6
+Art. 6 al. 1
+Art. 7 al. 1
+Art. 8 al. 3
+Titre 2.3
+Art. 9 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 11 al. 3, a
+Art. 11 al. 3, b
+Art. 11 al. 3, c
+Art. 11 al. 3, d
+Art. 12 al. 1
+Titre 3
+Art. 14 al. 1
+Art. 14 al. 1a
+Art. 14a
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 15a
+Art. 15b
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 1, a
+Art. 16 al. 1, b
+Art. 16 al. 1, c
+Art. 16 al. 2
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 16a
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 19
+Art. 20
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 22 al. 1
+Art. 22 al. 2a
+
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+
+107.1
+Décision
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+
+18
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 23 al. 1
+Art. 23 al. 1, a
+Art. 23 al. 1, b
+Art. 23 al. 1, c
+Art. 23 al. 1, d
+Art. 24 al. 1, a
+Art. 24 al. 1, b
+Art. 24 al. 2
+Art. 25
+Art. 25 al. 1
+Art. 26 al. 1a
+Art. 27
+Art. 27 al. 1
+Art. 27 al. 1a
+Art. 27 al. 2
+Art. 28 al. 1
+Art. 29 al. 1, a
+Art. 29 al. 1, b
+Art. 29 al. 2, a
+Art. 29 al. 2, b
+Art. 29 al. 3
+Art. 30 al. 1
+Art. 31a
+Titre 4
+Titre 4.1
+Art. 32
+Art. 33
+Art. 34
+Titre 4a
+Titre 4a.1
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Titre 4a.2
+Art. 34f
+Titre 4a.3
+Art. 34g
+Art. 34h
+Art. 34i
+Art. 34k
+Art. 34l
+Titre 4a.4
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+
+19
+Décision
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+
+107.1
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 34m
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 2, a
+Art. 35 al. 2, b
+Art. 35 al. 3
+Art. 36 al. 2
+Art. 36 al. 3
+
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
 
 107.1
 
-12
+20
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+02.11.1993
+05.09.2022
+
+Entrée en vigueur
+01.01.1995
+01.01.2024
+
 Texte législatif
+Titre de l'acte législatif
+Préambule
+Titre 1.1
+Art. 1
+Art. 1 al. 1
+Art. 1 al. 1, a
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 1 al. 1, d
+Art. 1 al. 1, e
+Art. 1 al. 1, f
+Art. 1a
 Art. 2 al. 1
+Art. 2 al. 2, a
+Art. 2 al. 2, b
 Art. 2 al. 2, b
 Art. 2 al. 2, b1
+Art. 2 al. 3
+Titre 1.3
+Art. 2a
+Art. 2b
 Art. 3
 Art. 4
 Art. 5
 Art. 6
+Art. 6
+Art. 6 al. 1
+Art. 7 al. 1
+Art. 8 al. 3
+Titre 2.3
+Art. 9 al. 1
 Art. 11 al. 1
+Art. 11 al. 2
 Art. 11 al. 3
+Art. 11 al. 3
+Art. 11 al. 3, a
+Art. 11 al. 3, b
+Art. 11 al. 3, c
+Art. 11 al. 3, d
+
+première version
+modifié
+
+94-36
+23-073
+
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+21.03.2018
+05.09.2022
+21.03.2018
+05.09.2022
+21.03.2018
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+04.06.2013
+04.06.2013
+04.06.2013
+04.06.2013
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+17.06.2007
+05.09.2022
+17.06.2007
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2020
+01.01.2024
+01.01.2020
+01.01.2024
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2014
+01.06.2014
+01.06.2014
+01.06.2014
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2008
+01.01.2024
+01.01.2008
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+18-062
+23-073
+18-062
+23-073
+18-062
+23-073
+23-073
+23-073
+23-073
+13-86
+13-86
+13-86
+13-86
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+07-103
+23-073
+07-103
+23-073
+23-073
+23-073
+23-073
+23-073
+
+21
+
+107.1
+
+Elément
+
+Décision
+
 Art. 12
+Art. 12 al. 1
 Titre 2.6
 Art. 13a
+Titre 3
+Art. 14 al. 1
+Art. 14 al. 1a
+Art. 14a
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 15a
+Art. 15b
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 1, a
+Art. 16 al. 1, b
+Art. 16 al. 1, c
+Art. 16 al. 2
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 16a
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 19
+Art. 20
+Art. 20 al. 1
+Art. 21 al. 1
 Art. 21 al. 1
 Art. 22
+Art. 22 al. 1
+Art. 22 al. 2a
+Art. 23 al. 1
+Art. 23 al. 1, a
+Art. 23 al. 1, b
+Art. 23 al. 1, c
+Art. 23 al. 1, d
 Art. 24
+Art. 24 al. 1, a
+Art. 24 al. 1, b
+
+17.06.2007
+05.09.2022
+21.03.2018
+21.03.2018
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+31.03.2009
+05.09.2022
+20.11.2012
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+20.11.2012
+05.09.2022
+05.09.2022
+
+Entrée en vigueur
+01.01.2008
+01.01.2024
+01.01.2020
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2010
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2013
+01.01.2024
+01.01.2024
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+07-103
+23-073
+18-062
+18-062
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+09-146
+23-073
+13-23
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+13-23
+23-073
+23-073
+
+107.1
+
+22
+
+Elément
+
+Décision
+
+Art. 24 al. 2
+Art. 25
+Art. 25 al. 1
+Art. 26 al. 1a
 Art. 26a
+Art. 27
+Art. 27 al. 1
+Art. 27 al. 1a
+Art. 27 al. 2
+Art. 28 al. 1
+Art. 29 al. 1, a
+Art. 29 al. 1, b
+Art. 29 al. 2, a
+Art. 29 al. 2, b
+Art. 29 al. 3
+Art. 30 al. 1
 Art. 31 al. 1
+Art. 31a
+Titre 4
+Titre 4.1
+Art. 32
 Art. 32 al. 1
 Art. 32 al. 2
+Art. 33
+Art. 34
 Art. 34
 Art. 34 al. 1
+Titre 4a
+Titre 4a.1
+Art. 34a
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Titre 4a.2
+Art. 34f
+Titre 4a.3
+Art. 34g
+Art. 34h
+Art. 34i
+Art. 34k
+Art. 34l
+Titre 4a.4
+Art. 34m
+
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+21.03.2018
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+21.03.2018
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+31.03.2009
+31.03.2009
+05.09.2022
+21.03.2018
+05.09.2022
+21.03.2018
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2010
+01.01.2010
+01.01.2024
+01.01.2020
+01.01.2024
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Modification
+
+Référence ROB
+
+modifié
+titre modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+titre modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+23-073
+23-073
+23-073
+23-073
+18-062
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+18-062
+23-073
+23-073
+23-073
+23-073
+09-146
+09-146
+23-073
+18-062
+23-073
+18-062
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+
+23
+
+107.1
+
+Elément
+
+Décision
+
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 2, a
+Art. 35 al. 2, b
+Art. 35 al. 3
+Art. 36 al. 2
+Art. 36 al. 3
 Art. 36 al. 4
 
-02.11.1993
-21.03.2018
-21.03.2018
-21.03.2018
-04.06.2013
-04.06.2013
-04.06.2013
-04.06.2013
-17.06.2007
-17.06.2007
-17.06.2007
-21.03.2018
-21.03.2018
-31.03.2009
-20.11.2012
-20.11.2012
-21.03.2018
-21.03.2018
-31.03.2009
-31.03.2009
-21.03.2018
-21.03.2018
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
+05.09.2022
 21.03.2018
 
 Entrée en vigueur
-01.01.1995
-01.01.2020
-01.01.2020
-01.01.2020
-01.06.2014
-01.06.2014
-01.06.2014
-01.06.2014
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2020
-01.01.2020
-01.01.2010
-01.06.2013
-01.06.2013
-01.01.2020
-01.01.2020
-01.01.2010
-01.01.2010
-01.01.2020
-01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2020
 
 Modification
 
 Référence ROB
 
-première version
+modifié
+modifié
 modifié
 modifié
 introduit
-modifié
 modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
 introduit
 
-94-36
-18-062
-18-062
-18-062
-13-86
-13-86
-13-86
-13-86
-07-103
-07-103
-07-103
-18-062
-18-062
-09-146
-13-23
-13-23
-18-062
-18-062
-09-146
-09-146
-18-062
-18-062
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
+23-073
 18-062
