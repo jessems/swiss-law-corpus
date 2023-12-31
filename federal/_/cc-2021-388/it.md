@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/388"
 title: "Accordo di esecuzione provvisorio del 21 maggio 2021 sulla base e nell’ambito dell’Accordo di polizia del 1999 tra Svizzera e Germania, concernente le infrazioni alle disposizioni della circolazione stradale"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/388/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-388-20210701-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/388/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-388-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Concluso il 21 maggio 2021
 
 Entrato in vigore mediante scambio di note il 1° luglio 2021
 
-(Stato 1° luglio 2021)
+(Stato 1° gennaio 2024)
 
 L’Ufficio federale svizzero delle strade <br>e <br>il Ministero federale tedesco dei trasporti e dell’infrastruttura digitale,<br>di seguito denominati «Parti contraenti»,
 
@@ -34,7 +34,7 @@ Il riconoscimento riguarda le licenze di circolazione collettive svizzere e rela
 
 ###### Art. 2 Validità e durata
 
-Il presente Accordo è valido fino all’emanazione di un accordo di durata illimitata avente lo stesso oggetto, tuttavia non oltre il 31 dicembre 2023.
+Il presente Accordo è valido fino all’emanazione di un accordo di durata illimitata avente lo stesso oggetto, tuttavia non oltre il 31 dicembre 2023.[^2]
 
 L’Accordo provvisorio può essere denunciato in qualsiasi momento da ciascuna Parte contraente.
 
@@ -52,3 +52,4 @@ Il presente Accordo entra in vigore il giorno in cui entrambi i Governi avranno 
 |---|---|
 
 [^1]: RS 0.360.136.1
+[^2]: Prorogato fino al massimo il 31 dic. 2024 dall’art 1 dell’acc. del 7 dic. 2023, in vigore dal 1° gen. 2024 (RU 2023 838).

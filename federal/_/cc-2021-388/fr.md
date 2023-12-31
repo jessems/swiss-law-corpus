@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/388"
 title: "Convention d’application de durée limitée du 21 mai 2021 sur la base et dans les limites de l’accord de 1999 entre la Suisse et l’Allemagne en matière de police et relative à l’infraction aux prescriptions sur la circulation routière"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/388/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-388-20210701-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/388/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-388-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Conclue le 21 mai 2021
 
 Entrée en vigueur par échange de notes le 1<sup>er</sup> juillet 2021
 
-(Etat le 1<sup>er</sup> juillet 2021)
+(État le 1<sup>er</sup> janvier 2024)
 
 L’Office fédéral suisse des routes <br>et<br>le Ministère fédéral allemand des transports et des infrastructures numériques,<br>ci-après dénommés parties contractantes,
 
@@ -34,7 +34,7 @@ Cette disposition concerne les permis de circulation collectifs suisses et les p
 
 ###### Art. 2 Validité et durée
 
-La présente convention est applicable jusqu’à l’édiction d’une convention portant sur le même objet et conclue pour une durée indéterminée, mais au plus tard jusqu’au 31 décembre 2023.
+La présente convention est applicable jusqu’à l’édiction d’une convention portant sur le même objet et conclue pour une durée indéterminée, mais au plus tard jusqu’au 31 décembre 2023.[^2]
 
 La convention conclue pour une durée déterminée peut être dénoncée en tout temps par l’une des parties contractantes.
 
@@ -52,3 +52,4 @@ La présente convention entre en vigueur le jour où les deux gouvernements se s
 |---|---|
 
 [^1]: RS 0.360.136.1
+[^2]: La présente conv. est prolongée, au plus tard jusqu’au 31 décembre 2024, par la D du 7 déc. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 838)
