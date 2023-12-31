@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordonnance du 23 août 2017 sur le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières (Ordonnance sur le traitement des données dans l’OFDF, OTDD)"
 short: "OTDD"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230901-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-535-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le traitement des données personnelles dans l’Office fédé
 
 (Ordonnance sur le traitement des données dans l’OFDF, OTD-OFDF)[^1]
 
-du 23 août 2017 (État le 1<sup>er</sup> septembre 2023)
+du 23 août 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -108,7 +108,7 @@ Les données dont on n’a plus besoin et les données dont le délai de conserv
 
 ###### Art. 12 Sécurité des données
 
-<sup>1</sup> La garantie de la sécurité des données est régie par les art. 1 à 4 et 6 de l’ordonnance du 31 août 2022 sur la protection des données[^13] et par l’ordonnance du 27 mai 2020 sur les cyberrisques[^14].[^15]
+<sup>1</sup> La sécurité des données est régie par les art. 1 à 4 et 6 de l’ordonnance du 31 août 2022 sur la protection des données[^13] et par l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^14].[^15]
 
 <sup>2</sup> Les données, les programmes et les documentations qui y sont rattachés doivent être protégés contre tout traitement non autorisé, la destruction et le vol. Ils doivent pouvoir être restaurés.
 
@@ -1950,8 +1950,8 @@ Les données figurant dans les recueils auxiliaires de données ne doivent pas �
 [^11]: RS 235.1
 [^12]: RS 152.1
 [^13]: RS 235.11
-[^14]: RS 120.73
-[^15]: Nouvelle teneur selon l’annexe 2 ch. II 71 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^14]: RS 128.1
+[^15]: Nouvelle teneur selon l’annexe 2 ch. II 35 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
 [^16]: [RO 2007 1715; 2008 583 ch. III 2; 2009 709 art. 10, 5577 art. 44 ch. 1, 6233 ch. III; 2012 3477 annexe ch. 3; 2013 3111 annexe ch. II 2, 3835; 2015 4917 annexe ch. 1;2016 2667 annexe ch. 2, 4525 ch. I 4]
 [^17]: Les mod. peuvent être consultées au RO 2017 4891.
 [^18]: [RO 2007 1715; 2008 583 ch. III 2; 2009 709 art. 10, 5577 art. 44 ch. 1, 6233 ch. III; 2012 3477 annexe ch. 3; 2013 3111 annexe ch. II 2, 3835; 2015 4917 annexe ch. 1;2016 2667 annexe ch. 2, 4525 ch. I 4]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordinanza del 23 agosto 2017 sul trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini (Ordinanza sul trattamento dei dati nell’UDSC, OTDD)"
 short: "OTDD"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230901-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-535-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul trattamento dei dati personali nell’Ufficio federale della d
 
 (Ordinanza sul trattamento dei dati nell’UDSC, OTDD)[^1]
 
-del 23 agosto 2017 (Stato 1° settembre 2023)
+del 23 agosto 2017 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -108,7 +108,7 @@ I dati non più necessari nonché i dati il cui termine di conservazione è scad
 
 ###### Art. 12 Sicurezza dei dati
 
-<sup>1</sup> Per garantire la sicurezza dei dati sono applicabili gli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^13] sulla protezione dei dati nonché l’ordinanza del 27 maggio 2020 sui ciber-rischi[^14].[^15]
+<sup>1</sup> Per garantire la sicurezza dei dati sono applicabili gli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^13] sulla protezione dei dati nonché l’ordinanza dell’8 novembre 2023[^14] sulla sicurezza delle informazioni.[^15]
 
 <sup>2</sup> I dati, i programmi e la rispettiva documentazione devono essere protetti contro qualsiasi trattamento non autorizzato nonché contro la distruzione e il furto. Essi devono poter essere ripristinati.
 
@@ -1957,8 +1957,8 @@ I dati contenuti nelle banche dati ausiliarie non possono essere conservati più
 [^11]: RS 235.1
 [^12]: RS 152.1
 [^13]: RS 235.11
-[^14]: RS 120.73
-[^15]: Nuovo testo giusta l’all. 2 n. II 71 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^14]: RS 128.1
+[^15]: Nuovo testo giusta l’all. 2 n. II 35 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
 [^16]: [RU 2007 1715; 2008 583 n. III 2; 2009 709 art. 10, 5577 art. 44 n. 1, 6233 III; 2012 3477 all. n. 3; 2013 3111 all. n. II 2, 3835; 2015 4917 all. n. 1;2016 2667 all. n. 2, 4525 n. I 4]
 [^17]: Le mod. possono essere consultate alla RU 2017 4891.
 [^18]: [RU 2007 1715; 2008 583 n. III 2; 2009 709 art. 10, 5577 art. 44 n. 1, 6233 III; 2012 3477 all. n. 3; 2013 3111 all. n. II 2, 3835; 2015 4917 all. n. 1;2016 2667 all. n. 2, 4525 n. I 4]
