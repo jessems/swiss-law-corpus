@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2023"
+title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2024"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224474/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr
-2023
-vom 6. Dezember 2022 (Stand 1. Januar 2023)
+2024
+vom 5. Dezember 2023 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,16 +26,16 @@ Art. 1
 
 Lohnansätze
 
-Für den Lohn der Volksschul-Lehrpersonen im Jahr 2023 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
+Für den Lohn der Volksschul-Lehrpersonen im Jahr 2024 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
 1
 
 1
 2
 
 sGS 213.51.
-In Vollzug ab 1. Januar 2023.
+In Vollzug ab 1. Januar 2024.
 
-nGS 2022-069
+nGS 2023-078
 
 213.513
 
@@ -47,16 +47,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2022-069
+2023-078
 
 Erlassdatum Vollzugsbeginn
-06.12.2022
-01.01.2023
+05.12.2023
+01.01.2024
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-06.12.2022
-01.01.2023
+05.12.2023
+01.01.2024
 Erlass
 
 2
@@ -65,12 +65,12 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2022-069
+2023-078
 
 213.513
 Anhang
 
-Lohnansätze der Volksschul-Lehrpersonen im Jahr 2023
+Lohnansätze der Volksschul-Lehrpersonen im Jahr 2024
 1. Jahreslohn (inkl. 13. Monatslohn)
 Oberstufe
 Integrierte
@@ -112,11 +112,12 @@ Logopädie
 
 Integrierte
 Schülerförderung*
-Logopädie*
 
 Kindergarten
 
 Rhythmik
+
+Logopädie*
 
 Primarschule
 
@@ -135,89 +136,89 @@ Kindergarten oder Regelklasse)
 
 Fr.
 
-Fr.
+74'763.901
+78'382.051
+82'000.10
+82'000.10
+85'375.30
+88'751.85
+92'128.65
+95'505.30
+98'881.95
+98'881.95
+98'881.95
+98'881.95
+102'017.15
+105'152.50
+108'287.85
+111'423.10
+114'558.30
+114'558.30
+114'558.30
+114'558.30
+114'558.30
+115'763.90
+117'090.15
+118'295.60
+119'502.65
+120'828.90
+122'034.45
 
 Fr.
 
-73'586.501
-77'147.701
-80'708.75
-80'708.75
-84'030.80
-87'354.20
-90'677.80
-94'001.30
-97'324.75
-97'324.75
-97'324.75
-97'324.75
-100'410.60
-103'496.55
-106'582.55
-109'668.40
-112'754.25
-112'754.25
-112'754.25
-112'754.25
-112'754.25
-113'940.85
-115'246.20
-116'432.70
-117'620.70
-118'926.10
-120'112.65
+83'205.60
+86'220.20
+89'234.80
+89'234.80
+94'058.45
+98'881.95
+103'705.65
+108'529.25
+113'352.90
+113'352.90
+113'352.90
+113'352.90
+116'367.45
+119'382.00
+122'396.55
+125'411.30
+128'425.85
+128'425.85
+128'425.85
+128'425.85
+128'425.85
+129'631.25
+130'836.80
+132'043.85
+133'249.35
 
-81'895.30
-84'862.40
-87'829.55
-87'829.55
-92'577.20
-97'324.75
-102'072.50
-106'820.15
-111'567.80
-111'567.80
-111'567.80
-111'567.80
-114'534.90
-117'501.95
-120'469.05
-123'436.30
-126'403.40
-126'403.40
-126'403.40
-126'403.40
-126'403.40
-127'589.80
-128'776.40
-129'964.40
-131'150.95
+Fr.
 
-93'408.80
-97'443.65
-101'478.55
-101'478.55
-105'632.05
-109'787.20
-113'940.85
-118'096.10
-118'096.10
-118'096.10
-118'096.10
-122'012.00
-125'927.95
-129'845.60
-133'761.60
-137'679.10
-137'679.10
-137'679.10
-137'679.10
-137'679.10
-137'679.10
-138'271.70
-138'865.70
-139'459.75
-140'052.30
+94'903.35
+99'002.75
+103'102.20
+103'102.20
+107'322.15
+111'543.80
+115'763.90
+119'985.65
+119'985.65
+119'985.65
+119'985.65
+123'964.20
+127'942.80
+131'923.15
+135'901.80
+139'881.95
+139'881.95
+139'881.95
+139'881.95
+139'881.95
+139'881.95
+140'484.05
+141'087.55
+141'691.10
+142'293.15
 
 1	Seit 1. August 2016 wird der Lohn für Junglehrpersonen (Kindergarten und Primarschule)
 
@@ -231,8 +232,8 @@ Klassenlehrerzulage Oberstufe / Kleinklassen
 
 Fr.
 
-1'991.55
-2'503.50
+2'023.40
+2'543.55
 Fr.
 
 Jährliche Kinder- und Ausbildungszulagen
@@ -241,4 +242,4 @@ für in der Schweiz wohnhafte Kinder:
 – Ausbildungszulage3'360.00
 Geburtszulage1'360.00
 4. Ausserordentliche Leistungsprämien
-Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2022.
+Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2023.
