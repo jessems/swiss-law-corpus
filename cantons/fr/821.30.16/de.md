@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.16"
 title: "Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/220453/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5162"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.30.16
 Verordnung über den Tarif der Kosten des Amts für
 Lebensmittelsicherheit und Veterinärwesen (KLSVWV)
-vom 19.08.2014 (Fassung in Kraft getreten am 01.09.2014)
+vom 19.08.2014 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die eidgenössische und kantonale Gesetzgebung im Bereich
@@ -42,12 +42,16 @@ f)
 Inspektionen und Kontrollen;
 g) schriftliche Auskünfte und vergleichbare Dokumente, die kein hängiges
 Verfahren betreffen;
-h) Kanzleiarbeiten.
+h) Kanzleiarbeiten;
 1
 
 Amt für Lebensmittelsicherheit und Veterinärwesen, Kosten – V
 
+i)
+
 821.30.16
+
+Beurteilungen.
 
 Art. 2
 Ausnahmen
@@ -91,7 +95,6 @@ Art. 5
 Gebühren – Analyse- und Inspektionskosten
 1
 Die Analyse- und Inspektionskosten werden grundsätzlich nach dem Gebührentarif für die amtliche Lebensmittelkontrolle des Verbandes der Kantonschemiker der Schweiz (VKCS) festgelegt.
-
 2
 
 Amt für Lebensmittelsicherheit und Veterinärwesen, Kosten – V
@@ -250,29 +253,39 @@ Amt für Lebensmittelsicherheit und Veterinärwesen, Kosten – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 19.08.2014
+13.06.2023
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, i)
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.09.2014
 2014_064
+01.01.2024
+2023_051
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, i)
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Beschluss
 19.08.2014
+13.06.2023
 
 6
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.09.2014
 2014_064
+01.01.2024
+2023_051
