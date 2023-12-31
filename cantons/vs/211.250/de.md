@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/231044/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Kindes- und Erwachsenenschutz
 (VKES)
-vom 28.09.2022 (Stand 01.07.2023)
+vom 28.09.2022 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -31,6 +31,7 @@ Zweck
 Die vorliegende Verordnung regelt:
 
 a)
+
 b)
 c)
 d)
@@ -211,6 +212,7 @@ der Bestimmungen:
 1
 
 a)
+
 b)
 
 des Gesetzes über die Geschäftsführung und den Finanzhaushalt des
@@ -417,6 +419,67 @@ wesentlichen Ergebnisse festgehalten.
 Die KESB hält das Ergebnis ihrer Beratungen schriftlich in zusammengefasster Form fest.
 3
 
+Art. 21a * Mitteilungspflicht
+Die KESB teilt ihren Entscheid über die Anordnung, Änderung oder Aufhebung einer Massnahme des Kindes- und Erwachsenenschutzes den in Artikel 449c ZGB vorgesehenen Behörden mit.
+1
+
+Art. 21b * Informationen für Dritte
+Die örtlich zuständige KESB kann einer Person (nachstehend: Antragsteller), die ihr Interesse glaubhaft gemacht hat, mitteilen, ob für eine bestimmte
+Person eine Massnahme des Kindes- und Erwachsenenschutzes oder ein
+Vorsorgeauftrag vorliegt und wie sich diese auswirkt.
+1
+
+Der Antragsteller hat ein glaubhaftes Interesse an der Übermittlung der Informationen, insbesondere wenn sein Antrag in direktem Zusammenhang
+mit dem Abschluss oder der Durchführung eines Rechtsgeschäfts steht, das
+sich nicht nur auf eine geringfügige Angelegenheit des täglichen Lebens bezieht.
+2
+
+Art. 21c * Form des Antrags auf Bereitstellung der Informationen
+Der Antrag kann schriftlich oder elektronisch an die KESB gerichtet werden.
+1
+
+Wenn der Antragsteller Informationen über eine andere Person wünscht,
+muss er:
+2
+
+a)
+b)
+
+8
+
+seine Identität angeben und eine Kopie eines offiziellen Ausweisdokuments oder einen Auszug aus dem Handelsregister vorlegen;
+die ihm bekannten Daten zur Identität der Person angeben, über die er
+die Information wünscht.
+
+211.250
+Er muss das Rechtsgeschäft, das seinem Antrag zugrunde liegt, kurz beschreiben. Er ist in der Regel nicht verpflichtet, Dokumente beizufügen, die
+sich auf dieses Rechtsgeschäft beziehen.
+3
+
+Er muss alle von der KESB verlangten zusätzlichen Dokumente oder Auskünfte einreichen.
+4
+
+Art. 21d * Informationsprinzip
+Die KESB kann darauf hinweisen, dass eine Person Gegenstand einer
+Massnahme des Kindes- und Erwachsenenschutzes oder eines Vorsorgeauftrags ist:
+1
+
+a)
+b)
+
+wenn der Entscheid zur Anordnung der Massnahme oder zur Feststellung der Gültigkeit des Vorsorgeauftrags vollstreckbar ist, und
+wenn die Massnahme oder der Vorsorgeauftrag die Handlungsfähigkeit der betroffenen Person einschränkt und sich dem im Antrag aufgeführte Rechtsgeschäft entgegensteht oder entgegenstehen könnte.
+
+Art. 21e * Form der Information
+1
+
+Die KESB teilt die gewünschten Informationen schriftlich mit.
+
+Wenn die KESB dem Antragsteller Informationen über eine andere Person
+übermittelt, händigt sie der betroffenen Person und gegebenenfalls ihrem
+Vertreter eine Kopie aus.
+2
+
 6 Inventar, Rechnung und Tätigkeitsbericht
 Art. 22
 
@@ -432,6 +495,9 @@ Es wird vom Beistand und, soweit möglich, von der betroffenen Person unterzeich
 Das Original des Inventars bleibt im Besitze der KESB nach dem Genehmigungsentscheid.
 3
 
+9
+
+211.250
 Art. 23
 
 Periodische Rechnung
@@ -456,9 +522,6 @@ Das Original der Rechnung bleibt zusammen mit den Belegen im Besitz
 der KESB nach dem Genehmigungsentscheid.
 5
 
-8
-
-211.250
 Art. 24
 
 Tätigkeitsbericht
@@ -490,6 +553,9 @@ Nach dem Genehmigungsentscheid verbleibt das Original des Berichts und
 der Schlussrechnung mit den Belegen bei der KESB.
 2
 
+10
+
+211.250
 Art. 26
 
 Prüfungsverfahren der Rechnung und des Tätigkeitsberichts
@@ -514,9 +580,6 @@ die Rechnung und der Tätigkeitsbericht der Beistandschaft von Angehörigen
 wie die Rechnung und die Tätigkeitsberichte einer ordentlichen Beistandschaft geprüft.
 4
 
-9
-
-211.250
 Art. 27
 
 Genehmigungsverfahren
@@ -542,6 +605,9 @@ Anlagen
 Die Anlage und die Erhaltung des Vermögens von Personen, deren Vermögen von einem Beistand verwaltet wird oder die unter Vormundschaft stehen, wird durch die VBVV geregelt.
 1
 
+11
+
+211.250
 Art. 30
 
 Wesentliche bewegliche Vermögenswerte
@@ -568,9 +634,6 @@ einer neueren Immobilienschätzung oder -bewertung ergibt, abzüglich der
 Hypothekarschuld.
 2
 
-10
-
-211.250
 Bei der Ernennung des Beistandes berücksichtigt die KESB, ob das unbewegliche Vermögen ausschliesslich aus der Wohnung der betroffenen Person besteht und gibt in diesem Fall der Ernennung eines Angehörigen zum
 Beistand den Vorzug.
 3
@@ -592,6 +655,9 @@ Die Eltern sind ausschliesslich Schuldner für die Zahlung der Entlöhnung
 des Beistands oder Vormunds des Kindes und die Erstattung seiner Auslagen, unter Vorbehalt der Jugendgesetzgebung.
 3
 
+12
+
+211.250
 Art. 33
 
 Ermitteln der Bedürftigkeit
@@ -623,9 +689,6 @@ Unter Vorbehalt der Rückerstattung durch die betroffene Person bleibt sie
 vollständig zu Lasten der Gemeinde.
 3
 
-11
-
-211.250
 Ansonsten gilt sinngemäss das Gesetz über die unentgeltliche Rechtspflege.
 4
 
@@ -646,6 +709,9 @@ Kosten
 Die durch die KESB erhobenen Kosten werden in einem Reglement festgelegt.
 1
 
+13
+
+211.250
 9 Bestimmungen betreffend die fürsorgerische Unterbringung
 Art. 37
 
@@ -667,9 +733,6 @@ Gründe der Massnahme enthält. Im Notfall wird die durch eine fürsorgerische U
 der durch eine Weisung der Dienststelle für Sozialwesen bestimmten Einrichtung für die in dieser Weisung festgelegte Maximaldauer aufgenommen.
 2
 
-12
-
-211.250
 Art. 38
 
 Zentrum für Indikation und Weiterbehandlung
@@ -696,6 +759,9 @@ Anhand eines Berichtes der Fachorganisation, beauftragt das ZIW mittels
 eines Leistungsauftrags die geeignete Einrichtung mit der nötigen Behandlung.
 4
 
+14
+
+211.250
 Sobald das ZIW beauftragt wird, kann es im Rahmen eines Platzierungsentscheides alle geeigneten Massnahmen bis zur Aufnahme in der geeigneten Einrichtung anordnen.
 5
 
@@ -714,9 +780,6 @@ von ihr angeordneten Begutachtungen Kostenvorschuss.
 Sofern eine Partei eine Begutachtung verlangt, kann die KESB ihre Anordnung von einem Kostenvorschuss abhängig machen.
 2
 
-13
-
-211.250
 10 Aufbewahrung der Akten und Archivierung
 Art. 40
 
@@ -747,6 +810,9 @@ Staatsarchiv Wallis (nachstehend: das Archiv), unabhängig vom Speichermedium. *
 Die an das Archiv übergebenen Akten erfüllen die Vorgaben des Handbuches "Record Management" für die Kantonsverwaltung.
 2
 
+15
+
+211.250
 Vor der Abgabe an das Archiv wird ein Verzeichnis erstellt, das vom Alterspräsidenten oder vom Präsidenten der KESB und dem Kantonsarchivar
 als verbindlich anerkannt wird.
 3
@@ -760,18 +826,21 @@ Akten die vor dem 1. Januar 2013 von den Vormundschaftsämtern geschlossen wurde
 
 6
 
-14
-
 Im Übrigen gelten die Bestimmungen des GIDA.
 
-211.250
 11 Übergangsbestimmung
 Art. 42
 Beschwerden, die im Sinne von Artikel 419 ZGB bis zum 31. Dezember
 2022 bei den kommunalen/interkommunalen KESB eingereicht werden, werden automatisch an die zuständige kantonale KESB überwiesen.
 1
 
-15
+T1 Übergangsbestimmung der Änderung vom 22. November
+2023 *
+Art. T1-1 *
+Informationsanfragen, die zum Zeitpunkt des Inkrafttretens dieser Änderung noch hängig sind, werden nach dem neuen Recht behandelt.
+1
+
+16
 
 211.250
 
@@ -779,46 +848,116 @@ Beschwerden, die im Sinne von Artikel 419 ZGB bis zum 31. Dezember
 Beschluss
 28.09.2022
 05.07.2023
-
-16
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
 
 Inkrafttreten
 01.01.2023
 01.07.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Erlass
 Art. 41 Abs. 1
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 21e
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 RO/AGS 2022-071
 RO/AGS 2023-080
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+
+17
 
 211.250
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 21e
 Art. 41 Abs. 1
+Titel T1
+Art. T1-1
+
+18
 
 Beschluss
 28.09.2022
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
 05.07.2023
+22.11.2023
+22.11.2023
 
 Inkrafttreten
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.07.2023
+01.01.2024
+01.01.2024
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 RO/AGS 2022-071
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
 RO/AGS 2023-080
-
-17
+RO/AGS 2023-110
+RO/AGS 2023-110

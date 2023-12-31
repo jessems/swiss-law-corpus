@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/231044/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la protection de l'enfant et de l'adulte
 (OPEA)
-du 28.09.2022 (état 01.07.2023)
+du 28.09.2022 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 2 de la Constitution cantonale;
@@ -33,6 +33,7 @@ But
 La présente ordonnance a pour but de régler:
 
 a)
+
 b)
 c)
 d)
@@ -424,6 +425,72 @@ L’APEA consigne par écrit le résultat de ses délibérations, sous forme suc
 7
 
 211.250
+Art. 21a * Obligation de communiquer
+L’APEA communique sa décision concernant l’instauration, la modification
+ou la levée d’une mesure de protection de l’enfant et de l’adulte aux autorités prévues à l’article 449c CC.
+1
+
+Art. 21b * Information aux tiers
+L’APEA, compétente à raison du lieu, peut communiquer à une personne
+(ci-après: le demandeur) qui a rendu vraisemblable son intérêt si une personne déterminée fait l’objet d’une mesure de protection de l'enfant et de
+l'adulte ou d’un mandat d’inaptitude et quels en sont les effets.
+1
+
+Le demandeur a un intérêt vraisemblable à la transmission de l’information
+notamment si sa demande a un lien direct avec la conclusion ou l’exécution
+d’un acte juridique qui n’a pas trait uniquement à une affaire mineure se rapportant à la vie.
+2
+
+Art. 21c * Forme de la demande d'information
+La demande peut être adressée à l’APEA par écrit ou par voie électronique.
+1
+
+2
+
+Si le demandeur souhaite une information concernant autrui, il doit:
+
+a)
+b)
+
+indiquer son identité et fournir la copie d’un document d’identité officiel
+ou un extrait du registre du commerce;
+indiquer les données dont il a connaissance concernant l’identité de la
+personne sur laquelle il souhaite une information.
+
+Il doit décrire succinctement l’acte juridique à l’origine de sa demande. Il
+n’est en principe pas tenu d’y joindre des documents relatifs à cet acte juridique.
+3
+
+Il doit fournir tout document ou renseignement complémentaire exigé par
+l'APEA.
+4
+
+Art. 21d * Principe de l'information
+L’APEA peut indiquer qu’une personne fait l’objet d’une mesure de protection de l'enfant et de l’adulte ou d’un mandat pour cause d’inaptitude:
+1
+
+a)
+
+8
+
+si la décision ordonnant la mesure ou constatant la validité du mandat
+est exécutoire, et
+
+211.250
+b)
+
+si la mesure ou le mandat limite l’exercice des droits civils de la personne concernée et s’oppose ou pourrait s'opposer à l’acte juridique
+invoqué dans la demande.
+
+Art. 21e * Forme de l'information
+1
+
+L’APEA donne l’information requise par écrit.
+
+Si l'APEA transmet au demandeur une information concernant autrui, elle
+en remet une copie à la personne concernée et, le cas échéant, à son représentant.
+2
+
 6 Inventaires, comptes et rapports d'activité
 Art. 22
 
@@ -466,6 +533,9 @@ L'original des comptes, accompagné des pièces justificatives, reste en
 mains de l'APEA après décision d’approbation.
 5
 
+9
+
+211.250
 Art. 24
 
 Rapport d'activité
@@ -478,9 +548,6 @@ concernant la nécessité ou l'adéquation de la mesure, son souhait de poursuiv
 le mandat.
 2
 
-8
-
-211.250
 3
 
 L'original du rapport reste en mains de l'APEA.
@@ -525,6 +592,9 @@ Procédure d'approbation
 L'approbation par le président de l'APEA des comptes et du rapport d'activité doit intervenir en principe au plus tard dans les 3 mois dès leur dépôt.
 1
 
+10
+
+211.250
 7 Valeurs, placements et fortune
 Art. 28
 
@@ -535,9 +605,6 @@ agréé par l'ordonnance fédérale sur la gestion du patrimoine dans le cadre
 d'une curatelle ou d'une tutelle (OGPCT).
 1
 
-9
-
-211.250
 Art. 29
 
 Placements
@@ -573,6 +640,9 @@ L'APEA prend en compte, dans le cadre de la nomination du curateur, si la
 fortune immobilière est composée du seul logement de la personne concernée, privilégiant alors la nomination d'un proche à titre de curateur.
 3
 
+11
+
+211.250
 8 Rémunération du curateur et frais de l’APEA
 Art. 32
 
@@ -591,9 +661,6 @@ du curateur ou du tuteur de leur enfant et le remboursement de ses frais,
 sous réserve de la législation en faveur de la jeunesse.
 3
 
-10
-
-211.250
 Art. 33
 
 Etablissement de l'indigence
@@ -624,6 +691,9 @@ La créance de la commune n'est pas reconnue comme prestation d'assistance socia
 Pour le reste, la législation sur l'assistance judiciaire s'applique par analogie.
 4
 
+12
+
+211.250
 Art. 35
 
 Décision de l'APEA
@@ -641,9 +711,6 @@ Frais
 
 Les frais perçus par les APEA sont fixés par voie réglementaire.
 
-11
-
-211.250
 9 Dispositions en matière de placement à des fins d'assistance
 Art. 37
 
@@ -678,10 +745,14 @@ Il comprend 2 antennes, pour le Haut-Valais et le Valais romand, composées de r
 2
 
 a)
+
+du service cantonal de l'action sociale;
+13
+
+211.250
 b)
 c)
 
-du service cantonal de l'action sociale;
 des institutions spécialisées;
 de l'Hôpital du Valais et de la structure cantonale de liaison interinstitutionnelle.
 
@@ -696,9 +767,6 @@ Dès qu'il est saisi, le CIS peut, dans le cadre de la décision de placement,
 ordonner toute mesure appropriée dans l'attente de l'admission dans l'établissement approprié.
 5
 
-12
-
-211.250
 Sur la base de la loi fixant le tarif des frais et dépens devant les autorités
 judiciaires ou administratives (LTar), le Conseil d'Etat arrête, par directive,
 les frais d'instruction du CIS et de l'organisme chargé de l'évaluation (al. 3).
@@ -737,12 +805,15 @@ Les modalités de conservation sont réglées par des instructions du service.
 Demeure réservée la loi sur l'information du public, la protection des données et l'archivage (LIPDA).
 4
 
+14
+
+211.250
 Art. 41
 
 Archives
 
 Les APEA versent les dossiers aux Archives de l’Etat du Valais (ci-après:
-les Archives) 5 ans après leur clôture, quel que soit le support de conservation. *
+les Archives) 5 ans après leur clôture, quel que soit le support de conserva tion. *
 1
 
 Les dossiers versés aux Archives satisfont aux prescriptions du Guide de
@@ -757,9 +828,6 @@ Préalablement à l'élimination des pièces, l'archiviste cantonal soumet à
 l'approbation du doyen ou du président de l'APEA un bordereau d'élimination, selon les prescriptions du Guide de gestion des documents de l’administration cantonale.
 4
 
-13
-
-211.250
 Les dossiers clôturés avant le 1er janvier 2013 par les chambres pupillaires
 sont archivés par les communes.
 5
@@ -774,73 +842,131 @@ Les recours pendants au sens de l'article 419 CC devant les APEA communales/inte
 l'APEA cantonale compétente.
 1
 
-14
-
-211.250
-
-Tableau des modifications par date de décision
-Adoption
-
-Elément
-
-Modification
-
-Source publication
-
-28.09.2022
-
-Entrée en
-vigueur
-01.01.2023
-
-Acte législatif
-
-RO/AGS 2022-071
-
-05.07.2023
-
-01.07.2023
-
-Art. 41 al. 1
-
-première
-version
-modifié
-
-RO/AGS 2023-080
+T1 Disposition transitoire de la modification du 22 novembre
+2023 *
+Art. T1-1 *
+Les demandes d'information, pendantes lors de l’entrée en vigueur de la
+présente modification, sont traitées conformément au nouveau droit.
+1
 
 15
 
 211.250
 
-Tableau des modifications par disposition
-Elément
-
+Tableau des modifications par date de décision
 Adoption
-
-Acte législatif
-
 28.09.2022
-
-Entrée en
-vigueur
-01.01.2023
-
-Art. 41 al. 1
-
 05.07.2023
-
-01.07.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
 
 16
 
+Entrée en vigueur
+01.01.2023
+01.07.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+Acte législatif
+Art. 41 al. 1
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 21e
+Titre T1
+Art. T1-1
+
 Modification
+première version
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 Source publication
-
-première
-version
-modifié
-
 RO/AGS 2022-071
 RO/AGS 2023-080
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+
+211.250
+
+Tableau des modifications par disposition
+Elément
+Acte législatif
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 21e
+Art. 41 al. 1
+Titre T1
+Art. T1-1
+
+Adoption
+28.09.2022
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
+05.07.2023
+22.11.2023
+22.11.2023
+
+Entrée en vigueur
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.07.2023
+01.01.2024
+01.01.2024
+
+Modification
+première version
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+
+Source publication
+RO/AGS 2022-071
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-110
+RO/AGS 2023-080
+RO/AGS 2023-110
+RO/AGS 2023-110
+
+17
