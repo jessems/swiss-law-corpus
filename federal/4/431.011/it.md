@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordinanza del 30 giugno 1993 sull'organizzazione della statistica federale"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20230901-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sull’organizzazione della statistica federale
 
-del 30 giugno 1993 (Stato 1° settembre 2023)
+del 30 giugno 1993 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -136,7 +136,7 @@ La Commissione della statistica federale (Commissione) presta consulenza al Cons
 
 <sup>1</sup> La protezione dei dati personali è assicurata dalle disposizioni della legge e dell’ordinanza del 30 giugno 1993<sup>[^8]</sup> sull’esecuzione di rilevazioni statistiche federali, nonché da quelle della legge federale del 25 settembre 2020[^9] sulla protezione dei dati e dell’ordinanza del 31 agosto 2022<sup>[^10]</sup> sulla protezione dei dati (OPDa).
 
-<sup>2</sup> La sicurezza dei dati personali dei dati delle persone giuridiche è garantita dalle disposizioni della legge nonché da quelle dell’ordinanza del 27 maggio 2020[^11] sui ciber-rischi e dell’OPDa. Le disposizioni dell’OPDa si applicano per analogia ai dati delle persone giuridiche.
+<sup>2</sup> La sicurezza dei dati personali nonché dei dati delle persone giuridiche è garantita dalle disposizioni della legge nonché da quelle dell’ordinanza dell’8 novembre 2023[^11] sulla sicurezza delle informazioni e dell’OPDa. Le disposizioni dell’OPDa si applicano per analogia ai dati delle persone giuridiche.[^12]
 
 ###### Art. 11 Diffusione
 
@@ -147,11 +147,11 @@ La Commissione della statistica federale (Commissione) presta consulenza al Cons
 L’Ufficio federale gestisce:
 
 - a. una raccolta integrata e strutturata di dati statistici e geografici (Datawarehouse);
-- b. un sistema di diffusione online centralizzato che rende accessibili a vari gruppi di destinatari risultati statistici e metadati provenienti dalle banche dati collegate.[^12]
+- b. un sistema di diffusione online centralizzato che rende accessibili a vari gruppi di destinatari risultati statistici e metadati provenienti dalle banche dati collegate.[^13]
 
-<sup>3</sup> Mette queste strutture a disposizione dei produttori di statistiche della Confederazione e di altri fornitori di dati per la loro diffusione.[^13]
+<sup>3</sup> Mette queste strutture a disposizione dei produttori di statistiche della Confederazione e di altri fornitori di dati per la loro diffusione.[^14]
 
-<sup>4</sup> Può emanare raccomandazioni e direttive per la fornitura di dati a queste strutture.[^14]
+<sup>4</sup> Può emanare raccomandazioni e direttive per la fornitura di dati a queste strutture.[^15]
 
 ###### Art. 12 Entrata in vigore
 
@@ -190,7 +190,8 @@ Istituzione comune LAMal
 [^8]: RS 431.012.1
 [^9]: RS 235.1
 [^10]: RS 235.11
-[^11]: RS 120.73
-[^12]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
+[^11]: RS 128.1
+[^12]: Nuovo testo giusta l’all. 2 n. II 25 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
 [^13]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
-[^14]: Introdotto dal n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
+[^14]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
+[^15]: Introdotto dal n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
