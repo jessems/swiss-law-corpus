@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/394"
 title: "Verordnung vom 21. Mai 2008 über die Landesvermessung (Landesvermessungsverordnung, LVV)"
 short: "LVV"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2008-394-20210301-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-394-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Landesvermessung
 
 (Landesvermessungsverordnung, LVV)
 
-vom 21. Mai 2008 (Stand am 1. März 2021)
+vom 21. Mai 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -174,7 +174,7 @@ Die völkerrechtlichen Verträge über die Festlegung der Landesgrenze werden in
 
 <sup>1</sup> Das Bundesamt für Landestopografie meldet den betroffenen Kantonen Änderungen am Verlauf der Landesgrenze.
 
-- [tab] <sup>2</sup> Die für die Aufsicht über die amtliche Vermessung zuständige Stelle des Kantons meldet dem Bundesamt für Landestopografie festgestellte Schäden oder Gefährdungen von Grenzzeichen der Landesgrenze.
+<sup>2</sup> Die für die Aufsicht über die amtliche Vermessung zuständige Stelle des Kantons meldet dem Bundesamt für Landestopografie festgestellte Schäden oder Gefährdungen von Grenzzeichen der Landesgrenze.
 
 ###### Art. 19 Kosten
 
@@ -254,11 +254,9 @@ Der Flugdienst hat folgende amtlichen Aufgaben:
 
 <sup>3</sup> Für das Personal des Flugdienstes gilt die Militärflugdienstverordnung vom 19. November 2003[^6].
 
-###### Art. 27 Koordinationsorgan Luftaufnahmen
+###### Art. 27[^7] Koordinationsorgan Luftaufnahmen
 
-<sup>1</sup> Das Bundesamt für Landestopografie koordiniert die Flüge der Bundesverwaltung und der Kantone, die der Erfassung von Geobasisdaten dienen.
-
-<sup>2</sup> Die zuständigen Stellen des Bundes und der Kantone melden dem Bundesamt für Landestopografie diese Flüge vorgängig.
+Das Bundesamt für Landestopografie koordiniert die Flüge der Bundesverwaltung, die der Erfassung von Geobasisdaten dienen.
 
 ###### Art. 28 Militärgeografisches Institut
 
@@ -266,11 +264,11 @@ Das Bundesamt für Landestopografie betreibt im Auftrag der Gruppe Verteidigung 
 
 # 7. Abschnitt: Nutzung
 
-###### Art. 29[^7]
+###### Art. 29[^8]
 
 <sup>1</sup> Das Bundesamt für Landestopografie bestimmt, für welche Geobasisdaten und Geodienste der Landesvermessung die Nutzung ohne Einwilligung zulässig ist.
 
-<sup>2</sup> Es legt insbesondere fest, welche Geobasisdaten der Landesvermessung als offene Verwaltungsdaten im Sinne von Artikel 28*a* GeoIV[^8] frei zugänglich und nutzbar sind.
+<sup>2</sup> Es legt insbesondere fest, welche Geobasisdaten der Landesvermessung als offene Verwaltungsdaten im Sinne von Artikel 28*a* GeoIV[^9] frei zugänglich und nutzbar sind.
 
 # 8. Abschnitt: Schlussbestimmungen
 
@@ -278,7 +276,7 @@ Das Bundesamt für Landestopografie betreibt im Auftrag der Gruppe Verteidigung 
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-###### Art. 31[^9]
+###### Art. 31[^10]
 
 ###### Art. 32 Inkrafttreten
 
@@ -292,15 +290,16 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^10]
+...[^11]
 
 [^1]: SR 170.512
 [^2]: SR 172.010
 [^3]: SR 510.62
 [^4]: SR 510.620
 [^5]: SR 510.620
-[^6]: SR 512.271
-[^7]: Fassung gemäss Ziff. II 2 der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
-[^8]: SR 510.620
-[^9]: Aufgehoben durch Ziff. II 2 der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
-[^10]: Die Änderungen können unter AS 2008 2871 konsultiert werden.
+[^6]: [AS 2003 4711;20045043;20062401;20111385.AS2022213Art.21].Heute:Militärflugdienstverordnungvom18.März2022(SR512.271).
+[^7]: Fassung gemäss Anhang Ziff. 9 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^8]: Fassung gemäss Ziff. II 2 der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^9]: SR 510.620
+[^10]: Aufgehoben durch Ziff. II 2 der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
+[^11]: Die Änderungen können unter AS 2008 2871 konsultiert werden.
