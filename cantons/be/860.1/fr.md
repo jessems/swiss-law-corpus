@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211465/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -15,20 +15,18 @@ format: "pdf"
 
 Loi
 sur l'aide sociale (LASoc)
-du 11.06.2001 (état au 01.01.2022)
+du 11.06.2001 (état au 01.01.2024)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
 arrête:
 
 1 Dispositions générales
-Art. 1
-But
+Art. 1 But
 1
 L'aide sociale au sens de la présente loi garantit le bien-être de la population
 et permet à tout un chacun de mener une existence digne et autonome.
-Art. 2
-Domaines d'activité
+Art. 2 Domaines d'activité
 1
 L'aide sociale englobe les domaines d'activité suivants:
 a
@@ -41,8 +39,7 @@ autonomie personnelle,
 insertion professionnelle et sociale,
 conditions de vie.
 
-Art. 3
-Objectifs d'effet
+Art. 3 Objectifs d'effet
 1
 L'action entreprise par l'aide sociale dans les différents domaines d'activité
 vise à
@@ -60,8 +57,7 @@ remédier aux situations d'urgence;
 éviter la marginalisation;
 favoriser l'insertion.
 
-Art. 4
-Mesures
+Art. 4 Mesures
 1
 La réalisation du but et des objectifs de l'aide sociale requiert de prendre les
 mesures prévues par la présente loi.
@@ -76,30 +72,28 @@ mesures prévues par la présente loi.
 2
 
 Ces mesures consistent en particulier à mettre en place des prestations
-d’aide sociale individuelle et de soutien aux adultes en situation de handicap et
-à en assurer l’octroi. *
-Art. 5
-Orientation
+d’aide sociale individuelle et à en assurer l’octroi. *
+Art. 5 Orientation
 1
 Les prestations de l'aide sociale sont accessibles à tous et de qualité appropriée. Elles sont orientées vers les résultats.
 2
 
 Elles font l'objet de contrôles réguliers quant à leur adéquation avec les objectifs visés ainsi qu'à leur rapport coût-utilité.
-Art. 6
-Pilotage
+Art. 6 Pilotage
 1
 Le canton pilote les prestations proposées dans les différents domaines d'activité d'entente avec les communes.
 2
 
 Il veille à ce que les prestations nécessaires soient mises sur pied en collaboration avec les communes ainsi qu'avec des organismes responsables publics
 et privés. *
-Art. 7
-Egalité entre hommes et femmes
+Art. 7 Egalité entre hommes et femmes
 1
 L'aide sociale respecte le principe de l'égalité entre la femme et l'homme.
-Art. 8–8c * …
-Art. 9
-Subsidiarité
+Art. 8–8c *
+
+…
+
+Art. 9 Subsidiarité
 1
 L'aide sociale respecte le principe de subsidiarité.
 2
@@ -111,11 +105,10 @@ qu'elle ne reçoit pas d'aide de tiers ou que cette aide viendrait trop tard. *
 
 …*
 
-Art. 10
-Juridiction
+Art. 10 Juridiction
 1
 La procédure et les voies de recours sont régies par la loi du 23 mai 1989 sur
-la procédure et la juridiction administratives (LPJA) 1) pour autant que la présente loi n'en dispose autrement.
+la procédure et la juridiction administratives (LPJA)1) pour autant que la présente loi n'en dispose autrement.
 
 1)
 
@@ -126,20 +119,17 @@ RSB 155.21
 860.1
 
 2 Organisation et compétences
-Art. 11
-Principe
+Art. 11 Principe
 1
 L'aide sociale est assurée conjointement par le canton et les communes à
 moins que la présente loi n'en dispose autrement.
-Art. 12
-Canton
+Art. 12 Canton
 1
 Le canton fixe les principes et les objectifs de l'aide sociale.
 2
 
 Il veille à ce que les prestations requises soient mises sur pied, financées, coordonnées et contrôlées.
-Art. 13
-Conseil-exécutif
+Art. 13 Conseil-exécutif
 1
 Le Conseil-exécutif
 a
@@ -153,52 +143,37 @@ d * fixe les principes du controlling stratégique et prend connaissance des
 contrôles de résultats réalisés par la Direction de la santé, des affaires sociales et de l’intégration;
 e
 remplit d'autres tâches prévues par la présente loi.
-Art. 14
-Direction de la santé, des affaires sociales et de l’intégration *
+Art. 14 Direction de la santé, des affaires sociales et de l’intégration *
 1
 La Direction de la santé, des affaires sociales et de l’intégration *
 a
-b*
-c
-d*
-e
-f*
-g
-h
-i
-k
-
 concrétise les objectifs de l'aide sociale et veille à leur mise en uvre;
-inventorie et analyse régulièrement les besoins en prestations;
-planifie et coordonne les prestations en fonction des besoins;
-met en place les prestations de soutien aux adultes en situation de handicap;
-contrôle régulièrement l'efficacité et la qualité des prestations offertes;
-…
+b–f * …
+g
 conseille les communes dans leurs tâches d'exécution;
+h
 édicte des prescriptions pour le controlling des communes en collaboration avec ces dernières;
+i
 exécute l'aide sociale intercantonale et internationale;
+k
 remplit d'autres tâches prévues par la présente loi.
-
-860.1
-
-4
-
-Art. 15
-Communes
+Art. 15 Communes
 1
 Les communes assurent et exécutent les prestations de l'aide sociale individuelle conformément aux objectifs cantonaux et en contrôlent régulièrement
 l'efficacité.
 2
 
-Elles aident la Direction de la santé, des affaires sociales et de l’intégration à
-mettre en place des prestations de soutien aux adultes en situation de handicap. *
+…*
+
+860.1
+
+4
+
 3
 
 Elles peuvent mettre en place à leurs frais des prestations dépassant le cadre
 des prescriptions cantonales. *
-Art. 16
-
-Autorités sociales
+Art. 16 Autorités sociales
 1. Organisation
 1
 Toutes les communes municipales et les communes mixtes sont dotées d'une
@@ -214,64 +189,63 @@ d’autres communes. *
 4
 
 Les communes qui administrent un service social conjoint constituent une autorité sociale unique. *
-Art. 17 *
-2. Tâches
+Art. 17 * 2. Tâches
 1
 L’autorité sociale définit l’orientation stratégique du service social.
 2
 
-a
-b
-
-c
-d
-
 Elle surveille le service social, en particulier
+
+a
+
 en contrôlant l’organisation qu’il a mise en place pour la réglementation
 des compétences, le déroulement des activités et les mesures adoptées
 pour prévenir la perception illicite de prestations;
+b
 en examinant régulièrement des dossiers de personnes percevant ou
 ayant perçu l’aide sociale afin de s’assurer que les dispositions légales
 sont respectées; à cette fin, elle peut exiger que le service social lui remette une liste nominative des cas;
+c
 en prenant des mesures si elle constate des manquements, pour autant
 qu’elle y soit habilitée;
+d
 en exigeant du service social qu’il remédie aux manquements constatés
 ou en proposant à l’organe communal compétent de prendre des mesures
 si elle n’y est pas habilitée.
-
-5
 3
-
-860.1
 Elle soutient le service social dans l’exécution de ses tâches
-
 a
+b
 
 en évaluant les problèmes fondamentaux liés au versement de l’aide matérielle et en prenant les décisions y relatives;
-b
 en se prononçant à titre consultatif sur des questions relevant de la compétence du service social.
+
+5
+
+860.1
+
 4
+
 Elle assume des tâches de controlling et de planification en inventoriant les
 besoins en prestations dans la commune et en rendant compte à la Direction
 de la santé, des affaires sociales et de l’intégration de ses activités et du travail
 du service social. *
 5
 
-Les communes peuvent déléguer à l’autorité sociale des tâches relevant des
-programmes d’action sociale. *
+…*
+
 6
 
-Elles sont régulièrement informées par leur autorité sociale compétente de
-tous les événements importants touchant le domaine dont elle assume la responsabilité.
-Art. 17a * Organismes responsables des services sociaux
+Les communes sont régulièrement informées par leur autorité sociale compétente de tous les événements importants touchant le domaine dont elle assume
+la responsabilité. *
+Art. 17a *
+Organismes responsables des services sociaux
 1
 L’organisme responsable d’un service social est la commune.
 2
 
 Les communes qui administrent un service social conjoint désignent un organisme responsable.
-Art. 18
-
-Service social
+Art. 18 Service social
 1. Organisation
 1
 Toutes les communes municipales et les communes mixtes ont leur propre
@@ -295,12 +269,7 @@ la taille minimale des services sociaux,
 les tâches incombant au personnel spécialisé et
 les exigences auxquelles doit satisfaire le personnel spécialisé.
 
-860.1
-
-6
-
-Art. 19
-2. Tâches
+Art. 19 2. Tâches
 1
 Les services sociaux exécutent l'aide sociale individuelle et en particulier, à
 ce titre,
@@ -316,7 +285,13 @@ e
 ordonnent des mesures;
 f
 fixent le montant de l'aide et octroient les prestations.
+
+860.1
+
+6
+
 2
+
 Ils remplissent également des tâches relevant de la législation spéciale, notamment en matière d’aide au recouvrement et d’avance des contributions
 d’entretien ainsi que de protection de l’enfant et de l’adulte, ou d’un contrat de
 prestations passé entre l’organisme responsable et la Direction de la santé,
@@ -326,7 +301,8 @@ des affaires sociales et de l’intégration. *
 Les organismes responsables des services sociaux rendent régulièrement
 compte à la Direction de la santé, des affaires sociales et de l’intégration et lui
 fournissent les données requises. *
-Art. 19a * Service d’inspection sociale
+Art. 19a *
+Service d’inspection sociale
 1
 La Direction de la santé, des affaires sociales et de l’intégration veille à ce
 que tous les services sociaux du canton aient, dans des cas dûment motivés,
@@ -343,18 +319,14 @@ La Direction de la santé, des affaires sociales et de l’intégration peut eng
 elle-même des inspecteurs sociaux et des inspectrices sociales ou charger des
 tiers de mener des inspections sociales au sens des articles 50a ss en
 concluant avec eux des contrats de prestations qui règlent la nature, la quantité
-et la qualité des prestations ainsi que leur rétribution et les modalités d’assu rance-qualité. *
+et la qualité des prestations ainsi que leur rétribution et les modalités d’assurance-qualité. *
 4
 
 Le canton et les communes peuvent instituer des organismes de droit privé
 chargés d’effectuer des inspections sociales au sens des articles 50a ss sur
 mandat des services sociaux.
-
-7
-
-860.1
-
-Art. 19b * Collaboration interinstitutionnelle
+Art. 19b *
+Collaboration interinstitutionnelle
 1
 Les services sociaux collaborent avec d’autres institutions, notamment avec
 les organes de l’assurance-chômage, de l’assurance-invalidité et de l’orientation professionnelle et personnelle, afin de favoriser l’insertion des personnes
@@ -367,8 +339,12 @@ offres de mesures d’insertion.
 
 Le traitement et la communication de données dans le cadre de la collaboration interinstitutionnelle sont régis par la législation cantonale sur le marché du
 travail, nonobstant le secret en matière d’aide sociale. *
-Art. 20 *
-Collaboration entre le canton et les communes
+
+7
+
+860.1
+
+Art. 20 * Collaboration entre le canton et les communes
 1
 La collaboration entre le canton et les communes et la discussion de problèmes communs sont assurés par le Groupe de contact entre le canton et les
 communes et par une commission consultative.
@@ -384,27 +360,18 @@ de promouvoir une politique cantonale globale de couverture du minimum vital.
 
 Le Conseil-exécutif désigne la commission consultative et en définit les
 tâches et l’organisation. Il peut lui adjoindre une ou plusieurs personnes représentant les fournisseurs de prestations et les organisations spécialisées.
-Art. 21 *
-
-…
+Art. 21 * …
 
 3 Aide sociale individuelle
 3.1 Dispositions générales
-Art. 22
-Prestations
+Art. 22 Prestations
 1
 L'aide sociale individuelle comprend des prestations d'aide personnelle et
 d'aide matérielle.
-Art. 23
-Droit aux prestations
+Art. 23 Droit aux prestations
 1
 Toutes les personnes dans le besoin ont droit à l'aide sociale personnelle et
 matérielle.
-
-860.1
-
-8
-
 2
 
 Sont considérées comme telles les personnes qui ne peuvent pas subvenir à
@@ -412,19 +379,21 @@ leurs besoins, que ce soit de manière temporaire ou durable.
 3
 
 Toutes les personnes ont le droit de solliciter le service social de leur commune.
-Art. 24
-Intégrité personnelle
+Art. 24 Intégrité personnelle
 1
 Les collaborateurs et collaboratrices des services sociaux et les bénéficiaires
 de l'aide sociale veillent au respect mutuel de leur dignité humaine et de leur
 intégrité personnelle.
-Art. 25
-Individualisation
+
+860.1
+
+8
+
+Art. 25 Individualisation
 1
 Les collaborateurs et collaboratrices des services sociaux tiennent compte
 des circonstances de chaque cas dans une mesure équitable.
-Art. 26
-Interdiction de renvoi
+Art. 26 Interdiction de renvoi
 1
 Les communes ne sont pas autorisées à renvoyer une personne dans le besoin ni à l'empêcher ou lui interdire de s'établir sur leur territoire.
 2
@@ -435,8 +404,7 @@ En cas de violation de cette precription, la commune fautive est tenue de rembou
 Les dispositions sur la révocation ou le refus d'autorisations de résidence à
 des étrangers ou des étrangères, ainsi que sur leur expulsion, leur renvoi et
 leur rapatriement sont réservées.
-Art. 27
-Octroi de l'aide
+Art. 27 Octroi de l'aide
 1
 L'aide personnelle et l'aide matérielle sont octroyées sur la base des objectifs
 convenus avec la personne concernée.
@@ -444,8 +412,7 @@ convenus avec la personne concernée.
 
 L'octroi de l'aide sociale est assujetti à des directives si ces dernières permettent d'éviter, de supprimer ou d'amoindrir le dénuement ou d'encourager
 l'initiative personnelle.
-Art. 28
-Devoirs
+Art. 28 Devoirs
 1
 Les personnes sollicitant l'aide sociale doivent informer le service social de
 leur situation personnelle et économique et lui communiquer immédiatement
@@ -453,17 +420,11 @@ tout changement.
 2
 
 a
-
-Elles sont tenues
-de respecter les directives du service social;
-
-9
-
-860.1
-
 b
 c
 
+Elles sont tenues
+de respecter les directives du service social;
 de faire le nécessaire pour éviter, supprimer ou amoindrir leur dénuement;
 d'accepter un travail convenable ou de participer à une mesure d'insertion
 appropriée. Est considéré comme convenable tout travail adapté à l'âge, à
@@ -476,9 +437,12 @@ Art. 29
 L'aide personnelle est octroyée sous forme de conseil, d'encadrement, de
 médiation et d'information.
 
+9
+
+860.1
+
 3.3 Aide matérielle
-Art. 30
-Principe
+Art. 30 Principe
 1
 L'aide matérielle couvre les besoins de première nécessité des bénéficiaires
 et leur permet de participer à la vie sociale.
@@ -494,8 +458,7 @@ Les fonds propres et les créances de tiers sont pris en compte dans une mesure 
 
 En principe, aucune aide matérielle n'est allouée pour le règlement de dettes.
 
-Art. 31
-Calcul
+Art. 31 Calcul
 1
 Le Conseil-exécutif édicte une ordonnance sur le calcul de l'aide matérielle.
 2
@@ -512,11 +475,8 @@ création de systèmes favorisant l'autonomie et l'insertion des bénéficiaires
 choix de la variante la moins coûteuse à long terme pour le canton et les
 communes.
 
-860.1
-
-10
-
-Art. 31a * Plafond pour les frais de logement
+Art. 31a *
+Plafond pour les frais de logement
 1
 L’autorité sociale fixe un plafond pour les frais de logement en tenant compte
 du marché régional actuel et le réexamine périodiquement.
@@ -524,20 +484,23 @@ du marché régional actuel et le réexamine périodiquement.
 
 Elle annonce le plafond fixé au service compétent de la Direction de la santé,
 des affaires sociales et de l’intégration au début de chaque année.
-Art. 32
-Versement
+Art. 32 Versement
 1
 L'aide matérielle est généralement allouée sous forme pécuniaire. Il peut
 s'agir
 a
 b
 c
-d*
 
 d'un versement en espèces,
 d'un virement sur un compte bancaire ou postal,
 du règlement de factures courantes,
-du paiement de prestations de soutien aux adultes en situation de handicap ou de prestations mises en place en vertu de la législation sur les programmes d’action sociale,
+
+860.1
+
+10
+
+d * du paiement de prestations de soutien aux adultes en situation de handicap ou de prestations mises en place en vertu de la législation sur les programmes d’action sociale,
 e
 d'une avance sur des prestations de tiers en suspens.
 2
@@ -550,12 +513,8 @@ liées par un partenariat enregistré, l'aide matérielle peut être partagée e
 
 L'avance de contributions d'entretien pour enfants et l'aide au recouvrement
 sont régies par la législation spéciale.
-Art. 33 *
-
-…
-
-Art. 34 *
-Aide matérielle en cas de fortune *
+Art. 33 * …
+Art. 34 * Aide matérielle en cas de fortune *
 1
 A titre exceptionnel, une aide matérielle peut être accordée lorsqu’une personne dispose de valeurs patrimoniales dont la réalisation n’est pas possible
 ou ne peut pas être exigée au moment de la demande. *
@@ -572,14 +531,12 @@ l’article 40, alinéa 2. *
 
 Les frais d’authentification et les émoluments du registre foncier sont à la
 charge de la personne dans le besoin. *
-
-11
 2–5
 
-860.1
 …*
 
-Art. 34a * Aide matérielle en cas de prestations de tiers
+Art. 34a *
+Aide matérielle en cas de prestations de tiers
 1
 A titre exceptionnel, une aide matérielle peut être accordée lorsqu’une personne est en attente de prestations de tiers auxquelles elle a droit.
 2
@@ -590,11 +547,15 @@ L’aide est en principe conditionnée à la cession des créances à la commune
 
 S’il fournit des avances de prestations d’assurances sociales, le service social
 exige de l’assureur qu’il lui verse directement le montant dû.
-Art. 35
-Aide en cas de mesures d'insertion
+Art. 35 Aide en cas de mesures d'insertion
 1
 Le service social examine avec les bénéficiaires de l'aide sociale les mesures
 qui peuvent contribuer à leur insertion professionnelle ou sociale.
+
+11
+
+860.1
+
 2
 
 Figurent parmi les mesures d'insertion professionnelle ou sociale les mesures
@@ -605,8 +566,7 @@ marché du travail, les programmes d'occupation, le travail familial et le bén�
 Si les bénéficiaires de l'aide sociale fournissent eux-mêmes la prestation
 convenue avec le service social dans le cadre d'une mesure visant à leur insertion professionnelle ou sociale, il convient d'en tenir dûment compte dans le
 calcul de l'aide matérielle.
-Art. 36
-Réductions
+Art. 36 Réductions
 1
 Le montant de l'aide matérielle est réduit si les bénéficiaires violent les obligations liées à son versement ou se retrouvent dans le dénuement par leur
 propre faute. Il est possible de renoncer à la réduction s'il est établi que la faute
@@ -615,26 +575,18 @@ est légère.
 
 La réduction des prestations doit être proportionnée à la faute des bénéficiaires et ne doit en aucun cas toucher le minimum vital indispensable. Elle ne
 peut s'appliquer qu'à la personne fautive.
-Art. 37
-
-Obligation de la dette alimentaire et obligation d'entretien
+Art. 37 Obligation de la dette alimentaire et obligation d'entretien
 1. Recouvrement des contributions
 1
 Le service social est tenu de faire valoir les droits à l'obligation d'entretien et à
 la dette alimentaire relevant du droit de la famille dévolus à la collectivité publique à qui incombe le soutien.
-
-860.1
-
-12
-
 2
 
 Les dispositions de traités internationaux, de la loi fédérale du 24 juin 1977
 sur la compétence en matière d'assistance des personnes dans le besoin
-(LAS)1) et de la loi du 6 février 1980 sur l'aide au recouvrement et les avances
-de contributions d'entretien pour enfants2) sont réservées.
-Art. 38
-2. Montant des contributions
+(LAS)2) et de la loi du 6 février 1980 sur l'aide au recouvrement et les avances
+de contributions d'entretien pour enfants3) sont réservées.
+Art. 38 2. Montant des contributions
 1
 Si le montant des contributions d'entretien ou de la dette alimentaire n'est pas
 fixé par voie contractuelle ou judiciaire ou si le montant préalablement fixé doit
@@ -645,8 +597,17 @@ fournir.
 
 Si aucun accord ne peut être conclu, le service social porte l'affaire devant le
 tribunal compétent.
-Art. 39
-Usage réservé
+2)
+3)
+
+RS 851.1
+RSB 213.22
+
+860.1
+
+12
+
+Art. 39 Usage réservé
 1
 Le service social peut verser l'aide matérielle à des tiers afin de s'assurer que
 les bénéficiaires en font l'usage prévu.
@@ -656,8 +617,7 @@ L'aide matérielle ne peut pas être mise en gage ou cédée. Sauf créance en
 remboursement, elle ne peut pas être créditée à la commune à titre de compensation.
 
 3.4 Remboursement
-Art. 40 *
-Bénéficiaires
+Art. 40 * Bénéficiaires
 1
 Les personnes ayant bénéficié de l’aide matérielle sont tenues de la rembourser dès que leurs conditions économiques se sont sensiblement améliorées.
 2
@@ -674,21 +634,12 @@ peuvent être réalisées.
 Les personnes s’étant trouvées dans le dénuement par une faute grave de
 leur part doivent rembourser l’aide matérielle qu’il a fallu leur verser en raison
 de cette situation.
-1)
-2)
-
-RS 851.1
-RSB 213.22
-
-13
-
-860.1
-
 5
 
 Les personnes ayant indûment bénéficié de l'aide matérielle sont tenues de la
 rembourser avec intérêts.
-Art. 40a * Exemptions de l’obligation de rembourser
+Art. 40a *
+Exemptions de l’obligation de rembourser
 1
 Le droit au remboursement au sens de l’article 40, alinéa 1 ne peut pas
 prendre naissance lorsque l’aide matérielle, exception faite des avances de
@@ -702,8 +653,11 @@ pas encore terminé sa formation initiale;
 a été perçue sous forme de supplément d’intégration ou de franchise sur
 le revenu.
 
-Art. 41 *
-Mariage et partenariat enregistré
+13
+
+860.1
+
+Art. 41 * Mariage et partenariat enregistré
 1
 L'époux, l’épouse ou la personne liée par un partenariat enregistré doit également rembourser l’aide matérielle allouée à sa conjointe, son conjoint, son ou
 sa partenaire pour autant que l'une des conditions de remboursement énoncées à l'article 40 soit remplie.
@@ -712,9 +666,8 @@ sa partenaire pour autant que l'une des conditions de remboursement énoncées �
 La demande de remboursement est examinée en fonction des obligations
 d'entretien et d'assistance qui découlent du droit de la famille ou de l’article 13
 de la loi fédérale du 18 juin 2004 sur le partenariat enregistré entre personnes
-du même sexe (loi sur le partenariat enregistré, LPart)1).
-Art. 42
-Tierces personnes
+du même sexe (loi sur le partenariat enregistré, LPart)4).
+Art. 42 Tierces personnes
 1
 L’aide matérielle dont a bénéficié une personne avant son décès doit être
 remboursée *
@@ -726,28 +679,17 @@ b * par les bénéficiaires d’une prestation d’assurance-vie ou d’assuranc
 2
 Il convient de tenir compte de la situation personnelle de celui ou celle qui a
 tiré profit de la succession et de ses relations avec la personne défunte.
-Art. 43 *
+Art. 43 * Libération de l'obligation de rembourser *
 1–2
 …*
 3
 
-Libération de l'obligation de rembourser *
-
 Sur demande, il est possible de renoncer totalement ou partiellement au remboursement dans les cas de rigueur.
-1)
-
-RS 211.231
-
-860.1
-
-14
-
 4
 
 Le Conseil-exécutif définit les critères caractérisant les cas de rigueur selon
 l’alinéa 3 par voie d’ordonnance.
-Art. 44 *
-Procédure
+Art. 44 * Procédure
 1
 Le service social ayant octroyé l’aide matérielle examine régulièrement si les
 conditions de remboursement sont remplies.
@@ -759,10 +701,19 @@ droit au remboursement. Il conclut dans la mesure du possible avec la personne c
 
 Lorsqu'aucune convention ne peut être conclue, le service social ordonne le
 remboursement par voie de décision.
+4)
+
+RS 211.231
+
+860.1
+
+14
+
 4
 
 Le service social informe les services sociaux du canton de Berne ayant également droit à un remboursement.
-Art. 44a * Encaissement
+Art. 44a *
+Encaissement
 1
 Les communes se voient allouer une provision d’encaissement afin d’inciter
 leurs services sociaux à procéder à des actes de recouvrement.
@@ -778,7 +729,8 @@ les prestations d’entretien de droit familial,
 les avances de prestations d’assurances,
 les remboursements.
 
-Art. 44b * Compensation
+Art. 44b *
+Compensation
 1
 Le service social peut compenser ses créances en remboursement au sens
 de l’article 44 avec des prestations exigibles, moyennant le respect des principes énoncés à l’article 36, alinéa 2.
@@ -786,16 +738,10 @@ de l’article 44 avec des prestations exigibles, moyennant le respect des princ
 
 Les personnes soumises à remboursement en raison d’un dénuement consécutif à une faute grave de leur part ou de violations d’obligations liées au versement de l’aide matérielle se voient tout d’abord sanctionnées par une réduction
 des prestations, pour autant que les conditions de l’article 36 soient remplies.
-Art. 45 *
-Prescription
+Art. 45 * Prescription
 1
-Le droit au remboursement se prescrit par un an à compter du jour où le ser vice social a pris connaissance de faits le justifiant, mais au plus tard dans les
+Le droit au remboursement se prescrit par un an à compter du jour où le service social a pris connaissance de faits le justifiant, mais au plus tard dans les
 dix ans suivant le versement de chaque prestation.
-
-15
-
-860.1
-
 2
 
 Si le remboursement fait l’objet d’une convention ou d’une décision, un nouveau délai de prescription de cinq ans remplace les délais prévus à l’alinéa 1
@@ -809,13 +755,16 @@ des versements partiels de la personne tenue au remboursement. Ils sont suspendu
 
 Si l’obligation de remboursement résulte d’une infraction pour laquelle le droit
 pénal prévoit un délai de prescription plus long, celui-ci est également applicable à la créance en remboursement.
+
+15
 5
+
+860.1
 
 Le remboursement garanti par un gage immobilier est imprescriptible.
 
 3.5 Compétence
-Art. 46 *
-Personnes séjournant dans le canton de Berne *
+Art. 46 * Personnes séjournant dans le canton de Berne *
 1
 L'octroi de l'aide sociale aux personnes séjournant dans le canton de Berne
 incombe à la commune dans laquelle la personne dans le besoin a son domicile d’assistance. Le domicile d’assistance est défini selon les dispositions de la
@@ -842,11 +791,8 @@ d'action par le préfet ou la préfète de l’arrondissement administratif de l
 
 …*
 
-860.1
-
-16
-
-Art. 46a * Personnes relevant du droit d’asile et apatrides *
+Art. 46a *
+Personnes relevant du droit d’asile et apatrides *
 1
 Les compétences définies à l’article 46, alinéas 1 et 2 s’appliquent également
 aux personnes suivantes relevant du domaine de l’asile pour lesquelles la
@@ -856,7 +802,15 @@ b * personnes à protéger au bénéfice d’une autorisation de séjour,
 c * personnes admises à titre provisoire.
 2
 L’article 2 de la loi du 3 décembre 2019 sur l’aide sociale dans le domaine de
-l’asile et des réfugiés (LAAR)1) est réservé. *
+l’asile et des réfugiés (LAAR)5) est réservé. *
+5)
+
+RSB 861.1
+
+860.1
+
+16
+
 2a
 
 Le Conseil-exécutif peut prévoir une autre autorité compétente pour les personnes visées à l’alinéa 1, en particulier dans les cas où ces dernières cohabitent avec des personnes bénéficiant d’une assistance en vertu de la LAAR. *
@@ -864,14 +818,15 @@ Le Conseil-exécutif peut prévoir une autre autorité compétente pour les pers
 
 …*
 
-Art. 46a1 * Victimes ou témoins de la traite d’êtres humains
+Art. 46a1 *
+Victimes ou témoins de la traite d’êtres humains
 1
 La Direction de la santé, des affaires sociales et de l’intégration est compétente pour les victimes ou les témoins de la traite d’êtres humains
 a
 b
 
 auxquels un délai de rétablissement et de réflexion a été accordé selon
-l’article 35 de l’ordonnance fédérale du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative (OASA)2) ou
+l’article 35 de l’ordonnance fédérale du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative (OASA)6) ou
 qui disposent d’une autorisation de séjour de courte durée selon l’article
 36 OASA.
 
@@ -879,7 +834,8 @@ Art. 46b *
 
 …
 
-Art. 46c * Délégation à des tiers
+Art. 46c *
+Délégation à des tiers
 1
 La Direction de la santé, des affaires sociales et de l’intégration et les communes peuvent déléguer l’octroi de l’aide sociale au sens des articles 46a et
 46a1 relevant de leur compétence à des organismes responsables publics ou
@@ -887,23 +843,8 @@ privés par le biais de contrats de prestations. Ces organismes peuvent rendre
 des décisions dans les limites des compétences qui leur sont déléguées. *
 2
 
-La loi du 9 mars 2021 sur les programmes d’action sociale (LPASoc) 3) est applicable par analogie. *
-
-1)
-2)
-3)
-
-RSB 861.1
-RS 142.201
-RSB 860.2
-
-17
-
-860.1
-
-Art. 47
-
-Communes bourgeoises
+La loi du 9 mars 2021 sur les programmes d’action sociale (LPASoc)7) est applicable par analogie. *
+Art. 47 Communes bourgeoises
 1. Aide sociale bourgeoise
 1
 Les communes bourgeoises ainsi que les abbayes et sociétés de la commune bourgeoise de Berne sont tenues d'octroyer l'aide sociale à leurs ressortissants, pour autant qu'elles exercent l'aide sociale bourgeoise au moment de
@@ -913,13 +854,23 @@ l'entrée en vigueur de la présente loi.
 La commune bourgeoise compétente rembourse à la commune de domicile,
 à la commune de séjour ou au canton les coûts de l'aide sociale accordée à
 ses ressortissants.
+
+6)
+7)
+
+RS 142.201
+RSB 860.2
+
+17
+
+860.1
+
 3
 
 Les communes bourgeoises peuvent en tout temps renoncer à exercer l'aide
 sociale bourgeoise pour la fin d'une année civile. Le Conseil-exécutif règle la
 procédure.
-Art. 48
-2. Contribution des biens de bourgeoisie
+Art. 48 2. Contribution des biens de bourgeoisie
 1
 Les communes et les corporations bourgeoises qui n'exercent pas l'aide sociale bourgeoise sont tenues de verser chaque année une contribution des
 biens de bourgeoisie à la Direction de la santé, des affaires sociales et de l’intégration. *
@@ -934,8 +885,7 @@ des contributions des biens de bourgeoisie, la procédure à suivre ainsi que la
 libération de l'obligation de verser une contribution.
 
 3.6 Procédure
-Art. 49
-Demande
+Art. 49 Demande
 1
 Sauf cas exceptionnels où la procédure d'octroi de l'aide sociale est ouverte
 d'office, il est nécessaire de déposer une demande.
@@ -944,16 +894,10 @@ d'office, il est nécessaire de déposer une demande.
 La demande d'octroi de l'aide sociale se fait oralement ou par écrit auprès du
 service social de la commune compétente. Le requérant ou la requérante peut
 se faire représenter.
-Art. 50
-Mesures
+Art. 50 Mesures
 1
 Le service social applique les mesures provisoires qui s'imposent et prend les
 dispositions nécessaires pour évaluer la demande.
-
-860.1
-
-18
-
 2
 
 Lorsqu’une mesure de protection de l’enfant ou de l’adulte est indiquée, il
@@ -971,8 +915,11 @@ Il passe les contrats nécessaires avec des médecins. *
 
 Il est habilité à transmettre les données nécessaires à ces médecins. *
 
-Art. 50a *
+860.1
 
+18
+
+Art. 50a *
 Inspections sociales
 1. Définition et conditions
 1
@@ -986,7 +933,8 @@ perçu ou tente de percevoir des prestations de manière illicite et
 si le service social a utilisé tous les moyens à sa disposition pour établir
 les faits.
 
-Art. 50b * 2. Enquêtes
+Art. 50b *
+2. Enquêtes
 1
 Les inspecteurs sociaux et les inspectrices sociales enquêtent sur la situation
 des personnes concernées, en particulier en ce qui concerne
@@ -1000,9 +948,10 @@ leur situation de logement,
 leur capacité de travail,
 leur revenu et leur fortune.
 
-Art. 50c * 3. Administration des preuves
+Art. 50c *
+3. Administration des preuves
 1
-Les inspecteurs sociaux et les inspectrices sociales procèdent à l’administration des preuves conformément à l’article 19 LPJA1).
+Les inspecteurs sociaux et les inspectrices sociales procèdent à l’administration des preuves conformément à l’article 19 LPJA8).
 2
 
 Si nécessaire, ils peuvent également recourir aux moyens de preuve suivants:
@@ -1016,15 +965,8 @@ visite inopinée à son domicile.
 3
 Ils ne sont pas autorisés à se rendre sur le lieu de travail ou au domicile de la
 personne concernée sans le consentement des ayants droit.
-1)
-
-RSB 155.21
-
-19
-
-860.1
-
-Art. 50d * 4. Surveillance
+Art. 50d *
+4. Surveillance
 1
 Les personnes concernées peuvent être surveillées uniquement pendant une
 durée limitée et sur le domaine public ou sur une portion du domaine privé, visibles de tout un chacun du domaine public. Elles doivent être reconnaissables
@@ -1035,20 +977,29 @@ Les inspecteurs sociaux et les inspectrices sociales ne doivent pas influencer
 le comportement des personnes qu’ils surveillent.
 3
 
+8)
+
 La surveillance peut inclure l’usage de moyens d’enregistrement d’images.
+RSB 155.21
+
+19
+
+860.1
 
 4
 
 Les services sociaux sont tenus de demander l’accord de l’autorité sociale
 avant d’ordonner une surveillance.
-Art. 50e * 5. Inspecteurs sociaux et inspectrices sociales
+Art. 50e *
+5. Inspecteurs sociaux et inspectrices sociales
 1
 Les inspections sociales peuvent être effectuées uniquement par des personnes qualifiées.
 2
 
 Le Conseil-exécutif édicte par voie d’ordonnance des prescriptions sur les
 exigences auxquelles doivent satisfaire les inspecteurs sociaux et les inspectrices sociales.
-Art. 50f * 6. Mandat d’inspection sociale
+Art. 50f *
+6. Mandat d’inspection sociale
 1
 L’inspection sociale est ordonnée par la direction du service social et inscrite
 au dossier de procédure de la personne concernée avec indication des faits
@@ -1065,18 +1016,14 @@ les données requises pour procéder à leur enquête.
 
 Le Conseil-exécutif peut édicter d’autres prescriptions concernant le contenu
 des mandats d’inspection sociale.
-Art. 50g * 7. Résultats des enquêtes
+Art. 50g *
+7. Résultats des enquêtes
 1
 Les inspecteurs sociaux et les inspectrices sociales rendent compte au service social, lui remettent les moyens de preuves exploitables et détruisent immédiatement celles qui ne sont pas utilisables.
 2
 
 Les données recueillies dans le cadre de l’inspection sociale sont versées au
 dossier de la personne concernée.
-
-860.1
-
-20
-
 3
 
 Au terme de l’inspection sociale, le service social informe la personne concernée de l’administration des preuves.
@@ -1085,21 +1032,24 @@ Au terme de l’inspection sociale, le service social informe la personne concer
 Les organismes responsables des services sociaux rendent compte chaque
 année à la Direction de la santé, des affaires sociales et de l’intégration des
 inspections effectuées ainsi que des résultats obtenus. *
-Art. 51
-Décision
+Art. 51 Décision
 1
 En principe, le service social rédige et notifie ses décisions sous forme de décisions susceptibles de recours.
+
+860.1
+
+20
+
 2
 
 Les décisions favorables peuvent être rédigées et notifiées sous une autre
 forme. Sur demande, le service social est toutefois tenu de rendre une décision
 susceptible de recours.
-Art. 52
-Protection juridique *
+Art. 52 Protection juridique *
 1
 Les décisions émanant d’un service social ou d’un organisme responsable
 public ou privé relevant de la compétence d’une commune peuvent faire l’objet
-d’un recours auprès du préfet ou de la préfète. La Direction de la santé, des af faires sociales et de l’intégration connaît pour sa part des recours formés
+d’un recours auprès du préfet ou de la préfète. La Direction de la santé, des affaires sociales et de l’intégration connaît pour sa part des recours formés
 contre les décisions rendues par un organisme responsable public ou privé qui
 relève de sa compétence. *
 2
@@ -1113,31 +1063,32 @@ Les décisions sur recours sont susceptibles de recours devant le Tribunal admin
 4
 
 Le recourant ou la recourante est libre de choisir les personnes et les organisations chargées de sa représentation en justice.
-Art. 53
-Frais
+Art. 53 Frais
 1
 Il n'est pas perçu de frais de procédure lors de procédures auprès des services sociaux et des instances de recours à moins que la procédure n'ait été
 engagée à la légère ou de manière téméraire.
 
-21
-
-860.1
-
 3.7 Financement
-Art. 54
-Financement des prestations d’aide sociale individuelle *
+Art. 54 Financement des prestations d’aide sociale individuelle *
 1
 Les dépenses des communes municipales et des communes mixtes pour
 l'aide sociale individuelle sont admises à la compensation des charges conformément aux dispositions des articles 78 ss.
 2
 
 Les dépenses des communes bourgeoises ne sont pas admises à la compensation des charges.
-Art. 54a * Obligation de rembourser les frais entre cantons
+Art. 54a *
+Obligation de rembourser les frais entre cantons
 1
 Les frais que le canton de Berne est tenu de rembourser en qualité de canton
 de domicile au sens de l’article 14 LAS sont crédités au canton de séjour par la
 commune de domicile selon l’article 46, alinéa 1.
-Art. 54b * Coûts des mesures ordonnées par une commune bourgeoise
+
+21
+
+860.1
+
+Art. 54b *
+Coûts des mesures ordonnées par une commune bourgeoise
 1
 Les coûts des mesures ordonnées et préfinancées par une commune bourgeoise compétente en vertu de la présente loi envers un fournisseur de prestations selon la LPASoc sont pris en charge à parts égales par la commune bourgeoise et le canton.
 2
@@ -1151,7 +1102,8 @@ Art. 55–57 *
 …*
 
 3.9 Protection des données *
-Art. 57a * Secret en matière d’aide sociale
+Art. 57a *
+Secret en matière d’aide sociale
 1
 Les personnes chargées d’exécuter la présente loi sont tenues de garder secrètes les informations sur des personnes physiques dont elles prennent
 connaissance dans le cadre de leur activité.
@@ -1161,6 +1113,7 @@ a
 b
 c
 d
+e
 
 L’obligation de garder le secret en matière d’aide sociale disparaît si
 la transmission des informations est exigée ou expressément autorisée
@@ -1169,16 +1122,11 @@ elle est expressément consentie par la personne concernée;
 elle est impérativement requise par l’exécution des tâches relevant de
 l’aide sociale;
 un acte punissable est dénoncé ou
-
-860.1
-e
-
-22
-
 le service auquel sont subordonnées les personnes chargées d’exécuter
 la présente loi leur a donné son autorisation pour la transmission de renseignements.
 
-Art. 57b * Obligations d’annoncer
+Art. 57b *
+Obligations d’annoncer
 1
 Les personnes chargées d’exécuter la présente loi sont tenues d’annoncer au
 Ministère public les faits qu’elles apprennent dans l’exercice de cette activité et
@@ -1189,13 +1137,19 @@ b
 qu’un crime poursuivi d’office a été commis;
 qu’un délit poursuivi d’office a été commis en relation avec la perception
 de prestations d’aide sociale ou
+
+860.1
+
+22
+
 c
-qu’une infraction au sens de l’article 148a du Code pénal suisse du 21 décembre 1937 (CP)1) a été commise, sauf si elle était manifestement involontaire.
+
+qu’une infraction au sens de l’article 148a du Code pénal suisse du 21 décembre 1937 (CP)9) a été commise, sauf si elle était manifestement involontaire.
 2
 Les obligations de dénoncer au Ministère public figurant à l’article 48, alinéa 1
 de la loi du 11 juin 2009 portant introduction du code de procédure civile, du
 code de procédure pénale et de la loi sur la procédure pénale applicable aux
-mineurs (LiCPM)2) et à l’alinéa 1, lettre a disparaissent pour les personnes
+mineurs (LiCPM)10) et à l’alinéa 1, lettre a disparaissent pour les personnes
 chargées d’exécuter la présente loi si
 a
 b
@@ -1209,91 +1163,94 @@ la victime est l’époux ou l’épouse, le partenaire enregistré ou la parten
 enregistrée, le concubin ou la concubine, le père ou la mère, le frère ou la
 sœur ou l’enfant de l’auteur présumé ou de l’auteure présumée de l’infraction.
 
-Art. 57c * Transmission admissible d’informations
+Art. 57c *
+Transmission admissible d’informations
 1
 Les informations visées à l’article 57a, alinéa 1 peuvent être transmises en
 vertu de l’article 57a, alinéa 2, lettre a, en particulier,
 a
 b
+c
+d
+e
+f
 
-1)
-2)
+9)
 
 aux autres autorités chargées d’exécuter l’aide sociale individuelle;
 aux autorités d’autres cantons chargées d’exécuter l’aide sociale individuelle;
+aux services chargés d’exécuter les tâches relevant de l’aide au recouvrement et des avances de contributions d’entretien, pour l’accomplissement
+de ces tâches;
+aux autorités et aux fournisseurs de prestations chargés d’exécuter la
+LPASoc;
+aux autorités de protection de l’enfant et de l’adulte conformément à l’article 443 du Code civil suisse du 10 décembre 1907 (CC)11);
+aux organes de police du canton et des communes conformément à l’article 146, alinéa 1 de la loi du 10 février 2019 sur la police (LPol)12);
 
 RS 311.0
 RSB 271.1
+11)
+RS 210
+12)
+RSB 551.1
+10)
 
 23
-c
 
 860.1
 
-aux services chargés d’exécuter les tâches relevant de l’aide au recouvrement et des avances de contributions d’entretien, pour l’accomplissement
-de ces tâches;
-d
-aux autorités et aux fournisseurs de prestations chargés d’exécuter la
-LPASoc;
-e
-aux autorités de protection de l’enfant et de l’adulte conformément à l’article 443 du Code civil suisse du 10 décembre 1907 (CC) 1);
-f
-aux organes de police du canton et des communes conformément à l’article 146, alinéa 1 de la loi du 10 février 2019 sur la police (LPol) 2);
 g
+
 aux autorités de poursuite pénale dans une procédure pénale contre une
 personne chargée d’exécuter la présente loi qui témoigne pour sa propre
 défense;
 h
-aux autorités chargées des questions relatives aux étrangers, sur demande conformément à l’article 97, alinéa 2 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI) 3), et spontanément
+aux autorités chargées des questions relatives aux étrangers, sur demande conformément à l’article 97, alinéa 2 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)13), et spontanément
 conformément à l’article 97, alinéa 3, lettre d LEI en vertu des dispositions
 d’exécution du Conseil fédéral;
 i
 aux institutions et aux organes des assurances sociales, pour autant que
 le droit fédéral prévoie un tel traitement des données;
 k
-aux autorités fiscales du canton et des communes conformément à l’article 155 de la loi du 21 mai 2000 sur les impôts (LI)4);
+aux autorités fiscales du canton et des communes conformément à l’article 155 de la loi du 21 mai 2000 sur les impôts (LI)14);
 l
 aux autorités compétentes en matière de poursuite et de faillite conformément à l’article 91, alinéa 5 et à l’article 222, alinéa 5 de la loi fédérale du
-11 avril 1889 sur la poursuite pour dettes et la faillite (LP) 5);
+11 avril 1889 sur la poursuite pour dettes et la faillite (LP)15);
 m au service compétent de la Direction de l’intérieur et de la justice dans le
 cadre de l’article 22, alinéa 1 de la loi du 6 juin 2000 portant introduction
 des lois fédérales sur l’assurance-maladie, sur l’assurance-accidents et
-sur l’assurance militaire (LiLAMAM)6).
+sur l’assurance militaire (LiLAMAM)16).
 2
 Les informations peuvent être transmises uniquement si les autorités et les
 particuliers qui les ont demandées décrivent précisément l’objet de leur requête
 ainsi que le but et la nécessité du traitement des données.
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-RS 210
-RSB 551.1
-RS 142.20
-RSB 661.11
-RS 281.1
-RSB 842.11
-
-860.1
-
-24
-
 3
 
 Pour autant que les conditions citées à l’article 57a, alinéa 2 soient remplies,
 les personnes chargées d’exécuter la présente loi sont également autorisées à
 transmettre des informations à des autorités et à des particuliers qui ne sont
 soumis à aucune obligation particulière de garder le secret.
-Art. 57d * Acquisition d’informations
+Art. 57d *
+Acquisition d’informations
 1
 Les informations sont en principe recueillies auprès de la personne concernée dans le cadre de l’obligation de collaborer prescrite à l’article 28.
 2
 
 Si cela s’avère impossible ou non judicieux, elles peuvent être obtenues directement auprès de tiers en vertu de l’article 57e, alinéa 1.
+
+13)
+
+RS 142.20
+RSB 661.11
+15)
+RS 281.1
+16)
+RSB 842.11
+14)
+
+860.1
+
+24
+
 3
 
 Pour les informations ne pouvant pas être obtenues selon l’article 57e, alinéa
@@ -1311,36 +1268,27 @@ données relatives à des mesures de protection de l’enfant et de l’adulte
 ou à des mesures d’aide sociale,
 données relatives au ménage.
 
-Art. 57e * Obligations de renseigner et droit d’informer des tiers
+Art. 57e *
+Obligations de renseigner et droit d’informer des tiers
 1
 Les autorités et personnes ci-après sont tenues de fournir aux personnes
 chargées d’exécuter la présente loi des renseignements écrits ou oraux, y
 compris concernant des données personnelles particulièrement dignes de protection, le secret professionnel selon l’article 321 CP étant réservé:
 a
 
+les autorités du canton et des communes conformément à l’article 2 LPJA, notamment les autorités du contrôle des habitants, les autorités chargées des questions relatives aux étrangers, les autorités fiscales et les organes de police;
 b
-c
-
-les autorités du canton et des communes conformément à l’article 2
-LPJA, notamment les autorités du contrôle des habitants, les autorités
-chargées des questions relatives aux étrangers, les autorités fiscales et
-les organes de police;
 les personnes et les organisations de droit public ou de droit privé, dans la
 mesure où elles sont chargées d’accomplir des tâches publiques cantonales ou communales;
+c
 les personnes vivant en communauté domestique avec une personne qui
 perçoit ou sollicite des prestations en vertu de la présente loi ou ayant à
 son égard une obligation d’entretien ou d’assistance;
-
-25
-
-860.1
-
 d
-
 les employeurs de personnes percevant ou sollicitant des prestations en
 vertu de la présente loi;
 e
-les bailleurs louant des logements à des personnes percevant ou sollici tant des prestations en vertu de la présente loi;
+les bailleurs louant des logements à des personnes percevant ou sollicitant des prestations en vertu de la présente loi;
 f
 les institutions et les organes des assurances sociales qui exécutent des
 tâches déléguées par le canton.
@@ -1348,14 +1296,20 @@ tâches déléguées par le canton.
 Les personnes et les autorités énoncées à l’alinéa 1 sont notamment tenues
 de fournir les renseignements permettant d’examiner
 a
+b
 
 la situation financière et personnelle des bénéficiaires de prestations en
 vertu de la présente loi,
-b
 les droits de ces personnes à l’égard de tiers,
+
+25
+
+860.1
+
 c
-l’intégration de ces personnes,
 d
+
+l’intégration de ces personnes,
 l’existence d’une obligation de rembourser au sens de la présente loi.
 3
 Les personnes et les autorités énoncées à l’alinéa 1 peuvent de leur propre
@@ -1373,7 +1327,8 @@ mesures particulières ainsi que réaliser ou encourager des essais pilotes.
 Les dispositions de la LPASoc s’appliquent par analogie.
 
 3.11 Remise et publication des données *
-Art. 57g * Obligation et étendue de la remise des données
+Art. 57g *
+Obligation et étendue de la remise des données
 1
 Les organismes responsables des services sociaux et les fournisseurs de
 prestations remettent, dans le délai imparti, au service compétent de la Direction de la santé, des affaires sociales et de l’intégration toutes les données essentielles requises pour
@@ -1381,38 +1336,41 @@ a
 b
 c
 d
+e
 
 le relevé et l’analyse des prestations fournies,
 le relevé et l’analyse des besoins en prestations,
 la planification et la coordination des prestations en fonction des besoins,
 le contrôle de l’efficacité et de la qualité des prestations,
+le contrôle du respect des obligations légales.
+2
+Les données sont rendues anonymes afin d’exclure tout recoupement autre
+qu’avec les communes et les fournisseurs de prestations.
+3
+
+La responsabilité de la protection des données au sens de l’article 8, alinéa 2
+de la loi du 19 février 1986 sur la protection des données (LCPD)17) incombe au
+service compétent de la Direction de la santé, des affaires sociales et de l’intégration.
+4
+
+Le Conseil-exécutif règle les détails par voie d’ordonnance. Il peut en particulier préciser la nature et le volume des données ainsi que la date de remise.
+17)
+
+RSB 152.04
 
 860.1
 
 26
 
-e
-
-le contrôle du respect des obligations légales.
-Les données sont rendues anonymes afin d’exclure tout recoupement autre
-qu’avec les communes et les fournisseurs de prestations.
-2
-
-3
-
-La responsabilité de la protection des données au sens de l’article 8, alinéa 2
-de la loi du 19 février 1986 sur la protection des données (LCPD) 1) incombe au
-service compétent de la Direction de la santé, des affaires sociales et de l’intégration.
-4
-
-Le Conseil-exécutif règle les détails par voie d’ordonnance. Il peut en particulier préciser la nature et le volume des données ainsi que la date de remise.
-Art. 57h * Sanction
+Art. 57h *
+Sanction
 1
 Si l’organisme responsable d’un service social ou un fournisseur de prestations ne communique pas les données requises ou ne respecte pas les
 consignes en la matière, le service compétent de la Direction de la santé, des
 affaires sociales et de l’intégration perçoit de sa part un montant de 20'000
 francs au plus après un avertissement resté sans effet.
-Art. 57i * Publication des données
+Art. 57i *
+Publication des données
 1
 La Direction de la santé, des affaires sociales et de l’intégration est habilitée à
 traiter les données relevées auprès des organismes responsables des services
@@ -1429,19 +1387,11 @@ b
 des coûts.
 3
 Avant la publication, les communes se voient octroyer la possibilité de se prononcer sur le résultat du contrôle comparatif.
-Art. 57k * Système de gestion des cas
+Art. 57k *
+Système de gestion des cas
 1
 Le Conseil-exécutif peut imposer par voie d’ordonnance aux organismes responsables des services sociaux l’utilisation d’un système de gestion des cas
 approuvé par le service compétent de la Direction de la santé, des affaires sociales et de l’intégration.
-
-1)
-
-RSB 152.04
-
-27
-
-860.1
-
 2
 
 L’évaluation et l’introduction d’un système uniforme de gestion des cas se
@@ -1451,6 +1401,10 @@ sociales et de l’intégration associe activement des représentants et des rep
 
 Le système de gestion des cas doit en particulier permettre d’appliquer le modèle de données et de pilotage défini par le service compétent de la Direction
 de la santé, des affaires sociales et de l’intégration.
+
+27
+
+860.1
 
 3a Soins médicaux d’urgence *
 Art. 57l *
@@ -1477,132 +1431,33 @@ Le Conseil-exécutif règle les détails par voie d’ordonnance.
 Il définit en particulier les éléments constitutifs d’un cas extraordinaire et peut
 limiter le nombre de fournisseurs de prestations qui peuvent solliciter une garantie de participation au sens de l’alinéa 1.
 
-4 Soutien aux adultes en situation de handicap *
-4.1 Dispositions générales
-Art. 58
-Prestations *
-1
-Le soutien aux adultes en situation de handicap est régi par la LPASoc. *
-2
-
-Les prestations sont mises en place et financées en vertu de la présente loi. *
-
-3
+4…*
+4.1 … *
+Art. 58–64 *
 
 …*
 
-Art. 59–64 *
+4.2 … *
+Art. 65–66g * …
+
+4.3 … *
+Art. 67–73 *
+
+…*
+
+4.4 … *
+Art. 74–77 *
+
+…*
+
+4.4a … *
+Art. 77a *
 
 …
 
 860.1
 
 28
-
-4.2 … *
-Art. 65–66g *
-
-…
-
-4.3 Détail des prestations
-Art. 67 *
-
-Besoin de soins et de prise en charge des adultes en situation de
-handicap *
-1
-La Direction de la santé, des affaires sociales et de l’intégration met en place
-les prestations requises par les adultes ayant besoin de soins et d’une prise en
-charge en raison d’un handicap. *
-2
-
-Il s’agit notamment des prestations fournies par *
-
-a
-les centres de consultation et d’information,
-b * les institutions médico-sociales,
-c* …
-d
-les ateliers protégés,
-e
-les ateliers d’occupation et les établissements d’occupation à la journée,
-f
-les services d’assistance,
-g
-les services de transport.
-3
-…*
-Art. 68–73 *
-
-…
-
-4.4 Financement *
-Art. 74
-Rétribution des prestations *
-1
-Les prestations sont rétribuées par le canton sous forme de contributions allouées à leurs fournisseurs ou à leurs bénéficiaires. *
-2
-
-Les contributions sont octroyées par contrat ou par décision. *
-
-3–4
-
-…*
-
-Art. 74a * Contributions aux fournisseurs de prestations
-1
-Les contributions peuvent être allouées aux fournisseurs de prestations sous
-forme de subventions d’exploitation ou d’investissement. Le Conseil-exécutif
-peut édicter des prescriptions concernant les coûts pris en compte pour l’octroi
-des contributions.
-2
-
-La Direction de la santé, des affaires sociales et de l’intégration peut verser
-aux fournisseurs de prestations des contributions aux coûts de liquidation
-d’offres de prestations ou d’un plan social en cas de suppression de postes. *
-
-29
-
-860.1
-
-Art. 74b * Contributions aux bénéficiaires de prestations *
-1
-La Direction de la santé, des affaires sociales et de l’intégration peut octroyer
-des contributions à des particuliers pour leur permettre de recourir aux prestations, pour autant que celles-ci ne puissent pas être financées par des contributions personnelles des bénéficiaires, des contributions de tiers ou des subventions d’exploitation de la Direction de la santé, des affaires sociales et de
-l’intégration. *
-2
-
-Elle octroie les contributions par voie de décision après évaluation des besoins des personnes concernées.
-3
-
-a
-b
-
-Le Conseil-exécutif peut édicter des prescriptions sur
-la procédure d’évaluation des besoins et
-les coûts pris en compte pour l’octroi des contributions.
-
-Art. 74c–75a *
-
-…
-
-Art. 76
-Contributions cantonales
-1
-Le canton verse des contributions aux fournisseurs que la Direction de la santé, des affaires sociales et de l’intégration a mandatés pour fournir des prestations. *
-2
-
-Le Conseil-exécutif est seul compétent pour arrêter les dépenses correspondantes.
-3
-
-Le Conseil-exécutif peut déléguer tout ou partie de cette compétence à la Direction de la santé, des affaires sociales et de l’intégration. *
-Art. 77 *
-
-…
-
-4.4a … *
-Art. 77a *
-
-…
 
 4a … *
 4a.1 … *
@@ -1611,29 +1466,19 @@ Art. 77b *
 …
 
 4a.2 … *
-Art. 77c–77k *
-
-…
-
-860.1
-
-30
+Art. 77c–77k * …
 
 4a.3 … *
-Art. 77l–77n *
-
-…
+Art. 77l–77n * …
 
 5 Compensation des charges
-Art. 78
-Principe
+Art. 78 Principe
 1
 Dans la mesure où l'aide sociale constitue une tâche conjointe du canton et
 des communes, les dépenses correspondantes sont supportées conjointement
 par le canton et les communes par le biais de la compensation des charges
-conformément aux dispositions de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC) 1).
-Art. 79
-Charges du canton
+conformément aux dispositions de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC)18).
+Art. 79 Charges du canton
 1
 Les dépenses suivantes du canton sont admises à la compensation des
 charges: *
@@ -1655,9 +1500,16 @@ défini par la Direction de la santé, des affaires sociales et de l’intégrat
 g * les dépenses selon l’article 54b.
 2
 Le Conseil-exécutif règle les modalités de détail concernant les dépenses admissibles.
-Art. 80 *
 
-Charges des communes
+18)
+
+RSB 631.1
+
+29
+
+860.1
+
+Art. 80 * Charges des communes
 1. Principe
 1
 Les dépenses suivantes des communes sont admises à la compensation des
@@ -1666,14 +1518,6 @@ a
 l’aide matérielle accordée aux personnes dans le besoin;
 b * les dépenses imputables de traitement et de perfectionnement du personnel employé par la commune dans le domaine de l’aide sociale individuelle et pour l’accomplissement des tâches attribuées par la législation
 spéciale;
-1)
-
-RSB 631.1
-
-31
-
-860.1
-
 c
 les traitements des stagiaires employés par les services sociaux;
 d–e *
@@ -1687,7 +1531,8 @@ h * les dépenses engagées pour garantir les prétentions en remboursement;
 i * les dépenses encourues pour des soins médicaux d’urgence;
 k * les dépenses imputables engagées pour le système de gestion des cas
 défini par la Direction de la santé, des affaires sociales et de l’intégration.
-Art. 80a * 2. Prescriptions de détail
+Art. 80a *
+2. Prescriptions de détail
 1
 Le Conseil-exécutif règle par voie d’ordonnance les détails concernant les dépenses des communes admises à la compensation des charges. Il détermine
 en particulier *
@@ -1700,21 +1545,23 @@ sociales ainsi que d’autres mesures de recherche de preuves.
 2
 Il peut fixer des forfaits ou prévoir des formes de rétribution axée sur les prestations pour l'admission des frais de traitement et de perfectionnement à la
 compensation des charges.
-Art. 80b * Taxe de compensation
+Art. 80b *
+Taxe de compensation
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration peut exiger des communes n’ayant pas satisfait à l’obligation d’exploiter un service social le versement d’une taxe de compensation. *
+
+860.1
+
+30
+
 2
 
 Le montant de la taxe est calculé en fonction des dépenses engagées par le
 canton dès lors qu’il doit mettre sur pied les prestations d’un service social pour
 les habitants et habitantes de la commune concernée.
-
-860.1
-
-32
-
-Art. 80c * Sanctions contre les communes
+Art. 80c *
+Sanctions contre les communes
 1
 Si une commune ou l’organisme responsable d’un service social lui fournit,
 pour l’établissement du décompte de compensation des charges, des données
@@ -1737,11 +1584,9 @@ compensation des charges pendant la période concernée. *
 
 La préfecture prend les mesures de surveillance requises.
 
-Art. 80d–80f *
-
-…
-
-Art. 80g * Livraison de données par les communes
+Art. 80d–80f * …
+Art. 80g *
+Livraison de données par les communes
 1
 Les communes sont tenues de remettre régulièrement au service compétent
 de la Direction de la santé, des affaires sociales et de l’intégration les données
@@ -1760,19 +1605,17 @@ Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration veille à ce que les données transmises par voie électronique soient
 pseudonymisées. L’attribution des pseudonymes est du ressort exclusif de la
 commune. *
+
+31
+
+860.1
+
 4a
 
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration est habilité à utiliser systématiquement le numéro d’assuré AVS
-selon la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)1). *
-1)
-
-RS 831.10
-
-33
+selon la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)19). *
 5
-
-860.1
 
 Il traite les données avec un logiciel qu’il exploite lui-même et qui permet *
 
@@ -1791,8 +1634,7 @@ sociales et de l’intégration. *
 
 …*
 
-Art. 81
-Répartition
+Art. 81 Répartition
 1
 Le service compétent de la Direction de la santé, des affaires sociales et de
 l’intégration détermine chaque année le montant total des dépenses admises à
@@ -1801,53 +1643,46 @@ la compensation des charges pour le canton et les communes. *
 
 Le montant total des dépenses admises à la compensation des charges est
 supporté par le canton et l'ensemble des communes conformément à la LPFC.
-Art. 82
+Art. 82 Parts des communes
 1–3
 …*
-
-Parts des communes
-
 4
 
 Lorsque la part d'une commune est plus faible que le montant de ses dépenses admissibles à la compensation des charges, la Direction de la santé,
 des affaires sociales et de l’intégration rembourse la différence. Lorsque la part
 d'une commune est plus élevée que le montant de ses dépenses admissibles à
-la compensation des charges, la commune rembourse la différence à la Direction de la santé, des affaires sociales et de l’intégration. 1) *
+la compensation des charges, la commune rembourse la différence à la Direction de la santé, des affaires sociales et de l’intégration.20) *
 5
 
 Le service compétent de la Direction de la santé, des affaires sociales et de
-l’intégration notifie aux communes par voie de décision les parts dues et les différences de montant.2) *
-Art. 83
-Procédure
+l’intégration notifie aux communes par voie de décision les parts dues et les différences de montant.21) *
+19)
+
+RS 831.10
+Ancien alinéa 2
+21)
+Ancien alinéa 3
+20)
+
+860.1
+
+32
+
+Art. 83 Procédure
 1
 Le Conseil-exécutif règle les modalités de détail concernant la procédure et
 en particulier l'octroi d'avances aux communes ou au canton.
 
-1)
-2)
-
-Ancien alinéa 2
-Ancien alinéa 3
-
-860.1
-
-34
-
 6 Dispositions transitoires et dispositions finales
-Art. 84
-Dispositions d'exécution
+Art. 84 Dispositions d'exécution
 1
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 2
 
 Il peut déléguer tout ou partie de cette compétence à la Direction de la santé,
 des affaires sociales et de l’intégration. *
-Art. 85 *
-
-…
-
-Art. 86
-Dispositions transitoires
+Art. 85 * …
+Art. 86 Dispositions transitoires
 1
 Les demandes et les procédures en suspens au moment de l'entrée en vigueur de la présente loi sont traitées tant sur le fond que sur la forme en vertu
 des dispositions de la nouvelle loi.
@@ -1860,25 +1695,24 @@ tenue de rembourser.
 3
 
 Les dépenses enregistrées par le canton et les communes en 2001 sont
-prises en compte pour la compensation des charges 2002 en vertu des dispo sitions de la présente loi. Les corrections se référant à l'an 2000 sont comptabilisées selon l'ancien droit.
+prises en compte pour la compensation des charges 2002 en vertu des dispositions de la présente loi. Les corrections se référant à l'an 2000 sont comptabilisées selon l'ancien droit.
 4
 
 En attendant que les prestations de l'aide sociale institutionnelle soient fournies conformément aux dispositions de la présente loi, les dépenses y relatives
 du canton et des communes sont portées à la compensation des charges, pour
 autant qu'elles soient soumises à la répartition des charges en vertu de la législation sur les œuvres sociales au moment de l'entrée en vigueur de la présente loi. Cette disposition ne concerne pas les domaines cantonalisés.
-Art. 87
-Délais d'introduction
+Art. 87 Délais d'introduction
 1
 Les communes sont tenues d'exploiter leur propre service social ou un service tenu conjointement par plusieurs communes ou de s'affilier au service social d'une autre commune d'ici le 31 décembre 2004 au plus tard.
+
+33
+
+860.1
+
 2
 
 Les services sociaux qui ne remplissent pas les exigences de la présente loi
 ont jusqu'au 31 décembre 2004 au plus tard pour procéder aux adaptations requises.
-
-35
-
-860.1
-
 3
 
 Le Conseil-exécutif fixe par voie d'ordonnance le délai imparti aux communes
@@ -1889,8 +1723,7 @@ de la prévoyance sociale.
 Il fixe par voie d'ordonnance le délai imparti au canton et aux communes pour
 mettre sur pied les prestations de l'aide sociale institutionnelle conformément
 aux dispositions de la présente loi.
-Art. 88
-Modification d'actes législatifs
+Art. 88 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
@@ -1899,30 +1732,23 @@ Les actes législatifs suivants sont modifiés:
 4.
 5.
 
-Loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) 1)
-Loi du 6 février 1980 sur l'aide au recouvrement et les avances de contributions d'entretien pour enfants2)
+Loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS)22)
+Loi du 6 février 1980 sur l'aide au recouvrement et les avances de contributions d'entretien pour enfants23)
 Loi du 22 novembre 1989 sur la privation de liberté à des fins d'assistance
-et sur d'autres mesures de l'assistance personnelle (LPLA) 3)
+et sur d'autres mesures de l'assistance personnelle (LPLA)24)
 Loi du 21 janvier 1993 sur le régime applicable aux mineurs délinquants
-(LRM)4)
-Loi du 8 juin 1997 sur la police (LPol)5)
+(LRM)25)
+Loi du 8 juin 1997 sur la police (LPol)26)
 
-Art. 89
-Abrogation d'actes législatifs
+Art. 89 Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
 2.
 3.
 4.
-5.
-6.
-1)
-2)
-3)
-4)
 
-5)
+22)
 
 loi du 3 décembre 1961 sur les uvres sociales (LOS) (RSB 860.1),
 décret du 17 septembre 1968 concernant les dépenses de l'Etat et des
@@ -1932,25 +1758,31 @@ communes à des institutions particulières de prévoyance et d'aide sociale
 (RSB 862.2),
 ordonnance du 13 mars 1974 concernant la lutte contre l'alcoolisme (RSB
 864.11),
-ordonnance du 29 juillet 1966 sur l'encouragement de la formation de travailleurs sociaux (RSB 865.1),
-décret du 7 novembre 1972 sur la répartition des charges pour les uvres
-sociales (RSB 867.11),
+
 RSB 211.1
 RSB 213.22
 Abrogée par L du 1. 2. 2012 sur la protection de l'enfant et de l'adulte (LPEA), RSB 213.316
+25)
 Abrogée par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de pro cédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1
+26)
 RSB 551.1
+23)
+24)
 
 860.1
+5.
+6.
 7.
 
-36
+34
 
+ordonnance du 29 juillet 1966 sur l'encouragement de la formation de travailleurs sociaux (RSB 865.1),
+décret du 7 novembre 1972 sur la répartition des charges pour les uvres
+sociales (RSB 867.11),
 décret du 19 février 1962 sur les contributions des biens de bourgeoisie
 (RSB 867.21).
 
-Art. 90
-Entrée en vigueur
+Art. 90 Entrée en vigueur
 1
 La présente loi entre en vigueur le 1er janvier 2002.
 
@@ -1963,9 +1795,8 @@ global.
 12
 
 Un bonus ou malus au sens des articles 80d ss LASoc sera défini pour la
-première fois en 2014 sur la base des données des années 2012 et 2013. Il
-sera porté au décompte de compensation des charges en 2015, conformément
-à l’article 82, alinéa 3 LASoc.
+première fois en 2014 sur la base des données des années 2012 et 2013. Il sera porté au décompte de compensation des charges en 2015, conformément à
+l’article 82, alinéa 3 LASoc.
 
 Berne, le 11 juin 2001
 
@@ -1973,7 +1804,7 @@ Au nom du Grand Conseil,
 la présidente: Egger-Jenzer
 le vice-chancelier: Krähenbühl
 
-37
+35
 
 860.1
 
@@ -2243,7 +2074,7 @@ Décision
 01.02.2011
 01.02.2011
 
-38
+36
 Entrée en vigueur
 01.01.2012
 01.01.2012
@@ -2431,7 +2262,7 @@ introduit
 11-105
 11-105
 
-39
+37
 Décision
 01.02.2011
 01.02.2011
@@ -2713,7 +2544,7 @@ Décision
 16.12.2020
 16.12.2020
 
-40
+38
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -2901,7 +2732,7 @@ modifié
 21-001
 21-001
 
-41
+39
 Décision
 16.12.2020
 16.12.2020
@@ -3183,7 +3014,7 @@ Décision
 09.03.2021
 09.03.2021
 
-42
+40
 Entrée en vigueur
 01.03.2021
 01.03.2021
@@ -3330,6 +3161,476 @@ introduit
 21-001
 21-001
 21-001
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+
+41
+Décision
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+
+860.1
+Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 46 al. 2b
+Art. 46a
+Art. 46a al. 1
+Art. 46a al. 1, a
+Art. 46a al. 1, b
+Art. 46a al. 1, c
+Art. 46a1
+Art. 46c al. 1
+Art. 46c al. 2
+Art. 50g al. 4
+Art. 54
+Art. 54a
+Art. 54b
+Titre 3.9
+Art. 57a
+Art. 57b
+Art. 57c
+Art. 57d
+Art. 57e
+Titre 3.10
+Art. 57f
+Titre 3.11
+Art. 57g
+Art. 57h
+Art. 57i
+Art. 57k
+Titre 3a
+Art. 57l
+Titre 4
+Art. 58
+Art. 58 al. 1
+Art. 58 al. 2
+Art. 59
+Art. 60
+Art. 60a
+Art. 61
+Art. 62
+Art. 63
+Art. 64
+Titre 4.2
+Art. 65
+Art. 66
+Art. 66a
+Art. 66b
+
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+
+860.1
+Décision
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+
+42
+Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 66c
+Art. 66d
+Art. 66e
+Art. 66f
+Art. 66g
+Art. 67
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 67 al. 2, b
+Art. 67 al. 2, c
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Art. 71a
+Art. 72
+Art. 73
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74a al. 2
+Art. 74b
+Art. 74b al. 1
+Art. 74c
+Art. 75
+Art. 75a
+Art. 77
+Titre 4.4a
+Art. 77a
+Titre 4a
+Titre 4a.1
+Art. 77b
+Titre 4a.2
+Art. 77c
+Art. 77d
+Art. 77e
+Art. 77f
+Art. 77g
+Art. 77h
+Art. 77i
+Art. 77k
+Titre 4a.3
+Art. 77l
+Art. 77m
+Art. 77n
+
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+
+21-121
+21-121
+21-121
+21-121
 21-121
 21-121
 21-121
@@ -3403,20 +3704,20 @@ Décision
 09.03.2021
 09.03.2021
 09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
 
 860.1
 Entrée en vigueur
@@ -3450,462 +3751,20 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 46 al. 2b
-Art. 46a
-Art. 46a al. 1
-Art. 46a al. 1, a
-Art. 46a al. 1, b
-Art. 46a al. 1, c
-Art. 46a1
-Art. 46c al. 1
-Art. 46c al. 2
-Art. 50g al. 4
-Art. 54
-Art. 54a
-Art. 54b
-Titre 3.9
-Art. 57a
-Art. 57b
-Art. 57c
-Art. 57d
-Art. 57e
-Titre 3.10
-Art. 57f
-Titre 3.11
-Art. 57g
-Art. 57h
-Art. 57i
-Art. 57k
-Titre 3a
-Art. 57l
-Titre 4
-Art. 58
-Art. 58 al. 1
-Art. 58 al. 2
-Art. 59
-Art. 60
-Art. 60a
-Art. 61
-Art. 62
-Art. 63
-Art. 64
-Titre 4.2
-Art. 65
-Art. 66
-Art. 66a
-Art. 66b
-
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-titre modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-
-860.1
-Décision
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-
-44
-Entrée en vigueur
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 66c
-Art. 66d
-Art. 66e
-Art. 66f
-Art. 66g
-Art. 67
-Art. 67 al. 1
-Art. 67 al. 2
-Art. 67 al. 2, b
-Art. 67 al. 2, c
-Art. 68
-Art. 69
-Art. 70
-Art. 71
-Art. 71a
-Art. 72
-Art. 73
-Art. 74 al. 1
-Art. 74 al. 2
-Art. 74a al. 2
-Art. 74b
-Art. 74b al. 1
-Art. 74c
-Art. 75
-Art. 75a
-Art. 77
-Titre 4.4a
-Art. 77a
-Titre 4a
-Titre 4a.1
-Art. 77b
-Titre 4a.2
-Art. 77c
-Art. 77d
-Art. 77e
-Art. 77f
-Art. 77g
-Art. 77h
-Art. 77i
-Art. 77k
-Titre 4a.3
-Art. 77l
-Art. 77m
-Art. 77n
-
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-21-121
-
-45
-Décision
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-
-860.1
-Entrée en vigueur
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -3943,6 +3802,20 @@ Art. 82 al. 1
 Art. 82 al. 2
 Art. 82 al. 3
 Art. 85
+Art. 4 al. 2
+Art. 14 al. 1, b
+Art. 14 al. 1, c
+Art. 14 al. 1, d
+Art. 14 al. 1, e
+Art. 15 al. 2
+Art. 17 al. 5
+Art. 17 al. 6
+Titre 4
+Titre 4.1
+Art. 58
+Titre 4.3
+Art. 67
+Titre 4.4
 
 modifié
 abrogé
@@ -3974,6 +3847,20 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 
 21-121
 21-121
@@ -4005,10 +3892,59 @@ abrogé
 21-121
 21-121
 21-121
+23-086
+23-086
+23-086
+23-086
+23-086
+23-086
+23-086
+23-086
+23-086
+23-086
+23-086
+23-086
+23-086
+23-086
 
 860.1
+Décision
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
 
-46
+44
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 74
+Art. 74a
+Art. 74b
+Art. 76
+
+abrogé
+abrogé
+abrogé
+abrogé
+
+23-086
+23-086
+23-086
+23-086
+
+45
+
+860.1
 
 Tableau des modifications par disposition
 Elément
@@ -4017,6 +3953,7 @@ Décision
 
 Texte législatif
 Art. 3 al. 1, b
+Art. 4 al. 2
 Art. 4 al. 2
 Art. 6 al. 2
 Art. 8
@@ -4038,8 +3975,13 @@ Art. 14
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1, b
+Art. 14 al. 1, b
+Art. 14 al. 1, c
 Art. 14 al. 1, d
+Art. 14 al. 1, d
+Art. 14 al. 1, e
 Art. 14 al. 1, f
+Art. 15 al. 2
 Art. 15 al. 2
 Art. 15 al. 2
 Art. 15 al. 3
@@ -4050,16 +3992,11 @@ Art. 16 al. 3
 Art. 16 al. 4
 Art. 17
 Art. 17 al. 4
-Art. 17 al. 5
-Art. 17a
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 18 al. 3, b
-Art. 19 al. 1, a
 
 11.06.2001
 09.03.2021
 09.03.2021
+13.06.2023
 24.01.2011
 24.01.2011
 09.03.2021
@@ -4080,29 +4017,29 @@ Art. 19 al. 1, a
 16.12.2020
 09.03.2021
 09.03.2021
+13.06.2023
+13.06.2023
 09.03.2021
+13.06.2023
+13.06.2023
+24.01.2011
+16.12.2020
+09.03.2021
+13.06.2023
 24.01.2011
 16.12.2020
 09.03.2021
 24.01.2011
-16.12.2020
-09.03.2021
-24.01.2011
 24.01.2011
 24.01.2011
 24.01.2011
 16.12.2020
-09.03.2021
-09.03.2021
-01.02.2011
-01.02.2011
-09.03.2021
-09.03.2021
 
 Entrée en vigueur
 01.01.2002
 01.01.2022
 01.01.2022
+01.01.2024
 01.01.2012
 01.01.2012
 01.01.2022
@@ -4123,30 +4060,30 @@ Entrée en vigueur
 01.03.2021
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2012
+01.03.2021
+01.01.2022
+01.01.2024
 01.01.2012
 01.03.2021
 01.01.2022
 01.01.2012
-01.03.2021
-01.01.2022
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
 01.03.2021
-01.01.2022
-01.01.2022
-01.01.2012
-01.01.2012
-01.01.2022
-01.01.2022
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -4169,6 +4106,13 @@ titre modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
 modifié
 abrogé
 modifié
@@ -4176,21 +4120,14 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 introduit
 modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-abrogé
 modifié
 
 01-84
 21-121
 21-121
+23-086
 11-104
 11-104
 21-121
@@ -4211,33 +4148,40 @@ modifié
 21-001
 21-121
 21-121
+23-086
+23-086
 21-121
+23-086
+23-086
+11-104
+21-001
+21-121
+23-086
 11-104
 21-001
 21-121
 11-104
-21-001
-21-121
-11-104
 11-104
 11-104
 11-104
 21-001
-21-121
-21-121
-11-105
-11-105
-21-121
-21-121
-
-47
 
 860.1
+
+46
 
 Elément
 
 Décision
 
+Art. 17 al. 5
+Art. 17 al. 5
+Art. 17 al. 6
+Art. 17a
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 3, b
+Art. 19 al. 1, a
 Art. 19 al. 2
 Art. 19 al. 2
 Art. 19 al. 3
@@ -4274,15 +4218,15 @@ Art. 42 al. 1
 Art. 42 al. 1, b
 Art. 43
 Art. 43
-Art. 43 al. 1
-Art. 43 al. 2
-Art. 44
-Art. 44a
-Art. 44b
-Art. 45
-Art. 46
-Art. 46
 
+09.03.2021
+13.06.2023
+13.06.2023
+09.03.2021
+01.02.2011
+01.02.2011
+09.03.2021
+09.03.2021
 01.02.2012
 16.12.2020
 16.12.2020
@@ -4319,16 +4263,16 @@ Art. 46
 09.03.2021
 24.01.2011
 09.03.2021
-09.03.2021
-09.03.2021
-24.01.2011
-01.02.2011
-24.01.2011
-24.01.2011
-20.01.2009
-09.03.2021
 
 Entrée en vigueur
+01.01.2022
+01.01.2024
+01.01.2024
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2022
+01.01.2022
 01.01.2013
 01.03.2021
 01.03.2021
@@ -4365,20 +4309,20 @@ Entrée en vigueur
 01.01.2022
 01.01.2012
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2010
-01.01.2022
 
 Modification
 
 Référence ROB
 
 modifié
+abrogé
+modifié
+introduit
+modifié
+introduit
+abrogé
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -4411,18 +4355,18 @@ modifié
 introduit
 modifié
 modifié
-modifié
-modifié
-titre modifié
-abrogé
-abrogé
-modifié
-introduit
-introduit
 modifié
 modifié
 titre modifié
 
+21-121
+23-086
+23-086
+21-121
+11-105
+11-105
+21-121
+21-121
 12-47
 21-001
 21-001
@@ -4459,23 +4403,23 @@ titre modifié
 21-121
 11-104
 21-121
-21-121
-21-121
-11-104
-11-105
-11-104
-11-104
-09-78
-21-121
+
+47
 
 860.1
-
-48
 
 Elément
 
 Décision
 
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 44
+Art. 44a
+Art. 44b
+Art. 45
+Art. 46
+Art. 46
 Art. 46 al. 1
 Art. 46 al. 2
 Art. 46 al. 2a
@@ -4512,15 +4456,15 @@ Art. 50b
 Art. 50c
 Art. 50d
 Art. 50e
-Art. 50f
-Art. 50g
-Art. 50g al. 4
-Art. 50g al. 4
-Art. 52
-Art. 52 al. 1
-Art. 52 al. 1
-Art. 52 al. 2
 
+09.03.2021
+09.03.2021
+24.01.2011
+01.02.2011
+24.01.2011
+24.01.2011
+20.01.2009
+09.03.2021
 09.03.2021
 09.03.2021
 09.03.2021
@@ -4557,18 +4501,18 @@ Art. 52 al. 2
 01.02.2011
 01.02.2011
 01.02.2011
-01.02.2011
-01.02.2011
-16.12.2020
-09.03.2021
-24.01.2011
-24.01.2011
-16.12.2020
-01.02.2012
 
 Entrée en vigueur
 01.01.2022
 01.01.2022
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2010
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2022
 01.01.2022
 01.01.2010
@@ -4603,19 +4547,19 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.03.2021
-01.01.2022
-01.01.2012
-01.01.2012
-01.03.2021
-01.01.2013
 
 Modification
 
 Référence ROB
 
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+titre modifié
 modifié
 modifié
 introduit
@@ -4652,15 +4596,15 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
 
+21-121
+21-121
+11-104
+11-105
+11-104
+11-104
+09-78
+21-121
 21-121
 21-121
 21-121
@@ -4697,23 +4641,23 @@ modifié
 11-105
 11-105
 11-105
-11-105
-11-105
-21-001
-21-121
-11-104
-11-104
-21-001
-12-47
-
-49
 
 860.1
+
+48
 
 Elément
 
 Décision
 
+Art. 50f
+Art. 50g
+Art. 50g al. 4
+Art. 50g al. 4
+Art. 52
+Art. 52 al. 1
+Art. 52 al. 1
+Art. 52 al. 2
 Art. 52 al. 3
 Art. 54
 Art. 54a
@@ -4739,6 +4683,9 @@ Art. 57k
 Titre 3a
 Art. 57l
 Titre 4
+Titre 4
+Titre 4.1
+Art. 58
 Art. 58
 Art. 58 al. 1
 Art. 58 al. 1
@@ -4747,18 +4694,15 @@ Art. 58 al. 2
 Art. 58 al. 3
 Art. 59
 Art. 59 al. 1
-Art. 60
-Art. 60
-Art. 60 al. 1
-Art. 60 al. 2, a
-Art. 60 al. 2, b
-Art. 60a
-Art. 60a
-Art. 61
-Art. 61 al. 1
-Art. 62
-Art. 63
 
+01.02.2011
+01.02.2011
+16.12.2020
+09.03.2021
+24.01.2011
+24.01.2011
+16.12.2020
+01.02.2012
 24.01.2011
 09.03.2021
 09.03.2021
@@ -4784,7 +4728,10 @@ Art. 63
 09.03.2021
 09.03.2021
 09.03.2021
+13.06.2023
+13.06.2023
 09.03.2021
+13.06.2023
 01.02.2011
 09.03.2021
 01.02.2011
@@ -4792,19 +4739,16 @@ Art. 63
 01.02.2011
 09.03.2021
 16.12.2020
-01.02.2011
-09.03.2021
-16.12.2020
-16.12.2020
-16.12.2020
-01.02.2011
-09.03.2021
-09.03.2021
-16.12.2020
-09.03.2021
-09.03.2021
 
 Entrée en vigueur
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2022
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2013
 01.01.2012
 01.01.2022
 01.01.2022
@@ -4830,7 +4774,10 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
 01.01.2022
+01.01.2024
 01.01.2012
 01.01.2022
 01.01.2012
@@ -4838,22 +4785,19 @@ Entrée en vigueur
 01.01.2012
 01.01.2022
 01.03.2021
-01.01.2012
-01.01.2022
-01.03.2021
-01.03.2021
-01.03.2021
-01.01.2012
-01.01.2022
-01.01.2022
-01.03.2021
-01.01.2022
-01.01.2022
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
 modifié
 titre modifié
 introduit
@@ -4879,7 +4823,10 @@ introduit
 introduit
 introduit
 modifié
+abrogé
+abrogé
 titre modifié
+abrogé
 modifié
 modifié
 modifié
@@ -4887,18 +4834,15 @@ modifié
 abrogé
 abrogé
 modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
 
+11-105
+11-105
+21-001
+21-121
+11-104
+11-104
+21-001
+12-47
 11-104
 21-121
 21-121
@@ -4924,7 +4868,10 @@ abrogé
 21-121
 21-121
 21-121
+23-086
+23-086
 21-121
+23-086
 11-105
 21-121
 11-105
@@ -4932,26 +4879,26 @@ abrogé
 11-105
 21-121
 21-001
-11-105
-21-121
-21-001
-21-001
-21-001
-11-105
-21-121
-21-121
-21-001
-21-121
-21-121
+
+49
 
 860.1
-
-50
 
 Elément
 
 Décision
 
+Art. 60
+Art. 60
+Art. 60 al. 1
+Art. 60 al. 2, a
+Art. 60 al. 2, b
+Art. 60a
+Art. 60a
+Art. 61
+Art. 61 al. 1
+Art. 62
+Art. 63
 Art. 63 al. 1
 Art. 63 al. 2
 Art. 63 al. 3
@@ -4985,18 +4932,18 @@ Art. 66d al. 1
 Art. 66e
 Art. 66e
 Art. 66e al. 1
-Art. 66e al. 2
-Art. 66e al. 3
-Art. 66f
-Art. 66f
-Art. 66f al. 1
-Art. 66g
-Art. 66g
-Art. 66g al. 1
-Art. 66g al. 2
-Art. 67
-Art. 67
 
+01.02.2011
+09.03.2021
+16.12.2020
+16.12.2020
+16.12.2020
+01.02.2011
+09.03.2021
+09.03.2021
+16.12.2020
+09.03.2021
+09.03.2021
 09.09.2015
 09.09.2015
 13.06.2013
@@ -5030,19 +4977,19 @@ Art. 67
 24.01.2011
 09.03.2021
 16.12.2020
-16.12.2020
-16.12.2020
-24.01.2011
-09.03.2021
-16.12.2020
-24.01.2011
-09.03.2021
-16.12.2020
-16.12.2020
-01.02.2011
-09.03.2021
 
 Entrée en vigueur
+01.01.2012
+01.01.2022
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2012
+01.01.2022
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2022
 01.01.2017
 01.01.2017
 01.01.2014
@@ -5076,23 +5023,23 @@ Entrée en vigueur
 01.01.2012
 01.01.2022
 01.03.2021
-01.03.2021
-01.03.2021
-01.01.2012
-01.01.2022
-01.03.2021
-01.01.2012
-01.01.2022
-01.03.2021
-01.03.2021
-01.01.2012
-01.01.2022
 
 Modification
 
 Référence ROB
 
 modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+modifié
 modifié
 modifié
 abrogé
@@ -5125,18 +5072,18 @@ modifié
 introduit
 abrogé
 modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-titre modifié
 
+11-105
+21-121
+21-001
+21-001
+21-001
+11-105
+21-121
+21-121
+21-001
+21-121
+21-121
 16-079
 16-079
 13-89
@@ -5170,26 +5117,28 @@ titre modifié
 11-104
 21-121
 21-001
-21-001
-21-001
-11-104
-21-121
-21-001
-11-104
-21-121
-21-001
-21-001
-11-105
-21-121
-
-51
 
 860.1
+
+50
 
 Elément
 
 Décision
 
+Art. 66e al. 2
+Art. 66e al. 3
+Art. 66f
+Art. 66f
+Art. 66f al. 1
+Art. 66g
+Art. 66g
+Art. 66g al. 1
+Art. 66g al. 2
+Titre 4.3
+Art. 67
+Art. 67
+Art. 67
 Art. 67 al. 1
 Art. 67 al. 1
 Art. 67 al. 2
@@ -5217,24 +5166,24 @@ Art. 72 al. 1
 Art. 73
 Art. 73 al. 1
 Titre 4.4
+Titre 4.4
+Art. 74
 Art. 74
 Art. 74 al. 1
-Art. 74 al. 1
-Art. 74 al. 2
-Art. 74 al. 3
-Art. 74 al. 3
-Art. 74 al. 4
-Art. 74 al. 4
-Art. 74a
-Art. 74a al. 2
-Art. 74a al. 2
-Art. 74b
-Art. 74b
-Art. 74b al. 1
-Art. 74b al. 1
-Art. 74c
-Art. 74c
 
+16.12.2020
+16.12.2020
+24.01.2011
+09.03.2021
+16.12.2020
+24.01.2011
+09.03.2021
+16.12.2020
+16.12.2020
+13.06.2023
+01.02.2011
+09.03.2021
+13.06.2023
 16.12.2020
 09.03.2021
 09.03.2021
@@ -5262,25 +5211,25 @@ Art. 74c
 09.03.2021
 16.12.2020
 01.02.2011
+13.06.2023
 01.02.2011
+13.06.2023
 01.02.2011
-09.03.2021
-09.03.2021
-05.06.2005
-01.02.2011
-05.06.2005
-01.02.2011
-01.02.2011
-16.12.2020
-09.03.2021
-01.02.2011
-09.03.2021
-16.12.2020
-09.03.2021
-01.02.2011
-09.03.2021
 
 Entrée en vigueur
+01.03.2021
+01.03.2021
+01.01.2012
+01.01.2022
+01.03.2021
+01.01.2012
+01.01.2022
+01.03.2021
+01.03.2021
+01.01.2024
+01.01.2012
+01.01.2022
+01.01.2024
 01.03.2021
 01.01.2022
 01.01.2022
@@ -5308,23 +5257,10 @@ Entrée en vigueur
 01.01.2022
 01.03.2021
 01.01.2012
+01.01.2024
 01.01.2012
+01.01.2024
 01.01.2012
-01.01.2022
-01.01.2022
-01.01.2006
-01.01.2012
-01.01.2006
-01.01.2012
-01.01.2012
-01.03.2021
-01.01.2022
-01.01.2012
-01.01.2022
-01.03.2021
-01.01.2022
-01.01.2012
-01.01.2022
 
 Modification
 
@@ -5332,11 +5268,7 @@ Référence ROB
 
 modifié
 modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
+introduit
 abrogé
 modifié
 introduit
@@ -5344,37 +5276,54 @@ abrogé
 modifié
 modifié
 abrogé
-modifié
-modifié
-abrogé
-modifié
-introduit
-introduit
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
 modifié
 titre modifié
+abrogé
 modifié
 modifié
 modifié
 modifié
 abrogé
+abrogé
 modifié
 abrogé
-introduit
-modifié
 modifié
 introduit
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+abrogé
 titre modifié
-modifié
-modifié
-introduit
 abrogé
+modifié
 
+21-001
+21-001
+11-104
+21-121
+21-001
+11-104
+21-121
+21-001
+21-001
+23-086
+11-105
+21-121
+23-086
 21-001
 21-121
 21-121
@@ -5402,38 +5351,43 @@ abrogé
 21-121
 21-001
 11-105
+23-086
 11-105
+23-086
 11-105
-21-121
-21-121
-05-106
-11-105
-05-106
-11-105
-11-105
-21-001
-21-121
-11-105
-21-121
-21-001
-21-121
-11-105
-21-121
+
+51
 
 860.1
-
-52
 
 Elément
 
 Décision
 
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74 al. 3
+Art. 74 al. 3
+Art. 74 al. 4
+Art. 74 al. 4
+Art. 74a
+Art. 74a
+Art. 74a al. 2
+Art. 74a al. 2
+Art. 74b
+Art. 74b
+Art. 74b
+Art. 74b al. 1
+Art. 74b al. 1
+Art. 74c
+Art. 74c
 Art. 74c al. 1
 Art. 75
 Art. 75 al. 1
 Art. 75a
 Art. 75a
 Art. 75a al. 1
+Art. 76
 Art. 76 al. 1
 Art. 76 al. 3
 Art. 77
@@ -5454,6 +5408,200 @@ Art. 77c
 Art. 77c
 Art. 77d
 Art. 77d
+
+09.03.2021
+09.03.2021
+05.06.2005
+01.02.2011
+05.06.2005
+01.02.2011
+01.02.2011
+13.06.2023
+16.12.2020
+09.03.2021
+01.02.2011
+09.03.2021
+13.06.2023
+16.12.2020
+09.03.2021
+01.02.2011
+09.03.2021
+16.12.2020
+09.03.2021
+01.02.2011
+01.02.2011
+09.03.2021
+16.12.2020
+13.06.2023
+16.12.2020
+16.12.2020
+09.03.2021
+24.01.2011
+09.03.2021
+24.01.2011
+09.03.2021
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+16.12.2020
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+
+Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2006
+01.01.2012
+01.01.2006
+01.01.2012
+01.01.2012
+01.01.2024
+01.03.2021
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2024
+01.03.2021
+01.01.2022
+01.01.2012
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2022
+01.03.2021
+01.01.2024
+01.03.2021
+01.03.2021
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.03.2021
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+introduit
+abrogé
+modifié
+modifié
+introduit
+titre modifié
+abrogé
+modifié
+modifié
+introduit
+abrogé
+modifié
+abrogé
+modifié
+introduit
+abrogé
+modifié
+abrogé
+modifié
+modifié
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+modifié
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+
+21-121
+21-121
+05-106
+11-105
+05-106
+11-105
+11-105
+23-086
+21-001
+21-121
+11-105
+21-121
+23-086
+21-001
+21-121
+11-105
+21-121
+21-001
+21-121
+11-105
+11-105
+21-121
+21-001
+23-086
+21-001
+21-001
+21-121
+11-104
+21-121
+11-104
+21-121
+13-89
+21-121
+13-89
+21-121
+13-89
+21-121
+21-001
+13-89
+21-121
+13-89
+21-121
+13-89
+21-121
+
+860.1
+
+52
+
+Elément
+
+Décision
+
 Art. 77e
 Art. 77e
 Art. 77e al. 1
@@ -5472,200 +5620,6 @@ Art. 77i
 Art. 77i al. 1
 Art. 77k
 Art. 77k
-
-16.12.2020
-09.03.2021
-01.02.2011
-01.02.2011
-09.03.2021
-16.12.2020
-16.12.2020
-16.12.2020
-09.03.2021
-24.01.2011
-09.03.2021
-24.01.2011
-09.03.2021
-13.06.2013
-09.03.2021
-13.06.2013
-09.03.2021
-13.06.2013
-09.03.2021
-16.12.2020
-13.06.2013
-09.03.2021
-13.06.2013
-09.03.2021
-13.06.2013
-09.03.2021
-13.06.2013
-09.03.2021
-16.12.2020
-13.06.2013
-09.03.2021
-16.12.2020
-16.12.2020
-16.12.2020
-13.06.2013
-09.03.2021
-13.06.2013
-09.03.2021
-16.12.2020
-13.06.2013
-09.03.2021
-16.12.2020
-13.06.2013
-09.03.2021
-
-Entrée en vigueur
-01.03.2021
-01.01.2022
-01.01.2012
-01.01.2012
-01.01.2022
-01.03.2021
-01.03.2021
-01.03.2021
-01.01.2022
-01.01.2012
-01.01.2022
-01.01.2012
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.03.2021
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.03.2021
-01.01.2014
-01.01.2022
-01.03.2021
-01.03.2021
-01.03.2021
-01.01.2014
-01.01.2022
-01.01.2014
-01.01.2022
-01.03.2021
-01.01.2014
-01.01.2022
-01.03.2021
-01.01.2014
-01.01.2022
-
-Modification
-
-Référence ROB
-
-modifié
-abrogé
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-modifié
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-introduit
-abrogé
-introduit
-abrogé
-modifié
-introduit
-abrogé
-modifié
-introduit
-abrogé
-
-21-001
-21-121
-11-105
-11-105
-21-121
-21-001
-21-001
-21-001
-21-121
-11-104
-21-121
-11-104
-21-121
-13-89
-21-121
-13-89
-21-121
-13-89
-21-121
-21-001
-13-89
-21-121
-13-89
-21-121
-13-89
-21-121
-13-89
-21-121
-21-001
-13-89
-21-121
-21-001
-21-001
-21-001
-13-89
-21-121
-13-89
-21-121
-21-001
-13-89
-21-121
-21-001
-13-89
-21-121
-
-53
-
-860.1
-
-Elément
-
-Décision
-
 Art. 77k al. 1
 Titre 4a.3
 Titre 4a.3
@@ -5692,25 +5646,25 @@ Art. 80 al. 1, d
 Art. 80 al. 1, d
 Art. 80 al. 1, d1
 Art. 80 al. 1, d1
-Art. 80 al. 1, e
-Art. 80 al. 1, h
-Art. 80 al. 1, i
-Art. 80 al. 1, k
-Art. 80a
-Art. 80a al. 1
-Art. 80a al. 1, b
-Art. 80b
-Art. 80b al. 1
-Art. 80c
-Art. 80c al. 1
-Art. 80c al. 2
-Art. 80d
-Art. 80d
-Art. 80d al. 1
-Art. 80e
-Art. 80e
-Art. 80e al. 3
 
+13.06.2013
+09.03.2021
+16.12.2020
+13.06.2013
+09.03.2021
+16.12.2020
+16.12.2020
+16.12.2020
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+16.12.2020
+13.06.2013
+09.03.2021
+16.12.2020
+13.06.2013
+09.03.2021
 16.12.2020
 13.06.2013
 09.03.2021
@@ -5737,26 +5691,26 @@ Art. 80e al. 3
 09.03.2021
 03.12.2019
 09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-09.03.2021
-01.02.2011
-09.03.2021
-09.03.2021
-01.02.2011
-16.12.2020
-01.02.2011
-16.12.2020
-16.12.2020
-01.02.2011
-09.03.2021
-16.12.2020
-01.02.2011
-09.03.2021
-16.12.2020
 
 Entrée en vigueur
+01.01.2014
+01.01.2022
+01.03.2021
+01.01.2014
+01.01.2022
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.03.2021
+01.01.2014
+01.01.2022
+01.03.2021
+01.01.2014
+01.01.2022
 01.03.2021
 01.01.2014
 01.01.2022
@@ -5783,29 +5737,29 @@ Entrée en vigueur
 01.01.2022
 01.07.2020
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2012
-01.01.2022
-01.01.2022
-01.01.2012
-01.03.2021
-01.01.2012
-01.03.2021
-01.03.2021
-01.01.2012
-01.01.2022
-01.03.2021
-01.01.2012
-01.01.2022
-01.03.2021
 
 Modification
 
 Référence ROB
 
+introduit
+abrogé
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+abrogé
+modifié
+introduit
+abrogé
+modifié
+introduit
+abrogé
 modifié
 introduit
 abrogé
@@ -5832,25 +5786,25 @@ modifié
 abrogé
 introduit
 abrogé
-abrogé
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-abrogé
-modifié
-introduit
-abrogé
-modifié
 
+13-89
+21-121
+21-001
+13-89
+21-121
+21-001
+21-001
+21-001
+13-89
+21-121
+13-89
+21-121
+21-001
+13-89
+21-121
+21-001
+13-89
+21-121
 21-001
 13-89
 21-121
@@ -5877,33 +5831,33 @@ modifié
 21-121
 20-053
 21-121
-21-121
-21-121
-21-121
-21-121
-11-105
-21-121
-21-121
-11-105
-21-001
-11-105
-21-001
-21-001
-11-105
-21-121
-21-001
-11-105
-21-121
-21-001
+
+53
 
 860.1
-
-54
 
 Elément
 
 Décision
 
+Art. 80 al. 1, e
+Art. 80 al. 1, h
+Art. 80 al. 1, i
+Art. 80 al. 1, k
+Art. 80a
+Art. 80a al. 1
+Art. 80a al. 1, b
+Art. 80b
+Art. 80b al. 1
+Art. 80c
+Art. 80c al. 1
+Art. 80c al. 2
+Art. 80d
+Art. 80d
+Art. 80d al. 1
+Art. 80e
+Art. 80e
+Art. 80e al. 3
 Art. 80f
 Art. 80f
 Art. 80f al. 4
@@ -5930,11 +5884,25 @@ Art. 82 al. 3
 Art. 82 al. 4
 Art. 82 al. 5
 Art. 84 al. 2
-Art. 85
-Art. 85 al. 1
-Titre T1
-Art. T1-1
 
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+01.02.2011
+09.03.2021
+09.03.2021
+01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
+16.12.2020
+01.02.2011
+09.03.2021
+16.12.2020
+01.02.2011
+09.03.2021
+16.12.2020
 01.02.2011
 09.03.2021
 16.12.2020
@@ -5961,12 +5929,26 @@ Art. T1-1
 16.12.2020
 16.12.2020
 16.12.2020
-09.03.2021
-14.12.2004
-01.02.2011
-01.02.2011
 
 Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.01.2012
+01.01.2022
+01.03.2021
+01.01.2012
+01.01.2022
+01.03.2021
 01.01.2012
 01.01.2022
 01.03.2021
@@ -5993,15 +5975,29 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
-01.01.2022
-01.01.2007
-01.01.2012
-01.01.2012
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+modifié
+introduit
+abrogé
+modifié
 introduit
 abrogé
 modifié
@@ -6028,11 +6024,25 @@ abrogé
 modifié
 modifié
 modifié
-abrogé
-modifié
-introduit
-introduit
 
+21-121
+21-121
+21-121
+21-121
+11-105
+21-121
+21-121
+11-105
+21-001
+11-105
+21-001
+21-001
+11-105
+21-121
+21-001
+11-105
+21-121
+21-001
 11-105
 21-121
 21-001
@@ -6059,6 +6069,40 @@ introduit
 21-001
 21-001
 21-001
+
+860.1
+
+54
+
+Elément
+
+Décision
+
+Art. 85
+Art. 85 al. 1
+Titre T1
+Art. T1-1
+
+09.03.2021
+14.12.2004
+01.02.2011
+01.02.2011
+
+Entrée en vigueur
+01.01.2022
+01.01.2007
+01.01.2012
+01.01.2012
+
+Modification
+
+Référence ROB
+
+abrogé
+modifié
+introduit
+introduit
+
 21-121
 06-129
 11-105
