@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2023-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5393/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.10.2023)
+Vom 25.05.2004 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -103,7 +103,7 @@ beschliesst:
   -  Verfügungen im Bereich der Spitalaufenthalte nach der Gesetzgebung über die Krankenversicherung;
   -  Verfügungen betreffend den ärztlichen Nachweis für eine einwandfreie Berufsausübung von Gesundheitsfachpersonen mit vollendetem 75. Altersjahr;
   -  Verfügungen im Zusammenhang mit dem Umgang mit Patientendokumentationen bei Berufsaufgabe und im Todesfall;
-  -  Verfügungen nach der Epidemiengesetzgebung entsprechend den Zuständigkeiten gemäss der Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung (kantonale Epidemienverordnung, V EpG) vom 30. April 2019[^6]; Leichenpässe werden aufgrund des Sterbeortes vom Vorsteher oder der Vorsteherin des Oberamtes oder deren bezeichneter Stellvertretung ausgestellt;
+  -  Verfügungen nach der Epidemiengesetzgebung entsprechend den Zuständigkeiten gemäss der Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung (kantonale Epidemienverordnung, V EpG) vom 30. April 2019[^6];
   -  Bewilligungen von Methadonprogrammen;
   -  Bewilligungen für ärztliche Verschreibung von Heroin;
   -  …
@@ -125,7 +125,7 @@ beschliesst:
   -  Massnahmen im Zusammenhang mit Bewilligungsentzugs- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
   -  Verfügungen über Zulassungsentzugs- und Disziplinarverfahren gemäss der Krankenversicherungsgesetzgebung;
   -  Genehmigungsentscheide betreffend kommunale Reglemente in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
-  -  Verfügungen und Anordnungen im Zusammenhang mit Aufsichtsbeschwerden im Bereich des Kindes- und Erwachsenenschutzes;
+  -  Verfügungen und Anordnungen im Zusammenhang mit Aufsichtsbeschwerden und Ausstandsbegehren im Bereich des Kindes- und Erwachsenenschutzes;
   -  Beschwerdeentscheide im Bereich des Notfalldienstes;
   -  Beschwerdeentscheide in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
   -  Beschwerdeentscheide im Bereich der Ausbildungsverpflichtung in Spitälern, Heimen und bei der Spitex;
@@ -179,7 +179,7 @@ beschliesst:
   -  den Kindes- und Erwachsenenschutz.
 - j)\* vom Vorsteher oder von der Vorsteherin des Oberamtes Verfügungen und Anordnungen nach der Gesetzgebung über
   -  die Alimentenbevorschussung und das Alimenteninkasso;
-  -  Miete und Pacht;
+  -  ...
   -  …
   -  Vollstreckungen;
   -  …
@@ -298,6 +298,8 @@ beschliesst:
   -  das Bürgerrecht; diese Verrichtungen können auch vom Leiter oder von der Leiterin Bürgerrecht unterzeichnet werden;
   -  den Zivilstand und das Zivilstandswesen; diese Verrichtungen können auch vom Leiter oder von der Leiterin Zivilstand oder dem Zivilstandsinspektor oder der Zivilstandsinspektorin unterzeichnet werden.
   -  Bestattungswesen; diese Verrichtungen können auch vom Leiter oder der Leiterin Gemeindeorganisation unterzeichnet werden.
+- h)\* vom zuständigen Zivilstandsbeamten oder der zuständigen Zivilstandsbeamtin:
+  -  Leichenpässe.
 
 ### 2.2.6. Geschäftskreis der Staatskanzlei\*
 
@@ -610,6 +612,10 @@ GS 99, 156
 | 06.06.2023 | 01.10.2023 | § 4 Abs. 1, c<sup>ter</sup>), 2. | eingefügt | GS 2023, 20 |
 | 06.06.2023 | 01.10.2023 | § 4 Abs. 1, d), 3. | geändert | GS 2023, 20 |
 | 06.06.2023 | 01.10.2023 | § 4 Abs. 1, g), 9<sup>ter</sup>. | geändert | GS 2023, 20 |
+| 26.09.2023 | 01.01.2024 | § 4 Abs. 1, c), 2. | geändert | GS 2023, 43 |
+| 26.09.2023 | 01.01.2024 | § 4 Abs. 1, d), 1<sup>quinquies</sup>. | geändert | GS 2023, 43 |
+| 26.09.2023 | 01.01.2024 | § 4 Abs. 1, j), 2. | geändert | GS 2023, 43 |
+| 26.09.2023 | 01.01.2024 | § 7 Abs. 1, h) | eingefügt | GS 2023, 43 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -646,6 +652,7 @@ GS 99, 156
 | § 4 Abs. 1, c), 1<sup>ter</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, c), 2. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
 | § 4 Abs. 1, c), 2. | 19.10.2020 | 19.10.2020 | geändert | GS 2020, 59 |
+| § 4 Abs. 1, c), 2. | 26.09.2023 | 01.01.2024 | geändert | GS 2023, 43 |
 | § 4 Abs. 1, c), 5. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, c<sup>bis</sup>) | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
@@ -660,6 +667,7 @@ GS 99, 156
 | § 4 Abs. 1, d), 1<sup>ter</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 1<sup>quater</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 1<sup>quinquies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>quinquies</sup>. | 26.09.2023 | 01.01.2024 | geändert | GS 2023, 43 |
 | § 4 Abs. 1, d), 1<sup>sexies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 1<sup>septies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 1<sup>octies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
@@ -779,6 +787,7 @@ GS 99, 156
 | § 4 Abs. 1, j) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, j), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, j), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, j), 2. | 26.09.2023 | 01.01.2024 | geändert | GS 2023, 43 |
 | § 4 Abs. 1, j), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, j), 3. | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 4 Abs. 1, j), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
@@ -887,6 +896,7 @@ GS 99, 156
 | § 7 Abs. 1, g), 3. | 06.06.2006 | 01.08.2006 | eingefügt | - |
 | § 7 Abs. 1, g), 3. | 23.02.2021 | 01.05.2021 | geändert | GS 2021, 9 |
 | § 7 Abs. 1, g), 4. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 7 Abs. 1, h) | 26.09.2023 | 01.01.2024 | eingefügt | GS 2023, 43 |
 | Titel 2.2.6. | 28.09.2010 | 01.01.2011 | eingefügt | - |
 | § 7<sup>bis</sup> | 28.09.2010 | 01.01.2011 | eingefügt | - |
 | § 7<sup>bis</sup> Abs. 1, e) | 21.03.2011 | 01.01.2011 | eingefügt | GS 2011,11 |
