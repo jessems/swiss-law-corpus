@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.2"
 title: "Direktionsverordnung über die Berechtigungen der Direktion für Inneres und Justiz für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215427/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33622"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ format: "pdf"
 Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de l'intérieur et de la justice (FDP OD DIJ)
-du 24.09.2021 (état au 01.05.2022)
+du 24.09.2021 (état au 01.01.2024)
 
 La Direction de l'intérieur et de la justice du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
 personnelles (LFDP)1), l'article 18, alinéa 1 de l'ordonnance du 20 janvier 2021
-sur la plateforme des systèmes des registres communaux (O GERES) 2) et l'article 11, alinéa 1 de l'ordonnance du 20 janvier 2021 sur le système de gestion
+sur la plateforme des systèmes des registres communaux (O GERES)2) et l'article 11, alinéa 1 de l'ordonnance du 20 janvier 2021 sur le système de gestion
 centrale des personnes (O GCP)3),
 arrête:
 Art. 1
@@ -97,12 +97,14 @@ Décision
 20.12.2021
 20.12.2021
 31.03.2022
+04.12.2023
 
 Entrée en vigueur
 01.11.2021
 01.02.2022
 01.02.2022
 01.05.2022
+01.01.2024
 
 Elément
 
@@ -114,8 +116,10 @@ Texte législatif
 Annexe 1
 Annexe 2
 Annexe 1
+Annexe 1
 
 première version
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -124,6 +128,7 @@ Contenu modifié
 22-001
 22-001
 22-032
+23-110
 
 152.053.2
 
@@ -137,17 +142,20 @@ Décision
 Texte législatif
 Annexe 1
 Annexe 1
+Annexe 1
 Annexe 2
 
 24.09.2021
 20.12.2021
 31.03.2022
+04.12.2023
 20.12.2021
 
 Entrée en vigueur
 01.11.2021
 01.02.2022
 01.05.2022
+01.01.2024
 01.02.2022
 
 Modification
@@ -158,10 +166,12 @@ première version
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 21-083
 22-001
 22-032
+23-110
 22-001
 
 Profils et fonctionnalités GERES
@@ -247,7 +257,7 @@ Profil de base
 Annexe 1 à l’article 2, alinéa 2, lettre a
 152.053.2-A1
 
-(état au 01.05.2022)
+(état au 01.01.2024)
 
 Réglementation de la DIJ des droits d’accès à la plateforme GERES
 
@@ -420,7 +430,19 @@ Profil de base
 Relation d'annonce (établissement, séjour, autre
 domicile)
 
+toutes
+
 tous
+
+tous
+
+tous
+
+toutes
+
+active
+s,
+parties
 
 tous
 
@@ -434,7 +456,19 @@ de modifier notamment les noms et les coordonnées.
 l’intermédiaire de l’interface de la plateforme (sedex) en vue de la mise à jour des dossiers personnels lors de changements (emménagement,
 mariage, déménagement, etc.)
 - Développement, maintenance, exploitation et assistance technique:
-DV Bern SA (voir ch. 2.3.1)
+DV Bern SA
+2.2.2 Plateforme de processus DIJ – EVOK
+- Accès aux données personnelles par l’intermédiaire du service web de GERES en vue de la
+production de dossiers personnels complets sur
+le portail clientèle de l’OAS (service clientèle en
+ligne).
+- Développement, maintenance, exploitation et assistance technique:
+- o Plateforme de processus: Zinitrionic
+- o Service clientèle en ligne: Nexplore
+
+X
+
+X
 
 X
 
@@ -458,7 +492,11 @@ X
 
 canton
 
-toutes
+5
+
+canton
+
+tous
 
 Art. 14 LCPD, accès aux données des personnes
 bloquées
@@ -995,11 +1033,13 @@ Date de la version
 14.09.2021
 01.02.2022
 01.05.2022
+01.01.2024
 
 Date de l’avis
 14.09.2021
 09.12.2021
 31.03.2022
+20,11.2023
 
 X
 
