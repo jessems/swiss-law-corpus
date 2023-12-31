@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/165"
 title: "Ordinanza dell' 11 marzo 2016 sulla requisizione di impianti di protezione e letti per affrontare situazioni d'emergenza nel settore dell'asilo (OReq)"
 short: "OReq"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/165/20190401/it/xml/fedlex-data-admin-ch-eli-cc-2016-165-20190401-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/165/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-165-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,15 @@ Ordinanza <br>sulla requisizione di impianti di protezione e letti per<br>affron
 
 (OReq)
 
-dell’11 marzo 2016 (Stato 1° aprile 2019) (Stato 1° aprile 2019)
+dell’11 marzo 2016 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 75 capoverso 1 della legge federale 4 ottobre 2002[^1] sulla protezione della popolazione e sulla protezione civile del (LPPC),
+vista la legge federale del 20 dicembre 2019[^1] sulla protezione della popolazione e sulla protezione civile (LPPC),[^2]
 
-ordina:
+###### Art. 1[^3] Oggetto
 
-###### Art. 1 Oggetto
-
-La presente ordinanza disciplina la requisizione di impianti di protezione secondo l’articolo 50 LPPC e di letti in rifugi pubblici secondo l’articolo 46 capoverso 3 LPPC da parte di Confederazione e dei Cantoni per affrontare situazioni d’emergenza nel settore dell’asilo.
+La presente ordinanza disciplina la requisizione di impianti di protezione di cui all’articolo 67 LPPC e di letti in rifugi pubblici secondo l’articolo 61 capoverso 3 LPPC da parte della Confederazione e dei Cantoni per affrontare situazioni d’emergenza nel settore dell’asilo.
 
 ###### Art. 2 Requisizione
 
@@ -47,7 +45,7 @@ Gli impianti di protezione e i letti possono essere requisiti se:
 
 - a. sussiste una situazione d’emergenza nel settore dell’asilo;
 - b. non sono disponibili o non possono essere resi disponibili in tempo utile altri alloggi a condizioni accettabili;
-- c. dei militi di protezione civile sono chiamati in servizio per far fronte a una situazione d’emergenza nel settore dell’asilo in virtù dell’articolo 27 capoverso 1 lettera a o al capoverso 2 lettera a LPPC;
+- c.[^4] dei militi di protezione civile sono impiegati per far fronte a una situazione d’emergenza nel settore dell’asilo in virtù dell’articolo 46 capoversi 1 lettera a o 2 LPPC; e
 - d. gli impianti di protezione e i letti non sono forzatamente indispensabili alla protezione civile.
 
 <sup>2</sup> Non possono essere requisiti impianti di protezione e letti necessari all’esercito per l’adempimento dei suoi compiti.
@@ -126,13 +124,20 @@ I ricorsi contro decisioni dell’UFPP emanate in relazione alla requisizione no
 
 <sup>1</sup> In caso di danneggiamento o di perdita totale dell’impianto di protezione o dei letti, l’UFPP o l’ufficio cantonale responsabile della protezione civile decide in merito alle pretese di risarcimento.
 
-<sup>2</sup> Per quanto concerne la prescrizione di pretese di risarcimento secondo il capoverso 1 si applicano le disposizioni di cui all’articolo 65 capoversi 1 e 4 LPPC.
+<sup>2</sup> Per quanto concerne la prescrizione di pretese di risarcimento secondo il capoverso 1 si applicano le disposizioni di cui all’articolo 83 capoversi 1 e 4 LPPC.[^5]
 
 ###### Art. 13 Entrata in vigore e durata di validità
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° aprile 2016 con effetto sino al 31 marzo 2019.
 
-<sup>2</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2023.[^2]
+<sup>2</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2023.[^6]
+
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2025.[^7]
 
 [^1]: RS 520.1
-[^2]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 887).
+[^2]: Nuovo testo giusta il n. I dell’O del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 541).
+[^3]: Nuovo testo giusta il n. I dell’O del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 541).
+[^4]: Nuovo testo giusta il n. I dell’O del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 541).
+[^5]: Nuovo testo giusta il n. I dell’O del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 541).
+[^6]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 887).
+[^7]: Introdotto dal n. I dell’O del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 541).
