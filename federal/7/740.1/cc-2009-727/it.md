@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/727"
 title: "Legge federale del 19 dicembre 2008 concernente il trasferimento dalla strada alla ferrovia del traffico merci pesante attraverso le Alpi (Legge sul trasferimento del traffico merci, LTrasf)"
 short: "LTrasf"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-727-20220101-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2009-727-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente il trasferimento dalla strada <br>alla ferrovia de
 
 (Legge sul trasferimento del traffico merci, LTrasf)
 
-del 19 dicembre 2008 (Stato 1° gennaio 2022)
+del 19 dicembre 2008 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -83,13 +83,15 @@ Nei cinque anni successivi a un aumento dell’aliquota massima, il Consiglio fe
 
 I proventi netti della borsa dei transiti alpini sono utilizzati in particolare per le misure destinate a conseguire l’obiettivo del trasferimento.
 
-###### Art. 8 Promovimento del trasporto di merci per ferrovia
+###### Art. 8[^5] Promovimento del trasporto di merci per ferrovia
 
-<sup>1</sup> Per il raggiungimento dell’obiettivo di trasferimento, la Confederazione può adottare misure di promovimento. In tale ambito è promosso in primo luogo il traffico combinato non accompagnato su lunghe distanze. Tali misure non possono avere effetti discriminatori nei confronti delle imprese di trasporto svizzere o estere nel traffico merci.
+<sup>1</sup> Per il raggiungimento dell’obiettivo di trasferimento, la Confederazione può adottare misure di promovimento. In tale ambito è promosso in primo luogo il traffico combinato non accompagnato. Tali misure non possono avere effetti discriminatori nei confronti delle imprese di trasporto svizzere o estere nel traffico merci.
 
-<sup>2</sup> L’importo dell’indennità media per invio trasportato deve ridursi di anno in anno. ...[^5]
+<sup>2</sup> Nel traffico combinato non accompagnato l’importo dell’indennità media per invio trasportato si riduce di anno in anno.
 
-<sup>3</sup> Il traffico combinato accompagnato (strada viaggiante) può essere promosso solo a titolo complementare rispetto al traffico combinato non accompagnato.
+<sup>3</sup> Il traffico combinato accompagnato (strada viaggiante) può essere promosso sino alla fine del 2028.
+
+<sup>4</sup> Nell’anno successivo alla cessazione dell’esercizio della strada viaggiante la Confederazione può partecipare ai costi di liquidazione del gestore.
 
 ###### Art. 9 Esecuzione
 
@@ -111,6 +113,6 @@ Data dell’entrata in vigore: 1° gennaio 2010[^7]
 [^2]: RS 0.740.72
 [^3]: FF 2007 3997
 [^4]: RS 725.14
-[^5]: Per. introdotto dal n. I 1 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19, in vigore dal 26 set. 2020 al 31 dic. 2021 (RU 2020 3825; FF 2020 5907).
+[^5]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 726; FF 2022 2456).
 [^6]: [RU 2000 2864]
-[^7]: DCF del 4 nov. 2009 (RU 2009 5952).
+[^7]: DCF del 4 nov. 2009.
