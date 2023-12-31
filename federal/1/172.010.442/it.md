@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/160"
 title: "Ordinanza del 22 febbraio 2012 sul trattamento di dati personali e di dati di persone giuridiche derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione (OTUIC)"
 short: "OTUIC"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-160-20230901-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2012-160-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul trattamento di dati personali e di dati di persone giuridiche d
 
 (OTUIC)[^1]
 
-del 22 febbraio 2012 (Stato 1° settembre 2023)
+del 22 febbraio 2012 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -47,9 +47,9 @@ Hanno accesso ai dati amministrati soltanto:
 
 <sup>2</sup> Ha accesso ai dati non amministrati soltanto l’organo federale che utilizza gli apparecchi su cui sono registrati tali dati.
 
-###### Art. 3 Conservazione sicura[^5]
+###### Art. 3[^5] Conservazione sicura
 
-I dati vanno conservati in modo sicuro conformemente alle disposizioni dell’ordinanza del 27 maggio 2020[^6] sui ciber-rischi.
+I dati vanno conservati in modo sicuro conformemente alle disposizioni dell’ordinanza dell’8 novembre 2023[^6] sulla sicurezza delle informazioni.
 
 ###### Art. 4 Periodo di conservazione e distruzione dei dati amministrati
 
@@ -171,7 +171,7 @@ La presente ordinanza entra in vigore il 1° aprile 2012.
 [^2]: RS 172.010
 [^3]: Nuovo testo giusta l’all. 2 n. II 16 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^4]: Nuovo testo giusta l’all. 2 n. II 16 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^5]: Nuovo testo giusta l’all. n. 7 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^6]: RS 120.73
+[^5]: Nuovo testo giusta l’all. 2 n. II 9 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^6]: RS 128.1
 [^7]: Nuovo testo giusta l’all. 2 n. II 16 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^8]: Nuovo testo giusta l’all. 2 n. II 16 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).

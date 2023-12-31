@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/160"
 title: "Verordnung vom 22. Februar 2012 über die Bearbeitung von Personendaten und Daten juristischer Personen bei der Nutzung der elektronischen Infrastruktur des Bundes (VBNIB)"
 short: "VBNIB"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-160-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2012-160-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bearbeitung von Personendaten und Daten <br>juristischer
 
 (VBNIB)[^1]
 
-vom 22. Februar 2012 (Stand am 1. September 2023)
+vom 22. Februar 2012 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -49,7 +49,7 @@ Auf bewirtschaftete Daten dürfen nur zugreifen:
 
 ###### Art. 3[^5] Sichere Aufbewahrung
 
-Die Daten sind gemäss den Bestimmungen der Cyberrisikenverordnung vom 27. Mai 2020[^6] sicher aufzubewahren.
+Die Daten sind gemäss den Bestimmungen der Informationssicherheitsverordnung vom 8. November 2023[^6] sicher aufzubewahren.
 
 ###### Art. 4 Aufbewahrungsdauer und Vernichtung bewirtschafteter Daten
 
@@ -171,7 +171,7 @@ Diese Verordnung tritt am 1. April 2012 in Kraft.
 [^2]: SR 172.010
 [^3]: Fassung gemäss Anhang 2 Ziff. II 16 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^4]: Fassung gemäss Anhang 2 Ziff. II 16 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^5]: Fassung gemäss Anhang Ziff. 7 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^6]: SR 120.73
+[^5]: Fassung gemäss Anhang 2 Ziff. II 9 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^6]: SR 128.1
 [^7]: Fassung gemäss Anhang 2 Ziff. II 16 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^8]: Fassung gemäss Anhang 2 Ziff. II 16 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
