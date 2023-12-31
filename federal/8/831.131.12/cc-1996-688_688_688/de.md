@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/688_688_688"
 title: "Verordnung vom 29. November 1995 über die Rückvergütung der von Ausländern an die Alters- und Hinterlassenenversicherung bezahlten Beiträge (RV-AHV)"
 short: "RV-AHV"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20030101/de/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20030101-de-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
 831.131.12
 
-Verordnung<br>über die Rückvergütung der von Ausländern an die Alters- und Hinterlassenenversicherung bezahlten Beiträge
+Verordnung<br>über die Rückvergütung der von Ausländern<br>an die Alters- und Hinterlassenenversicherung<br>bezahlten Beiträge
 
 (RV-AHV)[^1]
 
-vom 29. November 1995 (Stand am 1. Januar 2003)
+vom 29. November 1995 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 2000[^2] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)<br>und auf Artikel 154 Absatz 2 des Bundesgesetzes vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung (AHVG),[^4]
+gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 2000[^2] über den <br>Allgemeinen Teil des Sozialversicherungsrechts (ATSG) <br>und auf Artikel 154 Absatz 2 des Bundesgesetzes vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung (AHVG),[^4]
 
 verordnet:
 
@@ -38,7 +38,7 @@ verordnet:
 
 ###### Art. 3[^6] Anspruch von Hinterlassenen
 
-Der Anspruch auf die Rückvergütung im Todesfall steht der Witwe oder dem Witwer zu. Besteht im Todesfall kein Anspruch auf eine Witwen- oder Witwerrente, können die Waisen die Rückvergütung beanspruchen.
+Der Anspruch auf die Rückvergütung im Todesfall steht der Witwe oder dem <br>Witwer zu. Besteht im Todesfall kein Anspruch auf eine Witwen- oder Witwerrente, können die Waisen die Rückvergütung beanspruchen.
 
 ###### Art. 4 Umfang der Rückvergütung
 
@@ -46,29 +46,29 @@ Der Anspruch auf die Rückvergütung im Todesfall steht der Witwe oder dem Witwe
 
 <sup>2</sup> Der Antrag auf Rückvergütung löst in den Fällen von Artikel 29<sup>quinquies</sup> Absatz 3 Buchstabe c AHVG eine Einkommensteilung aus. Für die Festsetzung des Rückvergütungsbetrages sind die aufgrund der Einkommensteilung angerechneten Beiträge massgeblich.[^8]
 
-<sup>3</sup> Nicht rückvergütet werden die von den Ausländern nach Vollendung des ordentlichen AHV-Rentenalters entrichteten Beiträge. Bereits bezogene Renten sind vom Rückvergütungsbetrag abzuziehen.
+<sup>3</sup> Von Ausländern nach Erreichen des Referenzalters nach Artikel 21 Absatz 1 AHVG entrichtete Beiträge, die zu einer Erhöhung der Altersrente geführt hätten, werden rückvergütet. Bereits bezogene Renten sind vom Rückvergütungsbetrag abzuziehen.[^9]
 
 <sup>4</sup> Die Rückvergütung kann verweigert werden, soweit sie den Barwert der zukünftigen AHV-Leistungen übersteigt, die einem Rentenberechtigten in gleichen Verhältnissen zukäme.
 
-<sup>5</sup> Beiträge, die vom Gemeinwesen für den Ausländer bezahlt wurden, werden nicht rückvergütet. Sie werden auf Antrag dem Gemeinwesen zurückerstattet.[^9]
+<sup>5</sup> Beiträge, die vom Gemeinwesen für den Ausländer bezahlt wurden, werden nicht rückvergütet. Sie werden auf Antrag dem Gemeinwesen zurückerstattet.[^10]
 
-###### Art. 5[^10]
+###### Art. 5[^11]
 
-###### Art. 6[^11] Wirkung
+###### Art. 6[^12] Wirkung
 
 Aus rückvergüteten Beiträgen und den entsprechenden Beitragszeiten können gegenüber der AHV und der IV keine Rechte abgeleitet werden. Die Wiedereinzahlung der Beiträge ist ausgeschlossen.
 
 ###### Art. 7 Untergang und Verjährung
 
-Der Anspruch auf Rückvergütung geht unter mit dem Tod des Berechtigten. Er verjährt mit dem Ablauf von fünf Jahren seit dem Versicherungsfall.
+Der Anspruch auf Rückvergütung geht unter mit dem Tod des Berechtigten. Er <br>verjährt mit dem Ablauf von fünf Jahren seit dem Versicherungsfall.
 
-###### Art. 8[^12] Zuständigkeit und Verfahren
+###### Art. 8[^13] Zuständigkeit und Verfahren
 
 <sup>1</sup> Der Antrag auf Rückvergütung ist in der Regel bei der Schweizerischen Ausgleichskasse einzureichen.
 
 <sup>2</sup> Vor der Ausreise aus der Schweiz kann die Rückvergütung bei der für den Beitragsbezug zuständigen Ausgleichskasse beantragt werden.
 
-<sup>3</sup> Für die Festsetzung und Auszahlung der rückvergütbaren Beiträge gelten die Artikel 122, 123 und 125 der Verordnung vom 31. Oktober 1947[^13] über die Alters- und Hinterlassenenversicherung (AHVV) sinngemäss.
+<sup>3</sup> Für die Festsetzung und Auszahlung der rückvergütbaren Beiträge gelten die <br>Artikel 122, 123 und 125 der Verordnung vom 31. Oktober 1947[^14] über die Alters- und Hinterlassenenversicherung (AHVV) sinngemäss.
 
 <sup>4</sup> Die Auszahlung erfolgt erst, wenn sämtliche Erwerbseinkommen der gesuchstellenden Person in das individuelle Konto eingetragen sind (Art. 138 und 139 AHVV).
 
@@ -76,7 +76,7 @@ Der Anspruch auf Rückvergütung geht unter mit dem Tod des Berechtigten. Er ver
 
 ###### Art. 9 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. März 1952[^14] über die Rückvergütung der von Ausländern an die Alters- und Hinterlassenenversicherung bezahlten Beiträge wird aufgehoben.
+Die Verordnung vom 14. März 1952[^15] über die Rückvergütung der von Ausländern an die Alters- und Hinterlassenenversicherung bezahlten Beiträge wird aufgehoben.
 
 ###### Art. 10 Inkrafttreten
 
@@ -90,9 +90,10 @@ Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 [^6]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3344).
 [^7]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3717).
 [^8]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3344).
-[^9]: Eingefügt durch Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2764).
-[^10]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2002 (AS 2002 3344).
-[^11]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3344).
+[^9]: Fassung gemäss Anhang Ziff. 3 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
+[^10]: Eingefügt durch Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 2764).
+[^11]: Aufgehoben durch Ziff. I der V vom 20. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3344).
 [^12]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3344).
-[^13]: SR 831.101
-[^14]: [AS 1952 281; 1957 414; 1972 2524 Ziff. IV; 1978 420 Ziff. II 5; 1996 208 Art. 2 Bst. o]
+[^13]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3344).
+[^14]: SR 831.101
+[^15]: [AS 1952 281; 1957 414; 1972 2524 Ziff. IV; 1978 420 Ziff. II 5; 1996 208 Art. 2 Bst. o]
