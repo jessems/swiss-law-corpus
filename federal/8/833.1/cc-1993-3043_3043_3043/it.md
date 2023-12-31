@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043"
 title: "Legge federale del 19 giugno 1992 sull'assicurazione militare (LAM)"
 short: "LAM"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20230901-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1993-3043_3043_3043-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’assicurazione militare
 
 (LAM)
 
-del 19 giugno 1992 (Stato 1° settembre 2023)
+del 19 giugno 1992 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -306,7 +306,7 @@ Il fornitore di prestazioni deve consegnare all’assicurazione militare una fat
 
 ###### Art. 26 Collaborazione e tariffe
 
-<sup>1</sup> L’assicurazione militare può stipulare convenzioni con le persone esercitanti una professione sanitaria, con il personale paramedico, con gli ospedali, con i centri d’accertamento, con i laboratori, con gli stabilimenti di cura nonché con le imprese di trasporto e di salvataggio al fine di regolare la collaborazione e fissare le tariffe.[^69] Essa può affidare la cura dei propri assicurati esclusivamente ai convenzionati. L’adesione alla convenzione è aperta a chiunque soddisfi le condizioni richieste nell’ambito ambulatorio.[^70]
+<sup>1</sup> L’assicurazione militare può stipulare convenzioni con le persone esercitanti una professione sanitaria, con il personale paramedico, con gli ospedali, con i centri d’accertamento, con i laboratori, con gli stabilimenti di cura nonché con le imprese di trasporto e di salvataggio al fine di regolare la collaborazione e fissare le tariffe e le misure di gestione strategica delle prestazioni assicurative o dei relativi costi .[^69] Essa può affidare la cura dei propri assicurati esclusivamente ai convenzionati. L’adesione alla convenzione è aperta a chiunque soddisfi le condizioni richieste nell’ambito ambulatorio.[^70]
 
 <sup>2</sup> Mediante ordinanza, il Consiglio federale regola il coordinamento con gli ordinamenti tariffali di altri rami delle assicurazioni sociali e può dichiararli applicabili. Analogamente dispone la rimunerazione per gli assicurati che si ricoverano in un ospedale senza convenzione tariffale.[^71]
 
@@ -468,13 +468,13 @@ All’assicurato invalido idoneo all’integrazione può essere assegnato un aiu
 
 ###### Art. 41 Determinazione
 
-<sup>1</sup> La rendita è assegnata per una durata determinata o indeterminata. Il Consiglio federale designa nell’ordinanza i casi in cui è esclusa l’assegnazione di una rendita permanente, segnatamente quando l’assicurato ha raggiunto l’età di pensionamento secondo l’articolo 21 della legge federale del 20 dicembre 1946[^101] sull’assicurazione per la vecchiaia e per i superstiti (LAVS).[^102]
+<sup>1</sup> La rendita è assegnata per una durata determinata o indeterminata. Il Consiglio federale designa nell’ordinanza i casi in cui non può essere assegnata una rendita permanente, segnatamente quando l’assicurato ha raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 della legge federale del 20 dicembre 1946[^101] sull’assicurazione per la vecchiaia e per i superstiti (LAVS).[^102] [^103]
 
 <sup>2</sup> Se l’assicurato, quando inizia a riscuotere una rendita, non ha ancora raggiunto il guadagno di un lavoratore a pieno rendimento della stessa categoria professionale, la rendita è calcolata in base a tale guadagno più elevato a contare dal momento in cui l’avrebbe presumibilmente conseguito se non fosse stato colpito dall’affezione.
 
 <sup>3</sup> Se la rendita è stabilita retroattivamente, sono determinanti, per questo periodo intermedio, le condizioni di guadagno corrispondenti.
 
-<sup>4</sup> Con riserva dell’adeguamento all’evoluzione dei prezzi e dei salari (art. 43), la rendita continua ad essere calcolata, sino all’estinzione, sul guadagno annuo presumibile di cui l’assicurato è stato privato. Solo se le probabilità di realizzazione sono elevate, le nuove ipotesi di guadagno nell’ambito di una revisione della rendita (art. 17 LPGA[^103]) possono essere considerate.[^104]
+<sup>4</sup> Con riserva dell’adeguamento all’evoluzione dei prezzi e dei salari (art. 43), la rendita continua ad essere calcolata, sino all’estinzione, sul guadagno annuo presumibile di cui l’assicurato è stato privato. Solo se le probabilità di realizzazione sono elevate, le nuove ipotesi di guadagno nell’ambito di una revisione della rendita (art. 17 LPGA[^104]) possono essere considerate.[^105]
 
 <sup>5</sup> Se le spese di vitto e di alloggio sono a carico dell’assicurazione militare, è ammissibile una deduzione giusta l’articolo 31.
 
@@ -484,7 +484,12 @@ Se la ripresa delle cure mediche provoca una incapacità supplementare al lavoro
 
 ###### Art. 43 Adeguamento all’evoluzione dei prezzi e dei salari
 
-<sup>1</sup> Mediante ordinanza, il Consiglio federale adegua integralmente all’indice dei salari nominali determinato dall’Ufficio federale di statistica le rendite accordate per una durata indeterminata agli assicurati che non hanno ancora raggiunto l’età di pensionamento secondo l’articolo 21 LAVS[^105], nonché le rendite dei coniugi e degli orfani degli assicurati deceduti che, al momento dell’adeguamento, non avrebbero ancora raggiunto tale età.[^106]
+<sup>1</sup>
+
+Mediante ordinanza, il Consiglio federale adegua integralmente all’indice dei salari nominali determinato dall’Ufficio federale di statistica:
+
+- a. le rendite accordate per una durata indeterminata agli assicurati che non hanno ancora raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^106];
+- b. le rendite dei coniugi e degli orfani degli assicurati deceduti che, al momento dell’adeguamento, non avrebbero ancora raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS.[^107]
 
 <sup>2</sup> Tutte le altre rendite concesse per una durata indeterminata devono essere adeguate integralmente all’indice nazionale dei prezzi al consumo.
 
@@ -492,7 +497,7 @@ Se la ripresa delle cure mediche provoca una incapacità supplementare al lavoro
 
 <sup>4</sup> Il Consiglio federale emana in via di ordinanza disposizioni più particolareggiate, segnatamente sull’anno determinante e sull’adeguamento delle rendite temporanee e delle nuove rendite.
 
-###### Art. 44 e 45[^107]
+###### Art. 44 e 45[^108]
 
 ###### Art. 46 Riscatto della rendita
 
@@ -508,15 +513,15 @@ Se la ripresa delle cure mediche provoca una incapacità supplementare al lavoro
 
 ###### Art. 47 Rendita di vecchiaia per gli assicurati invalidi
 
-<sup>1</sup> Dal momento in cui l’assicurato invalido ha raggiunto l’età di pensionamento secondo l’articolo 21 LAVS[^108], la rendita d’invalidità accordatagli per una durata indeterminata è pagata come rendita di vecchiaia ed è calcolata in base alla metà del guadagno annuo determinante la rendita (art. 28 cpv. 4).[^109]
+<sup>1</sup> Dal momento in cui l’assicurato anticipa la riscossione della totalità della rendita di vecchiaia in virtù dell’articolo 40 capoverso 1 LAVS[^109], ma al più tardi dal raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS, la rendita d’invalidità accordatagli per una durata indeterminata è pagata come rendita di vecchiaia ed è calcolata in base alla metà del guadagno annuo determinante la rendita (art. 28 cpv. 4).[^110]
 
-<sup>2</sup> In deroga all’articolo 17 capoverso 1 LPGA[^110], è esclusa la revisione della rendita di vecchiaia in seguito a una modifica del grado d’invalidità.[^111]
+<sup>2</sup> In deroga all’articolo 17 capoverso 1 LPGA[^111], è esclusa la revisione della rendita di vecchiaia in seguito a una modifica del grado d’invalidità.[^112]
 
 ## Sezione 7: Rendita per menomazione dell’integrità
 
 ###### Art. 48 Presupposti e inizio del diritto
 
-<sup>1</sup> L’assicurato colpito da una rilevante e durevole menomazione dell’integrità fisica, mentale o psichica ha diritto a una rendita per menomazione dell’integrità.[^112]
+<sup>1</sup> L’assicurato colpito da una rilevante e durevole menomazione dell’integrità fisica, mentale o psichica ha diritto a una rendita per menomazione dell’integrità.[^113]
 
 <sup>2</sup> La rendita per menomazione dell’integrità è dovuta a partire dal termine della cura medica o qualora la continuazione della cura non lasci presumere un miglioramento notevole delle condizioni di salute dell’assicurato.
 
@@ -528,7 +533,7 @@ Se la ripresa delle cure mediche provoca una incapacità supplementare al lavoro
 
 <sup>3</sup> La rendita per menomazione dell’integrità è concessa per una durata indeterminata. In generale è riscattata.
 
-<sup>4</sup> L’importo annuo che serve da base per il calcolo delle rendite ammonta a 20 000 franchi. Il Consiglio federale lo adegua periodicamente, mediante ordinanza, all’evoluzione dei prezzi.[^113]
+<sup>4</sup> L’importo annuo che serve da base per il calcolo delle rendite ammonta a 20 000 franchi. Il Consiglio federale lo adegua periodicamente, mediante ordinanza, all’evoluzione dei prezzi.[^114]
 
 ###### Art. 50 Revisione
 
@@ -544,7 +549,7 @@ Nel caso di un successivo rilevante aumento della menomazione dell’integrità,
 
 <sup>3</sup> Se il defunto non aveva ancora raggiunto il guadagno di un lavoratore a pieno rendimento della stessa categoria professionale, la rendita è calcolata fin dall’inizio in base a tale guadagno più elevato.
 
-<sup>4</sup> Se un assicurato che beneficiava di una rendita d’invalidità o di vecchiaia dell’assicurazione militare muore dopo aver raggiunto l’età di pensionamento secondo l’articolo 21 LAVS[^114], per il calcolo della rendita per superstiti è determinante il guadagno annuo che serviva da base al calcolo della rendita d’invalidità. Se un assicurato che non beneficiava di una rendita d’invalidità o di vecchiaia dell’assicurazione militare muore dopo aver raggiunto l’età di pensionamento secondo l’articolo 21 LAVS, non sussiste nessun diritto a una rendita per superstiti.[^115]
+<sup>4</sup> Se un assicurato che beneficiava di una rendita d’invalidità o di vecchiaia dell’assicurazione militare muore dopo aver raggiunto l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS[^115], per il calcolo della rendita per superstiti è determinante il guadagno annuo che serviva da base al calcolo della rendita d’invalidità. Se un assicurato che non beneficiava di una rendita d’invalidità o di vecchiaia dell’assicurazione militare muore dopo aver raggiunto l’età di riferimento, non sussiste nessun diritto a una rendita per superstiti.[^116]
 
 <sup>5</sup> Con riserva dell’adeguamento all’evoluzione dei prezzi e dei salari (art. 43), la rendita continua ad essere calcolata, sino all’estinzione, sul guadagno annuo presumibile di cui l’assicurato è stato privato.
 
@@ -618,11 +623,11 @@ Se i genitori o il coniuge hanno sostenuto spese rilevanti per la formazione pro
 
 <sup>1</sup> L’assicurazione militare promuove e sostiene i provvedimenti intesi a prevenire affezioni.
 
-<sup>2</sup> Collabora con gli organi competenti, in particolare con quelli dell’esercito e della protezione civile.[^116]
+<sup>2</sup> Collabora con gli organi competenti, in particolare con quelli dell’esercito e della protezione civile.[^117]
 
 <sup>3</sup> Può partecipare alle spese dei provvedimenti intesi a prevenire le affezioni.
 
-###### Art. 63[^117] Visite mediche e misure mediche di prevenzione
+###### Art. 63[^118] Visite mediche e misure mediche di prevenzione
 
 <sup>1</sup> Nella misura in cui lo stato di salute di un reclutando sembri giustificarlo, prima del reclutamento può essere autorizzata una visita medica a carico dell’assicurazione militare.
 
@@ -638,17 +643,17 @@ Se i genitori o il coniuge hanno sostenuto spese rilevanti per la formazione pro
 
 Le prestazioni dell’assicurazione militare sono ridotte adeguatamente, se l’affezione assicurata è imputabile solo parzialmente agli influssi subiti durante il servizio.
 
-###### Art. 65 Riduzione in seguito ad affezione cagionata intenzionalmente[^118]
+###### Art. 65 Riduzione in seguito ad affezione cagionata intenzionalmente[^119]
 
-<sup>1</sup> Se le prestazioni sono ridotte in virtù dell’articolo 21 capoverso 1 LPGA[^119], l’indennità giornaliera e le rendite d’invalidità o per superstiti possono essere ridotte, in deroga all’articolo 21 capoversi 1–3 LPGA, al massimo di un terzo se e fintanto che il coniuge o i figli hanno diritto al mantenimento.[^120]
+<sup>1</sup> Se le prestazioni sono ridotte in virtù dell’articolo 21 capoverso 1 LPGA[^120], l’indennità giornaliera e le rendite d’invalidità o per superstiti possono essere ridotte, in deroga all’articolo 21 capoversi 1–3 LPGA, al massimo di un terzo se e fintanto che il coniuge o i figli hanno diritto al mantenimento.[^121]
 
-<sup>2</sup> ...[^121]
+<sup>2</sup> ...[^122]
 
-<sup>3</sup> La decisione sulla riduzione o sul rifiuto di prestazioni deve tener conto di tutte le circostanze del caso, in particolare del grado di colpa dell’avente diritto.[^122]
+<sup>3</sup> La decisione sulla riduzione o sul rifiuto di prestazioni deve tener conto di tutte le circostanze del caso, in particolare del grado di colpa dell’avente diritto.[^123]
 
 ###### Art. 66 Prestazioni sottoposte a riduzione
 
-La riduzione delle prestazioni assicurative prevista nella presente legge e nell’articolo 21 LPGA[^123] concerne:[^124]
+La riduzione delle prestazioni assicurative prevista nella presente legge e nell’articolo 21 LPGA[^124] concerne:[^125]
 
 - a. l’indennità giornaliera (art. 28);
 - b. l’indennità per ritardo nella formazione professionale (art. 30);
@@ -663,7 +668,7 @@ La riduzione delle prestazioni assicurative prevista nella presente legge e nell
 - l. l’indennità per spese di formazione professionale (art. 61);
 - m. il diritto al trattamento di lesioni dentarie.
 
-# Capitolo 2a:[^125] Premi degli assicurati a titolo professionale e degli assicurati presso l’assicurazione facoltativa di base
+# Capitolo 2a:[^126] Premi degli assicurati a titolo professionale e degli assicurati presso l’assicurazione facoltativa di base
 
 ###### Art. 66a Finanziamento
 
@@ -690,7 +695,7 @@ I premi che gli assicurati devono versare per le prestazioni in caso di malattia
 
 <sup>1</sup> Per gli assicurati a titolo professionale, il premio per gli infortuni non professionali è uguale a quello corrispondente dell’assicurazione contro gli infortuni non professionali dovuto dagli altri impiegati della Confederazione.
 
-<sup>2</sup> Per le persone assicurate presso l’assicurazione facoltativa di base, il premio per le prestazioni in caso di infortunio corrisponde a un supplemento al premio dovuto per le prestazioni in caso di malattia. Questo supplemento è calcolato in modo da coprire, per questa categoria di assicurati, i costi delle prestazioni conformemente all’articolo 66*b* capoverso 1 in caso di infortunio[^126].
+<sup>2</sup> Per le persone assicurate presso l’assicurazione facoltativa di base, il premio per le prestazioni in caso di infortunio corrisponde a un supplemento al premio dovuto per le prestazioni in caso di malattia. Questo supplemento è calcolato in modo da coprire, per questa categoria di assicurati, i costi delle prestazioni conformemente all’articolo 66*b* capoverso 1 in caso di infortunio[^127].
 
 ###### Art. 66d Modalità
 
@@ -704,47 +709,47 @@ Il Consiglio federale disciplina le modalità, in particolare:
 
 ## Sezione 1: Surrogazione
 
-###### Art. 67[^127] Principi
+###### Art. 67[^128] Principi
 
-<sup>1</sup> In caso di surrogazione dell’assicurazione militare si applicano gli articoli 72–75 LPGA[^128].
+<sup>1</sup> In caso di surrogazione dell’assicurazione militare si applicano gli articoli 72–75 LPGA[^129].
 
-<sup>2</sup> Nel caso di danno causato nell’ambito dell’attività di servizio di militari, personale federale, persone soggette all’obbligo di prestare servizio di protezione civile o persone soggette all’obbligo di prestare servizio civile, è fatta salva, in deroga agli articoli 72–75 LPGA, la surrogazione di altri organi federali secondo le disposizioni speciali.[^129]
+<sup>2</sup> Nel caso di danno causato nell’ambito dell’attività di servizio di militari, personale federale, persone soggette all’obbligo di prestare servizio di protezione civile o persone soggette all’obbligo di prestare servizio civile, è fatta salva, in deroga agli articoli 72–75 LPGA, la surrogazione di altri organi federali secondo le disposizioni speciali.[^130]
 
-###### Art. 68 e 69[^130]
+###### Art. 68 e 69[^131]
 
 ###### Art. 70 Organi doppi
 
-Se, nel caso di lesione di organi doppi, l’intero danno è a carico dell’assicurazione militare giusta l’articolo 4 capoverso 3, quest’ultima subentra nei diritti dell’assicurato e dei suoi superstiti, rispetto a un’assicurazione contro gli infortuni o un’assicurazione contro le malattie, per la lesione del secondo organo. È fatto salvo il disciplinamento sul regresso verso terzi di cui agli articoli 72–75 LPGA[^131].[^132]
+Se, nel caso di lesione di organi doppi, l’intero danno è a carico dell’assicurazione militare giusta l’articolo 4 capoverso 3, quest’ultima subentra nei diritti dell’assicurato e dei suoi superstiti, rispetto a un’assicurazione contro gli infortuni o un’assicurazione contro le malattie, per la lesione del secondo organo. È fatto salvo il disciplinamento sul regresso verso terzi di cui agli articoli 72–75 LPGA[^132].[^133]
 
 ## Sezione 2: Rapporto con altre assicurazioni
 
-###### Art. 71[^133] Coordinamento
+###### Art. 71[^134] Coordinamento
 
-<sup>1</sup> Ove un’affezione concerne più assicurazioni sociali, la cura medica ospedaliera e ambulatoriale è a carico dell’assicurazione militare se questa, conformemente alle disposizioni della presente legge, è tenuta immediatamente a prestazioni a causa di una malattia o di un infortunio insorti durante un servizio assicurato (art. 3 cpv. 1).[^134]
+<sup>1</sup> Ove un’affezione concerne più assicurazioni sociali, la cura medica ospedaliera e ambulatoriale è a carico dell’assicurazione militare se questa, conformemente alle disposizioni della presente legge, è tenuta immediatamente a prestazioni a causa di una malattia o di un infortunio insorti durante un servizio assicurato (art. 3 cpv. 1).[^135]
 
 <sup>2</sup> La stessa norma è applicabile ai mezzi ausiliari e ai provvedimenti d’integrazione, come anche al diritto alle indennità giornaliere nel caso di incapacità al lavoro.
 
-###### Art. 72 a 74[^135]
+###### Art. 72 a 74[^136]
 
-###### Art. 75[^136] Assicurazione contro le malattie
+###### Art. 75[^137] Assicurazione contro le malattie
 
-Nel caso di concorso di indennità giornaliere conformemente alla presente legge con prestazioni secondo la LAMal[^137], le indennità dell’assicurazione militare sono poziori.
+Nel caso di concorso di indennità giornaliere conformemente alla presente legge con prestazioni secondo la LAMal[^138], le indennità dell’assicurazione militare sono poziori.
 
-###### Art. 76[^138] Assicurazione contro gli infortuni
+###### Art. 76[^139] Assicurazione contro gli infortuni
 
-Se un assicurato ha diritto a prestazioni dell’assicurazione militare e dell’assicurazione contro gli infortuni, ogni assicuratore versa una frazione delle rendite, delle indennità per menomazione dell’integrità e per grande invalidità, nonché – in deroga all’articolo 65 lettera a LPGA[^139] – per spese funerarie corrispondente alla parte dell’intero danno a suo carico. Tutte le altre prestazioni incombono esclusivamente all’assicuratore tenuto direttamente a fornirle secondo la legislazione applicabile.
+Se un assicurato ha diritto a prestazioni dell’assicurazione militare e dell’assicurazione contro gli infortuni, ogni assicuratore versa una frazione delle rendite, delle indennità per menomazione dell’integrità e per grande invalidità, nonché – in deroga all’articolo 65 lettera a LPGA[^140] – per spese funerarie corrispondente alla parte dell’intero danno a suo carico. Tutte le altre prestazioni incombono esclusivamente all’assicuratore tenuto direttamente a fornirle secondo la legislazione applicabile.
 
-###### Art. 77[^140] Assicurazione per la vecchiaia, i superstiti e l’invalidità
+###### Art. 77[^141] Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-In caso di concorso di una rendita di vecchiaia per gli assicurati invalidi (art. 47) e di una rendita AVS, non vi è, in deroga all’articolo 69 LPGA[^141], alcuna riduzione per sovraindennizzo.
+In caso di concorso di una rendita di vecchiaia per gli assicurati invalidi (art. 47) e di una rendita AVS, non vi è, in deroga all’articolo 69 LPGA[^142], alcuna riduzione per sovraindennizzo.
 
 ###### Art. 78 Assicurazione contro la disoccupazione
 
-Nel caso di concorso di prestazioni previste dalla presente legge e dalla legge federale sulla disoccupazione del 25 giugno 1982[^142] sono per principio poziori quelle dell’assicurazione militare. Resta riservato il computo dell’indennità giornaliera dell’assicurazione contro la disoccupazione, secondo l’articolo 34 capoverso 2.
+Nel caso di concorso di prestazioni previste dalla presente legge e dalla legge federale sulla disoccupazione del 25 giugno 1982[^143] sono per principio poziori quelle dell’assicurazione militare. Resta riservato il computo dell’indennità giornaliera dell’assicurazione contro la disoccupazione, secondo l’articolo 34 capoverso 2.
 
-###### Art. 79[^143] Previdenza professionale
+###### Art. 79[^144] Previdenza professionale
 
-Le rendite per coniugi e per orfani in caso di prestazioni previdenziali insufficienti giusta l’articolo 54 non possono esser computate qualora siano dovute prestazioni conformemente alla legge federale del 25 giugno 1982[^144] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+Le rendite per coniugi e per orfani in caso di prestazioni previdenziali insufficienti giusta l’articolo 54 non possono esser computate qualora siano dovute prestazioni conformemente alla legge federale del 25 giugno 1982[^145] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 ###### Art. 80 Assicurazione contro le malattie e gli infortuni privata
 
@@ -756,17 +761,17 @@ Le rendite per coniugi e per orfani in caso di prestazioni previdenziali insuffi
 
 <sup>4</sup> Il diritto alla ripetizione si prescrive entro cinque anni dal versamento delle prestazioni.
 
-# Capitolo 4: Organizzazione, amministrazione, finanziamento e responsabilità[^145]
+# Capitolo 4: Organizzazione, amministrazione, finanziamento e responsabilità[^146]
 
 ###### Art. 81 Organizzazione e amministrazione
 
-<sup>1</sup> L’assicurazione militare è gestita dall’Ufficio federale dell’assicurazione militare.[^146]
+<sup>1</sup> L’assicurazione militare è gestita dall’Ufficio federale dell’assicurazione militare.[^147]
 
-<sup>2</sup> Il Consiglio federale può trasferire la gestione dell’assicurazione militare all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI).[^147]
+<sup>2</sup> Il Consiglio federale può trasferire la gestione dell’assicurazione militare all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI).[^148]
 
-<sup>3</sup> ...[^148]
+<sup>3</sup> ...[^149]
 
-###### Art. 82[^149] Finanziamento
+###### Art. 82[^150] Finanziamento
 
 <sup>1</sup> La Confederazione assume le spese dell’assicurazione militare nella misura in cui non siano coperte dai premi degli assicurati e dai proventi del regresso.
 
@@ -774,15 +779,15 @@ Le rendite per coniugi e per orfani in caso di prestazioni previdenziali insuffi
 
 <sup>3</sup> Gli importi rimborsati all’INSAI non sono soggetti all’imposta sul valore aggiunto.
 
-###### Art. 82a[^150] Responsabilità per danni
+###### Art. 82a[^151] Responsabilità per danni
 
-<sup>1</sup> Le domande di risarcimento conformemente all’articolo 78 LPGA[^151] devono essere fatte valere dinanzi all’assicurazione militare; quest’ultima statuisce mediante decisione.
+<sup>1</sup> Le domande di risarcimento conformemente all’articolo 78 LPGA[^152] devono essere fatte valere dinanzi all’assicurazione militare; quest’ultima statuisce mediante decisione.
 
-<sup>2</sup> Se l’assicurazione militare è gestita dall’INSAI, le domande di risarcimento conformemente all’articolo 78 LPGA devono essere fatte valere presso l’INSAI, che pronuncia con decisione formale.[^152]
+<sup>2</sup> Se l’assicurazione militare è gestita dall’INSAI, le domande di risarcimento conformemente all’articolo 78 LPGA devono essere fatte valere presso l’INSAI, che pronuncia con decisione formale.[^153]
 
-# Capitolo 5: Disposizioni speciali relative alla procedura e all’amministrazione della giustizia[^153]
+# Capitolo 5: Disposizioni speciali relative alla procedura e all’amministrazione della giustizia[^154]
 
-## Sezione 1: Obbligo speciale di notificazione[^154]
+## Sezione 1: Obbligo speciale di notificazione[^155]
 
 ###### Art. 83 Obbligo di notificazione dell’avente diritto
 
@@ -790,86 +795,86 @@ Le rendite per coniugi e per orfani in caso di prestazioni previdenziali insuffi
 
 <sup>2</sup> Dopo il servizio, l’assicurato deve notificare ogni affezione connessa con il servizio a un medico, un dentista o un chiropratico. Fintanto che non ha ricevuto questa notificazione, l’assicurazione militare non è tenuta ad entrare nel merito di una domanda.
 
-<sup>3</sup> ...[^155]
+<sup>3</sup> ...[^156]
 
-<sup>4</sup> Le prestazioni possono essere ridotte in modo corrispondente nella misura in cui la violazione intenzionale dell’obbligo di notificazione della persona che pretende prestazioni conformemente ai capoversi 1 e 2 come pure all’articolo 31 LPGA[^156] cagioni spese supplementari all’assicurazione militare.[^157]
+<sup>4</sup> Le prestazioni possono essere ridotte in modo corrispondente nella misura in cui la violazione intenzionale dell’obbligo di notificazione della persona che pretende prestazioni conformemente ai capoversi 1 e 2 come pure all’articolo 31 LPGA[^157] cagioni spese supplementari all’assicurazione militare.[^158]
 
 ###### Art. 84 Obbligo di notificazione del medico, dentista o chiropratico
 
 Il medico, il dentista o il chiropratico consultato è tenuto a notificare immediatamente il caso all’assicurazione militare, se entra in considerazione un rapporto tra affezione e servizio militare. In particolare, deve notificare il caso quando lo esigono il paziente o i congiunti di quest’ultimo. Se omette di adempiere a questo obbligo, il medico, il dentista o il chiropratico risponde delle conseguenze.
 
-## Sezione 2: Particolarità relative alla procedura[^158]
+## Sezione 2: Particolarità relative alla procedura[^159]
 
-###### Art. 85 a 87[^159]
+###### Art. 85 a 87[^160]
 
-###### Art. 88[^160] Audizione di testimoni
+###### Art. 88[^161] Audizione di testimoni
 
-L’assicurazione militare può ordinare a terzi soggetti all’obbligo di notificare la deposizione di una testimonianza formale e la produzione di documenti. Questo vale anche se la persona che pretende prestazioni non ha dato l’autorizzazione di cui all’articolo 28 capoverso 3 LPGA[^161].
+L’assicurazione militare può ordinare a terzi soggetti all’obbligo di notificare la deposizione di una testimonianza formale e la produzione di documenti. Questo vale anche se la persona che pretende prestazioni non ha dato l’autorizzazione di cui all’articolo 28 capoverso 3 LPGA[^162].
 
-###### Art. 89 a 92[^162]
+###### Art. 89 a 92[^163]
 
-###### Art. 93[^163]
+###### Art. 93[^164]
 
 ###### Art. 94 Provvedimenti provvisori
 
 L’assicurazione militare prende, sino alla fine dell’accertamento, i provvedimenti necessari per il trattamento adeguato, l’osservazione e il controllo del richiedente. Al riguardo, essa tiene adeguatamente conto dei desideri del richiedente, se necessario dei suoi congiunti, come anche della proposta del medico curante.
 
-###### Art. 94a[^164] Trattamento di dati personali
+###### Art. 94a[^165] Trattamento di dati personali
 
 <sup>1</sup>
 
-Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono trattare o far trattare dati personali, compresi dati personali degni di particolare protezione, di cui necessitano per adempiere i compiti conferiti loro dalla presente legge, segnatamente per:[^165]
+Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono trattare o far trattare dati personali, compresi dati personali degni di particolare protezione, di cui necessitano per adempiere i compiti conferiti loro dalla presente legge, segnatamente per:[^166]
 
 - a. stabilire il diritto alle prestazioni, nonché per calcolarle, versarle e coordinarle con quelle di altre assicurazioni sociali;
 - b. calcolare e riscuotere i contributi assicurativi;
 - c. far valere una pretesa di regresso nei confronti di terzi responsabili;
 - d. allestire statistiche;
-- e.[^166] assegnare o verificare il numero AVS[^167].
+- e.[^167] assegnare o verificare il numero AVS[^168].
 
-<sup>2</sup> Per adempiere tali compiti possono inoltre effettuare profilazioni, incluse quelle a rischio elevato, ai sensi della legge federale del 25 settembre 2020[^168] sulla protezione dei dati (LPD) ed emanare decisioni individuali automatizzate ai sensi dell’articolo 21 LPD.[^169]
+<sup>2</sup> Per adempiere tali compiti possono inoltre effettuare profilazioni, incluse quelle a rischio elevato, ai sensi della legge federale del 25 settembre 2020[^169] sulla protezione dei dati (LPD) ed emanare decisioni individuali automatizzate ai sensi dell’articolo 21 LPD.[^170]
 
-###### Art. 94b[^170]
+###### Art. 94b[^171]
 
-###### Art. 95[^171]
+###### Art. 95[^172]
 
-###### Art. 95a[^172] Comunicazione di dati
+###### Art. 95a[^173] Comunicazione di dati
 
 <sup>1</sup>
 
-Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, in deroga all’articolo 33 LPGA[^173]:[^174]
+Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, in deroga all’articolo 33 LPGA[^174]:[^175]
 
 - a. agli organi di altre assicurazioni sociali, qualora, in deroga all’articolo 32 capoverso 2 LPGA, l’obbligo di comunicazione sia sancito da una legge federale;
-- [tab] a<sup>bis</sup>.[^175] agli organi di un’altra assicurazione sociale per assegnare o verificare il numero AVS;
-- b. alle autorità incaricate dell’esecuzione della legge federale del 12 giugno 1959[^176] sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale legge;
-- c. agli organi della statistica federale, conformemente alla legge federale del 9 ottobre 1992[^177] sulla statistica federale;
+- [tab] a<sup>bis</sup>.[^176] agli organi di un’altra assicurazione sociale per assegnare o verificare il numero AVS;
+- b. alle autorità incaricate dell’esecuzione della legge federale del 12 giugno 1959[^177] sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale legge;
+- c. agli organi della statistica federale, conformemente alla legge federale del 9 ottobre 1992[^178] sulla statistica federale;
 - d. al Gruppo della sanità, qualora ne necessiti per adempiere i compiti della commissione per la visita sanitaria;
 - e. ai medici di fiducia della protezione civile e del Corpo svizzero di aiuto umanitario, qualora ne necessitino per valutare l’idoneità al servizio;
 - f. al Servizio medico dell’amministrazione generale della Confederazione e all’Istituto di medicina aeronautica, qualora ne necessitino per accertamenti relativi ad assicurati a titolo professionale (art. 1*a* cpv. 1 lett. b) o piloti militari;
 - g. alle organizzazioni d’assistenza ai militari e alle loro famiglie, qualora ne necessitino per decidere in merito a domande di aiuto;
 - h. alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
-- [tab] h<sup>bis</sup>.[^178]al SIC o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015[^179] sulle attività informative;
+- [tab] h<sup>bis</sup>.[^179]al SIC o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015[^180] sulle attività informative;
 - i.
   in singoli casi e su richiesta scritta e motivata:
   - 1. alle autorità d’assistenza sociale, qualora ne necessitino per determinare o modificare prestazioni, chiederne la restituzione o prevenire pagamenti indebiti,
   - 2. ai tribunali civili, qualora ne necessitino per giudicare una controversia relativa al diritto di famiglia o successorio,
   - 3. ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un crimine o un delitto,
-  - 4. ai tribunali militari, conformemente all’articolo 18 della procedura penale militare del 23 marzo 1979[^180],
-  - 5. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della legge federale dell’11 aprile 1889[^181] sulla esecuzione e sul fallimento,
+  - 4. ai tribunali militari, conformemente all’articolo 18 della procedura penale militare del 23 marzo 1979[^181],
+  - 5. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della legge federale dell’11 aprile 1889[^182] sulla esecuzione e sul fallimento,
   - 6. alle autorità fiscali, qualora ne necessitino per l’applicazione delle leggi in materia fiscale,
-  - 7.[^182] alle autorità di protezione dei minori e degli adulti, conformemente all’articolo 448 capoverso 4 del Codice civile<sup>[^183]</sup>,
-  - 8.[^184] ...[^185]
+  - 7.[^183] alle autorità di protezione dei minori e degli adulti, conformemente all’articolo 448 capoverso 4 del Codice civile<sup>[^184]</sup>,
+  - 8.[^185] ...[^186]
 
-<sup>2</sup> ...[^186]
+<sup>2</sup> ...[^187]
 
-<sup>3</sup> In deroga all’articolo 33 LPGA, i dati possono altresì essere comunicati alle competenti autorità fiscali nell’ambito della procedura di notifica di cui all’articolo 19 della legge federale del 13 ottobre 1965[^187] sull’imposta preventiva.[^188]
+<sup>3</sup> In deroga all’articolo 33 LPGA, i dati possono altresì essere comunicati alle competenti autorità fiscali nell’ambito della procedura di notifica di cui all’articolo 19 della legge federale del 13 ottobre 1965[^188] sull’imposta preventiva.[^189]
 
-<sup>4</sup> In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’applicazione della presente legge possono essere pubblicati. L’anonimato degli assicurati dev’essere garantito.[^189]
+<sup>4</sup> In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’applicazione della presente legge possono essere pubblicati. L’anonimato degli assicurati dev’essere garantito.[^190]
 
-<sup>5</sup> In deroga all’articolo 33 LPGA, i dati personali relativi ad affezioni comparse durante il servizio possono eccezionalmente essere comunicati a terzi se è necessario per evitare un pericolo per la vita o la salute. Gli interessi privati preponderanti devono rimanere tutelati.[^190]
+<sup>5</sup> In deroga all’articolo 33 LPGA, i dati personali relativi ad affezioni comparse durante il servizio possono eccezionalmente essere comunicati a terzi se è necessario per evitare un pericolo per la vita o la salute. Gli interessi privati preponderanti devono rimanere tutelati.[^191]
 
 <sup>6</sup>
 
-Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a terzi alle condizioni seguenti:[^191]
+Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a terzi alle condizioni seguenti:[^192]
 
 - a. per i dati non personali: se la comunicazione è giustificata da un interesse preponderante;
 - b. per i dati personali: se, nel caso specifico, la persona interessata ha dato il suo consenso scritto o, qualora non sia possibile ottenerlo, le circostanze permettono di presumere che la comunicazione dei dati sia nell’interesse dell’assicurato.
@@ -880,24 +885,24 @@ Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comuni
 
 <sup>9</sup> I dati sono di norma comunicati per scritto e gratuitamente. Il Consiglio federale può prevedere la riscossione di un emolumento qualora sia necessario un particolare dispendio di lavoro.
 
-###### Art. 95b[^192] Accesso mediante procedura di richiamo
+###### Art. 95b[^193] Accesso mediante procedura di richiamo
 
 L’assicurazione militare ha accesso mediante procedura di richiamo se ciò è necessario per l’adempimento dei compiti legali, ai dati personali:
 
 - a. del Sistema di gestione del personale dell’esercito;
 - b. del Sistema d’informazione medica dell’esercito.
 
-###### Art. 96 a 103[^193]
+###### Art. 96 a 103[^194]
 
-## Sezione 3: ... [^194]
+## Sezione 3: ... [^195]
 
-###### Art. 104[^195]
+###### Art. 104[^196]
 
-###### Art. 105[^196]
+###### Art. 105[^197]
 
-###### Art. 106[^197]
+###### Art. 106[^198]
 
-###### Art. 107[^198]
+###### Art. 107[^199]
 
 # Capitolo 6: Disposizioni finali
 
@@ -917,13 +922,13 @@ I casi assicurativi ancora pendenti al momento dell’entrata in vigore della pr
 
 Se un’affezione non era assicurata secondo il diritto previgente, le conseguenze postume e le ricadute non sono assicurate neppure secondo il nuovo diritto.
 
-###### Art. 111[^199]
+###### Art. 111[^200]
 
 ###### Art. 112 Rendite di invalidità secondo il diritto previgente
 
-<sup>1</sup> Le rendite di invalidità in corso al momento dell’entrata in vigore della presente legge continuano a essere versate secondo il diritto vigente. È fatta salva la revisione conformemente all’articolo 17 LPGA[^200].[^201]
+<sup>1</sup> Le rendite di invalidità in corso al momento dell’entrata in vigore della presente legge continuano a essere versate secondo il diritto vigente. È fatta salva la revisione conformemente all’articolo 17 LPGA[^201].[^202]
 
-<sup>2</sup> ...[^202]
+<sup>2</sup> ...[^203]
 
 ###### Art. 113 Rendite per menomazione dell’integrità stabilite secondo il diritto previgente
 
@@ -935,15 +940,15 @@ Se un’affezione non era assicurata secondo il diritto previgente, le conseguen
 
 Le rendite per superstiti in corso al momento dell’entrata in vigore della presente legge continuano ad essere versate secondo il diritto previgente.
 
-###### Art. 114a[^203]
+###### Art. 114a[^204]
 
-###### Art. 115[^204]
+###### Art. 115[^205]
 
 ###### Art. 116 Esenzione fiscale
 
-La Confederazione, i Cantoni e i Comuni non possono gravare di un’imposta diretta sul reddito e sulla sostanza le rendite di invalidità e per superstiti in corso al momento dell’entrata in vigore della presente legge. Questa norma è parimenti applicabile alle rendite d’invalidità in corso in tale momento che saranno convertite in rendite di vecchiaia.[^205]
+La Confederazione, i Cantoni e i Comuni non possono gravare di un’imposta diretta sul reddito e sulla sostanza le rendite di invalidità e per superstiti in corso al momento dell’entrata in vigore della presente legge. Questa norma è parimenti applicabile alle rendite d’invalidità in corso in tale momento che saranno convertite in rendite di vecchiaia.[^206]
 
-###### Art. 117 e 118[^206]
+###### Art. 117 e 118[^207]
 
 ## Sezione 3: Entrata in vigore
 
@@ -953,9 +958,9 @@ La Confederazione, i Cantoni e i Comuni non possono gravare di un’imposta dire
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1994[^207]
+Data dell’entrata in vigore: 1° gennaio 1994[^208]
 
-# Disposizioni finali relative alla modifica del 17 giugno 2005[^208]
+# Disposizioni finali relative alla modifica del 17 giugno 2005[^209]
 
 <sup>1</sup> Le rendite d’invalidità, di riformazione professionale e per menomazione dell’integrità non ancora decise al momento dell’entrata in vigore della presente modifica di legge sono stabilite secondo il nuovo diritto.
 
@@ -965,13 +970,13 @@ Allegato
 
 # Abrogazione e modifica del diritto previgente
 
-## 1. Legge federale del 20 settembre 1949[^209] sull’assicurazione militare
+## 1. Legge federale del 20 settembre 1949[^210] sull’assicurazione militare
 
 Abrogata
 
 ## 2. a 8.
 
-...[^210]
+...[^211]
 
 [^1]: Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^2]: [CS 1 3]. A queste disp. corrispondono ora gli art. 59 cpv. 5, 60 cpv. 1 e 2, 61 cpv. 5, 68 cpv. 3 e 117 della Cost. del 18 apr. 1999 (RS 101).
@@ -1041,7 +1046,7 @@ Abrogata
 [^66]: Nuovo testo giusta l’all. n. 3 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
 [^67]: RS 811.11
 [^68]: Introdotto dall’all. n. 3 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
-[^69]: Nuovo testo giusta l’all. n. 3 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
+[^69]: Nuovo testo giusta l’all. n. 4 della LF del 30 set. 2022 (Misure di contenimento dei costi – Pacchetto 1b), in vigore dal 1° gen. 2024 (RU 2023 630; FF 2019 4981).
 [^70]: Nuovo testo del per. giusta l’all. n. 3 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
 [^71]: Nuovo testo del per. giusta l’all. n. 3 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
 [^72]: RS 832.10
@@ -1074,112 +1079,113 @@ Abrogata
 [^99]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^100]: Abrogato dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
 [^101]: RS 831.10
-[^102]: Nuovo testo giusta l’all. n. 5 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^103]: RS 830.1
-[^104]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^105]: RS 831.10
-[^106]: Nuovo testo giusta l’all. n. 5 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^107]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^108]: RS 831.10
-[^109]: Nuovo testo giusta l’all. n. 5 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^110]: RS 830.1
-[^111]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^112]: Nuovo testo giusta l’all. n. 6 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
-[^113]: Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
-[^114]: RS 831.10
-[^115]: Nuovo testo giusta l’all. n. 5 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^116]: Nuovo testo giusta il n. II dell’O del 17 dic. 1993, in vigore dal 1° lug. 1994 (RU 1994 1390; FF 1993 IV 534).
-[^117]: Nuovo testo giusta l’all. n. 11 della L del 6 ott. 1995 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
-[^118]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^119]: RS 830.1
-[^120]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^121]: Abrogato dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^122]: Nuovo testo giusta l’all. n. 8 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^123]: RS 830.1
-[^124]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^125]: Introdotto dal n. I 13 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^126]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58 cpv. 1 LParl; RS 171.10).
-[^127]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^128]: RS 830.1
-[^129]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^130]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^131]: RS 830.1
-[^132]: Nuovo testo del per. giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^133]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^134]: Nuovo testo giusta il n. II della LF del 30 set. 2016 (Adeguamento delle disposizioni con pertinenza internazionale), in vigore dal 1° gen. 2018 (RU 2017 6717; FF 2016 1).
-[^135]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^136]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^137]: RS 832.10
-[^138]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^139]: RS 830.1
-[^140]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^141]: RS 830.1
-[^142]: RS 837.0
-[^143]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^144]: RS 831.40
-[^145]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^146]: A seguito dell’avvenuto trasferimento all’INSAI dell’assicurazione militare, questo ufficio é stato soppresso.
-[^147]: Nuovo testo giusta in n. I 1 della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881; FF 2004 2493).
-[^148]: Introdotto dall’all. n. 13 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS) (RU 2007 5259; FF 2006 471). Abrogato dall’all. n. 33 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^149]: Nuovo testo giusta in n. I 1 della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881; FF 2004 2493).
-[^150]: Introdotto dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^151]: RS 830.1
-[^152]: Introdotto dal n. I 1 della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881; FF 2004 2493).
-[^153]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^102]: Nuovo testo del per. giusta l’all. n. 7 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
+[^103]: Nuovo testo giusta l’all. n. 5 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+[^104]: RS 830.1
+[^105]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^106]: RS 831.10
+[^107]: Nuovo testo giusta l’all. n. 7 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
+[^108]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^109]: RS 831.10
+[^110]: Nuovo testo giusta l’all. n. 7 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
+[^111]: RS 830.1
+[^112]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^113]: Nuovo testo giusta l’all. n. 6 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+[^114]: Nuovo testo giusta il n. I 4 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
+[^115]: RS 831.10
+[^116]: Nuovo testo giusta l’all. n. 7 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
+[^117]: Nuovo testo giusta il n. II dell’O del 17 dic. 1993, in vigore dal 1° lug. 1994 (RU 1994 1390; FF 1993 IV 534).
+[^118]: Nuovo testo giusta l’all. n. 11 della L del 6 ott. 1995 sul servizio civile, in vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
+[^119]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^120]: RS 830.1
+[^121]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^122]: Abrogato dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^123]: Nuovo testo giusta l’all. n. 8 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^124]: RS 830.1
+[^125]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^126]: Introdotto dal n. I 13 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^127]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58 cpv. 1 LParl; RS 171.10).
+[^128]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^129]: RS 830.1
+[^130]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^131]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^132]: RS 830.1
+[^133]: Nuovo testo del per. giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^134]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^135]: Nuovo testo giusta il n. II della LF del 30 set. 2016 (Adeguamento delle disposizioni con pertinenza internazionale), in vigore dal 1° gen. 2018 (RU 2017 6717; FF 2016 1).
+[^136]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^137]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^138]: RS 832.10
+[^139]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^140]: RS 830.1
+[^141]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^142]: RS 830.1
+[^143]: RS 837.0
+[^144]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^145]: RS 831.40
+[^146]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^147]: A seguito dell’avvenuto trasferimento all’INSAI dell’assicurazione militare, questo ufficio é stato soppresso.
+[^148]: Nuovo testo giusta in n. I 1 della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881; FF 2004 2493).
+[^149]: Introdotto dall’all. n. 13 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS) (RU 2007 5259; FF 2006 471). Abrogato dall’all. n. 33 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^150]: Nuovo testo giusta in n. I 1 della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881; FF 2004 2493).
+[^151]: Introdotto dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^152]: RS 830.1
+[^153]: Introdotto dal n. I 1 della LF del 18 mar. 2005 sul trasferimento della gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881; FF 2004 2493).
 [^154]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^155]: Abrogato dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^156]: RS 830.1
-[^157]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^155]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^156]: Abrogato dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^157]: RS 830.1
 [^158]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^159]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^160]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^161]: RS 830.1
-[^162]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^163]: Abrogato dall’all. n. 6 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
-[^164]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2765; FF 2000 205).
-[^165]: Nuovo testo giusta l’all. 1 n. II 84 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^166]: Introdotta dell’all. n. 13 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^167]: Nuova espr. giusta l’all. n. 33 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^168]: RS 235.1
-[^169]: Introdotto dall’all. 1 n. II 84 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^170]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2765; FF 2000 205). Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^171]: Abrogato dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^172]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2765; FF 2000 205).
-[^173]: RS 830.1
-[^174]: Nuovo testo giusta l’all. n. 13 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^175]: Introdotta dall’all. n. 13 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^176]: RS 661
-[^177]: RS 431.01
-[^178]: Introdotta dall’all. n. 13 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 19 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^179]: RS 121
-[^180]: RS 322.1
-[^181]: RS 281.1
-[^182]: Introdotto dall’all. n. 30 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^183]: RS 210
-[^184]: Introdotto dall’all. n. 13 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Abrogato dall’all. n. II 19 della LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^185]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^186]: Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^187]: RS 642.21
-[^188]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^159]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^160]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^161]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^162]: RS 830.1
+[^163]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^164]: Abrogato dall’all. n. 6 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^165]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2765; FF 2000 205).
+[^166]: Nuovo testo giusta l’all. 1 n. II 84 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^167]: Introdotta dell’all. n. 13 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^168]: Nuova espr. giusta l’all. n. 33 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^169]: RS 235.1
+[^170]: Introdotto dall’all. 1 n. II 84 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^171]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2765; FF 2000 205). Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^172]: Abrogato dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^173]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2765; FF 2000 205).
+[^174]: RS 830.1
+[^175]: Nuovo testo giusta l’all. n. 13 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^176]: Introdotta dall’all. n. 13 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^177]: RS 661
+[^178]: RS 431.01
+[^179]: Introdotta dall’all. n. 13 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 19 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^180]: RS 121
+[^181]: RS 322.1
+[^182]: RS 281.1
+[^183]: Introdotto dall’all. n. 30 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^184]: RS 210
+[^185]: Introdotto dall’all. n. 13 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Abrogato dall’all. n. II 19 della LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^186]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^187]: Abrogato dal n. I dell’O dell’AF del 21 giu. 2002, con effetto dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^188]: RS 642.21
 [^189]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
 [^190]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
 [^191]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^192]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2765; FF 2000 205). Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
-[^193]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^194]: Abrogato dall’all. n. 7 della LF del 21 giu. 2019, con effetto dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^195]: Abrogato dall’all. n. 112 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^196]: Abrogato dall’all. n. 7 della LF del 21 giu. 2019, con effetto dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^197]: Abrogato dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^198]: Abrogato dall’all. n. 112 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^199]: Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^200]: RS 830.1
-[^201]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^202]: Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^203]: Introdotto dal n. II dell’O del 17 dic. 1993 (RU 1994 1390; FF 1993 IV 534). Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^204]: Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^205]: Nuovo testo del per. giusta il n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^206]: Abrogati dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^207]: DCF dell’11 nov. 1993.
-[^208]: RU 2005 5427; FF 2005 659
-[^209]: [RU 1949 1705; 1956 825; 1959 293; 1964 245; 1968 580; 1971 1959; 1972 1069 art. 15 n.1; 1982 1676 all. n. 5, 2184 art. 116; 1990 1882; 1991 362]
-[^210]: Le mod. possono essere consultate alla RU 1993 3043.
+[^192]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^193]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2765; FF 2000 205). Nuovo testo giusta l’all. n. 4 della LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
+[^194]: Abrogati dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^195]: Abrogato dall’all. n. 7 della LF del 21 giu. 2019, con effetto dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^196]: Abrogato dall’all. n. 112 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^197]: Abrogato dall’all. n. 7 della LF del 21 giu. 2019, con effetto dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^198]: Abrogato dall’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^199]: Abrogato dall’all. n. 112 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^200]: Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^201]: RS 830.1
+[^202]: Nuovo testo giusta l’all. n. 13 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^203]: Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^204]: Introdotto dal n. II dell’O del 17 dic. 1993 (RU 1994 1390; FF 1993 IV 534). Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^205]: Abrogato dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^206]: Nuovo testo del per. giusta il n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^207]: Abrogati dal n. II 44 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^208]: DCF dell’11 nov. 1993.
+[^209]: RU 2005 5427; FF 2005 659
+[^210]: [RU 1949 1705; 1956 825; 1959 293; 1964 245; 1968 580; 1971 1959; 1972 1069 art. 15 n.1; 1982 1676 all. n. 5, 2184 art. 116; 1990 1882; 1991 362]
+[^211]: Le mod. possono essere consultate alla RU 1993 3043.
