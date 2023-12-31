@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229747/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Reglement
 Bereich der Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr *
 (RTarVZV)
-vom 15.12.2021 (Stand 01.04.2023)
+vom 15.12.2021 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)
@@ -65,6 +65,7 @@ Art. 3
 1
 
 Lernfahrausweis
+Fr. 40
 
 Fr. 30
 
@@ -102,11 +103,11 @@ Kategorie D
 
 2
 
-Fr. 40
+Fr. 10
 
 Fr. 10
-Fr. 10
 Fr. 30
+
 Fr. 30
 
 Fr. 30
@@ -124,7 +125,12 @@ Erstellen der Bewilligung für gewerbsmässige Transporte für Inhaber der Führ
 F gefordert wird
 Fr. 90
 h) * Theorieprüfung CZV
+1. * Teil 1
 Fr. 60
+2. * Teil 2
+Fr. 30
+3. * Teil 3
+Fr. 30
 i)
 besondere Prüfungen: für nachfolgende besondere Prüfungen, die von
 der Behörde angeordnet werden, wird eine Gebühr zwischen Fr. 30
@@ -155,8 +161,8 @@ Führerausweis und Bewilligungen:
 a)
 b)
 c)
+
 d)
-e)
 
 Erstellen eines Führerausweises im Kreditkartenformat (FAK)
 Ausstellen eines FAK-Duplikats nach Verlust,
@@ -164,22 +170,24 @@ Diebstahl oder Beschädigung
 Ausstellen eines schweizerischen Führerausweises im Umtausch gegen einen ausländischen
 Ausweis
 Ausstellen eines internationalen Führerausweises
-Ausstellen eines Führerausweises oder einer Bewilligung nach einem Ausweisentzug mit unterschiedlicher Dauer
 
 Fr. 50
 Fr. 40
+
 Fr. 120
 Fr. 40
-Fr. 50
-
 3
 
 741.104
+e)
+
 f)
 
+Ausstellen eines Führerausweises oder einer Bewilligung nach einem Ausweisentzug mit unterschiedlicher Dauer
 Ausstellen eines Fähigkeitsausweises (Ausweis
 95)
 
+Fr. 50
 Fr. 35
 
 2 Zulassung von Fahrzeugen zum Verkehr
@@ -334,6 +342,7 @@ Fr. 50
 Fr. 30
 
 Fr. 50
+
 Fr. 250
 
 Fr. 30
@@ -347,8 +356,10 @@ Sonderbewilligungen:
 a)
 
 b)
+
 c)
 d)
+
 e)
 
 Ausstellen einer Bewilligung zur Benützung öffentlicher Strassen auf
@@ -570,6 +581,7 @@ h)
 i)
 
 j)
+
 k)
 l)
 m)
@@ -623,6 +635,7 @@ Fr. 30 bis 50
 
 741.104
 o)
+
 p)
 q)
 r)
@@ -683,6 +696,7 @@ Bescheinigungen, Erklärungen, Zeugnisse
 
 Fr. 60
 Fr. 30
+
 Fr. 10
 Fr. max. 30
 Fr. 5
@@ -742,6 +756,10 @@ Beschluss
 22.03.2023
 22.03.2023
 22.03.2023
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
 
 Inkrafttreten
 01.01.2022
@@ -763,6 +781,10 @@ Inkrafttreten
 01.04.2023
 01.04.2023
 01.04.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 Erlass
@@ -784,6 +806,10 @@ Art. 13 Abs. 1, h)
 Art. 13 Abs. 1, j)
 Art. 13 Abs. 1, k)
 Art. 13 Abs. 1, l)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, h), 1.
+Art. 3 Abs. 1, h), 2.
+Art. 3 Abs. 1, h), 3.
 
 Änderung
 Erstfassung
@@ -805,6 +831,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 RO/AGS 2021-176
@@ -826,6 +856,10 @@ RO/AGS 2023-037
 RO/AGS 2023-037
 RO/AGS 2023-037
 RO/AGS 2023-037
+RO/AGS 2023-111
+RO/AGS 2023-111
+RO/AGS 2023-111
+RO/AGS 2023-111
 
 13
 
@@ -838,6 +872,10 @@ Erlasstitel
 Art. 3 Abs. 1, d)
 Art. 3 Abs. 1, e)
 Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, h), 1.
+Art. 3 Abs. 1, h), 2.
+Art. 3 Abs. 1, h), 3.
 Art. 3 Abs. 1, m)
 Art. 5 Abs. 1, a), 3.
 Art. 5 Abs. 1, a), 4.
@@ -861,6 +899,10 @@ Beschluss
 21.12.2022
 21.12.2022
 21.12.2022
+22.11.2023
+22.11.2023
+22.11.2023
+22.11.2023
 21.12.2022
 21.12.2022
 21.12.2022
@@ -882,6 +924,10 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2023
 01.01.2023
 01.01.2023
@@ -904,6 +950,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -924,6 +974,10 @@ RO/AGS 2023-037
 RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
+RO/AGS 2023-111
+RO/AGS 2023-111
+RO/AGS 2023-111
+RO/AGS 2023-111
 RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105

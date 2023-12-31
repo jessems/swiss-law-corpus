@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229747/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ fixant le tarif des émoluments et des frais en
 matière d'admission des personnes et des
 véhicules à la circulation routière *
 (RTarOAC)
-du 15.12.2021 (état 01.04.2023)
+du 15.12.2021 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la circulation routière du 19 décembre 1958 (LCR) et
@@ -64,6 +64,7 @@ Art. 3
 1
 
 Permis d'élève conducteur
+Fr. 40
 
 Fr. 30
 
@@ -103,9 +104,8 @@ catégorie D
 
 2
 
-Fr. 40
-
 Fr. 10
+
 Fr. 10
 Fr. 30
 Fr. 30
@@ -126,7 +126,12 @@ titulaires d'un permis de conduire des catégories B ou C, des sous-catégories 
 C1 ou de la catégorie spéciale F
 Fr. 90
 h) * examen théorique OACP
+1. * Partie 1
 Fr. 60
+2. * Partie 2
+Fr. 30
+3. * Partie 3
+Fr. 30
 i)
 examens particuliers: pour les examens particuliers suivants ordonnés
 par l'autorité, il sera perçu un émolument fixé entre Fr. 30 et Fr. 180
@@ -159,7 +164,6 @@ b)
 c)
 d)
 e)
-f)
 
 délivrance d'un permis de conduire format carte
 de crédit (pcc)
@@ -170,19 +174,23 @@ l'échange d'un permis étranger
 délivrance d'un permis international
 délivrance d'un permis ou d'une autorisation de
 conduire lors d'un retrait différencié
-établissement d'un certificat de capacité (permis
-95)
 
 Fr. 50
 Fr. 40
 Fr. 120
 Fr. 40
 Fr. 50
-Fr. 35
 
 3
 
 741.104
+f)
+
+établissement d'un certificat de capacité (permis
+95)
+
+Fr. 35
+
 2 Admission des véhicules à la circulation
 Art. 5
 1
@@ -190,8 +198,6 @@ Art. 5
 Contrôle des véhicules et de leurs équipements:
 
 a)
-
-b)
 
 4
 
@@ -227,6 +233,12 @@ Fr. 120
 motocycles, tricycles et quadricycles à moteur; remorques attelées aux motocycles,
 tricycles et quadricycles à moteur
 Fr. 50
+
+741.104
+b)
+
+c)
+
 contrôle individuel d'un véhicule non réceptionné ou partiellement réceptionné ou ayant subi une seule transformation ou modification:
 1.
 voitures automobiles légères dont le poids
@@ -236,19 +248,7 @@ Fr. 120
 remorques de transport et de travail dont le
 poids total est inférieur ou égal à 3,50 t
 Fr. 100
-
-741.104
-3. *
-
-c)
-
-d)
-
-e)
-
-f)
-
-voitures automobiles lourdes dont le poids
+3. * voitures automobiles lourdes dont le poids
 total est supérieur à 3,50 t mais inférieur ou
 égal à 18 t comprenant les véhicules pour
 le transport de choses, les chariots et les
@@ -282,6 +282,20 @@ Fr. 60
 3.
 motocycles, tricycles et quadricycles à moteur
 Fr. 30
+
+5
+
+741.104
+d)
+
+e)
+
+f)
+g)
+
+h)
+i)
+
 contrôle complémentaire
 1.
 contrôle complémentaire pour les véhicules
@@ -294,24 +308,28 @@ Fr. 50 à Fr.120
 contrôles des véhicules spéciaux et travaux particuliers (étude du dossier, cumul de transformations ou de modifications, mesures des émissions sonores ou polluantes, étalonnage de compteur, tests en charge,
 etc.): selon le temps consacré;
 contrôle non décommandé 4 jours ouvrables avant le jour fixé: émolument identique à celui prévu pour le contrôle;
-5
-
-741.104
-g)
-h)
-i)
-
 annulation dans le délai prescrit d’un rendezvous pour un contrôle technique demandé par le
 détenteur
+Fr. 20
 préparation du dossier pour les véhicules importés et les véhicules modifiés
+Fr. 25 à Fr. 100
 modification d'un poids autorisé d'un véhicule
+Fr. 40
 
 Art. 6
 1
 
+Permis de circulation:
+
+a)
+b)
+c)
+
 d)
 
 e)
+
+6
 
 Permis de circulation
 
@@ -329,37 +347,31 @@ professionnelles
 permis de circulation suite à perte, vol ou toute
 autre circonstance nécessitant son remplacement
 
-Art. 7
+Fr. 50
+Fr. 50
 
-Fr. 50
-Fr. 50
 Fr. 30
 
 Fr. 50
+
 Fr. 250
 
 Fr. 30
 
-Autorisations spéciales
+741.104
+Art. 7
+1
 
 Autorisations spéciales:
 
 a)
 
-6
-
-Fr. 25 à Fr. 100
-Fr. 40
-
-Permis de circulation:
-
-a)
 b)
+
 c)
+d)
 
-1
-
-Fr. 20
+e)
 
 délivrance d'une autorisation d'emprunter la voie publique, sur un court
 tronçon déterminé, avec des véhicules dépourvus de permis de circulation et de plaques (par véhicule pour la durée de l’autorisation):
@@ -375,14 +387,7 @@ Fr. 120
 véhicule dont le poids total est supérieur à
 18 t
 Fr. 250
-
-741.104
 4.
-b)
-c)
-d)
-e)
-
 enquête relative à la délivrance d'une autorisation selon lettre a
 et contrôle de sécurité du véhicule: selon le temps consacré;
 délivrance d'une autorisation pour circuler de
@@ -403,6 +408,8 @@ Fr. 80 à Fr. 150
 Art. 8
 1
 
+Autorisations spéciales
+
 Plaques de contrôle
 
 Plaques de contrôle:
@@ -412,19 +419,29 @@ b)
 c)
 d)
 e)
-f)
 
 voitures automobiles, voitures automobiles de
 travail et véhicules spéciaux (la paire)
-Fr. 40
 véhicules à plaque unique (motocycles, remorques, porte-vélo, etc.)
-Fr. 30
 véhicules agricoles
-Fr. 20
 véhicules automobiles immatriculés provisoirement
-Fr. 60
 motocycles immatriculés provisoirement
+
 Fr. 40
+Fr. 30
+Fr. 20
+Fr. 60
+Fr. 40
+
+7
+
+741.104
+f)
+
+g)
+
+8
+
 le SCN met aux enchères sur son site internet les numéros de plaques
 présentant un intérêt particulier. Les montants de départ des enchères
 sont les suivants:
@@ -447,27 +464,13 @@ particulier
 Fr. 100
 2.
 motocycles:
-7
-
-741.104
-2.1.
-2.2.
-2.3.
-2.4.
-
-g)
-
-h)
-i)
-j)
-
-numéros à 1 chiffre
+2.1. numéros à 1 chiffre
 Fr. 5'000
-numéros à 2 chiffres
+2.2. numéros à 2 chiffres
 Fr. 3'000
-numéros à 3 chiffres
+2.3. numéros à 3 chiffres
 Fr. 1'500
-numéros à 4 chiffres présentant un intérêt
+2.4. numéros à 4 chiffres présentant un intérêt
 particulier
 Fr. 250
 2.5 numéros à 5 chiffres présentant un intérêt
@@ -500,44 +503,49 @@ Fr. 1'500
 Fr. 250
 3.5. numéros à 5 chiffres
 Fr. 100
+
+741.104
+h)
+i)
+
+j)
+
 reprise par le même détenteur après annulation,
 perte ou vol des plaques
-Fr. 80
 dépôt de garantie pour plaques de contrôle de
 voitures automobiles délivrées avec un permis à
 court terme
-Fr. 100
 dépôt de garantie pour plaques de contrôle de
 motocycles et remorques délivrées avec un permis à court terme
-Fr. 50
 
 Art. 9
 1
+
+Fr. 80
+
+Fr. 100
+
+Fr. 50
+
+Dispositions propres aux cyclomoteurs
 
 Dispositions propres aux cyclomoteurs:
 
 a)
 b)
-8
-
-Dispositions propres aux cyclomoteurs
-
-délivrance d'un permis de circulation
-plaque pour cyclomoteur
-
-Fr. 20
-Fr. 4
-
-741.104
 c)
 d)
 e)
 
+délivrance d'un permis de circulation
+plaque pour cyclomoteur
 vignette pour cyclomoteur avec impôt (assurance
 RC non comprise)
 contrôle obligatoire extraordinaire suite à un rapport de police
 frais de délivrance d'une plaque et/ou d’une vignette pour cyclomoteur
 
+Fr. 20
+Fr. 4
 Fr. 17
 Fr. 50
 Fr. 7
@@ -575,11 +583,12 @@ Fr. 100
 Fr. 180
 Fr. 120
 
+9
+
+741.104
 4 Mesures administratives, mesures d'exécution et sanctions
 Art. 11
 1
-
-Mesures administratives
 
 Mesures administratives:
 
@@ -587,21 +596,6 @@ a)
 
 b)
 c)
-
-décision ordonnant un examen médical, un examen psychologique ou psychiatrique, un nouvel
-examen théorique ou pratique ou tous les deux,
-une course de contrôle
-retrait du permis de circulation collectif et des
-plaques professionnelles
-retrait de la délégation ou du sceau de contrôle à
-un garage
-
-Fr. 80 à Fr. 300
-Fr. 80 à Fr. 300
-Fr. 80 à Fr. 300
-9
-
-741.104
 d)
 e)
 f)
@@ -612,15 +606,26 @@ h)
 i)
 
 j)
+
 k)
 l)
 m)
 n)
-o)
-p)
-q)
-r)
 
+10
+
+Mesures administratives
+
+décision ordonnant un examen médical, un examen psychologique ou psychiatrique, un nouvel
+examen théorique ou pratique ou tous les deux,
+une course de contrôle
+Fr. 80 à Fr. 300
+retrait du permis de circulation collectif et des
+plaques professionnelles
+Fr. 80 à Fr. 300
+retrait de la délégation ou du sceau de contrôle à
+un garage
+Fr. 80 à Fr. 300
 refus de délivrer un permis d’élève conducteur ou
 un permis de conduire
 Fr. 80 à Fr. 300
@@ -659,6 +664,14 @@ Fr. 100 à Fr. 200
 de conduire ou de circulation par la police (frais
 de police en sus)
 Fr. 30 à Fr. 50
+
+741.104
+o)
+
+p)
+q)
+r)
+
 refus ou retrait de la dispense de présenter au
 contrôle individuel des véhicules lors de leur première immatriculation
 Fr. 100 à Fr. 200
@@ -667,27 +680,22 @@ Fr. 100 à Fr. 200
 autres décisions non prévues par le présent règlement
 Fr. 80 à Fr. 300
 les débours de l’autorité sont calculés conformément aux articles 2 et
-5 à 9 de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives.
+5 à 9 de la loi fixant le tarif des frais et dépens devant les autorités ju diciaires ou administratives.
 
 Art. 12
 1
 
+Sanctions
+
 Sanctions:
 
 a)
-10
-
-Sanctions
-
-émolument de la décision pénale
-
-Fr. 60 à Fr. 200
-
-741.104
 b)
 
+émolument de la décision pénale
+Fr. 60 à Fr. 200
 les débours de l'autorité sont calculés conformément aux articles 2 et 5
-à 9 de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives.
+à 9 de la loi fixant le tarif des frais et dépens devant les autorités judi ciaires ou administratives.
 
 5 Dispositions diverses
 Art. 13
@@ -720,7 +728,12 @@ Fr. 20 à Fr. 50
 h) * frais des examens médicaux, des expertises médicales, psychotechniques, psychologiques, psychiatriques: à la charge de l'intéressé et
 paiement direct à la personne ou à l'institut chargés de l'examen ou de
 l'expertise
+
+11
+
+741.104
 i)
+
 contrôle subséquent des entreprises titulaires
 d'un permis de circulation collectif et de plaques
 professionnelles
@@ -737,10 +750,6 @@ contrôle individuel précédant la première mise en
 circulation pour les véhicules automobiles légers
 réceptionnés
 Fr. 150
-
-11
-
-741.104
 n) * émoluments administratifs pour l’expertise agricole des délégataires
 Fr. 10
 o)
@@ -756,122 +765,103 @@ autres prestations non prévues par le présent règlement: selon leur importanc
 Tableau des modifications par date de décision
 Adoption
 
-Elément
+Entrée en vigueur Elément
+
+15.12.2021 01.01.2022
+21.12.2022 01.01.2023
+21.12.2022 01.01.2023
+21.12.2022 01.01.2023
+21.12.2022 01.01.2023
+21.12.2022 01.01.2023
+21.12.2022 01.01.2023
+21.12.2022 01.01.2023
+21.12.2022 01.01.2023
+21.12.2022 01.01.2023
+21.12.2022 01.01.2023
+22.03.2023 01.04.2023
+22.03.2023 01.04.2023
+22.03.2023 01.04.2023
+22.03.2023 01.04.2023
+22.03.2023 01.04.2023
+22.03.2023 01.04.2023
+22.03.2023 01.04.2023
+22.03.2023 01.04.2023
+22.11.2023 01.01.2024
+22.11.2023 01.01.2024
+22.11.2023 01.01.2024
+22.11.2023 01.01.2024
 
 Modification
 
-Source publication
-
-15.12.2021
-
-Entrée en
-vigueur
-01.01.2022
-
+Source
+publication
 Acte législatif
-
-RO/AGS 2021-176
-
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-22.03.2023
-
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.04.2023
-
-22.03.2023
-22.03.2023
-22.03.2023
-22.03.2023
-22.03.2023
-22.03.2023
-22.03.2023
-
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-
+première version RO/AGS 2021176
 Art. 3 al. 1, d)
+modifié
+RO/AGS 2022105
 Art. 3 al. 1, e)
+modifié
+RO/AGS 2022105
 Art. 3 al. 1, h)
+modifié
+RO/AGS 2022105
 Art. 3 al. 1, m)
+modifié
+RO/AGS 2022105
 Art. 5 al. 1, a), 3.
+modifié
+RO/AGS 2022105
 Art. 5 al. 1, a), 4.
+modifié
+RO/AGS 2022105
 Art. 5 al. 1, b), 3.
+modifié
+RO/AGS 2022105
 Art. 5 al. 1, b), 4.
+modifié
+RO/AGS 2022105
 Art. 5 al. 1, d), 2.
+modifié
+RO/AGS 2022105
 Art. 13 al. 1, n)
-Titre de l'acte
-législatif
+modifié
+RO/AGS 2022105
+Titre de l'acte législatif modifié
+RO/AGS 2023037
 Art. 5 al. 1, b), 3.
+modifié
+RO/AGS 2023037
 Art. 5 al. 1, b), 4.
+modifié
+RO/AGS 2023037
 Art. 13 al. 1, d)
+modifié
+RO/AGS 2023037
 Art. 13 al. 1, h)
+modifié
+RO/AGS 2023037
 Art. 13 al. 1, j)
+modifié
+RO/AGS 2023037
 Art. 13 al. 1, k)
+modifié
+RO/AGS 2023037
 Art. 13 al. 1, l)
-
-première
-version
 modifié
+RO/AGS 2023037
+Art. 3 al. 1, h)
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-RO/AGS 2023-037
-RO/AGS 2023-037
-RO/AGS 2023-037
-RO/AGS 2023-037
-RO/AGS 2023-037
-RO/AGS 2023-037
-RO/AGS 2023-037
-
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2023-037
+RO/AGS 2023111
+Art. 3 al. 1, h), 1.
+introduit
+RO/AGS 2023111
+Art. 3 al. 1, h), 2.
+introduit
+RO/AGS 2023111
+Art. 3 al. 1, h), 3.
+introduit
+RO/AGS 2023111
 
 13
 
@@ -882,118 +872,143 @@ Elément
 
 Adoption
 
+Entrée en vigueur Modification
+
 Acte législatif
 
-15.12.2021
+15.12.2021 01.01.2022
 
-Entrée en
-vigueur
-01.01.2022
-
-Titre de l'acte
-législatif
+Titre de l'acte législatif 22.03.2023 01.04.2023
 Art. 3 al. 1, d)
+
+21.12.2022 01.01.2023
+
 Art. 3 al. 1, e)
+
+21.12.2022 01.01.2023
+
 Art. 3 al. 1, h)
+
+21.12.2022 01.01.2023
+
+Art. 3 al. 1, h)
+
+22.11.2023 01.01.2024
+
+Art. 3 al. 1, h), 1.
+
+22.11.2023 01.01.2024
+
+Art. 3 al. 1, h), 2.
+
+22.11.2023 01.01.2024
+
+Art. 3 al. 1, h), 3.
+
+22.11.2023 01.01.2024
+
 Art. 3 al. 1, m)
+
+21.12.2022 01.01.2023
+
 Art. 5 al. 1, a), 3.
+
+21.12.2022 01.01.2023
+
 Art. 5 al. 1, a), 4.
+
+21.12.2022 01.01.2023
+
 Art. 5 al. 1, b), 3.
+
+21.12.2022 01.01.2023
+
 Art. 5 al. 1, b), 3.
+
+22.03.2023 01.04.2023
+
 Art. 5 al. 1, b), 4.
+
+21.12.2022 01.01.2023
+
 Art. 5 al. 1, b), 4.
+
+22.03.2023 01.04.2023
+
 Art. 5 al. 1, d), 2.
+
+21.12.2022 01.01.2023
+
 Art. 13 al. 1, d)
+
+22.03.2023 01.04.2023
+
 Art. 13 al. 1, h)
+
+22.03.2023 01.04.2023
+
 Art. 13 al. 1, j)
+
+22.03.2023 01.04.2023
+
 Art. 13 al. 1, k)
+
+22.03.2023 01.04.2023
+
 Art. 13 al. 1, l)
+
+22.03.2023 01.04.2023
+
 Art. 13 al. 1, n)
 
-22.03.2023
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-21.12.2022
-22.03.2023
-21.12.2022
-22.03.2023
-21.12.2022
-22.03.2023
-22.03.2023
-22.03.2023
-22.03.2023
-22.03.2023
-21.12.2022
+21.12.2022 01.01.2023
 
 14
 
-Modification
-
-Source publication
-RO/AGS 2021-176
-
-01.04.2023
-
-première
-version
+Source
+publication
+première version RO/AGS 2021176
 modifié
-
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.04.2023
-01.01.2023
-01.04.2023
-01.01.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.01.2023
-
+RO/AGS 2023037
 modifié
+RO/AGS 2022105
 modifié
+RO/AGS 2022105
 modifié
+RO/AGS 2022105
 modifié
+RO/AGS 2023111
+introduit
+RO/AGS 2023111
+introduit
+RO/AGS 2023111
+introduit
+RO/AGS 2023111
 modifié
+RO/AGS 2022105
 modifié
+RO/AGS 2022105
 modifié
+RO/AGS 2022105
 modifié
+RO/AGS 2022105
 modifié
+RO/AGS 2023037
 modifié
+RO/AGS 2022105
 modifié
+RO/AGS 2023037
 modifié
+RO/AGS 2022105
 modifié
+RO/AGS 2023037
 modifié
+RO/AGS 2023037
 modifié
+RO/AGS 2023037
 modifié
+RO/AGS 2023037
 modifié
-
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2022-105
-RO/AGS 2023-037
-RO/AGS 2022-105
-RO/AGS 2023-037
-RO/AGS 2022-105
-RO/AGS 2023-037
-RO/AGS 2023-037
-RO/AGS 2023-037
-RO/AGS 2023-037
-RO/AGS 2023-037
-RO/AGS 2022-105
-
-RO/AGS 2023-037
+RO/AGS 2023037
+modifié
+RO/AGS 2022105
