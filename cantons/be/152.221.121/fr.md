@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224201/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation et les tâches de la Direction de la santé, des affaires
 sociales et de l’intégration (Ordonnance d’organisation DSSI, OO DSSI)
-du 30.06.2021 (état au 01.01.2023)
+du 30.06.2021 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2, et 50, alinéa 1, lettre b
@@ -52,10 +52,11 @@ Conseil, ni du Conseil-exécutif, ni d'une autre autorité.
 Elle est chargée dans son champ d'activité des relations avec les autorités fédérales ainsi que de la collaboration intercantonale et, lorsque la compétence
 est cantonale, de la collaboration internationale.
 
+1)
+
 RSB 152.01
 * Tableaux des modifications à la fin du document
 21-057
-1)
 
 152.221.121
 
@@ -79,7 +80,7 @@ Unité administrative assimilée *
 1
 La Commission cantonale d’éthique de la recherche (CCER Berne) instituée
 par l’ordonnance du 20 août 2014 sur la Commission cantonale d’éthique de la
-recherche (OCCER)1) relève de la Direction. La CCER Berne est assimilée à
+recherche (OCCER)2) relève de la Direction. La CCER Berne est assimilée à
 un office et est rattachée administrativement à l’Office de la santé. *
 2
 
@@ -108,11 +109,12 @@ k* …
 2
 Le Conseil-exécutif et la Direction peuvent constituer des commissions
 consultatives non permanentes.
-Il convient de veiller à une répartition équitable des hommes et des femmes
-au sein des commissions.
 3
 
-1)
+Il convient de veiller à une répartition équitable des hommes et des femmes
+au sein des commissions.
+
+2)
 
 RSB 811.05
 
@@ -159,9 +161,10 @@ dernière.
 
 Ils définissent l'organisation de leur unité administrative dans un règlement et
 fixent par écrit les tâches, les compétences et les responsabilités de leurs collaborateurs et collaboratrices.
+3
+
 Les présentes dispositions s'appliquent par analogie aux chefs et cheffes
 d'état-major, de division, de section et de service.
-3
 
 152.221.121
 
@@ -222,7 +225,7 @@ des organes de coordination intercantonaux dans les domaines de la santé, des a
 o
 a compétence pour la préparation et la mise en œuvre de la stratégie de
 propriétaire selon les articles 12 et 13 de l’ordonnance du 23 octobre
-2013 sur les soins hospitaliers (OSH)1);
+2013 sur les soins hospitaliers (OSH)3);
 p* …
 Art. 8
 2. Tâches interoffices et prestations de service
@@ -230,9 +233,7 @@ Art. 8
 Le Secrétariat général
 a * conseille le directeur ou la directrice, les offices de la Direction ainsi que
 la CCER Berne sur les questions juridiques et veille à l’application uniforme du droit au sein de la Direction;
-b
-instruit les procédures selon la législation sur l’information concernant la
-consultation des dossiers de la Direction;
+b * instruit les procédures selon la législation sur l’information concernant l'accès aux informations de la Direction;
 c
 pourvoit, par le biais de sa coordination et de son assistance, à la planification, à l'exécution, au controlling et au compte rendu dans tout ce qui
 touche aux tâches (objectifs et mesures) et aux ressources de la Direction;
@@ -252,7 +253,7 @@ i
 est chargé des questions touchant au bilinguisme et de la gestion du Service de traduction;
 k
 gère les autres services centraux, tels que l'enregistrement, le tri et la distribution du courrier, la messagerie, la reprographie, les fournitures, l'intendance et les services techniques;
-1)
+3)
 
 RSB 812.112
 
@@ -327,22 +328,22 @@ population, en particulier le Service sanitaire coordonné et la direction des
 l
 
 la prise en charge des frais conformément à l’article 41, alinéa 3 de la loi
-fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) 1), la réception
-des annonces au sens de l’article 44, alinéa 2 LAMal ainsi que les procédures récursoires sur la base des articles 79a LAMal et 14 bis, alinéa 2 de
-la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI) 2);
-m l'octroi d'autorisations au sens de l'article 8 de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA) 3) et l'exécution des autres tâches dévolues par cette loi à l'autorité cantonale délivrant les autorisations;
+fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)4), la réception
+des annonces au sens de l’article 44, alinéa 2 LAMal ainsi que les procédures récursoires sur la base des articles 79a LAMal et 14bis, alinéa 2 de
+la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)5);
+m l'octroi d'autorisations au sens de l'article 8 de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA) 6) et l'exécution des autres tâches dévolues par cette loi à l'autorité cantonale délivrant les autorisations;
 n
 la reconnaissance de la formation de logopédiste au sens de l'article 50
-de l'ordonnance fédérale du 27 juin 1995 sur l'assurance-maladie (OAMal)4);
+de l'ordonnance fédérale du 27 juin 1995 sur l'assurance-maladie (OAMal)7);
 o
 l’exécution de l’article 119 du Code pénal suisse du 21 décembre 1937
-(CP)5);
+(CP)8);
 p
 la libération du secret professionnel au sens de l'article 8, alinéa 2 et du
-devoir de discrétion au sens de l'article 27, alinéa 2 de la loi du 2 décembre 1984 sur la santé publique (LSP)6);
+devoir de discrétion au sens de l'article 27, alinéa 2 de la loi du 2 décembre 1984 sur la santé publique (LSP)9);
 q
 la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de
-la loi fédérale du 17 décembre 2004 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) 7);
+la loi fédérale du 17 décembre 2004 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation)10);
 r
 la préparation des contrats de prestation et, hormis ceux relevant des
 soins hospitaliers, leur conclusion.
@@ -355,23 +356,24 @@ L’Office de l’intégration et de l’action sociale traite les affaires qui 
 d'expert, et exécute les tâches incombant au canton dans les domaines
 a
 b
-1)
-2)
-3)
 4)
-5)
-6)
-7)
 
 de l’intégration,
 de l’aide sociale individuelle,
+
 RS 832.10
 RS 831.20
+6)
 RS 810.11
+7)
 RS 832.102
+8)
 RS 311.0
+9)
 RSB 811.01
+10)
 RS 211.111.1
+5)
 
 152.221.121
 
@@ -404,7 +406,7 @@ h
 i
 k
 l
-1)
+11)
 
 les mesures et structures favorisant l'insertion sociale et professionnelle,
 en particulier les institutions de prévention et de soutien à la famille, les
@@ -420,7 +422,7 @@ l’aide aux victimes d’infractions, y compris le traitement des demandes et
 la représentation de la Direction auprès des autorités de justice administrative et des tribunaux aux niveaux cantonal et fédéral,
 le contrôle des dépenses sociales des communes en vue de leur admission à la compensation des charges, l’exécution de la compensation des
 charges, les paiements compensatoires découlant de la loi du 1 er février
-2012 sur la protection de l’enfant et de l’adulte (LPEA) 1) et la fixation des
+2012 sur la protection de l’enfant et de l’adulte (LPEA)11) et la fixation des
 contributions des biens de bourgeoisie,
 les conseils et l’information, dans son champ d’activité, aux organes et au
 personnel des services sociaux et des institutions spécialisées, notamment en matière de formation continue et de perfectionnement,
@@ -457,7 +459,7 @@ des prestations réciproques,
 l’autorisation et la surveillance des fournisseurs de prestations,
 l’édiction des décisions visées à l’article 8, alinéa 2 de l’ordonnance du 24
 janvier 2018 sur les technologies de l’information et de la communication
-de l’administration cantonale (OTIC)1).
+de l’administration cantonale (OTIC)12).
 
 b
 c
@@ -484,7 +486,7 @@ c
 d
 e*
 f*
-1)
+12)
 
 un secrétaire général ou une secrétaire générale,
 deux secrétaires généraux adjoints ou secrétaires générales adjointes,
@@ -499,11 +501,11 @@ RSB 152.042
 
 10
 
-Le médecin cantonal ou la médecin cantonale doit disposer d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la loi fédérale du 23
-juin 2006 sur les professions médicales universitaires (loi sur les professions
-médicales, LPMéd)1) et d’un titre postgrade fédéral, d’un titre postgrade étranger reconnu selon la LPMéd ou d’une formation postgrade équivalente.
 2
 
+Le médecin cantonal ou la médecin cantonale doit disposer d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la loi fédérale du 23
+juin 2006 sur les professions médicales universitaires (loi sur les professions
+médicales, LPMéd)13) et d’un titre postgrade fédéral, d’un titre postgrade étranger reconnu selon la LPMéd ou d’une formation postgrade équivalente.
 3
 
 Le pharmacien cantonal ou la pharmacienne cantonale doit être titulaire d’un
@@ -526,37 +528,38 @@ f
 g
 h
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
+13)
 
-ordonnance exploratoire du 16 septembre 2020 sur la gestion des données dans le projet ERP, étape 1 (OE données ERP) 2),
+ordonnance exploratoire du 16 septembre 2020 sur la gestion des données dans le projet ERP, étape 1 (OE données ERP)14),
 ordonnance du 24 octobre 2001 sur les commissions spécialisées
-(OCom)3),
-ordonnance du 18 mai 2005 sur le personnel (OPers) 4),
+(OCom)15),
+ordonnance du 18 mai 2005 sur le personnel (OPers)16),
 ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (ordonnance sur les émoluments; OEmo) 5),
+cantonale (ordonnance sur les émoluments; OEmo)17),
 ordonnance du 8 juin 1994 concernant le service médical scolaire
-(OSMS)6),
-ordonnance du 8 mai 2013 sur les mesures de pédagogie spécialisée (ordonnance sur la pédagogie spécialisée, OPSpéc) 7),
-ordonnance cantonale du 22 octobre 2014 sur la protection de la population (OCPP)8),
+(OSMS)18),
+ordonnance du 8 mai 2013 sur les mesures de pédagogie spécialisée (ordonnance sur la pédagogie spécialisée, OPSpéc)19),
+ordonnance cantonale du 22 octobre 2014 sur la protection de la population (OCPP)20),
 ordonnance du 23 octobre 2002 sur les droits et les devoirs des patients
-et patientes et des professionnels et professionnelles de la santé (ordonnance sur les patients et les professionnels de la santé, OPat) 9),
+et patientes et des professionnels et professionnelles de la santé (ordonnance sur les patients et les professionnels de la santé, OPat)21),
+
 RS 811.11
 RSB 152.081
+15)
 RSB 152.221.121.1
+16)
 RSB 153.011.1
+17)
 RSB 154.21
+18)
 RSB 430.41
+19)
 RSB 432.281
+20)
 RSB 521.10
+21)
 RSB 811.011
+14)
 
 11
 i
@@ -574,57 +577,58 @@ u
 v
 w
 
+22)
+
 152.221.121
 ordonnance du 20 août 2014 sur la Commission cantonale d’éthique de la
-recherche (OCCER)1),
+recherche (OCCER)22),
 ordonnance du 24 octobre 2001 sur les activités professionnelles dans le
-secteur sanitaire (ordonnance sur la santé publique, OSP)2),
+secteur sanitaire (ordonnance sur la santé publique, OSP)23),
 ordonnance du 27 octobre 2010 sur les enterrements et les incinérations
-(OEIn)3),
-ordonnance du 23 octobre 2013 sur les soins hospitaliers (OSH)4),
+(OEIn)24),
+ordonnance du 23 octobre 2013 sur les soins hospitaliers (OSH)25),
 ordonnance du 20 juin 2012 portant introduction de la législation fédérale
-sur les stupéfiants (OiLStup)5),
-ordonnance du 19 septembre 2007 sur la Commission cantonale de promotion de la santé et de lutte contre les dépendances (OCPSD) 6),
-ordonnance du 9 décembre 2015 portant introduction de la législation fédérale sur les épidémies (OiLEp)7),
+sur les stupéfiants (OiLStup)26),
+ordonnance du 19 septembre 2007 sur la Commission cantonale de promotion de la santé et de lutte contre les dépendances (OCPSD)27),
+ordonnance du 9 décembre 2015 portant introduction de la législation fédérale sur les épidémies (OiLEp)28),
 ordonnance du 4 novembre 2020 sur les mesures destinées à lutter
-contre l’épidémie de COVID-19 (O COVID-19)8),
-ordonnance du 30 octobre 2019 portant introduction de la législation fédérale sur l’enregistrement des maladies oncologiques (OiLEMO)9),
-ordonnance du 23 octobre 1996 sur le contrôle des viandes (OCoV) 10),
-ordonnance d'introduction du 22 septembre 1993 de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)11),
-ordonnance sur les exceptions à la limitation de l’admission des fournisseurs de prestations à pratiquer à la charge de l’assurance-maladie obligatoire (OEA)12),
-ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc)13),
+contre l’épidémie de COVID-19 (O COVID-19)29),
+ordonnance du 30 octobre 2019 portant introduction de la législation fédérale sur l’enregistrement des maladies oncologiques (OiLEMO)30),
+ordonnance du 23 octobre 1996 sur le contrôle des viandes (OCoV)31),
+ordonnance d'introduction du 22 septembre 1993 de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)32),
+ordonnance sur les exceptions à la limitation de l’admission des fournisseurs de prestations à pratiquer à la charge de l’assurance-maladie obligatoire (OEA)33),
+ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc)34),
 ordonnance du 18 septembre 1996 sur les foyers et les ménages privés
 prenant en charge des personnes tributaires de soins (Ordonnance sur
-les foyers, OFoy)14),
+les foyers, OFoy)35),
 
 RSB 811.05
 RSB 811.111
-3)
+24)
 RSB 811.811
-4)
+25)
 RSB 812.112
-5)
+26)
 RSB 813.131
-6)
+27)
 RSB 813.133
-7)
+28)
 RSB 815.122
-8)
+29)
 RSB 815.123
-9)
+30)
 RSB 815.210
-10)
+31)
 RSB 817.191
-11)
+32)
 RSB 820.131
-12)
+33)
 RSB 842.111.5
-13)
+34)
 RSB 860.111
-14)
+35)
 RSB 862.51
-1)
-2)
+23)
 
 152.221.121
 x
@@ -634,16 +638,16 @@ z
 12
 
 ordonnance du 8 février 2006 sur les institutions pédagogiques et sociopédagogiques cantonales de la Direction de la santé, des affaires sociales
-et de l’intégration (ordonnance sur les institutions pédagogiques, OIPS) 7),
+et de l’intégration (ordonnance sur les institutions pédagogiques, OIPS)36),
 arrêté du Conseil-exécutif du 10 décembre 2003 concernant l'adhésion du
 canton de Berne à la Convention intercantonale relative aux institutions
-sociales (CIIS)8),
-ordonnance cantonale du 3 novembre 1999 sur les épizooties (OCE) 9).
+sociales (CIIS)37),
+ordonnance cantonale du 3 novembre 1999 sur les épizooties (OCE)38).
 
 Art. 15
 Abrogation d'un texte législatif
 1
-L’ordonnance du 29 novembre 2000 sur l'organisation et les tâches de la Direction de la santé, des affaires sociales et de l’intégration (ordonnance d'organisation DSSI, OO DSSI)10) est abrogée.
+L’ordonnance du 29 novembre 2000 sur l'organisation et les tâches de la Direction de la santé, des affaires sociales et de l’intégration (ordonnance d'organisation DSSI, OO DSSI)39) est abrogée.
 Art. 16
 Entrée en vigueur
 1
@@ -660,30 +664,32 @@ Les modifications des articles 3, alinéa 2, 4, alinéa 1, lettre b, 5, alinéa 
 alinéa 1, lettres b, f et p, 8, alinéa 1, lettre a, 10, alinéa 3, 12 et 13, alinéa 1,
 lettres e et f s'appliquent à partir du 1er janvier 2023.
 
+36)
+
 RSB 862.61
 RSB 862.71
-9)
+38)
 RSB 916.51
-10)
+39)
 RSB 152.221.121
-7)
-8)
+37)
 
 13
 
 152.221.121
 
+2
+
 Les dispositions de l'ordonnance du 8 février 2006 sur les institutions pédagogiques et socio-pédagogiques cantonales de la Direction de la santé, des affaires sociales et de l'intégration (ordonnance sur les institutions pédagogiques,
-OIPS)1) restent applicables, à l'exception de l'article 13, jusqu'au 31 décembre
+OIPS)40) restent applicables, à l'exception de l'article 13, jusqu'au 31 décembre
 2022. Les services compétents de la Direction de la santé, des affaires sociales et de l'intégration et les comités des institutions demandent l'accord des
 services compétents de la Direction de l'intérieur et de la justice et de ceux de
 la Direction de l'instruction publique et de la culture pour les décisions dont les
 effets se prolongent au-delà de l'année 2022.
-2
 
 Berne, le 30 juin 2021
 
-1)
+40)
 
 RSB 862.61
 
@@ -725,6 +731,7 @@ Décision
 23.11.2022
 23.11.2022
 23.11.2022
+15.11.2023
 
 Entrée en vigueur
 01.08.2021
@@ -755,6 +762,7 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
 
 Elément
 
@@ -790,6 +798,7 @@ Annexe 1
 Art. 4 al. 1, a
 Art. 4 al. 1, i
 Art. 4 al. 1, k
+Art. 8 al. 1, b
 
 première version
 modifié
@@ -819,6 +828,7 @@ Contenu modifié
 abrogé
 modifié
 abrogé
+modifié
 
 21-057
 21-107
@@ -848,6 +858,7 @@ abrogé
 22-105
 22-105
 22-105
+23-075
 
 15
 
@@ -873,6 +884,7 @@ Art. 7 al. 1, e
 Art. 7 al. 1, f
 Art. 7 al. 1, p
 Art. 8 al. 1, a
+Art. 8 al. 1, b
 Art. 8 al. 1, f
 Art. 8 al. 1, g
 Art. 8 al. 1, l
@@ -902,6 +914,7 @@ Annexe 1
 06.04.2022
 06.04.2022
 06.04.2022
+15.11.2023
 06.04.2022
 06.04.2022
 06.04.2022
@@ -932,6 +945,7 @@ Entrée en vigueur
 01.05.2022
 01.05.2022
 01.05.2022
+01.01.2024
 01.05.2022
 01.05.2022
 01.05.2022
@@ -970,6 +984,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -994,6 +1009,7 @@ Contenu modifié
 22-037
 22-037
 22-037
+23-075
 22-037
 22-037
 22-037
