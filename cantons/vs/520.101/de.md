@@ -1,29 +1,33 @@
 ---
 jurisdiction: "VS"
 number: "520.101"
-title: "Reglement über die Administration während des Zivilschutzdienstes auf Stufe Gemeinde und Kanton"
+title: "Reglement über die Administration während des Zivilschutzdienstes"
 lang: "de"
-version: "2006-06-09"
-source: "https://lex.vs.ch/api/fr/texts_of_law/520.101/versions/1882/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.101/versions/3301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19341"
 format: "lexwork"
 ---
 
 520.101
 
-Reglement<br>über die Administration während des Zivilschutzdienstes auf Stufe Gemeinde und Kanton
+Reglement<br>über die Administration während des Zivilschutzdienstes \*
 
-vom 10.05.2006 (Stand 09.06.2006)
+(RAZSD)
+
+vom 10.05.2006 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen die Artikel 57 der Kantonsverfassung und 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten;
+eingesehen Artikel 57 der Kantonsverfassung;
 
-eingesehen Artikel 75 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 4. Oktober 2002 (BZG);
+eingesehen Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 
-eingesehen Artikel 2 des Ausführungsgesetzes zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz vom 11. Februar 2005;
+eingesehen Artikel 96 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz vom 20. Dezember 2019 (BZG);
 
-auf Antrag des Departements für Finanzen, Institutionen und Sicherheit,
+eingesehen Artikel 15 Absatz 3 des Ausführungsgesetzes zur Bundesgesetzgebung über den Zivilschutz vom 10. September 2010 (AGZSG);
+
+auf Antrag des für die Sicherheit zuständigen Departements, \*
 
 beschliesst:
 
@@ -31,7 +35,7 @@ beschliesst:
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Das vorliegende Reglement regelt die einheitliche Verwaltung des Zivilschutzdienstes auf Stufe Gemeinde und Kanton.
+<sup>1</sup> Das vorliegende Reglement regelt die einheitliche Verwaltung des Zivilschutzdienstes. \*
 
 ###### Art. 2 Geltungsbereich
 
@@ -39,15 +43,15 @@ beschliesst:
 
 - a) für Ausbildungsdienste des Zivilschutzes, die im kantonalen Ausbildungszentrum durchgeführt werden;
 - b) für Wiederholungskurse;
-- c) für Einsätze des Zivilschutzes, welche durch den Staatsrat oder den Gemeinderat befohlen worden sind.
+- c) \* für Einsätze des Zivilschutzes.
 
 # 2 Sold
 
 ###### Art. 3 Soldabgabe
 
-<sup>1</sup> Der Sold, welcher dem Grad entspricht, der im Dienstbüchlein eingetragen ist, wird am Ende der Dienstleistung oder der Abrechnungsperiode ausbezahlt.
+<sup>1</sup> Der Sold, welcher dem Grad entspricht, der im Dienstbüchlein eingetragen ist, wird am Ende der Dienstleistung ausbezahlt. \*
 
-<sup>2</sup> Die Soldabgabe erfolgt per Geldüberweisung oder in Bargeld.
+<sup>2</sup> Die Soldabgabe erfolgt per Geldüberweisung. \*
 
 ###### Art. 4 Reise am Vortag
 
@@ -81,43 +85,17 @@ beschliesst:
 
 <sup>2</sup> Der Wohnort der schutzpflichtigen Person ist primär der Ort, wo seine Identitätspapiere hinterlegt sind, andernfalls der Ort, wo er eingeteilt ist.
 
-# 4 Rechnungswesen
+# 4 … \*
 
-###### Art. 10 Verantwortlichkeit
+###### Art. 10 \* …
 
-<sup>1</sup> Die aufbietende Stelle legt die Verantwortlichkeiten für die Kontrolle und Durchführung des Rechnungswesens fest.
+###### Art. 11 \* …
 
-<sup>2</sup> Für jede Dienstleistung ist ein verantwortlicher Fourier zu bestimmen.
+###### Art. 12 \* …
 
-###### Art. 11 Buchhaltung
+###### Art. 13 \* …
 
-<sup>1</sup> Für alle Dienstleistungen des Zivilschutzes ist eine Buchhaltung zu führen.
-
-<sup>2</sup> Die Buchhaltung gibt Auskunft über Einnahmen, Ausgaben und die Verteilung der Kosten der entsprechenden Dienstleistung.
-
-<sup>3</sup> Die Referenznummer muss der Beilage der "Weisungen des Bundesamtes für Sozialversicherung an die Rechnungsführer und Rechnungsführerinnen des Zivilschutzes betreffend die Bescheinigung der Diensttage gemäss Erwerbsersatzordnung" entsprechen.
-
-<sup>4</sup> Die Richtigkeit der Buchhaltungsbelege ist durch den Rechnungsführer zu bestätigen und durch die vorgesetzte Stelle zu überprüfen.
-
-<sup>5</sup> Die Belege sind den gesetzlichen Vorgaben entsprechend aufzubewahren.
-
-###### Art. 12 Buchhaltungsperiode
-
-<sup>1</sup> Die Buchhaltungsperiode entspricht der Dauer der Dienstleistung.
-
-<sup>2</sup> Bei einen Aufgebot für Einsätze gemäss Artikel 27 Absatz 2 BZG dauert die Buchhaltungsperiode einen Kalendermonat.
-
-###### Art. 13 Teilnehmerliste und Kontrolle der Diensttage
-
-<sup>1</sup> Für jede Dienstleitung ist eine Teilnehmerliste und eine Kontrolle der Diensttage zu erstellen.
-
-<sup>2</sup> Die Teilnehmerliste und die Kontrolle der Diensttage sind integrierende Bestandteile der Buchhandlung.
-
-<sup>3</sup> Die Eintragungen im Dienstbüchlein und auf der Meldekarte der Erwerbsausfallsentschädigung müssen mit den Angaben der Teilnehmerliste und der Kontrolle der Diensttage übereinstimmen.
-
-###### Art. 14 Bescheinigung der Diensttage gemäss Erwerbsersatzordnung
-
-<sup>1</sup> Die Weisungen des Bundesamtes für Sozialversicherung an die Rechnungsführer der Armee und des Zivilschutzes betreffend die Bescheinigung der geleisteten Diensttage gemäss Erwerbsersatzordnung sind anwendbar.
+###### Art. 14 \* …
 
 # 5 Medizinischer Bereich
 
@@ -164,9 +142,33 @@ CSW BO/Abl. 23/2006
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 10.05.2006 | 09.06.2006 | Erlass | Erstfassung | BO/Abl. 23/2006 |
+| 20.03.2024 | 01.01.2024 | Erlasstitel | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Ingress | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 1 Abs. 1 | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 2 Abs. 1, c) | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 3 Abs. 1 | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 3 Abs. 2 | geändert | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Titel 4 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 10 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 11 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 12 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 13 | aufgehoben | RO/AGS 2024-034 |
+| 20.03.2024 | 01.01.2024 | Art. 14 | aufgehoben | RO/AGS 2024-034 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 10.05.2006 | 09.06.2006 | Erstfassung | BO/Abl. 23/2006 |
+| Erlasstitel | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Ingress | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Art. 1 Abs. 1 | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Art. 2 Abs. 1, c) | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Art. 3 Abs. 1 | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Art. 3 Abs. 2 | 20.03.2024 | 01.01.2024 | geändert | RO/AGS 2024-034 |
+| Titel 4 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 10 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 11 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 12 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 13 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
+| Art. 14 | 20.03.2024 | 01.01.2024 | aufgehoben | RO/AGS 2024-034 |
