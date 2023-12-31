@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/236510/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/238873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ Kanton Zug
 
 Schulgesetz *
 (SchulG)
-Vom 27. September 1990 (Stand 1. Januar 2020)
+Vom 27. September 1990 (Stand 1. Januar 2024)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 4 und § 41 Abs. 1 Bst. b der Kantonsverfassung1), *
+gestützt auf § 4 und § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug
+(Kantonsverfassung, KV) vom 31. Januar 18941), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -43,9 +44,7 @@ Entwicklung der Kinder und ist bestrebt, diese nach demokratischen und
 christlichen Grundsätzen zu selbstständigen, lebensfrohen, charaktervollen
 Menschen zu erziehen, die der Gemeinschaft und der Umwelt gegenüber
 verantwortungsbewusst handeln.
-3
-Die Schule vermittelt den Schülern Kenntnisse, Fähigkeiten, Fertigkeiten
-sowie Werthaltungen für ihre persönliche und berufliche Zukunft; sie fördert deren Fachkompetenzen sowie deren Lern-, Selbst- und Sozialkompetenzen. Bildung ist auf lebenslanges Lernen ausgerichtet. *
+
 1)
 
 BGS 111.1
@@ -55,6 +54,10 @@ GS 23, 693
 1
 
 412.11
+3
+
+Die Schule vermittelt den Schülern Kenntnisse, Fähigkeiten, Fertigkeiten
+sowie Werthaltungen für ihre persönliche und berufliche Zukunft; sie fördert deren Fachkompetenzen sowie deren Lern-, Selbst- und Sozialkompetenzen. Bildung ist auf lebenslanges Lernen ausgerichtet. *
 § 4
 Schulträger
 1
@@ -441,6 +444,16 @@ Schuldienste weitergegeben werden, soweit diese Daten für die Aufgabenerfüllun
 nicht ausgeschlossen haben.
 6
 Alle übrigen Datenbekanntgaben benötigen die Zustimmung der Erziehungsberechtigten.
+§ 23b *
+Kantonale Leistungstests
+1
+Es werden kantonale Leistungstests in der Primarschule und in der Oberstufe durchgeführt.
+2
+Die Veröffentlichung der Ergebnisse von kantonalen Leistungstests, welche Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen,
+Klassen und Schulen ermöglichen, ist untersagt.
+3
+Ranglisten gestützt auf die Ergebnisse von kantonalen Leistungstests auf
+der Ebene Schülerinnen und Schüler, Klasse und Schule sind untersagt.
 § 24
 Disziplinarmassnahmen
 1
@@ -467,7 +480,11 @@ wird. *
 Kindergarten
 1
 Der Kindergarten dauert ein bis zwei Jahre. *
+10
+
+412.11
 2
+
 Ein Jahr vor dem Übertritt in die Primarstufe ist der Besuch des Kindergartens obligatorisch. *
 3
 Die Kinder des freiwilligen Kindergartens unterstehen diesem Gesetz und
@@ -478,11 +495,7 @@ am 31. Oktober möglich. *
 1
 Nach dem Besuch des obligatorischen Kindergartens erfolgt der Übertritt
 in die Primarstufe. *
-10
-
-412.11
 2
-
 In besonderen Fällen kann auf Gesuch der Erziehungsberechtigten oder
 der Kindergartenlehrperson und nach deren Anhörung eine Wiederholung
 des obligatorischen Kindergartens bewilligt werden. *
@@ -515,20 +528,17 @@ Die Realschule bereitet die Schüler auf eine Berufslehre vor.
 4
 Die Sekundarschule bereitet die Schüler auf eine Berufslehre oder auf eine
 weitere schulische Ausbildung vor.
+
+11
+
+412.11
 5
+
 Für das Verfahren über die Zuweisung in die einzelnen Schularten gelten
 besondere Bestimmungen1). *
 6
 Für den Wechsel zwischen den Schularten gelten besondere Bestimmungen. Der Übertritt begabter Schüler in das 6-jährige Gymnasium ist durch
 gezielte Massnahmen zu gewährleisten. *
-
-1)
-
-BGS 412.114
-
-11
-
-412.11
 § 31 *
 Kooperative Oberstufe
 1
@@ -563,7 +573,15 @@ Der Kanton entrichtet der Gemeinde für ausserkantonale Schüler die
 Normpauschale der Sekundarstufe I.
 3
 Der Kanton und die Gemeinde regeln den Anteil des Kantons am Schulgeld ausserkantonaler Schüler.
+1)
+2)
 
+12
+
+BGS 412.114
+BGS 413.113
+
+412.11
 2.2.3a Freiwillige Grund- oder Basisstufe *
 § 32b *
 Berechtigung und Verpflichtung
@@ -571,16 +589,7 @@ Berechtigung und Verpflichtung
 Die Gemeinden sind berechtigt,
 a) anstelle des Kindergartens und der 1. Primarklasse die Grundstufe
 oder
-2)
-
-12
-
-BGS 413.113
-
-412.11
-b)
-
-anstelle des Kindergartens und der 1. sowie 2. Primarklasse die Basisstufe
+b) anstelle des Kindergartens und der 1. sowie 2. Primarklasse die Basisstufe
 zu führen.
 2
 Sie sind verpflichtet, ein ausreichendes Lehrpersonenpensum an den Klassen der Grund- oder Basisstufe sicherzustellen.
@@ -611,17 +620,14 @@ Die besondere Förderung ist in erster Linie innerhalb der Regelklasse sowie kla
 Bei der besonderen Förderung lernbehinderter oder verhaltensauffälliger
 Kinder innerhalb der Regelklasse unterstützt ein Schulischer Heilpädagoge
 den Unterricht.
-4
-Über die besondere Förderung wird nach Anhören der Erziehungsberechtigten, der Klassenlehrperson und des Schulischen Heilpädagogen entschieden, über die Anordnung von laufbahnbestimmenden Massnahmen aufgrund einer Stellungnahme des Schulpsychologischen Dienstes. *
-5
-Es gelten besondere Bestimmungen1). *
-1)
-
-BGS 412.112
-
 13
 
 412.11
+4
+
+Über die besondere Förderung wird nach Anhören der Erziehungsberechtigten, der Klassenlehrperson und des Schulischen Heilpädagogen entschieden, über die Anordnung von laufbahnbestimmenden Massnahmen aufgrund einer Stellungnahme des Schulpsychologischen Dienstes. *
+5
+Es gelten besondere Bestimmungen1). *
 § 34 *
 Sonderschulung
 1
@@ -635,6 +641,8 @@ insbesondere den Rektor und die Erziehungsberechtigten, in eine Gesamtbeurteilun
 eine Mitfinanzierung.
 3
 Der Kanton entscheidet über die Mitfinanzierung der Sonderschulung. *
+3a
+Der Kanton übernimmt die Kosten der logopädischen Therapie für Jugendliche bzw. Erwachsene im Alter von 16 bis 20 Jahren, die bereits logopädische Unterstützung benötigten. *
 4
 Die Wohnsitzgemeinde entscheidet über die Zuweisung eines Kindes in
 Kenntnis des Antrags des Schulpsychologischen Dienstes und des kantonalen Mitfinanzierungsentscheids. *
@@ -648,7 +656,16 @@ Qualität in der Regelklasse erhalten bleibt.
 2
 Für die Träger der Sonderschulen gelten die Leistungsvereinbarungen, die
 insbesondere deren Aufgaben in den Regelklassen der gemeindlichen Schulen und die finanzielle Abgeltung durch den Kanton regeln. *
+
+1)
+
+14
+
+BGS 412.112
+
+412.11
 3
+
 Die Wohnsitzgemeinde des entsprechenden Kindes trägt 50% der Kosten,
 die der Kanton für die Schüler aus der betreffenden Gemeinde gemäss Leistungsvereinbarung aufzuwenden hat. Lehnt die Direktion für Bildung und
 Kultur eine Mitfinanzierung ab, so hat die Gemeinde 100% der Kosten zu
@@ -662,11 +679,7 @@ den Vorgaben des kantonalen Konzepts Sonderpädagogik und der entsprechenden int
 Für die Träger der Sonderschulen gelten die Leistungsvereinbarungen, die
 insbesondere den Auftrag der Schulen und die finanzielle Abgeltung durch
 den Kanton regeln. *
-14
-
-412.11
 3
-
 Die Wohnsitzgemeinde des entsprechenden Kindes trägt 50% der Kosten,
 die der Kanton für die Schüler aus der betreffenden Gemeinde gemäss Leistungsvereinbarung aufzuwenden hat. Lehnt die Direktion für Bildung und
 Kultur eine Mitfinanzierung ab, so hat die Gemeinde 100% der Kosten zu
@@ -688,6 +701,10 @@ mit dieser Schule. *
 Die Wohnsitzgemeinde des entsprechenden Kindes trägt 50% der Kosten,
 sofern die Direktion für Bildung und Kultur die Mitfinanzierung für die
 Sonderschulung gutgeheissen hat, andernfalls 100%. *
+
+15
+
+412.11
 § 37
 Heilpädagogische Früherziehung
 1
@@ -700,9 +717,6 @@ heilpädagogischen Früherziehung beauftragt. *
 Auf deren Gesuch hin wird über die Dauer und Finanzierung einer
 heilpädagogischen Früherziehung entschieden. *
 
-15
-
-412.11
 2.2.5. Talentförderung
 § 37bis * Talentförderung in Kunst und Sport
 1
@@ -720,6 +734,9 @@ die Direktion für Bildung und Kultur eine Mitfinanzierung ab, so hat die
 Gemeinde 100% dieser Kosten zu tragen.
 
 2.3. … *
+
+16
+
 § 38 *
 
 …
@@ -736,6 +753,7 @@ Gemeinde 100% dieser Kosten zu tragen.
 
 …
 
+412.11
 2.4. Schuldienste
 § 42
 Definition
@@ -747,12 +765,7 @@ Träger der Schuldienste sind die Gemeinden oder der Kanton.
 3
 Die Gemeinden können einen Schuldienst gemeinsam führen und auch
 Private damit beauftragen.
-
-16
-
-412.11
 4
-
 Soweit in diesem Gesetz keine besondere Regelung vorgesehen ist, haben
 die Träger für die Kosten aufzukommen.
 § 43 *
@@ -782,14 +795,6 @@ d) Didaktisches Zentrum.
 2
 Für die Nutzung der Verkehrsinstruktion durch vom Kanton Zug anerkannte Privatschulen werden Gebühren erhoben. Deren Höhe richtet sich
 nach den für die Zuger Polizei massgebenden Rechtserlassen. *
-
-2.5. Lehrer
-§ 45 *
-Lehrberechtigung
-1
-Zum Unterrichten berechtigt ist, wer im Besitz
-a) * eines von der Pädagogischen Hochschule Zug ausgestellten Diploms
-ist;
 1)
 
 BGS 412.31
@@ -797,9 +802,14 @@ BGS 412.31
 17
 
 412.11
-b)
-
-eines von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten kantonalen oder ausländischen Lehrdiploms
+2.5. Lehrer
+§ 45 *
+Lehrberechtigung
+1
+Zum Unterrichten berechtigt ist, wer im Besitz
+a) * eines von der Pädagogischen Hochschule Zug ausgestellten Diploms
+ist;
+b) eines von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten kantonalen oder ausländischen Lehrdiploms
 ist;
 c) * einer befristeten oder unbefristeten Lehrbewilligung ist.
 2
@@ -827,23 +837,22 @@ a) gegen sie ein Verbot einer beruflichen oder organisierten ausserberuflichen T
 oder volljährigen besonders schutzbedürftigen Personen umfasst, besteht (Art. 67 StGB);
 b) in ihrem Privatauszug ein Eintrag wegen eines Sexualdelikts gegen
 Kinder oder wegen Kinderpornografie besteht.
-2
-Im Übrigen gelten die Bestimmungen über die Anstellung in den entsprechenden Spezialerlassen des Kantons, insbesondere des Lehrpersonalgesetzes2). *
-§ 47
-Auftrag
-1
-Der berufliche Auftrag des Lehrers richtet sich nach dem allgemeinen Bildungs- und Erziehungsauftrag und den Lehrplänen.
+
 1)
-2)
 
 18
 
 SR 311
-BGS 412.31
 
 412.11
 2
 
+Im Übrigen gelten die Bestimmungen über die Anstellung in den entsprechenden Spezialerlassen des Kantons, insbesondere des Lehrpersonalgesetzes1). *
+§ 47
+Auftrag
+1
+Der berufliche Auftrag des Lehrers richtet sich nach dem allgemeinen Bildungs- und Erziehungsauftrag und den Lehrplänen.
+2
 Er umfasst die folgenden Teilbereiche:
 a) Unterricht und Erziehung;
 b) Planung, Vorbereitung, Organisation und Auswertung des Unterrichts;
@@ -874,7 +883,17 @@ Weiterbildung und Nachqualifikation
 1
 Die Gemeinden unterstützen die Lehrer bei der Erfüllung ihrer Weiterbildungspflicht durch gemeindliche Veranstaltungen und finanzielle Beiträge
 an den Besuch von Kursen entsprechend dem Nutzen für die berufliche Tätigkeit.
+1)
+2)
+
+BGS 412.31
+BGS 412.112
+
+19
+
+412.11
 2
+
 Der Kanton beteiligt sich zu 50% an den Kursgeldkosten und kann einen
 Beitrag an die Spesen gewähren, wenn der Bildungsrat für die Ausübung einer bestimmten Lehrtätigkeit eine Nachqualifikation für amtierende Lehrer
 anordnet.
@@ -886,13 +905,6 @@ anordnet.
 
 …
 
-2)
-
-BGS 412.112
-
-19
-
-412.11
 § 52 *
 
 …
@@ -930,18 +942,18 @@ Die Beurteilung erfolgt im Rahmen von Mitarbeitergesprächen. *
 
 …
 
-2.6. Schulbehörden und Organe *
-§ 59 *
-
 1)
 
 20
 
-…
-
 BGS 412.112
 
 412.11
+2.6. Schulbehörden und Organe *
+§ 59 *
+
+…
+
 2.6.1. Gemeindliche Schulbehörden und Organe *
 § 60 *
 Gemeinderat
@@ -975,6 +987,10 @@ bewilligt Ausnahmen für den schulfreien Mittwochnachmittag;
 e) stellt Antrag betreffend Anstellung des Rektors und des Schularztes.
 4
 Erziehungsberechtigte mit schulpflichtigen Kindern sind in der Schulkommission angemessen vertreten. Zudem gehören ihr der Rektor mit Antragsrecht und ein Vertreter der Lehrerschaft mit beratender Stimme an.
+
+21
+
+412.11
 § 62 *
 Schulpräsidium
 1
@@ -983,11 +999,7 @@ der kantonalen Schulbehörden und des Gemeinderates.
 2
 Er gehört dem Gemeinderat an und ist in dessen Vertretung Verbindungsorgan zwischen den gemeindlichen und kantonalen Schulbehörden. Er ist
 Vorgesetzter des Rektors.
-21
-
-412.11
 3
-
 Er leitet die Sitzungen der Schulkommission. In dringenden Fällen handelt
 er für die Schulkommission und orientiert sie anschliessend über die getroffenen Massnahmen.
 4
@@ -1017,15 +1029,16 @@ e) * beurteilt die Schulleiter;
 f) * bewilligt Gesuche für die Intensivweiterbildung;
 g) * bewilligt den Besuch der öffentlichen Schule in einer anderen
 Gemeinde;
+
+22
+
+412.11
 h) * entscheidet über die Promotion auf der Primarstufe, den früheren oder
 späteren Übertritt von der Kindergartenstufe in die Primarstufe bzw.
 von der Grund- oder Basisstufe in die daran anschliessende Primarklasse, die Niveauwechsel sowie den Wechsel der Schulart auf der Sekundarstufe I;
 i) * entscheidet über die Androhung eines Schulausschlusses, über einen
 befristeten und unbefristeten Schulausschluss und die notwendigen
 Massnahmen zur Wiedereingliederung in der gemeindlichen bzw. einer anderen Schule;
-22
-
-412.11
 j) * entscheidet über die besondere Förderung und die Zuweisung in eine
 Kleinklasse;
 k) * entscheidet über die Zuweisung zur Sonderschulung und zur Talentförderung;
@@ -1053,6 +1066,9 @@ e) genehmigt die vertragliche Abmachung einer Gemeinde mit einer ausserkantonale
 f)
 schliesst Leistungsvereinbarungen mit den Trägern der Sonderschulen
 und der mit der heilpädagogischen Früherziehung beauftragten Institution ab;
+23
+
+412.11
 f1) * …
 g) entscheidet über die an anerkannte Privatschulen zu gewährenden Beiträge;
 h) entscheidet über die finanzielle Hilfe an die Auslandschweizerschule;
@@ -1063,9 +1079,6 @@ legt jene Leistungen und Aufwendungen fest, für die Elternbeiträge
 erhoben werden können;
 k) legt fest, in welchen Fächern der kooperativen Oberstufe Niveaukurse
 geführt werden;
-23
-
-412.11
 l) * entscheidet über Beiträge an Zuger Studierende einer weiterführenden
 Schule oder einer Fachschule;1)
 m) legt für ausserkantonale Schüler die Höhe der Schulgelder an kantonalen Schulen fest;
@@ -1093,6 +1106,15 @@ c) beschliesst Rahmenbedingungen zum Qualitätsentwicklungskonzept
 der gemeindlichen Schulen und überprüft die Einhaltung;
 d) legt die Schwerpunkte für die externe Evaluation fest;
 e) * …
+
+1)
+
+24
+
+Delegation an die Direktion für Bildung und Kultur für den Entscheid über Beiträge an Zuger Studierende einer weiterführenden Schule oder einer Fachschule (§ 5 Abs. 1 Ziff. 3 der
+Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+
+412.11
 e1) erlässt für die gemeindlichen Schulen die Lehrpläne mit Stundentafeln
 und genehmigt die Lehrpläne mit Stundentafeln der ersten zwei
 Jahreskurse des 6-jährigen Gymnasiums2);
@@ -1102,18 +1124,6 @@ Lehrpersonen für bestimmte Lehrtätigkeiten an;
 g) * legt die Anzahl Wochenlektionen für den Religionsunterricht fest;
 h) * legt für die öffentlich-rechtlichen Schulen die Schulferien fest;
 i) * …
-1)
-
-2)
-
-24
-
-Delegation an die Direktion für Bildung und Kultur für den Entscheid über Beiträge an Zuger Studierende einer weiterführenden Schule oder einer Fachschule (§ 5 Abs. 1 Ziff. 3 der
-Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-§ 65 Abs. 3 Bst. e1) wurde bei der Bereinigung der Vorlage Nr. 2198, Laufnummer 14285
-aus Versehen entfernt. Von der Staatskanzlei formlos berichtigt am 19. Mai 2014.
-
-412.11
 j) * erteilt Bewilligungen an Privatschulen zur Abgabe von zugerischen
 Zeugnissen.
 3a
@@ -1142,6 +1152,14 @@ Koordination im Schulwesen;
 b) plant und koordiniert mit den gemeindlichen Schulen die Qualitätsentwicklung im Schulwesen und bearbeitet die damit zusammenhängenden Fragen;
 c) bewilligt Schulversuche;
 d) führt die kantonalen Schulentwicklungsprojekte;
+2)
+
+§ 65 Abs. 3 Bst. e1) wurde bei der Bereinigung der Vorlage Nr. 2198, Laufnummer 14285
+aus Versehen entfernt. Von der Staatskanzlei formlos berichtigt am 19. Mai 2014.
+
+25
+
+412.11
 e) * ist zuständig für die fachliche Aussensicht der gemeindlichen Schulen
 (externe Evaluation) und erstattet dem Bildungsrat Bericht;
 e1) * kann auf Begehren einer Privatschule im Rahmen ihrer Kapazitäten
@@ -1153,9 +1171,6 @@ h) * prüft die Umsetzung der gesetzlichen Bestimmungen;
 i) * entscheidet über befristete oder unbefristete Lehrbewilligungen und
 den Entzug der Lehrberechtigung;
 j) * bewilligt die Überschreitung der Höchstzahl der Klassengrösse;
-25
-
-412.11
 k) * bewilligt die Führung der Sekundarstufe I ohne Aufteilung in Schularten;
 l) * entscheidet über die Mitfinanzierung bei einer Sonderschulung und
 bei einer Talentförderung;
@@ -1182,16 +1197,15 @@ Sie kann zur Begutachtung von Spezialfragen Kommissionen einsetzen.
 Schulkommission und Schulleitung
 1
 Die Organe der kantonalen Schulen werden in den Spezialgesetzen geregelt.
+26
 
+412.11
 2.7. Schulanlagen und Schulmobiliar
 § 69
 Zuständigkeit
 1
 Die Schulträger sind verpflichtet, die notwendigen Unterrichtsräume und
 Anlagen sowie das erforderliche Schulmobiliar zur Verfügung zu stellen.
-
-26
-
 § 70 *
 
 …
@@ -1200,7 +1214,6 @@ Anlagen sowie das erforderliche Schulmobiliar zur Verfügung zu stellen.
 
 …
 
-412.11
 3. Weiterführende Schulen und Hochschulen
 § 72
 Weiterführende Schulen
@@ -1220,32 +1233,29 @@ Die Höhe des Beitrages ist in der Regel so anzusetzen, dass die Studierenden au
 5
 Mit Dritten können über die Ausbildung von Zuger Studierenden an weiterführenden Schulen und die Leistungen an die Betriebskosten Vereinbarungen abgeschlossen werden. In diesen Vereinbarungen können entsprechend der Anzahl Zuger Schüler Betriebs-, nicht aber Baubeiträge festgelegt
 werden. *
+
+1)
+
+Delegation an die Direktion für Bildung und Kultur für den Entscheid über Beiträge an Zuger Studierende einer weiterführenden Schule oder einer Fachschule (§ 5 Abs. 1 Ziff. 3 der
+Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+
+27
+
+412.11
 § 73
 Hochschulen
 1
 Der Kanton schafft die Voraussetzungen für den Zugang von Zuger Studenten zu den Hochschulen.
 2
 Zu diesem Zweck beteiligt er sich an der Interkantonalen Vereinbarung
-über Hochschulbeiträge2).
+über Hochschulbeiträge1).
 
 4. Privatschulen und Privatschulung *
 § 74
 Zulassung
 1
 Die Errichtung von Privatschulen ist gewährleistet. Die Privatschulen bedürfen der Anerkennung, wenn sie den Unterricht im Bereich der obligatorischen Schulzeit übernehmen wollen. *
-1)
-
-2)
-
-Delegation an die Direktion für Bildung und Kultur für den Entscheid über Beiträge an Zuger Studierende einer weiterführenden Schule oder einer Fachschule (§ 5 Abs. 1 Ziff. 3 der
-Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-SR 414.23
-
-27
-
-412.11
 2
-
 Privatschulung ist zulässig, wenn besondere Gründe vorliegen. Sie bedarf
 der Bewilligung. Es gelten dafür besondere Bestimmungen. *
 3
@@ -1267,7 +1277,18 @@ dieser Prüfung ist der Direktion für Bildung und Kultur zuzustellen. *
 Der Unterricht an Privatschulen und bei der Privatschulung darf nur von
 Lehrpersonen erteilt werden, die im Besitz eines von der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren oder eines von ihr anerkannten Diploms sind. Es können Ausnahmen bewilligt werden. *
+
+1)
+2)
+
+28
+
+SR 414.23
+BGS 412.112
+
+412.11
 5
+
 Die Privatschulen haben zu Beginn des Schuljahres und bei einem Neueintritt dem Rektor der Gemeinde, in der ein Kind schulpflichtig ist, die Personalien der ihre Schule besuchenden Kinder mitzuteilen.
 6
 Privatschulen und Privatschulung für ausländische Kinder können anerkannt bzw. bewilligt werden, wenn der Unterricht nach den Lehrplänen des
@@ -1280,14 +1301,6 @@ Privatschulen, die im Kanton Zug einen Unterricht ausserhalb der obligatorischen
 Für die Diplomprüfungen gelten besondere Bestimmungen. *
 3
 Vorbehalten bleiben die Spezialgesetze.
-
-2)
-
-28
-
-BGS 412.112
-
-412.11
 § 77
 Massnahmen und Entzug
 1
@@ -1307,11 +1320,14 @@ Wenn eine Gemeinde Kinder zur Erfüllung der Schulpflicht einer Privatschule zuw
 2
 Anerkannten Privatschulen, die im Kanton Zug den Unterricht der obligatorischen Schulzeit anbieten, können Beiträge gewährt werden, um die
 Schulgeldbeiträge der Zuger Schülerinnen und Schüler zu reduzieren. Der
-Kantonsbeitrag pro Schülerin bzw. Schüler beträgt pro Jahr 1000 Franken
-auf der Kindergarten- und Primarstufe sowie 2000 Franken auf der Sekundarstufe I. *
+Kantonsbeitrag pro Schülerin bzw. Schüler entspricht einer halben Normpauschale pro Schulkind. *
 3
 Diese Schulen können die obligatorischen kantonalen Lehrmittel für die
 Zuger Schüler zu den gleichen Bedingungen beziehen wie die gemeindlichen Schulen. *
+
+29
+
+412.11
 § 79
 Auslandschweizerschulen
 1
@@ -1324,13 +1340,6 @@ geprüft, und es werden Massnahmen zur Qualitätsentwicklung vorgeschlagen (exte
 3
 Ihr kann finanzielle Hilfe gewährt werden. *
 
-1)
-
-SR 418.0
-
-29
-
-412.11
 5. Allgemeine Weiterbildung *
 § 80 *
 Grundsatz
@@ -1354,12 +1363,19 @@ Kanton und Gemeinden stellen im Rahmen ihrer Möglichkeiten ihre Anlagen gemeinn
 4
 …*
 
+1)
+
+30
+
+SR 418.0
+
+412.11
 6. Rechtspflege
 § 83
 Grundsatz
 1
 Die Rechtspflege richtet sich nach den Bestimmungen des Gesetzes über
-den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) 1),
+den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) 2),
 soweit dieses Gesetz nicht ausdrücklich eine Ausnahme vorsieht.
 § 84 *
 Einsprache
@@ -1370,13 +1386,6 @@ a) * einzelne Beurteilungen im Semesterzeugnis und die Promotion oder
 Nichtpromotion in eine höhere Klasse beim Rektor. Der Entscheid ist
 endgültig, wenn die angefochtene Beurteilung keinen Einfluss auf die
 Promotion hat.
-1)
-
-30
-
-BGS 162.1
-
-412.11
 b) * einzelne Beurteilungen im Abschlusszeugnis oder die Verweigerung
 des Diploms bei Mittelschulabschlussprüfungen bei der zuständigen
 Prüfungskommission. Der Entscheid ist endgültig, wenn die angefochtene Beurteilung keinen Einfluss auf die Abschlussprüfung hat.
@@ -1402,6 +1411,13 @@ Zuweisung in eine Schulart der Sekundarstufe I im Rahmen des
 Einspracheentscheide gemäss § 84 Abs. 1 Bst. b dieses Gesetzes.
 2
 Die Schülerbeurteilung wird nur in Bezug auf Verfahrensfehler und Willkür überprüft.
+2)
+
+BGS 162.1
+
+31
+
+412.11
 § 86 *
 Verwaltungsgerichtsbeschwerde
 1
@@ -1415,16 +1431,7 @@ Strafbestimmungen
 Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden,
 wird gemäss Übertretungsstrafgesetz1) bestraft: *
 a) wer ein Kind an der Erfüllung der Schulpflicht hindert;
-1)
-
-BGS 312.1
-
-31
-
-412.11
-b)
-
-wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig
+b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig
 nicht zum Schulbesuch oder zur Befolgung von Anordnungen der
 Schulbehörden anhält;
 c) wer sonstwie diesem Gesetz oder dessen Ausführungsbestimmungen
@@ -1435,44 +1442,44 @@ Eine Anzeige an die zuständige kantonale Behörde erfolgt durch den Präsidente
 Aufgehobene Erlasse
 1
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden folgende Erlasse aufgehoben:
-a) das Schulgesetz für den Kanton Zug vom 31. Oktober 19681);
+a) das Schulgesetz für den Kanton Zug vom 31. Oktober 19682);
 b) das Gesetz betreffend Förderung freiwilliger Hauswirtschaftskurse
-vom 17. Dezember 19812);
-c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 19703);
-d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 19734);
-e) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz Cham vom 28. November 19855);
-f)
-der Kantonsratsbeschluss über die Erhöhung der Studienbeiträge an
-die Lehramtskandidaten der Lehrerinnenseminare Bernarda Menzingen und Heiligkreuz Cham sowie des Evangelischen Lehrerseminars
-Zürich vom 5. Juli 19736);
-g) der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere Schulen vom 23. Februar 19787).
-§ 89 *
-Übergangsbestimmungen
-1
-Änderung vom 17. Dezember 1998:
-a) Diese Änderung tritt am 1. August 2000 in Kraft;
+vom 17. Dezember 19813);
+c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 19704);
+d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 19735);
+
 1)
 2)
 3)
 4)
 5)
-6)
-7)
 
 32
 
+BGS 312.1
 GS 19, 481
 GS 22, 197
 GS 19, 775
 GS 20, 319
-GS 22, 719
-GS 20, 321
-GS 21, 115
 
 412.11
-b)
+e)
+f)
 
-Die Einführung der neuen Organisationsform auf der Sekundarstufe I
+g)
+
+der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz Cham vom 28. November 19851);
+der Kantonsratsbeschluss über die Erhöhung der Studienbeiträge an
+die Lehramtskandidaten der Lehrerinnenseminare Bernarda Menzingen und Heiligkreuz Cham sowie des Evangelischen Lehrerseminars
+Zürich vom 5. Juli 19732);
+der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere Schulen vom 23. Februar 19783).
+
+§ 89 *
+Übergangsbestimmungen
+1
+Änderung vom 17. Dezember 1998:
+a) Diese Änderung tritt am 1. August 2000 in Kraft;
+b) Die Einführung der neuen Organisationsform auf der Sekundarstufe I
 erfolgt gestaffelt ab dem 7. Schuljahr;
 c) Der Regierungsrat kann den Gemeinden für die dreijährige Einführungsphase einen Stundenpool für die subventionsberechtigte Freistellung der am Projekt beteiligten Lehrpersonen bewilligen.
 2
@@ -1488,19 +1495,33 @@ b) sofern innert eines Jahres seit der rechtskräftigen Zusicherung mit der
 Ausführung begonnen wird.
 In diesen Fällen gelten die Bestimmungen über das Genehmigungsverfahren
 und die Höhe der Beiträge des bisherigen Rechts (GS 22, 693) weiter.
+
+1)
+2)
+3)
+
+GS 22, 719
+GS 20, 321
+GS 21, 115
+
+33
+
+412.11
 2
-...1)
+
+...4)
+
 § 90
 Inkrafttreten
 1
 Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung auf den 1. August 1991 in Kraft.
 
-1)
+4)
+
+34
 
 Hinfällige Übergangsbestimmung
-
-33
 
 412.11
 
@@ -1542,8 +1563,6 @@ Beschluss
 03.05.2007
 03.05.2007
 03.05.2007
-
-34
 
 Inkrafttreten
 01.08.1991
@@ -1697,6 +1716,8 @@ GS 29, 255
 GS 29, 255
 GS 29, 255
 
+35
+
 412.11
 Beschluss
 03.05.2007
@@ -1738,6 +1759,8 @@ Beschluss
 03.05.2007
 03.05.2007
 03.05.2007
+
+36
 
 Inkrafttreten
 01.08.2007
@@ -1903,8 +1926,6 @@ GS 29, 255
 GS 29, 255
 GS 29, 255
 
-35
-
 412.11
 Beschluss
 03.05.2007
@@ -1946,8 +1967,6 @@ Beschluss
 06.05.2010
 06.05.2010
 06.05.2010
-
-36
 
 Inkrafttreten
 01.08.2007
@@ -2113,6 +2132,8 @@ GS 30, 531
 GS 30, 531
 GS 30, 531
 
+37
+
 412.11
 Beschluss
 06.05.2010
@@ -2154,6 +2175,8 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+
+38
 
 Inkrafttreten
 17.07.2010
@@ -2319,8 +2342,6 @@ GS 2013/046
 GS 2013/046
 GS 2013/046
 
-37
-
 412.11
 Beschluss
 23.05.2013
@@ -2362,8 +2383,6 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
-
-38
 
 Inkrafttreten
 01.08.2013
@@ -2483,212 +2502,6 @@ geändert
 eingefügt
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-GS 2013/046
-
-412.11
-Beschluss
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-23.05.2013
-
-Inkrafttreten
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-
-Element
-§ 61 Abs. 3, d)
-§ 63 Abs. 2
-§ 63 Abs. 4, c)
-§ 63 Abs. 4, d)
-§ 63 Abs. 4, e)
-§ 63 Abs. 4, f)
-§ 63 Abs. 4, g)
-§ 63 Abs. 4, h)
-§ 63 Abs. 4, i)
-§ 63 Abs. 4, j)
-§ 63 Abs. 4, k)
-§ 63 Abs. 4, l)
-§ 63 Abs. 5
-§ 64 Abs. 1
-§ 64 Abs. 2
-§ 65 Abs. 3
-§ 65 Abs. 3, a)
-§ 65 Abs. 3, f)
-§ 65 Abs. 3, g)
-§ 65 Abs. 3, h)
-§ 65 Abs. 3, i)
-§ 65 Abs. 3, j)
-§ 65 Abs. 3a
-§ 66 Abs. 3
-§ 66 Abs. 3, h)
-§ 66 Abs. 3, i)
-§ 66 Abs. 3, j)
-§ 66 Abs. 3, k)
-§ 66 Abs. 3, l)
-§ 66 Abs. 3, m)
-§ 66 Abs. 3, n)
-§ 66 Abs. 3, o)
-§ 66 Abs. 3, p)
-§ 66 Abs. 3, q)
-§ 66 Abs. 3, r)
-§ 72 Abs. 1
-§ 72 Abs. 5
-Titel 4.
-§ 74 Abs. 1
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -2766,20 +2579,226 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
-02.04.2015
-02.04.2015
-02.04.2015
-02.04.2015
-02.04.2015
-02.04.2015
-02.04.2015
-02.04.2015
-02.04.2015
-02.04.2015
-02.04.2015
-02.04.2015
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
 
 40
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+
+Element
+§ 61 Abs. 3, d)
+§ 63 Abs. 2
+§ 63 Abs. 4, c)
+§ 63 Abs. 4, d)
+§ 63 Abs. 4, e)
+§ 63 Abs. 4, f)
+§ 63 Abs. 4, g)
+§ 63 Abs. 4, h)
+§ 63 Abs. 4, i)
+§ 63 Abs. 4, j)
+§ 63 Abs. 4, k)
+§ 63 Abs. 4, l)
+§ 63 Abs. 5
+§ 64 Abs. 1
+§ 64 Abs. 2
+§ 65 Abs. 3
+§ 65 Abs. 3, a)
+§ 65 Abs. 3, f)
+§ 65 Abs. 3, g)
+§ 65 Abs. 3, h)
+§ 65 Abs. 3, i)
+§ 65 Abs. 3, j)
+§ 65 Abs. 3a
+§ 66 Abs. 3
+§ 66 Abs. 3, h)
+§ 66 Abs. 3, i)
+§ 66 Abs. 3, j)
+§ 66 Abs. 3, k)
+§ 66 Abs. 3, l)
+§ 66 Abs. 3, m)
+§ 66 Abs. 3, n)
+§ 66 Abs. 3, o)
+§ 66 Abs. 3, p)
+§ 66 Abs. 3, q)
+§ 66 Abs. 3, r)
+§ 72 Abs. 1
+§ 72 Abs. 5
+Titel 4.
+§ 74 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+
+412.11
+Beschluss
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
+02.04.2015
 
 Inkrafttreten
 01.08.2013
@@ -2945,6 +2964,8 @@ GS 2015/065
 GS 2015/065
 GS 2015/065
 
+41
+
 412.11
 Beschluss
 02.04.2015
@@ -2978,6 +2999,12 @@ Beschluss
 29.11.2018
 29.11.2018
 29.11.2018
+25.01.2024
+25.01.2024
+25.01.2024
+25.01.2024
+
+42
 
 Inkrafttreten
 01.08.2016
@@ -3011,6 +3038,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 § 53 Abs. 1
@@ -3044,6 +3075,10 @@ Erlasstitel
 § 66 Abs. 3, p)
 § 75 Abs. 3
 § 82 Abs. 4
+Ingress
+§ 23b
+§ 34 Abs. 3a
+§ 78 Abs. 2
 
 Änderung
 geändert
@@ -3077,6 +3112,10 @@ eingefügt
 aufgehoben
 geändert
 aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2015/065
@@ -3110,8 +3149,10 @@ GS 2019/069
 GS 2019/068
 GS 2019/069
 GS 2019/068
-
-41
+GS 2024/025
+GS 2024/025
+GS 2024/025
+GS 2024/025
 
 412.11
 
@@ -3119,6 +3160,7 @@ GS 2019/068
 Element
 Erlass
 Erlasstitel
+Ingress
 Ingress
 § 3 Abs. 3
 § 3 Abs. 3
@@ -3152,14 +3194,12 @@ Ingress
 § 12 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 1a
-§ 12 Abs. 1b
-
-42
 
 Beschluss
 27.09.1990
 28.11.2017
 02.04.2015
+25.01.2024
 03.05.2007
 23.05.2013
 03.05.2007
@@ -3192,12 +3232,12 @@ Beschluss
 03.05.2007
 02.04.2015
 02.04.2015
-02.04.2015
 
 Inkrafttreten
 01.08.1991
 01.01.2018
 01.08.2016
+01.01.2024
 01.08.2007
 01.08.2013
 01.08.2007
@@ -3230,10 +3270,10 @@ Inkrafttreten
 01.08.2007
 01.08.2016
 01.08.2016
-01.08.2016
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 eingefügt
@@ -3268,12 +3308,12 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
-eingefügt
 
 GS Fundstelle
 GS 23, 693
 GS 2017/075
 GS 2015/065
+GS 2024/025
 GS 29, 255
 GS 2013/046
 GS 29, 255
@@ -3306,10 +3346,12 @@ GS 2013/046
 GS 29, 255
 GS 2015/065
 GS 2015/065
-GS 2015/065
+
+43
 
 412.11
 Element
+§ 12 Abs. 1b
 § 12 Abs. 2
 § 12 Abs. 2
 § 12 Abs. 2
@@ -3346,11 +3388,13 @@ Element
 § 21 Abs. 1
 § 22
 § 23a
+§ 23b
 § 24 Abs. 3
-§ 24 Abs. 3
-§ 24 Abs. 4
+
+44
 
 Beschluss
+02.04.2015
 03.05.2007
 23.05.2013
 02.04.2015
@@ -3387,11 +3431,11 @@ Beschluss
 03.05.2007
 03.05.2007
 23.05.2013
-03.05.2007
-23.05.2013
+25.01.2024
 03.05.2007
 
 Inkrafttreten
+01.08.2016
 01.08.2007
 01.08.2013
 01.08.2016
@@ -3428,11 +3472,11 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.08.2013
-01.08.2007
-01.08.2013
+01.01.2024
 01.08.2007
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -3469,11 +3513,11 @@ Titel geändert
 geändert
 totalrevidiert
 eingefügt
-geändert
-geändert
 eingefügt
+geändert
 
 GS Fundstelle
+GS 2015/065
 GS 29, 255
 GS 2013/046
 GS 2015/065
@@ -3510,14 +3554,13 @@ GS 29, 255
 GS 29, 255
 GS 29, 255
 GS 2013/046
+GS 2024/025
 GS 29, 255
-GS 2013/046
-GS 29, 255
-
-43
 
 412.11
 Element
+§ 24 Abs. 3
+§ 24 Abs. 4
 § 24 Abs. 4
 § 24bis
 Titel 2.2.1.
@@ -3555,12 +3598,10 @@ Titel 2.2.4.
 § 33 Abs. 1
 § 33 Abs. 2
 § 33bis
-§ 33bis Abs. 4
-§ 33bis Abs. 5
-
-44
 
 Beschluss
+23.05.2013
+03.05.2007
 23.05.2013
 03.05.2007
 23.05.2013
@@ -3598,10 +3639,10 @@ Beschluss
 23.05.2013
 23.05.2013
 06.05.2010
-23.05.2013
-23.05.2013
 
 Inkrafttreten
+01.08.2013
+01.08.2007
 01.08.2013
 01.08.2007
 01.08.2013
@@ -3639,10 +3680,10 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 17.07.2010
-01.08.2013
-01.08.2013
 
 Änderung
+geändert
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -3680,10 +3721,10 @@ totalrevidiert
 geändert
 aufgehoben
 eingefügt
-geändert
-geändert
 
 GS Fundstelle
+GS 2013/046
+GS 29, 255
 GS 2013/046
 GS 29, 255
 GS 2013/046
@@ -3721,13 +3762,16 @@ GS 30, 531
 GS 2013/046
 GS 2013/046
 GS 30, 531
-GS 2013/046
-GS 2013/046
+
+45
 
 412.11
 Element
+§ 33bis Abs. 4
+§ 33bis Abs. 5
 § 34
 § 34 Abs. 3
+§ 34 Abs. 3a
 § 34 Abs. 4
 § 34bis
 § 34bis Abs. 2
@@ -3762,13 +3806,15 @@ Titel 2.3.
 § 45 Abs. 1, c)
 § 45 Abs. 2
 § 45a
-§ 46
-§ 46 Abs. 1a
-§ 46 Abs. 1b
+
+46
 
 Beschluss
+23.05.2013
+23.05.2013
 06.05.2010
 23.05.2013
+25.01.2024
 23.05.2013
 06.05.2010
 23.05.2013
@@ -3803,13 +3849,13 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
-29.10.2015
-29.10.2015
-29.10.2015
 
 Inkrafttreten
+01.08.2013
+01.08.2013
 17.07.2010
 01.08.2013
+01.01.2024
 01.08.2013
 17.07.2010
 01.08.2013
@@ -3844,54 +3890,54 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.02.2016
-01.02.2016
-01.02.2016
 
 Änderung
-totalrevidiert
 geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
 geändert
 totalrevidiert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+eingefügt
 totalrevidiert
 geändert
 geändert
 geändert
-eingefügt
-Titel geändert
-eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2013/046
+GS 2013/046
 GS 30, 531
 GS 2013/046
+GS 2024/025
 GS 2013/046
 GS 30, 531
 GS 2013/046
@@ -3926,14 +3972,12 @@ GS 2013/017
 GS 2013/046
 GS 2013/046
 GS 2013/046
-GS 2016/004
-GS 2016/004
-GS 2016/004
-
-45
 
 412.11
 Element
+§ 46
+§ 46 Abs. 1a
+§ 46 Abs. 1b
 § 46 Abs. 1c
 § 46 Abs. 2
 § 47 Abs. 2, c)
@@ -3970,13 +4014,11 @@ Titel 2.6.
 Titel 2.6.1.
 § 60
 § 60 Abs. 1, c)
-§ 61
-§ 61 Abs. 3, d)
-§ 62
-
-46
 
 Beschluss
+29.10.2015
+29.10.2015
+29.10.2015
 29.10.2015
 30.08.2007
 03.05.2007
@@ -4013,11 +4055,11 @@ Beschluss
 03.05.2007
 03.05.2007
 23.05.2013
-03.05.2007
-23.05.2013
-03.05.2007
 
 Inkrafttreten
+01.02.2016
+01.02.2016
+01.02.2016
 01.02.2016
 01.01.2008
 01.08.2007
@@ -4054,11 +4096,11 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.08.2013
-01.08.2007
-01.08.2013
-01.08.2007
 
 Änderung
+Titel geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -4095,11 +4137,11 @@ aufgehoben
 geändert
 totalrevidiert
 geändert
-totalrevidiert
-geändert
-totalrevidiert
 
 GS Fundstelle
+GS 2016/004
+GS 2016/004
+GS 2016/004
 GS 2016/004
 GS 29, 370
 GS 29, 255
@@ -4136,12 +4178,14 @@ GS 29, 255
 GS 29, 255
 GS 29, 255
 GS 2013/046
-GS 29, 255
-GS 2013/046
-GS 29, 255
+
+47
 
 412.11
 Element
+§ 61
+§ 61 Abs. 3, d)
+§ 62
 § 63
 § 63 Abs. 2
 § 63 Abs. 4, c)
@@ -4178,11 +4222,13 @@ Titel 2.6.2.
 § 66
 § 66 Abs. 3
 § 66 Abs. 3, e)
-§ 66 Abs. 3, e1)
-§ 66 Abs. 3, h)
-§ 66 Abs. 3, i)
+
+48
 
 Beschluss
+03.05.2007
+23.05.2013
+03.05.2007
 03.05.2007
 23.05.2013
 23.05.2013
@@ -4219,11 +4265,11 @@ Beschluss
 03.05.2007
 23.05.2013
 29.11.2018
-29.11.2018
-23.05.2013
-23.05.2013
 
 Inkrafttreten
+01.08.2007
+01.08.2013
+01.08.2007
 01.08.2007
 01.08.2013
 01.08.2013
@@ -4260,13 +4306,13 @@ Inkrafttreten
 01.08.2007
 01.08.2013
 01.01.2020
-01.01.2020
-01.08.2013
-01.08.2013
 
 Änderung
 totalrevidiert
 geändert
+totalrevidiert
+totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -4299,13 +4345,13 @@ eingefügt
 eingefügt
 geändert
 totalrevidiert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 
 GS Fundstelle
+GS 29, 255
+GS 2013/046
+GS 29, 255
 GS 29, 255
 GS 2013/046
 GS 2013/046
@@ -4342,14 +4388,12 @@ GS 2015/065
 GS 29, 255
 GS 2013/046
 GS 2019/069
-GS 2019/069
-GS 2013/046
-GS 2013/046
-
-47
 
 412.11
 Element
+§ 66 Abs. 3, e1)
+§ 66 Abs. 3, h)
+§ 66 Abs. 3, i)
 § 66 Abs. 3, j)
 § 66 Abs. 3, k)
 § 66 Abs. 3, l)
@@ -4386,13 +4430,11 @@ Titel 4.
 § 77 Abs. 1
 § 77 Abs. 1
 § 77 Abs. 2
-§ 77 Abs. 2
-§ 78 Abs. 1
-§ 78 Abs. 2
-
-48
 
 Beschluss
+29.11.2018
+23.05.2013
+23.05.2013
 23.05.2013
 23.05.2013
 23.05.2013
@@ -4429,11 +4471,11 @@ Beschluss
 03.05.2007
 23.05.2013
 03.05.2007
-23.05.2013
-23.05.2013
-30.08.2007
 
 Inkrafttreten
+01.01.2020
+01.08.2013
+01.08.2013
 01.08.2013
 01.08.2013
 01.08.2013
@@ -4470,12 +4512,12 @@ Inkrafttreten
 01.08.2007
 01.08.2013
 01.08.2007
-01.08.2013
-01.08.2013
-01.01.2008
 
 Änderung
 eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4506,9 +4548,6 @@ geändert
 geändert
 geändert
 totalrevidiert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -4516,6 +4555,9 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2019/069
+GS 2013/046
+GS 2013/046
 GS 2013/046
 GS 2013/046
 GS 2013/046
@@ -4552,12 +4594,15 @@ GS 2013/046
 GS 29, 255
 GS 2013/046
 GS 29, 255
-GS 2013/046
-GS 2013/046
-GS 29, 370
+
+49
 
 412.11
 Element
+§ 77 Abs. 2
+§ 78 Abs. 1
+§ 78 Abs. 2
+§ 78 Abs. 2
 § 78 Abs. 2
 § 78 Abs. 2
 § 78 Abs. 3
@@ -4590,9 +4635,15 @@ Titel 5.
 § 89
 § 89bis
 
+50
+
 Beschluss
 23.05.2013
+23.05.2013
+30.08.2007
+23.05.2013
 31.08.2017
+25.01.2024
 30.08.2007
 03.05.2007
 23.05.2013
@@ -4625,7 +4676,11 @@ Beschluss
 
 Inkrafttreten
 01.08.2013
+01.08.2013
+01.01.2008
+01.08.2013
 01.01.2018
+01.01.2024
 01.01.2008
 01.08.2007
 01.08.2013
@@ -4662,6 +4717,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4691,7 +4750,11 @@ eingefügt
 
 GS Fundstelle
 GS 2013/046
+GS 2013/046
+GS 29, 370
+GS 2013/046
 GS 2017/054
+GS 2024/025
 GS 29, 370
 GS 29, 255
 GS 2013/046
@@ -4721,5 +4784,3 @@ GS 29, 255
 GS 2013/052
 GS 27, 251
 GS 29, 370
-
-49
