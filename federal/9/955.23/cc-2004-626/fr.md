@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2004-626-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-626-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Bureau de communication en matière<br>de blanchiment d’a
 
 (OBCBA)
 
-du 25 août 2004 (État le 1<sup>er</sup> septembre 2023)
+du 25 août 2004 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -258,7 +258,8 @@ En matière de lutte contre le blanchiment d’argent, les infractions préalabl
 - a.[^82] les transactions financières effectuées pendant la période sur laquelle portent les soupçons;
 - b.[^83] les personnes et les sociétés soupçonnées d’avoir commis une des infractions mentionnées à l’art. 23, al. 4, LBA ou de préparer ou faciliter une telle infraction;
 - c.[^84] ...
-- [tab] <sup>2</sup> Les tiers qui ne remplissent pas les conditions de l’al. 1 peuvent être enregistrés dans le système d’information dans la mesure où cela s’avère nécessaire à la réalisation des buts mentionnés à l’art. 14.
+
+<sup>2</sup> Les tiers qui ne remplissent pas les conditions de l’al. 1 peuvent être enregistrés dans le système d’information dans la mesure où cela s’avère nécessaire à la réalisation des buts mentionnés à l’art. 14.
 
 ###### Art. 17 Chiffrement
 
@@ -293,11 +294,11 @@ Le système d’information sert à:
 La sécurité des données est régie par:
 
 - a.[^87] l’ordonnance du 31 août 2022 sur la protection des données[^88];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^89].[^90]
+- b.[^89] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^90].[^91]
 
-<sup>2</sup> L’Office fédéral de la police (fedpol) fixe, dans un règlement sur le traitement des données, les mesures organisationnelles et techniques à prendre pour éviter le traitement non autorisé des données et pour assurer la journalisation automatique du traitement des données.[^91]
+<sup>2</sup> L’Office fédéral de la police (fedpol) fixe, dans un règlement sur le traitement des données, les mesures organisationnelles et techniques à prendre pour éviter le traitement non autorisé des données et pour assurer la journalisation automatique du traitement des données.[^92]
 
-###### Art. 20[^92] Accès au système d’information
+###### Art. 20[^93] Accès au système d’information
 
 <sup>1</sup>
 
@@ -315,9 +316,9 @@ Les autorités visées à l’art. 35, al. 2, LBA ont accès, au moyen de la pro
 
 <sup>3</sup> Si la comparaison des données génère un résultat positif, les autorités visées à l’art. 35, al. 2, LBA peuvent demander au bureau de transmettre d’autres informations.
 
-###### Art. 21 et 22[^93]
+###### Art. 21 et 22[^94]
 
-# Chapitre 5[^94] Données statistiques, rapport annuel et analyses
+# Chapitre 5[^95] Données statistiques, rapport annuel et analyses
 
 ###### Art. 23
 
@@ -326,7 +327,7 @@ Les autorités visées à l’art. 35, al. 2, LBA ont accès, au moyen de la pro
 Pour exploiter les informations liées au blanchiment d’argent, aux infractions préalables au blanchiment d’argent, à la criminalité organisée et au financement du terrorisme, le bureau établit une statistique anonymisée:
 
 - a. des communications selon l’art. 2;
-- b.[^95] des demandes de renseignements émanant des autorités étrangères analogues au sens de l’art. 13;
+- b.[^96] des demandes de renseignements émanant des autorités étrangères analogues au sens de l’art. 13;
 - c. des suites données aux communications.
 
 <sup>2</sup>
@@ -343,21 +344,21 @@ La statistique contient les indications suivantes:
 
 ###### Art. 24 Contrôle
 
-Les données personnelles sont transmises sur requête aux autorités de surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des données et à la transparence[^96], pour l’exercice de leurs fonctions de contrôle.
+Les données personnelles sont transmises sur requête aux autorités de surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des données et à la transparence[^97], pour l’exercice de leurs fonctions de contrôle.
 
 ###### Art. 25 Communication des données
 
-<sup>1</sup> Lors de toute communication de données du système d’information, les destinataires doivent être informés de la fiabilité, de l’actualité et de l’exhaustivité des données communiquées.[^97] Ils ne peuvent les utiliser que dans le but en vue duquel elles leur ont été communiquées. Ils doivent être prévenus des restrictions d’utilisation des données et du fait que le bureau se réserve le droit d’exiger des informations sur l’utilisation qui en aura été faite.
+<sup>1</sup> Lors de toute communication de données du système d’information, les destinataires doivent être informés de la fiabilité, de l’actualité et de l’exhaustivité des données communiquées.[^98] Ils ne peuvent les utiliser que dans le but en vue duquel elles leur ont été communiquées. Ils doivent être prévenus des restrictions d’utilisation des données et du fait que le bureau se réserve le droit d’exiger des informations sur l’utilisation qui en aura été faite.
 
-<sup>2</sup> Si des informations sont transmises à des autorités nationales ou étrangères, à des organismes de surveillance ou à des organismes d’autorégulation, elles ne peuvent être utilisées que conformément aux restrictions fixées par le bureau et par le propriétaire des données. Le bureau indique systématiquement que les données transmises ne valent qu’à titre de renseignements et que leur transmission à d’autres autorités est subordonnée à son accord écrit.[^98]
+<sup>2</sup> Si des informations sont transmises à des autorités nationales ou étrangères, à des organismes de surveillance ou à des organismes d’autorégulation, elles ne peuvent être utilisées que conformément aux restrictions fixées par le bureau et par le propriétaire des données. Le bureau indique systématiquement que les données transmises ne valent qu’à titre de renseignements et que leur transmission à d’autres autorités est subordonnée à son accord écrit.[^99]
 
-###### Art. 26[^99] Restrictions concernant la communication de données
+###### Art. 26[^100] Restrictions concernant la communication de données
 
-<sup>1</sup> Lors de la communication de données du système d’information, les interdictions portant sur l’utilisation doivent être respectées. Si le bureau envisage de communiquer à leur État d’origine ou de provenance des données relatives à un requérant d’asile, un réfugié reconnu ou une personne à protéger résidant en Suisse, les conditions mentionnées à l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile[^100] s’appliquent. Le bureau ne peut communiquer à l’État d’origine ou de provenance des données concernant des personnes provisoirement admises que conformément aux conditions énoncées aux art. 16 et 17 de la loi fédérale du 25 septembre 2020 sur la protection des données[^101] et qu’après avoir consulté le Secrétariat d’État aux migrations.[^102]
+<sup>1</sup> Lors de la communication de données du système d’information, les interdictions portant sur l’utilisation doivent être respectées. Si le bureau envisage de communiquer à leur État d’origine ou de provenance des données relatives à un requérant d’asile, un réfugié reconnu ou une personne à protéger résidant en Suisse, les conditions mentionnées à l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile[^101] s’appliquent. Le bureau ne peut communiquer à l’État d’origine ou de provenance des données concernant des personnes provisoirement admises que conformément aux conditions énoncées aux art. 16 et 17 de la loi fédérale du 25 septembre 2020 sur la protection des données[^102] et qu’après avoir consulté le Secrétariat d’État aux migrations.[^103]
 
 <sup>2</sup> Le bureau refuse de communiquer des données du système d’information si des intérêts prépondérants, publics ou privés, s’y opposent.
 
-###### Art. 27[^103]
+###### Art. 27[^104]
 
 ###### Art. 28 Délai de conservation et effacement des données
 
@@ -367,19 +368,19 @@ Les données personnelles sont transmises sur requête aux autorités de surveil
 
 ###### Art. 29 Remise des données et des documents aux Archives fédérales
 
-La remise des données et des documents du bureau aux Archives fédérale est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^104] et ses ordonnances d’exécution[^105].
+La remise des données et des documents du bureau aux Archives fédérale est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^105] et ses ordonnances d’exécution[^106].
 
 # Chapitre 7 Dispositions finales
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent[^106] est abrogée.
+L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent[^107] est abrogée.
 
-###### Art. 30a[^107] Disposition transitoire relative à la modification du 27 novembre 2019
+###### Art. 30a[^108] Disposition transitoire relative à la modification du 27 novembre 2019
 
 Les informations figurant dans le système d’information GEWA communiquées au bureau en vertu de l’ancien droit sont transférées et traitées dans le nouveau système d’information.
 
-###### Art. 31[^108] Entrée en vigueur
+###### Art. 31[^109] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2004.
 
@@ -684,23 +685,24 @@ Annexe 2
 [^86]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
 [^87]: Nouvelle teneur selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^88]: RS 235.11
-[^89]: RS 120.73
-[^90]: Nouvelle teneur selon l’annexe ch. 38 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^91]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^92]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^93]: Abrogés par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, avec effet au 1er janv. 2016 (RO 2015 4819).
-[^94]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^95]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^96]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^97]: Nouvelle teneur selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^98]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^99]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^100]: RS 142.314
-[^101]: RS 235.1
-[^102]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^103]: Abrogé par le ch. I de l’O du 16 oct. 2013, avec effet au 1er nov. 2013 (RO 2013 3497).
-[^104]: RS 152.1
-[^105]: RS 152.11, 152.12, 152.13, 152.21
-[^106]: [RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362, 2003 3687 annexe ch. II 6]
-[^107]: Introduit par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^108]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^89]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^90]: RS 128.1
+[^91]: Nouvelle teneur selon l’annexe ch. 38 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^92]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^93]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^94]: Abrogés par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, avec effet au 1er janv. 2016 (RO 2015 4819).
+[^95]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^96]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^97]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^98]: Nouvelle teneur selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^99]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^101]: RS 142.314
+[^102]: RS 235.1
+[^103]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^104]: Abrogé par le ch. I de l’O du 16 oct. 2013, avec effet au 1er nov. 2013 (RO 2013 3497).
+[^105]: RS 152.1
+[^106]: RS 152.11, 152.12, 152.13, 152.21
+[^107]: [RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362, 2003 3687 annexe ch. II 6]
+[^108]: Introduit par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^109]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).

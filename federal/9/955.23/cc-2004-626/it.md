@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordinanza del 25 agosto 2004 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2004-626-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2004-626-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’Ufficio di comunicazione in materia <br>di riciclaggio di de
 
 (OURD)
 
-del 25 agosto 2004 (Stato 1° settembre 2023)
+del 25 agosto 2004 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -295,11 +295,11 @@ Il sistema d’informazione serve per:
 La sicurezza dei dati è retta:
 
 - a.[^88] dall’ordinanza del 31 agosto 2022<sup>[^89]</sup> sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^90] sui ciber-rischi.[^91]
+- b.[^90] dall’ordinanza dell’8 novembre 2023[^91] sulla sicurezza delle informazioni.[^92]
 
-<sup>2</sup> L’Ufficio federale di polizia (fedpol) stabilisce in un regolamento di trattamento dei dati le misure tecniche e organizzative intese a impedire il trattamento non autorizzato dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.[^92]
+<sup>2</sup> L’Ufficio federale di polizia (fedpol) stabilisce in un regolamento di trattamento dei dati le misure tecniche e organizzative intese a impedire il trattamento non autorizzato dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.[^93]
 
-###### Art. 20[^93] Accesso al sistema d’informazione
+###### Art. 20[^94] Accesso al sistema d’informazione
 
 <sup>1</sup>
 
@@ -317,9 +317,9 @@ Le autorità di cui all’articolo 35 capoverso 2 LRD hanno accesso mediante una
 
 <sup>3</sup> Se la procedura di confronto dà esito positivo, le autorità di cui all’articolo 35 capoverso 2 LRD possono chiedere all’Ufficio di comunicazione di trasmettere ulteriori dati.
 
-###### Art. 21 e 22[^94]
+###### Art. 21 e 22[^95]
 
-# Capitolo 5:[^95] Dati statistici, rapporto annuale e analisi
+# Capitolo 5:[^96] Dati statistici, rapporto annuale e analisi
 
 ###### Art. 23
 
@@ -328,7 +328,7 @@ Le autorità di cui all’articolo 35 capoverso 2 LRD hanno accesso mediante una
 Per valutare le informazioni relative al riciclaggio di denaro, ai suoi reati preliminari, alla criminalità organizzata e al finanziamento del terrorismo, l’Ufficio di comunicazione allestisce una statistica anonimizzata riguardante:
 
 - a. le comunicazioni ai sensi dell’articolo 2;
-- b.[^96] le domande di informazioni provenienti dalle autorità straniere di cui all’articolo 13;
+- b.[^97] le domande di informazioni provenienti dalle autorità straniere di cui all’articolo 13;
 - c. le procedure successive alle comunicazioni.
 
 <sup>2</sup>
@@ -337,7 +337,7 @@ La statistica contiene:
 
 - a. per le comunicazioni ai sensi del capoverso 1 lettera a: dati sul numero, il contenuto, il tipo, la provenienza, i casi sospetti, la frequenza, il genere dei reati e sulle modalità di trattamento di tali comunicazioni da parte dell’Ufficio di comunicazione;
 - b. per le domande di informazioni ai sensi del capoverso 1 lettera b: dati sul numero e la data di ricevimento delle domande, il Paese di provenienza e il numero di persone che sono oggetto della domanda;
-- c.[^97] per le procedure ai sensi del capoverso 1 lettera c: dati sul numero delle denunce trasmesse all’autorità di perseguimento penale e sull’esito della procedura.
+- c.[^98] per le procedure ai sensi del capoverso 1 lettera c: dati sul numero delle denunce trasmesse all’autorità di perseguimento penale e sull’esito della procedura.
 
 <sup>3</sup> L’Ufficio di comunicazione pubblica un rapporto annuale e rapporti d’analisi in merito alla lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo.
 
@@ -345,21 +345,21 @@ La statistica contiene:
 
 ###### Art. 24 Controllo
 
-I dati personali sono trasmessi, su richiesta, alle autorità federali e cantonali di vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza[^98] per l’esercizio delle loro funzioni di controllo.
+I dati personali sono trasmessi, su richiesta, alle autorità federali e cantonali di vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza[^99] per l’esercizio delle loro funzioni di controllo.
 
 ###### Art. 25 Comunicazione di dati
 
-<sup>1</sup> All’atto di ogni comunicazione di dati, i destinatari devono essere informati sull’affidabilità, sull’attualità e sulla completezza dei dati del sistema d’informazione.[^99] Essi possono utilizzare i dati soltanto allo scopo per il quale sono stati loro trasmessi. Devono essere messi a conoscenza delle restrizioni d’uso e del fatto che l’Ufficio di comunicazione si riserva il diritto di informarsi sull’impiego di tali dati.
+<sup>1</sup> All’atto di ogni comunicazione di dati, i destinatari devono essere informati sull’affidabilità, sull’attualità e sulla completezza dei dati del sistema d’informazione.[^100] Essi possono utilizzare i dati soltanto allo scopo per il quale sono stati loro trasmessi. Devono essere messi a conoscenza delle restrizioni d’uso e del fatto che l’Ufficio di comunicazione si riserva il diritto di informarsi sull’impiego di tali dati.
 
-<sup>2</sup> Se sono trasmesse ad autorità nazionali o straniere, a organismi di vigilanza o a organismi di autodisciplina, le informazioni possono essere utilizzate soltanto in conformità alle restrizioni imposte dall’Ufficio di comunicazione e dal detentore dei dati. L’Ufficio di comunicazione indica ogni volta che i dati trasmessi hanno carattere meramente informativo e che la loro trasmissione ad altre autorità è subordinata al suo consenso scritto.[^100]
+<sup>2</sup> Se sono trasmesse ad autorità nazionali o straniere, a organismi di vigilanza o a organismi di autodisciplina, le informazioni possono essere utilizzate soltanto in conformità alle restrizioni imposte dall’Ufficio di comunicazione e dal detentore dei dati. L’Ufficio di comunicazione indica ogni volta che i dati trasmessi hanno carattere meramente informativo e che la loro trasmissione ad altre autorità è subordinata al suo consenso scritto.[^101]
 
-###### Art. 26[^101] Restrizioni concernenti la comunicazione di dati
+###### Art. 26[^102] Restrizioni concernenti la comunicazione di dati
 
-<sup>1</sup> All’atto della comunicazione di dati provenienti dal sistema d’informazione vanno osservati i divieti di utilizzazione. Se l’Ufficio di comunicazione intende trasmettere al Paese d’origine o di provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di protezione che si trovano in Svizzera, si applicano le condizioni di cui all’articolo 2 dell’ordinanza 3 dell’11 agosto 1999[^102] sull’asilo. L’Ufficio di comunicazione può trasmettere al Paese d’origine o di provenienza dati concernenti persone ammesse provvisoriamente soltanto alle condizioni previste dagli articoli 16 e 17 della legge federale del 25 settembre 2020<sup>[^103]</sup> sulla protezione dei dati e previa consultazione della Segreteria di Stato della migrazione.[^104]
+<sup>1</sup> All’atto della comunicazione di dati provenienti dal sistema d’informazione vanno osservati i divieti di utilizzazione. Se l’Ufficio di comunicazione intende trasmettere al Paese d’origine o di provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di protezione che si trovano in Svizzera, si applicano le condizioni di cui all’articolo 2 dell’ordinanza 3 dell’11 agosto 1999[^103] sull’asilo. L’Ufficio di comunicazione può trasmettere al Paese d’origine o di provenienza dati concernenti persone ammesse provvisoriamente soltanto alle condizioni previste dagli articoli 16 e 17 della legge federale del 25 settembre 2020<sup>[^104]</sup> sulla protezione dei dati e previa consultazione della Segreteria di Stato della migrazione.[^105]
 
 <sup>2</sup> L’Ufficio di comunicazione nega la comunicazione di dati del sistema d’informazione qualora interessi preponderanti pubblici o privati vi si oppongano.
 
-###### Art. 27[^105]
+###### Art. 27[^106]
 
 ###### Art. 28 Durata della conservazione e cancellazione dei dati
 
@@ -369,19 +369,19 @@ I dati personali sono trasmessi, su richiesta, alle autorità federali e cantona
 
 ###### Art. 29 Consegna di dati e documenti all’Archivio federale
 
-La consegna di dati e documenti dell’Ufficio di comunicazione all’Archivio federale è disciplinata dalla legge federale del 26 giugno 1998[^106] sull’archiviazione e dalle relative ordinanze d’esecuzione[^107].
+La consegna di dati e documenti dell’Ufficio di comunicazione all’Archivio federale è disciplinata dalla legge federale del 26 giugno 1998[^107] sull’archiviazione e dalle relative ordinanze d’esecuzione[^108].
 
 # Capitolo 7: Disposizioni finali
 
 ###### Art. 30 Abrogazione del diritto vigente
 
-L’ordinanza del 16 marzo 1998[^108] sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
+L’ordinanza del 16 marzo 1998[^109] sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
 
-###### Art. 30a[^109] Disposizione transitoria della modifica del 27 novembre 2019
+###### Art. 30a[^110] Disposizione transitoria della modifica del 27 novembre 2019
 
 Le informazioni contenute nel sistema d’informazione GEWA comunicate all’Ufficio di comunicazione secondo il diritto anteriore saranno trasferite e trattate nel nuovo sistema d’informazione.
 
-###### Art. 31[^110] Entrata in vigore
+###### Art. 31[^111] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2004.
 
@@ -687,24 +687,25 @@ Allegato 2
 [^87]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^88]: Nuovo testo giusta l’all. 2 n. II 136 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^89]: RS 235.11
-[^90]: RS 120.73
-[^91]: Nuovo testo giusta l’all. n. 38 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^92]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-[^93]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^94]: Abrogati dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto dal 1° gen. 2016 (RU 2015 4819).
-[^95]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^96]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^97]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^98]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^99]: Nuovo testo giusta l’all. 2 n. II 136 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^100]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^101]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^102]: RS 142.314
-[^103]: RS 235.1
-[^104]: Nuovo testo del per. giusta l’all. 2 n. II 136 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^105]: Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
-[^106]: RS 152.1
-[^107]: RS 152.11,152.12,152.13,152.21
-[^108]: [RU 1998 905;2000 1369 art. 30 n. 2;2002 96 art. 30, 111 art. 19 n. 2, 4362; 2003 3687 all. n. II 6]
-[^109]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^110]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^90]: Nuovo testo giusta l’all. 2 n. II 45 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^91]: RS 128.1
+[^92]: Nuovo testo giusta l’all. n. 38 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^93]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^94]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^95]: Abrogati dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto dal 1° gen. 2016 (RU 2015 4819).
+[^96]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^97]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^98]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^99]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^100]: Nuovo testo giusta l’all. 2 n. II 136 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^101]: Nuovo testo giusta l’all. n. 6 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^102]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^103]: RS 142.314
+[^104]: RS 235.1
+[^105]: Nuovo testo del per. giusta l’all. 2 n. II 136 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^106]: Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
+[^107]: RS 152.1
+[^108]: RS 152.11,152.12,152.13,152.21
+[^109]: [RU 1998 905;2000 1369 art. 30 n. 2;2002 96 art. 30, 111 art. 19 n. 2, 4362; 2003 3687 all. n. II 6]
+[^110]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^111]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
