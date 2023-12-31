@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/52"
 title: "Regolamento di previdenza del 6 dicembre 2011 per i beneficiari di onorari della Cassa di previdenza della Confederazione (RPBC)"
 short: "RPBC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/52/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2012-52-20170101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/52/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2012-52-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,10 +16,10 @@ Regolamento di previdenza<br>per i beneficiari di onorari della Cassa di previde
 
 (RPBC)
 
-del 6 dicembre 2011 (Stato 1° gennaio 2017)
+del 6 dicembre 2011 (Stato 1° gennaio 2024)
 
 Approvato dal Consiglio federale l’11 gennaio 2012
 
 Entrata in vigore: 1° febbraio 2012
 
-[^1]: Questo R di previdenza fa parte del contratto d’affiliazione del 15 giu. 2007 alla Cassa di previdenza della Confederazione (FF 2008 5165 5167 5173 5229 5241 5245, 2009 2287 7381 7387, 2010 8025). Non pubblicato nella RU (RU 2012 439, 2013 991, 2014 2773 e 2017 3289). Il testo è disponibile anche in Internet all’indirizzo www.publica.ch > Casse di previdenza.
+[^1]: Questo R di previdenza fa parte del contratto d’affiliazione del 15 giu. 2007 alla Cassa di previdenza della Confederazione (FF 2008 5165, 5167, 5173, 5229, 5241, 5245; 2009 2287, 7381, 7387; 2010 8025; 2022 2934). Il presente R è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/775 > Informazioni generali > Portata della pubblicazione > Pubblicazione mediante rimando.
