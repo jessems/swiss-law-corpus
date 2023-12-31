@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/378"
 title: "Ordinanza del DEFR del 18 giugno 2010 concernente l'esecuzione della sorveglianza del mercato secondo la sezione 5 dell'ordinanza sulla sicurezza dei prodotti (OComp-OSPro)"
 short: "OComp-OSPro"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2010-378-20190101-it-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2010-378-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DEFR<br>concernente l’esecuzione della sorveglianza del mercato 
 
 (OComp-OSPro)[^1]
 
-del 18 giugno 2010 (Stato 1° gennaio 2019)
+del 18 giugno 2010 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^2],
 
@@ -88,9 +88,9 @@ Allegato
 | 3. nell’agricoltura e nell’orticoltura, ad eccezione dei prodotti di cui al numero 4, | agriss (Fondazione Agri-Sicurezza Svizzera) |
 | 4. impianti di trasporto al di fuori delle aziende, in cui una struttura (cabina, ascensore, piattaforma, scale mobili, tappeti mobili o strutture simili) è spostata lungo una o più guide e la cui sicurezza non è disciplinata in altro modo a livello federale, ad eccezione dei materiali specifici per i parchi di divertimento. | Ispettorato federale per gli ascensori operativi in ambito non aziendale (IFA) |
 | b. Apparecchi a gas, in particolare secondo l’ordinanza del 25 ottobre 2017[^13] sugli apparecchi a gas, nonché altri prodotti destinati: |  |
-| 1. alla produzione e all’impiego di combustibili e carburanti gassosi come il gas urbano, il gas naturale, il gas liquido, il gas di depurazione, il biogas o altri gas simili, | Società svizzera dell’industria del gas e delle acque (SSIGA) |
-| 2. alla produzione e all’impiego di gas tecnici e di gas per uso medico, | Associazione svizzera per la tecnica della saldatura (ASS) |
-| 3. alla saldatura, al taglio e a procedimenti affini in cui si utilizza il gas. | Associazione svizzera per la tecnica della saldatura (ASS) |
+| 1. alla produzione e all’impiego di combustibili e carburanti gassosi come il gas urbano, il gas naturale, il gas liquido, il gas di depurazione, il biogas o altri gas simili, | Associazione per l’acqua, il gas e il calore (SVGW) |
+| 2. alla produzione e all’impiego di gas tecnici e di gas per uso medico, | Associazione per l’acqua, il gas e il calore (SVGW) |
+| 3. alla saldatura, al taglio e a procedimenti affini in cui si utilizza il gas; | Associazione per l’acqua, il gas e il calore (SVGW) |
 | c. Dispositivi di protezione individuale, in particolare secondo l’ordinanza del 25 ottobre 2017[^14] sui DPI: |  |
 | 1. nelle aziende, ad eccezione dei prodotti di cui al numero 3, | Istituto nazionale svizzero di assicurazione contro gli infortuni (Suva) |
 | 2. al di fuori delle aziende, in particolare nell’ambito della circolazione stradale, dello sport e dell’economia domestica, ad eccezione dei prodotti di cui al numero 3, | Ufficio svizzero per la prevenzione degli infortuni (upi) |
@@ -99,9 +99,9 @@ Allegato
 | e. Ascensori secondo l’articolo 1 dell’ordinanza del 25 novembre 2015 sugli ascensori: |  |
 | 1. nelle aziende, | Istituto nazionale svizzero di assicurazione contro gli infortuni (Suva) |
 | 2. al di fuori delle aziende. | Ispettorato federale per gli ascensori operativi in ambito non aziendale (IFA) |
-| f. Prodotti destinati alla saldatura, al taglio e a procedimenti affini in cui non si utilizza il gas. | Associazione svizzera per la tecnica della saldatura (ASS) |
-| g. Prodotti per i sistemi di approvvigionamento idrico e le installazioni di acqua potabile. | Società svizzera dell’industria del gas e delle acque (SSIGA) |
-| h. Prodotti che non sono contemplati alle lettere a-g del presente allegato: |  |
+| f. Prodotti destinati alla saldatura, al taglio e a procedimenti affini in cui non si utilizza il gas; | Associazione per l’acqua, il gas e il calore (SVGW) |
+| g. Prodotti per i sistemi di approvvigionamento idrico e le installazioni di acqua potabile; | Associazione per l’acqua, il gas e il calore (SVGW) |
+| h. Prodotti che non sono contemplati alle lettere a–g del presente allegato: |  |
 | 1. nelle aziende, ad eccezione dei prodotti di cui al numero 3, | Istituto nazionale svizzero di assicurazione contro gli infortuni (Suva) |
 | 2. al di fuori delle aziende, in particolare nell’ambito della circolazione stradale, dello sport e dell’economia domestica, ad eccezione dei prodotti di cui al numero 3, | Ufficio svizzero per la prevenzione degli infortuni (upi) |
 | 3. nell’agricoltura e nell’orticoltura. | agriss (Fondazione Agri-Sicurezza Svizzera) |
@@ -118,7 +118,7 @@ Allegato
 [^10]: RS 832.30
 [^11]: [RU 2005 4257, 2009 2573]
 [^12]: RS 819.14
-[^13]: RS 930.116.Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 21 apr. 2018.
+[^13]: RS 930.116
 [^14]: RS 930.115.Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 21 apr. 2018.
 [^15]: RS 930.114
 [^16]: RS 930.113
