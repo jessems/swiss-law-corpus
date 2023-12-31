@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.11/versions/7715/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.11/versions/7908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Arrêté d'exécution de la loi du 16 novembre 1965 sur les prestations complém
 
 (AEPC)
 
-du 19.03.1971 (version entrée en vigueur le 01.01.2023)
+du 19.03.1971 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -76,13 +76,13 @@ Arrête:
 
 - a) Etablissements médico-sociaux reconnus (EMS reconnus):
 - b) Institutions spécialisées reconnues:
-- c) Etablissements médico-sociaux admis à pratiquer à la charge de l'assurance obligatoire des soins (EMS admis AOS)[^1]:
-- d) Autres établissements [^2]:
+- c) Etablissements médico-sociaux admis à pratiquer à la charge de l'assurance obligatoire des soins (EMS admis AOS):
+- d) Autres établissements:
 
 <sup>2</sup> Dans les limites maximales fixées à l'alinéa 1, les critères suivants sont également applicables:
 
 - a) pour tous les EMS, la participation des pensionnaires au coût des soins est définie par l'article 2 al. 1 de la loi du 9 décembre 2010 d'application de la loi fédérale sur le nouveau régime de financement des soins;
-- b) pour les EMS reconnus au sens de la loi sur les prestations médico-sociales, les frais socio-hôteliers sont admis jusqu'à concurrence d'une taxe journalière de référence s'élevant à 108 francs[^3] pour l'ensemble des niveaux de soins; les frais d'accompagnement sont pris en considération jusqu'à concurrence du prix fixé conformément à l'article 25 al. 2 du règlement du 23 janvier 2018 sur les prestations médico-sociales;
+- b) pour les EMS reconnus au sens de la loi sur les prestations médico-sociales, les frais socio-hôteliers sont admis jusqu'à concurrence d'une taxe journalière de référence s'élevant à 108 francs pour l'ensemble des niveaux de soins; les frais d'accompagnement sont pris en considération jusqu'à concurrence du prix fixé conformément à l'article 25 al. 2 du règlement du 23 janvier 2018 sur les prestations médico-sociales;
 - c) pour les institutions spécialisées reconnues au sens de la loi d'aide aux institutions spécialisées pour personnes handicapées ou inadaptées, est prise en compte la taxe de référence fixée par la Direction de la santé et des affaires sociales;
 - d) pour les EMS admis AOS au sens de la loi sur les prestations médico-sociales, les frais socio-hôteliers sont admis jusqu'à concurrence de la taxe journalière maximale prévue à l'alinéa 1 let. d pour l'ensemble des niveaux de soins;
 - e) pour les autres établissements au sens de l'alinéa 1 let. d, des frais de soins facturés pour les pensionnaires bénéficiant d'une allocation pour impotent de l'AVS, de l'AI ou de l'AA peuvent être pris en compte, en plus de la limite fixée, jusqu'à concurrence du montant de ladite allocation.
@@ -216,6 +216,9 @@ BL/AGs 1971 f 75 / d 76
 | 08.11.2022 | Art. 5<sup>quater</sup> al. 1, c) | modifié | 01.01.2023 | 2022_149 |
 | 08.11.2022 | Art. 5<sup>quater</sup> al. 1, d) | modifié | 01.01.2023 | 2022_149 |
 | 08.11.2022 | Art. 5<sup>quater</sup> al. 2, b) | modifié | 01.01.2023 | 2022_149 |
+| 12.12.2023 | Art. 5<sup>quater</sup> al. 1, c) | modifié | 01.01.2024 | 2023_121 |
+| 12.12.2023 | Art. 5<sup>quater</sup> al. 1, d) | modifié | 01.01.2024 | 2023_121 |
+| 12.12.2023 | Art. 5<sup>quater</sup> al. 2, b) | modifié | 01.01.2024 | 2023_121 |
 
 # Tableau des modifications – Par article
 
@@ -278,10 +281,13 @@ BL/AGs 1971 f 75 / d 76
 | Art. 5<sup>quater</sup> | modifié | 23.01.2018 | 01.01.2018 | 2018_006 |
 | Art. 5<sup>quater</sup> al. 1, c) | modifié | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 5<sup>quater</sup> al. 1, c) | modifié | 08.11.2022 | 01.01.2023 | 2022_149 |
+| Art. 5<sup>quater</sup> al. 1, c) | modifié | 12.12.2023 | 01.01.2024 | 2023_121 |
 | Art. 5<sup>quater</sup> al. 1, d) | modifié | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 5<sup>quater</sup> al. 1, d) | modifié | 08.11.2022 | 01.01.2023 | 2022_149 |
+| Art. 5<sup>quater</sup> al. 1, d) | modifié | 12.12.2023 | 01.01.2024 | 2023_121 |
 | Art. 5<sup>quater</sup> al. 2, b) | modifié | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 5<sup>quater</sup> al. 2, b) | modifié | 08.11.2022 | 01.01.2023 | 2022_149 |
+| Art. 5<sup>quater</sup> al. 2, b) | modifié | 12.12.2023 | 01.01.2024 | 2023_121 |
 | Art. 5<sup>quinquies</sup> | introduit | 09.11.1993 | 01.01.1994 | BL/AGS 1993 f 538 / d 544 |
 | Art. 6 al. 1 | modifié | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -296,7 +302,3 @@ BL/AGs 1971 f 75 / d 76
 | Art. 13 | abrogé | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Section A1 | introduit | 27.05.2014 | 01.05.2014 | 2014_053 |
 | Section A1 | abrogé | 23.01.2018 | 01.01.2018 | 2018_006 |
-
-[^1]: Note d'auteur: Ce montant a été adapté pour tenir compte de l'augmentation des coûts de l'énergie pour 2023. Il entre en vigueur au 1<sup>er</sup> janvier 2023 et reste en vigueur jusqu'au 31 décembre 2023 (cf. ROF 2022_114).
-[^2]: Note d'auteur: Ce montant a été adapté pour tenir compte de l'augmentation des coûts de l'énergie pour 2023. Il entre en vigueur au 1<sup>er</sup> janvier 2023 et reste en vigueur jusqu'au 31 décembre 2023 (cf. ROF 2022_114).
-[^3]: Note d'auteur: Ce montant a été adapté pour tenir compte de l'augmentation des coûts de l'énergie pour 2023. Il entre en vigueur au 1<sup>er</sup> janvier 2023 et reste en vigueur jusqu'au 31 décembre 2023 (cf. ROF 2022_114).

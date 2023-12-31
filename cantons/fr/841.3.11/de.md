@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.11/versions/7715/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.11/versions/7908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungslei
 
 (AVEL)
 
-vom 19.03.1971 (Fassung in Kraft getreten am 01.01.2023)
+vom 19.03.1971 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -76,13 +76,13 @@ beschliesst:
 
 - a) Anerkannte Pflegeheime:
 - b) Anerkannte Sondereinrichtungen:
-- c) Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind (OKP-Pflegeheime)[^1]:
-- d) Andere Einrichtungen[^2]:
+- c) Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind (OKP-Pflegeheime):
+- d) Andere Einrichtungen:
 
 <sup>2</sup> Innerhalb der Höchstgrenzen nach Absatz 1 gelten auch die folgenden Kriterien:
 
 - a) Für alle Pflegeheime wird der Beitrag der Bewohnerinnen und Bewohner an die Pflegekosten in Artikel 2 Abs. 1 des Ausführungsgesetzes vom 9. Dezember 2010 zum Bundesgesetz über die Neuordnung der Pflegefinanzierung bestimmt.
-- b) Für anerkannte Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zu einer Referenz-Tagestaxe von 108 Franken[^3] für alle Pflegestufen zugelassen; die Betreuungskosten werden bis zum Preis, der gemäss Artikel 25 Abs. 2 des Ausführungsreglements vom 23. Januar 2018 über die sozialmedizinischen Leistungen festgelegt wird, berücksichtigt.
+- b) Für anerkannte Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zu einer Referenz-Tagestaxe von 108 Franken für alle Pflegestufen zugelassen; die Betreuungskosten werden bis zum Preis, der gemäss Artikel 25 Abs. 2 des Ausführungsreglements vom 23. Januar 2018 über die sozialmedizinischen Leistungen festgelegt wird, berücksichtigt.
 - c) Für anerkannte Sondereinrichtungen im Sinne des Gesetzes für Hilfe an Sonderheime für Behinderte oder Schwererziehbare wird die von der Direktion für Gesundheit und Soziales festgelegte Referenz-Tagestaxe berücksichtigt.
 - d) Für die OKP-Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zur Höchst-Tagestaxe gemäss Absatz 1 Bst. d für alle Pflegestufen zugelassen.
 - e) Für die übrigen Einrichtungen im Sinne von Absatz 1 Bst. d können Pflegekosten für Bewohnerinnen und Bewohner mit einer Hilflosenentschädigung der AHV, der IV oder der Unfallversicherung zusätzlich zur festgelegten Grenze bis zum Betrag der besagten Entschädigung übernommen werden.
@@ -216,6 +216,9 @@ BL/AGs 1971 f 75 / d 76
 | 08.11.2022 | Art. 5<sup>quater</sup> Abs. 1, c) | geändert | 01.01.2023 | 2022_149 |
 | 08.11.2022 | Art. 5<sup>quater</sup> Abs. 1, d) | geändert | 01.01.2023 | 2022_149 |
 | 08.11.2022 | Art. 5<sup>quater</sup> Abs. 2, b) | geändert | 01.01.2023 | 2022_149 |
+| 12.12.2023 | Art. 5<sup>quater</sup> Abs. 1, c) | geändert | 01.01.2024 | 2023_121 |
+| 12.12.2023 | Art. 5<sup>quater</sup> Abs. 1, d) | geändert | 01.01.2024 | 2023_121 |
+| 12.12.2023 | Art. 5<sup>quater</sup> Abs. 2, b) | geändert | 01.01.2024 | 2023_121 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -278,10 +281,13 @@ BL/AGs 1971 f 75 / d 76
 | Art. 5<sup>quater</sup> | geändert | 23.01.2018 | 01.01.2018 | 2018_006 |
 | Art. 5<sup>quater</sup> Abs. 1, c) | geändert | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 5<sup>quater</sup> Abs. 1, c) | geändert | 08.11.2022 | 01.01.2023 | 2022_149 |
+| Art. 5<sup>quater</sup> Abs. 1, c) | geändert | 12.12.2023 | 01.01.2024 | 2023_121 |
 | Art. 5<sup>quater</sup> Abs. 1, d) | geändert | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 5<sup>quater</sup> Abs. 1, d) | geändert | 08.11.2022 | 01.01.2023 | 2022_149 |
+| Art. 5<sup>quater</sup> Abs. 1, d) | geändert | 12.12.2023 | 01.01.2024 | 2023_121 |
 | Art. 5<sup>quater</sup> Abs. 2, b) | geändert | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 5<sup>quater</sup> Abs. 2, b) | geändert | 08.11.2022 | 01.01.2023 | 2022_149 |
+| Art. 5<sup>quater</sup> Abs. 2, b) | geändert | 12.12.2023 | 01.01.2024 | 2023_121 |
 | Art. 5<sup>quinquies</sup> | eingefügt | 09.11.1993 | 01.01.1994 | BL/AGS 1993 f 538 / d 544 |
 | Art. 6 Abs. 1 | geändert | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -296,7 +302,3 @@ BL/AGs 1971 f 75 / d 76
 | Art. 13 | aufgehoben | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Abschnitt A1 | eingefügt | 27.05.2014 | 01.05.2014 | 2014_053 |
 | Abschnitt A1 | aufgehoben | 23.01.2018 | 01.01.2018 | 2018_006 |
-
-[^1]: Dieser Betrag wurde angepasst, um den Anstieg der Energiekosten für 2023 zu berücksichtigen. Er tritt am 1. Januar 2023 in Kraft und bleibt bis zum 31. Dezember 2023 in Kraft (vgl. ROF 2022_114).
-[^2]: Dieser Betrag wurde angepasst, um den Anstieg der Energiekosten für 2023 zu berücksichtigen. Er tritt am 1. Januar 2023 in Kraft und bleibt bis zum 31. Dezember 2023 in Kraft (vgl. ROF 2022_114).
-[^3]: Dieser Betrag wurde angepasst, um den Anstieg der Energiekosten für 2023 zu berücksichtigen. Er tritt am 1. Januar 2023 in Kraft und bleibt bis zum 31. Dezember 2023 in Kraft (vgl. ROF 2022_114).
