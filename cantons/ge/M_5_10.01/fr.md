@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2020-01-15"
-source: "https://www.lexfind.ch/tolv/218943/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 janvier 2020
+Dernières modifications au 1er janvier 2024
 
 Règlement d’application de la loi
 sur les forêts
@@ -49,6 +49,7 @@ privées qui les composent.
 2 Ces triages sont placés sous la responsabilité de spécialistes forestiers au bénéfice d'une formation
 supérieure et d'une expérience pratique, au sens de l’article 51 de la loi fédérale sur les forêts, du 4 octobre
 1991.
+3 Les forêts propriété de l’Etat sont gérées par l'inspecteur.(2)
 Art. 3
 Définition de la forêt
 1 La ceinture buissonnante débordant des troncs principaux constitue la lisière appropriée mentionnée à l’article
@@ -223,7 +224,9 @@ qu'en accord avec l'inspecteur.
 
 Chapitre III
 
-Protection des forêts
+(2)
+
+Protection des forêts et de la faune
 
 Art. 19
 Exploitations préjudiciables et pacage
@@ -246,16 +249,23 @@ Art. 21
 Libre accès
 Les clôtures existantes lors de l’entrée en vigueur de la loi sont tolérées tant que subsiste le motif initial de leur
 installation.
-Art. 22
-Restrictions
-1 En forêt, les chiens doivent être gardés sous la stricte maîtrise de leur maître pour éviter leur divagation; à
-défaut, ils doivent être tenus en laisse.
+Art. 22(2)
+
+Protection de la faune et autres restrictions
+Chiens
+1 En forêt, les chiens doivent être gardés sous la stricte maîtrise de leur détentrice ou détenteur pour éviter leur
+divagation; à défaut, ils doivent être tenus en laisse.
 2 La tenue en laisse des chiens est obligatoire du 1 er avril au 15 juillet. L'office cantonal peut désigner des
 secteurs et fixer des conditions, en vue d'assouplir cette obligation.
-3 Dans les réserves visées à l’article 38, les chiens ne sont pas admis.
-4 Par ailleurs, si les circonstances l’exigent, des mises à ban, des clôtures ou des limites de cueillettes peuvent
+3 Dans les réserves visées à l’article 38, alinéa 2, lettre b, les chiens ne sont pas admis. Sont réservées les
+dérogations prévues à l'article 20, alinéa 2, du règlement sur la protection du paysage, des milieux naturels et
+de la flore, du 25 juillet 2007.
+Autres restrictions
+4 Sur les voies ouvertes à la circulation dans les massifs forestiers, il appartient aux conductrices et conducteurs
+d’adapter la vitesse de leurs véhicules de manière à limiter les dérangements et les atteintes à la faune.
+5 Par ailleurs, si les circonstances l’exigent, des mises à ban, des clôtures ou des limites de cueillettes peuvent
 également être imposées.
-5 Ces mesures font l’objet d’une information au public.
+6 Ces mesures font l’objet d’une information au public.
 Art. 23
 
 Manifestations
@@ -268,6 +278,9 @@ dudit règlement.
 Grandes manifestations
 3 Par grande manifestation, il faut entendre tout rassemblement de caractère organisé comportant au moins
 l'un des éléments suivants :
+Source SILGENEVE PUBLIC, 4
+
+rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 a) présence de plus de 50 personnes;
 b) utilisation de voies de communication imposant des restrictions pour les tiers;
 c) mise en place d'installations temporaires, telles que tente, caravanes, buvette ou WC;
@@ -275,11 +288,7 @@ d) installation d'un système d'éclairage ou d'amplification de son;
 e) durée supérieure à 5 jours (préparatifs et remise en état du terrain y compris);
 f) jeux de combat et/ou utilisation de projectiles;
 g) activité cynologique réunissant plus de 10 chiens non tenus en laisse.
-Source SILGENEVE PUBLIC, 4
-
-rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 4 L’autorisation doit être requise 1 mois au moins avant l’échéance. Elle indique :
-
 a) le type et l’ampleur de la manifestation;
 b) le secteur concerné et les éventuels itinéraires retenus;
 c) le responsable de l’organisation.
@@ -322,12 +331,20 @@ Art. 26
 Feux
 1 Les feux nécessaires à l’entretien de la forêt et des milieux naturels sont placés sous le contrôle de l'office
 cantonal.
-2 Dans tous les cas, l’initiateur du feu doit prendre toutes les précautions utiles pour en garder la maîtrise.
-3 En cas de sécheresse, l'office cantonal peut interdire tous feux en forêt.
-4 La mesure d'interdiction temporaire des feux en plein air au sens de l'article 10, lettre a, du règlement régissant
-le dispositif d’urgence en cas de pics de pollution atmosphérique, du 6 novembre 2019, est réservée. (1)
+2 Les emplacements prévus au sens de l'article 22, lettre a, de la loi sont les places de pique-nique équipées
+de foyers fixes.(2)
+3 En cas de situation favorable, l'office cantonal, avec l'accord de l'inspecteur, peut définir des secteurs où
+l'utilisation de barbecues sur pied est tolérée. Ces secteurs sont cartographiés et indiqués sur le terrain. (2)
+4 Dans tous les cas, l’initiateur du feu doit prendre toutes les précautions utiles pour en garder la maîtrise. (2)
+5 En cas de sécheresse, l'office cantonal peut interdire tous feux en forêt.(2)
+6 La mesure d'interdiction temporaire des feux en plein air au sens de l'article 10, lettre a, du règlement régissant
+le dispositif d’urgence en cas de pics de pollution atmosphérique, du 6 novembre 2019, est réservée.(2)
 Art. 27
+
 Substances dangereuses
+Source SILGENEVE PUBLIC, 5
+
+rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 La formation et les examens en vue de l’utilisation de substances dangereuses sont organisés de manière
 intercantonale dans les centres de formation forestière.
 Art. 28
@@ -343,9 +360,7 @@ Entretien des forêts
 Section 1
 
 Planification
-Source SILGENEVE PUBLIC, 5
 
-rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 Art. 29
 Contenu du plan directeur forestier
 Le plan directeur forestier contient, en particulier, les éléments suivants :
@@ -396,7 +411,11 @@ particulier à celles des chênaies, les îlots de sénescence et les arbres hab
 d) le programme des travaux sylvicoles, notamment les lisières étagées et les coupes d'amélioration.
 2 Ces plans sont obligatoires pour les propriétés d’un seul tenant dépassant 10 hectares ou les propriétés
 disséminées sur plus de 20 hectares, et sont renouvelés, en principe, tous les 10 ans.
+Source SILGENEVE PUBLIC, 6
+
+rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 3 L'office cantonal peut élaborer des directives de manière à préciser les modalités de réalisation des plans de
+
 gestion.
 Art. 33
 Orientations de gestion forestière
@@ -406,9 +425,6 @@ compte des données issues des inventaires forestiers, des exigences en matière
 forêts protectrices, ainsi que de la stratégie cantonale de la biodiversité;
 b) décrivent les peuplements, en mettant notamment en évidence les enjeux, leur potentiel et leur valeur;
 c) décrivent les aménagements, les infrastructures de dessertes et les équipements de loisir;
-Source SILGENEVE PUBLIC, 6
-
-rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 d) proposent les surfaces susceptibles d'être gérées en forêts irrégulières, ainsi que les surfaces susceptibles
 d'être affectées à la régénération des massifs, en particulier à celles des chênaies, les îlots de sénescence,
 les arbres habitats et les réserves forestières.
@@ -460,7 +476,12 @@ la flore genevoise ainsi que de la stratégie cantonale de la biodiversité.
 4 La gestion des réserves forestières spéciales est fixée par les plans de gestion mentionnés à l'article 22 du
 règlement sur la protection du paysage, des milieux naturels et de la flore, du 25 juillet 2007. Ils valent plans de
 gestion forestiers.
+
+Source SILGENEVE PUBLIC, 7
+
+rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 5 Chacun a libre accès aux sanctuaires forestiers. La cueillette des baies, champignons et autres menus fruits
+
 sauvages y est autorisée, dans les limites fixées à l'article 27 du règlement sur la protection du paysage, des
 milieux naturels et de la flore, du 25 juillet 2007.
 6 Le Conseil d'Etat peut restreindre, par voie d'arrêté, l'accès aux sanctuaires forestiers ou à des parties de ces
@@ -475,11 +496,7 @@ Permis de coupe
 1 Le permis de coupe précise la surface concernée, le type de martelage effectué, ainsi que les précautions
 particulières à observer pour la préservation du peuplement restant, en particulier les modes et conditions de
 vidange des bois.
-Source SILGENEVE PUBLIC, 7
-
-rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 2 Exceptionnellement, des coupes de bois visant à assurer la protection des personnes ainsi que la constitution
-
 de lisières étagées peuvent être autorisées dans les réserves forestières naturelles.
 3 Le martelage et la délivrance du permis sont gratuits.
 Art. 40
@@ -532,6 +549,9 @@ e) l’amélioration des conditions de gestion, telle la création d’associati
 gestion;
 f) la création et l’entretien de réserves forestières;
 g) d’autres mesures en faveur de la forêt.
+Source SILGENEVE PUBLIC, 8
+
+rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 Art. 46
 Utilisation du fonds forestier
 1 Les moyens du fonds forestier servent en priorité à faciliter la mise en œuvre des mesures de compensation
@@ -545,11 +565,7 @@ Taux et critères
 1 Dans les limites fixées à l’article 56 de la loi, le taux de subvention des différents projets et mesures est fixé
 en fonction de l’intérêt public du projet ou de la mesure, du degré de difficulté des travaux, des surcoûts dus à
 des contraintes légales et du type de propriétaire forestier.
-Source SILGENEVE PUBLIC, 8
-
-rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
 2 L'office cantonal pondère les critères pour chaque type de projet et de mesure et peut instaurer des ordres de
-
 priorité.
 
 Section 2
@@ -607,23 +623,26 @@ RSG
 
 Intitulé
 
-M 5 10.01 R d'application de la loi sur les
-forêts
-Modification :
-1. n.t. : 26/4
-
 Date
 d'adoption
 
 Entrée en
 vigueur
+Source SILGENEVE PUBLIC, 9
 
+rsGE M 5 10.01: Règlement d’application de la loi sur les forêts (RForêts)
+M 5 10.01 R d'application de la loi sur les
 18.09.2019
+forêts
+Modification :
+1. n.t. : 26/4
+06.11.2019
+2. n. : 2/3, (d. : 26/2-4 >> 26/4-6) 26/2, 26/3; 05.07.2023
+n.t. : chap. III, 22
 
 01.10.2019
 
-06.11.2019
-
 15.01.2020
+01.01.2024
 
-Source SILGENEVE PUBLIC, 9
+Source SILGENEVE PUBLIC, 10
