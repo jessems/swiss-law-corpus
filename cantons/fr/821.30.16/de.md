@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.16"
 title: "Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen"
 lang: "de"
-version: "2014-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.16/versions/7438/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.16/versions/7939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5162"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und V
 
 (KLSVWV)
 
-vom 19.08.2014 (Fassung in Kraft getreten am 01.09.2014)
+vom 19.08.2014 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -42,7 +42,8 @@ beschliesst:
 - e) technische Massnahmen;
 - f) Inspektionen und Kontrollen;
 - g) schriftliche Auskünfte und vergleichbare Dokumente, die kein hängiges Verfahren betreffen;
-- h) Kanzleiarbeiten.
+- h) Kanzleiarbeiten;
+- i) Beurteilungen.
 
 ###### Art. 2 Ausnahmen
 
@@ -186,9 +187,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 19.08.2014 | Erlass | Grunderlass | 01.09.2014 | 2014_064 |
+| 13.06.2023 | Art. 1 Abs. 1, i) | eingefügt | 01.01.2024 | 2023_051 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.08.2014 | 01.09.2014 | 2014_064 |
+| Art. 1 Abs. 1, i) | eingefügt | 13.06.2023 | 01.01.2024 | 2023_051 |
