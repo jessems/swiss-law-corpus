@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.15"
 title: "Gesetz über das Universitätsspital Zürich"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/813.15-119.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/813.15-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23396"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,7 +20,7 @@ nach Einsichtnahme in den Antrag des Regierungsrates vom 14. Januar 2003[^2] und
 
 beschliesst:
 
-# A. Grundlagen
+# 1. Abschnitt: Grundlagen[^3]
 
 ###### § 1 Rechtspersönlichkeit
 
@@ -28,21 +28,21 @@ Unter dem Namen «Universitätsspital Zürich» besteht eine Anstalt des kantona
 
 ###### § 2 Zweck
 
-Das Universitätsspital
+Das Universitätsspital[^3]
 
-- 1. dient der überregionalen medizinischen Versorgung,
-- 2. unterstützt die Forschung und Lehre der Hochschulen,
-- 3. unterstützt die Aus-, Weiter- und Fortbildung in Berufen des Gesundheitswesens.
+- a. dient der überregionalen medizinischen Versorgung,
+- b. unterstützt die Forschung und Lehre der Hochschulen,
+- c. unterstützt die Aus-, Weiter- und Fortbildung in Berufen des Gesundheitswesens.
 
-###### § 3[^3] Leistungsaufträge
+###### § 3[^4] Leistungsaufträge
 
-<sup>1</sup> Die Festlegung der medizinischen Leistungsaufträge für das Universitätsspital richtet sich nach den Bestimmungen des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 2011[^4].
+<sup>1</sup> Die Festlegung der medizinischen Leistungsaufträge für das Universitätsspital richtet sich nach den Bestimmungen des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 2011[^5].
 
 <sup>2</sup> Der Regierungsrat kann weitere Leistungsaufträge festlegen. Leistungsmengen, Preise und Modalitäten werden in Leistungsvereinbarungen zwischen dem Universitätsspital und den zuständigen Direktionen des Regierungsrates vereinbart.
 
 <sup>3</sup> Das Universitätsspital kann weitere Leistungen erbringen, soweit dadurch die Erfüllung der kantonalen Leistungsaufträge und die dafür zur Verfügung gestellten Mittel nicht beeinträchtigt werden.
 
-§§ 4 und 5.[^5]
+§§ 4 und 5.[^6]
 
 ###### § 6 Zusammenarbeit mit Hochschulen
 
@@ -50,112 +50,226 @@ Das Universitätsspital
 
 <sup>2</sup> Im Übrigen regelt das Universitätsspital seine Zusammenarbeit mit Hochschulen selbstständig.
 
-###### § 7 Beteiligung und Auslagerung
+###### § 7[^3] Auslagerungen, Beteiligungen und Gesellschaftsgründungen
 
-Das Universitätsspital kann mit Genehmigung des Regierungsrates und unter Berücksichtigung von § 3 Abs. 3[^3]
+Das Universitätsspital kann unter Berücksichtigung von §§ 3 Abs. 3, 9 c lit. b sowie 22 Abs. 4 und 5
 
-- 1. Betriebsbereiche in rechtlich eigenständige Einheiten überführen und privatrechtliche Gesellschaften gründen,
-- 2. sich an anderen Unternehmen beteiligen.
+- a. Betriebsbereiche in rechtlich eigenständige Einheiten überführen,
+- b. sich an anderen Unternehmen beteiligen,
+- c. privatrechtliche Gesellschaften gründen.
 
-# B. Organisation
+# 2. Abschnitt: Kantonale Behörden[^3]
 
-## I. Kantonale Behörden
+###### § 8[^3] Zuständigkeit des Kantonsrates
 
-###### § 8[^6] Kantonsrat
+<sup>1</sup> Der Kantonsrat
 
-Der Kantonsrat
+- a. übt die Oberaufsicht aus,
+- b. beschliesst über die Erhöhung oder Senkung des Dotationskapitals und über die Bereitstellung weiterer Mittel gemäss § 16 Abs. 2,
+- c. [^4] genehmigt den Geschäftsbericht, die Jahresrechnung und die Verwendung des Gewinns oder die Deckung des Verlusts,
+- d. genehmigt die Wahl der Präsidentin oder des Präsidenten und der einzelnen Mitglieder des Spitalrates,
+- e. genehmigt die Eigentümerstrategie und den Bericht über deren Umsetzung,
+- f. genehmigt Auslagerungen, wenn der Wert des einzelnen Vorgangs 1% des Eigenkapitals des Universitätsspitals übersteigt,
+- g. genehmigt Beteiligungen und Gesellschaftsgründungen, wenn
+  - 1. der Wert des einzelnen Vorgangs 7% des Eigenkapitals des Universitätsspitals übersteigt oder
+  - 2. der Wert des einzelnen Vorgangs zusammen mit den weiterhin gehaltenen Beteiligungen 20% des Eigenkapitals übersteigt.
 
-- 1. übt die Oberaufsicht aus,
-- 2. beschliesst auf Antrag des Regierungsrates über die Erhöhung oder Senkung des Dotationskapitals,
-- 3. [^3] genehmigt den Geschäftsbericht, die Jahresrechnung und die Verwendung des Gewinns oder die Deckung des Verlusts,
-- 4. genehmigt die Wahl der Präsidentin oder des Präsidenten und der einzelnen Mitglieder des Spitalrates,
-- 5. genehmigt die Eigentümerstrategie und den Bericht über deren Umsetzung,
-- 6. [^3] genehmigt Entscheide gemäss § 7 Ziff. 1.
+<sup>2</sup> Beschlüsse über die Genehmigung von Auslagerungen im Umfang von mehr als 4 Mio. Franken unterstehen dem fakultativen Referendum.
 
-###### § 9[^6] Regierungsrat
+###### § 9[^3] Zuständigkeit des Regierungsrates – a. Eigentümerstrategie
+
+<sup>1</sup> Der Regierungsrat legt die Eigentümerstrategie für das Universitätsspital fest. Diese macht dem Spital Vorgaben insbesondere in folgenden Bereichen:
+
+- a. strategische Schwerpunkte,
+- b. Unternehmensorganisation und Unternehmenskultur,
+- c. Personalpolitik,
+- d. Qualität,
+- e. finanzielle Ziel- und Eckwerte, insbesondere zum Eigenkapital, zur Rendite und zur zulässigen Verschuldung,
+- f. Infrastruktur- und Investitionsplanung, insbesondere betreffend Immobilien und Informations- und Kommunikationstechnologie,
+- g. Auslagerungen, Beteiligungen und Gesellschaftsgründungen,
+- h. Risikomanagement,
+- i. Berichterstattung, Information und Kommunikation,
+- j. Nachhaltigkeit, Kreislaufwirtschaft und Klimaneutralität.
+
+<sup>2</sup> Der Regierungsrat überprüft die Eigentümerstrategie mindestens alle vier Jahre und führt sie nach.
+
+<sup>3</sup> Er beschliesst jährlich einen von der für das Gesundheitswesen zuständigen Direktion erstellten Bericht über die Umsetzung der Eigentümerstrategie.
+
+###### § 9a[^7] b. Leistungen und Mittel
 
 Der Regierungsrat
 
-- 1. übt die allgemeine Aufsicht aus,
-- 2. legt die Leistungsaufträge fest,
-- 3. [^3] entscheidet bei Uneinigkeit der Vertragspartner endgültig über Leistungsvereinbarungen gemäss § 3 Abs. 2 und über Zusammenarbeitsverträge gemäss § 6 Abs. 1,
-- 4. legt die Eigentümerstrategie fest, die insbesondere folgende Inhalte umfasst:
-  - a. mittelfristige Ziele des Kantons als Eigentümer und Vorgaben zu deren Erreichung,
-  - b. finanzielle Zielwerte, insbesondere zum Eigenkapital, zur Rendite und zur zulässigen Verschuldung,
-  - c. Vorgaben zum Rechnungslegungsstandard, zur Berichterstattung und zum Risikocontrolling,
-  - d. Vorgaben zu einer zweckgebundenen Investitions- und Immobilienplanung (Immobilienstrategie),
-- 5. stellt Antrag an den Kantonsrat für die Erhöhung oder Senkung des Dotationskapitals sowie für finanzielle Beiträge nach § 16 Abs. 2,
-- 6. [^3] verabschiedet den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Kantonsrates,
-- 7. wählt die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Spitalrates und legt deren Entschädigung fest,
-- 8. genehmigt
-  - a. das Spitalstatut und das Personalreglement,
-  - b. den Bericht der für das Gesundheitswesen zuständigen Direktion des Regierungsrates über die Umsetzung der Eigentümerstrategie,
-  - c. die von der für das Gesundheitswesen zuständigen Direktion des Regierungsrates ausgehandelten Vereinbarungen mit ausserkantonalen Hoheitsträgern über Leistungsaufträge für das Universitätsspital,
-  - d. Beteiligungen, Auslagerungen und Gesellschaftsgründungen gemäss § 7,
-  - e. den Entschädigungsbericht,
-- 9. legt dem Kantonsrat den Bericht zur Umsetzung der Eigentümerstrategie zur Genehmigung vor,
-- 10. überprüft die Eigentümerstrategie mindestens alle vier Jahre und führt sie nach.
+- a. erteilt Leistungsaufträge gemäss § 3 Abs. 1 und 2,
+- b. entscheidet bei Uneinigkeit der Vertragsparteien endgültig über Leistungsvereinbarungen gemäss § 3 Abs. 2 und über Zusammenarbeitsverträge gemäss § 6 Abs. 1,
+- c. beantragt dem Kantonsrat die Erhöhung oder Senkung des Dotationskapitals und die Bereitstellung weiterer Mittel gemäss § 16 Abs. 2,
+- d. beschliesst über die Verwendung des Gewinns oder die Deckung des Verlusts.
 
-## II. Organe des Universitätsspitals
+###### § 9b[^7] c. Wahlen
 
-###### § 10 Spitalrat – a. Zusammensetzung
+Der Regierungsrat wählt die Präsidentin, den Präsidenten oder zwei Personen als Co-Präsidium sowie die weiteren Mitglieder des Spitalrates und legt deren Vergütung fest.
+
+###### § 9c[^7] d. Genehmigungen
+
+Der Regierungsrat
+
+- a. genehmigt das Spitalstatut,
+- b. genehmigt Beteiligungen und Gesellschaftsgründungen, deren Wert 2% des Eigenkapitals des Universitätsspitals übersteigt, soweit die Genehmigung nicht in die Zuständigkeit des Kantonsrates fällt,
+- c. beantragt dem Kantonsrat die Genehmigung von Auslagerungen, Beteiligungen und Gesellschaftsgründungen gemäss § 8 Abs. 1 lit. f und g,
+- d. beantragt dem Kantonsrat die Genehmigung des Geschäftsberichts und der Jahresrechnung.
+
+###### § 9d[^7] e. Aufsicht
+
+Der Regierungsrat übt die allgemeine Aufsicht über das Universitätsspital aus.
+
+# 3. Abschnitt: Organisation[^7]
+
+## A. Allgemeines[^7]
+
+###### § 9e[^7] Organe
+
+Die Organe des Universitätsspitals sind der Spitalrat und die Spitaldirektion.
+
+###### § 9f[^7] Grundsätze
+
+<sup>1</sup> Das Universitätsspital organisiert sich nach folgenden Grundsätzen:
+
+- a. Berücksichtigung der strategischen Ausrichtung und der operativen Bedürfnisse,
+- b. klare Umschreibung und Abgrenzung der Aufgaben, Kompetenzen und Verantwortlichkeiten der Organisationseinheiten und ihrer Leitungen,
+- c. Einhaltung einer angemessenen Führungsspanne der Vorgesetzten,
+- d. Ausschluss von hierarchieübergreifenden Doppelfunktionen,
+- e. umfassende Weisungs-, Kontroll- und Sanktionsbefugnisse der Leitung einer Organisationseinheit gegenüber den Mitarbeitenden dieser Einheit.
+
+<sup>2</sup> Der Regierungsrat regelt die Befugnisse gemäss Abs. 1 lit. e bei Personen, die im oder für das Universitätsspital tätig, aber bei Dritten angestellt sind.
+
+###### § 9g[^7] Organisationsreglement
+
+<sup>1</sup> Die Leitung einer Organisationseinheit regelt in einem Reglement
+
+- a. die organisatorische Gliederung der Einheit,
+- b. die Aufgaben, Kompetenzen und Verantwortlichkeiten innerhalb der Einheit und innerhalb des Leitungsorgans der Einheit.
+
+<sup>2</sup> Das Reglement untersteht der Genehmigung der übergeordneten Organisationseinheit.
+
+## B. Spitalrat[^3]
+
+###### § 10[^3] Zusammensetzung
 
 <sup>1</sup> Der Spitalrat besteht aus fünf bis sieben Mitgliedern. Der Regierungsrat bestimmt die Mitgliederzahl.
 
 <sup>2</sup> Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. Der Regierungsrat regelt Wahl und Abberufung.
 
-<sup>3</sup> Die für das Gesundheitswesen zuständige Direktion des Regierungsrates sowie ein Mitglied des Universitätsrates sind im Spitalrat mit beratender Stimme vertreten und haben das Antragsrecht.
+<sup>3</sup> Der Spitalrat wird von einer Präsidentin, einem Präsidenten oder einem Co-Präsidium aus zwei Personen geleitet.
 
-<sup>4</sup> Die Spitaldirektion nimmt in der Regel an den Sitzungen des Spitalrates mit beratender Stimme teil und hat das Antragsrecht.
+<sup>4</sup> Die für das Gesundheitswesen zuständige Direktion des Regierungsrates sowie ein Mitglied des Universitätsrates sind im Spitalrat mit beratender Stimme vertreten.
 
-###### § 11[^6] b. Funktion und Aufgaben
+<sup>5</sup> Die Spitaldirektion nimmt in der Regel an den Sitzungen des Spitalrates mit beratender Stimme teil und hat das Antragsrecht.
 
-<sup>1</sup> Der Spitalrat ist das oberste Führungsorgan.
+###### § 10a[^7] Interessenkonflikte und Interessenbindungen
 
-<sup>2</sup> Er ist verantwortlich für die Erfüllung der kantonalen Leistungsaufträge und die Umsetzung der Eigentümerstrategie.
+<sup>1</sup> Die Mitglieder des Spitalrates üben keine anderen Beschäftigungen aus, die sich wegen zeitlicher Belastung oder Interessenkonflikten nicht mit der Funktion als Mitglied des Spitalrates vereinbaren lassen.
 
-<sup>3</sup> Der Spitalrat
+<sup>2</sup> Sie legen weitere berufliche Beschäftigungen, die Ausübung von öffentlichen Ämtern und Interessenbindungen in einem öffentlich zugänglichen Register offen.
 
-- 1. schliesst Leistungsvereinbarungen mit den zuständigen Direktionen des Regierungsrates ab,
-- 2. regelt die Zusammenarbeit mit Hochschulen und schliesst Verträge ab,
-- 3. erstattet der für das Gesundheitswesen zuständigen Direktion des Regierungsrates Bericht über die Umsetzung der Eigentümerstrategie des Regierungsrates,
-- 4. stellt zuhanden des Regierungsrates Antrag für die Erhöhung oder Senkung des Dotationskapitals sowie für finanzielle Beiträge nach § 16 Abs. 2,
-- 5. verabschiedet zuhanden des Regierungsrates den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts,
-- 6. erlässt sein Organisationsreglement,
-- 7. erlässt das Spitalstatut, das Personalreglement, das Finanzreglement, die Taxordnung sowie weitere Reglemente,
-- 8. legt die Unternehmensstrategie fest,
-- 9. legt die weiteren Leistungen gemäss § 3 Abs. 3 fest,
-- 10. ernennt die Mitglieder der Spitaldirektion und legt den Vorsitz und dessen Kompetenzen fest,
-- 11. [^3] ernennt die Klinik- und Institutsdirektorinnen und -direktoren,
-- 12. übt die Aufsicht über die mit der Geschäftsführung betrauten Personen aus,
-- 13. behandelt Rekurse gegen Anordnungen der Spitaldirektion,
-- 14. regelt die erstinstanzliche Entscheidbefugnis der Organe und Organisationseinheiten des Universitätsspitals,
-- 15. sorgt für ein angemessenes Risikomanagement und ein internes Kontrollsystem.
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 12 Spitaldirektion
+###### § 11[^3] Aufgaben – a. Grundsatz
 
-<sup>1</sup> Die Spitaldirektion ist das operative Führungsorgan des Universitätsspitals und vertritt dieses gegen aussen.
+<sup>1</sup> Der Spitalrat ist das strategische Führungsorgan des Universitätsspitals.
 
-<sup>2</sup> Sie besteht aus der Leiterin oder dem Leiter der Verwaltung, des Pflegedienstes und des ärztlichen Dienstes. Sie kann mit Vertreterinnen oder Vertretern weiterer Bereiche erweitert werden. Der Spitalrat legt den Vorsitz und dessen Kompetenzen fest.
+<sup>2</sup> Er ist verantwortlich für die Erfüllung der Leistungsaufträge und die Umsetzung der Eigentümerstrategie.
 
-<sup>3</sup> Die Spitaldirektion[^7]
+###### § 11a[^7] b. Planung
 
-- 1. stellt die Wirtschaftlichkeit der Betriebsführung sicher,
-- 2. [^3] erstellt den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Spitalrates,
-- 3. erstellt den Entwicklungs- und Finanzplan zuhanden des Spitalrates,
-- 4. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
+Der Spitalrat
 
-<sup>4</sup> Im Übrigen richtet sich die Führungsorganisation nach dem Spitalstatut.
+- a. legt die Unternehmensstrategie unter Beachtung der Eigentümerstrategie fest und erteilt der Spitaldirektion die für die Umsetzung erforderlichen Weisungen,
+- b. beschliesst den Entwicklungs- und Finanzplan,
+- c. legt die Infrastruktur- und Investitionsplanung fest.
 
-# C. Personal
+###### § 11b[^7] c. Leistungen und Mittel
 
-###### § 13 Arbeitsverhältnis
+Der Spitalrat
+
+- a. beantragt dem Regierungsrat die Erteilung von Leistungsaufträgen gemäss § 3 Abs. 1 und 2,
+- b. schliesst Leistungsvereinbarungen mit den zuständigen Direktionen des Regierungsrates ab,
+- c. regelt die Zusammenarbeit mit Hochschulen und schliesst dazu Verträge ab,
+- d. legt die weiteren Leistungen gemäss § 3 Abs. 3 fest,
+- e. beantragt dem Regierungsrat die Verwendung des Gewinns oder die Deckung des Verlusts,
+- f. beantragt dem Regierungsrat die Erhöhung oder Senkung des Dotationskapitals und die Bereitstellung weiterer Mittel gemäss § 16 Abs. 2,
+- g. beschliesst über Auslagerungen, Beteiligungen und Gesellschaftsgründungen gemäss § 7.
+
+###### § 11c[^7] d. Personalgeschäfte
+
+<sup>1</sup> Der Spitalrat ernennt die Vorsitzende, den Vorsitzenden oder zwei Personen als Co-Vorsitz und die weiteren Mitglieder der Spitaldirektion.
+
+<sup>2</sup> Er bezieht die Spitaldirektion bei der Evaluation von Kandidatinnen und Kandidaten mit ein.
+
+###### § 11d[^7] e. Aufsicht und Rechenschaft
+
+<sup>1</sup> Der Spitalrat übt die unmittelbare Aufsicht über das Universitätsspital aus. In ausserordentlichen Situationen kann er in das operative Geschäft eingreifen.
+
+<sup>2</sup> Der Spitalrat
+
+- a. sorgt für die Führung eines Risikomanagements, eines Compliancemanagements und eines internen Kontrollsystems,
+- b. informiert den Regierungsrat über den Stand und die Entwicklungen des Universitätsspitals,
+- c. erstattet der für das Gesundheitswesen zuständigen Direktion des Regierungsrates Bericht über die Umsetzung der Eigentümerstrategie des Regierungsrates,
+- d. beschliesst den Geschäftsbericht und die Jahresrechnung.
+
+<sup>3</sup> Die Vergütungen der Mitglieder des Spitalrates und der Spitaldirektion werden im Geschäftsbericht ausgewiesen.
+
+###### § 11e[^7] f. ausführende Erlasse
+
+<sup>1</sup> Der Spitalrat erlässt das Spitalstatut, das Personalreglement[^8], das Finanzreglement, die Taxordnung und weitere wichtige Reglemente.
+
+<sup>2</sup> Das Spitalstatut regelt insbesondere
+
+- a. die organisatorische Gliederung des Universitätsspitals,
+- b. die Aufgaben, Kompetenzen und Verantwortlichkeiten des Spitalrates, der Spitaldirektion und der obersten Organisationseinheiten des Universitätsspitals,
+- c. die erstinstanzlichen Entscheidbefugnisse des Spitalrates, der Spitaldirektion und der Organisationseinheiten,
+- d. die Vertretung des Universitätsspitals nach aussen.
+
+## C. Spitaldirektion[^7]
+
+###### § 12[^3] Zusammensetzung
+
+<sup>1</sup> Die Spitaldirektion wird von einer oder einem Vorsitzenden oder einem Co-Vorsitz aus zwei Personen geleitet.
+
+<sup>2</sup> Weitere Mitglieder vertreten die Bereiche Medizin, Pflege, Forschung und Lehre sowie Finanzen. Das Spitalstatut regelt die Vertretung weiterer Bereiche.
+
+###### § 12a[^7] Aufgaben
+
+<sup>1</sup> Die Spitaldirektion ist das oberste operative Führungsorgan des Universitätsspitals.
+
+<sup>2</sup> Die Spitaldirektion
+
+- a. gewährleistet die einwandfreie Führung des Spitalbetriebs,
+- b. gewährleistet die Erfüllung der Leistungsaufträge,
+- c. stellt die Behandlungsqualität und die Wirtschaftlichkeit der Leistungserbringung sicher,
+- d. stellt die rechtskonforme Rechnungslegung sicher,
+- e. ernennt und entlässt nach Konsultation des Spitalrates die Leiterinnen und Leiter der obersten Organisationseinheiten,
+- f. führt alle weiteren Geschäfte, die weder dem Spitalrat noch einer anderen Organisationseinheit übertragen sind.
+
+<sup>3</sup> Sie stellt dem Spitalrat Antrag bei den von ihm zu beschliessenden Geschäften, soweit das Spitalstatut keine Ausnahme vorsieht oder der Spitalrat das Geschäft nicht selbst an die Hand nimmt.
+
+<sup>4</sup> Sie stellt die Zusammenarbeit mit der Universität Zürich in der Forschung, Lehre und akademischen Nachwuchsförderung sicher.
+
+# 4. Abschnitt: Personal[^3]
+
+###### § 13 Arbeitsverhältnisse
 
 <sup>1</sup> Die Arbeitsverhältnisse sind öffentlich-rechtlich. Um ausserordentlich qualifizierte Fachkräfte zu gewinnen oder zu erhalten, können in Einzelfällen Arbeitsverträge nach Privatrecht abgeschlossen werden.
 
 <sup>2</sup> Für das öffentlich-rechtlich angestellte Personal gelten die für das Staatspersonal anwendbaren Bestimmungen. Das Personalreglement kann von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
 
 <sup>3</sup> Für das ärztliche Personal ab Stufe Oberärztin und Oberarzt (ärztliches Kader) kann das Personalreglement[^8] zudem abweichende Regelungen betreffend Vergütung und Beendigung des Arbeitsverhältnisses vorsehen.[^9]
+
+<sup>4</sup> Der Regierungsrat regelt das Anstellungsverhältnis von Personen, die für das Universitätsspital und die Universität Zürich tätig sind.[^7]
+
+###### § 13a[^7] Zusammenarbeit mit der Universität Zürich
+
+<sup>1</sup> Hinsichtlich Personen, die für das Universitätsspital und die Universität Zürich tätig sind, arbeiten die Personaldienste der beiden Institutionen zusammen und unterstützen einander bei der Erfüllung ihrer Aufgaben.
+
+<sup>2</sup> Sie geben einander von sich aus oder auf Anfrage Informationen einschliesslich besonderer Personendaten bekannt, soweit dies für die Erfüllung ihrer Aufgaben erforderlich ist.
 
 ###### § 14[^10] Vergütung des ärztlichen Kaders
 
@@ -175,15 +289,23 @@ Der Regierungsrat
 
 <sup>2</sup> Die Assistenz- und Oberärzte sowie die Assistenten und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
 
-# D. Mittel
+###### § 15a[^7] Offenlegung der Interessenbindungen
 
-###### § 16[^6] Dotationskapital und weitere Mittel
+<sup>1</sup> Die Mitarbeitenden des Kaders geben der Spitaldirektion ihre Tätigkeiten für Dritte, ihre Mitgliedschaften und ihre Beteiligungen an Unternehmen bekannt, die bei ihnen zu einem Konflikt mit den Interessen des Universitätsspitals führen können.
+
+<sup>2</sup> Die Interessenbindungen der Mitglieder der Spitaldirektion und der Leiterinnen und Leiter der obersten Organisationseinheiten werden in einem öffentlich zugänglichen Register aufgeführt.
+
+<sup>3</sup> Das Personalreglement regelt die Einzelheiten. Es kann vorsehen, dass die Interessenbindungen weiterer Mitarbeitender des Kaders im öffentlich zugänglichen Register aufgeführt werden.
+
+# 5. Abschnitt: Mittel[^3]
+
+###### § 16[^12] Dotationskapital und weitere Mittel
 
 <sup>1</sup> Der Kanton stellt dem Universitätsspital ein Dotationskapital zur Verfügung.
 
-<sup>2</sup> Der Kanton kann dem Universitätsspital für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Sie gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^12].
+<sup>2</sup> Der Kanton kann dem Universitätsspital für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Sie gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^13].
 
-###### § 17[^5][^9] Erträge aus ärztlichen Zusatzleistungen
+###### § 17[^6][^9] Erträge aus ärztlichen Zusatzleistungen
 
 <sup>1</sup> Erträge aus ärztlichen Zusatzleistungen für Patientinnen und Patienten fliessen in die Betriebsrechnung des Spitals.
 
@@ -193,9 +315,17 @@ Der Regierungsrat
 
 Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finanziert das Universitätsspital aus Eigen- oder Drittmitteln.
 
-§§ 19–21.[^5]
+###### § 19[^6][^7] Übertragung von Aufgaben
 
-###### § 22[^6] Baurechte
+<sup>1</sup> Die Leistungen der Spitalapotheke des Universitätsspitals werden durch die Kantonsapotheke oder ihre Nachfolgegesellschaft erbracht.
+
+<sup>2</sup> Die Leistungen der Spitalwäscherei des Universitätsspitals werden durch die Zentralwäscherei Zürich AG erbracht.
+
+<sup>3</sup> Ist das Universitätsspital an einem Unternehmen beteiligt und in dessen Leitungsorgan vertreten, kann es diesem ohne Ausschreibung Aufträge erteilen.
+
+§§ 20 und 21.[^6]
+
+###### § 22[^12] Baurechte
 
 <sup>1</sup> Der Kanton räumt dem Universitätsspital an den von ihm für die Erfüllung des gesetzlichen Zweckes gemäss § 2 benötigten Grundstücken im Hochschulquartier Zürich Zentrum Baurechte ein.
 
@@ -207,23 +337,23 @@ Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finanziert das Universit�
 
 <sup>5</sup> Die Vermietung von Bauten an Dritte ist in der Investitions- und Immobilienplanung auszuweisen.
 
-###### § 22a[^13] Strategische Koordination
+###### § 22a[^14] Strategische Koordination
 
 Das Universitätsspital koordiniert die Planung seiner Immobilien mit jener des Regierungsrates.
 
-###### § 23[^5]
+###### § 23[^6]
 
-###### § 24[^6] Fremdmittel
+###### § 24[^12] Fremdmittel
 
 Das Universitätsspital darf in dem in der Eigentümerstrategie festgelegten Rahmen Fremdmittel aufnehmen.
 
-# E. Rechnungslegung und Rechnungsführung[^6]
+# 6. Abschnitt: Rechnungslegung und Rechnungsführung[^3]
 
-###### § 25[^6] Rechnungslegung
+###### § 25[^12] Rechnungslegung
 
 Das Universitätsspital führt seine Rechnung nach einem anerkannten Rechnungslegungsstandard. Der Regierungsrat legt den Standard fest.
 
-###### § 26[^6] Finanzplanung
+###### § 26[^12] Finanzplanung
 
 Das Universitätsspital erstellt jährlich eine mittelfristige Planerfolgsrechnung und eine mittelfristige Planbilanz und informiert den Regierungsrat darüber.
 
@@ -233,21 +363,17 @@ Für jeden Drittmittelkredit wird eine separate Rechnung geführt.
 
 ###### § 28 Konsolidierte Jahresrechnung
 
-<sup>1</sup> Das Universitätsspital wird in der konsolidierten Rechnung des Kantons erfasst. Es liefert die Unterlagen gemäss den Vorgaben der für das Finanzwesen zuständigen Direktion des Regierungsrates.[^6]
+<sup>1</sup> Das Universitätsspital wird in der konsolidierten Rechnung des Kantons erfasst. Es liefert die Unterlagen gemäss den Vorgaben der für das Finanzwesen zuständigen Direktion des Regierungsrates.[^12]
 
 <sup>2</sup> Bei der Genehmigung von Beteiligungen, Auslagerungen und Gesellschaftsgründungen gemäss § 7 kann der Regierungsrat weitere Auflagen betreffend die Jahresrechnung machen.
 
-# F. Rechtspflege
+# 7. Abschnitt: Rechtspflege[^3]
 
-###### § 29 Anordnungen der Spitaldirektion
+###### § 29[^15]
 
-<sup>1</sup> Anordnungen der Spitaldirektion können mit Rekurs beim Spitalrat angefochten werden.
+###### § 30[^3] Anordnungen des Spitalrates und der Spitaldirektion
 
-<sup>2</sup> Gegen Rekursentscheide der Spitaldirektion ist der Rekurs an den Spitalrat nur zulässig, wenn der Weiterzug an das Verwaltungsgericht ausgeschlossen ist.
-
-###### § 30 Anordnungen des Spitalrates
-
-Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angefochten werden. Der Rekurs an den Regierungsrat ist in jedem Fall ausgeschlossen.
+Anordnungen des Spitalrates und der Spitaldirektion können mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
 ###### § 31 Verfahren und Zuständigkeiten
 
@@ -255,9 +381,9 @@ Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angef
 
 <sup>2</sup> Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine aufschiebende Wirkung zu.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^14], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^15].
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^16], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^17].
 
-# G. Schluss- und Übergangsbestimmungen
+# 8. Abschnitt: Schluss- und Übergangsbestimmungen[^3]
 
 ###### § 32 Betriebsübernahme
 
@@ -280,8 +406,8 @@ Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglement
 
 Das geltende Recht wird wie folgt geändert:
 
-- a. Das Gesundheitsgesetz vom 4. November 1962[^16]: . . .[^17]
-- b. Das Universitätsgesetz vom 15. März 1998[^18]: . . .[^17]
+- a. Das Gesundheitsgesetz vom 4. November 1962[^18]: . . .[^19]
+- b. Das Universitätsgesetz vom 15. März 1998[^20]: . . .[^19]
 
 # Übergangsbestimmungen zur Änderung vom 12. Juni 2017
 
@@ -313,19 +439,22 @@ Das Universitätsspital führt das neue Anstellungs- und Vergütungssystem gemä
 
 [^1]: OS 61, 426. Inkrafttreten: 1. Januar 2007.
 [^2]: ABl 2003, 126.
-[^3]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^4]: LS 813.20.
-[^5]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^6]: Fassung gemäss G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft seit 1. Januar 2018.
-[^7]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 199; ABl 2007, 1609). In Kraft seit 1. Januar 2008.
+[^3]: Fassung gemäss G vom 3. April 2023 (OS 78, 491; ABl 2022-06-03). In Kraft seit 1. Januar 2024.
+[^4]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^5]: LS 813.20.
+[^6]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^7]: Eingefügt durch G vom 3. April 2023 (OS 78, 491; ABl 2022-06-03). In Kraft seit 1. Januar 2024.
 [^8]: LS 813.152.
 [^9]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
 [^10]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2023.
 [^11]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
-[^12]: LS 611.
-[^13]: Eingefügt durch G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft seit 1. Januar 2018.
-[^14]: LS 175.2.
-[^15]: LS 813.13.
-[^16]: LS 810.1.
-[^17]: Text siehe OS 61, 426.
-[^18]: LS 415.11.
+[^12]: Fassung gemäss G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft seit 1. Januar 2018.
+[^13]: LS 611.
+[^14]: Eingefügt durch G vom 12. Juni 2017 (OS 72, 549; ABl 2015-05-22). In Kraft seit 1. Januar 2018.
+[^15]: Aufgehoben durch G vom 3. April 2023 (OS 78, 491; ABl 2022-06-03). In Kraft seit 1. Januar 2024.
+[^16]: LS 175.2.
+[^17]: LS 813.13.
+[^18]: LS 810.1.
+[^19]: Text siehe OS 61, 426.
+[^20]: LS 415.11.
+[^21]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 199; ABl 2007, 1609). In Kraft seit 1. Januar 2008.
