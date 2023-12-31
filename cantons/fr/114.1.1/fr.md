@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.1"
 title: "Gesetz über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.1/versions/4967/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.1/versions/8104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5864"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le droit de cité fribourgeois
 
 (LDCF)
 
-du 14.12.2017 (version entrée en vigueur le 01.01.2018)
+du 14.12.2017 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -66,7 +66,7 @@ Décrète:
 
 <sup>1</sup> L'enfant obtient les droits de cité communal et cantonal conformément au droit fédéral.
 
-<sup>2</sup> Les décisions de changement du droit de cité liées à un changement de nom de famille sont rendues conformément au code de procédure et de juridiction administrative. Le service chargé des affaires institutionnelles, des naturalisations et de l'état civil [^1] (ci-après: le Service) est compétent pour statuer.
+<sup>2</sup> Les décisions de changement du droit de cité liées à un changement de nom de famille sont rendues conformément au code de procédure et de juridiction administrative. Le service chargé des naturalisations et de l'état civil [^1] (ci-après: le Service) est compétent pour statuer.
 
 ###### Art. 6 Enfant trouvé‑e
 
@@ -196,7 +196,7 @@ Décrète:
 
 ###### Art. 21 Procédure ordinaire – Publication du décret
 
-<sup>1</sup> Le décret de naturalisation du Grand Conseil est publié dans la Feuille officielle. Il ne fait pas l'objet d'une publication électronique.
+<sup>1</sup> Le décret de naturalisation du Grand Conseil est publié dans la Feuille officielle sous une forme simplifiée, sans la liste des personnes concernées.
 
 <sup>2</sup> La réglementation relative à la publication des actes officiels est pour le surplus applicable.
 
@@ -204,7 +204,7 @@ Décrète:
 
 <sup>1</sup> Pour les personnes étrangères de la deuxième génération, la procédure ordinaire est applicable. La Commission des naturalisations du Grand Conseil peut toutefois renoncer à les entendre.
 
-<sup>2</sup> La décision de naturalisation est publiée dans la Feuille officielle; elle ne fait pas l'objet d'une publication électronique; la réglementation relative à la publication des actes officiels est pour le surplus applicable.
+<sup>2</sup> …
 
 ###### Art. 23 Procédure simplifiée pour les personnes confédérées
 
@@ -213,8 +213,8 @@ Décrète:
 - a) la délivrance de l'autorisation fédérale de naturalisation n'est pas requise;
 - b) la personne requérante n'est pas auditionnée par la Commission des naturalisations du Grand Conseil;
 - c) en principe, il n'y a pas de rapport d'enquête;
-- d) la naturalisation est décidée par le Conseil d'Etat;
-- e) la décision de naturalisation est publiée dans la Feuille officielle; elle ne fait pas l'objet d'une publication électronique; la réglementation relative à la publication des actes officiels est pour le surplus applicable.
+- d) la naturalisation est décidée par le Conseil d'Etat.
+- e) …
 
 ###### Art. 24 Date de la naturalisation
 
@@ -478,12 +478,18 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.12.2017 | Acte | acte de base | 01.01.2018 | 2017_118 |
+| 10.10.2023 | Art. 21 al. 1 | modifié | 01.01.2024 | 2023_083 |
+| 10.10.2023 | Art. 22 al. 2 | abrogé | 01.01.2024 | 2023_083 |
+| 10.10.2023 | Art. 23 al. 1, e) | abrogé | 01.01.2024 | 2023_083 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.12.2017 | 01.01.2018 | 2017_118 |
+| Art. 21 al. 1 | modifié | 10.10.2023 | 01.01.2024 | 2023_083 |
+| Art. 22 al. 2 | abrogé | 10.10.2023 | 01.01.2024 | 2023_083 |
+| Art. 23 al. 1, e) | abrogé | 10.10.2023 | 01.01.2024 | 2023_083 |
 
-[^1]: Actuellement: Service des affaires institutionnelles, des naturalisations et de l'état civil.
+[^1]: Actuellement: Service de l'état civil et des naturalisations.
 [^2]: Actuellement: Direction des institutions, de l'agriculture et des forêts.

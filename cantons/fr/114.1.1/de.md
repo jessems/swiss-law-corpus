@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.1"
 title: "Gesetz über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.1/versions/4967/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.1/versions/8104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5864"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das freiburgische Bürgerrecht
 
 (BRG)
 
-vom 14.12.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 14.12.2017 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -196,7 +196,7 @@ beschliesst:
 
 ###### Art. 21 Ordentliches Verfahren – Veröffentlichung des Dekrets
 
-<sup>1</sup> Das Einbürgerungsdekret des Grossen Rates wird im Amtsblatt veröffentlicht. Es wird nicht elektronisch veröffentlicht.
+<sup>1</sup> Das Einbürgerungsdekret des Grossen Rates wird in vereinfachter Form und ohne die Liste der betroffenen Personen im Amtsblatt veröffentlicht.
 
 <sup>2</sup> Im Übrigen gelten die Regeln über die Veröffentlichung der Erlasse.
 
@@ -204,7 +204,7 @@ beschliesst:
 
 <sup>1</sup> Bei ausländischen Personen der zweiten Generation kommt das ordentliche Verfahren zur Anwendung. Die Einbürgerungskommission des Grossen Rates kann jedoch darauf verzichten, sie anzuhören.
 
-<sup>2</sup> Der Einbürgerungsentscheid wird im Amtsblatt veröffentlicht; er wird nicht elektronisch veröffentlicht; im Übrigen gelten die Regeln über die Veröffentlichung der Erlasse.
+<sup>2</sup> …
 
 ###### Art. 23 Vereinfachtes Verfahren für Schweizerinnen und Schweizer
 
@@ -214,7 +214,7 @@ beschliesst:
 - b) Die Bewerberin oder der Bewerber wird nicht von der Einbürgerungskommission des Grossen Rates angehört.
 - c) Es gibt grundsätzlich keinen Erhebungsbericht.
 - d) Der Staatsrat entscheidet über die Einbürgerung.
-- e) Der Einbürgerungsentscheid wird im Amtsblatt veröffentlicht; er wird nicht elektronisch veröffentlicht; im Übrigen gelten die Regeln über die Veröffentlichung der Erlasse.
+- e) …
 
 ###### Art. 24 Datum der Einbürgerung
 
@@ -478,12 +478,18 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.12.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_118 |
+| 10.10.2023 | Art. 21 Abs. 1 | geändert | 01.01.2024 | 2023_083 |
+| 10.10.2023 | Art. 22 Abs. 2 | aufgehoben | 01.01.2024 | 2023_083 |
+| 10.10.2023 | Art. 23 Abs. 1, e) | aufgehoben | 01.01.2024 | 2023_083 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.12.2017 | 01.01.2018 | 2017_118 |
+| Art. 21 Abs. 1 | geändert | 10.10.2023 | 01.01.2024 | 2023_083 |
+| Art. 22 Abs. 2 | aufgehoben | 10.10.2023 | 01.01.2024 | 2023_083 |
+| Art. 23 Abs. 1, e) | aufgehoben | 10.10.2023 | 01.01.2024 | 2023_083 |
 
 [^1]: Heute: Amt für institutionellen Angelegenheiten, Einbürgerungen und Zivilstandswesen.
 [^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
