@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/165"
 title: "Ordinanza del 23 febbraio 2022 sulla cooperazione e la mobilità internazionali in materia di formazione (OCMIF)"
 short: "OCMIF"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2022-165-20220401-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/165/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2022-165-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla cooperazione e la mobilità internazionali <br>in materia di
 
 (OCMIF)
 
-del 23 febbraio 2022 (Stato 1° aprile 2022)
+del 23 febbraio 2022 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -267,6 +267,46 @@ Una borsa di studio può essere assegnata a chiunque soddisfi le condizioni segu
 
 I candidati devono presentare la loro candidatura per una borsa di studio direttamente all’istituto universitario conformemente alle sue direttive in materia.
 
+###### Art. 19a[^2] Trattamento dei dati
+
+<sup>1</sup> Nell’ambito dell’assegnazione delle borse di studio, la SEFRI può accedere per via elettronica ai relativi dossier di candidatura.
+
+<sup>2</sup>
+
+A tal fine tratta i seguenti dati personali del candidato:
+
+- a. cognome e nome;
+- b. luogo d’origine;
+- c. indirizzo;
+- d. numero di telefono e indirizzo e-mail;
+- e. sesso;
+- f. data di nascita;
+- g. nazionalità;
+- h. lingua di corrispondenza;
+- i. numero di passaporto;
+- j. coordinate bancarie per il versamento dei sussidi;
+- k. percorso scolastico e professionale;
+- l. titoli di formazione e titolo accademico;
+- m. soggiorni di ricerca e soggiorni all’estero;
+- n. lettere di motivazione e di raccomandazione;
+- o. istituto universitario con indirizzo di studio e anno accademico.
+
+<sup>3</sup>
+
+Per quanto riguarda le lettere di raccomandazione, tratta i seguenti dati personali delle persone indicate come referenza:
+
+- a. cognome e nome;
+- b. titolo accademico;
+- c. indirizzo e-mail;
+- d. datore di lavoro;
+- e. rapporto della persona indicata come referenza con il candidato.
+
+###### Art. 19b[^3] Conservazione e cancellazione dei dati
+
+<sup>1</sup> I dati sono resi anonimi o cancellati cinque anni dopo la decisione di assegnazione di una borsa di studio presso il Collegio d’Europa e dieci anni dopo la decisione di assegnazione di una borsa di studio presso l’IUE.
+
+<sup>2</sup> Ai fini della valutazione dell’efficacia della misura, il cognome, il nome, la lingua di corrispondenza, l’indirizzo e-mail nonché l’istituto universitario con l’indirizzo di studio e l’anno accademico possono essere conservati fino a un massimo di 20 anni.
+
 ###### Art. 20 Assegnazione
 
 <sup>1</sup> Sono assegnate borse di studio integrali per la durata di un anno accademico.
@@ -294,7 +334,7 @@ La SEFRI stabilisce l’ammontare delle borse di studio sulla base dei costi for
 
 <sup>5</sup> Se la SEFRI non autorizza il ricorso a fonti di finanziamento supplementari, la borsa di studio viene ridotta in modo proporzionale o ne viene chiesta la restituzione proporzionale.
 
-###### Art. 22 Sussidi agli istituti
+###### Art. 22 Sussidi agli istituti e tasse universitarie[^4]
 
 <sup>1</sup> La SEFRI decide e versa annualmente sussidi al Collegio d’Europa e all’IUE su loro richiesta.
 
@@ -302,7 +342,7 @@ La SEFRI stabilisce l’ammontare delle borse di studio sulla base dei costi for
 
 <sup>3</sup> Tiene inoltre conto del preventivo approvato dal Consiglio d’amministrazione del Collegio d’Europa per i quattro anni di promozione precedenti.
 
-<sup>4</sup> I sussidi destinati all’IUE sono calcolati sulla base del numero di borse di studio approvate per coorte e per anno. Comprendono le tasse universitarie, che ammontano a 12 000 euro per borsa di studio.
+<sup>4</sup> Il sussidio destinato all’IUE è calcolato sulla base del numero di borse di studio approvate per coorte e per anno. Il calcolo si fonda su una tassa universitaria forfettaria di 12 000 euro per ogni borsista. L’importo delle tasse universitarie può essere adeguato annualmente al rincaro in Italia.[^5]
 
 ###### Art. 23 Versamento
 
@@ -423,7 +463,7 @@ Sono impiegati per:
 
 ###### Art. 34
 
-<sup>1</sup> Il DEFR è autorizzato a concludere, nel quadro della cooperazione internazionale in materia di formazione, trattati internazionali di portata limitata ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> Il DEFR è autorizzato a concludere, nel quadro della cooperazione internazionale in materia di formazione, trattati internazionali di portata limitata ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^6] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> Il DEFR può delegare tale competenza alla SEFRI.
 
@@ -431,11 +471,11 @@ Sono impiegati per:
 
 ###### Art. 35 Abrogazione di un altro atto normativo
 
-L’ordinanza del 18 settembre 2015[^3] sulla cooperazione internazionale in materia di educazione, formazione professionale, gioventù e mobilità è abrogata.
+L’ordinanza del 18 settembre 2015[^7] sulla cooperazione internazionale in materia di educazione, formazione professionale, gioventù e mobilità è abrogata.
 
 ###### Art. 36 Modifica di un altro atto normativo
 
-...[^4]
+...[^8]
 
 ###### Art. 37 Entrata in vigore
 
@@ -543,6 +583,10 @@ Allegato
 | Per mobilità per singole persone con esigenze particolari (costi effettivi, importo massimo) | 12 000 |
 
 [^1]: RS 414.51
-[^2]: RS 172.010
-[^3]: [RU 2015 3923]
-[^4]: La mod. può essere consultata alla RU 2022 165.
+[^2]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
+[^3]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
+[^4]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
+[^5]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 712).
+[^6]: RS 172.010
+[^7]: [RU 2015 3923]
+[^8]: La mod. può essere consultata alla RU 2022 165.
