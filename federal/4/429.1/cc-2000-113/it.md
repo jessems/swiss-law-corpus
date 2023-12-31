@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/113"
 title: "Legge federale del 18 giugno 1999 sulla meteorologia e la climatologia (LMet)"
 short: "LMet"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/113/20070101/it/xml/fedlex-data-admin-ch-eli-cc-2000-113-20070101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/113/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2000-113-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla meteorologia e la climatologia
 
 (LMet)
 
-del 18 giugno 1999 (Stato 1° gennaio 2007)
+del 18 giugno 1999 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -49,7 +49,23 @@ Nei settori della meteorologia e della climatologia la Confederazione adempie i 
 
 <sup>2</sup> L’Ufficio federale provvede a stabilire l’offerta di base, mette a disposizione di terzi i dati e le informazioni raccolti nell’ambito dei compiti della Confederazione e fornisce informazioni e consulenza.
 
-<sup>3</sup> L’Ufficio federale riscuote emolumenti per queste prestazioni. Gli emolumenti possono essere graduati in funzione del genere di utilizzazione. Nel calcolo degli emolumenti si devono tenere adeguatamente in considerazione l’utilità generale delle informazioni meteorologiche e climatologiche nonché i bisogni dei Cantoni e della scienza.
+<sup>3</sup>
+
+Nell’ambito dell’offerta di base l’Ufficio federale fornisce le seguenti prestazioni gratuitamente:
+
+- a. appronta i dati di cui all’articolo 10 capoverso 1 della legge federale del 17 marzo 2023[^3] concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità (LMeCA);
+- b. diffonde informazioni meteorologiche e climatologiche di interesse per la collettività nel quadro dei compiti di cui all’articolo 1 lettere c, e ed h, in particolare la messa in guardia contro pericoli meteorologici, le previsioni meteorologiche e i dati sull’evoluzione climatica.[^4]
+
+<sup>4</sup>
+
+L’Ufficio federale può riscuotere emolumenti per l’approntamento di:
+
+- a. dati che sono utilizzati soltanto da un numero limitato di utenti e la cui preparazione o messa a disposizione richiede considerevoli risorse materiali o di personale supplementari (art. 10 cpv. 2 lett. c LMeCA); il Consiglio federale stabilisce quali sono questi dati e ne disciplina la verifica periodica; a tal fine, tiene conto del progresso tecnico e degli standard internazionali rilevanti;
+- b. dati e prestazioni dell’offerta di base generati sulla base di mandati previsti in leggi speciali o su richiesta.[^5]
+
+<sup>5</sup> Il Consiglio federale disciplina la riscossione degli emolumenti. A tal fine, tiene conto dei principi dell’equivalenza e della copertura dei costi.[^6]
+
+<sup>6</sup> La riscossione degli emolumenti per il trattamento e l’approntamento di dati e prestazioni secondo l’articolo 1 lettera d è retta dalle disposizioni di leggi speciali.[^7]
 
 ###### Art. 4 Prestazioni supplementari
 
@@ -65,7 +81,7 @@ Nei settori della meteorologia e della climatologia la Confederazione adempie i 
 
 <sup>2</sup> Il Consiglio federale ha la facoltà di concludere trattati internazionali in materia. Può delegare questa competenza all’Ufficio federale qualora detti trattati contengano esclusivamente disposizioni tecniche.
 
-###### Art. 5a[^3] Contributi per la partecipazione a programmi internazionali
+###### Art. 5a[^8] Contributi per la partecipazione a programmi internazionali
 
 <sup>1</sup> Entro i limiti dei crediti stanziati, la Confederazione può accordare contributi per la partecipazione della Svizzera a programmi di organizzazioni e istituzioni internazionali nel campo della meteorologia e climatologia a livello internazionale.
 
@@ -85,8 +101,8 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge.
 
 Sono abrogati:
 
-- a. la legge federale del 27 giugno 1901[^4] concernente la Stazione centrale svizzera di meteorologia;
-- b. il decreto federale del 9 dicembre 1921[^5] concernente l’ingrandimento del Servizio della Stazione centrale svizzera di meteorologia a Zurigo.
+- a. la legge federale del 27 giugno 1901[^9] concernente la Stazione centrale svizzera di meteorologia;
+- b. il decreto federale del 9 dicembre 1921[^10] concernente l’ingrandimento del Servizio della Stazione centrale svizzera di meteorologia a Zurigo.
 
 ###### Art. 9 Referendum ed entrata in vigore
 
@@ -94,11 +110,16 @@ Sono abrogati:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 2000[^6]
+Data dell’entrata in vigore: 1° aprile 2000[^11]
 
-[^1]: [CS 1 3; RU 1957 1065, 1971 905, 1973 1049, 1976 715]. Vedi ora gli art. 64, 74, 76, 87, 118 e 173 della Cost. federale del 18 apr. 1999 (RS 101).
+[^1]: [CS 1 3; RU 1957 1065; 1971 905; 1973 1049; 1976 715]. Vedi ora gli art. 64, 74, 76, 87, 118 e 173 della Cost. federale del 18 apr. 1999 (RS 101).
 [^2]: FF 1998 3243
-[^3]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 4881 4882, FF 2005 4837).
-[^4]: [CS 4 276; RU 1957 283 art. 3]
-[^5]: [CS 4 278]
-[^6]: DCF del 23 feb. 2000.
+[^3]: RS 172.019
+[^4]: Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 682; FF 2022 804).
+[^5]: Introdotto dall’all. n. 1 della LF del 17 mar. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 682; FF 2022 804).
+[^6]: Introdotto dall’all. n. 1 della LF del 17 mar. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 682; FF 2022 804).
+[^7]: Introdotto dall’all. n. 1 della LF del 17 mar. 2023 concernente l’impiego di mezzi elettronici per l’adempimento dei compiti delle autorità, in vigore dal 1° gen. 2024 (RU 2023 682; FF 2022 804).
+[^8]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° gen. 2007 (RU 2006 4881, 4882; FF 2005 4837).
+[^9]: [CS 4 276; RU 1957 283 art. 3]
+[^10]: [CS 4 278]
+[^11]: DCF del 23 feb. 2000.
