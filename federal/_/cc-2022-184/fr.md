@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/184"
 title: "Ordonnance du DFI du 15 mars 2022 sur les régions de primes"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-184-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-184-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les régions de primes
 
-du 15 mars 2022 (État le 1<sup>er</sup> janvier 2023) janvier 2023)
+du 15 mars 2022 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -143,6 +143,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2869 | Zunzgen | 2 |
 | 2793 | Zwingen | 2 |
 
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
+
 ### Fribourg
 
 | Numéro de commune (n<sup>o</sup> OFS)<sup>1</sup> | Commune | Région de primes |
@@ -191,7 +194,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2197 | Givisiez | 1 |
 | 2022 | Gletterens | 2 |
 | 2134 | Grandvillard | 2 |
-| 2328 | Granges (Veveyse) | 2 |
+| 2328 | Granges <br>(Veveyse) | 2 |
 | 2198 | Granges-Paccot | 1 |
 | 2079 | Grangettes | 2 |
 | 2261 | Greng | 2 |
@@ -271,8 +274,11 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2117 | Villaz | 2 |
 | 2114 | Villorsonnens | 2 |
 | 2160 | Vuadens | 2 |
-| 2113 | Vuisternens-<br>devant-Romont | 2 |
+| 2113 | Vuisternens-devant-Romont | 2 |
 | 2309 | Wünnewil-Flamatt | 2 |
+
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
 
 ### Schaffhouse
 
@@ -305,6 +311,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2973 | Trasadingen | 2 |
 | 2974 | Wilchingen | 2 |
 
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
+
 ### Tessin
 
 | Numéro de commune (n<sup>o</sup> OFS)<sup>1</sup> | Commune | Région de primes |
@@ -331,7 +340,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5064 | Bodio | 2 |
 | 5304 | Bosco/Gurin | 2 |
 | 5269 | Breggia | 1 |
-| 5096 | Brione sopra <br>Minusio | 2 |
+| 5096 | Brione sopra Minusio | 2 |
 | 5097 | Brissago | 1 |
 | 5160 | Brusino Arsizio | 1 |
 | 5161 | Cademario | 1 |
@@ -399,7 +408,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5079 | Quinto | 2 |
 | 5263 | Riva San Vitale | 1 |
 | 5287 | Riviera | 2 |
-| 5125 | Ronco sopra <br>Ascona | 1 |
+| 5125 | Ronco sopra Ascona | 1 |
 | 5017 | Sant’Antonino | 1 |
 | 5221 | Savosa | 1 |
 | 5050 | Serravalle | 2 |
@@ -415,6 +424,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5399 | Verzasca | 2 |
 | 5231 | Vezia | 1 |
 | 5233 | Vico Morcote | 1 |
+
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
 
 ### Vaud
 
@@ -444,7 +456,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5402 | Bex | 2 |
 | 5425 | Bière | 1 |
 | 5903 | Bioley-Magnoux | 2 |
-| 5892 | Blonay - <br>Saint-Légier | 1 |
+| 5892 | Blonay - Saint-Légier | 1 |
 | 5747 | Bofflens | 2 |
 | 5705 | Bogis-Bossey | 1 |
 | 5551 | Bonvillars | 2 |
@@ -456,7 +468,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5472 | Bournens | 2 |
 | 5473 | Boussens | 2 |
 | 5622 | Bremblens | 1 |
-| 5515 | Bretigny-sur-<br>Morrens | 2 |
+| 5515 | Bretigny-sur-Morrens | 2 |
 | 5748 | Bretonnières | 2 |
 | 5623 | Buchillon | 1 |
 | 5552 | Bullet | 2 |
@@ -471,11 +483,11 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5905 | Champvent | 2 |
 | 5882 | Chardonne | 1 |
 | 5841 | Château-d’Oex | 2 |
-| 5707 | Chavannes-<br>de-Bogis | 1 |
-| 5708 | Chavannes-<br>des-Bois | 1 |
-| 5907 | Chavannes-<br>le-Chêne | 2 |
-| 5475 | Chavannes-<br>le-Veyron | 2 |
-| 5627 | Chavannes-<br>près-Renens | 1 |
+| 5707 | Chavannes-de-Bogis | 1 |
+| 5708 | Chavannes-des-Bois | 1 |
+| 5907 | Chavannes-le-Chêne | 2 |
+| 5475 | Chavannes-le-Veyron | 2 |
+| 5627 | Chavannes-près-Renens | 1 |
 | 5665 | Chavannes-sur-Moudon | 2 |
 | 5749 | Chavornay | 2 |
 | 5908 | Chêne-Pâquier | 2 |
@@ -525,7 +537,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5635 | Écublens (VD) | 1 |
 | 5584 | Épalinges | 1 |
 | 5914 | Épendes (VD) | 2 |
-| 5856 | Essertines-<br>sur-Rolle | 1 |
+| 5856 | Essertines-sur-Rolle | 1 |
 | 5520 | Essertines-sur-Yverdon | 2 |
 | 5521 | Étagnières | 2 |
 | 5636 | Étoy | 1 |
@@ -562,7 +574,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5806 | Jorat-Mézières | 2 |
 | 5585 | Jouxtens-Mézery | 1 |
 | 5754 | Juriens | 2 |
-| 5474 | La Chaux <br>(Cossonay) | 2 |
+| 5474 | La Chaux (Cossonay) | 2 |
 | 5758 | La Praz | 2 |
 | 5726 | La Rippe | 1 |
 | 5498 | La Sarraz | 2 |
@@ -652,9 +664,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5609 | Rivaz | 1 |
 | 5413 | Roche (VD) | 2 |
 | 5861 | Rolle | 1 |
-| 5761 | Romainmôtier-<br>Envy | 2 |
+| 5761 | Romainmôtier-Envy | 2 |
 | 5592 | Romanel-sur-Lausanne | 1 |
-| 5645 | Romanel-sur-<br>Morges | 1 |
+| 5645 | Romanel-sur-Morges | 1 |
 | 5798 | Ropraz | 2 |
 | 5684 | Rossenges | 2 |
 | 5842 | Rossinière | 2 |
@@ -687,12 +699,12 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5730 | Trélex | 1 |
 | 5827 | Trey | 2 |
 | 5931 | Treycovagnes | 2 |
-| 5828 | Treytorrens <br>(Payerne) | 2 |
+| 5828 | Treytorrens (Payerne) | 2 |
 | 5932 | Ursins | 2 |
 | 5831 | Valbroye | 2 |
 | 5933 | Valeyres-sous-Montagny | 2 |
 | 5763 | Valeyres-sous-Rances | 2 |
-| 5934 | Valeyres-sous-<br>Ursins | 2 |
+| 5934 | Valeyres-sous-Ursins | 2 |
 | 5764 | Vallorbe | 2 |
 | 5765 | Vaulion | 2 |
 | 5650 | Vaux-sur-Morges | 1 |
@@ -702,7 +714,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5935 | Villars-Épeney | 2 |
 | 5690 | Villars-le-Comte | 2 |
 | 5537 | Villars-le-Terroir | 2 |
-| 5651 | Villars-Sainte-<br>Croix | 1 |
+| 5651 | Villars-Sainte-Croix | 1 |
 | 5652 | Villars-sous-Yens | 1 |
 | 5830 | Villarzel | 2 |
 | 5414 | Villeneuve (VD) | 2 |
@@ -710,8 +722,8 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5539 | Vuarrens | 2 |
 | 5692 | Vucherens | 2 |
 | 5503 | Vufflens-la-Ville | 2 |
-| 5653 | Vufflens-<br>le-Château | 1 |
-| 5937 | Vugelles-<br>La Mothe | 2 |
+| 5653 | Vufflens-le-Château | 1 |
+| 5937 | Vugelles-La Mothe | 2 |
 | 5766 | Vuiteboeuf | 2 |
 | 5803 | Vulliens | 2 |
 | 5654 | Vullierens | 1 |
@@ -720,6 +732,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5938 | Yverdon-les-Bains | 2 |
 | 5939 | Yvonand | 2 |
 | 5415 | Yvorne | 2 |
+
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
 
 ### Valais
 
@@ -829,7 +844,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 6296 | Törbel | 2 |
 | 6142 | Trient | 1 |
 | 6156 | Troistorrents | 1 |
-| 6119 | Turtmann-<br>Unterems | 2 |
+| 6119 | Turtmann-Unterems | 2 |
 | 6201 | Unterbäch | 2 |
 | 6037 | Val de Bagnes | 1 |
 | 6157 | Val-d’Illiez | 1 |
@@ -847,6 +862,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 6299 | Zeneggen | 2 |
 | 6300 | Zermatt | 2 |
 | 6011 | Zwischbergen | 2 |
+
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
 
 ## C. Cantons à trois régions de primes
 
@@ -887,7 +905,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 791 | Boltigen | 3 |
 | 572 | Bönigen | 3 |
 | 605 | Bowil | 2 |
-| 353 | Bremgarten <br>bei Bern | 1 |
+| 353 | Bremgarten bei Bern | 1 |
 | 606 | Brenzikofen | 2 |
 | 573 | Brienz (BE) | 3 |
 | 574 | Brienzwiler | 3 |
@@ -911,9 +929,8 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 575 | Därligen | 3 |
 | 761 | Därstetten | 3 |
 | 535 | Deisswil bei Münchenbuchsee | 2 |
-| 536 | Diemerswil | 2 |
 | 762 | Diemtigen | 3 |
-| 385 | Diessbach <br>bei Büren | 2 |
+| 385 | Diessbach bei Büren | 2 |
 | 386 | Dotzigen | 2 |
 | 952 | Dürrenroth | 3 |
 | 901 | Eggiwil | 3 |
@@ -966,9 +983,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 929 | Hilterfingen | 2 |
 | 409 | Hindelbank | 2 |
 | 410 | Höchstetten | 2 |
-| 580 | Hofstetten <br>bei Brienz | 3 |
+| 580 | Hofstetten bei Brienz | 3 |
 | 931 | Homberg | 2 |
-| 932 | Horrenbach-<br>Buchen | 2 |
+| 932 | Horrenbach-Buchen | 2 |
 | 954 | Huttwil | 3 |
 | 541 | Iffwil | 2 |
 | 980 | Inkwil | 3 |
@@ -1002,7 +1019,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 723 | La Neuveville | 2 |
 | 613 | Landiswil | 2 |
 | 329 | Langenthal | 3 |
-| 902 | Langnau <br>im Emmental | 3 |
+| 902 | Langnau im Emmental | 3 |
 | 842 | Lauenen | 3 |
 | 667 | Laupen | 2 |
 | 903 | Lauperswil | 3 |
@@ -1021,7 +1038,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 306 | Lyss | 2 |
 | 415 | Lyssach | 2 |
 | 332 | Madiswil | 3 |
-| 587 | Matten <br>bei Interlaken | 3 |
+| 587 | Matten bei Interlaken | 3 |
 | 543 | Mattstetten | 2 |
 | 389 | Meienried | 2 |
 | 307 | Meikirch | 2 |
@@ -1046,7 +1063,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 617 | Niederhünigen | 2 |
 | 877 | Niedermuhlern | 2 |
 | 982 | Niederönz | 3 |
-| 588 | Niederried <br>bei Interlaken | 3 |
+| 588 | Niederried bei Interlaken | 3 |
 | 724 | Nods | 2 |
 | 357 | Oberbalm | 1 |
 | 983 | Oberbipp | 3 |
@@ -1087,10 +1104,10 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 338 | Rohrbach | 3 |
 | 339 | Rohrbachgraben | 3 |
 | 442 | Romont (BE) | 2 |
-| 904 | Röthenbach <br>im Emmental | 3 |
+| 904 | Röthenbach im Emmental | 3 |
 | 623 | Rubigen | 2 |
 | 905 | Rüderswil | 3 |
-| 420 | Rüdtligen-<br>Alchenflüh | 2 |
+| 420 | Rüdtligen-Alchenflüh | 2 |
 | 880 | Rüeggisberg | 2 |
 | 956 | Rüegsau | 3 |
 | 421 | Rumendingen | 2 |
@@ -1122,7 +1139,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 907 | Signau | 3 |
 | 938 | Sigriswil | 2 |
 | 499 | Siselen | 2 |
-| 444 | Sonceboz-<br>Sombeval | 2 |
+| 444 | Sonceboz-Sombeval | 2 |
 | 445 | Sonvilier | 2 |
 | 711 | Sorvilier | 2 |
 | 768 | Spiez | 3 |
@@ -1168,7 +1185,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 991 | Walliswil bei Wangen | 3 |
 | 754 | Walperswil | 2 |
 | 959 | Walterswil (BE) | 3 |
-| 992 | Wangen <br>an der Aare | 3 |
+| 992 | Wangen an der Aare | 3 |
 | 993 | Wangenried | 3 |
 | 886 | Wattenwil | 2 |
 | 394 | Wengi | 2 |
@@ -1176,7 +1193,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 995 | Wiedlisbach | 3 |
 | 553 | Wiggiswil | 2 |
 | 594 | Wilderswil | 3 |
-| 554 | Wiler bei <br>Utzenstorf | 2 |
+| 554 | Wiler bei Utzenstorf | 2 |
 | 671 | Wileroltigen | 2 |
 | 423 | Willadingen | 2 |
 | 769 | Wimmis | 3 |
@@ -1192,6 +1209,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 557 | Zuzwil (BE) | 2 |
 | 794 | Zweisimmen | 3 |
 | 947 | Zwieselberg | 2 |
+
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
 
 ### Grisons
 
@@ -1212,10 +1232,10 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3831 | Cama | 1 |
 | 3805 | Castaneda | 1 |
 | 3661 | Cazis | 3 |
-| 3782 | Celerina/<br>Schlarigna | 2 |
+| 3782 | Celerina/Schlarigna | 2 |
 | 3901 | Chur | 1 |
 | 3911 | Churwalden | 1 |
-| 3881 | Conters <br>im Prättigau | 2 |
+| 3881 | Conters im Prättigau | 2 |
 | 3851 | Davos | 2 |
 | 3982 | Disentis/Mustér | 3 |
 | 3722 | Domat/Ems | 2 |
@@ -1236,7 +1256,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3952 | Jenins | 2 |
 | 3871 | Klosters | 2 |
 | 3882 | Küblis | 2 |
-| 3785 | La Punt <br>Chamues-ch | 2 |
+| 3785 | La Punt Chamues-ch | 2 |
 | 3575 | Laax | 3 |
 | 3955 | Landquart | 2 |
 | 3513 | Lantsch/Lenz | 3 |
@@ -1249,8 +1269,8 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3663 | Masein | 3 |
 | 3983 | Medel (Lucmagn) | 3 |
 | 3822 | Mesocco | 1 |
-| 3715 | Muntogna <br>da Schons | 3 |
-| 3988 | Obersaxen <br>Mundaun | 3 |
+| 3715 | Muntogna da Schons | 3 |
+| 3988 | Obersaxen Mundaun | 3 |
 | 3784 | Pontresina | 2 |
 | 3561 | Poschiavo | 2 |
 | 3723 | Rhäzüns | 2 |
@@ -1273,7 +1293,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3762 | Scuol | 2 |
 | 3972 | Seewis im Prättigau | 2 |
 | 3640 | Sils im Domleschg | 3 |
-| 3789 | Sils im <br>Engadin/Segl | 2 |
+| 3789 | Sils im Engadin/Segl | 2 |
 | 3790 | Silvaplana | 2 |
 | 3823 | Soazza | 1 |
 | 3787 | St. Moritz | 2 |
@@ -1286,7 +1306,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3734 | Trin | 2 |
 | 3987 | Trun | 3 |
 | 3669 | Tschappina | 3 |
-| 3932 | Tschiertschen-<br>Praden | 1 |
+| 3932 | Tschiertschen-Praden | 1 |
 | 3986 | Tujetsch | 3 |
 | 3946 | Untervaz | 2 |
 | 3670 | Urmein | 3 |
@@ -1298,6 +1318,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3712 | Zillis-Reischen | 3 |
 | 3947 | Zizers | 2 |
 | 3791 | Zuoz | 2 |
+
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
 
 ### Lucerne
 
@@ -1384,6 +1407,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 1107 | Wolhusen | 2 |
 | 1150 | Zell (LU) | 3 |
 
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
+
 ### Saint-Gall
 
 | Numéro de commune (n<sup>o</sup> OFS)<sup>1</sup> | Commune | Région de primes |
@@ -1460,21 +1486,23 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3316 | Weesen | 2 |
 | 3238 | Widnau | 3 |
 | 3427 | Wil (SG) | 1 |
-| 3359 | Wildhaus-Alt <br>St. Johann | 3 |
+| 3359 | Wildhaus-Alt St. Johann | 3 |
 | 3204 | Wittenbach | 2 |
 | 3426 | Zuzwil (SG) | 1 |
+
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
 
 ### Zurich
 
 | Numéro de commune (n<sup>o</sup> OFS)<sup>1</sup> | Commune | Région de primes |
 |---|---|---|
-| 21 | Adlikon | 3 |
 | 131 | Adliswil | 2 |
 | 241 | Aesch (ZH) | 3 |
 | 1 | Aeugst am Albis | 3 |
 | 2 | Affoltern am Albis | 3 |
 | 211 | Altikon | 3 |
-| 30 | Andelfingen | 3 |
+| 291 | Andelfingen | 3 |
 | 51 | Bachenbülach | 3 |
 | 81 | Bachs | 3 |
 | 111 | Bäretswil | 3 |
@@ -1533,7 +1561,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 153 | Hombrechtikon | 2 |
 | 295 | Horgen | 2 |
 | 60 | Höri | 3 |
-| 32 | Humlikon | 3 |
 | 61 | Hüntwangen | 3 |
 | 87 | Hüttikon | 3 |
 | 296 | Illnau-Effretikon | 3 |
@@ -1598,7 +1625,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 13 | Stallikon | 3 |
 | 292 | Stammheim | 3 |
 | 101 | Steinmaur | 3 |
-| 39 | Thalheim <br>an der Thur | 3 |
+| 39 | Thalheim an der Thur | 3 |
 | 141 | Thalwil | 2 |
 | 40 | Trüllikon | 3 |
 | 41 | Truttikon | 3 |
@@ -1613,7 +1640,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 293 | Wädenswil | 2 |
 | 120 | Wald (ZH) | 3 |
 | 69 | Wallisellen | 2 |
-| 200 | Wangen-<br>Brüttisellen | 2 |
+| 200 | Wangen-Brüttisellen | 2 |
 | 70 | Wasterkingen | 3 |
 | 102 | Weiach | 3 |
 | 251 | Weiningen (ZH) | 3 |
@@ -1630,6 +1657,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 161 | Zollikon | 2 |
 | 160 | Zumikon | 2 |
 | 261 | Zürich | 1 |
+
+| <sup>1</sup> Numéro attribué à la commune dans le répertoire officiel des communes de Suisse établi par l’Office fédéral de la statistique (OFS) |
+|---|
 
 Annexe 2
 
