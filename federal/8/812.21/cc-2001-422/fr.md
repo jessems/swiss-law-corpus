@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh)"
 short: "LPTh"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230901-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-422-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les médicaments et les dispositifs médicaux[^1]*
 
 (Loi sur les produits thérapeutiques, LPTh)
 
-du 15 décembre 2000 (État le 1<sup>er</sup> septembre 2023)
+du 15 décembre 2000 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -321,7 +321,7 @@ L’institut prévoit une procédure simplifiée d’autorisation de mise sur le
 - a. si ce médicament répond aux exigences posées pour le médicament qui fait déjà l’objet d’une autorisation de mise sur le marché en Suisse, notamment à celles concernant l’étiquetage et l’information mentionnées à l’art. 11;
 - b. si cet autre responsable de la mise sur le marché d’un médicament est en mesure de garantir de façon durable que tous les médicaments dont il assure la distribution et pour lesquels il a obtenu une autorisation de mise sur le marché remplissent les mêmes exigences de sécurité et de qualité que ceux du premier requérant.
 
-<sup>3</sup> ...[^58]
+<sup>3</sup> L’institut prévoit des simplifications en matière d’étiquetage et d’information dans le cadre de la procédure d’autorisation de médicaments ayant fait l’objet d’une importation parallèle.[^58]
 
 ###### Art. 14a[^59] Demande d’autorisation de mise sur le marché dans la procédure simplifiée
 
@@ -1984,7 +1984,7 @@ Le droit en vigueur est modifié comme suit:
 [^55]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^56]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^57]: Nouvelle teneur selon le ch. I de la LF du 13 juin 2008, en vigueur depuis le 1er oct. 2010 (RO 2008 4873, 2010 4027; FF 2007 2245).
-[^58]: Abrogé par le ch. II de la LF du 19 déc. 2008, avec effet au 1er juil. 2009 (RO 2009 2615; FF 2008 257).
+[^58]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 30 sept. 2022 (Mesures visant à freiner la hausse des coûts, volet 1b), en vigueur depuis le 1er janv. 2024 (RO 2023 630; FF 2019 5765).
 [^59]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^60]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^61]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
