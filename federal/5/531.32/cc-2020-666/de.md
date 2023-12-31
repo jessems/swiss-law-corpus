@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/666"
 title: "Verordnung vom 19. August 2020 über die Sicherstellung der Trinkwasserversorgung in schweren Mangellagen (VTM)"
 short: "VTM"
 lang: "de"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/666/20201001/de/xml/fedlex-data-admin-ch-eli-cc-2020-666-20201001-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/666/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2020-666-20240101-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Sicherstellung der Trinkwasserversorgung <br>in schweren
 
 (VTM)
 
-vom 19. August 2020 (Stand am 1. Oktober 2020)
+vom 19. August 2020 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -83,7 +83,7 @@ Die Kantone erstellen ein elektronisches Inventar der Wasserversorgungsanlagen, 
 
 <sup>4</sup> Sie erstellen mit Hilfe des Inventars digitale Karten und aktualisieren diese periodisch. Das Bundesamt für Umwelt (BAFU) legt die dafür erforderlichen Vorgaben fest.
 
-<sup>5</sup> Das Inventar und die digitalen Karten werden nach Artikel 6 Absatz 1 Buchstabe d der Informationsschutzverordnung vom 4. Juli 2007[^3] (ISchV) als VERTRAULICH klassifiziert.
+<sup>5</sup> Das Inventar und die digitalen Karten werden nach Artikel 19 Buchstabe f der Informationssicherheitsverordnung vom 8. November 2023[^3] (ISV) als VERTRAULICH klassifiziert.[^4]
 
 <sup>6</sup> Die Kantone legen die Aufgabenteilung zwischen Kanton, Krisenorganisation, Gemeinden und Wasserversorgern zur Bewältigung einer schweren Mangellage fest. Sie stellen die Information der Bevölkerung und die Koordination der Akteure bei der Bewältigung der Mangellage sicher.
 
@@ -115,7 +115,7 @@ Das Konzept muss insbesondere folgende Angaben enthalten:
 
 <sup>3</sup> Das Konzept ist der zuständigen kantonalen Stelle zur Genehmigung vorzulegen.
 
-<sup>4</sup> Es wird nach Artikel 6 Absatz 1 Buchstabe d ISchV[^4] als VERTRAULICH klassifiziert.
+<sup>4</sup> Es wird nach Artikel 19 Buchstabe f ISV[^5] als VERTRAULICH klassifiziert.[^6]
 
 ###### Art. 8 Dokumentation
 
@@ -136,7 +136,7 @@ Die Dokumentation muss insbesondere folgende Angaben enthalten:
 
 <sup>4</sup> Sie stellen der zuständigen kantonalen Stelle auf Verlangen unentgeltlich eine Kopie der Dokumentation zu.
 
-<sup>5</sup> Die Dokumentation wird nach Artikel 6 Absatz 1 Buchstabe d ISchV[^5] als VERTRAULICH klassifiziert.
+<sup>5</sup> Die Dokumentation wird nach Artikel 19 Buchstabe f ISV[^7] als VERTRAULICH klassifiziert.[^8]
 
 ###### Art. 9 Prüfung der Trinkwasserqualität
 
@@ -186,7 +186,7 @@ Die Betreiber von Abwasseranlagen sorgen dafür, dass ihre Anlagen die Trinkwass
 
 ###### Art. 15 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 20. November 1991[^6] über die Sicherstellung der Trinkwasserversorgung in Notlagen wird aufgehoben.
+Die Verordnung vom 20. November 1991[^9] über die Sicherstellung der Trinkwasserversorgung in Notlagen wird aufgehoben.
 
 ###### Art. 16 Inkrafttreten
 
@@ -194,7 +194,10 @@ Diese Verordnung tritt am 1. Oktober 2020 in Kraft.
 
 [^1]: SR 531
 [^2]: SR 817.0
-[^3]: SR 510.411
-[^4]: SR 510.411
-[^5]: SR 510.411
-[^6]: [AS 1991 2517, 2017 3179 Ziff. I 2]
+[^3]: SR 128.1
+[^4]: Fassung gemäss Anhang 2 Ziff. II 34 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^5]: SR 128.1
+[^6]: Fassung gemäss Anhang 2 Ziff. II 34 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^7]: SR 128.1
+[^8]: Fassung gemäss Anhang 2 Ziff. II 34 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^9]: [AS 1991 2517; 2017 3179 Ziff. I 2]
