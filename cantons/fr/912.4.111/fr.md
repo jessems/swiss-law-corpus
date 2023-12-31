@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.4.111"
 title: "Verordnung ILFD über die Reben und den Wein"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.111/versions/7446/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.111/versions/7909/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF sur la vigne et le vin
 
-du 01.10.2009 (version entrée en vigueur le 01.01.2022)
+du 01.10.2009 (version entrée en vigueur le 01.01.2024)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -126,6 +126,8 @@ Adopte ce qui suit:
 
 - a) pour le vignoble du Vully, l'appellation «Vully Appellation d'origine contrôlée»;
 - b) pour le vignoble de Cheyres/Font, l'appellation «Cheyres Appellation d'origine contrôlée».
+
+<sup>2</sup> La mention «Appellation d'origine contrôlée» et/ou son acronyme «AOC» doit figurer sur l'étiquette.
 
 ###### Art. 14 Appellation d'origine contrôlée (AOC) – Cépages
 
@@ -292,9 +294,7 @@ Adopte ce qui suit:
 
 <sup>3</sup> Toutefois, les surfaces sur lesquelles la production vinicole professionnelle a été légalement pratiquée jusqu'à l'entrée en vigueur de la présente ordonnance sont mises au bénéfice d'une autorisation.
 
-###### Art. 35a Appellations reconnues
-
-<sup>1</sup> L'utilisation des appellations «Vully AOC» et «Cheyres AOC» est autorisée pour les vins issus des vendanges 2009 ou antérieures à 2009, jusqu'à épuisement des stocks.
+###### Art. 35a …
 
 ###### Art. 35b Procédés de vinification et désignation des cépages blancs
 
@@ -342,7 +342,9 @@ Doral
 
 Elbling
 
-Freiburger
+Floreal
+
+Freiburger / Freisamer
 
 Gewürztraminer
 
@@ -400,6 +402,8 @@ Viognier
 
 Ancellotta
 
+Cabaret noir
+
 Cabernello
 
 Cabernet Cortis
@@ -413,6 +417,8 @@ Cabernet Jura
 Cabernet Noir
 
 Cabernet-Sauvignon
+
+Cabertin
 
 Carminoir
 
@@ -458,11 +464,15 @@ Mondeuse
 
 Nerolo
 
+Pinotin
+
 Pinot Noir
 
 Regent
 
 Saint-Laurent
+
+Satin noir
 
 Siramé
 
@@ -567,6 +577,10 @@ Zweigelt
 | 26.11.2021 | Art. 29b al. 1 | modifié | 01.01.2022 | 2021_161 |
 | 26.11.2021 | Art. 32 al. 1 | modifié | 01.01.2022 | 2021_161 |
 | 26.11.2021 | Art. 35 al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 22.12.2023 | Art. 13 al. 2 | introduit | 01.01.2024 | 2023_124 |
+| 22.12.2023 | Art. 35a | abrogé | 01.01.2024 | 2023_124 |
+| 22.12.2023 | Art. A1-1 al. 1 | modifié | 01.01.2024 | 2023_124 |
+| 22.12.2023 | Art. A1-2 al. 1 | révisé totalement | 01.01.2024 | 2023_124 |
 
 # Tableau des modifications – Par article
 
@@ -581,6 +595,7 @@ Zweigelt
 | Art. 11 al. 3 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 12 al. 1 | modifié | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. 13 | modifié | 11.03.2010 | 01.10.2009 | 2010_040 |
+| Art. 13 al. 2 | introduit | 22.12.2023 | 01.01.2024 | 2023_124 |
 | Art. 14 | modifié | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Art. 15 | modifié | 01.07.2011 | 01.07.2011 | 2011_060 |
 | Art. 16 | modifié | 01.07.2011 | 01.07.2011 | 2011_060 |
@@ -609,10 +624,13 @@ Zweigelt
 | Art. 34 | abrogé | 25.04.2018 | 01.07.2018 | 2018_028 |
 | Art. 35 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 35a | introduit | 11.03.2010 | 01.10.2009 | 2010_040 |
+| Art. 35a | abrogé | 22.12.2023 | 01.01.2024 | 2023_124 |
 | Art. 35b | introduit | 01.07.2015 | 01.07.2015 | 2015_071 |
 | Section A1 | introduit | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. A1-1 | introduit | 27.03.2020 | 01.04.2020 | 2020_036 |
+| Art. A1-1 al. 1 | modifié | 22.12.2023 | 01.01.2024 | 2023_124 |
 | Art. A1-2 | introduit | 27.03.2020 | 01.04.2020 | 2020_036 |
+| Art. A1-2 al. 1 | révisé totalement | 22.12.2023 | 01.01.2024 | 2023_124 |
 | Section A2 | introduit | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. A2-1 | introduit | 27.03.2020 | 01.04.2020 | 2020_036 |
 | Art. A2-2 | introduit | 27.03.2020 | 01.04.2020 | 2020_036 |
