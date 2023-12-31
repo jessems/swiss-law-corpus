@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "132.21"
 title: "Loi concernant la circonscription de la République et Canton du Jura en trois districts"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224660/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8435"
 format: "pdf"
 ---
@@ -90,6 +90,7 @@ de Montfaucon
 10. Commune mixte
 11. Commune municipale
 12. Commune municipale
+3.2)3)4)7)8)
 
 de Muriaux
 du Noirmont
@@ -97,7 +98,7 @@ de Saignelégier
 de Saint-Brais
 de Soubey
 
-3.2)3)4)7) Le district de Porrentruy, ayant pour chef-lieu Porrentruy et
+Le district de Porrentruy, ayant pour chef-lieu Porrentruy et
 comprenant les communes suivantes :
 1. Commune mixte
 2. Commune mixte
@@ -116,16 +117,14 @@ comprenant les communes suivantes :
 15. Commune mixte
 16. Commune mixte
 17. Commune mixte
-18. Commune mixte
-19. Commune municipale
-20. Commune mixte
+18. Commune municipale
+19. Commune mixte
 
 d'Alle
 de La Baroche
 de Basse-Allaine
-de Beurnevésin
+de Basse-Vendline
 de Boncourt
-de Bonfol
 de Bure
 de Clos du Doubs
 de Coeuve
@@ -146,11 +145,6 @@ plans cadastraux.
 Art. 3 Le décret du 6 décembre 1978 concernant la circonscription de la
 République et Canton du Jura en trois districts est abrogé.
 Art. 4 La présente loi est soumise au référendum facultatif.
-
-2
-
-132.21
-
 Art. 5 La présente loi entre en vigueur le 1er juillet 1996.
 Delémont, le 11 septembre 1996
 
@@ -158,6 +152,9 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Hubert Ackermann
 Le vice-chancelier : Jean-Claude Montavon
+2
+
+132.21
 
 1)
 2)
@@ -172,6 +169,8 @@ Le vice-chancelier : Jean-Claude Montavon
 
 7)
 
+8)
+
 RSJU 101
 Nouvelle teneur selon le ch. l de la loi du 17 septembre 2008, en vigueur depuis le
 1er janvier 2009
@@ -185,6 +184,8 @@ Nouvelle teneur selon le ch. I de la loi du 9 décembre 2020, en vigueur depuis 
 1er janvier 2023
 Nouvelle teneur selon le ch. I de la loi du 18 mai 2022, en vigueur depuis le
 1er janvier 2023
+Nouvelle teneur selon le ch. I de la loi du 29 mars 2023, en vigueur depuis le
+1er janvier 2024
 
 3
 
