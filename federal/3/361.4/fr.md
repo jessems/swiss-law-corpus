@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordonnance du 15 octobre 2008 sur l'index national de police"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-701-20230901-fr-xml-9.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-701-20240101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur l’index national de police
 
-du 15 octobre 2008 (État le 1<sup>er</sup> septembre 2023)
+du 15 octobre 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -133,7 +133,8 @@ Le droit des personnes inscrites dans l’index à obtenir des informations sur 
 - c.[^28] pour les inscriptions issues du système-source RIPOL, de l’art. 13 de l’ordonnance RIPOL du 26 octobre 2016[^29];
 - d.[^30] pour les inscriptions issues du système-source N-SIS, de l’art. 50 de l’ordonnance N-SIS du 8 mars 2013[^31];
 - e. pour les inscriptions issues des systèmes d’information de police des cantons participants, du droit cantonal applicable.
-- [tab] 2 Les personnes dont les données n’ont pas été traitées dans les systèmes-sources sont informées en conséquence par fedpol trois ans après réception de leur demande.
+
+<sup>2</sup> Les personnes dont les données n’ont pas été traitées dans les systèmes-sources sont informées en conséquence par fedpol trois ans après réception de leur demande.
 
 ###### Art. 9 Responsabilité de l’exploitation
 
@@ -163,7 +164,7 @@ Le conseiller à la protection des données peut utiliser le procès-verbal aux 
 La sécurité des données est garantie par:
 
 - a.[^34] l’ordonnance du 31 août 2022 sur la protection des données[^35];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^36].[^37]
+- b.[^36] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^37].[^38]
 
 <sup>2</sup> Les organes rattachés à l’index prennent les mesures nécessaires du point de vue organisationnel et technique, conformément aux dispositions de la législation sur la protection des données, pour empêcher les tiers non autorisés d’accéder aux données.
 
@@ -188,7 +189,7 @@ Les cantons assument:
 
 ###### Art. 15 Abrogation du droit en vigueur
 
-L’ordonnance du 22 novembre 2006 sur l’exploitation pilote de l’index national de police[^38] est abrogée.
+L’ordonnance du 22 novembre 2006 sur l’exploitation pilote de l’index national de police[^39] est abrogée.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -391,6 +392,7 @@ vide = pas d’accès
 [^33]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^34]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^35]: RS 235.11
-[^36]: RS 120.73
-[^37]: Nouvelle teneur selon l’annexe ch. 21 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^38]: [RO 2006 4875; 2008 3215]
+[^36]: Nouvelle teneur selon l’annexe 2 ch. II 21 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^37]: RS 128.1
+[^38]: Nouvelle teneur selon l’annexe ch. 21 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^39]: [RO 2006 4875; 2008 3215]

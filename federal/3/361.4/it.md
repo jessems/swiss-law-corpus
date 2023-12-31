@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20230901-it-xml-9.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20240101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>sul Registro nazionale di polizia
 
-del 15 ottobre 2008 (Stato 1° settembre 2023)
+del 15 ottobre 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -63,7 +63,11 @@ Il Registro contiene:
 - c. il motivo dell’iscrizione, se sono stati rilevati i dati segnaletici di una persona;
 - d. l’indicazione dell’autorità alla quale si possono richiedere ulteriori informazioni sulla persona tramite l’assistenza giudiziaria e amministrativa;
 - e. l’indicazione del sistema d’informazione o del tipo di sistema da cui provengono i dati.
-- [tab] <sup>2</sup> Possono essere registrati solo i dati concernenti:
+
+<sup>2</sup>
+
+Possono essere registrati solo i dati concernenti:
+
 - a. persone che hanno commesso un reato o vi hanno partecipato;
 - b. reati che costituiscono un crimine o un delitto secondo il Codice penale svizzero, il diritto penale accessorio della Confederazione o il diritto penale cantonale.
 
@@ -129,7 +133,8 @@ Il diritto delle persone iscritte nel Registro all’accesso, alla rettifica e a
 - c.[^27] per le registrazioni del sistema RIPOL, dall’articolo 13 dell’ordinanza RIPOL del 26 ottobre 2016[^28];
 - d.[^29] per le registrazioni del sistema N-SIS, dall’articolo 50 dell’ordinanza N-SIS dell’8 marzo 2013[^30];
 - e. per le registrazioni dai sistemi d’informazione di polizia dei Cantoni partecipanti, dal diritto cantonale applicabile.
-- [tab] <sup>2</sup> Le persone i cui dati non sono stati trattati nei sistemi ne sono informate da fedpol tre anni dopo la ricezione della loro richiesta.
+
+<sup>2</sup> Le persone i cui dati non sono stati trattati nei sistemi ne sono informate da fedpol tre anni dopo la ricezione della loro richiesta.
 
 ###### Art. 9 Responsabilità della gestione
 
@@ -159,7 +164,7 @@ Il consulente per la protezione dei dati può esaminare il verbale per i seguent
 Per la salvaguardia della sicurezza dei dati si applicano:
 
 - a.[^32] l’ordinanza del 31 agosto 2022<sup>[^33]</sup> sulla protezione dei dati;
-- b. l’ordinanza del 27 maggio 2020[^34] sui ciber-rischi.[^35]
+- b.[^34] l’ordinanza dell’8 novembre 2023[^35] sulla sicurezza delle informazioni.[^36]
 
 <sup>2</sup> I servizi collegati prendono i provvedimenti tecnici e organizzativi necessari conformemente alle disposizioni in materia di protezione dei dati, al fine di impedire l’accesso ai dati alle persone non autorizzate.
 
@@ -173,17 +178,18 @@ Fedpol emana un regolamento per il trattamento dei dati.
 
 <sup>1</sup> I costi per lo sviluppo e la gestione del sistema d’informazione sono coperti dalla Confederazione. La Confederazione finanzia l’allacciamento e la gestione delle linee di trasmissione dei dati fino a un raccordo centrale (distributore principale) situato nel capoluogo cantonale.
 
-<sup>2</sup> I Cantoni assumono le spese:
+<sup>2</sup>
 
-a. per l’acquisto e la manutenzione delle loro apparecchiature;
+I Cantoni assumono le spese:
 
-b. per l’installazione e la gestione della distribuzione capillare sul loro territorio.
+- a. per l’acquisto e la manutenzione delle loro apparecchiature;
+- b. per l’installazione e la gestione della distribuzione capillare sul loro territorio.
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza del 22 novembre 2006[^36] sulla fase pilota del Registro nazionale di polizia è abrogata.
+L’ordinanza del 22 novembre 2006[^37] sulla fase pilota del Registro nazionale di polizia è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -384,6 +390,7 @@ vide = nessun accesso
 [^31]: Nuovo testo giusta l’all. 2 n. II 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^32]: Nuovo testo giusta l’all. 2 n. II 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^33]: RS 235.1
-[^34]: RS 120.73
-[^35]: Nuovo testo giusta l’all. n. 21 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^36]: [RU 2006 4875, 2008 3215]
+[^34]: Nuovo testo giusta l’all. 2 n. II 21 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^35]: RS 128.1
+[^36]: Nuovo testo giusta l’all. n. 21 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^37]: [RU 2006 4875, 2008 3215]
