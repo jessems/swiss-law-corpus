@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "181.1"
 title: "Loi d'organisation judiciaire"
 lang: "fr"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/225493/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/255062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8719"
 format: "pdf"
 ---
@@ -62,8 +62,8 @@ Art. 59)
 
 Effectifs
 
-Art. 68) 1 Le Parlement fixe, par voie d'arrêté, dans les limites de la
-présente loi, les effectifs des juges et des procureurs attribués aux autorités
+Art. 68) Le Parlement fixe, par voie d'arrêté, dans les limites de la présente
+loi, les effectifs des juges et des procureurs attribués aux autorités
 judiciaires.
 
 Eligibilité et
@@ -90,12 +90,11 @@ fonction
 
 Art. 87) 1 Les juges, le procureur général et les procureurs sont élus par le
 Parlement pour la durée de la législature. Ils sont rééligibles.24)
-2 Les juges permanents et les procureurs ne peuvent exercer leur fonction
+2
 
-au-delà du mois au cours duquel ils atteignent l'âge de 65 ans. Les juges
-suppléants et extraordinaires, ainsi que les procureurs extraordinaires, ne
-peuvent exercer leur fonction au-delà du mois au cours duquel ils atteignent
-l'âge de 70 ans.20)
+Les juges suppléants et extraordinaires, ainsi que les procureurs
+extraordinaires, ne peuvent exercer leur fonction au-delà du mois au cours
+duquel ils atteignent l'âge de 70 ans.20)30)
 La période de fonction débute le premier janvier de l’année qui suit
 l’élection et se termine le 31 décembre de la dernière année de la
 législature.
@@ -106,13 +105,8 @@ législature.
 c) Procédure
 d'élection
 
-Art. 8a21) 1 Le Conseil des surveillance de la magistrature prépare et
+Art. 8a21) 1 Le Conseil de surveillance de la magistrature prépare et
 préavise l'élection des magistrats de l'ordre judiciaire.
-
-2
-
-181.1
-
 2 En prévision d'une élection par le Parlement, le Conseil de surveillance de
 
 la magistrature publie un avis dans le Journal officiel au moins trois mois
@@ -120,6 +114,10 @@ avant la date fixée pour celle-ci. L'avis indique que les actes de candidature
 doivent être déposés dans un délai de trois semaines auprès du Conseil de
 surveillance de la magistrature. Celui-ci en transmet copie au Secrétariat du
 Parlement.
+
+2
+
+181.1
 3
 
 Après examen des candidatures, le Conseil de surveillance de la
@@ -160,11 +158,6 @@ Art. 8b21)28) 1 En prévision des élections pour une nouvelle législature, le
 Conseil de surveillance de la magistrature invite, au moins huit mois avant
 la date de l'élection, les juges, le procureur général et les procureurs en
 fonction à lui communiquer s'ils sollicitent leur réélection.
-
-3
-
-181.1
-
 2
 
 Si le Conseil de surveillance de la magistrature envisage de ne pas
@@ -173,6 +166,11 @@ en informe l'intéressé, au moins six mois avant la date de l'élection, avec
 indication des motifs, et l’entend personnellement. S'il maintient sa position,
 il adresse un préavis motivé à l'intéressé en lui impartissant un délai pour se
 prononcer quant au maintien de sa demande de réélection.
+
+3
+
+181.1
+
 3 Au moins trois mois avant la date de l'élection, le Conseil de surveillance
 
 de la magistrature publie un avis dans le Journal officiel mentionnant que
@@ -220,14 +218,14 @@ b) Devoirs
 généraux
 
 Art. 11 1 Le juge est indépendant et impartial.
-
-4
-
-181.1
 2 Il agit avec célérité.
 3 Il lui est interdit de conférer avec les parties sur l’objet du procès. Il peut
 
 cependant informer les parties de leurs droits et devoirs dans la procédure.
+
+4
+
+181.1
 Au besoin, il accomplit les devoirs de sa charge au-delà de l’horaire
 ordinaire de travail.
 4
@@ -255,7 +253,7 @@ solennelle
 
 Art. 138) 1 Avant leur entrée en fonction, les juges et les procureurs font la
 promesse solennelle devant le Parlement. Ils ne la renouvellent pas s’ils
-changent de fonction dans le domaine judiciaire.
+changent de fonction dans le domaine judiciaire ni en cas de réélection.30)
 2 Les juges et les procureurs extraordinaires font la promesse solennelle
 
 devant le président du Tribunal cantonal.
@@ -268,15 +266,15 @@ Effectifs
 
 Art. 157) 1 Le Tribunal cantonal est composé de juges permanents et de
 juges suppléants.
+2 Il lui est attribué quatre à six postes de juges permanents. En outre, le
+
+Parlement désigne dix juges suppléants au maximum parmi les personnes
+éligibles selon l’article 7.
 
 5
 
 181.1
 
-2 Il lui est attribué quatre à six postes de juges permanents. En outre, le
-
-Parlement désigne dix juges suppléants au maximum parmi les personnes
-éligibles selon l’article 7.
 Présidence et
 vice-présidence
 
@@ -326,13 +324,15 @@ Art. 208) Le Tribunal cantonal est composé des sections suivantes :
 a) la Cour constitutionnelle;
 b) la Cour civile;
 c) la Cour pénale;
-6
-
-181.1
 d) la Chambre pénale des recours;
 e) la Cour administrative;
 f) la Cour des assurances;
 g) la Cour des poursuites et faillites.
+
+6
+
+181.1
+
 b) Composition
 des sections
 1. En général
@@ -358,11 +358,13 @@ constitutionnelle
 Art. 228)
 administrative3), la Cour constitutionnelle comprend cinq juges pour :
 
-a) exercer les attributions qui lui sont conférées par l’article 104, alinéas 1
-et 2, lettre a, de la Constitution cantonale1);
-b) statuer sur les recours formés contre les décisions du Parlement et du
-Gouvernement;
-c) trancher les conflits de compétence dans lesquels le Parlement ou le
+a)30) exercer les attributions qui lui sont conférées par l’article 104, alinéas
+1 et 2, lettre a, de la Constitution cantonale1), sauf celles concernant
+les règlements communaux;
+b)30) statuer sur les recours formés contre les décisions et autres actes du
+Parlement et du Gouvernement;
+c)
+trancher les conflits de compétence dans lesquels le Parlement ou le
 Gouvernement sont parties.
 2 Elle comprend trois juges pour exercer ses autres attributions.
 3
@@ -376,18 +378,19 @@ administrative
 Art. 248) 1 La Cour administrative comprend trois juges.
 2 Elle comprend cinq juges pour :
 
-a)
-
-statuer sur les recours formés contre les décisions du Parlement, du
-Gouvernement et du Conseil de surveillance de la magistrature;
+a)30) statuer sur les recours formés contre les décisions du Parlement, du
+Conseil de surveillance de la magistrature et du Gouvernement, sauf
+lorsque les décisions de ce dernier concernent le personnel de l'Etat et
+les marchés publics;
+b)
+…31)
+c)
+…22)
 
 7
 
 181.1
-b)17) statuer sur les recours formés contre les décisions de licenciement du
-personnel de l'Etat;
-c)
-…22)
+
 c) Formation des
 sections
 1. En général
@@ -440,18 +443,19 @@ Art. 307)26) Quatre à six postes de juges permanents sont attribués au
 Tribunal de première instance. En outre, le Parlement désigne au maximum
 dix juges suppléants parmi les personnes éligibles selon l'article 7.
 
-8
-
-181.1
-
 Présidence et
 vice-présidence
 
 Art. 31 1 Le Tribunal de première instance désigne son président et son
 vice-président parmi les juges permanents qui lui sont attribués.8)
-2 Le président et le vice-président sont nommés pour un an; ils ne sont pas
 
-immédiatement rééligibles à la même fonction.
+8
+
+181.1
+2
+
+Le président et le vice-président sont nommés pour un an. Ils sont
+librement rééligibles.30)
 3 En cas d’empêchement, le président est remplacé par le vice-président et,
 
 si ce dernier est lui-même empêché, par le plus ancien des membres, et, à
@@ -494,20 +498,19 @@ Art. 368) 1 Le Tribunal pénal est composé de trois juges.
 2 Il peut être présidé par un juge suppléant dans une affaire déterminée.
 
 Art. 379)
-
-9
-
-181.1
-
 Règlement
 interne
 
 Art. 38 Le Tribunal de première instance édicte son règlement interne.
 Celui-ci doit être approuvé par le Tribunal cantonal.
+
+9
+
+181.1
+
 CHAPITRE V : Juges d'instruction
 Art. 39 à 429)
 CHAPITRE VI : Ministère public
-
 Organisation
 
 Art. 437)24) 1 Quatre à six postes de procureurs, y compris le procureur
@@ -545,13 +548,14 @@ soumis aux dispositions applicables à ceux-ci.
 
 Les procureurs se répartissent les affaires entre eux. En cas de
 désaccord, le procureur général tranche.
+8 Les procureurs agissent à titre indépendant et se suppléent en cas de
+
+besoin.
 
 10
 
 181.1
-8 Les procureurs agissent à titre indépendant et se suppléent en cas de
 
-besoin.
 Procureur
 extraordinaire
 
@@ -603,14 +607,14 @@ Art. 50 1 Le Tribunal cantonal dispose d’un premier greffier et des greffiers
 nécessaires pour ses sections. Le premier greffier est notamment chargé de
 la direction du personnel et des autres affaires administratives du Tribunal
 cantonal.
+2 En cas de nécessité, le président du Tribunal cantonal peut désigner un
+
+greffier extraordinaire ayant la formation professionnelle voulue.
 
 11
 
 181.1
 
-2 En cas de nécessité, le président du Tribunal cantonal peut désigner un
-
-greffier extraordinaire ayant la formation professionnelle voulue.
 3 Le
 
 département chargé des relations avec les autorités judiciaires doit
@@ -633,9 +637,13 @@ L’article 50, alinéa 3, est applicable.
 Greffiers du
 Ministère public
 
-Art. 51a21) Le Ministère public dispose des greffiers nécessaires à
+Art. 51a21) 1 Le Ministère public dispose des greffiers nécessaires à
 l'exécution de ses tâches.
+2
 
+En cas de nécessité, le procureur général peut désigner un greffier
+extraordinaire ayant la formation professionnelle requise. L'article 50,
+alinéa 3, est applicable.32)
 Organisation du
 greffe
 
@@ -674,20 +682,21 @@ Eligibilité aux
 fonctions de
 greffier
 
-Art. 568) Sont éligibles aux fonctions de greffier du Tribunal cantonal et du
-Tribunal de première instance, les personnes ayant l'exercice des droits
-civils, titulaires d'un brevet d’avocat délivré par un canton suisse ou du
-brevet de notaire de la République et Canton du Jura. Exceptionnellement,
-une autre formation juridique équivalente peut être admise.
+Art. 568)30) Sont éligibles aux fonctions de greffier du Tribunal cantonal, du
+Tribunal de première instance, du Ministère public et du Tribunal des
+mineurs, les personnes ayant l'exercice des droits civils, titulaires d'un
+brevet d’avocat délivré par un canton suisse ou du brevet de notaire de la
+République et Canton du Jura. Exceptionnellement, une autre formation
+juridique équivalente peut être admise.
 
 Promesse
 solennelle
 
 Art. 578) 1 Les greffiers et les autres employés des tribunaux font la
 promesse solennelle devant le président du tribunal concerné.
-2 Les employés du Ministère public font la promesse solennelle devant le
+2 Les greffiers et les autres employés du Ministère public font la promesse
 
-procureur général.
+solennelle devant le procureur général.30)
 Art. 589)
 Traitements et
 indemnités
@@ -774,13 +783,13 @@ de la magistrature composé de six membres et de suppléants.20)
 181.1
 2 Sont membres du Conseil de surveillance :
 
- le président du Parlement;
- le chef du département chargé des relations avec les autorités
+− le président du Parlement;
+− le chef du département chargé des relations avec les autorités
 judiciaires23);
- le président du Tribunal cantonal;
- le président du Tribunal de première instance;
- le bâtonnier de l'Ordre des avocats jurassiens;
- le procureur général.8)
+− le président du Tribunal cantonal;
+− le président du Tribunal de première instance;
+− le bâtonnier de l'Ordre des avocats jurassiens;
+− le procureur général.8)
 3
 
 Les membres suppléants du Conseil de surveillance sont issus des
@@ -958,7 +967,7 @@ Article 19b
 …12)
 Article 20
 …12)
-Loi du 30 juin 1983 instituant le Tribunal des baux à loyer et à ferme 14)
+Loi du 30 juin 1983 instituant le Tribunal des baux à loyer et à ferme14)
 Article 10, alinéa 1
 …12)
 Article 13d
@@ -990,21 +999,21 @@ appellations
 Art. 75 1 Les appellations désignant les autorités judiciaires sont modifiées
 d’office dans l’ensemble de la législation en fonction de la nouvelle
 terminologie. En particulier, sont remplacés le ou les termes de :
- "juge", lorsqu’il est employé au sens de l’article 6, alinéa 2, par celui de
+− "juge", lorsqu’il est employé au sens de l’article 6, alinéa 2, par celui de
 "assesseur";
- "tribunal de district" par ceux de "Tribunal de première instance";
- "juge administratif de district" par ceux de "juge administratif";
- "tribunal civil" par ceux de "juge civil";
- "juge d’instruction cantonal" par ceux de "juge d’instruction";
- "avocat général des mineurs" par ceux de "substitut du procureur";
- "Autorité cantonale de surveillance en matière de poursuites et faillites" par
+− "tribunal de district" par ceux de "Tribunal de première instance";
+− "juge administratif de district" par ceux de "juge administratif";
+− "tribunal civil" par ceux de "juge civil";
+− "juge d’instruction cantonal" par ceux de "juge d’instruction";
+− "avocat général des mineurs" par ceux de "substitut du procureur";
+− "Autorité cantonale de surveillance en matière de poursuites et faillites" par
 ceux de "Cour des poursuites et faillites";
- "Chambre de révocation" par ceux de "Chambre administrative".
+− "Chambre de révocation" par ceux de "Chambre administrative".
 2 Sont également remplacés les termes de :
 
- Chambre administrative par Cour administrative;
- Chambre des assurances par Cour des assurances;
- Chambre d'accusation par Chambre pénale des recours.10)
+− Chambre administrative par Cour administrative;
+− Chambre des assurances par Cour des assurances;
+− Chambre d'accusation par Chambre pénale des recours.10)
 Abrogation
 
 Art. 76 La loi d’organisation judiciaire du 26 octobre 1978 est abrogée.
@@ -1100,6 +1109,10 @@ et Canton du Jura du 30 septembre 2020 (RSJU 171.21), en vigueur depuis le
 28) Nouvelle teneur selon le ch. I de la loi du 26 octobre 2022, en vigueur depuis le
 1er février 2023
 29) Introduit par le ch. I de la loi du 26 octobre 2022, en vigueur depuis le 1 er février 2023
+30) Nouvelle teneur selon le ch. I de la loi du 11 octobre 2023, en vigueur depuis le
+1er janvier 2024
+31) Abrogée par le ch. I de la loi du 11 octobre 2023, en vigueur depuis le 1 er janvier 2024
+32) Introduit par le ch. I de la loi du 11 octobre 2023, en vigueur depuis le 1 er janvier 2024
 6)
 
 21
