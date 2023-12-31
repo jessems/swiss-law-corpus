@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordinanza del 15 ottobre 2008 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema informatizzato di gestione e indice <br>informatizzato 
 
 (Ordinanza IPAS)
 
-del 15 ottobre 2008 (Stato 1° settembre 2023)
+del 15 ottobre 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -187,17 +187,17 @@ Il diritto d’accesso, il diritto alla rettifica e alla cancellazione dei dati 
 La sicurezza dei dati è garantita:
 
 - a.[^29] dall’ordinanza del 31 agosto 2022[^30] sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^31] sui ciber-rischi.
+- b.[^31] dall’ordinanza dell’8 novembre 2023[^32] sulla sicurezza delle informazioni.
 
 ###### Art. 13 Verbalizzazione
 
-Ogni trattamento di dati nell’IPAS è verbalizzato. I verbali devono essere conservati per un anno. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^32]
+Ogni trattamento di dati nell’IPAS è verbalizzato. I verbali devono essere conservati per un anno. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^33]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 14 Diritto previgente: abrogazione
 
-L’ordinanza IPAS del 21 novembre 2001[^33] è abrogata.
+L’ordinanza IPAS del 21 novembre 2001[^34] è abrogata.
 
 ###### Art. 15 Entrata in vigore
 
@@ -295,8 +295,8 @@ Allegato 1
 - 3. Tipo (informazioni sulle fotografie, le impronte digitali e i profili di DNA disponibili)
 - 4. Osservazioni (domande e risposte inerenti alla pratica)
 - 5. «Hit» (confronti effettuati, risultato)
-- 6. Misure[^34]
-- 7. Osservazioni (testo libero di 600 caratteri con antecedenti e fattispecie relativi alla persona o all’oggetto)[^35]
+- 6. Misure[^35]
+- 7. Osservazioni (testo libero di 600 caratteri con antecedenti e fattispecie relativi alla persona o all’oggetto)[^36]
 - 8. Ulteriori osservazioni
 
 ## Sistema di gestione delle pratiche e degli atti di fedpol
@@ -310,7 +310,6 @@ Allegato 1
 - 7. Persone giuridiche (nome, forma giuridica, verifica dell’identità, indirizzo)
 - 8. Veicoli (tipo, genere, marca, Paese, numero di targa, descrizione del veicolo, indicazioni relative al proprietario)
 - 9. Oggetti (numero, tipo, osservazioni)
-- [tab]
 
 Allegato 2
 
@@ -442,7 +441,7 @@ GPA Sistema di gestione delle pratiche e degli atti di fedpol
 [^16]: Nuovo testo giusta l’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 [^17]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 [^18]: RS 0.362.2
-[^19]: [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^19]: [RU 2008 2229, 4943 n. I 21, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
 [^20]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 2 n. II 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^21]: Nuovo testo giusta l’all. 2 n. II 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^22]: RS 235.1
@@ -450,12 +449,13 @@ GPA Sistema di gestione delle pratiche e degli atti di fedpol
 [^24]: RS 235.1
 [^25]: [RU 1986 2318, 1987 279, 1992 1618 all. n. 5, 1993 1962 art. 36 n. 7, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 all. n. 6. RU 2013 2201 art. 18]. Vedi ora l’art. 16 dell’O Interpol del 21 giu. 2013 (RS 366.1).
 [^26]: RS 0.362.2
-[^27]: [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^27]: [RU 2008 2229, 4943 n. I 21, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
 [^28]: Nuovo testo giusta l’all. n. 19 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
 [^29]: Nuovo testo giusta l’all. 2 n. II 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^30]: RS 235.11
-[^31]: RS 120.73
-[^32]: Nuovo testo del per. giusta l’all. 2 n. II 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^33]: [RU 2002 111, 2004 4813 all. n.10, 2006 945]
-[^34]: I campi di dati di cui ai n. 1–6 sono utilizzati solo per la categoria «AFIS-DNA».
-[^35]: Il campo di dati di cui al n. 7 è utilizzato solo per le categorie «Interpol», «Ricerca di persone scomparse» e «Documenti d’identità».
+[^31]: Nuovo testo giusta l’all. 2 n. II 19 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^32]: RS 128.1
+[^33]: Nuovo testo del per. giusta l’all. 2 n. II 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^34]: [RU 2002 111, 2004 4813 all. n.10, 2006 945]
+[^35]: I campi di dati di cui ai n. 1–6 sono utilizzati solo per la categoria «AFIS-DNA».
+[^36]: Il campo di dati di cui al n. 7 è utilizzato solo per le categorie «Interpol», «Ricerca di persone scomparse» e «Documenti d’identità».

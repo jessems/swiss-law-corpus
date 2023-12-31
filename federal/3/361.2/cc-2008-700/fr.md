@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordonnance du 15 octobre 2008 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-700-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système informatisé de gestion et d’indexation de dossi
 
 (Ordonnance IPAS)
 
-du 15 octobre 2008 (État le 1<sup>er</sup> septembre 2023)
+du 15 octobre 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -187,17 +187,17 @@ Le droit à la consultation, à la rectification et à la suppression des donné
 La sécurité des données est garantie par:
 
 - a.[^29] l’ordonnance du 31 août 2022 sur la protection des données[^30];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^31].
+- b.[^31] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^32].
 
 ###### Art. 13 Journalisation
 
-Tout traitement de données figurant dans IPAS est consigné dans un procès-verbal. Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^32]
+Tout traitement de données figurant dans IPAS est consigné dans un procès-verbal. Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^33]
 
 # Section 5 Dispositions finales
 
 ###### Art. 14 Abrogation du droit en vigueur
 
-L’ordonnance IPAS du 21 novembre 2001[^33] est abrogée.
+L’ordonnance IPAS du 21 novembre 2001[^34] est abrogée.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -295,8 +295,8 @@ Annexe 1
 - 3. Informations sur les photographies, les empreintes digitales et les profils d’ADN disponibles
 - 4. Remarques (questions et réponses liées à l’affaire)
 - 5. «Hits» (comparaisons effectuées, résultat)
-- 6. Mesures[^34]
-- 7. Remarques (texte libre de 600 caractères avec antécédents et état de fait relatifs à la personne ou à l’objet)[^35]
+- 6. Mesures[^35]
+- 7. Remarques (texte libre de 600 caractères avec antécédents et état de fait relatifs à la personne ou à l’objet)[^36]
 - 8. Remarques particulières
 
 ## Système de gestion des affaires et des dossiers de fedpol
@@ -437,14 +437,15 @@ Légende
 [^22]: RS 235.1
 [^23]: RS 152.1
 [^24]: RS 235.1
-[^25]: [RO 1986 2318, 1987 279, 1992 1618, 1993 1962, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943, 2012 6731. RO 2013 2201 art. 18]
+[^25]: [RO 1986 2318, 1987 279, 1992 1618, 1993 1962, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943, 2012 6731. RO 2013 2201 art. 18]. Voir actuellement l’art. 16 de l’O Interpol du 21 juin 2013 (RS 366.1).
 [^26]: RS 0.362.2
 [^27]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
 [^28]: Nouvelle teneur selon l’annexe ch. 19 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^29]: Nouvelle teneur selon l’annexe 2 ch. II 43 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^30]: RS 235.11
-[^31]: RS 120.73
-[^32]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 43 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^33]: [RO 2002 111, 2004 4813 annexe ch. 10, 2006 945]
-[^34]: Les champs de données mentionnés selon numéros 1 à 6 ne sont utilisés que pour la catégorie «AFIS-ADN».
-[^35]: Le champ de données selon numéro 7 n’est utilisé que pour les catégories Interpol, Recherche de personnes disparues et Documents d’identité.
+[^31]: Nouvelle teneur selon l’annexe 2 ch. II 19 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^32]: RS 128.1
+[^33]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 43 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^34]: [RO 2002 111, 2004 4813 annexe ch. 10, 2006 945]
+[^35]: Les champs de données mentionnés selon numéros 1 à 6 ne sont utilisés que pour la catégorie «AFIS-ADN».
+[^36]: Le champ de données selon numéro 7 n’est utilisé que pour les catégories Interpol, Recherche de personnes disparues et Documents d’identité.
