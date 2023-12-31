@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.210"
 title: "Dekret über die Löhne der Lehrpersonen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211399/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1279"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Löhne der Lehrpersonen (Lohndekret
 Lehrpersonen, LDLP)
-Vom 24. August 2004 (Stand 1. Januar 2022)
+Vom 24. August 2004 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung, § 66 Abs. 2 des Schulgesetzes
@@ -72,7 +72,8 @@ Lohnstufenplan (Anhang 1) und ergibt sich für jede Funktion aus der Funktionsst
 2 Die Funktionsbewertung berücksichtigt die für die jeweilige Funktion erforderlichen
 Fach-, Sozial-, Selbst- und Führungskompetenzen sowie die mit der Funktion verbundenen üblichen Beanspruchungen und Arbeitsbedingungen. *
 2bis … *
-3 Der Regierungsrat ordnet eine periodische Überprüfung des Gesamtgefüges nach
+3
+Der Regierungsrat ordnet eine periodische Überprüfung des Gesamtgefüges nach
 Massgabe der in Absatz 2 erwähnten Kriterien und unter Berücksichtigung der Arbeitsmarktsituation an. Ergeben sich daraus Änderungen der Funktionsstruktur oder
 des Lohnstufenplans, ist dem Grossen Rat eine entsprechende Vorlage zu unterbreiten. *
 § 6
@@ -182,15 +183,13 @@ die Entwicklung des Indexes der Konsumentenpreise.
 Veränderung der Löhne der Lehrpersonen
 1 Die durch den Grossen Rat gemäss § 13 des Gesetzes über die wirkungsorientierte
 Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005 1) beschlossene
-durchschnittliche prozentuale Veränderung der Löhne der Lehrpersonen wird durch
-den Regierungsrat in einen generellen und individuellen Anteil aufgeteilt. Bemessungsstichtag ist der 30. September. *
+durchschnittliche prozentuale Veränderung der Löhne (inklusive Anteil für Systempflege) der Lehrpersonen wird durch den Regierungsrat in einen generellen und individuellen Anteil aufgeteilt. Bemessungsstichtag ist der 30. September. *
 2 Die Löhne der Lehrpersonen setzen sich zusammen aus den für die Positionsanteile
-und die Erfahrungsanteile vorgesehenen beiden Teilsummen. Die Summe der veränderten Löhne sowie die Mittel für Zulagen und für die Veränderung der Stellen bilden
-die Gesamtlohnsumme der Lehrpersonen.
+und die Erfahrungsanteile vorgesehenen beiden Teilsummen. Die Summe der veränderten Löhne (inklusive zusätzliche Mittel für die Lohnsystempflege) sowie die Mittel
+für die Veränderung der Stellen sowie allfällige Veränderungen von Arbeitgeberbeiträgen oder Zulagen bilden die Gesamtlohnsumme der Lehrpersonen. *
 3 Die Löhne der Lehrpersonen und des dem Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 2) unterstellten Staatspersonals sind
 in der durchschnittlichen Lohnentwicklung auf die Dauer gleich zu behandeln.
-4 Reduktionen der Minima der Lohnstufen gemäss Anhang 1 sind 4 Monate vor ihrem
-Inkrafttreten zu publizieren. *
+
 1)
 2)
 
@@ -200,8 +199,10 @@ SAR 612.100
 SAR 165.100
 
 411.210
-5 Erhöhungen der Minima der Lohnstufen sind nachzuführen und mit periodischen
+4 Reduktionen der Minima der Lohnstufen gemäss Anhang 1 sind 4 Monate vor ihrem
 
+Inkrafttreten zu publizieren. *
+5 Erhöhungen der Minima der Lohnstufen sind nachzuführen und mit periodischen
 Revisionen in Anhang 1 aufzunehmen. *
 6 Die Bestimmungen dieses Dekrets können keine bindenden Ausgaben entfalten, die
 über den Entscheid des Grossen Rats gemäss Absatz 1 hinausgehen.
@@ -209,7 +210,8 @@ Revisionen in Anhang 1 aufzunehmen. *
 4. Lohnzulagen
 § 13
 Kinder- und Ausbildungszulagen *
-1 Den Lehrpersonen werden Kinder- und Ausbildungszulagen nach Massgabe der
+1
+Den Lehrpersonen werden Kinder- und Ausbildungszulagen nach Massgabe der
 kantonalen Ausführungsvorschriften zum Bundesgesetz über die Familienzulagen
 (Familienzulagengesetz, FamZG) vom 24. März 2006 1) ausgerichtet. *
 2…*
@@ -226,9 +228,8 @@ periodische Neubeurteilung vorzunehmen.
 2 Der Regierungsrat legt die maximale Höhe und Zeitdauer fest und erlässt die Ausführungsbestimmungen.
 § 16
 Prämien
-1 Für ausserordentliche Leistungen, spezielle Arbeiten oder für besondere in der Freizeit und ausserhalb des Berufsauftrags geleistete Einsätze zugunsten der Schule können an einzelne Lehrpersonen sowie an Arbeitsteams Anerkennungsprämien ausgerichtet werden.
-2 Die Prämien können in Form von Geldzahlungen, besoldetem Urlaub, Naturalien
-oder besonderen Personalentwicklungsmassnahmen gewährt werden.
+1
+Für ausserordentliche Leistungen, spezielle Arbeiten oder für besondere in der Freizeit und ausserhalb des Berufsauftrags geleistete Einsätze zugunsten der Schule können an einzelne Lehrpersonen sowie an Arbeitsteams Anerkennungsprämien ausgerichtet werden.
 
 1)
 
@@ -237,8 +238,10 @@ SR 836.2
 5
 
 411.210
-3 Der Regierungsrat legt die Voraussetzungen und Kriterien für die Ausrichtung von
+2 Die Prämien können in Form von Geldzahlungen, besoldetem Urlaub, Naturalien
 
+oder besonderen Personalentwicklungsmassnahmen gewährt werden.
+3 Der Regierungsrat legt die Voraussetzungen und Kriterien für die Ausrichtung von
 Prämien fest.
 § 16a * …
 § 17
@@ -267,7 +270,6 @@ Lohnzahlung bei Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdiens
 1 Während Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdienst, zu welchem die Lehrpersonen aufgrund ihrer Einteilung und ihres Grads verpflichtet sind,
 wird der Lohn ausbezahlt.
 2 Lehrpersonen, welche die Rekrutenschule oder einen vergleichbaren Dienst absolviert haben und aus beruflichen Gründen, für welche der Arbeitgeber oder die Arbeitgeberin einzustehen hat, anschliessend keinen Dienst mehr leisten können, haben Anspruch auf Rückerstattung des von ihnen bezahlten Wehrpflichtersatzes.
-
 6
 
 411.210
@@ -339,8 +341,7 @@ anteilmässig.
 Beginn und Ende des Lohnanspruchs
 1 Der Lohnanspruch für das Schuljahr beginnt jeweils am 1. Tag des Monats, in welchen der 1. Schultag fällt. Er endet im nachfolgenden Jahr am letzten Tag des dem
 Schuljahresbeginn vorangehenden Monats.
-2
-Wer während des Schuljahrs ein- oder austritt, oder wer beurlaubt wird, hat nach
+2 Wer während des Schuljahrs ein- oder austritt, oder wer beurlaubt wird, hat nach
 Massgabe seines Beschäftigungsgrads und der effektiv geleisteten Schulwochen Anspruch auf Lohn während der Schulferien.
 
 1)
@@ -498,7 +499,8 @@ Text im betreffenden Erlass eingefügt.
 9 Das Dekret über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt
 vom 19. März 1985 7) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-10 Das Dekret über die Errichtung und Organisation der Aargauischen Maturitätsschule für Erwachsene vom 20. August 1991 8) wird wie folgt geändert:
+10
+Das Dekret über die Errichtung und Organisation der Aargauischen Maturitätsschule für Erwachsene vom 20. August 1991 8) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 41 *
 
@@ -537,9 +539,7 @@ abgezogen.
 3 Der verbleibende Rest an Jahren wird wie folgt in Erfahrungsstufen umgerechnet:
 Zone
 
-Potenzielle Erfahrungsjahre
-
-Erfahrungsstufen
+Potenzielle Erfahrungsjahre Erfahrungsstufen
 
 I
 
@@ -595,7 +595,7 @@ resultierenden Bruttolohn, wird auf deren bisherigem Lohn längstens bis zum End
 des Schulhalbjahrs, in dem die Lehrperson das 65. Altersjahr vollendet, ein statischer
 Besitzstand gewährt, sofern die Lehrperson vor dem Inkrafttreten der Änderung des
 Lehrerlohndekrets mindestens fünf Jahre ununterbrochen im Kanton Aargau an der
-entsprechenden Schule unterrichtet hat.
+entsprechenden Schulstufe unterrichtet hat.
 2 Generelle Lohnerhöhungen werden nicht auf Besitzstandslöhnen gewährt.
 3 Der Besitzstand wird auch bei einem nahtlosen Wechsel des Arbeitgebers innerhalb
 des Kantons sowie auf spätere Erhöhungen im Beschäftigungsgrad gewährt.
@@ -1299,30 +1299,40 @@ Beschluss
 08.12.2020
 15.06.2021
 09.11.2021
+14.03.2023
+14.03.2023
 
 Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
 
 Element
 Anhang III
 Anhang IV
 § 29 Abs. 4
 Anhang 3
+§ 12 Abs. 1
+§ 12 Abs. 2
 
 Änderung
 aufgehoben
 aufgehoben
 aufgehoben
 Inhalt geändert
+geändert
+geändert
 
 AGS Fundstelle
 2021/18-01
 2021/18-01
 2021/18-05
 2021/18-18
+2023/09-03
+2023/09-03
 
 17
 
@@ -1655,6 +1665,8 @@ Element
 § 9 Abs. 4
 § 11
 § 12 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
 § 12 Abs. 4
 § 12 Abs. 5
 § 13
@@ -1721,6 +1733,8 @@ Beschluss
 25.11.2014
 01.06.2010
 01.06.2010
+14.03.2023
+14.03.2023
 08.12.2020
 08.12.2020
 03.05.2011
@@ -1787,6 +1801,8 @@ Inkrafttreten
 01.08.2015
 01.01.2011
 01.01.2011
+01.01.2024
+01.01.2024
 01.01.2022
 01.01.2022
 01.08.2011
@@ -1846,21 +1862,14 @@ Inkrafttreten
 01.01.2022
 01.08.2011
 
-Anhang II C
-Anhang III
-
-08.12.2020
-03.05.2011
-
-01.01.2022
-01.08.2011
-
 Änderung
 geändert
 geändert
 geändert
 eingefügt
 Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1920,8 +1929,6 @@ aufgehoben
 Inhalt geändert
 aufgehoben
 Name und Inhalt geändert
-aufgehoben
-Inhalt geändert
 
 AGS Fundstelle
 2021/18-01
@@ -1930,6 +1937,8 @@ AGS Fundstelle
 2014/6-21
 2010/5-09
 2010/5-09
+2023/09-03
+2023/09-03
 2021/18-01
 2021/18-01
 2011/3-24
@@ -1988,13 +1997,13 @@ AGS Fundstelle
 2011/3-24
 2021/18-01
 2011/3-24
-2021/18-01
-2011/3-24
 
 19
 
 411.210
 Element
+Anhang II C
+Anhang III
 Anhang III
 Anhang III
 Anhang IV
@@ -2003,24 +2012,32 @@ Anhang IV
 20
 
 Beschluss
+08.12.2020
+03.05.2011
 08.11.2011
 08.12.2020
 03.05.2011
 08.12.2020
 
 Inkrafttreten
+01.01.2022
+01.08.2011
 01.08.2013
 01.01.2022
 01.08.2011
 01.01.2022
 
 Änderung
+aufgehoben
+Inhalt geändert
 Inhalt geändert
 aufgehoben
 Inhalt geändert
 aufgehoben
 
 AGS Fundstelle
+2021/18-01
+2011/3-24
 2013/1-06
 2021/18-01
 2011/3-24
