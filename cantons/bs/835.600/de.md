@@ -1,169 +1,86 @@
 ---
 jurisdiction: "BS"
 number: "835.600"
-title: "Beschluss des Regierungsrates betreffend Errichtung eines Arbeitslosenfonds"
+title: "Beschluss des Regierungsrates betreffend Arbeitslosenfonds in Auflösung"
 lang: "de"
-version: "1993-11-28"
-source: "https://www.lexfind.ch/tolv/223147/de"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.600/versions/6150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4209"
-format: "pdf"
+format: "lexwork"
 ---
 
 835.600
 
-Arbeitslosenfonds: RRB
+Beschluss des Regierungsrates betreffend Arbeitslosenfonds in Auflösung
 
-Beschluss des Regierungsrates betreffend Errichtung eines
-Arbeitslosenfonds
-1)
+Vom 19. Dezember 2023 (Stand 1. Januar 2024)
 
-Vom 20. Dezember 1977 (Stand 28. November 1993)
-Gestützt auf das eidgenössische Arbeitslosenversicherungsgesetz vom 25. Juni 1982 2) errichtet der
-Regierungsrat einen öffentlich-rechtlichenArbeitslosenfonds mit nachfolgenden Statuten: 3)
+Gestützt auf das Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982 (Arbeitslosenversicherungsgesetz, AVIG)[^1] errichtete der Regierungsrat mit Beschluss vom 20. Dezember 1977 einen öffentlich-rechtlichen Arbeitslosenfonds [^2]. Der Zweck des Arbeitslosenfonds überschneidet sich fast vollständig mit demjenigen des Fonds zur Bekämpfung der Arbeitslosigkeit gemäss Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995[^3]. Der Arbeitslosenfonds wird daher als selbstständiger Fonds aufgelöst (Erläuterungen siehe P231780).
 
-* Statuten
-Ziff. 1
-1
+###### Ziff. 1 Auflösung und Umbenennung des Arbeitslosenfonds
 
-Der Arbeitslosenfonds dient der Unterstützung 4)
-a)
-von Arbeitslosen oder von Arbeitslosigkeit Bedrohten in ihren Bemühungen, die mit dem
-allfälligen oder erfolgten Verlust des Arbeitsplatzes entstandenen finanziellen Schwierigkeiten zu überwinden,
-b)
-sozialer und öffentlicher oder gemeinnütziger Institutionen, die aufgrund gezielter Massnahmen bestrebt sind, Arbeitslosigkeit zu verhindern oder zu überwinden sowie
-c) 5)
-von Aktionen der KantonalenVerwaltung, insbesondere des Kantonalen Arbeitsamtes, zur
-Verhinderung von Arbeitslosigkeit oder zur Linderung von deren Folgen.
+<sup>1</sup> Der Arbeitslosenfonds wird aufgelöst.
 
-Ziff. 2 6)
-1
+<sup>2</sup> Der Arbeitslosenfonds wird bis zu seiner vollständigen Aufhebung umbenannt in «Arbeitslosenfonds in Auflösung»
 
-Zweck
+<sup>3</sup> Das Vermögen des Arbeitslosenfonds in Auflösung wird schrittweise dem Fonds zur Bekämpfung der Arbeitslosigkeit gemäss dem Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit übertragen.
 
-Mittel des Fonds
+###### Ziff. 2 Liquidierung der Mittel
 
-Der Fonds wird finanziert durch:
-a)
-den im Sinne von Art. 32 Abs. 2 des Bundesbeschlusses vom 8. Oktober 1976 anfallenden Vermögensteil der Staatlichen Arbeitslosenkasse;
-b)
-die Erträge des Fondsvermögens;
-c)
-Zuwendungen.
+<sup>1</sup> Die Auflösung des Arbeitslosenfonds erfolgt nach den folgenden Bestimmungen:
 
-Die jährlichen Ausgaben des Fonds sollen dessen Erträge und Zuwendungen in der Regel nicht über schreiten.
-2
+- a) Alle Obligationen, die einen Kurs von 100% und höher aufweisen, werden sofort verkauft.
+- b) Monatlich werden alle verbleibenden Obligationen überprüft. Ist der Kurs 100% oder höher, werden diese Obligationen ebenfalls verkauft.
+- c) In ausserordentlichen Situationen (z.B. Reduktion des Ratings eines Emittenten) kann das Finanzdepartement in Rücksprache mit dem Departement für Wirtschaft, Soziales und Umwelt einzelne Verkäufe tätigen.
+- d) Wenn der Nominalwert der restlichen Obligationen bei 700'000 Franken liegt, werden alle restlichen Obligationen unabhängig vom Kurs verkauft.
+- e) Spätestens bis zum 31. März 2035 werden die restlichen Obligationen verkauft.
 
-Ziff. 3 7)
+###### Ziff. 3 Verwendung des Verkaufserlöses der Anlagen des Arbeitslosenfonds in Auflösung
 
-Voraussetzungen der Unterstützung von Arbeitslosen oder von Arbeitslosigkeit Bedrohten (Art. 1 lit. a)
+<sup>1</sup> Der Erlös der Verkäufe der Anlagen des Arbeitslosenfonds in Auflösung wird, abzüglich der Vermögensverwaltungskosten, zuzüglich der Vermögenserträge, jährlich dem Fonds zur Bekämpfung der Arbeitslosigkeit überwiesen.
 
-Aus dem Fonds können Unterstützungen entrichtet werden, wenn Ganz- oder Teilarbeitslose oder
-von Arbeitslosigkeit Bedrohte
-a)
-im Kanton Basel-Stadt Wohnsitz haben und
-b)
-beim Kantonalen Arbeitsamt als stellensuchend gemeldet sind und
-c)
-kein Anspruch auf die entsprechende Leistung gegenüber der Arbeitslosenversicherung
-und der Arbeitslosenhilfe besteht.
-1
+###### Ziff. 4 Organe und Zuständigkeiten
 
-Vermögen und anderweitige Einkünfte der gesuchstellenden Person sowie der im gleichen Haushalt
-lebenden Personen werden bei der Beurteilung angemessen berücksichtigt.
-3
-Selbständigerwerbende werden Arbeitnehmern gleichgestellt.
-2
+<sup>1</sup> Die Liquidierung erfolgt durch das Departement für Wirtschaft, Soziales und Umwelt. Ihm obliegen:
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+- a) die Entscheide über den Verkauf von Anlagen des Arbeitslosenfonds in Auflösung im Rahmen der Bestimmungen gemäss Ziff. 2 Abs. 1 dieser Statuten;
+- b) die Buchführung und in Zusammenarbeit mit der Kantonalen Finanzverwaltung die Vermögensverwaltung und -anlage;
+- c) die jährliche Berichterstattung an den Regierungsrat über den Verlauf und den Stand des Vermögens des Arbeitslosenfonds in Auflösung. Die Berichte gehen ebenso an die Finanzkontrolle.
 
-Vom BIGA genehmigt am 8. 1. 1978.
-SR 837.0.
-Ingress in der Fassung des RRB vom 23. 11. 1993 (wirksam seit 28. 11. 1993).
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
-Ziff. 1 lit. c) in der Fassung des RRB vom 23. 11. 1993 (wirksam seit 28. 11. 1993).
-Ziff. 2 in der Fassung des RRB vom 23. 11. 1993 (wirksam seit 28. 11. 1993).
-Ziff. 3 in der Fassung des RRB vom 23. 11. 1993 (wirksam seit 28. 11. 1993).
+<sup>2</sup> Als Kontrollstelle amtet die kantonale Finanzkontrolle.
 
-1
+###### Ziff. 5 Fortführung der bisherigen Tätigkeiten des Arbeitslosenfonds
 
-Arbeitslosenfonds: RRB
+<sup>1</sup> Die Zuständigkeit für die Fortführung der Tätigkeit des Arbeitslosenfonds richtet sich nach dem Gesetz über den Fonds zur Bekämpfung der Arbeitslosigkeit.
 
-Ziff. 4 8)
+<sup>2</sup> Die bisherigen aus dem Arbeitslosenfonds entrichteten Unterstützungen werden im bisherigen Rahmen weitergeführt und aus dem Fonds zur Bekämpfung der Arbeitslosigkeit finanziert.
 
-835.600
+###### Ziff. 6 Berichterstattung
 
-Gesuche
+<sup>1</sup> Die Berichterstattung an den Regierungsrat erfolgt im Rahmen der Berichterstattung über den Fonds zur Bekämpfung der Arbeitslosigkeit.
 
-Das Gesuch um Unterstützungsbeiträge ist schriftlich dem Kantonalen Arbeitsamt einzureichen. Die
-notwendigen Unterlagen sind beizulegen.
-1
+<sup>2</sup> Die Mittelzugänge aus dem Arbeitslosenfonds in Auflösung an den Fonds zur Bekämpfung der Arbeitslosigkeit werden in dessen Berichtswesen im jeweiligen Jahr des Zugangs separat aufgeführt.
 
-Ziff. 5 9)
+<sup>3</sup> Das bisherige Vermögen des Arbeitslosenfonds wird beim Fonds zur Bekämpfung der Arbeitslosigkeit nicht separat ausgewiesen.
 
-Organe und Zuständigkeiten
+Schlussbestimmung
 
-Die Fondsverwaltung setzt sich aus fünf vom Regierungsrat bestimmten Mitarbeiterinnen und Mitarbeitern zusammen. Ihr obliegen:
-a)
-die Entscheidungen über Unterstützungsleistungen bis zu Fr. 50'000 pro Einzelfall;
-b)
-die Buchführung und in Zusammenarbeit mit der Kantonalen Finanzverwaltung die Vermögensverwaltung und -anlage;
-c)
-die jährliche Berichterstattung an den Regierungsrat.
-1
+Dieser Beschluss ist zu publizieren; er tritt am 1. Januar 2024 in Kraft und ersetzt den Beschluss des Regierungsrates betreffend Errichtung eines Arbeitslosenfonds vom 20. Dezember 1977.
 
-Unterstützungsleistungen über Fr. 50'000 pro Einzelfall bedürfen der ausdrücklichen Zustimmung
-des zuständigen Departementsvorstehers.
-3
-Die Fondsverwaltung kann die Kompetenz für Unterstützungsleistungen bis maximal Fr. 10'000 pro
-Einzelfall an die einzelnen Mitglieder der Fondsverwaltung delegieren. Sie errichtet dazu ein Reglement, welches dem zuständigen Departementsvorsteher zur Genehmigung vorzulegen ist.
-4
-Als Kontrollstelle amtet die kantonale Finanzkontrolle.
-2
+KB 17.02.2024
 
-Ziff. 6 10)
+# Änderungstabelle - Nach Beschluss
 
-Beschlussfassung der Fondsverwaltung
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.12.2023 | 01.01.2024 | Erlass | Erstfassung | KB 17.02.2024 |
 
-Die Fondsverwaltung ist beschlussfähig, wenn mindestens drei Mitglieder anwesend sind.
-Ein Beschluss wird mit dem absoluten Mehr der Stimmenden gefällt. Besteht Stimmengleichheit,
-zählt die Stimme des Vorsitzenden doppelt.
-3
-Die Entscheide der Fondsverwaltung bzw. ihrer Mitglieder sind endgültig.
-1
-2
+# Änderungstabelle - Nach Artikel
 
-Ziff. 7 11)
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.12.2023 | 01.01.2024 | Erstfassung | KB 17.02.2024 |
 
-Der Regierungsrat kann Ausführungsvorschriften erlassen.
-
-Ziff. 8 12)
-1
-
-Ausführungsvorschriften
-
-Inkrafttreten
-
-Dieser Beschluss tritt auf den 1. Januar 1978 in Kraft.
-
-8)
-9)
-10)
-11)
-12)
-
-Ziff. 4 in der Fassung des RRB vom 23. 11. 1993 (wirksam seit 28. 11. 1993).
-Ziff. 5 in der Fassung des RRB vom 23. 11. 1993 (wirksam seit 28. 11. 1993).
-Ziff. 6 in der Fassung des RRB vom 23. 11. 1993 (wirksam seit 28. 11. 1993).
-Ziff. 7: Bisherige Ziff. 7 gestrichen durch RRB vom 23. 11. 1993 (wirksam seit 28. 11. 1993). Dadurch wurden die bisherigen Ziff. 8 und 9 zu
-Ziff. 7 und 8 mit neuen Titeln.
-Ziff. 8: Bisherige Ziff. 7 gestrichen durch RRB vom 23. 11. 1993 (wirksam seit 28. 11. 1993). Dadurch wurden die bisherigen Ziff. 8 und 9 zu
-Ziff. 7 und 8 mit neuen Titeln.
-
-2
+[^1]: SR 837.0.
+[^2]: wirksam seit 1. Januar 1978
+[^3]: SG 835.200.
