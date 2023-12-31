@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "164.340"
 title: "Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224090/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/240298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3005"
 format: "pdf"
 ---
 
-Unterhaltszulagen: Verordnung
+Lohn und Entschädigungen
 
 164.340
 
 Verordnung über die Ausrichtung von Unterhaltszulagen an die
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
-Vom 11. November 2008 (Stand 1. Januar 2023)
+Vom 11. November 2008 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 17 Abs. 3 (in der Fassung des Grossratsbeschlusses vom 4. Juni 2008) des Lohngesetzes vom 18. Januar 1995 1),
 beschliesst:
@@ -69,7 +69,7 @@ SG 164.100.
 
 1
 
-Unterhaltszulagen: Verordnung
+Lohn und Entschädigungen
 
 164.340
 
@@ -126,7 +126,7 @@ Die Zulage wird in der Regel dem bzw. der Anspruchsberechtigten ausbezahlt.
 
 2
 
-Unterhaltszulagen: Verordnung
+Lohn und Entschädigungen
 
 164.340
 
@@ -139,7 +139,7 @@ In Härtefällen kann auf die Rückforderung verzichtet werden.
 1
 
 § 12
-Der Anspruch auf Nachforderung von nicht oder nicht vollständig bezogenen Unterhaltszulagen ver jährt nach fünf Jahren seit Fälligkeit der einzelnen Zulagen. Der Anspruch auf Rückerstattung von zu
+Der Anspruch auf Nachforderung von nicht oder nicht vollständig bezogenen Unterhaltszulagen verjährt nach fünf Jahren seit Fälligkeit der einzelnen Zulagen. Der Anspruch auf Rückerstattung von zu
 Unrecht bezogenen Unterhaltszulagen verjährt nach einem Jahr seit Kenntnis, spätestens aber nach
 fünf Jahren seit dem unrechtmässigen Bezug der Zulagen.
 1
@@ -156,6 +156,140 @@ und Mitarbeiter des Kantons Basel-Stadt vom 27. Juni 1995 aufgehoben.
 
 3
 
+164.340
+
+Lohn und Entschädigungen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+11.11.2008
+
+01.01.2009
+
+Erlass
+
+Erstfassung
+
+KB 29.11.2008
+
+18.12.2018
+
+01.01.2019
+
+Anhang 164.340
+
+Inhalt geändert
+
+KB 22.12.2010
+
+14.12.2021
+
+01.01.2022
+
+Anhang 164.340
+
+Inhalt geändert
+
+KB 18.12.2021
+
+06.12.2022
+
+01.01.2023
+
+Anhang 164.340
+
+Inhalt geändert
+
+KB 17.12.2022
+
+12.12.2023
+
+01.01.2024
+
+Anhang 164.340
+
+Inhalt geändert
+
+KB 16.12.2023
+
+4
+
+164.340
+
+Lohn und Entschädigungen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+11.11.2008
+
+01.01.2009
+
+Erstfassung
+
+KB 29.11.2008
+
+Anhang 164.340
+
+18.12.2018
+
+01.01.2019
+
+Inhalt geändert
+
+KB 22.12.2010
+
+Anhang 164.340
+
+14.12.2021
+
+01.01.2022
+
+Inhalt geändert
+
+KB 18.12.2021
+
+Anhang 164.340
+
+06.12.2022
+
+01.01.2023
+
+Inhalt geändert
+
+KB 17.12.2022
+
+Anhang 164.340
+
+12.12.2023
+
+01.01.2024
+
+Inhalt geändert
+
+KB 16.12.2023
+
+5
+
 Anhang 164.340
 
 Unterhaltszulagen: Verordnung
@@ -171,35 +305,31 @@ pro Jahr
 
 Bei einer Familienzulage bzw. zu unterstützenden verwandten Person
 
-Fr. 433.25
+Fr. 438.50
 
-Fr. 5’199
+Fr. 5'262
 
 Bei zwei Familienzulagen bzw. zu unterstützenden verwandten Personen
 
-Fr. 529.75
+Fr. 536.00
 
-Fr. 6’357
+Fr. 6'432
 
 Bei drei Familienzulagen bzw. zu unterstützenden verwandten Personen
 
-Fr. 567.00
+Fr. 573.75
 
-Fr. 6'804
+Fr. 6'885
 
 Bei vier und mehr Familienzulagen
 bzw. zu unterstützenden verwandten
 Personen
 
-Fr. 596.50
+Fr. 603.75
 
-Fr. 7'158
+Fr. 7'245
 
 Wegfall des Anspruchs auf eine Unterhaltszulage, wenn das jährliche Einkommen bzw. der Erwerbsersatz (z.B. Waisenrente) des Kindes höher ist als die maximale volle Altersrente der AHV
 (§ 2 Abs. 4 / Fr. 29'400).
 
-1)
-
-Fassung vom 6. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 17.12.2022)
-
-1
+1) Fassung vom 12. Dezember 2023, in Kraft seit 1. Januar 2024 (KB 16.12.2023)
