@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.000"
 title: "Steuergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/640.000/versions/2100/show_as_json"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/640.000/versions/2302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz \*
 
 (StG)
 
-vom 25.04.1999 (Stand 01.01.2021)
+vom 25.04.1999 (Stand 01.01.2024)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -324,6 +324,8 @@ beschliesst:
 
 <sup>7</sup> Entspricht bei der Rückgabe von Beteiligungsrechten an einer Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, die Rückzahlung der Reserven aus Kapitaleinlagen nicht wenigstens der Hälfte des erhaltenen Liquidationsüberschusses, so vermindert sich der steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz zwischen diesem Anteil und der Rückzahlung, höchstens aber im Umfang der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen. \*
 
+<sup>8</sup> Abs. 3 gilt für Einlagen und Aufgelder, die während eines Kapitalbands nach den Art. 653s ff. OR geleistet werden, nur soweit sie die Rückzahlungen von Reserven im Rahmen dieses Kapitalbands übersteigen. \*
+
 ###### Art. 23<sup>bis</sup> \* db. Besondere Fälle
 
 <sup>1</sup> Als Erträge aus beweglichem Vermögen gelten im Weiteren:
@@ -384,7 +386,8 @@ beschliesst:
 - n) \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017 zugelassen sind, sofern diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen;
 - o) \* die einzelnen Gewinne bis zum Betrag von Fr. 1 Mio. aus der Teilnahme an Grossspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017 zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017 zugelassen sind;
 - p) \* die Gewinne aus Kleinspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017 zugelassen sind;
-- q) \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 lit. d und e des eidgenössischen Geldspielgesetzes vom 29. September 2017 diesem nicht unterstehen, sofern die Grenze von Fr. 1'000.-- nicht überschritten wird.
+- q) \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 lit. d und e des eidgenössischen Geldspielgesetzes vom 29. September 2017 diesem nicht unterstehen, sofern die Grenze von Fr. 1'000.-- nicht überschritten wird;
+- r) \* Einkünfte aufgrund des Bundesgesetzes vom 19. Juni 2020 über Überbrückungsleistungen für ältere Arbeitslose.
 
 ###### Art. 28 2. Ermittlung des Reineinkommens a. Grundsatz
 
@@ -414,9 +417,20 @@ beschliesst:
 - c) die Beiträge und Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - d) die verbuchten Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte bis zehn Prozent des ausgewiesenen Geschäftsertrags, insgesamt jedoch höchstens bis eine Million Franken;
 - e) \* die Zinsen auf Geschäftsschulden und Zinsen, die auf Beteiligungen gemäss Art. 21 Abs. 2 dieses Gesetzes entfallen;
-- f) \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
+- f) \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals;
+- g) \* gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 
-<sup>3</sup> Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger. \*
+<sup>3</sup> Nicht abziehbar sind insbesondere: \*
+
+- a) \* Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
+- b) \* Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+- c) \* Bussen und Geldstrafen;
+- d) \* finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+
+<sup>4</sup> Sind Sanktionen nach Abs. 3 lit. c und d dieses Artikels von einer ausländischen Straf- oder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn: \*
+
+- a) die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+- b) der Steuerpflichtige glaubhaft darlegt, dass er alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
 
 ###### Art. 31 cb. Abschreibungen, Wertberichtigungen und Rückstellungen
 
@@ -581,15 +595,7 @@ beschliesst:
 
 <sup>6</sup> Für Grundstücke ist die amtliche Verkehrswertschätzung massgebend. Bei Neu- und Umbauten, für die noch keine amtliche Verkehrswertschätzung besteht, erfolgt ein Zuschlag zur geltenden amtlichen Schätzung in der Höhe von 70 Prozent der Neu- oder der wertvermehrenden Umbaukosten. Die unter den Geltungsbereich der Bundesgesetzgebung über das bäuerliche Bodenrecht fallenden landwirtschaftlichen Gewerbe und Grundstücke ausserhalb der Bauzone werden zum Ertragswert bewertet, soweit sie vom Steuerpflichtigen oder seiner Familie land- oder forstwirtschaftlich genutzt werden.
 
-###### Art. 43 Ergänzende Vermögenssteuer
-
-<sup>1</sup> Wird eine zum Ertragswert bewertete landwirtschaftliche Liegenschaft ganz oder teilweise veräussert oder der bisherigen land- oder forstwirtschaftlichen Nutzung entfremdet, wird eine ergänzende Vermögenssteuer erhoben. Der Steueranspruch entsteht mit dem die Steuer auslösenden Ereignis.
-
-<sup>2</sup> Die Steuer wird bei Veräusserungen im Sinne von Art. 104 lit. a–c dieses Gesetzes und bei Ersatzbeschaffung innerhalb des Kantons gemäss Art. 104 lit. h dieses Gesetzes aufgeschoben. \*
-
-<sup>3</sup> Das steuerbare Vermögen berechnet sich nach der Differenz zwischen dem Mittel der Ertragswerte und dem Mittel der amtlichen Verkehrswerte der landwirtschaftlichen Liegenschaft am Anfang und am Ende der massgebenden Besitzesdauer. Wurde die Liegenschaft aus steueraufschiebender Veräusserung erworben, wird für die Berechnung auf die letzte Veräusserung ohne Steueraufschub abgestellt.
-
-<sup>4</sup> Die ergänzende Vermögenssteuer wird getrennt vom übrigen Vermögen erhoben. Sie wird für die Dauer berechnet, während der die landwirtschaftliche Liegenschaft zum Ertragswert bewertet wurde, längstens für 20 Jahre.
+###### Art. 43 \* …
 
 ###### Art. 44 Schuldenabzug
 
@@ -809,14 +815,25 @@ beschliesst:
 
 <sup>1</sup> Zum geschäftsmässig begründeten Aufwand gehören auch:
 
-- a) die Steuern, nicht aber Strafsteuern und Steuerbussen;
+- a) \* die Steuern;
 - b) die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - c) \* die freiwilligen Leistungen in Geld und übrigen Vermögenswerten bis zu 20 Prozent des ausgewiesenen Reingewinns an juristische Personen mit Sitz in der Schweiz, die wegen Verfolgung öffentlicher oder ausschliesslich gemeinnütziger Zwecke von der Steuerpflicht befreit sind, sowie an Bund, Kantone, Gemeinden und deren Anstalten;
 - d) die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften;
 - e) \* die Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte, soweit die geschäftliche Notwendigkeit nachgewiesen ist, bis zehn Prozent des ausgewiesenen Reingewinns, insgesamt jedoch höchstens bis eine Million Franken;
-- f) \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
+- f) \* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals;
+- g) \* gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 
-<sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
+<sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören insbesondere: \*
+
+- a) \* Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
+- b) \* Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+- c) \* Bussen;
+- d) \* finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+
+<sup>2<sup>bis</sup></sup> Sind Sanktionen nach Abs. 2 lit. c und d dieses Artikels von einer ausländischen Straf- oder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn: \*
+
+- a) die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+- b) der Steuerpflichtige glaubhaft darlegt, dass er alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
 
 <sup>3</sup> Vereine können die zur Erzielung ihrer steuerbaren Gewinne erforderlichen Aufwendungen abziehen, andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.
 
@@ -953,6 +970,10 @@ beschliesst:
 
 <sup>1</sup> Gewinne von juristischen Personen mit ideellen Zwecken werden nicht besteuert, sofern sie höchstens Fr. 20'000.-- betragen und ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind.
 
+###### Art. 71<sup>bis</sup> \* f. Vereine, Stiftungen und übrige juristische Personen
+
+<sup>1</sup> Gewinne unter Fr. 5'000.-- von Vereinen, Stiftungen und übrigen juristischen Personen werden nicht besteuert.
+
 ## III.C. Kapitalsteuer
 
 ###### Art. 72 1. Steuerobjekt
@@ -964,6 +985,8 @@ beschliesst:
 <sup>1</sup> Das steuerbare Eigenkapital besteht bei Kapitalgesellschaften und Genossenschaften aus dem einbezahlten Aktien-, Grund- oder Stammkapital, dem Partizipationskapital, den offenen und den aus versteuertem Gewinn gebildeten Reserven. \*
 
 <sup>1<sup>bis</sup></sup> Eigenkapital, das auf Beteiligungsrechte nach Art. 68 Abs. 1 dieses Gesetzes, auf Rechte nach Art. 60bis dieses Gesetzes sowie auf Darlehen an Konzerngesellschaften entfällt, wird mit 50 Prozent in die Bemessung einbezogen. \*
+
+<sup>1<sup>ter</sup></sup> Steuerbar ist in jedem Fall mindestens das einbezahlte Aktien-, Grund- oder Stammkapital, einschliesslich des einbezahlten Partizipationskapitals. \*
 
 <sup>2</sup> Das steuerbare Eigenkapital wird um jenen Teil des Fremdkapitals erhöht, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
 
@@ -978,7 +1001,7 @@ beschliesst:
 
 <sup>2</sup> Die Vermögenswerte werden nach den für die Vermögenssteuer natürlicher Personen geltenden Grundsätzen bewertet. Das steuerbare Eigenkapital wird auf die nächsten Tausend Franken abgerundet.
 
-<sup>3</sup> Bei Veräusserung oder Zweckentfremdung von zum Ertragswert bewerteten land- und forstwirtschaftlichen Liegenschaften wird eine ergänzende Kapitalsteuer zum Steuersatz von einem Promille erhoben; im Übrigen werden die Bestimmungen über die ergänzende Vermögenssteuer natürlicher Personen sinngemäss angewendet. \*
+<sup>3</sup> … \*
 
 ###### Art. 75 \* 2. Steuerberechnung
 
@@ -1013,9 +1036,13 @@ Der Grosse Rat legt den Steuersatz jährlich fest.
 
 <sup>1</sup> Der steuerbare Gewinn bemisst sich nach dem Ergebnis der Steuerperiode.
 
+<sup>2</sup> Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist der steuerbare Reingewinn in Franken umzurechnen. Massgebend ist der durchschnittliche Devisenkurs (Verkauf) der Steuerperiode. \*
+
 ###### Art. 79 Bemessung des Eigenkapitals
 
 <sup>1</sup> Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der Steuerperiode.
+
+<sup>1<sup>bis</sup></sup> Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist das steuerbare Eigenkapital in Franken umzurechnen. Massgebend ist der Devisenkurs (Verkauf) am Ende der Steuerperiode. \*
 
 <sup>2</sup> Bei unter- oder überjährigen Geschäftsabschlüssen bestimmt sich die Höhe der Kapitalsteuer nach der Dauer des Geschäftsjahres.
 
@@ -1041,7 +1068,7 @@ Der Grosse Rat legt den Steuersatz jährlich fest.
 
 ###### Art. 82 Steuertarif
 
-<sup>1</sup> Die Standeskommission bestimmt die Quellensteuertarife entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätze und Steuerfüsse. Sie kann für geringfügige Nebenerwerbseinkünfte einen proportionalen Satz vorsehen. Im ganzen Kanton gelten die gleichen Tarife.
+<sup>1</sup> Die Standeskommission bestimmt die Quellensteuertarife entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätze und Steuerfüsse. Im ganzen Kanton gelten die gleichen Tarife. \*
 
 <sup>2</sup> Der Steuerabzug umfasst die Staats-, Bezirks- und Gemeindesteuern sowie die direkte Bundessteuer. Der Anteil für die Bezirks- und Gemeindesteuern berechnet sich nach dem gewogenen Mittel der Bezirks- und Gemeindesteuern im Kanton.
 
@@ -1389,7 +1416,7 @@ Renten, Pensionen, Ruhegehälter, Kapitalleistungen oder andere Vergütungen erh
 
 <sup>2</sup> Bei Teilveräusserungen ist der Gesamterwerbspreis nach dem Wertverhältnis im Zeitpunkt des Erwerbs anteilmässig anzurechnen.
 
-<sup>3</sup> Bei Veräusserung eines Grundstückes, bei dessen Erwerb die Besteuerung im Sinne von Art. 104 lit. g–i dieses Gesetzes aufgeschoben wurde, wird der wieder angelegte, aufgeschobene Gewinn von den Anlagekosten abgezogen. \*
+<sup>3</sup> Bei Veräusserung eines Grundstückes, bei dessen Erwerb die Besteuerung im Sinne von Art. 104 lit. d bis lit. f dieses Gesetzes aufgeschoben wurde, wird der wieder angelegte, aufgeschobene Gewinn von den Anlagekosten abgezogen. \*
 
 <sup>4</sup> Leistungen, die steuerlich hinterzogen worden sind, werden nicht angerechnet.
 
@@ -1574,6 +1601,20 @@ Renten, Pensionen, Ruhegehälter, Kapitalleistungen oder andere Vergütungen erh
 - c) Rechtsgeschäfte;
 - d) Leistungen eines Gemeinwesens.
 
+###### Art. 123<sup>ter</sup> \* e. Elektronischer Datenaustausch
+
+<sup>1</sup> Die Standeskommission regelt die Voraussetzungen für den elektronischen Austausch von Daten zwischen dem Steuerpflichtigen und der Steuerbehörde.
+
+<sup>2</sup> Die Standeskommission kann elektronische Eingaben zulassen. In diesem Fall tritt anstelle der persönlichen Unterzeichnung eine elektronische Bestätigung der Angaben durch den Steuerpflichtigen.
+
+<sup>3</sup> Die Steuerbehörde kann dem Steuerpflichtigen mit dessen Einverständnis Dokumente in elektronischer Form zustellen.
+
+###### Art. 123<sup>quater</sup> \* f. Elektronische Erfassung und Aufbewahrung von Daten
+
+<sup>1</sup> Die Standeskommission regelt das elektronische Erfassen und Aufbewahren von Daten, die vom Steuerpflichtigen eingereicht werden oder aus anderen Quellen stammen.
+
+<sup>2</sup> Elektronisch erfasste und aufbewahrte Daten haben die gleiche Beweiskraft wie Daten, die ohne Hilfsmittel lesbar sind, wenn der Nachweis des Ursprungs und der Integrität erbracht werden kann.
+
 ###### Art. 124 2. verfahrensrechtliche Stellung der Ehegatten
 
 <sup>1</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, üben die nach diesem Gesetz dem Steuerpflichtigen zukommenden Verfahrensrechte und -pflichten gemeinsam aus.
@@ -1651,9 +1692,9 @@ Renten, Pensionen, Ruhegehälter, Kapitalleistungen oder andere Vergütungen erh
 
 ###### Art. 133 b. Pflichten des Steuerpflichtigen ba. Steuererklärung
 
-<sup>1</sup> Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder Zustellung des amtlichen Formulars aufgefordert, die Steuererklärung einzureichen. Steuerpflichtige, die kein Formular erhalten haben, müssen es bei der zuständigen Behörde verlangen.
+<sup>1</sup> Die Steuerpflichtigen werden durch öffentliche Bekanntgabe, durch persönliche Mitteilung oder durch Zustellung des amtlichen Formulars aufgefordert, die Steuererklärung einzureichen. Auch Steuerpflichtige, die weder eine persönliche Mitteilung noch ein Formular erhalten haben, müssen eine Steuererklärung einreichen. \*
 
-<sup>2</sup> Der Steuerpflichtige muss das amtliche Formular für die Steuererklärung wahrheitsgetreu und vollständig ausfüllen, persönlich unterzeichnen und samt den vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde einreichen.
+<sup>2</sup> Der Steuerpflichtige muss das amtliche Formular für die Steuererklärung wahrheitsgetreu und vollständig ausfüllen, persönlich unterzeichnen und samt den vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde einreichen. Die vollständig elektronische Einreichung der Steuererklärung richtet sich nach Art. 123<sup>ter</sup> Abs. 2 dieses Gesetzes. \*
 
 <sup>3</sup> Der Steuerpflichtige, der die Steuererklärung nicht oder mangelhaft ausgefüllt einreicht, wird aufgefordert, das Versäumte innert angemessener Frist nachzuholen.
 
@@ -1701,8 +1742,9 @@ Renten, Pensionen, Ruhegehälter, Kapitalleistungen oder andere Vergütungen erh
 
 - a) juristische Personen über die den Mitgliedern der Verwaltung und anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten Leistungen ein;
 - b) Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
-- c) einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft.
-- d) \* die Arbeitgeber, die ihren Arbeitnehmern Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben.
+- c) \* einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft;
+- d) \* die Arbeitgeber, die ihren Arbeitnehmern Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben;
+- e) \* die Arbeitslosenkassen über ausgerichtete Entschädigungen an Arbeitslose.
 
 <sup>2</sup> Dem Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 
@@ -1994,7 +2036,9 @@ Renten, Pensionen, Ruhegehälter, Kapitalleistungen oder andere Vergütungen erh
 
 - a) die Steuererklärung oder die dazu verlangten Beilagen nicht einreicht,
 - b) eine Bescheinigungs-, Auskunfts- oder Meldepflicht nicht erfüllt,
-- c) Pflichten verletzt, die ihm als Erben oder Dritten im Inventarverfahren obliegen, wird mit Busse bis zu Fr. 1'000.-- , in schweren Fällen oder im Wiederholungsfall bis zu Fr. 10'000.-- bestraft.
+- c) Pflichten verletzt, die ihm als Erben oder Dritten im Inventarverfahren obliegen,
+
+wird mit Busse bis zu Fr. 1'000.-- , in schweren Fällen oder im Wiederholungsfall bis zu Fr. 10'000.-- bestraft.
 
 ###### Art. 169 2. Steuerhinterziehung aa. Vollendete Steuerhinterziehung \*
 
@@ -2196,7 +2240,7 @@ Renten, Pensionen, Ruhegehälter, Kapitalleistungen oder andere Vergütungen erh
 
 ###### Art. 191 \* 6. Ergänzende Vermögenssteuer
 
-<sup>1</sup> Für die Berechnung der ergänzenden Vermögenssteuer gemäss Art. 43 dieses Gesetzes gilt als frühester Zeitpunkt der 1. Januar 2001.
+<sup>1</sup> … \*
 
 ###### Art. 192 7. Kapitalgewinne bei gemischten Beteiligungsgesellschaften
 
@@ -2655,6 +2699,42 @@ cGS -
 | 23.08.2020 | 01.01.2021 | Titel XII.C<sup>ter</sup>. | eingefügt | 2020-58 |
 | 23.08.2020 | 01.01.2021 | Art. 195<sup>quinquies</sup> | eingefügt | 2020-58 |
 | 23.08.2020 | 01.01.2021 | Art. 195<sup>sexies</sup> | eingefügt | 2020-58 |
+| 30.04.2023 | 01.01.2024 | Art. 23 Abs. 8 | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 27 Abs. 1, q) | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 27 Abs. 1, r) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 30 Abs. 2, f) | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 30 Abs. 2, g) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 30 Abs. 3 | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 30 Abs. 3, a) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 30 Abs. 3, b) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 30 Abs. 3, c) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 30 Abs. 3, d) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 30 Abs. 4 | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 43 | aufgehoben | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 61 Abs. 1, a) | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 61 Abs. 1, f) | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 61 Abs. 1, g) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 61 Abs. 2 | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 61 Abs. 2, a) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 61 Abs. 2, b) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 61 Abs. 2, c) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 61 Abs. 2, d) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 61 Abs. 2<sup>bis</sup> | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 71<sup>bis</sup> | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 73 Abs. 1<sup>ter</sup> | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 74 Abs. 3 | aufgehoben | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 78 Abs. 2 | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 79 Abs. 1<sup>bis</sup> | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 82 Abs. 1 | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 107 Abs. 3 | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 123<sup>ter</sup> | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 123<sup>quater</sup> | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 133 Abs. 1 | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 133 Abs. 2 | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 138 Abs. 1, c) | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 138 Abs. 1, d) | geändert | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 138 Abs. 1, e) | eingefügt | 2023-18 |
+| 30.04.2023 | 01.01.2024 | Art. 191 Abs. 1 | aufgehoben | 2023-18 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2716,6 +2796,7 @@ cGS -
 | Art. 23 Abs. 5 | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
 | Art. 23 Abs. 6 | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
 | Art. 23 Abs. 7 | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
+| Art. 23 Abs. 8 | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 23<sup>bis</sup> | 25.04.2010 | 01.01.2011 | eingefügt | - |
 | Art. 23<sup>bis</sup> Abs. 1, b) | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 24 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
@@ -2736,13 +2817,23 @@ cGS -
 | Art. 27 Abs. 1, o) | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
 | Art. 27 Abs. 1, p) | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
 | Art. 27 Abs. 1, q) | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
+| Art. 27 Abs. 1, q) | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
+| Art. 27 Abs. 1, r) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 28 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 29 Abs. 1 | 24.04.2016 | 01.01.2017 | geändert | - |
 | Art. 29 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 30 Abs. 2, a) | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 30 Abs. 2, e) | 30.04.2006 | 01.01.2007 | eingefügt | - |
 | Art. 30 Abs. 2, f) | 24.04.2016 | 01.01.2017 | eingefügt | - |
+| Art. 30 Abs. 2, f) | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
+| Art. 30 Abs. 2, g) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 30 Abs. 3 | 30.04.2006 | 01.01.2007 | eingefügt | - |
+| Art. 30 Abs. 3 | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
+| Art. 30 Abs. 3, a) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 30 Abs. 3, b) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 30 Abs. 3, c) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 30 Abs. 3, d) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 30 Abs. 4 | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 31 Abs. 4 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 31 Abs. 4 | 25.04.2010 | 01.01.2011 | aufgehoben | - |
 | Art. 32<sup>bis</sup> | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
@@ -2788,6 +2879,7 @@ cGS -
 | Art. 42 Abs. 2 | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 42 Abs. 4 | 29.04.2012 | 01.01.2013 | eingefügt | - |
 | Art. 42 Abs. 5 | 30.04.2006 | 01.01.2007 | geändert | - |
+| Art. 43 | 30.04.2023 | 01.01.2024 | aufgehoben | 2023-18 |
 | Art. 43 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 45 Abs. 1, b) | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 45 Abs. 1, b) | 30.04.2006 | 01.01.2007 | geändert | - |
@@ -2822,9 +2914,18 @@ cGS -
 | Art. 60<sup>bis</sup> | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
 | Art. 60<sup>ter</sup> | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
 | Art. 61 | 30.04.2006 | 01.01.2007 | geändert | - |
+| Art. 61 Abs. 1, a) | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
 | Art. 61 Abs. 1, c) | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 61 Abs. 1, e) | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 61 Abs. 1, f) | 24.04.2016 | 01.01.2017 | eingefügt | - |
+| Art. 61 Abs. 1, f) | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
+| Art. 61 Abs. 1, g) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 61 Abs. 2 | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
+| Art. 61 Abs. 2, a) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 61 Abs. 2, b) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 61 Abs. 2, c) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 61 Abs. 2, d) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 61 Abs. 2<sup>bis</sup> | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 63 | 30.04.2006 | 01.01.2007 | geändert | - |
 | Art. 63 Abs. 3, b) | 23.08.2020 | 01.01.2021 | aufgehoben | 2020-58 |
 | Art. 63<sup>bis</sup> | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
@@ -2857,10 +2958,13 @@ cGS -
 | Art. 71 | 30.04.2006 | 01.01.2007 | geändert | - |
 | Art. 71 | 25.04.2010 | 01.01.2011 | Titel geändert | - |
 | Art. 71 | 24.04.2016 | 01.01.2017 | geändert | - |
+| Art. 71<sup>bis</sup> | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 73 Abs. 1 | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 73 Abs. 1<sup>bis</sup> | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
+| Art. 73 Abs. 1<sup>ter</sup> | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 74 Abs. 1, b) | 25.04.2010 | 01.01.2011 | geändert | - |
 | Art. 74 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 74 Abs. 3 | 30.04.2023 | 01.01.2024 | aufgehoben | 2023-18 |
 | Art. 75 | 30.04.2006 | 01.01.2007 | geändert | - |
 | Art. 75 Abs. 1 | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 75 Abs. 1, a) | 23.08.2020 | 01.01.2021 | aufgehoben | 2020-58 |
@@ -2870,6 +2974,8 @@ cGS -
 | Art. 76 | 30.04.2006 | 01.01.2007 | geändert | - |
 | Art. 77 Abs. 1 | 30.04.2006 | 01.01.2007 | geändert | - |
 | Art. 78 | 30.04.2006 | 01.01.2007 | geändert | - |
+| Art. 78 Abs. 2 | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 79 Abs. 1<sup>bis</sup> | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 80 Abs. 1 | 25.04.2010 | 01.01.2011 | geändert | - |
 | Art. 80 Abs. 1 | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 80 Abs. 2 | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
@@ -2877,6 +2983,7 @@ cGS -
 | Art. 81 Abs. 2, a) | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 81 Abs. 2, b) | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 81 Abs. 2, c) | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
+| Art. 82 Abs. 1 | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
 | Art. 82 Abs. 4 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 82 Abs. 4 | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 82 Abs. 5 | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
@@ -2935,6 +3042,7 @@ cGS -
 | Art. 104 Abs. 1, d) | 27.04.2014 | 01.01.2015 | geändert | - |
 | Art. 105 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 107 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 107 Abs. 3 | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
 | Art. 108 Abs. 1, a) | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 108 Abs. 1, f) | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 108 Abs. 1, g) | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
@@ -2953,15 +3061,22 @@ cGS -
 | Art. 123 Abs. 1 | 30.04.2006 | 01.01.2007 | geändert | - |
 | Art. 123 Abs. 2 | 30.04.2006 | 01.01.2007 | geändert | - |
 | Art. 123<sup>bis</sup> | 30.04.2006 | 01.01.2007 | eingefügt | - |
+| Art. 123<sup>ter</sup> | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
+| Art. 123<sup>quater</sup> | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 125 Abs. 3 | 30.04.2006 | 01.01.2007 | eingefügt | - |
 | Art. 128 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 131 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 133 Abs. 1 | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
+| Art. 133 Abs. 2 | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
 | Art. 134 Abs. 2 | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
 | Art. 134 Abs. 2, a) | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
 | Art. 134 Abs. 2, b) | 23.08.2020 | 01.01.2021 | eingefügt | 2020-58 |
 | Art. 135 Abs. 3 | 23.08.2020 | 01.01.2021 | geändert | 2020-58 |
+| Art. 138 Abs. 1, c) | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
 | Art. 138 Abs. 1, d) | 29.04.2012 | 01.01.2013 | eingefügt | - |
 | Art. 138 Abs. 1, d) | 27.04.2014 | 01.01.2015 | geändert | - |
+| Art. 138 Abs. 1, d) | 30.04.2023 | 01.01.2024 | geändert | 2023-18 |
+| Art. 138 Abs. 1, e) | 30.04.2023 | 01.01.2024 | eingefügt | 2023-18 |
 | Art. 138 Abs. 3 | 25.04.2010 | 01.01.2011 | geändert | - |
 | Art. 141 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 145 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
@@ -3032,6 +3147,7 @@ cGS -
 | Art. 186 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 187 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 191 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 191 Abs. 1 | 30.04.2023 | 01.01.2024 | aufgehoben | 2023-18 |
 | Art. 192 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Titel XII.C. | 30.04.2006 | 01.01.2007 | eingefügt | - |
 | Art. 195<sup>bis</sup> | 30.04.2006 | 01.01.2007 | eingefügt | - |
