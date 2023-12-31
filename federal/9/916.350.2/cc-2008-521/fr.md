@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-521-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-521-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les suppléments et l’enregistrement des données dan
 
 (Ordonnance sur le soutien du prix du lait, OSL)
 
-du 25 juin 2008 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 juin 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -47,15 +47,15 @@ Par lait commercialisé, on entend le lait qui:
 
 ###### Art. 1c[^5] Supplément versé pour le lait transformé en fromage
 
-<sup>1</sup> Le supplément pour le lait de vache, de brebis et de chèvre transformé en fromage est de 15 centimes par kilogramme de lait, déduction faite du montant du supplément versé pour le lait commercialisé selon l’art. 2*a*.[^6]
+<sup>1</sup> ...[^6]
 
 <sup>2</sup>
 
-Il est versé aux producteurs de lait lorsque le lait est transformé:
+Le supplément pour le lait transformé en fromage est versé aux producteurs de lait pour le lait de vache, de brebis et de chèvre lorsqu’il est transformé:[^7]
 
 - a.
   en fromage qui:
-  - 1. satisfait aux exigences relatives au fromage que le Département fédéral de l’intérieur (DFI) édicte dans les dispositions d’exécution dans le domaine des denrées alimentaires d’origine animale en vertu de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^7], et
+  - 1. satisfait aux exigences relatives au fromage que le Département fédéral de l’intérieur (DFI) édicte dans les dispositions d’exécution dans le domaine des denrées alimentaires d’origine animale en vertu de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^8], et
   - 2. présente une teneur en matière grasse dans la matière sèche de 150 g/kg au moins;
 - b. en sérac brut comme matière première destinée à la production de Schabziger glaronais, ou
 - c. en Werdenberger Sauerkäse, Liechtensteiner Sauerkäse ou Bloderkäse.
@@ -68,23 +68,23 @@ Il est versé aux producteurs de lait lorsque le lait est transformé:
 
 <sup>1</sup>
 
-La Confédération verse en plus aux producteurs un supplément de 3 centimes par kilogramme de lait de vaches, de brebis et de chèvres nourries sans ensilage, si ce lait:[^8]
+Le supplément de non-ensilage est versé aux producteurs de lait pour le lait de vache, de brebis et de chèvre transformé en fromage et provenant d’une production sans ensilage, si ce lait:[^9]
 
 - a.
-  est transformé en fromage de l’une des catégories de consistance suivantes selon les dispositions dans le domaine des denrées alimentaires d’origine animale que le DFI édicte en vertu de l’ODAlOUs[^9]:[^10]
+  est transformé en fromage de l’une des catégories de consistance suivantes selon les dispositions dans le domaine des denrées alimentaires d’origine animale que le DFI édicte en vertu de l’ODAlOUs[^10]:[^11]
   - 1. extra-dur,
   - 2. dur,
   - 3. mi-dur,
   - 4. à pâte molle, pour autant que le fromage soit inscrit par l’Office fédéral de l’agriculture (OFAG) comme appellation d’origine protégée (AOP) au registre des appellations d’origine et que le cahier des charges prévoie un affouragement sans ensilage; et qu’il
-- b. présente une teneur en matière grasse dans la matière sèche de 150 g/kg au moins.[^11]
+- b. présente une teneur en matière grasse dans la matière sèche de 150 g/kg au moins.[^12]
 
 <sup>2</sup> Lorsque dans une entreprise de transformation, la totalité du lait est ajustée à une teneur en matière grasse déterminée par centrifugation avant la transformation en fromage, le supplément est multiplié par le coefficient figurant à l’annexe, en fonction de la teneur en matière grasse.
 
 <sup>3</sup> Le supplément n’est versé que pour le lait qui a été transformé sans les additifs visés par la législation relative aux denrées alimentaires, à l’exception des cultures, de la présure et du sel, et qui n’a pas été pasteurisé, bactofugé ni traité par un autre procédé équivalent.
 
-###### Art. 2a[^12] Supplément versé pour le lait commercialisé
+###### Art. 2a[^13] Supplément versé pour le lait commercialisé
 
-<sup>1</sup> L’OFAG verse aux producteurs un supplément de 5 centimes par kilogramme pour le lait commercialisé provenant de vaches.[^13]
+<sup>1</sup> Le supplément de 5 centimes par kilogramme est versé aux producteurs pour le lait de vache commercialisé qui satisfait aux exigences des dispositions que le DFI édicte dans le domaine des denrées alimentaires d’origine animale en vertu de l’ODAlOUs[^14], de l’ordonnance du 23 novembre 2005 sur la production primaire[^15] et de l’ordonnance du 20 octobre 2010 sur le contrôle du lait[^16].[^17]
 
 <sup>2</sup> Il peut adapter le montant du supplément en fonction de l’évolution des quantités et dans le cadre des moyens autorisés.
 
@@ -92,13 +92,13 @@ La Confédération verse en plus aux producteurs un supplément de 3 centimes pa
 
 ###### Art. 3 Demandes
 
-<sup>1</sup> Les demandes de versement des suppléments visés aux art. 1*c* et 2 sont établies par les utilisateurs de lait. Elles sont adressées tous les mois au service administratif visé à l’art. 12.[^14]
+<sup>1</sup> Les demandes de versement des suppléments visés aux art. 1*c* et 2 sont établies par les utilisateurs de lait. Elles sont adressées tous les mois au service administratif visé à l’art. 12.[^18]
 
 <sup>2</sup> Les demandes provenant d’exploitations d’estivage sont adressées au service administratif au moins une fois par an.
 
-<sup>3</sup> Les demandes de versement du supplément visé à l’art. 2*a* sont établies par les producteurs de lait. Elles sont adressées au service administratif visé à l’art. 12.[^15]
+<sup>3</sup> Les demandes de versement du supplément visé à l’art. 2*a* sont établies par les producteurs de lait. Elles sont adressées au service administratif visé à l’art. 12.[^19]
 
-<sup>4</sup> Le producteur de lait peut autoriser l’utilisateur de lait à déposer une demande conformément à l’art. 3, al. 3.[^16]
+<sup>4</sup> Le producteur de lait peut autoriser l’utilisateur de lait à déposer une demande conformément à l’art. 3, al. 3.[^20]
 
 <sup>5</sup>
 
@@ -106,25 +106,25 @@ Il doit annoncer au service administratif:
 
 - a. l’octroi d’une autorisation;
 - b. le numéro d’identification des personnes mandatées figurant dans la banque de données sur le lait;
-- c. le retrait de l’autorisation.[^17]
+- c. le retrait de l’autorisation.[^21]
 
-###### Art. 4[^18] Période de compte des suppléments
+###### Art. 4[^22] Période de compte des suppléments
 
 Les suppléments sont versés pour la période allant du 1<sup>er</sup> novembre de l’année précédente au 31 octobre de l’année en cours.
 
-###### Art. 4a[^19] Demandes déposées ultérieurement
+###### Art. 4a[^23] Demandes déposées ultérieurement
 
 <sup>1</sup> Aucun supplément n’est versé si la demande est déposée après le 15 décembre de l’année en cours.
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^24]
 
-###### Art. 5[^21] Versement des suppléments
+###### Art. 5[^25] Versement des suppléments
 
 <sup>1</sup> L’OFAG statue sur les demandes.
 
 <sup>2</sup> Il verse les suppléments.
 
-###### Art. 6[^22] Obligation faite à l’utilisateur de lait de verser les suppléments et de tenir une comptabilité
+###### Art. 6[^26] Obligation faite à l’utilisateur de lait de verser les suppléments et de tenir une comptabilité
 
 Les utilisateurs de lait sont tenus:
 
@@ -133,13 +133,13 @@ Les utilisateurs de lait sont tenus:
 
 # Section 3 Enregistrement, communication et conservation des données concernant le lait
 
-###### Art. 7[^23]
+###### Art. 7[^27]
 
 ###### Art. 8 Enregistrement et communication des données relatives à la production
 
-<sup>1</sup> Les utilisateurs de lait enregistrent chaque jour les quantités de lait livrées par les producteurs, en distinguant entre ce qui provient de l’exploitation et ce qui provient de l’exploitation d’estivage.[^24]
+<sup>1</sup> Les utilisateurs de lait enregistrent chaque jour les quantités de lait de vache, de brebis et de chèvre livrées par les producteurs, en faisant la distinction entre exploitation et exploitation d’estivage.[^28]
 
-<sup>2</sup> Ils communiquent tous les mois au service administratif les quantités livrées par producteur, le 10 du mois suivant au plus tard, séparément selon l’exploitation et l’exploitation d’estivage. [^25]
+<sup>2</sup> Ils communiquent tous les mois au service administratif les quantités livrées par producteur, au plus tard le 10 du mois suivant, en faisant la distinction entre exploitation et exploitation d’estivage. Les données sont communiquées conformément aux prescriptions du service administratif.[^29]
 
 <sup>3</sup> Les données relatives à la production provenant d’exploitations d’estivage sont communiquées au service administratif au terme de la période d’estivage, au plus tard cependant le 15 décembre.
 
@@ -147,7 +147,7 @@ Les utilisateurs de lait sont tenus:
 
 <sup>1</sup>
 
-Les utilisateurs de lait effectuent un contrôle quotidien de l’utilisation et en présentent sur demande les résultats aux organes de contrôle de l’OFAG. Il doit ressortir du contrôle d’utilisation quelles quantités de matière première ont été:
+Les utilisateurs de lait effectuent un contrôle quotidien de l’utilisation et en présentent sur demande les résultats aux organes de contrôle de l’OFAG. Il doit ressortir du contrôle d’utilisation quelles quantités de lait de vache, de brebis et de chèvre ont été:[^30]
 
 - a. achetées;
 - b. vendues non transformées;
@@ -161,25 +161,32 @@ Pour la matière première transformée dans l’entreprise, il faut indiquer:
 - b. le type de produits fabriqués;
 - c. la quantité de produits fabriqués.
 
-<sup>3</sup> Les utilisateurs de lait communiquent au service administratif chaque mois, le 10 du mois suivant au plus tard, comment ils ont mis en valeur les matières premières. Les données sont communiquées conformément à la structure de saisie prédéfinie par le service administratif. [^26]
+<sup>3</sup>
+
+Les utilisateurs de lait communiquent au service administratif:
+
+- a. chaque mois, au plus tard le 10 du mois suivant: comment ils ont mis en valeur les matières premières, en faisant la distinction entre exploitation et exploitation d’estivage;
+- b. ...[^31]
+
+<sup>3bis</sup> Les données visées à l’al. 3 sont communiquées conformément aux prescriptions du service administratif.[^32]
 
 <sup>4</sup> Les données relatives à la mise en valeur du lait dans les exploitations d’estivage sont communiquées au service administratif au terme de la période d’estivage, au plus tard le 15 décembre.
 
 ###### Art. 10 Enregistrement et communication de la vente directe
 
-<sup>1</sup> Les vendeurs sans intermédiaire enregistrent chaque jour, en kilogrammes, la quantité de lait écoulée par la vente directe et en communiquent tous les mois la quantité et l’utilisation au service administratif, le 10 du mois suivant au plus tard.
+<sup>1</sup> Les vendeurs sans intermédiaire enregistrent chaque jour, en kilogrammes, la quantité de lait de vache, de brebis et de chèvre écoulée par la vente directe et en communiquent tous les mois la quantité et l’utilisation au service administratif, au plus tard le 10 du mois suivant.[^33]
 
-<sup>2</sup> Ils peuvent communiquer la quantité mensuelle de lait et sa mise en valeur tous les six mois, respectivement le 10 mai et le 10 novembre au plus tard, lorsque moins de 600 kg de lait sont commercialisés par mois.[^27]
+<sup>2</sup> Ils peuvent communiquer la quantité mensuelle de lait et sa mise en valeur tous les six mois, respectivement le 10 mai et le 10 novembre au plus tard, lorsque moins de 600 kg de lait sont commercialisés par mois.[^34]
 
-<sup>3</sup> Les exploitations d’estivage pratiquant la vente directe doivent communiquer les données relatives à la mise en valeur visées à l’art. 9 et le lait vendu directement en tant que lait entier.[^28]
+<sup>3</sup> Les exploitations d’estivage pratiquant la vente directe doivent communiquer les données relatives à la mise en valeur visées à l’art. 9 et le lait vendu directement en tant que lait entier.[^35]
 
-###### Art. 11[^29] Conservation des données
+###### Art. 11[^36] Conservation des données
 
-Les utilisateurs de lait, les vendeurs sans intermédiaire et les producteurs de lait conservent pendant au moins cinq ans les enregistrements, rapports et justificatifs nécessaires aux contrôles et concernant les quantités de lait transformé en fromage et de lait commercialisé.
+Les utilisateurs de lait, les vendeurs sans intermédiaire et les producteurs de lait conservent pendant au moins cinq ans les enregistrements, rapports et justificatifs nécessaires aux contrôles et concernant les quantités de lait de vache, de brebis et de chèvre transformé en fromage et les quantités de lait de vache commercialisé.
 
 # Section 4 Service administratif
 
-###### Art. 12 Tâches du service administratif[^30]
+###### Art. 12 Tâches du service administratif[^37]
 
 <sup>1</sup> L’OFAG désigne un service extérieur à l’administration chargé de la gestion des suppléments et de la notification des donnés laitières (service administratif). Le service administratif conserve son indépendance juridique, organisationnelle et financière vis-à-vis de toute organisation et entreprise laitière.
 
@@ -192,8 +199,8 @@ Le service a notamment les tâches suivantes:
 - c. établir, pour chaque requérant, un décompte détaillé des suppléments à verser par période sur laquelle porte la demande;
 - d. exploiter une banque de données sur les suppléments;
 - e. relever d’autres données relatives à la production et à la mise en valeur des produits concernés;
-- f.[^31] mettre à la disposition de l’OFAG les données relatives à la production et à la mise en valeur;
-- g.[^32] arrêter la mesure administrative visée à l’art. 169, al. 1, let. a ou h, LAgr si des personnes soumises à l’obligation d’annoncer conformément aux art. 8 à 10 ne communiquent pas les données en dépit d’une mise en demeure.
+- f.[^38] mettre à la disposition de l’OFAG les données relatives à la production et à la mise en valeur;
+- g.[^39] arrêter la mesure administrative visée à l’art. 169, al. 1, let. a ou h, LAgr si des personnes soumises à l’obligation d’annoncer conformément aux art. 8 à 10 ne communiquent pas les données en dépit d’une mise en demeure.
 
 <sup>3</sup> Il est soumis à la surveillance de l’OFAG.
 
@@ -201,7 +208,7 @@ Le service a notamment les tâches suivantes:
 
 <sup>1</sup> L’OFAG fixe les tâches du service administratif dans une convention de prestations. Le montant, la procédure, les conditions et la rétribution des prestations exigées sont réglés dans cette convention.
 
-<sup>2</sup> La convention de prestations est adjugée conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics[^33].
+<sup>2</sup> La convention de prestations est adjugée conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics[^40].
 
 # Section 5 Dispositions finales
 
@@ -209,16 +216,16 @@ Le service a notamment les tâches suivantes:
 
 <sup>1</sup> L’OFAG est chargé de l’exécution de la présente ordonnance dans la mesure où cette tâche n’incombe pas au service administratif.
 
-<sup>2</sup> Il effectue des inspections par sondage, ouvre une enquête s’il soupçonne des infractions et arrête les mesures administratives qui s'imposent.[^34]
+<sup>2</sup> Il effectue des inspections par sondage, ouvre une enquête s’il soupçonne des infractions et arrête les mesures administratives qui s'imposent.[^41]
 
-<sup>3</sup> …[^35]
+<sup>3</sup> …[^42]
 
 ###### Art. 15 Abrogation du droit en vigueur
 
 Sont abrogées:
 
-- 1. l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait[^36],
-- 2. l’ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l’importation de poudre de lait entier[^37].
+- 1. l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait[^43],
+- 2. l’ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l’importation de poudre de lait entier[^44].
 
 ###### Art. 16 Entrée en vigueur
 
@@ -256,35 +263,42 @@ Annexe
 [^3]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
 [^4]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
 [^5]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 902).
-[^7]: RS 817.02
-[^8]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^9]: RS 817.02
-[^10]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
-[^12]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 790).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^15]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^16]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^17]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
-[^19]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
-[^20]: Abrogé par le ch. I de l’O du 21 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3955).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^23]: Abrogé par le ch. I de l’O du 29 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 4049).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2011, en vigueur depuis le 1er janv. 2011 (RO 2011 497).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5883).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5883).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^28]: Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009 (RO 2009 2603).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
-[^30]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4049).
-[^32]: Introduite par le ch. I de l’O du 6 mai 2009 (RO 2009 2603). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4049).
-[^33]: RS 172.056.1
-[^34]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009 (RO 2009 2603).
-[^35]: Introduit par le ch. I de l’O du 25 mai 2011 (RO 2011 2411). Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3993).
-[^36]: [RO 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893, 2007 1469 annexe 4 ch. 57]
-[^37]: [RO 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
+[^6]: Abrogé par le ch. I de l’O du 1er nov. 2023, avec effet au 1er janv. 2024 (RO 2023 705).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 705).
+[^8]: RS 817.02
+[^9]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 705).
+[^10]: RS 817.02
+[^11]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
+[^13]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
+[^14]: RS 817.02
+[^15]: RS 916.020
+[^16]: RS 916.351.0
+[^17]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 705).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
+[^19]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
+[^20]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
+[^21]: Introduit par le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
+[^23]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
+[^24]: Abrogé par le ch. I de l’O du 21 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3955).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
+[^27]: Abrogé par le ch. I de l’O du 29 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 4049).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 705).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 705).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 705).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024, let. b en vigueur le 1er janv. 2025 (RO 2023 705).
+[^32]: Introduit par le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 705).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 705).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3955).
+[^35]: Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009 (RO 2009 2603).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 705).
+[^37]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3993).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4049).
+[^39]: Introduite par le ch. I de l’O du 6 mai 2009 (RO 2009 2603). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4049).
+[^40]: RS 172.056.1
+[^41]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009 (RO 2009 2603).
+[^42]: Introduit par le ch. I de l’O du 25 mai 2011 (RO 2011 2411). Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3993).
+[^43]: [RO 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893, 2007 1469 annexe 4 ch. 57]
+[^44]: [RO 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
