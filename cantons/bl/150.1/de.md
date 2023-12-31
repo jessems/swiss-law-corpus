@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/232294/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. August 2023)
+Vom 8. Juni 2000 (Stand 1. Januar 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft
 vom
@@ -107,7 +107,9 @@ Brückenangebote
 22/23/24/26 Lektionen,
 3. * Berufsmaturitätsschule (lehrbegleitend, Teilzeit oder
 Vollzeit) und Wirtschaftsmittelschule 22/26 Lektionen 22/26 Lektionen,
-e. * …
+*
+e.
+…
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -148,7 +150,7 @@ Gesamtpensum
 1
 Das Gesamtpensum umfasst alle Anstellungen beim Kanton Basel-Landschaft.
 2
-Das Gesamtpensum der Mitarbeitenden darf in der Regel ein Vollpensum ge mäss § 4 beziehungsweise für Ärztinnen und Ärzte gemäss § 4a nicht übersteigen.
+Das Gesamtpensum der Mitarbeitenden darf in der Regel ein Vollpensum gemäss § 4 beziehungsweise für Ärztinnen und Ärzte gemäss § 4a nicht übersteigen.
 3
 Ein Gesamtpensum, das ein Vollpensum bis zu maximal 10 % übersteigt, ist
 zulässig, wenn es arbeitsorganisatorisch bedingt ist und in der nächsten Planperiode, jedoch spätestens im folgenden Jahr ausgeglichen werden kann.
@@ -361,7 +363,7 @@ Einreihungsfehler
 1
 Wird ein offensichtlicher Fehler bei der Einreihung in ein Lohnband oder bei
 der Zuweisung einer Position im Lohnband festgestellt, ist wie folgt zu verfahren: *
-a. * Wirkt sich der Einreihungsfehler zugunsten der Mitarbeiterin oder des Mitarbeiters aus, ist sie oder er nach Ablauf der Kündigungsfrist in das richti ge Lohnband einzureihen und/oder der richtigen Position im Lohnband
+a. * Wirkt sich der Einreihungsfehler zugunsten der Mitarbeiterin oder des Mitarbeiters aus, ist sie oder er nach Ablauf der Kündigungsfrist in das richtige Lohnband einzureihen und/oder der richtigen Position im Lohnband
 zuzuweisen. Bei auf Amtsperiode gewählten Mitarbeiterinnen und Mitarbeitern muss das Ende der laufenden Amtsperiode nicht abgewartet werden.
 *
 b.
@@ -855,7 +857,7 @@ Der Regierungsrat regelt die Anrechnung der Arbeitszeit der Lehrpersonen
 für die Ausübung einer Spezialfunktion oder einer speziellen Aufgabe innerhalb
 des Schulbetriebs. *
 2
-Die Anrechnung erfolgt in der Regel als ausgewiesener Teil der Unterrichts verpflichtung. *
+Die Anrechnung erfolgt in der Regel als ausgewiesener Teil der Unterrichtsverpflichtung. *
 2.9 Treueprämie
 § 46
 Grundsatz
@@ -1099,7 +1101,7 @@ Der Entscheid ist der Mitarbeiterin bzw. dem Mitarbeiter schriftlich zu eröffne
 § 63
 Protokollführung und Akteneinsicht
 1
-Die Aussagen der bzw. des Beschuldigten, der Zeuginnen bzw. Zeugen, Aus kunftspersonen und Sachverständigen sind zu protokollieren und von den Einvernommenen wie von der oder vom Einvernehmenden zu unterzeichnen.
+Die Aussagen der bzw. des Beschuldigten, der Zeuginnen bzw. Zeugen, Auskunftspersonen und Sachverständigen sind zu protokollieren und von den Einvernommenen wie von der oder vom Einvernehmenden zu unterzeichnen.
 2
 Die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter und ihre Vertreterin bzw. sein Vertreter haben jederzeit das Recht, in die Untersuchungsakten
 Einsicht zu nehmen. Soweit sie nicht ohnehin dem Amtsgeheimnis unterstehen, kann ihnen verboten werden, bestimmte Aktenstellen Drittpersonen bekanntzugeben.
@@ -1151,7 +1153,7 @@ Mitarbeitenden für Fragen der Kinder- und Angehörigenbetreuung.
 § 67
 Betriebskommissionen
 1
-Die Mitglieder der Betriebskommissionen werden in geheimer Wahl für 4 Jah re bestimmt. Wählbar sind alle Mitarbeiterinnen und Mitarbeiter eines Organisationsbereiches.
+Die Mitglieder der Betriebskommissionen werden in geheimer Wahl für 4 Jahre bestimmt. Wählbar sind alle Mitarbeiterinnen und Mitarbeiter eines Organisationsbereiches.
 2
 Der Regierungsrat regelt das Verfahren.
 
@@ -1267,7 +1269,7 @@ GS 33.1248
 § 78
 Aufhebung bisherigen Rechts
 1
-Das Dekret vom 5. Februar 1998 6) zum Personalgesetz (Personaldekret) wird
+Das Dekret vom 5. Februar 19986) zum Personalgesetz (Personaldekret) wird
 unter Vorbehalt von § 78 Abs. 2 aufgehoben.
 2
 Für Lehrpersonen bleiben die folgenden Paragraphen des Personaldekrets
@@ -1333,7 +1335,7 @@ GS 33.1248
 
 01.04.2002
 
-§ 7 Abs. 1, lit. b., 2.
+§ 7 Abs. 1, Bst. b., 2.
 
 geändert
 
@@ -1810,7 +1812,7 @@ GS 37.299
 
 01.01.2012
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 aufgehoben
 
@@ -2080,7 +2082,7 @@ GS 38.43
 
 01.04.2014
 
-§ 35 Abs. 1, lit. b.
+§ 35 Abs. 1, Bst. b.
 
 geändert
 
@@ -2120,7 +2122,7 @@ GS 38.0060
 
 01.08.2015
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 geändert
 
@@ -2147,7 +2149,7 @@ Publiziert mit
 
 01.08.2015
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 geändert
 
@@ -2247,7 +2249,7 @@ GS 38.315
 
 01.01.2014
 
-§ 5 Abs. 1, lit. e.
+§ 5 Abs. 1, Bst. e.
 
 geändert
 
@@ -2257,7 +2259,7 @@ GS 38.315
 
 01.01.2014
 
-§ 5 Abs. 1, lit. f.
+§ 5 Abs. 1, Bst. f.
 
 geändert
 
@@ -2267,7 +2269,7 @@ GS 38.315
 
 01.01.2014
 
-§ 5 Abs. 1, lit. g.
+§ 5 Abs. 1, Bst. g.
 
 geändert
 
@@ -2277,7 +2279,7 @@ GS 38.315
 
 01.01.2014
 
-§ 5 Abs. 1bis, lit. c.
+§ 5 Abs. 1bis, Bst. c.
 
 geändert
 
@@ -2287,7 +2289,7 @@ GS 38.315
 
 01.01.2014
 
-§ 5 Abs. 1bis, lit. d.
+§ 5 Abs. 1bis, Bst. d.
 
 geändert
 
@@ -2297,7 +2299,7 @@ GS 38.315
 
 01.01.2014
 
-§ 5 Abs. 1bis, lit. e.
+§ 5 Abs. 1bis, Bst. e.
 
 geändert
 
@@ -2427,7 +2429,7 @@ GS 2015.059
 
 01.08.2016
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 geändert
 
@@ -2437,7 +2439,7 @@ GS 2016.017
 
 01.08.2016
 
-§ 5 Abs. 1, lit. d.
+§ 5 Abs. 1, Bst. d.
 
 geändert
 
@@ -2447,7 +2449,7 @@ GS 2016.017
 
 01.08.2016
 
-§ 5 Abs. 1, lit. e.
+§ 5 Abs. 1, Bst. e.
 
 geändert
 
@@ -2457,7 +2459,7 @@ GS 2016.017
 
 01.08.2016
 
-§ 5 Abs. 1, lit. f.
+§ 5 Abs. 1, Bst. f.
 
 geändert
 
@@ -2467,7 +2469,7 @@ GS 2016.017
 
 01.08.2016
 
-§ 5 Abs. 1, lit. g.
+§ 5 Abs. 1, Bst. g.
 
 geändert
 
@@ -2477,7 +2479,7 @@ GS 2016.017
 
 01.08.2016
 
-§ 5 Abs. 1, lit. h.
+§ 5 Abs. 1, Bst. h.
 
 geändert
 
@@ -2904,7 +2906,7 @@ GS 2019.008
 
 01.01.2021
 
-§ 18 Abs. 1, lit. a.
+§ 18 Abs. 1, Bst. a.
 
 geändert
 
@@ -2914,7 +2916,7 @@ GS 2019.008
 
 01.01.2021
 
-§ 18 Abs. 1, lit. b.
+§ 18 Abs. 1, Bst. b.
 
 geändert
 
@@ -3011,7 +3013,7 @@ GS 2019.078
 
 01.01.2020
 
-§ 32a Abs. 1, lit. g.
+§ 32a Abs. 1, Bst. g.
 
 geändert
 
@@ -3021,7 +3023,7 @@ GS 2020.006
 
 01.01.2020
 
-§ 32a Abs. 1, lit. h.
+§ 32a Abs. 1, Bst. h.
 
 eingefügt
 
@@ -3081,7 +3083,7 @@ GS 2022.011
 
 01.04.2022
 
-§ 32a Abs. 1, lit. c.
+§ 32a Abs. 1, Bst. c.
 
 geändert
 
@@ -3121,7 +3123,7 @@ GS 2023.004
 
 01.08.2023
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 geändert
 
@@ -3131,7 +3133,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. a., 1.
+§ 5 Abs. 1, Bst. a., 1.
 
 eingefügt
 
@@ -3141,7 +3143,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. a., 2.
+§ 5 Abs. 1, Bst. a., 2.
 
 eingefügt
 
@@ -3151,7 +3153,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -3161,7 +3163,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 geändert
 
@@ -3171,7 +3173,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. c., 1.
+§ 5 Abs. 1, Bst. c., 1.
 
 eingefügt
 
@@ -3181,7 +3183,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. d.
+§ 5 Abs. 1, Bst. d.
 
 geändert
 
@@ -3191,7 +3193,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. d., 1.
+§ 5 Abs. 1, Bst. d., 1.
 
 eingefügt
 
@@ -3201,7 +3203,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. d., 2.
+§ 5 Abs. 1, Bst. d., 2.
 
 eingefügt
 
@@ -3211,7 +3213,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. d., 3.
+§ 5 Abs. 1, Bst. d., 3.
 
 eingefügt
 
@@ -3221,7 +3223,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. e.
+§ 5 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -3231,7 +3233,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. f.
+§ 5 Abs. 1, Bst. f.
 
 aufgehoben
 
@@ -3241,7 +3243,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. g.
+§ 5 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -3251,7 +3253,7 @@ GS 2023.005
 
 01.08.2023
 
-§ 5 Abs. 1, lit. h.
+§ 5 Abs. 1, Bst. h.
 
 aufgehoben
 
@@ -3326,6 +3328,46 @@ Anhang 2
 Inhalt geändert
 
 GS 2023.031
+
+28.09.2023
+
+01.01.2024
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2023.068
+
+28.09.2023
+
+01.01.2024
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2023.068
+
+30.11.2023
+
+01.01.2024
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2023.102
+
+30.11.2023
+
+01.01.2024
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2023.102
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3436,7 +3478,7 @@ totalrevidiert
 
 GS 37.885
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 07.02.2013
 
@@ -3446,7 +3488,7 @@ geändert
 
 GS 38.0060
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 01.12.2022
 
@@ -3456,7 +3498,7 @@ geändert
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. a., 1.
+§ 5 Abs. 1, Bst. a., 1.
 
 01.12.2022
 
@@ -3466,7 +3508,7 @@ eingefügt
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. a., 2.
+§ 5 Abs. 1, Bst. a., 2.
 
 01.12.2022
 
@@ -3476,7 +3518,7 @@ eingefügt
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 07.02.2013
 
@@ -3486,7 +3528,7 @@ geändert
 
 GS 38.0060
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 01.12.2022
 
@@ -3496,7 +3538,7 @@ aufgehoben
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 02.06.2016
 
@@ -3506,7 +3548,7 @@ geändert
 
 GS 2016.017
 
-§ 5 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. c.
 
 01.12.2022
 
@@ -3516,7 +3558,7 @@ geändert
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. c., 1.
+§ 5 Abs. 1, Bst. c., 1.
 
 01.12.2022
 
@@ -3526,7 +3568,7 @@ eingefügt
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. d.
+§ 5 Abs. 1, Bst. d.
 
 02.06.2016
 
@@ -3536,7 +3578,7 @@ geändert
 
 GS 2016.017
 
-§ 5 Abs. 1, lit. d.
+§ 5 Abs. 1, Bst. d.
 
 01.12.2022
 
@@ -3546,7 +3588,7 @@ geändert
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. d., 1.
+§ 5 Abs. 1, Bst. d., 1.
 
 01.12.2022
 
@@ -3556,7 +3598,7 @@ eingefügt
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. d., 2.
+§ 5 Abs. 1, Bst. d., 2.
 
 01.12.2022
 
@@ -3566,7 +3608,7 @@ eingefügt
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. d., 3.
+§ 5 Abs. 1, Bst. d., 3.
 
 01.12.2022
 
@@ -3576,7 +3618,7 @@ eingefügt
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. e.
+§ 5 Abs. 1, Bst. e.
 
 28.11.2013
 
@@ -3586,7 +3628,7 @@ geändert
 
 GS 38.315
 
-§ 5 Abs. 1, lit. e.
+§ 5 Abs. 1, Bst. e.
 
 02.06.2016
 
@@ -3596,7 +3638,7 @@ geändert
 
 GS 2016.017
 
-§ 5 Abs. 1, lit. e.
+§ 5 Abs. 1, Bst. e.
 
 01.12.2022
 
@@ -3606,7 +3648,7 @@ aufgehoben
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. f.
+§ 5 Abs. 1, Bst. f.
 
 28.11.2013
 
@@ -3616,7 +3658,7 @@ geändert
 
 GS 38.315
 
-§ 5 Abs. 1, lit. f.
+§ 5 Abs. 1, Bst. f.
 
 02.06.2016
 
@@ -3626,7 +3668,7 @@ geändert
 
 GS 2016.017
 
-§ 5 Abs. 1, lit. f.
+§ 5 Abs. 1, Bst. f.
 
 01.12.2022
 
@@ -3636,7 +3678,7 @@ aufgehoben
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. g.
+§ 5 Abs. 1, Bst. g.
 
 28.11.2013
 
@@ -3646,7 +3688,7 @@ geändert
 
 GS 38.315
 
-§ 5 Abs. 1, lit. g.
+§ 5 Abs. 1, Bst. g.
 
 02.06.2016
 
@@ -3656,7 +3698,7 @@ geändert
 
 GS 2016.017
 
-§ 5 Abs. 1, lit. g.
+§ 5 Abs. 1, Bst. g.
 
 01.12.2022
 
@@ -3666,7 +3708,7 @@ aufgehoben
 
 GS 2023.005
 
-§ 5 Abs. 1, lit. h.
+§ 5 Abs. 1, Bst. h.
 
 02.06.2016
 
@@ -3676,7 +3718,7 @@ geändert
 
 GS 2016.017
 
-§ 5 Abs. 1, lit. h.
+§ 5 Abs. 1, Bst. h.
 
 01.12.2022
 
@@ -3696,7 +3738,7 @@ aufgehoben
 
 GS 2016.017
 
-§ 5 Abs. 1bis, lit. c.
+§ 5 Abs. 1bis, Bst. c.
 
 28.11.2013
 
@@ -3706,7 +3748,7 @@ geändert
 
 GS 38.315
 
-§ 5 Abs. 1bis, lit. d.
+§ 5 Abs. 1bis, Bst. d.
 
 28.11.2013
 
@@ -3716,7 +3758,7 @@ geändert
 
 GS 38.315
 
-§ 5 Abs. 1bis, lit. e.
+§ 5 Abs. 1bis, Bst. e.
 
 28.11.2013
 
@@ -3853,7 +3895,7 @@ geändert
 
 GS 35.310
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 09.12.2010
 
@@ -3863,7 +3905,7 @@ aufgehoben
 
 GS 37.299
 
-§ 7 Abs. 1, lit. b., 2.
+§ 7 Abs. 1, Bst. b., 2.
 
 20.02.2003
 
@@ -4240,7 +4282,7 @@ geändert
 
 GS 2019.008
 
-§ 18 Abs. 1, lit. a.
+§ 18 Abs. 1, Bst. a.
 
 14.02.2019
 
@@ -4250,7 +4292,7 @@ geändert
 
 GS 2019.008
 
-§ 18 Abs. 1, lit. b.
+§ 18 Abs. 1, Bst. b.
 
 14.02.2019
 
@@ -4490,7 +4532,7 @@ geändert
 
 GS 37.710
 
-§ 32a Abs. 1, lit. c.
+§ 32a Abs. 1, Bst. c.
 
 13.01.2022
 
@@ -4500,7 +4542,7 @@ geändert
 
 GS 2022.010
 
-§ 32a Abs. 1, lit. g.
+§ 32a Abs. 1, Bst. g.
 
 16.01.2020
 
@@ -4510,7 +4552,7 @@ geändert
 
 GS 2020.006
 
-§ 32a Abs. 1, lit. h.
+§ 32a Abs. 1, Bst. h.
 
 16.01.2020
 
@@ -4627,7 +4669,7 @@ totalrevidiert
 
 GS 34.871
 
-§ 35 Abs. 1, lit. b.
+§ 35 Abs. 1, Bst. b.
 
 22.03.2012
 
@@ -5164,6 +5206,26 @@ Inhalt geändert
 
 GS 2023.031
 
+Anhang 2
+
+28.09.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.068
+
+Anhang 2
+
+30.11.2023
+
+01.01.2024
+
+Name und Inhalt geändert
+
+GS 2023.102
+
 Anhang 3
 
 17.06.2010
@@ -5353,6 +5415,26 @@ Anhang 3
 Inhalt geändert
 
 GS 2023.005
+
+Anhang 3
+
+28.09.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.068
+
+Anhang 3
+
+30.11.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.102
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -6030,12 +6112,12 @@ LB von bis
 
 1
 
-Lohntabelle 2023
+Lohntabelle 2024
 Anhang 2 zum Personaldekret (SGS 150.1)
 
 Inhalt
 - Gewährter Teuerungsgleich und Berechnungsgrundlagen
-- Lohntabellen für die Lohnbänder 1 bis 28
+- Lohntabellen für die Lohnbänder 1–28
 - Familien- und Erziehungszulagen
 - Ansätze für Ausnahmen vom System der Lohnbänder
 
@@ -6049,6 +6131,7 @@ Gewährter Teuerungsausgleich
 2021
 2022
 2023
+2024
 
 (interner Lohnindex, 2015 = 100)
 
@@ -6061,6 +6144,7 @@ Gewährter Teuerungsausgleich
 0.00%
 0.05%
 2.50%
+2.45%
 
 100.00
 100.00
@@ -6071,6 +6155,7 @@ Gewährter Teuerungsausgleich
 101.91
 101.96
 104.51
+107.07
 
 Berechnungsgrundlage
 Jahresstunden
@@ -6104,9 +6189,9 @@ x
 
 Seite 1
 
-Januar 2023
+Januar 2024
 
-Lohntabelle 2023
+Lohntabelle 2024
 
 (Jahreslohn inkl. 13. Monatslohn)
 
@@ -6120,227 +6205,227 @@ Maximum
 
 1
 
-177'277.75
+181'621.05
 
-201'792.50
+206'736.40
 
-272'676.95
+279'357.65
 
 2
 
-167'705.20
+171'813.85
 
-190'849.10
+195'525.20
 
-258'535.55
+264'869.80
 
 3
 
-158'128.10
+162'002.10
 
-179'906.35
+184'314.00
 
-244'398.70
+250'386.50
 
 4
 
-148'554.90
+152'194.25
 
-168'961.00
+173'100.85
 
-230'264.45
+235'905.80
 
 5
 
-138'973.25
+142'377.95
 
-158'015.65
+161'887.05
 
-216'128.25
+221'423.15
 
 6
 
-129'398.75
+132'568.80
 
-147'071.60
+150'674.55
 
-201'995.95
+206'945.05
 
 7
 
-119'719.60
+122'653.05
 
-136'128.85
+139'464.00
 
-187'853.25
+192'455.90
 
 8
 
-110'897.15
+113'614.15
 
-126'257.95
+129'351.30
 
-173'765.15
+178'022.65
 
 9
 
-103'030.20
+105'554.15
 
-117'305.50
+120'179.80
 
-161'049.20
+164'994.70
 
 10
 
-96'147.35
+98'502.95
 
-109'445.05
+112'126.30
 
-149'731.40
+153'400.00
 
 11
 
-89'765.00
+91'963.95
 
-102'154.00
+104'656.50
 
-139'825.40
+143'250.90
 
 12
 
-83'880.55
+85'935.85
 
-95'425.20
+97'763.25
 
-130'638.95
+133'839.55
 
 13
 
-78'457.60
+80'379.65
 
-89'230.05
+91'416.00
 
-122'106.40
+125'097.70
 
 14
 
-73'569.60
+75'372.05
 
-83'637.45
+85'686.25
 
-114'133.50
+116'929.80
 
 15
 
-69'139.20
+70'833.10
 
-78'573.30
+80'498.60
 
-106'919.15
+109'538.65
 
 16
 
-65'203.45
+66'801.15
 
-74'077.25
+75'892.05
 
-100'399.65
+102'859.25
 
 17
 
-61'753.90
+63'267.10
 
-70'148.00
+71'866.60
 
-94'624.40
+96'942.95
 
 18
 
-58'759.35
+60'199.10
 
-66'786.20
+68'422.25
 
-89'567.40
+91'761.80
 
 19
 
-56'116.45
+57'491.20
 
-63'838.45
+65'402.35
 
-85'246.20
+87'334.65
 
 20
 
-53'521.65
+54'832.70
 
-60'907.60
+62'400.00
 
-81'437.85
+83'433.35
 
 21
 
-51'246.65
+52'502.45
 
-58'366.75
+59'796.75
 
-77'715.30
+79'619.15
 
 22
 
-49'156.90
+50'361.35
 
-56'032.60
+57'405.40
 
-74'624.55
+76'453.00
 
 23
 
-47'251.75
+48'409.40
 
-53'903.85
+55'224.65
 
-71'784.70
+73'543.60
 
 24
 
-45'522.75
+46'638.15
 
-51'979.20
+53'252.55
 
-69'208.75
+70'904.60
 
 25
 
-43'971.85
+45'048.90
 
-50'259.95
+51'491.05
 
-66'887.60
+68'526.25
 
 26
 
-42'641.95
+43'686.50
 
-48'770.15
+49'964.85
 
-64'819.30
+66'407.25
 
 27
 
-41'414.75
+42'429.40
 
-47'435.70
+48'597.90
 
-63'009.70
+64'553.45
 
 28
 
-40'409.20
+41'399.15
 
-46'331.35
+47'466.25
 
-61'445.80
+62'951.20
 
 Erfahrungswert C
 
@@ -6352,50 +6437,50 @@ Seite 2
 
 Erfahrungswert 27
 
-Januar 2023
+Januar 2024
 
-Familien- und Erziehungszulagen 2023
+Familien- und Erziehungszulagen 2024
 
 in CHF
 
 Erziehungszulage bei einer Vollzeitbeschäftigung, monatlich*
 a. bis
 
-6'050.05
+6'198.30
 
 =
 
-445.35
+456.25
 
 b. von
 
-6'050.10
+6'198.35
 
 bis
 
-7'503.35
+7'687.20
 
 =
 
-411.05
+421.10
 
 c. von
 
-7'503.40
+7'687.25
 
 bis
 
-8'956.50
+9'175.95
 
 =
 
-377.00
+386.25
 
-8'956.55
+9'176.00
 
 =
 
-342.50
+350.90
 
 d. über
 
@@ -6417,7 +6502,7 @@ Familien- und Erziehungszulagen
 
 Seite 3
 
-Januar 2023
+Januar 2024
 
 Ausnahmen vom System der Lohnbänder
 
@@ -6435,20 +6520,20 @@ Ansatz B 1
 Ansatz B 2
 Ansatz B 3
 
-26'513.40
-25'341.60
-24'755.55
-23'600.15
-23'152.60
-22'704.90
+27'163.00
+25'962.45
+25'362.05
+24'178.35
+23'719.85
+23'261.15
 Minimallohn Maximallohn
-14'942.20
-23'474.60
-26'318.70
+15'308.30
+24'049.75
+26'963.50
 
-18'310.95
-27'099.00
-30'028.30
+18'759.55
+27'762.95
+30'764.00
 
 Gruppe C: (Sitzungsgelder und Pauschalentschädigungen)
 Ansatz C 2
@@ -6466,7 +6551,7 @@ Ansatz C 13.2
 
 45.00
 50.00
-200.00
+300.00
 180.00
 210.00
 200.00
@@ -6494,33 +6579,33 @@ Ansatz D 4
 Ansatz D 5
 Ansatz D 6
 
-16'000.45
-12'444.80
-15'594.95
-13'862.20
-12'129.50
-14'080.15
+16'392.45
+12'749.70
+15'977.05
+14'201.80
+12'426.65
+14'425.10
 
-18'667.15
-15'111.55
-17'977.50
-16'028.25
-14'295.40
-17'223.35
+19'124.50
+15'481.80
+18'417.95
+16'420.95
+14'645.65
+17'645.30
 
-20'267.25
-16'711.60
-19'407.05
-17'327.75
-15'594.95
-19'109.30
+20'763.80
+17'121.05
+19'882.50
+17'752.30
+15'977.05
+19'577.50
 
-21'333.95
-17'778.30
-20'360.15
-18'194.20
-16'461.35
-20'366.65
+21'856.65
+18'213.85
+20'858.95
+18'639.95
+16'864.65
+20'865.65
 
 Hinweise:
 Die Ansätze für die Ausbildungs- und Praktikalöhne sind in der Verordnung über die Vergütungen während der
@@ -6536,7 +6621,7 @@ Ausnahmen
 
 Seite 4
 
-Januar 2023
+Januar 2024
 
 Vademecum SGS 150.1
 
@@ -6560,16 +6645,28 @@ In Kraft seit
 
 01.01.2001
 
-> Übersicht Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2. Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+- Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+30.11.2023 2023.102
+
+01.01.2024 2023/571, Teuerungsausgleich 2024
+
+28.09.2023 2023.068
+
+01.01.2024 2023/286, Änderung von Anhang 2 betr. Entschädigung der Friedensrichterinnen und -richter
 
 14.12.2022 2023.004
 
@@ -6596,6 +6693,10 @@ Ombudsman – Einführung des JobsharingModells
 03.12.2020 2020.122
 
 01.01.2021 2020/561, Teuerungsausgleich 2021
+
+1/4
+
+Vademecum SGS 150.1
 
 16.01.2020 2020.006
 
@@ -6629,17 +6730,15 @@ Ombudsman – Einführung des JobsharingModells
 
 01.08.2016 2015/430, Weiterführung Pensenerhöhung
 
-1/3
-
-Vademecum SGS 150.1
-
 22.10.2015 2015.059
 
 01.01.2016 2015/355, Lohnanpassungen
 
 17.06.2010 2015.035
 
-01.08.2015 2009/351, Harmonisierung Bildungswesen
+01.08.2015 2009/351, Harmonisierung im Bildungswesen,
+Änderung Bildungsgesetz angenommen in der
+Abstimmung vom 26.09.2010
 
 10.12.2014 2014.127
 
@@ -6678,177 +6777,203 @@ durch BLPK
 
 37.885
 
-01.08.2013 2011/296, Entlastungspaket 12/15
+01.08.2013 2011/296, Entlastungspaket 12/15, LRB Ziff.
+12
 
 22.03.2012
 
 38.43
 
-01.04.2014 Landratsbeschluss Ziffer 4
+01.04.2014 2011/296, Entlastungspaket 12/15, LRB Ziff. 4
 
 22.03.2012
 
 37.884
 
-01.08.2012 Landratsbeschluss Ziffer 14
+01.08.2012 2011/296, Entlastungspaket 12/15, LRB Ziff.
+14
 
 09.02.2012
 
 37.888
 
-01.07.2012 2011/293, Landratsvorlage
+01.07.2012 2011/293, Änderung Personalgesetz/Personaldekret betr. flankierende personelle Massnahmen im Entlastungspaket 12/15 etc.
 
 17.11.2011
 
 37.883
 
-01.01.2013 wg. Verselbständigung Spitäler
+01.01.2013 2011/223, Verselbständigung Spitäler/KPD
 
 17.11.2011
 
 37.710
 
-01/01/2012 wg. Bestimmungen zum Lohnwesen
+01.01.2012 2011/219, Bestimmungen zum Lohnwesen
 
 25.11.2010
 
 37.391
 
-01/07/2011 wg. Erziehungszulage
+01.07.2011 2010/204, Familien- und Erziehungszulagen
+
+2/4
+
+Vademecum SGS 150.1
 
 13.01.2011
 
 37.374
 
-01/01/2011 wg. Jugendanwaltschaft
+01.01.2011 2010/351, Jugendanwaltschaft, Sonderregelung im Lohnwesen
 
 09.12.2010
 
 37.299
 
-01/01/2012 5 Wochen Ferien
+01.01.2012 2010/350, 5 Wochen Ferien
 
 15.04.2010
 
 37.209
 
-01/01/2011 Sonderregelung Staatsanwaltschaft
+01/01/2011 2010/063, Sonderregelung im Lohnwesen
+Staatsanwaltschaft
 
 12.03.2009
 
 37.85
 
-01.01.2011 mit EG StPO
+01.01.2011 2008/148, EG StPO
 
 15.04.2010
 
 37.57
 
-01.04.2010 2009/220, LRV
+01.04.2010 2009/220,
+Richter
 
 07.05.2009
 
 36.1222
 
-01.01.2010 $
+01.01.2010 2008/227, Anpassung wg. Revision Familienzulagengesetz
 
 23.04.2009
 
 36.1131
 
-01.07.2009 $
+01.07.2009 2008/245, Sonderregelung im Lohnwesen Vorsteher bzw. Vorsteherin der Finanzkontrolle
+und der kantonalen Datenschutzaufsichtsstelle
+sowie der Ombudsman
 
 05.06.2008
 
 36.672
 
-01.01.2008 $
+01.01.2008 2008/116, Korrektur § 49 Abs. 2 PersD
 
 29.11.2007
 
 36.532
 
-01.01.2008 $
+01.01.2008 2007/175, Teuerungsausgleich, Anpassung
+der Indexberechnung
 
 22.03.2007
 
 36.68
 
-01.04.2007 $
+01.04.2007 2006/323, Anpassung an das Familienzulagengesetz
 
 08.03.2007
 
 36.32
 
-01.01.2007 $
+01.01.2007 2006/301, Arbeitszeit der Assistenzärztinnen
+und Assistenzärzte, der Oberärztinnen und
+Oberärzten sowie der Kaderärztinnen und Kaderärzte in den Kantonsspitälern und den Kantonalen Psychiatrischen Diensten
 
 13.12.2006
 
 35.1081
 
-01.01.2007 $
-2/3
-
-Vademecum SGS 150.1
+01.01.2007 2006/280, Teuerungsausgleich 2007
 
 14.12.2005
 
 35.818
 
-01.01.2005 $
+01.01.2005 2005/291, Treueprämie
 
 03.11.2005
 
 35.882
 
-01.01.2006 $
+01.01.2006 2005/151, EFFILEX
 
 23.06.2005
 
 35.665
 
-01.01.2006 2005-076, Landratsvorlage
+01.01.2006 2005/076, Entlastungspaket aus der Generellen Aufgabenüberprüfung (GAP)
 
 11.11.2004
 
 35.310
 
-01.08.2005 2004-098, Landratsvorlage
+01.08.2005 2004/098, Regelung der Arbeitszeit und des
+Berufsauftrags von Lehrpersonen
 
 10.06.2004
 
 35.168
 
-01.08.2004 2004-098, Landratsvorlage
+01.08.2004 2004/098, Regelung der Arbeitszeit und des
+Berufsauftrags von Lehrpersonen
 
 05.02.2004
 
 35.37
 
-01.01.2004 2003-288, Landratsvorlage
+01.01.2004 2003/288, Einreihung in eine Lohnklasse
+
+Vergütungen
+
+Richterinnen
+
+und
+
+3/4
+
+Vademecum SGS 150.1
 
 10.12.2003
 
 34.1302
 
-01.01.2004 2003-273, Landratsvorlage
+01.01.2004 2003/273, Zivilstandsbeamtinnen und -beamte
+des Bezirks Laufen
 
 12.06.2003
 
 34.1085
 
-01.08.2003 2003-071, Landratsvorlage
+01.08.2003 2003/071, Lohneinreihung der Dozierenden
+der kantonalen Pädagogischen Hochschule
+und Ergänzung des Einreihungsplans
 
 20.02.2003
 
 34.871
 
-01.04.2002 2002-222, Landratsvorlage
+01.04.2002 2002/222, Vergütungen der Richterinnen und
+Richter
 
 25.01.2001
 
 34.28
 
-01.01.2001 2001-001, Landratsvorlage
+01.01.2001 2001/001, Nachtrag zum Erlass des Personaldekrets
 
-3/3
+4/4
