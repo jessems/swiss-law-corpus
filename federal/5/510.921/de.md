@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/94"
 title: "Verordnung vom 30. Januar 2019 über die militärische Cyberabwehr (MCAV)"
 short: "MCAV"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/94/20190301/de/xml/fedlex-data-admin-ch-eli-cc-2019-94-20190301-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/94/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2019-94-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die militärische Cyberabwehr
 
 (MCAV)
 
-vom 30. Januar 2019 (Stand am 1. März 2019)
+vom 30. Januar 2019 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -26,11 +26,11 @@ verordnet:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die Massnahmen im Rahmen der Cyberabwehr zum Eigenschutz und zur Selbstverteidigung der Armee und der Militärverwaltung im Fall eines Angriffs auf ihre Informationssysteme und ihre Informatiknetzwerke.
+<sup>1</sup> Diese Verordnung regelt die Massnahmen im Rahmen der Cyberabwehr zum Eigenschutz und zur Selbstverteidigung der Armee und der Militärverwaltung im Fall eines Angriffs auf die einsatzkritischen Leistungen der Armee im Bereich der Informations- und Kommunikationstechnologie (einsatzkritische IKT-Leistungen der Armee).[^2]
 
 <sup>2</sup>
 
-Unter militärischer Cyberabwehr versteht man umfassende Aktionen im Cyberraum mit dem Ziel, den Eigenschutz und die Selbstverteidigung der militärischen Informationssysteme und Informatiknetzwerke mit Aktionen im Cyberraum auf militärstrategischer und operativer Führungsstufe wahrzunehmen; sie umfasst die folgenden Aktionen:
+Unter militärischer Cyberabwehr versteht man umfassende Aktionen im Cyberraum mit dem Ziel, die einsatzkritischen IKT-Leistungen der Armee auf militärstrategischer und operativer Führungsstufe zu schützen und zu verteidigen; sie umfasst die folgenden Aktionen:[^3]
 
 - a. Cyberverteidigung: Aktion im Cyberraum mit dem Ziel, Angriffe und Cyberaufklärung zu identifizieren und die eigenen Ressourcen zu schützen;
 - b. Cyberaufklärung: Aktion im Cyberraum mit dem Ziel, Nachrichten im Cyberraum zu gewinnen;
@@ -52,25 +52,27 @@ Anträge für bewilligungspflichte Massnahmen sind schriftlich zu begründen und
 - d. die Anzahl Eindringen in die betroffenen Computersysteme und Computernetzwerke;
 - e. den Nachweis der Rechtmässigkeit, insbesondere der Verhältnismässigkeit, und die Beurteilung der Risiken der Aktion im Cyberraum.
 
-###### Art. 4 Zuständigkeit der Führungsunterstützungsbasis
+###### Art. 4[^4] Zuständigkeit des Kommandos Cyber
 
-<sup>1</sup> Die Führungsunterstützungsbasis (FUB) ist zuständig für die militärische Cyberabwehr und nimmt diese mit eigenen, ihr unterstellten sowie ihr zugewiesenen Ressourcen wahr.
+<sup>1</sup> Das Kommando Cyber (Kdo Cy) ist zuständig für die militärische Cyberabwehr.
 
 <sup>2</sup>
 
-Die FUB hat folgende Aufgaben:
+Es hat folgende Aufgaben:
 
-- a. Sie führt Aufträge zu Aktionen im Cyberraum aus.
-- b. Sie ergreift zum Eigenschutz der militärischen Informationssysteme und Informatiknetzwerke vorsorgliche Massnahmen.
-- c. Sie prüft vorgängig die grundsätzliche Rechtmässigkeit und die Machbarkeit von neuen Aktionen im Cyberraum.
-- d. Sie unterbricht den Zugang zu militärischen Informationssystemen und Informatiknetzwerken.
-- e. Sie stellt selbständig sicher, dass sie über die technischen Informationen verfügt, die zur Wahrnehmung der Aufgaben notwendig sind.
-- f. Sie wertet sichergestellte Computersysteme und Computernetzwerke aus, die für einen Angriff ge- oder missbraucht worden sind.
-- g. Sie pflegt in Koordination mit den verantwortlichen Behörden des Bundes direkte Kontakte zu technischen Fachstellen im In- und Ausland.
-- h. Sie unterstützt den Einsatz und die Ausbildung im Bereich der militärischen Cyberabwehr.
-- i. Sie dokumentiert bewilligungspflichtige Massnahmen im Rahmen einer Aktion im Cyberraum.
+- a. Es führt Aufträge zu Aktionen im Cyberraum aus.
+- b. Es ergreift vorsorgliche Massnahmen zum Eigenschutz der einsatzkritischen IKT-Leistungen der Armee.
+- c. Es prüft vorgängig die grundsätzliche Rechtmässigkeit und die Machbarkeit von neuen Aktionen im Cyberraum.
+- d. Es unterbricht den Zugang zu einsatzkritischen IKT-Leistungen der Armee.
+- e. Es stellt selbstständig sicher, dass sie über die technischen Informationen verfügt, die zur Wahrnehmung der Aufgaben notwendig sind.
+- f. Es wertet sichergestellte Computersysteme und Computernetzwerke aus, die für einen Angriff verwendet oder missbraucht worden sind.
+- g. Es pflegt in Koordination mit den verantwortlichen Behörden des Bundes direkte Kontakte zu technischen Fachstellen im In- und Ausland.
+- h. Es unterstützt den Einsatz und die Ausbildung im Bereich der militärischen Cyberabwehr.
+- i. Es dokumentiert bewilligungspflichtige Massnahmen im Rahmen einer Aktion im Cyberraum.
 
-<sup>3</sup> Die bewilligungspflichtigen Massnahmen im Rahmen einer Aktion im Cyberraum werden ausschliesslich durch das Zentrum elektronische Operationen der FUB ausgeführt.
+<sup>3</sup> Es erfüllt seine Aufgaben mit eigenen, ihm unterstellten und ihm zugewiesenen Ressourcen.
+
+<sup>4</sup> Die bewilligungspflichtigen Massnahmen im Rahmen einer Aktion im Cyberraum werden ausschliesslich vom Dienst für Cyber- und elektromagnetische Aktionen durchgeführt.
 
 ###### Art. 5 Zuständigkeiten der Chefin oder des Chefs der Armee
 
@@ -94,9 +96,9 @@ Der Bundesrat genehmigt bewilligungspflichtige Massnahmen.
 
 <sup>2</sup> Die armeeinterne Aufsicht über die militärische Cyberabwehr ist der Chefin oder dem Chef der Armee unterstellt und wird durch sie oder ihn geregelt.
 
-###### Art. 9 Forschung
+###### Art. 9[^5] Forschung
 
-Die FUB kann nach Absprache und Koordination mit den verantwortlichen Verwaltungseinheiten des VBS Vereinbarungen zur Kooperation mit Forschungsinstituten und Hochschulen treffen.
+Das Kdo Cy kann in Absprache mit den verantwortlichen Verwaltungseinheiten des VBS Vereinbarungen zur Zusammenarbeit mit Forschungsinstituten und Hochschulen treffen.
 
 ###### Art. 10 Vollzug
 
@@ -107,3 +109,7 @@ Die Chefin oder der Chef des VBS vollzieht die Verordnung und erlässt Weisungen
 Diese Verordnung tritt am 1. März 2019 in Kraft.
 
 [^1]: SR 510.10
+[^2]: Fassung gemäss Ziff. II 9 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^3]: Fassung gemäss Ziff. II 9 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^4]: Fassung gemäss Ziff. II 9 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^5]: Fassung gemäss Ziff. II 9 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
