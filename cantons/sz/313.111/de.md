@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "313.111"
 title: "Vollzugsverordnung zum Kantonalen Waldgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/206815/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17184"
 format: "pdf-layout"
 ---
@@ -21,7 +21,7 @@ beschliesst:
 
 # I. Forstorganisation
 
-###### § 1[^3] Amt für Wald und Naturgefahren
+###### § 1[^3] Amt für Wald und Natur
 
 Das Amt für Wald und Natur (AWN) vollzieht die Waldgesetzgebung, soweit das Kantonale Waldgesetz (KWaG)[^4] und diese Verordnung nichts anderes vorsehen.
 
@@ -29,7 +29,7 @@ Das Amt für Wald und Natur (AWN) vollzieht die Waldgesetzgebung, soweit das Kan
 
 Der Kanton ist eingeteilt in:
 
-Forstkreis 1 (Muotathal, Fronalpstock, Schwyz, Rossberg, Rigi) mit den Forstrevieren 1, 5 und 6;
+Forstkreis 1 (Muotatal, Fronalpstock, Schwyz, Rossberg, Rigi) mit den Forstrevieren 1, 5 und 6;
 
 Forstkreis 2 (Rothenthurm, Alpthal, Einsiedeln, Iberg) mit den Forstrevieren 3, 4 und 7;
 
@@ -65,7 +65,7 @@ Forstkreis 3 (March, Höfe, Wägital) mit den Forstrevieren 8, 9 und 10.
 - i) die Ausarbeitung von Gefahrenkatastern und Gefahrenkarten zum Schutz vor Naturereignissen (Art. 19 WaG);
 - j) die Aufsicht über die Pflege und Nutzung der Wälder;
 - k) die Bewilligung von Kahlschlägen (Art. 22 Abs. 2 WaG);
-- l) die Anordnung von Massnahmen gegen Waldschäden (Art. 27 WaG, Art. 28 und 29 WaV);
+- l) die Anordnung von Massnahmen gegen Waldschäden (Art. 27 WaG , Art. 28 und 29 WaV);
 - m) die Beobachtung der Wildschadensituation und die Erstellung von Verhütungskonzepten (§ 14 KWaG) in Zusammenarbeit mit der Jagdverwaltung.
 
 <sup>3</sup> Der Kantonsförster erlässt Weisungen über die Aufgaben der Forstkreise, Forstreviere und des Staatswaldes.
@@ -209,7 +209,8 @@ Der Kanton fördert Zusammenschlüsse von Waldeigentümern durch Analysen, Berat
 Die folgenden Erlasse werden aufgehoben:
 
 - a) die Vollzugsverordnung zur Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^19]
-- b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen Waldbesitzer vom 18. Juni 1947.[^20]
+
+### b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen Waldbesitzer vom 18. Juni 1947.[^20]
 
 ###### § 20 Publikation und Inkrafttreten
 
@@ -217,9 +218,9 @@ Die folgenden Erlasse werden aufgehoben:
 
 <sup>2</sup> Sie tritt auf den 1. Januar 2002 in Kraft.[^21]
 
-[^1]: GS 20-181 mit Änderungen vom 14. Dezember 2004 (GS 20-605), vom 17. Juni 2008 (GS 22-20 und 22-22n), 18. Juni 2008 (VVzPBG, GS 22-19c), vom 23. April 2013 (GS 23-72), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 13. März 2018 (JWV, GS 25-21c), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26 7h) und vom 3. Juni 2020 (GS 26-8).
+[^1]: GS 20-181 mit Änderungen vom 14. Dezember 2004 (GS 20-605), vom 17. Juni 2008 (GS 22-20 und 22-22n), 18. Juni 2008 (VVzPBG, GS 22-19c), vom 23. April 2013 (GS 23-72), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 13. März 2018 (JWV, GS 25-21c), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26 7h), vom 3. Juni 2020 (GS 26-8) und vom 28. November 2023 (JWV, GS 27-23b).
 [^2]: SRSZ 313.110.
-[^3]: Fassung vom 3. Juni 2020.
+[^3]: Fassung vom 3. Juni 2020; Überschrift in der Fassung vom 28. November 2023.
 [^4]: SRSZ 313.110.
 [^5]: Fassung vom 3. Juni 2020.
 [^6]: Aufgehoben am 3. Juni 2020.
@@ -237,4 +238,4 @@ Die folgenden Erlasse werden aufgehoben:
 [^18]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 3. Juni 2020.
 [^19]: GS 18-433.
 [^20]: GS 12-647.
-[^21]: Abl 2002 7; Änderungen vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 2158), vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1324 und 1339), vom 23. April 2013 am 1. Mai 2013 (Abl 2013 1027), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 13. März 2018 am 1. Mai 2018 (Abl 2018 705), vom 3. Juni 2020 (GS 26 7h) am 1. Juli 2020 (Abl 2020 1478) und vom 3. Juni 2020 (GS 26-8) am 1. Juli 2020 (Abl 2020 1475) in Kraft getreten.
+[^21]: Abl 2002 7; Änderungen vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 2158), vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1324 und 1339), vom 23. April 2013 am 1. Mai 2013 (Abl 2013 1027), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 13. März 2018 am 1. Mai 2018 (Abl 2018 705), vom 3. Juni 2020 (GS 26 7h) am 1. Juli 2020 (Abl 2020 1478), vom 3. Juni 2020 (GS 26-8) am 1. Juli 2020 (Abl 2020 1475) und vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2839) in Kraft getreten.
