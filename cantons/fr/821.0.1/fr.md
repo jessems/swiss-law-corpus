@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/7213/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/7915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la santé
 
 (LSan)
 
-du 16.11.1999 (version entrée en vigueur le 01.07.2020)
+du 16.11.1999 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -533,7 +533,7 @@ Décrète:
 
 <sup>2</sup> Ce droit ne s'étend pas aux notes rédigées par le ou la professionnel-le de la santé exclusivement pour son usage personnel, ni aux données concernant des tiers couvertes par le secret professionnel.
 
-<sup>3</sup> Si le ou la professionnel-le de la santé a des raisons de craindre que la consultation du dossier ne puisse avoir de graves conséquences pour le patient ou la patiente, il ou elle peut demander que la consultation n'ait lieu qu'en sa présence ou celle d'un ou d'une autre professionnel-le désigné-e par le patient ou la patiente.
+<sup>3</sup> Si le ou la professionnel-le de la santé a des raisons de craindre que la consultation du dossier ne puisse avoir de graves conséquences pour le patient ou la patiente, il ou elle peut proposer que la consultation n'ait lieu qu'en sa présence ou celle d'un ou d'une autre professionnel-le désigné-e par le patient ou la patiente.
 
 ## 4.4 Mesures médicales spéciales
 
@@ -1457,6 +1457,7 @@ BL/AGS 1999 f 430 / d 439
 | 30.03.2018 | Art. 105 | modifié | 01.01.2018 | 2017_098a |
 | 16.10.2019 | Art. 90a | titre modifié | 01.07.2020 | 2019_082 |
 | 16.10.2019 | Art. 90a al. 2, a1) | introduit | 01.07.2020 | 2019_082 |
+| 12.10.2023 | Art. 60 al. 3 | modifié | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -1515,6 +1516,7 @@ BL/AGS 1999 f 430 / d 439
 | Art. 57 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 57 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 59 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
+| Art. 60 al. 3 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Section 4.4.1 | abrogé | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 61 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 62 | abrogé | 08.05.2009 | 01.04.2010 | 2009_051 |
