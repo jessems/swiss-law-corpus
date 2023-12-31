@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.112"
 title: "Verordnung GSD über Impfungen durch Apothekerinnen und Apotheker"
 lang: "de"
-version: "2018-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.112/versions/5768/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.112/versions/7958/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6574"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung GSD über Impfungen durch Apothekerinnen und Apotheker
 
-vom 26.06.2015 (Fassung in Kraft getreten am 01.09.2018)
+vom 26.06.2015 (Fassung in Kraft getreten am 01.01.2024)
 
 Die Direktion für Gesundheit und Soziales
 
@@ -28,7 +28,8 @@ beschliesst:
 - a) Impfstoffe gegen die Grippe;
 - b) Impfstoffe gegen Masern, Mumps und Röteln (MMR);
 - c) Impfstoffe gegen Tetanus;
-- d) Impfstoffe gegen Zeckenenzephalitis (FSME).
+- d) Impfstoffe gegen Frühsommer-Meningoenzephalitis (FSME);
+- e) Impfstoffe gegen COVID-19.
 
 ###### Art. 2 Voraussetzungen
 
@@ -63,6 +64,8 @@ beschliesst:
 | 22.08.2018 | Art. 1 Abs. 1, b) | eingefügt | 01.09.2018 | 2018_056 |
 | 22.08.2018 | Art. 1 Abs. 1, c) | eingefügt | 01.09.2018 | 2018_056 |
 | 22.08.2018 | Art. 1 Abs. 1, d) | eingefügt | 01.09.2018 | 2018_056 |
+| 19.01.2024 | Art. 1 Abs. 1, d) | geändert | 01.01.2024 | 2024_005 |
+| 19.01.2024 | Art. 1 Abs. 1, e) | eingefügt | 01.01.2024 | 2024_005 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -74,3 +77,5 @@ beschliesst:
 | Art. 1 Abs. 1, b) | eingefügt | 22.08.2018 | 01.09.2018 | 2018_056 |
 | Art. 1 Abs. 1, c) | eingefügt | 22.08.2018 | 01.09.2018 | 2018_056 |
 | Art. 1 Abs. 1, d) | eingefügt | 22.08.2018 | 01.09.2018 | 2018_056 |
+| Art. 1 Abs. 1, d) | geändert | 19.01.2024 | 01.01.2024 | 2024_005 |
+| Art. 1 Abs. 1, e) | eingefügt | 19.01.2024 | 01.01.2024 | 2024_005 |
