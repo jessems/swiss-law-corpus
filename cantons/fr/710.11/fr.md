@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224241/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Règlement d'exécution de la loi sur l'aménagement du
 territoire et les constructions (ReLATeC)
-du 01.12.2009 (version entrée en vigueur le 01.01.2023)
+du 01.12.2009 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC);
@@ -509,6 +509,14 @@ services et organes consultés.
 2
 Dans le cadre de l'examen final, le SeCA requiert également des autorités
 compétentes les autorisations nécessaires en vertu de la législation spéciale.
+Art. 30a Dispense d'examen préalable (art. 77a al. 2 LATeC)
+1
+Le secteur bénéficiant d'une rocade dans la zone à bâtir doit:
+a) se situer en continuité de la zone à bâtir légalisée existante;
+b) se situer dans un secteur présentant une qualité de desserte en transports
+publics au minimum de niveau D, et
+c) disposer d'un indice brut d'utilisation du sol (art. 130 al. 1 LATeC et
+ch. 8.2 annexe AIHC) fixé au minimum à 1,0 dans le règlement communal d'urbanisme ou de dispositions réglementaires permettant d'atteindre une densité équivalente.
 Art. 31
 
 Procédure de consultation du dossier directeur (art. 78 al. 3 LATeC)
@@ -517,6 +525,12 @@ Au terme de la consultation, le conseil communal ou une délégation de celui-ci
 2
 Après avoir entendu les intervenants, le conseil communal se détermine sur
 le résultat de la consultation. Cette détermination est versée au dossier à l'intention de la Direction.
+11
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 32
 Traitement des oppositions (art. 83 LATeC)
 1
@@ -528,21 +542,13 @@ convoqués à une séance de conciliation devant une délégation du conseil
 communal. Le résultat des pourparlers est consigné dans un procès-verbal
 adressé à chaque opposant ou opposante qui dispose alors d'un délai de dix
 jours pour se déterminer sur son contenu.
-
-11
-
-Aménagement du territoire et constructions – R
-
-710.11
-
+3
 Le conseil communal n'est pas tenu d'organiser de séance de conciliation
 lorsque:
 a) un grand nombre d'oppositions est formé pour des motifs d'intérêt général, les rendant ainsi assimilables à une action populaire, ou
 b) l'opposition est manifestement irrecevable (tardiveté, défaut évident de
 qualité pour agir, etc.), ou
 c) l'opposant ou l'opposante se comporte de façon abusive.
-3
-
 Art. 33
 
 Qualité pour faire opposition et recourir des associations (art. 84
@@ -563,16 +569,6 @@ Droit d'être entendu (art. 86 al. 2 LATeC)
 1
 Dans le cas de l'article 86 al. 2 LATeC, la Direction publie dans la Feuille
 officielle et par avis à la commune les mesures qu'elle entend ne pas approuver et les nouvelles mesures qu'elle compte prendre dans sa décision d'approbation, en impartissant un délai de trente jours à la commune et aux personnes intéressées pour lui transmettre leur éventuelle détermination.
-2
-Pendant cette période, le dossier, comprenant les préavis des services et organes consultés ainsi que le préavis de synthèse, est déposé au SeCA pour y
-être consulté.
-Art. 35
-
-Délais pour l'adoption et l'approbation des plans et règlements
-(art. 85 et 86 LATeC)
-1
-Le conseil communal adopte les plans et leur réglementation dans un délai
-maximal de six mois dès la clôture de l'enquête publique.
 
 12
 
@@ -580,12 +576,22 @@ Aménagement du territoire et constructions – R
 
 710.11
 
+Pendant cette période, le dossier, comprenant les préavis des services et organes consultés ainsi que le préavis de synthèse, est déposé au SeCA pour y
+être consulté.
+2
+
+Art. 35
+
+Délais pour l'adoption et l'approbation des plans et règlements
+(art. 85 et 86 LATeC)
+1
+Le conseil communal adopte les plans et leur réglementation dans un délai
+maximal de six mois dès la clôture de l'enquête publique.
+2
 Dans la mesure où les dossiers ne présentent pas de particularité (préavis
 négatifs, recours, exercice du droit d'être entendu au sens de l'art. 34), la Direction approuve les plans et leur réglementation dans un délai de deux mois
 dès que le SeCA dispose de tous les préavis des services et organes consultés
 et, le cas échéant, des études complémentaires qui ont été requises.
-2
-
 Art. 36
 Publication (art. 86 al. 4 LATeC)
 1
@@ -614,6 +620,13 @@ de la commune. Le projet est soumis à l'approbation de la Direction.
 2
 L'avant-projet de remaniement est remis par le conseil communal au préfet.
 Celui-ci le transmet au SeCA qui donne son avis après consultation des services intéressés.
+
+13
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 38
 Information des propriétaires
 1
@@ -624,17 +637,9 @@ but, la nature, le coût estimatif et la durée de l'opération ainsi que sur le
 Le dossier de l'avant-projet, avec le périmètre provisoire, est ensuite déposé
 au secrétariat communal et à la préfecture, où il peut être consulté pendant
 trente jours.
-
-13
-
-Aménagement du territoire et constructions – R
-
-710.11
-
+3
 Après la procédure d'information et de consultation, les propriétaires de terrains situés dans le périmètre provisoire sont convoqués en assemblée par le
 conseil communal par lettre recommandée et avis publié dans la Feuille officielle.
-3
-
 Art. 39
 Constitution du syndicat (art. 107 al. 3 LATeC)
 1
@@ -664,24 +669,27 @@ Elle prend des décisions à la majorité des membres présents.
 Elle élit le président ou la présidente, les membres du comité, le ou la secrétaire, le caissier ou la caissière et les réviseur-e-s des comptes. Elle nomme la
 commission de classification et les spécialistes chargés de l'établissement des
 projets et de la surveillance de leur exécution.
-5
-Les statuts fixent les attributions des divers organes du syndicat, notamment
-les tâches, l'organisation et le mode de représentation, les pouvoirs de l'assemblée générale et du comité, le mode de financement des frais d'administration et d'exécution.
-6
-Le conseil communal est représenté au comité par un ou une délégué-e,
-avec voix consultative.
-Art. 41
-Organisation du syndicat – Commission de classification
-1
-La commission de classification se compose de trois membres et d'une ou
-plusieurs personnes assurant la suppléance, sans relation d'intérêts avec les
-propriétaires.
+
 14
 
 Aménagement du territoire et constructions – R
 
 710.11
 
+Les statuts fixent les attributions des divers organes du syndicat, notamment
+les tâches, l'organisation et le mode de représentation, les pouvoirs de l'assemblée générale et du comité, le mode de financement des frais d'administration et d'exécution.
+6
+Le conseil communal est représenté au comité par un ou une délégué-e,
+avec voix consultative.
+5
+
+Art. 41
+Organisation du syndicat – Commission de classification
+1
+La commission de classification se compose de trois membres et d'une ou
+plusieurs personnes assurant la suppléance, sans relation d'intérêts avec les
+propriétaires.
+2
 Cette nomination est soumise à la ratification de la commune et de la Direc tion.
 3
 La commission de classification a notamment pour tâches de fixer le périmètre définitif, d'estimer la valeur des immeubles et de répartir les nouvelles
@@ -696,8 +704,6 @@ La commission examine les oppositions résultant des enquêtes prévues à
 l'article 109 LATeC et entend les opposants et opposantes avant de statuer.
 6
 Si le syndicat réalise les équipements, les statuts peuvent charger la commission de la répartition de ces frais entre les intéressé-e-s.
-2
-
 Art. 42
 Organisation du syndicat – Spécialistes
 1
@@ -708,6 +714,13 @@ Les spécialistes ne peuvent faire partie de la commission de classification
 qu'avec voix consultative.
 3
 Les propriétaires et les personnes ayant des relations d'intérêts avec les propriétaires ne peuvent pas être désignés comme spécialistes.
+
+15
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 43
 
 Organisation du syndicat – Direction et surveillance de l'entreprise
@@ -725,16 +738,9 @@ droits réels sur ces fonds.
 2
 Le syndicat est mis au bénéfice du droit d'expropriation pour la réalisation
 des travaux d'utilité publique.
-15
-
-Aménagement du territoire et constructions – R
-
-710.11
-
+3
 La commune requiert d'office la mention de l'entreprise au registre foncier
 sur les divers immeubles compris dans le périmètre.
-3
-
 Art. 45
 Emprise pour les équipements (art. 108 al. 1 LATeC)
 1
@@ -760,10 +766,18 @@ désirée et possible.
 La possibilité est donnée à temps aux intéressé-e-s de faire valoir leurs
 vœux en vue de la nouvelle répartition, sans qu'ils puissent prétendre à une
 attribution au même endroit.
-4
+
+16
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Si la valeur du terrain apporté et celle du terrain à attribuer présentent une
 différence importante, il y a lieu de procéder à une estimation et ensuite à la
 répartition en fonction de cette estimation.
+4
+
 Art. 47
 Compensation en espèces, indemnisation
 1
@@ -777,19 +791,11 @@ Frais
 1
 Les statuts ou le règlement du remaniement peuvent prescrire le versement
 d'acomptes dont le montant est fixé par l'assemblée générale ou, en cas de remaniement imposé, par le conseil communal.
-
-16
-
-Aménagement du territoire et constructions – R
-
-710.11
-
+2
 L'article 108 al. 3 LATeC est également applicable aux propriétaires des
 fonds situés à l'extérieur du périmètre, qui retirent un avantage du remaniement ou de l'équipement réalisé par le syndicat.
 3
 Le comité est l'organe compétent pour demander l'inscription d'une hypothèque légale au sens de l'article 108 al. 3 LATeC.
-2
-
 Art. 49
 Envoi en possession
 1
@@ -813,23 +819,48 @@ Remaniement imposé (art. 110 LATeC)
 1
 L'organisation du remaniement imposé est fixée par règlement approuvé par
 le Conseil d'Etat.
-2
+17
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Le conseil communal nomme la commission de classification et les spécialistes prévus aux articles 41 et 42.
 3
 Ces nominations sont soumises à la ratification de la Direction.
-2.5
+2
 
-Fonds cantonal de la plus-value
-
-Art. 51a Ordre de priorité
+2.5 Taxe sur la plus-value (art. 113a ss LATeC)
+Art. 51bis Mention (art. 113abis al. 3 LATeC)
 1
-Le Fonds cantonal de la plus-value (ci-après: le Fonds) est destiné en premier lieu à couvrir le financement de l'intégralité des indemnités dues pour
-expropriation matérielle au sens de l'article 113c al. 2 let. a LATeC, à concurrence des montants disponibles.
+La mention est radiée sur requête du Service cantonal des contributions (ciaprès: le SCC), avec l'accord de la Direction:
+a) au paiement complet de la taxe sur la plus-value;
+b) si le traitement du dossier de taxation permet de conclure qu'aucune
+taxe n'est due.
+Art. 51ter Estimation de la plus-value (art. 113b al. 2b LATeC)
+1
+Sont considérés comme impenses nécessaires à la mise en valeur du terrain
+selon l'article 113b al. 2b LATeC:
+a) les frais d'étude pour l'élaboration d'un plan d'aménagement de détail
+obligatoire;
+b) les frais d'équipement de détail;
+c) les frais nécessaires afin de pouvoir respecter les exigences de l'article 3
+de l'ordonnance fédérale du 26 août 1998 sur l'assainissement des sites
+pollués (OSites), hormis les frais susceptibles d'être indemnisés pour
+l'investigation, la surveillance et l'assainissement de sites pollués selon
+l'ordonnance fédérale relative à la taxe pour l'assainissement des sites
+contaminés (OTAS);
+d) les frais découlant d'un remaniement de terrains à bâtir ou d'une régularisation de limites au sens des articles 105 ss LATeC.
+Art. 51a Ordre de priorité du Fonds cantonal (art. 113c LATeC)
+1
+Le Fonds cantonal de la plus-value est destiné en premier lieu à couvrir le
+financement de l'intégralité des indemnités dues pour expropriation matérielle
+au sens de l'article 113c al. 2 let. a LATeC, à concurrence des montants disponibles.
 2
 Les objets mentionnés à l'article 113c al. 2 let. b à d LATeC ne peuvent
 faire l'objet d'une aide financière qu'à partir du moment où les montants cumulés ayant été alloués au Fonds auront dépassé les 20 millions de francs.
 
-17
+18
 
 Aménagement du territoire et constructions – R
 
@@ -845,14 +876,21 @@ d) 10 % pour le financement des autres mesures d'aménagement au sens
 de l'article 113c al. 2 let. d LATeC.
 3
 
-Art. 51b Ressources
+Art. 51b Ressources du Fonds cantonal
 1
 Le Fonds est alimenté par:
 a) les taxes prélevées en application de l'article 113a al. 1 et 2 LATeC;
 b) les restitutions et remboursements des aides financières attribuées en
 application de l'article 51h;
 c) le produit de la fortune du Fonds.
-Art. 51c Gestion administrative et contrôle du Fonds
+Art. 51bbis Charges de fonctionnement
+1
+Dans les charges de fonctionnement selon l'article 113c al. 2 LATeC sont
+notamment compris:
+a) les charges de personnel;
+b) les charges liées à l'informatique;
+c) les mandats pour l'estimation de la valeur vénale à déterminer pour calculer le montant de la taxe selon l'article 113d al. 1b LATeC.
+Art. 51c Gestion administrative et contrôle du Fonds cantonal
 1
 La Direction prend toutes les décisions en application des dispositions de la
 présente section.
@@ -862,7 +900,15 @@ a) assure le suivi du Fonds de façon qu'il soit régulièrement alimenté, nota
 b) tient une comptabilité propre du Fonds;
 c) n'engage aucune dépense qui ne soit couverte par les ressources du
 Fonds;
-d) procède chaque année à une estimation des dépenses qui pourraient être
+19
+
+Aménagement du territoire et constructions – R
+
+710.11
+
+d)
+
+procède chaque année à une estimation des dépenses qui pourraient être
 engagées dans le futur pour le financement des indemnités au sens de
 l'article 113c al. 2 let. a LATeC;
 e) procède à l'analyse des demandes de financement déposées conformément à l'article 51f al. 1 et formule des propositions à la Direction pour
@@ -870,19 +916,9 @@ l'utilisation des montants disponibles, en tenant compte de l'ordre de
 priorité fixé et des dépenses déjà engagées;
 f)
 procède à des contrôles quant à la correcte utilisation des montants versés par le Fonds, conformément à l'affectation prévue;
-18
-
-Aménagement du territoire et constructions – R
-
-710.11
-
-g)
-
-tient un contrôle permanent des engagements pris et adresse chaque année à la Direction et à l'Administration des finances un état de ces engagements financiers.
+g) tient un contrôle permanent des engagements pris et adresse chaque année à la Direction et à l'Administration des finances un état de ces engagements financiers.
 3
-Le Service cantonal des contributions pourvoit au versement des montants
-dus au Fonds des améliorations foncières et au Fonds de la plus-value,
-conformément à l'article 113c al. 1 et 2 LATeC.
+Le SCC pourvoit au versement des montants dus au Fonds des améliorations foncières, au Fonds cantonal de la plus-value ainsi qu'aux communes.
 4
 Le Fonds est intégré au bilan de l'Etat.
 5
@@ -893,9 +929,13 @@ adressé au Conseil d'Etat.
 L'Inspection des finances procède périodiquement au contrôle du Fonds.
 Art. 51d
 
-Indemnité pour expropriation matérielle (art. 113c al. 2 let. a LATeC)
+Financement de l'indemnité pour expropriation matérielle par le
+Fonds cantonal (art. 113c al. 2 let. a LATeC)
 1
-Les dépenses imposées aux communes dans le cadre des procédures d'expropriation matérielle ne peuvent être financées par le Fonds que si les montants qui doivent être versés résultent d'une décision définitive.
+Les dépenses imposées aux communes dans le cadre des procédures d'expropriation matérielle ne peuvent être financées par le Fonds cantonal que si
+les montants qui doivent être versés résultent d'une décision entrée en force
+de la Commission d'expropriation. L'exception figurant à l'article 113c al. 2
+let. a LATeC est toutefois réservée.
 2
 La commune adresse la demande de financement au SeCA, par écrit, dès
 qu'elle a connaissance de la demande d'indemnité pour expropriation matérielle.
@@ -906,28 +946,28 @@ d'entrée en force des décisions selon l'alinéa 1.
 4
 Les demandes qui ne peuvent pas être financées en raison d'une alimentation insuffisante du Fonds sont honorées dès que les montants disponibles le
 permettent. Il n'est pas payé d'intérêt.
-5
-Le droit au paiement du montant qui doit être versé par le Fonds à une commune se prescrit par dix ans à compter de l'entrée en force de la décision selon l'alinéa 1.
-Art. 51e
 
-Mesures d'aménagement (art. 113c al. 2 let. b à d LATeC) –
-Principes
-1
-Peuvent être financés par le Fonds:
-a) les objets mentionnés à l'article 113c al. 2 let. b LATeC, jusqu'à 30 %
-des frais engagés mais à concurrence de 300'000 francs pour les projets
-d'agglomération, de 150'000 francs pour les plans directeurs régionaux
-ou leur révision et de 50'000 francs pour les autres études régionales et
-communales;
-19
+20
 
 Aménagement du territoire et constructions – R
 
 710.11
 
-b)
+Le droit au paiement du montant qui doit être versé par le Fonds à une commune se prescrit par dix ans à compter de l'entrée en force de la décision selon l'alinéa 1.
+5
 
-les infrastructures mentionnées à l'article 113c al. 2 let. c LATeC, jusqu'à 10 % des frais engagés mais à concurrence de 100'000 francs;
+Art. 51e
+
+Mesures d'aménagement (art. 113c al. 2 let. b à d LATeC) –
+Principes
+1
+Peuvent être financés par le Fonds cantonal:
+a) les objets mentionnés à l'article 113c al. 2 let. b LATeC, jusqu'à 30 %
+des frais engagés mais à concurrence de 300'000 francs pour les projets
+d'agglomération, de 150'000 francs pour les plans directeurs régionaux
+ou leur révision et de 50'000 francs pour les autres études régionales et
+communales;
+b) les infrastructures mentionnées à l'article 113c al. 2 let. c LATeC, jusqu'à 10 % des frais engagés mais à concurrence de 100'000 francs;
 c) les autres mesures mentionnées à l'article 113c al. 2 let. d LATeC, jusqu'à 10 % des frais engagés mais à concurrence de 100'000 francs.
 2
 Les plans d'aménagement de détail-cadre au sens de l'article 63a LATeC
@@ -951,7 +991,13 @@ objets ne peuvent pas être financés par le Fonds au cours de l'année durant l
 LATeC et des dépenses déjà engagées. L'organe régional ou les communes
 informent le SeCA s'ils retirent leur demande ou s'ils souhaitent que celle-ci
 soit traitée l'année suivante.
-3
+
+21
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Lorsque la demande de financement répond à l'exigence de l'alinéa 1, le
 SeCA la transmet à la Direction pour que celle-ci décide du montant qui peut
 être octroyé, dans la limite de la part disponible en application de l'article 51a
@@ -959,18 +1005,13 @@ al. 2 et 3.
 4
 La Direction statue sur la demande et communique sa décision à l'organe régional ou à la commune. La décision fixe les modalités de suivi des travaux
 et les éventuelles conditions à respecter.
+3
+
 Art. 51g
 
 Mesures d'aménagement (art. 113c al. 2 let. b à d LATeC) – Versement
 1
 Les montants arrêtés par la Direction sont versés sur présentation du décompte final.
-
-20
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 Art. 51h Restitution des montants et dispositions pénales
 1
 Si le montant versé pour l'indemnité ou le financement des mesures d'aménagement au sens de l'article 51e n'est pas utilisé conformément à sa destination ou si les conditions dont il était assorti ne sont pas respectées, la Direction peut en exiger le remboursement, en vertu d'une application par analogie
@@ -979,6 +1020,50 @@ des articles 37 et 38 de la loi du 17 novembre 1999 sur les subventions.
 L'article 41 de la loi du 17 novembre 1999 sur les subventions est applicable
 par analogie pour ce qui concerne les demandes de financement des mesures
 d'aménagement au sens de l'article 51e.
+Art. 51i
+
+Règlement concernant l'affectation de la taxe communale (art.
+113c al. 5 LATeC)
+1
+Le règlement communal contient au moins les éléments suivants:
+a) le taux;
+b) l'affectation de la taxe.
+Art. 51j
+
+Communication des données (art. 113dbis al. 2, 113e, 113ebis LATeC)
+1
+Les registres fonciers informent la Direction et le SCC des modifications
+parcellaires entraînant un report de la mention d'assujettissement à la taxe.
+2
+Le SeCA annonce au SCC les cas tombant sous le coup des articles
+113e al. 1 let. a et 113ebis al. 2 let. a et b LATeC.
+
+22
+
+Aménagement du territoire et constructions – R
+
+710.11
+
+Art. 51k Exigibilité différée (art. 113ebis al. 2 LATeC)
+1
+Dans le cas prévu par l'article 113e bis al. 2 let. a LATeC, le paiement de la
+taxe est reporté pour l'ensemble du montant dû si:
+a) les surfaces supplémentaires obtenues par le biais des permis de
+construire qui ont été octroyés après la mise à l'enquête publique de la
+mesure d'aménagement ne dépassent pas le 20 % des surfaces utiles
+principales (SUP) déjà légalisées sur le bien-fonds considéré;
+b) les travaux portent sur l'assainissement et/ou l'amélioration énergétique
+du bâtiment.
+2
+Le report de l'exigibilité prévu par l'article 113ebis al. 2 let. c LATeC ne s'applique pas en cas d'aliénation simultanée ou successive de parts de propriété
+par étage, équivalant à l'aliénation de l'immeuble tout entier.
+Art. 51l Hypothèque légale (art. 113g LATeC)
+1
+En cas de modification parcellaire (par exemple une division de biensfonds), sur requête du SCC, le registre foncier procède à la division de l'hypothèque et aux dégrèvements nécessaires.
+2
+En cas d'aliénation d'une part de propriété collective et de paiement partiel
+de la taxe, le SCC requiert auprès du registre foncier la réduction du capital
+de l'hypothèque.
 3
 
 Constructions
@@ -1003,28 +1088,27 @@ d) l'Union suisse des professionnels de la route (VSS).
 3
 Les règles de construction sont applicables aux objets protégés, sous réserve
 des effets de la mise sous protection.
-4
-L'application des prescriptions de la loi d'application du code civil suisse est
-réservée.
-Art. 53
-Modification de limites et division de parcelle
-1
-Lors de l'établissement du verbal de modification ou de division d'une parcelle en zone à bâtir, le ou la géomètre breveté-e s'assure du respect des prescriptions de zones et des règles de construction. A cet effet, il ou elle consulte
-au préalable la commune.
-
-21
+23
 
 Aménagement du territoire et constructions – R
 
 710.11
 
+L'application des prescriptions de la loi d'application du code civil suisse est
+réservée.
+4
+
+Art. 53
+Modification de limites et division de parcelle
+1
+Lors de l'établissement du verbal de modification ou de division d'une parcelle en zone à bâtir, le ou la géomètre breveté-e s'assure du respect des prescriptions de zones et des règles de construction. A cet effet, il ou elle consulte
+au préalable la commune.
+2
 Lorsqu'un report d'utilisation du sol est prévu en même temps qu'une modification ou une division parcellaire, les propriétaires concernés établissent
 une convention à cet effet. Le ou la géomètre breveté-e soumet cette convention à la commune pour préavis, avec le plan du verbal. Lorsque le préavis de
 la commune est favorable, le ou la géomètre établit le verbal en incluant la réquisition d'inscription de la convention au registre foncier. Il ou elle joint au
 verbal la convention, le plan du verbal et le préavis communal en trois exemplaires. Une fois que le registre foncier a procédé à l'inscription, le ou la géomètre transmet un exemplaire de la convention, muni du plan du verbal et du
 préavis communal, à la préfecture et un autre exemplaire au SeCA.
-2
-
 3.1.2
 
 Ordre des constructions et types d'habitation (art. 124 LATeC)
@@ -1050,23 +1134,22 @@ Sont considérées comme habitations individuelles groupées des constructions j
 Au moins un élément essentiel de chacun de ces logements doit être situé en
 relation directe et de plain-pied, au niveau du terrain naturel ou aménagé,
 avec un espace extérieur d'agrément privé.
-2
-Sont considérés comme éléments essentiels d'un logement:
-a) un séjour;
-b) une salle à manger;
-c) une cuisine;
-d) une chambre.
-
-22
+24
 
 Aménagement du territoire et constructions – R
 
 710.11
 
+Sont considérés comme éléments essentiels d'un logement:
+a) un séjour;
+b) une salle à manger;
+c) une cuisine;
+d) une chambre.
+3
 Pour chacun des logements, un logement complémentaire situé à un autre
 niveau peut être prévu, à la condition que sa surface utile ne dépasse pas la
 moitié de celle du logement principal.
-3
+2
 
 Art. 57
 Définition des types d'habitation – Habitations collectives
@@ -1103,14 +1186,14 @@ La hauteur des murs de soutènement ou de clôture ne peut pas dépasser 1,20
 m dans l'alignement des bornes (annexe 2, figures 2 et 3). Si un mur dépasse
 cette valeur, il doit être reculé d'autant. La hauteur du mur se calcule à partir
 du niveau du terrain naturel en limite de propriété.
-2
-Les dispositions de la loi sur la mobilité relatives aux fonds voisins sont ré servées.
-
-23
+25
 
 Aménagement du territoire et constructions – R
 
 710.11
+
+Les dispositions de la loi sur la mobilité relatives aux fonds voisins sont ré servées.
+2
 
 Art. 61
 Accès des véhicules
@@ -1150,18 +1233,19 @@ Ces places doivent être à l'écart du trafic automobile et bénéficier d'un e
 3
 Le conseil communal peut exiger la création de places de jeux ou de détente
 communes dans les quartiers d'habitations individuelles.
+
+26
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 64
 Matériaux et teintes
 1
 Les matériaux ainsi que les teintes des façades et des toitures doivent être
 choisis de manière à assurer, pour toute construction, l'unité et l'harmonie de
 son aspect architectural et sa bonne insertion dans le site.
-24
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 Art. 65
 Lucarnes
 1
@@ -1197,17 +1281,18 @@ a) les locaux doivent être éclairés naturellement et bénéficier d'une orien
 doit pas dépasser 1,20 m et la vue doit être dégagée horizontalement sur
 une distance de 4 mètres au minimum;
 b) les conditions des articles 69 et suivants sont applicables.
-3bis
-Il peut être fait exception à la règle de l'alinéa 3 let. a, concernant la hau teur des allèges, en cas de transformation d'un bâtiment, si l'aspect architectural ou les contraintes de l'état existant l'imposent.
-4
-Les locaux destinés au travail sont soumis aux prescriptions de la législation
-spéciale en matière de protection des travailleurs et travailleuses.
 
-25
+27
 
 Aménagement du territoire et constructions – R
 
 710.11
+
+Il peut être fait exception à la règle de l'alinéa 3 let. a, concernant la hau teur des allèges, en cas de transformation d'un bâtiment, si l'aspect architectural ou les contraintes de l'état existant l'imposent.
+4
+Les locaux destinés au travail sont soumis aux prescriptions de la législation
+spéciale en matière de protection des travailleurs et travailleuses.
+3bis
 
 Art. 69
 Surface minimale des pièces d'habitation
@@ -1245,7 +1330,13 @@ Ensoleillement, éclairage et aération
 1
 Dans les habitations, les pièces de séjour et les chambres doivent bénéficier
 d'un ensoleillement suffisant.
-2
+
+28
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Dans les locaux d'habitation, la surface d'éclairage des fenêtres ne peut être
 inférieure à un dixième de la surface de la pièce et doit être au minimum de
 1 m².
@@ -1254,11 +1345,7 @@ Si l'aspect architectural ou les contraintes de l'état existant l'imposent, des
 exceptions aux alinéas 1 et 2 peuvent être admises.
 4
 Tout local doit être aéré soit naturellement par une ou plusieurs portes ou fenêtres, soit par un système de ventilation mécanique.
-26
-
-Aménagement du territoire et constructions – R
-
-710.11
+2
 
 Art. 72
 Cuisines et locaux sanitaires
@@ -1295,20 +1382,20 @@ Sont considérés comme des saillies les éléments de bâtiments:
 a) dont la profondeur ne dépasse pas 3 mètres, ou 1,50 m pour les avanttoits, jusqu'à la projection de pied de façade et
 b) dont la longueur, à l'exception de celle des avant-toits, ne dépasse pas le
 tiers de la façade considérée.
-2
-Une saillie ne peut pas empiéter de plus de 1 mètre sur la distance à la li mite.
-Art. 77
-Sous-sol (ch. 6.2 annexe AIHC)
-1
-Est considéré comme un sous-sol le niveau dont le plancher fini de l'étage
-supérieur ne dépasse pas en moyenne 1 mètre par rapport au pied de façade.
-
-27
+29
 
 Aménagement du territoire et constructions – R
 
 710.11
 
+Une saillie ne peut pas empiéter de plus de 1 mètre sur la distance à la li mite.
+2
+
+Art. 77
+Sous-sol (ch. 6.2 annexe AIHC)
+1
+Est considéré comme un sous-sol le niveau dont le plancher fini de l'étage
+supérieur ne dépasse pas en moyenne 1 mètre par rapport au pied de façade.
 Art. 78
 Combles (ch. 6.3 annexe AIHC)
 1
@@ -1344,21 +1431,22 @@ soient suffisantes.
 La transformation d'un bâtiment existant en zone à bâtir n'est pas soumise
 au respect de l'indice fixé pour la zone considérée, à condition toutefois que:
 a) le bâtiment soit indiqué au plan d'affectation des zones;
-b) sa transformation se fasse à l'intérieur du volume originel;
-c) la surface de la parcelle ne permette pas la transformation du bâtiment
-dans son volume originel en respectant l'indice fixe pour la zone considérée;
-d) la transformation tienne compte des caractéristiques particulières d'un
-site bâti, d'une localité, d'un quartier ou d'une rue ainsi que de l'aspect
-du bâtiment à transformer;
-28
+30
 
 Aménagement du territoire et constructions – R
 
 710.11
 
-e)
+b)
+c)
 
-en cas de morcellement de la parcelle, la valeur de l'indice de la zone
+sa transformation se fasse à l'intérieur du volume originel;
+la surface de la parcelle ne permette pas la transformation du bâtiment
+dans son volume originel en respectant l'indice fixe pour la zone considérée;
+d) la transformation tienne compte des caractéristiques particulières d'un
+site bâti, d'une localité, d'un quartier ou d'une rue ainsi que de l'aspect
+du bâtiment à transformer;
+e) en cas de morcellement de la parcelle, la valeur de l'indice de la zone
 soit appliquée pour le bâtiment ainsi que pour les éventuelles nouvelles
 constructions;
 f)
@@ -1389,18 +1477,21 @@ a) la construction ne nuise pas à un ensemble ordonné de bâtiments et soit
 disposée de façon à ne pas entraver la lutte contre le feu;
 b) la plus grande dimension en plan de la partie du bâtiment située à l'extérieur du périmètre d'évolution ne dépasse pas 8 mètres;
 c) les saillies d'avant-toits de cette partie n'excèdent pas 0,60 m;
-d) la hauteur totale de cette partie ne dépasse pas 3,50 m;
-e) la distance entre les parties de bâtiments situées à l'extérieur du périmètre d'évolution soit au minimum de 3,50 m.
-2
-Les constructions souterraines et partiellement souterraines peuvent être érigées jusqu'en limite de propriété. Les prescriptions de la législation spéciale
-sont réservées.
 
-29
+31
 
 Aménagement du territoire et constructions – R
 
 710.11
 
+d)
+e)
+
+la hauteur totale de cette partie ne dépasse pas 3,50 m;
+la distance entre les parties de bâtiments situées à l'extérieur du périmètre d'évolution soit au minimum de 3,50 m.
+2
+Les constructions souterraines et partiellement souterraines peuvent être érigées jusqu'en limite de propriété. Les prescriptions de la législation spéciale
+sont réservées.
 Art. 83
 Distances – augmentées (art. 132 al. 4 LATeC)
 1
@@ -1438,51 +1529,50 @@ Sont soumis à l'obligation d'un permis de construire selon la procédure ordina
 a) la construction de nouveaux bâtiments, les démolitions (sous réserve de
 l'art. 150 al. 1 LATeC), les reconstructions, les agrandissements et les
 surélévations;
-b) les réparations et transformations modifiant la structure du bâtiment, ses
-éléments dignes de protection ou l'affectation des locaux;
 
-30
+32
 
 Aménagement du territoire et constructions – R
 
-c)
+b)
 
 710.11
 
-les changements d'affectation de locaux et les modifications d'installations susceptibles de porter atteinte à l'environnement, notamment les
+les transformations susceptibles de porter atteinte à la stabilité de la
+structure porteuse d'un bâtiment ou à ses éléments dignes de protection;
+c) les changements d'affectation de locaux et les modifications d'installations susceptibles de porter atteinte à l'environnement, notamment les
 nouvelles installations au sens de l'article 2 al. 4 let. a de l'ordonnance
 fédérale du 16 décembre 1985 sur la protection de l'air (OPair), les installations notablement modifiées au sens de l'article 8 al. 2 et 3 de l'ordonnance fédérale du 15 décembre 1986 sur la protection contre le bruit
 (OPB), les installations modifiées au sens de l'article 9 de l'ordonnance
 fédérale du 23 décembre 1999 sur la protection contre le rayonnement
 non ionisant (ORNI), les installations soumises à l'étude d'impact sur
 l'environnement au sens de l'article 10a de la loi fédérale du 7 octobre
-1983 sur la protection de l'environnement (LPE) ainsi que les installations susceptibles de porter atteinte aux eaux;
-d) les installations de chauffage et/ou d'eau chaude sanitaire et les équipements qui leur sont liés, sous réserve de l'article 85 al. 1 let. d;
+1983 sur la protection de l'environnement (LPE) ainsi que les installations susceptibles de porter atteinte aux eaux, sous réserve l'article 85
+al. 1 let. d;
+d) …
 e) …
 f)
-les ouvrages de génie civil tels que remblais, déblais, murs de soutènement d'une hauteur de plus de 1,20 m par rapport au terrain naturel,
-murs et parois paraphones, conduites, canalisations, captages d'eau,
-aménagements de cours d'eau, ainsi que les accès à une route publique;
+les ouvrages de génie civil tels que remblais, déblais, parois paraphones, conduites, canalisations, captages d'eau, aménagements de
+cours d'eau, ainsi que les accès à une route publique;
 g) l'exploitation de gravières, de décharges et de carrières ainsi que toutes
 les installations liées à ces exploitations;
-bis
-g ) l'extraction de matériaux du domaine public des eaux soumise à notice
+gbis) l'extraction de matériaux du domaine public des eaux soumise à notice
 d'impact (art. 58 RCEaux);
 h) les aménagements et installations destinés aux sports ou aux loisirs tels
 que places de sport, patinoires, ports, piscines publiques et plages,
 stands et installations de tir, pistes de motocross, karting, pistes de modèles réduits, installations de fabrication de neige artificielle, aménagements de camping-caravaning;
 i)
 toute installation et tous travaux de nature à modifier de façon sensible
-la configuration du sol ou l'aspect d'un paysage, d'un lieu ou d'un quartier, sous réserve de l'article 85 al. 1 let. a;
+la configuration du sol ou l'aspect d'un paysage, d'un lieu ou d'un quartier;
 j)
 les travaux d'assainissement qui impliquent une intervention sur le sol;
-k) les stations-service et les distributeurs de carburants, les silos et les réservoirs de tout genre;
+k) les stations-service et les distributeurs de carburants, les silos et les réservoirs de tout genre, sous réserve des articles 85 al. 1 let. j et 87 al. 1
+let. e2 ch. 1;
 l)
 les stations émettrices soumises à l'ORNI;
 m) les serres et les tunnels d'exploitation agricole, maraîchère ou horticole
 à caractère permanent.
-
-31
+33
 
 Aménagement du territoire et constructions – R
 
@@ -1492,20 +1582,25 @@ Art. 85
 Obligation de permis – Selon la procédure simplifiée
 1
 Sont soumis à l'obligation d'un permis de construire selon la procédure simplifiée:
-a) les murs de soutènement d'une hauteur maximale de 1,20 m par rapport
-au terrain naturel et les murs de clôture;
-b) les travaux d'entretien, de réparation, de rénovation de façades et de toitures qui modifient sensiblement l'aspect de l'ouvrage;
+a) les murs de soutènement, y compris les mouvements de terre qui sont
+liés à leur réalisation, les murs de clôture ainsi que les clôtures sous réserve de l'article 87 al. 1 let. e2 ch. 3;
+b) les travaux de rénovation de façades et de toitures qui modifient sensiblement l'aspect de l'ouvrage;
+b1) les transformations intérieures qui ne sont pas susceptibles de porter atteinte à la stabilité de la structure porteuse d'un bâtiment;
 c) les changements d'affectation de locaux et les modifications d'installations qui ne nécessitent pas de travaux ni ne sont susceptibles de porter
 atteinte à l'environnement ou aux eaux;
-cbis) les changements d'affectation en résidences secondaires de logements
+bis
+c ) les changements d'affectation en résidences secondaires de logements
 utilisés comme résidences principales ainsi que les modifications prévues par la législation fédérale sur les résidences secondaires (art. 13
 LRS), dans la mesure où cela ne nécessite pas de travaux ni n'est susceptible de porter atteinte à l'environnement ou aux eaux;
-d) les renouvellements de système de chauffage et/ou d'eau chaude sanitaire, y compris les travaux nécessaires qui y sont liés;
-e) les installations sanitaires;
+d) les installations de ventilation, de climatisation et de chauffage, y compris le renouvellement de système de chauffage et/ou d'eau chaude sanitaire, ainsi que les travaux qui y sont liés;
+d1) les infrastructures souterraines servant au raccordement des bâtiments
+au réseau de distribution principal;
+e) …
 f)
 les installations solaires, dans la mesure où elles ne sont pas dispensées
 de permis en vertu du droit fédéral; sont notamment soumises à l'obligation de permis les installations solaires prévues sur des bâtiments situés dans une zone de protection au sens de l'article 59 LATeC ou dans
 un périmètre de protection au sens de l'article 72 al. 1 LATeC;
+f1) les bornes de recharge pour véhicules électriques sous réserve de l'article 87 al.1 let. b1;
 g) les déblais et remblais d'une hauteur maximale de 1,20 m par rapport au
 terrain naturel et dont la surface n'excède pas 500 m²;
 h) les panneaux et autres supports destinés aux réclames, sous réserve de
@@ -1514,19 +1609,21 @@ i)
 les distributeurs automatiques;
 bis
 i ) les emplacements destinés au stationnement de cuisines ambulantes;
-j)
-les autres constructions et installations de peu d'importance qui ne sont
-pas utilisées ni utilisables pour l'habitation et le travail, telles qu'antennes de radio, abris pour petits animaux (poulaillers, clapiers…), garages, couverts à voitures ou places de stationnement, cabanes de jardin,
-couverts, jardins d'hiver non chauffés, biotopes, piscines privées.
-2
-En cas de doute, le conseil communal prend préalablement l'avis du préfet.
 
-32
+34
 
 Aménagement du territoire et constructions – R
 
 710.11
 
+j)
+
+les autres constructions et installations de peu d'importance qui ne sont
+pas utilisées ni utilisables pour l'habitation et le travail, telles qu'antennes de radio, abris pour petits animaux (poulaillers, clapiers...), garages, couverts à voitures ou places de stationnement, cabanes de jardin,
+bûchers, pergolas, couverts, jardins d'hiver non chauffés, biotopes, réservoirs de récupération d'eau de pluie, piscines et serres privées, sous
+réserve de l'article 87 al. 1 let. b et e2 ch. 1 et 2.
+2
+En cas de doute, le conseil communal prend préalablement l'avis du préfet.
 Art. 86
 Obligation de permis – Législation spéciale
 1
@@ -1548,29 +1645,67 @@ Art. 87
 Dispense de permis (art. 135 al. 3 LATeC) – En général
 1
 Ne sont pas soumis à permis de construire:
-a) les travaux d'entretien et de réparation qui ne modifient pas sensiblement l'aspect de l'ouvrage;
-b) les petites installations annexes telles qu'antennes paraboliques, terrasses de jardin non couvertes, cheminées de jardin privées, installations privées de jeux pour enfants, piscines (démontables ou gonflables)
-sans circuit de traitement d'eau non couvertes et non chauffées;
-c) les installations et aménagements des espaces extérieurs ou de jardins
+a) les travaux d'entretien et de réparation ainsi que les travaux de rénovation de façades et de toitures qui ne modifient pas sensiblement l'aspect
+de l'ouvrage;
+b) les petites installations annexes telles qu'antennes paraboliques, terrasses de jardin non couvertes, cheminées de jardin privées, installations privées de jeux pour enfants, ainsi que les piscines à caractère saisonnier, démontées en fin de saison;
+b1) les bornes de recharge pour véhicules électriques en relation avec une
+habitation individuelle au sens des articles 55 et 56;
+
+35
+
+Aménagement du territoire et constructions – R
+
+c)
+
+710.11
+
+les installations et aménagements des espaces extérieurs ou de jardins
 tels qu'escaliers, fontaines, sculptures;
-d) les clôtures;
+c1) les croix sommitales d'une hauteur maximale de 2 mètres;
+d) …
 e) les serres et tunnels d'exploitation maraîchère ou horticole à caractère
 saisonnier démontés à la fin de la saison;
+e1) les constructions et les installations mises en place de manière temporaire à des fins touristiques ou de loisir pour une durée maximale de
+trois mois;
+e2) à l'intérieur de la zone à bâtir:
+1.
+les bûchers, cabanons de jardin, réservoirs de récupération d'eau
+de pluie et serres privées d'une emprise au sol maximale de 6 m²
+et d'une hauteur totale maximale de 2,50 m, pour autant qu'ils
+soient implantés à une distance du fonds voisin correspondant au
+minimum à la moitié de leur hauteur;
+2.
+les pergolas végétalisées de 12 m² au maximum et d'une hauteur
+totale maximale de 2,50 m, pour autant qu'elles soient implantées
+à une distance du fonds voisin correspondant au minimum à la
+moitié de leur hauteur;
+3.
+les clôtures en treillis;
 f)
 les caravanes et mobil-homes implantés dans des zones affectées et
 aménagées à cet effet par le plan d'aménagement local.
+g) les installations solaires aménagées sur des bâtiments situés dans les
+zones d'activités et qui sont soumises à la procédure d'annonce conformément à l'alinéa 3.
 2
 La procédure simplifiée doit toutefois être suivie lorsque les constructions et
-installations énumérées aux lettres a à d se situent dans un secteur faisant
-l'objet d'une mesure de protection et lorsqu'elles sont en relation avec un bâtiment protégé.
-
-33
+installations énumérées aux lettres b à e2 sont situées:
+a) à moins de 20 mètres ou de toute autre distance légalisée, d'une zone riveraine (lac et cours d'eau), de la forêt, d'une réserve naturelle, d'un objet naturel protégé;
+b) à une distance inférieure à celle qui est applicable par rapport à une
+route publique en vertu de la loi du 5 novembre 2021 sur la mobilité;
+c) dans l'espace réservé aux eaux;
+d) dans un secteur faisant l'objet d'une mesure de protection;
+e) dans un périmètre archéologique;
+f)
+dans un corridor à faune;
+g) à proximité d'un bâtiment protégé.
+36
 
 Aménagement du territoire et constructions – R
 
 710.11
 
-Les installations solaires dispensées de permis au sens du droit fédéral
+Les installations solaires dispensées de permis au sens du droit fédéral ainsi
+que celles aménagées sur des bâtiments situés dans les zones d'activités
 doivent être annoncées à la commune trente jours avant le début des travaux.
 Les plans et documents qui doivent être joints à l'annonce sont définis dans
 les directives édictées par la Direction (art. 89 al. 2).
@@ -1614,7 +1749,7 @@ La demande doit également être déposée sous forme papier. Des directives
 4
 Le SeCA requiert les préavis des services et organes intéressés. Il communique ces préavis, ainsi que le sien, au requérant ou à la requérante, à la commune et au préfet.
 
-34
+37
 
 Aménagement du territoire et constructions – R
 
@@ -1635,8 +1770,8 @@ l'application pour la gestion de la procédure de permis de construire.
 La demande doit également être déposée sous forme papier.
 4
 La demande doit contenir toutes les indications et tous les documents nécessaires à son examen, conformément aux directives édictées par la Direction.
-Ces directives précisent également le nombre et le contenu des dossiers sur
-papier.
+Celle-ci veille à ce que les exigences formelles requises pour la procédure
+simplifiée se limitent aux informations indispensables au traitement de la demande. Les directives précisent également le nombre d'exemplaires des dossiers sur papier.
 Art. 89a Saisie des documents
 1
 En principe, la demande, les plans et les annexes sont numérisés par le requérant ou la requérante, ou par la personne mandatée à cet effet.
@@ -1656,7 +1791,7 @@ Lorsqu'un projet contrevient manifestement aux prescriptions de droit public sur
 d'une dérogation qui n'a pas été requise, la commune en avise par écrit le re quérant ou la requérante ou son ou sa mandataire. La procédure est poursuivie lorsque, dans les trente jours dès notification de l'avis, le requérant ou la
 requérante ou son ou sa mandataire informe l'autorité communale du maintien de sa demande. Sinon, la demande est considérée comme retirée.
 
-35
+38
 
 Aménagement du territoire et constructions – R
 
@@ -1706,7 +1841,7 @@ au SeCA dans un délai de vingt jours dès la clôture de l'enquête.
 Le SeCA consulte les services et organes intéressés qui formulent leur préavis dans un délai de trente jours dès réception du dossier. Si la complexité
 particulière ou la non-conformité du projet le justifie, une prolongation de
 quinze jours peut être accordée sur requête.
-36
+39
 
 Aménagement du territoire et constructions – R
 
@@ -1755,7 +1890,7 @@ prévues à l'article 140 LATeC et à l'article 92.
 Lorsqu'il s'agit de modifications secondaires apportées durant la procédure,
 celle-ci peut suivre son cours sans nouvelle mise à l'enquête, dans la mesure
 où ces modifications ne touchent pas le droit des tiers.
-37
+40
 
 Aménagement du territoire et constructions – R
 
@@ -1802,7 +1937,7 @@ de canalisation.
 2
 En cas d'avancement insuffisant des travaux, le ou la bénéficiaire du permis
 peut démontrer par d'autres moyens sa volonté sérieuse de poursuivre sans retard leur exécution.
-38
+41
 
 Aménagement du territoire et constructions – R
 
@@ -1849,7 +1984,7 @@ Le ou la propriétaire peut renoncer en tout temps à la dérogation accordée.
 Si l'action en indemnisation a déjà été ouverte, elle devient caduque, et les
 frais sont mis à la charge du renonçant ou de la renonçante.
 
-39
+42
 
 Aménagement du territoire et constructions – R
 
@@ -1898,7 +2033,7 @@ Les garanties financières doivent prendre la forme de garanties irrévocables,
 payables à la première demande.
 2
 Les services concernés procèdent, en temps opportun, aux contrôles nécessaires en vue de la libération des garanties fournies.
-40
+43
 
 Aménagement du territoire et constructions – R
 
@@ -1946,7 +2081,7 @@ s'assurer le concours d'un tiers qualifié.
 Pour les constructions implantées à la limite de propriété ou à une distance
 égale ou inférieure à la distance légale ou réglementaire, le contrôle du banquetage doit être effectué par un ou une géomètre breveté-e.
 
-41
+44
 
 Aménagement du territoire et constructions – R
 
@@ -1979,6 +2114,21 @@ Art. 113 Inscription au REG
 Les personnes qui ne sont pas encore inscrites dans un registre A ou B du
 REG et qui sont habilitées à déposer des dossiers d'aménagement ou des demandes de permis en vertu de la loi du 9 mai 1983 sur l'aménagement du territoire et les constructions disposent d'un délai de deux ans pour s'inscrire au
 REG afin que leur qualification puisse être reconnue conformément aux articles 5 et 6.
+Art. 113a Droit transitoire – Modification du 12 décembre 2023 – Taxe
+communale
+1
+Pour les mesures d'aménagement approuvées dès le 1er octobre 2023, le canton verse à la commune la part de la taxe sur la plus-value qui lui est dévolue
+si le règlement communal sur la plus-value entre en vigueur avant le 1 er janvier 2026.
+2
+Dès le 1er janvier 2026, la taxe communale sur la plus-value ne peut être
+prélevée que sur les mesures d'aménagement approuvées après l'entrée en vigueur du règlement communal.
+
+45
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Art. 114 Modifications du droit en vigueur
 1
 Les règlements, arrêtés et ordonnances suivants sont modifiés selon les dispositions figurant dans l'annexe modificatrice, qui fait partie intégrante du
@@ -1989,35 +2139,23 @@ règlement du 28 décembre 1981 d'exécution de la loi sur les communes
 2.
 règlement du 17 août 1993 d'exécution de la loi sur la protection des
 biens culturels (RELPBC) (RSF 482.11);
-1)
-
-Annexe modificatrice non reproduite dans le RSF.
-
-42
-
-Aménagement du territoire et constructions – R
-
 3.
-4.
-5.
-6.
-7.
-8.
-9.
-
-710.11
-
 arrêté du 10 avril 1990 relatif à la conservation du patrimoine architectural alpestre (RSF 482.43);
+4.
 règlement du 28 décembre 1965 sur la police du feu et la protection
 contre les éléments naturels (RSF 731.0.11);
+5.
 arrêté du 12 octobre 1917 pour l'exécution de la loi fédérale sur l'utilisation des forces hydrauliques (RSF 773.11);
+6.
 arrêté du 23 juin 1992 d'exécution de dispositions fédérales sur la protection contre les accidents majeurs (RSF 810.14);
+7.
 ordonnance du 2 juillet 2002 sur les études d'impact sur l'environnement et les procédures décisives (OEIEP) (RSF 810.15);
+8.
 règlement du 20 janvier 1998 sur la gestion des déchets (RGD) (RSF
 810.21);
+9.
 règlement du 11 décembre 2001 sur les forêts et la protection contre les
 catastrophes naturelles (RFCN) (RSF 921.11).
-
 Art. 115 Abrogation
 1
 Le règlement du 18 décembre 1984 d'exécution de la loi du 9 mai 1983 sur
@@ -2030,16 +2168,25 @@ ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 Annexe 2:
 Annexe 3:
+1)
 
 Schémas relatifs à l'ordre contigu (art. 54)
 Schémas relatifs aux talus et aux murs (art. 59 et 60)
 Schémas relatifs aux distances réduites (art. 82 al. 1)
 
+Annexe modificatrice non reproduite dans le RSF.
+
+46
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 Approbation
 L'article 44 al. 3 de ce règlement a été approuvé par le Département fédéral
 de justice et police le 03.02.2010.
 
-43
+47
 
 710.11
 
@@ -2201,7 +2348,7 @@ introduit
 modifié
 modifié
 
-44
+48
 
 Entrée en
 vigueur
@@ -2325,6 +2472,45 @@ Elément touché
 20.12.2022
 20.12.2022
 20.12.2022
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
 
 Art. 51e al. 1, a)
 Art. 84 al. 1, d)
@@ -2338,6 +2524,45 @@ Art. 59 al. 1
 Art. 60 al. 2
 Art. 84 al. 1, f)
 Art. 86 al. 1, d)
+Art. 30a
+Section 2.5
+Art. 51bis
+Art. 51ter
+Art. 51a
+Art. 51a al. 1
+Art. 51b
+Art. 51bbis
+Art. 51c
+Art. 51c al. 3
+Art. 51d
+Art. 51d al. 1
+Art. 51e al. 1
+Art. 51i
+Art. 51j
+Art. 51k
+Art. 51l
+Art. 84 al. 1, b)
+Art. 84 al. 1, c)
+Art. 84 al. 1, d)
+Art. 84 al. 1, f)
+Art. 84 al. 1, i)
+Art. 84 al. 1, k)
+Art. 85 al. 1, a)
+Art. 85 al. 1, b)
+Art. 85 al. 1, b1)
+Art. 85 al. 1, d)
+Art. 85 al. 1, d1)
+Art. 85 al. 1, e)
+Art. 85 al. 1, f1)
+Art. 85 al. 1, j)
+Art. 87 al. 1, a)
+Art. 87 al. 1, b)
+Art. 87 al. 1, b1)
+Art. 87 al. 1, c1)
+Art. 87 al. 1, d)
+Art. 87 al. 1, e1)
+Art. 87 al. 1, e2)
+Art. 87 al. 1, g)
 
 Type de
 modification
@@ -2353,6 +2578,47 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+titre modifié
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+
+49
 
 Entrée en
 vigueur
@@ -2368,6 +2634,157 @@ vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Source (ROF depuis 2002)
+2018_113
+2019_095
+2019_095
+2022_032
+2022_129
+2022_129
+2022_147
+2022_147
+2022_147
+2022_147
+2022_147
+2022_147
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+
+710.11
+
+Aménagement du territoire et constructions – R
+Adoption
+
+Elément touché
+
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+
+Art. 87 al. 2
+Art. 87 al. 2, a)
+Art. 87 al. 2, b)
+Art. 87 al. 2, c)
+Art. 87 al. 2, d)
+Art. 87 al. 2, e)
+Art. 87 al. 2, f)
+Art. 87 al. 2, g)
+Art. 87 al. 3
+Art. 89 al. 4
+Art. 113a
+
+Type de
+modification
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+
+Entrée en
+vigueur
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Source (ROF depuis 2002)
 
@@ -2383,42 +2800,42 @@ vigueur
 01.01.2023
 01.01.2018
 01.01.2018
+01.01.2024
 01.01.2018
 01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2018
+01.01.2024
+01.01.2024
 01.01.2019
 01.01.2018
+01.01.2024
+01.01.2024
 01.01.2018
+01.01.2024
+01.01.2024
 01.01.2018
+01.01.2024
+01.01.2024
 01.01.2018
 01.01.2019
-01.01.2019
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2023
-01.01.2018
-01.01.2023
-01.01.2018
-01.01.2018
+01.01.2024
 
 Source (ROF depuis 2002)
 
-2018_113
-2019_095
-2019_095
-2022_032
-2022_129
-2022_129
-2022_147
-2022_147
-2022_147
-2022_147
-2022_147
-2022_147
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
 
 Tableau des modifications – Par article
 Elément touché
@@ -2432,27 +2849,28 @@ Art. 24 al. 2, a)
 Art. 24 al. 2, a)bis
 Art. 25
 Art. 27a
+Art. 30a
 Art. 36
 Section 2.5
+Section 2.5
+Art. 51bis
+Art. 51ter
 Art. 51a
+Art. 51a
+Art. 51a al. 1
 Art. 51a al. 3, b)
 Art. 51b
+Art. 51b
+Art. 51bbis
 Art. 51c
+Art. 51c
+Art. 51c al. 3
 Art. 51d
+Art. 51d
+Art. 51d al. 1
 Art. 51e
 Art. 51e al. 1
-Art. 51e al. 1, a)
-Art. 51f
-Art. 51g
-Art. 51h
-Art. 53
-Art. 56
-Art. 59
-Art. 59 al. 1
-Art. 60
-Art. 60 al. 2
-Art. 63
-Art. 68
+Art. 51e al. 1
 
 Type de
 modification
@@ -2466,25 +2884,26 @@ modifié
 introduit
 modifié
 introduit
-modifié
-introduit
 introduit
 modifié
 introduit
-introduit
-introduit
-introduit
-modifié
 modifié
 introduit
 introduit
 introduit
+titre modifié
 modifié
 modifié
+introduit
+titre modifié
+introduit
+introduit
+titre modifié
 modifié
+introduit
+titre modifié
 modifié
-modifié
-modifié
+introduit
 modifié
 modifié
 
@@ -2499,29 +2918,30 @@ Adoption
 20.12.2022
 11.12.2017
 11.12.2017
+12.12.2023
 11.12.2017
 11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
 11.12.2017
+12.12.2023
+12.12.2023
 04.12.2018
 11.12.2017
+12.12.2023
+12.12.2023
 11.12.2017
+12.12.2023
+12.12.2023
 11.12.2017
+12.12.2023
+12.12.2023
 11.12.2017
 04.12.2018
-04.12.2018
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-20.12.2022
-11.12.2017
-20.12.2022
-11.12.2017
-11.12.2017
+12.12.2023
 
-45
+50
 
 2009_133
 2022_032
@@ -2533,32 +2953,49 @@ Adoption
 2022_147
 2017_114
 2017_114
+2023_119
 2017_114
 2017_114
+2023_119
+2023_119
+2023_119
 2017_114
+2023_119
+2023_119
 2018_113
 2017_114
+2023_119
+2023_119
 2017_114
+2023_119
+2023_119
 2017_114
+2023_119
+2023_119
 2017_114
 2018_113
-2018_113
-2017_114
-2017_114
-2017_114
-2017_114
-2017_114
-2017_114
-2022_147
-2017_114
-2022_147
-2017_114
-2017_114
+2023_119
 
 710.11
 
 Aménagement du territoire et constructions – R
 Elément touché
+Art. 51e al. 1, a)
+Art. 51f
+Art. 51g
+Art. 51h
+Art. 51i
+Art. 51j
+Art. 51k
+Art. 51l
+Art. 53
+Art. 56
+Art. 59
+Art. 59 al. 1
+Art. 60
+Art. 60 al. 2
+Art. 63
+Art. 68
 Art. 72
 Art. 76
 Art. 78
@@ -2571,28 +3008,49 @@ Art. 83
 Art. 83a
 Art. 84
 Art. 84
+Art. 84 al. 1, b)
+Art. 84 al. 1, c)
+Art. 84 al. 1, d)
 Art. 84 al. 1, d)
 Art. 84 al. 1, f)
+Art. 84 al. 1, f)
+Art. 84 al. 1, i)
+Art. 84 al. 1, k)
 Art. 85
 Art. 85
 Art. 85
 Art. 85
+Art. 85 al. 1, a)
+Art. 85 al. 1, b)
+Art. 85 al. 1, b1)
 Art. 85 al. 1, d)
+Art. 85 al. 1, d)
+Art. 85 al. 1, d1)
+Art. 85 al. 1, e)
+Art. 85 al. 1, f1)
+Art. 85 al. 1, j)
 Art. 86 al. 1, d)
 Art. 87
-Art. 87
-Art. 87
-Art. 87a
-Art. 88
-Art. 89
-Art. 89a
-Art. 94
-Art. 95
-Art. 98
 
 Type de
 modification
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2607,6 +3065,7 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -2614,16 +3073,36 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
+introduit
+abrogé
 introduit
 modifié
 modifié
 modifié
 
 Adoption
+04.12.2018
+11.12.2017
+11.12.2017
+11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+11.12.2017
+11.12.2017
+11.12.2017
+20.12.2022
+11.12.2017
+20.12.2022
+11.12.2017
+11.12.2017
 11.12.2017
 11.12.2017
 11.12.2017
@@ -2636,29 +3115,50 @@ Adoption
 11.12.2017
 21.06.2011
 10.12.2014
+12.12.2023
+12.12.2023
 05.11.2019
+12.12.2023
 20.12.2022
+12.12.2023
+12.12.2023
+12.12.2023
 21.06.2011
 10.12.2014
 27.06.2017
 11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
 05.11.2019
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
 20.12.2022
 10.12.2014
-27.06.2017
-12.12.2022
-12.12.2022
-19.06.2017
-19.06.2017
-19.06.2017
-10.12.2014
-27.05.2014
-19.06.2017
 
-46
+51
 
 Entrée en
 vigueur
+01.01.2019
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2023
+01.01.2018
+01.01.2023
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -2671,26 +3171,47 @@ vigueur
 01.01.2018
 01.07.2011
 01.01.2015
+01.01.2024
+01.01.2024
 01.01.2020
+01.01.2024
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 01.07.2011
 01.01.2015
 01.09.2017
 01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2023
 01.01.2015
-01.09.2017
-01.01.2023
-01.01.2023
-01.07.2017
-01.07.2017
-01.07.2017
-01.01.2015
-01.07.2014
-01.07.2017
 
 Source (ROF depuis 2002)
+2018_113
+2017_114
+2017_114
+2017_114
+2023_119
+2023_119
+2023_119
+2023_119
+2017_114
+2017_114
+2017_114
+2022_147
+2017_114
+2022_147
+2017_114
+2017_114
 2017_114
 2017_114
 2017_114
@@ -2703,24 +3224,186 @@ Source (ROF depuis 2002)
 2017_114
 2011_061
 2014_100
+2023_119
+2023_119
 2019_095
+2023_119
 2022_147
+2023_119
+2023_119
+2023_119
 2011_061
 2014_100
 2017_060
 2017_114
+2023_119
+2023_119
+2023_119
 2019_095
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
 2022_147
 2014_100
+
+710.11
+
+Aménagement du territoire et constructions – R
+Elément touché
+Art. 87
+Art. 87
+Art. 87 al. 1, a)
+Art. 87 al. 1, b)
+Art. 87 al. 1, b1)
+Art. 87 al. 1, c1)
+Art. 87 al. 1, d)
+Art. 87 al. 1, e1)
+Art. 87 al. 1, e2)
+Art. 87 al. 1, g)
+Art. 87 al. 2
+Art. 87 al. 2, a)
+Art. 87 al. 2, b)
+Art. 87 al. 2, c)
+Art. 87 al. 2, d)
+Art. 87 al. 2, e)
+Art. 87 al. 2, f)
+Art. 87 al. 2, g)
+Art. 87 al. 3
+Art. 87a
+Art. 88
+Art. 89
+Art. 89 al. 4
+Art. 89a
+Art. 94
+Art. 95
+Art. 98
+Art. 113a
+
+Type de
+modification
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+
+Adoption
+27.06.2017
+12.12.2022
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2022
+19.06.2017
+19.06.2017
+12.12.2023
+19.06.2017
+10.12.2014
+27.05.2014
+19.06.2017
+12.12.2023
+
+52
+
+Entrée en
+vigueur
+01.09.2017
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.07.2017
+01.07.2017
+01.01.2024
+01.07.2017
+01.01.2015
+01.07.2014
+01.07.2017
+01.01.2024
+
+Source (ROF depuis 2002)
 2017_060
 2022_129
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
 2022_129
 2017_054
 2017_054
+2023_119
 2017_054
 2014_100
 2014_052
 2017_054
+2023_119
 
 Aménagement du territoire et constructions – R
 

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224241/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Ausführungsreglement zum Raumplanungs- und Baugesetz
 (RPBR)
-vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2023)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008
@@ -497,6 +497,21 @@ Nötigenfalls kann das BRPA den konsultierten Amtsstellen und Organen
 Fristen setzen.
 2
 Im Rahmen der Schlussprüfung holt das BRPA ebenfalls die nötigen Bewilligungen der zuständigen Behörden gemäss Spezialgesetzgebung ein.
+Art. 30a Befreiung von der Vorprüfung (Art. 77 Abs. 2 RPBG)
+1
+Der Sektor, dem der Abtausch in der Bauzone zugutekommt, muss:
+a) in Fortsetzung der bestehenden rechtmässigen Bauzone liegen;
+b) in einem Sektor liegen, der eine Erschliessungsqualität mit dem öffentlichen Verkehr von mindestens Niveau D aufweist, und
+c) über eine Geschossflächenziffer (Art. 130 Abs. 1 RPBG und Ziff. 8.2
+Anhang IVHB), die im Gemeindebaureglement auf mindestens 1,0 festgelegt ist, oder über reglementarische Bestimmungen verfügen, die eine
+gleichwertige Dichte ermöglichen.
+
+11
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 31
 
 Vernehmlassungsverfahren Richtplandossier (Art. 78 Abs. 3
@@ -507,13 +522,6 @@ Am Schluss der Vernehmlassung hört der Gemeinderat oder eine Delegation des Gem
 Nach Anhörung der Intervenienten nimmt der Gemeinderat zum Ergebnis
 der Vernehmlassung Stellung. Diese Stellungnahme wird dem Dossier zu
 Handen der Direktion beigefügt.
-
-11
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 32
 Behandlung der Einsprachen (Art. 83 RPBG)
 1
@@ -545,8 +553,15 @@ b) er hat als statutarischen Zweck, sich für eine zweckmässige Raumplanung und
 2
 Der Verein ist nur in denjenigen Rechtsgebieten, die nach seinen Statuten
 seit mindestens 20 Jahren zu seinem Zweck gehören, einsprache- und beschwerdebefugt.
+12
+
+710.11
+
+Raumplanungs- und Baugesetz – R
 3
+
 Der Staatsrat legt mit einem Beschluss die Liste dieser Vereine fest.
+
 Art. 34
 Rechtliches Gehör (Art. 86 Abs. 2 RPBG)
 1
@@ -554,15 +569,8 @@ Im Falle von Artikel 86 Abs. 2 RPBG veröffentlicht die Direktion die Elemente, 
 beabsichtigt, im Amtsblatt und macht eine Mitteilung an die betroffene
 Gemeinde. Sie räumt der Gemeinde und den betroffenen Personen eine Frist
 von 30 Tagen ein, ihre allfällige Stellungnahme einzureichen.
-12
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
-Während diesem Zeitraum wird das Dossier mit den Gutachten der angehörten Amtsstellen und Organen und mit dem Gesamtgutachten beim BRPA hinterlegt und kann dort eingesehen werden.
 2
-
+Während diesem Zeitraum wird das Dossier mit den Gutachten der angehörten Amtsstellen und Organen und mit dem Gesamtgutachten beim BRPA hinterlegt und kann dort eingesehen werden.
 Art. 35
 
 Frist zur Annahme und Genehmigung der Pläne und Reglemente
@@ -588,6 +596,13 @@ werden.
 In der Veröffentlichung wird darauf hingewiesen, dass gegen die Punkte des
 Genehmigungsentscheids der Direktion, die unmittelbar beim Kantonsgericht
 anfechtbar sind, bei dieser Behörde Beschwerde geführt werden kann.
+
+13
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 2.4 Baulandumlegung und Grenzbereinigung (Art. 105 ff. RPBG)
 Art. 37
 Vorbereitungsarbeiten (Art. 106 und 107 RPBG)
@@ -598,13 +613,6 @@ wird der Direktion zur Genehmigung unterbreitet.
 2
 Der Gemeinderat übergibt das Vorprojekt zur Umlegung der Oberamtsperson. Diese leitet es an das BRPA weiter, das nach Anhören der zuständigen
 Amtsstellen seine Stellungnahme abgibt.
-
-13
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 38
 Information der Eigentümerschaft
 1
@@ -632,6 +640,13 @@ Mit- und Gesamteigentum werden als Einzeleigentum betrachtet.
 5
 Sobald die Umlegung beschlossen ist, sind alle Massnahmen, die den Wert
 der Grundstücke oder deren Zweckbestimmung verändern oder die Ausführung der Arbeiten erschweren könnten, ohne Zustimmung der Direktion untersagt.
+
+14
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 40
 
 Organisation der Genossenschaft – Im Allgemeinen (Art. 107
@@ -647,18 +662,11 @@ Sie fasst die Beschlüsse mit der Mehrheit der anwesenden Mitglieder.
 Sie wählt die Präsidentin oder den Präsidenten, die Mitglieder des Vorstands, die Sekretärin oder den Sekretär, die Kassierin oder den Kassier sowie die Rechnungsrevisorinnen oder Rechnungsrevisoren. Sie ernennt die
 Schätzungskommission und die Fachpersonen. Die Fachpersonen sind mit
 der Ausarbeitung der Projekte befasst und beaufsichtigen deren Ausführung.
-14
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+5
 Die Statuten regeln die Tätigkeitsbereiche der verschiedenen Genossenschaftsorgane, namentlich die Aufgaben, die Organisation und die Vertretungsart, die Befugnisse der Generalversammlung und des Vorstandes sowie
 die Finanzierungsart der Verwaltungs- und Ausführungskosten.
 6
 Der Gemeinderat ist im Vorstand durch eine Delegierte oder einen Delegierten mit beratender Stimme vertreten.
-5
-
 Art. 41
 Organisation der Genossenschaft – Schätzungskommission
 1
@@ -679,8 +687,15 @@ aufheben oder ändern, soweit dies für die Umlegung oder Erschliessung erforder
 5
 Die Kommission prüft die Einsprachen, die sich aus den öffentlichen Auflagen nach Artikel 109 RPBG ergeben haben, und hört vor dem Entscheid die
 Einsprechenden an.
-6
+15
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Verwirklicht die Genossenschaft die Erschliessungen, so können die Statuten die Kommission mit der Verteilung dieser Kosten auf die Beteiligten betrauen.
+6
+
 Art. 42
 Organisation der Genossenschaft – Fachpersonen
 1
@@ -691,13 +706,6 @@ Den Fachpersonen kommt in der Schätzungskommission nur eine beratende
 Stimme zu.
 3
 Die Eigentümerschaft und Personen mit Interessenverbindungen zur Eigentümerschaft können nicht als Fachpersonen bezeichnet werden.
-
-15
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 43
 
 Organisation der Genossenschaft – Leitung und Aufsicht des Unternehmens
@@ -724,6 +732,13 @@ Die Landabtretung für öffentliche Anlagen und Bauwerke, die nicht überwiegend
 eine Entschädigung. Vorbehalten bleibt der Fall, wo das öffentliche Gemeinwesen Eigentümer des Landes innerhalb des Umlegungsperimeters ist.
 2
 Das für die Erschliessungsanlagen vorbehaltene Land wird der Eigentümerschaft zugeteilt, wenn es nicht sofort vom öffentlichen Gemeinwesen übernommen wird.
+
+16
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 46
 Zuteilungsgrundsätze (Art. 108 Abs. 2 RPBG)
 1
@@ -737,16 +752,8 @@ und Eigentümern zugeteilt, sofern nicht eine Zuteilung als Gesamt- oder Miteige
 Den Betroffenen wird rechtzeitig die Möglichkeit geboten, bezüglich der
 Neuzuteilung ihre Wünsche anzubringen, ohne dass sie eine Zuteilung an
 derselben Stelle verlangen könnten.
-
-16
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
-Besteht zwischen dem eingebrachten und dem zugeteilten Land ein erheblicher Wertunterschied, so wird eine Schätzung und anschliessend eine Zuteilung aufgrund dieser Schätzung vorgenommen.
 4
-
+Besteht zwischen dem eingebrachten und dem zugeteilten Land ein erheblicher Wertunterschied, so wird eine Schätzung und anschliessend eine Zuteilung aufgrund dieser Schätzung vorgenommen.
 Art. 47
 Barausgleich, Entschädigung
 1
@@ -775,6 +782,12 @@ die vorzeitige, vollständige oder teilweise Besitzeinweisung beschliessen.
 2
 Die Besitzeinweisung kann nur dann erfolgen, wenn die Auflageverfahren
 nach Artikel 109 RPBG abgeschlossen sind.
+17
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 50
 
 Genehmigung und Inkrafttreten des neuen Zustands (Art. 109
@@ -786,13 +799,6 @@ Das genehmigte Übergangskataster wird mit dem Antrag, den neuen Zustand einzutr
 3
 Der Grundbuchverwalter oder die Grundbuchverwalterin überträgt nach Artikel 802 ZGB die Pfandrechte, welche die alten Grundstücke belasten, auf
 die neuen Parzellen.
-
-17
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 51
 Angeordnete Umlegung (Art. 110 RPBG)
 1
@@ -805,11 +811,45 @@ gemäss den Artikeln 41 und 42.
 Diese Ernennungen werden der Direktion zur Genehmigung unterbreitet.
 2.5
 
-Kantonaler Mehrwertfonds
+Mehrwertabgabe (Art. 113a ff. RPBG)
 
-Art. 51a Prioritätenordnung
+Art. 51bis Anmerkung (Art. 113abis Abs. 3 RPBG)
 1
-Der kantonale Mehrwertfonds (der Fonds) dient in erster Linie dazu, die Finanzierung aller geschuldeten Entschädigungen wegen materieller Enteignung gemäss Artikel 113c Abs. 2 Bst. a RPBG höchstens bis zu den verfüg baren Beträgen zu decken.
+Die Anmerkung wird auf Antrag der Kantonalen Steuerverwaltung (KSTV),
+mit Einverständnis der Direktion, in folgenden Fällen gelöscht:
+a) nach vollständiger Bezahlung der Mehrwertabgabe;
+b) wenn die Bearbeitung des Dossiers zu dem Schluss führt, dass keine
+Abgabe geschuldet wird.
+Art. 51ter Schätzung des Mehrwertes (Art. 113b Abs. 2b RPBG)
+1
+Als notwendige Ausgaben für die Aufwertung des Grundstücks gemäss Artikel 113b Abs. 2b RPBG gelten:
+a) die Kosten für die Studie zur Erstellung eines obligatorischen Detailbebauungsplans;
+b) die Kosten für die Feinerschliessung;
+c) die Kosten, die notwendig sind, um die Anforderungen von Artikel 3
+der Verordnung über die Sanierung von belasteten Standorten (AltlV)
+erfüllen zu können, mit Ausnahme der Kosten, die für die Überwachung und die Sanierung von belasteten Standorten gemäss der Verordnung über die Abgabe zur Sanierung von Altlasten (VASA) entschädigt
+werden können;
+
+18
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+d)
+
+die Kosten für eine Baulandumlegung und Grenzbereinigung im Sinne
+von Artikel 105 ff. RPBG.
+
+Art. 51a
+
+Prioritätenordnung des kantonalen Mehrwertfonds (Art. 113c
+RPBG)
+1
+Der kantonale Mehrwertfonds dient in erster Linie dazu, die Finanzierung
+aller geschuldeten Entschädigungen wegen materieller Enteignung gemäss
+Artikel 113c Abs. 2 Bst. a RPBG höchstens bis zu den verfügbaren Beträgen
+zu decken.
 2
 Objekte nach Artikel 113c Abs. 2 Bst. b–d RPBG können erst finanziell unterstützt werden, wenn die im Fonds kumulierten Beträge 20 Millionen Franken überstiegen haben.
 3
@@ -822,21 +862,29 @@ b) 20 % für die Finanzierung der regionalen Richtpläne oder deren Revision, de
 c) 10 % für die Finanzierung der Infrastrukturen gemäss Artikel 113c Abs.
 2 Bst. c RPBG;
 d) 10 % für die Finanzierung der weiteren Raumplanungsmassnahmen gemäss Artikel 113c Abs. 2 Bst. d RPBG.
-Art. 51b Einnahmen
+Art. 51b Einnahmen des kantonalen Mehrwertfonds
 1
 Der Fonds wird gespiesen durch:
 a) die gemäss Artikel 113a Abs. 1 und 2 RPBG erhobenen Abgaben;
 b) die Rückerstattungen und -zahlungen der zugewiesenen finanziellen
 Unterstützungen gemäss Artikel 51h;
 c) den Ertrag des Fondsvermögens.
-
-18
+Art. 51bbis Betriebsaufwand
+1
+Im Betriebsaufwand nach Artikel 113c Abs. 2 RPBG sind insbesondere enthalten:
+a) die Personalkosten;
+b) die Kosten für die Informatik;
+c) Mandate für die Schätzung des Verkehrswerts, der für die Berechnung
+des Beitrags nach Artikel 113d Abs. 1b RPBG zu bestimmen ist.
+19
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
-Art. 51c Administrative Verwaltung und Kontrolle des Fonds
+Art. 51c
+
+Administrative Verwaltung und Kontrolle des kantonalen Mehrwertfonds
 1
 Die Direktion trifft alle Entscheide gemäss den Bestimmungen dieses
 Abschnitts.
@@ -858,9 +906,7 @@ g) kontrolliert es laufend die getroffenen finanziellen Verpflichtungen und
 übermittelt der Direktion und der Finanzverwaltung jedes Jahr einen
 Lagebericht über diese finanziellen Verpflichtungen.
 3
-Die kantonale Steuerverwaltung sorgt für die Einzahlung der geschuldeten
-Beträge in den Bodenverbesserungsfonds und in den Mehrwertfonds gemäss
-Artikel 113c Abs. 1 und 2 RPBG.
+Die KSTV sorgt für die Einzahlung der geschuldeten Beträge in den Bodenverbesserungsfonds, in den kantonalen Mehrwertfonds und an die Gemeinden.
 4
 Der Fonds wird in die Bilanz des Staates aufgenommen.
 5
@@ -870,15 +916,14 @@ Staatsrat integriert.
 Die Finanzinspektion überprüft den Fonds periodisch.
 Art. 51d
 
-Entschädigung wegen materieller Enteignung (Art. 113c Abs. 2
-Bst. a RPBG)
+Entschädigung wegen materieller Enteignung durch den kantonalen Mehrwertfonds (Art. 113c Abs. 2 Bst. a RPBG)
 1
 Die den Gemeinden auferlegten Ausgaben im Rahmen der Verfahren für
-materielle Enteignung können nur vom Fonds finanziert werden, wenn den
-zu leistenden Beträgen ein rechtskräftiger definitiver Entscheid zugrunde
-liegt.
-
-19
+materielle Enteignung können nur vom kantonalen Mehrwertfonds finanziert
+werden, wenn den zu leistenden Beträgen ein rechtskräftiger Entscheid der
+Enteignungskommission zugrunde liegt. Die Anwendung von Artikel 113c
+Abs. 2 Bst. a RPBG bleibt vorbehalten.
+20
 
 710.11
 
@@ -903,7 +948,7 @@ Art. 51e
 Raumplanungsmassnahmen (Art. 113c Abs. 2 Bst. b–d RPBG) –
 Grundsätze
 1
-Durch den Fonds können finanziert werden:
+Durch den kantonalen Mehrwertfonds können finanziert werden:
 a) Objekte nach Artikel 113c Abs. 2 Bst. b RPBG, bis zu 30 % der eingesetzten Kosten, aber höchstens 300'000 Franken für die Agglomerationsprogramme, 150'000 Franken für die regionalen Richtpläne oder deren Revision und 50'000 Franken für die anderen regionalen und kommunalen Studien;
 b) Infrastrukturen nach Artikel 113c Abs. 2 Bst. c RPBG, bis zu 10 % der
 eingesetzten Kosten, aber höchstens 100'000 Franken;
@@ -923,7 +968,7 @@ Verfahren
 Die Gesuche um Finanzierung der Objekte nach Artikel 51e müssen jedes
 Jahr vor Ende des ersten Quartals von der Gemeinde oder vom regionalen
 Organ zusammen mit einer Offerte und allen zusätzlichen erforderlichen Dokumenten dem BRPA übermittelt werden. Nach dieser Frist gestellte Gesuche werden im folgenden Jahr behandelt.
-20
+21
 
 710.11
 
@@ -955,6 +1000,50 @@ wird oder falls die damit verbundenen Bedingungen nicht eingehalten werden, kann
 37 und 38 des Subventionsgesetzes vom 17. November 1999 die Rückerstattung des Betrags fordern.
 2
 Artikel 41 des Subventionsgesetzes vom 17. November 1999 gilt für Gesuche um Finanzierung von Raumplanungsmassnahmen nach Artikel 51e sinngemäss.
+Art. 51i
+
+Reglement über die Verwendung der Gemeindeabgabe (Art.
+113c Abs. 5 RPBG)
+1
+Das Gemeindereglement enthält mindestens die folgenden Elemente:
+a) den Satz;
+b) die Verwendung der Abgabe.
+
+22
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+Art. 51j
+
+Kommunikation der Daten (Art.113dbis Abs. 2, 113e, 113ebis
+RPBG)
+1
+Die Grundbuchämter informieren die Direktion und die KSTV über Änderungen der Parzellen, die eine Übertragung der Anmerkung über die Unterstellung unter die Mehrwertabgabe zur Folge haben.
+2
+Das BRPA meldet der KSTV Fälle, die unter die Artikel 113e Abs. 1 Bst. a
+und 113ebis Abs. 2 Bst. a und b RPBG fallen.
+Art. 51k Aufgeschobene Fälligkeit (Art. 113ebis Abs. 2 RPBG)
+1
+Im Fall nach Artikel 113ebis Abs. 2 Bst. a RPBG wird die Zahlung der Abgabe für den gesamten geschuldeten Betrag aufgeschoben, wenn:
+a) die zusätzlichen Flächen, die durch die erteilten Baubewilligungen nach
+der öffentlichen Auflage der Planungsmassnahme gewonnen werden,
+nicht mehr als 20 % der bereits legalisierten Hauptnutzflächen (HNF)
+auf dem betreffenden Grundstück betragen;
+b) die Arbeiten die Sanierung und/oder energetische Verbesserung des Gebäudes betreffen.
+2
+Der Aufschub der Fällgikeit nach Artikel 113ebis Abs. 2 Bst. c RPBG ist
+nicht anwendbar bei gleichzeitiger oder aufeinanderfolgender Veräusserung
+von Stockwerkeigentumsanteilen, die der Veräusserung des gesamten Grundstücks gleichkommt.
+Art. 51l Gesetzliches Pfandrecht (Art. 113g RPBG)
+1
+Bei einer Änderung der Parzelle (z. B. Teilung von Grundstücken) nimmt
+das Grundbuchamt auf Antrag der KSTV die Teilung der Hypothek und die
+notwendigen Entlastungen vor.
+2
+Bei Veräusserung eines gemeinschaftlichen Eigentums und bei teilweiser
+Bezahlung der Abgabe beantragt die KSTV beim Grundbuchamt die Herabsetzung des Hypothekarkapitals.
 3 Bauten
 3.1 Bauvorschriften (Art. 119 ff. RPBG)
 3.1.1
@@ -966,7 +1055,7 @@ Anwendbare Vorschriften und technische Normen
 1
 Die baubewilligungspflichtigen Vorhaben werden in baulicher Hinsicht
 durch das vorliegende Reglement geregelt.
-21
+23
 
 710.11
 
@@ -1009,7 +1098,7 @@ Geschlossene Bauweise (Art. 124 Abs. 2 RPBG)
 Die geschlossene Bauweise wird auf Schemas des Anhangs 1 illustriert. Auf
 diesen sind verschiedene Vorschriften angegeben, die im Reglement zum Zonennutzungsplan oder in einem Detailbebauungsplan festgelegt werden können.
 
-22
+24
 
 710.11
 
@@ -1054,7 +1143,7 @@ angepasst sein. Das fertig gestaltete Gelände muss mit jenem der Nachbarparzell
 2
 Das Gemeindereglement kann besondere Vorschriften vorsehen.
 
-23
+25
 
 710.11
 
@@ -1102,7 +1191,7 @@ festgelegt werden.
 2
 Parkplätze für Projekte nach Artikel 63 Abs. 2 RPBG müssen derart angeordnet werden, dass diese mit einer zweckmässigen und haushälterischen Bodennutzung im Einklang stehen.
 
-24
+26
 
 710.11
 
@@ -1152,7 +1241,7 @@ Treppen, Geländer
 Die Treppen müssen nach den geltenden technischen Vorschriften beschaffen sein.
 1
 
-25
+27
 
 710.11
 
@@ -1199,7 +1288,7 @@ a) bei Einzelwohnhäusern;
 b) bei Umbauten an Gebäuden, bei denen der Zustand es rechtfertigt;
 c) bei gewissen zeitlich beschränkten Wohnungsarten.
 
-26
+28
 
 710.11
 
@@ -1244,7 +1333,7 @@ Art. 74
 1
 Werke, für die Artikel 129 RPBG gilt, müssen entsprechend den anwendbaren technischen Normen für ein behindertengerechtes Bauen konzipiert werden.
 
-27
+29
 
 710.11
 
@@ -1297,7 +1386,7 @@ Die Fussgängerverbindungen, die Fahrrad-, die Fuss- und die Wanderwege
 (Art. 94 Abs. 1 Bst. a, e und Abs. 2 RPBG) werden an die massgebende
 Grundstücksfläche angerechnet (Ziff. 8.1 Anhang IVHB).
 
-28
+30
 
 710.11
 
@@ -1343,7 +1432,7 @@ In Zonen mit offener Bauweise kann das Gemeindereglement auf die Festlegung der 
 2
 In Zonen mit geschlossener Bauweise ist die Überbauungsziffer nicht anwendbar.
 
-29
+31
 
 710.11
 
@@ -1388,7 +1477,7 @@ derjenigen der Spezialgesetzgebung, von höchstens 30 cm für die Sanierung
 von Gebäuden, die mindestens der Klassierung B des GEAK entsprechen,
 gewährt.
 
-30
+32
 
 710.11
 
@@ -1406,44 +1495,44 @@ Bewilligungspflicht – Nach dem ordentlichen Verfahren
 Nach dem ordentlichen Verfahren sind baubewilligungspflichtig:
 a) der Bau neuer Gebäude, der Abbruch (unter Vorbehalt von Artikel 150
 Abs. 1 RPBG), der Wiederaufbau, die Vergrösserung und Aufstockung;
-b) Ausbesserungen und Umbauten, welche die Gebäudestruktur, die schützenswerten Elemente oder die Zweckbestimmung der Räume verändern;
+b) Umbauten, welche die Festigkeit der tragenden Struktur eines Gebäudes
+oder seine schützenswerten Elemente beeinträchtigen könnten;
 c) Nutzungsänderungen von Räumen und die Änderungen von Anlagen,
-die die Umwelt beeinträchtigen könnten, insbesondere neue Anlagen im
-Sinne von Artikel 2 Abs. 4 Bst. a der Luftreinhalte-Verordnung (LRV),
-wesentlich geänderte Anlagen im Sinne von Artikel 8 Abs. 2 und 3 der
-Lärmschutz-Verordnung (LSV), geänderte Anlagen im Sinne von Artikel 9 der Verordnung über den Schutz vor nichtionisierender Strahlung
-(NISV), Anlagen, die der Umweltverträglichkeitsprüfung im Sinne von
-Artikel 10a des Umweltschutzgesetzes vom 7. Oktober 1983 (USG) unterstehen, und wassergefährdende Anlagen;
-d) Heiz- und/oder Warmwasseranlagen und damit verbundene technische
-Anlagen unter Vorbehalt von Artikel 85 Abs. 1 Bst. d;
+welche die Umwelt beeinträchtigen könnten, insbesondere neue Anlagen im Sinne von Artikel 2 Abs. 4 Bst. a der Luftreinhalte-Verordnung
+(LRV), wesentlich geänderte Anlagen im Sinne von Artikel 8 Abs. 2
+und 3 der Lärmschutz-Verordnung (LSV), geänderte Anlagen im Sinne
+von Artikel 9 der Verordnung über den Schutz vor nichtionisierender
+Strahlung (NISV), Anlagen, die der Umweltverträglichkeitsprüfung im
+Sinne von Artikel 10a des Umweltschutzgesetzes vom 7. Oktober 1983
+(USG) unterstehen, und wassergefährdende Anlagen. Vorbehalten
+bleibt Artikel 85 Abs. 1 Bst. d;
+d) …
 e) …
 f)
-Tiefbauwerke, wie Aufschüttungen, Abgrabungen, Stützmauern, die
-höher sind als 1,20 m ab gewachsenem Boden, Lärmschutzmauern und
-–wände, Leitungen, Kanalisationen, Wasserfassungen, der Ausbau von
-Wasserläufen sowie die Zugänge zu einer öffentlichen Strasse;
+Tiefbauwerke, wie Aufschüttungen, Abgrabungen, Lärmschutzwände,
+Leitungen, Kanalisationen, Wasserfassungen, der Ausbau von Wasserläufen und die Zugänge zu einer öffentlichen Strasse;
 g) der Kiesabbau, die Deponien und die Steinbrüche sowie alle Anlagen,
 die mit diesen Installationen zusammenhängen;
-gbis) Materialentnahmen aus öffentlichen Gewässern, für die ein Kurzbericht
+bis
+g ) Materialentnahmen aus öffentlichen Gewässern, für die ein Kurzbericht
 zur Umweltverträglichkeit verfasst werden muss (Art. 58 GewR);
 h) Sport- und Freizeiteinrichtungen, wie Sportplätze, Eisbahnen, Häfen,
 öffentliche Schwimmbäder und Badestrände, Schiessstände und -anlagen, Motocrosspisten, Kartbahnen, Modellbahnen, Kunstschneeanlagen, Camping- und Wohnwagenplätze;
 i)
 alle Anlagen und Arbeiten, welche die Bodenform oder das Bild einer
-Landschaft, eines Ortes oder eines Quartiers merklich verändern. Vorbehalten bleibt Artikel 85 Abs. 1 Bst. a;
-31
+Landschaft, eines Ortes oder eines Quartiers merklich verändern;
+j)
+Sanierungsarbeiten, die mit einer Bodenveränderung verbunden sind;
+k) Tankstellen, Silos und Behälter jeder Art. Vorbehalten bleiben die Artikel 85 Abs. 1 Bst. j und 87 Abs. 1 Bst. e2 Ziff. 1;
+33
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
-j)
-k)
 l)
 m)
 
-Sanierungsarbeiten, die mit einer Bodenveränderung verbunden sind;
-Tankstellen, Silos und Behälter jeder Art;
 Sendeanlagen, die der NISV unterstehen;
 Treibhäuser und Tunnels für die Landwirtschaft, den Gemüse- und Gartenbau, die für den ganzjährigen Betrieb bestimmt sind.
 
@@ -1451,41 +1540,49 @@ Art. 85
 Bewilligungspflicht – Nach dem vereinfachten Verfahren
 1
 Nach dem vereinfachten Verfahren sind baubewilligungspflichtig:
-a) Stützmauern bis zu einer Höhe von 1,20 m ab gewachsenem Boden und
-die Einfriedungsmauern;
-b) Unterhalts-, Ausbesserungs- und Renovationsarbeiten an Dach und
-Fassade, die das Aussehen des Bauwerkes wesentlich verändern;
+a) Stützmauern, einschliesslich der mit ihrer Errichtung verbundenen Erdverschiebungen, Einfriedungsmauern sowie Zäune, unter Vorbehalt von
+Artikel 87 Abs. 1 Bst. e2 Ziff. 3;
+b) Renovationsarbeiten an Dach und Fassade, die das Aussehen des Bauwerkes wesentlich verändern;
+b1) Umbauten im Innern, welche die Festigkeit der tragenden Struktur eines
+Gebäudes nicht beeinträchtigen können;
 c) Nutzungsänderungen und Anlageänderungen, die weder Arbeiten erfordern noch die Umwelt oder Gewässer beeinträchtigen;
-bis
-c ) Umnutzungen zu Zweitwohnzwecken von bisher zu Erstwohnzwecken
+cbis) Umnutzungen zu Zweitwohnzwecken von bisher zu Erstwohnzwecken
 genutzten Wohnungen sowie Änderungen nach der Bundesgesetzgebung über Zweitwohnungen (Art. 13 ZWG), soweit diese weder Arbeiten erfordern noch die Umwelt oder die Gewässer beeinträchtigen;
-d) der Ersatz von Heiz- und Warmwassersystemen, einschliesslich der damit verbundenen Arbeiten;
-e) Sanitäranlagen;
+d) Lüftungs-, Klima- und Heizungsanlagen, einschliesslich der Ersatz von
+Heizungs- und/oder Warmwassersystemen, sowie die damit verbundenen Arbeiten;
+d1) unterirdische Leitungen, die dem Anschluss von Gebäuden an das
+Hauptverteilungsnetz dienen;
+e) …
 f)
 Solaranlagen, sofern sie nicht gemäss dem Bundesrecht bewilligungsfrei sind; insbesondere sind Solaranlagen auf Bauten, die sich in der
 Schutzzone gemäss Artikel 59 RPBG oder in einem Schutzperimeter
 gemäss Artikel 72 Abs. 1 RPBG befinden, der Baubewilligungspflicht
 unterstellt;
+f1) Ladestationen für Elektrofahrzeuge unter Vorbehalt von Artikel 87 Abs.
+1 Bst. b1;
 g) Abgrabungen und Aufschüttungen bis zu einer maximalen Höhe von
 1,20 m ab gewachsenem Boden und deren Fläche 500 m² nicht überschreitet;
 h) Tafeln und andere Reklameträger unter Vorbehalt von Artikel 84 Bst. i;
 i)
 Automaten;
-ibis) die Standorte für das Aufstellen mobiler Küchen;
-j)
-die übrigen geringfügigen Bauten und Anlagen, die nicht zu Wohn- und
-Arbeitszwecken genutzt werden und auch nicht als solche nutzbar sind,
-wie Radioantennen, Hütten für Kleintiere (Hühnerställe, Kaninchenställe…), Garagen, Autounterstände oder Parkplätze, Gartenhäuser, unbeheizte Wintergärten, Biotope, private Schwimmbäder.
-
-32
+bis
+i ) die Standorte für das Aufstellen mobiler Küchen;
+34
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
-Im Zweifelsfalle holt der Gemeinderat vorher das Gutachten der Oberamtsperson ein.
-2
+j)
 
+die übrigen geringfügigen Bauten und Anlagen, die nicht zu Wohn- und
+Arbeitszwecken genutzt werden und auch nicht als solche nutzbar sind,
+wie Radioantennen, Hütten für Kleintiere (Hühnerställe, Kaninchenställe …), Garagen, Autounterstände oder Parkplätze, Gartenhäuser, Holzschuppen, Pergolen, Unterstände, unbeheizte Wintergärten, Biotope,
+Behälter für die Sammlung von Regenwasser, private Schwimmbäder
+und Gewächshäuser. Vorbehalten bleibt Artikel 87 Abs. 1 Bst. b und e2
+Ziff. 1 und 2.
+2
+Im Zweifelsfalle holt der Gemeinderat vorher das Gutachten der Oberamtsperson ein.
 Art. 86
 Bewilligungspflicht – Spezialgesetzgebung
 1
@@ -1507,33 +1604,65 @@ Befreiung von der Bewilligung (Art. 135 Abs. 3 RPBG) – Im
 Allgemeinen
 1
 Keine Baubewilligung ist nötig für:
-a) Unterhalts- und Ausbesserungsarbeiten, die weder das Aussehen und
-die Struktur des Bauwerkes noch die Zweckbestimmung der Räume
-wesentlich verändern;
-b) kleinere Nebenanlagen wie Parabolantennen, nicht überdachte Gartenterrassen, private Gartenkamine, private Kinderspielplätze, Schwimmbäder (zerlegbar oder aufblasbar) ohne Wasseraufbereitungssystem, die
-nicht überdeckt und nicht beheizt sind;
-c) Garten- und Aussenraumgestaltungen oder Anlagen wie Treppen, Brunnen, Skulpturen;
-d) Einfriedungen;
-e) Treibhäuser und Tunnels für den Gemüse- und Gartenbau mit saisonalem Charakter und die am Ende der Saison wieder abgebaut werden;
-f)
-Wohnwagen und Mobilheime in den von der Ortsplanung dafür vorgesehenen Zonen.
-33
+a) Unterhalts- und Ausbesserungsarbeiten sowie Renovationsarbeiten an
+Dach und Fassade, die das Aussehen des Bauwerkes nicht wesentlich
+verändern;
+b) kleinere Nebenanlagen wie Parabolantennen, nicht überdachte Gartenterrassen, private Gartenkamine, private Kinderspielplätze und
+Schwimmbäder mit saisonalem Charakter, die bei Saisonende wieder
+abgebaut werden;
+35
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
+b1) Ladestationen für Elektrofahrzeuge in Zusammenhang mit einem Einzelwohnhaus gemäss Artikel 55 und 56;
+c) Garten- und Aussenraumgestaltungen oder Anlagen wie Treppen, Brunnen, Skulpturen;
+c1) Gipfelkreuze mit einer maximalen Höhe von 2 Meter;
+d) …
+e) Treibhäuser und Tunnels für den Gemüse- und Gartenbau mit saisonalem Charakter und die am Ende der Saison wieder abgebaut werden;
+e1) Bauten und Anlagen, die vorübergehend für einen Zeitraum von höchstens drei Monaten zu touristischen oder Freizeitzwecken errichtet werden;
+e2) innerhalb der Bauzone:
+1.
+Holzschuppen, Gartenhäuser, Behälter für die Sammlung von Regenwasser und private Gewächshäuser mit einer maximalen
+Grundfläche von 6 m² und einer maximalen Gesamthöhe von 2,50
+m, sofern sie in einem Abstand zum Nachbargrundstück errichtet
+werden, der mindestens der Hälfte ihrer Höhe entspricht;
+2.
+begrünte Pergolen von 12 m² und einer maximalen Gesamthöhe
+von 2,50 m, sofern sie in einem Abstand zum Nachbargrundstück
+errichtet werden, der mindestens der Hälfte ihrer Höhe entspricht;
+3.
+Flecht- und Gitterzäune;
+f)
+Wohnwagen und Mobilheime in den von der Ortsplanung dafür vorgesehenen Zonen.
+g) Solaranlagen auf Gebäuden in Arbeitszonen, die gemäss Absatz 3 dem
+Meldeverfahren unterliegen.
+2
 Das vereinfachte Verfahren ist indessen anwendbar, wenn sich die in den
-Buchstaben a bis d aufgezählten Bauten und Anlagen in einer Schutzzone befinden oder in Verbindung stehen zu einem geschützten Gebäude.
+Buchstaben b–e2 aufgezählten Bauten und Anlagen an folgender Lage befinden:
+a) in einer Entfernung von weniger als 20 Meter oder jeder anderen rechtmässigen Distanz von einer Uferzone (See und Wasserläufe), vom
+Wald, von einem Naturschutzgebiet, von einem geschützten Naturobjekt;
+b) in einem geringeren Abstand gegenüber einer öffentlichen Strasse als
+jenem, der gemäss dem Mobilitätsgesetz vom 5. November 2021 anwendbar ist;
+c) im Gewässerraum;
+d) in einem Gebiet, das Gegenstand einer Schutzmassnahme bildet;
+e) in einem archäologischen Perimeter;
+36
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+f)
+in einem Wildtierkorridor;
+g) in der Nähe eines geschützten Gebäudes.
 3
-Bewilligungsfreie Solaranlagen nach dem Bundesrecht müssen dreissig
-Tage vor Baubeginn der Gemeinde gemeldet werden. Welche Pläne und Unterlagen der Meldung beigelegt werden müssen, wird in den Richtlinien der
-Direktion (Art. 89 Abs. 2) festgelegt.
+Bewilligungsfreie Solaranlagen nach dem Bundesrecht und solche auf Gebäuden in Arbeitszonen müssen dreissig Tage vor Baubeginn der Gemeinde
+gemeldet werden. Welche Pläne und Unterlagen der Meldung beigelegt werden müssen, wird in den Richtlinien der Direktion (Art. 89 Abs. 2) festgelegt.
 4
 Umnutzungen nach der Bundesgesetzgebung über Zweitwohnungen (Art. 7
 ZWV) müssen innerhalb von 30 Tagen ab Wohnungsbezug der Oberamtsperson schriftlich gemeldet werden. Die Oberamtsperson informiert das Grundbuchamt von Amtes wegen über die Umnutzung, damit dieses die Anmerkung ändern kann.
-2
-
 Art. 87a
 
 Befreiung von der Bewilligung (Art. 135 Abs. 3 RPBG) – Mobilfunk
@@ -1563,7 +1692,7 @@ Sämtliche Bestandteile des Gesuchs müssen elektronisch erfasst und mit
 Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
 3
 Das Gesuch muss ebenfalls in Papierform eingereicht werden. Die Direktion legt in einer Richtlinie die Anzahl der in Papierform einzureichenden Dossiers fest.
-34
+37
 
 710.11
 
@@ -1586,8 +1715,9 @@ Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
 3
 Das Gesuch muss ebenfalls in Papierform eingereicht werden.
 4
-Im Gesuch müssen sämtliche zur Prüfung erforderlichen Angaben und Dokumente gemäss den Richtlinien der Direktion enthalten sein. In diesen
-Richtlinien wird die Anzahl der in Papierform einzureichenden Dossiers festgelegt.
+Im Gesuch müssen sämtliche zur Prüfung erforderlichen Angaben und Dokumente gemäss den Richtlinien der Direktion enthalten sein. Diese stellt sicher, dass sich die Formerfordernisse für das vereinfachte Verfahren auf die
+Angaben beschränken, die für die Bearbeitung des Gesuchs erforderlich sind.
+In diesen Richtlinien wird auch die Anzahl der in Papierform einzureichenden Dossiers festgelegt.
 Art. 89a Erfassung der Dokumente
 1
 Grundsätzlich wird das Gesuch mit den Plänen und Anhängen von der Gesuchstellerin oder vom Gesuchsteller oder von der Person, die sie oder ihn
@@ -1605,7 +1735,7 @@ Falls sie einen Formmangel feststellt, schickt sie der Gesuchstellerin oder
 dem Gesuchsteller das Gesuch zur Verbesserung zurück. Auf ein zweites mit
 Formmängeln behaftetes Gesuch tritt sie nicht ein.
 
-35
+38
 
 710.11
 
@@ -1651,7 +1781,7 @@ Einsprache (Art. 140 Abs. 3 RPBG)
 1
 Wird eine Einsprache eingereicht, so informiert die Gemeinde die Gesuchstellerin oder den Gesuchsteller darüber und leitet ihr oder ihm eine Kopie
 der Einsprache zu.
-36
+39
 
 710.11
 
@@ -1698,7 +1828,7 @@ Entscheide
 Die zuständige Baubewilligungsbehörde entscheidet unverzüglich über das
 Gesuch und behält die Entschädigung Dritter und die zivilrechtlichen Streitigkeiten dem Gericht vor. Sie befindet in einem gesonderten Entscheid über
 die unerledigten Einsprachen.
-37
+40
 
 710.11
 
@@ -1746,7 +1876,7 @@ wurde keine Einsprache eingereicht.
 d) Im Rahmen des ordentlichen Verfahrens wurde das Dossier dem BRPA
 übermittelt. Das BRPA und die Gemeinde werden vorgängig angehört.
 
-38
+41
 
 710.11
 
@@ -1790,7 +1920,7 @@ einen begründeten Entscheid über das Abweichungsgesuch. Sie teilt ihn der
 Gesuchstellerin oder dem Gesuchsteller, den allfälligen Einsprechenden und
 gegebenenfalls der Gemeinde unter Angabe des Rechtsweges und der Beschwerdefrist mit.
 
-39
+42
 
 710.11
 
@@ -1837,7 +1967,7 @@ Art. 105 Einreichung des Bewilligungsgesuchs
 1
 Das Abbaubewilligungsgesuch muss von der Betreiberin oder vom Betreiber eingereicht werden.
 
-40
+43
 
 710.11
 
@@ -1882,7 +2012,7 @@ werden kann;
 e) die zugelassenen Materialarten;
 f)
 die eingesetzten Mittel zur Kontrolle der Materialien und deren Herkunft.
-41
+44
 
 710.11
 
@@ -1922,7 +2052,7 @@ jederzeit zum Betreten der Baustelle berechtigt; auf Verlangen muss die Bauherrs
 Nach Abschluss der Bauarbeiten hat die Bauherrschaft das Gelände innert
 nützlicher Frist instand zu stellen.
 
-42
+45
 
 710.11
 
@@ -1953,6 +2083,20 @@ und kraft des Raumplanungs- und Baugesetzes vom 9. Mai 1983 befähigt
 sind, Planungsdossiers oder Baubewilligungsgesuche einzureichen, haben
 sich innert einer Frist von zwei Jahren einzutragen, damit ihre Befähigung
 gemäss den Artikeln 5 und 6 anerkannt werden kann.
+Art. 113a Übergangsrecht – Änderung vom 12. Dezember 2023 – Gemeindeabgabe
+1
+Für Planungsmassnahmen, die ab dem 1. Oktober 2023 genehmigt werden,
+überweist der Kanton der Gemeinde den Anteil der Mehrwertabgabe, der ihr
+zusteht, wenn das Gemeindereglement vor dem 1. Januar 2026 in Kraft tritt.
+2
+Ab dem 1. Januar 2026 kann die Gemeindeabgabe nur auf Planungsmassnahmen erhoben werden, die nach dem Inkrafttreten des Gemeindereglements genehmigt werden.
+
+46
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 114 Änderung geltenden Rechts
 1
 Folgende Reglemente, Beschlüsse und Verordnungen werden gemäss den
@@ -1969,32 +2113,20 @@ der Alpen (SGF 482.43);
 4.
 Verordnung vom 28. Dezember 1965 betreffend die Feuerpolizei und
 den Schutz gegen Elementarschäden (SGF 731.0.11);
-1)
-
-Anhang mit den Änderungen in der SGF nicht wiedergegeben.
-
-43
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 5.
-6.
-7.
-8.
-9.
-
 Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über die
 Nutzbarmachung der Wasserkräfte (SGF 773.11);
+6.
 Ausführungsbeschluss vom 23. Juni 1992 zur Störfallverordnung des
 Bundes (SGF 810.14);
+7.
 Verordnung vom 2. Juli 2002 über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren (UVPVV) (SGF 810.15);
+8.
 Reglement vom 20. Januar 1998 über die Abfallbewirtschaftung (ABR)
 (SGF 810.21);
+9.
 Reglement vom 11. Dezember 2001 über den Wald und den Schutz vor
 Naturereignissen (WSR) (SGF 921.11).
-
 Art. 115 Aufhebung bisherigen Recht
 1
 Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird aufgehoben.
@@ -2006,16 +2138,25 @@ ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 Anhang 2:
 Anhang 3:
+1)
 
 Schemas über die geschlossene Bauweise (Art. 54)
 Schemas über die Böschungen und die Mauern (art. 59 und 60)
 Schemas über die verringerten Abstände (Art. 82 Abs. 1)
 
+Anhang mit den Änderungen in der SGF nicht wiedergegeben.
+
+47
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Genehmigung
 Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und
 Polizeidepartement am 03.02.2010 genehmigt worden.
 
-44
+48
 
 710.11
 
@@ -2177,7 +2318,7 @@ geändert
 geändert
 geändert
 
-45
+49
 
 Inkrafttreten
 01.01.2010
@@ -2298,6 +2439,47 @@ Beschluss
 20.12.2022
 20.12.2022
 20.12.2022
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
 
 Berührtes Element
 Art. 84 Abs. 1, d)
@@ -2311,6 +2493,47 @@ Art. 59 Abs. 1
 Art. 60 Abs. 2
 Art. 84 Abs. 1, f)
 Art. 86 Abs. 1, d)
+Art. 30a
+Abschnitt 2.5
+Art. 51bis
+Art. 51ter
+Art. 51a
+Art. 51a Abs. 1
+Art. 51b
+Art. 51bbis
+Art. 51c
+Art. 51c Abs. 3
+Art. 51d
+Art. 51d Abs. 1
+Art. 51e Abs. 1
+Art. 51i
+Art. 51j
+Art. 51k
+Art. 51l
+Art. 84 Abs. 1, b)
+Art. 84 Abs. 1, c)
+Art. 84 Abs. 1, d)
+Art. 84 Abs. 1, f)
+Art. 84 Abs. 1, i)
+Art. 84 Abs. 1, k)
+Art. 85 Abs. 1, a)
+Art. 85 Abs. 1, b)
+Art. 85 Abs. 1, b1)
+Art. 85 Abs. 1, d)
+Art. 85 Abs. 1, d1)
+Art. 85 Abs. 1, e)
+Art. 85 Abs. 1, f1)
+Art. 85 Abs. 1, j)
+Art. 87 Abs. 1, a)
+Art. 87 Abs. 1, b)
+Art. 87 Abs. 1, b1)
+Art. 87 Abs. 1, c1)
+Art. 87 Abs. 1, d)
+Art. 87 Abs. 1, e1)
+Art. 87 Abs. 1, e2)
+Art. 87 Abs. 1, g)
+Art. 87 Abs. 2
+Art. 87 Abs. 2, a)
 
 Änderungstyp
 geändert
@@ -2324,6 +2547,49 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+50
 
 Inkrafttreten
 01.01.2020
@@ -2337,6 +2603,47 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle (ASF seit 2002)
 2019_095
@@ -2350,6 +2657,105 @@ Quelle (ASF seit 2002)
 2022_147
 2022_147
 2022_147
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+Beschluss
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+
+Berührtes Element
+Art. 87 Abs. 2, b)
+Art. 87 Abs. 2, c)
+Art. 87 Abs. 2, d)
+Art. 87 Abs. 2, e)
+Art. 87 Abs. 2, f)
+Art. 87 Abs. 2, g)
+Art. 87 Abs. 3
+Art. 89 Abs. 4
+Art. 113a
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Quelle (ASF seit 2002)
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
 
 Inkrafttreten
 01.01.2010
@@ -2362,27 +2768,29 @@ Inkrafttreten
 01.01.2023
 01.01.2018
 01.01.2018
+01.01.2024
 01.01.2018
 01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2018
+01.01.2024
+01.01.2024
 01.01.2019
 01.01.2018
+01.01.2024
+01.01.2024
 01.01.2018
+01.01.2024
+01.01.2024
 01.01.2018
+01.01.2024
+01.01.2024
 01.01.2018
 01.01.2019
+01.01.2024
 01.01.2019
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2023
-01.01.2018
-01.01.2023
-01.01.2018
-01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -2398,27 +2806,29 @@ Quelle (ASF seit 2002)
 2022_147
 2017_114
 2017_114
+2023_119
 2017_114
 2017_114
+2023_119
+2023_119
+2023_119
 2017_114
+2023_119
+2023_119
 2018_113
 2017_114
+2023_119
+2023_119
 2017_114
+2023_119
+2023_119
 2017_114
+2023_119
+2023_119
 2017_114
 2018_113
+2023_119
 2018_113
-2017_114
-2017_114
-2017_114
-2017_114
-2017_114
-2017_114
-2022_147
-2017_114
-2022_147
-2017_114
-2017_114
 2017_114
 2017_114
 2017_114
@@ -2435,30 +2845,32 @@ Art. 24 Abs. 2, a)
 Art. 24 Abs. 2, a)bis
 Art. 25
 Art. 27a
+Art. 30a
 Art. 36
 Abschnitt 2.5
+Abschnitt 2.5
+Art. 51bis
+Art. 51ter
 Art. 51a
+Art. 51a
+Art. 51a Abs. 1
 Art. 51a Abs. 3, b)
 Art. 51b
+Art. 51b
+Art. 51bbis
 Art. 51c
+Art. 51c
+Art. 51c Abs. 3
 Art. 51d
+Art. 51d
+Art. 51d Abs. 1
 Art. 51e
+Art. 51e Abs. 1
 Art. 51e Abs. 1
 Art. 51e Abs. 1, a)
 Art. 51f
 Art. 51g
 Art. 51h
-Art. 53
-Art. 56
-Art. 59
-Art. 59 Abs. 1
-Art. 60
-Art. 60 Abs. 2
-Art. 63
-Art. 68
-Art. 72
-Art. 76
-Art. 78
 
 Änderungstyp
 Grunderlass
@@ -2471,30 +2883,32 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 01.12.2009
@@ -2507,37 +2921,54 @@ Beschluss
 20.12.2022
 11.12.2017
 11.12.2017
+12.12.2023
 11.12.2017
 11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
 11.12.2017
+12.12.2023
+12.12.2023
 04.12.2018
 11.12.2017
+12.12.2023
+12.12.2023
 11.12.2017
+12.12.2023
+12.12.2023
 11.12.2017
+12.12.2023
+12.12.2023
 11.12.2017
 04.12.2018
+12.12.2023
 04.12.2018
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-20.12.2022
-11.12.2017
-20.12.2022
-11.12.2017
-11.12.2017
 11.12.2017
 11.12.2017
 11.12.2017
 
-46
+51
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 Berührtes Element
+Art. 51i
+Art. 51j
+Art. 51k
+Art. 51l
+Art. 53
+Art. 56
+Art. 59
+Art. 59 Abs. 1
+Art. 60
+Art. 60 Abs. 2
+Art. 63
+Art. 68
+Art. 72
+Art. 76
+Art. 78
 Art. 79
 Art. 79a
 Art. 80
@@ -2547,26 +2978,51 @@ Art. 83
 Art. 83a
 Art. 84
 Art. 84
+Art. 84 Abs. 1, b)
+Art. 84 Abs. 1, c)
+Art. 84 Abs. 1, d)
 Art. 84 Abs. 1, d)
 Art. 84 Abs. 1, f)
+Art. 84 Abs. 1, f)
+Art. 84 Abs. 1, i)
+Art. 84 Abs. 1, k)
 Art. 85
 Art. 85
 Art. 85
 Art. 85
+Art. 85 Abs. 1, a)
+Art. 85 Abs. 1, b)
+Art. 85 Abs. 1, b1)
 Art. 85 Abs. 1, d)
+Art. 85 Abs. 1, d)
+Art. 85 Abs. 1, d1)
+Art. 85 Abs. 1, e)
+Art. 85 Abs. 1, f1)
+Art. 85 Abs. 1, j)
 Art. 86 Abs. 1, d)
 Art. 87
 Art. 87
 Art. 87
-Art. 87a
-Art. 88
-Art. 89
-Art. 89a
-Art. 94
-Art. 95
-Art. 98
+Art. 87 Abs. 1, a)
+Art. 87 Abs. 1, b)
+Art. 87 Abs. 1, b1)
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -2579,23 +3035,48 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
 geändert
 Titel geändert
-eingefügt
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 
 Beschluss
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+11.12.2017
+11.12.2017
+11.12.2017
+20.12.2022
+11.12.2017
+20.12.2022
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
 11.12.2017
 11.12.2017
 03.02.2015
@@ -2605,28 +3086,53 @@ Beschluss
 11.12.2017
 21.06.2011
 10.12.2014
+12.12.2023
+12.12.2023
 05.11.2019
+12.12.2023
 20.12.2022
+12.12.2023
+12.12.2023
+12.12.2023
 21.06.2011
 10.12.2014
 27.06.2017
 11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
 05.11.2019
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
 20.12.2022
 10.12.2014
 27.06.2017
 12.12.2022
-12.12.2022
-19.06.2017
-19.06.2017
-19.06.2017
-10.12.2014
-27.05.2014
-19.06.2017
+12.12.2023
+12.12.2023
+12.12.2023
 
-47
+52
 
 Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2023
+01.01.2018
+01.01.2023
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2015
@@ -2636,26 +3142,51 @@ Inkrafttreten
 01.01.2018
 01.07.2011
 01.01.2015
+01.01.2024
+01.01.2024
 01.01.2020
+01.01.2024
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 01.07.2011
 01.01.2015
 01.09.2017
 01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2023
 01.01.2015
 01.09.2017
 01.01.2023
-01.01.2023
-01.07.2017
-01.07.2017
-01.07.2017
-01.01.2015
-01.07.2014
-01.07.2017
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle (ASF seit 2002)
+2023_119
+2023_119
+2023_119
+2023_119
+2017_114
+2017_114
+2017_114
+2022_147
+2017_114
+2022_147
+2017_114
+2017_114
+2017_114
+2017_114
+2017_114
 2017_114
 2017_114
 2015_011
@@ -2665,24 +3196,164 @@ Quelle (ASF seit 2002)
 2017_114
 2011_061
 2014_100
+2023_119
+2023_119
 2019_095
+2023_119
 2022_147
+2023_119
+2023_119
+2023_119
 2011_061
 2014_100
 2017_060
 2017_114
+2023_119
+2023_119
+2023_119
 2019_095
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
 2022_147
 2014_100
 2017_060
 2022_129
+2023_119
+2023_119
+2023_119
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+Berührtes Element
+Art. 87 Abs. 1, c1)
+Art. 87 Abs. 1, d)
+Art. 87 Abs. 1, e1)
+Art. 87 Abs. 1, e2)
+Art. 87 Abs. 1, g)
+Art. 87 Abs. 2
+Art. 87 Abs. 2, a)
+Art. 87 Abs. 2, b)
+Art. 87 Abs. 2, c)
+Art. 87 Abs. 2, d)
+Art. 87 Abs. 2, e)
+Art. 87 Abs. 2, f)
+Art. 87 Abs. 2, g)
+Art. 87 Abs. 3
+Art. 87a
+Art. 88
+Art. 89
+Art. 89 Abs. 4
+Art. 89a
+Art. 94
+Art. 95
+Art. 98
+Art. 113a
+
+Änderungstyp
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+Beschluss
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2022
+19.06.2017
+19.06.2017
+12.12.2023
+19.06.2017
+10.12.2014
+27.05.2014
+19.06.2017
+12.12.2023
+
+53
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.07.2017
+01.07.2017
+01.01.2024
+01.07.2017
+01.01.2015
+01.07.2014
+01.07.2017
+01.01.2024
+
+Quelle (ASF seit 2002)
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
+2023_119
 2022_129
 2017_054
 2017_054
+2023_119
 2017_054
 2014_100
 2014_052
 2017_054
+2023_119
 
 710.11
 
