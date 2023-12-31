@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2023-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3226/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la protection de l'enfant et de l'adulte
 
 (OPEA)
 
-du 28.09.2022 (état 01.07.2023)
+du 28.09.2022 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -213,6 +213,42 @@ ordonne:
 
 <sup>3</sup> L’APEA consigne par écrit le résultat de ses délibérations, sous forme succincte.
 
+###### Art. 21a \* Obligation de communiquer
+
+<sup>1</sup> L’APEA communique sa décision concernant l’instauration, la modification ou la levée d’une mesure de protection de l’enfant et de l’adulte aux autorités prévues à l’article 449c CC.
+
+###### Art. 21b \* Information aux tiers
+
+<sup>1</sup> L’APEA, compétente à raison du lieu, peut communiquer à une personne (ci-après: le demandeur) qui a rendu vraisemblable son intérêt si une personne déterminée fait l’objet d’une mesure de protection de l'enfant et de l'adulte ou d’un mandat d’inaptitude et quels en sont les effets.
+
+<sup>2</sup> Le demandeur a un intérêt vraisemblable à la transmission de l’information notamment si sa demande a un lien direct avec la conclusion ou l’exécution d’un acte juridique qui n’a pas trait uniquement à une affaire mineure se rapportant à la vie.
+
+###### Art. 21c \* Forme de la demande d'information
+
+<sup>1</sup> La demande peut être adressée à l’APEA par écrit ou par voie électronique.
+
+<sup>2</sup> Si le demandeur souhaite une information concernant autrui, il doit:
+
+- a) indiquer son identité et fournir la copie d’un document d’identité officiel ou un extrait du registre du commerce;
+- b) indiquer les données dont il a connaissance concernant l’identité de la personne sur laquelle il souhaite une information.
+
+<sup>3</sup> Il doit décrire succinctement l’acte juridique à l’origine de sa demande. Il n’est en principe pas tenu d’y joindre des documents relatifs à cet acte juridique.
+
+<sup>4</sup> Il doit fournir tout document ou renseignement complémentaire exigé par l'APEA.
+
+###### Art. 21d \* Principe de l'information
+
+<sup>1</sup> L’APEA peut indiquer qu’une personne fait l’objet d’une mesure de protection de l'enfant et de l’adulte ou d’un mandat pour cause d’inaptitude:
+
+- a) si la décision ordonnant la mesure ou constatant la validité du mandat est exécutoire, et
+- b) si la mesure ou le mandat limite l’exercice des droits civils de la personne concernée et s’oppose ou pourrait s'opposer à l’acte juridique invoqué dans la demande.
+
+###### Art. 21e \* Forme de l'information
+
+<sup>1</sup> L’APEA donne l’information requise par écrit.
+
+<sup>2</sup> Si l'APEA transmet au demandeur une information concernant autrui, elle en remet une copie à la personne concernée et, le cas échéant, à son représentant.
+
 # 6 Inventaires, comptes et rapports d'activité
 
 ###### Art. 22 Inventaire d'entrée
@@ -385,6 +421,12 @@ ordonne:
 
 <sup>1</sup> Les recours pendants au sens de l'article 419 CC devant les APEA communales/intercommunales au 31 décembre 2022 sont transmis d'office à l'APEA cantonale compétente.
 
+# T1 Disposition transitoire de la modification du 22 novembre 2023 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les demandes d'information, pendantes lors de l’entrée en vigueur de la présente modification, sont traitées conformément au nouveau droit.
+
 RCV RO/AGS 2022-071
 
 # Tableau des modifications par date de décision
@@ -393,10 +435,24 @@ RCV RO/AGS 2022-071
 |---|---|---|---|---|
 | 28.09.2022 | 01.01.2023 | Acte législatif | première version | RO/AGS 2022-071 |
 | 05.07.2023 | 01.07.2023 | Art. 41 al. 1 | modifié | RO/AGS 2023-080 |
+| 22.11.2023 | 01.01.2024 | Art. 21a | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. 21b | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. 21c | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. 21d | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. 21e | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Titre T1 | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. T1-1 | introduit | RO/AGS 2023-110 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 28.09.2022 | 01.01.2023 | première version | RO/AGS 2022-071 |
+| Art. 21a | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. 21b | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. 21c | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. 21d | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. 21e | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
 | Art. 41 al. 1 | 05.07.2023 | 01.07.2023 | modifié | RO/AGS 2023-080 |
+| Titre T1 | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. T1-1 | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
