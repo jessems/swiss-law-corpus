@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232638/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Oktober 2023)
+vom 20. Dezember 2011 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -117,9 +117,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -167,6 +169,7 @@ nGS-Fundstelle
 2023-021
 2023-041
 2023-058
+2023-073
 
 Erlassdatum
 20.12.2011
@@ -192,6 +195,7 @@ Erlassdatum
 21.03.2023
 30.05.2023
 29.08.2023
+29.11.2023
 
 Vollzugsbeginn
 01.01.2012
@@ -217,10 +221,10 @@ Vollzugsbeginn
 01.04.2023
 01.07.2023
 01.10.2023
+01.01.2024
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -244,7 +248,6 @@ nGS-Fundstelle
 2017-065
 2018-023
 2018-035
-2018-066
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -259,7 +262,6 @@ Erlassdatum
 12.09.2017
 12.12.2017
 06.03.2018
-14.08.2018
 
 Vollzugsbeginn
 01.01.2012
@@ -273,11 +275,9 @@ Vollzugsbeginn
 01.10.2017
 01.02.2018
 01.04.2018
-01.10.2018
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -293,6 +293,7 @@ Anhang 1
 
 381.181
 Erlassdatum
+14.08.2018
 30.04.2019
 29.10.2019
 03.03.2020
@@ -304,10 +305,12 @@ Erlassdatum
 21.03.2023
 30.05.2023
 29.08.2023
+29.11.2023
 
 4
 
 Vollzugsbeginn
+01.10.2018
 01.06.2019
 01.01.2020
 01.05.2020
@@ -319,8 +322,11 @@ Vollzugsbeginn
 01.04.2023
 01.07.2023
 01.10.2023
+01.01.2024
 
 Bestimmung
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -345,8 +351,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2018-066
 2019-041
 2019-080
 2020-006
@@ -358,6 +367,7 @@ nGS-Fundstelle
 2023-021
 2023-041
 2023-058
+2023-073
 
 381.181
 Anhang
@@ -382,7 +392,7 @@ Altersheim Abendruh
 Betagtenzentrum Schwalbe
 1.06 5
 VitaTertia
-1.07 6
+1.07 11
 Altersheim Rotmonten
 1.087
 Altersresidenz Singenberg
@@ -424,6 +434,7 @@ b51 Wohnen und Pflege im Alter
 8
 9
 10
+11
 
 Standort
 
@@ -450,7 +461,7 @@ St.Gallen
 …
 117
 70
-66
+60
 93
 131
 18
@@ -487,6 +498,7 @@ Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Aufgehoben durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
+Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 381.181
 Nr.
@@ -505,6 +517,7 @@ Nr.
 1.329
 1.3310
 1.3410
+1.3511
 
 1
 2
@@ -516,6 +529,7 @@ Nr.
 8
 9
 10
+11
 
 Name der Einrichtung
 
@@ -534,8 +548,9 @@ GHG Rosenberg
 Senevita Wisental
 Stiftung Kronbühl
 Ostschweizer Verein zur Schaffung und
-zum Betrieb von Wohnmöglichkeiten
-für Körperbehinderte
+zum Betrieb von Wohnmöglichkeiten für
+Körperbehinderte
+GHG Sonnhalde Tandem
 
 St.Gallen
 …
@@ -551,19 +566,6 @@ Abtwil
 Wittenbach
 St.Gallen
 
-Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
-Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
-Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
-Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
-Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
-Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
-Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
-Eingefügt durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
-Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
-
-Plätze
-
 87
 …
 117
@@ -577,6 +579,24 @@ Plätze
 78
 41
 36
+
+St.Gallen
+
+28
+
+Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
+Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
+Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
+Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
+Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
+Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
+Eingefügt durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
+
+Plätze
 
 381.181
 Nr.
@@ -593,8 +613,8 @@ Regionales Pflegeheim Sonnhalden
 Seniorenzentrum Horn
 2.04
 Altersheim der Stadt Rorschach
-2.05
-Pflegeheim Helios Goldach
+2.058
+Liebenau Helios
 2.06
 Betagtenheim «Haus zum Seeblick»
 2.07
@@ -610,6 +630,8 @@ Alters- und Pflegeheim Hächleren AG
 Pflegewohnheim Thal-Rheineck
 GHG Maurini
 2.12 7
+HPV Rorschach
+2.139
 
 1
 2
@@ -618,6 +640,8 @@ GHG Maurini
 5
 6
 7
+8
+9
 
 Standort
 
@@ -643,6 +667,7 @@ Thal
 Thal
 Thal
 Mörschwil
+Rorschach
 
 98
 56
@@ -650,6 +675,7 @@ Mörschwil
 49
 36
 65
+16
 
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
@@ -658,6 +684,8 @@ Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
 Geändert durch XXIII. Nachtrag vom 30. Mai 2023, nGS 2023-041.
 Eingefügt durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
+Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
+Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 381.181
 Nr.
@@ -678,7 +706,7 @@ Alters- und Pflegeheim Hof Haslach
 Senioren- und Spitexzentrum Verahus
 3.06
 Alters- und Pflegeheim Städtli
-3.07 5
+3.07 9
 Zentrum Rheinauen
 3.086
 Altersheim Feldhof
@@ -703,6 +731,7 @@ Verein RHYBOOT
 6
 7
 8
+9
 
 Standort
 
@@ -724,7 +753,7 @@ Rebstein
 60
 48
 42
-90
+72
 74
 48
 
@@ -748,6 +777,7 @@ Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
 Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
+Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 381.181
 Nr.
@@ -830,8 +860,8 @@ Name der Einrichtung
 5 Wahlkreis Sarganserland
 5.01
 Altersheim Allmend
-5.02
-Alters- und Pflegeheim Kirchbünte
+5.0211
+Alterszentrum Kirchbünte
 5.03 1
 …
 5.04 9
@@ -909,6 +939,7 @@ Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 9
 Aufgehoben durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
 10 Geändert durch XXI. Nachtrag vom 13. September 2022, nGS 2022-051.
+11 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 381.181
 Nr.
@@ -1050,36 +1081,38 @@ Name der Einrichtung
 7.011
 Im Horb, Wohnen im Alter
 7.022
-Seniorenheim Neckertal
+Liebenau Neckertal
 7.03
 Seniorenzentrum Solino
-7.043
-Alters- und Pflegeheime Ebnat-Kappel
-7.05 4
+7.042
+Seniorenzentrum Wier
+7.05 3
 Tertianum Rosenau
 7.06
 Sonnegrund, Haus für Betagte
-7.07 5
+7.07 4
 Pflegeheim Rosengarten
-7.08 6
+7.08 5
 …
-7.09 7
+7.09 6
 Alters- und Pflegeheim Hofwis
-7.10 8
+7.10 7
 Alterszentrum Churfirsten
-7.119
-7.12 10
+7.118
+7.12 2
 
 …
-Pflege- und Kurhaus Dorfplatz
+Liebenau Dorfplatz
 
-7.1311
-7.145
-7.1512
+7.139
+7.144
+7.1510
+7.1611
 
 …
 Alters- und Pflegeheim Risi
 Tertianum Krone
+Johanneum
 
 1
 2
@@ -1092,7 +1125,6 @@ Tertianum Krone
 9
 10
 11
-12
 
 Standort
 
@@ -1111,26 +1143,26 @@ Oberhelfenschwil
 …
 Wattwil
 Wattwil
+Neu St.Johann
 
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
-Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
+Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48-62.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
-Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
+Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
 Plätze
 
 35
 68
 103
-121
+118
 75
 80
 20
@@ -1142,6 +1174,7 @@ Plätze
 …
 109
 36
+32
 
 381.181
 Nr.
