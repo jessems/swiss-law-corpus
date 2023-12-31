@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226442/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.03.2023)
+vom 28.03.2007 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -567,6 +567,10 @@ Die Schulleitung leitet das Arztzeugnis an die Abteilung Personaldienstleistunge
 
 …*
 
+6
+
+Der Regierungsrat kann in besonderen Fällen durch Beschluss die Frist zur
+Einreichung eines Arztzeugnisses erstrecken oder ganz davon absehen. *
 Art. 35a * Längere Abwesenheiten
 1
 Bei länger dauernden Abwesenheiten leitet eine von der Bildungs- und Kulturdirektion bezeichnete Dienststelle in Absprache mit der Schulleitung und der
@@ -574,17 +578,16 @@ betroffenen Lehrkraft Massnahmen ein, um die Wiedereingliederung in den
 Arbeitsprozess zu unterstützen. In Schulen der Sekundarstufe II kann die
 Schulleitung in Absprache mit der zuständigen Dienststelle diese Massnahmen
 einleiten. *
-2
-
 Die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der
 Bildungs- und Kulturdirektion leitet das Arztzeugnis und weitere dienliche Informationen an die von der Direktion bezeichnete Stelle gemäss Absatz 1 weiter. *
-Sie kann zur weiteren Abklärung eine vertrauensärztliche Untersuchung anordnen.
+2
+
 3
 
-4
-
+Sie kann zur weiteren Abklärung eine vertrauensärztliche Untersuchung anordnen.
 Die betroffenen Lehrkräfte unterstützen die Bemühungen zur Wiedereingliederung in den Arbeitsprozess kooperativ und aktiv, insbesondere auch indem
 sie die vereinbarten Massnahmen umsetzen.
+4
 
 4 Besondere Leistungen
 4.1 Zulagen und Prämien
@@ -3388,6 +3391,7 @@ Beschluss
 23.11.2022
 11.01.2023
 11.01.2023
+29.11.2023
 
 44
 Inkrafttreten
@@ -3416,6 +3420,7 @@ Inkrafttreten
 01.01.2023
 01.03.2023
 01.03.2023
+01.01.2024
 
 Element
 Art. 95 Abs. 1
@@ -3443,6 +3448,7 @@ Art. 64 Abs. 1
 Anhang 3A
 Art. 65 Abs. 1
 Art. 65 Abs. 2
+Art. 35 Abs. 6
 
 Änderung
 geändert
@@ -3470,6 +3476,7 @@ geändert
 Inhalt geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 21-067
@@ -3497,6 +3504,7 @@ BAG-Fundstelle
 22-110
 23-006
 23-006
+23-089
 
 45
 
@@ -4006,7 +4014,7 @@ Art. 35 Abs. 3
 Art. 35 Abs. 4
 Art. 35 Abs. 4
 Art. 35 Abs. 5
-Art. 35a
+Art. 35 Abs. 6
 
 430.251.0
 Beschluss
@@ -4054,7 +4062,7 @@ Beschluss
 26.02.2014
 01.09.2021
 26.02.2014
-26.02.2014
+29.11.2023
 
 Inkrafttreten
 01.08.2013
@@ -4101,7 +4109,7 @@ Inkrafttreten
 01.08.2014
 01.11.2021
 01.08.2014
-01.08.2014
+01.01.2024
 
 Änderung
 geändert
@@ -4195,10 +4203,11 @@ BAG-Fundstelle
 14-31
 21-067
 14-31
-14-31
+23-089
 
 430.251.0
 Element
+Art. 35a
 Art. 35a Abs. 1
 Art. 35a Abs. 2
 Art. 36 Abs. 1
@@ -4243,10 +4252,10 @@ Art. 49 Abs. 1, b
 Art. 49 Abs. 1, b
 Art. 49 Abs. 1, c
 Art. 49 Abs. 1, c
-Art. 49 Abs. 1, d
 
 48
 Beschluss
+26.02.2014
 01.09.2021
 01.09.2021
 26.02.2014
@@ -4291,9 +4300,9 @@ Beschluss
 23.11.2022
 11.11.2020
 23.11.2022
-17.10.2012
 
 Inkrafttreten
+01.08.2014
 01.11.2021
 01.11.2021
 01.08.2014
@@ -4338,9 +4347,9 @@ Inkrafttreten
 01.01.2023
 01.01.2021
 01.01.2023
-01.01.2013
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -4385,9 +4394,9 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
+14-31
 21-067
 21-067
 14-31
@@ -4432,10 +4441,10 @@ BAG-Fundstelle
 22-110
 20-117
 22-110
-12-93
 
 49
 Element
+Art. 49 Abs. 1, d
 Art. 49 Abs. 1, d
 Art. 49 Abs. 2
 Art. 49 Abs. 3
@@ -4480,10 +4489,10 @@ Art. 72 Abs. 3, b
 Art. 72 Abs. 4
 Art. 72 Abs. 5
 Titel 7.2.2a
-Art. 72a
 
 430.251.0
 Beschluss
+17.10.2012
 23.11.2022
 23.11.2022
 17.10.2012
@@ -4528,9 +4537,9 @@ Beschluss
 03.03.2010
 26.02.2014
 26.02.2014
-26.02.2014
 
 Inkrafttreten
+01.01.2013
 01.01.2023
 01.01.2023
 01.01.2013
@@ -4575,9 +4584,9 @@ Inkrafttreten
 01.08.2010
 01.08.2014
 01.08.2014
-01.08.2014
 
 Änderung
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -4622,9 +4631,9 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
 
 BAG-Fundstelle
+12-93
 22-110
 22-110
 12-93
@@ -4669,10 +4678,10 @@ BAG-Fundstelle
 10-27
 14-31
 14-31
-14-31
 
 430.251.0
 Element
+Art. 72a
 Art. 72a Abs. 2
 Art. 73 Abs. 1
 Art. 74 Abs. 2
@@ -4717,10 +4726,10 @@ Art. 91 Abs. 3
 Art. 91 Abs. 3
 Art. 92
 Art. 92 Abs. 1
-Art. 92 Abs. 2
 
 50
 Beschluss
+26.02.2014
 01.09.2021
 01.09.2021
 10.01.2013
@@ -4765,9 +4774,9 @@ Beschluss
 10.11.2021
 26.02.2014
 26.02.2014
-10.01.2013
 
 Inkrafttreten
+01.08.2014
 01.11.2021
 01.11.2021
 01.08.2013
@@ -4812,9 +4821,9 @@ Inkrafttreten
 01.01.2022
 01.08.2015
 01.08.2015
-01.08.2013
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -4859,9 +4868,9 @@ geändert
 geändert
 Titel geändert
 geändert
-geändert
 
 BAG-Fundstelle
+14-31
 21-067
 21-067
 13-9
@@ -4906,10 +4915,10 @@ BAG-Fundstelle
 21-114
 14-31
 14-31
-13-9
 
 51
 Element
+Art. 92 Abs. 2
 Art. 92 Abs. 2
 Art. 92 Abs. 3
 Art. 92 Abs. 3
@@ -4954,10 +4963,10 @@ Art. T2-1 Abs. 7
 Titel T3
 Art. T3-1
 Art. T3-2
-Anhang 1
 
 430.251.0
 Beschluss
+10.01.2013
 26.02.2014
 26.02.2014
 01.09.2021
@@ -5002,9 +5011,9 @@ Beschluss
 06.04.2022
 06.04.2022
 06.04.2022
-08.04.2009
 
 Inkrafttreten
+01.08.2013
 01.08.2015
 01.08.2015
 01.11.2021
@@ -5049,9 +5058,9 @@ Inkrafttreten
 01.05.2022
 01.05.2022
 01.05.2022
-01.08.2009
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -5096,9 +5105,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
 
 BAG-Fundstelle
+13-9
 14-31
 14-31
 21-067
@@ -5143,10 +5152,10 @@ BAG-Fundstelle
 22-037
 22-037
 22-037
-09-46
 
 430.251.0
 Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -5175,6 +5184,7 @@ Anhang 4
 
 52
 Beschluss
+08.04.2009
 03.03.2010
 26.02.2014
 26.10.2016
@@ -5202,6 +5212,7 @@ Beschluss
 19.09.2018
 
 Inkrafttreten
+01.08.2009
 01.08.2010
 01.08.2014
 01.08.2017
@@ -5235,6 +5246,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -5256,6 +5268,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+09-46
 10-27
 14-31
 16-071

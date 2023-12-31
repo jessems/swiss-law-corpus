@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226442/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.03.2023)
+du 28.03.2007 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -606,23 +606,27 @@ culture. *
 
 …*
 
+6
+
+Dans des cas particuliers, le Conseil-exécutif peut, par voie d'arrêté, prolonger le délai de dépôt d'un certificat médical ou dispenser la personne concernée d'en déposer un. *
 Art. 35a * Absences de longue durée
 1
 En cas d’absence de longue durée, le service désigné par la Direction de
 l’instruction publique et de la culture prend, d’entente avec la direction d’école
 et l’enseignant ou l’enseignante concernée, des mesures visant à faciliter la réintégration de ce dernier ou de cette dernière dans le processus de travail.
 Dans les établissements du degré secondaire II, la direction d’école peut engager ces mesures, d’entente avec le service compétent. *
-2
-
-La Section du personnel de l’Office des services centralisés de la Direction de
-l’instruction publique et de la culture transmet le certificat et d’autres informations utiles au service désigné par la Direction conformément à l’alinéa 1. *
-Elle peut exiger que la personne concernée se soumette à l’examen d’un médecin-conseil dans le but de clarifier la situation.
-3
 
 13
 
 430.251.0
 
+La Section du personnel de l’Office des services centralisés de la Direction de
+l’instruction publique et de la culture transmet le certificat et d’autres informations utiles au service désigné par la Direction conformément à l’alinéa 1. *
+2
+
+3
+
+Elle peut exiger que la personne concernée se soumette à l’examen d’un médecin-conseil dans le but de clarifier la situation.
 Les enseignants et les enseignantes concernés soutiennent activement les
 efforts visant la réintégration dans le processus de travail et y collaborent, en
 particulier en mettant en oeuvre les mesures convenues.
@@ -660,13 +664,12 @@ cinq dernières années. Une conversion partielle intervient proportionnellement
 au 1/24 des leçons annuelles. *
 2
 
-3
-
-L’autorité d’engagement décide, sur demande de l’enseignant ou l’enseignante, si la prime de fidélité est octroyée sous forme de congé payé. *
-
 430.251.0
 
 14
+
+L’autorité d’engagement décide, sur demande de l’enseignant ou l’enseignante, si la prime de fidélité est octroyée sous forme de congé payé. *
+3
 
 Art. 38
 Droit supplétif
@@ -3501,6 +3504,7 @@ Décision
 23.11.2022
 11.01.2023
 11.01.2023
+29.11.2023
 
 46
 Entrée en vigueur
@@ -3536,6 +3540,7 @@ Entrée en vigueur
 01.01.2023
 01.03.2023
 01.03.2023
+01.01.2024
 
 Elément
 
@@ -3575,6 +3580,7 @@ Art. 64 al. 1
 Annexe 3A
 Art. 65 al. 1
 Art. 65 al. 2
+Art. 35 al. 6
 
 modifié
 modifié
@@ -3608,6 +3614,7 @@ modifié
 Contenu modifié
 modifié
 modifié
+introduit
 
 21-067
 21-067
@@ -3641,6 +3648,7 @@ modifié
 22-110
 23-006
 23-006
+23-089
 
 47
 
@@ -4352,6 +4360,7 @@ Décision
 
 Art. 35 al. 4
 Art. 35 al. 5
+Art. 35 al. 6
 Art. 35a
 Art. 35a al. 1
 Art. 35a al. 2
@@ -4393,10 +4402,10 @@ Art. 49 al. 1, a
 Art. 49 al. 1, a
 Art. 49 al. 1, a1
 Art. 49 al. 1, b
-Art. 49 al. 1, b
 
 01.09.2021
 26.02.2014
+29.11.2023
 26.02.2014
 01.09.2021
 01.09.2021
@@ -4438,11 +4447,11 @@ Art. 49 al. 1, b
 23.11.2022
 23.11.2022
 22.10.2014
-11.11.2020
 
 Entrée en vigueur
 01.11.2021
 01.08.2014
+01.01.2024
 01.08.2014
 01.11.2021
 01.11.2021
@@ -4484,7 +4493,6 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2015
-01.01.2021
 
 Modification
 
@@ -4493,6 +4501,7 @@ Référence ROB
 modifié
 abrogé
 introduit
+introduit
 modifié
 modifié
 modifié
@@ -4533,10 +4542,10 @@ modifié
 modifié
 introduit
 modifié
-modifié
 
 21-067
 14-31
+23-089
 14-31
 21-067
 21-067
@@ -4578,7 +4587,6 @@ modifié
 22-110
 22-110
 14-96
-20-117
 
 51
 
@@ -4588,6 +4596,7 @@ Elément
 
 Décision
 
+Art. 49 al. 1, b
 Art. 49 al. 1, b
 Art. 49 al. 1, c
 Art. 49 al. 1, c
@@ -4631,8 +4640,8 @@ Art. 72 al. 2
 Art. 72 al. 3
 Art. 72 al. 3
 Art. 72 al. 3, a
-Art. 72 al. 3, a
 
+11.11.2020
 23.11.2022
 11.11.2020
 23.11.2022
@@ -4676,9 +4685,9 @@ Art. 72 al. 3, a
 03.03.2010
 01.09.2021
 03.03.2010
-01.09.2021
 
 Entrée en vigueur
+01.01.2021
 01.01.2023
 01.01.2021
 01.01.2023
@@ -4722,12 +4731,12 @@ Entrée en vigueur
 01.08.2010
 01.11.2021
 01.08.2010
-01.11.2021
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 modifié
@@ -4771,8 +4780,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
+20-117
 22-110
 20-117
 22-110
@@ -4816,7 +4825,6 @@ modifié
 10-27
 21-067
 10-27
-21-067
 
 430.251.0
 
@@ -4826,6 +4834,7 @@ Elément
 
 Décision
 
+Art. 72 al. 3, a
 Art. 72 al. 3, b
 Art. 72 al. 4
 Art. 72 al. 5
@@ -4869,8 +4878,8 @@ Art. 91
 Art. 91 al. 1
 Art. 91 al. 1
 Art. 91 al. 1
-Art. 91 al. 2
 
+01.09.2021
 03.03.2010
 03.03.2010
 26.02.2014
@@ -4914,9 +4923,9 @@ Art. 91 al. 2
 03.03.2010
 10.01.2013
 26.02.2014
-10.01.2013
 
 Entrée en vigueur
+01.11.2021
 01.08.2010
 01.08.2010
 01.08.2014
@@ -4960,12 +4969,12 @@ Entrée en vigueur
 01.08.2010
 01.08.2013
 01.08.2015
-01.08.2013
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 modifié
@@ -5009,8 +5018,8 @@ titre modifié
 modifié
 modifié
 modifié
-modifié
 
+21-067
 10-27
 10-27
 14-31
@@ -5054,7 +5063,6 @@ modifié
 10-27
 13-9
 14-31
-13-9
 
 53
 
@@ -5064,6 +5072,7 @@ Elément
 
 Décision
 
+Art. 91 al. 2
 Art. 91 al. 2
 Art. 91 al. 3
 Art. 91 al. 3
@@ -5107,8 +5116,8 @@ Titre T2
 Art. T2-1 al. 1
 Art. T2-1 al. 2
 Art. T2-1 al. 3
-Art. T2-1 al. 4
 
+10.01.2013
 26.02.2014
 01.09.2021
 10.11.2021
@@ -5152,9 +5161,9 @@ Art. T2-1 al. 4
 26.02.2014
 26.02.2014
 26.02.2014
-26.02.2014
 
 Entrée en vigueur
+01.08.2013
 01.08.2015
 01.11.2021
 01.01.2022
@@ -5198,12 +5207,12 @@ Entrée en vigueur
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2014
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 modifié
 modifié
@@ -5247,8 +5256,8 @@ introduit
 introduit
 introduit
 introduit
-introduit
 
+13-9
 14-31
 21-067
 21-114
@@ -5292,7 +5301,6 @@ introduit
 14-31
 14-31
 14-31
-14-31
 
 430.251.0
 
@@ -5302,6 +5310,7 @@ Elément
 
 Décision
 
+Art. T2-1 al. 4
 Art. T2-1 al. 5
 Art. T2-1 al. 6
 Art. T2-1 al. 7
@@ -5338,6 +5347,7 @@ Annexe 4
 26.02.2014
 26.02.2014
 26.02.2014
+26.02.2014
 06.04.2022
 06.04.2022
 06.04.2022
@@ -5369,6 +5379,7 @@ Annexe 4
 19.09.2018
 
 Entrée en vigueur
+01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -5412,6 +5423,7 @@ introduit
 introduit
 introduit
 introduit
+introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -5439,6 +5451,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+14-31
 14-31
 14-31
 14-31
