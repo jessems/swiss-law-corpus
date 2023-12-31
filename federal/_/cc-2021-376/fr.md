@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/376"
 title: "Ordonnance du 11 juin 2021 sur les prestations transitoires pour les chômeurs âgés (OPtra)"
 short: "OPtra"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-376-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-376-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les prestations transitoires pour les chômeurs âgés
 
 (OPtra)
 
-du 11 juin 2021 (État le 1<sup>er</sup> janvier 2023)
+du 11 juin 2021 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -25,13 +25,13 @@ arrête:
 
 # Chapitre 1 Droit aux prestations transitoires
 
-###### Art. 1 Examen du droit à des prestations complémentaires à l’âge ordinaire de la retraite (Art. 3, al. 1, let. b, LPtra)
+###### Art. 1 Examen du droit à des prestations complémentaires à l’âge de référence (Art. 3, al. 1, let. b, LPtra)[^3]
 
-<sup>1</sup> Les organes d’exécution examinent d’office s’il est prévisible qu’un bénéficiaire de prestations transitoires aura droit à des prestations complémentaires à l’âge ordinaire de la retraite.
+<sup>1</sup> Les organes d’exécution examinent d’office s’il est prévisible qu’un bénéficiaire de prestations transitoires aura droit à des prestations complémentaires à l’âge de référence fixé à l’art. 21, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^4].[^5]
 
 <sup>2</sup> Le versement des prestations transitoires doit être maintenu tant qu’il existe des doutes relatifs au droit à des prestations complémentaires.
 
-<sup>3</sup> Si les prestations transitoires sont versées dans un État membre de l’Union européenne, en Islande, en Norvège ou au Liechtenstein, le droit à des prestations complémentaires à l’âge ordinaire de la retraite n’est pas examiné.
+<sup>3</sup> Si les prestations transitoires sont versées dans un État membre de l’Union européenne, en Islande, en Norvège ou au Liechtenstein, le droit à des prestations complémentaires à l’âge de référence n’est pas examiné.[^6]
 
 ###### Art. 2 Seuil d’entrée lié à la fortune: date déterminante pour le calcul <br>de la fortune nette (Art. 5, al. 1, let. c, LPtra)
 
@@ -39,7 +39,7 @@ Si une personne dépose une demande de prestations transitoires, la fortune dét
 
 ###### Art. 3 Seuil d’entrée lié à la fortune: prise en compte <br>des dettes hypothécaires pour le calcul de la fortune nette (Art. 5, al. 1, let. c, LPtra)
 
-Lorsqu’un immeuble qui n’est pas considéré comme élément de la fortune nette conformément à l’art. 9*a*, al. 2, de la loi du 6 octobre 2006 sur les prestations complémentaires[^3] est grevé par des dettes hypothécaires, celles-ci ne sont pas prises en compte lors du calcul de la fortune nette déterminante pour les seuils visés à l’art. 5, al. 1, let. c, LPtra.
+Lorsqu’un immeuble qui n’est pas considéré comme élément de la fortune nette conformément à l’art. 9*a*, al. 2, de la loi du 6 octobre 2006 sur les prestations complémentaires[^7] est grevé par des dettes hypothécaires, celles-ci ne sont pas prises en compte lors du calcul de la fortune nette déterminante pour les seuils visés à l’art. 5, al. 1, let. c, LPtra.
 
 ###### Art. 4 Seuil d’entrée lié à la fortune: prise en compte des avoirs de la prévoyance professionnelle pour le calcul de la fortune nette (Art. 5, al. 2, let. c, LPtra)
 
@@ -96,11 +96,11 @@ L’adaptation en fonction du pouvoir d’achat du pays de résidence prévue à
 
 <sup>2</sup> L’al. 1 s’applique également aux personnes qui ont un usufruit ou un droit d’habitation sur l’immeuble qu’elles habitent.
 
-<sup>3</sup> Le montant du forfait s’élève à 3060 francs par année.[^4]
+<sup>3</sup> Le montant du forfait s’élève à 3060 francs par année.[^8]
 
 ###### Art. 12 Forfait pour frais de chauffage (Art. 11, let. e, LPtra)
 
-Les personnes qui vivent en location dans un appartement qu’elles sont appelées à chauffer elles-mêmes lorsqu’elles n’ont aucun frais de chauffage à payer à leur bailleur au sens de l’art. 257*b*, al. 1, du code des obligations (CO)[^5] bénéficient, en sus des frais accessoires usuels, d’un forfait pour frais de chauffage égal à la moitié du montant fixé à l’art. 11, al. 3.
+Les personnes qui vivent en location dans un appartement qu’elles sont appelées à chauffer elles-mêmes lorsqu’elles n’ont aucun frais de chauffage à payer à leur bailleur au sens de l’art. 257*b*, al. 1, du code des obligations (CO)[^9] bénéficient, en sus des frais accessoires usuels, d’un forfait pour frais de chauffage égal à la moitié du montant fixé à l’art. 11, al. 3.
 
 ###### Art. 13 Forfait pour l’assurance obligatoire des soins (Art. 9, al. 1, let. h, LPtra)
 
@@ -108,7 +108,7 @@ Les personnes qui vivent en location dans un appartement qu’elles sont appelé
 
 <sup>2</sup>
 
-Est considérée comme prime effective la prime qui a été approuvée par l’autorité de surveillance au sens de l’art. 16 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^6] pour l’assureur, le canton et la région de prime de la personne qui demande des prestations transitoires, dans les domaines suivants:
+Est considérée comme prime effective la prime qui a été approuvée par l’autorité de surveillance au sens de l’art. 16 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^10] pour l’assureur, le canton et la région de prime de la personne qui demande des prestations transitoires, dans les domaines suivants:
 
 - a. le groupe d’âge;
 - b. la franchise choisie;
@@ -165,7 +165,7 @@ Le revenu annuel provenant de l’exercice d’une activité lucrative est déte
 
 ###### Art. 18 Évaluation du revenu en nature (Art. 10, al. 1, let. a, LPtra)
 
-Le revenu en nature est évalué selon les prescriptions valables pour l’assurance-vieillesse et survivants. Pour les enfants qui ne sont pas soumis à l’obligation de payer des cotisations prévue par la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^7], la valeur de la nourriture et du logement est égale à la moitié des taux prévus à l’art. 11 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^8].
+Le revenu en nature est évalué selon les prescriptions valables pour l’assurance-vieillesse et survivants. Pour les enfants qui ne sont pas soumis à l’obligation de payer des cotisations prévue par la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^11], la valeur de la nourriture et du logement est égale à la moitié des taux prévus à l’art. 11 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^12].
 
 ###### Art. 19 Valeur locative et revenu provenant de la sous-location (Art. 10, al. 1, let. b, LPtra)
 
@@ -200,7 +200,7 @@ De la valeur d’un immeuble qui sert d’habitation au bénéficiaire de presta
 
 <sup>2</sup> Lorsque des immeubles ne servent pas d’habitation au bénéficiaire de prestations transitoires ou à une personne comprise dans le calcul de ces prestations, ils seront pris en compte à la valeur vénale.
 
-<sup>3</sup> Dans les cantons dans lesquels, au sens de l’art. 17*a*, al. 6, de l’ordonnance du 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^9], l’application de la valeur de répartition est prévue pour évaluer la fortune, cette valeur s’applique également au calcul des prestations transitoires.
+<sup>3</sup> Dans les cantons dans lesquels, au sens de l’art. 17*a*, al. 6, de l’ordonnance du 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^13], l’application de la valeur de répartition est prévue pour évaluer la fortune, cette valeur s’applique également au calcul des prestations transitoires.
 
 ###### Art. 23 Prise en compte au titre de la fortune des rentes viagères avec restitution (Art. 10, al. 1, let. c, LPtra)
 
@@ -284,7 +284,7 @@ Les frais de maladie et d’invalidité des enfants dont il n’est pas tenu com
 
 <sup>1</sup> Les frais des traitements dentaires sont remboursés s’il s’agit d’un traitement économique et adéquat.
 
-<sup>2</sup> Le montant du remboursement se fonde sur le tarif de l’assurance-accidents, de l’assurance militaire et de l’assurance-invalidité (tarif AA/AM/AI) du 1<sup>er</sup> janvier 2018 pour les honoraires des prestations dentaires[^10] et sur le tarif AA/AM/AI du 1<sup>er</sup> janvier 2018 pour les travaux de technique dentaire[^11].
+<sup>2</sup> Le montant du remboursement se fonde sur le tarif de l’assurance-accidents, de l’assurance militaire et de l’assurance-invalidité (tarif AA/AM/AI) du 1<sup>er</sup> janvier 2018 pour les honoraires des prestations dentaires[^14] et sur le tarif AA/AM/AI du 1<sup>er</sup> janvier 2018 pour les travaux de technique dentaire[^15].
 
 <sup>3</sup> Pour les travaux de technique dentaire achetés à des laboratoires étrangers par des dentistes exerçant en Suisse, seuls les coûts de production sont remboursés. Leur montant doit correspondre au niveau des prix dans le pays concerné.
 
@@ -321,9 +321,9 @@ Les frais d’acquisition ou de location de moyens auxiliaires sont remboursés 
 
 ###### Art. 36 Remboursement de la participation aux coûts (Art. 17, al. 1, let. e, LPtra)
 
-<sup>1</sup> Est remboursé le montant de la participation prévue à l’art. 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^12] aux coûts des prestations prises en charge par l’assurance obligatoire des soins en vertu de l’art. 24 LAMal.
+<sup>1</sup> Est remboursé le montant de la participation prévue à l’art. 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^16] aux coûts des prestations prises en charge par l’assurance obligatoire des soins en vertu de l’art. 24 LAMal.
 
-<sup>2</sup> Si un bénéficiaire de prestations transitoires opte pour une assurance avec une franchise à option au sens de l’art. 93 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^13], la participation aux coûts est remboursée à hauteur de 1000 francs par année au plus.
+<sup>2</sup> Si un bénéficiaire de prestations transitoires opte pour une assurance avec une franchise à option au sens de l’art. 93 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^17], la participation aux coûts est remboursée à hauteur de 1000 francs par année au plus.
 
 # Chapitre 4 Procédure et contentieux
 
@@ -331,7 +331,7 @@ Les frais d’acquisition ou de location de moyens auxiliaires sont remboursés 
 
 ###### Art. 37 Exercice du droit (Art. 19, al. 1, LPtra)
 
-<sup>1</sup> La personne qui veut faire valoir un droit aux prestations transitoires doit déposer une demande au moyen de la formule officielle. L’art. 67, al. 1, RAVS[^14] est applicable par analogie.[^15]
+<sup>1</sup> La personne qui veut faire valoir un droit aux prestations transitoires doit déposer une demande au moyen de la formule officielle. L’art. 67, al. 1, RAVS[^18] est applicable par analogie.[^19]
 
 <sup>2</sup> La demande doit contenir les données personnelles et les conditions de revenu et de fortune de toutes les personnes comprises dans le calcul des prestations transitoires.
 
@@ -413,11 +413,11 @@ En cas de changement de domicile du bénéficiaire, les prestations transitoires
 
 ###### Art. 46 Litiges concernant la communication de données
 
-L’art. 209<sup>bis</sup> RAVS[^16] est applicable par analogie aux litiges concernant la communication de données.
+L’art. 209<sup>bis</sup> RAVS[^20] est applicable par analogie aux litiges concernant la communication de données.
 
 ###### Art. 47 Frais de communication et de publication de données
 
-L’art. 209<sup>ter</sup> RAVS[^17] est applicable par analogie aux frais de communication et de publication de données.
+L’art. 209<sup>ter</sup> RAVS[^21] est applicable par analogie aux frais de communication et de publication de données.
 
 ###### Art. 48 Conservation des dossiers
 
@@ -491,23 +491,27 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^18]
+…[^22]
 
 [^1]: RS 830.1
 [^2]: RS 837.2
-[^3]: RS 831.30
-[^4]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 611).
-[^5]: RS 220
-[^6]: RS 832.12
-[^7]: RS 831.10
-[^8]: RS 831.101
-[^9]: RS 831.301
-[^10]: Le tarif dentaire SSO peut être consulté à l’adresse suivante: www.mtk-ctm.ch > Tarifs > Tarif dentaire SSO.
-[^11]: Le tarif pour les travaux de technique dentaire peut être consulté à l’adresse suivante: www.mtk-ctm.ch > Tarifs > Tarif pour les travaux de technique dentaire.
-[^12]: RS 832.10
-[^13]: RS 832.102
-[^14]: RS 831.101
-[^15]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 611).
-[^16]: RS 831.101
-[^17]: RS 831.101
-[^18]: Les mod. peuvent être consultées au RO 2021 376.
+[^3]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^4]: RS 831.10
+[^5]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^6]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^7]: RS 831.30
+[^8]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 611).
+[^9]: RS 220
+[^10]: RS 832.12
+[^11]: RS 831.10
+[^12]: RS 831.101
+[^13]: RS 831.301
+[^14]: Le tarif dentaire SSO peut être consulté à l’adresse suivante: www.mtk-ctm.ch > Tarifs > Tarif dentaire SSO.
+[^15]: Le tarif pour les travaux de technique dentaire peut être consulté à l’adresse suivante: www.mtk-ctm.ch > Tarifs > Tarif pour les travaux de technique dentaire.
+[^16]: RS 832.10
+[^17]: RS 832.102
+[^18]: RS 831.101
+[^19]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 611).
+[^20]: RS 831.101
+[^21]: RS 831.101
+[^22]: Les mod. peuvent être consultées au RO 2021 376.
