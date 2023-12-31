@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.51"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.51/versions/4357/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.51/versions/5314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Harmonisierung amtlicher Register
 
 (RegV)
 
-Vom 12.03.2008 (Stand 01.01.2015)
+Vom 12.03.2008 (Stand 01.01.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -57,9 +57,9 @@ beschliesst:
 
 ###### § 6 Personalien der Schweizer Staatsangehörigen
 
-<sup>1</sup> Als Grundlage der Erfassung der Schweizer Bürger und Bürgerinnen im Einwohnerregister dient ausschliesslich das Zivilstandsregister (Infostar/Heimatschein).
+<sup>1</sup> Als Grundlage der Erfassung der Schweizer Bürger und Bürgerinnen im Einwohnerregister dient ausschliesslich das schweizerische Zivilstandsregister (Infostar).\*
 
-<sup>2</sup> Die Personalien der Schweizer Staatsangehörigen sind so ins Einwohnerregister zu übernehmen, wie sie vom zuständigen Zivilstandsamt mitgeteilt werden.
+<sup>2</sup> Die Personalien der Schweizer Staatsangehörigen sind so ins Einwohnerregister zu übernehmen, wie sie in Infostar erfasst sind.\*
 
 <sup>3</sup> Zivilstandsereignisse, welche sich im Ausland ereignet haben, sind erst ins Einwohnerregister zu übertragen, wenn sie in der Schweiz anerkannt sind und vom Zivilstandsamt mitgeteilt werden.
 
@@ -139,12 +139,16 @@ GS 103, 23
 | 05.11.2014 | 01.01.2015 | § 10 Abs. 1 | geändert | GS 2014, 60 |
 | 05.11.2014 | 01.01.2015 | § 10 Abs. 2 | geändert | GS 2014, 60 |
 | 05.11.2014 | 01.01.2015 | § 10 Abs. 4 | aufgehoben | GS 2014, 60 |
+| 07.09.2022 | 01.01.2024 | § 6 Abs. 1 | geändert | GS 2022, 36 |
+| 07.09.2022 | 01.01.2024 | § 6 Abs. 2 | geändert | GS 2022, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.03.2008 | 01.09.2008 | Erstfassung | GS 103, 23 |
+| § 6 Abs. 1 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
+| § 6 Abs. 2 | 07.09.2022 | 01.01.2024 | geändert | GS 2022, 36 |
 | § 10 Abs. 1 | 05.11.2014 | 01.01.2015 | geändert | GS 2014, 60 |
 | § 10 Abs. 2 | 05.11.2014 | 01.01.2015 | geändert | GS 2014, 60 |
 | § 10 Abs. 4 | 05.11.2014 | 01.01.2015 | aufgehoben | GS 2014, 60 |
