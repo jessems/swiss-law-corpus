@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2023-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4221435d-06de-4911-b96e-121f6d239578/html"
+version: "2024-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/48d04cf8-7c61-4284-b87a-b059e9a96d1d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "portal-html"
 ---
@@ -459,6 +459,8 @@ décrète
 <sup>2</sup> Dans la mesure où le droit fédéral n'est pas applicable, les dispositions du Code civil relatives aux mesures limitant la liberté de mouvement (art.383 ss CC[^33] ) s'appliquent par analogie à toute mesure de contrainte à l'égard des patients et résidents, ainsi que des personnes qui se trouvent dans un établissement pénitentiaire à condition que celui-ci dispose de locaux adaptés et qu'une surveillance médicale soit assurée.
 
 <sup>3</sup> …
+
+<sup>4</sup> Sont réservés les articles 6g à 6i de la loi du 10 février 2004 sur les mesures d'aide et d'intégration pour les personnes handicapées.
 
 ###### Art. 23e Procédure en cas de contestation[^58]
 
