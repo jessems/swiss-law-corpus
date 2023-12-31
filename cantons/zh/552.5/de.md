@@ -3,86 +3,66 @@ jurisdiction: "ZH"
 number: "552.5"
 title: "Kantonale Sprengstoffverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211915/de"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/552.5-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22126"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Kantonale Sprengstoffverordnung (KSprstV)
 
-552.5
+(vom 15. Dezember 2010)[^1][^2]
 
-Kantonale Sprengstoffverordnung (KSprstV)
-(vom 15. Dezember 2010)1, 2
 Der Regierungsrat beschliesst:
-§ 1. Die Kantonspolizei vollzieht das Bundesgesetz vom 25. März Vollzug im
-1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz; SprstG)4 und Allgemeinen
-die Verordnung vom 27. November 2000 über explosionsgefährliche
-Stoffe (Sprengstoffverordnung; SprstV)5. Abweichende Regelungen
-dieser Verordnung bleiben vorbehalten.
-§ 2. Das kantonale Feuerpolizeirecht3 bleibt vorbehalten.
 
-Feuerpolizeirecht
+###### § 1 Vollzug im Allgemeinen
 
-§ 3. Der Vollzug der Bestimmungen über pyrotechnische Gegen- Pyrotechnische
-Gegenstände für
-stände für Vergnügungszwecke obliegt der Feuerpolizei.
-Vergnügungszwecke
+Die Kantonspolizei vollzieht das Bundesgesetz vom 25. März 1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz; SprstG)[^3] und die Verordnung vom 27. November 2000 über explosionsgefährliche Stoffe (Sprengstoffverordnung; SprstV)[^4]. Abweichende Regelungen dieser Verordnung bleiben vorbehalten.
 
-§ 4.6
-§ 5. Fabrikationsbetriebe für Sprengmittel und pyrotechnische FabrikationsGegenstände, einschliesslich Herstellerlager, die sich auf dem Betriebs- betriebe und
-Herstellerlager
-areal befinden, werden wie folgt überwacht:
-(Art. 18 SprstG)
-a. im Bereich des Brandschutzes durch die Kantonale Feuerpolizei,
-b. in den übrigen Bereichen durch das Amt für Wirtschaft und Arbeit.
-§ 6. Im Bereich des Arbeitnehmerschutzes werden die Betriebe Arbeitnehmerund Unternehmen vom Amt für Wirtschaft und Arbeit überwacht. schutz
-Dieses arbeitet dabei mit der Schweizerischen Unfallversicherungs- (Art. 23 SprstG)
-anstalt zusammen.
-§ 7. Die für Ausbildungskurse und Prüfungen erforderlichen Zu- Zuverlässigkeitsverlässigkeitsbescheinigungen werden von der Kantonspolizei oder den bescheinigungen
-(Art. 55 Abs. 1
-Stadtpolizeien von Zürich und Winterthur ausgestellt.
-SprstV)
-§ 8. 1 Die Verwendung von Schiesspulver für die Feier historischer Historische
-Anlässe und für ähnliche Bräuche bedarf einer Bewilligung der Polizei- Anlässe
-15 Abs. 5
-behörde der Gemeinde. Die Bewilligung darf nur erteilt werden, wenn (Art.
-SprstG)
-Gewähr für fachgemässe Verwendung besteht.
-2 Die Gemeinden können die Verwendung in ihren Polizeiverordnungen allgemein verbieten.
+###### § 2 Feuerpolizeirecht
 
-1. 1. 22 - 115
+Das kantonale Feuerpolizeirecht[^5] bleibt vorbehalten.
 
-1
+###### § 3 Pyrotechnische Gegenstände für Vergnügungszwecke
 
-552.5
+Der Vollzug der Bestimmungen über pyrotechnische Gegenstände für Vergnügungszwecke obliegt der Feuerpolizei.
 
-Kantonale Sprengstoffverordnung (KSprstV)
+###### § 4[^6]
 
-Rückgabe und
-Vernichtung
-von Sprengmitteln (Art. 26
-SprstG)
+###### § 5 Fabrikationsbetriebe und Herstellerlager (Art. 18 SprstG)
 
-§ 9. Sprengmittel, die in ihrer Wirkungsweise, Brauchbarkeit oder
-Beständigkeit mangelhaft sind, sind dem Verkäufer zurückzugeben oder
-dem nächsten Polizeiposten abzuliefern.
+Fabrikationsbetriebe für Sprengmittel und pyrotechnische Gegenstände, einschliesslich Herstellerlager, die sich auf dem Betriebsareal befinden, werden wie folgt überwacht:
 
-Strafverfolgung
+- a. im Bereich des Brandschutzes durch die Kantonale Feuerpolizei,
+- b. in den übrigen Bereichen durch das Amt für Wirtschaft[^7].
 
-§ 10. Die Strafverfolgung von Übertretungen des Sprengstoffrechts
-des Bundes obliegt den Statthalterämtern.
+###### § 6 Arbeitnehmerschutz (Art. 23 SprstG)
 
-1
+Im Bereich des Arbeitnehmerschutzes werden die Betriebe und Unternehmen vom Amt für Wirtschaft[^7] überwacht. Dieses arbeitet dabei mit der Schweizerischen Unfallversicherungsanstalt zusammen.
 
-OS 66, 130; Begründung siehe ABl 2010, 3069.
-Inkrafttreten: 1. März 2011.
-3 LS 861.1 ff.
-4 SR 941.41.
-5 SR 941.411.
-6 Aufgehoben durch RRB vom 7. Juli 2021 (OS 76, 397; ABl 2021-07-16). In
-Kraft seit 1. Januar 2022.
-2
+###### § 7 Zuverlässigkeitsbescheinigungen (Art. 55 Abs. 1 SprstV)
 
-2
+Die für Ausbildungskurse und Prüfungen erforderlichen Zuverlässigkeitsbescheinigungen werden von der Kantonspolizei oder den Stadtpolizeien von Zürich und Winterthur ausgestellt.
+
+###### § 8 Historische Anlässe (Art. 15 Abs. 5 SprstG)
+
+<sup>1</sup> Die Verwendung von Schiesspulver für die Feier historischer Anlässe und für ähnliche Bräuche bedarf einer Bewilligung der Polizeibehörde der Gemeinde. Die Bewilligung darf nur erteilt werden, wenn Gewähr für fachgemässe Verwendung besteht.
+
+<sup>2</sup> Die Gemeinden können die Verwendung in ihren Polizeiverordnungen allgemein verbieten.
+
+###### § 9 Rückgabe und Vernichtung von Sprengmitteln (Art. 26 SprstG)
+
+Sprengmittel, die in ihrer Wirkungsweise, Brauchbarkeit oder Beständigkeit mangelhaft sind, sind dem Verkäufer zurückzugeben oder dem nächsten Polizeiposten abzuliefern.
+
+###### § 10 Strafverfolgung
+
+Die Strafverfolgung von Übertretungen des Sprengstoffrechts des Bundes obliegt den Statthalterämtern.
+
+[^1]: OS 66, 130; Begründung siehe ABl 2010, 3069.
+[^2]: Inkrafttreten: 1. März 2011.
+[^3]: SR 941.41.
+[^4]: SR 941.411.
+[^5]: LS 861.1 ff.
+[^6]: Aufgehoben durch RRB vom 7. Juli 2021 (OS 76, 397; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^7]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 549; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
