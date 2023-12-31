@@ -4,8 +4,8 @@ sr: "172.211.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/797"
 title: "Ordonnance du 18 novembre 2015 sur le système d'information relatif au service VIP (Ordonnance SIVIP)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-797-20230901-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-797-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur le système d’information relatif au service VIP
 
 (Ordonnance SIVIP)
 
-du 18 novembre 2015 (État le 1<sup>er</sup> septembre 2023)
+du 18 novembre 2015 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -110,7 +110,7 @@ Les entités suivantes peuvent consulter toutes les données dans le SIVIP (droi
 
 <sup>3</sup> La personne responsable de l’application sert d’interface entre l’administrateur système et les utilisateurs. Elle est employée au Protocole du DFAE.
 
-# Section 3 Protection des données et sécurité informatique
+# Section 3 Protection des données et sécurité de l’information[^2]
 
 ###### Art. 10 Devoirs de diligence
 
@@ -122,10 +122,10 @@ Les entités suivantes peuvent consulter toutes les données dans le SIVIP (droi
 
 <sup>1</sup>
 
-La sécurité des données et la sécurité informatique sont régies par:
+La sécurité des données et la sécurité de l’information sont régies par:[^3]
 
-- a.[^2] l’ordonnance du 31 août 2022 sur la protection des données[^3];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^4].[^5]
+- a.[^4] l’ordonnance du 31 août 2022 sur la protection des données[^5];
+- b.[^6] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^7].
 
 <sup>2</sup> Le Protocole du DFAE édicte un règlement relatif au traitement des données. Ce dernier définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -211,7 +211,9 @@ Annexe
 ## 6 Personnes qui assurent la sécurité des personnes visées aux ch. 1 à 5
 
 [^1]: RS 172.010
-[^2]: Nouvelle teneur selon l’annexe 2 ch. II 23 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^3]: RS 235.11
-[^4]: RS 120.73
-[^5]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^2]: Nouvelle teneur selon l’annexe 2 ch. II 10 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^3]: Nouvelle teneur selon l’annexe 2 ch. II 10 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 23 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^5]: RS 235.11
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 10 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^7]: RS 128.1

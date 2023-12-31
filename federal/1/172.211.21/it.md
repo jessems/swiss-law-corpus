@@ -4,8 +4,8 @@ sr: "172.211.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/797"
 title: "Ordinanza del 18 novembre 2015 sul sistema d'informazione concernente il servizio VIP (Ordinanza SSVIP)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-797-20230901-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2015-797-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema d’informazione concernente il servizio VIP
 
 (Ordinanza SSVIP)
 
-del 18 novembre 2015 (Stato 1° settembre 2023)
+del 18 novembre 2015 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -110,7 +110,7 @@ I seguenti servizi possono consultare tutti i dati nel SSVIP per gli scopi indic
 
 <sup>3</sup> Il responsabile dell’applicazione funge da interfaccia tra l’amministratore di sistema e gli utenti. È impiegato presso il Protocollo del DFAE.
 
-# Sezione 3: Protezione dei dati e sicurezza informatica
+# Sezione 3: Protezione dei dati e sicurezza delle informazioni[^2]
 
 ###### Art. 10 Obblighi di diligenza
 
@@ -122,10 +122,10 @@ I seguenti servizi possono consultare tutti i dati nel SSVIP per gli scopi indic
 
 <sup>1</sup>
 
-La sicurezza dei dati e la sicurezza informatica sono rette:
+La sicurezza dei dati e la sicurezza delle informazioni sono rette:[^3]
 
-- a.[^2] dall’ordinanza del 31 agosto 2022[^3] sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^4] sui ciber-rischi.[^5]
+- a.[^4] dall’ordinanza del 31 agosto 2022[^5] sulla protezione dei dati;
+- b.[^6] dall’ordinanza dell’8 novembre 2023[^7]<sup></sup>sulla sicurezza delle informazioni.[^8]
 
 <sup>2</sup> Il Protocollo del DFAE emana un regolamento sul trattamento dei dati. Il regolamento disciplina le misure tecniche e organizzative volte ad assicurare la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -211,7 +211,10 @@ Allegato
 ## 6 Persone incaricate di proteggere le persone di cui ai numeri 1–5.
 
 [^1]: RS 172.010
-[^2]: Nuovo testo giusta l’all. 2 n. II 23 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^3]: RS 235.11
-[^4]: RS 120.73
-[^5]: Nuovo testo giusta l’all. n. 7 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^2]: Nuovo testo giusta l’all. 2 n. II 10 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^3]: Nuovo testo giusta l’all. 2 n. II 10 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^4]: Nuovo testo giusta l’all. 2 n. II 23 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: RS 235.11
+[^6]: Nuovo testo giusta l’all. 2 n. II 10 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^7]: RS 128.1
+[^8]: Nuovo testo giusta l’all. n. 7 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
