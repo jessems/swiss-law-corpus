@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/375"
 title: "Verordnung des EDI vom 14. Juni 2021 über die Zuteilung der Gemeinden zu den drei Mietzinsregionen nach dem Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und dem Bundesgesetz über Überbrückungsleistungen für ältere Arbeitslose"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-375-20230101-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-375-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI<br>über die Zuteilung der Gemeinden zu den drei Mietzinsregionen <br>nach dem Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und dem Bundesgesetz über Überbrückungsleistungen für ältere Arbeitslose
 
-vom 14. Juni 2021 (Stand am 1. Januar 2023)
+vom 14. Juni 2021 (Stand am 1. Januar 2024)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -282,7 +282,6 @@ Anhang I
 | Courtelary | 3 |
 | Crémines | 3 |
 | Deisswil bei Münchenbuchsee | 2 |
-| Diemerswil | 3 |
 | Diemtigen | 3 |
 | Diessbach bei Büren | 3 |
 | Dotzigen | 2 |
@@ -1390,7 +1389,6 @@ Anhang I
 | Brugg | 2 |
 | Brunegg | 2 |
 | Buchs (AG) | 2 |
-| Burg (AG) | 2 |
 | Buttwil | 3 |
 | Böttstein | 2 |
 | Bözberg | 3 |
@@ -1687,7 +1685,7 @@ Anhang I
 | Cevio | 3 |
 | Chiasso | 2 |
 | Coldrerio | 2 |
-| Collina d'Oro | 2 |
+| Collina d’Oro | 2 |
 | Comano | 2 |
 | Cugnasco-Gerra | 2 |
 | Cureglia | 2 |
@@ -1740,7 +1738,7 @@ Anhang I
 | Riva San Vitale | 2 |
 | Riviera | 2 |
 | Ronco sopra Ascona | 2 |
-| Sant'Antonino | 2 |
+| Sant’Antonino | 2 |
 | Savosa | 2 |
 | Serravalle | 3 |
 | Sorengo | 2 |
@@ -1824,7 +1822,7 @@ Anhang I
 | Chevroux | 3 |
 | Chexbres | 2 |
 | Chigny | 2 |
-| Château-d'Oex | 2 |
+| Château-d’Oex | 2 |
 | Chéserex | 2 |
 | Chêne-Pâquier | 3 |
 | Clarmont | 3 |
@@ -1902,9 +1900,9 @@ Anhang I
 | Jorat-Mézières | 2 |
 | Jouxtens-Mézery | 2 |
 | Juriens | 3 |
-| L'Abbaye | 3 |
-| L'Abergement | 3 |
-| L'Isle | 3 |
+| L’Abbaye | 3 |
+| L’Abergement | 3 |
+| L’Isle | 3 |
 | La Chaux (Cossonay) | 3 |
 | La Praz | 3 |
 | La Rippe | 3 |
@@ -2171,7 +2169,7 @@ Anhang I
 | Täsch | 3 |
 | Törbel | 3 |
 | Unterbäch | 3 |
-| Val-d'Illiez | 3 |
+| Val-d’Illiez | 3 |
 | Val de Bagnes | 2 |
 | Varen | 3 |
 | Vernayaz | 2 |
@@ -2293,7 +2291,7 @@ Anhang I
 | Courroux | 2 |
 | Courtedoux | 3 |
 | Courtételle | 2 |
-| Damphreux | 3 |
+| Damphreux-Lugnez | 3 |
 | Delémont | 2 |
 | Develier | 3 |
 | Ederswiler | 3 |
@@ -2303,7 +2301,6 @@ Anhang I
 | Haute-Ajoie | 3 |
 | Haute-Sorne | 3 |
 | La Baroche | 3 |
-| La Chaux-des-Breuleux | 3 |
 | Lajoux (JU) | 3 |
 | Le Bémont (JU) | 3 |
 | Le Noirmont | 3 |
@@ -2311,7 +2308,6 @@ Anhang I
 | Les Breuleux | 3 |
 | Les Enfers | 3 |
 | Les Genevez (JU) | 3 |
-| Lugnez | 3 |
 | Mervelier | 3 |
 | Mettembert | 3 |
 | Montfaucon | 3 |
@@ -2347,8 +2343,14 @@ Anhang 2
 |---|---|
 | La Chaux-de-Fonds | 1 Person: 15 336 2 Personen: 18 204 3 Personen: 19 932 4 Personen und mehr: 21 708 |
 | Le Locle | 1 Person: 15 336 2 Personen: 18 204 3 Personen: 19 932 4 Personen und mehr: 21 708 |
-| Val-de-Ruz | 1 Person: 16 368 2 Personen: 19 416 3 Personen: 21 264 4 Personen: 23 160 |
+| Val-de-Ruz | 1 Person: 16 188 2 Personen: 19 212 3 Personen: 21 036 4 Personen: 22 920 |
 | Val-de-Travers | 1 Person: 15 336 2 Personen: 18 204 3 Personen: 19 932 4 Personen und mehr: 21 708 |
+
+## Waadt
+
+| Gemeinde | Höchstbeträge (in Franken) |
+|---|---|
+| Oron | 1 Person: 17 040 2 Personen: 20 220 3 Personen: 22 140 4 Personen und mehr: 24 120 |
 
 [^1]: SR 831.30
 [^2]: SR 831.301
@@ -2356,4 +2358,4 @@ Anhang 2
 [^4]: SR 837.21
 [^5]: Fassung gemäss Ziff. I der V des EDI vom 19. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 612).
 [^6]: Eingefügt durch Ziff. I der V des EDI vom 11. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 740).
-[^7]: [AS 2020 1281, 6291]
+[^7]: [AS 2020 1281; 6291]
