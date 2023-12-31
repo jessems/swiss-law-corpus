@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Ordinanza del DFF dell' 11 aprile 2018 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-274-20230101-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-274-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sull’imposta alla fonte nel quadro dell’imposta federal
 
 (Ordinanza sull’imposta alla fonte, OIFo)
 
-dell’11 aprile 2018 (Stato 1° gennaio 2023)
+dell’11 aprile 2018 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -37,16 +37,23 @@ Per la ritenuta d’imposta alla fonte, alle persone indicate di seguito sono at
 - c. *tariffario C:* coniugi non separati legalmente o di fatto che esercitano entrambi un’attività lucrativa;
 - d. *tariffario D:*persone che ricevono prestazioni ai sensi dell’articolo 18 capoverso 3 della legge federale del 20 dicembre 1946[^3] sull’assicurazione per la vecchiaia e per i superstiti;
 - e. *tariffario E:* persone con imposizione secondo la procedura di conteggio semplificata di cui agli articoli 21–24;
-- f. *tariffario F:*lavoratori frontalieri secondo l’Accordo del 3 ottobre 1974[^4] tra la Svizzera e l’Italia relativo all’imposizione dei lavoratori frontalieri ed alla compensazione finanziaria a favore dei Comuni italiani di confine che risiedono in un Comune italiano di confine e il cui coniuge esercita un’attività lucrativa al di fuori della Svizzera;
+- f. *...*[^4]
 - g. *tariffario G:* persone assoggettate all’imposta alla fonte che percepiscono proventi compensativi di cui all’articolo 3 che non sono versati tramite il datore di lavoro;
 - h. *tariffario H:* persone celibi o nubili, divorziate, separate legalmente o di fatto o vedove, che vivono in comunione domestica con figli o persone bisognose al cui sostentamento provvedono in modo essenziale;
 - i. *tariffario L:* frontalieri secondo la Convenzione dell’11 agosto 1971[^5] tra la Confederazione Svizzera e la Repubblica federale di Germania per evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza (CDI‑D) che adempiono le condizioni richieste per il tariffario A;
 - j. *tariffario M:* frontalieri secondo la CDI-D che adempiono le condizioni richieste per il tariffario B;
 - k. *tariffario N:* frontalieri secondo la CDI-D che adempiono le condizioni richieste per il tariffario C;
 - l. *tariffario P:* frontalieri secondo la CDI-D che adempiono le condizioni richieste per il tariffario H;
-- m. *tariffario Q:* frontalieri secondo la CDI-D che adempiono le condizioni richieste per il tariffario G.
+- m. *tariffario Q:* frontalieri secondo la CDI-D che adempiono le condizioni richieste per il tariffario G;
+- n.[^6] *tariffario R:* lavoratori frontalieri imponibili secondo l’articolo 3 paragrafo 1 dell’Accordo del 23 dicembre 2020[^7] tra la Confederazione Svizzera e la Repubblica Italiana relativo all’imposizione dei lavoratori frontalieri (Accordo sui frontalieri CH‑I) che adempiono le condizioni richieste per il tariffario A;
+- o.[^8] *tariffario S:* lavoratori frontalieri imponibili secondo l’articolo 3 paragrafo 1 dell’Accordo sui frontalieri CH‑I che adempiono le condizioni richieste per il tariffario B;
+- p.[^9] *tariffario T:* lavoratori frontalieri imponibili secondo l’articolo 3 paragrafo 1 dell’Accordo sui frontalieri CH‑I che adempiono le condizioni richieste per il tariffario C;
+- q.[^10] *tariffario U:* lavoratori frontalieri imponibili secondo l’articolo 3 paragrafo 1 dell’Accordo sui frontalieri CH‑I che adempiono le condizioni richieste per il tariffario H;
+- r.[^11] *tariffario V:* lavoratori frontalieri imponibili secondo l’articolo 3 paragrafo 1 dell’Accordo sui frontalieri CH‑I che adempiono le condizioni richieste per il tariffario G.
 
 <sup>2</sup> L’aliquota per i proventi assoggettati all’imposta alla fonte secondo il capoverso 1 lettere d e g è stabilita nei numeri 1 e 2 dell’allegato.
+
+<sup>3</sup> L’imposta alla fonte applicata ai lavoratori frontalieri di cui al capoverso 1 lettere n–r ammonta all’80 per cento dell’imposta alla fonte secondo il tariffario per il quale i lavoratori frontalieri adempiono le condizioni.[^12]
 
 ###### Art. 2 Scadenza e calcolo dell’imposta alla fonte
 
@@ -70,7 +77,7 @@ Tuttavia il contribuente è assoggettato all’imposta alla fonte in Svizzera se
 
 - a. la rimunerazione della prestazione è a carico di uno stabilimento d’impresa o di una sede fissa del datore di lavoro in Svizzera;
 - b. viene effettuato un distacco di lavoratori tra società collegate e la società con sede in Svizzera è considerata il datore di lavoro effettivo; o
-- c. un prestatore estero di personale fornisce, in violazione dell’articolo 12 capoverso 2 della legge del 6 ottobre 1989[^6] sul collocamento, personale a prestito a un’impresa acquisitrice in Svizzera e la rimunerazione della prestazione è a carico di tale impresa acquisitrice.
+- c. un prestatore estero di personale fornisce, in violazione dell’articolo 12 capoverso 2 della legge del 6 ottobre 1989[^13] sul collocamento, personale a prestito a un’impresa acquisitrice in Svizzera e la rimunerazione della prestazione è a carico di tale impresa acquisitrice.
 
 ###### Art. 5 Obblighi di comunicazione
 
@@ -147,11 +154,15 @@ Una persona precedentemente assoggettata all’imposta alla fonte è tassata sec
 
 <sup>2</sup> Nell’ambito della procedura di tassazione l’autorità fiscale verifica se la persona assoggettata all’imposta alla fonte nell’anno fiscale soddisfa le condizioni della quasi residenza. A tal fine, determina secondo gli articoli 16–18 e 20–23 LIFD dapprima i proventi lordi mondiali e in seguito la quota dei proventi lordi imponibili in Svizzera.
 
+<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH‑I non può essere effettuata una tassazione ordinaria ulteriore in caso di quasi residenza.[^14]
+
 ###### Art. 15 Tassazione ordinaria ulteriore d’ufficio
 
 <sup>1</sup> Le competenti autorità fiscali cantonali possono procedere d’ufficio a una tassazione ordinaria ulteriore se dagli atti emerge il fondato sospetto che si è in presenza di una situazione estrema a favore o a sfavore del contribuente.
 
 <sup>2</sup> Per l’avvio di una procedura di tassazione ordinaria ulteriore d’ufficio si applica l’articolo 120 LIFD sulla prescrizione del diritto di tassare.
+
+<sup>3</sup> Per i lavoratori frontalieri secondo l’articolo 2 lettera b dell’Accordo sui frontalieri CH-I non può essere effettuata una tassazione ordinaria ulteriore d’ufficio.[^15]
 
 ###### Art. 16 Artisti, sportivi e conferenzieri
 
@@ -206,7 +217,7 @@ L’imposta è riscossa sulla base del salario lordo dichiarato dal datore di la
 
 ###### Art. 23 Versamento dell’imposta alla fonte da parte del datore di lavoro
 
-<sup>1</sup> Le disposizioni dell’ordinanza del 31 ottobre 1947[^7] sull’assicurazione per la vecchiaia e per i superstiti relative alla procedura di conteggio semplificata si applicano per analogia al conteggio e al versamento dell’imposta alla fonte alla competente cassa di compensazione AVS.
+<sup>1</sup> Le disposizioni dell’ordinanza del 31 ottobre 1947[^16] sull’assicurazione per la vecchiaia e per i superstiti relative alla procedura di conteggio semplificata si applicano per analogia al conteggio e al versamento dell’imposta alla fonte alla competente cassa di compensazione AVS.
 
 <sup>2</sup> Se l’imposta non è versata nonostante diffida della cassa di compensazione AVS, quest’ultima ne informa l’autorità fiscale del Cantone in cui ha sede o domicilio il datore di lavoro. L’autorità fiscale riscuote l’imposta conformemente alle prescrizioni della legislazione fiscale.
 
@@ -218,11 +229,11 @@ Dopo aver dedotto la provvigione cui ha diritto, la cassa di compensazione AVS v
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza del 19 ottobre 1993[^8] sull’imposta alla fonte è abrogata.
+L’ordinanza del 19 ottobre 1993[^17] sull’imposta alla fonte è abrogata.
 
 ###### Art. 26 Modifica di un altro atto normativo
 
-...[^9]
+...[^18]
 
 ###### Art. 27 Entrata in vigore
 
@@ -239,23 +250,23 @@ Allegato
 
 |  | franchi |
 |---|---|
-| fino a 18 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 0.00<br> 0.80; |
-| fino a 36 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 144.00<br> 2.40 in più; |
-| fino a 60 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 720.00<br> 4.30 in più; |
-| fino a 90 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 2 010.00<br> 7.60 in più; |
-| fino a 120 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 4 290.00<br> 10.50 in più; |
-| fino a 180 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 10 590.00<br> 13.00 in più; |
-| fino a 792 000 franchi di proventi lordi annui e per<br>ogni 100 franchi in più | 90 150.00<br> 11.50 in più. |
+| fino a 18 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 0.00<br> 0.80; |
+| fino a 36 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 144.00<br> 2.35 in più; |
+| fino a 60 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 708.00<br> 4.25 in più; |
+| fino a 90 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 1 983.00<br> 7.45 in più; |
+| fino a 120 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 4 218.00<br> 10.30 in più; |
+| fino a 180 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 10 398.00<br> 13.05 in più; |
+| fino a 780 000 franchi di proventi lordi annui e per <br>ogni 100 franchi in più | 88 698.00<br> 11.50 in più. |
 
 - 3. a. Per le persone sole l’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 19 capoverso 1 è fissata come segue:
 
 | – per un importo fino a | 25 000 franchi | 0,00 % |
 |---|---|---|
 | – per un importo superiore a 25 000 e fino a | 50 000 franchi | 0,35 % |
-| – per un importo superiore a 50 000 e fino a | 75 000 franchi | 0,60 % |
+| – per un importo superiore a 50 000 e fino a | 75 000 franchi | 0,55 % |
 | – per un importo superiore a 75 000 e fino a | 100 000 franchi | 1,30 % |
-| – per un importo superiore a 100 000 e fino a | 125 000 franchi | 1,70 % |
-| – per un importo superiore a 125 000 e fino a | 150 000 franchi | 2,00 % |
+| – per un importo superiore a 100 000 e fino a | 125 000 franchi | 1,60 % |
+| – per un importo superiore a 125 000 e fino a | 150 000 franchi | 1,95 % |
 | – per un importo superiore a 150 000 e fino a | 750 000 franchi | 2,60 % |
 | – per un importo superiore a | 750 000 franchi | 2,30 % |
 
@@ -263,11 +274,11 @@ Allegato
 
 | – per un importo fino a | 25 000 franchi | 0,00 % |
 |---|---|---|
-| – per un importo superiore a 25 000 e fino a | 50 000 franchi | 0,20 % |
+| – per un importo superiore a 25 000 e fino a | 50 000 franchi | 0,15 % |
 | – per un importo superiore a 50 000 e fino a | 75 000 franchi | 0,50 % |
 | – per un importo superiore a 75 000 e fino a | 100 000 franchi | 0,85 % |
 | – per un importo superiore a 100 000 e fino a | 125 000 franchi | 1,20 % |
-| – per un importo superiore a 125 000 e fino a | 150 000 franchi | 1,90 % |
+| – per un importo superiore a 125 000 e fino a | 150 000 franchi | 1,75 % |
 | – per un importo superiore a 150 000 e fino a | 900 000 franchi | 2,60 % |
 | – per un importo superiore a | 900 000 franchi | 2,30 % |
 
@@ -282,9 +293,18 @@ Allegato
 [^1]: RS 642.11
 [^2]: RS 642.118
 [^3]: RS 831.10
-[^4]: RS 0.642.045.43
+[^4]: Abrogata dal n. I dell’O del DFF del 31 ott. 2022, con effetto dal 1° gen. 2024 (RU 2023 398).
 [^5]: RS 0.672.913.62
-[^6]: RS 823.11
-[^7]: RS 831.101
-[^8]: [RU 1993 3324; 1994 394, 1788; 2001 1055; 2007 373 all. n. 1; 2010 4481; 2011 4329; 2013 783]
-[^9]: La mod. può essere consultata alla RU 2018 1829.
+[^6]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^7]: RS 0.642.045.43; FF 2021 1919
+[^8]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^9]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^10]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^11]: Introdotta dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^12]: Introdotto dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^13]: RS 823.11
+[^14]: Introdotto dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^15]: Introdotto dal n. I dell’O del DFF del 31 ott. 2022, in vigore dal 1° gen. 2024 (RU 2023 398).
+[^16]: RS 831.101
+[^17]: [RU 1993 3324; 1994 394, 1788; 2001 1055; 2007 373 all. n. 1; 2010 4481; 2011 4329; 2013 783]
+[^18]: La mod. può essere consultata alla RU 2018 1829.
