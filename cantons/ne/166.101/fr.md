@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.101"
 title: "Règlement d'exécution de la loi sur le notariat"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225176/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11624"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d'exécution de la loi sur le notariat (RELN)1)
 
 Etat au
-1er janvier 2023
+1er janvier 2024
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le notariat (LN), du 26 août 19962);
@@ -63,7 +63,7 @@ particulières au sens de l'article 727b du code des obligations6).
 
 1)
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 FO 1997 No 99
 2) RSN 166.10
 3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
@@ -72,7 +72,7 @@ attributions et l'organisation des départements et de la chancellerie d'État, 
 départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
 immédiat.
 4) RSN 166.10
-5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 6) RS 220
 
 1
@@ -248,7 +248,7 @@ Elle peut au besoin se réunir plus souvent.
 
 9)
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 RSN 152.510
 11) Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet au 19 octobre 2015
 (approbation par la Confédération en date du 30 décembre 2015)
@@ -297,62 +297,49 @@ d'autres pièces.
 Forme de
 l'examen
 
-Art. 16 L'examen comporte des épreuves écrites et des épreuves orales.
+Art. 1612) L’examen comporte des épreuves écrites et une épreuve orale.
 
 a) examen écrit
 
-Art. 17 1L'examen écrit a lieu en deux séances de quatre heures consécutives
+Art. 1713) 1L’examen écrit a lieu en trois séances de huit heures consécutives
 à des jours différents.
 2
 
-Il consiste dans la rédaction d'au moins un acte notarié par séance, d'après des
-thèmes choisis dans des matières différentes.
+Il consiste en trois épreuves distinctes, lesquelles doivent comprendre la
+rédaction d’au moins deux actes notariés, selon des thèmes établis par la
+commission dans des matières différentes.
+Le candidat rédige ses actes sous la surveillance d’une personne désignée par
+la commission. Il peut consulter les textes de loi et les éventuels ouvrages mis
+à sa disposition par la commission.
 3
 
-Le candidat rédige ses actes sous la surveillance d'un membre de la
-commission. Il ne peut consulter que les textes de loi.
 b) examen oral
 
-Art. 18 1L'examen oral a lieu en deux séances, en principe de quatre heures
-consécutives chacune, à dix jours d'intervalle au moins.
+Art. 1814) 1L'examen oral a lieu en une séance, en principe de quatre heures,
+séance qui est fixée au minimum dix jours après le dernier écrit.
 2
 
-Il porte sur les matières suivantes, envisagées sous l'angle notarial:
+Il porte sur les matières suivantes, envisagées sous l'angle notarial :
 
-Droit public
-– les règles du droit constitutionnel en matière de garantie de propriété;
-– la législation fédérale et cantonale sur l'aménagement du territoire et les
-constructions;
-– la législation cantonale sur les communes;
-– les dispositions du code de procédure civile concernant la procédure
-sommaire et la procédure non contentieuse, ainsi que la loi cantonale et le
-concordat intercantonal sur l'arbitrage;
-– la loi fédérale sur la poursuite pour dettes et la faillite et ses dispositions
-fédérales et cantonales d'application;
-– la législation fédérale et cantonale en matière d'impôts directs et indirects;
+a) droit public et droit privé fédéral et cantonal ;
+b) droit fiscal fédéral et cantonal ;
+c) législation sur le notariat.
+3
+
+La commission établit une liste exemplative des matières examinées qui est
+remise au candidat au début de son stage par l’intermédiaire du Conseil notarial.
+Appréciation de
+l'examen
+12)
+
+Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2024
+Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2024
+14) Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2024
+13)
+
 4
 
 166.101
-Droit privé
-– le code civil suisse et ses dispositions fédérales et cantonales d'application;
-– la loi fédérale sur le droit international privé, la convention de Lugano, la
-convention avec l'Italie et le traité avec les Etats-Unis d'Amérique;
-– la législation fédérale et cantonale sur le droit foncier rural et les améliorations
-foncières;
-– la législation sur l'acquisition d'immeubles par des personnes domiciliées à
-l'étranger;
-– le code des obligations et ses dispositions fédérales et cantonales
-d'application;
-– la loi fédérale sur le contrat d'assurance;
-Notariat
-– la loi sur le notariat et ses dispositions d'exécution.
-3
-
-Le département établit la liste des textes légaux et réglementaires
-correspondant aux matières indiquées.
-Appréciation de
-l'examen
-
 Art. 19 1La commission apprécie globalement l'examen écrit, d'une part, et
 l'examen oral, d'autre part. Elle entend le candidat avant d'apprécier l'examen
 écrit.
@@ -368,6 +355,24 @@ Pour réussir, le candidat doit être suffisant à l'examen écrit et à l'exame
 
 L'examen jugé suffisant est acquis au candidat.
 
+Retrait, nonprésentation,
+abandon
+
+Art. 19a15) 1Le candidat qui, sans motif légitime, se retire de l’examen est
+réputé avoir échoué. Il en va de même, s’il se retire ou ne se présente pas à une
+épreuve écrite ou orale voire l’abandonne en cours.
+En cas d’échec au sens de l'alinéa 1, à l’une des épreuves écrites, l’ensemble
+de l’examen écrit est réputé échoué. Les éventuelles épreuves écrites restantes
+sont annulées mais l’épreuve orale est maintenue.
+2
+
+3
+
+Néanmoins, si la commission décide que le motif est légitime, elle peut, si la
+nature du motif le permet dans un délai raisonnable, fixer une nouvelle date pour
+l’épreuve manquée tout en maintenant les autres épreuves écrites et orale ou,
+sinon, annuler l’intégralité de la session, celle-ci n’étant pas comptabilisée
+comme un échec pour le candidat.
 Délibérations de la Art. 20
 commission
 
@@ -407,17 +412,21 @@ Serment
 Art. 23 Le notaire prête le serment suivant:
 Je jure (ou je promets) d'observer fidèlement la Constitution et les lois de l'Etat;
 d'exercer la profession de notaire de manière indépendante et irréprochable;
+de respecter scrupuleusement le secret professionnel;
+de renseigner les parties en toute impartialité, de retranscrire fidèlement leur
+volonté et de sauvegarder équitablement les intérêts en cause;
+
+15)
+
+Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2024
 
 5
 
 166.101
-de respecter scrupuleusement le secret professionnel;
-de renseigner les parties en toute impartialité, de retranscrire fidèlement leur
-volonté et de sauvegarder équitablement les intérêts en cause;
 de ne jamais prêter mon ministère à aucun acte contraire à l'ordre public ou aux
 bonnes moeurs, et de ne compromettre d'aucune manière la dignité et la
 réputation du notariat.
-Art. 2412)
+Art. 2416)
 Sceau officiel
 
 Art. 25 1Le sceau officiel porte l'écusson cantonal, le nom du notaire, le ou les
@@ -426,7 +435,7 @@ prénoms dont il signe, ainsi que sa qualité et sa résidence.
 
 Le sceau remis par la chancellerie a seul qualité de sceau officiel.
 
-Signature notariale Art. 2613)
+Signature notariale Art. 2617)
 
 1
 
@@ -442,12 +451,12 @@ Section 1: Conservation
 Fournitures
 officielles
 
-Art. 2714) L'Etat fournit aux notaires, à leurs frais:
+Art. 2718) L'Etat fournit aux notaires, à leurs frais:
 – le répertoire général;
 – le minutaire;
 – le papier pour minute.
 
-Répertoire général Art. 2815)
+Répertoire général Art. 2819)
 
 1
 
@@ -475,23 +484,23 @@ inscription, avec l'indication du nombre d'exemplaires visés.
 
 Le répertoire général ne doit contenir aucune page blanche. A l'exception de la
 date de l'acte, les nombres peuvent y figurer en chiffres.
-
-12)
-
-Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-14) Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
-15) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-13)
-
-6
-
-166.101
 Minutaires
 
 Art. 29 1Les minutes des actes, ainsi que les copies mentionnées à l'article 78,
 alinéa 2, de la loi, sont conservées, par ordre chronologique, dans des
 minutaires.
+
+16)
+
+Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+18) Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
+19) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+17)
+
+6
+
+166.101
 2
 
 Chaque minutaire comprend un index alphabétique des noms des parties, ainsi
@@ -504,7 +513,7 @@ Mesures
 conservatoires
 a) papier
 
-Art. 3016) 1La minute de l'acte doit être établie sur le papier fourni à cet effet,
+Art. 3020) 1La minute de l'acte doit être établie sur le papier fourni à cet effet,
 sauf pour les actes mentionnés à l'article 78, alinéa 1, de la loi qui en sont
 exceptés.
 2
@@ -556,7 +565,7 @@ Forme des
 minutes
 a) contenu
 
-Art. 3517) 1Les minutes et copies d'actes conservées dans les minutaires
+Art. 3521) 1Les minutes et copies d'actes conservées dans les minutaires
 portent en marge:
 a) le numéro du minutaire;
 b) le numéro d'ordre de la minute ou de la copie dans le minutaire;
@@ -566,16 +575,6 @@ c) le numéro du volume et de la page du répertoire général où l'acte est in
 Elles mentionnent, après les signatures, la date des réquisitions d'inscription au
 registre foncier et des relations prescrites en matière fiscale, ainsi que la date
 d'établissement des expéditions et leurs destinataires.
-
-16)
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011 et A du
-21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
-17) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-
-7
-
-166.101
 3
 
 Les actes mentionnés à l'article 78, alinéa 1, lettres b et d, de la loi ne portent
@@ -584,12 +583,20 @@ le numéro du volume et de la page du répertoire général où l'acte est inscr
 b) pagination
 
 Art. 36 Chaque minute est paginée.
+20)
 
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011 et A du
+21 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
+21) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+
+7
+
+166.101
 c) nombre et
 signature des
 feuilles
 
-Art. 3718)
+Art. 3722)
 
 1
 
@@ -661,13 +668,6 @@ Vidimus de copies
 Art. 43 Lorsqu'une copie vidimée comprend plusieurs feuilles, le sceau du
 notaire doit être apposé sur chacune d'elles.
 
-18)
-
-8
-
-Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
-
-166.101
 Modifications
 apportées au
 corps de l'acte
@@ -680,6 +680,13 @@ comptés.
 
 Les mots et les nombres qu'il y a lieu d'ajouter sont placés en apostille à la fin
 de l'acte et appelés par des signes de renvoi.
+22)
+
+8
+
+Teneur selon A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+
+166.101
 3
 
 Le notaire mentionne, avant les signatures, le nombre des radiations et des
@@ -691,7 +698,7 @@ l'acte ne doivent pas en rendre la lecture ou la compréhension difficile à l'e
 
 Rectifications
 
-Art. 4619) 1Le notaire peut rectifier en tout temps, sous sa propre responsabilité,
+Art. 4623) 1Le notaire peut rectifier en tout temps, sous sa propre responsabilité,
 les inexactitudes qui résultent d'une inadvertance ou d'une erreur manifeste, de
 même que les erreurs d'écriture ou de calcul.
 2
@@ -705,7 +712,7 @@ Elles ne sont jamais introduites dans le corps de l'acte ou de ses expéditions.
 Acte
 complémentaire
 
-Art. 46a20) Les modifications d’acte n’entrant pas dans le champ d’application
+Art. 46a24) Les modifications d’acte n’entrant pas dans le champ d’application
 des renvois ou des rectifications nécessitent un acte complémentaire.
 
 Section 3: Réquisitions, relations et communications
@@ -733,7 +740,7 @@ des impôts
 immobiliers et de
 succession
 
-Art. 4821) 1Le notaire relate dans les dix jours à l’office des impôts immobiliers
+Art. 4825) 1Le notaire relate dans les dix jours à l’office des impôts immobiliers
 et de succession:
 a) tout acte authentique pouvant donner lieu à la perception de droits de
 mutation sur les transferts immobiliers ou de droits sur les donations entre
@@ -755,23 +762,25 @@ une relation.
 
 La relation a lieu même si l'opération est exonérée des droits ou de l'impôt.
 
-19)
+Art. 4926)
+
+23)
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 Introduit par A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
-21) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-20)
+25) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+26) Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+24)
 
 9
 
 166.101
-Art. 4922)
 Attestation relative
 à l’hypothèque
 légale (art. 247
 LCdir)
 
-Art. 49a23) Le notaire adresse, dans les dix jours dès celui où l'inscription de
+Art. 49a27) Le notaire adresse, dans les dix jours dès celui où l'inscription de
 l'acte peut être requise, l’attestation relative à l’hypothèque légale à l’Office des
 impôts immobiliers et de succession.
 
@@ -824,7 +833,7 @@ l'avènement du terme ou de la condition.
 
 Les pièces justificatives y afférentes, établies après la passation de l'acte, sont
 conservées en annexe à la minute.
-Art. 5524)
+Art. 5528)
 
 Section 5: Forme simplifiée
 Actes concernés
@@ -835,16 +844,6 @@ a) correction de routes et de cours d'eau;
 b) correction de limites prévue par la législation fédérale ou cantonale;
 c) correction de limites de peu d'importance.
 
-22)
-
-Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-Introduit par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-24) Abrogé par A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
-23)
-
-10
-
-166.101
 Modalités
 
 Art. 57 1La forme simplifiée consiste en un acte authentique sans autre
@@ -853,6 +852,15 @@ expédition que celle destinée au bureau du registre foncier.
 
 L'acte comprend au moins:
 
+27)
+28)
+
+10
+
+Introduit par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+Abrogé par A du 21 décembre 2022 (FO 2022 N° 51) avec effet au 1 er janvier 2023
+
+166.101
 a) la désignation des parties et de leurs représentants;
 b) le numéro, le nom local, la nature et la surface des biens-fonds touchés par
 l'acte;
@@ -917,12 +925,13 @@ archives
 
 Art. 63 Les archives notariales sont déposées et conservées aux archives de
 l'Etat.
+
+Délai de dépôt
+
 11
 
 166.101
-Délai de dépôt
-
-Art. 6425) 1Lorsqu'un notaire est atteint par la limite d'âge, quitte le canton,
+Art. 6429) 1Lorsqu'un notaire est atteint par la limite d'âge, quitte le canton,
 renonce à la pratique du notariat ou revêt une fonction incompatible avec celleci, il dépose son sceau à la chancellerie.
 2
 
@@ -936,7 +945,7 @@ Mesures
 conservatoires
 a) principes
 
-Art. 6526) 1En cas de décès, d'interdiction, de faillite, de sursis concordataire,
+Art. 6530) 1En cas de décès, d'interdiction, de faillite, de sursis concordataire,
 de délivrance d'un acte de défaut de biens définitif, de retrait de brevet ou de
 suspension, le Tribunal civil met sous scellés les minutes, registres et pièces de
 l'étude et prend le sceau sous sa garde.
@@ -971,23 +980,23 @@ Art. 68 La minute des actes à cause de mort est conservée dans le minutaire.
 
 Répertoire
 
-Art. 6927) 1Le notaire tient un répertoire alphabétique avec renvoi aux minutes
+Art. 6931) 1Le notaire tient un répertoire alphabétique avec renvoi aux minutes
 et aux minutaires concernés de tous les actes à cause de mort et actes
 similaires, au sens de la loi sur le traitement des actes à cause de mort et actes
-similaires (LACDM), du 2 novembre 201028), qu'il reçoit en la forme authentique.
+similaires (LACDM), du 2 novembre 201032), qu'il reçoit en la forme authentique.
 2Ce répertoire contient le nom, le prénom, la date de naissance et le domicile du
 
 testateur ou des parties à l'acte.
-Art. 70 à 7229)
+Art. 70 à 7233)
 
-25)
+29)
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-27) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-28) RSN 214.10
-29) Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-26)
+31) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+32) RSN 214.10
+33) Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+30)
 
 12
 
@@ -1016,8 +1025,8 @@ l'entrée en vigueur du nouveau droit.
 
 Ce délai peut être exceptionnellement prolongé par le département en cas de
 force majeure.
-Art. 7530)
-Abrogation du droit Art. 76 Le règlement d'exécution de la loi sur le notariat, du 29 mai 197331), est
+Art. 7534)
+Abrogation du droit Art. 76 Le règlement d'exécution de la loi sur le notariat, du 29 mai 197335), est
 antérieur
 abrogé.
 Entrée en vigueur
@@ -1033,16 +1042,16 @@ Le présent règlement entre en vigueur le 1er janvier 1998.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 1er janvier 202332)
+Disposition transitoire à la modification du 1er janvier 202336)
 Le matériel actuel fourni par l’Etat aux notaires, à leurs frais, peut continuer à
 être remis et utilisé par les notaires jusqu’à épuisement du stock.
 
-30)
+34)
 
 Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 RLN V 384
-32) FO 2022 N° 51
-31)
+36) FO 2022 N° 51
+35)
 
 13
 
@@ -1099,6 +1108,7 @@ Droit public ...................................................................
 Droit privé ...................................................................................
 Notariat ......................................................................................
 Appréciation de l'examen ................................................................
+Retrait, non-présentation, abandon .................................................
 Délibérations de la commission .......................................................
 Nouvel examen ...............................................................................
 Rapport au Conseil d'Etat ...............................................................
@@ -1106,6 +1116,8 @@ Serment ........................................................................
 Abrogé ............................................................................................
 Sceau officiel ..................................................................................
 Signature notariale ..........................................................................
+
+14
 
 9
 9
@@ -1124,6 +1136,7 @@ Signature notariale ............................................................
 18
 18
 19
+19a
 20
 21
 22
@@ -1132,17 +1145,12 @@ Signature notariale ............................................................
 25
 26
 
+166.101
 CHAPITRE 3
 Instrumentation des actes
 Section 1: Conservation
 Fournitures officielles ......................................................................
 Répertoire général ..........................................................................
-14
-
-27
-28
-
-166.101
 Minutaires .......................................................................................
 Mesures conservatoires ..................................................................
 a) papier .........................................................................................
@@ -1152,6 +1160,8 @@ a) principe ....................................................................
 b) copies ou extraits .......................................................................
 c) classement .................................................................................
 
+27
+28
 29
 30
 30
@@ -1235,21 +1245,21 @@ Extrait du registre foncier ....................................................
 
 Section 6: Déclarations
 Règle générale ...............................................................................
+
+60
+15
+
+166.101
 Déclaration sous serment ...............................................................
 a) prestation du serment .................................................................
 b) verbalisation ...............................................................................
 
-60
 61
 61
 62
 
 CHAPITRE 4
 Archives notariales et mesures conservatoires
-
-15
-
-166.101
 Section 1: Dispositions générales
 Lieu de dépôt des archives .............................................................
 Délai de dépôt .................................................................................
