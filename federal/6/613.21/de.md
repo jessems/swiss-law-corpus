@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Verordnung vom 7. November 2007 über den Finanz- und Lastenausgleich (FiLaV)"
 short: "FiLaV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-792-20230101-de-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-792-20240101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Finanz- und Lastenausgleich
 
 (FiLaV)
 
-vom 7. November 2007 (Stand am 1. Januar 2023)
+vom 7. November 2007 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -39,8 +39,8 @@ Das Ressourcenpotenzial eines Kantons ist in Anhang 1 festgelegt. Es basiert auf
 - a. der massgebenden Einkommen der natürlichen Personen;
 - b. der massgebenden quellenbesteuerten Einkommen;
 - c. der massgebenden Vermögen der natürlichen Personen;
-- d. der massgebenden Gewinne der juristischen Personen ohne besonderen Steuerstatus;
-- e. der massgebenden Gewinne der juristischen Personen mit besonderem <br> Steuerstatus;
+- d.[^2] der massgebenden Gewinne der juristischen Personen;
+- e.[^3] …
 - f. der massgebenden Steuerrepartitionen der direkten Bundessteuer.
 
 <sup>2</sup> Das Ressourcenpotenzial der Schweiz entspricht der Summe der Ressourcenpotenziale aller Kantone.
@@ -53,7 +53,7 @@ Das Ressourcenpotenzial eines Kantons ist in Anhang 1 festgelegt. Es basiert auf
 
 <sup>3</sup> Das erste Bemessungsjahr liegt gegenüber dem Referenzjahr um sechs, das letzte um vier Jahre zurück.
 
-###### Art. 3[^2] Ressourcenpotenzial pro Kopf der Einwohnerinnen und Einwohner
+###### Art. 3[^4] Ressourcenpotenzial pro Kopf der Einwohnerinnen und Einwohner
 
 Das Ressourcenpotenzial pro Kopf der Einwohnerinnen und Einwohner ist in Anhang 1 festgelegt. Es entspricht dem Verhältnis zwischen dem Ressourcenpotenzial und dem Durchschnitt der mittleren ständigen und nichtständigen Wohnbevölkerung in den Bemessungsjahren des Ressourcenpotenzials.
 
@@ -61,7 +61,7 @@ Das Ressourcenpotenzial pro Kopf der Einwohnerinnen und Einwohner ist in Anhang 
 
 <sup>1</sup> Der Ressourcenindex eines Kantons ist in Anhang 1 festgelegt. Er entspricht dem mit Faktor 100 multiplizierten Verhältnis zwischen dem Ressourcenpotenzial pro Kopf der Einwohnerinnen und Einwohner des Kantons und dem Ressourcenpotenzial pro Kopf der Einwohnerinnen und Einwohner der gesamten Schweiz.
 
-<sup>2</sup> …[^3]
+<sup>2</sup> …[^5]
 
 <sup>3</sup> Der Ressourcenindex der gesamten Schweiz beträgt 100 Indexpunkte.
 
@@ -69,51 +69,51 @@ Das Ressourcenpotenzial pro Kopf der Einwohnerinnen und Einwohner ist in Anhang 
 
 ###### Art. 5 Standardisierter Steuerertrag und Steuersatz
 
-<sup>1</sup> Der standardisierte Steuerertrag eines Kantons entspricht seinen massgebenden eigenen Ressourcen. Dieser Ertrag ergibt sich aus der Anwendung eines für alle Kantone einheitlichen proportionalen Steuersatzes (standardisierter Steuersatz) auf das Ressourcenpotenzial.[^4]
+<sup>1</sup> Der standardisierte Steuerertrag eines Kantons entspricht seinen massgebenden eigenen Ressourcen. Dieser Ertrag ergibt sich aus der Anwendung eines für alle Kantone einheitlichen proportionalen Steuersatzes (standardisierter Steuersatz) auf das Ressourcenpotenzial.[^6]
 
 <sup>2</sup>
 
-Der standardisierte Steuerertrag der Schweiz umfasst:[^5]
+Der standardisierte Steuerertrag der Schweiz umfasst:[^7]
 
-- a.[^6] die Steuereinnahmen, die alle Kantone und Gemeinden im Durchschnitt der Bemessungsjahre laut Finanzstatistik der öffentlichen Haushalte nach Statistikerhebungsverordnung vom 30. Juni 1993[^7] erzielt haben;
-- b. die Anteile der Kantone an den Einnahmen der direkten Bundessteuer gemäss Artikel 196 Absatz 1 des Bundesgesetzes vom 14. Dezember 1990[^8] über die direkte Bundessteuer (DBG) im Durchschnitt der Bemessungsjahre.
+- a.[^8] die Steuereinnahmen, die alle Kantone und Gemeinden im Durchschnitt der Bemessungsjahre laut Finanzstatistik der öffentlichen Haushalte nach Statistikerhebungsverordnung vom 30. Juni 1993[^9] erzielt haben;
+- b. die Anteile der Kantone an den Einnahmen der direkten Bundessteuer gemäss Artikel 196 Absatz 1 des Bundesgesetzes vom 14. Dezember 1990[^10] über die direkte Bundessteuer (DBG) im Durchschnitt der Bemessungsjahre.
 
 <sup>3</sup> Der standardisierte Steuersatz entspricht dem Verhältnis zwischen dem standardisierten Steuerertrag und dem Ressourcenpotenzial der Schweiz.
 
 <sup>4</sup> Der Index der standardisierten Steuererträge pro Einwohnerin und Einwohner entspricht dem Ressourcenindex.
 
-<sup>5</sup> Die Berechnung des standardisierten Steuerertrags sowie der standardisierte Steuersatz sind in Anhang 1 festgelegt.[^9]
+<sup>5</sup> Die Berechnung des standardisierten Steuerertrags sowie der standardisierte Steuersatz sind in Anhang 1 festgelegt.[^11]
 
 ### 2. Abschnitt: Massgebende Einkommen der natürlichen Personen
 
 ###### Art. 6 Berechnungsgrundlage für die einzelne natürliche Person
 
-<sup>1</sup> Das massgebende Einkommen einer natürlichen steuerpflichtigen Person entspricht ihrem steuerbaren Einkommen nach DBG[^10] abzüglich eines einheitlichen Freibetrags.
+<sup>1</sup> Das massgebende Einkommen einer natürlichen steuerpflichtigen Person entspricht ihrem steuerbaren Einkommen nach DBG[^12] abzüglich eines einheitlichen Freibetrags.
 
-<sup>2</sup> Der Freibetrag entspricht dem tiefsten steuerbaren Betrag für Ehepaare nach Artikel 36 Absätze 2 und 3 DBG des entsprechenden Bemessungsjahres.[^11]
+<sup>2</sup> Der Freibetrag entspricht dem tiefsten steuerbaren Betrag für Ehepaare nach Artikel 36 Absätze 2 und 3 DBG des entsprechenden Bemessungsjahres.[^13]
 
 <sup>3</sup> Ist das steuerbare Einkommen einer steuerpflichtigen Person kleiner als der Freibetrag, so ist ihr massgebendes Einkommen Null.
 
 ###### Art. 7 Berechnungsgrundlage für den Kanton
 
-Das massgebende Einkommen der natürlichen Personen eines Kantons ist in Anhang 2 festgelegt. Es entspricht der Summe der massgebenden Einkommen der im betreffenden Kanton steuerpflichtigen natürlichen Personen gemäss DBG[^12].
+Das massgebende Einkommen der natürlichen Personen eines Kantons ist in Anhang 2 festgelegt. Es entspricht der Summe der massgebenden Einkommen der im betreffenden Kanton steuerpflichtigen natürlichen Personen gemäss DBG[^14].
 
 ### 3. Abschnitt: Massgebende quellenbesteuerte Einkommen
 
 ###### Art. 8 Berechnungsgrundlage
 
-Das massgebende quellenbesteuerte Einkommens wird aufgrund der jährlichen Erhebung der Bruttolöhne der an der Quelle besteuerten natürlichen Personen und der Anzahl steuerpflichtige Personen gemäss den Artikeln 83 ff. und 91 ff. DBG[^13] berechnet.
+Das massgebende quellenbesteuerte Einkommen wird aufgrund der jährlichen Erhebung der Bruttolöhne der an der Quelle besteuerten natürlichen Personen und der Anzahl steuerpflichtige Personen gemäss den Artikeln 83 ff. und 91 ff. DBG[^15] berechnet.
 
 ###### Art. 9 Zusammensetzung
 
 Das massgebende quellenbesteuerte Einkommen eines Kantons ist in Anhang 3 festgelegt. Es setzt sich zusammen aus der Summe der massgebenden quellenbesteuerten Einkommen:
 
-- a. der gebietsansässigen Ausländerinnen und Ausländer gemäss Artikel 83 DBG[^14];
+- a. der gebietsansässigen Ausländerinnen und Ausländer gemäss Artikel 83 DBG[^16];
 - b. der ausländischen Verwaltungsrätinnen und Verwaltungsräte gemäss Artikel 93 DBG;
 - c. der vollständig besteuerten Grenzgängerinnen und Grenzgänger gemäss Artikel 91 DBG;
 - d. der begrenzt besteuerten Grenzgängerinnen und Grenzgänger gemäss Artikel 83 DBG und den Doppelbesteuerungsabkommen mit Österreich, Deutschland, Frankreich und Italien.
 
-###### Art. 10[^15] Berechnung
+###### Art. 10[^17] Berechnung
 
 <sup>1</sup> Die massgebenden quellenbesteuerten Einkommen eines Kantons werden nach Anhang 3 berechnet. Die Umrechnung der Bruttolöhne auf das Niveau der ordentlich besteuerten Einkommen erfolgt mittels des Faktors Gamma.
 
@@ -140,7 +140,7 @@ In die Berechnung miteinbezogen werden:
 
 <sup>2</sup> Ist das Reinvermögen einer steuerpflichtigen Person negativ, so ist das massgebende Vermögen Null.
 
-###### Art. 13[^16] Berechnung des Faktors Alpha
+###### Art. 13[^18] Berechnung des Faktors Alpha
 
 <sup>1</sup> Der Faktor Alpha entspricht der steuerlichen Ausschöpfung der Vermögen im Verhältnis zur steuerlichen Ausschöpfung der Einkommen. Grundlage für die Berechnung ist der Durchschnitt dieses Verhältnisses in den letzten verfügbaren sechs Bemessungsjahren. Der Faktor wird auf drei Kommastellen gerundet. Die Berechnung richtet sich nach Anhang 4.
 
@@ -154,7 +154,7 @@ Das massgebende Vermögen der natürlichen Personen eines Kantons ist in Anhang 
 
 ###### Art. 15 Berechnung für die einzelne juristische Person
 
-<sup>1</sup> Der massgebende Gewinn einer juristischen Person ohne besonderen Steuerstatus entspricht dem steuerbaren Reingewinn nach Artikel 58 DBG[^17] abzüglich des Nettoertrags aus Beteiligungen gemäss DBG.
+<sup>1</sup> Der massgebende Gewinn einer juristischen Person ohne besonderen Steuerstatus entspricht dem steuerbaren Reingewinn nach Artikel 58 DBG[^19] abzüglich des Nettoertrags aus Beteiligungen gemäss DBG.
 
 <sup>2</sup> Ist der Nettoertrag aus Beteiligungen grösser als der steuerbare Reingewinn, so ist der massgebende Gewinn null.
 
@@ -168,8 +168,8 @@ Die massgebenden Gewinne der juristischen Personen ohne besonderen Steuerstatus 
 
 Der massgebende Gewinn einer juristischen Person mit besonderem Steuerstatus entspricht der Summe:
 
-- a. des steuerbaren Gewinns aus den Einkünften aus der Schweiz gemäss Artikel 28 Absätze 2–4 des Bundesgesetzes vom 14. Dezember 1990[^18] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG);
-- b. des steuerbaren Reingewinns gemäss Artikel 58 DBG[^19], abzüglich des Nettoertrags aus Beteiligungen gemäss DBG und des steuerbaren Gewinns aus der Schweiz gemäss Buchstabe a, gewichtet mit dem Faktor Beta.
+- a. des steuerbaren Gewinns aus den Einkünften aus der Schweiz gemäss Artikel 28 Absätze 2–4 des Bundesgesetzes vom 14. Dezember 1990[^20] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG);
+- b. des steuerbaren Reingewinns gemäss Artikel 58 DBG[^21], abzüglich des Nettoertrags aus Beteiligungen gemäss DBG und des steuerbaren Gewinns aus der Schweiz gemäss Buchstabe a, gewichtet mit dem Faktor Beta.
 
 ###### Art. 18 Berechnung für den Kanton
 
@@ -177,7 +177,7 @@ Der massgebende Gewinn der juristischen Personen mit besonderem Steuerstatus ein
 
 ###### Art. 19 Berechnung der Faktoren Beta
 
-<sup>1</sup> Es wird für juristische Personen nach Artikel 28 Absätze 2–4 StHG[^20] je ein Faktor Beta berechnet. Sie sind in Anhang 6 festgelegt.
+<sup>1</sup> Es wird für juristische Personen nach Artikel 28 Absätze 2–4 StHG[^22] je ein Faktor Beta berechnet. Sie sind in Anhang 6 festgelegt.
 
 <sup>2</sup> Die Faktoren Beta sind für alle Kantone gleich.
 
@@ -185,9 +185,9 @@ Der massgebende Gewinn der juristischen Personen mit besonderem Steuerstatus ein
 
 <sup>4</sup> Die Faktoren Beta entsprechen der Summe aus je einem Basisfaktor und je einem Zuschlagsfaktor.
 
-<sup>5</sup> Für juristische Personen mit besonderem Steuerstatus, die nicht definitiv veranlagt sind, beträgt der Faktor Beta 1, es sei denn, dass provisorische Angaben in gleichwertiger Qualität wie die definitiv veranlagten Angaben geliefert werden können.[^21]
+<sup>5</sup> Für juristische Personen mit besonderem Steuerstatus, die nicht definitiv veranlagt sind, beträgt der Faktor Beta 1, es sei denn, dass provisorische Angaben in gleichwertiger Qualität wie die definitiv veranlagten Angaben geliefert werden können.[^23]
 
-<sup>6</sup> Eine provisorische Angabe ist von gleichwertiger Qualität, wenn im Zeitpunkt, in dem die Daten eines Bemessungsjahres erhoben werden, aufgrund der Steuererklärung die steuerbaren Einkünfte nach Artikel 17 bekannt sind.[^22]
+<sup>6</sup> Eine provisorische Angabe ist von gleichwertiger Qualität, wenn im Zeitpunkt, in dem die Daten eines Bemessungsjahres erhoben werden, aufgrund der Steuererklärung die steuerbaren Einkünfte nach Artikel 17 bekannt sind.[^24]
 
 ###### Art. 20 Basis- und Zusatzfaktor
 
@@ -195,11 +195,37 @@ Der massgebende Gewinn der juristischen Personen mit besonderem Steuerstatus ein
 
 Der Basisfaktor entspricht für:
 
-- a. juristische Personen mit besonderem Steuerstatus gemäss Artikel 28 Absatz 2 StHG[^23]: 0;
+- a. juristische Personen mit besonderem Steuerstatus gemäss Artikel 28 Absatz 2 StHG[^25]: 0;
 - b. juristische Personen mit besonderem Steuerstatus gemäss Artikel 28 Absatz 3 StHG: dem ersten Quartil der steuerbaren Anteile der übrigen Einkünfte aus dem Ausland aller juristischen Personen in der Schweiz, die gemäss Artikel 28 Absatz 3 StHG besteuert werden.
 - c. juristische Personen mit besonderem Steuerstatus gemäss Artikel 28 Absatz 4 StHG: dem ersten Quartil der steuerbaren Anteile der übrigen Einkünfte aus dem Ausland aller juristischen Personen in der Schweiz, die gemäss Artikel 28 Absatz 4 StHG besteuert werden.
 
 <sup>2</sup> Die Berechnung der Zuschlagsfaktoren richtet sich nach Anhang 6.
+
+### 6a. Abschnitt:[^26] Massgebende Gewinne der juristischen Personen unter Berücksichtigung der Gewinne aus Patenten
+
+###### Art. 20a Berechnung für die einzelne juristische Person
+
+<sup>1</sup> Die Berechnung des massgebenden Gewinns einer juristischen Person basiert auf dem steuerbaren Reingewinn nach Artikel 58 DBG[^27] abzüglich des Nettoertrags aus Beteiligungen nach DBG. Die Gewinne sind in ordentlich besteuerte Gewinne und Gewinne aus Patenten und vergleichbaren Rechten nach Artikel 24*b* des Bundesgesetzes vom 14. Dezember 1990[^28] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG) aufzuteilen.
+
+<sup>2</sup> Im Jahr der erstmaligen ermässigten Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten werden der Forschungs- und Entwicklungsaufwand nach Artikel 24*b* Absatz 3 StHG, jedoch ohne einen allfälligen Abzug nach Artikel 25*a* StHG, berücksichtigt. Dieser Aufwand wird reduziert gewichtet; die Gewichtung ist in Anhang 6*a* aufgeführt. Die Berechnung erfolgt im ersten Jahr, auch wenn der Kanton die Besteuerung innert fünf Jahren auf andere Weise sicherstellt.
+
+<sup>3</sup> Gewinne aus Patenten und vergleichbaren Rechten werden mit dem Faktor Zeta-2 gewichtet.
+
+<sup>4</sup> Der massgebende Gewinn einer juristischen Person entspricht der mit dem Faktor Zeta-1 gewichteten Summe aus den ordentlich besteuerten Gewinnen nach Absatz 1 und dem Ergebnis der Berechnungen nach den Absätzen 2 und 3.
+
+<sup>5</sup> Ist das Ergebnis der Berechnung negativ, beträgt der massgebende Gewinn Null.
+
+###### Art. 20b Berechnung der Faktoren Zeta-1 und Zeta-2
+
+<sup>1</sup> Der Faktor Zeta-1 entspricht dem Verhältnis der steuerlichen Ausschöpfung des Gewinns der juristischen Personen zur steuerlichen Ausschöpfung des Einkommens und Vermögens der natürlichen Personen. Grundlage für die Berechnung ist der Durchschnitt dieses Verhältnisses in den letzten verfügbaren sechs Bemessungsjahren. Der Faktor wird auf drei Kommastellen gerundet. Die Berechnung ist in Anhang 6*a* festgelegt.
+
+<sup>2</sup> Der Faktor Zeta-2 entspricht der durchschnittlichen Ausschöpfung der Gewinne aus Patenten und vergleichbaren Rechten nach Artikel 24*b* StHG[^29]. Grundlage für die Berechnung sind die Ermässigungen der Kantone im letzten verfügbaren Bemessungsjahr. Der Faktor wird auf drei Kommastellen gerundet. Die Berechnung ist in Anhang 6*a* festgelegt.
+
+<sup>3</sup> Die Faktoren Zeta-1 und Zeta-2 werden jeweils für das letzte Bemessungsjahr nach Artikel 2 Absatz 3 neu berechnet. Für die anderen Bemessungsjahre werden diese Faktoren aus den jeweiligen Vorjahren übernommen.
+
+###### Art. 20c Berechnung für den Kanton
+
+Die massgebenden Gewinne der juristischen Personen eines Kantons sind in Anhang 6*a* festgelegt. Sie entsprechen der Summe der massgebenden Gewinne der im Kanton steuerpflichtigen juristischen Personen.
 
 ### 7. Abschnitt: Massgebende Steuerrepartitionen
 
@@ -212,7 +238,7 @@ Die massgebenden Steuerrepartitionen eines Kantons (Anhang 7) entsprechen dem ge
 - a. der Summe der Gutschriften der direkten Bundessteuer, die in den Bemessungsjahren in anderen Kantonen zu seinen Gunsten verbucht wurden; und
 - b. der Summe der Gutschriften der direkten Bundessteuer, die er in den Bemessungsjahren zugunsten anderer Kantone verbucht hat.
 
-<sup>2</sup> Der Gewichtungsfaktor eines Kantons entspricht dem Verhältnis zwischen der Summe der massgebenden Einkommen und Gewinne des Kantons gemäss den Abschnitten 2, 3, 5 und 6 und dem Steueraufkommen der direkten Bundessteuer des Kantons in den Bemessungsjahren.
+<sup>2</sup> Der Gewichtungsfaktor eines Kantons entspricht dem Verhältnis zwischen der Summe der massgebenden Einkommen und Gewinne des Kantons nach den Abschnitten 2, 3 und 6*a* und dem Steueraufkommen der direkten Bundessteuer des Kantons in den Bemessungsjahren.[^30]
 
 ### 8. Abschnitt: Datenerhebung
 
@@ -222,7 +248,7 @@ Das EFD erlässt Weisungen für die Erhebung und die Lieferung der erforderliche
 
 ## 2. Kapitel: Ausgleichszahlungen
 
-###### Art. 22a[^24] Beiträge an die ressourcenschwachen Kantone
+###### Art. 22a[^31] Beiträge an die ressourcenschwachen Kantone
 
 <sup>1</sup>
 
@@ -233,11 +259,11 @@ Die Progression nach Artikel 3*a* Absatz 2 Buchstabe b FiLaG wird so festgelegt,
 
 <sup>2</sup> Die Berechnung der Beiträge an die ressourcenschwachen Kantone richtet sich nach Anhang 7*a*.
 
-###### Art. 23[^25] Leistung des Bundes
+###### Art. 23[^32] Leistung des Bundes
 
 Der Bund leistet 60 Prozent der notwendigen Mittel nach Artikel 22*a*.
 
-###### Art. 24[^26] Leistung der ressourcenstarken Kantone
+###### Art. 24[^33] Leistung der ressourcenstarken Kantone
 
 <sup>1</sup> Die Gesamtleistung der ressourcenstarken Kantone entspricht 40 Prozent der notwendigen Mittel nach Artikel 22*a*.
 
@@ -245,7 +271,7 @@ Der Bund leistet 60 Prozent der notwendigen Mittel nach Artikel 22*a*.
 
 <sup>3</sup> Die Berechnung der Beiträge der ressourcenstarken Kantone richtet sich nach Anhang 8.
 
-###### Art. 25 und 26[^27]
+###### Art. 25 und 26[^34]
 
 # 2. Titel: Lastenausgleich durch den Bund
 
@@ -253,7 +279,7 @@ Der Bund leistet 60 Prozent der notwendigen Mittel nach Artikel 22*a*.
 
 ###### Art. 27 Datengrundlage
 
-Datengrundlage sind Statistiken des Bundes gemäss dem Bundesstatistikgesetz vom 9. Oktober 1992[^28], dem Bundesgesetz vom 26. Juni 1998[^29] über die eidgenössische Volkszählung und den dazugehörigen Verordnungen des jeweils letzten verfügbaren Jahres.
+Datengrundlage sind Statistiken des Bundes gemäss dem Bundesstatistikgesetz vom 9. Oktober 1992[^35], dem Bundesgesetz vom 26. Juni 1998[^36] über die eidgenössische Volkszählung und den dazugehörigen Verordnungen des jeweils letzten verfügbaren Jahres.
 
 ###### Art. 28 Datenlieferungspflicht
 
@@ -271,12 +297,12 @@ Datengrundlage sind Statistiken des Bundes gemäss dem Bundesstatistikgesetz vom
 
 Der geografisch-topografische Lastenausgleich basiert auf folgenden vier Teilindikatoren der Kantone:
 
-- a.[^30] *Siedlungshöhe:* Anteil der ständigen Wohnbevölkerung mit einer Wohnhöhe von über 800 Metern über Meer an der gesamten ständigen Wohnbevölkerung;
+- a.[^37] *Siedlungshöhe:* Anteil der ständigen Wohnbevölkerung mit einer Wohnhöhe von über 800 Metern über Meer an der gesamten ständigen Wohnbevölkerung;
 - b. *Steilheit des Geländes:*Höhenmedian der produktiven Fläche gemäss Arealstatistik;
-- c.[^31] *Siedlungsstruktur:* Anteil der ständigen Wohnbevölkerung mit Wohnsitz ausserhalb des Hauptsiedlungsgebietes (Anhang 10) an der gesamten ständigen Wohnbevölkerung;
-- d.[^32] *geringe Bevölkerungsdichte:* Gesamtfläche in Hektaren pro Kopf der ständigen Einwohnerinnen und Einwohner gemäss Arealstatistik.
+- c.[^38] *Siedlungsstruktur:* Anteil der ständigen Wohnbevölkerung mit Wohnsitz ausserhalb des Hauptsiedlungsgebietes (Anhang 10) an der gesamten ständigen Wohnbevölkerung;
+- d.[^39] *geringe Bevölkerungsdichte:* Gesamtfläche in Hektaren pro Kopf der ständigen Einwohnerinnen und Einwohner gemäss Arealstatistik.
 
-<sup>2</sup> …[^33]
+<sup>2</sup> …[^40]
 
 ###### Art. 30 Lastenindizes und massgebende Sonderlasten
 
@@ -290,18 +316,18 @@ Der geografisch-topografische Lastenausgleich basiert auf folgenden vier Teilind
 
 Die massgebenden Sonderlasten eines Kantons entsprechen der gewichteten Differenz zwischen dem Lastenindex des Kantons und dem entsprechenden Lastenindex der gesamten Schweiz. Die Gewichte unterscheiden sich nach dem zu Grunde liegenden Teilindikator und lauten wie folgt:
 
-- a.[^34] *für den Teilindikator Siedlungshöhe:* ständige Wohnbevölkerung des Kantons mit Wohnhöhe von über 800 Metern über Meer;
+- a.[^41] *für den Teilindikator Siedlungshöhe:* ständige Wohnbevölkerung des Kantons mit Wohnhöhe von über 800 Metern über Meer;
 - b. *für den Teilindikator**Steilheit des Geländes:*produktive Fläche des Kantons gemäss Arealstatistik;
-- c.[^35] *für den Teilindikator Siedlungsstruktur:* ständige Wohnbevölkerung mit Wohnsitz ausserhalb der Hauptsiedlungsgebiete des Kantons;
-- d.[^36] *für den Teilindikator geringe Bevölkerungsdichte:* ständige Wohnbevölkerung des Kantons.
+- c.[^42] *für den Teilindikator Siedlungsstruktur:* ständige Wohnbevölkerung mit Wohnsitz ausserhalb der Hauptsiedlungsgebiete des Kantons;
+- d.[^43] *für den Teilindikator geringe Bevölkerungsdichte:* ständige Wohnbevölkerung des Kantons.
 
 <sup>5</sup> Ist der Lastenindex eines Kantons kleiner als der Lastenindex der gesamten Schweiz, so sind die massgebenden Sonderlasten des Kantons Null.
 
-<sup>6</sup> …[^37]
+<sup>6</sup> …[^44]
 
 ### 2. Abschnitt: Ausgleichszahlungen
 
-###### Art. 31[^38] Festlegung
+###### Art. 31[^45] Festlegung
 
 Der Ausgleichsbetrag für den geografisch-topografischen Lastenausgleich entspricht dem Ausgleichsbetrag des Vorjahres angepasst gemäss der Veränderungsrate des Landesindexes der Konsumentenpreise gegenüber dem Vorjahresmonat zum Zeitpunkt der Berechnung.
 
@@ -312,7 +338,7 @@ Der Ausgleichsbetrag wird wie folgt verwendet:
 - a. ein Drittel für die Abgeltung der massgebenden Sonderlasten aufgrund der Siedlungshöhe;
 - b. ein Drittel für die Abgeltung der massgebenden Sonderlasten aufgrund der Steilheit des Geländes;
 - c. ein Sechstel für die Abgeltung der massgebenden Sonderlasten aufgrund der Siedlungsstruktur;
-- d.[^39] ein Sechstel für die Abgeltung der massgebenden Sonderlasten aufgrund der geringen Bevölkerungsdichte.
+- d.[^46] ein Sechstel für die Abgeltung der massgebenden Sonderlasten aufgrund der geringen Bevölkerungsdichte.
 
 ###### Art. 33 Beiträge an die Kantone
 
@@ -336,19 +362,19 @@ Der Ausgleich von soziodemografischen Sonderlasten aufgrund der Bevölkerungsstr
 
 <sup>2</sup>
 
-Als Leistungen der Sozialhilfe im weiteren Sinn gelten bedarfsorientierte Geldleistungen, sofern sie personen- beziehungsweise haushaltsbezogen gewährt werden und soweit sie in der Statistik der Sozialhilfeempfängerinnen und Sozialhilfeempfänger gemäss Statistikerhebungsverordnung vom 30. Juni 1993[^40] aufgeführt sind. Dazu gehören insbesondere:
+Als Leistungen der Sozialhilfe im weiteren Sinn gelten bedarfsorientierte Geldleistungen, sofern sie personen- beziehungsweise haushaltsbezogen gewährt werden und soweit sie in der Statistik der Sozialhilfeempfängerinnen und Sozialhilfeempfänger gemäss Statistikerhebungsverordnung vom 30. Juni 1993[^47] aufgeführt sind. Dazu gehören insbesondere:
 
 - a. wirtschaftliche Sozialhilfe gemäss den kantonalen Sozialhilfegesetzen;
 - b. kantonal geregelte Bevorschussung von Alimenten;
-- c. Ergänzungsleistungen des Bundes, gewichtet mit dem kantonalen Finanzierungsanteil gemäss Artikel 13 Absatz 1 des Bundesgesetzes vom 6. Oktober 2006[^41] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
+- c. Ergänzungsleistungen des Bundes, gewichtet mit dem kantonalen Finanzierungsanteil gemäss Artikel 13 Absatz 1 des Bundesgesetzes vom 6. Oktober 2006[^48] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
 - d. kantonale Alters- und Invaliditätsbeihilfen;
 - e. kantonale Bedarfsleistungen im Zusammenhang mit Arbeitslosigkeit;
 - f. kantonale Mutterschaftsbeihilfen sowie Unterhaltszuschüsse an Familien mit Kindern;
-- g. kantonale Wohngelder beziehungsweise Wohnkostenzuschüsse.[^42]
+- g. kantonale Wohngelder beziehungsweise Wohnkostenzuschüsse.[^49]
 
-<sup>3</sup> Weist eine Leistung der Sozialhilfe im weiteren Sinn einen im gesamtschweizerischen Vergleich tiefen jährlichen Unterstützungsbeitrag pro Kopf der Empfängerinnen und Empfänger auf, so wird die Anzahl der Empfängerinnen und Empfänger dieser Leistung gewichtet. Die Finanzstatistik der Sozialhilfe im weiteren Sinn nach Statistikerhebungsverordnung bildet die Datengrundlage für die Gewichtung.[^43]
+<sup>3</sup> Weist eine Leistung der Sozialhilfe im weiteren Sinn einen im gesamtschweizerischen Vergleich tiefen jährlichen Unterstützungsbeitrag pro Kopf der Empfängerinnen und Empfänger auf, so wird die Anzahl der Empfängerinnen und Empfänger dieser Leistung gewichtet. Die Finanzstatistik der Sozialhilfe im weiteren Sinn nach Statistikerhebungsverordnung bildet die Datengrundlage für die Gewichtung.[^50]
 
-<sup>4</sup> Mehrfachbezüge werden einfach gezählt.[^44]
+<sup>4</sup> Mehrfachbezüge werden einfach gezählt.[^51]
 
 ###### Art. 35 Lastenindex und massgebende Sonderlasten
 
@@ -360,7 +386,7 @@ Als Leistungen der Sozialhilfe im weiteren Sinn gelten bedarfsorientierte Geldle
 
 <sup>4</sup> Die massgebenden Sonderlasten eines Kantons entsprechen der mit der ständigen Wohnbevölkerung gewichteten Differenz zwischen den Lasten pro Einwohnerin und Einwohner des Kantons und dem entsprechenden Mittelwert der Lasten pro Einwohnerin und Einwohner aller Kantone. Sind die Lasten pro Einwohnerin und Einwohner des Kantons kleiner als der Mittelwert, so sind die massgebenden Sonderlasten des Kantons Null.
 
-<sup>5</sup> …[^45]
+<sup>5</sup> …[^52]
 
 ### 2. Abschnitt: Massgebende Sonderlasten der Kernstädte
 
@@ -382,11 +408,11 @@ Die Sonderlasten der Kernstädte werden aufgrund folgender drei Teilindikatoren 
 
 <sup>4</sup> Die für einen Kanton massgebenden Sonderlasten der Kernstädte entsprechen der mit der ständigen Wohnbevölkerung gewichteten Differenz zwischen den Lasten pro Einwohnerin und Einwohner des Kantons und dem Mittelwert der Lasten pro Einwohnerin und Einwohner aller Kantone. Sind die Lasten pro Einwohnerin und Einwohner des Kantons kleiner als der Mittelwert der Kantone, so sind die massgebenden Sonderlasten des Kantons Null.
 
-<sup>5</sup> …[^46]
+<sup>5</sup> …[^53]
 
 ### 3. Abschnitt: Ausgleichszahlungen
 
-###### Art. 38[^47] Festlegung
+###### Art. 38[^54] Festlegung
 
 <sup>1</sup> Der Ausgleichsbetrag für den soziodemografischen Lastenausgleich entspricht dem Ausgleichsbetrag des Vorjahres angepasst gemäss der Veränderungsrate des Landesindexes der Konsumentenpreise gegenüber dem Vorjahresmonat zum Zeitpunkt der Berechnung.
 
@@ -428,9 +454,9 @@ Bei fehlerhaften, fehlenden oder nicht weiter verwertbaren Daten zum Ressourcenp
 
 <sup>3</sup> Die Erkenntnisse zur Datenqualität und die getroffenen Massnahmen werden dem betroffenen Kanton und der Konferenz der kantonalen Finanzdirektorinnen und ‑direktoren (FDK) mitgeteilt. Der betroffene Kanton hat Gelegenheit, sich innerhalb einer kurzen Frist zu den vorgenommenen Korrekturen und Schätzungen zu äussern.
 
-###### Art. 42a[^48] Nachträgliche Berichtigung von Ausgleichszahlungen
+###### Art. 42a[^55] Nachträgliche Berichtigung von Ausgleichszahlungen
 
-<sup>1</sup> Die Ausgleichszahlungen werden nachträglich berichtigt, wenn der Fehler der Ausgleichszahlungen bei einem Kanton pro Einwohnerin oder Einwohner mindestens 0,17 Prozent des durchschnittlichen Pro-Kopf-Ressourcenpotenzials der Schweiz entspricht (Erheblichkeitsgrenze).[^49]
+<sup>1</sup> Die Ausgleichszahlungen werden nachträglich berichtigt, wenn der Fehler der Ausgleichszahlungen bei einem Kanton pro Einwohnerin oder Einwohner mindestens 0,17 Prozent des durchschnittlichen Pro-Kopf-Ressourcenpotenzials der Schweiz entspricht (Erheblichkeitsgrenze).[^56]
 
 <sup>2</sup> Für die Berechnung der Erheblichkeitsgrenze ist das Ressourcenpotenzial des vom Fehler betroffenen Referenzjahres massgebend.
 
@@ -487,7 +513,7 @@ Der Wirksamkeitsbericht hat folgenden Inhalt:
   - 1. den Vollzug des Finanzausgleichs, insbesondere die Beschaffung der Daten für den Ressourcen- und Lastenausgleich,
   - 2. die jährliche Volatilität der Beiträge der ressourcenstarken Kantone an den horizontalen Ressourcenausgleich und der Ausgleichszahlungen an die ressourcenschwachen Kantone innerhalb der Berichtsperiode.
 - b. Er analysiert, inwieweit die Ziele des Finanz- und Lastenausgleichs in der Berichtsperiode erreicht wurden.
-- c.[^50]
+- c.[^57]
   Er erörtert mögliche Massnahmen, namentlich:
   - 1. die Anpassung der garantierten Mindestausstattung des Ressourcenausgleichs (Art. 3*a* Abs. 2 Bst. a FiLaG),
   - 2. die Anpassung der Dotation des Lastenausgleichs (Art. 9 FiLaG),
@@ -517,7 +543,7 @@ Der Wirksamkeitsbericht hat folgenden Inhalt:
 
 <sup>4</sup> Das Sekretariat der Fachgruppe wird durch die EFV wahrgenommen.
 
-###### Art. 49[^51] Vernehmlassung
+###### Art. 49[^58] Vernehmlassung
 
 Der Wirksamkeitsbericht wird den Kantonen in die Vernehmlassung gegeben.
 
@@ -531,9 +557,9 @@ Die Beiträge des Ressourcen-, Lasten- und Härteausgleichs sind halbjährlich j
 
 ## 1. Abschnitt: …
 
-###### Art. 51–53[^52]
+###### Art. 51–53[^59]
 
-###### Art. 54[^53]
+###### Art. 54[^60]
 
 ## 2. Abschnitt: Härteausgleich
 
@@ -545,8 +571,8 @@ Die Beiträge des Ressourcen-, Lasten- und Härteausgleichs sind halbjährlich j
 
 Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder Nettoentlastung des Bundes und der Kantone, die sich im Durchschnitt der Jahre 2004 und 2005 ergibt gemäss:
 
-- a. dem Bundesbeschluss vom 3. Oktober 2003[^54] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen;
-- b. dem Bundesgesetz vom 6. Oktober 2006[^55] über die Schaffung und die Änderungen von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen;
+- a. dem Bundesbeschluss vom 3. Oktober 2003[^61] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen;
+- b. dem Bundesgesetz vom 6. Oktober 2006[^62] über die Schaffung und die Änderungen von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen;
 - c. den Artikeln 3–9 und 23 FiLaG.
 
 ###### Art. 56 Beiträge an die Kantone
@@ -561,7 +587,7 @@ Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder N
 
 <sup>5</sup> Ein Kanton verliert seinen Anspruch auf den Härteausgleich ab dem Referenzjahr, in welchem sein Ressourcenindex auf über 100 Punkte steigt. Die Gesamtsumme des Härteausgleichs reduziert sich entsprechend.
 
-## 2a. Abschnitt:[^56] Temporäre Abfederungsmassnahmen
+## 2a. Abschnitt:[^63] Temporäre Abfederungsmassnahmen
 
 ###### Art. 56a
 
@@ -571,21 +597,27 @@ Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder N
 
 ## 3. Abschnitt: Wirksamkeitsbericht
 
-###### Art. 57[^57]
+###### Art. 57[^64]
 
-<sup>1</sup> Der Wirksamkeitsbericht für die Periode 2020–2025 umfasst eine zusätzliche Darstellung zur Umsetzung des Bundesgesetzes vom 28. September 2018[^58] über die Steuerreform und die AHV-Finanzierung in den Kantonen, namentlich der Instrumente des Abzugs von Forschungs- und Entwicklungsaufwand und des Abzugs für Eigenfinanzierung.
+<sup>1</sup> Der Wirksamkeitsbericht für die Periode 2020–2025 umfasst eine zusätzliche Darstellung zur Umsetzung des Bundesgesetzes vom 28. September 2018[^65] über die Steuerreform und die AHV-Finanzierung in den Kantonen, namentlich der Instrumente des Abzugs von Forschungs- und Entwicklungsaufwand und des Abzugs für Eigenfinanzierung.
 
 <sup>2</sup> Die Kantone stellen dem Bund die notwendigen Informationen zur Verfügung.
 
-## 3a. Abschnitt:[^59] Berechnung der massgebenden Gewinne der juristischen Personen
+## 3a. Abschnitt:[^66] Berechnung der massgebenden Gewinne der juristischen Personen
 
-###### Art. 57a[^60]
+###### Art. 57a[^67] Anwendung auf die Bemessungsjahre
+
+<sup>1</sup> Für Bemessungsjahre bis 2019 gelten die Bestimmungen des 1. Titels 1. Kapitel 5. und 6. Abschnitt, für Bemessungsjahre ab 2020 die Bestimmungen des 6*a*. Abschnitts.
+
+<sup>2</sup> Der Gewichtungsfaktor der Steuerrepartitionen nach Artikel 21 Absatz 2 basiert in den Bemessungsjahren bis 2019 auf den Gewinnen nach dem 1. Titel 1. Kapitel 5. und 6. Abschnitt, ab dem Bemessungsjahr 2020 auf den Gewinnen nach Abschnitt 6*a*.
 
 ###### Art. 57b Weiteranwendung der Faktoren Beta
 
-<sup>1</sup> Bei Gesellschaften, die ihren besonderen Steuerstatus nach Artikel 28 Absätze 2–4 StHG[^61] in der bis 31. Dezember 2019 geltenden Fassung verloren haben, werden in den Bemessungsjahren 2020–2024 die Faktoren Beta nach Artikel 23*a* Absatz 1 FiLaG auf den Gewinnanteil nach Artikel 17 Buchstabe b dieser Verordnung in der bis 31. Dezember 2025 geltenden Fassung angewendet. Dies gilt ebenso für Gesellschaften, die auf ihren Steuerstatus verzichtet haben, für die Bemessungsjahre 2017–2024. Die Gewinnanteile aus den Einkünften aus der Schweiz fliessen zu 100 Prozent in die Bemessungsgrundlage ein.
+<sup>1</sup> Bei Gesellschaften, die ihren besonderen Steuerstatus nach Artikel 28 Absätze 2–4 StHG[^68] in der bis 31. Dezember 2019 geltenden Fassung verloren haben, werden in den Bemessungsjahren 2020–2024 die Faktoren Beta nach Artikel 23*a* Absatz 1 FiLaG auf den Gewinnanteil nach Artikel 17 Buchstabe b dieser Verordnung in der bis 31. Dezember 2025 geltenden Fassung angewendet. Dies gilt ebenso für Gesellschaften, die auf ihren Steuerstatus verzichtet haben, für die Bemessungsjahre 2017–2024. Die Gewinnanteile aus den Einkünften aus der Schweiz fliessen zu 100 Prozent in die Bemessungsgrundlage ein.
 
-<sup>2</sup> und <sup>3</sup> …[^62]
+<sup>2</sup> Die Gewinne, die aufgrund der Reduktion des Volumens nach Artikel 23*a* Absatz 1 FiLaG nicht mehr der Gewichtung mit den Faktoren Beta unterstehen, werden nach Artikel 20*a* dieser Verordnung gewichtet.[^69]
+
+<sup>3</sup> Die Berechnung und die Faktoren Beta für das Referenzjahr 2020 sind in Anhang 6*a* festgelegt.[^70]
 
 ###### Art. 57c Datenerhebung zur Weiteranwendung der Faktoren Beta
 
@@ -593,11 +625,34 @@ Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder N
 
 <sup>2</sup> Für den Gewinn dieser juristischen Personen richtet sich die Berechnung des mit dem entsprechenden Faktor Beta multiplizierten Gewinnanteils nach Artikel 57*b* Absatz 1 nach dem gewichteten Durchschnitt der letzten drei Jahre als juristische Person mit besonderem Steuerstatus.
 
-<sup>2bis</sup> Der nach Absatz 2 berechnete Gewinnanteil gilt für nicht definitiv veranlagte Gesellschaften in den Bemessungsjahren 2020–2024 als von gleichwertiger Qualität wie definitiv veranlagte Angaben nach Artikel 19 Absätze 5 und 6 in der Fassung vom 1. Januar 2016[^63].[^64]
+<sup>2bis</sup> Der nach Absatz 2 berechnete Gewinnanteil gilt für nicht definitiv veranlagte Gesellschaften in den Bemessungsjahren 2020–2024 als von gleichwertiger Qualität wie definitiv veranlagte Angaben nach Artikel 19 Absätze 5 und 6 in der Fassung vom 1. Januar 2016[^71].[^72]
 
 <sup>3</sup> Ist eine juristische Person mit besonderem Steuerstatus Gegenstand einer Umstrukturierung, so wird die Gewichtung nach Artikel 57*b* anteilsmässig berücksichtigt.
 
-###### Art. 57d[^65]
+###### Art. 57d[^73] Festlegung der Faktoren Zeta-1 und Zeta-2
+
+<sup>1</sup> Sind für die Berechnung des Faktors Zeta-1 nach Artikel 20*b* Absatz 1 nicht Daten von sechs Bemessungsjahren verfügbar, so wird der Faktor Zeta-1 mit den Daten der verfügbaren Bemessungsjahre berechnet.
+
+<sup>2</sup>
+
+Liegen die Faktoren Zeta-1 und Zeta-2 in den Bemessungsjahren 2020–2026 ausserhalb der nachfolgenden Spannweiten, wird der jeweilige Zeta-Faktor auf den nächstliegenden Wert innerhalb der Spannweite festgelegt. Die Spannweiten betragen:
+
+- a. für den Faktor Zeta-1: zwischen 27,3 und 37,3 Prozent;
+- b. für den Faktor Zeta-2: zwischen 27,5 und 37,5 Prozent.
+
+## 3b. Abschnitt:[^74] Ergänzungsbeiträge
+
+###### Art. 57e Berechnungsgrundlage
+
+<sup>1</sup> Die Ergänzungsbeiträge nach Artikel 23*a* Absatz 4 FiLaG werden aufgrund der standardisierten Steuererträge des Referenzjahrs 2023 zuzüglich des Ressourcenausgleichs des jeweiligen Referenzjahrs berechnet.
+
+<sup>2</sup> Die Zahlungen werden so auf die ressourcenschwachen Kantone verteilt, dass alle berechtigten Kantone zusammen mit der Summe nach Absatz 1 denselben Wert erreichen. Die Berechnung ist in Anhang 20 festgelegt.
+
+###### Art. 57f Berücksichtigung der Ergänzungsbeiträge
+
+<sup>1</sup> Die Ergänzungsbeiträge sind nicht Bestandteil der Leistungen des Bundes an den Ressourcenausgleich nach Artikel 4 FiLaG.
+
+<sup>2</sup> Sie werden bei der Berechnung der Mindestausstattung nicht berücksichtigt.
 
 # 7. Titel: Schlussbestimmungen
 
@@ -605,8 +660,8 @@ Die Globalbilanz der NFA zeigt die geschätzte finanzielle Nettobelastung oder N
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 21. Dezember 1973[^66] über die Abstufung der Bundesbeiträge nach der Finanzkraft der Kantone.
-- 2. Verordnung vom 27. November 1989[^67] über den Finanzausgleich mit dem Kantonsanteil an der direkten Bundessteuer.
+- 1. Verordnung vom 21. Dezember 1973[^75] über die Abstufung der Bundesbeiträge nach der Finanzkraft der Kantone.
+- 2. Verordnung vom 27. November 1989[^76] über den Finanzausgleich mit dem Kantonsanteil an der direkten Bundessteuer.
 
 ###### Art. 59 Inkrafttreten
 
@@ -620,37 +675,37 @@ Anhang 1
 
 ## 1. Ressourcenpotenzial
 
-Kantonswerte für das Referenzjahr 2023
+Kantonswerte für das Referenzjahr 2024
 
-| Kanton | Ressourcenpotenzial<br><br>(in 1000 Fr.) | Mittlere ständige und nichtständige Wohnbevölkerung (Mittelwert 2017–2019) | Ressourcenpotenzial pro Kopf (in Fr.) | Ressourcenindex |
+| Kanton | Ressourcenpotenzial<br><br>(in 1000 Fr.) | Mittlere ständige und nichtständige <br>Wohnbevölkerung <br>(Mittelwert 2018–2020) | Ressourcenpotenzial <br>pro Kopf (in Fr.) | Ressourcenindex |
 |---|---|---|---|---|
-| Zürich | 69 182 707 | 1 525 010 | 45 365 | 123.1 |
-| Bern | 29 768 654 | 1 039 193 | 28 646 | 77.7 |
-| Luzern | 14 016 079 | 411 013 | 34 101 | 92.5 |
-| Uri | 961 307 | 36 759 | 26 152 | 70.9 |
-| Schwyz | 10 158 921 | 159 089 | 63 857 | 173.2 |
-| Obwalden | 1 500 687 | 38 005 | 39 486 | 107.1 |
-| Nidwalden | 2 522 194 | 43 266 | 58 295 | 158.1 |
-| Glarus | 1 093 947 | 40 701 | 26 878 | 72.9 |
-| Zug | 12 527 255 | 127 783 | 98 035 | 265.9 |
-| Freiburg | 8 251 171 | 318 643 | 25 895 | 70.2 |
-| Solothurn | 7 168 242 | 274 582 | 26 106 | 70.8 |
-| Basel-Stadt | 11 145 764 | 197 452 | 56 448 | 153.1 |
-| Basel-Landschaft | 10 387 196 | 289 116 | 35 927 | 97.5 |
-| Schaffhausen | 3 004 225 | 82 402 | 36 458 | 98.9 |
-| Appenzell A.Rh. | 1 738 787 | 55 338 | 31 421 | 85.2 |
-| Appenzell I.Rh. | 603 622 | 16 184 | 37 297 | 101.2 |
-| St. Gallen | 15 704 348 | 509 307 | 30 835 | 83.6 |
-| Graubünden | 6 303 254 | 205 542 | 30 667 | 83.2 |
-| Aargau | 20 303 296 | 679 361 | 29 886 | 81.1 |
-| Thurgau | 8 179 394 | 276 932 | 29 536 | 80.1 |
-| Tessin | 12 264 236 | 356 063 | 34 444 | 93.4 |
-| Waadt | 29 365 257 | 804 975 | 36 480 | 99.0 |
-| Wallis | 8 238 757 | 350 426 | 23 511 | 63.8 |
-| Neuenburg | 5 101 221 | 178 639 | 28 556 | 77.5 |
-| Genf | 25 372 555 | 500 784 | 50 666 | 137.4 |
-| Jura | 1 810 473 | 73 589 | 24 602 | 66.7 |
-| Total Kantone | 316 673 548 | 8 590 152 | 36 865 | 100.0 |
+| Zürich | 66 282 603 | 1 540 569 | 43 025 | 121.2 |
+| Bern | 27 768 683 | 1 043 168 | 26 620 | 75.0 |
+| Luzern | 13 573 498 | 414 145 | 32 775 | 92.3 |
+| Uri | 925 732 | 36 918 | 25 075 | 70.6 |
+| Schwyz | 10 104 117 | 160 525 | 62 944 | 177.3 |
+| Obwalden | 1 490 413 | 38 183 | 39 033 | 109.9 |
+| Nidwalden | 2 458 213 | 43 409 | 56 630 | 159.5 |
+| Glarus | 1 051 280 | 40 847 | 25 737 | 72.5 |
+| Zug | 12 245 279 | 128 918 | 94 985 | 267.5 |
+| Freiburg | 8 188 413 | 321 956 | 25 433 | 71.6 |
+| Solothurn | 7 053 088 | 276 439 | 25 514 | 71.9 |
+| Basel-Stadt | 10 978 574 | 198 357 | 55 347 | 155.9 |
+| Basel-Landschaft | 10 139 351 | 290 430 | 34 912 | 98.3 |
+| Schaffhausen | 2 942 991 | 82 901 | 35 500 | 100.0 |
+| Appenzell A.Rh. | 1 682 319 | 55 416 | 30 358 | 85.5 |
+| Appenzell I.Rh. | 600 227 | 16 229 | 36 986 | 104.2 |
+| St. Gallen | 15 040 548 | 512 156 | 29 367 | 82.7 |
+| Graubünden | 6 319 603 | 205 848 | 30 700 | 86.5 |
+| Aargau | 19 951 648 | 686 825 | 29 049 | 81.8 |
+| Thurgau | 8 117 240 | 279 920 | 28 998 | 81.7 |
+| Tessin | 11 585 845 | 355 030 | 32 633 | 91.9 |
+| Waadt | 28 737 137 | 811 648 | 35 406 | 99.7 |
+| Wallis | 8 170 361 | 352 781 | 23 160 | 65.2 |
+| Neuenburg | 4 861 447 | 177 977 | 27 315 | 76.9 |
+| Genf | 25 097 699 | 504 889 | 49 709 | 140.0 |
+| Jura | 1 738 477 | 73 716 | 23 583 | 66.4 |
+| Total Kantone | 307 104 787 | 8 649 199 | 35 507 | 100.0 |
 
 ## 2. Standardisierter Steuerertrag
 
@@ -660,9 +715,9 @@ Der standardisierte Steuerertrag der Schweiz entspricht den durchschnittlichen S
 
 Der standardisierte Steuersatz ist für alle Kantone gleich hoch und basiert auf dem Ressourcenpotenzial und den Steuereinnahmen der Gesamtheit der Kantone.
 
-Wert des standardisierten Steuersatzes für das Referenzjahr 2023
+Wert des standardisierten Steuersatzes für das Referenzjahr 2024
 
-Standardisierter Steuersatz für das Referenzjahr 2023 = 25,5 %
+Standardisierter Steuersatz für das Referenzjahr 2024 = 27,0 %
 
 Anhang 2
 
@@ -670,37 +725,37 @@ Anhang 2
 
 # Massgebendes Einkommen der natürlichen Personen
 
-Kantonswerte für das Referenzjahr 2023
+Kantonswerte für das Referenzjahr 2024
 
-| Kanton | Massgebendes Einkommen der natürlichen Personen (in 1000 Fr.) |
+| Kanton | Massgebendes Einkommen <br>der natürlichen Personen (in 1000 Fr.) |
 |---|---|
-| Zürich | 41 879 649 |
-| Bern | 18 652 985 |
-| Luzern | 8 316 781 |
-| Uri | 606 134 |
-| Schwyz | 6 289 793 |
-| Obwalden | 934 750 |
-| Nidwalden | 1 360 070 |
-| Glarus | 659 908 |
-| Zug | 5 839 667 |
-| Freiburg | 5 679 614 |
-| Solothurn | 5 251 403 |
-| Basel-Stadt | 5 382 247 |
-| Basel-Landschaft | 7 445 778 |
-| Schaffhausen | 1 504 128 |
-| Appenzell A.Rh. | 1 100 122 |
-| Appenzell I.Rh. | 360 810 |
-| St. Gallen | 9 010 956 |
-| Graubünden | 3 768 523 |
-| Aargau | 14 018 312 |
-| Thurgau | 5 325 537 |
-| Tessin | 7 172 369 |
-| Waadt | 18 638 884 |
-| Wallis | 5 580 338 |
-| Neuenburg | 3 052 640 |
-| Genf | 13 553 044 |
-| Jura | 1 061 266 |
-| Total Kantone | 192 445 705 |
+| Zürich | 42 807 298 |
+| Bern | 18 924 223 |
+| Luzern | 8 471 054 |
+| Uri | 616 051 |
+| Schwyz | 6 409 002 |
+| Obwalden | 971 821 |
+| Nidwalden | 1 386 601 |
+| Glarus | 674 031 |
+| Zug | 6 085 714 |
+| Freiburg | 5 824 996 |
+| Solothurn | 5 322 016 |
+| Basel-Stadt | 5 522 288 |
+| Basel-Landschaft | 7 447 618 |
+| Schaffhausen | 1 544 259 |
+| Appenzell A.Rh. | 1 109 802 |
+| Appenzell I.Rh. | 368 949 |
+| St. Gallen | 9 197 600 |
+| Graubünden | 3 884 014 |
+| Aargau | 14 334 723 |
+| Thurgau | 5 445 716 |
+| Tessin | 7 198 435 |
+| Waadt | 18 937 854 |
+| Wallis | 5 737 818 |
+| Neuenburg | 3 055 776 |
+| Genf | 13 853 851 |
+| Jura | 1 090 763 |
+| Total Kantone | 196 222 273 |
 
 Anhang 3
 
@@ -737,17 +792,17 @@ Anhang 3
 | (6) | Massgebendes quellenbesteuertes Einkommen der begrenzt besteuerten Grenzgängerinnen und Grenzgänger aus Frankreich mit Besteuerung durch Frankreich: [Bild] |
 | (7) | Massgebendes quellenbesteuertes Einkommen der begrenzt besteuerten Grenzgängerinnen und Grenzgänger aus Italien: [Bild] |
 
-## 3. Parameterwerte für das Referenzjahr 2023
+## 3. Parameterwerte für das Referenzjahr 2024
 
 | Parameter | Wert |
 |---|---|
-| γ<sub>2017</sub> | 0.379 |
 | γ<sub>2018</sub> | 0.381 |
 | γ<sub>2019</sub> | 0.385 |
+| γ<sub>2020</sub> | 0.392 |
 | δ | 0.750 |
-| SST<sub>2020</sub> | 0.261 |
 | SST<sub>2021</sub> | 0.259 |
 | SST<sub>2022</sub> | 0.258 |
+| SST<sub>2023</sub> | 0.255 |
 | TC | 0.125 |
 | TD | 0.045 |
 | TE | 0.035 |
@@ -767,37 +822,37 @@ Anhang 3
 - 4.4.4 *Formel (6), Grenzgängerinnen und Grenzgänger aus Frankreich (ohne Grenzgängerinnen und Grenzgänger aus Frankreich in Genf):*Die Besteuerung erfolgt durch Frankreich, die Schweiz erhält maximal 4,5 Prozent des Bruttoeinkommens. Der in der Schweiz steuerlich ausgeschöpfte Einkommensanteil wird durch Division des Steuerertrags, TF ⋅ δ **<sup>.</sup>** BQF, mit dem entsprechenden standardisierten Steuersatz, *SST*<sub>t+3</sub>, ermittelt.
 - 4.4.5 *Formel (7), Grenzgängerinnen und Grenzgänger aus Italien:*Rückvergütung von 40 Prozent der Steuereinnahmen an Italien. Das massgebende steuerbare Einkommen, γ ⋅ δ **<sup>.</sup>** BQG, wird um den Italien zustehenden Anteil, TG, korrigiert.
 
-## 5. Kantonswerte für das Referenzjahr 2023
+## 5. Kantonswerte für das Referenzjahr 2024
 
-| Kanton | Massgebende quellenbesteuerte Einkommen (in 1000 Fr.) |
+| Kanton | Massgebende quellenbesteuerte Einkommen <br>(in 1000 Fr.) |
 |---|---|
-| Zürich | 2 240 150 |
-| Bern | 648 672 |
-| Luzern | 325 679 |
-| Uri | 32 605 |
-| Schwyz | 166 161 |
-| Obwalden | 41 015 |
-| Nidwalden | 44 873 |
-| Glarus | 46 987 |
-| Zug | 255 480 |
-| Freiburg | 264 683 |
-| Solothurn | 230 905 |
-| Basel-Stadt | 811 957 |
-| Basel-Landschaft | 431 747 |
-| Schaffhausen | 162 691 |
-| Appenzell A.Rh. | 18 554 |
-| Appenzell I.Rh. | 9 831 |
-| St. Gallen | 503 958 |
-| Graubünden | 432 239 |
-| Aargau | 764 852 |
-| Thurgau | 324 755 |
-| Tessin | 1 173 651 |
-| Waadt | 1 377 616 |
-| Wallis | 435 256 |
-| Neuenburg | 284 132 |
-| Genf | 2 676 292 |
-| Jura | 111 223 |
-| Total Kantone | 13 815 964 |
+| Zürich | 2 160 107 |
+| Bern | 668 051 |
+| Luzern | 334 314 |
+| Uri | 33 484 |
+| Schwyz | 171 374 |
+| Obwalden | 42 087 |
+| Nidwalden | 46 063 |
+| Glarus | 48 847 |
+| Zug | 254 713 |
+| Freiburg | 268 349 |
+| Solothurn | 225 005 |
+| Basel-Stadt | 834 651 |
+| Basel-Landschaft | 437 653 |
+| Schaffhausen | 155 579 |
+| Appenzell A.Rh. | 21 279 |
+| Appenzell I.Rh. | 9 963 |
+| St. Gallen | 523 094 |
+| Graubünden | 443 477 |
+| Aargau | 785 262 |
+| Thurgau | 355 947 |
+| Tessin | 1 166 005 |
+| Waadt | 1 374 625 |
+| Wallis | 431 066 |
+| Neuenburg | 287 351 |
+| Genf | 2 755 968 |
+| Jura | 111 329 |
+| Total Kantone | 13 945 643 |
 
 Anhang 4
 
@@ -811,7 +866,7 @@ Anhang 4
 - <sub>[Bild]</sub> Reinvermögen
 - <sub>[Bild]</sub> Einkommenssteuereinnahmen der Kantone und Gemeinden
 - <sub>[Bild]</sub> Quellensteuereinnahmen der Kantone und Gemeinden
-- <sub>[Bild]</sub> Kantonsanteil an der direkten Bundessteuer nach Artikel 196 Absatz 1 DBG[^68]
+- <sub>[Bild]</sub> Kantonsanteil an der direkten Bundessteuer nach Artikel 196 Absatz 1 DBG[^77]
 - <sub>[Bild]</sub> Einkommenssteuereinnahmen der direkten Bundessteuer
 - <sub>[Bild]</sub> Massgebende Einkommen der natürlichen Personen
 - <sub>[Bild]</sub> Massgebende quellenbesteuerte Einkommen der natürlichen Personen
@@ -824,97 +879,100 @@ Anhang 4
 
 - 2.2 Der Faktor Alpha wird jährlich berechnet und basiert auf den letzten verfügbaren sechs Bemessungsjahren.
 
-## 3. Faktor Alpha für die Bemessungsjahre 2017–2019
+## 3. Faktor Alpha für die Bemessungsjahre 2018–2020
 
-|  | 2017 | 2018 | 2019 |
+|  | 2018 | 2019 | 2020 |
 |---|---|---|---|
-| Faktor Alpha | 0.014 | 0.015 | 0.015 |
+| Faktor Alpha | 0.015 | 0.015 | 0.015 |
 
 ## 4. Kommentar zur Berechnung des Faktors Alpha
 
 Der Faktor Alpha berechnet sich, indem die Ausschöpfung der Vermögen durch die Ausschöpfung der Einkommen dividiert wird. Die Ausschöpfung der Vermögen entspricht den gesamten Vermögenssteuereinnahmen der Kantone und Gemeinden dividiert durch die gesamten Reinvermögen der Schweiz. Für die Ausschöpfung der Einkommen werden die gesamten Einkommens- und Quellensteuereinnahmen der Kantone und Gemeinden inklusive dem Kantonsanteil an der direkten Bundessteuer auf Einkommen verwendet und durch die massgebenden Einkommen der natürlichen Personen gemäss Anhang 2 und den massgebenden quellenbesteuerten Einkommen gemäss Anhang 3 dividiert.
 
-## 5. Kantonswerte für das Referenzjahr 2023
+## 5. Kantonswerte für das Referenzjahr 2024
 
-| Kanton | Massgebendes Vermögen der natürlichen Personen (in 1000 Fr.) |
+| Kanton | Massgebendes Vermögen <br>der natürlichen Personen (in 1000 Fr.) |
 |---|---|
-| Zürich | 6 459 471 |
-| Bern | 2 698 759 |
-| Luzern | 1 473 459 |
-| Uri | 110 961 |
-| Schwyz | 1 871 038 |
-| Obwalden | 216 994 |
-| Nidwalden | 557 012 |
-| Glarus | 121 629 |
-| Zug | 1 155 943 |
-| Freiburg | 480 726 |
-| Solothurn | 424 631 |
-| Basel-Stadt | 955 042 |
-| Basel-Landschaft | 703 753 |
-| Schaffhausen | 225 049 |
-| Appenzell A.Rh. | 225 759 |
-| Appenzell I.Rh. | 95 375 |
-| St. Gallen | 1 745 420 |
-| Graubünden | 994 345 |
-| Aargau | 1 885 740 |
-| Thurgau | 929 357 |
-| Tessin | 1 149 468 |
-| Waadt | 2 307 878 |
-| Wallis | 856 490 |
-| Neuenburg | 294 011 |
-| Genf | 2 104 537 |
-| Jura | 111 698 |
-| Total Kantone | 30 154 544 |
+| Zürich | 6 808 256 |
+| Bern | 2 972 653 |
+| Luzern | 1 588 851 |
+| Uri | 118 664 |
+| Schwyz | 2 002 912 |
+| Obwalden | 235 831 |
+| Nidwalden | 593 311 |
+| Glarus | 126 431 |
+| Zug | 1 269 242 |
+| Freiburg | 511 650 |
+| Solothurn | 449 714 |
+| Basel-Stadt | 1 014 084 |
+| Basel-Landschaft | 726 751 |
+| Schaffhausen | 238 810 |
+| Appenzell A.Rh. | 239 535 |
+| Appenzell I.Rh. | 104 461 |
+| St. Gallen | 1 859 931 |
+| Graubünden | 1 057 076 |
+| Aargau | 1 987 817 |
+| Thurgau | 994 216 |
+| Tessin | 1 209 986 |
+| Waadt | 2 411 939 |
+| Wallis | 904 880 |
+| Neuenburg | 305 994 |
+| Genf | 2 293 556 |
+| Jura | 116 119 |
+| Total Kantone | 32 142 671 |
 
 Anhang 5
 
 (Art. 16)
 
-# Massgebende Gewinne der juristischen Personen ohne besonderen Steuerstatus
+# Massgebende Gewinne der <br>juristischen Personen ohne besonderen Steuerstatus
 
-Kantonswerte für das Referenzjahr 2023
+Kantonswerte für die Bemessungsjahre 2018 und 2019
 
-| Kanton | Massgebende Gewinne der juristischen Personen ohne besonderen Steuerstatus (in 1000 Fr.) |
-|---|---|
-| Zürich | 17 400 346 |
-| Bern | 7 304 781 |
-| Luzern | 3 542 833 |
-| Uri | 207 465 |
-| Schwyz | 1 643 385 |
-| Obwalden | 285 955 |
-| Nidwalden | 516 748 |
-| Glarus | 218 145 |
-| Zug | 3 447 976 |
-| Freiburg | 1 547 695 |
-| Solothurn | 1 183 877 |
-| Basel-Stadt | 3 449 679 |
-| Basel-Landschaft | 1 362 684 |
-| Schaffhausen | 467 739 |
-| Appenzell A.Rh. | 376 731 |
-| Appenzell I.Rh. | 136 039 |
-| St. Gallen | 4 086 815 |
-| Graubünden | 892 055 |
-| Aargau | 3 387 100 |
-| Thurgau | 1 577 950 |
-| Tessin | 2 558 404 |
-| Waadt | 4 399 493 |
-| Wallis | 1 253 414 |
-| Neuenburg | 1 040 130 |
-| Genf | 5 030 796 |
-| Jura | 487 548 |
-| Total Kantone | 67 805 781 |
+Nach Artikel 57*a* Absatz 1 gelten für Bemessungsjahre bis 2019 die Bestimmungen des 1. Titels 1. Kapitel 5. und 6. Abschnitt, für Bemessungsjahre ab 2020 die Bestimmungen des 6*a*. Abschnitts. Nachfolgende Tabelle enthält die massgebenden Gewinne der juristischen Personen ohne besonderen Steuerstatus für die Bemessungsjahre 2018 und 2019. Die massgebenden Gewinne der juristischen Personen für das Referenzjahr 2024 (Bemessungsjahre 2018–2020) werden in Anhang 6*a* ausgewiesen.
+
+| Kanton | Massgebende Gewinne der juristischen Personen <br>ohne besonderen Steuerstatus (in 1000 Fr.) |  |
+|---|---|---|
+|  | 2018 | 2019 |
+| Zürich | 17 853 573 | 17 150 562 |
+| Bern | 7 025 131 | 6 723 569 |
+| Luzern | 3 528 199 | 3 494 293 |
+| Uri | 210 594 | 196 490 |
+| Schwyz | 1 553 410 | 1 793 220 |
+| Obwalden | 277 942 | 281 630 |
+| Nidwalden | 549 725 | 506 449 |
+| Glarus | 200 329 | 202 392 |
+| Zug | 3 376 925 | 3 515 711 |
+| Freiburg | 1 446 486 | 1 636 853 |
+| Solothurn | 1 253 999 | 1 247 246 |
+| Basel-Stadt | 2 811 921 | 4 697 037 |
+| Basel-Landschaft | 1 322 943 | 1 410 179 |
+| Schaffhausen | 425 183 | 550 981 |
+| Appenzell A.Rh. | 380 825 | 371 589 |
+| Appenzell I.Rh. | 135 906 | 152 018 |
+| St. Gallen | 4 182 776 | 3 850 521 |
+| Graubünden | 920 816 | 868 681 |
+| Aargau | 3 322 451 | 3 380 977 |
+| Thurgau | 1 495 355 | 1 717 035 |
+| Tessin | 2 599 792 | 2 188 955 |
+| Waadt | 4 162 810 | 4 986 300 |
+| Wallis | 1 221 589 | 1 294 116 |
+| Neuenburg | 1 055 234 | 1 083 771 |
+| Genf | 5 184 689 | 5 134 010 |
+| Jura | 487 032 | 516 233 |
+| Total Kantone | 66 985 633 | 68 950 817 |
 
 Anhang 6
 
 (Art. 18–20)
 
-# Massgebende Gewinne der juristischen Personen<br>mit besonderem Steuerstatus
+# Massgebende Gewinne der juristischen Personen <br>mit besonderem Steuerstatus
 
 ## Zuschlagsfaktoren für die Berechnungen der Faktoren Beta
 
 ## 1. Definition der Variablen und Parameter
 
-- π Kantonsanteil an der direkten Bundessteuer gemäss Artikel 196 Absatz 1 DBG[^69]
+- π Kantonsanteil an der direkten Bundessteuer gemäss Artikel 196 Absatz 1 DBG[^78]
 - TDBG Gewinnsteuersatz der direkten Bundessteuer gemäss Artikel 68 DBG
 - β* Basisfaktor gemäss Artikel 20 Absatz 1
 - ω Reduktionsfaktor (Entgelt an die Kantone für die Erhebung der direkten Bundessteuer)
@@ -947,37 +1005,154 @@ Die Zuschlagsfaktoren gemäss Artikel 20 Absatz 2 werden gemäss folgender Forme
 
 Die Faktoren Beta berechnen sich aus einem Basisfaktor β* und einem Zuschlagsfaktor. Der Zuschlagsfaktor berechnet sich wie folgt: In einem ersten Schritt wird der Gewinnsteuersatz der direkten Bundessteuer, TDBG, mit dem Kantonsanteil, π, multipliziert (TDBG · π). Anschliessend erfolgt eine Korrektur um den Teil, der bereits im Basisfaktor enthalten ist (1–β*). Mit einer weiteren Korrektur (1–ϖ) wird dem Umstand Rechnung getragen, dass der Kantonsanteil an der direkten Bundessteuer zumindest teilweise einer Bezugsprovision an die Kantone gleichkommt. In einem letzten Schritt wird dieser bereinigte Steuersatz durch die Division mit dem standardisierten Steuersatz des Jahres 2019, SST<sub>2019</sub>, auf einen auf die Gewinne anwendbaren Faktor hochgerechnet.
 
-## 6. Kantonswerte für das Referenzjahr 2023
+## 6. Kantonswerte für die Bemessungsjahre 2018 und 2019
 
-| Kanton | Massgebende Gewinne der juristischen Personen mit besonderem Steuerstatus (in 1000 Fr.) |
+Nach Artikel 57*a* Absatz 1 gelten für Bemessungsjahre bis 2019 die Bestimmungen des 1. Titels 1. Kapitel 5. und 6. Abschnitt, für Bemessungsjahre ab 2020 die Bestimmungen des 6*a*. Abschnitts. Nachfolgende Tabelle enthält die massgebenden Gewinne der juristischen Personen mit besonderem Steuerstatus für die Bemessungsjahre 2018 und 2019. Die massgebenden Gewinne der juristischen Personen für das Referenzjahr 2024 (Bemessungsjahre 2018–2020) werden in Anhang 6*a* ausgewiesen.
+
+| Kanton | Massgebende Gewinne der juristischen Personen <br>mit besonderem Steuerstatus (in 1000 Fr.) |  |
+|---|---|---|
+|  | 2018 | 2019 |
+| Zürich | 822 325 | 1 694 879 |
+| Bern | 226 844 | 413 092 |
+| Luzern | 345 082 | 713 242 |
+| Uri | 1 057 | 1 005 |
+| Schwyz | 180 659 | 227 045 |
+| Obwalden | 15 580 | 25 919 |
+| Nidwalden | 31 057 | 35 289 |
+| Glarus | 37 752 | 44 902 |
+| Zug | 1 755 699 | 2 423 292 |
+| Freiburg | 384 056 | 374 020 |
+| Solothurn | 27 857 | 41 504 |
+| Basel-Stadt | 527 460 | 967 721 |
+| Basel-Landschaft | 368 216 | 689 403 |
+| Schaffhausen | 580 303 | 640 753 |
+| Appenzell A.Rh. | 25 042 | 21 551 |
+| Appenzell I.Rh. | 638 | 552 |
+| St. Gallen | 345 626 | 386 582 |
+| Graubünden | 106 290 | 91 778 |
+| Aargau | 115 605 | 39 947 |
+| Thurgau | 10 782 | 17 797 |
+| Tessin | 99 948 | 140 314 |
+| Waadt | 2 798 601 | 2 346 761 |
+| Wallis | 7 921 | 7 244 |
+| Neuenburg | 443 248 | 98 567 |
+| Genf | 1 851 934 | 2 296 165 |
+| Jura | 6 104 | 26 437 |
+| Total Kantone | 11 115 685 | 13 765 760 |
+
+Anhang 6a
+
+(Art. 20*a,* 20*b* und 20*c*)
+
+# Massgebende Gewinne der juristischen Personen
+
+## 1. Definition der Variablen und Parameter
+
+Die Zeta-Faktoren gewichten die Gewinne der juristischen Personen im Ressourcenpotenzial gemäss ihrer steuerlichen Ausschöpfung. Es wird unterschieden zwischen den ordentlich besteuerten Gewinnen, die ausschliesslich mit Zeta-1 gewichtet werden, und den Gewinnen aus Patenten und vergleichbaren Rechten (Boxengewinnen), die reduziert besteuert und deshalb vorab mit Zeta-2 und anschliessend mit Zeta-1 gewichtet werden.
+
+| <sub>[Bild]</sub> | Gewichtungsfaktor für die Gewinne der juristischen Personen. Entspricht dem Verhältnis der steuerlichen Ausschöpfung der Gewinne der juristischen Personen zur steuerlichen Ausschöpfung der Einkommen und Vermögen der natürlichen Personen. |
 |---|---|
-| Zürich | 1 263 060 |
-| Bern | 792 505 |
-| Luzern | 426 943 |
-| Uri | 874 |
-| Schwyz | 199 861 |
-| Obwalden | 19 455 |
-| Nidwalden | 44 441 |
-| Glarus | 40 247 |
-| Zug | 1 863 924 |
-| Freiburg | 388 577 |
-| Solothurn | 30 110 |
-| Basel-Stadt | 683 283 |
-| Basel-Landschaft | 445 667 |
-| Schaffhausen | 626 788 |
-| Appenzell A.Rh. | 22 603 |
-| Appenzell I.Rh. | 785 |
-| St. Gallen | 347 162 |
-| Graubünden | 109 601 |
-| Aargau | 63 311 |
-| Thurgau | 14 320 |
-| Tessin | 138 213 |
-| Waadt | 2 592 476 |
-| Wallis | 7 314 |
-| Neuenburg | 363 272 |
-| Genf | 1 921 417 |
-| Jura | 20 108 |
-| Total Kantone | 12 426 318 |
+| [Bild] | Gewichtungsfaktor für die Boxengewinne. Entspricht dem durchschnittlichen steuerbaren Anteil der Boxengewinne nach (statutarischer) Entlastung unter Einbezug des Anteils an der direkten Bundessteuer *π.* |
+| [Bild] | Basisfaktor für [Bild]. Entspricht dem durchschnittlichen steuerbaren Anteil der Boxengewinne nach (statutarischer) Entlastung. |
+| [Bild] | Massgebende Gewinne des Kantons k |
+| [Bild] | Massgebende Einkommen der natürlichen Personen Total |
+| [Bild] | Massgebende quellenbesteuerte Einkommen der natürlichen Personen Total |
+| [Bild] | Massgebende Vermögen der natürlichen Personen Total |
+| [Bild] | Bemessungsgrundlage der Gewinne der juristischen Personen des Kantons k |
+| [Bild] | Bemessungsgrundlage der Gewinne der juristischen Personen Total |
+| [Bild] | Boxengewinne Total |
+| [Bild] | Boxengewinne des Kantons k |
+| [Bild] | Ordentliche Gewinne Total |
+| [Bild] | Ordentliche Gewinne des Kantons k |
+| [Bild] | Gewinnsteuereinnahmen juristischer Personen der Kantone und Gemeinden (inklusive Kantonsanteile an der direkten Bundessteuer) |
+| [Bild] | Gewinnsteuereinnahmen juristischer Personen der Kantone und Gemeinden ohne Kantonsanteil an der direkten Bundessteuer |
+| [Bild] | Einkommens-, Quellen- und Vermögenssteuereinnahmen der Kantone und Gemeinden (inklusive Kantonsanteile an der direkten Bundessteuer) |
+| [Bild] | Ermässigung bei der Berechnung des steuerbaren Gewinns nach Art. 24*b* StHG[^79] des Kantons k |
+| [Bild] | Gewinnsteuereinnahmen juristischer Personen der direkten Bundessteuer |
+| [Bild] | Kantonsanteil an der direkten Bundessteuer nach Artikel 196 Absatz 1 DBG |
+| [Bild] | Summe der Forschungs- und Entwicklungsaufwände nach Artikel 24*b* Absatz 3, jedoch ohne allfällige Abzüge nach Artikel 25*a* StHG der Unternehmen im Kanton k |
+| [Bild] | Anteil der nicht mehr mit den Faktoren Beta gewichteten Gewinne nach Artikel 57*b* (Umbuchungsfaktor) |
+
+## 2. Berechnung
+
+- 2.1 Die massgebenden Gewinne der juristischen Personen eines Kantons ergeben sich aus der Multiplikation der Bemessungsgrundlage mit dem Faktor Zeta-1:
+
+[Bild]
+
+- 2.2 Der Faktor Zeta-1 nach Artikel 20*b* Absatz 1 berechnet sich aus dem Verhältnis der steuerlichen Ausschöpfung der Gewinne der juristischen Personen zur steuerlichen Ausschöpfung der Einkommen und Vermögen der natürlichen Personen:
+
+[Bild]
+
+- 2.3 Der Faktor Zeta-1 wird jährlich berechnet und basiert auf den letzten verfügbaren sechs Bemessungsjahren.
+- 2.4 Die Bemessungsgrundlage der Gewinne der juristischen Personen besteht aus der Summe der ordentlichen Gewinne, der gewichteten Boxengewinne und der gewichteten Forschungs- und Entwicklungsaufwände nach Artikel 20*a* Absatz 2:
+
+[Bild]
+
+- 2.5 Der Faktor Zeta-2 nach Artikel 20*b* Absatz 2 wird jährlich berechnet und basiert auf der durchschnittlichen Tiefergewichtung der Boxengewinne im letzten verfügbaren Bemessungsjahr (Basisfaktor <sub>[Bild]</sub>). Zudem wird berücksichtigt, dass der Kantonsanteil an der direkten Bundessteuer den Kantonen ohne Reduktion zukommt:
+
+[Bild]
+
+[Bild]
+
+## 3. Faktoren Zeta und Gewichtung des Forschungs- und Entwicklungsaufwands für das Bemessungsjahr 2020
+
+|  | 2018 | 2019 | 2020 |
+|---|---|---|---|
+| <sub>[Bild]</sub> | – | – | 34.0 % |
+| [Bild] | – | – | 31.6 % |
+| Gewichtung F+E-Aufwand | – | – | 68.4 % |
+
+## 4. Weiteranwendung der Faktoren Beta in den Bemessungsjahren 2017–2024
+
+- 4.1 Für die Bemessungsjahre t = 2017–2024 werden die massgebenden Gewinne der juristischen Personen nach Artikel 57*b* sowohl mit der Berechnungsweise nach Anhang 6 <sub>[Bild]</sub> wie auch mit der Berechnungsweise nach Ziffer 2 dieses Anhangs <sub>[Bild]</sub> berechnet. Die massgebenden Gewinne <sub>[Bild]</sub> berechnen sich aus dem mit dem Umbuchungsfaktor <sub>[Bild]</sub> gewichteten Mittel der beiden Resultate:
+
+[Bild]
+
+- 4.2 Der Umbuchungsfaktor beträgt in den Bemessungsjahren:
+
+| t | 2017–2020 | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|---|
+| [Bild] | 0 % | 20 % | 40 % | 60 % | 80 % |
+
+- 4.3 Die Faktoren Beta betragen in der Übergangsphase:
+
+|  | Basisfaktor β* | Zuschlagsfaktor | Faktor β |
+|---|---|---|---|
+| Holdinggesellschaften | 0.0 % | 2.8 % | 2.8 % |
+| Domizilgesellschaften | 9.9 % | 2.5 % | 12.4 % |
+| gemischte Gesellschaften | 10.0 % | 2.5 % | 12.5 % |
+
+## 5. Kantonswerte für das Referenzjahr 2024
+
+| Kanton | Massgebende Gewinne der juristischen <br>Personen (in 1000 Fr.) |
+|---|---|
+| Zürich | 14 495 404 |
+| Bern | 5 575 086 |
+| Luzern | 3 235 776 |
+| Uri | 156 650 |
+| Schwyz | 1 530 169 |
+| Obwalden | 238 471 |
+| Nidwalden | 436 683 |
+| Glarus | 196 447 |
+| Zug | 4 671 541 |
+| Freiburg | 1 635 447 |
+| Solothurn | 1 022 808 |
+| Basel-Stadt | 3 707 085 |
+| Basel-Landschaft | 1 537 285 |
+| Schaffhausen | 986 888 |
+| Appenzell A.Rh. | 312 613 |
+| Appenzell I.Rh. | 116 429 |
+| St. Gallen | 3 446 686 |
+| Graubünden | 840 836 |
+| Aargau | 2 680 720 |
+| Thurgau | 1 316 393 |
+| Tessin | 1 953 401 |
+| Waadt | 6 067 625 |
+| Wallis | 982 380 |
+| Neuenburg | 1 022 756 |
+| Genf | 6 125 229 |
+| Jura | 407 035 |
+| Total Kantone | 64 697 843 |
 
 Anhang 7
 
@@ -985,37 +1160,37 @@ Anhang 7
 
 # Massgebende Steuerrepartitionen der direkten Bundessteuer
 
-Kantonswerte für das Referenzjahr 2023
+Kantonswerte für das Referenzjahr 2024
 
-| Kanton | Massgebende Steuerrepartitionen der direkten Bundessteuer (in 1000 Fr.) |
+| Kanton | Massgebende Steuerrepartitionen <br>der direkten Bundessteuer (in 1000 Fr.) |
 |---|---|
-| Zürich | –59 968 |
-| Bern | –329 048 |
-| Luzern | –69 616 |
-| Uri | 3 268 |
-| Schwyz | –11 317 |
-| Obwalden | 2 519 |
-| Nidwalden | –950 |
-| Glarus | 7 031 |
-| Zug | –35 735 |
-| Freiburg | –110 125 |
-| Solothurn | 47 315 |
-| Basel-Stadt | –136 444 |
-| Basel-Landschaft | –2 432 |
-| Schaffhausen | 17 829 |
-| Appenzell A.Rh. | –4 982 |
-| Appenzell I.Rh. | 783 |
-| St. Gallen | 10 037 |
-| Graubünden | 106 491 |
-| Aargau | 183 981 |
-| Thurgau | 7 475 |
-| Tessin | 72 131 |
-| Waadt | 48 911 |
-| Wallis | 105 946 |
-| Neuenburg | 67 036 |
-| Genf | 86 469 |
-| Jura | 18 631 |
-| Total Kantone | 25 236 |
+| Zürich | 11 538 |
+| Bern | –371 330 |
+| Luzern | –56 496 |
+| Uri | 882 |
+| Schwyz | –9 340 |
+| Obwalden | 2 203 |
+| Nidwalden | –4 445 |
+| Glarus | 5 525 |
+| Zug | –35 931 |
+| Freiburg | –52 029 |
+| Solothurn | 33 544 |
+| Basel-Stadt | –99 534 |
+| Basel-Landschaft | –9 955 |
+| Schaffhausen | 17 456 |
+| Appenzell A.Rh. | –910 |
+| Appenzell I.Rh. | 425 |
+| St. Gallen | 13 236 |
+| Graubünden | 94 200 |
+| Aargau | 163 126 |
+| Thurgau | 4 967 |
+| Tessin | 58 018 |
+| Waadt | –54 907 |
+| Wallis | 114 216 |
+| Neuenburg | 189 570 |
+| Genf | 69 096 |
+| Jura | 13 231 |
+| Total Kantone | 96 357 |
 
 Anhang 7a
 
@@ -1043,11 +1218,11 @@ Anhang 7a
 
 [Bild]
 
-## 3. Parameterwerte für das Referenzjahr 2023
+## 3. Parameterwerte für das Referenzjahr 2024
 
 | Parameter | Wert |
 |---|---|
-| [Bild] | 9 418 |
+| [Bild] | 9 594 |
 | [Bild] | 86.5 |
 
 ## 4. Kommentar zur Berechnung
@@ -1055,38 +1230,38 @@ Anhang 7a
 - 4.1 Die Berechnung richtet sich nach der Höhe des Ressourcenindexes. Bei einem Ressourcenindex von kleiner als 70 Punkten wird der Ausgleichsbetrag so festgelegt, dass der Kanton nach Ausgleich genau die garantierte Mindestausstattung <sub>[Bild]</sub> erreicht.
 - 4.2 Bei Ressourcenindizes ab 70 Punkten steigt der resultierende Index nach Ausgleich progressiv an. Bei einem Ressourcenindex von genau 70 Punkten soll eine Erhöhung des standardisierten Steuerertrags um eine Einheit den Ausgleichsbetrag um 90 Prozent dieser Einheit reduzieren (Grenzabschöpfung). Die Stärke der Progression wird durch die Parameter *p* und *t* definiert, welche abhängig sind von der Höhe der garantierten Mindestausstattung <sub>[Bild]</sub>, der Grenze von 70 Punkten, ab der die Progression beginnt, und der Grenzabschöpfung von 90 Prozent.
 
-## 5. Auszahlung für das Jahr 2023
+## 5. Auszahlung für das Jahr 2024
 
 | Kanton | Ressourcenindex |  | Ressourcenausgleich in Franken |  |
 |---|---|---|---|---|
 |  |  | horizontal | vertikal | Total |
-| Zürich | 123.1 | 0 | 0 | 0 |
-| Bern | 77.7 | 397 383 676 | 596 075 515 | 993 459 191 |
-| Luzern | 92.5 | 26 410 462 | 39 615 692 | 66 026 154 |
-| Uri | 70.9 | 21 687 429 | 32 531 144 | 54 218 573 |
-| Schwyz | 173.2 | 0 | 0 | 0 |
-| Obwalden | 107.1 | 0 | 0 | 0 |
-| Nidwalden | 158.1 | 0 | 0 | 0 |
-| Glarus | 72.9 | 21 409 496 | 32 114 245 | 53 523 741 |
-| Zug | 265.9 | 0 | 0 | 0 |
-| Freiburg | 70.2 | 195 440 993 | 293 161 490 | 488 602 483 |
-| Solothurn | 70.8 | 163 140 263 | 244 710 394 | 407 850 657 |
-| Basel-Stadt | 153.1 | 0 | 0 | 0 |
-| Basel-Landschaft | 97.5 | 3 166 662 | 4 749 993 | 7 916 655 |
-| Schaffhausen | 98.9 | 230 019 | 345 029 | 575 048 |
-| Appenzell A.Rh. | 85.2 | 10 782 157 | 16 173 235 | 26 955 392 |
-| Appenzell I.Rh. | 101.2 | 0 | 0 | 0 |
-| St. Gallen | 83.6 | 117 331 224 | 175 996 836 | 293 328 060 |
-| Graubünden | 83.2 | 49 532 238 | 74 298 356 | 123 830 594 |
-| Aargau | 81.1 | 198 788 930 | 298 183 396 | 496 972 326 |
-| Thurgau | 80.1 | 87 792 071 | 131 688 106 | 219 480 177 |
-| Tessin | 93.4 | 18 423 191 | 27 634 786 | 46 057 977 |
-| Waadt | 99.0 | 2 055 893 | 3 083 839 | 5 139 732 |
-| Wallis | 63.8 | 299 977 880 | 449 966 820 | 749 944 700 |
-| Neuenburg | 77.5 | 69 538 978 | 104 308 467 | 173 847 445 |
-| Genf | 137.4 | 0 | 0 | 0 |
-| Jura | 66.7 | 54 785 220 | 82 177 830 | 136 963 050 |
-| Total Kantone | 100.0 | 1 737 876 782 | 2 606 815 173 | 4 344 691 955 |
+| Zürich | 121.2 | 0 | 0 | 0 |
+| Bern | 75.0 | –491 105 240 | –736 657 861 | –1 227 763 101 |
+| Luzern | 92.3 | –28 293 587 | –42 440 381 | –70 733 968 |
+| Uri | 70.6 | –22 589 398 | –33 884 098 | –56 473 496 |
+| Schwyz | 177.3 | 0 | 0 | 0 |
+| Obwalden | 109.9 | 0 | 0 | 0 |
+| Nidwalden | 159.5 | 0 | 0 | 0 |
+| Glarus | 72.5 | –22 453 481 | –33 680 222 | –56 133 703 |
+| Zug | 267.5 | 0 | 0 | 0 |
+| Freiburg | 71.6 | –186 061 245 | –279 091 867 | –465 153 112 |
+| Solothurn | 71.9 | –157 667 191 | –236 500 786 | –394 167 977 |
+| Basel-Stadt | 155.9 | 0 | 0 | 0 |
+| Basel-Landschaft | 98.3 | –1 639 185 | –2 458 778 | –4 097 963 |
+| Schaffhausen | 100.0 | –300 | –450 | –750 |
+| Appenzell A.Rh. | 85.5 | –10 678 045 | –16 017 067 | –26 695 112 |
+| Appenzell I.Rh. | 104.2 | 0 | 0 | 0 |
+| St. Gallen | 82.7 | –131 638 569 | –197 457 854 | –329 096 423 |
+| Graubünden | 86.5 | –35 444 258 | –53 166 387 | –88 610 645 |
+| Aargau | 81.8 | –191 743 536 | –287 615 304 | –479 358 840 |
+| Thurgau | 81.7 | –79 151 940 | –118 727 910 | –197 879 850 |
+| Tessin | 91.9 | –26 340 949 | –39 511 423 | –65 852 372 |
+| Waadt | 99.7 | –250 678 | –376 016 | –626 694 |
+| Wallis | 65.2 | –288 008 536 | –432 012 804 | –720 021 340 |
+| Neuenburg | 76.9 | –73 327 884 | –109 991 826 | –183 319 710 |
+| Genf | 140.0 | 0 | 0 | 0 |
+| Jura | 66.4 | –56 807 868 | –85 211 801 | –142 019 669 |
+| Total Kantone | 100.0 | –1 803 201 890 | –2 704 802 835 | –4 508 004 725 |
 
 Anhang 8
 
@@ -1120,37 +1295,37 @@ Zur Festlegung des Beitrags eines ressourcenstarken Kantons q wird sein 100 Punk
 
 Daraus ergibt sich sein Anteil am gesamten Beitrag der ressourcenstarken Kantone, A.
 
-## 4. Einzahlung für das Jahr 2023
+## 4. Einzahlung für das Jahr 2024
 
 | Kanton | Ressourcenindex | Beiträge <br>in Franken |
 |---|---|---|
-| Zürich | 123.1 | 610 776 298 |
-| Bern | 77.7 | 0 |
-| Luzern | 92.5 | 0 |
-| Uri | 70.9 | 0 |
-| Schwyz | 173.2 | 202 316 780 |
-| Obwalden | 107.1 | 4 694 363 |
-| Nidwalden | 158.1 | 43 684 545 |
-| Glarus | 72.9 | 0 |
-| Zug | 265.9 | 368 273 367 |
-| Freiburg | 70.2 | 0 |
-| Solothurn | 70.8 | 0 |
-| Basel-Stadt | 153.1 | 182 180 409 |
-| Basel-Landschaft | 97.5 | 0 |
-| Schaffhausen | 98.9 | 0 |
-| Appenzell A.Rh. | 85.2 | 0 |
-| Appenzell I.Rh. | 101.2 | 329 363 |
-| St. Gallen | 83.6 | 0 |
-| Graubünden | 83.2 | 0 |
-| Aargau | 81.1 | 0 |
-| Thurgau | 80.1 | 0 |
-| Tessin | 93.4 | 0 |
-| Waadt | 99.0 | 0 |
-| Wallis | 63.8 | 0 |
-| Neuenburg | 77.5 | 0 |
-| Genf | 137.4 | 325 621 657 |
-| Jura | 66.7 | 0 |
-| Total Kantone | 100.0 | 1 737 876 782 |
+| Zürich | 121.2 | 582 784 556 |
+| Bern | 75.0 | 0 |
+| Luzern | 92.3 | 0 |
+| Uri | 70.6 | 0 |
+| Schwyz | 177.3 | 221 620 237 |
+| Obwalden | 109.9 | 6 775 175 |
+| Nidwalden | 159.5 | 46 137 214 |
+| Glarus | 72.5 | 0 |
+| Zug | 267.5 | 385 829 747 |
+| Freiburg | 71.6 | 0 |
+| Solothurn | 71.9 | 0 |
+| Basel-Stadt | 155.9 | 198 029 144 |
+| Basel-Landschaft | 98.3 | 0 |
+| Schaffhausen | 100.0 | 0 |
+| Appenzell A.Rh. | 85.5 | 0 |
+| Appenzell I.Rh. | 104.2 | 1 207 938 |
+| St. Gallen | 82.7 | 0 |
+| Graubünden | 86.5 | 0 |
+| Aargau | 81.8 | 0 |
+| Thurgau | 81.7 | 0 |
+| Tessin | 91.9 | 0 |
+| Waadt | 99.7 | 0 |
+| Wallis | 65.2 | 0 |
+| Neuenburg | 76.9 | 0 |
+| Genf | 140.0 | 360 817 879 |
+| Jura | 66.4 | 0 |
+| Total Kantone | 100.0 | 1 803 201 890 |
 
 Anhang 9
 
@@ -1170,38 +1345,38 @@ Anhang 12
 
 (Art. 33)
 
-# Geografisch-topografischer Lastenausgleich: Ausgleichszahlungen 2023
+# Geografisch-topografischer Lastenausgleich: Ausgleichszahlungen 2024
 
 | Kanton |  |  | Ausgleichsbeträge in Franken |  |  |
 |---|---|---|---|---|---|
-|  | Siedlungshöhe | Steilheit des<br>Geländes | Siedlungsstruktur | Geringe Bevölkerungsdichte | Total |
+|  | Siedlungshöhe | Steilheit <br>des Geländes | Siedlungs-<br>struktur | Geringe Bevölkerungsdichte | Total |
 | Zürich | 0 | 0 | 0 | 0 | 0 |
-| Bern | 1 984 196 | 1 168 953 | 21 615 176 | 4 242 346 | 29 010 670 |
-| Luzern | 0 | 0 | 5 739 963 | 0 | 5 739 963 |
-| Uri | 556 565 | 5 803 205 | 1 533 667 | 3 848 326 | 11 741 764 |
-| Schwyz | 2 614 151 | 2 127 118 | 1 559 489 | 580 344 | 6 881 102 |
-| Obwalden | 511 710 | 2 896 288 | 1 470 776 | 1 319 677 | 6 198 452 |
-| Nidwalden | 0 | 532 859 | 587 764 | 292 923 | 1 413 547 |
-| Glarus | 0 | 3 349 311 | 0 | 2 095 833 | 5 445 144 |
+| Bern | 2 059 355 | 1 199 345 | 22 144 396 | 4 419 897 | 29 822 993 |
+| Luzern | 0 | 0 | 5 874 062 | 0 | 5 874 062 |
+| Uri | 572 696 | 5 954 088 | 1 681 555 | 3 946 385 | 12 154 725 |
+| Schwyz | 2 669 995 | 2 182 423 | 1 592 479 | 589 126 | 7 034 023 |
+| Obwalden | 537 786 | 2 971 591 | 1 533 204 | 1 352 292 | 6 394 872 |
+| Nidwalden | 0 | 546 714 | 624 960 | 299 611 | 1 471 285 |
+| Glarus | 0 | 3 436 393 | 0 | 2 147 849 | 5 584 243 |
 | Zug | 0 | 0 | 0 | 0 | 0 |
-| Freiburg | 2 142 545 | 0 | 6 817 046 | 516 270 | 9 475 862 |
+| Freiburg | 2 302 536 | 0 | 6 675 441 | 497 994 | 9 475 972 |
 | Solothurn | 0 | 0 | 0 | 0 | 0 |
 | Basel-Stadt | 0 | 0 | 0 | 0 | 0 |
 | Basel-Landschaft | 0 | 0 | 0 | 0 | 0 |
 | Schaffhausen | 0 | 0 | 0 | 0 | 0 |
-| Appenzell A.Rh. | 18 262 879 | 190 744 | 2 287 107 | 0 | 20 740 730 |
-| Appenzell I.Rh. | 5 301 325 | 377 692 | 3 066 082 | 405 195 | 9 150 295 |
-| St. Gallen | 0 | 0 | 1 867 261 | 0 | 1 867 261 |
-| Graubünden | 40 025 227 | 64 609 966 | 9 667 858 | 26 268 709 | 140 571 760 |
+| Appenzell A.Rh. | 19 036 887 | 195 703 | 2 347 639 | 0 | 21 580 229 |
+| Appenzell I.Rh. | 5 664 949 | 387 512 | 3 120 670 | 416 563 | 9 589 695 |
+| St. Gallen | 0 | 0 | 2 057 680 | 0 | 2 057 680 |
+| Graubünden | 40 486 621 | 66 289 826 | 9 398 894 | 26 937 032 | 143 112 373 |
 | Aargau | 0 | 0 | 0 | 0 | 0 |
-| Thurgau | 0 | 0 | 3 295 617 | 0 | 3 295 617 |
-| Tessin | 0 | 10 173 334 | 0 | 4 867 556 | 15 040 890 |
-| Waadt | 142 156 | 0 | 0 | 0 | 142 156 |
-| Wallis | 30 158 663 | 30 137 509 | 586 631 | 15 222 206 | 76 105 009 |
-| Neuenburg | 20 803 475 | 2 115 588 | 75 371 | 0 | 22 994 434 |
+| Thurgau | 0 | 0 | 3 507 048 | 0 | 3 507 048 |
+| Tessin | 0 | 10 437 840 | 0 | 5 026 367 | 15 464 207 |
+| Waadt | 141 727 | 0 | 0 | 0 | 141 727 |
+| Wallis | 31 105 267 | 30 921 084 | 851 545 | 15 568 773 | 78 446 670 |
+| Neuenburg | 21 112 278 | 2 170 593 | 142 835 | 0 | 23 425 707 |
 | Genf | 0 | 0 | 0 | 0 | 0 |
-| Jura | 979 675 | 0 | 1 571 474 | 2 081 899 | 4 633 047 |
-| Total Kantone | 123 482 568 | 123 482 568 | 61 741 284 | 61 741 284 | 370 447 703 |
+| Jura | 1 003 017 | 0 | 1 794 147 | 2 144 668 | 4 941 832 |
+| Total Kantone | 126 693 114 | 126 693 114 | 63 346 557 | 63 346 557 | 380 079 343 |
 
 Anhang 13
 
@@ -1271,12 +1446,12 @@ mit
 
 x<sub>ZS</sub> Eigenvektor des Eigenwerts λ<sub>ZS</sub>
 
-e) Gewichte für das Jahr 2023:
+e) Gewichte für das Jahr 2024:
 
 | μ<sub>ZSA</sub> | 0.56 |
 |---|---|
-| μ<sub>ZSS</sub> | 0.04 |
-| μ<sub>ZSI</sub> | 0.54 |
+| μ<sub>ZSS</sub> | 0.03 |
+| μ<sub>ZSI</sub> | 0.55 |
 
 Anhang 14
 
@@ -1346,7 +1521,7 @@ mit
 
 xZF Eigenvektor des Eigenwerts λZF
 
-e) Gewichte für das Jahr 2023:
+e) Gewichte für das Jahr 2024:
 
 | μ<sub>ZFG</sub> | 0.48 |
 |---|---|
@@ -1377,12 +1552,12 @@ Anhang 15
 
 (Art. 40)
 
-# Soziodemografischer Lastenausgleich: <br>Ausgleichszahlungen 2023
+# Soziodemografischer Lastenausgleich: <br>Ausgleichszahlungen 2024
 
 | Kanton |  | Ausgleichsbeträge in Franken |  |
 |---|---|---|---|
-|  | Sonderlasten der Bevölkerungsstruktur | Sonderlasten<br>der Kernstädte | Total |
-| Zürich | 29 963 948 | 95 479 434 | 125 443 382 |
+|  | Sonderlasten <br>der Bevölkerungsstruktur | Sonderlasten<br>der Kernstädte | Total |
+| Zürich | 33 545 920 | 97 906 544 | 131 452 464 |
 | Bern | 0 | 0 | 0 |
 | Luzern | 0 | 0 | 0 |
 | Uri | 0 | 0 | 0 |
@@ -1390,10 +1565,10 @@ Anhang 15
 | Obwalden | 0 | 0 | 0 |
 | Nidwalden | 0 | 0 | 0 |
 | Glarus | 0 | 0 | 0 |
-| Zug | 3 279 987 | 0 | 3 279 987 |
-| Freiburg | 1 044 649 | 0 | 1 044 649 |
-| Solothurn | 9 249 877 | 0 | 9 249 877 |
-| Basel-Stadt | 41 972 247 | 24 352 435 | 66 324 682 |
+| Zug | 3 784 024 | 0 | 3 784 024 |
+| Freiburg | 511 131 | 0 | 511 131 |
+| Solothurn | 9 372 030 | 0 | 9 372 030 |
+| Basel-Stadt | 42 034 747 | 24 477 534 | 66 512 281 |
 | Basel-Landschaft | 0 | 0 | 0 |
 | Schaffhausen | 0 | 0 | 0 |
 | Appenzell A.Rh. | 0 | 0 | 0 |
@@ -1402,13 +1577,13 @@ Anhang 15
 | Graubünden | 0 | 0 | 0 |
 | Aargau | 0 | 0 | 0 |
 | Thurgau | 0 | 0 | 0 |
-| Tessin | 383 863 | 0 | 383 863 |
-| Waadt | 119 420 906 | 5 019 327 | 124 440 233 |
-| Wallis | 9 671 626 | 0 | 9 671 626 |
-| Neuenburg | 13 515 156 | 0 | 13 515 156 |
-| Genf | 111 796 210 | 45 298 038 | 157 094 248 |
+| Tessin | 0 | 0 | 0 |
+| Waadt | 116 985 807 | 5 167 994 | 122 153 801 |
+| Wallis | 8 420 585 | 0 | 8 420 585 |
+| Neuenburg | 12 476 367 | 0 | 12 476 367 |
+| Genf | 119 588 951 | 45 807 709 | 165 396 660 |
 | Jura | 0 | 0 | 0 |
-| Total Kantone | 340 298 469 | 170 149 234 | 510 447 703 |
+| Total Kantone | 346 719 562 | 173 359 781 | 520 079 343 |
 
 Anhang 16
 
@@ -1506,10 +1681,10 @@ Anhang 17
 - – Einnahmen, Ausgaben und Schulden der Kantone
 - – Unterschiede in der Steuerbelastung
 - – Staats- und Fiskalquoten der Kantone und Gemeinden im nationalen und internationalen Vergleich
-- – Steuererleichterungen aufgrund des Bundesgesetzes vom 6. Oktober 1995[^70] zugunsten wirtschaftlicher Erneuerungsgebiete («Lex Bonny»)
+- – Steuererleichterungen aufgrund des Bundesgesetzes vom 6. Oktober 1995[^80] zugunsten wirtschaftlicher Erneuerungsgebiete («Lex Bonny»)
 - – Zu- und Abwanderungen von Steuerpflichtigen im nationalen und internationalen Verhältnis
 - – Effektive Grenz- und Durchschnittssteuerbelastungen der Kantone im nationalen und internationalen Vergleich
-- – Anzahl Gesellschaften mit ermässigter Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten nach Artikel 24*b* Absatz 1 StHG[^71]
+- – Anzahl Gesellschaften mit ermässigter Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten nach Artikel 24*b* Absatz 1 StHG[^81]
 - – Interdependenz zwischen Steuerbelastung in einem Kanton und dem Immobilienmarkt in diesem Kanton
 - – Auswirkungen wichtiger fiskalpolitischer Entscheide auf andere Kantone
 - – Auswirkungen des Härteausgleichs auf die standardisierten Steuererträge der Kantone
@@ -1625,40 +1800,40 @@ Der Faktor ε und die Kantone *z* werden mit einem Iterationsverfahren bestimmt.
 | Jura | 66.5 | –2.4 % | 3.7 % | 6.1 % | 19 387 554 |
 | Total Kantone | 100.0 |  |  |  | 430 454 285 |
 
-## 7. Beiträge für das Jahr 2023: Bereinigung der Anspruchsberechtigung aufgrund des Ressourcenindex 2023
+## 7. Beiträge für das Jahr 2024: Bereinigung der Anspruchsberechtigung aufgrund des Ressourcenindex 2024
 
 + = Belastung Kanton; – = Entlastung Kanton
 
 | Kanton | Ressourcenindex |  | Bereinigter Härteausgleich in Franken |  |
 |---|---|---|---|---|
 |  |  | Auszahlung | Einzahlung | Saldo |
-| Zürich | 123.1 | 0 | 11 831 061 | 11 831 061 |
-| Bern | 77.7 | –31 280 796 | 9 231 208 | –22 049 588 |
-| Luzern | 92.5 | –14 215 241 | 3 347 022 | –10 868 219 |
-| Uri | 70.9 | 0 | 335 513 | 335 513 |
-| Schwyz | 173.2 | 0 | 1 238 623 | 1 238 623 |
-| Obwalden | 107.1 | 0 | 311 708 | 311 708 |
-| Nidwalden | 158.1 | 0 | 357 517 | 357 517 |
-| Glarus | 72.9 | –4 901 254 | 371 387 | –4 529 867 |
-| Zug | 265.9 | 0 | 951 063 | 951 063 |
-| Freiburg | 70.2 | –82 368 018 | 2 298 209 | –80 069 809 |
-| Solothurn | 70.8 | 0 | 2 350 916 | 2 350 916 |
-| Basel-Stadt | 153.1 | 0 | 1 865 068 | 1 865 068 |
-| Basel-Landschaft | 97.5 | 0 | 2 491 254 | 2 491 254 |
-| Schaffhausen | 98.9 | 0 | 710 116 | 710 116 |
-| Appenzell A.Rh. | 85.2 | 0 | 517 393 | 517 393 |
-| Appenzell I.Rh. | 101.2 | 0 | 141 805 | 141 805 |
-| St. Gallen | 83.6 | 0 | 4 345 421 | 4 345 421 |
-| Graubünden | 83.2 | 0 | 1 827 433 | 1 827 433 |
-| Aargau | 81.1 | 0 | 5 238 644 | 5 238 644 |
-| Thurgau | 80.1 | 0 | 2 204 107 | 2 204 107 |
-| Tessin | 93.4 | 0 | 2 975 058 | 2 975 058 |
-| Waadt | 99.0 | 0 | 6 087 575 | 6 087 575 |
-| Wallis | 63.8 | 0 | 2 645 868 | 2 645 868 |
-| Neuenburg | 77.5 | –65 299 636 | 1 614 792 | –63 684 844 |
-| Genf | 137.4 | 0 | 3 956 112 | 3 956 112 |
-| Jura | 66.7 | –11 632 533 | 654 286 | –10 978 247 |
-| Total Kantone | 100.0 | –209 697 478 | 69 899 159 | –139 798 319 |
+| Zürich | 121.2 | 0 | 10 845 139 | 10 845 139 |
+| Bern | 75.0 | –28 674 063 | 8 461 940 | –20 212 123 |
+| Luzern | 92.3 | –13 030 638 | 3 068 103 | –9 962 535 |
+| Uri | 70.6 | 0 | 307 554 | 307 554 |
+| Schwyz | 177.3 | 0 | 1 135 405 | 1 135 405 |
+| Obwalden | 109.9 | 0 | 285 732 | 285 732 |
+| Nidwalden | 159.5 | 0 | 327 724 | 327 724 |
+| Glarus | 72.5 | –4 492 816 | 340 438 | –4 152 378 |
+| Zug | 267.5 | 0 | 871 808 | 871 808 |
+| Freiburg | 71.6 | –75 504 016 | 2 106 692 | –73 397 324 |
+| Solothurn | 71.9 | 0 | 2 155 006 | 2 155 006 |
+| Basel-Stadt | 155.9 | 0 | 1 709 646 | 1 709 646 |
+| Basel-Landschaft | 98.3 | 0 | 2 283 650 | 2 283 650 |
+| Schaffhausen | 100.0 | 0 | 650 940 | 650 940 |
+| Appenzell A.Rh. | 85.5 | 0 | 474 277 | 474 277 |
+| Appenzell I.Rh. | 104.2 | 0 | 129 988 | 129 988 |
+| St. Gallen | 82.7 | 0 | 3 983 302 | 3 983 302 |
+| Graubünden | 86.5 | 0 | 1 675 147 | 1 675 147 |
+| Aargau | 81.8 | 0 | 4 802 090 | 4 802 090 |
+| Thurgau | 81.7 | 0 | 2 020 431 | 2 020 431 |
+| Tessin | 91.9 | 0 | 2 727 137 | 2 727 137 |
+| Waadt | 99.7 | 0 | 5 580 277 | 5 580 277 |
+| Wallis | 65.2 | 0 | 2 425 379 | 2 425 379 |
+| Neuenburg | 76.9 | –59 858 000 | 1 480 226 | –58 377 774 |
+| Genf | 140.0 | 0 | 3 626 436 | 3 626 436 |
+| Jura | 66.4 | –10 663 155 | 599 762 | –10 063 393 |
+| Total Kantone | 100.0 | –192 222 688 | 64 074 229 | –128 148 459 |
 
 Anhang 19
 
@@ -1671,106 +1846,182 @@ Anhang 19
 - 1.1 Beitragsberechtigt sind alle Kantone, welche in den Jahren 2021 bis zum aktuellen Referenzjahr nie einen Ressourcenindex ≥ 100 Punkten erreicht haben.
 - 1.2 Alle beitragsberechtigten Kantone erhalten in den Jahren 2021–2025 einen einheitlichen Beitrag pro Einwohnerin und Einwohner. Dieser Beitrag wird so berechnet, dass die Gesamtsumme den Mitteln nach Artikel 19*c* Absatz 2 <br> FiLaG entspricht.
 
-## 2. Beiträge für das Jahr 2023
+## 2. Beiträge für das Jahr 2024
 
 | Kanton | Massgebende Bevölkerung | Abfederungsmassnahme in Franken |
 |---|---|---|
 | Zürich | 0 | 0 |
-| Bern | 1 039 193 | 32 113 468 |
-| Luzern | 411 013 | 12 701 254 |
-| Uri | 36 759 | 1 135 923 |
+| Bern | 1 043 168 | 24 043 186 |
+| Luzern | 414 145 | 9 545 312 |
+| Uri | 36 918 | 850 891 |
 | Schwyz | 0 | 0 |
 | Obwalden | 0 | 0 |
 | Nidwalden | 0 | 0 |
-| Glarus | 40 701 | 1 257 756 |
+| Glarus | 40 847 | 941 459 |
 | Zug | 0 | 0 |
-| Freiburg | 318 643 | 9 846 800 |
-| Solothurn | 274 582 | 8 485 213 |
+| Freiburg | 321 956 | 7 420 518 |
+| Solothurn | 276 439 | 6 371 439 |
 | Basel-Stadt | 0 | 0 |
-| Basel-Landschaft | 289 116 | 8 934 358 |
-| Schaffhausen | 82 402 | 2 546 408 |
-| Appenzell A.Rh. | 55 338 | 1 710 058 |
+| Basel-Landschaft | 290 430 | 6 693 899 |
+| Schaffhausen | 82 901 | 1 910 722 |
+| Appenzell A.Rh. | 55 416 | 1 277 230 |
 | Appenzell I.Rh. | 0 | 0 |
-| St. Gallen | 509 307 | 15 738 757 |
-| Graubünden | 205 542 | 6 351 716 |
-| Aargau | 679 361 | 20 993 821 |
-| Thurgau | 276 932 | 8 557 844 |
-| Tessin | 356 063 | 11 003 186 |
+| St. Gallen | 512 156 | 11 804 285 |
+| Graubünden | 205 848 | 4 744 429 |
+| Aargau | 686 825 | 15 830 113 |
+| Thurgau | 279 920 | 6 451 662 |
+| Tessin | 355 030 | 8 182 804 |
 | Waadt | 0 | 0 |
-| Wallis | 350 426 | 10 828 990 |
-| Neuenburg | 178 639 | 5 520 371 |
+| Wallis | 352 781 | 8 130 972 |
+| Neuenburg | 177 977 | 4 102 048 |
 | Genf | 0 | 0 |
-| Jura | 73 589 | 2 274 077 |
-| Total Kantone | 5 177 603 | 160 000 000 |
+| Jura | 73 716 | 1 699 031 |
+| Total Kantone | 5 206 472 | 120 000 000 |
+
+Anhang 20
+
+(Art. 57*e*)
+
+# Ergänzungsbeiträge
+
+## 1. Definition der Variablen und Parameter
+
+| <sub>[Bild]</sub> | Ergänzungsbeitrag des ressourcenschwachen Kantons <sub>[Bild]</sub> |
+|---|---|
+| [Bild] | Ergänzungsbeitrag pro Einwohnerin und Einwohner des ressourcenschwachen Kantons <sub>[Bild]</sub> |
+| <sub>[Bild]</sub> | Durchschnittliche mittlere ständige und nichtständige Wohnbevölkerung des ressourcenschwachen Kantons <sub>[Bild]</sub> in den Bemessungsjahren |
+| [Bild] | Zielwert des Ergänzungsbeitrags pro Einwohnerin und Einwohner |
+| <sub>[Bild]</sub> | Standardisierter Steuerertrag pro Einwohnerin und Einwohner des ressourcenschwachen Kantons <sub>[Bild]</sub> im Jahr 2023 |
+| [Bild] | Ausgleichszahlungen pro Einwohnerin und Einwohner des ressourcenschwachen Kantons <sub>[Bild]</sub> |
+
+## 2. Berechnung
+
+- 2.1 Ergänzungsbeiträge werden in den Jahren 2024–2030 ausgerichtet. Die Auszahlungen erfolgen ausschliesslich an ressourcenschwache Kantone. Grundlage für die Berechnung des Ergänzungsbeitrags sind die massgebenden eigenen Ressourcen jedes Kantons im Jahr 2023 (standardisierter Steuerertrag pro Einwohnerin und Einwohner vor Ausgleich, <sub>[Bild]</sub>, dem letzten Referenzjahr, in welchem alle Bemessungsjahre aus dem alten System stammen. Dazu werden die Ausgleichszahlungen des aktuellen Referenzjahres addiert.
+- 2.2 Die Mittel aus dem Ergänzungsbeitrag werden vollständig auf die ressourcenschwächsten Kantone aufgeteilt, sodass alle ressourcenschwachen Kantone mindestens den Zielwert des Ergänzungsbeitrags erreichen.
+- 2.3 Die Summe der Ergänzungsbeiträge der <sub>[Bild]</sub> ressourcenschwachen Kantone in den Jahren 2024–2030 beträgt je 180 000 000 Franken:
+
+[Bild]
+
+- 2.4 Der Ergänzungsbeitrag eines ressourcenschwachen Kantons <sub>[Bild]</sub> ergibt sich aus der Multiplikation des Ergänzungsbeitrags pro Einwohnerin und Einwohner <sub>[Bild]</sub> mit der Bevölkerung<sub>[Bild]</sub>
+
+[Bild]
+
+- 2.5 Ist die Summe des standardisierten Steuerertrags pro Einwohnerin und Einwohner eines Kantons<sub>[Bild]</sub>im Jahr 2023, <sub>[Bild]</sub> und der Ausgleichszahlungen pro Einwohnerin und Einwohner im aktuellen Referenzjahr,<sub>[Bild]</sub> kleiner als der Zielwert des Ergänzungsbeitrags, <sub>[Bild]</sub>, dann entspricht der Ergänzungsbeitrag pro Einwohnerin und Einwohner, <sub>[Bild]</sub>, der Differenz zwischen dieser Summe und dem Zielwert. Im gegenteiligen Fall beträgt er Null.
+
+[Bild]
+
+- 2.6 Der Grenzwert des Ergänzungsbeitrags, <sub>[Bild]</sub>, wird jährlich so festgelegt, dass die Gesamtbeiträge aller Kantone genau 180 Millionen Franken ergeben.
+
+## 3. Beiträge für das Jahr 2024
+
+| Kanton | Ergänzungsbeitrag<br>in Franken |
+|---|---|
+| Zürich | 0 |
+| Bern | 0 |
+| Luzern | 0 |
+| Uri | 1 445 726 |
+| Schwyz | 0 |
+| Obwalden | 0 |
+| Nidwalden | 0 |
+| Glarus | 377 843 |
+| Zug | 0 |
+| Freiburg | 61 108 748 |
+| Solothurn | 42 771 397 |
+| Basel-Stadt | 0 |
+| Basel-Landschaft | 0 |
+| Schaffhausen | 0 |
+| Appenzell A.Rh. | 0 |
+| Appenzell I.Rh. | 0 |
+| St. Gallen | 0 |
+| Graubünden | 0 |
+| Aargau | 0 |
+| Thurgau | 0 |
+| Tessin | 0 |
+| Waadt | 0 |
+| Wallis | 71 484 522 |
+| Neuenburg | 0 |
+| Genf | 0 |
+| Jura | 2 811 764 |
+| Total Kantone | 180 000 000 |
 
 [^1]: SR 613.2
-[^2]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^3]: Aufgehoben durch Ziff. I der V vom 30. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3809).
+[^2]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^3]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2024 (AS 2019 3823).
 [^4]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^5]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^6]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^7]: SR 431.012.1
-[^8]: SR 642.11
-[^9]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
+[^5]: Aufgehoben durch Ziff. I der V vom 30. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3809).
+[^6]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
+[^7]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
+[^8]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^9]: SR 431.012.1
 [^10]: SR 642.11
-[^11]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^11]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
 [^12]: SR 642.11
-[^13]: SR 642.11
+[^13]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
 [^14]: SR 642.11
-[^15]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^16]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^17]: SR 642.11
-[^18]: SR 642.14
+[^15]: SR 642.11
+[^16]: SR 642.11
+[^17]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^18]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
 [^19]: SR 642.11
 [^20]: SR 642.14
-[^21]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^22]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^23]: SR 642.14
-[^24]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^25]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^26]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^27]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3823).
-[^28]: SR 431.01
-[^29]: [AS 1999 917. 2007 6743 Art. 16]. Siehe heute: das BG vom 22. Juni 2007 (SR 431.112).
-[^30]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3809).
-[^31]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3809).
-[^32]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^33]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
-[^34]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3809).
-[^35]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3809).
-[^36]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^37]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
-[^38]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^21]: SR 642.11
+[^22]: SR 642.14
+[^23]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
+[^24]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
+[^25]: SR 642.14
+[^26]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^27]: SR 642.11
+[^28]: SR 642.14
+[^29]: SR 642.14
+[^30]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^31]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^32]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^33]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^34]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3823).
+[^35]: SR 431.01
+[^36]: [AS 1999 917. 2007 6743 Art. 16]. Siehe heute: das BG vom 22. Juni 2007 (SR 431.112).
+[^37]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3809).
+[^38]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3809).
 [^39]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
-[^40]: SR 431.012.1
-[^41]: SR 831.30
-[^42]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 4753).
-[^43]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^44]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 4753).
-[^45]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
-[^46]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
-[^47]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^48]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5823).
-[^49]: Fassung gemäss Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4653).
+[^40]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
+[^41]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3809).
+[^42]: Fassung gemäss Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3809).
+[^43]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
+[^44]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
+[^45]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^46]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4753).
+[^47]: SR 431.012.1
+[^48]: SR 831.30
+[^49]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 4753).
 [^50]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^51]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^52]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3823).
+[^51]: Fassung gemäss Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 4753).
+[^52]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
 [^53]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
-[^54]: AS 2007 5765
-[^55]: AS 2007 5779
-[^56]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 3823).
+[^54]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^55]: Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5823).
+[^56]: Fassung gemäss Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4653).
 [^57]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^58]: AS 2019 2395
-[^59]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
-[^60]: Tritt am 1. Jan. 2024 in Kraft.
-[^61]: SR 642.14
-[^62]: Treten am 1. Jan. 2024 in Kraft.
-[^63]: AS 2015 4753
-[^64]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 761).
-[^65]: Tritt am 1. Jan. 2024 in Kraft.
-[^66]: [AS 1974 146]
-[^67]: [AS 1989 2470; 2002 3069]
-[^68]: SR 642.11
-[^69]: SR 642.11
-[^70]: [AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301. AS 2007 681 Anhang Ziff. I 4]. Siehe heute: das BG vom 6. Okt. 2006 über die Regionalpolitik (SR 901.0).
-[^71]: SR 642.14
+[^58]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^59]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3823).
+[^60]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4753).
+[^61]: AS 2007 5765
+[^62]: AS 2007 5779
+[^63]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2021 (AS 2019 3823).
+[^64]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^65]: AS 2019 2395
+[^66]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3823).
+[^67]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^68]: SR 642.14
+[^69]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^70]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^71]: AS 2015 4753
+[^72]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 761).
+[^73]: In Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^74]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2024 (AS 2019 3823).
+[^75]: [AS 1974 146]
+[^76]: [AS 1989 2470; 2002 3069]
+[^77]: SR 642.11
+[^78]: SR 642.11
+[^79]: SR 642.14
+[^80]: [AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301. AS 2007 681 Anhang Ziff. I 4]. Siehe heute: das BG vom 6. Okt. 2006 über die Regionalpolitik (SR 901.0).
+[^81]: SR 642.14
