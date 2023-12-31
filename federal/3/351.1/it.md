@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/846_846_846"
 title: "Legge federale del 20 marzo 1981 sull'assistenza internazionale in materia penale (Assistenza in materia penale, AIMP)"
 short: "AIMP"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20230901-it-xml-10.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20240101-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’assistenza internazionale in materia penale
 
 (Assistenza in materia penale, AIMP)
 
-del 20 marzo 1981 (Stato 1° settembre 2023)
+del 20 marzo 1981 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -132,7 +132,7 @@ La domanda è irricevibile se:
 
 ###### Art. 8 Reciprocità
 
-<sup>1</sup> Di regola, è dato seguito alla domanda soltanto se lo Stato richiedente concede la reciprocità. L’Ufficio federale di giustizia[^25] del Dipartimento federale di giustizia e polizia (Ufficio federale) chiede una garanzia di reciprocità qualora le circostanze lo richiedano.
+<sup>1</sup> Di regola, è dato seguito alla domanda soltanto se lo Stato richiedente concede la reciprocità. L’Ufficio federale di giustizia (UFG)[^25] chiede una garanzia di reciprocità qualora le circostanze lo richiedano.
 
 <sup>2</sup>
 
@@ -166,7 +166,7 @@ Nell’esecuzione della domanda, la protezione della sfera segreta è retta dall
 
 <sup>1</sup>
 
-L’Ufficio federale gestisce un sistema di gestione delle persone, degli atti e delle pratiche, che può contenere dati degni di particolare protezione trattati nell’ambito delle forme di collaborazione previste dalla presente legge. Questi dati possono essere trattati per:
+L’UFG[^33] gestisce un sistema di gestione delle persone, degli atti e delle pratiche, che può contenere dati degni di particolare protezione trattati nell’ambito delle forme di collaborazione previste dalla presente legge. Questi dati possono essere trattati per:
 
 - a. accertare se sono trattati dati relativi a una determinata persona;
 - b. trattare dati concernenti le pratiche;
@@ -182,7 +182,7 @@ Per adempiere gli scopi enunciati nel capoverso 1, il sistema contiene:
 - b. i dati necessari a localizzare e gestire correttamente i fascicoli;
 - c. i documenti relativi alle pratiche e alle iscrizioni registrate elettronicamente.
 
-<sup>3</sup> L’Ufficio federale di polizia, la Segreteria di Stato della migrazione[^33] e le unità del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 21 marzo 1997[^34] sulle misure per la salvaguardia della sicurezza interna hanno accesso ai dati di cui al capoverso 2 lettera a mediante una procedura di richiamo.[^35] L’Ufficio federale di polizia ha parimenti accesso ai dati di cui al capoverso 2 lettera b, nella misura in cui esegue i compiti previsti dalla presente legge.
+<sup>3</sup> L’Ufficio federale di polizia, la Segreteria di Stato della migrazione[^34] e le unità del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 21 marzo 1997[^35] sulle misure per la salvaguardia della sicurezza interna hanno accesso ai dati di cui al capoverso 2 lettera a mediante una procedura di richiamo.[^36] L’Ufficio federale di polizia ha parimenti accesso ai dati di cui al capoverso 2 lettera b, nella misura in cui esegue i compiti previsti dalla presente legge.
 
 <sup>4</sup>
 
@@ -190,9 +190,9 @@ Il Consiglio federale disciplina i particolari, segnatamente per quanto concerne
 
 - a. la registrazione dei dati di cui al capoverso 2 lettere a e b, i dati delle autorità giudiziarie coinvolte nella procedura d’assistenza giudiziaria e i reati che hanno dato luogo alle richieste di assistenza giudiziaria;
 - b. la durata di conservazione e l’archiviazione dei dati;
-- c. i servizi dell’Ufficio federale che possono trattare direttamente dati nel sistema e i dati che possono essere comunicati ad altre autorità in casi specifici.
+- c. i servizi dell’UFG che possono trattare direttamente dati nel sistema e i dati che possono essere comunicati ad altre autorità in casi specifici.
 
-## Capitolo 1b:[^36] Protezione dei dati personali
+## Capitolo 1b:[^37] Protezione dei dati personali
 
 ###### Art. 11b Diritto d’accesso in procedure pendenti
 
@@ -216,19 +216,19 @@ L’autorità competente può rifiutare, limitare o differire l’informazione p
 
 ###### Art. 11c Restrizione del diritto d’accesso applicabile alle domande <br>di arresto a scopo di estradizione
 
-<sup>1</sup> Chiunque può domandare se uno Stato estero ha presentato alla Svizzera una domanda di arresto a scopo di estradizione nei suoi confronti. Questo diritto va esperito davanti all’Ufficio federale. Se la domanda è presentata a un’altra autorità, quest’ultima la trasmette senza indugio all’Ufficio federale.
+<sup>1</sup> Chiunque può domandare se uno Stato estero ha presentato alla Svizzera una domanda di arresto a scopo di estradizione nei suoi confronti. Questo diritto va esperito davanti all’UFG. Se la domanda è presentata a un’altra autorità, quest’ultima la trasmette senza indugio all’UFG.
 
-<sup>2</sup> Qualora una persona domandi all’Ufficio federale se ha ricevuto una domanda di arresto a scopo di estradizione, questo le comunica che nessun dato che la concerne è trattato in modo illecito e che può chiedere all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) di verificare se gli eventuali dati che la concernono sono trattati in modo lecito.[^37]
+<sup>2</sup> Qualora una persona domandi all’UFG se ha ricevuto una domanda di arresto a scopo di estradizione, questo le comunica che nessun dato che la concerne è trattato in modo illecito e che può chiedere all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) di verificare se gli eventuali dati che la concernono sono trattati in modo lecito.[^38]
 
-<sup>3</sup> L’IFPDT effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali, che ha aperto un’inchiesta conformemente all’articolo 49 della legge federale del 25 settembre 2020[^38] sulla protezione dei dati.[^39]
+<sup>3</sup> L’IFPDT effettua la verifica; comunica all’interessato che nessun dato che lo concerne è trattato in modo illecito oppure, se ha riscontrato errori nel trattamento dei dati personali, che ha aperto un’inchiesta conformemente all’articolo 49 della legge federale del 25 settembre 2020[^39] sulla protezione dei dati.[^40]
 
-<sup>4</sup> Se riscontra errori nel trattamento dei dati, l’IFPDT ordina all’Ufficio federale di porvi rimedio.[^40]
+<sup>4</sup> Se riscontra errori nel trattamento dei dati, l’IFPDT ordina all’UFG di porvi rimedio.[^41]
 
 <sup>5</sup> Le comunicazioni di cui ai capoversi 2 e 3 hanno sempre lo stesso tenore e non vengono motivate.
 
 <sup>6</sup> La comunicazione di cui al capoverso 3 non è impugnabile.
 
-<sup>7</sup> Se lo Stato richiedente vi acconsente, l’Ufficio federale è autorizzato, in deroga al capoverso 2, a fornire all’interessato le informazioni richieste.
+<sup>7</sup> Se lo Stato richiedente vi acconsente, l’UFG è autorizzato, in deroga al capoverso 2, a fornire all’interessato le informazioni richieste.
 
 ###### Art. 11d Diritto di rettifica e cancellazione di dati personali
 
@@ -309,11 +309,11 @@ Comunica inoltre al destinatario qualsiasi informazione che permette di distingu
 
 ###### Art. 12 In genere
 
-<sup>1</sup> Salvo diversa disposizione della presente legge, le autorità amministrative federali applicano per analogia la legge federale del 20 dicembre 1968[^41] sulla procedura amministrativa e le autorità cantonali le prescrizioni vigenti per esse. Per gli atti procedurali, vige il diritto procedurale determinante in materia penale.
+<sup>1</sup> Salvo diversa disposizione della presente legge, le autorità amministrative federali applicano per analogia la legge federale del 20 dicembre 1968[^42] sulla procedura amministrativa e le autorità cantonali le prescrizioni vigenti per esse. Per gli atti procedurali, vige il diritto procedurale determinante in materia penale.
 
-<sup>2</sup> Le disposizioni cantonali e federali sulla sospensione dei termini non sono applicabili.[^42]
+<sup>2</sup> Le disposizioni cantonali e federali sulla sospensione dei termini non sono applicabili.[^43]
 
-###### Art. 13 Interruzione della prescrizione[^43]. Querela
+###### Art. 13 Interruzione della prescrizione[^44]. Querela
 
 <sup>1</sup>
 
@@ -326,24 +326,24 @@ Nei procedimenti giusta la presente legge sono considerati efficaci in Svizzera:
 
 ###### Art. 14 Computo della carcerazione
 
-Il computo del carcere preventivo scontato all’estero o della carcerazione provocata all’estero da un procedimento giusta la presente legge è retto dall’articolo 69 del Codice penale svizzero[^44].
+Il computo del carcere preventivo scontato all’estero o della carcerazione provocata all’estero da un procedimento giusta la presente legge è retto dall’articolo 69 del Codice penale svizzero[^45].
 
-###### Art. 15[^45] Indennità per ingiusta carcerazione
+###### Art. 15[^46] Indennità per ingiusta carcerazione
 
-<sup>1</sup> Gli articoli 429 e 431 CPP[^46] si applicano per analogia nei procedimenti condotti in Svizzera conformemente alla presente legge, o all’estero a domanda di un’autorità svizzera.[^47]
+<sup>1</sup> Gli articoli 429 e 431 CPP[^47] si applicano per analogia nei procedimenti condotti in Svizzera conformemente alla presente legge, o all’estero a domanda di un’autorità svizzera.[^48]
 
 <sup>2</sup> La Confederazione provvede alla riparazione qualora la domanda sia presentata o eseguita da un’autorità federale. Essa ha diritto di regresso verso il Cantone che ha provocato la domanda.
 
-<sup>3</sup> L’indennità può essere ridotta o rifiutata se la persona perseguita ha provocato per sua colpa l’istruttoria o la sua carcerazione oppure se, con temerarietà, ha intralciato o protratto il procedimento.[^48]
+<sup>3</sup> L’indennità può essere ridotta o rifiutata se la persona perseguita ha provocato per sua colpa l’istruttoria o la sua carcerazione oppure se, con temerarietà, ha intralciato o protratto il procedimento.[^49]
 
 <sup>4</sup>
 
 L’indennità per il carcere sofferto in Svizzera ai fini d’estradizione può anche essere decurtata o rifiutata se lo Stato richiedente:
 
 - a. ritira la domanda di ricerca o di fermo in vista d’estradizione; o
-- b. non presenta la domanda d’estradizione con i relativi allegati nel termine fissato.[^49]
+- b. non presenta la domanda d’estradizione con i relativi allegati nel termine fissato.[^50]
 
-<sup>5</sup> Qualora sia decisa la decurtazione o il rifiuto dell’indennità secondo il capoverso 4, si devono considerare le possibilità del danneggiato di ottenere un indennizzo nello Stato estero.[^50]
+<sup>5</sup> Qualora sia decisa la decurtazione o il rifiuto dell’indennità secondo il capoverso 4, si devono considerare le possibilità del danneggiato di ottenere un indennizzo nello Stato estero.[^51]
 
 ## Capitolo 3: Procedura in Svizzera
 
@@ -353,52 +353,52 @@ L’indennità per il carcere sofferto in Svizzera ai fini d’estradizione può
 
 <sup>1</sup> I Cantoni cooperano all’esecuzione della procedura d’estradizione. Salvo diversa disposizione del diritto federale, incombe loro di eseguire le domande d’altra assistenza, di assumere il perseguimento penale in via sostitutiva e di eseguire le decisioni penali. Essi sottostanno alla vigilanza della Confederazione in quanto debba essere applicata la presente legge.
 
-<sup>2</sup> ... [^51]
+<sup>2</sup> ... [^52]
 
 ###### Art. 17 Autorità federali
 
-<sup>1</sup> Il Dipartimento federale di giustizia e polizia (Dipartimento) decide nel caso dell’articolo 1*a*.[^52] Nei trenta giorni che seguono la comunicazione scritta della decisione finale può essere chiesta una decisione del Dipartimento.[^53]
+<sup>1</sup> Il Dipartimento federale di giustizia e polizia (Dipartimento) decide nel caso dell’articolo 1*a*.[^53] Nei trenta giorni che seguono la comunicazione scritta della decisione finale può essere chiesta una decisione del Dipartimento.[^54]
 
-<sup>2</sup> L’Ufficio federale riceve le domande dell’estero e presenta quelle svizzere. Esso tratta le domande d’estradizione e provvede affinché le domande d’altra assistenza, di perseguimento penale in via sostitutiva o di esecuzione di decisioni penali siano esaminate dalle autorità cantonali o federali competenti, sempreché la loro esecuzione non sia manifestamente inammissibile.
+<sup>2</sup> L’UFG riceve le domande dell’estero e presenta quelle svizzere. Esso tratta le domande d’estradizione e provvede affinché le domande d’altra assistenza, di perseguimento penale in via sostitutiva o di esecuzione di decisioni penali siano esaminate dalle autorità cantonali o federali competenti, sempreché la loro esecuzione non sia manifestamente inammissibile.
 
 <sup>3</sup>
 
-L’Ufficio federale decide su:
+L’UFG decide su:
 
 - a. la richiesta della garanzia di reciprocità (art. 8 cpv. 1);
 - b. la scelta della procedura appropriata (art. 19);
 - c. l’ammissibilità di domande svizzere (art. 30 cpv. 1).
 
-<sup>4</sup> L’Ufficio federale può delegare l’attuazione totale o parziale del procedimento all’autorità federale che sarebbe stata competente a reprimere se il reato fosse stato commesso in Svizzera.
+<sup>4</sup> L’UFG può delegare l’attuazione totale o parziale del procedimento all’autorità federale che sarebbe stata competente a reprimere se il reato fosse stato commesso in Svizzera.
 
-<sup>5</sup> Può anche decidere sull’ammissibilità dell’assistenza giudiziaria e sull’esecuzione, conformemente all’articolo 79*a*.[^54]
+<sup>5</sup> Può anche decidere sull’ammissibilità dell’assistenza giudiziaria e sull’esecuzione, conformemente all’articolo 79*a*.[^55]
 
-###### Art. 17a[^55] Obbligo di celerità
+###### Art. 17a[^56] Obbligo di celerità
 
 <sup>1</sup> L’autorità competente tratta le domande con celerità. Essa decide senza indugio.
 
-<sup>2</sup> A domanda dell’Ufficio federale, lo informa sullo stato del procedimento, sui motivi di un eventuale ritardo e sulle misure prospettate. In caso di ritardo ingiustificato, l’Ufficio federale può intervenire presso l’autorità di vigilanza competente.
+<sup>2</sup> A domanda dell’UFG, lo informa sullo stato del procedimento, sui motivi di un eventuale ritardo e sulle misure prospettate. In caso di ritardo ingiustificato, l’UFG può intervenire presso l’autorità di vigilanza competente.
 
 <sup>3</sup> Qualora l’autorità competente neghi o ritardi senza motivo una decisione, il suo silenzio equivale a una decisione negativa impugnabile.
 
-###### Art. 18[^56] Misure provvisionali
+###### Art. 18[^57] Misure provvisionali
 
 <sup>1</sup> A espressa domanda di uno Stato estero l’autorità competente può prendere misure provvisionali per mantenere lo stato esistente, per salvaguardare interessi giuridici minacciati o per assicurare prove in pericolo, purché il procedimento secondo la presente legge non appaia manifestamente inammissibile o inappropriato.
 
-<sup>2</sup> Se vi è pericolo nel ritardo e qualora vi siano indicazioni sufficienti per giudicare se i presupposti sono adempiuti, queste misure possono anche essere ordinate dall’Ufficio federale appena annunciata la domanda. Esse sono annullate se lo Stato estero non presenta la domanda entro il termine stabilito.
+<sup>2</sup> Se vi è pericolo nel ritardo e qualora vi siano indicazioni sufficienti per giudicare se i presupposti sono adempiuti, queste misure possono anche essere ordinate dall’UFG appena annunciata la domanda. Esse sono annullate se lo Stato estero non presenta la domanda entro il termine stabilito.
 
 <sup>3</sup> I ricorsi contro le decisioni giusta il presente articolo non hanno effetto sospensivo.
 
-###### Art. 18a[^57] Sorveglianza della corrispondenza postale e del traffico <br>delle telecomunicazioni
+###### Art. 18a[^58] Sorveglianza della corrispondenza postale e del traffico <br>delle telecomunicazioni
 
-<sup>1</sup> Nei casi di estradizione, l’Ufficio federale può ordinare, su espressa domanda di uno Stato estero, una sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni allo scopo di stabilire il luogo di soggiorno di una persona perseguita.
+<sup>1</sup> Nei casi di estradizione, l’UFG può ordinare, su espressa domanda di uno Stato estero, una sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni allo scopo di stabilire il luogo di soggiorno di una persona perseguita.
 
 <sup>2</sup>
 
 Negli altri casi di assistenza giudiziaria, le seguenti autorità possono ordinare la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni:
 
 - a. il pubblico ministero della Confederazione o del Cantone investiti della domanda d’assistenza;
-- b. l’Ufficio federale, se esegue esso stesso la domanda d’assistenza.
+- b. l’UFG, se esegue esso stesso la domanda d’assistenza.
 
 <sup>3</sup>
 
@@ -407,20 +407,20 @@ L’ordine di procedere alla sorveglianza dev’essere sottoposto per approvazio
 - a. al giudice federale dei provvedimenti coercitivi, se l’ordine emana dalle autorità federali;
 - b. al giudice cantonale dei provvedimenti coercitivi, se l’ordine emana dalle autorità cantonali.
 
-<sup>4</sup> Per altro, le condizioni della sorveglianza e la relativa procedura sono disciplinate dagli articoli 269*–*279 CPP[^58] e dalla legge federale del 6 ottobre 2000[^59] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni.
+<sup>4</sup> Per altro, le condizioni della sorveglianza e la relativa procedura sono disciplinate dagli articoli 269*–*279 CPP[^59] e dalla legge federale del 6 ottobre 2000[^60] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni.
 
-###### Art. 18b[^60] Dati relativi al traffico informatico
+###### Art. 18b[^61] Dati relativi al traffico informatico
 
 <sup>1</sup>
 
 L’autorità federale o cantonale incaricata di trattare una domanda di assistenza giudiziaria può ordinare la trasmissione all’estero di dati elettronici relativi al traffico informatico prima della conclusione della procedura di assistenza giudiziaria, se:
 
 - a. le misure provvisionali adottate dimostrano che la comunicazione oggetto della domanda ha origine all’estero; oppure
-- b. tali dati sono stati acquisiti dall’autorità d’esecuzione sulla base di un ordine di sorveglianza in tempo reale autorizzata (art. 269–281 CPP [^61]).
+- b. tali dati sono stati acquisiti dall’autorità d’esecuzione sulla base di un ordine di sorveglianza in tempo reale autorizzata (art. 269–281 CPP [^62]).
 
 <sup>2</sup> Tali dati non possono essere utilizzati come mezzi di prova prima che la decisione in merito alla concessione e alla portata dell’assistenza giudiziaria sia passata in giudicato.
 
-<sup>3</sup> La decisione di cui al capoverso 1 e, se del caso, l’ordine e l’autorizzazione della sorveglianza devono essere tempestivamente comunicati all’Ufficio federale.
+<sup>3</sup> La decisione di cui al capoverso 1 e, se del caso, l’ordine e l’autorizzazione della sorveglianza devono essere tempestivamente comunicati all’UFG.
 
 ###### Art. 19 Scelta della procedura
 
@@ -430,25 +430,25 @@ Se la persona perseguita si trova all’estero e, secondo il diritto dello Stato
 
 <sup>1</sup>
 
-Su proposta dell’Ufficio federale, l’autorità competente può prescindere temporaneamente dall’attuazione del procedimento penale o dall’esecuzione della sanzione per un altro fatto contro una persona perseguita all’estero se:
+Su proposta dell’UFG, l’autorità competente può prescindere temporaneamente dall’attuazione del procedimento penale o dall’esecuzione della sanzione per un altro fatto contro una persona perseguita all’estero se:
 
 - a. la sanzione incorsa in Svizzera non ha importanza essenziale in riscontro a quella che sarà probabilmente inflitta all’estero, o
 - b. l’esecuzione in Svizzera non sembra appropriata.
 
 <sup>2</sup> Conchiuso il procedimento penale all’estero, l’autorità svizzera decide se attuare il procedimento o l’esecuzione penali sospesi.
 
-###### Art. 20a[^62] Transito di un carcerato
+###### Art. 20a[^63] Transito di un carcerato
 
-<sup>1</sup> Per un procedimento in uno Stato estero, ammissibile secondo la presente legge, l’Ufficio federale può, a domanda di questo Stato o di uno Stato terzo, autorizzare il transito di un carcerato senza sentire l’interessato e prendere le disposizioni occorrenti. La decisione e i provvedimenti ad essa connessi non sono impugnabili. Essi sono comunicati soltanto allo Stato richiedente.
+<sup>1</sup> Per un procedimento in uno Stato estero, ammissibile secondo la presente legge, l’UFG può, a domanda di questo Stato o di uno Stato terzo, autorizzare il transito di un carcerato senza sentire l’interessato e prendere le disposizioni occorrenti. La decisione e i provvedimenti ad essa connessi non sono impugnabili. Essi sono comunicati soltanto allo Stato richiedente.
 
 <sup>2</sup>
 
 L’autorizzazione non è necessaria se il carcerato è trasportato via aerea senza scalo sul territorio svizzero. In caso di scalo imprevisto il carcerato può essere tenuto in stato di fermo soltanto se:
 
 - a. sono adempiute le condizioni del fermo a tenore dell’articolo 44; o
-- b. lo Stato che ha ordinato il trasporto ne ha informato precedentemente l’Ufficio federale, indicando il motivo della consegna e il reato che la giustifica.
+- b. lo Stato che ha ordinato il trasporto ne ha informato precedentemente l’UFG, indicando il motivo della consegna e il reato che la giustifica.
 
-<sup>3</sup> Soltanto l’Ufficio federale può interrompere il transito per provvedimenti di perseguimento o esecuzione penali in Svizzera.
+<sup>3</sup> Soltanto l’UFG può interrompere il transito per provvedimenti di perseguimento o esecuzione penali in Svizzera.
 
 ### Sezione 2: Protezione giuridica
 
@@ -458,50 +458,50 @@ L’autorizzazione non è necessaria se il carcerato è trasportato via aerea se
 
 <sup>2</sup> Se la tutela dei loro interessi lo richiede, altre persone toccate da una misura d’assistenza o presenti alle indagini in qualità di parte lesa possono, all’atto dell’esecuzione dell’operazione d’assistenza, farsi assistere da un patrocinatore e, in quanto lo scopo dell’inchiesta non ne sia pregiudicato, farsi rappresentare da lui.
 
-<sup>3</sup> Le persone contro cui è diretto il procedimento penale all’estero possono impugnare decisioni soltanto se una misura d’assistenza giudiziaria le tocca personalmente e direttamente e se hanno un interesse degno di protezione all’annullamento o alla modifica della stessa.[^63]
+<sup>3</sup> Le persone contro cui è diretto il procedimento penale all’estero possono impugnare decisioni soltanto se una misura d’assistenza giudiziaria le tocca personalmente e direttamente e se hanno un interesse degno di protezione all’annullamento o alla modifica della stessa.[^64]
 
 <sup>4</sup>
 
 Il ricorso contro una decisione pronunciata in applicazione della presente legge non ha effetto sospensivo. Fa eccezione il ricorso:
 
 - a. contro una decisione che autorizza l’estradizione;
-- b. contro una decisione che autorizza la comunicazione di informazioni concernenti la sfera segreta o la consegna di oggetti o beni all’estero.[^64]
+- b. contro una decisione che autorizza la comunicazione di informazioni concernenti la sfera segreta o la consegna di oggetti o beni all’estero.[^65]
 
-###### Art. 22[^65] Indicazione dei rimedi giuridici
+###### Art. 22[^66] Indicazione dei rimedi giuridici
 
 Le decisioni delle autorità federali e cantonali devono essere provviste dell’indicazione dei rimedi giuridici, menzionante il rimedio giuridico ammissibile, l’autorità competente e il termine per interporlo.
 
-###### Art. 23[^66]
+###### Art. 23[^67]
 
-###### Art. 24[^67]
+###### Art. 24[^68]
 
-###### Art. 25 Ricorso[^68]
+###### Art. 25 Ricorso[^69]
 
-<sup>1</sup> Salvo che la legge disponga altrimenti, le decisioni di prima istanza delle autorità cantonali e delle autorità federali possono essere impugnate direttamente con ricorso alla Corte dei reclami penali del Tribunale penale federale.[^69]
+<sup>1</sup> Salvo che la legge disponga altrimenti, le decisioni di prima istanza delle autorità cantonali e delle autorità federali possono essere impugnate direttamente con ricorso alla Corte dei reclami penali del Tribunale penale federale.[^70]
 
-<sup>2</sup> Il ricorso contro una domanda svizzera a uno Stato estero è ammissibile soltanto se questo è richiesto di assumere il perseguimento o l’esecuzione penali. In tale caso, è legittimata a ricorrere unicamente la persona perseguita che ha dimora abituale in Svizzera.[^70]
+<sup>2</sup> Il ricorso contro una domanda svizzera a uno Stato estero è ammissibile soltanto se questo è richiesto di assumere il perseguimento o l’esecuzione penali. In tale caso, è legittimata a ricorrere unicamente la persona perseguita che ha dimora abituale in Svizzera.[^71]
 
-<sup>2bis</sup> È ammissibile il ricorso contro una domanda svizzera volta a far assumere a uno Stato estero l’esecuzione di una decisione penale relativa a una consegna ai sensi dell’articolo 101 capoverso 2.[^71]
+<sup>2bis</sup> È ammissibile il ricorso contro una domanda svizzera volta a far assumere a uno Stato estero l’esecuzione di una decisione penale relativa a una consegna ai sensi dell’articolo 101 capoverso 2.[^72]
 
-<sup>3</sup> L’Ufficio federale può ricorrere contro le decisioni delle autorità cantonali e contro le decisioni del Tribunale penale federale. L’autorità cantonale può ricorrere contro la decisione dell’Ufficio federale di non presentare la domanda.[^72]
+<sup>3</sup> L’UFG può ricorrere contro le decisioni delle autorità cantonali e contro le decisioni del Tribunale penale federale. L’autorità cantonale può ricorrere contro la decisione dell’UFG di non presentare la domanda.[^73]
 
 <sup>4</sup> Il ricorso può vertere anche sull’applicazione inammissibile o manifestamente inesatta del diritto straniero.
 
-<sup>5</sup> …[^73]
+<sup>5</sup> …[^74]
 
-<sup>6</sup> La Corte dei reclami penali del Tribunale penale federale non è vincolata dalle conclusioni delle parti.[^74]
+<sup>6</sup> La Corte dei reclami penali del Tribunale penale federale non è vincolata dalle conclusioni delle parti.[^75]
 
-###### Art. 26[^75] Ricorso amministrativo
+###### Art. 26[^76] Ricorso amministrativo
 
-Le decisioni del Dipartimento giusta l’articolo 17 capoverso 1 sono impugnabili mediante ricorso al Consiglio federale. …[^76]
+Le decisioni del Dipartimento giusta l’articolo 17 capoverso 1 sono impugnabili mediante ricorso al Consiglio federale. …[^77]
 
 ## Capitolo 4: Procedura interstatale
 
 ###### Art. 27 Norme generali per le domande
 
-<sup>1</sup> Gli articoli 27–31 si applicano a tutti i procedimenti disciplinati dalla presente legge. Sono fatte salve le disposizioni procedurali speciali delle altre parti della presente legge.[^77]
+<sup>1</sup> Gli articoli 27–31 si applicano a tutti i procedimenti disciplinati dalla presente legge. Sono fatte salve le disposizioni procedurali speciali delle altre parti della presente legge.[^78]
 
-<sup>2</sup> Le domande estere devono essere indirizzate direttamente all’Ufficio federale.
+<sup>2</sup> Le domande estere devono essere indirizzate direttamente all’UFG.
 
 <sup>3</sup> Le domande indirizzate a un’autorità incompetente sono inoltrate d’ufficio. L’ufficio richiedente deve esserne informato.
 
@@ -527,7 +527,7 @@ Essa deve indicare:
 Per l’apprezzamento giuridico del reato devono essere allegati:
 
 - a. un breve esposto dei fatti essenziali, salvo ove trattasi di una domanda di notificazione;
-- b.[^78] le disposizioni applicabili nel luogo in cui il reato è stato commesso, salvo ove trattasi di una domanda d’assistenza secondo la parte terza della presente legge.
+- b.[^79] le disposizioni applicabili nel luogo in cui il reato è stato commesso, salvo ove trattasi di una domanda d’assistenza secondo la parte terza della presente legge.
 
 <sup>4</sup> I documenti ufficiali esteri non richiedono legalizzazione.
 
@@ -537,7 +537,7 @@ Per l’apprezzamento giuridico del reato devono essere allegati:
 
 ###### Art. 29 Trasmissione
 
-<sup>1</sup> L’Ufficio federale può ricevere direttamente le domande dal ministero della giustizia dello Stato richiedente.
+<sup>1</sup> L’UFG può ricevere direttamente le domande dal ministero della giustizia dello Stato richiedente.
 
 <sup>2</sup> Per le misure provvisionali o in casi urgenti, si può far capo alla mediazione dell’Organizzazione internazionale di polizia criminale (OIPC – Interpol) o trasmettere direttamente una copia della domanda all’autorità competente per l’esecuzione.
 
@@ -545,11 +545,13 @@ Per l’apprezzamento giuridico del reato devono essere allegati:
 
 <sup>1</sup> Le autorità svizzere non possono presentare a uno Stato estero domande cui esse non potrebbero dar seguito giusta la presente legge.
 
-<sup>2</sup> Per le domande di estradizione o di assunzione del perseguimento penale o dell’esecuzione è competente l’Ufficio federale; esso opera a richiesta dell’autorità cantonale.
+<sup>2</sup> Per le domande di estradizione o di assunzione del perseguimento penale o dell’esecuzione è competente l’UFG; esso opera a richiesta dell’autorità svizzera richiedente.[^80]
 
 <sup>3</sup> Le condizioni cui lo Stato richiesto subordina l’esecuzione della domanda devono essere osservate dalle autorità svizzere.
 
-<sup>4</sup> L’Ufficio federale può prescindere dalla domanda se l’importanza del reato non giustifica l’attuazione del procedimento.
+<sup>4</sup> L’UFG può prescindere dalla domanda se l’importanza del reato non giustifica l’attuazione del procedimento.
+
+<sup>5</sup> L’UFG informa senza indugio l’autorità svizzera richiedente se lo Stato richiesto esige che la misura d’assistenza giudiziaria richiesta sia ordinata da un giudice.[^81]
 
 ###### Art. 31 Spese
 
@@ -571,11 +573,11 @@ Gli stranieri possono essere consegnati a uno Stato estero a scopo di perseguime
 
 ###### Art. 33 Minori di 20 anni
 
-<sup>1</sup> Se è chiesta l’estradizione di fanciulli o adolescenti a tenore del Codice penale svizzero[^79], si deve quanto possibile disporne il rimpatrio ad opera della competente autorità minorile. Ciò vale anche per le persone di 18 a 20 anni se l’estradizione potrebbe pregiudicarne lo sviluppo o il reinserimento sociale.
+<sup>1</sup> Se è chiesta l’estradizione di fanciulli o adolescenti a tenore del Codice penale svizzero[^82], si deve quanto possibile disporne il rimpatrio ad opera della competente autorità minorile. Ciò vale anche per le persone di 18 a 20 anni se l’estradizione potrebbe pregiudicarne lo sviluppo o il reinserimento sociale.
 
 <sup>2</sup> Il rimpatrio ha gli effetti di un’estradizione.
 
-###### Art. 34[^80]
+###### Art. 34[^83]
 
 ###### Art. 35 Reati motivanti l’estradizione
 
@@ -591,7 +593,7 @@ L’estradizione è ammissibile se, secondo i documenti a sostegno della domanda
 La punibilità secondo il diritto svizzero è determinata senza tener conto:
 
 - a. delle particolari forme di colpa e condizioni di punibilità da questo previste;
-- b. del campo d’applicazione personale e temporale del Codice penale[^81] e del Codice penale militare del 13 giugno 1927[^82] riguardo alle disposizioni penali concernenti il genocidio, i crimini contro l’umanità e i crimini di guerra.[^83]
+- b. del campo d’applicazione personale e temporale del Codice penale[^84] e del Codice penale militare del 13 giugno 1927[^85] riguardo alle disposizioni penali concernenti il genocidio, i crimini contro l’umanità e i crimini di guerra.[^86]
 
 ###### Art. 36 Casi speciali
 
@@ -603,9 +605,9 @@ La punibilità secondo il diritto svizzero è determinata senza tener conto:
 
 <sup>1</sup> L’estradizione può essere negata se la Svizzera può assumere il perseguimento del reato o l’esecuzione della decisione penale straniera e ciò sembra opportuno riguardo al reinserimento sociale della persona perseguita.
 
-<sup>2</sup> L’estradizione è negata se la domanda si basa su una sentenza contumaciale e la procedura giudiziale non ha rispettato i diritti minimi della difesa riconosciuti ad ogni persona imputata di reato, eccetto quando lo Stato richiedente offre garanzie ritenute sufficienti per assicurare alla persona perseguita il diritto ad un nuovo processo che salvaguardi i diritti della difesa.[^84]
+<sup>2</sup> L’estradizione è negata se la domanda si basa su una sentenza contumaciale e la procedura giudiziale non ha rispettato i diritti minimi della difesa riconosciuti ad ogni persona imputata di reato, eccetto quando lo Stato richiedente offre garanzie ritenute sufficienti per assicurare alla persona perseguita il diritto ad un nuovo processo che salvaguardi i diritti della difesa.[^87]
 
-<sup>3</sup> L’estradizione è pure negata se lo Stato richiedente non offre garanzia che la persona perseguita nello Stato richiedente non sarà condannata a morte o giustiziata né sottoposta ad un trattamento pregiudizievole per la sua integrità fisica.[^85]
+<sup>3</sup> L’estradizione è pure negata se lo Stato richiedente non offre garanzia che la persona perseguita nello Stato richiedente non sarà condannata a morte o giustiziata né sottoposta ad un trattamento pregiudizievole per la sua integrità fisica.[^88]
 
 ###### Art. 38 Condizioni
 
@@ -614,8 +616,8 @@ La punibilità secondo il diritto svizzero è determinata senza tener conto:
 La persona perseguita può essere estradata soltanto alla condizione che lo Stato richiedente:
 
 - a. non la persegua, punisca o riestradi a uno Stato terzo per un atto commesso prima dell’estradizione e per il quale questa non è stata concessa;
-- b.[^86] non ne restringa la libertà personale per un altro motivo antecedente all’estradizione;
-- c.[^87] non la deferisca a un tribunale d’eccezione; e
+- b.[^89] non ne restringa la libertà personale per un altro motivo antecedente all’estradizione;
+- c.[^90] non la deferisca a un tribunale d’eccezione; e
 - d. a richiesta, trasmetta alle autorità svizzere una copia ufficialmente certificata conforme della decisione che conchiude il procedimento penale.
 
 <sup>2</sup>
@@ -626,7 +628,7 @@ Le condizioni giusta il capoverso 1 lettere a e b decadono se:
 - b.
   la persona estradata:
   - 1. benché resa edotta delle conseguenze e benché ne avesse la possibilità, non ha abbandonato il territorio dello Stato richiedente entro quarantacinque giorni dalla liberazione condizionale o definitiva o, abbandonatolo, vi è ritornata, o
-  - 2. vi è stata ricondotta da uno Stato terzo.[^88]
+  - 2. vi è stata ricondotta da uno Stato terzo.[^91]
 
 ###### Art. 39 Estensione
 
@@ -655,13 +657,13 @@ Le domande di ricerca e di fermo a scopo di estradizione devono menzionare oltre
 
 ###### Art. 43 Entrata in materia sulla domanda
 
-L’Ufficio federale decide se e a quali condizioni si entrerà in materia sulla domanda.
+L’UFG decide se e a quali condizioni si entrerà in materia sulla domanda.
 
 ### Sezione 2: Misure provvisionali
 
 ###### Art. 44 Fermo
 
-Gli stranieri possono essere fermati a scopo di estradizione in base a una domanda di un ufficio centrale nazionale dell’Interpol o del ministero di giustizia di uno Stato estero, o in base a una segnalazione internazionale in un sistema di ricerca dei delinquenti.[^89] L’articolo 52 capoversi 1 e 2 è applicabile per analogia.
+Gli stranieri possono essere fermati a scopo di estradizione in base a una domanda di un ufficio centrale nazionale dell’Interpol o del ministero di giustizia di uno Stato estero, o in base a una segnalazione internazionale in un sistema di ricerca dei delinquenti.[^92] L’articolo 52 capoversi 1 e 2 è applicabile per analogia.
 
 ###### Art. 45 Sequestro conservativo
 
@@ -671,7 +673,7 @@ Gli stranieri possono essere fermati a scopo di estradizione in base a una doman
 
 ###### Art. 46 Avviso d’esecuzione. Durata delle misure
 
-<sup>1</sup> Il fermo e il sequestro conservativo devono essere comunicati all’Ufficio federale.
+<sup>1</sup> Il fermo e il sequestro conservativo devono essere comunicati all’UFG.
 
 <sup>2</sup> Essi sono mantenuti sino alla decisione circa il carcere in vista d’estradizione il più tardi però fino al terzo giorno feriale successivo al fermo.
 
@@ -681,12 +683,12 @@ Gli stranieri possono essere fermati a scopo di estradizione in base a una doman
 
 <sup>1</sup>
 
-L’Ufficio federale emette un ordine di arresto in vista d’estradizione. Esso può prescindervi segnatamente se la persona perseguita:
+L’UFG emette un ordine di arresto in vista d’estradizione. Esso può prescindervi segnatamente se la persona perseguita:
 
 - a. verosimilmente non si sottrarrà all’estradizione né comprometterà l’istruzione penale, o
 - b. può produrre immediatamente il suo alibi.
 
-<sup>2</sup> Se la persona perseguita non è in condizione d’essere incarcerata o se altri motivi lo giustificano, l’Ufficio federale può, in luogo della carcerazione, decidere altri provvedimenti cautelari.
+<sup>2</sup> Se la persona perseguita non è in condizione d’essere incarcerata o se altri motivi lo giustificano, l’UFG può, in luogo della carcerazione, decidere altri provvedimenti cautelari.
 
 <sup>3</sup> Simultaneamente, esso decide quali oggetti e beni debbano rimanere od essere messi al sicuro.
 
@@ -701,25 +703,25 @@ Le decisioni di cui all’articolo 47 contengono:
 - c. la menzione che l’estradizione è domandata;
 - d. l’indicazione del diritto di interporre reclamo secondo il capoverso 2 e di farsi patrocinare.
 
-<sup>2</sup> Contro queste decisioni è ammesso, entro dieci giorni dalla notificazione scritta dell’ordine di arresto, il reclamo alla Corte dei reclami penali del Tribunale penale federale. Gli articoli 379*–*397 CPP[^90] sono applicabili per analogia.[^91]
+<sup>2</sup> Contro queste decisioni è ammesso, entro dieci giorni dalla notificazione scritta dell’ordine di arresto, il reclamo alla Corte dei reclami penali del Tribunale penale federale. Gli articoli 379*–*397 CPP[^93] sono applicabili per analogia.[^94]
 
 ###### Art. 49 Esecuzione
 
 <sup>1</sup> Le decisioni di cui all’articolo 47 sono eseguite dalle autorità cantonali.
 
-<sup>2</sup> L’ordine di arresto in vista d’estradizione non è eseguibile fin tanto che la persona perseguita si trova in carcere preventivo o espiatorio.[^92]
+<sup>2</sup> L’ordine di arresto in vista d’estradizione non è eseguibile fin tanto che la persona perseguita si trova in carcere preventivo o espiatorio.[^95]
 
-<sup>3</sup> Senza il consenso dell’Ufficio federale, la persona perseguita non può essere né messa in libertà né allontanata dalla Svizzera.
+<sup>3</sup> Senza il consenso dell’UFG, la persona perseguita non può essere né messa in libertà né allontanata dalla Svizzera.
 
 ###### Art. 50 Scarcerazione
 
-<sup>1</sup> Diciotto giorni dopo il fermo, l’Ufficio federale ordina la scarcerazione se la domanda d’estradizione e i relativi documenti a sostegno non gli sono pervenuti.[^93] Per motivi speciali, il termine può essere prorogato fino a quaranta giorni.
+<sup>1</sup> Diciotto giorni dopo il fermo, l’UFG ordina la scarcerazione se la domanda d’estradizione e i relativi documenti a sostegno non gli sono pervenuti.[^96] Per motivi speciali, il termine può essere prorogato fino a quaranta giorni.
 
 <sup>2</sup> Se la persona perseguita è già incarcerata, il termine decorre dall’inizio del carcere in vista d’estradizione.
 
 <sup>3</sup> La scarcerazione può essere eccezionalmente ordinata in qualsiasi stadio della procedura qualora ciò sembri opportuno secondo le circostanze. La persona perseguita può chiedere in ogni tempo d’essere scarcerata.
 
-<sup>4</sup> Per altro, la scarcerazione è retta dagli articoli 238*–*240 CPP[^94], applicabili per analogia.[^95]
+<sup>4</sup> Per altro, la scarcerazione è retta dagli articoli 238*–*240 CPP[^97], applicabili per analogia.[^98]
 
 ###### Art. 51 Prosecuzione della carcerazione e reincarcerazione
 
@@ -731,23 +733,23 @@ Le decisioni di cui all’articolo 47 contengono:
 
 ###### Art. 52 Diritto d’essere sentiti
 
-<sup>1</sup> La domanda e i documenti a sostegno sono presentati alla persona perseguita e al suo patrocinatore. Al momento della notificazione dell’ordine di arresto in vista d’estradizione, l’autorità cantonale accerta se la persona perseguita è identica a quella designata nella domanda. La informa sulle condizioni dell’estradizione e dell’estradizione semplificata, avvertendola del suo diritto di interporre ricorso e dei suoi diritti di designare un patrocinatore di sua scelta o di farsi patrocinare d’ufficio.[^96]
+<sup>1</sup> La domanda e i documenti a sostegno sono presentati alla persona perseguita e al suo patrocinatore. Al momento della notificazione dell’ordine di arresto in vista d’estradizione, l’autorità cantonale accerta se la persona perseguita è identica a quella designata nella domanda. La informa sulle condizioni dell’estradizione e dell’estradizione semplificata, avvertendola del suo diritto di interporre ricorso e dei suoi diritti di designare un patrocinatore di sua scelta o di farsi patrocinare d’ufficio.[^99]
 
 <sup>2</sup> La persona perseguita è brevemente interrogata sulle sue condizioni personali, segnatamente sulla cittadinanza e sui rapporti con lo Stato richiedente, e su eventuali obiezioni contro l’ordine di arresto o l’estradizione. Il patrocinatore può partecipare a questa audizione.
 
-<sup>3</sup> Se l’estradato dev’essere perseguito per altri reati o riestradato a uno Stato terzo, l’Ufficio federale fa in modo che l’audizione di cui al capoverso 2 sia fatta e verbalizzata da un’autorità giudiziaria dello Stato richiedente.
+<sup>3</sup> Se l’estradato dev’essere perseguito per altri reati o riestradato a uno Stato terzo, l’UFG fa in modo che l’audizione di cui al capoverso 2 sia fatta e verbalizzata da un’autorità giudiziaria dello Stato richiedente.
 
 ###### Art. 53 Verifica dell’alibi
 
-<sup>1</sup> Se la persona perseguita afferma di poter provare che, al momento del fatto, non si trovava nel luogo di commissione, l’Ufficio federale procede ai chiarimenti necessari.
+<sup>1</sup> Se la persona perseguita afferma di poter provare che, al momento del fatto, non si trovava nel luogo di commissione, l’UFG procede ai chiarimenti necessari.
 
 <sup>2</sup> Nei casi palesi, l’estradizione è negata. Negli altri casi, le prove a discarico sono comunicate allo Stato richiedente invitandolo a dichiarare entro breve termine se intende mantenere la domanda.
 
-###### Art. 54[^97] Estradizione semplificata
+###### Art. 54[^100] Estradizione semplificata
 
-<sup>1</sup> Se, secondo il verbale steso da un’autorità giudiziaria, la persona perseguita rinuncia esplicitamente all’attuazione della procedura d’estradizione, l’Ufficio federale, salvo che speciali considerazioni vi si oppongano, autorizza la consegna.
+<sup>1</sup> Se, secondo il verbale steso da un’autorità giudiziaria, la persona perseguita rinuncia esplicitamente all’attuazione della procedura d’estradizione, l’UFG, salvo che speciali considerazioni vi si oppongano, autorizza la consegna.
 
-<sup>2</sup> La rinuncia può essere revocata fintanto che l’Ufficio federale non abbia autorizzato la consegna.
+<sup>2</sup> La rinuncia può essere revocata fintanto che l’UFG non abbia autorizzato la consegna.
 
 <sup>3</sup> L’estradizione semplificata ha gli stessi effetti di un’estradizione e soggiace alle medesime condizioni. Lo Stato richiedente dev’esserne reso attento.
 
@@ -755,15 +757,15 @@ Le decisioni di cui all’articolo 47 contengono:
 
 ###### Art. 55 Competenza
 
-<sup>1</sup> L’Ufficio federale decide dell’estradizione della persona perseguita nonché della consegna degli oggetti e dei beni sequestrati dopo che alla persona perseguita e alla terza persona che si oppone alla consegna degli oggetti e dei beni è stato accordato un termine adeguato per esprimersi in merito.[^98]
+<sup>1</sup> L’UFG decide dell’estradizione della persona perseguita nonché della consegna degli oggetti e dei beni sequestrati dopo che alla persona perseguita e alla terza persona che si oppone alla consegna degli oggetti e dei beni è stato accordato un termine adeguato per esprimersi in merito.[^101]
 
-<sup>2</sup> Se la persona perseguita fa valere d’essere ricercata per un reato politico o se nell’istruzione appaiono seri motivi per concludere al carattere politico dell’atto, la decisione spetta alla Corte dei reclami penali del Tribunale penale federale.[^99] L’Ufficio federale trasmette l’inserto, con propria proposta. Alla persona perseguita è dato modo di esprimersi in merito.
+<sup>2</sup> Se la persona perseguita fa valere d’essere ricercata per un reato politico o se nell’istruzione appaiono seri motivi per concludere al carattere politico dell’atto, la decisione spetta alla Corte dei reclami penali del Tribunale penale federale.[^102] L’UFG trasmette l’inserto, con propria proposta. Alla persona perseguita è dato modo di esprimersi in merito.
 
-<sup>3</sup> È applicabile per analogia la procedura del ricorso giusta l’articolo 25.[^100]
+<sup>3</sup> È applicabile per analogia la procedura del ricorso giusta l’articolo 25.[^103]
 
-###### Art. 55a[^101] Coordinamento con la procedura d’asilo
+###### Art. 55a[^104] Coordinamento con la procedura d’asilo
 
-Se la persona perseguita ha presentato una domanda d’asilo ai sensi della legge del 26 giugno 1998[^102] sull’asilo, l’Ufficio federale e le autorità di ricorso decidono in merito all’estradizione tenendo conto degli atti della procedura d’asilo.
+Se la persona perseguita ha presentato una domanda d’asilo ai sensi della legge del 26 giugno 1998[^105] sull’asilo, l’UFG e le autorità di ricorso decidono in merito all’estradizione tenendo conto degli atti della procedura d’asilo.
 
 ### Sezione 6: Esecuzione
 
@@ -776,11 +778,11 @@ L’estradizione può essere eseguita se la persona perseguita:
 - a. chiede esplicitamente l’esecuzione immediata o
 - b. non dichiara entro cinque giorni dalla notificazione della decisione di voler interporre ricorso.
 
-<sup>2</sup> Se l’estradizione è negata, l’Ufficio federale pone fine al carcere in vista d’estradizione.
+<sup>2</sup> Se l’estradizione è negata, l’UFG pone fine al carcere in vista d’estradizione.
 
 ###### Art. 57 Estradizione
 
-<sup>1</sup> L’Ufficio federale prende le disposizioni necessarie d’intesa con le autorità cantonali.
+<sup>1</sup> L’UFG prende le disposizioni necessarie d’intesa con le autorità cantonali.
 
 <sup>2</sup> Esso comunica allo Stato richiedente la decisione, nonché il luogo e il tempo dell’esecuzione.
 
@@ -795,7 +797,7 @@ Tuttavia, la consegna temporanea della persona perseguita può essere accordata 
 - a. il procedimento penale svizzero non ne sia pregiudicato e
 - b. lo Stato richiedente abbia garantito di tener incarcerata la persona perseguita durante il soggiorno sul suo territorio e di riconsegnarla indipendentemente dalla sua cittadinanza.
 
-###### Art. 59[^103] Consegna di oggetti e beni
+###### Art. 59[^106] Consegna di oggetti e beni
 
 <sup>1</sup>
 
@@ -834,7 +836,7 @@ Se un avente diritto fa valere pretese su oggetti o beni giusta il capoverso 4, 
 
 <sup>7</sup> La consegna di oggetti o di beni è indipendente dall’estradizione effettiva della persona perseguita.
 
-<sup>8</sup> Non vengono consegnati gli oggetti e i beni di cui al capoverso 1 lettera b che spettano alla Svizzera in esecuzione di un accordo di ripartizione in applicazione della legge federale del 19 marzo 2004[^104] sulla ripartizione dei valori patrimoniali confiscati.[^105]
+<sup>8</sup> Non vengono consegnati gli oggetti e i beni di cui al capoverso 1 lettera b che spettano alla Svizzera in esecuzione di un accordo di ripartizione in applicazione della legge federale del 19 marzo 2004[^107] sulla ripartizione dei valori patrimoniali confiscati.[^108]
 
 ###### Art. 60 Diritti di pegno fiscali
 
@@ -860,7 +862,7 @@ Se, entro dieci giorni dal ricevimento dell’avviso di estradizione, lo Stato r
 
 ###### Art. 63 Principio
 
-<sup>1</sup> L’assistenza a tenore della terza parte della presente legge comprende informazioni, atti processuali e altri atti ufficiali ammessi dal diritto svizzero, in quanto sembrino necessari all’estero per un procedimento in materia penale o servano a reperire il corpo del reato.[^106]
+<sup>1</sup> L’assistenza a tenore della terza parte della presente legge comprende informazioni, atti processuali e altri atti ufficiali ammessi dal diritto svizzero, in quanto sembrino necessari all’estero per un procedimento in materia penale o servano a reperire il corpo del reato.[^109]
 
 <sup>2</sup>
 
@@ -869,7 +871,7 @@ Entrano in linea di conto come provvedimenti d’assistenza segnatamente:
 - a. la notificazione di documenti;
 - b. l’assunzione di prove, in particolare la perquisizione di persone e locali, il sequestro, l’ordine di consegna, le perizie, l’audizione e il confronto di persone;
 - c. la consegna di inserti e documenti;
-- d. la consegna di oggetti o beni da confiscare o da restituire agli aventi diritto.[^107]
+- d. la consegna di oggetti o beni da confiscare o da restituire agli aventi diritto.[^110]
 
 <sup>3</sup>
 
@@ -878,7 +880,7 @@ Sono procedimenti in materia penale segnatamente:
 - a. il perseguimento di reati secondo l’articolo 1 capoverso 3;
 - b. i provvedimenti amministrativi contro l’autore di un reato;
 - c. l’esecuzione di sentenze penali e la grazia;
-- d. la riparazione per il carcere ingiustificatamente sofferto.[^108]
+- d. la riparazione per il carcere ingiustificatamente sofferto.[^111]
 
 <sup>4</sup> L’assistenza può essere concessa anche alla Corte europea dei diritti dell’uomo e alla Commissione europea dei diritti dell’uomo per procedimenti concernenti la salvaguardia dei diritti dell’uomo e delle libertà fondamentali in materia penale.
 
@@ -893,9 +895,9 @@ Sono procedimenti in materia penale segnatamente:
 Se l’atto perseguito all’estero è impunibile in Svizzera, i provvedimenti di cui all’articolo 63 implicanti la coazione processuale sono ammissibili:
 
 - a. a discarico della persona perseguita;
-- b.[^109] quando l’atto perseguito costituisce un atto sessuale su minorenni.[^110]
+- b.[^112] quando l’atto perseguito costituisce un atto sessuale su minorenni.[^113]
 
-###### Art. 65[^111] Applicazione del diritto straniero
+###### Art. 65[^114] Applicazione del diritto straniero
 
 <sup>1</sup>
 
@@ -908,7 +910,7 @@ Su domanda esplicita dello Stato estero:
 
 <sup>3</sup> La deposizione può anche essere rifiutata se ciò sia previsto dal diritto dello Stato richiedente o se, giusta il diritto di questo Stato o dello Stato in cui abita il deponente, il fatto di deporre può implicare sanzioni penali o disciplinari.
 
-###### Art. 65a[^112] Presenza di partecipanti al processo all’estero
+###### Art. 65a[^115] Presenza di partecipanti al processo all’estero
 
 <sup>1</sup> Ai partecipanti al processo all’estero può essere consentita la presenza ad operazioni di assistenza giudiziaria nonché la consultazione degli atti qualora lo Stato richiedente ne faccia richiesta in base al suo ordinamento giuridico.
 
@@ -916,26 +918,26 @@ Su domanda esplicita dello Stato estero:
 
 <sup>3</sup> Tale presenza non può avere come conseguenza che fatti inerenti alla sfera segreta siano portati a loro conoscenza prima che l’autorità competente abbia deciso sulla concessione e la portata dell’assistenza.
 
-###### Art. 66 Ne bis in idem[^113]
+###### Art. 66 Ne bis in idem[^116]
 
 <sup>1</sup> L’assistenza può essere negata se la persona perseguita dimora in Svizzera e quivi è già in corso un procedimento penale per il fatto cui si riferisce la domanda.
 
-<sup>2</sup> L’assistenza giudiziaria può essere tuttavia concessa qualora il procedimento all’estero non sia diretto esclusivamente contro la persona perseguita che dimora in Svizzera o qualora il disbrigo della domanda serva a sua discolpa.[^114]
+<sup>2</sup> L’assistenza giudiziaria può essere tuttavia concessa qualora il procedimento all’estero non sia diretto esclusivamente contro la persona perseguita che dimora in Svizzera o qualora il disbrigo della domanda serva a sua discolpa.[^117]
 
-###### Art. 67[^115] Principio della specialità
+###### Art. 67[^118] Principio della specialità
 
 <sup>1</sup> Le informazioni e i documenti ottenuti mercé l’assistenza non possono essere usati nello Stato richiedente né a scopo d’indagine né come mezzi di prova in procedimenti vertenti su fatti per cui l’assistenza è inammissibile.
 
 <sup>2</sup>
 
-Qualsiasi altro uso sottostà al consenso dell’Ufficio federale. Tale consenso non è necessario se:
+Qualsiasi altro uso sottostà al consenso dell’UFG. Tale consenso non è necessario se:
 
 - a. il fatto cui si riferisce la domanda costituisce un’altra fattispecie penale per la quale l’assistenza giudiziaria è ammissibile, o
 - b. il procedimento penale estero è diretto contro un’altra persona che ha partecipato al reato.
 
 <sup>3</sup> L’autorizzazione a presenziare ad operazioni d’assistenza giudiziaria e a consultare gli atti è subordinata alla stessa condizione (art. 65*a*cpv. 1).
 
-###### Art. 67a[^116] Trasmissione spontanea di mezzi di prova e di informazioni
+###### Art. 67a[^119] Trasmissione spontanea di mezzi di prova e di informazioni
 
 <sup>1</sup>
 
@@ -946,7 +948,7 @@ L’autorità di perseguimento penale può trasmettere spontaneamente a un’aut
 
 <sup>2</sup> La trasmissione di cui al capoverso 1 non ha alcun effetto sul procedimento penale pendente in Svizzera.
 
-<sup>3</sup> Senza il consenso dell’Ufficio federale nessun mezzo di prova può essere trasmesso ad un altro Stato con il quale non esiste alcun accordo internazionale.
+<sup>3</sup> Senza il consenso dell’UFG nessun mezzo di prova può essere trasmesso ad un altro Stato con il quale non esiste alcun accordo internazionale.
 
 <sup>4</sup> I capoversi 1 e 2 non si applicano ai mezzi di prova inerenti alla sfera segreta.
 
@@ -978,13 +980,13 @@ L’autorità di perseguimento penale può trasmettere spontaneamente a un’aut
 
 <sup>2</sup> Le persone non incolpate all’estero, e gli Svizzeri possono essere consegnati soltanto se vi acconsentono per scritto. Il consenso non è richiesto se la consegna è necessaria per la trattazione di una domanda svizzera d’assistenza o per un confronto all’estero con altre persone.
 
-###### Art. 71[^117]
+###### Art. 71[^120]
 
 ###### Art. 72 Mantenimento della carcerazione
 
 <sup>1</sup> Se un carcerato è consegnato temporaneamente alle autorità svizzere a scopo di esecuzione di un provvedimento d’assistenza, l’ordine di arresto spiccato all’estero nei suoi confronti è efficace durante il soggiorno in Svizzera.
 
-<sup>2</sup> Durante il transito, la persona perseguita rimane in stato d’arresto in base all’ordine di transito dell’Ufficio federale.
+<sup>2</sup> Durante il transito, la persona perseguita rimane in stato d’arresto in base all’ordine di transito dell’UFG.
 
 <sup>3</sup> In questi casi, la scarcerazione è subordinata al consenso dell’autorità estera competente.
 
@@ -996,7 +998,7 @@ L’autorità di perseguimento penale può trasmettere spontaneamente a un’aut
 
 <sup>3</sup> La protezione secondo il capoverso 1 cessa qualora tale persona lasci la Svizzera, il più tardi però tre giorni dopo essere stata congedata dall’autorità che l’ha citata.
 
-###### Art. 74[^118] Consegna di mezzi di prova
+###### Art. 74[^121] Consegna di mezzi di prova
 
 <sup>1</sup> Gli oggetti, i documenti o i beni sequestrati a scopo di prova, nonché gli atti e le decisioni sono messi a disposizione dell’autorità estera competente, a sua richiesta, dopo la chiusura della procedura d’assistenza giudiziaria (art. 80*d*).
 
@@ -1006,7 +1008,7 @@ L’autorità di perseguimento penale può trasmettere spontaneamente a un’aut
 
 <sup>4</sup> I diritti di pegno fiscali sono retti dall’articolo 60.
 
-###### Art. 74a[^119] Consegna a scopo di confisca o di restituzione
+###### Art. 74a[^122] Consegna a scopo di confisca o di restituzione
 
 <sup>1</sup> Gli oggetti o i beni sequestrati a scopo conservativo possono essere consegnati su richiesta all’autorità estera competente a scopo di confisca o di restituzione agli aventi diritto dopo la chiusura della procedura d’assistenza giudiziaria (art. 80*d*).
 
@@ -1039,7 +1041,7 @@ Se un avente diritto fa valere pretese su oggetti o beni giusta il capoverso 4, 
 
 <sup>6</sup> I diritti di pegno fiscali sono retti dall’articolo 60.
 
-<sup>7</sup> Non vengono consegnati gli oggetti e i beni di cui al capoverso 1 che spettano alla Svizzera in esecuzione di un accordo di ripartizione in applicazione della legge federale del 19 marzo 2004[^120] sulla ripartizione dei valori patrimoniali confiscati.[^121]
+<sup>7</sup> Non vengono consegnati gli oggetti e i beni di cui al capoverso 1 che spettano alla Svizzera in esecuzione di un accordo di ripartizione in applicazione della legge federale del 19 marzo 2004[^123] sulla ripartizione dei valori patrimoniali confiscati.[^124]
 
 ## Capitolo 2: Procedura
 
@@ -1051,9 +1053,9 @@ Se un avente diritto fa valere pretese su oggetti o beni giusta il capoverso 4, 
 
 <sup>2</sup> Le autorità svizzere possono procedere a operazioni processuali, che secondo le prescrizioni dello Stato richiedente sono di spettanza delle parti, anche a domanda delle parti legittimate a tal fine.
 
-<sup>3</sup> L’Ufficio federale presenta la domanda se l’assistenza è necessaria fuori di un procedimento penale.[^122]
+<sup>3</sup> L’UFG presenta la domanda se l’assistenza è necessaria fuori di un procedimento penale.[^125]
 
-###### Art. 75a[^123] Domande della polizia
+###### Art. 75a[^126] Domande della polizia
 
 <sup>1</sup> Gli organi supremi di polizia federali e cantonali possono, in proprio nome, presentare domande secondo l’articolo 63 e dar seguito a quelle di autorità estere.
 
@@ -1073,21 +1075,21 @@ Oltre alle indicazioni e ai documenti di cui all’articolo 28 devono essere ind
 - b. per il transito: uno dei documenti di cui all’articolo 41;
 - c. per la perquisizione di persone o locali, il sequestro o la consegna di cose: la conferma che questi provvedimenti sono ammissibili nello Stato richiedente.
 
-###### Art. 77 Iter[^124]
+###### Art. 77 Iter[^127]
 
-<sup>1</sup> Le domande estere sono indirizzate all’autorità cantonale competente per il tramite dell’Ufficio federale.
+<sup>1</sup> Le domande estere sono indirizzate all’autorità cantonale competente per il tramite dell’UFG.
 
-<sup>2</sup> Le domande d’informazioni concernenti il casellario giudiziale o d’accertamento d’identità di una persona sono indirizzate all’Ufficio federale[^125].
+<sup>2</sup> Le domande d’informazioni concernenti il casellario giudiziale o d’accertamento d’identità di una persona sono indirizzate all’UFG.
 
-### Sezione 2:[^126] Disbrigo della domanda
+### Sezione 2:[^128] Disbrigo della domanda
 
 ###### Art. 78 Accettazione e trasmissione
 
-<sup>1</sup> Fatta salva la trasmissione diretta all’autorità cantonale o federale competente per l’esecuzione, l’Ufficio federale riceve le domande estere.
+<sup>1</sup> Fatta salva la trasmissione diretta all’autorità cantonale o federale competente per l’esecuzione, l’UFG riceve le domande estere.
 
-<sup>2</sup> L’Ufficio federale esamina sommariamente se la domanda soddisfa le esigenze formali e la trasmette all’autorità d’esecuzione competente, eccetto che sembri manifestamente inammissibile.
+<sup>2</sup> L’UFG esamina sommariamente se la domanda soddisfa le esigenze formali e la trasmette all’autorità d’esecuzione competente, eccetto che sembri manifestamente inammissibile.
 
-<sup>3</sup> Se necessario, l’Ufficio federale rinvia la domanda allo Stato richiedente a scopo di modifica o completamento.
+<sup>3</sup> Se necessario, l’UFG rinvia la domanda allo Stato richiedente a scopo di modifica o completamento.
 
 <sup>4</sup> L’accettazione e la trasmissione della domanda all’autorità competente non possono essere impugnate.
 
@@ -1095,17 +1097,17 @@ Oltre alle indicazioni e ai documenti di cui all’articolo 28 devono essere ind
 
 ###### Art. 79 Deferimento dell’esecuzione
 
-<sup>1</sup> Se il disbrigo della domanda esige indagini in più Cantoni o se essa concerne anche un’autorità federale, l’Ufficio federale può affidarne l’esecuzione a un’unica autorità. Gli articoli 44*–*47, 52 e 53 CPP[^127] sono applicabili per analogia.[^128]
+<sup>1</sup> Se il disbrigo della domanda esige indagini in più Cantoni o se essa concerne anche un’autorità federale, l’UFG può affidarne l’esecuzione a un’unica autorità. Gli articoli 44*–*47, 52 e 53 CPP[^129] sono applicabili per analogia.[^130]
 
-<sup>2</sup> L’Ufficio federale può deferire l’esecuzione parziale o totale della domanda all’autorità federale che sarebbe competente a reprimere se il reato fosse stato commesso in Svizzera.
+<sup>2</sup> L’UFG può deferire l’esecuzione parziale o totale della domanda all’autorità federale che sarebbe competente a reprimere se il reato fosse stato commesso in Svizzera.
 
-<sup>3</sup> L’Ufficio federale può deferire all’autorità incaricata anche l’esecuzione di domande complementari.
+<sup>3</sup> L’UFG può deferire all’autorità incaricata anche l’esecuzione di domande complementari.
 
 <sup>4</sup> La designazione dell’autorità cantonale o federale a cui è stata affidata la direzione della procedura non può essere contestata.
 
-###### Art. 79a Decisione dell’Ufficio federale
+###### Art. 79a Decisione dell’UFG
 
-L’Ufficio federale può statuire sull’ammissibilità dell’assistenza e delegare l’esecuzione a un’autorità cantonale oppure decidere lui stesso sull’esecuzione:
+L’UFG può statuire sull’ammissibilità dell’assistenza e delegare l’esecuzione a un’autorità cantonale oppure decidere lui stesso sull’esecuzione:
 
 - a. qualora la domanda richieda indagini in più Cantoni;
 - b. qualora l’autorità cantonale competente non sia in grado di decidere entro un termine ragionevole, o
@@ -1151,7 +1153,7 @@ I diritti giusta il capoverso 1 possono essere limitati soltanto nei seguenti ca
 
 L’autorità d’esecuzione, qualora ritenga ultimato il disbrigo parziale o totale della domanda, emana una decisione motivata concernente la concessione e la portata dell’assistenza giudiziaria.
 
-###### Art. 80d<sup>bis</sup>[^129] Trasmissione anticipata di informazioni e mezzi di prova
+###### Art. 80d<sup>bis</sup>[^131] Trasmissione anticipata di informazioni e mezzi di prova
 
 <sup>1</sup>
 
@@ -1174,9 +1176,9 @@ La trasmissione anticipata presuppone che l’autorità richiedente si impegni p
 
 <sup>5</sup> La comunicazione all’interessato è rimandata.
 
-<sup>6</sup> La decisione incidentale secondo il capoverso 1 è comunicata senza indugio all’Ufficio federale prima della trasmissione anticipata. Non è impugnabile a titolo indipendente.
+<sup>6</sup> La decisione incidentale secondo il capoverso 1 è comunicata senza indugio all’UFG prima della trasmissione anticipata. Non è impugnabile a titolo indipendente.
 
-### Sezione 2a:[^130] Squadra investigativa comune
+### Sezione 2a:[^132] Squadra investigativa comune
 
 ###### Art. 80d<sup>ter</sup> Costituzione della squadra investigativa comune
 
@@ -1190,7 +1192,7 @@ La trasmissione anticipata presuppone che l’autorità richiedente si impegni p
 
 <sup>5</sup> L’autorità competente nomina il responsabile e i membri della SInC per il proprio Stato. Se necessario, la SInC può far capo a esperti e ausiliari.
 
-<sup>6</sup> L’atto di costituzione è comunicato all’Ufficio federale in forma scritta.
+<sup>6</sup> L’atto di costituzione è comunicato all’UFG in forma scritta.
 
 ###### Art. 80d<sup>quater</sup> Diritto applicabile
 
@@ -1259,9 +1261,9 @@ L’atto di costituzione indica:
 
 <sup>2</sup> Se le indagini lo richiedono, l’atto di costituzione può essere adeguato. È possibile, in particolare, aggiungere membri alla SInC o prorogare la durata del suo impiego.
 
-### Sezione 3:[^131] Ricorso
+### Sezione 3:[^133] Ricorso
 
-###### Art. 80e[^132] Ricorso contro le decisioni dell’autorità d’esecuzione
+###### Art. 80e[^134] Ricorso contro le decisioni dell’autorità d’esecuzione
 
 <sup>1</sup> La decisione dell’autorità cantonale o federale d’esecuzione relativa alla chiusura della procedura d’assistenza giudiziaria può essere impugnata, congiuntamente alle decisioni incidentali anteriori, con ricorso alla Corte dei reclami penali del Tribunale penale federale.
 
@@ -1274,13 +1276,13 @@ Le decisioni incidentali anteriori alla decisione di chiusura possono essere imp
 
 <sup>3</sup> Si applica per analogia l’articolo 80*l*capoversi 2 e 3.
 
-###### Art. 80f e 80g[^133]
+###### Art. 80f e 80g[^135]
 
 ###### Art. 80h Diritto di ricorrere
 
 Ha diritto di ricorrere:
 
-- a. l’Ufficio federale;
+- a. l’UFG;
 - b. chiunque è toccato personalmente e direttamente da una misura d’assistenza giudiziaria e ha un interesse degno di protezione all’annullamento o alla modifica della stessa.
 
 ###### Art. 80i Motivi di ricorso
@@ -1292,7 +1294,7 @@ Il ricorrente può far valere:
 - a. la violazione del diritto federale, compreso l’eccesso o l’abuso del potere di apprezzamento;
 - b. l’applicazione inammissibile o manifestamente inesatta del diritto straniero nei casi di cui all’articolo 65.
 
-<sup>2</sup> …[^134]
+<sup>2</sup> …[^136]
 
 ###### Art. 80k Termine di ricorso
 
@@ -1300,13 +1302,13 @@ Il termine di ricorso contro la decisione finale è di trenta giorni o, se si tr
 
 ###### Art. 80l Effetto sospensivo
 
-<sup>1</sup> Hanno effetto sospensivo soltanto i ricorsi contro la decisione finale o contro qualsiasi altra decisione che autorizza la trasmissione all’estero di informazioni inerenti alla sfera segreta personale o la consegna di oggetti o di beni.[^135]
+<sup>1</sup> Hanno effetto sospensivo soltanto i ricorsi contro la decisione finale o contro qualsiasi altra decisione che autorizza la trasmissione all’estero di informazioni inerenti alla sfera segreta personale o la consegna di oggetti o di beni.[^137]
 
 <sup>2</sup> Ogni decisione incidentale anteriore alla decisione finale è immediatamente esecutiva.
 
-<sup>3</sup> La Corte dei reclami penali del Tribunale penale federale può accordare l’effetto sospensivo al ricorso contro una decisione incidentale secondo il capoverso 2 se l’avente diritto rende verosimile che essa gli arreca un pregiudizio immediato e irreparabile ai sensi dell’articolo 80*e*capoverso 2.[^136]
+<sup>3</sup> La Corte dei reclami penali del Tribunale penale federale può accordare l’effetto sospensivo al ricorso contro una decisione incidentale secondo il capoverso 2 se l’avente diritto rende verosimile che essa gli arreca un pregiudizio immediato e irreparabile ai sensi dell’articolo 80*e*capoverso 2.[^138]
 
-### Sezione 4:[^137] Disposizioni speciali
+### Sezione 4:[^139] Disposizioni speciali
 
 ###### Art. 80m Notificazione di decisioni
 
@@ -1321,27 +1323,27 @@ L’autorità d’esecuzione e l’autorità di ricorso notificano le loro decis
 
 ###### Art. 80n Diritto d’informazione
 
-<sup>1</sup> Il detentore di documenti ha il diritto d’informare il suo mandante dell’esistenza di una domanda e di tutti i fatti a essa connessi, se l’autorità competente non l’ha esplicitamente vietato, a titolo eccezionale, comminandogli le sanzioni penali di cui all’articolo 292 del Codice penale[^138].
+<sup>1</sup> Il detentore di documenti ha il diritto d’informare il suo mandante dell’esistenza di una domanda e di tutti i fatti a essa connessi, se l’autorità competente non l’ha esplicitamente vietato, a titolo eccezionale, comminandogli le sanzioni penali di cui all’articolo 292 del Codice penale[^140].
 
 <sup>2</sup> Se entra nel merito di un procedimento pendente, l’avente diritto non può più impugnare le precedenti decisioni finali passate in giudicato.
 
 ###### Art. 80o Richiesta di informazioni complementari allo Stato richiedente
 
-<sup>1</sup> Se sono necessarie informazioni complementari, l’Ufficio federale le chiede allo Stato richiedente su richiesta dell’autorità d’esecuzione o dell’autorità di ricorso.
+<sup>1</sup> Se sono necessarie informazioni complementari, l’UFG le chiede allo Stato richiedente su richiesta dell’autorità d’esecuzione o dell’autorità di ricorso.
 
 <sup>2</sup> L’autorità competente sospende se del caso totalmente o parzialmente il disbrigo della domanda e decide sui punti che, secondo lo stato degli atti, possono essere giudicati.
 
-<sup>3</sup> L’Ufficio federale assegna allo Stato richiedente un termine congruo per la risposta. Scaduto infruttuosamente tale termine, la domanda d’assistenza giudiziaria viene esaminata sulla base dello stato degli atti.
+<sup>3</sup> L’UFG assegna allo Stato richiedente un termine congruo per la risposta. Scaduto infruttuosamente tale termine, la domanda d’assistenza giudiziaria viene esaminata sulla base dello stato degli atti.
 
 ###### Art. 80p Oneri subordinati ad accettazione
 
-<sup>1</sup> L’autorità d’esecuzione e l’autorità di ricorso nonché l’Ufficio federale possono subordinare totalmente o parzialmente ad oneri la concessione dell’assistenza giudiziaria.
+<sup>1</sup> L’autorità d’esecuzione e l’autorità di ricorso nonché l’UFG possono subordinare totalmente o parzialmente ad oneri la concessione dell’assistenza giudiziaria.
 
-<sup>2</sup> L’Ufficio federale comunica gli oneri allo Stato richiedente qualora la decisione inerente alla concessione e alla portata dell’assistenza giudiziaria sia passata in giudicato, fissandogli un termine congruo per dichiararne l’accettazione o il rifiuto. Scaduto inutilizzato tale termine, l’assistenza giudiziaria può essere concessa sui punti non subordinati ad alcun onere.
+<sup>2</sup> L’UFG comunica gli oneri allo Stato richiedente qualora la decisione inerente alla concessione e alla portata dell’assistenza giudiziaria sia passata in giudicato, fissandogli un termine congruo per dichiararne l’accettazione o il rifiuto. Scaduto inutilizzato tale termine, l’assistenza giudiziaria può essere concessa sui punti non subordinati ad alcun onere.
 
-<sup>3</sup> L’Ufficio federale esamina se la risposta dello Stato richiedente soddisfa gli oneri richiesti.
+<sup>3</sup> L’UFG esamina se la risposta dello Stato richiedente soddisfa gli oneri richiesti.
 
-<sup>4</sup> La decisione dell’Ufficio federale può essere impugnata entro dieci giorni dalla sua comunicazione scritta con ricorso alla Corte dei reclami penali del Tribunale penale federale. La decisione della Corte dei reclami penali è definitiva.[^139]
+<sup>4</sup> La decisione dell’UFG può essere impugnata entro dieci giorni dalla sua comunicazione scritta con ricorso alla Corte dei reclami penali del Tribunale penale federale. La decisione della Corte dei reclami penali è definitiva.[^141]
 
 ###### Art. 80q Spese
 
@@ -1350,7 +1352,7 @@ Allo Stato richiedente sono accollate le spese per:
 - a. i periti;
 - b. la consegna di oggetti e di beni a scopo di restituzione agli aventi diritto.
 
-###### Art. 81 a 84[^140]
+###### Art. 81 a 84[^142]
 
 # Parte quarta: Perseguimento penale in via sostitutiva
 
@@ -1370,7 +1372,7 @@ A domanda e in sostituzione dello Stato in cui il reato è stato commesso la Svi
 
 <sup>2</sup> Il perseguimento penale di uno straniero dimorante abitualmente in Svizzera può essere assunto anche se l’estradizione non si giustifica e l’assunzione del perseguimento sembra opportuna riguardo alle condizioni personali e al reinserimento sociale di costui.
 
-<sup>3</sup> Queste disposizioni non sono applicabili se, in base a un’altra prescrizione, il reato sottostà alla giurisdizione svizzera.[^141]
+<sup>3</sup> Queste disposizioni non sono applicabili se, in base a un’altra prescrizione, il reato sottostà alla giurisdizione svizzera.[^143]
 
 ###### Art. 86 Diritto applicabile
 
@@ -1380,9 +1382,9 @@ A domanda e in sostituzione dello Stato in cui il reato è stato commesso la Svi
 
 <sup>3</sup> Il procedimento contumaciale è inammissibile.
 
-###### Art. 87[^142] Foro
+###### Art. 87[^144] Foro
 
-Se non già altrimenti costituito, il foro svizzero è stabilito giusta l’articolo 32 CPP[^143].
+Se non già altrimenti costituito, il foro svizzero è stabilito giusta l’articolo 32 CPP[^145].
 
 ### Sezione 2: Delega all’estero
 
@@ -1402,7 +1404,7 @@ Se uno Stato estero assume il perseguimento penale, le autorità svizzere non po
 - a. fintanto che lo Stato richiesto non abbia comunicato di non essere in grado di portare a termine il procedimento, o
 - b. se, in base a una decisione presa in questo Stato, sono adempiute le condizioni di cui all’articolo 5 lettera a o b.
 
-<sup>2</sup> La prescrizione secondo il diritto svizzero è sospesa per tutta la durata del procedimento nello Stato richiesto, inclusa l’esecuzione penale.[^144]
+<sup>2</sup> La prescrizione secondo il diritto svizzero è sospesa per tutta la durata del procedimento nello Stato richiesto, inclusa l’esecuzione penale.[^146]
 
 <sup>3</sup> Se la persona perseguita gli è stata estradata per altri fatti, lo Stato richiesto, nella misura in cui dà seguito alla domanda di perseguimento penale, non è tenuto ad osservare le condizioni d’estradizione giusta l’articolo 38.
 
@@ -1414,13 +1416,13 @@ Oltre ai documenti di cui all’articolo 28 capoverso 3, la domanda dev’essere
 
 ###### Art. 91 Decisione sulla domanda
 
-<sup>1</sup> L’Ufficio federale, dopo aver conferito con l’autorità incaricata del perseguimento penale, decide se accettare la domanda straniera.
+<sup>1</sup> L’UFG, dopo aver conferito con l’autorità incaricata del perseguimento penale, decide se accettare la domanda straniera.
 
 <sup>2</sup> Se l’accetta, esso trasmette l’inserto all’autorità incaricata del perseguimento penale e ne informa lo Stato richiedente e l’interessato.
 
 <sup>3</sup> La decisione non obbliga ad aprire il procedimento penale.
 
-<sup>4</sup> L’Ufficio federale può rifiutare l’assunzione del perseguimento penale se vi si oppongono motivi gravi o l’importanza del reato non la giustifichi.
+<sup>4</sup> L’UFG può rifiutare l’assunzione del perseguimento penale se vi si oppongono motivi gravi o l’importanza del reato non la giustifichi.
 
 ###### Art. 92 Atti d’istruzione esteri
 
@@ -1430,7 +1432,7 @@ Nel procedimento penale, gli atti d’istruzione eseguiti dalle autorità dello 
 
 <sup>1</sup> Le spese procedurali stabilite dallo Stato richiedente sono aggiunte a quelle del procedimento in Svizzera e riscosse. Esse non sono rimborsate allo Stato richiedente.
 
-<sup>2</sup> I Cantoni dispongono circa il ricavo delle multe e, fatta salva l’applicazione della legge federale del 19 marzo 2004[^145] sulla ripartizione dei valori patrimoniali confiscati, circa gli oggetti confiscati.[^146]
+<sup>2</sup> I Cantoni dispongono circa il ricavo delle multe e, fatta salva l’applicazione della legge federale del 19 marzo 2004[^147] sulla ripartizione dei valori patrimoniali confiscati, circa gli oggetti confiscati.[^148]
 
 <sup>3</sup> Lo Stato richiesto, se assume il perseguimento, è informato delle spese procedurali occorse in Svizzera fino a tale momento. Queste spese non sono ripetute.
 
@@ -1452,7 +1454,7 @@ Le decisioni penali definitive e esecutive di uno Stato estero possono a sua dom
 
 <sup>2</sup> Le sanzioni inflitte all’estero vengono eseguite in quanto non eccedano il massimo previsto dal diritto svizzero per un reato dello stesso genere. Le sanzioni che non raggiungono il minimo previsto dal diritto svizzero possono essere eseguite.
 
-<sup>3</sup> …[^147]
+<sup>3</sup> …[^149]
 
 <sup>4</sup> Se lo Stato richiedente concede la reciprocità, le multe, come anche le spese dei procedimenti di cui all’articolo 63, possono essere riscosse anche se il condannato dimora abitualmente all’estero, purché disponga di beni in Svizzera.
 
@@ -1462,7 +1464,7 @@ Le decisioni penali definitive e esecutive di uno Stato estero possono a sua dom
 
 La dichiarazione di esecutività (exequatur) è inammissibile se:
 
-- a.[^148] la condanna è stata pronunciata in un momento in cui, applicando il diritto svizzero, l’azione penale sarebbe già caduta in prescrizione assoluta;
+- a.[^150] la condanna è stata pronunciata in un momento in cui, applicando il diritto svizzero, l’azione penale sarebbe già caduta in prescrizione assoluta;
 - b. la sanzione sarebbe prescritta secondo il diritto svizzero qualora un’autorità svizzera l’avesse pronunciata nello stesso momento; o
 - c. il fatto sottostà parimente alla giurisdizione svizzera e, secondo il diritto svizzero, per altri motivi non potrebbe essere inflitta una sanzione.
 
@@ -1505,9 +1507,9 @@ Si può chiedere a uno Stato estero di assumere l’esecuzione di una decisione 
 
 ###### Art. 101 Condizioni della consegna
 
-<sup>1</sup> Il condannato incarcerato in Svizzera può essere consegnato per l’esecuzione secondo l’articolo 100 soltanto se vi acconsente e se vi è motivo di credere che lo Stato richiesto osserverà le condizioni stabilite dall’Ufficio federale.
+<sup>1</sup> Il condannato incarcerato in Svizzera può essere consegnato per l’esecuzione secondo l’articolo 100 soltanto se vi acconsente e se vi è motivo di credere che lo Stato richiesto osserverà le condizioni stabilite dall’UFG.
 
-<sup>2</sup> Se un accordo internazionale ratificato dalla Svizzera lo prevede, il condannato può essere consegnato senza il suo consenso. In questo caso, le condizioni e gli effetti della consegna sono retti esclusivamente dall’accordo.[^149]
+<sup>2</sup> Se un accordo internazionale ratificato dalla Svizzera lo prevede, il condannato può essere consegnato senza il suo consenso. In questo caso, le condizioni e gli effetti della consegna sono retti esclusivamente dall’accordo.[^151]
 
 ###### Art. 102 Effetti della delega
 
@@ -1531,15 +1533,15 @@ Oltre ai documenti di cui all’articolo 28 capoverso 3, alla domanda devono ess
 
 ###### Art. 104 Decisione sulla domanda
 
-<sup>1</sup> L’Ufficio federale, dopo aver conferito con l’autorità d’esecuzione, decide se accettare la domanda estera. Se l’accetta, trasmette l’inserto e la sua proposta a questa autorità e ne informa lo Stato richiedente. L’articolo 91 capoverso 4 è applicabile per analogia.
+<sup>1</sup> L’UFG, dopo aver conferito con l’autorità d’esecuzione, decide se accettare la domanda estera. Se l’accetta, trasmette l’inserto e la sua proposta a questa autorità e ne informa lo Stato richiedente. L’articolo 91 capoverso 4 è applicabile per analogia.
 
 <sup>2</sup> Se vi è giurisdizione svizzera e la sanzione pronunciata all’estero è più severa di quella prevista dal diritto svizzero, a domanda dello Stato richiedente in luogo dell’esecuzione può essere assunto il perseguimento penale.
 
 ### Sezione 2: Procedura d’exequatur
 
-###### Art. 105[^150] Giudice competente
+###### Art. 105[^152] Giudice competente
 
-Il giudice competente secondo l’articolo 32 CPP[^151] informa il condannato sulla procedura, lo sente sull’affare in presenza del patrocinatore e decide dell’esecuzione.
+Il giudice competente secondo l’articolo 32 CPP[^153] informa il condannato sulla procedura, lo sente sull’affare in presenza del patrocinatore e decide dell’esecuzione.
 
 ###### Art. 106 Dichiarazione di esecutività
 
@@ -1567,23 +1569,23 @@ Oltre a quelle per l’esecuzione della sanzione sono spese a tenore dell’arti
 
 ###### Art. 109 Abrogazione e modifica del diritto in vigore
 
-<sup>1</sup> La legge federale del 22 gennaio 1892[^152] sull’estradizione agli Stati stranieri è abrogata.
+<sup>1</sup> La legge federale del 22 gennaio 1892[^154] sull’estradizione agli Stati stranieri è abrogata.
 
-<sup>2</sup> e<sup>3</sup> …[^153]
+<sup>2</sup> e<sup>3</sup> …[^155]
 
 ###### Art. 110 Disposizioni transitorie
 
-<sup>1</sup> I procedimenti d’estradizione pendenti al momento dell’entrata in vigore della presente legge sono ultimati secondo le disposizioni procedurali della legge federale del 22 gennaio 1892[^154] sull’estradizione agli Stati stranieri.
+<sup>1</sup> I procedimenti d’estradizione pendenti al momento dell’entrata in vigore della presente legge sono ultimati secondo le disposizioni procedurali della legge federale del 22 gennaio 1892[^156] sull’estradizione agli Stati stranieri.
 
 <sup>2</sup> Il perseguimento penale e l’esecuzione di decisioni penali giusta le parti quarta e quinta possono essere assunti soltanto se il reato cui si riferisce la domanda è stato commesso dopo l’entrata in vigore della presente legge.
 
-<sup>3</sup> Il Consiglio federale può dar seguito a una domanda di estradizione o d’altra assistenza a cagione di reati imprescrittibili giusta gli articoli 75<sup>bis</sup>del Codice penale svizzero[^155] o 56<sup>bis</sup> del Codice penale militare[^156] anche se l’azione penale o la pena erano già prescritte all’entrata in vigore di queste disposizioni.[^157]
+<sup>3</sup> Il Consiglio federale può dar seguito a una domanda di estradizione o d’altra assistenza a cagione di reati imprescrittibili giusta gli articoli 75<sup>bis</sup>del Codice penale svizzero[^157] o 56<sup>bis</sup> del Codice penale militare[^158] anche se l’azione penale o la pena erano già prescritte all’entrata in vigore di queste disposizioni.[^159]
 
-###### Art. 110a[^158] Disposizione transitoria relativa alla modifica del 4 ottobre 1996
+###### Art. 110a[^160] Disposizione transitoria relativa alla modifica del 4 ottobre 1996
 
 Le disposizioni della presente legge nel tenore modificato il 4 ottobre 1996 si applicano a tutte le procedure pendenti al momento dell’entrata in vigore.
 
-###### Art. 110b[^159] Disposizione transitoria relativa alla modifica del 17 giugno 2005
+###### Art. 110b[^161] Disposizione transitoria relativa alla modifica del 17 giugno 2005
 
 Alle procedure di ricorso contro le decisioni di prima istanza emanate prima dell’entrata in vigore della modifica della presente legge del 17 giugno 2005 si applica il diritto anteriore.
 
@@ -1599,7 +1601,7 @@ Alle procedure di ricorso contro le decisioni di prima istanza emanate prima del
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1983[^160]
+Data dell’entrata in vigore: 1° gennaio 1983[^162]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 18 dic. 2020, in vigore dal 1° giu. 2021 (RU 2021 233; FF 2019 6095).
@@ -1625,7 +1627,7 @@ Data dell’entrata in vigore: 1° gennaio 1983[^160]
 [^22]: Gli art. 97 segg. CP (RS 311.0) conoscono ora un nuovo regime di prescrizione (RU 2006 3459; FF 1999 1669).
 [^23]: RS 312.0
 [^24]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^25]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
+[^25]: Nuova espr. giusta l’all. 1 n. 11 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523). Di detta mod. é tenuto conto in tutto il presente testo.
 [^26]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^27]: Introdotto dal n. I della LF del 21 giu. 2002, in vigore dal 1° nov. 2002 (RU 2002 3333; FF 2001 4213).
 [^28]: RS 0.343
@@ -1633,131 +1635,133 @@ Data dell’entrata in vigore: 1° gennaio 1983[^160]
 [^30]: Nuovo testo del per. giusta l’all. 1 n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^31]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^32]: Introdotto dell’all. 1 n. 7 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-[^33]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
-[^34]: RS 120
-[^35]: Nuovo testo giusta il n. I 4 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921).
-[^36]: Introdotto dal n. II 4 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
-[^37]: Nuovo testo giusta l’all. 1 n. II 29 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^38]: RS 235.1
-[^39]: Nuovo testo giusta l’all. 1 n. II 29 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^33]: Nuova espr. giusta l’all. 1 n. 11 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^34]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
+[^35]: RS 120
+[^36]: Nuovo testo giusta il n. I 4 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921).
+[^37]: Introdotto dal n. II 4 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^38]: Nuovo testo giusta l’all. 1 n. II 29 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^39]: RS 235.1
 [^40]: Nuovo testo giusta l’all. 1 n. II 29 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^41]: RS 172.021
-[^42]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^43]: In merito all’interruzione della prescrizione cfr. ora gli art. 97 segg. CP (RS 311.0;RU 2006 3459; FF 1999 1669).
-[^44]: RS 311.0. Ora: dall’art. 51.
-[^45]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^46]: RS 312.0
-[^47]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^48]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^41]: Nuovo testo giusta l’all. 1 n. II 29 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^42]: RS 172.021
+[^43]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^44]: In merito all’interruzione della prescrizione cfr. ora gli art. 97 segg. CP (RS 311.0;RU 2006 3459; FF 1999 1669).
+[^45]: RS 311.0. Ora: dall’art. 51.
+[^46]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^47]: RS 312.0
+[^48]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^49]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^50]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^51]: Abrogato dall’all. 1 n. II 13 del Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^52]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^53]: Per. introdotto dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^54]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^51]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^52]: Abrogato dall’all. 1 n. II 13 del Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^53]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^54]: Per. introdotto dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^55]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^56]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^57]: Introdotto dall’all. n. 4 della LF del 6 ott. 2000 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (RU 2001 3096; FF 1998 3319). Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^58]: RS 312.0
-[^59]: [RU 2001 3096; 2003 3043 n. I 2; 2004 3693; 2007 921 all. n. 3; 2010 1881 all. 1 n. II 26, 3267 all. n. II 14; 2017 4095 all. n. II 12. RU 2018 117 all. n. I]. Vedi ora la LF del 18 mar. 2016 (RS 780.1).
-[^60]: Introdotto dall’art. 2 n. 2 del DF del 18 mar. 2011 (Convenzione del Consiglio d’Europa sulla cibercriminalità), in vigore dal 1° gen. 2012 (RU 2011 6293; FF 2010 4119).
-[^61]: RS 312.0
-[^62]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^63]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^56]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^57]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^58]: Introdotto dall’all. n. 4 della LF del 6 ott. 2000 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (RU 2001 3096; FF 1998 3319). Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^59]: RS 312.0
+[^60]: [RU 2001 3096; 2003 3043 n. I 2; 2004 3693; 2007 921 all. n. 3; 2010 1881 all. 1 n. II 26, 3267 all. n. II 14; 2017 4095 all. n. II 12. RU 2018 117 all. n. I]. Vedi ora la LF del 18 mar. 2016 (RS 780.1).
+[^61]: Introdotto dall’art. 2 n. 2 del DF del 18 mar. 2011 (Convenzione del Consiglio d’Europa sulla cibercriminalità), in vigore dal 1° gen. 2012 (RU 2011 6293; FF 2010 4119).
+[^62]: RS 312.0
+[^63]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^64]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^65]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^66]: Abrogato dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^67]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^68]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^66]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^67]: Abrogato dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^68]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^69]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^70]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^71]: Introdotto dall’art. 2 del DF del 19 dic. 2003, in vigore dal 1° ott. 2004 (RU 2004 4161; FF 2002 3864).
-[^72]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^73]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^74]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^75]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^76]: Abrogato dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^77]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^70]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^71]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^72]: Introdotto dall’art. 2 del DF del 19 dic. 2003, in vigore dal 1° ott. 2004 (RU 2004 4161; FF 2002 3864).
+[^73]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^74]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^75]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^76]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^77]: Per. abrogato dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^78]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^79]: RS 311.0
-[^80]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^81]: RS 311.0
-[^82]: RS 321.0
-[^83]: Nuovo testo giusta il n. I 4 della LF del 18 giu. 2010 che modifica di leggi federali per l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen. 2011 (RU 2010 4963; FF 2008 3293),
-[^84]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^85]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^86]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^79]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^80]: Nuovo testo giusta l’all. 1 n. 11 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^81]: Introdotto dall’all. 1 n. 11 della LF del 17 giu. 2022, in vigore dal 1° gen. 2024 (RU 2023 468; FF 2019 5523).
+[^82]: RS 311.0
+[^83]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^84]: RS 311.0
+[^85]: RS 321.0
+[^86]: Nuovo testo giusta il n. I 4 della LF del 18 giu. 2010 che modifica di leggi federali per l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen. 2011 (RU 2010 4963; FF 2008 3293),
 [^87]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^88]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^88]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^89]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^90]: RS 312.0
-[^91]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^90]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^91]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^92]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^93]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^94]: RS 312.0
-[^95]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^93]: RS 312.0
+[^94]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^95]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^96]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^97]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^98]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^99]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^100]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^101]: Introdotto dal n. I 3 della LF del 1° ott. 2010 sul coordinamento tra la procedura d’asilo e la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925; FF 2010 1295).
-[^102]: RS 142.31
-[^103]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^104]: RS 312.4
-[^105]: Introdotto dall’all. n. 2 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^97]: RS 312.0
+[^98]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^99]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^100]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^101]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^102]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^103]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^104]: Introdotto dal n. I 3 della LF del 1° ott. 2010 sul coordinamento tra la procedura d’asilo e la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925; FF 2010 1295).
+[^105]: RS 142.31
 [^106]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^107]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^108]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^109]: La mod. concerne solo il testo tedesco (RU 2011 725).
-[^110]: Nuovo testo giusta l’all. n. 4 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^107]: RS 312.4
+[^108]: Introdotto dall’all. n. 2 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^109]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^110]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^111]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^112]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^113]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^114]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^115]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^116]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^117]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^112]: La mod. concerne solo il testo tedesco (RU 2011 725).
+[^113]: Nuovo testo giusta l’all. n. 4 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^114]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^115]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^116]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^117]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^118]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^119]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^120]: RS 312.4
-[^121]: Introdotto dall’all. n. 2 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^120]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^121]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
 [^122]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^123]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^124]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^125]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
-[^126]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^127]: RS 312.0
-[^128]: Nuovo testo del per. giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^129]: Introdotto dall’all. n. II 5 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^130]: Introdotta dall’all. n. II 5 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^131]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^132]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^133]: Abrogati dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^134]: Abrogato dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^135]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^136]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^137]: Introdotta dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^138]: RS 311.0
-[^139]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^140]: Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^141]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^142]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^143]: RS 312.0
-[^144]: La sospensione della prescrizione è abrogata dagli art. 97 seg. CP (RS 311.0) e sostituita in caso di prescrizione della pena da una prolungazione del termine ordinario (RU 2006 3459; FF 1999 1669).
-[^145]: RS 312.4
-[^146]: Nuovo testo giusta l’all. n. 2 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
-[^147]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
-[^148]: In merito alla prescrizione cfr. ora gli art. 97 segg. CP (RS 311.0; RU 2006 3459; FF 1999 1669).
-[^149]: Introdotto dall’art. 2 del DF del 19 dic. 2003, in vigore dal 1° ott. 2004 (RU 2004 4161; FF 2002 3864).
-[^150]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^151]: RS 312.0
-[^152]: [CS 3 481]
-[^153]: Le mod. possono essere consultate alla RU 1982 846.
+[^123]: RS 312.4
+[^124]: Introdotto dall’all. n. 2 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^125]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^126]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^127]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^128]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^129]: RS 312.0
+[^130]: Nuovo testo del per. giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^131]: Introdotto dall’all. n. II 5 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^132]: Introdotta dall’all. n. II 5 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^133]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^134]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^135]: Abrogati dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^136]: Abrogato dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^137]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^138]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^139]: Introdotta dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^140]: RS 311.0
+[^141]: Nuovo testo giusta l’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^142]: Abrogati dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^143]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^144]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^145]: RS 312.0
+[^146]: La sospensione della prescrizione è abrogata dagli art. 97 seg. CP (RS 311.0) e sostituita in caso di prescrizione della pena da una prolungazione del termine ordinario (RU 2006 3459; FF 1999 1669).
+[^147]: RS 312.4
+[^148]: Nuovo testo giusta l’all. n. 2 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^149]: Abrogato dal n. I della LF del 4 ott. 1996, con effetto dal 1° feb. 1997 (RU 1997 114; FF 1995 III 1).
+[^150]: In merito alla prescrizione cfr. ora gli art. 97 segg. CP (RS 311.0; RU 2006 3459; FF 1999 1669).
+[^151]: Introdotto dall’art. 2 del DF del 19 dic. 2003, in vigore dal 1° ott. 2004 (RU 2004 4161; FF 2002 3864).
+[^152]: Nuovo testo giusta l’all. n. II 13 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^153]: RS 312.0
 [^154]: [CS 3 481]
-[^155]: RS 311.0. Corrisponde attualmente all’art. 101 CP (RU 2006 3459).
-[^156]: RS 321.0. Corrisponde attualmente all’art. 59 CPM (RU 2006 3389).
-[^157]: Corrisponde ora all’art. 101 CP (RS 311.0; RU 2006 3459).
-[^158]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997(RU 1997 114; FF 1995 III 1).
-[^159]: Introdotto dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^160]: DCF del 24 feb. 1982.
+[^155]: Le mod. possono essere consultate alla RU 1982 846.
+[^156]: [CS 3 481]
+[^157]: RS 311.0. Corrisponde attualmente all’art. 101 CP (RU 2006 3459).
+[^158]: RS 321.0. Corrisponde attualmente all’art. 59 CPM (RU 2006 3389).
+[^159]: Corrisponde ora all’art. 101 CP (RS 311.0; RU 2006 3459).
+[^160]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° feb. 1997(RU 1997 114; FF 1995 III 1).
+[^161]: Introdotto dall’all. n. 30 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^162]: DCF del 24 feb. 1982.
