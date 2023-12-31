@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226455/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.03.2023)
+vom 22.02.1995 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -560,16 +560,18 @@ von Privaten, soweit sie in Erfüllung ihnen übertragener öffentlich-rechtlich
 in Fällen, in welchen es um Staatsbeiträge geht.
 
 Art. 30
-Akteneinsicht
+Zugang zu Informationen *
 1
-Die Einsichtnahme in amtliche Akten gemäss Artikel 30 Informationsgesetz 1)
-ist grundsätzlich gebührenfrei.
+Das Verfahren gemäss Artikel 30 des Gesetzes vom 2. November 1993 über
+die Information und die Medienförderung (IMG) 1) um Zugang zu Informationen
+ist grundsätzlich gebührenfrei. *
 2
 
-Ausserordentliche Aufwendungen (besondere Nachforschungen, Bearbeitung
-umfangreicher Akten u. ä.) werden nach Zeitaufwand in Rechnung gestellt.
-Die Einsichtnahme in amtliche Akten ist nach Abschluss des Vernehmlassungsverfahrens gebührenfrei. *
+Besonderer Aufwand (vertiefte Nachforschungen, Bearbeitung umfangreicher
+Informationen u. ä.) wird nach Zeitaufwand in Rechnung gestellt. *
 3
+
+…*
 
 Art. 31
 
@@ -1234,9 +1236,9 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
+01.08.2001
 01.01.2002
 01.01.2001
-01.08.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1548,8 +1550,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2912,18 +2914,39 @@ Anhang 02H
 23.11.2022
 23.11.2022
 23.11.2022
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+15.11.2023
+22.11.2023
 
 01.10.2022
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Anhang 02I
 Anhang 01
 Anhang 03A
 Anhang 05A
 Anhang 05C
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Anhang 01
+Anhang 03A
+Anhang 03A
 
 Änderung
 Inhalt geändert
@@ -2933,6 +2956,13 @@ Name und Inhalt
 geändert
 eingefügt
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2947,6 +2977,13 @@ BAG-Fundstelle
 22-105
 22-109
 22-109
+23-075
+23-075
+23-075
+23-075
+23-075
+23-077
+23-087
 
 154.21
 
@@ -3323,6 +3360,10 @@ Tabelle, "273 bis
 Art. 25 Abs. 1,
 Tabelle, "über
 308" / "Taxpunkte"
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
 Art. 30 Abs. 3
 Art. 30 Abs. 3
 Art. 32
@@ -3335,10 +3376,6 @@ Titel T3
 Art. T3-1
 Titel T4
 Art. T4-1
-Titel T5
-Art. T5-1
-Titel T6
-Art. T6-1
 
 30
 Beschluss
@@ -3409,8 +3446,12 @@ geändert
 
 09-57
 
+15.11.2023
+15.11.2023
+15.11.2023
 26.06.1996
 17.05.2006
+15.11.2023
 22.10.2008
 09.11.2011
 18.10.1995
@@ -3421,13 +3462,13 @@ geändert
 24.10.2001
 24.08.2005
 24.08.2005
-20.06.2007
-20.06.2007
-09.11.2011
-09.11.2011
 
+01.01.2024
+01.01.2024
+01.01.2024
 01.08.1996
 01.08.2006
+01.01.2024
 01.01.2009
 01.01.2012
 01.01.1996
@@ -3438,19 +3479,15 @@ geändert
 01.01.2002
 01.11.2005
 01.11.2005
-01.09.2007
-01.09.2007
-01.01.2012
-01.01.2012
 
-eingefügt
+Titel geändert
 geändert
 geändert
+eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3460,8 +3497,12 @@ eingefügt
 eingefügt
 eingefügt
 
+23-075
+23-075
+23-075
 96-49
 06-63
+23-075
 08-119
 11-134
 95-86
@@ -3472,16 +3513,17 @@ eingefügt
 01-75
 05-104
 05-104
-07-75
-07-75
-11-134
-11-134
 
 31
 
 154.21
 
 Element
+Titel T5
+Art. T5-1
+Titel T6
+Art. T6-1
+Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
@@ -3492,6 +3534,10 @@ Anhang 01
 Anhang 02A
 
 Beschluss
+20.06.2007
+20.06.2007
+09.11.2011
+09.11.2011
 07.05.2003
 06.08.2003
 02.07.2008
@@ -3499,9 +3545,14 @@ Beschluss
 22.09.2010
 09.11.2011
 16.11.2022
+15.11.2023
 23.10.2019
 
 Inkrafttreten
+01.09.2007
+01.09.2007
+01.01.2012
+01.01.2012
 01.08.2003
 01.01.2004
 01.08.2008
@@ -3509,6 +3560,7 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2023
+01.01.2024
 01.01.2020
 
 Anhang 02B
@@ -3542,11 +3594,6 @@ Anhang 02B
 Anhang 02B
 Anhang 02B
 Anhang 02B
-Anhang 02B
-Anhang 02B
-Anhang 02B
-Anhang 02B
-Anhang 02C
 
 23.10.1996
 23.10.1996
@@ -3579,11 +3626,6 @@ Anhang 02C
 21.10.2015
 21.10.2015
 21.10.2015
-04.11.2015
-14.11.2018
-20.03.2019
-24.08.2022
-20.09.1995
 
 01.01.1997
 01.01.1997
@@ -3613,16 +3655,16 @@ Anhang 02C
 01.01.2013
 01.01.2013
 01.01.2014
-01.01.2016
 01.03.2016
 01.01.2016
 01.01.2016
-01.01.2019
-01.05.2019
-01.10.2022
-01.01.1996
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3663,13 +3705,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+07-75
+07-75
+11-134
+11-134
 03-40
 03-79
 08-73
@@ -3677,6 +3718,7 @@ BAG-Fundstelle
 10-71
 11-134
 22-099
+23-075
 19-062
 96-96
 96-97
@@ -3709,17 +3751,17 @@ BAG-Fundstelle
 15-81
 15-81
 15-82
-15-91
-18-079
-19-017
-22-074
-95-63
 
 154.21
 
 32
 
 Element
+Anhang 02B
+Anhang 02B
+Anhang 02B
+Anhang 02B
+Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
@@ -3735,6 +3777,11 @@ Anhang 02C
 Anhang 02C
 
 Beschluss
+04.11.2015
+14.11.2018
+20.03.2019
+24.08.2022
+20.09.1995
 23.10.1996
 26.11.1997
 21.10.1998
@@ -3750,6 +3797,11 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2016
+01.01.2019
+01.05.2019
+01.10.2022
+01.01.1996
 01.01.1997
 01.02.1998
 01.01.1999
@@ -3830,11 +3882,6 @@ Anhang 02F
 Anhang 02F
 Anhang 02F
 Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02G
-Anhang 02H
 
 23.10.2019
 24.08.2022
@@ -3842,11 +3889,6 @@ Anhang 02H
 21.10.1998
 25.10.2000
 24.10.2001
-26.02.2003
-22.10.2003
-09.11.2011
-23.10.2019
-23.10.2019
 
 01.01.2020
 01.10.2022
@@ -3854,13 +3896,13 @@ Anhang 02H
 01.01.1999
 01.01.2001
 01.01.2002
-01.05.2003
-01.01.2004
-01.01.2012
-01.01.2020
-01.01.2020
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3876,6 +3918,7 @@ Inhalt geändert
 Name und Inhalt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 aufgehoben
 Inhalt geändert
@@ -3892,7 +3935,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -3901,13 +3943,13 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+15-91
+18-079
+19-017
+22-074
+95-63
 96-97
 98-2
 98-75
@@ -3946,23 +3988,33 @@ BAG-Fundstelle
 98-75
 00-114
 01-75
-03-31
-03-96
-11-134
-19-062
-19-062
 
 33
 
 154.21
 
 Element
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 02G
+Anhang 02H
 Anhang 02H
 
 Beschluss
+26.02.2003
+22.10.2003
+09.11.2011
+23.10.2019
+23.10.2019
 24.08.2022
 
 Inkrafttreten
+01.05.2003
+01.01.2004
+01.01.2012
+01.01.2020
+01.01.2020
 01.10.2022
 
 Anhang 02I
@@ -4041,12 +4093,8 @@ Anhang 03
 Anhang 03A
 Anhang 03A
 Anhang 03A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
+Anhang 03A
+Anhang 03A
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -4060,6 +4108,8 @@ Anhang 04A
 30.06.2021
 24.11.2021
 23.11.2022
+15.11.2023
+22.11.2023
 25.10.1995
 20.10.1999
 25.10.2000
@@ -4068,17 +4118,13 @@ Anhang 04A
 17.09.2008
 24.06.2009
 21.10.2009
-25.08.2010
-26.10.2011
-09.11.2011
-08.02.2017
-14.11.2018
-23.10.2019
 
 01.08.2021
 01.08.2021
 01.01.2022
 01.01.2023
+01.01.2024
+01.01.2024
 01.01.1996
 01.01.2000
 01.01.2001
@@ -4087,14 +4133,13 @@ Anhang 04A
 01.01.2009
 01.09.2009
 01.01.2010
-01.11.2010
-01.01.2012
-01.01.2012
-01.04.2017
-01.01.2019
-01.01.2020
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+eingefügt
 Name und Inhalt
 geändert
 eingefügt
@@ -4135,13 +4180,13 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Name und Inhalt
-geändert
 
 BAG-Fundstelle
+03-31
+03-96
+11-134
+19-062
+19-062
 22-074
 22-074
 97-103
@@ -4170,6 +4215,8 @@ BAG-Fundstelle
 21-057
 21-123
 22-105
+23-077
+23-087
 95-102
 99-90
 00-110
@@ -4178,18 +4225,35 @@ BAG-Fundstelle
 08-107
 09-71
 09-127
-10-68
-11-129
-11-134
-17-006
-18-081
-19-062
 
 154.21
 
 34
 
 Element
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+
+Beschluss
+25.08.2010
+26.10.2011
+09.11.2011
+08.02.2017
+14.11.2018
+23.10.2019
+
+Inkrafttreten
+01.11.2010
+01.01.2012
+01.01.2012
+01.04.2017
+01.01.2019
+01.01.2020
+
 Anhang 04A
 Anhang 04B
 Anhang 04B
@@ -4217,7 +4281,6 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 
-Beschluss
 23.06.2021
 29.08.2007
 14.10.2009
@@ -4245,7 +4308,6 @@ Beschluss
 20.09.2017
 23.10.2019
 
-Inkrafttreten
 01.01.2022
 01.11.2007
 01.01.2010
@@ -4298,37 +4360,16 @@ Anhang 05A
 Anhang 05B
 Anhang 05B
 Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
-Anhang 05B
 
 23.11.2022
 20.12.1995
 24.04.1996
 20.11.1996
-28.10.1998
-24.10.2001
-22.01.2003
-26.02.2003
-20.10.2004
-17.05.2006
-25.10.2006
 
 01.01.2023
 01.03.1996
 01.07.1996
 01.01.1997
-01.01.1999
-01.01.2002
-01.04.2003
-01.05.2003
-01.01.2005
-01.01.2007
-01.11.2006
 
 Änderung
 Inhalt geändert
@@ -4336,6 +4377,13 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4365,19 +4413,18 @@ Name und Inhalt
 geändert
 Name und Inhalt
 geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+10-68
+11-129
+11-134
+17-006
+18-081
+19-062
 21-060
 07-93
 09-119
@@ -4412,13 +4459,6 @@ BAG-Fundstelle
 96-10
 96-35
 97-1
-98-77
-01-81
-03-19
-03-31
-04-84
-06-66
-06-114
 
 35
 Element
@@ -4431,6 +4471,13 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -4457,19 +4504,19 @@ Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
 
 154.21
 Beschluss
+28.10.1998
+24.10.2001
+22.01.2003
+26.02.2003
+20.10.2004
+17.05.2006
+25.10.2006
 20.08.2008
 12.08.2009
 11.01.2012
@@ -4508,15 +4555,15 @@ Beschluss
 09.08.1995
 09.10.1996
 18.12.1996
-08.10.1997
-25.10.2000
-27.11.2002
-25.06.2003
-23.06.2004
-30.06.2004
-05.04.2005
 
 Inkrafttreten
+01.01.1999
+01.01.2002
+01.04.2003
+01.05.2003
+01.01.2005
+01.01.2007
+01.11.2006
 01.11.2008
 01.11.2009
 01.04.2012
@@ -4555,15 +4602,15 @@ Inkrafttreten
 01.10.1995
 01.01.1997
 01.04.1997
-01.01.1998
-01.01.2001
-01.01.2003
-01.08.2003
-01.08.2004
-01.09.2004
-01.08.2005
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4602,15 +4649,15 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+98-77
+01-81
+03-19
+03-31
+04-84
+06-66
+06-114
 08-94
 09-91
 12-15
@@ -4649,13 +4696,6 @@ BAG-Fundstelle
 95-48
 96-85
 97-16
-97-76
-00-112
-03-5
-03-68
-04-54
-04-55
-05-32
 
 154.21
 
@@ -4671,8 +4711,22 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
 
 Beschluss
+08.10.1997
+25.10.2000
+27.11.2002
+25.06.2003
+23.06.2004
+30.06.2004
+05.04.2005
 07.11.2007
 07.05.2008
 09.11.2011
@@ -4684,6 +4738,13 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.1998
+01.01.2001
+01.01.2003
+01.08.2003
+01.08.2004
+01.09.2004
+01.08.2005
 01.08.2008
 01.08.2008
 01.01.2012
@@ -4722,13 +4783,6 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
 
 24.11.2021
 17.09.1997
@@ -4758,13 +4812,6 @@ Anhang 09
 29.10.2014
 05.11.2014
 21.10.2015
-11.11.2015
-23.10.2019
-30.10.2019
-25.10.1995
-20.12.1995
-01.04.1998
-12.05.1999
 
 01.01.2022
 01.01.1998
@@ -4794,15 +4841,15 @@ Anhang 09
 01.01.2015
 01.01.2015
 01.01.2016
-01.01.2016
-01.01.2020
-01.01.2020
-01.01.1996
-01.03.1996
-01.07.1998
-01.08.1999
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4841,15 +4888,15 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Name geändert
-Inhalt geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+97-76
+00-112
+03-5
+03-68
+04-54
+04-55
+05-32
 08-9
 08-57
 11-134
@@ -4887,16 +4934,16 @@ BAG-Fundstelle
 14-101
 14-109
 15-82
-15-95
-19-062
-19-065
-95-101
-96-11
-98-20
-99-51
 
 37
 Element
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
 Anhang 09
 Anhang 09
 Anhang 09
@@ -4911,6 +4958,13 @@ Anhang 10
 
 154.21
 Beschluss
+11.11.2015
+23.10.2019
+30.10.2019
+25.10.1995
+20.12.1995
+01.04.1998
+12.05.1999
 05.07.2000
 18.09.2002
 14.10.2009
@@ -4924,6 +4978,13 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.2016
+01.01.2020
+01.01.2020
+01.01.1996
+01.03.1996
+01.07.1998
+01.08.1999
 01.10.2000
 22.08.2002
 01.01.2010
@@ -4938,6 +4999,13 @@ Inkrafttreten
 
 Änderung
 Inhalt geändert
+Name geändert
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4950,6 +5018,13 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+15-95
+19-062
+19-065
+95-101
+96-11
+98-20
+99-51
 00-60
 02-58
 09-119
@@ -4967,7 +5042,7 @@ BAG-Fundstelle
 154.21-A1
 
 Anhang 1: Gebührentarif der Staatskanzlei
-(Stand 01.01.2023)
+(Stand 01.01.2024)
 
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
@@ -5010,8 +5085,7 @@ a Gesamtausgabe
 b jährlicher Nachtrag pro Blatt
 höchstens aber
 Für den Bezug einzelner Teile werden die Gebühren anteilmässig nach Seiten erhoben.
-Die Mitglieder des Grossen Rates sowie die bernischen Mitglieder der eidgenössischen
-Räte bezahlen 20 Prozent der Ansätze.
+Die Mitglieder des Grossen Rates sowie die bernischen Mitglieder der eidgenössischen Räte bezahlen 20 Prozent der Ansätze.
 Budget/Aufgaben- und Finanzplan und Geschäftsbericht
 Budget/Aufgaben- und Finanzplan
 a...
@@ -5022,8 +5096,8 @@ nachgewiesenem Bedarf mehrere Gratisabonnemente:
 a Schweizerische Eidgenossenschaft,
 b die bernischen Mitglieder der eidgenössischen Räte,
 c die im Grossen Rat vertretenen politischen Parteien,
-d Universitäten, sofern die Kantone Gegenrecht gewähren,
-e die akkreditierten Medienschaffenden.
+d Universitäten, sofern die Kantone Gegenrecht gewähren.
+e ….
 Staatskalender
 Der Staatskalender kann bei der Staatskanzlei abonniert oder einzeln bezogen werden
 ...
@@ -5047,7 +5121,6 @@ Rathaus
 
 154.21-A1
 Taxpunkte
-
 3.1
 3.1.1
 3.1.2
@@ -5159,8 +5232,7 @@ Taxpunkte
 4.4.1
 
 b Veranstaltungen von Organisationen, die vom Kanton erheblich subventioniert werden.
-Die Gebühren für die Benützung des Rathauses durch die Stadt Bern werden in einem
-öffentlich-rechtlichen Vertrag zwischen der Staatskanzlei und der Stadt Bern geregelt.
+Die Gebühren für die Benützung des Rathauses durch die Stadt Bern werden in einem öffentlich-rechtlichen Vertrag zwischen der Staatskanzlei und der Stadt Bern geregelt.
 Staatsarchiv
 Heraldische Auskünfte
 Herstellung einer farbigen Wappenskizze
@@ -6696,7 +6768,7 @@ gebührenfrei
 
 Anhang 3A: Gebührentarif der Gesundheits-, Sozial- und
 Integrationsdirektion
-(Stand 01.01.2023)
+(Stand 01.01.2024)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6705,9 +6777,8 @@ Gesundheitsamt
 1.1
 Berufsausübungsbewilligungen
 1.1.1 Berufsausübungsbewilligungen
-Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und
-1.1.2
-Inhabern einer Berufsausübungsbewilligung
+Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und In1.1.2
+habern einer Berufsausübungsbewilligung
 Anerkennung ausserkantonaler Berufsausübungsbewilligungen nach den Best1.1.3 immungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt
 (Binnenmarktgesetz, BGBM)1
 1.2. Betriebsbewilligungen
@@ -6764,8 +6835,7 @@ gebührenfrei
 
 154.21-A3A
 1.5.4 Betäubungsmittel-Rezeptblöcke, pro Versand (ehemals KAPA)
-Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimit1.5.5
-tel
+1.5.5 Überprüfung der gemeldeten Arzneimittel nach eigener Formel, pro Arzneimittel
 Analyse beanstandeter Untersuchungsmuster (Art. 65 Abs. 4 der Verordnung
 1.5.6 vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen
 [Gesundheitsverordnung, GesV]1)
@@ -6790,6 +6860,15 @@ Bewilligungen für die Betreuung und Pflege von Personen in privaten Haushal2.6
 ten im Suchtbereich
 2.7
 Bewilligungen für Kindertagesstätten
+Bewilligung und Aufsicht im Bereich Tagesfamilien und Tagesfamilien2.8
+organisationen
+Zulassung zum Bedarfsermittlungsverfahren nach Artikel10 des Gesetzes vom
+2.9
+13. Juni 2023 über die Leistungen für Menschen mit Behinderungen (BLG)3
+2.10 Leistungsgutsprache für Menschen mit Behinderungen
+Anerkennung nach Artikel 4 des Bundesgesetzes vom 6. Oktober 2006 über die
+2.11
+Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)4
 3.
 Gemeinsame Bestimmungen
 3.1
@@ -6799,24 +6878,27 @@ Erneuerung und Änderung von Bewilligungen
 3.2
 
 Widerruf und Entzug von Bewilligungen
-Ermächtigung für die Bereitstellung eines sozialen Leistungsangebots nach Artikel 15 Absatz 2 Buchstabe d des Gesetzes vom 9. März 2021 über die sozialen Leistungsangebote (SLG)3
+Ermächtigung für die Bereitstellung eines sozialen Leistungsangebots nach Artikel 15 Absatz 2 Buchstabe d des Gesetzes vom 9. März 2021 über die sozialen
+Leistungsangebote (SLG)5
 Durch die besondere Gesetzgebung vorgeschriebene Betriebsinspektionen
 (diese sind von der inspizierten Person oder dem Betrieb zu tragen und bemessen sich grundsätzlich nach Zeit- und Arbeitsaufwand, können aber für die einzelnen Bereiche pauschaliert werden)
 Generalsekretariat
-Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener kantonaler Aufgaben verfügt haben
 
 3.3
 
 3.4
 4.
-4.1
 
 1
 2
 3
+4
+5
 
 BSG 811.111
 SR 312.5
+BSG 860.3
+SR 831.26
 BSG 860.2
 
 Taxpunkte
@@ -6833,11 +6915,24 @@ gebührenfrei
 200 bis 2000
 100 bis 300
 300 bis 700
+200 bis 600
+gebührenfrei
+gebührenfrei
+200 bis 1000
+
 es gilt der für die Bewilligungserteilung festgesetzte Gebührenrahmen
 nach Zeitaufwand
 gebührenfrei
 
 nach Zeit- und Arbeitsaufwand
+
+3
+
+154.21-A3A
+Taxpunkte
+4.1
+
+Rechtskraftbescheinigungen gegenüber Privaten, die in Erfüllung ihnen übertragener kantonaler Aufgaben verfügt haben
 
 gebührenfrei
 
