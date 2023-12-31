@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "841.1"
 title: "Wohnbauförderungsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/122312/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22067"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ beschliesst:
 I. Allgemeines
 § 1. 1 Zuständige Direktion im Sinne des Gesetzes ist die Volks- Zuständigkeit
 wirtschaftsdirektion.
-2 Das Amt für Wirtschaft und Arbeit ist Vollzugsbehörde. Es vollzieht das Gesetz und diese Verordnung, soweit nachfolgend nichts
-anderes geregelt ist.
+2 Das Amt für Wirtschaft11 ist Vollzugsbehörde. Es vollzieht das Gesetz und diese Verordnung, soweit nachfolgend nichts anderes geregelt
+ist.
 § 2. 1 Der Regierungsrat wählt auf seine Amtsdauer eine Wohn- Wohnbaubaukommission. Die Kommission setzt sich zusammen aus Vertrete- kommission
 rinnen und Vertretern der am Wohnungswesen beteiligten Kreise. Die
 Vorsteherin oder der Vorsteher der Volkswirtschaftsdirektion präsidiert die Kommission.
@@ -39,7 +39,7 @@ a. Luxus-, Zweit- und Ferienwohnungen,
 b. Alters- und Pflegeheime,
 c. Bauvorhaben mit geringem Anteil an Wohnungen.
 
-1. 7. 12 - 77
+1. 1. 24 - 123
 
 1
 
@@ -124,8 +124,7 @@ Punkte pro Wohnung
 Die Vollzugsbehörde kann in begründeten Fällen abweichende
 Punktezuteilungen vornehmen.
 
-* Bezugsquelle: www.sia.ch. Einsehbar beim kantonalen Amt für Wirtschaft und
-Arbeit, Fachstelle Wohnbauförderung.
+* Bezugsquelle: www.sia.ch. Einsehbar beim kantonalen Amt für Wirtschaft11, Fachstelle Wohnbauförderung.
 
 2
 
@@ -164,7 +163,7 @@ samen und rationellen Energieverwendung sowie der Schonung der
 Umwelt dienen, zusätzliche Investitionskosten von höchstens 5% der
 pauschalierten Erstellungskosten anerkannt werden. Die Vollzugsbehörde legt dafür die Anforderungen fest.
 
-1. 7. 12 - 77
+1. 1. 24 - 123
 
 3
 
@@ -210,9 +209,9 @@ d. Eigentumsbeschränkungen
 Bewohnern benutzt werden, welche die Subventionsvoraussetzungen erfüllen.
 3. Die unterstützten Wohnungen müssen nach dem Grundsatz der
 Kostenmiete vermietet werden. Die massgebenden Investitionskosten einschliesslich der anerkannten wertvermehrenden Investitionen richten sich nach dem Subventionsvertrag und ergänzenden
-Verfügungen des Amtes für Wirtschaft und Arbeit.
-4. Bauliche Veränderungen dürfen nur mit Bewilligung des Amtes
-für Wirtschaft und Arbeit ausgeführt werden.
+Verfügungen des Amtes für Wirtschaft11.
+4. Bauliche Veränderungen dürfen nur mit Bewilligung des Amtes für
+Wirtschaft11 ausgeführt werden.
 
 4
 
@@ -221,7 +220,7 @@ Wohnbauförderungsverordnung (WBFV)
 841.1
 
 5. Jede Grundpfandbelastung bedarf der Zustimmung des Amtes für
-Wirtschaft und Arbeit.
+Wirtschaft11.
 6. Es besteht ein Vorkaufsrecht zu den Selbstkosten zugunsten des
 Staates und der Gemeinde.
 § 11. 1 Wer um staatliche Unterstützung nachsuchen will, kann e. Entscheid
@@ -257,7 +256,7 @@ diese Voraussetzung als erfüllt, wenn eine Partnerin oder ein Partner
 dieser Anforderung genügt.6
 2 Die Zahl der in einer Wohnung lebenden Personen muss mindestens der um eins verminderten Zahl der Zimmer der Wohnung entsprechen.
 
-1. 7. 12 - 77
+1. 1. 24 - 123
 
 5
 
@@ -342,7 +341,7 @@ b. Fr. 10 pro unterstützte Wohnung.
 gen sorgen dafür, dass die Wohnungen dem Zweck der staatlichen a. ZweckentfremdungsWohnbauförderung nicht entfremdet werden.
 verbot
 
-1. 7. 12 - 77
+1. 1. 24 - 123
 
 7
 
@@ -422,7 +421,7 @@ entsprechenden Abschreibungen unmittelbar nach Bezug der Wohnungen vorgenommen w
 die nach Massgabe des Baurechtsvertrags getätigten Einlagen in den
 Heimfallfonds als Abschreibung.7
 4 Die Jahresrechnung ist zusammen mit dem Bericht der Kontrollstelle der Gemeinde und der Vollzugsbehörde einzureichen.
-1. 7. 12 - 77
+1. 1. 24 - 123
 
 9
 
@@ -501,7 +500,7 @@ Gemeinde.
 2 Wohnbauförderungsrecht der Gemeinden, welches dem neuen
 Recht widerspricht, ist innert zwei Jahren anzupassen.
 
-1. 7. 12 - 77
+1. 1. 24 - 123
 
 11
 
@@ -531,6 +530,8 @@ seit 1. März 2009.
 seit 1. März 2009.
 10 Fassung gemäss RRB vom 29. Februar 2012 (OS 67, 155; ABl 2012, 357). In
 Kraft seit 1. Januar 2012.
+11 Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 560; ABl 2023-12-15).
+In Kraft seit 1. Januar 2024.
 2
 
 12
