@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/425"
 title: "Ordinanza del 24 giugno 2009 sui contatti militari internazionali (OCMI)"
 short: "OCMI"
 lang: "it"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/425/20090801/it/xml/fedlex-data-admin-ch-eli-cc-2009-425-20090801-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/425/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2009-425-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui contatti militari internazionali
 
 (OCMI)
 
-del 24 giugno 2009 (Stato 1° agosto 2009)
+del 24 giugno 2009 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -58,7 +58,7 @@ I servizi seguenti possono, nel loro settore di compiti, allacciare formalmente 
 
 - a. i servizi d’informazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS);
 - b. l’organo del DDPS competente per la politica di sicurezza;
-- c. la Protezione delle informazioni e delle opere del DDPS;
+- c.[^3] il servizio specializzato della Confederazione per la sicurezza delle informazioni;
 - d. l’Ufficio dell’uditore in capo e la Giustizia militare;
 - e. l’Aggruppamento armasuisse e le imprese d’armamento della Confederazione, sempre che non siano coinvolti militari svizzeri o uffici, organizzazioni, esercitazioni, manifestazioni, stati maggiori, truppe, scuole, corsi o impianti militari;
 - f. l’organo dell’Aggruppamento Difesa competente per le relazioni internazionali;
@@ -70,10 +70,10 @@ I servizi seguenti possono, nel loro settore di compiti, allacciare formalmente 
 
 La consegna di informazioni classificate a persone e organi stranieri nonché l’accesso da parte di visitatori stranieri a informazioni militari classificate, a materiale classificato o a impianti militari in Svizzera si fondano sulle corrispondenti prescrizioni in materia di protezione delle informazioni, segnatamente:
 
-- a. le convenzioni internazionali sulla protezione delle informazioni applicabili nel caso concreto;
-- b. l’ordinanza del 19 dicembre 2001[^3] sui controlli di sicurezza relativi alle persone;
-- c. l’ordinanza del 4 luglio 2007[^4] sulla protezione delle informazioni della Confederazione;
-- d. l’ordinanza del 29 agosto 1990[^5] sulla procedura di tutela del segreto in occasione di mandati con contenuto classificato dal punto di vista militare.
+- a. il trattato internazionale secondo l’articolo 87 della legge del 18 dicembre 2020[^4] sulla sicurezza delle informazioni applicabile nel caso concreto;
+- b. l’ordinanza dell’8 novembre 2023[^5] sui controlli di sicurezza relativi alle persone;
+- c. l’ordinanza dell’8 novembre 2023[^6] sulla sicurezza delle informazioni;
+- d. l’ordinanza dell’8 novembre 2023[^7] sulla procedura di sicurezza relativa alle aziende.[^8]
 
 <sup>2</sup> Il Protocollo militare rilascia le autorizzazioni di cui all’articolo 3 capoverso 1 unicamente se la persona che intende allacciare contatti militari internazionali presenta le autorizzazioni o attestazioni necessarie sulla base delle prescrizioni di cui al capoverso 1.
 
@@ -97,6 +97,9 @@ La presente ordinanza entra in vigore il 1° agosto 2009.
 
 [^1]: RS 172.010
 [^2]: RS 510.10
-[^3]: RS 120.4
-[^4]: RS 510.411
-[^5]: RS 510.413
+[^3]: Nuovo testo giusta l’all. 2 n. II 30 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^4]: RS 128
+[^5]: RS 128.31
+[^6]: RS 128.1
+[^7]: RS 128.41
+[^8]: Nuovo testo giusta l’all. 2 n. II 30 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
