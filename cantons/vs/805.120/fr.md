@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/226550/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ fixant les coûts facturables et les
 contributions résiduelles des pouvoirs
 publics pour les structures de soins de jour
 ou de nuit
-du 21.12.2022 (état 01.01.2023)
+du 20.12.2023 (état 01.01.2024)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 alinéa 3 de la Constitution cantonale;
@@ -54,14 +54,14 @@ longue durée.
 805.120
 Art. 2
 
-Coûts facturables 2023
+Coûts facturables 2024
 
 Pour les structures de soins de jour ou de nuit, les coûts facturables pour
 les prestations de soins s’élèvent, par jour, à:
 1
 
-a)
-b)
+a) *
+b) *
 c) *
 d) *
 e) *
@@ -88,27 +88,27 @@ plus de 220 minutes de soins requis:
 
 Art. 3
 
-Fr. 16.00
-Fr. 31.00
-Fr. 49.50
-Fr. 68.50
-Fr. 90.00
-Fr. 106.50
-Fr. 126.50
-Fr. 146.00
-Fr. 167.50
-Fr. 187.50
-Fr. 205.50
-Fr. 239.00
+Fr. 16,50
+Fr. 31,50
+Fr. 50,00
+Fr. 69,50
+Fr. 91,50
+Fr. 108,00
+Fr. 128,50
+Fr. 148,50
+Fr. 170,00
+Fr. 190,50
+Fr. 209,00
+Fr. 243,00
 
-Contributions résiduelles 2023
+Contributions résiduelles 2024
 
 Pour les structures de soins de jour ou de nuit, les contributions résiduelles
 des pouvoirs publics aux coûts de soins s’élèvent, par jour, à:
 1
 
-a)
-b)
+a) *
+b) *
 c) *
 d) *
 e) *
@@ -135,18 +135,18 @@ de 181 à 200 minutes de soins requis:
 de 201 à 220 minutes de soins requis:
 plus de 220 minutes de soins requis:
 
-Fr. 6.40
-Fr. 11.80
-Fr. 20.70
-Fr. 30.10
-Fr. 42.00
-Fr. 48.90
-Fr. 59.30
-Fr. 69.20
-Fr. 81.10
-Fr. 91.50
-Fr. 99.90
-Fr. 123.80
+Fr. 6,90
+Fr. 12,30
+Fr. 21,20
+Fr. 31,10
+Fr. 43,50
+Fr. 50,40
+Fr. 61,30
+Fr. 71,70
+Fr. 83,60
+Fr. 94,50
+Fr. 103,40
+Fr. 127,80
 
 805.120
 Art. 4
@@ -162,13 +162,7 @@ arrêté.
 805.120
 
 Tableau des modifications par date de décision
-Date
-d'adoption
-21.12.2022
-
-Entrée en
-vigueur
-01.01.2023
+Adoption
 
 Elément
 
@@ -176,52 +170,68 @@ Modification
 
 Source publication
 
+20.12.2023
+
+Entrée en
+vigueur
+01.01.2024
+
 Acte législatif
 
-RO/AGS 2022-109
+RO/AGS 2023-137
 
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
 
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
+Art. 2 al. 1, a)
+Art. 2 al. 1, b)
 Art. 2 al. 1, c)
 Art. 2 al. 1, d)
 Art. 2 al. 1, e)
@@ -232,6 +242,8 @@ Art. 2 al. 1, i)
 Art. 2 al. 1, j)
 Art. 2 al. 1, k)
 Art. 2 al. 1, l)
+Art. 3 al. 1, a)
+Art. 3 al. 1, b)
 Art. 3 al. 1, c)
 Art. 3 al. 1, d)
 Art. 3 al. 1, e)
@@ -245,6 +257,10 @@ Art. 3 al. 1, l)
 
 première
 version
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -268,41 +284,48 @@ modifié
 
 4
 
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
 
 805.120
 
 Tableau des modifications par disposition
 Elément
+
+Adoption
+
 Acte législatif
 
-Date
-d'adoption
-21.12.2022
+20.12.2023
 
 Entrée en
 vigueur
-01.01.2023
+01.01.2024
 
+Art. 2 al. 1, a)
+Art. 2 al. 1, b)
 Art. 2 al. 1, c)
 Art. 2 al. 1, d)
 Art. 2 al. 1, e)
@@ -313,6 +336,8 @@ Art. 2 al. 1, i)
 Art. 2 al. 1, j)
 Art. 2 al. 1, k)
 Art. 2 al. 1, l)
+Art. 3 al. 1, a)
+Art. 3 al. 1, b)
 Art. 3 al. 1, c)
 Art. 3 al. 1, d)
 Art. 3 al. 1, e)
@@ -324,47 +349,55 @@ Art. 3 al. 1, j)
 Art. 3 al. 1, k)
 Art. 3 al. 1, l)
 
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
+31.01.2024
 
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Modification
 
@@ -392,27 +425,35 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 
-RO/AGS 2022-109
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
-RO/AGS 2023-028
+RO/AGS 2023-137
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
+RO/AGS 2024-013
 
 5
