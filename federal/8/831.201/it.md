@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI)"
 short: "OAI"
 lang: "it"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20231001/it/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20231001-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione per l’invalidità
 
 (OAI)[^1]
 
-del 17 gennaio 1961 (Stato 1° ottobre 2023)
+del 17 gennaio 1961 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -863,15 +863,15 @@ Il capoverso 2 non è applicabile, se:
 
 <sup>2</sup> Se non vi è alcun reddito lavorativo computabile, il reddito con invalidità è determinato in base ai valori statistici di cui all’articolo 25 capoverso 3. In deroga all’articolo 25 capoverso 3, per gli assicurati di cui all’articolo 26 capoverso 6 vanno impiegati valori indipendenti dal sesso.
 
-<sup>3</sup> Se a causa dell’invalidità l’assicurato può lavorare soltanto con una capacità funzionale secondo l’articolo 49 capoverso 1<sup>bis</sup> pari o inferiore al 50 per cento, al valore determinato in base a valori statistici è applicata una deduzione del dieci per cento per attività lucrativa a tempo parziale.
+<sup>3</sup> Al valore determinato in base a valori statistici secondo il capoverso 2 è applicata una deduzione del 10 per cento. Se a causa dell’invalidità l’assicurato può lavorare soltanto con una capacità funzionale secondo l’articolo 49 capoverso 1<sup>bis</sup> pari o inferiore al 50 per cento, è applicata una deduzione del 20 per cento. Non sono ammesse ulteriori deduzioni.[^170]
 
-###### Art. 27[^170] Mansioni consuete di assicurati occupati nell’economia domestica[^171]
+###### Art. 27[^171] Mansioni consuete di assicurati occupati nell’economia domestica[^172]
 
 <sup>1</sup> Per mansioni consuete secondo l’articolo 7 capoverso 2 LAI di assicurati occupati nell’economia domestica s’intendono gli usuali lavori domestici nonché la cura e l’assistenza ai familiari.
 
-<sup>2</sup> ...[^172]
+<sup>2</sup> ...[^173]
 
-###### Art. 27<sup>bis</sup>[^173] Valutazione del grado d’invalidità per gli assicurati che esercitano un’attività lucrativa a tempo parziale
+###### Art. 27<sup>bis</sup>[^174] Valutazione del grado d’invalidità per gli assicurati che esercitano un’attività lucrativa a tempo parziale
 
 <sup>1</sup>
 
@@ -899,29 +899,31 @@ Per il calcolo del grado d’invalidità nell’ambito delle mansioni consuete:
 
 ###### Art. 28 Rendite e integrazione
 
-<sup>1</sup> ...[^174]
+<sup>1</sup> ...[^175]
 
-<sup>2</sup> ...[^175]
+<sup>2</sup> ...[^176]
 
-<sup>3</sup> L’assunzione delle spese per vitto e alloggio è considerata preponderante per la soppressione della rendita d’invalidità ai sensi dell’articolo 43 capoverso 2 LAI, quando l’assicurazione sopperisce interamente alle spese per vitto e alloggio durante almeno cinque giorni la settimana.[^176]
+<sup>3</sup> L’assunzione delle spese per vitto e alloggio è considerata preponderante per la soppressione della rendita d’invalidità ai sensi dell’articolo 43 capoverso 2 LAI, quando l’assicurazione sopperisce interamente alle spese per vitto e alloggio durante almeno cinque giorni la settimana.[^177]
 
-###### Art. 28<sup>bis</sup>[^177]
+###### Art. 28<sup>bis</sup>[^178]
 
-###### Art. 29[^178]
+###### Art. 29[^179]
 
-###### Art. 29<sup>bis</sup>[^179] Risorgere dell’invalidità dopo la soppressione della rendita
+###### Art. 29<sup>bis</sup>[^180] Risorgere dell’invalidità dopo la soppressione della rendita
 
 Se la rendita è stata soppressa a causa dell’abbassamento del grado d’invalidità e l’assicurato, nel susseguente periodo di tre anni, presenta di nuovo un grado d’invalidità suscettibile di far nascere il diritto alla rendita per incapacità al lavoro della stessa origine, il periodo precedente la prima erogazione verrà dedotto dal periodo d’attesa impostogli dall’articolo 28 capoverso 1 lettera b LAI.
 
-###### Art. 29<sup>ter</sup>[^180] Interruzione dell’incapacità al lavoro
+###### Art. 29<sup>ter</sup>[^181] Interruzione dell’incapacità al lavoro
 
 Vi è interruzione notevole dell’incapacità al lavoro, secondo l’articolo 28 capoverso 1 lettera b LAI, allorché l’assicurato è stato interamente atto al lavoro durante almeno 30 giorni consecutivi.
 
-###### Art. 29<sup>quater</sup>[^181]
+###### Art. 29<sup>quater</sup>[^182] Versamento in caso di anticipazione della rendita di vecchiaia
 
-### III. Prestazione transitoria[^182]
+La rendita d’invalidità è versata soltanto se l’assicurato rinuncia all’anticipazione della rendita di vecchiaia o la revoca conformemente all’articolo 56<sup>ter</sup> OAVS[^183].
 
-###### Art. 30[^183] Versamento della prestazione transitoria
+### III. Prestazione transitoria[^184]
+
+###### Art. 30[^185] Versamento della prestazione transitoria
 
 <sup>1</sup>
 
@@ -935,9 +937,9 @@ La prestazione transitoria è versata se:
 
 <sup>2</sup> Se le condizioni di cui all’articolo 32 LAI non sono più adempiute, il diritto alla prestazione transitoria decade alla fine del mese in cui l’ufficio AI notifica la soppressione della prestazione.
 
-###### Art. 30<sup>bis</sup>[^184]
+###### Art. 30<sup>bis</sup>[^186]
 
-###### Art. 31[^185] Determinazione della prestazione transitoria
+###### Art. 31[^187] Determinazione della prestazione transitoria
 
 <sup>1</sup> La prestazione transitoria secondo l’articolo 32 LAI è parificata a una rendita AI. Gli articoli 30, 36–40, 43, 47 e 50 LAI si applicano per analogia.
 
@@ -945,63 +947,63 @@ La prestazione transitoria è versata se:
 
 ## B. Le rendite ordinarie
 
-###### Art. 32[^186] Calcolo
+###### Art. 32[^188] Calcolo
 
-<sup>1</sup> Gli articoli 50–53<sup>bis</sup> OAVS[^187] sono applicabili per analogia alle rendite ordinarie dell’assicurazione per l’invalidità. Al posto delle tavole delle rendite, l’UFAS può emanare prescrizioni per la determinazione dell’ammontare delle rendite.[^188]
+<sup>1</sup> Gli articoli 50–53<sup>bis</sup> OAVS[^189] sono applicabili per analogia alle rendite ordinarie dell’assicurazione per l’invalidità. Al posto delle tavole delle rendite, l’UFAS può emanare prescrizioni per la determinazione dell’ammontare delle rendite.[^190]
 
 <sup>2</sup> La riduzione delle due rendite di una coppia secondo l’articolo 37 capoverso 1<sup>bis</sup> LAI è disciplinata secondo il diritto del coniuge che presenta il grado di invalidità più alto.
 
-###### Art. 32<sup>bis</sup>[^189] Basi di calcolo in caso di risorta invalidità
+###### Art. 32<sup>bis</sup>[^191] Basi di calcolo in caso di risorta invalidità
 
-Se un assicurato, la cui rendita era stata soppressa a causa dell’abbassamento del grado d’invalidità, nei tre anni seguenti ricupera il diritto alla rendita a causa della stessa affezione (art. 28 LAI), le basi di calcolo della rendita precedente sono ancora determinanti, a condizione che siano vantaggiose per l’assicurato. Se nel frattempo, il suo coniuge ha acquisito un diritto a una rendita per la vecchiaia o per l’invalidità o è deceduto, l’articolo 29<sup>quinquies</sup> LAVS[^190] è applicabile.
+Se un assicurato, la cui rendita era stata soppressa a causa dell’abbassamento del grado d’invalidità, nei tre anni seguenti ricupera il diritto alla rendita a causa della stessa affezione (art. 28 LAI), le basi di calcolo della rendita precedente sono ancora determinanti, a condizione che siano vantaggiose per l’assicurato. Se nel frattempo, il suo coniuge ha acquisito un diritto a una rendita per la vecchiaia o per l’invalidità o è deceduto, l’articolo 29<sup>quinquies</sup> LAVS[^192] è applicabile.
 
-###### Art. 33[^191]
+###### Art. 33[^193]
 
-###### Art. 33<sup>bis</sup>[^192] Riduzione delle rendite per figli
+###### Art. 33<sup>bis</sup>[^194] Riduzione delle rendite per figli
 
-<sup>1</sup> La riduzione delle rendite per figli secondo l’articolo 38<sup>bis</sup> LAI è retta dall’articolo 54<sup>bis</sup> OAVS[^193].
+<sup>1</sup> La riduzione delle rendite per figli secondo l’articolo 38<sup>bis</sup> LAI è retta dall’articolo 54<sup>bis</sup> OAVS[^195].
 
-<sup>2</sup> La riduzione delle rendite per figli nel caso delle rendite AI con una percentuale inferiore al 100 per cento di una rendita intera AI è calcolata in funzione della riduzione della rendita intera.[^194]
+<sup>2</sup> La riduzione delle rendite per figli nel caso delle rendite AI con una percentuale inferiore al 100 per cento di una rendita intera AI è calcolata in funzione della riduzione della rendita intera.[^196]
 
-###### Art. 33<sup>ter</sup>[^195] Calcolo anticipato della rendita
+###### Art. 33<sup>ter</sup>[^197] Calcolo anticipato della rendita
 
 <sup>1</sup> Una persona che è o era assicurata può domandare gratuitamente il calcolo anticipato della rendita d’invalidità.
 
-<sup>2</sup> Sono applicabili gli articoli 59 e 60 OAVS[^196].
+<sup>2</sup> Sono applicabili gli articoli 59 e 60 OAVS[^198].
 
 ## C. Le rendite straordinarie
 
-###### Art. 34[^197]
+###### Art. 34[^199]
 
-L’articolo 54<sup>bis</sup> OAVS[^198] è applicabile per analogia alla riduzione delle rendite straordinarie per figli secondo l’articolo 40 capoverso 2 LAI.
+L’articolo 54<sup>bis</sup> OAVS[^200] è applicabile per analogia alla riduzione delle rendite straordinarie per figli secondo l’articolo 40 capoverso 2 LAI.
 
 ## D. L’assegno per grandi invalidi
 
-###### Art. 35[^199] Nascita ed estinzione del diritto[^200]
+###### Art. 35[^201] Nascita ed estinzione del diritto[^202]
 
 <sup>1</sup> Il diritto all’assegno per grandi invalidi nasce il primo giorno del mese in cui si sono verificate le condizioni di questo diritto.
 
-<sup>2</sup> Se, in seguito, il grado d’invalidità subisce una modifica importante, si applicano gli articoli 87–88<sup>bis</sup>. Se uno degli altri presupposti al diritto all’indennità venisse a cadere, o se morisse il beneficiario, il diritto si estingue alla fine del mese in cui l’evento si è verificato.[^201]
+<sup>2</sup> Se, in seguito, il grado d’invalidità subisce una modifica importante, si applicano gli articoli 87–88<sup>bis</sup>. Se uno degli altri presupposti al diritto all’indennità venisse a cadere, o se morisse il beneficiario, il diritto si estingue alla fine del mese in cui l’evento si è verificato.[^203]
 
-<sup>3</sup> ...[^202]
+<sup>3</sup> ...[^204]
 
-###### Art. 35<sup>bis</sup>[^203] Esclusione del diritto
+###### Art. 35<sup>bis</sup>[^205] Esclusione del diritto
 
 <sup>1</sup> Gli assicurati che hanno compiuto il 18° anno di età e che soggiornano in un’istituzione per almeno 24 giorni per mese civile al fine di attuare provvedimenti d’integrazione secondo l’articolo 8 capoverso 3 LAI non hanno alcun diritto all’assegno per grandi invalidi per il mese in questione. È fatto salvo il capoverso 4.
 
-<sup>2</sup> I minorenni che soggiornano in un’istituzione per l’esecuzione di provvedimenti d’integrazione secondo l’articolo 8 capoverso 3 non hanno alcun diritto a un assegno per grandi invalidi per questi giorni. Sono fatti salvi il capoverso 4 e l’articolo 42<sup>bis</sup> capoverso 4 LAI.[^204]
+<sup>2</sup> I minorenni che soggiornano in un’istituzione per l’esecuzione di provvedimenti d’integrazione secondo l’articolo 8 capoverso 3 non hanno alcun diritto a un assegno per grandi invalidi per questi giorni. Sono fatti salvi il capoverso 4 e l’articolo 42<sup>bis</sup> capoverso 4 LAI.[^206]
 
-<sup>2bis</sup> I minorenni che soggiornano in uno stabilimento ospedaliero a spese dell’assicurazione sociale e hanno diritto a un assegno per grandi invalidi in virtù dell’articolo 42<sup>bis</sup> capoverso 4 LAI devono inoltrare all’ufficio AI, unitamente alla fattura, anche l’attestazione dello stabilimento ospedaliero prevista in quella disposizione.[^205]
+<sup>2bis</sup> I minorenni che soggiornano in uno stabilimento ospedaliero a spese dell’assicurazione sociale e hanno diritto a un assegno per grandi invalidi in virtù dell’articolo 42<sup>bis</sup> capoverso 4 LAI devono inoltrare all’ufficio AI, unitamente alla fattura, anche l’attestazione dello stabilimento ospedaliero prevista in quella disposizione.[^207]
 
-<sup>2ter</sup> I minorenni che si assumono le spese del soggiorno in istituto continuano ad aver diritto a un assegno per grandi invalidi.[^206]
+<sup>2ter</sup> I minorenni che si assumono le spese del soggiorno in istituto continuano ad aver diritto a un assegno per grandi invalidi.[^208]
 
-<sup>3</sup> Per un soggiorno in un’istituzione sono determinanti i giorni per i quali l’assicurazione per l’invalidità copre le spese di soggiorno stazionario nell’istituzione.[^207]
+<sup>3</sup> Per un soggiorno in un’istituzione sono determinanti i giorni per i quali l’assicurazione per l’invalidità copre le spese di soggiorno stazionario nell’istituzione.[^209]
 
 <sup>4</sup> Le restrizioni di cui ai capoversi 1 e 2 non si applicano agli assegni versati per una grande invalidità ai sensi dell’articolo 37 capoverso 3 lettera d.
 
-<sup>5</sup> ...[^208]
+<sup>5</sup> ...[^210]
 
-###### Art. 35<sup>ter</sup>[^209] Istituti
+###### Art. 35<sup>ter</sup>[^211] Istituti
 
 <sup>1</sup>
 
@@ -1011,7 +1013,7 @@ Sono considerate istituti ai sensi della legge le forme di alloggio collettivo d
 - b. non è libero di decidere a quali prestazioni d’aiuto ricorrere, in quale forma, quando e presso quale fornitore; o
 - c. deve versare un importo forfettario per prestazioni di cura o assistenza.
 
-<sup>2</sup> Le istituzioni secondo l’articolo 3 capoverso 1 lettera b della legge federale del 6 ottobre 2006[^210] sulle istituzioni che promuovono l’integrazione degli invalidi (LIPIn) riconosciute, conformemente all’articolo 4 LIPIn, da uno o più Cantoni sono considerate istituti.
+<sup>2</sup> Le istituzioni secondo l’articolo 3 capoverso 1 lettera b della legge federale del 6 ottobre 2006[^212] sulle istituzioni che promuovono l’integrazione degli invalidi (LIPIn) riconosciute, conformemente all’articolo 4 LIPIn, da uno o più Cantoni sono considerate istituti.
 
 <sup>3</sup> Le forme di alloggio collettivo gestite da un istituto secondo il capoverso 1 che usufruiscono di prestazioni d’aiuto da quest’ultimo sono equiparate agli istituti.
 
@@ -1025,15 +1027,15 @@ Non sono considerate istituti in particolare le forme di alloggio collettivo in 
 
 <sup>5</sup> Le istituzioni destinate alla cura medica non sono considerate istituti.
 
-###### Art. 36[^211] Prestazioni particolari a favore dei minorenni
+###### Art. 36[^213] Prestazioni particolari a favore dei minorenni
 
-<sup>1</sup> ...[^212]
+<sup>1</sup> ...[^214]
 
-<sup>2</sup> I minorenni che hanno diritto a un assegno per grandi invalidi e che non soggiornano in un istituto ma che necessitano di un’assistenza intensiva, hanno anche diritto a un supplemento per cure intensive ai sensi dell’articolo 39. Se si assumono le spese del soggiorno in istituto, mantengono il loro diritto al supplemento per cure intensive.[^213]
+<sup>2</sup> I minorenni che hanno diritto a un assegno per grandi invalidi e che non soggiornano in un istituto ma che necessitano di un’assistenza intensiva, hanno anche diritto a un supplemento per cure intensive ai sensi dell’articolo 39. Se si assumono le spese del soggiorno in istituto, mantengono il loro diritto al supplemento per cure intensive.[^215]
 
-<sup>3</sup> ...[^214]
+<sup>3</sup> ...[^216]
 
-###### Art. 37[^215] Valutazione della grande invalidità
+###### Art. 37[^217] Valutazione della grande invalidità
 
 <sup>1</sup> La grande invalidità è reputata di grado elevato se l’assicurato è totalmente grande invalido. Questo è il caso quando necessita dell’aiuto regolare e notevole di terzi per compiere gli atti ordinari della vita e il suo stato richiede inoltre cure permanenti o una sorveglianza personale.
 
@@ -1057,7 +1059,7 @@ La grande invalidità è di grado lieve se l’assicurato, pur munito di mezzi a
 
 <sup>4</sup> Per i minorenni si considera unicamente il maggior bisogno d’aiuto e di sorveglianza personale che il minorenne invalido necessita rispetto a un minorenne non invalido della stessa età.
 
-###### Art. 38[^216] Accompagnamento nell’organizzazione della realtà quotidiana
+###### Art. 38[^218] Accompagnamento nell’organizzazione della realtà quotidiana
 
 <sup>1</sup>
 
@@ -1067,11 +1069,11 @@ Esiste un bisogno di accompagnamento nell’organizzazione della realtà quotidi
 - b. non può compiere le attività della vita quotidiana e intrattenere contatti fuori casa senza l’accompagnamento di una terza persona; oppure
 - c. rischia seriamente l’isolamento permanente dal mondo esterno.
 
-<sup>2</sup> ...[^217]
+<sup>2</sup> L’assicurato continua ad avere diritto all’assegno per grandi invalidi secondo l’articolo 42 capoverso 3 LAI se ha diritto a una rendita d’invalidità dell’AI, ma questa non gli viene versata poiché riscuote anticipatamente una parte della rendita di vecchiaia dell’AVS.[^219]
 
-<sup>3</sup> È considerato unicamente l’accompagnamento nell’organizzazione della realtà quotidiana che è regolare e necessario in relazione a una delle situazioni di cui al capoverso 1. Fra queste non rientrano in particolare le attività di rappresentanza e di amministrazione nel quadro delle misure di protezione degli adulti conformemente agli articoli 390–398 del Codice civile[^218].[^219]
+<sup>3</sup> È considerato unicamente l’accompagnamento nell’organizzazione della realtà quotidiana che è regolare e necessario in relazione a una delle situazioni di cui al capoverso 1. Fra queste non rientrano in particolare le attività di rappresentanza e di amministrazione nel quadro delle misure di protezione degli adulti conformemente agli articoli 390–398 del Codice civile[^220].[^221]
 
-###### Art. 39[^220] Supplemento per cure intensive
+###### Art. 39[^222] Supplemento per cure intensive
 
 <sup>1</sup> Vi è assistenza intensiva a minorenni ai sensi dell’articolo 42<sup>ter</sup> capoverso 3 LAI quando questi necessitano, a causa di un danno alla salute, di un’assistenza supplementare di almeno quattro ore in media al giorno.
 
@@ -1079,13 +1081,13 @@ Esiste un bisogno di accompagnamento nell’organizzazione della realtà quotidi
 
 <sup>3</sup> Se un minorenne necessita, a causa di un danno alla salute, una sorveglianza supplementare permanente, quest’ultima può essere conteggiata come due ore di assistenza. Una sorveglianza particolarmente intensiva necessaria a causa dell’invalidità può essere conteggiata come quattro ore di assistenza.
 
-## E.[^221] Il contributo per l’assistenza
+## E.[^223] Il contributo per l’assistenza
 
 ###### Art. 39a Assicurati minorenni
 
 Gli assicurati minorenni hanno diritto al contributo per l’assistenza, se adempiono le condizioni di cui all’articolo 42<sup>quater</sup> capoverso 1 lettere a e b LAI e:
 
-- a. frequentano la scuola dell’obbligo in una classe normale oppure svolgono una formazione professionale nel mercato del lavoro primario[^222] o un’altra formazione del livello secondario II con assiduità;
+- a. frequentano la scuola dell’obbligo in una classe normale oppure svolgono una formazione professionale nel mercato del lavoro primario[^224] o un’altra formazione del livello secondario II con assiduità;
 - b. esercitano un’attività lucrativa per almeno 10 ore alla settimana nel mercato del lavoro primario; o
 - c. ricevono un supplemento per cure intensive ai sensi dell’articolo 42<sup>ter</sup> capoverso 3 LAI per un bisogno di cure e di sorveglianza di almeno 6 ore al giorno.
 
@@ -1142,9 +1144,9 @@ Per i seguenti gruppi di persone, il numero di atti ordinari della vita da consi
 
 <sup>4</sup> I limiti massimi di ore sono ridotti del 10 per cento per ogni giorno e per ogni notte che l’assicurato trascorre settimanalmente in un istituto.
 
-<sup>5</sup> I contributi concessi dall’assicurazione per l’invalidità per la sorveglianza di lunga durata secondo l’articolo 3<sup>quinquies</sup> capoverso 3 sono dedotti proporzionalmente dal bisogno di aiuto secondo l’articolo 39 *c* lettera h.[^223]
+<sup>5</sup> I contributi concessi dall’assicurazione per l’invalidità per la sorveglianza di lunga durata secondo l’articolo 3<sup>quinquies</sup> capoverso 3 sono dedotti proporzionalmente dal bisogno di aiuto secondo l’articolo 39 *c* lettera h.[^225]
 
-###### Art. 39f[^224] Importo del contributo per l’assistenza
+###### Art. 39f[^226] Importo del contributo per l’assistenza
 
 <sup>1</sup> Il contributo per l’assistenza ammonta a 34.30 franchi all’ora.
 
@@ -1152,7 +1154,7 @@ Per i seguenti gruppi di persone, il numero di atti ordinari della vita da consi
 
 <sup>3</sup> L’ufficio AI stabilisce il contributo per l’assistenza per il servizio notturno in modo forfettario, in base all’intensità delle prestazioni di aiuto da fornire. L’importo massimo del contributo ammonta a 164.35 franchi per notte.
 
-<sup>4</sup> Per l’adeguamento degli importi di cui ai capoversi 1–3 all’evoluzione dei prezzi e dei salari è applicabile per analogia l’articolo 33<sup>ter</sup> LAVS[^225].
+<sup>4</sup> Per l’adeguamento degli importi di cui ai capoversi 1–3 all’evoluzione dei prezzi e dei salari è applicabile per analogia l’articolo 33<sup>ter</sup> LAVS[^227].
 
 ###### Art. 39g Calcolo del contributo per l’assistenza
 
@@ -1170,7 +1172,7 @@ L’importo annuo del contributo per l’assistenza ammonta a:
 
 ###### Art. 39h Impedimento al lavoro
 
-<sup>1</sup> Se l’assistente è impedito senza sua colpa di lavorare, per motivi inerenti alla sua persona, il contributo per l’assistenza continua a essere versato per la durata del diritto al salario secondo l’articolo 324*a* del Codice delle obbligazioni[^226], ma al massimo per tre mesi; le prestazioni assicurative versate per compensare le conseguenze economiche di tale impedimento al lavoro sono dedotte.
+<sup>1</sup> Se l’assistente è impedito senza sua colpa di lavorare, per motivi inerenti alla sua persona, il contributo per l’assistenza continua a essere versato per la durata del diritto al salario secondo l’articolo 324*a* del Codice delle obbligazioni[^228], ma al massimo per tre mesi; le prestazioni assicurative versate per compensare le conseguenze economiche di tale impedimento al lavoro sono dedotte.
 
 <sup>2</sup> Se l’assistente è impedito di lavorare per motivi inerenti alla persona dell’assicurato, il contributo per l’assistenza continua a essere versato per al massimo tre mesi; l’importo annuo del contributo per l’assistenza non può essere superato.
 
@@ -1178,39 +1180,39 @@ L’importo annuo del contributo per l’assistenza ammonta a:
 
 <sup>1</sup> L’assicurato presenta mensilmente una fattura all’ufficio AI.
 
-<sup>2</sup> Possono essere fatturate le ore di lavoro effettivamente prestate dall’assistente durante il giorno e quelle computate in applicazione dell’articolo 39*h.*[^227]
+<sup>2</sup> Possono essere fatturate le ore di lavoro effettivamente prestate dall’assistente durante il giorno e quelle computate in applicazione dell’articolo 39*h.*[^229]
 
-<sup>2bis</sup> Per notte può essere fatturato esclusivamente l’importo forfettario previsto per il servizio notturno. Esso può essere fatturato, se l’assistente si tiene a disposizione per un intervento.[^228]
+<sup>2bis</sup> Per notte può essere fatturato esclusivamente l’importo forfettario previsto per il servizio notturno. Esso può essere fatturato, se l’assistente si tiene a disposizione per un intervento.[^230]
 
-<sup>2ter</sup> Gli importi forfettari non fatturati per il servizio notturno possono essere utilizzati e computati anche per il giorno. Per il computo durante il giorno, gli importi forfettari per il servizio notturno sono convertiti in ore dividendoli per la tariffa oraria di cui all’articolo 39*f* capoverso 1.[^229]
+<sup>2ter</sup> Gli importi forfettari non fatturati per il servizio notturno possono essere utilizzati e computati anche per il giorno. Per il computo durante il giorno, gli importi forfettari per il servizio notturno sono convertiti in ore dividendoli per la tariffa oraria di cui all’articolo 39*f* capoverso 1.[^231]
 
 <sup>3</sup> L’importo della fattura mensile può superare l’importo mensile del contributo per l’assistenza al massimo del 50 per cento, a condizione che non sia superato l’importo annuo di cui all’articolo 39*g* capoverso 2.
 
 <sup>4</sup> Durante una fase acuta certificata da un medico, gli assicurati con una grande invalidità di grado lieve possono fatturare per al massimo tre mesi consecutivi un importo che supera di oltre il 50 per cento l’importo mensile del contributo per l’assistenza. I limiti massimi di ore mensili di cui all’articolo 39*e* capoverso 2 non possono essere superati.
 
-###### Art. 39j[^230] Consulenza
+###### Art. 39j[^232] Consulenza
 
 <sup>1</sup> L’ufficio AI fornisce agli assicurati consulenza sul contributo per l’assistenza di cui agli articoli 42<sup>quater</sup>–42<sup>octies</sup> LAI. Può delegare l’incarico a terzi di sua scelta o proposti dall’assicurato.
 
-<sup>2</sup> Se la consulenza è fornita da terzi, l’ufficio AI può accordare ogni tre anni prestazioni per un importo massimo di 1500 franchi. Dopo la richiesta di un contributo per l’assistenza e prima della sua concessione, l’importo delle prestazioni non può superare i 700 franchi.[^231]
+<sup>2</sup> Se la consulenza è fornita da terzi, l’ufficio AI può accordare ogni tre anni prestazioni per un importo massimo di 1500 franchi. Dopo la richiesta di un contributo per l’assistenza e prima della sua concessione, l’importo delle prestazioni non può superare i 700 franchi.[^233]
 
-<sup>3</sup> Il contributo massimo per prestazioni di consulenza fornite da terzi ammonta a 75 franchi all’ora.[^232]
+<sup>3</sup> Il contributo massimo per prestazioni di consulenza fornite da terzi ammonta a 75 franchi all’ora.[^234]
 
-## F.[^233] Rapporto con l’assicurazione contro gli infortuni e l’assicurazione militare[^234]
+## F.[^235] Rapporto con l’assicurazione contro gli infortuni e l’assicurazione militare[^236]
 
-###### Art. 39k [^235]
+###### Art. 39k [^237]
 
-<sup>1</sup> Se l’assicurato ha diritto a un assegno per grandi invalidi dell’AI e può in seguito pretendere un assegno per grandi invalidi dell’assicurazione contro gli infortuni, la cassa di compensazione versa l’assegno per grandi invalidi dell’AI all’assicuratore contro gli infortuni tenuto a prestazioni. Gli assegni per grandi invalidi per gli assicurati minorenni sono versati dall’Ufficio centrale di compensazione.[^236]
+<sup>1</sup> Se l’assicurato ha diritto a un assegno per grandi invalidi dell’AI e può in seguito pretendere un assegno per grandi invalidi dell’assicurazione contro gli infortuni, la cassa di compensazione versa l’assegno per grandi invalidi dell’AI all’assicuratore contro gli infortuni tenuto a prestazioni. Gli assegni per grandi invalidi per gli assicurati minorenni sono versati dall’Ufficio centrale di compensazione.[^238]
 
-<sup>2</sup> Se l’assicurato ha diritto a un assegno per grandi invalidi dell’assicurazione contro gli infortuni e il suo ammontare è in seguito maggiorato per cause estranee a infortunio, la cassa di compensazione versa all’assicuratore contro gli infortuni, tenuto a prestazioni, l’importo dell’assegno per grandi invalidi che l’AI avrebbe dovuto pagare all’assicurato se non si fosse infortunato. Gli assegni per grandi invalidi per gli assicurati minorenni sono versati dall’Ufficio centrale di compensazione.[^237]
+<sup>2</sup> Se l’assicurato ha diritto a un assegno per grandi invalidi dell’assicurazione contro gli infortuni e il suo ammontare è in seguito maggiorato per cause estranee a infortunio, la cassa di compensazione versa all’assicuratore contro gli infortuni, tenuto a prestazioni, l’importo dell’assegno per grandi invalidi che l’AI avrebbe dovuto pagare all’assicurato se non si fosse infortunato. Gli assegni per grandi invalidi per gli assicurati minorenni sono versati dall’Ufficio centrale di compensazione.[^239]
 
 <sup>3</sup> Non ha diritto all’indennità giornaliera dell’AI l’assicurato al beneficio d’indennità giornaliera o di rendita dell’assicurazione militare durante l’esecuzione di provvedimenti d’integrazione.
 
-###### Art. 39<sup>ter</sup>[^238]
+###### Art. 39<sup>ter</sup>[^240]
 
 # Capo quarto: L’organizzazione
 
-## A.[^239] Gli uffici AI
+## A.[^241] Gli uffici AI
 
 ### I. Competenza
 
@@ -1221,17 +1223,17 @@ L’importo annuo del contributo per l’assistenza ammonta a:
 Per la ricezione e l’esame delle richieste è competente:
 
 - a. l’ufficio AI nel cui campo d’attività gli assicurati hanno il loro domicilio;
-- b.[^240] l’ufficio AI per gli assicurati residenti all’estero, fatti salvi i capoversi 2 e 2<sup>bis</sup>, se gli assicurati sono domiciliati all’estero.
+- b.[^242] l’ufficio AI per gli assicurati residenti all’estero, fatti salvi i capoversi 2 e 2<sup>bis</sup>, se gli assicurati sono domiciliati all’estero.
 
 <sup>2</sup> Per la ricezione e l’esame delle richieste dei frontalieri è competente l’ufficio AI nel cui campo d’attività essi esercitano un’attività lucrativa. Questa regola si applica anche ai vecchi frontalieri, a condizione che al momento della richiesta il loro domicilio abituale si trovi ancora nella zona di frontiera e il danno alla salute risalga all’epoca della loro attività frontaliera. L’ufficio AI per gli assicurati residenti all’estero notifica le decisioni.
 
-<sup>2bis</sup> Per gli assicurati domiciliati all’estero ma che dimorano abitualmente in Svizzera (art. 13 cpv. 2 LPGA), la ricezione e l’esame delle richieste sono di competenza dell’ufficio AI nel cui campo d’attività gli assicurati hanno la loro dimora abituale. Se, durante la procedura, un assicurato cessa di avere la sua dimora abituale in Svizzera, la competenza passa all’ufficio AI per gli assicurati residenti all’estero.[^241]
+<sup>2bis</sup> Per gli assicurati domiciliati all’estero ma che dimorano abitualmente in Svizzera (art. 13 cpv. 2 LPGA), la ricezione e l’esame delle richieste sono di competenza dell’ufficio AI nel cui campo d’attività gli assicurati hanno la loro dimora abituale. Se, durante la procedura, un assicurato cessa di avere la sua dimora abituale in Svizzera, la competenza passa all’ufficio AI per gli assicurati residenti all’estero.[^243]
 
-<sup>2ter</sup> Se, durante la procedura, un assicurato domiciliato all’estero trasferisce la sua dimora abituale o il suo domicilio in Svizzera, la competenza passa all’ufficio AI nel cui campo d’attività l’assicurato ha la sua dimora abituale o il suo domicilio conformemente al capoverso 1 lettera a.[^242]
+<sup>2ter</sup> Se, durante la procedura, un assicurato domiciliato all’estero trasferisce la sua dimora abituale o il suo domicilio in Svizzera, la competenza passa all’ufficio AI nel cui campo d’attività l’assicurato ha la sua dimora abituale o il suo domicilio conformemente al capoverso 1 lettera a.[^244]
 
-<sup>2quater</sup> Se, durante la procedura, un assicurato domiciliato in Svizzera trasferisce il suo domicilio all’estero, la competenza passa all’ufficio AI per gli assicurati residenti all’estero.[^243]
+<sup>2quater</sup> Se, durante la procedura, un assicurato domiciliato in Svizzera trasferisce il suo domicilio all’estero, la competenza passa all’ufficio AI per gli assicurati residenti all’estero.[^245]
 
-<sup>3</sup> L’ufficio AI competente al momento della registrazione della domanda lo rimane durante tutta la procedura, con riserva dei capoversi 2<sup>bis</sup>–2<sup>quater</sup>.[^244]
+<sup>3</sup> L’ufficio AI competente al momento della registrazione della domanda lo rimane durante tutta la procedura, con riserva dei capoversi 2<sup>bis</sup>–2<sup>quater</sup>.[^246]
 
 <sup>4</sup> In caso di conflitto di competenza, l’ UFAS designa l’ufficio AI competente.
 
@@ -1243,23 +1245,23 @@ Per la ricezione e l’esame delle richieste è competente:
 
 L’ufficio AI esegue, oltre ai compiti menzionati esplicitamente nella legge e nella presente ordinanza, anche i seguenti:
 
-- a.[^245] ricevere, esaminare e registrare le comunicazioni di cui all’articolo 3*b* LAI e le domande di cui all’articolo 29 LPGA;
-- b.[^246] ricevere le comunicazioni di cui all’articolo 77 relative al diritto alle prestazioni;
-- c.[^247] trasmettere immediatamente alla cassa di compensazione competente le comunicazioni riguardanti il diritto alle indennità giornaliere, alle rendite e agli assegni per grandi invalidi per gli assicurati maggiorenni in corso;
-- d.[^248] notificare le comunicazioni, i preavvisi e le decisioni, come pure la relativa corrispondenza;
-- e. ed f.[^249] ...
-- f<sup>bis</sup>. e f<sup>ter</sup>.[^250] ...
-- g.[^251] fornire informazioni conformemente all’articolo 27 LPGA;
+- a.[^247] ricevere, esaminare e registrare le comunicazioni di cui all’articolo 3*b* LAI e le domande di cui all’articolo 29 LPGA;
+- b.[^248] ricevere le comunicazioni di cui all’articolo 77 relative al diritto alle prestazioni;
+- c.[^249] trasmettere immediatamente alla cassa di compensazione competente le comunicazioni riguardanti il diritto alle indennità giornaliere, alle rendite e agli assegni per grandi invalidi per gli assicurati maggiorenni in corso;
+- d.[^250] notificare le comunicazioni, i preavvisi e le decisioni, come pure la relativa corrispondenza;
+- e. ed f.[^251] ...
+- f<sup>bis</sup>. e f<sup>ter</sup>.[^252] ...
+- g.[^253] fornire informazioni conformemente all’articolo 27 LPGA;
 - h. conservare gli incarti AI;
-- i.[^252] prendere posizione in caso di ricorso e interporre i ricorsi al Tribunale federale;
-- k.[^253] valutare il grado d’invalidità delle persone che chiedono una prestazione complementare secondo l’articolo 4 capoverso 1 lettera d della legge federale del 6 ottobre 2006[^254] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
-- l.[^255] ...
+- i.[^254] prendere posizione in caso di ricorso e interporre i ricorsi al Tribunale federale;
+- k.[^255] valutare il grado d’invalidità delle persone che chiedono una prestazione complementare secondo l’articolo 4 capoverso 1 lettera d della legge federale del 6 ottobre 2006[^256] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
+- l.[^257] ...
 
-<sup>2</sup> ...[^256]
+<sup>2</sup> ...[^258]
 
-<sup>3</sup> ...[^257]
+<sup>3</sup> ...[^259]
 
-###### Art. 41a[^258] Gestione dei casi
+###### Art. 41a[^260] Gestione dei casi
 
 <sup>1</sup> Nell’esecuzione dei compiti affidati loro dalla legge e dalla presente ordinanza, gli uffici AI provvedono a una gestione dei casi continua e uniforme.
 
@@ -1278,7 +1280,7 @@ La gestione dei casi comprende:
 
 <sup>5</sup> Nel singolo caso, per l’esecuzione della gestione dei casi per i provvedimenti sanitari gli uffici AI possono ricorrere a terzi idonei.
 
-###### Art. 41b[^259] Elenco pubblico dei periti incaricati
+###### Art. 41b[^261] Elenco pubblico dei periti incaricati
 
 <sup>1</sup>
 
@@ -1312,49 +1314,45 @@ La cassa di compensazione del Cantone in cui ha sede l’ufficio AI provvede al 
 
 <sup>2</sup> Il Dipartimento federale delle finanze, d’intesa con il DFI e con il Dipartimento federale degli affari esteri, emana le prescrizioni necessarie in materia d’organizzazione.
 
-## B. Casse di compensazione[^260]
+## B. Casse di compensazione[^262]
 
-###### Art. 44[^261] Competenza
+###### Art. 44[^263] Competenza
 
-Gli articoli 122–125<sup>bis</sup> OAVS[^262] si applicano per analogia per determinare la cassa di compensazione competente per calcolare e versare le rendite, le indennità giornaliere e gli assegni per grandi invalidi per gli assicurati maggiorenni.
+Gli articoli 122–125<sup>bis</sup> OAVS[^264] si applicano per analogia per determinare la cassa di compensazione competente per calcolare e versare le rendite, le indennità giornaliere e gli assegni per grandi invalidi per gli assicurati maggiorenni.
 
-###### Art. 45 Passaggio da una cassa all’altra
-
-<sup>1</sup> L’articolo 125 OAVS[^263] si applica per analogia in caso di cambiamento della cassa di compensazione competente per calcolare e versare le indennità giornaliere, le rendite e gli assegni per grandi invalidi per gli assicurati maggiorenni.[^264]
-
-<sup>2</sup> Se una rendita dell’assicurazione per l’invalidità è sostituita con una dell’assicurazione per la vecchiaia e per i superstiti, la competenza per fissare le prestazioni e notificare le decisioni passa dall’ufficio AI alla cassa di compensazione che era competente finora per versare la rendita.
+###### Art. 45[^265]
 
 ###### Art. 46 Conflitto di competenza
 
 In caso di conflitto di competenza l’UFAS designa la cassa di compensazione competente.
 
-## C. Servizi medici regionali[^265]
+## C. Servizi medici regionali[^266]
 
-###### Art. 47[^266] Regioni
+###### Art. 47[^267] Regioni
 
 <sup>1</sup> Sono istituiti da otto a dodici servizi medici regionali, ognuno dei quali copre un territorio con un numero di abitanti comparabile. In casi motivati l’UFAS può autorizzare eccezioni.
 
 <sup>2</sup> I Cantoni sottopongono all’UFAS le loro proposte per la formazione delle regioni. Quest’ultimo stabilisce le regioni.
 
-<sup>3</sup> Gli uffici AI di ciascuna regione istituiscono e gestiscono assieme i servizi medici regionali. ...[^267]
+<sup>3</sup> Gli uffici AI di ciascuna regione istituiscono e gestiscono assieme i servizi medici regionali. ...[^268]
 
-###### Art. 48[^268] Discipline
+###### Art. 48[^269] Discipline
 
 Nei servizi medici regionali sono rappresentate in particolare le discipline di medicina interna e di medicina generale, di ortopedia, di reumatologia, di pediatria e di psichiatria.
 
-###### Art. 49[^269] Compiti
+###### Art. 49[^270] Compiti
 
 <sup>1</sup> I servizi medici regionali valutano le condizioni mediche del diritto alle prestazioni. Nel quadro della loro competenza medica e delle istruzioni tecniche di portata generale dell’UFAS, essi sono liberi di scegliere i metodi d’esame idonei.
 
-<sup>1bis</sup> Nello stabilire la capacità funzionale (art. 54*a* cpv. 3 LAI) va considerata e motivata la capacità al lavoro attestata a livello medico nell’attività precedentemente svolta e nelle attività adattate, tenendo conto di tutte le risorse fisiche, psichiche e mentali nonché delle limitazioni, in termini qualitativi e quantitativi.[^270]
+<sup>1bis</sup> Nello stabilire la capacità funzionale (art. 54*a* cpv. 3 LAI) va considerata e motivata la capacità al lavoro attestata a livello medico nell’attività precedentemente svolta e nelle attività adattate, tenendo conto di tutte le risorse fisiche, psichiche e mentali nonché delle limitazioni, in termini qualitativi e quantitativi.[^271]
 
 <sup>2</sup> Se occorre, i servizi medici regionali possono eseguire direttamente esami medici sugli assicurati. Mettono per scritto i risultati degli esami.
 
 <sup>3</sup> I servizi medici regionali sono disponibili a fornire consulenza agli uffici AI della regione.
 
-## D. Vigilanza[^271]
+## D. Vigilanza[^272]
 
-###### Art. 50[^272] Vigilanza materiale
+###### Art. 50[^273] Vigilanza materiale
 
 <sup>1</sup> Nel quadro dei controlli in virtù dell’articolo 64*a* capoverso 1 lettera a LAI, l’UFAS può chiedere od ordinare agli uffici AI e ai servizi medici regionali di adottare provvedimenti al fine di procedere alla necessaria ottimizzazione.
 
@@ -1362,53 +1360,53 @@ Nei servizi medici regionali sono rappresentate in particolare le discipline di 
 
 <sup>3</sup> Dopo aver consultato gli uffici AI, l’UFAS può emanare prescrizioni sulla formazione e il perfezionamento del personale specializzato degli uffici AI e dei servizi medici regionali. Prende le misure necessarie a garantire tale formazione e tale perfezionamento.
 
-###### Art. 51[^273] Vigilanza amministrativa
+###### Art. 51[^274] Vigilanza amministrativa
 
 Nel quadro dei controlli sul rispetto dei criteri prescritti per garantire l’efficacia, la qualità e l’uniformità di cui all’articolo 64*a* capoverso 2 LAI, l’UFAS può chiedere od ordinare agli uffici AI e ai servizi medici regionali di adottare provvedimenti al fine di procedere alla necessaria ottimizzazione.
 
-###### Art. 52[^274] Convenzioni sugli obiettivi
+###### Art. 52[^275] Convenzioni sugli obiettivi
 
-<sup>1</sup> Per garantire l’efficacia, la qualità e l’uniformità dell’adempimento dei compiti di cui agli articoli 54*a* capoverso 1 e 57 LAI, l’UFAS conclude con ogni ufficio AI cantonale una convenzione sugli obiettivi. La convenzione precisa in particolare l’efficacia e la qualità da raggiungere, nonché le modalità del rendiconto.[^275]
+<sup>1</sup> Per garantire l’efficacia, la qualità e l’uniformità dell’adempimento dei compiti di cui agli articoli 54*a* capoverso 1 e 57 LAI, l’UFAS conclude con ogni ufficio AI cantonale una convenzione sugli obiettivi. La convenzione precisa in particolare l’efficacia e la qualità da raggiungere, nonché le modalità del rendiconto.[^276]
 
 <sup>2</sup> Se un ufficio AI cantonale rifiuta di firmare la convenzione sugli obiettivi, l’UFAS emana istruzioni per garantire l’efficacia, la qualità e l’uniformità dell’adempimento dei compiti.
 
 <sup>3</sup> L’UFAS mette a disposizione degli uffici AI cantonali gli indicatori necessari per raggiungere gli obiettivi.
 
-###### Art. 53[^276] Vigilanza finanziaria
+###### Art. 53[^277] Vigilanza finanziaria
 
-<sup>1</sup> L’UFAS esercita la vigilanza finanziaria sugli uffici AI cantonali.[^277]
+<sup>1</sup> L’UFAS esercita la vigilanza finanziaria sugli uffici AI cantonali.[^278]
 
-<sup>2</sup> Gli uffici AI devono sottoporre all’UFAS per approvazione, secondo le direttive di quest’ultimo, le spese d’esercizio e gli investimenti mediante il preventivo, il piano finanziario per i tre anni successivi e il conto annuale. L’UFAS può esigere dagli uffici AI e dalle casse di compensazione ulteriori documenti necessari per l’esercizio della vigilanza.[^278]
+<sup>2</sup> Gli uffici AI devono sottoporre all’UFAS per approvazione, secondo le direttive di quest’ultimo, le spese d’esercizio e gli investimenti mediante il preventivo, il piano finanziario per i tre anni successivi e il conto annuale. L’UFAS può esigere dagli uffici AI e dalle casse di compensazione ulteriori documenti necessari per l’esercizio della vigilanza.[^279]
 
 <sup>3</sup> Alla vigilanza finanziaria sull’ufficio AI per gli assicurati residenti all’estero si applica l’articolo 43 capoverso 2.
 
-###### Art. 54[^279] Contabilità e revisione
+###### Art. 54[^280] Contabilità e revisione
 
 <sup>1</sup> La contabilità è tenuta dalla cassa di compensazione del Cantone sede dell’ufficio AI. La contabilità dell’ufficio AI per gli assicurati residenti all’estero è tenuta dalla Cassa svizzera di compensazione.
 
 <sup>2</sup> La cassa di compensazione tiene una contabilità separata per l’ufficio AI. Sono contabilizzati separatamente anche i contributi e le prestazioni dell’assicurazione, da una parte, e le spese di gestione dell’ufficio AI conformemente all’articolo 67 capoverso 1 lettera a LAI, dall’altra. L’UFAS emana istruzioni in proposito.
 
-<sup>3</sup> Gli articoli 159, 160 e 164–170 OAVS[^280] si applicano per analogia alla revisione della contabilità degli uffici AI. In deroga all’articolo 160 capoverso 2 OAVS, il controllo dell’applicazione materiale delle disposizioni legali nell’ambito dell’articolo 64*a* capoverso 1 lettera a LAI è effettuato dall’UFAS.
+<sup>3</sup> Gli articoli 159 lettere b e c nonché 160 capoversi 1 e 3–5 OAVS[^281] si applicano per analogia alla revisione della contabilità degli uffici AI.[^282]
 
-###### Art. 55[^281] Rimborso delle spese
+###### Art. 55[^283] Rimborso delle spese
 
-<sup>1</sup> L’UFAS decide sulle spese rimborsabili conformemente all’articolo 67 capoverso 1 lettera a LAI ed emana le direttive necessarie a tal fine.[^282]
+<sup>1</sup> L’UFAS decide sulle spese rimborsabili conformemente all’articolo 67 capoverso 1 lettera a LAI ed emana le direttive necessarie a tal fine.[^284]
 
 <sup>2</sup> La cassa di compensazione viene risarcita per i compiti svolti a favore dell’assicurazione per l’invalidità.
 
-**Art. 56**[^283] Locali per gli organi d’esecuzione
+**Art. 56**[^285] Locali per gli organi d’esecuzione
 
 <sup>1</sup> L’UFAS incarica il Fondo di compensazione AVS/AI/IPG (compenswiss) di acquistare, costruire o vendere, con imputazione ai conti ordinari dell’AI, i locali per gli organi d’esecuzione dell’assicurazione per l’invalidità. Questi locali fanno parte degli attivi dell’assicurazione per l’invalidità.
 
 <sup>2</sup> L’usufrutto è disciplinato in un contratto di diritto pubblico stipulato tra l’ufficio AI e compenswiss. Il contratto stabilisce almeno i dettagli relativi all’utilizzo degli immobili e l’indennità. L’UFAS disciplina i dettagli dell’usufrutto necessari e approva i contratti.
 
-###### Art. 57[^284] Spese di amministrazione delle casse di compensazione
+###### Art. 57[^286] Spese di amministrazione delle casse di compensazione
 
 <sup>1</sup> Le casse di compensazione riscuotono i contributi per le spese d’amministrazione presso i datori di lavoro, gli assicurati che esercitano un’attività lucrativa indipendente e quelli senza attività lucrativa; si applicano le stesse aliquote dell’assicurazione per la vecchiaia e per i superstiti.
 
 <sup>2</sup> Il DFI stabilisce eventuali sussidi del Fondo di compensazione per coprire le spese d’amministrazione delle casse di compensazione.
 
-###### Art. 58 a 64[^285]
+###### Art. 58 a 64[^287]
 
 # Capo quinto: La procedura
 
@@ -1416,21 +1414,21 @@ Nel quadro dei controlli sul rispetto dei criteri prescritti per garantire l’e
 
 ###### Art. 65 Modulo di richiesta e allegati
 
-<sup>1</sup> Chiunque fa valere un diritto a prestazioni dell’assicurazione deve servirsi del modulo ufficiale di richiesta.[^286]
+<sup>1</sup> Chiunque fa valere un diritto a prestazioni dell’assicurazione deve servirsi del modulo ufficiale di richiesta.[^288]
 
 <sup>2</sup> Il modulo può essere ottenuto gratuitamente presso gli uffici designati dall’UFAS.
 
-<sup>3</sup> L’assicurato deve corredare la richiesta del certificato di assicurazione e, se è il caso, di quello della moglie, degli eventuali libretti delle marche e di una carta d’identità.[^287]
+<sup>3</sup> L’assicurato deve corredare la richiesta del certificato di assicurazione e, se è il caso, di quello della moglie, degli eventuali libretti delle marche e di una carta d’identità.[^289]
 
-###### Art. 66[^288] Legittimazione
+###### Art. 66[^290] Legittimazione
 
 <sup>1</sup> Sono legittimati a far valere il diritto alle prestazioni l’assicurato, il suo rappresentante legale e le autorità o i terzi che lo assistono regolarmente o ne hanno durevole cura.
 
-<sup>1bis</sup> Se non esercita direttamente il diritto alle prestazioni, l’assicurato deve autorizzare le persone e i servizi menzionati all’articolo 6*a* LAI a fornire agli organi dell’assicurazione per l’invalidità tutte le informazioni necessarie e a mettere a loro disposizione tutti i documenti necessari per accertare il diritto alle prestazioni e il diritto al regresso.[^289]
+<sup>1bis</sup> Se non esercita direttamente il diritto alle prestazioni, l’assicurato deve autorizzare le persone e i servizi menzionati all’articolo 6*a* LAI a fornire agli organi dell’assicurazione per l’invalidità tutte le informazioni necessarie e a mettere a loro disposizione tutti i documenti necessari per accertare il diritto alle prestazioni e il diritto al regresso.[^291]
 
-<sup>2</sup> Se l’assicurato è incapace di discernimento, il suo rappresentante legale accorda l’autorizzazione di cui all’articolo 6*a* LAI firmando la comunicazione.[^290]
+<sup>2</sup> Se l’assicurato è incapace di discernimento, il suo rappresentante legale accorda l’autorizzazione di cui all’articolo 6*a* LAI firmando la comunicazione.[^292]
 
-###### Art. 67[^291] Presentazione
+###### Art. 67[^293] Presentazione
 
 <sup>1</sup> La richiesta dev’essere presentata all’ufficio AI competente giusta l’articolo 40.
 
@@ -1438,47 +1436,47 @@ Nel quadro dei controlli sul rispetto dei criteri prescritti per garantire l’e
 
 <sup>3</sup> La richiesta può essere presentata a un servizio sociale dell’aiuto pubblico o privato agli invalidi, a destinazione dell’ufficio AI.
 
-###### Art. 68[^292] Pubblicazioni
+###### Art. 68[^294] Pubblicazioni
 
 Gli uffici AI cantonali e comuni, in collaborazione con le casse di compensazione cantonali, devono, mediante pubblicazioni, almeno annuali, richiamare l’attenzione sulle prestazioni dell’assicurazione, le condizioni per ottenerle e il modo di chiederle.
 
 ## B. L’istruttoria
 
-###### Art. 69[^293] In generale
+###### Art. 69[^295] In generale
 
 <sup>1</sup> L’ufficio AI esamina le condizioni assicurative, se necessario in collaborazione con la cassa di compensazione competente giusta l’articolo 44.
 
-<sup>2</sup> Se tali condizioni sono adempite, l’ufficio AI procura gli atti necessari, in particolare circa lo stato di salute, l’attività, la capacità di lavoro e l’idoneità all’integrazione. A tale scopo possono essere domandati rapporti e informazioni, ordinate perizie, eseguiti sopralluoghi e consultati specialisti dell’aiuto pubblico o privato agli invalidi. ...[^294]
+<sup>2</sup> Se tali condizioni sono adempite, l’ufficio AI procura gli atti necessari, in particolare circa lo stato di salute, l’attività, la capacità di lavoro e l’idoneità all’integrazione. A tale scopo possono essere domandati rapporti e informazioni, ordinate perizie, eseguiti sopralluoghi e consultati specialisti dell’aiuto pubblico o privato agli invalidi. ...[^296]
 
-<sup>3</sup> Gli uffici AI possono convocare gli assicurati per un colloquio. La data del colloquio deve essere comunicata loro entro un termine adeguato.[^295]
+<sup>3</sup> Gli uffici AI possono convocare gli assicurati per un colloquio. La data del colloquio deve essere comunicata loro entro un termine adeguato.[^297]
 
-<sup>4</sup> ...[^296]
+<sup>4</sup> ...[^298]
 
-###### Art. 70[^297]
+###### Art. 70[^299]
 
-###### Art. 71[^298]
+###### Art. 71[^300]
 
-###### Art. 72[^299]
+###### Art. 72[^301]
 
-###### Art. 72<sup>bis</sup>[^300] Perizie mediche bidisciplinari e pluridisciplinari[^301]
+###### Art. 72<sup>bis</sup>[^302] Perizie mediche bidisciplinari e pluridisciplinari[^303]
 
 <sup>1</sup> Le perizie che interessano tre o più discipline mediche sono eseguite da un centro peritale con cui l’UFAS ha concluso una convenzione.
 
-<sup>1bis</sup> Le perizie che interessano due discipline mediche devono essere eseguite da un centro peritale o da una coppia di periti con cui l’UFAS ha concluso una convenzione.[^302]
+<sup>1bis</sup> Le perizie che interessano due discipline mediche devono essere eseguite da un centro peritale o da una coppia di periti con cui l’UFAS ha concluso una convenzione.[^304]
 
 <sup>2</sup> I mandati sono attribuiti con metodo aleatorio.
 
-###### Art. 72<sup>ter</sup>[^303] Tariffazione
+###### Art. 72<sup>ter</sup>[^305] Tariffazione
 
 Gli uffici AI possono concludere con i fornitori di prestazioni convenzioni per il rimborso delle spese dei provvedimenti d’accertamento di cui all’articolo 43 LPGA, se non è stata conclusa alcuna convenzione tariffale superiore. È applicabile l’articolo 24<sup>sexies</sup>.
 
-###### Art. 73[^304]
+###### Art. 73[^306]
 
-## C. Determinazione delle prestazioni[^305]
+## C. Determinazione delle prestazioni[^307]
 
-###### Art. 73<sup>bis</sup>[^306] Oggetto e notifica del preavviso
+###### Art. 73<sup>bis</sup>[^308] Oggetto e notifica del preavviso
 
-<sup>1</sup> Il preavviso di cui all’articolo 57*a* LAI concerne unicamente questioni che secondo l’articolo 57 capoverso 1 lettere d e f–i LAI rientrano nei compiti degli uffici AI.[^307]
+<sup>1</sup> Il preavviso di cui all’articolo 57*a* LAI concerne unicamente questioni che secondo l’articolo 57 capoverso 1 lettere d e f–i LAI rientrano nei compiti degli uffici AI.[^309]
 
 <sup>2</sup>
 
@@ -1488,12 +1486,12 @@ Il preavviso è notificato segnatamente:
 - b. alle autorità o ai terzi che hanno fatto valere il diritto alle prestazioni o ai quali va pagata la prestazione in denaro;
 - c. alla cassa di compensazione competente, se si tratta di una decisione riguardante una rendita, un’indennità giornaliera o un assegno per grandi invalidi per gli assicurati maggiorenni;
 - d. al competente assicuratore contro gli infortuni o all’assicurazione militare, se sono tenuti a versare prestazioni;
-- e. [^308] al competente assicuratore-malattie secondo gli articoli 2 e 3 della legge del 26 settembre 2014[^309] sulla vigilanza sull’assicurazione malattie (assicuratore-malattie ai sensi della LVAMal), se è tenuto a versare prestazioni;
+- e. [^310] al competente assicuratore-malattie secondo gli articoli 2 e 3 della legge del 26 settembre 2014[^311] sulla vigilanza sull’assicurazione malattie (assicuratore-malattie ai sensi della LVAMal), se è tenuto a versare prestazioni;
 - f. al competente istituto della previdenza professionale, se è tenuto a versare prestazioni secondo gli articoli 66 capoverso 2 e 70 LPGA. Ove la competenza non sia definita, la decisione sarà notificata all’ultimo istituto a cui la persona assicurata era stata affiliata o all’istituto presso il quale sono stati annunciati diritti a prestazioni.
 
-###### Art. 73<sup>ter</sup>[^310] Procedura di preavviso
+###### Art. 73<sup>ter</sup>[^312] Procedura di preavviso
 
-<sup>1</sup> ...[^311]
+<sup>1</sup> ...[^313]
 
 <sup>2</sup> L’assicurato può presentare le sue obiezioni all’ufficio AI per scritto oppure oralmente. Se le obiezioni sono presentate oralmente, l’ufficio AI redige un verbale sommario che deve essere firmato dall’assicurato.
 
@@ -1501,77 +1499,77 @@ Il preavviso è notificato segnatamente:
 
 <sup>4</sup> L’audizione dell’assicurato non conferisce il diritto né a un’indennità giornaliera né al rimborso delle spese di viaggio.
 
-###### Art. 74[^312] Deliberazione dell’ufficio AI
+###### Art. 74[^314] Deliberazione dell’ufficio AI
 
 <sup>1</sup> Terminata l’istruttoria, l’ufficio AI si pronuncia sulla richiesta di prestazioni.
 
-<sup>2</sup> La motivazione della deliberazione tiene conto delle obiezioni formulate dalle parti sul preavviso, in quanto siano rilevanti per la deliberazione.[^313]
+<sup>2</sup> La motivazione della deliberazione tiene conto delle obiezioni formulate dalle parti sul preavviso, in quanto siano rilevanti per la deliberazione.[^315]
 
-###### Art. 74<sup>bis</sup>[^314]
+###### Art. 74<sup>bis</sup>[^316]
 
-###### Art. 74<sup>ter</sup>[^315] Assegnazione delle prestazioni senza decisione
+###### Art. 74<sup>ter</sup>[^317] Assegnazione delle prestazioni senza decisione
 
-Se le condizioni per l’assegnazione di una prestazione sono manifestamente adempiute e tutte le richieste dell’assicurato sono accolte, le seguenti prestazioni possono essere accordate o protratte senza la notificazione di un preavviso o di una decisione (art. 58 LAI):[^316]
+Se le condizioni per l’assegnazione di una prestazione sono manifestamente adempiute e tutte le richieste dell’assicurato sono accolte, le seguenti prestazioni possono essere accordate o protratte senza la notificazione di un preavviso o di una decisione (art. 58 LAI):[^318]
 
 - a. provvedimenti sanitari;
-- a<sup>bis</sup>.[^317] i provvedimenti di reinserimento per preparare all’integrazione professionale;
+- a<sup>bis</sup>.[^319] i provvedimenti di reinserimento per preparare all’integrazione professionale;
 - b. provvedimenti d’ordine professionale;
-- c.[^318] ...
+- c.[^320] ...
 - d. mezzi ausiliari;
 - e. rimborso delle spese di viaggio;
 - f. rendite e assegni per grandi invalidi in seguito a una revisione effettuata d’ufficio, a condizione che non sia stata constatata alcuna modificazione della situazione atta a influenzare il diritto alle prestazioni;
-- g.[^319] prestazione transitoria.
+- g.[^321] prestazione transitoria.
 
-###### Art. 74<sup>quater</sup>[^320] Comunicazione delle deliberazioni
+###### Art. 74<sup>quater</sup>[^322] Comunicazione delle deliberazioni
 
 <sup>1</sup> L’ufficio AI comunica per iscritto all’assicurato la deliberazione emanata giusta articolo 74<sup>ter</sup> e gli segnala che, in caso di contestazione, può chiedere la notificazione di una decisione.
 
-<sup>2</sup> Comunica inoltre la decisione relativa alla prestazione transitoria di cui all’articolo 74<sup>ter</sup> lettera g all’istituto di previdenza tenuto a versare prestazioni e al competente organo esecutivo dell’assicurazione contro la disoccupazione. L’istituto di previdenza tenuto a versare prestazioni ha il diritto di chiedere la notificazione di una decisione.[^321]
+<sup>2</sup> Comunica inoltre la decisione relativa alla prestazione transitoria di cui all’articolo 74<sup>ter</sup> lettera g all’istituto di previdenza tenuto a versare prestazioni e al competente organo esecutivo dell’assicurazione contro la disoccupazione. L’istituto di previdenza tenuto a versare prestazioni ha il diritto di chiedere la notificazione di una decisione.[^323]
 
-###### Art. 75[^322]
+###### Art. 75[^324]
 
-###### Art. 76[^323] Notificazione della decisione
+###### Art. 76[^325] Notificazione della decisione
 
 <sup>1</sup>
 
-La decisione è notificata segnatamente:[^324]
+La decisione è notificata segnatamente:[^326]
 
-- a.[^325] alle persone, agli istituti e agli assicuratori ai quali è stato notificato il preavviso;
-- b. e c. ...[^326]
-- d.[^327] all’Ufficio centrale di compensazione, se non si tratta di decisioni riguardanti rendite o assegni per grandi invalidi per gli assicurati maggiorenni;
-- e.[^328] ...
+- a.[^327] alle persone, agli istituti e agli assicuratori ai quali è stato notificato il preavviso;
+- b. e c. ...[^328]
+- d.[^329] all’Ufficio centrale di compensazione, se non si tratta di decisioni riguardanti rendite o assegni per grandi invalidi per gli assicurati maggiorenni;
+- e.[^330] ...
 - f. agli agenti esecutori;
-- g.[^329] ai medici o ai centri medici d’accertamento che, senza essere agenti esecutori, hanno steso una perizia per incarico dell’assicurazione;
-- h.[^330] ...
-- i.[^331] ...
+- g.[^331] ai medici o ai centri medici d’accertamento che, senza essere agenti esecutori, hanno steso una perizia per incarico dell’assicurazione;
+- h.[^332] ...
+- i.[^333] ...
 
-<sup>2</sup> Se si tratta di una decisione di rendita o di assegno per grandi invalidi per gli assicurati maggiorenni, l’articolo 70 OAVS[^332] si applica per analogia.[^333]
+<sup>2</sup> Se si tratta di una decisione di rendita o di assegno per grandi invalidi per gli assicurati maggiorenni, l’articolo 70 OAVS[^334] si applica per analogia.[^335]
 
-###### Art. 77[^334] Obbligo d’informare
+###### Art. 77[^336] Obbligo d’informare
 
 L’avente diritto, il suo rappresentante legale, le autorità o i terzi cui è versata la prestazione devono comunicare immediatamente all’ufficio AI ogni cambiamento rilevante per la determinazione del diritto alle prestazioni, in particolare ogni cambiamento dello stato di salute, della capacità al guadagno o al lavoro, dello stato di grande invalidità, del bisogno di assistenza o di aiuto dovuto all’invalidità, del luogo di residenza determinante per stabilire l’importo dell’assegno per grandi invalidi e del contributo per l’assistenza e delle condizioni personali ed eventualmente economiche dell’assicurato.
 
-## D. Pagamento delle prestazioni[^335]
+## D. Pagamento delle prestazioni[^337]
 
 ### I. Provvedimenti d’integrazione, d’accertamento e spese di viaggio
 
-###### Art. 78[^336] Pagamento
+###### Art. 78[^338] Pagamento
 
-<sup>1</sup> L’assicurazione assume, nei limiti della garanzia delle spese dell’ufficio AI, le spese dei provvedimenti d’integrazione preventivamente stabiliti da quest’ufficio. Essa si addossa, inoltre, alle condizioni stabilite dall’articolo 10 capoverso 2 LAI, le spese dei provvedimenti integrativi già attuati.[^337]
+<sup>1</sup> L’assicurazione assume, nei limiti della garanzia delle spese dell’ufficio AI, le spese dei provvedimenti d’integrazione preventivamente stabiliti da quest’ufficio. Essa si addossa, inoltre, alle condizioni stabilite dall’articolo 10 capoverso 2 LAI, le spese dei provvedimenti integrativi già attuati.[^339]
 
-<sup>2</sup> ...[^338]
+<sup>2</sup> ...[^340]
 
-<sup>3</sup> ...[^339]
+<sup>3</sup> ...[^341]
 
-<sup>4</sup> Le spese dei provvedimenti d’integrazione come pure quelle d’accertamento e di viaggio sono pagate dall’Ufficio centrale di compensazione. È fatto salvo l’articolo 79<sup>bis</sup>.[^340]
+<sup>4</sup> Le spese dei provvedimenti d’integrazione come pure quelle d’accertamento e di viaggio sono pagate dall’Ufficio centrale di compensazione. È fatto salvo l’articolo 79<sup>bis</sup>.[^342]
 
 <sup>5</sup> Di regola, il pagamento è fatto all’agente che ha attuato i provvedimenti o ha eseguito l’accertamento.
 
 <sup>6</sup> Se il pagamento è fatto all’assicurato o al suo rappresentante legale e si presume che la somma pagata non sia utilizzata allo scopo previsto, l’assicurazione prenderà i provvedimenti intesi a garantirne l’adeguato impiego.
 
-<sup>7</sup> Le fatture degli organi d’esecuzione e delle persone in contatto permanente con l’assicurazione sono pagate tramite girata sul conto postale o sul conto bancario.[^341]
+<sup>7</sup> Le fatture degli organi d’esecuzione e delle persone in contatto permanente con l’assicurazione sono pagate tramite girata sul conto postale o sul conto bancario.[^343]
 
-###### Art. 79[^342] Presentazione delle fatture
+###### Art. 79[^344] Presentazione delle fatture
 
 <sup>1</sup>
 
@@ -1580,19 +1578,19 @@ I fornitori di prestazioni possono inviare le fatture concernenti le spese di cu
 - a. all’Ufficio centrale di compensazione mediante trasmissione elettronica di dati; o
 - b. all’ufficio AI competente che trasmette in seguito le fatture all’Ufficio centrale di compensazione.
 
-<sup>2</sup> L’ufficio AI e, se occorre, il servizio medico regionale verificano se le fatture sono giustificate e l’Ufficio centrale di compensazione verifica la loro concordanza con eventuali convenzioni. L’Ufficio centrale di compensazione effettua il pagamento delle fatture.[^343]
+<sup>2</sup> L’ufficio AI e, se occorre, il servizio medico regionale verificano se le fatture sono giustificate e l’Ufficio centrale di compensazione verifica la loro concordanza con eventuali convenzioni. L’Ufficio centrale di compensazione effettua il pagamento delle fatture.[^345]
 
 <sup>3</sup> I dati necessari alla verifica delle fatture sono trasmessi elettronicamente dall’ufficio AI all’Ufficio centrale di compensazione o dall’Ufficio centrale di compensazione all’ufficio AI.
 
 <sup>4</sup> Se una fattura è contestata o se dev’essere fatta valere una richiesta di restituzione, l’ufficio AI emana le necessarie decisioni.
 
-<sup>5</sup> L’UFAS emana direttive in merito alla presentazione delle fatture secondo l’articolo 27<sup>ter</sup> LAI nonché alla trasmissione, alla verifica e al pagamento delle medesime.[^344]
+<sup>5</sup> L’UFAS emana direttive in merito alla presentazione delle fatture secondo l’articolo 27<sup>ter</sup> LAI nonché alla trasmissione, alla verifica e al pagamento delle medesime.[^346]
 
-###### Art. 79<sup>bis</sup>[^345] Regolazione particolare della competenza
+###### Art. 79<sup>bis</sup>[^347] Regolazione particolare della competenza
 
 L’UFAS può affidare agli uffici AI la verificazione della conformità ad eventuali convenzioni e il rimborso delle spese per determinate prestazioni.
 
-###### Art. 79<sup>ter</sup>[^346] Disposizioni generali per la fatturazione dei provvedimenti sanitari
+###### Art. 79<sup>ter</sup>[^348] Disposizioni generali per la fatturazione dei provvedimenti sanitari
 
 <sup>1</sup>
 
@@ -1602,7 +1600,7 @@ I fornitori di prestazioni devono fornire nelle loro fatture tutte le indicazion
 - b. le prestazioni fornite, dettagliate secondo la tariffa determinante e le relative posizioni tariffali;
 - c. le diagnosi e le procedure necessarie al calcolo della tariffa applicabile;
 - d. il numero e la data della decisione o della comunicazione;
-- e.[^347] il numero AVS dell’assicurato;
+- e.[^349] il numero AVS dell’assicurato;
 - f. in caso di cure ospedaliere, le quote a carico del Cantone e dell’assicurazione per l’invalidità.
 
 <sup>2</sup> Il fornitore di prestazioni emette due fatture separate per le prestazioni a carico dell’assicurazione per l’invalidità e per le altre prestazioni.
@@ -1611,21 +1609,21 @@ I fornitori di prestazioni devono fornire nelle loro fatture tutte le indicazion
 
 <sup>4</sup> Il fornitore di prestazioni fa pervenire all’assicurato una copia della fattura. Questa può essere inviata in formato cartaceo o per via elettronica.
 
-###### Art. 79<sup>quater</sup>[^348] Fatturazione nel caso di un modello di rimunerazione di tipo DRG
+###### Art. 79<sup>quater</sup>[^350] Fatturazione nel caso di un modello di rimunerazione di tipo DRG
 
-<sup>1</sup> Nel caso di un modello di rimunerazione di tipo DRG (*Diagnosis Related Groups*) il fornitore di prestazioni deve fornire un numero d’identificazione unico per gli insiemi di dati con le indicazioni amministrative e mediche ai sensi dell’articolo 79<sup>ter</sup>. La struttura dell’insieme dei dati deve rispettare la struttura uniforme valida in tutta la Svizzera stabilita dal DFI secondo l’articolo 59*a* capoverso 1 OAMal[^349].
+<sup>1</sup> Nel caso di un modello di rimunerazione di tipo DRG (*Diagnosis Related Groups*) il fornitore di prestazioni deve fornire un numero d’identificazione unico per gli insiemi di dati con le indicazioni amministrative e mediche ai sensi dell’articolo 79<sup>ter</sup>. La struttura dell’insieme dei dati deve rispettare la struttura uniforme valida in tutta la Svizzera stabilita dal DFI secondo l’articolo 59*a* capoverso 1 OAMal[^351].
 
-<sup>2</sup> Le diagnosi e le procedure ai sensi dell’articolo 79<sup>ter</sup> capoverso 1 devono essere codificate conformemente alle classificazioni menzionate per la statistica medica degli stabilimenti ospedalieri alla cifra 62 dell’allegato dell’ordinanza del 30 giugno 1993[^350] sulle rilevazioni statistiche.
+<sup>2</sup> Le diagnosi e le procedure ai sensi dell’articolo 79<sup>ter</sup> capoverso 1 devono essere codificate conformemente alle classificazioni menzionate per la statistica medica degli stabilimenti ospedalieri alla cifra 62 dell’allegato dell’ordinanza del 30 giugno 1993[^352] sulle rilevazioni statistiche.
 
 <sup>3</sup> Il fornitore di prestazioni trasmette contemporaneamente alla fattura gli insiemi di dati con le indicazioni amministrative e mediche secondo l’articolo 79<sup>ter</sup> capoverso 1 all’assicurazione per l’invalidità.
 
 <sup>4</sup> L’ufficio AI determina per quali fatture è necessario un esame più approfondito.
 
-###### Art. 79<sup>quinquies</sup>[^351] Fatturazione nel settore ambulatoriale e nel settore della riabilitazione medica
+###### Art. 79<sup>quinquies</sup>[^353] Fatturazione nel settore ambulatoriale e nel settore della riabilitazione medica
 
-Per il settore ambulatoriale e il settore della riabilitazione medica è applicabile l’articolo 59*a*<sup>bis</sup> OAMal[^352].
+Per il settore ambulatoriale e il settore della riabilitazione medica è applicabile l’articolo 59*a*<sup>bis</sup> OAMal[^354].
 
-###### Art. 79<sup>sexies</sup>[^353] Fatturazione dei provvedimenti di reinserimento per preparare all’integrazione professionale, dei provvedimenti professionali e degli accertamenti
+###### Art. 79<sup>sexies</sup>[^355] Fatturazione dei provvedimenti di reinserimento per preparare all’integrazione professionale, dei provvedimenti professionali e degli accertamenti
 
 <sup>1</sup> I fornitori di provvedimenti secondo gli articoli 14*a*–18 LAI e l’articolo 43 LPGA devono fornire nelle loro fatture tutte le indicazioni amministrative necessarie alla verifica del calcolo del rimborso e dell’economicità delle prestazioni conformemente all’articolo 27<sup>ter</sup> capoverso 1 LAI.
 
@@ -1635,62 +1633,62 @@ Per il settore ambulatoriale e il settore della riabilitazione medica è applica
 
 ###### Art. 80 Pagamento
 
-<sup>1</sup> Le casse di compensazione o i datori di lavoro pagano le indennità giornaliere mensilmente, scaduto il termine, o le compensano ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS[^354].[^355] L’UFAS può, in certi casi, affidare il pagamento delle indennità giornaliere ai centri d’integrazione.[^356]
+<sup>1</sup> Le casse di compensazione o i datori di lavoro pagano le indennità giornaliere mensilmente, scaduto il termine, o le compensano ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS[^356].[^357] L’UFAS può, in certi casi, affidare il pagamento delle indennità giornaliere ai centri d’integrazione.[^358]
 
 <sup>1bis</sup>
 
 Fatto salvo l’articolo 24<sup>quater</sup> LAI, in caso di prima formazione professionale, le indennità giornaliere sono versate:
 
 - a. al centro o all’istituzione di formazione, che le riversa all’assicurato;
-- b. direttamente all’assicurato, se svolge una formazione professionale superiore o frequenta una scuola universitaria.[^357]
+- b. direttamente all’assicurato, se svolge una formazione professionale superiore o frequenta una scuola universitaria.[^359]
 
-<sup>2</sup> Acconti possono essere pagati a domanda, se l’assicurato o i suoi congiunti abbisognano d’indennità giornaliere a scadenze più brevi.[^358]
+<sup>2</sup> Acconti possono essere pagati a domanda, se l’assicurato o i suoi congiunti abbisognano d’indennità giornaliere a scadenze più brevi.[^360]
 
-<sup>3</sup> ...[^359]
+<sup>3</sup> ...[^361]
 
-###### Art. 81[^360] Attestato
+###### Art. 81[^362] Attestato
 
-<sup>1</sup> L’istituto, o la persona, presso il quale l’assicurato è sottoposto a provvedimenti d’integrazione o a esami oppure esegue un avviamento professionale, deve attestare, su modulo ufficiale e a destinazione dell’ufficio AI, il numero di giorni che danno diritto all’indennità giornaliera o a un’indennità per spese di custodia e d’assistenza. Il periodo di attesa per il quale è dato un diritto all’indennità giornaliera è attestato dall’ufficio AI competente. Se il diritto all’indennità giornaliera dipende dal grado d’incapacità al lavoro, l’ufficio AI deve procurarsi, ove occorra, un’attestazione medica.[^361]
+<sup>1</sup> L’istituto, o la persona, presso il quale l’assicurato è sottoposto a provvedimenti d’integrazione o a esami oppure esegue un avviamento professionale, deve attestare, su modulo ufficiale e a destinazione dell’ufficio AI, il numero di giorni che danno diritto all’indennità giornaliera o a un’indennità per spese di custodia e d’assistenza. Il periodo di attesa per il quale è dato un diritto all’indennità giornaliera è attestato dall’ufficio AI competente. Se il diritto all’indennità giornaliera dipende dal grado d’incapacità al lavoro, l’ufficio AI deve procurarsi, ove occorra, un’attestazione medica.[^363]
 
 <sup>2</sup> L’attestato dev’essere rilasciato prima del termine di pagamento. Terminata l’applicazione di provvedimenti prescritti o spirato il termine per il quale è dato il diritto all’indennità giornaliera, l’attestato deve essere trasmesso senza indugio all’ufficio AI.
 
-###### Art. 81<sup>bis</sup>[^362] Conteggio dei contributi
+###### Art. 81<sup>bis</sup>[^364] Conteggio dei contributi
 
-<sup>1</sup> Gli articoli 37 e 38 dell’ordinanza del 24 novembre 2004[^363] sulle indennità per perdita di guadagno (OIPG) si applicano per analogia al computo delle indennità giornaliere quali reddito dal lavoro ai sensi dell’AVS e all’iscrizione di queste indennità nel conto individuale dell’assicurato. L’articolo 37 capoversi 1 e 2 OIPG è parimenti applicato per analogia ai centri d’integrazione cui è affidato il pagamento delle indennità giornaliere (art. 80 cpv. 1).
+<sup>1</sup> Gli articoli 37 e 38 dell’ordinanza del 24 novembre 2004[^365] sulle indennità per perdita di guadagno (OIPG) si applicano per analogia al computo delle indennità giornaliere quali reddito dal lavoro ai sensi dell’AVS e all’iscrizione di queste indennità nel conto individuale dell’assicurato. L’articolo 37 capoversi 1 e 2 OIPG è parimenti applicato per analogia ai centri d’integrazione cui è affidato il pagamento delle indennità giornaliere (art. 80 cpv. 1).
 
-<sup>2</sup> Non sono riscossi contributi sull’indennità per spese di custodia e d’assistenza.[^364]
+<sup>2</sup> Non sono riscossi contributi sull’indennità per spese di custodia e d’assistenza.[^366]
 
-### III. Rendite, assegno per grandi invalidi e contributo per l’assistenza[^365]
+### III. Rendite, assegno per grandi invalidi e contributo per l’assistenza[^367]
 
-###### Art. 82[^366] Pagamento
+###### Art. 82[^368] Pagamento
 
-<sup>1</sup> Gli articoli 71, 71<sup>ter</sup>, 72, 73 e 75 OAVS[^367] si applicano per analogia al pagamento delle rendite e degli assegni per grandi invalidi per gli assicurati maggiorenni.
+<sup>1</sup> Gli articoli 71, 71<sup>ter</sup>, 72, 73 e 75 OAVS[^369] si applicano per analogia al pagamento delle rendite e degli assegni per grandi invalidi per gli assicurati maggiorenni.
 
 <sup>2</sup> Nel caso di assicurati maggiorenni che cambiano il luogo di residenza determinante per stabilire l’importo dell’assegno per grandi invalidi, il nuovo importo è preso in considerazione a partire dal mese successivo.
 
-<sup>3</sup> Gli articoli 78 e 79 si applicano per analogia al pagamento dell’assegno per grandi invalidi per gli assicurati minorenni e del contributo per l’assistenza. L’assegno per grandi invalidi per i minorenni è fatturato trimestralmente, il contributo per l’assistenza mensilmente. [^368]
+<sup>3</sup> Gli articoli 78 e 79 si applicano per analogia al pagamento dell’assegno per grandi invalidi per gli assicurati minorenni e del contributo per l’assistenza. L’assegno per grandi invalidi per i minorenni è fatturato trimestralmente, il contributo per l’assistenza mensilmente. [^370]
 
 ###### Art. 83 Misure di garanzia
 
-<sup>1</sup> L’articolo 74 OAVS[^369] si applica per analogia alle rendite e agli assegni per grandi invalidi per gli assicurati maggiorenni.[^370]
+<sup>1</sup> L’articolo 74 OAVS[^371] si applica per analogia alle rendite e agli assegni per grandi invalidi per gli assicurati maggiorenni.[^372]
 
-<sup>2</sup> ...[^371]
+<sup>2</sup> ...[^373]
 
 ### IV. Disposizioni comuni
 
-###### Art. 84[^372]
+###### Art. 84[^374]
 
 ###### Art. 85 Ricupero e restituzione
 
-<sup>1</sup> ...[^373]
+<sup>1</sup> ...[^375]
 
-<sup>2</sup> Quando una prestazione deve essere ridotta o soppressa in seguito al riesame dei diritti dell’assicurato, la modificazione corrispondente è valida soltanto a partire dal mese seguente la nuova decisione. Per le rendite, l’assegno per grandi invalidi e il contributo per l’assistenza è applicabile l’articolo 88<sup>bis</sup> capoverso 2.[^374]
+<sup>2</sup> Quando una prestazione deve essere ridotta o soppressa in seguito al riesame dei diritti dell’assicurato, la modificazione corrispondente è valida soltanto a partire dal mese seguente la nuova decisione. Per le rendite, l’assegno per grandi invalidi e il contributo per l’assistenza è applicabile l’articolo 88<sup>bis</sup> capoverso 2.[^376]
 
-<sup>3</sup> Alla restituzione non condonata di prestazioni irrecuperabili si applica per analogia l’articolo 79<sup>bis</sup> OAVS.[^375]
+<sup>3</sup> Alla restituzione non condonata di prestazioni irrecuperabili si applica per analogia l’articolo 79<sup>bis</sup> OAVS.[^377]
 
-###### Art. 85<sup>bis</sup>[^376] Versamento dell’arretrato di una rendita a terzi che hanno effettuato anticipi
+###### Art. 85<sup>bis</sup>[^378] Versamento dell’arretrato di una rendita a terzi che hanno effettuato anticipi
 
-<sup>1</sup> I datori di lavoro, gli istituti di previdenza professionale, le assicurazioni contro le malattie, gli organismi d’assistenza pubblici o privati o le assicurazioni di responsabilità civile con sede in Svizzera che, in vista della concessione di una rendita dell’assicurazione invalidità, hanno effettuato anticipi possono esigere che si versi loro l’arretrato di questa rendita come compensazione e fino a concorrenza dei loro anticipi. È fatta salva la compensazione prevista dall’articolo 20 LAVS[^377]. Gli organismi che hanno consentito anticipi devono far valere i loro diritti per mezzo di un formulario speciale al più presto all’atto della domanda di rendita e, al più tardi, al momento della decisione dell’ufficio AI.
+<sup>1</sup> I datori di lavoro, gli istituti di previdenza professionale, le assicurazioni contro le malattie, gli organismi d’assistenza pubblici o privati o le assicurazioni di responsabilità civile con sede in Svizzera che, in vista della concessione di una rendita dell’assicurazione invalidità, hanno effettuato anticipi possono esigere che si versi loro l’arretrato di questa rendita come compensazione e fino a concorrenza dei loro anticipi. È fatta salva la compensazione prevista dall’articolo 20 LAVS[^379]. Gli organismi che hanno consentito anticipi devono far valere i loro diritti per mezzo di un formulario speciale al più presto all’atto della domanda di rendita e, al più tardi, al momento della decisione dell’ufficio AI.
 
 <sup>2</sup>
 
@@ -1701,19 +1699,19 @@ Sono considerati anticipi le prestazioni:
 
 <sup>3</sup> Gli arretrati di rendita possono essere versati all’organismo che ha effettuato anticipi fino a concorrenza di questi ultimi e per il periodo nel quale sono stati forniti.
 
-## D<sup>bis</sup>. ...[^378]
+## D<sup>bis</sup>. ...[^380]
 
-###### Art. 86[^379]
+###### Art. 86[^381]
 
-###### Art. 86<sup>bis</sup>[^380]
+###### Art. 86<sup>bis</sup>[^382]
 
-## E. Revisione della rendita, dell’assegno per grandi invalidi e del contributo per l’assistenza[^381]
+## E. Revisione della rendita, dell’assegno per grandi invalidi e del contributo per l’assistenza[^383]
 
-###### Art. 86<sup>ter</sup>[^382] Principio
+###### Art. 86<sup>ter</sup>[^384] Principio
 
 La revisione tiene conto unicamente della parte di miglioramento del reddito che non dipende dal rincaro.
 
-###### Art. 87[^383] Motivo di revisione
+###### Art. 87[^385] Motivo di revisione
 
 <sup>1</sup>
 
@@ -1728,86 +1726,86 @@ La revisione avviene d’ufficio quando:
 
 ###### Art. 88 Procedura
 
-<sup>1</sup> La procedura di revisione è avviata dall’ufficio AI che alla data dell’inoltro della domanda di revisione o di riesame è competente d’ufficio ai sensi dell’articolo 40.[^384]
+<sup>1</sup> La procedura di revisione è avviata dall’ufficio AI che alla data dell’inoltro della domanda di revisione o di riesame è competente d’ufficio ai sensi dell’articolo 40.[^386]
 
-<sup>2</sup> ...[^385]
+<sup>2</sup> ...[^387]
 
-<sup>3</sup> L’ufficio AI comunica il risultato del riesame di rendite o di assegni per grandi invalidi per gli assicurati maggiorenni alla competente cassa di compensazione. Nel caso degli assegni per grandi invalidi per assicurati minorenni e dei contributi per l’assistenza, esso comunica il risultato all’Ufficio centrale di compensazione. L’ufficio AI emana la relativa decisione se la prestazione assicurativa è modificata o se l’assicurato ha chiesto una modificazione.[^386]
+<sup>3</sup> L’ufficio AI comunica il risultato del riesame di rendite o di assegni per grandi invalidi per gli assicurati maggiorenni alla competente cassa di compensazione. Nel caso degli assegni per grandi invalidi per assicurati minorenni e dei contributi per l’assistenza, esso comunica il risultato all’Ufficio centrale di compensazione. L’ufficio AI emana la relativa decisione se la prestazione assicurativa è modificata o se l’assicurato ha chiesto una modificazione.[^388]
 
 <sup>4</sup> Sono applicabili, per analogia, gli articoli 66 e 69 a 76.
 
-###### Art. 88a[^387] Modificazione del diritto
+###### Art. 88a[^389] Modificazione del diritto
 
 <sup>1</sup> Se la capacità al guadagno dell’assicurato o la capacità di svolgere le mansioni consuete migliora oppure se la grande invalidità o il bisogno di assistenza o di aiuto dovuto all’invalidità si riduce, il cambiamento va considerato ai fini della riduzione o della soppressione del diritto a prestazioni dal momento in cui si può supporre che il miglioramento constatato perduri. Lo si deve in ogni caso tenere in considerazione allorché è durato tre mesi, senza interruzione notevole, e presumibilmente continuerà a durare.
 
 <sup>2</sup> Se la capacità al guadagno o la capacità di svolgere le mansioni consuete peggiora, se la grande invalidità si aggrava o se il bisogno di assistenza o di aiuto dovuto all’invalidità aumenta, il cambiamento va tenuto in considerazione non appena è durato tre mesi senza interruzione notevole. L’articolo 29<sup>bis</sup> è applicabile per analogia.
 
-###### Art. 88<sup>bis</sup>[^388] Effetto
+###### Art. 88<sup>bis</sup>[^390] Effetto
 
 <sup>1</sup>
 
-L’aumento della rendita, dell’assegno per grandi invalidi o del contributo per l’assistenza avviene al più presto:[^389]
+L’aumento della rendita, dell’assegno per grandi invalidi o del contributo per l’assistenza avviene al più presto:[^391]
 
 - a. se l’assicurato ha chiesto la revisione a partire dal mese in cui la domanda è stata inoltrata;
 - b. se la revisione ha luogo d’ufficio, a partire dal mese in cui è stata prevista;
-- c. se viene costatato che la decisione dell’ufficio AI, sfavorevole all’assicurato, era manifestamente errata, a partire dal momento in cui il vizio è stato scoperto.[^390]
+- c. se viene costatato che la decisione dell’ufficio AI, sfavorevole all’assicurato, era manifestamente errata, a partire dal momento in cui il vizio è stato scoperto.[^392]
 
 <sup>2</sup>
 
-La riduzione o la soppressione della rendita, dell’assegno per grandi invalidi o del contributo per l’assistenza è messa in atto:[^391]
+La riduzione o la soppressione della rendita, dell’assegno per grandi invalidi o del contributo per l’assistenza è messa in atto:[^393]
 
-- a.[^392] il più presto, il primo giorno del secondo mese che segue la notifica della decisione;
-- b.[^393] retroattivamente dalla data in cui avvenne la modificazione determinante se il beneficiario ha ottenuto indebitamente la prestazione o ha violato l’obbligo di informare impostogli ragionevolmente dall’articolo 77, indipendentemente dal fatto che la prestazione abbia continuato a essere versata a causa dell’ottenimento indebito della medesima o della violazione dell’obbligo di informare.
+- a.[^394] il più presto, il primo giorno del secondo mese che segue la notifica della decisione;
+- b.[^395] retroattivamente dalla data in cui avvenne la modificazione determinante se il beneficiario ha ottenuto indebitamente la prestazione o ha violato l’obbligo di informare impostogli ragionevolmente dall’articolo 77, indipendentemente dal fatto che la prestazione abbia continuato a essere versata a causa dell’ottenimento indebito della medesima o della violazione dell’obbligo di informare.
 
-# Capo sesto:[^394] Rapporti con l’assicurazione contro le malattie
+# Capo sesto:[^396] Rapporti con l’assicurazione contro le malattie
 
-###### Art. 88<sup>ter</sup>[^395] Annuncio agli assicuratori-malattie ai sensi della LVAMal
+###### Art. 88<sup>ter</sup>[^397] Annuncio agli assicuratori-malattie ai sensi della LVAMal
 
 Se una persona assicurata presso un assicuratore-malattie ai sensi della LVAMal chiede all’assicurazione per l’invalidità provvedimenti sanitari, il competente ufficio AI ne informa l’assicuratore-malattie ai sensi della LVAMal interessato.
 
-###### Art. 88<sup>quater</sup>[^396] Notificazione delle decisioni degli uffici AI e diritto di ricorso degli assicuratori-malattie ai sensi della LVAMal
+###### Art. 88<sup>quater</sup>[^398] Notificazione delle decisioni degli uffici AI e diritto di ricorso degli assicuratori-malattie ai sensi della LVAMal
 
 All’assicuratore-malattie ai sensi della LVAMal che ha informato l’ufficio AI o la cassa di compensazione competente di aver prestato garanzia di pagamento o di aver effettuato un pagamento per un assicurato annunciatogli, va notificata la decisione di accordo o di rifiuto delle prestazioni.
 
-###### Art. 88<sup>quinquies</sup>[^397]
+###### Art. 88<sup>quinquies</sup>[^399]
 
-# Capo sesto a:[^398] <br>Rapporti con l’assicurazione contro gli infortuni in relazione alle persone di cui all’articolo 1a capoverso 1 lettera c LAINF
+# Capo sesto a:[^400] <br>Rapporti con l’assicurazione contro gli infortuni in relazione alle persone di cui all’articolo 1a capoverso 1 lettera c LAINF
 
 ###### Art. 88<sup>sexies</sup> Principio dell’assicurazione contro gli infortuni delle persone di cui all’articolo 1a capoverso 1 lettera c LAINF
 
-I dettagli e la procedura dell’assicurazione contro gli infortuni delle persone di cui all’articolo 1*a* capoverso 1 lettera c LAINF[^399] sono retti dalla legislazione sull’assicurazione contro gli infortuni.
+I dettagli e la procedura dell’assicurazione contro gli infortuni delle persone di cui all’articolo 1*a* capoverso 1 lettera c LAINF[^401] sono retti dalla legislazione sull’assicurazione contro gli infortuni.
 
 ###### Art. 88<sup>septies</sup> Somma dei salari
 
-<sup>1</sup> L’Ufficio centrale di compensazione comunica all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) la somma dei salari provvisoria e quella definitiva su cui si basa il calcolo dei premi dell’assicurazione contro gli infortuni delle persone di cui all’articolo 1*a* capoverso 1 lettera c LAINF[^400].
+<sup>1</sup> L’Ufficio centrale di compensazione comunica all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) la somma dei salari provvisoria e quella definitiva su cui si basa il calcolo dei premi dell’assicurazione contro gli infortuni delle persone di cui all’articolo 1*a* capoverso 1 lettera c LAINF[^402].
 
 <sup>2</sup> L’Ufficio centrale di compensazione indica la somma dei salari separatamente per ogni ufficio AI.
 
 ###### Art. 88<sup>octies</sup> Pagamento del premio
 
-<sup>1</sup> L’INSAI sottopone per approvazione all’UFAS la fattura secondo l’articolo 132*c* dell’ordinanza del 20 dicembre 1982[^401] sull’assicurazione contro gli infortuni.
+<sup>1</sup> L’INSAI sottopone per approvazione all’UFAS la fattura secondo l’articolo 132*c* dell’ordinanza del 20 dicembre 1982[^403] sull’assicurazione contro gli infortuni.
 
 <sup>2</sup> Dopo l’approvazione, l’Ufficio centrale di compensazione paga il premio all’INSAI.
 
-# Capo settimo[^402]: Disposizioni diverse
+# Capo settimo[^404]: Disposizioni diverse
 
-###### Art. 89[^403] Disposizioni dell’OAVS applicabili
+###### Art. 89[^405] Disposizioni dell’OAVS applicabili
 
-Salvo disposizioni contrarie della LAI o della presente ordinanza, i capi IV e VI, come anche gli articoli 205 a 214 OAVS[^404] sono applicabili per analogia.
+Salvo disposizioni contrarie della LAI o della presente ordinanza, i capi IV e VI, come anche gli articoli 205 a 214 OAVS[^406] sono applicabili per analogia.
 
-###### Art. 89<sup>bis</sup>[^405]
+###### Art. 89<sup>bis</sup>[^407]
 
-###### Art. 89<sup>ter</sup>[^406] Diritto dell’UFAS di impugnare le decisioni dei tribunali arbitrali cantonali[^407]
+###### Art. 89<sup>ter</sup>[^408] Diritto dell’UFAS di impugnare le decisioni dei tribunali arbitrali cantonali[^409]
 
-<sup>1</sup> Le decisioni dei tribunali arbitrali cantonali (art. 27<sup>quinquies</sup> LAI) sono notificate all’UFAS.[^408]
+<sup>1</sup> Le decisioni dei tribunali arbitrali cantonali (art. 27<sup>quinquies</sup> LAI) sono notificate all’UFAS.[^410]
 
-<sup>2</sup> L’UFAS può impugnare queste decisioni davanti al Tribunale federale.[^409]
+<sup>2</sup> L’UFAS può impugnare queste decisioni davanti al Tribunale federale.[^411]
 
-###### Art. 90[^410] Spese di viaggio in Svizzera
+###### Art. 90[^412] Spese di viaggio in Svizzera
 
 <sup>1</sup> Sono considerate spese indispensabili di viaggio in Svizzera, ai sensi dell’articolo 51 della legge federale, quelle per recarsi presso l’agente esecutore qualificato più vicino. Se l’assicurato sceglie un agente esecutore più distante, deve assumersi le spese supplementari.
 
-<sup>2</sup> Sono rimborsate le spese corrispondenti al costo dei tragitti effettuati mediante i mezzi di trasporto delle imprese pubbliche per l’itinerario più diretto. Se l’assicurato, a causa dell’invalidità, deve tuttavia utilizzare un altro mezzo di trasporto, gli vengono risarcite le relative spese.[^411]
+<sup>2</sup> Sono rimborsate le spese corrispondenti al costo dei tragitti effettuati mediante i mezzi di trasporto delle imprese pubbliche per l’itinerario più diretto. Se l’assicurato, a causa dell’invalidità, deve tuttavia utilizzare un altro mezzo di trasporto, gli vengono risarcite le relative spese.[^413]
 
 <sup>2bis</sup>
 
@@ -1815,9 +1813,9 @@ Le spese di viaggio non sono rimborsate, se l’assicurato beneficia di uno dei 
 
 - a. fornitura di personale a prestito (art. 18*a*<sup>bis</sup> LAI);
 - b. assegno per il periodo d’introduzione (art. 18*b* LAI);
-- c. aiuto in capitale (art. 18*d* LAI).[^412]
+- c. aiuto in capitale (art. 18*d* LAI).[^414]
 
-<sup>3</sup> Oltre alle spese di trasporto, l’assicurazione rimborsa il viatico e le indispensabili spese accessorie, in particolare, le spese di viaggio per una persona che deve necessariamente accompagnare l’assicurato. Nel caso di viaggi di congedo o per visite, non viene accordato nessun viatico.[^413]
+<sup>3</sup> Oltre alle spese di trasporto, l’assicurazione rimborsa il viatico e le indispensabili spese accessorie, in particolare, le spese di viaggio per una persona che deve necessariamente accompagnare l’assicurato. Nel caso di viaggi di congedo o per visite, non viene accordato nessun viatico.[^415]
 
 <sup>4</sup> Il viatico ammonta a:
 
@@ -1825,17 +1823,17 @@ Le spese di viaggio non sono rimborsate, se l’assicurato beneficia di uno dei 
 |---|---|
 | a. quando l’assenza dal domicilio dura da cinque a otto ore | 11.50 il giorno |
 | b. quando l’assenza dal domicilio supera le otto ore | 19.— il giorno |
-| c. per il pernottamento fuori di casa | 37.50 la notte.[^414] |
+| c. per il pernottamento fuori di casa | 37.50 la notte.[^416] |
 
 <sup>5</sup> Per viaggi con mezzi di trasporto delle imprese pubbliche sono concessi buoni. L’UFAS designa gli uffici autorizzati a consegnare buoni per viaggi. Sono inoltre applicabili gli articoli 78 e 79.
 
-###### Art. 90<sup>bis</sup>[^415] Spese di viaggio all’estero
+###### Art. 90<sup>bis</sup>[^417] Spese di viaggio all’estero
 
 I sussidi per le spese di viaggio dalla Svizzera all’estero e viceversa, come pure all’estero sono fissati dall’UFAS in ogni singolo caso.
 
-###### Art. 91[^416] Perdita di guadagno dovuta ad accertamento
+###### Art. 91[^418] Perdita di guadagno dovuta ad accertamento
 
-<sup>1</sup> Ad un assicurato che, in seguito a un accertamento dell’obbligo da parte dell’assicurazione per l’invalidità di versargli prestazioni, subisce una perdita di guadagno in giorni per i quali non ha diritto ad indennità giornaliere della stessa, l’assicurazione per l’invalidità versa, in caso di perdita di guadagno comprovata, un’indennità giornaliera pari al 30 per cento dell’importo massimo del guadagno giornaliero assicurato conformemente alla LAINF[^417].[^418]
+<sup>1</sup> Ad un assicurato che, in seguito a un accertamento dell’obbligo da parte dell’assicurazione per l’invalidità di versargli prestazioni, subisce una perdita di guadagno in giorni per i quali non ha diritto ad indennità giornaliere della stessa, l’assicurazione per l’invalidità versa, in caso di perdita di guadagno comprovata, un’indennità giornaliera pari al 30 per cento dell’importo massimo del guadagno giornaliero assicurato conformemente alla LAINF[^419].[^420]
 
 <sup>2</sup> Se persone chiamate a dare informazioni nel contesto di un accertamento dell’obbligo da parte dell’assicurazione di versare prestazioni subiscono una perdita di guadagno che sono in grado di comprovare, l’assicurazione rimborsa la perdita di guadagno ai sensi del capoverso 1. Per il rimborso di spese di viaggio in Svizzera sono applicabili gli importi di cui all’articolo 90. I sussidi per le spese di viaggio all’estero sono fissati dall’UFAS in ogni singolo caso.
 
@@ -1848,29 +1846,29 @@ Sulle indennità ai sensi dei capoversi 1 e 2 non devono essere versati contribu
 - c. alle indennità di perdita di guadagno in caso di servizio militare, servizio civile o servizio di protezione civile;
 - d. all’assicurazione contro la disoccupazione.
 
-###### Art. 92[^419]
+###### Art. 92[^421]
 
-###### Art. 92<sup>bis</sup>[^420]
+###### Art. 92<sup>bis</sup>[^422]
 
-###### Art. 93[^421]
+###### Art. 93[^423]
 
-###### Art. 93<sup>bis</sup>e 93<sup>ter</sup>[^422]
+###### Art. 93<sup>bis</sup>e 93<sup>ter</sup>[^424]
 
-###### Art. 94 e 95[^423]
+###### Art. 94 e 95[^425]
 
-###### Art. 96[^424] Valutazioni scientifiche
+###### Art. 96[^426] Valutazioni scientifiche
 
 <sup>1</sup> Dopo aver consultato la Commissione federale AVS/AI, il DFI elabora un programma pluriennale di valutazioni scientifiche sull’applicazione della legge. Verifica costantemente il programma di cui stabilisce un bilancio preventivo.
 
 <sup>2</sup> L’UFAS è incaricato dell’esecuzione del programma. Può delegare a terzi l’esecuzione parziale o integrale del programma.
 
-###### Art. 96<sup>bis</sup>[^425] Requisiti minimi per le convenzioni con gli organi d’esecuzione cantonali
+###### Art. 96<sup>bis</sup>[^427] Requisiti minimi per le convenzioni con gli organi d’esecuzione cantonali
 
 <sup>1</sup> Gli uffici AI e gli organi d’esecuzione cantonali di cui all’articolo 68<sup>bis</sup> capoverso 1 lettera d LAI stabiliscono nelle convenzioni di cui all’articolo 68<sup>bis</sup> capoversi 1<sup>bis</sup> e 1<sup>ter</sup> LAI almeno le prestazioni, il gruppo target, le competenze e la verifica dei contenuti delle convenzioni. Verificano il rispetto delle convenzioni.
 
 <sup>2</sup> L’UFAS precisa i requisiti minimi e valuta l’attuazione dell’articolo 68<sup>bis</sup> capoversi 1<sup>bis</sup> e 1<sup>ter</sup> LAI. Gli uffici AI sono tenuti a informare in qualsiasi momento l’UFAS e gli uffici di revisione sull’utilizzazione dei sussidi e a consentire loro la consultazione dei propri documenti commerciali determinanti.
 
-###### Art. 96<sup>t</sup> <sup>er</sup>[^426]Contributi all’organo di coordinamento cantonale
+###### Art. 96<sup>t</sup> <sup>er</sup>[^428]Contributi all’organo di coordinamento cantonale
 
 <sup>1</sup>
 
@@ -1888,15 +1886,15 @@ Gli uffici AI possono richiedere all’UFAS contributi compresi tra 50 000 e 400
 - a. il Cantone interessato presenta la quota della popolazione residente permanente di età compresa tra i 13 e i 25 anni necessaria per il contributo auspicato; e
 - b. il contributo finanziario dell’AI ammonta a non più di un terzo delle spese per il personale dell’organo cantonale.
 
-###### Art. 96<sup>quater</sup>[^427] Formazioni transitorie cantonali
+###### Art. 96<sup>quater</sup>[^429] Formazioni transitorie cantonali
 
-<sup>1</sup> Sono considerate provvedimenti volti a preparare a una prima formazione professionale secondo l’articolo 68<sup>bis</sup> capoverso 1<sup>ter</sup> LAI le formazioni transitorie cantonali svolte in virtù dell’articolo 12 LFPr[^428] che prevedono una prestazione supplementare per le persone di età inferiore ai 25 anni che soffrono di un danno alla salute e hanno richiesto una prestazione dell’AI.
+<sup>1</sup> Sono considerate provvedimenti volti a preparare a una prima formazione professionale secondo l’articolo 68<sup>bis</sup> capoverso 1<sup>ter</sup> LAI le formazioni transitorie cantonali svolte in virtù dell’articolo 12 LFPr[^430] che prevedono una prestazione supplementare per le persone di età inferiore ai 25 anni che soffrono di un danno alla salute e hanno richiesto una prestazione dell’AI.
 
 <sup>2</sup> Se è stata conclusa una convenzione secondo l’articolo 96<sup>bis</sup>, l’ufficio AI può partecipare al massimo a un terzo dei costi dei provvedimenti preparatori cantonali di cui al capoverso 1.
 
-<sup>3</sup> I provvedimenti volti a preparare a una prima formazione professionale secondo l’articolo 68<sup>bis</sup> capoverso 1<sup>ter</sup> LAI sono svolti dopo la conclusione dell’obbligo scolastico e principalmente presso strutture di formazione professionale ordinarie. Analogamente a quanto previsto all’articolo 7 capoverso 2 dell’ordinanza del 19 novembre 2003[^429] sulla formazione professionale, durano al massimo un anno.
+<sup>3</sup> I provvedimenti volti a preparare a una prima formazione professionale secondo l’articolo 68<sup>bis</sup> capoverso 1<sup>ter</sup> LAI sono svolti dopo la conclusione dell’obbligo scolastico e principalmente presso strutture di formazione professionale ordinarie. Analogamente a quanto previsto all’articolo 7 capoverso 2 dell’ordinanza del 19 novembre 2003[^431] sulla formazione professionale, durano al massimo un anno.
 
-###### Art. 97[^430] Informazione concernente le prestazioni e la procedura
+###### Art. 97[^432] Informazione concernente le prestazioni e la procedura
 
 <sup>1</sup> Dopo aver consultato la Commissione federale AVS/AI, il DFI elabora un programma pluriennale per un’informazione generale su scala nazionale concernente le prestazioni dell’assicurazione. Verifica costantemente il programma di cui stabilisce un bilancio preventivo.
 
@@ -1909,7 +1907,7 @@ Le informazioni hanno in particolare lo scopo di:
 
 <sup>3</sup> L’UFAS è incaricato dell’esecuzione del programma e provvede al coordinamento dei compiti d’informazione del pubblico affidati agli uffici AI. Può delegare a terzi l’esecuzione parziale o integrale del programma.
 
-###### Art. 98[^431] Progetti pilota
+###### Art. 98[^433] Progetti pilota
 
 <sup>1</sup>
 
@@ -1917,16 +1915,16 @@ Nel quadro dell’esecuzione di progetti pilota ai sensi dell’articolo 68<sup>
 
 - a. definisce per via d’ordinanza i criteri che devono soddisfare le domande e l’attuazione dei progetti pilota;
 - b. decide sull’esecuzione di progetti pilota;
-- c. provvede al coordinamento fra i progetti pilota eseguiti in virtù della LAI nonché fra questi e i progetti pilota eseguiti in virtù della legge del 13 dicembre 2002[^432] sull’eliminazione di svantaggi nei confronti dei disabili e della legge del 25 giugno 1982[^433] sull’assicurazione contro la disoccupazione;
+- c. provvede al coordinamento fra i progetti pilota eseguiti in virtù della LAI nonché fra questi e i progetti pilota eseguiti in virtù della legge del 13 dicembre 2002[^434] sull’eliminazione di svantaggi nei confronti dei disabili e della legge del 25 giugno 1982[^435] sull’assicurazione contro la disoccupazione;
 - d. sorveglia la valutazione dei progetti pilota.
 
 <sup>2</sup> I progetti pilota non devono compromettere le pretese legali dei beneficiari delle prestazioni.
 
-###### Art. 98<sup>bis</sup>[^434] Imprese ai sensi dell’articolo 68<sup>quinquies</sup> LAI
+###### Art. 98<sup>bis</sup>[^436] Imprese ai sensi dell’articolo 68<sup>quinquies</sup> LAI
 
 Sono considerate imprese ai sensi dell’articolo 68<sup>quinquies</sup> LAI soltanto le imprese del mercato del lavoro primario. Gli stabilimenti e i laboratori di cui all’articolo 27 LAI sono esclusi.
 
-###### Art. 98<sup>t</sup> <sup>er</sup>[^435]Convenzioni di collaborazione: competenza e procedura
+###### Art. 98<sup>t</sup> <sup>er</sup>[^437]Convenzioni di collaborazione: competenza e procedura
 
 <sup>1</sup> Il DFI è responsabile per la conclusione delle convenzioni di collaborazione con le associazioni mantello del mondo del lavoro ai sensi dell’articolo 68<sup>sexies</sup> LAI.
 
@@ -1936,7 +1934,7 @@ Sono considerate imprese ai sensi dell’articolo 68<sup>quinquies</sup> LAI sol
 
 <sup>4</sup> Prima di concludere una convenzione di collaborazione, il DFI consulta la Commissione federale AVS/AI.
 
-###### Art. 98<sup>quater</sup>[^436] Convenzioni di collaborazione: contenuto
+###### Art. 98<sup>quater</sup>[^438] Convenzioni di collaborazione: contenuto
 
 <sup>1</sup>
 
@@ -1949,25 +1947,25 @@ Le convenzioni di collaborazione contengono come minimo disposizioni concernenti
 
 <sup>2</sup> I provvedimenti previsti dalle convenzioni di collaborazione non possono derogare alle disposizioni della LAI e devono essere eseguiti a livello nazionale o di regione linguistica.
 
-<sup>3</sup> Se una convenzione di collaborazione prevede la partecipazione dell’assicurazione per l’invalidità al finanziamento dei provvedimenti, devono essere rispettate le condizioni della legge del 5 ottobre 1990[^437] sui sussidi.
+<sup>3</sup> Se una convenzione di collaborazione prevede la partecipazione dell’assicurazione per l’invalidità al finanziamento dei provvedimenti, devono essere rispettate le condizioni della legge del 5 ottobre 1990[^439] sui sussidi.
 
-# Capo ottavo: I sussidi al promovimento dell’aiuto agli invalidi[^438]
+# Capo ottavo: I sussidi al promovimento dell’aiuto agli invalidi[^440]
 
-###### Art. 99 a 104[^439]
+###### Art. 99 a 104[^441]
 
-###### Art. 104<sup>bis</sup>[^440]
+###### Art. 104<sup>bis</sup>[^442]
 
-###### Art. 104<sup>ter</sup>[^441]
+###### Art. 104<sup>ter</sup>[^443]
 
-###### Art. 105 e 106[^442]
+###### Art. 105 e 106[^444]
 
-###### Art. 106<sup>bis</sup> [^443]
+###### Art. 106<sup>bis</sup> [^445]
 
-###### Art. 107[^444]
+###### Art. 107[^446]
 
-###### Art. 107<sup>bis</sup>[^445]
+###### Art. 107<sup>bis</sup>[^447]
 
-###### Art. 108[^446] Diritto ai sussidi
+###### Art. 108[^448] Diritto ai sussidi
 
 <sup>1</sup> Hanno diritto ai sussidi le organizzazioni di utilità pubblica di aiuto privato – aiuto specializzato e autoaiuto – agli invalidi per prestazioni che forniscono nell’interesse degli invalidi a livello svizzero o di regione linguistica. Le organizzazioni devono dedicarsi interamente o in larga misura all’aiuto agli invalidi e possono delegare a terzi una parte della fornitura delle prestazioni. In caso di prestazioni simili, sono tenute a concludere accordi reciproci onde armonizzare le loro offerte rispettive.
 
@@ -1977,9 +1975,9 @@ Le convenzioni di collaborazione contengono come minimo disposizioni concernenti
 - b. almeno mille tra persone invalide e loro familiari ricorrono alle sue prestazioni;
 - c. i costi totali sostenuti per le prestazioni secondo l’articolo 74 LAI ammontano ad almeno un milione di franchi l’anno.
 
-<sup>2</sup> Per il versamento degli aiuti finanziari, l’UFAS, in applicazione della legge sui sussidi del 5 ottobre 1990[^447], conclude con le organizzazioni secondo il capoverso 1 contratti sulle prestazioni computabili; i contratti hanno una validità massima di quattro anni. Se risulta impossibile concludere un contratto, l’UFAS emana una decisione sul diritto ai sussidi suscettibile di essere impugnata mediante ricorso.
+<sup>2</sup> Per il versamento degli aiuti finanziari, l’UFAS, in applicazione della legge sui sussidi del 5 ottobre 1990[^449], conclude con le organizzazioni secondo il capoverso 1 contratti sulle prestazioni computabili; i contratti hanno una validità massima di quattro anni. Se risulta impossibile concludere un contratto, l’UFAS emana una decisione sul diritto ai sussidi suscettibile di essere impugnata mediante ricorso.
 
-###### Art. 108<sup>bis</sup>[^448] Prestazioni computabili
+###### Art. 108<sup>bis</sup>[^450] Prestazioni computabili
 
 <sup>1</sup>
 
@@ -1987,105 +1985,105 @@ Sussidi sono versati per le prestazioni seguenti fornite in Svizzera in modo fin
 
 - a. consulenza e assistenza agli invalidi o ai loro familiari;
 - b. corsi per invalidi o i loro familiari;
-- c.[^449] ...
+- c.[^451] ...
 - d. prestazioni per il sostegno e la promozione dell’integrazione degli invalidi;
-- e.[^450] accompagnamento a domicilio per invalidi.
+- e.[^452] accompagnamento a domicilio per invalidi.
 
 <sup>2</sup> L’UFAS definisce le prestazioni dettagliatamente. L’attività del comitato e delle assemblee sociali e di delegati, nonché le collette per l’acquisizione dei mezzi finanziari non sono considerate prestazioni computabili.
 
-<sup>3</sup> Nel quadro dell’accompagnamento a domicilio sono computabili al massimo quattro ore d’assistenza settimanali per invalido.[^451]
+<sup>3</sup> Nel quadro dell’accompagnamento a domicilio sono computabili al massimo quattro ore d’assistenza settimanali per invalido.[^453]
 
-###### Art. 108<sup>ter</sup>[^452] Condizioni
+###### Art. 108<sup>ter</sup>[^454] Condizioni
 
 <sup>1</sup> Sussidi sono versati soltanto se il bisogno di prestazioni secondo l’articolo 108<sup>bis</sup> è provato. L’UFAS emana direttive a questo scopo.
 
 <sup>2</sup> Le organizzazioni provvedono al rilevamento statistico delle prestazioni e dei loro beneficiari e adempiono le esigenze relative alla contabilità e alla qualità delle prestazioni fornite. L’UFAS emana direttive a questo scopo.
 
-###### Art. 108<sup>quater</sup>[^453] Calcolo e ammontare dei sussidi
+###### Art. 108<sup>quater</sup>[^455] Calcolo e ammontare dei sussidi
 
-<sup>1</sup> Il sussidio versato per un periodo contrattuale a un partner contrattuale corrisponde al massimo al sussidio versato per il periodo contrattuale precedente; l’UFAS può adeguarlo al rincaro secondo l’indice nazionale dei prezzi al consumo. È fatto salvo il versamento di sussidi per prestazioni nuove o più estese la cui necessità è provata in virtù dell’articolo 108<sup>ter</sup>.[^454]
+<sup>1</sup> Il sussidio versato per un periodo contrattuale a un partner contrattuale corrisponde al massimo al sussidio versato per il periodo contrattuale precedente; l’UFAS può adeguarlo al rincaro secondo l’indice nazionale dei prezzi al consumo. È fatto salvo il versamento di sussidi per prestazioni nuove o più estese la cui necessità è provata in virtù dell’articolo 108<sup>ter</sup>.[^456]
 
 <sup>2</sup> Per ogni nuovo periodo contrattuale l’UFAS può concedere un supplemento per prestazioni nuove o più estese, computabili secondo l’articolo 108<sup>bis</sup>. Per il calcolo del supplemento l’importo totale dei sussidi versati nell’ultimo anno del periodo contrattuale precedente è moltiplicato per un tasso di supplemento. Tale tasso corrisponde al tasso medio di crescita del numero di beneficiari di prestazioni individuali dell’assicurazione per l’invalidità nei tre anni precedenti l’anno di negoziazione. L’anno di negoziazione è quello che precede un periodo contrattuale.
 
 <sup>3</sup> Il tasso di supplemento si applica a tutti gli anni del periodo contrattuale e non deve superare la crescita potenziale del prodotto interno lordo reale.
 
-<sup>4</sup> ...[^455]
+<sup>4</sup> ...[^457]
 
-###### Art. 109[^456]
+###### Art. 109[^458]
 
-###### Art. 109<sup>bis</sup>[^457]
+###### Art. 109<sup>bis</sup>[^459]
 
-###### Art. 110[^458] Procedura
+###### Art. 110[^460] Procedura
 
 <sup>1</sup> Le organizzazioni di aiuto privato agli invalidi secondo l’articolo 108 capoverso 1 che intendono ottenere sussidi devono presentare una richiesta all’UFAS. L’UFAS stabilisce quali documenti devono essere presentati in vista della conclusione di un contratto di prestazioni.
 
-<sup>2</sup> L’UFAS determina i documenti che gli devono essere presentati, nel periodo di durata del contratto, entro sei mesi a contare dalla fine dell’esercizio annuale. Prima della sua scadenza, il termine può essere prorogato dietro richiesta scritta debitamente motivata. L’inosservanza, senza ragioni valide, del termine ordinario o prorogato comporta una riduzione del sussidio di un quinto per ritardi fino a un mese e poi di un altro quinto per ogni ulteriore mese di ritardo.[^459]
+<sup>2</sup> L’UFAS determina i documenti che gli devono essere presentati, nel periodo di durata del contratto, entro sei mesi a contare dalla fine dell’esercizio annuale. Prima della sua scadenza, il termine può essere prorogato dietro richiesta scritta debitamente motivata. L’inosservanza, senza ragioni valide, del termine ordinario o prorogato comporta una riduzione del sussidio di un quinto per ritardi fino a un mese e poi di un altro quinto per ogni ulteriore mese di ritardo.[^461]
 
-<sup>3</sup> I sussidi sono versati in due acconti annui. Alla conclusione del periodo contrattuale si effettua un conguaglio.[^460]
+<sup>3</sup> I sussidi sono versati in due acconti annui. Alla conclusione del periodo contrattuale si effettua un conguaglio.[^462]
 
 <sup>4</sup> Il versamento di un sussidio più elevato in cambio di prestazioni più estese di quelle previste nel contratto è possibile soltanto eccezionalmente durante il periodo contrattuale in corso e soltanto previa modifica del contratto.
 
-<sup>5</sup> L’organizzazione è tenuta a informare in qualsiasi momento l’UFAS e gli uffici di revisione sull’utilizzazione dei sussidi e a consentire loro la consultazione dei suoi documenti commerciali determinanti e l’accesso alla sue sedi. L’UFAS e gli organi di controllo possono eseguire controlli a sorpresa.[^461]
+<sup>5</sup> L’organizzazione è tenuta a informare in qualsiasi momento l’UFAS e gli uffici di revisione sull’utilizzazione dei sussidi e a consentire loro la consultazione dei suoi documenti commerciali determinanti e l’accesso alla sue sedi. L’UFAS e gli organi di controllo possono eseguire controlli a sorpresa.[^463]
 
-###### Art. 111<sup>a</sup><sup>114</sup>[^462]
+###### Art. 111<sup>a</sup><sup>114</sup>[^464]
 
-# Capo nono[^463]: Disposizioni finali e transitorie
+# Capo nono[^465]: Disposizioni finali e transitorie
 
-###### Art. 115[^464]
+###### Art. 115[^466]
 
-###### Art. 116[^465]
+###### Art. 116[^467]
 
 ###### Art. 117 Entrata in vigore e esecuzione
 
 <sup>1</sup> La presente ordinanza ha effetto a contare dal 1° gennaio 1961. Essa è applicabile anche alle richieste presentate nel 1960, ma non ancora risolte alla data della sua entrata in vigore.
 
-<sup>2</sup> ...[^466]
+<sup>2</sup> ...[^468]
 
 <sup>3</sup> Il DFI è incaricato dell’esecuzione.
 
-<sup>4</sup> L’UFAS emana le disposizioni d’esecuzione relative agli articoli 108–110.[^467]
+<sup>4</sup> L’UFAS emana le disposizioni d’esecuzione relative agli articoli 108–110.[^469]
 
-# Disposizioni finali della modifica del 21 gennaio 1987[^468]
+# Disposizioni finali della modifica del 21 gennaio 1987[^470]
 
-# Disposizioni finali della modifica del 1° luglio 1987[^469]
+# Disposizioni finali della modifica del 1° luglio 1987[^471]
 
-# Disposizione finale della modifica del 15 giugno 1992[^470]
+# Disposizione finale della modifica del 15 giugno 1992[^472]
 
 La presente modificazione si applica a ogni ufficio AI e alla cassa di compensazione interessata a partire dall’entrata in vigore della legge cantonale d’applicazione rispettivamente a partire dall’istituzione dell’ufficio AI per gli assicurati residenti all’estero.
 
-# Disposizione finale della modifica del 27 settembre 1993[^471]
+# Disposizione finale della modifica del 27 settembre 1993[^473]
 
-Le nuove disposizioni dell’articolo 21<sup>bis</sup> capoversi 1[^472] e 4 lettera a sono applicabili per la determinazione d’indennità giornaliere il cui diritto nasce dopo l’entrata in vigore di questa modificazione.
+Le nuove disposizioni dell’articolo 21<sup>bis</sup> capoversi 1[^474] e 4 lettera a sono applicabili per la determinazione d’indennità giornaliere il cui diritto nasce dopo l’entrata in vigore di questa modificazione.
 
-# Disposizione finale della modifica del 29 novembre 1995[^473]
+# Disposizione finale della modifica del 29 novembre 1995[^475]
 
-# Disposizione finale della modifica del 28 febbraio 1996[^474]
+# Disposizione finale della modifica del 28 febbraio 1996[^476]
 
-# Disposizione finale della modifica del 30 ottobre 1996[^475]
+# Disposizione finale della modifica del 30 ottobre 1996[^477]
 
-<sup>1</sup> A partire dall’entrata in vigore della presente modifica, la prova del bisogno ai sensi dell’articolo 108[^476] deve essere fornita per le nuove offerte di servizi.
+<sup>1</sup> A partire dall’entrata in vigore della presente modifica, la prova del bisogno ai sensi dell’articolo 108[^478] deve essere fornita per le nuove offerte di servizi.
 
-<sup>2</sup> Dal 1° gennaio 2000, la prova del bisogno ai sensi dell’articolo 108[^477] dev’essere fornita per tutte le offerte di servizi.
+<sup>2</sup> Dal 1° gennaio 2000, la prova del bisogno ai sensi dell’articolo 108[^479] dev’essere fornita per tutte le offerte di servizi.
 
-# Disposizione finale della modifica del 25 novembre 1996[^478]
+# Disposizione finale della modifica del 25 novembre 1996[^480]
 
-# Disposizione finale della modifica del 2 febbraio 2000[^479]
+# Disposizione finale della modifica del 2 febbraio 2000[^481]
 
-# Disposizione finale della modifica del 4 dicembre 2000[^480]
+# Disposizione finale della modifica del 4 dicembre 2000[^482]
 
-<sup>1</sup> Per i provvedimenti d’integrazione in corso al momento dell’entrata in vigore della presente modifica rimangono valide le disposizioni della presente ordinanza e dell’ordinanza del 26 maggio 1961[^481] concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità degli Svizzeri dell’estero, in vigore fino al 31 dicembre 2000, nella misura in cui siano più favorevoli per le persone interessate.
+<sup>1</sup> Per i provvedimenti d’integrazione in corso al momento dell’entrata in vigore della presente modifica rimangono valide le disposizioni della presente ordinanza e dell’ordinanza del 26 maggio 1961[^483] concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità degli Svizzeri dell’estero, in vigore fino al 31 dicembre 2000, nella misura in cui siano più favorevoli per le persone interessate.
 
 <sup>2</sup> Le nuove disposizioni concernenti i provvedimenti d’integrazione sono applicabili anche ai casi in cui l’evento assicurato si è verificato prima della loro entrata in vigore, nella misura in cui siano più favorevoli per le persone interessate. Il diritto alle prestazioni sorge tuttavia al più presto a partire dall’entrata in vigore della presente modifica.
 
 <sup>3</sup> La durata di applicazione dell’articolo 69 capoverso 4 secondo periodo è limitata a tre anni.
 
-# Disposizioni finali della modifica del 12 febbraio 2003[^482]
+# Disposizioni finali della modifica del 12 febbraio 2003[^484]
 
-# Disposizioni finali della modifica del 2 luglio 2003[^483]
+# Disposizioni finali della modifica del 2 luglio 2003[^485]
 
-# Disposizioni finali della modifica del 21 maggio 2003[^484]
+# Disposizioni finali della modifica del 21 maggio 2003[^486]
 
-<sup>1</sup> Se una rendita per caso di rigore assegnata in virtù della versione previgente dell’articolo 28 LAI è soppressa con l’entrata in vigore della modifica del 21 marzo 2003[^485] della LAI (IV revisione AI), l’autorità cantonale competente esamina l’importo della prestazione complementare accordata precedentemente e lo aumenta eventualmente a partire dall’entrata in vigore della modifica legislativa.
+<sup>1</sup> Se una rendita per caso di rigore assegnata in virtù della versione previgente dell’articolo 28 LAI è soppressa con l’entrata in vigore della modifica del 21 marzo 2003[^487] della LAI (IV revisione AI), l’autorità cantonale competente esamina l’importo della prestazione complementare accordata precedentemente e lo aumenta eventualmente a partire dall’entrata in vigore della modifica legislativa.
 
 <sup>2</sup> Dall’entrata in vigore della modifica del 21 marzo 2003 della LAI (IV revisione AI), la cassa di compensazione del Cantone di domicilio del beneficiario della rendita è competente per il pagamento della rendita conformemente alla lettera d capoversi 2 e 3 delle disposizioni finali della legge.
 
@@ -2097,13 +2095,13 @@ Le nuove disposizioni dell’articolo 21<sup>bis</sup> capoversi 1[^472] e 4 let
 
 <sup>6</sup> Il passaggio dal controllo periodico a quello annuale degli uffici AI da parte dell’UFAS conformemente all’articolo 92 capoverso 3 avviene al più tardi due anni dopo l’entrata in vigore della presente modifica.
 
-# Disposizioni finali della modifica del 28 gennaio 2004[^486]
+# Disposizioni finali della modifica del 28 gennaio 2004[^488]
 
-# Disposizioni transitorie della modifica del 6 ottobre 2006 <br>(5a revisione dell’AI)[^487]
+# Disposizioni transitorie della modifica del 6 ottobre 2006 <br>(5a revisione dell’AI)[^489]
 
 Importo degli assegni familiari
 
-Fino all’entrata in vigore della legge federale del 24 marzo 2006[^488] sugli assegni familiari, in riferimento all’articolo 21<sup>septies</sup> capoverso 4 si applicano i seguenti importi mensili:
+Fino all’entrata in vigore della legge federale del 24 marzo 2006[^490] sugli assegni familiari, in riferimento all’articolo 21<sup>septies</sup> capoverso 4 si applicano i seguenti importi mensili:
 
 - a. 200 franchi per l’assegno per i figli;
 - b. 250 franchi per l’assegno di formazione.
@@ -2112,23 +2110,23 @@ Deduzione per spese di vitto e alloggio
 
 Per le persone che possono pretendere un’indennità giornaliera ai sensi della cifra II delle disposizioni transitorie della 5<sup>a</sup> revisione dell’AI, la deduzione per le spese di vitto e alloggio conformemente agli articoli 21<sup>octies</sup> capoverso 1 e 22 capoverso 5 lettera b ammonta a 18 franchi.
 
-# Disposizioni transitorie della modifica del 16 novembre 2011[^489]
+# Disposizioni transitorie della modifica del 16 novembre 2011[^491]
 
-<sup>1</sup> Hanno diritto al contributo per l’assistenza anche gli assicurati minorenni che in virtù dell’ordinanza del 10 giugno 2005[^490] concernente il progetto pilota «Budget di assistenza» sono stati ammessi a partecipare al progetto pilota e che al momento dell’entrata in vigore della modifica del 16 novembre 2011[^491] della presente ordinanza non adempiono le condizioni di cui all’articolo 39*a* ma le adempiranno entro il 31 dicembre 2012.
+<sup>1</sup> Hanno diritto al contributo per l’assistenza anche gli assicurati minorenni che in virtù dell’ordinanza del 10 giugno 2005[^492] concernente il progetto pilota «Budget di assistenza» sono stati ammessi a partecipare al progetto pilota e che al momento dell’entrata in vigore della modifica del 16 novembre 2011[^493] della presente ordinanza non adempiono le condizioni di cui all’articolo 39*a* ma le adempiranno entro il 31 dicembre 2012.
 
 <sup>2</sup> Agli assicurati maggiorenni con una capacità limitata di esercitare i diritti civili che in virtù dell’ordinanza del 10 giugno 2005 concernente il progetto pilota «Budget di assistenza» sono stati ammessi a partecipare al progetto pilota e che non adempiono le condizioni di cui all’articolo 39*b* non può essere negato il diritto al contributo per l’assistenza prima del 1° gennaio 2013.
 
 <sup>3</sup> L’articolo 48 LAI è applicabile anche ai diritti ad assegni per grandi invalidi, provvedimenti sanitari e mezzi ausiliari sorti prima dell’entrata in vigore della modifica del 16 novembre 2011 della presente ordinanza, se non sono stati fatti valere prima di questa data.
 
-<sup>4</sup> In caso di interruzione per malattia, infortunio o maternità dei provvedimenti di reintegrazione attuati conformemente alla lettera a capoverso 2 della disposizione finale della modifica del 18 marzo 2011[^492] della LAI, l’assicurato continua a ricevere la rendita.
+<sup>4</sup> In caso di interruzione per malattia, infortunio o maternità dei provvedimenti di reintegrazione attuati conformemente alla lettera a capoverso 2 della disposizione finale della modifica del 18 marzo 2011[^494] della LAI, l’assicurato continua a ricevere la rendita.
 
-# Disposizione transitoria della modifica del 1° dicembre 2017[^493]
+# Disposizione transitoria della modifica del 1° dicembre 2017[^495]
 
 <sup>1</sup> I tre quarti di rendita, le mezze rendite e i quarti di rendita correnti al momento dell’entrata in vigore della modifica del 1° dicembre 2017, concessi in applicazione del metodo misto, sono sottoposti a revisione entro un anno dall’entrata in vigore della presente modifica. L’eventuale aumento della rendita è concesso a contare dal momento dell’entrata in vigore della presente modifica.
 
 <sup>2</sup> Nei casi di assicurati che esercitano un’attività lucrativa a tempo parziale e che svolgono anche mansioni consuete secondo l’articolo 7 capoverso 2 LAI a cui è stata rifiutata una rendita prima dell’entrata in vigore della modifica del 1° dicembre 2017 perché il grado d’invalidità era insufficiente, viene esaminata una nuova richiesta, se il calcolo del grado d’invalidità secondo l’articolo 27<sup>bis</sup> capoversi 2–4 determinerebbe presumibilmente il diritto a una rendita.
 
-# Disposizioni transitorie della modifica del 3 novembre 2021[^494]
+# Disposizioni transitorie della modifica del 3 novembre 2021[^496]
 
 a. Indennità giornaliere
 
@@ -2140,7 +2138,7 @@ Se a un assicurato che a causa dell’invalidità non ha potuto acquisire conosc
 
 c. Sistema di rendite
 
-Se a uno dei coniugi si applicano le lettere b e c delle disposizioni transitorie della modifica del 19 giugno 2020[^495] della LAI, la riduzione delle due rendite AI della coppia secondo l’articolo 37 capoverso 1<sup>bis</sup> LAI si basa, in deroga all’articolo 32 capoverso 2, sul diritto del coniuge che presenta la rendita AI con la percentuale più elevata di una rendita AI intera.
+Se a uno dei coniugi si applicano le lettere b e c delle disposizioni transitorie della modifica del 19 giugno 2020[^497] della LAI, la riduzione delle due rendite AI della coppia secondo l’articolo 37 capoverso 1<sup>bis</sup> LAI si basa, in deroga all’articolo 32 capoverso 2, sul diritto del coniuge che presenta la rendita AI con la percentuale più elevata di una rendita AI intera.
 
 d. Revisione dell’importo del contributo per l’assistenza per il servizio notturno
 
@@ -2149,6 +2147,12 @@ L’importo di un contributo per l’assistenza per il servizio notturno il cui 
 e. Convenzioni esistenti per il rimborso di medicamenti da parte dell’assicurazione per l’invalidità
 
 Le convenzioni esistenti concluse tra l’UFAS e il titolare dell’omologazione prima dell’entrata in vigore della modifica del 3 novembre 2021 restano applicabili fino all’ammissione del medicamento nell’elenco delle specialità per le infermità congenite o nell’elenco delle specialità.
+
+# Disposizione transitoria della modifica del 18 ottobre 2023[^498]
+
+<sup>1</sup> Le rendite correnti al momento dell’entrata in vigore della modifica del 18 ottobre 2023 per un grado d’invalidità inferiore al 70 per cento per le quali il reddito con invalidità è stato determinato in base a valori statistici senza applicarvi già una deduzione del 20 per cento sono sottoposte a revisione entro tre anni dall’entrata in vigore della presente modifica. Nei casi in cui la revisione determinerebbe una riduzione o soppressione della rendita, vi si rinuncia. Un aumento della rendita ha effetto dal momento dell’entrata in vigore della presente modifica.
+
+<sup>2</sup> In caso di presentazione di una nuova richiesta di prestazioni da parte di un assicurato cui prima dell’entrata in vigore della modifica del 18 ottobre 2023 è stata negata una rendita o una riformazione professionale perché il suo grado d’invalidità era insufficiente, si entra nel merito della richiesta qualora sia reso verosimile che l’applicazione della nuova regolamentazione di cui all’articolo 26<sup>bis</sup> capoverso 3 al calcolo del grado d’invalidità potrebbe determinare il diritto a una rendita o a una riformazione professionale.
 
 [^1]: Nuovo tit. giusta il n. II 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338). Giusta detta disp., i titoli marginali sono accentrati.
 [^2]: RS 830.1
@@ -2319,329 +2323,332 @@ Le convenzioni esistenti concluse tra l’UFAS e il titolare dell’omologazione
 [^167]: RS 834.1
 [^168]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^169]: Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^170]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7581).
-[^171]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^172]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^173]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^174]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^175]: Abrogato dal n. I dell’O del 12 set. 1984, con effetto dal 1° nov. 1984 (RU 1984 1186).
-[^176]: Introdotto dal n. II 1 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^177]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^178]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^179]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^180]: Originario art. 29. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^181]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^182]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^183]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^184]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 691). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^170]: Nuovo testo giusta il n. I dell’O del 18 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 635). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^171]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7581).
+[^172]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^173]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^174]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^175]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^176]: Abrogato dal n. I dell’O del 12 set. 1984, con effetto dal 1° nov. 1984 (RU 1984 1186).
+[^177]: Introdotto dal n. II 1 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^178]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^179]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^180]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^181]: Originario art. 29. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^182]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Nuovo testo giusta l’all. n. 4 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^183]: RS 831.101
+[^184]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
 [^185]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^186]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
-[^187]: RS 831.101
-[^188]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^189]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
-[^190]: RS 831.10
-[^191]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^192]: Introdotto dal n. II 1 dell’O dell’11 ott. 1972 (RU 1972 2338). Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4151).
-[^193]: RS 831.101
-[^194]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^195]: Introdotto dal n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2635).
-[^196]: RS 831.101
-[^197]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
+[^186]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 691). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^187]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^188]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
+[^189]: RS 831.101
+[^190]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^191]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
+[^192]: RS 831.10
+[^193]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^194]: Introdotto dal n. II 1 dell’O dell’11 ott. 1972 (RU 1972 2338). Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4151).
+[^195]: RS 831.101
+[^196]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^197]: Introdotto dal n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2635).
 [^198]: RS 831.101
-[^199]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-[^200]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^201]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^202]: Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^203]: Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^204]: Nuovo testo del per. giusta il n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
-[^205]: Introdotto dal n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
-[^206]: Introdotto dal n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
-[^207]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^208]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^209]: Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^210]: RS 831.26
-[^211]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^212]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^213]: Per. introdotto dal n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
-[^214]: Abrogato dal n. I dell’O del 18 apr. 2012, con effetto dal 1° giu. 2012 (RU 2012 2403).
-[^215]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^216]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^217]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^218]: RS 210
-[^219]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^220]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^221]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^222]: Nuova espr. giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). Di detta mod. é tenuto conto in tutto il presente testo.
-[^223]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^224]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 606).
-[^225]: RS 831.10
-[^226]: RS 220
-[^227]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^228]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^229]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^230]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^231]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^232]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^233]: Originaria E. Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1986 (RU 1968 43).
-[^234]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^235]: Originario art. 39bis. Nuovo testo giusta l’art. 144 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
-[^236]: Per. introdotto dal n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^237]: Per. introdotto dal n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^238]: Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^239]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^240]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^241]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^242]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^199]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
+[^200]: RS 831.101
+[^201]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
+[^202]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^203]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^204]: Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^205]: Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^206]: Nuovo testo del per. giusta il n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^207]: Introdotto dal n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^208]: Introdotto dal n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^209]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^210]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^211]: Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^212]: RS 831.26
+[^213]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^214]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^215]: Per. introdotto dal n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^216]: Abrogato dal n. I dell’O del 18 apr. 2012, con effetto dal 1° giu. 2012 (RU 2012 2403).
+[^217]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^218]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^219]: Nuovo testo giusta l’all. n. 4 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^220]: RS 210
+[^221]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^222]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^223]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^224]: Nuova espr. giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). Di detta mod. é tenuto conto in tutto il presente testo.
+[^225]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^226]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 606).
+[^227]: RS 831.10
+[^228]: RS 220
+[^229]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^230]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^231]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^232]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^233]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^234]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^235]: Originaria E. Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1986 (RU 1968 43).
+[^236]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^237]: Originario art. 39bis. Nuovo testo giusta l’art. 144 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
+[^238]: Per. introdotto dal n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^239]: Per. introdotto dal n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^240]: Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^241]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^242]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
 [^243]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^244]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^245]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^246]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^247]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^248]: Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^249]: Abrogate dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^250]: Introdotte dal n. I dell’O del 19 set. 2014 (RU 2014 3177). Abrogate dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^251]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^252]: Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^253]: Introdotta dal n. I dell’O del 29 nov. 1995 (RU 1996 691). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^254]: RS 831.30
-[^255]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5679). Abrogata dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^256]: Abrogato dal n. I dell’O del 19 set. 2014, con effetto dal 1° gen. 2015 (RU 2014 3177).
-[^257]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^258]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^259]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^260]: Originario tit. avanti l’art. 43. Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^261]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^262]: RS 831.101
-[^263]: RS 831.101
-[^264]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^265]: Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^266]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^267]: Per. abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^268]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^269]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^270]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^271]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^272]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^244]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^245]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^246]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^247]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^248]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^249]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^250]: Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^251]: Abrogate dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^252]: Introdotte dal n. I dell’O del 19 set. 2014 (RU 2014 3177). Abrogate dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^253]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^254]: Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^255]: Introdotta dal n. I dell’O del 29 nov. 1995 (RU 1996 691). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^256]: RS 831.30
+[^257]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5679). Abrogata dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^258]: Abrogato dal n. I dell’O del 19 set. 2014, con effetto dal 1° gen. 2015 (RU 2014 3177).
+[^259]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^260]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^261]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^262]: Originario tit. avanti l’art. 43. Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^263]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^264]: RS 831.101
+[^265]: Abrogato dall’all. n. 4 dell’O del 30 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 506).
+[^266]: Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^267]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^268]: Per. abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^269]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^270]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^271]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^272]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 [^273]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 [^274]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^275]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^276]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^277]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^275]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^276]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^277]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 [^278]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^279]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^280]: RS 831.101
-[^281]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^282]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^283]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^284]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^285]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^279]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^280]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^281]: RS 831.101
+[^282]: Nuovo testo giusta l’all. n. 3 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^283]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^284]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^285]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^286]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^287]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-[^288]: Nuovo testo giusta il n. I dell’O del 29 giu. 1983, in vigore dal 1° gen. 1984 (RU 1983 912). Questa mod. sostituisce quella risultante dall’art. 144 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni (RU 1983 38).
-[^289]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^290]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^291]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^292]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^287]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^288]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^289]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
+[^290]: Nuovo testo giusta il n. I dell’O del 29 giu. 1983, in vigore dal 1° gen. 1984 (RU 1983 912). Questa mod. sostituisce quella risultante dall’art. 144 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni (RU 1983 38).
+[^291]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^292]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^293]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^294]: Per. abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^295]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^296]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^297]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^298]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^299]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
-[^300]: Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° mar. 2012 (RU 2011 5679).
-[^301]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^302]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^303]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^304]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^305]: Originaria avanti l’art. 74. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^306]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^307]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^308]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^309]: RS 832.12
-[^310]: Introdotto dal n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^311]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^312]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^313]: Introdotto dal n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^314]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
-[^315]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^316]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^317]: Introdotta dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^318]: Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^319]: Introdotta dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^320]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^321]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^322]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^323]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^324]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^325]: Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^326]: Abrogate dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
-[^327]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^328]: Abrogata dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
-[^329]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^294]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^295]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^296]: Per. abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^297]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^298]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^299]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^300]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^301]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
+[^302]: Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° mar. 2012 (RU 2011 5679).
+[^303]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^304]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^305]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^306]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^307]: Originaria avanti l’art. 74. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^308]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^309]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^310]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^311]: RS 832.12
+[^312]: Introdotto dal n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^313]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^314]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^315]: Introdotto dal n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^316]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
+[^317]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^318]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^319]: Introdotta dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^320]: Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^321]: Introdotta dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^322]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^323]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^324]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^325]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^326]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^327]: Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^328]: Abrogate dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
+[^329]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
 [^330]: Abrogata dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
-[^331]: Introdotta dal n. I dell’O dell’11 set. 2002 (RU 2002 3721). Abrogata dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
-[^332]: RS 831.101
-[^333]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^334]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^335]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^336]: Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^337]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^338]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
-[^339]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^340]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^341]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^342]: Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 15 ago. 1998 (RU 1998 1839).
-[^343]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^344]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^345]: Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^346]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^347]: Correzione del 7 feb. 2023 (RU 2023 53).
-[^348]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). La mod. giusta l’all. 2 n. II 118 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo francese (RU 2022 568).
-[^349]: RS 832.102
-[^350]: RS 431.012.1
-[^351]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^352]: RS 832.102
+[^331]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^332]: Abrogata dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
+[^333]: Introdotta dal n. I dell’O dell’11 set. 2002 (RU 2002 3721). Abrogata dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
+[^334]: RS 831.101
+[^335]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^336]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^337]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^338]: Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^339]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^340]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^341]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^342]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^343]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^344]: Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 15 ago. 1998 (RU 1998 1839).
+[^345]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^346]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^347]: Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^348]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^349]: Correzione del 7 feb. 2023 (RU 2023 53).
+[^350]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). La mod. giusta l’all. 2 n. II 118 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo francese (RU 2022 568).
+[^351]: RS 832.102
+[^352]: RS 431.012.1
 [^353]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^354]: RS 831.10
-[^355]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^356]: Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
-[^357]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^354]: RS 832.102
+[^355]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^356]: RS 831.10
+[^357]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
 [^358]: Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
-[^359]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 691).
-[^360]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^361]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^362]: Introdotto dal n. III dell’O del 27 ott. 1987 (RU 1987 1397). Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5635).
-[^363]: RS 834.11
-[^364]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^365]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^366]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^367]: RS 831.101
-[^368]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^359]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^360]: Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
+[^361]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 691).
+[^362]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^363]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^364]: Introdotto dal n. III dell’O del 27 ott. 1987 (RU 1987 1397). Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5635).
+[^365]: RS 834.11
+[^366]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^367]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^368]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
 [^369]: RS 831.101
-[^370]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^371]: Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^372]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^373]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^374]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^375]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^376]: Introdotto dal n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994 (RU 1993 2925).
-[^377]: RS 831.10
-[^378]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^379]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^380]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^381]: Originario avanti l’art. 86. Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^370]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^371]: RS 831.101
+[^372]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^373]: Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^374]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^375]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^376]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^377]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^378]: Introdotto dal n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994 (RU 1993 2925).
+[^379]: RS 831.10
+[^380]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^381]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 [^382]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^383]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^384]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^385]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
-[^386]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^387]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^388]: Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-[^389]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^390]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^383]: Originario avanti l’art. 86. Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^384]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^385]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^386]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^387]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
+[^388]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^389]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^390]: Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
 [^391]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^392]: Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1284).
-[^393]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^394]: Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^395]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^396]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^397]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^398]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^399]: RS 832.20
-[^400]: RS 832.20
-[^401]: RS 832.202
-[^402]: Nuova numerazione giusta il n. II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^403]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^404]: RS 831.101
-[^405]: Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 3038). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^406]: Originario art. 89bis. Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^407]: Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^408]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^392]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^393]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^394]: Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1284).
+[^395]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^396]: Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^397]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^398]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^399]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^400]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^401]: RS 832.20
+[^402]: RS 832.20
+[^403]: RS 832.202
+[^404]: Nuova numerazione giusta il n. II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^405]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^406]: RS 831.101
+[^407]: Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 3038). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^408]: Originario art. 89bis. Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
 [^409]: Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^410]: Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^411]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^412]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^413]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-[^414]: Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2116).
-[^415]: Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^416]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^417]: RS 832.20
-[^418]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^419]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^420]: Introdotto dal n. I dell’O del 15 giu. 1992 (RU 1992 1251). Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^410]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^411]: Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^412]: Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^413]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^414]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^415]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
+[^416]: Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2116).
+[^417]: Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^418]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^419]: RS 832.20
+[^420]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^421]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^422]: Introdotti dal n. I dell’O del 15 giu. 1992 (RU 1992 1251). Abrogati dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^423]: Abrogati dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^424]: Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^425]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^426]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^422]: Introdotto dal n. I dell’O del 15 giu. 1992 (RU 1992 1251). Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^423]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^424]: Introdotti dal n. I dell’O del 15 giu. 1992 (RU 1992 1251). Abrogati dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^425]: Abrogati dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^426]: Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
 [^427]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^428]: RS 412.10
-[^429]: RS 412.101
-[^430]: Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^431]: Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° lug. 2007 (RU 2007 5155).
-[^432]: RS 151.3
-[^433]: RS 837.0
-[^434]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^435]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^428]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^429]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^430]: RS 412.10
+[^431]: RS 412.101
+[^432]: Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^433]: Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° lug. 2007 (RU 2007 5155).
+[^434]: RS 151.3
+[^435]: RS 837.0
 [^436]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^437]: RS 616.1
-[^438]: Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 561).
-[^439]: Abrogati dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^440]: Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594, 1975 900). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^441]: Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1374). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^442]: Abrogati dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^443]: Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2181). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^444]: Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^445]: Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1374). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^446]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^447]: RS 616.1
-[^448]: Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^449]: Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^450]: Introdotta dal n. I dell’O del 26 gen. 2011 (RU 2011 561). Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^451]: Introdotto dal n. I dell’O del 26 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 561).
-[^452]: Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^453]: Introdotto dal n. I dell’O del 2 feb. 2000 (RU 2000 1199). Nuovo testo giusta il n. I dell’O del 12 feb. 2003, in vigore dal 1° gen. 2004 (RU 2003 383). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^454]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^455]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005 (RU 2005 5635). Abrogato dal n. I dell’O del 19 set. 2014, con effetto dal 1° gen. 2015 (RU 2014 3177).
-[^456]: Abrogato dal n. I dell’O del 26 gen. 2011, con effetto dal 1° gen. 2011 (RU 2011 561).
-[^457]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del 4 dic. 2000, con effetto dal 1° gen. 2001 (RU 2001 89).
-[^458]: Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199).
-[^459]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1374).
-[^460]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^461]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^462]: Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^463]: Nuova numerazione giusta il n. II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^464]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
-[^465]: Abrogato dal n. I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
-[^466]: Abrogato dal n. I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
-[^467]: Introdotto dal n. I dell’O del 28 gen. 2004 (RU 2004 743). Nuovo testo giusta il n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^468]: RU 1987 456. Abrogate dal n. IV 45 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
-[^469]: RU 1987 1088. Abrogate dal n. IV 45 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
-[^470]: RU 1992 1251
-[^471]: RU 1993 2925
-[^472]: Questa disp. ha attualmente un nuovo testo.
-[^473]: RU 1995 5518. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^474]: RU 1996 1005. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^475]: RU 1996 2927
-[^476]: Questa disp. ha attualmente un nuovo testo.
-[^477]: Questa disp. ha attualmente un nuovo testo.
-[^478]: RU 1996 3133. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^479]: Abrogato dal n. II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^480]: RU 2001 89
-[^481]: RS 831.111. Ora: O concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità (OAF).
-[^482]: Abrogato dal n. II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^483]: RU 2003 2181. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^484]: RU 2003 3859
-[^485]: RU 2003 3837
-[^486]: Abrogato dal n. II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^487]: RU 2007 5155
-[^488]: RS 836.2
-[^489]: RU 2011 5679
-[^490]: RU 2005 3529, 2008 129, 2009 3171
+[^437]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^438]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^439]: RS 616.1
+[^440]: Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 561).
+[^441]: Abrogati dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^442]: Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594, 1975 900). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^443]: Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1374). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^444]: Abrogati dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^445]: Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2181). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^446]: Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^447]: Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1374). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^448]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^449]: RS 616.1
+[^450]: Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^451]: Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^452]: Introdotta dal n. I dell’O del 26 gen. 2011 (RU 2011 561). Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^453]: Introdotto dal n. I dell’O del 26 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 561).
+[^454]: Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^455]: Introdotto dal n. I dell’O del 2 feb. 2000 (RU 2000 1199). Nuovo testo giusta il n. I dell’O del 12 feb. 2003, in vigore dal 1° gen. 2004 (RU 2003 383). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^456]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^457]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005 (RU 2005 5635). Abrogato dal n. I dell’O del 19 set. 2014, con effetto dal 1° gen. 2015 (RU 2014 3177).
+[^458]: Abrogato dal n. I dell’O del 26 gen. 2011, con effetto dal 1° gen. 2011 (RU 2011 561).
+[^459]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del 4 dic. 2000, con effetto dal 1° gen. 2001 (RU 2001 89).
+[^460]: Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199).
+[^461]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1374).
+[^462]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^463]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^464]: Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^465]: Nuova numerazione giusta il n. II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^466]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^467]: Abrogato dal n. I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
+[^468]: Abrogato dal n. I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
+[^469]: Introdotto dal n. I dell’O del 28 gen. 2004 (RU 2004 743). Nuovo testo giusta il n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^470]: RU 1987 456. Abrogate dal n. IV 45 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
+[^471]: RU 1987 1088. Abrogate dal n. IV 45 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
+[^472]: RU 1992 1251
+[^473]: RU 1993 2925
+[^474]: Questa disp. ha attualmente un nuovo testo.
+[^475]: RU 1995 5518. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^476]: RU 1996 1005. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^477]: RU 1996 2927
+[^478]: Questa disp. ha attualmente un nuovo testo.
+[^479]: Questa disp. ha attualmente un nuovo testo.
+[^480]: RU 1996 3133. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^481]: Abrogato dal n. II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^482]: RU 2001 89
+[^483]: RS 831.111. Ora: O concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità (OAF).
+[^484]: Abrogato dal n. II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^485]: RU 2003 2181. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^486]: RU 2003 3859
+[^487]: RU 2003 3837
+[^488]: Abrogato dal n. II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^489]: RU 2007 5155
+[^490]: RS 836.2
 [^491]: RU 2011 5679
-[^492]: RU 2011 5659
-[^493]: RU 2017 7581
-[^494]: RU 2021 706
-[^495]: RU 2021 338
+[^492]: RU 2005 3529, 2008 129, 2009 3171
+[^493]: RU 2011 5679
+[^494]: RU 2011 5659
+[^495]: RU 2017 7581
+[^496]: RU 2021 706
+[^497]: RU 2021 338
+[^498]: RU 2023 635
