@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordonnance sur les explosifs du 27 novembre 2000 (OExpl)"
 short: "OExpl"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20230901-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20240101-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les explosifs
 
 (OExpl)[^1]
 
-du 27 novembre 2000 (État le 1<sup>er</sup> septembre 2023)
+du 27 novembre 2000 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -1382,13 +1382,13 @@ Les données sont proposées aux Archives fédérales suisses conformément à l
 La sécurité des données est garantie conformément à:
 
 - a.[^178] l’art. 8 LPD[^179];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^180].[^181]
+- b.[^180] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^181].[^182]
 
 <sup>2</sup> L’OCE prend les mesures nécessaires du point de vue organisationnel pour empêcher les accès non autorisés aux données.
 
-###### Art. 117k[^182] Droit d’accès des personnes concernées
+###### Art. 117k[^183] Droit d’accès des personnes concernées
 
-Le droit d’accès des personnes concernées aux données, de même que le droit à la rectification et à la destruction des données, sont régis par la LPD[^183].
+Le droit d’accès des personnes concernées aux données, de même que le droit à la rectification et à la destruction des données, sont régis par la LPD[^184].
 
 ###### Art. 117l Règlement de traitement
 
@@ -1396,19 +1396,19 @@ L’Office fédéral de la police édicte un règlement relatif au traitement de
 
 # Titre 10 Dispositions finales
 
-###### Art. 118[^184] Annexes
+###### Art. 118[^185] Annexes
 
 Le Département fédéral de justice et police peut adapter les annexes 1 à 16 aux circonstances.
 
-###### Art. 119[^185]
+###### Art. 119[^186]
 
-###### Art. 119a[^186] Dispositions transitoires relatives à la modification du 12 mai 2010
+###### Art. 119a[^187] Dispositions transitoires relatives à la modification du 12 mai 2010
 
-<sup>1</sup> et <sup>2</sup> ...[^187]
+<sup>1 et <sup>2</sup></sup> ...[^188]
 
 <sup>3</sup> Lors de l’entrée en vigueur de la modification du 12 mai 2010, aucune attestation de conformité ne doit être présentée pour les engins pyrotechniques au bénéfice d’une homologation délivrée selon l’ancien droit et non encore échue. Cette exemption ne pourra s’appliquer au-delà de la date d’expiration de l’homologation mais au plus tard jusqu’au 3 juillet 2017.
 
-<sup>4</sup> ...[^188]
+<sup>4</sup> ...[^189]
 
 <sup>5</sup> Si les normes requises pour la procédure d’évaluation de conformité prévue par l’art. 25 n’existent pas encore pour un engin pyrotechnique, l’OCE est compétent pour l’homologation selon les règles de l’annexe 16.
 
@@ -1420,15 +1420,15 @@ Le Département fédéral de justice et police peut adapter les annexes 1 à 16 
 
 <sup>9</sup> Les permis avec mention A portant une date d’examen antérieure au 1<sup>er</sup> janvier 1991, ainsi que la mention relative aux travaux de minage spéciaux déclenchement d’avalanches avec une date d’examen antérieure au 1<sup>er</sup> janvier 1988, n’autorisent toutefois l’utilisation des matières explosives que dans les limites admises jusqu’ici.
 
-###### Art. 119b[^189] Disposition transitoire relative à l’identification et à la traçabilité des explosifs
+###### Art. 119b[^190] Disposition transitoire relative à l’identification et à la traçabilité des explosifs
 
-Les exigences relatives à l’identification et à la traçabilité des explosifs formulées aux art. 20, 21 et 23, ainsi qu’à l’annexe 14, doivent être remplies dès le 5 avril 2013. Les exigences formulées à l’annexe 14, ch. 2, al. 10, et ch. 12 et 13 ne doivent toutefois être remplies qu’à partir du 5 avril 2015.[^190]
+Les exigences relatives à l’identification et à la traçabilité des explosifs formulées aux art. 20, 21 et 23, ainsi qu’à l’annexe 14, doivent être remplies dès le 5 avril 2013. Les exigences formulées à l’annexe 14, ch. 2, al. 10, et ch. 12 et 13 ne doivent toutefois être remplies qu’à partir du 5 avril 2015.[^191]
 
-###### Art. 119c[^191] Disposition transitoire relative aux étiquettes des engins pyrotechniques
+###### Art. 119c[^192] Disposition transitoire relative aux étiquettes des engins pyrotechniques
 
 Les étiquettes d’engins pyrotechniques comportant l’ancienne dénomination des catégories (1 à 4) sont tolérées sur le marché jusqu’au 31 janvier 2026 au plus tard.
 
-###### Art. 119d[^192] Dispositions transitoires relatives à la modification du 12 avril 2017
+###### Art. 119d[^193] Dispositions transitoires relatives à la modification du 12 avril 2017
 
 <sup>1</sup>
 
@@ -1439,19 +1439,19 @@ Une autorisation de fabrication ou d’importation peut être octroyée jusqu’
 
 <sup>2</sup> Les autorisations de fabrication ou d’importation octroyées avant le 3 juillet 2017 demeurent valables jusqu’à l’échéance de leur validité.
 
-<sup>3</sup> ...[^193]
+<sup>3</sup> ...[^194]
 
-###### Art. 119e[^194] Disposition transitoire relative à la modification du 18 novembre 2020
+###### Art. 119e[^195] Disposition transitoire relative à la modification du 18 novembre 2020
 
 Les engins pyrotechniques dont la fabrication ou l’importation a été autorisée conformément à l’art. 119*d*, al. 1 et 2, peuvent être mis à disposition sur le marché jusqu’au 31 janvier 2023 au plus tard.
 
-###### Art. 119f[^195] Disposition transitoire relative à la modification du 25 mai 2022
+###### Art. 119f[^196] Disposition transitoire relative à la modification du 25 mai 2022
 
-Les données visées aux art. 117*c*, let. c, et 117*d*, al. 2, qui figurent dans BARBARA lors de l’entrée en vigueur de la modification du 25 mai 2022 sont transférées dans le système d’information visé l’art. 21 de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles (LPSE)[^196] (art. 22, let. f, LPSE).
+Les données visées aux art. 117*c*, let. c, et 117*d*, al. 2, qui figurent dans BARBARA lors de l’entrée en vigueur de la modification du 25 mai 2022 sont transférées dans le système d’information visé l’art. 21 de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles (LPSE)[^197] (art. 22, let. f, LPSE).
 
 ###### Art. 120 Abrogation du droit en vigueur
 
-L’ordonnance du 26 mars 1980 sur les explosifs[^197] est abrogée.
+L’ordonnance du 26 mars 1980 sur les explosifs[^198] est abrogée.
 
 ###### Art. 121 Entrée en vigueur
 
@@ -1605,7 +1605,7 @@ Annexe 5
 | 10 000 | 150 | 390 | 755 |
 | 20 000 | 190 | 490 | 950 |
 | ... | ... | ... | ... |
-| Les chiffres figurant dans le tableau ci-dessus sont arrondis à cinq mètres près. |  |  |  |
+| [tab]Les chiffres figurant dans le tableau ci-dessus sont arrondis à cinq mètres près. |  |  |  |
 
 Légende:
 
@@ -1905,7 +1905,7 @@ Annexe 15
 
 # Équivalences terminologiques
 
-Pour interpréter correctement les directives 2014/28/UE[^198], 2013/29/UE[^199] et 2008/43/CE[^200], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
+Pour interpréter correctement les directives 2014/28/UE[^199], 2013/29/UE[^200] et 2008/43/CE[^201], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
 
 ## 1 Termes allemands
 
@@ -2209,24 +2209,25 @@ Police judiciaire fédérale
 [^177]: RS 152.1
 [^178]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^179]: RS 235.1
-[^180]: RS 120.73
-[^181]: Nouvelle teneur selon l’annexe ch. 37 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^182]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^183]: RS 235.1
-[^184]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^185]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
-[^186]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^187]: Abrogés par le ch. I de l’O du 12 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2627).
-[^188]: Abrogé par le ch. I de l’O du 21 mars 2012, avec effet au 4 avr. 2012 (RO 2012 1485).
-[^189]: Introduit par le ch. I de l’O du 21 mars 2012, en vigueur depuis le 4 avr. 2012 (RO 2012 1485)
-[^190]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
-[^191]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^192]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
-[^193]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er fév. 2021 (RO 2020 5763).
-[^194]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er fév. 2020 (RO 2020 5763).
-[^195]: Introduit par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^196]: RS 941.42
-[^197]: [RO 1980 536; 1990 1982; 1998 993; 2000 187 art. 21 ch. 9, 291 annexe ch. II 8]
-[^198]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^180]: Nouvelle teneur selon l’annexe 2 ch. II 44 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^181]: RS 128.1
+[^182]: Nouvelle teneur selon l’annexe ch. 37 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^183]: Nouvelle teneur selon l’annexe 2 ch. II 135 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^184]: RS 235.1
+[^185]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^186]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
+[^187]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^188]: Abrogés par le ch. I de l’O du 12 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2627).
+[^189]: Abrogé par le ch. I de l’O du 21 mars 2012, avec effet au 4 avr. 2012 (RO 2012 1485).
+[^190]: Introduit par le ch. I de l’O du 21 mars 2012, en vigueur depuis le 4 avr. 2012 (RO 2012 1485)
+[^191]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
+[^192]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^193]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
+[^194]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er fév. 2021 (RO 2020 5763).
+[^195]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er fév. 2020 (RO 2020 5763).
+[^196]: Introduit par l’annexe 2 ch. 10 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^197]: RS 941.42
+[^198]: [RO 1980 536; 1990 1982; 1998 993; 2000 187 art. 21 ch. 9, 291 annexe ch. II 8]
 [^199]: Cf. note de bas de page relative à l’art. 1a, al. 2.
 [^200]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^201]: Cf. note de bas de page relative à l’art. 1a, al. 2.
