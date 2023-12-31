@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "191.0.11"
 title: "Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.0.11/versions/7112/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.0.11/versions/8003/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5830"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg
 
 (Katholisches Kirchenstatut)
 
-vom 14.12.1996 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.12.1996 (Fassung in Kraft getreten am 01.01.2024)
 
 Die Katholiken[^1] des Kantons Freiburg, Gemeinschaft der in Jesus Christus versammelten Gläubigen, eins mit dem Diözesanbischof und dem Nachfolger Petri,
 
@@ -387,25 +387,19 @@ geben sich folgendes Kirchenstatut:
 
 ###### Art. 39 Besoldungskosten
 
-<sup>1</sup> Seelsorger, die berufsmässig für eine Pfarrei oder für eine Gruppe von Pfarreien tätig sind, werden von der Besoldungskasse an Stelle der Diözesanbehörde entlöhnt (Art. 40 ff.).
+<sup>1</sup> Seelsorger, die berufsmässig für eine Pfarrei oder für eine Gruppe von Pfarreien tätig sind, werden von der kantonalen Körperschaft an Stelle der Diözesanbehörde entlöhnt.
 
-<sup>2</sup> Die Ausgaben für diese Seelsorger werden von der betreffenden Pfarrei oder Gruppe von Pfarreien getragen, unter Vorbehalt der nachstehenden Bestimmungen über den Finanzausgleich.
+<sup>2</sup> Die Ausgaben für diese Seelsorger werden von der betreffenden Pfarrei oder Gruppe von Pfarreien getragen.
 
-<sup>3</sup> Haben mehrere Pfarreien für die Kosten aufzukommen und können sie sich über deren Verteilung nicht einigen, so werden die Kosten proportional zur Anzahl Mitglieder jeder Pfarrei aufgeteilt.
+<sup>3</sup> Haben mehrere Pfarreien für die Kosten aufzukommen und können sie sich über deren Verteilung nicht einigen, werden die Kosten proportional zur Anzahl Mitglieder jeder Pfarrei aufgeteilt.
 
-###### Art. 40 Kasse für die Besoldung der Pfarreiseelsorger – Ordentliche Aufgaben
+###### Art. 40 Einziehung und Verwaltung
 
-<sup>1</sup> Es wird eine Kasse für die Besoldung der Pfarreiseelsorger (KBP) errichtet, welche die Aufgabe hat, von den Pfarreien, an Stelle der Diözesanbehörde, die Beträge der Gehälter einzuziehen, die den Seelsorgern ausgerichtet werden.
+<sup>1</sup> Die kantonale Körperschaft zieht die Beträge der Gehälter ein, die den Seelsorgern ausgerichtet werden.
 
-<sup>2</sup> Alle Pfarreien des Kantons haben der KBP beizutreten.
+<sup>2</sup> Berechnung und Verwaltung werden durch ein Reglement näher bestimmt.
 
-###### Art. 41 Kasse für die Besoldung der Pfarreiseelsorger – Verwaltung
-
-<sup>1</sup> Die KBP wird von der kantonalen Körperschaft verwaltet.
-
-<sup>2</sup> Die Versammlung der KBP wird allein aus den Vertretern der Pfarreien in der Versammlung der kantonalen Körperschaft (Art. 54 Bst. a) gebildet.
-
-<sup>3</sup> Organisation und Verwaltung werden im Übrigen durch ein Reglement, das von der Versammlung der KBP erlassen wird, näher bestimmt.
+###### Art. 41 …
 
 ## 3.6 Finanzausgleich
 
@@ -675,7 +669,7 @@ geben sich folgendes Kirchenstatut:
 
 ###### Art. 71 Ausgabenbremse
 
-<sup>1</sup> Die Gesamtheit der von den Pfarreien für ein Jahr verlangten Beiträge darf nicht höher sein als 12,5% der Gesamtheit der Steuern nach Artikel 42 Abs. 2 Bst. a.
+<sup>1</sup> Die Gesamtheit der von den Pfarreien für ein Jahr verlangten Beiträge darf nicht höher sein als 15 Prozent der Gesamtheit der Steuern nach Artikel 42 Abs. 2 Bst. a.
 
 <sup>2</sup> Im Falle einer Änderung der von der kantonalen Körperschaft finanzierten Aufgaben kann die Versammlung diesen Prozentsatz mit einem Beschluss ändern, der vor der Behandlung des Voranschlags gefasst wird.
 
@@ -710,7 +704,7 @@ geben sich folgendes Kirchenstatut:
 
 <sup>3</sup> Die Pfarreien sind bei der Ausarbeitung der Vereinbarung anzuhören.
 
-<sup>4</sup> Die Vereinbarung bedarf der Zustimmung sowohl der Versammlung der kantonalen Körperschaft in ihrer ordentlichen Zusammensetzung (Art. 54) als auch der Versammlung der Kasse für die Besoldung der Pfarreiseelsorger (Art. 41).
+<sup>4</sup> Die Vereinbarung bedarf der Zustimmung der Versammlung der kantonalen Körperschaft.
 
 <sup>5</sup> Sie sieht ein Schiedsverfahren für die Bereinigung von Unstimmigkeiten bei ihrer Interpretation und ihrer Anwendung vor.
 
@@ -997,6 +991,10 @@ Dieses Statut ist vom Staatsrat am 08.04.1997 und von der Diözesanbehörde am 1
 
 Die Änderung von 16.06.2012 ist vom Staatsrat am 16.04.2013 und von der Diözesanbehörde am 11.04.2013 genehmigt worden.
 
+Die Änderung von 31.08.2017 ist vom Staatsrat am 09.10.2017 und von der Diözesanbehörde am 12.09.2017 genehmigt worden.
+
+Die Änderung von 17.06.2023 ist vom Staatsrat am 16.01.2024 und von der Diözesanbehörde am 27.03.2024 genehmigt worden.
+
 BL/AGS 1997 f 158 / d 160
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -1056,6 +1054,15 @@ BL/AGS 1997 f 158 / d 160
 | 31.08.2017 | Art. 55 | geändert | 01.01.2018 | 2018_015 |
 | 13.12.2017 | Art. 42 | geändert | 01.01.1998 | 2018_015 |
 | 31.01.2022 | Art. 79 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
+| 17.06.2023 | Art. 39 Abs. 1 | geändert | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 39 Abs. 2 | geändert | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 39 Abs. 3 | geändert | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 40 | Titel geändert | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 40 Abs. 1 | geändert | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 40 Abs. 2 | geändert | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 41 | aufgehoben | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 71 Abs. 1 | geändert | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 75 Abs. 4 | geändert | 01.01.2024 | 2024_033 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1084,8 +1091,15 @@ BL/AGS 1997 f 158 / d 160
 | Art. 38c | eingefügt | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 38d | eingefügt | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 39 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 39 Abs. 1 | geändert | 17.06.2023 | 01.01.2024 | 2024_033 |
+| Art. 39 Abs. 2 | geändert | 17.06.2023 | 01.01.2024 | 2024_033 |
+| Art. 39 Abs. 3 | geändert | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Art. 40 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 40 | Titel geändert | 17.06.2023 | 01.01.2024 | 2024_033 |
+| Art. 40 Abs. 1 | geändert | 17.06.2023 | 01.01.2024 | 2024_033 |
+| Art. 40 Abs. 2 | geändert | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Art. 41 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 41 | aufgehoben | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Abschnitt 3.6 | eingefügt | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 42 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 42 | geändert | 13.12.2017 | 01.01.1998 | 2018_015 |
@@ -1105,11 +1119,13 @@ BL/AGS 1997 f 158 / d 160
 | Art. 68 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 70 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 71 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 71 Abs. 1 | geändert | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Art. 72 | aufgehoben | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 73 | aufgehoben | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 74 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 74a | eingefügt | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 75 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 75 Abs. 4 | geändert | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Art. 79 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 79 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 82 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |

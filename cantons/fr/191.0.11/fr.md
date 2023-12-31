@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "191.0.11"
 title: "Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.0.11/versions/7112/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.0.11/versions/8003/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5830"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut des corporations ecclésiastiques catholiques du canton de Fribourg
 
 (Statut ecclésiastique catholique)
 
-du 14.12.1996 (version entrée en vigueur le 01.01.2022)
+du 14.12.1996 (version entrée en vigueur le 01.01.2024)
 
 Les Catholiques[^1] du canton de Fribourg, communauté de fidèles rassemblés en Jésus-Christ, en communion avec l'Evêque diocésain et le Successeur de Pierre,
 
@@ -387,25 +387,19 @@ Se donnent le présent Statut ecclésiastique:
 
 ###### Art. 39 Charge de la rémunération
 
-<sup>1</sup> Les agents pastoraux qui œuvrent à titre professionnel au sein d'une paroisse ou d'un groupe de paroisses sont rémunérés par la Caisse de rémunération pour le compte de l'Autorité diocésaine (art. 40ss).
+<sup>1</sup> Les agents pastoraux qui œuvrent à titre professionnel au sein d'une paroisse ou d'un groupe de paroisses sont rémunérés par la Corporation cantonale pour le compte de l'Autorité diocésaine.
 
-<sup>2</sup> Les dépenses relatives à ces agents sont supportées par la paroisse ou le groupe de paroisses concerné, sous réserve des dispositions ci-après relatives à la péréquation financière.
+<sup>2</sup> Les dépenses relatives à ces agents sont supportées par la paroisse ou le groupe de paroisses concerné.
 
 <sup>3</sup> Lorsqu'elles incombent à plusieurs paroisses et que celles-ci ne s'entendent pas sur une répartition, les dépenses sont réparties proportionnellement au nombre de paroissiens de chaque paroisse.
 
-###### Art. 40 Caisse de rémunération des ministères paroissiaux – Tâches ordinaires
+###### Art. 40 Encaissement et gestion
 
-<sup>1</sup> Il est institué une Caisse de rémunération des ministères paroissiaux (CMP), qui a pour tâche d'encaisser auprès des paroisses, pour le compte de l'Autorité diocésaine, les montants des rémunérations versées aux agents pastoraux.
+<sup>1</sup> La Corporation cantonale encaisse auprès des paroisses les montants des rémunérations versées aux agents pastoraux.
 
-<sup>2</sup> L'affiliation à la CMP est obligatoire pour toutes les paroisses du canton.
+<sup>2</sup> Le calcul et la gestion des encaissements sont fixés par un règlement.
 
-###### Art. 41 Caisse de rémunération des ministères paroissiaux – Gestion
-
-<sup>1</sup> La CMP est gérée par la Corporation cantonale.
-
-<sup>2</sup> Toutefois, l'assemblée de la CMP est formée des seuls représentants des paroisses à l'Assemblée de la Corporation cantonale (art. 54 let. a).
-
-<sup>3</sup> Pour le reste, un règlement, adopté par l'assemblée de la CMP, précise son organisation et son administration.
+###### Art. 41 …
 
 ## 3.6 Péréquation financière
 
@@ -675,7 +669,7 @@ Se donnent le présent Statut ecclésiastique:
 
 ###### Art. 71 Frein aux dépenses
 
-<sup>1</sup> L'ensemble des contributions demandées aux paroisses pour une année ne peut excéder 12,5% du total des impôts déterminé selon l'article 42 al. 2 let. a.
+<sup>1</sup> L'ensemble des contributions demandées aux paroisses pour une année ne peut excéder 15% du total des impôts déterminé selon l'article 42 al. 2 let. a.
 
 <sup>2</sup> En cas de modification des tâches financées par la Corporation cantonale, l'Assemblée est compétente pour revoir ce taux par une décision préalable à l'examen du budget.
 
@@ -710,7 +704,7 @@ Se donnent le présent Statut ecclésiastique:
 
 <sup>3</sup> Les paroisses sont consultées lors de l'élaboration de la convention.
 
-<sup>4</sup> La convention doit recueillir la double approbation de l'Assemblée de la Corporation cantonale dans sa composition ordinaire (art. 54) et de l'assemblée de la Caisse de rémunération des ministères paroissiaux (art. 41).
+<sup>4</sup> La convention doit recueillir l'approbation de l'assemblée de la Corporation cantonale.
 
 <sup>5</sup> Elle prévoit une procédure d'arbitrage pour le règlement de différends relatifs à son interprétation et à son application.
 
@@ -997,6 +991,10 @@ Ce statut a été approuvé par le Conseil d'Etat le 08.04.1997 et par l'Autorit
 
 La modification du 16.06.2012 a été approuvée par le Conseil d'Etat le 16.04.2013 et par l'Autorité diocésaine le 11.04.2013.
 
+La modification du 31.08.2017 a été approuvée par le Conseil d'Etat le 09.10.2017 et par l'Autorité diocésaine le 12.09.2017.
+
+La modification du 17.06.2023 a été approuvée par le Conseil d'Etat le 16.01.2024 et par l'Autorité diocésaine le 27.03.2024.
+
 BL/AGS 1997 f 158 / d 160
 
 # Tableau des modifications – Par date d'adoption
@@ -1056,6 +1054,15 @@ BL/AGS 1997 f 158 / d 160
 | 31.08.2017 | Art. 55 | modifié | 01.01.2018 | 2018_015 |
 | 13.12.2017 | Art. 42 | modifié | 01.01.1998 | 2018_015 |
 | 31.01.2022 | Art. 79 al. 2 | modifié | 01.01.2022 | 2022_010 |
+| 17.06.2023 | Art. 39 al. 1 | modifié | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 39 al. 2 | modifié | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 39 al. 3 | modifié | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 40 | titre modifié | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 40 al. 1 | modifié | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 40 al. 2 | modifié | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 41 | abrogé | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 71 al. 1 | modifié | 01.01.2024 | 2024_033 |
+| 17.06.2023 | Art. 75 al. 4 | modifié | 01.01.2024 | 2024_033 |
 
 # Tableau des modifications – Par article
 
@@ -1084,8 +1091,15 @@ BL/AGS 1997 f 158 / d 160
 | Art. 38c | introduit | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 38d | introduit | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 39 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 39 al. 1 | modifié | 17.06.2023 | 01.01.2024 | 2024_033 |
+| Art. 39 al. 2 | modifié | 17.06.2023 | 01.01.2024 | 2024_033 |
+| Art. 39 al. 3 | modifié | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Art. 40 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 40 | titre modifié | 17.06.2023 | 01.01.2024 | 2024_033 |
+| Art. 40 al. 1 | modifié | 17.06.2023 | 01.01.2024 | 2024_033 |
+| Art. 40 al. 2 | modifié | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Art. 41 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 41 | abrogé | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Section 3.6 | introduit | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 42 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 42 | modifié | 13.12.2017 | 01.01.1998 | 2018_015 |
@@ -1105,11 +1119,13 @@ BL/AGS 1997 f 158 / d 160
 | Art. 68 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 70 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 71 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 71 al. 1 | modifié | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Art. 72 | abrogé | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 73 | abrogé | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 74 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 74a | introduit | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 75 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
+| Art. 75 al. 4 | modifié | 17.06.2023 | 01.01.2024 | 2024_033 |
 | Art. 79 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 79 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 82 | modifié | 16.06.2012 | 01.10.2013 | 2014_044 |
