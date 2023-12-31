@@ -4,8 +4,8 @@ sr: "453.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/272"
 title: "Ordonnance du 20 avril 2016 sur le contrôle de l'origine licite des produits de la pêche maritime importés"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-272-20220101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-272-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le contrôle de l’origine licite des produits de la pêche maritime importés
 
-du 20 avril 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 avril 2016 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -250,9 +250,9 @@ S’il existe des doutes sur l’origine licite d’un lot et pour autant que le
 - e. les organisations internationales de l’alimentation et de la pêche;
 - f. les organes policiers nationaux et internationaux.
 
-###### Art. 24[^8] Sécurité informatique
+###### Art. 24[^8] Sécurité de l’information
 
-Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^9].
+Les mesures pour garantir la sécurité de l’information sont régies par l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^9].
 
 ###### Art. 25 Archivage et suppression des données
 
@@ -296,7 +296,7 @@ Un État du pavillon est inscrit à l’annexe 2 aux conditions suivantes:
 
 <sup>2</sup> Lors des investigations, il est notamment tenu compte des informations des autorités étrangères et des organisations internationales visées à l’art. 23 et des résultats des procédures de contrôle appliquées à l’importation des produits de la pêche.
 
-E<sup>3</sup> Si l’État concerné tolère, favorise ou promeut dans une mesure considérable la pêche illicite, non déclarée ou non réglementée, l’ensemble des produits de la pêche provenant de cet État est inscrit à l’annexe 5; autrement, seuls les produits de la pêche des espèces pour lesquelles la licéité des captures n’est pas garantie y sont inscrits.
+<sup>3</sup> Si l’État concerné tolère, favorise ou promeut dans une mesure considérable la pêche illicite, non déclarée ou non réglementée, l’ensemble des produits de la pêche provenant de cet État est inscrit à l’annexe 5; autrement, seuls les produits de la pêche des espèces pour lesquelles la licéité des captures n’est pas garantie y sont inscrits.
 
 <sup>4</sup> Les États du pavillon qu’il est prévu d’inscrire à l’annexe 5 sont préalablement consultés par le DFI.
 
@@ -605,7 +605,7 @@ Annexe 4
 
 # Déclaration établie par l’usine de transformation (modèle)
 
-Je confirme, par la présente, que les produits de la pêche transformés ci-après: ...
+Je confirme, par la présente, que les produits de la pêche transformés ci-après: …
 
 (description des produits et code de la nomenclature combinée) sont issus de captures pratiquées dans les limites fixées dans les certificats de capture suivants:
 
@@ -644,6 +644,6 @@ Annexe 5
 [^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
 [^6]: RS 916.472
 [^7]: Décision 2004/292/CE de la Commission du 30 mars 2004 relative à la mise en application du système TRACES et modifiant la décision 92/486/CEE, JO L 94 du 31.3.2004, p. 63; modifiée en dernier lieu par la décision 2005/515/CE, JO L 187 du 19.7.2005, p. 29.
-[^8]: Nouvelle teneur selon l’annexe ch. 27 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^9]: RS 120.73
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 28 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^9]: RS 128.1
 [^10]: RS 152.1

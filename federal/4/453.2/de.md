@@ -4,8 +4,8 @@ sr: "453.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/272"
 title: "Verordnung vom 20. April 2016 über die Kontrolle der rechtmässigen Herkunft von eingeführten Erzeugnissen der Meeresfischerei"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-272-20220101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-272-20240101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Kontrolle der rechtmässigen Herkunft von<br>eingeführten Erzeugnissen der Meeresfischerei
 
-vom 20. April 2016 (Stand am 1. Januar 2022)
+vom 20. April 2016 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -250,9 +250,9 @@ Bestehen Zweifel an der rechtmässigen Herkunft einer Sendung, so können die Sc
 - e. internationale Organisationen für Ernährung und Fischerei;
 - f. nationale und internationale Polizeiorgane.
 
-###### Art. 24[^8] Informatiksicherheit
+###### Art. 24[^8] Informationssicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^9].
+Die Massnahmen zur Gewährleistung der Informationssicherheit richten sich nach der Informationssicherheitsverordnung vom 8. November 2023[^9].
 
 ###### Art. 25 Archivierung und Löschung der Daten
 
@@ -650,6 +650,6 @@ Anhang 5
 [^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^6]: SR 916.472
 [^7]: Entscheidung 2004/292/EG der Kommission vom 30. März 2004 zur Einführung des TRACES-Systems und zur Änderung der Entscheidung 92/486/EWG, ABl. L 94 vom 31.3.2004, S. 63; zuletzt geändert durch Entscheidung 2005/515/EG, ABl. L 187 vom 19.7.2005, S. 29.
-[^8]: Fassung gemäss Anhang Ziff. 27 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^9]: SR 120.73
+[^8]: Fassung gemäss Anhang 2 Ziff. II 28 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^9]: SR 128.1
 [^10]: SR 152.1

@@ -4,8 +4,8 @@ sr: "453.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/272"
 title: "Ordinanza del 20 aprile 2016 concernente il controllo della provenienza legale dei prodotti della pesca marittima importati"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-272-20220101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-272-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente il controllo della provenienza legale dei prodotti della pesca marittima importati
 
-del 20 aprile 2016 (Stato 1° gennaio 2022)
+del 20 aprile 2016 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -157,7 +157,7 @@ Per la notifica preventiva, la persona responsabile deve registrare le scansioni
 
 ###### Art. 13 Organi di controllo
 
-L’USAV e l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^5] gli organi di controllo responsabili dell’applicazione della presente ordinanza.
+L’USAV e l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^5] sono gli organi di controllo responsabili dell’applicazione della presente ordinanza.
 
 ###### Art. 14 Controlli
 
@@ -250,9 +250,9 @@ Se sussistono dubbi sulla provenienza legale di una partita, le scansioni dei do
 - e. organizzazioni internazionali per la nutrizione e la pesca;
 - f. organi di polizia nazionali e internazionali.
 
-###### Art. 24[^8] Sicurezza informatica
+###### Art. 24[^8] Sicurezza delle informazioni
 
-I provvedimenti volti a garantire la sicurezza informatica sono retti dall’ordinanza del 27 maggio 2020[^9] sui ciber-rischi.
+I provvedimenti volti a garantire la sicurezza delle informazioni sono retti dall’ordinanza dell’8 novembre 2023[^9] sulla sicurezza delle informazioni.
 
 ###### Art. 25 Archiviazione e cancellazione dei dati
 
@@ -646,6 +646,6 @@ Allegato 5
 [^5]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^6]: RS 916.472
 [^7]: Decisione 2004/292/CE della Commissione, del 30 marzo 2004, relativa all’applicazione del sistema TRACES recante modifica della decisione 92/486/CEE, GU L 94 del 31.3.2004, pag. 63; modificata da ultimo dalla decisione 2005/515/CE, GU L 187 del 19.7.2005, pag. 29.
-[^8]: Nuovo testo giusta l’all. n. 27 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^9]: RS 120.73
+[^8]: Nuovo testo giusta l’all. 2 cifra II n. 28 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^9]: RS 128.1
 [^10]: RS 152.1
