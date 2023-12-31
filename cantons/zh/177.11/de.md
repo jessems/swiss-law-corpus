@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225362/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ für die Mitglieder der Kommissionen des Regierungsrates und seiner
 Direktionen sowie für Personen mit weiteren nebenamtlichen Aufgaben nach Massgabe der besonderen Verordnungen und Beschlüsse des
 Regierungsrates.
 
-1. 4. 23 - 120
+1. 4. 24 - 124
 
 1
 
@@ -131,7 +131,7 @@ Zuständigkeit zur Einreihung bis Lohnklasse 23.
 diese von der Direktion zusammen mit dem Personalamt oder vom
 zuständigen obersten kantonalen Gericht, auf dessen Wunsch mit Unterstützung des Personalamtes, im Verfahren gemäss § 8 Abs. 2 bewertet.
 
-1. 4. 23 - 120
+1. 4. 24 - 124
 
 3
 
@@ -226,7 +226,7 @@ Lohnerhöhung in die zweite Leistungsklasse gewährt werden.
 «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen
 gewährt werden.20
 
-1. 4. 23 - 120
+1. 4. 24 - 124
 
 5
 
@@ -325,7 +325,7 @@ Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jah
 wenn bei Auflösung des Arbeitsverhältnisses mindestens 21 Jahre im
 Dienst des Kantons zurückgelegt sind und bis zur Fälligkeit des nächsten Dienstaltersgeschenks nicht mehr als vier Dienstjahre fehlen.
 
-1. 4. 23 - 120
+1. 4. 24 - 124
 
 7
 
@@ -407,7 +407,7 @@ bereitung eingeschlossen, ein Taggeld gemäss Lohnklasse 25.
 2 Das Obergericht bestimmt für die Handelsrichterinnen und Handelsrichter die Vergütung für die Vorbereitung einer in der Folge nicht
 stattfindenden Sitzung und für die Mitwirkung bei Zirkularbeschlüssen. Für ausserordentliche Bemühungen kann die oder der Vorsitzende eine angemessene Zulage bewilligen.
 
-1. 4. 23 - 120
+1. 4. 24 - 124
 
 9
 
@@ -490,7 +490,7 @@ und der Vollzugsverordnungen von der Fachdirektion zur Vernehmlassung eingeladen
 a. eigene Rechtspersönlichkeit haben und
 b. wesentliche Teile des Personals oder einer Personalgruppe vertreten, die von der Änderung betroffen sind.
 
-1. 4. 23 - 120
+1. 4. 24 - 124
 
 11
 
@@ -581,7 +581,7 @@ sowie beim Anschluss an eine Einrichtung der beruflichen Vorsorge
 und bei der Auflösung eines Anschlussvertrages richten sich nach dem
 Bundesgesetz vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben7.
 
-1. 4. 23 - 120
+1. 4. 24 - 124
 
 13
 
@@ -661,7 +661,7 @@ seit 1. Januar 2010.
 seit 1. Januar 2010.
 2
 
-1. 4. 23 - 120
+1. 4. 24 - 124
 
 15
 
@@ -692,8 +692,8 @@ In Kraft seit 1. Juli 2022.
 seit 1. September 2022.
 27 Fassung gemäss RRB vom 16. März 2022 (OS 77, 395; ABl 2022-03-25). In Kraft
 seit 1. Oktober 2022.
-28 Fassung gemäss RRB vom 21. September 2022 (OS 78, 17; ABl 2022-09-30).
-In Kraft seit 1. Januar 2023.
+28 Fassung gemäss RRB vom 27. September 2023 (OS 79, 2; ABl 2023-10-02).
+In Kraft seit 1. Januar 2024.
 
 16
 
@@ -739,69 +739,69 @@ Maximum (LS 29)
 28
 29
 
-48 626
-49 262
-50 066
-51 064
-52 268
-53 703
-55 385
-57 344
-59 591
-62 150
-65 053
-68 316
-71 967
-76 028
-80 529
-85 491
-90 941
-96 907
-102 578
-109 664
-117 345
-124 819
-133 793
-143 460
-153 844
-164 982
-176 898
-189 636
-203 216
+49 404
+50 050
+50 867
+51 881
+53 104
+54 562
+56 271
+58 262
+60 544
+63 144
+66 094
+69 409
+73 118
+77 244
+81 817
+86 859
+92 396
+98 458
+104 219
+111 419
+119 223
+126 816
+135 934
+145 755
+156 306
+167 622
+179 728
+192 670
+206 467
 
-70 211
-71 144
-72 323
-73 776
-75 534
-77 630
-80 090
-82 942
-86 225
-89 964
-94 201
-98 969
-103 453
-109 384
-115 951
-122 355
-130 312
-139 026
-148 532
-158 878
-170 096
-182 236
-195 340
-209 449
-224 611
-240 868
-258 272
-271 176*
-284 503**
+71 334
+72 282
+73 480
+74 956
+76 743
+78 872
+81 371
+84 269
+87 605
+91 403
+95 708
+100 553
+105 108
+111 134
+117 806
+124 313
+132 397
+141 250
+150 909
+161 420
+172 818
+185 152
+198 465
+212 800
+228 205
+244 722
+262 404
+275 515*
+289 055**
 
 * In Lohnklasse 28 entspricht das Maximum der LS 27.
 ** In Lohnklasse 29 entspricht das Maximum der LS 25.
 
-1. 4. 23 - 120
+1. 4. 24 - 124
 
 17
