@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231312/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 405
 Verordnung
 zum Gesetz über die Volksschulbildung
 (Volksschulbildungsverordnung, VBV)
-vom 16. Dezember 2008 (Stand 1. August 2023)
+vom 16. Dezember 2008 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 37, 61a Absatz 4 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 19991,
@@ -684,39 +684,46 @@ Gestützt auf die Evaluationsergebnisse setzt die Schulleitung in Absprache mit 
 § 26 *
 
 Berechnungsgrundlagen der Kantonsbeiträge
-Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten des vorletzten
-Jahres von der Dienststelle Volksschulbildung jährlich neu berechnet. *
+Die Kantonsbeiträge für die Lernenden des Kindergartens oder der Basisstufe, der Primarschule und der Sekundarschule werden auf der Grundlage von Standardkosten pro
+Klasse und Schulstufe berechnet. *
 1
 
-Die Gemeinden ermitteln ihre Betriebskosten nach den folgenden Vorgaben: *
-Bei den Besoldungen der Lehrpersonen dürfen nur die Kosten berücksichtigt werden, die für kantonal vorgegebene Aufgaben anfallen.
-b.
-Für Bereiche mit kantonalen Vorgaben, namentlich die Schulleitungspensen, dürfen nur die Kosten für Aufwände im vorgegebenen Umfang berücksichtigt werden.
-c.
-Für Bereiche mit kantonalen Mindestvorgaben, namentlich die Integrative Förderung, dürfen nur die Kosten für Aufwände bis maximal fünf Prozent über der
-Mindestvorgabe berücksichtigt werden.
-d.
-Bei den Kosten für Schulbauten ist ein pauschaler Abzug von zehn Prozent für
-nichtschulische Zwecke vorzunehmen, sofern die Gemeinde keine direkte Umlage
-auf andere Aufgabenbereiche ausweist.
-e.
-Von den Kosten der allgemeinen Verwaltung, die Leistungen für die Schule erbringt, dürfen fünf Prozent eingerechnet werden, sofern die Gemeinde keine entsprechende Zeit- und Leistungserfassung führt.
+Für die Ermittlung der Standardkosten werden berücksichtigt: *
+a. * die Besoldung der Lehrpersonen pro Klasse aufgrund der Lektionenzahl gemäss
+den Wochenstundentafeln,
+b. * die Besoldung der Lehrpersonen für die Integrative Förderung,
+c. * die Besoldung der Fachpersonen der Schuldienste,
+d. * die Kosten der Lektionen des Schulpools,
+e. * die Raumkosten und die Kosten für den Betriebsunterhalt und
+f. * die übrigen Kosten wie die Besoldung der Schulleitung sowie die Aufwendungen
+für die Schuladministration und -verwaltung, für Transporte sowie für Lehrmittel
+und Unterrichtsmaterialien.
 2
-Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des
-Vorjahres massgebend.
+Für die Berechnung des Pro-Kopf-Beitrages ist die durchschnittliche Anzahl Lernender
+pro Klasse und Schulstufe massgebend. *
 1bis
 
-a.
+Der aus den Standardkosten errechnete Pro-Kopf-Beitrag wird von der Dienststelle
+Volksschulbildung jährlich an die Besoldungsentwicklung der Lehrpersonen und der
+Fachpersonen der schulischen Dienste sowie an die geänderten kantonalen Vorgaben
+angepasst. *
+3
 
 Nr. 405
 
 13
 
+Spätestens alle vier Jahre oder wenn sonstige Änderungen eine Anpassung erfordern,
+berechnet die Dienststelle Volksschulbildung die Standardkosten in Zusammenarbeit
+mit der Volksschuldelegation neu. *
+4
+
 § 27
 
 Kantonsbeiträge
 Die Kantonsbeiträge werden an die Wohnortsgemeinden der Lernenden, welche eine
-öffentliche Schule besuchen, ausgerichtet.
+öffentliche Schule besuchen, ausgerichtet. Massgebend ist die Anzahl Lernender am
+1. September des Vorjahres. *
 1
 
 Für Lernende, die auf das zweite Semester des Schuljahres in den Kindergarten oder
@@ -731,28 +738,18 @@ Die Beiträge werden monatlich ausgezahlt.
 § 28
 
 Beiträge an schul- und familienergänzende Tagesstrukturen
-Der Kanton leistet gestützt auf die Anzahl belegter Plätze (Stichtage 1. September und
-1. März) Beiträge an schul- und familienergänzende Tagesstrukturen, sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung und die von der
-Dienststelle Volksschulbildung erlassenen Richtlinien eingehalten werden. *
+Der Kanton leistet Beiträge an schul- und familienergänzende Tagesstrukturen, sofern
+die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung und die
+von der Dienststelle Volksschulbildung erlassenen Richtlinien eingehalten werden. *
 1
 
-Die Beiträge werden als Pauschalen geleistet. Die Pauschale für alle vier Betreuungselemente der schul- und familienergänzenden Tagesstrukturen umfasst 20 Anteile und
-wird wie folgt auf die einzelnen Elemente aufgeteilt:
-a.
-Betreuungselement I:
-1 Anteil
-b.
-Betreuungselement II:
-8 Anteile
-c.
-Betreuungselement III:
-5 Anteile
-d.
-Betreuungselement IV:
-6 Anteile
+Der Kantonsbeitrag deckt nach Abzug der Elternbeiträge und allfälliger weiterer Einnahmen die Hälfte der anerkannten Nettobetriebskosten. Die Dienststelle Volksschulbildung legt die anerkannten Nettobetriebskosten fest. *
+a. * …
+b. * …
+c. * …
+d. * …
 2bis
-Für Lernende, die auf das zweite Semester des Schuljahres in die schul- und familienergänzenden Tagesstrukturen eintreten, wird der Wohnortsgemeinde die Hälfte des
-jährlichen Kantonsbeitrages ausgerichtet. *
+Die Beiträge werden im Folgejahr gestützt auf die Abrechnung der Gemeinden ausgerichtet. *
 2
 
 Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit
@@ -774,24 +771,31 @@ ein Angebot der frühen Sprachförderung gemäss Absatz 1 besucht. Stichtag ist 
 1. September. *
 2
 
-Die Pauschalen orientieren sich an den Durchschnittskosten entsprechender Angebote
-und sollen durchschnittlich einen Viertel der Kosten decken.
-3
-
 14
 
 Nr. 405
 
-§ 28b * Beiträge an Schulen mit einem hohen Anteil fremdsprachiger Lernender
-Der Kanton leistet Schulen mit einem Anteil von mehr als 35 Prozent fremdsprachigen
-Lernenden pro Schuljahr (Stichtag 1. September) folgende Zusatzbeiträge:
+Die Pauschalen werden von der Dienststelle Volksschulbildung festgelegt. Sie orientieren sich an den Durchschnittskosten entsprechender Angebote und decken durchschnittlich die Hälfte der nach Abzug der Elternbeiträge verbleibenden Kosten. *
+3
+
+§ 28b * Beiträge für Lernende fremder Sprache *
+Der Kanton richtet Schulen mit einem Anteil von mehr als 35 Prozent fremdsprachigen
+Lernenden pro Schuljahr folgende Zusatzbeiträge aus: *
 a.
 Schulen mit weniger als 100 Lernenden: 40 000 Franken,
 b.
 Schulen mit 100 bis 250 Lernenden: 70 000 Franken,
 c.
 Schulen mit mehr als 250 Lernenden: 100 000 Franken.
+2
+Der Kanton leistet einen Pro-Kopf-Beitrag für Lernende fremder Sprache. Dieser berechnet sich aus den Kosten für die Angebote in «Deutsch als Zweitsprache» (DaZ) und
+für den Beizug von Übersetzerinnen und Übersetzern. Er wird von der Dienststelle
+Volksschulbildung pro Schulstufe festgelegt. *
 1
+
+Als fremdsprachige Lernende gelten jene Lernenden, welche Lektionen in «Deutsch
+als Zweitsprache» (DaZ) besuchen. Stichtag ist der 1. September des Vorjahres. *
+3
 
 § 29 *
 
@@ -812,19 +816,7 @@ Ein allfälliger Überschuss oder ein Fehlbetrag wird bei der nächsten Rechnung
 berücksichtigt.
 3
 
-§ 29b * Ausgleichzahlungen der Gemeinden
-Die Gemeinden leisten dem Kanton pro Klasse, welche die Vorgaben der Klassengrössen gemäss § 7 unterschreitet, folgende Ausgleichszahlung:
-a.
-Kindergarten und Basisstufe: 3750 Franken pro Semester,
-b.
-Primarschule: 10 000 Franken pro Schuljahr,
-c.
-Sekundarschule: 12 500 Franken pro Schuljahr.
-2
-Für die Berechnung der Zahlung ist die Anzahl Lernender am 1. September des Schuljahres massgebend. Werden die Mindestvorgaben im Kindergarten und in der Basisstufe
-im zweiten Semester erfüllt, ist für dieses Semester keine Zahlung zu leisten.
-1
-
+§ 29b * …
 § 30
 1
 
@@ -838,20 +830,20 @@ b.
 der Primarstufe höchstens 800 Franken,
 c.
 der Sekundarstufe I höchstens 1000 Franken.
-3
+2
+
+Nr. 405
+
+15
+
 Beiträge können gewährt werden, wenn die Privatschule
 a.
 einem öffentlichen Bedürfnis entspricht und die Volksschule entlastet,
 b.
 die in der Betriebsbewilligung aufgeführten Auflagen erfüllt,
-2
-
-Nr. 405
 c.
-
-15
-
 während mindestens vier Jahren nach Erteilung der Betriebsbewilligung erfolgreich tätig war.
+3
 
 § 31 *
 
@@ -888,21 +880,25 @@ Aufhebung eines Erlasses
 Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 19995 wird aufgehoben.
 1
 
-§ 35
-1
-
 4
 5
-
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
 
 SRL Nr. 40
 G 1999 369 (SRL Nr. 405)
 
 16
 
+§ 35
+1
+
+Inkrafttreten
+Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+
 Nr. 405
+
+Nr. 405
+
+17
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1215,7 +1211,7 @@ G 2019-041
 G 2019-041
 G 2019-041
 
-Nr. 405
+18
 Element
 § 22c
 § 22c Abs. 1
@@ -1237,16 +1233,41 @@ Element
 § 25 Abs. 4
 § 26
 § 26 Abs. 1
+§ 26 Abs. 1
 § 26 Abs. 1bis
+§ 26 Abs. 1bis
+§ 26 Abs. 1bis, a.
+§ 26 Abs. 1bis, b.
+§ 26 Abs. 1bis, c.
+§ 26 Abs. 1bis, d.
+§ 26 Abs. 1bis, e.
+§ 26 Abs. 1bis, f.
+§ 26 Abs. 2
+§ 26 Abs. 3
+§ 26 Abs. 4
+§ 27 Abs. 1
 § 27 Abs. 2
 § 28 Abs. 1
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 2, a.
+§ 28 Abs. 2, b.
+§ 28 Abs. 2, c.
+§ 28 Abs. 2, d.
+§ 28 Abs. 2bis
 § 28 Abs. 2bis
 § 28a
 § 28a Abs. 2
+§ 28a Abs. 3
 § 28b
+§ 28b
+§ 28b Abs. 1
+§ 28b Abs. 2
+§ 28b Abs. 3
 § 29
 § 29
 § 29a
+§ 29b
 § 29b
 § 30 Abs. 2
 § 31
@@ -1257,7 +1278,7 @@ Element
 § 33a
 § 33b
 
-17
+Nr. 405
 Beschlussdatum
 14.02.2017
 17.09.2019
@@ -1279,17 +1300,42 @@ Beschlussdatum
 11.06.2019
 05.03.2013
 12.12.2017
+27.06.2023
 12.12.2017
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
 24.05.2011
 17.09.2019
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
 17.09.2019
+27.06.2023
 24.05.2016
 17.09.2019
+27.06.2023
 17.09.2019
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
 12.04.2011
 24.05.2016
 17.09.2019
 17.09.2019
+27.06.2023
 05.03.2013
 06.01.2015
 24.05.2011
@@ -1320,17 +1366,42 @@ Inkrafttreten
 01.08.2019
 01.04.2013
 01.01.2018
+01.01.2024
 01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.08.2011
 01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2020
+01.01.2024
+01.08.2016
+01.01.2020
+01.01.2024
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.08.2011
 01.08.2016
 01.01.2020
 01.01.2020
-01.08.2011
-01.08.2016
-01.01.2020
-01.01.2020
+01.01.2024
 01.04.2013
 01.01.2015
 01.08.2011
@@ -1361,17 +1432,42 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
 eingefügt
 geändert
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
 geändert
 geändert
 Titel geändert
@@ -1402,17 +1498,42 @@ G 2016 83
 G 2019-021
 G 2013 59
 G 2017-112
+G 2023-063
 G 2017-112
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
 G 2011 162
 G 2019-041
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
 G 2019-041
+G 2023-063
 G 2016 83
 G 2019-041
+G 2023-063
 G 2019-041
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
 G 2011 135
 G 2016 83
 G 2019-041
 G 2019-041
+G 2023-063
 G 2013 59
 G 2015 20
 G 2011 162
@@ -1422,9 +1543,9 @@ G 2011 162
 G 2022-003
 G 2023-047
 
-18
-
 Nr. 405
+
+19
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1737,7 +1858,7 @@ G 2018-029
 G 2018-029
 G 2018-029
 
-Nr. 405
+20
 Beschlussdatum
 01.05.2018
 01.05.2018
@@ -1778,8 +1899,33 @@ Beschlussdatum
 04.01.2022
 09.05.2023
 09.05.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
+27.06.2023
 
-19
+Nr. 405
 Inkrafttreten
 01.08.2018
 01.08.2018
@@ -1820,6 +1966,31 @@ Inkrafttreten
 01.08.2022
 01.08.2023
 01.08.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 § 7 Abs. 3, a.
@@ -1861,6 +2032,31 @@ Ingress
 § 33a
 § 15 Abs. 2, b.
 § 33b
+§ 26 Abs. 1
+§ 26 Abs. 1bis
+§ 26 Abs. 1bis, a.
+§ 26 Abs. 1bis, b.
+§ 26 Abs. 1bis, c.
+§ 26 Abs. 1bis, d.
+§ 26 Abs. 1bis, e.
+§ 26 Abs. 1bis, f.
+§ 26 Abs. 2
+§ 26 Abs. 3
+§ 26 Abs. 4
+§ 27 Abs. 1
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 2, a.
+§ 28 Abs. 2, b.
+§ 28 Abs. 2, c.
+§ 28 Abs. 2, d.
+§ 28 Abs. 2bis
+§ 28a Abs. 3
+§ 28b
+§ 28b Abs. 1
+§ 28b Abs. 2
+§ 28b Abs. 3
+§ 29b
 
 Änderung
 eingefügt
@@ -1902,6 +2098,31 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
 
 Fundstelle G
 G 2018-029
@@ -1943,3 +2164,32 @@ G 2022-003
 G 2022-003
 G 2023-047
 G 2023-047
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+G 2023-063
+
+Nr. 405
+
+21
