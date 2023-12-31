@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-415-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-415-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative aux émoluments perçus<br>par l’Office fédéral de l�
 
 (OEmol-OFAG)
 
-du 16 juin 2006 (Etat le 1<sup>er</sup> janvier 2022)
+du 16 juin 2006 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -80,15 +80,15 @@ Annexe 1
 
 |  | Francs |
 |---|---|
-| 1 Ordonnance du 22 septembre 1997 sur l’agriculture biologique**[^18]** |  |
+| 1 Ordonnance du 22 septembre 1997 sur l’agriculture biologique[^18] |  |
 | 1.1 Examen relatif à l’autorisation d’une reconversion par étapes (art. 9) | 200 |
 | 1.2 Examen d’une demande concernant l’utilisation temporaire d’ingrédients d’origine agricole non admis par le département (art. 16*k*, al. 3) | 250 |
 | 1.3 Examen de demandes de prolongation d’autorisations délivrées | 100 |
-| 2 Ordonnance du 7 décembre 1998 sur les zones agricoles**[^19]** |  |
+| 2 Ordonnance du 7 décembre 1998 sur les zones agricoles[^19] |  |
 | 2.1 Décision de non-entrée en matière sur une demande<br>de modification des limites de zones (art. 6) | 300 |
 | 2.2 Décision matérielle sur une demande de modification<br>des limites de zones (art. 6); demande individuelle | 600 |
 | 2.3 Décision matérielle sur une demande de modification<br>des limites de zones (art. 6); plusieurs requérants | 1200 |
-| 3 Ordonnance de l’OFAG du 7 décembre 1998 concernant le contrôle des moûts de raisin, jus de raisin et vins destinés à l’exportation**[^20]** |  |
+| 3 Ordonnance de l’OFAG du 7 décembre 1998 concernant le contrôle des moûts de raisin, jus de raisin et vins destinés à l’exportation[^20] |  |
 | 3.1 Analyse standard pour le contrôle de la qualité de moûts et jus de raisin (art. 2, al. 1, let. a) | 180 |
 | 3.2 Analyse standard pour le contrôle de la qualité de vins et moûts de raisin partiellement fermentés (art. 2, al. 1, let. b) | 250 |
 | 3.3 Analyses supplémentaires (art. 2, al. 2): |  |
@@ -98,14 +98,14 @@ Annexe 1
 | d. levures et bactéries lactiques (détermination microbiologique) | 80 |
 | e. méthanol (GC) | 80 |
 | f. chlorures et sulfates (photométrie) | 50 |
-| 4 Ordonnance du 7 décembre 1998 sur le matériel de multiplication**[^21]** |  |
+| 4 Ordonnance du 7 décembre 1998 sur le matériel de multiplication[^21] |  |
 | 4.1 Traitement d’une demande d’inscription au catalogue national des variétés ou dans la liste des variétés (art. 4 et 9) | 150 |
 | 4.2 Contrôle des semences et des plants (art. 22, al. 4): |  |
 | 4.2.1 Prélèvement d’échantillons | 50 |
 | 4.2.2 Analyse complète (pureté, faculté germinative, nombre de semences étrangères) d’échantillons épurés pour la certification des semences de: |  |
 | a. céréales, maïs et légumineuses à grosses graines | 55 |
 | b. autres espèces | 90 |
-| 5 Ordonnance du DEFR du 7 décembre 1998 sur les semences et plants**[^22]** |  |
+| 5 Ordonnance du DEFR du 7 décembre 1998 sur les semences et plants[^22] |  |
 | 5.1 Examen de la valeur culturale et d’utilisation (art. 17);<br>émolument annuel pour: |  |
 | a. pommes de terre: |  |
 | 1. une variété | 4000 |
@@ -117,20 +117,18 @@ Annexe 1
 | 5.3 Contrôle cultural des lots de semences de pré-base et des lots de semences de base, par échantillon (art. 24, al. 3) | 40 |
 | 5.4 Examen et approbation d’une dénomination variétale (art. 16*a*) | 100 |
 | 6 … |  |
-| 7 Ordonnance du 10 janvier 2001 sur les engrais**[^23]** |  |
-| 7.1 Traitement d’une demande d’inscription d’un type d’engrais dans la liste des engrais (art. 7) | 200 |
-| 7.2 Traitement d’une demande d’autorisation d’un engrais (art. 10) | 200 |
-| 7.3 Traitement d’une annonce d’engrais (art. 19) | 100 |
-| 7.4 Analyses de contrôle (art. 29): |  |
-| Analyse de compost MS, MO, conductibilité, N, P, K, Ca, Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn | 570 |
-| 8 Ordonnance du 26 octobre 2011 sur les aliments pour <br>animaux**[^24]** |  |
+| 7 Ordonnance du 1<sup>er</sup> novembre 2023 sur les engrais[^23] |  |
+| 7.1 Traitement d’une demande d’autorisation d’un engrais (art. 20) | 200 |
+| 8 Ordonnance du 26 octobre 2011 sur les aliments pour <br>animaux[^24] |  |
 | 8.1 Traitement d’une demande d’inscription dans la liste des additifs homologués (art. 20) | 100 |
 | 8.2 Traitement d’une demande d’autorisation pour un additif utilisé dans les aliments pour animaux (art. 22) | 1400 |
 | 8.3 Traitement d’une demande d’inscription dans la liste des aliments OGM pour animaux (art. 62) | 1400 |
 | 8.4 Contrôle d’un aliment pour animaux (art. 70) si le produit est conforme; sinon, l’émolument est calculé selon l’art. 4, al. 2 | 70 |
 | 8.5 Traitement d’une demande de renouvellement (art. 31) ou d’extension d’une autorisation (art. 22) pour un additif utilisé dans les aliments pour animaux | 400 |
-| 9 ... |  |
-| 10 Ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture**[^25]** |  |
+| 8.6 Contrôles renforcés des aliments pour animaux provenant de pays tiers, même s’ils ne donnent lieu à aucune contestation (art. 58, en lien avec l’art. 3 de l’ordonnance du 26 octobre 2011 sur le Livre des aliments pour animaux[^25]), émolument par lot. | 50 |
+| 8.7 Analyses dans le cadre des contrôles renforcés d’aliments pour animaux provenant de pays tiers (art. 58, en lien avec l’art. 3 de l’ordonnance sur le Livre des aliments pour animaux). | Dépenses <br>effectives |
+| 9 … |  |
+| 10 Ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^26] |  |
 | 10.1 Raccordement d’un système d’information externe au système IAM du portail Internet Agate (art. 20*a*, al. 4): |  |
 | a. montant forfaitaire unique pour le travail lié au raccordement | 1300–3300 |
 | b. montant forfaitaire annuel pour la couverture des frais de licence et d’assistance technique | 500–2000 |
@@ -160,7 +158,7 @@ Annexe 2
 | e. Quantités transformées mensuellement, par produit et <br>par utilisateur, y compris les données suivantes:– commune d’appartenance;– canton d’appartenance;– exploitation à l’année ou d’estivage;– vente directe ou non;– mise en valeur de lait bio ou non;– mise en valeur de lait produit sans ensilage ou non | 0.50 par produit transformé selon la liste des produits TSM et par utilisateur de lait; au maximum 5 par utilisateur de lait |
 | 1.3 Aucun émolument n’est prélevé | [tab] |
 | a. de personnes soumises à annonce qui acquièrent les données annoncées par elles; |  |
-| b. pour l’acquisition de données laitières selon les annexes 1 et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs[^26]. |  |
+| b. pour l’acquisition de données laitières selon les annexes 1 et 2 de l’ordonnance du 30 octobre 2002 sur les interprofessions et les organisations de producteurs[^27]. |  |
 | 2 Évaluations standard |  |
 | Abonnement annuel pour l’accès à la plateforme d’évaluation de l’OFAG, pour pouvoir télécharger les évaluations standard des domaines suivants:– Structures des exploitations laitières en Suisse– Mise en valeur– Marché– Dépenses de la Confédération | Abonnement pour 1 personne physique: 300 par année; abonnement pour 1 entreprise (2–5 personnes physiques): 600 par année |
 | 3 Évaluations individuelles sur demande et acquisitions d’évaluations standard individuelles |  |
@@ -170,7 +168,7 @@ Annexe 3
 
 (art. 4, al. 1<sup>bis</sup>)
 
-# Émoluments pour prestations de services et décisions en relation avec l’ordonnance du 31 octobre 2018 sur la santé des végétaux (OSaVé)[^27]
+# Émoluments pour prestations de services et décisions en relation avec l’ordonnance du 31 octobre 2018 sur la santé des végétaux (OSaVé)[^28]
 
 |  |  | Francs/Temps de travail/ Dépenses effectives |
 |---|---|---|
@@ -230,6 +228,7 @@ Annexe 3
 [^22]: RS 916.151.1
 [^23]: RS 916.171
 [^24]: RS 916.307
-[^25]: RS 919.117.71
-[^26]: RS 919.117.72
-[^27]: RS 916.20
+[^25]: RS 916.307.1
+[^26]: RS 919.117.71
+[^27]: RS 919.117.72
+[^28]: RS 916.20
