@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordonnance du 11 novembre 2020 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20230901-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection civile
 
 (OPCi)
 
-du 11 novembre 2020 (État le 1<sup>er</sup> septembre 2023)
+du 11 novembre 2020 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -332,7 +332,7 @@ Donnent droit à la solde:
 
 ###### Art. 27 Calcul de la solde
 
-<sup>1</sup> Le montant de la solde est calculé en fonction du grade; les montants auxquels les grades donnent droit sont fixés dans l’annexe 1.
+<sup>1</sup> Le montant de la solde est calculé en fonction du grade conformément à l’art. 31, al. 1, de l’ordonnance du 21 février 2018 sur l’administration de l’armée[^6].[^7]
 
 <sup>2</sup> Les services qui correspondent à un grade supérieur ne donnent pas droit à une solde plus élevée.
 
@@ -406,12 +406,12 @@ Les contrôles effectués par la protection civile dans le Système d’informat
 - d. l’émission d’annonces préalables de services et de convocations;
 - e. l’administration de la correspondance;
 - f. la saisie des jours de service de protection civile accomplis;
-- g.[^6] l’administration des personnes effectuant du service volontaire et des autres personnes visées à l’art. 4, al. 4, de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée et du DDPS (OSIAr)[^7];
+- g.[^8] l’administration des personnes effectuant du service volontaire et des autres personnes visées à l’art. 4, al. 4, de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée et du DDPS (OSIAr)[^9];
 - h. le classement des documents établis ou reçus en lien avec les personnes astreintes, avec les personnes aptes à servir dans la protection civile, avec les personnes effectuant du service de protection civile ou avec un service de protection civile.
 
 <sup>2</sup> Les contrôles relèvent des services cantonaux compétents.
 
-<sup>3</sup> Le responsable des données contenues dans le SIPA est le commandement de l’Instruction (art. 2*a* et annexe 1 OSIAr). L’OFPP est le responsable des données pour le domaine de la protection civile.[^8]
+<sup>3</sup> Le responsable des données contenues dans le SIPA est le commandement de l’Instruction (art. 2*a* et annexe 1 OSIAr). L’OFPP est le responsable des données pour le domaine de la protection civile.[^10]
 
 ###### Art. 38 Exactitude des données contenues dans le SIPA
 
@@ -465,7 +465,7 @@ Toute personne qui ne peut entrer en service pour des raisons de santé doit ave
 
 <sup>3</sup>
 
-Par employés des autorités responsables de la protection civile au sens de l’art. 1*a*, al. 3, de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^9], on entend les personnes suivantes qui sont liées par un rapport de travail à plein temps ou à temps partiel avec un service public:
+Par employés des autorités responsables de la protection civile au sens de l’art. 1*a*, al. 3, de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^11], on entend les personnes suivantes qui sont liées par un rapport de travail à plein temps ou à temps partiel avec un service public:
 
 - a. les commandants de la protection civile et leurs remplaçants;
 - b. les instructeurs de la protection civile.
@@ -521,7 +521,7 @@ Le canton dans lequel se déroule l’intervention doit prouver qu’il dispose 
 
 ###### Art. 52 Versement d’une part du bénéfice au Fonds de compensation du régime des allocations pour perte de gain
 
-<sup>1</sup> Si la manifestation permet au demandeur de réaliser un bénéfice considérable, il doit en verser une part appropriée au Fonds de compensation du régime des allocations pour perte de gain. Il fournit sur demande à l’OFPP le décompte final de la manifestation.[^10]
+<sup>1</sup> Si la manifestation permet au demandeur de réaliser un bénéfice considérable, il doit en verser une part appropriée au Fonds de compensation du régime des allocations pour perte de gain. Il fournit sur demande à l’OFPP le décompte final de la manifestation.[^12]
 
 <sup>2</sup> Le montant à verser correspond au maximum à la somme versée au titre de l’allocation pour perte de gain aux personnes astreintes engagées.
 
@@ -865,7 +865,7 @@ L’OFPP approuve le projet si les conditions suivantes sont réunies:
 
 <sup>3</sup> Les éventuels dommages causés par des événements plus rares, qui se produisent tous les 1000 ans au plus, doivent être réduits au minimum par des mesures architecturales et organisationnelles.
 
-<sup>4</sup> Les abris pour biens culturels doivent correspondre à l’état actuel de la technique pour résister aux conséquences d’événements dommageables, notamment liés aux dangers naturels, et doivent être réalisés au minimum dans la classe d’ouvrage II selon la norme SIA 261[^11].
+<sup>4</sup> Les abris pour biens culturels doivent correspondre à l’état actuel de la technique pour résister aux conséquences d’événements dommageables, notamment liés aux dangers naturels, et doivent être réalisés au minimum dans la classe d’ouvrage II selon la norme SIA 261[^13].
 
 <sup>5</sup> L’enveloppe de protection doit être conçue pour une durée d’utilisation d’au moins 100 ans.
 
@@ -1153,9 +1153,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 
 Annexe 1
 
-(art. 27, al. 1, et 30, al. 2 et 3)
+(art. 30, al. 2 et 3)
 
-# Fonctions et grades dans la protection civile, solde
+# Fonctions et grades dans la protection civile
 
 | Échelon | Fonction | Grade |
 |---|---|---|
@@ -1168,21 +1168,6 @@ Annexe 1
 | Chef de groupe | Sous-officier de l’aide à la conduite Sous-officier de l’assistance Sous-officier *care* Sous-officier sanitaire Sous-officier pionnier Sous-officier NBC Sous-officier de cuisine Sous-officier du matériel Sous-officier de l’infrastructure Sous-officier des transports Sous-officier de la protection des biens culturels | Sergent, caporal |
 | Spécialiste (échelon du personnel) | Spécialiste *care* Spécialiste sanitaire Spécialiste NBC Ordonnance de bureau Chauffeur Spécialiste de la protection des biens culturels | Appointé, soldat |
 | Fonctions de base (échelon du personnel) | Préposé à l’aide à la conduite Préposé à l’assistance Pionnier Cuisinier Préposé à l’infrastructure Préposé au matériel | Appointé, soldat, recrue |
-
-| Fonction / Grade | Solde en francs |
-|---|---|
-| Lieutenant-colonel | 20.– |
-| Major | 18.– |
-| Capitaine | 16.– |
-| Premier-lieutenant | 14.– |
-| Lieutenant | 12.– |
-| Fourrier | 10.– |
-| Sergent-major | 9.– |
-| Sergent | 8.– |
-| Caporal | 7.– |
-| Appointé | 6.– |
-| Soldat | 5.– |
-| Recrue | 4.– |
 
 Annexe 2
 
@@ -1359,30 +1344,32 @@ I
 
 Les actes suivants sont abrogés:
 
-- 1. ordonnance du 5 décembre 2003 sur la protection civile[^12];
-- 2. ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile[^13];
-- 3. ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité[^14];
-- 4. ordonnance du 5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de protection civile et de l’aptitude à faire du service de protection civile[^15].
+- 1. ordonnance du 5 décembre 2003 sur la protection civile[^14];
+- 2. ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile[^15];
+- 3. ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité[^16];
+- 4. ordonnance du 5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de protection civile et de l’aptitude à faire du service de protection civile[^17].
 
 II
 
 Les actes suivants sont modifiés comme suit:
 
-...[^16]
+...[^18]
 
 [^1]: RS 520.1
 [^2]: RS 511.12
 [^3]: RS 833.1
 [^4]: RS 510.91
 [^5]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^6]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^7]: RS 510.911
-[^8]: Nouvelle teneur selon l’annexe 2 ch. II 66 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^9]: RS 834.1
-[^10]: Erratum du 22 janv. 2021 (RO 2021 27).
-[^11]: La norme SIA 261 peut être obtenue contre paiement auprès de la Société suisse des ingénieurs et des architectes (www.sia.ch > sia.shop > Collection des normes > Architecte > 261).
-[^12]: [RO 2003 5147, 2006 4705 ch. II 41, 2008 2887 art. 15, 2009 6667 annexe 36 ch. 7, 2011 5903, 2012 6493 annexe 2 ch. 3, 2015 195, 2018 641 ch. III]
-[^13]: [RO 2003 5161, 2012 449, 2015 3933]
-[^14]: [RO 2008 2887, 2015 195 annexe ch.2]
-[^15]: [RO 2003 5179, 2005 2885 annexe ch. 6, 2012 6493 annexe 2 ch. 4]
-[^16]: Les mod. peuvent être consultées au RO 2020 5031.
+[^6]: RS 510.301
+[^7]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 647).
+[^8]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^9]: RS 510.911
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 66 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^11]: RS 834.1
+[^12]: Erratum du 22 janv. 2021 (RO 2021 27).
+[^13]: La norme SIA 261 peut être obtenue contre paiement auprès de la Société suisse des ingénieurs et des architectes (www.sia.ch > sia.shop > Collection des normes > Architecte > 261).
+[^14]: [RO 2003 5147, 2006 4705 ch. II 41, 2008 2887 art. 15, 2009 6667 annexe 36 ch. 7, 2011 5903, 2012 6493 annexe 2 ch. 3, 2015 195, 2018 641 ch. III]
+[^15]: [RO 2003 5161, 2012 449, 2015 3933]
+[^16]: [RO 2008 2887, 2015 195 annexe ch.2]
+[^17]: [RO 2003 5179, 2005 2885 annexe ch. 6, 2012 6493 annexe 2 ch. 4]
+[^18]: Les mod. peuvent être consultées au RO 2020 5031.
