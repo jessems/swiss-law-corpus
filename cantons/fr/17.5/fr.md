@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.5"
 title: "Gesetz über die Information und den Zugang zu Dokumenten"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.5/versions/7470/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.5/versions/8413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6424"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'information et l'accès aux documents
 
 (LInf)
 
-du 09.09.2009 (version entrée en vigueur le 01.01.2022)
+du 09.09.2009 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -46,7 +46,7 @@ Décrète:
 <sup>1</sup> La présente loi s'applique aux organes publics suivants:
 
 - a) les organes de l'Etat, des communes et des autres personnes morales de droit public;
-- b) les personnes privées et les organes d'institutions privées qui accomplissent des tâches de droit public, dans la mesure où ils peuvent édicter des règles de droit ou rendre des décisions au sens du code de procédure et de juridiction administrative;
+- b) les personnes privées et les organes d'institutions privées qui accomplissent des tâches de droit public, dans la mesure où ils peuvent édicter des règles de droit ou rendre des décisions au sens du code de procédure et de juridiction administrative[^1];
 - c) les personnes privées et les organes d'institutions privées qui accomplissent des tâches de droit public dans le domaine de l'environnement, même s'ils n'ont pas la compétence d'édicter des règles de droit ou de rendre des décisions.
 
 <sup>2</sup> Les dispositions sur l'accès aux documents officiels (chap. 3) s'appliquent en outre dans les situations visées à l'article 20 al. 1<sup>bis</sup>, aux conditions fixées par celui-ci.
@@ -58,7 +58,7 @@ Décrète:
 <sup>2</sup> Elle s'applique aux Eglises reconnues dans la mesure suivante:
 
 - a) elle ne s'applique aux corporations ecclésiastiques que si celles-ci n'ont pas adopté des dispositions en la matière;
-- b) elle ne s'applique pas aux personnes juridiques canoniques au sens de la loi concernant les rapports entre les Eglises et l'Etat.
+- b) elle ne s'applique pas aux personnes juridiques canoniques au sens de la loi concernant les rapports entre les Eglises et l'Etat[^2].
 
 # 2 Information du public
 
@@ -148,7 +148,7 @@ Décrète:
 
 <sup>2</sup> Le Conseil d'Etat peut poser d'autres présomptions en faveur de l'intérêt du public à l'information.
 
-<sup>3</sup> Les présomptions tombent en présence de données sensibles au sens de la loi sur la protection des données ou en présence d'un autre intérêt particulier de la personne concernée.
+<sup>3</sup> Les présomptions tombent en présence de données sensibles au sens de la loi sur la protection des données[^3] ou en présence d'un autre intérêt particulier de la personne concernée.
 
 ###### Art. 13 Registre des intérêts – Principes
 
@@ -162,7 +162,7 @@ Décrète:
 - d) les fonctions politiques exercées;
 - e) les fonctions permanentes de direction ou de conseil assumées pour le compte de groupes d'intérêts.
 
-<sup>3</sup> Le secret professionnel au sens du code pénal est réservé.
+<sup>3</sup> Le secret professionnel au sens du code pénal[^4] est réservé.
 
 ###### Art. 14 Registre des intérêts – Mise en œuvre
 
@@ -259,7 +259,7 @@ Décrète:
 
 ###### Art. 24 Gratuité et émoluments
 
-<sup>1</sup> L'exercice de l'accès et la procédure d'accès sont en principe gratuits; toutefois, les règles du code de procédure et de juridiction administrative relatives aux frais sont applicables au recours devant le Tribunal cantonal, mais aucune avance de frais ne peut être perçue.
+<sup>1</sup> L'exercice de l'accès et la procédure d'accès sont en principe gratuits; toutefois, les règles du code de procédure et de juridiction administrative[^5] relatives aux frais sont applicables au recours devant le Tribunal cantonal, mais aucune avance de frais ne peut être perçue.
 
 <sup>2</sup> Le Conseil d'Etat peut prévoir des exceptions à la gratuité pour la délivrance de copies, d'imprimés et de supports d'information ou lorsque l'octroi de l'accès nécessite un travail important; ces exceptions ne sont pas applicables aux médias.
 
@@ -275,7 +275,7 @@ Décrète:
 
 <sup>3</sup> Les dispositions de la législation fédérale et des lois cantonales qui déclarent certaines informations secrètes ou accessibles à des conditions particulières sont réservées; toutefois, les dispositions générales sur le secret de fonction ne font pas obstacle au droit d'accès.
 
-<sup>4</sup> Lorsque la demande d'accès concerne des informations sur l'environnement, les exceptions au droit d'accès prévues par la présente loi et par la législation spéciale doivent être interprétées conformément aux exigences de la Convention d'Aarhus.
+<sup>4</sup> Lorsque la demande d'accès concerne des informations sur l'environnement, les exceptions au droit d'accès prévues par la présente loi et par la législation spéciale doivent être interprétées conformément aux exigences de la Convention d'Aarhus[^6].
 
 ###### Art. 26 Intérêt public prépondérant
 
@@ -353,9 +353,9 @@ Décrète:
 
 ###### Art. 33 Médiation et décision
 
-<sup>1</sup> La personne qui a demandé l'accès et les tiers qui ont fait opposition peuvent, dans les trente jours qui suivent la détermination de l'organe public, déposer contre celle-ci une requête en médiation auprès du ou de la préposé-e à la transparence.
+<sup>1</sup> La personne qui a demandé l'accès et les tiers qui ont fait opposition peuvent, dans les trente jours qui suivent la détermination de l'organe public, déposer contre celle-ci une requête en médiation auprès du ou de la préposé-e à la transparence et à la protection des données (ci-après: le ou la préposé-e).
 
-<sup>2</sup> Lorsque la médiation n'aboutit pas, le ou la préposé-e à la transparence établit à l'intention des parties une recommandation écrite.
+<sup>2</sup> Lorsque la médiation n'aboutit pas, le ou la préposé-e établit à l'intention des parties une recommandation écrite.
 
 <sup>3</sup> Lorsqu'une recommandation a été émise, l'organe public rend d'office une décision; s'il se rallie à la recommandation, le renvoi à cette dernière peut faire office de motivation.
 
@@ -417,7 +417,7 @@ Décrète:
 
 <sup>1</sup> Les autres mesures de mise en œuvre du droit d'accès aux documents officiels ainsi que la surveillance de cette mise en œuvre sont assurées par l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
 
-<sup>2</sup> L'Autorité cantonale exerce les tâches qui lui incombent en vertu de la présente loi par l'intermédiaire de la Commission cantonale et du ou de la préposé-e à la transparence; pour le reste et sous réserve des dispositions qui suivent, elle est régie par la législation sur la protection des données.
+<sup>2</sup> L'Autorité cantonale exerce les tâches qui lui incombent en vertu de la présente loi par l'intermédiaire de la Commission cantonale et du ou de la préposé-e; pour le reste et sous réserve des dispositions qui suivent, elle est régie par la législation sur la protection des données.
 
 <sup>3</sup> L'Autorité cantonale exerce également ses tâches pour les communes.
 
@@ -428,18 +428,18 @@ Décrète:
 <sup>1</sup> Dans le domaine du droit d'accès aux documents officiels, la Commission cantonale de la transparence, de la protection des données et de la médiation a pour tâches:
 
 - a) d'assurer la coordination entre l'exercice du droit d'accès aux documents officiels et les exigences de la protection des données;
-- b) de diriger l'activité du ou de la préposé-e à la transparence;
-- b<sup>bis</sup>) de mener la procédure de nomination du ou de la préposé‑e à la transparence pour le Conseil d'Etat et de préaviser à son intention la ou les candidatures qu'elle privilégie;
+- b) de diriger l'activité du ou de la préposé-e;
+- b<sup>bis</sup>) …
 - c) de donner son avis sur les projets, notamment d'actes législatifs, qui ont un impact sur le droit d'accès aux documents officiels;
 - c<sup>bis</sup>) de rendre les décisions en matière de droit d'accès prévues à l'article 33a;
 - d) d'exercer la haute surveillance sur les organes spécialisés communaux, dont elle reçoit le rapport d'activité;
 - e) d'évaluer régulièrement l'efficacité et les coûts de la mise en œuvre du droit d'accès aux documents et d'en faire état dans son rapport au Grand Conseil.
 
-###### Art. 41 Organes spécialisés – Préposé-e cantonal-e à la transparence
+###### Art. 41 Organes spécialisés – Préposé-e à la transparence et à la protection des données
 
-<sup>1</sup> Le ou la préposé-e cantonal-e à la transparence est nommé-e par le Conseil d'Etat, sur le préavis de la Commission.
+<sup>1</sup> …
 
-<sup>2</sup> Il ou elle a pour tâches:
+<sup>2</sup> En vertu de la présente loi, le ou la préposé-e au sens de l'article 52 de la loi du 12 octobre 2023 sur la protection des données[^7] a en particulier pour tâches:
 
 - a) d'informer la population et les personnes qui souhaitent faire valoir leur droit des modalités d'exercice du droit d'accès;
 - b) d'assurer l'information et la formation des organes publics sur les exigences liées à l'introduction du droit d'accès;
@@ -456,11 +456,17 @@ Décrète:
 
 <sup>1</sup> Les organes concernés disposent d'un délai d'une année dès l'entrée en vigueur de la présente loi pour mettre en place le registre des intérêts mentionné aux articles 13 et 14.
 
+###### Art. 42a Droit transitoire relatif à la modification du 12 octobre 2023 – Rapports de service du ou de la préposé-e
+
+<sup>1</sup> Au moment de l'entrée en vigueur de la loi, l'autorité d'engagement adapte le contrat de travail de la personne en poste aux exigences de la nouvelle loi conformément à la législation sur le personnel.
+
+<sup>2</sup> En cas de refus de la proposition visant à transformer le contrat de travail, la situation est réglée conformément aux dispositions en matière de suppression de poste au sens de la législation sur le personnel.
+
 ###### Art. 43 ...
 
 ###### Art. 44 Modifications
 
-<sup>1</sup> Les lois suivantes sont modifiées selon les dispositions figurant dans l'annexe[^1], qui fait partie intégrante de la présente loi:
+<sup>1</sup> Les lois suivantes sont modifiées selon les dispositions figurant dans l'annexe[^8], qui fait partie intégrante de la présente loi:
 
 - 1. la loi du 6 septembre 2006 sur le Grand Conseil (LGC) (RSF 121.1);
 - 2. la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA) (RSF 122.0.1);
@@ -482,7 +488,7 @@ Décrète:
 
 ###### Art. 45 Entrée en vigueur et referendum
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^2]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^9]
 
 <sup>2</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
 
@@ -513,6 +519,15 @@ Décrète:
 | 07.10.2021 | Art. 39 al. 1 | modifié | 01.01.2022 | 2021_121 |
 | 07.10.2021 | Art. 40 al. 1 | modifié | 01.01.2022 | 2021_121 |
 | 07.10.2021 | Art. 40 al. 1, b<sup>bis</sup>) | introduit | 01.01.2022 | 2021_121 |
+| 12.10.2023 | Art. 33 al. 1 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 33 al. 2 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 39 al. 2 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 40 al. 1, b) | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 40 al. 1, b<sup>bis</sup>) | abrogé | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 41 | titre modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 41 al. 1 | abrogé | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 41 al. 2 | modifié | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 42a | introduit | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -527,6 +542,8 @@ Décrète:
 | Art. 25 | modifié | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 27 | modifié | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 29 | modifié | 05.10.2016 | 01.01.2017 | 2016_125 |
+| Art. 33 al. 1 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 33 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 33a | introduit | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 33a al. 1 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 | Art. 34 | modifié | 05.10.2016 | 01.01.2017 | 2016_125 |
@@ -535,10 +552,24 @@ Décrète:
 | Art. 36 | modifié | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 37 | modifié | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 39 al. 1 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 39 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 40 | modifié | 05.10.2016 | 01.01.2017 | 2016_125 |
 | Art. 40 al. 1 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 40 al. 1, b) | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 40 al. 1, b<sup>bis</sup>) | introduit | 07.10.2021 | 01.01.2022 | 2021_121 |
+| Art. 40 al. 1, b<sup>bis</sup>) | abrogé | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 41 | titre modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 41 al. 1 | abrogé | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 41 al. 2 | modifié | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 42a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 43 | abrogé | 05.10.2016 | 01.01.2017 | 2016_125 |
 
-[^1]: Annexe modificatrice non reproduite dans le RSF.
-[^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2011 (ACE 03.11.2009).
+[^1]: RSF 150.1
+[^2]: RSF 190.1
+[^3]: RSF 17.1
+[^4]: RS 311.0
+[^5]: RSF 150.1
+[^6]: RS 0.814.07
+[^7]: RSF 17.1
+[^8]: Annexe modificatrice non reproduite dans le RSF.
+[^9]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2011 (ACE 03.11.2009).
