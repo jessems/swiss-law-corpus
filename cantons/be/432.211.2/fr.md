@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231275/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles à journée continue (OEC)
-du 28.05.2008 (état au 01.08.2023)
+du 28.05.2008 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14d, alinéa 5,14e, alinéa 2,14f, alinéa 3,14h, alinéa 3, 17, alinéa
@@ -226,8 +226,9 @@ Revenu déterminant
 Le revenu annuel des parents vivant sous le même toit que l’enfant pris en
 compte pour calculer le montant des émoluments comprend
 a * le salaire net;
-b
-le revenu de remplacement imposable;
+b * le revenu de remplacement imposable; dans le cas des indépendantes et
+indépendants, celui-ci est imputé au bénéfice commercial de l’exercice
+considéré, dans la mesure où il concerne l’activité indépendante;
 c * les contributions d’entretien reçues pour autant qu’elles soient imposables
 conformément à la législation cantonale sur les impôts;
 d
@@ -255,13 +256,14 @@ b * les contributions d’entretien versées à un des membres du couple vivant
 séparément pour les enfants placés sous sa garde,
 c * les intérêts de la dette et les frais d'obtention du revenu pris en compte
 fiscalement.
-5
-Pour les couples vivant en concubinage et ayant des enfants en commun ainsi que pour les concubins sans enfants en commun vivant sous le même toit
-depuis deux ans, le tarif est fixé en prenant en compte les deux revenus. *
 
 432.211.2
 
 6
+
+Pour les couples vivant en concubinage et ayant des enfants en commun ainsi que pour les concubins sans enfants en commun vivant sous le même toit
+depuis deux ans, le tarif est fixé en prenant en compte les deux revenus. *
+5
 
 Art. 13
 Attestation
@@ -310,11 +312,6 @@ minimal et le tarif maximal en fonction du revenu déterminant compte tenu
 d’éventuelles déductions.
 4
 
-5
-
-Au début de chaque année scolaire, la Direction de l’instruction publique et de
-la culture peut adapter les tarifs à hauteur des coûts de traitements normatifs
-conformément à l’article 8, alinéa 4. *
 1)
 
 RSB 661.11
@@ -322,6 +319,11 @@ RSB 661.11
 7
 
 432.211.2
+
+Au début de chaque année scolaire, la Direction de l’instruction publique et de
+la culture peut adapter les tarifs à hauteur des coûts de traitements normatifs
+conformément à l’article 8, alinéa 4. *
+5
 
 Art. 16
 Formule de calcul
@@ -355,24 +357,24 @@ les articles 15, 17 à 19, 22, 24, 30, 39, 41, 47, 51 et 53 de l’ordonnance du
 mai 2005 sur les prestations d’insertion sociale (OPIS) 1) continuent de s’appliquer aux écoles à journée continue, cantines et écoles gardiennes qui sont exploitées conformément aux dispositions de la législation sur l’aide sociale, mais
 seulement jusqu’à l’expiration de l’autorisation délivrée par la Direction de la
 santé publique et de la prévoyance sociale (SAP).
-Art. 20
-Modification d’un acte législatif
-1
-L’ordonnance du 4 mai 2005 sur les prestations d’insertion sociale (OPIS) 2), y
-compris la modification du 23 avril 2008, est modifiée comme suit:
-Art. 21
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er août 2008.
-1)
-2)
 
-Abrogée par O du 2.11.2011 sur les prestations d'insertion sociale (OPIS); RSB 860.113
+1)
+
 Abrogée par O du 2.11.2011 sur les prestations d'insertion sociale (OPIS); RSB 860.113
 
 432.211.2
 
 8
+
+Art. 20
+Modification d’un acte législatif
+1
+L’ordonnance du 4 mai 2005 sur les prestations d’insertion sociale (OPIS) 1), y
+compris la modification du 23 avril 2008, est modifiée comme suit:
+Art. 21
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er août 2008.
 
 T1 Disposition transitoire de la modification du 13.02.2019 *
 Art. T1-1 *
@@ -384,11 +386,21 @@ Art. T2-1 *
 1
 La modification de l'article 12 s'applique à partir du 1 er août 2022.
 
+T3 Disposition transitoire de la modification du 15 novembre 2023 *
+Art. T3-1 *
+1
+La modification de l’article 12, alinéa 1, lettre b est applicable à partir du 1 er
+août 2024.
+
 Berne, le 28 mai 2008
+
+1)
 
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
+
+Abrogée par O du 2.11.2011 sur les prestations d'insertion sociale (OPIS); RSB 860.113
 
 9
 
@@ -873,6 +885,9 @@ Décision
 25.01.2023
 25.01.2023
 25.01.2023
+15.11.2023
+15.11.2023
+15.11.2023
 
 432.211.2
 Entrée en vigueur
@@ -899,6 +914,9 @@ Entrée en vigueur
 01.08.2023
 01.08.2023
 01.08.2023
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -929,6 +947,9 @@ Art. 8 al. 1, b
 Art. 15 al. 1
 Art. 15 al. 2, a
 Art. 15 al. 2, b
+Art. 12 al. 1, b
+Titre T3
+Art. T3-1
 
 modifié
 modifié
@@ -953,6 +974,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
 
 21-123
 21-123
@@ -977,6 +1001,9 @@ modifié
 23-008
 23-008
 23-008
+23-077
+23-077
+23-077
 
 432.211.2
 
@@ -1018,6 +1045,7 @@ Art. 9 al. 4
 Art. 11 al. 3
 Art. 12
 Art. 12 al. 1, a
+Art. 12 al. 1, b
 Art. 12 al. 1, c
 Art. 12 al. 1, f
 Art. 12 al. 1, g
@@ -1027,7 +1055,6 @@ Art. 12 al. 3, a
 Art. 12 al. 3, b
 Art. 12 al. 4
 Art. 12 al. 4, a
-Art. 12 al. 4, b
 
 28.05.2008
 22.04.2009
@@ -1060,11 +1087,11 @@ Art. 12 al. 4, b
 18.01.2012
 18.01.2012
 24.11.2021
+15.11.2023
 24.11.2021
 24.11.2021
 24.11.2021
 13.02.2019
-24.11.2021
 24.11.2021
 24.11.2021
 24.11.2021
@@ -1103,11 +1130,11 @@ Entrée en vigueur
 01.08.2012
 01.08.2012
 01.01.2022
+01.01.2024
 01.01.2022
 01.01.2022
 01.01.2022
 01.04.2019
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1151,13 +1178,13 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
 introduit
 introduit
 modifié
-introduit
 introduit
 
 08-64
@@ -1191,11 +1218,11 @@ introduit
 12-20
 12-20
 21-123
+23-077
 21-123
 21-123
 21-123
 19-009
-21-123
 21-123
 21-123
 21-123
@@ -1210,6 +1237,7 @@ Elément
 
 Décision
 
+Art. 12 al. 4, b
 Art. 12 al. 4, c
 Art. 12 al. 5
 Art. 14
@@ -1253,8 +1281,8 @@ Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
-Art. 15 al. 2, a
 
+24.11.2021
 24.11.2021
 24.11.2021
 18.01.2012
@@ -1298,9 +1326,9 @@ Art. 15 al. 2, a
 06.02.2017
 30.01.2018
 08.02.2019
-03.03.2020
 
 Entrée en vigueur
+01.01.2022
 01.01.2022
 01.01.2022
 01.08.2012
@@ -1344,12 +1372,12 @@ Entrée en vigueur
 01.08.2017
 01.08.2018
 01.08.2019
-01.08.2020
 
 Modification
 
 Référence ROB
 
+introduit
 introduit
 modifié
 titre modifié
@@ -1393,8 +1421,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
+21-123
 21-123
 21-123
 12-20
@@ -1438,7 +1466,6 @@ modifié
 17-016
 18-022
 19-008
-20-042
 
 432.211.2
 
@@ -1448,6 +1475,7 @@ Elément
 
 Décision
 
+Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, b
@@ -1470,8 +1498,11 @@ Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
+Titre T3
+Art. T3-1
 Annexe 1
 
+03.03.2020
 27.01.2022
 25.01.2023
 22.04.2009
@@ -1494,9 +1525,12 @@ Annexe 1
 13.02.2019
 23.02.2022
 23.02.2022
+15.11.2023
+15.11.2023
 18.01.2012
 
 Entrée en vigueur
+01.08.2020
 01.08.2022
 01.08.2023
 01.08.2009
@@ -1519,6 +1553,8 @@ Entrée en vigueur
 01.04.2019
 01.01.2022
 01.01.2022
+01.01.2024
+01.01.2024
 01.08.2012
 
 Modification
@@ -1543,12 +1579,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
 introduit
 introduit
 introduit
 introduit
 Contenu modifié
 
+20-042
 22-008
 23-008
 09-48
@@ -1571,6 +1611,8 @@ Contenu modifié
 19-009
 22-015
 22-015
+23-077
+23-077
 12-20
 
 1
