@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2021-11-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/5119/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/5408/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 10.03.2010 (Stand 01.11.2021)
+Vom 10.03.2010 (Stand 01.01.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -208,9 +208,9 @@ beschliesst:
 
 <sup>2</sup> Dasselbe Recht steht bei Übertretungen nach eidgenössischem und kantonalem Nebenstrafrecht dem sachlich zuständigen Departement zu, welches Strafanzeige erstattet hat.
 
-<sup>3</sup> Der Staatsanwalt oder die Staatsanwältin, der oder die die Anklage vor dem erstinstanzlichen Gericht vertritt, kann die Berufung im Sinne von Artikel 399 Absatz 1 StPO anmelden und nach Artikel 231 Absatz 2 StPO dem erstinstanzlichen Gericht zu Handen der Verfahrensleitung des Berufungsgerichts die Fortsetzung der Sicherheitshaft beantragen.\*
+<sup>3</sup> Der Staatsanwalt oder die Staatsanwältin, der oder die die Anklage vor dem erstinstanzlichen Gericht vertritt, kann die Berufung im Sinne von Artikel 399 Absatz 1 StPO anmelden und nach Artikel 231 Absatz 2 StPO dem erstinstanzlichen Gericht zu Handen der Verfahrensleitung des Berufungsgerichts die Anordnung von Massnahmen (Art. 231 Abs. 2 Bst. a StPO) oder die Fortsetzung der Sicherheitshaft (Art. 231 Abs. 2 Bst. b StPO) beantragen.\*
 
-<sup>4</sup> Der Staatsanwalt oder die Staatsanwältin ist zum Einlegen der Beschwerde gegen Entscheide des Haftrichters oder der Haftrichterin beim Obergericht und zum Einlegen von Rechtsmitteln gegen dessen Entscheide beim Bundesgericht befugt.\*
+<sup>4</sup> …\*
 
 ## 1.10. Kosten
 
@@ -234,6 +234,8 @@ beschliesst:
 
 <sup>3</sup> Die zuständige Stelle des Departements trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das Bundesrecht oder das kantonale Recht ausdrücklich einer anderen Behörde vorbehalten werden.
 
+<sup>4</sup> Die Staatsanwaltschaft wird bei selbstständigen nachträglichen Verfahren nach Artikel 363 Absatz 1 StPO in der Regel nicht zur persönlichen Vertretung vor Gericht vorgeladen und ist von weiteren Parteihandlungen dispensiert, sofern sie keine entsprechenden Anträge stellt. Das zuständige Gericht stellt der Staatsanwaltschaft die instanzabschliessenden Strafentscheide zu.\*
+
 ###### § 28 Eintreibung von finanziellen Leistungen (Art. 442 Abs. 3 StPO)
 
 <sup>1</sup> Die Eintreibung von finanziellen Leistungen, namentlich von Verfahrenskosten, Geldstrafen und Bussen, erfolgt durch die Zentrale Gerichtskasse.
@@ -250,13 +252,17 @@ beschliesst:
 
 ## 1.12. Besondere Ausführungsbestimmungen zur Schweizerischen Jugendstrafprozessordnung
 
-### 1.12.1. Zuständigkeitskonflikte
+### 1.12.1. Zuständigkeit\*
 
-###### § 31 Zuständigkeitskonflitke
+###### § 31 Zuständigkeitskonflikte\*
 
 <sup>1</sup> Konflikte zwischen der Staatsanwaltschaft und der Jugendanwaltschaft betreffend die innerkantonale Zuständigkeit und die Trennung von Verfahren (Art. 11 JStPO) entscheidet die Beschwerdekammer.
 
 <sup>2</sup> Sie entscheidet auch Zuständigkeitskonflikte zwischen der Jugendanwaltschaft und der Kindesschutzbehörde.\*
+
+###### § 31<sup>bis</sup>\* Zuständigkeit bei Übertretungen des kantonalen und kommunalen Rechts
+
+<sup>1</sup> Für die Beurteilung von Übertretungen des kantonalen und kommunalen Rechts ist die Behörde am Ort der Begehung zuständig.
 
 ###### § 32 Polizeiliche Erledigung
 
@@ -299,7 +305,7 @@ beschliesst:
 
 ###### § 36 Entschädigungen, Eintreiben finanzieller Leistungen (Art. 44 JStPO)
 
-<sup>1</sup> Der Jugendanwalt oder die Jugendanwältin oder das Gericht bestimmt die Entschädigung für die Mediation, die amtliche Verteidigung und den unentgeltlichen Rechtsbeistand der Privatklägerschaft.
+<sup>1</sup> Der Jugendanwalt oder die Jugendanwältin oder das Gericht bestimmt die Entschädigung für die Mediation, die amtliche Verteidigung und den unentgeltlichen Rechtsbeistand der Privatklägerschaft oder des Opfers.\*
 
 <sup>2</sup> Die Eintreibung von finanziellen Leistungen, namentlich von Verfahrenskosten und Bussen, erfolgt durch die Zentrale Gerichtskasse.
 
@@ -404,6 +410,13 @@ GS 105, 51
 | 04.11.2020 | 01.11.2021 | § 13 Abs. 1, b) | geändert | GS 2020, 73 |
 | 04.11.2020 | 01.11.2021 | § 25 Abs. 2 | eingefügt | GS 2020, 73 |
 | 04.11.2020 | 01.11.2021 | § 27 Abs. 1 | geändert | GS 2020, 73 |
+| 17.05.2023 | 01.01.2024 | § 24 Abs. 3 | geändert | GS 2023, 15 |
+| 17.05.2023 | 01.01.2024 | § 24 Abs. 4 | aufgehoben | GS 2023, 15 |
+| 17.05.2023 | 01.01.2024 | § 27 Abs. 4 | eingefügt | GS 2023, 15 |
+| 17.05.2023 | 01.01.2024 | Titel 1.12.1. | geändert | GS 2023, 15 |
+| 17.05.2023 | 01.01.2024 | § 31 | Sachüberschrift geändert | GS 2023, 15 |
+| 17.05.2023 | 01.01.2024 | § 31<sup>bis</sup> | eingefügt | GS 2023, 15 |
+| 17.05.2023 | 01.01.2024 | § 36 Abs. 1 | geändert | GS 2023, 15 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -431,14 +444,21 @@ GS 105, 51
 | § 17 Abs. 1 | 13.11.2013 | 01.07.2014 | geändert | GS 2013, 49 |
 | § 21 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 24 Abs. 3 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
+| § 24 Abs. 3 | 17.05.2023 | 01.01.2024 | geändert | GS 2023, 15 |
 | § 24 Abs. 4 | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 24 Abs. 4 | 17.05.2023 | 01.01.2024 | aufgehoben | GS 2023, 15 |
 | § 25 Abs. 2 | 04.11.2020 | 01.11.2021 | eingefügt | GS 2020, 73 |
 | § 27 | 05.07.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 36 |
 | § 27 Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 | § 27 Abs. 1 | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
 | § 27 Abs. 2 | 13.11.2013 | 01.07.2014 | geändert | GS 2013, 49 |
+| § 27 Abs. 4 | 17.05.2023 | 01.01.2024 | eingefügt | GS 2023, 15 |
+| Titel 1.12.1. | 17.05.2023 | 01.01.2024 | geändert | GS 2023, 15 |
+| § 31 | 17.05.2023 | 01.01.2024 | Sachüberschrift geändert | GS 2023, 15 |
 | § 31 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 31<sup>bis</sup> | 17.05.2023 | 01.01.2024 | eingefügt | GS 2023, 15 |
 | § 35<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 36 Abs. 1 | 17.05.2023 | 01.01.2024 | geändert | GS 2023, 15 |
 | § 38 Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
 
 [^1]: SR 312.0.
