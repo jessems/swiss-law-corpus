@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.041.1"
 title: "Verordnung über die Bekanntgabe von Personaldaten"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/128135/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22853"
 format: "pdf"
 ---
@@ -16,20 +16,19 @@ format: "pdf"
 Verordnung
 über die Bekanntgabe von Personaldaten *
 (Personaldatenbekanntgabeverordnung, PDBV)
-vom 14.12.2005 (Stand 01.01.2015)
+vom 14.12.2005 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Bern,
-in Ausführung von Artikel 16 des Gesetzes vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz, IG) 1), Artikel 5 und 38 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG) 2) und Artikel 109 Absatz 1
+in Ausführung von Artikel 16 und 27 des Gesetzes vom 2. November 1993
+über die Information und die Medienförderung (IMG)1), Artikel 5 und 38 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)2) und Artikel 109 Absatz 1
 des Personalgesetzes vom 16. September 2004 (PG)3),
 auf Antrag der Finanzdirektion, *
 beschliesst:
-Art. 1
-Geltungsbereich
+Art. 1 Geltungsbereich
 1
 Diese Verordnung gilt für die Bekanntgabe von Personaldaten durch oder im
 Auftrag von Behörden oder anderer Träger öffentlicher Aufgaben, mit Ausnahme der Gemeinden, an Private und an andere Behörden.
-Art. 2
-Betroffene Personen
+Art. 2 Betroffene Personen
 1
 Nach Massgabe dieser Verordnung dürfen Personaldaten der folgenden Personen bekannt gegeben werden:
 a
@@ -39,8 +38,7 @@ Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter der Kantonsverwaltung
 Beauftragte des Kantons und andere Personen, die im Zusammenhang
 mit der Erfüllung behördlicher Aufgaben Informatiksysteme oder -dienstleistungen benutzen, die der Kanton anbietet oder vermittelt.
 
-Art. 3
-Grundsätze der Datenbekanntgabe
+Art. 3 Grundsätze der Datenbekanntgabe
 1
 Personaldaten dürfen nach Massgabe dieser Verordnung nur in dem Umfang
 und auf die Weise bekannt gegeben werden, wie es
@@ -79,8 +77,7 @@ dürfen nur mit ihrer Zustimmung einem unbestimmten oder grossen Personenkreis z
 
 Für die Bekanntgabe von Personaldaten, über die sich diese Verordnung
 nicht im Einzelnen äussert, gilt die weitere Datenschutzgesetzgebung. *
-Art. 4
-Externe Bekanntgabe
+Art. 4 Externe Bekanntgabe
 1
 Folgende Daten dürfen nach Massgabe von Artikel 3 der Öffentlichkeit, dem
 Personenkreis gemäss Artikel 2 und den mit Verwaltung und Betrieb der jeweiligen Informatiksysteme oder -dienstleistungen oder mit Zutrittskontrollen
@@ -115,8 +112,7 @@ betroffenen Personen ein entgegenstehendes, überwiegendes privates oder öffent
 
 152.041.1
 
-Art. 5
-Interne Bekanntgabe
+Art. 5 Interne Bekanntgabe
 1
 Folgende Daten dürfen nach Massgabe von Artikel 3 dem Personenkreis gemäss Artikel 2 sowie den mit Verwaltung und Betrieb der jeweiligen Informatiksysteme oder -dienstleistungen betrauten Stellen bekannt gegeben werden:
 a
@@ -133,13 +129,11 @@ Bürostandort,
 Kommunikationsprotokolle und -informationen,
 Verteilerlisten.
 
-Art. 6
-Hervorhebung externer Mitarbeitender
+Art. 6 Hervorhebung externer Mitarbeitender
 1
 Werden in Verzeichnissen sowohl Personen im Sinne von Artikel 2 Buchstabe
 a wie auch von Artikel 2 Buchstabe b geführt, sind Letztere besonders zu kennzeichnen.
-Art. 7
-Inkrafttreten
+Art. 7 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Februar 2006 in Kraft.
 
@@ -165,6 +159,7 @@ Beschluss
 22.10.2014
 22.10.2014
 22.10.2014
+15.11.2023
 
 Inkrafttreten
 01.02.2006
@@ -177,6 +172,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2024
 
 Element
 Erlass
@@ -189,6 +185,7 @@ Art. 3 Abs. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 1, l
 Art. 4 Abs. 2
+Ingress
 
 Änderung
 Erstfassung
@@ -200,6 +197,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -213,6 +211,7 @@ BAG-Fundstelle
 14-96
 14-96
 14-96
+23-075
 
 5
 
@@ -222,6 +221,7 @@ BAG-Fundstelle
 Element
 Erlass
 Erlasstitel
+Ingress
 Ingress
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, d
@@ -235,6 +235,7 @@ Beschluss
 14.12.2005
 22.10.2014
 22.10.2014
+15.11.2023
 22.10.2014
 22.10.2014
 22.10.2014
@@ -247,6 +248,7 @@ Inkrafttreten
 01.02.2006
 01.01.2015
 01.01.2015
+01.01.2024
 01.01.2015
 01.01.2015
 01.01.2015
@@ -257,6 +259,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 eingefügt
@@ -271,6 +274,7 @@ BAG-Fundstelle
 06-12
 14-96
 14-96
+23-075
 14-96
 14-96
 14-96
