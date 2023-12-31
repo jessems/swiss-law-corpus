@@ -3,1450 +3,1469 @@ jurisdiction: "VS"
 number: "170.2"
 title: "Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung"
 lang: "fr"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/99464/fr"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.2/versions/3229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19462"
-format: "pdf"
+format: "lexwork"
 ---
 
 170.2
 
-Loi
-sur l'information du public, la protection des
-données et l'archivage
+Loi<br>sur l'information du public, la protection des données et l'archivage
+
 (LIPDA)
-du 09.10.2008 (état 01.09.2011)
+
+du 09.10.2008 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
+
 vu les articles 1, 31 et 42 de la Constitution cantonale;
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
-1
+# 1 Dispositions générales
 
-La présente loi règle:
-
-a)
-b)
-c)
-2
-
-But
+###### Art. 1 But
 
-l'information du public et l'accès aux documents officiels;
-le traitement des données personnelles par les autorités;
-l'archivage des documents officiels.
+<sup>1</sup> La présente loi règle:
 
-Elle a pour but:
+- a) l'information du public et l'accès aux documents officiels;
+- b) le traitement des données personnelles par les autorités;
+- c) l'archivage des documents officiels.
 
-a)
+<sup>2</sup> Elle a pour but:
 
-b)
+- a) d'assurer la transparence des activités des autorités afin de favoriser la libre formation de l'opinion publique et la participation à la vie publique;
+- b) \* de garantir à chacun le respect de ses droits et de ses libertés fondamentales lors du traitement de données personnelles par les autorités;
+- c) d'assurer la conservation et la consultation des documents qui doivent être versés aux Archives en exécution des dispositions de la présente loi ainsi qu'en vertu de la réglementation spéciale.
 
-c)
+###### Art. 2 Champ d'application
 
-d'assurer la transparence des activités des autorités afin de favoriser
-la libre formation de l'opinion publique et la participation à la vie publique;
-de garantir à chacun le respect de ses droits et de ses libertés fondamentales lors du traitement de données à caractère personnel par les
-organes publics;
-d'assurer la conservation et la consultation des documents qui
-doivent être versés aux Archives en exécution des dispositions de la
-présente loi ainsi qu'en vertu de la réglementation spéciale.
+<sup>1</sup> Sauf dispositions particulières, la présente loi s'applique à toutes les autorités définies à l'article 3 alinéa 1 de la présente loi.
 
-* Tableaux des modifications à la fin du document
+<sup>2</sup> Les dispositions sur le principe de la transparence ne sont pas applicables aux autorités définies à l'article 3 alinéa 1 lettres c, d et e si cela devait porter atteinte à leur capacité de concurrence. \*
 
-1
+<sup>3</sup> Les traitements de données personnelles régies par d’autres lois spéciales ne sont pas soumis aux dispositions sur la protection des données personnelles de la présente loi. \*
 
-170.2
-Art. 2
+###### Art. 3 Définitions
 
-Champ d'application
+<sup>1</sup> Autorités: \*
 
-Sauf dispositions particulières, la présente loi s'applique à toutes les autorités définies à l'article 3 alinéa 1 de la présente loi.
-1
+- a) \* les pouvoirs législatif, exécutif et judiciaire cantonaux, communaux et bourgeoisiaux, leurs organes et administrations, ainsi que les commissions qui en dépendent;
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+- b) \* les collectivités ou établissements de droit public cantonaux et communaux, leurs organes et administrations, ainsi que les commissions qui en dépendent;
+- c) \* les personnes morales ou autres organismes de droit privé dans lesquels une collectivité détient une participation majoritaire ou exerce une influence prépondérante;
+- d) \* les personnes physiques ou morales et organismes chargés de remplir des tâches de droit public cantonal ou communal, dans les limites de l'accomplissement des dites tâches;
+- e) \* les groupements d'autorités.
 
-Les dispositions sur le principe de la transparence ne sont pas applicables
-aux autorités définies à l'article 3 alinéa 1 lettres b, c et d si cela devait por ter atteinte à leur capacité de concurrence.
-2
+<sup>2</sup> Documents officiels: toutes les informations détenues par une autorité et relatives à l'accomplissement d'une tâche publique, qui ont atteint leur stade définitif d'élaboration, quel qu'en soit le support, notamment les dossiers, les messages, rapports, rapports d'audit, études, procès-verbaux approuvés, statistiques, registres, correspondances, directives, prises de position, préavis ou décisions; sont exceptés les documents destinés à l'usage personnel ou qui font l'objet d'une commercialisation ou encore ceux qui sont soustraits au droit de consultation du dossier dans une procédure non contentieuse ou contentieuse. \*
 
-Dans la mesure où ils sont régis par une autre loi, les fichiers relevant de
-la santé publique ou de la législation sanitaire, ceux de la police judiciaire,
-des tribunaux et de la Banque cantonale, ne sont pas soumis aux dispositions sur la protection des données de la présente loi.
-3
+<sup>3</sup> Donnée personnelle: toute information concernant une personne physique identifiée ou identifiable (personne concernée). \*
 
-Art. 3
-1
+<sup>4</sup> Traitement: toute opération relative à des données personnelles, quels que soient les moyens et procédés utilisés, notamment la collecte et l'enregistrement des données personnelles, l'application à ces données personnelles d'opérations logiques ou arithmétiques, leur utilisation, conservation, modification, communication, diffusion, archivage, effacement et destruction. \*
 
-Définitions
+<sup>5</sup> … \*
 
-On entend par:
+<sup>6</sup> Responsable du traitement: l'autorité, le service ou tout autre organisme public ou privé qui, seul ou conjointement avec d’autres, dans l'accomplissement de ses tâches légales, détermine les finalités et les moyens du traitement de données personnelles. \*
 
-a)
+<sup>6<sup>bis</sup></sup> Sous-traitant: la personne privée ou l’autorité qui traite des données personnelles pour le compte du responsable du traitement. \*
 
-Autorités:
-1.
-les pouvoirs législatif, exécutif et judiciaire cantonaux, communaux et bourgeoisiaux, leurs organes et administrations, ainsi
-que les commissions qui en dépendent,
-2.
-les collectivités ou établissements de droit public cantonaux et
-communaux, leurs organes et administrations, ainsi que les
-commissions qui en dépendent,
-3.
-les personnes morales ou autres organismes de droit privé dans
-lesquels une collectivité détient une participation majoritaire ou
-exerce une influence prépondérante,
-4.
-les personnes physiques ou morales et organismes chargés de
-remplir des tâches de droit public cantonal ou communal, dans
-les limites de l'accomplissement des dites tâches,
-5.
-les groupements d'autorités.
+<sup>6<sup>ter</sup></sup> Destinataire: la personne privée ou l’autorité qui reçoit communication des données personnelles (en qualité de responsable du traitement, sous-traitant ou tiers). \*
 
-Documents officiels: toutes les informations détenues par une autorité et
-relatives à l'accomplissement d'une tâche publique, qui ont atteint leur
-stade définitif d'élaboration, quel qu'en soit le support, notamment les dossiers, les messages, rapports, études, procès-verbaux approuvés, statistiques, registres, correspondances, directives, prises de position, préavis
-ou décisions; sont exceptés les documents destinés à l'usage personnel ou
-qui font l'objet d'une commercialisation ou encore ceux qui sont soustraits
-au droit de consultation du dossier dans une procédure non contentieuse
-ou contentieuse.
-2
+<sup>7</sup> Données personnelles sensibles: \*
 
-2
+- a) \* données personnelles concernant les opinions ou activités religieuses, idéologiques, philosophiques, politiques ou syndicales;
+- b) \* données personnelles concernant la santé, la sphère intime, la vie sexuelle, l'origine raciale ou ethnique;
+- c) \* données personnelles concernant des mesures d'aide sociale;
+- d) \* données personnelles concernant des poursuites ou sanctions pénales et administratives;
+- e) \* données génétiques;
+- f) \* données biométriques identifiant un individu de façon unique.
 
-170.2
-Donnée à caractère personnel (données): toute information se rapportant
-à une personne physique, à une personne morale ou à un groupe de personnes (personne concernée) pour autant que ceux-ci soient identifiés ou
-identifiables.
-3
+<sup>8</sup> Profilage: toute forme de traitement automatisé de données personnelles consistant à utiliser ces données personnelles pour évaluer certains aspects personnels relatifs à une personne physique, notamment pour analyser ou prédire des éléments concernant le rendement au travail, la situation économique, la santé, les préférences personnelles, les intérêts, la fiabilité, le comportement, la localisation ou les déplacements de cette personne. \*
 
-Traitement: toute opération, effectuée à l'aide de procédés manuels ou
-automatisés, notamment la collecte et l'enregistrement des données, l'application à ces données d'opérations logiques ou arithmétiques, leur utilisation, modification, fusion, chaînage, communication, diffusion et destruction.
-4
+<sup>8<sup>bis</sup></sup> Violation de la sécurité des données personnelles: toute violation de la sécurité, sans égard au fait qu’elle soit intentionnelle ou illicite, entraînant la perte de données personnelles, leur modification, leur effacement ou leur destruction, leur divulgation ou un accès non autorisés à ces données personnelles. \*
 
-Fichier: tout ensemble de données faisant l'objet d'un traitement manuel
-ou automatisé.
-5
+<sup>9</sup> Archives: institution responsable de la collecte, de la gestion, de la conservation et de la valorisation des documents officiels.
 
-Maître du fichier: l'autorité publique, le chef de service ou tout autre res ponsable d'organisme public ou privé qui, dans l'accomplissement de ses
-tâches légales, est compétent pour décider de la constitution et de la finalité du fichier, des données qui y sont enregistrées et des traitements qui
-sont effectués.
-6
+###### Art. 4 Accréditation des médias et des journalistes
 
-7
+<sup>1</sup> Les médias et les journalistes qui rendent régulièrement compte des affaires cantonales, communales, bourgeoisiales ou judiciaires sont accrédités sur demande respectivement par le Bureau du Grand Conseil, la Présidence du Conseil d'Etat, le Tribunal cantonal, le conseil municipal ou bourgeoisial ou le bureau du conseil général.
 
-Données sensibles: données personnelles concernant:
+<sup>2</sup> Les médias et les journalistes accrédités reçoivent les facilités nécessaires à l'exercice de leur activité. \*
 
-a)
-b)
-c)
-d)
+<sup>3</sup> Les autorités accréditantes règlent les modalités d'accréditation.
 
-les opinions ou activités religieuses, idéologiques, politiques ou syndicales;
-la santé, la sphère intime ou l'origine raciale;
-des mesures d'aide sociale;
-des poursuites ou sanctions pénales et administratives.
+# 2 Le principe de la transparence
 
-Profil de la personnalité: assemblage de données permettant d'apprécier
-les caractéristiques essentielles de la personnalité d'une personne physique.
-8
+## 2.1 Publicité des séances
 
-Archives: institution responsable de la collecte, de la gestion, de la
-conservation et de la valorisation des documents officiels.
-9
+###### Art. 5 Principe
 
-Art. 4
+<sup>1</sup> Les autorités siègent en public dans la mesure prévue par la législation cantonale, le droit fédéral et les traités internationaux.
 
-Accréditation des médias et des journalistes
+###### Art. 6 Séances publiques
 
-Les médias et les journalistes qui rendent régulièrement compte des affaires cantonales, communales, bourgeoisiales ou judiciaires sont accrédités sur demande respectivement par le Bureau du Grand Conseil, la Présidence du Conseil d'Etat, le Tribunal cantonal, le conseil municipal ou bourgeoisial ou le bureau du conseil général.
-1
+<sup>1</sup> Sont publiques:
 
-Les médias et les journalistes accrédités reçoivent les facilités nécessaires à l'exercice de leur activité.
-2
+- a) les séances du Grand Conseil;
+- b) les séances des législatifs municipaux et bourgeoisiaux;
+- c) les audiences et prononcés de jugements des autorités judiciaires, sous réserve des exceptions prévues par la législation.
 
-3
+<sup>2</sup> Si un intérêt prépondérant public ou privé l'exige, ces autorités peuvent ordonner le huis clos.
 
-Les autorités accréditantes règlent les modalités d'accréditation.
-3
+###### Art. 7 Autres séances
 
-170.2
-2 Le principe de la transparence
-2.1 Publicité des séances
-Art. 5
+<sup>1</sup> Les autres séances des autorités ne sont pas publiques.
 
-Principe
+<sup>2</sup> Si un intérêt prépondérant public ou privé le requiert, les autorités compétentes peuvent décider l'ouverture de ces séances au public ou n'autoriser que la présence des médias.
 
-Les autorités siègent en public dans la mesure prévue par la législation
-cantonale, le droit fédéral et les traités internationaux.
-1
+###### Art. 8 Médias et journalistes accrédités
 
-Art. 6
-1
+<sup>1</sup> Les médias et les journalistes accrédités bénéficient de places réservées lors de séances ouvertes au public ou lorsqu'ils sont admis à des séances non publiques.
 
-Séances publiques
+<sup>2</sup> Les prises de vue et de son ou leur retransmission par les médias et les journalistes accrédités sont autorisées dans la mesure où elles ne perturbent pas le déroulement des débats ni ne portent atteinte à un intérêt prépondérant public ou privé. Pour les audiences et prononcés de jugement des autorités judiciaires, elles ne sont en principe pas autorisées.
 
-Sont publiques:
+## 2.2 Information du public
 
-a)
-b)
-c)
+###### Art. 9 Principes
 
-les séances du Grand Conseil;
-les séances des législatifs municipaux et bourgeoisiaux;
-les audiences et prononcés de jugements des autorités judiciaires,
-sous réserve des exceptions prévues par la législation.
+<sup>1</sup> Les autorités informent spontanément de leurs activités de nature à intéresser le public, à moins qu'un intérêt prépondérant ne s'y oppose.
 
-Si un intérêt prépondérant public ou privé l'exige, ces autorités peuvent
-ordonner le huis clos.
-2
+<sup>2</sup> Elles donnent l'information de manière exacte, complète, claire et rapide.
 
-Art. 7
-1
+<sup>3</sup> Elles assurent la diffusion de l'information par les vecteurs appropriés, compte tenu de son importance.
 
-Autres séances
+<sup>4</sup> Une copie des publications des autorités et de leurs services destinées à la diffusion publique est déposée, au moment de leur parution, à la Médiathèque Valais qui détermine les modalités de gestion de ces documents afin d'en assurer la consultation.
 
-Les autres séances des autorités ne sont pas publiques.
+<sup>5</sup> Les autorités cantonales tiennent compte des besoins régionaux et des exigences découlant du caractère bilingue du canton.
 
-Si un intérêt prépondérant public ou privé le requiert, les autorités compétentes peuvent décider l'ouverture de ces séances au public ou n'autoriser
-que la présence des médias.
-2
+###### Art. 10 Procédures judiciaires \*
 
-Art. 8
+<sup>1</sup> Les autorités judiciaires informent sur les procédures en cours dans la mesure où l'intérêt public le justifie. Le Tribunal cantonal publie régulièrement ses jugements anonymisés. \*
 
-Médias et journalistes accrédités
+###### Art. 11 Médias
 
-Les médias et les journalistes accrédités bénéficient de places réservées
-lors de séances ouvertes au public ou lorsqu'ils sont admis à des séances
-non publiques.
-1
+<sup>1</sup> Les autorités diffusent en règle générale leurs informations par leurs propres canaux et par l'intermédiaire des médias.
 
-Les prises de vue et de son ou leur retransmission par les médias et les
-journalistes accrédités sont autorisées dans la mesure où elles ne perturbent pas le déroulement des débats ni ne portent atteinte à un intérêt
-prépondérant public ou privé. Pour les audiences et prononcés de jugement des autorités judiciaires, elles ne sont en principe pas autorisées.
-2
+<sup>2</sup> Elles prennent en compte, dans la mesure du possible, les contraintes des différents médias, en respectant l'égalité de traitement.
 
-4
+<sup>3</sup> Elles informent les médias gratuitement.
 
-170.2
-2.2 Information du public
-Art. 9
+<sup>4</sup> Pour les causes pénales des tribunaux et les causes civiles publiques du Tribunal cantonal, les médias et les journalistes accrédités sont informés en temps utile des dates et des heures ainsi que de la liste des causes qui en précise l'objet. \*
 
-Principes
+## 2.3 Accès aux documents officiels
 
-Les autorités informent spontanément de leurs activités de nature à intéresser le public, à moins qu'un intérêt prépondérant ne s'y oppose.
-1
+###### Art. 12 Droit d'accès
 
-2
+<sup>1</sup> Toute personne a le droit d'accéder aux documents officiels dans la mesure prévue par la présente loi.
 
-Elles donnent l'information de manière exacte, complète, claire et rapide.
+<sup>2</sup> L'accès aux documents officiels ayant trait aux procédures judiciaires, administratives et d'arbitrage pendantes est régi par les lois spéciales et les codes de procédure. \*
 
-Elles assurent la diffusion de l'information par les vecteurs appropriés,
-compte tenu de son importance.
-3
+<sup>3</sup> Sont réservées les dispositions spéciales qui déclarent secrètes certaines informations ou qui les déclarent accessibles à des conditions dérogeant à la présente section.
 
-Une copie des publications des autorités et de leurs services destinées à
-la diffusion publique est déposée, au moment de leur parution, à la Médiathèque Valais qui détermine les modalités de gestion de ces documents
-afin d'en assurer la consultation.
-4
+###### Art. 12a \* Demande d'accès
 
-Les autorités cantonales tiennent compte des besoins régionaux et des
-exigences découlant du caractère bilingue du canton.
-5
+<sup>1</sup> La demande d'accès à des documents officiels est soumise à la forme écrite, y compris la forme électronique, et elle n'a pas à être motivée.
 
-Art. 10
+<sup>2</sup> Elle doit contenir des indications suffisantes pour permettre l'identification de l'objet de la demande.
 
-Procédures en cours
+<sup>3</sup> La demande est adressée à l'autorité qui a émis le document officiel; l'autorité saisie par erreur transmet immédiatement la demande à l'autorité compétente.
 
-Les autorités judiciaires informent sur les procédures en cours dans la
-mesure où l'intérêt public le justifie.
-1
+<sup>4</sup> Lorsqu'un document officiel a été commandé par une autorité, c'est cette dernière qui statue sur la demande.
 
-Art. 11
+<sup>5</sup> Si l'autorité émettrice n'est pas soumise à la présente loi, la demande est adressée à l'autorité qui est la destinataire principale du document officiel.
 
-Médias
+<sup>6</sup> Concernant le document archivé, la demande doit être adressée aux Archives concernées. Si la demande porte sur un document soumis à un délai de protection (art. 43), les Archives requièrent au préalable l'avis de l'autorité compétente, auteure du document.
 
-Les autorités diffusent en règle générale leurs informations par leurs
-propres canaux et par l'intermédiaire des médias.
-1
+###### Art. 12b \* Traitement de la demande
 
-Elles prennent en compte, dans la mesure du possible, les contraintes
-des différents médias, en respectant l'égalité de traitement.
-2
+<sup>1</sup> L'autorité traite la demande avec diligence et rapidité, mais au plus tard dans un délai de 10 jours ouvrables à compter de la date de réception de la demande.
 
-3
+<sup>2</sup> Ce délai peut être exceptionnellement prolongé lorsque la demande d'accès porte sur un grand nombre de documents ou des documents complexes ou difficiles à se procurer.
 
-Elles informent les médias gratuitement.
+<sup>3</sup> Dans la mesure du possible, l'autorité soutient le demandeur dans sa démarche, notamment pour permettre l'identification précise du document officiel demandé.
 
-Pour les causes pénales des tribunaux et les causes civiles publiques du
-Tribunal cantonal, les médias et les journalistes accrédités sont informés en
-temps utile des dates et des heures ainsi que de la liste des causes.
-4
+<sup>4</sup> L'autorité saisie d'une demande de la part d'un média tient compte des besoins spécifiques de celui-ci.
 
-2.3 Accès aux documents officiels
-Art. 12
+###### Art. 13 Documents officiels contenant des données personnelles
 
-Droit d'accès
+<sup>1</sup> Lorsque le document officiel contient des données personnelles, celles-ci doivent être séparées des autres informations ou rendues anonymes, sauf si la personne concernée a elle-même rendu publiques ces données personnelles ou y a consenti par écrit, y compris la forme électronique. \*
 
-Toute personne a le droit d'accéder aux documents officiels dans la mesure prévue par la présente loi.
-1
+<sup>2</sup> Lorsque l'autorité ne peut pas satisfaire aux exigences de l'alinéa précédent sans avoir à fournir un travail manifestement disproportionné ou techniquement impossible, l'accès aux documents contenant des données personnelles est régi par l’article 22 de la présente loi. \*
 
-5
+###### Art. 14 Contenu du droit d'accès
 
-170.2
-L'accès aux documents officiels ayant trait aux procédures judiciaires, juridictionnelles administratives et d'arbitrage pendantes est régi par les lois
-spéciales et les codes de procédure.
-2
+<sup>1</sup> Sous réserve de dispositions spéciales contraires, l'accès aux documents officiels comprend:
 
-Sont réservées les dispositions spéciales qui déclarent secrètes certaines
-informations ou qui les déclarent accessibles à des conditions dérogeant à
-la présente section.
-3
+- a) la consultation sur place;
+- b) la confection de copies;
+- c) l'envoi de copies dans la mesure du possible et lorsque la taille du document le permet.
 
-Art. 13
+<sup>2</sup> L'autorité peut aussi donner oralement des renseignements sur le contenu d'un document officiel si le requérant s'en satisfait; l'autorité ne peut toutefois le faire que dans la mesure où le document est accessible en vertu de la présente loi.
 
-Documents officiels contenant des données personnelles
+###### Art. 15 Exceptions
 
-Lorsque le document officiel contient des données personnelles, celles-ci
-doivent être séparées des autres informations ou rendues anonymes, sauf
-si la personne concernée a elle-même rendu ces données publiques.
-1
+<sup>1</sup> L'accès à un document officiel est refusé lorsqu'un intérêt prépondérant public ou privé l'exige.
 
-Lorsque l'autorité ne peut pas satisfaire aux exigences de l'alinéa précédent sans avoir à fournir un travail manifestement disproportionné ou techniquement impossible, l'accès aux documents contenant des données personnelles est régi par les articles 22 à 26 de la présente loi.
-2
+<sup>2</sup> Un intérêt public prépondérant est reconnu lorsque l'accès au document est susceptible:
 
-Art. 14
+- a) de mettre en danger la sûreté de l'Etat ou la sécurité publique;
+- b) de compromettre la politique extérieure de l'autorité;
+- c) d'entraver le processus décisionnel d'une autorité;
+- d) d'entraver l'exécution de mesures concrètes d'une autorité;
+- e) d'entraver la position de négociation d'une autorité.
 
-Contenu du droit d'accès
+<sup>3</sup> Un intérêt privé prépondérant est notamment reconnu lorsque:
 
-Sous réserve de dispositions spéciales contraires, l'accès aux documents
-officiels comprend:
-1
+- a) \* le document officiel contient des données personnelles et que sa communication n'est pas autorisée par la présente loi;
+- b) l'accès révèle des secrets professionnels, de fabrication ou d'affaires;
+- c) l'accès divulgue des informations fournies librement par un tiers à une autorité qui a garanti le secret.
 
-a)
-b)
-c)
+<sup>4</sup> L'accès à un document officiel peut être refusé lorsque la demande est abusive ou qu'elle exige un travail manifestement disproportionné de l'autorité.
 
-la consultation sur place;
-la confection de copies;
-l'envoi de copies dans la mesure du possible et lorsque la taille du document le permet.
+<sup>5</sup> Ne sont pas accessibles les procès-verbaux des séances du Conseil d'Etat et des exécutifs municipaux et bourgeoisiaux.
 
-L'autorité peut aussi donner oralement des renseignements sur le contenu
-d'un document officiel si le requérant s'en satisfait; l'autorité ne peut toutefois le faire que dans la mesure où le document est accessible en vertu de
-la présente loi.
-2
+<sup>6</sup> Le Grand Conseil et les législatifs municipaux et bourgeoisiaux peuvent déclarer non accessibles les procès-verbaux des séances de leurs commissions.
 
-Art. 15
+<sup>7</sup> Les tiers concernés sont consultés lorsque l'accès à un document officiel peut porter atteinte à un intérêt privé prépondérant. Par écrit, y compris la forme électronique, ils peuvent faire part de leur éventuelle opposition à la communication du document dans un délai de 10 jours dès la consultation. Durant la procédure d'opposition, l'autorité ne communique pas le document ou les données personnelles. \*
 
-Exceptions
+###### Art. 16 Accès limité
 
-L'accès à un document officiel est refusé lorsqu'un intérêt prépondérant
-public ou privé l'exige.
-1
+<sup>1</sup> Lorsque seules certaines parties d'un document officiel sont inaccessibles au sens de l'article 15, l'accès doit être accordé pour le reste, à moins que le document ne s'en trouve réduit au point que son sens ou sa portée soient déformés.
 
-Un intérêt public prépondérant est reconnu lorsque l'accès au document
-est susceptible:
-2
+<sup>2</sup> Lorsque les raisons qui justifient l'inaccessibilité d'un document officiel au sens de l'article 15 ne sont que temporaires, l'accès est accordé dès qu'elles cessent d'exister sans qu'une nouvelle demande soit requise.
 
-a)
-b)
-c)
-6
+# 3 Protection des données personnelles \*
 
-de mettre en danger la sûreté de l'Etat ou la sécurité publique;
-de compromettre la politique extérieure de l'autorité;
-d'entraver le processus décisionnel d'une autorité;
+## 3.1 Principes généraux régissant le traitement des données personnelles \*
 
-170.2
-d)
-e)
-3
+###### Art. 17 Légalité
 
-d'entraver l'exécution de mesures concrètes d'une autorité;
-d'entraver la position de négociation d'une autorité.
+<sup>1</sup> Le traitement des données personnelles est autorisé s’il repose sur une base légale. \*
 
-Un intérêt privé prépondérant est notamment reconnu lorsque:
+<sup>2</sup> La base légale doit être prévue dans une loi au sens formel, dans les cas suivants: \*
 
-a)
-b)
-c)
+- a) \* il s’agit d’un traitement de données personnelles sensibles ou d’un profilage;
+- b) \* la finalité ou le mode du traitement de données personnelles est susceptible de porter gravement atteinte aux droits fondamentaux de la personne concernée.
 
-le document officiel contient des données personnelles et que sa
-communication n'est pas autorisée par la présente loi;
-l'accès révèle des secrets professionnels, de fabrication ou d'affaires;
-l'accès divulgue des informations fournies librement par un tiers à une
-autorité qui a garanti le secret.
+<sup>3</sup> Exceptionnellement, des données personnelles peuvent être traitées sur la base d’une loi au sens matériel, pour autant que le traitement ne présente pas de risques particuliers pour les droits fondamentaux de la personne concernée, lorsqu'une des trois conditions suivantes est remplie: \*
 
-L'accès à un document officiel peut être refusé lorsque la demande est
-abusive ou qu'elle exige un travail manifestement disproportionné de l'autorité.
-4
+- a) \* l'accomplissement d'une tâche clairement définie dans une loi au sens formel exige absolument le traitement des données personnelles;
+- b) \* le traitement est nécessaire pour protéger les intérêts vitaux de la personne concernée ou d’un tiers;
+- c) \* le traitement porte sur des données personnelles manifestement rendues publiques par la personne concernée et elle ne s’est pas opposée à leur traitement.
 
-Ne sont pas accessibles les procès-verbaux des séances du Conseil
-d'Etat et des exécutifs municipaux et bourgeoisiaux.
-5
+###### Art. 18 Principes \*
 
-Le Grand Conseil et les législatifs municipaux et bourgeoisiaux peuvent
-déclarer non accessibles les procès-verbaux des séances de leurs commissions.
-6
+<sup>1</sup> Les données personnelles faisant l'objet d'un traitement sont: \*
 
-Art. 16
+- a) \* traitées selon les principes de la bonne foi et de manière transparente;
+- b) \* collectées pour des finalités explicites, déterminées et légitimes et ne sont pas traitées de manière incompatible avec ces finalités;
+- c) \* adéquates, pertinentes, exactes et si nécessaire mises à jour, complètes et non excessives par rapport aux finalités poursuivies;
+- d) \* conservées sous une forme permettant l'identification de la personne concernée pendant une durée n'excédant pas celle nécessaire aux finalités pour lesquelles elles sont traitées;
+- e) \* détruites ou anonymisées dès qu’elles ne sont plus nécessaires au regard de la finalité du traitement.
 
-Accès limité
+<sup>2</sup> En tenant compte des risques, le responsable du traitement est tenu de mettre en place des mesures techniques et organisationnelles respectant les prescriptions de protection des données personnelles à tous les stades du traitement, y compris dès la conception. \*
 
-Lorsque seules certaines parties d'un document officiel sont inaccessibles
-au sens de l'article 15, l'accès doit être accordé pour le reste, à moins que
-le document ne s'en trouve réduit au point que son sens ou sa portée
-soient déformés.
-1
+<sup>3</sup> Le responsable du traitement est au surplus tenu, par le biais de préréglages appropriés, de garantir que le traitement soit limité au minimum requis par la finalité poursuivie, pour autant que la personne concernée n’en dispose pas autrement. \*
 
-Lorsque les raisons qui justifient l'inaccessibilité d'un document officiel au
-sens de l'article 15 ne sont que temporaires, l'accès est accordé dès
-qu'elles cessent d'exister sans qu'une nouvelle demande soit requise.
-2
+<sup>4</sup> Lorsque le consentement de la personne concernée est requis, celui-ci doit être libre, spécifique, éclairé et non équivoque. \*
 
-3 Protection des données
-3.1 Principes généraux régissant le traitement des données
-Art. 17
+###### Art. 19 \* Devoir d’informer lors de la collecte de données personnelles \*
 
-Légalité
+<sup>1</sup> Le responsable du traitement a l'obligation d'informer la personne concernée de toute collecte de données personnelles la concernant, qu'elle soit effectuée directement auprès d'elle ou auprès d'un tiers. \*
 
-Le traitement des données est autorisé s'il repose sur une base légale ou
-pour autant que l'accomplissement d'une tâche légale l'exige.
-1
+<sup>2</sup> La personne concernée doit au minimum recevoir les informations suivantes:
 
-7
+- a) \* l'identité et les coordonnées du responsable du traitement;
+- b) \* la base légale du traitement;
+- c) \* les finalités du traitement;
+- d) \* les données personnelles ou les catégories de données personnelles traitées;
+- e) \* les destinataires ou les catégories de destinataires des données personnelles si la communication des données personnelles est envisagée;
+- f) \* ses droits (art. 31ss);
+- g) \* les conséquences liées au refus de sa part de fournir les données personnelles demandées par l’autorité;
+- h) \* les informations nécessaires pour qu'elle puisse faire valoir ses droits selon la présente loi et pour que la transparence des traitements soit garantie;
+- i) \* la durée de conservation des données personnelles ou les critères pour fixer leur durée de conservation.
 
-170.2
-Les données faisant l'objet d'un traitement doivent être adéquates, pertinentes, exactes, complètes et non excessives par rapport aux finalités pour
-lesquelles elles sont enregistrées; de plus, elles ne doivent pas être utilisées de manière incompatible avec les buts légaux pour lesquels elles sont
-collectées et leur traitement ne doit pas excéder la durée nécessaire pour
-atteindre le but fixé.
-2
+<sup>2<sup>bis</sup></sup> Le responsable du traitement est délié de son devoir d'informer si la personne concernée a déjà été informée. \*
 
-Les données sensibles ne peuvent être traitées que si une loi au sens for mel le prévoit expressément ou si, exceptionnellement, l'accomplissement
-d'une tâche clairement définie dans une loi au sens formel l'exige absolument. Demeure réservée, en sus, l'autorisation du préposé à la protection
-des données et à la transparence (ci-après: préposé) au sens de l'article 37
-alinéa 2.
-3
+<sup>3</sup> Si les données personnelles ne sont pas collectées auprès de la personne concernée, celle-ci doit être informée au plus tard lors de leur enregistrement ou, en l'absence d'un enregistrement, lors de la première communication à un tiers. Le responsable du traitement est délié de son devoir d'informer: \*
 
-Art. 18
+- a) \* si l'enregistrement ou la communication sont expressément prévus par la loi;
+- b) \* si le devoir d'informer est impossible à respecter ou nécessite des efforts manifestement disproportionnés.
 
-Collecte
+<sup>4</sup> … \*
 
-Dans la mesure du possible, les données doivent être recueillies auprès
-de la personne concernée.
-1
+###### Art. 19a \* Restrictions du devoir d'informer \*
 
-Lorsque les données sont recueillies de manière systématique, notamment à l'aide d'un questionnaire, la base légale, le but, la nature du traitement ainsi que les destinataires prévus doivent être clairement indiqués.
-Dans les autres cas, cette communication est faite sur requête.
-2
+<sup>1</sup> Le responsable du traitement peut refuser, restreindre ou différer l'information prévue à l'article précédent, dans la mesure où: \*
 
-Art. 19 *
+- a) une loi au sens formel le prévoit;
+- b) \* les intérêts prépondérants d'un tiers l'exigent;
+- c) \* un intérêt public prépondérant, en particulier la sûreté intérieure ou extérieure de l'Etat, l'exige;
+- d) \* la communication des renseignements risque de compromettre une instruction pénale ou une autre procédure d'instruction.
 
-Devoir d'informer lors de la collecte de données personnelles
+<sup>2</sup> Dès que le motif justifiant le refus, la restriction ou le report disparaît, le responsable du traitement est tenu par le devoir d'informer, pour autant que cela ne s'avère pas impossible ou ne nécessite pas un travail disproportionné. \*
 
-Le maître du fichier a l'obligation d'informer la personne concernée de
-toute collecte de données la concernant, qu'elle soit effectuée directement
-auprès d'elle ou auprès d'un tiers.
-1
+###### Art. 20 Devoir d'informer lors de décisions individuelles automatisées
 
-La personne concernée doit au minimum recevoir les informations suivantes:
-2
+<sup>1</sup> La personne concernée doit être expressément informée du fait qu'une décision, produisant des effets juridiques à son égard ou l'affectant de manière significative, est prise exclusivement sur la base d'un traitement automatisé de données personnelles. \*
 
-a)
-b)
-c)
-d)
-e)
+<sup>2</sup> Si la personne concernée le demande par écrit, y compris la forme électronique, le responsable du traitement lui donne la possibilité de faire valoir son point de vue dans les dix jours dès la communication de l'information. La personne concernée peut exiger que la décision soit revue par une personne physique. \*
 
-8
+###### Art. 21 Sécurité des données personnelles \*
 
-l'identité du maître du fichier;
-les finalités du traitement pour lequel les données sont collectées;
-les catégories de destinataires des données si la communication des
-données est envisagée;
-le droit d'accéder aux données la concernant;
-les conséquences liées au refus de sa part de fournir les données
-personnelles demandées.
+<sup>1</sup> Le responsable du traitement et le sous-traitant, doivent assurer, par des mesures organisationnelles et techniques appropriées, une sécurité adéquate des données personnelles par rapport au risque encouru, y compris et, entre autres, selon les besoins: \*
 
-170.2
-Si les données ne sont pas collectées auprès de la personne concernée,
-celle-ci doit être informée au plus tard lors de leur enregistrement ou, en
-l'absence d'un enregistrement, lors de la première communication à un
-tiers.
-3
+- a) \* la pseudonymisation et le chiffrement des données personnelles;
+- b) \* des moyens permettant de garantir la confidentialité, l'intégrité, la disponibilité et la résilience constantes des systèmes et des services de traitement;
+- c) \* des moyens permettant de rétablir la disponibilité des données personnelles et l'accès à celles-ci dans des délais appropriés en cas d'incident physique ou technique;
 
-Le maître du fichier est délié de son devoir d'information si la personne
-concernée a déjà été informée. Il n'est pas non plus tenu d'informer cette
-dernière lorsque les données sont collectées auprès d'un tiers:
-4
+<sup>2</sup> Lors de l'évaluation du niveau de sécurité approprié, il est tenu compte en particulier des risques que présente le traitement, résultant notamment de la destruction, de la perte, de l'altération, de la divulgation non autorisée de données personnelles transmises, conservées ou traitées d'une autre manière, ou de l'accès non autorisé à des données personnelles, de manière accidentelle ou illicite. Ces mesures font l'objet d'un réexamen périodique. \*
 
-a)
-b)
+<sup>3</sup> Le Conseil d’Etat peut édicter des dispositions sur les exigences minimales en matière de sécurité des données personnelles. \*
 
-si l'enregistrement ou la communication sont expressément prévus
-par la loi;
-si le devoir d'information est impossible à respecter ou nécessite des
-efforts manifestement disproportionnés.
+## 3.2 Communication des données personnelles \*
 
-Art. 19a * Restrictions du devoir d'information
-Le maître du fichier peut refuser, restreindre ou différer l'information prévue à l'article précédent, dans la mesure où:
-1
+###### Art. 22 Principes
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Les données personnelles peuvent être communiquées à des tiers par les autorités lorsqu'une des trois conditions suivantes est remplie: \*
 
-une loi au sens formel le prévoit;
-les intérêts prépondérants d'un tiers l'exigent;
-un intérêt public prépondérant, en particulier la sûreté intérieure ou
-extérieure de l'Etat, l'exige;
-la communication des renseignements risque de compromettre une
-instruction pénale ou une autre procédure d'instruction.
+- a) une disposition légale les y autorise;
+- b) \* la personne concernée a donné son consentement par écrit, y compris la forme électronique;
+- c) la communication est indispensable à la sauvegarde d'un intérêt public ou privé prépondérant.
 
-Dès que le motif justifiant le refus, la restriction ou le report disparaît, le
-maître du fichier est tenu par le devoir d'information, pour autant que cela
-ne s'avère pas impossible ou ne nécessite pas un travail disproportionné.
-2
+<sup>1<sup>bis</sup></sup> Le nom, le prénom, l’adresse et la date de naissance d’une personne peuvent être communiqués à des tiers par les autorités, sur demande et si le requérant fait valoir un intérêt légitime. \*
 
-Art. 20
+<sup>2</sup> Les données personnelles sensibles peuvent être communiquées à des tiers par les autorités lorsqu'une des trois conditions suivantes est remplie: \*
 
-Devoir d'informer lors de décisions individuelles automatisées
+- a) une disposition contenue dans une loi au sens formel les y autorise;
+- b) \* la personne concernée a donné son consentement par écrit, y compris la forme électronique;
+- c) \* la communication est nécessaire pour protéger la vie ou l'intégrité corporelle de la personne concernée ou d'un tiers.
 
-La personne concernée doit être expressément informée du fait qu'une
-décision produisant des effets juridiques à son égard ou l'affectant de manière significative est prise sur le seul fondement d'un traitement automati sé de données destiné à évaluer certains aspects du profil de sa personnalité.
-1
+<sup>3</sup> Les données personnelles ainsi que les données personnelles sensibles peuvent, dans des cas concrets, être transmises aux autorités qui en font la demande si la transmission est autorisée par la loi ou si les informations sollicitées sont nécessaires à l'accomplissement de leurs tâches légales. \*
 
-La personne concernée doit être entendue si elle en fait la demande dans
-les dix jours dès la communication de l'information.
-2
+<sup>4</sup> La personne concernée qui rend vraisemblable un intérêt légitime peut s’opposer à ce que l’autorité communique des données personnelles déterminées. \*
 
-9
+<sup>5</sup> L’autorité rejette l’opposition si l’une des conditions suivantes est remplie: \*
 
-170.2
-Art. 21
+- a) elle est juridiquement tenue de communiquer les données personnelles;
+- b) le défaut de communication risque de compromettre l’accomplissement de ses tâches légales.
 
-Sécurité des données
+###### Art. 23 Communication des données personnelles classées de manière systématique par le contrôle des habitants \*
 
-Des mesures appropriées doivent être prises pour la protection des données enregistrées contre les risques de falsifications, de destruction, de
-vol, de perte, de copies et autres traitements illicites.
-1
+<sup>1</sup> Sur demande écrite, y compris la forme électronique, le conseil municipal peut autoriser le contrôle des habitants à communiquer à une personne, une organisation privée ou une autorité les nom, prénom, sexe, adresse et date de naissance selon un classement systématique, si le requérant fait valoir un intérêt légitime. Ces données personnelles ne peuvent pas être utilisées à des fins commerciales. \*
 
-3.2 Communication des données
-Art. 22
+<sup>2</sup> … \*
 
-Principes
+<sup>3</sup> Toute personne peut s'opposer à la communication de ses données personnelles au sens de l'alinéa 1. \*
 
-Les données personnelles peuvent être communiquées à des tiers par les
-autorités lorsqu'une des trois conditions suivantes est remplie:
-1
+###### Art. 24 \* …
 
-a)
-b)
-c)
+###### Art. 25 Communication transfrontière des données personnelles \*
 
-une disposition légale les y autorise;
-la personne concernée y a, en l'espèce, consenti ou lorsque son
-consentement résulte clairement de l'ensemble des circonstances;
-la communication est indispensable à la sauvegarde d'un intérêt public ou privé prépondérant.
+<sup>1</sup> Des données personnelles peuvent être communiquées à un destinataire soumis à la juridiction d’un Etat ou d’une organisation qui assure un niveau de protection adéquat pour le transfert considéré. \*
 
-Les données sensibles peuvent être communiquées à des tiers par les
-autorités lorsqu'une des trois conditions suivantes est remplie:
-2
+<sup>1<sup>bis</sup></sup> Des garanties suffisantes, notamment contractuelles, permettent d’assurer un niveau de protection adéquat à l’étranger. Ces garanties doivent être approuvées, établies ou reconnues par le préposé cantonal. \*
 
-a)
-b)
-c)
+<sup>2</sup> Malgré l'absence de protection adéquate et de garanties suffisantes, des données personnelles peuvent être communiquées à l'étranger à l'une des conditions suivantes uniquement: \*
 
-une disposition contenue dans une loi au sens formel les y autorise;
-la personne concernée y a, en l'espèce, consenti expressément;
-la communication est nécessaire pour protéger la vie ou l'intégrité
-corporelle de la personne concernée ou d'une tierce personne.
+- a) \* la personne concernée a donné son consentement par écrit, y compris la forme électronique, après avoir été informée des risques introduits par l’absence de protection adéquate;
+- b) la communication est indispensable à la sauvegarde d'un intérêt public prépondérant;
+- c) la communication est indispensable à la constatation, à l'exercice ou à la défense d'un droit en justice;
+- d) la communication est nécessaire pour protéger la vie ou l'intégrité corporelle de la personne concernée ou d'une tierce personne;
+- e) \* la communication est en relation directe avec la conclusion ou l’exécution d’un contrat:
+  -  entre le responsable du traitement et la personne concernée, ou
+  -  entre le responsable du traitement et son cocontractant dans l’intérêt de la personne concernée.
+- f) \* …
 
-Les données personnelles ainsi que les données sensibles peuvent, dans
-des cas concrets, être transmises aux autorités et organes publics qui en
-font la demande si la transmission est autorisée par la loi ou si les informations sollicitées sont nécessaires à l'accomplissement de leurs tâches.
-3
+<sup>3</sup> … \*
 
-Art. 23
+###### Art. 26 Données personnelles sans référence à la personne concernée \*
 
-Communication des données par le contrôle des habitants
+<sup>1</sup> Les autorités sont en droit de traiter des données personnelles à des fins ne se rapportant pas à des personnes, notamment dans le cadre de la recherche, de la planification ou de la statistique, si les conditions suivantes sont réunies: \*
 
-Le conseil municipal peut autoriser le contrôle des habitants à communiquer, sur demande, à une personne ou organisation privée les nom, prénom, sexe, adresse et année de naissance d'un particulier, si le requérant
-fait valoir un intérêt légitime.
-1
+- a) \* les données personnelles sont rendues anonymes dès que la finalité du traitement le permet;
+- b) \* l’autorité ne communique des données personnelles sensibles à des personnes privées que sous une forme ne permettant pas d’identifier les personnes concernées;
+- c) \* le destinataire ne communique les données personnelles à des tiers qu’avec le consentement de l’autorité qui les lui a transmises;
+- d) \* les résultats du traitement sont publiés sous une forme ne permettant pas d’identifier les personnes concernées.
 
-Ces données peuvent être communiquées selon un classement systématique si, de plus, il est établi qu'elles sont utilisées exclusivement à des fins
-idéales dignes d'être soutenues.
-2
+<sup>2</sup> Si des données personnelles sont traitées exclusivement sans référence à la personne concernée, les principes de l’exigence de la base légale (art. 17 al. 1), de la compatibilité avec les buts légaux (art. 18 al. 1 let. c) et de la communication des données personnelles (art. 22) ne trouvent pas application. \*
 
-10
+###### Art. 27 Autres restrictions à la communication des données personnelles \*
 
-170.2
-Art. 24
+<sup>1</sup> Afin de sauvegarder un intérêt public prépondérant ou un intérêt privé digne de protection de la personne concernée, le responsable du traitement peut apporter des restrictions à la communication de données personnelles ou la lier à des charges. \*
 
-Communication des données à des sociétés de service
+<sup>2</sup> Les données personnelles couvertes par le secret professionnel ou de fonction ne peuvent être communiquées que si le destinataire est soumis à une obligation de secret équivalente.
 
-Par convention, le conseil municipal peut autoriser la communication, à
-une société de service travaillant selon le procédé du full-service (al. 5),
-des nom, prénom, sexe, adresse, profession et année de naissance tirés
-du contrôle des habitants. La communication peut intervenir selon un classement systématique.
-1
+<sup>3</sup> Demeurent réservées les prescriptions légales exigeant l'accord de la personne concernée.
 
-La société de service assume les mêmes obligations et la même responsabilité que celles imposées par la présente loi au maître du fichier. En
-outre, elle doit:
-2
+## 3.3 Surveillance des lieux publics par des appareils de prise de vues et d'enregistrement d'images
 
-a)
-b)
+###### Art. 28 Principes
 
-c)
-d)
-e)
-f)
+<sup>1</sup> Afin de contribuer à la sécurité des personnes et des biens, une autorité peut installer des appareils de prise de vues et d'enregistrement d'images sur le domaine public aux conditions suivantes:
 
-être établie en Suisse;
-établir, par la production de ses statuts ou de toute autre manière,
-que l'un de ses buts est de fournir du travail aux personnes défavorisées;
-ne pas avoir été en faillite ni être l'objet d'un acte de défaut de biens
-définitif;
-être au bénéfice d'une assurance responsabilité civile suffisante;
-jouir d'une bonne réputation;
-être en règle avec le paiement des impôts ou des cotisations et
-contributions sociales.
+- a) une loi au sens formel l'y autorise;
+- b) \* les mesures nécessaires sont prises pour limiter les atteintes à la personne concernée;
+- c) les informations enregistrées ne sont utilisées qu'aux fins fixées dans la loi qui institue le système de surveillance.
 
-Chacun des membres constituant les organes par lesquels la société de
-service s'oblige doit satisfaire aux exigences de solvabilité et de moralité.
-Les sociétés de service établies hors canton sont autorisées à conclure
-des conventions pour autant qu'elles satisfassent aux exigences de
-contrôle et qu'un tel droit soit accordé dans le canton de leur siège aux entreprises valaisannes.
-3
+<sup>2</sup> La mesure de surveillance ainsi que l'autorité responsable doivent être indiquées de manière claire et adéquate au public.
 
-Dans la conclusion des conventions, il est tenu compte du marché de
-l'emploi et des prestations que peuvent fournir les institutions d'utilité publique.
-4
+<sup>3</sup> La durée de conservation des données enregistrées ainsi que les autorités habilitées à visionner les images doivent être fixées dans la loi spéciale en fonction des besoins et objectifs. \*
 
-5
+###### Art. 28a \* Base légale
 
-La convention:
+<sup>1</sup> L'installation d’appareils de prise de vues et d'enregistrement d'images dans l’espace public communal à des fins de sécurité et d'ordre publics nécessite des dispositions dans un règlement communal ou intercommunal, avalisé par le conseil général ou l’assemblée primaire et homologué par le Conseil d’Etat.
 
-a)
-b)
-c)
+<sup>2</sup> Le canton publie des dispositions types à l'usage des communes.
 
-d)
+<sup>3</sup> Le règlement communal doit notamment définir les personnes habilitées à visionner les images, qui doivent être dûment assermentées.
 
-prescrit à la société de service de travailler selon le procédé du fullservice (al. 6);
-énumère les données personnelles transmises;
-impose à la société de service le respect de la présente loi, réserve
-les compétences de la commission cantonale de protection des données et précise les mesures de sécurité à mettre en place;
-impose à la société de service d'accorder à l'intéressé l'accès aux
-données le concernant et de lui en indiquer la provenance;
-11
+<sup>4</sup> L'installation d’appareils de prise de vues et d'enregistrement d'images dans l’espace public cantonal à des fins de sécurité et d'ordre publics est régie par une loi cantonale.
 
-170.2
-e)
-f)
-g)
+## 3.4 Devoirs et obligations du responsable du traitement \*
 
-prescrit à la société de service l'obligation de radier de son fichier
-d'adresses toute personne qui le demande;
-prescrit la tenue d'un registre des commandes effectuées;
-fixe l'indemnité à verser par la société de service.
+###### Art. 28b \* Obligations générales
 
-Selon le procédé du full-service, la société de service ne peut vendre les
-données obtenues ou les transmettre à un tiers de quelque manière que ce
-soit; elle doit les utiliser elle-même pour conditionner et adresser les messages de toute nature. Elle ne peut ni recevoir ni traiter de quelque manière
-que ce soit les réponses du public cible.
-6
+<sup>1</sup> Le responsable du traitement et le sous-traitant doivent être en mesure de démontrer en tout temps que le traitement effectué est conforme à la présente loi.
 
-Une publication à paraître une fois par année dans le Bulletin officiel renseigne le particulier sur l'existence de la convention, sa finalité, la nature
-des données traitées et leur origine, et les modalités du droit d'accès.
-7
+<sup>2</sup> Lorsque deux autorités ou plus déterminent conjointement les finalités et les moyens du traitement, elles sont responsables conjoints du traitement et doivent définir de manière transparente leurs obligations respectives.
 
-Art. 25
+###### Art. 29 Sous-traitance \*
 
-Communication transfrontière des données
+<sup>1</sup> Le traitement de données personnelles peut être confié à un sous-traitant pour autant qu’un contrat ou la loi le prévoie et que les conditions suivantes soient réunies: \*
 
-Aucune donnée à caractère personnelle ne peut être communiquée à un
-destinataire soumis à la juridiction d'un Etat ou d'une organisation qui n'assure pas un niveau de protection adéquat pour le transfert considéré.
-1
+- a) \* seuls sont effectués les traitements que le responsable du traitement serait en droit d’effectuer lui-même;
+- b) \* aucune obligation légale ou contractuelle de garder le secret ne l’interdit.
 
-Nonobstant l'absence de protection adéquate, des données personnelles
-peuvent être communiquées à l'étranger à l'une des conditions suivantes
-uniquement:
-2
+<sup>2</sup> Le contrat, qui doit revêtir la forme écrite, y compris la forme électronique, doit définir l’objet et la durée du traitement, la nature et la finalité du traitement, le type de données personnelles, les catégories de personnes concernées, ainsi que les obligations et les droits du responsable du traitement. Ce contrat prévoit que le sous-traitant: \*
 
-a)
-b)
-c)
-d)
-e)
-f)
-3
+- a) n'agit que sur instructions du responsable du traitement;
+- b) s’engage à respecter la confidentialité;
+- c) supprime et renvoie au responsable du traitement, selon le choix de ce dernier, toutes les données personnelles au terme de la prestation de services de traitement de données personnelles;
+- d) met à la disposition du responsable du traitement toutes les informations nécessaires pour apporter la preuve du respect de ses obligations.
 
-12
+<sup>3</sup> Le responsable du traitement doit en particulier s’assurer que le sous-traitant est en mesure de respecter les principes énoncés à l’article 18, ainsi que de garantir la sécurité des données personnelles au sens de l’article 21. \*
 
-la personne concernée a donné son consentement préalable et exprès au transfert envisagé;
-la communication est indispensable à la sauvegarde d'un intérêt public prépondérant;
-la communication est indispensable à la constatation, à l'exercice ou
-à la défense d'un droit en justice;
-la communication est nécessaire pour protéger la vie ou l'intégrité
-corporelle de la personne concernée ou d'une tierce personne;
-la communication est indispensable à la conclusion ou l'exécution
-d'un contrat et les données traitées concernent le cocontractant;
-des garanties suffisantes, notamment contractuelles, permettent d'assurer un niveau de protection adéquat à l'étranger.
+<sup>4</sup> Le sous-traitant ne peut lui-même sous-traiter un traitement à un tiers qu’avec l’autorisation écrite, y compris la forme électronique, préalable du responsable du traitement (sous-traitance de deuxième rang). \*
 
-Le préposé doit approuver les garanties visées à l'alinéa 2 lettre f.
+<sup>5</sup> Le sous-traitant peut faire valoir les mêmes motifs justificatifs que le responsable du traitement. \*
 
-170.2
-Art. 26
+<sup>6</sup> Le sous-traitant doit tenir un répertoire de tous les traitements effectués pour le compte du responsable du traitement, comprenant: \*
 
-Données sans référence aux personnes concernées
+- a) l’identité et les coordonnées du sous-traitant et du responsable du traitement;
+- b) les catégories de traitements effectués pour le compte du responsable du traitement;
+- c) les destinataires ou les catégories de destinataires des données personnelles, y compris les destinataires dans des pays tiers ou des organisations internationales, pour autant que la communication des données personnelles soit expressément demandée par le responsable du traitement;
+- d) les mesures visant à garantir la sécurité des données personnelles.
 
-Les données sans référence aux personnes concernées peuvent être
-communiquées à des fins scientifiques, de statistiques, de planification ou
-de recherche à la condition d'être transmises de manière à ne pas permettre l'identification des personnes concernées et qu'il ne soit plus possible, par la suite, de les utiliser de manière personnalisée.
-1
+###### Art. 30 Registre \*
 
-Si des données sont traitées exclusivement sans référence aux personnes concernées, les principes de la compatibilité des buts et de la communication des données ne trouvent pas application.
-2
+<sup>1</sup> Le préposé tient un registre des activités de traitement à disposition des autorités, qui le complètent et annoncent toute modification. Ce registre est public. \*
 
-Art. 27
+<sup>2</sup> Il contient pour chaque activité de traitement des informations sur: \*
 
-Autres restrictions à la communication des données
+- a) \* l'identité et les coordonnées du responsable du traitement;
+- b) \* la base légale du traitement;
+- c) \* les finalités du traitement;
+- d) \* les personnes concernées ou les catégories de personnes concernées;
+- e) \* les données personnelles ou les catégories de données personnelles traitées;
+- f) \* les destinataires ou les catégories de destinataires des données personnelles si la communication des données personnelles est envisagée, y compris les destinataires dans des pays tiers ou des organisations internationales;
+- g) \* la durée de conservation ou, si cela n’est pas possible, les critères pour déterminer cette durée;
+- h) \* les mesures visant à garantir la sécurité des données personnelles.
 
-Afin de sauvegarder un intérêt public prépondérant ou un intérêt privé
-digne de protection de la personne concernée, le maître du fichier peut apporter des restrictions à la communication de données ou la lier à des
-charges.
-1
+<sup>3</sup> Le Conseil d’Etat peut prévoir des exceptions à l’obligation d’enregistrer certaines activités de traitement. \*
 
-Les données personnelles couvertes par le secret professionnel ou de
-fonction ne peuvent être communiquées que si le destinataire est soumis à
-une obligation de secret équivalente.
-2
+- a) \* …
+- b) \* …
 
-Demeurent réservées les prescriptions légales exigeant l'accord de la personne concernée.
-3
+<sup>4</sup> … \*
 
-3.3 Surveillance des lieux publics par des appareils de prise de vues
-et d'enregistrement d'images
-Art. 28
+###### Art. 30a \* Annonce des violations de la sécurité des données personnelles
 
-Principes
+<sup>1</sup> Le responsable du traitement annonce immédiatement au préposé les cas de violation de la sécurité des données personnelles susceptibles de porter gravement atteinte aux droits et libertés fondamentales de la personne concernée. S’il considère qu’une violation n’a pas à être signalée, il en documente la raison.
 
-Afin de contribuer à la sécurité des personnes et des biens, une autorité
-peut installer des appareils de prise de vues et d'enregistrement d'images
-sur le domaine public aux conditions suivantes:
-1
+<sup>2</sup> L’annonce doit au moins indiquer la nature de la violation de la sécurité des données personnelles, ses conséquences et les mesures prises ou envisagées pour remédier à la situation.
 
-a)
-b)
-c)
+<sup>3</sup> Le sous-traitant annonce immédiatement au responsable du traitement tout cas de violation de la sécurité des données personnelles.
 
-une loi au sens formel l'y autorise;
-les mesures nécessaires sont prises pour limiter les atteintes aux personnes concernées;
-les informations enregistrées ne sont utilisées qu'aux fins fixées dans
-la loi qui institue le système de surveillance.
+<sup>4</sup> Le responsable du traitement informe immédiatement la personne concernée lorsque cela est nécessaire à sa protection.
 
-La mesure de surveillance ainsi que l'autorité responsable doivent être indiquées de manière claire et adéquate au public.
-2
+<sup>5</sup> Le responsable du traitement peut restreindre l’information de la personne concernée, la différer ou y renoncer, si:
 
-13
+- a) un intérêt public prépondérant, en particulier la sûreté intérieure ou extérieure de l'Etat, l’exige ou si l’annonce est susceptible de compromettre une enquête, une instruction ou une procédure judiciaire ou administrative;
+- b) le devoir d’informer est impossible à respecter ou nécessite des efforts disproportionnés;
+- c) l’information de la personne concernée peut être garantie de manière équivalente par une communication publique;
+- d) les intérêts prépondérants d’un tiers l’exigent.
 
-170.2
-La durée de conservation des données enregistrées ainsi que les organes
-habilités à visionner les images doivent être fixés dans la loi spéciale en
-fonction des besoins et objectifs.
-3
+###### Art. 30b \* Analyse d’impact et consultation préalable
 
-3.4 Devoirs et obligations du maître du fichier
-Art. 29
+<sup>1</sup> Lorsque le traitement envisagé est susceptible d’entraîner un risque élevé pour la personnalité ou les droits fondamentaux de la personne concernée, le responsable du traitement procède au préalable à une analyse d’impact relative à la protection des données, en collaboration avec son délégué à la protection des données. S’il envisage d’effectuer plusieurs opérations de traitement semblables, il peut établir une analyse d’impact commune.
 
-Traitement sur la base d'un mandat
+<sup>2</sup> L’existence d’un risque élevé dépend de la nature, de l’étendue, des circonstances et de la finalité du traitement. Un tel risque existe notamment dans les cas suivants:
 
-Le maître du fichier qui charge un tiers d'exécuter un traitement de données doit veiller à ce que la protection de ces informations et du résultat du
-traitement soit garantie conformément aux dispositions ci-dessus.
-1
+- a) le traitement de données personnelles sensibles à grande échelle;
+- b) le profilage;
+- c) la surveillance systématique de grandes parties du domaine public.
 
-Art. 30
+<sup>3</sup> L’analyse d’impact contient une description du traitement envisagé, une évaluation des risques pour la personnalité ou les droits fondamentaux de la personne concernée, ainsi que les mesures prévues pour protéger la personnalité et les droits fondamentaux de la personne concernée.
 
-Registres
+<sup>4</sup> Lorsque l’analyse d’impact relative à la protection des données révèle que, malgré les mesures envisagées par le responsable du traitement, le traitement présente un risque élevé pour la personnalité ou les droits fondamentaux de la personne concernée, le préposé doit être informé au préalable. Le préposé a un délai de 2 mois pour formuler des objections concernant le traitement envisagé et proposer des mesures appropriées.
 
-Chaque autorité tient un registre contenant tous les fichiers en sa possession. Ces registres sont publics.
-1
+###### Art. 30c \* Délégué à la protection des données
 
-2
+<sup>1</sup> Le responsable du traitement désigne un délégué à la protection des données. Le délégué à la protection des données peut être la même personne pour plusieurs responsables du traitement.
 
-Chaque registre contient pour chaque fichier des informations sur:
+<sup>2</sup> Le délégué à la protection des données doit remplir les conditions suivantes:
 
-a)
-b)
-c)
-d)
-3
+- a) il dispose des connaissances métier nécessaires;
+- b) il n’exerce pas d’activités incompatibles avec ses tâches de délégué à la protection des données.
 
-les bases légales;
-les finalités du traitement pour lequel les données sont collectées;
-les autorités compétentes et le maître du fichier;
-les destinataires prévus.
+<sup>3</sup> Le délégué à la protection des données exerce notamment les tâches suivantes:
 
-Ne sont pas enregistrés les fichiers qui:
+- a) il conseille le responsable du traitement;
+- b) il promeut l’information et la formation des collaborateurs;
+- c) il concourt à l’application des prescriptions relatives à la protection des données personnelles et propose des mesures s’il apparaît que des prescriptions relatives à la protection des données personnelles ont été violées;
+- d) il est le point de contact pour les personnes concernées et les autorités de surveillance.
 
-a)
-b)
+## 3.5 Droits de la personne concernée
 
-sont publiés régulièrement;
-servent exclusivement à l'accomplissement de tâches de l'administration et ne déploient pas d'effets externes.
+###### Art. 31 Droit de renseignement et d'accès
 
-Chaque nouveau fichier contenant des données sensibles doit être porté
-à la connaissance du préposé. Cette obligation vaut aussi pour tous les fichiers contenant des données sensibles ayant été créés avant l'entrée en
-vigueur de la présente loi.
-4
+<sup>1</sup> Toute personne concernée a le droit d’obtenir gratuitement, à sa demande, la confirmation d’un traitement de ses données personnelles et la communication sous une forme intelligible: \*
 
-3.5 Droits de la personne concernée
-Art. 31
+- a) \* de l'identité et des coordonnées du responsable du traitement;
+- b) \* de la base légale du traitement;
+- c) \* des finalités du traitement;
+- d) \* des données personnelles traitées;
+- e) \* de toute information disponible sur leur origine;
+- f) \* des destinataires ou des catégories de destinataires des données personnelles si la communication des données personnelles est envisagée;
+- g) \* de la durée de conservation ou, si cela n’est pas possible, les critères pour déterminer cette durée;
+- h) \* le cas échéant, de l’existence d’une décision individuelle automatisée ainsi que de la logique sur laquelle se base la décision.
 
-Droit de renseignement et d'accès
+<sup>2</sup> Nul ne peut renoncer par avance à ce droit. \*
 
-Toute personne a le droit de demander des renseignements sur des fichiers la concernant et de consulter ses données.
-1
+<sup>3</sup> La demande est soumise par écrit, y compris la forme électronique, et elle n'a pas à être motivée. \*
 
-2
+<sup>4</sup> L'autorité traite la demande avec diligence et rapidité, mais au plus tard dans un délai de 30 jours à compter de la date de réception de la demande. \*
 
-14
+<sup>5</sup> Ce délai peut être exceptionnellement prolongé lorsque la demande d’accès porte sur un grand nombre de documents ou des documents complexes à se procurer. \*
 
-Nul ne peut renoncer par avance à ces droits.
+<sup>6</sup> Les tiers concernés sont consultés lorsque l'accès à des données personnelles peut porter atteinte à leur personnalité. Ils peuvent faire part, par écrit, y compris la forme électronique, de leur éventuelle opposition à la communication des données personnelles dans un délai de 10 jours dès la consultation. Durant la procédure d'opposition, l'autorité ne communique pas les données personnelles. \*
 
-170.2
-Art. 32
+###### Art. 32 Restriction au droit d'accès \*
 
-Restrictions au droit de renseignement et d'accès
+<sup>1</sup> La communication de renseignements ou le droit de consultation peut être limité ou refusé, notamment: \*
 
-La communication de renseignements ou le droit de consultation peut être
-limité ou refusé:
-1
+- a) si la requête entraîne un travail administratif manifestement disproportionné et pour autant que le requérant ne fasse pas valoir un intérêt digne de protection;
+- a<sup>bis</sup>) \* si la requête est manifestement excessive, en raison de son caractère répétitif;
+- b) \* si les données personnelles pour lesquelles un renseignement est demandé sont traitées sans référence à la personne concernée;
+- c) si un intérêt public prépondérant ou un intérêt privé digne de protection exige une restriction.
 
-a)
+<sup>2</sup> Le responsable du traitement doit indiquer par écrit, y compris la forme électronique, le motif pour lequel il limite ou refuse l’accès. \*
 
-b)
-c)
+###### Art. 33 Demande de rectification ou de destruction
 
-si la requête entraîne un travail administratif manifestement disproportionné et pour autant que le requérant ne fasse pas valoir un intérêt digne de protection;
-si les données pour lesquelles un renseignement est demandé sont
-traitées sans référence aux personnes concernées;
-si un intérêt public prépondérant ou un intérêt privé digne de protection exige une restriction.
+<sup>1</sup> Toute personne concernée a le droit d’obtenir du responsable du traitement: \*
 
-Art. 33
-1
+- a) \* la rectification ou la destruction des données personnelles incorrectes;
+- b) \* la cessation d’un traitement illicite;
+- c) \* la suppression des effets d'un traitement illicite;
+- d) \* le constat du caractère illicite d'un traitement.
 
-Demande de rectification ou de destruction
+<sup>2</sup> Le requérant doit indiquer les faits et motifs sur lesquels il fonde sa demande et préciser les preuves qu'il entend faire valoir; les moyens de preuve en sa possession sont joints à la demande.
 
-Toute personne a le droit d'exiger du maître du fichier:
+<sup>3</sup> Lorsque le responsable du traitement ne peut pas apporter la preuve immédiate de l'exactitude des données personnelles contestées, la personne concernée peut exiger la mention du caractère contesté des données personnelles et s’opposer à la communication au sens de l’article 22 alinéa 5. \*
 
-a)
-b)
-c)
-d)
+<sup>3<sup>bis</sup></sup> Au lieu d’effacer ou de détruire les données personnelles, le responsable du traitement limite le traitement dans les cas suivants: \*
 
-de corriger ou détruire des données incorrectes;
-de cesser un traitement illicite;
-de supprimer les effets d'un traitement illicite;
-de constater le caractère illicite d'un traitement.
+- a) l’exactitude des données personnelles est contestée par la personne concernée et leur exactitude ou inexactitude ne peut pas être établie;
+- b) des intérêts prépondérants d’un tiers l’exigent;
+- c) un intérêt public prépondérant l’exige;
+- d) l’effacement ou la destruction des données personnelles est susceptible de compromettre une enquête, une instruction ou une procédure administrative ou judiciaire.
 
-Le requérant doit indiquer les faits et motifs sur lesquels il fonde sa demande et préciser les preuves qu'il entend faire valoir; les moyens de
-preuve en sa possession sont joints à la demande.
-2
+<sup>3<sup>ter</sup></sup> S’il s’avère que des données personnelles inexactes ont été transmises ou qu’elles ont été transmises de manière illicite, le destinataire en est informé immédiatement. Ce dernier doit rectifier ou supprimer les données personnelles inexactes. \*
 
-Lorsque le maître du fichier ne peut pas apporter la preuve immédiate de
-l'exactitude des données contestées, l'intéressé peut exiger la suppression
-provisoire de l'enregistrement.
-3
+<sup>3<sup>quater</sup></sup> L’alinéa 1 ne s’applique pas lorsque le responsable du traitement est en mesure de démontrer des motifs légitimes justifiant le traitement qui prévalent sur les intérêts ou les droits et libertés fondamentales de la personne concernée. \*
 
-Si une demande de rectification est admise, le maître du fichier atteste,
-dans une décision notifiée à l'intéressé, que la correction a été faite. Les
-tiers qui ont fourni ou reçu des données inexactes en sont informés sur requête de l'intéressé. Si la demande de rectification est refusée, les articles
-50 à 54 de la présente loi s'appliquent par analogie. En sus, l'intéressé peut
-déposer une plainte en vue de faire cesser le trouble si, de toute autre manière, il subit un préjudice du fait du traitement de données le concernant.
-4
+<sup>4</sup> … \*
 
-Art. 34
+###### Art. 34 Droit d'opposition \*
 
-Blocage
+<sup>1</sup> La personne concernée qui rend vraisemblable un intérêt digne de protection peut s’opposer à tout moment à ce que des données personnelles la concernant fassent l’objet d’un traitement. \*
 
-Toute personne concernée peut faire bloquer la communication des données enregistrées sur son compte en s'adressant au maître du fichier.
-1
+<sup>2</sup> … \*
 
-15
+# 4 Autorité de surveillance \*
 
-170.2
-En cas de blocage, la communication ne peut intervenir que si le maître
-du fichier y est obligé par la loi ou si le requérant rend vraisemblable que le
-blocage l'empêche, en l'espèce, de faire valoir des prétentions juridiques ou
-d'autres intérêts légitimes. Dans la mesure du possible, la personne
-concernée est préalablement entendue.
-2
+###### Art. 35 Principes
 
-4 Autorité de surveillance
-Art. 35
+<sup>1</sup> La surveillance de l'application de la législation sur le principe de transparence et sur la protection des données personnelles est assurée par l’autorité de surveillance, structurée en deux autorités indépendantes: le préposé à la protection des données et à la transparence (le préposé) et la commission cantonale de protection des données et de transparence (la commission). L’autorité de surveillance exerce aussi la surveillance dans les communes. Elle est soumise à la haute surveillance du Grand Conseil. \*
 
-Principes
+<sup>2</sup> Le préposé, ainsi que le président et les membres de la commission, sont nommés par le Grand Conseil. Ils sont soumis au secret de fonction. \*
 
-La surveillance de l'application de la législation sur le principe de transparence et sur la protection des données est assurée par l'autorité de surveillance qui se compose d'un préposé et d'une commission. L'autorité de
-surveillance constitue l'organe cantonal de surveillance au sens de l'article
-37 alinéa 2 de la loi fédérale sur la protection des données. Elle est soumise à la haute surveillance du Grand Conseil.
-1
+<sup>3</sup> Ils exercent leurs fonctions de manière indépendante et impartiale, sans recevoir ni solliciter d’instructions de la part d’une autorité ou d’un tiers. \*
 
-2
+<sup>4</sup> Le préposé et la commission disposent des moyens nécessaires et, en particulier, de leur propre budget. Par l'intermédiaire du Conseil d'Etat, ils remettent chaque année séparément leurs deux projets de budget au Grand Conseil qui fixe le montant de l’enveloppe budgétaire allouée lors de l’adoption du budget de l’Etat. Les comptes sont soumis au contrôle de l’Inspectorat cantonal des finances. \*
 
-La même autorité exerce aussi la surveillance dans les communes.
+<sup>5</sup> Pour chaque exercice, le préposé et la commission adressent au Conseil d’Etat et au Grand Conseil un rapport de leur activité rédigé dans les deux langues officielles. Le rapport est publié. Dans le cadre de leur rapport annuel, le préposé et la commission présentent les comptes de l’exercice précédent. \*
 
-Art. 36
+###### Art. 36 Préposé à la protection des données et à la transparence
 
-Préposé à la protection des données et à la transparence
+<sup>1</sup> Le préposé est élu pour une période de 4 ans. Le mandat est renouvelable. Il peut demander au Grand Conseil à être libéré de ses fonctions avec un préavis de 6 mois pour la fin d’un mois. \*
 
-Le Grand Conseil nomme pour une durée de quatre ans un préposé à la
-protection des données et à la transparence (préposé). Une nouvelle nomination est possible.
-1
+<sup>1<sup>bis</sup></sup> Le préposé est élu par le Grand Conseil sur proposition de la commission. Le poste est mis au concours. La commission définit la procédure. \*
 
-Art. 37
-1
+<sup>2</sup> Le Grand Conseil peut décider, sur préavis de la commission, de relever le préposé de ses fonctions dans les cas suivants: \*
 
-Le préposé:
+- a) il est durablement incapable d'exercer ses tâches;
+- b) il a violé gravement ses devoirs de fonction de manière intentionnelle ou par négligence grave.
 
-a)
+<sup>3</sup> Le préposé engage son personnel et assure une permanence. Le préposé assure dans ce cadre une représentation adéquate des deux langues officielles. Le préposé est rattaché administrativement à la Chancellerie d'Etat. \*
 
-b)
+<sup>4</sup> Le préposé ne peut exercer aucune activité accessoire lucrative, ni exercer une fonction au service de la Confédération ou d’un canton, ni mandat électif fédéral, cantonal ou communal, ni être membre de la direction, du conseil d’administration, de l’organe de surveillance ou de l’organe de révision d’une entreprise commerciale. Le Conseil d'Etat peut autoriser le préposé à exercer une activité lucrative accessoire, pour autant que l’exercice de sa fonction ainsi que son indépendance et sa réputation n’en soient pas affectés. Sa décision est publiée au Bulletin officiel. \*
 
-c)
-d)
+<sup>5</sup> Les écrits et autres documents du préposé produits dans le cadre de son activité appartiennent à l’Etat. \*
 
-16
+###### Art. 36a \* Empêchement du préposé
 
-Attributions du préposé
+<sup>1</sup> En cas d’empêchement du préposé, le Bureau du Grand Conseil peut, sur préavis de la commission, désigner une personne pour occuper cette fonction par intérim.
 
-contrôle d'office l'application des dispositions sur la protection des
-données et le principe de la transparence; à cet effet, il peut en tout
-temps procéder à des vérifications auprès des autorités;
-conseille les autorités lors de l'application des dispositions sur la protection des données et le principe de la transparence et renseigne les
-personnes privées sur leurs droits;
-examine toute dénonciation lui parvenant pour signaler une violation
-de la présente loi et de ses dispositions d'application;
-recommande à l'organe compétent de modifier ou de cesser le traitement s'il apparaît que des prescriptions sur la protection des données
-ont été violées et peut porter l'affaire pour décision devant le Conseil
-d'Etat lorsque la recommandation est rejetée ou n'est pas suivie. La
-décision est communiquée aux personnes concernées;
+###### Art. 37 Attributions du préposé
 
-170.2
-e)
-f)
-g)
+<sup>1</sup> Le préposé:
 
-intervient en tant que médiateur entre les autorités et les privés
-conformément à l'article 53;
-approuve les garanties visées à l'article 25 alinéa 2 lettre f;
-exécute les autres tâches qui lui sont confiées par la commission.
+- a) \* contrôle d’office l’application des dispositions sur la protection des données et le principe de transparence; à cet effet, il peut en tout temps procéder à des vérifications auprès des autorités et, cas échéant, ouvrir une enquête contre une autorité si le résultat des vérifications ou si des indices font penser qu’un traitement pourrait être contraire à des dispositions en matière de protection des données et de transparence;
+- b) \* conseille les autorités lors de l’application des dispositions sur la protection des données et le principe de transparence et renseigne les personnes privées sur leurs droits;
+- b<sup>bis</sup>) \* contribue à la formation à la protection des données et à la transparence des communes et des délégués à la protection des données;
+- c) \* examine toute dénonciation lui parvenant pour signaler une violation de la présente loi et de ses dispositions d'application et informe l’auteur de la dénonciation des suites données à celle-ci et du résultat d’une éventuelle enquête;
+- d) \* recommande à l’autorité de modifier ou de cesser le traitement s’il apparaît que des prescriptions sur la protection des données personnelles ont été violées et peut saisir la commission en tout temps pour décision à laquelle des sanctions peuvent être assorties conformément à l’article 292 CP;
+- e) \* intervient en tant que médiateur entre les autorités et les privés conformément à l’article 53;
+- f) \* veille à ce que les communications transfrontières de données personnelles se fassent dans un cadre qui respecte les droits de la personne concernée et approuve les garanties au sens de l’article 25 alinéa 2;
+- g) \* …
+- h) \* donne son avis sur les projets législatifs touchant à la protection des données personnelles et au principe de transparence, sur les mesures impliquant un traitement de données personnelles ou dans d’autres cas prévus par la loi;
+- i) \* tient un registre des activités de traitement et des annonces des cas de violations de la sécurité des données personnelles conformément aux articles 30 et 30a;
+- j) \* propose des mesures appropriées lorsqu’il est consulté en cas d’analyse d’impact relative à la protection des données personnelles révélant que le traitement présenterait un risque élevé pour la personnalité ou les droits fondamentaux de la personne concernée conformément à l’article 30b;
+- k) \* recourt conformément à l’article 56;
+- l) \* publie son rapport d’activité conformément à l’article 35 alinéa 5;
+- m) \* exécute les autres tâches qui lui sont confiées par la loi.
 
-Le préposé autorise le traitement des données sensibles et celui résultant
-de la fusion ou du chaînage de fichiers. Le Conseil d'Etat, respectivement
-le conseil communal ou bourgeoisial ont qualité pour recourir devant le Tribunal cantonal contre cette décision.
-2
+<sup>2</sup> Le préposé peut exiger la production de pièces, demander des renseignements et se faire présenter des traitements. Les autorités concernées sont tenues de collaborer à l’établissement des faits. Le secret de fonction ne peut pas lui être opposé. \*
 
-Dans l'exercice de ses fonctions, le préposé est tenu de collaborer avec
-les autorités de surveillance cantonales, fédérales et étrangères.
-3
+<sup>3</sup> … \*
 
-Le préposé présente à la commission un rapport annuel sur ses activités
-et ses constatations.
-4
+<sup>4</sup> … \*
 
-Art. 38
+###### Art. 37a \* Indépendance et organisation
 
-Commission cantonale de protection des données et de transparence
+<sup>1</sup> Le préposé exerce ses fonctions de manière indépendante et sans recevoir ni solliciter d’instructions de la part d’une autorité ou d’un tiers. Il n’est soumis qu’au respect des lois et à la haute surveillance du Grand Conseil.
 
-La commission est formée de cinq membres désignés par le Grand
-Conseil pour une période de quatre ans. Elle se constitue elle-même.
-1
+<sup>2</sup> Il s’organise librement pour mener à bien sa mission.
 
-2
+<sup>3</sup> L'Etat met à disposition du préposé des locaux permanents.
 
-Le secrétariat est assuré par le préposé.
+<sup>4</sup> Pour autant que la présente loi n'en dispose pas autrement, les rapports de travail du préposé et de ses collaborateurs sont régis par la loi sur le personnel de l'Etat du Valais (LcPers).
 
-Art. 39
+<sup>5</sup> Le préposé n'est pas soumis au système de controlling du personnel prévu par les articles 14 ss de l'ordonnance sur le personnel de l'Etat du Valais (OcPers).
 
-Attributions de la commission
+###### Art. 37b \* Collaboration entre les autorités cantonales, fédérales et étrangères
 
-La commission exerce une surveillance générale dans le domaine de la
-protection des données et de la transparence. Elle a notamment pour
-tâches:
-1
+<sup>1</sup> Dans l’exercice de ses fonctions, le préposé est tenu de collaborer avec les autorités cantonales, fédérales et étrangères chargées de la protection des données et de la transparence.
 
-a)
-b)
-c)
+<sup>2</sup> Dans le cadre de cette collaboration, le préposé peut échanger des informations ou des données personnelles avec une autre autorité chargée de la protection des données pour l'accomplissement de leurs tâches légales respectives en matière de protection des données, pour autant que les conditions suivantes soient réunies:
 
-d'en fixer les lignes directrices et d'en définir les objectifs straté giques;
-de diriger l'activité du préposé et donner son avis sur des dossiers importants;
-de donner son avis sur les projets législatifs touchant à la protection
-des données et au principe de la transparence ou dans d'autres cas
-prévus par la loi.
+- a) la réciprocité en matière d'assistance administrative est garantie;
+- b) les informations et les données personnelles échangées ne sont utilisées que dans le cadre de la procédure liée à la protection des données personnelles à la base de la demande de collaboration;
+- c) l'autorité destinataire s'engage à ne pas divulguer les secrets professionnels, d'affaires ou de fabrication;
+- d) les informations et les données personnelles ne sont communiquées à des tiers qu'avec l'accord préalable de l'autorité qui les a transmises;
+- e) l'autorité destinataire s'engage à respecter les charges et les restrictions d'utilisation exigées par l'autorité qui lui a transmis les informations et les données personnelles.
 
-La commission soumet chaque année au Grand Conseil un rapport sur
-son activité et celle du préposé.
-2
+<sup>3</sup> Pour motiver sa demande ou pour donner suite à une demande, le préposé peut communiquer notamment les indications suivantes:
 
-Art. 40
+- a) le nom de l’autorité responsable du traitement, du sous-traitant ou de tout autre tiers participant au traitement;
+- b) les catégories de personnes concernées;
+- c) l'identité des personnes concernées moyennant leur consentement lorsque sa communication est indispensable à l'accomplissement des tâches légales du préposé ou d'une autre autorité chargée de la protection des données;
+- d) les données personnelles ou les catégories de données personnelles traitées;
+- e) les finalités des traitements;
+- f) les destinataires ou les catégories de destinataires;
+- g) les mesures techniques et organisationnelles.
 
-Dispositions communes
+<sup>4</sup> Avant de transmettre à une autre autorité chargée de la protection des données des informations susceptibles de contenir des secrets professionnels, de fabrication ou d'affaires, le préposé informe les personnes détentrices de ces secrets et les invite à prendre position, à moins que cela ne s'avère impossible ou ne nécessite des efforts disproportionnés.
 
-L'autorité cantonale de surveillance est indépendante dans l'exercice de
-ses attributions.
-1
+###### Art. 38 Commission cantonale de protection des données et de transparence
 
-17
+<sup>1</sup> La commission est formée de 5 membres, dont au moins 2 juristes et un spécialiste en informatique, nommés par le Grand Conseil, sur la base d'une proposition et d'un rapport du Conseil d’Etat, pour une période de 4 ans renouvelable. Les membres de la commission ne peuvent pas être membres du Grand Conseil. Les autres activités des membres de la commission doivent être compatibles avec leur fonction. La commission est rattachée administrativement à la Chancellerie d'Etat. \*
 
-170.2
-Elle peut exiger la production de pièces, demander des renseignements et
-se faire présenter des traitements. Les organes concernés sont tenus de
-collaborer à l'établissement des faits. Le secret de fonction ne peut pas lui
-être opposé.
-2
+<sup>2</sup> La commission se réunit au moins une fois par année et, pour le surplus, selon les affaires à traiter. Elle peut délibérer valablement en présence d'au moins 3 de ses membres. \*
 
-3
+<sup>3</sup> En cas de besoin, la commission peut consulter des experts externes. \*
 
-Ses membres sont soumis au secret de fonction.
+<sup>4</sup> Le Conseil d'Etat fixe les indemnités des membres de la commission. \*
 
-5 Archivage
-Art. 41
+<sup>5</sup> La commission édicte un règlement concernant son organisation et son fonctionnement et le publie. \*
 
-Principes généraux
+###### Art. 39 Attributions de la commission
 
-Les autorités, leurs membres ainsi que les fonctionnaires et employés qui
-en dépendent sont tenus de gérer et de conserver d'une manière ordonnée
-les documents officiels.
-1
+<sup>1</sup> La commission statue sur les cas pour lesquels elle est saisie. \*
 
-Chaque autorité règle les modalités de gestion, de classement et de
-conservation, en étroite collaboration et en accord avec les Archives
-concernées.
-2
+- a) \* …
+- b) \* …
+- c) \* …
 
-Art. 42
+<sup>2</sup> La commission dispose des mêmes pouvoirs d’investigation que le préposé tels que mentionnés à l’article 37 alinéa 2. \*
 
-Versement aux Archives
+<sup>3</sup> Elle peut notamment: \*
 
-Les autorités ont l'obligation de proposer les documents officiels qui ne
-sont plus utiles pour l'expédition courante des affaires aux Archives concernées, pour autant qu'elles ne soient pas chargées de les archiver ellesmêmes. Demeurent réservées les dispositions législatives spéciales.
-1
+- a) avertir une autorité du fait que les traitements envisagés sont susceptibles de violer la présente loi;
+- b) ordonner à une autorité de mettre les traitements en conformité avec la présente loi, le cas échéant, de manière spécifique et dans un délai déterminé, en particulier en ordonnant la rectification ou l’effacement de tout ou partie des données personnelles;
+- c) limiter temporairement ou définitivement, y compris interdire, un traitement.
 
-Les Archives apprécient la valeur archivistique des documents et décident
-de leur conservation définitive ou de leur élimination en étroite collaboration
-avec les autorités concernées.
-2
+<sup>4</sup> Elle publie son rapport d’activité conformément à l’article 35 alinéa 5. \*
 
-Les autorités concernées détruisent les données personnelles que les Archives ont désignées comme n'ayant pas de valeur archivistique, à moins
-que celles-ci: *
-3
+###### Art. 40 \* …
 
-a) * ne soient rendues anonymes;
-b) * ne doivent être conservées à titre de preuve, par mesure de sûreté
-ou afin de sauvegarder un intérêt digne de protection de la personne
-concernée.
+# 5 Archivage
 
-18
+###### Art. 41 Principes généraux
 
-170.2
-Art. 43
+<sup>1</sup> Les autorités, leurs membres ainsi que les fonctionnaires et employés qui en dépendent sont tenus de gérer et de conserver d'une manière ordonnée les documents officiels.
 
-Consultation des documents archivés
+<sup>2</sup> Chaque autorité règle les modalités de gestion, de classement et de conservation, en étroite collaboration et en accord avec les Archives concernées.
 
-Les documents qui, en vertu de la présente loi, étaient déjà accessibles
-au public avant d'être versés aux Archives, demeurent accessibles au public aux conditions des articles 12 à 16. Les autres documents versés aux
-Archives sont accessibles au public 30 ans après leur création, à moins
-qu'un intérêt public ou privé prépondérant ne s'y oppose.
-1
+###### Art. 42 Versement aux Archives
 
-Les documents contenant des données sensibles ou des profils de la personnalité sont accessibles au public au plus tôt dix ans après la mort de la
-personne concernée. Lorsque la date de la mort n'est pas connue, le délai
-de protection échoit 100 ans après la clôture du dossier.
-2
+<sup>1</sup> Les autorités ont l'obligation de proposer les documents officiels qui ne sont plus utiles pour l'expédition courante des affaires aux Archives concernées, pour autant qu'elles ne soient pas chargées de les archiver elles-mêmes. Demeurent réservées les dispositions législatives spéciales.
 
-Les documents versés aux Archives peuvent être consultés en tout temps
-par l'autorité dont ils émanent ainsi que par la personne qu'ils concernent.
-3
+<sup>2</sup> Les Archives apprécient la valeur archivistique des documents et décident de leur conservation définitive ou de leur élimination en étroite collaboration avec les autorités concernées.
 
-Art. 44
+<sup>3</sup> Les autorités concernées détruisent les données personnelles que les Archives ont désignées comme n'ayant pas de valeur archivistique, à moins que celles-ci: \*
 
-Restrictions
+- a) \* ne soient rendues anonymes;
+- b) \* ne doivent être conservées à titre de preuve, par mesure de sûreté ou afin de sauvegarder un intérêt digne de protection de la personne concernée.
 
-L'accès à des documents versés aux Archives peut être limité ou refusé
-lorsque leur consultation pourrait mettre en péril des intérêts publics ou privés prépondérants.
-1
+###### Art. 43 Consultation des documents archivés
 
-L'accès à des documents originaux peut en outre être limité ou refusé
-lorsque ceci est nécessaire afin d'assurer leur sauvegarde.
-2
+<sup>1</sup> Les documents qui, en vertu de la présente loi, étaient déjà accessibles au public avant d'être versés aux Archives, demeurent accessibles au public aux conditions des articles 12 à 16. Les autres documents versés aux Archives sont accessibles au public 30 ans après leur création, à moins qu'un intérêt public ou privé prépondérant ne s'y oppose. \*
 
-3
+<sup>2</sup> Les documents contenant des données personnelles sensibles ou du profilage sont accessibles au public au plus tôt 10 ans après la mort de la personne concernée. Lorsque la date de la mort n'est pas connue, le délai de protection échoit 100 ans après la clôture du dossier. \*
 
-Les restrictions imposées par d'autres lois sont réservées.
+<sup>3</sup> Les documents versés aux Archives peuvent être consultés en tout temps par l'autorité dont ils émanent ainsi que par la personne concernée. \*
 
-Art. 45
+###### Art. 44 Restrictions
 
-Consultation avant l'expiration du délai de protection
+<sup>1</sup> L'accès à des documents versés aux Archives peut être limité ou refusé lorsque leur consultation pourrait mettre en péril des intérêts publics ou privés prépondérants.
 
-Les Archives peuvent, sur requête motivée, autoriser la consultation des
-documents avant l'expiration des délais de protection fixés dans l'article 43
-de la présente loi, à des fins scientifiques ou lorsqu'un intérêt public ou privé prépondérant le justifie et après que l'autorité dont les documents en
-question émanent a été entendue.
-1
+<sup>2</sup> L'accès à des documents originaux peut en outre être limité ou refusé lorsque ceci est nécessaire afin d'assurer leur sauvegarde.
 
-Art. 46
+<sup>3</sup> Les restrictions imposées par d'autres lois sont réservées.
 
-Règlement des litiges
+###### Art. 45 Consultation avant l'expiration du délai de protection
 
-En cas de litige portant sur la consultation des documents archivés, les
-articles 50 à 54 de la présente loi s'appliquent.
-1
+<sup>1</sup> Les Archives peuvent, sur requête motivée, autoriser la consultation des documents avant l'expiration des délais de protection fixés à l'article 43 de la présente loi, à des fins scientifiques ou lorsqu'un intérêt public ou privé prépondérant le justifie et après que l'autorité dont les documents en question émanent a été entendue. \*
 
-Art. 47
-1
+###### Art. 46 Règlement des litiges
 
-Organisation et surveillance
+<sup>1</sup> En cas de litige portant sur la consultation des documents archivés, les articles 52 à 56 de la présente loi s'appliquent. \*
 
-L'organisation des Archives est fixée par la législation spéciale.
+###### Art. 47 Organisation et surveillance
 
-19
+<sup>1</sup> L'organisation des Archives est fixée par la législation spéciale.
 
-170.2
-Toutes les Archives qui dépendent de la présente loi sont placées sous la
-surveillance des Archives cantonales qui peuvent à cet effet édicter des directives.
-2
+<sup>2</sup> Toutes les Archives qui dépendent de la présente loi sont placées sous la surveillance des Archives cantonales qui peuvent à cet effet édicter des directives.
 
-6 Dispositions de procédure et voies de droit
-Art. 48
+# 6 Dispositions de procédure et voies de droit
 
-Demande d'accès
+###### Art. 48 \* …
 
-La demande d'accès à des documents officiels ou à des données personnelles n'est soumise à aucune exigence de forme; elle n'a pas à être motivée.
-1
+###### Art. 49 \* …
 
-Elle doit contenir des indications suffisantes pour permettre l'identification
-de l'objet de la demande.
-2
+###### Art. 50 \* …
 
-En cas de besoin, l'autorité peut exiger que la demande soit formulée par
-écrit.
-3
+###### Art. 51 Consultation des tiers
 
-Art. 49
+<sup>1</sup> Les tiers concernés sont consultés lorsque l'accès à un document officiel ou à des données personnelles peut porter atteinte à un intérêt prépondérant privé selon l'article 15. \*
 
-Destinataire de la demande
+<sup>2</sup> Ils peuvent faire part, par écrit, y compris la forme électronique, de leur éventuelle opposition à la communication du document dans un délai de 10 jours dès la consultation. \*
 
-La demande est adressée à l'autorité qui a émis le document officiel respectivement au maître du fichier; l'autorité saisie par erreur transmet sans
-délai la demande à l'autorité compétente.
-1
+<sup>3</sup> Durant la procédure d'opposition, l'autorité ne communique pas le document ou les données personnelles. \*
 
-Si l'autorité émettrice n'est pas soumise à la présente loi, la demande est
-adressée à l'autorité qui est la destinataire principale du document officiel.
-2
+###### Art. 52 Prise de position de l'autorité
 
-Concernant les documents archivés, la demande doit être adressée à
-l'autorité dont le document émane. Une fois le délai de protection écoulé
-(art. 43), la demande doit être adressée à l'autorité responsable des Archives.
-3
+<sup>1</sup> Lorsque l'autorité n’entend pas donner suite à une demande basée sur la présente loi, elle doit en informer les intéressés. En même temps, elle doit leur indiquer qu'ils peuvent demander l'ouverture d'une procédure de médiation auprès du préposé. \*
 
-Art. 50
+###### Art. 53 Médiation \*
 
-Traitement de la demande
+<sup>1</sup> … \*
 
-L'autorité traite la demande avec diligence et rapidité, mais au plus tard
-dix jours à compter de la date de réception de la demande.
-1
+<sup>1<sup>bis</sup></sup> En cas de divergence à la suite d’une demande basée sur la présente loi, l’autorité, le demandeur ou le tiers concerné peut demander au préposé une médiation. A cette fin, il lui adresse une requête écrite sommairement motivée avec pièces à l'appui. \*
 
-Ce délai peut être exceptionnellement prolongé de dix jours lorsque la demande d'accès porte sur un grand nombre de documents ou des documents complexes ou difficiles à se procurer.
-2
+<sup>2</sup> … \*
 
-Dans la mesure du possible, l'autorité soutient le demandeur dans sa démarche, notamment pour permettre l'identification précise du document officiel demandé.
-3
+<sup>2<sup>bis</sup></sup> Le préposé tente de trouver un compromis entre les intérêts invoqués par l'autorité, par l'auteur de la requête ainsi que par le tiers concerné. Les autorités concernées sont tenues de collaborer à l'établissement des faits. \*
 
-20
+<sup>2<sup>ter</sup></sup> Le préposé peut tenir une séance de médiation. Si l’une des parties ne comparaît pas, la médiation est réputée avoir échoué. \*
 
-170.2
-L'autorité saisie d'une demande de la part d'un média tient compte des
-besoins spécifiques de celui-ci.
-4
+<sup>3</sup> Lorsque la médiation aboutit, l'affaire est classée. Dans le cas contraire, le préposé formule des recommandations écrites qu'il adresse aux parties à la procédure de médiation. Ces recommandations doivent intervenir dans les 10 jours à compter de l'échec de la médiation. \*
 
-Art. 51
+<sup>4</sup> La confidentialité de la procédure est garantie. \*
 
-Consultation des tiers
+###### Art. 54 \* …
 
-Les tiers concernés sont consultés lorsque l'accès à un document officiel
-ou à des données peut porter atteinte à un intérêt prépondérant privé selon
-l'article 15.
-1
+###### Art. 54a \* Saisine de la commission
 
-Ils peuvent faire part, par écrit, de leur éventuelle opposition à la communication du document dans un délai de dix jours dès la consultation.
-2
+<sup>1</sup> Si la médiation n’a pas abouti ou que l’accord trouvé n’est pas respecté, l’autorité, le demandeur, le tiers concerné ou le préposé peut saisir la commission.
 
-Durant la procédure d'opposition, l'autorité ne communique pas le document ou les données.
-3
+<sup>2</sup> Avant de statuer, la commission leur permet d'exercer leur droit d'être entendu.
 
-Art. 52
+###### Art. 55 Gratuité et émolument
 
-Prise de position de l'autorité
+<sup>1</sup> Sous réserve de dispositions légales contraires, l'accès à un document officiel ou à des données personnelles est gratuit. \*
 
-Lorsque l'autorité entend limiter ou refuser l'accès aux données ou aux
-documents requis ou rejeter l'opposition d'un tiers, elle doit en informer les
-intéressés. En même temps, elle doit leur indiquer qu'ils disposent d'un délai de dix jours pour demander l'ouverture d'une procédure de médiation
-auprès du préposé.
-1
+<sup>2</sup> Un émolument peut être perçu lorsque la réponse à une demande et/ou une médiation nécessitent un travail important ou en cas de renouvellement abusif d'une demande. Le Conseil d’Etat fixe les cas dans lesquels un émolument peut être perçu et en fixe le tarif. \*
 
-Art. 53
+<sup>3</sup> … \*
 
-Médiation
+<sup>4</sup> La loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives s'applique par analogie.
 
-Le préposé tente de trouver un compromis entre les intérêts invoqués par
-l'autorité, par l'auteur de la requête ainsi que par les tiers concernés. Les
-organes concernés sont tenus de collaborer à l'établissement des faits.
-Pour le reste, l'article 40 s'applique.
-1
+###### Art. 56 Voies de droit
 
-Durant la procédure de médiation, l'autorité ne peut pas communiquer le
-document ou les données en question.
-2
+<sup>1</sup> Les décisions de la commission peuvent faire l'objet d'un recours au tribunal cantonal. \*
 
-Lorsque la médiation aboutit, l'affaire est classée. Dans le cas contraire, le
-préposé formule des recommandations écrites qu'il adresse aux parties à la
-procédure de médiation. Ces recommandations doivent intervenir dans les
-dix jours à compter de l'échec de la médiation.
-3
+<sup>2</sup> Le préposé a qualité pour recourir contre toute décision de la commission ou d’autorité appliquant la présente loi, devant toutes les autorités juridictionnelles. \*
 
-Art. 54
+<sup>3</sup> La procédure est régie à titre supplétif par la loi sur la procédure et la juridiction administratives (LPJA). \*
 
-Décision de l'autorité
+<sup>4</sup> Une demande de récusation formulée à l’encontre du préposé ou de l’un des membres de la commission est examinée par le Tribunal cantonal. Si l’affaire au fond concerne le Tribunal cantonal, le Grand Conseil est compétent pour examiner la demande de récusation. Le Grand Conseil définit les modalités. \*
 
-Lorsque l'ouverture d'une procédure de médiation n'est pas demandée, la
-demande est classée par la prise de position de l'autorité.
-1
+# 6a Disposition relative à la protection des données dans le cadre de l’application de l’acquis de Schengen dans le domaine pénal \*
 
-L'autorité rend une décision motivée lorsqu'elle entend s'écarter des recommandations du préposé.
-2
+###### Art. 56a \* Protection des données dans le cadre de l’application de l’acquis de Schengen dans le domaine pénal
 
-21
+<sup>1</sup> Le présent article s'applique seulement au traitement de données personnelles effectué par des autorités à des fins de prévention, d’élucidation et de poursuites d’infractions ou d’exécution de sanctions pénales, y compris à des fins de protection contre les menaces pour la sécurité publique et de prévention de telles menaces:
 
-170.2
-Art. 55
+- a) dans le cadre de l’application de l’acquis de Schengen;
+- b) dans le cadre de l’application d’accords internationaux conclus avec l’Union européenne ou avec des Etats qui sont liés à la Suisse par l’un des accords d’association à Schengen (Etats Schengen) et qui renvoient à la directive (UE) 2016/680 pour ce qui est de la protection des données.
 
-Gratuité et émolument
+<sup>2</sup> La personne concernée a en outre le droit:
 
-Sous réserve de dispositions légales contraires, l'accès à un document officiel ou à des données personnelles ainsi que la procédure de médiation
-sont gratuits.
-1
+- a) de faire appel au préposé afin que ce dernier procède à toutes les vérifications nécessaires ou à un examen dans les cas suivants:
+  -  lorsque le responsable du traitement retarde ou limite la fourniture des informations au sens de l’article 19a,
+  -  lorsque le responsable du traitement refuse ou limite l’accès au sens de l’article 32,
+  -  lorsque le responsable du traitement refuse de rectifier ou d’effacer des données personnelles ou refuse de limiter le traitement au sens de l’article 33;
+- b) de recourir directement au Tribunal cantonal contre une décision d’autorité appliquant la présente loi.
 
-Un émolument peut être perçu lorsque des copies sont émises ou que
-l'accès à un document nécessite un travail important.
-2
+# 7 Dispositions finales et transitoires
 
-Un émolument peut être perçu en cas de renouvellement abusif d'une demande.
-3
+###### Art. Art. 56b \* Exécution
 
-La loi fixant le tarif des frais et dépens devant les autorités judiciaires ou
-administratives s'applique par analogie.
-4
+<sup>1</sup> Le Conseil d'Etat édicte par voie réglementaire les prescriptions nécessaires à l'exécution de la présente loi.
 
-Art. 56
+###### Art. 57 Abrogation du droit en vigueur
 
-Voies de droit
+<sup>1</sup> Toutes les dispositions contraires à la présente loi sont abrogées, notamment:
 
-Les décisions des autorités prises en application de la présente loi
-peuvent faire l'objet d'un recours conformément à la loi sur la procédure et
-la juridiction administratives (LPJA).
-1
+- a) la loi concernant la protection des données à caractère personnel du 28 juin 1984;
+- b) l'article 31 de la loi sur la promotion de la culture du 15 novembre 1996.
 
-Le préposé a qualité pour recourir devant toutes les autorités de la juridiction administrative.
-2
+###### Art. 58 Entrée en vigueur
 
-7 Dispositions finales et transitoires
-Art. 57
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-Abrogation du droit en vigueur
+<sup>2</sup> Le Conseil d'Etat fixe la date de son entrée en vigueur.
 
-Toutes les dispositions contraires à la présente loi sont abrogées, notam ment:
-1
+# T1 Dispositions transitoires de la modification du 16 mars 2023 \*
 
-a)
-b)
+###### Art. T1-1 \* Disposition transitoire concernant les données des personnes morales
 
-la loi concernant la protection des données à caractère personnel du
-28 juin 1984;
-l'article 31 de la loi sur la promotion de la culture du 15 novembre
-1996.
+<sup>1</sup> Les dispositions des autres actes de droit cantonal qui font référence à des données personnelles continuent de s’appliquer au traitement des données concernant les personnes morales pendant les 5 ans suivant l’entrée en vigueur de la modification de la présente loi.
 
-Art. 58
+###### Art. T1-2 \* Disposition transitoire concernant le délégué à la protection des données
 
-Entrée en vigueur
+<sup>1</sup> Un délai de 2 ans à partir de l’entrée en vigueur de la modification de la présente loi est octroyé aux responsables du traitement pour désigner leur délégué à la protection des données et s’assurer du bon exercice de ses tâches.
 
-1
+###### Art. T1-3 \* Disposition transitoire concernant le préposé
 
-La présente loi est soumise au référendum facultatif.
+<sup>1</sup> Si un mandat de préposé conclu sous l'ancienne loi est en vigueur à l'entrée en vigueur de la modification de la présente loi, ledit préposé assumera la fonction de préposé au sens de la nouvelle loi jusqu'à la date prévue pour la fin du mandat, sans qu'une élection au sens de l'article 36 ne soit nécessaire.
 
-2
+<sup>2</sup> Le contrat de mandat conclu sous l'ancienne loi prend automatiquement fin à l'entrée en vigueur de la modification de la présente loi, sans qu'une résiliation ne soit nécessaire.
 
-Le Conseil d'Etat fixe la date de son entrée en vigueur.
+###### Art. T1-4 \* Disposition transitoire concernant la commission
 
-22
+<sup>1</sup> La commission actuelle fonctionnera jusqu'à l'entrée en vigueur de la modification de la présente loi.
 
-170.2
+<sup>2</sup> Une nouvelle commission devra être désignée pour l'entrée en vigueur de la modification de la présente loi.
 
-Tableau des modifications par date de décision
-Décision
+<sup>3</sup> Le mandat de la nouvelle commission se terminera en même temps que celui du nouveau préposé.
 
-Elément
+RCV BO/Abl. 45/2008, 51/2010
 
-Modification
+# Tableau des modifications par date de décision
 
-Source publication
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 09.10.2008 | 01.01.2011 | Acte législatif | première version | BO/Abl. 45/2008, 51/2010 |
+| 17.03.2011 | 01.09.2011 | Art. 19 | révisé totalement | BO/Abl. 15/2011, 34/2011 |
+| 17.03.2011 | 01.09.2011 | Art. 19a | introduit | BO/Abl. 15/2011, 34/2011 |
+| 17.03.2011 | 01.09.2011 | Art. 42 al. 3 | introduit | BO/Abl.15/2011, 34/2011 |
+| 17.03.2011 | 01.09.2011 | Art. 42 al. 3, a) | introduit | BO/Abl.15/2011, 34/2011 |
+| 17.03.2011 | 01.09.2011 | Art. 42 al. 3, b) | introduit | BO/Abl.15/2011, 34/2011 |
+| 16.03.2023 | 01.01.2024 | Art. 1 al. 2, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 2 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 2 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, a) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, a), 1. | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, a), 2. | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, a), 3. | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, a), 4. | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, a), 5. | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, b) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, c) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, d) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 1, e) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 4 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 5 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 6 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 6<sup>bis</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 6<sup>ter</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 7 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 7, a) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 7, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 7, c) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 7, d) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 7, e) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 7, f) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 8 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 3 al. 8<sup>bis</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 4 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 10 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 10 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 11 al. 4 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 12 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 12a | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 12b | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 13 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 13 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 15 al. 3, a) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 15 al. 7 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Titre 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Titre 3.1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 17 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 17 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 17 al. 2, a) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 17 al. 2, b) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 17 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 17 al. 3, a) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 17 al. 3, b) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 17 al. 3, c) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 al. 1, a) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 al. 1, b) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 al. 1, c) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 al. 1, d) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 al. 1, e) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 18 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2, a) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2, c) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2, d) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2, e) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2, f) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2, g) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2, h) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2, i) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 2<sup>bis</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 3, a) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 3, b) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19 al. 4 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19a | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19a al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19a al. 1, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19a al. 1, c) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19a al. 1, d) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 19a al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 20 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 20 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 21 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 21 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 21 al. 1, a) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 21 al. 1, b) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 21 al. 1, c) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 21 al. 2 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 21 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Titre 3.2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 22 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 22 al. 1, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 22 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 22 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 22 al. 2, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 22 al. 2, c) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 22 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 22 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 22 al. 5 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 23 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 23 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 23 al. 2 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 23 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 24 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 al. 2, a) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 al. 2, e) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 al. 2, e), 1. | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 al. 2, e), 2. | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 al. 2, f) | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 25 al. 3 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 26 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 26 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 26 al. 1, a) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 26 al. 1, b) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 26 al. 1, c) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 26 al. 1, d) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 26 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 27 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 27 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 28 al. 1, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 28 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 28a | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Titre 3.4 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 28b | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 29 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 29 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 29 al. 1, a) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 29 al. 1, b) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 29 al. 2 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 29 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 29 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 29 al. 5 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 29 al. 6 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 2, a) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 2, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 2, c) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 2, d) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 2, e) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 2, f) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 2, g) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 2, h) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 3, a) | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 3, b) | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30 al. 4 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30a | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30b | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 30c | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 1, a) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 1, b) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 1, c) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 1, d) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 1, e) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 1, f) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 1, g) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 1, h) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 5 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 31 al. 6 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 32 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 32 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 32 al. 1, a<sup>bis</sup>) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 32 al. 1, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 32 al. 2 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 1, a) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 1, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 1, c) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 1, d) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 3<sup>bis</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 3<sup>ter</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 3<sup>quater</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 33 al. 4 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 34 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 34 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 34 al. 2 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Titre 4 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 35 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 35 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 35 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 35 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 35 al. 5 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 36 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 36 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 36 al. 2 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 36 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 36 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 36 al. 5 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 36a | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, a) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, b) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, b<sup>bis</sup>) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, c) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, d) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, e) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, f) | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, g) | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, h) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, i) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, j) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, k) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, l) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 1, m) | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 3 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37 al. 4 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37a | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 37b | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 38 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 38 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 38 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 38 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 38 al. 5 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 39 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 39 al. 1, a) | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 39 al. 1, b) | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 39 al. 1, c) | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 39 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 39 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 39 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 40 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 43 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 43 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 43 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 45 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 46 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 48 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 49 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 50 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 51 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 51 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 51 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 52 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 53 | titre modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 53 al. 1 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 53 al. 1<sup>bis</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 53 al. 2 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 53 al. 2<sup>bis</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 53 al. 2<sup>ter</sup> | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 53 al. 3 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 53 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 54 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 54a | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 55 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 55 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 55 al. 3 | abrogé | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 56 al. 1 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 56 al. 2 | modifié | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 56 al. 3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 56 al. 4 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Titre 6a | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. 56a | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. Art. 56b | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Titre T1 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. T1-1 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. T1-2 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. T1-3 | introduit | RO/AGS 2023-089 |
+| 16.03.2023 | 01.01.2024 | Art. T1-4 | introduit | RO/AGS 2023-089 |
 
-09.10.2008
+# Tableau des modifications par disposition
 
-Entrée en
-vigueur
-01.01.2011
-
-Acte législatif
-
-17.03.2011
-
-01.09.2011
-
-Art. 19
-
-17.03.2011
-
-01.09.2011
-
-Art. 19a
-
-première
-version
-révisé
-totalement
-introduit
-
-17.03.2011
-
-01.09.2011
-
-Art. 42 al. 3
-
-introduit
-
-17.03.2011
-
-01.09.2011
-
-Art. 42 al. 3, a)
-
-introduit
-
-17.03.2011
-
-01.09.2011
-
-Art. 42 al. 3, b)
-
-introduit
-
-BO/Abl. 45/2008,
-51/2010
-BO/Abl. 15/2011,
-34/2011
-BO/Abl. 15/2011,
-34/2011
-BO/Abl.15/2011,
-34/2011
-BO/Abl.15/2011,
-34/2011
-BO/Abl.15/2011,
-34/2011
-
-23
-
-170.2
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-09.10.2008
-
-Entrée en
-vigueur
-01.01.2011
-
-Modification
-
-Source publication
-
-01.09.2011
-
-première
-version
-révisé
-totalement
-introduit
-
-17.03.2011
-
-01.09.2011
-
-introduit
-
-Art. 42 al. 3, a)
-
-17.03.2011
-
-01.09.2011
-
-introduit
-
-Art. 42 al. 3, b)
-
-17.03.2011
-
-01.09.2011
-
-introduit
-
-BO/Abl. 45/2008,
-51/2010
-BO/Abl. 15/2011,
-34/2011
-BO/Abl. 15/2011,
-34/2011
-BO/Abl.15/2011,
-34/2011
-BO/Abl.15/2011,
-34/2011
-BO/Abl.15/2011,
-34/2011
-
-Art. 19
-
-17.03.2011
-
-01.09.2011
-
-Art. 19a
-
-17.03.2011
-
-Art. 42 al. 3
-
-24
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 09.10.2008 | 01.01.2011 | première version | BO/Abl. 45/2008, 51/2010 |
+| Art. 1 al. 2, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 2 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 2 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 1, a) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 1, a), 1. | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 3 al. 1, a), 2. | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 3 al. 1, a), 3. | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 3 al. 1, a), 4. | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 3 al. 1, a), 5. | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 3 al. 1, b) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 3 al. 1, c) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 3 al. 1, d) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 3 al. 1, e) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 3 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 4 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 5 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 3 al. 6 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 6<sup>bis</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 3 al. 6<sup>ter</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 3 al. 7 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 7, a) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 7, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 7, c) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 7, d) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 7, e) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 3 al. 7, f) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 3 al. 8 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 3 al. 8<sup>bis</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 4 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 10 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 10 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 11 al. 4 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 12 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 12a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 12b | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 13 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 13 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 15 al. 3, a) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 15 al. 7 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Titre 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Titre 3.1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 17 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 17 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 17 al. 2, a) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 17 al. 2, b) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 17 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 17 al. 3, a) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 17 al. 3, b) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 17 al. 3, c) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 18 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 18 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 18 al. 1, a) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 18 al. 1, b) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 18 al. 1, c) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 18 al. 1, d) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 18 al. 1, e) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 18 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 18 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 18 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 19 | 17.03.2011 | 01.09.2011 | révisé totalement | BO/Abl. 15/2011, 34/2011 |
+| Art. 19 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 19 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19 al. 2, a) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19 al. 2, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19 al. 2, c) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19 al. 2, d) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19 al. 2, e) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19 al. 2, f) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 19 al. 2, g) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 19 al. 2, h) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 19 al. 2, i) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 19 al. 2<sup>bis</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 19 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19 al. 3, a) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 19 al. 3, b) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 19 al. 4 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 19a | 17.03.2011 | 01.09.2011 | introduit | BO/Abl. 15/2011, 34/2011 |
+| Art. 19a | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 19a al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19a al. 1, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19a al. 1, c) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19a al. 1, d) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 19a al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 20 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 20 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 21 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 21 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 21 al. 1, a) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 21 al. 1, b) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 21 al. 1, c) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 21 al. 2 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 21 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Titre 3.2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 22 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 22 al. 1, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 22 al. 1<sup>bis</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 22 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 22 al. 2, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 22 al. 2, c) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 22 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 22 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 22 al. 5 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 23 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 23 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 23 al. 2 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 23 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 24 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 25 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 25 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 25 al. 1<sup>bis</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 25 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 25 al. 2, a) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 25 al. 2, e) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 25 al. 2, e), 1. | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 25 al. 2, e), 2. | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 25 al. 2, f) | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 25 al. 3 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 26 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 26 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 26 al. 1, a) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 26 al. 1, b) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 26 al. 1, c) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 26 al. 1, d) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 26 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 27 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 27 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 28 al. 1, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 28 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 28a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Titre 3.4 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 28b | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 29 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 29 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 29 al. 1, a) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 29 al. 1, b) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 29 al. 2 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 29 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 29 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 29 al. 5 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 29 al. 6 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 30 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 30 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 30 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 30 al. 2, a) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 30 al. 2, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 30 al. 2, c) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 30 al. 2, d) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 30 al. 2, e) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 30 al. 2, f) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 30 al. 2, g) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 30 al. 2, h) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 30 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 30 al. 3, a) | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 30 al. 3, b) | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 30 al. 4 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 30a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 30b | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 30c | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 31 al. 1, a) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 1, b) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 1, c) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 1, d) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 1, e) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 1, f) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 1, g) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 1, h) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 31 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 5 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 31 al. 6 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 32 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 32 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 32 al. 1, a<sup>bis</sup>) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 32 al. 1, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 32 al. 2 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 33 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 33 al. 1, a) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 33 al. 1, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 33 al. 1, c) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 33 al. 1, d) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 33 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 33 al. 3<sup>bis</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 33 al. 3<sup>ter</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 33 al. 3<sup>quater</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 33 al. 4 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 34 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 34 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 34 al. 2 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Titre 4 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 35 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 35 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 35 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 35 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 35 al. 5 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 36 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 36 al. 1<sup>bis</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 36 al. 2 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 36 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 36 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 36 al. 5 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 36a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 37 al. 1, a) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 37 al. 1, b) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 37 al. 1, b<sup>bis</sup>) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 37 al. 1, c) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 37 al. 1, d) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 37 al. 1, e) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 37 al. 1, f) | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 37 al. 1, g) | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 37 al. 1, h) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 37 al. 1, i) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 37 al. 1, j) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 37 al. 1, k) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 37 al. 1, l) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 37 al. 1, m) | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 37 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 37 al. 3 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 37 al. 4 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 37a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 37b | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 38 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 38 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 38 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 38 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 38 al. 5 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 39 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 39 al. 1, a) | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 39 al. 1, b) | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 39 al. 1, c) | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 39 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 39 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 39 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 40 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 42 al. 3 | 17.03.2011 | 01.09.2011 | introduit | BO/Abl.15/2011, 34/2011 |
+| Art. 42 al. 3, a) | 17.03.2011 | 01.09.2011 | introduit | BO/Abl.15/2011, 34/2011 |
+| Art. 42 al. 3, b) | 17.03.2011 | 01.09.2011 | introduit | BO/Abl.15/2011, 34/2011 |
+| Art. 43 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 43 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 43 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 45 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 46 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 48 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 49 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 50 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 51 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 51 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 51 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 52 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 53 | 16.03.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-089 |
+| Art. 53 al. 1 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 53 al. 1<sup>bis</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 53 al. 2 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 53 al. 2<sup>bis</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 53 al. 2<sup>ter</sup> | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 53 al. 3 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 53 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 54 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 54a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 55 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 55 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 55 al. 3 | 16.03.2023 | 01.01.2024 | abrogé | RO/AGS 2023-089 |
+| Art. 56 al. 1 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 56 al. 2 | 16.03.2023 | 01.01.2024 | modifié | RO/AGS 2023-089 |
+| Art. 56 al. 3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 56 al. 4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Titre 6a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 56a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. Art. 56b | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Titre T1 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. T1-1 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. T1-2 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. T1-3 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. T1-4 | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
