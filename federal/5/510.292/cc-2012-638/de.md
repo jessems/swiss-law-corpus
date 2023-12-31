@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/638"
 title: "Verordnung vom 17. Oktober 2012 über die elektronische Kriegführung und die Funkaufklärung (VEKF)"
 short: "VEKF"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-638-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2012-638-20240101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die elektronische Kriegführung und <br>die Funkaufklärung
 
 (VEKF)
 
-vom 17. Oktober 2012 (Stand am 1. September 2023)
+vom 17. Oktober 2012 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -28,11 +28,11 @@ verordnet:
 
 ###### Art. 1[^5] Zuständige Stelle
 
-Für die Funkaufklärung ist das Zentrum für elektronische Operationen (ZEO) zuständig.
+Für die Funkaufklärung ist der Dienst für Cyber- und elektromagnetische Aktionen (CEA) zuständig.
 
-###### Art. 2 Aufgaben des Zentrums für elektronische Operationen
+###### Art. 2 CEA[^6]
 
-<sup>1</sup> Das ZEO nimmt die Funkaufklärungsaufträge seiner Auftraggeber entgegen und bearbeitet sie.
+<sup>1</sup> Das CEA nimmt die Funkaufklärungsaufträge seiner Auftraggeber entgegen und bearbeitet sie.
 
 <sup>2</sup> Es erfasst und bearbeitet elektromagnetische Ausstrahlungen von Telekommunikationssystemen im Ausland und leitet die Resultate an die Auftraggeber weiter.
 
@@ -58,19 +58,19 @@ Die folgenden Stellen sind im Rahmen ihrer gesetzlichen Aufgaben berechtigt, Fun
 Die Informationen nach Absatz 2 dienen:
 
 - a. im Bereich Terrorismus: der Erkennung von Aktivitäten, Verbindungen und Strukturen von terroristischen Gruppierungen und Netzwerken sowie der Erkennung von Aktivitäten und Verbindungen von Einzeltätern;
-- b.[^6] im Bereich Proliferation: zur Aufklärung von Weiterverbreitung nuklearer, biologischer oder chemischer Waffen, einschliesslich ihrer Trägersysteme, sowie aller zur Herstellung dieser Waffen notwendigen zivil und militärisch verwendbaren Güter und Technologien (NBC-Proliferation), zur Aufklärung von illegalem Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern, zur Aufklärung von Programmen für Massenvernichtungswaffen, einschliesslich ihrer Trägersysteme, sowie zur Aufklärung von Beschaffungsstrukturen und Beschaffungsversuchen;
+- b.[^7] im Bereich Proliferation: zur Aufklärung von Weiterverbreitung nuklearer, biologischer oder chemischer Waffen, einschliesslich ihrer Trägersysteme, sowie aller zur Herstellung dieser Waffen notwendigen zivil und militärisch verwendbaren Güter und Technologien (NBC-Proliferation), zur Aufklärung von illegalem Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern, zur Aufklärung von Programmen für Massenvernichtungswaffen, einschliesslich ihrer Trägersysteme, sowie zur Aufklärung von Beschaffungsstrukturen und Beschaffungsversuchen;
 - c. im Bereich Spionageabwehr: der Erkennung von Aktivitäten und Strukturen staatlicher und nichtstaatlicher Akteure;
 - d. im Bereich ausländische Konflikte mit Auswirkungen auf die Schweiz: der Beurteilung der Sicherheitslagen, Regimestabilitäten und strategischen Einflussfaktoren;
 - e. im Bereich Militär und Rüstung: der Aufklärung von aktuellen und potenziellen militärischen Konflikten sowie von militärischen Potenzialen und Rüstungsentwicklungen;
 - f. im Bereich Einsatzgebiete der Schweizer Armee: der Aufklärung der aktuellen Sicherheitslage und der Beurteilung von möglichen Entwicklungen;
-- f<sup>bis</sup>.[^7] in den Bereichen Aufklärung der Cyber-Bedrohung und Schutz kritischer Infrastrukturen: zur Aufklärung des Einsatzes, der Herkunft und der technischen Beschaffenheit der Cyber-Angriffsmittel sowie zur Gestaltung wirksamer Abwehrmassnahmen;
+- f<sup>bis</sup>.[^8] in den Bereichen Aufklärung der Cyber-Bedrohung und Schutz kritischer Infrastrukturen: zur Aufklärung des Einsatzes, der Herkunft und der technischen Beschaffenheit der Cyber-Angriffsmittel sowie zur Gestaltung wirksamer Abwehrmassnahmen;
 - g. der Aufrechterhaltung und Weiterentwicklung der Beschaffungstätigkeiten der berechtigten Auftraggeber.
 
 <sup>4</sup> Die Funkaufklärungsaufträge werden schriftlich vereinbart. Dabei werden insbesondere der Aufklärungsbereich und die Form der Resultate festgelegt.
 
 ###### Art. 4 Datenbearbeitung
 
-<sup>1</sup> Das ZEO vernichtet die im Rahmen der Funkaufklärung gewonnenen Resultate spätestens im Zeitpunkt der Beendigung des jeweiligen Funkaufklärungsauftrags.
+<sup>1</sup> Das CEA vernichtet die im Rahmen der Funkaufklärung gewonnenen Resultate spätestens im Zeitpunkt der Beendigung des jeweiligen Funkaufklärungsauftrags.
 
 <sup>2</sup> Es vernichtet die erfassten Kommunikationen spätestens 18 Monate nach deren Erfassung.
 
@@ -78,27 +78,27 @@ Die Informationen nach Absatz 2 dienen:
 
 <sup>4</sup> Es darf Daten, die aufgrund eines Funkaufklärungsauftrags erfasst worden sind, auch zur Erfüllung eines anderen Funkaufklärungsauftrags des gleichen Auftraggebers verwenden.
 
-<sup>5</sup> Die Meldung der Verzeichnisse der Bearbeitungstätigkeiten, das Auskunfts- und Einsichtsrecht sowie die Archivierung richten sich nach den für den jeweiligen Auftraggeber geltenden rechtlichen Bestimmungen.[^8]
+<sup>5</sup> Die Meldung der Verzeichnisse der Bearbeitungstätigkeiten, das Auskunfts- und Einsichtsrecht sowie die Archivierung richten sich nach den für den jeweiligen Auftraggeber geltenden rechtlichen Bestimmungen.[^9]
 
 ###### Art. 5 Daten über Personen und Vorgänge im Inland
 
-<sup>1</sup> Daten über Personen und Vorgänge im Inland, die als solche erkannt worden sind, werden vom ZEO umgehend vernichtet.
+<sup>1</sup> Daten über Personen und Vorgänge im Inland, die als solche erkannt worden sind, werden vom CEA umgehend vernichtet.
 
-<sup>2</sup> Vorbehalten bleiben Daten nach Artikel 38 Absätze 4 Buchstabe b und 5 NDG.[^9]
+<sup>2</sup> Vorbehalten bleiben Daten nach Artikel 38 Absätze 4 Buchstabe b und 5 NDG.[^10]
 
 ###### Art. 6 Kontakte zu ausländischen Fachstellen
 
-Nachrichtendienstliche Kontakte des ZEO zu ausländischen Fachstellen erfolgen über den NDB.
+Nachrichtendienstliche Kontakte des CEA zu ausländischen Fachstellen erfolgen über den NDB.
 
 ###### Art. 7 Sicherheit
 
-<sup>1</sup> Die Resultate der Funkaufklärungsaufträge werden nach der Informationsschutzverordnung vom 4. Juli 2007[^10] klassifiziert.
+<sup>1</sup> Die Resultate der Funkaufklärungsaufträge werden nach der der Informationssicherheitsverordnung vom 8. November 2023[^11] klassifiziert.[^12]
 
 <sup>2</sup> Die betroffenen Stellen gewährleisten in ihrem Verantwortungsbereich einen angemessenen Personen-, Informations- und Objektschutz.
 
 # 2. Abschnitt: …
 
-###### Art. 8–11[^11]
+###### Art. 8–11[^13]
 
 # 3. Abschnitt: Elektronische Kriegführung der Armee
 
@@ -110,31 +110,31 @@ Nachrichtendienstliche Kontakte des ZEO zu ausländischen Fachstellen erfolgen �
 
 <sup>3</sup> Der Chef der Armee erlässt Weisungen über die Ausbildung und den Einsatz im Bereich elektronische Kriegführung.
 
-<sup>4</sup> Das ZEO unterstützt die Ausbildung und den Einsatz im Bereich elektronische Kriegführung.
+<sup>4</sup> Das CEA unterstützt die Ausbildung und den Einsatz im Bereich elektronische Kriegführung.
 
 # 4. Abschnitt: Technische Unterstützung von zivilen Behörden
 
 ###### Art. 13
 
-<sup>1</sup> Das ZEO kann Behörden des Bundes und der Kantone bei der Wahrnehmung ihrer Aufgaben technisch unterstützen.
+<sup>1</sup> Das CEA kann Behörden des Bundes und der Kantone bei der Wahrnehmung ihrer Aufgaben technisch unterstützen.
 
 <sup>2</sup> Die Unterstützung erfolgt nach den für den jeweiligen Auftraggeber geltenden rechtlichen Bestimmungen und in Absprache mit dem Bundesamt für Kommunikation.
 
-<sup>3</sup> Das ZEO kann die notwendigen technischen Mittel beschaffen sowie Machbarkeitsstudien, Messungen und Versuche durchführen.
+<sup>3</sup> Das CEA kann die notwendigen technischen Mittel beschaffen sowie Machbarkeitsstudien, Messungen und Versuche durchführen.
 
-<sup>4</sup> Die Leistungen des ZEO werden nach den Bestimmungen der Gebührenverordnung VBS vom 8. November 2006[^12] vergütet.
+<sup>4</sup> Die Leistungen des CEA werden nach den Bestimmungen der Gebührenverordnung VBS vom 8. November 2006[^14] vergütet.
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 14 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 15. Oktober 2003[^13] über die elektronische Kriegführung wird aufgehoben.
+Die Verordnung vom 15. Oktober 2003[^15] über die elektronische Kriegführung wird aufgehoben.
 
 ###### Art. 15 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^14]
+…[^16]
 
 ###### Art. 16 Inkrafttreten
 
@@ -144,13 +144,15 @@ Diese Verordnung tritt am 1. November 2012 in Kraft.
 [^2]: SR 510.10
 [^3]: SR 784.10
 [^4]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^5]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^6]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^7]: Eingefügt durch Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^8]: Fassung gemäss Anhang 2 Ziff. II 60 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^9]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^10]: SR 510.411
-[^11]: Aufgehoben durch Anhang Ziff. 5 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit. 1. Sept. 2017 (AS 2017 4231).
-[^12]: SR 172.045.103
-[^13]: [AS 2003 3971; 2006 3719; 2007 4309; 2008 3217; 2009 6937 Anhang 4 Ziff. II 19]
-[^14]: Die Änderungen können unter AS 2012 5527 konsultiert werden.
+[^5]: Fassung gemäss Ziff. II 8 der V vom 22. Nov., in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^6]: Ausdruck gemäss Ziff. II 8 der V vom 22. Nov. 2023 in Kraft seit 1. Jan. 2024 (AS 2023 746). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^7]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^8]: Eingefügt durch Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^9]: Fassung gemäss Anhang 2 Ziff. II 60 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^10]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^11]: SR 128.1
+[^12]: Fassung gemäss Anhang 2 Ziff. II 31 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^13]: Aufgehoben durch Anhang Ziff. 5 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit. 1. Sept. 2017 (AS 2017 4231).
+[^14]: SR 172.045.103
+[^15]: [AS 2003 3971; 2006 3719; 2007 4309; 2008 3217; 2009 6937 Anhang 4 Ziff. II 19]
+[^16]: Die Änderungen können unter AS 2012 5527 konsultiert werden.

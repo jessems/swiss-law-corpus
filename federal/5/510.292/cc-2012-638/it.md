@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/638"
 title: "Ordinanza del 17 ottobre 2012 sulla condotta della guerra elettronica e sull'esplorazione radio (OCGE)"
 short: "OCGE"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-638-20230901-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2012-638-20240101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla condotta della guerra elettronica<br>e sull’esplorazione ra
 
 (OCGE)
 
-del 17 ottobre 2012 (Stato 1° settembre 2023)
+del 17 ottobre 2012 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -28,11 +28,11 @@ ordina:
 
 ###### Art. 1[^5] Servizio competente
 
-L’esplorazione radio compete al Centro operazioni elettroniche (COE).
+L’esplorazione radio compete al Servizio delle attività ciber ed elettromagnetiche (ACE).
 
-###### Art. 2 Compiti del Centro operazioni elettroniche
+###### Art. 2 ACE[^6]
 
-<sup>1</sup> Il COE riceve i mandati di esplorazione radio dai suoi mandanti e li elabora.
+<sup>1</sup> L’ACE riceve i mandati di esplorazione radio dai suoi mandanti e li elabora.
 
 <sup>2</sup> Rileva ed elabora le emissioni elettromagnetiche provenienti da sistemi di telecomunicazione all’estero e trasmette i risultati ai mandanti.
 
@@ -58,19 +58,19 @@ I servizi seguenti sono autorizzati, nel quadro dei rispettivi compiti legali, a
 Le informazioni di cui al capoverso 2 servono:
 
 - a. nell’ambito del terrorismo: all’individuazione di attività, collegamenti e strutture di gruppi e reti terroristici nonché all’individuazione di attività e collegamenti di singoli terroristi;
-- b.[^6] nell’ambito della proliferazione: per l’accertamento della proliferazione di armi nucleari, biologiche o chimiche, compresi i loro sistemi vettori nonché tutti i beni e tutte le tecnologie a duplice impiego civile e militare necessari per la fabbricazione di tali armi (proliferazione NBC); per l’accertamento del commercio illegale di sostanze radioattive, materiale bellico e altri beni d’armamento; per l’accertamento di programmi concernenti armi di distruzione di massa, compresi i loro sistemi vettori; per l’accertamento di strutture di acquisizione e tentativi di acquisizione;
+- b.[^7] nell’ambito della proliferazione: per l’accertamento della proliferazione di armi nucleari, biologiche o chimiche, compresi i loro sistemi vettori nonché tutti i beni e tutte le tecnologie a duplice impiego civile e militare necessari per la fabbricazione di tali armi (proliferazione NBC); per l’accertamento del commercio illegale di sostanze radioattive, materiale bellico e altri beni d’armamento; per l’accertamento di programmi concernenti armi di distruzione di massa, compresi i loro sistemi vettori; per l’accertamento di strutture di acquisizione e tentativi di acquisizione;
 - c. nell’ambito del controspionaggio: all’individuazione di attività e strutture di agenti statali e non statali;
 - d. nell’ambito dei conflitti all’estero con ripercussioni sulla Svizzera: alla valutazione della situazione in materia di sicurezza, della stabilità dei regimi e di fattori strategici d’influenza;
 - e. nell’ambito militare e dell’armamento: all’esplorazione di conflitti militari attuali e possibili nonché di potenziali militari e di sviluppi in materia d’armamento;
 - f. nell’ambito delle zone d’impiego dell’Esercito svizzero: all’esplorazione della situazione attuale in materia di sicurezza e alla valutazione dei possibili sviluppi;
-- f<sup>bis</sup>.[^7] negli ambiti dell’accertamento delle cyberminacce e della protezione di infrastrutture critiche: per l’accertamento dell’impiego, della provenienza e delle caratteristiche tecniche dei mezzi di cyberattacco nonché per l’elaborazione di misure di difesa efficaci;
+- f<sup>bis</sup>.[^8] negli ambiti dell’accertamento delle cyberminacce e della protezione di infrastrutture critiche: per l’accertamento dell’impiego, della provenienza e delle caratteristiche tecniche dei mezzi di cyberattacco nonché per l’elaborazione di misure di difesa efficaci;
 - g. al mantenimento e all’ulteriore sviluppo delle attività di acquisizione di informazioni dei mandanti autorizzati.
 
 <sup>4</sup> I mandati di esplorazione radio sono concordati per scritto. Vi si definisce il settore d’esplorazione e la forma dei risultati.
 
 ###### Art. 4 Elaborazione dei dati
 
-<sup>1</sup> Il COE distrugge i risultati acquisiti nel quadro dell’esplorazione radio al più tardi al momento della conclusione del rispettivo mandato di esplorazione radio.
+<sup>1</sup> L’ACE distrugge i risultati acquisiti nel quadro dell’esplorazione radio al più tardi al momento della conclusione del rispettivo mandato di esplorazione radio.
 
 <sup>2</sup> Distrugge le comunicazioni rilevate al più tardi 18 mesi dopo il loro rilevamento.
 
@@ -78,27 +78,27 @@ Le informazioni di cui al capoverso 2 servono:
 
 <sup>4</sup> Può utilizzare i dati rilevati sulla base di un mandato di esplorazione radio anche per adempiere un altro mandato di esplorazione radio dello stesso mandante.
 
-<sup>5</sup> La notifica dei registri delle attività di trattamento di dati, il diritto di informazione e di accesso nonché l’archiviazione sono retti dalle disposizioni legali applicabili al rispettivo mandante.[^8]
+<sup>5</sup> La notifica dei registri delle attività di trattamento di dati, il diritto di informazione e di accesso nonché l’archiviazione sono retti dalle disposizioni legali applicabili al rispettivo mandante.[^9]
 
 ###### Art. 5 Dati su persone e fatti in Svizzera
 
-<sup>1</sup> I dati su persone e fatti in Svizzera riconosciuti come tali, sono distrutti immediatamente dal COE.
+<sup>1</sup> I dati su persone e fatti in Svizzera riconosciuti come tali, sono distrutti immediatamente dall’ACE.
 
-<sup>2</sup> Sono fatti salvi i dati secondo l’articolo 38 capoversi 4 lettera b e 5 LAIn.[^9]
+<sup>2</sup> Sono fatti salvi i dati secondo l’articolo 38 capoversi 4 lettera b e 5 LAIn.[^10]
 
 ###### Art. 6 Contatti con servizi specializzati esteri
 
-I contatti in materia di servizi informazioni tra il COE e servizi specializzati esteri avvengono per il tramite del SIC.
+I contatti in materia di servizi informazioni tra l’ACE e servizi specializzati esteri avvengono per il tramite del SIC.
 
 ###### Art. 7 Sicurezza
 
-<sup>1</sup> I risultati dei mandati di esplorazione radio sono classificati secondo l’ordinanza del 4 luglio 2007[^10] sulla protezione delle informazioni della Confederazione.
+<sup>1</sup> I risultati dei mandati di esplorazione radio sono classificati secondo l’ordinanza dell’8 novembre 2023[^11] sulla sicurezza delle informazioni.[^12]
 
 <sup>2</sup> I servizi interessati assicurano nella propria sfera di responsabilità un’adeguata protezione delle persone, delle informazioni e delle opere.
 
-# Sezione 2:...
+# Sezione 2: ...
 
-###### Art. 8 a 11[^11]
+###### Art. 8 a 11[^13]
 
 # Sezione 3: Condotta della guerra elettronica dell’esercito
 
@@ -110,31 +110,31 @@ I contatti in materia di servizi informazioni tra il COE e servizi specializzati
 
 <sup>3</sup> Il capo dell’esercito emana istruzioni sull’istruzione e sull’impiego nell’ambito della condotta della guerra elettronica.
 
-<sup>4</sup> Il COE presta assistenza per l’istruzione e l’impiego nell’ambito della condotta della guerra elettronica.
+<sup>4</sup> L’ACE presta assistenza per l’istruzione e l’impiego nell’ambito della condotta della guerra elettronica.
 
 # Sezione 4: Assistenza tecnica alle autorità civili
 
 ###### Art. 13
 
-<sup>1</sup> Il COE può fornire assistenza tecnica alle autorità della Confederazione e dei Cantoni nell’adempimento dei loro compiti.
+<sup>1</sup> L’ACE può fornire assistenza tecnica alle autorità della Confederazione e dei Cantoni nell’adempimento dei loro compiti.
 
 <sup>2</sup> L’assistenza è fornita secondo le disposizioni legali applicabili al rispettivo mandante e d’intesa con l’Ufficio federale delle comunicazioni.
 
-<sup>3</sup> Il COE può acquistare i mezzi tecnici necessari ed effettuare studi di fattibilità, misurazioni e prove.
+<sup>3</sup> L’ACE può acquistare i mezzi tecnici necessari ed effettuare studi di fattibilità, misurazioni e prove.
 
-<sup>4</sup> Le prestazioni del COE sono indennizzate secondo le disposizioni dell’ordinanza dell’8 novembre 2006[^12] sugli emolumenti del DDPS.
+<sup>4</sup> Le prestazioni dell’ACE sono indennizzate secondo le disposizioni dell’ordinanza dell’8 novembre 2006[^14] sugli emolumenti del DDPS.
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 14 Diritto previgente: abrogazione
 
-L’ordinanza del 15 ottobre 2003[^13] concernente la guerra elettronica è abrogata.
+L’ordinanza del 15 ottobre 2003[^15] concernente la guerra elettronica è abrogata.
 
 ###### Art. 15 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^14]
+...[^16]
 
 ###### Art. 16 Entrata in vigore
 
@@ -144,13 +144,15 @@ La presente ordinanza entra in vigore il 1° novembre 2012.
 [^2]: RS 510.10
 [^3]: RS 784.10
 [^4]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^5]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^6]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^7]: Introdotta dall’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^8]: Nuovo testo giusta l’all. 2 n. II 60 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^9]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^10]: RS 510.411
-[^11]: Abrogati dall’all. n. 5 dell’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4231).
-[^12]: RS 172.045.103
-[^13]: [RU 2003 3971, 2006 3719, 2007 4309, 2008 3217, 2009 6937 all. 4 n. II 19]
-[^14]: Le mod. possono essere consultate alla RU 2012 5527.
+[^5]: Nuovo testo giusta il n. II 8 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^6]: Nuova espressione giusta il n. II 8 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^8]: Introdotta dall’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^9]: Nuovo testo giusta l’all. 2 n. II 60 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^10]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^11]: RS 128.1
+[^12]: Nuovo testo giusta l’all. 2 n. II 31 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^13]: Abrogati dall’all. n. 5 dell’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4231).
+[^14]: RS 172.045.103
+[^15]: [RU 2003 3971, 2006 3719, 2007 4309, 2008 3217, 2009 6937 all. 4 n. II 19]
+[^16]: Le mod. possono essere consultate alla RU 2012 5527.
