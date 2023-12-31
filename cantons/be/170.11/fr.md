@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224206/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les communes (LCo)
-du 16.03.1998 (état au 01.01.2023)
+du 16.03.1998 (état au 01.01.2024)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -368,8 +368,8 @@ le parlement communal,
 le conseil communal et ses membres, dans la mesure où ceux-ci ont un
 pouvoir décisionnel,
 d * le service chargé de la vérification des comptes,
-e * les commissions, dans la mesure où elles ont un pouvoir décisionnel, et 1)
-f * le personnel habilité à représenter la commune.2)
+e * les commissions, dans la mesure où elles ont un pouvoir décisionnel, et2)
+f * le personnel habilité à représenter la commune.3)
 3
 Le règlement d'organisation fixe les conditions auxquelles des tiers peuvent
 agir en qualité d'organes sous la responsabilité du conseil communal.
@@ -395,14 +395,14 @@ Art. 13
 Droit de vote
 1
 Le droit de vote en matière communale appartient aux personnes domiciliées
-dans la commune depuis trois mois au moins et qui ont le droit de vote en ma tière cantonale.
+dans la commune depuis trois mois au moins et qui ont le droit de vote en matière cantonale.
 Art. 14
 Votation facultative, référendum
 1
 Le règlement d'organisation détermine les décisions des organes communaux
 qui sont soumises à la votation facultative.
-1)
 2)
+3)
 
 Anciennes lettres d et e
 Anciennes lettres d et e
@@ -476,7 +476,7 @@ Sauf disposition particulière de la présente loi ou du droit communal, la lég
 3
 
 Les votations sur des objets ne portant pas sur une question de procédure
-ont lieu à la majorité des votants.1)
+ont lieu à la majorité des votants.4)
 Art. 21
 Votations consultatives
 1
@@ -509,7 +509,7 @@ a
 b
 c
 d
-1)
+4)
 
 l'élection du président ou de la présidente de l'assemblée communale,
 des membres du conseil communal et des membres du parlement,
@@ -753,7 +753,7 @@ Art. 40
 Minorités politiques
 1
 Sont réputés minorités politiques les groupes d'électeurs et d'électrices
-constitués en associations au sens de l'article 60 du Code civil suisse 1) qui ont
+constitués en associations au sens de l'article 60 du Code civil suisse5) qui ont
 pour but une activité politique et font valoir leur droit à la représentation.
 Art. 41
 Droit de proposition
@@ -779,7 +779,7 @@ Droit des minorités
 La force de la minorité est calculée en fonction des suffrages de parti pour les
 élections au scrutin secret et en fonction des suffrages nominatifs pour les
 élections au scrutin ouvert.
-1)
+5)
 
 RS 210
 
@@ -882,7 +882,7 @@ de se récuser lorsqu'elle est traitée.
 2
 
 A également l’obligation de se récuser quiconque est lié à une personne dont
-l’intérêt personnel direct dans une affaire est touché 1) *
+l’intérêt personnel direct dans une affaire est touché6) *
 a * du fait qu’il est son parent ou allié en ligne directe, ou jusqu’au troisième
 degré en ligne collatérale, qu’il lui est uni par mariage ou partenariat enregistré, ou qu’il mène de fait une vie de couple avec elle;
 b * par son mandat de représentant légal, statutaire ou contractuel.
@@ -892,7 +892,7 @@ a
 b
 c
 
-1)
+6)
 
 lors de votations et d'élections aux urnes,
 aux assemblées communales,
@@ -991,7 +991,7 @@ Art. 49e * Partie officielle
 1
 La partie officielle ne peut contenir que des communications officielles des
 autorités au sens de l’article 2 de la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives (LPJA)1) et des autorités fédérales. *
+juridiction administratives (LPJA)7) et des autorités fédérales. *
 2
 
 …*
@@ -1000,7 +1000,7 @@ juridiction administratives (LPJA)1) et des autorités fédérales. *
 
 Les organismes responsables des feuilles officielles d’avis règlent la question
 des frais de publication des communications officielles des communes.
-1)
+7)
 
 RSB 155.21
 
@@ -1021,8 +1021,7 @@ La partie non officielle doit être clairement séparée de la partie officielle
 Les contributions et les commentaires formateurs d'opinion ainsi que les annonces et autres contributions qui mettent en danger l’ordre public, sont discriminatoires ou portent atteinte à la morale sont exclus. *
 3
 
-Les contributions des autorités communales qui servent à l’accomplissement
-de leur devoir d’information au sens de la loi du 2 novembre 1993 sur l’information du public (loi sur l’information; LIn)2) sont admises. *
+Les contributions des communes qui servent à l’accomplissement de leur devoir d’information au sens de l'article 26 de la loi du 2 novembre 1993 sur l’information et l'aide aux médias (LIAM)8) sont admises. *
 4
 
 Les organismes responsables des feuilles officielles d’avis déterminent les
@@ -1054,7 +1053,7 @@ l'accomplissement de leurs tâches dans les limites du droit supérieur.
 
 Les actes législatifs édictés par le corps électoral et le parlement communal
 sont appelés règlements.
-2)
+8)
 
 RSB 107.1
 
@@ -1513,7 +1512,7 @@ Art. 84
 Responsabilité civile
 1
 La responsabilité civile des communes est régie par les dispositions de la législation sur le personnel cantonal relatives à la responsabilité qui sont applicables par analogie, à l’exception de l’article 104b de la loi du 16 septembre
-2004 sur le personnel (LPers)1). *
+2004 sur le personnel (LPers)9). *
 2
 
 Le conseil communal statue par voie de décision sur les prétentions contestées qui sont dirigées contre la commune et concernent des dommages-intérêts ou une indemnité à titre de réparation morale, pour autant que le droit
@@ -1550,7 +1549,7 @@ Le service cantonal compétent ouvre une enquête sur dénonciation ou d'office
 a
 b
 
-1)
+9)
 
 lorsqu'il existe un soupçon que l'administration régulière de la commune
 soit troublée ou sérieusement compromise par des actes illicites des organes communaux ou d'une autre manière et
@@ -1564,7 +1563,7 @@ RSB 153.01
 
 2
 
-La procédure est régie par les dispositions de la loi sur la procédure et la juri diction administratives.
+La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives.
 Art. 89
 3. Mesures
 1
@@ -1630,7 +1629,7 @@ Art. 97–107 *
 Art. 108
 Notion
 1
-La commune municipale comprend le territoire qui lui appartient par la tradition ou qui lui a été attribué par arrêté du Grand Conseil, ainsi que la popula tion qui y réside.
+La commune municipale comprend le territoire qui lui appartient par la tradition ou qui lui a été attribué par arrêté du Grand Conseil, ainsi que la population qui y réside.
 Art. 109
 Nom et armoiries
 1
@@ -1646,7 +1645,7 @@ pas accomplies par une autre collectivité de droit communal en vertu de disposi
 Art. 111
 Droit de cité
 1
-Le droit de cité communal est réglé par la législation sur le droit de cité canto nal.
+Le droit de cité communal est réglé par la législation sur le droit de cité cantonal.
 
 2.2 Communes et corporations bourgeoises
 Art. 112
@@ -1680,7 +1679,7 @@ pas accomplies par les communes municipales ou les sections de commune.
 Art. 113
 2. Droit de vote
 1
-Le droit de vote en matière bourgeoise appartient aux bourgeois et bourgeoises domiciliés dans la commune qui ont le droit de vote en matière canto nale.
+Le droit de vote en matière bourgeoise appartient aux bourgeois et bourgeoises domiciliés dans la commune qui ont le droit de vote en matière cantonale.
 2
 
 Le règlement d'organisation de la commune bourgeoise peut également accorder le droit de vote aux bourgeois et bourgeoises qui résident hors de la
@@ -2164,7 +2163,7 @@ Art. 146 * 2. Compétences
 L'assemblée régionale est seule compétente pour
 a
 les objets mentionnés dans la législation spéciale,
-b * l'approbation du budget, des comptes annuels et des crédits d'engagement,1)
+b * l'approbation du budget, des comptes annuels et des crédits d'engagement,10)
 c
 l'élection du directoire, des commissions et de l'organe de contrôle,
 d
@@ -2190,7 +2189,7 @@ Elle peut autoriser le directoire et les commissions à édicter des ordonnances
 5
 
 L'assemblée régionale arrête les décisions pour autant que cette compétence
-ne soit pas attribuée à un autre organe par des prescriptions de la Confédéra tion, du canton ou de la conférence régionale.
+ne soit pas attribuée à un autre organe par des prescriptions de la Confédération, du canton ou de la conférence régionale.
 Art. 147 * Commissions
 1
 L'assemblée régionale peut instituer des commissions.
@@ -2203,7 +2202,7 @@ dispositions de la législation spéciale sont réservées.
 Le mandat d’un représentant ou d’une représentante d’une commune au sein
 d’une commission prend fin si la personne concernée quitte ses fonctions communales ou transfère son domicile dans une commune située hors du périmètre de la conférence régionale. *
 
-1)
+10)
 
 Rectifiée par la Commission de rédaction le 1 er juillet 2022 en application de l’article 25 de la loi
 sur les publications officielles.
@@ -2247,7 +2246,7 @@ et habitantes ou fraction de tranche, en sus:
 
 L’importance démographique servant de base au calcul de la pondération des
 voix est déterminée en application des articles 7 et 9 de la loi du 27 novembre
-2000 sur la péréquation financière et la compensation des charges (LPFC) 1). *
+2000 sur la péréquation financière et la compensation des charges (LPFC)11). *
 5
 
 Les règles ci-dessous s'appliquent à la prise de décisions au sein de l'assemblée régionale de la conférence régionale de Biel/Bienne-Seeland-Jura bernois:
@@ -2256,7 +2255,7 @@ a
 b
 c
 
-1)
+11)
 
 Si un arrêté de l'assemblée régionale sur une affaire concernant principalement le Jura bernois ne réunit pas la majorité des voix exprimées par
 les communes du Jura bernois, il est possible de demander qu'une autre
@@ -2394,7 +2393,7 @@ de base complétées par des subventions par habitant aux conférences régional
 majorées.
 4
 
-Dans le domaine des tâches obligatoires, la répartition des coûts et le verse ment de subventions cantonales en faveur de projets sont régis par la législation spéciale.
+Dans le domaine des tâches obligatoires, la répartition des coûts et le versement de subventions cantonales en faveur de projets sont régis par la législation spéciale.
 5
 
 Dans le domaine des autres tâches déléguées par les communes, le financement et la répartition des coûts sont régis par voie réglementaire.
@@ -2509,16 +2508,16 @@ Les actes législatifs suivants sont modifiés:
 8.
 9.
 
-Loi du 5 mai 1980 sur les droits politiques (LDP) 1)
-Loi du 19 mars 1992 sur l'école obligatoire (LEO)2)
-Loi du 16 novembre 1989 sur la protection de l'air3)
-Loi du 9 septembre 1975 sur le maintien de locaux d'habitation 4)
-Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurancevieillesse et survivants (LiLAVS)5)
-Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPCC)6)
-Loi du 1er décembre 1996 sur le repos pendant les jours fériés officiels 7)
-Loi du 17 avril 1966 sur la projection des films 8)
+Loi du 5 mai 1980 sur les droits politiques (LDP)12)
+Loi du 19 mars 1992 sur l'école obligatoire (LEO)13)
+Loi du 16 novembre 1989 sur la protection de l'air14)
+Loi du 9 septembre 1975 sur le maintien de locaux d'habitation15)
+Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurancevieillesse et survivants (LiLAVS)16)
+Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPCC)17)
+Loi du 1er décembre 1996 sur le repos pendant les jours fériés officiels18)
+Loi du 17 avril 1966 sur la projection des films19)
 Loi du 2 novembre 1993 sur l'information du public (Loi sur l'information;
-LIn)9)
+LIn)20)
 
 Art. 163
 Abrogation d'actes législatifs
@@ -2526,28 +2525,28 @@ Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 a
 b
-1)
-2)
-3)
-4)
-5)
-6)
-
-7)
-8)
-9)
+12)
 
 loi du 20 mai 1973 sur les communes,
 loi du 13 décembre 1990 sur les finances des communes,
+
 Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
 RSB 432.210
+14)
 RSB 823.1
+15)
 RSB 853.1, n'est plus valable; ROB 10–73
+16)
 RSB 841.11
+17)
 Abrogée par L du 27. 11. 2008 portant introduction de la loi fédérale sur les prestations complé mentaires à l'AVS et à l'AI (LiLPC); RSB 841.31
+18)
 RSB 555.1
+19)
 Abrogée le 14. 4. 2003 (ROB 03–121); RSB 935.41
+20)
 RSB 107.1
+13)
 
 47
 
@@ -2578,7 +2577,7 @@ La modification des articles 126, alinéas 1 et 2 et 129, alinéa 1 ne sont appl
 T2 Disposition transitoire de la modification du 08.12.2021 *
 Art. T2-1 *
 1
-Pour les communes qui, au 1 er janvier 2023, publient conjointement une
+Pour les communes qui, au 1er janvier 2023, publient conjointement une
 feuille officielle d’avis à l’intérieur de la même région administrative, la présente
 modification est applicable au plus tôt au 1 er janvier 2025 à moins que l’organe
 compétent de l’organisation de la feuille d’avis conjointe ne décide, à la majorité, comme cela serait requis pour la dissolution de l'organisation concernée,
@@ -3562,6 +3561,7 @@ Décision
 08.12.2021
 08.12.2021
 08.12.2021
+05.09.2022
 
 52
 Entrée en vigueur
@@ -3604,6 +3604,7 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
 
 Elément
 
@@ -3650,6 +3651,7 @@ Art. 49i
 Art. 146 al. 1, b
 Titre T2
 Art. T2-1
+Art. 49f al. 3
 
 modifié
 modifié
@@ -3690,6 +3692,7 @@ introduit
 modifié
 introduit
 introduit
+modifié
 
 20-091
 20-091
@@ -3730,6 +3733,7 @@ introduit
 22-062
 22-062
 22-062
+23-073
 
 53
 
@@ -3999,6 +4003,7 @@ Art. 49f
 Art. 49f al. 1
 Art. 49f al. 2
 Art. 49f al. 3
+Art. 49f al. 3
 Art. 49g
 Art. 49g
 Art. 49h
@@ -4006,7 +4011,6 @@ Art. 49h
 Art. 49h al. 1
 Art. 49h al. 2
 Titre 1.3a.2
-Art. 49i
 
 10.04.2008
 08.09.2005
@@ -4044,10 +4048,10 @@ Art. 49i
 08.12.2021
 08.12.2021
 08.12.2021
+05.09.2022
 24.03.2010
 08.12.2021
 24.03.2010
-08.12.2021
 08.12.2021
 08.12.2021
 08.12.2021
@@ -4090,10 +4094,10 @@ Entrée en vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
 01.11.2010
 01.01.2023
 01.11.2010
-01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
@@ -4139,13 +4143,13 @@ introduit
 modifié
 modifié
 modifié
+modifié
 introduit
 abrogé
 introduit
 titre modifié
 modifié
 modifié
-introduit
 introduit
 
 08-109
@@ -4184,10 +4188,10 @@ introduit
 22-062
 22-062
 22-062
+23-073
 10-75
 22-062
 10-75
-22-062
 22-062
 22-062
 22-062
@@ -4201,6 +4205,7 @@ Elément
 
 Décision
 
+Art. 49i
 Art. 54 al. 1
 Art. 55 al. 1
 Art. 55 al. 2
@@ -4244,8 +4249,8 @@ Art. 84 al. 1
 Art. 84 al. 2
 Art. 91a
 Titre 1.9
-Art. 92
 
+08.12.2021
 28.01.2009
 23.06.2004
 23.06.2004
@@ -4289,9 +4294,9 @@ Art. 92
 10.04.2008
 10.04.2008
 10.04.2008
-10.04.2008
 
 Entrée en vigueur
+01.01.2023
 01.09.2009
 01.05.2005
 01.05.2005
@@ -4335,12 +4340,12 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
 
 Modification
 
 Référence ROB
 
+introduit
 modifié
 modifié
 modifié
@@ -4384,8 +4389,8 @@ modifié
 introduit
 introduit
 abrogé
-abrogé
 
+22-062
 09-64
 05-14
 05-14
@@ -4429,7 +4434,6 @@ abrogé
 08-109
 08-109
 08-109
-08-109
 
 170.11
 
@@ -4439,6 +4443,7 @@ Elément
 
 Décision
 
+Art. 92
 Art. 93
 Art. 94
 Art. 95
@@ -4482,8 +4487,8 @@ Art. 142
 Art. 143
 Art. 143 al. 4
 Art. 144
-Art. 144 al. 5
 
+10.04.2008
 10.04.2008
 10.04.2008
 10.04.2008
@@ -4527,9 +4532,9 @@ Art. 144 al. 5
 17.06.2007
 24.03.2010
 17.06.2007
-24.03.2010
 
 Entrée en vigueur
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -4573,7 +4578,6 @@ Entrée en vigueur
 01.01.2008
 01.11.2010
 01.01.2008
-01.11.2010
 
 Modification
 
@@ -4594,6 +4598,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+abrogé
 modifié
 modifié
 introduit
@@ -4617,13 +4622,13 @@ introduit
 introduit
 introduit
 modifié
-introduit
 introduit
 introduit
 introduit
 introduit
 introduit
 
+08-109
 08-109
 08-109
 08-109
@@ -4667,7 +4672,6 @@ introduit
 07-103
 10-75
 07-103
-10-75
 
 57
 
@@ -4677,6 +4681,7 @@ Elément
 
 Décision
 
+Art. 144 al. 5
 Art. 145
 Art. 146
 Art. 146 al. 1, b
@@ -4717,6 +4722,7 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+24.03.2010
 17.06.2007
 17.06.2007
 08.12.2021
@@ -4758,6 +4764,7 @@ Art. T2-1
 08.12.2021
 
 Entrée en vigueur
+01.11.2010
 01.01.2008
 01.01.2008
 01.01.2023
@@ -4804,6 +4811,7 @@ Référence ROB
 
 introduit
 introduit
+introduit
 modifié
 introduit
 introduit
@@ -4842,6 +4850,7 @@ introduit
 introduit
 introduit
 
+10-75
 07-103
 07-103
 22-062
