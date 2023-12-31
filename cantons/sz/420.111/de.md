@@ -3,17 +3,15 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/230386/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf"
 ---
 
 420.111
 Energieverordnung 1
-
 (Vom 16. Februar 2010)
-
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 2 des kantonalen Energiegesetzes vom 16. September 2009,2
 beschliesst:
@@ -40,6 +38,7 @@ Amt und Energiefachstelle
 
 Gesetzes.
 2 Das Amt ist für die periodische Erhebung von energierelevanten Daten für die
+
 Energieplanung zuständig.
 II. Allgemeine Bestimmungen
 §25
@@ -54,7 +53,7 @@ c) Neuinstallationen von gebäudetechnischen Anlagen zur Aufbereitung und Vertei
 d) Erneuerungen, Umbauten oder Änderungen von gebäudetechnischen Anlagen, auch wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig
 sind.
 2 Anbauten und neubauartige Umbauten, wie Auskernungen und dergleichen, gelten als Neubauten.
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 1
 
@@ -64,12 +63,11 @@ SRSZ 1.2.2023
 Ausnahmen
 
 1 Das Minergie-Zertifikat ersetzt im Baubewilligungsverfahren den Energienachweis.
-2 Umbauten
+2 Umbauten und Umnutzungen, welche Baukosten von weniger als Fr. 250 000.--
 
-und Umnutzungen, welche Baukosten von weniger als
-Fr. 250 000.-- verursachen, sind vom Nachweis der energetischen Anforderungen
-befreit. Diese Summe wird der Entwicklung des Zürcher Index der Wohnbaupreise
-(Stand April 2022) angepasst.
+verursachen, sind vom Nachweis der energetischen Anforderungen befreit. Diese
+Summe wird der Entwicklung des Zürcher Index der Wohnbaupreise (Stand April
+2022) angepasst.
 §4
 
 Nachweise
@@ -97,6 +95,7 @@ Stand der Technik
 
 Technik zu planen und auszuführen.
 2 Soweit Gesetz und Verordnung nichts anderes bestimmen, gelten als Stand der
+
 Technik die Anforderungen und Rechenmethoden der Normen, Richtlinien und
 Empfehlungen der Fachorganisationen gemäss Anhang 1.
 III. Anforderungen an den Wärme- und Kälteschutz von Gebäuden
@@ -149,7 +148,7 @@ c) gegen Erdreich oder unbeheizte Räume:
 10°C
 2 Die Anforderungen gemäss Absatz 1 gelten nicht für Kühlräume mit weniger als
 30 m3 Nutzvolumen, deren umschliessende Bauteile einen mittleren U-Wert von
-höchstens 0.15 W/m2K einhalten.
+höchstens 0,15 W/m2K einhalten.
 § 13 13
 
 Gewächshäuser und beheizte Traglufthallen
@@ -158,9 +157,8 @@ Gewächshäuser und beheizte Traglufthallen
 
 Pflanzen vorgegebene Wachstumsbedingungen aufrechterhalten werden müssen,
 gelten die Anforderungen gemäss Empfehlung EN-131 «Beheizte Gewächshäuser», Ausgabe 2017, der Energiefachstellenkonferenz.
-2 Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung
-­EN-132 «Beheizte Traglufthallen», Ausgabe 2017, der Energiefachstellenkonferenz.
-SRSZ 1.2.2023
+2 Für beheizte Traglufthallen gelten die Anforderungen gemäss Empfehlung EN132 «Beheizte Traglufthallen», Ausgabe 2017, der Energiefachstellenkonferenz.
+SRSZ 1.2.2024
 
 3
 
@@ -209,6 +207,7 @@ a) Allgemein
 
 Leistungsbedarf decken kann.
 2 Notheizungen dürfen eingesetzt werden:
+
 a) bei Wärmepumpen, insbesondere für Aussentemperaturen unter der Auslegungstemperatur;
 b) bei handbeschickten Holzheizungen bis zu einer Leistung von 50% des Leistungsbedarfs.
 § 16b 15
@@ -268,7 +267,7 @@ schritten werden.
 3 Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderungen gemäss Absatz 1 anzupassen, soweit es die örtlichen Platzverhältnisse
 zulassen.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 5
 
@@ -281,6 +280,7 @@ c) Steuerung und Regelung
 
 Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
 2 Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen
+
 mit einer Vorlauftemperatur von höchstens 30°C beheizt werden. In diesem Fall
 ist mindestens eine Referenzraumregelung pro Wohn- oder Nutzeinheit zu installieren.
 § 21 20
@@ -311,21 +311,21 @@ b) Luftgeschwindigkeiten
 1 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche,
 
 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht überschreiten:
-bis
-1000 m3/h
 3 m/s
 bis
-2000 m3/h
+1000 m3/h
 4 m/s
 bis
-4000 m3/h
+2000 m3/h
 5 m/s
 bis
-10 000 m3/h
+4000 m3/h
 6 m/s
-über
+bis
 10 000 m3/h
 7 m/s.
+über
+10 000 m3/h
 2 Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten
 Energieverbrauchsrechnung nachgewiesen wird, dass:
 a) kein erhöhter Energieverbrauch auftritt;
@@ -407,7 +407,7 @@ Sportbauten
 XII
 Hallenbäder
 keine Anforderung an EHWLK
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 7
 
@@ -461,7 +461,10 @@ a) Neubauten an Standorten mit einer Globalstrahlung von weniger als 1120
 kWh/m² und Jahr, wobei die vom Amt für Umwelt und Energie publizierten
 GIS-Daten massgebend sind;
 b) Neubauten, welche den Minergiestandard erreichen;
-c) Erweiterungen von bestehenden Gebäuden, wenn die neu geschaffene Energiebezugsfläche weniger als 50 m2 oder maximal 20% der Energiebezugsfläche des bestehenden Gebäudeteils und nicht mehr als 1000 m2 beträgt.
+c) Erweiterungen von bestehenden Gebäuden, wenn die neu geschaffene
+­Energiebezugsfläche weniger als 50 m2 oder maximal 20% der Energiebe­
+zugsfläche des bestehenden Gebäudeteils und nicht mehr als 1000 m2
+beträgt.
 3 Elektrizität aus WKK-Anlagen kann nur berücksichtigt werden, wenn sie nicht
 zur Erfüllung der Anforderung an die Deckung des Wärmebedarfs gemäss § 24a
 eingerechnet wird.
@@ -496,7 +499,7 @@ b) innert drei Jahren ein Anschluss an ein Fernwärmenetz, welches die Anforderu
 c) nach Installation einer auf maximal drei Jahre befristeten Übergangslösung
 die Umsetzung einer Massnahme gemäss Absatz 2 erfolgt oder ein Ersatzneubau erstellt wird.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 9
 
@@ -600,7 +603,7 @@ Teilzweckbindung der CO2-Abgabe und ergänzende kantonale Beiträge zur Verfügu
 2015) der Kantone.
 4 Öffentliche Bauten von Bund und Kanton sind nicht förderbeitragsberechtigt.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 11
 
@@ -630,7 +633,7 @@ M-12) gemäss Anhang 11.
 2 Für Sanierungen mit Einzelmassnahmen (HFM 2015, M-02 bis M-08) stehen
 für ein einzelnes Modul jeweils höchstens 30% der jährlichen Mittel zur Verfügung. Der Regierungsrat kann diese Quote bei Bedarf jeweils im vierten Quartal
 anpassen.
-3 Der maximale Beitrag für ein Fördergesuch beträgt Fr. 500 000.--.
+3 Der maximale Beitrag für ein Fördergesuch beträgt Fr. 300 000.--.
 § 33 48
 
 b) Energieberatung
@@ -644,10 +647,12 @@ Beitragsbedingungen
 1 Eine Sanierung der Gebäudehülle (HFM 2015, M-01) ist nur beitragsberechtigt,
 
 wenn das Gebäude vor dem 1. Januar 2000 rechtskräftig bewilligt worden ist.
-2 Kleinstprojekte für das Modul M-01 mit einem resultierenden Förderbeitrag
+für das Modul M-01 mit einem resultierenden Förderbeitrag
 unter Fr. 3000.-- werden nicht gefördert.
 3 Vermieter sind zur Weitergabe der durch die Förderbeiträge erzielten Reduktion
 der Liegenschaftskosten infolge Ermässigung der Investitionskosten an die Mieterschaft verpflichtet.
+2 Kleinstprojekte
+
 XI. Schlussbestimmungen 50
 § 35 51
 
@@ -685,46 +690,51 @@ Inkrafttreten
 
 Gesetzsammlung aufgenommen.
 2 Sie tritt am 1. April 2010 in Kraft.53
+
 Anhang 1 54
 Stand der Technik gemäss § 6
 Als massgebender Stand der Technik gelten:
 SIA-Norm 180
 
-Wärme-, Feuchteschutz und Raumklima Ausgabe 2014
+Wärme-, Feuchteschutz und Raumklima
 in Gebäuden
 SIA-Norm 380
-Grundlagen für die energetische Berech- Ausgabe 2015
-nungen von Gebäuden
+Grundlagen für die energetische Berechnungen von Gebäuden
 SIA-Norm 380/1
 Heizwärmebedarf
-Ausgabe 2016
 SIA-Norm 382/1
-Lüftungs- und Klimaanlagen – Allgemeine Ausgabe 2014
+Lüftungs- und Klimaanlagen – Allgemeine
 Grundlagen und Anforderungen
 SIA-Norm 384/1
 Heizungsanlagen in Gebäuden –
-Ausgabe 2009
-­Grundlagen und Anforderungen
+­Grund­lagen und Anforderungen
 SIA-Norm 384/2
 Heizungsanlagen in Gebäuden –
-Ausgabe 2020
 ­Leistungsbedarf
 SIA-Norm 387/4
-Elektrizität in Gebäuden – Beleuchtung: Ausgabe 2017
+Elektrizität in Gebäuden – Beleuchtung:
 Berechnung und Anforderungen
 SIA-Merkblatt 2024 Standard-Nutzungsbedingungen für
-Ausgabe 2015
 ­Energie- und Gebäudetechnik
-SIA-Merkblatt 2028 Klimadaten für Bauphysik, Energie- und Ausgabe 2010
-Gebäudetechnik
+SIA-Merkblatt 2028 Klimadaten für Bauphysik, Energieund Gebäudetechnik
 SIA-Merkblatt 2060 Infrastruktur für Elektrofahrzeuge in
-Ausgabe 2020
 ­Gebäuden
 Vollzugshilfen
 Vollzugshilfen der EnDK / EnFK
-jeweils aktuelle Ausgabe
-SRSZ 1.2.2023
 
+SRSZ 1.2.2024
+
+Ausgabe 2014
+Ausgabe 2015
+Ausgabe 2016
+Ausgabe 2014
+Ausgabe 2009
+Ausgabe 2020
+Ausgabe 2017
+Ausgabe 2015
+Ausgabe 2010
+Ausgabe 2020
+jeweils aktuelle Ausgabe
 13
 
 420.111
@@ -746,8 +756,8 @@ weniger als 2 m im
 Erdreich
 
 unbeheizte Räume
-oder mehr als 2 m
-im Erdreich
+oder mehr als 2 m im
+Erdreich
 
 0,17
 
@@ -767,7 +777,8 @@ Längenbezogener Wärmedurchgangskoeffizient y
 Typ 1: Auskragungen in Form von Platten oder Riegel
 Typ 2: Unterbrechung der Wärmedämmschicht durch
 Wände, Böden oder Decken
-Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen oder vertikalen Gebäudekanten
+Typ 3: Unterbrechung der Wärmedämmschicht an
+­horizontalen oder vertikalen Gebäudekanten
 Typ 5: Fensteranschlag
 Punktbezogener Wärmedurchgangskoeffizient c
 Punktuelle Durchdringung der Wärmedämmung
@@ -794,7 +805,7 @@ Storenkasten
 14
 
 Aussenklima oder
-­weniger als 2 m im
+weniger als 2 m im
 Erdreich
 
 unbeheizte Räume
@@ -849,8 +860,8 @@ Lager
 Sportbauten
 Hallenbäder
 
-QH,li0
 DQH,li
+QH,li0
 kWh/m2 kWh/m2
 13
 15
@@ -893,8 +904,8 @@ W/m2
 –
 
 Grenzwerte für
-Umbauten und
-Umnutzungen
+­Umbauten und
+­Umnutzungen
 QH,li_Umbauten/Umnutzungen
 kWh/m2
 
@@ -911,7 +922,7 @@ Anhang 5 58
 Nachweis mittels Standardlösungskombinationen gemäss § 24c
 Für die Gebäudekategorien I (Wohnen MFH) und II (Wohnen EFH) gilt die Anforderung gemäss § 24c als erbracht, wenn eine der folgenden Standardlösungskombinationen aus Gebäudehülle/Wärmeerzeugung fachgerecht umgesetzt wird:
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 15
 
@@ -966,8 +977,8 @@ x)
 x)
 (□
 
-x)
-(□
+□
+x
 
 –
 
@@ -978,8 +989,8 @@ x)
 0pake Bauteile gegen aussen
 Fenster
 
-0,15 W/(m2·K)
-1,00 W/(m2·K)
+0,15 W/(m2,K)
+1,00 W/(m2,K)
 
 □
 x
@@ -1003,7 +1014,7 @@ x
 0pake Bauteile gegen aussen
 Fenster
 
-0,15 W/(m2·K)
+0,15 W/(m2,K)
 
 x)
 (□
@@ -1026,9 +1037,9 @@ x
 5
 
 0pake Bauteile gegen aussen
-0,15 W/(m2·K)
+0,15 W/(m2,K)
 Fenster
-1,00 W/(m2·K)
+1,00 W/(m2-K)
 Kontrollierte Wohnungslüftung (KWL)
 Th. Solaranlage für WW mit mind. 2% der EBF
 
@@ -1055,9 +1066,9 @@ x
 6
 
 0pake Bauteile gegen aussen
-0,15 W/(m2·K)
+0,15 W/(m2,K)
 Fenster
-0,80 W/(m2·K)
+0,80 W/(m2,K)
 Kontrollierte Wohnungslüftung (KWL)
 Th. Solaranlage für H+WW mit mind. 7% der EBF
 
@@ -1123,7 +1134,7 @@ Erdsonde oder Wasser
 
 Anforderungen:
 
-0,80 W/(m2·K)
+0,80 W/(m2,K)
 
 Randbedingungen:
 – Die JAZ für gasbetriebene Wärmepumpen muss mindestens 1,4 betragen.
@@ -1180,7 +1191,7 @@ können die Dämmstärken reduziert werden.
 Die angegebenen Werte gelten für Betriebstemperaturen bis 90°C, bei höheren
 Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 17
 
@@ -1264,11 +1275,10 @@ Für starre Rohre [W/mK]
 Für flexible Rohre sowie Doppelrohre [W/mK]
 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
 Anhang 10 61
+
 Anhang 11 62
 Förderbeiträge an Gebäude- und Gebäudetechniksanierungen mit Einzelmassnahmen sowie umfassende Gesamtsanierungen ohne Etappierung gemäss § 32
-M-01: Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich,
-Fr. 60.-- pro m2 Dämmfläche + Bonus Fr. 20.-- pro m2 Dämmfläche für Fassade,
-Steildächer, Wand und Boden gegen Erdreich
+M-01: Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich, Fr. 60.-pro m2 Dämmfläche
 M-02: Stückholzfeuerung, Pelletfeuerung mit Tagesbehälter
 Fr. 5000.-- pauschal
 M-03: Automatische Holzfeuerung bis 70 kWFL Feuerwärmeleistung
@@ -1277,6 +1287,7 @@ M-04: Automatische Holzfeuerung über 70 kWFL Feuerwärmeleistung
 Fr. 5000.-- + Fr. 200.-- pro kW Leistung
 M-05: Luft/Wasser-Wärmepumpe
 Fr. 4000.-- + Fr. 200.-- pro kW Leistung
+
 18
 
 420.111
@@ -1291,7 +1302,7 @@ Fr. 100.-- pro m2 Energiebezugsfläche für EFH
 Fr. 60.-- pro m2 Energiebezugsfläche für MFH
 Fr. 40.-- pro m2 Energiebezugsfläche für nicht Wohnbauten
 Zusatzbeitrag Erstinstallation Wärmeverteilsystem für die Module M-02 bis M-07:
-Fr. 3000.—pauschal
+Fr. 3000.-- pauschal
 Anhang 12 63
 Förderbeitrag Energieberatung gemäss § 33
 IM-07: Beratungsbericht GEAK-Plus und Begehung vor Ort
@@ -1303,8 +1314,8 @@ Fr. 800.--
 
 94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27), vom 3. Juni 2020 (RRB
 Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j), vom
-22. Dezember 2020 (GS 26-36), vom 14. Dezember 2021 (GS 26-63) und vom 22. März 2022
-(GS 26-73).
+22. Dezember 2020 (GS 26-36), vom 14. Dezember 2021 (GS 26-63), vom 22. März 2022 (GS
+26-73) und vom 28. November 2023 (GS 27-24).
 2 SRSZ 420.100.
 3 Abs. 1 in der Fassung vom 3. Juni 2020; Überschrift und Abs. 2 in der Fassung vom, Abs. 3
 aufgehoben am 22. März 2022.
@@ -1320,7 +1331,7 @@ aufgehoben am 22. März 2022.
 13 Abs. 1 und 2 in der Fassung vom 22. März 2022.
 14 Neu eingefügt am 22. März 2022.
 15 Neu eingefügt am 22. März 2022.
-SRSZ 1.2.2023
+SRSZ 1.2.2024
 
 19
 
@@ -1354,16 +1365,18 @@ SRSZ 1.2.2023
 42 Abs. 2 neu eingefügt am 22. März 2022.
 43 Haupttitel in der Fassung vom 22. März 2022.
 44 Neu eingefügt am 22. März 2022.
-45 Abs. 3 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016; Abs. 2 in der Fas��
--
+45 Abs. 3 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016; Abs. 2 in der Fas-
 
 sung vom 22. Dezember 2020; Abs. 4 in der Fassung vom 22. März 2022.
-46 Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bis��
+46 Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bis-
+
 heriger Abs. 3 wird zu Abs. 4.
 47 Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 und 3 neu eingefügt am
-22. Dezember 2020.
+
+22. Dezember 2020; Abs. 3 in der Fassung vom 28. November 2023.
 48 Fassung vom 20. Dezember 2016.
 49 Abs. 3 in der Fassung vom 20. Dezember 2016; Abs. 1 und 2 in der Fassung vom 22. Dezember
+
 2020.
 50 Haupttitel in der Fassung vom 22. März 2022.
 51 Abs. 2 in der Fassung vom 3. Juni 2020.
@@ -1372,8 +1385,8 @@ heriger Abs. 3 wird zu Abs. 4.
 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar
 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619), vom 3. Juni 2020
 am 1. Juli 2020 (Abl 2020 1478), vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 4), vom
-14. Dezember 2021 am 1. Januar 2022 (Abl 2021 3396) und vom 22. März 2022 am 1. Mai
-2022 (Abl 2022 831) in Kraft getreten.
+14. Dezember 2021 am 1. Januar 2022 (Abl 2021 3396), vom 22. März 2022 am 1. Mai 2022
+(Abl 2022 831) und vom 28. November 2023 am 1. Januar 2024 (Abl 2023 2840) in Kraft getreten.
 54 Fassung vom 22. März 2022.
 55 Fassung vom 22. März 2022.
 56 Fassung vom 22. März 2022.
@@ -1382,7 +1395,7 @@ am 1. Juli 2020 (Abl 2020 1478), vom 22. Dezember 2020 am 1. Januar 2021 (Abl 20
 59 Fassung vom 22. März 2022.
 60 Aufgehoben am 22. März 2022.
 61 Aufgehoben am 22. März 2022.
-62 Fassung vom 22. Dezember 2020.
+62 Fassung vom 28. November 2023.
 63 Fassung vom 14. Dezember 2021.
 
 20
