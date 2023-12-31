@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/348"
 title: "Verordnung vom 4. Juni 2021 über Sicherheitsvorschriften für Rohrleitungsanlagen (Rohrleitungssicherheitsverordnung, RLSV)"
 short: "RLSV"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2021-348-20230701-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-348-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Sicherheitsvorschriften für Rohrleitungsanlagen
 
 (Rohrleitungssicherheitsverordnung, RLSV)
 
-vom 4. Juni 2021 (Stand am 1. Juli 2023)
+vom 4. Juni 2021 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung gilt für die Projektierung, den Bau, den Betrieb und den Unterhalt der dem RLG unterstehenden Rohrleitungsanlagen.
 
-<sup>2</sup> Für Gasleitungen, die für einen maximalen Betriebsdruck bis 5 bar erstellt werden, gelten nur die Artikel 2 und 3 Absätze 1 und 2 sowie Anhang 1.
+<sup>2</sup> Für Gasleitungen, die für einen maximalen Betriebsdruck bis 5 bar erstellt werden, gelten nur die Artikel 2, 3 Absätze 1 und 2, 39*a* sowie Anhang 1.[^3]
 
 ###### Art. 2 Begriffe
 
@@ -73,7 +73,7 @@ verordnet:
 
 ###### Art. 6 Betriebsreglement
 
-Die Betreiber von Rohrleitungsanlagen (Betreiber) müssen in einem Betriebsreglement die für die Sicherheit der Rohrleitungsanlage und ihres Betriebes notwendigen Einzelheiten gemäss Artikel 26 der Rohrleitungsverordnung vom 26. Juni 2019[^3] (RLV) regeln.
+Die Betreiber von Rohrleitungsanlagen (Betreiber) müssen in einem Betriebsreglement die für die Sicherheit der Rohrleitungsanlage und ihres Betriebes notwendigen Einzelheiten gemäss Artikel 26 der Rohrleitungsverordnung vom 26. Juni 2019[^4] (RLV) regeln.
 
 # 2. Abschnitt: Trassee
 
@@ -173,7 +173,7 @@ Für Nebenanlagen gilt der gleiche Schutzbereich wie für die dazugehörigen Lei
 
 <sup>1</sup> Hochspannungsanlagen dürfen nicht innerhalb des Schutzbereichs einer Nebenanlage liegen.
 
-<sup>2</sup> Für Rohrleitungsanlagen im Umfeld von 30 m einer Hochspannungsanlage ist ein Nachweis einzureichen, dass im Fall eines Erdschlusses keine unzulässige Beeinflussung der Rohrleitungsanlage erfolgt. Induzierte Spannungen sind auf die in der Starkstromverordnung vom 30. März 1994[^4] vorgegebenen Werte zu reduzieren.
+<sup>2</sup> Für Rohrleitungsanlagen im Umfeld von 30 m einer Hochspannungsanlage ist ein Nachweis einzureichen, dass im Fall eines Erdschlusses keine unzulässige Beeinflussung der Rohrleitungsanlage erfolgt. Induzierte Spannungen sind auf die in der Starkstromverordnung vom 30. März 1994[^5] vorgegebenen Werte zu reduzieren.
 
 # 4. Abschnitt: Rohrleitungen
 
@@ -314,7 +314,7 @@ Absperrorgane sind in folgenden Fällen vorzusehen und wie folgt zu platzieren:
 
 <sup>2</sup> Bei Bedarf können Belüftungsstutzen eingebaut werden. Sie dürfen nur für die Spülung und die Inertisierung einer drucklosen Leitung verwendet werden.
 
-# 7. Abschnitt: Überwachung
+# 7. Abschnitt: Überwachung und Schutz vor Cyberbedrohungen[^6]
 
 ###### Art. 35 Leitwarte
 
@@ -352,6 +352,14 @@ Absperrorgane sind in folgenden Fällen vorzusehen und wie folgt zu platzieren:
 
 <sup>3</sup> Sie sind gegen störende äussere Beeinflussung so abzuschirmen, dass die Sicherheit und die Steuerbarkeit der Rohrleitungsanlage nicht beeinträchtigt werden.
 
+###### Art. 39a[^7] Schutz vor Cyberbedrohungen
+
+<sup>1</sup> Die Betreiber treffen Massnahmen für einen angemessenen Schutz ihrer Rohrleitungsanlagen vor Cyberbedrohungen.
+
+<sup>2</sup> Sie erarbeiten gemeinsam Richtlinien über die Cybersicherheit. Dabei konsultieren sie das BFE, die Kantone und die interessierten Kreise.
+
+<sup>3</sup> Sie veröffentlichen die Richtlinien über eine frei zugängliche Adresse im Internet. Die Richtlinien sind kostenlos abrufbar.
+
 # 8. Abschnitt: Bau
 
 ###### Art. 40 Einbetten der Rohrleitung
@@ -370,7 +378,7 @@ Absperrorgane sind in folgenden Fällen vorzusehen und wie folgt zu platzieren:
 
 <sup>2</sup> Die Rohrleitung ist gegen Auftrieb zu sichern.
 
-<sup>3</sup> Die Leitung muss für Instandhaltungsarbeiten (Art. 7 Abs. 3 RLV[^5]) zugänglich sein.
+<sup>3</sup> Die Leitung muss für Instandhaltungsarbeiten (Art. 7 Abs. 3 RLV[^8]) zugänglich sein.
 
 <sup>4</sup> Rohrleitungsabschnitte, die nicht kathodisch geschützt werden können, müssen so verlegt werden, dass sie auf Korrosionsschäden kontrolliert werden können.
 
@@ -384,9 +392,13 @@ Absperrorgane sind in folgenden Fällen vorzusehen und wie folgt zu platzieren:
 
 <sup>4</sup> Die Markierungssignale sind als orangefarbige Flugmarkierungen auszuführen.
 
-###### Art. 43 Einmessen der Rohrleitungsanlage
+###### Art. 43[^9] Einmessen der Rohrleitungsanlage
 
-Die Rohrleitungsanlage ist durch Vermessungsfachleute in Landeskoordinaten einzumessen sowie im Grundbuch und in den Daten der amtlichen Vermessung einzutragen.
+Die Rohrleitungsanlage ist vor der Betriebsaufnahme durch qualifizierte Vermessungsfachleute einzumessen. Das BFE gibt das Datenmodell vor.
+
+###### Art. 43a[^10] Anmerkung im Grundbuch
+
+Rohrleitungsanlagen sind im Grundbuch anzumerken.
 
 ###### Art. 44 Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 
@@ -397,6 +409,8 @@ Die Schutzbereiche von Rohrleitungen und Nebenanlagen gemäss Artikel 16 sind im
 <sup>1</sup> Die Betriebsinhaber dokumentieren ihre Rohrleitungsanlagen in Form von Geodaten und stellen diese dem BFE zu.
 
 <sup>2</sup> Das BFE erstellt eine Gesamtsicht; diese ist öffentlich zugänglich.
+
+<sup>3</sup> Vorbehalten bleibt die Aufnahme der Daten einzelner Bestandteile von Rohrleitungsanlagen in die amtliche Vermessung.[^11]
 
 ###### Art. 46 Bau- und Prüfverfahren
 
@@ -460,7 +474,7 @@ Die Schutzbereiche von Rohrleitungen und Nebenanlagen gemäss Artikel 16 sind im
 
 ###### Art. 53 Gravitative Naturgefahren
 
-<sup>1</sup> Die Dokumentation gemäss Artikel 10 Buchstabe g RLV[^6] ist regelmässig und der Situation angepasst nachzuführen.
+<sup>1</sup> Die Dokumentation gemäss Artikel 10 Buchstabe g RLV[^12] ist regelmässig und der Situation angepasst nachzuführen.
 
 <sup>2</sup> Die Massnahmen sind mit dem ERI abzusprechen.
 
@@ -474,7 +488,7 @@ Die Schutzbereiche von Rohrleitungen und Nebenanlagen gemäss Artikel 16 sind im
 
 ###### Art. 55 Änderungen und Instandhaltungsarbeiten an der Rohrleitung
 
-<sup>1</sup> Für Änderungen und Instandhaltungsarbeiten an der Rohrleitungsanlage (Art. 7 Abs. 1 und 3 RLV[^7]) gelten die gleichen technischen Anforderungen wie für den Bau der Rohrleitungsanlage.
+<sup>1</sup> Für Änderungen und Instandhaltungsarbeiten an der Rohrleitungsanlage (Art. 7 Abs. 1 und 3 RLV[^13]) gelten die gleichen technischen Anforderungen wie für den Bau der Rohrleitungsanlage.
 
 <sup>2</sup> Instandhaltungsarbeiten dürfen den Sicherheitsgrad der Rohrleitung nicht vermindern.
 
@@ -558,13 +572,13 @@ Gemäss Artikel 45 RLG wird bestraft, wer:
 - a. einer Vorschrift dieser Verordnung oder einer anerkannten Regel der Technik zuwiderhandelt und dadurch einen Zustand schafft, der geeignet ist, Leben oder Gesundheit von Personen, fremde Sachen von erheblichem Wert oder andere wichtige Rechtsgüter zu gefährden;
 - b. unbefugte Handlungen an einer Rohrleitungsanlage vornimmt.
 
-<sup>2</sup> Das Bundesgesetz vom 22. März 1974[^8] über das Verwaltungsstrafrecht ist anwendbar. Verfolgende und beurteilende Behörde ist das BFE.
+<sup>2</sup> Das Bundesgesetz vom 22. März 1974[^14] über das Verwaltungsstrafrecht ist anwendbar. Verfolgende und beurteilende Behörde ist das BFE.
 
 # 12. Abschnitt: Schlussbestimmungen
 
 ###### Art. 67 Aufhebung eines anderen Erlasses
 
-Die Rohrleitungssicherheitsverordnung vom 4. April 2007[^9] wird aufgehoben.
+Die Rohrleitungssicherheitsverordnung vom 4. April 2007[^15] wird aufgehoben.
 
 ###### Art. 68 Änderung anderer Erlasse
 
@@ -596,12 +610,12 @@ Als Regeln der Technik gelten insbesondere:
 
 - 1.
   für Ölleitungen und für Gasleitungen mit einem maximal zulässigen Betriebsdruck grösser als 5 bar:
-  - 1.1 die Richtlinie des ERI für Planung, Bau und Betrieb von Rohrleitungsanlagen über 5 bar, Revision 3.0 vom 1. Oktober 2022[^10];
+  - 1.1 die Richtlinie des ERI für Planung, Bau und Betrieb von Rohrleitungsanlagen über 5 bar, Revision 3.0 vom 1. Oktober 2022[^16];
 - 2.
   für alle Stahlrohrleitungen für Öl und Gas:
-  - 2.1 die Weisung Nr. 507 des Eidgenössischen Starkstrominspektorats (ESTI)[^11], «Elektrische Schutzmassnahmen an Rohrleitungsanlagen» (WeR), Version 0113 vom Januar 2013,
+  - 2.1 die Weisung Nr. 507 des Eidgenössischen Starkstrominspektorats (ESTI)[^17], «Elektrische Schutzmassnahmen an Rohrleitungsanlagen» (WeR), Version 0113 vom Januar 2013,
   - 2.2
-    die folgenden Richtlinien der Schweizerischen Gesellschaft für Korrosionsschutz[^12]:
+    die folgenden Richtlinien der Schweizerischen Gesellschaft für Korrosionsschutz[^18]:
     - 2.2.1 Richtlinie C1 für Projektierung, Ausführung und Betrieb des kathodischen Schutzes von Rohrleitungen, Ausgabe 2015
     - 2.2.2 Richtlinie C2 zum Korrosionsschutz von erdverlegten metallischen Anlagen, Ausgabe 1993
     - 2.2.3 Richtlinie C3 zum Schutz gegen Korrosion durch Streuströme von Gleichstromanlagen, Ausgabe 2022
@@ -610,7 +624,7 @@ Als Regeln der Technik gelten insbesondere:
 - 3.
   für Gasleitungen mit einem maximal zulässigen Betriebsdruck bis und mit 5 bar:
   - 3.1
-    die folgenden Richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches:[^13]
+    die folgenden Richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches:[^19]
     - 3.1.1 G2: Rohrleitungen vom Juni 2019
     - 3.1.2 G7: Gasdruckregelanlagen vom September 2015
     - 3.1.3 G11: Odorierung vom April 2006
@@ -627,19 +641,25 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^14]
+…[^20]
 
 [^1]: SR 746.1
 [^2]: SR 814.01
-[^3]: SR 746.11
-[^4]: SR 734.2
-[^5]: SR 746.11
-[^6]: SR 746.11
-[^7]: SR 746.11
-[^8]: SR 313.0
-[^9]: [AS 2007 1823; 2008 2745 Anhang Ziff. 5; 2019 2205 Anhang Ziff. 1]
-[^10]: Die Richtlinie kann kostenlos beim Eidgenössischen Rohrleitungsinspektorat, Richtistrasse 15, 8304 Wallisellen, im Internet unter www.svti.ch > Eidg. Rohrleitungsinspektorat > Gültige Vorschriften oder per E-Mail an eri@svti.ch bestellt werden.
-[^11]: Die Weisung kann kostenlos beim Eidgenössischen Starkstrominspektorat, Luppmenstrasse 1, 8320 Fehraltorf, im Internet unter www.esti.admin.ch > dokumentation > ESTI-Weisungen oder per E-Mail an info@esti.admin.ch bestellt werden.
-[^12]: Die Richtlinien können gegen Bezahlung bei der Schweizerischen Gesellschaft für Korrosionsschutz, Technoparkstrasse 1, 8005 Zürich, im Internet unter www.sgk.ch > Richtlinien oder per E-Mail an sgk@sgk.ch bestellt werden.
-[^13]: Die Richtlinien können gegen Bezahlung beim Schweizerischen Verein des Gas- und Wasserfaches, Grütlistrasse 44, 8002 Zürich, oder im Internet unter www.svgw.ch > Regelwerk > Suchfenster: «Gas» eingeben oder per E-Mail an info@svgw.ch bestellt werden.
-[^14]: Die Änderungen können unter AS 2021 348 konsultiert werden.
+[^3]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 768).
+[^4]: SR 746.11
+[^5]: SR 734.2
+[^6]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 768).
+[^7]: Eingefügt durch Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 768).
+[^8]: SR 746.11
+[^9]: Fassung gemäss Anhang Ziff. 15 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^10]: Eingefügt durch Anhang Ziff. 15 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^11]: Eingefügt durch Anhang Ziff. 15 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^12]: SR 746.11
+[^13]: SR 746.11
+[^14]: SR 313.0
+[^15]: [AS 2007 1823; 2008 2745 Anhang Ziff. 5; 2019 2205 Anhang Ziff. 1]
+[^16]: Die Richtlinie kann kostenlos beim Eidgenössischen Rohrleitungsinspektorat, Richtistrasse 15, 8304 Wallisellen, im Internet unter www.svti.ch > Eidg. Rohrleitungsinspektorat > Gültige Vorschriften oder per E-Mail an eri@svti.ch bestellt werden.
+[^17]: Die Weisung kann kostenlos beim Eidgenössischen Starkstrominspektorat, Luppmenstrasse 1, 8320 Fehraltorf, im Internet unter www.esti.admin.ch > dokumentation > ESTI-Weisungen oder per E-Mail an info@esti.admin.ch bestellt werden.
+[^18]: Die Richtlinien können gegen Bezahlung bei der Schweizerischen Gesellschaft für Korrosionsschutz, Technoparkstrasse 1, 8005 Zürich, im Internet unter www.sgk.ch > Richtlinien oder per E-Mail an sgk@sgk.ch bestellt werden.
+[^19]: Die Richtlinien können gegen Bezahlung beim Schweizerischen Verein des Gas- und Wasserfaches, Grütlistrasse 44, 8002 Zürich, oder im Internet unter www.svgw.ch > Regelwerk > Suchfenster: «Gas» eingeben oder per E-Mail an info@svgw.ch bestellt werden.
+[^20]: Die Änderungen können unter AS 2021 348 konsultiert werden.
