@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Loi fédérale du 17 décembre 2004 sur la surveillance des entreprises d'assurance (Loi sur la surveillance des assurances, LSA)"
 short: "LSA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-734-20230101-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-734-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la surveillance des entreprises d’assurance<sup>[^1]<
 
 (Loi sur la surveillance des assurances, LSA)
 
-du 17 décembre 2004 (Etat le 1<sup>er</sup> janvier 2023)
+du 17 décembre 2004 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -26,11 +26,13 @@ arrête:
 
 # Chapitre 1 Objet, but et champ d’application
 
+## Section 1 Dispositions générales[^4]
+
 ###### Art. 1 Objet et but
 
 <sup>1</sup> La présente loi réglemente la surveillance des entreprises d’assurance et des intermédiaires d’assurance par la Confédération.
 
-<sup>2</sup> Elle a notamment pour but de protéger les assurés contre les risques d’insolvabilité des entreprises d’assurance et contre les abus.
+<sup>2</sup> Elle a notamment pour but de protéger les assurés contre les risques d’insolvabilité des entreprises d’assurance et contre les abus, proportionnellement à la vulnérabilité des assurés.[^5]
 
 ###### Art. 2 Champ d’application
 
@@ -38,44 +40,96 @@ arrête:
 
 Sont soumis à la surveillance au sens de la présente loi:
 
-- a. les entreprises d’assurance suisses qui exercent une activité en matière d’assurance directe ou de réassurance;
+- a.[^6] les entreprises d’assurance ayant leur siège en Suisse;
 - b. les entreprises d’assurance ayant leur siège social à l’étranger, pour leur activité en matière d’assurance en Suisse ou à partir de la Suisse, sous réserve de dispositions contraires de traités internationaux;
 - c. les intermédiaires d’assurance;
-- d. les groupes d’assurance et les conglomérats d’assurance.
+- d. les groupes d’assurance et les conglomérats d’assurance;
+- e.[^7] les entités ad hoc d’assurance ayant leur siège en Suisse.
 
 <sup>2</sup>
 
-Sont exceptés de la surveillance au sens de la présente loi:
+Ne sont pas soumis à la surveillance au sens de la présente loi:[^8]
 
 - a. les entreprises d’assurance ayant leur siège social à l’étranger qui ne pratiquent en Suisse que la réassurance;
 - b. les entreprises d’assurance dont l’activité en matière d’assurance est soumise à une surveillance particulière en vertu du droit fédéral, dans la mesure de la surveillance exercée sur cette activité; sont réputées telles notamment les institutions de prévoyance inscrites au registre de la prévoyance professionnelle;
+- b<sup>bis</sup>.[^9] les entreprises d’assurance contre les risques à l’exportation étrangères appartenant à l’État ou bénéficiant d’une garantie de l’État;
 - c. les intermédiaires d’assurance qui ont un lien de dépendance avec un preneur d’assurance, pour autant qu’ils ne représentent que les intérêts de ce preneur d’assurance et des sociétés qu’il domine;
-- d.[^4]
+- d.[^10]
   les sociétés coopératives d’assurance existant au 1<sup>er</sup> janvier 1993:
   - 1. qui ont leur siège en Suisse,
   - 2. qui sont étroitement liées à une association ou à une fédération dont le but principal n’est pas l’activité d’assurance,
   - 3. dont le volume annuel de primes brutes n’a jamais dépassé 3 millions de francs depuis le 1<sup>er</sup> janvier 1993,
   - 4. dont l’activité se limite au territoire de la Suisse depuis le 1<sup>er</sup> janvier 1993,
   - 5. qui assurent uniquement des membres de l’association ou de la fédération avec laquelle elles sont étroitement liées, et
-  - 6. dont les assurés sont identiques aux membres de la société coopérative d’assurance ayant le droit de vote et peuvent décider eux-mêmes des prestations et des primes d’assurance du fait de leur qualité de membre.
+  - 6. dont les assurés sont identiques aux membres de la société coopérative d’assurance ayant le droit de vote et peuvent décider eux-mêmes des prestations et des primes d’assurance du fait de leur qualité de membre;
+- e.[^11]
+  les associations, les fédérations, les sociétés coopératives et les fondations qui concluent avec leurs membres, associés ou bénéficiaires des contrats portant sur des opérations de garantie, en particulier des cautionnements ou des garanties, pour autant que:
+  - 1. leur champ territorial d’activité se limite au territoire suisse, et que
+  - 2. les gains réalisés soient attribués aux partenaires contractuels concernés;
+- f.[^12] les intermédiaires d’assurance qui proposent des assurances de faible importance et en complément à un produit ou à un service.
 
-<sup>3</sup> Lorsque des circonstances particulières le justifient, l’Autorité fédérale de surveillance des marchés financiers (FINMA) peut libérer de la surveillance une entreprise d’assurance pour laquelle l’activité d’assurance est de faible importance économique ou ne touche qu’un cercle restreint d’assurés.[^5]
+<sup>3</sup> …[^13]
 
-<sup>4</sup> Le Conseil fédéral définit l’activité en Suisse en matière d’assurance.
+<sup>4</sup>
+
+Le Conseil fédéral définit:
+
+- a. l’activité d’assurance en Suisse;
+- b. l’étendue de la surveillance des entreprises d’assurance ayant leur siège à l’étranger pour l’activité d’assurance qu’elles exercent à partir de la Suisse;
+- c. les critères déterminant les exceptions visées à l’al. 2, let. f.[^14]
+
+<sup>5</sup>
+
+Il peut:
+
+- a. dans la mesure où cela est nécessaire à la mise en oeuvre de normes internationales reconnues, assujettir à la surveillance les succursales d’entreprises d’assurance étrangères qui exercent exclusivement une activité de réassurance en Suisse ou à partir de la Suisse; si une société de réassurance étrangère fait l’objet d’une surveillance adéquate à l’étranger, une surveillance allégée est appliquée à sa succursale suisse;
+- b.
+  prévoir de libérer totalement ou partiellement les entreprises d’assurance de la surveillance, notamment pour garantir la pérennité de la place financière suisse, et assortir cette libération de conditions concernant, en particulier, le siège de l’entreprise, les garanties et les obligations d’information, en tenant compte notamment:
+  - 1. du modèle économique,
+  - 2. de la faible importance économique et des faibles risques que le produit d’assurance comporte pour les preneurs d’assurance concernés,
+  - 3. du volume d’affaires,
+  - 4. du cercle des assurés.[^15]
+
+###### Art. 2a[^16] Sociétés mères d’un groupe ou d’un conglomérat et sociétés significatives d’un groupe ou d’un conglomérat
+
+<sup>1</sup>
+
+Pour autant qu’elles ne relèvent pas de la compétence de l’Autorité fédérale de surveillance des marchés financiers (FINMA) en matière de prescription de mesures protectrices, de mesures en cas de risque d’insolvabilité ou de mesures en cas de faillite assurantielle, dans le cadre de la surveillance individuelle de l’entreprise, sont soumises aux art. 51 à 54*j* de la présente loi:
+
+- a. les sociétés mères d’un groupe ou d’un conglomérat domiciliées en Suisse;
+- b. les sociétés du groupe ou du conglomérat qui ont leur siège en Suisse et qui remplissent des fonctions importantes pour les activités soumises à autorisation (sociétés significatives du groupe ou du conglomérat), indépendamment de l’existence d’une surveillance du groupe ou du conglomérat.
+
+<sup>2</sup> Le Conseil fédéral fixe les critères d’évaluation du caractère significatif.
+
+<sup>3</sup> La FINMA désigne les sociétés significatives du groupe ou du conglomérat et tient un répertoire de ces sociétés. Celui-ci est accessible au public.
+
+###### Art. 2b[^17] Risques transversaux
+
+Afin de garantir le respect des normes internationales, la FINMA peut collecter des données auprès des entreprises d’assurance ainsi que des groupes d’assurance et des conglomérats d’assurance, analyser ces données et les utiliser à des fins de surveillance, de sorte qu’elle puisse, dans le cadre de l’analyse de la stabilité financière, identifier les risques qui peuvent avoir des conséquences matérielles sur le marché financier.
+
+## Section 2[^18] Obligations des entreprises et des personnes libérées de la surveillance
+
+###### Art. 2c
+
+<sup>1</sup> Avant de conclure des contrats d’assurance, les entreprises visées à l’art. 2, al. 2, let. d, et 5, signalent aux preneurs d’assurance qu’elles sont libérées de la surveillance.
+
+<sup>2</sup> Avant de conclure un contrat portant sur des opérations de garantie, les personnes visées à l’art. 2, al. 2, let. e, informent les membres, associés ou bénéficiaires concernés qu’elles sont libérées de la surveillance.
+
+<sup>3</sup> Une entreprise d’assurance soumise à surveillance qui remplit les conditions régissant la libération de la surveillance ne peut en être libérée qu’après avoir accordé à tous les preneurs d’assurance le droit de résilier le contrat. Les primes déjà payées pour la période suivant la résiliation doivent être remboursées dans leur intégralité.
 
 # Chapitre 2 Accès à l’activité d’assurance
 
-## Section 1 Agrément
+## Section 1 Autorisation[^19]
 
-###### Art. 3 Agrément obligatoire
+###### Art. 3 Autorisation obligatoire
 
-<sup>1</sup> Toute entreprise d’assurance au sens de l’art. 2, al. 1, let. a et b, qui est soumise à la surveillance (entreprise d’assurance) doit avoir obtenu un agrément de la FINMA[^6] pour exercer son activité d’assurance.
+<sup>1</sup> Toute entreprise d’assurance au sens de l’art. 2, al. 1, let. a et b, qui est soumise à la surveillance (entreprise d’assurance) doit avoir obtenu une autorisation de la FINMA[^20] pour exercer son activité d’assurance.
 
-<sup>2</sup> Un agrément doit également être obtenu lors de fusions, scissions et transformations d’entreprises d’assurance.
+<sup>2</sup> Une autorisation doit également être obtenue lors de fusions, scissions et transformations d’entreprises d’assurance.
 
-###### Art. 4 Demande d’agrément et plan d’exploitation
+###### Art. 4 Demande d’autorisation et plan d’exploitation
 
-<sup>1</sup> Une entreprise d’assurance au sens de l’art. 2, al. 1, let. a et b, qui désire obtenir un agrément pour accéder à l’activité d’assurance doit présenter à la FINMA une demande accompagnée d’un plan d’exploitation.
+<sup>1</sup> Une entreprise d’assurance au sens de l’art. 2, al. 1, let. a et b, qui désire obtenir une autorisation pour accéder à l’activité d’assurance doit présenter à la FINMA une demande accompagnée d’un plan d’exploitation.
 
 <sup>2</sup>
 
@@ -83,48 +137,52 @@ Le plan d’exploitation doit contenir les informations et documents suivants:
 
 - a. les statuts;
 - b. l’organisation et le champ territorial d’activité de l’entreprise d’assurance, le cas échéant du groupe d’assurance ou du conglomérat d’assurance dont l’entreprise d’assurance fait partie;
-- c. en cas d’activité d’assurance à l’étranger, l’agrément délivré par l’autorité de surveillance étrangère compétente ou une attestation équivalente;
+- c. en cas d’activité d’assurance à l’étranger, l’autorisation délivrée par l’autorité de surveillance étrangère compétente ou une attestation équivalente;
 - d. des indications relatives à la dotation financière et à la constitution des réserves;
 - e. les comptes annuels des trois derniers exercices ou, pour une nouvelle entreprise d’assurance, le bilan d’ouverture;
 - f. l’identité des personnes qui détiennent, directement ou indirectement, au moins 10 % du capital ou des droits de vote, ou qui d’une autre manière peuvent exercer une influence déterminante sur la gestion de l’entreprise d’assurance;
 - g. l’identité des personnes chargées de la haute direction, de la surveillance, du contrôle et de la gestion ou, pour les entreprises d’assurance étrangères, du mandataire général;
 - h. l’identité de l’actuaire responsable;
-- i.[^7] ...
+- i.[^21] …
 - j. les contrats et autres ententes par lesquels l’entreprise d’assurance veut déléguer des fonctions importantes à des tiers;
-- k. les branches d’assurance que l’entreprise prévoit d’exploiter et la nature des risques qu’elle se propose de couvrir;
+- k.[^22]
+  les branches d’assurance dans lesquelles l’entreprise prévoit d’opérer, la nature des risques qu’elle se propose de couvrir et, si elle souhaite bénéficier des allégements prévus en matière de surveillance, l’information, pour chaque branche d’assurance, selon laquelle l’affaire doit être conclue:
+  - 1. avec des preneurs d’assurance professionnels au sens de l’art. 30*a*, al. 2,
+  - 2. dans le cadre d’une activité d’assurance directe ou de réassurance interne au groupe au sens de l’art. 30*d*, al. 2, ou
+  - 3. avec des preneurs d’assurance non professionnels;
 - l. le cas échéant, la déclaration concernant l’adhésion au Bureau national d’assurance et au Fonds national de garantie;
-- m. les moyens dont dispose l’entreprise pour faire face à ses engagements, lorsqu’un agrément est requis pour la branche «Assistance»;
+- m. les moyens dont dispose l’entreprise pour faire face à ses engagements, lorsqu’une autorisation est requise pour la branche «Assistance»;
 - n. le plan de réassurance ainsi que, pour la réassurance active, le plan de rétrocession;
 - o. la prévision des coûts de développement de l’entreprise d’assurance;
 - p. les bilans et les comptes de profits et pertes prévisionnels, pour les trois premiers exercices annuels;
 - q. les moyens de recensement, de limitation et de contrôle des risques;
 - r. les tarifs et les conditions générales appliqués en Suisse pour l’assurance de l’ensemble des risques dans la prévoyance professionnelle et dans l’assurance-maladie complémentaire à l’assurance-maladie sociale.
 
-<sup>3</sup> Lorsque l’entreprise d’assurance a déjà obtenu un agrément pour d’autres branches d’assurance, les informations et documents mentionnés à l’al. 2, let. a à l, ne doivent être inclus dans les demandes d’agréments ultérieures que s’il est prévu qu’ils subissent des modifications par rapport à ceux qui ont déjà été approuvés.
+<sup>3</sup> Lorsque l’entreprise d’assurance a déjà obtenu une autorisation pour d’autres branches d’assurance, les informations et documents mentionnés à l’al. 2, let. a à l, ne doivent être inclus dans les demandes d’autorisations ultérieures que s’il est prévu qu’ils subissent des modifications par rapport à ceux qui ont déjà été approuvés.
 
-<sup>4</sup> La FINMA peut requérir les autres informations et documents qui lui sont nécessaires pour statuer sur la demande d’agrément.
+<sup>4</sup> La FINMA peut requérir les autres informations et documents qui lui sont nécessaires pour statuer sur la demande d’autorisation.
 
 ###### Art. 5 Modification du plan d’exploitation
 
-<sup>1</sup> Les modifications des parties du plan d’exploitation mentionnées à l’art. 4, al. 2, let. a, h, k et r, doivent être approuvées par la FINMA avant leur réalisation. Doivent également être approuvées les modifications du plan d’exploitation résultant de fusions, de scissions et de transformations d’entreprises d’assurance.[^8]
+<sup>1</sup> Les modifications des parties du plan d’exploitation mentionnées à l’art. 4, al. 2, let. a, h, k et r, doivent être approuvées par la FINMA avant leur réalisation. Doivent également être approuvées les modifications du plan d’exploitation résultant de fusions, de scissions et de transformations d’entreprises d’assurance.[^23]
 
 <sup>2</sup> Les modifications des parties du plan d’exploitation mentionnées à l’art. 4, al. 2, let. b, c, d, f, g, j, l, m, n et q, doivent être communiquées à la FINMA; elles sont considérées comme étant approuvées si la FINMA n’engage pas une procédure d’examen dans un délai de quatre semaines.
 
-###### Art. 6 Octroi de l’agrément
+###### Art. 6 Octroi de l’autorisation
 
-<sup>1</sup> L’agrément est accordé si les exigences légales sont remplies et si les intérêts des assurés sont sauvegardés.
+<sup>1</sup> L’autorisation est accordée si les exigences légales sont remplies et si les intérêts des assurés sont sauvegardés.
 
-<sup>2</sup> Si l’entreprise d’assurance fait partie d’un groupe d’assurance ou d’un conglomérat d’assurance étrangers, l’octroi de l’agrément peut être subordonné à l’existence d’une surveillance consolidée adéquate exercée par une autorité étrangère de surveillance des marchés financiers.[^9]
+<sup>2</sup> Si l’entreprise d’assurance fait partie d’un groupe d’assurance ou d’un conglomérat d’assurance étrangers, l’octroi de l’autorisation peut être subordonné à l’existence d’une surveillance consolidée adéquate exercée par une autorité étrangère de surveillance des marchés financiers.[^24]
 
-<sup>3</sup> L’agrément est accordé pour une ou plusieurs branches d’assurance. Il permet aussi d’exploiter des affaires de réassurance dans ces branches. Le Conseil fédéral désigne les branches d’assurance.
+<sup>3</sup> L’autorisation est accordée pour une ou plusieurs branches d’assurance. Elle permet aussi d’exploiter des affaires de réassurance dans ces branches. Le Conseil fédéral désigne les branches d’assurance.
 
-<sup>4</sup> La FINMA publie les agréments accordés.
+<sup>4</sup> La FINMA publie les autorisations accordées.
 
 ## Section 2 Conditions
 
 ###### Art. 7 Forme juridique
 
-L’entreprise d’assurance doit être constituée en société anonyme ou en société coopérative.
+L’entreprise d’assurance doit être constituée en société anonyme ou en société coopérative. Le groupement d’assureurs dénommé Lloyd’s conformément à l’art. 15*a* est réservé.[^25]
 
 ###### Art. 8 Capital minimum
 
@@ -134,13 +192,39 @@ L’entreprise d’assurance doit être constituée en société anonyme ou en s
 
 <sup>3</sup> La FINMA fixe dans chaque cas le capital exigé.
 
-###### Art. 9 Fonds propres
+###### Art. 9[^26] Solvabilité
 
-<sup>1</sup> L’entreprise d’assurance doit disposer d’un patrimoine suffisant et libre de tout engagement prévisible, relatif à l’ensemble de son activité (marge de solvabilité).
+<sup>1</sup> La solvabilité de l’entreprise d’assurance doit être suffisante.
 
-<sup>2</sup> Pour calculer la marge de solvabilité, il est tenu compte des risques auxquels l’entreprise d’assurance est exposée, des branches d’assurance exploitées, du volume des affaires, du champ territorial d’activité et des principes reconnus au plan international.
+<sup>2</sup> La solvabilité est suffisante lorsque le capital porteur de risque est au moins équivalent au capital cible.
 
-<sup>3</sup> Le Conseil fédéral édicte des dispositions concernant les fonds propres pouvant être pris en compte. La FINMA édicte des dispositions concernant le calcul de la marge de solvabilité et son niveau minimal.
+###### Art. 9a[^27] Capital porteur de risque et capital cible
+
+<sup>1</sup> Le capital porteur de risque et le capital cible sont calculés sur la base d’un bilan global qui inclut toutes les positions pertinentes et qui est établi sur une base conforme au marché.
+
+<sup>2</sup> Le capital porteur de risque correspond aux fonds destinés à absorber les pertes.
+
+<sup>3</sup> Pour calculer le capital cible, il y a lieu de quantifier les risques auxquels l’entreprise d’assurance est exposée. Sont déterminants les risques d’assurance, les risques de marché et les risques de crédit.
+
+<sup>4</sup> Lors du calcul du capital cible, les variations de valeur des actifs et des capitaux de tiers doivent être prises en compte de manière globale.
+
+###### Art. 9b[^28] Autres prescriptions relatives à la solvabilité
+
+<sup>1</sup>
+
+Le Conseil fédéral édicte des prescriptions relatives à la solvabilité. En tenant compte des principes reconnus sur le plan international, il définit en particulier:
+
+- a. le niveau de protection contre les risques d’insolvabilité que l’entreprise d’assurance doit garantir à ses assurés par sa solvabilité;
+- b. le capital porteur de risque, le capital cible et le calcul de ces capitaux, ainsi que les exigences auxquelles les modèles à utiliser doivent satisfaire;
+- c. les seuils au-dessous desquels la FINMA peut prendre les mesures prévues à l’art. 51.
+
+<sup>2</sup> Il peut déclarer déterminantes des catégories de risques autres que celles qui sont mentionnées à l’art. 9*a*, al. 3. La FINMA peut en outre ordonner la prise en compte d’autres catégories de risques pour une entreprise d’assurance particulière.
+
+<sup>3</sup> Le Conseil fédéral peut charger la FINMA de fixer les modalités techniques.
+
+###### Art. 9c[^29] Normes internationales complémentaires en matière de capital assuré
+
+Afin de garantir le respect des normes internationales en matière de capital, le Conseil fédéral peut compléter ou remplacer les prescriptions sur la solvabilité fixées aux art. 9 à 9*b* par d’autres systèmes d’exigences en matière de capital, notamment pour les groupes et les conglomérats d’assurance actifs au plan international.
 
 ###### Art. 10 Fonds d’organisation
 
@@ -150,11 +234,16 @@ L’entreprise d’assurance doit être constituée en société anonyme ou en s
 
 <sup>3</sup> La FINMA fixe dans chaque cas le montant du fonds d’organisation.
 
-###### Art. 11 But de l’entreprise
+###### Art. 11[^30] Activités exercées en sus des activités d’assurance
 
-<sup>1</sup> Une entreprise d’assurance ne peut exercer, outre les activités d’assurance, que des activités qui sont en rapport direct avec celles-ci.
+<sup>1</sup>
 
-<sup>2</sup> La FINMA peut autoriser l’exercice d’autres activités lorsque celles-ci ne sont pas préjudiciables aux intérêts des assurés.
+En sus des activités d’assurance, les entreprises d’assurance peuvent:
+
+- a. exercer des activités en rapport avec les activités d’assurance;
+- b. moyennant l’autorisation de la FINMA, exercer des activités qui ne sont pas en rapport avec les activités d’assurance.
+
+<sup>2</sup> Le Conseil fédéral fixe les modalités en tenant compte notamment des risques que les activités concernées comportent pour l’entreprise d’assurance et les preneurs d’assurance.
 
 ###### Art. 12 Exploitation conjointe de l’assurance sur la vie et d’autres branches d’assurance
 
@@ -162,38 +251,62 @@ Les entreprises d’assurance qui pratiquent l’assurance directe sur la vie ne
 
 ###### Art. 13 Adhésion au Bureau national d’assurance et au Fonds national de garantie
 
-L’entreprise qui entend exploiter la branche de l’assurance-responsabilité civile pour véhicules automobiles doit adhérer au Bureau national d’assurance et au Fonds national de garantie selon les art. 74 et 76 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^10].
+L’entreprise qui entend exploiter la branche de l’assurance-responsabilité civile pour véhicules automobiles doit adhérer au Bureau national d’assurance et au Fonds national de garantie selon les art. 74 et 76 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^31].
 
-###### Art. 14 Garantie d’une activité irréprochable
+###### Art. 14[^32] Garantie d’une activité irréprochable
 
 <sup>1</sup>
 
-L’entreprise d’assurance et les personnes suivantes doivent offrir la garantie d’une activité irréprochable:[^11]
+Les entreprises d’assurance et les personnes suivantes doivent présenter toutes les garanties d’une activité irréprochable:
 
 - a. les personnes chargées de la haute direction, de la surveillance, du contrôle et de la gestion;
 - b. pour les entreprises d’assurance étrangères, le mandataire général.
 
-<sup>1bis</sup> Les personnes mentionnées à l’al. 1 doivent en outre jouir d’une bonne réputation.[^12]
+<sup>2</sup> Les personnes visées à l’al. 1 doivent en outre jouir d’une bonne réputation.
 
-<sup>2</sup> Le Conseil fédéral fixe les qualifications professionnelles requises des personnes mentionnées à l’al. 1.
+<sup>3</sup> Les détenteurs d’une participation qualifiée dans une entreprise d’assurance visés à l’art. 4, al. 2, let. f, doivent également jouir d’une bonne réputation et garantir que leur influence ne soit pas exercée au détriment d’une gestion saine et prudente de l’entreprise.
 
-<sup>3</sup> L’al. 1 est applicable par analogie en cas de délégation de fonctions importantes de l’entreprise d’assurance à d’autres personnes.
+<sup>4</sup> Le Conseil fédéral définit les qualifications professionnelles dont les personnes visées à l’al. 1 doivent disposer.
+
+<sup>5</sup> Les al. 1 et 2 s’appliquent par analogie en cas de délégation de fonctions importantes de l’entreprise d’assurance à d’autres personnes.
+
+###### Art. 14a[^33] Prévention des conflits d’intérêts
+
+<sup>1</sup> Les entreprises d’assurance prennent des mesures organisationnelles adéquates pour prévenir les conflits d’intérêts qui pourraient survenir lors de la fourniture de services d’assurance ou pour exclure les désavantages qui pourraient résulter de ces conflits pour les preneurs d’assurance.
+
+<sup>2</sup> Si un désavantage pour les preneurs d’assurance ne peut être exclu, il doit leur être communiqué avant la conclusion du contrat d’assurance.
+
+<sup>3</sup> Le Conseil fédéral peut fixer les modalités; il peut définir en particulier les comportements qui sont proscrits dans tous les cas en raison de conflits d’intérêts.
 
 ## Section 3 Conditions complémentaires pour les entreprises d’assurance étrangères
 
-###### Art. 15
+###### Art. 15[^34] Généralités
 
 <sup>1</sup>
 
-L’entreprise étrangère qui entend exercer une activité d’assurance en Suisse doit en outre:
+Outre les conditions prévues aux art. 7 à 14*a*, l’entreprise d’assurance étrangère qui entend exercer une activité d’assurance en Suisse doit remplir les conditions ci-après:
 
-- a. être autorisée à exercer une activité en matière d’assurance dans le pays où elle a son siège social;
-- b. établir en Suisse une succursale et désigner un mandataire général pour la diriger;
-- c. disposer à son siège d’un capital conforme à l’art. 8 et d’une marge de solvabilité conforme à l’art. 9, déterminée en tenant compte également de ses affaires en Suisse;
-- d. disposer en Suisse d’un fonds d’organisation conforme aux dispositions de l’art. 10 ainsi que d’actifs qui y correspondent;
-- e. déposer en Suisse, à titre de cautionnement, une fraction de la marge de solvabilité se rapportant aux affaires suisses. La FINMA fixe cette fraction ainsi que le calcul, le lieu de conservation et les biens pouvant être pris en compte.
+- a. être autorisée à exercer une activité d’assurance dans le pays où elle a son siège;
+- b. établir une succursale en Suisse, la faire inscrire au registre du commerce et désigner un mandataire général pour la diriger;
+- c. disposer à son siège principal d’un capital conforme à l’art. 8 et garantir une solvabilité suffisante pour couvrir ses activités en Suisse conformément aux art. 9 à 9*c*;
+- d. disposer en Suisse d’un fonds d’organisation conforme à l’art. 10 et d’actifs correspondants;
+- e. déposer en Suisse un cautionnement correspondant à une fraction précise de son volume d’affaires en Suisse.
 
-<sup>2</sup> Les dispositions contraires de traités internationaux demeurent réservées.
+<sup>2</sup> La FINMA fixe la fraction du volume d’affaires en Suisse visée à l’al. 1, let. e, et détermine le calcul du cautionnement, le lieu de conservation de ce dernier et les actifs pouvant être pris en compte.
+
+<sup>3</sup> Les dispositions contraires de traités internationaux sont réservées.
+
+###### Art. 15a[^35] Groupement d’assureurs dénommé Lloyd’s
+
+<sup>1</sup> Les prétentions et les créances qui découlent d’un contrat d’assurance faisant partie du portefeuille suisse des assureurs du Lloyd’s participant au contrat doivent être portées par ou contre le mandataire général du Lloyd’s pour la Suisse.
+
+<sup>2</sup> Le mandataire général du Lloyd’s pour la Suisse a qualité de partie, en lieu et place des assureurs du Lloyd’s participant au contrat, dans toutes les procédures de droit civil et de droit de l’exécution forcée relatives à des prétentions et des créances découlant du contrat.
+
+<sup>3</sup> Une décision rendue dans une procédure relative à des prétentions et des créances découlant d’un contrat d’assurance produit ses effets en faveur ou à l’encontre de tous les assureurs du Lloyd’s participant au contrat.
+
+<sup>4</sup> Une décision rendue contre le mandataire général du Lloyd’s pour la Suisse peut également être exécutée envers les actifs situés en Suisse de tous les assureurs regroupés dans le Lloyd’s.
+
+<sup>5</sup> Le mandataire général du Lloyd’s pour la Suisse a qualité de partie, en lieu et place des assureurs du Lloyd’s participant au contrat, dans toutes les procédures administratives. Sauf décision contraire de la FINMA, les actes, communications et décisions de la FINMA prononcés à l’encontre de la succursale en Suisse du Lloyd’s ont effet contre la succursale et les assureurs correspondants.
 
 # Chapitre 3 Exercice de l’activité d’assurance
 
@@ -209,7 +322,7 @@ L’entreprise étrangère qui entend exercer une activité d’assurance en Sui
 
 <sup>1</sup> L’entreprise d’assurance doit constituer une fortune liée destinée à garantir les obligations découlant des contrats d’assurance qu’elle a conclus.
 
-<sup>2</sup> Elle n’est pas tenue de garantir conformément à l’al. 1 ses portefeuilles d’assurance étrangers pour lesquels elle doit constituer des sûretés équivalentes à l’étranger.
+<sup>2</sup> Aucune fortune liée ne peut être constituée pour les portefeuilles d’assurance des succursales étrangères d’entreprises d’assurance ayant leur siège en Suisse. La fortune liée visée à l’al. 1 ne peut pas servir de garantie pour ces portefeuilles.[^36]
 
 ###### Art. 18 Débit de la fortune liée
 
@@ -221,9 +334,9 @@ Le débit de la fortune liée comprend les provisions techniques au sens de l’
 
 <sup>2</sup> En cas de transfert d’un portefeuille d’assurance à une autre entreprise d’assurance, les biens affectés à la fortune liée ou des biens correspondants passent à l’entreprise d’assurance qui reprend le portefeuille, sauf décision contraire de la FINMA.
 
-###### Art. 20 Dispositions en matière de fortune liée
+###### Art. 20[^37] Prescriptions relatives à la fortune liée
 
-Le Conseil fédéral édicte des dispositions concernant la constitution, la localisation, la couverture, les modifications et le contrôle de la fortune liée. Il peut charger la FINMA d’édicter les dispositions techniques de détail.
+Le Conseil fédéral édicte des prescriptions concernant en particulier la constitution, la localisation, la couverture, les modifications et le contrôle de la fortune liée. Il applique à cet effet le principe de prudence. Il peut autoriser la FINMA à fixer les modalités techniques.
 
 ###### Art. 21 Participations
 
@@ -231,7 +344,7 @@ Le Conseil fédéral édicte des dispositions concernant la constitution, la loc
 
 <sup>2</sup> Quiconque a l’intention de prendre, directement ou indirectement, une participation dans une entreprise d’assurance ayant son siège en Suisse doit l’annoncer à la FINMA lorsque cette participation atteint ou dépasse 10, 20, 33 ou 50 % du capital ou des droits de vote de l’entreprise d’assurance.
 
-<sup>3</sup> Quiconque a l’intention de diminuer sa participation dans une entreprise d’assurance ayant son siège en Suisse de telle façon qu’elle descende au-dessous des seuils de 10, 20, 33 ou 50 % du capital ou des droits de vote ou de modifier sa participation de telle façon que l’entreprise d’assurance cesse d’être sa filiale, doit l’annoncer à la FINMA.
+<sup>3</sup> Quiconque a l’intention de diminuer sa participation directe ou indirecte dans une entreprise d’assurance ayant son siège en Suisse au-dessous des seuils de 10, 20, 33 ou 50 % du capital ou des droits de vote, ou de modifier sa participation de telle façon que l’entreprise d’assurance cesse d’être sa filiale, doit l’annoncer à la FINMA.[^38]
 
 <sup>4</sup> La FINMA peut interdire une participation ou la subordonner à des conditions lorsqu’elle risque, en raison de sa nature ou de son importance, d’être préjudiciable à l’entreprise d’assurance ou de porter atteinte aux intérêts des assurés.
 
@@ -241,9 +354,15 @@ Le Conseil fédéral édicte des dispositions concernant la constitution, la loc
 
 <sup>1</sup> L’entreprise d’assurance doit être organisée de manière à pouvoir, notamment, recenser, limiter et contrôler tous les risques principaux.
 
-<sup>2</sup> Le Conseil fédéral édicte des dispositions sur l’objectif, le contenu et les documents relatifs à la gestion des risques.[^13]
+<sup>2</sup> Le Conseil fédéral édicte des dispositions sur l’objectif, le contenu et les documents relatifs à la gestion des risques.[^39]
 
-<sup>3</sup> La FINMA réglemente le contrôle des risques par l’entreprise d’assurance.[^14]
+<sup>3</sup> La FINMA réglemente le contrôle des risques par l’entreprise d’assurance.[^40]
+
+###### Art. 22a[^41] Plans de stabilisation
+
+<sup>1</sup> La FINMA peut exiger d’une entreprise d’assurance au sens de l’art. 2, al. 1, let. a, qui est importante économiquement qu’elle établisse un plan de stabilisation. Celui-ci prévoit les mesures propres à permettre à l’entreprise d’assurance d’assurer durablement sa stabilité en cas de crise de manière à pouvoir maintenir ses activités de manière indépendante ou par le biais d’un financement extérieur privé.
+
+<sup>2</sup> Le Conseil fédéral fixe les critères selon lesquels une entreprise d’assurance est réputée être importante économiquement au sens de l’al. 1 ainsi que ceux en fonction desquels la FINMA décide si elle peut exiger d’une entreprise d’assurance qu’elle établisse un plan de stabilisation.
 
 ## Section 3 Actuaire responsable
 
@@ -259,17 +378,22 @@ Le Conseil fédéral édicte des dispositions concernant la constitution, la loc
 
 <sup>1</sup>
 
-L’actuaire responsable porte les responsabilités suivantes:
+L’actuaire responsable a la responsabilité:
 
-- a. la marge de solvabilité est calculée correctement et la fortune liée est conforme aux dispositions du droit de surveillance;
-- b. les bases techniques utilisées sont adéquates;
-- c. les provisions techniques constituées sont suffisantes.
+- a.
+  de calculer et définir au moyen des bases de calcul actuarielles adéquates:
+  - 1. les engagements dans un bilan établi à la valeur de marché ou à une valeur proche du marché,
+  - 2. les risques d’assurance dans le cadre de la solvabilité au sens des art. 9 à 9*c*,
+  - 3. les provisions techniques visées à l’art. 16;
+- b. de vérifier si le débit de la fortune liée est conforme aux prescriptions du droit de la surveillance.[^42]
 
 <sup>2</sup> S’il constate des insuffisances, il en informe immédiatement la direction de l’entreprise d’assurance.
 
 <sup>3</sup> En outre, il établit périodiquement un rapport à l’intention de la direction ou, pour les entreprises d’assurance étrangères, du mandataire général. Pour les insuffisances constatées, il indique dans son rapport les mesures qu’il a proposées pour régulariser la situation ainsi que celles qui ont été effectivement prises.
 
-<sup>4</sup> La FINMA édicte des dispositions complémentaires concernant les tâches de l’actuaire responsable et le contenu du rapport qu’il est tenu d’établir.
+<sup>3bis</sup> Il peut s’adresser directement au conseil d’administration.[^43]
+
+<sup>4</sup> La FINMA édicte des prescriptions complémentaires concernant les tâches de l’actuaire responsable et le contenu du rapport qu’il est tenu d’établir en vertu de l’al. 3.[^44]
 
 ## Section 4 Rapports
 
@@ -279,43 +403,45 @@ L’actuaire responsable porte les responsabilités suivantes:
 
 <sup>2</sup> Elle établit en outre un rapport d’activité chaque année. La FINMA fixe les exigences auxquelles ce rapport doit satisfaire et désigne les informations et documents à inclure.
 
-<sup>3</sup> L’entreprise d’assurance remet à la FINMA son rapport de gestion et le rapport d’activité sur le dernier exercice au plus tard le 30 avril suivant. Les entreprises d’assurance pratiquant uniquement la réassurance les remettent au plus tard le 30 juin.
+<sup>3</sup> L’entreprise d’assurance remet à la FINMA son rapport de gestion et le rapport d’activité sur l’exercice précédent au plus tard le 30 avril de l’année suivante.[^45]
 
 <sup>4</sup> Les entreprises d’assurance étrangères présentent un rapport de gestion distinct pour leurs activités en Suisse, ainsi qu’un rapport d’activité distinct sur le dernier exercice.
 
-<sup>5</sup> Les comptes annuels sont publiés dans le rapport de la FINMA (art. 48).
+<sup>5</sup>
 
-<sup>6</sup> La FINMA peut exiger des rapports intermédiaires. Elle peut également fixer des exigences spéciales pour le rapport de gestion.
+La FINMA peut:
 
-###### Art. 26[^15] Dispositions spéciales concernant la présentation des comptes
+- a. exiger des rapports intermédiaires;
+- b. fixer des exigences spéciales pour le rapport de gestion;
+- c. publier des données relatives aux rapports annuels, au marché de l’assurance et à la transparence.[^46]
+
+<sup>6</sup> Lors de la publication des données visées à l’al. 5, let. c, elle tient compte de la publicité de l’entreprise d’assurance ainsi que du besoin d’information des assurés et du public.[^47]
+
+###### Art. 26[^48] Dispositions spéciales concernant la présentation des comptes
 
 <sup>1</sup> Les entreprises d’assurance constituent la réserve légale issue du bénéfice conformément à leur plan d’exploitation. L’autorité de surveillance définit le montant minimal qui doit y être affecté.
 
 <sup>2</sup> Les frais de fondation, d’augmentation de capital et d’organisation sont à mettre à la charge du fonds d’organisation pour l’année à laquelle ils se rapportent.
 
-<sup>3</sup> Le Conseil fédéral peut déroger aux dispositions du code des obligations[^16] relatives à la comptabilité et à la présentation des comptes si les particularités de l’activité des assurances ou la protection des assurés le justifient et que la situation économique est présentée d’une manière équivalente.
+<sup>3</sup> Le Conseil fédéral peut déroger aux dispositions du code des obligations (CO)[^49] relatives à la comptabilité et à la présentation des comptes si les particularités de l’activité des assurances ou la protection des assurés le justifient et que la situation économique est présentée d’une manière équivalente.[^50]
 
 <sup>4</sup> Le Conseil fédéral peut autoriser l’autorité de surveillance à édicter des dispositions d’exécution dans les domaines de moindre portée, notamment les domaines techniques.
 
 <sup>5</sup> Lorsque les conditions visées à l’al. 3 sont remplies, l’autorité de surveillance peut limiter l’application au secteur des assurances des normes comptables reconnues par le Conseil fédéral.
 
-## Section 5 Audit[^17]
+## Section 5 Audit[^51]
 
-###### Art. 27 Contrôle interne de l’activité
+###### Art. 27[^52] Contrôle interne de l’activité
 
-<sup>1</sup> L’entreprise d’assurance doit disposer d’un système interne de contrôle efficace, portant sur l’ensemble de son activité. Elle désigne en outre un organe interne de révision indépendant de la haute direction (inspectorat).
+L’entreprise d’assurance met en place un système de contrôle interne efficace, portant sur l’ensemble de son activité. Elle mandate en outre un organe de révision interne indépendant de la direction.
 
-<sup>2</sup> Lorsque des circonstances particulières le justifient, la FINMA peut dispenser une entreprise d’assurance de l’obligation de désigner un inspectorat.
+###### Art. 28[^53] Société d’audit
 
-<sup>3</sup> ...[^18]
+<sup>1</sup> L’entreprise d’assurance charge une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^54] de procéder à un audit conformément à l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^55].
 
-###### Art. 28[^19] Société d’audit
+<sup>2</sup> L’entreprise d’assurance doit faire réviser ses comptes annuels et, le cas échéant, ses comptes de groupe par une entreprise de révision soumise à la surveillance de l’État selon les principes du contrôle ordinaire du CO[^56].[^57]
 
-<sup>1</sup> L’entreprise d’assurance charge une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision selon l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^20] de procéder à un audit conformément à l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^21].
-
-<sup>2</sup> L’entreprise d’assurance doit faire réviser ses comptes annuels et, le cas échéant, ses comptes de groupe par une entreprise de révision soumise à la surveillance de l’État selon les principes du contrôle ordinaire du code des obligations[^22].
-
-###### Art. 29[^23]
+###### Art. 29[^58]
 
 ###### Art. 30 Obligation d’annoncer de la société d’audit
 
@@ -326,15 +452,100 @@ La société d’audit informe aussitôt la FINMA si elle décèle:
 - c. des infractions à l’encontre du principe d’une activité irréprochable;
 - d. des faits de nature à compromettre la solvabilité de l’entreprise d’assurance ou les intérêts des assurés.
 
+## Section 5a[^59] Entreprises d’assurance assurant des preneurs d’assurance professionnels, assurance directe et réassurance internes au groupe
+
+###### Art. 30a Entreprises d’assurance assurant des preneurs d’assurance professionnels: allégements
+
+<sup>1</sup> Si une entreprise d’assurance qui assure exclusivement des preneurs d’assurance professionnels en fait la demande, la FINMA la libère de l’obligation de respecter les art. 10, 17 à 20, 52*e*, al. 2 et 54*a*<sup>bis</sup>.
+
+<sup>2</sup> Par preneurs d’assurance professionnels, on entend les personnes visées à l’art. 98*a*, al. 2, let. b à g, de la loi du 2 avril 1908 sur le contrat d’assurance (LCA)[^60].
+
+<sup>3</sup> Si une entreprise d’assurance assure aussi bien des preneurs d’assurance professionnels que des preneurs d’assurance non professionnels, l’al. 1 s’applique uniquement aux affaires menées avec des preneurs d’assurance professionnels.
+
+<sup>4</sup> Les dispositions visées à l’al. 1 s’appliquent dans tous les cas s’il peut résulter de l’activité exercée auprès de preneurs d’assurance professionnels des prétentions fondées sur des assurances obligatoires en faveur de preneurs d’assurance non professionnels. Si elle assure les risques en matière de prévoyance professionnelle, l’entreprise d’assurance est en outre tenue dans tous les cas de constituer une fortune liée.
+
+###### Art. 30b Entreprises d’assurance assurant des preneurs d’assurance professionnels: obligations de clarification et de documentation
+
+L’entreprise d’assurance qui bénéficie des allégements visés à l’art. 30*a* a l’obligation de clarifier et de documenter le statut des preneurs d’assurance professionnels avant de conclure un contrat.
+
+###### Art. 30c Entreprises d’assurance assurant des preneurs d’assurance professionnels: obligation d’information
+
+<sup>1</sup> L’entreprise d’assurance qui assure des preneurs d’assurance professionnels les informe de leur statut de preneurs d’assurance professionnels et des effets juridiques qui en découlent, notamment lorsque leurs prétentions ne sont pas garanties par une fortune liée.
+
+<sup>2</sup> Ces informations doivent être fournies aux preneurs d’assurance professionnels de sorte qu’ils puissent en avoir connaissance lorsqu’ils acceptent le contrat d’assurance.
+
+<sup>3</sup> En cas de violation de l’obligation d’information, l’art. 3*a* LCA[^61] s’applique par analogie.
+
+###### Art. 30d Assurance directe et réassurance internes au groupe
+
+<sup>1</sup> Les art. 10, 13, 15, al. 1, let. d, 17 à 20, 32 à 34, 36 à 39, 52*e*, al. 2, 54*a*<sup>bis</sup>, 57 à 59 et 62 ne s’appliquent pas aux entreprises d’assurance qui exercent une activité d’assurance directe ou de réassurance interne de leur groupe (captive d’assurance directe ou de réassurance).
+
+<sup>2</sup>
+
+Sont visées à l’al. 1 les entreprises d’assurance qui:
+
+- a. appartiennent à une entreprise, un groupe d’entreprises ou un conglomérat n’exerçant pas d’activité d’assurance par ailleurs, et qui
+- b. assurent ou réassurent les risques de cette entreprise, de ce groupe ou de ce conglomérat.
+
+<sup>3</sup> Si une telle entreprise d’assurance exerce une activité d’assurance directe ou de réassurance non seulement au sein du groupe auquel elle appartient mais aussi pour le compte de tiers, l’al. 1 s’applique uniquement à l’activité d’assurance directe ou de réassurance exercée au sein du groupe.
+
+<sup>4</sup> Les dispositions mentionnées à l’al. 1 s’appliquent dans tous les cas s’il peut résulter de contrats d’assurance conclus par des entreprises d’assurance visées à l’al. 1 des prétentions fondées sur des assurances obligatoires en faveur de preneurs d’assurance non professionnels.
+
+## Section 5b[^62] Entités ad hoc d’assurance
+
+###### Art. 30e Définition
+
+<sup>1</sup>
+
+Une entreprise est une entité ad hoc d’assurance si:
+
+- a. elle n’est pas une entreprise d’assurance;
+- b. elle prend en charge les risques d’une entreprise d’assurance;
+- c. elle garantit entièrement les risques par l’émission d’instruments financiers dont le droit au remboursement ou au paiement du détenteur ou du créancier est d’un rang subordonné par rapport aux engagements pris par l’entité ad hoc d’assurance pour assurer les risques.
+
+<sup>2</sup> Les dispositions de la présente loi s’appliquent par analogie aux entités ad hoc d’assurance.
+
+<sup>3</sup>
+
+Les entités ad hoc d’assurance doivent en particulier:
+
+- a. définir exactement leur champ d’activité et prévoir une organisation correspondant à cette activité;
+- b. disposer d’une gestion des risques aménagée de manière adéquate et d’un contrôle interne efficace, qui garantit notamment le respect des dispositions légales et des règles internes à l’entreprise (compliance);
+- c. disposer de ressources financières adéquates;
+- d. garantir que les personnes chargées de l’administration et de la gestion jouissent d’une bonne réputation et présentent toutes les garanties d’une activité irréprochable.
+
+###### Art. 30f Groupes de risques
+
+<sup>1</sup> L’ensemble de la fortune des entités ad hoc d’assurance comprend l’actif social et l’actif à risque. L’actif à risque constitue un groupe de risques ou se décompose en plusieurs groupes de risques. Chaque groupe de risques est indépendant du point de vue comptable et économique et ses actifs constituent un compartiment juridiquement indépendant. Un groupe de risques est représentatif d’un risque spécifique que l’entité ad hoc d’assurance prend en charge pour des entreprises d’assurance et qu’elle garantit entièrement par l’émission d’instruments financiers dédiés.
+
+<sup>2</sup> La responsabilité de l’entité ad hoc d’assurance pour les engagements d’un groupe de risques se limite à la fortune du compartiment du groupe de risques en question. Chaque groupe de risques ne répond que de ses engagements.
+
+<sup>3</sup>
+
+En cas de faillite de l’entité ad hoc d’assurance, les biens et les droits qui appartiennent à un groupe de risques sont distraits. Sont réservés les droits de l’entité ad hoc d’assurance:
+
+- a. aux rémunérations prévues par un contrat;
+- b. à la libération des engagements qu’elle a pris pour mener à bien ses tâches pour un groupe de risques;
+- c. au remboursement des dépenses engagées pour honorer ces engagements.
+
+<sup>4</sup> Le produit de la fortune du compartiment d’un groupe de risques sert prioritairement à couvrir les prétentions découlant des obligations liées à la prise en charge des risques de ce groupe. L’excédent est réparti au prorata entre les détenteurs ou les créanciers d’instruments financiers de ce groupe de risques en vertu de l’art. 30*e*, al. 1, let. c.
+
+<sup>5</sup>
+
+Le Conseil fédéral édicte des dispositions sur:
+
+- a. l’établissement, l’organisation et la dissolution des groupes de risques;
+- b. les investissements, la comptabilité et l’établissement et le contrôle des comptes annuels des groupes de risques.
+
 ## Section 6 Dispositions spéciales applicables à certaines branches d’assurance
 
 ###### Art. 31 Restrictions
 
 <sup>1</sup> Pour protéger les assurés, le Conseil fédéral peut édicter des restrictions à la pratique de certaines branches d’assurance.
 
-<sup>2</sup> Cette réglementation prime l’accord visé à l’art. 31*a*.[^24]
+<sup>2</sup> Cette réglementation prime l’accord visé à l’art. 31*a*.[^63]
 
-###### Art. 31a[^25] Accord entre entreprises d’assurance
+###### Art. 31a[^64] Accord entre entreprises d’assurance
 
 Les entreprises d’assurance peuvent conclure un accord visant à régler le démarchage téléphonique, l’abandon des services fournis par des centres d’appels et la limitation de l’indemnisation des intermédiaires.
 
@@ -374,19 +585,23 @@ Il peut:
 
 ###### Art. 34 Assurance-responsabilité civile pour véhicules automobiles
 
-L’entreprise d’assurance qui exploite la branche de l’assurance-responsabilité civile pour véhicules automobiles doit indiquer à la FINMA le nom et l’adresse du représentant chargé du règlement des sinistres qu’elle désigne dans chaque État de l’Espace économique européen au sens de l’art. 79*b* de la loi du 19 décembre 1958 sur la circulation routière[^26].
+L’entreprise d’assurance qui exploite la branche de l’assurance-responsabilité civile pour véhicules automobiles doit indiquer à la FINMA le nom et l’adresse du représentant chargé du règlement des sinistres qu’elle désigne dans chaque État de l’Espace économique européen au sens de l’art. 79*b* de la loi du 19 décembre 1958 sur la circulation routière[^65].
 
-###### Art. 35 Réassurance
+###### Art. 35[^66] Réassurance
 
-<sup>1</sup> Les art. 15, 17 à 20, 32 à 34, 36, 37, 55 à 59 et 62 ne sont pas applicables aux entreprises d’assurance qui pratiquent uniquement la réassurance.
+<sup>1</sup> Les art. 10, 13, 15, 17 à 20, 32 à 34, 36 à 39, 52*e*, al. 2, 54*a*<sup>bis</sup>, 57 à 59 et 62 ne s’appliquent pas aux entreprises d’assurance qui exercent exclusivement une activité de réassurance.
 
-<sup>2</sup> Les autres dispositions s’appliquent par analogie.
+<sup>2</sup> Si une entreprise d’assurance exerce aussi bien une activité d’assurance directe qu’une activité de réassurance, la non-application des dispositions mentionnées à l’al. 1 ne vaut que pour l’activité de réassurance.
+
+<sup>3</sup> Les autres dispositions s’appliquent par analogie. Il y a lieu de tenir compte de la moindre vulnérabilité du domaine de la réassurance et des spécificités de son modèle économique. Le Conseil fédéral fixe les modalités d’application.
+
+<sup>4</sup> Les entreprises de réassurance de petite taille et de faible complexité bénéficient d’une surveillance allégée. Le Conseil fédéral fixe les modalités d’application.
 
 ###### Art. 36 Assurance sur la vie
 
 <sup>1</sup> Le Conseil fédéral édicte des dispositions relatives au niveau maximal du taux technique d’intérêt pour les entreprises d’assurance qui pratiquent l’assurance directe individuelle ou collective sur la vie et doivent exécuter des contrats d’assurance sur la vie avec une garantie du taux d’intérêt.
 
-<sup>2</sup> Les entreprises d’assurance qui pratiquent l’assurance directe individuelle ou collective sur la vie et doivent exécuter des contrats d’assurance sur la vie avec une participation aux excédents doivent remettre aux assurés chaque année un décompte vérifiable de la participation aux excédents. Le décompte doit indiquer notamment les bases du calcul et les principes de distribution de la participation aux excédents.
+<sup>2</sup> Les entreprises d’assurance qui pratiquent l’assurance directe individuelle ou collective sur la vie et doivent exécuter des contrats d’assurance sur la vie avec une participation aux excédents doivent remettre aux assurés chaque année un décompte vérifiable de la participation aux excédents. Le décompte doit indiquer notamment les bases du calcul et les principes de distribution de la participation aux excédents, y compris la part du montant total de la prime que représente la composante épargne.[^67]
 
 <sup>3</sup>
 
@@ -405,7 +620,7 @@ Pour les entreprises d’assurance au sens de l’al. 2, le Conseil fédéral pe
 Elles tiennent une comptabilité séparée pour leur activité dans le domaine de la prévoyance professionnelle. Cette comptabilité comprend notamment:
 
 - a. les éventuels prélèvements de la provision pour la future participation aux excédents;
-- b. les primes, réparties en fonction de l’épargne, des risques et des coûts;
+- b.[^68] les primes, réparties en fonction de l’épargne, des risques, de la garantie de la conversion en rentes et des frais;
 - c. les prestations;
 - d. les éventuelles parts d’excédents attribuées définitivement aux preneurs d’assurance au cours de l’exercice précédant, mais versées durant l’exercice en cours;
 - e. les rendements du capital y compris les gains non réalisés ou les pertes provenant de placements en capitaux;
@@ -435,56 +650,205 @@ Au cours de la procédure d’approbation, la FINMA examine, d’après les calc
 
 Les entreprises d’assurance qui, par transfert, détiennent les valeurs en capital des institutions de prévoyance créées par elles et dépendant d’elles sur les plans économique ou organisationnel, sont tenues de verser au minimum les prestations prévues dans la prévoyance professionnelle obligatoire.
 
-# Chapitre 4 Intermédiaires d’assurance
+## Section 7[^69] Assurances sur la vie qualifiées
+
+###### Art. 39a Définition
+
+Par assurances sur la vie qualifiées, on entend les assurances sur la vie dans lesquelles le preneur d’assurance supporte un risque de perte dans le processus d’épargne ainsi que les opérations de capitalisation et les opérations tontinières.
+
+###### Art. 39b Feuille d’information de base pour assurances sur la vie qualifiées
+
+<sup>1</sup> L’entreprise d’assurance qui propose une assurance sur la vie qualifiée est tenue d’établir au préalable une feuille d’information de base pour cette assurance.
+
+<sup>2</sup> Si des documents établis selon des législations étrangères sont équivalents à la feuille d’information de base, ils peuvent être utilisés en lieu et place de celle-ci.
+
+<sup>3</sup> Le Conseil fédéral peut prévoir la possibilité de déléguer l’établissement de la feuille d’information de base à des tiers qualifiés. L’entreprise d’assurance répond toutefois de l’exhaustivité et de l’exactitude des indications fournies dans la feuille d’information de base ainsi que du respect des obligations qui lui incombent en vertu de la présente section.
+
+<sup>4</sup> Si elle propose une assurance sur la vie qualifiée sur la base de données indicatives, l’entreprise d’assurance doit établir au moins une version provisoire de la feuille d’information de base contenant ces données.
+
+###### Art. 39c Contenu de la feuille d’information de base
+
+<sup>1</sup> La feuille d’information de base des assurances sur la vie qualifiée contient les indications essentielles permettant au preneur d’assurance de comparer entre elles des assurances similaires.
+
+<sup>2</sup>
+
+Ces indications comprennent notamment:
+
+- a. le nom de l’assurance et l’identité de l’entreprise d’assurance qui la propose;
+- b. le type et les caractéristiques de l’assurance;
+- c. le profil de risque et de rendement de l’assurance, avec la mention de la perte maximale sur le capital investi qui menace les preneurs d’assurance;
+- d. les coûts de l’assurance;
+- e. les informations sur les autorisations et les approbations liées à l’assurance.
+
+<sup>3</sup> Si une assurance sur la vie qualifiée inclut un instrument financier au sens de l’art. 3, let. a, de la loi fédérale du 15 juin 2018 sur les services financiers (LSFin)[^70], la feuille d’information de base relative à l’assurance sur la vie qualifiée doit exposer les indications essentielles concernant cet instrument financier. Si la feuille d’information de base relative à l’instrument financier est à la disposition du preneur d’assurance, il suffit d’y renvoyer. Il peut également être renvoyé à des documents établis selon des législations étrangères équivalents à la feuille d’information de base selon l’art. 59, al. 2, LSFin.
+
+###### Art. 39d Exigences
+
+<sup>1</sup> La feuille d’information de base doit être aisément compréhensible.
+
+<sup>2</sup> Elle constitue un document à part entière qui doit se distinguer clairement du matériel publicitaire.
+
+###### Art. 39e Modifications
+
+<sup>1</sup> L’entreprise d’assurance qui propose une assurance sur la vie qualifiée vérifie régulièrement les indications figurant dans la feuille d’information de base et les met à jour en cas de modifications importantes.
+
+<sup>2</sup> La vérification et la mise à jour des indications figurant dans la feuille d’information de base peuvent être déléguées à des tiers qualifiés. L’entreprise d’assurance répond de l’exhaustivité et de l’exactitude des indications fournies dans la feuille d’information de base et du respect des obligations qui lui incombent en vertu de la présente section.
+
+###### Art. 39f Dispositions complémentaires
+
+Le Conseil fédéral édicte des dispositions complémentaires relatives à la feuille d’information de base. Il définit notamment:
+
+- a. son contenu;
+- b. son ampleur, la langue dans laquelle elle est rédigée et sa conception;
+- c. les modalités de sa mise à disposition;
+- d. l’équivalence entre les documents étrangers et la feuille d’information de base.
+
+###### Art. 39g Responsabilité
+
+Quiconque fournit des indications inexactes, trompeuses ou non conformes aux exigences légales dans la feuille d’information de base, sans agir avec la diligence requise, répond envers les preneurs d’assurance du dommage ainsi causé.
+
+###### Art. 39h Obligations d’information lors de la recommandation d’assurances sur la vie qualifiées
+
+<sup>1</sup> Lorsqu’ils recommandent une assurance sur la vie qualifiée, les entreprises d’assurance et les intermédiaires d’assurance mettent gratuitement la feuille d’information de base à la disposition du preneur d’assurance avant la conclusion du contrat.
+
+<sup>2</sup> Les entreprises d’assurance informent également le preneur d’assurance des rémunérations acceptées de tiers en lien avec des assurances sur la vie qualifiées.
+
+###### Art. 39i Publicité
+
+<sup>1</sup> La publicité pour une assurance sur la vie qualifiée doit être clairement identifiable comme telle.
+
+<sup>2</sup> Elle doit mentionner la feuille d’information de base relative à l’assurance sur la vie qualifiée et la manière d’obtenir ce document.
+
+<sup>3</sup> La publicité et les autres informations sur une assurance sur la vie qualifiée qui sont destinées aux preneurs d’assurance doivent concorder avec les indications figurant dans la feuille d’information de base.
+
+###### Art. 39j Vérification du caractère approprié d’une assurance sur la vie qualifiée
+
+<sup>1</sup> Avant de recommander une assurance sur la vie qualifiée, l’entreprise d’assurance ou l’intermédiaire d’assurance doivent se renseigner sur les connaissances et l’expérience du preneur d’assurance et vérifier si l’assurance en question est appropriée pour ce dernier.
+
+<sup>2</sup> Si l’entreprise d’assurance ou l’intermédiaire d’assurance estiment qu’une assurance sur la vie qualifiée n’est pas appropriée pour le preneur d’assurance, ils lui déconseillent de conclure un contrat.
+
+<sup>3</sup> Si l’entreprise d’assurance ou l’intermédiaire d’assurance ne reçoivent pas d’informations suffisantes pour vérifier le caractère approprié de l’assurance sur la vie qualifiée, ils signalent au preneur d’assurance qu’ils ne procéderont pas à la vérification.
+
+<sup>4</sup> La vérification du caractère approprié n’est pas nécessaire lorsque l’assurance sur la vie qualifiée est conclue à l’initiative du preneur d’assurance et sans conseil personnalisé préalable.
+
+<sup>5</sup> Un manque de connaissances et d’expériences du preneur d’assurance peut être compensé par les explications qui lui sont fournies.
+
+###### Art. 39k Documentation et comptes rendus en relation avec une assurance sur la vie qualifiée
+
+<sup>1</sup>
+
+L’entreprise d’assurance ou l’intermédiaire d’assurance documentent de manière appropriée:
+
+- a. l’assurance sur la vie qualifiée qui a été conclue;
+- b. les connaissances et l’expérience du preneur d’assurance qu’ils ont constatées en vertu de l’art. 39*j*, al. 1;
+- c. la non-vérification du caractère approprié de l’assurance, en vertu de l’art. 39*j*, al. 3 ou 4;
+- d. le fait qu’ils ont déconseillé au preneur d’assurance de conclure un contrat.
+
+<sup>2</sup> Si le preneur d’assurance le demande, l’entreprise d’assurance ou l’intermédiaire d’assurance lui remettent une copie de la documentation visée à l’al. 1 ou mettent cette documentation à sa disposition d’une autre manière appropriée.
+
+<sup>3</sup> Si le preneur d’assurance le demande, l’entreprise d’assurance ou l’intermédiaire d’assurance lui rendent également compte de l’évaluation et de l’évolution des instruments financiers inclus dans son assurance sur la vie qualifiée ainsi que des éventuels coûts qui y sont liés.
+
+# Chapitre 4[^71] Intermédiaires d’assurance
 
 ###### Art. 40 Définition
 
-On entend par intermédiaire d’assurance toute personne qui, quelle que soit sa désignation, agit pour des entreprises d’assurance ou d’autres personnes en vue de la conclusion de contrats d’assurance ou conclut de tels contrats.
+<sup>1</sup> Par intermédiaire d’assurance, on entend toute personne qui, quelle que soit sa désignation, propose ou conclut un contrat d’assurance dans l’intérêt d’une entreprise d’assurance ou d’une autre personne.
 
-###### Art. 41 Activités d’intermédiaire prohibées
+<sup>2</sup> Les intermédiaires d’assurance non liés entretiennent des rapports de loyauté avec les preneurs d’assurance et agissent dans l’intérêt de ces derniers.
 
-Un intermédiaire ne peut pas exercer son activité en faveur d’entreprises d’assurance soumises à la présente loi, mais qui ne sont pas autorisées à exercer une activité d’assurance.
+<sup>3</sup> Tous les autres intermédiaires d’assurance sont considérés comme des intermédiaires d’assurance liés.
 
-###### Art. 42 Registre
+###### Art. 41 Obligation et conditions d’enregistrement
 
-<sup>1</sup> La FINMA tient un registre des intermédiaires.
+<sup>1</sup> Les intermédiaires d’assurance non liés n’ont le droit d’exercer leur activité que s’ils sont inscrits au registre visé à l’art. 42.
+
+<sup>2</sup>
+
+Ils sont inscrits au registre s’ils peuvent apporter les preuves suivantes:
+
+- a. ils ont leur siège, leur domicile ou une succursale en Suisse;
+- b. ils jouissent d’une bonne réputation et présentent toutes les garanties de respect des obligations découlant de la présente loi;
+- c. ils disposent des capacités et des connaissances nécessaires à l’exercice de leur activité conformément à l’art. 43 ou, s’il s’agit d’employeurs, ils comptent suffisamment d’employés satisfaisant à cette exigence;
+- d. ils ont conclu une assurance-responsabilité civile professionnelle ou fourni des garanties financières équivalentes.
+
+<sup>3</sup>
+
+Ne sont pas inscrits au registre les intermédiaires d’assurance non liés:
+
+- a. qui font l’objet d’une condamnation pénale en raison d’infractions intentionnelles aux art. 86 et 87 de la présente loi ou sont inscrits au casier judiciaire en raison d’infractions contre le patrimoine au sens des art. 137 à 172<sup>ter</sup> du code pénal[^72], ou
+- b. contre lesquels une interdiction de pratiquer au sens de l’art. 33*a* de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)[^73] ou une interdiction d’exercer au sens de l’art. 33 LFINMA a été prononcée.
+
+<sup>4</sup> Le Conseil fédéral définit les exigences relatives à l’assurance-responsabilité civile professionnelle et fixe le montant minimal des garanties financières. Il peut charger la FINMA de fixer les modalités techniques.
+
+<sup>5</sup> La FINMA peut accorder des dérogations à la condition fixée à l’al. 2, let. a, dans des cas justifiés.
+
+###### Art 42 Registre
+
+<sup>1</sup> La FINMA tient un registre des intermédiaires d’assurance non liés (registre). Elle peut associer des tiers à la tenue du registre dans le domaine administratif.
 
 <sup>2</sup> Le registre est public.
 
-<sup>3</sup> Le Conseil fédéral fixe les modalités d’application.
+<sup>3</sup> La FINMA peut communiquer à des tiers les données figurant dans le registre ou en permettre la consultation en ligne.
 
-###### Art. 43 Enregistrement
+<sup>4</sup> Elle peut inscrire au registre des intermédiaires d’assurance non assujettis à l’obligation de s’y inscrire si ces derniers apportent la preuve qu’ils entendent exercer à l’étranger une activité pour laquelle l’État concerné exige leur inscription au registre en Suisse.
 
-<sup>1</sup> Les intermédiaires qui ne sont pas liés juridiquement, économiquement ou de quelque autre façon que ce soit à une entreprise d’assurance doivent se faire inscrire dans le registre.
+###### Art. 43 Formation initiale et formation continue
 
-<sup>2</sup> Les autres intermédiaires ont le droit de se faire inscrire dans le registre.
+<sup>1</sup> Les intermédiaires d’assurance doivent disposer des capacités et des connaissances nécessaires à l’exercice de leur activité.
 
-###### Art. 44 Conditions d’enregistrement
+<sup>2</sup> Les entreprises d’assurance et les intermédiaires d’assurance définissent des normes minimales spécifiques à chaque branche d’assurance en matière de formation initiale et de formation continue.
 
-<sup>1</sup>
+<sup>3</sup> Le Conseil fédéral fixe les exigences que doivent remplir, en matière de formation initiale et de formation continue, les intermédiaires d’assurance pour lesquels il n’existe pas de normes minimales appropriées.
 
-N’est inscrite dans le registre qu’une personne qui:
-
-- a. a des qualifications professionnelles suffisantes ou, s’il s’agit d’une personne morale, fournit la preuve qu’elle dispose de suffisamment de collaborateurs ayant lesdites qualifications et
-- b. a conclu une assurance de la responsabilité civile professionnelle ou fourni des garanties financières équivalentes.
-
-<sup>2</sup> Le Conseil fédéral détermine les qualifications professionnelles requises et fixe le montant minimum des garanties financières. Il peut charger la FINMA de réglementer les détails techniques.
-
-###### Art. 45 Devoir d’information
+###### Art. 44 Activités prohibées
 
 <sup>1</sup>
 
-Lors du premier contact, l’intermédiaire doit au moins indiquer à l’assuré:
+Les intermédiaires d’assurance n’ont pas le droit d’exercer leur activité:
 
-- a. son identité et son adresse;
-- b. si les couvertures d’assurance qu’il propose dans une branche d’assurance déterminée se rapportent à une seule entreprise d’assurance ou à plusieurs et quelles sont ces entreprises;
-- c. ses liens contractuels avec une ou plusieurs entreprises d’assurance pour lesquelles il travaille et le nom de ces entreprises;
-- d. la personne qui peut être tenue responsable des négligences, fautes ou conseils erronés de l’intermédiaire en relation avec son activité;
-- e. la façon dont les données personnelles sont traitées, y compris le but, l’étendue et le destinataire des données et leur conservation.
+- a. en faveur d’entreprises d’assurance qui ne disposent pas de l’autorisation requise par la présente loi;
+- b. à la fois en qualité d’intermédiaire d’assurance lié et en qualité d’intermédiaire d’assurance non lié.
 
-<sup>2</sup> Les informations mentionnées à l’al. 1 doivent être fournies sur un support durable et accessible à l’assuré.
+<sup>2</sup> Les entreprises d’assurance n’ont pas le droit de collaborer avec des intermédiaires d’assurance qui ne disposent pas de l’enregistrement requis par la présente loi.
 
-<sup>3</sup> Le Conseil fédéral fixe les modalités d’application.
+###### Art. 45 Obligation d’information
+
+<sup>1</sup>
+
+L’intermédiaire d’assurance communique au preneur d’assurance les informations suivantes:
+
+- a. son nom et son adresse;
+- b. le genre d’intermédiation, lié ou non lié et, dans le premier cas, le nom et l’adresse des entreprises d’assurance sur mandat desquelles il agit;
+- c. la façon dont le preneur d’assurance peut s’informer sur la formation initiale et la formation continue de l’intermédiaire d’assurance;
+- d. l’identité de la personne à laquelle il est possible d’attribuer la responsabilité des négligences ou des fautes que l’intermédiaire d’assurance commet ou des informations erronées qu’il fournit dans le cadre de son activité;
+- e. la façon dont les données personnelles sont traitées, en particulier le but et l’étendue du traitement ainsi que les destinataires et la conservation des données traitées.
+
+<sup>2</sup> Les informations prévues à l’al. 1 doivent être formulées de manière compréhensible. Elles peuvent être mises à la disposition du preneur d’assurance sous une forme standardisée, sur papier ou électroniquement.
+
+<sup>3</sup> Elles doivent être fournies au preneur d’assurance de sorte que celui-ci puisse en avoir connaissance lorsqu’il propose ou accepte le contrat d’assurance.
+
+###### Art. 45a Prévention des conflits d’intérêts
+
+<sup>1</sup> Les intermédiaires d’assurance prennent des mesures organisationnelles adéquates pour prévenir les conflits d’intérêts qui pourraient survenir lors de l’intermédiation de services d’assurance ou pour exclure les désavantages qui pourraient résulter de ces conflits pour les preneurs d’assurance.
+
+<sup>2</sup> Si un désavantage pour les preneurs d’assurance ne peut être exclu, il doit leur être communiqué avant la conclusion du contrat d’assurance.
+
+<sup>3</sup> Le Conseil fédéral peut fixer les modalités; il peut définir en particulier les comportements qui sont proscrits dans tous les cas en raison de conflits d’intérêts.
+
+###### Art. 45b Publicité des rémunérations
+
+<sup>1</sup> Les intermédiaires d’assurance non liés peuvent accepter des rémunérations de la part d’entreprises d’assurance ou d’autres tiers s’ils ont informé expressément les preneurs d’assurance de cette rémunération.
+
+<sup>2</sup>
+
+Lorsqu’ils sont rétribués par les preneurs d’assurance, ils peuvent accepter des rémunérations de la part d’entreprises d’assurance ou d’autres tiers uniquement:
+
+- a. s’ils ont informé expressément les preneurs d’assurance de cette rémunération et que ceux-ci ont renoncé explicitement à ce que la rémunération leur soit transférée, ou
+- b. si la rémunération est transférée dans son intégralité aux preneurs d’assurance.
+
+<sup>3</sup> Les informations visées aux al. 1 et 2 doivent comprendre le type et l’ampleur de la rémunération et précéder la fourniture du service ou la conclusion du contrat. Si le montant ne peut être déterminé à l’avance, les preneurs d’assurance doivent être informés des critères de calcul et des ordres de grandeur. Sur demande, les intermédiaires d’assurance communiquent les montants effectivement reçus.
+
+<sup>4</sup> Par rémunération, on entend les prestations que les intermédiaires d’assurance non liés reçoivent de tiers en relation avec la fourniture d’un service, notamment les commissions de courtage, les autres commissions, les provisions, les rabais ou d’autres avantages pécuniaires.
 
 # Chapitre 5 Surveillance
 
@@ -497,24 +861,24 @@ Lors du premier contact, l’intermédiaire doit au moins indiquer à l’assur�
 La FINMA accomplit les tâches suivantes:
 
 - a. elle veille au respect de la législation sur la surveillance et du droit en matière d’assurance;
-- b. elle s’assure que les entreprises d’assurance offrent la garantie d’une activité irréprochable;
+- b.[^74] elle s’assure que les entreprises d’assurance et les intermédiaires d’assurance jouissent d’une bonne réputation et présentent toutes les garanties de respect des obligations découlant de la présente loi;
 - c. elle veille au respect du plan d’exploitation;
 - d. elle veille à ce que les entreprises d’assurance soient solvables, constituent les provisions techniques conformément aux dispositions et gèrent et investissent leurs biens correctement;
-- e. elle veille à ce que le règlement des sinistres relevant de l’assurance-responsabilité civile pour véhicules automobiles régi par la loi du 19 décembre 1958 sur la circulation routière[^27] soit effectué correctement;
-- f. elle protège les assurés contre les abus commis par des entreprises d’assurance ou des intermédiaires;
+- e. elle veille à ce que le règlement des sinistres relevant de l’assurance-responsabilité civile pour véhicules automobiles régi par la loi du 19 décembre 1958 sur la circulation routière[^75] soit effectué correctement;
+- f.[^76] elle protège les assurés contre les abus commis par des entreprises d’assurance ou des intermédiaires d’assurance;
 - g. elle intervient quand il se crée une situation susceptible de porter préjudice aux assurés ou aux consommateurs.
 
-<sup>2</sup> ...[^28]
+<sup>2</sup> …[^77]
 
 <sup>3</sup> Le Conseil fédéral fixe les modalités d’exécution des diverses tâches.
 
-###### Art. 47[^29] Droit de contrôle et obligation de renseigner en cas de délégation de fonctions
+###### Art. 47[^78] Droit de contrôle et obligation de renseigner en cas de délégation de fonctions
 
 <sup>1</sup> La FINMA peut effectuer des contrôles en tout temps.
 
-<sup>2</sup> Lorsqu’une entreprise d’assurance délègue des fonctions importantes à d’autres personnes physiques ou morales, l’obligation de renseigner et d’annoncer prévue à l’art. 29 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^30] s’applique aussi à ces personnes.
+<sup>2</sup> Lorsqu’une entreprise d’assurance délègue des fonctions importantes à d’autres personnes physiques ou morales, l’obligation de renseigner et d’annoncer prévue à l’art. 29 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^79] s’applique aussi à ces personnes.
 
-###### Art. 48[^31]
+###### Art. 48[^80]
 
 ###### Art. 49 Publication de décisions
 
@@ -522,13 +886,13 @@ La FINMA accomplit les tâches suivantes:
 
 <sup>2</sup> Les tribunaux suisses doivent remettre sans frais à la FINMA une copie de tous les jugements qui concernent des dispositions du droit du contrat d’assurance.
 
-###### Art. 50[^32]
+###### Art. 50[^81]
 
-## Section 2 Mesures de sûreté, liquidation et faillite[^33]
+## Section 2 <br>Mesures protectrices, mesures en cas de risque d’insolvabilité et liquidation[^82]
 
-###### Art. 51 Mesures de sûreté[^34]
+###### Art. 51 Mesures protectrices[^83]
 
-<sup>1</sup> Si une entreprise d’assurance ou un intermédiaire ne se conforme pas aux dispositions de la présente loi ou d’une ordonnance, à des décisions de la FINMA ou encore si les intérêts des assurés paraissent menacés d’une autre manière, la FINMA prend les mesures conservatoires qui lui paraissent nécessaires pour sauvegarder les intérêts des assurés.
+<sup>1</sup> Si une entreprise d’assurance, une société significative d’un groupe ou d’un conglomérat ou un intermédiaire d’assurance ne se conforme pas aux dispositions de la présente loi, à celles d’une ordonnance ou aux décisions de la FINMA, ou si les intérêts des assurés paraissent menacés de toute autre manière, la FINMA prend les mesures protectrices qui lui paraissent nécessaires pour sauvegarder les intérêts des assurés.[^84]
 
 <sup>2</sup>
 
@@ -541,90 +905,367 @@ Elle peut notamment:
 - e. ordonner la réalisation de la fortune liée;
 - f. exiger la révocation des personnes chargées de la haute direction, de la surveillance, du contrôle et de la gestion ou du mandataire général, ainsi que de l’actuaire responsable et leur interdire d’exercer toute activité dans le domaine de l’assurance pour une durée de cinq ans au plus;
 - g. radier un intermédiaire du registre au sens de l’art. 42;
-- h.[^35] attribuer des actifs de l’entreprise d’assurance à la fortune liée jusqu’à hauteur du débit au sens de l’art. 18;
-- i.[^36] accorder un sursis ou proroger les échéances en cas de risque d’insolvabilité.
+- h.[^85] attribuer des actifs de l’entreprise d’assurance à la fortune liée jusqu’à hauteur du débit au sens de l’art. 18;
+- i.[^86] accorder un sursis ou proroger des échéances.
 
-<sup>3</sup> Elle fait publier ces mesures de manière appropriée lorsque la publication est nécessaire à l’exécution des mesures ou à la protection de tiers.[^37]
+<sup>3</sup> Elle fait publier ces mesures de manière appropriée lorsque la publication est nécessaire à l’exécution des mesures ou à la protection de tiers. Elle peut renoncer à la publication si cette dernière est susceptible de compromettre l’objectif des mesures ordonnées.[^87]
 
-###### Art. 52[^38] Liquidation
+<sup>4</sup> Le sursis déploie les effets prévus à l’art. 297 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^88], dans la mesure où la FINMA n’en décide pas autrement pour ce qui est du cours des intérêts.[^89]
+
+###### Art. 51a[^90] Mesures en cas de risque d’insolvabilité
+
+<sup>1</sup>
+
+S’il existe des raisons sérieuses d’admettre qu’une entreprise d’assurance est surendettée ou rencontre des problèmes de liquidité importants, la FINMA peut ordonner:
+
+- a. des mesures protectrices selon l’art. 51;
+- b. l’assainissement, conformément à la section 2*a* du présent chapitre;
+- c. la faillite assurantielle, conformément à la section 2*b* du présent chapitre.
+
+<sup>2</sup> La FINMA attribue des actifs de l’entreprise d’assurance à la fortune liée jusqu’à hauteur du débit au sens de l’art. 18, avant d’ordonner des mesures selon les sections 2*a* et 2*b* du présent chapitre.
+
+<sup>3</sup> Les mesures protectrices peuvent être ordonnées isolément ou conjointement à un assainissement ou une faillite assurantielle.
+
+<sup>4</sup>
+
+Les instruments d’emprunt approuvés par la FINMA comme instruments de capital amortisseurs de risque imputables au capital porteur de risque selon l’art. 9*a* ou pouvant être pris en compte dans le capital cible selon l’art. 9*a* ne sont pas pris en compte lors de la constatation du surendettement, si le contrat prévoit irrévocablement:
+
+- a. que, en cas de liquidation, de faillite ou d’assainissement, la créance en capital et le paiement des intérêts sont colloqués après toutes les créances non subordonnées et toutes les créances subordonnées qui ne peuvent pas être imputées au capital porteur de risque selon l’art. 9*a* ou prises en compte dans le capital cible selon l’art. 9*a*;
+- b. que la créance en capital et le paiement des intérêts ne peuvent être remboursés que si toutes les créances prioritaires sont couvertes, y compris en cas de liquidation, de faillite ou d’assainissement, et
+- c. qu’aucun paiement sur la créance en capital ni aucun paiement des intérêts n’est effectué si cela peut entraîner de sérieux problèmes de liquidités.
+
+<sup>5</sup> L’existence et les effets de ces instruments d’emprunts doivent être démontrés de manière transparente dans le cadre de la comptabilité.
+
+<sup>6</sup> Les dispositions relatives à la procédure concordataire (art. 293 à 336 LP[^91]) et sur l’obligation d’aviser le juge (art. 716*a*, al. 1, ch. 7, 725*a*, al. 3, 725*b*, al. 3, et 728*c*, al. 3, CO[^92]) ne s’appliquent pas aux entreprises d’assurance.
+
+<sup>7</sup> Les décisions de la FINMA concernent l’ensemble des valeurs patrimoniales de l’entreprise d’assurance, actifs et passifs inclus, que ceux-ci se trouvent en Suisse ou à l’étranger, ainsi que les contrats.
+
+###### Art. 51b[^93] Primauté des accords de compensation, de réalisation et de transfert
+
+<sup>1</sup>
+
+Ne sont pas soumis aux dispositions des sections 2 à 2*c* du présent chapitre les accords conclus au préalable sur:
+
+- a. la compensation de créances, y compris la méthode convenue et la détermination de la valeur;
+- b. la réalisation de gré à gré de garanties constituées sous la forme de valeurs mobilières ou d’autres instruments financiers dont la valeur peut être déterminée de façon objective;
+- c. le transfert de créances et d’engagements ainsi que de garanties sous la forme de valeurs mobilières ou d’autres instruments financiers dont la valeur peut être déterminée de façon objective.
+
+<sup>2</sup> L’art. 52*g* est réservé.
+
+###### Art. 52[^94] Liquidation
 
 Lorsque la FINMA retire son autorisation d’exploitation à une entreprise d’assurance, celle-ci est dissoute. La FINMA désigne le liquidateur et surveille son activité.
 
-###### Art. 53[^39] Ouverture de la faillite
+## Section 2a[^95] Assainissement
 
-<sup>1</sup> Si des raisons sérieuses font craindre qu’une entreprise d’assurance ne soit surendettée ou qu’elle n’ait des problèmes de liquidité importants, la FINMA, à défaut de perspectives d’assainissement ou si l’assainissement a échoué, retire l’autorisation, prononce la faillite et la publie.
+###### Art. 52a Procédure
 
-<sup>2</sup> Les dispositions relatives à la procédure concordataire (art. 293 à 336 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP[^40]) et sur l’obligation d’aviser le tribunal (art. 716*a*, al. 1, ch. 8, 725*a*, al. 3, 725*b*, al. 3, et 728*c*, al. 3, du code des obligations[^41]) ne s’appliquent pas aux entreprises d’assurance.[^42]
+<sup>1</sup> Lorsqu’il paraît vraisemblable qu’un assainissement aboutira ou que certains services d’assurance pourront être maintenus, la FINMA peut ordonner une procédure d’assainissement.
 
-<sup>3</sup> La FINMA nomme un ou plusieurs liquidateurs de la faillite. Ceux-ci sont soumis à sa surveillance et lui font rapport à sa demande.
+<sup>2</sup> Elle rend les décisions nécessaires à l’exécution de la procédure d’assainissement.
 
-###### Art. 54[^43] Effets et procédure
+<sup>3</sup> Elle peut confier l’élaboration et la mise en œuvre d’un plan d’assainissement à un tiers (délégué à l’assainissement).
 
-<sup>1</sup> La décision de liquidation déploie les effets de l’ouverture de la faillite au sens des art. 197 à 220 LP[^44].
+<sup>4</sup> Elle peut préciser les modalités de la procédure.
 
-<sup>2</sup> Sous réserve des dispositions qui suivent, la faillite est exécutée selon les règles prescrites aux art. 221 à 270 LP.
+###### Art. 52b Plan d’assainissement
 
-<sup>3</sup> La FINMA peut prendre des décisions et des mesures dérogeant à ces règles.
+<sup>1</sup>
 
-###### Art. 54a[^45] Créances nées de contrats d’assurance
+Le plan d’assainissement présente la manière d’écarter le risque d’insolvabilité de l’entreprise d’assurance et arrête les mesures nécessaires à cet effet. Il peut notamment prévoir:
 
-<sup>1</sup> Les créances d’assurés qui peuvent être constatées au moyen des livres de l’entreprise d’assurance sont réputées produites.
+- a. le transfert de tout ou partie du portefeuille d’assurance ainsi que d’autres parties de l’entreprise d’assurance, actifs et passifs inclus, à un autre sujet de droit;
+- b. la réduction du capital propre et la création d’un nouveau capital propre, la conversion des capitaux de tiers en capital propre ainsi que la réduction des créances;
+- c. la modification matérielle des contrats d’assurance, en particulier la limitation des droits des assurés résultant des contrats ou l’exclusion de ces droits.
 
-<sup>2</sup> Le produit de la fortune liée sert en premier lieu à couvrir les créances découlant des contrats d’assurance garantis en vertu de l’art. 17. Le solde éventuel est versé à la masse.
+<sup>2</sup> Il doit garantir qu’après son assainissement, l’entreprise d’assurance respectera les conditions requises pour l’obtention de l’autorisation ainsi que les autres prescriptions légales.
 
-###### Art. 54b[^46] Assemblée des créanciers et commission de surveillance
+<sup>3</sup> Le plan d’assainissement peut déroger aux exigences visées à l’al. 2 si l’assainissement se limite à la liquidation ordonnée du portefeuille d’assurance existant et exclut la conclusion de nouvelles affaires.
+
+###### Art. 52c Transfert de tout ou partie du portefeuille d’assurance ou d’autres parties de l’entreprise d’assurance
+
+<sup>1</sup> En cas de transfert fondé sur l’art. 52*b*, al. 1, let. a, le repreneur remplace l’entreprise d’assurance dès l’homologation du plan d’assainissement. La loi du 3 octobre 2003 sur la fusion[^96] ne s’applique pas.
+
+<sup>2</sup> Dans des cas dûment justifiés, la FINMA peut accorder au repreneur un assouplissement temporaire des exigences prudentielles relatives au portefeuille transféré, pour autant que les intérêts des assurés soient préservés.
+
+<sup>3</sup> Si une partie seulement des actifs, des passifs et des contrats est transférée à un autre sujet de droit, la FINMA détermine la compensation des sujets concernés.
+
+<sup>4</sup> Le prélèvement de droits de mutation cantonaux et communaux est exclu en cas de transfert selon l’art. 52*b*, al. 1, let. a. La perception d’émoluments couvrant les coûts est réservée.
+
+###### Art. 52d Réduction du capital propre, création d’un nouveau capital propre, conversion des capitaux de tiers en capital propre et réduction des créances
+
+<sup>1</sup> En cas de création d’un nouveau capital propre, le droit de souscription préférentiel peut être retiré aux anciens propriétaires, dans la mesure où son exercice pourrait compromettre l’assainissement.
+
+<sup>2</sup>
+
+Sont exclues de la conversion et de la réduction:
+
+- a. les créances compensables et les créances garanties;
+- b. les créances nées d’engagements que l’entreprise d’assurance était habilitée à contracter, avec l’approbation de la FINMA ou celle du chargé d’enquête ou du délégué à l’assainissement nommés par la FINMA, pendant la durée des mesures prévues à l’art. 51, al. 2, let. a, b, d, e et i, ou pendant une procédure d’assainissement;
+- c. les créances nées de contrats d’assurance pour lesquels une fortune liée au sens de l’art. 17 est prescrite et suffit à garantir les prétentions.
+
+<sup>3</sup>
+
+La conversion des capitaux de tiers en capital propre et la réduction des créances ne sont possibles que si:
+
+- a. le capital social a été entièrement réduit;
+- b. les instruments de capital amortisseurs de risque qui, en cas d’évènements définis par contrat, prévoient une conversion en capital propre ou une réduction des créances, ont été entièrement réduits ou convertis en capital propre.
+
+<sup>4</sup>
+
+La conversion des capitaux de tiers en capital propre et la réduction des créances sont effectuées dans l’ordre suivant:
+
+- a. créance en capital et paiement des intérêts d’instruments d’emprunt approuvés par la FINMA comme instruments de capital amortisseurs de risque imputables au capital porteur de risque selon l’art. 9*a* ou pouvant être pris en compte dans le capital cible selon l’art. 9*a*;
+- b. autres créances subordonnées;
+- c. créances de troisième classe au sens de l’art. 219, al. 4, LP[^97];
+- d. créances nées de contrats d’assurance pour lesquels aucune fortune liée au sens de l’art. 17 n’est prescrite;
+- e. créances nées de contrats d’assurance pour lesquels une fortune liée au sens de l’art. 17 est prescrite, dans la mesure où elles ne sont pas couvertes;
+- f. créances de deuxième classe au sens de l’art. 219, al. 4, LP;
+- g. créances de première classe au sens de l’art. 219, al. 4, LP.
+
+<sup>5</sup> Si, après la conversion, une participation qualifiée au sens de l’art. 21, al. 2, est constatée, l’exercice du droit de vote de la partie des voix qui dépasse 10 % des droits de vote est suspendu jusqu’à ce que la FINMA ait évalué la participation.
+
+###### Art. 52e Modification des contrats d’assurance
+
+<sup>1</sup> La modification des contrats d’assurance est soumise aux mêmes conditions que celles qui sont applicables à la conversion des capitaux de tiers en capital propre et à la réduction des créances, et est effectuée dans le même ordre (art. 52*d*).
+
+<sup>2</sup> Si le plan d’assainissement le prévoit et que cela sert l’intérêt général des assurés, les diverses catégories de contrats d’assurance peuvent être modifiées de manière différenciée.
+
+<sup>3</sup>
+
+Une modification différenciée des catégories de contrats est réputée servir l’intérêt général des assurés lorsqu’elle:
+
+- a. permet d’assainir tout ou partie de l’entreprise d’assurance, ou
+- b. fournit une contribution à l’assainissement plus importante que l’égalité de traitement des assurés.
+
+###### Art. 52f Droits des assurés en cas de conversion des capitaux de tiers en capital propre, de réduction des créances ou de modification des contrats
+
+<sup>1</sup> L’entreprise d’assurance est tenue de s’adresser individuellement aux preneurs d’assurance dans les 30 jours suivant l’entrée en vigueur du plan d’assainissement pour les informer de l’atteinte aux droits des assurés et de leur droit de résiliation.
+
+<sup>2</sup> Les preneurs d’assurance ont le droit de résilier le contrat d’assurance avec effet immédiat dans les trois mois qui suivent le moment où ils ont été informés.
+
+<sup>3</sup> Si leurs droits sont restreints dans le cadre d’un transfert à un autre sujet de droit fondé sur l’art. 52*b*, al. 1, let. a, les assurés peuvent faire valoir, à l’égard de l’entreprise d’assurance devant être assainie une créance compensatrice de même rang à hauteur de leur perte financière.
+
+###### Art. 52g Ajournement de la résiliation de contrats
+
+<sup>1</sup>
+
+Lorsqu’elle ordonne ou autorise des mesures au sens des art. 51*a* à 52*m*, la FINMA peut ajourner:
+
+- a. la résiliation de contrats et l’exercice de droits de résiliation de ces contrats;
+- b. l’exercice des droits de compensation, de réalisation et de transfert visés à l’art. 51*b*.
+
+<sup>2</sup> Elle peut ordonner l’ajournement uniquement si les mesures justifient la résiliation ou l’exercice des droits visés à l’al. 1.
+
+<sup>3</sup> Elle peut l’ordonner pour deux jours ouvrables au plus. Elle fixe le début et la fin de l’ajournement.
+
+<sup>4</sup> Ne font pas l’objet d’un ajournement de la résiliation des contrats au sens de la présente disposition les obligations de paiement et de livraison en cours, en particulier celles qui découlent d’opérations sur dérivés, de prêts de titres et de mises en pension de titres envers des contreparties d’une infrastructure des marchés financiers.
+
+<sup>5</sup>
+
+L’ajournement est exclu ou caduc si la résiliation ou l’exercice d’un droit visé à l’al. 1:
+
+- a. n’a pas de rapport avec les mesures, et
+- b. est dû au comportement de l’entreprise d’assurance faisant l’objet de la procédure d’insolvabilité ou du sujet de droit reprenant tout ou partie des contrats.
+
+<sup>6</sup> Si les conditions requises pour l’obtention de l’autorisation et les autres dispositions légales sont respectées après l’échéance de l’ajournement, le contrat subsiste, et les droits visés à l’al. 1 qui sont liés aux mesures ne peuvent plus être exercés.
+
+###### Art. 52h Ajournement de la résiliation de contrats de réassurance
+
+<sup>1</sup> Lorsqu’elle ordonne ou autorise des mesures au sens des art. 52*a* à 52*m* à l’encontre d’une entreprise d’assurance directe, la FINMA peut ajourner la résiliation de contrats de réassurance ou l’exercice de droits de résiliation de ces contrats.
+
+<sup>2</sup> Elle peut ordonner l’ajournement uniquement si les mesures justifient la résiliation ou l’exercice des droits visés à l’al. 1.
+
+<sup>3</sup> Elle peut l’ordonner pour quatre mois au plus. Elle en fixe le début et la fin. Si elle a homologué un plan d’assainissement au sens de l’art. 52*b*, l’ajournement prend fin au plus tard deux mois après l’homologation.
+
+<sup>4</sup> Afin de préserver les intérêts des entreprises de réassurance concernées, la FINMA peut leur accorder, pendant la durée de l’ajournement, un droit de regard sur l’entreprise d’assurance directe.
+
+###### Art. 52i Effet de l’assainissement d’une entreprise d’assurance directe sur les contrats de réassurance
+
+<sup>1</sup> Les créances à l’égard de l’entreprise de réassurance nées de contrats de réassurance sont calculées sur la base des prestations d’assurance que l’entreprise d’assurance directe aurait dû fournir aux assurés, sans la réduction visée aux art. 52*d* et 52*e*.
+
+<sup>2</sup>
+
+La FINMA peut:
+
+- a. consulter le règlement des sinistres couverts par les prestations réduites de l’assurance directe et ordonner des mesures organisationnelles appropriées, afin que la diligence requise soit apportée durablement au règlement des sinistres couverts par les prestations réduites de l’assurance directe, ou
+- b. octroyer aux entreprises de réassurance concernées des droits de consultation supplémentaires.
+
+###### Art. 52j Homologation du plan d’assainissement
+
+<sup>1</sup>
+
+La FINMA homologue le plan d’assainissement notamment si ce dernier:
+
+- a. est conforme aux dispositions de l’art. 52*b*;
+- b. est fondé sur une évaluation des actifs et des passifs de l’entreprise d’assurance ainsi qu’une estimation prudente de l’assainissement requis qui soit conforme aux principes de l’établissement régulier des comptes;
+- c. n’est pas, selon toute vraisemblance, économiquement moins favorable aux créanciers que l’ouverture immédiate de la faillite;
+- d. tient compte de la priorité des intérêts des créanciers sur ceux des propriétaires ainsi que de l’ordre des créanciers, et
+- e. tient compte de manière appropriée des liens juridiques ou économiques entre les actifs, les passifs et les relations contractuelles.
+
+<sup>2</sup> L’approbation des propriétaires de l’entreprise d’assurance n’est pas nécessaire.
+
+<sup>3</sup> La FINMA publie les grandes lignes du plan d’assainissement. Elle indique en même temps comment les créanciers et les propriétaires concernés peuvent consulter ce plan.
+
+###### Art. 52k Refus du plan d’assainissement
+
+<sup>1</sup> Si le plan d’assainissement porte atteinte aux droits des créanciers, la FINMA fixe, au plus tard lors de son homologation, un délai dans lequel les créanciers peuvent le refuser.
+
+<sup>2</sup> Si au moins la moitié des créanciers connus refusent le plan d’assainissement, la FINMA ordonne la faillite.
+
+###### Art. 52l Effets juridiques du plan d’assainissement
+
+<sup>1</sup> Les mesures du plan d’assainissement prennent effet à l’expiration du délai fixé à l’art. 52*k*, al. 1, si ce délai n’a pas été utilisé.
+
+<sup>2</sup> Les inscriptions au registre foncier, au registre du commerce ou à d’autres registres n’ont qu’une portée déclaratoire. Elles doivent être effectuées le plus rapidement possible.
+
+###### Art. 52m Prétentions
+
+<sup>1</sup> Dès que la FINMA a homologué le plan d’assainissement, l’entreprise d’assurance est autorisée à demander la révocation d’actes juridiques, conformément aux art. 285 à 292 LP[^98].
+
+<sup>2</sup> Si le plan d’assainissement exclut pour l’entreprise d’assurance le droit de demander la révocation d’actes juridiques, chaque créancier est habilité à demander une telle révocation dans les limites où le plan d’assainissement porte atteinte à ses droits.
+
+<sup>3</sup> La révocation selon les art. 285 à 292 LP des actes juridiques accomplis en exécution d’un plan d’assainissement homologué par la FINMA est exclue.
+
+<sup>4</sup> Le moment déterminant pour le calcul des délais prévus aux art. 286 à 288 LP est celui de l’homologation du plan d’assainissement, en lieu et place de celui de l’ouverture de la faillite. Si la FINMA a ordonné au préalable une mesure protectrice au sens de l’art. 51, al. 2, let. a, b, d, e ou i, le moment déterminant pour le calcul est celui où la mesure a été ordonnée.
+
+<sup>5</sup> Le droit de révocation se prescrit par trois ans à compter du jour de l’homologation du plan d’assainissement.
+
+<sup>6</sup> Les al. 1 à 3 s’appliquent par analogie aux prétentions en matière de responsabilité au sens des art. 752 à 760 CO[^99].
+
+## Section 2b Faillite assurantielle[^100]
+
+###### Art. 53[^101] Ouverture de la faillite
+
+<sup>1</sup> Si les conditions visées à l’art. 51*a*, al. 1, sont remplies et qu’il n’existe aucune perspective d’assainissement ou que l’assainissement a échoué, la FINMA retire l’autorisation à l’entreprise d’assurance, prononce la faillite et la publie.
+
+<sup>2</sup> La FINMA nomme un ou plusieurs liquidateurs de la faillite. Ceux-ci sont soumis à sa surveillance et lui font rapport à sa demande.
+
+###### Art. 54[^102] Effets et procédure
+
+<sup>1</sup> La décision de liquidation déploie les effets de l’ouverture de la faillite au sens des art. 197 à 220 LP[^103].
+
+<sup>2</sup> La faillite est exécutée selon les règles prescrites aux art. 221 à 270 LP. La FINMA peut en outre rendre des décisions dérogatoires, sous réserve des dispositions de la présente section.[^104]
+
+<sup>3</sup> Elle peut préciser les modalités de la procédure.[^105]
+
+###### Art. 54a[^106] Créances d’assurés nées de contrats d’assurance
+
+<sup>1</sup> Les créances d’assurés nées de contrats d’assurance prennent rang dans la deuxième classe définie à l’art. 219, al. 4, LP[^107], mais ne sont remboursées à partir de la masse en faillite qu’une fois réglées toutes les autres créances de deuxième classe. Parmi les créances non couvertes nées de contrats d’assurance, sont d’abord remboursées celles pour lesquelles une fortune liée au sens de l’art. 17 de la présente loi doit être constituée, puis celles pour lesquelles aucune fortune liée ne doit être constituée.
+
+<sup>2</sup> Les créances visées à l’al. 1 sont réputées produites si elles peuvent être constatées au moyen des livres de l’entreprise d’assurance.
+
+###### Art. 54a<sup>bis</sup>[^108] Fortune liée
+
+<sup>1</sup> Le produit de la fortune liée sert prioritairement à couvrir les créances d’assurés garanties par celle-ci en vertu de l’art. 17. L’excédent éventuel est réparti au prorata entre les éventuelles autres fortunes liées de l’entreprise d’assurance. Le solde éventuel est versé à la masse en faillite.
+
+<sup>2</sup>
+
+Avant l’entrée en force de l’état de collocation, le liquidateur de la faillite peut rembourser tout ou partie des créances relevant d’actifs garantis par une fortune liée, pour autant que:
+
+- a. cela ne nuise pas à l’égalité de traitement des assurés sur le plan financier, et que
+- b. l’examen provisoire des créances concernées justifie que le montant à payer pour ces créances soit admis dans l’état de collocation.
+
+<sup>3</sup> Le liquidateur de la faillite doit exiger la restitution des remboursements effectués à tort. En l’absence de restitution, il ne répond de ceux-ci que s’il a enfreint ses obligations intentionnellement ou par négligence grave lors du remboursement des créances au sens de l’al. 2.
+
+###### Art. 54a<sup>ter</sup>[^109] Instruments d’emprunt assimilables à du capital propre
+
+En cas de faillite, la créance en capital et le paiement des intérêts d’instruments de capital amortisseurs de risque approuvés par la FINMA comme instruments de capital amortisseurs de risque imputables au capital porteur de risque selon l’art. 9*a*ou pouvant être pris en compte dans le capital cible selon l’art. 9*a* sont payés après toutes les créances non subordonnées et toutes les créances subordonnées non imputables au capital porteur de risque selon l’art. 9*a*ou ne pouvant être prises en compte dans le capital cible selon l’art. 9*a*.
+
+###### Art. 54b[^110] Assemblée des créanciers et commission de surveillance
 
 <sup>1</sup>
 
 Le liquidateur de la faillite peut proposer à la FINMA d’adopter les mesures suivantes:
 
-- a. constituer une assemblée de créanciers et définir ses compétences ainsi que le quorum en nombre de membres présents et en nombre de voix;
-- b. mettre en place une commission de surveillance et définir sa composition et ses compétences.
+- a. constituer une assemblée de créanciers et en définir les compétences ainsi que le quorum des présences et des voix nécessaires à la prise des décisions;
+- b. mettre en place une commission de surveillance et en définir la composition et les compétences.
 
 <sup>2</sup> La FINMA n’est pas liée par les propositions du liquidateur de la faillite.
 
-###### Art. 54c[^47] Distribution et clôture de la procédure
+###### Art. 54b<sup>bis</sup>[^111] Engagements contractés lors de mesures protectrices ou pendant la procédure d’assainissement
 
-<sup>1</sup> Lorsque tous les actifs sont réalisés et que toutes les procédures concernant la détermination des masses active et passive sont achevées, les liquidateurs de la faillite établissent le tableau de distribution final et le compte final, puis les soumettent à la FINMA pour approbation. Les procédures découlant d’une cession de droits selon l’art. 260 LP[^48] ne sont pas concernées.[^49]
+En cas de faillite, les engagements que l’entreprise d’assurance était habilitée à contracter, avec l’approbation de la FINMA ou celle du chargé d’enquête ou du délégué à l’assainissement nommés par la FINMA, pendant la durée des mesures prévues à l’art. 51, al. 2, let. a, b, d, e et i, ou pendant une procédure d’assainissement sont remboursés avant tous les autres.
 
-<sup>2</sup> La décision d’approbation, le tableau de distribution et le compte final sont déposés pendant 30 jours pour consultation. Le dépôt est publié dans la Feuille officielle suisse du commerce et sur le site Internet de la FINMA; il est annoncé au préalable à chaque créancier avec la mention de sa part et aux propriétaires.[^50]
+###### Art. 54c[^112] Distribution et clôture de la procédure
+
+<sup>1</sup> Lorsque tous les actifs sont réalisés et que toutes les procédures concernant la détermination des masses active et passive sont achevées, les liquidateurs de la faillite établissent le tableau de distribution final et le compte final, puis les soumettent à la FINMA pour approbation. Les procédures découlant d’une cession de droits selon l’art. 260 LP[^113] ne sont pas concernées.[^114]
+
+<sup>2</sup> Avant leur approbation, le tableau de distribution et le compte final sont déposés pour consultation pendant dix jours. Le dépôt et l’approbation sont publiés dans la Feuille officielle suisse du commerce et sur le site Internet de la FINMA.[^115]
 
 <sup>3</sup> La FINMA prend les mesures nécessaires pour clore la procédure. Elle publie sa décision.
 
-###### Art. 54d[^51] Procédures d’insolvabilité étrangères
+## Section 2c Procédure[^116]
 
-Les art. 37*f* et 37*g* de la loi du 8 novembre 1934 sur les banques[^52] s’appliquent par analogie à la reconnaissance des décisions de faillite et des mesures d’insolvabilité étrangères, ainsi qu’à la coordination avec les procédures d’insolvabilité étrangères.
+###### Art. 54d[^117] Recours contre l’homologation du plan d’assainissement
 
-###### Art. 54e[^53] Recours
+<sup>1</sup> Lorsqu’il admet un recours formé contre l’homologation du plan d’assainissement, le tribunal ne peut accorder qu’une indemnité.
 
-<sup>1</sup> Dans les procédures de faillite, les créanciers et les propriétaires d’une assurance ou d’une société du groupe ou du conglomérat significative ne peuvent recourir que contre les opérations de réalisation ainsi que contre l’approbation du tableau de distribution et du compte final. Les recours au sens de l’art. 17 LP[^54] sont exclus.
+<sup>2</sup> L’indemnité prend en règle générale la forme d’une attribution d’actions, d’autres droits de participation, d’options ou de bons de récupération.
 
-<sup>2</sup> Le délai de recours contre l’approbation du tableau de distribution et du compte final commence à courir le jour suivant leur dépôt.
+###### Art. 54e[^118] Recours des créanciers et des propriétaires lors de mesures en cas d’insolvabilité
 
-<sup>3</sup> Les recours formés dans les procédures de faillite n’ont pas d’effet suspensif. Le juge instructeur peut accorder l’effet suspensif à la requête d’une partie.
+<sup>1</sup>
 
-## Section 3 Mesures supplémentaires applicables aux assurances sur la vie[^55]
+Dans les procédures visées à l’art. 51*a*, al. 1, les créanciers et les propriétaires d’une entreprise d’assurance ou d’une société significative d’un groupe ou d’un conglomérat peuvent recourir uniquement contre:
 
-###### Art. 55 Faillite de l’entreprise d’assurance
+- a. l’homologation du plan d’assainissement;
+- b. les opérations de réalisation;
+- c. l’approbation du tableau de distribution et du compte final.
 
-<sup>1</sup> En dérogation à l’art. 37, al. 1, de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^56], l’ouverture de la faillite n’entraîne pas l’extinction des assurances sur la vie garanties par la fortune liée.
+<sup>2</sup> Les opérations de réalisation du liquidateur de la faillite sont considérées comme des actes matériels. Toute personne qui a un intérêt digne de protection peut exiger que la FINMA prenne une décision conformément à l’art. 25*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^119].
+
+<sup>3</sup> La plainte prévue à l’art. 17 LP[^120] est exclue dans ces procédures.
+
+###### Art. 54f[^121] Délais de recours
+
+<sup>1</sup> Le délai de recours contre l’homologation du plan d’assainissement et contre les opérations de réalisation est de dix jours. L’art. 22*a* PA[^122] n’est pas applicable.
+
+<sup>2</sup> Le délai de recours contre l’homologation du plan d’assainissement commence à courir le jour suivant la publication des grandes lignes du plan d’assainissement. Le délai de recours contre l’approbation du tableau de distribution et du compte final commence à courir le jour suivant la publication de l’approbation.
+
+###### Art. 54g[^123] Effet suspensif
+
+Les recours formés dans les procédures visées à l’art. 51*a*, al. 1, n’ont pas d’effet suspensif. Le juge instructeur peut accorder l’effet suspensif à la requête d’une partie. L’octroi de l’effet suspensif est exclu pour les recours contre:
+
+- a. le prononcé de mesures protectrices;
+- b. le prononcé d’une procédure d’assainissement;
+- c. l’homologation du plan d’assainissement;
+- d. l’ordre de faillite.
+
+###### Art. 54h[^124] Fonds national de garantie
+
+Si le Fonds national de garantie doit remplir la tâche prévue à l’art. 76, al. 4, let. b, de la loi fédérale du 19 décembre 1958 sur la circulation routière[^125] à cause de l’insolvabilité d’une entreprise d’assurance, il a qualité de créancier dans les procédures visées à l’art. 51*a*, al. 1, de la présente loi afin de préserver ses intérêts.
+
+###### Art. 54i[^126] Reconnaissance des décisions de faillite et des mesures prononcées à l’étranger
+
+<sup>1</sup> La FINMA statue sur la reconnaissance des décisions de faillite et des mesures en cas d’insolvabilité prononcées à l’étranger à l’encontre d’une entreprise d’assurance.
 
 <sup>2</sup>
 
-La FINMA peut, pour les assurances mentionnées à l’al. 1:
+Elle peut remettre le patrimoine situé en Suisse à la masse en faillite étrangère sans ouvrir de procédure en Suisse si la procédure d’insolvabilité engagée à l’étranger remplit les conditions suivantes:
 
-- a. soit interdire le rachat et les prêts et avances sur police et, dans le cas prévu à l’art. 36 de la loi fédérale du 2 avril 1908 sur le contrat d’assurance, le paiement de la réserve mathématique;
-- b. soit accorder un sursis à l’entreprise d’assurance pour l’exécution de ses obligations et aux preneurs d’assurance pour le paiement de leurs primes.
+- a. elle traite de manière équivalente les créances garanties par gage et les créances privilégiées en vertu de l’art. 219 LP[^127] des créanciers domiciliés en Suisse, ainsi que les créances nées de contrats d’assurance garanties conformément à l’art. 17 de la présente loi;
+- b. elle prend dûment en compte les autres créances des créanciers domiciliés en Suisse.
 
-<sup>3</sup> Pendant le sursis au paiement des primes, l’assurance ne peut être résiliée ou transformée en une assurance libérée du paiement des primes qu’à la demande écrite du preneur d’assurance.
+<sup>3</sup> Elle peut aussi reconnaître les décisions de faillite et les mesures prononcées dans l’État où l’entreprise d’assurance a son siège effectif.
 
-###### Art. 56[^57] Réalisation de la fortune liée
+<sup>4</sup> Si une procédure suisse est ouverte pour le patrimoine situé en Suisse, les créanciers colloqués dans la troisième classe visée à l’art. 219, al. 4, LP ainsi que les créanciers domiciliés à l’étranger peuvent également être admis à l’état de collocation.
 
-1 Si la FINMA ne prend pas de mesures particulières, notamment si le transfert du portefeuille d’assurance au sens de l’art. 51, al. 2, let. d, n’est pas possible, elle ordonne la réalisation de la fortune liée.
+<sup>5</sup> Si l’entreprise d’assurance a une succursale en Suisse, la procédure prévue à l’art. 50, al. 1, LP est admissible jusqu’au moment où l’état de collocation visé à l’art. 172 de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)[^128] entre en force.
 
-<sup>2</sup> La décision de réalisation entraîne la caducité des contrats d’assurance. Dès ce moment, les preneurs d’assurance et ayants droit peuvent exercer les droits prévus à l’art. 36, al. 3, de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^58] et faire valoir les créances résultant des assurances échues et des parts de bénéfices créditées.
+<sup>6</sup> Les art. 166 à 175 LDIP s’appliquent au surplus.
 
-## Section 4 Mesures conservatoires supplémentaires applicables aux entreprises d’assurance étrangères
+###### Art. 54j[^129] Coordination avec des procédures ouvertes à l’étranger
+
+<sup>1</sup> Si l’entreprise d’assurance fait l’objet d’une procédure d’exécution forcée à l’étranger, la FINMA coordonne autant que possible la procédure d’insolvabilité avec les organes étrangers compétents.
+
+<sup>2</sup> Lorsqu’un créancier a déjà été partiellement désintéressé dans une procédure menée à l’étranger en lien avec la procédure d’insolvabilité, le montant qu’il a obtenu est imputé, après déduction des frais encourus, sur le dividende qui lui revient dans la procédure d’insolvabilité ouverte en Suisse.
+
+## Section 3 …
+
+###### Art. 55 et 56[^130]
+
+## Section 4 Mesures protectrices supplémentaires applicables aux entreprises d’assurance étrangères[^131]
 
 ###### Art. 57 Exclusion des créances de tiers
 
@@ -632,7 +1273,7 @@ Pour une entreprise étrangère, un droit de gage est constitué, de par la loi,
 
 ###### Art. 58 For de la poursuite et réalisation forcée
 
-<sup>1</sup> Pour les créances découlant des contrats d’assurance devant être garantis en vertu de la présente loi, l’entreprise d’assurance étrangère est poursuivie en réalisation de gage au siège de sa succursale suisse (art. 151 ss LP[^59]). Si la FINMA libère un immeuble en vue de sa réalisation, la poursuite est continuée au lieu de situation de l’immeuble.
+<sup>1</sup> Pour les créances découlant des contrats d’assurance devant être garantis en vertu de la présente loi, l’entreprise d’assurance étrangère est poursuivie en réalisation de gage au siège de sa succursale suisse (art. 151 ss LP[^132]). Si la FINMA libère un immeuble en vue de sa réalisation, la poursuite est continuée au lieu de situation de l’immeuble.
 
 <sup>2</sup> L’office des poursuites informe dans les trois jours la FINMA de toute réquisition de vente du gage qui lui est parvenue.
 
@@ -646,7 +1287,7 @@ Si l’autorité de surveillance du pays où l’entreprise d’assurance a son 
 
 ###### Art. 60 Renonciation
 
-<sup>1</sup> Une entreprise d’assurance qui renonce à l’agrément doit soumettre à la FINMA pour approbation un plan de liquidation.
+<sup>1</sup> Une entreprise d’assurance qui renonce à l’autorisation doit soumettre à la FINMA pour approbation un plan de liquidation.
 
 <sup>2</sup>
 
@@ -658,17 +1299,17 @@ Celui-ci doit contenir des indications sur:
 
 <sup>3</sup> Si l’entreprise d’assurance ne se conforme pas au plan de liquidation approuvé, l’art. 61, al. 2, est applicable par analogie.
 
-<sup>4</sup> L’entreprise d’assurance qui a renoncé à l’agrément ne peut pas conclure de nouveaux contrats d’assurance dans les branches concernées; les contrats en cours ne peuvent pas être prolongés, ni les couvertures étendues.
+<sup>4</sup> L’entreprise d’assurance qui a renoncé à l’autorisation ne peut pas conclure de nouveaux contrats d’assurance dans les branches concernées; les contrats en cours ne peuvent pas être prolongés, ni les couvertures étendues.
 
 <sup>5</sup> L’entreprise d’assurance qui a rempli les obligations qui lui incombent en vertu du droit de surveillance est libérée de la surveillance et les cautionnements qu’elle a constitués lui sont restitués.
 
-###### Art. 61[^60] Retrait de l’agrément
+###### Art. 61[^133] Retrait de l’autorisation
 
-<sup>1</sup> La FINMA peut retirer l’agrément accordé à une entreprise d’assurance qui a mis fin à son activité depuis plus de six mois pour l’exploitation de certaines ou de toutes les branches d’assurance.
+<sup>1</sup> La FINMA peut retirer l’autorisation accordée à une entreprise d’assurance qui a mis fin à son activité depuis plus de six mois pour l’exploitation de certaines ou de toutes les branches d’assurance.
 
-<sup>2</sup> Lorsqu’elle retire l’agrément en vertu de la présente loi ou de l’art. 37 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^61], la FINMA prend toutes les mesures nécessaires à la sauvegarde des intérêts des assurés, notamment celles prévues à l’art. 51.
+<sup>2</sup> Lorsqu’elle retire l’autorisation en vertu de la présente loi ou de l’art. 37 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^134], la FINMA prend toutes les mesures nécessaires à la sauvegarde des intérêts des assurés, notamment celles prévues à l’art. 51.
 
-<sup>3</sup> Après le retrait de l’agrément, une entreprise d’assurance ne peut pas conclure de nouveaux contrats d’assurance; les contrats en cours ne peuvent pas être prolongés, ni les couvertures étendues.
+<sup>3</sup> Après le retrait de l’autorisation, une entreprise d’assurance ne peut pas conclure de nouveaux contrats d’assurance; les contrats en cours ne peuvent pas être prolongés, ni les couvertures étendues.
 
 ###### Art. 62 Transfert du portefeuille d’assurance
 
@@ -682,7 +1323,7 @@ Celui-ci doit contenir des indications sur:
 
 ###### Art. 63 Publication
 
-<sup>1</sup> La FINMA publie la renonciation à l’agrément et le retrait d’agrément, aux frais de l’entreprise d’assurance concernée.
+<sup>1</sup> La FINMA publie la renonciation à l’autorisation et le retrait d’autorisation, aux frais de l’entreprise d’assurance concernée.
 
 <sup>2</sup> L’approbation d’un transfert de portefeuille est publiée, aux frais de l’entreprise d’assurance qui reprend ce portefeuille.
 
@@ -713,35 +1354,43 @@ La FINMA peut assujettir à la surveillance des groupes un groupe d’assurance 
 
 La surveillance de groupe au sens de la présente section est effectuée en complément à la surveillance individuelle des entreprises d’assurance.
 
-###### Art. 67[^62] Garantie d’une activité irréprochable
+###### Art. 67[^135] Instruments de la surveillance des groupes
 
-Les art. 14 et 22 s’appliquent par analogie au groupe d’assurance et aux personnes chargées de la haute direction, de la surveillance, du contrôle et de la gestion du groupe d’assurance, ainsi qu’à la gestion de ses risques.
+<sup>1</sup> Le groupe d’assurance et les personnes chargées de sa gestion, d’une part, et de sa haute direction, de sa surveillance et de son contrôle, d’autre part, doivent présenter toutes les garanties d’une activité irréprochable.
+
+<sup>2</sup> Les personnes visées à l’al. 1 doivent en outre jouir d’une bonne réputation.
+
+<sup>3</sup> Le groupe d’assurance doit être organisé de manière à pouvoir, en particulier, déterminer, limiter et contrôler les risques principaux.
+
+<sup>4</sup> Les groupes d’assurance ont l’obligation d’établir des plans de stabilisation au sens de l’art. 22*a*. Lorsqu’un plan de stabilisation complet a été établi, les entreprises d’assurance du groupe sont dispensées d’établir des plans supplémentaires.
+
+<sup>5</sup> La FINMA peut établir des plans de liquidation (resolution plans) pour des groupes d’assurance. Elle y indique comment réaliser l’assainissement ou la liquidation du groupe d’assurance qu’elle a ordonné. Le groupe d’assurance doit fournir à la FINMA les informations nécessaires. Si la FINMA établit un plan de liquidation complet pour le groupe d’assurance, d’autres plans ne sont pas nécessaires.
+
+<sup>6</sup> Le Conseil fédéral peut édicter les dispositions relatives à la mise en œuvre des principes reconnus sur le plan international applicables à la surveillance de groupes d’assurance actifs au plan international.
 
 ###### Art. 68 Surveillance des risques
 
 La FINMA peut édicter des dispositions concernant la surveillance des opérations internes des groupes et du cumul de risques au sein des groupes.
 
-###### Art. 69 Fonds propres
+###### Art. 69[^136] Solvabilité
 
-<sup>1</sup> Le Conseil fédéral détermine les fonds propres pouvant être pris en compte au niveau du groupe.
+<sup>1</sup> La solvabilité du groupe d’assurance doit être suffisante.
 
-<sup>2</sup> La FINMA fixe les fonds propres requis. Elle se fonde sur les principes reconnus internationalement dans le secteur de l’assurance et prend en considération l’importance des autres domaines d’activité ainsi que les risques qu’ils comportent.
+<sup>2</sup> Les art. 9 à 9*c* s’appliquent par analogie.
 
-###### Art. 70[^63] Société d’audit
+###### Art. 70[^137] Société d’audit
 
-Les groupes d’assurance doivent mandater une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision au sens de l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^64] en vue d’un audit au sens de l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^65]. L’art. 28 est applicable par analogie.
+Les groupes d’assurance doivent mandater une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision au sens de l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^138] en vue d’un audit au sens de l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^139]. L’art. 28 est applicable par analogie.
 
-###### Art. 71 Obligation de renseigner
+###### Art. 71[^140] Obligation de renseigner et d’annoncer
 
-Les entreprises d’assurance qui font partie d’un groupe d’assurance sont toutes soumises à l’obligation de renseigner prévu à l’art. 47.
+Lorsque des entreprises d’assurance font partie d’un groupe, l’obligation de renseigner et d’annoncer prévue à l’art. 29 LFINMA[^141] s’applique à toutes les entreprises du groupe.
 
-###### Art. 71<sup>bis</sup>[^66] Faillite
+###### Art. 71<sup>bis</sup>[^142] Plan d’exploitation
 
-<sup>1</sup> Les art. 53 à 54*e* de la présente loi sont applicables par analogie à une société du groupe ayant son siège en Suisse qui remplit des fonctions importantes pour les activités soumises à autorisation et n’est pas soumise, dans le cadre de la surveillance individuelle de l’établissement conformément aux lois sur les marchés financiers visées à l’art. 1 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^67] (lois sur les marchés financiers), à la compétence de la FINMA en matière de faillite (société du groupe significative).
+<sup>1</sup> La société mère du groupe doit soumettre à l’approbation de la FINMA les modifications des parties du plan d’exploitation mentionnées à l’art. 4, al. 2, let. g.
 
-<sup>2</sup> Le Conseil fédéral fixe les critères permettant d’évaluer le caractère significatif.
-
-<sup>3</sup> La FINMA désigne les sociétés du groupe significatives et tient un répertoire de ces sociétés. Celui-ci est accessible au public.
+<sup>2</sup> Pour les autres sociétés significatives du groupe au sens de l’art. 2*a*, la FINMA peut prévoir une obligation d’approbation au sens de l’al. 1.
 
 ## Section 2 Conglomérats d’assurance
 
@@ -750,7 +1399,7 @@ Les entreprises d’assurance qui font partie d’un groupe d’assurance sont t
 Deux entreprises ou plus forment un conglomérat d’assurance si les conditions suivantes sont remplies:
 
 - a. l’une d’entre elles au moins est une entreprise d’assurance;
-- b.[^68] l’une d’entre elles au moins est une banque ou une maison de titres ayant une importance économique considérable;
+- b.[^143] l’une d’entre elles au moins est une banque ou une maison de titres ayant une importance économique considérable;
 - c. l’activité qu’elles exercent globalement dans le domaine de l’assurance est prédominante et si
 - d. elles forment une unité économique ou sont liées entre elles sur la base de facteurs d’influence ou d’un contrôle.
 
@@ -763,51 +1412,73 @@ La FINMA peut assujettir à la surveillance des conglomérats un conglomérat d�
 - a. à partir de la Suisse;
 - b. à partir de l’étranger sans y être assujetti à une surveillance équivalente.
 
-<sup>2</sup> Si, dans le même temps, d’autres autorités étrangères revendiquent le droit d’exercer la surveillance de tout ou partie du conglomérat d’assurance, la FINMA s’entend avec elles au sujet des compétences, des modalités et de l’objet de la surveillance, en veillant au respect de ses propres compétences et en tenant compte d’une éventuelle surveillance des groupes. Avant de rendre sa décision, la FINMA consulte les entreprises du conglomérat d’assurance ayant leur siège en Suisse.[^69]
+<sup>2</sup> Si, dans le même temps, d’autres autorités étrangères revendiquent le droit d’exercer la surveillance de tout ou partie du conglomérat d’assurance, la FINMA s’entend avec elles au sujet des compétences, des modalités et de l’objet de la surveillance, en veillant au respect de ses propres compétences et en tenant compte d’une éventuelle surveillance des groupes. Avant de rendre sa décision, la FINMA consulte les entreprises du conglomérat d’assurance ayant leur siège en Suisse.[^144]
 
 ###### Art. 74 Relations avec la surveillance individuelle et la surveillance des groupes
 
 La surveillance des conglomérats selon la présente section est effectuée en complément à la surveillance individuelle et à une surveillance de groupe d’assurance ou de groupe financier par les autorités de surveillance compétentes.
 
-###### Art. 75[^70] Garantie d’une activité irréprochable
+###### Art. 75[^145] Instruments de la surveillance des conglomérats
 
-Les art. 14 et 22 s’appliquent par analogie au conglomérat d’assurance et aux personnes chargées de la haute direction, de la surveillance, du contrôle et de la gestion du conglomérat d’assurance, ainsi qu’à la gestion de ses risques.
+<sup>1</sup> Le conglomérat d’assurance et les personnes chargées de sa gestion, d’une part, et de sa haute direction, de sa surveillance et de son contrôle, d’autre part, doivent présenter toutes les garanties d’une activité irréprochable.
+
+<sup>2</sup> Les personnes visées à l’al. 1 doivent en outre jouir d’une bonne réputation.
+
+<sup>3</sup> Le conglomérat d’assurance doit être organisé de manière à pouvoir, en particulier, déterminer, limiter et contrôler les risques principaux.
+
+<sup>4</sup> Les conglomérats d’assurance ont l’obligation d’établir des plans de stabilisation au sens de l’art. 22*a*. Lorsqu’un plan de stabilisation complet a été établi, les entreprises d’assurance du conglomérat sont dispensées d’établir des plans supplémentaires.
+
+<sup>5</sup> La FINMA peut établir des plans de liquidation (resolution plans) pour des conglomérats d’assurance. Elle y indique comment réaliser l’assainissement ou la liquidation du conglomérat d’assurance qu’elle a ordonné. Le conglomérat d’assurance doit fournir à la FINMA les informations nécessaires. Si la FINMA établit un plan de liquidation complet pour le conglomérat d’assurance, d’autres plans ne sont pas nécessaires.
+
+<sup>6</sup> Le Conseil fédéral peut édicter les dispositions relatives à la mise en œuvre des principes reconnus sur le plan international applicables à la surveillance de conglomérats d’assurance actifs au plan international.
 
 ###### Art. 76 Surveillance des risques
 
 La FINMA peut édicter des dispositions concernant la surveillance des opérations internes des conglomérats et du cumul de risques au sein des conglomérats.
 
-###### Art. 77 Fonds propres
+###### Art. 77[^146] Solvabilité
 
-<sup>1</sup> Le Conseil fédéral détermine les fonds propres pouvant être pris en compte dans le conglomérat.
+<sup>1</sup> La solvabilité du conglomérat d’assurance doit être suffisante.
 
-<sup>2</sup> La FINMA fixe les fonds propres requis. Elle se fonde sur les principes reconnus internationalement dans le secteur de l’assurance et dans le secteur financier et prend en considération l’importance de ces domaines d’activité ainsi que les risques qu’ils comportent.
+<sup>2</sup> Les art. 9 à 9*c* s’appliquent par analogie.
 
-###### Art. 78[^71] Société d’audit
+###### Art. 78[^147] Société d’audit
 
-Les conglomérats d’assurance doivent mandater une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision au sens de l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^72] en vue d’un audit au sens de l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^73]. L’art. 28 est applicable par analogie.
+Les conglomérats d’assurance doivent mandater une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision au sens de l’art. 9*a*, al. 1, de la loi du 16 décembre 2005 sur la surveillance de la révision[^148] en vue d’un audit au sens de l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^149]. L’art. 28 est applicable par analogie.
 
 ###### Art. 79 Obligation de renseigner
 
 Les entreprises d’assurance qui font partie d’un conglomérat d’assurance sont toutes soumises à l’obligation de renseigner au sens de l’art. 47.
 
-###### Art. 79<sup>bis</sup>[^74] Faillite
+###### Art. 79<sup>bis</sup>[^150] Plan d’exploitation
 
-<sup>1</sup> Les art. 53 à 54*e* sont applicables par analogie à une société du conglomérat ayant son siège en Suisse qui remplit des fonctions importantes pour les activités soumises à autorisation et n’est pas soumis, dans le cadre de la surveillance individuelle de l’établissement conformément aux lois sur les marchés financiers, à la compétence de la FINMA en matière de faillite (société du conglomérat significative).
+<sup>1</sup> La société mère du conglomérat doit soumettre à l’approbation de la FINMA les modifications des parties du plan d’exploitation mentionnées à l’art. 4, al. 2, let. g.
 
-<sup>2</sup> Le Conseil fédéral fixe les critères permettant d’évaluer le caractère significatif.
+<sup>2</sup> Pour les autres sociétés significatives du conglomérat au sens de l’art. 2*a*, la FINMA peut prévoir une obligation d’approbation au sens de l’al. 1.
 
-<sup>3</sup> La FINMA désigne les sociétés du conglomérat significatives et tient un répertoire de ces sociétés. Celui-ci est accessible au public.
+# Chapitre 7 <br>Remise de documents au preneur d’assurance et à l’assuré[^151]
 
-# Chapitre 7 Entraide et procédure
+###### Art. 80[^152] Droits
 
-###### Art. 80[^75]
+<sup>1</sup> Le preneur d’assurance et l’assuré ont droit en tout temps à la remise d’une copie de leur dossier, ainsi que de tout autre document les concernant établi par l’entreprise d’assurance ou par l’intermédiaire d’assurance dans le cadre de la relation d’affaires.
 
-###### Art. 81 à 83[^76]
+<sup>2</sup> La remise des documents peut se faire sous forme électronique avec l’accord du preneur d’assurance ou de l’assuré.
 
-###### Art. 84 Procédure
+###### Art. 81[^153] Procédure
 
-<sup>1</sup> Lorsqu’une décision sur des tarifs qui concernent des contrats d’assurance en cours est prise, celle-ci est annoncée dans la Feuille fédérale. La communication doit indiquer de manière sommaire l’objet et le contenu de la décision et vaut notification de celle-ci au sens de l’art. 36 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^77].
+<sup>1</sup> Le preneur d’assurance et l’assuré doivent faire valoir leur droit par écrit ou sous toute autre forme permettant d’en établir la preuve par un texte.
+
+<sup>2</sup> L’entreprise d’assurance ou l’intermédiaire d’assurance transmet gratuitement une copie des documents requis au preneur d’assurance ou à l’assuré dans les 30 jours suivant la réception de la demande.
+
+<sup>3</sup> Un éventuel refus de remettre une copie des documents peut, dans le cas d’un litige ultérieur, être pris en considération par le tribunal lors de la décision sur les frais de justice.
+
+###### Art. 82 et 83[^154]
+
+# Chapitre 7a Décisions sur les tarifs et tribunaux[^155]
+
+###### Art. 84 Décisions sur les tarifs[^156]
+
+<sup>1</sup> Lorsqu’une décision sur des tarifs qui concernent des contrats d’assurance en cours est prise, celle-ci est annoncée dans la Feuille fédérale. La communication doit indiquer de manière sommaire l’objet et le contenu de la décision et vaut notification de celle-ci au sens de l’art. 36 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^157].
 
 <sup>2</sup> Toute plainte doit être déposée dans les 30 jours suivant la communication de la décision.
 
@@ -817,47 +1488,40 @@ Les entreprises d’assurance qui font partie d’un conglomérat d’assurance 
 
 <sup>1</sup> Le juge statue sur les contestations de droit privé qui s’élèvent entre les entreprises d’assurance ou entre celles-ci et les assurés.
 
-<sup>2</sup> et <sup>3</sup> ...[^78]
+<sup>2</sup> et <sup>3</sup> …[^158]
 
 # Chapitre 8 Dispositions pénales
 
-###### Art. 86[^79] Contraventions
+###### Art. 86[^159] Contraventions
 
 <sup>1</sup>
 
-Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
+Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
-- a. viole une obligation prévue à l’art. 13;
-- b. viole un devoir d’annonce prévu à l’art. 21;
-- c. ne remet pas dans le délai fixé par la loi le rapport de gestion et le rapport de surveillance au sens de l’art. 25;
-- d. ne constitue pas les provisions techniques prescrites par le droit de surveillance ou approuvées dans un cas particulier;
-- e. viole le devoir d’information prévu à l’art. 45;
-- f. viole les règles de l’art. 79*c*, al. 1, de la loi du 19 décembre 1958 sur la circulation routière[^80] relatives au règlement des sinistres dans le secteur de l’assurance-responsabilité civile pour véhicules automobiles.
+- a. viole une des obligations d’informer prévues à l’art. 2*c*, al. 1 et 2;
+- b. viole une des obligations d’annoncer prévues à l’art. 21;
+- c. viole une des obligations d’informer prévues aux art. 14*a*, al. 2, 45, 45*a*, al. 2, et 45*b*.
 
-<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 150 000 francs au plus.
+<sup>2</sup> S’il agit par négligence, l’auteur est puni d’une amende de 50 000 francs au plus.
 
-<sup>3</sup> ...[^81]
-
-###### Art. 87[^82] Délits
+###### Art. 87[^160] Délits
 
 <sup>1</sup>
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:
 
-- a. conclut des contrats d’assurance pour une entreprise d’assurance non autorisée à opérer en Suisse ou agit comme intermédiaire en vue de la conclusion de tels contrats;
-- b. ne soumet pas pour approbation des modifications du plan d’exploitation selon l’art. 5, al. 1, ou ne notifie pas de telles modifications à la FINMA selon l’art. 5, al. 2;
+- a. conclut des contrats d’assurance pour une entreprise d’assurance qui ne dispose pas de l’autorisation requise par la présente loi, ou agit comme intermédiaire en vue de la conclusion de tels contrats;
+- b. distribue des contrats d’assurance par le biais d’un intermédiaire d’assurance qui ne dispose pas de l’enregistrement requis par la présente loi;
 - c. retire ou grève des biens appartenant à la fortune liée de sorte que son débit n’est plus couvert;
-- d. commet tous autres actes ayant pour effet de diminuer la sécurité des biens affectés à la fortune liée.
+- d. réduit, par tout autre agissement, la garantie de la valeur de la fortune liée.
 
-<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
-
-<sup>3</sup> ...[^83]
+<sup>2</sup> S’il agit par négligence, l’auteur est puni d’une amende de 250 000 francs au plus.
 
 # Chapitre 9 Dispositions finales
 
 ###### Art. 88 Exécution
 
-<sup>1</sup> Le Conseil fédéral est chargé de l’exécution de la présente loi.[^84]
+<sup>1</sup> Le Conseil fédéral est chargé de l’exécution de la présente loi.[^161]
 
 <sup>2</sup> Lorsqu’il édicte des dispositions, le Conseil fédéral consulte au préalable les organisations intéressées.
 
@@ -869,7 +1533,7 @@ Les abrogations et les modifications du droit en vigueur sont réglées en annex
 
 ###### Art. 90 Dispositions transitoires
 
-<sup>1</sup> Les entreprises d’assurance qui ont obtenu sous l’ancien droit un agrément pour exploiter des branches d’assurance en complément à d’autres branches peuvent les exploiter de façon indépendante dès la date d’entrée en vigueur de la présente loi, dans les limites de celle-ci.
+<sup>1</sup> Les entreprises d’assurance qui ont obtenu sous l’ancien droit une autorisation pour exploiter des branches d’assurance en complément à d’autres branches peuvent les exploiter de façon indépendante dès la date d’entrée en vigueur de la présente loi, dans les limites de celle-ci.
 
 <sup>2</sup> Les premiers rapports à remettre dans les délais fixés à l’art. 25 sont ceux relatifs à l’exercice suivant l’année de la date d’entrée en vigueur de la présente loi.
 
@@ -885,13 +1549,23 @@ Les abrogations et les modifications du droit en vigueur sont réglées en annex
 
 <sup>8</sup> La FINMA peut prolonger les délais prévus aux al. 5, 6 et 7 pour de justes motifs.
 
+###### Art. 90a[^162] Dispositions transitoires de la modification du 18 mars 2022
+
+<sup>1</sup> Les entreprises d’assurance qui souhaitent bénéficier des allégements prévus en matière de surveillance doivent déclarer à la FINMA dans les six mois suivant l’entrée en vigueur de la modification du 18 mars 2022 quelles affaires elles entendent conclure parmi celles qui sont mentionnées à l’art. 4, al. 2, let. k.
+
+<sup>2</sup> Les entreprises d’assurance qui ont leur siège en Suisse et ont constitué une fortune liée pour des portefeuilles d’assurance de succursales étrangères doivent, dans les six mois suivant l’entrée en vigueur de la modification du 18 mars 2022, respecter les exigences fixées à l’art. 17, al. 2, et en informer les assurés concernés.
+
+<sup>3</sup> Les obligations relatives aux assurances sur la vie qualifiées (art. 39*a* à 39*k*) doivent être remplies dans le délai d’un an à compter de l’entrée en vigueur de la modification du 18 mars 2022.
+
+<sup>4</sup> Les exigences fixées à l’art. 43 doivent être remplies dans les deux ans suivant l’entrée en vigueur de la modification du 18 mars 2022.
+
 ###### Art. 91 Référendum et entrée en vigueur
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2006[^85]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2006[^163]
 
 Annexe
 
@@ -903,106 +1577,184 @@ I
 
 Les lois mentionnées ci-après sont abrogées:
 
-- 1. loi du 4 février 1919 sur les cautionnements[^86];
-- 2. loi du 25 juin 1930 sur la garantie des obligations découlant d’assurances sur la vie[^87];
-- 3. loi du 23 juin 1978 sur la surveillance des assurances[^88];
-- 4. loi du 20 mars 1992 sur l’assurance dommage[^89];
-- 5. loi du 18 juin 1993 sur l’assurance-vie[^90].
+- 1. loi du 4 février 1919 sur les cautionnements[^164];
+- 2. loi du 25 juin 1930 sur la garantie des obligations découlant d’assurances sur la vie[^165];
+- 3. loi du 23 juin 1978 sur la surveillance des assurances[^166];
+- 4. loi du 20 mars 1992 sur l’assurance dommage[^167];
+- 5. loi du 18 juin 1993 sur l’assurance-vie[^168].
 
 II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-...[^91]
+…[^169]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2003 3353
-[^4]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juil. 2015 (RO 2015 1539; FF 2014 6041 6087).
-[^5]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^6]: Nouvelle expression selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
-[^7]: Abrogée par l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^8]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^9]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^10]: RS 741.01
-[^11]: Nouvelle teneur selon l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^12]: Introduit par l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^13]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^14]: Introduit par l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^15]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^16]: RS 220
-[^17]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^18]: Abrogé par l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^19]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^20]: RS 221.302
-[^21]: RS 956.1
-[^22]: RS 220
-[^23]: Abrogé par l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^24]: Introduit par l’annexe ch. 3 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^25]: Introduit par l’annexe ch. 3 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^26]: RS 741.01
-[^27]: RS 741.01
-[^28]: Abrogé par l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^29]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^30]: RS 956.1
-[^31]: Abrogé par l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^32]: Abrogé par l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^33]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^34]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^35]: Introduite par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^36]: Introduite par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^37]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^38]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^39]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^40]: RS 281.1
-[^41]: RS 220
-[^42]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^43]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^44]: RS 281.1
-[^45]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^46]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^47]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^48]: RS 281.1
-[^49]: Nouvelle teneur selon l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^50]: Nouvelle teneur selon l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^51]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^52]: RS 952.0
-[^53]: Introduit par l’annexe ch. 15 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers (RO 2015 5339; FF 2014 7235). Nouvelle teneur selon l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^54]: RS 281.1
-[^55]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^56]: RS 221.229.1
-[^57]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
-[^58]: RS 221.229.1
-[^59]: RS 281.1
-[^60]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^61]: RS 956.1
-[^62]: Nouvelle teneur selon l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^63]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^64]: RS 221.302
-[^65]: RS 956.1
-[^66]: Introduit par l’annexe ch. 15 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^67]: RS 956.1
-[^68]: Nouvelle teneur selon l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^69]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^70]: Nouvelle teneur selon l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^71]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^72]: RS 221.302
+[^4]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^6]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^7]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^9]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^10]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juil. 2015 (RO 2015 1539; FF 2014 6041 6087).
+[^11]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^12]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^13]: Abrogé par le ch. I de la LF du 18 mars 2022, avec effet au 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^14]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^15]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^16]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^17]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^18]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^19]: Nouvelle expression selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637). Il a été tenu compte de cette mod. dans tout le texte.
+[^20]: Nouvelle expression selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
+[^21]: Abrogée par l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^23]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^24]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^25]: Phrase introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^27]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^28]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^29]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^30]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^31]: RS 741.01
+[^32]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^33]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^34]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^35]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^37]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^38]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^39]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^40]: Introduit par l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^41]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^43]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^44]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^45]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^46]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^48]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^49]: RS 220
+[^50]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^51]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^52]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^53]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^54]: RS 221.302
+[^55]: RS 956.1
+[^56]: RS 220
+[^57]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^58]: Abrogé par l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^59]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^60]: RS 221.229.1
+[^61]: RS 221.229.1
+[^62]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^63]: Introduit par l’annexe ch. 3 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^64]: Introduit par l’annexe ch. 3 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^65]: RS 741.01
+[^66]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^67]: Nouvelle teneur de la phrase selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^68]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^69]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^70]: RS 950.1
+[^71]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^72]: RS 311.0
 [^73]: RS 956.1
-[^74]: Introduit par l’annexe ch. 15 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^75]: Abrogé par l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^76]: Abrogés par l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^77]: RS 172.021
-[^78]: Abrogés par l’annexe 1 ch. II 31 du code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^79]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^80]: RS 741.01
-[^81]: Abrogé par l’annexe ch. 15 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^82]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^83]: Abrogé par l’annexe ch. 15 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^84]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-[^85]: ACF du 9 nov. 2005
-[^86]: [RS 10 286; RO 1978 1836; 1992 2363; 1993 3209; 1995 1227]
-[^87]: [RS 10 293; RO 1978 1836; 1992 288, 2363; 1993 3211; 1995 1227]
-[^88]: [RO 1978 1836; 1988 414; 1992 288 annexe ch. 66,733 disp. fin. art. 7 ch. 3, 2363 annexe ch. 2; 1993 3204; 1995 1328 annexe ch. 2,3517 ch. I 12, 5679; 2000 2355 annexe ch. 28; 2003 232; 2004 1677 annexe ch. 4,2617 annexe ch. 12]
-[^89]: [RO 1992 2363; 1993 3247]
-[^90]: [RO 1993 3221; 2004 1677]
-[^91]: Les mod. peuvent être consultées au RO 2005 5269.
+[^74]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^75]: RS 741.01
+[^76]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^77]: Abrogé par l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^78]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^79]: RS 956.1
+[^80]: Abrogé par l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^81]: Abrogé par l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^82]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^83]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^84]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^85]: Introduite par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^86]: Introduite par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts) (RO 2011 3919; FF 2010 3645). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^87]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts) (RO 2011 3919; FF 2010 3645). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^88]: RS 281.1
+[^89]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^90]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^91]: RS 281.1
+[^92]: RS 220
+[^93]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^94]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^95]: Introduite par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^96]: RS 221.301
+[^97]: RS 281.1
+[^98]: RS 281.1
+[^99]: RS 220
+[^100]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^101]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^102]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^103]: RS 281.1
+[^104]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^105]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^106]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts) (RO 2011 3919; FF 2010 3645). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^107]: RS 281.1
+[^108]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^109]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^110]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts) (RO 2011 3919; FF 2010 3645). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^111]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^112]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+[^113]: RS 281.1
+[^114]: Nouvelle teneur selon l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^115]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^116]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^117]: Introduit par l’annexe ch. 5 de la LF du 18 mars 2011 (Garantie des dépôts) (RO 2011 3919; FF 2010 3645). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^118]: Introduit par l’annexe ch. 15 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers (RO 2015 5339; FF 2014 7235). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^119]: RS 172.021
+[^120]: RS 281.1
+[^121]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^122]: RS 172.021
+[^123]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^124]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^125]: RS 741.01
+[^126]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^127]: RS 281.1
+[^128]: RS 291
+[^129]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^130]: Abrogés par le ch. I de la LF du 18 mars 2022, avec effet au 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^131]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^132]: RS 281.1
+[^133]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^134]: RS 956.1
+[^135]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^136]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^137]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^138]: RS 221.302
+[^139]: RS 956.1
+[^140]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^141]: RS 956.1
+[^142]: Introduit par l’annexe ch. 15 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers (RO 2015 5339; FF 2014 7235). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^143]: Nouvelle teneur selon l’annexe ch. II 19 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^144]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^145]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^146]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^147]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^148]: RS 221.302
+[^149]: RS 956.1
+[^150]: Introduit par l’annexe ch. 15 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers (RO 2015 5339; FF 2014 7235). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^151]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^152]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^153]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^154]: Abrogés par l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^155]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^156]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^157]: RS 172.021
+[^158]: Abrogés par l’annexe 1 ch. II 31 du code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^159]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^160]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^161]: Nouvelle teneur selon l’annexe ch. 18 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^162]: Introduit par le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 355; FF 2020 8637).
+[^163]: ACF du 9 nov. 2005
+[^164]: [RS 10 286; RO 1978 1836; 1992 2363; 1993 3209; 1995 1227]
+[^165]: [RS 10 293; RO 1978 1836; 1992 288, 2363; 1993 3211; 1995 1227]
+[^166]: [RO 1978 1836; 1988 414; 1992 288 annexe ch. 66,733 disp. fin. art. 7 ch. 3, 2363 annexe ch. 2; 1993 3204; 1995 1328 annexe ch. 2,3517 ch. I 12, 5679; 2000 2355 annexe ch. 28; 2003 232; 2004 1677 annexe ch. 4,2617 annexe ch. 12]
+[^167]: [RO 1992 2363; 1993 3247]
+[^168]: [RO 1993 3221; 2004 1677]
+[^169]: Les mod. peuvent être consultées au RO 2005 5269.
