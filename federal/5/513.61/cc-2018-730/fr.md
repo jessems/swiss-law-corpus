@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/730"
 title: "Ordonnance du 21 novembre 2018 sur la sécurité militaire (OSM)"
 short: "OSM"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230901-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-730-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la sécurité militaire
 
 (OSM)
 
-du 21 novembre 2018 (État le 1<sup>er</sup> septembre 2023)
+du 21 novembre 2018 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -32,7 +32,7 @@ arrête:
 
 La présente ordonnance règle les tâches relevant de la sécurité militaire et leur accomplissement par les organes suivants:
 
-- a. la Sécurité des informations et des objets (SIO), rattachée au Secrétariat général du Département fédéral de la défense, de la protection de la population et des sports (DDPS);
+- a.[^2] la Sécurité intégrale de la Défense (SI D);
 - b. la Police militaire (PM);
 - c. le Service de protection préventive de l’armée (SPPA).
 
@@ -55,7 +55,7 @@ Les organes de la sécurité militaire se procurent les informations qui sont n�
 Afin d’accomplir les tâches prévues par la présente ordonnance, les organes de la sécurité militaire collaborent avec les services militaires et civils, notamment:
 
 - a. les organes de sécurité civils de la Confédération, des cantons et des communes;
-- b. les préposés à la sécurité de l’industrie;
+- b.[^3] …
 - c. les offices environnementaux de la Confédération, des cantons et des communes.
 
 <sup>2</sup> Les organes de la sécurité militaire se prêtent mutuellement assistance.
@@ -66,37 +66,36 @@ Afin d’accomplir les tâches prévues par la présente ordonnance, les organes
 
 <sup>2</sup> En cas de service d’appui et de service actif, les organes de la sécurité militaire peuvent traiter des données personnelles, en vertu de l’al. 1, à l’insu des personnes concernées, dans la mesure où un intérêt public prépondérant le requiert.
 
-<sup>3</sup> Au surplus, les dispositions en matière de protection des données de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^2], de la procédure pénale militaire du 23 mars 1979[^3] et de la loi fédérale du 25 septembre 2020 sur la protection des données[^4] s’appliquent.[^5]
+<sup>3</sup> Au surplus, les dispositions en matière de protection des données de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^4], de la procédure pénale militaire du 23 mars 1979[^5] et de la loi fédérale du 25 septembre 2020 sur la protection des données[^6] s’appliquent.[^7]
 
-###### Art. 5[^6] Exception à l’obligation de déclarer les activités de traitement au PFPDT
+###### Art. 5[^8] Exception à l’obligation de déclarer les activités de traitement au PFPDT
 
 <sup>1</sup> Les activités de traitement effectuées dans le cadre d’un service d’appui ou d’un service actif ne sont pas être déclarées au Préposé fédéral à la protection des données et à la transparence (PFPDT) si cela compromet la recherche d’informations et l’accomplissement des tâches prévues par la présente ordonnance.
 
 <sup>2</sup> Les organes de la sécurité militaire informent le PFPDT de manière générale sur ces activités de traitement.
 
-# Section 3 SIO
+# Section 3[^9] SI D
 
 ###### Art. 6 Tâches
 
-<sup>1</sup> La SIO dirige la gestion de la sécurité au DDPS et à l’armée pour la sécurité des personnes et des informations militaires, ainsi que pour la protection des ouvrages militaires.
+<sup>1</sup> La SI D dirige la gestion de la sécurité du Groupement Défense et de l’armée pour la sécurité des personnes, des informations, des ouvrages militaires et du matériel de l’armée.
 
 <sup>2</sup>
 
-Ses tâches sont les suivantes:
+Dans ces domaines, elle effectue les tâches suivantes:
 
-- a. elle élabore des concepts de protection et de sécurité dans les domaines visés à l’al. 1;
-- b. elle pilote et appuie l’instruction dans ces domaines;
-- c. elle appuie la personne responsable de la sécurité au DDPS au moment d’édicter des directives ou lignes directrices dans ces domaines;
-- d. elle assure l’activité de conseil dans ces domaines;
-- e. elle exécute un *controlling* spécialisé au sein de l’armée, du DDPS et de l’industrie et réglemente l’obligation de s’annoncer;
-- f. elle dispose d’un droit de contrôle au sein de l’armée, du DDPS et de l’industrie;
-- g. elle instruit les cas de violation des prescriptions de protection et de sécurité par des employés de la Confédération;
-- h. elle veille à l’élaboration et à l’application des conventions en matière de protection des informations conclues avec des États étrangers;
-- i. elle délivre des attestations de sécurité aux dépositaires de secrets.
+- a. élaborer des concepts de protection et de sécurité;
+- b. établir les lignes directrices nécessaires et en surveiller l’application;
+- c. piloter et appuyer l’instruction;
+- d. prodiguer des conseils en matière de sécurité;
+- e. procéder à un controlling spécialisé et régler les devoirs d’annonce y afférents;
+- f. assurer la protection contre les catastrophes au sens de l’art. 10 de la loi du 7 octobre 1983 sur la protection de l’environnement[^10] dans le contexte des munitions et des matières explosives.
 
-###### Art. 7 Organisation
+<sup>3</sup> Elle dispose, dans le cadre de ses tâches, de droits de contrôle au sein du Groupement Défense et de l’armée.
 
-La SIO se compose d’employés civils de la Confédération.
+###### Art. 7
+
+Abrogé
 
 # Section 4 PM
 
@@ -150,7 +149,7 @@ Ses tâches sont les suivantes:
 - b. il coordonne l’échange d’informations à ce sujet au sein de l’armée et avec les autorités civiles;
 - c. il conseille et appuie les services et unités internes à l’armée en matière de protection.
 
-<sup>3</sup> Il peut, pour l’exécution de son mandat légal dans le cadre d’engagements à l’étranger, recourir à une collaboration bilatérale ou multilatérale avec des autorités ou des commandements étrangers. Des contacts réguliers requièrent, chaque année, l’approbation du Conseil fédéral.[^7]
+<sup>3</sup> Il peut, pour l’exécution de son mandat légal dans le cadre d’engagements à l’étranger, recourir à une collaboration bilatérale ou multilatérale avec des autorités ou des commandements étrangers. Des contacts réguliers requièrent, chaque année, l’approbation du Conseil fédéral.[^11]
 
 ###### Art. 12 Organisation
 
@@ -158,23 +157,28 @@ Le SPPA se compose de personnel militaire.
 
 # Section 6 Dispositions finales
 
-###### Art. 13 Exécution
+###### Art. 13[^12] Exécution
 
-Le secrétaire général du DDPS et le chef de l’Armée exécutent la présente ordonnance et édictent les directives requises.
+Le chef de l’Armée exécute la présente ordonnance et édicte les directives nécessaires.
 
 ###### Art. 14 Abrogation d’un autre acte
 
-L’ordonnance du 14 décembre 1998 sur la sécurité militaire<sup>[^8]</sup> est abrogée.
+L’ordonnance du 14 décembre 1998 sur la sécurité militaire<sup>[^13]</sup> est abrogée.
 
 ###### Art. 15 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 
 [^1]: RS 510.10
-[^2]: RS 120
-[^3]: RS 322.1
-[^4]: RS 235.1
-[^5]: Nouvelle teneur selon l’annexe 2 ch. II 64 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^6]: Nouvelle teneur selon l’annexe 2 ch. II 64 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^7]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 774).
-[^8]: [RO 1999 887; 2003 5011 ch. II 2; 2008 6405 ch. III; 2016 1785 annexe ch. 3]
+[^2]: Nouvelle teneur selon le ch. II 11 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^3]: Abrogée par le ch. II 11 de l’O du 22 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 746).
+[^4]: RS 120
+[^5]: RS 322.1
+[^6]: RS 235.1
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 64 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 64 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^9]: Nouvelle teneur selon le ch. II 11 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^10]: RS 814.01
+[^11]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 774).
+[^12]: Nouvelle teneur selon le ch. II 11 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^13]: [RO 1999 887; 2003 5011 ch. II 2; 2008 6405 ch. III; 2016 1785 annexe ch. 3]
