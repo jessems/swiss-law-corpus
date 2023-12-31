@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convention internationale du 19 octobre 2005 contre le dopage dans le sport (avec annexes et appendices)"
 lang: "fr"
-version: "2023-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20230215/fr/xml/fedlex-data-admin-ch-eli-cc-2009-95-20230215-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-95-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale<br>contre le dopage dans le sport
 
 Conclue à Paris le 19 octobre 2005<br>Approuvée par l’Assemblée fédérale le 13 juin 2008[^1]<br>Instrument de ratification déposé par la Suisse le 23 octobre 2008<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> décembre 2008
 
-(État le 15 février 2023)
+(État le 1<sup>er</sup> janvier 2024)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture ci-après dénommée «l’UNESCO», réunie à Paris<br>du 3 au 21 octobre 2005 en sa 33<sup>e</sup> session,
 
