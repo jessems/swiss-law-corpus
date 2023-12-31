@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.5"
 title: "Ergänzungsleistungsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.5/versions/3092/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.5/versions/3927/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14601"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ergänzungsleistungsgesetz
 
 (ELG)
 
-vom 22.09.1991 (Stand 01.01.2021)
+vom 22.09.1991 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -23,7 +23,7 @@ hat von der Botschaft des Regierungsrates vom 18. Dezember 1990[^1] Kenntnis gen
 
 erlässt
 
-in Anwendung der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^2]
+in Anwendung der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^2]\*
 
 als Gesetz:[^3]
 
@@ -31,7 +31,7 @@ als Gesetz:[^3]
 
 ###### Art. 1 Anspruch
 
-<sup>1</sup> Der Anspruch auf ordentliche Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung.[^4]
+<sup>1</sup> Der Anspruch auf ordentliche Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung.[^4]\*
 
 ###### Art. 2\* …
 
@@ -115,20 +115,18 @@ als Gesetz:[^3]
 
 <sup>1</sup> Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen Einsprache erhoben werden.
 
-###### Art. 12\* c) Rückerstattung[^11]
-
-<sup>1</sup> Die in den letzten fünf Jahren an Alleinstehende oder an Ehepaare ausgerichteten ausserordentlichen Ergänzungsleistungen werden aus dem Nachlass des Bezügers zurückerstattet, soweit der Nachlass nach Abzug der Todesfallkosten den halben Betrag des für Alleinstehende und für Ehepaare massgebenden Reinvermögens nach Art. 5 lit. b dieses Gesetzes übersteigt.
+###### Art. 12\* …
 
 ###### Art. 13\* d) ergänzendes Recht
 
-<sup>1</sup> Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der Bundesgesetzgebung über die Ergänzungsleistungen[^12] und über den Allgemeinen Teil des Sozialversicherungsrechts[^13] sachgemäss angewendet, insbesondere für:
+<sup>1</sup> Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der Bundesgesetzgebung über die Ergänzungsleistungen[^11] und über den Allgemeinen Teil des Sozialversicherungsrechts[^12] sachgemäss angewendet, insbesondere für:
 
-- a) Auszahlung der Geldleistungen[^14] und Vergütungszinsen;[^15]
-- b) Gewährleistung zweckgemässer Verwendung der Leistungen[^16] sowie Verrechnung;[^17]
-- c) Rückforderung und Erlass der Rückerstattung unrechtmässig bezogener Leistungen;[^18]
-- d) Berechnung und Stillstand sowie Wiederherstellung der Fristen;[^19]
-- e) Kosten und Parteientschädigung;[^20]
-- f) Amts- und Verwaltungshilfe.[^21]
+- a) Auszahlung der Geldleistungen[^13] und Vergütungszinsen;[^14]
+- b) Gewährleistung zweckgemässer Verwendung der Leistungen[^15] sowie Verrechnung;[^16]
+- c) Rückforderung und Erlass der Rückerstattung unrechtmässig bezogener Leistungen;[^17]
+- d) Berechnung und Stillstand sowie Wiederherstellung der Fristen;[^18]
+- e) Kosten und Parteientschädigung;[^19]
+- f) Amts- und Verwaltungshilfe.[^20]
 
 ###### Art. 14 Auskunftspflicht
 
@@ -168,17 +166,17 @@ als Gesetz:[^3]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 19 [^22]
+###### Art. 19 [^21]
 
-###### Art. 20 [^23]
+###### Art. 20 [^22]
 
 ###### Art. 21 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 1966[^24] wird aufgehoben.
+<sup>1</sup> Das Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 1966[^23] wird aufgehoben.
 
 ###### Art. 22 Übergangsbestimmung
 
-<sup>1</sup> Die Anrechnung der Krankheitskosten, die vor Vollzugsbeginn dieses Gesetzes in Rechnung gestellt wurden, richtet sich nach dem Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 1966.[^25]
+<sup>1</sup> Die Anrechnung der Krankheitskosten, die vor Vollzugsbeginn dieses Gesetzes in Rechnung gestellt wurden, richtet sich nach dem Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 1966.[^24]
 
 ###### Art. 23 Vollzugsbeginn
 
@@ -186,11 +184,11 @@ als Gesetz:[^3]
 
 ###### Art. 24 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^26] dem obligatorischen Finanzreferendum.
+<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^25] dem obligatorischen Finanzreferendum.
 
-###### Art. 25\* Übergangsbestimmung des VIII. Nachtrags vom 28. April 2015[^27]
+###### Art. 25\* Übergangsbestimmung des VIII. Nachtrags vom 28. April 2015[^26]
 
-<sup>1</sup> Personen, die bei Vollzugsbeginn des VIII. Nachtrags vom 28. April 2015 ausserordentliche Ergänzungsleistungen beziehen, werden bis zu einer Erhöhung der als anrechenbar geltenden Mietzinsmaxima nach Art. 10 Abs. 1 Bst. b des eidgenössischen Ergänzungsleistungsgesetzes vom 6. Oktober 2006[^28] höchstens folgende Beträge als Ausgaben für den Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten angerechnet:
+<sup>1</sup> Personen, die bei Vollzugsbeginn des VIII. Nachtrags vom 28. April 2015 ausserordentliche Ergänzungsleistungen beziehen, werden bis zu einer Erhöhung der als anrechenbar geltenden Mietzinsmaxima nach Art. 10 Abs. 1 Bst. b des eidgenössischen Ergänzungsleistungsgesetzes vom 6. Oktober 2006[^27] höchstens folgende Beträge als Ausgaben für den Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten angerechnet:
 
 - a) Fr. 17 600.– je Jahr für Alleinstehende;
 - b) Fr. 20 000.– je Jahr für Ehepaare und Personen mit rentenberechtigten Waisen oder mit Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV begründen.
@@ -202,6 +200,8 @@ nGS 34–30
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 34–30 | 22.09.1991 | 01.01.1992 |
+| Ingress | geändert | 2015-086c | 28.04.2015 | 01.01.2024 |
+| Art. 1, Abs. 1 | geändert | 2015-086c | 28.04.2015 | 01.01.2024 |
 | Art. 2 | aufgehoben | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 3 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 3 | Artikeltitel geändert | 2020-069 | 21.07.2020 | 01.01.2021 |
@@ -233,6 +233,7 @@ nGS 34–30
 | Art. 11 | geändert | 29–84 | 13.01.1994 | *keine Angabe* |
 | Art. 11<sup>bis</sup> | eingefügt | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 12 | geändert | 34–29 | 14.01.1999 | *keine Angabe* |
+| Art. 12 | aufgehoben | 2015-086 | 28.04.2015 | 01.01.2024 |
 | Art. 13 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 14, Abs. 3 | geändert | 29–84 | 13.01.1994 | *keine Angabe* |
 | Art. 15, Abs. 1 | geändert | 29–84 | 13.01.1994 | *keine Angabe* |
@@ -276,10 +277,13 @@ nGS 34–30
 | 05.08.2014 | 01.01.2015 | Art. 3, Abs. 1, a) | geändert | 2014-069 |
 | 05.08.2014 | 01.01.2015 | Art. 3, Abs. 1, b) | geändert | 2014-069 |
 | 05.08.2014 | 01.01.2015 | Art. 3, Abs. 2 | geändert | 2014-069 |
+| 28.04.2015 | 01.01.2024 | Ingress | geändert | 2015-086c |
+| 28.04.2015 | 01.01.2024 | Art. 1, Abs. 1 | geändert | 2015-086c |
 | 28.04.2015 | 01.01.2016 | Art. 5 | aufgehoben | nGS 2015-086 |
 | 28.04.2015 | 01.01.2016 | Art. 5<sup>bis</sup> | aufgehoben | nGS 2015-086 |
 | 28.04.2015 | 01.01.2016 | Art. 6 | aufgehoben | nGS 2015-086 |
 | 28.04.2015 | 01.01.2016 | Art. 7 | aufgehoben | nGS 2015-086 |
+| 28.04.2015 | 01.01.2024 | Art. 12 | aufgehoben | 2015-086 |
 | 28.04.2015 | 01.01.2021 | Art. 15, Abs. 3 | aufgehoben | 2015-086 |
 | 28.04.2015 | 01.01.2016 | Art. 25 | eingefügt | nGS 2015-086 |
 | 21.07.2020 | 01.01.2021 | Art. 3 | Artikeltitel geändert | 2020-069 |
@@ -292,7 +296,7 @@ nGS 34–30
 | 21.07.2020 | 01.01.2021 | Art. 4<sup>ter</sup> | eingefügt | 2020-069 |
 
 [^1]: ABl 1991, 305.
-[^2]: Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
+[^2]: SR 831.3.
 [^3]: Abgekürzt ELG. nGS 34–30. Vom Grossen Rat erlassen am 8. Mai 1991; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 22. September 1991; vom Bundesrat genehmigt am 29. November 1991; in Vollzug ab 1. Januar 1992.
 [^4]: Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
 [^5]: SR 831.30.
@@ -301,21 +305,20 @@ nGS 34–30
 [^8]: SR 831.30.
 [^9]: SR 831.30 und sGS 351.5.
 [^10]: SR 831.30.
-[^11]: Die Aufhebung von Art. 15 Abs. 3 durch den VIII. Nachtrag zum Ergänzungsleistungsgesetz vom 28. April 2015, nGS 2015-086, wird ab der Erhöhung der anrechenbaren Mietzinsmaxima durch den Bund angewendet, jene von Art. 12 drei Jahre später.
-[^12]: Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30. Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
-[^13]: SR 830.1.
-[^14]: Art. 19 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^15]: Art. 26 Abs. 2 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^16]: Art. 20 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^17]: Art. 27 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
-[^18]: Art. 25 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 2 bis 5 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
-[^19]: Art. 38 ff. des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^20]: Art. 52 Abs. 3 und Art. 61 Bst. a und g des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-[^21]: Art. 32 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^11]: Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30. Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
+[^12]: SR 830.1.
+[^13]: Art. 19 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^14]: Art. 26 Abs. 2 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^15]: Art. 20 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^16]: Art. 27 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
+[^17]: Art. 25 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 2 bis 5 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+[^18]: Art. 38 ff. des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^19]: Art. 52 Abs. 3 und Art. 61 Bst. a und g des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^20]: Art. 32 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^23]: nGS 23–24 (sGS 351.5).
 [^24]: nGS 23–24 (sGS 351.5).
-[^25]: nGS 23–24 (sGS 351.5).
-[^26]: sGS 125.1.
-[^27]: nGS 2015-086.
-[^28]: SR 831.30.
+[^25]: sGS 125.1.
+[^26]: nGS 2015-086.
+[^27]: SR 831.30.
