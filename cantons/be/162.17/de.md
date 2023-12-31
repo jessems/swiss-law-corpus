@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.17"
 title: "Reglement über die Delegation von Personalbefugnissen des Obergerichts"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/221555/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23897"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement
 über die Delegation von Personalbefugnissen des Obergerichts (DelR
 OG)
-vom 30.01.2015 (Stand 01.10.2022)
+vom 30.01.2015 (Stand 01.01.2024)
 
 Das Obergericht des Kantons Bern,
 gestützt auf Artikel 19 Absatz 3 des Personalgesetzes vom 16. September
@@ -42,33 +42,37 @@ die regionalen Schlichtungsbehörden.
 2
 Die durch übergeordnetes Recht zugewiesenen Personalbefugnisse werden
 durch dieses Reglement nicht berührt.
-Das Obergericht kann Weisungen bezüglich der delegierten Personalbefugnisse erlassen.
 3
 
+Das Obergericht kann Weisungen bezüglich der delegierten Personalbefugnisse erlassen.
 Art. 2
 Anstellungsbehörde
 1
 Die Geschäftsleitung des Obergerichts ist zuständig für die Anstellung des
 Personals am Obergericht, soweit nicht Behördenmitglieder betroffen sind.
 
+1)
+
 BSG 153.01
 BSG 161.16
 * Änderungstabellen am Schluss des Erlasses
 15-28
-1)
 2)
 
 162.17
 
 2
 
-Die Leitungsorgane der in Artikel 1 Absatz 1 Buchstaben a bis e genannten
-Gerichtsbehörden gemäss dem für diese geltenden Geschäftsreglement sind
-innerhalb des von der Justizleitung genehmigten Stellenplans und Voranschlags zuständig für die Anstellung der Mitarbeiterinnen und Mitarbeiter in ihrem Zuständigkeitsbereich, soweit nicht Behördenmitglieder betroffen sind. Anstellungen, welche über den bewilligten Stellenplan oder Voranschlag hinaus
-gehen, benötigen die Zustimmung der Geschäftsleitung des Obergerichts oder
-der Justizleitung.
 2
 
+Die Leitungsorgane der in Artikel 1 Absatz 1 Buchstaben a bis e genannten
+Gerichtsbehörden gemäss dem für diese geltenden Geschäftsreglement sind
+innerhalb des von der Justizverwaltungsleitung genehmigten Stellenplans und
+des Budgets zuständig für die Anstellung der Mitarbeiterinnen und Mitarbeiter
+in ihrem Zuständigkeitsbereich, soweit nicht Behördenmitglieder betroffen sind.
+Anstellungen, welche über den bewilligten Stellenplan oder das Budget hinaus
+gehen, benötigen die Zustimmung der Geschäftsleitung des Obergerichts oder
+der Justizverwaltungsleitung. *
 Art. 3
 Zuweisung der Befugnisse
 1
@@ -87,7 +91,7 @@ und Mitarbeiter zudem zuständig für *
 a
 
 die Festlegung des Orts, an dem die Arbeit tatsächlich geleistet wird (Art.
-8 Abs. 2 der Personalverordnung vom 18. Mai 2005 [PV] 1));
+8 Abs. 2 der Personalverordnung vom 18. Mai 2005 [PV]3));
 b
 die Anrechnung des Arbeitswegs an die Arbeitszeit, sofern Entschädigungen gemäss Artikel 27 PV ausgerichtet werden (Art. 28 PV);
 c
@@ -108,7 +112,7 @@ die Anordnung von Pikettdienst (Art. 84f PV);
 k
 die Bewilligung von unbezahltem Urlaub (Art. 157 Abs. 1 PV).
 
-1)
+3)
 
 BSG 153.011.1
 
@@ -148,6 +152,7 @@ Beschluss
 16.09.2022
 16.09.2022
 16.09.2022
+17.11.2023
 
 Inkrafttreten
 01.04.2015
@@ -155,6 +160,7 @@ Inkrafttreten
 01.10.2022
 01.10.2022
 01.10.2022
+01.01.2024
 
 Element
 Erlass
@@ -162,12 +168,14 @@ Art. 4 Abs. 1
 Art. 4 Abs. 1, d
 Art. 5
 Art. 5 Abs. 1
+Art. 2 Abs. 2
 
 Änderung
 Erstfassung
 geändert
 aufgehoben
 Titel geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -176,6 +184,7 @@ BAG-Fundstelle
 22-084
 22-084
 22-084
+23-108
 
 5
 
@@ -184,6 +193,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 2
 Art. 4 Abs. 1
 Art. 4 Abs. 1, d
 Art. 5
@@ -191,6 +201,7 @@ Art. 5 Abs. 1
 
 Beschluss
 30.01.2015
+17.11.2023
 16.09.2022
 16.09.2022
 16.09.2022
@@ -198,6 +209,7 @@ Beschluss
 
 Inkrafttreten
 01.04.2015
+01.01.2024
 01.10.2022
 01.10.2022
 01.10.2022
@@ -206,12 +218,14 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
 
 BAG-Fundstelle
 15-28
+23-108
 22-084
 22-084
 22-084
