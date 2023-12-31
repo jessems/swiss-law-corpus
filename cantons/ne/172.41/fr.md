@@ -3,295 +3,160 @@ jurisdiction: "NE"
 number: "172.41"
 title: "Loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225179/fr"
+version: "2024-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/172.41.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10204"
-format: "pdf"
+format: "portal-html"
 ---
 
-172.41
-3
-décembre
-2001
+3 décembre 2001
 
-Loi
-sur le fonds d'aide aux communes (LFAC)
+Loi<br>sur le fonds d'aide aux communes (LFAC)
 
-Etat au
-1er janvier 2023
+[^1]
+
+Etat au<br>1<sup>er</sup> janvier 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
+
 sur la proposition du Conseil d'Etat, du 4 avril 2001,
+
 décrète:
 
-Définition du fonds Article premier1)
+###### Article premier[^2] Définition du fonds
 
-1
+<sup>1</sup> Il existe un fonds d'aide aux communes (ci-après: le fonds), destiné d'une part à soutenir les communes en situation financière difficile, au moyen d'aides dénommées ci-après aides d'investissement et de fonctionnement, et d'autre part à encourager les collaborations intercommunales et les fusions de communes, au moyen d'aides dénommées ci-après aides d'encouragement. Les projets de réforme de structures ou d'organisations impliquant l'Etat ou initiés par l'Etat et qui bénéficient aux communes peuvent également bénéficier d'une aide du fonds.
 
-Il existe un fonds d'aide aux communes (ci-après: le fonds),
-destiné d'une part à soutenir les communes en situation financière difficile, au
-moyen d'aides dénommées ci-après aides d'investissement et de
-fonctionnement, et d'autre part à encourager les collaborations intercommunales
-et les fusions de communes, au moyen d'aides dénommées ci-après aides
-d'encouragement. Les projets de réforme de structures ou d'organisations
-impliquant l'Etat ou initiés par l'Etat et qui bénéficient aux communes peuvent
-également bénéficier d'une aide du fonds.
-2
+<sup>2</sup> Le fonds est également mis à contribution dans le cadre de la péréquation financière intercommunale, pour le financement de la péréquation verticale des ressources.
 
-Le fonds est également mis à contribution dans le cadre de la péréquation
-financière intercommunale, pour le financement de la péréquation verticale des
-ressources.
-2bis
+<sup>2bis</sup> Le fonds est également mis à contribution pour le financement en 2019 de l’allocation complémentaire au volet «ressources» de la péréquation financière intercommunale conformément aux dispositions transitoires à la modification du 5 décembre 2017 des décrets fixant les coefficients de l'impôt cantonal direct et de l'impôt communal direct dus par les personnes physiques et fixant les coefficients de l'impôt cantonal et communal sur le bénéfice et le capital des personnes morales, du 2 décembre 2013.
 
-Le fonds est également mis à contribution pour le financement en 2019 de
-l’allocation complémentaire au volet «ressources» de la péréquation financière
-intercommunale conformément aux dispositions transitoires à la modification du
-5 décembre 2017 des décrets fixant les coefficients de l'impôt cantonal direct et
-de l'impôt communal direct dus par les personnes physiques et fixant les
-coefficients de l'impôt cantonal et communal sur le bénéfice et le capital des
-personnes morales, du 2 décembre 2013.
-3
+<sup>3</sup> Le fonds remplace et reprend le fonds de compensation destiné à venir en aide aux communes dont la situation financière est difficile, créé par la loi du 20 mars 1951.
 
-Le fonds remplace et reprend le fonds de compensation destiné à venir en aide
-aux communes dont la situation financière est difficile, créé par la loi du 20 mars
-1951.
-4
+<sup>4</sup> Il est géré par le département désigné par le Conseil d'Etat.
 
-Il est géré par le département désigné par le Conseil d'Etat.
+###### Art. 2[^3] Alimentation du fonds
 
-Alimentation du
-fonds
+Le fonds est alimenté:
 
-Art. 22) Le fonds est alimenté:
-a) par un montant unique de 8,2 millions de francs prélevé en 2020 sur les
-recettes de la péréquation financière intercantonale;
-b) par la moitié de la part du canton à la distribution supplémentaire de bénéfice
-de la banque nationale suisse, après distribution des bénéfices de l’exercice
-concerné, pour les années 2022 et 2023;
-FO 2001 No 94
-1) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006, L
-du 25 janvier 2011 (FO 2011 N° 5) avec effet au 15 mars 2011 et L du 4 décembre 2018 (FO
-2018 N° 50) avec effet au 1er janvier 2019
-2) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006, L
-du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015 et L du 3 décembre 2019
-(FO 2019 N° 51) avec effet au 1er janvier 2020 et L du 1er décembre 2020 (FO 2020 N° 51)
-avec effet rétroactif au 31 décembre 2020
+- a) par un montant unique de 8,2 millions de francs prélevé en 2020 sur les recettes de la péréquation financière intercantonale;
+- b) par la moitié de la part du canton à la distribution supplémentaire de bénéfice de la banque nationale suisse, après distribution des bénéfices de l’exercice concerné, pour les années 2022 et 2023;
+- c) par toute autre ressource affectée par le Grand Conseil dans ce but.
 
-1
+###### Art. 3 Octroi des aides par le Conseil d'Etat
 
-172.41
-c) par toute autre ressource affectée par le Grand Conseil dans ce but.
-Octroi des aides
-par le Conseil
-d'Etat
+<sup>1</sup> Le Conseil d'Etat est compétent pour décider quelles sont les communes qui peuvent bénéficier du fonds, soit par des aides d'investissement ou de fonctionnement soit par des aides d'encouragement.
 
-Art. 3 1Le Conseil d'Etat est compétent pour décider quelles sont les
-communes qui peuvent bénéficier du fonds, soit par des aides d'investissement
-ou de fonctionnement soit par des aides d'encouragement.
-2
+<sup>2</sup> Il fixe l'aide et en détermine le montant et les conditions.
 
-Il fixe l'aide et en détermine le montant et les conditions.
+<sup>3</sup> Il n'existe aucun droit à l'obtention d'une aide.
 
-3
+###### Art. 4[^4] Engagements annuels
 
-Il n'existe aucun droit à l'obtention d'une aide.
+Le Conseil d'Etat fixe par voie réglementaire la limite des engagements annuels du fonds.
 
-Engagements
-annuels
+###### Art. 5[^5] Sortes d'aides et interventions pour la péréquation
 
-Art. 43) Le Conseil d'Etat fixe par voie réglementaire la limite des engagements
-annuels du fonds.
+<sup>1</sup> Le fonds ne peut accorder des aides d'investissement que pour la couverture, partielle ou totale, de dépenses d'investissement.
 
-Sortes d'aides et
-interventions pour
-la péréquation
+<sup>2</sup> Des aides de fonctionnement peuvent être accordées exceptionnellement, pour améliorer le compte de fonctionnement.
 
-Art. 54) 1Le fonds ne peut accorder des aides d'investissement que pour la
-couverture, partielle ou totale, de dépenses d'investissement.
-2
+<sup>3</sup> Les aides d'encouragement sont en principe allouées en fonction de la nécessité et de l'importance des collaborations ou des fusions et tiennent compte, notamment, du coefficient d'impôt et de la situation financière des communes intéressées.
 
-Des aides de fonctionnement peuvent être accordées exceptionnellement, pour
-améliorer le compte de fonctionnement.
-3
+<sup>4</sup> Les conditions d'interventions du fonds pour la péréquation verticale des ressources sont fixées par la loi sur la péréquation financière intercommunale.
 
-Les aides d'encouragement sont en principe allouées en fonction de la
-nécessité et de l'importance des collaborations ou des fusions et tiennent
-compte, notamment, du coefficient d'impôt et de la situation financière des
-communes intéressées.
-4
+###### Art. 6 Aides d'investissement
 
-Les conditions d'interventions du fonds pour la péréquation verticale des
-ressources sont fixées par la loi sur la péréquation financière intercommunale.
-Aides
-d'investissement
+<sup>1</sup> Toute commune qui désire bénéficier d'une aide d'investissement doit prouver que l'investissement pour lequel elle sollicite cette aide est indispensable et ne peut être assumé par ses ressources ordinaires sans qu'il en résulte un déséquilibre pour ses finances.
 
-Art. 6 1Toute commune qui désire bénéficier d'une aide d'investissement doit
-prouver que l'investissement pour lequel elle sollicite cette aide est
-indispensable et ne peut être assumé par ses ressources ordinaires sans qu'il
-en résulte un déséquilibre pour ses finances.
-2
+<sup>2</sup> Seules peuvent bénéficier d'une aide d'investissement les communes dont le coefficient d'impôt atteint au moins le niveau fixé par le règlement d'exécution de la présente loi.
 
-Seules peuvent bénéficier d'une aide d'investissement les communes dont le
-coefficient d'impôt atteint au moins le niveau fixé par le règlement d'exécution
-de la présente loi.
-3
+<sup>3</sup> Le fonds peut accorder des aides d'investissement sous les deux formes suivantes:
 
-Le fonds peut accorder des aides d'investissement sous les deux formes
-suivantes:
-a) prêts sans intérêts ou à taux d'intérêts réduit, en principe pour des
-investissements rentabilisables;
-b) subsides, en principe pour des investissements non rentabilisables.
-4
+- a) prêts sans intérêts ou à taux d'intérêts réduit, en principe pour des investissements rentabilisables;
+- b) subsides, en principe pour des investissements non rentabilisables.
 
-Les deux formes d'aide peuvent être combinées; le Conseil d'Etat décide dans
-chaque cas.
-Aides de
-fonctionnement
+<sup>4</sup> Les deux formes d'aide peuvent être combinées; le Conseil d'Etat décide dans chaque cas.
 
-Art. 7 1Les aides de fonctionnement n'interviennent que pour des communes
-en situation de refus de budget malgré une fiscalité élevée.
-2
+###### Art. 7 Aides de fonctionnement
 
-Seules peuvent bénéficier d'une aide de fonctionnement les communes dont le
-coefficient d'impôt atteint au moins le niveau fixé par le règlement d'exécution
-de la présente loi.
-3
+<sup>1</sup> Les aides de fonctionnement n'interviennent que pour des communes en situation de refus de budget malgré une fiscalité élevée.
 
-Les aides de fonctionnement sont accordées sous la forme de subsides ou de
-prêts sans intérêts.
-3)
-4)
+<sup>2</sup> Seules peuvent bénéficier d'une aide de fonctionnement les communes dont le coefficient d'impôt atteint au moins le niveau fixé par le règlement d'exécution de la présente loi.
 
-2
+<sup>3</sup> Les aides de fonctionnement sont accordées sous la forme de subsides ou de prêts sans intérêts.
 
-Teneur selon L du 3 décembre 2002 (FO 2002 N° 96)
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+###### Art. 8 Aides d'encouragement
 
-172.41
+<sup>1</sup> Toute demande d'aide d'encouragement doit être présentée conjointement par les Conseils communaux de toutes les communes intéressées.
 
-Aides
-d'encouragement
+<sup>2</sup> Toutes les communes peuvent prétendre à une aide d'encouragement.
 
-Art. 8 1Toute demande d'aide d'encouragement doit être présentée
-conjointement par les Conseils communaux de toutes les communes
-intéressées.
-2
+<sup>3</sup> Le montant de l'aide est fixé notamment en fonction du coefficient d'impôt moyen de l'ensemble des communes intéressées.
 
-Toutes les communes peuvent prétendre à une aide d'encouragement.
+<sup>4</sup> Les aides d'encouragement sont accordées sous la forme de subsides.
 
-3
+<sup>5</sup> Le Conseil d'Etat peut fixer des plafonds d'aide en fonction de la taille des communes intéressées.
 
-Le montant de l'aide est fixé notamment en fonction du coefficient d'impôt
-moyen de l'ensemble des communes intéressées.
-4
+###### Art. 9 Equité
 
-Les aides d'encouragement sont accordées sous la forme de subsides.
+Si l'équité l'exige, le Conseil d'Etat peut fixer d'autres conditions à l'octroi des aides.
 
-5
+###### Art. 10 Pondération du coefficient
 
-Le Conseil d'Etat peut fixer des plafonds d'aide en fonction de la taille des
-communes intéressées.
-Equité
+Il peut être tenu compte, en pondération du coefficient d'impôt, d'autres recettes fiscales de la commune.
 
-Art. 9 Si l'équité l'exige, le Conseil d'Etat peut fixer d'autres conditions à l'octroi
-des aides.
+###### Art. 10a[^6] Aide au fonctionnement extraordinaire – 1. charges de la péréquation financière intercommunale
 
-Pondération du
-coefficient
+<sup>1</sup> Durant une période transitoire s’étendant entre 2020 et 2023, les communes que la réforme du volet des charges de la péréquation financière intercommunale mettrait en graves difficultés financières pourront bénéficier d’une aide de fonctionnement extraordinaire.
 
-Art. 10 Il peut être tenu compte, en pondération du coefficient d'impôt, d'autres
-recettes fiscales de la commune.
+<sup>2</sup> Seules peuvent bénéficier de cette aide de fonctionnement extraordinaire les communes dont le coefficient d'impôt atteint au moins le niveau fixé par le règlement d'exécution de la présente loi pour les aides d’investissement.
 
-Aide au
-Art. 10a5) 1Durant une période transitoire s’étendant entre 2020 et 2023, les
-fonctionnement
-communes que la réforme du volet des charges de la péréquation financière
-extraordinaire
-intercommunale mettrait en graves difficultés financières pourront bénéficier
-1. charges de la
-d’une aide de fonctionnement extraordinaire.
-péréquation
-financière
-2
-intercommunale Seules peuvent bénéficier de cette aide de fonctionnement extraordinaire les
+###### Art. 10b[^7] 2. correction de la progression à froid
 
-communes dont le coefficient d'impôt atteint au moins le niveau fixé par le
-règlement d'exécution de la présente loi pour les aides d’investissement.
-2. correction de la
-progression à
-froid
+<sup>1</sup> Durant une période transitoire s’étendant entre 2023 et 2024, les communes dont le produit de la taxation du revenu des personnes physiques 2023 et 2024 est inférieur à celui de 2022 du fait de la correction de la progression à froid effectuée au 1<sup>er</sup> janvier 2023 et d’une compensation insuffisante du fait de l’évolution du produit de l’impôt sur les personnes morales pour les mêmes périodes pourront bénéficier d’une aide de fonctionnement extraordinaire.
 
-Art. 10b6) 1Durant une période transitoire s’étendant entre 2023 et 2024, les
-communes dont le produit de la taxation du revenu des personnes physiques
-2023 et 2024 est inférieur à celui de 2022 du fait de la correction de la
-progression à froid effectuée au 1er janvier 2023 et d’une compensation
-insuffisante du fait de l’évolution du produit de l’impôt sur les personnes morales
-pour les mêmes périodes pourront bénéficier d’une aide de fonctionnement
-extraordinaire.
-2
+<sup>2</sup> Seules peuvent bénéficier de cette aide de fonctionnement extraordinaire les communes dont le coefficient d'impôt atteint au moins le coefficient d'impôt moyen pondéré de l'ensemble des communes.
 
-Seules peuvent bénéficier de cette aide de fonctionnement extraordinaire les
-communes dont le coefficient d'impôt atteint au moins le coefficient d'impôt
-moyen pondéré de l'ensemble des communes.
-Réglementation
-d'application
+###### Art. 11 Réglementation d'application
 
-Art. 11 Le Conseil d'Etat édicte la réglementation d'application de la présente
-loi.
+Le Conseil d'Etat édicte la réglementation d'application de la présente loi.
 
-Abrogation
+###### Art. 12 Abrogation
 
-Art. 12 La loi concernant la création et l'utilisation du fonds de compensation
-destiné à venir en aide aux communes dont la situation financière est difficile,
-du 20 mars 19517), est abrogée.
+La loi concernant la création et l'utilisation du fonds de compensation destiné à venir en aide aux communes dont la situation financière est difficile, du 20 mars 1951[^8], est abrogée.
 
-5)
+###### Art. 13 Référendum et entrée en vigueur
 
-6)
-7)
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-Introduit par A du 27 mars 2019 (FO 2019 N° 15) avec effet au 1er janvier 2020 et modifié par
-L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1er janvier 2023
-Introduit par L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1 er janvier 2023
-RLN II 283
-
-3
-
-172.41
-Référendum et
-entrée en vigueur
-
-Art. 13
-
-1
-
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
-fixe la date de son entrée en vigueur.
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 30 janvier 2002.
+
 L'entrée en vigueur est immédiate.
 
-Disposition transitoire à la modification du 6 décembre 20168)
-Pour l'année 2016, le Conseil d'Etat est exceptionnellement autorisé à prélever
-du fonds d'aide aux communes un montant de 1,3 millions de francs destiné à
-diminuer la part due par les communes au titre de l'article 29, alinéa 1 de la loi
-sur les transports publics (LTP), du 1er octobre 19969).
+**Disposition transitoire à la modification du 6 décembre 2016**[^9]
 
-Disposition transitoire à la modification du 27 mars 201910)
-Pour les années 2020 à 2023, le fonds est mis à contribution pour le financement
-de l’allocation temporaire répartie entre les communes au prorata de la
-population et en fonction de l’altitude à laquelle cette dernière réside.
+Pour l'année 2016, le Conseil d'Etat est exceptionnellement autorisé à prélever du fonds d'aide aux communes un montant de 1,3 millions de francs destiné à diminuer la part due par les communes au titre de l'article 29, alinéa 1 de la loi sur les transports publics (LTP), du 1<sup>er</sup> octobre 1996[^10].
 
-8)
+**Disposition transitoire à la modification du 27 mars 2019**[^11]
 
-FO 2016 N° 51
-RSN 765.1
-10) FO 2019 N° 15 et modifié par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier
-2022
-9)
+Pour les années 2020 à 2023, le fonds est mis à contribution pour le financement de l’allocation temporaire répartie entre les communes au prorata de la population et en fonction de l’altitude à laquelle cette dernière réside*.*
 
-4
+**Modification temporaire du 5 décembre 2023**[^12]
+
+Le fonds peut être mis à contribution pour le financement en 2024 de la dotation annuelle en faveur des communes équivalant à 50% de la contribution perçue de la Confédération par le canton au titre du critère de l’altitude des charges géotopographiques.
+
+[^1]: FO 2001 No 94
+[^2]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006, L du 25 janvier 2011 (FO 2011 N° 5) avec effet au 15 mars 2011 et L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1<sup>er</sup> janvier 2019
+[^3]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006, L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1<sup>er</sup> janvier 2015 et L du 3 décembre 2019 (FO 2019 N° 51) avec effet au 1<sup>er</sup> janvier 2020 et L du 1<sup>er</sup> décembre 2020 (FO 2020 N° 51) avec effet rétroactif au 31 décembre 2020
+[^4]: Teneur selon L du 3 décembre 2002 (FO 2002 N° 96)
+[^5]: Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1<sup>er</sup> janvier 2006
+[^6]: Introduit par A du 27 mars 2019 (FO 2019 N° 15) avec effet au 1<sup>er</sup> janvier 2020 et modifié par L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1<sup>er</sup> janvier 2023
+[^7]: Introduit par L du 7 décembre 2022 (FO 2022 N° 49) avec effet au 1<sup>er</sup> janvier 2023
+[^8]: RLN II 283
+[^9]: FO 2016 N° 51
+[^10]: RSN 765.1
+[^11]: FO 2019 N° 15 et modifié par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1<sup>er</sup> janvier 2022
+[^12]: FO 2023 N° 51
