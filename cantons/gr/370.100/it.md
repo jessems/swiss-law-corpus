@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/51080/it"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237575/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 370.100
 
 Legge sulla giustizia amministrativa (LGA)
-del 31 agosto 2006 (stato 1 gennaio 2019)
+del 31 agosto 2006 (stato 1 gennaio 2024)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2);
@@ -64,7 +64,7 @@ nulli.
 2
 Le autorità esaminano d'ufficio la propria competenza.
 3
-Se un'autorità non si ritiene competente, essa fa proseguire la pratica all'autorità ri tenuta competente, avvisando le parti.
+Se un'autorità non si ritiene competente, essa fa proseguire la pratica all'autorità ritenuta competente, avvisando le parti.
 4
 Qualora più autorità non riescano ad accordarsi riguardo alla competenza, decide
 l'autorità preposta comune. In assenza di una tale autorità, decide l'autorità per i conflitti di competenza.
@@ -194,7 +194,7 @@ Art. 10
 Restituzione
 1
 I termini che non sono stati rispettati possono essere restituiti soltanto se la parte o
-il suo rappresentante può provare di non averli potuti osservare a causa di un impe dimento di cui non ha colpa.
+il suo rappresentante può provare di non averli potuti osservare a causa di un impedimento di cui non ha colpa.
 2
 La domanda di restituzione deve essere presentata entro dieci giorni dalla cessazione dell'impedimento.
 4
@@ -249,7 +249,7 @@ Art. 14
 Segretezza
 1
 Se con l'assunzione di mezzi di prova vengono compromessi importanti interessi
-pubblici o interessi privati tutelabili, l'autorità ordina le necessarie misure di prote zione.
+pubblici o interessi privati tutelabili, l'autorità ordina le necessarie misure di protezione.
 
 5
 
@@ -267,8 +267,7 @@ c)
 in singoli casi, su domanda motivata, in altre procedure dinanzi ad autorità
 giudiziarie con l'approvazione del presidente.
 2
-La rappresentanza legale da parte di una persona iscritta nel registro cantonale degli avvocati o che gode della libera circolazione secondo la LLCA è possibile in tutte
-le procedure.
+La rappresentanza legale da parte di una persona iscritta nel registro cantonale degli avvocati o che gode della libera circolazione secondo la LLCA è possibile in tut te le procedure.
 3
 Su richiesta dell'autorità, il rappresentante deve legittimare la propria facoltà di
 rappresentanza mediante procura scritta.
@@ -315,7 +314,7 @@ perché considerata evasa.
 L'autorità decide nella decisione di stralcio sull'attribuzione delle spese d'ufficio e
 delle ripetibili, se le parti non si accordano.
 3
-Il ritiro, il riconoscimento e la transazione devono essere menzionati nella decisione di stralcio e acquistano in tal modo l'effetto di una decisione cresciuta in giudica to.
+Il ritiro, il riconoscimento e la transazione devono essere menzionati nella decisione di stralcio e acquistano in tal modo l'effetto di una decisione cresciuta in giudicato.
 Art. 21
 Valutazione delle prove
 1
@@ -362,7 +361,8 @@ Le domande di riesame non fermano la decorrenza dei termini.
 Art. 25
 Revoca
 1
-L'autorità amministrativa può modificare o annullare d'ufficio o su richiesta una decisione cresciuta in giudicato, se:
+L'autorità amministrativa può modificare o annullare d'ufficio o su richiesta una
+decisione cresciuta in giudicato, se:
 a)
 la situazione di fatto o di diritto è cambiata rispetto alla base decisionale originaria e se
 b)
@@ -540,8 +540,7 @@ per le quali esiste una regolamentazione legale divergente.
 Art. 40
 Convocazione
 1
-Il giudice dell'istruzione invita, d'ufficio o su richiesta, terzi, i cui interessi tutelabili
-sono toccati, a prendere parte alla procedura.
+Il giudice dell'istruzione invita, d'ufficio o su richiesta, terzi, i cui interessi tutelabili sono toccati, a prendere parte alla procedura.
 11
 
 370.100
@@ -594,7 +593,7 @@ Tribunale, in base agli atti.
 Art. 45
 Dibattimento in Tribunale
 1
-presidente della camera competente può, d'ufficio o su richiesta, ordinare un dibat timento a cui parteciperanno le parti e le persone citate.
+presidente della camera competente può, d'ufficio o su richiesta, ordinare un dibattimento a cui parteciperanno le parti e le persone citate.
 
 12
 
@@ -614,7 +613,7 @@ Nel dibattimento, la controversia viene discussa in fatto e in diritto con gli i
 Art. 47
 Pregiudiziali e sentenza parziale
 1
-Il Tribunale amministrativo è competente anche per la risposta a pregiudiziali ne cessaria per giudicare l'oggetto principale.
+Il Tribunale amministrativo è competente anche per la risposta a pregiudiziali necessaria per giudicare l'oggetto principale.
 2
 Esso ha facoltà di sospendere il procedimento finché una pregiudiziale sia stata decisa dall'istanza di regola competente a giudicarla.
 3
@@ -657,16 +656,16 @@ e)
 decisioni che per presunzione di parzialità o per altri motivi non possono essere giudicate dal Governo, nonostante le norme generali di competenza;
 f)
 decisioni delle Chiese di Stato riconosciute e dei loro comuni parrocchiali, se
-si fa valere una violazione di norme giuridiche emanate dallo Stato, e contro versie di diritto amministrativo assegnate per il giudizio al Tribunale amministrativo dalle Chiese di Stato;
+si fa valere una violazione di norme giuridiche emanate dallo Stato, e controversie di diritto amministrativo assegnate per il giudizio al Tribunale amministrativo dalle Chiese di Stato;
 g)
 decisioni di altre autorità, per quanto ciò sia previsto dalla legge.
 2
 Quale Tribunale cantonale delle assicurazioni giudica ricorsi contro:
 a)
 decisioni su opposizione e decisioni in materia di assicurazioni sociali che secondo il diritto federale sono suscettibili di ricorso;
-b)
-decisioni su opposizione e decisioni in materia di assicurazioni malattia e di
-riduzione dei premi che secondo il diritto cantonale sono suscettibili di ricorso;
+b) * decisioni su opposizione e decisioni in materia di assicurazioni malattia e di
+riduzione dei premi che secondo il diritto cantonale sono suscettibili di ricorso
+e che non si riferiscono all'autorizzazione a esercitare a carico dell'assicurazione obbligatoria delle cure medico-sanitarie;
 c)
 decisioni su opposizione, disposizioni e decisioni in materia di assegni familiari che secondo il diritto cantonale sono suscettibili di ricorso.
 3
@@ -709,7 +708,7 @@ giorni dalla comunicazione della decisione impugnata.
 2
 Il termine per il ricorso di disposizioni determinanti il corso della procedura e misure provvisionali è di dieci giorni.
 3
-Per i membri di un ente aventi diritto di voto, in caso di decisioni prese in assem blea quale giorno della presa di conoscenza fa stato il giorno della presa della decisione.
+Per i membri di un ente aventi diritto di voto, in caso di decisioni prese in assemblea quale giorno della presa di conoscenza fa stato il giorno della presa della decisione.
 
 4.2.2. Procedura
 Art. 53
@@ -722,7 +721,7 @@ l'effetto sospensivo al ricorso.
 Art. 54
 Scambio di scritti
 1
-Il ricorso viene recapitato alla controparte e ad altri eventuali interessati, conceden do un termine adeguato per la risposta scritta.
+Il ricorso viene recapitato alla controparte e ad altri eventuali interessati, concedendo un termine adeguato per la risposta scritta.
 2
 Si può rinunciare ad uno scambio di scritti, se il ricorso è evidentemente irricevibile o infondato.
 3
@@ -808,7 +807,7 @@ comunicazione della decisione su ricorso oppure
 b)
 rilevazione del motivo d'impugnazione, al più tardi tuttavia dopo la pubblicazione ufficiale dei risultati di un'elezione o votazione.
 3
-Per i membri di un ente aventi diritto di voto, in caso di decisioni prese in assem blea quale giorno della presa di conoscenza fa stato il giorno della presa della decisione. In caso di pubblicazione ufficiale, quest'ultima è determinante per l'inizio della decorrenza del termine.
+Per i membri di un ente aventi diritto di voto, in caso di decisioni prese in assemblea quale giorno della presa di conoscenza fa stato il giorno della presa della decisione. In caso di pubblicazione ufficiale, quest'ultima è determinante per l'inizio della decorrenza del termine.
 Art. 61
 Sentenza
 1
@@ -841,12 +840,12 @@ d) * pretese di indennizzo risultanti da operazioni legittime di enti e istituti
 e) * pretese pecuniarie risultanti da un rapporto di servizio pubblico, se nessun'altra autorità è competente a giudicare;
 f) * controversie di diritto pubblico e amministrativo assegnate per il giudizio al
 Tribunale amministrativo da una norma speciale;
-g) * controversie a cui partecipano le Chiese riconosciute dallo Stato o i loro co muni parrocchiali, se sono assegnate al Tribunale amministrativo dalle Chiese
+g) * controversie a cui partecipano le Chiese riconosciute dallo Stato o i loro comuni parrocchiali, se sono assegnate al Tribunale amministrativo dalle Chiese
 di Stato o se viene invocato il diritto cantonale.
 2
 In veste di Tribunale delle assicurazioni esso giudica nella procedura d'azione:
 a)
-controversie ai sensi dell'articolo 73 della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP) 1);
+controversie ai sensi dell'articolo 73 della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP)1);
 b)
 controversie ai sensi dell'articolo 47 della legge sulla sorveglianza degli assicuratori (LSA)2).
 Art. 64
@@ -984,7 +983,7 @@ c)
 esborsi in contanti.
 2
 La tassa di Stato ammonta al massimo a 20 000 franchi. Essa si calcola in base al
-volume e alla difficoltà della causa, nonché in base all'interesse e alle risorse economiche di chi deve assumersi le spese. In procedure dinanzi al Tribunale amministra tivo che causano spese particolarmente elevate il limite delle tasse aumenta a
+volume e alla difficoltà della causa, nonché in base all'interesse e alle risorse economiche di chi deve assumersi le spese. In procedure dinanzi al Tribunale amministrativo che causano spese particolarmente elevate il limite delle tasse aumenta a
 100 000 franchi. In caso di rinuncia ad una sentenza interamente motivata, la tassa di
 Stato viene adeguatamente ridotta.
 3
@@ -1013,8 +1012,8 @@ che le sono state condonate e le spese del patrocinio legale, se le sue condizio
 reddito o di sostanza sono migliorate ed essa è in grado di farlo. Il diritto del Canto ne al risarcimento cade in prescrizione dopo dieci anni dal passaggio in giudicato
 della decisione. *
 2
-L'ufficio designato dal Governo decide sull'obbligo di rimborso. Tale decisione può
-essere impugnata mediante ricorso presso il Tribunale amministrativo. *
+L'ufficio designato dal Governo decide sull'obbligo di rimborso. Tale decisione
+può essere impugnata mediante ricorso presso il Tribunale amministrativo. *
 
 1)
 2)
@@ -1108,7 +1107,7 @@ Se atti normativi vigenti rinviano a disposizioni che vengono sostituite dalla p
 Art. 83
 Modifica del diritto previgente
 1
-La modifica di leggi è disciplinata nell'appendice 5).
+La modifica di leggi è disciplinata nell'appendice5).
 
 1)
 2)
@@ -1148,7 +1147,7 @@ Le procedure pendenti al momento dell'entrata in vigore della presente legge ven
 2
 L'impugnabilità e la procedura di ricorso si conformano al nuovo diritto, se al momento della sua entrata in vigore non è ancora scaduto il termine di ricorso.
 3
-Il termine per il ricorso contro atti legislativi inizia con l'entrata in vigore della pre sente legge.
+Il termine per il ricorso contro atti legislativi inizia con l'entrata in vigore della presente legge.
 4
 Il termine di prescrizione dei casi di assistenza giudiziaria gratuita concessa prima
 dell'entrata in vigore della revisione parziale della legge sugli avvocati del 21 ottobre
@@ -1156,14 +1155,14 @@ dell'entrata in vigore della revisione parziale della legge sugli avvocati del 2
 Art. 85b *
 Ricorso in materia civile o appello dinanzi al Tribunale cantonale
 1
-Le decisioni finali di prima istanza del Tribunale amministrativo che conforme mente all'articolo 72 capoverso 2 lettera b LTF4) si trovano in rapporto diretto con il
+Le decisioni finali di prima istanza del Tribunale amministrativo che conformemente all'articolo 72 capoverso 2 lettera b LTF4) si trovano in rapporto diretto con il
 diritto civile possono essere impugnate con ricorso in materia civile o appello dinanzi al Tribunale cantonale.
 2
 Questa disposizione fa stato anche per i casi pendenti dinanzi al Tribunale amministrativo al momento della sua entrata in vigore.
 Art. 86
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 5).
+La presente legge è soggetta a referendum facoltativo5).
 
 1)
 2)
@@ -1228,6 +1227,7 @@ Decisione
 13.01.2015
 02.02.2016
 31.08.2018
+13.06.2023
 
 26
 
@@ -1262,6 +1262,7 @@ Entrata in vigore
 01.01.2016
 01.02.2016
 01.01.2019
+01.01.2024
 
 Elemento
 atto normativo
@@ -1294,6 +1295,7 @@ Art. 2 cpv. 1
 Art. 59 cpv. 1, b)
 Art. 85b
 Art. 43 cpv. 4
+Art. 49 cpv. 2, b)
 
 Cambiamento
 prima versione
@@ -1326,6 +1328,7 @@ modifica
 modifica
 introduzione
 introduzione
+modifica
 
 Rimando AGS
 2010, 2551
@@ -1345,6 +1348,7 @@ Rimando AGS
 2015-005
 2016-001
 2018-023
+2023-035
 
 370.100
 
@@ -1366,6 +1370,7 @@ Art. 43 cpv. 2, c)
 Art. 43 cpv. 2, d)
 Art. 43 cpv. 3
 Art. 43 cpv. 4
+Art. 49 cpv. 2, b)
 Art. 59 cpv. 1, b)
 Art. 63 cpv. 1, c)
 Art. 63 cpv. 1, d)
@@ -1398,6 +1403,7 @@ Decisione
 16.06.2010
 16.06.2010
 31.08.2018
+13.06.2023
 13.01.2015
 05.12.2006
 05.12.2006
@@ -1430,6 +1436,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2019
+01.01.2024
 01.01.2016
 01.05.2007
 01.05.2007
@@ -1467,6 +1474,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 modifica
 introduzione
@@ -1493,6 +1501,7 @@ Rimando AGS
 2010, 2551
 2010, 2551
 2018-023
+2023-035
 2015-005
 2016-001
 

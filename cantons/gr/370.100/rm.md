@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "rm"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/51080/rm"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237575/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 370.100
 
 Lescha davart la giurisdicziun administrativa (LGA)
-dals 31-08-2006 (versiun dals 01-01-2019)
+dals 31-08-2006 (versiun dals 01-01-2024)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 30 da matg 2006 3),
+suenter avair gì invista da la missiva da la regenza dals 30 da matg 20063),
 concluda:
 
 1. Champ d'applicaziun
@@ -207,14 +207,12 @@ Prolungaziun
 1
 Termins per meds legals sco er termins che vegnan designads en la lescha u tar la
 fixaziun expressivamain sco peremtorics, na pon betg vegnir prolungads.
-
+2
+Auters termins pon per regla vegnir prolungads ina giada, sche motivs suffizients
+èn avant maun. La dumonda sto vegnir fatga avant la scadenza dal termin.
 4
 
 370.100
-2
-
-Auters termins pon per regla vegnir prolungads ina giada, sche motivs suffizients
-èn avant maun. La dumonda sto vegnir fatga avant la scadenza dal termin.
 Art. 10
 Restabiliment
 1
@@ -266,19 +264,19 @@ Obligaziun d'ediziun ed obligaziun da dar infurmaziuns
 1
 Autoritads e persunas privatas èn obligadas d'edir documents ed actas sco er da dar
 infurmaziuns.
-
-5
-
-370.100
 2
-
 Las autoritads n'èn betg obligadas d'edir e da dar infurmaziuns, sche interess
 publics impurtants u sche interess privats degns da vegnir protegids vegnissan
 periclitads tras quai.
 3
 Persunas privatas n'èn betg obligadas d'edir e da dar infurmaziuns, sch'ellas han –
 tenor las prescripziuns da la procedura civila – in dretg da refusar da dar perditga.
+
+5
+
+370.100
 4
+
 Las prescripziuns da la procedura civila davart la cumprova tras documents e
 davart il dretg da refusa vegnan applitgadas confurm al senn.
 Art. 14
@@ -321,6 +319,13 @@ Invista da las actas
 1
 Las persunas ch'èn participadas a la procedura han il dretg da prender invista da las
 actas.
+2
+L'invista po vegnir refusada per proteger interess publics impurtants u interess
+privats degns da vegnir protegids. Ina tala refusa sto vegnir motivada.
+3
+Sch'i vegn – per il dischavantatg d'ina partida – sa basà sin actas, da las qualas ella
+na po betg prender invista, la sto il cuntegn engrevgiant vegnir communitgà e la sto
+vegnir dada la pussaivladad da prender posiziun e da far propostas da cumprova.
 
 1)
 
@@ -329,14 +334,6 @@ actas.
 CS 935.61
 
 370.100
-2
-
-L'invista po vegnir refusada per proteger interess publics impurtants u interess
-privats degns da vegnir protegids. Ina tala refusa sto vegnir motivada.
-3
-Sch'i vegn – per il dischavantatg d'ina partida – sa basà sin actas, da las qualas ella
-na po betg prender invista, la sto il cuntegn engrevgiant vegnir communitgà e la sto
-vegnir dada la pussaivladad da prender posiziun e da far propostas da cumprova.
 Art. 18
 Disciplina durant la procedura
 1
@@ -380,11 +377,7 @@ Cuntegn da la decisiun
 Decisiuns ston vegnir motivadas e ston cuntegnair in dispositiv cun la sentenzia,
 cun la regulaziun dals custs sco er cun l'indicaziun davart la pussaivladad e davart il
 termin da far recurs en moda ordinaria.
-7
-
-370.100
 2
-
 Sche l'indicaziun dals meds legals n'ha betg gì lieu, èsi admissibel da recurrer
 entaifer 2 mais dapi la communicaziun da la decisiun.
 Art. 23
@@ -392,7 +385,11 @@ Communicaziun da la decisiun
 1
 Decisiuns ston vegnir communitgadas en scrit a las partidas ed – uschenavant che
 quai è prescrit tras la lescha – a terzas persunas.
+7
+
+370.100
 2
+
 Partidas che sa preschentan communablamain pon vegnir obligadas da l'autoritad
 da designar in'adressa da consegna communabla.
 3
@@ -433,9 +430,6 @@ senza culpa in donn tras la revocaziun, ha il dretg d'ina indemnisaziun.
 3
 Regulaziuns da revocaziun da la legislaziun speziala e la revisiun restan resalvadas.
 
-8
-
-370.100
 3. Procedura davant autoritads administrativas chantunalas
 3.1. PROCEDURA D'EMPRIMA INSTANZA
 Art. 26
@@ -452,6 +446,10 @@ da la decisiun.
 Sch'i vegn pretendida ina decisiun e sche l'autoritad è da l'avis che las premissas
 per ina tala na sajan betg avant maun, relascha ella ina decisiun da betg entrar en
 chaussa. La decisiun da betg entrar en chaussa è contestabla sco ina disposiziun.
+
+8
+
+370.100
 Art. 27
 Protesta
 1
@@ -484,11 +482,7 @@ intermediaras èn mo contestablas, sch'ellas:
 a)
 han in dischavantatg per la partida pertutgada, il qual na sa lascha
 previsiblamain betg pli eliminar pli tard; u
-9
-
-370.100
 b)
-
 vegnan relaschadas expressivamain sco contestablas en moda independenta,
 en cas che la procedura sa lascha eventualmain simplifitgar tras quai.
 2
@@ -506,7 +500,12 @@ Motivs da recurs
 Cun il recurs pon vegnir fatgas valair:
 a)
 mancanzas da la procedura;
+
+9
+
+370.100
 b)
+
 mancanzas da la decisiun contestada, spezialmain l'applicaziun incorrecta dal
 dretg e la constataziun incorrecta dals fatgs sco er il diever inadmissibel dal
 liber appreziar.
@@ -542,11 +541,7 @@ Il recurs n'ha betg in effect suspensiv.
 2
 Sin dumonda u d'uffizi po l'autoritad dar in effect suspensiv al recurs en il cas
 singul.
-10
-
-370.100
 3
-
 En cas d'ina autoritad colleghiala è questa cumpetenza tar la parsura u tar il parsura
 ubain tar ina commembra u tar in commember ch'ella u ch'el ha designà.
 Art. 35
@@ -562,7 +557,12 @@ Correspundenza
 1
 Il recurs vegn tramess a l'instanza precedenta ed ad eventualas ulteriuras persunas
 pertutgadas cun fixar in termin adequat per dar resposta en scrit.
+
+10
+
+370.100
 2
+
 I po vegnir desistì d'ina correspundenza, sch'il recurs è evidentamain inadmissibel
 u nunmotivà.
 3
@@ -585,18 +585,13 @@ sco er da retrair il recurs.
 Art. 38
 Scrittiras giuridicas
 1
-Scrittiras giuridicas ston vegnir redigidas en ina lingua uffiziala e ston cuntegnair la
-pretensiun da dretg, ils fatgs ed ina motivaziun.
+Scrittiras giuridicas ston vegnir redigidas en ina lingua uffiziala e ston cuntegnair
+la pretensiun da dretg, ils fatgs ed ina motivaziun.
 2
 Ellas ston vegnir suttascrittas ed inoltradas en dus exemplars cun agiuntar ils meds
 da cumprova disponibels e la decisiun contestada. Ulteriurs meds da cumprova ston
 vegnir designads exactamain.
-
-11
-
-370.100
 3
-
 Sch'ina inoltraziun na satisfa betg a las pretensiuns legalas u sch'ella è redigida en
 ina furma incunvegnenta, sch'ella n'è betg legibla u sch'ella è senza basegn memia
 voluminusa, vegn fixà in termin adequat per rectifitgar la mancanza, e quai cun
@@ -618,6 +613,9 @@ che vegnan decleradas sco urgentas tras ina disposiziun speziala da la
 derschadra u dal derschader d'instrucziun;
 b)
 per las qualas igl exista ina regulaziun legala divergenta.
+11
+
+370.100
 Art. 40
 Invitaziun
 1
@@ -652,9 +650,6 @@ e derschaders. *
 Ella decida en tschintg davart: *
 a)
 recurs cunter decisiuns da la regenza u dal cussegl grond;
-12
-
-370.100
 b)
 recurs cunter relaschs legislativs;
 c) * dumondas giuridicas d'impurtanza fundamentala;
@@ -676,6 +671,9 @@ Sentenzia
 1
 La dretgira administrativa tira per regla sia sentenzia senza tractativa giudiziala e
 sin basa da las actas.
+12
+
+370.100
 Art. 45
 Tractativa giudiziala
 1
@@ -708,10 +706,6 @@ decidì la dumonda preliminara.
 3
 Sch'ina part da l'object da dispita è madir per la decisiun, po la dretgira relaschar
 ina sentenzia parziala.
-
-13
-
-370.100
 Art. 48
 Renunzia ad ina motivaziun da la sentenzia
 1
@@ -728,6 +722,9 @@ Sch'ina partida pretenda ina motivaziun, vegn la decisiun motivada en scrit e
 communitgada a las partidas cun in exemplar cumplet. Ils termins per ils meds legals
 cumenzan cun questa consegna.
 
+13
+
+370.100
 4.2. RECURS DA DRETG ADMINISTRATIV
 4.2.1. Premissas
 Art. 49
@@ -765,15 +762,10 @@ Sco dretgira chantunala d'assicuranzas giuditgescha ella recurs cunter:
 a)
 decisiuns da protesta e disposiziuns en chaussas d'assicuranza sociala ch'èn –
 tenor il dretg federal – suttamessas al recurs;
-
-14
-
-370.100
-b)
-
-decisiuns da protesta e disposiziuns en il sectur da l'assicuranza da persunas
-malsaunas e da la reducziun da las premias ch'èn – tenor il dretg chantunal –
-suttamessas al recurs;
+b) * decisiuns da protesta e disposiziuns en il sectur da l'assicuranza da malsauns e
+da la reducziun da las premias ch'èn – tenor il dretg chantunal – suttamessas al
+recurs e che na sa refereschan betg a l'admissiun a l'activitad a quint da
+l'assicuranza obligatorica da malsauns;
 c)
 decisiuns da protesta, disposiziuns e decisiuns en il sectur dals supplements da
 famiglia ch'èn – tenor il dretg chantunal – suttamessas al recurs.
@@ -789,6 +781,9 @@ previsiblamain betg pli eliminar pli tard; u
 b)
 vegnan relaschadas expressivamain sco contestablas en moda independenta,
 en cas che la procedura sa lascha eventualmain simplifitgar tras quai.
+14
+
+370.100
 Art. 50
 Legitimaziun
 1
@@ -826,11 +821,7 @@ Art. 53
 Effect suspensiv
 1
 Il recurs n'ha betg in effect suspensiv.
-15
-
-370.100
 2
-
 Sin dumonda u d'uffizi po la derschadra u il derschader d'instrucziun dar in effect
 suspensiv al recurs en il cas singul.
 Art. 54
@@ -848,11 +839,16 @@ Midada tras l'instanza precedenta
 1
 L'instanza precedenta po midar la decisiun contestada fin il mument da la sentenzia
 en il senn da las propostas da la partida recurrenta.
+15
+
+370.100
 2
+
 La decisiun midada sto vegnir communitgada a la dretgira administrativa.
-3
 La dretgira administrativa sto tractar il recurs mo, sche quel n'ha betg pers ses
 object tras la decisiun midada.
+3
+
 Art. 56
 Autorisaziun da decider
 1
@@ -886,9 +882,6 @@ departament, è admissibel il recurs constituziunal cunter il relasch pir suente
 communicaziun dal conclus d'approvaziun.
 3
 Il recurs constituziunal è exclus, sch'i dat in auter med legal chantunal.
-16
-
-370.100
 Art. 58
 Legitimaziun
 1
@@ -906,6 +899,10 @@ corporaziun respectiva.
 La legitimaziun da far recurs ha dal rest quella persuna ch'è pertutgada dal relasch
 contestà u da la decisiun contestada e che ha in interess degn da vegnir protegì per
 abolir u per midar il relasch u la decisiun.
+
+16
+
+370.100
 Art. 59
 Motivs da recurs
 1
@@ -944,10 +941,6 @@ adequatamain.
 3
 Uschenavant ch'ina violaziun da la constituziun na po betg vegnir abolida
 autramain, relascha la dretgira administrativa las ordinaziuns necessarias.
-
-17
-
-370.100
 Art. 62
 Dretg subsidiar
 1
@@ -965,6 +958,9 @@ dispitas da dretg public ed administrativ tranter corporaziuns ed instituts da
 dretg public che han la medema posiziun in envers l'auter;
 b)
 dispitas pervia da contracts da dretg public;
+17
+
+370.100
 c) * pretensiuns d'indemnisaziun che resultan da la lescha davart la responsabladad
 dal stadi1);
 d) * pretensiuns d'indemnisaziun che resultan dad acts legitims da corporaziuns e
@@ -981,7 +977,7 @@ relaschà dal stadi vegn appellà.
 Sco dretgira d'assicuranzas giuditgescha ella en la procedura da plant:
 a)
 dispitas en il senn da l'artitgel 73 da la lescha federala davart la prevenziun
-professiunala per vegliadetgna, survivents ed invaliditad (LPP) 2);
+professiunala per vegliadetgna, survivents ed invaliditad (LPP)2);
 b)
 dispitas en il senn da l'artitgel 47 da la lescha davart la surveglianza da las
 assicuranzas (LSA)3).
@@ -995,6 +991,18 @@ Dretg subsidiar
 Uschenavant che questa part na cuntegna naginas prescripziuns, vegnan
 applitgadas las disposiziuns davart la procedura da recurs davant la dretgira
 administrativa.
+2
+Sch'i na pon vegnir prendidas naginas prescripziuns or da questa lescha, vegnan
+applitgadas las disposiziuns che valan per la procedura civila confurm al senn.
+
+5. Meds legals extraordinaris e meds giuridics
+5.1. INTERPRETAZIUN, RECTIFICAZIUN E REVISIUN
+Art. 66
+Interpretaziun e rectificaziun
+1
+Sche la decisiun cuntegna intschertezzas u cuntradicziuns en il dispositiv u en
+relaziun cun consideraziuns decisivas tar il dispositiv, pon las partidas pretender ina
+interpretaziun.
 1)
 2)
 3)
@@ -1008,18 +1016,6 @@ CS 961.01
 370.100
 2
 
-Sch'i na pon vegnir prendidas naginas prescripziuns or da questa lescha, vegnan
-applitgadas las disposiziuns che valan per la procedura civila confurm al senn.
-
-5. Meds legals extraordinaris e meds giuridics
-5.1. INTERPRETAZIUN, RECTIFICAZIUN E REVISIUN
-Art. 66
-Interpretaziun e rectificaziun
-1
-Sche la decisiun cuntegna intschertezzas u cuntradicziuns en il dispositiv u en
-relaziun cun consideraziuns decisivas tar il dispositiv, pon las partidas pretender ina
-interpretaziun.
-2
 Sche la decisiun cuntegna sbagls da redacziun u da calculaziun che han
 consequenzas en il dispositiv, pon las partidas pretender che quels vegnian
 rectifitgads. L'autoritad po rectifitgar d'uffizi tals sbagls.
@@ -1053,9 +1049,6 @@ in effect suspensiv a la dumonda.
 Suenter la scadenza da 10 onns dapi la communicaziun da la decisiun è admissibla
 ina dumonda da revisiun mo pli sin basa da l'alinea 1 litera b.
 
-19
-
-370.100
 5.2. RECURS DA SURVEGLIANZA
 Art. 68
 Object
@@ -1075,6 +1068,10 @@ Art. 70
 Termin
 1
 Il recurs n'è betg lià vi d'in termin.
+
+19
+
+370.100
 Art. 71
 Decisiun
 1
@@ -1104,12 +1101,7 @@ plant
 1
 En la procedura da meds legals e da plant sto per regla la partida perdenta
 surpigliar ils custs.
-
-20
-
-370.100
 2
-
 Pliras partidas surpiglian lur custs en parts egualas, uschenavant che l'autoritad na
 decida nagut auter.
 3
@@ -1134,6 +1126,9 @@ a)
 la taxa dal stadi che vegn incassada per far diever d'ina autoritad;
 b)
 las taxas per emetter e per communitgar la decisiun;
+20
+
+370.100
 c)
 las expensas en daner blut.
 2
@@ -1161,18 +1156,7 @@ intenziunala u invana da bel principi.
 2
 La permissiun liberescha da tut ils custs e da tut las taxas da l'autoritad. Resalvadas
 restan las disposiziuns davart la restituziun.
-
-1)
-2)
-
-DG 370.120
-DG 370.110
-
-21
-
-370.100
 3
-
 Nua che las relaziuns giustifitgeschan quai, procura l'autoritad sin agens custs per
 in'advocata u per in advocat. L'indemnisaziun sa drizza tenor la legislaziun davart
 las advocatas ed ils advocats. *
@@ -1195,6 +1179,15 @@ necessarias a l'uffizi ch'è cumpetent per far valair ils dretgs da restituziun.
 vischnancas ha il post ch'è cumpetent per las restituziuns il dretg da prender invista
 da las datas necessarias sur l'uffizi da taglia. *
 
+1)
+2)
+
+DG 370.120
+DG 370.110
+
+21
+
+370.100
 6.2. INDEMNISAZIUN DA PARTIDA
 Art. 78
 Dretg e grevezza
@@ -1222,10 +1215,6 @@ b)
 decisiuns da stritgada;
 c)
 disposiziuns preventivas e proceduralas.
-
-22
-
-370.100
 Art. 80
 Cumpetenza
 1
@@ -1252,10 +1241,18 @@ in'execuziun d'uffizi sin donn e cust da las persunas obligadas, e quai cun fixa
 ils custs tras ina decisiun speziala;
 c)
 in sforz direct cunter la persuna obligada u vi da sias chaussas.
+1)
+
+22
+
+CS 281.1
+
+370.100
 2
+
 La persecuziun penala d'ina persuna obligada resta resalvada, uschenavant che quai
 è previs en la lescha u uschenavant che quai è vegnì smanatschà da l'autoritad tenor
-l'artitgel 292 dal cudesch penal svizzer2).
+l'artitgel 292 dal cudesch penal svizzer1).
 3
 Avant che l'autoritad ordinescha in'execuziun d'uffizi u in sforz direct, sto vegnir
 fixà per la persuna obligada in termin adequat per ademplir l'obligaziun, e quai cun
@@ -1272,49 +1269,51 @@ Aboliziun da relaschs
 Cun l'entrada en vigur da questa lescha vegnan abolids ils suandants relaschs:
 a)
 lescha davart la giurisdicziun administrativa en il chantun Grischun dals
-9 d'avrigl 19673);
+9 d'avrigl 19672);
 b)
 lescha davart la procedura en fatgs administrativs e constituziunals dals
-3 d'october 19824).
-1)
-2)
-3)
-
-4)
-
-CS 281.1
-CS 311.0
-CUL 1967, 339; CUL 1985, 1569; CUL 1995, 3407 e CUL 2006, FUC 2006 689; DG
-370.100
-CUL 1982, 1021 e CUL 2006, FUC 2006 689; DG 370.500
-
-23
-
-370.100
+3 d'october 19823).
 2
-
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
 lescha, vegnan applitgadas las disposiziuns correspundentas da questa lescha.
 Art. 83
 Midada dal dretg vertent
 1
-La midada da leschas vegn reglada en l'agiunta1).
+La midada da leschas vegn reglada en l'agiunta4).
 2
 Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas da
-l'artitgel 32 alinea 1 da la constituziun chantunala 2) e cuntrafan a questa lescha
+l'artitgel 32 alinea 1 da la constituziun chantunala 5) e cuntrafan a questa lescha
 areguard la terminologia, areguard il termin per meds legals u areguard la garanzia
 da la via giudiziala, las po il cussegl grond adattar a questa lescha tras in'ordinaziun.
+
+1)
+2)
+
+3)
+4)
+5)
+
+CS 311.0
+CUL 1967, 339; CUL 1985, 1569; CUL 1995, 3407 e CUL 2006, FUC 2006 689; DG
+370.100
+CUL 1982, 1021 e CUL 2006, FUC 2006 689; DG 370.500
+L'agiunta n'è betg publitgada en il DG. Vesair CUL 2006, FUC 2006 3308 ss.
+DG 110.100
+
+23
+
+370.100
 Art. 84
 Valaivladad limitada dal dretg vertent
 1
 Uschenavant che las disposiziuns da questa lescha davart ils custs na pon betg
 vegnir applitgadas, valan vinavant ils suandants artitgels da la lescha davart la
-procedura en fatgs administrativs e constituziunals dals 3 d'october 1982 3), fin che
+procedura en fatgs administrativs e constituziunals dals 3 d'october 1982 1), fin che
 disposiziuns legalas correspundentas entran en vigur:
 1.
-Artitgel 36:4)
+Artitgel 36:2)
 2.
-Artitgel 40:5)
+Artitgel 40:3)
 Art. 85
 Dretg transitoric
 1
@@ -1329,59 +1328,56 @@ Il termin per contestar relaschs legislativs cumenza cun l'entrada en vigur da q
 lescha.
 4
 La surannaziun dals process gratuits ch'èn vegnids concedids avant che la revisiun
-parziala da la lescha davart las advocatas ed ils advocats 6) dals 21 d'october 2008 è
+parziala da la lescha davart las advocatas ed ils advocats 4) dals 21 d'october 2008 è
 entrada en vigur, cumenza cur che questa lescha entra en vigur. *
 Art. 85b *
 Recurs u appellaziun da dretg civil tar la dretgira chantunala
 1
 Cunter decisiuns finalas d'emprima instanza da la dretgira administrativa che
 stattan en in connex direct cun il dretg civil tenor l'artitgel 72 alinea 2 litera b da la
-lescha davart il tribunal federal7), po vegnir fatg recurs u appellaziun da dretg civil
+lescha davart il tribunal federal5), po vegnir fatg recurs u appellaziun da dretg civil
 tar la dretgira chantunala.
+2
+Questa disposiziun vala er per cas ch'èn pendents davant la dretgira administrativa,
+cur ch'ella entra en vigur.
+Art. 86
+Referendum ed entrada en vigur
+1
+Questa lescha è suttamessa al referendum facultativ6).
+2
+La regenza fixescha il termin da l'entrada en vigur7).
+
 1)
 2)
 3)
 4)
 5)
 6)
+
 7)
 
 24
 
-L'agiunta n'è betg publitgada en il DG. Vesair CUL 2006, FUC 2006 3308 ss.
-DG 110.100
 CUL 1982, 1021 e CUL 2006, FUC 2006 689; DG 370.500
 Il text cumplet po vegnir consultà en la CUL 2006, FUC 2006 3306 ss.
 Il text cumplet po vegnir consultà en la CUL 2006, FUC 2006 3306 ss.
 DG 310.100
 CS 173.110
+Il termin da referendum è scadì ils 13 da december 2006. Entaifer quest termin n'èn vegnids
+inoltrads nagins referendums.
+messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
 
 370.100
-2
-
-Questa disposiziun vala er per cas ch'èn pendents davant la dretgira administrativa,
-cur ch'ella entra en vigur.
-Art. 86
-Referendum ed entrada en vigur
-1
-Questa lescha è suttamessa al referendum facultativ 1).
-2
-La regenza fixescha il termin da l'entrada en vigur 2).
 3
+
 L'artitgel 75 alinea 4 entra en vigur mo, sche la revisiun parziala da la constituziun
 chantunala dals 31 d'avust 2006 è vegnida acceptada. Sch'ella vegn refusada,
 survegn la disposiziun la suandanta formulaziun: Per proceduras davant la dretgira
 administrativa regla la regenza tras in'ordinaziun l'autezza da las taxas per emetter e
-per communitgar la decisiun sco er l'indemnisaziun da las expensas en daner blut. 3)
+per communitgar la decisiun sco er l'indemnisaziun da las expensas en daner blut.5)
 
-1)
+5)
 
-2)
-3)
-
-Il termin da referendum è scadì ils 13 da december 2006. Entaifer quest termin n'èn vegnids
-inoltrads nagins referendums.
-messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
 La revisiun parziala da la constituziun chantunala dals 31 d'avust 2006 è vegnida acceptada
 dal pievel ils 26 da november 2006.
 
@@ -1421,6 +1417,7 @@ Conclus
 13-01-2015
 02-02-2016
 31-08-2018
+13-06-2023
 
 26
 
@@ -1455,6 +1452,7 @@ Entrada en vigur
 01-01-2016
 01-02-2016
 01-01-2019
+01-01-2024
 
 Element
 relasch
@@ -1487,6 +1485,7 @@ Art. 2 al. 1
 Art. 59 al. 1, b)
 Art. 85b
 Art. 43 al. 4
+Art. 49 al. 2, b)
 
 Modificaziun
 emprima versiun
@@ -1519,6 +1518,7 @@ midada
 midada
 integraziun
 integraziun
+midada
 
 Publicaziun en la CUL
 2010, 2551
@@ -1538,6 +1538,7 @@ Publicaziun en la CUL
 2015-005
 2016-001
 2018-023
+2023-035
 
 370.100
 
@@ -1559,6 +1560,7 @@ Art. 43 al. 2, c)
 Art. 43 al. 2, d)
 Art. 43 al. 3
 Art. 43 al. 4
+Art. 49 al. 2, b)
 Art. 59 al. 1, b)
 Art. 63 al. 1, c)
 Art. 63 al. 1, d)
@@ -1591,6 +1593,7 @@ Conclus
 16-06-2010
 16-06-2010
 31-08-2018
+13-06-2023
 13-01-2015
 05-12-2006
 05-12-2006
@@ -1623,6 +1626,7 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2019
+01-01-2024
 01-01-2016
 01-05-2007
 01-05-2007
@@ -1660,6 +1664,7 @@ midada
 midada
 midada
 midada
+midada
 integraziun
 midada
 integraziun
@@ -1686,6 +1691,7 @@ Publicaziun en la CUL
 2010, 2551
 2010, 2551
 2018-023
+2023-035
 2015-005
 2016-001
 
