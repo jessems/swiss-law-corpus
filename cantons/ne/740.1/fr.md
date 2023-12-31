@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.1"
 title: "Loi cantonale sur l’énergie"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/230182/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11405"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 cantonale sur l’énergie (LCEn)
 
 État au
-1er avril 2023
+1er janvier 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le décret sur la Conception directrice de l’énergie 2015, du 24 janvier 2017 ;
@@ -744,7 +744,7 @@ les intérêts en présence.
 b) bâtiments à
 construire
 
-Art. 43 1Les bâtiments à construire et les extensions de bâtiments existants
+Art. 436) 1Les bâtiments à construire et les extensions de bâtiments existants
 doivent être construits et équipés de sorte que leur consommation d'énergie
 pour le chauffage, la préparation de l'eau chaude sanitaire, l'aération et le
 rafraîchissement soit quasi nulle. Le Conseil d’État fixe les exigences à
@@ -764,14 +764,18 @@ Les bâtiments à construire produisent eux-mêmes une part de l'électricité d
 ils ont besoin. Cette installation ne peut pas être prise en compte pour l’atteinte
 des objectifs de l’alinéa 1 et 2. Le Conseil d’État fixe les exigences à respecter.
 
+6)
+
 10
+
+Teneur selon L du 26 septembre 2023 (FO 2023 N° 42) avec effet au 1 er janvier 2024
 
 740.1
 4
 
-Les bâtiments à construire auront une partie de leurs places de stationnement
-au sens de la législation sur les constructions pré-équipée afin de permettre la
-mise en place ultérieure de bornes de recharge électrique.
+Une part adéquate des places de stationnement au sens de la législation sur
+les constructions des bâtiments à construire doit être ou pouvoir être équipée
+d’une infrastructure de recharge des véhicules électriques.
 c) bâtiments
 existants
 
@@ -1195,7 +1199,7 @@ Recours
 
 Art. 76 1Les décisions des communes et du service sont susceptibles d’un
 recours auprès du département, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19796).
+juridiction administratives (LPJA), du 27 juin 19797).
 Les décisions du département et du Conseil d’État sont susceptibles d’un
 recours au Tribunal cantonal.
 2
@@ -1229,7 +1233,7 @@ Le jugement pénal fixe l’étendue de cette responsabilité.
 
 3
 
-6)
+7)
 
 16
 
@@ -1275,10 +1279,10 @@ Art. 81
 
 1
 
-La loi sur l'énergie (LCEn), du 18 juin 20017), est abrogée.
+La loi sur l'énergie (LCEn), du 18 juin 20018), est abrogée.
 
 Le décret sur la conception directrice cantonale de l’énergie 2006, du
-1er novembre 20068), est abrogé.
+1er novembre 20069), est abrogé.
 2
 
 Référendum
@@ -1298,8 +1302,8 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'État le 21 octobre 2020.
 L’entrée en vigueur est fixée avec effet au 1er mai 2021.
 
-7)
 8)
+9)
 
 FO 2001 N° 47
 FO 2006 N° 85
