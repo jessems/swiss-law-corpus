@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224313/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Kosten und der Restbeiträge der öffentlichen
 Hand für die Organisationen für
 Krankenpflege zu Hause und die
 selbstständigen Pflegefachpersonen
-vom 21.12.2022 (Stand 01.01.2023)
+vom 20.12.2023 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -37,70 +37,71 @@ Art. 1
 Allgemeine Bestimmungen
 
 Der vorliegende Beschluss regelt für die Organisationen für Krankenpflege
-zu Hause und die selbstständigen Pflegefachpersonen:
+zu Hause (Spitex-Organisationen) und die selbstständigen Pflegefachpersonen:
 1
 
 a)
-b)
 
 die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21
 Absatz 2 der Verordnung über die Planung und die Finanzierung der
 Langzeitpflege, und
-die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im
-Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der
-Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 805.130
+b)
+
+die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im
+Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der
+Verordnung über die Planung und die Finanzierung der Langzeitpflege.
+
 Art. 2
 1
 
-Die fakturierbaren Kosten für die Pflegeleistungen pro Stunde:
+Fakturierbare Kosten 2024
+
+Die fakturierbaren Standardkosten für die Pflegeleistungen pro Stunde:
 
 a)
 b)
 c)
 
-105 Franken für die Leistungen der Abklärung und Beratung;
-96 Franken für die Leistungen der Untersuchung und Behandlung;
-74 Franken für die Leistungen der Grundpflege.
+105,00 Franken für die Leistungen der Abklärung und Beratung;
+96,00 Franken für die Leistungen der Untersuchung und Behandlung;
+74,00 Franken für die Leistungen der Grundpflege.
 
 Art. 3
+
+Restbeitrag 2024
+
+Die Standardrestbeiträge der öffentlichen Hand an den Pflegekosten pro
+Stunde:
 1
-
-Fakturierbare Kosten 2023
-
-Restbeitrag 2023
-
-Die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Stunde:
 
 Leistung
 
-Anteil Kanton (CHF)
-
-Anteil Gemeinde
+Anteil Kanton (CHF) Anteil Gemeinde
 (CHF)
 
 Abklärung und Beratung
 
-19.65
+19,65
 
-8.45
+8,45
 
 Untersuchung und Behandlung
 
-23.10
+23,10
 
-9.90
+9,90
 
 Grundpflege
 
-15.00
+15,00
 
-6.40
+6,40
 
 Für die Organisationen für Krankenpflege zu Hause, die Familienangehörige (pflegende Angehörige) beschäftigen und entlohnen, wird kein Restbeitrag der öffentlichen Hand für die von den Familienangehörigen erbrachten
 Leistungen gewährt.
@@ -111,13 +112,38 @@ gewährt, dass ein Alters- und Pflegeheim (APH) Leistungen in Wohnungen
 mit sozialmedizinischer Betreuung erbringt, die sich in derselben Infrastruktur wie das APH befinden.
 3
 
+Der Staatsrat kann mittels Entscheid bis zu den in Absatz 1 definierten Beträgen Restbeiträge an den Pflegekosten für Spitex-Organisationen festlegen, welche ausschliesslich Pflegeleistungen in Wohnungen mit sozialmedizinischer Betreuung an mehreren Standorten erbringen.
+4
+
+2
+
+805.130
+In-House-Spitex (Spitex-Organisationen, die ausschliesslich innerhalb ihrer
+eigenen Räumlichkeiten Pflegeleistungen erbringen und sich nicht an den
+Wohnort des Patienten begeben) sind nicht berechtigt, Restbeiträge zu erhalten. Ausnahmen sind für Spitex-Organisationen ohne Gewinnorientierung
+möglich.
+5
+
+Für Spitex, die, alle Klienten zusammengenommen, den nationalen Mittelwert an Pflegestunden pro Klient im Jahresdurchschnitt erheblich überschreiten, kann das für die Gesundheit zuständige Departement entscheiden, eine Reduktion auf die Standardrestbeiträge anzuwenden.
+6
+
 Art. 4
 
-Entschädigung für die Grundversorgung für öffentliche-rechtliche Organisationen mit kantonalem Leistungsauftrag
+Spitex-Organisationen mit kantonalem Leistungsauftrag
 
-Für die Organisationen mit einem kantonalen Leistungsauftrag wird eine
-Entschädigung von 4 Franken für die Grundversorgung pro fakturierter Stunde entrichtet.
+Das für die Gesundheit zuständige Departement kann Spitex-Organisationen, die die notwendigen Voraussetzungen erfüllen, einen kantonalen Leistungsauftrag für spezifische Dienstleistungen erteilen, beispielsweise für die
+Grundversorgung in einer bestimmten Region oder spezialisierte Pflege.
 1
+
+Die Erteilung eines Leistungsauftrags hängt von der Einhaltung der Subventionierungsbedingungen gemäss Artikel 25, 26 und 28 des Gesetzes
+über die Langzeitpflege und festgelegten Kriterien ab, etwa der geografischen Abdeckung, der Spezialisierung auf bestimmte Pflegebereiche, dem
+Umfang der zurückgelegten Entfernungen, der pro Klient aufgewendeten
+Zeit im Jahresdurchschnitt, und verpflichtet ausserdem zur Bereitstellung einer Jahresrechnung und gegebenenfalls anderer Daten.
+2
+
+Die Vergütung wird im jährlichen Mandatsvertrag in Form einer Pauschale
+in Höhe von 1 bis 4 Franken pro Pflegestunde vereinbart.
+3
 
 Art. 5
 
@@ -127,29 +153,27 @@ Das für die Gesundheit zuständige Departement wird mit der Ausführung
 dieses Beschlusses beauftragt.
 1
 
-2
+3
 
 805.130
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdat Inkrafttreten
-um
-21.12.2022
-01.01.2023
+Änderungstabelle - Nach Beschluss
+Beschluss
+20.12.2023
+
+4
+
+Inkrafttreten
+01.01.2024
 
 Element
-
-Änderung
-
-Quelle Publikation
-
 Erlass
 
+Änderung
 Erstfassung
 
-RO/AGS 2022-110
-
-3
+Quelle Publikation
+RO/AGS 2023-138
 
 805.130
 
@@ -157,17 +181,16 @@ RO/AGS 2022-110
 Element
 Erlass
 
-4
+Beschluss
+20.12.2023
 
-Beschlussdat Inkrafttreten
-um
-21.12.2022
-01.01.2023
+Inkrafttreten
+01.01.2024
 
 Änderung
-
-Quelle Publikation
-
 Erstfassung
 
-RO/AGS 2022-110
+Quelle Publikation
+RO/AGS 2023-138
+
+5
