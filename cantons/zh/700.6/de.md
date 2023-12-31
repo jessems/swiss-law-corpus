@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225004/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Watt, sofern die einzelnen Antennen in keiner Richtung 0,8 m
 überschreiten und die Höhe tragender Masten weniger als 1 m
 beträgt; solche Anlagen sind jedoch bewilligungspflichtig in Kern44
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 1
 
@@ -145,7 +145,7 @@ c. Lärmschutznachweis einschliesslich Situationsplan mit vermassten
 Abständen der Lärmquelle zum massgebenden Empfangspunkt,
 d. technisches Datenblatt der gewählten Wärmepumpe,
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 3
 
@@ -231,7 +231,7 @@ Gestaltung und Nutzweise des Umschwunges, soweit diese nicht
 aus einem anderen Plan genau ersichtlich sind.
 2 Die Pläne müssen auch die allfällig weiteren für die Prüfung des
 Bauvorhabens nötigen Angaben enthalten.
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 5
 
@@ -315,7 +315,7 @@ Verantwortliche Behörden
 a. im Regelfall die örtliche Baubehörde,
 b. bei Vorhaben, die einer Umweltverträglichkeitsprüfung bedürfen, die im massgeblichen Verfahren zuständige Behörde,
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 7
 
@@ -397,7 +397,7 @@ die Veränderung einzelner Fassadenöffnungen, insbesondere von
 Türen und Fenstern,
 g. das Verschieben oder Einziehen innerer Trennwände,
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 9
 
@@ -491,7 +491,7 @@ Baugesuchs zur Verfügung und trägt die Verantwortung für deren Be- elektronis
 Einreichung
 trieb.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 11
 
@@ -563,7 +563,7 @@ IX.50 Inkraftsetzung22
 § 25. Diese Verordnung tritt am 1. Januar 1998 in Kraft. Auf den Inkrafttreten
 gleichen Zeitpunkt wird die Verordnung über das baurechtliche Verfahren vom 19. April 1978 aufgehoben.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 13
 
@@ -656,7 +656,7 @@ Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
 seit 1. März 2017.
 22
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 15
 
@@ -686,6 +686,8 @@ Kraft seit 1. Januar 2023.
 Kraft seit 1. Januar 2023.
 56 Aufgehoben durch RRB vom 26. Oktober 2022 (OS 77, 583; ABl 2022-11-04).
 In Kraft seit 1. Januar 2023.
+57 Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 551; ABl 2023-12-15).
+In Kraft seit 1. Januar 2024.
 
 16
 
@@ -709,7 +711,7 @@ AFM52 Amt für Mobilität
 ALN Amt für Landschaft und Natur
 (Baudirektion)
 ARE33 Amt für Raumentwicklung (Baudirektion)
-AWA Amt für Wirtschaft und Arbeit
+AWI57 Amt für Wirtschaft57
 (Volkswirtschaftsdirektion)
 AWEL Amt für Abfall, Wasser, Energie und Luft
 (Baudirektion)
@@ -728,7 +730,7 @@ Spalte 5:
 30 Tagen gemäss § 19 BVV gilt, soweit nicht die Behandlung innert der für das ordentliche Verfahren geltenden Fristen angeordnet wird.
 b. Weitere Prüfungen und Bewilligungen aufgrund der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 17
 
@@ -833,7 +835,7 @@ einer überkommunalen Schutzanordnung
 
 1.433
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 Zum Entscheid
 zuständige Stelle
@@ -1041,7 +1043,7 @@ Bodenauftrag, Bodenabtrag oder Bodenverbrauch
 1.8.1 auf mehr als 500 m2 Fläche
 1.8.2
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 2
 
@@ -1247,7 +1249,7 @@ in den Städten Zürich und Winterthur
 
 3.333
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 §
 8
@@ -1255,10 +1257,10 @@ in den Städten Zürich und Winterthur
 §
 19
 
-AWA
+AWI57
 (Fachstelle)23
 
-AWA23
+AWI57
 
 TBA
 (Fachstelle)
@@ -1354,17 +1356,17 @@ oder von der Änderung betroffenen Baute oder Anlage)
 Zum Entscheid
 zuständige Stelle
 
-AWA
+AWI57
 (Fachstelle)
 
-AWA
+AWI57
 
-AWA
+AWI57
 (Fachstelle)
 AWEL
 (Fachstelle)
 
-AWA
+AWI57
 
 AWEL
 (Fachstelle)
@@ -1479,7 +1481,7 @@ AWEL
 5.1156
 5.1256
 
-1. 1. 23 - 119
+1. 1. 24 - 123
 
 25
 
