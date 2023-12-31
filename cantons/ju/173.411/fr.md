@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411"
 title: "Décret sur les traitements du personnel de l'Etat"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49193/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9283"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Décret
 sur les traitements du personnel de l'Etat
 du 18 décembre 2013
 Le Parlement de la République et Canton du Jura,
-vu l'article 44 de la loi du 22 septembre 2010 sur le personnel de l'Etat 1),
+vu l'article 44 de la loi du 22 septembre 2010 sur le personnel de l'Etat1),
 arrête :
 
 SECTION 1 : Dispositions générales
@@ -517,8 +517,9 @@ Mutation
 
 Art. 24 1 En cas de mutation, les articles 68 à 70 de la loi sur le personnel de
 l'Etat1) s'appliquent.
-2 L'employé muté est colloqué dans la classe de traitement de sa nouvelle
+2 L'employé muté est colloqué dans la classe de traitement
 
+de sa nouvelle
 fonction. Il est mis au bénéfice de l'annuité immédiatement supérieure au
 montant obtenu en réduisant son salaire nominal de 3% par classe de
 différence. Le montant obtenu ne peut excéder le maximum de la classe
@@ -739,14 +740,28 @@ déployé tous ses effets au 31 décembre précédant l'entrée en vigueur du
 présent décret, le Gouvernement peut renoncer à l'attribution d'annuités au
 personnel concerné à la prochaine échéance.
 
-Exécution
+e) Contribution
+liée au Plan
+équilibre 22-26
 
-Art. 38 Le Gouvernement est chargé de l’application du présent décret. Il
-édicte les dispositions d’exécution nécessaires.
+Art. 37a6) 1 Une contribution de 1,9 % est prélevée mensuellement sur le
+traitement de base, y compris sur le treizième salaire.
 
 10
 
 173.411
+
+2
+
+Le prélèvement s'effectue pour une durée de trois ans dès l'entrée en
+vigueur de la présente disposition.
+3 Il n'y a pas de prélèvement pour les employés dont l'activité ne figure pas
+
+dans la classification des fonctions.
+Exécution
+
+Art. 38 Le Gouvernement est chargé de l’application du présent décret. Il
+édicte les dispositions d’exécution nécessaires.
 
 Modification du
 décret fixant la
@@ -783,6 +798,10 @@ l'administration jurassienne;
 7. l'arrêté du 3 juillet 1980 concernant l'adaptation des traitements au coût de
 la vie.
 
+11
+
+173.411
+
 Entrée en
 vigueur
 
@@ -794,15 +813,13 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
 
-11
-
-173.411
-
 1)
 2
 3)
 4)
 5)
+
+6)
 
 RSJU 173.11
 RSJU 175.1
@@ -810,5 +827,6 @@ RSJU 410.16
 Texte inséré dans ledit décret
 Art. 16, 19, 20, 22, alinéa 1, 32, 38 et 40, chiffres 5 et 6 : 1er mars 2014
 Les autres dispositions : 1er janvier 2015
+Introduit par le ch. I du décret du 6 septembre 2023, en vigueur depuis le 1er janvier 2024
 
 12
