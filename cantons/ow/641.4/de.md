@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.4"
 title: "Steuergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.4/versions/1725/show_as_json"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.4/versions/1836/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13477"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 30.10.1994 (Stand 01.01.2021)
+vom 30.10.1994 (Stand 01.01.2024)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -364,6 +364,22 @@ als Gesetz:
 
 <sup>4</sup> … \*
 
+<sup>5</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen (Reserven aus Kapitaleinlagen), die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital. Absatz 6 bleibt vorbehalten. \*
+
+<sup>6</sup> Schüttet eine Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, bei der Rückzahlung von Reserven aus Kapitaleinlagen nach Absatz 5 nicht mindestens im gleichen Umfang übrige Reserven aus, so ist die Rückzahlung im Umfang der halben Differenz zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der in der Gesellschaft vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven. \*
+
+<sup>7</sup> Absatz 6 ist nicht anwendbar auf Reserven aus Kapitaleinlagen: \*
+
+- a. die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Art. 81 Abs. 1 Bst. c oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft nach Art. 81 Abs. 1 Bst. d nach dem 24. Februar 2008 entstanden sind;
+- b. die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung nach Art. 81 Abs. 1 Bst. b und Abs. 4 oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung nach dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren;
+- c. im Falle der Liquidation der Kapitalgesellschaft oder Genossenschaft.
+
+<sup>8</sup> Die Absätze 6 und 7 gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden. \*
+
+<sup>9</sup> Entspricht bei der Rückgabe von Beteiligungsrechten an einer Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, die Rückzahlung der Reserven aus Kapitaleinlagen nicht mindestens der Hälfte des erhaltenen Liquidationsüberschusses, so vermindert sich der steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz zwischen diesem Anteil und der Rückzahlung, höchstens aber im Umfang der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen. \*
+
+<sup>10</sup> Absatz 5 gilt für Einlagen und Aufgelder, die während eines Kapitalbands nach Art. 653s ff. des Obligationenrechts (OR)[^7] geleistet werden, nur soweit sie die Rückzahlungen von Reserven im Rahmen dieses Kapitalbands übersteigen. \*
+
 ###### Art. 22a \* Indirekte Teilliquidation und Transponierung
 
 <sup>1</sup> Als Ertrag aus beweglichem Vermögen im Sinne von Art. 22 Abs. 1 Bst. c dieses Gesetzes gilt auch:
@@ -459,7 +475,8 @@ als Gesetz:
 - i. \* die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Bundesgesetz über Geldspiele zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
 - j. \* die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem Bundesgesetz über Geldspiele zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem Bundesgesetz über Geldspiele zugelassen sind;
 - k. \* die Gewinne aus Kleinspielen, die nach dem Bundesgesetz über Geldspiele zugelassen sind;
-- l. \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e des Bundesgesetzes über Geldspiele diesem nicht unterstehen, sofern die Grenze von Fr. 1 000.– nicht überschritten wird.
+- l. \* die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e des Bundesgesetzes über Geldspiele diesem nicht unterstehen, sofern die Grenze von Fr. 1 000.– nicht überschritten wird;
+- m. \* Einkünfte aufgrund des Bundesgesetzes über Überbrückungsleistungen für ältere Arbeitslose[^8].
 
 ### 2.2.3. Ermittlung des Reineinkommens
 
@@ -497,13 +514,24 @@ als Gesetz:
 - b. die eingetretenen und verbuchten Verluste auf Geschäftsvermögen;
 - c. die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - d. \* die Zinsen auf Geschäftsschulden und Zinsen, die auf Beteiligungen gemäss Art. 20 Abs. 3 dieses Gesetzes entfallen;
-- e. \* die Kosten der berufsorientierten Aus- und Weiterbildung sowie Umschulungskosten des eigenen Personals.
+- e. \* die Kosten der berufsorientierten Aus- und Weiterbildung sowie Umschulungskosten des eigenen Personals;
+- f. \* gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 
-<sup>3</sup> Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger. \*
+<sup>3</sup> Nicht abziehbar sind insbesondere: \*
+
+- a. \* Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
+- b. \* Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+- c. \* Bussen und Geldstrafen;
+- d. \* finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+
+<sup>4</sup> Sind Sanktionen nach Absatz 3 Buchstaben c und d von einer ausländischen Straf- oder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn: \*
+
+- a. die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+- b. die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
 
 ###### Art. 30 Abschreibungen
 
-<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, wenn eine kaufmännische Buchhaltung fehlt, in besondern Abschreibungstabellen ausgewiesen sind.
+<sup>1</sup> Geschäftsmässig begründete Abschreibungen von Aktiven sind zulässig, soweit sie buchmässig oder, bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR[^9], in besonderen Abschreibungstabellen ausgewiesen sind. \*
 
 <sup>2</sup> In der Regel werden die Abschreibungen nach dem tatsächlichen Wert der einzelnen Vermögensteile berechnet oder nach ihrer voraussichtlichen Gebrauchsdauer angemessen verteilt.
 
@@ -563,17 +591,17 @@ als Gesetz:
 - b. \* dauernde Lasten sowie 40 Prozent der bezahlten Leibrenten;
 - c. \* Unterhaltsbeiträge an den geschiedenen, gerichtlich oder tatsächlich getrennt lebenden Ehegatten sowie die Unterhaltsbeiträge an einen Elternteil für die unter dessen elterlicher Sorge stehenden Kinder, nicht jedoch Leistungen in Erfüllung anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten;
 - d. \* gemäss Gesetz, Statut oder Reglement geleistete Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge;
-- e. \* Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge nach Art. 82 BVG[^7];
+- e. \* Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge nach Art. 82 BVG[^10];
 - f. Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
 - g. \* Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Buchstabe f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien der Steuerpflichtigen und der von ihnen unterhaltenen Personen bis zum Gesamtbetrag von Fr. 3 300.– für Ehepaare, die in rechtlich und tatsächlich ungetrennter Ehe leben und Fr. 1 700.– für die übrigen Steuerpflichtigen. Die Abzüge erhöhen sich:
   -  um die Hälfte für Steuerpflichtige ohne Beiträge gemäss Buchstaben d und e;
   -  um Fr. 700.- für jedes Kind oder jede unterstützungsbedürftige Person, für die ein Abzug nach Art. 37 Abs. 1 Bst. b und d dieses Gesetzes geltend gemacht werden kann;
 - h. \* Krankheits- und Unfallkosten der Steuerpflichtigen und der von ihnen unterhaltenen Personen, soweit die Steuerpflichtigen die Kosten selber tragen und diese 5 Prozent der um die Aufwendungen nach den Art. 28 bis 35 dieses Gesetzes verminderten steuerbaren Einkünfte übersteigen;
-- i. \* die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen[^8], soweit der Steuerpflichtige die Kosten selber trägt;
+- i. \* die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen[^11], soweit der Steuerpflichtige die Kosten selber trägt;
 - k. \* …
 - l. \* die nachgewiesenen Kosten, jedoch höchstens bis Fr. 10 000.–, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
 - m. \* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von Fr. 10 000.– an politische Parteien, die:
-  -  im Parteienregister nach Artikel 76a des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976[^9] eingetragen sind,
+  -  im Parteienregister nach Artikel 76a des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976[^12] eingetragen sind,
   -  im Kantonsrat des Kantons Obwalden vertreten sind, oder
   -  im Kanton Obwalden bei den letzten Gesamterneuerungswahlen des Kantonsrats mindestens drei Prozent der Stimmen erreicht haben;
 - n. \* von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Art. 26 Abs. 1 Bst. i bis l dieses Gesetzes steuerfrei sind, werden fünf Prozent, jedoch höchstens Fr. 5 000.–, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Art. 26 Abs. 1 Bst. j dieses Gesetzes werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 25 000.– abgezogen;
@@ -646,7 +674,7 @@ als Gesetz:
 
 ###### Art. 39a \* Vereinfachtes Abrechnungsverfahren
 
-<sup>1</sup> Für kleine Arbeitsentgelte aus unselbstständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben; Voraussetzung ist, dass der Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Art. 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit[^10] entrichtet. Damit ist die Einkommenssteuer abgegolten.
+<sup>1</sup> Für kleine Arbeitsentgelte aus unselbstständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben; Voraussetzung ist, dass der Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Art. 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit[^13] entrichtet. Damit ist die Einkommenssteuer abgegolten.
 
 <sup>2</sup> Art. 209 Abs. 1 Bst. b dieses Gesetzes gilt sinngemäss.
 
@@ -896,7 +924,7 @@ als Gesetz:
 - a. die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften und Gesellschaften mit beschränkter Haftung) und die Genossenschaften;
 - b. die Vereine, die Stiftungen, die Korporationen, Teilsamen und Alpgenossenschaften sowie die übrigen juristischen Personen.
 
-<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz gemäss Art. 58 des Bundesgesetzes über die kollektiven Kapitalanlagen[^11]. Die Investmentgesellschaften mit festem Kapital gemäss Art. 110 des Bundesgesetzes über die kollektiven Kapitalanlagen werden wie Kapitalgesellschaften besteuert. \*
+<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz gemäss Art. 58 des Bundesgesetzes über die kollektiven Kapitalanlagen[^14]. Die Investmentgesellschaften mit festem Kapital gemäss Art. 110 des Bundesgesetzes über die kollektiven Kapitalanlagen werden wie Kapitalgesellschaften besteuert. \*
 
 <sup>3</sup> Ausländische juristische Personen sowie nach Art. 13 dieses Gesetzes steuerpflichtige ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit werden jenen inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten sind.
 
@@ -944,7 +972,7 @@ als Gesetz:
 
 <sup>3</sup> Überträgt eine juristische Person Aktiven und Passiven auf eine andere juristische Person, sind die von ihr geschuldeten Steuern von der übernehmenden juristischen Person zu entrichten.
 
-<sup>4</sup> Die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht auf Grund persönlicher und wirtschaftlicher Zugehörigkeit werden im interkantonalen Verhältnis durch die Bundesgesetzgebung über die Steuerharmonisierung[^12] und durch die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung bestimmt. \*
+<sup>4</sup> Die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht auf Grund persönlicher und wirtschaftlicher Zugehörigkeit werden im interkantonalen Verhältnis durch die Bundesgesetzgebung über die Steuerharmonisierung[^15] und durch die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung bestimmt. \*
 
 ### 3.1.4. Mithaftung
 
@@ -976,7 +1004,7 @@ als Gesetz:
 - g. die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind. Unternehmerische Zwecke sind grundsätzlich nicht gemeinnützig. Der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und keine geschäftsleitenden Tätigkeiten ausgeübt werden;
 - h. die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind;
 - i. \* die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge nach Buchstabe e oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach Buchstabe f sind;
-- k. \* die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Art. 2 Abs. 1 des Gaststaatgesetzes vom 22. Juni 2007[^13] für die Liegenschaften, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden.
+- k. \* die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Art. 2 Abs. 1 des Gaststaatgesetzes vom 22. Juni 2007[^16] für die Liegenschaften, die Eigentum der institutionellen Begünstigten sind und die von deren Dienststellen benützt werden.
 
 <sup>2</sup> Die in Absatz 1 Buchstaben e bis i genannten juristischen Personen unterliegen in jedem Fall der Grundstückgewinn- und Handänderungssteuer. \*
 
@@ -1055,9 +1083,20 @@ als Gesetz:
 - b. \* Zuwendungen im Rahmen des Bundesrechts an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - c. \* freiwillige Leistungen von Geld und übrigen Vermögenswerten bis zu 20 Prozent des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf öffentliche oder ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit sind gemäss Art. 76 Bst. g dieses Gesetzes, sowie an Bund, Kantone, Gemeinden und deren Anstalten gemäss Art. 76 Bst. a bis c dieses Gesetzes;
 - d. \* Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften;
-- e. \* Kosten der berufsorientierten Aus- und Weiterbildung sowie Umschulungskosten des eigenen Personals.
+- e. \* Kosten der berufsorientierten Aus- und Weiterbildung sowie Umschulungskosten des eigenen Personals;
+- f. \* gewinnabschöpfende Sanktionen, soweit sie keinen Strafzweck haben.
 
-<sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger. \*
+<sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören insbesondere: \*
+
+- a. \* Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts;
+- b. \* Aufwendungen zur Ermöglichung von Straftaten oder als Gegenleistung für die Begehung von Straftaten;
+- c. \* Bussen;
+- d. \* finanzielle Verwaltungssanktionen, soweit sie einen Strafzweck haben.
+
+<sup>3</sup> Sind Sanktionen nach Absatz 2 Buchstaben c und d von einer ausländischen Straf- oder Verwaltungsbehörde verhängt worden, so sind sie abziehbar, wenn: \*
+
+- a. die Sanktion gegen den schweizerischen Ordre public verstösst; oder
+- b. die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten.
 
 ###### Art. 79a \* Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
 
@@ -1181,7 +1220,7 @@ als Gesetz:
 
 ###### Art. 87 \* Steuersatz
 
-<sup>1</sup> Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 6 Prozent des Reingewinns.[^14] \*
+<sup>1</sup> Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 6 Prozent des Reingewinns.[^17] \*
 
 #### 3.2.2.2. Gesellschaften mit Beteiligungen
 
@@ -1211,6 +1250,8 @@ als Gesetz:
 
 <sup>6</sup> Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Reingewinnes oder zu einer Kürzung der Ermässigung. Eine ungerechtfertigte Steuerersparnis liegt vor, wenn Kapitalgewinne und Kapitalverluste oder Abschreibungen auf Beteiligungen im Sinne der Art. 82 und 88 dieses Gesetzes in kausalem Zusammenhang stehen. \*
 
+<sup>7</sup> Bei Konzernobergesellschaften von systemrelevanten Banken nach Art. 7 Abs. 1 des Bankengesetzes (BankG)[^18] werden für die Berechnung des Nettoertrags nach Absatz 1 der Finanzierungsaufwand und die Forderung in der Bilanz aus konzernintern weitergegebenen Mitteln nicht berücksichtigt, wenn diese Mittel aus Fremdkapitalinstrumenten nach Art. 11 Abs. 4 oder Art. 30b Abs. 6 oder 7 Bst. b BankG stammen, die von der Eidgenössischen Finanzmarktaufsicht im Hinblick auf die Erfüllung regulatorischer Erfordernisse genehmigt wurden. \*
+
 ###### Art. 89 \* …
 
 #### 3.2.2.3. … \*
@@ -1221,7 +1262,7 @@ als Gesetz:
 
 ###### Art. 91
 
-<sup>1</sup> Die Gewinnsteuer der Vereine, Stiftungen, Korporationen, Teilsamen, Alpgenossenschaften und der übrigen juristischen Personen beträgt 6 Prozent des Reingewinns.[^15] \*
+<sup>1</sup> Die Gewinnsteuer der Vereine, Stiftungen, Korporationen, Teilsamen, Alpgenossenschaften und der übrigen juristischen Personen beträgt 6 Prozent des Reingewinns.[^19] \*
 
 <sup>2</sup> Verteilen diese juristischen Personen den Reingewinn vorwiegend nach der Kapitalbeteiligung der Mitglieder oder betreiben sie ein industrielles oder gewerbliches Unternehmen, so werden sie wie Kapitalgesellschaften besteuert.
 
@@ -1231,7 +1272,7 @@ als Gesetz:
 
 ###### Art. 92 \*
 
-<sup>1</sup> Die Gewinnsteuer der kollektiven Kapitalanlagen (Art. 69 Abs. 2 dieses Gesetzes) beträgt 6 Prozent des Reingewinns.[^16] \*
+<sup>1</sup> Die Gewinnsteuer der kollektiven Kapitalanlagen (Art. 69 Abs. 2 dieses Gesetzes) beträgt 6 Prozent des Reingewinns.[^20] \*
 
 ### 3.2.3. Steueranteile \*
 
@@ -1275,6 +1316,8 @@ als Gesetz:
 
 <sup>1</sup> Die Kapitalsteuer der Kapitalgesellschaften und Genossenschaften beträgt 0,01 Promille des steuerbaren Eigenkapitals. \*
 
+<sup>1a</sup> Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist das steuerbare Eigenkapital in Franken umzurechnen. Massgebend ist der Devisenkurs (Verkauf) am Ende der Steuerperiode. \*
+
 <sup>2</sup> Die Jahressteuer hat in allen Fällen unter Mitberücksichtigung der Gewinnsteuer mindestens Fr. 500.– je Steuerjahr zu betragen, ausgenommen bei Genossenschaften mit Selbsthilfecharakter ohne gewinnstrebende Tätigkeit.
 
 ###### Art. 99 \* …
@@ -1316,6 +1359,8 @@ als Gesetz:
 
 <sup>1</sup> Der Reingewinn bemisst sich nach dem Ergebnis der Steuerperiode. \*
 
+<sup>1a</sup> Lautet der Geschäftsabschluss auf eine ausländische Währung, so ist der steuerbare Reingewinn in Franken umzurechnen. Massgebend ist der durchschnittliche Devisenkurs (Verkauf) der Steuerperiode. \*
+
 <sup>2</sup> … \*
 
 <sup>3</sup> Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die Verwaltung, einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland, so werden die aus nicht versteuertem Gewinn gebildeten stillen Reserven zusammen mit dem Reingewinn des letzten Geschäftsjahres besteuert.
@@ -1356,7 +1401,7 @@ als Gesetz:
 
 - a. \* die Einkommen aus unselbstständiger Erwerbstätigkeit nach Art. 106 Abs. 1 dieses Gesetzes, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach Art. 19 Abs. 2 dieses Gesetzes;
 - b. \* die Ersatzeinkünfte;
-- c. \* die Leistungen gemäss Art. 18 Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG)[^17].
+- c. \* die Leistungen gemäss Art. 18 Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG)[^21].
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
@@ -2084,7 +2129,9 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 - b. vom 15. Juli bis und mit dem 15. August,
 - c. \* vom 18. Dezember bis und mit dem 2. Januar.
 
-<sup>4</sup> Für die Berechnung von Fristen sowie die Wiederherstellung von Fristen gelten die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren[^18] sinngemäss. \*
+<sup>4</sup> Für die Berechnung von Fristen sowie die Wiederherstellung von Fristen gelten die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren[^22] sinngemäss. \*
+
+<sup>5</sup> Der Regierungsrat legt bei elektronischer Zustellung von Verfügungen und anderen Mitteilungen den Beginn des Fristenlaufs in Ausführungsbestimmungen fest. \*
 
 ### 7.2.5. Verjährung
 
@@ -2155,15 +2202,23 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>4</sup> Unterlassen es Steuerpflichtige die Steuererklärung oder die Beilagen fristgerecht einzureichen, oder reichen sie ein mangelhaft ausgefülltes Formular ein, so sind sie zu mahnen, innert angemessener Frist das Versäumte nachzuholen. \*
 
-###### Art. 190a \* b. Steuererklärung in elektronischer Form oder in Papierform
+###### Art. 190a \* b. Elektronisches Verfahren \*
 
-<sup>1</sup> Die Steuererklärung kann in elektronischer Form oder in Papierform eingereicht werden.
+<sup>1</sup> Die Steuererklärung kann in elektronischer Form eingereicht werden. \*
 
-<sup>2</sup> Der Regierungsrat legt in Ausführungsbestimmungen die Einzelheiten für die elektronische Einreichung der Steuererklärung fest.
+<sup>2</sup> Das Veranlagungsverfahren wird in elektronischer Form durchgeführt. Die kantonale Steuerverwaltung kann der steuerpflichtigen Person mit deren Einverständnis Dokumente in elektronischer Form zustellen. \*
 
-<sup>3</sup> Die Steuererklärung in Papierform kann von den Steuerpflichtigen bei der Steuerverwaltung bezogen werden.
+<sup>3</sup> Anstelle der Unterzeichnung ist bei elektronischen Eingaben eine elektronische Bestätigung der Angaben abzugeben. Der Regierungsrat legt fest, wie beim elektronischen Verkehr das Erfordernis der Schriftlichkeit erfüllt ist. \*
 
-<sup>4</sup> Die steuerpflichtige Person muss die in Papierform eingereichte Steuererklärung persönlich unterschreiben.
+<sup>4</sup> Der Regierungsrat legt in Ausführungsbestimmungen die Einzelheiten für das elektronische Verfahren fest. Dabei ist die Authentizität und Integrität der übermittelten Daten zu gewährleisten. \*
+
+###### Art. 190b \* c. Verfahren in Papierform
+
+<sup>1</sup> Die Steuererklärung kann anstelle der elektronischen Form auch in Papierform eingereicht werden.
+
+<sup>2</sup> Die Steuererklärung in Papierform kann von den Steuerpflichtigen bei der Steuerverwaltung bezogen werden.
+
+<sup>3</sup> Die steuerpflichtige Person muss die in Papierform eingereichte Steuererklärung persönlich unterschreiben.
 
 ###### Art. 191 Beilagen zur Steuererklärung
 
@@ -2176,9 +2231,9 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 <sup>2</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen: \*
 
 - a. \* die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode; oder
-- b. \* bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR[^19]: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.
+- b. \* bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR[^23]: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.
 
-<sup>3</sup> Die Art und Weise der Führung und der Aufbewahrung der Dokumente nach Absatz 2 richtet sich nach Art. 957 - 958f OR[^20]. \*
+<sup>3</sup> Die Art und Weise der Führung und der Aufbewahrung der Dokumente nach Absatz 2 richtet sich nach Art. 957 - 958f OR[^24]. \*
 
 <sup>4</sup> Zudem haben Kapitalgesellschaften und Genossenschaften das ihrer Veranlagung zur Gewinnsteuer dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den offenen und den aus versteuertem Gewinn abgebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt. \*
 
@@ -2222,7 +2277,8 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 - b. Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Versicherten oder Begünstigten erbrachten Leistungen;
 - c. einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft;
 - d. \* kollektive Kapitalanlagen mit direktem Grundbesitz über alle Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind;
-- e. \* Arbeitgeber über alle notwendigen Angaben für die Veranlagung von Mitarbeiterbeteilungen, welche ihren Angestellten eingeräumt wurden. Die vom Bundesrat gestützt auf Art. 129 Abs. 1 Bst. d des Bundesgesetzes über die direkte Bundessteuer[^21] erlassenen Bestimmungen gelten sinngemäss.
+- e. \* Arbeitgeber über alle notwendigen Angaben für die Veranlagung von Mitarbeiterbeteiligungen, welche ihren Angestellten eingeräumt wurden. Die vom Bundesrat gestützt auf Art. 129 Abs. 1 Bst. d des Bundesgesetzes über die direkte Bundessteuer[^25] erlassenen Bestimmungen gelten sinngemäss;
+- f. \* die Arbeitslosenkassen über ausgerichtete Entschädigungen an Arbeitslose.
 
 <sup>2</sup> Den Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 
@@ -2459,7 +2515,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 223 \* Parteientschädigung
 
-<sup>1</sup> Für die Zusprechung einer Parteientschädigung ist die Verwaltungsverfahrensverordnung[^22] anwendbar.
+<sup>1</sup> Für die Zusprechung einer Parteientschädigung ist die Verwaltungsverfahrensverordnung[^26] anwendbar.
 
 ###### Art. 224 Beschwerde beim Verwaltungsgericht
 
@@ -2471,7 +2527,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 224a \* Beschwerde an das Bundesgericht
 
-<sup>1</sup> Gegen den Entscheid des Verwaltungsgerichts können die betroffenen Personen, die kantonale Steuerverwaltung oder die Eidgenössische Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes[^23] und des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^24] Beschwerde erheben. \*
+<sup>1</sup> Gegen den Entscheid des Verwaltungsgerichts können die betroffenen Personen, die kantonale Steuerverwaltung oder die Eidgenössische Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes[^27] und des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden[^28] Beschwerde erheben. \*
 
 ## 7.6. Änderung rechtskräftiger Entscheide
 
@@ -2573,7 +2629,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>2</sup> Die Inventaraufnahme kann unterbleiben, wenn anzunehmen ist, dass kein Vermögen vorhanden ist.
 
-<sup>3</sup> Wurde ein Inventar nach Art. 154 ff. des Bundesgesetzes über die direkte Bundessteuer[^25] erstellt, so gilt dieses auch für die kantonalen Steuern.
+<sup>3</sup> Wurde ein Inventar nach Art. 154 ff. des Bundesgesetzes über die direkte Bundessteuer[^29] erstellt, so gilt dieses auch für die kantonalen Steuern.
 
 ### 7.7.2. Gegenstand
 
@@ -2724,7 +2780,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>3</sup> Haben Zahlungspflichtige keinen Wohnsitz in der Schweiz oder wurde ein Arrest gelegt, so kann die Betreibung ohne vorgängige Mahnung eingeleitet werden.
 
-<sup>4</sup> Die rechtskräftigen definitiven und die provisorischen Veranlagungen und Entscheide der mit dem Vollzug dieses Gesetzes betrauten Behörden sind vollstreckbaren Gerichtsurteilen im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^26] gleichgestellt. \*
+<sup>4</sup> Die rechtskräftigen definitiven und die provisorischen Veranlagungen und Entscheide der mit dem Vollzug dieses Gesetzes betrauten Behörden sind vollstreckbaren Gerichtsurteilen im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^30] gleichgestellt. \*
 
 ### 8.1.5. Zahlungserleichterungen
 
@@ -2827,9 +2883,9 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 259 Arrest
 
-<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^27]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Art. 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^31]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 
-<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs[^28] ist nicht zulässig. \*
+<sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Art. 278 des Bundesgesetzes über Schuldbetreibung und Konkurs[^32] ist nicht zulässig. \*
 
 ###### Art. 260 Löschung im Handelsregister
 
@@ -2937,7 +2993,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 <sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden:
 
 - a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
-- b. nach einer Umwandlung nach den Art. 53 bis 68 des Fusionsgesetzes (FusG) vom 3. Oktober 2003[^29] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
+- b. nach einer Umwandlung nach den Art. 53 bis 68 des Fusionsgesetzes (FusG) vom 3. Oktober 2003[^33] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
 - c. nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung (Art. 29 Bst. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
@@ -3007,7 +3063,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 279 Zeugeneinvernahmen
 
-<sup>1</sup> Zeugen werden unter sinngemässer Anwendung der Zivilprozessordnung[^30] einvernommen. Das Bankgeheimnis bleibt vorbehalten. \*
+<sup>1</sup> Zeugen werden unter sinngemässer Anwendung der Zivilprozessordnung[^34] einvernommen. Das Bankgeheimnis bleibt vorbehalten. \*
 
 <sup>2</sup> Verweigern die Zeugen unbefugt die Aussage, werden sie wegen Verletzung von Verfahrenspflichten bestraft. Wenn sie die Weigerung fortsetzen, werden sie dem Strafrichter zur Bestrafung wegen Ungehorsams gemäss Art. 291 dieses Gesetzes überwiesen.
 
@@ -3077,7 +3133,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 288a \* Beschwerde an das Bundesgericht
 
-<sup>1</sup> Gegen den Entscheid des Verwaltungsgerichts können die betroffene Person, die kantonale Steuerverwaltung oder die Eidgenössische Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes[^31] Beschwerde erheben.
+<sup>1</sup> Gegen den Entscheid des Verwaltungsgerichts können die betroffene Person, die kantonale Steuerverwaltung oder die Eidgenössische Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes[^35] Beschwerde erheben.
 
 ## 9.2. Steuervergehen
 
@@ -3099,7 +3155,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 291 Anwendbares Recht
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^32] sind anwendbar, soweit das Steuergesetz nichts anderes vorschreibt.
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^36] sind anwendbar, soweit das Steuergesetz nichts anderes vorschreibt.
 
 <sup>2</sup> Das Strafverfahren und der Strafvollzug richten sich nach kantonalem Recht, soweit das Bundesrecht nichts anderes bestimmt.
 
@@ -3129,13 +3185,13 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 295 \*
 
-<sup>1</sup> Änderungen oder die Kündigung des Konkordats über den Ausschluss von Steuerabkommen vom 10. Dezember 1948[^33] bedürfen der Zustimmung des Kantonsrats.
+<sup>1</sup> Änderungen oder die Kündigung des Konkordats über den Ausschluss von Steuerabkommen vom 10. Dezember 1948[^37] bedürfen der Zustimmung des Kantonsrats.
 
 ## 10.3. Übergangs- und Schlussbestimmungen zum Steuergesetz vom 30. Oktober 1994 \*
 
 ###### Art. 296 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Steuergesetz vom 21. Oktober 1979[^34] wird aufgehoben. Vorbehalten bleiben nachstehende Bestimmungen.
+<sup>1</sup> Das Steuergesetz vom 21. Oktober 1979[^38] wird aufgehoben. Vorbehalten bleiben nachstehende Bestimmungen.
 
 ###### Art. 297 Steuerjahre bis und mit 1994
 
@@ -3247,7 +3303,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 312 \* Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^35]
+<sup>1</sup> ...[^39]
 
 ## 10.6. Übergangs- und Schlussbestimmungen zum Nachtrag vom 14. Oktober 2005 \*
 
@@ -3481,7 +3537,8 @@ geändert durch
 - Nachtrag vom 27. Oktober 2017 (OGS 2017, 50), Botschaft und Vorlage des Regierungsrats vom 27. Juni 2017, Kantonsratssitzungen vom 7. September und 27. Oktober 2017 (22.17.06), in Kraft seit 1. Januar 2018 (OGS 2017, 62),
 - Nachtrag vom 5. Dezember 2018 (OGS 2018, 42), Botschaft und Vorlage des Regierungsrats vom 12. Juni 2018, Kantonsratssitzungen vom 6. September und 5. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019 (OGS 2019, 2),
 - Nachtrag vom 28. Juni 2019 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 22. September 2019, OGS 2019, 43), Botschaft und Vorlage des Regierungsrat vom 9. April 2019, Kantonsratsprotokolle vom 23. Mai und 28. Juni 2019 (22.19.01), Abstimmungsergebnis der Volksabstimmung vom 22. September 2019 (OGS 2019, 44 und 47), in Kraft seit 1. Januar 2020 (OGS 2019, 43 und 47),
-- Nachtrag vom 3. Dezember 2020 (OGS 2020, 51), Botschaft und Vorlage des Regierungsrats vom 3. Juli 2020, Kantonsratssitzungen vom 22. Oktober und 3. Dezember 2020 (22.20.06), in Kraft seit 1. Januar 2021 (OGS 2021, 6)
+- Nachtrag vom 3. Dezember 2020 (OGS 2020, 51), Botschaft und Vorlage des Regierungsrats vom 3. Juli 2020, Kantonsratssitzungen vom 22. Oktober und 3. Dezember 2020 (22.20.06), in Kraft seit 1. Januar 2021 (OGS 2021, 6),
+- Nachtrag vom 26. Oktober 2023 (OGS 2023, 29), Botschaft und Vorlage des Regierungsrats vom 2. Mai 2023, Kantonsratssitzungen vom 14. September und 26. Oktober 2023 (22.23.03), in Kraft seit 1. Januar 2024 (OGS 2023, 35)
 
 OGS 1995, 41
 
@@ -4304,6 +4361,43 @@ OGS 1995, 41
 | 03.12.2020 | 01.01.2021 | Art. 215 Abs. 3 | geändert | OGS 2020, 51 |
 | 03.12.2020 | 01.01.2021 | Art. 216 Abs. 3 | geändert | OGS 2020, 51 |
 | 03.12.2020 | 01.01.2021 | Art. 216 Abs. 4 | eingefügt | OGS 2020, 51 |
+| 26.10.2023 | 01.01.2024 | Art. 22 Abs. 5 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 22 Abs. 6 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 22 Abs. 7 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 22 Abs. 8 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 22 Abs. 9 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 22 Abs. 10 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 26 Abs. 1, l. | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 26 Abs. 1, m. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 29 Abs. 2, e. | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 29 Abs. 2, f. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 29 Abs. 3 | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 29 Abs. 3, a. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 29 Abs. 3, b. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 29 Abs. 3, c. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 29 Abs. 3, d. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 29 Abs. 4 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 30 Abs. 1 | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 79 Abs. 1, e. | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 79 Abs. 1, f. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 79 Abs. 2 | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 79 Abs. 2, a. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 79 Abs. 2, b. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 79 Abs. 2, c. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 79 Abs. 2, d. | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 79 Abs. 3 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 88 Abs. 7 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 98 Abs. 1a | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 103 Abs. 1a | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 186 Abs. 5 | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 190a | Titel geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 190a Abs. 1 | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 190a Abs. 2 | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 190a Abs. 3 | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 190a Abs. 4 | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 190b | eingefügt | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 195 Abs. 1, e. | geändert | OGS 2023, 29 |
+| 26.10.2023 | 01.01.2024 | Art. 195 Abs. 1, f. | eingefügt | OGS 2023, 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -4380,6 +4474,12 @@ OGS 1995, 41
 | Art. 22 Abs. 3 | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 104 |
 | Art. 22 Abs. 4 | 28.10.2010 | 01.01.2011 | eingefügt | OGS 2010, 64 |
 | Art. 22 Abs. 4 | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 43 |
+| Art. 22 Abs. 5 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 22 Abs. 6 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 22 Abs. 7 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 22 Abs. 8 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 22 Abs. 9 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 22 Abs. 10 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 22a | 04.12.2008 | 01.01.2009 | eingefügt | OGS 2008, 104 |
 | Art. 22a Abs. 1, b. | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 43 |
 | Art. 22b | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 43 |
@@ -4403,6 +4503,8 @@ OGS 1995, 41
 | Art. 26 Abs. 1, j. | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 43 |
 | Art. 26 Abs. 1, k. | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 43 |
 | Art. 26 Abs. 1, l. | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 43 |
+| Art. 26 Abs. 1, l. | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 26 Abs. 1, m. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 27 | 01.07.2011 | 01.01.2012 | totalrevidiert | OGS 2011, 86 |
 | Art. 28 Abs. 1, a. | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 43 |
 | Art. 28 Abs. 1, c. | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 43 |
@@ -4415,7 +4517,16 @@ OGS 1995, 41
 | Art. 29 Abs. 2, d. | 21.09.2000 | 01.01.2001 | eingefügt | OGS 2000, 59 |
 | Art. 29 Abs. 2, d. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 29 Abs. 2, e. | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
+| Art. 29 Abs. 2, e. | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 29 Abs. 2, f. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 29 Abs. 3 | 21.09.2000 | 01.01.2001 | eingefügt | OGS 2000, 59 |
+| Art. 29 Abs. 3 | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 29 Abs. 3, a. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 29 Abs. 3, b. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 29 Abs. 3, c. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 29 Abs. 3, d. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 29 Abs. 4 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 30 Abs. 1 | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
 | Art. 31 Abs. 1, c. | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 31 Abs. 1, c. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 31 Abs. 1, c. | 03.12.2020 | 01.01.2021 | aufgehoben | OGS 2020, 51 |
@@ -4566,7 +4677,15 @@ OGS 1995, 41
 | Art. 79 Abs. 1, c. | 14.10.2005 | 01.01.2006 | geändert | OGS 2005, 92 |
 | Art. 79 Abs. 1, d. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 79 Abs. 1, e. | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
+| Art. 79 Abs. 1, e. | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 79 Abs. 1, f. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 79 Abs. 2 | 21.09.2000 | 01.01.2001 | eingefügt | OGS 2000, 59 |
+| Art. 79 Abs. 2 | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 79 Abs. 2, a. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 79 Abs. 2, b. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 79 Abs. 2, c. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 79 Abs. 2, d. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
+| Art. 79 Abs. 3 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 79a | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 43 |
 | Art. 79b | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 43 |
 | Art. 81 | 21.09.2000 | 01.01.2001 | totalrevidiert | OGS 2000, 59 |
@@ -4606,6 +4725,7 @@ OGS 1995, 41
 | Art. 88 Abs. 5 | 21.09.2000 | 01.01.2001 | eingefügt | OGS 2000, 59 |
 | Art. 88 Abs. 5, b. | 28.10.2010 | 01.01.2011 | geändert | OGS 2010, 64 |
 | Art. 88 Abs. 6 | 21.09.2000 | 01.01.2001 | eingefügt | OGS 2000, 59 |
+| Art. 88 Abs. 7 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 89 | 21.09.2000 | 01.01.2001 | totalrevidiert | OGS 2000, 59 |
 | Art. 89 | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 43 |
 | Titel 3.2.2.3. | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 43 |
@@ -4632,6 +4752,7 @@ OGS 1995, 41
 | Art. 97 Abs. 3 | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 104 |
 | Art. 98 | 14.10.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 92 |
 | Art. 98 Abs. 1 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 43 |
+| Art. 98 Abs. 1a | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 99 | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 43 |
 | Art. 99 Abs. 1 | 14.10.2005 | 01.01.2006 | geändert | OGS 2005, 92 |
 | Art. 100 Abs. 2 | 14.10.2005 | 01.01.2006 | geändert | OGS 2005, 92 |
@@ -4645,6 +4766,7 @@ OGS 1995, 41
 | Art. 101a Abs. 1 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 43 |
 | Art. 102 Abs. 3 | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 103 Abs. 1 | 14.10.2005 | 01.01.2006 | geändert | OGS 2005, 92 |
+| Art. 103 Abs. 1a | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 103 Abs. 2 | 21.09.2000 | 01.01.2001 | aufgehoben | OGS 2000, 59 |
 | Art. 105 | 14.10.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 92 |
 | Titel 4.1.1. | 03.12.2020 | 01.01.2021 | aufgehoben | OGS 2020, 51 |
@@ -4914,6 +5036,7 @@ OGS 1995, 41
 | Art. 186 | 14.10.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 92 |
 | Art. 186 Abs. 3, c. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 186 Abs. 4 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 186 Abs. 5 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 189a | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Art. 190 | 27.10.2017 | 01.01.2018 | Titel geändert | OGS 2017, 50 |
 | Art. 190 Abs. 1 | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 87 |
@@ -4924,6 +5047,12 @@ OGS 1995, 41
 | Art. 190 Abs. 4 | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 87 |
 | Art. 190 Abs. 4 | 27.10.2017 | 01.01.2018 | geändert | OGS 2017, 50 |
 | Art. 190a | 27.10.2017 | 01.01.2018 | eingefügt | OGS 2017, 50 |
+| Art. 190a | 26.10.2023 | 01.01.2024 | Titel geändert | OGS 2023, 29 |
+| Art. 190a Abs. 1 | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 190a Abs. 2 | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 190a Abs. 3 | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 190a Abs. 4 | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 190b | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 191 Abs. 1, c. | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 87 |
 | Art. 191 Abs. 2 | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 191 Abs. 2, a. | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
@@ -4935,6 +5064,8 @@ OGS 1995, 41
 | Art. 195 Abs. 1, d. | 04.12.2008 | 01.01.2009 | eingefügt | OGS 2008, 104 |
 | Art. 195 Abs. 1, d. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 195 Abs. 1, e. | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
+| Art. 195 Abs. 1, e. | 26.10.2023 | 01.01.2024 | geändert | OGS 2023, 29 |
+| Art. 195 Abs. 1, f. | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 195 Abs. 3 | 04.12.2008 | 01.01.2009 | aufgehoben | OGS 2008, 104 |
 | Art. 199 | 25.06.1999 | 01.01.2001 | aufgehoben | OGS 1999, 87 |
 | Art. 200 | 14.04.2016 | 01.01.2017 | Titel geändert | OGS 2016, 68 |
@@ -5131,32 +5262,36 @@ OGS 1995, 41
 [^4]: SR 951.31
 [^5]: SR 192.12
 [^6]: SR 642.21
-[^7]: SR 831.40
-[^8]: SR 151.3
-[^9]: SR 161.1
-[^10]: SR 822.41
-[^11]: SR 951.31
-[^12]: Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990, SR 642.14
-[^13]: SR 192.12
-[^14]: Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
-[^15]: Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
-[^16]: Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
-[^17]: SR 831.10
-[^18]: GDB 134.14
-[^19]: SR 220
-[^20]: SR 220
-[^21]: SR 642.11
-[^22]: GDB 133.21
-[^23]: SR 173.110
-[^24]: SR 642.14
+[^7]: SR 220
+[^8]: SR 837.2
+[^9]: SR 220
+[^10]: SR 831.40
+[^11]: SR 151.3
+[^12]: SR 161.1
+[^13]: SR 822.41
+[^14]: SR 951.31
+[^15]: Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990, SR 642.14
+[^16]: SR 192.12
+[^17]: Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
+[^18]: SR 952.0
+[^19]: Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
+[^20]: Nach Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal (GDB 740.2) und Art. 10a des Gesetzes über die Wasserbaumassnahmen an der Sarneraa Alpnach (GDB 740.3) wird zusätzlich eine zweckgebundene Staatssteuer von 0.1 Prozent erhoben.
+[^21]: SR 831.10
+[^22]: GDB 134.14
+[^23]: SR 220
+[^24]: SR 220
 [^25]: SR 642.11
-[^26]: SR 281.1
-[^27]: SR 281.1
-[^28]: SR 281.1
-[^29]: SR 221.301
-[^30]: SR 272
-[^31]: SR 173.110
-[^32]: SR 311.0
-[^33]: GDB 641.51
-[^34]: OGS 1980, 28, OGS 1986, 33, OGS 1986, 126, OGS 1989, 113
-[^35]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2000, 59 konsultiert werden
+[^26]: GDB 133.21
+[^27]: SR 173.110
+[^28]: SR 642.14
+[^29]: SR 642.11
+[^30]: SR 281.1
+[^31]: SR 281.1
+[^32]: SR 281.1
+[^33]: SR 221.301
+[^34]: SR 272
+[^35]: SR 173.110
+[^36]: SR 311.0
+[^37]: GDB 641.51
+[^38]: OGS 1980, 28, OGS 1986, 33, OGS 1986, 126, OGS 1989, 113
+[^39]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2000, 59 konsultiert werden
