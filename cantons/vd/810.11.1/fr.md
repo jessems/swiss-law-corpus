@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "810.11.1"
 title: "RÈGLEMENT d'application de la loi du 16 novembre 1993 sur les Hospices cantonaux"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224523/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19410"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2023 (Actuelle)
-Document généré le : 01.01.2023
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 30.01.2024
 
 RÈGLEMENT
 810.11.1
@@ -68,12 +68,15 @@ derniers sont dirigés par des chefs de service.
 
 Art. 3
 
-Direction
+Direction 5
 
 1 Le CHUV est dirigé par un directeur général. Ce dernier a rang de chef de service sur le plan de
 
 l'administration cantonale.
 
+1bis Le Conseil stratégique du CHUV est associé à la désignation du directeur général par la
+
+participation de l'un ou de ses membres au comité de sélection mis sur pied par le Conseil d'Etat.
 2 Le directeur général s'adjoint les compétences d'un comité de direction, chargé de la direction
 
 opérationnelle du CHUV. Ce comité est présidé par le directeur général.
@@ -86,6 +89,9 @@ Compétences du directeur général
 
 Lausanne, par sa faculté de biologie et médecine en ce qui concerne les domaines de l'enseignement et
 de la recherche, le directeur général a notamment les compétences suivantes :
+
+5
+
 a.
 
 de décider des collaborations avec d'autres établissements sanitaires, des délégations de missions
@@ -129,11 +135,13 @@ j.
 
 de définir les besoins du CHUV en matière de locaux et d'infrastructures.
 
+Modifié par le règlement du 05.06.2023 entré en vigueur le 01.01.2024
+
+2
+
 2 Le directeur général peut déléguer ses compétences par le biais d'une directive. Il porte cette dernière
 
 à la connaissance du chef du département.
-
-2
 
 Art. 5
 
@@ -204,6 +212,8 @@ f.
 de dispenser des prestations en matière de transfert de technologie, cas échéant en collaboration
 avec l'Université de Lausanne.
 
+3
+
 Art. 9
 
 Délégations d'activités et conventions de collaboration
@@ -213,8 +223,6 @@ Délégations d'activités et conventions de collaboration
 l'alinéa 4, de la passation de conventions et contrats cadres de collaboration avec d'autres
 établissements sanitaires de droit public ou privé, reconnus d'intérêt public ou non, ayant des missions
 semblables. Ses décisions font l'objet d'une liste.
-3
-
 2 Lorsqu'il s'agit d'établissements universitaires, les collaborations sont instaurées d'entente avec
 
 l'Université de Lausanne, par sa faculté de biologie et médecine.
@@ -230,53 +238,54 @@ conventions de collaboration y relatives sont soumises à l'approbation du Conse
 Chapitre IV
 Art. 10
 
-Conseil du CHUV
+Conseil stratégique du CHUV 5
 
-Attributions
+Nomination 5
 
-1 Le Conseil du CHUV est un organe d'information, de réflexion et de préavis sur les décisions d'ordre
+1 Le Conseil d'Etat nomme les membres du Conseil stratégique du CHUV sur proposition du
 
-stratégique touchant le CHUV.
-
-2 Il participe à l'élaboration de la politique générale du CHUV, à la définition des objectifs périodiques et
-
-des principales règles.
+département, qui présente des candidats ayant les compétences attendues au sens de l'article 16b
+alinéa 1er LHC.
+2 ...
 
 Art. 11
 
-Composition
+... 5
 
-1 Le Conseil du CHUV est composé de 12 à 15 membres, parmi lesquels :
+1 ...
 
 a.
 
-un représentant des Hôpitaux universitaires de Genève ;
+...
 
 b.
 
-un représentant de l'Ecole polytechnique fédérale de Lausanne ;
+...
 
 c.
 
-un représentant de la Direction de l'Université de Lausanne ;
+...
 
 d.
 
-le doyen de la faculté de biologie et médecine de l'Université de Lausanne ;
+...
 
 e.
 
-un représentant du Service de la santé publique ;
+...
 
 f.
 
-le directeur général du CHUV.
+...
 
-2 Il comporte en outre des personnalités choisies en fonction de leur intérêt pour la chose publique.
-3 Le Conseil du CHUV est nommé par le chef du département pour une période de quatre ans
+2 ...
+3 ...
 
-renouvelable. Il est présidé par le chef du département et, en son absence, par le directeur général du
-CHUV.
+5
+
+Modifié par le règlement du 05.06.2023 entré en vigueur le 01.01.2024
+
+4
 
 Chapitre V
 
@@ -295,8 +304,6 @@ Compétences de la direction des ressources humaines
 développement et de l'application de la politique définie par le Conseil d'Etat en matière de personnel
 pour ce qui est du personnel du CHUV. Elle se concerte sur les principes avec le Service du personnel
 de l'Etat de Vaud.
-4
-
 2 Elle émet les directives et instructions internes nécessaires, après les avoir soumises au Service du
 
 personnel de l'Etat de Vaud.
@@ -344,6 +351,9 @@ Direction de la logistique
 Compétences de la direction de la logistique
 
 1 La direction de la logistique est responsable de la logistique générale du CHUV.
+
+5
+
 2 Elle prévoit et assure le bon fonctionnement du CHUV, notamment dans les domaines des achats, des
 
 approvisionnements, des aménagements extérieurs, des communications, de l'hygiène, de l'ingénierie
@@ -361,7 +371,6 @@ légales et réglementaires relatives à la négociation des conventions tarifai
 trésorerie, la tenue de la comptabilité, l'établissement et le suivi du budget, la présentation du budget et
 des comptes, la gestion des immobilisations, le recouvrement des créances et la gestion des fonds
 figurant au bilan du CHUV.
-5
 
 Art. 17
 
@@ -419,6 +428,8 @@ Taux d'intérêts
 
 1 Le département en charge des finances[E] fixe :
 
+6
+
 a.
 
 le taux d'intérêt débiteur du compte courant basé sur le taux moyen de la dette consolidée de l'Etat
@@ -430,21 +441,20 @@ le taux d'intérêt créancier du compte courant basé sur la moyenne des taux d
 mois de la période considérée.
 [E] Voir l'organigramme de l'Etat de Vaud
 
-6
-
 Chapitre VI
 Art. 21
 
 Plan stratégique de développement
 
-Elaboration et transmission
+Elaboration et transmission 5
 
-1 Le CHUV élabore le plan stratégique de développement et le transmet, après concertation avec le
+1 Le CHUV élabore le plan stratégique de développement et le transmet pour préavis formel au Conseil
 
-Service de la santé publique , l'Université de Lausanne et la Direction générale de l'enseignement
-supérieur, au département en charge de la santé[E] , pour soumission au Conseil d'Etat. Ce dernier le
-transmet au Grand Conseil pour adoption.
-[E] Voir l'organigramme de l'Etat de Vaud
+stratégique du CHUV, puis, après concertation avec le service en charge de la santé publique,
+l'Université de Lausanne et le service en charge de l'enseignement supérieur, au département, pour
+soumission au Conseil d'Etat.
+
+2 Le Conseil d'Etat transmet le plan stratégique de développement au Grand Conseil pour adoption.
 
 Art. 22
 
@@ -477,14 +487,14 @@ leur impact financier.
 
 Art. 23
 
-Procédure d'évaluation
+Procédure d'évaluation 5
 
-1 Le CHUV adresse un rapport intermédiaire durant la troisième année de législature, et un rapport final
+1 Le CHUV élabore, en concertation avec l'Université de Lausanne un rapport intermédiaire durant la
 
-d'évaluation du plan stratégique de développement au département en charge de la santé[E] pour
+troisième année de législature et un rapport final d'évaluation du plan stratégique de développement. Il
+le transmet pour information au Conseil stratégique du CHUV et l'adresse au département pour
 soumission au Conseil d'Etat puis au Grand Conseil. Ce dernier en prend acte et adopte cas échéant les
 avenants évoqués à l'article 24 selon la procédure mentionnée à l'article 21.
-[E] Voir l'organigramme de l'Etat de Vaud
 
 Art. 24
 
@@ -494,8 +504,14 @@ Rapport intermédiaire
 
 -
 
+5
+
 une évaluation des projets de mise en œuvre du plan stratégique de développement ainsi que de
 leurs coûts ;
+
+Modifié par le règlement du 05.06.2023 entré en vigueur le 01.01.2024
+
+7
 
 -
 
@@ -510,8 +526,6 @@ Art. 25
 Rapport final
 
 1 Le rapport final concernant la mise en œuvre du plan écoulé comprend :
-
-7
 
 -
 
@@ -542,26 +556,28 @@ impliquant un financement au sens de l'article 9.
 
 Art. 27
 
-Procédure d'établissement
+Procédure d'établissement 5
 
-1 Le CHUV et le département en charge de la santé[E] , par son Service de la santé publique, élaborent le
+1 Le CHUV et le département, par son service en charge de la santé publique, élaborent le contrat
 
-contrat annuel de prestations. Ce dernier est transmis au Conseil d'Etat ainsi qu'aux présidents de la
-Commission Thématique de Santé Publique, de la Commission de gestion et de la Commission des
-finances du Grand Conseil à l'appui de la demande de participation financière de l'Etat au CHUV.
-2 Le CHUV et le département en charge de la santé, par son Service de la santé publique élaborent
+annuel de prestations. Après prise de position du Conseil stratégique du CHUV, ce dernier est transmis
+pour information au Conseil d'Etat ainsi qu'aux présidents de la Commission Thématique de Santé
+Publique, de la Commission de gestion et de la Commission des finances du Grand Conseil à l'appui de
+la demande de participation financière de l'Etat au CHUV.
+2 Le CHUV et le département, par son service en charge de la santé publique élaborent l'annexe
 
-également l'annexe technique au contrat annuel de prestations en principe avant le 30 juin de chaque
-année. Cette annexe est transmise pour information au Conseil d'Etat ainsi qu'aux présidents de la
-Commission Thématique de Santé Publique, de la Commission de gestion et de la Commission des
-finances du Grand Conseil.
-[E] Voir l'organigramme de l'Etat de Vaud
+technique au contrat annuel de prestations en principe avant le 30 juin de chaque année. Cette annexe
+est transmise pour information au Conseil stratégique du CHUV et au Conseil d'Etat, ainsi qu'aux
+présidents de la Commission Thématique de Santé Publique, de la Commission de gestion et de la
+Commission des finances du Grand Conseil.
 
 Art. 28
 
 Contenu du contrat annuel de prestations et de son annexe technique
 
 1 Le contrat annuel de prestations comprend :
+
+5
 
 -
 
@@ -575,6 +591,10 @@ le catalogue des prestations fournies par le CHUV ;
 -
 
 les indicateurs utilisés pour mesurer la quantité et la qualité des prestations fournies par le CHUV ;
+
+Modifié par le règlement du 05.06.2023 entré en vigueur le 01.01.2024
+
+8
 
 -
 
@@ -590,8 +610,6 @@ ou spécifiques au CHUV ;
 
 les règles de budgétisation, de financement et de correction, en application de la LPFES [B] .
 
-8
-
 2 L'annexe technique au contrat annuel de prestations comprend pour sa part la fixation définitive du
 
 budget, de la quantité des prestations à fournir et des niveaux de référence pour les indicateurs de
@@ -603,15 +621,14 @@ public (BLV 810.01)
 
 Art. 29
 
-Procédure d'évaluation
+Procédure d'évaluation 5
 
-1 Sur la base des informations fournies par le CHUV avant le 15 mars, le département en charge de la
+1 Sur la base des informations fournies par le CHUV avant le 15 mars, le département, par son service
 
-santé[E] , par son Service de la santé publique, élabore le rapport d'évaluation du contrat annuel de
-prestations avant le 30 juin. Ce rapport est transmis pour information au Conseil d'Etat ainsi qu'aux
-présidents de la Commission Thématique de Santé Publique, de la Commission de gestion et de la
-Commission des finances du Grand Conseil.
-[E] Voir l'organigramme de l'Etat de Vaud
+en charge de la santé publique, élabore le rapport d'évaluation du contrat annuel de prestations avant
+le 30 juin. Ce rapport est transmis pour information au Conseil stratégique du CHUV et au Conseil
+d'Etat, ainsi qu'aux présidents de la Commission Thématique de Santé Publique, de la Commission de
+gestion et de la Commission des finances du Grand Conseil.
 
 Art. 30
 
@@ -649,6 +666,15 @@ Tenue des comptes 3
 
 1 Le CHUV tient un compte d'exploitation et un bilan selon son propre système comptable.
 2 La direction administrative et financière tient une seule comptabilité pour l'ensemble du CHUV.
+
+5
+3
+
+Modifié par le règlement du 05.06.2023 entré en vigueur le 01.01.2024
+Modifié par le règlement du 12.10.2016 entré en vigueur le 01.01.2017
+
+9
+
 3 En fin d'exercice, le bilan et le compte d'exploitation du CHUV sont présentés en annexe de la
 
 brochure des comptes selon le même plan de comptes que celui de l'Etat. Ils font partie du périmètre
@@ -661,11 +687,6 @@ Présentation du budget et des comptes
 1 Le budget du CHUV figure en annexe du budget de l'Etat selon le même plan comptable que ce
 
 dernier.
-3
-
-Modifié par le règlement du 12.10.2016 entré en vigueur le 01.01.2017
-
-9
 
 2 Les comptes de résultats du CHUV approuvés par le Conseil d'Etat figurent en annexe des comptes de
 
@@ -716,6 +737,8 @@ Immeubles mis à disposition du CHUV par l'Etat
 
 l'Etablissement cantonal d'assurance contre l'incendie et les éléments naturels.
 
+10
+
 Art. 37
 
 Calcul de la compensation financière 1, 3
@@ -726,15 +749,6 @@ conformément à l'article 14a, alinéa 1 LHC[A] , correspond aux amortissements
 publiée par l'association faîtière des hôpitaux suisses auxquels s'ajoute un intérêt sur le solde à amortir
 moyen de l'exercice écoulé. Le taux d'intérêt est celui de la dette consolidée de l'Etat. Il est fixé par le
 département en charge des finances[E]. Une directive précise le calcul de la compensation financière.
-
-1
-3
-
-Modifié par le règlement du 02.05.2012 entré en vigueur le 01.01.2012
-Modifié par le règlement du 12.10.2016 entré en vigueur le 01.01.2017
-
-10
-
 [A] Loi du 16.11.1993 sur les Hospices cantonaux (BLV 810.11)
 [E] Voir l'organigramme de l'Etat de Vaud
 
@@ -787,8 +801,16 @@ Catégories
 
 a.
 
+1
+3
+
 les fonds institutionnels et de réserve des départements, nommés ci-après fonds en relation avec
 l'activité hospitalière ;
+
+Modifié par le règlement du 02.05.2012 entré en vigueur le 01.01.2012
+Modifié par le règlement du 12.10.2016 entré en vigueur le 01.01.2017
+
+11
 
 b.
 
@@ -798,14 +820,6 @@ la recherche.
 2 Les sous-catégories de fonds couverts par les litt. a) et b) ci-dessus sont listées en annexe au présent
 
 règlement.
-
-1
-3
-
-Modifié par le règlement du 02.05.2012 entré en vigueur le 01.01.2012
-Modifié par le règlement du 12.10.2016 entré en vigueur le 01.01.2017
-
-11
 
 Art. 41
 
@@ -862,13 +876,13 @@ Organe de surveillance
 
 financière du CHUV.
 
+12
+
 2 La conformité de l'attribution et de l'utilisation des fonds affectés inscrits au bilan du CHUV est
 
 vérifiée par l'audit interne et externe du CHUV.
 
 3 Les compétences du Contrôle cantonal des finances sont réservées.
-
-12
 
 Art. 45
 
@@ -941,13 +955,14 @@ Art. 49
 Fonctionnement
 
 1 Le service d'audit interne exerce ses missions en toute autonomie et indépendance.
+
+13
+
 2 Le service d'audit interne se dote d'un règlement d'organisation interne ou d'une charte, qui est
 
 préavisé par le comité d'audit et soumis à l'approbation du directeur général.
 
 3 Son fonctionnement est soumis à un audit externe au moins tous les deux ans.
-
-13
 
 Art. 50
 
@@ -1020,11 +1035,12 @@ Art. 53
 Fonctionnement
 
 1 Le comité d'audit décide de son organisation et de ses règles de fonctionnement.
+
+14
+
 2 Il se réunit au minimum deux fois par année. A la demande d'un de ses membres, une séance
 
 extraordinaire peut être tenue.
-
-14
 
 3 Il a la mission d'évaluer la capacité de fonctionnement du système de contrôle interne (SCI) et
 
@@ -1089,6 +1105,12 @@ Abrogation des règlements en vigueur
 du 10 décembre 1997 sur les réserves spéciales affectées au bilan des Hospices cantonaux sont
 abrogés.
 
+2
+
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+
+15
+
 Art. 56a
 
 Taux d'intérêt pour le calcul de la part intérêt de la compensation financière 4
@@ -1097,14 +1119,6 @@ Taux d'intérêt pour le calcul de la part intérêt de la compensation financi�
 
 applicable au calcul de la part « intérêts » de la compensation financière versée par le CHUV se monte à
 1%.
-2
-4
-
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 24.08.2022 entré en vigueur le 01.01.2023
-
-15
-
 2 Si toutefois durant cette période le taux moyen de la dette consolidée de l'Etat dépasse 2% ou
 
 descend en-dessous de 1% pendant un exercice, le régime de l'article 37 alinéa 1 est à nouveau
@@ -1120,6 +1134,10 @@ vigueur le 1er juin 2009.
 
 Annexes
 1. Annexe-catégories de fonds
+
+4
+
+Modifié par le règlement du 24.08.2022 entré en vigueur le 01.01.2023
 
 16
 
