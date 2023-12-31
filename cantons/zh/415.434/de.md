@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.434"
 title: "Verordnung über die Titularprofessur an der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2021-07-01"
-source: "https://zh.odat.ch/cc/415.434-113.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/415.434-124.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33514"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,9 +30,9 @@ beschliesst:
 
 <sup>3</sup> Soweit diese Verordnung keine Regelung enthält, gilt unmittelbar die RVO TP.
 
-###### § 2 Zweck
+###### § 2[^4] Zweck
 
-Die Verleihung des Titels Titularprofessorin oder Titularprofessor soll dazu dienen, besondere Leistungen in der medizinischen Forschung und Lehre anzuerkennen und die Bindung der Titularprofessorin oder des Titularprofessors an die Medizinische Fakultät der Universität Zürich zu stärken.
+Die Verleihung des Titels Titularprofessorin oder Titularprofessor und deren Verlängerung sollen dazu dienen, besondere Leistungen in der medizinischen Forschung und Lehre anzuerkennen und die Bindung der Titularprofessorin oder des Titularprofessors an die Medizinische Fakultät der Universität Zürich (UZH) sowie das Netzwerk Universitäre Medizin Zürich (UMZH) zu stärken.
 
 ###### § 3 Grundlagen
 
@@ -131,7 +131,7 @@ Die Verleihung des Titels Titularprofessorin oder Titularprofessor soll dazu die
 - b. über die Leistungen in der Forschung betreffend wissenschaftliche Sorgfalt, Forschungsleistung und Qualität der Forschung: bei mindestens einer auswärtigen Fachvertreterin oder einem auswärtigen Fachvertreter,
 - c. über die Leistungen in der Lehre: bei der Vizedekanin oder dem Vizedekan Lehre Klinik unter allfälligem Beizug von Lehrbescheinigungen einer anderen in- oder ausländischen Hochschule.
 
-<sup>4</sup> Sofern nicht bereits eine mündliche Prüfung im Rahmen eines Habilitationsverfahrens stattgefunden hat, muss die Kandidatin oder der Kandidat eine mündliche Leistung gemäss § 9 Habilitationsordnung der Medizinischen Fakultät vom 13. Mai 2020[^4] erbringen.
+<sup>4</sup> Sofern nicht bereits eine mündliche Prüfung im Rahmen eines Habilitationsverfahrens stattgefunden hat, muss die Kandidatin oder der Kandidat eine mündliche Leistung gemäss § 9 Habilitationsordnung der Medizinischen Fakultät vom 13. Mai 2020[^5] erbringen.
 
 <sup>5</sup> Bei allen Begutachtenden muss ein Interessenkonflikt ausgeschlossen sein.
 
@@ -157,17 +157,25 @@ Die Verleihung des Titels Titularprofessorin oder Titularprofessor soll dazu die
 
 <sup>7</sup> Über die Nichternennung entscheidet die Fakultätsversammlung abschliessend.
 
-###### § 13 Verlängerung der Titularprofessur
+###### § 13[^4] Verlängerung der Titularprofessur
 
-<sup>1</sup> Spätestens zu Beginn des fünften Jahres der Titularprofessur kann die Titularprofessorin oder der Titularprofessor einen Antrag auf Verlängerung um höchstens sechs Jahre bei der stellvertretenden Dekanin oder dem stellvertretenden Dekan einreichen.
+<sup>1</sup> Frühestens ein Jahr und spätestens ein halbes Jahr vor Ablauf der Titularprofessur kann die Titularprofessorin oder der Titularprofessor einen Antrag auf Verlängerung um höchstens sechs Jahre bei der stellvertretenden Dekanin oder dem stellvertretenden Dekan einreichen.
 
-<sup>2</sup> Das Prüfungsverfahren richtet sich nach § 5 Abs. 2 und 3 sowie §§ 6–10. Auf die Einholung von externen Gutachten kann verzichtet werden. In begründeten Fällen kann auch auf die Erfüllung einzelner Voraussetzungen gemäss §§ 6–8 verzichtet werden. Die Verlängerung muss im Interesse der Universität Zürich liegen (§ 14 RVO TP).
+<sup>2</sup> Voraussetzungen für die Verlängerung der Titularprofessur sind besondere Leistungen in der medizinischen Forschung oder Lehre zum Nutzen der Medizinischen Fakultät der UZH und des Netzwerks UMZH.
 
-<sup>3</sup> Ab dem Jahr der Vollendung des 60. Altersjahres müssen Titularprofessorinnen und Titularprofessoren mindestens die Hälfte der in § 7 und sämtliche in § 8 genannten Leistungen erbringen.
+<sup>3</sup> Das Prüfungsverfahren richtet sich sinngemäss nach § 5 Abs. 2 und 3. Die Beförderungskommission prüft, ob die Titularprofessorin oder der Titularprofessor weiterhin besondere Leistungen in der medizinischen Forschung oder Lehre zum Nutzen der Medizinischen Fakultät der UZH und des Netzwerks UMZH erbringt. In der Regel werden keine externen Gutachten eingeholt.
 
-<sup>4</sup> Wenn die ausgewiesenen Leistungen in Lehre und Forschung nicht genügen, informiert die Beförderungskommission, nach Rücksprache mit der Titularprofessorin oder dem Titularprofessor, die stellvertretende Dekanin oder den stellvertretenden Dekan. Sie oder er räumt der Titularprofessorin oder dem Titularprofessor zur Verbesserung der Leistungen eine Frist von einem Jahr ab Mitteilung des Entscheids ein.
+###### § 13a[^6] Nichtverlängerung der Titularprofessur
 
-<sup>5</sup> Bei erneut negativ ausfallender Überprüfung wird die oder der Betroffene schriftlich von der stellvertretenden Dekanin oder dem stellvertretenden Dekan über diesen Entscheid informiert und die Titularprofessur wird nicht weitergeführt.
+<sup>1</sup> Wenn die Voraussetzungen gemäss § 13 Abs. 2 nicht erfüllt sind, informiert die Beförderungskommission, nach Rücksprache mit der Titularprofessorin oder dem Titularprofessor, die stellvertretende Dekanin oder den stellvertretenden Dekan.
+
+<sup>2</sup> Diese oder dieser räumt der Titularprofessorin oder dem Titularprofessor zur Verbesserung der Leistungen eine Frist von einem Jahr ab Mitteilung des Entscheids ein.
+
+<sup>3</sup> Bei erneut negativ ausfallender Überprüfung wird die Gesuchstellerin oder der Gesuchsteller auf die Möglichkeit des Rückzugs des Gesuchs hingewiesen.
+
+<sup>4</sup> Zieht sie oder er das Gesuch nicht zurück, beschliesst die Fakultätsversammlung die Nichtverlängerung der Titularprofessur. Der Entscheid wird der oder dem Betroffenen mit Rechtsmittelbelehrung durch die stellvertretende Dekanin oder den stellvertretenden Dekan eröffnet.
+
+<sup>5</sup> Mit dem Eintritt der Rechtskraft des Entscheids erlischt das Recht zur Führung des Professorentitels.
 
 # C. Rechtsstellung der Titularprofessorinnen und Titularprofessoren
 
@@ -209,7 +217,7 @@ Für das Verfahren und den Rechtsschutz gelten §§ 19–21 RVO TP.
 
 ###### § 20 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach der Genehmigung[^5] durch die Erweiterte Universitätsleitung am 1. Juli 2021 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung[^7] durch die Erweiterte Universitätsleitung am 1. Juli 2021 in Kraft.
 
 <sup>2</sup> Das Reglement über die Ernennung zur Titularprofessorin oder zum Titularprofessor und die Führung dieses Titels an der Medizinischen Fakultät der Universität Zürich vom 3. Oktober 2006 wird auf das Datum des Inkrafttretens dieser Verordnung aufgehoben.
 
@@ -219,11 +227,19 @@ Für das Verfahren und den Rechtsschutz gelten §§ 19–21 RVO TP.
 
 <sup>2</sup> Ernennungen zur Titularprofessorin oder zum Titularprofessor unterliegen seit dem 1. August 2017 einer Befristung auf höchstens sechs Jahre.
 
-<sup>3</sup> Titularprofessuren, die vor dem 1. August 2017 verliehen wurden, sind bis 31. Juli 2023 befristet (§ 84 a Abs. 3 UniO[^6]).
+<sup>3</sup> Titularprofessuren, die vor dem 1. August 2017 verliehen wurden, sind bis 31. Juli 2023 befristet (§ 84 a Abs. 3 UniO[^8]).
+
+###### § 22[^6] Änderungen vom – 13. Dezember 2023
+
+<sup>1</sup> Die Änderungen vom 13. Dezember 2023 treten nach der Genehmigung durch die Erweiterte Universitätsleitung rückwirkend am 1. Januar 2024 in Kraft.
+
+<sup>2</sup> Über Gesuche um Verlängerung der Titularprofessur, die im Zeitpunkt des Inkrafttretens dieser Änderungen noch nicht erledigt sind, wird nach den revidierten Bestimmungen entschieden.
 
 [^1]: OS 76, 217; Begründung siehe ABl 2021-05-21.
 [^2]: LS 415.11.
 [^3]: LS 415.24.
-[^4]: LS 415.438.
-[^5]: Von der Erweiterten Universitätsleitung genehmigt am 11. Mai 2021.
-[^6]: LS 415.111.
+[^4]: Fassung gemäss B vom 13. Dezember 2023 (OS 79, 62; ABl 2024-02-09). In Kraft seit 1. Januar 2024.
+[^5]: LS 415.438.
+[^6]: Eingefügt durch B vom 13. Dezember 2023 (OS 79, 62; ABl 2024-02-09). In Kraft seit 1. Januar 2024.
+[^7]: Von der Erweiterten Universitätsleitung genehmigt am 11. Mai 2021.
+[^8]: LS 415.111.
