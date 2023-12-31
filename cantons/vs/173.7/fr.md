@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.7"
 title: "Gesetz über den Justizrat"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224292/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32841"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Loi
 sur le Conseil de la magistrature
 (LCDM)
-du 13.09.2019 (état 01.01.2023)
+du 13.09.2019 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
-vu les articles 31 alinéa 1 lettre a, 42 alinéa 1 et 65a de la Constitution cantonale;
+vu les articles 31 alinéa 1 lettre a, 42 alinéa 1 et 65a de la Constitution can tonale;
 vu l'article 39 de la loi sur l'organisation des Conseils et les rapports entre
 les pouvoirs du 28 mars 1996 (LOCRP);
 sur la proposition du Conseil d'Etat,
@@ -89,12 +89,11 @@ Réserves de la loi
 Demeurent réservées les dispositions de la législation cantonale traitant:
 
 a)
-b)
-c)
 
 de la direction administrative, de l'organisation interne et de la gestion
 des tribunaux et des offices du ministère public;
-de la surveillance sur les greffiers et le personnel administratif des tribunaux, ainsi que de la surveillance du personnel administratif des offices du ministère public;
+b) * de la surveillance sur les greffiers et le personnel administratif des tribunaux et du ministère public;
+c)
 du contrôle financier de la gestion administrative et financière des tribunaux et des offices du ministère public.
 
 2 Composition du Conseil de la magistrature et mode de
@@ -110,24 +109,19 @@ droit, 6 membres élus par le Grand Conseil.
 Art. 5
 1
 
-Sont membres de droit:
-
-a)
-b)
-
-2
-
 Membres
 
-le procureur général;
+Sont membres de droit:
+
+a) * un membre du Bureau du ministère public désigné par celui-ci;
+b)
 un membre du Conseil de l'Ordre des avocats valaisans désigné par
 celui-ci;
+c)
+un membre de la commission administrative du Tribunal cantonal désigné par celle-ci.
+2
 
 173.7
-c)
-
-un membre de la commission administrative du Tribunal cantonal désigné par celle-ci.
-
 Art. 6
 
 Membres
@@ -306,7 +300,7 @@ Information
 
 Le Conseil de la magistrature informe le public de son activité.
 
-Il peut en particulier se prononcer publiquement sur des affaires qui ressortent de sa compétence.
+Il peut en particulier se prononcer publiquement sur des affaires qui res sortent de sa compétence.
 2
 
 5
@@ -336,6 +330,7 @@ la gestion financière.
 La surveillance administrative a pour but de s'assurer que:
 
 a)
+
 b)
 
 les tâches incombant aux autorités judiciaires et au ministère public
@@ -419,7 +414,8 @@ Art. 23
 
 Principe
 
-Le juge ou le procureur est passible de sanctions disciplinaires lorsqu'il enfreint, intentionnellement ou par négligence, ses devoirs de fonction.
+Le juge, le juge assesseur ou le procureur est passible de sanctions disciplinaires lorsqu'il enfreint, intentionnellement ou par négligence, ses devoirs
+de fonction. *
 1
 
 Art. 24
@@ -431,18 +427,18 @@ personne concernée est informée de l'ouverture de la procédure.
 1
 
 L'enquête est conduite par le président du Conseil de la magistrature ou
-par le membre désigné par le Conseil de la magistrature.
+par le membre désigné par le Conseil de la magistrature, le secret de fonction ne pouvant lui être opposé. *
 2
 
 La personne concernée est entendue. Au terme de l'enquête, elle peut déposer un mémoire et demander un complément d'enquête.
 3
 
-L'enquêteur transmet ensuite son rapport final au Conseil de la magistrature.
-4
-
 7
 
 173.7
+L'enquêteur transmet ensuite son rapport final au Conseil de la magistrature.
+4
+
 5
 
 La LPJA s'applique pour le surplus.
@@ -451,7 +447,7 @@ Art. 25
 
 Prescription
 
-La responsabilité disciplinaire est prescrite si aucune procédure disciplinaire n'est ouverte dans le délai d'une année après la découverte du manquement aux devoirs de fonction et dans tous les cas cinq ans après le dernier manquement aux dits devoirs.
+La responsabilité disciplinaire est prescrite si aucune procédure disciplinaire n'est ouverte dans le délai d'une année après la découverte du man quement aux devoirs de fonction et dans tous les cas cinq ans après le dernier manquement aux dits devoirs.
 1
 
 La prescription est suspendue pendant la durée des procédures de recours
@@ -477,14 +473,14 @@ le transfert dans une autre fonction ou à un poste, équivalent ou inférieur a
 la révocation disciplinaire
 
 La sanction disciplinaire est fixée selon la gravité des faits et la conduite
-antérieure du juge ou du procureur.
+antérieure du juge, du juge assesseur ou du procureur. *
 2
 
 Si la faute commise est légère, il peut être renoncé à toute sanction disciplinaire.
 4
 
-En cas de démission présentée par le juge ou procureur concerné, l'autorité compétente peut renoncer à une sanction disciplinaire et accepter la démission, si cette solution s'avère la plus adéquate au vu de l'ensemble des
-circonstances et des divers intérêts en présence.
+En cas de démission présentée par le juge, le juge assesseur ou le procureur concerné, l'autorité compétente peut renoncer à une sanction disciplinaire et accepter la démission, si cette solution s'avère la plus adéquate au
+vu de l'ensemble des circonstances et des divers intérêts en présence. *
 5
 
 Art. 27
@@ -492,20 +488,21 @@ Art. 27
 Compétences du Grand Conseil
 
 Lorsque le Conseil de la magistrature estime, au terme de son enquête,
-que les faits peuvent justifier la révocation disciplinaire d'un juge ou d'un procureur élu par le Grand Conseil, il transmet le dossier au Grand Conseil qui
-le remet à la commission de justice pour préavis.
+que les faits peuvent justifier la révocation disciplinaire d'un juge, d'un juge
+assesseur ou d'un procureur élu par le Grand Conseil, il transmet le dossier
+au Grand Conseil qui le remet à la commission de justice pour préavis. *
 1
 
+8
+
+173.7
 La commission de justice examine le dossier, entend la personne concernée et fait une proposition au plenum.
 2
 
 3
 
-8
-
 Les débats ont lieu à huis clos et le vote à bulletins secrets.
 
-173.7
 Le Grand Conseil peut prononcer la révocation disciplinaire ou renoncer à
 toute sanction si une démission est présentée. A défaut, il renvoie le dossier
 au Conseil de la magistrature comme objet de sa compétence.
@@ -689,7 +686,7 @@ Art. 39
 
 Droit à l'information de la commission de justice
 
-Les dispositions de la LOCRP traitant du droit à l'information dans les relations entre les commissions parlementaires et le Conseil d'Etat s'appliquent
+Les dispositions de la LOCRP traitant du droit à l'information dans les rela tions entre les commissions parlementaires et le Conseil d'Etat s'appliquent
 par analogie dans les rapports entre la commission de justice et le Conseil
 de la magistrature.
 1
@@ -785,6 +782,7 @@ délai de 30 jours auprès du Conseil de la magistrature.
 Lors de l'examen des candidatures, le Conseil de la magistrature:
 
 a)
+
 b)
 c)
 d)
@@ -809,40 +807,65 @@ La commission de justice soumet ses propositions au Grand Conseil.
 173.7
 
 Tableau des modifications par date de décision
-Date
-d'adoption
+Adoption
 13.09.2019
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+07.09.2023
+07.09.2023
+07.09.2023
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.09.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
-
-Modification
-
-Source publication
-
 Acte législatif
-
-RO/AGS 2020-054
-
-11.03.2022
-11.03.2022
-
-01.01.2023
-01.01.2023
-
+Art. 23 al. 1
+Art. 26 al. 2
+Art. 26 al. 5
+Art. 27 al. 1
 Art. 33 al. 2, a)
 Art. 46 al. 1
+Art. 3 al. 1, b)
+Art. 5 al. 1, a)
+Art. 24 al. 2
 
-première
-version
+Modification
+première version
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
+Source publication
+RO/AGS 2020-054
 RO/AGS 2022-102
 RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2023-130
+RO/AGS 2023-130
+RO/AGS 2023-130
 
 15
 
@@ -851,35 +874,62 @@ RO/AGS 2022-102
 Tableau des modifications par disposition
 Elément
 Acte législatif
-
-Date
-d'adoption
-13.09.2019
-
-Entrée en
-vigueur
-01.09.2020
-
+Art. 3 al. 1, b)
+Art. 5 al. 1, a)
+Art. 23 al. 1
+Art. 24 al. 2
+Art. 26 al. 2
+Art. 26 al. 5
+Art. 27 al. 1
 Art. 33 al. 2, a)
 Art. 46 al. 1
 
-11.03.2022
-11.03.2022
-
-01.01.2023
-01.01.2023
-
 16
 
+Adoption
+13.09.2019
+07.09.2023
+07.09.2023
+11.03.2022
+07.09.2023
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+
+Entrée en vigueur
+01.09.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.01.2023
+
 Modification
+première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Source publication
-
-première
-version
-modifié
-modifié
-
 RO/AGS 2020-054
+RO/AGS 2023-130
+RO/AGS 2023-130
+RO/AGS 2022-102
+RO/AGS 2023-130
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
 RO/AGS 2022-102
 RO/AGS 2022-102

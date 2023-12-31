@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.7"
 title: "Gesetz über den Justizrat"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224292/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/244897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32841"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über den Justizrat
 (GJR)
-vom 13.09.2019 (Stand 01.01.2023)
+vom 13.09.2019 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Buchstabe a, 42 Absatz 1 und 65a der
@@ -92,14 +92,12 @@ Vorbehaltene Gesetzesbestimmungen
 Vorbehalten bleiben die Bestimmungen der kantonalen Gesetzgebung zur:
 
 a)
-b)
-c)
 
 Verwaltungsdirektion, der internen Organisation und der Leitung der
 Gerichte und Ämter der Staatsanwaltschaft;
-Aufsicht über die Gerichtsschreiber und das administrative Personal
-der Gerichte sowie der Aufsicht über das administrative Personal der
-Ämter der Staatsanwaltschaft;
+b) * Aufsicht über die Gerichtsschreiber und das administrative Personal
+der Gerichte und der Staatsanwaltschaft;
+c)
 Finanzkontrolle der Geschäftsführung und des Finanzhaushalts der
 Gerichte und der Ämter der Staatsanwaltschaft.
 
@@ -116,15 +114,13 @@ vom Grossen Rat gewählte Mitglieder.
 Art. 5
 1
 
-Von Amtes wegen Mitglied sind:
-
-a)
-
-2
-
 Mitglieder von Amtes wegen
 
-der Generalstaatsanwalt;
+Von Amtes wegen Mitglied sind:
+
+a) * ein Mitglied des Büros der Staatsanwaltschaft, das von diesem bezeichnet wird;
+
+2
 
 173.7
 b)
@@ -339,6 +335,7 @@ die Haushaltsführung.
 Die administrative Aufsicht soll sicherstellen, dass:
 
 a)
+
 b)
 
 die Aufgaben, die den Gerichtsbehörden und der Staatsanwaltschaft
@@ -370,8 +367,7 @@ b)
 die Berichte der Gerichtsbehörden und der Staatsanwaltschaft prüfen;
 Anzeigen gegen Richter und Staatsanwälte behandeln.
 
-Die Gerichtsbehörden und die Staatsanwaltschaft müssen dem Justizrat
-alle Informationen und Dokumente zur Verfügung stellen, die dieser zur Ausübung der administrativen Aufsicht benötigt. Das Amtsgeheimnis kann dem
+Die Gerichtsbehörden und die Staatsanwaltschaft müssen dem Justizrat alle Informationen und Dokumente zur Verfügung stellen, die dieser zur Ausübung der administrativen Aufsicht benötigt. Das Amtsgeheimnis kann dem
 Justizrat nicht entgegengehalten werden.
 3
 
@@ -424,7 +420,8 @@ Art. 23
 
 Grundsatz
 
-Gegen einen Richter oder Staatsanwalt, der seine Dienstpflichten vorsätzlich oder fahrlässig verletzt, können Disziplinarstrafen verhängt werden.
+Gegen einen Richter, Beisitzer oder Staatsanwalt, der seine Dienstpflichten
+vorsätzlich oder fahrlässig verletzt, können Disziplinarstrafen verhängt werden. *
 1
 
 Art. 24
@@ -435,8 +432,8 @@ Eine Disziplinarstrafe kann nur nach einer Untersuchung ausgesprochen
 werden. Die betroffene Person wird über die Eröffnung des Verfahrens informiert.
 1
 
-Die Untersuchung wird vom Präsidenten des Justizrates oder einem vom
-Justizrat bestimmten Mitglied durchgeführt.
+Die Untersuchung wird vom Präsidenten des Justizrates oder von einem
+vom Justizrat bestimmten Mitglied durchgeführt, wobei ihm das Amtsgeheimnis nicht entgegengehalten werden kann. *
 2
 
 7
@@ -475,6 +472,7 @@ Es können folgende Disziplinarstrafen verhängt werden:
 a)
 b)
 c)
+
 d)
 
 schriftlicher Verweis;
@@ -482,17 +480,16 @@ Kürzung der Besoldung um bis zu einem Drittel während höchstens eines Jahres;
 Versetzung in eine andere bzw. eine gleichwertige oder tiefer eingestufte Funktion mit einer der neuen Situation entsprechenden Besoldung;
 disziplinarische Abberufung.
 
-Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherigen Verhaltens des Richters oder Staatsanwalts, nach der Schwere der
-Dienstpflichtverletzung.
+Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherigen Verhaltens des Richters, Beisitzers oder Staatsanwalts, nach der
+Schwere der Dienstpflichtverletzung. *
 2
 
 Bei leichtem Verschulden kann von einer Disziplinarstrafe abgesehen werden.
 4
 
-Falls der betroffene Richter oder Staatsanwalt seine Kündigung einreicht,
-kann die zuständige Behörde auf eine Disziplinarstrafe verzichten und die
-Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände
-und der verschiedenen Interessen die angemessenste Lösung ist.
+Falls der betroffene Richter, Beisitzer oder Staatsanwalt seine Kündigung
+einreicht, kann die zuständige Behörde auf eine Disziplinarstrafe verzichten
+und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. *
 5
 
 8
@@ -503,8 +500,8 @@ Art. 27
 Kompetenzen des Grossen Rates
 
 Wenn der Justizrat am Ende seiner Untersuchung feststellt, dass der Sachverhalt die disziplinarische Abberufung eines vom Grossen Rat gewählten
-Richters oder Staatsanwalts rechtfertigt, leitet er die Akte an den Grossen
-Rat weiter, der diese der Justizkommission zur Stellungnahme unterbreitet.
+Richters, Beisitzers oder Staatsanwalts rechtfertigt, leitet er die Akte an den
+Grossen Rat weiter, der diese der Justizkommission zur Stellungnahme unterbreitet. *
 1
 
 Die Justizkommission prüft die Akte, hört die betroffene Person an und
@@ -806,36 +803,66 @@ Die Justizkommission unterbreitet ihre Vorschläge dem Grossen Rat.
 
 173.7
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdat
-um
+Änderungstabelle - Nach Beschluss
+Beschluss
 13.09.2019
 11.03.2022
 11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+07.09.2023
+07.09.2023
+07.09.2023
 
 Inkrafttreten
+01.09.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
-
-Änderung
-
-Quelle Publikation
-
-01.09.2020
-01.01.2023
-01.01.2023
-
 Erlass
+Art. 23 Abs. 1
+Art. 26 Abs. 2
+Art. 26 Abs. 5
+Art. 27 Abs. 1
 Art. 33 Abs. 2, a)
 Art. 46 Abs. 1
+Art. 3 Abs. 1, b)
+Art. 5 Abs. 1, a)
+Art. 24 Abs. 2
 
+Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
+Quelle Publikation
 RO/AGS 2020-054
 RO/AGS 2022-102
 RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2023-130
+RO/AGS 2023-130
+RO/AGS 2023-130
 
 15
 
@@ -844,31 +871,62 @@ RO/AGS 2022-102
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1, b)
+Art. 5 Abs. 1, a)
+Art. 23 Abs. 1
+Art. 24 Abs. 2
+Art. 26 Abs. 2
+Art. 26 Abs. 5
+Art. 27 Abs. 1
 Art. 33 Abs. 2, a)
 Art. 46 Abs. 1
 
 16
 
-Beschlussdat
-um
+Beschluss
 13.09.2019
+07.09.2023
+07.09.2023
+11.03.2022
+07.09.2023
+11.03.2022
+11.03.2022
+11.03.2022
 11.03.2022
 11.03.2022
 
 Inkrafttreten
+01.09.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.01.2023
 
 Änderung
-
-Quelle Publikation
-
-01.09.2020
-01.01.2023
-01.01.2023
-
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
+Quelle Publikation
 RO/AGS 2020-054
+RO/AGS 2023-130
+RO/AGS 2023-130
+RO/AGS 2022-102
+RO/AGS 2023-130
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
 RO/AGS 2022-102
 RO/AGS 2022-102
