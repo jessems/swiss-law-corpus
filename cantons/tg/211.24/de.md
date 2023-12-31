@@ -1,20 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "211.24"
-title: "Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz"
+title: "Kindes- und Erwachsenenschutzverordnung"
 lang: "de"
-version: "2023-06-17"
-source: "https://www.lexfind.ch/tolv/237262/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/245197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18547"
 format: "pdf"
 ---
 
 211.24
 
-Verordnung des Obergerichts zum Kindes- und
-Erwachsenenschutz (Kindes- und
-Erwachsenenschutzverordnung, KESV)
-vom 22. Oktober 2012 (Stand 17. Juni 2023)
+Kindes- und Erwachsenenschutzverordnung * (KESV)
+vom 22. Oktober 2012 (Stand 1. Januar 2024)
+
+Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a Abs. 2,
+§ 16d Abs. 2, § 51 und § 83 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB)1).
 
 1. Organisation der Kindes- und Erwachsenenschutzbehörden
 § 1
@@ -25,7 +26,7 @@ Pensum der Behörden
 2. * für den Bezirk Frauenfeld
 550 %
 3. * für den Bezirk Kreuzlingen
-370 %
+400 %
 4. * für den Bezirk Münchwilen
 350 %
 5. * für den Bezirk Weinfelden
@@ -34,13 +35,13 @@ Pensum der Behörden
 Pensum der Fachsekretariate
 1 Der gesamte Beschäftigungsgrad der Fachsekretariate der Kindes- und Erwachsenenschutzbehörde beträgt:
 1. * für den Bezirk Arbon
-600 %
+660 %
 2. * für den Bezirk Frauenfeld
-680 %
+780 %
 3. * für den Bezirk Kreuzlingen
-490 %
+530 %
 4. * für den Bezirk Münchwilen
-480 %
+540 %
 5. * für den Bezirk Weinfelden
 740 %
 § 2a *
@@ -49,6 +50,10 @@ Umwandlung von Pensen
 bei Bedarf deren Gesamtpensum gemäss § 1 und § 2 in beschränktem Umfang neu
 verteilen, sofern es die Verhältnisse zulassen. Für die Umwandlung von Pensen der
 Behördenmitglieder zu Pensen des Fachsekretariats gilt ein Faktor von 1.5.
+
+1)
+
+RB 210.1
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -1472,20 +1477,26 @@ KESV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 1, 1.
 § 1 Abs. 1, 2.
 § 1 Abs. 1, 2.
+§ 1 Abs. 1, 3.
 § 1 Abs. 1, 3.
 § 1 Abs. 1, 3.
 § 1 Abs. 1, 4.
 § 1 Abs. 1, 5.
 § 2 Abs. 1, 1.
 § 2 Abs. 1, 1.
+§ 2 Abs. 1, 1.
+§ 2 Abs. 1, 2.
 § 2 Abs. 1, 2.
 § 2 Abs. 1, 2.
 § 2 Abs. 1, 2.
 § 2 Abs. 1, 3.
 § 2 Abs. 1, 3.
+§ 2 Abs. 1, 3.
+§ 2 Abs. 1, 4.
 § 2 Abs. 1, 4.
 § 2 Abs. 1, 4.
 § 2 Abs. 1, 5.
@@ -1509,31 +1520,31 @@ Erlass
 § 18 Abs. 2
 § 19 Abs. 5
 § 24 Abs. 1
-§ 24 Abs. 3
-§ 25 Abs. 1
-§ 25 Abs. 2
-§ 25 Abs. 3
-§ 25 Abs. 4
-§ 26 Abs. 1
 
 Beschluss
 22.10.2012
+11.07.2024
 23.08.2018
 26.03.2021
 21.03.2023
 23.08.2018
 26.03.2021
+11.07.2024
 23.08.2018
 23.08.2018
 23.08.2018
 26.03.2021
+11.07.2024
 23.08.2018
 26.03.2021
 21.03.2023
+11.07.2024
 23.08.2018
 26.03.2021
+11.07.2024
 23.08.2018
 26.03.2021
+11.07.2024
 23.08.2018
 26.03.2021
 21.03.2023
@@ -1555,31 +1566,31 @@ Beschluss
 21.03.2023
 21.03.2023
 21.03.2023
-21.03.2023
-21.04.2016
-21.03.2023
-21.03.2023
-21.03.2023
-21.04.2016
 
 Inkrafttreten
 01.01.2013
+01.01.2024
 01.10.2018
 01.01.2021
 01.04.2023
 01.10.2018
 01.01.2021
+01.01.2024
 01.10.2018
 01.10.2018
 01.10.2018
 01.01.2021
+01.01.2024
 01.10.2018
 01.01.2021
 01.04.2023
+01.01.2024
 01.10.2018
 01.01.2021
+01.01.2024
 01.10.2018
 01.01.2021
+01.01.2024
 01.10.2018
 01.01.2021
 01.04.2023
@@ -1601,15 +1612,15 @@ Inkrafttreten
 01.04.2023
 01.04.2023
 01.04.2023
-01.04.2023
-01.06.2016
-01.04.2023
-01.04.2023
-01.04.2023
-01.06.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1647,31 +1658,31 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
 
 Amtsblatt
 45/2012
+32/2024
 38/2018
 21/2021
 14/2023
 38/2018
 21/2021
+32/2024
 38/2018
 38/2018
 38/2018
 21/2021
+32/2024
 38/2018
 21/2021
 14/2023
+32/2024
 38/2018
 21/2021
+32/2024
 38/2018
 21/2021
+32/2024
 38/2018
 21/2021
 14/2023
@@ -1693,17 +1704,17 @@ Amtsblatt
 14/2023
 14/2023
 14/2023
-14/2023
-20/2016
-14/2023
-14/2023
-14/2023
-20/2016
 
 39
 
 211.24
 Element
+§ 24 Abs. 3
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 25 Abs. 3
+§ 25 Abs. 4
+§ 26 Abs. 1
 § 29 Abs. 2, 9a.
 § 29 Abs. 2, 11.
 § 31 Abs. 1
@@ -1744,18 +1755,18 @@ Element
 § 48 Abs. 2
 § 49 Abs. 3
 § 50 Abs. 2
-§ 51a
-§ 52 Abs. 2, 3.
-§ 53 Abs. 1
-§ 54 Abs. 3
-§ 56 Abs. 1
-§ 56 Abs. 6
 
 40
 
 KESV
 
 Beschluss
+21.03.2023
+21.04.2016
+21.03.2023
+21.03.2023
+21.03.2023
+21.04.2016
 21.03.2023
 21.03.2023
 21.03.2023
@@ -1782,6 +1793,12 @@ Beschluss
 
 Inkrafttreten
 01.04.2023
+01.06.2016
+01.04.2023
+01.04.2023
+01.04.2023
+01.06.2016
+01.04.2023
 01.04.2023
 01.04.2023
 01.04.2023
@@ -1806,6 +1823,12 @@ Inkrafttreten
 01.04.2023
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -1831,6 +1854,12 @@ geändert
 eingefügt
 
 Amtsblatt
+14/2023
+20/2016
+14/2023
+14/2023
+14/2023
+20/2016
 14/2023
 14/2023
 14/2023
@@ -1880,12 +1909,6 @@ eingefügt
 21.03.2023
 21.04.2016
 21.03.2023
-21.04.2016
-21.03.2023
-21.04.2016
-21.03.2023
-21.04.2016
-21.04.2016
 
 17.06.2023
 01.04.2023
@@ -1900,12 +1923,6 @@ eingefügt
 01.04.2023
 01.06.2016
 01.04.2023
-01.06.2016
-01.04.2023
-01.06.2016
-01.04.2023
-01.06.2016
-01.06.2016
 
 aufgehoben
 geändert
@@ -1919,12 +1936,6 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
 geändert
 
 24/2023
@@ -1940,18 +1951,18 @@ geändert
 14/2023
 20/2016
 14/2023
-20/2016
-14/2023
-20/2016
-14/2023
-20/2016
-20/2016
 
 211.24
 
 KESV
 
 Element
+§ 51a
+§ 52 Abs. 2, 3.
+§ 53 Abs. 1
+§ 54 Abs. 3
+§ 56 Abs. 1
+§ 56 Abs. 6
 § 59 Abs. 4
 § 59 Abs. 6
 § 59 Abs. 7
@@ -1992,209 +2003,209 @@ Titel 2.4
 § 84 Abs. 1, 3.
 § 84 Abs. 1, 4.
 § 84 Abs. 1, 5.
+
+Beschluss
+21.04.2016
+21.03.2023
+21.04.2016
+21.03.2023
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.03.2023
+21.03.2023
+21.03.2023
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+26.11.2013
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+26.11.2013
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+
+Inkrafttreten
+01.06.2016
+01.04.2023
+01.06.2016
+01.04.2023
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2014
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2014
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Änderung
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Amtsblatt
+20/2016
+14/2023
+20/2016
+14/2023
+20/2016
+20/2016
+20/2016
+20/2016
+14/2023
+14/2023
+14/2023
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+50/2013
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+50/2013
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+
+41
+
+211.24
+Element
 § 84 Abs. 1, 6.
 § 84 Abs. 1, 7.
 § 85 Abs. 1, 3.
 § 85 Abs. 1, 4.
 § 85 Abs. 2
 § 86 Abs. 1
-
-Beschluss
-21.04.2016
-21.04.2016
-21.03.2023
-21.03.2023
-21.03.2023
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-26.11.2013
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-26.11.2013
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.03.2023
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-26.11.2013
-26.11.2013
-
-Inkrafttreten
-01.06.2016
-01.06.2016
-01.04.2023
-01.04.2023
-01.04.2023
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.01.2014
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.01.2014
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.04.2023
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.01.2014
-01.01.2014
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-Amtsblatt
-20/2016
-20/2016
-14/2023
-14/2023
-14/2023
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
-14/2023
-14/2023
-14/2023
-14/2023
-14/2023
-50/2013
-14/2023
-14/2023
-14/2023
-14/2023
-14/2023
-50/2013
-14/2023
-14/2023
-14/2023
-14/2023
-14/2023
-14/2023
-14/2023
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-50/2013
-50/2013
-
-41
-
-211.24
-Element
 § 86 Abs. 3
 § 86 Abs. 3
 § 86 Abs. 4
@@ -2225,6 +2236,12 @@ Titel 5a.
 KESV
 
 Beschluss
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+26.11.2013
+26.11.2013
 26.11.2013
 21.04.2016
 21.03.2023
@@ -2251,6 +2268,12 @@ Beschluss
 21.03.2023
 
 Inkrafttreten
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.01.2014
+01.01.2014
 01.01.2014
 01.06.2016
 01.04.2023
@@ -2277,6 +2300,12 @@ Inkrafttreten
 01.04.2023
 
 Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2303,6 +2332,12 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
+20/2016
+20/2016
+20/2016
+20/2016
+50/2013
+50/2013
 50/2013
 20/2016
 14/2023
