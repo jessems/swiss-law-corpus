@@ -1,177 +1,255 @@
 ---
 jurisdiction: "ZH"
 number: "415.466"
-title: "Habilitationsverordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
+title: "Habilitationsordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-05-02"
-source: "https://www.lexfind.ch/tolv/128799/de"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/415.466-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22948"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-HabilitationsV – Mathemat.-naturwissenschaftl. Fakultät
+Habilitationsordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich (HabilO MNF)
 
-415.466
+(vom 5. Oktober 2023)[^1]
 
-Habilitationsverordnung
-der Mathematisch-naturwissenschaftlichen Fakultät
-der Universität Zürich
-(vom 31. Januar 2011)1
-Der Universitätsrat beschliesst:
+Die Fakultätsversammlung,
 
-1. Teil: Allgemeine Bestimmungen
-§ 1. Mit der Habilitation werden wissenschaftlich ausgewiesene Bedeutung der
-Personen zu Privatdozentinnen oder Privatdozenten ernannt. Sie erhal- Habilitation
-ten damit die Lehrbefugnis (Venia Legendi).
-§ 2. Das Habilitationsverfahren dient der Prüfung der Befähigung, Ziel des
-ein Fachgebiet in Forschung und Lehre selbstständig an der Universi- Habilitationsverfahrens
-tät zu vertreten.
-§ 3. Grundlagen für die Habilitation sind die wissenschaftliche Grundlagen für
-Qualifikation der Habilitandin oder des Habilitanden (eigenständige die Habilitation
-wissenschaftliche Leistungen, angemessene Publikationstätigkeit) sowie
-die bisherige Lehrtätigkeit. Die wissenschaftliche Qualifikation wird
-durch eine Habilitationsschrift, die Lehrbefähigung durch eine Probevorlesung überprüft.
-§ 4. Die Habilitationsschrift ist ein selbstständiger wissenschaft- Habilitationslicher Beitrag zu einem Thema aus dem Fachgebiet, für das die Venia schrift
-Legendi erteilt werden soll. Sie besteht aus
-a. einer Monografie oder
-b. einer Reihe wissenschaftlicher Abhandlungen, welche durch einen
-einleitenden und zusammenfassenden Text ergänzt wird.
-§ 5. 1 Die Probevorlesung dient dem Nachweis der Befähigung Probevorlesung
-der Habilitandin oder des Habilitanden, wissenschaftliche Sachverhalte in didaktisch-methodisch fundierter Weise zu vermitteln. Die
-Probevorlesung besteht aus einer Präsentation, welche 30 Minuten
-dauert, und einer anschliessenden Diskussion von maximal 15 Minuten über den Gegenstand der Vorlesung.
-2 Die Probevorlesung wird in deutscher oder englischer Sprache
-gehalten.
+gestützt auf § 34 Abs. 3 Ziff. 2 des Universitätsgesetzes vom 15. März 1998 (UniG)[^2] und § 27 Abs. 1 der Rahmenverordnung über die Habilitation der Universität Zürich vom 16. Dezember 2019 (RVO Habil)[^3],
 
-1. 7. 11 - 73
+beschliesst:
 
-1
+# A. Allgemeine Bestimmungen
 
-415.466
-Umhabilitation
+###### § 1 Geltungsbereich
 
-HabilitationsV – Mathemat.-naturwissenschaftl. Fakultät
+<sup>1</sup> Die Habilitationsordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich (HabilO MNF) regelt die Voraussetzungen und das Verfahren der Habilitation an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich.
 
-§ 6. Falls die Habilitandin oder der Habilitand sich bereits an
-einer anderen Universität unter vergleichbaren Bedingungen für das
-Fachgebiet habilitiert hat, für das sie oder er sich an der Universität
-Zürich bewirbt, kann die Fakultätsversammlung ihr oder ihm das Einreichen einer Habilitationsschrift und damit verbunden die Ablieferung der Pflichtexemplare sowie die Probevorlesung erlassen und auf
-das Einholen von externen Gutachten verzichten.
+<sup>2</sup> Sie konkretisiert die RVO Habil nach Massgabe der besonderen Voraussetzungen für die Mathematisch-naturwissenschaftliche Fakultät (MNF).
 
-2. Teil: Habilitationsverfahren
-Habilitationsgesuch
+<sup>3</sup> Soweit diese Habilitationsordnung keine Bestimmungen enthält, gilt unmittelbar die RVO Habil.
 
-§ 7. 1 Habilitationsgesuche sind nach Rücksprache mit der Vorsteherin oder dem Vorsteher eines Institutes oder eines Fachbereiches
-an die Dekanin oder den Dekan der Mathematisch-naturwissenschaftlichen Fakultät zu richten.
-2 Im Gesuch ist das Fachgebiet zu bezeichnen, für das die Venia
-Legendi erteilt werden soll.
-3 Dem Gesuch sind folgende Unterlagen in je vier Exemplaren beizufügen:
-a. Habilitationsschrift,
-b. Lebenslauf,
-c. Publikationsverzeichnis,
-d. Nachweis der bisherigen Lehrtätigkeit.
-4 Die Habilitandin oder der Habilitand ist berechtigt, mögliche Personen für die Begutachtung vorzuschlagen.
+###### § 2 Zweck der Habilitation
 
-Beurteilung der
-Habilitationsschrift und der
-wissenschaftlichen Qualifikation
+<sup>1</sup> Mit der Habilitation werden didaktisch und wissenschaftlich ausgewiesene Personen zu Privatdozentinnen bzw. Privatdozenten ernannt und erhalten die Lehrbefugnis für ihr Lehrgebiet (Venia Legendi).
 
-§ 8. 1 Die Fakultätsversammlung setzt eine Habilitationskommission zur Begutachtung der Habilitationsschrift und der wissenschaftlichen Qualifikation der Habilitandin oder des Habilitanden ein. Die
-Kommission nimmt Stellung zuhanden der Fakultätsversammlung. Sie
-stützt sich dabei auf ein Gutachten eines von der Fakultätsversammlung bezeichneten Fakultätsmitgliedes sowie auf mindestens zwei externe Gutachterinnen oder Gutachter, welche durch die Kommission
-bestimmt werden.
-2 Eine Arbeit, die an sich positiv beurteilt wurde, jedoch die Behebung von insgesamt nicht grundlegend ins Gewicht fallenden Mängeln
-erfordert, kann an die Habilitandin oder den Habilitanden zur Überarbeitung zurückgegeben werden. Diese muss innerhalb von maximal
-sechs Monaten erfolgen. Nach der Begutachtung zirkulieren die Habilitationsschrift und die Gutachten bei den dem Lehrgebiet der Kandidatin
-oder des Kandidaten nahestehenden Fachvertreterinnen und Fachvertretern zur Stellungnahme. Gleichzeitig wird den übrigen Fakultätsmitgliedern die Gelegenheit gegeben, die Akten im Dekanat einzusehen.
-2
+<sup>2</sup> Die Habilitation dient der Förderung des wissenschaftlichen Nachwuchses im Hinblick auf dessen Qualifikation für leitende wissenschaftliche Positionen an Hochschulen und wissenschaftlichen Forschungseinrichtungen des In- und Auslands.
 
-HabilitationsV – Mathemat.-naturwissenschaftl. Fakultät
+###### § 3 Rechtsstellung (§ 12 d UniG, §§ 11–12 a UniO)
 
-415.466
+<sup>1</sup> Die Venia Legendi wird auf Dauer erteilt.
 
-3
+<sup>2</sup> Privatdozentinnen und Privatdozenten haben keinen Anspruch auf eine Anstellung.
 
-Nach erfolgter Zirkulation beschliesst die Kommission:
-a. die Weiterführung des Verfahrens oder
-b. Antragstellung auf Ablehnung des Habilitationsgesuches an die
-Fakultätsversammlung, ohne dass eine Probevorlesung gehalten
-wird.
-§ 9. 1 Bei Weiterführung des Verfahrens fordert die oder der Vor- Beurteilung der
-sitzende der Habilitationskommission die Kandidatin oder den Kan- Lehrfähigkeit
-didaten auf, innert einer Woche drei Themen für eine Probevorlesung
-vorzuschlagen, die nicht direkt in der Habilitationsschrift behandelt
-werden. Die Kommission wählt eines davon aus und lädt die Kandidatin oder den Kandidaten zu einer Probevorlesung ein. Die Einladung
-und Mitteilung des gewählten Themas erfolgt mindestens drei Wochen
-vor dem Termin der Probevorlesung durch das Dekanat.
-2 Die Probevorlesung wird von den anwesenden Fakultätsmitgliedern
-bezüglich didaktischer Präsentation und wissenschaftlichen Gehalts
-bewertet. Wird die Probevorlesung insgesamt als ungenügend beurteilt,
-erhält die Habilitandin oder der Habilitand einmal Gelegenheit, im
-Rahmen des laufenden Habilitationsverfahrens eine neue Probevorlesung zu halten. Dazu hat sie oder er wiederum drei Themen vorzuschlagen, wobei das Thema der ungenügenden Probevorlesung nicht
-wieder genannt werden darf.
-§ 10. 1 Unter Berücksichtigung der vorliegenden Gutachten und Antrag
-Stellungnahmen sowie der Bewertung der Probevorlesung stellt die
-Fakultätsversammlung Antrag an die Erweiterte Universitätsleitung auf
-a. Erteilung der Venia Legendi in einem von der Fakultätsversammlung bezeichneten Fachgebiet oder
-b. Ablehnung des Habilitationsgesuches.
-2 Das Habilitationsverfahren in der Fakultät ist in der Regel spätestens ein Jahr nach Einreichen des Habilitationsgesuches abzuschliessen.
-§ 11. Die Erweiterte Universitätsleitung entscheidet über die Er- Entscheid
-teilung der Venia Legendi im vorgeschlagenen Fachgebiet oder die
-Ablehnung des Habilitationsgesuches.
-§ 12. 1 Gesuche um Akteneinsicht sind an die zuständige Instanz Aktenzu richten. Bis zur Antragstellung an die Erweiterte Universitätslei- einsichtsrecht
-tung auf Erteilung oder Nichterteilung der Venia Legendi ist die Fakultät, danach die Erweiterte Universitätsleitung zuständig.
-2 Die Akteneinsicht wird in der Regel erst nach Eröffnung des Entscheides der Erweiterten Universitätsleitung gewährt.
+<sup>3</sup> Den Fachbereichen der MNF obliegt die Organisation und Gestaltung der Lehre einschliesslich der angemessenen Einbindung der Privatdozentinnen und Privatdozenten. Es besteht kein Anspruch auf die Erteilung von curricularen Lehrveranstaltungen.
 
-1. 7. 11 - 73
+###### § 4 Habilitationskommission
 
-3
+<sup>1</sup> Die Habilitationskommission (nachfolgend: Kommission) ist eine nichtständige Kommission der Fakultät.
 
-415.466
+<sup>2</sup> Die Kommission wird für das jeweilige Habilitationsverfahren auf Vorschlag der Dekanin oder des Dekans von der Fakultätsversammlung eingesetzt (§ 3 Abs. 3 Ziff. 5 und 9 i.V.m. § 4 Abs. 3 Organisationsreglement der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich [OrgR MNF][^4]).
 
-HabilitationsV – Mathemat.-naturwissenschaftl. Fakultät
+<sup>3</sup> Die Kommission setzt sich zusammen aus:
 
-3 Die zuständige Instanz kann bei Vorliegen von wichtigen Gründen die Akteneinsicht beschränken und die Bekanntgabe der Namen
-der Gutachterinnen und Gutachter verweigern.
+- a. einem Mitglied des Fakultätsvorstands,
+- b. einer Professorin oder einem Professor des Instituts, in der Regel einem Mitglied der Institutsdirektion,
+- c. einer Professorin oder einem Professor aus demjenigen Fachbereich, dem das beantragte Lehrgebiet zugeordnet wird,
+- d. je einer Vertretung der Stände,
+- e. einer Expertin oder einem Experten des Fachgebiets, die oder der nicht der Universität Zürich angehört.
 
-3. Teil: Wirkungen der Venia Legendi
-Pflichtexemplare
+<sup>4</sup> Das Mitglied des Fakultätsvorstands führt den Vorsitz (nachfolgend Vorsitzende oder Vorsitzender). Sie oder er ist verantwortlich für die ordentliche Durchführung des Habilitationsverfahrens und die Vermeidung von Interessenkonflikten entsprechend den Richtlinien zur Vermeidung von Interessenkonflikten in Berufungs-, Ernennungs- und Beförderungsverfahren an der Mathematisch-naturwissenschaftlichen Fakultät.
 
-§ 13. Nach erfolgter Habilitation sind innerhalb eines Jahres sieben Exemplare der Habilitationsschrift an das Dekanat der Mathematisch-naturwissenschaftlichen Fakultät abzuliefern. Die Pflichtexemplare müssen auf dem Titelblatt als Habilitationsschrift der Universität
-Zürich kenntlich gemacht werden. Wenn die Habilitationsschrift aus
-einer durch einen einleitenden und zusammenfassenden Text ergänzten Reihe wissenschaftlicher Abhandlungen besteht, muss diese mit
-einer Titelseite versehen und eingebunden werden. In speziellen Fällen kann die Dekanin oder der Dekan auf Gesuch hin Abweichungen
-von diesen Vorschriften bewilligen.
+<sup>5</sup> Bei der Zusammensetzung der Kommission wird eine ausgewogene Vertretung der Geschlechter angestrebt.
 
-Lehrverpflichtung
+<sup>6</sup> Bei der Beschlussfassung über die Habilitationsschrift und die mündliche Habilitationsleistung sind alle Kommissionsmitglieder stimmberechtigt.
 
-§ 14. Die Privatdozentinnen und Privatdozenten sind verpflichtet, mindestens einmal jährlich eine Lehrveranstaltung durchzuführen.
-Von dieser Lehrverpflichtung kann sie die Dekanin oder der Dekan
-auf begründetes Gesuch hin entbinden.
+# B. Habilitation
 
-Antrittsvorlesung
+###### § 5 Grundlagen
 
-§ 15. Die Privatdozentinnen und Privatdozenten sind verpflichtet,
-innerhalb eines Jahres nach Erteilung der Venia Legendi eine öffentliche Antrittsvorlesung zu halten.
+Bewertungsgrundlagen für eine Habilitation bilden:
 
-Stellung der
-Privatdozentinnen und
-Privatdozenten
+- a. das Habilitationsgesuch einschliesslich der schriftlichen Habilitationsleistung (Habilitationsschrift),
+- b. die mündliche Habilitationsleistung (Probelehrveranstaltung).
 
-§ 16. Im Übrigen richtet sich die Stellung der Privatdozentinnen
-und Privatdozenten nach der Universitätsordnung2 sowie nach der
-Personalverordnung der Universität3.
+###### § 6 Voraussetzungen
 
-4. Teil: Schlussbestimmungen
-§ 17. Diese Habilitationsverordnung tritt am 2. Mai 2011 in Kraft.
+Voraussetzungen für die Habilitation an der MNF sind:
 
-Inkrafttreten
+- a. erfolgreicher Doktoratsabschluss im beantragten Lehrgebiet oder in einem eng verwandten Gebiet an der Universität Zürich oder einer anderen in- oder ausländischen Hochschule mit der Befugnis zur Führung des entsprechenden Titels,
+- b. pädagogisch-didaktische Fähigkeiten, erworben durch praktische Lehr- und Betreuungserfahrung sowie einer entsprechenden allfälligen Fortbildung,
+- c. Potenzial für eigenständige erfolgreiche Forschung auf dem beantragten Lehrgebiet,
+- d. begutachtete Veröffentlichung eigener wissenschaftlicher Ergebnisse,
+- e. erfolgreiche Einwerbung von kompetitiven Drittmitteln.
 
-1
+###### § 7 Habilitationsschrift
 
-OS 66, 282; Begründung siehe ABl 2011, 489.
-LS 415.111.
-3 LS 415.21.
-2
+<sup>1</sup> Die Habilitationsschrift ist ein selbstständig verfasster eigenständiger wissenschaftlicher Beitrag zu einem Thema aus dem Fachgebiet, für das die Venia Legendi erteilt werden soll.
 
-4
+<sup>2</sup> Sie besteht aus:
+
+- a. einer Monografie oder
+- b. einer Zusammenstellung wissenschaftlicher Veröffentlichungen (kumulative Habilitation), bei denen ein signifikanter Beitrag begründet dargelegt werden kann, beispielsweise durch eine Erst- oder Letztautorinnen- bzw. -autorenschaft. Eine kumulative Habilitation muss durch eine thematische Einleitung im Sinne eines Übersichtsartikels eröffnet und mit einer wissenschaftlichen Diskussion abgeschlossen werden.
+
+<sup>3</sup> Der wissenschaftliche Beitrag der Gesuchstellerin oder des Gesuchstellers der Habilitationsschrift muss einem internationalen Vergleich standhalten und neue Ergebnisse und Erkenntnisse hervorgebracht haben, die durch replizierbare und vorzugsweise reproduzierbare Methoden erarbeitet worden sind.
+
+<sup>4</sup> Die erbrachte Eigenleistung muss auch bei der kumulativen Habilitation dargelegt werden und nachweisbar sein.
+
+###### § 8 Mündliche Habilitationsleistung
+
+<sup>1</sup> Die mündliche Habilitationsleistung besteht aus einer öffentlichen, in der Regel 30-minütigen Probelehrveranstaltung.
+
+<sup>2</sup> An der Probelehrveranstaltung soll ein abgegrenztes Thema innerhalb des beantragten Lehrgebiets, jedoch ausserhalb des Forschungsgebiets der Gesuchstellerin oder des Gesuchstellers, auf wissenschaftlichem Niveau von Bachelor- oder Masterstudiengängen didaktisch angemessen vermittelt werden.
+
+<sup>3</sup> Die Gesuchstellerin oder der Gesuchsteller schlägt der Kommission Themen für die Probelehrveranstaltung mit Angabe des Studienniveaus vor. Die vorgeschlagenen Themen dürfen in der Habilitationsschrift nicht direkt behandelt worden sein.
+
+<sup>4</sup> Die Kommission wählt ein Thema aus. Sie kann die Gesuchstellerin oder den Gesuchsteller auffordern, weitere Vorschläge einzureichen.
+
+<sup>5</sup> Die Mitglieder der Fakultätsversammlung und alle Institutsangehörigen werden auf elektronischem Weg zur Probelehrveranstaltung eingeladen.
+
+<sup>6</sup> Die anwesenden Fakultätsmitglieder, die nicht der Kommission angehören, können sich unter Ausschluss der Gesuchstellerin oder des Gesuchstellers zur Probelehrveranstaltung unmittelbar nach deren Beendigung mündlich äussern.
+
+# C. Habilitationsverfahren
+
+###### § 9 Zweck
+
+Das Habilitationsverfahren dient der Prüfung der Befähigung der Gesuchstellerin oder des Gesuchstellers, ein Fachgebiet in Lehre und Forschung selbstständig an der Universität zu vertreten.
+
+###### § 10 Eröffnung und Dauer des Verfahrens
+
+<sup>1</sup> Das Habilitationsverfahren wird durch die elektronische Einreichung des Habilitationsgesuchs an die Dekanin oder den Dekan durch die Gesuchstellerin oder den Gesuchsteller eröffnet.
+
+<sup>2</sup> Die Dekanin oder der Dekan prüft die Unterlagen. Sind sie vollständig, leitet sie oder er das Habilitationsgesuch an den Fachbereich des beantragten Lehrgebiets weiter.
+
+<sup>3</sup> Die Dekanin oder der Dekan kann die Gesuchstellerin oder den Gesuchsteller auffordern, innert angemessener Frist weitere Unterlagen einzureichen.
+
+<sup>4</sup> Das Habilitationsverfahren sollte eine Dauer von eineinhalb Jahren nicht überschreiten.
+
+###### § 11 Nichteintreten
+
+<sup>1</sup> Sind die Anforderungen für die Durchführung des Verfahrens offensichtlich nicht erfüllt, informiert die Dekanin oder der Dekan die Gesuchstellerin oder den Gesuchsteller, dass nicht auf das Habilitationsgesuch eingetreten werde.
+
+<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller kann diesfalls zu einem späteren Zeitpunkt ein neues Gesuch einreichen.
+
+###### § 12 Habilitationsgesuch
+
+<sup>1</sup> Das Habilitationsgesuch enthält die genaue Bezeichnung des Lehrgebiets, für das die Venia Legendi beantragt wird.
+
+<sup>2</sup> Es umfasst folgende Unterlagen:
+
+- a. Habilitationsantrag mit Angabe des Lehrgebiets und der Erklärung, ob ein Habilitationsverfahren an einer anderen Hochschule eröffnet wurde,
+- b. Unterstützungsschreiben des Instituts, an dem die Gesuchstellerin oder der Gesuchsteller angestellt oder dem sie oder er fachlich zugeordnet ist,
+- c. Habilitationsschrift,
+- d. Selbstdeklaration,
+- e. Curriculum vitae,
+- f. Darstellung des bisherigen und geplanten zukünftigen Beitrags in Lehre und Forschung,
+- g. Aufstellung über bisherige Lehr- und Betreuungstätigkeit,
+- h. Publikationsverzeichnis,
+- i. Aufstellung der eingeworbenen Drittmittel,
+- j. Doktoratsurkunde.
+
+<sup>3</sup> Weitere Hinweise zu den Gesuchsunterlagen finden sich im Merkblatt zur Habilitationsordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich (HabilO MNF).
+
+###### § 13 Stellungnahme des Fachbereichs
+
+Der zuständige Fachbereich prüft die Erfüllung der Voraussetzungen gemäss § 6. Er nimmt zuhanden des Fakultätsvorstands zum Antrag und insbesondere zur geplanten Lehr- und Forschungstätigkeit der Gesuchstellerin oder des Gesuchstellers schriftlich Stellung.
+
+###### § 14 Stellungnahme der oder des Vorgesetzten
+
+Der Fakultätsvorstand holt von der oder dem Vorgesetzten der Gesuchstellerin oder des Gesuchstellers eine schriftliche Stellungnahme zum Antrag und insbesondere zur bisherigen Lehr- und Forschungstätigkeit der Gesuchstellerin oder des Gesuchstellers ein.
+
+###### § 15 Qualitätsprüfung und Begutachtung der Habilitationsschrift
+
+<sup>1</sup> Die Qualität der Habilitationsschrift wird von mindestens acht Fakultätsmitgliedern zirkularisch geprüft.
+
+<sup>2</sup> Die internen Qualitätsprüferinnen und -prüfer werden vom Fakultätsvorstand eingesetzt. Sie dürfen nicht der Kommission angehören.
+
+<sup>3</sup> Zusätzlich müssen mindestens zwei externe Gutachten von externen Expertinnen oder Experten des Fachgebiets, die weder der Universität Zürich noch der Kommission angehören, eingeholt werden.
+
+<sup>4</sup> Die externen Gutachterinnen und Gutachter werden von der Kommission bezeichnet.
+
+<sup>5</sup> Die externen Gutachterinnen und Gutachter beurteilen die wissenschaftliche Sorgfalt, die Forschungsleistung und die Qualität der Forschung, die in der Habilitationsschrift zum Ausdruck kommen.
+
+<sup>6</sup> Alle externen Gutachterinnen und Gutachter müssen ihren Gutachten eine Erklärung hinzufügen, dass keine Interessenkonflikte gegenüber der Gesuchstellerin oder dem Gesuchsteller vorliegen. Der oder dem Vorsitzenden obliegt die entsprechende Information an die begutachtenden Personen.
+
+###### § 16 Vorgehen bei Mängeln der Habilitationsschrift (§ 14 RVO Habil)
+
+<sup>1</sup> Die Kommission kann die Habilitationsschrift zur Behebung von leichten Mängeln zurückgeben. Sie setzt dafür eine angemessene Frist.
+
+<sup>2</sup> Nimmt die Gesuchstellerin oder der Gesuchsteller die Empfehlung, die Habilitationsschrift zu überarbeiten und nochmals einzureichen, an, wird das Verfahren bis zum Ablauf der Frist unterbrochen.
+
+<sup>3</sup> Bei beabsichtigter Ablehnung der Habilitationsschrift ist der Gesuchstellerin oder dem Gesuchsteller Gelegenheit zu geben, dazu Stellung zu nehmen oder das Habilitationsgesuch zurückzuziehen.
+
+###### § 17 Kommissionsentscheid über die Habilitationsschrift
+
+<sup>1</sup> Die Kommission beschliesst gestützt auf die interne Qualitätsprüfung und die externen Gutachten über die Annahme oder Ablehnung der Habilitationsschrift.
+
+<sup>2</sup> Im Fall der Annahme der Habilitationsschrift wird das Verfahren fortgesetzt.
+
+<sup>3</sup> Bei einem Rückzug des Habilitationsgesuchs schreibt die Kommission das Habilitationsverfahren als gegenstandslos ab.
+
+<sup>4</sup> Die oder der Vorsitzende teilt der Gesuchstellerin oder dem Gesuchsteller die Annahme oder die Ablehnung der Habilitationsschrift mit.
+
+<sup>5</sup> Ein ablehnender Entscheid ist zu begründen. Er beendet das Habilitationsverfahren.
+
+###### § 18 Kommissionsentscheid über die mündliche Habilitationsleistung
+
+<sup>1</sup> Inhalt, Verlauf und Ergebnis der Probelehrveranstaltung werden von der Kommission in einem Protokoll zusammengefasst.
+
+<sup>2</sup> Die Kommission beurteilt in einer geschlossenen Sitzung die didaktische und wissenschaftliche Qualität der Probelehrveranstaltung und beschliesst gestützt darauf über deren Annahme oder Ablehnung.
+
+<sup>3</sup> Wird die Probelehrveranstaltung abgelehnt, kann sie einmalig wiederholt werden. Hierfür kann die Kommission ein neues Thema bestimmen.
+
+<sup>4</sup> Die oder der Vorsitzende informiert die Gesuchstellerin oder den Gesuchsteller über die Annahme oder die Ablehnung der mündlichen Habilitationsleistung.
+
+<sup>5</sup> Ein ablehnender Entscheid ist zu begründen. Er beendet das Habilitationsverfahren.
+
+###### § 19 Fakultätsantrag an die Erweiterte Universitätsleitung
+
+<sup>1</sup> Hat die Kommission die Habilitationsschrift und die mündliche Habilitationsleistung angenommen, stellt sie zuhanden der Fakultätsversammlung Antrag auf Habilitation.
+
+<sup>2</sup> Die Dekanin oder der Dekan teilt der Gesuchstellerin oder dem Gesuchsteller den Beschluss der Fakultätsversammlung mit.
+
+<sup>3</sup> Die Fakultätsversammlung stellt der Erweiterten Universitätsleitung Antrag auf Erteilung der Venia Legendi.
+
+###### § 20 Pflichtexemplare
+
+<sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller ist verpflichtet, vor Einreichen des Antrags der Fakultätsversammlung an die Erweiterte Universitätsleitung, die Habilitationsschrift in elektronischer Form und in fünf gedruckten und gebundenen Exemplaren einzureichen.
+
+<sup>2</sup> Vier der erhaltenen Exemplare werden der Universitätsbibliothek Zürich übergeben. Es gelten die Vorgaben der Universitätsbibliothek Zürich.
+
+###### § 21 Publikation der Habilitationsschrift
+
+<sup>1</sup> Das Dekanat übergibt innerhalb von drei Monaten nach Verleihung der Venia Legendi die Pflichtexemplare an die Universitätsbibliothek Zürich.
+
+<sup>2</sup> Die Habilitationsschrift muss innerhalb von zwölf Monaten nach Verleihung der Venia Legendi von der Gesuchstellerin oder dem Gesuchsteller frei zugänglich publiziert werden. Die Publikation im Zurich Open Repository and Archive (ZORA) ist Pflicht.
+
+###### § 22 Umhabilitation
+
+<sup>1</sup> Hat sich die Gesuchstellerin oder der Gesuchsteller bereits an einer anderen Hochschule unter vergleichbaren Bedingungen habilitiert, kann die Kommission ihr oder ihm das Verfassen einer neuen Habilitationsschrift erlassen. In diesem Fall wird die ursprüngliche Habilitationsschrift durch die Kommission geprüft. Sie kann auf eine erneute Begutachtung verzichten.
+
+<sup>2</sup> Hat sich die Gesuchstellerin oder der Gesuchsteller bereits an einer anderen Hochschule unter vergleichbaren Bedingungen habilitiert und während mindestens eines Jahres erfolgreich an der anderen Hochschule doziert, kann die Kommission ihr oder ihm auch die Probelehrveranstaltung erlassen.
+
+###### § 23 Antrittsvorlesung
+
+Die Privatdozentin oder der Privatdozent kann in der Regel innerhalb eines Jahres nach Verleihung der Venia Legendi eine öffentliche Antrittsvorlesung halten, sofern sie oder er noch keine Antrittsvorlesung an der Universität Zürich gehalten hat.
+
+# D. Schlussbestimmungen
+
+###### § 24 Entzug der Venia Legendi
+
+Für den Entzug der Venia Legendi gelten §§ 21–26 RVO Habil.
+
+###### § 25 Verfahren und Rechtsschutz
+
+Für das Verfahren und den Rechtsschutz gelten §§ 24–26 RVO Habil.
+
+###### § 26 Inkrafttreten
+
+Diese Habilitationsordnung tritt unter Vorbehalt der Genehmigung durch die Erweiterte Universitätsleitung am 1. Januar 2024 in Kraft.
+
+[^1]: OS 78, 475; Begründung siehe ABl 2023-10-20. Von der Erweiterten Universitätsleitung genehmigt am 27. Juni 2023.
+[^2]: LS 415.11.
+[^3]: LS 415.23.
+[^4]: LS 415.461.
