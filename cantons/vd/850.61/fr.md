@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/215175/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/236236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 (Actuelle)
-Document généré le : 07.04.2022
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 27.02.2024
 
 LOI
 850.61
@@ -298,12 +298,14 @@ Section II
 Art. 6g
 
 Mesures de contrainte 4
-Mesures de contrainte 4, 6
+Mesures de contrainte 4, 6, 13
 
 1 Par principe, toute mesure de contrainte à l'égard d'une personne handicapée ou en grandes
 
-difficultés sociales hébergée en établissement socio-éducatif est interdite. Le droit pénal et civil en
-matière de mesures de sûreté et de placement à des fins d'assistance est réservé.
+difficultés sociales hébergée en établissement socio-éducatif (ESE), y compris vivant en logement
+protégé rattaché à un ESE ainsi qu'à l'égard d'une personne fréquentant une activité de jour d'un ESE
+est interdite. Le droit pénal et civil en matière de mesures de sûreté et de placement à des fins
+d'assistance est réservé.
 2 A titre exceptionnel et, dans la mesure du possible, après avoir discuté avec la personne handicapée
 
 ou en grandes difficultés sociale hébergées, son représentant légal ou ses proches et les avoir
@@ -323,25 +325,24 @@ grave pour sa sécurité ou sa santé ou pour celle des autres personnes.
 4 Les directives du département fixent les cas où l'accord du Médecin cantonal est requis.
 5 Le département définit les mesures de contrainte et fixe les modalités pratiques y relatives.
 
-Art. 6h
-
-Modalités et protection 4
-
-1 La surveillance de la personne handicapée ou en grandes difficultés sociales hébergée est renforcée
-
-pendant toute la durée de la mesure de contrainte dont le maintien fait l'objet d'évaluations. Un
-protocole comprenant le but et le type de chaque mesure utilisée ainsi que le nom de la personne
-responsable, la fréquence et le résultat des évaluations est inséré dans le dossier de la personne
-handicapée ou en grandes difficultés sociales.
-
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+13 Modifié par la loi du 21.11.2023 entrée en vigueur le 01.01.2024
 4
 6
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-
 5
 
+Art. 6h
+
+Modalités et protection 4, 13
+
+1 La surveillance des personnes citées à l'article 6g, alinéa 1 est renforcée pendant toute la durée de la
+
+mesure de contrainte dont le maintien fait l'objet d'évaluations. Un protocole comprenant le but et le
+type de chaque mesure utilisée ainsi que le nom de la personne responsable, la fréquence et le résultat
+des évaluations est inséré dans le dossier de la personne handicapée ou en grandes difficultés
+sociales.
 2 La personne concernée, son représentant légal, sa personne de confiance ou ses proches peuvent
 
 s'adresser à la Commission d'examen des plaintes compétente pour demander l'interdiction ou la levée
@@ -349,12 +350,17 @@ des mesures de contrainte.
 
 Art. 6i
 
-Comité de révision 4
+Comité de révision 4, 13
 
 1 Il est institué un comité de révision chargé d'analyser périodiquement l'ensemble des mesures de
 
 contrainte prises en établissements socio-éducatifs.
 
+1bis Les prises en soins en chambre de soins intensifs (CSI) en hôpital psychiatrique
+
+(HP) des
+personnes citées à l'article 6g, alinéa 1 sont annoncées au comité de révision afin de les recenser et,
+cas échéant, de les analyser.
 2 Le comité de révision rend au département un rapport annuel contenant des propositions et
 
 recommandations tendant à une prise en charge et une protection optimales des résidents. Sur cette
@@ -393,6 +399,16 @@ d.
 
 établir annuellement un rapport d'activité pour le département ; ce rapport est public.
 
+4
+13
+8
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+Modifié par la loi du 21.11.2023 entrée en vigueur le 01.01.2024
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+
+6
+
 1bis Lorsque des faits graves sont allégués qui pourraient avoir un impact sur l'organisation d'un
 
 établissement, le médiateur peut en informer le département sans que le secret de fonction ne lui soit
@@ -408,16 +424,8 @@ La Commission d'examen des plaintes 4, 8
 attributions suivantes :
 a.
 
-4
-8
-
 assurer le respect des droits des personnes handicapées ou en grandes difficultés sociales placées
 en établissement socio-éducatif défini par la LAIH, consacrés par la présente loi ;
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-
-6
 
 b.
 
@@ -463,6 +471,136 @@ prises sur la base de l'alinéa 1, lettres e et g.
 
 [E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
+Section IIIbis
+Art. 6l
+
+Traitement de données personnelles 13
+
+Traitement de données par le COREV 13
+
+1 Le COREV peut traiter les données personnelles, y compris les données sensibles et les profils de
+
+personnalité, qui lui sont nécessaires pour accomplir les tâches que la présente loi lui assigne,
+notamment pour :
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+13 Modifié par la loi du 21.11.2023 entrée en vigueur le 01.01.2024
+4
+8
+
+7
+
+a.
+
+Recenser les mesures de contraintes prises par les ESE à l'endroit des personnes citées à l'article 6g,
+alinéa 1 ;
+
+b.
+
+Analyser périodiquement l'ensemble des mesures de contraintes prises en ESE selon l'article 6i
+LAIH ;
+
+c.
+
+Émettre des recommandations à l'attention des ESE ayant prononcé des mesures de contrainte ;
+
+d.
+
+Émettre des recommandations à l'attention du département ;
+
+e.
+
+Recenser et analyser les prises en soins en CSI telles que décrites à l'article 6i, alinéa 1bis et émettre
+des recommandations à l'attention des HP.
+
+2 Le COREV peut traiter les données personnelles et sensibles suivantes :
+
+a.
+
+Données relatives à l'identité complète des personnes citées à l'article 6g alinéa 1 ainsi que de leurs
+représentants légaux ;
+
+b.
+
+Données relatives aux mesures de contrainte prises par les ESE et les prises en soins en CSI
+prononcées par les HP ;
+
+c.
+
+Données liées au domicile, cas échéant lieu de résidence des personnes citées à l'article 6g, alinéa 1
+;
+
+d.
+
+Données liées à l'état psychique, physique ou mental des personnes citées à l'article 6g, alinéa 1 ;
+
+e.
+
+Données liées aux besoins particuliers des personnes citées à l'article 6g alinéa 1, notamment sur le
+plan psychique, physique, mental ou personnel.
+
+3 Le COREV traite les données personnelles énumérées à l'alinéa 2, uniquement dans la mesure utile à
+
+l'accomplissement de ses tâches.
+
+Art. 6m
+
+Communication des données 13
+
+1 Les ESE et les HP communiquent au COREV les données nécessaires à l'accomplissement de ses
+
+tâches légales, y compris des données sensibles et de profils de la personnalité.
+
+2 Le COREV communique au département les données nécessaires à l'accomplissement de sa tâche
+
+telle que décrite à l'article 6i, alinéa 2.
+
+3 Le Médecin cantonal transmet au COREV une copie des décisions prises pour les mesures
+
+d'attachement post-opératoire ou strictement sécuritaire excédant 30 jours.
+
+4 Les HP communiquent aux ESE les données nécessaires relatives aux prises en soins en CSI telles
+
+que décrites à l'article 6i, alinéa 1bis.
+
+5 Les données personnelles et sensibles qui peuvent être communiquées entre les différentes entités
+
+citées aux alinéas précédents sont énumérées à l'article 6l.
+
+Art. 6n
+
+Dispositions d'exécution 13
+
+1 Le règlement d'application de la présente loi fixe des dispositions d'exécution. Il définit notamment :
+
+13
+
+Modifié par la loi du 21.11.2023 entrée en vigueur le 01.01.2024
+
+8
+
+a.
+
+Les modalités de transmission des données mentionnées à l'article 6l, alinéa 2 ;
+
+b.
+
+Les droits d'accès ;
+
+c.
+
+Les mesures de sécurité techniques et organisationnelles destinées à empêcher le traitement des
+données par un tiers non autorisé ;
+
+d.
+
+Les délais de conservation des données ;
+
+e.
+
+L'archivage et l'effacement des données.
+
 Section IV
 Art. 7
 
@@ -489,8 +627,6 @@ d'autres prestations reconnues.
 
 2 L'hébergement peut être :
 
-7
-
 a.
 
 de longue durée ;
@@ -507,10 +643,6 @@ d.
 
 un stage.
 
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-7
-
 Art. 7a
 
 Activité de jour 7
@@ -520,6 +652,8 @@ Activité de jour 7
 1.
 
 2.
+
+7
 
 une prestation socio-éducative qui est composée par :
 a.
@@ -540,6 +674,10 @@ des autres prestations reconnues.
 
 une prestation socio-professionnelle qui fournit à la personne handicapée ou en grandes difficultés
 sociales un emploi adapté en atelier, tel que défini à l'article 11.
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+9
 
 Art. 7b
 
@@ -596,12 +734,6 @@ Prestations d'insertion sociale et professionnelle - Compétence et mise en oeuv
 
 bénéficiaires et encourage leur mise à disposition.
 
-7
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-8
-
 2 Les mesures d'insertion sociale peuvent être délivrées par des organismes publics ou privés en
 
 principe à but non lucratif agréés par le département.
@@ -617,6 +749,12 @@ Logements protégés 7
 1 Les logements protégés sont individuels ou communautaires et bénéficient d'un encadrement
 
 spécialisé.
+
+7
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+10
 
 Art. 8
 
@@ -669,14 +807,6 @@ l'obligation de vivre dans une structure d'accueil.
 
 également bénéficier de ces prestations.
 
-7
-1
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-
-9
-
 Art. 13
 
 Organismes favorisant le maintien à domicile 1
@@ -689,6 +819,14 @@ entourage.
 
 temporaire, sur l'aménagement du territoire et des constructions et sur les transports publics sont
 réservées.
+
+7
+1
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+
+11
 
 Art. 14
 
@@ -739,8 +877,6 @@ les organisations d'aide et de soins à domicile et les organismes favorisant le
 personnes handicapées et le soutien de leur entourage.
 2 Il veille en particulier à :
 
-1
-
 a.
 
 la cohérence des objectifs et la complémentarité des prestations dans le domaine du maintien à
@@ -754,10 +890,6 @@ maintien à domicile;
 c.
 
 l'adaptation des prestations à l'évolution des besoins.
-
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-
-10
 
 Art. 16
 
@@ -780,6 +912,15 @@ Mesures d'insertion en entreprise
 ou privée d'une personne handicapée qui n'a pas fait usage de son droit à la rente anticipée,
 conformément à la loi sur l'assurance vieillesse et survivants (LAVS) [F] , ou qui n'a pas atteint l'âge de
 la retraite.
+
+1
+7
+
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+12
+
 [F] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 20
@@ -817,9 +958,6 @@ Coordination 7
 1 Le département coordonne et planifie l'activité des établissements socio-éducatifs.
 2 Il assure la coordination entre les services et veille en particulier à :
 
-1
-7
-
 a.
 
 la cohérence de l'activité des différents services de l'administration cantonale dans le domaine des
@@ -828,11 +966,6 @@ mesures d'aide et d'intégration pour personnes handicapées ou en grandes diffi
 b.
 
 l'échange d'informations.
-
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-11
 
 Art. 23
 
@@ -853,6 +986,14 @@ l'établissement et aux renseignements sur la dotation et les qualifications du 
 4 Elles peuvent entendre le personnel ainsi que les résidents ou usagers. Elles ont accès aux dossiers
 
 de ces derniers sous réserve de leur consentement lorsqu'ils ont leur capacité de discernement.
+
+7
+4
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+
+13
 
 Art. 24
 
@@ -894,14 +1035,6 @@ public, en particulier lorsqu'une ou des conditions de sa délivrance ne sont pl
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
-4
-7
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-12
-
 Art. 24b
 
 Autorisation de diriger 4, 7
@@ -914,6 +1047,10 @@ diriger.
 
 directeur proposé par l'organe de haute direction de l'établissement socio-éducatif remplit les
 conditions suivantes :
+
+7
+4
+
 a.
 
 avoir l'exercice des droits civils ;
@@ -935,6 +1072,11 @@ e.
 
 ne pas avoir fait, en principe, l'objet d'une faillite et n'être débiteur d'aucun acte de défaut de biens
 suite à saisie infructueuse.
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+
+14
 
 3 Le département fixe les qualifications nécessaires et peut déterminer les exigences en matière de
 
@@ -972,14 +1114,6 @@ d'infractions contre l'intégrité sexuelle ou autres infractions pouvant mettre
 handicapées ou en grandes difficultés sociales, et requiert de l'intéressé en particulier la production de
 l'extrait de son casier judiciaire.
 
-4
-7
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-13
-
 Art. 24e
 
 Règles particulières 4
@@ -999,6 +1133,8 @@ Retrait de l'autorisation de diriger 4
 
 1 Le département peut retirer provisoirement ou définitivement l'autorisation de diriger si :
 
+4
+
 a.
 
 une ou plusieurs conditions posées pour son octroi ne sont plus remplies ;
@@ -1012,6 +1148,10 @@ c.
 le directeur a violé de manière grave ou répétée les devoirs découlant de la présente loi ou a commis
 des manquements graves ou répétés dans l'organisation de l'institution, de nature à compromettre la
 mission ;
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+
+15
 
 d.
 
@@ -1046,15 +1186,6 @@ annoncés sans délai au département. Son remplacement doit être assuré.
 a. l'activité médicale soit conforme à la législation en vigueur ;
 b. l'accès aux soins soit garanti aux personnes handicapées ou en grandes difficultés sociales et
 que ces soins soient conformes à leurs besoins ;
-
-4
-7
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-14
-
 c. l'administration correcte des prescriptions médicales et thérapies prescrites par les médecins
 traitants soit respectée ;
 d. les règles d'hygiène, de prévention et de contrôle des infections soient suivies.
@@ -1077,6 +1208,15 @@ prétendent aux subventions de l'Etat et/ou à l'octroi d'aides individuelles po
 2 Pour être reconnus d'utilité publique, les établissements socio-éducatifs privés doivent satisfaire aux
 
 exigences suivantes :
+
+7
+4
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+
+16
+
 a.
 
 remplir les conditions de la présente loi et avoir une activité répondant à un besoin ;
@@ -1117,14 +1257,6 @@ pour les fonctions directoriales et administratives de ces établissements, qui 
 spécificités, en particulier de leur taille, de leurs missions et des responsabilités dévolues à ces
 fonctions.
 
-4
-7
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-15
-
 Art. 26
 
 Signalement à l'autorité de protection 6
@@ -1157,6 +1289,14 @@ auprès des organes dirigeants des fournisseurs de prestations.
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
+4
+6
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+
+17
+
 Art. 28
 
 Formation du personnel
@@ -1184,14 +1324,6 @@ Evaluation de la qualité
 2 Il peut en confier l'exécution à un tiers.
 3 Il veille à la promotion et au rétablissement de la qualité des prestations et à leur adéquation.
 4 Si nécessaire, il établit les mesures à prendre pour assurer la qualité.
-
-6
-4
-
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-
-16
 
 Art. 31
 
@@ -1226,6 +1358,14 @@ investissements et à l'exploitation aux fournisseurs de prestations au sens de 
 
 cantonales) et à celles des assurances sociales.
 
+1
+7
+
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+18
+
 3 La subsidiarité de l'aide implique pour les demandeurs l'obligation d'entreprendre toutes démarches
 
 utiles auprès des personnes ou organismes concernés pour éviter ou limiter leur prise en charge
@@ -1251,10 +1391,6 @@ Etablissements socio-éducatifs 7
 1 Pour prétendre aux subventions de l'Etat et/ou à l'octroi d'aides individuelles pour leurs bénéficiaires,
 
 les établissements socio-éducatifs doivent remplir les conditions suivantes :
-
-1
-7
-
 a.
 
 être reconnus ;
@@ -1270,11 +1406,6 @@ utiliser la totalité de leurs droits aux subventions de l'assurance-invalidité
 d.
 
 garantir une exploitation rationnelle et économique ;
-
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-17
 
 e.
 
@@ -1311,6 +1442,12 @@ Formes juridiques des établissements socio-éducatifs 7
 
 association, fondation ou société coopérative.
 2 L'Etat peut prévoir des exceptions.
+
+7
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+19
 
 Art. 37
 
@@ -1349,12 +1486,6 @@ l'intéressé, de la nature des prestations qu'il reçoit ainsi que de ses reven
 
 paiement de la contribution.
 
-7
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-18
-
 4 L'intéressé, respectivement son représentant légal, est tenu de renseigner le département sur sa
 
 situation financière et de lui communiquer immédiatement tout changement de nature à modifier sa
@@ -1385,6 +1516,12 @@ Accord tarifaire
 1 Le département convient d'un tarif avec les petites institutions et les autres milieux d'accueil lorsqu'il
 
 finance le placement d'un bénéficiaire.
+
+7
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+20
 
 Chapitre II
 
@@ -1430,12 +1567,6 @@ d'évaluation, le volume des prestations attendues de l'établissement, le contr
 fournies.
 3 Le règlement[G] précise les modalités de conclusion des conventions.
 
-7
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-19
-
 [G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
@@ -1449,6 +1580,8 @@ Financement des prestations d'hébergement 7
 prix journalier destiné à couvrir les charges nettes d'exploitation.
 
 2 Pour calculer le prix journalier, il y a lieu de tenir compte des éléments suivants :
+
+7
 
 a.
 
@@ -1472,6 +1605,10 @@ notamment) ;
 e.
 
 d'un taux équitable d'occupation ;
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+21
 
 f.
 
@@ -1498,8 +1635,6 @@ supplémentaires dus au handicap des travailleurs. Il couvre au minimum les frai
 d'infrastructure et au maximum l'excédent de charges.
 2 Pour calculer le tarif horaire, il y a lieu de tenir compte des éléments suivants :
 
-7
-
 a.
 
 des produits provenant de la fabrication et des prestations de services ;
@@ -1512,10 +1647,6 @@ assurant des prestations de qualité ;
 c.
 
 des ressources propres de l'établissement, à l'exception des dons et legs ;
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-20
 
 d.
 
@@ -1546,6 +1677,12 @@ Art. 43a
 Dérogation 7
 
 1 Les subventions peuvent être indexées.
+
+7
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+22
 
 Art. 43b
 
@@ -1581,14 +1718,6 @@ Garantie de l'Etat - Principes 7, 9
 
 construction, de transformation et d'aménagement des institutions.
 
-7
-9
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-21
-
 2 Les garanties émises ne doivent pas dépasser en principe le 80% du coût de l'investissement accepté
 
 par le département. Les établissements participent en principe à hauteur de 20% de fonds propres au
@@ -1611,6 +1740,14 @@ investissements.
 thématique du Grand Conseil en charge de la santé publique. La Commission des finances est
 régulièrement informée par le département des projets soumis à la Commission thématique du Grand
 Conseil en charge de la santé publique.
+
+7
+9
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+
+23
 
 Art. 44
 
@@ -1652,12 +1789,6 @@ qu'au contrôle de leur respect.
 
 d'intégration des personnes handicapées (BLV 850.61.1)
 
-7
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-22
-
 Section II
 Art. 45
 
@@ -1673,6 +1804,14 @@ fixés par la législation sur les prestations complémentaires AVS/AI[I].
 5 Le règlement précise les modalités d'octroi.
 
 [I] Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
+12 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+7
+5
+
+24
 
 Art. 46
 
@@ -1721,14 +1860,6 @@ lorsqu'elle est entrée en possession d'une fortune.
 substitué pour le paiement de la contribution personnelle et/ou des frais annexes au placement.
 3 Le règlement [G] fixe les modalités.
 
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
-12 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-7
-5
-
-23
-
 [G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
@@ -1752,6 +1883,13 @@ Subrogation
 informe sans délai le département. Si ces prestations d'assurance sont octroyées rétroactivement, le
 bénéficiaire est tenu de restituer les montants reçus en vertu de la loi.
 2 L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montants versés par lui.
+
+7
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+25
+
 3 L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre de la dette
 
 alimentaire.
@@ -1788,14 +1926,6 @@ l'entreprise.
 3 La subvention ne peut dépasser l'excédent de charges de l'établissement socio-éducatif.
 4 Le département peut contribuer à la rétribution financière des personnes occupées.
 
-1
-7
-
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-24
-
 Art. 53
 
 Section IV
@@ -1822,6 +1952,14 @@ Maintenance, réfection ou mise en conformité 7
 1 Les travaux de maintenance sont les interventions simples et régulières qui garantissent les
 
 performances requises pour l'utilisation des infrastructures.
+
+1
+7
+
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+26
 
 2 Les travaux de réfection sont les interventions visant à remetttre tout ou partie des infrastructures
 
@@ -1858,11 +1996,6 @@ la subvention calculée sur la base du tarif horaire de l'établissement socio-�
 [G] Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
 
 d'intégration des personnes handicapées (BLV 850.61.1)
-7
-
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-25
 
 Titre IV
 Art. 54
@@ -1875,6 +2008,12 @@ Participation des communes
 loi, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique
 sociale [K] .
 [K] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+
+7
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+
+27
 
 Titre V
 Art. 55
@@ -1928,12 +2067,6 @@ celles-ci, est passible d'une amende de CHF 500.– à CHF 200'000.–.
 
 [L] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
-4
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-
-26
-
 Art. 55b
 
 Fausse déclaration, contraventions 4
@@ -1947,6 +2080,12 @@ amende de CHF 500.– à CHF 200'000.–.
 3 La poursuite a lieu conformément à la loi sur les contraventions [L] .
 
 [L] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+
+4
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+
+28
 
 Art. 55c
 
@@ -1983,10 +2122,6 @@ Autres mesures 4, 7
 
 fait contraire à la présente loi, ou menaçant la sécurité des bénéficiaires de la loi et le respect de leurs
 droits fondamentaux. Il peut notamment décider :
-
-4
-7
-
 a.
 
 du retrait temporaire ou définitif de la reconnaissance ou de l'autorisation d'exploiter ou de la
@@ -2000,11 +2135,6 @@ qu'ils y étaient tenus ;
 c.
 
 la fermeture d'un établissement socio-éducatif non soumis à reconnaissance ou autorisation.
-
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-
-27
 
 2 En cas d'urgence, le département peut retirer provisoirement le droit de diriger un établissement au
 
@@ -2020,6 +2150,16 @@ Réclamation 3
 
 de la décision du département portant sur le montant de l'aide ou la nature de la prestation.
 2…
+
+4
+7
+3
+
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+
+29
 
 Art. 58a
 
@@ -2062,16 +2202,6 @@ département.
 
 [O] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
-11 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
-2
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-3
-7
-
-28
-
 Titre VI
 Art. 60
 
@@ -2081,6 +2211,20 @@ Dispositions transitoires 4, 7
 1 Les directeurs d'établissement socio-éducatif en fonction disposent d'un délai de trois mois, dès
 
 l'entrée en vigueur de la présente loi, pour solliciter une autorisation de diriger.
+
+7
+11
+2
+3
+4
+
+Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
+
+30
 
 Art. 60a
 
@@ -2103,10 +2247,8 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date de son
 entrée en vigueur.
 
-4
 7
 
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.10.2009
 Modifié par la loi du 05.03.2013 entrée en vigueur le 01.05.2013
 
-29
+31
