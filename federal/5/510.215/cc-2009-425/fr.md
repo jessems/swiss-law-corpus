@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/425"
 title: "Ordonnance du 24 juin 2009 concernant les relations militaires internationales (ORMI)"
 short: "ORMI"
 lang: "fr"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/425/20090801/fr/xml/fedlex-data-admin-ch-eli-cc-2009-425-20090801-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/425/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-425-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant les relations militaires internationales
 
 (ORMI)
 
-du 24 juin 2009 (Etat le 1<sup>er</sup> août 2009)
+du 24 juin 2009 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -58,7 +58,7 @@ Les services suivants peuvent établir formellement des relations militaires int
 
 - a. les services de renseignement du Département fédéral de la défense, de la protection de la population et des sports (DDPS);
 - b. le service du DDPS qui est responsable de la politique de sécurité;
-- c. la Protection des informations et des objets du DDPS;
+- c.[^3] le service spécialisé de la Confédération pour la sécurité de l’information;
 - d. l’Office de l’auditeur en chef et la justice militaire;
 - e. le Groupement armasuisse et les entreprises d’armement de la Confédération, pour autant que les relations ne concernent ni des militaires suisses, ni des services ou organisations militaires suisses, ni des états-majors, des troupes, des écoles, des cours ou des installations militaires suisses, ni des exercices ou des manifestations militaires suisses;
 - f. le service du Groupement Défense qui est responsable des relations internationales;
@@ -70,10 +70,10 @@ Les services suivants peuvent établir formellement des relations militaires int
 
 La remise d’informations classifiées à des personnes ou à des organes étrangers et l’accès à des informations militaires classifiées, à du matériel classifié ou à des installations militaires en Suisse par des personnes étrangères sont soumis aux dispositions régissant la protection de l’information, notamment:
 
-- a. l’accord international sur la protection des informations applicable dans le cas concret;
-- b. l’ordonnance du 19 décembre 2001 sur les contrôles de sécurité relatifs aux personnes[^3];
-- c. l’ordonnance du 4 juillet 2007 concernant la protection des informations[^4];
-- d. l’ordonnance du 29 août 1990 concernant la sauvegarde du secret[^5].
+- a. le traité international applicable dans le cas concret visé à l’art. 87 de la loi du 18 décembre 2020 sur la sécurité de l’information[^4];
+- b. l’ordonnance du 8 novembre 2023sur les contrôles de sécurité relatifs aux personnes[^5];
+- c. l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^6];
+- d. l’ordonnance du 8 novembre 2023 sur la procédure de sécurité relative aux entreprises[^7].[^8]
 
 <sup>2</sup> Le Protocole militaire ne délivre une autorisation d’établissement de relations militaires internationales que sur présentation des autorisations ou attestations requises.
 
@@ -97,6 +97,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2009.
 
 [^1]: RS 172.010
 [^2]: RS 510.10
-[^3]: RS 120.4
-[^4]: RS 510.411
-[^5]: RS 510.413
+[^3]: Nouvelle teneur selon l’annexe 2 ch. II 30 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^4]: RS 128
+[^5]: RS 128.31
+[^6]: RS 128.1
+[^7]: RS 128.41
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 30 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
