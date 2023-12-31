@@ -3,323 +3,173 @@ jurisdiction: "FR"
 number: "122.70.83"
 title: "Verordnung über die Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen"
 lang: "de"
-version: "2023-10-31"
-source: "https://www.lexfind.ch/tolv/232802/de"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.83/versions/8443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6482"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.70.83
-Verordnung über die Pensionierung der Beamtinnen und
-Beamten mit Polizeibefugnissen
-vom 07.12.2021 (Fassung in Kraft getreten am 31.10.2023)
+
+Verordnung über die Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen
+
+vom 07.12.2021 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 50 Abs. 4, 51 Abs. 4, 52 Abs. 1 Bst. b und 54 Abs. 1
-des Gesetzes vom 17. Oktober 2001 über das Staatspersonal (StPG);
-gestützt auf Artikel 20 Abs. 1 Bst. j des Gesetzes vom 12. Mai 2011 über die
-Pensionskasse des Staatspersonals (PKG);
-gestützt auf das Reglement über den Pensionsplan der Pensionskasse des
-Staatspersonals (RPP), Stand am 1. Januar 2022;
+
+gestützt auf die Artikel 50 Abs. 4, 51 Abs. 4, 52 Abs. 1 Bst. b und 54 Abs. 1 des Gesetzes vom 17. Oktober 2001 über das Staatspersonal (StPG);
+
+gestützt auf Artikel 20 Abs. 1 Bst. j des Gesetzes vom 12. Mai 2011 über die Pensionskasse des Staatspersonals (PKG);
+
+gestützt auf das Reglement über den Pensionsplan der Pensionskasse des Staatspersonals (RPP), Stand am 1. Januar 2022;
+
 auf Antrag der Sicherheits- und Justizdirektion und der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
-1
 
-Geltungsbereich
+# 1 Geltungsbereich
 
-Art. 1
-Beamtinnen und Beamte mit Polizeibefugnissen
-1
-Den Status von Beamtinnen und Beamten mit Polizeibefugnissen im Sinne
-dieser Verordnung haben:
-a) die Polizeibeamtinnen und -beamten im Sinne von Artikel 8 Abs. 1 Bst.
-a des Gesetzes vom 15. November 1990 über die Kantonspolizei;
-b) die polizeilichen Sicherheitsassistentinnen und Sicherheitsassistenten,
-die im Sinne von Artikel 4 der Verordnung vom 31. Oktober 2023 über
-die Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei bewaffnet
-sind, sowie ihre Chefinnen und Chefs, mit Ausnahme der anderen polizeilichen Sicherheitsassistentinnen und Sicherheitsassistenten, deren
-Bewaffnung die Kommandantin oder der Kommandant gemäss Artikel
-4 Abs. 2 der genannten Verordnung bewilligen kann;
+###### Art. 1 Beamtinnen und Beamte mit Polizeibefugnissen
 
-1
+<sup>1</sup> Den Status von Beamtinnen und Beamten mit Polizeibefugnissen im Sinne dieser Verordnung haben:
 
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+- a) die Polizeibeamtinnen und -beamten im Sinne von Artikel 8 Abs. 1 Bst. a des Gesetzes vom 15. November 1990 über die Kantonspolizei[^1];
+- b) die polizeilichen Sicherheitsassistentinnen und Sicherheitsassistenten, die im Sinne von Artikel 4 der Verordnung vom 31. Oktober 2023 über die Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei[^2] bewaffnet sind, sowie ihre Chefinnen und Chefs, mit Ausnahme der anderen polizeilichen Sicherheitsassistentinnen und Sicherheitsassistenten, deren Bewaffnung die Kommandantin oder der Kommandant gemäss Artikel 4 Abs. 2 der genannten Verordnung[^3] bewilligen kann;
+- b1) die spezialisierten Beamtinnen und Beamten der Gerichtspolizei, die im Sinne von Artikel 7 der Verordnung vom 31. Oktober 2023 über die Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei[^4] bewaffnet sind, mit Ausnahme der anderen spezialisierten Beamtinnen und Beamten der Gerichtspolizei, deren Bewaffnung die Kommandantin oder der Kommandant gemäss Artikel 7 Abs. 2 der genannten Verordnung[^5] bewilligen kann;
+- c) die Mitarbeiterinnen und Mitarbeiter der Freiburger Strafanstalt, die im Sinne von Artikel 32 Abs. 2 des Gesetzes vom 7. Oktober 2016 über den Straf- und Massnahmenvollzug[^6] mit der Aufsicht und Betreuung der Gefangenen beauftragt sind;
+- d) die Wildhüterinnen-Fischereiaufseherinnen/Wildhüter-Fischereiaufseher im Sinne der Artikel 27 ff. der Verordnung vom 9. Oktober 2023 über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei (AufsV)[^7].
 
-122.70.83
+###### Art. 2 Leistungsanspruch
 
-b1) die spezialisierten Beamtinnen und Beamten der Gerichtspolizei, die im
-Sinne von Artikel 7 der Verordnung vom 31. Oktober 2023 über die
-Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei bewaffnet
-sind, mit Ausnahme der anderen spezialisierten Beamtinnen und Beamten der Gerichtspolizei, deren Bewaffnung die Kommandantin oder der
-Kommandant gemäss Artikel 7 Abs. 2 der genannten Verordnung bewilligen kann;
-c) die Mitarbeiterinnen und Mitarbeiter der Freiburger Strafanstalt, die im
-Sinne von Artikel 32 Abs. 2 des Gesetzes vom 7. Oktober 2016 über
-den Straf- und Massnahmenvollzug mit der Aufsicht und Betreuung der
-Gefangenen beauftragt sind;
-d) die Wildhüterinnen-Fischereiaufseherinnen/Wildhüter-Fischereiaufseher im Sinne von Artikel 10 Abs. 2 der Verordnung vom 16. Dezember
-2003 über die Aufsicht über die Tier- und Pflanzenwelt und über die
-Jagd und die Fischerei (AufsV).
-Art. 2
-Leistungsanspruch
-1
-Der Status einer Beamtin oder eines Beamten mit Polizeibefugnissen verleiht Anspruch auf die Altersleistungen im Sinne dieser Verordnung.
-2
-In den Anstellungsverträgen der Beamtinnen und Beamten mit Polizeibefugnissen werden die Leistungen, auf die sie nach dieser Verordnung Anspruch haben, und das gemäss Artikel 3 bestimmte Pensionsalter aufgeführt.
-3
-Bei Verlust des Status einer Beamtin oder eines Beamten mit Polizeibefugnissen erlischt der Anspruch auf Altersleistungen im Sinne dieser Verordnung automatisch und ohne Kompensation.
-2
+<sup>1</sup> Der Status einer Beamtin oder eines Beamten mit Polizeibefugnissen verleiht Anspruch auf die Altersleistungen im Sinne dieser Verordnung.
 
-Pensionsalter
+<sup>2</sup> In den Anstellungsverträgen der Beamtinnen und Beamten mit Polizeibefugnissen werden die Leistungen, auf die sie nach dieser Verordnung Anspruch haben, und das gemäss Artikel 3 bestimmte Pensionsalter aufgeführt.
 
-Art. 3
-Höchstalter für die Pensionierung
-1
-Das Höchstalter für die Pensionierung der Beamtinnen und Beamten mit
-Polizeibefugnissen, die ab 1. Januar 2019 angestellt wurden und nicht von
-den Übergangsmassnahmen im Sinne von Artikel 29c PKG profitieren, liegt
-bei 62 Jahren.
-2
-Das Höchstalter für die Pensionierung der Beamtinnen und Beamten mit
-Polizeibefugnissen, die vor dem 31. Dezember 2018 angestellt wurden, am 1.
-Januar 2022 noch nicht 45 Jahre alt sind und nicht von den Übergangsmassnahmen im Sinne von Artikel 29c PKG profitieren, liegt bei 62 Jahren.
+<sup>3</sup> Bei Verlust des Status einer Beamtin oder eines Beamten mit Polizeibefugnissen erlischt der Anspruch auf Altersleistungen im Sinne dieser Verordnung automatisch und ohne Kompensation.
 
-2
+# 2 Pensionsalter
 
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+###### Art. 3 Höchstalter für die Pensionierung
 
-122.70.83
+<sup>1</sup> Das Höchstalter für die Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen, die ab 1. Januar 2019 angestellt wurden und nicht von den Übergangsmassnahmen im Sinne von Artikel 29c PKG[^8] profitieren, liegt bei 62 Jahren.
 
-Das Höchstalter für die Pensionierung der Beamtinnen und Beamten mit
-Polizeibefugnissen, die vor dem 31. Dezember 2018 angestellt wurden, am 1.
-Januar 2022 älter als 45 Jahre sind und von den Übergangsmassnahmen im
-Sinne von Artikel 29c PKG profitieren, liegt bei 60 Jahren.
-4
-Das Höchstalter für die Pensionierung der Inhaberinnen und Inhaber der
-Funktion Chef/in Gefangenenbegleiter/in und Gefangenenbegleiter/in, die
-vor dem 31. Dezember 2018 angestellt wurden, am 1. Januar 2022 älter als
-45 Jahre sind und von den Übergangsmassnahmen im Sinne von Artikel 29c
-PKG profitieren, liegt neu bei 62 statt wie bisher bei 65 Jahren.
-5
-Ab dem Folgemonat des Monats, in dem die Beamtinnen und Beamten mit
-Polizeibefugnissen das Höchstalter für die Pensionierung nach den Absätzen
-1-4 erreichen, wird das Dienstverhältnis von Rechts wegen beendet.
-3
+<sup>2</sup> Das Höchstalter für die Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen, die vor dem 31. Dezember 2018 angestellt wurden, am 1. Januar 2022 noch nicht 45 Jahre alt sind und nicht von den Übergangsmassnahmen im Sinne von Artikel 29c PKG[^9] profitieren, liegt bei 62 Jahren.
 
-Art. 4
-Freiwillige Pensionierung und Teilpensionierung
-1
-Die Beamtinnen und Beamten mit Polizeibefugnissen haben das Recht, zwischen 58 Jahren und dem nach Artikel 3 Abs. 1-4 für sie geltenden Höchstalter für die Pensionierung freiwillig in den Ruhestand zu treten.
-2
-Bei der freiwilligen Pensionierung zwischen 58 und 60 Jahren ist keine
-Teilpensionierung möglich.
-3
-Für die freiwillige Pensionierung zwischen 60 und 62 Jahren ist Artikel 37
-des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR)
-massgebend.
-3
+<sup>3</sup> Das Höchstalter für die Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen, die vor dem 31. Dezember 2018 angestellt wurden, am 1. Januar 2022 älter als 45 Jahre sind und von den Übergangsmassnahmen im Sinne von Artikel 29c PKG[^10] profitieren, liegt bei 60 Jahren.
 
-Altersleistungen für die Beamtinnen und Beamten mit
-Polizeibefugnissen nach Art. 3 Abs. 1, 2 und 4
+<sup>4</sup> Das Höchstalter für die Pensionierung der Inhaberinnen und Inhaber der Funktion Chef/in Gefangenenbegleiter/in und Gefangenenbegleiter/in, die vor dem 31. Dezember 2018 angestellt wurden, am 1. Januar 2022 älter als 45 Jahre sind und von den Übergangsmassnahmen im Sinne von Artikel 29c PKG[^11] profitieren, liegt neu bei 62 statt wie bisher bei 65 Jahren.
 
-Art. 5
+<sup>5</sup> Ab dem Folgemonat des Monats, in dem die Beamtinnen und Beamten mit Polizeibefugnissen das Höchstalter für die Pensionierung nach den Absätzen 1-4 erreichen, wird das Dienstverhältnis von Rechts wegen beendet.
 
-Beteiligung des Arbeitgebers Staat am Einkauf der versicherungstechnischen Kürzung – Grundsätze
-1
-Die Beamtinnen und Beamten mit Polizeibefugnissen erhalten einen finanziellen Beitrag des Arbeitgebers Staat, um die versicherungstechnische Kürzung des Umwandlungssatzes gemäss den technischen Anhängen des RPP
-zwischen dem ordentlichen Pensionsalter von 65 Jahren nach StPG und dem
-Höchstalter für die Pensionierung von 62 Jahren zu kompensieren.
-2
-Die finanzielle Beteiligung besteht in:
-a) einer Beteiligung zu 85 % am notwendigen Kapital zur Kompensation
-der Senkung des Umwandlungssatzes zwischen 65 Jahren und dem
-Höchstalter für die Pensionierung von 62 Jahren;
-b)
+###### Art. 4 Freiwillige Pensionierung und Teilpensionierung
 
-einem Zusatzkapital im Umfang von 10 % der maximalen einfachen
-AHV-Rente zwischen 62 und 65 Jahren.
+<sup>1</sup> Die Beamtinnen und Beamten mit Polizeibefugnissen haben das Recht, zwischen 58 Jahren und dem nach Artikel 3 Abs. 1-4 für sie geltenden Höchstalter für die Pensionierung freiwillig in den Ruhestand zu treten.
 
-3
+<sup>2</sup> Bei der freiwilligen Pensionierung zwischen 58 und 60 Jahren ist keine Teilpensionierung möglich.
 
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+<sup>3</sup> Für die freiwillige Pensionierung zwischen 60 und 62 Jahren ist Artikel 37 des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR)[^12] massgebend.
 
-122.70.83
+# 3 Altersleistungen für die Beamtinnen und Beamten mit Polizeibefugnissen nach Art. 3 Abs. 1, 2 und 4
 
-Bei freiwilliger Pensionierung vor Erreichen des 60. Altersjahres entfällt die
-finanzielle Beteiligung des Staates automatisch und ohne Kompensation.
-4
-Bei einem Unterbruch der Tätigkeit von weniger als 10 Jahren mit anschliessender Wiederanstellung als Beamtin oder Beamter mit Polizeibefugnissen bleibt die finanzielle Beteiligung garantiert.
-5
-Für Beamtinnen und Beamten mit Polizeibefugnissen mit weniger als dreizehn Dienstjahren bei Erreichen des Höchstalters für die Pensionierung wird
-die finanzielle Beteiligung progressiv und proportional berechnet (1/13 pro
-Jahr).
-6
-Die finanzielle Beteiligung des Arbeitsgebers Staat wird der PKSPF zum
-Zeitpunkt der Pensionierung der Beamtin oder des Beamten mit Polizeibefugnissen von der Anstellungsbehörde überwiesen, welche die entsprechenden Ausgaben in ihren ordentlichen Voranschlag einstellt.
-3
+###### Art. 5 Beteiligung des Arbeitgebers Staat am Einkauf der versicherungstechnischen Kürzung – Grundsätze
 
-Art. 6
+<sup>1</sup> Die Beamtinnen und Beamten mit Polizeibefugnissen erhalten einen finanziellen Beitrag des Arbeitgebers Staat, um die versicherungstechnische Kürzung des Umwandlungssatzes gemäss den technischen Anhängen des RPP zwischen dem ordentlichen Pensionsalter von 65 Jahren nach StPG[^13] und dem Höchstalter für die Pensionierung von 62 Jahren zu kompensieren.
 
-Beteiligung des Arbeitgebers Staat am Einkauf des Umwandlungssatzes – Modalitäten
-1
-Das zur Kompensation der Umwandlungssatzkürzung erforderliche Gesamtkapital wird von der Pensionskasse des Staatspersonals (PKSPF) nach
-der folgenden Formel berechnet:
-Kapital = Altersguthaben x (Umwandlungssatz 65 Jahre – Umwandlungssatz des Höchstalters) / (Umwandlungssatz des Höchstalters)
-2
-Im Altersguthaben nicht eingerechnet sind insbesondere die Einkäufe, Vorbezüge und Rückzahlungen für die Wohneigentumsförderung oder nach einer
-Scheidung, die während der ganzen Dauer des PKSPF-Anschlusses getätigt
-wurden.
-3
-Die Freizügigkeitsleistungen aus einer anderen Vorsorgeeinrichtung, die vor
-der Anstellung beim Staat datieren, werden von der PKSPF unverändert
-übernommen.
-4
-Bei einer Wiederanstellung nach Artikel 5 Abs. 4 entspricht das berücksichtigte neue Altersguthaben dem Freizügigkeitskapital bei der Wiederanstellung.
-5
-Der berücksichtigte Umwandlungssatz ist der zum Zeitpunkt der Pensionierung gemäss den technischen Anhängen des RPP geltende.
+<sup>2</sup> Die finanzielle Beteiligung besteht in:
 
-4
+- a) einer Beteiligung zu 85 % am notwendigen Kapital zur Kompensation der Senkung des Umwandlungssatzes zwischen 65 Jahren und dem Höchstalter für die Pensionierung von 62 Jahren;
+- b) einem Zusatzkapital im Umfang von 10 % der maximalen einfachen AHV-Rente zwischen 62 und 65 Jahren.
 
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+<sup>3</sup> Bei freiwilliger Pensionierung vor Erreichen des 60. Altersjahres entfällt die finanzielle Beteiligung des Staates automatisch und ohne Kompensation.
 
-122.70.83
+<sup>4</sup> Bei einem Unterbruch der Tätigkeit von weniger als 10 Jahren mit anschliessender Wiederanstellung als Beamtin oder Beamter mit Polizeibefugnissen bleibt die finanzielle Beteiligung garantiert.
 
-Art. 7
+<sup>5</sup> Für Beamtinnen und Beamten mit Polizeibefugnissen mit weniger als dreizehn Dienstjahren bei Erreichen des Höchstalters für die Pensionierung wird die finanzielle Beteiligung progressiv und proportional berechnet (1/13 pro Jahr).
 
-Zusatzkapital im Umfang von 10 % der maximalen einfachen
-AHV-Rente
-1
-Das Zusatzkapital entspricht 10 % der maximalen einfachen AHV-Rente
-zwischen 62 und 65 Jahren und wird von der Pensionskasse des Staatspersonals (PKSPF) nach der folgenden Formel berechnet:
-Kapital = (maximale einfache AHV-Rente / 100 x 10) x 36 Monate x
-durchschnittlicher Beschäftigungsgrad.
-2
-Das Kapital wird im Verhältnis zum durchschnittlichen Beschäftigungsgrad
-der letzten sieben Tätigkeitsjahre der Beamtin oder des Beamten im Staatsdienst berechnet. Fällt die Berechnung bei Berücksichtigung der letzten 13
-Jahre für die Mitarbeiterin oder den Mitarbeiter vorteilhafter aus, werden jedoch diese berücksichtigt.
-3
-Massgebend für die Berechnung ist die zum Zeitpunkt der Pensionierung
-der Beamtin oder des Beamten mit Polizeibefugnissen geltende maximale
-einfache AHV-Rente.
-Art. 8
+<sup>6</sup> Die finanzielle Beteiligung des Arbeitsgebers Staat wird der PKSPF zum Zeitpunkt der Pensionierung der Beamtin oder des Beamten mit Polizeibefugnissen von der Anstellungsbehörde überwiesen, welche die entsprechenden Ausgaben in ihren ordentlichen Voranschlag einstellt.
 
-Beteiligung der Beamtin oder des Beamten mit Polizeibefugnissen am Einkauf des Umwandlungssatzes
-1
-Die Beamtin oder der Beamte mit Polizeibefugnissen kann, während sie
-oder er der PKSPF angeschlossen ist, den Teil der versicherungstechnischen
-Umwandlungssatzkürzung, der nicht vom Arbeitgeber finanziert wird, in Anwendung der technischen Anhänge des RPP über Einkäufe kompensieren.
-Art. 9
+###### Art. 6 Beteiligung des Arbeitgebers Staat am Einkauf des Umwandlungssatzes – Modalitäten
 
-Rückerstattung des AHV-Vorschusses zwischen dem Höchstalter
-für die Pensionierung von 62 Jahren und dem ordentlichen Pensionsalter von 65 Jahren
-1
-Die Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP
-gewährten AHV-Vorschusses wird vom Staat bis zum Betrag von 90 % der
-maximalen AHV-Rente finanziert.
-Art. 10
+<sup>1</sup> Das zur Kompensation der Umwandlungssatzkürzung erforderliche Gesamtkapital wird von der Pensionskasse des Staatspersonals (PKSPF) nach der folgenden Formel berechnet:
 
-Rückerstattung des AHV-Vorschusses bei freiwilliger Pensionierung zwischen 58 Jahren und dem Höchstalter für die Pensionierung von 62 Jahren
-1
-Bei freiwilliger Pensionierung zwischen 58 und dem Höchstalter für die
-Pensionierung von 62 Jahren beteiligt sich der Staat an der Finanzierung der
-Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP
-gewährten AHV-Vorschusses. Die Bedingungen dieser Beteiligung werden
-in Artikel 37 Abs. 2 und 3 StPR geregelt.
+- - Kapital = Altersguthaben x (Umwandlungssatz 65 Jahre – Umwand-lungssatz des Höchstalters) / (Umwandlungssatz des Höchstalters)
 
-5
+<sup>2</sup> Im Altersguthaben nicht eingerechnet sind insbesondere die Einkäufe, Vorbezüge und Rückzahlungen für die Wohneigentumsförderung oder nach einer Scheidung, die während der ganzen Dauer des PKSPF-Anschlusses getätigt wurden.
 
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+<sup>3</sup> Die Freizügigkeitsleistungen aus einer anderen Vorsorgeeinrichtung, die vor der Anstellung beim Staat datieren, werden von der PKSPF unverändert übernommen.
 
-122.70.83
+<sup>4</sup> Bei einer Wiederanstellung nach Artikel 5 Abs. 4 entspricht das berücksichtigte neue Altersguthaben dem Freizügigkeitskapital bei der Wiederanstellung.
 
-Die Beteiligung an der Rückerstattung des AHV-Vorschusses beläuft sich
-auf 90 % der maximalen AHV-Rente. Dieser Betrag wird proportional zur
-Zahl der Monate gekürzt, die der Person beim Eintritt in den freiwilligen Ruhestand bis zum Alter von 60 Jahren fehlen.
-2
+<sup>5</sup> Der berücksichtigte Umwandlungssatz ist der zum Zeitpunkt der Pensionierung gemäss den technischen Anhängen des RPP geltende.
 
-4
+###### Art. 7 Zusatzkapital im Umfang von 10 % der maximalen einfachen AHV-Rente
 
-Altersleistungen für die Beamtinnen und Beamten mit
-Polizeibefugnissen nach Art. 3 Abs. 3
+<sup>1</sup> Das Zusatzkapital entspricht 10 % der maximalen einfachen AHV-Rente zwischen 62 und 65 Jahren und wird von der Pensionskasse des Staatspersonals (PKSPF) nach der folgenden Formel berechnet:
 
-Art. 11
+- - Kapital = (maximale einfache AHV-Rente / 100 x 10) x 36 Monate x durchschnittlicher Beschäftigungsgrad.
 
-Rückerstattung des AHV-Vorschusses zwischen dem Höchstalter
-für die Pensionierung von 60 Jahren und dem ordentlichen Pensionsalter von 65 Jahren
-1
-Die Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP
-gewährten AHV-Vorschusses wird vom Staat bis zum Betrag von 100 % der
-maximalen AHV-Rente finanziert.
-Art. 12
+<sup>2</sup> Das Kapital wird im Verhältnis zum durchschnittlichen Beschäftigungsgrad der letzten sieben Tätigkeitsjahre der Beamtin oder des Beamten im Staatsdienst berechnet. Fällt die Berechnung bei Berücksichtigung der letzten 13 Jahre für die Mitarbeiterin oder den Mitarbeiter vorteilhafter aus, werden jedoch diese berücksichtigt.
 
-Rückerstattung des AHV-Vorschusses bei freiwilliger Pensionierung zwischen 58 und 60 Jahren
-1
-Bei freiwilliger Pensionierung zwischen 58 und dem Höchstalter für die
-Pensionierung von 60 Jahren beteiligt sich der Staat an der Finanzierung der
-Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP
-gewährten AHV-Vorschusses. Die Bedingungen dieser Beteiligung werden
-in Artikel 37 Abs. 2 und 3 StPR geregelt.
-2
-Die Beteiligung an der Rückerstattung des AHV-Vorschusses beläuft sich
-auf 90 % der maximalen AHV-Rente. Dieser Betrag wird proportional zur
-Zahl der Monate gekürzt, die der Person beim Eintritt in den freiwilligen Ruhestand bis zum Alter von 60 Jahren fehlen.
+<sup>3</sup> Massgebend für die Berechnung ist die zum Zeitpunkt der Pensionierung der Beamtin oder des Beamten mit Polizeibefugnissen geltende maximale einfache AHV-Rente.
 
-6
+###### Art. 8 Beteiligung der Beamtin oder des Beamten mit Polizeibefugnissen am Einkauf des Umwandlungssatzes
 
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+<sup>1</sup> Die Beamtin oder der Beamte mit Polizeibefugnissen kann, während sie oder er der PKSPF angeschlossen ist, den Teil der versicherungstechnischen Umwandlungssatzkürzung, der nicht vom Arbeitgeber finanziert wird, in Anwendung der technischen Anhänge des RPP über Einkäufe kompensieren.
 
-122.70.83
+###### Art. 9 Rückerstattung des AHV-Vorschusses zwischen dem Höchstalter für die Pensionierung von 62 Jahren und dem ordentlichen Pensionsalter von 65 Jahren
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-07.12.2021
-31.10.2023
-31.10.2023
+<sup>1</sup> Die Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP gewährten AHV-Vorschusses wird vom Staat bis zum Betrag von 90 % der maximalen AHV-Rente finanziert.
 
-Berührtes Element
-Erlass
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, b1)
+###### Art. 10 Rückerstattung des AHV-Vorschusses bei freiwilliger Pensionierung zwischen 58 Jahren und dem Höchstalter für die Pensionierung von 62 Jahren
 
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
+<sup>1</sup> Bei freiwilliger Pensionierung zwischen 58 und dem Höchstalter für die Pensionierung von 62 Jahren beteiligt sich der Staat an der Finanzierung der Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP gewährten AHV-Vorschusses. Die Bedingungen dieser Beteiligung werden in Artikel 37 Abs. 2 und 3 StPR [^14]geregelt.
 
-Inkrafttreten
-01.01.2022
-31.10.2023
-31.10.2023
+<sup>2</sup> Die Beteiligung an der Rückerstattung des AHV-Vorschusses beläuft sich auf 90 % der maximalen AHV-Rente. Dieser Betrag wird proportional zur Zahl der Monate gekürzt, die der Person beim Eintritt in den freiwilligen Ruhestand bis zum Alter von 60 Jahren fehlen.
 
-Quelle (ASF seit 2002)
+# 4 Altersleistungen für die Beamtinnen und Beamten mit Polizeibefugnissen nach Art. 3 Abs. 3
+
+###### Art. 11 Rückerstattung des AHV-Vorschusses zwischen dem Höchstalter für die Pensionierung von 60 Jahren und dem ordentlichen Pensionsalter von 65 Jahren
+
+<sup>1</sup> Die Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP gewährten AHV-Vorschusses wird vom Staat bis zum Betrag von 100 % der maximalen AHV-Rente finanziert.
+
+###### Art. 12 Rückerstattung des AHV-Vorschusses bei freiwilliger Pensionierung zwischen 58 und 60 Jahren
+
+<sup>1</sup> Bei freiwilliger Pensionierung zwischen 58 und dem Höchstalter für die Pensionierung von 60 Jahren beteiligt sich der Staat an der Finanzierung der Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP gewährten AHV-Vorschusses. Die Bedingungen dieser Beteiligung werden in Artikel 37 Abs. 2 und 3 StPR[^15] geregelt.
+
+<sup>2</sup> Die Beteiligung an der Rückerstattung des AHV-Vorschusses beläuft sich auf 90 % der maximalen AHV-Rente. Dieser Betrag wird proportional zur Zahl der Monate gekürzt, die der Person beim Eintritt in den freiwilligen Ruhestand bis zum Alter von 60 Jahren fehlen.
+
 2021_164
-2023_090
-2023_090
 
-Inkrafttreten
-01.01.2022
-31.10.2023
-31.10.2023
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-2021_164
-2023_090
-2023_090
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 07.12.2021 | Erlass | Grunderlass | 01.01.2022 | 2021_164 |
+| 09.10.2023 | Art. 1 Abs. 1, d) | geändert | 01.01.2024 | 2023_081 |
+| 31.10.2023 | Art. 1 Abs. 1, b) | geändert | 31.10.2023 | 2023_090 |
+| 31.10.2023 | Art. 1 Abs. 1, b1) | eingefügt | 31.10.2023 | 2023_090 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, b1)
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 07.12.2021 | 01.01.2022 | 2021_164 |
+| Art. 1 Abs. 1, b) | geändert | 31.10.2023 | 31.10.2023 | 2023_090 |
+| Art. 1 Abs. 1, b1) | eingefügt | 31.10.2023 | 31.10.2023 | 2023_090 |
+| Art. 1 Abs. 1, d) | geändert | 09.10.2023 | 01.01.2024 | 2023_081 |
 
-Beschluss
-07.12.2021
-31.10.2023
-31.10.2023
-
-7
+[^1]: SGF 551.1
+[^2]: SGF 551.23
+[^3]: SGF 551.23
+[^4]: SGF 551.23
+[^5]: SGF 551.23
+[^6]: SGF 340.1
+[^7]: SGF 922.21
+[^8]: SGF 122.73.1
+[^9]: SGF 122.73.1
+[^10]: SGF 122.73.1
+[^11]: SGF 122.73.1
+[^12]: SGF 122.70.11
+[^13]: SGF 122.70.1
+[^14]: SGF 122.70.11
+[^15]: SGF 122.70.11
