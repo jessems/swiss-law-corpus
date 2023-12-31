@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/113"
 title: "Bundesgesetz vom 18. Juni 1999 über die Meteorologie und Klimatologie (MetG)"
 short: "MetG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/113/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2000-113-20070101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/113/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2000-113-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Meteorologie und Klimatologie
 
 (MetG)
 
-vom 18. Juni 1999 (Stand am 1. Januar 2007)
+vom 18. Juni 1999 (Stand am 1. Januar 2024) (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -51,7 +51,23 @@ Der Bund erfüllt im Bereich der Meteorologie und Klimatologie folgende Aufgaben
 
 <sup>2</sup> Das Bundesamt sorgt für die Bereitstellung des Grundangebots, stellt die im Rahmen der Bundesaufgaben erhobenen Daten und Informationen Dritten zur Verfügung und betreibt Auskunfts- und Beratungsdienste.
 
-<sup>3</sup> Es erhebt für diese Dienstleistungen Gebühren. Sie können nach der Art der Nutzung abgestuft werden. Bei der Bemessung der Gebühren ist dem Allgemeinnutzen der meteorologischen und klimatologischen Informationen sowie den Bedürfnissen der Kantone und der Wissenschaft angemessen Rechnung zu tragen.
+<sup>3</sup>
+
+Im Rahmen des Grundangebots erbringt es folgende Leistungen, ohne dafür ein Entgelt zu verlangen:
+
+- a. Es stellt die Daten nach Artikel 10 Absatz 1 des Bundesgesetzes vom 17. März 2023[^3] über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG) bereit.
+- b. Es verbreitet Wetter- und Klimainformationen im Interesse der Allgemeinheit im Rahmen der Aufgaben nach Artikel 1 Buchstaben c, e und h, insbesondere Warnungen vor Gefahren des Wetters, Wettervorhersagen und Grundlagen zur Klimaentwicklung.[^4]
+
+<sup>4</sup>
+
+Es kann Gebühren erheben für die Bereitstellung von:
+
+- a. Daten, die nur von einem eingeschränkten Nutzerkreis verwendet werden und deren Aufbereitung oder Zurverfügungstellung bedeutende zusätzliche sachliche oder personelle Mittel erfordert (Art. 10 Abs. 2 Bst. c EMBAG); der Bundesrat regelt, um welche Daten es sich dabei handelt sowie deren periodische Überprüfung; er orientiert sich dabei am technischen Fortschritt und an relevanten internationalen Standards.
+- b. Daten und Dienstleistungen des Grundangebots, die aufgrund von spezialgesetzlichen Aufträgen oder auf Anfrage generiert werden.[^5]
+
+<sup>5</sup> Der Bundesrat regelt die Erhebung der Gebühren. Er berücksichtigt dabei das Äquivalenz- und das Kostendeckungsprinzip.[^6]
+
+<sup>6</sup> Die Erhebung der Gebühren für die Bearbeitung und Bereitstellung von Daten und Dienstleistungen nach Artikel 1 Buchstabe d richtet sich nach den spezialgesetzlichen Bestimmungen.[^7]
 
 ###### Art. 4 Erweiterte Dienstleistungen
 
@@ -67,7 +83,7 @@ Der Bund erfüllt im Bereich der Meteorologie und Klimatologie folgende Aufgaben
 
 <sup>2</sup> Der Bundesrat kann entsprechende internationale Abkommen in eigener Zuständigkeit abschliessen. Er kann seine Vertragsschlusskompetenz an das Bundesamt abtreten, wenn solche Abkommen ausschliesslich fachtechnische Bestimmungen enthalten.
 
-###### Art. 5a[^3] Beiträge für Beteiligungen an internationalen Programmen
+###### Art. 5a[^8] Beiträge für Beteiligungen an internationalen Programmen
 
 <sup>1</sup> Der Bund kann im Rahmen der bewilligten Kredite Beiträge gewähren für die Beteiligung der Schweiz an Programmen internationaler Organisationen und Institutionen im Bereich der Meteorologie und Klimatologie auf internationaler Ebene.
 
@@ -87,8 +103,8 @@ Der Bundesrat wird mit dem Vollzug beauftragt.
 
 Es werden aufgehoben:
 
-- a. das Bundesgesetz vom 27. Juni 1901[^4] über die Schweizerische Meteorologische Zentralanstalt;
-- b. der Bundesbeschluss vom 9. Dezember 1921[^5] betreffend die Erweiterung des Dienstes der Schweizerischen Meteorologischen Zentralanstalt in Zürich.
+- a. das Bundesgesetz vom 27. Juni 1901[^9] über die Schweizerische Meteorologische Zentralanstalt;
+- b. der Bundesbeschluss vom 9. Dezember 1921[^10] betreffend die Erweiterung des Dienstes der Schweizerischen Meteorologischen Zentralanstalt in Zürich.
 
 ###### Art. 9 Referendum und Inkrafttreten
 
@@ -96,11 +112,16 @@ Es werden aufgehoben:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 2000[^6]
+Datum des Inkrafttretens: 1. April 2000[^11]
 
 [^1]: [BS 1 3; AS 1957 1027, 1971 905, 1973 1051, 1976 715]. Den genannten Bestimmungen entsprechen heute die Art. 64, 74, 76, 87, 118 und 173 der BV vom 18. April 1999 (SR 101).
 [^2]: BBl 1998 4161
-[^3]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4881 4882; BBl 2005 5413).
-[^4]: [BS 4 274; AS 1957 271 Art. 3]
-[^5]: [BS 4 276]
-[^6]: BRB vom 23. Febr. 2000 (AS 2000 666)
+[^3]: SR 172.019
+[^4]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. März 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 682; BBl 2022 804).
+[^5]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. März 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 682; BBl 2022 804).
+[^6]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. März 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 682; BBl 2022 804).
+[^7]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. März 2023 über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben, in Kraft seit 1. Jan. 2024 (AS 2023 682; BBl 2022 804).
+[^8]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4881 4882; BBl 2005 5413).
+[^9]: [BS 4 274; AS 1957 271 Art. 3]
+[^10]: [BS 4 276]
+[^11]: BRB vom 23. Febr. 2000
