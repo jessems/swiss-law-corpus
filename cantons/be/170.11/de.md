@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224206/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/242297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 170.11
 
 Gemeindegesetz (GG)
-vom 16.03.1998 (Stand 01.01.2023)
+vom 16.03.1998 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -721,7 +721,7 @@ Art. 40
 Politische Minderheiten
 1
 Als politische Minderheiten gelten Wählergruppen, die als Vereine gemäss
-Artikel 60 des Schweizerischen Zivilgesetzbuches 1) mit dem Zweck der politischen Betätigung organisiert sind und einen Vertretungsanspruch geltend machen.
+Artikel 60 des Schweizerischen Zivilgesetzbuches2) mit dem Zweck der politischen Betätigung organisiert sind und einen Vertretungsanspruch geltend machen.
 Art. 41
 Vorschlagsrecht
 1
@@ -746,7 +746,7 @@ Anspruch der Minderheiten
 1
 Die Stärke der Minderheiten wird bei geheimen Wahlen aufgrund der Parteistimmen, bei offenen Wahlen aufgrund der Kandidatenstimmen berechnet.
 
-1)
+2)
 
 SR 210
 
@@ -938,11 +938,10 @@ Die amtlichen Anzeiger können zusätzlich zum amtlichen einen nichtamtlichen Te
 4
 
 Sie sind allen Betrieben und Haushaltungen im Verteilgebiet mit Ausnahme
-von Ferien- und Zweitwohnungen kostenlos zuzustellen, wobei sie auch als
-lose Beilage zu einer Tages- oder Wochenzeitung vertrieben werden können. *
+von Ferien- und Zweitwohnungen kostenlos zuzustellen, wobei sie auch als lose Beilage zu einer Tages- oder Wochenzeitung vertrieben werden können. *
 Art. 49e * Amtlicher Teil
 1
-Im amtlichen Teil dürfen ausschliesslich amtliche Bekanntmachungen von Behörden im Sinn von Artikel 2 des Gesetzes vom 23. Mai 1989 über die Verwal tungsrechtspflege (VRPG)1) sowie des Bundes veröffentlicht werden. *
+Im amtlichen Teil dürfen ausschliesslich amtliche Bekanntmachungen von Behörden im Sinn von Artikel 2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)3) sowie des Bundes veröffentlicht werden. *
 2
 
 …*
@@ -959,7 +958,7 @@ bleiben abweichende Regelungen der Anzeigerträgerschaften.
 Art. 49f * Nichtamtlicher Teil
 1
 Der nichtamtliche Teil ist vom amtlichen Teil klar zu trennen. *
-1)
+3)
 
 BSG 155.21
 
@@ -972,8 +971,9 @@ BSG 155.21
 Verboten sind meinungsbildende Textbeiträge und Kommentare sowie Inserate und übrige Textbeiträge, welche die öffentliche Ruhe und Ordnung gefährden, diskriminierend oder unsittlich sind. *
 3
 
-Zulässig sind Textbeiträge der Gemeindebehörden, die der Wahrnehmung ihres Informationsauftrags gemäss dem Gesetz vom 2. November 1993 über die
-Information der Bevölkerung (Informationsgesetz; IG)2) dienen. *
+Zulässig sind Textbeiträge der Gemeindebehörden, die der Wahrnehmung ihres Informationsauftrags gemäss Artikel 26 des Gesetzes vom 2. November
+1993 über die Information und die Medienförderung (IMG)4) dienen.
+*
 4
 
 Die Anzeigerträgerschaften legen die Kosten von Veröffentlichungen im nichtamtlichen Teil fest.
@@ -1014,7 +1014,7 @@ Organisationsreglement
 1
 Das Organisationsreglement (Gemeindeordnung) enthält die Grundsätze der
 Organisation, der Zuständigkeiten und der Mitwirkung der Stimmberechtigten.
-2)
+4)
 
 BSG 107.1
 
@@ -1456,12 +1456,12 @@ die instruierende Behörde ordne sie an.
 5
 
 Verfahren und Rechtspflege richten sich im Übrigen nach den Vorschriften
-des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1).
+des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)5).
 Art. 84
 Vermögensrechtliche Verantwortlichkeit
 1
 Für die vermögensrechtliche Verantwortlichkeit gelten die Haftungsbestimmungen der Personalgesetzgebung des Kantons sinngemäss. Artikel 104b des
-Personalgesetzes vom 16. September 2004 (PG)2) findet keine Anwendung. *
+Personalgesetzes vom 16. September 2004 (PG)6) findet keine Anwendung. *
 2
 
 Der Gemeinderat erlässt die Verfügung über streitige Ansprüche gegen die
@@ -1491,8 +1491,8 @@ andere kantonale Stellen damit beauftragen.
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter kann die kantonalen Fachstellen für die Aufsichtstätigkeit beiziehen.
 
-1)
-2)
+5)
+6)
 
 BSG 155.21
 BSG 153.01
@@ -1564,7 +1564,7 @@ Art. 91a * 6. Rechtspflege
 1
 Gegen Verfügungen der zuständigen kantonalen Stelle in Aufsichtsverfahren
 kann beim Regierungsrat Beschwerde geführt werden. Das Verfahren richtet
-sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1).
+sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege7).
 
 1.9 … *
 Art. 92–94 *
@@ -1600,7 +1600,7 @@ Bürgerrecht
 1
 Das Gemeindebürgerrecht wird durch die kantonale Bürgerrechtsgesetzgebung geregelt.
 
-1)
+7)
 
 BSG 155.21
 
@@ -2184,9 +2184,9 @@ Einwohner oder einen Bruchteil davon zusätzlich
 4
 
 Die für die Berechnung der Stimmkraft massgebliche Einwohnerzahl wird
-nach den Artikeln 7 und 9 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)1) ermittelt. *
+nach den Artikeln 7 und 9 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)8) ermittelt. *
 
-1)
+8)
 
 BSG 631.1
 
@@ -2351,7 +2351,7 @@ von den Gemeinden übertragenen weiteren Aufgaben fest.
 
 Art. 156 * Rechtspflege
 1
-Gegen Verfügungen, Erlasse, Wahlen, Abstimmungen und weitere Beschlüsse der Organe einer Regionalkonferenz kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1) Beschwerde geführt werden.
+Gegen Verfügungen, Erlasse, Wahlen, Abstimmungen und weitere Beschlüsse der Organe einer Regionalkonferenz kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege9) Beschwerde geführt werden.
 Art. 157 * Haftung
 1
 Für Verbindlichkeiten der Regionalkonferenz haftet deren Vermögen. Die vermögensrechtliche Verantwortlichkeit richtet sich nach Artikel 84.
@@ -2379,7 +2379,7 @@ Die Artikel 85 ff. gelten sinngemäss.
 
 Art. 158a *
 1
-Die Artikel 31 und 32, 34, 36, 47 bis 49a sowie 80 bis 84 finden für die Regio nalkonferenzen sinngemäss Anwendung.
+Die Artikel 31 und 32, 34, 36, 47 bis 49a sowie 80 bis 84 finden für die Regionalkonferenzen sinngemäss Anwendung.
 
 2.9 Übergangs- und Schlussbestimmungen *
 Art. 159
@@ -2391,7 +2391,7 @@ dem Inkrafttreten dieses Gesetzes. *
 
 Für Gemeinden, die bei Inkrafttreten dieses Gesetzes bereits einen Bilanzfehlbetrag aufweisen, legt der Regierungsrat zusammen mit der betroffenen
 Gemeinde innerhalb eines Jahres einen verbindlichen Sanierungsplan fest.
-1)
+9)
 
 BSG 155.21
 
@@ -2445,21 +2445,21 @@ Folgende Erlasse werden geändert:
 3.
 4.
 
-1)
-2)
-3)
-4)
+10)
 
-Gesetz vom 5. Mai 1980 über die politischen Rechte 1)
-Volksschulgesetz vom 19. März 19922)
-Gesetz vom 16. November 1989 zur Reinhaltung der Luft 3)
+Gesetz vom 5. Mai 1980 über die politischen Rechte10)
+Volksschulgesetz vom 19. März 199211)
+Gesetz vom 16. November 1989 zur Reinhaltung der Luft12)
 Gesetz vom 9. September 1975 über die Erhaltung von WohnraumGesetz
-vom 9. September 1975 über die Erhaltung von Wohnraum4)
+vom 9. September 1975 über die Erhaltung von Wohnraum13)
 
 Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
 BSG 432.210
+12)
 BSG 823.1
+13)
 nicht mehr gültig; BAG 10–73
+11)
 
 47
 
@@ -2467,11 +2467,11 @@ nicht mehr gültig; BAG 10–73
 
 5.
 
-Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung5)
-Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK)6)
-Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen 7)
-Gesetz vom 17. April 1966 über die Vorführung von Filmen 8)
-Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)9)
+Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung14)
+Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK)15)
+Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen16)
+Gesetz vom 17. April 1966 über die Vorführung von Filmen17)
+Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)18)
 
 6.
 7.
@@ -2509,18 +2509,17 @@ Art. T1-1 *
 Die Änderung der Artikel 126 Absatz 1 und 2 sowie 129 Absatz 1 sind erst ab
 dem 1. Januar 2020 anwendbar.
 
-5)
-6)
-
-7)
-8)
-9)
+14)
 
 BSG 841.11
 Aufgehoben durch EinführungsG vom 27. 11. 2008 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG 841.31
+16)
 BSG 555.1
+17)
 Aufgehoben durch BAG 03–121
+18)
 BSG 107.1
+15)
 
 170.11
 
@@ -3516,6 +3515,7 @@ Beschluss
 08.12.2021
 08.12.2021
 08.12.2021
+05.09.2022
 
 170.11
 Inkrafttreten
@@ -3554,6 +3554,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
 
 Element
 Art. 4l Abs. 3
@@ -3591,6 +3592,7 @@ Art. 49i
 Art. 146 Abs. 1, b
 Titel T2
 Art. T2-1
+Art. 49f Abs. 3
 
 Änderung
 geändert
@@ -3628,6 +3630,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 22-062
@@ -3665,6 +3668,7 @@ BAG-Fundstelle
 22-062
 22-062
 22-062
+23-073
 
 170.11
 
@@ -3928,6 +3932,7 @@ Art. 49f
 Art. 49f Abs. 1
 Art. 49f Abs. 2
 Art. 49f Abs. 3
+Art. 49f Abs. 3
 Art. 49g
 Art. 49g
 Art. 49h
@@ -3937,7 +3942,6 @@ Art. 49h Abs. 2
 Titel 1.3a.2
 Art. 49i
 Art. 54 Abs. 1
-Art. 55 Abs. 1
 
 170.11
 Beschluss
@@ -3976,6 +3980,7 @@ Beschluss
 08.12.2021
 08.12.2021
 08.12.2021
+05.09.2022
 24.03.2010
 08.12.2021
 24.03.2010
@@ -3985,7 +3990,6 @@ Beschluss
 08.12.2021
 08.12.2021
 28.01.2009
-23.06.2004
 
 Inkrafttreten
 01.01.2007
@@ -4023,6 +4027,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
 01.11.2010
 01.01.2023
 01.11.2010
@@ -4032,7 +4037,6 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.09.2009
-01.05.2005
 
 Änderung
 geändert
@@ -4070,6 +4074,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -4078,7 +4083,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 geändert
 
 BAG-Fundstelle
@@ -4117,6 +4121,7 @@ BAG-Fundstelle
 22-062
 22-062
 22-062
+23-073
 10-75
 22-062
 10-75
@@ -4126,10 +4131,10 @@ BAG-Fundstelle
 22-062
 22-062
 09-64
-05-14
 
 170.11
 Element
+Art. 55 Abs. 1
 Art. 55 Abs. 2
 Art. 55 Abs. 3
 Art. 56 Abs. 3
@@ -4174,10 +4179,10 @@ Titel 1.9
 Art. 92
 Art. 93
 Art. 94
-Art. 95
 
 56
 Beschluss
+23.06.2004
 23.06.2004
 23.06.2004
 10.04.2008
@@ -4222,9 +4227,9 @@ Beschluss
 10.04.2008
 10.04.2008
 10.04.2008
-10.04.2008
 
 Inkrafttreten
+01.05.2005
 01.05.2005
 01.05.2005
 01.01.2009
@@ -4269,9 +4274,9 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
 
 Änderung
+geändert
 geändert
 aufgehoben
 geändert
@@ -4316,9 +4321,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+05-14
 05-14
 05-14
 08-109
@@ -4363,10 +4368,10 @@ BAG-Fundstelle
 08-109
 08-109
 08-109
-08-109
 
 57
 Element
+Art. 95
 Art. 96
 Art. 97
 Art. 98
@@ -4411,10 +4416,10 @@ Art. 144 Abs. 5
 Art. 145
 Art. 146
 Art. 146 Abs. 1, b
-Art. 146 Abs. 2
 
 170.11
 Beschluss
+10.04.2008
 10.04.2008
 10.04.2008
 10.04.2008
@@ -4459,9 +4464,9 @@ Beschluss
 17.06.2007
 17.06.2007
 08.12.2021
-24.03.2010
 
 Inkrafttreten
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -4506,7 +4511,6 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2023
-01.11.2010
 
 Änderung
 aufgehoben
@@ -4521,6 +4525,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -4553,9 +4558,9 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
 
 BAG-Fundstelle
+08-109
 08-109
 08-109
 08-109
@@ -4600,10 +4605,10 @@ BAG-Fundstelle
 07-103
 07-103
 22-062
-10-75
 
 170.11
 Element
+Art. 146 Abs. 2
 Art. 146 Abs. 3, d
 Art. 146 Abs. 4
 Art. 147
@@ -4644,6 +4649,7 @@ Art. T2-1
 Beschluss
 24.03.2010
 24.03.2010
+24.03.2010
 17.06.2007
 24.03.2010
 17.06.2007
@@ -4679,6 +4685,7 @@ Beschluss
 08.12.2021
 
 Inkrafttreten
+01.11.2010
 01.11.2010
 01.11.2010
 01.01.2008
@@ -4728,6 +4735,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -4753,6 +4761,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+10-75
 10-75
 10-75
 07-103
