@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordonnance du 26 octobre 2016 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20231015/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20231015-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système de recherches informatisées de police
 
 (Ordonnance RIPOL)
 
-du 26 octobre 2016 (État le 15 octobre 2023)
+du 26 octobre 2016 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -35,21 +35,21 @@ La présente ordonnance règle, pour le système de recherches informatisées de
 - d. la communication des données;
 - e. la structure et le contenu de la banque de données;
 - f. le genre de signalements et leur diffusion;
-- g. la protection des données et la sécurité informatique;
+- g. la protection des données et la sécurité de l’information[^2];
 - h. l’utilisation des données du RIPOL à des fins de statistique et de planification.
 
 ###### Art. 2 Autorité responsable
 
 <sup>1</sup>
 
-L’Office fédéral de la police (fedpol) est l’organe fédéral responsable du RIPOL. Il assume les tâches suivantes:[^2]
+L’Office fédéral de la police (fedpol) est l’organe fédéral responsable du RIPOL. Il assume les tâches suivantes:[^3]
 
-- a. il est responsable de l’utilisation et du traitement licite des données du système et en garantit la sécurité informatique;
+- a. il est responsable de l’utilisation et du traitement licite des données du système et en garantit la sécurité de l’information;
 - b. il coordonne ses activités avec les autorités qui participent au RIPOL;
 - c. il traite les demandes de renseignement;
 - d. il délivre aux utilisateurs les autorisations nécessaires à l’emploi du système;
 - e. il veille à ce que la présente ordonnance et les instructions qui en découlent soient respectées;
-- f.[^3] il édicte un règlement sur le traitement des données, au sens de l’art. 6 de l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^4].
+- f.[^4] il édicte un règlement sur le traitement des données, au sens de l’art. 6 de l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^5].
 
 <sup>2</sup> Les autorités concernées sont responsables du traitement, au sein du RIPOL, des données qui relèvent de leur domaine. Elles sont en particulier responsables de l’exactitude des données qu’elles annoncent ou introduisent.
 
@@ -76,29 +76,29 @@ Dans RIPOL, les champs de données indiqués ci-dessous ont pour contenu:
 Les autorités suivantes peuvent annoncer à fedpol des signalements en vue de leur introduction dans le RIPOL:
 
 - a. le Ministère public de la Confédération, aux fins énoncées à l’art. 15, al. 1, let. a, LSIP;
-- b.[^5] le domaine de direction Entraide judiciaire internationale de l’Office fédéral de la justice, aux fins énoncées à l’art. 15, al. 1, let. a et i, LSIP;
-- c.[^6] le Secrétariat d’État aux migrations, aux fins énoncées à l’art. 15, al. 1, let. e, f et i, LSIP;
-- d.[^7] la Direction générale des douanes, aux fins énoncées à l’art. 15, al. 1, let. a et i, LSIP;
+- b.[^6] le domaine de direction Entraide judiciaire internationale de l’Office fédéral de la justice, aux fins énoncées à l’art. 15, al. 1, let. a et i, LSIP;
+- c.[^7] le Secrétariat d’État aux migrations, aux fins énoncées à l’art. 15, al. 1, let. e, f et i, LSIP;
+- d.[^8] la Direction générale des douanes, aux fins énoncées à l’art. 15, al. 1, let. a et i, LSIP;
 - e. les autorités de la justice militaire, aux fins énoncées à l’art. 15, al. 1, let. a, LSIP;
 - f. les autorités cantonales de police, aux fins énoncées à l’art. 15, al. 1, LSIP;
-- g.[^8] la Commission fédérale des maisons de jeu, aux fins énoncées à l’art. 15, al. 1, let. a et i, LSIP;
-- h.[^9] l’autorité centrale chargée de la lutte contre les enlèvements internationaux d’enfants selon la Convention du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^10] de l’Office fédéral de la justice, pour accomplir les tâches prévues à l’art. 15, al. 1, let. a, c, d et l, LSIP;
-- i.[^11] les offices de la circulation routière, aux fins énoncées à l’art. 15, al. 1, let. g et h, LSIP;
-- j.[^12] les autorités chargées de l’exécution des peines et mesures, aux fins énoncées à l’art. 15, al. 1, let. c, d et l, LSIP;
-- k.[^13] le Service de renseignement de la Confédération (SRC), aux fins énoncées à l’art. 15, al. 1, let. k, LSIP;
-- l. l’organe fédéral chargé de l’exécution du service civil[^14], en ce qui concerne les signalements de personnes, aux fins énoncées à l’art. 15, al. 1, let. a, LSIP;
-- m.[^15] …
-- n.[^16] fedpol en qualité d’autorité pénale administrative, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP.
+- g.[^9] la Commission fédérale des maisons de jeu, aux fins énoncées à l’art. 15, al. 1, let. a et i, LSIP;
+- h.[^10] l’autorité centrale chargée de la lutte contre les enlèvements internationaux d’enfants selon la Convention du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^11] de l’Office fédéral de la justice, pour accomplir les tâches prévues à l’art. 15, al. 1, let. a, c, d et l, LSIP;
+- i.[^12] les offices de la circulation routière, aux fins énoncées à l’art. 15, al. 1, let. g et h, LSIP;
+- j.[^13] les autorités chargées de l’exécution des peines et mesures, aux fins énoncées à l’art. 15, al. 1, let. c, d et l, LSIP;
+- k.[^14] le Service de renseignement de la Confédération (SRC), aux fins énoncées à l’art. 15, al. 1, let. k, LSIP;
+- l. l’organe fédéral chargé de l’exécution du service civil[^15], en ce qui concerne les signalements de personnes, aux fins énoncées à l’art. 15, al. 1, let. a, LSIP;
+- m.[^16] …
+- n.[^17] fedpol en qualité d’autorité pénale administrative, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP.
 
 <sup>2</sup>
 
 Dans le cadre de leurs tâches légales, les autorités suivantes qui participent au RIPOL peuvent également introduire directement des signalements dans le système:
 
 - a. fedpol, à des fins de lutte contre le crime organisé, dans le cadre des mesures d’éloignement concernant les étrangers qui menacent la sécurité intérieure ou extérieure de la Suisse et, sur demande d’une autorité étrangère, fédérale ou cantonale, aux fins énoncées à l’art. 15, al. 1, LSIP;
-- a<sup>bis</sup>.[^17] fedpol en qualité d’autorité pénale administrative, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP;
+- a<sup>bis</sup>.[^18] fedpol en qualité d’autorité pénale administrative, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP;
 - b. les autorités cantonales de police conformément à l’art. 15, al. 1, LSIP;
 - c. les offices de la circulation routière pour les plaques d’immatriculation;
-- d.[^18] …
+- d.[^19] …
 
 ###### Art. 5 Obligation de renseigner incombant aux offices de l’état civil
 
@@ -110,36 +110,36 @@ Les offices de l’état civil sont tenus de fournir à fedpol et aux autorités
 
 <sup>1</sup>
 
-Dans l’accomplissement de leurs tâches légales, les autorités suivantes peuvent consulter des données directement en ligne:[^19]
+Dans l’accomplissement de leurs tâches légales, les autorités suivantes peuvent consulter des données directement en ligne:[^20]
 
-- a.[^20] le Ministère public de la Confédération, l’Office fédéral de la douane et de la sécurité des frontières, de même que les autorités cantonales de police, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
-- a<sup>bis</sup>.[^21]
+- a.[^21] le Ministère public de la Confédération, l’Office fédéral de la douane et de la sécurité des frontières, de même que les autorités cantonales de police, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
+- a<sup>bis</sup>.[^22]
   fedpol:
   - 1. en qualité d’autorité pénale administrative, en ce qui concerne les signalements de personnes et d’infractions non élucidées,
-  - 2. en ce qui concerne les signalements de personnes et de documents d’identité, afin de traiter les demandes d’autorisation d’acquisition et d’autorisation exceptionnelle relatives à des précurseurs de substances explosibles, de vérifier ces autorisations et de traiter les signalements d’événements suspects en vertu de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^22];
+  - 2. en ce qui concerne les signalements de personnes et de documents d’identité, afin de traiter les demandes d’autorisation d’acquisition et d’autorisation exceptionnelle relatives à des précurseurs de substances explosibles, de vérifier ces autorisations et de traiter les signalements d’événements suspects en vertu de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^23];
 - b. les représentations suisses à l’étranger assumant des tâches consulaires, en ce qui concerne les signalements de personnes et de documents d’identité;
 - c. l’Office fédéral de la justice, le Service des recours du Département fédéral de justice et police (DFJP) et les autorités de la justice militaire, en ce qui concerne les signalements de personnes et de documents d’identité;
 - d. le Secrétariat d’État aux migrations, en ce qui concerne les signalements de personnes et de documents d’identité;
 - e. le Secrétariat d’État à l’économie (SECO), les autorités cantonales et communales compétentes en matière d’emploi ainsi que les autorités cantonales et communales qui assument des tâches relevant du droit des étrangers, en ce qui concerne les signalements de documents d’identité et d’étrangers;
-- f.[^23] les offices de la circulation routière et de la navigation, en ce qui concerne les signalements de véhicules, d’objets et de documents d’identité;
+- f.[^24] les offices de la circulation routière et de la navigation, en ce qui concerne les signalements de véhicules, d’objets et de documents d’identité;
 - g. le Secrétariat général d’Interpol et les bureaux nationaux d’Interpol, en ce qui concerne les signalements de véhicules, d’objets et de documents d’identité, à l’exclusion des données se rapportant à des personnes;
-- h. les autorités fédérales qui effectuent les contrôles de sécurité relatifs aux personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^24], en ce qui concerne les signalements de personnes et de documents d’identité;
-- i. les autorités d’établissement selon la loi du 22 juin 2001 sur les documents d’identité[^25], en ce qui concerne les signalements de personnes et de documents d’identité afin de déterminer d’éventuels motifs de refus;
-- j.[^26] le SRC, en ce qui concerne les signalements de personnes et les infractions non élucidées pour la recherche du lieu de séjour de personnes et la recherche de véhicules, ainsi qu’à des fins de surveillance discrète, de contrôles d’investigation ou de contrôle ciblé de personnes et de véhicules pour éviter les menaces envers la sécurité publique, en vertu de la loi fédérale du 25 septembre 2015 sur le renseignement[^27];
+- h. les autorités fédérales qui effectuent les contrôles de sécurité relatifs aux personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^25], en ce qui concerne les signalements de personnes et de documents d’identité;
+- i. les autorités d’établissement selon la loi du 22 juin 2001 sur les documents d’identité[^26], en ce qui concerne les signalements de personnes et de documents d’identité afin de déterminer d’éventuels motifs de refus;
+- j.[^27] le SRC, en ce qui concerne les signalements de personnes et les infractions non élucidées pour la recherche du lieu de séjour de personnes et la recherche de véhicules, ainsi qu’à des fins de surveillance discrète, de contrôles d’investigation ou de contrôle ciblé de personnes et de véhicules pour éviter les menaces envers la sécurité publique, en vertu de la loi fédérale du 25 septembre 2015 sur le renseignement[^28];
 - k. les autorités chargées de l’exécution des peines et mesures, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
-- l. l’organe fédéral chargé de l’exécution du service civil[^28], en ce qui concerne les signalements de personnes;
+- l. l’organe fédéral chargé de l’exécution du service civil[^29], en ce qui concerne les signalements de personnes;
 - m. la Commission fédérale des maisons de jeu, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
 - n. l’Office central d’encaissement de l’Administration des finances, en ce qui concerne les signalements de personnes et de documents d’identité afin d’évaluer l’impossibilité de recouvrer les créances et les actes de défaut de biens;
 - o. la sécurité militaire (Séc mil), en ce qui concerne des infractions non élucidées lors de l’exécution d’activités de police criminelle et de contrôles routiers.
 - p. la Direction consulaire, en ce qui concerne les signalements de personnes;
 - q. Swissmedic, Division pénale, en ce qui concerne les signalements de personnes et de documents d’identité;
-- r.[^29] les autorités chargées de l’exécution des expulsions au sens des art. 66*a* ou 66*a*<sup>bis</sup> du code pénal[^30] ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927[^31], en ce qui concerne les signalements de personnes;
-- s.[^32] le Protocole du DFAE, en ce qui concerne les signalements de personnes;
-- t.[^33] la Mission permanente de la Suisse auprès de l’Office des Nations Unies et des autres organisations internationales à Genève, en ce qui concerne les signalements de personnes;
-- u.[^34] la police des transports, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
-- v.[^35] l’Office fédéral de l’aviation civile (OFAC), en ce qui concerne les signalements de véhicules et d’objets;
-- w.[^36] le SECO, l’Office central des armes de fedpol et les offices cantonaux des armes, en ce qui concerne les signalements d’objets et de personnes;
-- x.[^37] les autorités cantonales compétentes en matière de naturalisation et de migration, en ce qui concerne les signalements de personnes.
+- r.[^30] les autorités chargées de l’exécution des expulsions au sens des art. 66*a* ou 66*a*<sup>bis</sup> du code pénal[^31] ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927[^32], en ce qui concerne les signalements de personnes;
+- s.[^33] le Protocole du DFAE, en ce qui concerne les signalements de personnes;
+- t.[^34] la Mission permanente de la Suisse auprès de l’Office des Nations Unies et des autres organisations internationales à Genève, en ce qui concerne les signalements de personnes;
+- u.[^35] la police des transports, en ce qui concerne les signalements de personnes et d’infractions non élucidées;
+- v.[^36] l’Office fédéral de l’aviation civile (OFAC), en ce qui concerne les signalements de véhicules et d’objets;
+- w.[^37] le SECO, l’Office central des armes de fedpol et les offices cantonaux des armes, en ce qui concerne les signalements d’objets et de personnes;
+- x.[^38] les autorités cantonales compétentes en matière de naturalisation et de migration, en ce qui concerne les signalements de personnes.
 
 <sup>2</sup> Si l’autorité procédant à une interrogation obtient un résultat positif, elle obtient toutes les informations qui sont en rapport avec la personne ou les infractions non élucidées.
 
@@ -157,18 +157,18 @@ Dans l’accomplissement de leurs tâches légales, les autorités suivantes peu
 
 Les mises en garde suivantes sont applicables à tous les signalements:
 
-- a.[^38] T pour individu impliqué dans des activités terroristes;
+- a.[^39] T pour individu impliqué dans des activités terroristes;
 - b. W pour individu armé;
 - c. G pour individu violent;
 - d. N pour substance dangereuse;
 - e. B pour trafiquant de stupéfiants;
-- f.[^39] F pour risque de fuite ou fuite avérée;
+- f.[^40] F pour risque de fuite ou fuite avérée;
 - g. S pour risque de suicide;
 - h. L pour maladie mortelle;
 - i. A pour besoin de médicaments;
 - j. R pour rayonnement ionisant (radioactivité);
 - k. > pour prudence;
-- l.[^40] X pour menace pour la santé publique.
+- l.[^41] X pour menace pour la santé publique.
 
 <sup>2</sup>
 
@@ -181,7 +181,7 @@ Les indicateurs suivants sont applicables à tous les signalements:
 - e. X pour décision non notifiée;
 - f. Y pour conversion des arrêts ou amende;
 - g. Q pour délit poursuivi sur plainte;
-- h.[^41] Z pour personne disparue, à protéger, malade, sous curatelle de portée générale, toxicomane, tombée dans la déchéance ou recherchée pour d’autres motifs d’ordre civil;
+- h.[^42] Z pour personne disparue, à protéger, malade, sous curatelle de portée générale, toxicomane, tombée dans la déchéance ou recherchée pour d’autres motifs d’ordre civil;
 - i. § pour annonce par téléphonie ou télécopie.
 - j. D pour téléphoner immédiatement au bureau SIRENE
 
@@ -203,9 +203,9 @@ Ces données peuvent être remises aux autorités suivantes en vue de l’accomp
 
 <sup>3</sup> Fedpol, l’Office fédéral de la douane et de la sécurité des frontières et les autorités cantonales de police peuvent, dans les cas d’espèce, communiquer par écrit ou oralement des données figurant dans le RIPOL aux autorités mentionnées à l’art. 6, dans la mesure où celles-ci en ont besoin pour accomplir leurs tâches légales.
 
-<sup>4</sup> Fedpol peut, sur demande, communiquer par écrit ou oralement des données figurant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la coopération en matière de lutte contre la criminalité internationale dans les domaines de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^42].
+<sup>4</sup> Fedpol peut, sur demande, communiquer par écrit ou oralement des données figurant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la coopération en matière de lutte contre la criminalité internationale dans les domaines de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^43].
 
-<sup>5</sup> La communication de données doit être assortie d’une remarque précisant que les renseignements doivent être traités de manière interne conformément à l’ordonnance du 4 juillet 2007 concernant la protection des informations de la Confédération[^43] et qu’ils ne peuvent être transmis à d’autres intéressés.
+<sup>5</sup> La communication de données doit être assortie d’une remarque précisant que les renseignements doivent être traités de manière interne conformément à l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^44] et qu’ils ne peuvent être transmis à d’autres intéressés.[^45]
 
 ###### Art. 10 RIPOL-Offline
 
@@ -220,12 +220,12 @@ Ces données peuvent être remises aux autorités suivantes en vue de l’accomp
 Le RIPOL permet de consulter des données des systèmes d’information suivants:
 
 - a. le système d’information central sur la migration (SYMIC);
-- b.[^44] le sous-système SIAC-Véhicules du système d’information relatif à l’admission à la circulation (SIAC-Véhicules);
-- c.[^45] le sous-système SIAC-Personnes du système d’information relatif à l’admission à la circulation (SIAC-Personnes);
+- b.[^46] le sous-système SIAC-Véhicules du système d’information relatif à l’admission à la circulation (SIAC-Véhicules);
+- c.[^47] le sous-système SIAC-Personnes du système d’information relatif à l’admission à la circulation (SIAC-Personnes);
 - d. la banque de données Automated Search Facility d’Interpol (ASF);
 - e. la partie nationale du Système d’information Schengen (N-SIS);
 - f. le système d’information relatif aux documents d’identité (ISA);
-- g.[^46] …
+- g.[^48] …
 - h. le système électronique d’information HOOGAN (HOOGAN);
 - i. le registre informatisé de l’état civil (Infostar).
 
@@ -234,35 +234,35 @@ Le RIPOL permet de consulter des données des systèmes d’information suivants
 Le RIPOL peut au surplus échanger électroniquement des données avec les systèmes d’information suivants:
 
 - a. SYMIC;
-- b.[^47] SIAC-Véhicules;
-- c.[^48] SIAC-Personnes;
+- b.[^49] SIAC-Véhicules;
+- c.[^50] SIAC-Personnes;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
-- g.[^49] …
+- g.[^51] …
 - h. Infostar;
 - i. le système d’informations eVERA du Département fédéral des affaires étrangères;
 - j. les systèmes d’information de police ainsi que des offices de la circulation et de la navigation;
-- k.[^50] le système d’information Ordipro du DFAE;
-- l.[^51] le système automatique d’identification des empreintes digitales (AFIS).
+- k.[^52] le système d’information Ordipro du DFAE;
+- l.[^53] le système automatique d’identification des empreintes digitales (AFIS).
 
 ###### Art. 12 Signalements
 
 Fedpol règle dans son règlement de traitement les sortes de signalements ainsi que leur vérification et leur mode de diffusion.
 
-# Section 5 Protection des données et sécurité informatique
+# Section 5 Protection des données et sécurité de l’information
 
 ###### Art. 13 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes concernées, notamment le droit à la consultation, à la rectification et à la destruction de données, sont régis par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^52].[^53]
+<sup>1</sup> Les droits des personnes concernées, notamment le droit à la consultation, à la rectification et à la destruction de données, sont régis par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^54].[^55]
 
-<sup>1bis</sup> Les demandes de renseignement sur l’existence d’un signalement en vue d’une arrestation d’une personne concernée aux fins d’extradition sont régies par l’article 8*a* de la LSIP[^54].[^55]
+<sup>1bis</sup> Les demandes de renseignement sur l’existence d’un signalement en vue d’une arrestation d’une personne concernée aux fins d’extradition sont régies par l’article 8*a* de la LSIP[^56].[^57]
 
-<sup>2</sup> Pour faire valoir ses droits, la personne concernée doit présenter une demande à fedpol ou à une autorité cantonale de police dans la forme prévue à l’art. 16 OPDo[^56].[^57] Si la requête concerne également des renseignements sur des inscriptions émanant d’une autorité étrangère, elle doit contenir un accord de consultation de l’autorité étrangère concernée.
+<sup>2</sup> Pour faire valoir ses droits, la personne concernée doit présenter une demande à fedpol ou à une autorité cantonale de police dans la forme prévue à l’art. 16 OPDo[^58].[^59] Si la requête concerne également des renseignements sur des inscriptions émanant d’une autorité étrangère, elle doit contenir un accord de consultation de l’autorité étrangère concernée.
 
 <sup>3</sup> Les autorités de la Confédération et des cantons statuent après avoir consulté l’autorité qui a inscrit ou fait inscrire les données et notifient leur décision en indiquant les voies de recours. Elles informent fedpol de leur décision.
 
-###### Art. 14 Sécurité informatique
+###### Art. 14 Sécurité de l’information
 
 <sup>1</sup> La transmission de données aux représentations suisses à l’étranger assumant des tâches consulaires ainsi qu’aux bureaux nationaux d’Interpol se fait sous forme chiffrée.
 
@@ -270,8 +270,8 @@ Fedpol règle dans son règlement de traitement les sortes de signalements ainsi
 
 La sécurité des données est régie par:
 
-- a.[^58] l’OPDo[^59];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^60].[^61]
+- a.[^60] l’OPDo[^61];
+- b.[^62] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^63].[^64]
 
 <sup>3</sup> Les autorités concernées adoptent, dans leur domaine, les mesures organisationnelles et techniques qui s’imposent conformément aux dispositions légales sur la protection des données.
 
@@ -279,9 +279,9 @@ La sécurité des données est régie par:
 
 ###### Art. 15 Journalisation
 
-<sup>1</sup> Les utilisateurs qui enregistrent ou modifient des données dans le RIPOL font en permanence l’objet d’un procès-verbal. Celui-ci doit être conservé pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^62]
+<sup>1</sup> Les utilisateurs qui enregistrent ou modifient des données dans le RIPOL font en permanence l’objet d’un procès-verbal. Celui-ci doit être conservé pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^65]
 
-<sup>2</sup> Les consultations relatives aux personnes et aux lésés font en permanence l’objet d’un procès-verbal de journalisation. Celui-ci est conservé durant un an, séparément du système dans lequel les données personnelles sont traitées.[^63]
+<sup>2</sup> Les consultations relatives aux personnes et aux lésés font en permanence l’objet d’un procès-verbal de journalisation. Celui-ci est conservé durant un an, séparément du système dans lequel les données personnelles sont traitées.[^66]
 
 ###### Art. 16 Durée de conservation
 
@@ -295,7 +295,7 @@ Les dispositions suivantes s’appliquent aux signalements de personnes:
 - b. les données relatives aux mesures d’éloignement et aux mesures de contrainte prises à l’égard d’étrangers, visées à l’art. 15, al. 1, let. d, LSIP, sont conservées jusqu’à l’expiration de la mesure, mais au plus tard jusqu’au 100<sup>e</sup> anniversaire de l’étranger concerné;
 - c. les données relatives aux avis de disparition sont conservées jusqu’à l’expiration de leur validité, mais au plus tard jusqu’au 100<sup>e</sup> anniversaire de la personne disparue;
 - d. les données relatives aux enfants présentant des risques élevés d’enlèvement ou à des personnes susceptibles de commettre un tel enlèvement sont conservées tout au plus un an après qu’elles ont été introduites;
-- e.[^64] les données relatives aux personnes à protéger adultes qui sont capables de discernement sont conservées jusqu’à l’expiration de leur validité, mais au plus tard jusqu’au 100<sup>e</sup> anniversaire de la personne concernée.
+- e.[^67] les données relatives aux personnes à protéger adultes qui sont capables de discernement sont conservées jusqu’à l’expiration de leur validité, mais au plus tard jusqu’au 100<sup>e</sup> anniversaire de la personne concernée.
 
 <sup>3</sup>
 
@@ -589,75 +589,78 @@ Annexe 2
 
 I
 
-L’ordonnance RIPOL du 15 octobre 2008[^65] est abrogée.
+L’ordonnance RIPOL du 15 octobre 2008[^68] est abrogée.
 
 II
 
-… [^66]
+… [^69]
 
 [^1]: RS 361
-[^2]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^2]: Nouvelle expression selon l’annexe 2 ch. II 18 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735). Il a été tenu compte de cette mod. dans tout le texte.
 [^3]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^4]: RS 235.11
-[^5]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^5]: RS 235.11
 [^6]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^10]: RS 0.211.230.02
-[^11]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^11]: RS 0.211.230.02
 [^12]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^14]: Depuis le 1er janv. 2019: Office fédéral du service civil.
-[^15]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Abrogée par le ch. I de l’O du 19 oct. 2022, avec effet au 22 nov. 2022 (RO 2022 649).
-[^16]: Introduite par l’annexe 2 ch. 6 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^15]: Depuis le 1er janv. 2019: Office fédéral du service civil.
+[^16]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Abrogée par le ch. I de l’O du 19 oct. 2022, avec effet au 22 nov. 2022 (RO 2022 649).
 [^17]: Introduite par l’annexe 2 ch. 6 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^18]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Abrogée par le ch. I de l’O du 19 oct. 2022, avec effet au 22 nov. 2022 (RO 2022 649).
-[^19]: Nouvelle teneur selon le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^20]: Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^21]: Introduite par l’annexe 2 ch. 6 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^22]: RS 941.42
-[^23]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^24]: RS 120
-[^25]: RS 143.1
-[^26]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^27]: RS 121
-[^28]: Depuis le 1er janv. 2019: Office fédéral du service civil.
-[^29]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^30]: RS 311.0
-[^31]: RS 321.0
-[^32]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
+[^18]: Introduite par l’annexe 2 ch. 6 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^19]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Abrogée par le ch. I de l’O du 19 oct. 2022, avec effet au 22 nov. 2022 (RO 2022 649).
+[^20]: Nouvelle teneur selon le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^21]: Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^22]: Introduite par l’annexe 2 ch. 6 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^23]: RS 941.42
+[^24]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^25]: RS 120
+[^26]: RS 143.1
+[^27]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^28]: RS 121
+[^29]: Depuis le 1er janv. 2019: Office fédéral du service civil.
+[^30]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^31]: RS 311.0
+[^32]: RS 321.0
 [^33]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
-[^34]: Introduite par le ch. I 10 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
-[^35]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649, 675).
+[^34]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
+[^35]: Introduite par le ch. I 10 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^36]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649, 675).
 [^37]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649, 675).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^38]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649, 675).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^40]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^42]: RS 0.362.2
-[^43]: RS 510.411
-[^44]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^45]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^46]: Abrogée par l’annexe ch. 2 de l’O du 15 sept. 2023, avec effet au 15 oct. 2023 (RO 2023 552).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^41]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^43]: RS 0.362.2
+[^44]: RS 128.1
+[^45]: Nouvelle teneur selon l’annexe 2 ch. II 18 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^46]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
 [^47]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^48]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^49]: Abrogée par l’annexe ch. 2 de l’O du 15 sept. 2023, avec effet au 15 oct. 2023 (RO 2023 552).
-[^50]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
-[^51]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^52]: RS 235.1
-[^53]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^54]: RS 361
-[^55]: Introduit par l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^56]: RS 235.11
-[^57]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^58]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^59]: RS 235.11
-[^60]: RS 120.73
-[^61]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^62]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^63]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^64]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^65]: [RO 2008 5013; 2009 6937 annexe 4 ch. II 15; 2014 3789 ch. I 4]
-[^66]: La mod. peut être consultée au RO 2016 3931.
+[^48]: Abrogée par l’annexe ch. 2 de l’O du 15 sept. 2023, avec effet au 15 oct. 2023 (RO 2023 552).
+[^49]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^50]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^51]: Abrogée par l’annexe ch. 2 de l’O du 15 sept. 2023, avec effet au 15 oct. 2023 (RO 2023 552).
+[^52]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
+[^53]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^54]: RS 235.1
+[^55]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^56]: RS 361
+[^57]: Introduit par l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^58]: RS 235.11
+[^59]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^60]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^61]: RS 235.11
+[^62]: Nouvelle teneur selon l’annexe 2 ch. II 18 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^63]: RS 128.1
+[^64]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^65]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^66]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^67]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^68]: [RO 2008 5013; 2009 6937 annexe 4 ch. II 15; 2014 3789 ch. I 4]
+[^69]: La mod. peut être consultée au RO 2016 3931.
