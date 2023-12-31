@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.11"
 title: "Arrêté sur le fonctionnement de la commission cantonale de la responsabilité des collectivités publiques (CORESP) et la rémunération de ses membres"
 lang: "fr"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/210310/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33639"
 format: "pdf"
 ---
@@ -20,11 +20,11 @@ responsabilité des collectivités publiques (CORESP) et la
 rémunération de ses membres
 
 État au
-1er octobre 2021
+1er janvier 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la responsabilité des collectivités publiques et de leurs agents (Loi
-sur la responsabilité) (LResp), du 29 septembre 2020 ;
+sur la responsabilité) (LResp), du 29 septembre 20201) ;
 sur la proposition du conseiller d'État, chef du Département de l’économie, de la
 sécurité et de la culture,
 arrête :
@@ -32,10 +32,10 @@ arrête :
 Rémunération
 Généralités
 
-Article premier 1La rémunération des membres de la commission cantonale
-de la responsabilité des collectivités publiques (CORESP) est fixée à 120 francs
-par heure pour les audiences ainsi que les travaux effectués par voie de
-circulation.
+Article premier2) 1La rémunération des membres non magistrats de la
+commission cantonale de la responsabilité des collectivités publiques
+(CORESP) est fixée à 180 francs par heure pour les audiences ainsi que les
+travaux effectués par voie de circulation.
 2
 
 Ce montant couvre de manière forfaitaire le temps passé à la préparation des
@@ -43,7 +43,7 @@ audiences.
 3
 
 Pour les travaux effectués par voie de circulation, la rémunération ne peut
-excéder un maximum de 240 francs par dossier.
+excéder un maximum de 4 heures par dossier.
 4
 
 Les membres de la commission ont droit à des indemnités de subsistance, de
@@ -53,14 +53,14 @@ applicable par analogie.
 Rémunération
 présidence
 
-Art. 2 1La présidente ou le président ainsi que sa ou son suppléant-e, qui sont
+Art. 23) 1La présidente ou le président ainsi que sa ou son suppléant-e, qui sont
 magistrat-e-s, peuvent prétendre à une rémunération uniquement pour les
 travaux effectués après 17h00 ou pendant le week-end.
 2
 
 Le cas échéant, elles ou ils perçoivent pour les audiences, travaux de rédaction,
 étude de dossiers ou recherches juridiques effectués après 17h00 ou pendant
-le week-end, le montant prévu à l’article premier, alinéa 1.
+le week-end, un montant de 120 francs par heure.
 Rémunération
 Art. 3 1En sus d’une ou d’un secrétaire, la présidence peut faire appel à une
 greffière rédactrice
@@ -75,15 +75,18 @@ décisions ou d’actes d’instruction.
 La greffière rédactrice ou le greffier rédacteur qui est fonctionnaire du Canton
 de Neuchâtel et soumis au contrôle de son temps de travail ne peut imputer le
 temps consacré à la commission sur celui-ci.
-3
-
-En conséquence, elle ou il reçoit une rémunération de 56 francs par heure.
-
 FO 2021 No 39
+1) RSN 150.10
+2) Teneur selon A du 10 janvier 2024 (FO 2024 N° 2) avec effet au 1 er janvier 2024
+3) Teneur selon A du 10 janvier 2024 (FO 2024 N° 2) avec effet au 1 er janvier 2024
 
 1
 
 150.11
+3
+
+En conséquence, elle ou il reçoit une rémunération de 56 francs par heure.
+
 Rémunération
 secrétariat
 
