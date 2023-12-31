@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2022-09-01"
-source: "https://zh.odat.ch/cc/700.21-118.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/700.21-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -86,7 +86,7 @@ Künstliche Beleuchtung und Belüftung in Arbeitsräumen sind insbesondere zulä
 
 - a. hiefür eine zwingende Notwendigkeit besteht;
 - b. die Arbeit nicht an einem festen Sitz- oder Standort, überwiegend in Kontakt mit Publikum und in einem Raum mit den folgenden Mindestflächen verrichtet wird: <sup>100</sup> m² bei vorwiegendem Aufenthalt des Personals,<sup>50</sup> m² in allen anderen Fällen;
-- c. ein Verbot wegen besonderer örtlicher Verhältnisse (z. B. Fussgängerpassagen) oder besonderer Zweckbestimmung (z. B. Theater) sinnwidrig wäre.
+- c. ein Verbot wegen besonderer örtlicher Verhältnisse (z.B. Fussgängerpassagen) oder besonderer Zweckbestimmung (z.B. Theater) sinnwidrig wäre.
 
 ###### § 9 Ausrüstungen – A. Wohnungen – I. Allgemein
 
@@ -223,7 +223,7 @@ Die für die Kontrolle einer Anlage zuständige Behörde ist auch für die Behan
 - a. sorgt für die Durchführung von Radonmessungen nach Art. 164 Abs. 1–3 Strahlenschutzverordnung vom 26. April 2017 (StSV)[^29],
 - b. ordnet Radonsanierungen nach Art. 166 Abs. 2 und 3 StSV[^29] an.
 
-<sup>2</sup> Das Amt für Wirtschaft und Arbeit (AWA) ist zuständig bei Industrie- und Gewerbebetrieben, die dem Arbeitsgesetz vom 13. März 1964[^30] unterstehen. Das AWEL unterstützt das AWA beim Vollzug.
+<sup>2</sup> Das Amt für Wirtschaft (AWI)[^30] ist zuständig bei Industrie- und Gewerbebetrieben, die dem Arbeitsgesetz vom 13. März 1964[^31] unterstehen. Das AWEL unterstützt das AWI[^30] beim Vollzug.
 
 ###### § 19f[^17] B. Kosten
 
@@ -251,9 +251,9 @@ Zugängliche überhöhte Stellen, wie Terrassen, Balkone, Laubengänge, brüstun
 
 <sup>2</sup> Für die Durchführung der Feuerungskontrolle ist die eidgenössische Berufsprüfung als Feuerungskontrolleur erforderlich. Die Baudirektion kann in besonderen Fällen Ausnahmen gewähren.[^10]
 
-<sup>3</sup> Die Feuerungen werden überdies vom Kaminfeger bei jeder Kaminreinigung auf Russ- und Rauchbildung visuell überprüft.[^31]
+<sup>3</sup> Die Feuerungen werden überdies vom Kaminfeger bei jeder Kaminreinigung auf Russ- und Rauchbildung visuell überprüft.[^32]
 
-###### § 22a[^32] Heizkessel mit fossilen Brennstoffen
+###### § 22a[^33] Heizkessel mit fossilen Brennstoffen
 
 <sup>1</sup> Wird bei einer Neubaute ein mit fossilen Brennstoffen betriebener Heizkessel eingebaut, der eine Absicherungstemperatur unter 110 °C aufweist, muss der Kessel die Kondensationswärme ausnützen.
 
@@ -269,20 +269,20 @@ Zugängliche überhöhte Stellen, wie Terrassen, Balkone, Laubengänge, brüstun
 
 Grossfeuerungsanlagen für flüssige und gasförmige Brennstoffe müssen mindestens mit einem Mengenzähler für die Erfassung des gesamten Brennstoffverbrauchs ausgerüstet sein.
 
-###### § 24a[^33]
+###### § 24a[^34]
 
-###### § 25[^34]
+###### § 25[^35]
 
 ###### § 26[^23] Brauchwarmwasser
 
 <sup>1</sup> Die Temperatur des Brauchwarmwassers darf 60 °C nicht übersteigen, ausser wenn höhere Werte aus betrieblichen Gründen unerlässlich sind.
 
-<sup>2</sup> Beim Neubau oder beim vollständigen Ersatz einer Anlage zur Versorgung von Wohnbauten mit Brauchwarmwasser darf das Wasser nur dann direkt-elektrisch erwärmt werden, wenn es[^32]
+<sup>2</sup> Beim Neubau oder beim vollständigen Ersatz einer Anlage zur Versorgung von Wohnbauten mit Brauchwarmwasser darf das Wasser nur dann direkt-elektrisch erwärmt werden, wenn es[^33]
 
 - a. während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird oder
 - b. zu einem wesentlichen Anteil mittels erneuerbarer Energie oder nicht anders nutzbarer Abwärme erwärmt oder vorgewärmt wird.
 
-###### § 27[^35]
+###### § 27[^36]
 
 ###### § 28[^23] Überprüfungsgrundlagen
 
@@ -309,7 +309,7 @@ Grossfeuerungsanlagen für flüssige und gasförmige Brennstoffe müssen mindest
 | bis | 10 000 m<sup>3</sup>/h | 6 m/s, |
 | über | 10 000 m<sup>3</sup>/h | 7 m/s. |
 
-Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter Energieverbrauch auftritt, ebenso bei weniger als 1000 Jahresbetriebsstunden und wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.[^36]
+Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass kein erhöhter Energieverbrauch auftritt, ebenso bei weniger als 1000 Jahresbetriebsstunden und wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.[^37]
 
 ###### § 30 B. Kontrolle
 
@@ -321,7 +321,7 @@ Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Ene
 
 <sup>1</sup> Im Gebäude anfallende Abwärme, insbesondere jene aus Kälteerzeugung sowie aus gewerblichen und industriellen Prozessen, ist zu nutzen, soweit dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.[^21]
 
-<sup>2</sup> Können bei Neubauten oder bei bestehenden Bauten nach Erneuerungen und Umbauten der Kälteerzeugung mehr als zwei Gigawattstunden der Abwärme nicht selbst genutzt werden, ist diese in geeigneter Form Dritten zu den Gestehungskosten zur Nutzung zur Verfügung zu stellen.[^34][^37]
+<sup>2</sup> Können bei Neubauten oder bei bestehenden Bauten nach Erneuerungen und Umbauten der Kälteerzeugung mehr als zwei Gigawattstunden der Abwärme nicht selbst genutzt werden, ist diese in geeigneter Form Dritten zu den Gestehungskosten zur Nutzung zur Verfügung zu stellen.[^35][^38]
 
 ## 3. Abschnitt: Beförderungsanlagen
 
@@ -375,7 +375,7 @@ Die Kontrollen gemäss dieser Verordnung werden im Hauskontrollheft eingetragen,
 
 <sup>2</sup> Die Richtlinien und Normalien gemäss Anhang 2.5 sind zu beachten, insbesondere auch für das Innere der Gebäude.
 
-###### § 35[^38]
+###### § 35[^39]
 
 # VII. Teil: Besondere Bestimmungen
 
@@ -389,7 +389,7 @@ Die Kontrollen gemäss dieser Verordnung werden im Hauskontrollheft eingetragen,
 
 <sup>1</sup> Einstellräume für Motorfahrzeuge sind so zu belüften, dass keine schädlichen Abgaskonzentrationen entstehen können; nötigenfalls sind künstliche Belüftungen einzurichten.
 
-<sup>2</sup> ...[^33]
+<sup>2</sup> ...[^34]
 
 ###### § 38 Kehricht-beseitigung
 
@@ -417,7 +417,7 @@ reduziert werden.
 
 <sup>2</sup> Erleichterungen sind in begründeten Fällen zulässig. Es dürfen dadurch keine hygienischen Missstände auftreten.
 
-###### § 41a[^37] Gebäudeautomation
+###### § 41a[^38] Gebäudeautomation
 
 <sup>1</sup> Neubauten der Gebäudekategorien III–XII mit mindestens 5000 m² Energiebezugsfläche sind mit Einrichtungen zur Gebäudeautomation auszurüsten, die folgende Überwachungsfunktionen aufweisen:
 
@@ -433,9 +433,9 @@ reduziert werden.
 - b. Monat oder Woche und
 - c. für jeden Tag mindestens eine Periode während und eine ausserhalb der Nutzungszeit.
 
-# VIII. Teil: Energierechtliche Bestimmungen[^39]
+# VIII. Teil: Energierechtliche Bestimmungen[^40]
 
-###### § 42[^40] Verbrauchsabhängige Heiz- und Warmwasserkosten-abrechnung – A. Installationspflicht
+###### § 42[^41] Verbrauchsabhängige Heiz- und Warmwasserkosten-abrechnung – A. Installationspflicht
 
 <sup>1</sup> Dauert die Miete in der Regel mehr als ein Jahr, gelten als Nutzeinheit:
 
@@ -444,9 +444,9 @@ reduziert werden.
 
 <sup>2</sup> Alterssiedlungen mit einem überwiegenden Anteil an Gemeinschaftsräumen gelten als eine Nutzeinheit.
 
-###### § 42a[^41]
+###### § 42a[^42]
 
-###### § 43[^42] B. Befreiung
+###### § 43[^43] B. Befreiung
 
 Von der Ausrüstungs- und Abrechnungspflicht des Heizwärmeverbrauchs pro Nutzeinheit gemäss § 9 Abs. 3 EnerG[^4] befreit sind Gebäude und Gebäudegruppen,
 
@@ -457,13 +457,13 @@ Von der Ausrüstungs- und Abrechnungspflicht des Heizwärmeverbrauchs pro Nutzei
 
 ###### § 44 C. Individuelle Abrechnung
 
-<sup>1</sup> Sind Gebäude und Gebäudegruppen mit den messtechnischen Einrichtungen gemäss § 9 des Energiegesetzes[^4] auszurüsten, werden mindestens 60% der Wärmekosten dem einzelnen Nutzer entsprechend dem tatsächlichen Verbrauch belastet.[^40]
+<sup>1</sup> Sind Gebäude und Gebäudegruppen mit den messtechnischen Einrichtungen gemäss § 9 des Energiegesetzes[^4] auszurüsten, werden mindestens 60% der Wärmekosten dem einzelnen Nutzer entsprechend dem tatsächlichen Verbrauch belastet.[^41]
 
 <sup>2</sup> Die Baudirektion kann Ausnahmen von der Abrechnungspflicht bewilligen, wenn besondere Verhältnisse dies rechtfertigen.
 
 <sup>3</sup> Die Wärmekosten umfassen die anrechenbaren Heiz- und Warmwasserkosten gemäss den Bestimmungen über den Mietvertrag im Schweizerischen Obligationenrecht.
 
-###### § 45[^42] Klimaanlagen
+###### § 45[^43] Klimaanlagen
 
 <sup>1</sup> Anlagen, mit denen die Raumlufttemperatur herabgesetzt oder mit denen ausschliesslich oder zusammen mit der Raumlufttemperatur die Raumluftfeuchtigkeit beeinflusst werden kann, gelten als Klimaanlagen.
 
@@ -473,13 +473,13 @@ Von der Ausrüstungs- und Abrechnungspflicht des Heizwärmeverbrauchs pro Nutzei
 - b. die Kaltwassertemperaturen und die Leistungszahlen für die Kälteerzeugung nach dem Stand der Technik ausgelegt sind sowie die Planung und der Betrieb einer Befeuchtung nach dem Stand der Technik erfolgen oder
 - c. eine Photovoltaikanlage zur Eigenstromerzeugung installiert wird, deren elektrische Leistung jener zur Deckung des Kältebedarfs entspricht.
 
-###### § 45a[^43] Beleuchtungsanlagen
+###### § 45a[^44] Beleuchtungsanlagen
 
 Bei Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche von mehr als 1000 m²
 
 müssen die Grenzwerte für den jährlichen Elektrizitätsbedarf für Beleuchtung nach dem Stand der Technik eingehalten werden. Ausgenommen sind Wohnnutzungen.
 
-###### § 45b[^44] Zusatz- oder Notheizungen
+###### § 45b[^45] Zusatz- oder Notheizungen
 
 <sup>1</sup> Eine Heizung gilt als Zusatzheizung, wenn die Hauptheizung nicht den ganzen Leistungsbedarf decken kann.
 
@@ -487,7 +487,7 @@ müssen die Grenzwerte für den jährlichen Elektrizitätsbedarf für Beleuchtun
 
 <sup>3</sup> Bei handbeschickten Holzheizungen sind ortsfeste elektrische Widerstandsheizungen als Notheizungen bis zu einer Leistung von 50% des Leistungsbedarfs zulässig.
 
-###### § 45c[^43] Ausnahme von der Pflicht zum Ersatz von Elektroheizungen
+###### § 45c[^44] Ausnahme von der Pflicht zum Ersatz von Elektroheizungen
 
 Von der Pflicht zum Ersatz von Elektroheizungen gemäss § 10 b Abs. 3 EnerG ausgenommen sind:
 
@@ -500,23 +500,23 @@ Von der Pflicht zum Ersatz von Elektroheizungen gemäss § 10 b Abs. 3 EnerG aus
   - c. elektrische Widerstandsheizungen in Kirchen,
   - d. elektrische Widerstandsheizungen in Bauten, die abgelegen oder schlecht zugänglich sind und bei denen die Installation eines anderen Heizsystems technisch nicht möglich, wirtschaftlich nicht zumutbar oder in Anbetracht der Gesamtumstände unverhältnismässig ist.
 
-###### § 46[^45] Beheizte Freiluftbäder
+###### § 46[^46] Beheizte Freiluftbäder
 
 Als Freiluftbäder gelten Wasserbecken mit einem Inhalt von mehr als 8 m³.
 
-###### § 46a[^46] Heizungen im Freien
+###### § 46a[^47] Heizungen im Freien
 
 <sup>1</sup> Mobile Heizungen im Freien dürfen ohne Bewilligung eingesetzt werden bei Anlässen von kurzer Dauer, insbesondere bei Marktständen, Gewerbeausstellungen, Festanlässen und Sportveranstaltungen.
 
 <sup>2</sup> Der Bau neuer sowie der Ersatz und die Änderung bestehender Heizungen im Freien kann für den Betrieb mit nicht erneuerbaren Energien bewilligt werden, wenn
 
 - a. die Sicherheit von Personen, Tieren und Sachen oder der Schutz von technischen Einrichtungen den Betrieb einer Heizung im Freien mit nicht erneuerbaren Energien erfordert,
-- b. bauliche Massnahmen (z. B. Überdachungen) und betriebliche Massnahmen (z.B. Schneeräumungen) nicht ausführbar oder unverhältnismässig sind und
+- b. bauliche Massnahmen (z.B. Überdachungen) und betriebliche Massnahmen (z.B. Schneeräumungen) nicht ausführbar oder unverhältnismässig sind und
 - c. die Heizung im Freien mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet ist.
 
-###### § 47[^47]
+###### § 47[^48]
 
-###### § 47a[^42] Deckung des Wärmebedarfs von Neubauten
+###### § 47a[^43] Deckung des Wärmebedarfs von Neubauten
 
 <sup>1</sup> Für den gewichteten Energiebedarf pro Jahr für Heizung, Warmwasser, Lüftung und Klimatisierung in Neubauten sind folgende Grenzwerte massgebend:
 
@@ -544,7 +544,7 @@ Als Freiluftbäder gelten Wasserbecken mit einem Inhalt von mehr als 8 m³.
 
 <sup>4</sup> Die Baudirektion regelt das Berechnungsverfahren. Sie kann für einen vereinfachten Nachweis Kombinationen von Standardlösungen festlegen. Sie kann vorsehen, dass bei bestimmten Gebäudekategorien der Energiebedarf für die Klimatisierung bis zu einem gewissen Umfang nicht eingerechnet werden muss, wenn die dafür benötigte Elektrizität mit einer Photovoltaikanlage im Umfang der elektrischen Leistung für die Kälteerzeugung erzeugt wird.
 
-###### § 47b[^43] Eigenstromerzeugung bei Neubauten
+###### § 47b[^44] Eigenstromerzeugung bei Neubauten
 
 <sup>1</sup> Die Anlage zur Elektrizitätserzeugung gemäss § 10 c EnerG muss mindestens eine Leistung von 10 Watt pro m² Energiebezugsfläche aufweisen. Für Photovoltaikanlagen wird eine Belegung von höchstens 70% der anrechenbaren Gebäudefläche verlangt.
 
@@ -557,16 +557,16 @@ Als Freiluftbäder gelten Wasserbecken mit einem Inhalt von mehr als 8 m³.
 
 <sup>4</sup> Elektrizität aus Wärmekraftkopplungsanlagen kann berücksichtigt werden, wenn sie nicht zur Erfüllung der Anforderungen gemäss § 47 a eingerechnet wird.
 
-<sup>5</sup> Auf die Eigenstromerzeugung gemäss Abs. 1 kann verzichtet werden, wenn der Grenzwert gemäss § 47 a um 20% unterschritten wird.
+<sup>5</sup> Auf die Eigenstromerzeugung gemäss Abs. 1 kann verzichtet werden, wenn der Grenzwert gemäss § 47a um 20% unterschritten wird.
 
-###### § 47c[^43] Wärmeerzeuger – A. Ausnahmen bei Neubauten
+###### § 47c[^44] Wärmeerzeuger – A. Ausnahmen bei Neubauten
 
 Bei Neubauten ist der Einsatz fossiler Brennstoffe in folgenden Fällen zulässig:
 
 - a. für die Abdeckung von Spitzenlasten im Umfang von höchstens 10% des jährlichen Gesamtwärmebedarfs,
 - b. bei wärmegeführten Wärmekraftkopplungsanlagen.
 
-###### § 47d[^43] B. Bestehende Bauten – 1. Lebenszykluskosten
+###### § 47d[^44] B. Bestehende Bauten – 1. Lebenszykluskosten
 
 <sup>1</sup> Die Beurteilung der Lebenszykluskosten erfolgt durch einen Vergleich der Jahreskosten eines mit fossilen Brennstoffen betriebenen Wärmeerzeugers mit einem Anschluss an eine Fernwärmeversorgung mit erneuerbaren Energien und einer Luft/Wasser-Wärmepumpe oder einer Erdsonden-Wärmepumpe, sofern diese Systeme verfügbar, zulässig und technisch möglich sind.
 
@@ -577,12 +577,12 @@ Bei Neubauten ist der Einsatz fossiler Brennstoffe in folgenden Fällen zulässi
 - c. Für die Kosten von Heizöl, Erdgas und Holz gelten die Daten des Bundesamtes für Statistik.
 - d. Für die Teuerung gilt der Landesindex der Konsumentenpreise.
 - e. Die Grundlage für die Werte gemäss lit. b–d bildet der Durchschnitt der Jahresmittelwerte der vergangenen vier Kalenderjahre.
-- f. Als Diskontsatz gilt der Referenzzinssatz für Hypotheken gemäss Art. 12 a der Verordnung vom 9. Mai 1990 über die Miete und Pacht von Wohn- und Geschäftsräumen[^48].
-- g. Die Mehrwertsteuer wird zum im Jahr der Bewilligung der Wärmeerzeugungsanlage geltenden Satz berücksichtigt. Für die CO<sub>2</sub>-Abgabe gilt der Mittelwert zwischen dem Abgabesatz im Jahr der Bewilligung und dem Höchstsatz gemäss dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^49].
+- f. Als Diskontsatz gilt der Referenzzinssatz für Hypotheken gemäss Art. 12 a der Verordnung vom 9. Mai 1990 über die Miete und Pacht von Wohn- und Geschäftsräumen[^49].
+- g. Die Mehrwertsteuer wird zum im Jahr der Bewilligung der Wärmeerzeugungsanlage geltenden Satz berücksichtigt. Für die CO<sub>2</sub>-Abgabe gilt der Mittelwert zwischen dem Abgabesatz im Jahr der Bewilligung und dem Höchstsatz gemäss dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^50].
 
 <sup>3</sup> Die Baudirektion publiziert die nach Abs. 2 zu verwendenden Werte und stellt eine Rechenhilfe zur Verfügung.
 
-###### § 47e[^43] 2. Anteil nichterneuerbarer Energien
+###### § 47e[^44] 2. Anteil nichterneuerbarer Energien
 
 <sup>1</sup> Mit dem Gesuch für den Ersatz eines Wärmeerzeugers gemäss § 11 Abs. 4 EnerG ist nachzuweisen, dass
 
@@ -594,19 +594,19 @@ Bei Neubauten ist der Einsatz fossiler Brennstoffe in folgenden Fällen zulässi
 
 <sup>3</sup> Die Anforderungen müssen mit Massnahmen am Standort erfüllt werden. Ersatzweise können Zertifikate gemäss § 11 a EnerG verwendet werden.
 
-###### § 47f[^43] 3. Ausnahmen
+###### § 47f[^44] 3. Ausnahmen
 
 Von den Anforderungen gemäss § 11 Abs. 4 EnerG befreit sind Wärmeerzeuger, die zu mehr als 50% für die Erzeugung von Prozesswärme eingesetzt werden, wenn Temperaturen von mehr als 60° C erreicht werden müssen und eine Abtrennung des Prozesswärmeverteilnetzes vom Heizungsverteilnetz nicht möglich ist.
 
-###### § 47g[^43] C. Wärmeverbund
+###### § 47g[^44] C. Wärmeverbund
 
 Bei Anschluss an ein Wärmenetz sind die Anforderungen gemäss § 11 Abs. 1–4 EnerG erfüllt, wenn mindestens 70% der Wärme ohne CO<sub>2</sub>-Emissionen aus fossilen Brennstoffen erzeugt wird.
 
-###### § 47h[^43] D. Zertifikate gemäss § 11 a EnerG – 1. Anforderungen an die Zertifikate
+###### § 47h[^44] D. Zertifikate gemäss § 11 a EnerG – 1. Anforderungen an die Zertifikate
 
 Die Zertifikate können im Jahr der Ausstellung oder in den beiden Folgejahren angerechnet werden.
 
-###### § 47i[^43] 2. Bezugsvereinbarung
+###### § 47i[^44] 2. Bezugsvereinbarung
 
 Die Bezugsvereinbarung regelt insbesondere
 
@@ -616,14 +616,14 @@ Die Bezugsvereinbarung regelt insbesondere
 - d. die Deckung der Vollzugskosten durch den Energielieferanten,
 - e. die Einstellung der Brennstofflieferung, falls die erforderlichen Zertifikate nicht vorliegen.
 
-###### § 47j[^43] 3. Gasnetzbetreiber
+###### § 47j[^44] 3. Gasnetzbetreiber
 
 Der Gasnetzbetreiber
 
 - a. beschafft die erforderlichen Zertifikate und erteilt den beteiligten Stellen die erforderlichen Auskünfte für den Vollzug,
 - b. gilt im Fall von § 11 a Abs. 2 lit. a EnerG als Energielieferant.
 
-###### § 47k[^43] 4. Energielieferant
+###### § 47k[^44] 4. Energielieferant
 
 Der Energielieferant
 
@@ -632,7 +632,7 @@ Der Energielieferant
 - c. sorgt für die Einstellung der Brennstofflieferung, falls die erforderlichen Zertifikate nicht vorliegen,
 - d. lässt seine Tätigkeit jährlich durch eine unabhängige Stelle prüfen und teilt das Ergebnis der Baudirektion mit.
 
-###### § 47l[^43] 5. Registerführende Stelle
+###### § 47l[^44] 5. Registerführende Stelle
 
 Die registerführende Stelle
 
@@ -642,7 +642,7 @@ Die registerführende Stelle
 - d. lässt ihre Tätigkeit jährlich durch eine unabhängige Stelle prüfen und teilt das Ergebnis der Baudirektion mit,
 - e. kann die Vollzugskosten dem Energielieferanten in Rechnung stellen.
 
-###### § 47m[^43] 6. Bewilligungsbehörde
+###### § 47m[^44] 6. Bewilligungsbehörde
 
 Die Bewilligungsbehörde
 
@@ -651,17 +651,17 @@ Die Bewilligungsbehörde
 - c. verfügt die Aufhebung von Bezugsvereinbarungen, falls die erforderlichen Zertifikate nicht vorliegen,
 - d. kann die Vollzugskosten dem Energielieferanten in Rechnung stellen.
 
-###### § 47n[^43] Härtefall gemäss § 11 b EnerG
+###### § 47n[^44] Härtefall gemäss § 11 b EnerG
 
 Ein Aufschub gemäss § 11 b Abs. 1 EnerG wird gewährt für selbstgenutztes Eigentum, wenn eine Finanzierung der erforderlichen Zusatzinvestitionen mit Fremdkapital oder durch Dritte zu marktüblichen Bedingungen nicht möglich ist.
 
-###### § 48[^41]
+###### § 48[^42]
 
-###### § 48a[^50] Grossverbraucher – A. Zumutbare Massnahmen
+###### § 48a[^51] Grossverbraucher – A. Zumutbare Massnahmen
 
 Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind für Grossverbraucher zumutbar, wenn sie dem Stand der Technik entsprechen sowie über die Nutzungsdauer der Investition wirtschaftlich und nicht mit wesentlichen betrieblichen Nachteilen verbunden sind.
 
-###### § 48b[^42] B. Vereinbarung von Verbrauchszielen
+###### § 48b[^43] B. Vereinbarung von Verbrauchszielen
 
 <sup>1</sup> Die Baudirektion kann im Rahmen der vom Regierungsrat vorgegebenen Ziele mit einzelnen oder mit Gruppen von Grossverbrauchern mittel- und langfristige Verbrauchsziele vereinbaren. Bei der Festlegung der Ziele werden die aktuelle Effizienz des Energieeinsatzes und die absehbare technische und wirtschaftliche Entwicklung der Verbraucher berücksichtigt.
 
@@ -671,7 +671,7 @@ Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind für Gros
 
 <sup>4</sup> Grossverbraucher können sich zu Gruppen zusammenschliessen. Sie organisieren sich selber und regeln die Aufnahme und den Ausschluss von Mitgliedern.
 
-###### § 48c[^42] Betriebsoptimierung
+###### § 48c[^43] Betriebsoptimierung
 
 <sup>1</sup> Von der Pflicht zur Vornahme einer Betriebsoptimierung befreit sind Betriebsstätten
 
@@ -685,11 +685,11 @@ Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind für Gros
 
 <sup>4</sup> Die Betreiber bewahren den Bericht zur Betriebsoptimierung während zehn Jahren auf.
 
-###### § 49[^42] Vollzug und Übergangsbestimmungen
+###### § 49[^43] Vollzug und Übergangsbestimmungen
 
 Der Vollzug dieser Bestimmungen richtet sich nach §§ 309 ff. PBG[^3]. § 220 PBG und die Übergangsbestimmungen gemäss §§ 353 ff. PBG sind sinngemäss anwendbar.
 
-# IX. Teil: Schlussbestimmungen[^51]
+# IX. Teil: Schlussbestimmungen[^52]
 
 ###### § 50 Aufhebung bisherigen Rechts
 
@@ -704,11 +704,11 @@ Die nachstehenden Verordnungen werden aufgehoben:
 
 ###### § 51 Änderung bisherigen Rechts
 
-Die nachstehenden Verordnungen werden wie folgt geändert: . . .[^52]
+Die nachstehenden Verordnungen werden wie folgt geändert: . . .[^53]
 
 ###### § 52
 
-Diese Verordnung tritt auf den gleichen Zeitpunkt wie die Besondere Bauverordnung II in Kraft[^53].
+Diese Verordnung tritt auf den gleichen Zeitpunkt wie die Besondere Bauverordnung II in Kraft[^54].
 
 # Übergangsbestimmung zur Änderung vom 30. März 2005
 
@@ -720,52 +720,51 @@ Feuerungen mit einer Leistung von 350 kW bis 1000 kW, die bis 31. Dezember 2004 
 
 - 1. Als Verordnungsbestimmungen gelten[^23]
 - 1.1 Wärmedämmung
-- 1.11 [^8] Wärmedämmvorschriften der Baudirektion[^54]
-- 1.12 [^55] . . .
-- 1.2 [^56]
-- 1.21 [^56]
+- 1.11 [^8] Wärmedämmvorschriften der Baudirektion[^55]
+- 1.12 [^56] . . .
+- 1.2 [^57]
+- 1.21 [^57]
 
 ## 2. Als Richtlinien und Normalien sind zu beachten[^23]
 
 - 2.0 Hygiene
-- 2.01 [^57] . . .
-- 2.1 [^58] . . .
-- 2.2 Feuerungen
+- 2.01 [^58] . . .
+- 2.1 [^59] . . . 2.2 Feuerungen
 - 2.21 [^22] . . .
-- 2.22 [^59] Richtlinien der Baudirektion über die Abgasverluste von Feuerungsanlagen mit Prozesstemperaturen über 110 °C, Ausgabe 1992
-- 2.23 [^60] Empfehlungen des Bundesamtes für Umwelt, Emissionsmessung bei Feuerungen für Öl, Gas und Holz, Ausgabe 2013
+- 2.22 [^60] Richtlinien der Baudirektion über die Abgasverluste von Feuerungsanlagen mit Prozesstemperaturen über 110 °C, Ausgabe 1992
+- 2.23 [^61] Empfehlungen des Bundesamtes für Umwelt, Emissionsmessung bei Feuerungen für Öl, Gas und Holz, Ausgabe 2013
 - 2.24 [^22] . . .
 - 2.25 [^25] Empfehlungen des Bundesamtes für Umwelt, Mindesthöhe von Kaminen über Dach, Ausgabe 2018
 - 2.3 Klima-, Belüftungs- und Beleuchtungsanlagen
 - 2.31 [^25] Richtlinie SWKI VA103-01 Lüftungsanlagen für Parkhäuser (Mittel- und Grossgaragen) mit folgender Ergänzung:
   - a. Fahrzeugeinstellräume, die nichtgewerblichen Zwecken dienen, dürfen nur mit Abwärme, die nicht anderweitig genutzt werden kann, beheizt werden.
 - 2.32 [^17] Norm SIA 491 : 2013, Vermeidung unnötiger Lichtemissionen im Aussenraum (Norm SN 586 491)
-- 2.33 [^37] Norm SIA 387/4 Elektrizität in Gebäuden – Beleuchtung: Berechnung und Anforderungen, Ausgabe 2017, mit folgender Ergänzung:
+- 2.33 [^38] Norm SIA 387/4 Elektrizität in Gebäuden – Beleuchtung: Berechnung und Anforderungen, Ausgabe 2017, mit folgender Ergänzung:
   - a. Die Anforderung gilt ebenfalls als erfüllt, wenn mit dem Hilfsprogramm Beleuchtung der Konferenz Kantonaler Energiefachstellen nachgewiesen wird, dass die Vorgabe an die spezifische Leistung p <sub>L</sub> eingehalten wird.
 
-| 2.4<sup>[^33]</sup> | . . . |
+| 2.4<sup>[^34]</sup> | . . . |
 |---|---|
-| 2.5<sup>[^31]</sup> | Behinderten- und betagtengerechtes Bauen |
+| 2.5<sup>[^32]</sup> | Behinderten- und betagtengerechtes Bauen |
 | 2.51<sup>[^21]</sup> | Norm SIA 500:2009, Hindernisfreie Bauten |
 | 2.52<sup>[^10]</sup> | Empfehlung Wohnungsbau hindernisfrei – anpassbar, Schweizerische Fachstelle für behindertengerechtes Bauen, Ausgabe 1992 |
-| 2.6<sup>[^61]</sup> | Abfallentsorgung |
-| 2.61<sup>[^61]</sup> | Empfehlung SIA 430, Ausgabe 1993, Entsorgung von Bauabfällen bei Neubau-, Umbau- und Abbrucharbeiten (Norm SN 509 430) |
-| 2.62<sup>[^62]</sup> | Richtlinie des Kantons Zürich, Behandlungsregel für verschmutzte Bauabfälle und Aushub- und Ausbruchmaterial im Hinblick auf die Verwertung, Ausgabe Februar 2017 |
-| 2.7<sup>[^63]</sup> | Abwasserentsorgung |
-| 2.71<sup>[^63]</sup> | Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431) |
-| 2.72<sup>[^64]</sup> | Norm VSA/suissetec, Anlagen für die Liegenschaftsentwässerung – Planung und Ausführung, Ausgabe 2012 (Norm SN 592 000) |
-| 2.73<sup>[^65]</sup> | Richtlinie VSA, Regenwasserentsorgung, Ausgabe 2002, mit Update 2008 |
-| 2.8<sup>[^66]</sup> | Luftreinhaltung |
+| 2.6<sup>[^62]</sup> | Abfallentsorgung |
+| 2.61<sup>[^62]</sup> | Empfehlung SIA 430, Ausgabe 1993, Entsorgung von Bauabfällen bei Neubau-, Umbau- und Abbrucharbeiten (Norm SN 509 430) |
+| 2.62<sup>[^63]</sup> | Richtlinie des Kantons Zürich, Behandlungsregel für verschmutzte Bauabfälle und Aushub- und Ausbruchmaterial im Hinblick auf die Verwertung, Ausgabe Februar 2017 |
+| 2.7<sup>[^64]</sup> | Abwasserentsorgung |
+| 2.71<sup>[^64]</sup> | Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431) |
+| 2.72<sup>[^65]</sup> | Norm VSA/suissetec, Anlagen für die Liegenschaftsentwässerung – Planung und Ausführung, Ausgabe 2012 (Norm SN 592 000) |
+| 2.73<sup>[^66]</sup> | Richtlinie VSA, Regenwasserentsorgung, Ausgabe 2002, mit Update 2008 |
+| 2.8<sup>[^67]</sup> | Luftreinhaltung |
 | 2.81<sup>[^25]</sup> | Richtlinie des Bundesamtes für Umwelt, Luftreinhaltung auf Baustellen (Baurichtlinie Luft), Ausgabe 2016 |
-| 2.9<sup>[^67]</sup> | Erdbebenvorsorge |
+| 2.9<sup>[^68]</sup> | Erdbebenvorsorge |
 | 2.9.1<sup>[^25]</sup> | Normen SIA 260–267, Tragwerksnormen |
 | 2.9.2<sup>[^25]</sup> | Norm SIA 269/8, Erhaltung von Tragwerken – Erdbeben |
 
-## 3. Private Kontrolle[^31]
+## 3. Private Kontrolle[^32]
 
 Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
 
-- 3.1 [^68] (im Fachbereich Schutz vor Lärm)
+- 3.1 [^69] (im Fachbereich Schutz vor Lärm)
   - a. die Bestimmungen über die Abschirmung von Gebäuden gegen äusseren und inneren Lärm (§§ 13–14),
   - b. [^12] die Bestimmungen über den Lärm von Luft/Wasser-Wärmepumpen (Art. 7 Abs. 1, Art. 32 und Anhang 6 der Lärmschutz-Verordnung [LSV] vom 15. Dezember 1986[^16]);
 - 3.2 [^8] (im Fachbereich Wärmedämmung)
@@ -791,22 +790,22 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
   - 3.4.2 [^8] (im Fachbereich Beleuchtungsanlagen)
 - a. die Bestimmungen über Beleuchtungsanlagen (§§ 29 Abs. 1 und 45 a sowie Anhang Ziff. 2.33),
 - b. die Bestimmungen über die Eigenstromerzeugung bei Neubauten (§ 47 b sowie § 10 c EnerG);
-  - 3.5 [^69] . . .
-  - 3.6 [^70] (im Fachbereich Industrieabwasser und Industrieabfall)
-- a. [^64] die Bestimmungen über Behandlung und Ableitung von Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz[^71], Art. 6 und 7 Gewässerschutzverordnung[^72] sowie Anhang Ziff. 2.4 BVV),
+  - 3.5 [^70] . . .
+  - 3.6 [^71] (im Fachbereich Industrieabwasser und Industrieabfall)
+- a. [^65] die Bestimmungen über Behandlung und Ableitung von Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz[^72], Art. 6 und 7 Gewässerschutzverordnung[^73] sowie Anhang Ziff. 2.4 BVV),
 - b. die Bestimmungen über Entstehung, Lagerung und Entsorgung von Abfällen (Art. 30 ff. Umweltschutzgesetz[^14] sowie Anhang Ziff. 5.5 BVV);
-- 3.7 [^64] (im Fachbereich Löschwasserrückhaltung und Güterumschlagplätze)
-  - a. die Bestimmungen über die Löschwasserrückhaltung (Art. 16 Gewässerschutzverordnung[^72] sowie Anhang Ziff. 2.4 BVV),
-- b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung[^72] sowie Anhang Ziff. 2.4 BVV);
-- 3.8 [^64] (im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
-  - a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten (Art. 22 ff. Gewässerschutzgesetz[^71] sowie Anhang Ziff. 2.5 BVV);
-- 3.9 [^70] (im Fachbereich Liegenschaftsentwässerung bei Industrie und Gewerbe)
-  - a. die Bestimmungen über Liegenschaftsentwässerung bei Industrie und Gewerbe (Art. 7 Gewässerschutzgesetz[^71] und Anhang Ziff. 2.1 und 2.2 BVV);
-- 3.10 [^67] (Fachbereich Entsorgung beim Bauen auf belasteten Standorten)
-  - a. [^62] die Bestimmungen über die Vermeidung und Entsorgung von Abfällen sowie über die Behandlung und Verwertung bestimmter Abfälle (Art. 30 ff. Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz, USG[^14], Art. 9, Art. 16– 20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen[^73], Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^74], Art. 15 Abs. 2 und 3 sowie Art. 52 Abs. 1 Freisetzungsverordnung vom 10. September 2008[^75], § 1 Abs. 2 Abfallgesetz vom 25. September 1994),
-- b. die Bestimmungen über Erstellung und Änderungen von Bauten und Anlagen auf belasteten Standorten (Art. 3, 5 und 24 Altlasten-Verordnung vom 26. August 1998[^76], § 236 Abs. 1 PBG[^3] sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 1997[^27]).
-- 3.11 [^77] (Fachbereich Rück- und Umbau von Bauten und Anlagen)
-  - a. die Bestimmungen über die Ermittlung, Vermeidung und Entsorgung von Bauabfällen aus dem Rück- und Umbau von Bauten und Anlagen (Art. 30 ff. USG[^14], Art. 9, Art. 16– 20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen[^73], Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^74], § 236 Abs. 1 und § 239 Abs. 2 PBG[^3]).
+- 3.7 [^65] (im Fachbereich Löschwasserrückhaltung und Güterumschlagplätze)
+  - a. die Bestimmungen über die Löschwasserrückhaltung (Art. 16 Gewässerschutzverordnung[^73] sowie Anhang Ziff. 2.4 BVV),
+- b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung[^73] sowie Anhang Ziff. 2.4 BVV);
+- 3.8 [^65] (im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
+  - a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten (Art. 22 ff. Gewässerschutzgesetz[^72] sowie Anhang Ziff. 2.5 BVV);
+- 3.9 [^71] (im Fachbereich Liegenschaftsentwässerung bei Industrie und Gewerbe)
+  - a. die Bestimmungen über Liegenschaftsentwässerung bei Industrie und Gewerbe (Art. 7 Gewässerschutzgesetz[^72] und Anhang Ziff. 2.1 und 2.2 BVV);
+- 3.10 [^68] (Fachbereich Entsorgung beim Bauen auf belasteten Standorten)
+  - a. [^63] die Bestimmungen über die Vermeidung und Entsorgung von Abfällen sowie über die Behandlung und Verwertung bestimmter Abfälle (Art. 30 ff. Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz, USG[^14], Art. 9, Art. 16– 20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen[^74], Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^75], Art. 15 Abs. 2 und 3 sowie Art. 52 Abs. 1 Freisetzungsverordnung vom 10. September 2008[^76], § 1 Abs. 2 Abfallgesetz vom 25. September 1994),
+- b. die Bestimmungen über Erstellung und Änderungen von Bauten und Anlagen auf belasteten Standorten (Art. 3, 5 und 24 Altlasten-Verordnung vom 26. August 1998[^77], § 236 Abs. 1 PBG[^3] sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 1997[^27]).
+- 3.11 [^78] (Fachbereich Rück- und Umbau von Bauten und Anlagen)
+  - a. die Bestimmungen über die Ermittlung, Vermeidung und Entsorgung von Bauabfällen aus dem Rück- und Umbau von Bauten und Anlagen (Art. 30 ff. USG[^14], Art. 9, Art. 16– 20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen[^74], Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^75], § 236 Abs. 1 und § 239 Abs. 2 PBG[^3]).
 
 [^1]: Fassung gemäss RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
 [^2]: OS 48, 184.
@@ -837,58 +836,59 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
 [^27]: LS 700.6.
 [^28]: SR 814.710.
 [^29]: SR 814.501.
-[^30]: SR 822.11.
-[^31]: Fassung gemäss RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit 1. Juli 1994.
-[^32]: Eingefügt durch RRB vom 31. März 2009 (OS 64, 129; ABl 2009, 552). In Kraft seit 1. Juli 2009.
-[^33]: Aufgehoben durch RRB vom 12. Dezember 2001 (OS 57, 119). In Kraft seit 1. März 2002.
-[^34]: Aufgehoben durch RRB vom 10. Juli 2019 (OS 74, 500; ABl 2019-07-19). In Kraft seit 1. Oktober 2019.
-[^35]: Aufgehoben durch RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit 1. Juli 1994.
-[^36]: Fassung gemäss RRB vom 7. November 1990 (OS 51, 285). In Kraft seit 1. April 1991.
-[^37]: Eingefügt durch RRB vom 8. Juni 2022 (OS 77, 378; ABl 2022-06-10). In Kraft seit 1. September 2022.
-[^38]: Aufgehoben durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
-[^39]: Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). Bisherige §§ 42– 44 werden §§ 50–52.
-[^40]: Fassung gemäss RRB vom 4. April 2012 (OS 68, 183; ABl 2012, 733). In Kraft seit 1. Juni 2013.
-[^41]: Aufgehoben durch RRB vom 14. Juli 2021 (OS 77, 369; ABl 2021-07-23). In Kraft seit 1. September 2022.
-[^42]: Fassung gemäss RRB vom 14. Juli 2021 (OS 77, 369; ABl 2021-07-23). In Kraft seit 1. September 2022.
-[^43]: Eingefügt durch RRB vom 14. Juli 2021 (OS 77, 369; ABl 2021-07-23). In Kraft seit 1. September 2022.
-[^44]: Nummerierung gemäss RRB vom 14. Juli 2021 (OS 77, 369; ABl 2021-07-23). In Kraft seit 1. September 2022.
-[^45]: Fassung gemäss RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^46]: Eingefügt durch RRB vom 4. April 2012 (OS 68, 183; ABl 2012, 733). In Kraft seit 1. Juni 2013.
-[^47]: Aufgehoben durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^48]: SR 221.213.11.
-[^49]: SR 641.71.
-[^50]: Eingefügt durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^51]: Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). In Kraft seit 1. Juli 1986 (OS 49, 557). Bisher VIII. Teil, §§ 42–44.
-[^52]: Text siehe OS 48, 193 und 194.
-[^53]: In Kraft seit 1. Januar 1982 (OS 48, 303).
-[^54]: LS 700.211.
-[^55]: Aufgehoben durch RRB vom 16. April 1986 (OS 49, 590). In Kraft seit 1. Juli 1986 (OS 49, 596).
-[^56]: Aufgehoben durch RRB vom 8. Juni 2022 (OS 77, 378; ABl 2022-06-10). In Kraft seit 1. September 2022.
-[^57]: Aufgehoben durch RRB vom 11. Juni 2014 (OS 69, 352; ABl 2014-06-20). In Kraft seit 1. Oktober 2014.
-[^58]: Aufgehoben durch RRB vom 24. Februar 1988 (OS 50, 352). In Kraft seit 1. Mai 1988.
-[^59]: Fassung gemäss RRB vom 4. März 1992 (OS 52, 78). In Kraft seit 1. Juli 1992.
-[^60]: Fassung gemäss RRB vom 29. Oktober 2014 (OS 70, 1; ABl 2014-11-07). In Kraft seit 1. März 2015.
-[^61]: Eingefügt durch RRB vom 6. Dezember 1995 (OS 53, 307). In Kraft seit 1. Januar 1996.
-[^62]: Fassung gemäss RRB vom 4. April 2018 (OS 73, 185; ABl 2018-04-20). In Kraft seit 1. Juni 2018.
-[^63]: Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August 1997.
-[^64]: Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 236; ABl 2013-06-07). In Kraft seit 1. August 2013.
-[^65]: Fassung gemäss RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
-[^66]: Eingefügt durch RRB vom 30. Juni 2004 (OS 59, 177). In Kraft seit 1. Juli 2004.
-[^67]: Eingefügt durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
-[^68]: Fassung gemäss RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
-[^69]: Aufgehoben durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
-[^70]: Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
-[^71]: SR 814.20.
-[^72]: SR 814.201.
-[^73]: SR 814.600.
-[^74]: SR 814.610.
-[^75]: SR 814.911.
-[^76]: SR 814.680.
-[^77]: Eingefügt durch RRB vom 4. April 2018 (OS 73, 185; ABl 2018-04-20). In Kraft seit 1. Juni 2018.
-[^78]: SR 730.01.
-[^79]: Eingefügt durch RRB vom 8. August 1990 (OS 51, 208). In Kraft seit 1. Januar 1991.
-[^80]: Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
-[^81]: Eingefügt durch RRB vom 12. Dezember 2001 (OS 57, 119). In Kraft seit 1. März 2002.
-[^82]: Aufgehoben durch RRB vom 27. März 2002 (OS 57, 159). In Kraft seit 1. Mai 2002.
-[^83]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 450; ABl 2007, 1999). In Kraft seit 1. Januar 2008.
-[^84]: Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
+[^30]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 550; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
+[^31]: SR 822.11.
+[^32]: Fassung gemäss RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit 1. Juli 1994.
+[^33]: Eingefügt durch RRB vom 31. März 2009 (OS 64, 129; ABl 2009, 552). In Kraft seit 1. Juli 2009.
+[^34]: Aufgehoben durch RRB vom 12. Dezember 2001 (OS 57, 119). In Kraft seit 1. März 2002.
+[^35]: Aufgehoben durch RRB vom 10. Juli 2019 (OS 74, 500; ABl 2019-07-19). In Kraft seit 1. Oktober 2019.
+[^36]: Aufgehoben durch RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit 1. Juli 1994.
+[^37]: Fassung gemäss RRB vom 7. November 1990 (OS 51, 285). In Kraft seit 1. April 1991.
+[^38]: Eingefügt durch RRB vom 8. Juni 2022 (OS 77, 378; ABl 2022-06-10). In Kraft seit 1. September 2022.
+[^39]: Aufgehoben durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
+[^40]: Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). Bisherige §§ 42– 44 werden §§ 50–52.
+[^41]: Fassung gemäss RRB vom 4. April 2012 (OS 68, 183; ABl 2012, 733). In Kraft seit 1. Juni 2013.
+[^42]: Aufgehoben durch RRB vom 14. Juli 2021 (OS 77, 369; ABl 2021-07-23). In Kraft seit 1. September 2022.
+[^43]: Fassung gemäss RRB vom 14. Juli 2021 (OS 77, 369; ABl 2021-07-23). In Kraft seit 1. September 2022.
+[^44]: Eingefügt durch RRB vom 14. Juli 2021 (OS 77, 369; ABl 2021-07-23). In Kraft seit 1. September 2022.
+[^45]: Nummerierung gemäss RRB vom 14. Juli 2021 (OS 77, 369; ABl 2021-07-23). In Kraft seit 1. September 2022.
+[^46]: Fassung gemäss RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^47]: Eingefügt durch RRB vom 4. April 2012 (OS 68, 183; ABl 2012, 733). In Kraft seit 1. Juni 2013.
+[^48]: Aufgehoben durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^49]: SR 221.213.11.
+[^50]: SR 641.71.
+[^51]: Eingefügt durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^52]: Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). In Kraft seit 1. Juli 1986 (OS 49, 557). Bisher VIII. Teil, §§ 42–44.
+[^53]: Text siehe OS 48, 193 und 194.
+[^54]: In Kraft seit 1. Januar 1982 (OS 48, 303).
+[^55]: LS 700.211.
+[^56]: Aufgehoben durch RRB vom 16. April 1986 (OS 49, 590). In Kraft seit 1. Juli 1986 (OS 49, 596).
+[^57]: Aufgehoben durch RRB vom 8. Juni 2022 (OS 77, 378; ABl 2022-06-10). In Kraft seit 1. September 2022.
+[^58]: Aufgehoben durch RRB vom 11. Juni 2014 (OS 69, 352; ABl 2014-06-20). In Kraft seit 1. Oktober 2014.
+[^59]: Aufgehoben durch RRB vom 24. Februar 1988 (OS 50, 352). In Kraft seit 1. Mai 1988.
+[^60]: Fassung gemäss RRB vom 4. März 1992 (OS 52, 78). In Kraft seit 1. Juli 1992.
+[^61]: Fassung gemäss RRB vom 29. Oktober 2014 (OS 70, 1; ABl 2014-11-07). In Kraft seit 1. März 2015.
+[^62]: Eingefügt durch RRB vom 6. Dezember 1995 (OS 53, 307). In Kraft seit 1. Januar 1996.
+[^63]: Fassung gemäss RRB vom 4. April 2018 (OS 73, 185; ABl 2018-04-20). In Kraft seit 1. Juni 2018.
+[^64]: Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August 1997.
+[^65]: Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 236; ABl 2013-06-07). In Kraft seit 1. August 2013.
+[^66]: Fassung gemäss RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
+[^67]: Eingefügt durch RRB vom 30. Juni 2004 (OS 59, 177). In Kraft seit 1. Juli 2004.
+[^68]: Eingefügt durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
+[^69]: Fassung gemäss RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
+[^70]: Aufgehoben durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
+[^71]: Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
+[^72]: SR 814.20.
+[^73]: SR 814.201.
+[^74]: SR 814.600.
+[^75]: SR 814.610.
+[^76]: SR 814.911.
+[^77]: SR 814.680.
+[^78]: Eingefügt durch RRB vom 4. April 2018 (OS 73, 185; ABl 2018-04-20). In Kraft seit 1. Juni 2018.
+[^79]: SR 730.01.
+[^80]: Eingefügt durch RRB vom 8. August 1990 (OS 51, 208). In Kraft seit 1. Januar 1991.
+[^81]: Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
+[^82]: Eingefügt durch RRB vom 12. Dezember 2001 (OS 57, 119). In Kraft seit 1. März 2002.
+[^83]: Aufgehoben durch RRB vom 27. März 2002 (OS 57, 159). In Kraft seit 1. Mai 2002.
+[^84]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 450; ABl 2007, 1999). In Kraft seit 1. Januar 2008.
+[^85]: Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
