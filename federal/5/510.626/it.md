@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/394"
 title: "Ordinanza del 21 maggio 2008 sulla misurazione nazionale (OMN)"
 short: "OMN"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2008-394-20210301-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-394-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla misurazione nazionale
 
 (OMN)
 
-del 21 maggio 2008 (Stato 1° marzo 2021) (Stato 1° marzo 2021)
+del 21 maggio 2008 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -254,11 +254,9 @@ Il servizio di volo ha i compiti ufficiali seguenti:
 
 <sup>3</sup> Al personale del servizio di volo si applica l’ordinanza del 19 novembre 2003[^6] sul servizio di volo militare.
 
-###### Art. 27 Organo di coordinamento delle riprese aeree
+###### Art. 27[^7] Organo di coordinamento delle riprese aeree
 
-<sup>1</sup> L’Ufficio federale di topografia coordina i voli dell’Amministrazione federale e dei Cantoni destinati al rilevamento dei geodati di base.
-
-<sup>2</sup> I servizi competenti della Confederazione e dei Cantoni comunicano anticipatamente tali voli all’Ufficio federale di topografia.
+L’Ufficio federale di topografia coordina i voli dell’Amministrazione federale destinati al rilevamento dei geodati di base.
 
 ###### Art. 28 Istituto geografico militare
 
@@ -266,11 +264,11 @@ L’Ufficio federale di topografia gestisce l’Istituto geografico militare per
 
 # Sezione 7: Utilizzazione
 
-###### Art. 29[^7]
+###### Art. 29[^8]
 
 <sup>1</sup> L’Ufficio federale di topografia stabilisce per quali geodati di base e geoservizi della misurazione nazionale è ammessa l’utilizzazione senza l’autorizzazione dell’autorità competente.
 
-<sup>2</sup> Esso stabilisce in particolare quali geodati di base della misurazione nazionale sono liberamente accessibili e utilizzabili quali dati pubblici aperti ai sensi dell’articolo 28*a* OGI[^8].
+<sup>2</sup> Esso stabilisce in particolare quali geodati di base della misurazione nazionale sono liberamente accessibili e utilizzabili quali dati pubblici aperti ai sensi dell’articolo 28*a* OGI[^9].
 
 # Sezione 8: Disposizioni finali
 
@@ -278,7 +276,7 @@ L’Ufficio federale di topografia gestisce l’Istituto geografico militare per
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-###### Art. 31[^9]
+###### Art. 31[^10]
 
 ###### Art. 32 Entrata in vigore
 
@@ -292,15 +290,16 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^10]
+...[^11]
 
 [^1]: RS 170.512
 [^2]: RS 172.010
 [^3]: RS 510.62
 [^4]: RS 510.620
 [^5]: RS 510.620
-[^6]: RS 512.271
-[^7]: Nuovo testo giusta il n. II 2 dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
-[^8]: RS 510.620
-[^9]: Abrogato dal n. II 2 dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
-[^10]: Le mod. possono essere consultate alla RU 2008 2871.
+[^6]: [RU 2003 4711; 2004 5043; 2006 2401; 2011 1385: RU 2022 213 art. 21]. Vedi ora l’O del 18 mar. 2022 (RS 512.271).
+[^7]: Nuovo testo giusta il n. 9 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^8]: Nuovo testo giusta il n. II 2 dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^9]: RS 510.620
+[^10]: Abrogato dal n. II 2 dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^11]: Le mod. possono essere consultate alla RU 2008 2871.
