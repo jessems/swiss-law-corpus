@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.11"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2022-02-01"
-source: "https://zh.odat.ch/cc/704.11-116.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/704.11-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23901"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -222,7 +222,7 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 
 <sup>2</sup> Die Prioritätsstufen der Geobasisdaten ergeben sich aus Anhang 2.
 
-# Anhang 1 <sup>7</sup>
+# Anhang 1 <sup>7, 10</sup>
 
 # Geobasisdaten des Bundesrechts in der Zuständigkeit von Kanton und Gemeinden
 
@@ -231,11 +231,11 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Grundbuch: Grundstücksbezeichnung, Grundstücksbeschreibung, Eigentümer, Eigentumsform, Erwerbsdatum | LS 252 | OG |  | A | nein | nein | 7 |
 | Grundbuch: übrige Daten gemäss<br>eGRISDM | LS 252 | OG |  | B | nein | nein | 8 |
 | Strassenverkehrszählung regionales<br>und lokales Netz |  | TBA |  | A | ja | ja | 14 |
-| Inventar der historischen Verkehrswege der Schweiz regional | LS 700.1<br>§§ 203 Abs. 1 lit. c, d und Abs. 2,<br>30 Abs. 4 lit. d<br>LS 702.11<br>§§ 4, 6, 7 lit. c, 23 Abs. 1 | ARE |  | A | ja | ja | 17A |
-| Inventar der historischen Verkehrswege der Schweiz lokal | LS 700.1<br>§§ 203 Abs. 1 lit. b, c, d und Abs. 2,<br>31 Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. c, 23 Abs. 1 | Gemeinden<br>[ARE] |  | A | ja | ja | 17B |
+| Inventar der historischen Verkehrswege der Schweiz regional und lokal | LS 700.1<br>§§ 203 Abs. 1 lit. b, c, d und Abs. 2,<br>30 Abs. 4 lit. d, 31 Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. c, 23 Abs. 1 | ARE |  | A | ja | ja | 17 |
 | Übrige Biotope von regionaler<br>Bedeutung | LS 700.1<br>§ 203 Abs. 1 lit. g und Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. a, 13 | ALN |  | A | ja | ja | 23A |
 | Übrige Biotope von lokaler<br>Bedeutung | LS 700.1<br>§ 203 Abs. 1 lit. g und Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. a, 13 | Gemeinden<br>[ALN] |  | A | ja | ja | 23B |
 | Kantonales Inventar der Auengebiete<br>von nationaler und regionaler<br>Bedeutung | LS 700.1<br>§ 203 Abs. 1 lit. g und Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. a, 13 | ALN |  | A | ja | ja | 26A |
+| Kantonales Inventar der Auengebiete<br>von lokaler Bedeutung | LS 700.1<br>§ 203 Abs. 1 lit. g und Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. a, 13 | Gemeinden<br>[ALN] |  | A | ja | ja | 26B |
 
 <sup>1</sup> SR 510.62
 
@@ -243,7 +243,6 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 
 | Bezeichnung | Rechtsgrundlage Kanton | Zuständige Stelle<br>gemäss Art. 8 des<br>Bundesgesetzes<br>vom 5. Oktober<br>2007 über<br>Geoinformation<sup>1</sup><br>[Kantonale<br>Fachstelle] | ÖREB-Kataster<br>(B = Festlegung Bund,<br>K = Festlegung Kanton) | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Identifikator<sup>2</sup> |
 |---|---|---|---|---|---|---|---|
-| Kantonales Inventar der Auengebiete<br>von lokaler Bedeutung | LS 700.1<br>§ 203 Abs. 1 lit. g und Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. a, 13 | Gemeinden<br>[ALN] |  | A | ja | ja | 26B |
 | Kantonales Inventar der Hoch- und<br>Übergangsmoore von nationaler und<br>regionaler Bedeutung | LS 700.1<br>§ 203 Abs. 1 lit. a, g<br>und Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. a, b, 13 | ALN |  | A | ja | ja | 27A |
 | Kantonales Inventar der Hoch- und<br>Übergangsmoore von lokaler<br>Bedeutung | LS 700.1<br>§ 203 Abs. 1 lit. a, g<br>und Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. a, b, 13 | Gemeinden<br>[ALN] |  | A | ja | ja | 27B |
 | Kantonales Inventar der Flachmoore<br>von nationaler und regionaler<br>Bedeutung | LS 700.1<br>§ 203 Abs. 1 lit. a, g<br>und Abs. 2<br>LS 702.11<br>§§ 4, 6, 7 lit. a, b, 13 | ALN |  | A | ja | ja | 28A |
@@ -256,11 +255,11 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Fixpunkte LFP3, HFP3<br>(amtliche Vermessung) | LS 704.1<br>§ 22 Abs. 1 lit. a | Gemeinden<br>[ARE] |  | A | ja | ja | 54B |
 | Bodenbedeckung<br>(amtliche Vermessung) | LS 704.1<br>§ 22 Abs. 1 lit. a | Gemeinden<br>[ARE] |  | A | ja | ja | 55 |
 | Einzelobjekte (amtliche Vermessung) | LS 704.1<br>§ 22 Abs. 1 lit. a | Gemeinden<br>[ARE] |  | A | ja | ja | 56 |
+| Höhen (amtliche Vermessung) | LS 704.1<br>§ 22 Abs. 1 lit. a | Gemeinden<br>[ARE] |  | A | ja | ja | 57 |
+| Nomenklatur (amtliche Vermessung) | LS 704.1<br>§ 22 Abs. 1 lit. a | Gemeinden<br>[ARE] |  | A | ja | ja | 58 |
 
 | Bezeichnung | Rechtsgrundlage Kanton | Zuständige Stelle<br>gemäss Art. 8 des<br>Bundesgesetzes<br>vom 5. Oktober<br>2007 über<br>Geoinformation<sup>1</sup><br>[Kantonale<br>Fachstelle] | ÖREB-Kataster<br>(B = Festlegung Bund,<br>K = Festlegung Kanton) | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Identifikator<sup>2</sup> |
 |---|---|---|---|---|---|---|---|
-| Höhen (amtliche Vermessung) | LS 704.1<br>§ 22 Abs. 1 lit. a | Gemeinden<br>[ARE] |  | A | ja | ja | 57 |
-| Nomenklatur (amtliche Vermessung) | LS 704.1<br>§ 22 Abs. 1 lit. a | Gemeinden<br>[ARE] |  | A | ja | ja | 58 |
 | Liegenschaften (amtliche Vermessung) | LS 704.1<br>§ 22 Abs. 1 lit. a | Gemeinden<br>[ARE] |  | A | ja | ja | 59 |
 | Gebäudeadressen, Teil Ortschaften<br>(amtliche Vermessung) | LS 704.12<br>§§ 1 Abs. 2 lit. d, 31–34 | ARE |  | A | ja | ja | 60A |
 | Gebäudeadressen, übrige Objekte<br>und Attribute (amtliche Vermessung) | LS 704.12<br>§§ 31–34 | Gemeinden<br>[ARE] |  | A | ja | ja | 60B |
@@ -276,11 +275,11 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Nutzungsplanung: kantonale<br>und regionale Nutzungszonen | LS 700.1<br>§§ 2, 36–44a<br>LS 701.12 | ARE | B | A | ja | ja | 73A |
 | Nutzungsplanung: kommunale Bau- und Zonenordnung | LS 700.1<br>§§ 2, 45–78, 88, 89<br>LS 701.12 | Gemeinden<br>[ARE] | B | A | ja | ja | 73B |
 | Stand der Erschliessung |  | Gemeinden<br>[ARE] |  | A | ja | ja | 74 |
-| Planungszonen | LS 700.1<br>§ 346 | ARE |  | A | ja | ja | 76 |
+| Planungszonen | LS 700.1<br>§ 346 | ARE | B | A | ja | ja | 76 |
+| Fuss- und Wanderwegnetze<br>überkommunal | LS 722.1<br>LS 700.1<br>§ 30 Abs. 4 lit. d | AFM<sup>8</sup> |  | A | ja | ja | 79A |
 
 | Bezeichnung | Rechtsgrundlage Kanton | Zuständige Stelle<br>gemäss Art. 8 des<br>Bundesgesetzes<br>vom 5. Oktober<br>2007 über<br>Geoinformation<sup>1</sup><br>[Kantonale<br>Fachstelle] | ÖREB-Kataster<br>(B = Festlegung Bund,<br>K = Festlegung Kanton) | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Identifikator<sup>2</sup> |
 |---|---|---|---|---|---|---|---|
-| Fuss- und Wanderwegnetze<br>überkommunal | LS 722.1<br>LS 700.1<br>§ 30 Abs. 4 lit. d | AFM<sup>8</sup> |  | A | ja | ja | 79A |
 | Fuss- und Wanderwegnetze kommunal | LS 722.1<br>LS 700.1<br>§ 31 Abs. 2 | Gemeinden<br>[AFM<sup>8</sup>] |  | A | ja | ja | 79B |
 | Hochwasserschutz und -sicherheit<br>(kantonale und regionale Oberflächengewässer, Grundlagendaten) | LS 724.11<br>§ 13 Abs. 1 und 4<br>LS 724.112<br>§§ 1, 3 | AWEL |  | A | ja | ja | 81A |
 | Hochwasserschutz und -sicherheit<br>(übrige Oberflächengewässer, weitere<br>Erhebungen) | LS 724.11<br>§ 13 Abs. 2<br>LS 724.112<br>§ 9 | Gemeinden<br>[AWEL] |  | A | ja | ja | 81B |
@@ -294,10 +293,10 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Kommunale Entwässerungsplanung<br>GEP | LS 711.1<br>§ 14<br>LS 711.11<br>§ 8 | Gemeinden<br>[AWEL] |  | A | ja | ja | 129 |
 | Gewässerschutzbereiche | LS 711.1<br>§ 3<br>LS 711.11<br>§§ 2, 3 | AWEL |  | A | ja | ja | 130 |
 | Grundwasserschutzzonen | LS 711.1<br>§§ 3, 7 Abs. 2 lit. b, 34, 35<br>LS 711.11<br>§§ 2, 3 | Gemeinden<br>[AWEL] | B | A | ja | ja | 131 |
-
-| Bezeichnung | Rechtsgrundlage Kanton | Zuständige Stelle<br>gemäss Art. 8 des<br>Bundesgesetzes<br>vom 5. Oktober<br>2007 über<br>Geoinformation<sup>1</sup><br>[Kantonale<br>Fachstelle] | ÖREB-Kataster<br>(B = Festlegung Bund,<br>K = Festlegung Kanton) | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Identifikator<sup>2</sup> |
-|---|---|---|---|---|---|---|---|
 | Grundwasserschutzareale | LS 711.1<br>§§ 3, 34, 37<br>LS 711.11<br>§ 2 lit. f | AWEL | B | A | ja | ja | 132 |
+
+| Bezeichnung | Rechtsgrundlage Kanton | Zuständige Stelle<br>gemäss Art. 8 des<br>Bundesgesetzes<br>vom 5. Oktober<br>2007 über<br>Geoinformation<sup>1</sup><br>[Kantonale<br>Fachstelle] | ÖREB-Kataster<br>(B = Festlegung Bund,<br>K = Festlegung Kan- | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Identifikator<sup>2</sup> |
+|---|---|---|---|---|---|---|---|
 | Wasserqualität (weitere Erhebungen) | LS 711.11<br>§ 3 lit. c | AWEL |  | B | nein | nein | 134 |
 | Hydrologische Verhältnisse<br>(weitere Erhebungen) | LS 724.11<br>§ 8 | AWEL |  | A | ja | ja | 136 |
 | Trinkwasserversorgung<br>(weitere Erhebungen) | LS 724.11<br>§ 27 Abs. 1 | Gemeinden<br>[AWEL] |  | B | nein | nein | 138 |
@@ -311,14 +310,14 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Lärmempfindlichkeitsstufen<br>(in Nutzungszonen) | LS 700.21<br>§ 14 | Gemeinden<br>[ARE] | B | A | ja | ja | 145 |
 | Rebbaukataster | LS 916.51<br>§§ 13, 15 | ALN |  | A | ja | ja | 151 |
 | Landwirtschaftliche Kulturflächen | LS 702.11<br>§ 13 Abs. 2<br>LS 702.25 | ALN |  | A | ja | ja | 153 |
-| Gebietsüberwachung<br>Schadorganismen | LS 910.1<br>§ 161 | AWEL/ALN |  | A | ja | ja | 154 |
+| Gebietsüberwachung besonders<br>gefährlicher Schadorganismen | LS 910.1<br>§ 161 | AWEL/ALN |  | A | ja | ja | 154 |
 | Statische Waldgrenzen |  | ALN | B | A | ja | ja | 157 |
 | Waldabstandslinien | LS 700.1<br>§§ 66, 262 | Gemeinden<br>[ARE] | B | A | ja | ja | 159 |
-| Waldreservate | LS 921.11<br>§ 9 Abs. 2 | ALN |  | A | ja | ja | 160 |
+| Waldreservate | LS 921.11<br>§ 9 Abs. 2 | ALN | B | A | ja | ja | 160 |
+| Forstliche Planung (Standortverhältnisse, Waldfunktionen) | LS 921.1<br>§ 12<br>LS 921.11<br>§ 4 | ALN |  | A | ja | ja | 161 |
 
 | Bezeichnung | Rechtsgrundlage Kanton | Zuständige Stelle<br>gemäss Art. 8 des<br>Bundesgesetzes<br>vom 5. Oktober<br>2007 über<br>Geoinformation<sup>1</sup><br>[Kantonale<br>Fachstelle] | ÖREB-Kataster<br>(B = Festlegung Bund,<br>K = Festlegung Kanton) | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Identifikator<sup>2</sup> |
 |---|---|---|---|---|---|---|---|
-| Forstliche Planung (Standortverhältnisse, Waldfunktionen) | LS 921.1<br>§ 12<br>LS 921.11<br>§ 4 | ALN |  | A | ja | ja | 161 |
 | Gefahrenkarten | LS 724.11<br>§ 22 Abs. 2 | AWEL |  | A | ja | ja | 166 |
 | Gefahrenkataster<br>(Ereigniskataster Hochwasser) | LS 724.11<br>§ 22 Abs. 2 | AWEL |  | A | ja | ja | 167 |
 | Jagdbanngebiete kantonal<br>(Wildschongebiete) | LS 922.1<br>§§ 4, 10 | ALN |  | A | ja | ja | 168 |
@@ -329,17 +328,18 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Kantonale Ausnahmetransportrouten | LS 722.15<br>§ 22 | AFM<sup>8</sup> |  | A | ja | ja | 184 |
 | Rodungen und Rodungsersatz |  | ALN |  | A | ja | ja | 185 |
 | Pärke von nationaler Bedeutung |  | ALN |  | A | ja | ja | 187 |
-| Kantonales Inventar der Kulturgüter<br>von lokaler Bedeutung | LS 702.11<br>§ 23 | Gemeinden<br>[ARE] |  | A | ja | nein | 188A |
-| Kantonales Inventar der Kulturgüter<br>von regionaler Bedeutung | LS 702.11<br>§ 23 | ARE |  | A | ja | nein | 188B |
+| Kantonales Inventar der Kulturgüter<br>von lokaler Bedeutung | LS 702.11<br>§ 23<br>LS 101<br>Art. 103 | Gemeinden<br>[ARE] |  | A | ja | nein | 188A |
+| Kantonales Inventar der Kulturgüter<br>von regionaler Bedeutung | LS 702.11<br>§ 23<br>LS 101<br>Art. 103 | ARE |  | A | ja | nein | 188B |
 | Kantonales Inventar der Trockenwiesen<br>und -weiden von lokaler Bedeutung | LS 700.1<br>§§ 203, 211 Abs. 2 | Gemeinden<br>[ALN] |  | A | ja | ja | 189A |
 | Kantonales Inventar der Trockenwiesen<br>und -weiden von nationaler und<br>regionaler Bedeutung | LS 700.1<br>§§ 203, 211 Abs. 1 | ALN |  | A | ja | ja | 189B |
-| Gewässerraum | LS 724.112<br>§ 15 | AWEL | K | A | ja | ja | 190 |
+| Gewässerraum | LS 724.112<br>§ 15 | AWEL | B | A | ja | ja | 190 |
 | Planung der Revitalisierungen<br>von Gewässern |  | AWEL |  | A | ja | ja | 191 |
 | Planung und Berichterstattung<br>der Sanierung Wasserkraft |  | AWEL |  | A | ja | ja | 192 |
-| Stauanlagen unter kantonaler Aufsicht |  | AWEL |  | A | ja | ja | 194 |
+| Stauanlagen unter kantonaler Aufsicht |  | sWEL |  | A | ja | ja | 194 |
 | Ruhezonen für Wildtiere<br>(inkl. Routennetz) |  | ALN |  | A | ja | ja | 195 |
+| Lage und angrenzende Bereiche<br>gemäss Störfallverordnung<br>(Erhebungen der Kantone) | LS 710.6<br>§ 2 Abs. 3 | AWEL |  | A | ja | nein | 210A |
 
-# Anhang 2 <sup>7, 9</sup>
+# Anhang 2 <sup>7, 9, 10</sup>
 
 # Geobasisdaten des kantonalen Rechts in der Zuständigkeit von Kanton und Gemeinden
 
@@ -394,7 +394,7 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Ski- und Schlittellinien | LS 700.1<br>§§ 111–113 | Gemeinden [ARE] |  | A | ja | ja | 3 | 56-ZH |
 | Werkpläne kantonaler Werke | LS 700.1<br>§§ 114, 115 | ARE |  | A | ja | ja | 3 | 57-ZH |
 | Werkpläne kommunaler Werke | LS 700.1<br>§§ 114, 115 | Gemeinden [ARE] |  | A | ja | ja | 3 | 58-ZH |
-| Quartierplan | LS 700.1<br>§§ 123–177<br>LS 701.13 | Gemeinden [ARE] |  | A | ja | ja | 1 | 59-ZH |
+| Quartierplan | LS 700.1<br>§§ 123–177<br>LS 701.13 | Gemeinden [ARE] | X | A | ja | ja | 1 | 59-ZH |
 | Gebietssanierungen/<br>Gesamterneuerungen | LS 700.1<br>§§ 186–202 | Gemeinden [ARE] |  | A | ja | ja | 3 | 60-ZH |
 | Inventar der Waldstandorte von<br>naturkundlicher Bedeutung (WNB) | LS 700.1<br>§ 203 Abs. 2 | ALN |  | A | ja | ja | 1 | 61-ZH |
 | Lärmübersicht für Bauvorhaben | LS 700.6<br>§ 7, Anhang Ziff. 3.2 | TBA |  | A | ja | ja | 1 | 62-ZH |
@@ -403,12 +403,12 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 
 | Bezeichnung | Rechtsgrundlage | Zuständige Stelle<br>gemäss § 6<br>Kantonales Geoinformationsgesetz<br>vom 24. Oktober<br>2011 (KGeoIG)<br>[Kantonale<br>Fachstelle] | ÖREB-Kataster | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Priorität | Identifikator<sup>3</sup> |
 |---|---|---|---|---|---|---|---|---|
-| Inventar der Natur- und Landschaftsschutzobjekte von überkommunaler<br>Bedeutung | LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. a, b, 8, 13–22 | ALN/ARE |  | A | ja | ja | 2 | 65-ZH |
+| Inventar der Naturschutzobjekte<br>von überkommunaler Bedeutung | LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. a, 8, 13–18 a | ALN |  | A | ja | ja | 2 | 65-ZH |
 | Inventar der Natur- und Landschaftsschutzobjekte von kommunaler<br>Bedeutung | LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. a, b, 8, 13–22 | Gemeinden [ALN] |  | A | ja | ja | 1 | 66-ZH |
-| Inventar der Denkmalschutzobjekte<br>von kantonaler und regionaler<br>Bedeutung | LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. c, 8, 23–28 | ARE |  | A | ja | ja | 2 | 67-ZH |
-| Inventar der Denkmalschutzobjekte<br>von kommunaler Bedeutung | LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. c, 8, 23–28 | Gemeinden [ARE] |  | A | ja | ja | 2 | 68-ZH |
+| Inventar der Denkmalschutzobjekte<br>von kantonaler und regionaler<br>Bedeutung | LS 101<br>Art. 103<br>LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. c, 8, 23–28 | ARE |  | A | ja | ja | 2 | 67-ZH |
+| Inventar der Denkmalschutzobjekte<br>von kommunaler Bedeutung | LS 101<br>Art. 103<br>LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. c, 8, 23–28 | Gemeinden [ARE] |  | A | ja | ja | 2 | 68-ZH |
 | Inventar der archäologischen Zonen | LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. d, 8 | ARE |  | A | ja | ja | 2 | 69-ZH |
-| Inventar der Ortsbildschutzobjekte von<br>kantonaler und regionaler Bedeutung | LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. e, 8, 23–28 | ARE |  | A | ja | ja | 2 | 70-ZH |
+| Inventar der Ortsbildschutzobjekte von<br>kantonaler und regionaler Bedeutung | LS 700.1<br>§ 203<br>LS 702.11<br>§ 203 | ARE |  | A | ja | ja | 2 | 70-ZH |
 | Inventar der Ortsbildschutzobjekte<br>von kommunaler Bedeutung | LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. e, 8, 23–28 | Gemeinden [ARE] |  | A | ja | ja | 2 | 71-ZH |
 | Allgemeinverbindliche Schutzanordnung zu Natur- und Landschafts-<br>schutzobjekten von überkommunaler<br>Bedeutung | LS 700.1<br>§ 205<br>LS 702.11<br>§§ 4–11a, 13–22 | ALN/ARE |  | A | ja | ja | 2 | 72-ZH |
 | Allgemeinverbindliche Schutzanordnung zu Naturschutzobjekten<br>von kommunaler Bedeutung | LS 700.1<br>§ 205<br>LS 702.11<br>§§ 4–11a, 13–18a | Gemeinden<br>[ALN/ARE] |  | A | ja | ja | 2 | 73-ZH |
@@ -416,10 +416,10 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Industrie- und Gewerbekataster | LS 711.11<br>§ 3 lit. x | AWEL |  | B | nein | nein | 3 | 80-ZH |
 | Kataster der Abwassereinleitungen<br>in Oberflächengewässern | LS 711.11<br>§ 3 lit. x | AWEL |  | A | ja | ja | 3 | 81-ZH |
 | Kataster der bewilligten Versickerungsanlagen | LS 711.11<br>§ 3a Abs. 1 lit. f | Gemeinden<br>[AWEL] |  | A | ja | ja | 2 | 82-ZH |
-| Kantonaler Tankkataster<br>(ohne Stadt Zürich) | LS 711.11<br>§§ 20, 28 | AWEL |  | B | nein | nein | 1 | 83-ZH |
 
 | Bezeichnung | Rechtsgrundlage | Zuständige Stelle<br>gemäss § 6<br>Kantonales Geoinformationsgesetz<br>vom 24. Oktober<br>2011 (KGeoIG)<br>[Kantonale<br>Fachstelle] | ÖREB-Kataster | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Priorität | Identifikator<sup>3</sup> |
 |---|---|---|---|---|---|---|---|---|
+| Kantonaler Tankkataster<br>(ohne Stadt Zürich) | LS 711.11<br>§§ 20, 28 | AWEL |  | B | nein | nein | 1 | 83-ZH |
 | Kommunaler Tankkataster<br>(nur Stadt Zürich) | LS 711.11<br>§§ 20, 28 | Gemeinden<br>[AWEL] |  | B | nein | nein | 1 | 84-ZH |
 | Wärmenutzungsatlas | LS 711.11<br>§ 36 | AWEL |  | A | ja | ja | 1 | 85-ZH |
 | Kantonaler Anlagekataster der<br>Feuerungsanlagen (ZH ohne Städte<br>Zürich und Winterthur) | LS 713.11 | AWEL |  | A | ja | ja | 3 | 86-ZH |
@@ -454,12 +454,10 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Verkehrsanordnungen Staats- und<br>Gemeindestrassen (nur Städte Zürich<br>und Winterthur) | LS 741.2<br>§§ 3ff., 27 | Gemeinden<br>[KAPO] |  | A | ja | ja | 1 | 111-ZH |
 | Verkehrsanordnungen Gemeindestrassen (ohne Städte Zürich und<br>Winterthur) | LS 741.2<br>§§ 3ff. | KAPO |  | A | ja | ja | 1 | 112-ZH |
 | Verkehrsanordnungen Strassennetz<br>Flughafenbereich | LS 741.2<br>§§ 3ff., 22 | KAPO |  | A | ja | ja | 1 | 113-ZH |
-| Strassenverkehrsunfallstatistik (ZH<br>ohne Städte Zürich und Winterthur) | LS 741.2<br>§ 23 | KAPO |  | A | ja | ja | 1 | 114-ZH |
+| Pläne und Bewilligungen der nicht<br>eidgenössisch konzessionierten<br>Seilbahnen und Skilifte | LS 743.1<br>LS 743.2 | AFM<sup>8</sup> |  | A | ja | ja | 3 | 116-ZH |
 
 | Bezeichnung | Rechtsgrundlage | Zuständige Stelle<br>gemäss § 6<br>Kantonales Geoinformationsgesetz<br>vom 24. Oktober<br>2011 (KGeoIG)<br>[Kantonale<br>Fachstelle] | ÖREB-Kataster | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Priorität | Identifikator<sup>3</sup> |
 |---|---|---|---|---|---|---|---|---|
-| Strassenverkehrsunfallstatistik<br>(nur Städte Zürich und Winterthur) | LS 741.2<br>§§ 23, 27 | Gemeinden<br>[KAPO] |  | A | ja | ja | 1 | 115-ZH |
-| Pläne und Bewilligungen der nicht<br>eidgenössisch konzessionierten<br>Seilbahnen und Skilifte | LS 743.1<br>LS 743.2 | AFM<sup>8</sup> |  | A | ja | ja | 3 | 116-ZH |
 | Verkehrsanordnungen auf Gewässern | LS 747.1<br>§ 4 Abs. 1 lit. a<br>LS 747.11<br>§§ 8, 11<br>LS 747.2<br>Art. 15 | KAPO |  | A | ja | ja | 2 | 117-ZH |
 | Kantonale Sperrgebiete Schifffahrt | LS 747.11<br>§ 10 Abs. 2 | KAPO |  | A | ja | ja | 2 | 118-ZH |
 | Kommunale Sperrgebiete Schifffahrt | LS 747.11<br>§ 10 Abs. 1 | Gemeinden<br>[KAPO] |  | A | ja | ja | 3 | 119-ZH |
@@ -474,16 +472,15 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Einsatzgebiete Stützpunktfeuerwehren | LS 861.1<br>§ 19<br>LS 861.2<br>§ 4 | GVZ |  | A | ja | ja | 2 | 128-ZH |
 | Einsatzgebiet Flughafenfeuerwehr | LS 861.1<br>§ 21 | GVZ |  | A | ja | ja | 2 | 129-ZH |
 | Einsatzgebiete Ortsfeuerwehren | LS 861.2<br>§§ 3, 8 | Gemeinden [GVZ] |  | A | ja | ja | 2 | 130-ZH |
+| Schätzungskreise<br>(Gebäudeversicherung) | LS 862.1<br>§ 5 Abs. 2 | GVZ |  | A | ja | ja | 3 | 131-ZH |
 
 | Bezeichnung | Rechtsgrundlage | Zuständige Stelle<br>gemäss § 6<br>Kantonales Geoinformationsgesetz<br>vom 24. Oktober<br>2011 (KGeoIG)<br>[Kantonale<br>Fachstelle] | ÖREB-Kataster | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Priorität | Identifikator<sup>3</sup> |
 |---|---|---|---|---|---|---|---|---|
-| Schätzungskreise<br>(Gebäudeversicherung) | LS 862.1<br>§ 5 Abs. 2 | GVZ |  | A | ja | ja | 3 | 131-ZH |
 | Gebäudedaten | LS 862.1<br>§§ 10–17<br>LS 704.12<br>§ 18 Abs. 1 lit. f | GVZ |  | A | ja | ja | 1 | 132-ZH |
 | Beizugsgebiete Bodenverbesserungs- und Unterhaltsgenossenschaften | LS 910.1<br>§ 50 | ALN |  | A | ja | ja | 2 | 133-ZH |
 | Flurwegverzeichnis | LS 910.1<br>§ 108 Abs. 1 lit. b | Gemeinden [ALN] |  | A | ja | ja | 3 | 134-ZH |
 | Genossenschaftswegverzeichnis | LS 910.1<br>§ 108 Abs. 1 lit. a | ALN |  | A | ja | ja | 3 | 135-ZH |
 | Walderschliessung | LS 910.1<br>§ 108 Abs. 2 | ALN |  | B | nein | nein | 1 | 136-ZH |
-| Tierabfallsammelstellen und<br>Einzugsgebiete | LS 916.21<br>§ 5<br>LS 916.22<br>§ 14 | Gemeinden<br>[VETA] |  | A | ja | ja | 3 | 137-ZH |
 | Bieneninspektionskreise und -regionen | SR 916.401<br>Art. 18aff.<br>LS 916.22 | VETA |  | A | ja | ja | 3 | 138-ZH |
 | Kantonale Walderhebungen<br>(Planungsgrundlagen) | LS 921.1<br>§ 14<br>LS 921.11<br>§ 9 | ALN |  | A | ja | opt. | 1 | 139-ZH |
 | Forstliche Ausführungsplanung<br>(Betriebspläne) | LS 921.1<br>§ 13<br>LS 921.11<br>§§ 7, 8 | ALN |  | C | nein | nein | 2 | 140-ZH |
@@ -494,30 +491,33 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Wildschongebiete der Gemeinden | LS 922.1<br>§ 3 | Gemeinden [ALN] |  | A | ja | ja | 1 | 145-ZH |
 | Freiangelfischerei | LS 923.1<br>§ 3 | ALN |  | A | ja | ja | 2 | 146-ZH |
 | Fischfangreviere (Pachtgewässer) | LS 923.1<br>§§ 4 Abs. 1 lit. a, b, 12 | ALN |  | A | ja | ja | 2 | 147-ZH |
+| Fischfanggebiete (Patentgewässer) | LS 923.1<br>§§ 3, 4 Abs. 1 lit. c, d, 20 | ALN |  | A | ja | ja | 3 | 148-ZH |
+| B-Betriebe (Bio-Risikokataster) | LS 528.1<br>§ 26 lit. e | AWEL |  | C | nein | nein | 1 | 151-ZH |
 
 | Bezeichnung | Rechtsgrundlage | Zuständige Stelle<br>gemäss § 6<br>Kantonales Geoinformationsgesetz<br>vom 24. Oktober<br>2011 (KGeoIG)<br>[Kantonale<br>Fachstelle] | ÖREB-Kataster | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Priorität | Identifikator<sup>3</sup> |
 |---|---|---|---|---|---|---|---|---|
-| Fischfanggebiete (Patentgewässer) | LS 923.1<br>§§ 3, 4 Abs. 1 lit. c, d, 20 | ALN |  | A | ja | ja | 3 | 148-ZH |
-| B-Betriebe (Bio-Risikokataster) | LS 528.1<br>§ 26 lit. e | AWEL |  | C | nein | nein | 1 | 151-ZH |
 | Kindes- und Erwachsenenschutzkreise | LS 232.3<br>§§ 2, 3 | GAZ |  | A | ja | ja | 2 | 152-ZH |
 | Lichtsignalinventar Staatsstrassen<br>(ohne Städte Zürich und Winterthur) | LS 722.1<br>§ 3 lit. f | TBA |  | A | ja | ja |  | 153-ZH |
+| Inventar der Landschaftsschutzobjekte<br>von überkommunaler Bedeutung | LS 700.1<br>§ 203<br>LS 702.11<br>§§ 4–6, 7 lit. b, 8, 19–22 | ARE |  | A | ja | ja |  | 155-ZH |
 
-# Anhang 3 <sup>7</sup>
+# Anhang 3
+
+# 7, 10
 
 # Andere Geodaten des Kantons
 
-| Bezeichnung | Zuständige Stelle | -berechtigungsstufe Zugangs | Freie Nutzung undWeitergabe | Download-Dienst | 4 Identifikator |
+| Bezeichnung | Zuständige<br>Stelle | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Identifikator<sup>4</sup> |
 |---|---|---|---|---|---|
 | Aquatische Neozoen | AWEL | A | ja | opt. | 2-GIS-ZH |
 | Baustellenkarte | TBA | A | ja | ja | 3-GIS-ZH |
 | Velonetzplanung | AFM<sup>8</sup> | A | nein | opt. | 6-GIS-ZH |
 | Kreiselinventar | TBA | A | ja | ja | 7-GIS-ZH |
-| Mehrjahresplan Staatsstrassen (ohne Städte Zürich und Winterthur) | TBA | B | nein | nein | 8-GIS-ZH |
+| Mehrjahresplan Staatsstrassen (ohne Städte Zürich<br>und Winterthur) | TBA | B | nein | nein | 8-GIS-ZH |
 | Verkehrslastklassen | TBA | B | nein | nein | 9-GIS-ZH |
 | Prüfperimeter für Bodenverschiebungen (PBV) | ALN | A | ja | ja | 10-GIS-ZH |
 | Geologische Karte | ALN | B | nein | nein | 11-GIS-ZH |
-| Avifaunistisches Monitoring, Probeflächen mit Revierkartierung (Bestandsentwicklung der Vögel) | ALN | A | ja | opt. | 12-GIS-ZH |
-| NO<sub>2</sub>-Modellierung | AWEL | A | ja | ja | 13-GIS-ZH |
+| Avifaunistisches Monitoring, Probeflächen mit<br>Revierkartierung (Bestandsentwicklung der Vögel) | ALN | A | ja | opt. | 12-GIS-ZH |
+| NO2-Modellierung | AWEL | A | ja | ja | 13-GIS-ZH |
 | Bodenkarte | ALN | A | ja | ja | 14-GIS-ZH |
 | Zonen des Verkehrsmodells | AFM<sup>8</sup> | A | ja | ja | 15-GIS-ZH |
 | Waldareal | ALN | A | ja | ja | 16-GIS-ZH |
@@ -526,46 +526,50 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Libelleninventar des Kantons Zürich (1984) | ALN | A | ja | opt. | 19-GIS-ZH |
 | Reptilieninventar des Kantons Zürich (1993) | ALN | A | ja | opt. | 20-GIS-ZH |
 | Tagfalterinventar | ALN | A | ja | opt. | 21-GIS-ZH |
-| Inventar der Obstgärten von überkommunaler (Kant./Reg.) Bedeutung (Entwurf 1990) | ALN | A | ja | opt. | 22-GIS-ZH |
+| Inventar der Obstgärten von überkommunaler<br>(Kant./Reg.) Bedeutung (Entwurf 1990) | ALN | A | ja | opt. | 22-GIS-ZH |
 | Heuschreckeninventar des Kantons Zürich (1990/1998) | ALN | A | ja | opt. | 23-GIS-ZH |
 | Grundstücks-Lageklassen | KSTA | A | ja | opt. | 24-GIS-ZH |
 | Baugrundarchiv des Tiefbauamtes des Kantons Zürich | TBA | B | nein | opt. | 25-GIS-ZH |
 | Belastungsdaten des Verkehrsmodells | AFM<sup>8</sup> | A | ja | opt. | 27-GIS-ZH |
 
-<sup>4</sup> Allen Geobasisdaten wird ein eindeutiger numerischer Identifikator zugeordnet. Neue Geobasisdaten werden fortlaufend nummeriert.
+*Allen Geobasisdaten wird ein eindeutiger numerischer Identifikator zugeordnet. Neue Geobasisdaten werden fortlaufend nummeriert.*
 
-| Bezeichnung | Zuständige Stelle | -berechtigungsstufe Zugangs | Freie Nutzung undWeitergabe | Download-Dienst | <sup>4</sup>Identifikator |
+Allen Geobasisdaten wird ein eindeutiger numerischer Identifikator zugeordnet. Neue Geobasisdaten werden fortlaufend nummeriert.
+
+| Bezeichnung | Zuständige<br>Stelle | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Identifikator<sup>4</sup> |
 |---|---|---|---|---|---|
-| Landwirtschaftliche Zonengrenzen | ALN | A | ja | opt. | 28-GIS-ZH |
 | Kiesrohstoffkarte | AWEL | A | ja | opt. | 29-GIS-ZH |
-| Kantonale Fördergebiete für den ökologischen Ausgleich und Objekte von überkommunaler Bedeutung | ALN | A | ja | opt. | 30-GIS-ZH |
+| Kantonale Fördergebiete für den ökologischen Ausgleich<br>und Objekte von überkommunaler Bedeutung | ALN | A | ja | opt. | 30-GIS-ZH |
 | NIS-Kataster | AWEL | A | ja | ja | 31-GIS-ZH |
-| Inventar der geologischen und geomorphologischen Objekte des Kantons Zürich (1975/1980) | ALN | A | ja | opt. | 32-GIS-ZH |
+| Inventar der geologischen und geomorphologischen<br>Objekte des Kantons Zürich (1975/1980) | ALN | A | ja | opt. | 32-GIS-ZH |
 | Feinstaub-Modellierung | AWEL | A | ja | ja | 33-GIS-ZH |
-| Durchschnittliches Baujahr der bestehenden Gebäude im ha-Raster | AWEL | A | ja | opt. | 34-GIS-ZH |
+| Durchschnittliches Baujahr der bestehenden Gebäude<br>im ha-Raster | AWEL | A | ja | opt. | 34-GIS-ZH |
 | Summe des bestehenden Gebäudevolumens im ha-Raster | AWEL | A | ja | opt. | 35-GIS-ZH |
 | Neophytenkataster | AWEL | A | ja | opt. | 36-GIS-ZH |
 | Lichte Wälder Kanton Zürich | ALN | A | ja | ja | 37-GIS-ZH |
 | Einzugsgebiete Oberflächengewässer | AWEL | A | ja | opt. | 39-GIS-ZH |
 | Hinweisflächen für anthropogene Böden | ALN | A | ja | ja | 40-GIS-ZH |
 | Fallwild | ALN | A | ja | opt. | 41-GIS-ZH |
-| Feuerbrand-Schutzobjekte | ALN | A | ja | opt. | 42-GIS-ZH |
+| Feuerbrand, Gebiete geringer Prävalenz | ALN | A | ja | opt. | 42-GIS-ZH |
 | Sportanlagen | DS | A | ja | opt. | 43-GIS-ZH |
 | Lärmbelastungsklasse der Strasse | TBA | B | nein | opt. | 44-GIS-ZH |
 | Werkhöfe TBA | TBA | A | ja | ja | 45-GIS-ZH |
 | Wildtierkorridore Kanton Zürich | ALN | A | ja | opt. | 46-GIS-ZH |
-| Versicherungsangaben Gebäude (Gebäudeeigentümer, Gebäudeverwalter, Bauzeitversicherung, weitere) | GVZ | B | nein | ja | 47-GIS-ZH |
-| Betreuungs- und Unterhaltsdokumentation für überkommunale Schutzgebiete | ALN | A | ja | opt. | 48-GIS-ZH |
-| Archiv für Betreuungs- und Unterhaltsdokumentation für überkommunale Schutzgebiete | ALN | A | ja | opt. | 49-GIS-ZH |
-| Umsetzungsdokumentation Aktionsplan Lichter Wald Kanton Zürich | ALN | A | ja | opt. | 50-GIS-ZH |
-| Modellierte Potenziale für naturnahe Lebensräume im Kanton Zürich | ALN | A | ja | opt. | 51-GIS-ZH |
-| Modellierter Biotopvernetzungsgrad für Lebensräume im Kanton Zürich | ALN | A | ja | opt. | 52-GIS-ZH |
+| Versicherungsangaben Gebäude (Gebäudeeigentümer,<br>Gebäudeverwalter, Bauzeitversicherung, weitere) | GVZ | B | nein | ja | 47-GIS-ZH |
+| Betreuungs- und Unterhaltsdokumentation für<br>überkommunale Schutzgebiete | ALN | A | ja | opt. | 48-GIS-ZH |
+| Archiv für Betreuungs- und Unterhaltsdokumentation<br>für überkommunale Schutzgebiete | ALN | A | ja | opt. | 49-GIS-ZH |
+| Umsetzungsdokumentation Aktionsplan Lichter Wald<br>Kanton Zürich | ALN | A | ja | opt. | 50-GIS-ZH |
+| Modellierte Potenziale für naturnahe Lebensräume<br>im Kanton Zürich | ALN | A | ja | opt. | 51-GIS-ZH |
+| Modellierter Biotopvernetzungsgrad für Lebensräume<br>im Kanton Zürich | ALN | A | ja | opt. | 52-GIS-ZH |
 | Geschützte und schützenswerte überkommunale Naturschutzgebiete im Kanton Zürich | ALN | A | ja | opt. | 53-GIS-ZH |
 | Kantonale Obstgartenzuschlagszonen | ALN | A | ja | opt. | 54-GIS-ZH |
 | Skatingrouten | TBA | A | ja | ja | 55-GIS-ZH |
-| Tempo-30- und Begegnungszonen (ohne Städte Zürich und Winterthur) | KAPO | A | ja | ja | 56-GIS-ZH |
-| Standortdatenblätter für Basisstationen öffentlicher Mobilfunknetze (Planungsdaten) | AWEL | A | ja | opt. | 57-GIS-ZH |
-| Schätzungsangaben Gebäude (Schätzdatum und -grund, Meldegründe, Gebäudereferenz, Basiswert, Schätzwert, weitere) | GVZ | B | nein | ja | 58-GIS-ZH |
+| Tempo-30- und Begegnungszonen (ohne Städte Zürich<br>und Winterthur) | KAPO | A | ja | ja | 56-GIS-ZH |
+
+| Bezeichnung | Zuständige<br>Stelle | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Identifikator<sup>4</sup> |
+|---|---|---|---|---|---|
+| Standortdatenblätter für Basisstationen öffentlicher<br>Mobilfunknetze (Planungsdaten) | AWEL | A | ja | opt. | 57-GIS-ZH |
+| Schätzungsangaben Gebäude (Schätzdatum und -grund,<br>Meldegründe, Gebäudereferenz, Basiswert, Schätzwert,<br>weitere) | GVZ | B | nein | ja | 58-GIS-ZH |
 | Nationalstrassenentwässerung | TBA | B | nein | opt. | 59-GIS-ZH |
 | Veloinfrastruktur (Radweg, Radstreifen) | AFM<sup>8</sup> | A | ja | ja | 60-GIS-ZH |
 | Gewässerunterhaltssystem der kantonalen Gewässer | AWEL | C | nein | nein | 61-GIS-ZH |
@@ -618,3 +622,4 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 [^7]: Eingefügt durch RRB vom 30. August 2017 (OS 72, 487; ABl 2017-09-15). In Kraft seit 1. Januar 2018.
 [^8]: Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 655; ABl 2020-12-11). In Kraft seit 1. Januar 2021.
 [^9]: Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 57; ABl 2021-11-05). In Kraft seit 1. Februar 2022.
+[^10]: Fassung gemäss RRB vom 1. November 2023 (OS 78, 538; ABl 2023-11-17). In Kraft seit 1. Januar 2024.
