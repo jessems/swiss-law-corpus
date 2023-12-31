@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/375"
 title: "Ordinanza del DFI del 14 giugno 2021 sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità e la legge federale sulle prestazioni transitorie per i disoccupati anziani"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2021-375-20230101-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-375-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,15 +12,11 @@ format: "akn"
 
 Ordinanza del DFI<br>sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità e la legge federale sulle prestazioni transitorie per i disoccupati anziani
 
-del 14 giugno 2021 (Stato 1° gennaio 2023)
+del 14 giugno 2021 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale dell’interno (DFI),
 
-visto l’articolo 10 capoverso 1<sup>quater</sup> della legge federale del 6 ottobre 2006[^1] <br>sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti <br>e l’invalidità (LPC); <br>visto l’articolo 26*a* dell’ordinanza del 15 gennaio 1971[^2] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità <br>(OPC-AVS/AI);
-
-visto l’articolo 9 capoverso 5 della legge federale del 19 giugno 2020[^3] <br>sulle prestazioni transitorie per i disoccupati anziani (LPTD);
-
-visto l’articolo 15 capoverso 1 dell’ordinanza dell’11 giugno 2021[^4] sulle prestazioni transitorie per i disoccupati anziani,
+visto l’articolo 10 capoverso 1<sup>quater</sup> della legge federale del 6 ottobre 2006[^1] <br>sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti <br>e l’invalidità (LPC); <br>visto l’articolo 26*a* dell’ordinanza del 15 gennaio 1971[^2] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità <br>(OPC-AVS/AI);<br>visto l’articolo 9 capoverso 5 della legge federale del 19 giugno 2020[^3] <br>sulle prestazioni transitorie per i disoccupati anziani (LPTD);<br>visto l’articolo 15 capoverso 1 dell’ordinanza dell’11 giugno 2021[^4] sulle prestazioni transitorie per i disoccupati anziani,
 
 ordina:
 
@@ -286,7 +282,6 @@ Allegato 1
 | Courtelary | 3 |
 | Crémines | 3 |
 | Deisswil bei Münchenbuchsee | 2 |
-| Diemerswil | 3 |
 | Diemtigen | 3 |
 | Diessbach bei Büren | 3 |
 | Dotzigen | 2 |
@@ -778,7 +773,7 @@ Allegato 1
 | Belfaux | 2 |
 | Belmont-Broye | 3 |
 | Billens-Hennens | 3 |
-| Bois-d'Amont | 3 |
+| Bois-d’Amont | 3 |
 | Bossonnens | 2 |
 | Botterens | 3 |
 | Broc | 2 |
@@ -1394,7 +1389,6 @@ Allegato 1
 | Brugg | 2 |
 | Brunegg | 2 |
 | Buchs (AG) | 2 |
-| Burg (AG) | 2 |
 | Buttwil | 3 |
 | Böttstein | 2 |
 | Bözberg | 3 |
@@ -2297,7 +2291,7 @@ Allegato 1
 | Courroux | 2 |
 | Courtedoux | 3 |
 | Courtételle | 2 |
-| Damphreux | 3 |
+| Damphreux-Lugnez | 3 |
 | Delémont | 2 |
 | Develier | 3 |
 | Ederswiler | 3 |
@@ -2307,7 +2301,6 @@ Allegato 1
 | Haute-Ajoie | 3 |
 | Haute-Sorne | 3 |
 | La Baroche | 3 |
-| La Chaux-des-Breuleux | 3 |
 | Lajoux (JU) | 3 |
 | Le Bémont (JU) | 3 |
 | Le Noirmont | 3 |
@@ -2315,7 +2308,6 @@ Allegato 1
 | Les Breuleux | 3 |
 | Les Enfers | 3 |
 | Les Genevez (JU) | 3 |
-| Lugnez | 3 |
 | Mervelier | 3 |
 | Mettembert | 3 |
 | Montfaucon | 3 |
@@ -2351,8 +2343,14 @@ Allegato 2
 |---|---|
 | La Chaux-de-Fonds | 1 persona: 15 336 2 persone: 18 204 3 persone: 19 932 4 persone e più: 21 708 |
 | Le Locle | 1 persona: 15 336 2 persone: 18 204 3 persone: 19 932 4 persone e più: 21 708 |
-| Val-de-Ruz | 1 persona: 16 368 2 persone: 19 416 3 persone: 21 264 4 persone e più: 23 160 |
+| Val-de-Ruz | 1 persona: 16 188 2 persone: 19 212 3 persone: 21 036 4 persone e più: 22 920 |
 | Val-de-Travers | 1 persona: 15 336 2 persone: 18 204 3 persone: 19 932 4 persone e più: 21 708 |
+
+## Vaud
+
+| Comune | Importi massimi (in franchi) |
+|---|---|
+| Oron | 1 persona: 17 040 2 persone: 20 220 3 persone: 22 140 4 persone e più: 24 120 |
 
 [^1]: RS 831.30
 [^2]: RS 831.301
