@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.4"
 title: "Gesetz über die Entlöhnung und Entschädigung von Behörden und Kommissionen"
 lang: "de"
-version: "2019-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/130.4/versions/1653/show_as_json"
+version: "2024-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/130.4/versions/1831/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12931"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Entlöhnung und Entschädigung von Behörden und Kommissione
 
 (Behördengesetz, BehG)
 
-vom 03.09.1999 (Stand 01.01.2019)
+vom 03.09.1999 (Stand 01.01.2024)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -50,6 +50,8 @@ beschliesst:
 <sup>2</sup> Für Verpflichtungen ausserhalb von Obwalden und Nidwalden wird zusätzlich das Bahnbillett erster Klasse vergütet. Ergänzend gilt die Spesenregelung für die kantonale Verwaltung.
 
 <sup>3</sup> Für kantonsrätliche Kommissionen gelten die Ansätze gemäss Art. 11 dieses Gesetzes (übrige Behörden und Kommissionen).
+
+<sup>4</sup> Der Kantonsrat legt für die Anschaffung und den Unterhalt persönlicher IT-Infrastruktur eine jährliche Informatikentschädigung fest. \*
 
 ###### Art. 4 Präsidialzulagen
 
@@ -190,7 +192,8 @@ geändert durch:
 - Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 und 41)
 - Nachtrag vom 3. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 62)
 - Nachtrag vom 26. April 2018, (OGS 2018, 10), Botschaft und Vorlage des Regierungsrates vom 16. Januar 2018, Kantonsratssitzungen vom 15. März 2018 und 26. April 2018 (22.18.01), in Kraft seit 1. Juli 2018 (OGS 2018, 20),
-- Nachtrag vom 17. Dezember 2018 (OGS 2018, 45), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.09), in Kraft seit 1. Januar 2019 (OGS 2019, 4)
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 45), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.09), in Kraft seit 1. Januar 2019 (OGS 2019, 4),
+- Nachtrag vom 14. September 2023 (OGS 2023, 18), Botschaft und Vorlage der Ratsleitung vom 26. Mai 2023, Kantonsratssitzungen vom 30. Juni 2023 und 14. September 2023, in Kraft seit 1. Januar 2024 (OGS 2023, 30)
 
 OGS 1999, 96
 
@@ -217,12 +220,14 @@ OGS 1999, 96
 | 17.12.2018 | 01.01.2019 | Art. 8 Abs. 2 | aufgehoben | OGS 2018, 45 |
 | 17.12.2018 | 01.01.2019 | Art. 8 Abs. 3 | aufgehoben | OGS 2018, 45 |
 | 17.12.2018 | 01.01.2019 | Art. 8 Abs. 4 | aufgehoben | OGS 2018, 45 |
+| 14.09.2023 | 01.01.2024 | Art. 3 Abs. 4 | eingefügt | OGS 2023, 28 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.09.1999 | 01.06.1999 | Erstfassung | OGS 1999, 96 |
+| Art. 3 Abs. 4 | 14.09.2023 | 01.01.2024 | eingefügt | OGS 2023, 28 |
 | Art. 5 | 02.12.2001 | 01.07.2002 | totalrevidiert | OGS 2001, 84 |
 | Art. 5 | 10.04.2003 | 01.01.2003 | totalrevidiert | OGS 2003, 16 |
 | Art. 6 Abs. 1 | 02.12.2001 | 01.07.2002 | geändert | OGS 2001, 84 |
