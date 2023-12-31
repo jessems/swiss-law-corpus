@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.319.1"
 title: "Verordnung über die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211462/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/253878/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33697"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les prestations particulières d'encouragement et de protection
 destinées aux enfants (OPEP)
-du 30.06.2021 (état au 01.01.2022)
+du 30.06.2021 (état au 01.01.2024)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 5, alinéa 2, 16, alinéa 4, 30, alinéa 2, 36, 40 et 51, alinéa 3 de la
@@ -26,8 +26,7 @@ sur proposition de la Direction de l'intérieur et de la justice,
 arrête:
 
 1 Offre de prestations
-Art. 1
-Bases
+Art. 1 Bases
 1
 L’offre cantonale destinée aux enfants ayant un besoin particulier d’encouragement et de protection comprend les prestations de type résidentiel et les
 prestations de type ambulatoire.
@@ -39,8 +38,7 @@ la planification de l’offre et des coûts de la Direction de l’intérieur et
 
 La mise à disposition des prestations relève des prestataires qui ont conclu
 un contrat de prestations conformément à l’article 15 LPEP.
-Art. 2
-Prestations de type résidentiel
+Art. 2 Prestations de type résidentiel
 1
 L’offre cantonale comprend en particulier les prestations de type résidentiel
 suivantes:
@@ -74,8 +72,7 @@ charge dépassant le cadre ordinaire (prestation EHC),
 suivi dans une institution parents-enfant,
 placement chez des parents nourriciers.
 
-Art. 3
-Prestations de type ambulatoire
+Art. 3 Prestations de type ambulatoire
 1
 L’offre cantonale comprend les prestations de type ambulatoire suivantes:
 a
@@ -104,11 +101,9 @@ intervention visant à placer un enfant pour une longue durée,
 formation et perfectionnement des parents nourriciers.
 
 2 Planification de l’offre et des coûts
-Art. 4
-Principes
+Art. 4 Principes
 1
-La planification de l’offre et des coûts est la base nécessaire à la mise à disposition, en nombre suffisant, d’offres de type ambulatoire et de type résidentiel
-variées et de qualité pour les enfants ayant un besoin particulier d’encouragement et de protection.
+La planification de l’offre et des coûts est la base nécessaire à la mise à disposition, en nombre suffisant, d’offres de type ambulatoire et de type résidentiel variées et de qualité pour les enfants ayant un besoin particulier d’encouragement et de protection.
 2
 
 a
@@ -132,13 +127,11 @@ de la couverture des besoins dans les régions, une attention particulière
 
 213.319.1
 
-Art. 5
-Rapport
+Art. 5 Rapport
 1
 La Direction de l’intérieur et de la justice présente tous les quatre ans au
 Conseil-exécutif un rapport sur la planification de l’offre et des coûts.
-Art. 6
-Participation à l’élaboration du rapport
+Art. 6 Participation à l’élaboration du rapport
 1
 Le rapport conformément à l’article 5, alinéa 1 est préparé en particulier avec
 le concours des services suivants:
@@ -150,8 +143,7 @@ les prestataires et leurs organisations spécialisées,
 les commanditaires de prestations et leurs organisations spécialisées,
 les organisations représentant les intérêts des enfants ayants droit.
 
-Art. 7
-Eléments du rapport
+Art. 7 Eléments du rapport
 1
 Le rapport contient en particulier des précisions
 a
@@ -170,8 +162,7 @@ sur les exigences de développement et les objectifs pour le cycle de planificat
 3 Contrats de prestations
 3.1 Dispositions générales
 3.1.1 Organisation des prestataires
-Art. 8
-Organisme responsable
+Art. 8 Organisme responsable
 1
 L’organisme responsable du ou de la prestataire dispose de compétences
 spécifiques nécessaires à l’accomplissement des tâches dans les domaines de
@@ -188,17 +179,15 @@ Une indemnisation appropriée peut leur être accordée pour leur activité bén
 
 4
 
-Art. 9
-
-Organisation dans le contexte de prestations de type exclusivement ambulatoire
+Art. 9 Organisation dans le contexte de prestations de type exclusivement
+ambulatoire
 1
 Les prestataires d’offres de type exclusivement ambulatoire ne sont pas tenus
 de remplir les exigences prévues à l’article 16, alinéas 1 et 2 LPEP en matière
 d’organisation.
 
 3.1.2 Délais
-Art. 10
-Documents pour le controlling des prestations et des finances
+Art. 10 Documents pour le controlling des prestations et des finances
 1
 Il convient de remettre au service compétent de la Direction de l’intérieur et
 de la justice, qui exerce le controlling des prestations et des finances,
@@ -209,8 +198,7 @@ les documents nécessaires, consolidés de manière interne, au plus tard
 jusqu’au 31 mars de l’année suivant l’exercice,
 les documents nécessaires révisés, au plus tard jusqu’au 30 juin de l’année suivant l’exercice.
 
-Art. 11
-Données relatives au recours aux prestations (art. 38 LPEP)
+Art. 11 Données relatives au recours aux prestations (art. 38 LPEP)
 1
 Les prestataires annoncent au service compétent de la Direction de l’intérieur
 et de la justice
@@ -226,7 +214,7 @@ ordinaire ou son interruption.
 3.2.1 Conclusion de contrats
 Art. 12
 1
-Le service compétent de la Direction de l’intérieur et de la justice charge l’or ganisme responsable des prestataires, au moyen d’un contrat de prestations
+Le service compétent de la Direction de l’intérieur et de la justice charge l’organisme responsable des prestataires, au moyen d’un contrat de prestations
 conformément à l’article 15, alinéa 1 LPEP, de la mise à disposition de prestations de type résidentiel
 a
 b
@@ -244,8 +232,7 @@ tenue des comptes.
 213.319.1
 
 3.2.2 Rétribution des prestations
-Art. 13
-Forfait
+Art. 13 Forfait
 1
 La rétribution pour les prestations prévues à l’article 2, alinéa 1, lettres a à g
 est fixée dans le contrat de prestations sous la forme d’un forfait mensuel versé
@@ -260,8 +247,7 @@ fin du mois ou à partir du début du mois jusqu’au jour de la fin de la prest
 
 Dès le début de la prestation, le ou la commanditaire ou le service compétent
 de la Direction de l’intérieur et de la justice verse mensuellement la rétribution.
-Art. 14
-Fin de la prestation
+Art. 14 Fin de la prestation
 1
 Ne sont pas considérés comme mettant fin à la prestation au sens de l’article
 13, alinéa 2
@@ -270,16 +256,14 @@ b
 
 les fugues jusqu’à 30 jours,
 le placement transitoire dans une institution dont les prestations sont financées en vertu des articles 25 et suivants de la loi fédérale du 18 mars
-1994 sur l’assurance-maladie (LAMal)1).
+1994 sur l’assurance-maladie (LAMal)2).
 2
 Dans le cas où une prestation résidentielle se termine à la fin d’une année
 scolaire, le 31 juillet est considéré comme le jour de la fin de la prestation.
-Art. 15
-Composition du forfait
+Art. 15 Composition du forfait
 1
 Le forfait pour la prestation se compose de participations aux frais d’exploitation et d’infrastructure.
-Art. 16
-Participation aux frais d’exploitation
+Art. 16 Participation aux frais d’exploitation
 1
 La participation aux frais d’exploitation se calcule sur la base des coûts d’exploitation dus à la fourniture d’une prestation conformément à l’article 2, alinéa
 1, lettres a à g et du taux moyen d’occupation prévu à l’annexe 1 (art. A1-1).
@@ -288,7 +272,7 @@ La participation aux frais d’exploitation se calcule sur la base des coûts d�
 a
 b
 
-1)
+2)
 
 Ne font pas partie des frais d’exploitation conformément à l’alinéa 1
 les charges d’infrastructure,
@@ -305,24 +289,27 @@ RS 832.10
 La participation aux frais d’exploitation est ajustée à la limite inférieure dont il
 a été convenu contractuellement si la fourniture d’une prestation génère un bénéfice supérieur à dix pour cent du chiffre d’affaires annuel durant trois années
 consécutives.
-Art. 17
-Participation aux frais d’infrastructure
+Art. 16a *
+Adaptation de la participation aux frais d’exploitation
+1
+La participation aux frais d’exploitation se compose d’une part de frais de personnel et d’autre part de frais matériels. La Direction de l’intérieur et de la justice peut adapter chaque année la part des frais de personnel à la progression
+des traitements décidée pour le personnel cantonal et la part des frais matériels à l’indice national des prix à la consommation.
+Art. 17 Participation aux frais d’infrastructure
 1
 La participation aux frais d’infrastructure est de 912 francs par mois.
 2
 
 Un supplément de 152 francs par mois est accordé pour les prestations prévues à l’article 2, alinéa 1, lettre c.
-Art. 18
-Adaptation de la participation aux frais d’infrastructure
+Art. 18 Adaptation de la participation aux frais d’infrastructure
 1
 La participation aux frais d’infrastructure est adaptée à l’indice des prix de la
-construction ainsi qu’au taux hypothécaire de référence à la date de la conclu sion du contrat.
+construction ainsi qu’au taux hypothécaire de référence à la date de la conclusion du contrat.
 
 3.2.3 Présentation, vérification et tenue des comptes
 Art. 19
 1
 L’organisme responsable de droit privé des prestataires s’assure que les
-comptes respectent les normes comptables de la Fondation pour les recommandations relatives à la présentation des comptes (Swiss GAAP RPC) 1).
+comptes respectent les normes comptables de la Fondation pour les recommandations relatives à la présentation des comptes (Swiss GAAP RPC)3).
 2
 
 L’organisme responsable de droit public des prestataires s’assure que les
@@ -334,15 +321,7 @@ La vérification des comptes annuels doit être effectuée par un organe de rév
 
 La convention de prestations règle les modalités de détail sur la tenue des
 comptes, notamment sur l’utilisation de bénéfices.
-
-3.3 Prestations de type ambulatoire
-3.3.1 Conclusion de contrats
-Art. 20
-Base contractuelle
-1
-Le service compétent de la Direction de l’intérieur et de la justice conclut des
-contrats de prestations généraux portant sur la mise à disposition de prestations de type ambulatoire avec les prestataires concernés.
-1)
+3)
 
 Swiss Generally Accepted Accounting Principles, recommandations relatives à la présentation
 des comptes SWISS GAAP RPC; à commander à l’adresse: https://www.fer.ch/fr (sous «Acheter maintenant»)
@@ -351,6 +330,12 @@ des comptes SWISS GAAP RPC; à commander à l’adresse: https://www.fer.ch/fr (
 
 213.319.1
 
+3.3 Prestations de type ambulatoire
+3.3.1 Conclusion de contrats
+Art. 20 Base contractuelle
+1
+Le service compétent de la Direction de l’intérieur et de la justice conclut des
+contrats de prestations généraux portant sur la mise à disposition de prestations de type ambulatoire avec les prestataires concernés.
 2
 
 S’il existe déjà un contrat de prestations au sens de l’article 12, la mise à disposition de prestations de type ambulatoire peut aussi y être inscrite.
@@ -359,8 +344,7 @@ S’il existe déjà un contrat de prestations au sens de l’article 12, la mis
 Le service compétent de la Direction de l’intérieur et de la justice édicte des
 directives sur la fourniture des prestations, les modalités de décompte ainsi
 que sur les exigences en matière de formation et d’expérience professionnelle.
-Art. 21
-Conditions préalables à la conclusion d’un contrat
+Art. 21 Conditions préalables à la conclusion d’un contrat
 1
 La conclusion d’un contrat de prestations général pour les prestataires suppose
 a
@@ -375,21 +359,23 @@ et d’une expérience professionnelle suffisantes,
 la garantie de la continuité de la fourniture des prestations.
 
 3.3.2 Rétribution des prestations
-Art. 22
-Calcul et versement
+Art. 22 Calcul et versement
 1
 La rétribution pour les prestations conformément à l’article 3 est fixée contractuellement sur la base des tarifs figurant à l’annexe 2 (art. A2-1).
 2
 
 Dès le début de la prestation, le ou la commanditaire ou le service compétent
 de la Direction de l’intérieur et de la justice verse la rétribution.
-Art. 23
-Adaptation des tarifs
+Art. 23 Adaptation des tarifs
 1
-Les tarifs peuvent être adaptés chaque année en fonction de la compensation
-du renchérissement décidée pour la rémunération du personnel cantonal.
-Art. 24
-Frais d'interprétation
+Les tarifs peuvent être adaptés chaque année par la Direction de l’intérieur et
+de la justice à la progression des traitements décidée pour le personnel cantonal. *
+
+213.319.1
+
+8
+
+Art. 24 Frais d'interprétation
 1
 Si des prestations décidées d’un commun accord conformément à l’article 3,
 alinéa 1 doivent être fournies, le service compétent de la Direction de l’intérieur
@@ -404,10 +390,6 @@ est au bénéfice d’un brevet fédéral d’interprète communautaire décern�
 par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation ou
 suit une formation donnant lieu à une certification au sens des lettres a ou
 b.
-
-213.319.1
-
-8
 
 4 Rétribution des parents nourriciers
 4.1 Rétribution pour les prestations
@@ -426,12 +408,14 @@ la personne représentant légalement l’enfant;
 d
 les parents nourriciers domiciliés à l’étranger remplissent les conditions
 prévues à l’article 2a de l’ordonnance du Conseil fédéral du 19 octobre
-1977 sur le placement d’enfants (OPE)1).
+1977 sur le placement d’enfants (OPE)4).
 2
 Le contrat de placement règle en particulier
 a
 b
 c
+
+4)
 
 la date du début du rapport de placement,
 le prix de la pension (rétribution pour la prise en charge, l’hébergement et
@@ -439,34 +423,35 @@ la nourriture),
 les dépenses qui ne sont pas couvertes par le montant versé à titre de
 pension (frais accessoires).
 
-4.2 Calcul et versement
-Art. 26
-Calcul de la rétribution
-1
-La rétribution couvre la prise en charge, l’hébergement et la nourriture et correspond au prix de la pension dont il a été convenu dans le contrat de placement.
-2
-
-a
-b
-c
-
-1)
-
-Elle s’élève toutefois au maximum à
-75 francs par jour dans le cas d’un placement de longue durée,
-95 francs par jour dans le cas d’un placement durant la semaine ou lors
-d’une intervention de crise,
-75 francs par jour dans le cas d’un placement régulier en fin de semaine
-ou durant les vacances, qui sert à décharger la famille d’origine ou les parents nourriciers pendant une période de durée limitée.
-
 RS 211.222.338
 
 9
 
 213.319.1
 
-Art. 27
-Augmentation de la rétribution
+4.2 Calcul et versement
+Art. 26 Calcul de la rétribution
+1
+La rétribution couvre la prise en charge, l’hébergement et la nourriture et correspond au prix de la pension dont il a été convenu dans le contrat de placement.
+2
+
+Elle s’élève toutefois au maximum à
+
+a
+b
+
+75 francs par jour dans le cas d’un placement de longue durée,
+95 francs par jour dans le cas d’un placement durant la semaine ou lors
+d’une intervention de crise,
+c
+75 francs par jour dans le cas d’un placement régulier en fin de semaine
+ou durant les vacances, qui sert à décharger la famille d’origine ou les parents nourriciers pendant une période de durée limitée.
+3
+Le montant dont il a été convenu dans le contrat de placement selon l'alinéa 1
+pour la rétribution de la prise en charge peut être adapté chaque année par la
+Direction de l’intérieur et de la justice à la progression des traitements décidée
+pour le personnel cantonal. *
+Art. 27 Augmentation de la rétribution
 1
 La rétribution prévue à l’article 26, alinéa 2 peut être augmentée de 50 pour
 cent au plus lorsque
@@ -477,23 +462,24 @@ l'enfant nécessite une prise en charge et des soins dépassant le cadre ordinai
 la prise en charge est associée à une prestation conformément à l’article
 2, alinéa 1, lettre d.
 
-Art. 28
-Réduction de la rétribution
+Art. 28 Réduction de la rétribution
 1
 La rétribution prévue à l’article 26, alinéa 2 est réduite de 20 pour cent au plus
 lorsque l'enfant ou le ou la jeune adulte a un besoin moindre de prise en
 charge en raison d’une formation externe.
-Art. 29
-Versement
+Art. 29 Versement
 1
 Le canton verse mensuellement la rétribution aux parents nourriciers.
 2
 
 Il se charge du décompte des cotisations aux assurances sociales.
 
+213.319.1
+
+10
+
 5 Prestations décidées d’un commun accord
-Art. 30
-Attribution de prestations de type résidentiel ou ambulatoire
+Art. 30 Attribution de prestations de type résidentiel ou ambulatoire
 1
 Le service compétent de la Direction de l’intérieur et de la justice élabore des
 consignes pour l’attribution de prestations de type résidentiel ou ambulatoire
@@ -512,14 +498,9 @@ d’assurer l’examen des besoins d’encouragement et de protection en appliqu
 de définir la prestation adéquate par rapport au besoin d’encouragement
 et de protection constaté.
 
-213.319.1
-
-10
-
-Art. 31
-Examen du besoin de prestation
+Art. 31 Examen du besoin de prestation
 1
-Dans le cas où, compte tenu de l’article 3, alinéa 2, lettre a LPEP, des presta tions doivent être préfinancées par le canton au-delà de l’âge de la majorité de
+Dans le cas où, compte tenu de l’article 3, alinéa 2, lettre a LPEP, des prestations doivent être préfinancées par le canton au-delà de l’âge de la majorité de
 la personne bénéficiaire, le service communal doit à nouveau examiner le besoin d’encouragement et de protection avant que celle-ci n’accède à la majorité
 et fixer la durée prévue jusqu’au terme de la fourniture de la prestation.
 2
@@ -530,8 +511,7 @@ justice.
 6 Participation aux coûts
 6.1 Bases
 6.1.1 Obligation de participer
-Art. 32
-Bénéficiaires des prestations
+Art. 32 Bénéficiaires des prestations
 1
 Les jeunes adultes et les enfants qui sont taxés séparément sur leur revenu
 et leur fortune participent aux coûts des prestations dont ils bénéficient, à hauteur des montants prévus à l’annexe 3 (art. A3-1).
@@ -539,33 +519,30 @@ et leur fortune participent aux coûts des prestations dont ils bénéficient, �
 
 Les bénéficiaires mineurs de prestations d’encouragement et de protection de
 type ambulatoire ne sont pas tenus de participer aux coûts de ces dernières.
+
+11
+
+213.319.1
+
 3
 
 Les prestations des assurances sociales affectées doivent être intégralement
 utilisées pour couvrir les coûts.
-Art. 33
-Personnes ayant une obligation d’entretien
+Art. 33 Personnes ayant une obligation d’entretien
 1
 Les personnes ayant une obligation d’entretien participent à hauteur des
 montants prévus à l’annexe 4 (art. A4-1) aux coûts des prestations de type résidentiel ou ambulatoire, pour autant que ceux-ci ne soient pas déjà couverts
 par les bénéficiaires.
 
 6.1.2 Exceptions
-Art. 34
-Fréquentation d’une école
+Art. 34 Fréquentation d’une école
 1
 Lorsque la fréquentation d’une école implique le recours à une prestation de
 type résidentiel, la participation aux coûts n’est pas obligatoire dans les cas où
 a
 
 les trajets quotidiens pour se rendre à l’école, sans recours à cette prestation, dureraient plus de deux heures (une heure par trajet) pour les enfants âgés de moins de douze ans;
-
-11
-
-213.319.1
-
 b
-
 les trajets quotidiens pour se rendre à l’école, sans recours à cette prestation, dureraient plus de trois heures (1,5 heure par trajet) pour les enfants
 âgés de plus de douze ans et les jeunes adultes.
 2
@@ -576,19 +553,22 @@ service assurant le préfinancement.
 
 Une exception est prise en compte lors de l’examen du droit à la prestation et
 figure dans le rapport y relatif.
-Art. 35
-Interruption de la prestation
+Art. 35 Interruption de la prestation
 1
 Lorsqu’une prestation de type résidentiel est interrompue moins de cinq jours
 après son début, l’obligation de participer aux coûts devient caduque.
 
 6.2 Calcul
 6.2.1 Bases de calcul
-Art. 36
-Unité économique de référence
+Art. 36 Unité économique de référence
 1
 Le calcul de la participation aux coûts des personnes tenues de contribuer est
 fixé sur la base du revenu déterminant de l’unité économique de référence.
+
+213.319.1
+
+12
+
 2
 
 L’unité économique de référence comprend, outre les personnes tenues de
@@ -606,8 +586,7 @@ elle;
 les enfants mineurs ou majeurs âgés de moins de 25 ans effectuant une
 formation initiale.
 
-Art. 37
-Base de calcul
+Art. 37 Base de calcul
 1
 Le revenu annuel déterminant pour établir la participation aux coûts se calcule dans la mesure du possible sur la base de la dernière décision de taxation
 entrée en force ou sur l’estimation de celle-ci fournie par l’autorité fiscale.
@@ -616,13 +595,7 @@ entrée en force ou sur l’estimation de celle-ci fournie par l’autorité fis
 Dans le cas des personnes exerçant une activité lucrative indépendante, le
 calcul de l’obligation de participation aux coûts s’effectue sur la base des trois
 dernières décisions de taxation entrées en force ou des estimations de cellesci.
-
-213.319.1
-
-12
-
-Art. 38
-Nouveau calcul de la participation aux coûts
+Art. 38 Nouveau calcul de la participation aux coûts
 1
 Si le revenu déterminant se modifie de plus de dix pour cent, la participation
 aux coûts donne lieu à un nouveau calcul.
@@ -632,8 +605,7 @@ Les changements pouvant entraîner un nouveau calcul de la participation aux
 coûts doivent être annoncés par les personnes tenues de contribuer.
 
 6.2.2 Calcul du revenu annuel déterminant
-Art. 39
-Revenu annuel déterminant
+Art. 39 Revenu annuel déterminant
 1
 Le revenu déterminant pour le calcul de la participation aux coûts s’établit sur
 la base des revenus selon l’article 40, dont sont soustraits les montants déductibles selon l’article 41.
@@ -646,8 +618,12 @@ revenu d’une activité indépendante).
 Pour les personnes exerçant une activité lucrative indépendante, le résultat
 imposable moyen calculé sur la base des trois dernières périodes de taxation
 est déterminant, pour autant qu’il ne soit pas négatif.
-Art. 40
-Revenus à prendre en compte
+
+13
+
+213.319.1
+
+Art. 40 Revenus à prendre en compte
 1
 Lors du calcul du revenu déterminant pour l’obligation de contribuer, il
 convient de tenir compte, en plus des revenus provenant de l’activité lucrative,
@@ -658,7 +634,6 @@ c
 d
 e
 f
-g
 
 les allocations familiales,
 les rentes de l'AVS / AI,
@@ -666,14 +641,8 @@ les revenus des prévoyances privée et professionnelle,
 les revenus de la fortune,
 les contributions d'entretien,
 les autres revenus tels que le revenu de substitution de l’assurance-chômage, les prestations d’assurances, etc.,
-une part de cinq pour cent de la fortune nette (sans la fortune commerciale).
-
-13
-
-213.319.1
-
-Art. 41
-Montants déductibles
+g * une part de cinq pour cent de la fortune nette (sans la fortune commerciale).
+Art. 41 Montants déductibles
 1
 Dans la mesure où ils sont fiscalement déductibles et, chez les personnes
 exerçant une activité lucrative indépendante, n’ont pas encore été inclus dans
@@ -693,13 +662,16 @@ Lors du calcul du revenu déterminant, il est en outre possible de déduire
 5000 francs pour chaque enfant envers lequel il existe une obligation d’entretien.
 3
 
-Les versements volontaires de la part de personnes exerçant une activité lucrative dépendante aux institutions de prévoyance du 2 e pilier et du pilier 3a ne
+Les versements volontaires de la part de personnes exerçant une activité lucrative dépendante aux institutions de prévoyance du 2e pilier et du pilier 3a ne
 peuvent pas être déduits lors du calcul du revenu déterminant.
+
+213.319.1
+
+14
 
 6.3 Compétences
 6.3.1 Prestations décidées d'un commun accord
-Art. 42
-Calcul des prestations décidées d’un commun accord
+Art. 42 Calcul des prestations décidées d’un commun accord
 1
 Le calcul de la participation aux coûts est effectué, dans le cas de prestations
 décidées d’un commun accord,
@@ -713,8 +685,7 @@ Direction de l’instruction publique et de la culture, sans le concours d’un
 service communal.
 2
 Le service compétent en matière de calcul convient par écrit de la participation aux coûts avec les personnes tenues de contribuer.
-Art. 43
-Procédure d’action et encaissement
+Art. 43 Procédure d’action et encaissement
 1
 S’il n’est pas possible de convenir de la participation aux coûts avec les personnes tenues de contribuer, le service compétent de la Direction de l’intérieur
 et de la justice peut exiger celle-ci par voie d’action civile.
@@ -722,13 +693,7 @@ et de la justice peut exiger celle-ci par voie d’action civile.
 
 La facturation et l’encaissement relèvent du service compétent de la Direction
 de l’intérieur et de la justice.
-
-213.319.1
-
-14
-
-Art. 44
-Communes bourgeoises
+Art. 44 Communes bourgeoises
 1
 Les communes et corporations bourgeoises calculent la participation aux
 coûts des prestations qu’elles ont attribuées et conviennent de celles-ci avec
@@ -741,18 +706,20 @@ dont elles ont convenu.
 
 S’il n’est pas possible de convenir de la participation aux coûts, les communes et corporations bourgeoises peuvent l’exiger par voie d’action civile.
 
+15
+
+213.319.1
+
 6.3.2 Prestations ordonnées par une autorité
 Art. 45
 1
 La compétence en matière de calcul et de prétention aux prestations qui ont
 été ordonnées sous la forme de mesures de protection de l’enfant par l’autorité
-de protection de l’enfant et de l’adulte ou par un tribunal est régie par les dispositions de la loi du 1er février 2012 sur la protection de l’enfant et de l’adulte 1).
+de protection de l’enfant et de l’adulte ou par un tribunal est régie par les dispositions de la loi du 1er février 2012 sur la protection de l’enfant et de l’adulte5).
 
 7 Dispositions transitoires et dispositions finales
 7.1 Dispositions transitoires
-Art. 46
-
-Conclusion d’un contrat avec des prestataires non dotés d’un organisme responsable
+Art. 46 Conclusion d’un contrat avec des prestataires non dotés d’un organisme responsable
 1
 Durant la période transitoire selon l'article 46 LPEP et en dérogation à l’article
 12, le service compétent de la Direction de l’intérieur et de la justice conclut directement avec les prestataires un contrat selon l’article 15 LPEP si ces derniers ne sont pas dotés d’un organisme responsable.
@@ -764,19 +731,9 @@ Le contrat est généralement conclu pour une durée d’un an.
 
 Le forfait pour la prestation est fixé en dérogation aux articles 16 à 18 sur la
 base du montant net des frais d’exploitation générés annuellement.
-Art. 47
-Séjours «relais» dans des institutions
+Art. 47 Séjours «relais» dans des institutions
 1
 Pendant le délai transitoire prévu aux articles 50 et suivant LPEP, les prestataires perçoivent directement auprès des bénéficiaires de la prestation une participation aux coûts de 30 francs par nuit pour les séjours «relais» résidentiels.
-
-1)
-
-RSB 213.316
-
-15
-
-213.319.1
-
 2
 
 Les prestataires facturent au service compétent de la Direction de l’intérieur
@@ -784,24 +741,33 @@ et de la justice les frais de placement dont il a été convenu dans le contrat 
 prestations, déduction faite de la participation aux coûts selon l’alinéa 1.
 
 7.2 Dispositions finales
-Art. 48
-Modification d’actes législatifs
+Art. 48 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
-b
+
+5)
+6)
 
 ordonnance du 24 octobre 2012 sur la protection de l’enfant et de l’adulte
-(OPEA)1),
-ordonnance du 19 septembre 2012 sur la rémunération et le remboursement des frais en matière de gestion des curatelles (ORRC) 2).
+(OPEA)6),
+RSB 213.316
+RSB 213.316.1
 
-Art. 49
-Entrée en vigueur
+213.319.1
+b
+
+16
+
+ordonnance du 19 septembre 2012 sur la rémunération et le remboursement des frais en matière de gestion des curatelles (ORRC)7).
+
+Art. 49 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2022.
 
 A1 Annexe 1 à l’article 16, alinéa 1
-Art. A1-1 Prestations de type résidentiel: taux moyen d’occupation
+Art. A1-1
+Prestations de type résidentiel: taux moyen d’occupation
 1
 Le taux moyen d’occupation suivant pour la fourniture de prestations de type
 résidentiel sert de base de calcul de la participation aux frais d’exploitation
@@ -837,18 +803,9 @@ g Suivi dans une institution parents-enfant
 
 93 %
 
-1)
-2)
-
-RSB 213.316.1
-RSB 213.361
-
-213.319.1
-
-16
-
 A2 Annexe 2 à l’article 22, alinéa 1
-Art. A2-1 Tarifs de la rétribution pour les prestations de type ambulatoire
+Art. A2-1
+Tarifs de la rétribution pour les prestations de type ambulatoire
 1
 Les tarifs du tableau suivant servent à déterminer la rétribution pour les prestations de type ambulatoire conformément à l’article 22, alinéa 1:
 Prestation conformément à l’article 3, alinéa
@@ -859,6 +816,19 @@ Tarif
 a Suivi post-résidentiel
 
 125 francs / heure
+
+7)
+
+RSB 213.361
+
+17
+
+213.319.1
+
+Prestation conformément à l’article 3, alinéa
+1
+
+Tarif
 
 b Prise en charge dans des structures de jour
 socio-pédagogiques
@@ -905,14 +875,10 @@ des parents nourriciers pour une longue durée
 3000 francs par place attribuée
 
 A3 Annexe 3 à l’article 32, alinéa 1
-Art. A3-1 Participation aux coûts des bénéficiaires de prestations
+Art. A3-1
+Participation aux coûts des bénéficiaires de prestations
 1
 Le tableau suivant fixe la participation aux coûts des bénéficiaires de prestations conformément à l’article 32, alinéa 1:
-
-17
-
-213.319.1
-
 Revenu annuel déter- Part en %
 minant
 
@@ -936,6 +902,17 @@ francs
 3000 francs
 
 250 francs
+
+213.319.1
+
+18
+
+Revenu annuel déter- Part en %
+minant
+
+Montant annuel maxi- Montant mensuel
+mal
+maximal
 
 De 20'001 à 30'000
 francs
@@ -971,8 +948,8 @@ La participation aux coûts des bénéficiaires de prestations s’élève au ma
 
 A4 Annexe 4 à l’article 33, alinéa 1
 Art. A4-1
-
-Participation aux coûts des personnes ayant une obligation d’entretien
+Participation aux coûts des personnes ayant une obligation
+d’entretien
 1
 Le tableau suivant fixe la participation aux coûts des personnes ayant une
 obligation d’entretien conformément à l’article 33, alinéa 1:
@@ -1036,17 +1013,6 @@ francs
 
 567 francs
 
-213.319.1
-
-18
-
-Revenu annuel déter- Part en %
-minant
-
-Montant annuel maxi- Montant mensuel
-mal
-maximal
-
 De 80'001 à 85'000
 francs
 
@@ -1055,6 +1021,17 @@ francs
 8075 francs
 
 673 francs
+
+19
+
+213.319.1
+
+Revenu annuel déter- Part en %
+minant
+
+Montant annuel maxi- Montant mensuel
+mal
+maximal
 
 De 85'001 à 90'000
 francs
@@ -1137,16 +1114,24 @@ Au nom du Conseil-exécutif,
 la présidente: Simon
 le chancelier: Auer
 
-19
-
 213.319.1
+
+20
 
 Tableau des modifications par date de décision
 Décision
 30.06.2021
+21.06.2023
+21.06.2023
+21.06.2023
+21.06.2023
 
 Entrée en vigueur
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Elément
 
@@ -1155,14 +1140,26 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 16a
+Art. 23 al. 1
+Art. 26 al. 3
+Art. 40 al. 1, g
 
 première version
+introduit
+modifié
+introduit
+modifié
 
 21-061
+23-036
+23-036
+23-036
+23-036
+
+21
 
 213.319.1
-
-20
 
 Tableau des modifications par disposition
 Elément
@@ -1170,16 +1167,36 @@ Elément
 Décision
 
 Texte législatif
+Art. 16a
+Art. 23 al. 1
+Art. 26 al. 3
+Art. 40 al. 1, g
 
 30.06.2021
+21.06.2023
+21.06.2023
+21.06.2023
+21.06.2023
 
 Entrée en vigueur
 01.01.2022
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Modification
 
 Référence ROB
 
 première version
+introduit
+modifié
+introduit
+modifié
 
 21-061
+23-036
+23-036
+23-036
+23-036
