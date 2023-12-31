@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2023-05-13"
-source: "https://www.lexfind.ch/tolv/230276/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/246863/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32050"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 13 mai 2023
+Dernières modifications au 1er janvier 2024
 
 Loi sur l’organisation des
 institutions de droit public
@@ -70,14 +70,13 @@ p) Fondation HBM Jean Dutoit;
 q) Fondation HBM Emile Dupont;
 r) Fondation René et Kate Block;
 Autres fondations de droit public
-s) Fondation Eclosion;
-t) Fondation d’aide aux entreprises;
+s) Fondation d’aide aux entreprises;(7)
+t) Fondation pour les terrains industriels de Genève;(7)
 Source SILGENEVE PUBLIC, 1
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-u) Fondation pour les terrains industriels de Genève;
-v) Fondation pour les zones agricoles spéciales;
-w) Fondation PAV (Praille-Acacias-Vernets).(4)
+u) Fondation pour les zones agricoles spéciales;(7)
+v) Fondation PAV (Praille-Acacias-Vernets).(7)
 2 Seuls sont applicables à des institutions non visées par l’alinéa 1 les articles de la présente loi auxquels il est
 expressément renvoyé dans les lois régissant ces dernières institutions.
 Art. 4
@@ -139,12 +138,12 @@ Art. 9
 Inscription au registre du commerce et représentation
 1 Les institutions sont inscrites au registre du commerce. L’institution est valablement représentée et engagée
 dans ses relations contractuelles selon les pouvoirs inscrits au registre du commerce.
+2 Les dispositions spéciales prévues par la loi sur la procédure administrative, du 12 septembre 1985, sont
+réservées en ce qui concerne la prise de décisions soumises à ladite loi.
 Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-2 Les dispositions spéciales prévues par la loi sur la procédure administrative, du 12 septembre 1985, sont
 
-réservées en ce qui concerne la prise de décisions soumises à ladite loi.
 Art. 10
 Responsabilité
 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, est applicable.
@@ -207,11 +206,12 @@ Art. 15(6) Nomination
 2 L’arrêté du Conseil d’Etat est rendu public ainsi que la composition du conseil.
 3 Le Conseil d’Etat est lié par les propositions de candidatures formulées par le Grand Conseil, sous réserve du
 non-respect des articles 14, alinéas 4 et 5, et 15C à 21, ainsi que par celles formulées par les communes, le
+personnel de l’institution et les autres entités disposant, de par la loi, d’un droit de proposition, sous réserve des
+articles 14, alinéas 4 et 5, ainsi que 15A à 21.
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-personnel de l’institution et les autres entités disposant, de par la loi, d’un droit de proposition, sous réserve des
-articles 14, alinéas 4 et 5, ainsi que 15A à 21.
+
 Art. 15A(6) Parité
 1 Le Conseil d’Etat s’assure que la parité des sexes soit atteinte au sein de chaque conseil, à raison de 40% au
 moins du sexe sous-représenté.
@@ -267,16 +267,15 @@ permettre la vérification des conditions de nomination.
 Art. 17
 
 Incompatibilités
+De par la loi
+1 La qualité de membre d’un conseil est incompatible avec celles :
 Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-De par la loi
-1 La qualité de membre d’un conseil est incompatible avec celles :
-
 a) de membre du Conseil d’Etat, de chancelier d’Etat ou de vice-chancelier d’Etat;
 b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public
 principaux définis à l’article 3, alinéa 1, de la présente loi ainsi qu’à la fondation de droit public définie à
-l’article 3, alinéa 1, lettre w, de la présente loi;(4)
+l’article 3, alinéa 1, lettre v, de la présente loi;(7)
 c) de magistrat du pouvoir judiciaire, sauf pour les juges prud’hommes et les juges assesseurs; (2)
 d) de magistrat et de membre du personnel subordonné à la Cour des comptes et au service d’audit interne
 de l’Etat.(2)
@@ -330,14 +329,14 @@ Art. 20
 Récusation
 1 Les motifs de récusation prévus à l’article 15 de la loi sur la procédure administrative, du 12 septembre 1985,
 s’appliquent aux membres des conseils.
+2 Si un motif de récusation est réalisé, le membre concerné doit en informer immédiatement le président du
+conseil. Dans ce cas, il ne participe pas aux délibérations et aux prises de décisions; il ne reçoit pas les
+documents y relatifs.
 Source SILGENEVE PUBLIC, 5
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-2 Si un motif de récusation est réalisé, le membre concerné doit en informer immédiatement le président du
-
-conseil. Dans ce cas, il ne participe pas aux délibérations et aux prises de décisions; il ne reçoit pas les
-documents y relatifs.
 3 En cas de conflit d’intérêts durable, le membre doit démissionner.
+
 Art. 21
 Assiduité aux séances
 1 Les membres des conseils doivent assister assidûment aux travaux du conseil et demeurer disponibles pour
@@ -396,14 +395,16 @@ Représentant du Conseil d’Etat
 1 Un membre du Conseil d’Etat, ou un représentant désigné par ce dernier, peut participer aux séances du
 conseil avec voix consultative.
 2 Il reçoit l'ensemble des documents remis au conseil.
+3 Il rapporte au Conseil d’Etat.
+Art. 27
+
+Publicité
 Source SILGENEVE PUBLIC, 6
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-3 Il rapporte au Conseil d’Etat.
+1 Les
 
-Art. 27
-Publicité
-1 Les séances des conseils entrant dans le champ d’application de la présente loi, ainsi que celles des
+séances des conseils entrant dans le champ d’application de la présente loi, ainsi que celles des
 commissions, sous-commissions ou groupes de travail en dépendant, ne sont pas publiques; elles se déroulent
 à huis clos si la loi le permet.
 2 Ni le conseil, ni les commissions, sous-commissions ou groupes de travail en dépendant, ni les personnes
@@ -466,15 +467,14 @@ spéciale prévoit une approbation par le Grand Conseil.(3)
 2 Le Conseil d’Etat peut fixer des exigences de forme relatives à l’élaboration du projet de budget. Ces
 exigences peuvent être différentes selon les institutions.
 Art. 33
-
 Etats financiers
+1 Les états financiers sont établis conformément à la loi sur la gestion administrative et financière de l'Etat, du
+4 octobre 2013.
 Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-1 Les états financiers sont établis conformément à la loi sur la gestion administrative et financière de l'Etat, du
-
-4 octobre 2013.
 2 Les états financiers des entités faisant partie du périmètre de consolidation au sens de l’article 58, lettre h, de
+
 la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, sont approuvés par le Grand Conseil
 sous la forme de projets de loi présentés par le Conseil d’Etat.
 3 Les états financiers des autres entités sont soumis à l’approbation du Conseil d’Etat, qui en informe le Grand
@@ -540,11 +540,11 @@ Compétences
 a) il établit, par règlement, les instructions nécessaires à son mode de fonctionnement et de représentation
 ainsi qu'à l'exercice de la surveillance de l'institution;
 b) il désigne son vice-président;
+c) il définit, par règlement, le pouvoir de signature et de représentation de ses membres;
+d) il organise le fonctionnement général de l’institution;
 Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-c) il définit, par règlement, le pouvoir de signature et de représentation de ses membres;
-d) il organise le fonctionnement général de l’institution;
 e) il fixe la politique immobilière, décide des opérations d’acquisition et d’aliénation d’immeubles, sous réserve
 des compétences dévolues au Grand Conseil et au Conseil d’Etat en application de l’article 98 de la
 constitution de la République et canton de Genève, du 14 octobre 2012;
@@ -618,10 +618,10 @@ administrative
 Art. 47
 Composition
 1 La composition du conseil d’administration est régie par la loi spéciale relative à chaque institution.
+2 Le Conseil d’Etat nomme les membres et désigne le président.
 Source SILGENEVE PUBLIC, 9
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-2 Le Conseil d’Etat nomme les membres et désigne le président.
 3 Le Conseil d’Etat fixe par voie réglementaire les modalités de l’élection du représentant du personnel. Ce
 
 représentant perd sa qualité de membre du conseil s’il cesse son activité au sein de l’institution concernée.
@@ -689,12 +689,11 @@ jusqu’à ce prochain renouvellement. Ils ne peuvent plus être élus au sein d
 à la chancellerie d'Etat la liste des liens d'intérêts conformément à l'article 18.
 6 Le montant de la rémunération des membres des conseils fixé pour la période 2014-2018 reste en vigueur
 jusqu'au premier renouvellement intégral suivant l'entrée en vigueur de la présente loi.
+7 Pour les institutions au bénéfice d’un contrat de prestations, l’article 35, alinéa 1, ne prend effet qu’au 1er
+janvier de l’année suivant le renouvellement d’un éventuel contrat de prestations; pour les autres institutions, si
 Source SILGENEVE PUBLIC, 10
 
 rsGE A 2 24: Loi sur l’organisation des institutions de droit public (LOIDP)
-7 Pour les institutions au bénéfice d’un contrat de prestations, l’article 35, alinéa 1, ne prend effet qu’au 1er
-
-janvier de l’année suivant le renouvellement d’un éventuel contrat de prestations; pour les autres institutions, si
 la présente loi n’entre pas en vigueur un 1er janvier, l’article 35, alinéa 2, prend effet au 1er janvier de l’année
 qui suit l’entrée en vigueur de la présente loi.(1)
 8 L’article 33 s’applique dès l’exercice comptable suivant l’année de l’entrée en vigueur de la présente loi.
@@ -720,7 +719,10 @@ Modifications :
 4. n. : 3/1w; n.t. : 17/1b
 5. n.t. : 3/1f
 6. n. : 55/9; n.t. : 14/2;
-n. : 15A, 15B, 15C, 15D, 55/10; n.t. : 15
+n. : 15A, 15B, 15C, 15D, 55/10;
+n.t. : 15
+7. n.t. : 17/1b;
+a. : 3/1s (d. : 3/1t-w >> 3/1s-v)
 
 Date
 d'adoption
@@ -748,5 +750,9 @@ vigueur
 27.03.2021
 28.01.2023
 13.05.2023
+
+22.09.2023
+
+01.01.2024
 
 Source SILGENEVE PUBLIC, 11
