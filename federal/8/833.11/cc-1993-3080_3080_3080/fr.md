@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20230101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance militaire
 
 (OAM)
 
-du 10 novembre 1993 (État le 1<sup>er</sup> janvier 2023)
+du 10 novembre 1993 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -256,13 +256,13 @@ L’indemnité journalière est versée pour tous les jours de l’année, y com
 
 <sup>2</sup> Si, exceptionnellement, l’indemnité journalière est directement versée à un assuré, l’assurance militaire verse les cotisations patronales et salariales à la Caisse fédérale de compensation et procède au décompte avec cette dernière.[^61]
 
-<sup>3</sup> Les art. 6<sup>quater</sup> et 34*d* du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^62] sur les cotisations dues par les assurés actifs après l’âge de 64 ans ou après l’âge de 65 ans et sur le salaire de minime importance ne sont pas applicables.[^63]
+<sup>3</sup> L’art. 6<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^62] sur les cotisations dues par les assurés actifs après avoir atteint l’âge de référence fixé à l’art. 21, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^63] et l’art. 34*d* RAVS sur le salaire de minime importance ne sont pas applicables.[^64]
 
 ###### Art. 20 Cotisations aux assurances sociales pour les personnes de condition indépendante et pour les personnes n’exerçant aucune activité lucrative
 
-<sup>1</sup> Les cotisations patronales et salariales dues à l’AVS, à l’assurance-invalidité et au régime des APG pour les personnes de condition indépendante et les personnes n’exerçant aucune activité lucrative sont calculées au taux applicable aux salariés. L’assurance militaire les verse à la Caisse fédérale de compensation et procède au décompte avec cette dernière.[^64]
+<sup>1</sup> Les cotisations patronales et salariales dues à l’AVS, à l’assurance-invalidité et au régime des APG pour les personnes de condition indépendante et les personnes n’exerçant aucune activité lucrative sont calculées au taux applicable aux salariés. L’assurance militaire les verse à la Caisse fédérale de compensation et procède au décompte avec cette dernière.[^65]
 
-<sup>2</sup> Les dispositions des art. 6<sup>quater</sup> et 19 RAVS[^65] concernant les cotisations dues par les assurés actifs après l’âge de 65 ans ou par les assurées actives après l’âge de 64 ans ainsi que les rémunérations de minime importance provenant d’une activité accessoire ne sont pas applicables.[^66]
+<sup>2</sup> L’art. 6<sup>quater</sup> RAVS[^66] sur les cotisations dues par les assurés actifs après avoir atteint l’âge de référence fixé à l’art. 21, al. 1, LAVS[^67] et l’art. 19 RAVS sur les revenus de minime importance provenant d’une activité indépendante exercée à titre accessoire ne sont pas applicables.[^68]
 
 ###### Art. 21 Déduction en cas de frais de nourriture et de logement à la charge de l’assurance militaire
 
@@ -282,7 +282,7 @@ En cas de séjour prolongé dans un établissement hospitalier, une clinique psy
 
 <sup>3</sup> L’indemnité journalière ne subit aucune déduction pour les assurés mariés ou célibataires ayant à leur charge un enfant mineur ou qui fait un apprentissage ou des études.
 
-###### Art. 22[^67] Mise à contribution des établissements de réadaptation de l’assurance-invalidité
+###### Art. 22[^69] Mise à contribution des établissements de réadaptation de l’assurance-invalidité
 
 L’assurance militaire peut faire appel aux offices régionaux ou communs de l’assurance-invalidité ainsi qu’à leurs centres d’observation médicale et professionnelle pour examiner la capacité de réadaptation de l’assuré et en vue d’exécuter et de coordonner les mesures de réadaptation professionnelle.
 
@@ -290,11 +290,11 @@ L’assurance militaire peut faire appel aux offices régionaux ou communs de l�
 
 <sup>1</sup> Les rentes d’invalidité sont fixées pour une durée déterminée, lorsque l’ampleur de l’invalidité ne peut être fixée de manière sûre et permanente à cause de l’instabilité de l’affection ou des conditions de travail.
 
-<sup>2</sup> Si la rente court après que l’assuré a atteint l’âge de bénéficier de la rente AVS, son octroi pour une durée indéterminée est exclu.
+<sup>2</sup> Si la rente court après que l’assuré a atteint l’âge de référence fixé à l’art. 21, al. 1, LAVS[^70], son octroi pour une durée indéterminée est exclu.[^71]
 
 ###### Art. 24 Adaptation des rentes à l’évolution des salaires et des prix
 
-<sup>1</sup> L’année durant laquelle les rentes ont été allouées pour la dernière fois par décision selon l’art. 49 LPGA est déterminante pour l’adaptation des rentes à l’évolution des salaires et des prix selon l’art. 43 de la loi.[^68]
+<sup>1</sup> L’année durant laquelle les rentes ont été allouées pour la dernière fois par décision selon l’art. 49 LPGA est déterminante pour l’adaptation des rentes à l’évolution des salaires et des prix selon l’art. 43 de la loi.[^72]
 
 <sup>2</sup> Les rentes sont adaptées en fonction de l’évolution en pour-cent de l’indice des salaires nominaux et de l’indice suisse des prix à la consommation pour les rentiers selon l’année déterminante.
 
@@ -306,11 +306,11 @@ L’assurance militaire peut faire appel aux offices régionaux ou communs de l�
 
 <sup>6</sup> Le nouveau montant maximum du gain annuel assuré est au plus pris en considération pour toutes les rentes.
 
-<sup>7</sup> L’adaptation des rentes est communiquée sans formalité selon l’art. 51 LPGA.[^69]
+<sup>7</sup> L’adaptation des rentes est communiquée sans formalité selon l’art. 51 LPGA.[^73]
 
 ###### Art. 25 Fixation des rentes pour atteinte à l’intégrité
 
-<sup>1</sup> Une atteinte notable à l’intégrité physique, mentale ou psychique au sens de l’art. 48, al. 1, de la loi existe lorsqu’elle équivaut à un vingtième au moins de la perte totale d’une fonction vitale comme l’ouïe ou la vue.[^70]
+<sup>1</sup> Une atteinte notable à l’intégrité physique, mentale ou psychique au sens de l’art. 48, al. 1, de la loi existe lorsqu’elle équivaut à un vingtième au moins de la perte totale d’une fonction vitale comme l’ouïe ou la vue.[^74]
 
 <sup>2</sup> Le taux minimum entraînant l’octroi d’une rente pour atteinte à l’intégrité est fixé à 2,5 % du montant annuel qui sert de base au calcul des rentes selon l’art. 49, al. 4, de la loi. La rente pour atteinte à l’intégrité octroyée lors de l’atteinte d’une fonction vitale est fixée proportionnellement à la gravité de l’atteinte à l’intégrité échelonnée en graduations de 2,5 % entre 2,5 et 50 % du montant annuel qui sert de base au calcul des rentes.
 
@@ -318,7 +318,7 @@ L’assurance militaire peut faire appel aux offices régionaux ou communs de l�
 
 ###### Art. 26 Montant annuel des rentes et valeur annuelle de la rente
 
-<sup>1</sup> Le montant annuel servant de base au calcul de la rente pour atteinte à l’intégrité s’élève à 21 378 francs. La rente annuelle est calculée sur la base du montant annuel de la rente, du taux de l’atteinte à l’intégrité et du taux de responsabilité de la Confédération.[^71]
+<sup>1</sup> Le montant annuel servant de base au calcul de la rente pour atteinte à l’intégrité s’élève à 21 378 francs. La rente annuelle est calculée sur la base du montant annuel de la rente, du taux de l’atteinte à l’intégrité et du taux de responsabilité de la Confédération.[^75]
 
 <sup>2</sup> L’adaptation du montant annuel des rentes selon l’art. 49, al. 4, de la loi a lieu en même temps que l’adaptation des rentes selon l’art. 43 de la loi.
 
@@ -328,17 +328,17 @@ La valeur capitalisée de la rente est calculée à partir de la date de la déc
 
 ###### Art. 28 Examen médical avant le recrutement
 
-<sup>1</sup> Les organes militaires compétents renseignent les conscrits lors de l’information préalable ou de la journée d’information, sur la possibilité de se soumettre, avant les journées de recrutement, à un examen médical au sens de l’art. 63 de la loi, aux frais de l’assurance militaire.[^72]
+<sup>1</sup> Les organes militaires compétents renseignent les conscrits lors de l’information préalable ou de la journée d’information, sur la possibilité de se soumettre, avant les journées de recrutement, à un examen médical au sens de l’art. 63 de la loi, aux frais de l’assurance militaire.[^76]
 
-<sup>2</sup> Quiconque souhaite se soumettre à un tel examen doit en faire la demande par écrit auprès du Service sanitaire de la BLA.[^73]
+<sup>2</sup> Quiconque souhaite se soumettre à un tel examen doit en faire la demande par écrit auprès du Service sanitaire de la BLA.[^77]
 
-<sup>3</sup> Le Service sanitaire de la BLA examine la demande et détermine le genre et l’étendue de l’examen médical.[^74]
+<sup>3</sup> Le Service sanitaire de la BLA examine la demande et détermine le genre et l’étendue de l’examen médical.[^78]
 
-# Section 2a[^75] Primes des assurés à titre professionnel et des assurés auprès de l’assurance de base facultative
+# Section 2a[^79] Primes des assurés à titre professionnel et des assurés auprès de l’assurance de base facultative
 
 ###### Art. 28a Primes pour les prestations en cas de maladie
 
-<sup>1</sup> La prime mensuelle pour les prestations en cas de maladie est de 380 francs.[^76]
+<sup>1</sup> La prime mensuelle pour les prestations en cas de maladie est de 430 francs.[^80]
 
 <sup>2</sup>
 
@@ -348,13 +348,13 @@ La prime est réduite comme suit pour les assurés à titre professionnel dont l
 - b. si leur salaire dépasse le montant maximal selon la let. a et est égal ou inférieur au montant maximal de la classe 13: 27 %;
 - c. si leur salaire dépasse le montant maximal selon la let. b et est égal ou inférieur au montant maximal de la classe 16: 12 %.
 
-<sup>3</sup> Le salaire défini à l’art. 36 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^77], y compris la prime de fonction, l’allocation spéciale et celle liée au marché de l’emploi selon les art. 46, 48 et 50 OPers, est déterminant pour la réduction.
+<sup>3</sup> Le salaire défini à l’art. 36 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^81], y compris la prime de fonction, l’allocation spéciale et celle liée au marché de l’emploi selon les art. 46, 48 et 50 OPers, est déterminant pour la réduction.
 
 <sup>4</sup> La partie des primes afférente au risque de maladie des assurés à titre professionnel engagés à temps partiel est égale à celle qu’ils devraient verser s’ils avaient été engagés à plein temps.
 
-###### Art. 28b[^78] Prime pour les prestations en cas d’accident des assurés auprès de l’assurance de base facultative
+###### Art. 28b[^82] Prime pour les prestations en cas d’accident des assurés auprès de l’assurance de base facultative
 
-Pour les assurés auprès de l’assurance de base facultative (assurés à titre facultatif), le supplément prévu pour les prestations en cas d’accident, qui s’ajoute à la prime pour les prestations en cas de maladie, s’élève à 46 francs par mois.
+Pour les assurés auprès de l’assurance de base facultative (assurés à titre facultatif), le supplément prévu pour les prestations en cas d’accident, qui s’ajoute à la prime pour les prestations en cas de maladie, s’élève à 52 francs par mois.
 
 ###### Art. 28c Prélèvement des primes des assurés à titre professionnel
 
@@ -393,7 +393,7 @@ Le récapitulatif commenté contient en outre une estimation concernant:
 
 # Section 3 Relations avec des tiers
 
-###### Art. 29[^79] Coordination en général
+###### Art. 29[^83] Coordination en général
 
 <sup>1</sup> Lors du calcul de la surindemnisation visée à l’art. 69 LPGA, les frais supplémentaires résultant de l’événement assuré et les éventuelles diminutions de revenu subies par les proches de l’assuré sont pris en compte, pour autant que ces frais et que cette diminution ne soient pas couverts par d’autres prestations de l’assurance militaire.
 
@@ -405,7 +405,7 @@ En cas de modification de la composition des prestations conjointes à la suite 
 
 ###### Art. 31 Coordination avec l’assurance-accidents
 
-<sup>1</sup> Est réputé directement tenu de verser les prestations, en vertu de l’art. 76 de la loi, l’assureur qui doit allouer des prestations en raison de l’aggravation effective de l’affection.[^80]
+<sup>1</sup> Est réputé directement tenu de verser les prestations, en vertu de l’art. 76 de la loi, l’assureur qui doit allouer des prestations en raison de l’aggravation effective de l’affection.[^84]
 
 <sup>2</sup> Tant qu’il est tenu de verser les prestations pour l’aggravation effective de l’affection, l’assureur doit également allouer des prestations pour les séquelles tardives et les rechutes résultant d’un accident antérieur. Les prestations seront ensuite allouées par l’assureur qui était tenu de verser les prestations pour l’accident antérieur.
 
@@ -415,15 +415,15 @@ En cas de modification de la composition des prestations conjointes à la suite 
 
 <sup>5</sup> Lorsqu’une rente est due tant par l’assureur-accidents que par l’assurance militaire, l’assureur-accidents communique le montant de la rente ou de la rente complémentaire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
 
-<sup>6</sup> …[^81]
+<sup>6</sup> …[^85]
 
-###### Art. 32[^82] Imputation des prestations de l’AVS, de l’AI ou de l’AA
+###### Art. 32[^86] Imputation des prestations de l’AVS, de l’AI ou de l’AA
 
 <sup>1</sup>
 
-En cas de cumul d’une rente de l’assurance militaire avec une rente de l’assurance-vieillesse et survivants, de l’assurance-invalidité ou de l’assurance-accidents, sont entièrement pris en considération, sous réserve des al. 2 et 3:[^83]
+En cas de cumul d’une rente de l’assurance militaire avec une rente de l’assurance-vieillesse et survivants, de l’assurance-invalidité ou de l’assurance-accidents, sont entièrement pris en considération, sous réserve des al. 2 et 3:[^87]
 
-- a.[^84] les rentes de l’assurance-vieillesse et survivants et de l’assurance-invalidité ainsi que de l’assurance-accidents lorsqu’elles sont en concours avec les rentes de l’assurance militaire; les rentes de veuves ou de veufs et d’orphelins sont cumulées;
+- a.[^88] les rentes de l’assurance-vieillesse et survivants et de l’assurance-invalidité ainsi que de l’assurance-accidents lorsqu’elles sont en concours avec les rentes de l’assurance militaire; les rentes de veuves ou de veufs et d’orphelins sont cumulées;
 - b. les allocations de renchérissement;
 - c. les revenus d’une activité lucrative que le bénéficiaire d’une rente de l’assurance militaire et de l’assurance-invalidité ou de l’assurance-accidents touche ou pourrait encore toucher en vertu de sa capacité de gain partielle.
 
@@ -431,9 +431,9 @@ En cas de cumul d’une rente de l’assurance militaire avec une rente de l’a
 
 <sup>3</sup> Les dispositions relatives à la réduction de la rente sont applicables par analogie à l’indemnité journalière.
 
-# Section 4 Procédure administrative et voies de droit[^85]
+# Section 4 Procédure administrative et voies de droit[^89]
 
-###### Art. 32a[^86] Préavis
+###### Art. 32a[^90] Préavis
 
 Avant de prendre une décision formelle, l’assurance militaire peut communiquer par écrit au requérant le résultat de l’instruction et lui impartir un délai pour faire des observations, consulter son dossier ou demander un complément d’instruction.
 
@@ -441,61 +441,65 @@ Avant de prendre une décision formelle, l’assurance militaire peut communique
 
 <sup>1</sup>
 
-Le droit à l’assistance juridique gratuite dans la procédure administrative naît à condition que:[^87]
+Le droit à l’assistance juridique gratuite dans la procédure administrative naît à condition que:[^91]
 
 - a. le requérant soit dans le besoin et ne connaisse pas le droit;
 - b. les requêtes ne paraissent pas vouées à l’échec et que
 - c. le cas d’assurance soit de grande portée pour le requérant et concerne des questions de droit ou de fait difficiles.
 
-<sup>1bis</sup> Lorsque l’assurance militaire communique un préavis en vertu de l’art. 32*a*, le droit à l’assistance gratuite naît à partir de l’envoi de ce préavis.[^88]
+<sup>1bis</sup> Lorsque l’assurance militaire communique un préavis en vertu de l’art. 32*a*, le droit à l’assistance gratuite naît à partir de l’envoi de ce préavis.[^92]
 
 <sup>2</sup> L’assurance militaire se prononce sur les demandes d’assistance juridique gratuite par décision incidente.
 
 <sup>3</sup> Si la demande est acceptée, l’assuré a le libre choix de l’avocat. S’il n’en fait pas usage, l’assurance militaire engage un avocat de son choix.
 
-<sup>4</sup> …[^89]
+<sup>4</sup> …[^93]
 
-###### Art. 34[^90] Recours formé par l’OFSP
+###### Art. 34[^94] Recours formé par l’OFSP
 
-<sup>1</sup> Les tribunaux arbitraux cantonaux prévus à l’art. 27 de la loi et les tribunaux cantonaux des assurances prévus à l’art. 57 LPGA doivent communiquer leurs décisions à l’OFSP.[^91]
+<sup>1</sup> Les tribunaux arbitraux cantonaux prévus à l’art. 27 de la loi et les tribunaux cantonaux des assurances prévus à l’art. 57 LPGA doivent communiquer leurs décisions à l’OFSP.[^95]
 
 <sup>2</sup> L’OFSP a qualité pour former un recours devant le Tribunal fédéral contre les décisions visées à l’al. 1.
 
-# Section 4a[^92] Communication de données
+# Section 4a[^96] Communication de données
 
 ###### Art. 34a Frais de communication et de publication de données
 
-<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 95*a*, al. 6, de la loi, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières. Le montant de cet émolument équivaut à ceux des art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^93].
+<sup>1</sup> Un émolument est perçu dans les cas visés à l’art. 95*a*, al. 6, de la loi, lorsque la communication de données nécessite de nombreuses copies ou autres reproductions ou des recherches particulières. Le montant de cet émolument équivaut à ceux des art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^97].
 
 <sup>2</sup> Un émolument couvrant les frais est perçu pour les publications au sens de l’art. 95*a*, al. 4, de la loi.
 
 <sup>3</sup> L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou pour d’autres justes motifs.
 
-###### Art. 34b[^94]
+###### Art. 34b[^98]
 
-###### Art. 35[^95]
+###### Art. 35[^99]
 
-# Section 5[^96] Gestion de l’assurance militaire[^97]
+# Section 5[^100] Gestion de l’assurance militaire[^101]
 
-###### Art. 35a[^98]
+###### Art. 35a[^102]
 
 <sup>1</sup> La Caisse nationale suisse d’assurance en cas d’accidents (CNA) gère l’assurance militaire en tant qu’assurance sociale à part entière selon la convention passée entre elle et la Confédération.
 
 <sup>2</sup> Dans le cadre de cette convention, la CNA règle l’organisation et le statut du personnel.
 
-<sup>3</sup> En cas de demandes en dommages et intérêts pour des affections causées à des civils et dont répond la Confédération conformément à la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^99], l’assurance militaire élucide les faits pour le compte du Centre de dommages du Département fédéral de la défense, de la protection de la population et des sports et, le cas échéant, procède à l’appréciation médicale.
+<sup>3</sup> En cas de demandes en dommages et intérêts pour des affections causées à des civils et dont répond la Confédération conformément à la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^103], l’assurance militaire élucide les faits pour le compte du Centre de dommages du Département fédéral de la défense, de la protection de la population et des sports et, le cas échéant, procède à l’appréciation médicale.
 
-###### Art. 35b[^100]
+###### Art. 35b[^104]
 
-# Section 6[^101] Dispositions finales
+# Section 6[^105] Dispositions finales
 
 ###### Art. 36 Abrogation du droit en vigueur
 
-L’ordonnance du 20 mars 1964 sur l’assurance militaire[^102] et l’arrêté du Conseil fédéral du 8 mai 1968 mettant les civils au bénéfice de l’assurance militaire[^103] sont abrogés.
+L’ordonnance du 20 mars 1964 sur l’assurance militaire[^106] et l’arrêté du Conseil fédéral du 8 mai 1968 mettant les civils au bénéfice de l’assurance militaire[^107] sont abrogés.
 
-###### Art. 37[^104]
+###### Art. 37[^108]
 
-###### Art. 38[^105]
+###### Art. 38[^109]
+
+###### Art. 38a[^110] Disposition transitoire relative à la modification du 30 août 2023
+
+Si la rente d’invalidité court après que l’assurée a atteint l’âge de référence fixé à la let. a, let. a à d, des dispositions transitoires de la modification du 17 décembre 2021[^111] de la LAVS[^112], son octroi pour une durée indéterminée est exclu.
 
 ###### Art. 39 Entrée en vigueur
 
@@ -563,46 +567,53 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1994.
 [^60]: Nouvelle teneur de la phrase selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5645).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5645).
 [^62]: RS 831.101
-[^63]: Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5189).
-[^64]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^65]: RS 831.101
-[^66]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2637).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3883).
-[^71]: Nouvelle teneur selon l’art. 5 al. 2 de l’O AM du 16 nov. 2022 sur l’adaptation, en vigueur depuis le 1er janv. 2023 (RO 2022 705).
-[^72]: Nouvelle teneur selon l’app. 2 ch. 7 de l’O du 10 avr. 2002 sur le recrutement, en vigueur depuis le 1er mai 2002 (RO 2002 723).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
-[^75]: Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6345).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 633).
-[^77]: RS 172.220.111.3
-[^78]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 655).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
-[^80]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
-[^81]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3937).
-[^82]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
-[^83]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3883).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3883).
-[^85]: Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
-[^86]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
-[^87]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
-[^88]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
-[^89]: Abrogé par l’annexe ch. 3 de l’O du 9 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4393).
-[^90]: Anciennement art. 35. Nouvelle teneur selon le ch. II 99 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6345).
-[^92]: Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2919).
-[^93]: RS 172.041.0
-[^94]: Abrogé par le ch. I de l’O du 27 avr. 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
-[^95]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au le 1er janv. 2001 (RO 2000 2919).
-[^96]: Introduit par le ch. I de l’O du 6 juin 1994, en vigueur depuis le 1er juil. 1994 (RO 1994 1400).
-[^97]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
-[^99]: RS 510.10
-[^100]: Abrogé par le ch. I de l’O du 27 avr. 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
-[^101]: Anciennement section 5.
-[^102]: [RO 1964 258, 1971 994, 1983 1826, 1992 2100]
-[^103]: [RO 1968 630, 1979 14]
-[^104]: Abrogé par le ch. IV 54 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^105]: Abrogé par le ch. I de l’O du 19 nov. 1997, avec effet au 1er janv. 1998 (RO 1997 2751).
+[^63]: RS 831.10
+[^64]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^65]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^66]: RS 831.101
+[^67]: RS 831.10
+[^68]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2637).
+[^70]: RS 831.10
+[^71]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3883).
+[^75]: Nouvelle teneur selon l’art. 5 al. 2 de l’O AM du 16 nov. 2022 sur l’adaptation, en vigueur depuis le 1er janv. 2023 (RO 2022 705).
+[^76]: Nouvelle teneur selon l’app. 2 ch. 7 de l’O du 10 avr. 2002 sur le recrutement, en vigueur depuis le 1er mai 2002 (RO 2002 723).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
+[^79]: Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6345).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 679).
+[^81]: RS 172.220.111.3
+[^82]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 679).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
+[^84]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
+[^85]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3937).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3883).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 3883).
+[^89]: Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
+[^90]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
+[^92]: Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
+[^93]: Abrogé par l’annexe ch. 3 de l’O du 9 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4393).
+[^94]: Anciennement art. 35. Nouvelle teneur selon le ch. II 99 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6345).
+[^96]: Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2919).
+[^97]: RS 172.041.0
+[^98]: Abrogé par le ch. I de l’O du 27 avr. 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
+[^99]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au le 1er janv. 2001 (RO 2000 2919).
+[^100]: Introduit par le ch. I de l’O du 6 juin 1994, en vigueur depuis le 1er juil. 1994 (RO 1994 1400).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
+[^103]: RS 510.10
+[^104]: Abrogé par le ch. I de l’O du 27 avr. 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
+[^105]: Anciennement section 5.
+[^106]: [RO 1964 258, 1971 994, 1983 1826, 1992 2100]
+[^107]: [RO 1968 630, 1979 14]
+[^108]: Abrogé par le ch. IV 54 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^109]: Abrogé par le ch. I de l’O du 19 nov. 1997, avec effet au 1er janv. 1998 (RO 1997 2751).
+[^110]: Introduit par l’annexe ch. 10 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^111]: RO 2023 92
+[^112]: RS 831.10
