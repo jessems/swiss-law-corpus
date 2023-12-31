@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 short: "VISV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20230901-de-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das zentrale Visa-Informationssystem und<br>das nationale Vi
 
 (Visa-Informationssystem-Verordnung, VISV)
 
-vom 18. Dezember 2013 (Stand am 1. September 2023)
+vom 18. Dezember 2013 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -459,7 +459,7 @@ Die Haftung für Schäden im Zusammenhang mit dem Betrieb des ORBIS richtet sich
 Die Datensicherheit richtet sich nach:
 
 - a.[^68] der DSV[^69];
-- b.[^70] der Cyberrisikenverordnung vom 27. Mai 2020[^71];
+- b.[^70] der Informationssicherheitsverordnung vom 8. November 2023[^71];
 - c.[^72] …
 
 ###### Art. 35 Statistiken
@@ -850,8 +850,8 @@ Anhang 4
 [^67]: SR 170.32
 [^68]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^69]: SR 235.11
-[^70]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^71]: SR 120.73
+[^70]: Fassung gemäss Anhang 2 Ziff. II 5 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^71]: SR 128.1
 [^72]: Aufgehoben durch Anhang Ziff. 4 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
 [^73]: Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
 [^74]: Siehe Fussnote zu Art. 2 Bst. a.
