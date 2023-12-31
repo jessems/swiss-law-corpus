@@ -4,18 +4,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/384"
 title: "Verordnung vom 18. Juni 2021 über die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten (Bauarbeitenverordnung, BauAV)"
 short: "BauAV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/384/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-384-20220101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/384/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-384-20240101-de-xml-12.xml"
 format: "akn"
 ---
 
 832.311.141
 
-Verordnung<br>über die Sicherheit und den Gesundheitsschutz <br>der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten
+Verordnung <br>über die Sicherheit und den Gesundheitsschutz <br>der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten
 
 (Bauarbeitenverordnung, BauAV)
 
-vom 18. Juni 2021 (Stand am 1. Januar 2022)
+vom 18. Juni 2021 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -93,7 +93,7 @@ In jedem Fall ist ein Schutzhelm zu tragen:
 - b. bei Arbeiten im Bereich von Kranen*,*Aushubgeräten und Spezialtiefbaumaschinen;
 - c. beim Graben- und Schachtbau sowie beim Erstellen von Baugruben;
 - d. in Steinbrüchen;
-- e. bei Untertagarbeiten, mit Ausnahme von Installationsarbeiten in Technikräumen, bei denen eine Gefährdung durch herunterfallende Gegenstände oder Materialien ausgeschlossen werden kann;
+- e. bei Untertagarbeiten, mit Ausnahme von Installationsarbeiten in Technikräumen, bei denen eine Gefährdung durch herunterfallende Gegenstände <br> oder Materialien ausgeschlossen werden kann;
 - f. bei Sprengarbeiten;
 - g. bei Rückbau- oder Abbrucharbeiten;
 - h. bei Gerüstbauarbeiten;
@@ -286,7 +286,7 @@ Vorgefertigte Dach- und Deckenelemente dürfen erst betreten werden, wenn sie be
 
 <sup>2</sup> Für Steckdosen mit einer Nennstromstärke von höchstens 32 A, die zum Anschluss beweglicher Geräte dienen, ist eine Fehlerstromschutzschaltung mit maximal 30 mA Nennauslösestrom obligatorisch.
 
-<sup>3</sup> …[^4]
+<sup>3</sup> Stromkreise zur Versorgung von Steckdosen mit einem Bemessungsstrom von mehr als 32 A müssen durch Fehlerstromschutzeinrichtungen geschützt sein.
 
 ## 6. Abschnitt: Arbeitsumgebung
 
@@ -305,7 +305,7 @@ Vorgefertigte Dach- und Deckenelemente dürfen erst betreten werden, wenn sie be
 Es ist dafür zu sorgen, dass:
 
 - a. am Arbeitsplatz der Sauerstoffgehalt der Luft zwischen 19 und 21 Volumenprozente beträgt;
-- b. die Grenzwerte für gesundheitsgefährdende Stoffe in der Luft nach den Richtlinien über maximale Arbeitsplatz-Konzentrationen nach Artikel 50 Absatz 3 VUV[^5] nicht überschritten werden.
+- b. die Grenzwerte für gesundheitsgefährdende Stoffe in der Luft nach den Richtlinien über maximale Arbeitsplatz-Konzentrationen nach Artikel 50 Absatz 3 VUV[^4] nicht überschritten werden.
 
 <sup>2</sup>
 
@@ -350,7 +350,7 @@ Sind die Massnahmen nach Absatz 1 technisch nicht möglich, so müssen:
 
 ###### Art. 36 Lärm
 
-Kann die Lärmbelastung durch technische oder organisatorische Massnahmen nicht unter den Grenzwert nach den Richtlinien über Grenzwerte für physikalische Einwirkungen nach Artikel 50 Absatz 3 VUV[^6] gesenkt werden, so sind geeignete Gehörschutzmittel zu tragen.
+Kann die Lärmbelastung durch technische oder organisatorische Massnahmen nicht unter den Grenzwert nach den Richtlinien über Grenzwerte für physikalische Einwirkungen nach Artikel 50 Absatz 3 VUV[^5] gesenkt werden, so sind geeignete Gehörschutzmittel zu tragen.
 
 ###### Art. 37 Sonne, Hitze und Kälte
 
@@ -416,7 +416,7 @@ Bei Dächern mit einer Neigung bis und mit 60° gilt Folgendes:
 
 <sup>4</sup> Sie ist direkt an der Traufe zu errichten, hat diese um mindestens 80 cm zu überragen, muss eine Bauhöhe von mindestens 100 cm aufweisen und ist in der tragenden Unterkonstruktion zu verankern.
 
-###### Art. 43 Schutz vor Abstürzen durch Öffnungen zwischen Spenglergang und Fassade
+###### Art. 43 Schutz vor Abstürzen durch Öffnungen zwischen Spenglergang <br>und Fassade
 
 Beträgt die Öffnung zwischen dem Belag des Spenglergangs und der Fassade mehr als 30 cm, so sind Massnahmen zu treffen, die Abstürze durch diese Öffnung verhindern.
 
@@ -457,7 +457,7 @@ Folgende Massnahmen sind auf jeden Fall zu treffen:
 
 ###### Art. 47 Trag- und Widerstandsfähigkeit
 
-<sup>1</sup> Es dürfen nur Gerüste und Gerüstbestandteile verwendet werden, die den Anforderungen an das Inverkehrbringen nach dem Bundesgesetz vom 12. Juni 2009[^7] über die Produktesicherheit entsprechen.
+<sup>1</sup> Es dürfen nur Gerüste und Gerüstbestandteile verwendet werden, die den Anforderungen an das Inverkehrbringen nach dem Bundesgesetz vom 12. Juni 2009[^6] über die Produktesicherheit entsprechen.
 
 <sup>2</sup>
 
@@ -773,7 +773,7 @@ Als Arbeiten nach Absatz 1 gelten insbesondere die vollständige oder teilweise 
 Asbestsanierungsunternehmen werden anerkannt, wenn sie:
 
 - a. eine eigene Arbeitnehmerin oder einen eigenen Arbeitnehmer als Spezialistin und Spezialisten für Asbestsanierungen nach Artikel 84 beschäftigen und sicherstellen, dass während der Asbestsanierung eine solche Spezialistin <br> oder ein solcher Spezialist anwesend ist und die Arbeiten überwacht;
-- b. mindestens zwei weitere eigene Arbeitnehmerinnen oder Arbeitnehmer beschäftigen, die für diese Arbeiten nach Artikel 6 VUV[^8] instruiert worden sind und bei der Suva nach den Artikeln 70–89 VUV gemeldet sind;
+- b. mindestens zwei weitere eigene Arbeitnehmerinnen oder Arbeitnehmer beschäftigen, die für diese Arbeiten nach Artikel 6 VUV[^7] instruiert worden sind und bei der Suva nach den Artikeln 70–89 VUV gemeldet sind;
 - c. über die notwendigen Arbeitsmittel und einen Plan für deren Instandhaltung verfügen;
 - d. für die Einhaltung des anwendbaren Rechts, namentlich dieser Verordnung, Gewähr bieten.
 
@@ -967,7 +967,7 @@ Für Arbeiten an wärmetechnischen Anlagen und Hochkaminen dürfen nur Arbeitneh
 - a. in der Lage sind, die ihnen übertragenen Aufgaben zuverlässig und sicher auszuführen;
 - b. sich am Arbeitsplatz verständigen können.
 
-<sup>2</sup> Die Arbeitnehmerinnen und Arbeitnehmer müssen für diese Arbeiten nach Artikel 6 VUV[^9] instruiert worden sein.
+<sup>2</sup> Die Arbeitnehmerinnen und Arbeitnehmer müssen für diese Arbeiten nach Artikel 6 VUV[^8] instruiert worden sein.
 
 <sup>3</sup> Mindestens eine Person pro Arbeitsstelle muss über eine entsprechende Ausbildung für Arbeiten an wärmetechnischen Anlagen und Hochkaminen verfügen. Diese Person muss während der Arbeiten ununterbrochen vor Ort sein.
 
@@ -1029,7 +1029,7 @@ Bei Arbeiten an begehbaren wärmetechnischen Anlagen und an Hochkaminen muss:
 
 <sup>1</sup> Arbeitnehmerinnen und Arbeitnehmer, die für Arbeiten in Rohrleitungen eingesetzt werden, müssen ununterbrochen von einer Person überwacht werden, die sich ausserhalb der Rohrleitungen aufhält.
 
-- [tab] <sup>2</sup> Arbeiten in Rohrleitungen mit einem Lichtmass zwischen 600 mm und 800 mm sind mit Arbeitsmitteln auszuführen, die von ausserhalb des Rohres bedient werden (Manipulatoren).
+<sup>2</sup> Arbeiten in Rohrleitungen mit einem Lichtmass zwischen 600 mm und 800 mm sind mit Arbeitsmitteln auszuführen, die von ausserhalb des Rohres bedient werden (Manipulatoren).
 
 <sup>3</sup>
 
@@ -1051,13 +1051,13 @@ Gegen Verfügungen der Suva nach Artikel 83 kann Beschwerde nach Artikel 109 UVG
 
 ###### Art. 121 Vollzug
 
-Der Vollzug dieser Verordnung richtet sich nach den Vollzugsbestimmungen des UVG und insbesondere der VUV[^10]. Das zuständige Vollzugsorgan koordiniert seine Tätigkeiten mit den Vollzugsbehörden des ArG.
+Der Vollzug dieser Verordnung richtet sich nach den Vollzugsbestimmungen des UVG und insbesondere der VUV[^9]. Das zuständige Vollzugsorgan koordiniert seine Tätigkeiten mit den Vollzugsbehörden des ArG.
 
 ###### Art. 122 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Bauarbeitenverordnung vom 29. Juni 2005[^11] wird aufgehoben.
+<sup>1</sup> Die Bauarbeitenverordnung vom 29. Juni 2005[^10] wird aufgehoben.
 
-<sup>2</sup> …[^12]
+<sup>2</sup> …[^11]
 
 ###### Art. 123 Übergangsbestimmung
 
@@ -1072,12 +1072,11 @@ Ein Arbeitsgerüst oder ein Seitenschutz, bei dem die Oberkante des Geländerhol
 [^1]: SR 832.20
 [^2]: SR 822.11
 [^3]: SR 832.30
-[^4]: Tritt am 1. Jan. 2024 in Kraft (Art. 124 Abs. 2).
+[^4]: SR 832.30
 [^5]: SR 832.30
-[^6]: SR 832.30
-[^7]: SR 930.11
+[^6]: SR 930.11
+[^7]: SR 832.30
 [^8]: SR 832.30
 [^9]: SR 832.30
-[^10]: SR 832.30
-[^11]: [AS 2005 4289; 2006 1263; 2008 3685; 2010 2583 Anhang 4 Ziff. II 10; 2011 3537]
-[^12]: Die Änderung kann unter AS 2021 384 konsultiert werden.
+[^10]: [AS 2005 4289; 2006 1263; 2008 3685; 2010 2583 Anhang 4 Ziff. II 10; 2011 3537]
+[^11]: Die Änderung kann unter AS 2021 384 konsultiert werden.
