@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/2529/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/2702/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulverordnung \*
 
 (VSV)
 
-vom 11.12.2007 (Stand 01.08.2022)
+vom 11.12.2007 (Stand 01.01.2024)
 
 # 1. Aufsicht und kantonale Leistungen
 
@@ -300,6 +300,18 @@ vom 11.12.2007 (Stand 01.08.2022)
 
 <sup>3</sup> Das Förderkonzept ist dem Amt zur Genehmigung vorzulegen. \*
 
+###### § 28a \* Abklärung des Förderbedarfs
+
+<sup>1</sup> Vorschulische Sprachförderung richtet sich an Kinder mit Schulort im Kanton Thurgau. Ausgenommen sind Kinder, die dispensiert werden.
+
+<sup>2</sup> Die Abklärung des Förderbedarfs wird vom Departement durch Richtlinie vorgegeben.
+
+###### § 28b \* Angebote der vorschulischen Sprachförderung
+
+<sup>1</sup> Die Angebote der vorschulischen Sprachförderung umfassen 4 bis 6 Stunden pro Woche. Während der Schulferien müssen keine Angebote besucht werden.
+
+<sup>2</sup> Das Departement regelt die weiteren Anforderungen sowie das Verfahren durch Richtlinie.
+
 ###### § 29 Aufgabenhilfe
 
 <sup>1</sup> Ist ein Schüler oder eine Schülerin regelmässig nicht in der Lage, die Hausaufgaben ordentlich zu erledigen, sorgt die Schulbehörde dafür, dass sie unter Aufsicht und in geeigneten Räumlichkeiten gelöst werden können.
@@ -312,9 +324,11 @@ vom 11.12.2007 (Stand 01.08.2022)
 
 ###### § 31 \* Niederschwellige sonderpädagogische Massnahmen \*
 
-<sup>1</sup> Niederschwellige sonderpädagogische Massnahmen können für Schülerinnen und Schüler angeordnet werden, welche in einzelnen Bereichen, unter anderem in Folge Fremdsprachigkeit, keine genügende Leistung zu erbringen vermögen. Sie sind in der Regel unentgeltlich. \*
+<sup>1</sup> Niederschwellige sonderpädagogische Massnahmen können für Schülerinnen und Schüler angeordnet werden, die in einzelnen Bereichen keine genügende Leistung zu erbringen vermögen. Sie sind in der Regel unentgeltlich. \*
 
 <sup>2</sup> Sie werden durch Lehrpersonen oder andere geeignete Personen durchgeführt. Deren Rechtsstellung regelt die Schulgemeinde.
+
+<sup>3</sup> Niederschwellige sonderpädagogische Massnahmen für das Erlernen von Deutsch als Zweitsprache werden durch Lehrpersonen oder Schulische Heilpädagoginnen und Heilpädagogen durchgeführt. Deren Rechtsstellung wird in der Verordnung über die Rechtsstellung der Lehrpersonen an den Volksschulen (RSV VS)[^2] geregelt. \*
 
 ###### § 32 \* Höherschwellige sonderpädagogische Massnahmen \*
 
@@ -472,11 +486,7 @@ vom 11.12.2007 (Stand 01.08.2022)
 
 <sup>2</sup> Die fünf bisherigen Versuchsschulen sind an ihren Standort gebunden und gelten durch den Versuch als bewilligt. \*
 
-###### § 48 \* Übergangsregelung Förderkonzept
-
-<sup>1</sup> Die Schulgemeinden erstellen das Förderkonzept nach § 28 bis spätestens zu Beginn des Schuljahres 2014/2015.
-
-###### § 49–50 \* …
+###### § 48–50 \* …
 
 ABl. 50/2007
 
@@ -542,10 +552,14 @@ ABl. 50/2007
 | § 28 Abs. 2, 5. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 2, 6. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
 | § 28 Abs. 3 | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
+| § 28a | 24.01.2023 | 01.01.2024 | eingefügt | 4/2023 |
+| § 28b | 24.01.2023 | 01.01.2024 | eingefügt | 4/2023 |
 | § 29 Abs. 2 | 18.06.2019 | 01.08.2019 | geändert | 25/2019 |
 | § 31 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 31 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
 | § 31 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
+| § 31 Abs. 1 | 13.12.2022 | 01.01.2024 | geändert | 50/2022 |
+| § 31 Abs. 3 | 13.12.2022 | 01.01.2024 | eingefügt | 50/2022 |
 | § 32 | 15.12.2009 | 01.01.2010 | geändert | 51/2009 |
 | § 32 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
 | § 32 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
@@ -581,7 +595,9 @@ ABl. 50/2007
 | § 47 Abs. 1, 4. | 28.05.2013 | 01.01.2014 | aufgehoben | 22/2013 |
 | § 47 Abs. 2 | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 48 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
+| § 48 | 13.12.2022 | 01.01.2024 | aufgehoben | 50/2022 |
 | § 49 | 21.06.2022 | 01.08.2022 | aufgehoben | 25/2022 |
 | § 50 | 21.06.2022 | 01.08.2022 | aufgehoben | 25/2022 |
 
 [^1]: RB 177.250
+[^2]: RB 411.114
