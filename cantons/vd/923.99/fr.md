@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "923.99"
 title: "CONCORDAT sur la pêche dans le lac de Neuchâtel"
 lang: "fr"
-version: "2004-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c0fcc78f-1079-4152-ac08-726fbb7036cb/html"
+version: "2024-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/923.99?id=ff9fd2f5-788a-4f09-a4c2-0ed3c160385c"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21643"
 format: "portal-html"
 ---
@@ -319,7 +319,9 @@ Conviennent de ce qui suit :
 
 ###### Art. 35 Mesures économiques[^10]
 
-<sup>1</sup> La Commission intercantonale peut coordonner les mesures techniques ou financières prises par les cantons concordataires pour favoriser l'écoulement du poisson du lac capturé par les titulaires de permis professionnel.
+<sup>1</sup> Les autorités compétentes de chaque canton peuvent prendre toutes mesures techniques ou financières en vue de soutenir la pêche professionnelle.
+
+<sup>2</sup> La Commission intercantonale coordonne la mise en oeuvre de ces mesures, dans un but d'uniformisation des pratiques cantonales.
 
 ###### Art. 36 Formation professionnelle
 
