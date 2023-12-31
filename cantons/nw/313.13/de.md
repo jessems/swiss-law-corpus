@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "313.13"
 title: "Vollzugsverordnung über die Berufsmaturität"
 lang: "de"
-version: "2018-03-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/313.13/versions/586/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/313.13/versions/1192/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13613"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>über die Berufsmaturität
 
 (Kantonale Berufsmaturitätsverordnung, kBMV)
 
-vom 11.11.2014 (Stand 01.03.2018)
+vom 11.11.2014 (Stand 01.01.2024)
 
 Der Regierungsrat von Nidwalden,
 
@@ -27,13 +27,16 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für alle Berufsmaturitätslehrgänge der Berufsfachschule Nidwalden.
+<sup>1</sup> Diese Verordnung gilt: \*
+
+- 1. \* für Personen mit Wohnsitz im Kanton Nidwalden, die einen Berufsmaturitätslehrgang im Sinne der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^3] absolvieren wollen;
+- 2. \* für die Berufsmaturitätslehrgänge der Berufsfachschule Nidwalden.
 
 ###### § 2 Berufsmaturitätsunterricht
 
 <sup>1</sup> Die Berufsmaturitätslehrgänge bereiten auf die eidgenössische Berufsmaturität vor.
 
-<sup>2</sup> Inhalt, Struktur und Umfang des Unterrichts, die Leistungsbeurteilung, die Promotion sowie die Berufsmaturitätsprüfung richten sich nach der eidgenössischen Berufsmaturitätsverordnung[^3].
+<sup>2</sup> Inhalt, Struktur und Umfang des Unterrichts, die Leistungsbeurteilung, die Promotion sowie die Berufsmaturitätsprüfung richten sich nach der eidgenössischen Berufsmaturitätsverordnung[^4].
 
 <sup>3</sup> Im Grundlagenbereich werden folgende Sprachen bestimmt:
 
@@ -52,7 +55,7 @@ beschliesst:
 - 1. die Sicherstellung der Verbindung zu den eidgenössischen und regionalen Berufsmaturitätsgremien;
 - 2. die Überwachung der Aufnahmeverfahren und der Berufsmaturitätsprüfungen;
 - 3. den Erlass der Prüfungsbestimmungen in Zusammenarbeit mit der Schulleitung;
-- 4. die Anrechnung bereits erbrachter Leistungen gemäss Art. 15 Abs. 2 BMV[^4];.
+- 4. die Anrechnung bereits erbrachter Leistungen gemäss Art. 15 Abs. 2 BMV[^5];.
 - 5. \* Entscheide betreffend Unregelmässigkeiten gemäss § 10.
 
 ###### § 4 Schulleitung
@@ -80,7 +83,7 @@ beschliesst:
 - 1. über ein eidgenössisches Fähigkeitszeugnis verfügt; und
 - 2. das Aufnahmeverfahren besteht.
 
-###### § 7 Aufnahmeprüfung
+###### § 7 Aufnahmeverfahren 1. Aufnahmeprüfung \*
 
 <sup>1</sup> Das Aufnahmeverfahren besteht in einer schriftlichen Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
 
@@ -94,13 +97,24 @@ beschliesst:
 
 <sup>4</sup> Die Aufnahmeprüfung ist bestanden, wenn ein Durchschnitt von mindestens 4.0 erreicht wird und nicht mehr als eine Positionsnote unter 4.0 liegt.
 
-<sup>5</sup> Mit der Anmeldung zur Aufnahmeprüfung ist eine Prüfungsgebühr gemäss der Gebührengesetzgebung[^5] zu entrichten. \*
+<sup>4a</sup> Die Gültigkeit der Aufnahmeprüfung ist befristet auf das Prüfungsjahr und die zwei darauffolgenden Jahre. \*
 
-###### § 8 Prüfungsfreie Aufnahme
+<sup>5</sup> Mit der Anmeldung zur Aufnahmeprüfung ist eine Prüfungsgebühr gemäss der Gebührengesetzgebung[^6] zu entrichten. \*
 
-<sup>1</sup> Die prüfungsfreie Aufnahme in lehrbegleitende Berufsmaturitätslehrgänge richtet sich nach der Vollzugsverordnung über die prüfungsfreie Aufnahme in lehrbegleitende Berufsmittelschulen sowie in Fach-, Handels- und Wirtschaftsmittelschulen (Aufnahmeverordnung Berufsmittelschulen)[^6].
+###### § 8 2. Prüfungsfreie Aufnahme \*
 
-<sup>2</sup> Die prüfungsfreie Aufnahme in Berufsmaturitätslehrgänge für gelernte Berufsleute erfolgt, wenn die berufliche Grundbildung vor höchstens zwei Jahren mit einer Gesamtnote von mindestens 5.0 abgeschlossen wurde.
+<sup>1</sup> Die prüfungsfreie Aufnahme in lehrbegleitende Berufsmaturitätslehrgänge richtet sich nach der Aufnahmeverordnung Berufsmittelschulen[^7]. \*
+
+<sup>2</sup> Die prüfungsfreie Aufnahme in Berufsmaturitätslehrgänge für gelernte Berufsleute erfolgt: \*
+
+- 1. \* im Abschlussjahr der beruflichen Grundbildung und den zwei darauffolgenden Jahren: wenn das eidgenössische Fähigkeitszeugnis mit einer Gesamtnote von mindestens 5.0 erlangt wurde; oder
+- 2. \* falls das eidgenössische Fähigkeitszeugnis noch nicht vorliegt: wenn eine Zulassungsnote gemäss Abs. 3 von mindestens 5.0 erreicht wurde.
+
+<sup>3</sup> Die Zulassungsnote ist das auf eine Dezimalstelle gerundete Mittel der ungewichteten schulischen Erfahrungsnoten bis und mit dem ersten Semester des Abschlussjahres, welche für das Qualifikationsverfahren gemäss der Verordnung des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) über die jeweilige berufliche Grundbildung beigezogen werden. \*
+
+###### § 8a \* 3. Berufsmaturitätslehrgänge Gestaltung und Kunst
+
+<sup>1</sup> Berufsmaturitätslehrgänge mit der Ausrichtung Gestaltung und Kunst setzen in jedem Fall zusätzlich eine bestandene gestalterische Eignungsprüfung voraus.
 
 # 4 Berufsmaturitätsprüfung
 
@@ -125,11 +139,11 @@ beschliesst:
 
 ###### § 11 Übergangsbestimmung
 
-<sup>1</sup> Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht[^7].
+<sup>1</sup> Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht[^8].
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement vom 19. November 2003 über die kaufmännische Berufsmaturität (Berufsmaturitätsreglement)[^8] wird aufgehoben.
+<sup>1</sup> Das Reglement vom 19. November 2003 über die kaufmännische Berufsmaturität (Berufsmaturitätsreglement)[^9] wird aufgehoben.
 
 ###### § 13 Inkrafttreten
 
@@ -147,23 +161,48 @@ A 2014, 2019
 | 03.11.2015 | 01.01.2016 | § 4 Abs. 1, 4. | geändert | A 2015, 1771 |
 | 03.11.2015 | 01.01.2016 | § 5 | aufgehoben | A 2015, 1771 |
 | 12.12.2017 | 01.03.2018 | § 7 Abs. 5 | geändert | A 2018, 16 |
+| 26.09.2023 | 01.01.2024 | § 1 Abs. 1 | geändert | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 1 Abs. 1, 1. | eingefügt | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 1 Abs. 1, 2. | eingefügt | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 7 | Titel geändert | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 7 Abs. 4a | eingefügt | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 8 | Titel geändert | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 8 Abs. 1 | geändert | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 8 Abs. 2 | geändert | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 8 Abs. 2, 1. | eingefügt | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 8 Abs. 2, 2. | eingefügt | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 8 Abs. 3 | eingefügt | 2023-037 |
+| 26.09.2023 | 01.01.2024 | § 8a | eingefügt | 2023-037 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2014 | 01.01.2015 | Erstfassung | A 2014, 2019 |
+| § 1 Abs. 1 | 26.09.2023 | 01.01.2024 | geändert | 2023-037 |
+| § 1 Abs. 1, 1. | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
+| § 1 Abs. 1, 2. | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
 | § 3 Abs. 2, 5. | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
 | § 4 Abs. 1, 2. | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
 | § 4 Abs. 1, 4. | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
 | § 5 | 03.11.2015 | 01.01.2016 | aufgehoben | A 2015, 1771 |
+| § 7 | 26.09.2023 | 01.01.2024 | Titel geändert | 2023-037 |
+| § 7 Abs. 4a | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
 | § 7 Abs. 5 | 12.12.2017 | 01.03.2018 | geändert | A 2018, 16 |
+| § 8 | 26.09.2023 | 01.01.2024 | Titel geändert | 2023-037 |
+| § 8 Abs. 1 | 26.09.2023 | 01.01.2024 | geändert | 2023-037 |
+| § 8 Abs. 2 | 26.09.2023 | 01.01.2024 | geändert | 2023-037 |
+| § 8 Abs. 2, 1. | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
+| § 8 Abs. 2, 2. | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
+| § 8 Abs. 3 | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
+| § 8a | 26.09.2023 | 01.01.2024 | eingefügt | 2023-037 |
 
 [^1]: NG 313.1
 [^2]: SR 412.103.1
 [^3]: SR 412.103.1
 [^4]: SR 412.103.1
-[^5]: NG 265.5
-[^6]: NG 313.113
-[^7]: A 2004, 66
+[^5]: SR 412.103.1
+[^6]: NG 265.5
+[^7]: NG 313.113
 [^8]: A 2004, 66
+[^9]: A 2004, 66
