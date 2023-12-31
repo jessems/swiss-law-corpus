@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "715.1"
 title: "Verordnung über den Vollzug der Chemikaliengesetzgebung"
 lang: "de"
-version: "2023-05-01"
-source: "https://zh.odat.ch/cc/715.1-121.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/715.1-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23446"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -87,9 +87,9 @@ Das Kantonale Labor
 - c. unterhält die Stellen für die Fachberatungen für Dünger und Pflanzenschutzmittel und vollzieht die Bestimmungen über die Fachberatung (Art. 20 ChemRRV[^9]),
 - d. vollzieht die Bestimmungen über Fachbewilligungen für die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft und im Wald (Art. 7–11 ChemRRV[^9]).
 
-###### § 6[^1] e. AWA
+###### § 6[^1] e. AWI
 
-Das Amt für Wirtschaft und Arbeit (AWA) vollzieht die Massnahmen in Betrieben und Bildungsstätten zum Schutz der Beschäftigten (Art. 25 Abs. 1 ChemG[^3], Art. 23, 55 Abs. 2, 57, 62 ChemV[^10], Art. 58 Abs. 2 Bst. d und e VBP[^11], Art. 59 Abs. 3, 61 und 63 PSMV[^12]).
+Das Amt für Wirtschaft (AWI)[^14] vollzieht die Massnahmen in Betrieben und Bildungsstätten zum Schutz der Beschäftigten (Art. 25 Abs. 1 ChemG[^3], Art. 23, 55 Abs. 2, 57, 62 ChemV[^10], Art. 58 Abs. 2 Bst. d und e VBP[^11], Art. 59 Abs. 3, 61 und 63 PSMV[^12]).
 
 ###### § 7[^1] f. Kantonspolizei
 
@@ -97,16 +97,16 @@ Die Kantonspolizei nimmt Meldungen über Diebstahl und Verlust von Chemikalien e
 
 ###### § 8 Gebühren
 
-<sup>1</sup> Die Vollzugshandlungen sind gebührenpflichtig. Die Höhe der Gebühr richtet sich nach der Gebührenordnung für die Verwaltungsbehörden[^14].
+<sup>1</sup> Die Vollzugshandlungen sind gebührenpflichtig. Die Höhe der Gebühr richtet sich nach der Gebührenordnung für die Verwaltungsbehörden[^15].
 
 <sup>2</sup> Nicht gebührenpflichtig sind:
 
-- a. [^15] Kontrollen und Untersuchungen, die zu keinen oder nur geringfügigen Beanstandungen führen,
+- a. [^16] Kontrollen und Untersuchungen, die zu keinen oder nur geringfügigen Beanstandungen führen,
 - b. Auskünfte und Beratungen, die unter den allgemeinen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem besonderen Aufwand verbunden sind.
 
 <sup>3</sup> Für Kontrollen und Untersuchungen des Kantonalen Labors finden die Tarife der Verfügung über die Gebühren des Kantonalen Labors analog Anwendung.[^1]
 
-<sup>4</sup> Die Gebührenverordnung zum Vollzug des Umweltrechts vom 3. November 1993 sowie Art. 29 Abs. 4 und 5 DüV[^13] bleiben vorbehalten.[^15]
+<sup>4</sup> Die Gebührenverordnung zum Vollzug des Umweltrechts vom 3. November 1993 sowie Art. 29 Abs. 4 und 5 DüV[^13] bleiben vorbehalten.[^16]
 
 ###### § 9 Datenaustausch
 
@@ -130,14 +130,14 @@ Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
 Kontrolle der Information über Batterien und Akkumulatoren an Verkaufsstellen (Anhang 2.15 ChemRRV[^9]).
 
-# 2. AWEL, ALN und AWA
+# 2. AWEL, ALN und AWI[^14]
 
 - 2.1 Lösungsmittel (Anhang 2.3 ChemRRV[^9]):
   - a. Kontrolle der Verwendung in Anlagen zur Oberflächenbehandlung (AWEL),
   - b. Kontrolle der Einhaltung des Vermischungsverbotes mit chlorierten Mitteln (AWEL),
   - c. Kontrolle der Rücknahmepflicht von halogenierten Lösungsmitteln (AWEL),
   - d. Festlegung von Verwertungspflichten (AWEL),
-  - e. Kontrolle der Verwendung dichlormethanhaltiger Abbeizer (AWEL und AWA je im Rahmen ihrer anderweitigen Zuständigkeiten).
+  - e. Kontrolle der Verwendung dichlormethanhaltiger Abbeizer (AWEL und AWI[^14] je im Rahmen ihrer anderweitigen Zuständigkeiten).
 - 2.2 Biozidprodukte (Anhang 2.4 ChemRRV[^9]):
   - a. Kontrolle der Verwendung von Holzschutzmitteln und Lagerung von behandeltem Holz in Grundwasser-Schutzzonen (AWEL),
   - b. Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit Ausnahme der Marktkontrolle (AWEL).
@@ -155,7 +155,7 @@ Kontrolle der Information über Batterien und Akkumulatoren an Verkaufsstellen (
 - 2.6 Brennstoffzusätze (Anhang 2.13 ChemRRV): Kontrolle der Beigabe von Brennstoffzusätzen (AWEL).
 - 2.7 Batterien und Akkumulatoren (Anhang 2.15 ChemRRV[^9]): Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit Ausnahme der Marktkontrolle (AWEL).
 - 2.8 Octylphenol und Nonylphenol und deren Ethoxylate: Überwachung der Verwendung in geschlossenen Systemen (AWEL).
-- 2.9 [^16] Kältemittel (Anhang 2.10 ChemRRV[^9]):
+- 2.9 [^17] Kältemittel (Anhang 2.10 ChemRRV[^9]):
   - a. Kontrolle der Entsorgungsbetriebe (AWEL),
   - b. Überwachung der Vorschriften über Dichtigkeitskontrolle, Meldepflichten und Wartungsheft (AWEL).
 
@@ -172,9 +172,10 @@ Kontrolle der Information über Batterien und Akkumulatoren an Verkaufsstellen (
 [^11]: SR 813.12.
 [^12]: SR 916.161.
 [^13]: SR 916.171.
-[^14]: LS 682.
-[^15]: Fassung gemäss RRB vom 8. Februar 2023 (OS 78, 138; ABl 2023-02-17). In Kraft seit 1. Mai 2023.
-[^16]: Eingefügt durch RRB vom 8. Februar 2023 (OS 78, 138; ABl 2023-02-17). In Kraft seit 1. Mai 2023.
-[^17]: LS 710.2.
-[^18]: LS 817.11.
-[^19]: SR 814.01.
+[^14]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 552; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
+[^15]: LS 682.
+[^16]: Fassung gemäss RRB vom 8. Februar 2023 (OS 78, 138; ABl 2023-02-17). In Kraft seit 1. Mai 2023.
+[^17]: Eingefügt durch RRB vom 8. Februar 2023 (OS 78, 138; ABl 2023-02-17). In Kraft seit 1. Mai 2023.
+[^18]: LS 710.2.
+[^19]: LS 817.11.
+[^20]: SR 814.01.
