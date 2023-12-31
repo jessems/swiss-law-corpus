@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230443/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
 
 115.1
 Loi sur l'exercice des droits politiques (LEDP)
-du 06.04.2001 (version entrée en vigueur le 01.06.2023)
+du 06.04.2001 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -169,7 +169,7 @@ l'accès est limité au registre électoral dans lequel elles sont inscrites.
 Tout parti politique ou groupe d'électeurs et électrices peut, sur demande
 écrite, obtenir une copie du registre électoral. Le conseil communal peut exiger le remboursement des frais.
 3
-Lorsqu'une personne a fait bloquer la communication de ses données inscrites au contrôle des habitants, l'accès au registre est limité aux données indispensables à l'identification de cette personne.
+Lorsqu'une personne a fait bloquer la communication de ses données inscrites au contrôle des habitants, l'accès au registre est limité aux données in dispensables à l'identification de cette personne.
 4
 Les données obtenues doivent être utilisées exclusivement à des fins de vérification de l'exactitude du registre. La personne qui demande l'accès signe
 une formule rappelant cette condition ainsi que la sanction pénale encourue
@@ -252,7 +252,7 @@ ayant la citoyenneté active communale ou cantonale dans le canton de Fribourg, 
 contient proviennent des registres électoraux communaux.
 1)
 
-Actuellement: Service des affaires institutionnelles, des naturalisations et de l'état civil.
+Actuellement: Service de l'état civil et des naturalisations.
 
 5
 
@@ -269,7 +269,10 @@ propres à assurer la sécurité des données traitées.
 Pour le surplus, l'article 4 al. 1bis à 4 et les articles 5 et 6 sont applicables.
 2
 
-1.3 Scrutin
+1.3
+
+Scrutin
+
 Art. 10
 Organisation
 1
@@ -296,15 +299,19 @@ Matériel de vote et matériel électoral
 1
 Avant tout scrutin fédéral, cantonal ou communal, chaque personne habile à
 voter reçoit, par l'intermédiaire du secrétariat communal:
-a) le certificat de capacité civique comprenant les mentions prévues dans
-le règlement d'exécution;
-b) le matériel de vote et d'information prévu dans le règlement d'exécution.
+a) le certificat de capacité civique, comprenant un code ou une autre solution électronique attestant de la capacité civique, ainsi que les mentions
+prévues dans le règlement d'exécution;
+
 6
 
 115.1
 
 Droits politiques – L
 
+b)
+
+le matériel de vote et d'information prévu dans le règlement d'exécution.
+2
 Les délais pour la réception du matériel de vote sont les suivants:
 a) au plus tôt vingt-huit jours avant le jour du scrutin mais au plus tard
 vingt et un jours avant cette date lors des votations fédérales, cantonales
@@ -318,8 +325,17 @@ une pratique bilingue est généralisée.
 4
 Le bureau électoral veille à ce que du matériel de vote soit à la disposition
 des électeurs et électrices lors du scrutin.
-2
-
+5
+Le code ou l'autre solution électronique au sens de l'aliéna premier contient
+le numéro d'identification personnel reliant le citoyen ou la citoyenne au certificat de capacité civique ainsi que, au besoin, les données suivantes:
+a) la mention de la nationalité suisse ou étrangère (sans indication de la
+nationalité);
+b) le genre;
+c) l'année de naissance;
+d) le numéro de la commune de domicile.
+6
+Les données mentionnées à l'alinéa qui précède ne peuvent être utilisées
+qu'aux fins de vérification de la qualité d'électeur ou d'électrice.
 Art. 12a Brochure explicative
 1
 Pour les votations cantonales, le Conseil d'Etat édite une brochure explicative qui est jointe au matériel de vote et qui contient:
@@ -329,7 +345,13 @@ notamment les avis principalement exprimés à son sujet lors de la procédure p
 c) le résultat du vote du Grand Conseil relatif à l'objet soumis au vote;
 d) l'avis et la recommandation de vote du Conseil d'Etat et du Grand
 Conseil.
-2
+
+7
+
+115.1
+
+Droits politiques – L
+
 Dans le cas d'une initiative ou d'un referendum facultatif, le comité remet au
 Conseil d'Etat un texte présentant ses arguments. Ce texte est traité équitablement par rapport à l'avis des autorités. Le Conseil d'Etat peut modifier ou refuser des propos portant atteinte à l'honneur, manifestement contraires à la
 vérité ou trop longs.
@@ -342,12 +364,7 @@ citoyen.
 5
 Le présent article s'applique par analogie aux votations communales soumises aux urnes. Cas échéant, il appartient à l'organe exécutif de la commune
 concernée d'établir la brochure.
-
-7
-
-115.1
-
-Droits politiques – L
+2
 
 Art. 12b Information des citoyens et citoyennes actifs
 1
@@ -377,6 +394,13 @@ Le scrutin est ouvert le dimanche, au moins de 11 à 12 heures.
 Le conseil communal a la possibilité d'ouvrir le scrutin également le vendredi et/ou le samedi.
 4
 Au sens de la présente loi, le jour du scrutin est le dimanche.
+
+8
+
+115.1
+
+Droits politiques – L
+
 Art. 14
 Fermeture et sécurité des urnes
 1
@@ -395,12 +419,6 @@ Les locaux de vote sont aménagés de manière à assurer la liberté, le secret
 la sécurité et la facilité du vote.
 2
 Un emplacement pouvant servir d'isoloir est au besoin aménagé.
-8
-
-115.1
-
-Droits politiques – L
-
 Art. 16
 Ordre dans les locaux de vote
 1
@@ -430,7 +448,12 @@ vote de manière anticipée, par correspondance ou par dépôt.
 2
 Elle doit apposer sa signature sur le certificat de capacité civique, sous peine
 de nullité de son vote.
-2bis
+9
+
+115.1
+
+Droits politiques – L
+
 La personne incapable d'écrire peut faire compléter son bulletin de vote ou
 sa liste électorale, puis faire signer le certificat de capacité civique par une
 personne de son choix capable d'exercer les droits civils. Cette dernière adjoint, de manière lisible, son nom, son prénom et son adresse complète à sa
@@ -440,22 +463,16 @@ L'enveloppe-réponse fermée, contenant le certificat de capacité civique et
 l'enveloppe de vote dans laquelle se trouve uniquement le bulletin de vote ou
 la liste électorale, doit être:
 a) soit postée de manière à parvenir au bureau électoral avant la clôture du
-scrutin. Les frais de port sont en principe à la charge de la personne votant. Les enveloppes non ou insuffisamment affranchies sont refusées;
+scrutin. Les frais de port sont en principe à la charge de la personne vo tant. Les enveloppes non ou insuffisamment affranchies sont refusées;
 b) soit déposée auprès du secrétariat communal ou à l'endroit fixé par le
 conseil communal, au plus tard le dimanche avant l'ouverture du local
 de vote.
-
-9
-
-115.1
-
-Droits politiques – L
-
+4
 Toute récolte organisée des enveloppes-réponses est interdite (art. 282 bis du
 code pénal suisse).
 5
 …
-4
+2bis
 
 Art. 18a Vote anticipé – Enregistrement des votes
 1
@@ -480,7 +497,15 @@ Le vote peut être exercé de manière électronique aux conditions suivantes:
 a) les exigences juridiques, techniques et organisationnelles fixées dans la
 législation fédérale en matière de vote électronique et en matière de
 protection des données sont respectées;
-b) des mesures appropriées sont prises pour assurer la sécurité du vote, la
+10
+
+115.1
+
+Droits politiques – L
+
+b)
+
+des mesures appropriées sont prises pour assurer la sécurité du vote, la
 fiabilité du résultat, le secret du suffrage, l'absence d'influence extérieure et le respect de l'intégrité numérique;
 c) le système utilisé a reçu l'agrément de la Confédération.
 2
@@ -494,16 +519,9 @@ fixées par le droit fédéral. Le Conseil d'Etat décide pour quels scrutins le
 périmètre sur lequel il peut être exercé.
 4
 Le Conseil d'Etat informe les électeurs et les électrices de manière appropriée sur l'organisation, le fonctionnement et le déroulement du vote électronique. Il peut déléguer cette tâche à un organe subordonné.
-10
-
-115.1
-
-Droits politiques – L
-
+5
 Le Conseil d'Etat peut fixer les conditions techniques et organisationnelles
 par voie règlementaire.
-5
-
 Art. 20
 Clôture du scrutin
 1
@@ -521,7 +539,7 @@ Les votes sont dépouillés au lieu où siège le bureau électoral, et sous sa 
 Dans les communes ayant plusieurs locaux de vote, le dépouillement s'effectue au lieu où siège le président ou la présidente du bureau électoral ou
 dans chacun des locaux de vote, sous la responsabilité d'un membre du bureau électoral désigné à cet effet.
 3
-Le préfet ou la préfète peut ordonner toutes les mesures nécessaires à la sécurité du dépouillement.
+Le préfet ou la préfète peut ordonner toutes les mesures nécessaires à la sé curité du dépouillement.
 Art. 22
 Dépouillement – Principe
 1
@@ -530,12 +548,19 @@ et entreprend le dépouillement des bulletins de vote ou des listes électorales
 2
 Le dépouillement des bulletins de vote ou des listes électorales rentrés par
 correspondance et par dépôt peut cependant être entrepris le matin du dimanche du scrutin.
-3
+11
+
+115.1
+
+Droits politiques – L
+
 Le bureau électoral se détermine sur la validité des bulletins de vote ou des
 listes électorales.
 4
 Le nombre de personnes qui votent est déterminé par le nombre de bulletins
 de vote ou de listes électorales déposés.
+3
+
 Art. 22a
 
 Dépouillement – Mesures de sécurité en cas de dépouillement
@@ -546,16 +571,7 @@ du dépouillement anticipé. Le bureau électoral prend les mesures adéquates
 afin que, notamment:
 a) toute communication avec l'extérieur à partir du local de dépouillement
 soit impossible;
-
-11
-
-115.1
-
-Droits politiques – L
-
-b)
-
-les scrutateurs et scrutatrices ne puissent sortir du local de dépouillement anticipé avant la clôture du scrutin, sous réserve d'exceptions décidées de cas en cas par le président ou la présidente du bureau électoral
+b) les scrutateurs et scrutatrices ne puissent sortir du local de dépouillement anticipé avant la clôture du scrutin, sous réserve d'exceptions décidées de cas en cas par le président ou la présidente du bureau électoral
 et moyennant le respect des précautions d'usage.
 2
 Toutes les absences sont mentionnées sur le procès-verbal, de même que
@@ -586,6 +602,13 @@ envoi aux personnes ayant l'exercice des droits politiques.
 4
 Les frais d'établissement et d'impression de ces bulletins de vote sont à la
 charge des communes concernées. Les frais d'une éventuelle réimpression incombent à la collectivité qui en est responsable.
+
+12
+
+115.1
+
+Droits politiques – L
+
 Art. 23
 Bulletins blancs et nuls
 1
@@ -598,20 +621,11 @@ c) qui ne sont pas destinés à la votation en cause;
 d) qui ne répondent pas par «oui» ou par «non» à la question posée ou sur
 lesquels, en cas d'alternative, les deux propositions sont cochées;
 e) qui contiennent une réponse illisible ou douteuse;
-12
-
-115.1
-
-Droits politiques – L
-
 f)
-g)
-h)
-i)
-
 qui contiennent des expressions inconvenantes ou blessantes;
-qui portent un signe destiné ou propre à identifier la personne qui vote;
-qui ont été remplis autrement qu'à la main;
+g) qui portent un signe destiné ou propre à identifier la personne qui vote;
+h) qui ont été remplis autrement qu'à la main;
+i)
 qui, insérés en plusieurs exemplaires dans une même enveloppe, ne sont
 pas identiques.
 3
@@ -633,19 +647,6 @@ qui portent l'en-tête d'une liste déposée mais aucun nom de candidat ou
 candidate officiel-le pour les élections selon le mode de scrutin proportionnel;
 g) qui contiennent des expressions inconvenantes ou blessantes;
 h) qui ont été remplies ou modifiées autrement qu'à la main;
-i)
-qui, imprimées, portent des noms et prénoms de candidats ou candidates inscrits sur des listes déposées différentes ou ne reproduisent pas,
-en suivant l'ordre des noms et prénoms, l'une ou l'autre des listes officielles;
-j)
-qui portent un signe destiné ou propre à identifier la personne qui vote;
-k) qui, insérées en plusieurs exemplaires dans une même enveloppe, ne
-sont pas identiques.
-Art. 25
-Suffrages nuls
-1
-Sont déclarés nuls les suffrages qui s'expriment par:
-a) le nom d'une personne qui n'est pas éligible ou ne peut pas être candidate dans l'élection en cause;
-b) un nom illisible;
 
 13
 
@@ -653,17 +654,29 @@ b) un nom illisible;
 
 Droits politiques – L
 
-c)
-d)
-e)
-f)
+i)
 
-un nom qui n'est pas accompagné des indications indispensables pour
+j)
+k)
+
+qui, imprimées, portent des noms et prénoms de candidats ou candidates inscrits sur des listes déposées différentes ou ne reproduisent pas,
+en suivant l'ordre des noms et prénoms, l'une ou l'autre des listes officielles;
+qui portent un signe destiné ou propre à identifier la personne qui vote;
+qui, insérées en plusieurs exemplaires dans une même enveloppe, ne
+sont pas identiques.
+
+Art. 25
+Suffrages nuls
+1
+Sont déclarés nuls les suffrages qui s'expriment par:
+a) le nom d'une personne qui n'est pas éligible ou ne peut pas être candidate dans l'élection en cause;
+b) un nom illisible;
+c) un nom qui n'est pas accompagné des indications indispensables pour
 désigner sans erreur possible une personne;
-un nom biffé;
-un nom répété, dans les cas où le cumul est interdit;
+d) un nom biffé;
+e) un nom répété, dans les cas où le cumul est interdit;
+f)
 des noms en sus du nombre de sièges à pourvoir.
-
 Art. 25a Recomptage – Ecart égal ou inférieur à 0,3 %
 1
 L'autorité compétente pour la proclamation ou la constatation des résultats
@@ -686,6 +699,12 @@ c) le Conseil d'Etat s'agissant:
 de l'élection des préfets et des préfètes;
 2.
 de l'élection du Conseil d'Etat lui-même;
+14
+
+115.1
+
+Droits politiques – L
+
 3.
 de l'élection du Conseil des Etats;
 4.
@@ -695,13 +714,6 @@ Les alinéas qui précèdent ne sont pas applicables:
 a) aux élections communales et cantonales selon le mode de scrutin proportionnel;
 b) aux votations organisées par les associations de communes, conformément aux articles 123c et 123f de la loi sur les communes;
 c) aux élections au Conseil national et aux votations fédérales.
-
-14
-
-115.1
-
-Droits politiques – L
-
 Art. 25b Recomptage – Indices concrets d'irrégularité et résultat serré
 1
 Hormis les cas mentionnés à l'article 25a, les suffrages sont recomptés si:
@@ -731,11 +743,18 @@ Art. 26
 Procès-verbal
 1
 Pour chaque scrutin, le bureau électoral établit un procès-verbal qui mentionne les résultats détaillés du dépouillement des votes et les opérations effectuées.
-2
+15
+
+115.1
+
+Droits politiques – L
+
 Le procès-verbal est dressé en deux exemplaires, sur la formule officielle
 prévue à cet effet.
 3
 Le Conseil d'Etat peut émettre des prescriptions complémentaires.
+2
+
 Art. 27
 Communication des résultats – Scrutins fédéraux et cantonaux
 1
@@ -744,12 +763,7 @@ est transmis immédiatement au préfet ou à la préfète par le bureau élector
 2
 Le préfet ou la préfète communique immédiatement à la Chancellerie d'Etat
 le tableau récapitulatif des résultats de son district et les procès-verbaux.
-15
-
-115.1
-
-Droits politiques – L
-
+2bis
 La Chancellerie d'Etat communique immédiatement au Conseil d'Etat les
 résultats des scrutins.
 3
@@ -758,8 +772,6 @@ résultats des scrutins fédéraux, conformément aux dispositions du droit féd
 4
 Le Conseil d'Etat transmet au Grand Conseil, avec les actes y relatifs, les résultats des élections au Conseil des Etats, au Grand Conseil, au Conseil d'Etat
 ainsi qu'à la fonction de préfet ou préfète.
-2bis
-
 Art. 28
 Communication des résultats – Scrutins communaux
 1
@@ -781,6 +793,13 @@ Conservation et destruction des pièces
 1
 La conservation ainsi que la destruction des procès-verbaux et des pièces de
 chaque scrutin fédéral, cantonal ou communal sont effectuées selon les prescriptions du Conseil d'Etat.
+
+16
+
+115.1
+
+Droits politiques – L
+
 2
 2.1
 
@@ -793,13 +812,6 @@ Convocation du corps électoral
 Le Conseil d'Etat, par un arrêté publié dans la Feuille officielle, convoque le
 corps électoral au plus tard le lundi de la sixième semaine précédant le jour
 du scrutin.
-
-16
-
-115.1
-
-Droits politiques – L
-
 Art. 32
 Constatation et publication des résultats
 1
@@ -826,8 +838,12 @@ Votation en assemblée communale
 1
 L'exercice des droits politiques dans les assemblées communales est régi par
 la loi sur les communes pour les questions non réglées dans la présente loi.
-3 Elections
-3.1 Listes électorales
+3
+3.1
+
+Elections
+Listes électorales
+
 Art. 36
 Dénomination et usage exclusif des listes
 1
@@ -835,7 +851,12 @@ Chaque liste électorale doit porter une dénomination qui la distingue des
 autres listes, dans le cercle électoral pour l'élection en cause. Pour l'élection
 au Grand Conseil dans les cercles électoraux de la Glâne et de la Veveyse,
 l'article 75a al. 2 et 3 relatif à la dénomination des listes est réservé.
-2
+17
+
+115.1
+
+Droits politiques – L
+
 Chaque parti politique ou groupe d'électeurs et électrices a droit à l'usage
 exclusif de la dénomination de sa liste, dans le cercle électoral pour l'élection
 en cause.
@@ -846,15 +867,8 @@ l'ont pas changée.
 4
 Sont compétents pour recevoir cette déclaration:
 a) la Chancellerie d'Etat, dans le cas des élections fédérales et cantonales;
-17
-
-115.1
-
-Droits politiques – L
-
-b)
-
-le secrétariat communal, dans le cas des élections communales.
+b) le secrétariat communal, dans le cas des élections communales.
+2
 
 Art. 37
 Correction des listes électorales
@@ -883,16 +897,6 @@ Prise en charge de l'impression des listes électorales
 Lors des élections cantonales, l'Etat organise l'impression des listes électorales et en assume les frais.
 2
 …
-3
-Lors des élections communales, le conseil communal décide:
-a) de l'organisation ou non par la commune de l'impression des listes électorales;
-b) du financement, en tout ou partie, des frais d'impression.
-Art. 39
-Contenu des listes électorales
-1
-Les listes électorales en blanc ainsi que les listes imprimées remises aux
-électeurs et électrices doivent porter les mentions prévues dans le règlement
-d'exécution.
 
 18
 
@@ -900,6 +904,17 @@ d'exécution.
 
 Droits politiques – L
 
+Lors des élections communales, le conseil communal décide:
+a) de l'organisation ou non par la commune de l'impression des listes électorales;
+b) du financement, en tout ou partie, des frais d'impression.
+3
+
+Art. 39
+Contenu des listes électorales
+1
+Les listes électorales en blanc ainsi que les listes imprimées remises aux
+électeurs et électrices doivent porter les mentions prévues dans le règlement
+d'exécution.
 Art. 40
 Distribution des listes électorales
 1
@@ -915,7 +930,10 @@ imprimées par les partis ou groupes d'électeurs et électrices doivent être r
 fixé pour l'élection et, en cas de second tour, au plus tard le mardi de la
 deuxième semaine précédant le dimanche fixé pour l'élection, jusqu'à 12
 heures.
-3.2 Election aux Chambres fédérales
+3.2
+
+Election aux Chambres fédérales
+
 Art. 41
 Conseil national – Principe
 1
@@ -928,6 +946,13 @@ Le Conseil d'Etat convoque le corps électoral en vue de l'élection des déput�
 2
 L'arrêté de convocation est publié dans la Feuille officielle et affiché dans
 les communes.
+
+19
+
+115.1
+
+Droits politiques – L
+
 Art. 43
 Conseil national – Dépôt des listes
 1
@@ -943,13 +968,6 @@ Conseil des Etats – Mode de scrutin et date de l'élection
 L'élection de la députation au Conseil des Etats a lieu selon le mode de scrutin majoritaire, conformément aux dispositions de la présente loi.
 2
 Elle a lieu à la même date que celle de la députation au Conseil national.
-
-19
-
-115.1
-
-Droits politiques – L
-
 Art. 45
 
 Conseil des Etats – Transmission des résultats et entrée en fonction
@@ -957,10 +975,12 @@ Conseil des Etats – Transmission des résultats et entrée en fonction
 Le Conseil d'Etat transmet au Conseil des Etats les résultats de l'élection.
 2
 Les membres du Conseil des Etats sortant de charge restent en fonction jusqu'à l'assermentation des personnes élues.
-3.3 Election au Conseil des Etats et des autorités cantonales et
-communales
+3.3
+
 3.3.1
 
+Election au Conseil des Etats et des autorités cantonales et
+communales
 Dispositions communes
 
 Art. 46
@@ -969,7 +989,7 @@ Convocation du corps électoral
 Le Conseil d'Etat, par un arrêté publié dans la Feuille officielle, convoque le
 corps électoral pour:
 a) les élections au Conseil des Etats;
-b) les élections au Grand Conseil, au Conseil d'Etat et à la fonction de préfet ou de préfète;
+b) les élections au Grand Conseil, au Conseil d'Etat et à la fonction de pré fet ou de préfète;
 c) les élections communales générales.
 2
 Le corps électoral est convoqué au plus tard le lundi de la huitième semaine
@@ -978,6 +998,13 @@ Art. 46a Cercles électoraux communaux
 1
 Les communes dotées d'un conseil général peuvent, par un règlement de
 portée générale, diviser leur territoire en plusieurs cercles électoraux.
+
+20
+
+115.1
+
+Droits politiques – L
+
 Art. 47
 Date des élections
 1
@@ -987,13 +1014,6 @@ Conseil d'Etat et des préfets et préfètes ont lieu tous les cinq ans, au quat
 Les élections en vue du renouvellement intégral des conseils communaux et
 des conseils généraux ont lieu tous les cinq ans, au premier trimestre, à la
 date fixée par le Conseil d'Etat. Les dispositions légales particulières en matière de fusions de communes demeurent réservées.
-
-20
-
-115.1
-
-Droits politiques – L
-
 Art. 48
 Eligibilité
 1
@@ -1022,19 +1042,20 @@ e) les collaborateurs et collaboratrices de l'Etat engagés par le Conseil
 d'Etat ou l'une de ses Directions, lorsqu'ils participent à l'exercice du
 Pouvoir exécutif ou lorsqu'ils sont fortement impliqués dans la préparation des éléments sur lesquels le Grand Conseil se fonde pour prendre
 des décisions.
-2
-Au nombre des personnes visées à l'alinéa 1 let. e, figurent notamment:
-a) le chancelier ou la chancelière d'Etat, le vice-chancelier ou la vicechancelière d'Etat, les secrétaires généraux et les chef-fe-s de service;
-b) les collaborateurs et collaboratrices de la Chancellerie d'Etat;
-c) les membres du commandement de la police;
-d) les personnes qui exercent une fonction dirigeante au sein d'établissements cantonaux et d'entreprises au capital social desquels le canton
-participe à hauteur de 50 % au moins.
+
 21
 
 115.1
 
 Droits politiques – L
 
+Au nombre des personnes visées à l'alinéa 1 let. e, figurent notamment:
+a) le chancelier ou la chancelière d'Etat, le vice-chancelier ou la vicechancelière d'Etat, les secrétaires généraux et les chef-fe-s de service;
+b) les collaborateurs et collaboratrices de la Chancellerie d'Etat;
+c) les membres du commandement de la police;
+d) les personnes qui exercent une fonction dirigeante au sein d'établissements cantonaux et d'entreprises au capital social desquels le canton
+participe à hauteur de 50 % au moins.
+3
 Le Grand Conseil, sur la proposition de son autorité de validation, statue sur
 l'incompatibilité à siéger en son sein ou non des personnes élues.
 4
@@ -1042,7 +1063,7 @@ La personne qui, exerçant une fonction déclarée incompatible, accepte son
 élection est réputée démissionnaire de sa fonction.
 5
 La personne élue au Grand Conseil qui, au cours de son mandat parlementaire, est appelée à exercer une fonction incompatible est réputée démissionnaire du Grand Conseil.
-3
+2
 
 Art. 50
 Incompatibilités – Autorités communales
@@ -1071,7 +1092,13 @@ Les signataires de la liste désignent une personne mandataire chargée des
 relations avec les autorités et un suppléant ou une suppléante. A défaut, la
 personne dont le nom figure en tête des signataires est considérée comme
 mandataire et la suivante, comme son suppléant ou sa suppléante.
-5
+
+22
+
+115.1
+
+Droits politiques – L
+
 La personne mandataire ou, si elle est empêchée, son suppléant ou sa suppléante a le droit et le devoir de donner, au nom des signataires de la liste et
 de manière à les lier juridiquement, toutes les déclarations nécessaires pour
 écarter les difficultés qui viendraient à surgir.
@@ -1082,11 +1109,7 @@ d'Etat et au Conseil des Etats;
 b) auprès de la préfecture, dans le cas des élections au Grand Conseil et à
 la fonction de préfet ou de préfète;
 c) auprès du secrétariat communal, dans le cas des élections communales.
-22
-
-115.1
-
-Droits politiques – L
+5
 
 Art. 52a
 
@@ -1116,7 +1139,13 @@ communique à la Chancellerie d'Etat les documents et les données suivants:
 a) un exemplaire de ses statuts;
 b) son nom officiel et l'adresse de son siège;
 c) le nom et l'adresse des personnes chargées de la présidence et du secrétariat du parti.
-3
+
+23
+
+115.1
+
+Droits politiques – L
+
 La Chancellerie d'Etat tient le registre des données fournies par les partis
 politiques.
 4
@@ -1127,24 +1156,18 @@ et adresse des personnes chargées de la présidence et du secrétariat du parti
 Le registre peut être consulté sur Internet ou au siège de la Chancellerie
 d'Etat. La Chancellerie d'Etat tient aussi les documents d'enregistrement qui
 sont sur papier à la disposition des personnes qui souhaitent les consulter.
+3
+
 Art. 53
 Candidature
 1
 Les personnes candidates font acte de candidature en apposant leur signature sur la liste.
-
-23
-
-115.1
-
-Droits politiques – L
-
+2
 Si la signature de la personne candidate fait défaut, son nom est éliminé de
 la liste par l'organe compétent pour enregistrer le dépôt des listes électorales.
 3
 La personne candidate ne peut retirer sa candidature après le dépôt de la
 liste.
-2
-
 Art. 54
 
 Nombre de candidatures et indications relatives aux personnes
@@ -1172,6 +1195,13 @@ cercle, le nom est éliminé par le préfet ou la préfète; si elles le sont da
 cercles différents, le nom est éliminé par la Chancellerie d'Etat.
 3
 Pour les élections communales, le nom est éliminé par le secrétariat communal.
+
+24
+
+115.1
+
+Droits politiques – L
+
 Art. 56
 Toilettage des listes électorales
 1
@@ -1185,21 +1215,13 @@ c) le secrétariat communal, dans le cas des élections communales.
 2
 Les personnes concernées par une élimination des listes électorales et les
 mandataires des signataires sont immédiatement informés.
-
-24
-
-115.1
-
-Droits politiques – L
-
+3
 Toute contestation est soumise sans délai au Conseil d'Etat, dans le cas des
 élections cantonales, ou au préfet ou à la préfète, dans le cas des élections
 communales. L'autorité notifie sa décision aux personnes concernées et aux
 mandataires des signataires.
 4
 La décision est susceptible de recours conformément aux articles 150 et suivants.
-3
-
 Art. 57
 
 Remplacement des candidatures éliminées et rectification des
@@ -1220,12 +1242,20 @@ Les communications relatives au remplacement des personnes déclarées inéligib
 candidates, attestant qu'elles acceptent de figurer sur la liste. Si cette signature fait défaut, si la nouvelle personne candidate figure déjà sur une autre
 liste électorale, si elle n'est pas éligible ou si les indications personnelles la
 concernant ne sont pas fournies, sa candidature est éliminée.
-4
+
+25
+
+115.1
+
+Droits politiques – L
+
 Sauf indication contraire des signataires, le nom des nouvelles personnes
 candidates est porté en fin de liste.
 5
 Si elle n'est pas complétée ni rectifiée dans le délai fixé à l'alinéa 2, la liste
 est réduite aux candidatures valables et conformes aux exigences formelles.
+4
+
 Art. 58
 Listes électorales définitives et numéro d'ordre
 1
@@ -1234,13 +1264,6 @@ sont terminées, l'organe compétent établit les listes électorales définitiv
 leur attribue un numéro. Ces listes constituent les listes officielles.
 2
 La publication de listes autres que les listes officielles est interdite.
-
-25
-
-115.1
-
-Droits politiques – L
-
 Art. 58a Bureau électoral cantonal
 1
 La Chancellerie d'Etat a les attributions du bureau électoral cantonal dans
@@ -1273,20 +1296,6 @@ Les élections communales ne font pas l'objet d'une procédure de validation.
 3
 Le Conseil d'Etat publie dans la Feuille officielle les résultats des élections
 cantonales.
-4
-Chaque préfecture publie dans la même Feuille officielle la composition des
-autorités communales élues dans son cercle électoral.
-3.3.2
-3.3.2.1
-
-Elections selon le mode de scrutin proportionnel
-Dispositions préalables
-
-Art. 61
-Champ d'application – Grand Conseil et conseil général
-1
-L'élection des membres du Grand Conseil et du conseil général a lieu selon
-le mode de scrutin proportionnel, conformément aux dispositions de la présente loi.
 
 26
 
@@ -1294,6 +1303,23 @@ le mode de scrutin proportionnel, conformément aux dispositions de la présente
 
 Droits politiques – L
 
+Chaque préfecture publie dans la même Feuille officielle la composition des
+autorités communales élues dans son cercle électoral.
+4
+
+3.3.2
+
+Elections selon le mode de scrutin proportionnel
+
+3.3.2.1
+
+Dispositions préalables
+
+Art. 61
+Champ d'application – Grand Conseil et conseil général
+1
+L'élection des membres du Grand Conseil et du conseil général a lieu selon
+le mode de scrutin proportionnel, conformément aux dispositions de la présente loi.
 Art. 62
 Champ d'application – Conseil communal
 1
@@ -1321,10 +1347,19 @@ septième semaine précédant le jour du scrutin, jusqu'à 18 heures.
 4
 Si aucune liste n'est par la suite déposée dans le délai prévu à l'article 64 al.
 1, la demande devient caduque.
-Art. 62a Grand Conseil – Définition des cercles électoraux
-1
+Art. 62a
+
+Grand Conseil – Définition des cercles électoraux
+
 Pour l'élection des membres du Grand Conseil, le territoire cantonal est divisé en huit cercles électoraux.
-2
+1
+
+27
+
+115.1
+
+Droits politiques – L
+
 Ces cercles électoraux sont:
 a) la commune de Fribourg;
 b) la Sarine-Campagne;
@@ -1335,18 +1370,12 @@ f)
 la Glâne;
 g) la Broye;
 h) la Veveyse.
-
-27
-
-115.1
-
-Droits politiques – L
-
+3
 Le premier cercle électoral comprend la seule commune de Fribourg et le
 deuxième, toutes les autres communes du district de la Sarine. Les six autres
 cercles électoraux ont la même circonscription que les districts administratifs
 du même nom.
-3
+2
 
 Art. 63
 
@@ -1358,7 +1387,7 @@ a) le chiffre de la population légale est divisé par le nombre de sièges au
 Grand Conseil;
 b) le nombre entier immédiatement supérieur au résultat ainsi obtenu
 constitue le quotient pour la répartition;
-c) chaque cercle électoral a droit à autant de sièges que le chiffre de sa population légale contient de fois le quotient;
+c) chaque cercle électoral a droit à autant de sièges que le chiffre de sa po pulation légale contient de fois le quotient;
 d) les sièges non encore attribués sont répartis entre les cercles ayant obtenu les plus forts restes; si deux ou plusieurs cercles ont obtenu les
 mêmes restes et qu'il n'y ait plus qu'un siège à attribuer, le cercle électoral ayant la plus importante population légale l'emporte.
 2
@@ -1373,22 +1402,24 @@ Dépôt
 1
 Les listes des personnes candidates doivent être déposées au plus tard le
 lundi de la sixième semaine précédant le jour de l'élection, jusqu'à 12 heures.
-2
-Les listes doivent être déposées:
-a) dans le cas de l'élection au Grand Conseil, auprès de la préfecture du
-district auquel se rattache le cercle électoral en cause;
-b) dans le cas des élections au conseil communal et au conseil général, auprès du secrétariat communal.
-Art. 65
-Nombre de signatures
-1
-Dans le cas de l'élection au Grand Conseil, chaque liste doit être signée personnellement par cinquante personnes inscrites dans le registre électoral
-d'une commune du cercle électoral en cause et habiles à voter en matière cantonale. L'article 52a est réservé.
 28
 
 115.1
 
 Droits politiques – L
 
+Les listes doivent être déposées:
+a) dans le cas de l'élection au Grand Conseil, auprès de la préfecture du
+district auquel se rattache le cercle électoral en cause;
+b) dans le cas des élections au conseil communal et au conseil général, auprès du secrétariat communal.
+2
+
+Art. 65
+Nombre de signatures
+1
+Dans le cas de l'élection au Grand Conseil, chaque liste doit être signée personnellement par cinquante personnes inscrites dans le registre électoral
+d'une commune du cercle électoral en cause et habiles à voter en matière cantonale. L'article 52a est réservé.
+2
 Dans le cas des élections au conseil communal et au conseil général, chaque
 liste doit être signée personnellement par des personnes domiciliées dans la
 commune en cause et ayant l'exercice des droits politiques, au moins au
@@ -1400,8 +1431,6 @@ c) quinze dans les communes ayant une population légale de 301 à
 600 personnes;
 d) vingt dans les communes ayant une population légale supérieure à 600
 personnes.
-2
-
 Art. 65a
 
 Election au Grand Conseil dans les cercles de la Glâne et de la
@@ -1413,28 +1442,27 @@ paires pour l'élection au Grand Conseil, moyennant une déclaration de l'intent
 Cette déclaration doit:
 a) être signée par la personne mandataire au sens des articles 52 al. 4 et
 52a al. 2;
-b) désigner expressément la liste de l'autre cercle avec laquelle la paire
-sera formée et
+b) désigner expressément la liste de l'autre cercle avec laquelle la paire sera formée et
 c) être jointe, dans les deux cercles, à la liste concernée lors du dépôt de
 celle-ci.
 3
 La déclaration de l'intention de former une paire de listes est irrévocable
 pour l'élection concernée.
-4
-Les listes groupées doivent porter la mention de la paire de listes. A défaut,
-les listes sont considérées comme étant des listes individuelles.
-Art. 66
-Interdiction de l'apparentement
-1
-Lors des élections cantonales et communales, les listes ne peuvent pas être
-apparentées.
-
 29
 
 115.1
 
 Droits politiques – L
 
+Les listes groupées doivent porter la mention de la paire de listes. A défaut,
+les listes sont considérées comme étant des listes individuelles.
+4
+
+Art. 66
+Interdiction de l'apparentement
+1
+Lors des élections cantonales et communales, les listes ne peuvent pas être
+apparentées.
 3.3.2.3
 
 Nombre réduit de candidatures
@@ -1451,12 +1479,11 @@ au conseil communal.
 2
 Les listes déposées restent valables. Elles sont imprimées et distribuées selon les règles ordinaires.
 3.3.2.4
+Art. 68
 
 Expression du vote et établissement des résultats
-
-Art. 68
 Vote
-1
+
 La personne exerçant son droit de vote peut le faire en se servant soit d'une
 liste en blanc, soit d'une liste imprimée.
 2
@@ -1473,16 +1500,10 @@ la main.
 5
 Il est interdit de porter le nom d'une même personne plus d'une fois sur la
 même liste. La répétition du nom est censée non écrite.
-6
-Si la dénomination de la liste et le numéro d'ordre ne concordent pas, la dénomination est déterminante.
-Art. 69
-Nombre de suffrages
 1
-La personne exerçant son droit de vote dispose d'autant de suffrages qu'il y
-a de personnes à élire dans le cercle électoral concerné ou à l'autorité communale en cause.
-Le nom des personnes en surnombre est supprimé à commencer par le bas
-de la liste et, le cas échéant, de gauche à droite.
-2
+
+Si la dénomination de la liste et le numéro d'ordre ne concordent pas, la dénomination est déterminante.
+6
 
 30
 
@@ -1490,6 +1511,14 @@ de la liste et, le cas échéant, de gauche à droite.
 
 Droits politiques – L
 
+Art. 69
+Nombre de suffrages
+1
+La personne exerçant son droit de vote dispose d'autant de suffrages qu'il y
+a de personnes à élire dans le cercle électoral concerné ou à l'autorité communale en cause.
+2
+Le nom des personnes en surnombre est supprimé à commencer par le bas
+de la liste et, le cas échéant, de gauche à droite.
 Art. 70
 Attribution des suffrages
 1
@@ -1527,18 +1556,18 @@ Récapitulation et répartition
 Les bureaux électoraux respectivement du cercle et communaux procèdent
 ensuite à la répartition des sièges entre les différentes listes, conformément
 aux dispositions qui suivent.
-2
-Pour l'élection au Grand Conseil, le bureau électoral du cercle procède à la
-récapitulation des suffrages exprimés, sur la base des procès-verbaux et listes
-qui lui sont transmis par les bureaux électoraux communaux.
-3
-Pour l'élection au Grand Conseil, la répartition des sièges des cercles électoraux de la Glâne et de la Veveyse est régie par les articles 59 et 75a à 75d.
-
 31
 
 115.1
 
 Droits politiques – L
+
+Pour l'élection au Grand Conseil, le bureau électoral du cercle procède à la
+récapitulation des suffrages exprimés, sur la base des procès-verbaux et listes
+qui lui sont transmis par les bureaux électoraux communaux.
+3
+Pour l'élection au Grand Conseil, la répartition des sièges des cercles électoraux de la Glâne et de la Veveyse est régie par les articles 59 et 75a à 75d.
+2
 
 Art. 74
 Première répartition des sièges entre les listes
@@ -1556,7 +1585,7 @@ par le nombre de sièges qu'elle a déjà obtenus plus un;
 b) on attribue le premier des sièges restants à la liste qui obtient le plus
 fort quotient;
 c) si plusieurs listes obtiennent ce plus fort quotient, le premier des sièges
-restants revient à la liste qui a obtenu le plus grand reste après la division prévue à l'article 74 al. 2;
+restants revient à la liste qui a obtenu le plus grand reste après la divi sion prévue à l'article 74 al. 2;
 d) si plusieurs listes ont obtenu ce plus grand reste, le premier des sièges
 restants revient à la liste qui a obtenu le plus grand nombre de suffrages
 de parti;
@@ -1577,15 +1606,15 @@ la Veveyse sont groupés pour la répartition des sièges.
 2
 Ceux-ci sont d'abord attribués globalement aux listes groupées en paires au
 sens de l'article 65a et individuellement aux éventuelles autres listes.
-3
-Les sièges attribués aux paires de listes sont ensuite répartis entre les listes
-qui les composent.
-
 32
 
 115.1
 
 Droits politiques – L
+
+Les sièges attribués aux paires de listes sont ensuite répartis entre les listes
+qui les composent.
+3
 
 Art. 75b
 
@@ -1628,17 +1657,18 @@ celui qui résulte de l'application de l'article 63, un transfert de siège du c
 surreprésenté au cercle sous-représenté est effectué selon la procédure suivante, applicable aux seules listes formant une paire:
 a) dans le cercle sous-représenté, le nombre de suffrages pondérés de chacune de ces listes est divisé par le nombre de sièges obtenus, plus un
 (premier quotient);
-b) dans le cercle surreprésenté, le nombre de suffrages pondérés de chacune de ces listes est divisé par le nombre de sièges obtenus (second
-quotient);
+
 33
 
 115.1
 
 Droits politiques – L
 
-c)
+b)
 
-en divisant, dans chaque paire de listes, le premier quotient par le second, on obtient pour chacune d'elles un double quotient;
+dans le cercle surreprésenté, le nombre de suffrages pondérés de chacune de ces listes est divisé par le nombre de sièges obtenus (second
+quotient);
+c) en divisant, dans chaque paire de listes, le premier quotient par le second, on obtient pour chacune d'elles un double quotient;
 d) le transfert du siège surnuméraire s'effectue au sein de la paire de listes
 qui enregistre le double quotient le plus élevé. En cas d'égalité des
 doubles quotients, le sort décide.
@@ -1675,17 +1705,18 @@ viennent-ensuite de la liste concernée est proclamée élue:
 a) par le préfet ou la préfète, dans le cas de l'élection au Grand Conseil;
 b) par le conseil communal, dans le cas des élections au conseil communal
 et au conseil général.
-2
-Elle peut décliner son élection dans les trois jours à compter de la proclamation; dans ce cas, le siège est attribué à la personne suivante. Lors d'une vacance ultérieure, son nom est à nouveau pris en considération, sauf si la vacance précédente a déjà donné lieu à une élection complémentaire.
+
 34
 
 115.1
 
 Droits politiques – L
 
+Elle peut décliner son élection dans les trois jours à compter de la proclamation; dans ce cas, le siège est attribué à la personne suivante. Lors d'une vacance ultérieure, son nom est à nouveau pris en considération, sauf si la vacance précédente a déjà donné lieu à une élection complémentaire.
+3
 En cas d'égalité de suffrages entre plusieurs viennent-ensuite, l'article 76 al.
 3 et 4 est applicable par analogie.
-3
+2
 
 Art. 78
 Vacance d'un siège – Liste épuisée
@@ -1723,7 +1754,6 @@ pour le cercle ou la commune concernés est rapporté par l'autorité compétent
 Si, après la proclamation des personnes élues sans scrutin, il reste des sièges
 vacants, la convocation du corps électoral du cercle ou de la commune
 concernés est maintenue, et le scrutin a lieu selon les règles de l'élection ouverte.
-
 35
 
 115.1
@@ -1894,7 +1924,7 @@ Droits politiques – L
 Art. 90
 Second tour de scrutin – Date du scrutin et candidatures admises
 1
-Si, après le premier tour de scrutin, il reste des sièges à pourvoir, il est procédé à un second tour de scrutin qui a lieu, en principe, vingt et un jours après
+Si, après le premier tour de scrutin, il reste des sièges à pourvoir, il est pro cédé à un second tour de scrutin qui a lieu, en principe, vingt et un jours après
 le premier.
 2
 Peuvent participer au second tour de scrutin les personnes non élues au premier tour, à concurrence du double des sièges qui restent à pourvoir. Si les
@@ -2047,7 +2077,7 @@ Droits politiques – L
 Le bureau électoral raye des listes le nom des personnes qui refusent l'élection ainsi que celui des personnes inéligibles.
 5
 S'il y a plus de personnes ayant obtenu la majorité absolue et acceptant leur
-élection qu'il n'y a de personnes à élire, celles qui ont obtenu le moins de suffrages ne sont pas prises en considération, jusqu'à concurrence du nombre de
+élection qu'il n'y a de personnes à élire, celles qui ont obtenu le moins de suf frages ne sont pas prises en considération, jusqu'à concurrence du nombre de
 sièges à pourvoir. En cas d'égalité de suffrages, il est procédé à un tirage au
 sort:
 a) par le chancelier ou la chancelière d'Etat, dans le cas des élections au
@@ -2057,7 +2087,7 @@ b) par le préfet ou la préfète, dans le cas de l'élection au conseil communa
 
 Art. 100 Second tour de scrutin – Date du scrutin et candidatures admises
 1
-Si, après le premier tour de scrutin, il reste des sièges à pourvoir, il est procédé à un second tour de scrutin qui a lieu, en principe, vingt et un jours après
+Si, après le premier tour de scrutin, il reste des sièges à pourvoir, il est pro cédé à un second tour de scrutin qui a lieu, en principe, vingt et un jours après
 le premier.
 2
 Peuvent participer au second tour de scrutin les personnes non élues au premier tour, à concurrence du double des sièges qui restent à pourvoir. Sur requête de l'autorité, elles doivent confirmer, au plus tard le vendredi de la troisième semaine précédant le jour de l'élection, jusqu'à 12 heures, leur participation au second tour de scrutin:
@@ -2089,9 +2119,10 @@ le cas de l'élection au conseil communal, le préfet ou la préfète procède �
 tirage au sort.
 2
 
-4 Exercice des droits populaires
+4
 4.1
 
+Exercice des droits populaires
 Modes d'expression de la volonté populaire en matière cantonale
 
 Art. 102 Les divers modes d'expression
@@ -2148,7 +2179,10 @@ loi ou du décret.
 2
 Pour le surplus, la procédure de referendum a lieu conformément aux règles
 relatives au referendum législatif.
-4.2 Listes de signatures en matière cantonale (initiative et referendum)
+4.2
+
+Listes de signatures en matière cantonale (initiative et referendum)
+
 Art. 105 Signature personnelle
 1
 La personne qui soutient une initiative ou une demande de referendum doit
@@ -2206,7 +2240,7 @@ Dans les vingt jours dès le dépôt de l'initiative ou de la demande de referen
 pour vérification.
 2
 Les communes disposent d'un délai de vingt jours pour vérifier les listes de
-signatures et les renvoyer à la Chancellerie d'Etat en vue de leur dénombrement.
+signatures et les renvoyer à la Chancellerie d'Etat en vue de leur dénombre ment.
 3
 Pour la vérification des signatures accompagnant l'annonce d'une demande
 de referendum, les délais prévus aux alinéas 1 et 2 sont ramenés à cinq jours.
@@ -2332,7 +2366,7 @@ Art. 115 Publication et délai de récolte des signatures
 La Chancellerie d'Etat publie dans la Feuille officielle, au plus tard vingt et
 un jours après le dépôt de la demande:
 a) le texte de l'initiative;
-b) les dates de départ et d'expiration du délai prévu pour la récolte des signatures.
+b) les dates de départ et d'expiration du délai prévu pour la récolte des si gnatures.
 2
 Les signatures doivent être recueillies dans un délai de nonante jours dès la
 publication dans la Feuille officielle du texte de l'initiative.
@@ -2722,8 +2756,8 @@ Promulgation
 
 Art. 136h
 1
-Lorsque, sous l'angle de l'exercice des droits populaires, rien ou plus rien ne
-s'oppose à l'entrée en vigueur d'un acte, la Chancellerie d'Etat publie sans délai cette information dans le Recueil officiel fribourgeois.
+Lorsque, sous l'angle de l'exercice des droits populaires, plus rien ne s'oppose à l'entrée en vigueur d'un acte soumis à referendum, la Chancellerie
+d'Etat publie sans délai cette information dans le Recueil officiel fribourgeois.
 4.4
 
 Initiative et referendum en matière communale
@@ -2765,7 +2799,7 @@ Art. 139 Initiative – Publication et délai de récolte des signatures
 Le conseil communal publie dans la Feuille officielle, au plus tard trente
 jours après le dépôt de la demande:
 a) le texte de l'initiative;
-b) les dates de départ et d'expiration du délai prévu pour la récolte des signatures;
+b) les dates de départ et d'expiration du délai prévu pour la récolte des si gnatures;
 c) le nombre de signatures requises en application de la loi sur les communes, fixé sur la base de celui des personnes inscrites au registre électoral le jour du dépôt de la demande .
 2
 Les signatures doivent être recueillies dans un délai de nonante jours dès la
@@ -2876,9 +2910,12 @@ Art. 145
 1
 Les recours en matière de votations et d'élections fédérales sont régis par le
 droit fédéral.
-5.1.2 Contestations relatives au registre électoral, au bureau électoral, au
+5.1.2
+
+Contestations relatives au registre électoral, au bureau électoral, au
 dépouillement à l'aide de lecteurs optiques et au registre des partis
 politiques
+
 Art. 146 Réclamation contre le registre électoral – Principe
 1
 Toute personne ayant l'exercice des droits politiques ainsi que tout parti ou
@@ -3014,7 +3051,10 @@ La décision sur recours est notifiée à la personne ayant recouru, à la commu
 4
 L'autorité compétente ordonne, au besoin, les mesures commandées par le
 sort réservé au recours.
-5.1.4 Contestations en matière de droits populaires
+5.1.4
+
+Contestations en matière de droits populaires
+
 Art. 155 Dépôt tardif
 1
 Les décisions constatant le non-aboutissement, en raison d'un dépôt tardif,
@@ -4045,6 +4085,9 @@ Art. 7 al. 4
 Art. 7 al. 5
 Section 1.2a
 Art. 9a
+Art. 12 al. 1, a)
+Art. 12 al. 5
+Art. 12 al. 6
 Art. 12a
 Art. 12b
 Art. 18
@@ -4062,10 +4105,7 @@ Art. 80 al. 3
 Section 3.3.2.6
 Art. 82 al. 3
 Art. 91
-Art. 95 al. 2
-Art. 96 al. 2
-Art. 97 al. 3
-Section 3.3.3.3
+Art. 91
 
 Type de
 modification
@@ -4099,6 +4139,9 @@ modifié
 introduit
 introduit
 introduit
+modifié
+introduit
+introduit
 introduit
 introduit
 titre modifié
@@ -4116,10 +4159,7 @@ modifié
 modifié
 modifié
 titre modifié
-modifié
-modifié
-modifié
-modifié
+titre modifié
 
 69
 
@@ -4155,6 +4195,9 @@ vigueur
 01.06.2023
 01.06.2023
 01.06.2023
+01.01.2024
+01.01.2024
+01.01.2024
 01.06.2023
 01.06.2023
 01.06.2023
@@ -4172,10 +4215,7 @@ vigueur
 01.06.2023
 01.06.2023
 01.06.2023
-01.06.2023
-01.06.2023
-01.06.2023
-01.06.2023
+01.01.2024
 
 Source (ROF depuis 2002)
 2014_077
@@ -4249,8 +4289,17 @@ Elément touché
 24.03.2023
 24.03.2023
 24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
 17.05.2023
+10.10.2023
 
+Art. 95 al. 2
+Art. 96 al. 2
+Art. 97 al. 3
+Section 3.3.3.3
 Art. 99 al. 5
 Art. 100 al. 5
 Art. 101 al. 2
@@ -4264,12 +4313,17 @@ Art. 152
 Art. 152 al. 3
 Art. 152a
 Art. 91
+Art. 136h al. 1
 
 Type de
 modification
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -4280,6 +4334,7 @@ titre modifié
 abrogé
 introduit
 titre modifié
+modifié
 
 Entrée en
 vigueur
@@ -4296,6 +4351,11 @@ vigueur
 01.06.2023
 01.06.2023
 01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.01.2024
 
 Source (ROF depuis 2002)
 
@@ -4326,11 +4386,6 @@ vigueur
 01.06.2023
 01.01.2003
 01.01.2003
-01.06.2005
-01.07.2015
-01.04.2015
-01.01.2007
-01.07.2015
 
 Source (ROF depuis 2002)
 
@@ -4346,7 +4401,12 @@ Source (ROF depuis 2002)
 2023_038
 2023_038
 2023_038
+2023_038
+2023_038
+2023_038
+2023_038
 2023_042
+2023_083
 
 Tableau des modifications – Par article
 Elément touché
@@ -4375,11 +4435,6 @@ Art. 7 al. 4
 Art. 7 al. 5
 Art. 8
 Art. 8
-Art. 8
-Art. 8
-Art. 8
-Art. 9
-Art. 9
 
 Type de
 modification
@@ -4406,11 +4461,6 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 
@@ -4440,11 +4490,6 @@ Adoption
 24.03.2023
 14.11.2002
 14.11.2002
-19.11.2004
-07.10.2014
-16.03.2015
-26.06.2006
-07.10.2014
 
 70
 
@@ -4473,20 +4518,23 @@ BL/AGS 2001 f 138 / d 141
 2023_038
 2002_120
 2002_120
-2004_141
-2014_077
-2015_025
-2006_058
-2014_077
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 8
+Art. 8
+Art. 8
+Art. 9
+Art. 9
 Section 1.2a
 Art. 9a
 Art. 10 al. 3
 Art. 11
+Art. 12 al. 1, a)
+Art. 12 al. 5
+Art. 12 al. 6
 Art. 12a
 Art. 12b
 Art. 18
@@ -4526,21 +4574,21 @@ Art. 52
 Art. 52
 Art. 52a
 Art. 52b
-Art. 52b
-Art. 54
-Art. 56
-Art. 57
-Art. 58
-Art. 58a
-Art. 59
-Art. 62
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
 modifié
+modifié
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -4580,20 +4628,20 @@ modifié
 modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
 
 Adoption
+19.11.2004
+07.10.2014
+16.03.2015
+26.06.2006
+07.10.2014
 24.03.2023
 24.03.2023
 21.08.2020
 07.10.2014
+24.03.2023
+24.03.2023
+24.03.2023
 24.03.2023
 24.03.2023
 07.10.2014
@@ -4633,23 +4681,23 @@ Adoption
 07.10.2014
 11.02.2009
 11.02.2009
-07.10.2014
-07.10.2014
-09.10.2008
-11.02.2009
-07.10.2014
-07.10.2014
-11.09.2014
-07.10.2014
 
 71
 
 Entrée en
 vigueur
+01.06.2005
+01.07.2015
+01.04.2015
+01.01.2007
+01.07.2015
 01.06.2023
 01.06.2023
 01.01.2021
 01.07.2015
+01.01.2024
+01.01.2024
+01.01.2024
 01.06.2023
 01.06.2023
 01.07.2015
@@ -4689,20 +4737,20 @@ vigueur
 01.07.2015
 01.07.2009
 01.07.2009
-01.07.2015
-01.07.2015
-01.01.2009
-01.07.2009
-01.07.2015
-01.07.2015
-01.01.2015
-01.07.2015
 
 Source (ROF depuis 2002)
+2004_141
+2014_077
+2015_025
+2006_058
+2014_077
 2023_038
 2023_038
 2020_098
 2014_077
+2023_038
+2023_038
+2023_038
 2023_038
 2023_038
 2014_077
@@ -4742,19 +4790,19 @@ Source (ROF depuis 2002)
 2014_077
 2009_018
 2009_018
-2014_077
-2014_077
-2008_118
-2009_018
-2014_077
-2014_077
-2014_071
-2014_077
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 52b
+Art. 54
+Art. 56
+Art. 57
+Art. 58
+Art. 58a
+Art. 59
+Art. 62
 Art. 62a
 Art. 63
 Art. 65
@@ -4785,6 +4833,7 @@ Art. 90
 Art. 91
 Art. 91
 Art. 91
+Art. 91
 Art. 93
 Art. 94 al. 5
 Art. 95 al. 2
@@ -4797,18 +4846,17 @@ Art. 100 al. 5
 Art. 101 al. 2
 Art. 102
 Art. 102
-Art. 102
-Art. 102
-Art. 103
-Art. 104
-Section 4.2
-Art. 106
-Art. 106 al. 6
-Art. 109
-Art. 109
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -4839,6 +4887,7 @@ modifié
 modifié
 titre modifié
 titre modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -4849,19 +4898,18 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 
 Adoption
+07.10.2014
+07.10.2014
+09.10.2008
+11.02.2009
+07.10.2014
+07.10.2014
+11.09.2014
+07.10.2014
 11.09.2014
 11.09.2014
 11.02.2009
@@ -4890,6 +4938,7 @@ Adoption
 07.09.2006
 11.02.2009
 07.09.2006
+24.03.2023
 24.03.2023
 17.05.2023
 07.10.2014
@@ -4904,20 +4953,19 @@ Adoption
 24.03.2023
 20.07.2001
 07.09.2006
-07.09.2006
-11.02.2009
-07.09.2006
-11.02.2009
-07.09.2006
-07.09.2006
-13.10.2022
-07.09.2006
-11.02.2009
 
 72
 
 Entrée en
 vigueur
+01.07.2015
+01.07.2015
+01.01.2009
+01.07.2009
+01.07.2015
+01.07.2015
+01.01.2015
+01.07.2015
 01.01.2015
 01.01.2015
 01.07.2009
@@ -4947,6 +4995,7 @@ vigueur
 01.07.2009
 01.10.2006
 01.06.2023
+01.01.2024
 01.06.2023
 01.07.2015
 01.12.2021
@@ -4960,17 +5009,16 @@ vigueur
 01.06.2023
 01.08.2001
 01.01.2007
-01.01.2007
-01.07.2009
-01.01.2007
-01.07.2009
-01.01.2007
-01.01.2007
-01.01.2023
-01.01.2007
-01.07.2009
 
 Source (ROF depuis 2002)
+2014_077
+2014_077
+2008_118
+2009_018
+2014_077
+2014_077
+2014_071
+2014_077
 2014_071
 2014_071
 2009_018
@@ -4999,6 +5047,7 @@ Source (ROF depuis 2002)
 2006_090
 2009_018
 2006_090
+2023_038
 2023_038
 2023_042
 2014_077
@@ -5013,20 +5062,20 @@ Source (ROF depuis 2002)
 2023_038
 ABl 2001/29 (d)
 2006_085
-2006_086
-2009_018
-2006_085
-2009_018
-2006_085
-2006_087
-2022_110
-2006_087
-2009_018
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 102
+Art. 102
+Art. 103
+Art. 104
+Section 4.2
+Art. 106
+Art. 106 al. 6
+Art. 109
+Art. 109
 Art. 109a
 Art. 110
 Art. 110 al. 2, b)
@@ -5069,18 +5118,18 @@ Section 4.3.3
 Art. 136a
 Art. 136b
 Art. 136c
-Art. 136c
-Art. 136d
-Art. 136d
-Art. 136e
-Art. 136f
-Art. 136g
-Section 4.3a
-Art. 136h
-Art. 136h al. 1
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -5123,17 +5172,17 @@ introduit
 introduit
 introduit
 introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
 
 Adoption
+07.09.2006
+11.02.2009
+07.09.2006
+11.02.2009
+07.09.2006
+07.09.2006
+13.10.2022
+07.09.2006
+11.02.2009
 13.10.2022
 07.09.2006
 13.10.2022
@@ -5176,20 +5225,20 @@ Adoption
 07.09.2006
 07.09.2006
 07.09.2006
-11.02.2009
-07.09.2006
-11.02.2009
-07.09.2006
-07.09.2006
-07.09.2006
-07.09.2006
-07.09.2006
-03.11.2016
 
 73
 
 Entrée en
 vigueur
+01.01.2007
+01.07.2009
+01.01.2007
+01.07.2009
+01.01.2007
+01.01.2007
+01.01.2023
+01.01.2007
+01.07.2009
 01.01.2023
 01.01.2007
 01.01.2023
@@ -5232,17 +5281,17 @@ vigueur
 01.01.2007
 01.01.2007
 01.01.2007
-01.07.2009
-01.01.2007
-01.07.2009
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2019
 
 Source (ROF depuis 2002)
+2006_086
+2009_018
+2006_085
+2009_018
+2006_085
+2006_087
+2022_110
+2006_087
+2009_018
 2022_110
 2006_087
 2022_110
@@ -5285,20 +5334,21 @@ BL/AGS 2001 f 461 / d 468
 2006_085
 2006_085
 2006_085
-2009_018
-2006_085
-2009_018
-2006_085
-2006_085
-2006_085
-2006_086
-2006_086
-2016_142
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 136c
+Art. 136d
+Art. 136d
+Art. 136e
+Art. 136f
+Art. 136g
+Section 4.3a
+Art. 136h
+Art. 136h al. 1
+Art. 136h al. 1
 Art. 137
 Art. 137
 Art. 137
@@ -5335,6 +5385,16 @@ Art. 160
 Type de
 modification
 modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -5368,6 +5428,16 @@ modifié
 modifié
 
 Adoption
+11.02.2009
+07.09.2006
+11.02.2009
+07.09.2006
+07.09.2006
+07.09.2006
+07.09.2006
+07.09.2006
+03.11.2016
+10.10.2023
 07.09.2006
 11.02.2009
 07.10.2014
@@ -5405,6 +5475,16 @@ Adoption
 
 Entrée en
 vigueur
+01.07.2009
+01.01.2007
+01.07.2009
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2019
+01.01.2024
 01.01.2007
 01.07.2009
 01.07.2015
@@ -5439,6 +5519,16 @@ vigueur
 01.01.2011
 
 Source (ROF depuis 2002)
+2009_018
+2006_085
+2009_018
+2006_085
+2006_085
+2006_085
+2006_086
+2006_086
+2016_142
+2023_083
 2006_088
 2009_018
 2014_077

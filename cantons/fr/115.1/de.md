@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230443/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/248174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
 
 115.1
 Gesetz über die Ausübung der politischen Rechte (PRG)
-vom 06.04.2001 (Fassung in Kraft getreten am 01.06.2023)
+vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
@@ -119,9 +119,10 @@ eingetragen sind. Sie können der Gemeindebehörde auch das bereits erhaltene Ma
 Wer den politischen Wohnsitz wechselt und nicht im Stimmregister der
 neuen Wohnsitzgemeinde eingetragen ist, übt das Stimmrecht in der früheren
 Wohnsitzgemeinde aus.
-1.2 Stimmregister und Wahlbüro der Gemeinde
+1.2
 1.2.1
 
+Stimmregister und Wahlbüro der Gemeinde
 Stimmregister
 
 Art. 4
@@ -304,7 +305,7 @@ Stimm- und Wahlmaterial
 1
 Vor jedem eidgenössischen, kantonalen oder kommunalen Urnengang erhält
 jede stimmberechtigte Person von der Gemeindeschreiberei:
-a) den Stimmrechtsausweis, der die im Ausführungsreglement aufgeführten Angaben enthält;
+a) den Stimmrechtsausweis mit einem Code oder einer anderen elektronischen Lösung, die das Stimmrecht bescheinigt, und den im Ausführungsreglement aufgeführten Angaben;
 b) das im Ausführungsreglement vorgesehene Stimm- und Informationsmaterial.
 2
 Die Stimmberechtigten müssen das Stimmmaterial innerhalb der folgenden
@@ -318,11 +319,30 @@ wird, auch für kommunale Urnengänge.
 4
 Das Wahlbüro sorgt dafür, dass das Stimmmaterial den Stimmberechtigten
 beim Urnengang zur Verfügung steht.
+5
+Der Code oder die andere elektronische Lösung im Sinne von Absatz 1 enthält die persönliche Identifikationsnummer, welche die Stimmberechtigten
+mit dem Stimmrechtsausweis verbindet, und, wenn nötig, die folgenden Daten:
+a) die Erwähnung der schweizerischen oder ausländischen Staatsangehörigkeit (ohne Angabe der Staatsangehörigkeit);
+b) das Geschlecht;
+c) das Geburtsjahr;
+d) die Nummer der Wohnsitzgemeinde.
+6
+Die im vorangehenden Absatz genannten Daten dürfen nur zum Zweck der
+Überprüfung der Stimmberechtigung verwendet werden.
 Art. 12a Abstimmungsbroschüre
 1
 Der Staatsrat gibt für die kantonalen Abstimmungen eine Abstimmungsbroschüre heraus, die dem Stimmmaterial beigelegt wird und die Folgendes enthält:
 a) die Abstimmungsfrage;
-b) kurze und sachliche Erläuterungen zur Abstimmungsvorlage, die namentlich die wichtigsten im parlamentarischen Entscheidungsprozess
+
+7
+
+115.1
+
+Politische Rechte – G
+
+b)
+
+kurze und sachliche Erläuterungen zur Abstimmungsvorlage, die namentlich die wichtigsten im parlamentarischen Entscheidungsprozess
 dazu vertretenen Positionen wiedergeben;
 c) das Ergebnis der Abstimmung des Grossen Rates über die Abstimmungsvorlage;
 d) die Stellungnahme und die Abstimmungsempfehlung des Staatsrats und
@@ -332,13 +352,7 @@ Für Initiativen oder fakultative Referenden übermittelt das Komitee dem
 Staatsrat einen Text mit seinen Argumenten. Dieser Text wird gleich behandelt wie die Stellungnahme der Behörden. Der Staatsrat kann Äusserungen
 abändern oder verweigern, welche die Ehre verletzen, nachweislich der
 Wahrheit widersprechen oder zu lang sind.
-
-7
-
-115.1
-
-Politische Rechte – G
-
+3
 Inhalt und Gestaltung der Abstimmungsbroschüre dürfen nicht an eine Werbebroschüre erinnern. Sie darf zudem keine Werbeanzeigen enthalten.
 4
 Der Inhalt der Abstimmungsbroschüre muss einfach und vorzugsweise in
@@ -346,8 +360,6 @@ einer Sprache, die für alle Bürgerinnen und Bürger verständlich und zugängl
 5
 Dieser Artikel gilt sinngemäss für Gemeindeabstimmungen an der Urne.
 Gegebenenfalls ist es Aufgabe des Exekutivorgans der betreffenden Gemeinde, die Broschüre zu erstellen.
-3
-
 Art. 12b Information der Stimmberechtigten
 1
 Der Staatsrat informiert die Stimmberechtigten fortlaufend über die kantonalen Abstimmungsvorlagen, indem er die Haltung der kantonalen Behörden
@@ -363,6 +375,13 @@ Gemeinde, zu informieren.
 5
 Die Exekutivbehörden einer Gemeinde können zu einer kantonalen Abstimmungsvorlage Stellung nehmen, wenn das Ergebnis des Urnengangs für die
 betreffende Gemeinde von direktem und besonderem Interesse ist und das Interesse der anderen Gemeinden bei weitem übersteigt.
+
+8
+
+115.1
+
+Politische Rechte – G
+
 Art. 13
 Zeitpunkt des Urnengangs
 1
@@ -379,21 +398,13 @@ Schliessung und Sicherheit der Urnen
 1
 Bei jedem Urnengang schliesst das Wahlbüro die Urnen am ersten Tag ab,
 der für die Zustellung des Stimmmaterials an die Stimmberechtigten vorgesehen ist.
-
-8
-
-115.1
-
-Politische Rechte – G
-
+2
 Bei der Schliessung der Urnen vergewissert sich die Präsidentin oder der
 Präsident des Wahlbüros, dass sie leer sind, überprüft ihre Schliessung und
 versiegelt sie.
 3
 Das Wahlbüro gewährleistet die Sicherheit der Urnen während jeglicher
 Unterbrechung des Urnengangs.
-2
-
 Art. 15
 Einrichtung der Wahllokale
 1
@@ -417,20 +428,6 @@ Stimmabgabe im Wahllokal
 1
 Wer sein Stimmrecht im Wahllokal ausüben will, sucht dieses persönlich
 mit seinem Stimmmaterial auf.
-2
-Die stimmende Person wird registriert, und auf dem Stimmmaterial wird der
-Gemeindestempel angebracht. Anschliessend übergibt sie ihren Stimmrechtsausweis einer Stimmenzählerin oder einem Stimmenzähler; diese oder dieser
-nennt ihren Namen.
-3
-Die stimmberechtigte Person legt das Stimmcouvert, das den Stimmzettel
-oder die Wahlliste enthält, selbst in die Urne.
-Art. 18
-Vorzeitige Stimmabgabe – Grundsatz
-1
-Jede stimmberechtigte Person kann ihr Stimmrecht brieflich oder durch Abgabe bei der Gemeinde vorzeitig ausüben, sobald sie das Stimmmaterial erhalten hat.
-2
-Sie muss auf dem Stimmrechtsausweis unterschreiben, andernfalls ist die
-Stimme ungültig.
 
 9
 
@@ -438,6 +435,22 @@ Stimme ungültig.
 
 Politische Rechte – G
 
+Die stimmende Person wird registriert, und auf dem Stimmmaterial wird der
+Gemeindestempel angebracht. Anschliessend übergibt sie ihren Stimmrechtsausweis einer Stimmenzählerin oder einem Stimmenzähler; diese oder dieser
+nennt ihren Namen.
+3
+Die stimmberechtigte Person legt das Stimmcouvert, das den Stimmzettel
+oder die Wahlliste enthält, selbst in die Urne.
+2
+
+Art. 18
+Vorzeitige Stimmabgabe – Grundsatz
+1
+Jede stimmberechtigte Person kann ihr Stimmrecht brieflich oder durch Abgabe bei der Gemeinde vorzeitig ausüben, sobald sie das Stimmmaterial erhalten hat.
+2
+Sie muss auf dem Stimmrechtsausweis unterschreiben, andernfalls ist die
+Stimme ungültig.
+2bis
 Schreibunfähige können ihren Stimmzettel oder ihre Wahlliste von einer
 handlungsfähigen Person ihrer Wahl ausfüllen und den Stimmrechtsausweis
 unterschreiben lassen. Diese setzt gut leserlich ihren Namen, Vornamen und
@@ -458,8 +471,6 @@ Jedes organisierte Sammeln der Antwortcouverts ist verboten (Art. 282bis
 des Schweizerischen Strafgesetzbuchs).
 5
 …
-2bis
-
 Art. 18a Vorzeitige Stimmabgabe – Erfassung der Stimmen
 1
 Die Antwortcouverts können ab ihrem Erhalt bei der Gemeindeschreiberei
@@ -467,13 +478,6 @@ geöffnet werden, um sie zu erfassen und die Stimmberechtigung der Stimmenden zu
 2
 Sobald die Stimmberechtigung der Stimmenden und das Vorhandensein ihrer Unterschrift bestätigt sind, werden die Stimmcouverts ungeöffnet in die
 entsprechende Urne gelegt.
-3
-Die in den vorangehenden Absätzen genannten Vorgänge dürfen nur von
-Gemeindeangestellten durchgeführt werden. Der Gemeinderat kann beschliessen, dass sie in Anwesenheit einer Delegation des Wahlbüros erfolgen.
-Art. 19
-Stimmabgabe daheim
-1
-Personen, die an den für die Ausübung des Stimmrechts notwendigen Handlungen verhindert sind, können in Anwesenheit einer Delegation des Wahlbüros daheim stimmen.
 
 10
 
@@ -481,6 +485,14 @@ Personen, die an den für die Ausübung des Stimmrechts notwendigen Handlungen v
 
 Politische Rechte – G
 
+Die in den vorangehenden Absätzen genannten Vorgänge dürfen nur von
+Gemeindeangestellten durchgeführt werden. Der Gemeinderat kann beschliessen, dass sie in Anwesenheit einer Delegation des Wahlbüros erfolgen.
+3
+
+Art. 19
+Stimmabgabe daheim
+1
+Personen, die an den für die Ausübung des Stimmrechts notwendigen Handlungen verhindert sind, können in Anwesenheit einer Delegation des Wahlbüros daheim stimmen.
 Art. 19a Elektronische Stimmabgabe (E-Voting)
 1
 Die Stimmabgabe kann unter folgenden Bedingungen elektronisch ausgeübt
@@ -506,6 +518,13 @@ Schliessung des Urnengangs
 1
 Die Präsidentin oder der Präsident des Wahlbüros erklärt den Urnengang
 am Sonntag um 12 Uhr für geschlossen und lässt das Wahllokal abschliessen.
+
+11
+
+115.1
+
+Politische Rechte – G
+
 1.4
 
 Vorgehen nach dem Urnengang
@@ -518,16 +537,8 @@ Die Stimmen werden am Sitz des Wahlbüros und unter dessen Leitung ausgezählt.
 In Gemeinden mit mehreren Wahllokalen erfolgt die Auszählung am Sitz
 der Präsidentin oder des Präsidenten des Wahlbüros oder in den einzelnen
 Wahllokalen unter der Leitung eines zu diesem Zweck bezeichneten Mitglieds des Wahlbüros.
-
-11
-
-115.1
-
-Politische Rechte – G
-
-Die Oberamtfrau oder der Oberamtmann kann alle erforderlichen Massnahmen anordnen, um die Sicherheit der Auszählung zu gewährleisten.
 3
-
+Die Oberamtfrau oder der Oberamtmann kann alle erforderlichen Massnahmen anordnen, um die Sicherheit der Auszählung zu gewährleisten.
 Art. 22
 Auszählung – Grundsatz
 1
@@ -557,6 +568,13 @@ oder der Präsident des Wahlbüros von Fall zu Fall unter Einhaltung der
 2
 Jedes Verlassen des Lokals und jede Kontaktaufnahme mit Drittpersonen
 muss im Protokoll erwähnt werden.
+
+12
+
+115.1
+
+Politische Rechte – G
+
 Art. 22b
 
 Auszählung – Verwendung optischer Lesegeräte
@@ -572,12 +590,7 @@ b) Stimmzettel
 Die mit optischen Lesegeräten kompatiblen Stimmzettel werden von den
 betroffenen Gemeinden hergestellt und zwar so, dass bei der Stimmabgabe
 keine Verwechslungen entstehen.
-12
-
-115.1
-
-Politische Rechte – G
-
+2
 Alle kommunalen, kantonalen und eidgenössischen Abstimmungsvorlagen
 werden so weit möglich auf demselben Stimmzettel aufgeführt.
 3
@@ -588,8 +601,6 @@ der Staatskanzlei vorgelegt werden müssen, bevor sie an die Stimmberechtigten v
 Die Herstellungs- und Druckkosten für diese Stimmzettel gehen zu Lasten
 der Gemeinden. Die Kosten für einen eventuellen Neudruck trägt das
 Gemeinwesen, das dafür verantwortlich ist.
-2
-
 Art. 23
 Leere und ungültige Stimmzettel
 1
@@ -608,7 +619,15 @@ ungeziemende und beleidigende Ausdrücke enthalten;
 g) ein Zeichen enthalten, das bestimmt oder geeignet ist, die stimmende
 Person zu identifizieren;
 h) anders als handschriftlich ausgefüllt wurden;
+
+13
+
+115.1
+
+Politische Rechte – G
+
 i)
+
 in mehreren Exemplaren im selben Couvert abgegeben werden, aber
 nicht gleichlautend sind.
 3
@@ -622,36 +641,22 @@ Listen sind ungültig, wenn sie:
 a) nicht amtlich sind;
 b) nicht in einem amtlichen Stimmcouvert abgegeben werden;
 c) nicht für die betreffende Wahl bestimmt sind;
-13
-
-115.1
-
-Politische Rechte – G
-
-d)
-e)
+d) keinen leserlichen Namen enthalten;
+e) nur ungültige Stimmen enthalten;
 f)
-g)
-h)
-i)
-
-j)
-k)
-
-keinen leserlichen Namen enthalten;
-nur ungültige Stimmen enthalten;
 bei Proporzwahlen die Bezeichnung der eingereichten Liste, aber keine
 offiziellen Kandidatinnen oder Kandidaten enthalten;
-ungeziemende und beleidigende Ausdrücke enthalten;
-anders als handschriftlich ausgefüllt oder geändert wurden;
+g) ungeziemende und beleidigende Ausdrücke enthalten;
+h) anders als handschriftlich ausgefüllt oder geändert wurden;
+i)
 falls sie gedruckt sind, die Namen und Vornamen von Kandidatinnen
 und Kandidaten verschiedener eingereichter Listen enthalten oder nicht
 in der genauen Reihenfolge der Namen und Vornamen eine der offiziellen Listen wiedergeben;
+j)
 ein Zeichen enthalten, das bestimmt oder geeignet ist, die stimmende
 Person zu identifizieren;
-in mehreren Exemplaren im selben Couvert abgegeben werden, aber
+k) in mehreren Exemplaren im selben Couvert abgegeben werden, aber
 nicht gleichlautend sind.
-
 Art. 25
 Ungültige Stimmen
 1
@@ -664,8 +669,16 @@ jeden Zweifel ausschliessenden Feststellung der Kandidatin oder des
 Kandidaten erforderlich sind;
 d) wenn der Name gestrichen ist;
 e) wenn ein Name wiederholt wird, soweit das Kumulieren verboten ist;
+14
+
+115.1
+
+Politische Rechte – G
+
 f)
+
 soweit ihre Zahl die Zahl der zu besetzenden Sitze übersteigt.
+
 Art. 25a Nachzählung – Stimmenunterschied von 0,3 % oder weniger
 1
 Die für die Proklamation oder die Feststellung der Ergebnisse zuständige
@@ -674,13 +687,7 @@ Behörde ordnet die Nachzählung der Stimmen an, wenn der Unterschied zwischen d
 2
 Die Stimmen werden ebenfalls nachgezählt, wenn der Unterschied zwischen
 den gültig abgegebenen Stimmen für eine Initiative und jenen für den Gegenvorschlag 0,3 % oder weniger beträgt.
-
-14
-
-115.1
-
-Politische Rechte – G
-
+3
 Das Wahlergebnis nach dem Majorzsystem wird nachgezählt, wenn zwischen einer gewählten Person und einer nicht gewählten Person der Stimmenunterschied 0,3 % oder weniger der Stimmen beträgt, die für die gewählte
 Person abgegeben wurden.
 4
@@ -702,8 +709,6 @@ a) Gemeinde- und kantonale Wahlen nach dem Proporzsystem;
 b) Abstimmungen, die gemäss Artikel 123c und 123f des Gesetzes über
 die Gemeinden von Gemeindeverbänden organisiert werden;
 c) Nationalratswahlen und eidgenössische Abstimmungen.
-3
-
 Art. 25b
 
 Nachzählung – konkrete Anzeichen von Unregelmässigkeiten
@@ -713,7 +718,13 @@ Abgesehen von den Fällen nach Artikel 25a werden die Stimmen nachgezählt, wenn
 a) konkrete Anzeichen von Unregelmässigkeiten in der Organisation oder
 Durchführung des Urnengangs bestehen und
 b) das Ergebnis knapp ist.
-2
+
+15
+
+115.1
+
+Politische Rechte – G
+
 Die Nachzählung im Sinne von Absatz 1 wird angeordnet durch:
 a) die Oberamtfrau oder den Oberamtmann bei:
 1.
@@ -723,12 +734,7 @@ kommunalen Abstimmungen.
 b) den Staatsrat bei kantonalen Abstimmungen und Wahlen nach dem Proporz- und dem Majorzsystem.
 3
 Bei Wahlen nach dem Proporzsystem kann die Nachzählung für den gesamten betroffenen Wahlkreis oder nur für einen Teil davon angeordnet werden.
-
-15
-
-115.1
-
-Politische Rechte – G
+2
 
 Art. 25c Nachzählung – Vorgehen und Ergebnisse
 1
@@ -760,18 +766,6 @@ die Protokolle.
 2bis
 Die Staatskanzlei übermittelt dem Staatsrat unverzüglich die Ergebnisse
 der Urnengänge.
-3
-Der Staatsrat übermittelt der Bundeskanzlei unverzüglich die Ergebnisse
-des eidgenössischen Urnengangs gemäss den einschlägigen Bundesbestimmungen.
-4
-Der Staatsrat übermittelt dem Grossen Rat, zusammen mit den entsprechenden Akten, die Ergebnisse der Wahlen in den Ständerat, den Grossen Rat,
-den Staatsrat und das Amt der Oberamtfrau oder des Oberamtmanns.
-Art. 28
-Übermittlung der Ergebnisse – Kommunale Urnengänge
-1
-Bei kommunalen Urnengängen übermittelt das Wahlbüro unverzüglich ein
-Exemplar des Protokolls an die Oberamtfrau oder an den Oberamtmann und
-schlägt das Ergebnis des Urnengangs sogleich öffentlich an.
 
 16
 
@@ -779,9 +773,21 @@ schlägt das Ergebnis des Urnengangs sogleich öffentlich an.
 
 Politische Rechte – G
 
-Bei Gesamterneuerungswahlen der Gemeindebehörden stellt die Oberamtfrau oder der Oberamtmann die Übermittlung der Ergebnisse aller Gemeinden seines Bezirks sicher.
-2
+Der Staatsrat übermittelt der Bundeskanzlei unverzüglich die Ergebnisse
+des eidgenössischen Urnengangs gemäss den einschlägigen Bundesbestimmungen.
+4
+Der Staatsrat übermittelt dem Grossen Rat, zusammen mit den entsprechenden Akten, die Ergebnisse der Wahlen in den Ständerat, den Grossen Rat,
+den Staatsrat und das Amt der Oberamtfrau oder des Oberamtmanns.
+3
 
+Art. 28
+Übermittlung der Ergebnisse – Kommunale Urnengänge
+1
+Bei kommunalen Urnengängen übermittelt das Wahlbüro unverzüglich ein
+Exemplar des Protokolls an die Oberamtfrau oder an den Oberamtmann und
+schlägt das Ergebnis des Urnengangs sogleich öffentlich an.
+2
+Bei Gesamterneuerungswahlen der Gemeindebehörden stellt die Oberamtfrau oder der Oberamtmann die Übermittlung der Ergebnisse aller Gemeinden seines Bezirks sicher.
 Art. 29
 Abstimmungsergebnis
 1
@@ -793,21 +799,32 @@ Aufbewahrung und Vernichtung der Akten
 Die Protokolle und Akten aller eidgenössischen, kantonalen und kommunalen Urnengänge werden gemäss den Vorschriften des Staatsrates aufbewahrt
 und vernichtet.
 2
+2.1
 
 Abstimmungen
+Eidgenössische und kantonale Abstimmungen
 
-2.1 Eidgenössische und kantonale Abstimmungen
 Art. 31
 Einberufung der Stimmberechtigten
 1
 Der Staatsrat beruft die Stimmberechtigten spätestens am Montag der sechsten Woche vor dem Urnengang mit einem im Amtsblatt veröffentlichten Beschluss ein.
 Art. 32
+
 Feststellung und Veröffentlichung der Ergebnisse
-1
+
 Bei eidgenössischen Abstimmungen veröffentlicht der Staatsrat die kantonalen Ergebnisse des Urnengangs im Amtsblatt.
-2
+1
+
+17
+
+115.1
+
+Politische Rechte – G
+
 Bei kantonalen Abstimmungen stellt der Staatsrat das endgültige Ergebnis
 des Urnengangs fest und veröffentlicht es im Amtsblatt.
+2
+
 2.2
 
 Abstimmungen der Gemeinden
@@ -818,13 +835,6 @@ Einberufung der Stimmberechtigten
 Der Gemeinderat beruft die Stimmberechtigten spätestens am Montag der
 sechsten Woche vor dem Urnengang mit einem im Amtsblatt veröffentlichten
 Beschluss ein.
-
-17
-
-115.1
-
-Politische Rechte – G
-
 Art. 34
 Feststellung und Veröffentlichung der endgültigen Ergebnisse
 1
@@ -856,15 +866,6 @@ können sich durch eine ausdrückliche Erklärung das Recht auf die ausschliessl
 Zur Annahme dieser Erklärung ist befugt:
 a) die Staatskanzlei bei den eidgenössischen und kantonalen Wahlen;
 b) die Gemeindeschreiberei bei den Gemeindewahlen.
-Art. 37
-Berichtigung der Wahllisten
-1
-Führt die Bezeichnung einer Wahlliste zu Verwechslungen mit der Bezeichnung einer Wahlliste, die früher eingereicht wurde oder über das Recht auf
-ausschliessliche Verwendung verfügt, oder enthält sie Ausdrücke, die für
-eine Partei, eine Wählergruppe, eine Kandidatin oder einen Kandidaten oder
-die Behörden verletzend sind, so wird die von den Unterzeichnerinnen und
-Unterzeichnern bevollmächtigte Person aufgefordert, sie innert kurzer Frist
-zu korrigieren, andernfalls ist sie ungültig.
 
 18
 
@@ -872,6 +873,15 @@ zu korrigieren, andernfalls ist sie ungültig.
 
 Politische Rechte – G
 
+Art. 37
+Berichtigung der Wahllisten
+1
+Führt die Bezeichnung einer Wahlliste zu Verwechslungen mit der Bezeichnung einer Wahlliste, die früher eingereicht wurde oder über das Recht auf
+ausschliessliche Verwendung verfügt, oder enthält sie Ausdrücke, die für eine Partei, eine Wählergruppe, eine Kandidatin oder einen Kandidaten oder
+die Behörden verletzend sind, so wird die von den Unterzeichnerinnen und
+Unterzeichnern bevollmächtigte Person aufgefordert, sie innert kurzer Frist
+zu korrigieren, andernfalls ist sie ungültig.
+2
 Die Berichtigung einer Wahlliste kann verlangen:
 a) die Staatskanzlei bei eidgenössischen Wahlen und bei den Ständeratsund Staatsratswahlen;
 b) das Oberamt bei den Grossratswahlen und bei der Wahl der Oberamtfrau oder des Oberamtmanns;
@@ -883,8 +893,6 @@ b) die Oberamtfrau oder der Oberamtmann bei den Gemeindewahlen.
 4
 Bei kantonalen und Gemeindewahlen kann gegen den Entscheid gemäss den
 Artikeln 150 ff. Beschwerde geführt werden.
-2
-
 Art. 38
 Druck der Wahllisten
 1
@@ -908,16 +916,16 @@ Bei kantonalen Wahlen verteilen die Gemeinden die eingereichten Wahllisten und t
 2
 Bei Gemeindewahlen können die politischen Parteien oder Wählergruppen
 ihre Wahllisten durch die Gemeinde auf deren Kosten verteilen lassen.
-3
-Für die Verteilung auf Kosten der Gemeinde müssen die von den Parteien
-oder Wählergruppen gedruckten Wahllisten spätestens am Montag der vierten Woche vor dem für die Wahl festgesetzten Sonntag und bei einem zweiten Wahlgang spätestens am Dienstag der zweiten Woche vor dem für die
-Wahl festgesetzten Sonntag um 12 Uhr eingereicht werden.
-
 19
 
 115.1
 
 Politische Rechte – G
+
+Für die Verteilung auf Kosten der Gemeinde müssen die von den Parteien
+oder Wählergruppen gedruckten Wahllisten spätestens am Montag der vierten Woche vor dem für die Wahl festgesetzten Sonntag und bei einem zweiten Wahlgang spätestens am Dienstag der zweiten Woche vor dem für die
+Wahl festgesetzten Sonntag um 12 Uhr eingereicht werden.
+3
 
 3.2
 
@@ -1422,7 +1430,10 @@ Art. 66
 Verbot der Listenverbindung
 1
 Bei kantonalen und kommunalen Wahlen sind Listenverbindungen verboten.
-3.3.2.3 Beschränkte Kandidatenzahl
+3.3.2.3
+
+Beschränkte Kandidatenzahl
+
 Art. 67
 1
 Ist die Zahl der Kandidatinnen und Kandidaten aller Listen gleich gross
@@ -1440,7 +1451,10 @@ Politische Rechte – G
 Die eingereichten Listen bleiben gültig. Sie werden gemäss den ordentlichen Bestimmungen gedruckt und verteilt.
 2
 
-3.3.2.4 Stimmabgabe und Ermittlung der Ergebnisse
+3.3.2.4
+
+Stimmabgabe und Ermittlung der Ergebnisse
+
 Art. 68
 Stimmabgabe
 1
@@ -1537,9 +1551,8 @@ nächsten Sitz, die bei der Teilung nach Artikel 74 Abs. 2 den grössten
 Rest erzielte;
 d) falls noch immer mehrere Listen den gleichen Anspruch haben, geht der
 Sitz an jene dieser Listen, welche die grösste Parteistimmenzahl aufweist;
-e) haben immer noch mehrere Listen den gleichen Anspruch, so erhält
-jene dieser Listen den nächsten Sitz, bei der die für die Wahl in
-Betracht kommende Person die grösste Stimmenzahl aufweist;
+e) haben immer noch mehrere Listen den gleichen Anspruch, so erhält jene dieser Listen den nächsten Sitz, bei der die für die Wahl in Betracht
+kommende Person die grösste Stimmenzahl aufweist;
 f)
 weisen mehrere solche Kandidatinnen oder Kandidaten die gleiche
 Stimmenzahl auf, so entscheidet das Los.
@@ -1680,7 +1693,7 @@ Art. 80
 Ergänzungswahl – Beschränkte Kandidatenzahl
 1
 Ist die Zahl der Kandidatinnen und Kandidaten aller eingereichten Listen
-bei einer Ergänzungswahl gleich gross oder kleiner als die Zahl der zu besetzenden Sitze, so werden die Kandidatinnen und Kandidaten ohne Urnengang
+bei einer Ergänzungswahl gleich gross oder kleiner als die Zahl der zu beset zenden Sitze, so werden die Kandidatinnen und Kandidaten ohne Urnengang
 für gewählt erklärt:
 a) von der Oberamtfrau oder vom Oberamtmann bei den Grossratswahlen;
 b) vom Gemeinderat bei den Generalrats- und Gemeinderatswahlen.
@@ -1697,8 +1710,7 @@ Offene Wahl
 Art. 81
 Grundsatz
 1
-Wurde keine Wahlliste eingereicht, so können die Stimmberechtigten für
-jede wählbare Person stimmen.
+Wurde keine Wahlliste eingereicht, so können die Stimmberechtigten für jede wählbare Person stimmen.
 2
 Die wählbaren Personen, die Stimmen erhalten haben, werden unverzüglich
 informiert. Sie müssen bis spätestens an dem auf den Urnengang folgenden
@@ -1864,7 +1876,7 @@ betragen hat.
 Politische Rechte – G
 
 Art. 91
-Zweiter Wahlgang – Rückzug von Kandidaturen und Ersatz
+Zweiter Wahlgang – Einreichung der Wahllisten
 1
 Die zum zweiten Wahlgang zugelassenen Personen können ihre Kandidatur
 zurückziehen. Sie müssen dies bis spätestens am Mittwoch der dritten Woche
@@ -1924,7 +1936,10 @@ gewählt erklärt und von der Oberamtfrau oder vom Oberamtmann vereidigt.
 Die für die Proklamation zuständige Behörde sorgt dafür, dass die Kandidatinnen und Kandidaten informiert werden.
 5
 Die gewählten Personen können ihr Amt nicht vor der Vereidigung antreten.
-3.3.3.2 Beschränkte Kandidatenzahl
+3.3.3.2
+
+Beschränkte Kandidatenzahl
+
 Art. 95
 Gesamterneuerungswahlen – Erster Wahlgang
 1
@@ -1947,7 +1962,7 @@ Art. 97
 Ergänzungswahl
 1
 Ist die Zahl der Kandidatinnen und Kandidaten aller eingereichten Listen
-bei einer Ergänzungswahl gleich gross oder kleiner als die Zahl der zu besetzenden Sitze, so werden die Kandidatinnen und Kandidaten ohne Urnengang
+bei einer Ergänzungswahl gleich gross oder kleiner als die Zahl der zu beset zenden Sitze, so werden die Kandidatinnen und Kandidaten ohne Urnengang
 für gewählt erklärt.
 2
 Sind alle Sitze vergeben, so wird der Beschluss zur Einberufung der Stimmberechtigten des betreffenden Kreises oder der betreffenden Gemeinde von
@@ -2012,8 +2027,7 @@ Verbleiben nach dem ersten Wahlgang noch freie Sitze, so wird ein zweiter
 Wahlgang durchgeführt, der grundsätzlich 21 Tage nach dem ersten Wahlgang stattfindet.
 2
 Am zweiten Wahlgang können die im ersten Wahlgang nicht gewählten
-Personen teilnehmen, wobei ihre Zahl die doppelte Zahl der noch zu besetzenden Sitze nicht überschreiten darf. Auf Antrag der Behörde müssen sie
-ihre Teilnahme am zweiten Wahlgang bis spätestens am Freitag der dritten
+Personen teilnehmen, wobei ihre Zahl die doppelte Zahl der noch zu besetzenden Sitze nicht überschreiten darf. Auf Antrag der Behörde müssen sie ihre Teilnahme am zweiten Wahlgang bis spätestens am Freitag der dritten
 Woche vor dem Wahltag um 12 Uhr bestätigen:
 a) bei der Staatskanzlei für die Ständerats- und Staatsratswahlen;
 b) beim Oberamt für die Wahl der Oberamtfrau oder des Oberamtmanns;
@@ -2088,7 +2102,7 @@ Beschliesst der Grosse Rat die Teilrevision der Kantonsverfassung, so findet die
 Art. 104 Obligatorisches Finanzreferendum
 1
 Bei einem obligatorischen Finanzreferendum findet die Volksabstimmung
-in der Regel innert 180 Tagen seit der Annahme des Gesetzes oder des Dekrets statt.
+in der Regel innert 180 Tagen seit der Annahme des Gesetzes oder des De krets statt.
 2
 Im Übrigen richtet sich das Referendumsverfahren nach den Bestimmungen
 über das Gesetzesreferendum.
@@ -2308,7 +2322,7 @@ verlängern.
 3
 Der Grosse Rat und der Staatsrat können Abstimmungsempfehlungen abgeben.
 4
-Der Erlass, mit dem der Grosse Rat über die Gültigkeit einer Initiative befindet, enthält eine Rechtsmittelbelehrung.
+Der Erlass, mit dem der Grosse Rat über die Gültigkeit einer Initiative be findet, enthält eine Rechtsmittelbelehrung.
 1bis
 
 Art. 118 Rückzug
@@ -2367,7 +2381,7 @@ Wurde der Grosse Rat mit der Verfassungsrevision beauftragt, so verfügt er
 dazu über eine Frist von fünf Jahren seit der Volksabstimmung, durch die
 ihm diese Aufgabe übertragen wurde.
 2
-Lehnt das Volk den Entwurf des Grossen Rates ab, so wird ein neuer Entwurf ausgearbeitet, der dem Volk innert drei Jahren seit der Ablehnung des
+Lehnt das Volk den Entwurf des Grossen Rates ab, so wird ein neuer Ent wurf ausgearbeitet, der dem Volk innert drei Jahren seit der Ablehnung des
 ersten Entwurfs zur Abstimmung unterbreitet werden muss.
 Art. 122 Totalrevision – Variantenabstimmung
 1
@@ -2635,6 +2649,7 @@ missbräuchliche Unterzeichnung.
 2
 Werden die Formvorschriften des vorstehenden Absatzes und von Artikel
 136d nicht eingehalten, so sind die Unterschriften ungültig.
+
 56
 
 115.1
@@ -2673,8 +2688,8 @@ Promulgierung
 
 Art. 136h
 1
-Steht dem Inkrafttreten eines Erlasses unter dem Gesichtspunkt der Ausübung der Volksrechte nichts oder nichts mehr entgegen, so veröffentlicht die
-Staatskanzlei diese Angabe unverzüglich in der Amtlichen Sammlung.
+Steht dem Inkrafttreten eines Erlasses, der dem Referendum untersteht, unter dem Gesichtspunkt der Ausübung der Volksrechte nichts mehr entgegen,
+so veröffentlicht die Staatskanzlei diese Angabe unverzüglich in der Amtlichen Sammlung.
 
 57
 
@@ -2789,7 +2804,10 @@ Gemeinderat den betreffenden Beschluss dem Volk zur Abstimmung.
 Die Abstimmung findet innert 180 Tagen seit der Veröffentlichung des Beschlusses über das Zustandekommen des Referendumsbegehrens statt.
 3
 Der Gemeinderat veröffentlicht das Abstimmungsergebnis im Amtsblatt.
-4a Berechnung der Fristen
+4a
+
+Berechnung der Fristen
+
 Art. 144a Berechnung und Einhaltung der Fristen
 1
 Die in diesem Gesetz nach Tagen festgelegten Fristen beginnen am Tag
@@ -2921,7 +2939,10 @@ Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 
 Politische Rechte – G
 
-5.1.3 Kantonale und kommunale Abstimmungen und Wahlen
+5.1.3
+
+Kantonale und kommunale Abstimmungen und Wahlen
+
 Art. 150 Zuständige Behörde
 1
 Das Kantonsgericht entscheidet über die Beschwerden im Zusammenhang
@@ -2991,7 +3012,10 @@ Ist eine Initiative, ein Referendumsbegehren auf Kantons- oder Gemeindeebene ode
 10 Tagen nach der Mitteilung über die Ungültigkeit ihrer Unterschrift beim
 Kantonsgericht Beschwerde einlegen (Art. 111 Abs. 3, 136e Abs. 3, 140 Abs.
 2 und 143 Abs. 3).
-5.2 Strafbestimmungen
+5.2
+
+Strafbestimmungen
+
 Art. 157 Nach Bundesstrafrecht geahndete Widerhandlungen
 1
 Vergehen gegen den Volkswillen werden gemäss den Artikeln 279–283 des
@@ -4009,6 +4033,9 @@ Art. 7 Abs. 4
 Art. 7 Abs. 5
 Abschnitt 1.2a
 Art. 9a
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 5
+Art. 12 Abs. 6
 Art. 12a
 Art. 12b
 Art. 18
@@ -4026,14 +4053,11 @@ Art. 80 Abs. 3
 Abschnitt 3.3.2.6
 Art. 82 Abs. 3
 Art. 91
+Art. 91
 Art. 95 Abs. 2
 Art. 96 Abs. 2
 Art. 97 Abs. 3
 Abschnitt 3.3.3.3
-Art. 99 Abs. 5
-Art. 100 Abs. 5
-Art. 101 Abs. 2
-Art. 117 Abs. 4
 
 Änderungstyp
 aufgehoben
@@ -4063,6 +4087,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 Titel geändert
@@ -4080,14 +4107,11 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
 
 71
 
@@ -4119,6 +4143,9 @@ Inkrafttreten
 01.06.2023
 01.06.2023
 01.06.2023
+01.01.2024
+01.01.2024
+01.01.2024
 01.06.2023
 01.06.2023
 01.06.2023
@@ -4136,10 +4163,7 @@ Inkrafttreten
 01.06.2023
 01.06.2023
 01.06.2023
-01.06.2023
-01.06.2023
-01.06.2023
-01.06.2023
+01.01.2024
 01.06.2023
 01.06.2023
 01.06.2023
@@ -4211,9 +4235,18 @@ Beschluss
 24.03.2023
 24.03.2023
 24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
 17.05.2023
+10.10.2023
 
 Berührtes Element
+Art. 99 Abs. 5
+Art. 100 Abs. 5
+Art. 101 Abs. 2
+Art. 117 Abs. 4
 Art. 135 Abs. 4
 Art. 136 Abs. 3
 Abschnitt 4a
@@ -4223,8 +4256,13 @@ Art. 152
 Art. 152 Abs. 3
 Art. 152a
 Art. 91
+Art. 136h Abs. 1
 
 Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -4234,6 +4272,7 @@ Titel geändert
 aufgehoben
 eingefügt
 Titel geändert
+geändert
 
 Inkrafttreten
 01.06.2023
@@ -4245,6 +4284,11 @@ Inkrafttreten
 01.06.2023
 01.06.2023
 01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.01.2024
 
 Quelle (ASF seit 2002)
 2023_038
@@ -4255,7 +4299,12 @@ Quelle (ASF seit 2002)
 2023_038
 2023_038
 2023_038
+2023_038
+2023_038
+2023_038
+2023_038
 2023_042
+2023_083
 
 Inkrafttreten
 01.08.2001
@@ -4289,11 +4338,6 @@ Inkrafttreten
 01.01.2007
 01.07.2015
 01.06.2023
-01.06.2023
-01.01.2021
-01.07.2015
-01.06.2023
-01.06.2023
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 138 / d 141
@@ -4326,11 +4370,6 @@ BL/AGS 2001 f 138 / d 141
 2015_025
 2006_058
 2014_077
-2023_038
-2023_038
-2020_098
-2014_077
-2023_038
 2023_038
 
 Änderungstabelle – Nach Artikel
@@ -4366,11 +4405,6 @@ Art. 8
 Art. 9
 Art. 9
 Abschnitt 1.2a
-Art. 9a
-Art. 10 Abs. 3
-Art. 11
-Art. 12a
-Art. 12b
 
 Änderungstyp
 Grunderlass
@@ -4403,11 +4437,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
 eingefügt
 
 Beschluss
@@ -4442,11 +4471,6 @@ Beschluss
 26.06.2006
 07.10.2014
 24.03.2023
-24.03.2023
-21.08.2020
-07.10.2014
-24.03.2023
-24.03.2023
 
 72
 
@@ -4454,6 +4478,14 @@ Beschluss
 
 Politische Rechte – G
 Berührtes Element
+Art. 9a
+Art. 10 Abs. 3
+Art. 11
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 5
+Art. 12 Abs. 6
+Art. 12a
+Art. 12b
 Art. 18
 Art. 18
 Art. 18
@@ -4498,16 +4530,16 @@ Art. 57
 Art. 58
 Art. 58a
 Art. 59
-Art. 62
-Art. 62a
-Art. 63
-Art. 65
-Art. 65
-Art. 65a
-Art. 69
-Art. 73
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 Titel geändert
@@ -4552,16 +4584,16 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 
 Beschluss
+24.03.2023
+21.08.2020
+07.10.2014
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
 07.10.2014
 15.12.2015
 24.03.2023
@@ -4606,18 +4638,18 @@ Beschluss
 07.10.2014
 07.10.2014
 11.09.2014
-07.10.2014
-11.09.2014
-11.09.2014
-11.02.2009
-07.10.2014
-11.09.2014
-07.10.2014
-11.09.2014
 
 73
 
 Inkrafttreten
+01.06.2023
+01.01.2021
+01.07.2015
+01.01.2024
+01.01.2024
+01.01.2024
+01.06.2023
+01.06.2023
 01.07.2015
 01.04.2016
 01.06.2023
@@ -4662,16 +4694,16 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.01.2015
-01.07.2015
-01.01.2015
-01.01.2015
-01.07.2009
-01.07.2015
-01.01.2015
-01.07.2015
-01.01.2015
 
 Quelle (ASF seit 2002)
+2023_038
+2020_098
+2014_077
+2023_038
+2023_038
+2023_038
+2023_038
+2023_038
 2014_077
 2015_144
 2023_038
@@ -4716,19 +4748,19 @@ Quelle (ASF seit 2002)
 2014_077
 2014_077
 2014_071
-2014_077
-2014_071
-2014_071
-2009_018
-2014_077
-2014_071
-2014_077
-2014_071
 
 115.1
 
 Politische Rechte – G
 Berührtes Element
+Art. 62
+Art. 62a
+Art. 63
+Art. 65
+Art. 65
+Art. 65a
+Art. 69
+Art. 73
 Art. 75a
 Art. 75b
 Art. 75c
@@ -4752,6 +4784,7 @@ Art. 90
 Art. 91
 Art. 91
 Art. 91
+Art. 91
 Art. 93
 Art. 94 Abs. 5
 Art. 95 Abs. 2
@@ -4772,17 +4805,16 @@ Abschnitt 4.2
 Art. 106
 Art. 106 Abs. 6
 Art. 109
-Art. 109
-Art. 109a
-Art. 110
-Art. 110 Abs. 2, b)
-Art. 110a
-Art. 110a Abs. 1
-Art. 111
-Art. 112
-Art. 117
 
 Änderungstyp
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4806,6 +4838,7 @@ geändert
 geändert
 Titel geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -4825,18 +4858,17 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 
 Beschluss
+07.10.2014
+11.09.2014
+11.09.2014
+11.02.2009
+07.10.2014
+11.09.2014
+07.10.2014
+11.09.2014
 11.09.2014
 11.09.2014
 11.09.2014
@@ -4858,6 +4890,7 @@ Beschluss
 07.09.2006
 11.02.2009
 07.09.2006
+24.03.2023
 24.03.2023
 17.05.2023
 07.10.2014
@@ -4880,19 +4913,18 @@ Beschluss
 07.09.2006
 13.10.2022
 07.09.2006
-11.02.2009
-13.10.2022
-07.09.2006
-13.10.2022
-07.10.2014
-13.10.2022
-08.01.2008
-07.10.2014
-11.02.2009
 
 74
 
 Inkrafttreten
+01.07.2015
+01.01.2015
+01.01.2015
+01.07.2009
+01.07.2015
+01.01.2015
+01.07.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -4915,6 +4947,7 @@ Inkrafttreten
 01.07.2009
 01.10.2006
 01.06.2023
+01.01.2024
 01.06.2023
 01.07.2015
 01.12.2021
@@ -4936,17 +4969,16 @@ Inkrafttreten
 01.01.2007
 01.01.2023
 01.01.2007
-01.07.2009
-01.01.2023
-01.01.2007
-01.01.2023
-01.07.2015
-01.01.2023
-01.01.2008
-01.07.2015
-01.07.2009
 
 Quelle (ASF seit 2002)
+2014_077
+2014_071
+2014_071
+2009_018
+2014_077
+2014_071
+2014_077
+2014_071
 2014_071
 2014_071
 2014_071
@@ -4968,6 +5000,7 @@ Quelle (ASF seit 2002)
 2006_090
 2009_018
 2006_090
+2023_038
 2023_038
 2023_042
 2014_077
@@ -4990,20 +5023,20 @@ ABl 2001/29 (d)
 2006_087
 2022_110
 2006_087
-2009_018
-2022_110
-2006_087
-2022_110
-2014_077
-2022_110
-2008_001
-2014_077
-2009_018
 
 115.1
 
 Politische Rechte – G
 Berührtes Element
+Art. 109
+Art. 109a
+Art. 110
+Art. 110 Abs. 2, b)
+Art. 110a
+Art. 110a Abs. 1
+Art. 111
+Art. 112
+Art. 117
 Art. 117 Abs. 4
 Art. 118
 Art. 119
@@ -5047,17 +5080,17 @@ Art. 136g
 Abschnitt 4.3a
 Art. 136h
 Art. 136h Abs. 1
-Art. 137
-Art. 137
-Art. 137
-Art. 139
-Art. 140
-Art. 140
-Art. 141
-Art. 142
-Art. 143
 
 Änderungstyp
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -5100,18 +5133,18 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 Beschluss
+11.02.2009
+13.10.2022
+07.09.2006
+13.10.2022
+07.10.2014
+13.10.2022
+08.01.2008
+07.10.2014
+11.02.2009
 24.03.2023
 07.10.2014
 07.10.2014
@@ -5155,19 +5188,19 @@ Beschluss
 07.09.2006
 07.09.2006
 03.11.2016
-07.09.2006
-11.02.2009
-07.10.2014
-11.02.2009
-08.01.2008
-11.02.2009
-07.10.2014
-07.10.2014
-08.01.2008
 
 75
 
 Inkrafttreten
+01.07.2009
+01.01.2023
+01.01.2007
+01.01.2023
+01.07.2015
+01.01.2023
+01.01.2008
+01.07.2015
+01.07.2009
 01.06.2023
 01.07.2015
 01.07.2015
@@ -5211,17 +5244,17 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2019
-01.01.2007
-01.07.2009
-01.07.2015
-01.07.2009
-01.01.2008
-01.07.2009
-01.07.2015
-01.07.2015
-01.01.2008
 
 Quelle (ASF seit 2002)
+2009_018
+2022_110
+2006_087
+2022_110
+2014_077
+2022_110
+2008_001
+2014_077
+2009_018
 2023_038
 2014_077
 2014_077
@@ -5265,20 +5298,21 @@ BL/AGS 2001 f 461 / d 468
 2006_086
 2006_086
 2016_142
-2006_088
-2009_018
-2014_077
-2009_018
-2008_001
-2009_018
-2014_077
-2014_077
-2008_001
 
 115.1
 
 Politische Rechte – G
 Berührtes Element
+Art. 136h Abs. 1
+Art. 137
+Art. 137
+Art. 137
+Art. 139
+Art. 140
+Art. 140
+Art. 141
+Art. 142
+Art. 143
 Art. 143
 Abschnitt 4a
 Art. 144a
@@ -5305,6 +5339,16 @@ Art. 160
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -5329,6 +5373,16 @@ geändert
 geändert
 
 Beschluss
+10.10.2023
+07.09.2006
+11.02.2009
+07.10.2014
+11.02.2009
+08.01.2008
+11.02.2009
+07.10.2014
+07.10.2014
+08.01.2008
 11.02.2009
 24.03.2023
 24.03.2023
@@ -5356,6 +5410,16 @@ Beschluss
 76
 
 Inkrafttreten
+01.01.2024
+01.01.2007
+01.07.2009
+01.07.2015
+01.07.2009
+01.01.2008
+01.07.2009
+01.07.2015
+01.07.2015
+01.01.2008
 01.07.2009
 01.06.2023
 01.06.2023
@@ -5381,6 +5445,16 @@ Inkrafttreten
 01.01.2011
 
 Quelle (ASF seit 2002)
+2023_083
+2006_088
+2009_018
+2014_077
+2009_018
+2008_001
+2009_018
+2014_077
+2014_077
+2008_001
 2009_018
 2023_038
 2023_038
