@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF)"
 short: "OPersTF"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-487-20220101-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2001-487-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul personale del Tribunale federale
 
 (OPersTF)
 
-del 27 agosto 2001 (Stato 1° gennaio 2022)
+del 27 agosto 2001 (Stato 1° gennaio 2024)
 
 Il Tribunale federale svizzero,
 
@@ -987,20 +987,15 @@ Per il trattamento dei dati personali dei candidati, degli impiegati e degli ex 
 
 Per l’utilizzazione dell’infrastruttura elettronica sono applicabili per analogia le disposizioni dell’ordinanza del 22 febbraio 2012[^130] sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione.
 
-###### Art. 80e Incaricato della protezione dei dati (art. 11a LPD e art. 23 OLPD)
+###### Art. 80e[^131] Incaricato della protezione dei dati (art. 10 LPD)
 
-<sup>1</sup>
+<sup>1</sup> L’incaricato della protezione dei dati è il consulente per la protezione dei dati ai sensi dell’articolo 10 della legge federale del 25 settembre 2020[^132] sulla protezione dei dati (LPD) e dell’articolo 26 dell’ordinanza del 31 agosto 2022[^133] sulla protezione dei dati.
 
-L’incaricato della protezione dei dati del Tribunale federale è:
+<sup>2</sup> Esercita la sua funzione in modo indipendente e senza ricevere istruzioni.
 
-- a. il responsabile della protezione dei dati ai sensi dell’articolo 11*a* capoverso 5 lettera e della legge federale del 19 giugno 1992[^131] sulla protezione dei dati (LPD) e degli articoli 12*a*e 12*b* dell’ordinanza del 14 giugno 1993[^132] relativa alla legge federale sulla protezione dei dati (OLPD);
-- b. il consulente per la protezione dei dati giusta l’articolo 23 OLPD.
+<sup>3</sup> Gli impiegati del Tribunale federale possono in ogni momento ricorrere alla consulenza del consulente per la protezione dei dati del Tribunale federale.
 
-<sup>2</sup> A livello tecnico e professionale, egli esercita la sua funzione in modo indipendente.
-
-<sup>3</sup> Gli impiegati del Tribunale federale possono in ogni momento ricorrere alla consulenza dell’incaricato della protezione dei dati del Tribunale federale.
-
-###### Art. 80f[^133] Bollettino del segretariato generale
+###### Art. 80f[^134] Bollettino del segretariato generale
 
 <sup>1</sup> Il bollettino del segretariato generale è un bollettino d'informazione del Tribunale federale.
 
@@ -1057,21 +1052,21 @@ La pubblicazione dei seguenti dati personali nel bollettino del segretariato gen
 
 # Sezione 16: ...
 
-###### Art. 81[^134]
+###### Art. 81[^135]
 
 # Sezione 17: Competenze
 
-###### Art. 82[^135] Corte plenaria
+###### Art. 82[^136] Corte plenaria
 
 La Corte plenaria è competente per la conclusione, la modifica e la rescissione dei rapporti di lavoro del segretario generale e del suo sostituto.
 
-###### Art. 83[^136]
+###### Art. 83[^137]
 
 ###### Art. 84 Commissione amministrativa
 
 <sup>1</sup>
 
-La Commissione amministrativa è competente per le questioni concernenti i cancellieri e i collaboratori scientifici direttamente sottoposti al segretario generale.[^137] Decide in particolare in materia di:
+La Commissione amministrativa è competente per le questioni concernenti i cancellieri e i collaboratori scientifici direttamente sottoposti al segretario generale.[^138] Decide in particolare in materia di:
 
 - a. assunzione (art. 13);
 - b. modifica o risoluzione dei rapporti di lavoro (art. 17 e 18);
@@ -1098,17 +1093,17 @@ Il segretario generale è competente per le questioni concernenti gli altri impi
 Nelle questioni concernenti il personale dispongono di un diritto di proposta:
 
 - a. la Commissione amministrativa per la nomina del segretario generale e del suo sostituto;
-- b.[^138] …
-- c.[^139] le Corti per l’assunzione e l’attribuzione dei loro cancellieri;
+- b.[^139] …
+- c.[^140] le Corti per l’assunzione e l’attribuzione dei loro cancellieri;
 - d. i presidenti delle Corti per i propri collaboratori;
-- e.[^140] …
+- e.[^141] …
 - f. i responsabili dei servizi per i propri collaboratori.
 
-<sup>2</sup> …[^141]
+<sup>2</sup> …[^142]
 
 ###### Art. 87 Disposizioni d’esecuzione
 
-<sup>1</sup> La Commissione amministrativa emana le direttive concernenti le condizioni di assunzione, lo stipendio iniziale e la carriera dei cancellieri (art. 21 e 23).[^142]
+<sup>1</sup> La Commissione amministrativa emana le direttive concernenti le condizioni di assunzione, lo stipendio iniziale e la carriera dei cancellieri (art. 21 e 23).[^143]
 
 <sup>2</sup>
 
@@ -1129,11 +1124,11 @@ La Commissione amministrativa e il segretario generale emanano, nei rispettivi s
 
 ###### Art. 88 Modifica del diritto previgente
 
-…[^143]
+…[^144]
 
 ###### Art. 89 Disposizioni introduttive e transitorie
 
-<sup>1</sup> I rapporti di servizio vigenti sono convertiti in rapporti di lavoro sottoposti al nuovo diritto dal 1° gennaio 2002, conformemente all’ordinanza di conversione OFLPers del 3 luglio 2001[^144], applicabile per analogia.
+<sup>1</sup> I rapporti di servizio vigenti sono convertiti in rapporti di lavoro sottoposti al nuovo diritto dal 1° gennaio 2002, conformemente all’ordinanza di conversione OFLPers del 3 luglio 2001[^145], applicabile per analogia.
 
 <sup>2</sup> È fatto salvo il periodo amministrativo del segretario generale e dei cancellieri nominati funzionari. Queste persone rimangono sottoposte fino al termine dell’anno 2002 alle disposizioni precedenti concernenti la cessazione del rapporto di servizio. La conversione di questi rapporti di servizio interverrà il 1° gennaio 2003, si sensi dell’articolo 2 capoversi 2 e 3 dell’ordinanza di conversione OF-LPers.
 
@@ -1141,7 +1136,7 @@ La Commissione amministrativa e il segretario generale emanano, nei rispettivi s
 
 <sup>4</sup> Se la classe di stipendio è modificata unicamente in seguito al passaggio dal vecchio al nuovo sistema salariale, è garantito lo stipendio attuale aumentato della compensazione del rincaro.
 
-###### Art. 89a[^145] Disposizioni transitorie della modifica del 24 giugno 2013
+###### Art. 89a[^146] Disposizioni transitorie della modifica del 24 giugno 2013
 
 <sup>1</sup> I contratti di lavoro dei cancellieri conclusi secondo l’articolo 15 capoverso 2 per una durata di cinque anni sono mantenuti per una durata massima di un anno a partire dall’entrata in vigore della modifica del 24 giugno 2013. I cancellieri che non ottengono un contratto di durata indeterminata possono esigere che il contratto di lavoro di cinque anni duri fino al suo termine.
 
@@ -1153,7 +1148,7 @@ La Commissione amministrativa e il segretario generale emanano, nei rispettivi s
 
 <sup>5</sup> Se l’impiegato riprende il lavoro almeno a metà tempo durante un minimo di tre mesi secondo l’articolo 67 capoverso 5 del diritto anteriore soltanto dopo l’entrata in vigore della modifica del 24 giugno 2013, l’impedimento al lavoro non è interrotto.
 
-###### Art. 89b[^146] Disposizione transitoria della modifica del 29 giugno 2015
+###### Art. 89b[^147] Disposizione transitoria della modifica del 29 giugno 2015
 
 La partecipazione del datore di lavoro al finanziamento della rendita transitoria degli impiegati che hanno compiuto il 59° anno d’età al momento dell’entrata in vigore della modifica del 29 giugno 2015 e che saranno pensionati anticipatamente al più tardi entro il 31 luglio 2017 è retta dal diritto anteriore.
 
@@ -1291,19 +1286,20 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 [^128]: RS 152.21
 [^129]: L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
 [^130]: RS 172.010.442
-[^131]: RS 235.1
-[^132]: RS 235.11
-[^133]: Introdotto dal n. I dell’O del TF del 30 ago. 2021, in vigore dal 1° gen. 2022 (RU 2021 798).
-[^134]: Abrogato dal n. I dell’O del TF del 24 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 2453).
-[^135]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
-[^136]: Abrogato dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
-[^137]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
-[^138]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
-[^139]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
-[^140]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
+[^131]: Nuovo testo giusta il n. I dell’O del TF del 9 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 759).
+[^132]: RS 235.1
+[^133]: RS 235.11
+[^134]: Introdotto dal n. I dell’O del TF del 30 ago. 2021, in vigore dal 1° gen. 2022 (RU 2021 798).
+[^135]: Abrogato dal n. I dell’O del TF del 24 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 2453).
+[^136]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
+[^137]: Abrogato dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
+[^138]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
+[^139]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
+[^140]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
 [^141]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
-[^142]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
-[^143]: Le mod. possono essere consultate alla RU 2001 3258.
-[^144]: [RU 2001 1846. RU 2007 4477 n. I 7]
-[^145]: Introdotto dal n. I dell’O del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2453).
-[^146]: Introdotto dal n. I dell’O del TF del 29 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2339).
+[^142]: Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 5627).
+[^143]: Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5627).
+[^144]: Le mod. possono essere consultate alla RU 2001 3258.
+[^145]: [RU 2001 1846. RU 2007 4477 n. I 7]
+[^146]: Introdotto dal n. I dell’O del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2453).
+[^147]: Introdotto dal n. I dell’O del TF del 29 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2339).

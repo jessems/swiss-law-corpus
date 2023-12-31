@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral (OPersTF)"
 short: "OPersTF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-487-20220101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-487-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le personnel du Tribunal fédéral
 
 (OPersTF)
 
-du 27 août 2001 (État le 1<sup>er</sup> janvier 2022)
+du 27 août 2001 (État le 1<sup>er</sup> janvier 2024)
 
 Le Tribunal fédéral suisse,
 
@@ -984,20 +984,15 @@ Les dispositions de l’ordonnance du 22 novembre 2017 concernant la protection 
 
 Les dispositions de l’ordonnance du 22 février 2012 sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération[^131] sont applicables par analogie à l’utilisation de l’infrastructure électronique.
 
-###### Art. 80e Préposé à la protection des données (art. 11a LPD et art. 23 OLPD)
+###### Art. 80e[^132] Préposé à la protection des données (art. 10 LPD)
 
-<sup>1</sup>
+<sup>1</sup> Le préposé à la protection des données du Tribunal fédéral est le conseiller à la protection des données au sens des art. 10 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^133] et 26 de l’ordonnance du 31 août 2022 sur la protection des données[^134].
 
-Le préposé à la protection des données du Tribunal fédéral est:
+<sup>2</sup> Il exerce ses fonctions de manière indépendante et sans recevoir d’instruction.
 
-- a. le conseiller à la protection des données au sens de l’art. 11*a*, al. 5, let. e, de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^132] et des art. 12*a* et 12*b* de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^133];
-- b. le conseiller à la protection des données au sens de l’art. 23 OLPD.
+<sup>3</sup> Les employés du Tribunal fédéral peuvent demander conseil à tout moment au conseiller à la protection des données du Tribunal fédéral.
 
-<sup>2</sup> Il dispose de l'indépendance nécessaire à l'exercice de ses fonctions.
-
-<sup>3</sup> Les employés du Tribunal fédéral peuvent demander conseil à tout moment au préposé à la protection des données du Tribunal fédéral.
-
-###### Art. 80f[^134] Bulletin du Secrétariat général
+###### Art. 80f[^135] Bulletin du Secrétariat général
 
 <sup>1</sup> Le Bulletin du Secrétariat général est un bulletin d’information du Tribunal fédéral.
 
@@ -1054,21 +1049,21 @@ La publication des données personnelles suivantes dans le Bulletin du Secrétar
 
 # Section 16 …
 
-###### Art. 81[^135]
+###### Art. 81[^136]
 
 # Section 17 Compétences
 
-###### Art. 82[^136] Cour plénière
+###### Art. 82[^137] Cour plénière
 
 La Cour plénière est compétente pour la création, la modification et la cessation des rapports de travail du Secrétaire général et de son remplaçant.
 
-###### Art. 83[^137]
+###### Art. 83[^138]
 
 ###### Art. 84 Commission administrative
 
 <sup>1</sup>
 
-La Commission administrative est compétente pour les affaires concernant les greffiers et les collaborateurs scientifiques subordonnés directement au Secrétaire général.[^138] Sa compétence porte notamment sur:
+La Commission administrative est compétente pour les affaires concernant les greffiers et les collaborateurs scientifiques subordonnés directement au Secrétaire général.[^139] Sa compétence porte notamment sur:
 
 - a. l’engagement (art. 13);
 - b. la modification et la cessation des rapports de travail (art. 17, 18);
@@ -1095,17 +1090,17 @@ Le Secrétaire général est compétent pour les affaires concernant les autres 
 Pour les affaires concernant le personnel, le droit de proposition appartient:
 
 - a. à la Commission administrative, pour la nomination du Secrétaire général et de son remplaçant;
-- b.[^139] …
-- c.[^140] à chaque cour pour l’engagement et l’attribution de ses greffiers;
+- b.[^140] …
+- c.[^141] à chaque cour pour l’engagement et l’attribution de ses greffiers;
 - d. aux présidents de cours, pour leurs collaborateurs;
-- e.[^141] …
+- e.[^142] …
 - f. aux chefs de service, pour leurs collaborateurs.
 
-<sup>2</sup> …[^142]
+<sup>2</sup> …[^143]
 
 ###### Art. 87 Prescriptions d’exécution
 
-<sup>1</sup> La Commission administrative édicte les directives relatives aux conditions d’engagement, au salaire initial et à la carrière des greffiers (art. 21 et 23).[^143]
+<sup>1</sup> La Commission administrative édicte les directives relatives aux conditions d’engagement, au salaire initial et à la carrière des greffiers (art. 21 et 23).[^144]
 
 <sup>2</sup>
 
@@ -1126,11 +1121,11 @@ La Commission administrative et le Secrétaire général adoptent, dans leurs do
 
 ###### Art. 88 Modification du droit en vigueur
 
-…[^144]
+…[^145]
 
 ###### Art. 89 Dispositions introductives et transitoires
 
-<sup>1</sup> Les rapports de service antérieurs sont convertis en rapports de travail soumis au nouveau droit dès le 1<sup>er</sup> janvier 2002, conformément à l’ordonnance du 3 juillet 2001 sur la conversion des rapports de service fondés sur le statut des fonctionnaires en rapports de travail fondés sur la loi sur le personnel de la Confédération[^145], appliquée par analogie.
+<sup>1</sup> Les rapports de service antérieurs sont convertis en rapports de travail soumis au nouveau droit dès le 1<sup>er</sup> janvier 2002, conformément à l’ordonnance du 3 juillet 2001 sur la conversion des rapports de service fondés sur le statut des fonctionnaires en rapports de travail fondés sur la loi sur le personnel de la Confédération[^146], appliquée par analogie.
 
 <sup>2</sup> La période administrative du Secrétaire général et des greffiers nommés fonctionnaires est réservée. Ces personnes demeurent soumises, jusqu’à fin 2002, aux dispositions antérieures sur la cessation des rapports de service. La conversion de leur statut, au sens de l’art. 2, al. 2 et 3 de l’ordonnance précitée, interviendra au 1<sup>er</sup> janvier 2003.
 
@@ -1138,7 +1133,7 @@ La Commission administrative et le Secrétaire général adoptent, dans leurs do
 
 <sup>4</sup> Au cas où l’employé change de classe de salaire uniquement en raison du passage de l’ancien au nouveau système salarial, le maintien du salaire actuel, augmenté de la compensation du renchérissement, est garanti.
 
-###### Art. 89a[^146] Dispositions transitoires de la modification du 24 juin 2013
+###### Art. 89a[^147] Dispositions transitoires de la modification du 24 juin 2013
 
 <sup>1</sup> Les contrats de travail de greffiers conclus selon l’art. 15, al. 2, pour une durée de cinq ans sont maintenus pour une durée maximale d’un an dès l’entrée en vigueur de la modification du 24 juin 2013. Les greffiers qui n’obtiennent pas de contrat de durée indéterminée peuvent demander que le contrat de travail d’une durée de cinq ans soit mené jusqu’à son terme.
 
@@ -1150,7 +1145,7 @@ La Commission administrative et le Secrétaire général adoptent, dans leurs do
 
 <sup>5</sup> Si l’employé n’atteint qu’après l’entrée en vigueur de la modification du 24 juin 2013 la période de trois mois pendant laquelle il a repris le travail à raison d’au moins 50 %, selon l’art. 67, al. 5, de l’ancien droit, l’incapacité de travailler n’est pas interrompue.
 
-###### Art. 89b[^147] Disposition transitoire relative à la modification du 29 juin 2015
+###### Art. 89b[^148] Disposition transitoire relative à la modification du 29 juin 2015
 
 La participation de l’employeur au financement de la rente transitoire des employés qui ont atteint l’âge de 59 ans révolus avant l’entrée en vigueur de la modification du 29 juin 2015 et qui prendront une retraite anticipée au plus tard au 31 juillet 2017 est réglée par l’ancien droit.
 
@@ -1289,19 +1284,20 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2002.
 [^129]: RS 152.21
 [^130]: Loi du 17 juin 2005 sur le TF (RS 173.110)
 [^131]: RS 172.010.442
-[^132]: RS 235.1
-[^133]: RS 235.11
-[^134]: Introduit par le ch. I de l’O du TF du 30 août 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 798).
-[^135]: Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013 (RO 2013 2453).
-[^136]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
-[^137]: Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
-[^138]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
-[^139]: Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
-[^140]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
-[^141]: Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
-[^142]: Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
-[^143]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
-[^144]: Les mod. peuvent être consultées au RO 2001 3258.
-[^145]: [RO 2001 1846. RO 2007 4477 ch. I 7]
-[^146]: Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2453).
-[^147]: Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2339).
+[^132]: Nouvelle teneur selon le ch. I de l’O du TF du 9 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 759).
+[^133]: RS 235.1
+[^134]: RS 235.11
+[^135]: Introduit par le ch. I de l’O du TF du 30 août 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 798).
+[^136]: Abrogé par le ch. I de l’O du TF du 24 juin 2013, avec effet au 1er juil. 2013 (RO 2013 2453).
+[^137]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
+[^138]: Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
+[^139]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
+[^140]: Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
+[^141]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
+[^142]: Abrogée par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
+[^143]: Abrogé par le ch. I de l’O du TF du 20 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5627).
+[^144]: Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5627).
+[^145]: Les mod. peuvent être consultées au RO 2001 3258.
+[^146]: [RO 2001 1846. RO 2007 4477 ch. I 7]
+[^147]: Introduit par le ch. I de l’O du TF du 24 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2453).
+[^148]: Introduit par le ch. I de l’O du TF du 29 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2339).
