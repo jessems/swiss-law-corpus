@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "fr"
-version: "2022-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/3082/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/3251/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>sur le temps de travail dans l'administration cantonale \*
 
 (RTTr)
 
-du 29.11.2011 (état 01.12.2022)
+du 29.11.2011 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -63,7 +63,7 @@ ordonne:[^1]
 
 <sup>3</sup> Lorsque des circonstances particulières de service l’exigent, le droit d’une ou de plusieurs personnes à bénéficier de l’horaire de travail annuel peut être limité par le chef de service, après entente avec le SRH, partiellement ou totalement, de façon momentanée ou permanente.
 
-<sup>4</sup> Les chefs de service, les secrétaires généraux des états-majors et les délégués des départements bénéficient de l’horaire de travail annuel, hormis les possibilités de compensation, s’ils ne sont pas soumis au dispositif d’enregistrement du temps de travail.
+<sup>4</sup> Les chefs de service, les secrétaires généraux des états-majors, les délégués des départements, les collaborateurs/conseillers personnels des chefs de départements, les adjoints des chefs de service et les officiers d’Etat-major de la Police cantonale bénéficient de l’horaire de travail annuel et ne sont pas soumis au dispositif d’enregistrement du temps de travail. \*
 
 ###### Art. 5 Contrôle et surveillance du temps de travail
 
@@ -292,13 +292,15 @@ ordonne:[^1]
 
 ###### Art. 23 Règles particulières
 
-<sup>1</sup> Les chefs de service, les secrétaires généraux des états-majors, les délégués des départements et les conseillers personnels des chefs de départements gèrent leur temps de travail en fonction de l’activité professionnelle. \*
+<sup>1</sup> Les chefs de service, les secrétaires généraux des états-majors, les délégués des départements, les collaborateurs/conseillers personnels des chefs de départements, les adjoints des chefs de service et les officiers d’Etat-major de la Police cantonale gèrent leur temps de travail en fonction de l’activité professionnelle. \*
 
-<sup>2</sup> Ils bénéficient de l’horaire de travail annuel et ne sont pas soumis au dispositif d’enregistrement du temps de travail.
+<sup>2</sup> … \*
 
 <sup>3</sup> Les heures de travail effectuées en sus de la durée du temps de référence ne donnent droit à aucune compensation financière et ne peuvent pas être comptabilisées. \*
 
-<sup>4</sup> Le chef de département peut, afin de compenser les éventuelles heures supplémentaires effectuées par le personnel non soumis au dispositif d’enregistrement, et sur demande dûment motivée de celui-ci, lui accorder jusqu’à cinq jours de vacances supplémentaires par année civile. La décision du chef de département est transmise au SRH pour enregistrement. \*
+<sup>4</sup> Le chef de département peut, afin de compenser les heures de travail effectuées en sus de la durée du temps de référence par les chefs de service, les secrétaires généraux des états-majors, les délégués des départements et les collaborateurs/conseillers personnels des chefs de départements, et sur demande dûment motivée de ceux-ci, leur accorder jusqu’à cinq jours de congés supplémentaires par année civile. La décision du chef de département est transmise au SRH pour enregistrement. \*
+
+<sup>5</sup> Le chef de service peut, afin de compenser les heures de travail effectuées en sus de la durée du temps de référence par son adjoint, respectivement par les officiers d’Etat-major de la Police cantonale, et sur demande dûment motivée de ces derniers, leur accorder jusqu’à cinq jours de congés supplémentaires par année civile. La décision du chef de service est transmise au SRH pour enregistrement. \*
 
 ###### Art. 24 Cessation des rapports de service
 
@@ -334,6 +336,12 @@ ordonne:[^1]
 
 <sup>2</sup> Il abroge toutes les dispositions et décisions antérieures en la matière qui lui sont contraires, notamment le règlement sur le temps de travail dans l’administration cantonale du 14 novembre 2001.
 
+# T1 Disposition transitoire de la modification du 6 décembre 2023 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les employés qui ne sont plus soumis au dispositif d’enregistrement du temps de travail disposent d’un délai au 31 décembre 2025 pour épuiser leur solde acquis au moment de la modification, respectivement les éventuels soldes négatifs sont compensés par le solde des vacances. Les heures qui n’ont pas été récupérée en nature dans ce délai sont abandonnées sans indemnités ni recomptabilisation.
+
 RCV BO/Abl. 50/2011
 
 # Tableau des modifications par date de décision
@@ -350,6 +358,13 @@ RCV BO/Abl. 50/2011
 | 02.11.2022 | 01.12.2022 | Art. 23 al. 1 | modifié | RO/AGS 2022-080 |
 | 02.11.2022 | 01.12.2022 | Art. 23 al. 3 | modifié | RO/AGS 2022-080 |
 | 02.11.2022 | 01.12.2022 | Art. 23 al. 4 | modifié | RO/AGS 2022-080 |
+| 06.12.2023 | 01.01.2024 | Art. 4 al. 4 | modifié | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. 23 al. 1 | modifié | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. 23 al. 2 | abrogé | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. 23 al. 4 | modifié | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. 23 al. 5 | introduit | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Titre T1 | introduit | RO/AGS 2023-119 |
+| 06.12.2023 | 01.01.2024 | Art. T1-1 | introduit | RO/AGS 2023-119 |
 
 # Tableau des modifications par disposition
 
@@ -357,13 +372,20 @@ RCV BO/Abl. 50/2011
 |---|---|---|---|---|
 | Acte législatif | 29.11.2011 | 01.01.2012 | première version | BO/Abl. 50/2011 |
 | Titre de l'acte législatif | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
+| Art. 4 al. 4 | 06.12.2023 | 01.01.2024 | modifié | RO/AGS 2023-119 |
 | Art. 6 al. 2<sup>bis</sup> | 18.12.2019 | 01.09.2020 | introduit | RO/AGS 2020-011 |
 | Art. 6 al. 3 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 19 al. 2 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
 | Art. 19 al. 3 | 02.11.2022 | 01.12.2022 | abrogé | RO/AGS 2022-080 |
 | Art. 22 al. 6 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
 | Art. 23 al. 1 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
+| Art. 23 al. 1 | 06.12.2023 | 01.01.2024 | modifié | RO/AGS 2023-119 |
+| Art. 23 al. 2 | 06.12.2023 | 01.01.2024 | abrogé | RO/AGS 2023-119 |
 | Art. 23 al. 3 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
 | Art. 23 al. 4 | 02.11.2022 | 01.12.2022 | modifié | RO/AGS 2022-080 |
+| Art. 23 al. 4 | 06.12.2023 | 01.01.2024 | modifié | RO/AGS 2023-119 |
+| Art. 23 al. 5 | 06.12.2023 | 01.01.2024 | introduit | RO/AGS 2023-119 |
+| Titre T1 | 06.12.2023 | 01.01.2024 | introduit | RO/AGS 2023-119 |
+| Art. T1-1 | 06.12.2023 | 01.01.2024 | introduit | RO/AGS 2023-119 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
