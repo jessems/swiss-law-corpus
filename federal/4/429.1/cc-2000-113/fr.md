@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/113"
 title: "Loi fédérale du 18 juin 1999 sur la météorologie et la climatologie (LMét)"
 short: "LMét"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/113/20070101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-113-20070101-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/113/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-113-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur la météorologie et la climatologie
 
 (LMét)
 
-du 18 juin 1999 (Etat le 1er janvier 2007)
+du 18 juin 1999 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -49,7 +49,23 @@ La Confédération assume les tâches suivantes en matière de météorologie et
 
 <sup>2</sup> L’office veille à ce que les prestations de base soient offertes, met à la disposition du public les données et informations recueillies dans le cadre des tâches de la Confédération et fournit des renseignements et des conseils.
 
-<sup>3</sup> Il perçoit des émoluments pour ces prestations. Le tarif des émoluments peut être échelonné en fonction du genre d’utilisation auquel ces dernières sont destinées. Lors du calcul des émoluments, il doit être dûment tenu compte de l’utilité publique des informations météorologiques et climatologiques ainsi que des besoins des cantons et des milieux scientifiques.
+<sup>3</sup>
+
+Dans le cadre des prestations de base, l’office assure gratuitement les prestations suivantes:
+
+- a. il fournit les données visées à l’art. 10, al. 1, de la loi fédérale du 17 mars 2023 sur l’utilisation des moyens électroniques pour l’exécution des tâches des autorités (LMETA)[^3];
+- b. il diffuse les informations météorologiques et climatologiques d’intérêt public dans le cadre des tâches qui lui sont dévolues à l’art. 1, let. c, e et h, en particulier les avis d’intempéries, les prévisions météorologiques et les données relatives à l’évolution du climat.[^4]
+
+<sup>4</sup>
+
+L’office peut percevoir des émoluments pour la fourniture:
+
+- a. de données qui ne sont utilisées que par un nombre limité de personnes et dont le traitement ou la mise à disposition requièrent d’importantes ressources matérielles ou humaines supplémentaires (art. 10, al. 2, let. c, LMETA); le Conseil fédéral détermine les données concernées, ainsi que les modalités de leur réexamen périodique; il tient compte des progrès techniques et des normes internationales pertinentes;
+- b. de données et prestations de base générées en vertu d’une loi spéciale ou sur demande.[^5]
+
+<sup>5</sup> Le Conseil fédéral arrête les modalités de la perception des émoluments. Il tient compte des principes de l’équivalence et de la couverture des coûts.[^6]
+
+<sup>6</sup> La perception d’émoluments pour le traitement et la fourniture de données ou prestations au sens de l’art. 1, let. d, est régie par la législation spéciale.[^7]
 
 ###### Art. 4 Prestations supplémentaires
 
@@ -65,7 +81,7 @@ La Confédération assume les tâches suivantes en matière de météorologie et
 
 <sup>2</sup> Le Conseil fédéral peut conclure de sa propre autorité des traités internationaux dans ce domaine. Il peut déléguer cette compétence à l’office lorsque ces traités comportent des dispositions purement techniques.
 
-###### Art. 5a[^3] Contributions pour la participation à des programmes internationaux
+###### Art. 5a[^8] Contributions pour la participation à des programmes internationaux
 
 <sup>1</sup> La Confédération peut, dans le cadre des crédits alloués, accorder des contributions pour la participation de la Suisse à des programmes d’organisations ou d’institutions internationales dans le domaine de la météorologie et de la climatologie à l’échelon international.
 
@@ -85,8 +101,8 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi.
 
 Sont abrogés:
 
-- a. la loi fédérale du 27 juin 1901 concernant la Station centrale suisse de météorologie[^4];
-- b. l’arrêté fédéral du 9 décembre 1921 portant création d’un service radio-télégraphique à la Station centrale suisse de météorologie à Zurich[^5].
+- a. la loi fédérale du 27 juin 1901 concernant la Station centrale suisse de météorologie[^9];
+- b. l’arrêté fédéral du 9 décembre 1921 portant création d’un service radio-télégraphique à la Station centrale suisse de météorologie à Zurich[^10].
 
 ###### Art. 9 Référendum et entrée en vigueur
 
@@ -94,11 +110,16 @@ Sont abrogés:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 2000[^6]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 2000[^11]
 
 [^1]: [RS 1 3; RO 1957 1041, 1971 905, 1973 1051, 1976 715]. Aux disp. mentionnées correspondent actuellement les art. 64, 74, 76, 87, 118 et 173 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: FF 1998 3613
-[^3]: Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4881 4882; FF 2005 5095)
-[^4]: [RS 4 284; RO 1957 273 art. 3]
-[^5]: [RS 4 286]
-[^6]: ACF du 23 fév. 2000 (RO 2000 666).
+[^3]: RS 172.019
+[^4]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 17 mars 2023 sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités, en vigueur depuis le 1er janv. 2024 (RO 2023 682; FF 2022 804).
+[^5]: Introduit par l’annexe ch. 1 de la LF du 17 mars 2023 sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités, en vigueur depuis le 1er janv. 2024 (RO 2023 682; FF 2022 804).
+[^6]: Introduit par l’annexe ch. 1 de la LF du 17 mars 2023 sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités, en vigueur depuis le 1er janv. 2024 (RO 2023 682; FF 2022 804).
+[^7]: Introduit par l’annexe ch. 1 de la LF du 17 mars 2023 sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités, en vigueur depuis le 1er janv. 2024 (RO 2023 682; FF 2022 804).
+[^8]: Introduit par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4881 4882; FF 2005 5095).
+[^9]: [RS 4 284; RO 1957 273 art. 3]
+[^10]: [RS 4 286]
+[^11]: ACF du 23 fév. 2000.
