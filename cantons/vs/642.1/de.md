@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/227633/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/249504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Steuergesetz
 (StG)
-vom 10.03.1976 (Stand 01.01.2021)
+vom 10.03.1976 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 23 und 24 der Kantonsverfassung;
@@ -193,7 +193,7 @@ Kanton steuerrechtlichen Wohnsitz oder Aufenthalt nimmt oder im Kanton
 steuerbare Werte erwirbt.
 1
 
-Die Steuerpflicht endet mit dem Tod oder dem Wegzug des Steuerpflichtigen aus dem Kanton oder mit dem Wegfall der im Kanton steuerbaren Werte.
+Die Steuerpflicht endet mit dem Tod oder dem Wegzug des Steuerpflichtigen aus dem Kanton oder mit dem Wegfall der im Kanton steuerbaren Wer te.
 2
 
 Bei Wechsel des steuerrechtlichen Wohnsitzes innerhalb der Schweiz richten sich Beginn und Ende der Steuerpflicht nach dem Bundesgesetz über
@@ -373,6 +373,7 @@ Summe der nach dem ordentlichen Steuertarif berechneten Einkommensund Vermögens
 a)
 b)
 c)
+
 d)
 e)
 
@@ -694,6 +695,7 @@ Steuerbar sind die Erträge aus unbeweglichem Vermögen, insbesondere:
 
 a)
 b)
+
 c)
 d)
 e)
@@ -1050,31 +1052,29 @@ f) * die Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüch
 Umfang und unter den Voraussetzungen der eidgenössischen Gesetzgebung;
 g) * die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und
 die nicht unter Buchstabe d fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen, bis zum Gesamtbetrag von:
-1.
-für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben:
-1.1. 4'800 Franken im Steuerjahr, in welchem die Änderung in Kraft
-tritt (Jahr n);
-1.2. 6'000 Franken im Jahr n + 1
-1.3. 7'200 Franken im Jahr n + 2
+1. * für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben: 7'200 Franken.
+1.1. * …
+1.2. * …
+1.3. * …
 2.
 für die übrigen Steuerpflichtigen:
-2.1. 2'400 Franken im Steuerjahr, in welchem die Änderung in Kraft
-tritt (Jahr n);
-2.2. 3'000 Franken im Jahr n + 1
-2.3. 3'600 Franken im Jahr n + 2
-2.4. 1'090 Franken für jedes Kind oder jede unterstützungsbedürftige
+2.1. * 3'600 Franken,
+2.2. * 1'090 Franken für jedes Kind oder jede unterstützungsbedürftige
 Person, für die der Steuerpflichtige den Abzug gemäss Artikel 31
 Absatz 1 Buchstabe b geltend machen kann.
+2.3. * …
+2.4. * …
 3.
 Sind die Voraussetzungen für eine Teilung des Abzugs für Kinder im Sinne von Artikel 31 Absatz 1 erfüllt, wird der Abzug pro
 Kind zwischen den beiden Eltern aufgeteilt.
+
 23
 
 642.1
-4.
+4. *
 
-Der Grosse Rat kann diese maximalen Abzüge bis zu 30 Prozent
-erhöhen.
+Der Grosse Rat kann diese maximalen Abzüge im Rahmen des
+Budgets um bis zu 30 Prozent erhöhen.
 
 h) * …
 i) * die freiwilligen Zuwendungen an juristische Personen, die im Hinblick
@@ -1176,6 +1176,7 @@ e) *
 f) *
 
 g) *
+
 h) *
 
 i) *
@@ -1742,6 +1743,7 @@ Steuerberechnung: *
 a)
 
 b)
+
 c)
 
 die einfache Steuer für Grundstückgewinne wird abgestuft gemäss
@@ -1771,21 +1773,11 @@ Nach 25 Jahren gelten nachfolgende Sätze:
 Bei einer Veräusserung innert fünf Jahren gelten nachfolgende Prozentsätze: *
 2
 
-steuerbarer
-Gewinn
+steuerbarer Gewinn
 
-1. Jahr
+1. Jahr 2. Jahr 3. Jahr 4. Jahr 5. Jahr
 
-2. Jahr
-
-3. Jahr
-
-4. Jahr
-
-5. Jahr
-
-Franken 0 19.2
-bis Franken 50'000
+Franken 0 bis Franken 50'000 19.2
 
 18
 
@@ -1795,9 +1787,7 @@ bis Franken 50'000
 
 13.2
 
-Franken
-50'001 bis
-Franken
+Franken 50'001 bis Franken
 100'000
 
 28.8
@@ -1810,9 +1800,7 @@ Franken
 
 19.8
 
-Franken
-100'001
-und mehr
+Franken 100'001 und mehr
 
 38.4
 
@@ -1857,9 +1845,6 @@ Der Steuer unterliegt das Reinvermögen.
 
 Nutzniessungsvermögen wird dem Nutzniesser zugerechnet.
 
-36
-
-642.1
 Bei Anteilen an Anlagefonds (Art. 72 Abs. 1 Bst. c) ist die Wertdifferenz
 zwischen den Gesamtaktiven des Anlagefonds und dessen direktem Grundbesitz steuerbar. *
 3
@@ -1872,6 +1857,9 @@ Art. 53a * 2. Steuerbares Vermögen
 Zum steuerbaren Vermögen gehören die gesamten unbeweglichen und beweglichen Aktiven.
 1
 
+36
+
+642.1
 Das Vermögen wird unter Vorbehalt der nachfolgenden Bestimmungen
 zum Verkehrswert bewertet.
 2
@@ -1915,9 +1903,6 @@ Die Schatzungsrichtlinien, die Organisation und das Verfahren (allgemeine
 Revision, Nachführungen) werden vom Staatsrat mittels Verordnung festgelegt. Diese unterliegt der Genehmigung durch den Grossen Rat.
 3
 
-37
-
-642.1
 Art. 56 *
 
 2.3. Bewertung des beweglichen Vermögens
@@ -1930,6 +1915,9 @@ sind, werden zum Schlusskurs des letzten Börsentags im Dezember oder
 des letzten Börsentags vor Beendigung der Steuerpflicht bewertet. *
 2
 
+37
+
+642.1
 Wertpapiere ohne regelmässige Kursnotierung werden auf der Basis des
 Substanz- und Ertragswertes bewertet. Das Unternehmerrisiko ist bei der
 Berechnung zu berücksichtigen.
@@ -1974,9 +1962,6 @@ Fahrnis, die zum Geschäftsvermögen gehört, wird zu dem für die Einkommensste
 Die Art und Weise der Berechnung des Verkehrswertes wird für bewegliches Vermögen im Reglement bestimmt.
 3
 
-38
-
-642.1
 Art. 58
 
 3. Passiven
@@ -1989,6 +1974,9 @@ Schuld berücksichtigt, wenn die Rente gegen Entgelt zugesichert worden ist
 und nicht der Erfüllung familienrechtlicher Pflichten dient.
 2
 
+38
+
+642.1
 Art. 59
 1
 
@@ -2021,7 +2009,9 @@ Die Vermögenssteuer beträgt:
 
 Klassen
 
-Steuersatz in Promille Steuer
+Steuersatz in Promille
+
+Steuer
 
 1'000 bis 10'000
 
@@ -2076,12 +2066,6 @@ Steuersatz in Promille Steuer
 2.2
 
 1'100
-39
-
-642.1
-Klassen
-
-Steuersatz in Promille Steuer
 
 501'000 bis 600'000
 
@@ -2113,43 +2097,72 @@ Steuersatz in Promille Steuer
 
 2'500
 
-1'001'000 bis 1'100'000 2,55
+1'001'000 bis 1'100'000
+
+2,55
 
 2'805
 
-1'101'000 bis 1'200'000 2.6
+39
+
+642.1
+Klassen
+
+Steuersatz in Promille
+
+Steuer
+
+1'101'000 bis 1'200'000
+
+2.6
 
 3'120
 
-1'201'000 bis 1'300'000 2.65
+1'201'000 bis 1'300'000
+
+2.65
 
 3'445
 
-1'301'000 bis 1'400'000 2.7
+1'301'000 bis 1'400'000
+
+2.7
 
 3'780
 
-1'401'000 bis 1'500'000 2.75
+1'401'000 bis 1'500'000
+
+2.75
 
 4'125
 
-1'501'000 bis 1'600'000 2.8
+1'501'000 bis 1'600'000
+
+2.8
 
 4'480
 
-1'601'000 bis 1'700'000 2.85
+1'601'000 bis 1'700'000
+
+2.85
 
 4'845
 
-1'701'000 bis 1'800'000 2.9
+1'701'000 bis 1'800'000
+
+2.9
 
 5'220
 
-1'801'000 bis 1'900'000 2.95
+1'801'000 bis 1'900'000
+
+2.95
 
 5'605
 
-1'901'000 bis 2'000'000 3.0
+1'901'000 bis 2'000'000
+
+3.0
 
 6'000
 
@@ -2179,11 +2192,8 @@ Die Steuern vom Einkommen und Vermögen werden für jede Steuerperiode festgeset
 
 2
 
-40
-
 Als Steuerperiode gilt das Kalenderjahr. *
 
-642.1
 Massgeblich für die Bemessung des steuerbaren Einkommens sind die in
 der Steuerperiode (Kalenderjahr) tatsächlich erzielten Einkünfte, auch wenn
 die Steuerpflicht nur während eines Teils der Steuerperiode bestanden hat. *
@@ -2193,6 +2203,9 @@ Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig
 Einkünfte werden auch für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und mit dem auf zwölf Monate umgerechneten Einkommen zusammengezählt. Artikel 33 bleibt vorbehalten. *
 4
 
+40
+
+642.1
 Art. 62 *
 
 Bemessung des Einkommens (Selbständigerwerbende)
@@ -2227,9 +2240,6 @@ Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und buchmässig reali
 umgerechnet.
 7
 
-41
-
-642.1
 Art. 63 *
 
 Obliegenheiten (Selbständigerwerbende)
@@ -2237,6 +2247,9 @@ Obliegenheiten (Selbständigerwerbende)
 Steuerpflichtige mit selbständiger Erwerbstätigkeit müssen in jeder Steuerperiode einen Geschäftsabschluss erstellen, dies unter Vorbehalt einer unterschiedlichen Praxis zur direkten Bundessteuer.
 1
 
+41
+
+642.1
 Ein Geschäftsabschluss ist einzureichen, wenn die Steuerpflicht kraft persönlicher oder wirtschaftlicher Zugehörigkeit erlischt, in jedem Fall aber bei
 Aufgabe der selbständigen Erwerbstätigkeit. Wird bei Fortführung der bisherigen Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit
 Geschäftsvermögen in Privatvermögen, ausländische Betriebe oder
@@ -2289,7 +2302,7 @@ sind jedoch in dem Kanton steuerbar, in dem der Steuerpflichtige im Zeitpunkt de
 1
 
 Eine Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit in einem anderen
-Kanton als demjenigen des steuerrechtlichen Wohnsitzes besteht für die gesamte Steuerperiode, auch wenn sie im Laufe des Jahres begründet, verändert oder aufgehoben wird. In diesem Falle wird der Wert der Vermögensobjekte im Verhältnis zur Dauer dieser Zugehörigkeit vermindert. Im Übrigen
+Kanton als demjenigen des steuerrechtlichen Wohnsitzes besteht für die gesamte Steuerperiode, auch wenn sie im Laufe des Jahres begründet, verändert oder aufgehoben wird. In diesem Falle wird der Wert der Vermögensob jekte im Verhältnis zur Dauer dieser Zugehörigkeit vermindert. Im Übrigen
 werden das Einkommen und das Vermögen zwischen den beteiligten Kantonen in sinngemässer Anwendung der Grundsätze des Bundesrechts über
 das Verbot der interkantonalen Doppelbesteuerung ausgeschieden.
 2
@@ -2353,6 +2366,7 @@ Art. 72
 Als juristische Personen werden besteuert:
 
 a)
+
 b)
 c) *
 
@@ -2785,6 +2799,7 @@ Art. 88a * Patente und vergleichbare Rechte: Begriffe
 Als Patente gelten:
 
 a)
+
 b)
 c)
 2
@@ -2843,6 +2858,7 @@ Der Bundesrat erlässt weiterführende Bestimmungen, insbesondere:
 
 a)
 b)
+
 c)
 d)
 e)
@@ -2972,6 +2988,7 @@ die Gesellschaft ist zu mindestens 10 Prozent am Grund- oder Stammkapital einer 
 die Gesellschaft ist zu mindestens 10 Prozent am Gewinn und an den
 Reserven einer anderen Gesellschaft beteiligt;
 die Beteiligungsrechte der Gesellschaft an einem solchen Kapital haben einen Verkehrswert von mindestens einer Million Franken.
+
 57
 
 642.1
@@ -3614,6 +3631,7 @@ Art. 109j * Pflichten des Schuldners der steuerbaren Leistung
 Der Schuldner der steuerbaren Leistung ist verpflichtet:
 
 a)
+
 b)
 c)
 d)
@@ -4068,6 +4086,7 @@ Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt hat.
 Die Verjährung beginnt neu mit: *
 
 a)
+
 b)
 c)
 d)
@@ -4102,9 +4121,8 @@ Art. 131
 1. Verfahrenspflichten
 1.1. Aufgaben der Steuerbehörden
 
-Die Steuerbehörden haben zusammen mit dem Steuerpflichtigen die für
-eine vollständige und richtige Besteuerung massgebenden tatsächlichen
-und rechtlichen Verhältnisse festzustellen.
+Die Steuerbehörden haben zusammen mit dem Steuerpflichtigen die für eine vollständige und richtige Besteuerung massgebenden tatsächlichen und
+rechtlichen Verhältnisse festzustellen.
 1
 
 Sie können Sachverständige beiziehen, Augenscheine durchführen und
@@ -4297,7 +4315,8 @@ Die Einsprache soll einen Antrag und eine Begründung enthalten; entspricht die 
 will, sind in der Einsprache anzugeben.
 2
 
-Richtet sich die Einsprache gegen eine einlässlich begründete Veranlagungsverfügung, so kann sie mit Zustimmung des Einsprechers und der übrigen Antragsteller als Beschwerde an die kantonale Steuerkommission weitergeleitet werden.
+Richtet sich die Einsprache gegen eine einlässlich begründete Veranlagungsverfügung, so kann sie mit Zustimmung des Einsprechers und der übrigen Antragsteller als Beschwerde an die steuerrechtliche Abteilung des
+Kantonsgerichts weitergeleitet werden. *
 3
 
 Art. 140
@@ -4484,184 +4503,42 @@ Bezug der Erbschafts- und Schenkungssteuer.
 1.6.6 Rekursverfahren
 Art. 150
 
-Vor der kantonalen Steuerrekurskommission:
-1. Voraussetzungen *
+Vor der steuerrechtlichen Abteilung des Kantonsgerichts
+1. Beschwerderecht *
 
 Gegen den Einspracheentscheid der Veranlagungsbehörde kann der Steuerpflichtige innert 30 Tagen, von der Zustellung an gerechnet, Rekurs an die
-kantonale Steuerrekurskommission erheben.
+steuerrechtliche Abteilung des Kantonsgerichts erheben. *
 1
 
-Die kantonale Steuerrekurskommission entscheidet als unmittelbare Vorinstanz des Bundesgerichts. *
+Die steuerrechtliche Abteilung des Kantonsgerichts entscheidet als Vorinstanz des Bundesgerichts. *
 2
 
-Art. 150a * 2. Voraussetzungen
-Der Rekurs ist innert 30 Tagen, von der Eröffnung des Einspracheentscheides an gerechnet, einzureichen. Artikel 140 ist sinngemäss anwendbar.
-1
-
-Die Rekursschrift ist in dreifacher Ausfertigung unter Beilage der angefochtenen Verfügung einzureichen. Sie hat eine gedrängte Darstellung des
-Sachverhaltes und der Begründung, sowie die Rechtsbegehren und die Bezeichnung der Beweismittel zu enthalten. Beweisurkunden sind beizulegen
-oder genau zu bezeichnen.
-2
-
-Mit dem Rekurs können alle Mängel des angefochtenen Entscheides und
-des vorangegangenen Verfahrens gerügt werden.
+Soweit das vorliegende Gesetz nichts anderes bestimmt, richten sich die
+Organisation und Tätigkeit dieser Abteilung, das Verfahren sowie die Kosten
+und Entschädigungen nach dem Gesetz über das Verwaltungsverfahren und
+die Verwaltungsrechtspflege, dem Gesetz über die Rechtspflege und dem
+Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichtsoder Verwaltungsbehörden. *
 3
 
+Art. 150a * …
+Art. 151 * …
+Art. 151a * …
 87
 
 642.1
-Art. 151 * 3. Zulassungs- und Vernehmlassungsverfahren
-Die kantonale Steuerrekurskommission prüft die Zulässigkeit von Amtes
-wegen. Genügt die Rekursschrift den formellen Voraussetzungen nicht, so
-ist dem Rekurrenten unter Androhung des Nichteintretens eine angemessene Frist zur Verbesserung anzusetzen.
-1
-
-Sofern sich der Rekurs nicht offensichtlich als unzulässig erweist, wird die
-Rekursschrift der Vorinstanz zur Stellungnahme und Übermittlung der Steuerakten zugestellt. Den Parteien steht das Replikrecht zu.
-2
-
-Art. 151a * 4. Untersuchung
-Die kantonale Steuerrekurskommission ist an die Begehren der Parteien
-nicht gebunden. Sie hat eine umfassende Überprüfungsbefugnis in tatsächlicher und rechtlicher Hinsicht und kann nach Anhören des Rekurrenten die
-Verfügung auch zu seinem Nachteil abändern.
-1
-
-Sie ordnet im Instruktionsverfahren von Amtes wegen alle Untersuchungsmassnahmen an, insbesondere den Beizug von Akten, die Einvernahme von
-Parteien und Zeugen, die Durchführung von Expertisen, sowie die Vornahme von Augenscheinen.
-2
-
-Für die Einvernahme von Auskunftspersonen und Zeugen sind die Bestimmungen von Artikel 18a des Gesetzes über das Verwaltungsverfahren und
-die Verwaltungsrechtspflege sinngemäss anwendbar.
-3
-
-Werden Augenscheine vorgenommen, so sind der Steuerpflichtige, sein
-Rechtsnachfolger, sein Mieter oder alle anderen Personen mit Besitzesrecht
-verpflichtet, der kantonalen Kommission den Zutritt zu Grundstücken, Gebäuden und Räumen zu gestatten, soweit dies für die Beurteilung des Rekurses notwendig ist.
-4
-
-Erscheint der Steuerpflichtige zu einer Einvernahme oder zu einem Augenschein nicht, legt er einverlangte Beweismittel nicht vor oder widersetzt er
-sich sonst irgendwie der Durchführung einer Untersuchungsmassnahme, so
-kann ohne weitere Vorkehren aufgrund der Akten entschieden werden.
-5
-
-Art. 151b * 5. Beratung
-Die Beratungen der kantonalen Steuerrekurskommission sind nicht parteiöffentlich.
-1
-
-88
-
-642.1
-Art. 152 * 6. Entscheid
-a) Allgemeines
-Fehlt es im Zeitpunkt der Urteilsfällung an einer Prozessvoraussetzung, so
-wird der Rekurs ohne materielle Prüfung durch einen Nichteintretensentscheid erledigt.
-1
-
-Wird ein Rekurs zurückgezogen oder gegenstandslos, bevor ein Entscheid
-gefällt wurde, so wird er durch einen Abschreibungsentscheid erledigt. Einem Rückzug wird nicht stattgegeben, wenn aufgrund der Akten anzunehmen ist, dass die angefochtene Verfügung unrichtig war. *
-2
-
-Tritt die kantonale Steuerrekurskommission auf die Sache ein, so fällt sie
-selbst einen materiellen Entscheid oder weist die Sache mit verbindlichen
-Erwägungen an die Vorinstanz zur Neubeurteilung zurück.
-3
-
-Der Rekursentscheid ist zu begründen und dem Steuerpflichtigen, sowie
-der Veranlagungsbehörde, der kantonalen Steuerverwaltung sowie den interessierten Gemeinden schriftlich mitzuteilen. Es kann jedoch den Parteien
-auch nur das Judikatum zugestellt werden. Dieses erwächst 30 Tage nach
-Zustellung in Rechtskraft, wenn innert dieser Frist keine der Parteien oder
-interessierten Behörden schriftlich einen ausgefertigten Entscheid mit Motiven und Erwägungen verlangt.
-4
-
-Art. 152a * b) Entscheid in der Plenarsitzung
-Unter Vorbehalt der Artikel 152b und 152c werden die Rekurse durch die
-kantonale Steuerrekurskommission in einer Plenarsitzung beurteilt.
-1
-
-Die Kommission ist beschlussfähig, wenn mindestens fünf Mitglieder anwesend sind.
-2
-
-Art. 152b * c) Präsidialentscheid
-Der Präsident der kantonalen Steuerrekurskommission entscheidet als Einzelrichter:
-1
-
-a)
-b)
-
-über Rekurse, die offensichtlich unzulässig sind;
-über Rekurse, die gegenstandslos oder zurückgezogen wurden
-(Abschreibungsentscheid).
-
-Art. 152c * d) Entscheid der Kammern
-Die kantonale Steuerrekurskommission kann sich für die Beurteilung von
-Rekursen in Kammern mit drei Mitgliedern teilen, wobei die beiden Landessprachen in jeder Kammer vertreten sein müssen.
-1
-
-89
-
-642.1
-Den Vorsitz in den Kammern führen der Präsident oder die Vizepräsidenten der Kommission.
-2
-
-Verlangt ein Mitglied einer Kammer die Beurteilung durch die Kommission
-in einer Plenarsitzung, so wird das Geschäft an diese überwiesen.
-3
-
-Entscheide, die eine neue Rechtsprechung oder eine Änderung der Rechtsprechung bewirken, müssen in jedem Fall von der Kommission in einer Plenarsitzung gefällt werden.
-4
-
-Art. 153
-
-7. Kosten
-
-Die Verfahrenskosten vor der kantonalen Steuerrekurskommission umfassen in der Regel die Entscheidgebühr, die Auslagen der Kanzlei sowie die
-anderen für die Instruktion erforderlichen Auslagen (Expertenhonorare, Zeugengelder usw.). *
-1
-
-Die Entscheidgebühr beträgt je nach dem Umfang und der Schwierigkeit
-der Sache 50 Franken bis 2000 Franken. Sie wird um die Hälfte reduziert,
-wenn auf die Zustellung eines ausgefertigten Entscheids verzichtet wird (Art.
-152 Abs. 4). Die Entschädigung der Zeugen und der Auskunftspersonen
-wird gemäss dem Kosten- und Entschädigungstarif in Verwaltungssachen
-festgesetzt. *
-2
-
-Die Kosten des Verfahrens werden der unterliegenden Partei auferlegt;
-wird die Beschwerde teilweise geschützt, so sind sie verhältnismässig aufzuteilen. Wenn besondere Verhältnisse es rechtfertigen, kann von einer
-Kostenauflage abgesehen werden. *
-3
-
-Dem obsiegenden Beschwerdeführer sind die Kosten ganz oder teilweise
-aufzuerlegen wenn er bei pflichtgemässen Verhalten schon im Veranlagungs- oder Einspracheverfahren zu seinem Recht gekommen wäre oder
-wenn er die Untersuchung der kantonalen Steuerrekurskommission durch
-trölerisches Verhalten erschwert hat. *
-4
-
-Ausser den Fällen, für die Artikel 88, Absatz 5 VVRG anwendbar ist,
-gewährt die Rekursbehörde gemäss Artikel 91 VVRG der ganz oder teilweise obsiegenden Partei auf Begehren die Rückerstattung der notwendigen
-Kosten, die ihr entstanden sind (Auslagen). *
-5
-
-Die Beschwerdeinstanz oder ihr Schreiber können vom Rekurrenten einen
-Kostenvorschuss verlangen. Sie setzen ihm hierzu unter Androhung des
-Nichteintretens eine Frist von 30 Tagen. Artikel 140 ist sinngemäss anwendbar. *
-6
-
-90
-
-642.1
+Art. 151b * …
+Art. 152 * …
+Art. 152a * …
+Art. 152b * …
+Art. 152c * …
+Art. 153 * …
 Art. 153a *
 2
 
 Art. 153b * Beschwerde an das Bundesgericht
-Die Entscheide der kantonalen Steuerrekurskommission, die eine in den
-Titeln 2 bis 5 und 6 Kapitel 1 des Bundesgesetzes über die Harmonisierung
-der direkten Steuern der Kantone und der Gemeinden geregelte Materie
-oder den Erlass der kantonalen und kommunalen Einkommens- und
-Gewinnsteuer betreffen, unterliegen gemäss Bundesgerichtsgesetz vom 17.
-Juni 2005 der Beschwerde in öffentlich-rechtlichen Angelegenheiten an das
-Bundesgericht.
 1
+
+…*
 
 Der Steuerpflichtige und die kantonale Steuerverwaltung sind beschwerdebefugt.
 2
@@ -4680,12 +4557,16 @@ werden:
 a)
 b)
 
-c) *
+88
 
 wenn erhebliche Tatsachen oder entscheidende Beweismittel entdeckt
 werden;
 wenn die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder bekannt sein mussten,
 ausser acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze verletzt hat;
+
+642.1
+c) *
+
 wenn ein Verbrechen oder ein Vergehen die Verfügung oder den Entscheid beeinflusst hat.
 
 Die Revision ist ausgeschlossen, wenn der Antragsteller das, was er als
@@ -4699,9 +4580,6 @@ Art. 155
 Das Revisionsbegehren ist innert 90 Tagen nach Entdeckung des Revisionsgrundes, spätestens aber innert zehn Jahren nach Eröffnung der Verfügung oder des Entscheides, zu stellen. *
 1
 
-91
-
-642.1
 Art. 156
 
 1.3. Verfahren und Entscheid
@@ -4734,6 +4612,9 @@ Gegen die Berichtigung oder deren Ablehnung können die gleichen
 Rechtsmittel wie gegen die Verfügung oder Entscheidung ergriffen werden.
 2
 
+89
+
+642.1
 Art. 158
 
 3. Nachsteuern
@@ -4751,9 +4632,6 @@ Bei Selbstanzeige im Sinne der Artikel 203 ff. wird die Nachsteuer ohne
 Zinsen eingefordert. *
 3
 
-92
-
-642.1
 Art. 159
 
 3.2. Verwirkung
@@ -4788,6 +4666,9 @@ oder fortgesetzt werden. *
 Im Übrigen sind die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Beschwerdeverfahren sinngemäss anwendbar. *
 6
 
+90
+
+642.1
 Art. 159a * 3.3. Vereinfachte Nachbesteuerung für Erben
 Alle Erben haben unabhängig voneinander Anspruch auf eine vereinfachte
 Nachbesteuerung der vom Erblasser hinterzogenen Bestandteile von Vermögen und Einkommen, wenn:
@@ -4809,9 +4690,6 @@ Die vereinfachte Nachbesteuerung ist ausgeschlossen, wenn die Erbschaft
 amtlich oder konkursamtlich liquidiert wird.
 3
 
-93
-
-642.1
 Auch der Willensvollstrecker oder der Erbschaftsverwalter kann um eine
 vereinfachte Nachbesteuerung ersuchen.
 4
@@ -4840,6 +4718,9 @@ beschliesst die Anwendungsbestimmungen des ratenweisen Steuerbezuges. *
 Die Festsetzung besonderer Fälligkeitstermine für die Steuer von Steuerpflichtigen, bei denen das Steuerjahr nicht mit dem Kalenderjahr übereinstimmt (Art. 105 Abs. 2), bleibt vorbehalten.
 2
 
+91
+
+642.1
 3
 
 Mit der Zustellung der Veranlagungsverfügung werden fällig: *
@@ -4849,18 +4730,20 @@ b)
 c)
 4
 
+alle übrigen Steuern, die in den Absätzen 1 und 2 nicht vorgesehen
+sind;
+die Nachsteuern;
+die Bussen.
+
 In jedem Fall wird die Steuer fällig:
 
 a)
 b)
 c)
 
-94
+d)
+e)
 
-alle übrigen Steuern, die in den Absätzen 1 und 2 nicht vorgesehen
-sind;
-die Nachsteuern;
-die Bussen.
 an dem Tage, an welchem der Steuerpflichtige, der das Land dauernd
 verlassen will, Anstalten zur Ausreise trifft;
 mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen
@@ -4869,11 +4752,6 @@ im Zeitpunkt, in welchem der ausländische Steuerpflichtige (Art. 3, 4
 und 74) seinen Geschäftsbetrieb oder seine Beteiligung an einem inländischen Geschäftsbetrieb, seine inländische Betriebsstätte, seinen
 inländischen Grundbesitz oder seine durch inländische Grundstücke
 sichergestellten Forderungen aufgibt;
-
-642.1
-d)
-e)
-
 bei der Konkurseröffnung über den Steuerpflichtigen;
 beim Tode des Steuerpflichtigen.
 
@@ -4900,8 +4778,11 @@ Provisorisch bezogene Steuern werden auf die gemäss definitiver Veranlagung ges
 
 4
 
+92
+
 …*
 
+642.1
 Art. 163
 
 2.2. Zahlung
@@ -4926,9 +4807,6 @@ der Fälligkeit nicht entrichtet, so sind sie vom Ablauf dieser Frist an zu den
 vom Staatsrat festzusetzenden Bedingungen verzinslich. Dem Steuerpflichtigen wird, ausgenommen beim ratenweisen Bezug, nach Ablauf der Zahlungsfrist eine Mahnung zugestellt. *
 1
 
-95
-
-642.1
 Ist bei Eintritt der Fälligkeit aus Gründen, die der Zahlungspflichtige nicht
 zu vertreten hat, eine Steuerrechnung noch nicht zugestellt, so beginnt die
 Zinspflicht 30 Tage nach deren Zustellung.
@@ -4959,11 +4837,15 @@ Der Staatsrat setzt folgende Zinssätze fest:
 a)
 b)
 c)
-d)
 
 Vergütungszinsen für im Voraus bezahlte Akontozahlungen;
 Verzugszinsen für nicht bezahlte oder zu spät bezahlte Akontozahlungen;
 Rückerstattungszinsen für zuviel fakturierte und bezahlte Beträge;
+93
+
+642.1
+d)
+
 Ausgleichszinsen für Steuern, die beim allgemeinen Fälligkeitstermin
 nicht bezahlt sind. Zinsbeträge unter 500 Franken werden nicht in
 Rechnung gestellt.
@@ -4979,11 +4861,9 @@ Die Bezugsbehörde entscheidet gestützt auf die Untersuchung über die
 Einsprache.
 2
 
-96
-
-642.1
 Der Steuerpflichtige kann gegen den Einspracheentscheid innert 30 Tagen
-von der Zustellung an gerechnet Rekurs an die kantonale Steuerrekurskommission erheben.
+von der Zustellung an gerechnet Rekurs an die steuerrechtliche Abteilung
+des Kantonsgerichts erheben. *
 3
 
 Die Bestimmungen des Veranlagungsverfahrens, Einsprache- und Rekursverfahrens sind analog anwendbar.
@@ -5010,6 +4890,9 @@ Gerichtsurteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibu
 Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
 4
 
+94
+
+642.1
 Art. 166
 
 2.7. Zahlungserleichterungen
@@ -5028,9 +4911,6 @@ Gewährte Zahlungserleichterungen sind zu widerrufen, wenn ihre Voraussetzungen 
 nicht erfüllt werden.
 3
 
-97
-
-642.1
 Art. 166a * 2.8. Gebühren im Bezugsverfahren
 Die kantonale Steuerverwaltung erhebt im Rahmen von Massnahmen im
 Bezugsverfahren eine Verwaltungsgebühr für den Versand einer Mahnung,
@@ -5043,9 +4923,8 @@ Art. 167
 
 3. Erlass der Steuer
 
-Den Steuerpflichtigen, die in Not geraten oder aus anderen Gründen in
-eine Lage versetzt worden sind, in der die Bezahlung der Steuer, eines Zinses oder einer Busse wegen Übertretung für sie zur grossen Härte würde,
-können die geschuldeten Beträge ganz oder teilweise erlassen werden.
+Den Steuerpflichtigen, die in Not geraten oder aus anderen Gründen in eine Lage versetzt worden sind, in der die Bezahlung der Steuer, eines Zinses
+oder einer Busse wegen Übertretung für sie zur grossen Härte würde, können die geschuldeten Beträge ganz oder teilweise erlassen werden.
 1
 
 Das Erlassgesuch ist mit schriftlicher Begründung und unter Beilage der
@@ -5060,8 +4939,12 @@ und fällt hernach ihren Entscheid.
 Gegen den Entscheid kann innert einer Frist von 30 Tagen bei der Behörde, die den Entscheid gefällt hat, Einsprache erhoben werden.
 2
 
+95
+
+642.1
 Gegen den Einspracheentscheid kann der Steuerpflichtige innert 30 Tagen
-ab Zustellung des Einspracheentscheides Rekurs an die kantonale Steuerrekurskommission erheben.
+ab Zustellung des Einspracheentscheides Rekurs an die steuerrechtliche
+Abteilung des Kantonsgerichts erheben. *
 3
 
 Die Bestimmungen des Veranlagungs-, Einsprache- und Rekursverfahrens
@@ -5081,9 +4964,6 @@ als 30 Tage verflossen sind, vom Zeitpunkt der Zahlung an zu dem vom
 Staatsrat festgesetzten Ansatz verzinst.
 2
 
-98
-
-642.1
 Der Rückerstattungsanspruch muss innert acht Jahren nach Ablauf des
 Kalenderjahres, in dem die Zahlung geleistet worden ist, bei der zuständigen
 Steuerbehörde geltend gemacht werden. Weist diese den Antrag ab, so stehen dem Betroffenen die gleichen Rechtsmittel zu wie gegen eine Veranlagungsverfügung. Der Anspruch erlischt zehn Jahre nach Ablauf des Zahlungsjahres. *
@@ -5101,9 +4981,12 @@ geschieden, so erfolgt die Rückerstattung von Beträgen, die ihnen gemeinsam in
 a)
 b)
 
+96
+
 mit Raten, provisorischen oder endgültigen Steuerrechnungen zuhanden beider Ehegatten, oder
 je zur Hälfte mit Raten, provisorischen oder endgültigen Steuerrechnungen zuhanden jedes Ehegatten.
 
+642.1
 Art. 169
 
 5. Steuersicherung
@@ -5120,16 +5003,13 @@ Die Sicherstellung ist in Geld, durch Hinterlegung sicherer, marktgängiger
 Wertschriften oder durch Bankbürgschaft zu leisten.
 2
 
-Die Sicherstellungsverfügung wird dem Steuerpflichtigen schriftlich eröffnet. Sie kann durch Rekurs an die kantonale Steuerrekurskommission angefochten werden.
+Die Sicherstellungsverfügung wird dem Steuerpflichtigen schriftlich eröffnet. Sie kann durch Rekurs an die steuerrechtliche Abteilung des Kantonsgerichts angefochten werden. *
 3
 
 4
 
 Der Rekurs hemmt die Vollstreckung der Sicherstellungsverfügung nicht.
 
-99
-
-642.1
 Wird der gegen eine Sicherstellungsverfügung angehobene Rekurs gutgeheissen, so fällt die gestützt auf die Sicherstellungsverfügung eingeleitete
 Betreibung dahin.
 5
@@ -5162,6 +5042,9 @@ Wird binnen zehn Tagen seit der Aufforderung kein Einspruch erhoben, so
 ist dem Löschungsbegehren Folge zu geben.
 3
 
+97
+
+642.1
 Wird Einspruch erhoben, so darf die Löschung nicht vollzogen werden. Der
 Einspruch ist zurückzuziehen, sobald die Steuer bezahlt oder sichergestellt
 oder sobald durch rechtskräftigen Entscheid der zuständigen Behörde festgestellt worden ist, dass der bestrittene Steueranspruch nicht zu Recht besteht. Verweigert die Verwaltung den Rückzug des Einspruchs, so kann hiegegen Rekurs erhoben werden.
@@ -5177,9 +5060,6 @@ Steu-erpflichtige haftet für die Bezahlung der auf dieses Grundstück entfallen
 Eigentümer.
 1
 
-100
-
-642.1
 Wurden die Handänderungen nicht gemacht, kann der Verkäufer vom Käufer die unverzügliche Vornahme derselben und die Zurückzahlung der ungerechtfertigt entrichteten Steuern verlangen. Die gegen den fehlbaren Notar
 oder Registerhalter zu treffenden Strafmassnahmen bleiben vorbehalten.
 2
@@ -5214,10 +5094,12 @@ Das gesetzliche Grundpfandrecht erlischt, wenn die Eintragung im Grundbuch nicht
 
 a)
 b)
+98
 
 innert vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung;
 spätestens innert zwei Jahren seit der Entstehung der Forderung.
 
+642.1
 Im Grundpfandsteuerverfahren verfügt der gegenwärtige Eigentümer des
 Grundstücks über die gleichen Rechtsmittel wie der Steuerpflichtige im ordentlichen Veranlagungsverfahren. *
 4
@@ -5233,16 +5115,13 @@ Art. 175
 Die Einwohnergemeinden erheben nach diesem Gesetze:
 
 a)
-
-eine Kopfsteuer;
-101
-
-642.1
 b)
 c)
+
 d)
 e)
 
+eine Kopfsteuer;
 eine Steuer auf das Einkommen und eine Steuer auf das Vermögen
 der natürlichen Personen und der Anlagefonds;
 eine Steuer auf den Gewinn und eine Steuer auf das Kapital der juristischen Personen sowie allenfalls eine Mindeststeuer von diesen Steuerpflichtigen;
@@ -5274,10 +5153,15 @@ Wohnsitz in der Gemeinde hat, eine der Wohndauer entsprechende Kopfsteuer von 12
 Von der Kopfsteuer sind befreit:
 
 a)
+
+die verheirateten Frauen, deren Ehe nicht getrennt ist;
+
+99
+
+642.1
 b)
 c)
 
-die verheirateten Frauen, deren Ehe nicht getrennt ist;
 Personen, die zu Lasten anderer fallen;
 die mündigen Lehrlinge und Studenten sowie andere Personen, die
 weder über persönliches Einkommen noch Vermögen verfügen.
@@ -5316,15 +5200,6 @@ Steuerbetrag Franken
 4.4
 
 880
-
-102
-
-642.1
-Klassen
-
-Ansatz in Prozent
-
-Steuerbetrag Franken
 
 20'100 bis 30'000
 
@@ -5434,9 +5309,18 @@ Steuerbetrag Franken
 
 20'000
 
+100
+
+642.1
+Klassen
+
+Ansatz in Prozent
+
 200'100 und mehr
 
 10.0
+
+Steuerbetrag Franken
 
 Von Franken 5000 bis und mit Franken 200'000 wird der Steuersatz durch
 Interpolation berechnet. Beträge unter Franken 100 fallen ausser Betracht.
@@ -5444,9 +5328,6 @@ Eine dem Gesetz beigefügte Tabelle bestimmt in Abstufungen von Franken
 100 den Betrag der geschuldeten Steuer. *
 2
 
-103
-
-642.1
 3
 
 Abzüge: *
@@ -5469,6 +5350,9 @@ gewährt an Personen, die in freier Gemeinschaft zusammenleben.
 Die Gemeinden wenden auf die vorstehenden Grundansätze einen Koeffizienten von 1 bis 1.5 an.
 4
 
+101
+
+642.1
 Jedes Mal, wenn der Index der Konsumentenpreise um 3 Prozent steigt,
 werden die untenstehenden Steueransätze automatisch auf um 3 Prozent höhere Einkommen anwendbar. Die Änderung von 3 Prozent wird basierend auf den letzten angepassten Steuersätzen berechnet. Massgebend
 ist der Stand des Indexes am dem Beginn der Einschätzungsperiode vorangehenden 30. Juni. Die Veränderung des Indexes, die früher nicht berücksichtigt wurde, wird ebenfalls in Betracht gezogen. Eine Anpassung ist ausgeschlossen, wenn die Teuerung negativ ist. Die Anpassung, die nach einer
@@ -5482,9 +5366,6 @@ Die Urversammlung kann zu Beginn eines jeden Jahres die nachträgliche
 Ausmerzung der kalten Progression, die bisher nicht korrigiert wurde, beschliessen. *
 6
 
-104
-
-642.1
 Art. 179
 
 4. Ansatz der Vermögenssteuer
@@ -5515,9 +5396,14 @@ ratenweise gemäss folgenden Ansätzen erhoben:
 1
 
 a)
-b)
+
+102
 
 2,75 Prozent für die ersten 250'000 Franken;
+
+642.1
+b)
+
 6,75 Prozent ab 250'001 Franken.
 
 Die Steuer kann jedoch vor den in den Artikeln 88b, 88e und T2-1 vorgesehenen Abzügen nicht weniger als 2,75 Prozent betragen.
@@ -5539,9 +5425,6 @@ Für Nichtwohnsässige wird eine Minimal-Grundstücksteuer von Franken 25
 erhoben. *
 2
 
-105
-
-642.1
 Art. 182
 
 7. Hundesteuer
@@ -5570,6 +5453,9 @@ Die Gemeindesteuerregister können von den Steuerpflichtigen der
 Gemeinde während der Auflage der Gemeinderechnungen eingesehen werden.
 1
 
+103
+
+642.1
 Der Steuerpflichtige, der ausserhalb dieser Periode Einsicht in das Steuerregister nehmen will, hat dafür einen triftigen Grund nachzuweisen und beim
 Gemeinderat ein schriftliches Gesuch zu stellen.
 2
@@ -5578,7 +5464,8 @@ Wird das Gesuch abgewiesen, so bleibt die Beschwerde an den Staatsrat
 vorbehalten. *
 3
 
-Der Entscheid des Staatsrates kann beim Verwaltungsgericht mit Beschwerde angefochten werden. *
+Der Entscheid des Staatsrates kann bei der steuerrechtlichen Abteilung
+des Kantonsgerichts mit Beschwerde angefochten werden. *
 4
 
 2.2 Die interkommunale Steueraufteilung
@@ -5597,9 +5484,6 @@ Für juristische Personen gelten, unter Vorbehalt von Artikel 185 Absatz 2
 und 186 ausschliesslich diese Regeln.
 2
 
-106
-
-642.1
 Art. 185
 
 2. Besondere Regelungen
@@ -5622,9 +5506,14 @@ von den in diesem Gesetz vorgesehenen Verteilungsgrundsätzen abweichen: *
 1
 
 a)
-b)
+
+104
 
 um die Eröffnung von Industriebetrieben, Wasserkraftwerken und touristischen Anlagen zu erleichtern;
+
+642.1
+b)
+
 im Rahmen von interkommunalen Gewerbe-, Industrie oder Geschäftszonen.
 
 Bei Zwistigkeiten betreffend den Beitritt zu einem solchen Abkommen oder
@@ -5650,9 +5539,6 @@ Besteht die Steuerpflicht im Kanton kraft persönlicher Zugehörigkeit, werden V
 Grundstücke befinden, mit 2.5 Promille des Steuerwerts dieser Grundstücke. *
 1
 
-107
-
-642.1
 Maklerprovisionen und ähnliche Entschädigungen, die Franken 5000 übersteigen, sind jedoch unter Abzug eines angemessenen Spesenanteils und
 eines Vorausanteils am Ort des Grundstückes steuerbar, auf welche sich die
 Entschädigung bezieht.
@@ -5669,6 +5555,9 @@ Das kommerzielle oder industrielle Vermögen wird gemäss den in jeder
 Gemeinde lokalisierten Aktiven aufgeteilt.
 5
 
+105
+
+642.1
 Art. 189 * 2.5. Wohnsitzwechsel
 Bei Wechsel des steuerrechtlichen Wohnsitzes innerhalb des Kantons besteht die Steuerpflicht aufgrund persönlicher Zugehörigkeit für die laufende
 Steuerperiode in der Gemeinde, in welcher der Steuerpflichtige am Ende
@@ -5697,9 +5586,6 @@ Steuerbetrag Franken 100 nicht erreicht.
 Der Steueranteil, der nicht aufgeteilt wird, fällt vollständig der Einschätzungs-, Wohn- oder Aufenthaltsgemeinde zu.
 2
 
-108
-
-642.1
 Art. 191
 
 3. Verfahren
@@ -5723,8 +5609,11 @@ Steuerpflichtigen und den beteiligten Gemeinden mit, welche unverzüglich
 eine auf dieser Grundlage berechnete Steuerrechnung zustellen sollen.
 1
 
+106
+
+642.1
 Bei Uneinigkeit steht sowohl den Gemeinden als auch den Steuerpflichtigen das Einsprache- und Beschwerdeverfahren gemäss Artikeln 139 bis 142
-und 150 bis 153a offen. *
+und 150 bis 153b offen. *
 2
 
 2.3 Der Steuerbezug
@@ -5751,9 +5640,6 @@ Die Gemeindebehörde ist zuständig, um Zahlungsaufschub zu gewähren.
 Im übrigen sind die Bestimmungen von Artikel 167 sinngemäss anwendbar.
 2
 
-109
-
-642.1
 3 Interkommunaler Finanzausgleich
 Art. 195 * …
 Art. 196 * …
@@ -5761,6 +5647,10 @@ Art. 197 * …
 Art. 198 * …
 Art. 199 * …
 Art. 200 * …
+
+107
+
+642.1
 Art. 201 * …
 
 4 Steuerstrafrecht
@@ -5790,9 +5680,6 @@ Wird eine amtliche Anordnung, wegen deren Missachtung eine Busse verhängt worde
 darf pro Steuerperiode Franken 10'000 nicht übersteigen.
 3
 
-110
-
-642.1
 Eine Busse bis zu höchstens Franken 1000 kann gegen Gemeinden oder
 Gemeindeorgane ausgesprochen werden, welche die ihnen durch dieses
 Gesetz und die dazu gehörigen Ausführungsreglemente auferlegten Verpflichtungen nicht oder nur mangelhaft erfüllen.
@@ -5811,6 +5698,9 @@ Quelle verpflichtet ist und diesen schuldhaft nicht oder nicht vollständig vorn
 wer in seiner Eigenschaft als Erbe, als Vertreter von Erben oder von Dritten
 Erbgüter, deren Vorhandensein er anzugeben hat, verheimlicht oder hinterzieht mit der Absicht, sie der Besteuerung zu entziehen; wer absichtlich eine
 unrechtmässige Rückerstattung oder einen ungerechtfertigten Erlass erwirkt;
+108
+
+642.1
 wird mit Busse bestraft. *
 Die Busse beträgt in der Regel das Einfache der hinterzogenen Steuer. Sie
 kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem
@@ -5843,9 +5733,6 @@ Wer vorsätzlich eine Steuerhinterziehung im Sinne von Artikel 203 zu begehen ve
 Die Busse beträgt zwei Drittel der Busse, die bei einer vollendeten Steuerhinterziehung festzusetzen wäre.
 2
 
-111
-
-642.1
 Art. 205
 
 c) Anstiftung, Hilfeleistung, Mitwirkung
@@ -5864,6 +5751,9 @@ gemäss Artikel 203 Absatz 3 Buchstaben a und b erfüllt, wird von einer
 Strafverfolgung abgesehen und die Solidarhaftung entfällt. *
 3
 
+109
+
+642.1
 Art. 205a * Verheimlichung oder Beiseiteschaffung von Nachlasswerten im
 Inventarverfahren
 Wer als Erbe, Erbenvertreter, Testamentsvollstrecker oder Dritter Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet ist,
@@ -5899,9 +5789,6 @@ Werden mit Wirkung für eine juristische Person Verfahrenspflichten verletzt, St
 juristische Person gebüsst. *
 1
 
-112
-
-642.1
 Werden im Geschäftsbereich einer juristischen Person Teilnahmehandlungen (Anstiftung, Gehilfenschaft, Mitwirkung) an Steuerhinterziehungen Dritter begangen, so sind die entsprechenden Strafbestimmungen auf die juristische Person anwendbar. *
 2
 
@@ -5913,6 +5800,9 @@ Bei Körperschaften und Anstalten des ausländischen Rechts und bei ausländisch
 Absätze 13 sinngemäss. *
 4
 
+110
+
+642.1
 Art. 206a * Selbstanzeige einer juristischen Person
 Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäftsbetrieb begangene Steuerhinterziehung selbst an, wird von einer
 Strafverfolgung abgesehen (straflose Selbstanzeige), wenn:
@@ -5932,6 +5822,7 @@ Die straflose Selbstanzeige kann auch eingereicht werden:
 
 a)
 b)
+
 c)
 
 nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
@@ -5947,9 +5838,6 @@ Zeigt ein ausgeschiedenes Organmitglied oder ein ausgeschiedener Vertreter der j
 und ist die Steuerhinterziehung keiner Steuerbehörde bekannt, wird von einer Strafverfolgung der juristischen Person sowie sämtlicher ausgeschiedener und aktueller Organe oder Vertreter abgesehen. Ihre Solidarhaftung entfällt.
 4
 
-113
-
-642.1
 Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen gemäss Absatz 1 auf einen Fünftel der hinterzogenen Steuer ermässigt.
 5
 
@@ -5965,7 +5853,9 @@ Beim Tod einer steuerpflichtigen Person wird keine Busse erhoben. *
 2
 
 …*
+111
 
+642.1
 Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter
 Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren gebüsst. Vorbehalten bleibt Artikel 205. Die Mitunterzeichnung der Steuererklärung stellt für sich allein keine Widerhandlung nach Artikel 205 dar. *
 3
@@ -5995,16 +5885,13 @@ Gegen Bussenverfügungen kann bei der Behörde eingesprochen werden,
 welche die Verfügung erlassen hat. *
 3
 
-Der Einspracheentscheid unterliegt der Beschwerde an die kantonale Steuerrekurskommission. *
+Der Einspracheentscheid unterliegt der Beschwerde an die steuerrechtliche Abteilung des Kantonsgerichts. *
 4
 
 Die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und
 das Rekursverfahren gelten sinngemäss. *
 5
 
-114
-
-642.1
 Art. 209
 
 b) Bei Steuerhinterziehung
@@ -6020,6 +5907,9 @@ Beweismittel aus einem Nachsteuerverfahren dürfen in einem Strafverfahren wegen
 1 noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden. *
 2
 
+112
+
+642.1
 Die Kosten besonderer Untersuchungsmassnahmen (Buchprüfung, Gutachten Sachverständiger usw.) sind in der Regel demjenigen aufzuerlegen,
 der wegen Hinterziehung bestraft wird; sie können ihm auch bei Einstellung
 der Untersuchung auferlegt werden, wenn er die Strafverfolgung durch
@@ -6035,11 +5925,9 @@ dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten ve
 
 a) * …
 b) * …
-Die Strafverfolgung wegen vollendeter Steuerhinterziehung
+Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt
 10 Jahre nach Ablauf: *
 2
-
-verjährt
 
 a) * der Steuerperiode, für welche die steuerpflichtige Person nicht oder
 unvollständig veranlagt wurde oder der Steuerabzug an der Quelle
@@ -6052,9 +5940,6 @@ Die Verjährung tritt nicht mehr ein, wenn die zuständige kantonale Behörde
 hat. *
 3
 
-115
-
-642.1
 Art. 211
 
 1.7. Bezug und Verjährung der Bussen und Kosten
@@ -6067,6 +5952,9 @@ Im Übrigen finden beim Bezug der wegen Übertretungen ausgestellten
 Bussen und Kosten die Artikel 163 Absatz 1, 170 bis 174 und hinsichtlich ihrer Verjährung Artikel 130 sinngemäss Anwendung.
 2
 
+113
+
+642.1
 Art. 212
 
 2. Steuervergehen
@@ -6105,9 +5993,6 @@ Liegt eine straflose Selbstanzeige wegen Veruntreuung von Quellensteuern vor, wi
 3 und 206a Absätze 3 und 4 anwendbar. *
 2
 
-116
-
-642.1
 Art. 214
 
 2.3. Verfahren
@@ -6125,6 +6010,9 @@ nach den Artikeln 78 bis 81 des Bundesgerichtsgesetzes vom 17. Juni 2005
 erhoben werden. *
 3
 
+114
+
+642.1
 Art. 214a * Verjährung der Strafverfolgung *
 Die Strafverfolgung der Steuervergehen verjährt 15 Jahre, nachdem der
 Täter die letzte strafbare Tätigkeit ausgeführt hat. *
@@ -6158,9 +6046,6 @@ Art. 216
 Die Aufsicht über die Anwendung dieses Gesetzes wird vom Finanzdepartement ausgeübt.
 1
 
-117
-
-642.1
 Die kantonale Steuerverwaltung sorgt für die einheitliche Anwendung der
 Vorschriften des vorliegenden Gesetzes im Kanton. Sie erlässt die für die
 richtige und einheitliche Veranlagung und den Bezug der Steuern erforderlichen Bestimmungen. Sie erstellt die Steuererklärungsformulare und setzt
@@ -6172,6 +6057,9 @@ Die akkreditierten kommunalen Steuerverwaltungen arbeiten gegen Entschädigung u
 Verband Walliser Gemeinden ausgearbeitetes und vom Staatsrat genehmigtes Pflichtenheft bei den Einschätzungsarbeiten mit. *
 3
 
+115
+
+642.1
 Art. 217
 
 1.2. Aufsicht
@@ -6180,6 +6068,7 @@ Die kantonale Steuerverwaltung ist in Ausübung ihres Aufsichtsrechtes insbesond
 1
 
 a)
+
 b)
 c)
 d)
@@ -6206,9 +6095,6 @@ Vertreter der kantonalen Steuerverwaltung, der den Vorsitz hat, und zwei
 Vertretern der betroffenen Gemeinde zusammen.
 2
 
-118
-
-642.1
 Die Einsprachebehörde für die Einkommens-, Vermögens- und Grundstückssteuer ist die kantonale Steuerkommission für die natürlichen Personen. Diese Kommission setzt sich aus einem Vertreter der kantonalen Steuerverwaltung, der den Vorsitz hat, aus zwei Mitgliedern und zwei Stellvertretern, welche vom Staatsrat für 4 Jahre ernannt werden, zusammen.
 Im Fall der zeitweisen Abwesenheit eines Mitglieds können die Kommissionen weiter amten. Sie können Experten beziehen. *
 Für juristische Personen: Die Veranlagungs- und Einsprachebehörde ist
@@ -6220,6 +6106,10 @@ Staatsrat für vier Jahre ernannt werden.
 
 Der Vorsteher des Finanzdepartementes kann den Sitzungen mit beratender
 Stimme beiwohnen.
+
+116
+
+642.1
 Die Kommission kann sich von Experten verbeiständen lassen. Sie hört die
 Gemeinden an, die dies verlangen. *
 Für die Grundstückgewinnsteuer, Erbschafts- und Schenkungssteuer,
@@ -6250,17 +6140,12 @@ Gemeindeverwaltungen.
 Erlassbehörde:
 
 a)
-
-Für die unter Ziffer 1 Buchstabe a erwähnten Steuern: der Vorsteher
-des Finanzdepartementes;
-
-119
-
-642.1
 b)
 
 3
 
+Für die unter Ziffer 1 Buchstabe a erwähnten Steuern: der Vorsteher
+des Finanzdepartementes;
 Für die unter Ziffer 1 Buchstabe b erwähnten Steuern: der Gemeinderat. Für Erlasse, die Franken 500 übersteigen, ist die Bewilligung des
 Finanzdepartementes erforderlich.
 
@@ -6284,48 +6169,40 @@ Steuerverwaltung.
 Für den Finanzausgleich zuständige Behörde: das kantonale Finanzinspektorat.
 5
 
+117
+
+642.1
 6
 
 …*
 
-Art. 219a * b) Kantonale Steuerrekurskommission
-Eine kantonale Steuerrekurskommission entscheidet als verwaltungsunabhängige Justizbehörde und unmittelbare Vorinstanz des Bundesgerichts
-über alle Rekurse gegen die Einspracheentscheide der in Artikel 218 erwähnten Veranlagungsbehörden, gegen die Einspracheentscheide der in Artikel 219 Absätze 1, 2, 3 und 4 bezeichneten Bezugs-, Erlass- und Strafbehörden und gegen Entscheide betreffend die Rückforderung bezahlter Steuern (Art. 168) und die interkommunale Steueraufteilung (Art. 184 ff.). *
+Art. 219a * b) Steuerrechtliche Abteilung des Kantonsgerichts (Überschrift
+geändert) *
+Die Einspracheentscheide der in Artikel 218 genannten Veranlagungsbehörden, die Einspracheentscheide der in Artikel 219 Absätze 1, 2, 3 und 4
+bezeichneten Bezugs-, Erlass und Strafbehörden und die Entscheide betreffend die Rückforderung bezahlter Steuern (Art. 168) und die interkommunale
+Steueraufteilung (Art. 184 ff.) können gemäss Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) mit Beschwerde bei der
+steuerrechtlichen Abteilung des Kantonsgerichts angefochten werden. *
 1
 
 2
 
-Sie setzt sich zusammen aus:
+…*
 
-a)
-b)
-c)
-d)
-
-einem Präsidenten;
-je einem Vizepräsidenten beider Landessprachen;
-vier weiteren Mitgliedern; und
-sieben Ersatzmitgliedern.
-
-Die Mitglieder der Kommission werden vom Grossen Rat für eine Periode
-von vier Jahren gewählt, die jeweils am 1. September nach der Wahl des
-Grossen Rates und des Staatsrates beginnt. Der Grosse Rat wählt ebenfalls
-den Präsidenten und die Vizepräsidenten. Er achtet auf eine angemessene
-Vertretung der verschiedenen Landesteile.
 3
 
-Die Kommission wird von einem Schreiber und von Kanzleipersonal verbeiständet, die vom Staatsrat ernannt werden.
+…*
+
 4
 
-120
+…*
 
-642.1
 5
 
-Der Staatsrat setzt die Entschädigung der Kommissionsmitglieder fest.
+…*
 
-Die Kommission erlässt ein Reglement über ihre Organisation und ihre Tätigkeit.
 6
+
+…*
 
 Art. 220
 
@@ -6353,6 +6230,9 @@ zu Beginn der Verwaltungsperiode ernannt wird. Es wird ihm ein Stellvertreter be
 Die Registerhalter und deren Stellvertreter werden vom Staatsrat nach Anhören des Gemeinderates ernannt.
 2
 
+118
+
+642.1
 Der Staat und die Gemeinde sind Dritten gegenüber solidarisch und unter
 sich zu gleichen Teilen für den Schaden haftbar, der absichtlich oder fahrlässig in der Führung der Katasterbücher verursacht wird. Der Rückgriff gegen
 den fehlbaren Beamten bleibt vorbehalten.
@@ -6373,14 +6253,11 @@ Sie haben sich auch in Ausstand zu begeben, wenn zwischen ihnen und
 dem Steuerpflichtigen ein Interessen-, Abhängigkeits- oder Konkurrenzverhältnis besteht.
 2
 
-121
-
-642.1
 Im letzteren Falle kann der Steuerpflichtige den Ausstand selbst verlangen.
 Im Streitfalle entscheidet der Vorsteher des Finanzdepartementes unter Vorbehalt der Beschwerde an den Staatsrat. *
 3
 
-Der Entscheid des Staatsrates kann mit Beschwerde beim Verwaltungsgericht angefochten werden. *
+Der Entscheid des Staatsrates kann mit Beschwerde bei der steuerrechtlichen Abteilung des Kantonsgerichts angefochten werden. *
 4
 
 Die Beschwerdeverfahren richten sich nach den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege. *
@@ -6407,9 +6284,14 @@ a) Allgemeines
 Jede Gemeinde hat folgende Register zu führen:
 
 a)
-b)
 
 das Grundstückregister, in dem alle auf dem Gebiet der Gemeinde gelegenen Grundstücke unter Angabe der Eigentümer und der Katasterschatzungen eingetragen sind;
+
+119
+
+642.1
+b)
+
 das Steuerregister mit dem Verzeichnis der Steuerpflichtigen, die ihren
 Hauptsteuerwohnsitz in der Gemeinde haben, sowie dem Summarbestand ihres steuerbaren Vermögens und Einkommens.
 
@@ -6431,9 +6313,6 @@ alljährlich auf den 31. Dezember zu erfolgen und für das bewegliche Vermögen 
 Die Handänderungen von Grundstücken werden von den Notaren und Registerhaltern nach den besonderen, diesbezüglichen Vorschriften verlangt.
 3
 
-122
-
-642.1
 6 Verschiedene Bestimmungen
 Art. 226
 
@@ -6451,6 +6330,9 @@ Regel eine Polizeigebühr. Sie kann in dem Masse den Charakter einer Nutzungsgeb
 eines öffentlichen Dienstes gleichkommt.
 2
 
+120
+
+642.1
 Art. 227
 
 2. Beitrag für Mehrwerte
@@ -6476,10 +6358,6 @@ geschuldeten Steuern auf diese Grundstücke vorangeht.
 3
 
 Art. 228 * …
-
-123
-
-642.1
 Art. 229
 
 4. Besonderer Beamter
@@ -6498,6 +6376,10 @@ befundene Sicherheiten zu leisten.
 
 Art. 230 * …
 Art. 231 * …
+
+121
+
+642.1
 Art. 232
 1
 
@@ -6528,9 +6410,6 @@ vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses
 bleiben nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes nicht entgegenstehen.
 1
 
-124
-
-642.1
 Art. 236
 
 11. Sozialabzüge und Steuerfuss
@@ -6545,6 +6424,9 @@ Die bei früheren Indexierungen nicht berücksichtigten Restbeträge werden
 in die Berechnung miteinbezogen. *
 2
 
+122
+
+642.1
 Art. 237
 
 b) Steuerfuss
@@ -6580,15 +6462,15 @@ Der Staatsrat erhebt für jeden Entscheid betreffend Steuerbefreiung eine
 Siegelgebühr von 100 Franken bis 10'000 Franken. *
 4
 
-125
-
-642.1
 Um die Forschung und die Entwicklung zu fördern, können innovative Unternehmen, insbesondere aus dem Umfeld von im Kanton Wallis ansässigen
 Hochschulen, im ersten Jahr, in dem sie einen steuerbaren Gewinn erzielen,
 sowie in den 4 folgenden Jahren, jedoch höchstens innerhalb von 10 Jahren
 nach ihrer Gründung, vollumfänglich von der Steuerpflicht befreit werden. *
 5
 
+123
+
+642.1
 7 Übergangs- und Aufhebungsbestimmungen
 Art. 239
 
@@ -6622,9 +6504,6 @@ Liquidation und Löschung der Immobiliengesellschaft müssen spätestens
 bis zum 31. Dezember 2003 vorgenommen werden. *
 3
 
-126
-
-642.1
 Erwirbt der Aktionär einer Mieter-Aktiengesellschaft durch Hingabe seiner
 Beteiligungsrechte das Stockwerkeigentum an jenen Gebäudeteilen, deren
 Nutzungsrecht die hingegebenen Beteiligungsrechte vermittelt haben, reduziert sich die Steuer auf dem Kapitalgewinn der Gesellschaft um 75 Prozent,
@@ -6633,6 +6512,9 @@ bis zum 31. Dezember 2003 im Grundbuch eingetragen werden. Unter diesen Vorausse
 dem Aktionär zufliesst, im gleichen Verhältnis gekürzt. *
 4
 
+124
+
+642.1
 Wird die Liegenschaft innert zwei Jahren nach Übertragung auf den Aktionär wieder veräussert, ist die gemäss Absatz 2 zugestandene Kürzung in
 Anwendung von Artikel 158 nachzubesteuern. *
 5
@@ -6651,18 +6533,13 @@ des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten.
 Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung
 von mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, die vor dem 1. Januar 2000 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, so wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn
 gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin
-zum Bestand der vor dem 1. Januar 2000 gehaltenen Beteiligungen. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der
-Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve
-ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an
-einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren
-Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der
+zum Bestand der vor dem 1. Januar 2000 gehaltenen Beteiligungen. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist
+steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen
+konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der
 Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinne dieses Artikels besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve
 steuerneutral aufgelöst.
 3
 
-127
-
-642.1
 Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet,
 wird die Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
 4
@@ -6672,6 +6549,9 @@ Auf den 1. Januar 2008 werden die kantonalen Einkommenssteuersätze
 um zehn Prozent geändert. *
 1
 
+125
+
+642.1
 Die kommunale Legislative kann die kommunalen Einkommenssteuersätze
 um zehn Prozent anpassen. *
 2
@@ -6701,14 +6581,14 @@ Bei Beginn der Steuerpflicht in den Jahren 2001 und 2002 wird das Einkommen der 
 erzielten, auf zwölf Monate umgerechneten Einkommen bemessen.
 1
 
-128
-
-642.1
 Art. 241c * Interkantonale Verhältnisse
 Treten im einzelnen Schwierigkeiten im interkantonalen Verhältnis auf, insbesondere zwischen Kantonen mit unterschiedlicher zeitlicher Bemessung,
 wird auf das Bundesrecht verwiesen.
 1
 
+126
+
+642.1
 Art. 241d * Kinderabzug
 Für jedes minderjährige oder in der beruflichen Ausbildung oder im Studium stehende Kind, für dessen Unterhalt der Steuerpflichtige aufkommt, werden höchstens 150 Franken von der Einkommenssteuer für den Kanton in
 Abzug gebracht.
@@ -6742,18 +6622,7 @@ besteuert werden, findet Artikel 11 nach dem bisherigen Wortlaut noch bis
 zum 31. Dezember 2020 Anwendung.
 1
 
-129
-
-642.1
-Art. 241h * Pauschalabzüge der Prämien und Versicherungsbeiträge und
-Sparzinsen
-Die Erhöhung der Pauschalabzüge der Prämien und Versicherungsbeiträge und Sparzinsen von Artikel 29 Absatz 1 Buchstabe g für die Steuerperiode n+2 (2015) bis 7'200 Franken (verheiratete Personen im selben Haushalt) und bis 3'600 Franken (übrige Steuerpflichtige) wird aufgeschoben.
-1
-
-Der Grosse Rat kann jedes Jahr die Umsetzung der dritten Etappe der Abzüge von Artikel 29 Absatz 1 Buchstabe g für den Beginn der nächsten
-Steuerperiode beschliessen.
-2
-
+Art. 241h * …
 Art. 242
 
 2. Widerruf von Bestimmungen
@@ -6762,6 +6631,9 @@ Vom Inkrafttreten dieses Gesetzes an sind alle ihm zuwiderlaufenden Bestimmungen
 1960.
 1
 
+127
+
+642.1
 Art. 243 * Verordnung
 Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest. Anderslautende Bestimmungen bleiben vorbehalten.
 1
@@ -6780,9 +6652,6 @@ Die Regeln betreffend den Übergang zur einjährigen Besteuerung der natürliche
 2001/2002 steuerpflichtig waren.
 1
 
-130
-
-642.1
 Art. 246 * Verlustvortrag
 Verlustüberschüsse aus den Geschäftsjahren 1995 bis 2000 können mit
 dem steuerbaren Einkommen des Jahres 2003 verrechnet werden, soweit
@@ -6805,6 +6674,9 @@ aperiodische Vermögenserträge und die ausserordentlichen Erträge aus
 selbständiger Erwerbstätigkeit.
 2
 
+128
+
+642.1
 Die getrennte Jahressteuer für Kapitalabfindungen gemäss Artikel 33 Absatz 2 und Lotteriegewinne wird beibehalten.
 3
 
@@ -6825,9 +6697,6 @@ besteuert. Die ausserordentlichen Aufwendungen sind gemäss Artikel 249
 abzugsberechtigt.
 3
 
-131
-
-642.1
 Art. 249 * Ausserordentliche Aufwendungen
 Die im Durchschnitt der Jahre 2001 und 2002 angefallenen ausserordentlichen Aufwendungen können von dem der Steuerperiode 2001/2002 zugrunde gelegten steuerbaren Einkommen in Abzug gebracht werden, wenn am
 1. Januar 2003 eine Steuerpflicht im Kanton besteht. Bereits rechtskräftige
@@ -6841,9 +6710,6 @@ Als ausserordentliche Aufwendungen gelten:
 a)
 
 b)
-c)
-
-3
 
 Unterhaltskosten für Liegenschaften, einschliesslich für Liegenschaften, die zum Geschäftsvermögen gehören und für Liegenschaften, die
 zum Privatvermögen gehören und hauptsächlich für geschäftliche oder
@@ -6851,6 +6717,14 @@ berufliche Zwecke von Dritten genutzt werden, soweit diese jährlich
 den Pauschalabzug übersteigen;
 Beiträge des Versicherten an Einrichtungen der beruflichen Vorsorge
 für den Einkauf von Beitragsjahren;
+
+129
+
+642.1
+c)
+
+3
+
 Krankheits-, Unfall-, Invaliditäts-, Weiterbildungs- und Umschulungskosten sowie freiwillige Leistungen an juristische Personen, die im Hinblick auf öffentliche oder ausschliesslich gemeinnützige Zwecke von
 den Steuern befreit sind, soweit diese die bereits berücksichtigten Aufwendungen übersteigen.
 
@@ -6868,9 +6742,6 @@ einreichen und diese gemäss dem alten System der zweijährigen Pränumerandobes
 den Artikeln 247 Absatz 2 und 249 Absatz 2 zu bestimmen, die Rückforderung der Verrechnungssteuer zu beantragen, für die Selbständigerwerbenden und Personen ohne Erwerbstätigkeit die Meldungen an die AHV zu erstatten und Zwischenveranlagungsfälle aufzuzeigen.
 1
 
-132
-
-642.1
 Das Steuererklärungsformular für die Steuerperiode im Übergangsjahr zur
 einjährigen Besteuerung (2003) muss in der Regel im Jahre 2004 eingereicht werden.
 2
@@ -6884,6 +6755,9 @@ Die Artikel 244 bis 251 kommen für die direkte Bundessteuer analog zur
 Anwendung.
 1
 
+130
+
+642.1
 T1 Übergangsbestimmungen der Änderung vom 12.03.2020 *
 Art. T1-1 * Übergangsbestimmung zur Anpassung an die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches
 Für die Beurteilung von Steuerübertretungen und Steuervergehen (Art.
@@ -6907,9 +6781,6 @@ Abschreibungen auf stillen Reserven einschliesslich dem selbstgeschaffenem Mehrw
 92a aufgedeckt werden, werden in die Berechnung von Artikel 88f einbezogen.
 3
 
-133
-
-642.1
 Art. T1-3 * Übergangsbestimmung zur Steuerberechnung: Kapitalgesellschaften und Genossenschaften (Art. 89)
 Für das erste Steuerjahr, in dem die Änderung von Artikel 89 in Kraft tritt
 (Jahr n), und für das folgende Steuerjahr (Jahr n+1) wird die Gewinnsteuer
@@ -6931,6 +6802,9 @@ für das Jahr n+1:
 2.
 6,65 Prozent ab 200'001 Franken.
 
+131
+
+642.1
 Die Steuer kann jedoch vor den in den Artikeln 88b, 88e und T1-2 vorgesehenen Abzügen nicht weniger als 2,25 Prozent betragen.
 2
 
@@ -6958,4888 +6832,3215 @@ für das Jahr n+1:
 Die Steuer kann jedoch vor den in den Artikeln 88b, 88e und T1-2 vorgesehenen Abzügen nicht weniger als 2,75 Prozent betragen.
 2
 
-134
+132
 
 642.1
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-10.03.1976
-
-Inkrafttreten
-01.03.1977
-
-Element
+Beschluss Inkrafttreten Element
+10.03.1976 01.03.1977
 Erlass
 
 Änderung
 Erstfassung
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 150
 
 Titel geändert
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 152 Abs. 2
 
 geändert
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 153a
 
 eingefügt
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 183 Abs. 3
 
 geändert
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 183 Abs. 4
 
 eingefügt
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 192 Abs. 2
 
 geändert
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 208 Abs. 4
 
 geändert
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 208 Abs. 5
 
 eingefügt
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 219 Abs. 3, c)
 
 geändert
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 222 Abs. 3
 
 geändert
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 222 Abs. 4
 
 eingefügt
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Art. 222 Abs. 5
 
 eingefügt
 
-13.11.1980
-
-01.02.1981
+13.11.1980 01.02.1981
 
 Art. 231
 
 totalrevidiert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 1 Abs. 1, a)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 3 Abs. 1, e)
 
 aufgehoben
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 6 Abs. 1
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 6 Abs. 2
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 6 Abs. 3
 
 eingefügt
 
 Quelle Publikation
-RO/AGS 1976 f 203,
-262 | d 205, 272
+RO/AGS 1976 f 203, 262 |
+d 205, 272
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 1980 f 23, 50 |
-d 25, 54
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 1980 f 23, 50 | d
+25, 54
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
 
-135
+133
 
 642.1
-Beschluss
-26.09.1986
-
-Inkrafttreten
-01.01.1987
-
-Element
+Beschluss Inkrafttreten Element
+26.09.1986 01.01.1987
 Art. 10
 
 Änderung
 totalrevidiert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 11
 
 totalrevidiert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 12 Abs. 2
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 12 Abs. 3
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 14 Abs. 3
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 16 Abs. 1, b)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 16 Abs. 2
 
 aufgehoben
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 16 Abs. 3
 
 aufgehoben
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 17 Abs. 2
 
 eingefügt
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 18 Abs. 4
 
 eingefügt
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 20 Abs. 1, b)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 26 Abs. 1
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 27 Abs. 1
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 28
 
 totalrevidiert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 29 Abs. 1, d)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 29 Abs. 1, e)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 29 Abs. 1, f)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 29 Abs. 1, g)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 29 Abs. 1, h)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 29 Abs. 1, i)
 
 eingefügt
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 29 Abs. 1, j)
 
 eingefügt
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 29 Abs. 2
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 29 Abs. 3
 
 aufgehoben
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 31 Abs. 1, a)
 
 aufgehoben
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 31 Abs. 1, d)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 31 Abs. 1, e)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 32 Abs. 1
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 32 Abs. 2
+
+geändert
+
+134
+
+Quelle Publikation
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+
+642.1
+Beschluss Inkrafttreten Element
+26.09.1986 01.01.1987
+Art. 32 Abs. 3
+
+Änderung
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 32 Abs. 4
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 33 Abs. 1
+
+geändert
+
+26.09.1986 01.01.1987
+
+Titel 1.1.3
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 34
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 35
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 36
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 37
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 38
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 39
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 40
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 41
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 42
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 43
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 44 Abs. 2
+
+eingefügt
+
+26.09.1986 01.01.1987
+
+Art. 46 Abs. 1, b)
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 46 Abs. 1, c)
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 46 Abs. 1, d)
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 46 Abs. 1, e)
+
+eingefügt
+
+26.09.1986 01.01.1987
+
+Art. 48 Abs. 3
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 56
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 67 Abs. 1
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 69
+
+totalrevidiert
+
+26.09.1986 01.01.1987
+
+Art. 71
+
+totalrevidiert
+
+26.09.1986 01.01.1987
+
+Art. 79 Abs. 1, d)
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 79 Abs. 1, e)
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 79 Abs. 2
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 79 Abs. 3
+
+eingefügt
+
+Quelle Publikation
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+
+135
+
+642.1
+Beschluss Inkrafttreten Element
+26.09.1986 01.01.1987
+Art. 79 Abs. 4
+
+Änderung
+eingefügt
+
+26.09.1986 01.01.1987
+
+Art. 81 Abs. 1, e)
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 83 Abs. 1, a)
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 85 Abs. 1
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 85 Abs. 2
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 85 Abs. 3
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 88 Abs. 1
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 89 Abs. 1
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 89 Abs. 2
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 89 Abs. 4
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 95 Abs. 2
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 99 Abs. 1
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 99 Abs. 2
+
+eingefügt
+
+26.09.1986 01.01.1987
+
+Art. 101 Abs. 1
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 101 Abs. 2
+
+eingefügt
+
+26.09.1986 01.01.1987
+
+Art. 108 Abs. 1
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 123 Abs. 2
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 131a
+
+eingefügt
+
+26.09.1986 01.01.1987
+
+Art. 143
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 144
+
+aufgehoben
+
+26.09.1986 01.01.1987
+
+Art. 145 Abs. 4
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 161 Abs. 3
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 178 Abs. 2
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 178 Abs. 3
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 178 Abs. 5
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 178 Abs. 6
+
+eingefügt
+
+26.09.1986 01.01.1987
+
+Art. 181 Abs. 1
+
+geändert
+
+26.09.1986 01.01.1987
+
+Art. 181 Abs. 2
 
 geändert
 
 136
 
 Quelle Publikation
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
 
 642.1
-Beschluss
-26.09.1986
-
-Inkrafttreten
-01.01.1987
-
-Element
-Art. 32 Abs. 3
-
-Änderung
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 32 Abs. 4
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 33 Abs. 1
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Titel 1.1.3
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 34
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 35
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 36
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 37
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 38
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 39
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 40
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 41
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 42
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 43
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 44 Abs. 2
-
-eingefügt
-
-26.09.1986
-
-01.01.1987
-
-Art. 46 Abs. 1, b)
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 46 Abs. 1, c)
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 46 Abs. 1, d)
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 46 Abs. 1, e)
-
-eingefügt
-
-26.09.1986
-
-01.01.1987
-
-Art. 48 Abs. 3
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 56
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 67 Abs. 1
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 69
-
-totalrevidiert
-
-26.09.1986
-
-01.01.1987
-
-Art. 71
-
-totalrevidiert
-
-26.09.1986
-
-01.01.1987
-
-Art. 79 Abs. 1, d)
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 79 Abs. 1, e)
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 79 Abs. 2
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 79 Abs. 3
-
-eingefügt
-
-Quelle Publikation
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-
-137
-
-642.1
-Beschluss
-26.09.1986
-
-Inkrafttreten
-01.01.1987
-
-Element
-Art. 79 Abs. 4
-
-Änderung
-eingefügt
-
-26.09.1986
-
-01.01.1987
-
-Art. 81 Abs. 1, e)
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 83 Abs. 1, a)
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 85 Abs. 1
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 85 Abs. 2
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 85 Abs. 3
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 88 Abs. 1
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 89 Abs. 1
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 89 Abs. 2
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 89 Abs. 4
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 95 Abs. 2
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 99 Abs. 1
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 99 Abs. 2
-
-eingefügt
-
-26.09.1986
-
-01.01.1987
-
-Art. 101 Abs. 1
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 101 Abs. 2
-
-eingefügt
-
-26.09.1986
-
-01.01.1987
-
-Art. 108 Abs. 1
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 123 Abs. 2
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 131a
-
-eingefügt
-
-26.09.1986
-
-01.01.1987
-
-Art. 143
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 144
-
-aufgehoben
-
-26.09.1986
-
-01.01.1987
-
-Art. 145 Abs. 4
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 161 Abs. 3
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 178 Abs. 2
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 178 Abs. 3
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 178 Abs. 5
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 178 Abs. 6
-
-eingefügt
-
-26.09.1986
-
-01.01.1987
-
-Art. 181 Abs. 1
-
-geändert
-
-26.09.1986
-
-01.01.1987
-
-Art. 181 Abs. 2
-
-geändert
-
-138
-
-Quelle Publikation
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-
-642.1
-Beschluss
-26.09.1986
-
-Inkrafttreten
-01.01.1987
-
-Element
+Beschluss Inkrafttreten Element
+26.09.1986 01.01.1987
 Art. 203 Abs. 3
 
 Änderung
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 203 Abs. 4
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 218 Abs. 2
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 219 Abs. 1, a)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 219 Abs. 3, c)
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 236 Abs. 1
 
 geändert
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 236 Abs. 2
 
 eingefügt
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 Art. 238
 
 totalrevidiert
 
-29.09.1986
-
-01.01.1987
+29.09.1986 01.01.1987
 
 Art. 31 Abs. 1, b)
 
 geändert
 
-23.01.1987
-
-01.01.1989
+23.01.1987 01.01.1989
 
 Art. 227 Abs. 1
 
 geändert
 
-13.11.1991
-
-01.08.1993
+13.11.1991 01.08.1993
 
 Art. 240
 
 aufgehoben
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 1 Abs. 1, a)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 4 Abs. 1, c)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 4 Abs. 1, e)
 
 aufgehoben
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 4 Abs. 1, g)
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 10
 
 totalrevidiert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 14 Abs. 2
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 15 Abs. 1, a)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 16 Abs. 1, b)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 16 Abs. 1, d)
 
 aufgehoben
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 16 Abs. 1, f)
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 16 Abs. 2
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 18 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 18 Abs. 4
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 19 Abs. 1, e)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 20 Abs. 1, d)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 20 Abs. 1, g)
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 20 Abs. 1, h)
 
 eingefügt
 
 Quelle Publikation
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1988 f 1, 201 |
-d 1, 211
-RO/AGS 1993 f 2, 101 |
-d 2, 102
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1988 f 1, 201 | d
+1, 211
+RO/AGS 1993 f 2, 101 | d
+2, 102
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 
-139
+137
 
 642.1
-Beschluss
-15.05.1992
-
-Inkrafttreten
-01.01.1993
-
-Element
+Beschluss Inkrafttreten Element
+15.05.1992 01.01.1993
 Art. 22 Abs. 1, c)
+15.05.1992 01.01.1993
+
+Art. 22 Abs. 1, d)
+
+15.05.1992 01.01.1993
+
+Art. 22 Abs. 2
+
+15.05.1992 01.01.1993
+
+Art. 24 Abs. 4
+
+15.05.1992 01.01.1993
+
+Art. 25 Abs. 1, d)
+
+15.05.1992 01.01.1993
+
+Art. 29 Abs. 1, c)
+
+15.05.1992 01.01.1993
+
+Art. 29 Abs. 1, d)
+
+15.05.1992 01.01.1993
+
+Art. 29 Abs. 1, g)
+
+15.05.1992 01.01.1993
+
+Art. 29 Abs. 1, j)
+
+15.05.1992 01.01.1993
+
+Art. 29 Abs. 1, k)
+
+15.05.1992 01.01.1993
+
+Art. 29 Abs. 2
+
+15.05.1992 01.01.1993
+
+Art. 31 Abs. 1, b)
+
+15.05.1992 01.01.1993
+
+Art. 31 Abs. 1, d)
+
+15.05.1992 01.01.1993
+
+Art. 32 Abs. 3
+
+15.05.1992 01.01.1993
+
+Art. 33 Abs. 1
+
+15.05.1992 01.01.1993
+
+Art. 33 Abs. 2
+
+15.05.1992 01.01.1993
+
+Art. 46 Abs. 1, e)
+
+15.05.1992 01.01.1993
+
+Art. 55 Abs. 2
+
+15.05.1992 01.01.1993
+
+Art. 56
+
+15.05.1992 01.01.1993
+
+Art. 60 Abs. 3
+
+15.05.1992 01.01.1993
+
+Art. 60 Abs. 4
+
+15.05.1992 01.01.1993
+
+Art. 67 Abs. 1
+
+15.05.1992 01.01.1993
+
+Art. 69
+
+15.05.1992 01.01.1993
+
+Art. 72 Abs. 1, c)
+
+15.05.1992 01.01.1993
+
+Art. 74 Abs. 2, b)
+
+15.05.1992 01.01.1993
+
+Art. 79 Abs. 1, b)
+
+15.05.1992 01.01.1993
+
+Art. 81 Abs. 1, d)
+
+15.05.1992 01.01.1993
+
+Art. 81 Abs. 1, e)
+
+138
 
 Änderung
 geändert
 
-15.05.1992
-
-01.01.1993
-
-Art. 22 Abs. 1, d)
-
-eingefügt
-
-15.05.1992
-
-01.01.1993
-
-Art. 22 Abs. 2
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 24 Abs. 4
-
-eingefügt
-
-15.05.1992
-
-01.01.1993
-
-Art. 25 Abs. 1, d)
-
-eingefügt
-
-15.05.1992
-
-01.01.1993
-
-Art. 29 Abs. 1, c)
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 29 Abs. 1, d)
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 29 Abs. 1, g)
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 29 Abs. 1, j)
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 29 Abs. 1, k)
-
-eingefügt
-
-15.05.1992
-
-01.01.1993
-
-Art. 29 Abs. 2
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 31 Abs. 1, b)
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 31 Abs. 1, d)
-
-aufgehoben
-
-15.05.1992
-
-01.01.1993
-
-Art. 32 Abs. 3
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 33 Abs. 1
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 33 Abs. 2
-
-eingefügt
-
-15.05.1992
-
-01.01.1993
-
-Art. 46 Abs. 1, e)
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 55 Abs. 2
-
-eingefügt
-
-15.05.1992
-
-01.01.1993
-
-Art. 56
-
-wieder in Kraft
-
-15.05.1992
-
-01.01.1993
-
-Art. 60 Abs. 3
-
-aufgehoben
-
-15.05.1992
-
-01.01.1993
-
-Art. 60 Abs. 4
-
-aufgehoben
-
-15.05.1992
-
-01.01.1993
-
-Art. 67 Abs. 1
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 69
-
-totalrevidiert
-
-15.05.1992
-
-01.01.1993
-
-Art. 72 Abs. 1, c)
-
-eingefügt
-
-15.05.1992
-
-01.01.1993
-
-Art. 74 Abs. 2, b)
-
-aufgehoben
-
-15.05.1992
-
-01.01.1993
-
-Art. 79 Abs. 1, b)
-
-geändert
-
-15.05.1992
-
-01.01.1993
-
-Art. 81 Abs. 1, d)
-
-aufgehoben
-
-15.05.1992
-
-01.01.1993
-
-Art. 81 Abs. 1, e)
-
-wieder in Kraft
-
-140
-
 Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+eingefügt
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+eingefügt
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+eingefügt
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+eingefügt
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+aufgehoben
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+eingefügt
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+eingefügt
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+wieder in Kraft RO/AGS 1992 f 141, 359 |
+d 149, 379
+aufgehoben
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+aufgehoben
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+totalrevidiert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+eingefügt
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+aufgehoben
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+aufgehoben
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+wieder in Kraft RO/AGS 1992 f 141, 359 |
+d 149, 379
 
 642.1
-Beschluss
-15.05.1992
-
-Inkrafttreten
-01.01.1993
-
-Element
+Beschluss Inkrafttreten Element
+15.05.1992 01.01.1993
 Art. 81 Abs. 2
 
 Änderung
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 84 Abs. 1, a)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 87 Abs. 3
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 88 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 89 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 89 Abs. 2
 
 aufgehoben
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 91 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 92 Abs. 2
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 93 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 93 Abs. 2
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 101 Abs. 2
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 107 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 107 Abs. 2
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108 Abs. 2
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108 Abs. 3
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108 Abs. 4
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108 Abs. 5
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108 Abs. 6
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108a
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108b
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108c
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108d
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108e
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108f
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108g
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108h
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 108i
 
 eingefügt
 
 Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 
-141
+139
 
 642.1
-Beschluss
-15.05.1992
-
-Inkrafttreten
-01.01.1993
-
-Element
+Beschluss Inkrafttreten Element
+15.05.1992 01.01.1993
 Art. 109
 
 Änderung
 totalrevidiert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 110
 
 totalrevidiert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 110a
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 111 Abs. 2
 
 aufgehoben
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 112 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 112 Abs. 1, a)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 112 Abs. 1, c)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 112 Abs. 1, d)
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 112 Abs. 1, e)
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 112 Abs. 1, f)
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 112 Abs. 1, g)
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 112 Abs. 2
 
 aufgehoben
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 113 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 113 Abs. 2
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 113 Abs. 3
 
 aufgehoben
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 114 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 114 Abs. 3
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 115
 
 totalrevidiert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 115a
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 118 Abs. 2
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 119 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 146 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 146 Abs. 2
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 146 Abs. 3
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 146 Abs. 4
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 146 Abs. 5
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 146 Abs. 6
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 146 Abs. 7
 
 eingefügt
 
-142
+140
 
 Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 
 642.1
-Beschluss
-15.05.1992
-
-Inkrafttreten
-01.01.1993
-
-Element
+Beschluss Inkrafttreten Element
+15.05.1992 01.01.1993
 Art. 151 Abs. 3
 
 Änderung
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 153 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 153 Abs. 2
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 153 Abs. 3
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 153 Abs. 4
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 153 Abs. 5
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 153a Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 155 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 157 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 159 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 161 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 161 Abs. 3
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 163 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 163 Abs. 2
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 164 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 168 Abs. 3
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 172
 
 aufgehoben
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 178 Abs. 3
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 178 Abs. 5
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 178 Abs. 6
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 181 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 182 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 207 Abs. 1
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 207 Abs. 4
 
 eingefügt
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 208 Abs. 3
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 208 Abs. 4
 
 geändert
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 209 Abs. 2
 
 aufgehoben
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 Art. 236 Abs. 1
 
 geändert
 
 Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 
-143
+141
 
 642.1
-Beschluss
-15.05.1992
-
-Inkrafttreten
-01.01.1993
-
-Element
+Beschluss Inkrafttreten Element
+15.05.1992 01.01.1993
 Art. 232 Abs. 3
 
 Änderung
 aufgehoben
 
-13.01.1995
-
-01.09.1996
+13.01.1995 01.09.1996
 
 Art. 153 Abs. 6
 
 eingefügt
 
-17.02.1995
-
-17.02.1995
+17.02.1995 17.02.1995
 
 Art. 239a
 
 eingefügt
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 219a
 
 eingefügt
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 150 Abs. 2
 
 aufgehoben
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 150a
 
 eingefügt
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 151
 
 totalrevidiert
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 151a
 
 eingefügt
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 151b
 
 eingefügt
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 152
 
 totalrevidiert
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 152a
 
 eingefügt
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 152b
 
 eingefügt
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 152c
 
 eingefügt
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 153 Abs. 2
 
 geändert
 
-13.11.1995
-
-01.09.1996
+13.11.1995 01.09.1996
 
 Art. 219 Abs. 6
 
 aufgehoben
 
-13.11.1995
-
-01.05.1996
+13.11.1995 01.05.1996
 
 Art. 235a
 
 eingefügt
 
 27.06.2000
-
-01.01.2001
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
 
 Art. 161 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 46 Abs. 1, c)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 2 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 2 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 2 Abs. 4
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 2 Abs. 5
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 3 Abs. 1, a)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 3 Abs. 1, c)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 3 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 5
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
 Art. 5a
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
 Art. 6 Abs. 2
+Art. 6a
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 11
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 14 Abs. 2
+Art. 14 Abs. 5
+Art. 14 Abs. 6
+Art. 15 Abs. 1
+Art. 16 Abs. 1, a)
 
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
-144
+142
+
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 
 Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379 141
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1995 f 55, 101
-| d 57, 103
-RO/AGS 1996 f 40, 507
-| d 41, 5107
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 54, 485
-| d 55, 492
-BO/ABl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/200
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379 141
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1995 f 55, 101 | d
+57, 103
+RO/AGS 1996 f 40, 507 | d
+41, 5107
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 54, 485 | d
+55, 492
+BO/ABl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/200
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
 
 642.1
 Beschluss
 27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
 
 Inkrafttreten
 01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 
 Element
-Art. 6a
+Art. 16 Abs. 1, b)
+Art. 16 Abs. 1, c)
+Art. 16 Abs. 1, d)
+Art. 18 Abs. 3, c)
+Art. 18 Abs. 4
+Art. 19 Abs. 1, d)
+Art. 19 Abs. 1, e)
+Art. 19 Abs. 1, f)
+Art. 20 Abs. 1, b)
+Art. 20 Abs. 1, d)
+Art. 20 Abs. 1, e)
+Art. 20 Abs. 1, f)
+Art. 20 Abs. 1, g)
+Art. 20 Abs. 1, h)
+Art. 20 Abs. 1, i)
+Art. 23 Abs. 2, d)
+Art. 23 Abs. 3
+Art. 26 Abs. 1
+Art. 27 Abs. 3
+Art. 28
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1, g)
+Art. 29 Abs. 1, h)
+Art. 29 Abs. 1, k)
+Art. 29 Abs. 2
+Art. 30 Abs. 1, b)
+Art. 30 Abs. 1, e)
+Art. 31 Abs. 1, b)
+Art. 31 Abs. 1, d)
+Art. 31 Abs. 1, e)
+Art. 31 Abs. 1, f)
+Art. 31 Abs. 1, g)
+Art. 32 Abs. 3, a)
+Art. 32 Abs. 3, b)
+Art. 32 Abs. 4
+Art. 32 Abs. 5
+Art. 33 Abs. 2
+Art. 33b
+Art. 44 Abs. 1
+Art. 46 Abs. 1, b)
+Art. 46 Abs. 1, d)
+Art. 46 Abs. 1, e)
+Art. 47 Abs. 2
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 3
+Art. 50 Abs. 2
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 3
+Art. 52 Abs. 7
+Art. 53 Abs. 3
+Art. 53 Abs. 4
+Art. 53a
 
 Änderung
+geändert
+geändert
 eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 9 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 9 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 11
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 12 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 13 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 13 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 14 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 14 Abs. 5
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 14 Abs. 6
-
 eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 15 Abs. 1
-
 geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 16 Abs. 1, a)
-
 geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 16 Abs. 1, b)
-
 geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 16 Abs. 1, c)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 16 Abs. 1, d)
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 18 Abs. 3, c)
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 18 Abs. 4
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 19 Abs. 1, d)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 19 Abs. 1, e)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 19 Abs. 1, f)
-
 aufgehoben
-
-27.06.2000
-
-01.01.2001
-
-Art. 20 Abs. 1, b)
-
 geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 20 Abs. 1, d)
-
 geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 20 Abs. 1, e)
-
 geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 20 Abs. 1, f)
-
 geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 20 Abs. 1, g)
-
 geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 20 Abs. 1, h)
-
 geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 20 Abs. 1, i)
-
 eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 23 Abs. 2, d)
-
+eingefügt
+eingefügt
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+
+143
+
+642.1
+Beschluss
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+
+144
+
+Inkrafttreten
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+
+Element
+Art. 54
+Art. 55
+Art. 56
+Art. 57 Abs. 2
+Art. 65 Abs. 1
+Art. 69
+Art. 72 Abs. 1, c)
+Art. 75 Abs. 3
+Art. 77 Abs. 3
+Art. 77 Abs. 4
+Art. 77 Abs. 5
+Art. 79 Abs. 1, c)
+Art. 79 Abs. 1, f)
+Art. 79 Abs. 1, g)
+Art. 79 Abs. 1, h)
+Art. 79 Abs. 2
+Art. 79 Abs. 3
+Art. 79 Abs. 4
+Art. 82 Abs. 1, b)
+Art. 82 Abs. 1, d)
+Art. 82 Abs. 2
+Art. 83 Abs. 1, c)
+Art. 84 Abs. 1
+Art. 84 Abs. 1, d)
+Art. 85 Abs. 2
+Art. 85 Abs. 3
+Art. 89 Abs. 1
+Art. 89 Abs. 3
+Art. 90 Abs. 1
+Art. 91 Abs. 1
+Art. 91 Abs. 2
+Art. 91 Abs. 3
+Art. 91 Abs. 4
+Art. 91 Abs. 5
+Art. 92
+Art. 92 Abs. 4
+Art. 92 Abs. 5
+Art. 92 Abs. 6
+Art. 92 Abs. 7
+Art. 92 Abs. 8
+Art. 93 Abs. 1
+Art. 96 Abs. 1
+Art. 96 Abs. 2
+Art. 98 Abs. 2
+Art. 99 Abs. 1
+Art. 99 Abs. 2
+Art. 108 Abs. 1
+Art. 108 Abs. 3
+Art. 108 Abs. 4
+Art. 108 Abs. 5
+Art. 108 Abs. 6
+Art. 108 Abs. 7
+Art. 108 Abs. 8
+Art. 108 Abs. 9
+Art. 108a
+
+Änderung
+totalrevidiert
+totalrevidiert
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+wieder in Kraft
+wieder in Kraft
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+
+Quelle Publikation
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+
+642.1
+Beschluss
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+
+Inkrafttreten
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+
+Element
+Art. 108b
+Art. 108c
+Art. 108d
+Art. 108e
+Art. 108f
+Art. 108g
+Art. 108h
+Art. 108j
+Art. 110
+Art. 112 Abs. 1, b)
+Art. 116 Abs. 3
+Art. 123 Abs. 1
+Art. 123 Abs. 3
+Art. 125 Abs. 1
+Art. 126 Abs. 3
+Art. 126 Abs. 4
+Art. 129 Abs. 3
+Art. 129 Abs. 4
+Art. 130 Abs. 1
+Art. 130 Abs. 3
+Art. 131a Abs. 2
+Art. 131a Abs. 3
+Art. 131a Abs. 4
+Art. 136 Abs. 1, d)
+Art. 136 Abs. 1, e)
+Art. 136 Abs. 2
+Art. 137 Abs. 2
+Art. 138 Abs. 2
+Art. 139 Abs. 1
+Art. 141 Abs. 2
+Art. 154 Abs. 1, c)
+Art. 158 Abs. 1
+Art. 159 Abs. 1
+Art. 159 Abs. 3
+Art. 159 Abs. 4
+Art. 159 Abs. 5
+Art. 159 Abs. 6
+Art. 160
+Art. 168a
+Art. 174 Abs. 1
+Art. 174 Abs. 2
+Art. 174 Abs. 3
+Art. 174 Abs. 4
+Art. 178 Abs. 3
+Art. 178 Abs. 5
+Art. 181 Abs. 2
+Art. 182 Abs. 1
+Art. 203 Abs. 1
+Art. 203 Abs. 3
+Art. 205 Abs. 1
+Art. 205 Abs. 2
+Art. 205a
+Art. 206 Abs. 1
+Art. 206 Abs. 2
+Art. 206 Abs. 3
+
+Änderung
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+Quelle Publikation
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
 
 145
 
 642.1
 Beschluss
 27.06.2000
-
-Inkrafttreten
-01.01.2001
-
-Element
-Art. 23 Abs. 3
-
-Änderung
-eingefügt
-
 27.06.2000
-
-01.01.2001
-
-Art. 26 Abs. 1
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 27 Abs. 3
-
-aufgehoben
-
 27.06.2000
-
-01.01.2001
-
-Art. 28
-
-totalrevidiert
-
 27.06.2000
-
-01.01.2001
-
-Art. 29 Abs. 1, a)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 29 Abs. 1, b)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 29 Abs. 1, g)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 29 Abs. 1, h)
-
-aufgehoben
-
 27.06.2000
-
-01.01.2001
-
-Art. 29 Abs. 1, k)
-
-aufgehoben
-
 27.06.2000
-
-01.01.2001
-
-Art. 29 Abs. 2
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 30 Abs. 1, b)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 30 Abs. 1, e)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 31 Abs. 1, b)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 31 Abs. 1, d)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 31 Abs. 1, e)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 31 Abs. 1, f)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 31 Abs. 1, g)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 32 Abs. 3, a)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 32 Abs. 3, b)
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 32 Abs. 4
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 32 Abs. 5
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 33 Abs. 2
-
-geändert
-
 27.06.2000
-
-01.01.2001
-
-Art. 33b
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 44 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 46 Abs. 1, b)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 46 Abs. 1, d)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 46 Abs. 1, e)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 47 Abs. 2
-
-eingefügt
-
-146
-
-Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-
-642.1
-Beschluss
 27.06.2000
 
 Inkrafttreten
 01.01.2001
-
-Element
-Art. 48 Abs. 1
-
-Änderung
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 48 Abs. 2
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 48 Abs. 3
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 50 Abs. 2
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 52 Abs. 1
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 52 Abs. 2
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 52 Abs. 3
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 52 Abs. 7
-
-eingefügt
-
-27.06.2000
-
 01.01.2001
-
-Art. 53 Abs. 3
-
-eingefügt
-
-27.06.2000
-
 01.01.2001
-
-Art. 53 Abs. 4
-
-eingefügt
-
-27.06.2000
-
 01.01.2001
-
-Art. 53a
-
-eingefügt
-
-27.06.2000
-
 01.01.2001
-
-Art. 54
-
-totalrevidiert
-
-27.06.2000
-
 01.01.2001
-
-Art. 55
-
-totalrevidiert
-
-27.06.2000
-
 01.01.2001
-
-Art. 56
-
-totalrevidiert
-
-27.06.2000
-
 01.01.2001
-
-Art. 57 Abs. 2
-
-aufgehoben
-
-27.06.2000
-
 01.01.2001
-
-Art. 65 Abs. 1
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 69
-
-totalrevidiert
-
-27.06.2000
-
 01.01.2001
-
-Art. 72 Abs. 1, c)
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 75 Abs. 3
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 77 Abs. 3
-
-geändert
-
-27.06.2000
-
 01.01.2001
-
-Art. 77 Abs. 4
-
-eingefügt
-
-27.06.2000
-
 01.01.2001
-
-Art. 77 Abs. 5
-
-eingefügt
-
-27.06.2000
-
 01.01.2001
-
-Art. 79 Abs. 1, c)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 79 Abs. 1, f)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 79 Abs. 1, g)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 79 Abs. 1, h)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 79 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 79 Abs. 3
-
-geändert
-
-Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-
-147
-
-642.1
-Beschluss
-27.06.2000
-
-Inkrafttreten
 01.01.2001
 
 Element
-Art. 79 Abs. 4
-
-Änderung
-aufgehoben
-
-27.06.2000
-
-01.01.2001
-
-Art. 82 Abs. 1, b)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 82 Abs. 1, d)
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 82 Abs. 2
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 83 Abs. 1, c)
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 84 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 84 Abs. 1, d)
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 85 Abs. 2
-
-wieder in Kraft
-
-27.06.2000
-
-01.01.2001
-
-Art. 85 Abs. 3
-
-wieder in Kraft
-
-27.06.2000
-
-01.01.2001
-
-Art. 89 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 89 Abs. 3
-
-aufgehoben
-
-27.06.2000
-
-01.01.2001
-
-Art. 90 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 91 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 91 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 91 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 91 Abs. 4
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 91 Abs. 5
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 92
-
-Titel geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 92 Abs. 4
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 92 Abs. 5
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 92 Abs. 6
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 92 Abs. 7
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 92 Abs. 8
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 93 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 96 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 96 Abs. 2
-
-aufgehoben
-
-27.06.2000
-
-01.01.2001
-
-Art. 98 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 99 Abs. 1
-
-geändert
-
-148
-
-Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-
-642.1
-Beschluss
-27.06.2000
-
-Inkrafttreten
-01.01.2001
-
-Element
-Art. 99 Abs. 2
-
-Änderung
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108 Abs. 4
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108 Abs. 5
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108 Abs. 6
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108 Abs. 7
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 108 Abs. 8
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 108 Abs. 9
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 108a
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108b
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108c
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108d
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108e
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108f
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108g
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108h
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 108j
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 110
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 112 Abs. 1, b)
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 116 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 123 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 123 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 125 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 126 Abs. 3
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 126 Abs. 4
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 129 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 129 Abs. 4
-
-geändert
-
-Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-
-149
-
-642.1
-Beschluss
-27.06.2000
-
-Inkrafttreten
-01.01.2001
-
-Element
-Art. 130 Abs. 1
-
-Änderung
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 130 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 131a Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 131a Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 131a Abs. 4
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 136 Abs. 1, d)
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 136 Abs. 1, e)
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 136 Abs. 2
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 137 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 138 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 139 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 141 Abs. 2
-
-aufgehoben
-
-27.06.2000
-
-01.01.2001
-
-Art. 154 Abs. 1, c)
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 158 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 159 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 159 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 159 Abs. 4
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 159 Abs. 5
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 159 Abs. 6
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 160
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
-Art. 168a
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 174 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 174 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 174 Abs. 3
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 174 Abs. 4
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 178 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 178 Abs. 5
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 181 Abs. 2
-
-geändert
-
-150
-
-Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-
-642.1
-Beschluss
-27.06.2000
-
-Inkrafttreten
-01.01.2001
-
-Element
-Art. 182 Abs. 1
-
-Änderung
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 203 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 203 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 205 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 205 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 205a
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
-Art. 206 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 206 Abs. 2
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
-Art. 206 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 206 Abs. 4
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
 Art. 207
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
 Art. 210
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
 Art. 212 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 212 Abs. 2
-
-aufgehoben
-
-27.06.2000
-
-01.01.2001
-
 Art. 213 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 214 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 214 Abs. 2
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
 Art. 214 Abs. 3
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
 Art. 214a
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
 Art. 219 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 235 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 238 Abs. 1
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 239a Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 239a Abs. 4
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 239a Abs. 5
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
 Art. 239b
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
 Art. 239c
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
 Art. 240
-
-eingefügt
-
-Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-
-151
-
-642.1
-Beschluss
-27.06.2000
-
-Inkrafttreten
-01.01.2001
-
-Element
 Art. 241
-
-Änderung
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
 Art. 241a
-
-eingefügt
-
-27.06.2000
-
-01.01.2001
-
 Art. 243
-
-totalrevidiert
-
-27.06.2000
-
-01.01.2001
-
 Art. 106 Abs. 3
-
-geändert
-
-27.06.2000
-
-01.01.2001
-
 Art. 178
 
+Änderung
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+totalrevidiert
+geändert
 totalrevidiert
 
 13.09.2001
@@ -11872,21 +10073,6 @@ totalrevidiert
 13.09.2001
 13.09.2001
 13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
 
 01.01.2003
 01.01.2003
@@ -11912,21 +10098,6 @@ totalrevidiert
 01.01.2003
 01.01.2003
 01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2001
-01.01.2001
 01.01.2003
 01.01.2003
 01.01.2003
@@ -11964,21 +10135,6 @@ Art. 88 Abs. 3
 Art. 107 Abs. 2
 Titel 1.3.3
 Art. 110
-Art. 110a Abs. 3
-Art. 110b
-Art. 161 Abs. 1
-Art. 181
-Art. 189 Abs. 2
-Art. 218 Abs. 4
-Art. 219 Abs. 1, b)
-Art. 241b
-Art. 241c
-Art. 244
-Art. 245
-Art. 246
-Art. 247
-Art. 248
-Art. 249
 
 eingefügt
 geändert
@@ -12010,50 +10166,35 @@ eingefügt
 geändert
 geändert
 totalrevidiert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
-152
+146
 
 Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl.29/2000,
-51/2000
-RO/AGS 2000, 81;
-BO/Abl. 16/2005
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl.29/2000, 51/2000
+RO/AGS 2000, 81; BO/Abl.
+16/2005
 BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
@@ -12090,15 +10231,60 @@ Beschluss
 13.09.2001
 13.09.2001
 13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
 06.12.2002
 
 Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2001
+01.01.2001
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
 01.01.2004
 
 Element
+Art. 110a Abs. 3
+Art. 110b
+Art. 161 Abs. 1
+Art. 181
+Art. 189 Abs. 2
+Art. 218 Abs. 4
+Art. 219 Abs. 1, b)
+Art. 241b
+Art. 241c
+Art. 244
+Art. 245
+Art. 246
+Art. 247
+Art. 248
+Art. 249
 Art. 250
 Art. 251
 Art. 252
@@ -12107,121 +10293,48 @@ Art. 119 Abs. 1
 Änderung
 eingefügt
 eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 
-06.12.2002
-
-01.01.2004
+06.12.2002 01.01.2004
 
 Art. 182 Abs. 1
 
 geändert
 
-06.12.2002
-
-01.01.2004
+06.12.2002 01.01.2004
 
 Art. 182 Abs. 4
 
 geändert
 
 01.03.2003
-
 01.03.2003
-
-Art. 11
-
-totalrevidiert
-
 01.03.2003
-
 01.03.2003
-
-Art. 32
-
-totalrevidiert
-
 01.03.2003
-
-01.03.2003
-
-Art. 52
-
-totalrevidiert
-
-01.03.2003
-
-01.03.2003
-
-Art. 77
-
-totalrevidiert
-
-01.03.2003
-
-01.03.2003
-
-Art. 108h
-
-totalrevidiert
-
 05.02.2004
-
-01.07.2004
-
-Art. 228
-
-aufgehoben
-
 05.02.2004
-
-01.07.2004
-
-Art. 230
-
-aufgehoben
-
 05.02.2004
-
-01.07.2004
-
-Art. 231
-
-aufgehoben
-
 05.02.2004
-
-01.07.2004
-
-Art. 232 Abs. 1
-
-geändert
-
 05.02.2004
-
-01.07.2004
-
-Art. 232 Abs. 2
-
-geändert
-
 05.02.2004
-
-01.07.2004
-
-Art. 233
-
-aufgehoben
-
 05.02.2004
-
-01.07.2004
-
-Art. 234
-
-aufgehoben
-
 09.06.2004
 17.06.2005
 17.06.2005
@@ -12241,35 +10354,19 @@ aufgehoben
 17.06.2005
 17.06.2005
 17.06.2005
-17.06.2005
-17.06.2005
-17.06.2005
-17.06.2005
 
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-
+Art. 11
+Art. 32
+Art. 52
+Art. 77
+Art. 108h
+Art. 228
+Art. 230
+Art. 231
+Art. 232 Abs. 1
+Art. 232 Abs. 2
+Art. 233
+Art. 234
 Art. 241d
 Art. 92b
 Art. 93 Abs. 3
@@ -12289,11 +10386,19 @@ Art. 59 Abs. 1, a)
 Art. 59 Abs. 1, b)
 Art. 59 Abs. 2
 Art. 79 Abs. 2
-Art. 79 Abs. 3
-Art. 84
-Art. 85 Abs. 2
-Art. 85 Abs. 3
 
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -12313,45 +10418,76 @@ geändert
 geändert
 geändert
 geändert
-geändert
-totalrevidiert
-geändert
-geändert
+
+01.03.2003
+01.03.2003
+01.03.2003
+01.03.2003
+01.03.2003
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.07.2004
+01.01.2004
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
 
 Quelle Publikation
 BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
-RO/AGS 2003 f 2, 319 |
-d 2, 325
-RO/AGS 2003 f 2, 319 |
-d 2, 325
-RO/AGS 2003 f 2, 319 |
-d 2, 325
-Redaktionelle
-Berichtigung
-Redaktionelle
-Berichtigung
-Redaktionelle
-Berichtigung
-Redaktionelle
-Berichtigung
-Redaktionelle
-Berichtigung
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+RO/AGS 2003 f 2, 319 | d
+2, 325
+RO/AGS 2003 f 2, 319 | d
+2, 325
+RO/AGS 2003 f 2, 319 | d
+2, 325
+Redaktionelle Berichtigung
+Redaktionelle Berichtigung
+Redaktionelle Berichtigung
+Redaktionelle Berichtigung
+Redaktionelle Berichtigung
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
 BO/Abl. 29/2004
 BO/ABl. 28/2005
 BO/ABl. 28/2005
@@ -12371,15 +10507,15 @@ BO/Abl. 28/2005
 BO/Abl. 28/2005
 BO/Abl. 28/2005
 BO/Abl. 28/2005
-BO/Abl. 28/2005
-BO/Abl. 28/2005
-BO/Abl. 28/2005
-BO/Abl. 28/2005
 
-153
+147
 
 642.1
 Beschluss
+17.06.2005
+17.06.2005
+17.06.2005
+17.06.2005
 17.06.2005
 17.06.2005
 17.06.2005
@@ -12408,6 +10544,31 @@ Beschluss
 17.06.2005
 17.06.2005
 09.11.2006
+09.11.2006
+09.11.2006
+01.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+08.11.2007
+
+148
 
 Inkrafttreten
 01.01.2006
@@ -12437,9 +10598,40 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
 01.07.2007
+01.07.2007
+01.07.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
 
 Element
+Art. 79 Abs. 3
+Art. 84
+Art. 85 Abs. 2
+Art. 85 Abs. 3
 Art. 85 Abs. 4
 Art. 89 Abs. 1
 Art. 92
@@ -12468,8 +10660,35 @@ Art. 240 Abs. 2
 Art. 241a Abs. 1
 Art. 241e
 Art. 150 Abs. 2
+Art. 153a
+Art. 219a Abs. 1
+Art. 33c Abs. 2
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14a
+Art. 14b
+Art. 16 Abs. 1, c)
+Art. 16 Abs. 3
+Art. 16a
+Art. 29 Abs. 1, a)
+Art. 33 Abs. 2
+Art. 33a
+Art. 33b
+Art. 33c
+Art. 33d
+Art. 56 Abs. 1
+Art. 85 Abs. 2
+Art. 90 Abs. 1
+Art. 91 Abs. 4, b)
+Art. 159 Abs. 4a
+Art. 207 Abs. 3
+Art. 209 Abs. 1
 
 Änderung
+geändert
+totalrevidiert
+geändert
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -12498,92 +10717,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-
-09.11.2006
-
-01.07.2007
-
-Art. 153a
-
 aufgehoben
-
-09.11.2006
-
-01.07.2007
-
-Art. 219a Abs. 1
-
 geändert
-
-01.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-08.11.2007
-
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-Art. 33c Abs. 2
-Art. 14 Abs. 2
-Art. 14 Abs. 3
-Art. 14a
-Art. 14b
-Art. 16 Abs. 1, c)
-Art. 16 Abs. 3
-Art. 16a
-Art. 29 Abs. 1, a)
-Art. 33 Abs. 2
-Art. 33a
-Art. 33b
-Art. 33c
-Art. 33d
-Art. 56 Abs. 1
-Art. 85 Abs. 2
-Art. 90 Abs. 1
-Art. 91 Abs. 4, b)
-Art. 159 Abs. 4a
-Art. 207 Abs. 3
-Art. 209 Abs. 1
-Art. 209 Abs. 2
-
 eingefügt
 geändert
 aufgehoben
@@ -12605,9 +10740,6 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-
-154
 
 Quelle Publikation
 BO/Abl. 28/2005
@@ -12637,13 +10769,13 @@ BO/Abl. 28/2005
 BO/Abl. 28/2005
 BO/Abl. 28/2005
 BO/Abl. 28/2005
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 49/2007
+BO/Abl. 28/2005
+BO/Abl. 28/2005
+BO/Abl. 28/2005
+BO/Abl. 28/2005
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
+BO/Abl. 48/2006, 22/2007
 BO/Abl. 49/2007
 BO/Abl. 49/2007
 BO/Abl. 49/2007
@@ -12669,6 +10801,7 @@ BO/Abl. 49/2007
 642.1
 Beschluss
 08.11.2007
+08.11.2007
 09.09.2008
 09.09.2008
 12.12.2008
@@ -12693,7 +10826,6 @@ Beschluss
 12.12.2008
 12.12.2008
 12.12.2008
-10.09.2010
 10.09.2010
 10.09.2010
 10.09.2010
@@ -12725,6 +10857,7 @@ Beschluss
 10.09.2010
 
 Inkrafttreten
+01.01.2008
 01.01.2007
 01.01.2008
 01.01.2008
@@ -12779,9 +10912,9 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 01.01.2011
-01.01.2011
 
 Element
+Art. 209 Abs. 2
 Art. 241f
 Art. 239c Abs. 1
 Art. 239c Abs. 2
@@ -12836,9 +10969,9 @@ Art. 79 Abs. 1, i)
 Art. 79 Abs. 2
 Art. 79 Abs. 3
 Art. 82 Abs. 1, b)
-Art. 84
 
 Änderung
+eingefügt
 eingefügt
 geändert
 geändert
@@ -12893,9 +11026,9 @@ eingefügt
 geändert
 geändert
 geändert
-totalrevidiert
 
 Quelle Publikation
+BO/Abl. 49/2007
 BO/Abl. 49/2007
 BO/Abl. 40/2008
 BO/Abl. 40/2008
@@ -12950,9 +11083,8 @@ BO/Abl. 39/2010
 BO/Abl. 39/2010
 BO/Abl. 39/2010
 BO/Abl. 39/2010
-BO/Abl. 39/2010
 
-155
+149
 
 642.1
 Beschluss
@@ -13004,9 +11136,18 @@ Beschluss
 10.09.2010
 10.09.2010
 10.09.2010
+10.09.2010
 14.09.2010
+10.09.2011
+14.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+
+150
 
 Inkrafttreten
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -13056,8 +11197,14 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2013
+01.01.2010
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 
 Element
+Art. 84
 Art. 85 Abs. 3
 Art. 85 Abs. 4
 Art. 92
@@ -13107,8 +11254,14 @@ Art. 241a Abs. 1
 Art. 241e
 Art. 241f Abs. 2
 Art. 174 Abs. 3
+Art. 31 Abs. 1, a)
+Art. 235
+Titel 1.5
+Art. 1 Abs. 1, e)
+Art. 119
 
 Änderung
+totalrevidiert
 geändert
 geändert
 Titel geändert
@@ -13158,28 +11311,11 @@ geändert
 eingefügt
 aufgehoben
 geändert
-
-10.09.2011
-14.09.2011
-
-01.01.2010
-01.01.2012
-
-Art. 31 Abs. 1, a)
-Art. 235
-
 geändert
 aufgehoben
-
-15.09.2011
-
-01.01.2012
-
-Titel 1.5
-
 aufgehoben
-
-156
+aufgehoben
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 39/2010
@@ -13230,404 +11366,54 @@ BO/Abl. 39/2010
 BO/Abl. 39/2010
 BO/Abl. 39/2010
 BO/Abl. 39/2010
-BO/Abl. 39/2012,
-5/2013
 BO/Abl. 39/2010
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011
-52/2011
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2010
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
 
 642.1
 Beschluss
 15.09.2011
-
-Inkrafttreten
-01.01.2012
-
-Element
-Art. 1 Abs. 1, e)
-
-Änderung
-aufgehoben
-
 15.09.2011
-
-01.01.2012
-
-Art. 119
-
-aufgehoben
-
 15.09.2011
-
-01.01.2012
-
-Art. 182 Abs. 1
-
-geändert
-
 15.09.2011
-
-01.01.2012
-
-Art. 182 Abs. 2
-
-geändert
-
 15.09.2011
-
-01.01.2012
-
-Art. 195
-
-aufgehoben
-
 15.09.2011
-
-01.01.2012
-
-Art. 196
-
-aufgehoben
-
 15.09.2011
-
-01.01.2012
-
-Art. 197
-
-aufgehoben
-
 15.09.2011
-
-01.01.2012
-
-Art. 198
-
-aufgehoben
-
 15.09.2011
-
-01.01.2012
-
-Art. 199
-
-aufgehoben
-
 15.09.2011
-
-01.01.2012
-
-Art. 200
-
-aufgehoben
-
 15.09.2011
-
-01.01.2012
-
-Art. 201
-
-aufgehoben
-
 15.09.2011
-
-01.01.2012
-
-Art. 218 Abs. 5
-
-geändert
-
-15.09.2011
-
-01.01.2012
-
-Art. 219 Abs. 1, a)
-
-geändert
-
-15.09.2011
-
-01.01.2012
-
-Art. 221 Abs. 4
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 13 Abs. 1
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 13a
-
-eingefügt
-
 14.09.2012
-
-01.01.2013
-
-Art. 13b
-
-eingefügt
-
 14.09.2012
-
-01.01.2013
-
-Art. 13c
-
-eingefügt
-
 14.09.2012
-
-01.01.2013
-
-Art. 13d
-
-eingefügt
-
 14.09.2012
-
-01.01.2013
-
-Art. 20 Abs. 1, j)
-
-eingefügt
-
 14.09.2012
-
-01.01.2013
-
-Art. 22 Abs. 1, c)
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 22 Abs. 1, d)
-
-aufgehoben
-
 14.09.2012
-
-01.01.2013
-
-Art. 29 Abs. 1, g)
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 29 Abs. 1, n)
-
-eingefügt
-
 14.09.2012
-
-01.01.2013
-
-Art. 30 Abs. 1, b)
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 31 Abs. 1, i)
-
-eingefügt
-
 14.09.2012
-
-01.01.2013
-
-Art. 56a
-
-eingefügt
-
 14.09.2012
-
-01.01.2013
-
-Art. 59 Abs. 2
-
-geändert
-
-Quelle Publikation
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-
-157
-
-642.1
-Beschluss
 14.09.2012
-
-Inkrafttreten
-01.01.2013
-
-Element
-Art. 89 Abs. 1
-
-Änderung
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 108 Abs. 3
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 108a Abs. 1
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 108d Abs. 1
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 108d Abs. 2
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 108i
-
-totalrevidiert
-
 14.09.2012
-
-01.01.2013
-
-Art. 117 Abs. 4
-
-aufgehoben
-
 14.09.2012
-
-01.01.2013
-
-Art. 136 Abs. 1, f)
-
-eingefügt
-
 14.09.2012
-
-01.01.2013
-
-Art. 174 Abs. 1
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 218 Abs. 2
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 4 Abs. 1, b)
-
-geändert
-
 14.09.2012
-
-01.01.2013
-
-Art. 22 Abs. 2
-
-geändert
-
 12.03.2014
 16.12.2014
 16.12.2014
@@ -13645,17 +11431,46 @@ geändert
 09.03.2016
 09.03.2016
 09.03.2016
-09.03.2016
-09.03.2016
-09.03.2016
-09.03.2016
-09.03.2016
-09.03.2016
-09.03.2016
-09.03.2016
-09.03.2016
-09.09.2016
 
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2015
 01.01.2015
 01.01.2015
@@ -13673,17 +11488,46 @@ geändert
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-15.04.2019
 
+Element
+Art. 182 Abs. 1
+Art. 182 Abs. 2
+Art. 195
+Art. 196
+Art. 197
+Art. 198
+Art. 199
+Art. 200
+Art. 201
+Art. 218 Abs. 5
+Art. 219 Abs. 1, a)
+Art. 221 Abs. 4
+Art. 13 Abs. 1
+Art. 13a
+Art. 13b
+Art. 13c
+Art. 13d
+Art. 20 Abs. 1, j)
+Art. 22 Abs. 1, c)
+Art. 22 Abs. 1, d)
+Art. 29 Abs. 1, g)
+Art. 29 Abs. 1, n)
+Art. 30 Abs. 1, b)
+Art. 31 Abs. 1, i)
+Art. 56a
+Art. 59 Abs. 2
+Art. 89 Abs. 1
+Art. 108 Abs. 3
+Art. 108a Abs. 1
+Art. 108d Abs. 1
+Art. 108d Abs. 2
+Art. 108i
+Art. 117 Abs. 4
+Art. 136 Abs. 1, f)
+Art. 174 Abs. 1
+Art. 218 Abs. 2
+Art. 4 Abs. 1, b)
+Art. 22 Abs. 2
 Art. 108a Abs. 4
 Art. 99 Abs. 1
 Art. 99 Abs. 3
@@ -13701,17 +11545,46 @@ Art. 33b Abs. 4
 Art. 56 Abs. 6
 Art. 82 Abs. 1, e)
 Art. 118a
-Art. 132 Abs. 1
-Art. 132 Abs. 2
-Art. 132 Abs. 2a
-Art. 133 Abs. 2
-Art. 133 Abs. 3
-Art. 153b
-Art. 188
-Art. 188 Abs. 1
-Art. 241g
-Art. 51 Abs. 1, c)
 
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -13729,60 +11602,46 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-totalrevidiert
-geändert
-
-09.09.2016
-
-15.04.2019
-
-Art. 51 Abs. 1, d)
-
-eingefügt
-
-10.11.2016
-
-01.01.2018
-
-Art. 99 Abs. 1
-
-geändert
-
-158
 
 Quelle Publikation
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012;
-5/2013
-BO/Abl. 39/2012;
-5/2013
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012; 5/2013
+BO/Abl. 39/2012; 5/2013
 BO/Abl. 15/2014
 BO/Abl. 4/2015
 BO/Abl. 4/2015
@@ -13800,2297 +11659,1884 @@ BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-RO/AGS 2019-023,
-2019-024
-RO/AGS 2019-023,
-2019-024
-BO/Abl. 49/2016,
-34/2017
+
+151
 
 642.1
 Beschluss
-10.11.2016
-
-Inkrafttreten
-01.01.2018
+09.03.2016
+09.03.2016
+09.03.2016
+09.03.2016
+09.03.2016
+09.03.2016
+09.03.2016
+09.03.2016
+09.03.2016
+09.09.2016
 
 Element
-Art. 99 Abs. 3
+Art. 132 Abs. 1
+Art. 132 Abs. 2
+Art. 132 Abs. 2a
+Art. 133 Abs. 2
+Art. 133 Abs. 3
+Art. 153b
+Art. 188
+Art. 188 Abs. 1
+Art. 241g
+Art. 51 Abs. 1, c)
 
 Änderung
 geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 108a Abs. 4
-
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+totalrevidiert
 geändert
 
-10.11.2016
+09.09.2016 15.04.2019
 
-01.01.2018
-
-Art. 180 Abs. 1
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 180 Abs. 2
-
-geändert
-
-10.11.2016
-
-01.01.2018
-
-Art. 241h
+Art. 51 Abs. 1, d)
 
 eingefügt
 
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
 12.03.2020
 
-01.01.2020
-
+Art. 99 Abs. 1
+Art. 99 Abs. 3
+Art. 108a Abs. 4
+Art. 180 Abs. 1
+Art. 180 Abs. 2
+Art. 241h
 Art. 3
 
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 Titel geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 1, a)
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 1, b)
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 1, c)
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 1, d)
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 2, a)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 2, b)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 2, c)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 2, d)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 2, e)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 2, f)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 2, g)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 3
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 3 Abs. 4
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 4
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 14c
 
 eingefügt
 
-12.03.2020
+152
 
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+15.04.2019
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2020
 
+Quelle Publikation
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+RO/AGS 2019-023, 2019024
+RO/AGS 2019-023, 2019024
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+
+642.1
+Beschluss Inkrafttreten Element
+12.03.2020 01.01.2020
 Art. 16 Abs. 3
 
+Änderung
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 16a Abs. 1, b)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 16b
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 20 Abs. 1, i)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 20 Abs. 1, ibis)
 
 eingefügt
 
-Quelle Publikation
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+12.03.2020 01.01.2020
 
-159
-
-642.1
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2020
-
-Element
 Art. 20 Abs. 1, iter)
 
-Änderung
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 20 Abs. 1, j)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 20 Abs. 1, k)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 27a
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 28 Abs. 2
 
-geändert
+12.03.2020 01.01.2020
 
-12.03.2020
+Art. 28 Abs. 2
 
-01.01.2020
-
-Art. 28 Abs. 2bis
-
-eingefügt
-
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 28 Abs. 4
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 31 Abs. 1, g)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 31 Abs. 1, i)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 32 Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 32 Abs. 3, b)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 32 Abs. 6
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 33a Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 33a Abs. 5
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 33a Abs. 6
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 33c Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 33c Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 54 Abs. 1, b)
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 1, a)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 1, b)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 1, c)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 1, d)
 
 eingefügt
 
-12.03.2020
+geändert
+bis
 
-01.01.2020
+eingefügt
 
+Quelle Publikation
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+
+153
+
+642.1
+Beschluss Inkrafttreten Element
+12.03.2020 01.01.2020
 Art. 74 Abs. 2
 
+Änderung
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 2, a)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 2, c)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 84 Abs. 3bis
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 84 Abs. 5
 
 aufgehoben
 
-160
+12.03.2020 01.01.2020
 
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-
-642.1
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2020
-
-Element
 Art. 88a
 
-Änderung
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 88b
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 88c
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 88d
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 88e
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 88f
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 89 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 89 Abs. 1, a)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 89 Abs. 1, b)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 92
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 92a
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 92b
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 97
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 99 Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 100 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 101 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 104 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108
 
 Titel geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108 Abs. 3
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108 Abs. 4
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108 Abs. 5
 
 aufgehoben
 
-12.03.2020
+154
 
-01.01.2021
+Quelle Publikation
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 
+642.1
+Beschluss Inkrafttreten Element
+12.03.2020 01.01.2021
 Art. 108 Abs. 6
 
+Änderung
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108 Abs. 7
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108 Abs. 8
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108 Abs. 9
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Titel 1.3.2
 
 geändert
 
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+12.03.2020 01.01.2021
 
-161
-
-642.1
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2021
-
-Element
 Art. 108a
 
-Änderung
 Titel geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108a Abs. 1
 
 geändert
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
+Art. 108a Abs. 1, a)
 
-12.03.2020
-
-01.01.2021
-
-12.03.2020
-
-01.01.2021
-
-Art. 108a Abs. 1,
 aufgehoben
-a)
-Art. 108a Abs. 1,
+
+12.03.2020 01.01.2021
+
+Art. 108a Abs. 1, b)
+
 aufgehoben
-b)
-Art. 108a Abs. 1, c) aufgehoben
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
+Art. 108a Abs. 1, c)
 
-12.03.2020
+aufgehoben
 
-01.01.2021
+12.03.2020 01.01.2021
 
-12.03.2020
+Art. 108a Abs. 1, d)
 
-01.01.2021
+aufgehoben
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
+Art. 108a Abs. 2
 
-12.03.2020
+geändert
 
-01.01.2021
+12.03.2020 01.01.2021
 
-Art. 108a Abs. 2,
+Art. 108a Abs. 2, a)
+
 eingefügt
-a)
-Art. 108a Abs. 2,
+
+12.03.2020 01.01.2021
+
+Art. 108a Abs. 2, b)
+
 eingefügt
-b)
-Art. 108a Abs. 2, c) eingefügt
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
+Art. 108a Abs. 2, c)
+
+eingefügt
+
+12.03.2020 01.01.2021
 
 Art. 108a Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108a Abs. 4
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108b
 
 Titel geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108b Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108b Abs. 2
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108b Abs. 3
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108b Abs. 4
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108c
 
 Titel geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108c Abs. 1
 
 geändert
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
+Art. 108c Abs. 1, a)
 
-Art. 108c Abs. 1, a) eingefügt
+eingefügt
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
+Art. 108c Abs. 1, b)
 
-Art. 108c Abs. 1, b) eingefügt
+eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108c Abs. 2
 
-12.03.2020
+geändert
 
-01.01.2021
+12.03.2020 01.01.2021
 
-Art. 108c Abs. 2, a) aufgehoben
+Art. 108c Abs. 2, a)
 
-12.03.2020
+aufgehoben
 
-01.01.2021
+Quelle Publikation
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 
-Art. 108c Abs. 2, b) aufgehoben
+155
 
-12.03.2020
+642.1
+Beschluss Inkrafttreten Element
+12.03.2020 01.01.2021
+Art. 108c Abs. 2, b)
 
-01.01.2021
+Änderung
+aufgehoben
 
-Art. 108c Abs. 2, c) aufgehoben
+12.03.2020 01.01.2021
 
-12.03.2020
+Art. 108c Abs. 2, c)
 
-01.01.2021
+aufgehoben
 
-Art. 108c Abs. 2, d) aufgehoben
+12.03.2020 01.01.2021
 
-12.03.2020
+Art. 108c Abs. 2, d)
 
-01.01.2021
+aufgehoben
+
+12.03.2020 01.01.2021
 
 Art. 108c Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108c Abs. 4
 
 geändert
 
-162
+12.03.2020 01.01.2021
 
-Art. 108a Abs. 1,
-d)
-Art. 108a Abs. 2
-
-aufgehoben
-geändert
-
-geändert
-
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-
-642.1
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2021
-
-Element
 Art. 108c Abs. 5
 
-Änderung
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108c Abs. 6
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108d
 
 Titel geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108d Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108d Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108d Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108d Abs. 4
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108d Abs. 5
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108e
 
 Titel geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108e Abs. 1
 
 geändert
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
+Art. 108e Abs. 1, a)
 
-12.03.2020
-
-01.01.2021
-
-12.03.2020
-
-01.01.2021
-
-Art. 108e Abs. 1,
 eingefügt
-a)
-Art. 108e Abs. 1,
+
+12.03.2020 01.01.2021
+
+Art. 108e Abs. 1, b)
+
 eingefügt
-b)
-Art. 108e Abs. 1, c) eingefügt
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
+Art. 108e Abs. 1, c)
+
+eingefügt
+
+12.03.2020 01.01.2021
 
 Art. 108e Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108e Abs. 3
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108e Abs. 4
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108f
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108g
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108h
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108i
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 108j
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Titel 1.3.3
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109
 
 Titel geändert
 
-12.03.2020
+156
 
-01.01.2021
+Quelle Publikation
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 
+642.1
+Beschluss Inkrafttreten Element
+12.03.2020 01.01.2021
 Art. 109 Abs. 1
 
+Änderung
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109a
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109b
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109c
 
 eingefügt
 
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+12.03.2020 01.01.2021
 
-163
-
-642.1
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2021
-
-Element
 Art. 109d
 
-Änderung
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109e
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109f
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109g
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109h
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109i
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 109j
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Titel 1.3.4
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110
 
 Titel geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 1, a)
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 1, b)
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 1, c)
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 1, d)
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 4
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 4, a)
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 4, b)
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110 Abs. 4, c)
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110a
 
 Titel geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110a Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110a Abs. 2
 
 geändert
 
-12.03.2020
+Quelle Publikation
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 
-01.01.2021
+157
 
+642.1
+Beschluss Inkrafttreten Element
+12.03.2020 01.01.2021
 Art. 110a Abs. 3
 
+Änderung
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110b
 
 Titel geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 110b Abs. 2
 
 geändert
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
-
-geändert
-
-12.03.2020
-
-01.01.2021
-
-Art. 110b Abs. 2,
-a)
-Art. 110b Abs. 2,
-b)
-
-164
+Art. 110b Abs. 2, a)
 
 geändert
 
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+12.03.2020 01.01.2021
 
-642.1
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2021
-
-Element
-Änderung
-Art. 110b Abs. 2, c) geändert
-
-12.03.2020
-
-01.01.2021
+Art. 110b Abs. 2, b)
 
 geändert
 
-12.03.2020
+12.03.2020 01.01.2021
 
-01.01.2021
+Art. 110b Abs. 2, c)
 
-Art. 110b Abs. 2,
-d)
+geändert
+
+12.03.2020 01.01.2021
+
+Art. 110b Abs. 2, d)
+
+geändert
+
+12.03.2020 01.01.2021
+
 Art. 110b Abs. 3
 
-12.03.2020
+geändert
 
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 127
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 133 Abs. 4
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 134a
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 135 Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Titel 1.6.4
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146 Abs. 2, a)
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146 Abs. 2, b)
 
 eingefügt
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146 Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146 Abs. 4
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146 Abs. 5
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146 Abs. 6
 
 geändert
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146 Abs. 7
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Art. 146a
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 177 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 178 Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 178 Abs. 3, a)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 178 Abs. 3, b)
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 178 Abs. 3, c)
 
 geändert
 
-12.03.2020
+158
 
-01.01.2020
+Quelle Publikation
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 
+642.1
+Beschluss Inkrafttreten Element
+12.03.2020 01.01.2020
 Art. 178 Abs. 6
 
+Änderung
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 180
 
 Titel geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 180 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 180a
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 181 Abs. 1
 
 geändert
 
-geändert
+12.03.2020 01.01.2020
 
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-
-165
-
-642.1
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2020
-
-Element
 Art. 181 Abs. 1bis
 
-Änderung
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 208 Abs. 5
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 210
 
 Titel geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 210 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 210 Abs. 1, a)
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 210 Abs. 1, b)
 
 aufgehoben
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 210 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 210 Abs. 2, a)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 210 Abs. 2, b)
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 210 Abs. 3
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 212
 
 Titel geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 212 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 212 Abs. 5
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 213 Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 213 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 214 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 214 Abs. 3
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 214a
 
 Titel geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 214a Abs. 1
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 214a Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 218 Abs. 2
 
 geändert
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. 238 Abs. 5
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Titel T1
 
 eingefügt
 
-12.03.2020
+Quelle Publikation
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 
-01.01.2020
+159
 
+642.1
+Beschluss Inkrafttreten Element
+12.03.2020 01.01.2020
 Art. T1-1
 
+Änderung
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. T1-2
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. T1-3
 
 eingefügt
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Art. T1-4
 
 eingefügt
 
-166
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+
+Art. 139 Abs. 3
+Art. 150
+Art. 150 Abs. 1
+Art. 150 Abs. 2
+Art. 150 Abs. 3
+Art. 150a
+Art. 151
+Art. 151a
+Art. 151b
+Art. 152
+Art. 152a
+Art. 152b
+Art. 152c
+Art. 153
+Art. 153b Abs. 1
+Art. 164b Abs. 3
+Art. 167a Abs. 3
+Art. 169 Abs. 3
+Art. 183 Abs. 4
+Art. 192 Abs. 2
+Art. 208 Abs. 4
+Art. 219a
+Art. 219a Abs. 1
+Art. 219a Abs. 2
+Art. 219a Abs. 3
+Art. 219a Abs. 4
+Art. 219a Abs. 5
+Art. 219a Abs. 6
+Art. 222 Abs. 4
+Art. 29 Abs. 1, g), 1.
+Art. 29 Abs. 1, g), 1.1.
+Art. 29 Abs. 1, g), 1.2.
+Art. 29 Abs. 1, g), 1.3.
+Art. 29 Abs. 1, g), 2.1.
+Art. 29 Abs. 1, g), 2.2.
+Art. 29 Abs. 1, g), 2.3.
+Art. 29 Abs. 1, g), 2.4.
+Art. 29 Abs. 1, g), 4.
+Art. 241h
+
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+
+160
+
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
 
 642.1
 
@@ -16098,861 +13544,541 @@ RO/AGS 2020-065,
 Element
 Erlass
 
-Beschluss
-10.03.1976
-
-Inkrafttreten
-01.03.1977
-
-Änderung
+Beschluss Inkrafttreten Änderung
+10.03.1976 01.03.1977
 Erstfassung
 
 Art. 1 Abs. 1, a)
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 1 Abs. 1, a)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 1 Abs. 1, e)
-
-15.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 2 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 2 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 2 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 2 Abs. 5
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 3
 
+15.09.2011
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
 12.03.2020
 
-01.01.2020
-
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 
 Art. 3 Abs. 1
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 3 Abs. 1, a)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 3 Abs. 1, a)
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
-01.01.2020
-
+geändert
 aufgehoben
 
 Art. 3 Abs. 1, b)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 aufgehoben
 
 Art. 3 Abs. 1, c)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 3 Abs. 1, c)
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
-01.01.2020
-
+geändert
 aufgehoben
 
 Art. 3 Abs. 1, d)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 aufgehoben
 
 Art. 3 Abs. 1, e)
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 aufgehoben
 
 Art. 3 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 3 Abs. 2
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
-01.01.2020
-
+geändert
 geändert
 
 Art. 3 Abs. 2, a)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 3 Abs. 2, b)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 3 Abs. 2, c)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 3 Abs. 2, d)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 3 Abs. 2, e)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 3 Abs. 2, f)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
-Quelle Publikation
-RO/AGS 1976 f 203,
-262 | d 205, 272
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-
-167
-
-642.1
-Element
 Art. 3 Abs. 2, g)
 
-Beschluss
-12.03.2020
+12.03.2020 01.01.2020
 
-Inkrafttreten
-01.01.2020
-
-Änderung
 eingefügt
 
 Art. 3 Abs. 3
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 3 Abs. 4
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 4
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 aufgehoben
 
 Art. 4 Abs. 1, b)
 
-14.09.2012
-
-01.01.2013
+14.09.2012 01.01.2013
 
 geändert
 
+01.01.2012
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2020
+
+Quelle Publikation
+RO/AGS 1976 f 203, 262 |
+d 205, 272
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 39/2012; 5/2013
+
+161
+
+642.1
+Element
 Art. 4 Abs. 1, c)
 
-15.05.1992
-
-01.01.1993
-
+Beschluss Inkrafttreten Änderung
+15.05.1992 01.01.1993
 geändert
 
 Art. 4 Abs. 1, e)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 aufgehoben
 
 Art. 4 Abs. 1, g)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 5
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 5a
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 6 Abs. 1
 
-26.09.1986
+27.06.2000 01.01.2001
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
-01.01.1987
-
+totalrevidiert
+eingefügt
 geändert
 
 Art. 6 Abs. 2
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 6 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 6 Abs. 3
 
-26.09.1986
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
-01.01.1987
-
+geändert
 eingefügt
 
 Art. 6a
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 10
 
 27.06.2000
+27.06.2000
+27.06.2000
+26.09.1986
 
 01.01.2001
+01.01.2001
+01.01.2001
+01.01.1987
 
 eingefügt
-
-Art. 9 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
 geändert
-
-Art. 9 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
 geändert
-
-Art. 10
-
-26.09.1986
-
-01.01.1987
-
 totalrevidiert
 
 Art. 10
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 totalrevidiert
 
 Art. 11
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 totalrevidiert
 
 Art. 11
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 11
-
-01.03.2003
-
-01.03.2003
-
-totalrevidiert
-
 Art. 11
 Art. 12 Abs. 2
 
+27.06.2000
+01.03.2003
 09.03.2016
 26.09.1986
 
-01.01.2016
-01.01.1987
-
+totalrevidiert
+totalrevidiert
 totalrevidiert
 geändert
 
 Art. 12 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 12 Abs. 3
 
-26.09.1986
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
-01.01.1987
-
+geändert
 geändert
 
 Art. 13 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 13 Abs. 1
-
-14.09.2012
-
-01.01.2013
-
-geändert
-
 Art. 13 Abs. 1
-
-09.03.2016
-
-01.01.2016
-
-geändert
-
-168
-
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 39/2012;
-5/2013
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-Redaktionelle
-Berichtigung
-BO/Abl. 15/2016
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 15/2016
-
-642.1
-Element
 Art. 13 Abs. 2
-
-Beschluss
-27.06.2000
-
-Inkrafttreten
-01.01.2001
-
-Änderung
-geändert
-
 Art. 13 Abs. 2
 Art. 13a
-
-10.09.2010
-14.09.2012
-
-01.01.2011
-01.01.2013
-
-geändert
-eingefügt
-
 Art. 13b
-
-14.09.2012
-
-01.01.2013
-
-eingefügt
-
 Art. 13c
-
-14.09.2012
-
-01.01.2013
-
-eingefügt
-
 Art. 13d
-
-14.09.2012
-
-01.01.2013
-
-eingefügt
-
 Art. 14 Abs. 2
 
+27.06.2000
+14.09.2012
+09.03.2016
+27.06.2000
+10.09.2010
+14.09.2012
+14.09.2012
+14.09.2012
+14.09.2012
 15.05.1992
 
+01.01.2001
+01.01.2013
+01.01.2016
+01.01.2001
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.1993
 
 geändert
-
-Art. 14 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 
+Art. 14 Abs. 2
 Art. 14 Abs. 2
 Art. 14 Abs. 3
 
-08.11.2007
-26.09.1986
+27.06.2000 01.01.2001
+08.11.2007 01.01.2007
+26.09.1986 01.01.1987
 
-01.01.2007
-01.01.1987
-
+geändert
 geändert
 geändert
 
 Art. 14 Abs. 3
 Art. 14 Abs. 5
-
-08.11.2007
-27.06.2000
-
-01.01.2008
-01.01.2001
-
-aufgehoben
-geändert
-
 Art. 14 Abs. 6
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 14a
 Art. 14b
 Art. 14c
 
 08.11.2007
+27.06.2000
+27.06.2000
+08.11.2007
 08.11.2007
 12.03.2020
 
+01.01.2008
+01.01.2001
+01.01.2001
 01.01.2008
 01.01.2007
 01.01.2020
 
+aufgehoben
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 Art. 15
 Art. 15
-Art. 15 Abs. 1
 
-17.06.2005
-10.09.2010
-27.06.2000
-
-01.01.2006
-01.01.2011
-01.01.2001
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
 
 totalrevidiert
 totalrevidiert
-geändert
 
-Art. 15 Abs. 1, a)
-
-15.05.1992
-
-01.01.1993
-
-geändert
-
-Art. 16 Abs. 1, a)
-
-27.06.2000
+162
 
 01.01.2001
-
-geändert
-
-Art. 16 Abs. 1, b)
-
-26.09.1986
-
+01.03.2003
+01.01.2016
 01.01.1987
-
-geändert
-
-Art. 16 Abs. 1, b)
-
-15.05.1992
-
-01.01.1993
-
-geändert
-
-Art. 16 Abs. 1, b)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 16 Abs. 1, c)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 16 Abs. 1, c)
-Art. 16 Abs. 1, d)
-
-08.11.2007
-15.05.1992
-
-01.01.2008
-01.01.1993
-
-geändert
-aufgehoben
-
-Art. 16 Abs. 1, d)
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
-Art. 16 Abs. 1, f)
-
-15.05.1992
-
-01.01.1993
-
-eingefügt
-
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-
-10.09.2010
-26.09.1986
-
-01.01.2011
-01.01.1987
-
-eingefügt
-aufgehoben
-
-15.05.1992
-
-01.01.1993
-
-eingefügt
-
-Art. 16 Abs. 2
-
-bis
 
 Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+Redaktionelle Berichtigung
+BO/Abl. 15/2016
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 15/2016
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 39/2010
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 39/2012, 5/2013
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 49/2007
-RO/AGS 1986 f 18, 221
-| d 19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
 BO/Abl. 49/2007
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 49/2007
 BO/Abl. 49/2007
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
 BO/Abl. 28/2005
 BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 49/2007
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-
-169
 
 642.1
 Element
+Art. 15 Abs. 1
+Art. 15 Abs. 1, a)
+
+Beschluss Inkrafttreten Änderung
+27.06.2000 01.01.2001
+geändert
+15.05.1992 01.01.1993
+geändert
+
+Art. 16 Abs. 1, a)
+Art. 16 Abs. 1, b)
+
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
+
+geändert
+geändert
+
+Art. 16 Abs. 1, b)
+
+15.05.1992 01.01.1993
+
+geändert
+
+Art. 16 Abs. 1, b)
+Art. 16 Abs. 1, c)
+Art. 16 Abs. 1, c)
+Art. 16 Abs. 1, d)
+
+27.06.2000
+27.06.2000
+08.11.2007
+15.05.1992
+
+geändert
+geändert
+geändert
+aufgehoben
+
+Art. 16 Abs. 1, d)
+Art. 16 Abs. 1, f)
+
+27.06.2000 01.01.2001
+15.05.1992 01.01.1993
+
+eingefügt
+eingefügt
+
+Art. 16 Abs. 1bis
+Art. 16 Abs. 2
+
+10.09.2010 01.01.2011
+26.09.1986 01.01.1987
+
+eingefügt
+aufgehoben
+
+Art. 16 Abs. 2
+
+15.05.1992 01.01.1993
+
+eingefügt
+
 Art. 16 Abs. 3
 
-Beschluss
-26.09.1986
+26.09.1986 01.01.1987
 
-Inkrafttreten
-01.01.1987
-
-Änderung
 aufgehoben
 
 Art. 16 Abs. 3
 Art. 16 Abs. 3
 
-08.11.2007
-12.03.2020
-
-01.01.2008
-01.01.2020
+08.11.2007 01.01.2008
+12.03.2020 01.01.2020
 
 eingefügt
 aufgehoben
@@ -16960,403 +14086,279 @@ aufgehoben
 Art. 16a
 Art. 16a Abs. 1, b)
 
-08.11.2007
-12.03.2020
-
-01.01.2007
-01.01.2020
+08.11.2007 01.01.2007
+12.03.2020 01.01.2020
 
 eingefügt
 geändert
 
 Art. 16b
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 17 Abs. 2
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 eingefügt
 
 Art. 18 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 18 Abs. 3, c)
+Art. 18 Abs. 4
 
-27.06.2000
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
-01.01.2001
-
+eingefügt
 eingefügt
 
 Art. 18 Abs. 4
 
-26.09.1986
-
-01.01.1987
-
-eingefügt
-
-Art. 18 Abs. 4
-
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 18 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 18 Abs. 5
 Art. 19 Abs. 1, d)
-
-13.09.2001
-27.06.2000
-
-01.01.2003
-01.01.2001
-
-eingefügt
-geändert
-
 Art. 19 Abs. 1, d)
 Art. 19 Abs. 1, e)
 
+27.06.2000
+13.09.2001
+27.06.2000
 10.09.2010
 15.05.1992
 
-01.01.2011
-01.01.1993
-
+geändert
+eingefügt
+geändert
 geändert
 geändert
 
 Art. 19 Abs. 1, e)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 19 Abs. 1, f)
+Art. 20 Abs. 1, b)
 
-27.06.2000
+27.06.2000 01.01.2001
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
-01.01.2001
-
+geändert
 aufgehoben
-
-Art. 20 Abs. 1, b)
-
-26.09.1986
-
-01.01.1987
-
 geändert
 
 Art. 20 Abs. 1, b)
+Art. 20 Abs. 1, d)
 
-27.06.2000
+27.06.2000 01.01.2001
+15.05.1992 01.01.1993
 
-01.01.2001
-
+geändert
 geändert
 
 Art. 20 Abs. 1, d)
-
-15.05.1992
-
-01.01.1993
-
-geändert
-
-Art. 20 Abs. 1, d)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 20 Abs. 1, e)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 20 Abs. 1, f)
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
+27.06.2000 01.01.2001
+27.06.2000 01.01.2001
 
 geändert
+geändert
+geändert
 
-Art. 20 Abs. 1, g)
-
-15.05.1992
-
+01.01.2001
+01.01.2001
+01.01.2008
 01.01.1993
 
-eingefügt
-
-Art. 20 Abs. 1, g)
-
-27.06.2000
-
 01.01.2001
-
-geändert
-
-Art. 20 Abs. 1, h)
-
-15.05.1992
-
+01.01.2003
+01.01.2001
+01.01.2011
 01.01.1993
-
-eingefügt
-
-Art. 20 Abs. 1, h)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 20 Abs. 1, i)
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
-Art. 20 Abs. 1, i)
-
-12.03.2020
-
-01.01.2020
-
-geändert
-
-170
 
 Quelle Publikation
-RO/AGS 1986 f 18, 221
-| d 19, 234
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 49/2007
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 49/2007
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 49/2007
+RO/AGS 2020-065, 2020066
+BO/Abl. 49/2007
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 43/2001
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2010
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+
+163
 
 642.1
 Element
+Art. 20 Abs. 1, g)
+
+Beschluss Inkrafttreten Änderung
+15.05.1992 01.01.1993
+eingefügt
+
+Art. 20 Abs. 1, g)
+Art. 20 Abs. 1, h)
+
+27.06.2000 01.01.2001
+15.05.1992 01.01.1993
+
+geändert
+eingefügt
+
+Art. 20 Abs. 1, h)
+Art. 20 Abs. 1, i)
+Art. 20 Abs. 1, i)
+
+27.06.2000 01.01.2001
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
+
+geändert
+eingefügt
+geändert
+
 Art. 20 Abs. 1, ibis)
 
-Beschluss
-12.03.2020
+12.03.2020 01.01.2020
 
-Inkrafttreten
-01.01.2020
-
-Änderung
 eingefügt
 
 Art. 20 Abs. 1, iter)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 20 Abs. 1, j)
-
-14.09.2012
-
-01.01.2013
-
-eingefügt
-
 Art. 20 Abs. 1, j)
 
-12.03.2020
+14.09.2012 01.01.2013
+12.03.2020 01.01.2020
 
-01.01.2020
-
+eingefügt
 geändert
 
 Art. 20 Abs. 1, k)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 22 Abs. 1, c)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 22 Abs. 1, c)
-
-14.09.2012
-
-01.01.2013
-
-geändert
-
 Art. 22 Abs. 1, d)
 
-15.05.1992
+14.09.2012 01.01.2013
+15.05.1992 01.01.1993
 
-01.01.1993
-
+geändert
 eingefügt
 
 Art. 22 Abs. 1, d)
+Art. 22 Abs. 2
 
-14.09.2012
-
-01.01.2013
+14.09.2012 01.01.2013
+15.05.1992 01.01.1993
 
 aufgehoben
-
-Art. 22 Abs. 2
-
-15.05.1992
-
-01.01.1993
-
 geändert
 
 Art. 22 Abs. 2
-
-14.09.2012
-
-01.01.2013
-
-geändert
-
 Art. 23 Abs. 1
 Art. 23 Abs. 2, d)
-
-09.03.2016
-27.06.2000
-
-01.01.2016
-01.01.2001
-
-geändert
-eingefügt
-
 Art. 23 Abs. 2, e)
 Art. 23 Abs. 3
-
-09.03.2016
-27.06.2000
-
-01.01.2016
-01.01.2001
-
-eingefügt
-eingefügt
-
 Art. 24 Abs. 4
 
+14.09.2012
+09.03.2016
+27.06.2000
+09.03.2016
+27.06.2000
 15.05.1992
 
+01.01.2013
+01.01.2016
+01.01.2001
+01.01.2016
+01.01.2001
 01.01.1993
 
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 Art. 24 Abs. 4
 Art. 24 Abs. 4
 Art. 25 Abs. 1, d)
 
-17.06.2005
-10.09.2010
-15.05.1992
-
-01.01.2006
-01.01.2011
-01.01.1993
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+15.05.1992 01.01.1993
 
 geändert
 geändert
@@ -17366,323 +14368,283 @@ Art. 25 Abs. 1, e)
 Art. 25 Abs. 1, e)
 Art. 26 Abs. 1
 
-17.06.2005
-10.09.2010
-26.09.1986
-
-01.01.2006
-01.01.2011
-01.01.1987
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+26.09.1986 01.01.1987
 
 eingefügt
 geändert
 geändert
 
 Art. 26 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 26 Abs. 1
 Art. 26 Abs. 1
 Art. 27 Abs. 1
 
+27.06.2000
 17.06.2005
 10.09.2010
 26.09.1986
 
+01.01.2001
 01.01.2006
 01.01.2011
 01.01.1987
 
+geändert
 geändert
 geändert
 geändert
 
 Art. 27 Abs. 1
 Art. 27 Abs. 3
-
-13.09.2001
-27.06.2000
-
-01.01.2003
-01.01.2001
-
-geändert
-aufgehoben
-
 Art. 27 Abs. 3
 Art. 27a
 
 13.09.2001
+27.06.2000
+13.09.2001
 12.03.2020
 
 01.01.2003
+01.01.2001
+01.01.2003
 01.01.2020
 
+geändert
+aufgehoben
 eingefügt
 eingefügt
 
 Art. 28
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 totalrevidiert
 
 Art. 28
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 28 Abs. 2
 
-12.12.2008
+27.06.2000 01.01.2001
+12.12.2008 01.01.2010
 
-01.01.2010
-
+totalrevidiert
 geändert
 
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 39/2012;
-5/2013
-BO/Abl. 15/2016
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 15/2016
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 3/2009
+164
 
-171
+Quelle Publikation
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 39/2012, 5/2013
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 39/2012, 5/2013
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 39/2012; 5/2013
+BO/Abl. 15/2016
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 15/2016
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 43/2001
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 43/2001
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 3/2009
 
 642.1
 Element
 Art. 28 Abs. 2
 
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2020
-
-Änderung
+Beschluss Inkrafttreten Änderung
+12.03.2020 01.01.2020
 geändert
 
 Art. 28 Abs. 2bis
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 28 Abs. 4
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 29 Abs. 1, a)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 29 Abs. 1, a)
 Art. 29 Abs. 1, a)
 Art. 29 Abs. 1, b)
+Art. 29 Abs. 1, c)
 
+27.06.2000
 08.11.2007
 10.09.2010
 27.06.2000
+15.05.1992
 
+01.01.2001
 01.01.2007
 01.01.2010
 01.01.2001
-
-geändert
-geändert
-geändert
-
-Art. 29 Abs. 1, c)
-
-15.05.1992
-
 01.01.1993
+
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Art. 29 Abs. 1, d)
+
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 29 Abs. 1, d)
 
-26.09.1986
-
-01.01.1987
-
-geändert
-
-Art. 29 Abs. 1, d)
-
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 29 Abs. 1, e)
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 29 Abs. 1, f)
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 29 Abs. 1, g)
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 29 Abs. 1, g)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 29 Abs. 1, g)
+Art. 29 Abs. 1, g)
+Art. 29 Abs. 1, g)
+Art. 29 Abs. 1, g)
+Art. 29 Abs. 1, g), 1.
+Art. 29 Abs. 1, g), 1.1.
+Art. 29 Abs. 1, g), 1.2.
+Art. 29 Abs. 1, g), 1.3.
+Art. 29 Abs. 1, g), 2.1.
+Art. 29 Abs. 1, g), 2.2.
+Art. 29 Abs. 1, g), 2.3.
+Art. 29 Abs. 1, g), 2.4.
+Art. 29 Abs. 1, g), 4.
+Art. 29 Abs. 1, h)
 
 27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 29 Abs. 1, g)
-Art. 29 Abs. 1, g)
-Art. 29 Abs. 1, g)
-
 17.06.2005
 10.09.2010
 14.09.2012
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+07.09.2023
+26.09.1986
 
+01.01.2001
 01.01.2006
 01.01.2011
 01.01.2013
-
-geändert
-geändert
-geändert
-
-Art. 29 Abs. 1, h)
-
-26.09.1986
-
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.1987
 
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 
 Art. 29 Abs. 1, h)
+Art. 29 Abs. 1, i)
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
 aufgehoben
-
-Art. 29 Abs. 1, i)
-
-26.09.1986
-
-01.01.1987
-
 eingefügt
 
 Art. 29 Abs. 1, i)
 Art. 29 Abs. 1, j)
 
-12.12.2008
-26.09.1986
-
-01.01.2009
-01.01.1987
+12.12.2008 01.01.2009
+26.09.1986 01.01.1987
 
 geändert
 eingefügt
 
 Art. 29 Abs. 1, j)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
@@ -17690,300 +14652,219 @@ Art. 29 Abs. 1, j)
 Art. 29 Abs. 1, j)
 Art. 29 Abs. 1, k)
 
-17.06.2005
-10.09.2010
-15.05.1992
-
-01.01.2006
-01.01.2011
-01.01.1993
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+15.05.1992 01.01.1993
 
 geändert
 geändert
 eingefügt
 
 Art. 29 Abs. 1, k)
-
-27.06.2000
-
-01.01.2001
-
-aufgehoben
-
 Art. 29 Abs. 1, k)
 Art. 29 Abs. 1, k)
 Art. 29 Abs. 1, l)
 Art. 29 Abs. 1, m)
-Art. 29 Abs. 1, n)
 
+27.06.2000
 17.06.2005
 10.09.2010
 10.09.2010
 10.09.2010
-14.09.2012
 
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+01.01.2001
 01.01.2006
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2013
-
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-172
 
 Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 49/2007
 BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 28/2005
 BO/Abl. 39/2010
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
 BO/Abl. 3/2009
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 BO/Abl. 28/2005
 BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 28/2005
 BO/Abl. 39/2010
 BO/Abl. 39/2010
 BO/Abl. 39/2010
-BO/Abl. 39/2012,
-5/2013
+
+165
 
 642.1
 Element
+Art. 29 Abs. 1, n)
 Art. 29 Abs. 2
 
-Beschluss
-26.09.1986
-
-Inkrafttreten
-01.01.1987
-
-Änderung
+Beschluss Inkrafttreten Änderung
+14.09.2012 01.01.2013
+eingefügt
+26.09.1986 01.01.1987
 geändert
 
 Art. 29 Abs. 2
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 29 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 29 Abs. 3
 
-26.09.1986
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
-01.01.1987
-
+geändert
 aufgehoben
 
 Art. 30 Abs. 1, b)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 30 Abs. 1, b)
-
-14.09.2012
-
-01.01.2013
-
-geändert
-
 Art. 30 Abs. 1, e)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 31 Abs. 1, a)
 
+27.06.2000
+14.09.2012
+27.06.2000
 26.09.1986
 
-01.01.1987
-
+geändert
+geändert
+geändert
 aufgehoben
 
 Art. 31 Abs. 1, a)
 Art. 31 Abs. 1, b)
 
-10.09.2011
-29.09.1986
-
-01.01.2010
-01.01.1987
+10.09.2011 01.01.2010
+29.09.1986 01.01.1987
 
 geändert
 geändert
 
 Art. 31 Abs. 1, b)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 31 Abs. 1, b)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 31 Abs. 1, b)
 Art. 31 Abs. 1, d)
 
-12.12.2008
-26.09.1986
+27.06.2000 01.01.2001
+12.12.2008 01.01.2009
+26.09.1986 01.01.1987
 
-01.01.2009
-01.01.1987
-
+geändert
 geändert
 geändert
 
 Art. 31 Abs. 1, d)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 aufgehoben
 
 Art. 31 Abs. 1, d)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 31 Abs. 1, d)
 Art. 31 Abs. 1, d)
 Art. 31 Abs. 1, e)
 
+27.06.2000
 12.12.2008
 10.09.2010
 26.09.1986
 
+01.01.2001
 01.01.2009
 01.01.2011
 01.01.1987
 
+geändert
 eingefügt
 aufgehoben
 geändert
 
 Art. 31 Abs. 1, e)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 31 Abs. 1, f)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
+Art. 31 Abs. 1, g)
 Art. 31 Abs. 1, g)
 
 27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 31 Abs. 1, g)
-
+27.06.2000
+27.06.2000
 12.03.2020
 
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.2020
 
+geändert
+geändert
+geändert
 geändert
 
 Art. 31 Abs. 1, h)
 Art. 31 Abs. 1, i)
-
-12.12.2008
-14.09.2012
-
-01.01.2009
-01.01.2013
-
-eingefügt
-eingefügt
-
 Art. 31 Abs. 1, i)
 
-12.03.2020
+12.12.2008 01.01.2009
+14.09.2012 01.01.2013
+12.03.2020 01.01.2020
 
-01.01.2020
-
+eingefügt
+eingefügt
 geändert
 
 Art. 31 Abs. 2
@@ -17991,244 +14872,195 @@ Art. 31 Abs. 3
 Art. 31a
 Art. 31a Abs. 2
 Art. 32
+Art. 32 Abs. 1
 
 13.09.2001
 13.09.2001
 17.06.2005
 10.09.2010
 01.03.2003
-
-01.01.2003
-01.01.2003
-01.01.2006
-01.01.2010
-01.03.2003
+26.09.1986
 
 geändert
 geändert
 eingefügt
 eingefügt
 totalrevidiert
+geändert
 
-Art. 32 Abs. 1
+Art. 32 Abs. 2
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
+Art. 32 Abs. 3
+
+26.09.1986 01.01.1987
+
+geändert
+
+Art. 32 Abs. 3
+
+15.05.1992 01.01.1993
+
+geändert
+
+Art. 32 Abs. 3
+
+12.03.2020 01.01.2020
+
+geändert
+
+Art. 32 Abs. 3, a)
+Art. 32 Abs. 3, a)
+Art. 32 Abs. 3, a)
+
+27.06.2000 01.01.2001
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+
+geändert
+geändert
+geändert
+
+166
+
+01.01.2001
+01.01.2013
+01.01.2001
+01.01.1987
+
+01.01.2003
+01.01.2003
+01.01.2006
+01.01.2010
+01.03.2003
+01.01.1987
+
 Quelle Publikation
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
+BO/Abl. 39/2012, 5/2013
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
 BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 3/2009
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 3/2009
 BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
 BO/Abl. 3/2009
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2020-065, 2020066
 BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 28/2005
 BO/Abl. 39/2010
-Redaktionelle
-Berichtigung
-RO/AGS 1986 f 18, 221
-| d 19, 234
-
-173
+Redaktionelle Berichtigung
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
 
 642.1
 Element
-Art. 32 Abs. 2
-
-Beschluss
-26.09.1986
-
-Inkrafttreten
-01.01.1987
-
-Änderung
-geändert
-
-Art. 32 Abs. 3
-
-26.09.1986
-
-01.01.1987
-
-geändert
-
-Art. 32 Abs. 3
-
-15.05.1992
-
-01.01.1993
-
-geändert
-
-Art. 32 Abs. 3
-
-12.03.2020
-
-01.01.2020
-
-geändert
-
-Art. 32 Abs. 3, a)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 32 Abs. 3, a)
-Art. 32 Abs. 3, a)
+Art. 32 Abs. 3, b)
 Art. 32 Abs. 3, b)
 
-17.06.2005
-10.09.2010
-27.06.2000
-
-01.01.2006
-01.01.2011
-01.01.2001
-
+Beschluss Inkrafttreten Änderung
+27.06.2000 01.01.2001
 geändert
-geändert
-geändert
-
-Art. 32 Abs. 3, b)
-
-12.03.2020
-
-01.01.2020
-
+12.03.2020 01.01.2020
 geändert
 
 Art. 32 Abs. 4
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 32 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 32 Abs. 4
 Art. 32 Abs. 5
-
-10.09.2010
-27.06.2000
-
-01.01.2011
-01.01.2001
-
-geändert
-geändert
-
 Art. 32 Abs. 6
 
+27.06.2000
+10.09.2010
+27.06.2000
 12.03.2020
 
+01.01.2001
+01.01.2011
+01.01.2001
 01.01.2020
 
 geändert
+geändert
+geändert
+geändert
 
 Art. 33 Abs. 1
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 33 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 33 Abs. 2
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 33 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 33 Abs. 2
 Art. 33 Abs. 2
 Art. 33a
 Art. 33a Abs. 2
 
+27.06.2000
 17.06.2005
 08.11.2007
 08.11.2007
 12.03.2020
 
-01.01.2006
-01.01.2008
-01.01.2008
-01.01.2020
-
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -18236,28 +15068,17 @@ geändert
 
 Art. 33a Abs. 5
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 33a Abs. 6
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 33b
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 33b
 Art. 33b Abs. 1
 Art. 33b Abs. 1
@@ -18266,6 +15087,7 @@ Art. 33b Abs. 4
 Art. 33c
 Art. 33c Abs. 1
 
+27.06.2000
 08.11.2007
 10.09.2010
 09.03.2016
@@ -18274,6 +15096,85 @@ Art. 33c Abs. 1
 08.11.2007
 12.03.2020
 
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+Art. 33c Abs. 2
+Art. 33c Abs. 2
+
+01.11.2007 01.01.2007
+12.03.2020 01.01.2020
+
+eingefügt
+geändert
+
+Art. 33d
+Art. 33d
+Titel 1.1.3
+
+08.11.2007 01.01.2007
+10.09.2010 01.01.2011
+26.09.1986 01.01.1987
+
+eingefügt
+Titel geändert
+aufgehoben
+
+Art. 34
+
+26.09.1986 01.01.1987
+
+aufgehoben
+
+Art. 35
+
+26.09.1986 01.01.1987
+
+aufgehoben
+
+Art. 36
+
+26.09.1986 01.01.1987
+
+aufgehoben
+
+Art. 37
+
+26.09.1986 01.01.1987
+
+aufgehoben
+
+Art. 38
+
+26.09.1986 01.01.1987
+
+aufgehoben
+
+Art. 39
+
+26.09.1986 01.01.1987
+
+aufgehoben
+
+Art. 40
+
+26.09.1986 01.01.1987
+
+aufgehoben
+
+01.01.2001
+01.01.2006
+01.01.2008
+01.01.2008
+01.01.2020
+
+01.01.2001
 01.01.2008
 01.01.2011
 01.01.2016
@@ -18282,541 +15183,297 @@ Art. 33c Abs. 1
 01.01.2007
 01.01.2020
 
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
-Art. 33c Abs. 2
-Art. 33c Abs. 2
-
-01.11.2007
-12.03.2020
-
-01.01.2007
-01.01.2020
-
-eingefügt
-geändert
-
-Art. 33d
-
-08.11.2007
-
-01.01.2007
-
-eingefügt
-
-174
-
 Quelle Publikation
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 28/2005
 BO/Abl. 49/2007
 BO/Abl. 49/2007
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 49/2007
 BO/Abl. 39/2010
 BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 49/2007
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
 BO/Abl. 49/2007
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
 BO/Abl. 49/2007
+BO/Abl. 39/2010
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+
+167
 
 642.1
 Element
-Art. 33d
-Titel 1.1.3
-
-Beschluss
-10.09.2010
-26.09.1986
-
-Inkrafttreten
-01.01.2011
-01.01.1987
-
-Änderung
-Titel geändert
-aufgehoben
-
-Art. 34
-
-26.09.1986
-
-01.01.1987
-
-aufgehoben
-
-Art. 35
-
-26.09.1986
-
-01.01.1987
-
-aufgehoben
-
-Art. 36
-
-26.09.1986
-
-01.01.1987
-
-aufgehoben
-
-Art. 37
-
-26.09.1986
-
-01.01.1987
-
-aufgehoben
-
-Art. 38
-
-26.09.1986
-
-01.01.1987
-
-aufgehoben
-
-Art. 39
-
-26.09.1986
-
-01.01.1987
-
-aufgehoben
-
-Art. 40
-
-26.09.1986
-
-01.01.1987
-
-aufgehoben
-
 Art. 41
 
-26.09.1986
-
-01.01.1987
-
+Beschluss Inkrafttreten Änderung
+26.09.1986 01.01.1987
 aufgehoben
 
 Art. 42
 
-26.09.1986
-
-01.01.1987
-
-aufgehoben
+26.09.1986 01.01.1987
 
 Art. 43
 
-26.09.1986
-
-01.01.1987
-
-aufgehoben
+26.09.1986 01.01.1987
 
 Art. 44 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 44 Abs. 2
 
-26.09.1986
-
-01.01.1987
-
-eingefügt
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
 Art. 46 Abs. 1, b)
 
-26.09.1986
-
-01.01.1987
-
-geändert
+26.09.1986 01.01.1987
 
 Art. 46 Abs. 1, b)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 46 Abs. 1, c)
 
-26.09.1986
-
-01.01.1987
-
-geändert
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
 Art. 46 Abs. 1, c)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 46 Abs. 1, d)
 
-26.09.1986
-
-01.01.1987
-
-geändert
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
 Art. 46 Abs. 1, d)
+Art. 46 Abs. 1, e)
 
-27.06.2000
-
-01.01.2001
-
-geändert
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
 Art. 46 Abs. 1, e)
 
-26.09.1986
-
-01.01.1987
-
-eingefügt
+15.05.1992 01.01.1993
 
 Art. 46 Abs. 1, e)
-
-15.05.1992
-
-01.01.1993
-
-geändert
-
-Art. 46 Abs. 1, e)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 47 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 48 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 48 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 48 Abs. 3
 
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
 26.09.1986
 
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.1987
 
-geändert
-
 Art. 48 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 48 Abs. 3
-
-10.09.2010
-
-01.01.2011
-
-geändert
-
-Quelle Publikation
-BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/200
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-
-175
-
-642.1
-Element
 Art. 48 Abs. 4
 Art. 50 Abs. 2
-
-Beschluss
-13.09.2001
-27.06.2000
-
-Inkrafttreten
-01.01.2001
-01.01.2001
-
-Änderung
-eingefügt
-geändert
-
 Art. 51 Abs. 1, c)
 
+27.06.2000
+10.09.2010
+13.09.2001
+27.06.2000
 09.09.2016
 
+01.01.2001
+01.01.2011
+01.01.2001
+01.01.2001
 15.04.2019
-
-geändert
 
 Art. 51 Abs. 1, d)
 
-09.09.2016
-
-15.04.2019
-
-eingefügt
+09.09.2016 15.04.2019
 
 Art. 52
-
-01.03.2003
-
-01.03.2003
-
-totalrevidiert
-
 Art. 52 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 52 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 52 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 52 Abs. 7
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 53 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 53 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 53a
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 54
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 54 Abs. 1, b)
 
+01.03.2003
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
 12.03.2020
 
-01.01.2020
-
-aufgehoben
-
 Art. 55
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 55 Abs. 2
 
-15.05.1992
-
-01.01.1993
-
-eingefügt
+27.06.2000 01.01.2001
+15.05.1992 01.01.1993
 
 Art. 56
 
-26.09.1986
-
-01.01.1987
-
-aufgehoben
+26.09.1986 01.01.1987
 
 Art. 56
 
-15.05.1992
-
-01.01.1993
-
-wieder in Kraft
+15.05.1992 01.01.1993
 
 Art. 56
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 56 Abs. 1
+
+27.06.2000 01.01.2001
+08.11.2007 01.01.2008
+
+168
+
+01.03.2003
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2020
+
+Quelle Publikation
+RO/AGS 1986 f 18, 221 | d
+19, 234
+aufgehoben
+RO/AGS 1986 f 18, 221 | d
+19, 234
+aufgehoben
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+BO/Abl. 29/2000, 51/2000
+eingefügt
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+BO/Abl. 29/2000, 51/200
+geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+BO/Abl. 29/2000, 51/2000
+eingefügt
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+BO/Abl. 29/2000, 51/2000
+eingefügt
+BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 39/2010
+eingefügt
+BO/Abl. 43/2001
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+RO/AGS 2019-023, 2019024
+eingefügt
+RO/AGS 2019-023, 2019024
+totalrevidiert
+Redaktionelle Berichtigung
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 29/2000, 51/2000
+eingefügt
+BO/Abl. 29/2000, 51/2000
+eingefügt
+BO/Abl. 29/2000, 51/2000
+eingefügt
+BO/Abl. 29/2000, 51/2000
+eingefügt
+BO/Abl. 29/2000, 51/2000
+totalrevidiert
+BO/Abl. 29/2000, 51/2000
+aufgehoben
+RO/AGS 2020-065, 2020066
+totalrevidiert
+BO/Abl. 29/2000, 51/2000
+eingefügt
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+aufgehoben
+RO/AGS 1986 f 18, 221 | d
+19, 234
+wieder in Kraft RO/AGS 1992 f 141, 359 |
+d 149, 379
+totalrevidiert
+BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 49/2007
+
+642.1
+Element
 Art. 56 Abs. 2
 Art. 56 Abs. 4
 Art. 56 Abs. 5
@@ -18824,8 +15481,16 @@ Art. 56 Abs. 6
 Art. 56 Abs. 6
 Art. 56 Abs. 7
 Art. 56a
+Art. 57 Abs. 2
+Art. 59 Abs. 1, a)
+Art. 59 Abs. 1, a)
+Art. 59 Abs. 1, b)
+Art. 59 Abs. 1, b)
+Art. 59 Abs. 2
+Art. 59 Abs. 2
+Art. 60 Abs. 3
 
-08.11.2007
+Beschluss
 10.09.2010
 12.12.2008
 12.12.2008
@@ -18833,8 +15498,16 @@ Art. 56a
 09.03.2016
 12.12.2008
 14.09.2012
+27.06.2000
+17.06.2005
+10.09.2010
+17.06.2005
+10.09.2010
+17.06.2005
+14.09.2012
+15.05.1992
 
-01.01.2008
+Inkrafttreten
 01.01.2011
 01.01.2009
 01.01.2009
@@ -18842,129 +15515,18 @@ Art. 56a
 01.01.2016
 01.01.2009
 01.01.2013
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-Art. 57 Abs. 2
-
-27.06.2000
-
 01.01.2001
-
-aufgehoben
-
-Art. 59 Abs. 1, a)
-Art. 59 Abs. 1, a)
-Art. 59 Abs. 1, b)
-Art. 59 Abs. 1, b)
-Art. 59 Abs. 2
-Art. 59 Abs. 2
-
-17.06.2005
-10.09.2010
-17.06.2005
-10.09.2010
-17.06.2005
-14.09.2012
-
 01.01.2006
 01.01.2011
 01.01.2006
 01.01.2011
 01.01.2006
 01.01.2013
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-176
-
-Quelle Publikation
-BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2019-023,
-2019-024
-RO/AGS 2019-023,
-2019-024
-Redaktionelle
-Berichtigung
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 49/2007
-BO/Abl. 39/2010
-BO/Abl. 3/2009
-BO/Abl. 3/2009
-BO/Abl. 3/2009
-BO/Abl. 15/2016
-BO/Abl. 3/2009
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 28/2005
-BO/Abl. 39/2012,
-5/2013
-
-642.1
-Element
-Art. 60 Abs. 3
-
-Beschluss
-15.05.1992
-
-Inkrafttreten
 01.01.1993
-
-Änderung
-aufgehoben
 
 Art. 60 Abs. 4
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 aufgehoben
 
@@ -18977,37 +15539,6 @@ Art. 63
 Art. 64
 Art. 65
 Art. 65 Abs. 1
-
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-27.06.2000
-
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2001
-
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-
 Art. 65 Abs. 1
 Art. 66 Abs. 1
 Art. 66 Abs. 2
@@ -19016,6 +15547,15 @@ Art. 66 Abs. 4
 Art. 67
 Art. 67 Abs. 1
 
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+27.06.2000
 10.09.2010
 13.09.2001
 13.09.2001
@@ -19024,14 +15564,15 @@ Art. 67 Abs. 1
 13.09.2001
 26.09.1986
 
-01.01.2011
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.1987
-
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -19042,967 +15583,712 @@ geändert
 
 Art. 67 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 68
 Art. 69
 
-13.09.2001
-26.09.1986
-
-01.01.2003
-01.01.1987
+13.09.2001 01.01.2003
+26.09.1986 01.01.1987
 
 aufgehoben
 totalrevidiert
 
 Art. 69
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 totalrevidiert
 
 Art. 69
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 69
 Art. 70
 Art. 71
 
+27.06.2000
 13.09.2001
 13.09.2001
 26.09.1986
 
-01.01.2003
-01.01.2003
-01.01.1987
-
+totalrevidiert
 aufgehoben
 aufgehoben
 totalrevidiert
 
 Art. 72 Abs. 1, c)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 72 Abs. 1, c)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 73 Abs. 2
 Art. 74 Abs. 1
 
-10.09.2010
-12.03.2020
+27.06.2000 01.01.2001
+10.09.2010 01.01.2011
+12.03.2020 01.01.2020
 
-01.01.2011
-01.01.2020
-
+geändert
 eingefügt
 geändert
 
 Art. 74 Abs. 1, a)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2001
+01.01.2011
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.1987
+
+01.01.2001
+01.01.2003
+01.01.2003
+01.01.1987
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+Quelle Publikation
+BO/Abl. 39/2010
+BO/Abl. 3/2009
+BO/Abl. 3/2009
+BO/Abl. 3/2009
+BO/Abl. 15/2016
+BO/Abl. 3/2009
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 28/2005
+BO/Abl. 39/2012, 5/2013
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2010
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 43/2001
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+
+169
+
+642.1
+Element
 Art. 74 Abs. 1, b)
 
-12.03.2020
-
-01.01.2020
-
+Beschluss Inkrafttreten Änderung
+12.03.2020 01.01.2020
 geändert
 
 Art. 74 Abs. 1, c)
 
-12.03.2020
-
-01.01.2020
-
-geändert
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 1, d)
 
-12.03.2020
-
-01.01.2020
-
-eingefügt
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 2
 
-12.03.2020
-
-01.01.2020
-
-geändert
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 2, a)
 
-12.03.2020
-
-01.01.2020
-
-geändert
+12.03.2020 01.01.2020
 
 Art. 74 Abs. 2, b)
 
-15.05.1992
+15.05.1992 01.01.1993
 
-01.01.1993
-
-aufgehoben
-
-Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 43/2001
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-
-177
-
-642.1
-Element
 Art. 74 Abs. 2, c)
 
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2020
-
-Änderung
-geändert
+12.03.2020 01.01.2020
 
 Art. 75 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 77
 Art. 77
-
-13.09.2001
-01.03.2003
-
-01.01.2003
-01.03.2003
-
-Titel geändert
-totalrevidiert
-
 Art. 77 Abs. 2
 Art. 77 Abs. 3
-
-13.09.2001
-27.06.2000
-
-01.01.2003
-01.01.2001
-
-geändert
-geändert
-
 Art. 77 Abs. 3
 Art. 77 Abs. 4
-
-13.09.2001
-27.06.2000
-
-01.01.2003
-01.01.2001
-
-geändert
-eingefügt
-
 Art. 77 Abs. 4
 Art. 77 Abs. 5
-
-13.09.2001
-27.06.2000
-
-01.01.2003
-01.01.2001
-
-geändert
-eingefügt
-
 Art. 79 Abs. 1, b)
 
+27.06.2000
+13.09.2001
+01.03.2003
+13.09.2001
+27.06.2000
+13.09.2001
+27.06.2000
+13.09.2001
+27.06.2000
 15.05.1992
 
-01.01.1993
-
-geändert
-
 Art. 79 Abs. 1, c)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 79 Abs. 1, d)
 
-26.09.1986
-
-01.01.1987
-
-geändert
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
 Art. 79 Abs. 1, e)
 
-26.09.1986
-
-01.01.1987
-
-geändert
+26.09.1986 01.01.1987
 
 Art. 79 Abs. 1, f)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 79 Abs. 1, g)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 79 Abs. 1, h)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 79 Abs. 1, i)
 Art. 79 Abs. 2
 
+27.06.2000
+27.06.2000
+27.06.2000
 10.09.2010
 26.09.1986
 
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.2010
 01.01.1987
 
-eingefügt
-geändert
-
 Art. 79 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 79 Abs. 2
 Art. 79 Abs. 2
 Art. 79 Abs. 3
 
+27.06.2000
 17.06.2005
 10.09.2010
 26.09.1986
 
+01.01.2001
 01.01.2006
 01.01.2010
 01.01.1987
 
-geändert
-geändert
-eingefügt
-
 Art. 79 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 79 Abs. 3
 Art. 79 Abs. 3
 Art. 79 Abs. 4
 
+27.06.2000
 17.06.2005
 10.09.2010
 26.09.1986
 
+01.01.2001
 01.01.2006
 01.01.2011
 01.01.1987
 
-geändert
-geändert
-eingefügt
-
 Art. 79 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-aufgehoben
-
 Art. 81 Abs. 1, d)
 
-15.05.1992
-
-01.01.1993
-
-aufgehoben
+27.06.2000 01.01.2001
+15.05.1992 01.01.1993
 
 Art. 81 Abs. 1, e)
 
-26.09.1986
-
-01.01.1987
-
-aufgehoben
+26.09.1986 01.01.1987
 
 Art. 81 Abs. 1, e)
 
-15.05.1992
-
-01.01.1993
-
-wieder in Kraft
+15.05.1992 01.01.1993
 
 Art. 81 Abs. 2
 
-15.05.1992
+15.05.1992 01.01.1993
 
+Art. 82 Abs. 1, b)
+
+27.06.2000 01.01.2001
+
+170
+
+01.01.2001
+01.01.2003
+01.03.2003
+01.01.2003
+01.01.2001
+01.01.2003
+01.01.2001
+01.01.2003
+01.01.2001
 01.01.1993
 
-geändert
-
-178
-
 Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 2020-065, 2020066
+geändert
+RO/AGS 2020-065, 2020066
+eingefügt
+RO/AGS 2020-065, 2020066
+geändert
+RO/AGS 2020-065, 2020066
+geändert
+RO/AGS 2020-065, 2020066
+aufgehoben
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 2020-065, 2020066
+geändert
+BO/Abl. 29/2000, 51/2000
+Titel geändert BO/Abl. 43/2001
+totalrevidiert
+Redaktionelle Berichtigung
+geändert
 BO/Abl. 43/2001
-Redaktionelle
-Berichtigung
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
 BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
+eingefügt
+BO/Abl. 29/2000, 51/2000
+geändert
 BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
+eingefügt
+BO/Abl. 29/2000, 51/2000
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 29/2000, 51/2000
+eingefügt
 BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
+geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
 BO/Abl. 28/2005
+geändert
 BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
+eingefügt
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
 BO/Abl. 28/2005
+geändert
 BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
+eingefügt
+RO/AGS 1986 f 18, 221 | d
+19, 234
+aufgehoben
+BO/Abl. 29/2000, 51/2000
+aufgehoben
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+aufgehoben
+RO/AGS 1986 f 18, 221 | d
+19, 234
+wieder in Kraft RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+BO/Abl. 29/2000, 51/2000
 
 642.1
 Element
 Art. 82 Abs. 1, b)
-
-Beschluss
-27.06.2000
-
-Inkrafttreten
-01.01.2001
-
-Änderung
-geändert
-
-Art. 82 Abs. 1, b)
 Art. 82 Abs. 1, d)
-
-10.09.2010
-27.06.2000
-
-01.01.2011
-01.01.2001
-
-geändert
-eingefügt
-
 Art. 82 Abs. 1, e)
 Art. 82 Abs. 2
-
-09.03.2016
-27.06.2000
-
-01.01.2016
-01.01.2001
-
-geändert
-eingefügt
-
 Art. 83 Abs. 1, a)
 
+Beschluss
+10.09.2010
+27.06.2000
+09.03.2016
+27.06.2000
 26.09.1986
 
+Inkrafttreten
+01.01.2011
+01.01.2001
+01.01.2016
+01.01.2001
 01.01.1987
 
-geändert
-
 Art. 83 Abs. 1, c)
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 84
 Art. 84
 Art. 84 Abs. 1
+Art. 84 Abs. 1, a)
 
+27.06.2000
 17.06.2005
 10.09.2010
 27.06.2000
+15.05.1992
 
+01.01.2001
 01.01.2006
 01.01.2011
 01.01.2001
-
-totalrevidiert
-totalrevidiert
-geändert
-
-Art. 84 Abs. 1, a)
-
-15.05.1992
-
 01.01.1993
 
-geändert
-
 Art. 84 Abs. 1, d)
+Art. 84 Abs. 3bis
 
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
-Art. 84 Abs. 3
-
-12.03.2020
-
-01.01.2020
-
-eingefügt
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
 Art. 84 Abs. 5
 
-12.03.2020
-
-01.01.2020
-
-aufgehoben
+12.03.2020 01.01.2020
 
 Art. 85 Abs. 1
 
-26.09.1986
-
-01.01.1987
-
-geändert
+26.09.1986 01.01.1987
 
 Art. 85 Abs. 2
 
-26.09.1986
-
-01.01.1987
-
-aufgehoben
+26.09.1986 01.01.1987
 
 Art. 85 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-wieder in Kraft
-
 Art. 85 Abs. 2
 Art. 85 Abs. 2
 Art. 85 Abs. 3
 
+27.06.2000
 17.06.2005
 08.11.2007
 26.09.1986
 
+01.01.2001
 01.01.2006
 01.01.2007
 01.01.1987
 
-geändert
-geändert
-aufgehoben
-
 Art. 85 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-wieder in Kraft
-
 Art. 85 Abs. 3
 Art. 85 Abs. 3
 Art. 85 Abs. 4
 Art. 85 Abs. 4
 Art. 87 Abs. 3
 
+27.06.2000
 17.06.2005
 10.09.2010
 17.06.2005
 10.09.2010
 15.05.1992
 
+01.01.2001
 01.01.2006
 01.01.2011
 01.01.2006
 01.01.2011
 01.01.1993
 
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
+Art. 88 Abs. 1
+
+26.09.1986 01.01.1987
 
 Art. 88 Abs. 1
 
-26.09.1986
-
-01.01.1987
-
-geändert
-
-Art. 88 Abs. 1
-
-15.05.1992
-
-01.01.1993
-
-geändert
+15.05.1992 01.01.1993
 
 Art. 88 Abs. 3
 Art. 88a
 
-13.09.2001
-12.03.2020
-
-01.01.2003
-01.01.2020
-
-eingefügt
-eingefügt
+13.09.2001 01.01.2003
+12.03.2020 01.01.2020
 
 Art. 88b
 
-12.03.2020
-
-01.01.2020
-
-eingefügt
+12.03.2020 01.01.2020
 
 Art. 88c
 
-12.03.2020
-
-01.01.2020
-
-eingefügt
+12.03.2020 01.01.2020
 
 Art. 88d
 
-12.03.2020
+12.03.2020 01.01.2020
 
-01.01.2020
-
-eingefügt
-
-bis
-
-Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 15/2016
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 49/2007
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-
-179
-
-642.1
-Element
 Art. 88e
 
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2020
-
-Änderung
-eingefügt
+12.03.2020 01.01.2020
 
 Art. 88f
 
-12.03.2020
+12.03.2020 01.01.2020
 
-01.01.2020
+Art. 89 Abs. 1
 
+26.09.1986 01.01.1987
+
+Art. 89 Abs. 1
+
+15.05.1992 01.01.1993
+
+Art. 89 Abs. 1
+Art. 89 Abs. 1
+
+27.06.2000 01.01.2001
+17.06.2005 01.01.2006
+
+Änderung
+geändert
 eingefügt
-
-Art. 89 Abs. 1
-
-26.09.1986
-
-01.01.1987
-
+geändert
+eingefügt
 geändert
 
-Art. 89 Abs. 1
-
-15.05.1992
-
-01.01.1993
-
+Quelle Publikation
+BO/Abl. 39/2010
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 15/2016
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+eingefügt
+BO/Abl. 29/2000, 51/2000
+totalrevidiert
+BO/Abl. 28/2005
+totalrevidiert
+BO/Abl. 39/2010
 geändert
-
-Art. 89 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
+BO/Abl. 29/2000, 51/2000
 geändert
-
-Art. 89 Abs. 1
-Art. 89 Abs. 1
-
-17.06.2005
-14.09.2012
-
-01.01.2006
-01.01.2013
-
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+eingefügt
+BO/Abl. 29/2000, 51/2000
+eingefügt
+RO/AGS 2020-065, 2020066
+aufgehoben
+RO/AGS 2020-065, 2020066
 geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+aufgehoben
+RO/AGS 1986 f 18, 221 | d
+19, 234
+wieder in Kraft BO/Abl. 29/2000, 51/2000
 geändert
+BO/Abl. 28/2005
+geändert
+BO/Abl. 49/2007
+aufgehoben
+RO/AGS 1986 f 18, 221 | d
+19, 234
+wieder in Kraft BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 28/2005
+geändert
+BO/Abl. 39/2010
+eingefügt
+BO/Abl. 28/2005
+geändert
+BO/Abl. 39/2010
+eingefügt
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+eingefügt
+BO/Abl. 43/2001
+eingefügt
+RO/AGS 2020-065, 2020066
+eingefügt
+RO/AGS 2020-065, 2020066
+eingefügt
+RO/AGS 2020-065, 2020066
+eingefügt
+RO/AGS 2020-065, 2020066
+eingefügt
+RO/AGS 2020-065, 2020066
+eingefügt
+RO/AGS 2020-065, 2020066
+geändert
+RO/AGS 1986 f 18, 221 | d
+19, 234
+geändert
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+geändert
+BO/Abl. 29/2000, 51/2000
+geändert
+BO/Abl. 28/2005
 
+171
+
+642.1
+Element
+Art. 89 Abs. 1
 Art. 89 Abs. 1
 
-12.03.2020
-
-01.01.2020
-
+Beschluss Inkrafttreten Änderung
+14.09.2012 01.01.2013
+geändert
+12.03.2020 01.01.2020
 geändert
 
 Art. 89 Abs. 1, a)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 89 Abs. 1, b)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 89 Abs. 2
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 89 Abs. 2
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 aufgehoben
 
 Art. 89 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-aufgehoben
-
 Art. 89 Abs. 4
 
-26.09.1986
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
-01.01.1987
-
+aufgehoben
 aufgehoben
 
 Art. 90 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 90 Abs. 1
 Art. 91 Abs. 1
 
-08.11.2007
-15.05.1992
+27.06.2000 01.01.2001
+08.11.2007 01.01.2008
+15.05.1992 01.01.1993
 
-01.01.2008
-01.01.1993
-
+geändert
 geändert
 geändert
 
 Art. 91 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 91 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 91 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 91 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 91 Abs. 4, b)
 Art. 91 Abs. 5
+Art. 92
+Art. 92
+Art. 92
+Art. 92
 
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
 08.11.2007
 27.06.2000
-
-01.01.2008
-01.01.2001
-
-geändert
-eingefügt
-
-Art. 92
-
 27.06.2000
-
-01.01.2001
-
-Titel geändert
-
-Art. 92
-Art. 92
-Art. 92
-
 17.06.2005
 10.09.2010
 12.03.2020
 
-01.01.2006
-01.01.2011
-01.01.2020
-
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
 Titel geändert
 Titel geändert
 aufgehoben
@@ -20011,155 +16297,62 @@ Art. 92 Abs. 1
 Art. 92 Abs. 1
 Art. 92 Abs. 2
 
-17.06.2005
-10.09.2010
-15.05.1992
-
-01.01.2006
-01.01.2011
-01.01.1993
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+15.05.1992 01.01.1993
 
 geändert
 geändert
 geändert
 
 Art. 92 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 92 Abs. 4
-
-17.06.2005
-
-01.01.2006
-
-geändert
-
-180
-
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 49/2007
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 49/2007
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-
-642.1
-Element
 Art. 92 Abs. 4
 Art. 92 Abs. 5
-
-Beschluss
-10.09.2010
-27.06.2000
-
-Inkrafttreten
-01.01.2011
-01.01.2001
-
-Änderung
-geändert
-geändert
-
 Art. 92 Abs. 5
 Art. 92 Abs. 5
 Art. 92 Abs. 6
-
-17.06.2005
-10.09.2010
-27.06.2000
-
-01.01.2006
-01.01.2011
-01.01.2001
-
-geändert
-geändert
-geändert
-
 Art. 92 Abs. 7
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 92 Abs. 8
+Art. 92a
+Art. 92a
+Art. 92a
 
 27.06.2000
-
-01.01.2001
-
-eingefügt
-
-Art. 92a
-Art. 92a
-Art. 92a
-
+17.06.2005
+10.09.2010
+27.06.2000
+17.06.2005
+10.09.2010
+27.06.2000
+27.06.2000
+27.06.2000
 17.06.2005
 10.09.2010
 12.03.2020
 
+01.01.2001
+01.01.2006
+01.01.2011
+01.01.2001
+01.01.2006
+01.01.2011
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.2006
 01.01.2011
 01.01.2020
 
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -20168,13 +16361,9 @@ Art. 92b
 Art. 92b
 Art. 92b
 
-17.06.2005
-10.09.2010
-12.03.2020
-
-01.01.2006
-01.01.2011
-01.01.2020
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+12.03.2020 01.01.2020
 
 eingefügt
 eingefügt
@@ -20182,34 +16371,92 @@ aufgehoben
 
 Art. 93 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 93 Abs. 1
+Art. 93 Abs. 1
+Art. 93 Abs. 1
 
-27.06.2000
+27.06.2000 01.01.2001
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+
+geändert
+geändert
+geändert
+
+172
 
 01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.2001
+01.01.2001
+01.01.2006
+01.01.2011
+01.01.2020
 
-geändert
+Quelle Publikation
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 49/2007
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 49/2007
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+BO/ABl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
 
-Art. 93 Abs. 1
-Art. 93 Abs. 1
+642.1
+Element
 Art. 93 Abs. 2
 
-17.06.2005
-10.09.2010
-15.05.1992
-
-01.01.2006
-01.01.2011
-01.01.1993
-
-geändert
-geändert
+Beschluss Inkrafttreten Änderung
+15.05.1992 01.01.1993
 geändert
 
 Art. 93 Abs. 2
@@ -20222,246 +16469,121 @@ Art. 95 Abs. 2
 10.09.2010
 26.09.1986
 
-01.01.2011
-01.01.2006
-01.01.2011
-01.01.1987
-
-geändert
-eingefügt
-eingefügt
-geändert
-
 Art. 96 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 96 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-aufgehoben
-
 Art. 97
 
-12.03.2020
+27.06.2000 01.01.2001
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
-01.01.2020
-
+geändert
+aufgehoben
 aufgehoben
 
 Art. 98 Abs. 2
+Art. 99 Abs. 1
+
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
+
+geändert
+geändert
+
+Art. 99 Abs. 1
+Art. 99 Abs. 1
+Art. 99 Abs. 1
+Art. 99 Abs. 1
+Art. 99 Abs. 1
+Art. 99 Abs. 2
 
 27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 99 Abs. 1
-
-26.09.1986
-
-01.01.1987
-
-geändert
-
-Art. 99 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 99 Abs. 1
-Art. 99 Abs. 1
-Art. 99 Abs. 1
-Art. 99 Abs. 1
-
 17.06.2005
 10.09.2010
 16.12.2014
 10.11.2016
+26.09.1986
 
+01.01.2001
 01.01.2006
 01.01.2011
 01.01.2015
 01.01.2018
-
-geändert
-geändert
-geändert
-geändert
-
-Art. 99 Abs. 2
-
-26.09.1986
-
 01.01.1987
 
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 Art. 99 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 99 Abs. 2
 Art. 99 Abs. 2
 Art. 99 Abs. 3
+Art. 99 Abs. 3
+Art. 99 Abs. 3
+Art. 99 Abs. 3
+Art. 99 Abs. 3
 
+27.06.2000
 17.06.2005
 10.09.2010
 17.06.2005
-
-01.01.2006
-01.01.2011
-01.01.2006
-
-geändert
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-BO/ABl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 39/2010
-BO/ABl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 28/2005
-
-181
-
-642.1
-Element
-Art. 99 Abs. 3
-Art. 99 Abs. 3
-Art. 99 Abs. 3
-
-Beschluss
 10.09.2010
 16.12.2014
 10.11.2016
-
-Inkrafttreten
-01.01.2011
-01.01.2015
-01.01.2018
-
-Änderung
-eingefügt
-geändert
-geändert
-
-Art. 99 Abs. 3
-
 12.03.2020
 
+01.01.2001
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2015
+01.01.2018
 01.01.2020
 
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 
 Art. 100 Abs. 2
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 101 Abs. 1
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 101 Abs. 1
 Art. 101 Abs. 1
 
-10.09.2010
-12.03.2020
-
-01.01.2011
-01.01.2020
+10.09.2010 01.01.2011
+12.03.2020 01.01.2020
 
 geändert
 geändert
 
 Art. 101 Abs. 2
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 eingefügt
 
 Art. 101 Abs. 2
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
@@ -20469,1468 +16591,1015 @@ Art. 101 Abs. 2
 Art. 101 Abs. 2
 Art. 104 Abs. 1
 
-17.06.2005
-10.09.2010
-12.03.2020
-
-01.01.2006
-01.01.2011
-01.01.2020
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+12.03.2020 01.01.2020
 
 geändert
 geändert
 geändert
 
 Art. 106 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 107 Abs. 1
 
-15.05.1992
+27.06.2000 01.01.2001
+15.05.1992 01.01.1993
 
-01.01.1993
-
+geändert
 geändert
 
 Art. 107 Abs. 2
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 107 Abs. 2
 Art. 108
 
-13.09.2001
-12.03.2020
-
-01.01.2003
-01.01.2021
+13.09.2001 01.01.2003
+12.03.2020 01.01.2021
 
 geändert
 Titel geändert
 
 Art. 108 Abs. 1
 
-26.09.1986
+26.09.1986 01.01.1987
 
+geändert
+
+01.01.2011
+01.01.2006
+01.01.2011
 01.01.1987
 
 geändert
-
-Art. 108 Abs. 1
-
-15.05.1992
-
-01.01.1993
-
-geändert
-
-Art. 108 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 108 Abs. 1
-
-12.03.2020
-
-01.01.2021
-
-geändert
-
-Art. 108 Abs. 2
-
-15.05.1992
-
-01.01.1993
-
 eingefügt
-
-Art. 108 Abs. 2
-
-12.03.2020
-
-01.01.2021
-
-geändert
-
-Art. 108 Abs. 3
-
-15.05.1992
-
-01.01.1993
-
 eingefügt
-
-Art. 108 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
 geändert
-
-Art. 108 Abs. 3
-
-14.09.2012
-
-01.01.2013
-
-geändert
-
-Art. 108 Abs. 3
-
-12.03.2020
-
-01.01.2021
-
-aufgehoben
-
-Art. 108 Abs. 4
-
-15.05.1992
-
-01.01.1993
-
-eingefügt
-
-Art. 108 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 108 Abs. 4
-
-12.03.2020
-
-01.01.2021
-
-aufgehoben
-
-182
 
 Quelle Publikation
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 BO/Abl. 39/2010
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
+BO/ABl. 28/2005
 BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 28/2005
 BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-BO/Abl.29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
+BO/Abl. 4/2015
+BO/Abl. 49/2016, 34/2017
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 4/2015
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+BO/Abl.29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+
+173
 
 642.1
 Element
-Art. 108 Abs. 5
+Art. 108 Abs. 1
 
-Beschluss
-15.05.1992
+Beschluss Inkrafttreten Änderung
+15.05.1992 01.01.1993
+geändert
 
-Inkrafttreten
-01.01.1993
+Art. 108 Abs. 1
+Art. 108 Abs. 1
 
-Änderung
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
+
+geändert
+geändert
+
+Art. 108 Abs. 2
+
+15.05.1992 01.01.1993
+
 eingefügt
 
-Art. 108 Abs. 5
+Art. 108 Abs. 2
 
-27.06.2000
-
-01.01.2001
+12.03.2020 01.01.2021
 
 geändert
 
-Art. 108 Abs. 5
+Art. 108 Abs. 3
 
-12.03.2020
-
-01.01.2021
-
-aufgehoben
-
-Art. 108 Abs. 6
-
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
-Art. 108 Abs. 6
+Art. 108 Abs. 3
+Art. 108 Abs. 3
+Art. 108 Abs. 3
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
+14.09.2012 01.01.2013
+12.03.2020 01.01.2021
 
 geändert
+geändert
+aufgehoben
+
+Art. 108 Abs. 4
+
+15.05.1992 01.01.1993
+
+eingefügt
+
+Art. 108 Abs. 4
+Art. 108 Abs. 4
+
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
+
+geändert
+aufgehoben
+
+Art. 108 Abs. 5
+
+15.05.1992 01.01.1993
+
+eingefügt
+
+Art. 108 Abs. 5
+Art. 108 Abs. 5
+
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
+
+geändert
+aufgehoben
 
 Art. 108 Abs. 6
 
-12.03.2020
+15.05.1992 01.01.1993
 
-01.01.2021
+eingefügt
 
+Art. 108 Abs. 6
+Art. 108 Abs. 6
+
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
+
+geändert
 aufgehoben
 
 Art. 108 Abs. 7
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 108 Abs. 7
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
-01.01.2021
-
+eingefügt
 aufgehoben
 
 Art. 108 Abs. 8
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 108 Abs. 8
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
-01.01.2021
-
+eingefügt
 aufgehoben
 
 Art. 108 Abs. 9
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 108 Abs. 9
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
-01.01.2021
-
+eingefügt
 aufgehoben
 
 Titel 1.3.2
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 108a
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 108a
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 108a
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
-01.01.2021
-
+totalrevidiert
 Titel geändert
 
 Art. 108a Abs. 1
-
-14.09.2012
-
-01.01.2013
-
-geändert
-
 Art. 108a Abs. 1
 
-12.03.2020
-
-01.01.2021
+14.09.2012 01.01.2013
+12.03.2020 01.01.2021
 
 geändert
+geändert
 
-Art. 108a Abs. 1,
-a)
-Art. 108a Abs. 1,
-b)
-Art. 108a Abs. 1,
-c)
-Art. 108a Abs. 1,
-d)
-Art. 108a Abs. 2
+Art. 108a Abs. 1, a)
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 aufgehoben
 
-12.03.2020
+Art. 108a Abs. 1, b)
 
-01.01.2021
-
-aufgehoben
-
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 aufgehoben
 
-12.03.2020
+Art. 108a Abs. 1, c)
 
-01.01.2021
+12.03.2020 01.01.2021
 
 aufgehoben
 
-12.03.2020
-
-01.01.2021
-
-geändert
-
-Art. 108a Abs. 2,
-a)
-Art. 108a Abs. 2,
-b)
-Art. 108a Abs. 2,
-c)
-Art. 108a Abs. 3
-
-12.03.2020
-
-01.01.2021
-
-eingefügt
-
-12.03.2020
-
-01.01.2021
-
-eingefügt
-
-12.03.2020
-
-01.01.2021
-
-eingefügt
-
-12.03.2020
-
-01.01.2021
-
-geändert
-
-Art. 108a Abs. 4
-
-12.03.2014
-
-01.01.2015
-
-geändert
+174
 
 Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 15/2014
-
-183
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 
 642.1
 Element
-Art. 108a Abs. 4
+Art. 108a Abs. 1, d)
 
-Beschluss
-10.11.2016
+Beschluss Inkrafttreten Änderung
+12.03.2020 01.01.2021
+aufgehoben
 
-Inkrafttreten
-01.01.2018
+Art. 108a Abs. 2
 
-Änderung
+12.03.2020 01.01.2021
+
+geändert
+
+Art. 108a Abs. 2, a)
+
+12.03.2020 01.01.2021
+
+eingefügt
+
+Art. 108a Abs. 2, b)
+
+12.03.2020 01.01.2021
+
+eingefügt
+
+Art. 108a Abs. 2, c)
+
+12.03.2020 01.01.2021
+
+eingefügt
+
+Art. 108a Abs. 3
+
+12.03.2020 01.01.2021
+
 geändert
 
 Art. 108a Abs. 4
+Art. 108a Abs. 4
+Art. 108a Abs. 4
 
-12.03.2020
+12.03.2014 01.01.2015
+10.11.2016 01.01.2018
+12.03.2020 01.01.2021
 
-01.01.2021
-
+geändert
+geändert
 geändert
 
 Art. 108b
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 108b
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 108b
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
-01.01.2021
-
+totalrevidiert
 Titel geändert
 
 Art. 108b Abs. 1
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 108b Abs. 2
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 108b Abs. 3
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 108b Abs. 4
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 108c
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 108c
+Art. 108c
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
 totalrevidiert
-
-Art. 108c
-
-12.03.2020
-
-01.01.2021
-
 Titel geändert
 
 Art. 108c Abs. 1
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
-Art. 108c Abs. 1,
-a)
-Art. 108c Abs. 1,
-b)
+Art. 108c Abs. 1, a)
+
+12.03.2020 01.01.2021
+
+eingefügt
+
+Art. 108c Abs. 1, b)
+
+12.03.2020 01.01.2021
+
+eingefügt
+
 Art. 108c Abs. 2
 
-12.03.2020
-
-01.01.2021
-
-eingefügt
-
-12.03.2020
-
-01.01.2021
-
-eingefügt
-
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
-Art. 108c Abs. 2,
-12.03.2020
-a)
-Art. 108c Abs. 2,
-12.03.2020
-b)
-Art. 108c Abs. 2, c) 12.03.2020
+Art. 108c Abs. 2, a)
 
-01.01.2021
+12.03.2020 01.01.2021
 
 aufgehoben
 
-01.01.2021
+Art. 108c Abs. 2, b)
+
+12.03.2020 01.01.2021
 
 aufgehoben
 
-01.01.2021
+Art. 108c Abs. 2, c)
+
+12.03.2020 01.01.2021
 
 aufgehoben
 
-Art. 108c Abs. 2,
-d)
+Art. 108c Abs. 2, d)
+
+12.03.2020 01.01.2021
+
+aufgehoben
+
 Art. 108c Abs. 3
 
-12.03.2020
-
-01.01.2021
-
-aufgehoben
-
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 108c Abs. 4
 Art. 108c Abs. 4
 
-10.09.2010
-12.03.2020
-
-01.01.2011
-01.01.2021
+10.09.2010 01.01.2011
+12.03.2020 01.01.2021
 
 geändert
 geändert
 
+Quelle Publikation
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 15/2014
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+
+175
+
+642.1
+Element
 Art. 108c Abs. 5
 
-12.03.2020
-
-01.01.2021
-
+Beschluss Inkrafttreten Änderung
+12.03.2020 01.01.2021
 eingefügt
 
 Art. 108c Abs. 6
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 108d
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 108d
+Art. 108d
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
 totalrevidiert
-
-Art. 108d
-
-12.03.2020
-
-01.01.2021
-
 Titel geändert
 
-184
-
-Quelle Publikation
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-
-642.1
-Element
+Art. 108d Abs. 1
 Art. 108d Abs. 1
 
-Beschluss
-14.09.2012
+14.09.2012 01.01.2013
+12.03.2020 01.01.2021
 
-Inkrafttreten
-01.01.2013
-
-Änderung
 geändert
-
-Art. 108d Abs. 1
-
-12.03.2020
-
-01.01.2021
-
 geändert
 
 Art. 108d Abs. 2
-
-14.09.2012
-
-01.01.2013
-
-geändert
-
 Art. 108d Abs. 2
 
-12.03.2020
+14.09.2012 01.01.2013
+12.03.2020 01.01.2021
 
-01.01.2021
-
+geändert
 geändert
 
 Art. 108d Abs. 3
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 108d Abs. 4
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 108d Abs. 5
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 108e
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 108e
+Art. 108e
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
 totalrevidiert
-
-Art. 108e
-
-12.03.2020
-
-01.01.2021
-
 Titel geändert
 
 Art. 108e Abs. 1
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
-Art. 108e Abs. 1,
-a)
-Art. 108e Abs. 1,
-b)
-Art. 108e Abs. 1,
-c)
+Art. 108e Abs. 1, a)
+
+12.03.2020 01.01.2021
+
+eingefügt
+
+Art. 108e Abs. 1, b)
+
+12.03.2020 01.01.2021
+
+eingefügt
+
+Art. 108e Abs. 1, c)
+
+12.03.2020 01.01.2021
+
+eingefügt
+
 Art. 108e Abs. 2
 
-12.03.2020
-
-01.01.2021
-
-eingefügt
-
-12.03.2020
-
-01.01.2021
-
-eingefügt
-
-12.03.2020
-
-01.01.2021
-
-eingefügt
-
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 108e Abs. 3
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 108e Abs. 4
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 108f
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 108f
+Art. 108f
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
 totalrevidiert
-
-Art. 108f
-
-12.03.2020
-
-01.01.2021
-
 aufgehoben
 
 Art. 108f Abs. 1
 Art. 108g
 
-10.09.2010
-15.05.1992
-
-01.01.2011
-01.01.1993
+10.09.2010 01.01.2011
+15.05.1992 01.01.1993
 
 geändert
 eingefügt
 
 Art. 108g
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 108g
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
-01.01.2021
-
+totalrevidiert
 aufgehoben
 
 Art. 108h
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 108h
-
-27.06.2000
-
-01.01.2001
-
-totalrevidiert
-
 Art. 108h
 
-01.03.2003
-
-01.03.2003
+27.06.2000 01.01.2001
+01.03.2003 01.03.2003
 
 totalrevidiert
+totalrevidiert
 
-Art. 108h
-
-12.03.2020
-
-01.01.2021
-
-aufgehoben
+176
 
 Quelle Publikation
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2020-065, 2020066
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
 BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-Redaktionelle
-Berichtigung
-RO/AGS 2020-065,
-2020-066
-
-185
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+Redaktionelle Berichtigung
 
 642.1
 Element
+Art. 108h
+
+Beschluss Inkrafttreten Änderung
+12.03.2020 01.01.2021
+aufgehoben
+
 Art. 108i
 
-Beschluss
-15.05.1992
+15.05.1992 01.01.1993
 
-Inkrafttreten
-01.01.1993
-
-Änderung
 eingefügt
 
 Art. 108i
+Art. 108i
 
-14.09.2012
-
-01.01.2013
+14.09.2012 01.01.2013
+12.03.2020 01.01.2021
 
 totalrevidiert
-
-Art. 108i
-
-12.03.2020
-
-01.01.2021
-
 aufgehoben
 
 Art. 108j
+Art. 108j
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
+12.03.2020 01.01.2021
 
 eingefügt
-
-Art. 108j
-
-12.03.2020
-
-01.01.2021
-
 aufgehoben
 
 Titel 1.3.3
 Titel 1.3.3
 
-13.09.2001
-12.03.2020
-
-01.01.2003
-01.01.2021
+13.09.2001 01.01.2003
+12.03.2020 01.01.2021
 
 geändert
 geändert
 
 Art. 109
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 totalrevidiert
 
 Art. 109
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Titel geändert
 
 Art. 109 Abs. 1
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 109 Abs. 2
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 109a
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 109b
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 109c
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 109d
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 109e
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 109f
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 109g
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 109h
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 109i
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 109j
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Titel 1.3.4
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 110
 
-15.05.1992
-
-01.01.1993
-
-totalrevidiert
-
-Art. 110
-
-27.06.2000
-
-01.01.2001
+15.05.1992 01.01.1993
 
 totalrevidiert
 
 Art. 110
 Art. 110
+Art. 110
 
-13.09.2001
-12.03.2020
+27.06.2000 01.01.2001
+13.09.2001 01.01.2003
+12.03.2020 01.01.2021
 
-01.01.2003
-01.01.2021
-
+totalrevidiert
 totalrevidiert
 Titel geändert
 
 Art. 110 Abs. 1
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 110 Abs. 1, a)
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 110 Abs. 1, b)
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
-186
-
 Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
 BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+
+177
 
 642.1
 Element
 Art. 110 Abs. 1, c)
 
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2021
-
-Änderung
+Beschluss Inkrafttreten Änderung
+12.03.2020 01.01.2021
 eingefügt
 
 Art. 110 Abs. 1, d)
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 110 Abs. 2
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 110 Abs. 3
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 110 Abs. 4
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 110 Abs. 4, a)
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 110 Abs. 4, b)
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 110 Abs. 4, c)
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 110a
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 110a
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 Titel geändert
 
 Art. 110a Abs. 1
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 110a Abs. 2
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 110a Abs. 3
 Art. 110a Abs. 3
 
-13.09.2001
-12.03.2020
-
-01.01.2003
-01.01.2021
+13.09.2001 01.01.2003
+12.03.2020 01.01.2021
 
 eingefügt
 aufgehoben
@@ -21938,60 +17607,45 @@ aufgehoben
 Art. 110b
 Art. 110b
 
-13.09.2001
-12.03.2020
-
-01.01.2003
-01.01.2021
+13.09.2001 01.01.2003
+12.03.2020 01.01.2021
 
 eingefügt
 Titel geändert
 
 Art. 110b Abs. 2
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
-Art. 110b Abs. 2,
-a)
-Art. 110b Abs. 2,
-b)
-Art. 110b Abs. 2,
-c)
-Art. 110b Abs. 2,
-d)
+Art. 110b Abs. 2, a)
+
+12.03.2020 01.01.2021
+
+geändert
+
+Art. 110b Abs. 2, b)
+
+12.03.2020 01.01.2021
+
+geändert
+
+Art. 110b Abs. 2, c)
+
+12.03.2020 01.01.2021
+
+geändert
+
+Art. 110b Abs. 2, d)
+
+12.03.2020 01.01.2021
+
+geändert
+
 Art. 110b Abs. 3
 
-12.03.2020
-
-01.01.2021
-
-geändert
-
-12.03.2020
-
-01.01.2021
-
-geändert
-
-12.03.2020
-
-01.01.2021
-
-geändert
-
-12.03.2020
-
-01.01.2021
-
-geändert
-
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
@@ -21999,13 +17653,9 @@ Art. 110c
 Art. 110c
 Art. 111 Abs. 2
 
-17.06.2005
-10.09.2010
-15.05.1992
-
-01.01.2006
-01.01.2011
-01.01.1993
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+15.05.1992 01.01.1993
 
 eingefügt
 eingefügt
@@ -22013,1271 +17663,919 @@ aufgehoben
 
 Art. 112 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 112 Abs. 1, a)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 112 Abs. 1, b)
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 112 Abs. 1, c)
 
-15.05.1992
+27.06.2000 01.01.2001
+15.05.1992 01.01.1993
 
-01.01.1993
-
+geändert
 geändert
 
 Art. 112 Abs. 1, d)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
+178
+
 Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
 BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 BO/Abl. 28/2005
 BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-
-187
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 
 642.1
 Element
 Art. 112 Abs. 1, e)
 
-Beschluss
-15.05.1992
-
-Inkrafttreten
-01.01.1993
-
-Änderung
+Beschluss Inkrafttreten Änderung
+15.05.1992 01.01.1993
 eingefügt
 
 Art. 112 Abs. 1, f)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 112 Abs. 1, g)
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 112 Abs. 1, h)
 Art. 112 Abs. 2
 
-12.12.2008
-15.05.1992
-
-01.01.2009
-01.01.1993
+12.12.2008 01.01.2009
+15.05.1992 01.01.1993
 
 eingefügt
 aufgehoben
 
 Art. 113 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 113 Abs. 2
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 113 Abs. 3
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 aufgehoben
 
 Art. 114 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 114 Abs. 3
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 115
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 totalrevidiert
 
 Art. 115a
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 116 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 117 Abs. 4
-
-14.09.2012
-
-01.01.2013
-
-aufgehoben
-
 Art. 118 Abs. 2
 
-15.05.1992
+27.06.2000 01.01.2001
+14.09.2012 01.01.2013
+15.05.1992 01.01.1993
 
-01.01.1993
-
+geändert
+aufgehoben
 eingefügt
 
 Art. 118a
 Titel 1.5
+Art. 119
+Art. 119 Abs. 1
 
 09.03.2016
 15.09.2011
-
-01.01.2016
-01.01.2012
+15.09.2011
+15.05.1992
 
 eingefügt
 aufgehoben
-
-Art. 119
-
-15.09.2011
-
-01.01.2012
-
 aufgehoben
-
-Art. 119 Abs. 1
-
-15.05.1992
-
-01.01.1993
-
 geändert
 
 Art. 119 Abs. 1
 
-06.12.2002
-
-01.01.2004
+06.12.2002 01.01.2004
 
 geändert
 
 Art. 123 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 123 Abs. 2
 
-26.09.1986
+27.06.2000 01.01.2001
+26.09.1986 01.01.1987
 
-01.01.1987
-
+geändert
 geändert
 
 Art. 123 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 125 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 126 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 126 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 127
 
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
 12.03.2020
 
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.2020
 
+geändert
+geändert
+eingefügt
+eingefügt
 aufgehoben
 
 Art. 129 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 129 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-188
-
-Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 3/2009
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 15/2016
-BO/Abl. 38/2011
-52/2011
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2003 f 2, 319 |
-d 2, 325
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-
-642.1
-Element
 Art. 130 Abs. 1
-
-Beschluss
-27.06.2000
-
-Inkrafttreten
-01.01.2001
-
-Änderung
-geändert
-
 Art. 130 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 131a
 
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
 26.09.1986
 
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.1987
 
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 Art. 131a Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 131a Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 131a Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 132 Abs. 1
 Art. 132 Abs. 2
 Art. 132 Abs. 2a
 Art. 133 Abs. 2
-Art. 133 Abs. 3
-Art. 133 Abs. 4
 
+27.06.2000
+27.06.2000
+27.06.2000
 09.03.2016
 09.03.2016
 09.03.2016
 09.03.2016
-09.03.2016
-12.03.2020
 
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2020
 
-geändert
-geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+
+01.01.2016
+01.01.2012
+01.01.2012
+01.01.1993
+
+Quelle Publikation
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 3/2009
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2012, 5/2013
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 15/2016
+BO/Abl. 38/2011 52/2011
+BO/Abl. 38/2011, 52/2011
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2003 f 2, 319 | d
+2, 325
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+
+179
+
+642.1
+Element
+Art. 133 Abs. 3
+Art. 133 Abs. 4
+
+Beschluss Inkrafttreten Änderung
+09.03.2016 01.01.2016
+eingefügt
+12.03.2020 01.01.2020
 eingefügt
 
 Art. 134a
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 135 Abs. 3
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 136 Abs. 1, d)
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 136 Abs. 1, e)
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 136 Abs. 1, f)
-
-14.09.2012
-
-01.01.2013
-
-eingefügt
-
 Art. 136 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 137 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 138 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 138a
 Art. 139 Abs. 1
-
-12.12.2008
-27.06.2000
-
-01.01.2009
-01.01.2001
-
-eingefügt
-geändert
-
+Art. 139 Abs. 3
 Art. 141 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-aufgehoben
-
 Art. 143
 
+27.06.2000
+27.06.2000
+14.09.2012
+27.06.2000
+27.06.2000
+27.06.2000
+12.12.2008
+27.06.2000
+11.03.2022
+27.06.2000
 26.09.1986
 
+01.01.2001
+01.01.2001
+01.01.2013
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2009
+01.01.2001
+01.01.2024
+01.01.2001
 01.01.1987
 
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 aufgehoben
 
 Art. 144
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 aufgehoben
 
 Art. 145 Abs. 4
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Titel 1.6.4
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 146 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 146 Abs. 1
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 146 Abs. 2
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 146 Abs. 2
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
-Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 3/2009
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-
-189
-
-642.1
-Element
 Art. 146 Abs. 2, a)
 
-Beschluss
-12.03.2020
+12.03.2020 01.01.2021
 
-Inkrafttreten
-01.01.2021
-
-Änderung
 eingefügt
 
 Art. 146 Abs. 2, b)
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 146 Abs. 3
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 146 Abs. 3
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 146 Abs. 4
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 146 Abs. 4
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 146 Abs. 5
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 146 Abs. 5
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 146 Abs. 6
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
 Art. 146 Abs. 6
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 geändert
 
 Art. 146 Abs. 7
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
 
+180
+
+Quelle Publikation
+BO/Abl. 15/2016
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 3/2009
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2022-102
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+
+642.1
+Element
 Art. 146 Abs. 7
 
-12.03.2020
-
-01.01.2021
-
+Beschluss Inkrafttreten Änderung
+12.03.2020 01.01.2021
 aufgehoben
 
 Art. 146a
 
-12.03.2020
-
-01.01.2021
+12.03.2020 01.01.2021
 
 eingefügt
 
 Art. 150
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 Titel geändert
 
+Art. 150
+Art. 150 Abs. 1
 Art. 150 Abs. 2
 
-13.11.1995
+11.03.2022 01.01.2024
+11.03.2022 01.01.2024
+13.11.1995 01.09.1996
 
-01.09.1996
-
+Titel geändert
+geändert
 aufgehoben
 
 Art. 150 Abs. 2
+Art. 150 Abs. 2
+Art. 150 Abs. 3
+Art. 150a
 
 09.11.2006
+11.03.2022
+11.03.2022
+13.11.1995
 
-01.07.2007
-
+eingefügt
+geändert
+eingefügt
 eingefügt
 
 Art. 150a
-
-13.11.1995
-
-01.09.1996
-
-eingefügt
-
 Art. 151
 
-13.11.1995
+11.03.2022 01.01.2024
+13.11.1995 01.09.1996
 
-01.09.1996
-
+aufgehoben
 totalrevidiert
 
+Art. 151
 Art. 151 Abs. 3
 
-15.05.1992
+11.03.2022 01.01.2024
+15.05.1992 01.01.1993
 
-01.01.1993
-
+aufgehoben
 eingefügt
 
 Art. 151a
 
-13.11.1995
+13.11.1995 01.09.1996
 
-01.09.1996
+eingefügt
 
+Art. 151a
+Art. 151b
+
+11.03.2022 01.01.2024
+13.11.1995 01.09.1996
+
+aufgehoben
 eingefügt
 
 Art. 151b
-
-13.11.1995
-
-01.09.1996
-
-eingefügt
-
 Art. 152
 
-13.11.1995
+11.03.2022 01.01.2024
+13.11.1995 01.09.1996
 
-01.09.1996
-
+aufgehoben
 totalrevidiert
 
+Art. 152
 Art. 152 Abs. 2
 
-06.10.1976
+11.03.2022 01.01.2024
+06.10.1976 02.01.1978
 
-02.01.1978
-
+aufgehoben
 geändert
 
 Art. 152a
 
-13.11.1995
+13.11.1995 01.09.1996
 
-01.09.1996
+eingefügt
 
+Art. 152a
+Art. 152b
+
+11.03.2022 01.01.2024
+13.11.1995 01.09.1996
+
+aufgehoben
 eingefügt
 
 Art. 152b
+Art. 152c
 
-13.11.1995
+11.03.2022 01.01.2024
+13.11.1995 01.09.1996
 
-01.09.1996
-
+aufgehoben
 eingefügt
 
 Art. 152c
-
-13.11.1995
-
-01.09.1996
-
-eingefügt
-
+Art. 153
 Art. 153 Abs. 1
 
-15.05.1992
+11.03.2022 01.01.2024
+11.03.2022 01.01.2024
+15.05.1992 01.01.1993
 
-01.01.1993
-
-geändert
-
-190
-
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 1996 f 40, 507
-| d 41, 517
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1992 f 141,
-359 | d 149, 379
-
-642.1
-Element
-Art. 153 Abs. 2
-
-Beschluss
-15.05.1992
-
-Inkrafttreten
-01.01.1993
-
-Änderung
+aufgehoben
+aufgehoben
 geändert
 
 Art. 153 Abs. 2
 
-13.11.1995
+15.05.1992 01.01.1993
 
-01.09.1996
+geändert
+
+Art. 153 Abs. 2
+
+13.11.1995 01.09.1996
 
 geändert
 
 Art. 153 Abs. 3
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 153 Abs. 4
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 153 Abs. 5
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 eingefügt
-
-Art. 153 Abs. 6
-
-13.01.1995
-
-01.09.1996
-
-eingefügt
-
-Art. 153a
-
-06.10.1976
-
-02.01.1978
-
-eingefügt
-
-Art. 153a
-
-09.11.2006
 
 01.07.2007
+01.01.2024
+01.01.2024
+01.09.1996
 
-aufgehoben
+Quelle Publikation
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1976 f 285 | d
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 1996 f 40, 507 | d
+41, 517
+BO/Abl. 48/2006, 22/2007
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 2022-102
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 2022-102
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 2022-102
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 2022-102
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 2022-102
+RO/AGS 1976 f 285 | d
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 2022-102
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 2022-102
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
 
+181
+
+642.1
+Element
+Art. 153 Abs. 6
+
+Beschluss Inkrafttreten Änderung
+13.01.1995 01.09.1996
+eingefügt
+
+Art. 153a
+
+06.10.1976 02.01.1978
+
+eingefügt
+
+Art. 153a
 Art. 153a Abs. 1
 
-15.05.1992
+09.11.2006 01.07.2007
+15.05.1992 01.01.1993
 
-01.01.1993
-
+aufgehoben
 geändert
 
 Art. 153b
+Art. 153b Abs. 1
 Art. 154 Abs. 1, c)
-
-09.03.2016
-27.06.2000
-
-01.01.2016
-01.01.2001
-
-eingefügt
-eingefügt
-
 Art. 155 Abs. 1
 
+09.03.2016
+11.03.2022
+27.06.2000
 15.05.1992
 
-01.01.1993
-
+eingefügt
+aufgehoben
+eingefügt
 geändert
 
 Art. 157 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 158 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 158 Abs. 3
 Art. 158 Abs. 3
 Art. 159 Abs. 1
 
+27.06.2000
 17.06.2005
 10.09.2010
 15.05.1992
 
+01.01.2001
 01.01.2006
 01.01.2010
 01.01.1993
 
+geändert
 eingefügt
 eingefügt
 geändert
 
 Art. 159 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 159 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 159 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 159 Abs. 4a
 Art. 159 Abs. 5
-
-08.11.2007
-27.06.2000
-
-01.01.2008
-01.01.2001
-
-eingefügt
-eingefügt
-
 Art. 159 Abs. 6
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 159a
 Art. 159a
 Art. 160
+Art. 161 Abs. 1
 
+27.06.2000
+27.06.2000
+27.06.2000
+08.11.2007
+27.06.2000
+27.06.2000
 17.06.2005
 10.09.2010
 27.06.2000
+15.05.1992
 
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.2001
+01.01.2001
 01.01.2006
 01.01.2010
 01.01.2001
+01.01.1993
 
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 totalrevidiert
-
-Art. 161 Abs. 1
-
-15.05.1992
-
-01.01.1993
-
 geändert
 
 Art. 161 Abs. 1
 Art. 161 Abs. 3
 
-13.09.2001
-26.09.1986
-
-01.01.2003
-01.01.1987
+13.09.2001 01.01.2003
+26.09.1986 01.01.1987
 
 geändert
 geändert
 
 Art. 161 Abs. 3
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 161 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Quelle Publikation
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1996 f 40, 507
-| d 41, 517
-RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-BO/Abl. 48/2006,
-22/2007
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 15/2016
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/ABl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 49/2007
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 43/2001
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/ABl. 29/2000,
-51/2000
-
-191
-
-642.1
-Element
 Art. 162 Abs. 2
 Art. 162 Abs. 2
 Art. 162 Abs. 4
 Art. 162 Abs. 4
 Art. 163 Abs. 1
 
-Beschluss
+27.06.2000
 17.06.2005
 10.09.2010
 17.06.2005
 10.09.2010
 15.05.1992
 
-Inkrafttreten
-01.01.2006
-01.01.2011
-01.01.2006
-01.01.2011
-01.01.1993
-
-Änderung
+geändert
 geändert
 geändert
 aufgehoben
@@ -23286,9 +18584,7 @@ geändert
 
 Art. 163 Abs. 2
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
@@ -23296,13 +18592,9 @@ Art. 163 Abs. 2
 Art. 163 Abs. 2
 Art. 164 Abs. 1
 
-17.06.2005
-10.09.2010
-15.05.1992
-
-01.01.2006
-01.01.2011
-01.01.1993
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+15.05.1992 01.01.1993
 
 geändert
 geändert
@@ -23311,522 +18603,410 @@ geändert
 Art. 164a
 Art. 164a
 Art. 164b
+Art. 164b Abs. 3
 Art. 166a
 Art. 167a
-Art. 168 Abs. 3
+Art. 167a Abs. 3
 
 17.06.2005
 10.09.2010
 12.12.2008
+11.03.2022
 12.12.2008
 12.12.2008
-15.05.1992
+11.03.2022
+
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+
+182
+
+01.01.2016
+01.01.2024
+01.01.2001
+01.01.1993
+
+01.01.2001
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.1993
 
 01.01.2006
 01.01.2011
 01.01.2009
+01.01.2024
 01.01.2009
 01.01.2009
-01.01.1993
+01.01.2024
 
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+Quelle Publikation
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1976 f 285 | d
+291, RO/AGS 1977 f 175 |
+d 138
+BO/Abl. 48/2006, 22/2007
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 15/2016
+RO/AGS 2022-102
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/ABl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 49/2007
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 43/2001
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/ABl. 29/2000, 51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/ABl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 3/2009
+RO/AGS 2022-102
+BO/Abl. 3/2009
+BO/Abl. 3/2009
+RO/AGS 2022-102
+
+642.1
+Element
+Art. 168 Abs. 3
+
+Beschluss Inkrafttreten Änderung
+15.05.1992 01.01.1993
 geändert
 
 Art. 168a
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
+Art. 169 Abs. 3
 Art. 172
 
-15.05.1992
+27.06.2000 01.01.2001
+11.03.2022 01.01.2024
+15.05.1992 01.01.1993
 
-01.01.1993
-
+eingefügt
+geändert
 aufgehoben
 
 Art. 174 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 174 Abs. 1
-
-14.09.2012
-
-01.01.2013
-
-geändert
-
 Art. 174 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 174 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 174 Abs. 3
-
-14.09.2010
-
-01.01.2013
-
-geändert
-
 Art. 174 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 177 Abs. 1
 
+27.06.2000
+14.09.2012
+27.06.2000
+27.06.2000
+14.09.2010
+27.06.2000
 12.03.2020
 
-01.01.2020
-
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 
 Art. 178
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
 
 totalrevidiert
 
 Art. 178 Abs. 2
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 178 Abs. 3
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 178 Abs. 3
 
-15.05.1992
-
-01.01.1993
-
-geändert
-
-Art. 178 Abs. 3
-
-27.06.2000
-
-01.01.2001
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 178 Abs. 3
 Art. 178 Abs. 3
+Art. 178 Abs. 3
 
-10.09.2010
-12.03.2020
+27.06.2000 01.01.2001
+10.09.2010 01.01.2011
+12.03.2020 01.01.2020
 
-01.01.2011
-01.01.2020
-
+geändert
 geändert
 geändert
 
 Art. 178 Abs. 3, a)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 178 Abs. 3, b)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 178 Abs. 3, c)
 
-12.03.2020
-
-01.01.2020
-
-geändert
-
-192
-
-Quelle Publikation
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/ABl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 3/2009
-BO/Abl. 3/2009
-BO/Abl. 3/2009
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2000, 81;
-BO/Abl. 16/2005
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-
-642.1
-Element
-Art. 178 Abs. 5
-
-Beschluss
-26.09.1986
-
-Inkrafttreten
-01.01.1987
-
-Änderung
-geändert
-
-Art. 178 Abs. 5
-
-15.05.1992
-
-01.01.1993
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 178 Abs. 5
 
-27.06.2000
-
-01.01.2001
+26.09.1986 01.01.1987
 
 geändert
 
+Art. 178 Abs. 5
+
+15.05.1992 01.01.1993
+
+geändert
+
+Art. 178 Abs. 5
 Art. 178 Abs. 5
 Art. 178 Abs. 6
 
-10.09.2010
-26.09.1986
+27.06.2000 01.01.2001
+10.09.2010 01.01.2011
+26.09.1986 01.01.1987
 
-01.01.2011
-01.01.1987
-
+geändert
 geändert
 eingefügt
 
 Art. 178 Abs. 6
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 178 Abs. 6
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 180
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 Titel geändert
 
 Art. 180 Abs. 1
 Art. 180 Abs. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
 Art. 180 Abs. 1
 
-12.03.2020
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+12.03.2020 01.01.2020
 
-01.01.2020
-
+geändert
+geändert
 geändert
 
 Art. 180 Abs. 2
 Art. 180 Abs. 2
+Art. 180a
 
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
+16.12.2014 01.01.2015
+10.11.2016 01.01.2018
+12.03.2020 01.01.2020
 
 eingefügt
 geändert
-
-Art. 180a
-
-12.03.2020
-
-01.01.2020
-
 eingefügt
 
 Art. 181
-Art. 181 Abs. 1
 
-13.09.2001
-26.09.1986
-
-01.01.2003
-01.01.1987
+13.09.2001 01.01.2003
 
 totalrevidiert
-geändert
 
-Art. 181 Abs. 1
-
-15.05.1992
-
-01.01.1993
-
-geändert
-
-Art. 181 Abs. 1
-
-12.03.2020
-
+01.01.2001
+01.01.2013
+01.01.2001
+01.01.2001
+01.01.2013
+01.01.2001
 01.01.2020
+
+Quelle Publikation
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2022-102
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2012, 5/2013
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2000, 81; BO/Abl.
+16/2005
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2010
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+BO/Abl. 4/2015
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2020-065, 2020066
+BO/Abl. 4/2015
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2020-065, 2020066
+BO/Abl. 43/2001
+
+183
+
+642.1
+Element
+Art. 181 Abs. 1
+
+Beschluss Inkrafttreten Änderung
+26.09.1986 01.01.1987
+geändert
+
+Art. 181 Abs. 1
+
+15.05.1992 01.01.1993
+
+geändert
+
+Art. 181 Abs. 1
+
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 181 Abs. 1bis
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 181 Abs. 2
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 181 Abs. 2
+Art. 182 Abs. 1
 
-27.06.2000
+27.06.2000 01.01.2001
+15.05.1992 01.01.1993
 
-01.01.2001
-
+geändert
 geändert
 
 Art. 182 Abs. 1
+Art. 182 Abs. 1
 
-15.05.1992
+27.06.2000 01.01.2001
+06.12.2002 01.01.2004
 
-01.01.1993
-
+geändert
 geändert
 
 Art. 182 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 182 Abs. 1
-
-06.12.2002
-
-01.01.2004
-
-geändert
-
-Art. 182 Abs. 1
-
-15.09.2011
-
-01.01.2012
-
-geändert
-
 Art. 182 Abs. 2
-
-15.09.2011
-
-01.01.2012
-
-geändert
-
 Art. 182 Abs. 4
 
-06.12.2002
+15.09.2011 01.01.2012
+15.09.2011 01.01.2012
+06.12.2002 01.01.2004
 
-01.01.2004
-
+geändert
+geändert
 geändert
 
 Art. 183 Abs. 3
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 geändert
 
 Art. 183 Abs. 4
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 eingefügt
 
-Quelle Publikation
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 43/2001
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2003 f 2, 319 |
-d 2, 325
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 2003 f 2, 319 |
-d 2, 325
-RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-
-193
-
-642.1
-Element
+Art. 183 Abs. 4
 Art. 186 Abs. 1
 Art. 188
 Art. 188 Abs. 1
@@ -23835,7 +19015,7 @@ Art. 189
 Art. 189 Abs. 2
 Art. 192 Abs. 2
 
-Beschluss
+11.03.2022
 12.12.2008
 09.03.2016
 09.03.2016
@@ -23844,7 +19024,7 @@ Beschluss
 13.09.2001
 06.10.1976
 
-Inkrafttreten
+01.01.2024
 01.01.2009
 01.01.2016
 01.01.2016
@@ -23853,7 +19033,7 @@ Inkrafttreten
 01.01.2003
 02.01.1978
 
-Änderung
+geändert
 geändert
 Titel geändert
 geändert
@@ -23862,201 +19042,114 @@ totalrevidiert
 geändert
 geändert
 
+Art. 192 Abs. 2
 Art. 195
-
-15.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 196
-
-15.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 197
-
-15.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 198
-
-15.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 199
-
-15.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 200
-
-15.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 201
-
-15.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 203 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 203 Abs. 3
 
+11.03.2022
+15.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+27.06.2000
 26.09.1986
 
+01.01.2024
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2001
 01.01.1987
 
 geändert
-
-Art. 203 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 
+Art. 203 Abs. 3
 Art. 203 Abs. 3
 Art. 203 Abs. 4
 
-10.09.2010
-26.09.1986
+27.06.2000 01.01.2001
+10.09.2010 01.01.2010
+26.09.1986 01.01.1987
 
-01.01.2010
-01.01.1987
-
+geändert
 geändert
 geändert
 
 Art. 203 Abs. 4
 Art. 203 Abs. 4
 Art. 205 Abs. 1
-
-17.06.2005
-10.09.2010
-27.06.2000
-
-01.01.2006
-01.01.2010
-01.01.2001
-
-geändert
-geändert
-geändert
-
 Art. 205 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 205 Abs. 3
-Art. 205a
-
-10.09.2010
-27.06.2000
-
-01.01.2010
-01.01.2001
-
-eingefügt
-eingefügt
-
-Art. 205a Abs. 4
-Art. 206 Abs. 1
-
-10.09.2010
-27.06.2000
-
-01.01.2010
-01.01.2001
-
-eingefügt
-geändert
-
-Art. 206 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 206 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
-Art. 206 Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
-Art. 206a
-Art. 207
-
-10.09.2010
-27.06.2000
-
-01.01.2010
-01.01.2001
-
-eingefügt
-totalrevidiert
-
-Art. 207 Abs. 1
-
-15.05.1992
-
-01.01.1993
-
-geändert
-
-Art. 207 Abs. 1
 
 17.06.2005
-
-01.01.2006
+10.09.2010
+27.06.2000
+27.06.2000
+10.09.2010
 
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
-194
+184
+
+01.01.2006
+01.01.2010
+01.01.2001
+01.01.2001
+01.01.2010
 
 Quelle Publikation
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2003 f 2, 319 | d
+2, 325
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+RO/AGS 2003 f 2, 319 | d
+2, 325
+RO/AGS 1976 f 285 | d
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 1976 f 285 | d
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 2022-102
 BO/Abl. 3/2009
 BO/Abl. 15/2016
 BO/Abl. 15/2016
@@ -24064,79 +19157,96 @@ BO/Abl. 28/2005
 BO/Abl. 39/2010
 BO/Abl. 43/2001
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 2022-102
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
 BO/Abl. 28/2005
 BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 28/2005
 
 642.1
 Element
+Art. 205a
+Art. 205a Abs. 4
+Art. 206 Abs. 1
+Art. 206 Abs. 2
+Art. 206 Abs. 3
+Art. 206 Abs. 4
+Art. 206a
+Art. 207
+Art. 207 Abs. 1
+
+Beschluss
+27.06.2000
+10.09.2010
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+10.09.2010
+27.06.2000
+15.05.1992
+
+Inkrafttreten
+01.01.2001
+01.01.2010
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2010
+01.01.2001
+01.01.1993
+
+Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+
+Art. 207 Abs. 1
 Art. 207 Abs. 1
 Art. 207 Abs. 2
 Art. 207 Abs. 2
 Art. 207 Abs. 3
 Art. 207 Abs. 4
 
-Beschluss
+17.06.2005
 10.09.2010
 17.06.2005
 10.09.2010
 08.11.2007
 15.05.1992
 
-Inkrafttreten
+01.01.2006
 01.01.2011
 01.01.2006
 01.01.2011
 01.01.2008
 01.01.1993
 
-Änderung
+geändert
 geändert
 geändert
 geändert
@@ -24147,13 +19257,9 @@ Art. 207 Abs. 5
 Art. 207 Abs. 5
 Art. 208 Abs. 3
 
-17.06.2005
-10.09.2010
-15.05.1992
-
-01.01.2006
-01.01.2011
-01.01.1993
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+15.05.1992 01.01.1993
 
 eingefügt
 eingefügt
@@ -24161,342 +19267,244 @@ geändert
 
 Art. 208 Abs. 4
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 geändert
 
 Art. 208 Abs. 4
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
+Art. 208 Abs. 4
 Art. 208 Abs. 4
 Art. 208 Abs. 4
 Art. 208 Abs. 5
 
 17.06.2005
 10.09.2010
+11.03.2022
 06.10.1976
 
 01.01.2006
 01.01.2011
+01.01.2024
 02.01.1978
 
+geändert
 geändert
 geändert
 eingefügt
 
 Art. 208 Abs. 5
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 209 Abs. 1
 Art. 209 Abs. 2
 
-08.11.2007
-15.05.1992
-
-01.01.2008
-01.01.1993
+08.11.2007 01.01.2008
+15.05.1992 01.01.1993
 
 geändert
 aufgehoben
 
 Art. 209 Abs. 2
 Art. 210
+Art. 210
 
-08.11.2007
-27.06.2000
-
-01.01.2008
-01.01.2001
+08.11.2007 01.01.2008
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
 eingefügt
 totalrevidiert
-
-Art. 210
-
-12.03.2020
-
-01.01.2020
-
 Titel geändert
 
 Art. 210 Abs. 1
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 210 Abs. 1, a)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 aufgehoben
 
 Art. 210 Abs. 1, b)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 aufgehoben
 
 Art. 210 Abs. 2
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 210 Abs. 2, a)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 210 Abs. 2, b)
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. 210 Abs. 3
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
+Quelle Publikation
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2010
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 39/2010
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 49/2007
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1976 f 285 | d
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 2022-102
+RO/AGS 1976 f 285 | d
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 2020-065, 2020066
+BO/Abl. 49/2007
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+BO/Abl. 49/2007
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+
+185
+
+642.1
+Element
 Art. 212
 
-12.03.2020
-
-01.01.2020
-
+Beschluss Inkrafttreten Änderung
+12.03.2020 01.01.2020
 Titel geändert
 
 Art. 212 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 212 Abs. 1
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
-01.01.2020
-
+geändert
 geändert
 
 Art. 212 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
-aufgehoben
-
 Art. 212 Abs. 4
 Art. 212 Abs. 5
 Art. 212 Abs. 5
 
-10.09.2010
-10.09.2010
-12.03.2020
-
-01.01.2010
-01.01.2010
-01.01.2020
-
-eingefügt
-eingefügt
-geändert
-
-Quelle Publikation
-BO/Abl. 39/2010
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 49/2007
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 49/2007
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 49/2007
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-
-195
-
-642.1
-Element
-Art. 213 Abs. 1
-
-Beschluss
 27.06.2000
-
-Inkrafttreten
-01.01.2001
-
-Änderung
-geändert
-
-Art. 213 Abs. 1
-
-12.03.2020
-
-01.01.2020
-
-geändert
-
-Art. 213 Abs. 2
-Art. 213 Abs. 2
-
+10.09.2010
 10.09.2010
 12.03.2020
 
-01.01.2010
-01.01.2020
+aufgehoben
+eingefügt
+eingefügt
+geändert
+
+Art. 213 Abs. 1
+Art. 213 Abs. 1
+
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
+
+geändert
+geändert
+
+Art. 213 Abs. 2
+Art. 213 Abs. 2
+
+10.09.2010 01.01.2010
+12.03.2020 01.01.2020
 
 eingefügt
 geändert
 
 Art. 214 Abs. 1
+Art. 214 Abs. 2
+Art. 214 Abs. 2
 
-27.06.2000
-
-01.01.2001
+27.06.2000 01.01.2001
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
 geändert
-
-Art. 214 Abs. 2
-
-27.06.2000
-
-01.01.2001
-
 eingefügt
-
-Art. 214 Abs. 2
-
-12.03.2020
-
-01.01.2020
-
 geändert
 
 Art. 214 Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 214 Abs. 3
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
-01.01.2020
-
+eingefügt
 geändert
 
 Art. 214a
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 214a
 
-12.03.2020
+27.06.2000 01.01.2001
+12.03.2020 01.01.2020
 
-01.01.2020
-
+eingefügt
 Titel geändert
 
 Art. 214a Abs. 1
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
 Art. 214a Abs. 2
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 geändert
 
@@ -24526,22 +19534,14 @@ geändert
 
 Art. 218 Abs. 2
 Art. 218 Abs. 2
-
-12.12.2008
-14.09.2012
-
-01.01.2009
-01.01.2013
-
-geändert
-geändert
-
 Art. 218 Abs. 2
 
-12.03.2020
+12.12.2008 01.01.2009
+14.09.2012 01.01.2013
+12.03.2020 01.01.2020
 
-01.01.2020
-
+geändert
+geändert
 geändert
 
 Art. 218 Abs. 3
@@ -24549,519 +19549,399 @@ Art. 218 Abs. 4
 Art. 218 Abs. 4
 Art. 218 Abs. 5
 Art. 218 Abs. 5
+Art. 219 Abs. 1, a)
 
 12.12.2008
 13.09.2001
 12.12.2008
 12.12.2008
 15.09.2011
+26.09.1986
 
 01.01.2009
 01.01.2003
 01.01.2009
 01.01.2009
 01.01.2012
-
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Art. 219 Abs. 1, a)
-
-26.09.1986
-
 01.01.1987
 
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Art. 219 Abs. 1, a)
-
-15.09.2011
-
-01.01.2012
-
-geändert
-
 Art. 219 Abs. 1, b)
 Art. 219 Abs. 3
-
-13.09.2001
-27.06.2000
-
-01.01.2003
-01.01.2001
-
-geändert
-geändert
-
 Art. 219 Abs. 3, c)
 
+15.09.2011
+13.09.2001
+27.06.2000
 06.10.1976
 
+01.01.2012
+01.01.2003
+01.01.2001
 02.01.1978
 
 geändert
+geändert
+geändert
+geändert
 
 Art. 219 Abs. 3, c)
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
-Art. 219 Abs. 6
+186
 
-13.11.1995
-
-01.09.1996
-
-aufgehoben
-
-196
+01.01.2001
+01.01.2010
+01.01.2010
+01.01.2020
 
 Quelle Publikation
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 39/2010
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 39/2010
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+BO/Abl. 29/2000, 51/2000
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
 BO/Abl. 39/2010
 BO/Abl. 39/2010
 BO/Abl. 39/2010
 BO/Abl. 3/2009
-RO/AGS 1986 f 18, 221
-| d 19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
 BO/Abl. 3/2009
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
+BO/Abl. 39/2012, 5/2013
+RO/AGS 2020-065, 2020066
 BO/Abl. 3/2009
 BO/Abl. 43/2001
 BO/Abl. 3/2009
 BO/Abl. 3/2009
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 38/2011,
-52/2011
+BO/Abl. 38/2011, 52/2011
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 38/2011, 52/2011
 BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 29/2000, 51/2000
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1996 f 40, 507
-| d 41, 517
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 1986 f 18, 221 | d
+19, 234
 
 642.1
 Element
+Art. 219 Abs. 6
+
+Beschluss Inkrafttreten Änderung
+13.11.1995 01.09.1996
+aufgehoben
+
 Art. 219a
 
-Beschluss
-13.11.1995
+13.11.1995 01.09.1996
 
-Inkrafttreten
-01.09.1996
-
-Änderung
 eingefügt
 
-Art. 219a Abs. 1
-
-09.11.2006
-
-01.07.2007
-
-geändert
-
+Art. 219a
 Art. 219a Abs. 1
 Art. 219a Abs. 1
+Art. 219a Abs. 1
+Art. 219a Abs. 1
+Art. 219a Abs. 2
+Art. 219a Abs. 3
+Art. 219a Abs. 4
+Art. 219a Abs. 5
+Art. 219a Abs. 6
 Art. 221 Abs. 4
-
-12.12.2008
-10.09.2010
-15.09.2011
-
-01.01.2009
-01.01.2011
-01.01.2012
-
-geändert
-geändert
-geändert
-
 Art. 222 Abs. 3
 
+11.03.2022
+09.11.2006
+12.12.2008
+10.09.2010
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+11.03.2022
+15.09.2011
 06.10.1976
 
-02.01.1978
-
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 
 Art. 222 Abs. 4
 
-06.10.1976
-
-02.01.1978
+06.10.1976 02.01.1978
 
 eingefügt
 
+Art. 222 Abs. 4
 Art. 222 Abs. 5
 
-06.10.1976
+11.03.2022 01.01.2024
+06.10.1976 02.01.1978
 
-02.01.1978
-
+geändert
 eingefügt
 
 Art. 227 Abs. 1
 
-23.01.1987
-
-01.01.1989
+23.01.1987 01.01.1989
 
 geändert
 
 Art. 228
-
-05.02.2004
-
-01.07.2004
-
-aufgehoben
-
 Art. 230
-
-05.02.2004
-
-01.07.2004
-
-aufgehoben
-
 Art. 231
 
-13.11.1980
+05.02.2004 01.07.2004
+05.02.2004 01.07.2004
+13.11.1980 01.02.1981
 
-01.02.1981
-
+aufgehoben
+aufgehoben
 totalrevidiert
 
 Art. 231
-
-05.02.2004
-
-01.07.2004
-
-aufgehoben
-
 Art. 232 Abs. 1
-
-05.02.2004
-
-01.07.2004
-
-geändert
-
 Art. 232 Abs. 2
-
-05.02.2004
-
-01.07.2004
-
-geändert
-
 Art. 232 Abs. 3
 
+05.02.2004
+05.02.2004
+05.02.2004
 15.05.1992
 
+01.07.2004
+01.07.2004
+01.07.2004
 01.01.1993
 
 aufgehoben
+geändert
+geändert
+aufgehoben
 
 Art. 233
-
-05.02.2004
-
-01.07.2004
-
-aufgehoben
-
 Art. 234
-
-05.02.2004
-
-01.07.2004
-
-aufgehoben
-
 Art. 235
-
-14.09.2011
-
-01.01.2012
-
-aufgehoben
-
 Art. 235 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 235a
 
+05.02.2004
+05.02.2004
+14.09.2011
+27.06.2000
 13.11.1995
 
+01.07.2004
+01.07.2004
+01.01.2012
+01.01.2001
 01.05.1996
 
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 
 Art. 236 Abs. 1
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 geändert
 
 Art. 236 Abs. 1
 
-15.05.1992
-
-01.01.1993
+15.05.1992 01.01.1993
 
 geändert
 
 Art. 236 Abs. 2
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 eingefügt
 
 Art. 238
 
-26.09.1986
-
-01.01.1987
+26.09.1986 01.01.1987
 
 totalrevidiert
 
 Art. 238 Abs. 1
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 238 Abs. 4
 Art. 238 Abs. 5
 
-12.12.2008
-12.03.2020
+27.06.2000 01.01.2001
+12.12.2008 01.01.2009
+12.03.2020 01.01.2020
 
-01.01.2009
-01.01.2020
-
+geändert
 geändert
 eingefügt
 
+Art. 239a
+
+17.02.1995 17.02.1995
+
+eingefügt
+
+01.01.2024
+01.07.2007
+01.01.2009
+01.01.2011
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2012
+02.01.1978
+
 Quelle Publikation
-RO/AGS 1996 f 40, 507
-| d 41, 5107
-BO/Abl. 48/2006,
-22/2007
+RO/AGS 1996 f 40, 507 | d
+41, 517
+RO/AGS 1996 f 40, 507 | d
+41, 5107
+RO/AGS 2022-102
+BO/Abl. 48/2006, 22/2007
 BO/Abl. 3/2009
 BO/Abl. 39/2010
-BO/Abl. 38/2011,
-52/2011
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 2022-102
+BO/Abl. 38/2011, 52/2011
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 2022-102
 RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 1988 f 1, 201 |
-d 1, 211
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
-RO/AGS 1980 f 23, 50 |
-d 25, 54
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
-RO/AGS 1992 f 141,
-359 | d 149, 379 141
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1996 f 54, 485
-| d 55, 492
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
+291, RO/AGS 1977 f 175 |
+d 138
+RO/AGS 1988 f 1, 201 | d
+1, 211
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
+RO/AGS 1980 f 23, 50 | d
+25, 54
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
+RO/AGS 1992 f 141, 359 |
+d 149, 379 141
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 10/2004, 26/2004
+BO/Abl. 38/2011, 52/2011
+BO/Abl. 29/2000, 51/2000
+RO/AGS 1996 f 54, 485 | d
+55, 492
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1992 f 141, 359 |
+d 149, 379
+RO/AGS 1986 f 18, 221 | d
+19, 234
+RO/AGS 1986 f 18, 221 | d
+19, 234
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 3/2009
-RO/AGS 2020-065,
-2020-066
+RO/AGS 2020-065, 2020066
+RO/AGS 1995 f 55, 101 | d
+57, 103
 
-197
+187
 
 642.1
 Element
-Art. 239a
-
-Beschluss
-17.02.1995
-
-Inkrafttreten
-17.02.1995
-
-Änderung
-eingefügt
-
 Art. 239a Abs. 3
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 239a Abs. 4
-
-27.06.2000
-
-01.01.2001
-
-geändert
-
 Art. 239a Abs. 5
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 239b
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 239c
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 239c Abs. 1
 Art. 239c Abs. 2
 Art. 240
 
+Beschluss
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
+27.06.2000
 09.09.2008
 09.09.2008
 13.11.1991
 
+Inkrafttreten
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.2008
 01.01.2008
 01.08.1993
 
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
 
 Art. 240
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 240
 Art. 240 Abs. 1
 Art. 240 Abs. 2
 Art. 241
-
-10.09.2010
-17.06.2005
-17.06.2005
-27.06.2000
-
-01.01.2011
-01.01.2006
-01.01.2006
-01.01.2001
-
-totalrevidiert
-geändert
-eingefügt
-totalrevidiert
-
 Art. 241a
-
-27.06.2000
-
-01.01.2001
-
-eingefügt
-
 Art. 241a Abs. 1
 Art. 241a Abs. 1
 Art. 241b
@@ -25075,7 +19955,25 @@ Art. 241g
 Art. 241g
 Art. 241h
 Art. 241h
+Art. 241h
+Art. 243
+Art. 244
+Art. 245
+Art. 246
+Art. 247
+Art. 248
+Art. 249
+Art. 250
+Art. 251
+Art. 252
+Titel T1
 
+27.06.2000
+10.09.2010
+17.06.2005
+17.06.2005
+27.06.2000
+27.06.2000
 17.06.2005
 10.09.2010
 13.09.2001
@@ -25089,7 +19987,25 @@ Art. 241h
 09.03.2016
 16.12.2014
 10.11.2016
+07.09.2023
+27.06.2000
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+12.03.2020
 
+01.01.2001
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2001
+01.01.2001
 01.01.2006
 01.01.2011
 01.01.2001
@@ -25103,7 +20019,25 @@ Art. 241h
 01.01.2016
 01.01.2015
 01.01.2018
+01.01.2024
+01.01.2001
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2020
 
+eingefügt
+totalrevidiert
+geändert
+eingefügt
+totalrevidiert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -25117,48 +20051,8 @@ eingefügt
 totalrevidiert
 eingefügt
 eingefügt
-
-Art. 243
-
-27.06.2000
-
-01.01.2001
-
+aufgehoben
 totalrevidiert
-
-Art. 244
-Art. 245
-Art. 246
-Art. 247
-Art. 248
-Art. 249
-Art. 250
-Art. 251
-Art. 252
-Titel T1
-
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-12.03.2020
-
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2020
-
 eingefügt
 eingefügt
 eingefügt
@@ -25172,48 +20066,46 @@ eingefügt
 
 Art. T1-1
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
 Art. T1-2
 
-12.03.2020
-
-01.01.2020
+12.03.2020 01.01.2020
 
 eingefügt
 
-198
+Art. T1-3
+
+12.03.2020 01.01.2020
+
+eingefügt
+
+Art. T1-4
+
+12.03.2020 01.01.2020
+
+eingefügt
+
+188
 
 Quelle Publikation
-RO/AGS 1995 f 55, 101
-| d 57, 103
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 40/2008
 BO/Abl. 40/2008
-RO/AGS 1993 f 2, 101 |
-d 2, 102
-BO/Abl. 29/2000,
-51/2000
+RO/AGS 1993 f 2, 101 | d
+2, 102
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 39/2010
 BO/Abl. 28/2005
 BO/Abl. 28/2005
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 29/2000, 51/2000
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 28/2005
 BO/Abl. 39/2010
 BO/Abl. 43/2001
@@ -25226,10 +20118,9 @@ BO/Abl. 39/2010
 BO/Abl. 4/2015
 BO/Abl. 15/2016
 BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 29/2000,
-51/2000
+BO/Abl. 49/2016, 34/2017
+RO/AGS 2024-150
+BO/Abl. 29/2000, 51/2000
 BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
@@ -25239,38 +20130,8 @@ BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-
-642.1
-Element
-Art. T1-3
-
-Beschluss
-12.03.2020
-
-Inkrafttreten
-01.01.2020
-
-Änderung
-eingefügt
-
-Art. T1-4
-
-12.03.2020
-
-01.01.2020
-
-eingefügt
-
-Quelle Publikation
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-
-199
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
+RO/AGS 2020-065, 2020066
