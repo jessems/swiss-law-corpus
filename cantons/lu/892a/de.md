@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2023-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892a/versions/4028/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892a/versions/4152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung
 
 (SHV)
 
-vom 24.11.2015 (Stand 01.02.2023)
+vom 24.11.2015 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -257,6 +257,14 @@ beschliesst:
 
 ###### § 27 \* …
 
+###### § 27a \* Inkassohilfe in grenzüberschreitenden Fällen
+
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft kann die Inkassohilfe in grenzüberschreitenden Fällen an einen kommunalen Sozialdienst, einen Gemeindeverband oder Dritten übertragen. Sie schliesst dazu eine Leistungsvereinbarung ab.
+
+<sup>2</sup> Die Fachstelle für grenzüberschreitende Fälle muss die fachlichen Anforderungen an die Leistungserbringung gemäss § 2a Absatz 3 erfüllen und über Fachkenntnisse auf dem Gebiet der internationalen Geltendmachung von Unterhaltsansprüchen verfügen.
+
+<sup>3</sup> Stichtag für die Berechnung des Anteils der einzelnen Gemeinden an den Kosten der Inkassohilfe in grenzüberschreitenden Fällen gemäss § 43a Absatz 3 des Sozialhilfegesetzes ist der 1. Januar des Jahres, in dem die die Inkassohilfe erbracht wird.
+
 ###### § 27b \* Kostenbeteiligung berechtigte Person
 
 <sup>1</sup> Die erforderlichen Mittel gemäss § 43b Absätze 2 und 3 des Sozialhilfegesetzes liegen vor, wenn das massgebende Einkommen gemäss § 46a des Sozialhilfegesetzes
@@ -393,6 +401,7 @@ G 2015 273
 | § 4 Abs. 3 | 10.01.2023 | 01.02.2023 | geändert | G 2023-010 |
 | § 14 Abs. 2 | 24.11.2020 | 01.01.2021 | geändert | G 2020-091 |
 | § 27 | 10.01.2023 | 01.02.2023 | aufgehoben | G 2023-010 |
+| § 27a | 10.01.2023 | 01.01.2024 | eingefügt | G 2023-010 |
 | § 27b | 10.01.2023 | 01.02.2023 | eingefügt | G 2023-010 |
 | § 29 Abs. 1 | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
 | § 29 Abs. 1, b. | 11.02.2020 | 01.03.2020 | geändert | G 2020-009 |
@@ -438,6 +447,7 @@ G 2015 273
 | 10.01.2023 | 01.02.2023 | § 3 Abs. 3 | eingefügt | G 2023-010 |
 | 10.01.2023 | 01.02.2023 | § 4 Abs. 3 | geändert | G 2023-010 |
 | 10.01.2023 | 01.02.2023 | § 27 | aufgehoben | G 2023-010 |
+| 10.01.2023 | 01.01.2024 | § 27a | eingefügt | G 2023-010 |
 | 10.01.2023 | 01.02.2023 | § 27b | eingefügt | G 2023-010 |
 | 10.01.2023 | 01.02.2023 | Titel 4.3 | eingefügt | G 2023-010 |
 | 10.01.2023 | 01.02.2023 | § 34 Abs. 1 | geändert | G 2023-010 |
