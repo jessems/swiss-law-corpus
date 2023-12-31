@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/688_688_688"
 title: "Ordonnance du 29 novembre 1995 sur le remboursement aux étrangers des cotisations versées à l'assurance-vieillesse et survivants (OR-AVS)"
 short: "OR-AVS"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20030101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20030101-fr-xml-6.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/688_688_688/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-688_688_688-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
 831.131.12
 
-Ordonnance<br>sur le remboursement aux étrangers des cotisations versées à l’assurance‑vieillesse et survivants
+Ordonnance<br>sur le remboursement aux étrangers des cotisations versées à l’assurance-vieillesse et survivants
 
 (OR–AVS)
 
-du 29 novembre 1995 (État le 1<sup>er</sup> janvier 2003)
+du 29 novembre 1995 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^1], <br>vu l’art. 154, al. 2, de la loi fédérale du 20 décembre 1946 sur l’assurance‑vieillesse et survivants[^2] (LAVS),[^3]
+vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^1], <br>vu l’art. 154, al. 2, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^2] (LAVS),[^3]
 
 arrête:
 
@@ -46,15 +46,15 @@ Le droit au remboursement en cas de décès appartient à la veuve ou au veuf. S
 
 <sup>2</sup> La demande de remboursement déclenche la procédure de partage des revenus dans les cas prévus à l’art. 29<sup>quinquies</sup>, al. 3, let. c, LAVS. Les cotisations portées en compte suite au partage des revenus sont déterminantes pour la fixation du montant remboursable.[^6]
 
-<sup>3</sup> Les cotisations versées par les étrangers après l’accomplissement de l’âge ordinaire de la retraite ne sont pas remboursées. Les rentes qui ont déjà été perçues sont déduites du montant remboursable.
+<sup>3</sup> Les cotisations versées par les étrangers après avoir atteint l’âge de référence fixé à l’art. 21, al. 1, LAVS et qui auraient conduit à une augmentation de la rente de vieillesse sont remboursées. Les rentes déjà perçues sont déduites du montant remboursable.[^7]
 
 <sup>4</sup> Le remboursement peut être refusé dans la mesure où il dépasse la valeur actuelle des futures prestations de l’AVS qui reviendraient à une personne ayant droit à une rente, placée dans les mêmes circonstances.
 
-<sup>5</sup> Les cotisations versées par la collectivité publique en faveur des étrangers ne sont pas remboursées. Elles sont restituées à la collectivité publique sur présentation d’une demande.[^7]
+<sup>5</sup> Les cotisations versées par la collectivité publique en faveur des étrangers ne sont pas remboursées. Elles sont restituées à la collectivité publique sur présentation d’une demande.[^8]
 
-###### Art. 5[^8]
+###### Art. 5[^9]
 
-###### Art. 6[^9] Effet
+###### Art. 6[^10] Effet
 
 Les cotisations remboursées ainsi que les périodes de cotisations correspondantes n’ouvrent plus aucun droit envers l’AVS et l’AI. Elles ne peuvent être versées à nouveau.
 
@@ -62,13 +62,13 @@ Les cotisations remboursées ainsi que les périodes de cotisations correspondan
 
 Le droit au remboursement s’éteint par le décès de la personne ayant droit à la prestation. Il se prescrit par cinq ans dès l’accomplissement de l’événement assuré.
 
-###### Art. 8[^10] Procédure et compétence
+###### Art. 8[^11] Procédure et compétence
 
 <sup>1</sup> La demande de remboursement est en principe déposée auprès de la Caisse suisse de compensation.
 
 <sup>2</sup> Avant le départ de Suisse, elle peut toutefois être déposée auprès de la caisse de compensation compétente pour la perception des cotisations.
 
-<sup>3</sup> Les art. 122, 123 et 125 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^11] sont applicables par analogie à la détermination et au versement des cotisations remboursables.
+<sup>3</sup> Les art. 122, 123 et 125 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^12] sont applicables par analogie à la détermination et au versement des cotisations remboursables.
 
 <sup>4</sup> Les cotisations remboursables sont versées seulement lorsque tous les revenus de l’activité lucrative de la personne concernée ont été inscrits au compte individuel (art. 138 et 139 RAVS).
 
@@ -76,7 +76,7 @@ Le droit au remboursement s’éteint par le décès de la personne ayant droit 
 
 ###### Art. 9 Abrogation du droit en vigueur
 
-L’ordonnance du 14 mars 1952[^12] sur le remboursement aux étrangers des cotisations versées à l’assurance-vieillesse et survivants est abrogée.
+L’ordonnance du 14 mars 1952[^13] sur le remboursement aux étrangers des cotisations versées à l’assurance-vieillesse et survivants est abrogée.
 
 ###### Art. 10 Entrée en vigueur
 
@@ -84,13 +84,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1997.
 
 [^1]: RS 830.1
 [^2]: RS 831.10
-[^3]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3717).
+[^3]: Nouvelle teneur selon le ch. I de l'O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3717).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3717).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
-[^7]: Introduit par le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2764).
-[^8]: Abrogé par le ch. I de l’O du 20 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3344).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
+[^7]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^8]: Introduit par le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 2764).
+[^9]: Abrogé par le ch. I de l’O du 20 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3344).
 [^10]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
-[^11]: RS 831.101
-[^12]: [RO 1952 285; 1957 415; 1972 2560 ch. IV; 1978 420 ch. II 5; 1996 208 art. 2 let. o]
+[^11]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3344).
+[^12]: RS 831.101
+[^13]: [RO 1952 285; 1957 415; 1972 2560 ch. IV; 1978 420 ch. II 5; 1996 208 art. 2 let. o]
