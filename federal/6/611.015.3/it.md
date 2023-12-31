@@ -4,8 +4,8 @@ sr: "611.015.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/4"
 title: "Ordinanza del DFF del 18 dicembre 2015 concernente la Cassa di risparmio del personale federale (Ordinanza sulla CRPF)"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/4/20160401/it/xml/fedlex-data-admin-ch-eli-cc-2016-4-20160401-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/4/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-4-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,13 @@ format: "akn"
 
 Ordinanza del DFF <br>concernente la Cassa di risparmio del personale federale
 
-del 18 dicembre 2015 (Stato 1° aprile 2016)
+(Ordinanza sulla CRPF)[^1]
+
+del 18 dicembre 2015 (Stato 1° gennaio 2024)
 
 Il Dipartimento federale delle finanze (DFF),
 
-visti gli articoli 72 capoverso 1 e 72*a* capoverso 3 dell’ordinanza del 5 aprile 2006[^1] sulle finanze della Confederazione (OFC),
+visti gli articoli 72 capoverso 1 e 72*a* capoverso 3 dell’ordinanza del 5 aprile 2006[^2] sulle finanze della Confederazione (OFC),
 
 ordina:
 
@@ -39,13 +41,13 @@ La CRPF contribuisce alla raccolta di fondi della Confederazione e promuove il r
 
 Hanno diritto a una relazione di conto con la CRPF tutti gli impiegati:
 
-- a. delle unità organizzative dell’Amministrazione federale centrale secondo l’allegato 1 dell’ordinanza del 25 novembre 1998[^2] sull’organizzazione del Governo e dell’Amministrazione (OLOGA);
+- a. delle unità organizzative dell’Amministrazione federale centrale secondo l’allegato 1 dell’ordinanza del 25 novembre 1998[^3] sull’organizzazione del Governo e dell’Amministrazione (OLOGA);
 - b. delle unità organizzative dell’Amministrazione federale decentralizzata secondo l’allegato 1 OLOGA;
-- c. dei Servizi del Parlamento secondo la legge del 13 dicembre 2002[^3] sul Parlamento (LParl);
-- d. del Tribunale amministrativo federale secondo la legge del 17 giugno 2005[^4] sul Tribunale amministrativo federale (LTAF);
-- e. del Tribunale penale federale secondo la legge del 19 marzo 2010[^5] sull’organizzazione delle autorità penali (LOAP);
-- f. del Tribunale federale dei brevetti secondo la legge del 20 marzo 2009[^6] sul Tribunale federale dei brevetti (LTFB);
-- g. del Tribunale federale secondo la legge del 17 giugno 2005[^7] sul Tribunale federale (LTF);
+- c. dei Servizi del Parlamento secondo la legge del 13 dicembre 2002[^4] sul Parlamento (LParl);
+- d. del Tribunale amministrativo federale secondo la legge del 17 giugno 2005[^5] sul Tribunale amministrativo federale (LTAF);
+- e. del Tribunale penale federale secondo la legge del 19 marzo 2010[^6] sull’organizzazione delle autorità penali (LOAP);
+- f. del Tribunale federale dei brevetti secondo la legge del 20 marzo 2009[^7] sul Tribunale federale dei brevetti (LTFB);
+- g. del Tribunale federale secondo la legge del 17 giugno 2005[^8] sul Tribunale federale (LTF);
 - h. del Ministero pubblico della Confederazione secondo l’articolo 22 LOAP;
 - i. della segreteria dell’autorità di vigilanza sul Ministero pubblico della Confederazione secondo l’articolo 27 capoverso 2 LOAP.
 
@@ -66,18 +68,18 @@ Non hanno diritto a una relazione di conto con la CRPF secondo il capoverso 1:
 
 Hanno inoltre diritto a una relazione di conto con la CRPF le seguenti persone:
 
-- a. i magistrati della Confederazione secondo l’articolo 1 capoverso 1 della legge federale del 6 ottobre 1989[^8] concernente la retribuzione e la previdenza professionale dei magistrati;
-- b. i giudici ordinari del Tribunale amministrativo federale (art. 5 LTAF[^9]), del Tribunale penale federale (art. 41 LOAP[^10]) e del Tribunale federale dei brevetti (art. 8 LTFB[^11]);
+- a. i magistrati della Confederazione secondo l’articolo 1 capoverso 1 della legge federale del 6 ottobre 1989[^9] concernente la retribuzione e la previdenza professionale dei magistrati;
+- b. i giudici ordinari del Tribunale amministrativo federale (art. 5 LTAF[^10]), del Tribunale penale federale (art. 41 LOAP[^11]) e del Tribunale federale dei brevetti (art. 8 LTFB[^12]);
 - c. il Procuratore generale della Confederazione (art. 9 LOAP), i sostituti procuratori generali della Confederazione (art. 10 LOAP) nonché gli altri procuratori del Ministero pubblico della Confederazione (art. 22 cpv. 2 LOAP);
-- d. altre persone sottoposte alla legge del 24 marzo 2000[^12] sul personale federale (LPers) e nominate per la durata della funzione;
-- e. i membri delle commissioni extraparlamentari che, secondo decisione istitutiva del Consiglio federale, sono assicurati conformemente al Regolamento di previdenza del 15 giugno 2007[^13] per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione (RPIC);
-- f. i membri del consiglio di amministrazione dell’Autorità federale di vigilanza sui mercati finanziari (FINMA) secondo l’articolo 8 lettera a della legge del 22 giugno 2007[^14] sulla vigilanza dei mercati finanziari e del consiglio d’amministrazione dell’Autorità federale di sorveglianza dei revisori secondo l’articolo 29 lettera a della legge del 16 dicembre 2005[^15] sui revisori, purché in virtù di questo mandante sussista il diritto a un onorario o il diritto a un’indennità secondo l’articolo 8*j*<sup>bis</sup> capoverso 3 OLOGA[^16].
+- d. altre persone sottoposte alla legge del 24 marzo 2000[^13] sul personale federale (LPers) e nominate per la durata della funzione;
+- e. i membri delle commissioni extraparlamentari che, secondo decisione istitutiva del Consiglio federale, sono assicurati conformemente al Regolamento di previdenza del 15 giugno 2007[^14] per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione (RPIC);
+- f. i membri del consiglio di amministrazione dell’Autorità federale di vigilanza sui mercati finanziari (FINMA) secondo l’articolo 8 lettera a della legge del 22 giugno 2007[^15] sulla vigilanza dei mercati finanziari e del consiglio d’amministrazione dell’Autorità federale di sorveglianza dei revisori secondo l’articolo 29 lettera a della legge del 16 dicembre 2005[^16] sui revisori, purché in virtù di questo mandante sussista il diritto a un onorario o il diritto a un’indennità secondo l’articolo 8*j*<sup>bis</sup> capoverso 3 OLOGA[^17].
 
 <sup>2</sup>
 
 Se una persona di cui al capoverso 1 lettere a–e dispone di un conto presso la CRPF e decede, il superstite ha diritto a una relazione di conto con la CRPF se:
 
-- a. nel caso di persone di cui al capoverso 1 lettera a, percepisce da PUBLICA una rendita per coniugi o conviventi secondo l’ordinanza dell’Assemblea federale del 6 ottobre 1989[^17] concernente la retribuzione e la previdenza professionale dei magistrati;
+- a. nel caso di persone di cui al capoverso 1 lettera a, percepisce da PUBLICA una rendita per coniugi o conviventi secondo l’ordinanza dell’Assemblea federale del 6 ottobre 1989[^18] concernente la retribuzione e la previdenza professionale dei magistrati;
 - b. nel caso di persone di cui al capoverso 1 lettere b–e, percepisce una rendita per coniugi o conviventi da una cassa di previdenza aperta di PUBLICA.
 
 <sup>3</sup> La richiesta di apertura di un conto va presentata dal beneficiario della rendita di cui al capoverso 2 entro il termine stabilito nelle condizioni generali.
@@ -89,7 +91,7 @@ Se una persona di cui al capoverso 1 lettere a–e dispone di un conto presso la
 Hanno diritto a mantenere la relazione di conto le seguenti persone:
 
 - a. le persone di cui agli articoli 3 capoverso 1 e 4 capoverso 1 lettere b–e che percepiscono una rendita di vecchiaia o di invalidità da una cassa di previdenza aperta o chiusa di PUBLICA;
-- b. i beneficiari di una pensione secondo l’ordinanza dell’Assemblea federale del 6 ottobre 1989<sup>[^18]</sup> concernente la retribuzione e la previdenza professionale dei magistrati.
+- b. i beneficiari di una pensione secondo l’ordinanza dell’Assemblea federale del 6 ottobre 1989<sup>[^19]</sup> concernente la retribuzione e la previdenza professionale dei magistrati.
 
 <sup>2</sup>
 
@@ -100,9 +102,11 @@ Se una persona di cui al capoverso 1 dispone di un conto presso la CRPF e decede
 
 <sup>3</sup> La richiesta di apertura di un conto va presentata dal beneficiario della rendita di cui al capoverso 2 entro il termine stabilito nelle condizioni generali.
 
-###### Art. 6 Costituzione della relazione di conto
+###### Art. 6[^20] Costituzione della relazione di conto
 
-La relazione di conto è costituita con l’accoglimento da parte della CRPF di una richiesta scritta di apertura di un conto.
+<sup>1</sup> La relazione di conto è costituita con l’approvazione da parte della CRPF della richiesta di apertura di un conto.
+
+<sup>2</sup> La richiesta deve essere presentata in forma elettronica o cartacea; occorre utilizzare il modulo della CRPF. L’identificazione del mittente e l’integrità della trasmissione devono essere garantite.
 
 # Sezione 3: Prestazioni di servizi
 
@@ -139,7 +143,7 @@ Oltre ai propri averi, il titolare del conto può investire solo averi:
 
 ###### Art. 11 Definizioni e applicazione del diritto bancario
 
-<sup>1</sup> Per la definizione di «averi non rivendicati» si applica per analogia l’articolo 45 capoverso 1 dell’ordinanza del 30 aprile 2014[^19] sulle banche (OBCR).
+<sup>1</sup> Per la definizione di «averi non rivendicati» si applica per analogia l’articolo 45 capoverso 1 dell’ordinanza del 30 aprile 2014[^21] sulle banche (OBCR).
 
 <sup>2</sup> Per la determinazione dell’ultimo contatto si applica per analogia l’articolo 45 capoverso 2 OBCR.
 
@@ -185,7 +189,7 @@ In caso di averi non rivendicati, la CRPF custodisce oltre il termine di conserv
 
 ###### Art. 18 Osservanza della legislazione in materia di riciclaggio di denaro
 
-<sup>1</sup> Le disposizioni per gli intermediari finanziari secondo la legge del 10 ottobre 1997[^20] sul riciclaggio di denaro (LRD) e l’ordinanza FINMA del 3 giugno 2015[^21] sul riciclaggio di denaro (ORD-FINMA) si applicano per analogia anche alla CRPF.
+<sup>1</sup> Le disposizioni per gli intermediari finanziari secondo la legge del 10 ottobre 1997[^22] sul riciclaggio di denaro (LRD), l’ordinanza dell’11 novembre 2015[^23] sul riciclaggio di denaro e l’ordinanza FINMA del 3 giugno 2015[^24] sul riciclaggio di denaro si applicano per analogia anche alla CRPF.[^25]
 
 <sup>2</sup>
 
@@ -194,13 +198,13 @@ La CRPF è tenuta in particolare a:
 - a. identificare la controparte (art. 3 LRD);
 - b. accertare l’avente economicamente diritto (art. 4 LRD);
 - c. procedere nuovamente a un’identificazione o a un accertamento dell’avente economicamente diritto (art. 5 LRD);
-- d. procedere a chiarimenti particolari (art. 6 LRD);
+- d.[^26] adempiere gli obblighi di diligenza particolari (art. 6 LRD);
 - e. documentare le transazioni effettuate e i chiarimenti (art. 7 LRD);
-- f. prendere provvedimenti organizzativi (art. 8 LRD);
-- g effettuare comunicazioni all’Ufficio di comunicazione in materia di riciclaggio di denaro (art. 9 e 9*a* LRD); e
-- h. bloccare i valori patrimoniali (art. 10 e 10*a* LRD).
+- f. prendere provvedimenti organizzativi (art. 8 LRD); e
+- g.[^27] adempiere gli obblighi in caso di sospetto di riciclaggio di denaro (art. 9–10*a* LRD);
+- h.[^28] ...
 
-<sup>3</sup> Se la CRPF adempie gli obblighi di comunicazione secondo il capoverso 2 lettera g o blocca i valori patrimoniali secondo il capoverso 2 lettera h, si applica l’esclusione dalla responsabilità penale e civile ai sensi dell’articolo 11 LRD.
+<sup>3</sup> Se la CRPF adempie gli obblighi in caso di sospetto di riciclaggio di denaro secondo il capoverso 2 lettera g, si applica l’esclusione della responsabilità penale e civile ai sensi dell’articolo 11 LRD.[^29]
 
 <sup>4</sup> I titolari dei conti sono tenuti a collaborare all’adempimento degli obblighi di cui alla LRD.
 
@@ -210,7 +214,7 @@ La CRPF è tenuta in particolare a:
 
 <sup>1</sup> Il personale della CRPF sottostà al segreto d’ufficio.
 
-<sup>2</sup> La CRPF e i terzi da essa incaricati secondo l’articolo 60*a* capoverso 1 della legge federale del 7 ottobre 2005[^22] sulle finanze della Confederazione sono tenuti a osservare la legislazione svizzera in materia di protezione dei dati e a mantenere il segreto su qualsiasi dato o informazione.
+<sup>2</sup> La CRPF e i terzi da essa incaricati secondo l’articolo 60*a* capoverso 1 della legge federale del 7 ottobre 2005[^30] sulle finanze della Confederazione sono tenuti a osservare la legislazione svizzera in materia di protezione dei dati e a mantenere il segreto su qualsiasi dato o informazione.
 
 <sup>3</sup> La CRPF può comunicare dati personali ad autorità nazionali o estere purché al riguardo esista una base legale secondo il diritto svizzero in materia di protezione dei dati o un corrispondente accordo internazionale.
 
@@ -227,33 +231,40 @@ I seguenti titolari dei conti hanno il diritto a mantenere la relazione di conto
 - a. i coniugi e i partner registrati che percepiscono una rendita per coniugi da una cassa di previdenza di un’unità organizzativa affiliata o da una cassa di previdenza chiusa di PUBLICA;
 - b. i conviventi che percepiscono una rendita per conviventi da una cassa di previdenza di un’unità organizzativa affiliata o da una cassa di previdenza chiusa di PUBLICA.
 
-<sup>3</sup> La CRPF estingue i conti privati entro un anno dall’entrata in vigore della presente ordinanza o li converte in conti di risparmio. Se non può estinguere o convertire un conto, al più tardi dopo un anno dall’entrata in vigore della presente ordinanza la CRPF non fornisce più prestazioni di servizi. Essa può mantenere il conto senza più rimunerarlo.
-
-<sup>4</sup> La CRPF estingue i conti di persone che in virtù della sezione 2 non hanno diritto a una relazione di conto. Se non può estinguere un conto, al più tardi dal 1° ottobre 2016 la CRPF non fornisce più prestazioni di servizi. Essa può mantenere il conto senza più rimunerarlo.
+<sup>3</sup> e <sup>4</sup> ... [^31]
 
 ###### Art. 21 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2016.
 
-[^1]: RS 611.01
-[^2]: RS 172.010.1
-[^3]: RS 171.10
-[^4]: RS 173.32
-[^5]: RS 173.71
-[^6]: RS 173.41
-[^7]: RS 173.110
-[^8]: RS 172.121
-[^9]: RS 173.32
-[^10]: RS 173.71
-[^11]: RS 173.41
-[^12]: RS 172.220.1
-[^13]: RS 172.220.141.1
-[^14]: RS 956.1
-[^15]: RS 221.302
-[^16]: RS 172.010.1
-[^17]: RS 172.121.1
+[^1]: Nuovo testo giusta il n. I dell’O del DFF del 9 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 664).
+[^2]: RS 611.01
+[^3]: RS 172.010.1
+[^4]: RS 171.10
+[^5]: RS 173.32
+[^6]: RS 173.71
+[^7]: RS 173.41
+[^8]: RS 173.110
+[^9]: RS 172.121
+[^10]: RS 173.32
+[^11]: RS 173.71
+[^12]: RS 173.41
+[^13]: RS 172.220.1
+[^14]: RS 172.220.141.1
+[^15]: RS 956.1
+[^16]: RS 221.302
+[^17]: RS 172.010.1
 [^18]: RS 172.121.1
-[^19]: RS 952.02
-[^20]: RS 955.0
-[^21]: RS 955.033.0
-[^22]: RS 611.0
+[^19]: RS 172.121.1
+[^20]: Nuovo testo giusta il n. I dell’O del DFF del 9 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 664).
+[^21]: RS 952.02
+[^22]: RS 955.0
+[^23]: RS 955.01
+[^24]: RS 955.033.0
+[^25]: Nuovo testo giusta il n. I dell’O del DFF del 9 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 664).
+[^26]: Nuovo testo giusta il n. I dell’O del DFF del 9 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 664).
+[^27]: Nuovo testo giusta il n. I dell’O del DFF del 9 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 664).
+[^28]: Abrogata dal n. I dell’O del DFF del 9 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 664).
+[^29]: Nuovo testo giusta il n. I dell’O del DFF del 9 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 664).
+[^30]: RS 611.0
+[^31]: Abrogati dal n. I dell’O del DFF del 9 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 664).

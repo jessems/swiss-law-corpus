@@ -4,8 +4,8 @@ sr: "611.015.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/4"
 title: "Verordnung des EFD vom 18. Dezember 2015 über die Sparkasse Bundespersonal (SKB-Verordnung)"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/4/20160401/de/xml/fedlex-data-admin-ch-eli-cc-2016-4-20160401-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/4/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-4-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,13 @@ format: "akn"
 
 Verordnung des EFD<br>über die Sparkasse Bundespersonal
 
-vom 18. Dezember 2015 (Stand am 1. April 2016)
+(SKB-Verordnung)[^1]
+
+vom 18. Dezember 2015 (Stand am 1. Januar 2024)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
-gestützt auf die Artikel 72 Absatz 1 und 72*a* Absatz 3 der Finanzhaushaltverordnung vom 5. April 2006[^1] (FHV),
+gestützt auf die Artikel 72 Absatz 1 und 72*a* Absatz 3 der Finanzhaushaltverordnung vom 5. April 2006[^2] (FHV),
 
 verordnet:
 
@@ -39,13 +41,13 @@ Die SKB trägt zur Mittelbeschaffung des Bundes bei und fördert die Spartätigk
 
 Berechtigt zu einer Kontobeziehung mit der SKB ist jede und jeder Angestellte:
 
-- a. der Organisationseinheiten der zentralen Bundesverwaltung nach Anhang 1 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^2] (RVOV);
+- a. der Organisationseinheiten der zentralen Bundesverwaltung nach Anhang 1 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^3] (RVOV);
 - b. der Organisationseinheiten der dezentralen Bundesverwaltung nach dem Anhang 1 RVOV;
-- c. der Parlamentsdienste nach dem Parlamentsgesetz vom 13. Dezember 2002[^3];
-- d. des Bundesverwaltungsgerichts nach dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^4] (VGG);
-- e. des Bundesstrafgerichts nach dem Strafbehördenorganisationsgesetz vom 19. März 2010[^5] (StBOG);
-- f. des Bundespatentgerichts nach dem Patentgerichtsgesetz vom 20. März 2009[^6] (PatGG);
-- g. des Bundesgerichts nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^7] (BGG);
+- c. der Parlamentsdienste nach dem Parlamentsgesetz vom 13. Dezember 2002[^4];
+- d. des Bundesverwaltungsgerichts nach dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^5] (VGG);
+- e. des Bundesstrafgerichts nach dem Strafbehördenorganisationsgesetz vom 19. März 2010[^6] (StBOG);
+- f. des Bundespatentgerichts nach dem Patentgerichtsgesetz vom 20. März 2009[^7] (PatGG);
+- g. des Bundesgerichts nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^8] (BGG);
 - h. der Bundesanwaltschaft nach Artikel 22 StBOG;
 - i. des Sekretariats der Aufsichtsbehörde über die Bundesanwaltschaft nach Artikel 27 Absatz 2 StBOG.
 
@@ -66,18 +68,18 @@ Nicht berechtigt zu einer Kontobeziehung mit der SKB sind Personen nach Absatz 1
 
 Des Weiteren haben folgende Personen das Recht auf eine Kontobeziehung mit der SKB:
 
-- a. die Magistratspersonen des Bundes nach Artikel 1 Absatz 1 des Bundesgesetzes vom 6. Oktober 1989[^8] über Besoldung und berufliche Vorsorge der Magistratspersonen;
-- b. die hauptamtlichen Richterinnen und Richter des Bundesverwaltungsgerichts (Art. 5 VGG[^9]), des Bundesstrafgerichts (Art. 41 StBOG[^10]) und des Bundespatentgerichts (Art. 8 PatGG[^11]);
+- a. die Magistratspersonen des Bundes nach Artikel 1 Absatz 1 des Bundesgesetzes vom 6. Oktober 1989[^9] über Besoldung und berufliche Vorsorge der Magistratspersonen;
+- b. die hauptamtlichen Richterinnen und Richter des Bundesverwaltungsgerichts (Art. 5 VGG[^10]), des Bundesstrafgerichts (Art. 41 StBOG[^11]) und des Bundespatentgerichts (Art. 8 PatGG[^12]);
 - c. die Bundesanwältin oder der Bundesanwalt (Art. 9 StBOG), die Stellvertretenden Bundesanwältinnen oder Bundesanwälte (Art. 10 StBOG) sowie die übrigen Staatsanwältinnen und Staatsanwälte des Bundes (Art. 22 Abs. 2 StBOG);
-- d. andere dem Bundespersonalgesetz vom 24. März 2000[^12] (BPG) unterstellte und auf Amtszeit gewählte Personen;
-- e. Mitglieder ausserparlamentarischer Kommissionen, die gemäss Einsetzungsverfügung des Bundesrats nach dem Vorsorgereglement vom 15. Juni 2007[^13] für die Angestellten und Rentenbeziehenden des Vorsorgewerks Bund (VRAB) versichert sind;
-- f. Mitglieder des Verwaltungsrats der Eidgenössischen Finanzmarktaufsicht (FINMA) nach Artikel 8 Buchstabe a des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^14] und des Verwaltungsrats der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 29 Buchstabe a des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^15], solange gestützt auf dieses Mandant ein Honoraranspruch oder ein Anspruch auf Entschädigung nach Artikel 8*j*<sup>bis</sup> Absatz 3 RVOV[^16] besteht.
+- d. andere dem Bundespersonalgesetz vom 24. März 2000[^13] (BPG) unterstellte und auf Amtszeit gewählte Personen;
+- e. Mitglieder ausserparlamentarischer Kommissionen, die gemäss Einsetzungsverfügung des Bundesrats nach dem Vorsorgereglement vom 15. Juni 2007[^14] für die Angestellten und Rentenbeziehenden des Vorsorgewerks Bund (VRAB) versichert sind;
+- f. Mitglieder des Verwaltungsrats der Eidgenössischen Finanzmarktaufsicht (FINMA) nach Artikel 8 Buchstabe a des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^15] und des Verwaltungsrats der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 29 Buchstabe a des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^16], solange gestützt auf dieses Mandant ein Honoraranspruch oder ein Anspruch auf Entschädigung nach Artikel 8*j*<sup>bis</sup> Absatz 3 RVOV[^17] besteht.
 
 <sup>2</sup>
 
 Verfügt eine Person nach Absatz 1 Buchstaben a–e über ein Konto bei der SKB und verstirbt sie, so ist diejenige hinterbliebene Person zu einer Kontobeziehung mit der SKB berechtigt, die:
 
-- a. im Fall von Personen nach Absatz 1 Buchstabe a: eine Ehegattenrente oder eine Lebenspartnerrente nach der Verordnung vom 6. Oktober 1989[^17] über Besoldung und berufliche Vorsorge der Magistratspersonen von PUBLICA bezieht;
+- a. im Fall von Personen nach Absatz 1 Buchstabe a: eine Ehegattenrente oder eine Lebenspartnerrente nach der Verordnung vom 6. Oktober 1989[^18] über Besoldung und berufliche Vorsorge der Magistratspersonen von PUBLICA bezieht;
 - b. im Fall von Personen nach Absatz 1 Buchstaben b–e: eine Ehegattenrente oder eine Lebenspartnerrente aus einem offenen Vorsorgewerk von PUBLICA bezieht.
 
 <sup>3</sup> Der Antrag auf Kontoeröffnung ist von der rentenbeziehenden Person nach Absatz 2 innert der in den AGB festgelegten Frist zu stellen.
@@ -89,7 +91,7 @@ Verfügt eine Person nach Absatz 1 Buchstaben a–e über ein Konto bei der SKB 
 Zur Weiterführung der Kontobeziehung berechtigt sind folgende Personen:
 
 - a. Personen nach den Artikeln 3 Absatz 1 und 4 Absatz 1 Buchstaben b–e, die eine Alters- oder Invalidenrente aus einem offenen oder geschlossenen Vorsorgewerk von PUBLICA beziehen;
-- b. Bezügerinnen und Bezüger eines Ruhegehalts nach der Verordnung vom 6. Oktober 1989[^18] über Besoldung und berufliche Vorsorge der Magistratspersonen.
+- b. Bezügerinnen und Bezüger eines Ruhegehalts nach der Verordnung vom 6. Oktober 1989[^19] über Besoldung und berufliche Vorsorge der Magistratspersonen.
 
 <sup>2</sup>
 
@@ -100,9 +102,11 @@ Verfügt eine Person nach Absatz 1 über ein Konto bei der SKB und verstirbt sie
 
 <sup>3</sup> Der Antrag auf Kontoeröffnung ist von der rentenbeziehenden Person nach Absatz 2 innert der in den AGB festgelegten Frist zu stellen.
 
-###### Art. 6 Entstehung der Kontobeziehung
+###### Art. 6[^20] Entstehung der Kontobeziehung
 
-Die Kontobeziehung entsteht mit Zustimmung der SKB zu einem schriftlichen Antrag auf Kontoeröffnung.
+<sup>1</sup> Die Kontobeziehung entsteht mit Zustimmung der SKB zu einem Antrag auf Kontoeröffnung.
+
+<sup>2</sup> Der Antrag ist elektronisch oder auf Papier einzureichen; es ist das Formular der SKB zu verwenden. Die Identifizierung der Absenderin oder des Absenders und die Integrität der Übermittlung müssen sichergestellt sein.
 
 # 3. Abschnitt: Dienstleistungen
 
@@ -139,7 +143,7 @@ Angelegt werden dürfen nebst den eigenen Geldern nur Gelder:
 
 ###### Art. 11 Begriffe und Anwendung des Bankenrechts
 
-<sup>1</sup> Für den Begriff der «Nachrichtenlosigkeit» gilt Artikel 45 Absatz 1 der Bankenverordnung vom 30. April 2014[^19] (BankV) sinngemäss.
+<sup>1</sup> Für den Begriff der «Nachrichtenlosigkeit» gilt Artikel 45 Absatz 1 der Bankenverordnung vom 30. April 2014[^21] (BankV) sinngemäss.
 
 <sup>2</sup> Zur Bestimmung des letzten Kontakts gilt Artikel 45 Absatz 2 BankV sinngemäss.
 
@@ -185,7 +189,7 @@ Im Fall von nachrichtenlosen Vermögenswerten bewahrt die SKB die Dokumente übe
 
 ###### Art. 18 Einhaltung der Geldwäschereigesetzgebung
 
-<sup>1</sup> Die Bestimmungen für Finanzintermediäre nach dem Geldwäschereigesetz vom 10. Oktober 1997[^20] (GwG) und der Geldwäschereiverordnung der FINMA vom 3. Juni 2015[^21] (GwV-FINMA) gelten sinngemäss auch für die SKB.
+<sup>1</sup> Die Bestimmungen für Finanzintermediäre nach dem Geldwäschereigesetz vom 10. Oktober 1997[^22] (GwG), der Geldwäschereiverordnung vom 11. November 2015[^23] und der Geldwäschereiverordnung-FINMA vom 3. Juni 2015[^24] gelten sinngemäss auch für die SKB.[^25]
 
 <sup>2</sup>
 
@@ -194,13 +198,13 @@ Die SKB ist insbesondere verpflichtet:
 - a. die Vertragspartei zu identifizieren (Art. 3 GwG);
 - b. die wirtschaftlich berechtigte Person festzustellen (Art. 4 GwG);
 - c. eine erneute Identifizierung oder Feststellung der wirtschaftliche berechtigten Person vorzunehmen (Art. 5 GwG);
-- d. besondere Abklärungen vorzunehmen (Art. 6 GwG);
+- d.[^26] den besonderen Sorgfaltspflichten nachzukommen (Art. 6 GwG);
 - e. die getätigten Transaktionen und Abklärungen zu dokumentieren (Art. 7 GwG);
 - f. organisatorische Massnahmen zu treffen (Art. 8 GwG);
-- g. der Meldestelle für Geldwäscherei Meldung zu erstatten (Art. 9 und 9*a* GwG); und
-- h. die Vermögenswerte zu sperren (Art. 10 und 10*a* GwG).
+- g.[^27] den Pflichten bei Geldwäschereiverdacht nachzukommen (Art. 9–10*a* GwG);
+- h.[^28] …
 
-<sup>3</sup> Erfüllt die SKB die Meldepflichten nach Absatz 2 Buchstabe g oder sperrt sie Vermögenswerte nach Absatz 2 Buchstabe h, so gilt der Straf- und Haftungsausschluss nach Artikel 11 GwG.
+<sup>3</sup> Erfüllt die SKB die Pflichten bei Geldwäschereiverdacht nach Absatz 2 Buchstabe g, so gilt der Straf- und Haftungsausschluss nach Artikel 11 GwG.[^29]
 
 <sup>4</sup> Die Kontoinhaberinnen und Kontoinhaber sind verpflichtet, bei der Erfüllung der Pflichten nach dem Geldwäschereigesetz mitzuwirken.
 
@@ -210,7 +214,7 @@ Die SKB ist insbesondere verpflichtet:
 
 <sup>1</sup> Das Personal der SKB untersteht dem Amtsgeheimnis.
 
-<sup>2</sup> Die SKB und die von ihr nach Artikel 60*a* Absatz 1 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^22] beauftragten Dritten sind zur Einhaltung der schweizerischen Datenschutzgesetzgebung und zur Geheimhaltung aller Daten und Informationen verpflichtet.
+<sup>2</sup> Die SKB und die von ihr nach Artikel 60*a* Absatz 1 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^30] beauftragten Dritten sind zur Einhaltung der schweizerischen Datenschutzgesetzgebung und zur Geheimhaltung aller Daten und Informationen verpflichtet.
 
 <sup>3</sup> Die SKB kann Personendaten inländischen oder ausländischen Behörden bekannt geben, soweit dafür eine gesetzliche Grundlage nach dem schweizerischen Datenschutzgesetz oder ein entsprechendes Abkommen besteht.
 
@@ -227,33 +231,40 @@ Folgende Kontoinhaberinnen und Kontoinhaber bleiben zur Weiterführung der Konto
 - a. Ehegattinnen und Ehegatten sowie eingetragene Partnerinnen und eingetragene Partner, die eine Ehegattenrente aus einem Vorsorgewerk einer angeschlossenen Organisationseinheit oder aus einem geschlossenen Vorsorgewerk von PUBLICA beziehen;
 - b. Lebenspartnerinnen und Lebenspartnern, die eine Lebenspartnerrente aus einem Vorsorgewerk einer angeschlossenen Organisationseinheit oder aus einem geschlossenen Vorsorgewerk von PUBLICA beziehen.
 
-<sup>3</sup> Die SKB löst Privatkonten innerhalb eines Jahres nach Inkrafttreten dieser Verordnung auf oder wandelt sie in ein Sparkonto um. Kann die SKB ein Konto nicht auflösen oder umwandeln, so erbringt sie spätestens ein Jahr nach Inkfrafttreten dieser Verordnung keine Dienstleistungen mehr. Sie kann das Konto zinslos stellen.
-
-<sup>4</sup> Die SKB löst Konten von Personen auf, die nach dem 2. Abschnitt nicht zur Kontobeziehung berechtigt sind. Kann die SKB ein Konto nicht auflösen, so erbringt sie spätestens ab dem 1. Oktober 2016 keine Dienstleistungen mehr. Sie kann das Konto zinslos stellen.
+<sup>3</sup> und <sup>4</sup> …[^31]
 
 ###### Art. 21 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2016 in Kraft.
 
-[^1]: SR 611.01
-[^2]: SR 172.010.1
-[^3]: SR 171.10
-[^4]: SR 173.32
-[^5]: SR 173.71
-[^6]: SR 173.41
-[^7]: SR 173.110
-[^8]: SR 172.121
-[^9]: SR 173.32
-[^10]: SR 173.71
-[^11]: SR 173.41
-[^12]: SR 172.220.1
-[^13]: SR 172.220.141.1
-[^14]: SR 956.1
-[^15]: SR 221.302
-[^16]: SR 172.010.1
-[^17]: SR 172.121.1
+[^1]: Fassung gemäss Ziff. I der V des EFD vom 9. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 664).
+[^2]: SR 611.01
+[^3]: SR 172.010.1
+[^4]: SR 171.10
+[^5]: SR 173.32
+[^6]: SR 173.71
+[^7]: SR 173.41
+[^8]: SR 173.110
+[^9]: SR 172.121
+[^10]: SR 173.32
+[^11]: SR 173.71
+[^12]: SR 173.41
+[^13]: SR 172.220.1
+[^14]: SR 172.220.141.1
+[^15]: SR 956.1
+[^16]: SR 221.302
+[^17]: SR 172.010.1
 [^18]: SR 172.121.1
-[^19]: SR 952.02
-[^20]: SR 955.0
-[^21]: SR 955.033.0
-[^22]: SR 611.0
+[^19]: SR 172.121.1
+[^20]: Fassung gemäss Ziff. I der V des EFD vom 9. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 664).
+[^21]: SR 952.02
+[^22]: SR 955.0
+[^23]: SR 955.01
+[^24]: SR 955.033.0
+[^25]: Fassung gemäss Ziff. I der V des EFD vom 9. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 664).
+[^26]: Fassung gemäss Ziff. I der V des EFD vom 9. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 664).
+[^27]: Fassung gemäss Ziff. I der V des EFD vom 9. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 664).
+[^28]: Aufgehoben durch Ziff. I der V des EFD vom 9. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 664).
+[^29]: Fassung gemäss Ziff. I der V des EFD vom 9. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 664).
+[^30]: SR 611.0
+[^31]: Aufgehoben durch Ziff. I der V des EFD vom 9. Nov. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 664).
