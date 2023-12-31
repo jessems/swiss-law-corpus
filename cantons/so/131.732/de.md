@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2023"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2024"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5300/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "lexwork"
 ---
 
 131.732
 
-Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2023\*
+Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2024\*
 
-Vom 01.09.2015 (Stand 01.01.2023)
+Vom 01.09.2015 (Stand 01.01.2024)
 
 Der Kantonsrat von Solothurn
 
@@ -59,9 +59,9 @@ beschliesst:
 
 <sup>1</sup> Die Prozentanteile der einzelnen Städte betragen:
 
-- a)\* für Solothurn: 53.27 Prozent;
-- b)\* für Grenchen: 7.78 Prozent;
-- c)\* für Olten: 38.95 Prozent.
+- a)\* für Solothurn: 48.48 Prozent;
+- b)\* für Grenchen: 6.93 Prozent;
+- c)\* für Olten: 44.59 Prozent.
 
 ###### § 5<sup>bis</sup>\* Arbeitsmarktlicher Lastenausgleich
 
@@ -89,11 +89,11 @@ beschliesst:
 
 ###### § 7\* …
 
-# 3. Steuerungsgrössen für die Jahre 2020 - 2023\*
+# 3. Steuerungsgrössen für die Jahre 2024 - 2027\*
 
 ###### § 8 Schülerpauschalen
 
-<sup>1</sup> Der Beitragsprozentsatz des Kantons beträgt 38.00 Prozent.
+<sup>1</sup> Der Beitragsprozentsatz des Kantons beträgt 39.00 Prozent.\*
 
 # 4. Vollzug
 
@@ -165,6 +165,12 @@ GS 2015, 44
 | 07.09.2022 | 01.01.2023 | § 5 Abs. 1, a) | geändert | GS 2022, 37 |
 | 07.09.2022 | 01.01.2023 | § 5 Abs. 1, b) | geändert | GS 2022, 37 |
 | 07.09.2022 | 01.01.2023 | § 5 Abs. 1, c) | geändert | GS 2022, 37 |
+| 13.09.2023 | 01.01.2024 | Erlasstitel | geändert | GS 2023, 40 |
+| 13.09.2023 | 01.01.2024 | § 5 Abs. 1, a) | geändert | GS 2023, 40 |
+| 13.09.2023 | 01.01.2024 | § 5 Abs. 1, b) | geändert | GS 2023, 40 |
+| 13.09.2023 | 01.01.2024 | § 5 Abs. 1, c) | geändert | GS 2023, 40 |
+| 13.09.2023 | 01.01.2024 | Titel 3. | geändert | GS 2023, 40 |
+| 13.09.2023 | 01.01.2024 | § 8 Abs. 1 | geändert | GS 2023, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -178,6 +184,7 @@ GS 2015, 44
 | Erlasstitel | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
 | Erlasstitel | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | Erlasstitel | 07.09.2022 | 01.01.2023 | geändert | GS 2022, 37 |
+| Erlasstitel | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
 | § 1 Abs. 1 | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 2 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 2 Abs. 1 | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
@@ -192,12 +199,14 @@ GS 2015, 44
 | § 5 Abs. 1, a) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
 | § 5 Abs. 1, a) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 5 Abs. 1, a) | 07.09.2022 | 01.01.2023 | geändert | GS 2022, 37 |
+| § 5 Abs. 1, a) | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
 | § 5 Abs. 1, b) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, b) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
 | § 5 Abs. 1, b) | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
 | § 5 Abs. 1, b) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
 | § 5 Abs. 1, b) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 5 Abs. 1, b) | 07.09.2022 | 01.01.2023 | geändert | GS 2022, 37 |
+| § 5 Abs. 1, b) | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
 | § 5 Abs. 1, c) | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 28 |
 | § 5 Abs. 1, c) | 05.09.2017 | 01.01.2018 | geändert | GS 2017, 42 |
 | § 5 Abs. 1, c) | 04.09.2018 | 01.01.2019 | geändert | GS 2018, 19 |
@@ -205,6 +214,7 @@ GS 2015, 44
 | § 5 Abs. 1, c) | 08.09.2020 | 01.01.2021 | geändert | GS 2020, 51 |
 | § 5 Abs. 1, c) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 5 Abs. 1, c) | 07.09.2022 | 01.01.2023 | geändert | GS 2022, 37 |
+| § 5 Abs. 1, c) | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
 | § 5<sup>bis</sup> | 08.09.2020 | 01.01.2021 | eingefügt | GS 2020, 51 |
 | § 6 Abs. 1, a) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
 | § 6 Abs. 1, b) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 40 |
@@ -218,6 +228,8 @@ GS 2015, 44
 | Titel 2. | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 29 |
 | § 7 | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 29 |
 | Titel 3. | 03.09.2019 | 01.01.2020 | geändert | GS 2019, 29 |
+| Titel 3. | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
+| § 8 Abs. 1 | 13.09.2023 | 01.01.2024 | geändert | GS 2023, 40 |
 
 [^1]: BGS 131.73.
 [^2]: BGS 413.111.
