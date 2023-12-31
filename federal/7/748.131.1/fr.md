@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordonnance du 23 novembre 1994 sur l'infrastructure aéronautique (OSIA)"
 short: "OSIA"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20230601-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’infrastructure aéronautique
 
 (OSIA)
 
-du 23 novembre 1994 (État le 1<sup>er</sup> juin 2023)
+du 23 novembre 1994 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -386,6 +386,12 @@ Les projets de construction ou de modification de constructions peuvent être so
 
 L’autorité peut renoncer à faire marquer le projet sur le terrain de l’aérodrome si les gabarits entravent l’exploitation.
 
+###### Art. 27b<sup>bis</sup>[^58] Annonces au service cantonal du cadastre
+
+<sup>1</sup> L’OFAC informe le service cantonal du cadastre de l’ouverture d’une procédure d’approbation des plans.
+
+<sup>2</sup> L’exploitant de l’aérodrome doit informer ce service dans un délai de 20 jours de toute modification de ses constructions et installations rendant nécessaire une mise à jour de la mensuration officielle.
+
 ###### Art. 27c Coordination de l’exploitation et de la construction
 
 <sup>1</sup> Lorsque les aspects opérationnels de l’aérodrome sont touchés par un projet de construction, ils doivent également faire l’objet d’un examen dans la procédure d’approbation des plans.
@@ -398,7 +404,7 @@ L’autorité peut renoncer à faire marquer le projet sur le terrain de l’aé
 
 Les plans sont approuvés lorsque le projet:
 
-- a.[^58] satisfait aux décisions du PSIA;
+- a.[^59] satisfait aux décisions du PSIA;
 - b. satisfait aux exigences du droit fédéral, notamment aux exigences spécifiques à l’aviation, aux exigences techniques, ainsi qu’à celles de l’aménagement du territoire, de la protection de l’environnement, de la nature et du paysage.
 
 <sup>2</sup> Les propositions fondées sur le droit cantonal sont prises en considération pour autant qu’elles n’entravent pas de manière excessive la construction ni l’exploitation de l’aérodrome.
@@ -418,7 +424,7 @@ L’autorité chargée d’approuver les plans évalue les avis des cantons et d
 
 <sup>1</sup> Un projet de construction est réputé avoir débuté dès la réception du gabarit d’implantation ou, si celle-ci n’a pas lieu, dès le commencement des travaux ou dès la mise en oeuvre d’autres mesures qui présupposent à elles seules une approbation des plans.
 
-<sup>2</sup> La durée de validité de la décision d’approbation doit être prolongée lorsqu’un projet de construction dont l’exécution a débuté dans les délais est interrompu pendant plus d’un an et qu’une période de cinq ans s’est écoulée depuis l’entrée en force de la décision.[^59]
+<sup>2</sup> La durée de validité de la décision d’approbation doit être prolongée lorsqu’un projet de construction dont l’exécution a débuté dans les délais est interrompu pendant plus d’un an et qu’une période de cinq ans s’est écoulée depuis l’entrée en force de la décision.[^60]
 
 <sup>3</sup> La demande de prolongation dûment motivée doit être adressée à l’autorité compétente trois mois au moins avant la date d’expiration. Ladite autorité rend sa décision dans un délai d’un mois.
 
@@ -440,7 +446,7 @@ Les demandes visant à établir des zones réservées doivent:
 
 <sup>2</sup> La zone réservée est établie lorsqu’elle est conforme aux objectifs et aux exigences du PSIA et que l’intérêt à laisser libre des terrains pour une installation d’aérodrome prime tout autre intérêt.
 
-### Section 6 Projets de construction non soumis à approbation et installations annexes[^60]
+### Section 6 Projets de construction non soumis à approbation et installations annexes[^61]
 
 ###### Art. 28 Projets de construction
 
@@ -462,45 +468,45 @@ Ne sont pas soumis à la procédure d’approbation des plans:
 L’al. 1 ne s’applique pas aux projets de construction:
 
 - a. qui, conformément aux dispositions du reste du droit fédéral, sont soumis à autorisation ou à approbation, ou
-- b. que l’OFAC soumet à un examen spécifique à l’aviation au sens de l’art. 9.[^61]
+- b. que l’OFAC soumet à un examen spécifique à l’aviation au sens de l’art. 9.[^62]
 
-<sup>3</sup> Tout projet doit être porté à la connaissance de l’OFAC au moins dix jours ouvrables avant le début des travaux.[^62]
+<sup>3</sup> Tout projet doit être porté à la connaissance de l’OFAC au moins dix jours ouvrables avant le début des travaux.[^63]
 
-<sup>4</sup> L’OFAC indique dans les dix jours ouvrables à l’exploitant d’aérodrome s’il entend soumettre le projet à un examen spécifique à l’aviation. S’il réalise cet examen, les dispositions relatives à la procédure simplifiée d’approbation des plans s’appliquent (art. 37*i* LA).[^63]
+<sup>4</sup> L’OFAC indique dans les dix jours ouvrables à l’exploitant d’aérodrome s’il entend soumettre le projet à un examen spécifique à l’aviation. S’il réalise cet examen, les dispositions relatives à la procédure simplifiée d’approbation des plans s’appliquent (art. 37*i* LA).[^64]
 
-<sup>5</sup> L’exploitant de l’aérodrome répond par ailleurs du respect des dispositions du droit fédéral.[^64]
+<sup>5</sup> L’exploitant de l’aérodrome répond par ailleurs du respect des dispositions du droit fédéral.[^65]
 
-<sup>6</sup> Aucune autorisation ni aucun plan relevant du droit cantonal n’est requis. L’exploitant de l’aérodrome doit prendre en compte le droit cantonal pour autant que celui-ci n’entrave pas de manière disproportionnée la construction et l’exploitation de l’aérodrome.[^65]
+<sup>6</sup> Aucune autorisation ni aucun plan relevant du droit cantonal n’est requis. L’exploitant de l’aérodrome doit prendre en compte le droit cantonal pour autant que celui-ci n’entrave pas de manière disproportionnée la construction et l’exploitation de l’aérodrome.[^66]
 
-###### Art. 29[^66] Installations annexes
+###### Art. 29[^67] Installations annexes
 
-<sup>1</sup> La procédure cantonale d’autorisation de construire ou, le cas échéant, la procédure fédérale d’approbation des plans prévue sont applicables aux installations annexes.[^67]
+<sup>1</sup> La procédure cantonale d’autorisation de construire ou, le cas échéant, la procédure fédérale d’approbation des plans prévue sont applicables aux installations annexes.[^68]
 
 <sup>2</sup> Le service cantonal compétent porte les demandes de construction à la connaissance de l’OFAC.
 
 <sup>3</sup> L’OFAC détermine s’il s’agit d’une installation d’aérodrome ou d’une installation annexe et communique dans les dix jours ouvrables suivant la réception du dossier complet à l’autorité cantonale s’il entend soumettre le projet à un examen spécifique à l’aviation. L’autorisation de construire ne pourra être délivrée qu’après que l’OFAC aura terminé ledit examen.
 
-### Section 7[^68] Services d’assistance en escale
+### Section 7[^69] Services d’assistance en escale
 
-###### Art. 29a[^69] Dispositions applicables
+###### Art. 29a[^70] Dispositions applicables
 
-L’organisation et l’exploitation des services d’assistance en escale sont régies par la directive européenne 96/67/CE[^70].
+L’organisation et l’exploitation des services d’assistance en escale sont régies par la directive européenne 96/67/CE[^71].
 
 ###### Art. 29b Réglementation de l’accès au marché
 
-<sup>1</sup> L’exploitant d’un aérodrome réglemente l’accès au marché des services d’assistance en escale dans le règlement d’exploitation en conformité avec la directive 96/67/CE[^71] ainsi qu’avec l’annexe 1 de la présente ordonnance concernant lesdits services.[^72]
+<sup>1</sup> L’exploitant d’un aérodrome réglemente l’accès au marché des services d’assistance en escale dans le règlement d’exploitation en conformité avec la directive 96/67/CE[^72] ainsi qu’avec l’annexe 1 de la présente ordonnance concernant lesdits services.[^73]
 
 <sup>2</sup> Il communique à l’OFAC les noms des prestataires de services et des usagers pratiquant l’auto-assistance, en précisant quelles catégories d’assistance ils pratiquent. Toute modification doit également être communiquée.
 
 <sup>3</sup> Le DETEC peut faire dépendre l’activité d’un prestataire de services ou d’un usager pratiquant l’auto-assistance de l’obtention d’un agrément au sens de l’art. 14 de la directive 96/67/CE du Conseil du 15 octobre 1996.
 
-### Section 8[^73] Chef d’aérodrome
+### Section 8[^74] Chef d’aérodrome
 
 ###### Art. 29c Nomination, agrémentation et révocation
 
 <sup>1</sup> L’exploitant de l’aérodrome nomme un chef d’aérodrome. Il communique à l’OFAC l’identité de la personne nommée.
 
-<sup>2</sup> L’OFAC délivre l’agrément lorsque la personne en question dispose des aptitudes et de la formation requises pour assurer ses tâches.[^74]
+<sup>2</sup> L’OFAC délivre l’agrément lorsque la personne en question dispose des aptitudes et de la formation requises pour assurer ses tâches.[^75]
 
 <sup>3</sup> Il peut révoquer l’agrément si la personne en question enfreint de manière répétée ses obligations.
 
@@ -538,7 +544,7 @@ L’organisation et l’exploitation des services d’assistance en escale sont 
 
 <sup>4</sup> En cas d’infractions graves à des prescriptions du droit aérien, le chef d’aérodrome est autorisé à retirer au fautif ses licences aéronautiques. Il les transmettra à l’OFAC dans les deux jours, accompagnées d’un rapport écrit.
 
-<sup>5</sup> Lorsque des indices donnent à penser qu’un membre d’équipage se trouve sous l’emprise d’alcool ou sous l’influence de narcotiques ou de substances psychotropes, le chef d’aérodrome ordonne les examens appropriés. Il fait immédiatement appel à la police. L’exécution des mesures est régie par les art. 38 ss de l’ordonnance du 14 novembre 1973 sur l’aviation (OSAv)[^75].[^76]
+<sup>5</sup> Lorsque des indices donnent à penser qu’un membre d’équipage se trouve sous l’emprise d’alcool ou sous l’influence de narcotiques ou de substances psychotropes, le chef d’aérodrome ordonne les examens appropriés. Il fait immédiatement appel à la police. L’exécution des mesures est régie par les art. 38 ss de l’ordonnance du 14 novembre 1973 sur l’aviation (OSAv)[^76].[^77]
 
 ###### Art. 29h Vérifications par sondage et contrôles
 
@@ -552,23 +558,23 @@ L’organisation et l’exploitation des services d’assistance en escale sont 
 
 <sup>1</sup> Le chef d’aérodrome examine les demandes de prorogation des licences du personnel navigant et du personnel au sol, et atteste de leur exactitude conformément aux directives de l’OFAC.
 
-<sup>2</sup> Il prélève les taxes y afférentes conformément à l’ordonnance du 28 septembre 2007 sur les émoluments de l’Office fédéral de l'aviation civile[^77].
+<sup>2</sup> Il prélève les taxes y afférentes conformément à l’ordonnance du 28 septembre 2007 sur les émoluments de l’Office fédéral de l'aviation civile[^78].
 
-## Chapitre 2[^78] Utilisation civile d’aérodromes militaires
+## Chapitre 2[^79] Utilisation civile d’aérodromes militaires
 
-###### Art. 30[^79] Catégories d’utilisation des aérodromes militaires par l’aviation civile
+###### Art. 30[^80] Catégories d’utilisation des aérodromes militaires par l’aviation civile
 
-<sup>1</sup> Un aérodrome militaire est réputé être fréquemment utilisé par l’aviation civile lorsque les mouvements d’aéronefs civils représentent plus de 10 % des mouvements d’aéronefs militaires ou plus de 1000 mouvements de vols à moteur par an. Le calcul se base sur la moyenne des mouvements d’aéronefs des trois dernières années civiles. Les vols de recherche, de sauvetage, de police et les vols des douanes ne sont pas comptabilisés.[^80]
+<sup>1</sup> Un aérodrome militaire est réputé être fréquemment utilisé par l’aviation civile lorsque les mouvements d’aéronefs civils représentent plus de 10 % des mouvements d’aéronefs militaires ou plus de 1000 mouvements de vols à moteur par an. Le calcul se base sur la moyenne des mouvements d’aéronefs des trois dernières années civiles. Les vols de recherche, de sauvetage, de police et les vols des douanes ne sont pas comptabilisés.[^81]
 
 <sup>2</sup> Dans les autres cas, les aérodromes militaires sont réputés être utilisés occasionnellement par l’aviation civile.
 
-###### Art. 30a[^81] Constructions dédiées à l’utilisation des aérodromes militaires par l’aviation civile
+###### Art. 30a[^82] Constructions dédiées à l’utilisation des aérodromes militaires par l’aviation civile
 
 <sup>1</sup> Les bâtiments construits, transformés ou réaffectés pour servir exclusivement ou principalement à l’utilisation civile d’un aérodrome militaire sont soumis aux règles concernant les aérodromes civils.
 
 <sup>2</sup> L’approbation des plans est délivrée en accord avec le Département fédéral de la défense, de la protection de la population et des sports (DDPS).
 
-###### Art. 30b[^82] Utilisation fréquente d’un aérodrome militaire par l’aviation civile
+###### Art. 30b[^83] Utilisation fréquente d’un aérodrome militaire par l’aviation civile
 
 <sup>1</sup> L’utilisation fréquente d’un aérodrome militaire par l’aviation civile requiert un arrangement spécial entre la Confédération, représentée par le DDPS, et le co-utilisateur civil (exploitant d’aérodrome civil).
 
@@ -578,7 +584,7 @@ L’organisation et l’exploitation des services d’assistance en escale sont 
 
 <sup>4</sup> Dans sa demande d’approbation du règlement d’exploitation, l’exploitant d’aérodrome civil expose à l’OFAC en quoi l’infrastructure militaire ne répond pas aux exigences civiles en matière d’infrastructure. En présence de non-conformités, l’exploitant d’aérodrome civil démontre que la sécurité de l’exploitation civile est malgré tout assurée.
 
-###### Art. 30c[^83] Utilisation occasionnelle d’un aérodrome militaire par l’aviation civile
+###### Art. 30c[^84] Utilisation occasionnelle d’un aérodrome militaire par l’aviation civile
 
 <sup>1</sup> Les vols civils occasionnels requièrent le consentement du commandement de l’aérodrome concerné.
 
@@ -588,7 +594,7 @@ L’organisation et l’exploitation des services d’assistance en escale sont 
 
 <sup>4</sup> Les Forces aériennes établissent chaque année la statistique des mouvements d’aéronefs civils et militaires de l’année précédente.
 
-###### Art. 31[^84] Changement d’affectation d’aérodromes militaires
+###### Art. 31[^85] Changement d’affectation d’aérodromes militaires
 
 <sup>1</sup> L’utilisation comme aérodrome civil d’un ancien aérodrome militaire ou d’une partie des installations de ce dernier requiert une autorisation d’exploitation ou une concession d’exploitation.
 
@@ -600,7 +606,7 @@ L’organisation et l’exploitation des services d’assistance en escale sont 
 
 ## Chapitre 3 ...
 
-###### Art. 32 à 35[^85]
+###### Art. 32 à 35[^86]
 
 ## Chapitre 4 Lutte contre le bruit
 
@@ -622,7 +628,7 @@ Le règlement d’exploitation peut prévoir des restrictions applicables les di
 
 ### Section 2 Réglementation applicable aux vols de nuit
 
-###### Art. 39[^86] Principes
+###### Art. 39[^87] Principes
 
 <sup>1</sup> Les décollages et les atterrissages de vols non commerciaux sont interdits entre 22 heures et 6 heures.
 
@@ -632,7 +638,7 @@ Le règlement d’exploitation peut prévoir des restrictions applicables les di
 
 <sup>4</sup> Le nombre des décollages et des atterrissages effectués entre 22 heures et 6 heures ainsi que les types d’avions utilisés doivent figurer dans la statistique des aérodromes.
 
-###### Art. 39a[^87] Restrictions pour des vols commerciaux sur les aéroports nationaux de Genève et Zurich
+###### Art. 39a[^88] Restrictions pour des vols commerciaux sur les aéroports nationaux de Genève et Zurich
 
 <sup>1</sup>
 
@@ -653,7 +659,7 @@ Les atterrissages de vols commerciaux sur les aéroports nationaux de Genève et
 
 <sup>3</sup> Les avions qui ont un retard sur l’horaire sont autorisés à décoller ou à atterrir jusqu’à 0 heure 30 au plus tard.
 
-###### Art. 39b[^88] Restrictions pour les vols commerciaux sur les autres aérodromes
+###### Art. 39b[^89] Restrictions pour les vols commerciaux sur les autres aérodromes
 
 <sup>1</sup>
 
@@ -664,11 +670,11 @@ Les décollages et les atterrissages de vols commerciaux sur les autres aéropor
 
 <sup>2</sup> Les décollages et les atterrissages de vols commerciaux sur les champs d’aviation sont interdits entre 22 heures et 6 heures.
 
-###### Art. 39c[^89] Indice de bruit déterminant
+###### Art. 39c[^90] Indice de bruit déterminant
 
-L’indice de bruit déterminant est la moyenne arithmétique des deux valeurs de certification acoustique d’un type d’avion, mesurées latéralement et au survol, calculée selon la norme de l’Organisation de l’aviation civile internationale, annexe 16, volume 1, chapitre 3[^90].
+L’indice de bruit déterminant est la moyenne arithmétique des deux valeurs de certification acoustique d’un type d’avion, mesurées latéralement et au survol, calculée selon la norme de l’Organisation de l’aviation civile internationale, annexe 16, volume 1, chapitre 3[^91].
 
-###### Art. 39d[^91] Dérogations
+###### Art. 39d[^92] Dérogations
 
 <sup>1</sup>
 
@@ -681,58 +687,58 @@ Ne sont soumis à aucune restriction:
 
 <sup>2</sup> L’exploitant de l’aérodrome peut accorder des dérogations aux prescriptions selon l’art. 39, al. 1 et 2, en cas d’événements exceptionnels imprévus. Il signale ces dérogations à l’OFAC.
 
-<sup>2bis</sup> Les exploitants des aéroports nationaux de Genève et de Zurich peuvent autoriser les vols d’approvisionnement et de rapatriement qui sont nécessaires pour maîtriser la pandémie de COVID-19 et ses conséquences, et qui ne peuvent pas avoir lieu normalement durant l’exploitation diurne, à déroger aux prescriptions de l’art. 39, al. 1 et 2. Ils communiquent chaque semaine à l’OFAC les dérogations accordées.[^92]
+<sup>2bis</sup> Les exploitants des aéroports nationaux de Genève et de Zurich peuvent autoriser les vols d’approvisionnement et de rapatriement qui sont nécessaires pour maîtriser la pandémie de COVID-19 et ses conséquences, et qui ne peuvent pas avoir lieu normalement durant l’exploitation diurne, à déroger aux prescriptions de l’art. 39, al. 1 et 2. Ils communiquent chaque semaine à l’OFAC les dérogations accordées.[^93]
 
 <sup>3</sup>
 
 L’OFAC peut autoriser temporairement des décollages et des atterrissages d’aéronefs entre 22 h et 6 h:
 
 - a. après avoir entendu les cantons et les aérodromes concernés, afin de préserver des intérêts publics importants, par exemple en cas de catastrophes naturelles ou dans le but d’éviter des débordements violents;
-- b. en vue de vols de mesure sur les aéroports nationaux de Genève et de Zurich, pour autant que ces vols ne puissent pas avoir lieu normalement durant l’exploitation diurne.[^93]
+- b. en vue de vols de mesure sur les aéroports nationaux de Genève et de Zurich, pour autant que ces vols ne puissent pas avoir lieu normalement durant l’exploitation diurne.[^94]
 
-<sup>4</sup> L’OFAC informe le public et l’Office fédéral de l’environnement des vols de nuit autorisés conformément à l’al. 3. [^94]
+<sup>4</sup> L’OFAC informe le public et l’Office fédéral de l’environnement des vols de nuit autorisés conformément à l’al. 3. [^95]
 
 ### Section 3 ...
 
-###### Art. 40 à 47[^95]
+###### Art. 40 à 47[^96]
 
 # Titre 3 ...
 
-###### Art. 48 et 49[^96]
+###### Art. 48 et 49[^97]
 
 # Titre 4 Atterrissages en campagne
 
-###### Art. 50[^97] Applicabilité de l’ordonnance sur les atterrissages en campagne
+###### Art. 50[^98] Applicabilité de l’ordonnance sur les atterrissages en campagne
 
-Les atterrissages en campagne sont régis par l’ordonnance du 14 mai 2014 sur les atterrissages en campagne[^98].
+Les atterrissages en campagne sont régis par l’ordonnance du 14 mai 2014 sur les atterrissages en campagne[^99].
 
-###### Art. 51 à 53[^99]
+###### Art. 51 à 53[^100]
 
-###### Art. 54 Places d’atterrissage en montagne[^100]
+###### Art. 54 Places d’atterrissage en montagne[^101]
 
-<sup>1</sup> Les places d’atterrissage situées au-dessus de 1100 m d’altitude et utilisées à des fins d’instruction, d’exercice et de sport, ou pour le transport de personnes à des fins touristiques, sont désignées comme places d’atterrissage en montagne par le DETEC, en accord avec le DDPS et les autorités cantonales compétentes.[^101]
+<sup>1</sup> Les places d’atterrissage situées au-dessus de 1100 m d’altitude et utilisées à des fins d’instruction, d’exercice et de sport, ou pour le transport de personnes à des fins touristiques, sont désignées comme places d’atterrissage en montagne par le DETEC, en accord avec le DDPS et les autorités cantonales compétentes.[^102]
 
 <sup>2</sup> Avant de désigner les places, il y a lieu d’entendre la Commission fédérale pour la protection de la nature et du paysage, le Club alpin suisse et les sociétés de développement intéressées.
 
-<sup>3</sup> 40 places d’atterrissage en montagne au plus sont désignées.[^102]
+<sup>3</sup> 40 places d’atterrissage en montagne au plus sont désignées.[^103]
 
-###### Art. 55[^103]
+###### Art. 55[^104]
 
-###### Art. 56[^104] Terrains d’atterrissage des hôpitaux
+###### Art. 56[^105] Terrains d’atterrissage des hôpitaux
 
 Les terrains d’atterrissage des hôpitaux et autres terrains d’atterrissage strictement destinés aux opérations de secours, notamment au sauvetage, peuvent être aménagés et utilisés sans autorisation de l’office.
 
-###### Art. 57 et 58[^105]
+###### Art. 57 et 58[^106]
 
-# Titre 5 Obstacles à la navigation aérienne et zones de sécurité[^106]
+# Titre 5 Obstacles à la navigation aérienne et zones de sécurité[^107]
 
-## Chapitre 1[^107] Dispositions générales
+## Chapitre 1[^108] Dispositions générales
 
 ###### Art. 58a Primauté du droit de la géoinformation
 
 Les dispositions du présent titre s’appliquent à moins que la législation en matière de géoinformation n’en dispose autrement.
 
-###### Art. 58b[^108] Compétences
+###### Art. 58b[^109] Compétences
 
 <sup>1</sup> L’OFAC est chargé d’exploiter l’interface nationale d’enregistrement des données et la base de données des obstacles à la navigation aérienne.
 
@@ -740,11 +746,11 @@ Les dispositions du présent titre s’appliquent à moins que la législation e
 
 <sup>3</sup> L’OFAC peut conclure avec des autorités étrangères des accords concernant le levé, la collecte et la saisie des données de terrain et des obstacles à la navigation aérienne, ainsi que leur actualisation et leur gestion. L’Office fédéral de la topographie doit être associé aux négociations portant sur les accords.
 
-###### Art. 59[^109] Points de contact cantonaux
+###### Art. 59[^110] Points de contact cantonaux
 
 Les cantons désignent des points de contact pour assister l’OFAC lors de la collecte et de l’examen des données concernant les obstacles à la navigation aérienne.
 
-###### Art. 59a[^110] Dérogation à l’obligation de levé
+###### Art. 59a[^111] Dérogation à l’obligation de levé
 
 Les propriétaires d’obstacles dont la hauteur est comprise entre 25 m et 100 m ne sont pas tenu de procéder au levé. Les cas visés à l’art. 65, al. 1, let. b sont réservés.
 
@@ -754,11 +760,11 @@ Les autorités cantonales et communales, les propriétaires d’obstacles et les
 
 ###### Art. 61 Publication
 
-<sup>1</sup> L’OFAC peut publier des données et des informations relatives aux obstacles à la navigation aérienne.[^111]
+<sup>1</sup> L’OFAC peut publier des données et des informations relatives aux obstacles à la navigation aérienne.[^112]
 
 <sup>2</sup> Il peut confier la publication à des tiers; dans ce cas, il surveille l’exécution de ces activités.
 
-###### Art. 62[^112] Cadastre des surfaces de limitation d’obstacles
+###### Art. 62[^113] Cadastre des surfaces de limitation d’obstacles
 
 <sup>1</sup> L’exploitant de l’aérodrome établit le cadastre des surfaces de limitation d’obstacles et le soumet à l’OFAC; cette obligation ne concerne pas les hydroaérodromes visés par le PSIA.
 
@@ -772,15 +778,15 @@ Les autorités cantonales et communales, les propriétaires d’obstacles et les
 
 <sup>6</sup> Le DETEC peut régler les détails.
 
-###### Art. 62a[^113]
+###### Art. 62a[^114]
 
-## Chapitre 2 Autorisation et enregistrement obligatoires[^114]
+## Chapitre 2 Autorisation et enregistrement obligatoires[^115]
 
-### Section 1[^115] Obstacles à la navigation aérienne soumis à autorisation
+### Section 1[^116] Obstacles à la navigation aérienne soumis à autorisation
 
-###### Art. 62b[^116]
+###### Art. 62b[^117]
 
-###### Art. 63[^117] Autorisation obligatoire
+###### Art. 63[^118] Autorisation obligatoire
 
 Le propriétaire doit solliciter l’autorisation de l’OFAC avant de construire ou de modifier les types d’objets suivants:
 
@@ -788,11 +794,11 @@ Le propriétaire doit solliciter l’autorisation de l’OFAC avant de construir
 - b. les autres constructions et installations ainsi que les objets temporaires comme les mâts de mesure, les câbles-grues et les grues mobiles d’une hauteur de 100 m ou plus;
 - c. les constructions, installations et plantes qui font saillie au-dessus d’une surface figurant dans un cadastre des surfaces de limitation d’obstacles ou dans un plan de la zone de sécurité. Les objets temporaires, dont les grues mobiles qui font saillie de 15 m au plus au-dessus d’une surface horizontale ou d’une surface conique du cadastre des surfaces de limitation d’obstacles ou d’un plan de la zone de sécurité, sont soumis uniquement à l’enregistrement obligatoire prévu aux art. 65*a* et 65*b.*
 
-###### Art. 64[^118] Demande
+###### Art. 64[^119] Demande
 
 <sup>1</sup>
 
-Le propriétaire adresse sa demande d’autorisation à l’OFAC. Il y joint au moins les documents et les renseignements suivants:[^119]
+Le propriétaire adresse sa demande d’autorisation à l’OFAC. Il y joint au moins les documents et les renseignements suivants:[^120]
 
 - a. les coordonnées du propriétaire;
 - b. la description de l’objet;
@@ -809,7 +815,7 @@ Le propriétaire adresse sa demande d’autorisation à l’OFAC. Il y joint au 
 
 <sup>3</sup> Il peut mettre en place une plate-forme électronique pour le dépôt des demandes.
 
-###### Art. 65[^120] Décision
+###### Art. 65[^121] Décision
 
 <sup>1</sup>
 
@@ -829,7 +835,7 @@ L’OFAC détermine par voie de décision, en accord avec le DDPS:
 
 <sup>6</sup> Lorsque l’OFAC ordonne des mesures de sécurité dans sa décision, le propriétaire lui adresse dans les quatre jours ouvrables suivant l’édification de l’obstacle les photos démontrant que les mesures de sécurité ont été mises en œuvre.
 
-### Section 2[^121] Obstacles à la navigation aérienne soumis à enregistrement
+### Section 2[^122] Obstacles à la navigation aérienne soumis à enregistrement
 
 ###### Art. 65a Enregistrement obligatoire
 
@@ -859,37 +865,37 @@ Outre l’enregistrement obligatoire visé à l’art. 65*a*, l’OFAC peut exig
 
 <sup>2</sup> Dans les cas visés à l’al. 1 et par dérogation à l’art. 65*b*, l’OFAC peut décider, pour des raisons de sécurité, d’ordonner d’autres mesures de sécurité.
 
-## Chapitre 3 <br>Autres responsabilités des propriétaires d’obstacles à la navigation aérienne[^122]
+## Chapitre 3 <br>Autres responsabilités des propriétaires d’obstacles à la navigation aérienne[^123]
 
-###### Art. 66[^123] Entretien
+###### Art. 66[^124] Entretien
 
 Le propriétaire d’un obstacle est responsable de l’état irréprochable du marquage prescrit, du bon fonctionnement du balisage lumineux et du respect des autres mesures de sécurité ordonnées.
 
-###### Art. 66a et 66b[^124]
+###### Art. 66a et 66b[^125]
 
 ###### Art. 67 Adaptation d’installations
 
-<sup>1</sup> Lorsqu’il apparaît après coup que des constructions, installations ou plantes représentent un obstacle, ou qu’un obstacle existant nécessite des mesures de sécurité nouvelles ou supplémentaires ou un levé, l’OFAC prend les dispositions nécessaires.[^125]
+<sup>1</sup> Lorsqu’il apparaît après coup que des constructions, installations ou plantes représentent un obstacle, ou qu’un obstacle existant nécessite des mesures de sécurité nouvelles ou supplémentaires ou un levé, l’OFAC prend les dispositions nécessaires.[^126]
 
 <sup>2</sup> Si une suppression totale ou partielle de l’installation est nécessaire, le DETEC peut exercer le droit d’expropriation ou le conférer à des tiers.
 
-###### Art. 68[^126] Démontage des obstacles et annonce du démontage
+###### Art. 68[^127] Démontage des obstacles et annonce du démontage
 
 <sup>1</sup> Les obstacles qui n’ont plus d’utilité doivent être enlevés dans l’année suivant la date de leur désaffectation et leur propriétaire doit annoncer leur démontage par écrit à l’OFAC ou par l’intermédiaire de l’interface nationale d’enregistrement des données.
 
 <sup>2</sup> Les obstacles mis en place pour une période déterminée doivent être enlevés dans les délais impartis et leur démontage doit être annoncé.
 
-###### Art. 69[^127] Aliénation ou suppression d’obstacles
+###### Art. 69[^128] Aliénation ou suppression d’obstacles
 
 Le propriétaire d’un obstacle doit informer l’OFAC de l’aliénation ou de la suppression de cet obstacle.
 
-###### Art. 70[^128] Frais
+###### Art. 70[^129] Frais
 
 Les frais de levé, de marquage, de balisage et d’entretien des obstacles ainsi que les frais de démontage des installations désaffectées sont à la charge du propriétaire.
 
 ## Chapitre 4 Zones de sécurité
 
-###### Art. 71[^129] Établissement
+###### Art. 71[^130] Établissement
 
 <sup>1</sup> Une zone de sécurité doit être établie pour chaque aéroport. Pour les installations de navigation aérienne et les trajectoires de vol, l’OFAC décide dans chaque cas sur demande du prestataire de services de navigation aérienne si une zone de sécurité est nécessaire.
 
@@ -902,7 +908,7 @@ Le plan de la zone de sécurité est établi:
 - c. pour une trajectoire de vol, par le prestataire de services de navigation aérienne;
 - d. pour un aéroport ou une installation de navigation aérienne située à l’étranger, par l’OFAC en ce qui concerne le territoire suisse.
 
-###### Art. 72[^130] Plan de la zone de sécurité
+###### Art. 72[^131] Plan de la zone de sécurité
 
 <sup>1</sup> La zone de sécurité doit être représentée dans un plan de zone indiquant les restrictions de la propriété en surface et en hauteur ainsi que leur nature.
 
@@ -917,7 +923,7 @@ Le plan de la zone de sécurité indique notamment:
 - c. si et à quelles conditions des activités, des constructions ou des installations susceptibles de causer des éblouissements, notamment les rayons laser ou les ouvrages présentant de grandes surfaces réfléchissantes, sont admises;
 - d. si et sous quelle forme l’accord de l’exploitant d’aéroport est requis pour modifier l’utilisation des surfaces lorsque cette modification risque d’accroître le péril aviaire; si cet accord est contesté, l’OFAC statue après avoir entendu l’Office fédéral de l’environnement et le service cantonal compétent.
 
-###### Art. 73[^131] Procédure
+###### Art. 73[^132] Procédure
 
 <sup>1</sup>
 
@@ -930,13 +936,13 @@ Le plan de la zone de sécurité est publié par les cantons concernés et mis �
 
 <sup>3</sup> Le plan de la zone de sécurité qui est approuvé entre en force par sa publication dans les organes officiels cantonaux.
 
-# Titre 5a[^132] Disposition pénale
+# Titre 5a[^133] Disposition pénale
 
 ###### Art 73a
 
 Est puni conformément à l’art. 91, al. 1, let. i, LA quiconque:
 
-- a.[^133] enfreint l’une des obligations prévues par les dispositions suivantes: art. 28, al. 3, 29*f*, 29*g,*al. 3 et 5, 2<sup>e</sup> phrase*,* 31, al. 1, 39, al. 1 et 2, 39*a*, 39*b*, 39*d*, al. 2, 2<sup>e</sup> phrase, 63, 65, al. 4 à 6, 65*a*, al. 1, 68 et 69;
+- a.[^134] enfreint l’une des obligations prévues par les dispositions suivantes: art. 28, al. 3, 29*f*, 29*g,*al. 3 et 5, 2<sup>e</sup> phrase*,* 31, al. 1, 39, al. 1 et 2, 39*a*, 39*b*, 39*d*, al. 2, 2<sup>e</sup> phrase, 63, 65, al. 4 à 6, 65*a*, al. 1, 68 et 69;
 - b. en tant qu’employé du service du contrôle de la circulation aérienne ou en tant que chef d’aérodrome, ordonne des dérogations aux procédures opérationnelles publiées sans que cela soit motivé par des circonstances particulières (art. 27);
 - c. en tant que chef d’aérodrome, ne prend pas toutes les dispositions que l’on peut attendre de lui en vue du respect des prescriptions visées à l’art. 29*d,*al. 1;
 - d. en tant qu’employé du service du contrôle de la circulation aérienne ou en tant que chef d’aérodrome, autorise des mouvements d’aéronefs interdits par le règlement d’exploitation applicable visé à l’art. 23;
@@ -947,17 +953,17 @@ Est puni conformément à l’art. 91, al. 1, let. i, LA quiconque:
 
 ###### Art. 74 Modification du droit en vigueur
 
-...[^134]
+...[^135]
 
-###### Art. 74a[^135] Dispositions transitoires
+###### Art. 74a[^136] Dispositions transitoires
 
 <sup>1</sup> Les procédures de concession, d’autorisation ou d’approbation en cours d’examen lors de l’entrée en vigueur de la présente modification sont régies par le nouveau droit.
 
 <sup>2</sup> Le règlement d’exploitation devra être réexaminé intégralement lorsque les concessions d’exploitation des aéroports nationaux (Genève et Zurich) seront renouvelées pour la première fois en 2001. Un examen de l’impact sur l’environnement devra être effectué.
 
-###### Art. 74b[^136] Dispositions transitoires relatives à la modification du 13 février 2008
+###### Art. 74b[^137] Dispositions transitoires relatives à la modification du 13 février 2008
 
-<sup>1</sup> Les aérodromes de Zurich, Genève, Berne, Saint-Gall Altenrhein, Sion et Lugano sont tenus de satisfaire d’ici au 31 décembre 2009 au plus tard aux exigences de la section 1.4 de l’annexe 14 de l’OACI[^137]. Les autres aéroports ont jusqu’au 31 décembre 2012 au plus tard pour s’y conformer.
+<sup>1</sup> Les aérodromes de Zurich, Genève, Berne, Saint-Gall Altenrhein, Sion et Lugano sont tenus de satisfaire d’ici au 31 décembre 2009 au plus tard aux exigences de la section 1.4 de l’annexe 14 de l’OACI[^138]. Les autres aéroports ont jusqu’au 31 décembre 2012 au plus tard pour s’y conformer.
 
 <sup>2</sup> L’obligation d’annoncer et l’obligation de levé auxquelles sont soumis les exploitants d’aérodromes IFR conformément l’art. 62*b* s’appliqueront à la zone 4 visée à l’annexe 15 de l’OACI à compter du 1<sup>er</sup> novembre 2008 et à la zone 3 à compter du 1<sup>er</sup> novembre 2010.
 
@@ -965,17 +971,17 @@ Est puni conformément à l’art. 91, al. 1, let. i, LA quiconque:
 
 <sup>4</sup> L’obligation de levé des obstacles à la navigation aérienne en cas de construction ou de modification d’obstacles aux abords des pistes ou des voies de circulation (zone 3 conformément à l’annexe 15 de l’OACI), à laquelle sont soumis les exploitants d’aérodromes conformément l’art. 66*b,* s’appliquera à partir du 1<sup>er</sup> novembre 2010. Les obstacles érigés avant cette date doivent également faire l’objet d’ici au 1<sup>er</sup> novembre 2010 d’un levé conformément aux nouvelles exigences.
 
-###### Art. 74c[^138] Dispositions transitoires relatives à la modification du 4 mars 2011
+###### Art. 74c[^139] Dispositions transitoires relatives à la modification du 4 mars 2011
 
 <sup>1</sup> Les procédures en cours lors de l’entrée en vigueur de la modification du 4 mars 2011 de la présente ordonnance sont régies par le nouveau droit.
 
 <sup>2</sup> Les avis du canton et des services fédéraux concernés ainsi qu’une mise à l’enquête publique doivent dans tous les cas être sollicités dans le cadre de la procédure de changement d’affectation des anciens aérodromes militaires.
 
-###### Art. 74d[^139] Disposition transitoire de la modification du 21 octobre 2015
+###### Art. 74d[^140] Disposition transitoire de la modification du 21 octobre 2015
 
 Les autorités compétentes rendent dans les deux ans suivant l’entrée en vigueur de la modification du 21 octobre 2015 les décisions nécessaires afin que la limitation du nombre de places d’atterrissage en montagne (art. 54, al. 3) puisse être respectée.
 
-###### Art. 74e[^140] Dispositions transitoires relatives à la modification du 17 octobre 2018
+###### Art. 74e[^141] Dispositions transitoires relatives à la modification du 17 octobre 2018
 
 <sup>1</sup> Dans le cas des aérodromes militaires à co-utilisation civile qui disposent d’un règlement d’exploitation au sens de l’art. 30*b*, al. 3, l’analyse des non-conformités visée à l’art. 30*b*, al. 4, devra être réalisée et soumise à l’approbation de l’OFAC dans un délai d’un an à dater de l’entrée en vigueur de la présente modification.
 
@@ -985,7 +991,7 @@ Les autorités compétentes rendent dans les deux ans suivant l’entrée en vig
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1995.
 
-# Disposition finale de la modification du 12 avril 2000[^141]
+# Disposition finale de la modification du 12 avril 2000[^142]
 
 Annexe 1
 
@@ -1084,87 +1090,88 @@ Annexe 2
 [^55]: RS 711
 [^56]: Nouvelle teneur selon le ch. I 6 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
 [^57]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^59]: Erratum du 12 mai 2021, ne concerne que le texte italien (RO 2021 269).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^61]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
-[^62]: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
-[^63]: Introduit par le ch. I de l’O du 13 fév. 2008 (RO 2008 595). Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
-[^64]: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
+[^58]: Introduit par l’annexe ch. 16 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^60]: Erratum du 12 mai 2021, ne concerne que le texte italien (RO 2021 269).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^62]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
+[^63]: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
+[^64]: Introduit par le ch. I de l’O du 13 fév. 2008 (RO 2008 595). Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
 [^65]: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^68]: Introduite par le ch. I de l’O du 30 janv. 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1186).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^70]: Directive européenne 96/67/CE du 15 octobre 1996 relative à l’accès au marché de l’assistance en escale dans les aéroports de la Communauté dans la version qui lie la Suisse en vertu de l’annexe ch. 1 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
-[^71]: Voir note relative à l’art. 29a.
-[^72]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^73]: Introduite par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^75]: RS 748.01
-[^76]: Nouvelle teneur selon le ch. II de l’O du 16 fév. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 230).
-[^77]: RS 748.112.11
-[^78]: Anciennement avant l’art. 29. Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^80]: Phrase introduite par le ch. I de l’O du 26 avr. 2023, en vigueur depuis le 1er juin 2023 (RO 2023 207).
-[^81]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^66]: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^69]: Introduite par le ch. I de l’O du 30 janv. 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1186).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^71]: Directive européenne 96/67/CE du 15 octobre 1996 relative à l’accès au marché de l’assistance en escale dans les aéroports de la Communauté dans la version qui lie la Suisse en vertu de l’annexe ch. 1 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
+[^72]: Voir note relative à l’art. 29a.
+[^73]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^74]: Introduite par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^76]: RS 748.01
+[^77]: Nouvelle teneur selon le ch. II de l’O du 16 fév. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 230).
+[^78]: RS 748.112.11
+[^79]: Anciennement avant l’art. 29. Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^81]: Phrase introduite par le ch. I de l’O du 26 avr. 2023, en vigueur depuis le 1er juin 2023 (RO 2023 207).
 [^82]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 [^83]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^84]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
-[^85]: Abrogés par l’art. 50 de l’O du 25 avr. 2012 sur les redevances aéroportuaires, avec effet au 1er juin 2012 (RO 2012 2753).
-[^86]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
-[^87]: Introduit par le ch. 2 de l’appendice à l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
-[^88]: Introduit par le ch. 2 de l’appendice à l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
-[^89]: Introduit par le ch. 2 de l’appendice à l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
-[^90]: Ce document peut être obtenu auprès de l’Office fédéral de l’aviation civile, 3003 Berne
-[^91]: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
-[^92]: Introduit par le ch. I de l’O du 22 avr. 2020, en vigueur du 23 avr. au 22 oct. 2020 (RO 2020 1331).
-[^93]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
-[^94]: Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
-[^95]: Abrogée par le ch. 2 de l’appendice à l’O du 12 avr. 2000, avec effet au 1er mai 2000 (RO 2000 1388).
-[^96]: Abrogés par le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, avec effet au 1er mars 2000 (RO 2000 703).
-[^97]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
-[^98]: RS 748.132.3
-[^99]: Abrogés par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, avec effet au 1er sept. 2014 (RO 2014 1339).
-[^100]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
-[^101]: Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4423).
-[^103]: Abrogé par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, avec effet au 1er sept. 2014 (RO 2014 1339).
-[^104]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
-[^105]: Abrogés par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, avec effet au 1er sept. 2014 (RO 2014 1339).
-[^106]: Anciennement avant l’art. 59. Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^107]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
-[^108]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^109]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^110]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^111]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^84]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^85]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
+[^86]: Abrogés par l’art. 50 de l’O du 25 avr. 2012 sur les redevances aéroportuaires, avec effet au 1er juin 2012 (RO 2012 2753).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
+[^88]: Introduit par l’appendice ch. 2 de l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
+[^89]: Introduit par l’appendice ch. 2 de l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
+[^90]: Introduit par l’appendice ch. 2 de l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
+[^91]: Ce document peut être obtenu auprès de l’Office fédéral de l’aviation civile, 3003 Berne
+[^92]: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
+[^93]: Introduit par le ch. I de l’O du 22 avr. 2020, en vigueur du 23 avr. au 22 oct. 2020 (RO 2020 1331).
+[^94]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
+[^95]: Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
+[^96]: Abrogée par l’appendice ch. 2 de l’O du 12 avr. 2000, avec effet au 1er mai 2000 (RO 2000 1388).
+[^97]: Abrogés par le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, avec effet au 1er mars 2000 (RO 2000 703).
+[^98]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
+[^99]: RS 748.132.3
+[^100]: Abrogés par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, avec effet au 1er sept. 2014 (RO 2014 1339).
+[^101]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
+[^102]: Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4423).
+[^104]: Abrogé par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, avec effet au 1er sept. 2014 (RO 2014 1339).
+[^105]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
+[^106]: Abrogés par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, avec effet au 1er sept. 2014 (RO 2014 1339).
+[^107]: Anciennement avant l’art. 59. Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^108]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
+[^109]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^111]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 [^112]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^113]: Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3849).
-[^114]: Anciennement avant l’art. 63. Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^115]: Introduite par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^116]: Introduit par le ch. I de l’O du 13 fév. 2008 (RO 2008 595). Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3849).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^118]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
-[^119]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^113]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^114]: Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3849).
+[^115]: Anciennement avant l’art. 63. Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^116]: Introduite par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^117]: Introduit par le ch. I de l’O du 13 fév. 2008 (RO 2008 595). Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3849).
+[^118]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^119]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
 [^120]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^121]: Introduite par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^122]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^121]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^122]: Introduite par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 [^123]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^124]: Introduit par le ch. I de l’O du 13 fév. 2008 (RO 2008 595). Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3849).
-[^125]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^125]: Introduit par le ch. I de l’O du 13 fév. 2008 (RO 2008 595). Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3849).
 [^126]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 [^127]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 [^128]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 [^129]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 [^130]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 [^131]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^132]: Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^134]: La mod. peut être consultée au RO 1994 3050.
-[^135]: Introduit par le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^136]: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
-[^137]: RS 0.748.0
-[^138]: Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
-[^139]: Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4423).
-[^140]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
-[^141]: RO 2000 1388. Abrogée par le ch. I 2 de l’O du 4 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1139).
+[^132]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^133]: Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^135]: La mod. peut être consultée au RO 1994 3050.
+[^136]: Introduit par le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^137]: Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008 (RO 2008 595).
+[^138]: RS 0.748.0
+[^139]: Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1139).
+[^140]: Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4423).
+[^141]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
+[^142]: RO 2000 1388. Abrogée par le ch. I 2 de l’O du 4 mars 2011, avec effet au 1er avr. 2011 (RO 2011 1139).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL)"
 short: "VIL"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20230601/de/xml/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20230601-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Infrastruktur der Luftfahrt
 
 (VIL)
 
-vom 23. November 1994 (Stand am 1. Juni 2023)
+vom 23. November 1994 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -386,6 +386,12 @@ Geplante Bauvorhaben oder bauliche Änderungen können dem BAZL vorab zur Vorpr�
 
 Von der Aussteckung von Bauvorhaben auf dem Flugplatz ist abzusehen, wenn durch die Profile der Betrieb beeinträchtigt werden könnte.
 
+###### Art. 27b<sup>bis</sup>[^58] Meldungen an die kantonale Vermessungsaufsicht
+
+<sup>1</sup> Das BAZL informiert die kantonale Vermessungsaufsicht über die Eröffnung eines Plangenehmigungsverfahrens.
+
+<sup>2</sup> Der Flugplatzhalter muss diese Stelle innert 20 Tagen über Änderungen seiner Bauten und Anlagen informieren, die eine Nachführung der amtlichen Vermessung notwendig machen.
+
 ###### Art. 27c Koordination von Bau und Betrieb
 
 <sup>1</sup> Werden die betrieblichen Verhältnisse auf einem Flugplatz durch ein Bauvorhaben beeinflusst, so sind die entsprechenden betrieblichen Belange ebenfalls im Plangenehmigungsverfahren zu prüfen.
@@ -398,7 +404,7 @@ Von der Aussteckung von Bauvorhaben auf dem Flugplatz ist abzusehen, wenn durch 
 
 Die Plangenehmigung wird erteilt, wenn das Projekt:
 
-- a.[^58] die Festlegungen des SIL einhält;
+- a.[^59] die Festlegungen des SIL einhält;
 - b. die Anforderungen nach Bundesrecht erfüllt, namentlich die luftfahrtspezifischen und technischen Anforderungen sowie die Anforderungen der Raumplanung, des Umwelt-, Natur- und Heimatschutzes.
 
 <sup>2</sup> Auf kantonales Recht gestützte Anträge sind zu berücksichtigen, soweit dadurch der Betrieb oder der Bau des Flugplatzes nicht übermässig behindert wird.
@@ -418,7 +424,7 @@ Die Genehmigungsbehörde wertet die Stellungnahmen von Kantonen und Fachstellen 
 
 <sup>1</sup> Ein Bauvorhaben gilt mit der Schnurgerüstabnahme als begonnen oder, wenn diese nicht erfolgt, mit dem Beginn von Arbeiten sowie mit dem Einleiten von anderen Massnahmen, die für sich allein betrachtet einer Plangenehmigung bedürften.
 
-<sup>2</sup> Wird ein rechtzeitig begonnenes Bauvorhaben während über einem Jahr unterbrochen, so ist eine Verlängerung der Geltungsdauer erforderlich, wenn seit rechtskräftiger Erteilung der Plangenehmigung mehr als fünf Jahre vergangen sind.[^59]
+<sup>2</sup> Wird ein rechtzeitig begonnenes Bauvorhaben während über einem Jahr unterbrochen, so ist eine Verlängerung der Geltungsdauer erforderlich, wenn seit rechtskräftiger Erteilung der Plangenehmigung mehr als fünf Jahre vergangen sind.[^60]
 
 <sup>3</sup> Gesuche um Verlängerung der Geltungsdauer sind spätestens drei Monate vor Ablauf der Gültigkeit unter Angabe der Gründe bei der Genehmigungsbehörde einzureichen. Diese entscheidet innert einem Monat.
 
@@ -462,45 +468,45 @@ Keiner Plangenehmigung bedürfen:
 Absatz 1 findet keine Anwendung auf Bauvorhaben:
 
 - a. die nach den Bestimmungen des übrigen Bundesrechts eine Bewilligung oder Genehmigung erfordern; oder
-- b. für die das BAZL eine luftfahrtspezifische Prüfung nach Artikel 9 vornimmt.[^60]
+- b. für die das BAZL eine luftfahrtspezifische Prüfung nach Artikel 9 vornimmt.[^61]
 
-<sup>3</sup> Alle Bauvorhaben sind mindestens zehn Arbeitstage vor Baubeginn dem BAZL zur Kenntnis zu bringen.[^61]
+<sup>3</sup> Alle Bauvorhaben sind mindestens zehn Arbeitstage vor Baubeginn dem BAZL zur Kenntnis zu bringen.[^62]
 
-<sup>4</sup> Das BAZL gibt dem Flugplatzhalter innert zehn Arbeitstagen bekannt, ob es das Vorhaben einer luftfahrtspezifischen Prüfung unterziehen will. Führt es eine solche durch, so gelten die Bestimmungen über das vereinfachte Plangenehmigungsverfahren (Art. 37*i* LFG).[^62]
+<sup>4</sup> Das BAZL gibt dem Flugplatzhalter innert zehn Arbeitstagen bekannt, ob es das Vorhaben einer luftfahrtspezifischen Prüfung unterziehen will. Führt es eine solche durch, so gelten die Bestimmungen über das vereinfachte Plangenehmigungsverfahren (Art. 37*i* LFG).[^63]
 
-<sup>5</sup> Im Übrigen ist der Flugplatzhalter dafür verantwortlich, dass die Bestimmungen des Bundesrechts eingehalten werden.[^63]
+<sup>5</sup> Im Übrigen ist der Flugplatzhalter dafür verantwortlich, dass die Bestimmungen des Bundesrechts eingehalten werden.[^64]
 
-<sup>6</sup> Kantonale Bewilligungen und Pläne sind nicht erforderlich. Der Flugplatzhalter hat das kantonale Recht zu berücksichtigen, soweit es den Bau und den Betrieb des Flugplatzes nicht unverhältnismässig einschränkt.[^64]
+<sup>6</sup> Kantonale Bewilligungen und Pläne sind nicht erforderlich. Der Flugplatzhalter hat das kantonale Recht zu berücksichtigen, soweit es den Bau und den Betrieb des Flugplatzes nicht unverhältnismässig einschränkt.[^65]
 
-###### Art. 29[^65] Nebenanlagen
+###### Art. 29[^66] Nebenanlagen
 
-<sup>1</sup> Für den Bau von Nebenanlagen findet das kantonale Baubewilligungsverfahren oder gegebenenfalls das für die betreffende Anlage vorgesehene Plangenehmigungsverfahren des Bundes Anwendung.[^66]
+<sup>1</sup> Für den Bau von Nebenanlagen findet das kantonale Baubewilligungsverfahren oder gegebenenfalls das für die betreffende Anlage vorgesehene Plangenehmigungsverfahren des Bundes Anwendung.[^67]
 
 <sup>2</sup> Die zuständige kantonale Stelle bringt dem BAZL Baugesuche zur Kenntnis.
 
 <sup>3</sup> Das BAZL überprüft, ob es sich um eine Flugplatzanlage oder eine Nebenanlage handelt, und teilt der kantonalen Behörde innert zehn Arbeitstagen nach Erhalt der vollständigen Unterlagen mit, ob es das Projekt einer luftfahrtspezifischen Prüfung unterziehen will. Eine Baubewilligung darf erst erteilt werden, nachdem das BAZL diese abgeschlossen hat.
 
-### 7. Abschnitt:[^67] Bodenabfertigungsdienste
+### 7. Abschnitt:[^68] Bodenabfertigungsdienste
 
-###### Art. 29a[^68] Anwendbare Bestimmungen
+###### Art. 29a[^69] Anwendbare Bestimmungen
 
-Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flughäfen gilt die Richtlinie 96/67/EG[^69].
+Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flughäfen gilt die Richtlinie 96/67/EG[^70].
 
 ###### Art. 29b Regelung des Marktzugangs
 
-<sup>1</sup> Der Flugplatzhalter regelt im Betriebsreglement den Marktzugang zu den Bodenabfertigungsdiensten nach den Anforderungen der Richtlinie 96/67/EG[^70] und des Anhangs 1 dieser Verordnung betreffend die Bodenabfertigungsdienste.[^71]
+<sup>1</sup> Der Flugplatzhalter regelt im Betriebsreglement den Marktzugang zu den Bodenabfertigungsdiensten nach den Anforderungen der Richtlinie 96/67/EG[^71] und des Anhangs 1 dieser Verordnung betreffend die Bodenabfertigungsdienste.[^72]
 
 <sup>2</sup> Er gibt dem BAZL alle Dienstleister und Selbstabfertiger bekannt und beschreibt dabei deren Tätigkeit auf dem Flughafen. Er meldet auch jede Änderung der Verhältnisse.
 
 <sup>3</sup> Das UVEK kann die Tätigkeit eines Dienstleisters oder eines Selbstabfertigers von einer Zulassung im Sinn von Artikel 14 der Richtlinie 96/67/EG des Rates vom 15. Oktober 1996 abhängig machen.
 
-### 8. Abschnitt:[^72] Flugplatzleiter oder Flugplatzleiterin
+### 8. Abschnitt:[^73] Flugplatzleiter oder Flugplatzleiterin
 
 ###### Art. 29c Ernennung, Zulassung und Widerruf
 
 <sup>1</sup> Der Flugplatzhalter ernennt einen Flugplatzleiter oder eine Flugplatzleiterin. Er meldet die ernannte Person dem BAZL.
 
-<sup>2</sup> Das BAZL erteilt die Zulassung, wenn die betreffende Person über die zur Wahrnehmung ihrer Aufgaben erforderlichen Fähigkeiten und die nötige Ausbildung verfügt.[^73]
+<sup>2</sup> Das BAZL erteilt die Zulassung, wenn die betreffende Person über die zur Wahrnehmung ihrer Aufgaben erforderlichen Fähigkeiten und die nötige Ausbildung verfügt.[^74]
 
 <sup>3</sup> Es kann die Zulassung widerrufen, wenn die betreffende Person ihre Pflichten wiederholt verletzt.
 
@@ -538,7 +544,7 @@ Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flugh
 
 <sup>4</sup> Bei schwerwiegenden Verstössen gegen die luftrechtlichen Vorschriften ist der Flugplatzleiter oder die Flugplatzleiterin ermächtigt, Fehlbaren die fliegerischen Ausweise abzunehmen. Er oder sie stellt diese innerhalb von zwei Tagen zusammen mit einem schriftlichen Bericht dem BAZL zu.
 
-<sup>5</sup> Bestehen bei einem Besatzungsmitglied Anzeichen für eine Angetrunkenheit oder bestehen Anzeichen, dass es unter dem Einfluss von Betäubungsmitteln oder psychotropen Substanzen steht, so ordnet der Flugplatzleiter oder die Flugplatzleiterin geeignete Untersuchungen an. Er oder sie zieht unverzüglich die Polizei bei. Die Durchführung der Massnahmen richtet sich nach den Artikeln 38 ff. der Luftfahrtverordnung vom 14. November 1973[^74].[^75]
+<sup>5</sup> Bestehen bei einem Besatzungsmitglied Anzeichen für eine Angetrunkenheit oder bestehen Anzeichen, dass es unter dem Einfluss von Betäubungsmitteln oder psychotropen Substanzen steht, so ordnet der Flugplatzleiter oder die Flugplatzleiterin geeignete Untersuchungen an. Er oder sie zieht unverzüglich die Polizei bei. Die Durchführung der Massnahmen richtet sich nach den Artikeln 38 ff. der Luftfahrtverordnung vom 14. November 1973[^75].[^76]
 
 ###### Art. 29h Stichproben und Kontrollen
 
@@ -552,23 +558,23 @@ Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flugh
 
 <sup>1</sup> Der Flugplatzleiter oder die Flugplatzleiterin überprüft Erneuerungsgesuche für Ausweise für Flug- und Bodenpersonal und bestätigt deren Korrektheit nach den Richtlinien des BAZL.
 
-<sup>2</sup> Er oder sie erhebt dabei die Gebühren gemäss der Verordnung vom 28. September 2007[^76] über die Gebühren des Bundesamtes für Zivilluftfahrt.
+<sup>2</sup> Er oder sie erhebt dabei die Gebühren gemäss der Verordnung vom 28. September 2007[^77] über die Gebühren des Bundesamtes für Zivilluftfahrt.
 
-## 2. Kapitel:[^77] Zivile Nutzung von Militärflugplätzen
+## 2. Kapitel:[^78] Zivile Nutzung von Militärflugplätzen
 
-###### Art. 30[^78] Kategorien der zivilen Mitbenützung von Militärflugplätzen
+###### Art. 30[^79] Kategorien der zivilen Mitbenützung von Militärflugplätzen
 
-<sup>1</sup> Die zivile Mitbenützung eines Militärflugplatzes gilt als häufig, wenn die zivilen Flugbewegungen mehr als 10 Prozent der militärischen Flugbewegungen oder mehr als 1000 Motorflugbewegungen pro Jahr ausmachen. Massgebend für die Berechnung ist der Durchschnitt der Bewegungszahlen der letzten drei Kalenderjahre. Dabei werden Such-, Rettungs- und Polizeiflüge sowie Flüge des Zolls nicht mitgezählt.[^79]
+<sup>1</sup> Die zivile Mitbenützung eines Militärflugplatzes gilt als häufig, wenn die zivilen Flugbewegungen mehr als 10 Prozent der militärischen Flugbewegungen oder mehr als 1000 Motorflugbewegungen pro Jahr ausmachen. Massgebend für die Berechnung ist der Durchschnitt der Bewegungszahlen der letzten drei Kalenderjahre. Dabei werden Such-, Rettungs- und Polizeiflüge sowie Flüge des Zolls nicht mitgezählt.[^80]
 
 <sup>2</sup> Die übrigen Fälle gelten als gelegentliche zivile Mitbenützung.
 
-###### Art. 30a[^80] Bauten für die zivile Mitbenützung von Militärflugplätzen
+###### Art. 30a[^81] Bauten für die zivile Mitbenützung von Militärflugplätzen
 
 <sup>1</sup> Für Bauten, welche ganz oder überwiegend für die zivile Benützung eines Militärflugplatzes erstellt, geändert oder umgenutzt werden, gelten die Bestimmungen über die zivilen Flugplätze.
 
 <sup>2</sup> Die Plangenehmigung wird im Einvernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) erteilt.
 
-###### Art. 30b[^81] Häufige zivile Mitbenützung eines Militärflugplatzes
+###### Art. 30b[^82] Häufige zivile Mitbenützung eines Militärflugplatzes
 
 <sup>1</sup> Für die häufige zivile Benützung eines Militärflugplatzes ist eine Benützungsvereinbarung zwischen der Eidgenossenschaft, vertreten durch das VBS, und der zivilen Mitbenutzerin (ziviler Flugplatzhalter) abzuschliessen.
 
@@ -578,7 +584,7 @@ Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flugh
 
 <sup>4</sup> Im Gesuch um Genehmigung des Betriebsreglements weist der zivile Flugplatzhalter gegenüber dem BAZL aus, inwiefern die militärische Infrastruktur nicht in Einklang mit den zivilen Infrastrukturvorschriften steht. Bei Abweichungen weist der zivile Flugplatzhalter nach, dass die Sicherheit des zivilen Betriebs trotzdem gewährleistet ist.
 
-###### Art. 30c[^82] Gelegentliche zivile Mitbenützung eines Militärflugplatzes
+###### Art. 30c[^83] Gelegentliche zivile Mitbenützung eines Militärflugplatzes
 
 <sup>1</sup> Gelegentliche zivile Flüge bedürfen der Zustimmung durch das betreffende Flugplatzkommando.
 
@@ -588,7 +594,7 @@ Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flugh
 
 <sup>4</sup> Die Luftwaffe weist jährlich die zivilen und militärischen Flugbewegungen des Vorjahres aus.
 
-###### Art. 31[^83] Umnutzung von Militärflugplätzen in zivile Flugplätze
+###### Art. 31[^84] Umnutzung von Militärflugplätzen in zivile Flugplätze
 
 <sup>1</sup> Für die Nutzung der Anlagen eines ehemaligen Militärflugplatzes oder eines Teils davon als ziviler Flugplatz ist eine Betriebsbewilligung oder eine Betriebskonzession erforderlich.
 
@@ -600,7 +606,7 @@ Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flugh
 
 ## 3. Kapitel: …
 
-###### Art. 32–35[^84]
+###### Art. 32–35[^85]
 
 ## 4. Kapitel: Lärmbekämpfung
 
@@ -622,7 +628,7 @@ Im Betriebsreglement können Platz-, Schlepp-, Kontroll- und Rundflüge sowie Fl
 
 ### 2. Abschnitt: Nachtflugordnung
 
-###### Art. 39[^85] Grundsätze
+###### Art. 39[^86] Grundsätze
 
 <sup>1</sup> Starts und Landungen nicht gewerbsmässiger Flüge sind zwischen 22 und 06 Uhr untersagt.
 
@@ -632,7 +638,7 @@ Im Betriebsreglement können Platz-, Schlepp-, Kontroll- und Rundflüge sowie Fl
 
 <sup>4</sup> Die Anzahl der Starts und der Landungen zwischen 22 und 06 Uhr sowie die eingesetzten Flugzeugtypen sind in der Flugplatzstatistik auszuweisen.
 
-###### Art. 39a[^86] Einschränkungen für gewerbsmässige Flüge bei den <br>Landesflughäfen Genf und Zürich
+###### Art. 39a[^87] Einschränkungen für gewerbsmässige Flüge bei den <br>Landesflughäfen Genf und Zürich
 
 <sup>1</sup>
 
@@ -653,7 +659,7 @@ Landungen gewerbsmässiger Flüge bei den Landesflughäfen Genf und Zürich sind
 
 <sup>3</sup> Gegenüber dem Flugplan verspätete Starts oder Landungen sind bis spätestens um 00.30 Uhr erlaubt.
 
-###### Art. 39b[^87] Einschränkungen für gewerbsmässige Flüge bei den übrigen <br>Flugplätzen
+###### Art. 39b[^88] Einschränkungen für gewerbsmässige Flüge bei den übrigen <br>Flugplätzen
 
 <sup>1</sup>
 
@@ -664,11 +670,11 @@ Starts und Landungen gewerbsmässiger Flüge bei den übrigen Flughäfen sind:
 
 <sup>2</sup> Starts und Landungen gewerbsmässiger Flüge bei Flugfeldern sind zwischen 22 und 06 Uhr verboten.
 
-###### Art. 39c[^88] Massgebender Lärmindex
+###### Art. 39c[^89] Massgebender Lärmindex
 
-Als massgebender Lärmindex gilt der arithmetische Mittelwert der beiden Zulassungswerte lateral und flyover eines Flugzeugmusters, ermittelt nach der Norm der internationalen Zivilluftfahrtorganisation Anhang 16, Volumen 1, Kapitel 3[^89].
+Als massgebender Lärmindex gilt der arithmetische Mittelwert der beiden Zulassungswerte lateral und flyover eines Flugzeugmusters, ermittelt nach der Norm der internationalen Zivilluftfahrtorganisation Anhang 16, Volumen 1, Kapitel 3[^90].
 
-###### Art. 39d[^90] Ausnahmen
+###### Art. 39d[^91] Ausnahmen
 
 <sup>1</sup>
 
@@ -681,58 +687,58 @@ Keiner Beschränkung unterliegen:
 
 <sup>2</sup> Der Flugplatzhalter kann bei unvorhergesehenen ausserordentlichen Ereignissen Ausnahmen von den Vorschriften nach Artikel 39 Absätze 1 und 2 gewähren. Er meldet diese Ausnahmen dem BAZL.
 
-<sup>2bis</sup> …[^91]
+<sup>2bis</sup> …[^92]
 
 <sup>3</sup>
 
 Das BAZL kann vorübergehend Starts und Landungen von Luftfahrzeugen zwischen 22 und 6 Uhr bewilligen:
 
 - a. zur Wahrung bedeutender öffentlicher Interessen, zum Beispiel bei Naturkatastrophen oder zur Verhinderung gewalttätiger Ausschreitungen, nach Anhörung der betroffenen Kantone und Flugplätze;
-- b. für Messflüge auf den Landesflughäfen Genf und Zürich, sofern sich diese nicht während des Tagesbetriebs ordnungsgemäss abwickeln lassen.[^92]
+- b. für Messflüge auf den Landesflughäfen Genf und Zürich, sofern sich diese nicht während des Tagesbetriebs ordnungsgemäss abwickeln lassen.[^93]
 
-<sup>4</sup> Das BAZL informiert die Öffentlichkeit und das Bundesamt für Umwelt über die gemäss Absatz 3 bewilligten Nachtflüge.[^93]
+<sup>4</sup> Das BAZL informiert die Öffentlichkeit und das Bundesamt für Umwelt über die gemäss Absatz 3 bewilligten Nachtflüge.[^94]
 
 ### 3. Abschnitt: …
 
-###### Art. 40–47[^94]
+###### Art. 40–47[^95]
 
 # 3. Titel: …
 
-###### Art. 48 und 49[^95]
+###### Art. 48 und 49[^96]
 
 # 4. Titel: Aussenlandungen
 
-###### Art. 50[^96] Anwendbarkeit der Aussenlandeverordnung
+###### Art. 50[^97] Anwendbarkeit der Aussenlandeverordnung
 
-Für Aussenlandungen gilt die Aussenlandeverordnung vom 14. Mai 2014[^97].
+Für Aussenlandungen gilt die Aussenlandeverordnung vom 14. Mai 2014[^98].
 
-###### Art. 51–53[^98]
+###### Art. 51–53[^99]
 
-###### Art. 54 Gebirgslandeplätze[^99]
+###### Art. 54 Gebirgslandeplätze[^100]
 
-<sup>1</sup> Landestellen über 1100 m über Meer, die Ausbildungs-, Übungs- und sportlichen Zwecken oder der Personenbeförderung zu touristischen Zwecken dienen, sind vom UVEK im Einvernehmen mit dem VBS sowie den zuständigen kantonalen Behörden als Gebirgslandeplätze zu bezeichnen.[^100]
+<sup>1</sup> Landestellen über 1100 m über Meer, die Ausbildungs-, Übungs- und sportlichen Zwecken oder der Personenbeförderung zu touristischen Zwecken dienen, sind vom UVEK im Einvernehmen mit dem VBS sowie den zuständigen kantonalen Behörden als Gebirgslandeplätze zu bezeichnen.[^101]
 
 <sup>2</sup> Vor der Bezeichnung sind die Eidgenössische Natur- und Heimatschutzkommission, der Schweizerische Alpenclub und die interessierten Kurvereine anzuhören.
 
-<sup>3</sup> Es werden höchstens 40 Gebirgslandeplätze bezeichnet.[^101]
+<sup>3</sup> Es werden höchstens 40 Gebirgslandeplätze bezeichnet.[^102]
 
-###### Art. 55[^102]
+###### Art. 55[^103]
 
-###### Art. 56[^103] Spitallandestellen
+###### Art. 56[^104] Spitallandestellen
 
 Landestellen bei Spitälern sowie andere Landestellen, die ausschliesslich zur Hilfeleistung dienen, namentlich für Rettung und Bergung, können ohne Bewilligung des Bundesamtes angelegt und benützt werden.
 
-###### Art. 57 und 58[^104]
+###### Art. 57 und 58[^105]
 
-# 5. Titel: Luftfahrthindernisse und Sicherheitszonen[^105]
+# 5. Titel: Luftfahrthindernisse und Sicherheitszonen[^106]
 
-## 1. Kapitel:[^106] Allgemeine Bestimmungen
+## 1. Kapitel:[^107] Allgemeine Bestimmungen
 
 ###### Art. 58a Vorrang des Geoinformationsrechts
 
 Die Bestimmungen dieses Titels finden Anwendung, soweit die Geoinformationsgesetzgebung nichts anderes vorschreibt.
 
-###### Art. 58b[^107] Zuständigkeiten
+###### Art. 58b[^108] Zuständigkeiten
 
 <sup>1</sup> Das BAZL ist zuständig für den Betrieb der nationalen Datenerfassungsschnittstelle und der Datenbank für Luftfahrthindernisse.
 
@@ -740,11 +746,11 @@ Die Bestimmungen dieses Titels finden Anwendung, soweit die Geoinformationsgeset
 
 <sup>3</sup> Das BAZL kann mit ausländischen Behörden Vereinbarungen treffen über das Erfassen und Vermessen von Gelände und Luftfahrthindernissen sowie über das Nachführen und Verwalten von deren Daten. Das Bundesamt für Landestopografie wird zu den Verhandlungen über die Vereinbarungen beigezogen.
 
-###### Art. 59[^108] Kantonale Kontaktstellen
+###### Art. 59[^109] Kantonale Kontaktstellen
 
 Die Kantone bezeichnen Kontaktstellen zur Unterstützung des BAZL bei der Erhebung und Prüfung von Daten zu Luftfahrthindernissen.
 
-###### Art. 59a[^109] Ausnahme von der Vermessungspflicht
+###### Art. 59a[^110] Ausnahme von der Vermessungspflicht
 
 Die Eigentümer von Luftfahrthindernissen mit einer Höhe zwischen 25 m und 100 m müssen keine Vermessungen durchführen. Vorbehalten sind die Fälle nach Artikel 65 Absatz 1 Buchstabe b.
 
@@ -754,11 +760,11 @@ Die kantonalen und die kommunalen Behörden sowie die Eigentümer von Luftfahrth
 
 ###### Art. 61 Veröffentlichung
 
-<sup>1</sup> Das BAZL kann Luftfahrthindernisdaten und -informationen veröffentlichen.[^110]
+<sup>1</sup> Das BAZL kann Luftfahrthindernisdaten und -informationen veröffentlichen.[^111]
 
 <sup>2</sup> Es kann Dritte mit der Veröffentlichung beauftragen; in diesem Fall überwacht es die Ausführung dieser Tätigkeiten.
 
-###### Art. 62[^111] Hindernisbegrenzungsflächen-Kataster
+###### Art. 62[^112] Hindernisbegrenzungsflächen-Kataster
 
 <sup>1</sup> Der Flugplatzhalter erstellt den Hindernisbegrenzungsflächen-Kataster und stellt diesen dem BAZL zu; dies gilt nicht für Wasserflugplätze gemäss SIL.
 
@@ -772,15 +778,15 @@ Die kantonalen und die kommunalen Behörden sowie die Eigentümer von Luftfahrth
 
 <sup>6</sup> Das UVEK kann die Einzelheiten regeln.
 
-###### Art. 62a[^112]
+###### Art. 62a[^113]
 
-## 2. Kapitel: Bewilligungs- und Meldepflichten[^113]
+## 2. Kapitel: Bewilligungs- und Meldepflichten[^114]
 
-### 1. Abschnitt: Bewilligungspflichtige Luftfahrthindernisse[^114]
+### 1. Abschnitt: Bewilligungspflichtige Luftfahrthindernisse[^115]
 
-###### Art. 62b[^115]
+###### Art. 62b[^116]
 
-###### Art. 63[^116] Bewilligungspflicht
+###### Art. 63[^117] Bewilligungspflicht
 
 Der Eigentümer muss für die Erstellung oder Änderung folgender Kategorien von Objekten eine Bewilligung des BAZL einholen:
 
@@ -788,11 +794,11 @@ Der Eigentümer muss für die Erstellung oder Änderung folgender Kategorien von
 - b. andere Bauten und Anlagen sowie temporäre Objekte wie Messmasten, Seilkrane und Mobilkrane, wenn diese eine Höhe von 100 m und mehr erreichen;
 - c. Bauten und Anlagen sowie Pflanzen, wenn diese eine Fläche eines Hindernisbegrenzungsflächen-Katasters oder eines Sicherheitszonenplans durchstossen. Bei temporären Objekten wie insbesondere Mobilkranen, die eine Horizontal- oder konische Fläche eines Hindernisbegrenzungsflächen-Katasters oder eines Sicherheitszonenplans um höchstens bis und mit 15 m durchstossen, gilt nur die Registrierungspflicht nach den Artikeln 65*a* und 65*b*.
 
-###### Art. 64[^117] Gesuch
+###### Art. 64[^118] Gesuch
 
 <sup>1</sup>
 
-Der Eigentümer richtet sein Gesuch um Bewilligung an das BAZL. Mit dem Gesuch sind mindestens die folgenden Angaben und Unterlagen einzureichen:[^118]
+Der Eigentümer richtet sein Gesuch um Bewilligung an das BAZL. Mit dem Gesuch sind mindestens die folgenden Angaben und Unterlagen einzureichen:[^119]
 
 - a. Angaben zum Eigentümer;
 - b. Beschreibung des Objekts;
@@ -809,7 +815,7 @@ Der Eigentümer richtet sein Gesuch um Bewilligung an das BAZL. Mit dem Gesuch s
 
 <sup>3</sup> Es kann für die Einreichung der Gesuche eine elektronische Plattform einrichten.
 
-###### Art. 65[^119] Entscheid
+###### Art. 65[^120] Entscheid
 
 <sup>1</sup>
 
@@ -829,7 +835,7 @@ Das BAZL entscheidet, im Einvernehmen mit dem VBS, mit einer Verfügung:
 
 <sup>6</sup> Ordnet das BAZL in der Verfügung Sicherheitsmassnahmen an, so hat der Eigentümer diesem nach Errichtung des Luftfahrthindernisses innert vier Arbeitstagen die nötigen Fotos einzureichen, welche die Umsetzung der Sicherheitsmassnahmen belegen.
 
-### 2. Abschnitt:[^120] Registrierungspflichtige Luftfahrthindernisse
+### 2. Abschnitt:[^121] Registrierungspflichtige Luftfahrthindernisse
 
 ###### Art. 65a Registrierungspflicht
 
@@ -859,37 +865,37 @@ Das BAZL kann verlangen, dass der Eigentümer zusätzlich zu Artikel 65*a* für 
 
 <sup>2</sup> Das BAZL kann in Fällen gemäss Absatz 1 in Abweichung von Artikel 65*b* aus Sicherheitsgründen andere oder zusätzliche Sicherheitsmassnahmen anordnen.
 
-## 3. Kapitel: Weitere Pflichten der Eigentümer der Luftfahrthindernisse[^121]
+## 3. Kapitel: Weitere Pflichten der Eigentümer der Luftfahrthindernisse[^122]
 
-###### Art. 66[^122] Unterhalt
+###### Art. 66[^123] Unterhalt
 
 Der Eigentümer eines Luftfahrthindernisses ist für den einwandfreien Zustand der angeordneten Markierungen und das richtige Funktionieren der installierten Befeuerungen sowie der weiteren angeordneten Sicherheitsmassnahmen verantwortlich.
 
-###### Art. 66a und 66b[^123]
+###### Art. 66a und 66b[^124]
 
 ###### Art. 67 Anpassung bestehender Anlagen
 
-<sup>1</sup> Stellt sich nachträglich heraus, dass bestehende Bauten und Anlagen oder Pflanzen ein Luftfahrthindernis darstellen oder ein bestehendes Luftfahrthindernis neuer oder zusätzlicher Sicherheitsmassnahmen oder einer Vermessung bedarf, so trifft das BAZL die entsprechenden Anordnungen.[^124]
+<sup>1</sup> Stellt sich nachträglich heraus, dass bestehende Bauten und Anlagen oder Pflanzen ein Luftfahrthindernis darstellen oder ein bestehendes Luftfahrthindernis neuer oder zusätzlicher Sicherheitsmassnahmen oder einer Vermessung bedarf, so trifft das BAZL die entsprechenden Anordnungen.[^125]
 
 <sup>2</sup> Muss eine Anlage ganz oder teilweise beseitigt werden, so kann das UVEK das Enteignungsrecht ausüben oder dieses auf Dritte übertragen.
 
-###### Art. 68[^125] Abbruch und Abmeldung von Luftfahrthindernissen
+###### Art. 68[^126] Abbruch und Abmeldung von Luftfahrthindernissen
 
 <sup>1</sup> Luftfahrthindernisse, die nicht mehr benötigt werden, sind innerhalb Jahresfrist ab Stilllegung abzubrechen und vom Eigentümer schriftlich beim BAZL oder über die nationale Datenerfassungsschnittstelle abzumelden.
 
 <sup>2</sup> Luftfahrthindernisse, die für eine begrenzte Zeit erstellt werden, sind auf den verfügten Zeitpunkt hin abzubrechen und abzumelden.
 
-###### Art. 69[^126] Veräusserung oder Beseitigung von Luftfahrthindernissen
+###### Art. 69[^127] Veräusserung oder Beseitigung von Luftfahrthindernissen
 
 Der Eigentümer eines Luftfahrthindernisses hat das BAZL über dessen Veräusserung oder Beseitigung zu unterrichten.
 
-###### Art. 70[^127] Kosten
+###### Art. 70[^128] Kosten
 
 Vermessungs-, Markierungs-, Befeuerungs- und sämtliche Unterhaltskosten sowie Kosten für den Abbruch stillgelegter Anlagen gehen zu Lasten des Eigentümers.
 
 ## 4. Kapitel: Sicherheitszonen
 
-###### Art. 71[^128] Festsetzung
+###### Art. 71[^129] Festsetzung
 
 <sup>1</sup> Für jeden Flughafen ist eine Sicherheitszone zu errichten. Das BAZL entscheidet im Einzelfall auf Antrag des Erbringers der Flugsicherungsdienste, ob für Flugsicherungsanlagen und Flugwege eine Sicherheitszone erforderlich ist.
 
@@ -902,7 +908,7 @@ Der Sicherheitszonenplan ist zu erstellen:
 - c. vom Erbringer der Flugsicherungsdienste für einen Flugweg;
 - d. vom BAZL für das schweizerische Territorium für einen Flughafen oder eine Flugsicherungsanlage im Ausland.
 
-###### Art. 72[^129] Sicherheitszonenplan
+###### Art. 72[^130] Sicherheitszonenplan
 
 <sup>1</sup> Die Sicherheitszone ist in einem Zonenplan darzustellen, aus dem die Eigentumsbeschränkungen nach Art, Fläche und Höhe ersichtlich sind.
 
@@ -917,7 +923,7 @@ Der Sicherheitszonenplan zeigt insbesondere auf:
 - c. ob und unter welchen Voraussetzungen Aktivitäten sowie Bauten und Anlagen zulässig sind, die eine Blendung bewirken können, namentlich durch Laserstrahlen oder grossflächig spiegelnde Bauten;
 - d. ob und in welcher Form Änderungen der Flächennutzung, die zu einem erhöhten Vogelschlagrisiko führen können, einer Zustimmung des Flughafenhalters bedürfen; ist diese Zustimmung im Einzelfall strittig, entscheidet das BAZL unter Anhörung des Bundesamts für Umwelt und der kantonalen Fachstellen.
 
-###### Art. 73[^130] Verfahren
+###### Art. 73[^131] Verfahren
 
 <sup>1</sup>
 
@@ -930,13 +936,13 @@ Die Sicherheitszonenpläne sind durch die betroffenen Kantone zu publizieren und
 
 <sup>3</sup> Die genehmigten Sicherheitszonenpläne werden mit ihrer Veröffentlichung in den kantonalen Publikationsorganen verbindlich.
 
-# 5a. Titel:[^131] Strafbestimmung
+# 5a. Titel:[^132] Strafbestimmung
 
 ###### Art. 73a
 
 Nach Artikel 91 Absatz 1 Buchstabe i LFG wird bestraft, wer:
 
-- a.[^132] eine Pflicht nach den folgenden Bestimmungen verletzt: Artikel 28 Absatz 3, 29*f*, 29*g* Absätze 3 und 5 zweiter Satz*,* 31 Absatz 1, 39 Absätze 1 und 2, 39*a*, 39*b*, 39*d*Absatz 2 zweiter Satz, 63, 65 Absätze 4 bis 6, 65*a* Absatz 1, 68 und 69;
+- a.[^133] eine Pflicht nach den folgenden Bestimmungen verletzt: Artikel 28 Absatz 3, 29*f*, 29*g* Absätze 3 und 5 zweiter Satz*,* 31 Absatz 1, 39 Absätze 1 und 2, 39*a*, 39*b*, 39*d*Absatz 2 zweiter Satz, 63, 65 Absätze 4 bis 6, 65*a* Absatz 1, 68 und 69;
 - b. als Mitarbeiterin oder Mitarbeiter des Flugverkehrsleitdienstes oder als Flugplatzleiterin oder Flugplatzleiter Abweichungen von den veröffentlichten Betriebsverfahren anordnet, ohne dass besondere Umstände vorliegen (Art. 27);
 - c. als Flugplatzleiterin oder Flugplatzleiter nicht alle zumutbaren Vorkehren zur Einhaltung der Vorschriften nach Artikel 29*d* Absatz 1 trifft;
 - d. als Mitarbeiterin oder Mitarbeiter des Flugverkehrsleitdienstes oder als Flugplatzleiterin oder Flugplatzleiter Flugbewegungen zulässt, welche gemäss dem anwendbaren Betriebsreglement nach Artikel 23 nicht erlaubt sind;
@@ -947,17 +953,17 @@ Nach Artikel 91 Absatz 1 Buchstabe i LFG wird bestraft, wer:
 
 ###### Art. 74 Änderung bisherigen Rechts
 
-…[^133]
+…[^134]
 
-###### Art. 74a[^134] Übergangsbestimmung
+###### Art. 74a[^135] Übergangsbestimmung
 
 <sup>1</sup> Bewilligungs-, Genehmigungs- und Konzessionsverfahren, die bei Inkrafttreten dieser Änderung hängig sind, werden nach neuem Recht weitergeführt.
 
 <sup>2</sup> Bei der erstmaligen Erneuerung der Betriebskonzession der Landesflughäfen (Genf und Zürich) im Jahr 2001 sind sämtliche Regelungen des Betriebsreglements zu überprüfen. Es ist eine Umweltverträglichkeitsprüfung durchzuführen.
 
-###### Art. 74b[^135] Übergangsbestimmungen zur Änderung vom 13. Februar 2008
+###### Art. 74b[^136] Übergangsbestimmungen zur Änderung vom 13. Februar 2008
 
-<sup>1</sup> Die Flugplätze Zürich, Genf, Bern, St. Gallen-Altenrhein, Sion und Lugano müssen die Voraussetzungen nach Ziffer 1.4 von ICAO-Anhang 14[^136] bis spätestens zum 31. Dezember 2009 erfüllen. Die übrigen Flughäfen müssen diese Voraussetzungen bis spätestens zum 31. Dezember 2012 erfüllen.
+<sup>1</sup> Die Flugplätze Zürich, Genf, Bern, St. Gallen-Altenrhein, Sion und Lugano müssen die Voraussetzungen nach Ziffer 1.4 von ICAO-Anhang 14[^137] bis spätestens zum 31. Dezember 2009 erfüllen. Die übrigen Flughäfen müssen diese Voraussetzungen bis spätestens zum 31. Dezember 2012 erfüllen.
 
 <sup>2</sup> Die Melde- und Vermessungspflicht der Flugplatzhalter von IFR-Flugplätzen nach Artikel 62*b* gilt für Area 4 gemäss ICAO-Anhang 15 ab 1. November 2008 und für Area 3 ab 1. November 2010.
 
@@ -965,17 +971,17 @@ Nach Artikel 91 Absatz 1 Buchstabe i LFG wird bestraft, wer:
 
 <sup>4</sup> Die Vermessungspflicht der Flugplatzhalter nach Artikel 66*b* für die Errichtung und die Änderung von Luftfahrthindernissen in Pisten- und Rollwegnähe (Area 3 gemäss ICAO-Anhang 15) gilt ab 1. November 2010. Hindernisse, welche vor diesem Datum errichtet wurden, müssen bis zu diesem Zeitpunkt ebenfalls nach den neuen Anforderungen vermessen werden.
 
-###### Art. 74c[^137] Übergangsbestimmungen zur Änderung vom 4. März 2011
+###### Art. 74c[^138] Übergangsbestimmungen zur Änderung vom 4. März 2011
 
 <sup>1</sup> Verfahren, die im Zeitpunkt des Inkrafttretens der Änderung vom 4. März 2011 dieser Verordnung hängig sind, werden nach neuem Recht weitergeführt.
 
 <sup>2</sup> In Umnutzungsverfahren für ehemalige Militärflugplätze sind Stellungnahmen des Kantons und der betroffenen Bundesstellen sowie die öffentliche Auflage in jedem Fall nachzuholen.
 
-###### Art. 74d[^138] Übergangsbestimmung zur Änderung vom 21. Oktober 2015
+###### Art. 74d[^139] Übergangsbestimmung zur Änderung vom 21. Oktober 2015
 
 Die zuständigen Behörden erlassen innerhalb von zwei Jahren nach Inkrafttreten der Änderung vom 21. Oktober 2015 die nötigen Verfügungen, damit die Begrenzung der Anzahl Gebirgslandeplätze (Art. 54 Abs. 3) eingehalten werden kann.
 
-###### Art. 74e[^139] Übergangsbestimmung zur Änderung vom 17. Oktober 2018
+###### Art. 74e[^140] Übergangsbestimmung zur Änderung vom 17. Oktober 2018
 
 <sup>1</sup> Bei zivil mitbenützten Militärflugplätzen, die über ein Betriebsreglement im Sinn von Artikel 30*b* Absatz 3 verfügen, ist die Analyse der Abweichungen im Sinn von Artikel 30*b* Absatz 4 innerhalb eines Jahres nach Inkrafttreten der Änderung vom 17. Oktober 2018 nachzuholen und dem BAZL zur Genehmigung einzureichen.
 
@@ -985,7 +991,7 @@ Die zuständigen Behörden erlassen innerhalb von zwei Jahren nach Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-# Schlussbestimmung der Änderung vom 12. April 2000<sup>[^140]</sup>
+# Schlussbestimmung der Änderung vom 12. April 2000<sup>[^141]</sup>
 
 Anhang 1
 
@@ -1084,86 +1090,87 @@ Anhang 2
 [^55]: SR 711
 [^56]: Fassung gemäss Ziff. I 6 der V vom 19. Aug. 2020 über die Anpassung des Verordnungsrechts infolge der Änderung des Bundesgesetzes über die Enteignung, in Kraft seit 1. Jan. 2021 (AS 2020 3995).
 [^57]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^58]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^59]: Die Berichtigung vom 12. Mai 2021 betrifft nur den italienischen Text (AS 2021 269).
-[^60]: Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^61]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
-[^62]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008 (AS 2008 595). Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^63]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
+[^58]: Eingefügt durch Anhang Ziff. 16 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^59]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^60]: Die Berichtigung vom 12. Mai 2021 betrifft nur den italienischen Text (AS 2021 269).
+[^61]: Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^62]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
+[^63]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008 (AS 2008 595). Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
 [^64]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
-[^65]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
-[^66]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^67]: Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
-[^68]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^69]: Richtlinie 96/67/EG vom 15. Oktober 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft, in der für die Schweiz gemäss Ziff. 1 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68) jeweils verbindlichen Fassung.
-[^70]: Siehe Fussnote zur Art. 29a.
-[^71]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^72]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
-[^73]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^74]: SR 748.01
-[^75]: Fassung gemäss Ziff. II der vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
-[^76]: SR 748.112.11
-[^77]: Fassung gemäss Ziff. II 6 der V zum Bundesgesetz über die Koordination und Verein- fachung von Entscheidverfahren vom 2. Febr. 2000, in Kraft seit 1. März 2000 (AS 2000 703). Ursprünglich vor Art. 29.
-[^78]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^79]: Dritter Satz eingefügt durch Ziff. I der V vom 26. April 2023, in Kraft seit 1. Juni 2023 (AS 2023 207).
-[^80]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^65]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
+[^66]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
+[^67]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^68]: Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
+[^69]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^70]: Richtlinie 96/67/EG vom 15. Oktober 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft, in der für die Schweiz gemäss Ziff. 1 des Anhangs zum Luftverkehrsabkommen (SR 0.748.127.192.68) jeweils verbindlichen Fassung.
+[^71]: Siehe Fussnote zur Art. 29a.
+[^72]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^73]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
+[^74]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^75]: SR 748.01
+[^76]: Fassung gemäss Ziff. II der vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^77]: SR 748.112.11
+[^78]: Fassung gemäss Ziff. II 6 der V zum Bundesgesetz über die Koordination und Verein- fachung von Entscheidverfahren vom 2. Febr. 2000, in Kraft seit 1. März 2000 (AS 2000 703). Ursprünglich vor Art. 29.
+[^79]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^80]: Dritter Satz eingefügt durch Ziff. I der V vom 26. April 2023, in Kraft seit 1. Juni 2023 (AS 2023 207).
 [^81]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
 [^82]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^83]: Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^84]: Aufgehoben durch Art. 50 der V vom 25. April 2012 über die Flughafengebühren, mit Wirkung seit 1. Juni 2012 (AS 2012 2753).
-[^85]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. Mai 2008 (AS 2008 595).
-[^86]: Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 , in Kraft seit 1. März 2000 (AS 2000 1388).
-[^87]: Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000, in Kraft seit 1. Mai 2008 (AS 2000 1388).
+[^83]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^84]: Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^85]: Aufgehoben durch Art. 50 der V vom 25. April 2012 über die Flughafengebühren, mit Wirkung seit 1. Juni 2012 (AS 2012 2753).
+[^86]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. Mai 2008 (AS 2008 595).
+[^87]: Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 , in Kraft seit 1. März 2000 (AS 2000 1388).
 [^88]: Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000, in Kraft seit 1. Mai 2008 (AS 2000 1388).
-[^89]: Bezugsquelle: Bundesamt für Zivilluftfahrt, 3003 Bern.
-[^90]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
-[^91]: Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft vom 23. April 2020 bis zum 22. Okt. 2020 (AS 2020 1331).
-[^92]: Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^93]: Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^94]: Aufgehoben durch Beilage Ziff. 2 der V vom 12. April 2000, mit Wirkung seit 1. Mai 2000 (AS 2000 1388).
-[^95]: Aufgehoben durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. März 2000 (AS 2000 703).
-[^96]: Fassung gemäss Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
-[^97]: SR 748.132.3
-[^98]: Aufgehoben durch Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, mit Wirkung seit 1. Sept. 2014 (AS 2014 1339).
-[^99]: Fassung gemäss Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
-[^100]: Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^101]: Fassung gemäss Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4423). Siehe auch die ÜeB dieser Änd. am Schluss des Textes (Art. 74d).
-[^102]: Aufgehoben durch Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, mit Wirkung seit 1. Sept. 2014 (AS 2014 1339).
-[^103]: Fassung gemäss Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
-[^104]: Aufgehoben durch Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, mit Wirkung seit 1. Sept. 2014 (AS 2014 1339).
-[^105]: Ursprünglich vor Art. 59. Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^106]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
-[^107]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^89]: Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000, in Kraft seit 1. Mai 2008 (AS 2000 1388).
+[^90]: Bezugsquelle: Bundesamt für Zivilluftfahrt, 3003 Bern.
+[^91]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
+[^92]: Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft vom 23. April 2020 bis zum 22. Okt. 2020 (AS 2020 1331).
+[^93]: Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^94]: Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^95]: Aufgehoben durch Beilage Ziff. 2 der V vom 12. April 2000, mit Wirkung seit 1. Mai 2000 (AS 2000 1388).
+[^96]: Aufgehoben durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. März 2000 (AS 2000 703).
+[^97]: Fassung gemäss Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
+[^98]: SR 748.132.3
+[^99]: Aufgehoben durch Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, mit Wirkung seit 1. Sept. 2014 (AS 2014 1339).
+[^100]: Fassung gemäss Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
+[^101]: Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^102]: Fassung gemäss Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4423). Siehe auch die ÜeB dieser Änd. am Schluss des Textes (Art. 74d).
+[^103]: Aufgehoben durch Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, mit Wirkung seit 1. Sept. 2014 (AS 2014 1339).
+[^104]: Fassung gemäss Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
+[^105]: Aufgehoben durch Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, mit Wirkung seit 1. Sept. 2014 (AS 2014 1339).
+[^106]: Ursprünglich vor Art. 59. Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^107]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
 [^108]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^109]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^110]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^109]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^110]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
 [^111]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^112]: Aufgehoben durch Ziff. I der V vom 17. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3849).
-[^113]: Ursprünglich vor Art. 63. Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^114]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^115]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008 (AS 2008 595). Aufgehoben durch Ziff. I der V vom 17. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3849).
-[^116]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^117]: Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^118]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^112]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^113]: Aufgehoben durch Ziff. I der V vom 17. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3849).
+[^114]: Ursprünglich vor Art. 63. Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^115]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^116]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008 (AS 2008 595). Aufgehoben durch Ziff. I der V vom 17. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3849).
+[^117]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^118]: Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
 [^119]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^120]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^121]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^120]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^121]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
 [^122]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^123]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008 (AS 2008 595). Aufgehoben durch Ziff. I der V vom 17. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3849).
-[^124]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^123]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^124]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008 (AS 2008 595). Aufgehoben durch Ziff. I der V vom 17. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3849).
 [^125]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
 [^126]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
 [^127]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
 [^128]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
 [^129]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
 [^130]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^131]: Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^132]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^133]: Die Änderung kann unter AS 1994 3050 konsultiert werden.
-[^134]: Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^135]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
-[^136]: SR 0.748.0
-[^137]: Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^138]: Eingefügt durch Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4423).
-[^139]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
-[^140]: AS 2000 1388. Aufgehoben durch Ziff. I 2 der V vom 4. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1139).
+[^131]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^132]: Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^133]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^134]: Die Änderung kann unter AS 1994 3050 konsultiert werden.
+[^135]: Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^136]: Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008 (AS 2008 595).
+[^137]: SR 0.748.0
+[^138]: Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^139]: Eingefügt durch Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4423).
+[^140]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3849).
+[^141]: AS 2000 1388. Aufgehoben durch Ziff. I 2 der V vom 4. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1139).
