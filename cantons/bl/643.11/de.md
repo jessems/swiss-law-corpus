@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/232768/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Verordnung
 über das Gymnasium (Maturitätsschule und
 Fachmittelschule) *
-Vom 13. Mai 2003 (Stand 1. Januar 2022)
+Vom 13. Mai 2003 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841),
+17. Mai 19841) und § 88 Bst. f des Bildungsgesetzes vom 6. Juni 2002 2), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -52,6 +52,7 @@ der Samstag des Semesterwechsels.
 An den Nachmittagen vor öffentlichen Ruhetagen wird in der Regel gemäss
 Stundenplan unterrichtet.
 1) SGS 100
+2) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -183,8 +184,8 @@ Klassenbildung
 Die Hauptabteilung Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) koordiniert die Klassenbildung der
 Gymnasien und genehmigt deren Klassenbildungspläne. *
 2
-Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 20082), des Vertrags über das Regionale Gymnasium
-Laufental-Thierstein vom 27. November 20013) und des Vertrags über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien vom 2. Juni 19984). *
+Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 20083), des Vertrags über das Regionale Gymnasium
+Laufental-Thierstein vom 27. November 20014) und des Vertrags über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien vom 2. Juni 19985). *
 a. * …
 b. * …
 3
@@ -205,9 +206,9 @@ nach Möglichkeit im Rahmen der Klassenbildung gemäss § 9 entsprochen. *
 Die Hauptabteilung Mittelschulen der Dienststelle BMH teilt den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern die Zuteilung
 schriftlich mit. *
 
-2) SGS 649.2
-3) SGS 643.12
-4) SGS 649.212
+3) SGS 649.2
+4) SGS 643.12
+5) SGS 649.212
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -375,7 +376,8 @@ die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
 und der Gleichstellung der Geschlechter;
 *
 l.
-das Medienkonzept.
+das Medienkonzept;
+m. * das Konzept zur Begabungs- und Begabtenförderung.
 3.2 Interne Evaluation
 § 15
 Zielsetzung
@@ -389,17 +391,18 @@ a.
 die Überprüfung des Schulprogramms und dessen Realisierung;
 b.
 den Unterricht der Lehrerinnen und Lehrer;
-c.
-die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
+8
+
 643.11
 
-8
+c.
 d.
 
+die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
 die Arbeit der Schulleitung.
 
 § 17
@@ -448,15 +451,16 @@ e.
 die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
 f.
 die Verwendung der finanziellen Mittel;
-g.
-die Integration der Genderthematik als Querschnittsaufgabe.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
-9
-
 643.11
+
+9
+g.
+
+die Integration der Genderthematik als Querschnittsaufgabe.
 
 § 20
 Durchführung
@@ -497,7 +501,6 @@ Die Schülerinnen und Schüler können aus triftigen Gründen vom Besuch einzeln
 werden.
 2
 Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten oder der volljährigen Schülerinnen oder Schüler.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -924,16 +927,16 @@ Aufhebung bisherigen Rechts
 1
 Mit dieser Verordnung werden aufgehoben:
 a.
-Schulordnung für die Gymnasien vom 19. März 19855);
+Schulordnung für die Gymnasien vom 19. März 19856);
 b.
 Reglement über die Bildung von Klassen und Kursen an den Gymnasien
-(Klassenbildungsreglement Gymnasien) vom 20. August 20026);
+(Klassenbildungsreglement Gymnasien) vom 20. August 20027);
 c.
-Verordnung über die Typenverteilung an den Gymnasien vom 5. Januar 19887).
+Verordnung über die Typenverteilung an den Gymnasien vom 5. Januar 19888).
 
-5) GS 29.29
-6) GS 34.617
-7) GS 29.567
+6) GS 29.29
+7) GS 34.617
+8) GS 29.567
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -946,7 +949,7 @@ GS 34.0985
 § 44a * Übergangsbestimmung zur Änderung vom 17. Mai 2010
 1
 Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der
-FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 20048).
+FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 20049).
 § 44b * Übergangsbestimmungen zur Änderung vom 29. Juni 2021
 1
 Für Schülerinnen und Schüler, die bis und mit Schuljahr 2020/21 in die FMS
@@ -958,7 +961,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-8) GS 35.145
+9) GS 35.145
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2173,6 +2176,36 @@ geändert
 
 GS 2021.118
 
+05.12.2023
+
+01.01.2024
+
+Ingress
+
+geändert
+
+GS 2023.096
+
+05.12.2023
+
+01.01.2024
+
+§ 14 Abs. 2, lit. l.
+
+geändert
+
+GS 2023.096
+
+05.12.2023
+
+01.01.2024
+
+§ 14 Abs. 2, lit. m.
+
+eingefügt
+
+GS 2023.096
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -2211,6 +2244,16 @@ Erlasstitel
 geändert
 
 GS 37.530
+
+Ingress
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.096
 
 §1
 
@@ -2562,16 +2605,6 @@ geändert
 
 GS 2021.118
 
-§ 9 Abs. 2
-
-28.01.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.010
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -2588,6 +2621,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 9 Abs. 2
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
 
 § 9 Abs. 2, lit. a.
 
@@ -2989,16 +3032,6 @@ eingefügt
 
 GS 37.530
 
-§ 12a Abs. 3, lit. d., 7.
-
-29.06.2021
-
-01.08.2021
-
-geändert
-
-GS 2021.064
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -3015,6 +3048,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 12a Abs. 3, lit. d., 7.
+
+29.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.064
 
 § 12a Abs. 3, lit. d., 8.
 
@@ -3125,6 +3168,26 @@ GS 2015.095
 eingefügt
 
 GS 2015.095
+
+§ 14 Abs. 2, lit. l.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.096
+
+§ 14 Abs. 2, lit. m.
+
+05.12.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.096
 
 § 21
 
