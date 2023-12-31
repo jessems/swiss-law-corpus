@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220547/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "pdf"
 ---
@@ -12,52 +12,42 @@ format: "pdf"
 822.0.37
 Ordonnance fixant les tarifs de référence des hôpitaux et des
 maisons de naissance
-du 07.12.2021 (version entrée en vigueur le 01.01.2022)
+du 14.11.2023 (version entrée en vigueur le 01.01.2024)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal);
 Considérant:
-L'article 41 al. 1bis, 2e phr. LAMal dispose que, en cas de traitement hospitalier par convenance personnelle dans un hôpital répertorié hors canton, l'assureur-maladie et le canton de résidence prennent en charge leur part respective
+L'article 41 al. 1bis, 2e phr., LAMal dispose que, en cas de traitement hospitalier par convenance personnelle dans un hôpital répertorié hors canton, l'assureur-maladie et le canton de résidence prennent en charge leur part respective
 de rémunération au sens de l'article 49a LAMal, jusqu'à concurrence du tarif
 applicable pour ce traitement dans un hôpital répertorié du canton de résidence.
 Les tarifs de référence doivent dès lors être fixés.
-A la suite de l'adaptation des paramètres servant de base pour le calcul des tarifs de référence et en vue de l'introduction de la nouvelle structure tarifaire
-uniforme au niveau Suisse ST Reha dans le domaine de la réadaptation, le tarif de référence (baserate) pour les prestations qui peuvent être fournies par
-un hôpital ou une maison de naissance du canton de Fribourg répertoriés dans
-la liste hospitalière fribourgeoise ainsi que les tarifs pour la réadaptation sont
-adaptés.
+A la suite de l'adaptation des paramètres servant de base pour le calcul des tarifs de référence, le tarif de référence (baserate) pour les prestations qui
+peuvent être fournies par un hôpital ou une maison de naissance du canton de
+Fribourg répertoriés dans la liste hospitalière fribourgeoise ainsi que les tarifs
+pour la réadaptation sont adaptés.
 Sur proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
 Art. 1
 1
-Les tarifs de référence (baserates) selon l'article 41 al. 1bis, 2 e phr. LAMal
+Les tarifs de référence (baserates) selon l'article 41 al. 1 bis, 2e phr., LAMal
 pour les hospitalisations somatiques aiguës sont fixés comme il suit:
-a) pour les prestations qui peuvent être fournies par un
-hôpital ou une maison de naissance du canton de Fribourg répertoriés dans la liste hospitalière fribourgeoise
-Fr. 9'105.–
+a) pour les prestations qui peuvent être fournies par un hôpital ou une maison de naissance du canton de Fribourg répertoriés dans la liste hospitalière fribourgeoise: Fr. 9146
+b) pour les autres prestations: Fr. 10'650
+
 1
 
 822.0.37
-b)
-
-pour les autres prestations
-
-Fr. 10'650.–
-
 Art. 2
 1
-Le tarif de référence (baserate) selon l'article 41 al. 1bis, 2 e phr. LAMal
-pour les hospitalisations somatiques non aiguës est fixé comme il suit:
-a) réadaptation (à l'exception des réadaptations en paraplégie et précoces pour lesquelles s'applique le tarif
-LAMal en vigueur du fournisseur de prestations)
-Fr. 680.–
+Le tarif de référence (baserate) selon l'article 41 al. 1 bis, 2e phr., LAMal pour
+les hospitalisations somatiques non aiguës est fixé comme il suit:
+a) réadaptation (à l'exception de la réadaptation en paraplégie pour laquelle s'applique le tarif LAMal en vigueur du fournisseur de prestations): Fr. 645
 Art. 3
 1
-Le tarif de référence (baserate) selon l'article 41 al. 1bis, 2 e phr. LAMal
-pour les hospitalisations psychiatriques est fixé comme il suit:
-a) psychiatrie
-Fr. 680.–
+Le tarif de référence (baserate) selon l'article 41 al. 1 bis, 2e phr., LAMal pour
+les hospitalisations psychiatriques est fixé comme il suit:
+a) psychiatrie: Fr. 680
 Art. 4
 1
 Le tarif de référence est un tarif maximal. Il est appliqué uniquement
@@ -76,7 +66,7 @@ Adoption
 
 Elément touché
 
-07.12.2021
+14.11.2023
 
 Acte
 
@@ -86,17 +76,17 @@ acte de base
 
 Entrée en
 vigueur
-01.01.2022
+01.01.2024
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.2022
+01.01.2024
 
 Source (ROF depuis 2002)
 
-2021_169
+2023_098
 
 Tableau des modifications – Par article
 Elément touché
@@ -107,8 +97,8 @@ modification
 acte de base
 
 Adoption
-07.12.2021
+14.11.2023
 
 3
 
-2021_169
+2023_098
