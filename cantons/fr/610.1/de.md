@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.1"
 title: "Gesetz über den Finanzhaushalt des Staates"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/610.1/versions/6411/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/610.1/versions/8632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5643"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Finanzhaushalt des Staates
 
 (FHG)
 
-vom 25.11.1994 (Fassung in Kraft getreten am 01.01.2020)
+vom 25.11.1994 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>2</sup> Es gilt auch für die Anstalten mit eigener Rechtspersönlichkeit, deren Haushalts- und Rechnungsführung nicht in Spezialgesetzen geregelt sind. Der Staatsrat kann jedoch Ausnahmen von den Vorschriften über die Voranschlagskredite vorsehen (Art. 34–37).
 
-<sup>3</sup> Öffentliche oder private Institutionen, denen der Staat eine Finanzhilfe gewährt, können gewissen Bestimmungen dieses Gesetzes unterstellt werden. Das Ausführungsreglement legt fest, für welche Bereiche dies gilt.
+<sup>3</sup> Öffentliche oder private Institutionen, denen der Staat eine Finanzhilfe gewährt, können gewissen Bestimmungen dieses Gesetzes unterstellt werden. Das Ausführungsreglement[^1] legt fest, für welche Bereiche dies gilt.
 
 # 2 Grundsätze der Finanzpolitik und der Haushaltsführung
 
@@ -94,7 +94,7 @@ beschliesst:
 
 <sup>1</sup> Die Rechnungsführung vermittelt eine klare, vollständige und wahrheitsgetreue Übersicht über die Finanzlage, das Vermögen und die Schulden. Zu diesem Zweck werden die Finanzplanung, der Voranschlag, die Staatsrechnung, die Verpflichtungskreditkontrolle und die Finanzstatistik erstellt.
 
-<sup>2</sup> Das Ausführungsreglement nennt die für die Rechnungsführung geltenden allgemeinen Grundsätze.
+<sup>2</sup> Das Ausführungsreglement[^2] nennt die für die Rechnungsführung geltenden allgemeinen Grundsätze.
 
 ###### Art. 12 Bestandteile der Staatsrechnung
 
@@ -343,7 +343,7 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Kann der Nachtragskredit nicht nach Absatz 2 kompensiert werden, so kann er auch durch eine Einnahmenerhöhung kompensiert werden, wenn er gebundene Ausgaben betrifft, die sich aus der Bundesgesetzgebung oder aus interkantonalen Konkordaten ergeben.
 
-<sup>2<sup>ter</sup></sup> Die diesen gebundenen Ausgaben entsprechenden Rubriken des Kontenplans werden im Ausführungsreglement festgelegt.
+<sup>2<sup>ter</sup></sup> Die diesen gebundenen Ausgaben entsprechenden Rubriken des Kontenplans werden im Ausführungsreglement[^3] festgelegt.
 
 <sup>3</sup> Die Nachtragskredite sind periodisch dem Grossen Rat zu unterbreiten.
 
@@ -407,7 +407,7 @@ beschliesst:
 
 <sup>3</sup> Der Staatsrat bestimmt bei der Festlegung der jährlichen Budgetziele, inwiefern eine schwierige konjunkturelle Lage berücksichtigt werden kann.
 
-<sup>4</sup> Im Ausführungsreglement werden die Eckdaten festgelegt, die dazu dienen, die konjunkturelle Lage zu beurteilen und zu bestimmen, wann von der Regel des ausgeglichenen Haushalts abgewichen werden kann.
+<sup>4</sup> Im Ausführungsreglement[^4] werden die Eckdaten festgelegt, die dazu dienen, die konjunkturelle Lage zu beurteilen und zu bestimmen, wann von der Regel des ausgeglichenen Haushalts abgewichen werden kann.
 
 ###### Art. 40c Voranschlag – Ausserordentliche Finanzbedürfnisse
 
@@ -424,7 +424,7 @@ beschliesst:
 
 <sup>2</sup> Ist das Defizit der Erfolgsrechnung auf ein ausserordentliches Finanzbedürfnis zurückzuführen, so kann der Grosse Rat die Frist für den Ausgleich um höchstens zwei Jahre verlängern.
 
-<sup>3</sup> Die ausserordentlichen Einnahmen nach Absatz 1 werden im Ausführungsreglement umschrieben.
+<sup>3</sup> Die ausserordentlichen Einnahmen nach Absatz 1 werden im Ausführungsreglement[^5] umschrieben.
 
 ###### Art. 41 Voranschlag – Auswirkungen auf die Kantonssteuern
 
@@ -587,7 +587,7 @@ beschliesst:
 
 ###### Art. 46 Für die Finanzen zuständige Direktion
 
-<sup>1</sup> Die Direktion, die mit der Führung des Finanzhaushalts des Staates beauftragt ist[^1] (die für die Finanzen zuständige Direktion), ist namentlich zuständig für:
+<sup>1</sup> Die Direktion, die mit der Führung des Finanzhaushalts des Staates beauftragt ist[^6] (die für die Finanzen zuständige Direktion), ist namentlich zuständig für:
 
 - a) die Festlegung des Kontenrahmens und des Konsolidierungskreises sowie die Organisation des Rechnungswesens und der Aufbewahrung der Belege;
 - b) die Vorbereitung der Entwürfe des Finanzplans, des Voranschlages und der Staatsrechnung zuhanden des Grossen Rates sowie die Kontrolle der Kreditbegehren und der Einnahmenschätzungen;
@@ -618,6 +618,42 @@ beschliesst:
 - e) Sie führen eine interne Kontrolle ein.
 
 <sup>2</sup> Sie können nur im Rahmen der verfügbaren Kredite und der ihnen übertragenen Befugnisse Verpflichtungen für im Voranschlag vorgesehene Ausgaben eingehen oder Zahlungen anordnen.
+
+# 6a Integriertes Finanzmanagementsystem
+
+###### Art. 47a Zweck und Inhalt des integrierten Finanzmanagementsystems
+
+<sup>1</sup> Die Finanzverwaltung betreibt ein integriertes Finanzmanagementsystem zur Wahrnehmung der Aufgaben und Befugnisse, die sich aus diesem Gesetz ergeben, namentlich in Zusammenhang mit:
+
+- a) der Haushaltsführung und der operativen Führung;
+- b) der Finanzplanung und der Budgetkontrolle.
+
+<sup>2</sup> Das integrierte Finanzmanagementsystem enthält die zur Wahrnehmung der Aufgaben und Befugnisse nach Absatz 1 erforderlichen Finanz- und Personendaten. Es können namentlich folgende Kategorien von Personendaten bearbeitet werden:
+
+- a) Identität und Adresse der natürlichen und juristischen Personen, die finanzielle Beziehungen zum Staat unterhalten;
+- b) Informationen über die Finanzdaten der natürlichen und juristischen Personen nach Buchstabe a und über ihre Finanztransaktionen mit dem Staat.
+
+<sup>3</sup> Das integrierte Finanzmanagementsystem kann besonders schützenswerte Personendaten enthalten, sofern sie für die Erfüllung der Aufgaben nach Absatz 1 erforderlich sind.
+
+###### Art. 47b Zugriff auf das integrierte Finanzmanagementsystem
+
+<sup>1</sup> Das integrierte Finanzmanagementsystem wird den Dienststellen und Anstalten des Staates zur Verfügung gestellt, damit sie die in ihren Zuständigkeitsbereich fallenden finanziellen und buchhalterischen Geschäfte durchführen können. Die Gemeinden haben ebenfalls Zugriff darauf, um ihr eigenes Kontokorrent einzusehen.
+
+<sup>2</sup> Die Anstalten und Dienststellen, die das integrierte Finanzmanagementsystem nutzen, können die Daten, einschliesslich besonders schützenswerter Personendaten, die sie im Zusammenhang mit der Haushaltsführung und der Finanzplanung bearbeiten, in das integrierte Finanzmanagementsystem eingeben.
+
+<sup>3</sup> Die Finanzverwaltung kann direkt und ständig auf sämtliche von den Anstalten und Dienststellen im integrierten Finanzmanagementsystem erfassten Daten zugreifen.
+
+<sup>4</sup> Wenn es nötig ist, um die Aufgaben und Befugnisse, die sich aus diesem Gesetz ergeben, wahrzunehmen, können die Daten des integrierten Finanzmanagementsystems mit den Daten anderer Informationssysteme des Staates verknüpft werden. Dazu ist eine vorgängige Bewilligung erforderlich, und die Zugriffsrechte müssen streng begrenzt sein.
+
+<sup>5</sup> Die Personendaten können über ein Abrufverfahren im Sinne des kantonalen Gesetzes über den Datenschutz[^7] zugänglich gemacht werden.
+
+<sup>6</sup> Die im integrierten Finanzmanagementsystem enthaltenen Personendaten können auf Antrag an andere Behörden oder an Dritte bekanntgegeben werden, wenn diese Bekanntgabe nötig ist, um Aufgaben und Befugnisse, die sich aus diesem Gesetz ergeben, wahrzunehmen.
+
+###### Art. 47c Sicherheitsmassnahmen und Verantwortlichkeit
+
+<sup>1</sup> Der Staatsrat legt fest, welche Informationssicherheitsmassnahmen getroffen werden müssen und wie die Verantwortlichkeiten unter den verschiedenen betroffenen Stellen aufgeteilt werden.
+
+<sup>2</sup> Die Einzelheiten der Sicherheitsmassnahmen, die ergriffen werden müssen, und die Aufteilung der Verantwortlichkeiten können in Vereinbarungen zwischen der Finanzverwaltung und den Dienststellen und Anstalten, die das integrierte Finanzmanagementsystem nutzen, festgelegt werden. Die Vereinbarungen werden der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation zur Kenntnisnahme übermittelt.
 
 # 7 Finanzkontrolle
 
@@ -713,7 +749,7 @@ beschliesst:
 
 ###### Art. 59 Vollzug und Inkrafttreten
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^2]
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
 <sup>2</sup> Der Voranschlag des Jahres, in dem das Gesetz in Kraft tritt, wird in Anwendung der Bestimmungen dieses Gesetzes aufgestellt.
 
@@ -809,6 +845,10 @@ BL/AGS 1994 f 613 / d 619
 | 18.10.2019 | Art. 42a<sup>ter</sup> Abs. 2 | geändert | 01.01.2020 | 2019_083 |
 | 18.10.2019 | Art. 42a<sup>ter</sup> Abs. 3 | aufgehoben | 01.01.2020 | 2019_083 |
 | 18.10.2019 | Art. 42a<sup>ter</sup> Abs. 4 | aufgehoben | 01.01.2020 | 2019_083 |
+| 12.10.2023 | Abschnitt 6a | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 47a | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 47b | eingefügt | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 47c | eingefügt | 01.01.2024 | 2023_087 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -894,6 +934,10 @@ BL/AGS 1994 f 613 / d 619
 | Art. 46 | geändert | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 46 | geändert | 06.10.2010 | 01.01.2011 | 2010_106 |
 | Art. 47 | geändert | 06.10.2010 | 01.01.2011 | 2010_106 |
+| Abschnitt 6a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 47a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 47b | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 47c | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 48 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 51 | geändert | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 53 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -901,5 +945,11 @@ BL/AGS 1994 f 613 / d 619
 | Art. 54 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 56 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 
-[^1]: Heute: Finanzdirektion.
-[^2]: Datum des Inkrafttretens: 1. Januar 1996 (StRB 14.03.1995).
+[^1]: SGF 610.11
+[^2]: SGF 610.11
+[^3]: SGF 610.11
+[^4]: SGF 610.11
+[^5]: SGF 610.11
+[^6]: Heute: Finanzdirektion.
+[^7]: SGF 17.1
+[^8]: Datum des Inkrafttretens: 1. Januar 1996 (StRB 14.03.1995).

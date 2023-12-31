@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "610.1"
 title: "Gesetz über den Finanzhaushalt des Staates"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/610.1/versions/6411/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/610.1/versions/8632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5643"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les finances de l'Etat
 
 (LFE)
 
-du 25.11.1994 (version entrée en vigueur le 01.01.2020)
+du 25.11.1994 (version entrée en vigueur le 01.01.2024)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -39,7 +39,7 @@ Décrète:
 
 <sup>2</sup> Elle est aussi applicable aux établissements érigés en personne morale dont la gestion financière et la comptabilité ne sont pas régies par des lois spéciales. Le Conseil d'Etat peut toutefois prévoir des exceptions aux règles relatives aux crédits budgétaires (art. 34 à 37).
 
-<sup>3</sup> Les institutions publiques ou privées bénéficiaires d'une aide financière de l'Etat peuvent être soumises à certaines dispositions de la présente loi. Le règlement d'exécution fixe les domaines visés.
+<sup>3</sup> Les institutions publiques ou privées bénéficiaires d'une aide financière de l'Etat peuvent être soumises à certaines dispositions de la présente loi. Le règlement d'exécution[^1] fixe les domaines visés.
 
 # 2 Principes de la politique et de la gestion financière
 
@@ -94,7 +94,7 @@ Décrète:
 
 <sup>1</sup> La comptabilité doit donner une image claire, complète et véridique de la situation financière, du patrimoine et des dettes. La planification financière, le budget, les comptes de l'Etat, le contrôle des crédits d'engagement et la statistique financière sont établis dans ce but.
 
-<sup>2</sup> Le règlement d'exécution fixe les principes généraux de la comptabilité.
+<sup>2</sup> Le règlement d'exécution[^2] fixe les principes généraux de la comptabilité.
 
 ###### Art. 12 Contenu des comptes de l'Etat
 
@@ -343,7 +343,7 @@ Décrète:
 
 <sup>2<sup>bis</sup></sup> Si la compensation n'est pas possible selon l'alinéa 2, celle-ci peut aussi se faire par une augmentation de revenus si le crédit supplémentaire porte sur des charges liées découlant de la législation fédérale ou de concordats intercantonaux.
 
-<sup>2<sup>ter</sup></sup> Le règlement d'exécution fixe les rubriques du plan comptable qui correspondent à ces charges liées.
+<sup>2<sup>ter</sup></sup> Le règlement d'exécution[^3] fixe les rubriques du plan comptable qui correspondent à ces charges liées.
 
 <sup>3</sup> Les crédits supplémentaires sont soumis périodiquement au Grand Conseil.
 
@@ -407,7 +407,7 @@ Décrète:
 
 <sup>3</sup> Le Conseil d'Etat détermine, lors de la fixation des objectifs budgétaires annuels, la mesure dans laquelle une situation conjoncturelle difficile peut être prise en considération.
 
-<sup>4</sup> Le règlement d'exécution fixe les indicateurs permettant d'évaluer la situation conjoncturelle et les limites à partir desquelles il est possible de s'écarter de la règle de l'équilibre.
+<sup>4</sup> Le règlement d'exécution[^4] fixe les indicateurs permettant d'évaluer la situation conjoncturelle et les limites à partir desquelles il est possible de s'écarter de la règle de l'équilibre.
 
 ###### Art. 40c Budget – Besoins financiers exceptionnels
 
@@ -424,7 +424,7 @@ Décrète:
 
 <sup>2</sup> Si le déficit du compte de résultats est causé par un besoin financier exceptionnel, le Grand Conseil peut prolonger le délai de deux ans au plus.
 
-<sup>3</sup> Le règlement d'exécution définit la nature des recettes extraordinaires au sens de l'alinéa 1.
+<sup>3</sup> Le règlement d'exécution[^5] définit la nature des recettes extraordinaires au sens de l'alinéa 1.
 
 ###### Art. 41 Budget – Effets sur les impôts cantonaux
 
@@ -587,7 +587,7 @@ Décrète:
 
 ###### Art. 46 Direction en charge des finances
 
-<sup>1</sup> La Direction dont relève la gestion financière de l'Etat[^1] (ci-après: la Direction en charge des finances) est notamment compétente pour:
+<sup>1</sup> La Direction dont relève la gestion financière de l'Etat[^6] (ci-après: la Direction en charge des finances) est notamment compétente pour:
 
 - a) fixer le plan comptable, délimiter le périmètre de consolidation des comptes de l'Etat et organiser la comptabilité et la conservation des documents comptables;
 - b) préparer à l'intention du Conseil d'Etat les projets de plan financier, de budget et de comptes et contrôler les demandes de crédits et les estimations des recettes;
@@ -618,6 +618,42 @@ Décrète:
 - e) ils mettent en place un contrôle interne.
 
 <sup>2</sup> Ils ne peuvent engager des dépenses prévues au budget ou ordonner des paiements que dans les limites des crédits disponibles et des compétences qui leur sont déléguées.
+
+# 6a Système de gestion intégré des finances
+
+###### Art. 47a But et contenu du système de gestion intégré des finances
+
+<sup>1</sup> L'Administration des finances exploite un système de gestion intégré des finances pour l'accomplissement des tâches et attributions découlant de la présente loi (ci-après: le système de gestion intégré), notamment en lien avec:
+
+- a) la gestion financière et opérationnelle;
+- b) la planification financière et le suivi budgétaire.
+
+<sup>2</sup> Le système de gestion intégré contient les données financières ainsi que les données personnelles nécessaires à l'accomplissement des tâches et attributions visées par le précédent alinéa. Les catégories de données personnelles suivantes peuvent notamment être traitées:
+
+- a) identités et adresses des personnes physiques et des personnes morales qui ont des relations financières avec l'Etat;
+- b) informations sur les coordonnées financières des personnes visées par la lettre a et sur leurs transactions financières avec l'Etat.
+
+<sup>3</sup> Le système de gestion intégré peut contenir des données personnelles sensibles, pour autant que l'accomplissement des tâches mentionnées à l'alinéa 1 en dépende.
+
+###### Art. 47b Accès au système de gestion intégré des finances
+
+<sup>1</sup> Le système de gestion intégré est mis à la disposition des établissements et services pour leur permettre d'effectuer les opérations financières et comptables relevant de leurs domaines de compétence. Les communes y ont également accès pour consulter leur propre compte courant.
+
+<sup>2</sup> Les établissements et services utilisateurs du système de gestion intégré peuvent y saisir les données, y compris des données personnelles sensibles, qu'ils traitent en lien avec la gestion et la planification financières.
+
+<sup>3</sup> L'Administration des finances dispose d'un accès direct et permanent à la totalité des données introduites dans le système de gestion intégré par les établissements et services utilisateurs.
+
+<sup>4</sup> Si l'accomplissement des tâches et attributions découlant de la présente loi le requiert, le système de gestion intégré peut être interfacé avec d'autres systèmes d'information de l'Etat. Une autorisation préalable est requise et les droits d'accès doivent être strictement délimités.
+
+<sup>5</sup> Les données personnelles peuvent être rendues accessibles au moyen d'une procédure d'appel au sens de la loi cantonale sur la protection des données[^7].
+
+<sup>6</sup> Les données personnelles contenues dans le système de gestion intégré peuvent, sur demande, être communiquées à d'autres autorités ou à des tiers lorsque cette communication est nécessaire à l'accomplissement des tâches et attributions découlant de la présente loi.
+
+###### Art. 47c Mesures de sécurité et responsabilité
+
+<sup>1</sup> Le Conseil d'Etat précise les mesures de sécurité de l'information à appliquer ainsi que la répartition des responsabilités entre les diverses entités concernées.
+
+<sup>2</sup> Le détail des mesures de sécurité à mettre en œuvre ainsi que celui de la répartition des responsabilités peut être fixé dans des conventions passées entre l'Administration des finances et les établissements et services utilisateurs du système de gestion intégré. Les conventions sont transmises pour information à l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
 
 # 7 Contrôle des finances
 
@@ -713,7 +749,7 @@ Décrète:
 
 ###### Art. 59 Exécution et entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi, dont il fixe la date d'entrée en vigueur.[^2]
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi, dont il fixe la date d'entrée en vigueur.[^8]
 
 <sup>2</sup> Le budget de l'année d'entrée en vigueur de la loi sera établi conformément aux dispositions de la présente loi.
 
@@ -809,6 +845,10 @@ BL/AGS 1994 f 613 / d 619
 | 18.10.2019 | Art. 42a<sup>ter</sup> al. 2 | modifié | 01.01.2020 | 2019_083 |
 | 18.10.2019 | Art. 42a<sup>ter</sup> al. 3 | abrogé | 01.01.2020 | 2019_083 |
 | 18.10.2019 | Art. 42a<sup>ter</sup> al. 4 | abrogé | 01.01.2020 | 2019_083 |
+| 12.10.2023 | Section 6a | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 47a | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 47b | introduit | 01.01.2024 | 2023_087 |
+| 12.10.2023 | Art. 47c | introduit | 01.01.2024 | 2023_087 |
 
 # Tableau des modifications – Par article
 
@@ -894,6 +934,10 @@ BL/AGS 1994 f 613 / d 619
 | Art. 46 | modifié | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 46 | modifié | 06.10.2010 | 01.01.2011 | 2010_106 |
 | Art. 47 | modifié | 06.10.2010 | 01.01.2011 | 2010_106 |
+| Section 6a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 47a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 47b | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
+| Art. 47c | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. 48 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 51 | modifié | 13.09.2007 | 01.01.2008 | 2007_088 |
 | Art. 53 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -901,5 +945,11 @@ BL/AGS 1994 f 613 / d 619
 | Art. 54 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 56 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 
-[^1]: Actuellement: Direction des finances.
-[^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1996 (ACE 14.03.1995).
+[^1]: RSF 610.11
+[^2]: RSF 610.11
+[^3]: RSF 610.11
+[^4]: RSF 610.11
+[^5]: RSF 610.11
+[^6]: Actuellement: Direction des finances.
+[^7]: RSF 17.1
+[^8]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1996 (ACE 14.03.1995).
