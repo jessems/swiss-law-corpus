@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/7691/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/8388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend die Kommission für Grundstückerwerb
 
-vom 28.12.1984 (Fassung in Kraft getreten am 01.01.2023)
+vom 28.12.1984 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -35,51 +35,51 @@ beschliesst:
 
 <sup>1</sup> Die Kommission besteht aus höchstens dreizehn Mitgliedern, darunter:
 
-- a) Vertreter der verschiedenen landwirtschaftlichen Betriebsformen;
-- b) Vertreter des Bau- und Raumplanungswesens;
-- c) mindestens ein Jurist;
-- d) Vertreter von Grangeneuve und des Tiefbauamts.
+- a) Vertreterinnen oder Vertreter der verschiedenen landwirtschaftlichen Betriebsformen;
+- b) Vertreterinnen oder Vertreter des Bau- und Raumplanungswesens und der Immobilienbranche;
+- c) mindestens eine Juristin oder ein Jurist;
+- d) Vertreterinnen oder Vertreter von Grangeneuve und des Tiefbauamts.
 
-<sup>2</sup> Die Vertreter der Verwaltung sind verpflichtet, an den Sitzungen teilzunehmen, an denen Probleme ihrer Dienststelle behandelt werden.
+<sup>2</sup> Die Vertreterinnen oder die Vertreter der Verwaltung sind verpflichtet, an den Sitzungen teilzunehmen, an denen Probleme ihrer Dienststelle behandelt werden.
 
 ###### Art. 3 Ernennung
 
-<sup>1</sup> Der Staatsrat ernennt die Mitglieder und den Sekretär der Kommission. Er bezeichnet den Präsidenten.
+<sup>1</sup> Der Staatsrat ernennt die Mitglieder und die Sekretärin oder den Sekretär der Kommission. Er bezeichnet die Präsidentin oder den Präsidenten.
 
-<sup>2</sup> Die Kommission bestimmt ihren Vizepräsidenten selbst.
+<sup>2</sup> Die Kommission bestimmt ihre Vizepräsidentin oder ihren Vizepräsidenten selbst.
 
 ###### Art. 4 Dauer und Entlöhnung
 
-<sup>1</sup> Die Amtsdauer der Kommissionsmitglieder ist durch das Gesetz, das die Dauer der öffentlichen Nebenämter regelt, bestimmt.
+<sup>1</sup> Die Amtsdauer der Kommissionsmitglieder ist durch das Gesetz, das die Dauer der öffentlichen Nebenämter[^1] regelt, bestimmt.
 
-<sup>2</sup> Die Mitglieder werden gemäss der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates entschädigt.
+<sup>2</sup> Die Mitglieder werden gemäss der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates[^2] entschädigt.
 
 ###### Art. 5 Büro
 
-<sup>1</sup> Der Präsident, der Vizepräsident und der Sekretär bilden das Kommissionsbüro.
+<sup>1</sup> Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und die Sekretärin oder der Sekretär bilden das Kommissionsbüro.
 
 ###### Art. 6 Sekretär
 
-<sup>1</sup> Der Sekretär ist, Ausnahmen vorbehalten, ein Mitarbeiter des Staats, welcher verwaltungsmässig der Direktion durch eine ihrer Dienststellen unterstellt ist.
+<sup>1</sup> Die Sekretärin oder der Sekretär ist, Ausnahmen vorbehalten, eine Mitarbeiterin oder ein Mitarbeiter des Staats, die oder der verwaltungsmässig der Direktion durch eine ihrer Dienststellen unterstellt ist.
 
 # 2 Zuständigkeitsbereich
 
 ###### Art. 7 Allgemeine Kompetenzen der Kommission
 
-<sup>1</sup> Die Kommission erfüllt die Aufgaben, die das Gesetz in ihren Zuständigkeitsbereich legt, insbesondere diejenigen, die ihr das Raumplanungs- und Baugesetz, das Mobilitätsgesetz, das Reglement über den Wald und den Schutz vor Naturereignissen anvertrauen, sowie gleich geartete Aufgaben, die ihr der Staat durch seine Direktionen und Dienststellen überträgt.
+<sup>1</sup> Die Kommission erfüllt die Aufgaben, die das Gesetz in ihren Zuständigkeitsbereich legt, insbesondere diejenigen, die ihr das Mobilitätsgesetz[^3] und das Reglement über den Wald und den Schutz vor Naturereignissen[^4] anvertrauen, sowie gleich geartete Aufgaben, die ihr der Staat durch seine Direktionen und Dienststellen überträgt.
 
 <sup>2</sup> Im Rahmen ihrer Befugnisse:
 
 - a) setzt sie, unter Vorbehalt der Genehmigung durch den Staatsrat, die Kauf-, Verkauf- und Mietbedingungen fest und, sofern rechtlich keine gegenteilige Verfügung besteht, die Entschädigungen bezüglich der Sachen, die sie behandelt;
 - b) unterbreitet sie Vorschläge betreffend den Erwerb von Grundstücken, die Zweckmässigkeit von Landumlegungen und die Wahl der Grundstücke, die für Ersatzaufforstungen zu bestimmen sind;
 - c) kann sie eingeladen werden, ihre Meinung über die Zweckmässigkeit der Einleitung eines Enteignungsverfahrens zu äussern;
-- d) macht sie Vorschläge zur Höhe der Mehrwertabgabe gemäss Artikel 113a Abs. 2 des Raumplanungs- und Baugesetzes vom 2. Dezember 2008 und Artikel 20 des Gesetzes vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen.
+- d) macht sie Vorschläge zur Höhe der Mehrwertabgabe gemäss Artikel 20 des Gesetzes vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen[^5].
 
 ###### Art. 8 Besondere Kompetenzen der Kommission
 
 <sup>1</sup> Die Kommission kann Sonderaufträge betreffend Grundstückprobleme der Eidgenossenschaft, der Gemeinden, der Pfarreien oder anderer Vereinigungen und Institutionen öffentlichen Rechts entgegennehmen.
 
-<sup>2</sup> Für die Ausführung solcher Aufträge erhebt sie [die Kommission] Gebühren und Honorare gemäss einem vom Staatsrat festgesetzten Tarif.
+<sup>2</sup> Für die Ausführung solcher Aufträge erhebt sie [die Kommission] Gebühren und Honorare gemäss einem vom Staatsrat festgesetzten Tarif[^6].
 
 ###### Art. 8<sup>bis</sup> Rechnungstellung
 
@@ -103,7 +103,7 @@ beschliesst:
 
 ###### Art. 11 Unterschrift
 
-<sup>1</sup> Der Präsident oder der Vizepräsident, mit dem Sekretär, unterzeichnen die Korrespondenz und die wichtigen Dokumente.
+<sup>1</sup> Die Präsidentin oder der Präsident oder die Vizepräsidentin oder der Vizepräsident, mit der Sekretärin oder dem Sekretär, unterzeichnen die Korrespondenz und die wichtigen Dokumente.
 
 ###### Art. 12 …
 
@@ -120,21 +120,21 @@ beschliesst:
 - c) erstellt die jährlichen Berichte und Abrechnungen;
 - d) bestimmt die Vertretungsart der Kommission bei den Behörden und bei Dritten.
 
-###### Art. 15 Aufgaben des Sekretärs
+###### Art. 15 Aufgaben der Sekretärin oder des Sekretärs
 
-<sup>1</sup> Der Sekretär übernimmt die Verantwortung für folgende Aufgaben:
+<sup>1</sup> Die Sekretärin oder der Sekretär übernimmt die Verantwortung für folgende Aufgaben:
 
-- a) Er nimmt die Aufträge entgegen und bereitet das Dossier zuhanden der Kommission vor.
-- b) Er beruft die Mitglieder zu den Kommissionssitzungen und die in die Delegationen der Kommission ernannten Personen ein.
-- c) Er führt das Sitzungsheft der Kommission und ihrer Delegationen, wobei er den Auftrag, die bei einer Ortsbesichtigung festgestellten Elemente, die verwendeten Grundlagen und Unterlagen sowie die Schlussfolgerungen festhält.
-- d) Er verfasst das Protokoll der Sitzungen der Kommission und ihrer Delegationen gestützt auf das Sitzungsheft.
-- e) Er bewahrt das laufende Archiv und das Zwischenarchiv und die für die Arbeit der Kommission notwendigen Unterlagen auf.
-- f) Er führt einen Katalog der Grundstückpreise, der Entschädigungen und der Bedingungen des Immobilienhandels.
-- g) Er unternimmt alle für die Arbeit der Kommission zweckdienlichen Schritte.
-- h) Er verfasst und verschickt die laufende Korrespondenz der Kommission.
-- i) Er verfolgt die Entwicklung der Einnahmen und Ausgaben, vergleicht sie mit dem Budget der Kommission und informiert das Büro darüber.
+- a) Sie oder er nimmt die Aufträge entgegen und bereitet das Dossier zuhanden der Kommission vor.
+- b) Sie oder er beruft die Mitglieder zu den Kommissionssitzungen und die in die Delegationen der Kommission ernannten Personen ein.
+- c) Sie oder er führt das Sitzungsheft der Kommission und ihrer Delegationen, wobei sie oder er den Auftrag, die bei einer Ortsbesichtigung festgestellten Elemente, die verwendeten Grundlagen und Unterlagen sowie die Schlussfolgerungen festhält.
+- d) Sie oder er verfasst das Protokoll der Sitzungen der Kommission und ihrer Delegationen gestützt auf das Sitzungsheft.
+- e) Sie oder er bewahrt das laufende Archiv und das Zwischenarchiv und die für die Arbeit der Kommission notwendigen Unterlagen auf.
+- f) Sie oder er führt einen Katalog der Grundstückpreise, der Entschädigungen und der Bedingungen des Immobilienhandels.
+- g) Sie oder er unternimmt alle für die Arbeit der Kommission zweckdienlichen Schritte.
+- h) Sie oder er verfasst und verschickt die laufende Korrespondenz der Kommission.
+- i) Sie oder er verfolgt die Entwicklung der Einnahmen und Ausgaben, vergleicht sie mit dem Budget der Kommission und informiert das Büro darüber.
 
-<sup>2</sup> Er kann mit anderen Aufgaben, die im Zusammenhang mit seiner Tätigkeit stehen, beauftragt werden.
+<sup>2</sup> Sie oder er kann mit anderen Aufgaben, die im Zusammenhang mit ihrer oder seiner Tätigkeit stehen, beauftragt werden.
 
 # 3 Schlussbestimmungen
 
@@ -191,6 +191,30 @@ BL/AGS 1984 f 418 / d 427
 | 18.02.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
 | 20.12.2022 | Ingress | geändert | 01.01.2023 | 2022_147 |
 | 20.12.2022 | Art. 7 Abs. 1 | geändert | 01.01.2023 | 2022_147 |
+| 12.12.2023 | Art. 2 Abs. 1, a) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 2 Abs. 1, b) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 2 Abs. 1, c) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 2 Abs. 1, d) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 2 Abs. 2 | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 3 Abs. 1 | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 3 Abs. 2 | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 5 Abs. 1 | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 6 Abs. 1 | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 7 Abs. 1 | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 7 Abs. 2, d) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 11 Abs. 1 | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 | Titel geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1 | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1, a) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1, b) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1, c) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1, d) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1, e) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1, f) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1, g) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1, h) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 1, i) | geändert | 01.01.2024 | 2023_119 |
+| 12.12.2023 | Art. 15 Abs. 2 | geändert | 01.01.2024 | 2023_119 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -210,18 +234,49 @@ BL/AGS 1984 f 418 / d 427
 | Art. 2 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 2 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 2 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 2 Abs. 1, a) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 2 Abs. 1, b) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 2 Abs. 1, c) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
 | Art. 2 Abs. 1, d) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 2 Abs. 1, d) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 2 Abs. 2 | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 3 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 3 Abs. 2 | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
 | Art. 4 | geändert | 16.11.2010 | 01.01.2012 | 2010_127 |
+| Art. 5 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
 | Art. 6 | geändert | 28.01.2003 | 01.01.2003 | 2003_027 |
+| Art. 6 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
 | Art. 7 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 7 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 7 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 7 Abs. 1 | geändert | 20.12.2022 | 01.01.2023 | 2022_147 |
+| Art. 7 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 7 Abs. 2, d) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
 | Art. 8 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 8<sup>bis</sup> | eingefügt | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 10 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 11 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
 | Art. 12 | aufgehoben | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 14 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 15 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 15 | Titel geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 1 | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 1, a) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 1, b) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 1, c) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 1, d) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
 | Art. 15 Abs. 1, e) | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 15 Abs. 1, e) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 1, f) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 1, g) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 1, h) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 1, i) | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
+| Art. 15 Abs. 2 | geändert | 12.12.2023 | 01.01.2024 | 2023_119 |
 | Art. 17 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+
+[^1]: SGF 122.8.2
+[^2]: SGF 122.8.41
+[^3]: SGF 780.1
+[^4]: SGF 921.11
+[^5]: SGF 921.1
+[^6]: SGF 122.93.16
