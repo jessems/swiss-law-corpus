@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordinanza del 21 settembre 2018 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230901-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui medicamenti
 
 (OM)
 
-del 21 settembre 2018 (Stato 1° settembre 2023)
+del 21 settembre 2018 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -960,9 +960,16 @@ Swissmedic può specificare i requisiti tecnici e i dettagli necessari all’ese
 
 <sup>3</sup> Per l’esecuzione di disposizioni relative a medicamenti contenenti OGM, la collaborazione è retta dall’ordinanza del 10 settembre 2008[^42] sull’emissione deliberata nell’ambiente.
 
-###### Art. 82 Comunicazione di dati
+**Art. 82**[^43]Comunicazione di dati
 
-Swissmedic comunica su richiesta all’UFSP i dati sul potenziale di rischio dei vaccini. Questi dati non possono contenere dati personali degni di particolare protezione.
+<sup>1</sup>
+
+Swissmedic comunica su richiesta all’UFSP:
+
+- a. i dati sul potenziale di rischio dei vaccini;
+- b. i dati sui medicamenti, nella misura in cui ciò è necessario per l’esecuzione della legge federale del 18 marzo 1994[^44] sull’assicurazione malattie e delle sue disposizioni esecutive.
+
+<sup>2</sup> I dati di cui al capoverso 1 non possono contenere dati personali degni di particolare protezione.
 
 ## Sezione 2: Abrogazione e modifica di altri atti normativi e disposizioni transitorie
 
@@ -998,7 +1005,7 @@ Una protezione della documentazione di cui all’articolo 11*b* LATer è rilasci
 
 ###### Art. 89 Droghieri senza diploma federale
 
-I droghieri senza diploma federale che al 1° gennaio 2019 erano autorizzati secondo l’articolo 44*c* dell’ordinanza del 17 ottobre 2001[^43] sui medicamenti a dispensare medicamenti nella categoria di vendita D possono continuare a dispensare tali medicamenti fino al 1° gennaio 2024.
+I droghieri senza diploma federale che al 1° gennaio 2019 erano autorizzati secondo l’articolo 44*c* dell’ordinanza del 17 ottobre 2001[^45] sui medicamenti a dispensare medicamenti nella categoria di vendita D possono continuare a dispensare tali medicamenti fino al 1° gennaio 2024.
 
 ## Sezione 3: Entrata in vigore
 
@@ -1056,7 +1063,7 @@ Allegato 2
 
 (art. 45 cpv. 2)
 
-# Indicazioni e medicamenti di cui all’articolo 45 capoverso 1 lettera a[^44]
+# Indicazioni e medicamenti di cui all’articolo 45 capoverso 1 lettera a[^46]
 
 Allegato
 
@@ -1069,9 +1076,9 @@ Allegato
 - 1
 - 2
   Quali norme della buona prassi di vigilanza per i medicamenti per uso veterinario sono applicabili:
-  - a. per il rapporto periodico sulla sicurezza del medicamento: VICH GL29 (Farmacovigilanza) della linea guida della Conferenza internazionale di armonizzazione per i medicinali per uso veterinario (VICH) nella versione del giugno 2006[^45];
-  - a<sup>bis</sup>. per il rapporto periodico sulla sicurezza dei medicamenti veterinari sotto forma di un rapporto annuale: regolamento di esecuzione (UE) 2021/1281[^46];
-  - b. per la farmacovigilanza: VICH GL 24 (Farmacovigilanza) della linea guida della VICH nella versione dell’ottobre 2007[^47].
+  - a. per il rapporto periodico sulla sicurezza del medicamento: VICH GL29 (Farmacovigilanza) della linea guida della Conferenza internazionale di armonizzazione per i medicinali per uso veterinario (VICH) nella versione del giugno 2006[^47];
+  - a<sup>bis</sup>. per il rapporto periodico sulla sicurezza dei medicamenti veterinari sotto forma di un rapporto annuale: regolamento di esecuzione (UE) 2021/1281[^48];
+  - b. per la farmacovigilanza: VICH GL 24 (Farmacovigilanza) della linea guida della VICH nella versione dell’ottobre 2007[^49].
 
 Allegato 4
 
@@ -1135,15 +1142,15 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 17 ottobre 2001[^48] sui medicamenti;
-- 2. l’ordinanza del 28 settembre 2001[^49] sul personale dell’Istituto svizzero per gli agenti terapeutici;
-- 3. l’ordinanza del 28 settembre 2001[^50] concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
+- 1. l’ordinanza del 17 ottobre 2001[^50] sui medicamenti;
+- 2. l’ordinanza del 28 settembre 2001[^51] sul personale dell’Istituto svizzero per gli agenti terapeutici;
+- 3. l’ordinanza del 28 settembre 2001[^52] concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^51]
+...[^53]
 
 [^1]: RS 812.21
 [^2]: RS 814.01
@@ -1185,14 +1192,16 @@ I seguenti atti normativi sono modificati come segue:
 [^38]: Nuovo testo del per. giusta l’all. 2 n. II 99 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^39]: RS 814.501
 [^40]: Abrogato dall’all. n. 2 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
-[^41]: Rif. EMEA/CHMP/SWP/4447/00, 1° giugno 2006. Il testo può essere richiesto presso l’EMA: www.ema.europa.eu.
+[^41]: Rif. EMEA/CHMP/SWP/4447/00, 1° giugno 2006. Il testo può essere richiesto presso l’EMA: www.ema.europa.eu
 [^42]: RS 814.911
-[^43]: Nel tenore della RU 2004 4037.
-[^44]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/230 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^45]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch.
-[^46]: Regolamento di esecuzione (UE) 2021/1281 della Commissione del 2 agosto 2021 recante modalità di applicazione del regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio per quanto riguarda la buona pratica di farmacovigilanza e il formato, il contenuto e la sintesi del fascicolo di riferimento del sistema di farmacovigilanza per i medicinali veterinari, versione della GU L 279 del 3.8.2021, pag. 15.
-[^47]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch.
-[^48]: [RU 2001 3420; 2004 4037 n. I 3, 4057 all. 3 n. 1; 2005 2695 n. II 6; 2007 1961 all. 7 n. 2; 2008 4377 all. 5 n. 1; 2009 2643; 2010 1295, 4039; 2016 277 all. n. 1; 1171 n. I 4; 2017 2787 n. II]
-[^49]: [RU 2001 3010, 2006 4705 n. II 79, 2007 2235 all. n. 2, 2008 1919, 2015 5019 n. I 3]
-[^50]: [RU 2001 3025]
-[^51]: Le mod. possono essere consultate alla RU 2018 3577.
+[^43]: Nuovo testo giusta il n. III dell’O del 22 set. 2023, con effetto dal 1° gen. 2024 (RU 2023 570).
+[^44]: RS 832.10
+[^45]: Nel tenore della RU 2004 4037.
+[^46]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/230 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^47]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch
+[^48]: Regolamento di esecuzione (UE) 2021/1281 della Commissione del 2 agosto 2021 recante modalità di applicazione del regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio per quanto riguarda la buona pratica di farmacovigilanza e il formato, il contenuto e la sintesi del fascicolo di riferimento del sistema di farmacovigilanza per i medicinali veterinari, versione della GU L 279 del 3.8.2021, pag. 15.
+[^49]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch
+[^50]: [RU 2001 3420; 2004 4037 n. I 3, 4057 all. 3 n. 1; 2005 2695 n. II 6; 2007 1961 all. 7 n. 2; 2008 4377 all. 5 n. 1; 2009 2643; 2010 1295, 4039; 2016 277 all. n. 1; 1171 n. I 4; 2017 2787 n. II]
+[^51]: [RU 2001 3010, 2006 4705 n. II 79, 2007 2235 all. n. 2, 2008 1919, 2015 5019 n. I 3]
+[^52]: [RU 2001 3025]
+[^53]: Le mod. possono essere consultate alla RU 2018 3577.
