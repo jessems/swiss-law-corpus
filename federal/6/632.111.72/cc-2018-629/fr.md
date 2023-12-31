@@ -4,8 +4,8 @@ sr: "632.111.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/629"
 title: "Loi fédérale du 15 décembre 2017 sur l'importation de produits agricoles transformés"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/629/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-629-20190101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/629/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-629-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale<br>sur l’importation de produits agricoles transformés
 
-du 15 décembre 2017 (Etat le 1<sup>er</sup> janvier 2019)
+du 15 décembre 2017 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -21,9 +21,9 @@ vu l’art. 133 de la Constitution[^1], <br>vu le message du Conseil fédéral d
 
 arrête:
 
-###### Art. 1 Droits de douane à l’importation
+###### Art. 1[^3] Droits de douane à l’importation
 
-Pour les produits agricoles transformés, le Conseil fédéral peut, après avoir entendu la commission d’experts douaniers instituée par lui, fixer les taux des droits de sorte à dégager un élément de protection industrielle et à majorer celui-ci d’éléments mobiles.
+Pour les produits agricoles transformés, le Conseil fédéral peut, après avoir entendu la Commission de la politique économique instituée par lui, fixer les taux des droits de sorte à dégager un élément de protection industrielle et à majorer celui-ci d’éléments mobiles.
 
 ###### Art. 2 Calcul des éléments mobiles
 
@@ -43,16 +43,17 @@ Le Conseil fédéral soumet à l’approbation de l’Assemblée fédérale son 
 
 ###### Art. 5 Abrogation d’un autre acte
 
-La loi fédérale du 13 décembre 1974 sur l’importation et l’exportation de produits agricoles transformés[^3] est abrogée.
+La loi fédérale du 13 décembre 1974 sur l’importation et l’exportation de produits agricoles transformés[^4] est abrogée.
 
 ###### Art. 6 Disposition transitoire
 
-Les demandes de contributions à l’exportation se fondant sur la loi fédérale du 13 décembre 1974 sur l’importation et l’exportation de produits agricoles transformés[^4] peuvent être déposées au plus tard le 28 février suivant l’entrée en vigueur de la présente loi.
+Les demandes de contributions à l’exportation se fondant sur la loi fédérale du 13 décembre 1974 sur l’importation et l’exportation de produits agricoles transformés[^5] peuvent être déposées au plus tard le 28 février suivant l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2019[^5]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2019[^6]
 
 [^1]: RS 101
 [^2]: FF 2017 4073
-[^3]: [RO 1976 927, 1995 4796, 2006 4097 ch. I 2]
+[^3]: Nouvelle teneur selon le ch. I 2 de l’O du 9 déc. 2022 portant adaptation de lois à la suite du réexamen de 2022 des commissions extraparlementaires, en vigueur depuis le 1er janv. 2024 (RO 2022 843).
 [^4]: [RO 1976 927, 1995 4796, 2006 4097 ch. I 2]
-[^5]: ACF du 21 sept. 2018 (RO 2018 3939)
+[^5]: [RO 1976 927, 1995 4796, 2006 4097 ch. I 2]
+[^6]: ACF du 21 sept. 2018 (RO 2018 3939)
