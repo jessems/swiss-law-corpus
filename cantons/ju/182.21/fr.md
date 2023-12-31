@@ -3,420 +3,260 @@ jurisdiction: "JU"
 number: "182.21"
 title: "Règlement du Tribunal de première instance"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/47083/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8853"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-182.21
+Règlement du Tribunal de première instance
 
-Règlement
-du Tribunal de première instance
 du 30 novembre 2000
 
 Le Tribunal de première instance,
-vu l’article 38 de la loi d’organisation judiciaire du 23 février 2000 (LOJ) 1),
+
+vu l’article 38 de la loi d’organisation judiciaire du 23 février 2000 (LOJ)[^1],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-Objet
-
-Article premier
-Le présent règlement traite de l’organisation et du
-fonctionnement du Tribunal de première instance.
-
-Terminologie
-
-Art. 2 Les termes désignant des personnes s’appliquent indifféremment aux
-femmes et aux hommes.
-SECTION 2 : Collège du Tribunal de première instance
-
-Composition
-
-Art. 34) 1 Le Collège du Tribunal de première instance (ci-après : "le Collège")
-est composé des juges permanents.
-2
-
-Les juges suppléants et les greffiers peuvent y être invités avec voix
-consultative.
-Séances
-
-Art. 4 Le Collège se réunit au moins deux fois par an, en principe en janvier
-et en juin, pour discuter du fonctionnement du Tribunal. En outre, il se réunit
-aussi souvent que les affaires l’exigent.
-
-Compétences
-
-Art. 5 1 Le Collège exerce les compétences suivantes :
-a)
-b)7)
-
-il désigne son président et son vice-président parmi les juges
-permanents qui lui sont attribués (art. 31 LOJ);
-il propose au Gouvernement, respectivement au chef du département
-concerné (art. 13 de l'ordonnance sur le personnel de l'Etat 9)), les
-nominations des greffiers et des autres collaborateurs du Tribunal de
-première instance (art. 55 LOJ);
-
-1
-
-182.21
-c) il règle la répartition générale des affaires entre les différents juges
-permanents à chaque début de législature ou lors de l'entrée en fonction
-d'un nouveau juge permanent (art. 33 LOJ);
-d) il règle la répartition générale des domaines d’activités attribués à chacun
-des greffiers et des autres collaborateurs du Tribunal de première
-instance;
-e) il règle l'organisation générale de la permanence du juge des mesures de
-contrainte la nuit, le samedi et les jours fériés;
-f) il délivre l’avis du Tribunal de première instance dans le cadre des
-consultations auxquelles procèdent les autorités du Canton, de la
-Confédération ou d’autres autorités, lorsqu’il est consulté;
-g) il règle toutes les affaires qui ne sont pas attribuées à un autre organe du
-Tribunal de première instance.4)
-2
-
-En outre, il exerce les autres compétences que la loi ou d'autres textes
-législatifs attribuent au Tribunal de première instance.
-Décisions
-
-Art. 6 1 Les décisions de la compétence du Collège sont prises à la majorité
-simple des membres présents lorsqu’un vote est tenu. Pour qu’une décision
-soit valable, il faut la présence d’au moins quatre juges.7)
-2 En cas d’égalité, le président départage.
-
-Elections et
-propositions de
-nominations
-
-Art. 7 1 Les élections et propositions de nominations n’ont lieu que si quatre
-juges au moins sont présents. Elles se font au bulletin secret lorsqu’il y a
-plusieurs candidats ou si un membre le demande. Le candidat qui a obtenu la
-majorité absolue des voix exprimées valablement est élu ou proposé. Les
-suffrages blancs ou nuls ne sont pas pris en considération pour la
-détermination de la majorité. Si aucun candidat n’a obtenu la majorité
-absolue, il est procédé à un second tour et le candidat obtenant le plus grand
-nombre de voix est élu ou proposé.7)
-2 Le sort départage en cas d’égalité de voix.
-
-SECTION 3 : Répartition des affaires entre les juges
-Répartition
-générale
-
-Art. 82) 1 La répartition générale des affaires entre les juges permanents est
-régulièrement définie par un tableau récapitulatif des affaires annexé 10).7)
-2
-
-Les juges suppléants traitent les affaires qui leur sont nominativement
-attribuées, conformément à l'article 11, alinéa 3, lettre c.
-
-2
-
-182.21
-
-3 En outre, chaque juge peut être appelé à fonctionner comme juge assesseur
-
-du Tribunal pénal.
-4
-
-Les juges permanents et les juges extraordinaires assurent, avec un
-collaborateur de la chancellerie, la permanence comme juge des mesures de
-contrainte la nuit, le samedi et les jours fériés.7)
-Répartition des
-affaires d’un
-domaine
-
-Art. 9 1 Lorsque plusieurs juges connaissent des affaires d’un même
-domaine civil, pénal ou administratif, ils les répartissent entre eux par
-pourcentage. En principe, les pourcentages correspondent à une ou des
-matières déterminées du domaine concerné. Dans la mesure où la répartition
-par matière ne correspond pas entièrement aux pourcentages fixés, les
-affaires sont attribuées, pour le surplus, alternativement à chaque juge chargé
-du domaine en question.
-
-Tableau nominal
-
-2
-
-Répartition
-subsidiaire
-
-Art. 10 1 Les juges permanents peuvent arrêter entre eux une autre
-répartition des affaires propres à équilibrer le volume de travail.4)
-
-Le Collège arrête, à chaque début de législature ou lors de l'entrée en
-fonction d'un nouveau juge permanent (art. 5, al. 1, lettre c), le tableau
-nominal des attributions de chaque juge permanent et en règle les détails. Ce
-tableau est transmis d'office à l'Ordre des avocats jurassiens, aux autorités
-judiciaires jurassiennes, ainsi qu'à chaque personne qui en fera la demande.4)
-
-2
-
-En cas de mésentente, le président du Tribunal de première instance
-tranche.
-SECTION 4 : Président du Tribunal de première instance
-Compétences
-
-Art. 114) 1 Le président et le vice-président du Tribunal de première instance
-sont nommés pour un an. Ils ne sont pas immédiatement rééligibles à la
-même fonction (art. 31, al. 2, LOJ)
-2 Le président du Tribunal de première instance a les compétences que lui
-
-attribue la législation.
-3 Il exerce les compétences suivantes :
-
-a) il représente le Tribunal de première instance;
-b) il convoque le Collège et le préside;
-
-3
-
-182.21
-
-c) il attribue des affaires déterminées aux juges suppléants, y compris avec
-comme fonction la présidence du Tribunal pénal (art. 36, al. 2, LOJ) et
-hormis la fonction de juge assesseur du Tribunal pénal pour laquelle le
-président du Tribunal pénal est compétent pour les désigner dans une
-affaire déterminée;
-d) il désigne les juges extraordinaires, en cas de nécessité (art. 35 LOJ);
-e) il désigne les greffiers extraordinaires, en cas de nécessité (art. 51, al. 3,
-LOJ);
-f) il désigne les juges et les collaborateurs de la chancellerie du Tribunal de
-première instance pour assurer la permanence comme juge des mesures
-de contrainte la nuit, le samedi et les jours fériés.
-SECTION 5 : Premier greffier et greffiers du Tribunal de première
-instance7)
-Attributions du
-premier greffier
-
-Art. 127) 1 Le premier greffier est chargé de la direction du personnel et des
-autres affaires administratives du Tribunal de première instance.
-2 Ses attributions sont notamment les suivantes :
-
-a) il réceptionne et tient la correspondance du Tribunal de première instance
-dans les affaires qui ne sont pas du ressort d’un juge ou du président;
-b) il met en circulation la documentation, y compris les décisions des
-juridictions supérieures;
-c) il assiste les juges dans la préparation de l’étude juridique des affaires; il
-tient les procès-verbaux des opérations juridiques qui se déroulent devant
-le Tribunal pénal et devant les juges et rédige les considérants des
-jugements des affaires auxquelles il a collaboré et qui lui ont été attribués,
-avec les autres greffiers;
-d) il prépare, à la demande du président, les décisions et les prises de
-position du Collège et du président; cette tâche peut toutefois être confiée
-à un juge lorsqu’elle entre dans son domaine de compétences;
-e) il prépare, avec le président, l’ordre du jour et les séances du Collège et
-tient le procès-verbal des séances avec les autres greffiers selon un
-tournus;
-f) il exerce la surveillance sur les avocats stagiaires et les notaires stagiaires
-du Tribunal de première instance;
-g) il traite toutes les questions relatives à la gestion du personnel du Tribunal
-de première instance;
-h) il organise la chancellerie du Tribunal de première instance;
-i) il délivre et vidime certains extraits de jugements et de procès-verbaux;
-j) il communique les jugements, les ordonnances et tous autres actes
-judiciaires aux autorités compétentes dans les cas prévus par la loi;
-k) il veille à la bonne tenue de la comptabilité et de la caisse du Tribunal de
-première instance;
-
-4
-
-182.21
-l) il veille au bon fonctionnement de l’informatique;
-m) il surveille l'application des registres des affaires traitées par le Tribunal de
-première instance selon le programme Tribuna et est en charge de la
-responsabilité de l'établissement des statistiques annuelles conformément
-aux exigences du Tribunal cantonal;
-n) il prend soin des archives du Tribunal de première instance.
-Attributions des
-greffiers du
-Tribunal de
-première
-instance
-
-Art. 12a8) 1 Les attributions sont notamment les suivantes :
-a) ils tiennent les procès-verbaux des séances du Collège avec le premier
-greffier selon un tournus;
-b) ils assistent les juges dans la préparation de l’étude juridique des affaires;
-c) ils tiennent les procès-verbaux des opérations juridiques qui se déroulent
-devant le Tribunal pénal et devant les juges et rédigent les considérants
-des jugements des affaires auxquelles ils ont collaboré et qui leur ont été
-attribués.
-2 Les greffiers se suppléent l’un l’autre.
-3 Ils proposent au Collège une répartition de leurs domaines de compétences
-
-(art. 5, al. 1, lettre d).
-Délégations de
-compétences
-
-Art. 137) Les greffiers peuvent déléguer les attributions qui sont les leurs
-selon les articles 12 et 12a à un collaborateur, avec l’accord du Collège ou
-des juges concernés. Dans ce cas, ils exercent la surveillance nécessaire
-quant à l’exécution de ces délégations.
-SECTION 6 : Greffier du Conseil de prud’hommes
-
-Désignation
-
-Art. 14 Le greffier du Conseil de prud’hommes est désigné par le Collège
-(art. 5, al. 1, lettre d).
-
-Attributions
-
-Art. 154) Le greffier du Conseil de prud’hommes donne des renseignements
-aux personnes qui les lui demandent sur toute question de la compétence du
-Conseil de prud’hommes (art. 12 de la loi instituant le Conseil de
-prud'hommes3)).
-Art. 165)
-
-5
-
-182.21
-
-SECTION 7 : Chancellerie
-Composition
-
-Art. 177) 1 La chancellerie du Tribunal de première instance est composée de
-l’ensemble des collaborateurs et des apprentis et personnes en formation du
-Tribunal de première instance.
-2 La chancellerie est administrée par le premier greffier.
-
-Organisation
-
-Art. 184) Le personnel est organisé de manière à être au service de
-l’ensemble des juges du Tribunal de première instance.
-
-Attributions
-
-Art. 19 1 Les collaborateurs exercent les tâches qui leur sont confiées par les
-juges et les greffiers dont ils dépendent.
-2 Chaque collaborateur peut être appelé à tenir le procès-verbal d’audience, à
-
-l'exception des collaborateurs exclusivement en charge de la comptabilité.7)
-3 Les collaborateurs se suppléent les uns les autres.
-
-Art. 205)
-SECTION 8 : Traitement des affaires
-Principes
-
-Art. 214) 1 En règle générale, les juges permanents instruisent et jugent les
-affaires qui sont de leur ressort.
-2 Les juges permanents se suppléent les uns les autres dans la mesure du
-
-besoin.
-3 Les juges suppléants instruisent et jugent les affaires déterminées qui leur
-
-ont été attribuées.
-4 Le premier greffier et les greffiers peuvent être chargés
-
-de collaborer au
-
-traitement des affaires.7)
-
-6
-
-182.21
-
-Mesures en cas
-de surcharge
-
-Art. 22 1 Lorsqu’un juge permanent est surchargé, le Collège peut décider,
-pour certaines catégories d’affaires, d’en confier le traitement à un autre juge
-permanent que le titulaire. Le président du Tribunal de première instance peut
-également décider, pour des affaires déterminées, d'en confier le traitement à
-un juge suppléant (art. 11, al. 3, lettre c), voire à un juge extraordinaire (art.
-11, al. 3, lettre d).4)
-2 Le Collège prend les autres mesures d’organisation qui s’imposent et fait, au
-
-besoin, les propositions utiles aux instances compétentes.
-Liquidation des
-affaires pendant
-les vacances
-
-Art. 23 Le Collège ou son président prend les mesures nécessaires pour que
-les affaires urgentes soient réglées pendant les périodes de vacances.
-
-Contrôle de la
-liquidation des
-affaires
-
-Art. 24 1 Le Collège contrôle régulièrement la liquidation des affaires de
-chacun des juges.
-2 A l’occasion des deux séances ordinaires du Collège, les juges signalent les
-
-affaires pendantes depuis plus d’un an et indiquent les raisons pour lesquelles
-elles n’ont pas été liquidées. Au besoin, les mesures nécessaires sont prises
-en vue de la liquidation.
-3 Les juges transmettent au président du Tribunal de première instance pour
-
-fin janvier de chaque année leurs observations et leurs statistiques en vue de
-l’établissement du rapport annuel du Tribunal de première instance à
-l’intention du Tribunal cantonal. Ils signalent en outre les cas pendants depuis
-plus d’un an et indiquent les raisons pour lesquelles ces affaires n’ont pas été
-liquidées.
-4 Le premier greffier informe le Collège des problèmes éventuels relatifs au
-
-fonctionnement du Tribunal de première instance, à la gestion du personnel et
-au traitement des affaires qui lui sont confiées et propose les mesures pour y
-remédier.7)
-5
-
-Le Tribunal de première instance informe le Tribunal cantonal des
-problèmes de fonctionnement et des mesures prises ou à prendre pour y
-remédier.
-Rapport annuel
-
-Art. 25 Le Tribunal de première instance remet un rapport annuel d’activité
-au Tribunal cantonal pour le 15 février de l’année suivante.
-
-7
-
-182.21
-
-SECTION 9 : Dispositions particulières
-Informations au
-public
-
-Art. 264) Le Tribunal de première instance informe le public conformément au
-règlement du Tribunal cantonal sur la diffusion de l'information par les
-autorités judiciaires6).
-
-Approbation
-
-Art. 27 Le présent règlement est soumis à l’approbation du Tribunal cantonal.
-
-Entrée en
-vigueur
-
-Art. 28 Le présent règlement entre en vigueur le 1er janvier 2001.
+# SECTION 1 : Dispositions générales
+
+###### Article premier Objet
+
+Le présent règlement traite de l’organisation et du fonctionnement du Tribunal de première instance.
+
+###### Art. 2 Terminologie
+
+Les termes désignant des personnes s’appliquent indifféremment aux femmes et aux hommes.
+
+# SECTION 2 : Collège du Tribunal de première instance
+
+###### Art. 3[^2] Composition
+
+<sup>1</sup> Le Collège du Tribunal de première instance (ci-après : "le Collège") est composé des juges permanents.
+
+<sup>2</sup> Les juges suppléants et les greffiers peuvent y être invités avec voix consultative.
+
+###### Art. 4 Séances
+
+Le Collège se réunit au moins deux fois par an, en principe en janvier et en juin, pour discuter du fonctionnement du Tribunal. En outre, il se réunit aussi souvent que les affaires l’exigent.
+
+###### Art. 5 Compétences
+
+<sup>1</sup> Le Collège exerce les compétences suivantes :
+
+- a) il désigne son président et son vice-président parmi les juges permanents qui lui sont attribués (art. 31 LOJ);
+
+b)[^3] il propose au Gouvernement, respectivement au chef du département concerné (art. 13 de l'ordonnance sur le personnel de l'Etat[^4]), les nominations des greffiers et des autres collaborateurs du Tribunal de première instance (art. 55 LOJ);
+
+- c) il règle la répartition générale des affaires entre les différents juges permanents à chaque début de législature ou lors de l'entrée en fonction d'un nouveau juge permanent (art. 33 LOJ);
+- d) il règle la répartition générale des domaines d’activités attribués à chacun des greffiers et des autres collaborateurs du Tribunal de première instance;
+- e) il règle l'organisation générale de la permanence du juge des mesures de contrainte la nuit, le samedi et les jours fériés;
+- f) il délivre l’avis du Tribunal de première instance dans le cadre des consultations auxquelles procèdent les autorités du Canton, de la Confédération ou d’autres autorités, lorsqu’il est consulté;
+- g) il règle toutes les affaires qui ne sont pas attribuées à un autre organe du Tribunal de première instance.[^2]
+
+<sup>2</sup> En outre, il exerce les autres compétences que la loi ou d'autres textes législatifs attribuent au Tribunal de première instance.
+
+###### Art. 6 Décisions
+
+<sup>1</sup> Les décisions de la compétence du Collège sont prises à la majorité simple des membres présents lorsqu’un vote est tenu. Pour qu’une décision soit valable, il faut la présence d’au moins quatre juges.[^3]
+
+<sup>2</sup> En cas d’égalité, le président départage.
+
+###### Art. 7 Elections et propositions de nominations
+
+<sup>1</sup> Les élections et propositions de nominations n’ont lieu que si quatre juges au moins sont présents. Elles se font au bulletin secret lorsqu’il y a plusieurs candidats ou si un membre le demande. Le candidat qui a obtenu la majorité absolue des voix exprimées valablement est élu ou proposé. Les suffrages blancs ou nuls ne sont pas pris en considération pour la détermination de la majorité. Si aucun candidat n’a obtenu la majorité absolue, il est procédé à un second tour et le candidat obtenant le plus grand nombre de voix est élu ou proposé.[^3]
+
+<sup>2</sup> Le sort départage en cas d’égalité de voix.
+
+# SECTION 3 : Répartition des affaires entre les juges
+
+###### Art. 8[^5] Répartition générale
+
+<sup>1</sup> La répartition générale des affaires entre les juges permanents est régulièrement définie par un tableau récapitulatif des affaires annexé[^6].[^3]
+
+<sup>2</sup> Les juges suppléants traitent les affaires qui leur sont nominativement attribuées, conformément à l'article 11, alinéa 3, lettre c.
+
+<sup>3</sup> En outre, chaque juge peut être appelé à fonctionner comme juge assesseur du Tribunal pénal.
+
+<sup>4</sup> Les juges permanents et les juges extraordinaires assurent, avec un collaborateur de la chancellerie, la permanence comme juge des mesures de contrainte la nuit, le samedi et les jours fériés.[^3]
+
+###### Art. 9 Répartition des affaires d’un domaine
+
+<sup>1</sup> Lorsque plusieurs juges connaissent des affaires d’un même domaine civil, pénal ou administratif, ils les répartissent entre eux par pourcentage. En principe, les pourcentages correspondent à une ou des matières déterminées du domaine concerné. Dans la mesure où la répartition par matière ne correspond pas entièrement aux pourcentages fixés, les affaires sont attribuées, pour le surplus, alternativement à chaque juge chargé du domaine en question.
+
+*Tableau nominal*
+
+<sup>2</sup> Le Collège arrête, à chaque début de législature ou lors de l'entrée en fonction d'un nouveau juge permanent (art. 5, al. 1, lettre c), le tableau nominal des attributions de chaque juge permanent et en règle les détails. Ce tableau est transmis d'office à l'Ordre des avocats jurassiens, aux autorités judiciaires jurassiennes, ainsi qu'à chaque personne qui en fera la demande.[^2]
+
+###### Art. 10 Répartition subsidiaire
+
+<sup>1</sup> Les juges permanents peuvent arrêter entre eux une autre répartition des affaires propres à équilibrer le volume de travail.[^2]
+
+<sup>2</sup> En cas de mésentente, le président du Tribunal de première instance tranche.
+
+# SECTION 4 : Président du Tribunal de première instance
+
+###### Art. 11[^2] Compétences
+
+<sup>1</sup> Le président et le vice-président du Tribunal de première instance sont nommés pour un an. Ils sont librement rééligibles (art. 31, al. 2, LOJ).[^7]
+
+<sup>2</sup> Le président du Tribunal de première instance a les compétences que lui attribue la législation.
+
+<sup>3</sup> Il exerce les compétences suivantes :
+
+- a) il représente le Tribunal de première instance;
+- b) il convoque le Collège et le préside;
+- c) il attribue des affaires déterminées aux juges suppléants, y compris avec comme fonction la présidence du Tribunal pénal (art. 36, al. 2, LOJ) et hormis la fonction de juge assesseur du Tribunal pénal pour laquelle le président du Tribunal pénal est compétent pour les désigner dans une affaire déterminée;
+- d) il désigne les juges extraordinaires, en cas de nécessité (art. 35 LOJ);
+- e) il désigne les greffiers extraordinaires, en cas de nécessité (art. 51, al. 3, LOJ);
+- f) il désigne les juges et les collaborateurs de la chancellerie du Tribunal de première instance pour assurer la permanence comme juge des mesures de contrainte la nuit, le samedi et les jours fériés.
+
+# SECTION 5 : Premier greffier et greffiers du Tribunal de première instance[^3]
+
+###### Art. 12[^3] Attributions du premier greffier
+
+<sup>1</sup> Le premier greffier est chargé de la direction du personnel et des autres affaires administratives du Tribunal de première instance.
+
+<sup>2</sup> Ses attributions sont notamment les suivantes :
+
+- a) il réceptionne et tient la correspondance du Tribunal de première instance dans les affaires qui ne sont pas du ressort d’un juge ou du président;
+- b) il met en circulation la documentation, y compris les décisions des juridictions supérieures;
+- c) il assiste les juges dans la préparation de l’étude juridique des affaires; il tient les procès-verbaux des opérations juridiques qui se déroulent devant le Tribunal pénal et devant les juges et rédige les considérants des jugements des affaires auxquelles il a collaboré et qui lui ont été attribués, avec les autres greffiers;
+- d) il prépare, à la demande du président, les décisions et les prises de position du Collège et du président; cette tâche peut toutefois être confiée à un juge lorsqu’elle entre dans son domaine de compétences;
+- e) il prépare, avec le président, l’ordre du jour et les séances du Collège et tient le procès-verbal des séances avec les autres greffiers selon un tournus;
+- f) il exerce la surveillance sur les avocats stagiaires et les notaires stagiaires du Tribunal de première instance;
+- g) il traite toutes les questions relatives à la gestion du personnel du Tribunal de première instance;
+- h) il organise la chancellerie du Tribunal de première instance;
+- i) il délivre et vidime certains extraits de jugements et de procès-verbaux;
+- j) il communique les jugements, les ordonnances et tous autres actes judiciaires aux autorités compétentes dans les cas prévus par la loi;
+- k) il veille à la bonne tenue de la comptabilité et de la caisse du Tribunal de première instance;
+- l) il veille au bon fonctionnement de l’informatique;
+- m) il surveille l'application des registres des affaires traitées par le Tribunal de première instance selon le programme Tribuna et est en charge de la responsabilité de l'établissement des statistiques annuelles conformément aux exigences du Tribunal cantonal;
+- n) il prend soin des archives du Tribunal de première instance.
+
+###### Art. 12a[^8] Attributions des greffiers du Tribunal de première instance
+
+<sup>1</sup> Les attributions sont notamment les suivantes :
+
+- a) ils tiennent les procès-verbaux des séances du Collège avec le premier greffier selon un tournus;
+- b) ils assistent les juges dans la préparation de l’étude juridique des affaires;
+- c) ils tiennent les procès-verbaux des opérations juridiques qui se déroulent devant le Tribunal pénal et devant les juges et rédigent les considérants des jugements des affaires auxquelles ils ont collaboré et qui leur ont été attribués.
+
+<sup>2</sup> Les greffiers se suppléent l’un l’autre.
+
+<sup>3</sup> Ils proposent au Collège une répartition de leurs domaines de compétences (art. 5, al. 1, lettre d).
+
+###### Art. 13[^3] Délégations de compétences
+
+Les greffiers peuvent déléguer les attributions qui sont les leurs selon les articles 12 et 12a à un collaborateur, avec l’accord du Collège ou des juges concernés. Dans ce cas, ils exercent la surveillance nécessaire quant à l’exécution de ces délégations.
+
+# SECTION 6 : Greffier du Conseil de prud’hommes
+
+###### Art. 14 Désignation
+
+Le greffier du Conseil de prud’hommes est désigné par le Collège (art. 5, al. 1, lettre d).
+
+###### Art. 15[^2] Attributions
+
+Le greffier du Conseil de prud’hommes donne des renseignements aux personnes qui les lui demandent sur toute question de la compétence du Conseil de prud’hommes (art. 12 de la loi instituant le Conseil de prud'hommes[^9]).
+
+###### Art. 16[^10]
+
+# SECTION 7 : Chancellerie
+
+###### Art. 17[^3] Composition
+
+<sup>1</sup> La chancellerie du Tribunal de première instance est composée de l’ensemble des collaborateurs et des apprentis et personnes en formation du Tribunal de première instance.
+
+<sup>2</sup> La chancellerie est administrée par le premier greffier.
+
+###### Art. 18[^2] Organisation
+
+Le personnel est organisé de manière à être au service de l’ensemble des juges du Tribunal de première instance.
+
+###### Art. 19 Attributions
+
+<sup>1</sup> Les collaborateurs exercent les tâches qui leur sont confiées par les juges et les greffiers dont ils dépendent.
+
+<sup>2</sup> Chaque collaborateur peut être appelé à tenir le procès-verbal d’audience, à l'exception des collaborateurs exclusivement en charge de la comptabilité.[^3]
+
+<sup>3</sup> Les collaborateurs se suppléent les uns les autres.
+
+###### Art. 20[^10]
+
+# SECTION 8 : Traitement des affaires
+
+###### Art. 21[^2] Principes
+
+<sup>1</sup> En règle générale, les juges permanents instruisent et jugent les affaires qui sont de leur ressort.
+
+<sup>2</sup> Les juges permanents se suppléent les uns les autres dans la mesure du besoin.
+
+<sup>3</sup> Les juges suppléants instruisent et jugent les affaires déterminées qui leur ont été attribuées.
+
+<sup>4</sup> Le premier greffier et les greffiers peuvent être chargés de collaborer au traitement des affaires.[^3]
+
+###### Art. 22 Mesures en cas de surcharge
+
+<sup>1</sup> Lorsqu’un juge permanent est surchargé, le Collège peut décider, pour certaines catégories d’affaires, d’en confier le traitement à un autre juge permanent que le titulaire. Le président du Tribunal de première instance peut également décider, pour des affaires déterminées, d'en confier le traitement à un juge suppléant (art. 11, al. 3, lettre c), voire à un juge extraordinaire (art. 11, al. 3, lettre d).[^2]
+
+<sup>2</sup> Le Collège prend les autres mesures d’organisation qui s’imposent et fait, au besoin, les propositions utiles aux instances compétentes.
+
+###### Art. 23 Liquidation des affaires pendant les vacances
+
+Le Collège ou son président prend les mesures nécessaires pour que les affaires urgentes soient réglées pendant les périodes de vacances.
+
+###### Art. 24 Contrôle de la liquidation des affaires
+
+<sup>1</sup> Le Collège contrôle régulièrement la liquidation des affaires de chacun des juges.
+
+<sup>2</sup> A l’occasion des deux séances ordinaires du Collège, les juges signalent les affaires pendantes depuis plus d’un an et indiquent les raisons pour lesquelles elles n’ont pas été liquidées. Au besoin, les mesures nécessaires sont prises en vue de la liquidation.
+
+<sup>3</sup> Les juges transmettent au président du Tribunal de première instance pour fin janvier de chaque année leurs observations et leurs statistiques en vue de l’établissement du rapport annuel du Tribunal de première instance à l’intention du Tribunal cantonal. Ils signalent en outre les cas pendants depuis plus d’un an et indiquent les raisons pour lesquelles ces affaires n’ont pas été liquidées.
+
+<sup>4</sup> Le premier greffier informe le Collège des problèmes éventuels relatifs au fonctionnement du Tribunal de première instance, à la gestion du personnel et au traitement des affaires qui lui sont confiées et propose les mesures pour y remédier.[^3]
+
+<sup>5</sup> Le Tribunal de première instance informe le Tribunal cantonal des problèmes de fonctionnement et des mesures prises ou à prendre pour y remédier.
+
+###### Art. 25 Rapport annuel
+
+Le Tribunal de première instance remet un rapport annuel d’activité au Tribunal cantonal pour le 15 février de l’année suivante.
+
+# SECTION 9 : Dispositions particulières
+
+###### Art. 26[^2] Informations au public
+
+Le Tribunal de première instance informe le public conformément au règlement du Tribunal cantonal sur la diffusion de l'information par les autorités judiciaires[^11].
+
+###### Art. 27 Approbation
+
+Le présent règlement est soumis à l’approbation du Tribunal cantonal.
+
+###### Art. 28 Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1er janvier 2001.
+
 Porrentruy, le 30 novembre 2000
-AU NOM DU TRIBUNAL
-DE PREMIERE INSTANCE
-Le président désigné : Pierre Lachat
-La greffière désignée : Madeleine Poli
+
+AU NOM DU TRIBUNAL DE PREMIERE INSTANCE Le président désigné : Pierre Lachat La greffière désignée : Madeleine Poli
 
 Approuvé par le Tribunal cantonal le 19 décembre 2000
-La modification du 10 octobre 2001 a été approuvée par le Tribunal cantonal le 18
-octobre 2001.
-La modification du 28 octobre 2010 a été approuvée par le Tribunal cantonal le
-21 décembre 2010.
-La modification du 13 avril 2016 a été approuvée par le Tribunal cantonal le 29 juin
-2016.
 
-1)
+La modification du 10 octobre 2001 a été approuvée par le Tribunal cantonal le 18 octobre 2001.
 
-RSJU 181.1
-Nouvelle teneur selon le règlement du 10 octobre 2001
-3) RSJU 182.34
-4) Nouvelle teneur selon le ch. I du règlement du 28 octobre 2010, en vigueur depuis le
-1er janvier 2011
-5) Abrogé par le ch. I du règlement du 28 octobre 2010, en vigueur depuis le 1 er janvier 2011
-6) RSJU 170.801.1
-7) Nouvelle teneur selon le ch. I du règlement du 13 avril 2016, en vigueur depuis le 1 er mars
-2016
-8) Introduit par le ch. I du règlement du 13 avril 2016, en vigueur depuis le 1 er mars 2016
-9) RSJU 173.111
-10) Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-peut être consultée auprès du greffe du Tribunal de première instance
-2)
+La modification du 28 octobre 2010 a été approuvée par le Tribunal cantonal le 21 décembre 2010.
 
-8
+La modification du 13 avril 2016 a été approuvée par le Tribunal cantonal le 29 juin 2016.
+
+[^1]: RSJU 181.1
+[^2]: Nouvelle teneur selon le ch. I du règlement du 28 octobre 2010, en vigueur depuis le 1er janvier 2011
+[^3]: Nouvelle teneur selon le ch. I du règlement du 13 avril 2016, en vigueur depuis le 1er mars 2016
+[^4]: RSJU 173.111
+[^5]: Nouvelle teneur selon le règlement du 10 octobre 2001
+[^6]: Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle peut être consultée auprès du greffe du Tribunal de première instance
+[^7]: Nouvelle teneur selon le ch. I du règlement du 28 mars 2024, en vigueur depuis le 1er janvier 2024
+[^8]: Introduit par le ch. I du règlement du 13 avril 2016, en vigueur depuis le 1er mars 2016
+[^9]: RSJU 182.34
+[^10]: Abrogé par le ch. I du règlement du 28 octobre 2010, en vigueur depuis le 1er janvier 2011
+[^11]: RSJU 170.801.1
