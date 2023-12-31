@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231381/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/236234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2023 (Future)
-Document généré le : 14.07.2023
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 27.02.2024
 
 LOI
 sur la santé publique
@@ -1175,7 +1175,7 @@ Art. 23c
 
 Art. 23d
 
-Mesures de contrainte 13, 30
+Mesures de contrainte 13, 30, 37
 
 1 Par principe, toute mesure de contrainte à l'égard des patients est interdite.
 2 Dans la mesure où le droit fédéral n'est pas applicable, les dispositions du Code civil relatives aux
@@ -1185,8 +1185,20 @@ de contrainte à l'égard des patients et résidents, ainsi que des personnes qu
 établissement pénitentiaire à condition que celui-ci dispose de locaux adaptés et qu'une surveillance
 médicale soit assurée.
 3…
+4 Sont réservés les articles 6g à 6i de la loi du 10 février 2004 sur les mesures d'aide et d'intégration
+
+pour les personnes handicapées.
 
 [G] Code civil suisse du 10 décembre 1907, RS 210
+
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+32 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
+37 Modifié par la loi du 21.11.2023 entrée en vigueur le 01.01.2024
+13
+30
+
+16
 
 Art. 23e
 
@@ -1196,16 +1208,6 @@ Procédure en cas de contestation 13, 30, 31
 
 Commission d'examen des plaintes contre la mesure limitant la liberté de mouvement, conformément à
 l'article 15d.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-32 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
-31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
-13
-30
-
-16
-
 2 Lorsque la mesure concerne une personne incapable de discernement en EMS ou divisions C
 
 d'hôpitaux, les personnes indiquées à l'alinéa précédent doivent s'adresser à l'autorité de protection de
@@ -1262,18 +1264,19 @@ c.
 
 la protection des données relatives aux sujets de recherche est garantie ;
 
+Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+31 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.01.2015
+26 Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
+13
+30
+
+17
+
 d.
 
 la recherche a obtenu l'avis favorable de la ou des commissions d'éthique de la recherche
 compétentes ;
-
-13
-26
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 01.09.2002
-Modifié par la loi du 17.03.2009 entrée en vigueur le 01.06.2009
-
-17
 
 e.
 
