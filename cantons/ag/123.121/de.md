@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "123.121"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/123.121/versions/2916/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/123.121/versions/3363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/64"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Bundesgesetz über die Ausweise für Schweizer Staats
 
 (VV Ausweisgesetz)
 
-Vom 18.12.2002 (Stand 01.01.2021)
+Vom 18.12.2002 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2a \*
 
-<sup>1</sup> Die antragstellende Person kann bei der persönlichen Vorsprache eine digitale Fotografie mitbringen, welche den bundesrechtlichen Anforderungen entspricht.
+<sup>1</sup> Die antragstellende Person kann eine digitale Fotografie beibringen, die den bundesrechtlichen Anforderungen entspricht. \*
 
 ###### § 3 \*
 
@@ -80,6 +80,7 @@ Pfirter
 | 21.12.2011 | 01.03.2012 | Ingress | geändert | 2012/1-08 |
 | 21.12.2011 | 01.03.2012 | § 3a Abs. 1 | geändert | 2012/1-08 |
 | 23.09.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | 2020/15-12 |
+| 27.09.2023 | 01.01.2024 | § 2a Abs. 1 | geändert | 2023/10-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -91,6 +92,7 @@ Pfirter
 | § 1 Abs. 1 | 23.09.2020 | 01.01.2021 | geändert | 2020/15-12 |
 | § 2 | 16.12.2009 | 01.03.2010 | totalrevidiert | 2010 S. 24 |
 | § 2a | 16.12.2009 | 01.03.2010 | eingefügt | 2010 S. 24 |
+| § 2a Abs. 1 | 27.09.2023 | 01.01.2024 | geändert | 2023/10-10 |
 | § 3 | 16.12.2009 | 01.03.2010 | totalrevidiert | 2010 S. 24 |
 | § 3a | 16.12.2009 | 01.03.2010 | eingefügt | 2010 S. 24 |
 | § 3a Abs. 1 | 21.12.2011 | 01.03.2012 | geändert | 2012/1-08 |
