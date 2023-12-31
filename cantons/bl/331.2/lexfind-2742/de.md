@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.2"
 title: "Dekret über den Steuerfuss"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224354/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2742"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über den Steuerfuss (Steuerfussdekret BL)
-Vom 16. Dezember 2021 (Stand 1. Januar 2023)
+Vom 16. Dezember 2021 (Stand 1. Januar 2024)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 19bis Abs. 1 des Gesetzes vom 7. Februar 19741) über die Staatsund Gemeindesteuern (Steuergesetz),
 beschliesst:
@@ -95,6 +95,11 @@ Steuerfuss 2023
 1
 Der kantonale Einkommenssteuerfuss für das Steuerjahr 2023 beträgt 100 %
 der normalen Staatsteuer vom Einkommen der natürlichen Personen.
+§ 16 *
+Steuerfuss 2024
+1
+Der kantonale Einkommenssteuerfuss für das Steuerjahr 2024 beträgt 100 %
+der normalen Staatssteuer vom Einkommen der natürlichen Personen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -104,8 +109,8 @@ GS 2022.001
 
 3
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -144,6 +149,26 @@ Anhang 1
 Inhalt geändert
 
 GS 2022.116
+
+14.12.2023
+
+01.01.2024
+
+§ 16
+
+eingefügt
+
+GS 2023.100
+
+14.12.2023
+
+01.01.2024
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -156,7 +181,7 @@ GS 2022.001
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -184,6 +209,16 @@ eingefügt
 
 GS 2022.116
 
+§ 16
+
+14.12.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.100
+
 Anhang 1
 
 15.12.2022
@@ -193,6 +228,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2022.116
+
+Anhang 1
+
+14.12.2023
+
+01.01.2024
+
+Inhalt geändert
+
+GS 2023.100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -220,16 +265,26 @@ In Kraft seit
 
 01.01.2022
 
-> Übersicht Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
-weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
-den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+> Startseite Gesetzessammlungen des Kantons Basel-Landschaft
+Hinweise:
+- Die Links in der Spalte «Datum» führen zum jeweiligen Landratsprotokoll der 2. Lesung.
+- Die Links unter «GS-Nr.» und «In Kraft seit» führen zu den entsprechenden Dokumenten in der chronologischen und in der systematischen Gesetzessammlung.
+- Die Links unter «Dazugehörige Landratsvorlage/Bemerkungen» führen zu den Landratsvorlagen (mit der Übersicht zu den Dokumenten und Beschlüssen) und allfälligen
+weiteren Informationen (z. B. Abstimmungsresultate).
+- Weitere Informationen zum Landrat finden sich unter «Landrat / Parlament».
+- Weitere Informationen zu den Gesetzessammlungen finden sich unter «Gesetzessammlung».
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
+
+14.12.2023
+
+2023.100
+
+01.01.2024 2023/397, AFP 2024–2027
 
 15.12.2022
 
@@ -286,6 +341,10 @@ Vorgängerversionen
 
 01.01.2014 2013/250, Jahresplanung 2014
 
+1/2
+
+Vademecum SGS 331.2
+
 13.12.2012
 
 37.1254
@@ -316,4 +375,4 @@ Vorgängerversionen
 
 01.01.2009 2008/199, Budget 2009
 
-1/1
+2/2
