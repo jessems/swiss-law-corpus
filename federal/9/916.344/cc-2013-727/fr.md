@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/727"
 title: "Ordonnance du 23 octobre 2013 sur les effectifs maximums dans la production de viande et d'ufs (Ordonnance sur les effectifs maximums, OEM)"
 short: "OEM"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-727-20160101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-727-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les effectifs maximums dans la production de viande<br>et d’
 
 (Ordonnance sur les effectifs maximums, OEM)
 
-du 23 octobre 2013 (Etat le 1<sup>er</sup> janvier 2016)
+du 23 octobre 2013 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -68,17 +68,17 @@ Ne sont pas pris en compte dans le calcul de l’effectif total autorisé au sen
 - a. les porcs destinés au renouvellement de leurs propres effectifs, jusqu’à une proportion d’un tiers de l’effectif de truies d’élevage, mais au plus 80 animaux;
 - b. les porcelets jusqu’à 35 kg que l’exploitation produit elle-même.
 
-###### Art. 4 Communautés d’exploitation et communautés partielles d’exploitation
+###### Art. 4[^3] Communautés d’exploitation et communautés partielles d’exploitation
 
-Pour les communautés d’exploitation et les communautés partielles d’exploitation, les effectifs autorisés en vertu des art. 2 et 3 s’appliquent à chaque exploitation membre de la communauté.
+Pour les communautés d’exploitation et les communautés partielles d’exploitation, les effectifs maximums et l’effectif total autorisé sont calculées en multipliant les chiffres indiqués aux art. 2 et 3 par le nombre d’exploitations membres de la communauté.
 
 # Section 3 Exploitations fournissant les prestations écologiques requises sans livrer de l’engrais de ferme à des tiers
 
-###### Art. 5 Effectifs autorisés
+###### Art. 5[^4] Effectifs autorisés
 
-<sup>1</sup> Sur demande, l’OFAG autorise des effectifs plus élevés que ceux qui sont prévus à l’art. 2 pour les exploitations qui fournissent les prestations écologiques requises sans livrer de l’engrais de ferme.
+<sup>1</sup> Sur demande, l’Office fédéral de l’agriculture (OFAG) autorise des effectifs plus élevés que ceux qui sont prévus à l’art. 2 pour les exploitations qui fournissent les prestations écologiques requises sans livrer de l’engrais de ferme.
 
-<sup>2</sup> Il autorise les effectifs maximums qui permettent à l’exploitation de respecter les exigences de l’annexe 1, ch. 2.1.4 et 2.1.5, de l’ordonnance du 23 octobre 2013 sur les paiements directs[^3] en matière de bilan de phosphore, compte tenu des engrais de ferme produits.
+<sup>2</sup> Il autorise les effectifs maximums qui permettent à l’exploitation de respecter les exigences de l’annexe 1, ch. 2.1.5, de l’ordonnance du 23 octobre 2013 sur les paiements directs[^5] en matière de bilan de phosphore, compte tenu des engrais de ferme produits.
 
 ###### Art. 6 Demande
 
@@ -177,7 +177,7 @@ Un retrait de l’autorisation est possible en tout temps si les prescriptions e
 
 ###### Art. 18
 
-<sup>1</sup> Les exploitations qui ont reçu en 1994 des contributions en vertu de l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitation<sup>[^4]</sup> n’ont le droit, durant 20 ans après la réduction des effectifs ou la cessation de leur activité, de les accroître à nouveau ou de reprendre la production qu’avec l’autorisation de l’OFAG.
+<sup>1</sup> Les exploitations qui ont reçu en 1994 des contributions en vertu de l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitation<sup>[^6]</sup> n’ont le droit, durant 20 ans après la réduction des effectifs ou la cessation de leur activité, de les accroître à nouveau ou de reprendre la production qu’avec l’autorisation de l’OFAG.
 
 <sup>2</sup> L’OFAG peut autoriser une exploitation à accroître à nouveau ses effectifs ou à reprendre sa production dès que le montant versé à l’époque a été proportionnellement remboursé. En outre, une remise de 5 % par an est accordée à compter de la date du versement.
 
@@ -215,9 +215,9 @@ Un retrait de l’autorisation est possible en tout temps si les prescriptions e
 
 # Section 7 Autorisation de construction et de transformation de bâtiments
 
-###### Art. 21
+###### Art. 21[^7]
 
-Les autorités cantonales compétentes autorisent la construction et la transformation de bâtiments pour les effectifs visés aux art. 2 et 3, à moins que l’OFAG n’ait préalablement autorisé un effectif plus élevé en vertu des art. 5, 10 ou 12.
+Les autorités cantonales compétentes ne peuvent autoriser la construction et la transformation de bâtiments pour des effectifs excédant ceux visés aux art. 2 et 3 ou, dans le cas des communautés d’exploitation ou des communautés partielles d’exploitation, ceux visés à l’art. 4 que dans la limite des effectifs supérieurs préalablement approuvés par l’OFAG en vertu des art. 5, 10 ou 12.
 
 # Section 8 Dispositions finales
 
@@ -229,11 +229,11 @@ Les autorités cantonales compétentes autorisent la construction et la transfor
 
 ###### Art. 23 Abrogation du droit en vigueur
 
-L’ordonnance du 26 novembre 2003 sur les effectifs maximums[^5] est abrogée.
+L’ordonnance du 26 novembre 2003 sur les effectifs maximums[^8] est abrogée.
 
 ###### Art. 24 Dispositions transitoires
 
-<sup>1</sup> Les autorisations d’exception accordées aux exploitations qui, en vertu de l’ordonnance du 26 novembre 2003 sur les effectifs maximums[^6], peuvent détenir des effectifs supérieurs à ceux visés à l’art. 2, du fait que celles-ci utilisent des sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas, restent valables jusqu’à leur échéance.
+<sup>1</sup> Les autorisations d’exception accordées aux exploitations qui, en vertu de l’ordonnance du 26 novembre 2003 sur les effectifs maximums[^9], peuvent détenir des effectifs supérieurs à ceux visés à l’art. 2, du fait que celles-ci utilisent des sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas, restent valables jusqu’à leur échéance.
 
 <sup>2</sup> Les exploitations qui, en raison de l’interdiction d’utiliser des sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas ne peuvent pas acquérir de sous-produits alimentaires visés à l’annexe en quantité suffisante pour obtenir une nouvelle autorisation portant sur les effectifs existants, doivent réduire leurs effectifs d’ici au 31 décembre 2015, jusqu’à atteindre les effectifs visés aux art. 2 et 3 ou l’effectif maximum fixé dans une nouvelle autorisation.
 
@@ -282,7 +282,10 @@ Annexe
 
 [^1]: RS 910.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4571).
-[^3]: RS 910.13
-[^4]: [RO 1993 865 1598 annexe 2 ch. 5, 1994 784. RO 1995 217 I ch. 2]
-[^5]: [RO 2003 4933, 2010 5881, 2011 2407, 2013 679]
-[^6]: RO 2003 4933
+[^3]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 704).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 704).
+[^5]: RS 910.13
+[^6]: [RO 1993 865, 1598 annexe 2 ch. 5; 1994 784. RO 1995 217 I ch. 2]
+[^7]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 704).
+[^8]: [RO 2003 4933; 2010 5881; 2011 2407; 2013 679]
+[^9]: RO 2003 4933
