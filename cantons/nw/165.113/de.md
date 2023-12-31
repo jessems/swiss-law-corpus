@@ -1,20 +1,20 @@
 ---
 jurisdiction: "NW"
 number: "165.113"
-title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung"
+title: "Verordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/229236/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13218"
 format: "pdf"
 ---
 
 165.113
-Vollzugsverordnung
+Verordnung
 zum Personalgesetz betreffend das Lohnsystem und
 die Entlöhnung *
 (Entlöhnungsverordnung, EntlV)
-vom 1. Dezember 1998 (Stand 1. Januar 2021)
+vom 1. Dezember 1998 (Stand 1. Januar 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -954,147 +954,141 @@ Leistungslohnes)
 
 Funktionswert
 
-1
+L1 *
 
-45'630 | 3'510
+47'008 | 3'616 *
 
-27'378 |
-2'106
+28'197 |
+2'169 *
 
-73'008 |
-5'616
+75'205 |
+5'785 *
 
 < 338
 
-2
+L2 *
 
-50'180 | 3'860
+51'688 | 3'976 *
 
-30'108 |
-2'316
+31'018 |
+2'386 *
 
-80'288 |
-6'176
+82'706 |
+6'362 *
 
 338–393
 
-3
+L3 *
 
-55'250 | 4'250
+56'914 | 4'378 *
 
-33'150 |
-2'550
+34'138 |
+2'626 *
 
-88'400 |
-6'800
+91052 |
+7'004 *
 
 394–430
 
-4
+L4 *
 
-60'840 | 4'680
+62'673 | 4'821 *
 
-36'504 |
-2'808
+37'596 |
+2'892 *
 
-97'344 |
-7'488
+100'269 |
+7'713 *
 
 431–467
 
-5
+L5 *
 
-66'950 | 5'150
+68'965 | 5'305 *
 
-40'170 |
-3'090
+41379 |
+3183 *
 
-107'120 |
-8'240
+110'344 |
+8'488 *
 
 468–504
 
-6
+L6 *
 
-73'710 | 5'670
+75'933 | 5'841 *
 
-44'226 |
-3'402
+45'552 |
+3'504 *
 
-117'936 |
-9'072
+121'485 |
+9'345 *
 
 505–541
 
-7
+L7 *
 
-81'120 | 6'240
+83'564 | 6'428 *
 
-48'672 |
-3'744
+50'128 |
+3'856 *
 
-129'792 |
-9'984
+133'692 |
+10'284 *
 
 542–578
 
-8
+L8 *
 
-89'180 | 6'860
+91'858 | 7'066 *
 
-53'508 |
-4'116
+55'120 |
+4'240 *
 
-142'688 |
-10'976
+146'978 |
+11'306 *
 
 579–615
 
-9
+L9 *
 
-98'150 | 7'550
+101'101 | 7'777 *
 
-58'890 |
-4'530
+60'658 |
+4'666 *
 
-157'040 |
-12'080
+161'759 |
+12'443 *
 
 616–652
 
-10
+L10 * 111'137 | 8'549 *
 
-107'900 | 8'300
+66'690 |
+5'130 *
 
-64'740 |
-4'980
-
-172'640 |
-13'280
+177'827 |
+13'679 *
 
 653–689
 
-11
+L11 * 122'252 | 9'404 *
 
-118'690 | 9'130
+73'359 |
+5'643 *
 
-71'214 |
-5'478
-
-189'904 |
-14'608
+195'611 |
+15'047 *
 
 690–745
 
-12
+L12 * 134'446 | 10'342 *
 
-130'520 | 10'040
+80'652 |
+6'204 *
 
-78'312 |
-6'024
-
-208'832 |
-16'064
+215'098 |
+16'546 *
 
 > 745
 
@@ -1473,19 +1467,13 @@ Gesamtschulleitung (Schulen mit ORS)
 
 165.113
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
-01.12.1998
-
-01.01.1999
+01.12.1998 01.01.1999
 
 Erlass
 
@@ -1493,9 +1481,7 @@ Erstfassung
 
 A 1998, 2209
 
-28.11.2000
-
-01.01.2001
+28.11.2000 01.01.2001
 
 § 10
 
@@ -1503,9 +1489,7 @@ totalrevidiert
 
 A 2000, 1643
 
-20.11.2001
-
-01.01.2002
+20.11.2001 01.01.2002
 
 Titel A5
 
@@ -1513,9 +1497,7 @@ geändert
 
 A 2001, 1701
 
-20.11.2001
-
-01.01.2002
+20.11.2001 01.01.2002
 
 § A5-1
 
@@ -1523,9 +1505,7 @@ totalrevidiert
 
 A 2001, 1701
 
-20.11.2001
-
-01.01.2002
+20.11.2001 01.01.2002
 
 Titel A6
 
@@ -1533,9 +1513,7 @@ geändert
 
 A 2001, 1701
 
-12.11.2002
-
-01.01.2003
+12.11.2002 01.01.2003
 
 § 27 Abs. 1, 1.
 
@@ -1543,9 +1521,7 @@ geändert
 
 A 2002, 1858
 
-12.11.2002
-
-01.01.2003
+12.11.2002 01.01.2003
 
 § A6-5
 
@@ -1553,9 +1529,7 @@ totalrevidiert
 
 A 2002, 1858
 
-17.12.2002
-
-01.01.2003
+17.12.2002 01.01.2003
 
 § 15
 
@@ -1563,9 +1537,7 @@ totalrevidiert
 
 A 2002, 2061
 
-17.12.2002
-
-01.01.2003
+17.12.2002 01.01.2003
 
 § 16
 
@@ -1573,9 +1545,7 @@ totalrevidiert
 
 A 2002, 2061
 
-24.06.2003
-
-01.01.2004
+24.06.2003 01.01.2004
 
 § A6-2
 
@@ -1583,9 +1553,7 @@ totalrevidiert
 
 A 2003, 776
 
-03.02.2004
-
-01.01.2004
+03.02.2004 01.01.2004
 
 § A6-6
 
@@ -1593,9 +1561,7 @@ totalrevidiert
 
 A 2004, 167
 
-13.11.2007
-
-01.01.2008
+13.11.2007 01.01.2008
 
 § 14 Abs. 1
 
@@ -1603,9 +1569,7 @@ geändert
 
 A 2007, 1873
 
-13.11.2007
-
-01.01.2008
+13.11.2007 01.01.2008
 
 § 14 Abs. 2
 
@@ -1613,9 +1577,7 @@ geändert
 
 A 2007, 1873
 
-13.11.2007
-
-01.01.2008
+13.11.2007 01.01.2008
 
 § 25
 
@@ -1623,9 +1585,7 @@ totalrevidiert
 
 A 2007, 1873
 
-11.11.2008
-
-01.01.2009
+11.11.2008 01.01.2009
 
 §5
 
@@ -1633,9 +1593,7 @@ totalrevidiert
 
 A 2008, 2274
 
-11.11.2008
-
-01.01.2009
+11.11.2008 01.01.2009
 
 Titel A7
 
@@ -1643,9 +1601,7 @@ eingefügt
 
 A 2008, 2274
 
-11.11.2008
-
-01.01.2009
+11.11.2008 01.01.2009
 
 § A7-1
 
@@ -1653,9 +1609,7 @@ eingefügt
 
 A 2008, 2274
 
-18.11.2008
-
-01.01.2009
+18.11.2008 01.01.2009
 
 § 15
 
@@ -1663,9 +1617,7 @@ totalrevidiert
 
 A 2008, 2317
 
-18.11.2008
-
-01.01.2009
+18.11.2008 01.01.2009
 
 § 16
 
@@ -1673,9 +1625,7 @@ totalrevidiert
 
 A 2008, 2317
 
-19.10.2010
-
-01.12.2010
+19.10.2010 01.12.2010
 
 § 12
 
@@ -1683,9 +1633,7 @@ totalrevidiert
 
 A 2010, 1835
 
-19.10.2010
-
-01.12.2010
+19.10.2010 01.12.2010
 
 § 26
 
@@ -1693,9 +1641,7 @@ totalrevidiert
 
 A 2010, 1835
 
-19.10.2010
-
-01.12.2010
+19.10.2010 01.12.2010
 
 § 33a
 
@@ -1703,9 +1649,7 @@ eingefügt
 
 A 2010, 1835
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 Erlasstitel
 
@@ -1713,9 +1657,7 @@ geändert
 
 A 2011, 1603
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § A6-1
 
@@ -1723,9 +1665,7 @@ totalrevidiert
 
 A 2011, 1603
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § A6-2
 
@@ -1733,9 +1673,7 @@ totalrevidiert
 
 A 2011, 1603
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § A6-3
 
@@ -1743,9 +1681,7 @@ totalrevidiert
 
 A 2011, 1603
 
-14.10.2014
-
-01.11.2014
+14.10.2014 01.11.2014
 
 § A6-7
 
@@ -1753,9 +1689,7 @@ totalrevidiert
 
 A 2014, 1790
 
-14.10.2014
-
-01.11.2014
+14.10.2014 01.11.2014
 
 § A6-9
 
@@ -1763,9 +1697,7 @@ eingefügt
 
 A 2014, 1790
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 §3
 
@@ -1773,9 +1705,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 §4
 
@@ -1783,9 +1713,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 §5
 
@@ -1793,9 +1721,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 §6
 
@@ -1803,9 +1729,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § 6a
 
@@ -1813,19 +1737,13 @@ eingefügt
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 §8
 
-Titel geändert
+Titel geändert A 2020, 2294
 
-A 2020, 2294
-
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § 8 Abs. 2
 
@@ -1836,19 +1754,13 @@ A 2020, 2294
 23
 
 165.113
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § 8 Abs. 3
 
@@ -1856,9 +1768,7 @@ geändert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 §9
 
@@ -1866,9 +1776,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § 10
 
@@ -1876,9 +1784,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § 11
 
@@ -1886,9 +1792,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § 13
 
@@ -1896,9 +1800,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 Titel A1
 
@@ -1906,9 +1808,7 @@ geändert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § A1-1
 
@@ -1916,9 +1816,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § A2-1
 
@@ -1926,9 +1824,7 @@ totalrevidiert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 Titel A3
 
@@ -1936,9 +1832,7 @@ aufgehoben
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § A3-1
 
@@ -1946,9 +1840,7 @@ aufgehoben
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 Titel A4
 
@@ -1956,35 +1848,459 @@ geändert
 
 A 2020, 2294
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 § A4-1
 
-Titel geändert
+Titel geändert A 2020, 2294
 
-A 2020, 2294
+14.11.2023 01.01.2024
+
+Erlasstitel
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L1"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L1" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L1" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L1" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L2"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L2" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L2" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L2" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L3"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L3" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L3" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L3" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L4"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L4" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
 
 24
 
 165.113
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
+Beschluss Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L4" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L4" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L5"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L5" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L5" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L5" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L6"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L6" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L6" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L6" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L7"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L7" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L7" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L7" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L8"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L8" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L8" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L8" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L9"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L9" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L9" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+25
+
+165.113
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L9" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L10"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L10" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L10" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L10" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L11"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L11" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L11" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L11" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L12"
+
+umbenannt
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L12" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L12" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+geändert
+
+2023-041
+
+14.11.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "L12" / "Funktionsund Leistungslohn im Maximum"
+
+geändert
+
+2023-041
+
+26
+
+165.113
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Erlass
 
-01.12.1998
-
-01.01.1999
+01.12.1998 01.01.1999
 
 Erstfassung
 
@@ -1992,19 +2308,23 @@ A 1998, 2209
 
 Erlasstitel
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 geändert
 
 A 2011, 1603
 
+Erlasstitel
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
 §3
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
@@ -2012,9 +2332,7 @@ A 2020, 2294
 
 §4
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
@@ -2022,9 +2340,7 @@ A 2020, 2294
 
 §5
 
-11.11.2008
-
-01.01.2009
+11.11.2008 01.01.2009
 
 totalrevidiert
 
@@ -2032,9 +2348,7 @@ A 2008, 2274
 
 §5
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
@@ -2042,9 +2356,7 @@ A 2020, 2294
 
 §6
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
@@ -2052,9 +2364,7 @@ A 2020, 2294
 
 § 6a
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 eingefügt
 
@@ -2062,19 +2372,13 @@ A 2020, 2294
 
 §8
 
-17.11.2020
+17.11.2020 01.01.2021
 
-01.01.2021
-
-Titel geändert
-
-A 2020, 2294
+Titel geändert A 2020, 2294
 
 § 8 Abs. 2
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 geändert
 
@@ -2082,9 +2386,7 @@ A 2020, 2294
 
 § 8 Abs. 3
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 geändert
 
@@ -2092,9 +2394,7 @@ A 2020, 2294
 
 §9
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
@@ -2102,9 +2402,7 @@ A 2020, 2294
 
 § 10
 
-28.11.2000
-
-01.01.2001
+28.11.2000 01.01.2001
 
 totalrevidiert
 
@@ -2112,9 +2410,7 @@ A 2000, 1643
 
 § 10
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
@@ -2122,9 +2418,7 @@ A 2020, 2294
 
 § 11
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
@@ -2132,9 +2426,7 @@ A 2020, 2294
 
 § 12
 
-19.10.2010
-
-01.12.2010
+19.10.2010 01.12.2010
 
 totalrevidiert
 
@@ -2142,9 +2434,7 @@ A 2010, 1835
 
 § 13
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
@@ -2152,9 +2442,7 @@ A 2020, 2294
 
 § 14 Abs. 1
 
-13.11.2007
-
-01.01.2008
+13.11.2007 01.01.2008
 
 geändert
 
@@ -2162,9 +2450,7 @@ A 2007, 1873
 
 § 14 Abs. 2
 
-13.11.2007
-
-01.01.2008
+13.11.2007 01.01.2008
 
 geändert
 
@@ -2172,9 +2458,7 @@ A 2007, 1873
 
 § 15
 
-17.12.2002
-
-01.01.2003
+17.12.2002 01.01.2003
 
 totalrevidiert
 
@@ -2182,9 +2466,7 @@ A 2002, 2061
 
 § 15
 
-18.11.2008
-
-01.01.2009
+18.11.2008 01.01.2009
 
 totalrevidiert
 
@@ -2192,9 +2474,7 @@ A 2008, 2317
 
 § 16
 
-17.12.2002
-
-01.01.2003
+17.12.2002 01.01.2003
 
 totalrevidiert
 
@@ -2202,9 +2482,7 @@ A 2002, 2061
 
 § 16
 
-18.11.2008
-
-01.01.2009
+18.11.2008 01.01.2009
 
 totalrevidiert
 
@@ -2212,9 +2490,7 @@ A 2008, 2317
 
 § 25
 
-13.11.2007
-
-01.01.2008
+13.11.2007 01.01.2008
 
 totalrevidiert
 
@@ -2222,9 +2498,7 @@ A 2007, 1873
 
 § 26
 
-19.10.2010
-
-01.12.2010
+19.10.2010 01.12.2010
 
 totalrevidiert
 
@@ -2232,9 +2506,7 @@ A 2010, 1835
 
 § 27 Abs. 1, 1.
 
-12.11.2002
-
-01.01.2003
+12.11.2002 01.01.2003
 
 geändert
 
@@ -2242,9 +2514,7 @@ A 2002, 1858
 
 § 33a
 
-19.10.2010
-
-01.12.2010
+19.10.2010 01.12.2010
 
 eingefügt
 
@@ -2252,9 +2522,7 @@ A 2010, 1835
 
 Titel A1
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 geändert
 
@@ -2262,9 +2530,7 @@ A 2020, 2294
 
 § A1-1
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
@@ -2272,19 +2538,450 @@ A 2020, 2294
 
 § A2-1
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 totalrevidiert
 
 A 2020, 2294
 
+§ A2-1 Abs. 1, Tabelle, "L1"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L1" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+27
+
+165.113
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "L1" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L1" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L2"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L2" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L2" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L2" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L3"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L3" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L3" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L3" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L4"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L4" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L4" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L4" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L5"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L5" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L5" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L5" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L6"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L6" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L6" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+28
+
+165.113
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "L6" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L7"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L7" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L7" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L7" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L8"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L8" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L8" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L8" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L9"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L9" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L9" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L9" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L10"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L10" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L10" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L10" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L11"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L11" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L11" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L11" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+29
+
+165.113
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "L12"
+
+14.11.2023 01.01.2024
+
+umbenannt
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L12" / "Funktionslohn (5/8 des maximalen Funktions- und
+Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L12" / "Maximaler
+Leistungslohn (3/8 des maximalen Funktions- und Leistungslohnes)"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
+§ A2-1 Abs. 1, Tabelle, "L12" / "Funktionsund Leistungslohn im Maximum"
+
+14.11.2023 01.01.2024
+
+geändert
+
+2023-041
+
 Titel A3
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 aufgehoben
 
@@ -2292,9 +2989,7 @@ A 2020, 2294
 
 § A3-1
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 aufgehoben
 
@@ -2302,9 +2997,7 @@ A 2020, 2294
 
 Titel A4
 
-17.11.2020
-
-01.01.2021
+17.11.2020 01.01.2021
 
 geändert
 
@@ -2312,42 +3005,21 @@ A 2020, 2294
 
 § A4-1
 
-17.11.2020
+17.11.2020 01.01.2021
 
-01.01.2021
-
-Titel geändert
-
-A 2020, 2294
+Titel geändert A 2020, 2294
 
 Titel A5
 
-20.11.2001
-
-01.01.2002
+20.11.2001 01.01.2002
 
 geändert
 
 A 2001, 1701
 
-25
-
-165.113
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § A5-1
 
-20.11.2001
-
-01.01.2002
+20.11.2001 01.01.2002
 
 totalrevidiert
 
@@ -2355,9 +3027,7 @@ A 2001, 1701
 
 Titel A6
 
-20.11.2001
-
-01.01.2002
+20.11.2001 01.01.2002
 
 geändert
 
@@ -2365,9 +3035,7 @@ A 2001, 1701
 
 § A6-1
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 totalrevidiert
 
@@ -2375,9 +3043,7 @@ A 2011, 1603
 
 § A6-2
 
-24.06.2003
-
-01.01.2004
+24.06.2003 01.01.2004
 
 totalrevidiert
 
@@ -2385,9 +3051,7 @@ A 2003, 776
 
 § A6-2
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 totalrevidiert
 
@@ -2395,9 +3059,7 @@ A 2011, 1603
 
 § A6-3
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 totalrevidiert
 
@@ -2405,9 +3067,7 @@ A 2011, 1603
 
 § A6-5
 
-12.11.2002
-
-01.01.2003
+12.11.2002 01.01.2003
 
 totalrevidiert
 
@@ -2415,9 +3075,7 @@ A 2002, 1858
 
 § A6-6
 
-03.02.2004
-
-01.01.2004
+03.02.2004 01.01.2004
 
 totalrevidiert
 
@@ -2425,9 +3083,7 @@ A 2004, 167
 
 § A6-7
 
-14.10.2014
-
-01.11.2014
+14.10.2014 01.11.2014
 
 totalrevidiert
 
@@ -2435,9 +3091,7 @@ A 2014, 1790
 
 § A6-9
 
-14.10.2014
-
-01.11.2014
+14.10.2014 01.11.2014
 
 eingefügt
 
@@ -2445,9 +3099,7 @@ A 2014, 1790
 
 Titel A7
 
-11.11.2008
-
-01.01.2009
+11.11.2008 01.01.2009
 
 eingefügt
 
@@ -2455,12 +3107,10 @@ A 2008, 2274
 
 § A7-1
 
-11.11.2008
-
-01.01.2009
+11.11.2008 01.01.2009
 
 eingefügt
 
 A 2008, 2274
 
-26
+30
