@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "214.21"
 title: "Vollzugsverordnung zum kantonalen Geoinformationsgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/229263/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13089"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum kantonalen Geoinformationsgesetz
 (Kantonale Geoinformationsverordnung, kGeoIV)
-vom 25. September 2012 (Stand 1. Januar 2023)
+vom 25. September 2012 (Stand 1. Januar 2024)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung der Art. 9, 10,
@@ -212,23 +212,18 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
-
-ÖREB ZB DS
+(NG) *
 
 7
 
-Grundbuch: Grundstücksbezeichnung, Grundstücksbeschreibung, Eigentümer,
+Grundbuch: Grundstücksbezeichnung,
+Grundstücksbeschreibung, Eigentümer,
 Eigentumsform, Erwerbsdatum
 
-NG
-Grund214.1,
-buchamt
-NG
-(GBA)
-214.11
-§§ 25 ff.
-
-A
+214.1;
+214.11,
+§§ 25
+ff. *
 
 NG 214.1, 214.11
 A 1995, 1271
@@ -239,6 +234,14 @@ NG 152.11
 
 4
 
+Grundbuchamt
+(GBA)
+
+ÖREBK ZB DS
+*
+
+A
+
 214.21
 ID
 
@@ -247,26 +250,26 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
-
-ÖREB ZB DS
+(NG) *
 
 8
 
-Grundbuch: übrige Daten
-gemäss eGRISDM
+Grundbuch: übrige Daten gemäss eGRISDM
 
-NG
+214.1;
+214.11,
+§§ 25
+ff. *
+
 GBA
-214.1,
-NG
-214.11
-§§ 25 ff.
 
 B
 
 14
 
 Strassenverkehrszählung regionales und lokales Netz
+
+622.1 *
 
 Amt für
 Mobilität
@@ -278,83 +281,85 @@ Ja
 
 17
 
-Inventar der historischen
-Verkehrswege der Schweiz
-regional und lokal
+Inventar der historischen 614.1,
+Verkehrswege der
+Art. 8
+Schweiz regional und lo- ff. *
+kal
 
 Amt für
-Kultur
-(AFK)
+Wald
+und Naturgefahren
+(AWN) *
 
 A
 
 Ja
 
-23A Biotope von regionaler Bedeutung
+23 *
 
-NG
-331.1
-Art. 5
-und Art.
-6–8
+Übrige Biotope von re- 331.1,
+gionaler und lokaler Be- Art. 5 ff.;
+deutung *
+332.11,
+§ 3;
+331.11,
+§3*
 
-Amt für
-Raumentwicklung
-(ARE)
-
-A
-
-Ja
-
-23B Biotope von lokaler Bedeutung
-
-NG
-331.1
-Art. 5
-und Art.
-6–8
-
-Gemeinde [ARE]
+Fachstelle Naturund
+Landschaftsschutz
+(FNL)
+und
+Gemeinde *
 
 A
 
 Ja
 
-ARE
+…
 
-A
+ÖREBK ZB DS
+*
 
-Ja
+23B * …
 
-NG
-ARE
-332.13
-Art. 1–2,
-NG
-331.1
-Art. 5
-und Art.
-6–8
+…
 
-A
+…
 
-Ja
+… …
 
 26
 
-Kantonales Inventar der Au- NG
-engebiete von nationaler
-331.1
-und regionaler Bedeutung
-Art. 5
-und Art.
-6–8
+Kantonales Inventar der
+Auengebiete von nationaler, regionaler und lokaler Bedeutung *
+
+331.1,
+FNL *
+Art. 5 ff.;
+331.11,
+§3*
+
+A
+
+Ja
 
 27
 
 Kantonales Inventar der
-Hoch- und Übergangsmoore
-von nationaler und regionaler Bedeutung
+Hoch- und Übergangsmoore von nationaler,
+regionaler und lokaler
+Bedeutung *
+
+331.1,
+FNL *
+Art. 5 ff.;
+331.11,
+§3*
+
+A
+
+Ja
 
 5
 
@@ -366,24 +371,18 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
-
-ÖREB ZB DS
+(NG) *
 
 28
 
 Kantonales Inventar der
-Flachmoore von nationaler
-und regionaler Bedeutung
+Flachmoore von nationaler, regionaler und lokaler Bedeutung *
 
-NG
-ARE
-332.13
-Art. 1–2,
-NG
-331.1
-Art. 5
-und Art.
-6–8
+331.1,
+FNL *
+Art. 5 ff.;
+331.11,
+§ 38 *
 
 A
 
@@ -391,14 +390,15 @@ Ja
 
 29
 
-Kantonales Inventar der Am- NG
-phibienlaichgebiete von na- 331.1
-tionaler und regionaler BeArt. 5
-deutung
-und Art.
-6–8
+Kantonales Inventar der
+Amphibienlaichgebiete
+von nationaler, regionaler und lokaler Bedeutung *
 
-ARE
+331.1,
+FNL *
+Art. 5 ff.;
+331.11,
+§3*
 
 A
 
@@ -406,13 +406,13 @@ Ja
 
 51
 
-Plan für das Grundbuch
-(amtliche Vermessung)
+Plan für das Grundbuch 214.2,
+(amtliche Vermessung) Art. 20
+f. *
 
-NG
-ARE
-214.2
-Art. 20 ff.
+Amt für
+Raumentwicklung
+(ARE) *
 
 A
 
@@ -420,13 +420,12 @@ Ja
 
 52
 
-Basisplan AV_CH (amtliche
-Vermessung)
+Basisplan-AV-CH (amtli- 214.2,
+che Vermessung) *
+Art. 20
+f. *
 
-NG
 ARE
-214.2
-Art. 20 ff.
 
 A
 
@@ -435,12 +434,14 @@ Ja
 54
 
 Fixpunkte LFP2, HFP2,
-LFP3, HFP3 (amtliche Vermessung)
+LFP3, HFP3 (amtliche
+Vermessung)
 
-NG
+214.2,
+Art. 20
+f. *
+
 ARE
-214.2
-Art. 20 ff.
 
 A
 
@@ -448,13 +449,12 @@ Ja
 
 55
 
-Bodenbedeckung (amtliche
-Vermessung)
+Bodenbedeckung (amtli- 214.2,
+che Vermessung)
+Art. 20
+f. *
 
-NG
 ARE
-214.2
-Art. 20 ff.
 
 A
 
@@ -462,11 +462,14 @@ Ja
 
 56
 
-Einzelobjekte (amtliche Ver- NG
+Einzelobjekte (amtliche
+Vermessung)
+
+214.2,
+Art. 20
+f. *
+
 ARE
-messung)
-214.2
-Art. 20 ff.
 
 A
 
@@ -476,10 +479,11 @@ Ja
 
 Höhen (amtliche Vermessung)
 
-NG
+214.2,
+Art. 20
+f. *
+
 ARE
-214.2
-Art. 20 ff.
 
 A
 
@@ -487,18 +491,23 @@ Ja
 
 58
 
-Nomenklatur (amtliche Vermessung)
+Nomenklatur (amtliche
+Vermessung)
 
-NG
+214.2,
+Art. 20
+f. *
+
 ARE
-214.2
-Art. 20 ff.
 
 A
 
 Ja
 
 6
+
+ÖREBK ZB DS
+*
 
 214.21
 ID
@@ -508,18 +517,17 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
-
-ÖREB ZB DS
+(NG) *
 
 59
 
-Liegenschaften (amtliche
-Vermessung)
+Liegenschaften (amtliche Vermessung)
 
-NG
+214.2,
+Art. 20
+f. *
+
 ARE
-214.2
-Art. 20 ff.
 
 A
 
@@ -527,11 +535,12 @@ Ja
 
 60
 
-Gebäudeadressen (amtliche NG
+Gebäudeadressen (amt- 214.2,
+liche Vermessung)
+Art. 20
+f. *
+
 ARE
-Vermessung)
-214.2
-Art. 20 ff.
 
 A
 
@@ -539,12 +548,14 @@ Ja
 
 61
 
-Dauernde Bodenverschiebungen
+Dauernde Bodenverschiebungen (amtliche
+Vermessung) *
 
-NG
+214.2,
+Art. 20
+f. *
+
 ARE
-214.2
-Art. 20 ff.
 
 A
 
@@ -552,13 +563,13 @@ Ja
 
 62
 
-Hoheitsgrenzen (amtliche
-Vermessung)
+Hoheitsgrenzen (amtliche Vermessung)
 
-NG
+214.2,
+Art. 20
+f. *
+
 ARE
-214.2
-Art. 20 ff.
 
 A
 
@@ -566,13 +577,12 @@ Ja
 
 63
 
-Administrative Einteilungen
-(amtliche Vermessung)
+Administrative Einteilun- 214.2,
+gen (amtliche Vermes- Art. 20
+sung)
+f. *
 
-NG
 ARE
-214.2
-Art. 20 ff.
 
 A
 
@@ -580,11 +590,12 @@ Ja
 
 64
 
-Rohrleitungen (amtliche Ver- NG
+Rohrleitungen (amtliche 214.2,
+Vermessung)
+Art. 20
+f. *
+
 ARE
-messung)
-214.2
-Art. 20 ff.
 
 A
 
@@ -592,50 +603,36 @@ Ja
 
 66
 
-Inventar Trinkwasserversorgung in Notlagen
+Inventar Trinkwasserver- 631.11,
+sorgung in Notlagen
+§ 38 *
 
-Amt für
+Wasserversorgungsorganisationen
+[Amt für
 Umwelt
-(AFU)
+und
+Energie;
+AUE] *
 
-C
+B*
 
-67A Velowegnetze kantonal
+67A
 
-NG
+Velowegnetze kantonal
+
+622.1,
 AMO *
-622.1
 Art. 10a
-Art. 14,
-NG
+und 14;
 622.131
+*
+
+ÖREBK ZB DS
+*
 
 A
 
 Ja
-
-67B Velowegnetze kommunal
-
-NG
-Gemein622.1
-de
-Art. 10a, [AMO] *
-Art. 14
-
-A
-
-Ja
-
-A
-
-Ja
-
-68
-
-Fruchtfolgeflächen gemäss
-Sachplan FFF
-
-ARE
 
 7
 
@@ -647,54 +644,118 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
+(NG) *
 
-ÖREB ZB DS
+67B
 
-69
+Velowegnetze kommunal
 
-Richtpläne der Kantone
-
-NG
-ARE
-611.1
-Art. 7
-und, Art.
-14–20,
-NG
-611.19
-
-A
-
-73A Nutzungsplanung (kantonal) NG
-611.1
-Art. 7,
-24, Art.
-32–83,
-NG
-611.11
-§§ 7 ff.
-
-ARE
-
-x
+622.1,
+GemeinArt. 10a de
+und 14; [AMO] *
+622.131
+*
 
 A
 
 Ja
 
-73B Nutzungsplanung (kommunal)
+68
 
-NG
+Fruchtfolgeflächen *
+
+611.1,
+Art. 9
+ff. *
+
+ARE
+
+A
+
+Ja
+
+69
+
+Richtpläne der Kantone
+
 611.1
-Art. 7,
-24, Art.
-32–83,
-NG
-611.11
-§§ 7 ff.
+ARE
+Art. 9 ff.;
+611.19 *
 
-Gemein- x
+A
+
+73A
+
+Nutzungsplanung *
+
+611.01, Gemein- X *
+Art. 32
+de
+ff.; nach [ARE] *
+gemeindeweisem Inkrafttreten nach
+Art. 207
+PBG:
+611.1,
+Art. 16
+ff. *
+
+A
+
+Ja
+
+73B
+
+Bebauungspläne *
+
+611.1,
+Gemein- X *
+Art. 31
 de [ARE]
+ff.;
+611.11,
+§§ 3 ff. *
+
+A
+
+Ja
+
+8
+
+ÖREBK ZB DS
+*
+
+214.21
+ID
+
+Bezeichnung
+
+73C * Gestaltungspläne
+
+Rechts- Stelle
+grundlage
+Kanton
+(NG) *
+
+ÖREBK ZB DS
+*
+
+611.01, Gemein- X
+Art. 94
+de [ARE]
+ff.; nach
+gemeindeweisem Inkrafttreten nach
+Art. 207
+PBG:
+611.1,
+Art. 35
+ff.;
+611.11,
+§§ 6 ff.
+
+A
+
+Ja
 
 A
 
@@ -702,127 +763,44 @@ Ja
 
 74
 
-NG
-Gemein611.1
+Stand der Erschliessung 611.011, Gemein§§ 32 ff.; de [ARE]
+nach
+gemeindeweisem Inkrafttreten nach
+Art. 207
+PBG:
+611.1,
+Art. 73
+ff.;
+611.11,
+§9*
+
+76A
+
+Planungszonen kantonal 611.1,
+Art. 43
+ff. *
+
+ARE *
+
+X*
+
+A
+
+Ja
+
+76B
+
+Planungszonen kommu- 611.1,
+nal
+Art. 43
+ff. *
+
+Gemein- X *
 de [ARE]
-Art. 7, 12
-und 24,
-NG
-611.11 §
-32
 
 A
 
 Ja
-
-NG
-Baudi611.1
-rektion
-Art. 103 (BD)
-und 106
-
-A
-
-Ja
-
-Stand der Erschliessung
-
-76A Planungszonen kantonal
-
-8
-
-214.21
-ID
-
-Bezeichnung
-
-Rechts- Stelle
-grundlage
-Kanton
-
-ÖREB ZB DS
-
-76B Planungszonen kommunal
-
-NG
-Gemein611.1
-de [ARE]
-Art. 103
-und 106
-
-A
-
-Ja
-
-79A Wanderwegnetze
-
-NG
-614.1
-Art. 2, 3,
-5, 8, 11,
-13–14,
-22–25
-
-Amt für
-Wald
-und
-Energie
-(AWE)
-
-A
-
-Ja
-
-79B Fusswegnetze
-
-NG
-Gemein614.1
-de
-Art. 2, 3, [AMO] *
-5, 10–21
-
-A
-
-Ja
-
-81
-
-NG
-631.1
-Art. 11
-ff., NG
-631.11
-§§ 6–14
-
-Amt für
-Naturgefahren
-(ANG) *
-
-A
-
-NG
-Ver654.11 § kehrssi3
-cherheitszentrum
-(VSZ)
-
-A
-
-Hochwasserschutz und -sicherheit (weitere Erhebungen)
-
-100 Schifffahrts-Gewässernetz
-
-113 Risikokataster (Erhebungen NG
-AFU
-der Kantone)
-721.1
-Art. 12,
-NG 7211
-§§ 11–
-12
-
-Ja
-
-B
 
 9
 
@@ -834,86 +812,110 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
+(NG) *
 
-ÖREB ZB DS
+79A
 
-114 Abfallanlagen
+Wanderwegnetze
 
-NG
-AFU
-721.1
-Art. 18,
-NG
-721.11 §
-12
-
-A
-
-Ja
-
-115 Deponieverzeichnis
-
-NG
-721.1
-Art. 24–
-26, NG
-721.11
-§§ 17–
-19
-
-AFU
+614.1,
+AWN *
+Art. 15 ff.
+und 22
+ff. *
 
 A
 
 Ja
 
-116 Kataster der belasteten
-Standorte
+79B
 
-NG
-721.1
-Art. 24–
-26
+Fusswegnetze
 
-AFU
-
-A
-
-Ja
-
-122 Kantonale Erhebungen der
-Luftbelastung (Messnetze)
-
-NG
-AFU
-721.1
-Art. 5,
-NG
-721.11 §
-4, NG
-721.13 §
-2
+614.1,
+GemeinArt. 15 ff. de
+und 22
+[AMO] *
+ff. *
 
 A
 
 Ja
 
-125 Ergebnisse Kantonale Beob- NG
-AFU
-achtung Bodenbelastung
-721.1
-(FABO)
-Art. 5,
-44–45,
-NG
-721.11 §
-4
+81
+
+Schutz vor Naturereignissen (weitere Erhebungen) *
+
+631.1,
+Art. 25
+ff.;
+631.11,
+§ 6;
+831.1,
+Art. 45;
+831.11,
+§§ 10
+ff. *
+
+Fachkommission Naturgefahren *
 
 A
+
+100
+
+Einschränkungen für die 654.1,
+Binnenschifffahrt *
+Art. 2;
+654.11,
+§2*
+
+Justizund Sicherheitsdirektion *
+
+A
+
+113
+
+Risikokataster (Erhebun- 721.1,
+gen der Kantone)
+Art. 12;
+721.11,
+§6*
+
+AUE *
+
+B
+
+114
+
+Abfallanlagen
+
+721.1,
+Art. 18;
+721.11,
+§ 11 *
+
+AUE *
+
+A
+
+…
+
+…
+
+115 * …
 
 10
 
-x
+ÖREBK ZB DS
+*
+
+…
+
+Ja
+
+Ja
+
+… …
 
 214.21
 ID
@@ -923,106 +925,147 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
+(NG) *
 
-ÖREB ZB DS
+ÖREBK ZB DS
+*
 
-NG
-AFU
-722.1
-Art. 15,
-NG
-722.11 §
-2
+116
 
-A
+Kataster der belasteten
+Standorte
 
-Ja
+721.1,
+Art. 24;
+721.11,
+§ 19 *
 
-129 Kommunale Entwässerungs- NG
-Gemeinplanung GEP
-722.1
-de [AFU]
-Art. 15,
-NG
-722.11 §
-2
+AUE *
 
-A
+X*
 
-Ja
+122
 
-130 Grundwasserschutzbereiche NG
-722.1
-Art. 4
+Kantonale Erhebungen
+der Luftbelastung
+(Messnetze)
 
-AFU
+721.1,
+Art. 5;
+721.11,
+§ 4;
+721.13,
+§2*
 
 A
 
 Ja
 
-131 Grundwasserschutzzonen
-
-NG
-722.1
-Art. 5–8
-
-AFU
-
-x
+AUE *
 
 A
 
 Ja
 
-132 Grundwasserschutzareale
+125
 
-NG
-722.1
-Art. 9
+Ergebnisse Kantonale
+721.1,
+AUE *
+Überwachung Bodenbe- Art. 5;
+lastung *
+721.11,
+§§ 4 und
+33 *
 
-AFU
+A
 
-x
+128
+
+Regionale Entwässerungsplanung REP
+
+631.1,
+Art. 82
+f. *
+
+AUE *
 
 A
 
 Ja
 
-128 Regionale Entwässerungsplanung REP
+129
 
-134 Wasserqualität (weitere Erhebungen)
+Kommunale Entwässerungsplanung GEP
 
-AFU
+631.1,
+Art. 82
+f. *
 
-B
-
-136 Hydrologische Verhältnisse
-(weitere Erhebungen)
-
-ANG *
+Gemeinde
+[AUE] *
 
 A
-
-138 Trinkwasserversorgung (wei- NG
-Gemeintere Erhebungen)
-631.1
-de [AFU]
-Art. 60 ff.
-
-B
-
-139 Inventar über Grundwasser- NG
-vorkommen und Wasserver- 631.1
-sorgungsanlagen
-Art. 56
-
-A
-
-AFU
 
 Ja
 
+130
+
+Gewässerschutzbereiche *
+
+631.1,
+Art. 74
+f. *
+
+AUE *
+
+A
+
+Ja
+
+131
+
+Grundwasserschutzzonen
+
+631.1,
+Art. 74
+und 76
+ff. *
+
+Gemein- X *
+de
+[AUE] *
+
+A
+
+Ja
+
+132
+
+Grundwasserschutzare- 631.1,
+ale
+Art. 74
+und 80
+ff. *
+
+AUE *
+
+A
+
+Ja
+
+134
+
+Wasserqualität (weitere
+Erhebungen)
+
+631.1,
+AUE *
+Art. 70 *
+
+X*
+
+A*
 11
 
 214.21
@@ -1030,93 +1073,133 @@ ID
 
 Bezeichnung
 
-140 Inventar der bestehenden
-Wasserentnahmen
+136
 
-Rechts- Stelle
-grundlage
-Kanton
+Hydrologische Verhält- 631.1,
+AWN *
+nisse (weitere Erhebun- Art. 70 *
+gen)
 
-ÖREB ZB DS
+B*
 
-NG
-AFU
+138
+
+Trinkwasserversorgung
+(weitere Erhebungen)
+
 631.1
-Art. 25–
-26, NG
-631.11
-§§ 15 ff.
+Art. 133
+ff. *
+
+B
+
+139
+
+Grundwasservorkommen *
+
+631.1,
+AUE *
+Art. 70
+und 74 *
 
 A
 
-AFU
+140
+
+Inventar der bestehenden Wasserentnahmen
+
+631.1,
+AUE *
+Art. 8;
+631.11,
+§§ 23 f. *
 
 A
 
-AFU
+141
+
+Grundwasseraustritte,
+-fassungen und -anreicherungsanlagen
+
+631.1 *
+
+AUE *
 
 A
 
-141 Grundwasseraustritte, -fassungen und -anreicherungsanlagen
+144
+
+Lärmbelastungskataster 721.11,
+für Haupt- und übrige
+§ 22 *
+Strassen *
+
+AUE *
+
+A
+
+145
+
+Lärmempfindlichkeitsstufen (in Nutzungszonen)
+
+721.1,
+Gemein- X *
+Art. 29 * de [ARE]
+
+A
 
 Ja
 
-144 Lärmbelastungskataster für
-Haupt- und Nebenstrassen
+151
 
-NG
-721.1
-Art. 27–
-28, NG
-722.11
-§§ 20–
-22
+Rebbaukataster
 
-145 Lärmempfindlichkeitsstufen
-(in Nutzungszonen)
+821.12,
+§2*
 
-NG
-Gemein- x
-721.1
-de [ARE]
-Art. 29,
-NG
-721.11 §
-24
-
-A
-
-Ja
-
-151 Rebbaukataster
-
-NG
 Amt für
-821.12 § Landwirt2
-schaft
+Landwirtschaft
 (ALW)
 
 A
 
 Ja
 
-152 Hang- und Steillagen
+…
 
-NG
-821.1
-Art. 7
-NG
-821.11
-§§ 16–
-19
+…
 
-A
-
-Ja
+152 * …
+153
 
 12
 
+Rechts- Stelle
+grundlage
+Kanton
+(NG) *
+
+ÖREBK ZB DS
+*
+
+Gemeinde
+[AUE] *
+
+Landwirtschaftliche Kul- 821.1,
 ALW
+turflächen
+Art. 27 *
+
+…
+
+Ja
+
+Ja
+
+… …
+A
+
+Ja
 
 214.21
 ID
@@ -1126,87 +1209,118 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
+(NG) *
 
-ÖREB ZB DS
+154
 
-153 Landwirtschaftliche Kulturflä- NG
+Gebietsüberwachung
+besonders gefährlicher
+Schadorganismen *
+
+821.1,
 ALW
-chen
-821.1
-Art. 3 ff.,
-NG
-821.11
-§1 1–4
-
-A
-
-Ja
-
-154 Gebietsüberwachung
-Schadorganismen
-
-NG
-ALW
-821.1
-Art. 5,
-NG
-821.11,
-NG
-821.112,
-NG
+Art. 5;
+821.111;
+821.112;
 821.113
+*
+
+156 * …
+
+…
+
+…
+
+ÖREBK ZB DS
+*
+
+A
+
+…
+
+Ja
+
+… …
+
+157
+
+Statische Waldgrenzen * 831.1,
+Gemein- X *
+Art. 8 f. * de
+[AWN] *
 
 A
 
 Ja
 
-156 Waldfeststellungen
+159
 
-NG
-AWE
-831.1
-Art. 8,
-NG
-831.11 §
-1
+Waldabstandslinien
 
-A
-
-157 Waldgrenzen (in Bauzonen) NG
-831.1
-Art. 9
-
-Gemein- x
-de [ARE]
+831.1,
+Gemein- X *
+Art. 19 * de
+[AWN] *
 
 A
 
 Ja
 
-159 Waldabstandslinien
+160
 
-NG
-831.1
-Art. 19
+Waldreservate
 
-Gemein- x
-de [ARE]
+831.1,
+AWN *
+Art. 35 *
+
+A
+
+Ja
+
+161
+
+Forstliche Planung
+(Standortverhältnisse,
+Waldfunktionen)
+
+831.1,
+AWN *
+Art. 25 f.;
+831.11,
+§§ 13
+ff. *
 
 A
 
 Ja
 
-160 Waldreservate
+166
 
-NG
-831.1
-Art. 35
+Gefahrenkarten
 
-AWE
+831.1,
+AWN *
+Art. 22 f.;
+831.11,
+§§ 10
+ff. *
 
 A
 
-Ja
+167
+
+Gefahrenkataster (Ereig- 831.1
+AWN *
+niskataster) *
+Art. 22 f.;
+831.11,
+§§ 10
+ff. *
+
+A
+
+X*
 
 13
 
@@ -1215,127 +1329,75 @@ ID
 
 Bezeichnung
 
-Rechts- Stelle
-grundlage
-Kanton
+168
 
-ÖREB ZB DS
-
-161 Forstliche Planung
-NG
-(Standortverhältnisse, Wald- 831.1
-funktionen)
-Art. 25,
-26, NG
-831.11
-§§ 13–
-15
-
-AWE
-
-A
-
-166 Gefahrenkarten
-
-NG
-831.1
-Art. 22–
-23, NG
-831.11
-§§ 10–
-12
-
-AWE
-
-A
-
-167 Gefahrenkataster
-
-NG
-831.1
-Art. 22–
-23, NG
-831.11
-§§ 10–
-12
-
-AWE
-
-A
-
-Ja
-
-168 Jagd- und Jagdbanngebiete NG
+Jagdbanngebiete kanto- 841.1,
 Amt für
-kantonal
-841.1
-Justiz
-Art. 26– (AFJ)
-27, NG
-841.11 §
-43, NG
-841.15 §
-2
+nal *
+Art. 26 f.; Justiz
+841.11, (AFJ)
+§ 43;
+841.15,
+§2*
 
 A
 
 Ja
 
-172 Vogelreservate kantonal
+172
 
-NG
-841.1
-Art. 27
-
+Vogelreservate kantonal 841.1,
 AFJ
+Art. 27 *
 
 A
 
 Ja
 
-174 Fischschongebiete
+174
 
-NG
+Fischschongebiete
+
+842.1
 AFJ
-842.311
-Art. 1–2
+Art. 43 *
 
 A
 
 Ja
 
-14
+182
 
-214.21
-ID
+Radondatenbank
 
-Bezeichnung
-
-Rechts- Stelle
-grundlage
-Kanton
-
-182 Radondatenbank
+717.3,
+Art. 2 *
 
 Laboratorium
 der Urkantone
-(LdU)
-
-ÖREB ZB DS
+*
 
 B
 
-183 Stromversorgungssicherheit: NG
-AWE
-Netzgebiete
-641.21 §
-2
+183
+
+Stromversorgungssicherheit: Netzgebiete
+
+641.2,
+Art. 4
+ff. *
+
+AUE *
 
 A
 
 Ja
 
-184 Kantonale Ausnahmetransportrouten
+184
+
+Kantonale Ausnahmetransportrouten
+
+622.1 *
 
 AMO *
 
@@ -1343,76 +1405,202 @@ A
 
 Ja
 
-AWE
+185
+
+Rodungen und Rodungsersatz
+
+831.1,
+Art. 5 *
+
+AWN *
 
 A
 
-187 Parks von nationaler Bedeu- NG
-ARE
-tung
-331.1
-Art.
-26a/b,
-NG
-331.11 §
-14a/c
+187
 
-A
-
-188 Kantonales Inventar der Kul- NG
-turgüter von regionaler und 322.1
-lokaler Bedeutung
-Art. 4
-
-AFK
-
-A
-
-189 Kantonales Inventar der Trockenwiesen und weiden von
-nationaler, regionaler und lokaler Bedeutung
+Pärke von nationaler Be- 331.1,
+deutung *
+Art. 26a
+f.;
+331.11,
+§§ 14a
+und
+14c *
 
 ARE
 
 A
 
-Ja
+188
 
-185 Rodungen und Rodungsersatz
+Kantonales Inventar der 322.1,
+Amt für
+Kulturgüter von regiona- Art. 2 f. * Kultur *
+ler und lokaler Bedeutung
 
-NG
-831.1
-Art. 5
+14
 
-190 Gewässerraum
+Rechts- Stelle
+grundlage
+Kanton
+(NG) *
 
-NG
-611.1
-Art. 50
+ÖREBK ZB DS
+*
 
-Gemeinden
-[ANG] *
+A
+
+214.21
+ID
+
+Bezeichnung
+
+189
+
+Kantonales Inventar der 331.1,
+Trockenwiesen und Art. 6
+weiden von nationaler, ff. *
+regionaler und lokaler
+Bedeutung *
+
+ARE
 
 A
 
 Ja
 
-191 Planung der Revitalisierung
-von Gewässern
+190
 
-NG
-722.1
-Art. 11
+Gewässerraum
 
-ANG/
-AFU *
+Gemein- X *
+de
+[AWN] *
 
 A
 
 Ja
 
+191
+
+Planung der Revitalisie- 631.11,
+rung von Gewässern
+§ 16 *
+
+AUE *
+
+A
+
+Ja
+
+192
+
+Planung und Berichterstattung der Sanierung
+Wasserkraft
+
+631.11,
+§ 16 *
+
+AUE *
+
+A
+
+194
+
+Stauanlagen unter
+kantonaler Aufsicht
+
+152.11
+Anhang
+1*
+
+AWN *
+
+A
+
+Ja
+
+195 * Ruhezonen für Wildtiere 841.15,
+(inkl. Routennetz)
+§§ 1 ff.
+
+AFJ
+
+A
+
+Ja
+
+199 * Nutzungseinschränkun- 721.1,
+gen bei belasteten Bö- Art. 44;
+den
+721.11,
+§ 32
+
+AUE
+
+A
+
+Ja
+
+210 * Lage und angrenzende
+Bereiche gemäss Störfallverordnung (Erhebung der Kantone)
+
+721.11,
+§6
+
+AFU
+
+A
+
+227 * Landwirtschaftliche Infrastrukturanlagen
+
+821.1,
+Art. 27
+
+ALW
+
+C
+
+2
+
+Rechts- Stelle
+grundlage
+Kanton
+(NG) *
+
+611.1,
+Art. 69;
+631.1,
+Art. 33
+ff. *
+
+ÖREBK ZB DS
+*
+
+Legende:
+
+ID = Identifikator
 15
 
 214.21
+Stelle = zuständige Stelle [Fachstelle des Kantons]
+ÖREBK = Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
+ZB = Zugangsberechtigung
+A = öffentlich
+B = beschränkt öffentlich
+C = nicht öffentlich
+DS = Download Service
+Ja = generell
+(Ja) = nur für Berechtigte *
+3–4
+
+…*
+
+A2 Anhang 2: Geobasisdatenkatalog gemäss kantonalem Recht in
+der Zuständigkeit von Kanton und Gemeinden (Klassen IV und V)
+§ A2-1
+1
+
 ID
 
 Bezeichnung
@@ -1420,49 +1608,57 @@ Bezeichnung
 Rechts- Stelle
 grundlage
 Kanton
+(NG) *
 
-ÖREB ZB DS
+ÖREBK ZB * DS *
+*
 
-192 Planung und Berichterstattung der Sanierung Wasserkraft
+1-NW *
 
-AFU
+…
 
-A
+…
 
-194 Stauanlagen unter kantonaler Aufsicht
+…
 
-ANG *
+…
 
-A
+…
 
-2
+…
+
+2-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+3-NW
+
+Kirch- und Kapellgemeinden
+(römisch-katholisch)
+
+111, Art. STK
+88;
+171.1,
+Art. 1, 2
+und 6;
+191.1,
+Art. 2 *
+
+*
+
+A*
 
 Ja
-
-Legende:
-
-ID = Identifikator
-Stelle = zuständige Stelle [Fachstelle des Kantons]
-ÖREB = ÖREB-Kataster
-ZB = Zugangsberechtigung
-DS = Download Service
-3
-
-ÖREB-Kataster:
-
-x = Phase 1 (Pilot)
-o = Phase 2 (vorgesehen ab 2015
-4
-
-Zugangsberechtigung:
-
-A = öffentlich
-B = beschränkt öffentlich
-C = nicht öffentlich
-A2 Anhang 2: Geobasisdatenkatalog gemäss kantonalem Recht in
-der Zuständigkeit von Kanton und Gemeinden (Klassen IV und V)
-§ A2-1
-1
 
 16
 
@@ -1471,120 +1667,228 @@ ID
 
 Bezeichnung
 
-RechtsStelle
+Rechts- Stelle
 grundlage
+Kanton
+(NG) *
 
-ZB DS
-
-1-NW
-
-Wahlkreise
-
-NG 111
-StaatsArt. 58,
-kanzlei
-NG 132.2 (STK)
-Art. 53,
-NG 132.11
-§1
-
-A
-
-2-NW
-
-Schulgemeinden
-
-NG 111
-Art. 86
-
-STK
-
-A
-
-3-NW
-
-Kirch- und Kapellgemeinden (römisch-katholisch)
-
-NG 111
-STK
-Art. 86,
-NG 171.1
-Art. 1, 2, 5
-
-A
+ÖREBK ZB * DS *
+*
 
 4-NW
 
-Kirchgemeinden und Kirch- NG 111
-STK
-kreise (evangelisch-refor- Art. 88,
-miert)
-NG 171.1
-Art. 1, 2, 6,
-NG 191.1
-Art. 2
+Kirchgemeinden
+und Kirchkreise
+(evangelischreformiert)
 
-A
+111, Art. STK
+88;
+171.1,
+Art. 1, 2
+und 6;
+191.2,
+Art. 5 *
+
+*
+
+A*
+
+Ja
 
 5-NW
 
 Korporationen
 
-STK
+111, Art. STK
+91;
+181.1,
+Art. 3 *
 
-A
+*
+
+A*
+
+Ja
 
 6-NW
 
-Fischereigemeinschaft Nid- NG 112.2
-walden / Luzern
-§§ 2, 10
-
+Fischereigemein- 112.2,
 Amt für
-Justiz
+schaft Nidwalden §§ 2 und Justiz
+/ Luzern
+10 *
 (AFJ)
 
-A
+*
+
+A*
+
+Ja
 
 7-NW
 
 Flurgenossenschaften
 
-Gemeinde A
-[STK]
+211.4 *
 
-8-NW
+Gemein- *
+de [STK]
 
-Verleihungen zur BenütNG 211.15 Amt für
-zung des Untergrundes für §§ 6, 10
-Umwelt
-Ausbeutung, Produktion
-(AFU)
-und Lagerung
+A*
 
-9-NW
+Ja
 
-Fixpunkte LFP2, HFP2,
-NG 214.2
-LFP3, HFP3 (amtliche Ver- Art. 20 ff.
-messung), Erweiterungen
-und Mehranforderungen
-gemäss DM01.AV-UR-SZOW-NW
+8-NW *
 
-NG 111
-Art. 91,
-NG 181.1
-Art. 3
+…
 
-NG 211.0
-Art. 99
+…
 
-A
+…
 
+…
+
+…
+
+…
+
+9-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+10-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+11-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+12-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+13-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+14-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+15-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+16-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+17-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+18-NW
+
+Kulturgüterschutz 322.1,
 Amt für
-A
-Raumentwicklung
-(ARE)
+(kantonales InArt. 2 f. * Kultur
+ventar und kanto(AFK) *
+naler Massnahmenplan)
+
+*
+
+A*
 
 Ja
 
@@ -1595,230 +1899,276 @@ ID
 
 Bezeichnung
 
-10-NW
+19-NW
 
-Bodenbedeckung (amtliche NG 214.2
-Vermessung), Erweiterun- Art. 20 ff.
-gen und Mehranforderungen gemäss DM.01-AVUR-SZ-OW-NW
+Kulturgüterschutz 322.1,
+Gemein(kommunales In- Art. 2 f. * de
+ventar und kom[AFK] *
+munaler Massnahmenplan)
 
-ARE
+*
 
-A
-
-Ja
-
-11-NW
-
-Einzelobjekte (amtliche
-Vermessung), Erweiterungen und Mehranforderungen gemäss DM.01-AVUR-SZ-OW-NW
-
-NG 214.2
-Art. 20 ff.
-
-ARE
-
-A
+A*
 
 Ja
 
-12-NW
+20-NW
 
-Höhen (amtliche Vermessung), Erweiterungen und
-Mehranforderungen gemäss DM.01-AV-UR-SZOW-NW
+Inventar der Orts- 322.2,
+AFK *
+bildschutzobjekte Art. 5 ff.;
+von nationaler
+322.21,
+und regionaler
+§1*
+Bedeutung *
 
-NG 214.2
-Art. 20 ff.
+*
 
-ARE
-
-A
-
-Ja
-
-13-NW
-
-Nomenklatur (amtliche Ver- NG 214.2
-messung), Erweiterungen Art. 20 ff.
-und Mehranforderungen
-gemäss DM.01-AV-UR-SZOW-NW
-
-ARE
-
-A
+A*
 
 Ja
 
-14-NW
+21-NW
 
-Liegenschaften (amtliche
-Vermessung), Erweiterungen und Mehranforderungen gemäss DM.01-AVUR-SZ-OW-NW
+Inventar der Orts- 322.2,
+Gemein- *
+bildschutzobjekte Art. 5 ff.; de [AFK]
+von nationaler
+322.21,
+und regionaler
+§1*
+Bedeutung *
 
-NG 214.2
-Art. 20 ff.
-
-ARE
-
-A
-
-Ja
-
-15-NW
-
-Hoheitsgrenzen (amtliche
-Vermessung), Erweiterungen und Mehranforderungen gemäss DM.01-AVUR-SZ-OW-NW
-
-NG 214.2
-Art. 20 ff.
-
-ARE
-
-A
+A*
 
 Ja
 
-16-NW
+22-NW
 
-Administrative Einteilungen NG 214.2
-(amtliche Vermessung), Er- Art. 20 ff.
-weiterungen und Mehranforderungen gemäss
-DM.01-AV-UR-SZ-OW-NW
+Inventar der geschützten Kulturdenkmäler von
+nationaler, regionaler und lokaler
+Bedeutung *
 
-ARE
+322.2,
+AFK
+Art. 5 ff.;
+322.21,
+§1*
 
-A
+X*
+
+A*
 
 Ja
 
-17-NW
+23-NW *
 
-Dienstbarkeiten (amtliche
-Vermessung)
+…
 
-ARE
+…
 
-A
+…
+
+…
+
+…
+
+…
+
+23a-NW * …
+
+…
+
+…
+
+…
+
+…
+
+…
+
+24-NW
+
+Inventar der Bodenaltertümer
+
+322.2,
+Staatsar- *
+Art. 4 ff.; chiv
+322.21, (STAR) *
+§1*
+
+A*
+
+Ja
+
+25-NW
+
+Archäologische 322.2,
+STAR *
+Bodenfunde
+Art. 32
+(Fundstellenplan) und 36,
+322.21,
+§§ 1 und
+13 *
 
 18
 
-RechtsStelle
+Rechts- Stelle
 grundlage
+Kanton
+(NG) *
 
-NG 214.2
-Art. 20 ff.
+ÖREBK ZB * DS *
+*
 
-ZB DS
+*
+
+B*
 
 214.21
 ID
 
 Bezeichnung
 
-RechtsStelle
+Rechts- Stelle
 grundlage
-
-ZB DS
-
-18-NW
-
-Kulturgüterschutz (kantonales Inventar und kantonaler Massnahmenplan)
-
-NG 322.1
-Art. 4, 5
-
-A
-
-19-NW
-
-Kulturgüterschutz (kommu- NG 322.1
-nales Inventar und kommu- Art. 4, 6
-naler Massnahmenplan)
-
-20-NW
-
-Inventar der Ortsbildschut- NG 322.2 AFK *
-zobjekte nationaler und re- Art. 4–7,
-gionaler Bedeutung
-NG 322.21
-§1
-
-21-NW
-
-Inventar der Ortsbildschut- NG 322.2 Gemeinde A
-zobjekte lokaler Bedeutung Art. 4–7,
-[AFK]
-NG 322.21
-§1
-
-22-NW
-
-Inventar der Denkmalschutzobjekte nationaler
-und regionaler Bedeutung
-
-NG 322.2 AFK
-Art. 4–7,
-NG 322.21
-§1
-
-23-NW
-
-Inventar der Denkmalschutzobjekte lokaler Bedeutung
-
-NG 322.2 Gemeinde A
-Art. 4–7,
-[AFK]
-NG 322.21
-§1
-
-Amt für
-Kultur
-(AFK) *
-
-Gemeinde A
-[AFK] *
-
-23a-NW * Inventar der schutzwürdi- NG 322.2 AFK
-gen Denkmalschutzobjekte Art. 4-7,
-NG322.21
-§1
-
-A
-
-A
-
-A
-
-24-NW
-
-Inventar der Bodenaltertümer
-
-25-NW
-
-Archäologische Bodenfun- NG 322.1 StAr
-de (Fundstellenplan)
-Art. 32, 36,
-NG 322.21
-§§ 1, 13
-
-B
+Kanton
+(NG) *
 
 26-NW
 
-Grabungsschutzgebiete
+Grabungsschutz- 322.2,
+STAR *
+gebiete
+Art. 34 *
 
-A
+27-NW
+
+Inventar der Naturschutzobjekte
+von nationaler
+und regionaler
+Bedeutung *
+
+331.1,
+Art. 6 ff.;
+331.11,
+§ 10 *
+
+28-NW
+
+Inventar der Naturschutzobjekte
+von lokaler Bedeutung *
+
+331.1,
+GemeinArt. 6 ff.; de
+331.11, [FNL] *
+§ 10 *
+
+29-NW
+
+Landschaftsschutz von nationaler und regionaler Bedeutung
+
+30-NW *
+
+ÖREBK ZB * DS *
+*
+
+X*
+
+A*
 
 Ja
 
-NG 322.2 Staatsar- A
-Art. 4–7,
-chiv (StAr)
-NG 322.21
-§1
+Fachstel- *
+le Naturund
+Landschaftsschutz
+(FNL) *
 
-NG 322.2
-Art. 34
+A*
 
-StAr
+Ja
+
+*
+
+A*
+
+Ja
+
+331.1,
+FNL *
+Art. 11,
+12, 14,
+15;
+331.11,
+§ 11;
+332.21 *
+
+X*
+
+A*
+
+Ja
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+31-NW
+
+Pflanzenschutzgebiete
+
+331.1,
+Art. 21;
+331.13,
+§5*
+
+FNL *
+
+*
+
+A*
+
+Ja
+
+32-NW
+
+Schutzgebiet
+Gnappiried
+
+NG
+332.12
+§§ 1, 3
+
+ARE
+
+*
+
+A*
+
+33-NW
+
+Schutzgebiet
+Stansstaderried
+
+NG
+332.14
+§§ 1, 2
+
+ARE
+
+*
+
+A*
 
 19
 
@@ -1827,243 +2177,345 @@ ID
 
 Bezeichnung
 
-RechtsStelle
-grundlage
-
-ZB DS
-
-27-NW
-
-Naturschutzobjekte nationaler und regionaler Bedeutung
-
-NG 331.1 ARE
-Art. 5, 6, 8,
-NG 331.11
-§ 10
-
-A
-
-28-NW
-
-Naturschutzobjekte lokaler NG 331.1 Gemeinde A
-Bedeutung
-Art. 5, 6, 8, [ARE]
-NG 331.11
-§ 10
-
-29-NW
-
-Landschaftsschutz von na- NG 331.1 ARE
-tionaler und regionaler Be- Art. 5, 6, 8,
-deutung
-NG 331.11
-§ 10
-
-30-NW
-
-Landschaftsschutz von lokaler Bedeutung
-
-NG 331.1 Gemeinde A
-Art. 5, 6, 8, [ARE]
-NG 331.11
-§ 10
-
-31-NW
-
-Pflanzenschutzgebiete
-
-NG 331.1 ARE
-Art. 21,
-NG 331.13
-§5
-
-A
-
-32-NW
-
-Schutzgebiet Gnappiried
-
-NG 332.12 ARE
-§§ 1, 3
-
-A
-
-33-NW
-
-Schutzgebiet Stansstader- NG 332.14 ARE
-ried
-§§ 1, 2
-
-A
-
 34-NW
 
-Zivilschutzkataster
+Zivilschutzkatas- 421.1,
+ter
+Art. 14
+Abs. 2 *
 
-NG 421.1 Amt für Mi- A
-Art. 14,
-litär und
-16–20, NG Zivilschutz
-421.11 §§ (AMZ) *
-13, 14
+Amt für
+*
+Militär
+und Zivilschutz *
+
+B*
 
 35-NW
 
 Landwertzonen
 
-NG 521.1 Steueramt A
-Art. 218,
-(StA)
-NG 521.11
-§ 81
+521.1 *
+
+Steueramt *
+
+*
+
+A*
+
+Ja
 
 36-NW
 
-Kommunaler Richtplan
+Kommunale
+611.1,
+Richtpläne (Sied- Art. 9 f.
+lungsleitbilder,
+und 13
+Verkehrsrichtplä- ff.;
+ne) *
+622.1,
+Art. 21 *
 
-NG 611.1 Gemeinde A
-Art. 12, 24, [ARE]
-29–31
+Gemeinde [Amt
+für
+Raumentwicklung;
+ARE] *
+
+*
+
+A*
+
+Ja
+
+37-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+38-NW *
+
+…
+
+…
+
+…*
+
+…
+
+…
+
+…
+
+39-NW *
+
+…
+
+…
+
+…*
+
+…
+
+…
+
+…
+
+40-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+41-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+42-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+43-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+44-NW
+
+Beitragsperime- 611.11,
+ter für öffentliche § 55 *
+Werke oder Werke in öffentlichem
+Interesse
+
+Gemeinde
+
+*
+
+A*
+
+Ja
+
+45-NW
+
+Leitungskataster 622.1,
+Amt für
+Elektrizität ÖfArt. 58 * Mobilität
+fentliche Be(AMO) *
+leuchtung (Kantonsstrassen) *
+
+*
+
+B*
+
+(Ja)
 
 20
 
-A
+Rechts- Stelle
+grundlage
+Kanton
+(NG) *
+
+ÖREBK ZB * DS *
+*
 
 214.21
 ID
 
 Bezeichnung
 
-RechtsStelle
+Rechts- Stelle
 grundlage
-
-37-NW
-
-Nutzungsplan kommunal
-(Erweiterung nach
-Kantonsrecht)
-
-NG 611.1 Gemeinde A
-Art. 12, 24, [ARE]
-32–83
-
-38-NW
-
-Baulinien entlang von Ver- NG 611.1
-kehrsanlagen und Leitun- Art. 41,
-gen
-NG 622.1
-Art. 28
-
-Gemeinde A
-[AMO] *
-
-39-NW
-
-Baulinien entlang von
-Gewässern
-
-NG 611.1
-Art. 41
-
-Gemeinde A
-[ANG/
-AFU] *
-
-40-NW
-
-Baulinien bei Natur- und
-Kulturobjekten, Aussichtspunkten und Hecken
-
-NG 611.1
-Art. 41
-
-Gemeinde A
-[ARE]
-
-41-NW
-
-Baubegrenzungslinien
-
-NG 611.1 Gemeinde A
-Art. 41, 42 [ARE]
-
-42-NW
-
-Bebauungspläne
-
-NG 611.1
-Art. 12,
-84–93
-
-Gemeinde A
-[ARE]
-
-43-NW
-
-Gestaltungspläne
-
-NG 611.1
-Art. 12,
-94–102
-
-Gemeinde A
-[ARE]
-
-44-NW
-
-Beitragsperimeter für öfNG 611.1
-fentliche Werke oder Wer- Art. 126–
-ke in öffentlichem Interesse 129
-
-Gemeinde A
-
-45-NW
-
-Leitungskataster Elektrizität NG 611.1
-Öffentliche Beleuchtung
-Art. 236,
-(National- und KantonsNG 622.1
-strassen)
-Art. 58
-
-AMO *
-
-B
-
-Ja
+Kanton
+(NG) *
 
 46-NW
 
-Leitungskataster Elektrizität NG 611.1
-Öffentliche Beleuchtung
-Art. 236,
+Leitungskataster 622.1,
+GemeinElektrizität ÖfArt. 58 * de
+fentliche Be[AMO] *
+leuchtung
 (Gemeindestrassen)
-NG 622.1
-Art. 58
 
-Gemeinde B
-[AMO] *
+*
 
-Ja
+B*
+
+(Ja)
 
 47-NW
 
-Leitungskataster Übrige
-Leitungen
+Leitungskataster 641.2,
+übrige LeitunArt. 7 *
+gen *
 
-Gemeinde B
-[AWE/
-AFU]
+Gemeinde [Amt
+für Umwelt und
+Energie;
+AUE] *
 
-Ja
+*
 
-NG 611.1
-Art. 236,
-NG 642.1
-Art. 2
+B*
 
-ZB DS
+(Ja)
+
+48-NW
+
+Leitungskataster 641.2,
+Fernwärme
+Art. 7 *
+
+Gemeinde
+[AUE] *
+
+*
+
+B*
+
+(Ja)
+
+49-NW
+
+Leitungskataster 641.2,
+Elektrizität
+Art. 7 *
+Stromversorgung
+
+Gemeinde
+[AUE] *
+
+*
+
+B*
+
+(Ja)
+
+50-NW
+
+Anlagenkataster
+Siedlungsentwässerung *
+
+631.1,
+GemeinArt. 88 * de
+[AUE] *
+
+*
+
+A*
+
+(Ja)
+
+51-NW
+
+Anlagenkataster
+Wasserversorgung *
+
+611.1,
+Art.
+136 *
+
+Gemeinde
+[AUE] *
+
+*
+
+B*
+
+(Ja)
+
+52-NW
+
+Leitungskataster 611.11,
+Telekommunika- § 55 *
+tion
+
+Gemeinde
+[AUE] *
+
+*
+
+B*
+
+(Ja)
+
+53-NW
+
+Leitungskataster 611.11,
+Kabelkommuni- § 55 *
+kation
+
+Gemeinde
+[AUE] *
+
+*
+
+B*
+
+(Ja)
+
+54-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+ÖREBK ZB * DS *
+*
 
 21
 
@@ -2072,241 +2524,278 @@ ID
 
 Bezeichnung
 
-RechtsStelle
+Rechts- Stelle
 grundlage
-
-48-NW
-
-Leitungskataster Fernwärme
-
-NG 611.1
-Art. 236,
-NG 642.1
-Art. 2
-
-Gemeinde B
-[AWE]
-
-Ja
-
-49-NW
-
-Leitungskataster Elektrizität NG 611.1
-Stromversorgung
-Art. 236,
-NG 642.1
-Art. 2
-
-Gemeinde B
-[AWE]
-
-Ja
-
-50-NW
-
-Leitungskataster Abwasser NG 611.1
-(Katasterplan SiedlungsArt. 236,
-entwässerung)
-NG 722.1
-Art. 14
-
-Gemeinde B
-[AFU]
-
-Ja
-
-51-NW
-
-Leitungskataster Wasser
-
-NG 611.1
-Art. 236
-
-Gemeinde B
-[AFU]
-
-Ja
-
-52-NW
-
-Leitungskataster Telekom- NG 611.1
-munikation
-Art. 236
-
-Gemeinde B
-[AFU]
-
-Ja
-
-53-NW
-
-Leitungskataster Kabelkommunikation
-
-NG 611.1
-Art. 236,
-NG 642.1
-Art. 2
-
-Gemeinde B
-[AWE]
-
-Ja
-
-54-NW
-
-Kaminfegerkreise
-
-NG 613.1
-Art. 25
-
-Justiz- und A
-Sicherheitsdirektion(JSD)
+Kanton
+(NG) *
 
 55-NW
 
 Feuerschutzplanung
 
-NG 613.1
-Art. 1, 2,
-30ff., NG
-613.11 §
-96 ff.
-
-Nidwaldner SachVersicherung
-(NSV)
+613.1 *
 
 56-NW
 
 Feuerungskontrolle
 
-NG 613.1 Gemeinde A
-Art. 19–23, [AFU]
-NG 613.11
-§ 65 ff.,
-NG 721.1
-Art. 35 ff.
+721.1,
+AUE *
+Art. 35 *
+
+57-NW
+
+Löschwasserver- 613.1,
+sorgung
+§§ 44
+ff. *
+
+58-NW
+
+ÖREBK ZB * DS *
+*
+
+Nidwald- *
+ner
+Sachversicherung
+(NSV) *
+
+A*
+
+*
+
+B*
+
+NSV
+
+*
+
+A*
+
+Strassenver622.1,
+zeichnis für Kan- Art. 5 ff.
+tonsstrassen *
+und 12;
+622.11,
+§§ 4 f. *
+
+AMO *
+
+*
+
+A*
+
+Ja
+
+59-NW
+
+Strassenver622.1,
+zeichnis für
+Art. 8
+Gemeindestras- ff. *
+sen, öffentliche
+Strassen privater
+Eigentümer und
+Privatstrassen
+
+Gemeinde
+[AMO] *
+
+*
+
+A*
+
+Ja
+
+60-NW
+
+Projektierung
+622.1,
+Strassen (allge- Art. 22a
+meine Linienfüh- ff. *
+rung und Regelquerschnitt) Kantonsstrassen *
+
+AMO *
+
+*
+
+A*
+
+61-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+62-NW
+
+Projektierungszo- 622.1,
+AMO *
+nen KantonsArt. 23 *
+strassen
+
+X*
+
+A*
+
+Ja
 
 22
 
-ZB DS
-
-A
+…
 
 214.21
 ID
 
 Bezeichnung
 
-RechtsStelle
+Rechts- Stelle
 grundlage
+Kanton
+(NG) *
 
-ZB DS
-
-57-NW
-
-Löschwasserversorgung
-
-NG 613.11 NSV
-§ 167
-
-A
-
-58-NW
-
-Strassenverzeichnis für
-NG 622.1 AMO *
-Nationalstrassen und Kan- Art. 5–7,
-tonsstrassen
-12, NG
-622.11 §§
-4–6, NG
-622.12
-
-59-NW
-
-Strassenverzeichnis für
-NG 622.1 Gemeinde A
-Gemeindestrassen, öffentli- Art. 8, 10– [AMO] *
-che Strassen privater
-12
-Eigentümer und Privatstrassen
-
-60-NW
-
-Planung der Kantonsstras- NG 622.1 AMO *
-sen
-Art. 20,
-NG 622.11
-§9
-
-A
-
-61-NW
-
-Verkehrsrichtplanung
-kantonal
-
-NG 622.1
-Art. 21
-
-ARE
-
-A
-
-62-NW
-
-Projektierungszonen Kantonsstrassen
-
-NG 622.1
-Art. 23
-
-Baudirekti- A
-on (BD)
+ÖREBK ZB * DS *
+*
 
 63-NW
 
-Baulinien Kantonsstrassen NG 622.1
-Art. 28
+Baulinien Kantonsstrassen
 
-BD
+622.1,
+AMO *
+Art. 28 *
 
-A
+X*
 
-64-NW
+A*
 
-Landumlegungs- und Enteignungsplan Kantonsstrassen
+Ja
 
-NG 622.1
-Art. 28
+64-NW *
 
-BD
+…
 
-B
+…
+
+…
+
+…
+
+…
 
 65-NW
 
-Planung Gemeindestrassen, öffentliche Strassen
-privater Eigentümer und
-Privatstrassen
+Projektierung
+622.1,
+GemeinStrassen (allge- Art. 20 * de
+meine Linienfüh[AMO] *
+rung und Regelquerschnitt)
+Gemeindestrassen, öffentliche
+Strassen privater
+Eigentümer und
+Privatstrassen *
 
-NG 622.1 Gemeinde A
-Art. 20,
-[AMO] *
-NG 622.11
-§§ 9
+*
+
+A*
+
+Ja
 
 66-NW
 
-Projektierungszonen
-NG 622.1
-Gemeindestrassen, öffentli- Art. 23
-che Strassen privater
-Eigentümer und Privatstrassen
+Projektierungszo- 622.1,
+Gemein- X *
+nen Gemeinde- Art. 23 * de
+strassen, öffentli[AMO] *
+che Strassen privater Eigentümer
+und Privatstrassen
 
-A
+A*
 
-Gemeinde A
-[AMO] *
+Ja
+
+67-NW *
+
+…
+
+…
+
+…*
+
+…
+
+…
+
+…
+
+68-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+69-NW
+
+Gewässerkataster *
+
+631.1,
+Art. 8;
+631.11,
+§2*
+
+Amt für
+*
+Wald
+und Naturgefahren
+(AWN) *
+
+A*
+
+Ja
+
+70-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+71-NW *
+
+…
+
+…
+
+…*
+
+…
+
+…
+
+…
+
+…
 
 23
 
@@ -2315,407 +2804,600 @@ ID
 
 Bezeichnung
 
-RechtsStelle
-grundlage
-
-67-NW
-
-Landumlegungs- und Enteignungsplan Gemeindestrassen und öffentliche
-Strassen privater Eigentümer
-
-NG 622.1 Gemeinde B
-Art. 35 ff., [AMO] *
-NG 622.11
-§ 20
-
-68-NW
-
-Verkehrsrichtplan kommu- NG 622
-nal
-Art. 21
-
-69-NW
-
-Gewässernetz
-
-70-NW
-
-Verzeichnis über die öffent- NG 631.1 AFU
-lichen GrundwasservorArt. 56,
-kommen (Grundwasserver- NG 631.11
-zeichnis)
-§§ 30–32
-
-A
-
-71-NW
-
-Wasserbauplanung
-
-NG 631.11 ANG/
-§6
-Gemeinden *
-
-A
-
 72-NW
 
-Wasserrechtsverzeichnis
+Wasserrechtsver- 631.1,
+zeichnis
+Art. 8;
+631.11,
+§3*
 
-NG 631.1 AFU
-Art. 55,
-NG 631.11
-§ 31
+AUE *
 
-A
+*
 
-73-NW
+A*
 
-Netzgebiet Stromversorgung
+Ja
 
-NG 641.21 Netzbetrei- B
-§2
-ber [AWE]
+73-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
 
 74-NW
 
-Parkflächen des Kantons
+Parkierungsflächen des
+Kantons *
 
-NG
-Hochbau- A
-651.112 § amt (HBA)
-3
+651.112, Hochbau *
+§3*
+amt *
+
+A*
+
+Ja
 
 75-NW
 
-Öffentlicher Verkehr: Tarif- NG 652.1 BD
-zonen, Linien, Haltestellen, §§ 1 ff., 15
-öV-Güteklassen
+Öffentlicher Ver- 652.1 *
+kehr: Tarifzonen,
+Linien, Haltestellen, ÖV-Güteklassen *
 
-A
+AMO *
+
+*
+
+A*
+
+Ja
 
 76-NW
 
-Nicht eidgenössisch konzessionierte Seilbahnen
+Nicht eidgenös- 653.11,
+sisch konzessio- Art. 2 *
+nierte Seilbahnen
 und Skilifte
 
-NG 653.11 AWE
-Art. 2
+AWN *
 
-A
+*
 
-77-NW
+A*
 
-Schifffahrt: Standplätze
+Ja
 
-NG 654.1
-Art. 4
+77-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+78-NW
+
+Schifffahrt:
+Wasserflächen
+für Fahrten mit
+Wasserski und
+ähnlichen Geräten
+
+654.11,
+§1*
+
+Kantons- *
+polizei
+(KAPO) *
+
+A*
+
+Ja
+
+79-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+80-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+81-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+82-NW
+
+Abfallsammel721.1,
+Gemeinstellen und Sam- Art. 16 * de
+meltouren
+[AUE] *
+
+*
+
+A*
+
+Ja
+
+83-NW
+
+Wärmenutzung
+(Erdsondenkataster)
+
+*
+
+A*
+
+Ja
 
 24
 
-ZB DS
+Rechts- Stelle
+grundlage
+Kanton
+(NG) *
 
-Gemeinde A
-[ARE]
+631.1,
+AUE *
+Art. 71 *
 
-NG 631.1 ANG *
-Art. 1–3, 5
-
-A
-
-Verkehrs- A
-sicherheitszentrum (VSZ)
+ÖREBK ZB * DS *
+*
 
 214.21
 ID
 
 Bezeichnung
 
-RechtsStelle
+Rechts- Stelle
 grundlage
+Kanton
+(NG) *
 
-ZB DS
-
-78-NW
-
-Schifffahrt: Wasserflächen
-für Fahrten mit Wasserski
-und ähnlichen Geräten
-
-NG 654.11 AFJ
-§1
-
-A
-
-79-NW
-
-Schifffahrt: Kataster der
-NG 654.11 JSD
-angebrachten Schifffahrts- § 2, 5
-zeichen
-
-A
-
-80-NW
-
-Seeuferkilometrierung
-
-A
-
-81-NW
-
-Sammelstellen und Wasen- NG 717.1 Laboratori- A
-plätze für die Entsorgung
-Art. 14, 16 um der Urtierischer Nebenprodukte
-kantone
-(LDU)
-
-82-NW
-
-Abfallsammelstellen und
-Sammeltouren
-
-NG 721.1
-Art. 16
-
-83-NW
-
-Wärmenutzung (Erdsondenkataster)
-
-NG 721.11 AFU
-§ 3, NG
-722.1 § 3
-
-A
+ÖREBK ZB * DS *
+*
 
 84-NW
 
 Tankkataster
 
-NG 722.1
-Art. 20
+631.1,
+AUE *
+Art. 94 *
 
-B
+*
 
-85-NW
+B*
 
-Ökologische Ausgleichsflä- NG 821.1 Amt für
-chen (Bewirtschaftungsver- Art. 3 ff.,
-Landwirtträge)
-NG 821.11 schaft
-§§ 11 ff.
-(ALW)/
-ARE
+85-NW *
 
-A
+…
 
-86-NW
+…
 
-Hochstammbäume
+…
 
-NG 821.1 ALW
-Art. 3a,
-NG 821.11
-§§ 1–5
+…
 
-A
+…
 
-87-NW
+…
 
-Landumlegung (Landwirtschaft)
+86-NW *
 
-NG 821.11 ALW
-§ 36
+…
 
-A
+…
 
-88-NW
+…
 
-Produktionsgebiete und -la- NG 821.12 ALW
-gen Weinbau
-§2
+…
 
-A
+…
+
+…
+
+87-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+88-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
 
 89-NW
 
 Landwirtschaftliche Pacht
 
+825.11,
+§8*
+
+Amt für
+*
+Landwirtschaft *
+
+A*
+
+90-NW
+
+Forstliche
+Betriebspläne
+
+831.1,
+Art. 27;
+831.11,
+§§ 16
+ff. *
+
+AWN *
+
+*
+
+B*
+
+91-NW
+
+Forstkreise und
+Forstreviere
+
+831.1,
+Art. 47;
+831.11,
+§ 21 *
+
+AWN *
+
+*
+
+A*
+
+Ja
+
+92-NW
+
+Wildtierkorridore
+
+841.1,
+AFJ
+Art. 25 *
+
+*
+
+A*
+
+Ja
+
+93-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+94-NW
+
+Patent- und
+Pachtkreise (Fischerei)
+
+842.1
+Art. 6,
+11, 23 *
+
+AFJ
+
+*
+
+A*
+
+Ja
+
+95-NW
+
+Fischschongebie- 842.1,
+AFJ
+te *
+Art. 43 *
+
+*
+
+A*
+
+Ja
+
+96-NW
+
+Erdbebenmikrozonierung
+
+867.1 *
+
+NSV
+
+*
+
+A*
+
+Ja
+
+97-NW *
+
+…
+
+…
+
+…*
+
+…
+
+…
+
+…
+
+98-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+
+99-NW *
+
+…
+
+…
+
+…
+
+…
+
+…
+
+…
+25
+
+214.21
+ID
+
+Rechts- Stelle
+grundlage
+Kanton
+(NG) *
+
+ÖREBK ZB * DS *
+*
+
+100-NW * …
+
+…
+
+…
+
+…
+
+…
+
+…
+
+101-NW * …
+
+…
+
+…
+
+…
+
+…
+
+…
+
+102-NW * Baugesuche
+
+611.1,
+GemeinArt. 143; de [ARE]
+611.11,
+§§ 42 ff.
+
+B
+
+103-NW * Kataster über
+umweltrelevante
+Anlagen und
+Betriebe (Industrie- und Gewerbekataster)
+
+721.1,
+Art. 12
+
+AUE
+
+B
+
+104-NW * Baulinien
+622.1,
+Gemeindestras- Art. 28
+sen, öffentliche
+Strassen privater
+Eigentümer, Privatstrassen
+
+Gemein- X
+de
+[AMO]
+
 A
 
-NG 654.11 AFU
+Ja
 
-NG 825.3
-§3
+105-NW * Kataster der Ge- 631.1,
+fahrengebiete
+Art. 9
+und Abflusskorridore
 
-Gemeinde A
-[AFU]
+AWN
 
-AFU
+A
 
-ALW
+Ja
 
-25
+106-NW * Seeuferkonzept
+Vierwaldstättersee
+
+AWN
+
+A
+
+107-NW * Versorgungsge- 631.1,
+biete der öffentli- Art. 134
+chen Wasserversorgungsorganisationen
+
+Gemeinde [AUE]
+
+A
+
+108-NW * Wasserversorgungsplan
+
+Gemeinde [AUE]
+
+A
+
+26
+
+Bezeichnung
+
+631.1,
+Art. 10
+
+631.1,
+Art. 135
+
+Ja
 
 214.21
 ID
 
 Bezeichnung
 
-RechtsStelle
-grundlage
-
-ZB DS
-
-90-NW
-
-Forstliche Betriebspläne
-
-NG 831.1 AWE
-Art. 27,
-NG 831.11
-§§ 16–19
-
-B
-
-91-NW
-
-Forstkreise und Forstrevie- NG 831.1 AWE
-re
-Art. 47,
-NG 831.11
-§ 21
-
-A
-
-92-NW
-
-Wildtierkorridore
-
-AFJ
-
-A
-
-93-NW
-
-Jagd- und Feldschiessplät- NG
-AFJ
-ze
-841.111 §
-12
-
-A
-
-94-NW
-
-Patent- und Pachtkreise
-(Fischerei)
-
-NG 842.1 AFJ
-Art. 5, NG
-842.11 §
-7, NG
-842.111
-
-A
-
-95-NW
-
-Fischerei örtliche Einschränkungen
-
-NG 842.21 AFJ
-§§ 21–23
-
-A
-
-96-NW
-
-Erdbebenmikrozonierung
-
-NG 867.1
-Art. 57
-
-A
-
-97-NW
-
-Strassensignalisationskataster
-
-NG 911.11 AMO *
-§ 14
-
-A
-
-98-NW
-
-Rayonverbot (Sportveranstaltungen)
-
-NG 923.1
-Art. 4, 5
-
-KAPO
-
-C
-
-99-NW
-
-Orthofoto kantonal
-
-RRB
-
-ARE
-
-A
-
-100-NW
-
-Luftbilder kantonal
-
-RRB
-
-ARE
-
-A
-
-101-NW
-
-Historische Karten und Plä- Auftrag zur ARE
-ne
-Beschaffung
-
-A
-
+109-NW * Inventar der
+schutzwürdigen
+Gebäude und
+Baugruppen
 2
 
-NG 841.1
-Art. 25
+Rechts- Stelle
+grundlage
+Kanton
+(NG) *
+322.2,
+Art. 5;
+322.21,
+§1
+
+AFK
+
+ÖREBK ZB * DS *
+*
+
+A
+
+Ja
 
 Legende:
 
 ID = Identifikator
 Stelle = zuständige Stelle [Fachstelle des Kantons]
-26
-
-NSV
-
-214.21
+ÖREBK = Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 ZB = Zugangsberechtigung
-DS = Download Service
-3
-
-Zugangsberechtigung:
-
 A = öffentlich
 B = beschränkt öffentlich
 C = nicht öffentlich
+DS = Download Service
+Ja = generell
+(Ja) = nur für Berechtigte *
+3
+
+…*
 
 27
 
 214.21
 Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
@@ -2948,26 +3630,3752 @@ geändert
 eingefügt
 
 2022-029
+
+26.09.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "167" / "Bezeichnung"
+
+geändert
+
+2023-046
+
+26.09.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "174" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-046
+
+26.09.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "94-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-046
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "Rechtsgrundlage
+Kanton (NG)"
+
+umbenannt
+
+2023-047
 
 28
 
 Fundstelle
 
 214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "7" / "Rechtsgrundla- geändert
+ge Kanton (NG)"
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "ÖREBK"
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "8" / "Rechtsgrundla- geändert
+ge Kanton (NG)"
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "14" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "17" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "17" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "23"
+
+umbenannt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "23" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "23" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "23" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "23B"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "26" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "26" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "26" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "27" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "27" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "27" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "28" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "28" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "28" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "29" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "29" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "29" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "51" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "51" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "52" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "52" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "54" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "55" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+umbenannt
+
+29
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "56" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "57" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "58" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "59" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "60" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "61" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "61" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "62" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "63" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "64" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "66" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "66" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "66" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "67A" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "67B" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "68" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "68" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "69" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "73A" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "73A" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "73A" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "73A" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "73B" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "73B" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "73B" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "73C"
+
+eingefügt
+
+2023-047
+
+30
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "74" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "76A" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "76A" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "76A" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "76B" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "76B" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "79A" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "79A" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "79B" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "81" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "81" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "81" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "100" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "100" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "100" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "113" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "113" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "114" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "114" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "115"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "116" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "116" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "116" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "122" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "122" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "125" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "125" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "125" / "Stelle"
+
+geändert
+
+2023-047
+
+31
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "128" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "128" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "129" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "129" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "130" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "130" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "130" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "131" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "131" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "131" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "132" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "132" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "132" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "134" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "134" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "134" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "136" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "136" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "136" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "138" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "138" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "139" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "139" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "139" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "140" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "140" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "141" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "141" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "144" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+32
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "144" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "144" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "145" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "145" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "151" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "152"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "153" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "154" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "154" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "156"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "157" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "157" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "157" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "157" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "159" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "159" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "159" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "160" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "160" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "160" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "161" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "161" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "166" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "166" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "167" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "167" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "167" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "168" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+33
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "168" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "172" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "174" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "182" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "182" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "183" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "183" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "184" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "185" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "185" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "187" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "187" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "188" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "188" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "189" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "189" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "190" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "190" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "190" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "191" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "191" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "192" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "192" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "194" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "194" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "195"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "199"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "210"
+
+eingefügt
+
+2023-047
+
+34
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 1, Tabelle, "227"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 2
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 3
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A1-1 Abs. 4
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "1-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "Rechtsgrundlage
+Kanton (NG)"
+
+umbenannt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "ÖREBK"
+
+umbenannt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "ZB"
+
+umbenannt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "DS"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "2-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "3-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "3-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "3-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "4-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "4-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "4-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "5-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "5-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "5-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "6-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "6-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "6-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "7-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "7-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "7-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "8-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "9-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "10-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "11-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "12-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "13-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "14-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "15-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "16-NW"
+
+aufgehoben 2023-047
+
+35
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "17-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "18-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "18-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "18-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "19-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "19-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "19-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "21-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "21-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "21-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "21-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "22-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "22-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "22-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "22-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "23-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "23a-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "24-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "24-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "24-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "24-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "25-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "25-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "25-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "25-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "26-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "26-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+36
+
+Fundstelle
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "26-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "26-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "29-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "29-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "29-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "29-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "30-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "31-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "31-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "31-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "31-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "32-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "32-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "33-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "33-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "35-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "35-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "35-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "35-NW" / "ZB"
+
+geändert
+
+2023-047
+
+37
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "37-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "38-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "39-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "40-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "41-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "42-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "43-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "44-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "44-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "44-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "46-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "46-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "46-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "48-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "48-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "48-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "48-NW" / "ZB"
+
+geändert
+
+2023-047
+
+38
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "49-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "49-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "49-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "49-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "52-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "52-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "52-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "52-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "53-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "53-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "53-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "53-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "54-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "55-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "55-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "55-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "55-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "56-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "56-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "56-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "56-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "57-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+39
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "57-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "57-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "59-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "59-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "59-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "61-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "62-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "62-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "62-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "62-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "63-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "63-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "63-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "63-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "64-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "66-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "66-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "66-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "67-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "68-NW"
+
+aufgehoben 2023-047
+
+40
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "70-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "71-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "72-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "72-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "72-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "72-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "73-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "76-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "76-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "76-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "76-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "77-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "78-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "78-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "78-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "78-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "79-NW"
+
+aufgehoben 2023-047
+
+41
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "80-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "81-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "82-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "82-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "82-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "82-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "83-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "83-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "83-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "83-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "84-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "84-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "84-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "84-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "85-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "86-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "87-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "88-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "89-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "89-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "89-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "89-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "90-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "90-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "90-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "90-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "91-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "91-NW" / "Stelle"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "91-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "91-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "92-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "92-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "92-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "93-NW"
+
+aufgehoben 2023-047
+
+42
+
+Fundstelle
+
+214.21
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "94-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "94-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "94-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "95-NW" / "Bezeichnung"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "95-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "95-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "95-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "96-NW" / "Rechtsgrundlage Kanton (NG)"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "96-NW" / "ÖREBK"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "96-NW" / "ZB"
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "97-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "98-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "99-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "100-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "101-NW"
+
+aufgehoben 2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "102-NW"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "103-NW"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "104-NW"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "105-NW"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "106-NW"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "107-NW"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "108-NW"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 1, Tabelle, "109-NW"
+
+eingefügt
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 2
+
+geändert
+
+2023-047
+
+12.12.2023 01.01.2024
+
+§ A2-1 Abs. 3
+
+aufgehoben 2023-047
+
+43
+
+214.21
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss Inkrafttreten
-
-Änderung
+Beschluss Inkrafttreten Änderung
 
 Erlass
 
 25.09.2012 01.12.2012
 
+Fundstelle
+
 Erstfassung A 2012, 1861
 
-Fundstelle
+§ A1-1 Abs. 1, Tabelle, "7" / "Rechtsgrundla- 12.12.2023 01.01.2024
+ge Kanton (NG)"
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "Rechtsgrundlage
+Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+umbenannt
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "ÖREBK"
+
+12.12.2023 01.01.2024
+
+umbenannt
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "8" / "Rechtsgrundla- 12.12.2023 01.01.2024
+ge Kanton (NG)"
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "14" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A1-1 Abs. 1, Tabelle, "14" / "Stelle"
 
@@ -2977,6 +7385,325 @@ geändert
 
 2022-023
 
+§ A1-1 Abs. 1, Tabelle, "17" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "17" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "23"
+
+12.12.2023 01.01.2024
+
+umbenannt
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "23" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "23" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "23" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "23B"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A1-1 Abs. 1, Tabelle, "26" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "26" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "26" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "27" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "27" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "27" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "28" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "28" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "28" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "29" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "29" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "29" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "51" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "51" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+44
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A1-1 Abs. 1, Tabelle, "52" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "52" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "54" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "55" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "56" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "57" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "58" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "59" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "60" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "61" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "61" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "62" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "63" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "64" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "66" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "66" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "66" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "67A" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
 § A1-1 Abs. 1, Tabelle, "67A" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -2984,6 +7711,14 @@ geändert
 geändert
 
 2022-023
+
+§ A1-1 Abs. 1, Tabelle, "67B" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A1-1 Abs. 1, Tabelle, "67B" / "Stelle"
 
@@ -2993,6 +7728,175 @@ geändert
 
 2022-023
 
+§ A1-1 Abs. 1, Tabelle, "68" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "68" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "69" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "73A" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "73A" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+45
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A1-1 Abs. 1, Tabelle, "73A" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "73A" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "73B" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "73B" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "73B" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "73C"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "74" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "76A" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "76A" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "76A" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "76B" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "76B" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "79A" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "79A" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "79B" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
 § A1-1 Abs. 1, Tabelle, "79B" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -3000,6 +7904,22 @@ geändert
 geändert
 
 2022-023
+
+§ A1-1 Abs. 1, Tabelle, "81" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "81" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A1-1 Abs. 1, Tabelle, "81" / "Stelle"
 
@@ -3009,6 +7929,285 @@ geändert
 
 2022-023
 
+§ A1-1 Abs. 1, Tabelle, "81" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "100" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "100" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "100" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "113" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "113" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "114" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "114" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "115"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A1-1 Abs. 1, Tabelle, "116" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "116" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+46
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A1-1 Abs. 1, Tabelle, "116" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "122" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "122" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "125" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "125" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "125" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "128" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "128" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "129" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "129" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "130" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "130" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "130" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "131" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "131" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "131" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "132" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "132" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "132" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "134" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "134" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "134" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "136" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
 § A1-1 Abs. 1, Tabelle, "136" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -3016,6 +8215,420 @@ geändert
 geändert
 
 2022-023
+
+§ A1-1 Abs. 1, Tabelle, "136" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "136" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "138" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "138" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "139" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+47
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A1-1 Abs. 1, Tabelle, "139" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "139" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "140" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "140" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "141" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "141" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "144" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "144" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "144" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "145" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "145" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "151" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "152"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A1-1 Abs. 1, Tabelle, "153" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "154" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "154" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "156"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A1-1 Abs. 1, Tabelle, "157" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "157" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "157" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "157" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "159" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "159" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "159" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "160" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "160" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "160" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "161" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+48
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A1-1 Abs. 1, Tabelle, "161" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "166" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "166" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "167" / "Bezeichnung"
+
+26.09.2023 01.01.2024
+
+geändert
+
+2023-046
+
+§ A1-1 Abs. 1, Tabelle, "167" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "167" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "167" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "168" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "168" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "172" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "174" / "Rechtsgrundlage Kanton (NG)"
+
+26.09.2023 01.01.2024
+
+geändert
+
+2023-046
+
+§ A1-1 Abs. 1, Tabelle, "174" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "182" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "182" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "183" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "183" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "184" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A1-1 Abs. 1, Tabelle, "184" / "Stelle"
 
@@ -3025,6 +8638,87 @@ geändert
 
 2022-023
 
+§ A1-1 Abs. 1, Tabelle, "185" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "185" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "187" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "187" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "188" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "188" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "189" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "189" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+49
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A1-1 Abs. 1, Tabelle, "190" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
 § A1-1 Abs. 1, Tabelle, "190" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -3032,6 +8726,30 @@ geändert
 geändert
 
 2022-023
+
+§ A1-1 Abs. 1, Tabelle, "190" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "190" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "191" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A1-1 Abs. 1, Tabelle, "191" / "Stelle"
 
@@ -3041,6 +8759,38 @@ geändert
 
 2022-023
 
+§ A1-1 Abs. 1, Tabelle, "191" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "192" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "192" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "194" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
 § A1-1 Abs. 1, Tabelle, "194" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -3048,6 +8798,308 @@ geändert
 geändert
 
 2022-023
+
+§ A1-1 Abs. 1, Tabelle, "194" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "195"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "199"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "210"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A1-1 Abs. 1, Tabelle, "227"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A1-1 Abs. 2
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A1-1 Abs. 3
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A1-1 Abs. 4
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "1-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "Rechtsgrundlage
+Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+umbenannt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "ÖREBK"
+
+12.12.2023 01.01.2024
+
+umbenannt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "ZB"
+
+12.12.2023 01.01.2024
+
+umbenannt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "DS"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "2-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "3-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "3-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "3-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "4-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "4-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "4-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "5-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "5-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+50
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "5-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "6-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "6-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "6-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "7-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "7-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "7-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "8-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "9-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "10-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "11-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "12-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "13-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "14-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "15-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "16-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "17-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "18-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A2-1 Abs. 1, Tabelle, "18-NW" / "Stelle"
 
@@ -3057,6 +9109,30 @@ geändert
 
 2022-023
 
+§ A2-1 Abs. 1, Tabelle, "18-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "18-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "19-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
 § A2-1 Abs. 1, Tabelle, "19-NW" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -3064,6 +9140,38 @@ geändert
 geändert
 
 2022-023
+
+§ A2-1 Abs. 1, Tabelle, "19-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "19-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A2-1 Abs. 1, Tabelle, "20-NW" / "Stelle"
 
@@ -3073,13 +9181,409 @@ geändert
 
 2022-023
 
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "20-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "21-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "21-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "21-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+51
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "21-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "22-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "22-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "22-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "22-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "23-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
 § A2-1 Abs. 1, Tabelle, "23a-NW"
 
 18.10.2022 01.01.2023
 
 eingefügt
 
+§ A2-1 Abs. 1, Tabelle, "23a-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "24-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "24-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "24-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "24-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "25-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "25-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "25-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "25-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "26-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "26-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "26-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "26-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "27-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "28-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "29-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "29-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+52
+
 2022-029
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "29-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "29-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "30-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "31-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "31-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "31-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "31-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "32-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "32-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "33-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "33-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A2-1 Abs. 1, Tabelle, "34-NW" / "Stelle"
 
@@ -3089,13 +9593,125 @@ geändert
 
 2022-023
 
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "34-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "35-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "35-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "35-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "35-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "36-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "37-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "38-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
 § A2-1 Abs. 1, Tabelle, "38-NW" / "Stelle"
 
 21.06.2022 01.07.2022
 
 geändert
 
-2022-023
+§ A2-1 Abs. 1, Tabelle, "39-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
 
 § A2-1 Abs. 1, Tabelle, "39-NW" / "Stelle"
 
@@ -3103,7 +9719,81 @@ geändert
 
 geändert
 
+§ A2-1 Abs. 1, Tabelle, "40-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "41-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "42-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "43-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
 2022-023
+2022-023
+
+53
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "44-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "44-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "44-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A2-1 Abs. 1, Tabelle, "45-NW" / "Stelle"
 
@@ -3113,6 +9803,38 @@ geändert
 
 2022-023
 
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "45-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "46-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
 § A2-1 Abs. 1, Tabelle, "46-NW" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -3120,6 +9842,389 @@ geändert
 geändert
 
 2022-023
+
+§ A2-1 Abs. 1, Tabelle, "46-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "46-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "47-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "48-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "48-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "48-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "48-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "49-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "49-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "49-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "49-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "50-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+54
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "51-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "52-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "52-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "52-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "52-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "53-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "53-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "53-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "53-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "54-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "55-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "55-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "55-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "55-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "56-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "56-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "56-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "56-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "57-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "57-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "57-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A2-1 Abs. 1, Tabelle, "58-NW" / "Stelle"
 
@@ -3129,6 +10234,30 @@ geändert
 
 2022-023
 
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "58-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "59-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
 § A2-1 Abs. 1, Tabelle, "59-NW" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -3136,6 +10265,47 @@ geändert
 geändert
 
 2022-023
+
+55
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "59-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "59-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A2-1 Abs. 1, Tabelle, "60-NW" / "Stelle"
 
@@ -3145,6 +10315,114 @@ geändert
 
 2022-023
 
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "60-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "61-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "62-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "62-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "62-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "62-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "63-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "63-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "63-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "63-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "64-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
 § A2-1 Abs. 1, Tabelle, "65-NW" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -3152,6 +10430,30 @@ geändert
 geändert
 
 2022-023
+
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "65-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "66-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A2-1 Abs. 1, Tabelle, "66-NW" / "Stelle"
 
@@ -3161,13 +10463,55 @@ geändert
 
 2022-023
 
+§ A2-1 Abs. 1, Tabelle, "66-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "66-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "67-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
 § A2-1 Abs. 1, Tabelle, "67-NW" / "Stelle"
 
 21.06.2022 01.07.2022
 
 geändert
 
-2022-023
+§ A2-1 Abs. 1, Tabelle, "68-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
 
 § A2-1 Abs. 1, Tabelle, "69-NW" / "Stelle"
 
@@ -3177,6 +10521,53 @@ geändert
 
 2022-023
 
+56
+
+2022-023
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "69-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "70-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "71-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
 § A2-1 Abs. 1, Tabelle, "71-NW" / "Stelle"
 
 21.06.2022 01.07.2022
@@ -3185,12 +10576,678 @@ geändert
 
 2022-023
 
+§ A2-1 Abs. 1, Tabelle, "72-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "72-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "72-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "72-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "73-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "74-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "75-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "76-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "76-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "76-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "76-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "77-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "78-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "78-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "78-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "78-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "79-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "80-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "81-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+57
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "82-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "82-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "82-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "82-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "83-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "83-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "83-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "83-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "84-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "84-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "84-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "84-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "85-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "86-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "87-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "88-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "89-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "89-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "89-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "89-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "90-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "90-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "90-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "90-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "91-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "91-NW" / "Stelle"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "91-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "91-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "92-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "92-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "92-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "93-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "94-NW" / "Rechtsgrundlage Kanton (NG)"
+
+26.09.2023 01.01.2024
+
+geändert
+
+58
+
+2023-046
+
+214.21
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A2-1 Abs. 1, Tabelle, "94-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "94-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "94-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "95-NW" / "Bezeichnung"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "95-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "95-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "95-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "96-NW" / "Rechtsgrundlage Kanton (NG)"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "96-NW" / "ÖREBK"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "96-NW" / "ZB"
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "97-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
 § A2-1 Abs. 1, Tabelle, "97-NW" / "Stelle"
 
 21.06.2022 01.07.2022
 
 geändert
 
+§ A2-1 Abs. 1, Tabelle, "98-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "99-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "100-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "101-NW"
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
+§ A2-1 Abs. 1, Tabelle, "102-NW"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "103-NW"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "104-NW"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "105-NW"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "106-NW"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "107-NW"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "108-NW"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A2-1 Abs. 1, Tabelle, "109-NW"
+
+12.12.2023 01.01.2024
+
+eingefügt
+
+2023-047
+
+§ A2-1 Abs. 2
+
+12.12.2023 01.01.2024
+
+geändert
+
+2023-047
+
+§ A2-1 Abs. 3
+
+12.12.2023 01.01.2024
+
+aufgehoben 2023-047
+
 2022-023
 
-29
+59
