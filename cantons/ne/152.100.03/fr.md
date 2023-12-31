@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d’organisation du Département du développement territorial et de l’environnement"
 lang: "fr"
-version: "2021-07-05"
-source: "https://www.lexfind.ch/tolv/207736/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235031/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ juillet
 Règlement
 d’organisation du Département du développement
 territorial et de l’environnement (RO-DDTE)
+
+État au
+1er janvier 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’État et de l'administration cantonale
@@ -42,11 +45,12 @@ promotion de la domiciliation.
 Organisation
 
 Art. 2
-2
+
+Le département dispose d’un secrétariat général.
 
 1
 
-Le département dispose d’un secrétariat général.
+2
 
 Il comprend les services suivants :
 
@@ -78,22 +82,23 @@ services
 
 Art. 3 1La cheffe ou le chef du département rencontre régulièrement les cheffe-s des services et des autres entités, sous forme de réunion générale ou
 individuelle.
-La ou le secrétaire général participe à ces réunions et assure la liaison entre la
-cheffe ou le chef du département et les services.
 2
 
+La ou le secrétaire général participe à ces réunions et assure la liaison entre la
+cheffe ou le chef du département et les services.
 3
-
-Compétences
 
 Le secrétariat des rencontres est assuré par les services.
 
+Compétences
+
 Art. 4
-2
 
 1
 
 Les compétences des services sont fixées par le présent règlement.
+
+2
 
 L'attribution de tâches ou de mandats spéciaux est réservée.
 
@@ -102,9 +107,9 @@ Tâches
 
 Art 5 1Le secrétariat général est chargé des tâches de coordination, de
 planification, de conseil et d'information.
-2
-
 Il a pour champ d’activité :
+
+2
 
 a) le conseil et l’assistance de la cheffe ou du chef du département ;
 b) la gestion et l’administration du secrétariat de la cheffe ou du chef du
@@ -126,11 +131,11 @@ Service de
 l'aménagement du
 territoire
 
-Art. 6
-
-1
+Art. 64)
 
 Le service de l’aménagement du territoire a pour champ d’activité :
+
+1
 
 a) l’élaboration, la gestion et la révision des plans directeurs cantonaux ;
 b) l'application de la législation en matière d'aménagement du territoire,
@@ -138,19 +143,22 @@ d'espaces réservés aux eaux et de l'information, y compris l'exploitation de
 l'observatoire du territoire ;
 c) la direction de la communauté de travail pour l’aménagement du territoire
 (CTAT) ;
-d) l'octroi des autorisations en matière de manifestations sportives ;
+d) abrogée ;
 e) la mise en circulation des dossiers de permis de construire dans les services
 concernés, cas échéant la mise à l'enquête publique des demandes de
 permis de construire ;
-f) la synthèse et la communication des préavis dans la procédure d’octroi des
-permis de construire ;
+
 3)
+4)
 
 2
 
 RSN 601
+Teneur selon A du 20 décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024
 
 152.100.03
+f) la synthèse et la communication des préavis dans la procédure d’octroi des
+permis de construire ;
 g) la haute surveillance en matière de police des constructions ;
 h) l'exploitation métier de l'application informatique de gestion des permis de
 construire ;
@@ -204,13 +212,14 @@ des communes ayant reçu cette délégation ;
 d) la promotion des énergies renouvelables et de l'efficacité énergétique en
 général ;
 e) la gestion des éventuels programmes de subventions ;
+3
+
+152.100.03
 f) l'information en matière d'énergie.
 2
 
 En matière de protection de l'environnement, il a pour champ d’activité :
-3
 
-152.100.03
 a) l’application des législations en matière de protection de l'équilibre
 écologique, du sol, des eaux, de l'air, contre le rayonnement non ionisant,
 d'exposition au radon et de lutte contre le bruit, en matière de déchets, de
@@ -256,13 +265,13 @@ e) la création d’un réseau pour la biodiversité ;
 f) la gestion durable des ressources naturelles renouvelables sous sa
 responsabilité, qu'il s'agisse de biens à valeur économique ou de prestations
 d'utilité publique ;
-g) la gestion des forêts publiques et d’autres biens immobiliers servant aux
-intérêts de la faune, des forêts et de la nature, ainsi que l'utilisation des grèves
-des lacs et des cours d'eau faisant partie du domaine de l'État ;
 
 4
 
 152.100.03
+g) la gestion des forêts publiques et d’autres biens immobiliers servant aux
+intérêts de la faune, des forêts et de la nature, ainsi que l'utilisation des grèves
+des lacs et des cours d'eau faisant partie du domaine de l'État ;
 h) la collaboration avec les propriétaires fonciers et les exploitant-te-s
 concernés par l'application des législations sur la faune, les forêts et la
 nature ;
@@ -285,9 +294,9 @@ l'agriculture
 
 Art. 11
 
-1
-
 Le service de l'agriculture a pour champ d’activité :
+
+1
 
 a) l’application de la législation en matière d'améliorations foncières et de droit
 agricole ;
@@ -311,19 +320,20 @@ et les essais dans le domaine de la viti-viniculture, la gestion des vignes et l
 vente des vins de l'État ;
 k) la gestion et l’administration d’Evologia, dans des buts de réinsertion sociale
 et professionnelle, de formation et de sensibilisation à la terre et à la nature.
-Il constitue l'antenne neuchâteloise du service intercantonal BE-FR-NE de
-consultation en économie fromagère (Casei).
-2
 
 5
 
 152.100.03
+Il constitue l'antenne neuchâteloise du service intercantonal BE-FR-NE de
+consultation en économie fromagère (Casei).
+2
+
 Service de la
 consommation et
 des affaires
 vétérinaires
 
-Art. 12 1Le service de la consommation et des affaires vétérinaires a pour
+Art. 125) 1Le service de la consommation et des affaires vétérinaires a pour
 champ d’activité :
 a) la protection des consommatrices et consommateurs dans les domaines de
 la sécurité alimentaire, des eaux de baignade, de la vérification des poids et
@@ -331,7 +341,8 @@ mesures, de la police du commerce et de la lutte contre les zoonoses ;
 b) la protection des animaux dans les domaines de la santé animale et du bienêtre animal ;
 c) la sécurité publique dans le domaine des chiens dangereux ;
 d) la police du commerce (activités soumises à autorisation ou annonce,
-établissements publics, horaires d'ouverture, indication des prix).
+établissements publics, horaires d'ouverture, indication des prix) ;
+e) l'octroi des autorisations en matière de manifestations sportives.
 Il est l'organe cantonal de coordination des inspections dans les exploitations
 agricoles.
 2
@@ -365,6 +376,14 @@ k) l’élaboration des plans de mises en œuvre servant de fondement à la
 conclusion des conventions-programmes et d'en surveiller l'exécution ;
 l) la coordination entre la mensuration officielle et les autres projets de
 mensuration du canton ;
+
+5)
+
+6
+
+Teneur selon A du 20 décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024
+
+152.100.03
 m) la bonne gestion des droits du registre foncier, la conservation des pièces
 justificatives, conformément aux prescriptions légales ;
 n) le pilotage de l’introduction du registre foncier fédéral ;
@@ -372,10 +391,6 @@ o) l’exécution, dans les syndicats d’améliorations foncières, des tâches
 relation avec le registre foncier, à l’exception de toute autre tâche, notamment
 comptable ;
 p) le report des servitudes et mentions en cas de mutations cadastrales.
-
-6
-
-152.100.03
 Il assume le secrétariat de la commission cantonale pour la sanction
 d’acquisitions immobilières par des personnes à l’étranger (COMACQ) et de la
 commission pour la mise en vente d’appartements loués (CVAL).
@@ -416,7 +431,7 @@ les tâches et l'organisation interne des services.
 Abrogation
 
 Art. 17 Le règlement d’organisation du Département du développement
-territorial et de l’environnement (RO-DDTE), du 13 novembre 20134), est abrogé.
+territorial et de l’environnement (RO-DDTE), du 13 novembre 20136), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -431,7 +446,7 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 2
 
-4)
+6)
 
 FO 2013 N° 46
 
