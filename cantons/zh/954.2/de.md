@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "954.2"
 title: "Verordnung zum Konsumkreditgesetz"
 lang: "de"
-version: "2004-07-01"
-source: "https://zh.odat.ch/cc/954.2-049.html"
+version: "2024-01-01"
+source: "https://zh.odat.ch/cc/954.2-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22280"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,9 +24,9 @@ beschliesst:
 
 ###### § 1 Zuständigkeit
 
-Die Volkswirtschaftsdirektion ist für den Vollzug der Vorschriften über das Konsumkreditgewerbe zuständig.
+<sup>1</sup> Die Volkswirtschaftsdirektion ist für den Vollzug der Vorschriften über das Konsumkreditgewerbe zuständig.
 
-Bewilligungs- und Aufsichtsbehörde ist das Amt für Wirtschaft und Arbeit.
+<sup>2</sup> Bewilligungs- und Aufsichtsbehörde ist das Amt für Wirtschaft[^4].
 
 ###### § 2 Bewilligungsgebühr
 
@@ -40,8 +40,7 @@ Bewilligungsinhaber erteilen der Bewilligungsbehörde auf Verlangen Auskunft bez
 
 Diese Verordnung tritt am 1. Juli 2004 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über das Konsumkreditgewerbe vom 11. August 1993 aufgehoben.
 
-<sup>230</sup>
-
 [^1]: OS 59, 154.
 [^2]: Heute: §§ 214–216 EG zum ZGB.
-[^3]: .
+[^3]: LS 230.
+[^4]: Fassung gemäss RRB vom 12. Dezember 2023 (OS 78, 561; ABl 2023-12-15). In Kraft seit 1. Januar 2024.
