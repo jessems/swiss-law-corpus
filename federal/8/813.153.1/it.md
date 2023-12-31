@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordinanza del 18 maggio 2005 sugli emolumenti per l'esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali (Ordinanza sugli emolumenti in materia di prodotti chimici, OEPChim)"
 short: "OEPChim"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2005-469-20230601-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2005-469-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti per l’esecuzione della legislazione<br>in materi
 
 (Ordinanza sugli emolumenti in materia di prodotti chimici, <br>OEPChim)
 
-del 18 maggio 2005 (Stato 1° giugno 2023)
+del 18 maggio 2005 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -154,7 +154,9 @@ Allegato
 | 8.3.2 Con valutazione completa | 11 000–45 000 |
 | 9 *Valutazione di principi attivi in virtù di un trattato di diritto internazionale secondo l’articolo 17 capoverso 1 lettera c* |  |
 | 9.1 Emolumento di base per un principio attivo e un tipo di prodotto | 150 000–250 000 |
-| 9.2 Emolumento suppletivo per un ulteriore tipo di prodotto | 30 000–60 000 |
+| 9.1.1 Emolumento suppletivo per un ulteriore tipo di prodotto | 30 000 – 60 000 |
+| 9.2 Emolumento per la proroga dell’approvazione di un principio attivo per un tipo di prodotto | 40 000 – 190 000 |
+| 9.2.1 Emolumento suppletivo per un ulteriore tipo di prodotto | 7 500 – 22 500 |
 
 # III. Emolumenti secondo l’ordinanza del 18 maggio 2005<sup>[^8]</sup> sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim)
 
