@@ -4,8 +4,8 @@ sr: "152.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinance of 8 September 1999 to the Federal Act on Archiving (Archiving Ordinance)"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20230901-en-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1999-371-20240101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>to the Federal Act on Archiving
 
 (Archiving Ordinance)
 
-of 8 September 1999 (Status as of 1 September 2023)
+of 8 September 1999 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
