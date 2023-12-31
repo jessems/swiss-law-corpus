@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "660.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "fr"
-version: "2019-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/660.1/versions/2566/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/660.1/versions/3159/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18642"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur la taxe d'exemption de l'obligatio
 
 (LALTEO)
 
-du 11.02.1998 (état 01.07.2019)
+du 11.02.1998 (état 01.01.2024)
 
 Le Grand Conseil du canton du Valais
 
@@ -59,11 +59,11 @@ ordonne:
 
 ###### Art. 4 Commission cantonale de recours
 
-<sup>1</sup> La commission cantonale de recours en matière fiscale (ci-après: la commission) fonctionne comme autorité cantonale de recours en matière de taxe d'exemption. \*
+<sup>1</sup> La Cour de droit fiscal du Tribunal cantonal fonctionne comme autorité cantonale de recours en matière de taxe d'exemption. \*
 
-<sup>2</sup> L'organisation et la gestion de la commission sont, dans les limites du droit fédéral, régies par la loi fiscale.
+<sup>2</sup> … \*
 
-<sup>3</sup> Le montant des frais de procédure et des dépens est fixé par la loi fiscale.
+<sup>3</sup> … \*
 
 # 2 Taxation, recouvrement et voies de droit \*
 
@@ -84,9 +84,9 @@ ordonne:
 
 ###### Art. 6 Procédure de taxation
 
-<sup>1</sup> La procédure pour les décisions de la section est réglée par le droit fédéral. \*
+<sup>1</sup> La procédure pour les décisions de la section est réglée par la loi fédérale. La loi fiscale s'applique à titre complémentaire. \*
 
-<sup>2</sup> La loi fiscale s'applique à titre complémentaire.
+<sup>2</sup> La procédure pour les décisions de la Cour de droit fiscal du Tribunal cantonal est réglée par le droit cantonal dans les limites de la loi fédérale. \*
 
 ###### Art. 6a \* Demande de remise
 
@@ -100,9 +100,9 @@ ordonne:
 
 <sup>1</sup> Les décisions de taxation et les décisions sur l'exonération de la taxe d'exemption peuvent faire l'objet d'une réclamation écrite à la section dans les 30 jours suivant leur notification. \*
 
-<sup>2</sup> Les décisions sur réclamation et les décisions sur remise de la taxe d'exemption peuvent être attaquées par voie de recours à la commission dans les 30 jours suivant leur notification. \*
+<sup>2</sup> Les décisions sur réclamation et les décisions sur remise de la taxe d'exemption peuvent être attaquées par voie de recours à la Cour de droit fiscal du Tribunal cantonal dans les 30 jours suivant leur notification. \*
 
-<sup>3</sup> Les décisions de la commission peuvent faire l'objet d'un recours devant le Tribunal fédéral dans les 30 jours suivant leur notification. \*
+<sup>3</sup> Les décisions de la Cour de droit fiscal du Tribunal cantonal peuvent faire l'objet d'un recours devant le Tribunal fédéral dans les 30 jours suivant leur notification. \*
 
 <sup>4</sup> La révision d'une décision entrée en force est réglée par le droit fédéral.
 
@@ -181,6 +181,13 @@ RCV RO/AGS 1998 f 174 | d 187
 | 09.05.2019 | 01.07.2019 | Art. 11 al. 1 | abrogé | RO/AGS 2019-085, 2019-086 |
 | 09.05.2019 | 01.07.2019 | Titre T1 | introduit | RO/AGS 2019-085, 2019-086 |
 | 09.05.2019 | 01.07.2019 | Art. T1-1 | introduit | RO/AGS 2019-085, 2019-086 |
+| 11.03.2022 | 01.01.2024 | Art. 4 al. 1 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 4 al. 2 | abrogé | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 4 al. 3 | abrogé | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 6 al. 1 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 6 al. 2 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 7 al. 2 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 7 al. 3 | modifié | RO/AGS 2022-102 |
 
 # Tableau des modifications par disposition
 
@@ -201,6 +208,9 @@ RCV RO/AGS 1998 f 174 | d 187
 | Art. 3 al. 1, c) | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
 | Art. 3a | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
 | Art. 4 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 4 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 4 al. 2 | 11.03.2022 | 01.01.2024 | abrogé | RO/AGS 2022-102 |
+| Art. 4 al. 3 | 11.03.2022 | 01.01.2024 | abrogé | RO/AGS 2022-102 |
 | Titre 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 5 | 09.05.2019 | 01.07.2019 | titre modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 5 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
@@ -212,10 +222,14 @@ RCV RO/AGS 1998 f 174 | d 187
 | Art. 5a | 04.12.2003 | 01.01.2004 | introduit | BO/Abl. 52/2003 |
 | Art. 5a al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 6 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 6 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 6 al. 2 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 6a | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
 | Art. 7 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 7 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 7 al. 2 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 7 al. 3 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 7 al. 3 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 8 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 8 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 8 al. 4 | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |

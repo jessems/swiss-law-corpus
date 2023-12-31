@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "660.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2019-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/660.1/versions/2566/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/660.1/versions/3159/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18642"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über die Wehrpflichtersatzabgabe \*
 
 (AGWPEG)
 
-vom 11.02.1998 (Stand 01.07.2019)
+vom 11.02.1998 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -59,11 +59,11 @@ verordnet:
 
 ###### Art. 4 Kantonale Rekurskommission
 
-<sup>1</sup> Die kantonale Steuerrekurskommission (nachfolgend: die Kommission) ist im Bereich der Ersatzabgabe als kantonale Rekursbehörde tätig. \*
+<sup>1</sup> Die steuerrechtliche Abteilung des Kantonsgerichts ist im Bereich der Ersatzabgabe als kantonale Rekursbehörde tätig. \*
 
-<sup>2</sup> Die Organisation und die Führung der Kommission sind innerhalb der Schranken des Bundesrechts durch das Steuergesetz geregelt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Betrag der Verfahrenskosten und der Entschädigungen wird durch das Steuergesetz festgelegt.
+<sup>3</sup> … \*
 
 # 2 Veranlagung, Eintreibung und Rechtsmittel \*
 
@@ -84,9 +84,9 @@ verordnet:
 
 ###### Art. 6 Veranlagungsverfahren
 
-<sup>1</sup> Das Verfahren für die Entscheide der Sektion wird durch das Bundesrecht geregelt. \*
+<sup>1</sup> Das Verfahren für die Entscheide der Sektion wird durch das Bundesgesetz geregelt. Das Steuergesetz ist ergänzend anwendbar. \*
 
-<sup>2</sup> Das Steuergesetz ist ergänzend anwendbar.
+<sup>2</sup> Das Verfahren für die Entscheide der steuerrechtlichen Abteilung des Kantonsgerichts wird durch das kantonale Recht im Rahmen des Bundesgesetzes geregelt. \*
 
 ###### Art. 6a \* Gesuch um Erlass
 
@@ -100,9 +100,9 @@ verordnet:
 
 <sup>1</sup> Die Veranlagungsentscheide und die Entscheide über die Ersatzabgabebefreiung können innert 30 Tagen nach der Eröffnung durch schriftliche Einsprache bei der Sektion angefochten werden. \*
 
-<sup>2</sup> Die Einspracheentscheide und die Entscheide über den Erlass der Ersatzabgabe können innert 30 Tagen nach der Eröffnung durch Beschwerde bei der Kommission angefochten werden. \*
+<sup>2</sup> Die Einspracheentscheide und die Entscheide über den Erlass der Ersatzabgabe können innert 30 Tagen nach der Eröffnung durch Beschwerde bei der steuerrechtlichen Abteilung des Kantonsgerichts angefochten werden. \*
 
-<sup>3</sup> Die Entscheide der Kommission können innert 30 Tagen nach der Eröffnung beim Bundesgericht angefochten werden. \*
+<sup>3</sup> Die Entscheide der steuerrechtlichen Abteilung des Kantonsgerichts können innert 30 Tagen nach der Eröffnung beim Bundesgericht angefochten werden. \*
 
 <sup>4</sup> Die Revision eines rechtskräftigen Entscheides wird durch das Bundesrecht geregelt.
 
@@ -181,6 +181,13 @@ CSW RO/AGS 1998 f 174 | d 187
 | 09.05.2019 | 01.07.2019 | Art. 11 Abs. 1 | aufgehoben | RO/AGS 2019-085, 2019-086 |
 | 09.05.2019 | 01.07.2019 | Titel T1 | eingefügt | RO/AGS 2019-085, 2019-086 |
 | 09.05.2019 | 01.07.2019 | Art. T1-1 | eingefügt | RO/AGS 2019-085, 2019-086 |
+| 11.03.2022 | 01.01.2024 | Art. 4 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 4 Abs. 2 | aufgehoben | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 4 Abs. 3 | aufgehoben | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 6 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 6 Abs. 2 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 7 Abs. 2 | geändert | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 7 Abs. 3 | geändert | RO/AGS 2022-102 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -201,6 +208,9 @@ CSW RO/AGS 1998 f 174 | d 187
 | Art. 3 Abs. 1, c) | 09.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-085, 2019-086 |
 | Art. 3a | 09.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-085, 2019-086 |
 | Art. 4 Abs. 1 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
+| Art. 4 Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
+| Art. 4 Abs. 2 | 11.03.2022 | 01.01.2024 | aufgehoben | RO/AGS 2022-102 |
+| Art. 4 Abs. 3 | 11.03.2022 | 01.01.2024 | aufgehoben | RO/AGS 2022-102 |
 | Titel 2 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
 | Art. 5 | 09.05.2019 | 01.07.2019 | Titel geändert | RO/AGS 2019-085, 2019-086 |
 | Art. 5 Abs. 1 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
@@ -212,10 +222,14 @@ CSW RO/AGS 1998 f 174 | d 187
 | Art. 5a | 04.12.2003 | 01.01.2004 | eingefügt | BO/Abl. 52/2003 |
 | Art. 5a Abs. 1 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
 | Art. 6 Abs. 1 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
+| Art. 6 Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
+| Art. 6 Abs. 2 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 6a | 09.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-085, 2019-086 |
 | Art. 7 Abs. 1 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
 | Art. 7 Abs. 2 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
+| Art. 7 Abs. 2 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 7 Abs. 3 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
+| Art. 7 Abs. 3 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 8 Abs. 1 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
 | Art. 8 Abs. 2 | 09.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-085, 2019-086 |
 | Art. 8 Abs. 4 | 09.05.2019 | 01.07.2019 | aufgehoben | RO/AGS 2019-085, 2019-086 |
