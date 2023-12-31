@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "741.15.1"
 title: "RÈGLEMENT sur les émoluments perçus par le Service des automobiles et de la navigation"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/232603/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/239874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19128"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2023 (Actuelle)
-Document généré le : 17.10.2023
+Entrée en vigueur dès le 01.01.2024 jusqu'au 30.06.2024 (Actuelle)
+Document généré le : 26.06.2024
 
 RÈGLEMENT
 741.15.1
@@ -161,29 +161,37 @@ Section II
 Art. 7
 
 Examens
-Examens théoriques 3
+Examens théoriques 3, 4
 
 1 Les émoluments pour les examens théoriques sont :
 
 a.
 
-Examen collectif : CHF 40.00
+Examen théorique pour les catégories M, G, F, A, B, A1, B1 : CHF 40.00.
 
 b.
 
-Examen individuel : CHF 190.00
+Examen théorique complémentaire pour les catégories C1, D1, TPP : CHF 40.00
 
 c.
 
-Examen complémentaire pour les catégories C et D : CHF 50.00
+Examen théorique complémentaire pour les catégories C, D : CHF 50.00.
 
 d.
 
-Examen complémentaire OACP pour les catégories 95C et 95D : CHF 60.00
+Examen complémentaire OACP (catégories 95C et 95D) : CHF 50.00.
 
 e.
 
+Examen de théorie en ligne OACP (catégories 95C et 95D) : CHF 40.00.
+
+f.
+
 Examen bateaux : CHF 50.00
+
+g.
+
+Examen individuel : CHF 190.00
 
 Art. 8
 
@@ -217,19 +225,21 @@ et pour les courses de contrôle de sécurité (90 minutes) est de : CHF 190.00
 
 a.
 
+3
+4
+
 Catégories A et D : CHF 200.00
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+Modifié par le règlement du 11.10.2023 entré en vigueur le 01.01.2024
+
+3
 
 b.
 
 Catégories B, C et E, à l'heure : CHF 200.00
 
 4 L'autorisation de passer un examen dans un autre canton est facturée : CHF 30.00
-
-3
-
-Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
-
-3
 
 Art. 8a
 
@@ -294,6 +304,8 @@ Autorisation d'exploiter une école de navigation, y compris visite : CHF 100.00
 
 2 Les émoluments pour les animateurs deux phases sont les suivants :
 
+2
+
 a.
 
 Examen de la demande et admission à la formation : CHF 50.00
@@ -302,13 +314,15 @@ b.
 
 Autorisation et prolongation d'autorisation d'exercer en tant qu'animateur : CHF 30.00
 
+Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
+
+4
+
 Art. 11
 
 Formateurs
 
 1 Les émoluments pour les formateurs des apprentis conducteurs de camions sont :
-
-2
 
 a.
 
@@ -317,10 +331,6 @@ Traitement du dossier de candidature : CHF 30.00
 b.
 
 Etablissement de l'autorisation de former des apprentis : CHF 30.00
-
-Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
-
-4
 
 Section IV
 Art. 12
@@ -399,6 +409,8 @@ Divers
 
 1 Les émoluments suivants sont prélevés pour :
 
+5
+
 a.
 
 Saisie provisoire du permis de conduire ou interdiction provisoire de conduire : CHF 50.00
@@ -411,8 +423,6 @@ c.
 
 Notification et exécution d'une décision pénale d'interdiction de conduire (conformément à l'art. 67e
 du Code pénal) : CHF 100.00
-
-5
 
 Chapitre III
 
@@ -481,6 +491,12 @@ publié.
 
 sont gratuits.
 
+3
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
+6
+
 Art. 16
 
 Permis de circulation à court terme et assurance RC, y compris assurance RC pour
@@ -489,9 +505,6 @@ les véhicules destinés à l'exportation
 1 Les émoluments pour les permis de circulation à court terme, établis sur la base de la durée des
 
 permis (sans l'assurance RC) sont :
-
-3
-
 a.
 
 Pour 24 heures : CHF 75.00
@@ -503,10 +516,6 @@ Pour 48 heures : CHF 80.00
 c.
 
 Pour 72 heures : CHF 90.00
-
-Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
-
-6
 
 d.
 
@@ -552,6 +561,9 @@ Permis divers et autorisations 3
 
 1 Les émoluments pour les prestations suivantes sont :
 
+2
+3
+
 a.
 
 Établissement d'un permis de circulation pour un véhicule de remplacement, valable 30 jours : CHF
@@ -571,6 +583,11 @@ d.
 
 Autorisation de naviguer en Suisse pour les bateaux étrangers, y compris assurance RC : CHF 100.00
 
+Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
+7
+
 Section II
 Art. 19
 
@@ -578,9 +595,6 @@ Plaques d'immatriculation
 Plaques 3
 
 1 Les émoluments pour la remise ou l'échange de plaques sont :
-
-2
-3
 
 a.
 
@@ -594,11 +608,6 @@ CHF 30.00
 c.
 
 Une plaque adhésive pour les bateaux : CHF 30.00
-
-Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
-Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
-
-7
 
 d.
 
@@ -653,6 +662,14 @@ Reprise : CHF 20.00
 
 circulation sont dus.
 
+3
+2
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
+
+8
+
 3 La cession de plaques des numéros à combinaison particulière est réglée par les directives y
 
 relatives.
@@ -670,13 +687,6 @@ des véhicules routiers sont fixés dans l'Annexe I, chiffre 1, du présent règ
 2 Les émoluments pour les contrôles techniques et pour les validations de modifications techniques
 
 des bateaux de plaisance et de sport sont fixés dans l'Annexe I, chiffre 2, du présent règlement.
-2
-3
-
-Modifié par le règlement du 12.02.2020 entré en vigueur le 01.03.2020
-Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
-
-8
 
 3 Les émoluments pour les contrôles techniques et pour les validations de modifications techniques
 
@@ -741,6 +751,12 @@ des bateaux.
 
 l'alinéa 1 ou en cas de non présentation au rendez-vous.
 
+3
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
+9
+
 Section IV
 Art. 25
 
@@ -762,8 +778,6 @@ facturé.
 4 Un émolument de CHF 20.00 est facturé en cas de changement de date sur une autorisation spéciale
 
 unique.
-
-9
 
 Art. 26
 
@@ -826,6 +840,8 @@ c.
 
 Autorisation annuelle : CHF 280.00
 
+10
+
 3 L'émolument pour l'autorisation unique (1 jour, 1 course) délivrée pour des transports spéciaux en
 
 provenance de l'étranger, en ce qui concerne le trajet sur le territoire cantonal, est de : CHF 100.00
@@ -838,9 +854,6 @@ Autres autorisations spéciales 3
 
 l'ordonnance sur l'assurance des véhicules ; OAV[E] ) ou les véhicules en charge (conformément aux
 art. 73, al. 4 et 77, al. 2 OCR[D] ) sont :
-
-3
-
 a.
 
 Première autorisation, valable 1 année civile, y compris visite de l'entreprise et détermination du
@@ -849,10 +862,6 @@ parcours : CHF 200.00
 b.
 
 Autorisation annuelle : CHF 140.00
-
-Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
-
-10
 
 2 Les émoluments pour l'utilisation industrielle d'un véhicule agricole (conformément à l'art. 90 OCR) ou
 
@@ -877,6 +886,8 @@ Divers
 Préavis techniques
 
 1 Les émoluments liés aux préavis techniques sont :
+
+3
 
 a.
 
@@ -915,6 +926,10 @@ e.
 Etablissement d'un certificat d'agrément pour véhicule transportant des marchandises
 dangereuses : CHF 60.00
 
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
+11
+
 f.
 
 Renouvellement d'un certificat d'agrément pour véhicule transportant des marchandises
@@ -942,8 +957,6 @@ d.
 
 Etablissement de l'autorisation, par mécanicien contrôleur : CHF 10.00
 
-11
-
 2 Les émoluments liés aux autorisations pour les contrôles du freinage en charge des véhicules lourds
 
 immatriculés sont :
@@ -966,12 +979,9 @@ CHF 40.00
 
 Art. 32
 
-Sociétés de location, entreprise de louage de bateaux
+Entreprise de louage de bateaux 4
 
-1 Le service peut accorder des conditions particulières aux sociétés de location dont l'effectif du parc
-
-est supérieur à 30 véhicules.
-
+1 ...
 2 L'émolument pour l'autorisation d'exploiter une entreprise de louage de bateaux est de : CHF 100.00
 
 Art. 33
@@ -995,6 +1005,8 @@ contrôle : CHF 150.00
 
 2 Les émoluments pour les décisions liées aux autorisations techniques délivrées par le service sont :
 
+4
+
 a.
 
 Avertissement : CHF 120.00
@@ -1002,6 +1014,10 @@ Avertissement : CHF 120.00
 b.
 
 Retrait de l'autorisation : CHF 200.00
+
+Modifié par le règlement du 11.10.2023 entré en vigueur le 01.01.2024
+
+12
 
 Chapitre IV
 
@@ -1017,8 +1033,6 @@ Attestations, autorisations diverses 1
 
 1 Les émoluments pour les attestations ou autorisations diverses sont :
 
-1
-
 a.
 
 Délivrance d'attestations diverses et copie certifiée conforme : CHF 25.00
@@ -1030,10 +1044,6 @@ Délivrance d'autorisations diverses : CHF 25.00
 c.
 
 ...
-
-Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
-
-12
 
 Art. 35
 
@@ -1085,7 +1095,8 @@ Divers
 
 a.
 
-b.
+1
+3
 
 Infocar :
 1.
@@ -1095,6 +1106,13 @@ Emolument de base : CHF 100.00
 2.
 
 Emolument, par recherche : CHF 1.00
+
+Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+
+13
+
+b.
 
 Des forfaits peuvent être conclus pour les professionnels qui prennent des rendez-vous par internet
 sur IDispo. Les forfaits sont calculés en fonction du nombre de rendez-vous.
@@ -1112,12 +1130,6 @@ Abrogation
 1 Le règlement du 7 juillet 2004 sur les émoluments perçus par le Service des automobiles et de la
 
 navigation est abrogé.
-
-3
-
-Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
-
-13
 
 Art. 39
 
