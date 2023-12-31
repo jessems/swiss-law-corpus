@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordinanza del 7 dicembre 1998 sulla terminologia agricola e sul riconoscimento delle forme di azienda (Ordinanza sulla terminologia agricola, OTerm)"
 short: "OTerm"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1999-13-20230101-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1999-13-20240101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla terminologia agricola e sul riconoscimento<br>delle forme di 
 
 (Ordinanza sulla terminologia agricola, OTerm)
 
-del 7 dicembre 1998 (Stato 1° gennaio 2023)
+del 7 dicembre 1998 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -247,7 +247,7 @@ Non sono considerate superficie agricola utile:
 - c. le superfici ubicate in zone edificabili, delimitate definitivamente dopo il 31 dicembre 2013;
 - d. i terreni edificabili urbanizzati, delimitati definitivamente entro il 31 dicembre 2013;
 - e. le superfici inserite in terreni da golf e da campeggio, in aerodromi e piazze d’esercitazione militari oppure le zone delimitate di linee ferroviarie e di strade pubbliche;
-- f. le superfici con impianti fotovoltaici.[^38]
+- f.[^38] le superfici con impianti solari.[^39]
 
 <sup>2</sup>
 
@@ -259,22 +259,32 @@ Una superficie non ha quale destinazione principale l’utilizzazione agricola s
 
 <sup>3</sup>
 
-Le superfici ai sensi del capoverso 1 lettere d ed e sono considerate superficie agricola utile se il gestore dimostra che:[^39]
+Le superfici ai sensi del capoverso 1 lettere d ed e sono considerate superficie agricola utile se il gestore dimostra che:[^40]
 
 - a. le superfici sono situate al di fuori del settore di utilizzazione non agricola e la loro destinazione principale è l’utilizzazione agricola;
 - b. si tratta di superfici di proprietà o per le quali è stato concluso un contratto scritto di affitto conformemente all’articolo 14 capoverso 1 lettere a, b, d oppure e;
-- c.[^40] per le superfici ai sensi del capoverso 1 lettera e il contratto di affitto è stato concluso per scritto conformemente alle disposizioni determinanti della LAAgr[^41]; e
-- d. la particella gestita ha una superficie di almeno 25 are.[^42]
+- c.[^41] per le superfici ai sensi del capoverso 1 lettera e il contratto di affitto è stato concluso per scritto conformemente alle disposizioni determinanti della LAAgr[^42]; e
+- d. la particella gestita ha una superficie di almeno 25 are.[^43]
 
-<sup>4</sup> In deroga al capoverso 1 lettera b, le superfici o parti di superfici caratterizzate da un’elevata presenza di zigolo dolce sono considerate superficie agricola utile se il servizio cantonale competente rilascia un’autorizzazione per il risanamento della superficie mediante maggese nero. La superficie va gestita conformemente al promemoria della Conferenza dei servizi fitosanitari cantonali del 24 gennaio 2022[^43] concernente il maggese nero quale strumento di lotta contro lo zigolo dolce.[^44]
+<sup>4</sup> In deroga al capoverso 1 lettera b, le superfici o parti di superfici caratterizzate da un’elevata presenza di zigolo dolce sono considerate superficie agricola utile se il servizio cantonale competente rilascia un’autorizzazione per il risanamento della superficie mediante maggese nero. La superficie va gestita conformemente al promemoria della Conferenza dei servizi fitosanitari cantonali del 24 gennaio 2022[^44] concernente il maggese nero quale strumento di lotta contro lo zigolo dolce.[^45]
 
-###### Art. 17[^45] Superfici all’estero
+<sup>5</sup>
+
+Le superfici con impianti solari sono considerate superficie agricola utile se:
+
+- a. gli impianti solari adempiono una delle condizioni di cui all’articolo 32*c* capoverso 1 lettera a o c dell’ordinanza del 28 giugno 2000[^46] sulla pianificazione del territorio (OPT); e
+- b.
+  il gestore dimostra che:
+  - 1. si tratta di superfici di proprietà o per le quali è stato concluso un contratto scritto di affitto conformemente all’articolo 14 capoverso 1 lettera a, d oppure e, e
+  - 2. per gli impianti solari di cui all’articolo 32*c* capoverso 1 lettera a o c OPT esistono autorizzazioni edilizie passate in giudicato.[^47]
+
+###### Art. 17[^48] Superfici all’estero
 
 <sup>1</sup>
 
 Le superfici ubicate all’estero sono considerate superficie agricola utile di un’azienda se:
 
-- a. si trovano nella zona di confine estera di cui all’articolo 43 della legge del 18 marzo 2005[^46] sulle dogane;
+- a. si trovano nella zona di confine estera di cui all’articolo 43 della legge del 18 marzo 2005[^49] sulle dogane;
 - b. i requisiti per l’importazione esente da dazio dei prodotti coltivati su questa superficie sono soddisfatti;
 - c. il centro dell’azienda si trova nella zona di confine svizzera.
 
@@ -282,37 +292,50 @@ Le superfici ubicate all’estero sono considerate superficie agricola utile di 
 
 <sup>3</sup> In caso di cessione di una superficie coltivata per tradizione famigliare, essa può essere sostituita da una superficie di misura equivalente, finora non coltivata per tradizione famigliare, a condizione che la superficie non sia ceduta a un altro produttore che gestisce un’azienda nella zona di confine svizzera.
 
-<sup>4</sup> I Cantoni tengono un registro delle superfici all’estero coltivate per tradizione famigliare.
+<sup>4</sup> I Cantoni tengono un registro delle superfici all’estero coltivate per tradizione famigliare e delle altre superfici all’estero gestite da un’azienda agricola svizzera.[^50]
 
 ###### Art. 18 Superficie coltiva
 
-<sup>1</sup> Per superficie coltiva s’intende la superficie sottoposta a rotazione. È composta dalla superficie coltiva aperta e dai prati temporanei[^47].
+<sup>1</sup> Per superficie coltiva s’intende la superficie sottoposta a rotazione. È composta dalla superficie coltiva aperta e dai prati temporanei[^51].
 
-<sup>2</sup> Per superficie coltiva aperta s’intende la superficie destinata alle colture campicole annuali, alle colture di ortaggi e di bacche annuali nonché a quelle delle piante aromatiche e medicinali annuali. Il maggese fiorito, il maggese da rotazione e le strisce su superficie coltiva fanno parte della superficie coltiva aperta.[^48]
+<sup>2</sup> Per superficie coltiva aperta s’intende la superficie destinata alle colture campicole annuali, alle colture di ortaggi e di bacche annuali nonché a quelle delle piante aromatiche e medicinali annuali. Il maggese fiorito, il maggese da rotazione, le strisce su superficie coltiva e le strisce per organismi utili predisposte sulla superficie coltiva aperta fanno parte della superficie coltiva aperta.[^52]
 
 <sup>3</sup> Per prato temporaneo s’intende la superficie seminata a prato che nell’ambito di una rotazione viene sfruttata durante almeno un ciclo vegetativo.
 
-###### Art. 18a[^49] Coltura principale
+###### Art. 18a[^53] Coltura principale
 
 <sup>1</sup> La coltura principale è la coltura che occupa il terreno per più tempo nel corso del periodo di vegetazione e che è piantata al più tardi il 1° giugno.
 
-<sup>2</sup> Se a seguito di danni per cause di forza maggiore ai sensi dell’articolo 106 capoversi 2 lettere f e g nonché 3 OPD[^50] la coltura principale piantata non può essere raccolta e viene arata dopo il 1° giugno, la coltura piantata successivamente entro fine giugno è considerata una coltura principale se può essere raccolta regolarmente.
+<sup>2</sup>
+
+Se a seguito di danni per cause di forza maggiore ai sensi dell’articolo 106 capoversi 2 lettere f e g nonché 3 OPD[^54] la coltura principale non può essere raccolta e viene arata dopo il 1° giugno, la coltura piantata successivamente è considerata una coltura principale se:
+
+- a. è piantata al più tardi entro fine giugno; e
+- b. può essere raccolta regolarmente.[^55]
+
+<sup>3</sup>
+
+Una coltura piantata dopo il 1° giugno è considerata una coltura principale soltanto se:
+
+- a. è la prima coltura piantata dopo il raccolto della coltura principale dell’anno precedente;
+- b. è piantata al più tardi entro fine giugno; e
+- c. può essere raccolta regolarmente.[^56]
 
 ###### Art. 19 Superficie permanentemente inerbita
 
-<sup>1</sup> Per superficie permanentemente inerbita s’intende la superficie coperta di graminacee ed erbacee situata al di fuori delle superfici d’estivazione (art. 24). Essa esiste da oltre sei anni come prato permanente o pascolo permanente.[^51]
+<sup>1</sup> Per superficie permanentemente inerbita s’intende la superficie coperta di graminacee ed erbacee situata al di fuori delle superfici d’estivazione (art. 24). Essa esiste da oltre sei anni come prato permanente o pascolo permanente.[^57]
 
 <sup>2</sup> Per prato permanente s’intende la superficie che viene falciata almeno una volta all’anno per la produzione di foraggio.
 
 <sup>3</sup> Per pascolo permanente s’intende la superficie destinata unicamente al pascolo. Le parti di pascolo ricoperte di cespugli o improduttive non sono computabili. Sono invece computabili le superfici di pascolo dei pascoli boschivi situati al di fuori della superficie d’estivazione.
 
-<sup>4</sup> Per pascoli boschivi si intendono i pascoli alberati di cui all’articolo 2 dell’ordinanza del 30 novembre 1992[^52] sulle foreste.
+<sup>4</sup> Per pascoli boschivi si intendono i pascoli alberati di cui all’articolo 2 dell’ordinanza del 30 novembre 1992[^58] sulle foreste.
 
 <sup>5</sup>
 
 I prati da sfalcio nelle regioni d’estivazione fanno parte della superficie permanentemente inerbita se:
 
-- a.[^53] sono falciati annualmente e lo sfruttamento si fonda su una tradizione ininterrotta e pluriennale; e
+- a.[^59] sono falciati annualmente e lo sfruttamento si fonda su una tradizione ininterrotta e pluriennale; e
 - b. il foraggio grezzo raccolto viene utilizzato per il foraggiamento invernale all’interno dell’azienda.
 
 <sup>6</sup>
@@ -323,7 +346,7 @@ Le superfici che non vengono falciate ogni anno, ma che soddisfano le condizioni
 - b. il loro sfruttamento non è pericoloso; e
 - c. si tratta di superfici in proprietà o in affitto.
 
-<sup>7</sup> Per superficie permanentemente inerbita s’intende anche una selva curata di castagni con una cotica erbosa fitta e con al massimo 50 alberi per ettaro.[^54]
+<sup>7</sup> Per superficie permanentemente inerbita s’intende anche una selva curata di castagni con una cotica erbosa fitta e con al massimo 50 alberi per ettaro.[^60]
 
 ###### Art. 20 Superficie inerbita
 
@@ -344,9 +367,9 @@ Per colture perenni s’intendono:
 - c. colture pluriennali di bacche;
 - d. piante medicinali e aromatiche pluriennali;
 - e. luppolo;
-- f.[^55] colture pluriennali di ortaggi quali asparagi, rabarbaro e funghi in pieno campo;
+- f.[^61] colture pluriennali di ortaggi quali asparagi, rabarbaro e funghi in pieno campo;
 - g. colture floriorticole in pieno campo quali vivai e arboreti al di fuori delle superfici boschive;
-- h.[^56] selve curate di castagni con al massimo 100 alberi per ettaro;
+- h.[^62] selve curate di castagni con al massimo 100 alberi per ettaro;
 - i. colture pluriennali quali alberi di Natale e canne (Miscanthus).
 
 <sup>2</sup>
@@ -355,7 +378,7 @@ Per frutteti s’intendono le colture compatte con una densità di:
 
 - a. almeno 300 alberi per ettaro in caso di meli, peri, prugni, susini, cotogni, kiwi, sambuchi, cachi, fichi, noccioli, mandorli e ulivi;
 - b. almeno 200 alberi per ettaro in caso di albicocchi e peschi;
-- c. almeno 100 alberi per ettaro in caso di ciliegi, noci e castagni al di fuori delle selve.[^57]
+- c. almeno 100 alberi per ettaro in caso di ciliegi, noci e castagni al di fuori delle selve.[^63]
 
 ###### Art. 23 Siepi, boschetti rivieraschi e campestri
 
@@ -371,7 +394,7 @@ Siepi e boschetti rivieraschi e campestri non devono essere classificati dal Can
 - b. larghezza, incluso il margine erboso, al massimo 12 m;
 - c. età del popolamento, al massimo 20 anni.
 
-<sup>2</sup> Siepi e boschetti rivieraschi e campestri sono circondati da un margine erboso.
+<sup>4</sup> Siepi e boschetti rivieraschi e campestri sono circondati da un margine erboso.
 
 ###### Art. 24 Superficie d’estivazione (SE)
 
@@ -383,19 +406,19 @@ Per superficie d’estivazione si intendono:
 - b. i pascoli d’estivazione;
 - c. i prati da sfalcio il cui raccolto serve al foraggiamento degli animali durante l’estivazione.
 
-<sup>2</sup> Le superfici nella regione d’estivazione di cui all’articolo 1 capoverso 2 dell’ordinanza del 7 dicembre 1998[^58] sulle zone agricole sono considerate superfici d’estivazione anche se vengono sfruttate per altri scopi.
+<sup>2</sup> Le superfici nella regione d’estivazione di cui all’articolo 1 capoverso 2 dell’ordinanza del 7 dicembre 1998[^64] sulle zone agricole sono considerate superfici d’estivazione anche se vengono sfruttate per altri scopi.
 
 ###### Art. 25 Pascoli comunitari
 
 I pascoli comunitari sono superfici appartenenti a collettività di diritto pubblico o privato tradizionalmente sfruttate in comune come pascolo da diversi detentori di animali, che fanno parte di un’azienda con pascoli comunitari (art. 8).
 
-###### Art. 26[^59] Pascoli d’estivazione
+###### Art. 26[^65] Pascoli d’estivazione
 
 Per pascoli d’estivazione s’intendono le superfici destinate esclusivamente al pascolo, che servono all’estivazione di animali e fanno parte di un’azienda d’estivazione (art. 9).
 
 ## Sezione 4: Animali da reddito
 
-###### Art. 27[^60]
+###### Art. 27[^66]
 
 <sup>1</sup> Per la conversione degli animali da reddito agricoli delle diverse categorie in unità di bestiame grosso (UBG) o in unità di bestiame grosso foraggio grezzo (UBGFG) si applicano i coefficienti che figurano nell’allegato.
 
@@ -403,7 +426,7 @@ Per pascoli d’estivazione s’intendono le superfici destinate esclusivamente 
 
 <sup>3</sup> Se necessario, l’Ufficio federale dell’agricoltura può stabilire altri coefficienti di conversione in funzione dell’escrezione di azoto e fosforo degli animali.
 
-## Sezione 5:[^61] Foraggio
+## Sezione 5:[^67] Foraggio
 
 ###### Art. 28 Foraggio di base
 
@@ -419,40 +442,40 @@ Per foraggio di base s’intendono:
 
 ###### Art. 29 Foraggio concentrato
 
-Per foraggio concentrato s’intendono tutti i foraggi di cui all’articolo 3 capoverso 1 dell’ordinanza del 26 ottobre 2011[^62] sugli alimenti per animali non contemplati dall’articolo 28.
+Per foraggio concentrato s’intendono tutti i foraggi di cui all’articolo 3 capoverso 1 dell’ordinanza del 26 ottobre 2011[^68] sugli alimenti per animali non contemplati dall’articolo 28.
 
-# Capitolo 3: Riconoscimento delle forme di azienda e di comunità aziendali, verifica delle superfici[^63]
+# Capitolo 3: Riconoscimento delle forme di azienda e di comunità aziendali, verifica delle superfici[^69]
 
-###### Art. 29a[^64] Riconoscimento di forme di azienda (art. 6–9), comunità aziendali (art. 10) e comunità aziendali settoriali (art. 12)
+###### Art. 29a[^70] Riconoscimento di forme di azienda (art. 6–9), comunità aziendali (art. 10) e comunità aziendali settoriali (art. 12)
 
-<sup>1</sup> Le aziende con un volume di lavoro di almeno 0.20 USM, le aziende con pascoli comunitari, le aziende d’estivazione, le comunità aziendali e le comunità aziendali settoriali devono essere riconosciute dal competente servizio cantonale.[^65]
+<sup>1</sup> Le aziende con un volume di lavoro di almeno 0.20 USM, le aziende con pascoli comunitari, le aziende d’estivazione, le comunità aziendali e le comunità aziendali settoriali devono essere riconosciute dal competente servizio cantonale.[^71]
 
-<sup>2</sup> Su un’azienda agricola ai sensi della legge federale del 4 ottobre 1991[^66] sul diritto fondiario rurale (LDFR) può essere riconosciuta una sola azienda.
+<sup>2</sup> Su un’azienda agricola ai sensi della legge federale del 4 ottobre 1991[^72] sul diritto fondiario rurale (LDFR) può essere riconosciuta una sola azienda.
 
-<sup>3</sup> La locazione o l’affitto di un locale di stabulazione ai sensi dell’articolo 6 capoverso 2<sup>bis</sup> necessita del consenso del servizio competente secondo l’articolo 32.[^67]
+<sup>3</sup> La locazione o l’affitto di un locale di stabulazione ai sensi dell’articolo 6 capoverso 2<sup>bis</sup> necessita del consenso del servizio competente secondo l’articolo 32.[^73]
 
-###### Art. 29b[^68] Riconoscimento di divisioni di aziende
+###### Art. 29b[^74] Riconoscimento di divisioni di aziende
 
 Le aziende che derivano dalla divisione di un’azienda esistente possono essere riconosciute qualora:
 
 - a.
   l’azienda divisa:
-  - 1. comprendeva più aziende ai sensi della LDFR[^69] e la divisione è stata effettuata in funzione di queste aziende, o
+  - 1. comprendeva più aziende ai sensi della LDFR[^75] e la divisione è stata effettuata in funzione di queste aziende, o
   - 2. comprendeva un’azienda che viene divisa definitivamente in più aziende con l’approvazione del servizio competente; e
 - b.
   per almeno cinque anni:
   - 1. i gestori non sono proprietari in comune, comproprietari o affittuari comuni di terre, edifici o installazioni dell’azienda divisa, e
   - 2. ogni gestore è proprietario unico della sua sostanza di affittuario e gestisce l’azienda come gestore indipendente.
 
-###### Art. 30 Procedura di riconoscimento[^70]
+###### Art. 30 Procedura di riconoscimento[^76]
 
-<sup>1</sup> Le domande di riconoscimento vanno inoltrate al Cantone competente corredate dei necessari documenti. Il Cantone verifica se le condizioni di cui agli articoli 6–12 sono adempiute.[^71]
+<sup>1</sup> Le domande di riconoscimento vanno inoltrate al Cantone competente corredate dei necessari documenti. Il Cantone verifica se le condizioni di cui agli articoli 6–12 sono adempiute.[^77]
 
 <sup>2</sup> La decisione di riconoscimento ha effetto dalla data di inoltro della domanda. Se per l’entrata in vigore del contratto che istituisce una comunità è stata convenuta una data posteriore, la decisione di riconoscimento ha effetto dalla data d’inizio del contratto.
 
-<sup>3</sup> …[^72]
+<sup>3</sup> ...[^78]
 
-###### Art. 30a[^73] Verifica del riconoscimento
+###### Art. 30a[^79] Verifica del riconoscimento
 
 <sup>1</sup> I Cantoni verificano periodicamente se le aziende e le comunità adempiono ancora le condizioni. Se ciò non è il caso, revocano il riconoscimento, sia esso formale o tacito. Il Cantone stabilisce la data in cui la revoca prende effetto.
 
@@ -466,7 +489,7 @@ I Cantoni verificano il riconoscimento delle comunità, in particolare in caso d
   - 1. tenute in proprietà comune (comproprietà) dai gestori, oppure
   - 2. prese in affitto da essi in comune.
 
-<sup>3</sup> Determinante per la valutazione delle condizioni di cui al capoverso 2 lettera b sono le condizioni di proprietà, di affitto e di utilizzazione delle superfici e degli edifici nonché le quote rispetto al valore di reddito dei fondi e delle unità di produzione escluse le abitazioni. I valori di reddito degli edifici costruiti, comprati o affittati in comune sono computati proporzionalmente ai gestori coinvolti.[^74]
+<sup>3</sup> Determinante per la valutazione delle condizioni di cui al capoverso 2 lettera b sono le condizioni di proprietà, di affitto e di utilizzazione delle superfici e degli edifici nonché le quote rispetto al valore di reddito dei fondi e delle unità di produzione escluse le abitazioni. I valori di reddito degli edifici costruiti, comprati o affittati in comune sono computati proporzionalmente ai gestori coinvolti.[^80]
 
 ###### Art. 31 Verifica dei dati relativialle superfici e della delimitazione delle superfici
 
@@ -478,11 +501,11 @@ I Cantoni verificano il riconoscimento delle comunità, in particolare in caso d
 
 ###### Art. 32 Competenza
 
-<sup>1</sup> È competente per il riconoscimento delle forme di azienda e di comunità aziendali e per la verifica delle superfici il Cantone nel quale è situata l’azienda, l’azienda con pascoli comunitari, l’azienda d’estivazione, la comunità aziendale, la comunità aziendale settoriale oppure la superficie interessata.[^75]
+<sup>1</sup> È competente per il riconoscimento delle forme di azienda e di comunità aziendali e per la verifica delle superfici il Cantone nel quale è situata l’azienda, l’azienda con pascoli comunitari, l’azienda d’estivazione, la comunità aziendale, la comunità aziendale settoriale oppure la superficie interessata.[^81]
 
 <sup>2</sup> Se tra aziende situate in Cantoni diversi sussiste un legame, per la verifica e il riconoscimento è competente il Cantone sul quale si trova il centro dell’azienda più grande.
 
-<sup>3</sup> Se aziende di Cantoni diversi si uniscono in una comunità aziendale o in una comunità aziendale settoriale, per il riconoscimento è competente il Cantone nel quale si trova l’azienda del membro designato per rappresentare la comunità.[^76]
+<sup>3</sup> Se aziende di Cantoni diversi si uniscono in una comunità aziendale o in una comunità aziendale settoriale, per il riconoscimento è competente il Cantone nel quale si trova l’azienda del membro designato per rappresentare la comunità.[^82]
 
 # Capitolo 4: Disposizioni finali
 
@@ -492,9 +515,9 @@ I Cantoni verificano il riconoscimento delle comunità, in particolare in caso d
 
 <sup>2</sup> L’Ufficio federale dell’agricoltura vigila sull’esecuzione.
 
-###### Art. 34[^77]
+###### Art. 34[^83]
 
-###### Art. 34a[^78] Disposizione transitoria della modifica del 26 novembre 2003
+###### Art. 34a[^84] Disposizione transitoria della modifica del 26 novembre 2003
 
 Le comunità per la tenuta di animali riconosciute fino al 31 dicembre 2003 sono equiparate alle comunità aziendali settoriali ai sensi dell’articolo 12.
 
@@ -529,16 +552,15 @@ Allegato
 | 2.2.2 oltre 180 fino a 900 giorni di età | 0,25 |
 | 2.2.3 fino a 180 giorni di età | 0,15 |
 | 3. Ovini |  |
-| 3.1 Pecore munte | [tab]0,25 |
-| 3.2 Altri ovini di oltre 1 anno | [tab]0,17 |
-| 3.3 Agnelli fino a 1 anno (compresi nei coefficienti degli animali di sesso femminile) | [tab]0,00 |
-| 3.3 Capretti fino a 1 anno (compresi nei coefficienti degli animali di sesso femminile) | [tab]0,00 |
-| 3.4 Agnelli magri (ingrasso) fino a 1/2 anno che non devono essere computati sulle madri (ingrasso di agnelli magri su tutto l’arco dell’anno) | [tab]0,03 |
+| 3.1 Pecore lattifere | 0,25 |
+| 3.2 Altri ovini oltre 365 giorni di età | 0,17 |
+| 3.3 Ovini giovani oltre 180 fino a 365 giorni di età | 0,06 |
+| 3.4 Agnelli fino a 180 giorni di età | 0,03 |
 | 4. Caprini |  |
-| 4.1 Capre munte | [tab]0,20 |
-| 4.2 Altri caprini di oltre 1 anno | 0,17 |
-| 4.3 Capretti fino a 1 anno (compresi nel coefficiente dell’animale di sesso femminile) | 0,00 |
-| 4.4 Capre nane di oltre 1 anno: tenuta di animali da reddito (grandi effettivi, a scopo di lucro) | 0,085 |
+| 4.1 Capre lattifere | 0,20 |
+| 4.2 Altri caprini oltre 365 giorni di età | 0,17 |
+| 4.3 Caprini giovani oltre 180 fino a 365 giorni di età | 0,06 |
+| 4.4 Capretti fino a 180 giorni di età | 0,03 |
 | 5. Altri animali da reddito che consumano foraggio grezzo |  |
 | 5.1 Bisonti di oltre 900 giorni di età (riproduttori adulti) | [tab]1,00 |
 | 5.2 Bisonti fino a 900 giorni di età (allevamento e ingrasso) | 0,40 |
@@ -569,80 +591,86 @@ Allegato
 | 8.8 Struzzi di oltre 13 mesi | 0,260 |
 
 [^1]: RS 910.1
-[^2]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^3]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^4]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^5]: Abrogato dal n. I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 753).
-[^6]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
-[^7]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
-[^8]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
-[^9]: Abrogati dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4183).
-[^10]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873). Vedi comunque l’eccezione di cui all’art. 5 cpv. 2 dell’O sull’agricoltura biologica del 22 set. 1997 (RU 1997 2498).
-[^11]: Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2381).
-[^12]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^2]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^3]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^4]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^5]: Abrogato dalla cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 753).
+[^6]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
+[^7]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
+[^8]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
+[^9]: Abrogati dalla cifra I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4183).
+[^10]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873). Vedi comunque l’eccezione di cui all’art. 5 cpv. 2 dell’O sull’agricoltura biologica del 22 set. 1997 (RU 1997 2498).
+[^11]: Nuovo testo giusta la cifra I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2381).
+[^12]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
 [^13]: RS 910.93
-[^14]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^14]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
 [^15]: RS 916.344
 [^16]: RS 910.18
-[^17]: Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
-[^18]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^19]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^20]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^21]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3901).
-[^22]: Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3813).
-[^23]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1378).
-[^24]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
-[^25]: Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2381).
-[^26]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^27]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^28]: Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2381).
-[^29]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^30]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
-[^31]: Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^32]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
-[^33]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
-[^34]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^35]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
+[^17]: Introdotto dalla cifra I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
+[^18]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^19]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^20]: Introdotto dalla cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^21]: Abrogato dalla cifra I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3901).
+[^22]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3813).
+[^23]: Nuovo testo giusta la cifra I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1378).
+[^24]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
+[^25]: Nuovo testo giusta la cifra I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2381).
+[^26]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^27]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^28]: Introdotto dalla cifra I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2381).
+[^29]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^30]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
+[^31]: Introdotta dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^32]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
+[^33]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
+[^34]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^35]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
 [^36]: RS 921.0
-[^37]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^38]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^39]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^40]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^41]: RS 221.213.2
-[^42]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5869).
-[^43]: Il promemoria può essere consultato su: www.blw.admin.ch > Strumenti > Pagamenti diretti > Condizioni/Termini > Documentazione.
-[^44]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 753).
-[^45]: Nuovo testo giusta l’all. 4 n. 50 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^46]: RS 631.0
-[^47]: Nuova espr. giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 753). Di detta mod. é tenuto conto in tutto il presente testo.
-[^48]: Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3813).
-[^49]: Introdotto dall’all. n. 3 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^50]: RS 910.13
-[^51]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
-[^52]: RS 921.01
-[^53]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^54]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
-[^55]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^56]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^57]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 753).
-[^58]: RS 912.1
-[^59]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^60]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^61]: Nuovo testo giusta l’all. n. 3 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^62]: RS 916.307
-[^63]: Originario avanti l’art. 30. Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^64]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^65]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
-[^66]: RS 211.412.11
-[^67]: Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
-[^68]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^69]: RS 211.412.11
-[^70]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^71]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
-[^72]: Abrogato dal n. I dell’O del 9 giu. 2006, con effetto dal 1° gen. 2007 (RU 2006 2493).
-[^73]: Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
-[^74]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^75]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
-[^76]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-[^77]: Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4873).
-[^78]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^37]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^38]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 699).
+[^39]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^40]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^41]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^42]: RS 221.213.2
+[^43]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5869).
+[^44]: Il promemoria può essere consultato su: www.blw.admin.ch/it/pagamenti-diretti-sintesi
+[^45]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 753).
+[^46]: RS 700.1
+[^47]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 699).
+[^48]: Nuovo testo giusta l’all. 4 n. 50 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^49]: RS 631.0
+[^50]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 699).
+[^51]: Nuova espr. giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 753). Di detta mod. é tenuto conto in tutto il presente testo.
+[^52]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 699).
+[^53]: Introdotto dall’all. n. 3 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^54]: RS 910.13
+[^55]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 699).
+[^56]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2024 699).
+[^57]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
+[^58]: RS 921.01
+[^59]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2023, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^60]: Introdotto dalla cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3315).
+[^61]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^62]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^63]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 753).
+[^64]: RS 912.1
+[^65]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^66]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^67]: Nuovo testo giusta l’all. n. 3 dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^68]: RS 916.307
+[^69]: Originario avanti l’art. 30. Nuovo testo giusta la cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^70]: Introdotto dalla cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^71]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4525).
+[^72]: RS 211.412.11
+[^73]: Introdotto dalla cifra I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
+[^74]: Introdotto dalla cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^75]: RS 211.412.11
+[^76]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^77]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
+[^78]: Abrogato dalla cifra I dell’O del 9 giu. 2006, con effetto dal 1° gen. 2007 (RU 2006 2493).
+[^79]: Introdotto dalla cifra I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
+[^80]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^81]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+[^82]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
+[^83]: Abrogato dalla cifra I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4873).
+[^84]: Introdotto dalla cifra I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
