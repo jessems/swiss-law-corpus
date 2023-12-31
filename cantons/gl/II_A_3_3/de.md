@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2023-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2423/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2446/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.07.2023)
+Vom 21.03.2006 (Stand 01.01.2024)
 
 Der Regierungsrat,
 
@@ -229,10 +229,10 @@ verordnet:
 
 <sup>4</sup> Ausgabenbelege müssen von mindestens zwei Personen visiert werden. Folgende Visen sind dabei zwingend erforderlich: \*
 
-- a. bei Beträgen bis 1000 Franken: des Leiters oder der Leiterin der Fachstelle;
-- b. bei Beträgen zwischen 1001 und 5000 Franken: des Leiters oder der Leiterin der Abteilung;
-- c. bei Beträgen zwischen 5001 und 10'000 Franken: des Leiters oder der Leiterin der Hauptabteilung;
-- d. bei Beträgen über 10'000 Franken: des Departementsvorstehers oder der Departementsvorsteherin bzw. des Ratsschreibers oder der Ratsschreiberin.
+- a. \* bei Beträgen bis 2000 Franken: des Leiters oder der Leiterin der Fachstelle;
+- b. \* bei Beträgen zwischen 2001 und 10 000 Franken: des Leiters oder der Leiterin der Abteilung;
+- c. \* bei Beträgen zwischen 10 001 und 50 000 Franken: des Leiters oder der Leiterin der Hauptabteilung;
+- d. \* bei Beträgen über 50 000 Franken: des Departementsvorstehers oder der Departementsvorsteherin bzw. des Ratsschreibers oder der Ratsschreiberin.
 
 Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreiber oder die Ratsschreiberin regelt die Stellvertretung und kann für bestimmte Aufgabenbereiche anderweitige Visumsberechtigungen einräumen.
 
@@ -886,6 +886,10 @@ SBE IX/6 318
 | 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.2. | eingefügt | SBE 2023 16 |
 | 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.3. | eingefügt | SBE 2023 16 |
 | 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.4. | eingefügt | SBE 2023 16 |
+| 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, a. | geändert | SBE 2023 34 |
+| 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, b. | geändert | SBE 2023 34 |
+| 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, c. | geändert | SBE 2023 34 |
+| 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, d. | geändert | SBE 2023 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -896,6 +900,10 @@ SBE IX/6 318
 | Art. 5 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. 24a | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 22 |
 | Art. 26 Abs. 4 | 03.02.2015 | 01.04.2015 | eingefügt | SBE 2015 02 |
+| Art. 26 Abs. 4, a. | 31.10.2023 | 01.01.2024 | geändert | SBE 2023 34 |
+| Art. 26 Abs. 4, b. | 31.10.2023 | 01.01.2024 | geändert | SBE 2023 34 |
+| Art. 26 Abs. 4, c. | 31.10.2023 | 01.01.2024 | geändert | SBE 2023 34 |
+| Art. 26 Abs. 4, d. | 31.10.2023 | 01.01.2024 | geändert | SBE 2023 34 |
 | Art. 33 | 08.11.2022 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 48 |
 | Art. 33 Abs. 1 | 08.11.2022 | 01.01.2023 | geändert | SBE 2022 48 |
 | Art. 33 Abs. 1, a. | 08.11.2022 | 01.01.2023 | eingefügt | SBE 2022 48 |
