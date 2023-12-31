@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.315.3"
 title: "RÈGLEMENT relatif à la rémunération de certains collaborateurs et magistrats de l'Etat de Vaud"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/200350/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24201"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.06.2017 (Actuelle)
-Document généré le : 25.02.2021
+Entrée en vigueur dès le 01.01.2024 (Actuelle)
+Document généré le : 07.02.2024
 
 RÈGLEMENT
 172.315.3
@@ -225,31 +225,36 @@ Entrée en vigueur
 
 règlement qui entre en vigueur le 1er décembre 2008.
 
-Annexes 1, 3
-1. Echelle des salaires avril 2017
+Annexes 1, 3, 4
+1. Echelle des salaires 2024
 
 1
 3
+4
 
 Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
 Modifié par le règlement du 26.04.2017 entré en vigueur le 01.06.2017
+Modifié par le règlement du 31.01.2024 entré en vigueur le 01.01.2024
 
 4
 
 Echelle des salaires
-avril 2017
+2024
 
-Echelle des salaires avril 2017
-Echelle salaires annuels 13e compris
+ANNEXE 1
+
+Règlement du 28 novembre 2008 relatif à la
+rémunération de certains collaborateurs et
+magistrats de l’Etat de Vaud (RRCM)
+
+Echelle des salaires 2024
+Echelle des salaires annuels 13e compris
 Salaire
-Classe
-
 Minimum
 
 Maximum
 
-Augmentation
-annuelle
+Augmentation annuelle
 s/13 mois
 
 1
@@ -258,11 +263,11 @@ s/13 mois
 4
 5
 
-42 271.43 332.44 392.45 452.46 509.-
+43 679.44 775.45 870.46 965.48 058.-
 
-51 592.53 294.55 059.56 869.58 747.-
+53 310.55 069.56 893.58 763.60 703.-
 
-967.967.967.967.967.-
+1 000.1 000.1 000.1 000.1 000.-
 
 6
 7
@@ -270,11 +275,11 @@ s/13 mois
 9
 10
 
-47 569.48 528.49 584.50 644.52 155.-
+49 153.50 144.51 235.52 330.53 892.-
 
-60 689.62 684.64 760.66 895.69 102.-
+62 710.64 772.66 917.69 123.71 403.-
 
-967.967.967.1 016.1 059.-
+1 000.1 000.1 000.1 050.1 094.-
 
 11
 12
@@ -282,11 +287,11 @@ s/13 mois
 14
 15
 
-53 812.55 605.57 399.59 421.61 458.-
+55 604.57 456.59 311.61 400.63 504.-
 
-71 385.74 184.77 097.80 124.83 264.-
+73 762.76 655.79 664.82 792.86 037.-
 
-1 098.1 163.1 233.1 294.1 364.-
+1 134.1 201.1 274.1 337.1 409.-
 
 16
 17
@@ -294,11 +299,11 @@ s/13 mois
 19
 20
 
-63 497.65 679.67 717.69 753.71 934.-
+65 612.67 867.69 972.72 076.74 329.-
 
-86 106.89 483.92 995.96 645.100 442.-
+88 973.92 463.96 092.99 863.103 787.-
 
-1 414.1 488.1 579.1 682.1 783.-
+1 461.1 538.1 631.1 738.1 842.-
 
 21
 22
@@ -306,11 +311,11 @@ s/13 mois
 24
 25
 
-74 015.76 112.78 356.80 452.82 558.-
+76 480.78 647.80 965.83 131.85 307.-
 
-104 381.108 480.112 705.117 065.121 606.-
+107 857.112 093.116 458.120 963.125 655.-
 
-1 896.2 022.2 148.2 288.2 439.-
+1 960.2 089.2 219.2 364.2 520.-
 
 26
 27
@@ -318,20 +323,20 @@ s/13 mois
 29
 30
 
-84 381.86 621.88 849.91 237.93 469.-
+87 191.89 506.91 808.94 275.96 582.-
 
-126 321.131 225.136 321.141 617.147 117.-
+130 527.135 595.140 860.146 333.152 016.-
 
-2 622.2 788.2 968.3 150.3 351.-
+2 710.2 881.3 067.3 255.3 463.-
 
 31
 32
 
-95 709.98 095.-
+98 896.101 361.-
 
-152 837.158 784.-
+157 927.164 072.-
 
-3 571.3 792.-
+3 690.3 918.-
 
 HC 1
 HC 2
@@ -339,12 +344,12 @@ HC 3
 HC 4
 HC 5
 
-133 473.139 895.146 560.153 497.160 702.-
+137 918.144 554.151 441.158 609.166 054.-
 
-164 961.171 381.178 050.184 980.192 189.-
+170 454.177 088.183 979.191 140.198 589.-
 
-1 968.1 968.1 968.1 968.1 968.-
+2 034.2 034.2 034.2 034.2 034.-
 
-Indice de l’échelle * : 110.18 (base mai 2000)
-Indice réel octobre 2016 : 106.98 (base mai 2000)
-* Décret relatif à la recapitalisation de la CPEV
+Classe
+
+Valeur 2024
