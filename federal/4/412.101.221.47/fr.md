@@ -4,23 +4,23 @@ sr: "412.101.221.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/865"
 title: "Ordonnance du SEFRI du 27 octobre 2010 sur la formation professionnelle initiale de boulangère-pâtissière-confiseuse/boulanger-pâtissier-confiseur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/865/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-865-20180101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/865/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-865-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.47
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>de boulangère‑pâtissière‑confiseuse/boulanger-pâtissier-confiseur avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>de boulangère‑pâtissière‑confiseuse/boulanger-pâtissier-confiseur avec certificat fédéral de capacité (CFC)[^1]*
 
-du 27 octobre 2010 (Etat le 1<sup>er</sup> janvier 2018)
+du 27 octobre 2010 (État le 1<sup>er</sup> janvier 2024)
 
 | 21104 | Boulangère-pâtissière-confiseuse CFC/ Boulanger-pâtissier-confiseur CFC Bäckerin-Konditorin-Confiseurin EFZ/ Bäcker-Konditor-Confiseur EFZ Panettiera-pasticciera-confettiera AFC/ Panettiere-pasticciere-confettiere AFC |
 |---|---|
 | 21105 | Boulangerie-pâtisserie |
 | 21106 | Pâtisserie-confiserie |
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
 vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],[^5]
 
@@ -218,7 +218,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites aux art. 4 à 6 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
@@ -278,6 +278,8 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «boulangère-pâtissière-confiseuse CFC»/«boulanger-pâtissier-confiseur CFC».[^27]
 
+<sup>2bis</sup> Le CFC mentionne l’orientation.[^28]
+
 <sup>3</sup>
 
 Si le CFC a été obtenu par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
@@ -286,7 +288,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 21, al. 1, la note d’expérience;
 - c. l’orientation choisie.
 
-# Section 10 Commission suisse pour le développement de la profession et la qualité de la formation des professions de production de la boulangerie‑pâtisserie-confiserie[^28]
+# Section 10 Commission suisse pour le développement de la profession et la qualité de la formation des professions de production de la boulangerie‑pâtisserie-confiserie[^29]
 
 ###### Art. 23
 
@@ -295,10 +297,10 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 La Commission suisse pour le développement de la profession et la qualité de la formation des professions de production de la boulangerie-pâtisserie-confiserie (commission) comprend:
 
 - a. six à huit représentants de l’Association suisse des patrons boulangers-confiseurs (BCS);
-- b. un représentant de l’Ecole professionnelle Richemont;
+- b. un représentant de l’École professionnelle Richemont;
 - c. un représentant des enseignants des connaissances professionnelles;
 - d. un représentant de l’Association suisse du personnel de la boulangerie-pâtisserie et confiserie (aspbpc);
-- e. au moins un représentant de la Confédération et au moins un représentant des cantons.[^29]
+- e. au moins un représentant de la Confédération et au moins un représentant des cantons.[^30]
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
@@ -314,7 +316,7 @@ Elle est notamment chargée des tâches suivantes:
 - d.
   prendre position sur:
   - 1. les instruments de validation des acquis de l’expérience,
-  - 2. les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives aux procédures de qualification avec examen final.[^30]
+  - 2. les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives aux procédures de qualification avec examen final.[^31]
 
 # Section 11 Dispositions finales
 
@@ -324,10 +326,10 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 20 août 1997 concernant l’apprentissage et l’examen de fin d’apprentissage de boulanger-pâtissier qualifié[^31];
-- b. le programme d’enseignement professionnel du 20 août 1997 pour les boulangers-pâtissiers qualifiés[^32];
-- c. le règlement du 5 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de pâtissier-confiseur qualifié[^33];
-- d. le programme d’enseignement professionnel du 5 février 2001 pour les pâtissiers-confiseurs qualifiés[^34].
+- a. le règlement du 20 août 1997 concernant l’apprentissage et l’examen de fin d’apprentissage de boulanger-pâtissier qualifié[^32];
+- b. le programme d’enseignement professionnel du 20 août 1997 pour les boulangers-pâtissiers qualifiés[^33];
+- c. le règlement du 5 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de pâtissier-confiseur qualifié[^34];
+- d. le programme d’enseignement professionnel du 5 février 2001 pour les pâtissiers-confiseurs qualifiés[^35].
 
 <sup>2</sup> L’approbation du règlement du 24 novembre 1988 sur l’organisation de cours d’introduction destinés aux apprentis boulangers et boulangers-pâtissiers est révoquée.
 
@@ -339,7 +341,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2015 l’examen de fin d’apprentissage de boulanger-pâtissier ou de pâtissier-confiseur verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 25a[^35] Dispositions transitoires concernant la modification du 1<sup>er</sup> novembre 2017
+###### Art. 25a[^36] Dispositions transitoires concernant la modification du 1<sup>er</sup> novembre 2017
 
 <sup>1</sup> Les personnes qui ont commencé leur formation de boulanger-pâtissier-confiseur avant l’entrée en vigueur de la modification du 1<sup>er</sup> novembre 2017 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2022.
 
@@ -380,11 +382,12 @@ Sont abrogés:
 [^25]: RS 412.101.241
 [^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6569).
 [^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6569).
-[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6569).
+[^28]: Introduit par le ch. I de l’O du SEFRI du 26 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 637).
 [^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6569).
 [^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6569).
-[^31]: FF 1997 IV 1145
+[^31]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6569).
 [^32]: FF 1997 IV 1145
-[^33]: FF 2001 1402
+[^33]: FF 1997 IV 1145
 [^34]: FF 2001 1402
-[^35]: Introduit par le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6569).
+[^35]: FF 2001 1402
+[^36]: Introduit par le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6569).
