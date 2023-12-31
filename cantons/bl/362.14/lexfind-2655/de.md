@@ -3,49 +3,51 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230759/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/252232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "pdf"
 ---
 
-1
-
 362.14
+
+1
 
 Verordnung
 über die Finanzierung von Pflegeleistungen
-Vom 22. Februar 2011 (Stand 1. Juli 2023)
+Vom 22. Februar 2011 (Stand 1. Januar 2024)
 Der Regierungsrat des Kanton Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und §§ 15bbis und 15c des Einführungsgesetzes vom
 25. März 19962) zum Bundesgesetz über die Krankenversicherung (EG KVG), *
 beschliesst:
 § 1*
-Anrechenbare Normkosten für Alters- und Pflegeheime
-1
-Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für Pflegeleistungen in Alters- und Pflegeheimen pro Tag:
-a. * in der Pflegebedarfsstufe 1 CHF 26.40,
-b. * in der Pflegebedarfsstufe 2 CHF 39.60,
-c. * in der Pflegebedarfsstufe 3 CHF 66.00,
-d. * in der Pflegebedarfsstufe 4 CHF 92.40,
-e. * in der Pflegebedarfsstufe 5 CHF 118.80,
-f. * in der Pflegebedarfsstufe 6 CHF 145.20,
-g. * in der Pflegebedarfsstufe 7 CHF 171.60,
-h. * in der Pflegebedarfsstufe 8 CHF 198.00,
-i. * in der Pflegebedarfsstufe 9 CHF 224.40,
-j. * in der Pflegebedarfsstufe 10 CHF 250.80,
-k. * in der Pflegebedarfsstufe 11 CHF 277.20,
-l. * in der Pflegebedarfsstufe 12 CHF 303.60.
+
+…
+
 § 1bis *
 Erhöhter Pflegebedarf
 1
 Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und
-Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit
-CHF 79.15 pro Stunde abgegolten. *
+Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird mit dem Stundenansatz abgegolten, den die Versorgungsregion für das Alters- und Pflegeheim
+verfügt hat. *
 2
 Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
 des Krankenversicherers und der versicherten Person. *
+3
+Der Pflegebedarf ist vorgängig durch das Amt für Gesundheit überprüfen zu
+lassen. *
+4
+…*
+§ 1ter *
+Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen
+1
+Für die Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen sind die Instrumente BESA Leistungskatalog 2020 und interRAI LTCF zugelassen. *
+2
+Ohne zugelassenes Bedarfsermittlungsinstrument besteht kein Anspruch
+auf eine Finanzierung der Pflegeleistungen durch die Gemeinde oder den
+Kanton. Die ungedeckten Kosten dürfen nicht der versicherten Person in Rechnung gestellt werden.
+
 1) SGS 100
 2) SGS 362
 
@@ -57,37 +59,24 @@ GS 37.0396
 
 2
 
-Der Pflegebedarf sowie die benötigten Produkte der Mittel- und Gegenständeliste sind vorgängig durch das Amt für Gesundheit überprüfen zu lassen. *
-4
-…*
-3
-
-§ 1ter *
-Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen
-1
-Für die Ermittlung des Pflegebedarfs in Alters- und Pflegeheimen sind die Instrumente BESA Leistungskatalog 2020 und interRAI LTCF zugelassen. *
-2
-Ohne zugelassenes Bedarfsermittlungsinstrument besteht kein Anspruch
-auf eine Finanzierung der Pflegeleistungen durch die Gemeinde oder den
-Kanton. Die ungedeckten Kosten dürfen nicht der versicherten Person in Rechnung gestellt werden.
 § 1a *
 Anrechenbare Normkosten für ambulante Pflegeleistungen
 1
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen in
 der 1. Stunde: *
-a. * für Massnahmen der Abklärung, Beratung und Koordination CHF 93.80,
+a. * für Massnahmen der Abklärung, Beratung und Koordination CHF 98.30,
 b. * für Massnahmen der Untersuchung und Behandlung
-CHF 90.40,
+CHF 94.75,
 c. * für Massnahmen der Grundpflege
-CHF 79.60.
+CHF 83.40.
 2
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen
 ab der 2. Stunde: *
-a. * für Massnahmen der Abklärung, Beratung und Koordination CHF 86.15,
+a. * für Massnahmen der Abklärung, Beratung und Koordination CHF 90.65,
 b. * für Massnahmen der Untersuchung und Behandlung
-CHF 82.75,
+CHF 87.10,
 c. * für Massnahmen der Grundpflege
-CHF 71.95.
+CHF 75.75.
 § 2*
 Kostenanteil der versicherten Person
 1
@@ -95,9 +84,7 @@ Der Kostenanteil der versicherten Person bei ambulanten Pflegeleistungen
 beträgt pro Tag:
 a. * bis 15 Minuten anrechenbare Pflegeleistungen
 CHF 1.95,
-*
-b.
-bis 30 Minuten anrechenbare Pflegeleistungen
+b. * bis 30 Minuten anrechenbare Pflegeleistungen
 CHF 3.85,
 c. * bis 45 Minuten anrechenbare Pflegeleistungen
 CHF 5.75,
@@ -116,8 +103,8 @@ GS 37.0396
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -171,7 +158,7 @@ GS 38.221
 
 01.01.2016
 
-§ 1 Abs. 1, lit. a.
+§ 1 Abs. 1, Bst. a.
 
 geändert
 
@@ -181,7 +168,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 geändert
 
@@ -191,7 +178,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 geändert
 
@@ -201,7 +188,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 geändert
 
@@ -211,7 +198,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 geändert
 
@@ -221,7 +208,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 geändert
 
@@ -231,7 +218,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. g.
+§ 1 Abs. 1, Bst. g.
 
 geändert
 
@@ -241,7 +228,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. h.
+§ 1 Abs. 1, Bst. h.
 
 geändert
 
@@ -251,7 +238,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. i.
 
 geändert
 
@@ -261,7 +248,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. j.
 
 geändert
 
@@ -271,7 +258,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. k.
 
 geändert
 
@@ -281,7 +268,7 @@ GS 2015.077
 
 01.01.2016
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. l.
 
 geändert
 
@@ -311,7 +298,7 @@ GS 2015.078
 
 01.01.2016
 
-§ 1a Abs. 1, lit. a.
+§ 1a Abs. 1, Bst. a.
 
 geändert
 
@@ -321,7 +308,7 @@ GS 2015.078
 
 01.01.2016
 
-§ 1a Abs. 1, lit. b.
+§ 1a Abs. 1, Bst. b.
 
 geändert
 
@@ -331,7 +318,7 @@ GS 2015.078
 
 01.01.2016
 
-§ 1a Abs. 1, lit. c.
+§ 1a Abs. 1, Bst. c.
 
 geändert
 
@@ -401,7 +388,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. a.
+§ 1 Abs. 1, Bst. a.
 
 geändert
 
@@ -411,7 +398,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 geändert
 
@@ -421,7 +408,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 geändert
 
@@ -431,7 +418,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 geändert
 
@@ -441,7 +428,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 geändert
 
@@ -451,7 +438,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 geändert
 
@@ -461,7 +448,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. g.
+§ 1 Abs. 1, Bst. g.
 
 geändert
 
@@ -471,7 +458,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. h.
+§ 1 Abs. 1, Bst. h.
 
 geändert
 
@@ -481,7 +468,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. i.
 
 geändert
 
@@ -491,7 +478,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. j.
 
 geändert
 
@@ -501,7 +488,7 @@ GS 2018.035
 
 01.01.2018
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. k.
 
 geändert
 
@@ -514,7 +501,7 @@ GS 37.0396
 362.14
 
 4
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -528,7 +515,7 @@ Publiziert mit
 
 01.01.2018
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. l.
 
 geändert
 
@@ -548,7 +535,7 @@ GS 2018.035
 
 01.01.2019
 
-§ 1 Abs. 1, lit. a.
+§ 1 Abs. 1, Bst. a.
 
 geändert
 
@@ -558,7 +545,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 geändert
 
@@ -568,7 +555,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 geändert
 
@@ -578,7 +565,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 geändert
 
@@ -588,7 +575,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 geändert
 
@@ -598,7 +585,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 geändert
 
@@ -608,7 +595,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. g.
+§ 1 Abs. 1, Bst. g.
 
 geändert
 
@@ -618,7 +605,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. h.
+§ 1 Abs. 1, Bst. h.
 
 geändert
 
@@ -628,7 +615,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. i.
 
 geändert
 
@@ -638,7 +625,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. j.
 
 geändert
 
@@ -648,7 +635,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. k.
 
 geändert
 
@@ -658,7 +645,7 @@ GS 2018.072
 
 01.01.2019
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. l.
 
 geändert
 
@@ -718,7 +705,7 @@ geändert
 
 01.01.2020
 
-§ 1a Abs. 1, lit. a.
+§ 1a Abs. 1, Bst. a.
 
 geändert
 
@@ -728,7 +715,7 @@ GS 2019.062
 
 01.01.2020
 
-§ 1a Abs. 1, lit. b.
+§ 1a Abs. 1, Bst. b.
 
 geändert
 
@@ -738,7 +725,7 @@ GS 2019.062
 
 01.01.2020
 
-§ 1a Abs. 1, lit. c.
+§ 1a Abs. 1, Bst. c.
 
 geändert
 
@@ -748,7 +735,7 @@ GS 2019.062
 
 01.01.2020
 
-§ 1a Abs. 2, lit. a.
+§ 1a Abs. 2, Bst. a.
 
 geändert
 
@@ -758,7 +745,7 @@ GS 2019.062
 
 01.01.2020
 
-§ 1a Abs. 2, lit. b.
+§ 1a Abs. 2, Bst. b.
 
 geändert
 
@@ -768,7 +755,7 @@ GS 2019.062
 
 01.01.2020
 
-§ 1a Abs. 2, lit. c.
+§ 1a Abs. 2, Bst. c.
 
 geändert
 
@@ -778,7 +765,7 @@ GS 2019.062
 
 01.01.2020
 
-§ 2 Abs. 1, lit. a.
+§ 2 Abs. 1, Bst. a.
 
 geändert
 
@@ -788,7 +775,7 @@ GS 2019.062
 
 01.01.2020
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 geändert
 
@@ -798,7 +785,7 @@ GS 2019.062
 
 01.01.2020
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. c.
 
 geändert
 
@@ -808,7 +795,7 @@ GS 2019.062
 
 01.01.2020
 
-§ 2 Abs. 1, lit. d.
+§ 2 Abs. 1, Bst. d.
 
 geändert
 
@@ -828,7 +815,7 @@ GS 2020.091
 
 01.01.2022
 
-§ 1 Abs. 1, lit. a.
+§ 1 Abs. 1, Bst. a.
 
 geändert
 
@@ -838,7 +825,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 geändert
 
@@ -848,7 +835,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 geändert
 
@@ -858,7 +845,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 geändert
 
@@ -868,7 +855,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 geändert
 
@@ -878,7 +865,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 geändert
 
@@ -888,7 +875,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. g.
+§ 1 Abs. 1, Bst. g.
 
 geändert
 
@@ -898,7 +885,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. h.
+§ 1 Abs. 1, Bst. h.
 
 geändert
 
@@ -908,7 +895,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. i.
 
 geändert
 
@@ -918,7 +905,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. j.
 
 geändert
 
@@ -928,7 +915,7 @@ GS 2021.082
 
 01.01.2022
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. k.
 
 geändert
 
@@ -941,7 +928,7 @@ GS 37.0396
 362.14
 
 5
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -955,7 +942,7 @@ Publiziert mit
 
 01.01.2022
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. l.
 
 geändert
 
@@ -975,7 +962,7 @@ GS 2021.082
 
 01.01.2023
 
-§ 1 Abs. 1, lit. a.
+§ 1 Abs. 1, Bst. a.
 
 geändert
 
@@ -985,7 +972,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 geändert
 
@@ -995,7 +982,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 geändert
 
@@ -1005,7 +992,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 geändert
 
@@ -1015,7 +1002,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 geändert
 
@@ -1025,7 +1012,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 geändert
 
@@ -1035,7 +1022,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. g.
+§ 1 Abs. 1, Bst. g.
 
 geändert
 
@@ -1045,7 +1032,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. h.
+§ 1 Abs. 1, Bst. h.
 
 geändert
 
@@ -1055,7 +1042,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. i.
 
 geändert
 
@@ -1065,7 +1052,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. j.
 
 geändert
 
@@ -1075,7 +1062,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. k.
 
 geändert
 
@@ -1085,7 +1072,7 @@ GS 2022.078
 
 01.01.2023
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. l.
 
 geändert
 
@@ -1131,6 +1118,96 @@ geändert
 
 GS 2023.045
 
+21.11.2023
+
+01.01.2024
+
+§ 1a Abs. 1, Bst. a.
+
+geändert
+
+GS 2023.079
+
+21.11.2023
+
+01.01.2024
+
+§ 1a Abs. 1, Bst. b.
+
+geändert
+
+GS 2023.079
+
+21.11.2023
+
+01.01.2024
+
+§ 1a Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.079
+
+21.11.2023
+
+01.01.2024
+
+§ 1a Abs. 2, Bst. a.
+
+geändert
+
+GS 2023.079
+
+21.11.2023
+
+01.01.2024
+
+§ 1a Abs. 2, Bst. b.
+
+geändert
+
+GS 2023.079
+
+21.11.2023
+
+01.01.2024
+
+§ 1a Abs. 2, Bst. c.
+
+geändert
+
+GS 2023.079
+
+19.12.2023
+
+01.01.2024
+
+§1
+
+aufgehoben
+
+GS 2023.105
+
+19.12.2023
+
+01.01.2024
+
+§ 1bis Abs. 1
+
+geändert
+
+GS 2023.105
+
+19.12.2023
+
+01.01.2024
+
+§ 1bis Abs. 3
+
+geändert
+
+GS 2023.105
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -1139,10 +1216,10 @@ GS 37.0396
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1200,7 +1277,17 @@ totalrevidiert
 
 GS 38.221
 
-§ 1 Abs. 1, lit. a.
+§1
+
+19.12.2023
+
+01.01.2024
+
+aufgehoben
+
+GS 2023.105
+
+§ 1 Abs. 1, Bst. a.
 
 01.12.2015
 
@@ -1210,7 +1297,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. a.
+§ 1 Abs. 1, Bst. a.
 
 22.05.2018
 
@@ -1220,7 +1307,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. a.
+§ 1 Abs. 1, Bst. a.
 
 13.11.2018
 
@@ -1230,7 +1317,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. a.
+§ 1 Abs. 1, Bst. a.
 
 28.09.2021
 
@@ -1240,7 +1327,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. a.
+§ 1 Abs. 1, Bst. a.
 
 27.09.2022
 
@@ -1250,7 +1337,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 01.12.2015
 
@@ -1260,7 +1347,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 22.05.2018
 
@@ -1270,7 +1357,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 13.11.2018
 
@@ -1280,7 +1367,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 28.09.2021
 
@@ -1290,7 +1377,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. b.
+§ 1 Abs. 1, Bst. b.
 
 27.09.2022
 
@@ -1300,7 +1387,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 01.12.2015
 
@@ -1310,7 +1397,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 22.05.2018
 
@@ -1320,7 +1407,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 13.11.2018
 
@@ -1330,7 +1417,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 28.09.2021
 
@@ -1340,7 +1427,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 27.09.2022
 
@@ -1350,7 +1437,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 01.12.2015
 
@@ -1360,7 +1447,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 22.05.2018
 
@@ -1370,7 +1457,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 13.11.2018
 
@@ -1380,7 +1467,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 28.09.2021
 
@@ -1390,7 +1477,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. d.
+§ 1 Abs. 1, Bst. d.
 
 27.09.2022
 
@@ -1400,7 +1487,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 01.12.2015
 
@@ -1410,7 +1497,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 22.05.2018
 
@@ -1420,7 +1507,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 13.11.2018
 
@@ -1430,7 +1517,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 28.09.2021
 
@@ -1440,7 +1527,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. e.
+§ 1 Abs. 1, Bst. e.
 
 27.09.2022
 
@@ -1450,7 +1537,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 01.12.2015
 
@@ -1460,7 +1547,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 22.05.2018
 
@@ -1470,7 +1557,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 13.11.2018
 
@@ -1480,7 +1567,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 28.09.2021
 
@@ -1490,7 +1577,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. f.
+§ 1 Abs. 1, Bst. f.
 
 27.09.2022
 
@@ -1500,7 +1587,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. g.
+§ 1 Abs. 1, Bst. g.
 
 01.12.2015
 
@@ -1510,7 +1597,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. g.
+§ 1 Abs. 1, Bst. g.
 
 22.05.2018
 
@@ -1519,16 +1606,6 @@ GS 2015.077
 geändert
 
 GS 2018.035
-
-§ 1 Abs. 1, lit. g.
-
-13.11.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.072
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1539,7 +1616,7 @@ GS 37.0396
 7
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1547,47 +1624,7 @@ Wirkung
 
 Publiziert mit
 
-§ 1 Abs. 1, lit. g.
-
-28.09.2021
-
-01.01.2022
-
-geändert
-
-GS 2021.082
-
-§ 1 Abs. 1, lit. g.
-
-27.09.2022
-
-01.01.2023
-
-geändert
-
-GS 2022.078
-
-§ 1 Abs. 1, lit. h.
-
-01.12.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.077
-
-§ 1 Abs. 1, lit. h.
-
-22.05.2018
-
-01.01.2018
-
-geändert
-
-GS 2018.035
-
-§ 1 Abs. 1, lit. h.
+§ 1 Abs. 1, Bst. g.
 
 13.11.2018
 
@@ -1597,7 +1634,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. h.
+§ 1 Abs. 1, Bst. g.
 
 28.09.2021
 
@@ -1607,7 +1644,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. h.
+§ 1 Abs. 1, Bst. g.
 
 27.09.2022
 
@@ -1617,7 +1654,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. h.
 
 01.12.2015
 
@@ -1627,7 +1664,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. h.
 
 22.05.2018
 
@@ -1637,7 +1674,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. h.
 
 13.11.2018
 
@@ -1647,7 +1684,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. h.
 
 28.09.2021
 
@@ -1657,7 +1694,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. i.
+§ 1 Abs. 1, Bst. h.
 
 27.09.2022
 
@@ -1667,7 +1704,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. i.
 
 01.12.2015
 
@@ -1677,7 +1714,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. i.
 
 22.05.2018
 
@@ -1687,7 +1724,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. i.
 
 13.11.2018
 
@@ -1697,7 +1734,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. i.
 
 28.09.2021
 
@@ -1707,7 +1744,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. j.
+§ 1 Abs. 1, Bst. i.
 
 27.09.2022
 
@@ -1717,7 +1754,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. j.
 
 01.12.2015
 
@@ -1727,7 +1764,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. j.
 
 22.05.2018
 
@@ -1737,7 +1774,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. j.
 
 13.11.2018
 
@@ -1747,7 +1784,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. j.
 
 28.09.2021
 
@@ -1757,7 +1794,7 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. k.
+§ 1 Abs. 1, Bst. j.
 
 27.09.2022
 
@@ -1767,7 +1804,7 @@ geändert
 
 GS 2022.078
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. k.
 
 01.12.2015
 
@@ -1777,7 +1814,7 @@ geändert
 
 GS 2015.077
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. k.
 
 22.05.2018
 
@@ -1787,7 +1824,7 @@ geändert
 
 GS 2018.035
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. k.
 
 13.11.2018
 
@@ -1797,7 +1834,7 @@ geändert
 
 GS 2018.072
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. k.
 
 28.09.2021
 
@@ -1807,7 +1844,57 @@ geändert
 
 GS 2021.082
 
-§ 1 Abs. 1, lit. l.
+§ 1 Abs. 1, Bst. k.
+
+27.09.2022
+
+01.01.2023
+
+geändert
+
+GS 2022.078
+
+§ 1 Abs. 1, Bst. l.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, Bst. l.
+
+22.05.2018
+
+01.01.2018
+
+geändert
+
+GS 2018.035
+
+§ 1 Abs. 1, Bst. l.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
+§ 1 Abs. 1, Bst. l.
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.082
+
+§ 1 Abs. 1, Bst. l.
 
 27.09.2022
 
@@ -1917,6 +2004,16 @@ geändert
 
 GS 2022.083
 
+§ 1bis Abs. 1
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.105
+
 § 1bis Abs. 2
 
 20.03.2018
@@ -1937,6 +2034,33 @@ geändert
 
 GS 2019.013
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0396
+
+362.14
+
+8
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 1bis Abs. 3
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.105
+
 § 1bis Abs. 4
 
 20.03.2018
@@ -1956,23 +2080,6 @@ GS 2018.020
 eingefügt
 
 GS 2020.091
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0396
-
-362.14
-
-8
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 1ter Abs. 1
 
@@ -2004,7 +2111,7 @@ geändert
 
 GS 2015.078
 
-§ 1a Abs. 1, lit. a.
+§ 1a Abs. 1, Bst. a.
 
 01.12.2015
 
@@ -2014,7 +2121,7 @@ geändert
 
 GS 2015.078
 
-§ 1a Abs. 1, lit. a.
+§ 1a Abs. 1, Bst. a.
 
 12.11.2019
 
@@ -2024,7 +2131,17 @@ geändert
 
 GS 2019.062
 
-§ 1a Abs. 1, lit. b.
+§ 1a Abs. 1, Bst. a.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.079
+
+§ 1a Abs. 1, Bst. b.
 
 01.12.2015
 
@@ -2034,7 +2151,7 @@ geändert
 
 GS 2015.078
 
-§ 1a Abs. 1, lit. b.
+§ 1a Abs. 1, Bst. b.
 
 12.11.2019
 
@@ -2044,7 +2161,17 @@ geändert
 
 GS 2019.062
 
-§ 1a Abs. 1, lit. c.
+§ 1a Abs. 1, Bst. b.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.079
+
+§ 1a Abs. 1, Bst. c.
 
 01.12.2015
 
@@ -2054,7 +2181,7 @@ geändert
 
 GS 2015.078
 
-§ 1a Abs. 1, lit. c.
+§ 1a Abs. 1, Bst. c.
 
 12.11.2019
 
@@ -2063,6 +2190,16 @@ GS 2015.078
 geändert
 
 GS 2019.062
+
+§ 1a Abs. 1, Bst. c.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.079
 
 § 1a Abs. 2
 
@@ -2074,7 +2211,7 @@ eingefügt
 
 GS 2015.078
 
-§ 1a Abs. 2, lit. a.
+§ 1a Abs. 2, Bst. a.
 
 12.11.2019
 
@@ -2084,7 +2221,17 @@ geändert
 
 GS 2019.062
 
-§ 1a Abs. 2, lit. b.
+§ 1a Abs. 2, Bst. a.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.079
+
+§ 1a Abs. 2, Bst. b.
 
 12.11.2019
 
@@ -2094,7 +2241,17 @@ geändert
 
 GS 2019.062
 
-§ 1a Abs. 2, lit. c.
+§ 1a Abs. 2, Bst. b.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.079
+
+§ 1a Abs. 2, Bst. c.
 
 12.11.2019
 
@@ -2103,6 +2260,16 @@ GS 2019.062
 geändert
 
 GS 2019.062
+
+§ 1a Abs. 2, Bst. c.
+
+21.11.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.079
 
 §2
 
@@ -2114,7 +2281,7 @@ totalrevidiert
 
 GS 37.1211
 
-§ 2 Abs. 1, lit. a.
+§ 2 Abs. 1, Bst. a.
 
 12.11.2019
 
@@ -2124,7 +2291,7 @@ geändert
 
 GS 2019.062
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 12.11.2019
 
@@ -2134,7 +2301,7 @@ geändert
 
 GS 2019.062
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. c.
 
 12.11.2019
 
@@ -2144,7 +2311,7 @@ geändert
 
 GS 2019.062
 
-§ 2 Abs. 1, lit. d.
+§ 2 Abs. 1, Bst. d.
 
 12.11.2019
 
