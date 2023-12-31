@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230801-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 1° agosto 2023)
+del 16 gennaio 2019 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -691,9 +691,7 @@ Allegato 2
 | 14003. Omissione di avere con sé l’autorizzazione mentre si esercita il commercio ambulante (art. 14 cpv. 1 lett. f e cpv. 2 della LF sul commercio ambulante) | [tab]20 |
 | XV. ... |  |
 | XVI. ... | [tab] |
-| [tab]**XVII.**[^39]**Legge del 28 settembre 2012**[^40]**sulle epidemie (LEp) in combinato disposto con l’ordinanza COVID-19 traffico internazionale viaggiatori del 23 giugno 2021**[^41] | [tab] |
-| 17001. Mancata attestazione di un’analisi di biologia molecolare per il <br>SARS-CoV-2 o di un test rapido SARS-CoV-2 per uso professionale con risultato negativo all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp in combinato disposto con l’art. 8 cpv. 1 dell’ordinanza COVID-19 traffico internazionale viaggiatori) | 200 |
-| 17002. Dati di contatto errati o mancanti all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp e art. 3 cpv. 1 dell’ordinanza COVID-19 traffico internazionale viaggiatori) | 100 |
+| **XVII.****...** | [tab] |
 
 Allegato 3
 
@@ -703,7 +701,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^42]
+...[^39]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -743,7 +741,4 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^36]: RS 923.0
 [^37]: O del 24 nov. 1993 concernente la legge federale sulla pesca (RS 923.01).
 [^38]: RS 943.1
-[^39]: Le due voci sono prive di base giuridica dal 1° gennaio 2023. Cfr. art. 1 cpv. 1 let. a n. 12a della legge sulle multe disciplinari del 18 marzo 2016 (RS 314.1; RU 2020 5821; 2021 878 n. III 2).
-[^40]: RS 818.101
-[^41]: RS 818.101.27
-[^42]: Le mod. possono essere consultate alla RU 2019 529.
+[^39]: Le mod. possono essere consultate alla RU 2019 529.

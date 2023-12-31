@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230801-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (État le 1<sup>er</sup> août 2023)
+du 16 janvier 2019 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -686,11 +686,6 @@ Annexe 2
 | 14001. Pratiquer le commerce itinérant sans autorisation (art. 14, al. 1, let. b, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14002. Offrir des marchandises ou des services en violation des interdictions ou restrictions prévues (art. 14, al. 1, let. e, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14003. Ne pas porter sur soi l’autorisation de pratiquer le commerce itinérant dans l’exercice de cette activité (art. 14, al. 1, let. f, et al. 2 de la loi fédérale sur le commerce itinérant) | 20 |
-| **XV.****…** |  |
-| **XVI.****…** | [tab] |
-| [tab]**XVII.**[^39]**Loi du 28 septembre 2012 sur les épidémies (LEp) , en relation avec l’ordonnance COVID-19 du 23 juin 2021 transport international de voyageurs** | [tab] |
-| 17001. Ne pas fournir la preuve d’un résultat négatif à une analyse de biologie moléculaire pour le SARS-CoV-2 ou à un test rapide SARS-CoV-2 avec application par un professionnel lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp, en relation avec l’art. 8, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 200 |
-| 17002. Fournir des coordonnées incomplètes ou erronées lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp et 3, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 100 |
 
 Annexe 3
 
@@ -700,7 +695,7 @@ Annexe 3
 
 Les actes suivants sont modifiés comme suit:
 
-…[^40]
+…[^39]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -740,5 +735,4 @@ Les actes suivants sont modifiés comme suit:
 [^36]: RS 923.0
 [^37]: O du 24 novembre 1993 relative à la loi fédérale sur la pêche (RS 923.01)
 [^38]: RS 943.1
-[^39]: Les deux entrées ne disposent plus de base légale depuis le 1er janv. 2023. Voir art. 1, al. 1, let. a, ch. 12a, de la loi du 18 mars 2016 sur les amendes d’ordre (RS 314.1; RO 2020 5821; 2021 878 ch. III 2).
-[^40]: Les mod. peuvent être consultées au RO 2019 529.
+[^39]: Les mod. peuvent être consultées au RO 2019 529.
