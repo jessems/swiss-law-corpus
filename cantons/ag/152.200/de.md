@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/3256/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/3341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Grossen Rates und über den Verkehr zwische
 
 (Geschäftsverkehrsgesetz, GVG)
 
-Vom 19.06.1990 (Stand 01.01.2023)
+Vom 19.06.1990 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -315,6 +315,8 @@ beschliesst:
 
 <sup>2</sup> Wird Nichteintreten beschlossen, ist das Geschäft erledigt. Sämtliche einschlägigen parlamentarischen Vorstösse sind damit abgeschrieben, soweit der Rat nicht anders beschliesst.
 
+<sup>3</sup> Der Rat muss auf Vorlagen, die er von der Verfassung oder von Gesetzes wegen behandeln muss, namentlich auf den Aufgaben- und Finanzplan sowie den Budgetentwurf des Regierungsrats, eintreten. \*
+
 ###### § 33 Beratungen
 
 <sup>1</sup> Jede Vorlage für eine Verfassungsänderung oder für ein Gesetz muss einer zweimaligen Beratung unterstellt werden.
@@ -329,9 +331,11 @@ beschliesst:
 
 ###### § 34 Gesamt- und Schlussabstimmung
 
-<sup>1</sup> Nach der ersten Beratung einer Vorlage erfolgt eine Gesamtabstimmung, nach der zweiten Beratung die Schlussabstimmung.
+<sup>1</sup> Nach der ersten Beratung einer Vorlage erfolgt eine Gesamtabstimmung, nach der zweiten Beratung die Schlussabstimmung. Bei Vorlagen, die nur eine Beratung erfordern, erfolgt nur die Schlussabstimmung. \*
 
 <sup>2</sup> Wird in der Gesamt- oder Schlussabstimmung die Vorlage abgelehnt, ist das Geschäft erledigt, und es sind sämtliche einschlägigen parlamentarischen Vorstösse abgeschrieben.
+
+<sup>3</sup> Wird in der Schlussabstimmung eine Vorlage abgelehnt, die der Rat von der Verfassung oder von Gesetzes wegen behandeln muss, geht das Geschäft zur erneuten Ausarbeitung einer Vorlage an den Regierungsrat zurück. \*
 
 ###### § 34a \* Behördenreferendum
 
@@ -501,7 +505,8 @@ beschliesst:
 - g) Auswirkungen auf die Gesellschaft,
 - h) Auswirkungen auf die Umwelt,
 - i) Auswirkungen auf die Gemeinden,
-- k) Auswirkungen auf die Beziehungen zum Bund und zu anderen Kantonen.
+- k) \* Auswirkungen auf die Beziehungen zum Bund und zu anderen Kantonen,
+- l) \* Notwendigkeit, Zeitpunkt und Form der Wirkungsprüfung der Vorlage.
 
 ###### § 51 Rückzug einer Vorlage
 
@@ -714,6 +719,11 @@ Bd. 13 S. 531
 | 18.01.2022 | 01.01.2023 | § 42 Abs. 3, lit. b) | eingefügt | 2022/18-04 |
 | 18.01.2022 | 01.01.2023 | § 42 Abs. 3<sup>bis</sup> | eingefügt | 2022/18-04 |
 | 18.01.2022 | 01.01.2023 | § 42 Abs. 4 | geändert | 2022/18-04 |
+| 14.03.2023 | 01.01.2024 | § 32 Abs. 3 | eingefügt | 2023/09-02 |
+| 14.03.2023 | 01.01.2024 | § 34 Abs. 1 | geändert | 2023/09-02 |
+| 14.03.2023 | 01.01.2024 | § 34 Abs. 3 | eingefügt | 2023/09-02 |
+| 14.03.2023 | 01.01.2024 | § 50 Abs. 4, lit. k) | geändert | 2023/09-02 |
+| 14.03.2023 | 01.01.2024 | § 50 Abs. 4, lit. l) | eingefügt | 2023/09-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -773,7 +783,10 @@ Bd. 13 S. 531
 | § 29 Abs. 1 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 318 |
 | § 30 Abs. 2 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-03 |
 | § 30 Abs. 2, lit. a) | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
+| § 32 Abs. 3 | 14.03.2023 | 01.01.2024 | eingefügt | 2023/09-02 |
 | § 33 Abs. 4 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 34 Abs. 1 | 14.03.2023 | 01.01.2024 | geändert | 2023/09-02 |
+| § 34 Abs. 3 | 14.03.2023 | 01.01.2024 | eingefügt | 2023/09-02 |
 | § 34a | 18.12.2001 | 01.01.2003 | eingefügt | 2002 S. 340 |
 | § 35 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 203 |
 | § 35 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
@@ -825,6 +838,8 @@ Bd. 13 S. 531
 | § 50 Abs. 2 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
 | § 50 Abs. 3 | 04.12.2007 | 01.09.2008 | aufgehoben | 2008 S. 205 |
 | § 50 Abs. 4 | 04.12.2007 | 01.09.2008 | eingefügt | 2008 S. 205 |
+| § 50 Abs. 4, lit. k) | 14.03.2023 | 01.01.2024 | geändert | 2023/09-02 |
+| § 50 Abs. 4, lit. l) | 14.03.2023 | 01.01.2024 | eingefügt | 2023/09-02 |
 | § 52 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
 | § 53 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
 | § 54 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 203 |
