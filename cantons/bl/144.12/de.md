@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/232211/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/252472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Bau- und Umweltschutzdirektion
-Vom 23. Oktober 2018 (Stand 1. Juli 2023)
+Vom 23. Oktober 2018 (Stand 1. Januar 2024)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf das Gesetz über die Organisation des Regierungsrats und der
 Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) vom 28. September 20171),
@@ -386,11 +386,11 @@ Beschaffung der Grundlagen zur Verrechnung der Kosten.
 
 GS 2018.067
 
-9
-
 144.12
 
+9
 2.3 Amt für Raumplanung
+
 § 15
 Leitung und Organisation
 1
@@ -415,8 +415,7 @@ Kantonale Denkmalpflege;
 f. * Lärmschutz;
 g. * Abteilung öffentlicher Verkehr.
 3
-Die funktionalen Einheiten sind zugleich die Fachstellen im Sinne der Bundesgesetzgebung über die Raumplanung, die Fuss- und Wanderwege, den
-Natur- und Heimatschutz bezüglich Denkmalpflege sowie den Lärmschutz.
+Die funktionalen Einheiten sind zugleich die Fachstellen im Sinne des Bundesrechts betreffend die Raumplanung5), die Fuss- und Wanderwege6), die Velowege7) bezüglich der Velowegnetze für die Freizeit, den Natur- und Heimatschutz8) bezüglich Denkmalpflege sowie den Lärmschutz9). *
 § 16
 Aufgaben
 1
@@ -427,11 +426,20 @@ a.
 Begutachtung von raumwirksamen Massnahmen und Berichten, wie
 übergeordnete Planungen, Ortsplanungen, Meliorationsprojekten, Baulandumlegungen, Konzessionen, Raum- und Umweltverträglichkeitsberichten sowie von Bauvorhaben, wie Hoch-, Verkehrs- und Wasserbauten, Anlagen der Ver- und Entsorgung usw. im Hinblick auf die Aufgaben
 aller Bereiche;
-b.
-kantonsplanerische Aufgaben wie Raumbeobachtung, Prognosen, Richtpläne, kantonale Nutzungspläne. Entwicklungsplanungen, raumplanerische Varianzverfahren bzw. die Koordination der Aufgaben hinsichtlich
-Erstellung und Aktualisierung des Agglomerationsprogramms, Koordination dieser Aufgaben im Kanton und mit den zuständigen Stellen von
-Bund, anderen Kantonen und weiteren Planungsträgern;
-4) SGS 149.5
+
+4)
+5)
+6)
+7)
+8)
+9)
+
+SGS 149.5
+SR 700
+SR 704
+SR 705
+SR 451
+SR 814.41
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -441,8 +449,12 @@ GS 2018.067
 
 144.12
 
-c.
+b.
 
+kantonsplanerische Aufgaben wie Raumbeobachtung, Prognosen, Richtpläne, kantonale Nutzungspläne. Entwicklungsplanungen, raumplanerische Varianzverfahren bzw. die Koordination der Aufgaben hinsichtlich
+Erstellung und Aktualisierung des Agglomerationsprogramms, Koordination dieser Aufgaben im Kanton und mit den zuständigen Stellen von
+Bund, anderen Kantonen und weiteren Planungsträgern;
+c.
 Bearbeitung, Koordination und Prüfung von Bauvorschriften und Nutzungsplänen einschliesslich Einsprachen- und Beschwerdebehandlungen
 sowie Antragstellung zu Handen des Regierungsrats; Mitwirkung an
 grenzüberschreitender Zusammenarbeit, insbesondere an strategischer
@@ -452,9 +464,7 @@ Behandlung weiterer raumplanerischer Aufgaben im Interesse oder Auftrag der Geme
 e.
 Vorbereitung und Vollzug von Massnahmen zum Schutz und zur Pflege
 von Kulturdenkmälern sowie zur Erhaltung und Förderung von Ortsbildern;
-*
-f.
-Behandlung von Lärmschutzaufgaben einschliesslich messtechnische Ermittlungen sowie Einsprachen- und Beschwerdenbehandlungen in den
+f. * Behandlung von Lärmschutzaufgaben einschliesslich messtechnische Ermittlungen sowie Einsprachen- und Beschwerdenbehandlungen in den
 Bereichen Strassenverkehrslärm, Eisenbahn- und Fluglärm, Industrieund Gewerbelärm, Schiesslärm, Erschütterungen sowie Lärmarten ohne
 Grenzwerte und Veranstaltungslärm (inkl. Laser);
 *
@@ -475,11 +485,6 @@ Sportanlagen und Schulen usw.;
 c.
 Erfüllung der Vereinbarung über die Organisation und die Führung der
 Regionalplanung beider Basel und die damit zusammenhängenden partnerschaftlichen Geschäfte;
-d.
-kontinuierliche Nachführung der Richt- und Nutzungspläne sowie der zugehörigen Reglemente in Zusammenarbeit mit den Gemeinden;
-e.
-Spezialaufgaben im kantonalen Interesse wie Auslastungs- und Betriebskonzepte bei öffentlichen Anlagen und Bauten, spezielle Projekte, Ausstellungen usw.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -487,6 +492,13 @@ GS 2018.067
 11
 
 144.12
+
+d.
+
+kontinuierliche Nachführung der Richt- und Nutzungspläne sowie der zugehörigen Reglemente in Zusammenarbeit mit den Gemeinden;
+Spezialaufgaben im kantonalen Interesse wie Auslastungs- und Betriebskonzepte bei öffentlichen Anlagen und Bauten, spezielle Projekte, Ausstellungen usw.
+
+e.
 
 2.4 Amt für Umweltschutz und Energie
 § 17
@@ -533,7 +545,6 @@ d.
 Koordination, Information und Beratung bei Projekten und Fachfragen;
 e.
 Leitung der Sitzungen der Kommission zur Beurteilung von Risikoermittlungen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -610,7 +621,7 @@ k.
 Instruktion der Entscheide der Bau- und Umweltschutzdirektion betreffend
 die Zonenkonformität von Vorhaben ausserhalb Baugebiet und betreffend
 die Erteilung von Ausnahmebewilligungen gemäss Art. 24 ff. des eidg.
-Raumplanungsgesetzes (RPG) vom 22. Juni 19795);
+Raumplanungsgesetzes (RPG) vom 22. Juni 197910);
 l.
 Federführung bei der Vertretung der kantonalen Baubewilligungsbehörde
 vor der Baurekurskommission und bei Entscheidbestätigung vor Kantonsgericht und vor Bundesgericht;
@@ -624,7 +635,7 @@ Umweltschutzdirektion die Zonenkonformität fest und entscheidet über sich auf
 die Frage der Zonenkonformität beziehende Einsprachen.
 4
 Wird die Zonenkonformität eines Vorhabens ausserhalb Baugebiet nicht bejaht, entscheidet die Bau- und Umweltschutzdirektion unter gleichzeitiger Beurteilung der Einsprachen, ob eine Ausnahmebewilligung im Sinne von Art. 24 ff.
-RPG6) erteilt werden kann.
+RPG11) erteilt werden kann.
 5
 Das Bauinspektorat ist für die Instruktion der Bau- und Umweltschutzdirektion
 betreffend Entfernung oder Änderung vorschriftswidriger Gebäude, Gebäudeteile, Anlagen und Zweckänderungen sowie betreffend Schliessung von Betrieben bei Bauten und Anlagen ausserhalb Baugebiet zuständig.
@@ -635,8 +646,8 @@ Leitung und Organisation
 Die Dienststellenleiterin oder der Dienststellenleiter führt das Hochbauamt als
 Kantonsarchitektin oder Kantonsarchitekt. Sie oder er bildet zusammen mit seiner Stellvertreterin oder seinem Stellvertreter die Amtsleitung.
 
-5) SR 700
-6) SR 700
+10) SR 700
+11) SR 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -694,7 +705,7 @@ Stabstelle Qualitätssicherung.
 Aufgaben
 1
 Das Hochbauamt betreut alle Objekte im Verwaltungs-, Finanz- und Treuhandvermögen des Kantons sowie die kantonalen Einmietungen. Es ist verantwortlich für den Kauf und Verkauf von kantonalen Grundstücken sowie die Planung und Erstellung öffentlicher Hochbauten in seinem Zuständigkeitsbereich.
-Es ist zuständig für die Planung, Durchführung und Überwachung des bauli chen und betrieblichen Gebäudeunterhalts einschliesslich Instandhaltung, Reinigung, Ver- und Entsorgung sowie der Immobilienverwaltung inklusive Miet-,
+Es ist zuständig für die Planung, Durchführung und Überwachung des baulichen und betrieblichen Gebäudeunterhalts einschliesslich Instandhaltung, Reinigung, Ver- und Entsorgung sowie der Immobilienverwaltung inklusive Miet-,
 Pacht- und Baurechtswesen. Überdies begleitet das Hochbauamt ausgewählte
 Altlastensanierungsprojekte im Sinne einer Bauherrenvertretung, bei denen der
 Kanton Basel-Landschaft hohe Ausfallkosten zu tragen hat.
@@ -727,9 +738,9 @@ Das Lufthygieneamt beider Basel ist administrativ der Bau- und Umweltschutzdirek
 Soziales und Umwelt des Kantons Basel-Stadt.
 2
 Die Gründung und der Betrieb des Lufthygieneamts beider Basel basieren auf
-der Vereinbarung über das Lufthygieneamt beider Basel vom 21. Mai 19857),
+der Vereinbarung über das Lufthygieneamt beider Basel vom 21. Mai 198512),
 welche auch vorsieht, dass die Aufgaben und die Organisation in einer
-gemeinsam zu erlassenden Dienstordnung festgelegt werden. Es wird auf diese Dienstordnung verwiesen.8)
+gemeinsam zu erlassenden Dienstordnung festgelegt werden. Es wird auf diese Dienstordnung verwiesen.13)
 2.8 Tiefbauamt
 § 24
 Leitung und Organisation
@@ -737,8 +748,8 @@ Leitung und Organisation
 Die Dienststellenleiterin oder der Dienststellenleiter als Kantonsingenieurin
 oder Kantonsingenieur ist Vorsitzende oder Vorsitzender der Geschäftsleitung
 des Tiefbauamts. Die Stellvertreterin oder der Stellvertreter sowie die Leiterinnen und Leiter der Geschäftsbereiche sind die Mitglieder der Geschäftsleitung.
-7) SGS 144.6
-8) SGS 144.61
+12) SGS 144.6
+13) SGS 144.61
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -780,8 +791,9 @@ Durchführen von hydrologischen Erhebungen, Ausarbeiten von Grundlagen für den 
 d.
 Planen, Realisieren, Unterhalten und Erhalten der Kantonsstrassen (inkl.
 kantonale Hochleistungsstrassen);
-e.
-Planen und Realisieren der kantonalen Radrouten;
+e. * Planen und Realisieren der kantonalen Radrouten als Velowegnetze für
+den Alltag gemäss dem Bundesgesetz über Velowege (Veloweggesetz)
+vom 18. März 202214);
 f.
 Planen, Realisieren und Erhalten (Erneuern und Verändern) der Verkehrsinfrastruktur für den öffentlichen Verkehr auf Strasse und Schiene
 (Vorortsbahnen);
@@ -794,22 +806,36 @@ Verkehrsinfrastrukturen und Gewässer;
 i.
 Erteilen von Bewilligungen im Zusammenhang mit der Sondernutzung
 von Kantonsstrassen und Gewässern;
+
+14) SR 705
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+17
+
+144.12
+
 j.
+
 Fachberatung und Einsätze als technischer Betrieb im Ereignisfall für die
 Anlagen der Kantonsstrassen (inkl. kantonale Hochleistungsstrassen)
 und Gewässer im Rahmen des kantonalen Bevölkerungsschutzes;
-k.
 Evaluieren, Beschaffen und Bewirtschaften der Fahrzeugflotte der kantonalen Verwaltung.
+
+k.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
 
 144.12
 
-17
+18
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -833,7 +859,7 @@ GS 2018.067
 
 01.04.2020
 
-§ 10 Abs. 2, lit. f.
+§ 10 Abs. 2, Bst. f.
 
 aufgehoben
 
@@ -843,7 +869,7 @@ GS 2020.017
 
 01.04.2020
 
-§ 11 Abs. 2, lit. h.
+§ 11 Abs. 2, Bst. h.
 
 aufgehoben
 
@@ -853,7 +879,7 @@ GS 2020.017
 
 01.04.2020
 
-§ 15 Abs. 2, lit. f.
+§ 15 Abs. 2, Bst. f.
 
 geändert
 
@@ -863,7 +889,7 @@ GS 2020.017
 
 01.04.2020
 
-§ 15 Abs. 2, lit. g.
+§ 15 Abs. 2, Bst. g.
 
 eingefügt
 
@@ -883,7 +909,7 @@ GS 2020.017
 
 01.04.2020
 
-§ 16 Abs. 2, lit. f.
+§ 16 Abs. 2, Bst. f.
 
 geändert
 
@@ -893,7 +919,7 @@ GS 2020.017
 
 01.04.2020
 
-§ 16 Abs. 2, lit. g.
+§ 16 Abs. 2, Bst. g.
 
 eingefügt
 
@@ -913,7 +939,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 1, lit. a.
+§ 10 Abs. 1, Bst. a.
 
 eingefügt
 
@@ -923,7 +949,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 1, lit. b.
+§ 10 Abs. 1, Bst. b.
 
 eingefügt
 
@@ -943,7 +969,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. a.
+§ 10 Abs. 2, Bst. a.
 
 geändert
 
@@ -953,7 +979,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. a., 1.
+§ 10 Abs. 2, Bst. a., 1.
 
 eingefügt
 
@@ -963,7 +989,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. a., 2.
+§ 10 Abs. 2, Bst. a., 2.
 
 eingefügt
 
@@ -973,7 +999,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. a., 3.
+§ 10 Abs. 2, Bst. a., 3.
 
 eingefügt
 
@@ -983,7 +1009,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. a., 4.
+§ 10 Abs. 2, Bst. a., 4.
 
 eingefügt
 
@@ -993,7 +1019,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. b.
+§ 10 Abs. 2, Bst. b.
 
 geändert
 
@@ -1003,7 +1029,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. b., 1.
+§ 10 Abs. 2, Bst. b., 1.
 
 eingefügt
 
@@ -1013,7 +1039,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. b., 2.
+§ 10 Abs. 2, Bst. b., 2.
 
 eingefügt
 
@@ -1023,7 +1049,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. b., 3.
+§ 10 Abs. 2, Bst. b., 3.
 
 eingefügt
 
@@ -1033,7 +1059,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. b., 4.
+§ 10 Abs. 2, Bst. b., 4.
 
 eingefügt
 
@@ -1043,7 +1069,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. b., 5.
+§ 10 Abs. 2, Bst. b., 5.
 
 eingefügt
 
@@ -1053,7 +1079,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. c.
+§ 10 Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -1063,7 +1089,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. d.
+§ 10 Abs. 2, Bst. d.
 
 aufgehoben
 
@@ -1073,7 +1099,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. e.
+§ 10 Abs. 2, Bst. e.
 
 aufgehoben
 
@@ -1083,7 +1109,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. g.
+§ 10 Abs. 2, Bst. g.
 
 aufgehoben
 
@@ -1093,7 +1119,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. h.
+§ 10 Abs. 2, Bst. h.
 
 aufgehoben
 
@@ -1103,7 +1129,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 10 Abs. 2, lit. i.
+§ 10 Abs. 2, Bst. i.
 
 aufgehoben
 
@@ -1123,7 +1149,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 12 Abs. 3, lit. c.
+§ 12 Abs. 3, Bst. c.
 
 geändert
 
@@ -1133,7 +1159,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 12 Abs. 3, lit. cbis.
+§ 12 Abs. 3, Bst. cbis.
 
 eingefügt
 
@@ -1143,7 +1169,7 @@ GS 2021.005
 
 01.03.2021
 
-§ 12 Abs. 3, lit. d.
+§ 12 Abs. 3, Bst. d.
 
 geändert
 
@@ -1153,7 +1179,7 @@ GS 2021.005
 
 01.04.2022
 
-§ 6 Abs. 1, lit. e.
+§ 6 Abs. 1, Bst. e.
 
 geändert
 
@@ -1173,7 +1199,7 @@ GS 2022.033
 
 01.07.2023
 
-§ 10 Abs. 2, lit. a., 5.
+§ 10 Abs. 2, Bst. a., 5.
 
 eingefügt
 
@@ -1183,7 +1209,7 @@ GS 2023.049
 
 01.07.2023
 
-§ 11 Abs. 2, lit. i.
+§ 11 Abs. 2, Bst. i.
 
 geändert
 
@@ -1193,7 +1219,7 @@ GS 2023.049
 
 01.07.2023
 
-§ 11 Abs. 2, lit. j.
+§ 11 Abs. 2, Bst. j.
 
 eingefügt
 
@@ -1205,8 +1231,8 @@ GS 2018.067
 
 144.12
 
-18
-Beschluss
+19
+Beschlussdatum
 
 Inkraft seit
 
@@ -1230,7 +1256,7 @@ GS 2023.049
 
 01.07.2023
 
-§ 12 Abs. 3, lit. f.
+§ 12 Abs. 3, Bst. f.
 
 geändert
 
@@ -1240,11 +1266,31 @@ GS 2023.049
 
 01.07.2023
 
-§ 12 Abs. 3, lit. g.
+§ 12 Abs. 3, Bst. g.
 
 eingefügt
 
 GS 2023.049
+
+05.12.2023
+
+01.01.2024
+
+§ 15 Abs. 3
+
+geändert
+
+GS 2023.084
+
+05.12.2023
+
+01.01.2024
+
+§ 25 Abs. 2, Bst. e.
+
+geändert
+
+GS 2023.084
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1252,12 +1298,12 @@ GS 2018.067
 
 144.12
 
-19
+20
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1275,7 +1321,7 @@ Erstfassung
 
 GS 2018.067
 
-§ 6 Abs. 1, lit. e.
+§ 6 Abs. 1, Bst. e.
 
 22.02.2022
 
@@ -1295,7 +1341,7 @@ geändert
 
 GS 2021.005
 
-§ 10 Abs. 1, lit. a.
+§ 10 Abs. 1, Bst. a.
 
 19.01.2021
 
@@ -1305,7 +1351,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 1, lit. b.
+§ 10 Abs. 1, Bst. b.
 
 19.01.2021
 
@@ -1325,7 +1371,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. a.
+§ 10 Abs. 2, Bst. a.
 
 19.01.2021
 
@@ -1335,7 +1381,7 @@ geändert
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. a., 1.
+§ 10 Abs. 2, Bst. a., 1.
 
 19.01.2021
 
@@ -1345,7 +1391,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. a., 2.
+§ 10 Abs. 2, Bst. a., 2.
 
 19.01.2021
 
@@ -1355,7 +1401,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. a., 3.
+§ 10 Abs. 2, Bst. a., 3.
 
 19.01.2021
 
@@ -1365,7 +1411,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. a., 4.
+§ 10 Abs. 2, Bst. a., 4.
 
 19.01.2021
 
@@ -1375,7 +1421,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. a., 5.
+§ 10 Abs. 2, Bst. a., 5.
 
 27.06.2023
 
@@ -1385,7 +1431,7 @@ eingefügt
 
 GS 2023.049
 
-§ 10 Abs. 2, lit. b.
+§ 10 Abs. 2, Bst. b.
 
 19.01.2021
 
@@ -1395,7 +1441,7 @@ geändert
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. b., 1.
+§ 10 Abs. 2, Bst. b., 1.
 
 19.01.2021
 
@@ -1405,7 +1451,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. b., 2.
+§ 10 Abs. 2, Bst. b., 2.
 
 19.01.2021
 
@@ -1415,7 +1461,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. b., 3.
+§ 10 Abs. 2, Bst. b., 3.
 
 19.01.2021
 
@@ -1425,7 +1471,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. b., 4.
+§ 10 Abs. 2, Bst. b., 4.
 
 19.01.2021
 
@@ -1435,7 +1481,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. b., 5.
+§ 10 Abs. 2, Bst. b., 5.
 
 19.01.2021
 
@@ -1445,7 +1491,7 @@ eingefügt
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. c.
+§ 10 Abs. 2, Bst. c.
 
 19.01.2021
 
@@ -1455,7 +1501,7 @@ aufgehoben
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. d.
+§ 10 Abs. 2, Bst. d.
 
 19.01.2021
 
@@ -1465,7 +1511,7 @@ aufgehoben
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. e.
+§ 10 Abs. 2, Bst. e.
 
 19.01.2021
 
@@ -1475,7 +1521,7 @@ aufgehoben
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. f.
+§ 10 Abs. 2, Bst. f.
 
 18.02.2020
 
@@ -1485,7 +1531,7 @@ aufgehoben
 
 GS 2020.017
 
-§ 10 Abs. 2, lit. g.
+§ 10 Abs. 2, Bst. g.
 
 19.01.2021
 
@@ -1495,7 +1541,7 @@ aufgehoben
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. h.
+§ 10 Abs. 2, Bst. h.
 
 19.01.2021
 
@@ -1505,7 +1551,7 @@ aufgehoben
 
 GS 2021.005
 
-§ 10 Abs. 2, lit. i.
+§ 10 Abs. 2, Bst. i.
 
 19.01.2021
 
@@ -1515,7 +1561,7 @@ aufgehoben
 
 GS 2021.005
 
-§ 11 Abs. 2, lit. h.
+§ 11 Abs. 2, Bst. h.
 
 18.02.2020
 
@@ -1525,7 +1571,7 @@ aufgehoben
 
 GS 2020.017
 
-§ 11 Abs. 2, lit. i.
+§ 11 Abs. 2, Bst. i.
 
 27.06.2023
 
@@ -1535,7 +1581,7 @@ geändert
 
 GS 2023.049
 
-§ 11 Abs. 2, lit. j.
+§ 11 Abs. 2, Bst. j.
 
 27.06.2023
 
@@ -1565,7 +1611,7 @@ geändert
 
 GS 2023.049
 
-§ 12 Abs. 3, lit. c.
+§ 12 Abs. 3, Bst. c.
 
 19.01.2021
 
@@ -1575,7 +1621,7 @@ geändert
 
 GS 2021.005
 
-§ 12 Abs. 3, lit. cbis.
+§ 12 Abs. 3, Bst. cbis.
 
 19.01.2021
 
@@ -1585,7 +1631,7 @@ eingefügt
 
 GS 2021.005
 
-§ 12 Abs. 3, lit. d.
+§ 12 Abs. 3, Bst. d.
 
 19.01.2021
 
@@ -1595,7 +1641,7 @@ geändert
 
 GS 2021.005
 
-§ 12 Abs. 3, lit. f.
+§ 12 Abs. 3, Bst. f.
 
 27.06.2023
 
@@ -1605,7 +1651,7 @@ geändert
 
 GS 2023.049
 
-§ 12 Abs. 3, lit. g.
+§ 12 Abs. 3, Bst. g.
 
 27.06.2023
 
@@ -1615,7 +1661,7 @@ eingefügt
 
 GS 2023.049
 
-§ 15 Abs. 2, lit. f.
+§ 15 Abs. 2, Bst. f.
 
 18.02.2020
 
@@ -1625,7 +1671,7 @@ geändert
 
 GS 2020.017
 
-§ 15 Abs. 2, lit. g.
+§ 15 Abs. 2, Bst. g.
 
 18.02.2020
 
@@ -1634,6 +1680,33 @@ GS 2020.017
 eingefügt
 
 GS 2020.017
+
+§ 15 Abs. 3
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.084
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+144.12
+
+21
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 16 Abs. 1
 
@@ -1645,24 +1718,7 @@ geändert
 
 GS 2020.017
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-144.12
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 16 Abs. 2, lit. f.
+§ 16 Abs. 2, Bst. f.
 
 18.02.2020
 
@@ -1672,7 +1728,7 @@ geändert
 
 GS 2020.017
 
-§ 16 Abs. 2, lit. g.
+§ 16 Abs. 2, Bst. g.
 
 18.02.2020
 
@@ -1681,6 +1737,16 @@ GS 2020.017
 eingefügt
 
 GS 2020.017
+
+§ 25 Abs. 2, Bst. e.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.084
 
 Anhang 1
 
