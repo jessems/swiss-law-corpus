@@ -1,26 +1,28 @@
 ---
 jurisdiction: "TG"
 number: "173.12"
-title: "Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte"
+title: "Verordnung über die personelle Organisation der Bezirksgerichte"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/173.12/versions/2414/show_as_json"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/173.12/versions/2851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18520"
 format: "lexwork"
 ---
 
 173.12
 
-Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte
+Verordnung über die personelle Organisation der Bezirksgerichte \*
 
-vom 18.02.2010 (Stand 01.01.2021)
+vom 18.02.2010 (Stand 01.01.2024)
+
+Erlassen vom Obergericht gestützt auf § 2 Abs. 4 des Gesetzes über die Zivil- und Strafrechtspflege (ZSRG)[^1].
 
 ###### § 1 Zahl der Richterinnen und Richter
 
 <sup>1</sup> Es sind zu wählen:
 
-- 1. für die Bezirksgerichte Arbon und Frauenfeld: Präsidentin oder Präsident, drei weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder;
-- 2. für die Bezirksgerichte Kreuzlingen, Münchwilen und Weinfelden: Präsidentin oder Präsident, zwei weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder.
+- 1. für die Bezirksgerichte Arbon und Frauenfeld: Präsidentin oder Präsident, drei weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder
+- 2. für die Bezirksgerichte Kreuzlingen, Münchwilen und Weinfelden: Präsidentin oder Präsident, zwei weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder
 
 ###### § 2 Gesamter Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter
 
@@ -66,9 +68,7 @@ vom 18.02.2010 (Stand 01.01.2021)
 
 <sup>1</sup> Das Obergerichtspräsidium erlässt nach Absprache mit dem Departement für Justiz und Sicherheit sowie dem Personalamt Richtlinien für die besoldungstechnische Einreihung der Gerichtsschreiberinnen und Gerichtsschreiber der Bezirksgerichte.
 
-###### § 6 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
+###### § 6 \* …
 
 ABl. 9/2010
 
@@ -77,13 +77,22 @@ ABl. 9/2010
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 18.02.2010 | 01.01.2011 | Erstfassung | ABl. 9/2010 |
+| Erlasstitel | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
 | § 2 Abs. 1, 1. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
 | § 2 Abs. 1, 3. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
 | § 4 Abs. 2 | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
 | § 5 Abs. 1, 1. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 1. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
 | § 5 Abs. 1, 2. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 2. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
 | § 5 Abs. 1, 3. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 3. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
 | § 5 Abs. 1, 4. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 4. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
 | § 5 Abs. 1, 5. | 26.03.2021 | 01.01.2021 | geändert | 21/2021 |
+| § 5 Abs. 1, 5. | 11.07.2024 | 01.01.2024 | geändert | 32/2024 |
 | § 5a | 22.10.2012 | 01.01.2013 | eingefügt | 45/2012 |
 | § 5b | 22.10.2012 | 01.01.2013 | eingefügt | 45/2012 |
+| § 6 | 11.07.2024 | 01.01.2024 | aufgehoben | 32/2024 |
+
+[^1]: RB 271.1
