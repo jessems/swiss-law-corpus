@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "163.120"
 title: "Dekret über die Aargauische Pensionskasse"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/163.120/versions/2297/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/163.120/versions/3584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1314"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Dekret<br>über die Aargauische Pensionskasse
 
 (Pensionskassendekret)
 
-Vom 05.12.2006 (Stand 01.01.2017)
+Vom 05.12.2006 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung und die §§ 5b und 5c des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1],
+gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung und § 5b des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1], \*
 
 beschliesst:
 
@@ -59,9 +59,9 @@ beschliesst:
 
 <sup>1</sup> Der in der APK versicherte Lohn entspricht dem anrechenbaren Jahreslohn vermindert um einen Koordinationsabzug.
 
-<sup>2</sup> Als anrechenbarer Jahreslohn gilt der AHV-Jahreslohn vermindert um Lohnbestandteile, die nur gelegentlich anfallen.
+<sup>2</sup> Als anrechenbarer Jahreslohn gilt der AHV-Jahreslohn gemäss Art. 5 Abs. 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^3] vermindert um Lohnbestandteile, die nur gelegentlich anfallen. \*
 
-<sup>3</sup> Der Koordinationsabzug beträgt 30 % des anrechenbaren Jahreslohns, mindestens 60 % und höchstens 100 % der maximalen AHV-Altersrente.
+<sup>3</sup> Der Koordinationsabzug beträgt 25 % des anrechenbaren Jahreslohns, höchstens 87.5 % der maximalen Altersrente gemäss Art. 34 Abs. 3 AHVG. \*
 
 ###### § 6 Altersrücktritt
 
@@ -73,47 +73,44 @@ beschliesst:
 
 <sup>1</sup> Für die Versicherten wird mit Einlagen, Spargutschriften und Zinsen ein individuelles Sparguthaben gebildet, welches im Zeitpunkt des Altersrücktritts in eine Altersrente umgewandelt wird.
 
-<sup>2</sup> Die jährlichen Spargutschriften betragen:
+<sup>2</sup> Ohne freiwillige Sparbeiträge der Arbeitnehmenden betragen die jährlichen Spargutschriften: \*
 
 | Alter | Spargutschriften in % des versicherten Lohnes |
 |---|---|
-| 20–24 \* | 6 |
-| 25–34 | 13.5 \* |
-| 35–39 | 17.5 \* |
-| 40–44 | 19.5 \* |
-| 45–49 | 21.5 \* |
-| 50–54 | 23.5 \* |
-| 55–65 | 25.5 \* |
+| 20–24 \* | 8.0 \* |
+| 25–34 | 16.5 \* |
+| 35–39 | 18.5 \* |
+| 40–44 | 20.5 \* |
+| 45–49 | 22.5 \* |
+| 50–54 | 24.5 \* |
+| 55–65 | 26.5 \* |
+| 66–70 \* | 8.0 |
 
 <sup>3</sup> … \*
 
 ###### § 8 Altersleistungen
 
-<sup>1</sup> Die Altersrente wird in Prozenten des Sparguthabens (Umwandlungssatz) berechnet, welches die Versicherten im Zeitpunkt des Altersrücktritts erworben haben. Der Umwandlungssatz wird nach versicherungstechnischen Grundsätzen festgelegt.
+<sup>1</sup> Die Altersrente wird gemäss Art. 14 Abs. 1 BVG in Prozenten des Sparguthabens (Umwandlungssatz) berechnet, das die Versicherten im Zeitpunkt des Altersrücktritts erworben haben. \*
 
-<sup>2</sup> Die Alterskinderrente beträgt 12,5 % der Altersrente.
+<sup>2</sup> … \*
 
 ###### § 9 Todesfallleistungen
 
-<sup>1</sup> Die Rente an die hinterbliebene Ehegattin beziehungsweise den hinterbliebenen Ehegatten oder die hinterbliebene Lebenspartnerin beziehungsweise den hinterbliebenen Lebenspartner beträgt:
+<sup>1</sup> … \*
 
-- a) beim Tod von Versicherten 60 % der vollen Invalidenrente,
-- b) beim Tod von Rentnerinnen oder Rentnern 60 % der zuletzt ausgerichteten Alters- beziehungsweise Invalidenrente.
+<sup>1<sup>bis</sup></sup> Die Todesfallleistungen einer versicherten Person an die Hinterbliebenen und Begünstigten entsprechen insgesamt mindestens dem im Todeszeitpunkt angesparten Sparguthaben. \*
 
-<sup>2</sup> Werden keine Todesfallleistungen an die hinterbliebene Ehegattin beziehungsweise den hinterbliebenen Ehegatten oder die hinterbliebene Lebenspartnerin beziehungsweise den hinterbliebenen Lebenspartner fällig, so kann die APK ein Todesfallkapital ausrichten. Dieses darf nicht höher sein als das Sparguthaben der verstorbenen Person im Zeitpunkt des Todes.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Rente an die Waisen sowie Pflegekinder, für deren Unterhalt die verstorbene Person aufgekommen ist, beträgt:
-
-- a) beim Tod von Versicherten 25 % der vollen Invalidenrente,
-- b) beim Tod von Rentnerinnen oder Rentnern 25 % der zuletzt ausgerichteten Alters- beziehungsweise Invalidenrente.
+<sup>3</sup> … \*
 
 ###### § 10 Invalidenleistungen
 
-<sup>1</sup> Der Begriff der Invalidität richtet sich nach den Bestimmungen des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^3].
+<sup>1</sup> Der Begriff der Invalidität richtet sich nach den Bestimmungen des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 1959[^4].
 
 <sup>2</sup> Die volle Invalidenrente beträgt 65 % des versicherten Lohnes. Sie wird am Monatsende nach Vollendung des 65. Altersjahrs aufgrund des Sparguthabens, welches für Invalidenrentnerinnen und -rentner aufgrund des letzten versicherten Lohnes weitergeführt wird, als Invalidenrente neu berechnet.
 
-<sup>3</sup> Die Invalidenkinderrente beträgt 25 % der vollen Invalidenrente.
+<sup>3</sup> … \*
 
 # 3. … \*
 
@@ -125,6 +122,19 @@ beschliesst:
 
 <sup>3</sup> Für Zusatzpläne gemäss § 4 Abs. 2 kann ein anderer Anteil der Arbeitgebenden festgelegt werden. \*
 
+###### § 11a \* Massnahmen bei Unterdeckung
+
+<sup>1</sup> Bei Unterdeckung können zusätzlich zu den Spargutschriften gemäss § 7 folgende Sanierungsbeiträge auf die versicherten Löhne erhoben werden:
+
+- a) maximal 4 %, wenn der Deckungsgrad weniger als 100 %, mindestens jedoch 95 % beträgt,
+- b) maximal 10 %, wenn der Deckungsgrad weniger als 95 % beträgt.
+
+<sup>2</sup> Die Sanierung wird durch Beiträge vom Kanton und den Versicherten finanziert. Der Anteil des Kantons beträgt rund 50 % der gesamten Beiträge.
+
+<sup>3</sup> Liegt die Verzinsung der Altersguthaben unter dem BVG-Mindestzinssatz, wird die Differenz an die Sanierungskosten der aktiv Versicherten angerechnet.
+
+<sup>4</sup> Sanierungsbeiträge von Rentnerinnen und Rentnern können unter den Voraussetzungen von Art. 65d Abs. 3 lit. b BVG erhoben werden. Falls von Rentnerinnen und Rentnern ein Beitrag zur Behebung einer Unterdeckung erhoben wird, verringert sich der durch die aktiv Versicherten zu tragende Anteil in gleicher Höhe.
+
 ###### § 12 \* …
 
 ###### § 13 \* …
@@ -133,25 +143,19 @@ beschliesst:
 
 ###### § 14 Organe der APK
 
-<sup>1</sup> Die Organe der APK sind die Delegiertenversammlung, der Vorstand und die Geschäftsleitung. \*
+<sup>1</sup> Die Organe der APK sind der Vorstand, die Geschäftsleitung und die Revisionsstelle. \*
 
 - a) \* …
 - b) \* …
 - c) \* …
 
-###### § 15 Delegiertenversammlung
-
-<sup>1</sup> … \*
-
-<sup>2</sup> … \*
-
-<sup>3</sup> Das Organisationsreglement legt Wahl, Organisation und Zuständigkeiten der Delegiertenversammlung fest. \*
+###### § 15 \* …
 
 ###### § 16 Vorstand
 
 <sup>1</sup> Der Vorstand ist das oberste, paritätisch zusammengesetzte Organ der APK und nimmt die Gesamtleitung der APK gemäss Art. 51a BVG wahr. \*
 
-<sup>1<sup>bis</sup></sup> Er besteht aus maximal 10 Mitgliedern, die je zur Hälfte vom Regierungsrat und von der Delegiertenversammlung gewählt werden, und konstituiert sich selbst. \*
+<sup>1<sup>bis</sup></sup> Er besteht aus maximal 10 Mitgliedern, die zur Hälfte vom Regierungsrat gewählt werden. Der Regierungsrat wählt die fünf Vertreterinnen und Vertreter der Arbeitgebenden. Der Vorstand bestimmt ein geeignetes Verfahren für die Wahl von fünf Vertreterinnen und Vertretern der Arbeitnehmenden. Der Vorstand konstituiert sich selbst. \*
 
 <sup>1<sup>ter</sup></sup> Er regelt die Organisation der APK gemäss den bundesrechtlichen Vorschriften im Organisationsreglement. \*
 
@@ -177,20 +181,19 @@ beschliesst:
 
 ###### § 20 Arbeitgeberbeitragsreserve zur Absicherung der Wertschwankungsreserve
 
-<sup>1</sup> Die Ausfinanzierung der notwendigen Wertschwankungsreserve erfolgt über eine zinslose Arbeitgeberbeitragsreserve (AGBR), auf deren Verwendung der Kanton, die selbständigen Anstalten und die angeschlossenen Arbeitgebenden verzichten. Für die Dauer einer Unterdeckung wird diese AGBR in eine AGBR mit Verwendungsverzicht bei Unterdeckung nach Art. 65e BVG umgewandelt.
+<sup>1</sup> … \*
 
-<sup>2</sup> Solange die AGBR zur Absicherung der Wertschwankungsreserve besteht, werden die Sparguthaben mit einem Zinssatz verzinst, der in der Regel 2 Prozentpunkte über der Entwicklung der Teuerung liegt, jedoch mindestens dem technischen Zinssatz entspricht, den die APK zur Berechnung der Vorsorgekapitalien der Rentner verwendet. Fällt die Wertschwankungsreserve mit Berücksichtigung der AGBR unter die notwendige Wertschwankungsreserve, kann der Vorstand einen tieferen Zinssatz für die Verzinsung der Sparguthaben beschliessen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Solange das verfügbare Vorsorgevermögen und die AGBR zur Absicherung der Wertschwankungsreserve die Vorsorgeverpflichtungen und die notwendige Wertschwankungsreserve abdecken, verwendet der Vorstand im Jahresabschluss den Ertragsüberschuss für die Finanzierung von technischen Rückstellungen für Rentenerhöhungen. Die Rentenerhöhungen dürfen aber höchstens der generellen Lohnentwicklung des kantonalen Personals entsprechen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Übersteigt die AGBR zur Absicherung der Wertschwankungsreserve zusammen mit dem verfügbaren Vermögen die Vorsorgeverpflichtungen und die notwendige Wertschwankungsreserve um 5 Prozentpunkte, so prüft der Vorstand die vorzeitige teilweise Rückführung der Arbeitgeberbeitragsreserve zur Absicherung der Wertschwankungsreserve in die ordentlichen Arbeitgeberbeitragsreserven.
+<sup>4</sup> … \*
 
-<sup>5</sup> Der Verwendungsverzicht zugunsten der Absicherung der Wertschwankungsreserve entfällt
+<sup>5</sup> … \*
 
-- a) nachdem die APK die notwendige Wertschwankungsreserve selbst erwirtschaftet hat,
-- b) bei Austritt eines Arbeitgebers für diesen, spätestens aber 20 Jahre nach Inkrafttreten dieses Dekrets für alle Arbeitgeber. Mit der vorhandenen AGBR wird zuerst die Wertschwankungsreserve anteilsmässig auf die notwendige Höhe geäufnet. Der dafür nicht benötigte Teil wird in die ordentliche AGBR überführt.
+<sup>6</sup> … \*
 
-<sup>6</sup> Weitere Details regelt der Vorstand im Reglement der AGBR für die Absicherung der Wertschwankungsreserve.
+<sup>7</sup> Mit der Aufhebung der Bestimmungen zur Arbeitgeberbeitragsreserve (AGBR) zur Absicherung der Wertschwankungsreserve wird die vorhandene AGBR zuerst für die Behebung einer allfälligen Unterdeckung und dann für die Äufnung der Wertschwankungsreserve verwendet. \*
 
 ###### § 21 \* …
 
@@ -200,7 +203,7 @@ beschliesst:
 
 <sup>2</sup> Der Anspruch auf eine Ehegattenrente und auf Waisenrenten beim Tod einer Rentnerin beziehungsweise eines Rentners richtet sich nach den bisherigen Versicherungsbedingungen der APK.
 
-<sup>3</sup> Laufende Teuerungszulagen gemäss Dekret über Teuerungszulagen für die staatlichen Rentenbezüger vom 30. November 1964 werden in der bisherigen Höhe weiter bezahlt. Mit Inkrafttreten dieses Dekrets geht diese Zahlungsverpflichtung an die APK über. Der Kanton überweist der APK das dafür notwendige Vorsorgekapital zuzüglich der dafür notwendigen Wertschwankungsreserve.
+<sup>3</sup> … \*
 
 ###### § 23 \* …
 
@@ -216,9 +219,9 @@ beschliesst:
 
 <sup>1</sup> Es sind aufgehoben:
 
-- a) das Dekret über die Regelung der Beziehungen des Staates zur Aargauischen Beamtenpensionskasse vom 28. Oktober 1924[^4],
-- b) § 6 des Dekrets über die Überführung der Personalvorsorge für Lehrpersonen an der Volksschule in die Aargauische Pensionskasse (Überführungs-Dekret) vom 13. Mai 2003[^5],
-- c) das Dekret über Teuerungszulagen für die staatlichen Rentenbezüger vom 30. November 1964[^6].
+- a) das Dekret über die Regelung der Beziehungen des Staates zur Aargauischen Beamtenpensionskasse vom 28. Oktober 1924[^5],
+- b) § 6 des Dekrets über die Überführung der Personalvorsorge für Lehrpersonen an der Volksschule in die Aargauische Pensionskasse (Überführungs-Dekret) vom 13. Mai 2003[^6],
+- c) das Dekret über Teuerungszulagen für die staatlichen Rentenbezüger vom 30. November 1964[^7].
 
 Aarau, 5. Dezember 2006
 
@@ -230,7 +233,7 @@ Protokollführer
 
 Schmid
 
-*Inkrafttreten: 1. Januar 2008*[^7]
+*Inkrafttreten: 1. Januar 2008*[^8]
 
 2007 S. 273
 
@@ -282,12 +285,44 @@ Schmid
 | 12.11.2013 | 01.01.2014 | § 24 | aufgehoben | 2013/7-29 |
 | 13.09.2016 | 01.01.2017 | § 2 Abs. 1 | geändert | 2016/7-05 |
 | 13.09.2016 | 01.01.2017 | § 4 Abs. 1 | geändert | 2016/7-05 |
+| 29.08.2023 | 01.01.2024 | Ingress | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 5 Abs. 2 | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 5 Abs. 3 | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 2 | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "20–24" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "25–34" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "35–39" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "40–44" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "45–49" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "50–54" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "55–65" / "Spargutschriften in % des versicherten Lohnes" | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 7 Abs. 2, Tabelle, "66–70" | eingefügt | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 8 Abs. 1 | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 8 Abs. 2 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 9 Abs. 1 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 9 Abs. 1<sup>bis</sup> | eingefügt | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 9 Abs. 2 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 9 Abs. 3 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 10 Abs. 3 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 11a | eingefügt | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 14 Abs. 1 | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 15 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 16 Abs. 1<sup>bis</sup> | geändert | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 20 Abs. 1 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 20 Abs. 2 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 20 Abs. 3 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 20 Abs. 4 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 20 Abs. 5 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 20 Abs. 6 | aufgehoben | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 20 Abs. 7 | eingefügt | 2023/10-25 |
+| 29.08.2023 | 01.01.2024 | § 22 Abs. 3 | aufgehoben | 2023/10-25 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.12.2006 | 01.01.2008 | Erstfassung | 2007 S. 273 |
+| Ingress | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 1 Abs. 3 | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
 | § 2 Abs. 1 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-05 |
 | § 3 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
@@ -297,29 +332,51 @@ Schmid
 | § 4 Abs. 1 | 13.09.2016 | 01.01.2017 | geändert | 2016/7-05 |
 | § 4 Abs. 2 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
 | § 4 Abs. 3 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 5 Abs. 2 | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
+| § 5 Abs. 3 | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
+| § 7 Abs. 2 | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 7 Abs. 2, Tabelle, "20–24" | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "20–24" / "Spargutschriften in % des versicherten Lohnes" | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 7 Abs. 2, Tabelle, "25–34" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "25–34" / "Spargutschriften in % des versicherten Lohnes" | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 7 Abs. 2, Tabelle, "35–39" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "35–39" / "Spargutschriften in % des versicherten Lohnes" | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 7 Abs. 2, Tabelle, "40–44" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "40–44" / "Spargutschriften in % des versicherten Lohnes" | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 7 Abs. 2, Tabelle, "45–49" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "45–49" / "Spargutschriften in % des versicherten Lohnes" | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 7 Abs. 2, Tabelle, "50–54" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "50–54" / "Spargutschriften in % des versicherten Lohnes" | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 7 Abs. 2, Tabelle, "55–65" / "Spargutschriften in % des versicherten Lohnes" | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 7 Abs. 2, Tabelle, "55–65" / "Spargutschriften in % des versicherten Lohnes" | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
+| § 7 Abs. 2, Tabelle, "66–70" | 29.08.2023 | 01.01.2024 | eingefügt | 2023/10-25 |
 | § 7 Abs. 3 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 8 Abs. 1 | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
+| § 8 Abs. 2 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 9 Abs. 1 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 9 Abs. 1<sup>bis</sup> | 29.08.2023 | 01.01.2024 | eingefügt | 2023/10-25 |
+| § 9 Abs. 2 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 9 Abs. 3 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 10 Abs. 3 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
 | Titel 3. | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 11 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
 | § 11 Abs. 2 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 11 Abs. 3 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 11a | 29.08.2023 | 01.01.2024 | eingefügt | 2023/10-25 |
 | § 12 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 13 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 14 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
+| § 14 Abs. 1 | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 14 Abs. 1, lit. a) | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 14 Abs. 1, lit. b) | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 14 Abs. 1, lit. c) | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 15 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
 | § 15 Abs. 1 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 15 Abs. 2 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 15 Abs. 3 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
 | § 16 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
 | § 16 Abs. 1<sup>bis</sup> | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
+| § 16 Abs. 1<sup>bis</sup> | 29.08.2023 | 01.01.2024 | geändert | 2023/10-25 |
 | § 16 Abs. 1<sup>ter</sup> | 12.11.2013 | 01.01.2014 | eingefügt | 2013/7-29 |
 | § 16 Abs. 2 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 16 Abs. 3 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
@@ -328,14 +385,23 @@ Schmid
 | § 18 Abs. 1 | 12.11.2013 | 01.01.2014 | geändert | 2013/7-29 |
 | § 18 Abs. 2 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 19 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 20 Abs. 1 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 20 Abs. 2 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 20 Abs. 3 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 20 Abs. 4 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 20 Abs. 5 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 20 Abs. 6 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
+| § 20 Abs. 7 | 29.08.2023 | 01.01.2024 | eingefügt | 2023/10-25 |
 | § 21 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
+| § 22 Abs. 3 | 29.08.2023 | 01.01.2024 | aufgehoben | 2023/10-25 |
 | § 23 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 | § 24 | 12.11.2013 | 01.01.2014 | aufgehoben | 2013/7-29 |
 
 [^1]: SAR 153.100
 [^2]: SR 831.40
-[^3]: SR 831.20
-[^4]: AGS Bd. 2 S. 324
-[^5]: AGS 2003 S. 139 (SAR 413.310)
-[^6]: AGS Bd. 6 S. 161; 1998 S. 261
-[^7]: RRB vom 7. November 2007
+[^3]: SR 831.10
+[^4]: SR 831.20
+[^5]: AGS Bd. 2 S. 324
+[^6]: AGS 2003 S. 139 (SAR 413.310)
+[^7]: AGS Bd. 6 S. 161; 1998 S. 261
+[^8]: RRB vom 7. November 2007
