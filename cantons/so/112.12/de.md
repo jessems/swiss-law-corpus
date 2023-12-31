@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.12"
 title: "Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/112.12/versions/4680/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/112.12/versions/5308/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15065"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht
 
 (Bürgerrechtsverordnung)
 
-Vom 04.12.2006 (Stand 01.01.2018)
+Vom 04.12.2006 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -71,8 +71,8 @@ beschliesst:
 <sup>1</sup> Dem Einbürgerungsgesuch müssen folgende Ausweise beigelegt werden:
 
 - a) Zivilstandsdokumente im Original (Familienausweis bzw. Ausweis über den registrierten Familienstand oder Personenstandsausweis), nicht älter als 6 Monate, sowie sofern vorhanden, das Familienbüchlein und den Familienschein;
-- b) Bescheinigung über die Dauer des Wohnsitzes in der Einbürgerungsgemeinde, Auszug aus dem Zentralstrafregister sowie aus dem Betreibungs- und Konkursregister, alle nicht älter als 2 Monate;
-- c) Bescheinigung über frühere Wohnsitze im Kanton;
+- b)\* Bescheinigung über die Dauer der Niederlassung in der Einbürgerungsgemeinde, Auszug aus dem Zentralstrafregister sowie aus dem Betreibungs- und Konkursregister, alle nicht älter als 2 Monate;
+- c)\* Bescheinigung über frühere Niederlassungen im Kanton;
 - d) Ausweise über Einkommen und Vermögen.
 
 <sup>2</sup> Ausländische Staatsangehörige müssen überdies vorlegen:
@@ -122,23 +122,29 @@ beschliesst:
 
 <sup>1</sup> Das kantonale Amt beaufsichtigt die Ausstellung der Heimatscheine im Rahmen der Zivilstandsaufsicht.
 
-###### § 10 Hinterlegung, Änderungen
+###### § 10\* …
 
-<sup>1</sup> Der Heimatschein ist bei der Einwohnergemeinde des Wohnsitzes zu hinterlegen.
-
-<sup>2</sup> Ändern Zivilstand, Bürgerrecht oder der Name des Inhabers oder der Inhaberin, so veranlasst die den Heimatschein aufbewahrende Behörde, dass ein neuer Heimatschein ausgestellt wird.
-
-###### § 11 Rückgabe, Annullation
-
-<sup>1</sup> Bei der Abmeldung aus der Wohnsitzgemeinde ist dem Inhaber oder der Inhaberin der Heimatschein zurückzugeben. Verlässt eine Person die Wohnsitzgemeinde ohne sich abzumelden, ist der Heimatschein von der betreffenden Wohnsitzgemeinde aufzubewahren.
-
-<sup>2</sup> Gegenstandslos gewordene Heimatscheine sind von der Einwohnerkontrolle der betreffenden Einwohnergemeinde zu vernichten.
+###### § 11\* …
 
 # 3. Schlussbestimmungen
+
+## 3.1. Bisheriges Recht\*
 
 ###### § 12 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Die Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht (Bürgerrechtsverordnung) vom 28. September 1993[^7] wird rückwirkend per 31. Dezember 2005 aufgehoben.
+
+## 3.2. Übergangsbestimmungen zur Teilrevision vom 10. Januar 2023\*
+
+###### § 12<sup>bis</sup>\* Noch hinterlegte Heimatscheine
+
+<sup>1</sup> Nach bisherigem Recht noch bei der Niederlassungsgemeinde hinterlegte Heimatscheine sind den Inhabern oder den Inhaberinnen auf deren Verlangen, spätestens jedoch bei der Abmeldung aus der Niederlassungsgemeinde, zurückzugeben.
+
+<sup>2</sup> Verlässt eine Person die Niederlassungsgemeinde ohne sich abzumelden, ist der Heimatschein von der betreffenden Niederlassungsgemeinde für sechs Monate aufzubewahren und anschliessend zu vernichten.
+
+<sup>3</sup> Gegenstandslos gewordene Heimatscheine sind von der Einwohnerkontrolle der betreffenden Niederlassungsgemeinde zu vernichten.
+
+## 3.3. Inkrafttreten\*
 
 ###### § 13 Inkrafttreten
 
@@ -173,6 +179,14 @@ GS 101, 233
 | 23.10.2017 | 01.01.2018 | § 5 Abs. 4 | eingefügt | GS 2017, 48 |
 | 23.10.2017 | 01.01.2018 | § 5<sup>bis</sup> | eingefügt | GS 2017, 48 |
 | 23.10.2017 | 01.01.2018 | § 5<sup>ter</sup> | eingefügt | GS 2017, 48 |
+| 10.01.2023 | 01.01.2024 | § 5 Abs. 1, b) | geändert | GS 2023, 1 |
+| 10.01.2023 | 01.01.2024 | § 5 Abs. 1, c) | geändert | GS 2023, 1 |
+| 10.01.2023 | 01.01.2024 | § 10 | aufgehoben | GS 2023, 1 |
+| 10.01.2023 | 01.01.2024 | § 11 | aufgehoben | GS 2023, 1 |
+| 10.01.2023 | 01.01.2024 | Titel 3.1. | eingefügt | GS 2023, 1 |
+| 10.01.2023 | 01.01.2024 | Titel 3.2. | eingefügt | GS 2023, 1 |
+| 10.01.2023 | 01.01.2024 | § 12<sup>bis</sup> | eingefügt | GS 2023, 1 |
+| 10.01.2023 | 01.01.2024 | Titel 3.3. | eingefügt | GS 2023, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -186,6 +200,8 @@ GS 101, 233
 | § 1 Abs. 2, e) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
 | § 2 Abs. 5 | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
 | § 2 Abs. 6 | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
+| § 5 Abs. 1, b) | 10.01.2023 | 01.01.2024 | geändert | GS 2023, 1 |
+| § 5 Abs. 1, c) | 10.01.2023 | 01.01.2024 | geändert | GS 2023, 1 |
 | § 5 Abs. 2, b) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
 | § 5 Abs. 2, d) | 23.10.2017 | 01.01.2018 | geändert | GS 2017, 48 |
 | § 5 Abs. 2, e) | 23.10.2017 | 01.01.2018 | eingefügt | GS 2017, 48 |
@@ -195,6 +211,12 @@ GS 101, 233
 | § 5<sup>ter</sup> | 23.10.2017 | 01.01.2018 | eingefügt | GS 2017, 48 |
 | § 6 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 6 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 10 | 10.01.2023 | 01.01.2024 | aufgehoben | GS 2023, 1 |
+| § 11 | 10.01.2023 | 01.01.2024 | aufgehoben | GS 2023, 1 |
+| Titel 3.1. | 10.01.2023 | 01.01.2024 | eingefügt | GS 2023, 1 |
+| Titel 3.2. | 10.01.2023 | 01.01.2024 | eingefügt | GS 2023, 1 |
+| § 12<sup>bis</sup> | 10.01.2023 | 01.01.2024 | eingefügt | GS 2023, 1 |
+| Titel 3.3. | 10.01.2023 | 01.01.2024 | eingefügt | GS 2023, 1 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 112.11.
