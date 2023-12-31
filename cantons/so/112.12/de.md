@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.12"
 title: "Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/75620/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15065"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung zum Gesetz über
 das Kantons- und Gemeindebürgerrecht
 (Bürgerrechtsverordnung)
-Vom 4. Dezember 2006 (Stand 1. Januar 2018)
+Vom 4. Dezember 2006 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn
@@ -32,15 +32,13 @@ b)
 zur Zuweisung eines Findelkindes (§ 4 Bürgerrechtsgesetz)5);
 c)*
 zur Nichtigerklärung einer Einbürgerung (Art. 36 Absatz 3 BüG)6);
-d)*
-zur Erhebung von Beschwerden nach Artikel 47 Absatz 2 BüG.
+d)* zur Erhebung von Beschwerden nach Artikel 47 Absatz 2 BüG.
 2
 Das Departement ist zuständig
 a)
 zur Verleihung des Kantonsbürgerrechtes an Schweizer Bürger und
 Bürgerinnen (§ 13 Bürgerrechtsgesetz);
-b)*
-zur Antragstellung an die Fachkommission Bürgerrecht (§ 16 Bürgerrechtsgesetz);
+b)* zur Antragstellung an die Fachkommission Bürgerrecht (§ 16 Bürgerrechtsgesetz);
 c)*
 für Meinungsäusserungen nach Artikel 25 Absatz 1 und Artikel 29
 Abs. 1 BüG;
@@ -93,26 +91,25 @@ Das kantonale Amt holt die eidgenössische Einbürgerungsbewilligung
 ein.*
 § 3
 b) Schweizer Bürger und Bürgerinnen
+1
 Das Verfahren nach § 2 Absätze 1–4 gilt auch für Schweizer Bürger und
 Bürgerinnen, die um Aufnahme in das Kantonsbürgerrecht ersuchen.
-1
-
 § 4
 c) Kantonsbürger und Kantonsbürgerinnen
 1
 Die Bürgergemeinde teilt dem kantonalen Amt mit Protokollauszug Einbürgerungen sowie Entlassungen aus dem Gemeindebürgerrecht zuhanden des schweizerischen Zivilstandsregisters (INFOSTAR) mit.
 § 5
 Gesuchsunterlagen
+1
 Dem Einbürgerungsgesuch müssen folgende Ausweise beigelegt werden:
 a)
 Zivilstandsdokumente im Original (Familienausweis bzw. Ausweis
 über den registrierten Familienstand oder Personenstandsausweis),
 nicht älter als 6 Monate, sowie sofern vorhanden, das Familienbüchlein und den Familienschein;
-b)
-Bescheinigung über die Dauer des Wohnsitzes in der Einbürgerungsgemeinde, Auszug aus dem Zentralstrafregister sowie aus dem
+b)* Bescheinigung über die Dauer der Niederlassung in der Einbürgerungsgemeinde, Auszug aus dem Zentralstrafregister sowie aus dem
 Betreibungs- und Konkursregister, alle nicht älter als 2 Monate;
-c)
-Bescheinigung über frühere Wohnsitze im Kanton;
+c)*
+Bescheinigung über frühere Niederlassungen im Kanton;
 d)
 Ausweise über Einkommen und Vermögen.
 2
@@ -122,18 +119,14 @@ Zivilstandsdokumente im Original (Geburtsurkunde, gegebenenfalls
 Eheurkunde, Todesurkunde, Scheidungsurteil mit Rechtskraftbescheinigung), nicht älter als 6 Monate, sowie sofern vorhanden, das
 ausländische Familienbüchlein; sind die Dokumente nicht in einer
 schweizerischen Amtssprache (deutsch, französisch, italienisch) ausgestellt, sind sie mit einer beglaubigten Übersetzung zu versehen;
-b)*
-einen Lebenslauf;
+b)* einen Lebenslauf;
 c)
 Bestätigung über den Besuch eines staatsbürgerlichen Unterrichtes
 oder eines Neubürgerkurses;
-1
-
 2
 
-d)*
-
 112.12
+d)*
 
 sofern die Gesuchsteller anerkannte Flüchtlinge sind: den Asylentscheid der zuständigen Bundesbehörde und den Reiseausweis;
 e)*
@@ -149,12 +142,11 @@ verlangen. Sie können bei der Kantonspolizei Informationen über die Gesuchstel
 Die jeweiligen Einwohnergemeinden werden über ordentliche Einbürgerungsgesuche ausländischer Staatsangehöriger informiert. Sie können zum
 Einbürgerungsgesuch schriftlich Stellung nehmen.*
 § 5bis* Aufnahme der Stimmberechtigten; Gelöbnis
+1
 Das Gelöbnis wird vom Gemeindepräsidenten oder von der Gemeindepräsidentin oder von einem anderen Mitglied des Gemeinderates abgenommen.
 2
 Die Gelöbnisformel lautet: "Ich gelobe, Verfassung und Gesetze zu beachten und alles zu tun, was das Wohl unseres Staatswesens fördert, und
 alles zu unterlassen, was ihm schadet".
-1
-
 § 5ter* Abgabe von Unterlagen an die Stimmberechtigten
 1
 Die Einwohnergemeinden geben den Jungbürgerinnen und Jungbürgern
@@ -167,70 +159,67 @@ Erinnerungsblatt.
 2. Heimatschein
 § 6
 Heimatschein
+1
 Volljährige Schweizer Bürger und Bürgerinnen haben Anspruch auf einen
 Heimatschein.*
 2
-Minderjährige, die nicht bei ihren Eltern leben oder nicht das gleiche
-Bürgerrecht wie die Eltern besitzen, und Personen unter umfassender Beistandschaft können mit Zustimmung der gesetzlichen Vertretung einen
+Minderjährige, die nicht bei ihren Eltern leben oder nicht das gleiche Bürgerrecht wie die Eltern besitzen, und Personen unter umfassender Beistandschaft können mit Zustimmung der gesetzlichen Vertretung einen
 Heimatschein beanspruchen.*
-
-1
-
 § 7
 Ausstellung, Formular
+1
 Der Heimatschein wird beim zuständigen Zivilstandsamt beantragt.
 2
 Der Zivilstandsbeamte oder die Zivilstandsbeamtin erstellt den Heimatschein aufgrund des schweizerischen Zivilstandsregisters (INFOSTAR).
-
-1
-
 § 8
 Unterschriften
-Der Heimatschein wird vom Zivilstandsbeamten oder der Zivilstandsbeamtin unterzeichnet.
 1
+Der Heimatschein wird vom Zivilstandsbeamten oder der Zivilstandsbeamtin unterzeichnet.
 
 3
 
 112.12
 § 9
 Aufsicht
+1
 Das kantonale Amt beaufsichtigt die Ausstellung der Heimatscheine im
 Rahmen der Zivilstandsaufsicht.
-1
+§ 10*
 
-§ 10
-Hinterlegung, Änderungen
-1
-Der Heimatschein ist bei der Einwohnergemeinde des Wohnsitzes zu hinterlegen.
-2
-Ändern Zivilstand, Bürgerrecht oder der Name des Inhabers oder der Inhaberin, so veranlasst die den Heimatschein aufbewahrende Behörde, dass
-ein neuer Heimatschein ausgestellt wird.
-§ 11
-Rückgabe, Annullation
-Bei der Abmeldung aus der Wohnsitzgemeinde ist dem Inhaber oder der
-Inhaberin der Heimatschein zurückzugeben. Verlässt eine Person die
-Wohnsitzgemeinde ohne sich abzumelden, ist der Heimatschein von der
-betreffenden Wohnsitzgemeinde aufzubewahren.
-2
-Gegenstandslos gewordene Heimatscheine sind von der Einwohnerkontrolle der betreffenden Einwohnergemeinde zu vernichten.
+…
 
-1
+§ 11*
+
+…
 
 3. Schlussbestimmungen
+3.1. Bisheriges Recht*
 § 12
 Aufhebung bisherigen Rechts
-Die Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht (Bürgerrechtsverordnung) vom 28. September 19931) wird
-rückwirkend per 31. Dezember 2005 aufgehoben.
 1
+Die Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht (Bürgerrechtsverordnung) vom 28. September 1993 1) wird
+rückwirkend per 31. Dezember 2005 aufgehoben.
 
+3.2. Übergangsbestimmungen zur Teilrevision vom 10.
+Januar 2023*
+§ 12bis* Noch hinterlegte Heimatscheine
+1
+Nach bisherigem Recht noch bei der Niederlassungsgemeinde hinterlegte
+Heimatscheine sind den Inhabern oder den Inhaberinnen auf deren Verlangen, spätestens jedoch bei der Abmeldung aus der Niederlassungsgemeinde, zurückzugeben.
+2
+Verlässt eine Person die Niederlassungsgemeinde ohne sich abzumelden,
+ist der Heimatschein von der betreffenden Niederlassungsgemeinde für
+sechs Monate aufzubewahren und anschliessend zu vernichten.
+3
+Gegenstandslos gewordene Heimatscheine sind von der Einwohnerkontrolle der betreffenden Niederlassungsgemeinde zu vernichten.
+
+3.3. Inkrafttreten*
 § 13
 Inkrafttreten
+1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2006 in Kraft.
 2
 Vorbehalten bleibt das Einspruchsrecht des Kantonsrats.
-
-1
-
 Die Einspruchsfrist ist am 23. Februar 2007 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 2. März 2007.
 
@@ -259,6 +248,14 @@ Beschluss
 23.10.2017
 23.10.2017
 23.10.2017
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
 
 Inkrafttreten
 01.01.2013
@@ -277,6 +274,14 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Element
 § 6 Abs. 1
@@ -295,6 +300,14 @@ Element
 § 5 Abs. 4
 § 5bis
 § 5ter
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
+§ 10
+§ 11
+Titel 3.1.
+Titel 3.2.
+§ 12bis
+Titel 3.3.
 
 Änderung
 geändert
@@ -309,6 +322,14 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -331,6 +352,14 @@ GS 2017, 48
 GS 2017, 48
 GS 2017, 48
 GS 2017, 48
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
 
 5
 
@@ -344,6 +373,8 @@ Element
 § 1 Abs. 2, e)
 § 2 Abs. 5
 § 2 Abs. 6
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
 § 5 Abs. 2, b)
 § 5 Abs. 2, d)
 § 5 Abs. 2, e)
@@ -353,6 +384,12 @@ Element
 § 5ter
 § 6 Abs. 1
 § 6 Abs. 2
+§ 10
+§ 11
+Titel 3.1.
+Titel 3.2.
+§ 12bis
+Titel 3.3.
 
 6
 
@@ -364,6 +401,8 @@ Beschluss
 23.10.2017
 23.10.2017
 23.10.2017
+10.01.2023
+10.01.2023
 23.10.2017
 23.10.2017
 23.10.2017
@@ -373,6 +412,12 @@ Beschluss
 23.10.2017
 03.09.2012
 03.09.2012
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
+10.01.2023
 
 Inkrafttreten
 01.01.2018
@@ -382,6 +427,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2024
+01.01.2024
 01.01.2018
 01.01.2018
 01.01.2018
@@ -391,6 +438,12 @@ Inkrafttreten
 01.01.2018
 01.01.2013
 01.01.2013
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Änderung
 geändert
@@ -402,6 +455,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -409,6 +464,12 @@ eingefügt
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2017, 48
@@ -418,6 +479,8 @@ GS 2017, 48
 GS 2017, 48
 GS 2017, 48
 GS 2017, 48
+GS 2023, 1
+GS 2023, 1
 GS 2017, 48
 GS 2017, 48
 GS 2017, 48
@@ -427,3 +490,9 @@ GS 2017, 48
 GS 2017, 48
 GS 2012, 55
 GS 2012, 55
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
+GS 2023, 1
