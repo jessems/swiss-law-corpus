@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Internationales Übereinkommen vom 19. Oktober 2005 gegen Doping im Sport (mit Anhängen und Anlagen)"
 lang: "de"
-version: "2023-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20230215/de/xml/fedlex-data-admin-ch-eli-cc-2009-95-20230215-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2009-95-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen <br>gegen Doping im Sport
 
 Abgeschlossen in Paris am 19. Oktober 2005 <br>Von der Bundesversammlung genehmigt am 13. Juni 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. Oktober 2008 <br>In Kraft getreten für die Schweiz am 1. Dezember 2008
 
-(Stand am 15. Februar 2023)
+(Stand am 1. Januar 2024)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur, im Folgenden als «UNESCO» bezeichnet, die vom <br>3. bis zum 21. Oktober 2005 in Paris zu ihrer 33. Tagung zusammengetreten ist,
 
