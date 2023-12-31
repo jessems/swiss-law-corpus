@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Verordnung vom 5. Dezember 2008 über das Immobilienmanagement und die Logistik des Bundes (VILB)"
 short: "VILB"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20220101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Immobilienmanagement und <br>die Logistik des Bundes
 
 (VILB)
 
-vom 5. Dezember 2008 (Stand am 1. Januar 2022)
+vom 5. Dezember 2008 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -613,11 +613,11 @@ Vorbehalten bleiben abweichende Vermittlungs- und Schiedsverfahren bei Streitigk
 Das BBL erlässt Weisungen für den Bereich Logistik. Vorbehalten bleiben:
 
 - a. die Verordnung vom 25. November 2020[^47] über die digitale Transformation und die Informatik;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^48].[^49]
+- b.[^48] der Informationssicherheitsverordnung vom 8. November 2023[^49].[^50]
 
 ###### Art. 42 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 1998[^50] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
+Die Verordnung vom 14. Dezember 1998[^51] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
 
 ###### Art. 43 Inkrafttreten
 
@@ -661,7 +661,7 @@ Legende:
 | 4.1 Baurechte an Dritte für Nutzungen ohne Bezug zum Leistungsauftrag ETH | bedarfsweise |  |  |  | G |  | D/E/A |
 | 4.2 Investorenmodelle für Nutzungen in Ergänzung des Leistungsauftrags, z.B. studentisches Wohnen, Hotel etc. (kein Eigenbedarf ETH, Betrieb und Unterhalt durch Dritte) | bedarfsweise |  |  |  | G |  | D/E/A |
 | 4.3 Leasing- und PPP-Geschäfte (Deckung des Eigenbedarfs zur Erfüllung des Leistungsauftrags der ETH, jeweils mit Rückmiete und/oder Amortisation); auch ohne Abgabe von Baurechten |  |  |  |  |  |  |  |
-| 4.3.1 Rückmiete / Operatives Leasing <br>(gemäss Finanzhaushaltgesetz vom 7. Okt. 2005[^51]) | bedarfsweise |  |  | E2 | E2 | i | D/E1/A |
+| 4.3.1 Rückmiete / Operatives Leasing <br>(gemäss Finanzhaushaltgesetz vom 7. Okt. 2005[^52]) | bedarfsweise |  |  | E2 | E2 | i | D/E1/A |
 | 4.3.2 Finanzierungsleasing (Bestandteil Bauprogramm) | bedarfsweise | G | E4 | K | E2 | E3 | D/E1/A |
 | 4.4 Abgeltung des damit verbundenen Aufwands <br>und Vereinnahmung des Ertrags | laufend |  |  |  |  |  | D |
 | 5. Mit-/Gesamteigentum | bedarfsweise |  |  | i | E2 | E2 | D/E1/A |
@@ -684,7 +684,7 @@ Legende:
 | 7. Weiterbelastung Unterbringung | quartalsweise |  |  |  | D | M | i |
 | E. Berichterstattung |  |  |  |  |  |  |  |
 | 1. Berichterstattung Stufe Gesamtportfolio <br>inkl. Kennzahlen | jährlich |  |  | i | K2 | i | D/K/E |
-| 2. Nachweis der Wert- und Funktionserhaltung <br>Art. 35*b* ETH-Gesetz vom 4. Okt. 1991[^52] | jährlich |  |  | i | K2 | i | D/K/E |
+| 2. Nachweis der Wert- und Funktionserhaltung <br>Art. 35*b* ETH-Gesetz vom 4. Okt. 1991[^53] | jährlich |  |  | i | K2 | i | D/K/E |
 | 3. Quartalsreporting Wertveränderung Investitionsrechnung/Bilanz inkl. Eventualverbindlichkeiten/<br>Rückstellungen | quartalsweise |  |  | i | K2 |  | D/K/E |
 | 4. Stand der Verpflichtungs- und der Investitionskredite (Rechnung) | halbjährlich | i |  | i | K2 | i | D/K/E |
 | 5. Jahresabschluss: Angaben für Staatsrechnung/Bilanz | jährlich |  |  | i | K2 | i | D/K/E |
@@ -818,8 +818,9 @@ Aufgaben der Vertreterin oder des Vertreters der BO in Bauprojekten (bei grösse
 [^45]: http://intranet.accounting.admin.ch (Intranet Bundesverwaltung)
 [^46]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
 [^47]: SR 172.010.58
-[^48]: SR 120.73
-[^49]: Fassung gemäss Anhang Ziff. 6 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^50]: [AS 1999 1167; 2000 1227 Anhang Ziff. II 3; 2002 2047; 2003 4501 Anhang 2 Ziff. 1, 5047 Anhang Ziff. II 1; 2004 305 Anhang Ziff. II 2; 2005 481; 2006 5613 Art. 30 Abs. 2 Ziff. 2; 2007 2819, 5957 Anhang 4 Ziff. II 1]
-[^51]: SR 611.0
-[^52]: SR 414.110
+[^48]: Fassung gemäss Anhang 2 Ziff. II 7 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^49]: SR 128.1
+[^50]: Fassung gemäss Anhang Ziff. 6 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^51]: [AS 1999 1167; 2000 1227 Anhang Ziff. II 3; 2002 2047; 2003 4501 Anhang 2 Ziff. 1, 5047 Anhang Ziff. II 1; 2004 305 Anhang Ziff. II 2; 2005 481; 2006 5613 Art. 30 Abs. 2 Ziff. 2; 2007 2819, 5957 Anhang 4 Ziff. II 1]
+[^52]: SR 611.0
+[^53]: SR 414.110

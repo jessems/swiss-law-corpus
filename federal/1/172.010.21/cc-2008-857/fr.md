@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordonnance du 5 décembre 2008 concernant la gestion de l'immobilier et la logistique de la Confédération (OILC)"
 short: "OILC"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-857-20220101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-857-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la gestion de l’immobilier et<br>la logistique de la 
 
 (OILC)
 
-du 5 décembre 2008 (État le 1<sup>er</sup> janvier 2022)
+du 5 décembre 2008 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -613,11 +613,11 @@ Sont réservées les procédures de conciliation et d’arbitrage divergentes ap
 L’OFCL édicte des instructions pour le domaine de la logistique. Sont réservées:
 
 - a. l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^47];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^48].[^49]
+- b.[^48] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^49].[^50]
 
 ###### Art. 42 Abrogation du droit en vigueur
 
-L’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération[^50] est abrogée.
+L’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération[^51] est abrogée.
 
 ###### Art. 43 Entrée en vigueur
 
@@ -661,7 +661,7 @@ Légende:
 | 4.1 Octroi de droits de superficie à des tiers pour des utilisations sans rapport avec le mandat de prestations du domaine des EPF | selon besoins |  |  |  | A |  | E/D/P |
 | 4.2 Modèles d’investissement pour les utilisations complémentaires par rapport au mandat de prestations, par exemple logements pour étudiants, hôtel, etc. (utilisations ne répondant pas aux besoins du domaine des EPF, exploitation et entretien assurés par des tiers) | selon besoins |  |  |  | A |  | E/D/P |
 | 4.3 Leasing et PPP (pour les surfaces nécessaires pour remplir le mandat de prestations du domaine des EPF, avec location et/ou amortissement); également sans cession de droits de superficie |  |  |  |  |  |  |  |
-| 4.3.1 Location/leasing d’exploitation (selon la loi du 7 octobre 2005 sur les finances[^51]) | selon besoins |  |  | D2 | D2 | i | E/D1/P |
+| 4.3.1 Location/leasing d’exploitation (selon la loi du 7 octobre 2005 sur les finances[^52]) | selon besoins |  |  | D2 | D2 | i | E/D1/P |
 | 4.3.2 Leasing financier (compris dans le programme des constructions) | selon besoins | A | D4 | K | D2 | D3 | E/D1/P |
 | 4.4 Paiement des charges liées aux opérations susmentionnées et encaissement des revenus | continue |  |  |  |  |  | E |
 | 5. Copropriété / propriété commune | selon besoins |  |  | i | D2 | D2 | E/D1/P |
@@ -769,7 +769,7 @@ Tâches du représentant de l’OU dans les projets de construction (pour les gr
 [^1]: RS 172.010
 [^2]: RS 414.110
 [^3]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
-[^4]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^4]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
 [^5]: RS 172.010.1
 [^6]: RS 725.111
 [^7]: RS 725.11
@@ -779,7 +779,7 @@ Tâches du représentant de l’OU dans les projets de construction (pour les gr
 [^11]: RS 173.110
 [^12]: RS 173.71
 [^13]: RS 173.32
-[^14]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^14]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
 [^15]: RS 172.010.1
 [^16]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5049).
 [^17]: RS 611.01
@@ -793,9 +793,9 @@ Tâches du représentant de l’OU dans les projets de construction (pour les gr
 [^25]: RS 611.01
 [^26]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
 [^27]: RS 172.010.1
-[^28]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^29]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^30]: www.accounting.admin.ch
+[^28]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^29]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^30]: http://intranet.accounting.admin.ch (Intranet de l’Administration fédérale)
 [^31]: RS 172.058.41
 [^32]: RS 172.220.111.3
 [^33]: Introduite par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
@@ -803,17 +803,18 @@ Tâches du représentant de l’OU dans les projets de construction (pour les gr
 [^35]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
 [^36]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
 [^37]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^38]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^38]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
 [^39]: RS 172.010.1
 [^40]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5049).
 [^41]: RS 172.010.1
-[^42]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^42]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
 [^43]: [RO 2006 5613, 2007 2547, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2. RO 2012 5935 art. 39 al. 1]. Voir actuellement l’O du 24 oct. 2012 sur l’organisation des marchés publics de l’administration fédérale (RS 172.056.15).
 [^44]: Nouvelle teneur selon le ch. III 1 de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4873).
 [^45]: http://intranet.accounting.admin.ch (Intranet de l’Administration fédérale)
 [^46]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
 [^47]: RS 172.010.58
-[^48]: RS 120.73
-[^49]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^50]: [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2, 2007 2819 5957 annexe 4 ch. II 1]
-[^51]: RS 611.0
+[^48]: Nouvelle teneur selon l’annexe 2 ch. II 7 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^49]: RS 128.1
+[^50]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^51]: [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2, 2007 2819 5957 annexe 4 ch. II 1]
+[^52]: RS 611.0
