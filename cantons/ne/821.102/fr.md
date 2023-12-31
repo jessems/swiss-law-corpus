@@ -1,26 +1,26 @@
 ---
 jurisdiction: "NE"
 number: "821.102"
-title: "Arrêté fixant les normes de classification et le montant des subsides en matière d’assurance-maladie obligatoire des soins pour l’année 2023"
+title: "Arrêté fixant les normes de classification et le montant des subsides en matière d’assurance maladie obligatoire des soins pour l’année 2024"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225203/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10298"
 format: "pdf"
 ---
 
 821.102
-21
+20
 décembre
-2022
+2023
 
 Arrêté
 fixant les normes de classification et le montant des
-subsides en matière d’assurance-maladie obligatoire des
-soins pour l’année 2023
+subsides en matière d’assurance maladie obligatoire des
+soins pour l’année 2024
 
 État au
-1er janvier 2023
+1er janvier 2024
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -42,8 +42,8 @@ annuelle
 
 Article premier Les personnes soumises à l'assurance-maladie obligatoire,
 affiliées auprès d’un assureur autorisé au sens de la législation fédérale, sont
-classifiées dans le courant de l'année 2023 sur la base des données disponibles
-résultant de leur taxation fiscale 2022.
+classifiées dans le courant de l'année 2024 sur la base des données disponibles
+résultant de leur taxation fiscale 2023.
 
 Catégories de
 classification
@@ -67,7 +67,7 @@ Les limites de revenu déterminant varient en fonction du nombre d’enfants
 mineurs à charge conformément à l’annexe.
 2
 
-FO 2022 No 51
+FO 2023 No 51
 1) RS 832.10
 2) RSN 821.10
 3) RSN 821.101
@@ -138,7 +138,7 @@ Formation
 Art. 8 1Une personne est considérée comme étant en formation lorsqu’elle
 consacre son temps principalement à se former, et que la formation qu’elle suit
 est reconnue au sens de l’article 14 de la loi sur les aides à la formation (LAF),
-du 19 février 2013.
+du 19 février 20137).
 2
 
 Est considérée notamment comme une formation reconnue :
@@ -148,15 +148,20 @@ b) une des filières du degré tertiaire ;
 c) une mesure obligatoire de préparation aux études du degré secondaire II ou
 du degré tertiaire, un programme passerelle ou une solution transitoire ;
 d) un stage obligatoire dans le cursus de formation.
-Une personne n’est pas en formation initiale, mais en deuxième formation, si
-elle a déjà un titre lui permettant d’exercer un métier et que la formation qu’elle
-3
+
+7)
 
 2
 
+RSN 416.10
+
 821.102
+Une personne n’est pas en formation initiale, mais en deuxième formation, si
+elle a déjà un titre lui permettant d’exercer un métier et que la formation qu’elle
 suit vise à obtenir un autre titre pour l’exercice d’un autre métier dans un autre
 domaine.
+3
+
 Les modalités d’application sont réglées par une directive émise par le service
 de l’action sociale.
 4
@@ -183,18 +188,15 @@ subsides
 
 Art. 11 1Les montants maximums des subsides, par classification, pour la
 franchise annuelle au sens de l'article 103, alinéa 1 de l’ordonnance sur
-l’assurance-maladie (OAMal), du 27 juin 19957), sont les suivants :
-Subsides LAMal 2023
+l’assurance-maladie (OAMal), du 27 juin 19958), sont les suivants :
+Subsides mensuels LAMal 2024
 Classifications
 
 Enfants
 (0 - 18 ans)
 
-PC-AVS/AI
-Aide sociale (PARC)
-
-Jeunes adultes en formation
-(19 - 25 ans)
+Jeunes adultes en
+formation (19 - 25 ans)
 
 Jeunes adultes
 (19 - 25 ans)
@@ -215,355 +217,372 @@ Fr.
 
 Fr.
 
-137
+PC-AVS/AI
 
-444
+147
 
-444
+475
 
-590
+475
 
-590
+639
 
-116
+639
 
-394
+Aide sociale (PARC)
 
-394
+129
 
-531
+404
 
-531
+404
+
+566
+
+566
+
+Prime de référence pour les
+classifications ordinaires
+
+147
+
+448
+
+448
+
+601
+
+601
 
 Classification S1
 
 100%
 
-116
+147
 
 100%
 
-394
+448
+
+95%
+
+426
 
 100%
 
-394
+601
 
-100%
+95%
 
-531
-
-100%
-
-531
+571
 
 Classification S2
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
 90%
 
-355
+403
 
 100%
 
-531
+601
 
 90%
 
-478
+541
 
 Classification S3
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
 80%
 
-315
+358
 
 100%
 
-531
+601
 
 80%
 
-425
+481
 
 Classification S4
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
 70%
 
-276
+314
 
 100%
 
-531
+601
 
 70%
 
-372
+421
 
 Classification S5
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
 60%
 
-236
+269
 
 100%
 
-531
+601
 
 60%
 
-319
+361
 
 Classification S6
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
 50%
 
-197
+224
 
 100%
 
-531
+601
 
 50%
 
-266
+301
 
 Classification S7
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
-40%
+41%
 
-158
+184
 
 100%
 
-531
+601
 
-40%
+41%
 
-212
+246
 
 Classification S8
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
-30%
+32%
 
-118
+143
 
 100%
 
-531
+601
 
-30%
+32%
 
-159
+192
 
 Classification S9
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
-20%
+24%
 
-79
+108
 
 100%
 
-531
+601
 
-20%
+24%
 
-106
+144
 
 Classification S10
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
-10%
+15%
 
-39
+67
 
 100%
 
-531
+601
 
-10%
+15%
 
-53
+90
 
 Classification S11
 
 100%
 
-116
+147
 
 100%
 
-394
+448
 
-*
+12%
 
-*
+54
 
 100%
 
-531
+601
 
-*
+12%
 
-*
+72
 
 Classification S12
 
 100%
 
-116
+147
 
 80%
 
-315
+358
 
-*
+10%
 
-*
+45
 
 80%
 
-425
+481
 
-*
+10%
 
-*
+60
 
 Classification S13
 
 100%
 
-116
+147
 
 60%
 
-236
+269
 
-*
+8%
 
-*
+36
 
 60%
 
-319
+361
 
-*
+8%
 
-*
+48
 
 Classification S14
 
 100%
 
-116
+147
 
-40%
+41%
 
-158
+184
 
-*
+6%
 
-*
+27
 
-40%
+41%
 
-212
+246
 
-*
+6%
 
-*
+36
 
 Classification S15
 
 100%
 
-116
+147
 
-20%
+24%
 
-79
+108
 
-*
+4%
 
-*
+18
 
-20%
+24%
 
-106
+144
 
-*
+4%
 
-*
+24
 
 2
 
@@ -576,22 +595,23 @@ Les primes des personnes assurées bénéficiaires de l'aide sociale matérielle
 dépassant le montant prévu à l'alinéa 1, sont provisoirement prises en charge
 intégralement jusqu'au terme de résiliation de l'assurance le plus proche, à partir
 duquel le montant maximum prévu est en principe applicable.
-Revenu
-déterminant
-a) classification
-annuelle
 
-Art. 12 1Le revenu déterminant se fonde sur les données disponibles résultant
-de la taxation fiscale 2022 et se compose :
-a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
-déclaration fiscale, à l'exclusion de la valeur locative privée (chiffre 4.1), et
-7)
+8)
 
 RS 832.102
 
 3
 
 821.102
+Revenu
+déterminant
+a) classification
+annuelle
+
+Art. 12 1Le revenu déterminant se fonde sur les données disponibles résultant
+de la taxation fiscale 2023 et se compose :
+a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
+déclaration fiscale, à l'exclusion de la valeur locative privée (chiffre 4.1), et
 sous seules déductions des cotisations AVS/AI/APG/AC versées par des
 personnes assurées sans activité lucrative (chiffre 6.7), des dépenses
 professionnelles liées au revenu d'une activité dépendante principale (chiffre
@@ -603,7 +623,7 @@ b) du trente pourcent de la fortune effective selon le chiffre 6.16 (colonne
 fortune) après déduction de 4’000 francs pour une personne seule,
 8'000 francs pour un couple et 2’000 francs par enfant mineur à charge, mais,
 par UER, au maximum 10’000 francs. La fortune est prise en compte en
-principe à son état au 31 décembre 2022.
+principe à son état au 31 décembre 2023.
 2
 
 Le revenu effectif des personnes assurées bénéficiant de rentes de vieillesse,
@@ -635,26 +655,27 @@ c) le trente pourcent de la fortune effective selon le chiffre 6.16 (colonne for
 après déduction de 4’000 francs pour une personne seule, 8'000 francs pour
 un couple et 2’000 francs par enfant mineur à charge, mais, par UER, au
 maximum 10’000 francs. La fortune est prise en compte en principe à son
-état au 31 décembre 2022.
+état au 31 décembre 2023.
 
 c) dessaisissement
 
 Art. 14 1Les parts de fortune et droits légaux ou contractuels auxquels l’ayant
 droit a renoncé sans obligation légale et sans contre-prestation adéquate sont
 ajoutés à la fortune effective selon le chiffre 6.16. (colonne fortune) de la taxation
-fiscale, en principe à leur état au 31 décembre 2022.
+fiscale, en principe à leur état au 31 décembre 2023.
 Les modalités d’application (notamment les éléments de fortune pris en
 compte, ainsi que les déductions à opérer) sont réglées par une directive émise
 par le service de l’action sociale, qui s’inspire à cet effet des règles applicables
 en matière de prestations complémentaires à l’AVS et à l’AI.
 2
 
+4
+
+821.102
 Classification des
 jeunes adultes et
 des adultes en
 formation
-
-4
 
 Art. 15 1Le jeune adulte et l'adulte en formation au sens de l'article 8 sont
 classifiés selon les règles fixées aux articles 38 et 38a RALILAMal.
@@ -662,8 +683,6 @@ classifiés selon les règles fixées aux articles 38 et 38a RALILAMal.
 
 La personne assurée est tenue de déposer, à l'appui de sa demande, tous les
 justificatifs utiles à établir notamment :
-
-821.102
 a) sa formation ;
 b) la situation financière de ses parents, si elle est en formation initiale.
 3
@@ -695,45 +714,49 @@ classification
 a) classification
 annuelle
 
-Art. 17 1Lorsque la déclaration fiscale 2022 a été déposée par la personne
+Art. 17 1Lorsque la déclaration fiscale 2023 a été déposée par la personne
 assurée dans le délai ordinaire prescrit par le service des contributions, la
-classification prend effet au 1er janvier 2023 si elle est en sa faveur, au 1er du
+classification prend effet au 1er janvier 2024 si elle est en sa faveur, au 1er du
 mois suivant la notification de la décision de classification si elle est en sa
 défaveur.
 2
 
 Lorsqu'un délai supplémentaire a été accordé par le service des contributions
-pour le dépôt de la déclaration fiscale 2022, la classification prend effet au 1er
-janvier 2023 si elle est en faveur de la personne assurée, au 1er avril 2023 si elle
+pour le dépôt de la déclaration fiscale 2023, la classification prend effet au 1er
+janvier 2024 si elle est en faveur de la personne assurée, au 1er avril 2024 si elle
 est en sa défaveur.
 3
 
 Lorsque la personne assurée bénéficiaire n'a pas déposé sa déclaration fiscale
-2022 dans le délai ordinaire imparti par le service des contributions sans avoir
+2023 dans le délai ordinaire imparti par le service des contributions sans avoir
 obtenu de ce service un délai supplémentaire, elle est classifiée d'office dans la
-catégorie des personnes non bénéficiaires avec effet au 1er avril 2023. La
+catégorie des personnes non bénéficiaires avec effet au 1er avril 2024. La
 personne assurée peut demander à bénéficier d'une classification intermédiaire
 au sens de l'article 18 LILAMal.
 4
 
 Lorsque la personne assurée bénéficiaire n'a pas déposé sa déclaration fiscale
-2022 dans le délai supplémentaire accordé par le service des contributions, elle
+2023 dans le délai supplémentaire accordé par le service des contributions, elle
 est classifiée d'office dans la classification des personnes non bénéficiaires avec
-effet au 1er avril 2023. La personne assurée peut demander à bénéficier d'une
+effet au 1er avril 2024. La personne assurée peut demander à bénéficier d'une
 classification intermédiaire au sens de l'article 18 LILAMal.
 b) assurés de
 condition
 indépendante
 
 Art. 18 La classification des personnes assurées de condition indépendante
-au sens fiscal prend effet au 1er janvier 2023 et se termine le 31 décembre 2023.
+au sens fiscal prend effet au 1er janvier 2024 et se termine le 31 décembre 2024.
 
 Communication de Art. 19 1L'office cantonal chargé de l’assurance-maladie (ci-après : l’office)
 la classification
 communique aux personnes assurées bénéficiaires leur classification dès que
 annuelle
-les données déterminantes résultant de leur taxation fiscale 2022 sont établies.
+les données déterminantes résultant de leur taxation fiscale 2023 sont établies.
 a) en général
+
+5
+
+821.102
 2
 
 Les articles 31 et 33, alinéa 4 RALILAMal sont réservés.
@@ -744,11 +767,7 @@ indépendante
 
 Art. 20 1L'office communique aux personnes assurées de condition
 indépendante au sens fiscal leur éventuelle qualité de bénéficiaires potentiels
-
-5
-
-821.102
-dès que les données déterminantes résultant de leur taxation fiscale 2022 sont
+dès que les données déterminantes résultant de leur taxation fiscale 2023 sont
 établies.
 L’article 30, alinéa 4bis RALILAMal est réservé.
 
@@ -759,10 +778,10 @@ restitution de
 subside
 
 Art. 21 1L'office procède, sur la base des données personnelles et financières
-de la taxation définitive 2022 rendue par le service des contributions dès l'année
-2023, à une comparaison entre le droit au subside fondé sur la classification
-résultant des données de la taxation fiscale 2021 et le droit résultant des
-données de la taxation fiscale 2022 valable pour l'année 2023.
+de la taxation définitive 2023 rendue par le service des contributions dès l'année
+2024, à une comparaison entre le droit au subside fondé sur la classification
+résultant des données de la taxation fiscale 2022 et le droit résultant des
+données de la taxation fiscale 2023 valable pour l'année 2024.
 2
 
 Lorsque la différence de revenu déterminant résultant de la comparaison
@@ -790,8 +809,8 @@ nécessaires.
 Abrogation
 
 Art. 25 L'arrêté fixant les normes de classification et le montant des subsides
-en matière d'assurance-maladie obligatoire des soins pour l'année 2023, du 9
-novembre 20228), est abrogé.
+en matière d'assurance-maladie obligatoire des soins pour l'année 2024, du 15
+novembre 20239), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -800,18 +819,34 @@ Art. 26
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2023.
+Le présent arrêté entre en vigueur le 1er janvier 2024.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
+9)
 
 6
 
-FO 2022 N° 45
+FO 2023 N° 46
+
+821.102
+
+Visualisation par classification des limites de revenus et des suppléments pour enfants pour 2024
+Limites de revenus déterminants pour un adulte seul avec et sans enfants
+Pas d'enfant
+1 enfant
+2 enfants
+3 enfants
+4 enfants
+5 enfants
+6 enfants
+7 enfants
+8 enfants
+9 enfants
+10 enfants
 
 >>>
 >>>
@@ -887,6 +922,7 @@ S3
 à
 à
 à
+
 25'080
 35'280
 43'080
@@ -911,6 +947,7 @@ S4
 à
 à
 à
+
 26'220
 36'420
 44'220
@@ -935,6 +972,496 @@ S5
 à
 à
 à
+
+27'360
+37'560
+45'360
+51'360
+56'160
+59'160
+62'160
+65'160
+68'160
+71'160
+74'160
+
+S6
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+28'500
+38'700
+46'500
+52'500
+57'300
+60'300
+63'300
+66'300
+69'300
+72'300
+75'300
+
+S7
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+29'640
+39'840
+47'640
+53'640
+58'440
+61'440
+64'440
+67'440
+70'440
+73'440
+76'440
+
+S8
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+30'780
+40'980
+48'780
+54'780
+59'580
+62'580
+65'580
+68'580
+71'580
+74'580
+77'580
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+31'920
+42'120
+49'920
+55'920
+60'720
+63'720
+66'720
+69'720
+72'720
+75'720
+78'720
+
+S10
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+50'600
+44'400
+52'200
+58'200
+63'000
+66'000
+69'000
+72'000
+75'000
+78'000
+81'000
+
+S11
+
+41'400
+48'900
+55'800
+61'800
+65'400
+68'400
+71'400
+74'400
+77'400
+80'400
+83'400
+
+S7
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+43'680
+51'180
+58'080
+64'080
+67'680
+70'680
+73'680
+76'680
+79'680
+82'680
+85'680
+
+S8
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+45'960
+53'460
+60'360
+66'360
+69'960
+72'960
+75'960
+78'960
+81'960
+84'960
+87'960
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+48'240
+55'740
+62'640
+68'640
+72'240
+75'240
+78'240
+81'240
+84'240
+87'240
+90'240
+
+S10
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+67'551
+60'300
+67'200
+73'200
+76'800
+79'800
+82'800
+85'800
+88'800
+91'800
+94'800
+
+27'012
+37'212
+45'012
+51'012
+55'812
+58'812
+61'812
+64'812
+67'812
+70'812
+73'812
+
+S7
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+27'854
+38'054
+45'854
+51'854
+56'654
+59'654
+62'654
+65'654
+68'654
+71'654
+74'654
+
+S8
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+28'697
+38'897
+46'697
+52'697
+57'497
+60'497
+63'497
+66'497
+69'497
+72'497
+75'497
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+29'539
+39'739
+47'539
+53'539
+58'339
+61'339
+64'339
+67'339
+70'339
+73'339
+76'339
+
+S10
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+34'348
+41'425
+49'225
+55'225
+60'025
+63'025
+66'025
+69'025
+72'025
+75'025
+78'025
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S12
+45'540
+53'340
+59'340
+64'140
+67'140
+70'140
+73'140
+76'140
+79'140
+82'140
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S13
+56'148
+60'156
+64'164
+68'172
+72'180
+76'188
+80'196
+84'204
+88'212
+92'220
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S14
+57'156
+62'172
+67'188
+72'204
+77'220
+82'236
+87'252
+92'268
+97'284
+102'300
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S15
+58'164
+64'188
+70'212
+76'236
+82'260
+88'284
+94'308
+100'332
+106'356
+112'380
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+65'089
+72'824
+80'560
+88'295
+96'030
+103'765
+111'500
+119'236
+126'971
+134'706
+
+Limites de revenus déterminants pour un couple d'adultes avec et sans enfants
+Pas d'enfant
+1 enfant
+2 enfants
+3 enfants
+4 enfants
+5 enfants
+6 enfants
+7 enfants
+8 enfants
+9 enfants
+10 enfants
 
 >>>
 >>>
@@ -1010,6 +1537,7 @@ S3
 à
 à
 à
+
 34'560
 42'060
 48'960
@@ -1034,6 +1562,7 @@ S4
 à
 à
 à
+
 36'840
 44'340
 51'240
@@ -1059,6 +1588,147 @@ S5
 à
 à
 
+39'120
+46'620
+53'520
+59'520
+63'120
+66'120
+69'120
+72'120
+75'120
+78'120
+81'120
+
+S6
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S11
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S12
+62'580
+69'480
+75'480
+79'080
+82'080
+85'080
+88'080
+91'080
+94'080
+97'080
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S13
+80'340
+83'160
+86'160
+89'160
+92'160
+95'160
+98'160
+101'160
+104'160
+107'160
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S14
+81'348
+85'176
+89'184
+93'192
+97'200
+101'208
+105'216
+109'224
+113'232
+117'240
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S15
+82'356
+87'192
+92'208
+97'224
+102'240
+107'256
+112'272
+117'288
+122'304
+127'320
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+100'939
+104'317
+104'755
+111'382
+118'008
+124'634
+131'261
+137'887
+144'514
+151'140
+
+Limites de revenus déterminants pour un jeune adulte seul avec et sans enfants
 Pas d'enfant
 1 enfant
 2 enfants
@@ -1145,6 +1815,7 @@ S3
 à
 à
 à
+
 24'485
 34'685
 42'485
@@ -1169,6 +1840,7 @@ S4
 à
 à
 à
+
 25'327
 35'527
 43'327
@@ -1194,36 +1866,6 @@ S5
 à
 à
 
-Limites de revenu déterminant pour un jeune adulte seul avec et sans enfants
-
-Pas d'enfant
-1 enfant
-2 enfants
-3 enfants
-4 enfants
-5 enfants
-6 enfants
-7 enfants
-8 enfants
-9 enfants
-10 enfants
-
-Limites de revenu déterminant pour un couple d'adultes avec et sans enfants
-
-Pas d'enfant
-1 enfant
-2 enfants
-3 enfants
-4 enfants
-5 enfants
-6 enfants
-7 enfants
-8 enfants
-9 enfants
-10 enfants
-
-Limites de revenu déterminant pour un adulte seul avec et sans enfants
-
 26'170
 36'370
 44'170
@@ -1236,30 +1878,6 @@ Limites de revenu déterminant pour un adulte seul avec et sans enfants
 69'970
 72'970
 
-39'120
-46'620
-53'520
-59'520
-63'120
-66'120
-69'120
-72'120
-75'120
-78'120
-81'120
-
-27'360
-37'560
-45'360
-51'360
-56'160
-59'160
-62'160
-65'160
-68'160
-71'160
-74'160
-
 S6
 à
 à
@@ -1273,385 +1891,7 @@ S6
 à
 à
 
-S6
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S6
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-27'012
-37'212
-45'012
-51'012
-55'812
-58'812
-61'812
-64'812
-67'812
-70'812
-73'812
-
-41'400
-48'900
-55'800
-61'800
-65'400
-68'400
-71'400
-74'400
-77'400
-80'400
-83'400
-
-28'500
-38'700
-46'500
-52'500
-57'300
-60'300
-63'300
-66'300
-69'300
-72'300
-75'300
-
-S7
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S7
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S7
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-27'854
-38'054
-45'854
-51'854
-56'654
-59'654
-62'654
-65'654
-68'654
-71'654
-74'654
-
-43'680
-51'180
-58'080
-64'080
-67'680
-70'680
-73'680
-76'680
-79'680
-82'680
-85'680
-
-29'640
-39'840
-47'640
-53'640
-58'440
-61'440
-64'440
-67'440
-70'440
-73'440
-76'440
-
-Visualisation par classification des limites de revenus et des suppléments pour enfants pour 2023
-
-ANNEXE
-
-S8
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S8
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S8
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-28'697
-38'897
-46'697
-52'697
-57'497
-60'497
-63'497
-66'497
-69'497
-72'497
-75'497
-
-45'960
-53'460
-60'360
-66'360
-69'960
-72'960
-75'960
-78'960
-81'960
-84'960
-87'960
-
-30'780
-40'980
-48'780
-54'780
-59'580
-62'580
-65'580
-68'580
-71'580
-74'580
-77'580
-
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-29'539
-39'739
-47'539
-53'539
-58'339
-61'339
-64'339
-67'339
-70'339
-73'339
-76'339
-
-48'240
-55'740
-62'640
-68'640
-72'240
-75'240
-78'240
-81'240
-84'240
-87'240
-90'240
-
-31'920
-42'120
-49'920
-55'920
-60'720
-63'720
-66'720
-69'720
-72'720
-75'720
-78'720
-
-S10
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S10
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S10
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-31'225
-41'425
-49'225
-55'225
-60'025
-63'025
-66'025
-69'025
-72'025
-75'025
-78'025
-
-61'410
-60'300
-67'200
-73'200
-76'800
-79'800
-82'800
-85'800
-88'800
-91'800
-94'800
-
-46'000
-44'400
-52'200
-58'200
-63'000
-66'000
-69'000
-72'000
-75'000
-78'000
-81'000
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
 S11
-
 à
 à
 à
@@ -1663,21 +1903,7 @@ S11
 à
 à
 
-S11
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S11
-
+S12
 42'267
 50'067
 56'067
@@ -1689,28 +1915,6 @@ S11
 75'867
 78'867
 
-62'580
-69'480
-75'480
-79'080
-82'080
-85'080
-88'080
-91'080
-94'080
-97'080
-
-45'540
-53'340
-59'340
-64'140
-67'140
-70'140
-73'140
-76'140
-79'140
-82'140
-
 à
 à
 à
@@ -1722,34 +1926,7 @@ S11
 à
 à
 
-S12
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S12
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S12
-
+S13
 52'875
 56'883
 60'891
@@ -1761,28 +1938,6 @@ S12
 84'939
 88'947
 
-80'340
-83'160
-86'160
-89'160
-92'160
-95'160
-98'160
-101'160
-104'160
-107'160
-
-56'148
-60'156
-64'164
-68'172
-72'180
-76'188
-80'196
-84'204
-88'212
-92'220
-
 à
 à
 à
@@ -1794,34 +1949,7 @@ S12
 à
 à
 
-S13
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S13
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S13
-
+S14
 53'883
 58'899
 63'915
@@ -1833,28 +1961,6 @@ S13
 94'011
 99'027
 
-81'348
-85'176
-89'184
-93'192
-97'200
-101'208
-105'216
-109'224
-113'232
-117'240
-
-57'156
-62'172
-67'188
-72'204
-77'220
-82'236
-87'252
-92'268
-97'284
-102'300
-
 à
 à
 à
@@ -1866,34 +1972,7 @@ S13
 à
 à
 
-S14
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S14
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S14
-
+S15
 54'891
 60'915
 66'939
@@ -1905,28 +1984,6 @@ S14
 103'083
 109'107
 
-82'356
-87'192
-92'208
-97'224
-102'240
-107'256
-112'272
-117'288
-122'304
-127'320
-
-58'164
-64'188
-70'212
-76'236
-82'260
-88'284
-94'308
-100'332
-106'356
-112'380
-
 à
 à
 à
@@ -1938,86 +1995,47 @@ S14
 à
 à
 
-S15
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S15
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S15
-
-55'899
-62'931
-69'963
-76'995
-84'027
-91'059
-98'091
-105'123
-112'155
-119'187
-
-91'763
-94'834
-95'232
-101'256
-107'280
-113'304
-119'328
-125'352
-131'376
-137'400
-
-59'172
-66'204
-73'236
-80'268
-87'300
-94'332
-101'364
-108'396
-115'428
-122'460
-
-821.102
+61'489
+69'224
+76'959
+84'695
+92'430
+100'165
+107'900
+115'635
+123'371
+131'106
 
 7
 
-8
+821.102
 
->>>
->>>
->>>
->>>
->>>
->>>
->>>
->>>
->>>
->>>
-
+Limites de revenus déterminants pour un couple de jeunes adultes avec et sans enfants
 S1
-à
+
+Pas d'enfant >>> à
+1 enfant
+2 enfants
+3 enfants
+4 enfants
+5 enfants
+6 enfants
+7 enfants
+8 enfants
+9 enfants
+10 enfants
+
+>>>
+>>>
+>>>
+>>>
+>>>
+>>>
+>>>
+>>>
+>>>
+>>>
+
 à
 à
 à
@@ -2078,6 +2096,7 @@ S3
 à
 à
 à
+
 33'370
 40'870
 47'770
@@ -2102,6 +2121,7 @@ S4
 à
 à
 à
+
 35'054
 42'554
 49'454
@@ -2126,6 +2146,7 @@ S5
 à
 à
 à
+
 36'739
 44'239
 51'139
@@ -2150,6 +2171,7 @@ S6
 à
 à
 à
+
 38'424
 45'924
 52'824
@@ -2174,6 +2196,7 @@ S7
 à
 à
 à
+
 40'109
 47'609
 54'509
@@ -2186,6 +2209,248 @@ S7
 79'109
 82'109
 
+S8
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+41'794
+49'294
+56'194
+62'194
+65'794
+68'794
+71'794
+74'794
+77'794
+80'794
+83'794
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+43'478
+50'978
+57'878
+63'878
+67'478
+70'478
+73'478
+76'478
+79'478
+82'478
+85'478
+
+S10
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+52'955
+54'348
+61'248
+67'248
+70'848
+73'848
+76'848
+79'848
+82'848
+85'848
+88'848
+
+S11
+
+S9
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+45'859
+53'359
+60'259
+66'259
+69'859
+72'859
+75'859
+78'859
+81'859
+84'859
+87'859
+
+S10
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+63'602
+57'325
+64'225
+70'225
+73'825
+76'825
+79'825
+82'825
+85'825
+88'825
+91'825
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S12
+56'033
+62'933
+68'933
+72'533
+75'533
+78'533
+81'533
+84'533
+87'533
+90'533
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S13
+73'793
+76'613
+79'613
+82'613
+85'613
+88'613
+91'613
+94'613
+97'613
+100'613
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S14
+74'801
+78'629
+82'637
+86'645
+90'653
+94'661
+98'669
+102'677
+106'685
+110'693
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+S15
+75'809
+80'645
+85'661
+90'677
+95'693
+100'709
+105'725
+110'741
+115'757
+120'773
+
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+84'499
+90'927
+97'554
+104'180
+110'806
+117'433
+124'059
+130'686
+137'312
+143'938
+
+Limites de revenus déterminants pour un couple composé d'un adulte et d'un jeune adulte avec et sans enfants
 Pas d'enfant
 1 enfant
 2 enfants
@@ -2272,6 +2537,7 @@ S3
 à
 à
 à
+
 33'965
 41'465
 48'365
@@ -2296,6 +2562,7 @@ S4
 à
 à
 à
+
 35'947
 43'447
 50'347
@@ -2320,6 +2587,7 @@ S5
 à
 à
 à
+
 37'930
 45'430
 52'330
@@ -2344,6 +2612,7 @@ S6
 à
 à
 à
+
 39'912
 47'412
 54'312
@@ -2368,6 +2637,7 @@ S7
 à
 à
 à
+
 41'894
 49'394
 56'294
@@ -2379,38 +2649,6 @@ S7
 77'894
 80'894
 83'894
-
-Limites de revenu déterminant pour un couple composé d'un adulte et d'un jeune adulte avec et sans enfants
-
-1 enfant
-2 enfants
-3 enfants
-4 enfants
-5 enfants
-6 enfants
-7 enfants
-8 enfants
-9 enfants
-10 enfants
-
-Pas d'enfant >>>
-
-Limites de revenu déterminant pour un couple de jeunes adultes avec et sans enfants
-
-ANNEXE
-
-S8
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
 
 S8
 à
@@ -2437,131 +2675,7 @@ S8
 82'877
 85'877
 
-41'794
-49'294
-56'194
-62'194
-65'794
-68'794
-71'794
-74'794
-77'794
-80'794
-83'794
-
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S9
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-45'859
-53'359
-60'259
-66'259
-69'859
-72'859
-75'859
-78'859
-81'859
-84'859
-87'859
-
-43'478
-50'978
-57'878
-63'878
-67'478
-70'478
-73'478
-76'478
-79'478
-82'478
-85'478
-
-S10
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S10
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-57'820
-57'325
-64'225
-70'225
-73'825
-76'825
-79'825
-82'825
-85'825
-88'825
-91'825
-
-48'141
-54'348
-61'248
-67'248
-70'848
-73'848
-76'848
-79'848
-82'848
-85'848
-88'848
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
 S11
-
 à
 à
 à
@@ -2573,8 +2687,7 @@ S11
 à
 à
 
-S11
-
+S12
 59'307
 66'207
 72'207
@@ -2586,17 +2699,6 @@ S11
 90'807
 93'807
 
-56'033
-62'933
-68'933
-72'533
-75'533
-78'533
-81'533
-84'533
-87'533
-90'533
-
 à
 à
 à
@@ -2608,21 +2710,7 @@ S11
 à
 à
 
-S12
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S12
-
+S13
 76'059
 79'887
 82'887
@@ -2634,17 +2722,6 @@ S12
 100'887
 103'887
 
-73'793
-76'613
-79'613
-82'613
-85'613
-88'613
-91'613
-94'613
-97'613
-100'613
-
 à
 à
 à
@@ -2656,21 +2733,7 @@ S12
 à
 à
 
-S13
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S13
-
+S14
 77'067
 81'903
 85'911
@@ -2682,17 +2745,6 @@ S13
 109'959
 113'967
 
-74'801
-78'629
-82'637
-86'645
-90'653
-94'661
-98'669
-102'677
-106'685
-110'693
-
 à
 à
 à
@@ -2704,21 +2756,7 @@ S13
 à
 à
 
-S14
-
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S14
-
+S15
 78'075
 83'919
 88'935
@@ -2730,17 +2768,6 @@ S14
 119'031
 124'047
 
-75'809
-80'645
-85'661
-90'677
-95'693
-100'709
-105'725
-110'741
-115'757
-120'773
-
 à
 à
 à
@@ -2752,41 +2779,19 @@ S14
 à
 à
 
-S15
+86'991
+94'529
+101'155
+107'781
+114'408
+121'034
+127'661
+134'287
+140'913
+147'540
 
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-S15
-
-79'083
-85'935
-91'959
-97'983
-104'007
-110'031
-116'055
-122'079
-128'103
-134'127
-
-76'817
-82'661
-88'685
-94'709
-100'733
-106'757
-112'781
-118'805
-124'829
-130'853
+8
 
 821.102
+
+9
