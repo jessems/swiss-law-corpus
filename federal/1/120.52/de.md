@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH)"
 short: "VVMH"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-847-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2009-847-20240101-de-xml-21.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Verordnung <br>über verwaltungspolizeiliche Massnahmen <br>des Bundesamtes für Polizei und <br>über das Informationssystem HOOGAN<br>(VVMH)<sup>[^1]</sup>
 
-vom 4. Dezember 2009 (Stand am 1. September 2023)
+vom 4. Dezember 2009 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -30,7 +30,7 @@ Diese Verordnung regelt:
 
 - a. die Durchführung verwaltungspolizeilicher Massnahmen, gestützt auf das BWIS, durch das Bundesamt für Polizei (fedpol);
 - b. das Informationssystem HOOGAN von fedpol;
-- c. …[^4]
+- c.[^4] …
 
 ###### Art. 2[^5]
 
@@ -82,14 +82,14 @@ Als Nachweis gewalttätigen Verhaltens gelten:
 
 ###### Art. 6 Zuständigkeit und Meldepflichten
 
-<sup>1</sup> Die Kantone und die in Artikel 13 BWIS genannten Behörden und Amtsstellen erstatten fedpol unaufgefordert Meldung über Informationen und Erkenntnisse betreffend Gewalttätigkeiten anlässlich von Sportveranstaltungen.
+<sup>1</sup> Die Kantone und die in Artikel 13 BWIS[^17] genannten Behörden und Amtsstellen erstatten fedpol unaufgefordert Meldung über Informationen und Erkenntnisse betreffend Gewalttätigkeiten anlässlich von Sportveranstaltungen.
 
 <sup>2</sup>
 
 Zusätzlich melden die Kantone fedpol:
 
 - a.
-  <sup>Verfügungen</sup>,<sup>Aufhebungen</sup>und Änderungen folgender Massnahmen:
+  Verfügungen, Aufhebungen und Änderungen folgender Massnahmen:
   - 1. Stadionverbot,
   - 2. Rayonverbot,
   - 3. Meldeauflage,
@@ -97,7 +97,7 @@ Zusätzlich melden die Kantone fedpol:
 - b. Verstösse gegen Massnahmen nach Buchstabe a;
 - c. die von ihnen festgelegten Rayons unter Beilage der entsprechenden Pläne.
 
-<sup>3</sup> Fedpol bestimmt den Massstab der Pläne nach Absatz 2 Buchstabe c.[^17]
+<sup>3</sup> Fedpol bestimmt den Massstab der Pläne nach Absatz 2 Buchstabe c.[^18]
 
 ###### Art. 7 Ausreisebeschränkung
 
@@ -119,15 +119,15 @@ Dass eine Person sich anlässlich einer Sportveranstaltung in einem bestimmten L
 
 <sup>6</sup>
 
-Besteht gegen eine Person weder ein Rayonverbot noch eine Meldeauflage wegen Gewalt anlässlich von Sportveranstaltungen, so ist eine Ausreisebeschränkung begründet, wenn konkrete und aktuelle Tatsachen vorliegen, dass:[^18]
+Besteht gegen eine Person weder ein Rayonverbot noch eine Meldeauflage wegen Gewalt anlässlich von Sportveranstaltungen, so ist eine Ausreisebeschränkung begründet, wenn konkrete und aktuelle Tatsachen vorliegen, dass:[^19]
 
 - a. die Person nach Informationen ausländischer Polizeistellen im Ausland gewalttätig gewesen ist;
 - b. die Person Mitglied einer Gruppierung ist, die schon mehrfach an Gewalttätigkeiten im In- oder Ausland beteiligt war; und
 - c. als gesichert erscheint, dass die Person oder die Gruppierung beabsichtigt, an einen bestimmten Sportanlass im Ausland zu reisen.
 
-<sup>7</sup> Zusätzlich zur Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL) wird die verfügte Ausreisebeschränkung dem BAZG, den Polizeibehörden der Kantone sowie den zuständigen Zoll- und Polizeibehörden im Ausland mitgeteilt.[^19]
+<sup>7</sup> Zusätzlich zur Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL) wird die verfügte Ausreisebeschränkung dem BAZG, den Polizeibehörden der Kantone sowie den zuständigen Zoll- und Polizeibehörden im Ausland mitgeteilt.[^20]
 
-###### Art. 7a[^20] Stadionverbot, Rayonverbot und Meldeauflage
+###### Art. 7a[^21] Stadionverbot, Rayonverbot und Meldeauflage
 
 <sup>1</sup> Fedpol kann den Organisatoren von Sportveranstaltungen empfehlen, gegen Personen Stadionverbote auszusprechen, die sich anlässlich einer Sportveranstaltung innerhalb oder ausserhalb des Stadions gewalttätig verhalten haben. Die Empfehlungen erfolgen unter Angabe der notwendigen Daten nach Artikel 24*a* Absatz 3 BWIS.
 
@@ -137,7 +137,7 @@ Besteht gegen eine Person weder ein Rayonverbot noch eine Meldeauflage wegen Gew
 
 ###### Art. 8 Daten
 
-<sup>1</sup> Im elektronischen Informationssystem HOOGAN werden Daten von Personen erfasst, die sich anlässlich einer Sportveranstaltung im Inland oder Ausland gewalttätig verhalten haben und gegen die eine Massnahme nach Artikel 6 Absatz 2 Buchstabe a oder eine Ausreisebeschränkung nach Artikel 7 verfügt wurde.[^21]
+<sup>1</sup> Im elektronischen Informationssystem HOOGAN werden Daten von Personen erfasst, die sich anlässlich einer Sportveranstaltung im Inland oder Ausland gewalttätig verhalten haben und gegen die eine Massnahme nach Artikel 6 Absatz 2 Buchstabe a oder eine Ausreisebeschränkung nach Artikel 7 verfügt wurde.[^22]
 
 <sup>2</sup> In HOOGAN werden zudem Sportveranstaltungen sowie damit zusammenhängende Ereignisse und die von den Kantonen bestimmten Rayons erfasst.
 
@@ -149,41 +149,43 @@ Auf HOOGAN haben die folgenden Behörden ausschliesslich zu den folgenden Zwecke
 
 - a.
   die folgenden Stellen innerhalb von fedpol:
-  - 1.[^22] der Bereich Hooliganismus: für den Betrieb von HOOGAN, für das Verfügen von Ausreisebeschränkungen, für den gesetzlich vorgesehenen Informationsaustausch sowie für Analyse- und Lagebeurteilungen,
+  - 1.[^23] der Bereich Hooliganismus: für den Betrieb von HOOGAN, für das Verfügen von Ausreisebeschränkungen, für den gesetzlich vorgesehenen Informationsaustausch sowie für Analyse- und Lagebeurteilungen,
   - 2. die Einsatzzentrale von fedpol: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen,
-  - 3.[^23] die Datenschutzberaterin oder der Datenschutzberater von fedpol: für die Bearbeitung der Auskunfts- und Löschgesuche für HOOGAN;
+  - 3.[^24] die Datenschutzberaterin oder der Datenschutzberater von fedpol: für die Bearbeitung der Auskunfts- und Löschgesuche für HOOGAN;
 - b. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone: für den Erlass von Rayonverboten, Meldeauflagen und Polizeigewahrsam, für die Analyse- und Lagebeurteilung und die Weitergabe von Personendaten an Organisatoren von Sportveranstaltungen in der Schweiz;
 - c. die Dienststellen der Polizeibehörden der Kantone: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen;
-- d.[^24] die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG: zum Vollzug der Ausreisebeschränkungen und Einreiseverbote;
-- e. …[^25]
+- d.[^25] die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG: zum Vollzug der Ausreisebeschränkungen und Einreiseverbote;
+- e.[^26] ...
+- f.[^27] die Fachstellen für Personensicherheitsprüfungen (Fachstellen PSP) nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^28] zur Durchführung der Verfahren nach Artikel 1 Absatz 1 der Verordnung vom 8. November 2023[^29] über die Personensicherheitsprüfungen.
 
-<sup>2</sup> Für HOOGAN können Berechtigungen für Voll- und Kurzzugriffe erteilt werden. Der Vollzugriff ermöglicht das Lesen, das Erfassen, das Mutieren und das Löschen von Daten. Der Kurzzugriff ermöglicht nur das Lesen von jeweils aktiven Daten im konkreten Fall.[^26]
+<sup>2</sup> Für HOOGAN können Berechtigungen für Voll- und Kurzzugriffe erteilt werden. Der Vollzugriff ermöglicht das Lesen, das Erfassen, das Mutieren und das Löschen von Daten. Der Kurzzugriff ermöglicht nur das Lesen von jeweils aktiven Daten im konkreten Fall.[^30]
 
 <sup>3</sup>
 
 Über den Vollzugriff verfügen:
 
 - a. der Bereich Hooliganismus;
-- b. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone und Gemeinden sowie die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG.[^27]
+- b. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone und Gemeinden sowie die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG;
+- c.[^31] die Fachstellen PSP.[^32]
 
 <sup>4</sup>
 
 Über den Kurzzugriff verfügen:
 
 - a. die Einsatzzentrale von fedpol;
-- b.[^28] die Datenschutzberaterin oder der Datenschutzberater von fedpol;
+- b.[^33] die Datenschutzberaterin oder der Datenschutzberater von fedpol;
 - c. die Polizeibehörden der Kantone;
-- d.[^29] die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG.
+- d.[^34] die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG.
 
-<sup>5</sup> Der Kurzzugriff der Polizeibehörden der Kantone und des BAZG erfolgt via Schnittstelle im RIPOL.[^30]
+<sup>5</sup> Der Kurzzugriff der Polizeibehörden der Kantone und des BAZG erfolgt via Schnittstelle im RIPOL.[^35]
 
-<sup>6</sup> Die Datenfelder und Bearbeitungsrechte sind im Anhang aufgeführt.[^31]
+<sup>6</sup> Die Datenfelder und Bearbeitungsrechte sind im Anhang aufgeführt.[^36]
 
-<sup>7</sup> Die Behörden nach Absatz 1 stellen sicher, dass die Datenschutz- und Informatiksicherheitsbestimmungen eingehalten werden.[^32]
+<sup>7</sup> Die Behörden nach Absatz 1 stellen sicher, dass die Datenschutz- und Informationssicherheitsbestimmungen eingehalten werden.[^37]
 
-<sup>8</sup> Die Leiterin oder der Leiter des Bereichs Hooliganismus von fedpol oder deren oder dessen Stellvertreterin oder Stellvertreter entscheidet über individuelle Zugriffsanträge der Behörden nach Absatz 1.[^33]
+<sup>8</sup> Die Leiterin oder der Leiter des Bereichs Hooliganismus von fedpol oder deren oder dessen Stellvertreterin oder Stellvertreter entscheidet über individuelle Zugriffsanträge der Behörden nach Absatz 1.[^38]
 
-<sup>9</sup> Die Verantwortung für HOOGAN liegt beim Bereich Hooliganismus.[^34]
+<sup>9</sup> Die Verantwortung für HOOGAN liegt beim Bereich Hooliganismus.[^39]
 
 ###### Art. 10 Verwendung und Weitergabe der Daten durch Organisatoren <br>von Sportveranstaltungen
 
@@ -224,8 +226,8 @@ Es weist den Empfänger oder die Empfängerin darauf hin, dass:
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a.[^35] die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^36];
-- b.[^37] die Cyberrisikenverordnung vom 27. Mai 2020[^38].
+- a.[^40] die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^41];
+- b.[^42] die Informationssicherheitsverordnung vom 8. November 2023[^43].
 
 <sup>2</sup>
 
@@ -237,7 +239,7 @@ Fedpol regelt in einem Bearbeitungsreglement:
 
 # 5. Abschnitt: …
 
-###### Art. 14–28[^39]
+###### Art. 14–28[^44]
 
 # 6. Abschnitt: Inkrafttreten
 
@@ -251,21 +253,19 @@ Anhang
 
 # Datenfelder und Bearbeitungsrechte
 
-| L | = | Lesen |
-|---|---|---|
-| A | = | Aktualisieren |
-| V | = | Vernichten |
-| R-Aktiv | = | nur Personen und untergeordnete Objekte, gegen die im Zeitpunkt der Anfrage eine Massnahme verhängt ist |
-| H | = | Bereich Hooliganismus |
-| ISC | = | Informatik Service Center EJPD |
-| BAZG | = | Bundesamt für Zoll und Grenzsicherheit |
-| E | = | Städte-Polizei |
-| F | = | Grenzstellen |
-| R | = | Kantonale Polizei |
-
-|  |  |  |  | **Vollzugriff auf HOOGAN im Bereich Produktion** |  |  |  |  |  | **Kurzzugriff****<br>auf HOOGAN****<br>via RIPOL** |  |
+| L | = | Lesen |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  | **Dienststelle** | fedpol H | fedpol H | BAZG, Kantone | fedpol H | fedpol H, ISC | Kantone | Organisationseinheiten E, F, R |  |
+| A | = | Aktualisieren |  |  |  |  |  |  |  |  |  |
+| V | = | Vernichten |  |  |  |  |  |  |  |  |  |
+| R-Aktiv | = | nur Personen und untergeordnete Objekte, gegen die im Zeitpunkt der Anfrage eine Massnahme verhängt ist |  |  |  |  |  |  |  |  |  |
+| H | = | Bereich Hooliganismus |  |  |  |  |  |  |  |  |  |
+| ISC | = | Informatik Service Center EJPD |  |  |  |  |  |  |  |  |  |
+| BAZG | = | Bundesamt für Zoll und Grenzsicherheit |  |  |  |  |  |  |  |  |  |
+| E | = | Städte-Polizei |  |  |  |  |  |  |  |  |  |
+| F | = | Grenzstellen |  |  |  |  |  |  |  |  |  |
+| R | = | Kantonale Polizei. |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | **Vollzugriff auf HOOGAN im Bereich Produktion** |  |  |  |  |  | **Kurzzugriff****<br>auf HOOGAN****<br>via RIPOL** |  |
+|  |  |  | **Dienststelle** | fedpol H | fedpol H | BAZG, Kantone, Fachstellen PSP | fedpol H | fedpol H, ISC | Kantone | Organisationseinheiten E, F, R |  |
 |  |  |  | **Rolle** | fedpol <br> Voranalyse − −> | fedpol Qualitätssicherung − −> | Benutzer/in − −> | Administrator/in <br>− −> | technische/r Administrator/in − −> | Sachbearbeiter/in <br>− −> | Benutzer/in<br> via RIPOL | Benutzeradministrator/in RIPOL |
 | **Datenbereiche** | **Datenfelder** | **Bearbeitungsrecht** |  |  |  |  |  |  |  |  |  |
 | Person | Personalien, Adresse, <br>Massnahmen, <br>Massnahmenverstösse, Personenereignis, Beziehung | vorerfassen | LAV | - | - | - | - | LAV | - | - |  |
@@ -302,26 +302,31 @@ Anhang
 [^14]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^15]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^16]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^17]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^18]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^17]: [AS 1998 1546; 2012 3745]
+[^18]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^19]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^20]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^21]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^22]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^23]: Fassung gemäss Anhang 2 Ziff. II 2 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^24]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^25]: Aufgehoben durch Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
-[^26]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^27]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^28]: Fassung gemäss Anhang 2 Ziff. II 2 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^29]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^30]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^31]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^32]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^33]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^34]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012 (AS 2013 1). Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^35]: Fassung gemäss Anhang 2 Ziff. II 2 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^36]: SR 235.11
-[^37]: Fassung gemäss Anhang Ziff. 1 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^38]: SR 120.73
-[^39]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
+[^20]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^21]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^22]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^23]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^24]: Fassung gemäss Anhang 2 Ziff. II 2 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^25]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^26]: Aufgehoben durch Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
+[^27]: Eingefügt durch Anhang 8 Ziff. II 1 der V vom 8. Nov. 2023 über die Personensicherheitsprüfungen, in Kraft seit 1. Jan. 2024 (AS 2023 736).
+[^28]: SR 128
+[^29]: SR 128.31
+[^30]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^31]: Eingefügt durch Anhang 8 Ziff. II 1 der V vom 8. Nov. 2023 über die Personensicherheitsprüfungen, in Kraft seit 1. Jan. 2024 (AS 2023 736).
+[^32]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^33]: Fassung gemäss Anhang 2 Ziff. II 2 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^34]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^35]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^36]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^37]: Fassung gemäss Anhang 2 Ziff. II 1 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^38]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^39]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012 (AS 2013 1). Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^40]: Fassung gemäss Anhang 2 Ziff. II 2 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^41]: SR 235.11
+[^42]: Fassung gemäss Anhang 2 Ziff. II 1 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^43]: SR 128.1
+[^44]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
