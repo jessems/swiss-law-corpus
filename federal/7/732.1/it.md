@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Legge federale del 21 marzo 2003 sull'energia nucleare (LENu)"
 short: "LENu"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2004-723-20230901-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2004-723-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’energia nucleare
 
 (LENu)
 
-del 21 marzo 2003 (Stato 1° settembre 2023)
+del 21 marzo 2003 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -100,7 +100,9 @@ Al fine della prevenzione occorre adottare tutti i provvedimenti che:
 
 <sup>2</sup> Per il caso in cui vengano liberate quantità pericolose di sostanze radioattive occorre preparare provvedimenti di protezione d’emergenza volti a limitare l’entità del danno.
 
-<sup>3</sup> Per impedire che la sicurezza interna di impianti nucleari e materiali nucleari sia ridotta da effetti non autorizzati o che materiali nucleari siano sottratti, vanno presi provvedimenti di sicurezza esterna. Nella misura del necessario, questi provvedimenti sono classificati.
+<sup>3</sup> Per impedire che la sicurezza interna di impianti nucleari e materiali nucleari sia ridotta da effetti non autorizzati o che materiali nucleari siano sottratti, vanno presi provvedimenti di sicurezza esterna.[^4]
+
+<sup>3bis</sup> La classificazione e il trattamento delle informazioni sono rette dalle disposizioni della legislazione sulla sicurezza delle informazioni in seno alla Confederazione.[^5]
 
 <sup>4</sup> Il Consiglio federale determina quali provvedimenti di protezione sono necessari.
 
@@ -127,8 +129,8 @@ La licenza è rilasciata se:
 
 - a. la protezione dell’uomo e dell’ambiente, nonché la sicurezza nucleare interna ed esterna sono garantite;
 - b. non vi si oppone alcun motivo sotto il profilo della non proliferazione delle armi nucleari, segnatamente non vi si oppongono provvedimenti internazionali di controllo non vincolanti a norma del diritto internazionale, sostenuti dalla Svizzera;
-- c. non è stata adottata nessuna corrispondente misura coercitiva ai sensi della legge del 22 marzo 2002[^4] sugli embarghi;
-- d. vi è la protezione assicurativa prescritta dalla legge federale del 18 marzo 1983[^5] sulla responsabilità civile in materia nucleare;
+- c. non è stata adottata nessuna corrispondente misura coercitiva ai sensi della legge del 22 marzo 2002[^6] sugli embarghi;
+- d. vi è la protezione assicurativa prescritta dalla legge federale del 18 marzo 1983[^7] sulla responsabilità civile in materia nucleare;
 - e. non vi si oppongono obblighi di diritto internazionale e la sicurezza esterna della Svizzera non è toccata;
 - f. le persone responsabili dispongono della competenza richiesta.
 
@@ -140,7 +142,7 @@ La licenza è rilasciata se:
 
 <sup>3</sup> Il Consiglio federale può prevedere agevolazioni ed eccezioni all’obbligo di licenza, segnatamente per forniture a Paesi che sono Parti ad accordi internazionali sulla non proliferazione delle armi nucleari o che partecipano a provvedimenti di controllo sostenuti dalla Svizzera.
 
-###### Art. 9[^6] Ritrattamento
+###### Art. 9[^8] Ritrattamento
 
 <sup>1</sup> Gli elementi combustibili esausti devono essere smaltiti come scorie radioattive. Non possono essere ritrattati o esportati a scopo di ritrattamento.
 
@@ -164,13 +166,13 @@ I materiali nucleari contenenti plutonio non possono essere trasportati all’in
 
 ###### Art. 12 Obbligo di autorizzazione
 
-<sup>1</sup> Chiunque intende costruire o gestire un impianto nucleare abbisogna di un’autorizzazione di massima del Consiglio federale. È fatto salvo l’articolo 12*a*.[^7]
+<sup>1</sup> Chiunque intende costruire o gestire un impianto nucleare abbisogna di un’autorizzazione di massima del Consiglio federale. È fatto salvo l’articolo 12*a*.[^9]
 
 <sup>2</sup> Non vi è alcun diritto all’ottenimento dell’autorizzazione di massima.
 
 <sup>3</sup> Gli impianti nucleari con esiguo potenziale di pericolo non abbisognano di un’autorizzazione di massima. Il Consiglio federale designa tali impianti.
 
-###### Art. 12a[^8] Divieto di rilascio dell’autorizzazione di massima per centrali nucleari
+###### Art. 12a[^10] Divieto di rilascio dell’autorizzazione di massima per centrali nucleari
 
 Non sono rilasciate autorizzazioni di massima per la costruzione di centrali nucleari.
 
@@ -280,7 +282,7 @@ La licenza d’esercizio è rilasciata se:
 - e. le esigenze poste al personale e all’organizzazione possono essere adempiute;
 - f. vi sono misure atte ad assicurare la qualità dell’insieme delle attività dell’esercizio;
 - g. sono state allestite le misure di protezione in caso di emergenza;
-- h. vi è la protezione assicurativa prevista dalla legge federale del 18 marzo 1983[^9] sulla responsabilità civile in materia nucleare.
+- h. vi è la protezione assicurativa prevista dalla legge federale del 18 marzo 1983[^11] sulla responsabilità civile in materia nucleare.
 
 <sup>2</sup> La licenza d’esercizio può essere rilasciata contemporaneamente alla licenza di costruzione se già in tale momento le condizioni per un esercizio sicuro possono essere valutate definitivamente.
 
@@ -335,7 +337,7 @@ A questo scopo deve segnatamente:
 
 <sup>1</sup> Le persone impiegate in funzioni essenziali per la sicurezza nucleare interna ed esterna devono sottoporsi a un controllo periodico di affidabilità.
 
-<sup>2</sup> Nell’ambito di questo controllo possono essere elaborati dati sulla salute e l’idoneità psichica, nonché dati rilevanti per la sicurezza sulla condotta di vita delle persone interessate.[^10]
+<sup>2</sup> Nell’ambito di questo controllo possono essere elaborati dati sulla salute e l’idoneità psichica, nonché dati rilevanti per la sicurezza sulla condotta di vita delle persone interessate.[^12]
 
 <sup>3</sup> I dati possono essere comunicati al proprietario dell’impianto e all’autorità di vigilanza.
 
@@ -436,7 +438,7 @@ L’obbligo di smaltimento è adempiuto quando:
 
 La Confederazione smaltisce:
 
-- a. le scorie radioattive fornite secondo l’articolo 27 capoverso 1 LRaP[^11];
+- a. le scorie radioattive fornite secondo l’articolo 27 capoverso 1 LRaP[^13];
 - b. le rimanenti scorie radioattive a spese del fondo di smaltimento, se chi è tenuto allo smaltimento non adempie i suoi obblighi.
 
 <sup>2</sup>
@@ -576,7 +578,7 @@ L’Ufficio federale si procura le perizie necessarie, segnatamente su:
 
 <sup>2</sup> L’Ufficio federale invita i Cantoni e i servizi competenti della Confederazione ad esprimersi entro tre mesi sulla domanda e sulle perizie. Sono fatti salvi i termini derogatori per l’esame dell’impatto sull’ambiente. In casi motivati può prorogare il termine.
 
-<sup>3</sup> La procedura di eliminazione delle divergenze nell’amministrazione federale è disciplinata dall’articolo 62*b* della legge federale del 21 marzo 1997[^12] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>3</sup> La procedura di eliminazione delle divergenze nell’amministrazione federale è disciplinata dall’articolo 62*b* della legge federale del 21 marzo 1997[^14] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 44 Partecipazione del Cantone di sito, dei Cantoni limitrofi e dei Paesi vicini
 
@@ -592,7 +594,7 @@ Il Dipartimento associa alla preparazione della decisione concernente l’autori
 
 <sup>1</sup> Entro tre mesi dalla pubblicazione, ognuno può sollevare per scritto presso l’Ufficio federale obiezioni motivate al rilascio dell’autorizzazione di massima. L’Ufficio federale può prorogare di tre mesi al massimo questo termine su domanda motivata. Le obiezioni sono esenti da spese; non vi è alcun diritto a ripetibili.
 
-<sup>2</sup> Chiunque è parte secondo le prescrizioni della legge federale del 20 dicembre 1968[^13] sulla procedura amministrativa (PA) può fare opposizione presso l’Ufficio federale entro tre mesi dalla pubblicazione. I Comuni tutelano i loro interessi con l’opposizione. Per il resto, si applicano le disposizioni della PA.
+<sup>2</sup> Chiunque è parte secondo le prescrizioni della legge federale del 20 dicembre 1968[^15] sulla procedura amministrativa (PA) può fare opposizione presso l’Ufficio federale entro tre mesi dalla pubblicazione. I Comuni tutelano i loro interessi con l’opposizione. Per il resto, si applicano le disposizioni della PA.
 
 <sup>3</sup> Le parti che abitano all’estero designano un domicilio di notifica in Svizzera. Se una parte omette di farlo, gli invii possono non essere recapitati o essere pubblicati nel Foglio federale.
 
@@ -600,7 +602,7 @@ Il Dipartimento associa alla preparazione della decisione concernente l’autori
 
 <sup>1</sup> L’Ufficio federale invita i Cantoni, i servizi specializzati e i periti a pronunciarsi sulle obiezioni e opposizioni a destinazione del Consiglio federale.
 
-<sup>2</sup> La procedura di eliminazione delle divergenze nell’amministrazione federale è disciplinata dall’articolo 62*b* della legge federale del 21 marzo 1997[^14] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>2</sup> La procedura di eliminazione delle divergenze nell’amministrazione federale è disciplinata dall’articolo 62*b* della legge federale del 21 marzo 1997[^16] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 48 Decisione
 
@@ -616,9 +618,9 @@ Il Dipartimento associa alla preparazione della decisione concernente l’autori
 
 ###### Art. 49 In generale
 
-<sup>1</sup> La procedura per la licenza di costruzione di impianti nucleari e per la licenza per indagini geologiche è retta dalla PA[^15], per quanto la presente legge non vi deroghi.[^16]
+<sup>1</sup> La procedura per la licenza di costruzione di impianti nucleari e per la licenza per indagini geologiche è retta dalla PA[^17], per quanto la presente legge non vi deroghi.[^18]
 
-<sup>1bis</sup> Se sono necessarie espropriazioni, si applicano inoltre le disposizioni della legge federale del 20 giugno 1930[^17] sull’espropriazione (LEspr).[^18]
+<sup>1bis</sup> Se sono necessarie espropriazioni, si applicano inoltre le disposizioni della legge federale del 20 giugno 1930[^19] sull’espropriazione (LEspr).[^20]
 
 <sup>2</sup> Con la licenza, sono rilasciate tutte le autorizzazioni necessarie secondo il diritto federale.
 
@@ -653,15 +655,15 @@ Al richiedente spetta il diritto di espropriazione per:
 
 <sup>2</sup> La domanda deve essere pubblicata negli organi ufficiali dei Cantoni e dei Comuni interessati, nonché nel Foglio federale, ed esposta pubblicamente durante 30 giorni.
 
-<sup>3</sup> ... [^19]
+<sup>3</sup> ... [^21]
 
-###### Art. 54 [^20]
+###### Art. 54 [^22]
 
 ###### Art. 55 Opposizione
 
-<sup>1</sup> Durante il termine di esposizione pubblica, chiunque è parte secondo le prescrizioni della PA[^21] può fare opposizione presso l’Ufficio federale.[^22] Chi non fa opposizione è escluso dal seguito della procedura.
+<sup>1</sup> Durante il termine di esposizione pubblica, chiunque è parte secondo le prescrizioni della PA[^23] può fare opposizione presso l’Ufficio federale.[^24] Chi non fa opposizione è escluso dal seguito della procedura.
 
-<sup>2</sup> Durante il termine di esposizione pubblica, chiunque è parte secondo le prescrizioni della LEspr[^23] può far valere tutte le istanze di cui all’articolo 33 LEspr.[^24]
+<sup>2</sup> Durante il termine di esposizione pubblica, chiunque è parte secondo le prescrizioni della LEspr[^25] può far valere tutte le istanze di cui all’articolo 33 LEspr.[^26]
 
 <sup>3</sup> I Comuni interessati tutelano i loro interessi mediante opposizione.
 
@@ -669,17 +671,17 @@ Al richiedente spetta il diritto di espropriazione per:
 
 ###### Art. 56 Procedura di eliminazione delle divergenze nell’amministrazione federale
 
-La procedura di eliminazione delle divergenze nell’amministrazione federale è disciplinata dall’articolo 62*b* della legge federale del 21 marzo 1997[^25] sull’organizzazione del Governo e dell’Amministrazione.
+La procedura di eliminazione delle divergenze nell’amministrazione federale è disciplinata dall’articolo 62*b* della legge federale del 21 marzo 1997[^27] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 57 Decisione
 
 Con il rilascio della licenza il Dipartimento decide contemporaneamente anche in merito alle opposizioni relative al diritto di espropriazione.
 
-###### Art. 58 Procedura di conciliazione e di stima, immissione anticipata <br>in possesso[^26]
+###### Art. 58 Procedura di conciliazione e di stima, immissione anticipata <br>in possesso[^28]
 
-<sup>1</sup> Dopo la conclusione della procedura di licenza è eseguita, se necessario, la procedura di conciliazione e di stima davanti alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr[^27].[^28]
+<sup>1</sup> Dopo la conclusione della procedura di licenza è eseguita, se necessario, la procedura di conciliazione e di stima davanti alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr[^29].[^30]
 
-<sup>2</sup> ...[^29]
+<sup>2</sup> ...[^31]
 
 <sup>3</sup> Il presidente della Commissione di stima può autorizzare l’immissione anticipata in possesso in base a una decisione esecutiva di licenza. In merito, si presume che senza l’immissione anticipata in possesso l’espropriante subirebbe importanti inconvenienti. Del rimanente si applica l’articolo 76 LEspr.
 
@@ -689,9 +691,9 @@ Con il rilascio della licenza il Dipartimento decide contemporaneamente anche in
 
 <sup>2</sup> L’indennità è dovuta dal titolare del deposito in strati geologici profondi.
 
-<sup>3</sup> L’interessato annuncia per scritto le sue pretese al titolare del deposito entro cinque anni dalla menzione definitiva (art. 40 cpv. 3). Se le pretese sono contestate totalmente o in parte, la procedura è retta dalla LEspr [^30].[^31]
+<sup>3</sup> L’interessato annuncia per scritto le sue pretese al titolare del deposito entro cinque anni dalla menzione definitiva (art. 40 cpv. 3). Se le pretese sono contestate totalmente o in parte, la procedura è retta dalla LEspr [^32].[^33]
 
-<sup>4</sup> ...[^32]
+<sup>4</sup> ...[^34]
 
 <sup>5</sup> L’indennità produce interessi dal momento in cui ha effetto la restrizione della proprietà.
 
@@ -719,7 +721,7 @@ La procedura è disciplinata dagli articoli 49 capoversi 1–4, 50, 53 e 55.
 
 ###### Art. 64
 
-<sup>1</sup> Alle altre decisioni secondo la presente legge, non espressamente disciplinate nelle sezioni 1–3, si applica la PA[^33].
+<sup>1</sup> Alle altre decisioni secondo la presente legge, non espressamente disciplinate nelle sezioni 1–3, si applica la PA[^35].
 
 <sup>2</sup> Per le parti che abitano all’estero si applica l’articolo 46 capoverso 3.
 
@@ -760,7 +762,7 @@ In caso di dubbio:
 
 <sup>4</sup> Con l’autorizzazione di massima sono trasferite anche la licenza di costruzione e la licenza d’esercizio. La licenza di costruzione e la licenza d’esercizio non possono essere trasferite da sole.
 
-<sup>5</sup> Nella procedura per il trasferimento dell’autorizzazione di massima soltanto il richiedente e il titolare attuale hanno qualità di parte. Si applicano le disposizioni della PA[^34].
+<sup>5</sup> Nella procedura per il trasferimento dell’autorizzazione di massima soltanto il richiedente e il titolare attuale hanno qualità di parte. Si applicano le disposizioni della PA[^36].
 
 <sup>6</sup> Le licenze per la manipolazione di beni nucleari e scorie radioattive non sono trasferibili.
 
@@ -779,7 +781,7 @@ L’autorità concedente revoca l’autorizzazione se:
 
 <sup>4</sup> Con l’autorizzazione di massima sono revocate anche la licenza di costruzione e quella d’esercizio.
 
-<sup>5</sup> Alla revoca dell’autorizzazione di massima si applicano le disposizioni della PA[^35].
+<sup>5</sup> Alla revoca dell’autorizzazione di massima si applicano le disposizioni della PA[^37].
 
 ###### Art. 68 Decadenza
 
@@ -809,14 +811,14 @@ L’autorizzazione decade se:
 
 Sono autorità di vigilanza:
 
-- a. in materia di sicurezza nucleare interna ed esterna, l’Ispettorato federale della sicurezza nucleare conformemente alla legge federale del 22 giugno 2007[^36] sull’Ispettorato federale della sicurezza nucleare;
-- b. altri organi designati dal Consiglio federale.[^37]
+- a. in materia di sicurezza nucleare interna ed esterna, l’Ispettorato federale della sicurezza nucleare conformemente alla legge federale del 22 giugno 2007[^38] sull’Ispettorato federale della sicurezza nucleare;
+- b. altri organi designati dal Consiglio federale.[^39]
 
 <sup>2</sup> Le autorità di vigilanza non sottostanno a istruzioni quanto agli aspetti tecnici e sono formalmente distinte dalle autorità concedenti le autorizzazioni.
 
-###### Art. 71[^38] Commissione per la sicurezza nucleare
+###### Art. 71[^40] Commissione per la sicurezza nucleare
 
-<sup>1</sup> Il Consiglio federale nomina una Commissione per la sicurezza degli impianti nucleari; essa si compone di cinque a nove membri. Il Consiglio federale stabilisce i requisiti d’indipendenza dei membri.[^39]
+<sup>1</sup> Il Consiglio federale nomina una Commissione per la sicurezza degli impianti nucleari; essa si compone di cinque a nove membri. Il Consiglio federale stabilisce i requisiti d’indipendenza dei membri.[^41]
 
 <sup>2</sup>
 
@@ -837,7 +839,7 @@ La Commissione, organo consultivo dell’Ispettorato federale della sicurezza nu
 
 <sup>4</sup> Se necessario, esse possono confiscare beni nucleari o scorie radioattive ed eliminare le fonti di pericolo a spese del detentore.
 
-<sup>5</sup> Le autorità di vigilanza possono far capo alla polizia dei Cantoni e dei Comuni, nonché agli organi d’inchiesta dell’Ufficio federale della dogana e della sicurezza dei confini. Se vi sono indizi di infrazioni alla presente legge, possono far capo agli organi di polizia competenti della Confederazione. Il controllo alla frontiera incombe agli organi doganali.[^40]
+<sup>5</sup> Le autorità di vigilanza possono far capo alla polizia dei Cantoni e dei Comuni, nonché agli organi d’inchiesta dell’Ufficio federale della dogana e della sicurezza dei confini. Se vi sono indizi di infrazioni alla presente legge, possono far capo agli organi di polizia competenti della Confederazione. Il controllo alla frontiera incombe agli organi doganali.[^42]
 
 <sup>6</sup> Le autorità di vigilanza tengono una contabilità dei materiali nucleari e delle scorie radioattive negli impianti nucleari in Svizzera. La contabilità comprende anche materiali nucleari e scorie radioattive all’estero, per quanto siano in possesso di titolari di licenza svizzeri. La contabilità informa sul luogo e sullo scopo dell’utilizzazione, della lavorazione e dell’immagazzinamento.
 
@@ -855,7 +857,7 @@ La Commissione, organo consultivo dell’Ispettorato federale della sicurezza nu
 
 <sup>3</sup> È protetto il segreto di fabbricazione e d’affari.
 
-###### Art. 74a[^41] Rapporto sugli sviluppi della tecnologia nucleare
+###### Art. 74a[^43] Rapporto sugli sviluppi della tecnologia nucleare
 
 Il Consiglio federale riferisce periodicamente all’Assemblea federale sugli sviluppi della tecnologia nucleare.
 
@@ -869,7 +871,7 @@ Il Consiglio federale riferisce periodicamente all’Assemblea federale sugli sv
 
 ## Sezione 7: …
 
-###### Art. 76[^42]
+###### Art. 76[^44]
 
 # Capitolo 7: Garanzia del finanziamento della disattivazione e dello smaltimento
 
@@ -928,7 +930,7 @@ L’obbligo di versamento supplementare sussiste anche:
 
 ###### Art. 82 Garanzia del finanziamento degli altri lavori di smaltimento
 
-<sup>1</sup> Per i costi di smaltimento che risultano prima della messa fuori servizio degli impianti nucleari i proprietari devono procedere ad accantonamenti, conformemente all’articolo 669 del Codice delle obbligazioni[^43] e in base al calcolo dei costi di smaltimento del fondo di smaltimento.
+<sup>1</sup> Per i costi di smaltimento che risultano prima della messa fuori servizio degli impianti nucleari i proprietari devono procedere ad accantonamenti, conformemente all’articolo 669 del Codice delle obbligazioni[^45] e in base al calcolo dei costi di smaltimento del fondo di smaltimento.
 
 <sup>2</sup>
 
@@ -972,7 +974,7 @@ I Cantoni possono chiedere emolumenti e il rimborso degli esborsi agli esercenti
 
 <sup>2</sup> Un indennizzo integrale secondo il capoverso 1 deve essere versato anche nei casi in cui la costruzione di una centrale nucleare comporti l’utilizzazione di diritti d’acqua cantonali.
 
-<sup>3</sup> Se non può essere concordato, l’indennizzo è stabilito dalla Commissione di stima conformemente all’articolo 64 LEspr[^44].[^45]
+<sup>3</sup> Se non può essere concordato, l’indennizzo è stabilito dalla Commissione di stima conformemente all’articolo 64 LEspr[^46].[^47]
 
 ###### Art. 86 Promozione della ricerca e della formazione di specialisti
 
@@ -998,11 +1000,11 @@ Chiunque intenzionalmente:
 - b. danneggia, elimina, rende inservibile, aziona in modo contrario alle prescrizioni, mette fuori esercizio, non installa o non rende pronto all’esercizio un dispositivo di un impianto nucleare, essenziale per la sicurezza interna ed esterna;
 - c. omette di prendere provvedimenti di protezione essenziali per la sicurezza interna ed esterna allorquando manipola materiali nucleari o scorie radioattive,
 
-è punito con una pena detentiva fino a cinque anni o con una pena pecuniaria.[^46]
+è punito con una pena detentiva fino a cinque anni o con una pena pecuniaria.[^48]
 
-<sup>2</sup> Chiunque in tal modo causa scientemente un pericolo per la vita o la salute di un numero elevato di persone o per la proprietà altrui di notevole valore, è punito con una pena detentiva non inferiore a un anno.[^47]
+<sup>2</sup> Chiunque in tal modo causa scientemente un pericolo per la vita o la salute di un numero elevato di persone o per la proprietà altrui di notevole valore, è punito con una pena detentiva non inferiore a un anno.[^49]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva fino a tre anni o una pena pecuniaria.[^48]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva fino a tre anni o una pena pecuniaria.[^50]
 
 ###### Art. 89 Infrazioni con beni nucleari e scorie radioattive
 
@@ -1012,16 +1014,16 @@ Chiunque intenzionalmente:
 
 - a. senza disporre della corrispondente licenza, manipola beni nucleari o scorie radioattive o non rispetta le condizioni o gli oneri stabiliti in una licenza;
 - b. fornisce in una domanda indicazioni errate o incomplete, essenziali per il rilascio di un’autorizzazione o di una licenza, o utilizza una domanda di questo tipo redatta da un terzo;
-- c.[^49] non notifica o non notifica correttamente beni nucleari o scorie radioattive per l’importazione, l’esportazione o il transito;
+- c.[^51] non notifica o non notifica correttamente beni nucleari o scorie radioattive per l’importazione, l’esportazione o il transito;
 - d. fornisce, cede, procura per intermediazione o per mezzo di un terzo beni nucleari o scorie radioattive a un acquirente finale o a un luogo di destinazione diversi da quelli nominati nella licenza;
 - e. fa pervenire beni nucleari o scorie radioattive a una persona di cui sa o deve presumere che intende trasmetterli direttamente o indirettamente a un acquirente finale al quale la trasmissione sarebbe preclusa;
 - f. partecipa al disbrigo finanziario di un affare illegale relativo a beni nucleari o scorie radioattive o fa da intermediario per il finanziamento,
 
-è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^50]
+è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^52]
 
-<sup>2</sup> Nei casi gravi, la pena è una pena detentiva da uno a dieci anni.[^51]
+<sup>2</sup> Nei casi gravi, la pena è una pena detentiva da uno a dieci anni.[^53]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^52]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^54]
 
 ###### Art. 90 Inosservanza degli obblighi di autorizzazione o licenza per impianti nucleari
 
@@ -1034,13 +1036,13 @@ Chiunque intenzionalmente:
 - c. senza licenza esegue operazioni con le quali viene toccata l’area di protezione di un deposito in strati geologici profondi;
 - d. effettua un’operazione senza disporre del relativo nullaosta,
 
-è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^53]
+è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^55]
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^54]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^56]
 
-<sup>3</sup> Chiunque intenzionalmente effettua senza autorizzazione o licenza altre operazioni che, secondo la presente legge o un’ordinanza di esecuzione, sono soggette ad autorizzazione o licenza è punito con una pena pecuniaria.[^55]
+<sup>3</sup> Chiunque intenzionalmente effettua senza autorizzazione o licenza altre operazioni che, secondo la presente legge o un’ordinanza di esecuzione, sono soggette ad autorizzazione o licenza è punito con una pena pecuniaria.[^57]
 
-<sup>4</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 100 000 franchi.[^56]
+<sup>4</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 100 000 franchi.[^58]
 
 ###### Art. 91 Violazione del segreto
 
@@ -1051,11 +1053,11 @@ Chiunque intenzionalmente:
 - a. indaga su fatti o provvedimenti segreti che servono alla protezione di impianti nucleari, di materiali nucleari o di scorie radioattive contro effetti dovuti a terzi o contro eventi bellici, per comunicarli o renderli accessibili a persone non autorizzate o per utilizzare egli stesso in modo non autorizzato le conoscenze così acquisite;
 - b. comunica o rende accessibili tali fatti o provvedimenti a persone non autorizzate,
 
-è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^57]
+è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^59]
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^58]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^60]
 
-###### Art. 92[^59] Abbandono del possesso
+###### Art. 92[^61] Abbandono del possesso
 
 <sup>1</sup> Chiunque abbandona intenzionalmente il possesso di materiali nucleari o di scorie radioattive senza esserne autorizzato è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
@@ -1071,15 +1073,15 @@ Chiunque intenzionalmente:
 - b. non adempie un obbligo di notifica, un obbligo di controllo e di tenere la contabilità o un obbligo di documentazione secondo la presente legge o un’ordinanza d’esecuzione;
 - c. contravviene in altro modo a una disposizione della presente legge o a una prescrizione di esecuzione la cui trasgressione è dichiarata punibile o contravviene a una decisione emanata con la comminatoria della pena prevista nel presente articolo, senza che vi sia un comportamento punibile secondo un’altra fattispecie penale,
 
-è punito con la multa fino a 100 000 franchi.[^60]
+è punito con la multa fino a 100 000 franchi.[^62]
 
 <sup>2</sup> Il tentativo e la complicità sono punibili.
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 40 000 franchi.[^61]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 40 000 franchi.[^63]
 
 ###### Art. 94 Infrazioni commesse nell’azienda
 
-Alle infrazioni secondo la presente legge è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^62] sul diritto penale amministrativo.
+Alle infrazioni secondo la presente legge è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^64] sul diritto penale amministrativo.
 
 ###### Art. 95 Reato commesso all’estero, partecipazione a un reato commesso all’estero
 
@@ -1087,27 +1089,27 @@ Alle infrazioni secondo la presente legge è applicabile l’articolo 6 della le
 
 <sup>2</sup> Se il complice di un reato commesso all’estero ha agito in Svizzera, per la complicità si applica il diritto penale svizzero, per quanto il reato principale sia punibile in Svizzera, indipendentemente dal diritto dello Stato in cui il reato principale è stato commesso.
 
-###### Art. 96[^63] Prescrizione di contravvenzioni
+###### Art. 96[^65] Prescrizione di contravvenzioni
 
 Il procedimento penale per le contravvenzioni si prescrive in cinque anni.
 
-###### Art. 97[^64] Confisca di oggetti
+###### Art. 97[^66] Confisca di oggetti
 
-Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca degli oggetti in causa se e nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Gli oggetti confiscati nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^65] sulla ripartizione dei valori patrimoniali confiscati.
+Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca degli oggetti in causa se e nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Gli oggetti confiscati nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^67] sulla ripartizione dei valori patrimoniali confiscati.
 
-###### Art. 98[^66] Confisca di valori patrimoniali o di risarcimenti equivalenti
+###### Art. 98[^68] Confisca di valori patrimoniali o di risarcimenti equivalenti
 
-I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^67] sulla ripartizione dei valori patrimoniali confiscati.
+I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^69] sulla ripartizione dei valori patrimoniali confiscati.
 
-###### Art. 99[^68] Rapporto con il Codice penale
+###### Art. 99[^70] Rapporto con il Codice penale
 
-Del rimanente, alla confisca secondo gli articoli 97 e 98 sono applicabili gli artico-li 69–72 del Codice penale[^69].
+Del rimanente, alla confisca secondo gli articoli 97 e 98 sono applicabili gli artico-li 69–72 del Codice penale[^71].
 
 ###### Art. 100 Giurisdizione, obbligo di denuncia
 
 <sup>1</sup> Il procedimento e il giudizio dei crimini e dei delitti di cui agli articoli 88–92 sottostanno alla giurisdizione penale federale.
 
-<sup>2</sup> Le contravvenzioni di cui all’articolo 93 sono perseguite e giudicate dall’Ufficio federale. Alla procedura si applica la legge federale del 22 marzo 1974[^70] sul diritto penale amministrativo.
+<sup>2</sup> Le contravvenzioni di cui all’articolo 93 sono perseguite e giudicate dall’Ufficio federale. Alla procedura si applica la legge federale del 22 marzo 1974[^72] sul diritto penale amministrativo.
 
 <sup>3</sup> Le autorità concedenti e di vigilanza, gli organi di polizia dei Cantoni e dei Comuni, nonché gli organi doganali denunciano al Ministero pubblico della Confederazione le infrazioni alla presente legge da loro scoperte o di cui sono venuti a conoscenza nella loro attività di servizio.
 
@@ -1119,7 +1121,7 @@ Del rimanente, alla confisca secondo gli articoli 97 e 98 sono applicabili gli a
 
 <sup>2</sup> Può delegare l’emanazione di prescrizioni, a seconda della loro portata, al Dipartimento o a servizi subordinati.
 
-<sup>3</sup> L’autorità designata dal Consiglio federale gestisce un servizio centrale che procura, elabora e trasmette dati, nella misura in cui l’esecuzione della presente legge e della LRaP [^71], nonché la prevenzione dei reati e il procedimento penale lo esigano.[^72]
+<sup>3</sup> L’autorità designata dal Consiglio federale gestisce un servizio centrale che procura, elabora e trasmette dati, nella misura in cui l’esecuzione della presente legge e della LRaP [^73], nonché la prevenzione dei reati e il procedimento penale lo esigano.[^74]
 
 <sup>4</sup> Le autorità concedenti e di vigilanza sono tenute al segreto d’ufficio e adottano nel loro ambito tutte le precauzioni necessarie per evitare lo spionaggio economico.
 
@@ -1175,13 +1177,13 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>1</sup> Gli impianti nucleari in esercizio che secondo la presente legge necessitano di un’autorizzazione di massima possono essere mantenuti in esercizio senza la corrispondente autorizzazione fintantoché non siano apportate modifiche che a norma dell’articolo 65 capoverso 1 richiedono una modifica dell’autorizzazione di massima.
 
-<sup>1bis</sup> Non sono rilasciate autorizzazioni di massima per la modifica di centrali nucleari esistenti.[^73]
+<sup>1bis</sup> Non sono rilasciate autorizzazioni di massima per la modifica di centrali nucleari esistenti.[^75]
 
 <sup>2</sup> I proprietari delle centrali nucleari esistenti forniscono entro dieci anni la prova dello smaltimento delle scorie radioattive prodotte, sempreché il Consiglio federale non l’abbia già considerata adempiuta. In casi motivati, il Consiglio federale può prorogare di cinque anni il termine.
 
 <sup>3</sup> La licenza d’esercizio per una centrale nucleare esistente può essere trasferita senza autorizzazione di massima a un nuovo esercente. Si applicano per analogia gli articoli 13 capoverso 2, 31 capoverso 3 e 66 capoverso 2.
 
-<sup>4</sup> …[^74]
+<sup>4</sup> …[^76]
 
 ###### Art. 107 Referendum e entrata in vigore
 
@@ -1191,7 +1193,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>3</sup> Il Consiglio federale determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 2005[^75] <br>n. II/6 dell’all.: 1° gennaio 2005[^76]
+Data dell’entrata in vigore: 1° febbraio 2005[^77] <br>n. II/6 dell’all.: 1° gennaio 2005[^78]
 
 Allegato
 
@@ -1203,91 +1205,93 @@ I
 
 I seguenti atti normativi sono abrogati:
 
-- 1. legge federale del 23 dicembre 1959[^77] sull’uso pacifico dell’energia nucleare;
-- 2. decreto federale del 6 ottobre 1978[^78] concernente la legge sull’energia nucleare.
+- 1. legge federale del 23 dicembre 1959[^79] sull’uso pacifico dell’energia nucleare;
+- 2. decreto federale del 6 ottobre 1978[^80] concernente la legge sull’energia nucleare.
 
 II
 
 Le seguenti leggi federali sono modificate come segue:
 
-...[^79]
+...[^81]
 
 [^1]: RS 101
 [^2]: FF 2001 2349
 [^3]: RS 814.50
-[^4]: RS 946.231
-[^5]: RS 732.44
-[^6]: Nuovo testo giusta l’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^7]: Nuovo testo giusta l’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^8]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^9]: RS 732.44
-[^10]: Nuovo testo giusta l’all. 1 n. II 57 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^11]: RS 814.50
-[^12]: RS 172.010
-[^13]: RS 172.021
+[^4]: Nuovo testo giusta l’all. 1 n. 14 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
+[^5]: Introdotto dall’all. 1 n. 14 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
+[^6]: RS 946.231
+[^7]: RS 732.44
+[^8]: Nuovo testo giusta l’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^9]: Nuovo testo giusta l’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^10]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^11]: RS 732.44
+[^12]: Nuovo testo giusta l’all. 1 n. II 57 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^13]: RS 814.50
 [^14]: RS 172.010
 [^15]: RS 172.021
-[^16]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^17]: RS 711
-[^18]: Introdotto dall’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^19]: Abrogato dall’all. n. 11 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^20]: Abrogato dall’all. n. 11 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^21]: RS 172.021
-[^22]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^23]: RS 711
+[^16]: RS 172.010
+[^17]: RS 172.021
+[^18]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^19]: RS 711
+[^20]: Introdotto dall’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^21]: Abrogato dall’all. n. 11 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^22]: Abrogato dall’all. n. 11 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^23]: RS 172.021
 [^24]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^25]: RS 172.010
+[^25]: RS 711
 [^26]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^27]: RS 711
+[^27]: RS 172.010
 [^28]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^29]: Abrogato dall’all. n. 11 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^30]: RS 711
-[^31]: Nuovo testo del per. giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^32]: Abrogato dall’all. n. 11 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^33]: RS 172.021
-[^34]: RS 172.021
+[^29]: RS 711
+[^30]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^31]: Abrogato dall’all. n. 11 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^32]: RS 711
+[^33]: Nuovo testo del per. giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^34]: Abrogato dall’all. n. 11 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
 [^35]: RS 172.021
-[^36]: RS 732.2
-[^37]: Nuovo testo giusta l’art. 25 n. 2 della LF del 22 giu. 2007 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2007 5635; FF 2006 8115).
-[^38]: Nuovo testo giusta l’art. 25 n. 2 della LF del 22 giu. 2007 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2008 (RU 2007 5635; FF 2006 8115).
-[^39]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019 (Aumento del numero di membri della Commissione per la sicurezza degli impianti nucleari), in vigore dal 1° gen. 2020 (RU 2019 4211).
-[^40]: Nuovo testo giusta il n. I 26 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^41]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^42]: Abrogato dall’all. n. 70 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^43]: RS 220
-[^44]: RS 711
-[^45]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^46]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^47]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^48]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^49]: Nuovo testo giusta l’all. n. 13 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^50]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^51]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^52]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^53]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^36]: RS 172.021
+[^37]: RS 172.021
+[^38]: RS 732.2
+[^39]: Nuovo testo giusta l’art. 25 n. 2 della LF del 22 giu. 2007 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2007 5635; FF 2006 8115).
+[^40]: Nuovo testo giusta l’art. 25 n. 2 della LF del 22 giu. 2007 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2008 (RU 2007 5635; FF 2006 8115).
+[^41]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019 (Aumento del numero di membri della Commissione per la sicurezza degli impianti nucleari), in vigore dal 1° gen. 2020 (RU 2019 4211).
+[^42]: Nuovo testo giusta il n. I 26 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^43]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^44]: Abrogato dall’all. n. 70 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^45]: RS 220
+[^46]: RS 711
+[^47]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^48]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^49]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^50]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^51]: Nuovo testo giusta l’all. n. 13 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^52]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^53]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^54]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^55]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^56]: Introdotto dal n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^57]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^58]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^59]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^60]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^55]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^56]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^57]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^58]: Introdotto dal n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^59]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^60]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^61]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^62]: RS 313.0
+[^62]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^63]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^64]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36b della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
-[^65]: RS 312.4
-[^66]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36c della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
+[^64]: RS 313.0
+[^65]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^66]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36b della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
 [^67]: RS 312.4
-[^68]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^69]: RS 311.0
-[^70]: RS 313.0
-[^71]: RS 814.50
-[^72]: Nuovo testo giusta l’all. n. II 10 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^73]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^74]: Abrogato dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, con effetto dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^75]: O del 10 dic. 2004 (RU 2004 5321).
-[^76]: DCF del 10 nov. 2004.
-[^77]: [RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
-[^78]: [RU 1979 816, 2001 283]
-[^79]: Le mod. possono essere consultate alla RU 2004 4719.
+[^68]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36c della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
+[^69]: RS 312.4
+[^70]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^71]: RS 311.0
+[^72]: RS 313.0
+[^73]: RS 814.50
+[^74]: Nuovo testo giusta l’all. n. II 10 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^75]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^76]: Abrogato dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, con effetto dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^77]: O del 10 dic. 2004 (RU 2004 5321).
+[^78]: DCF del 10 nov. 2004.
+[^79]: [RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
+[^80]: [RU 1979 816, 2001 283]
+[^81]: Le mod. possono essere consultate alla RU 2004 4719.
