@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "de"
-version: "2023-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3201/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über den Tarif der Gebühren und Kosten im Bereich der Zulassung v
 
 (RTarVZV)
 
-vom 15.12.2021 (Stand 01.04.2023)
+vom 15.12.2021 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -63,6 +63,9 @@ beschliesst:
   -  Kategorie D
   -  zusätzliche praktische Prüfung, welche zum Erstellen der Bewilligung für gewerbsmässige Transporte für Inhaber der Führerausweiskategorien B oder C, der Unterkategorien B1 oder C1 oder der Spezialkategorie F gefordert wird
 - h) \* Theorieprüfung CZV
+  -  Teil 1
+  -  Teil 2
+  -  Teil 3
 - i) besondere Prüfungen: für nachfolgende besondere Prüfungen, die von der Behörde angeordnet werden, wird eine Gebühr zwischen Fr. 30 und Fr. 180 je nach Umfang der Leistung erhoben, wenn die Gebühr dafür nicht in diesem Reglement vorgesehen ist: erneute theoretische und/oder praktische Prüfung, Kontrollfahrt, praktische Führerprüfung mit einem an eine Behinderung angepassten Fahrzeug, Fahreignungstest, praktische Führerprüfung der Kategorien G oder M, jede andere besondere Prüfung;
 - j) theoretische, praktische oder besondere Prüfung, für die keine Abmeldung 7 Werktage vor dem vorgesehenen Datum erfolgte: für die gewünschte oder angeordnete Prüfung vorgesehene Gebühr;
 - k) fristgerechte Annullierung einer praktischen Prüfung
@@ -285,6 +288,10 @@ CSW RO/AGS 2021-176
 | 22.03.2023 | 01.04.2023 | Art. 13 Abs. 1, j) | geändert | RO/AGS 2023-037 |
 | 22.03.2023 | 01.04.2023 | Art. 13 Abs. 1, k) | geändert | RO/AGS 2023-037 |
 | 22.03.2023 | 01.04.2023 | Art. 13 Abs. 1, l) | geändert | RO/AGS 2023-037 |
+| 22.11.2023 | 01.01.2024 | Art. 3 Abs. 1, h) | geändert | RO/AGS 2023-111 |
+| 22.11.2023 | 01.01.2024 | Art. 3 Abs. 1, h), 1. | eingefügt | RO/AGS 2023-111 |
+| 22.11.2023 | 01.01.2024 | Art. 3 Abs. 1, h), 2. | eingefügt | RO/AGS 2023-111 |
+| 22.11.2023 | 01.01.2024 | Art. 3 Abs. 1, h), 3. | eingefügt | RO/AGS 2023-111 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -295,6 +302,10 @@ CSW RO/AGS 2021-176
 | Art. 3 Abs. 1, d) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 3 Abs. 1, e) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 3 Abs. 1, h) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 3 Abs. 1, h) | 22.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-111 |
+| Art. 3 Abs. 1, h), 1. | 22.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-111 |
+| Art. 3 Abs. 1, h), 2. | 22.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-111 |
+| Art. 3 Abs. 1, h), 3. | 22.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-111 |
 | Art. 3 Abs. 1, m) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 5 Abs. 1, a), 3. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 5 Abs. 1, a), 4. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
