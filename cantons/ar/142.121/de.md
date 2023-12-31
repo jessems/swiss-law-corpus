@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230743/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Juli 2023)
+vom 31. Mai 2005 (Stand 1. Januar 2024)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -1974,6 +1974,7 @@ Beschluss
 08.12.2020
 01.06.2021
 21.12.2021
+27.09.2022
 02.05.2023
 20.06.2023
 
@@ -2000,6 +2001,7 @@ Inkrafttreten
 01.01.2021
 01.01.2022
 01.01.2022
+01.01.2024
 01.05.2023
 01.07.2023
 
@@ -2019,6 +2021,7 @@ Art. 38 Abs. 2
 Art. 38 Abs. 3
 Art. 42a Abs. 1
 Art. 43b
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -2054,6 +2057,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 142.121
 Lf. Nr. / Abl.
@@ -2079,6 +2083,7 @@ Lf. Nr. / Abl.
 1415 / 11.12.2020
 1431 / 04.06.2021
 1447 / 24.12.2021
+1466 / 30.09.2022
 1481 / 05.05.2023
 1486 / 22.06.2023
 
@@ -2940,6 +2945,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -2964,6 +2970,7 @@ Beschluss
 08.12.2020
 01.06.2021
 21.12.2021
+27.09.2022
 02.05.2023
 20.06.2023
 
@@ -2990,6 +2997,7 @@ Inkrafttreten
 01.01.2021
 01.01.2022
 01.01.2022
+01.01.2024
 01.05.2023
 01.07.2023
 
@@ -3009,6 +3017,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3043,6 +3052,7 @@ Lf. Nr. / Abl.
 1415 / 11.12.2020
 1431 / 04.06.2021
 1447 / 24.12.2021
+1466 / 30.09.2022
 1481 / 05.05.2023
 1486 / 22.06.2023
 
@@ -3086,7 +3096,7 @@ Gesamtauftritts (CD/CI, Internet); Radio- und Fernsehwesen
 
 1300 Staatsarchiv (StAAR)
 
-Vollzug der Archivgesetzgebung; Archäologie; Paläontologie
+Vollzug der Archivgesetzgebung
 
 1400 Parlamentsdienst (PD)
 
@@ -3214,6 +3224,7 @@ höhere Berufsbildung)
 Vollzug der Stipendiengesetzgebung; Vollzug der Schulgeldvereinbarungen (Mittel- und Hochschulen)
 
 Anhang zur Organisationsverordnung
+
 3300 Amt für Kultur (AfK)
 
 142.121
@@ -3228,7 +3239,7 @@ Vollzug der Verordnung über die Kantonsbibliothek
 3302 Denkmalpflege (DPF)
 
 denkmalpflegerische Beratung; Administration von Beitragsgesuchen;
-Erhaltung und Pflege der baulichen Zeugnisse
+Erhaltung und Pflege der baulichen Zeugnisse; Archäologie; Paläontologie
 
 3400
 
@@ -3261,6 +3272,7 @@ Gesundheitsfachpersonen; Aufsicht über die Institutionen im ambulanten
 Gesundheitsbereich; Vollzug der Heilmittelgesetzgebung
 
 Anhang zur Organisationsverordnung
+
 4103 Abteilung Gesundheitsförderung (AGF)
 
 142.121
@@ -3349,6 +3361,7 @@ Forstwesen; gravitative Naturgefahren; Staatswald
 Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 
 Anhang zur Organisationsverordnung
+
 5300 Amt für Umwelt (AfU)
 5301 Abteilung Wasser und Stoffe
 
@@ -3434,6 +3447,7 @@ Einbürgerungen; Aufsicht über die Zivilstandsämter; Namensänderungen; Prüfu
 Ausländerbewilligungen; Ausländerausweise; Wegweisungen; ausländerrechtliche Zwangsmassnahmen
 
 Anhang zur Organisationsverordnung
+
 6200 Strassenverkehrsamt (STVA)
 
 Verkehrszulassungen
@@ -3490,6 +3504,7 @@ private Sicherheitsdienste; Feuerwerksverkaufsbewilligungen;
 Sprengmittelerwerbsscheine
 
 Anhang zur Organisationsverordnung
+
 6500 Staatsanwaltschaft (LeiSta)
 
 142.121
