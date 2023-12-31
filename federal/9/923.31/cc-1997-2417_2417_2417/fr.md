@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Ordonnance du DETEC du 9 octobre 1997 sur la pêche dans le lac Supérieur de Constance"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20230101-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DETEC<br>sur la pêche dans le lac Supérieur de Constance<sup>[^1]</sup>
 
-du 9 octobre 1997 (État le 1<sup>er</sup> janvier 2023)
+du 9 octobre 1997 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC)[^2],
 
@@ -49,26 +49,26 @@ Est considéré au sens de la présente ordonnance comme:
 
 <sup>1</sup> Est autorisé à exercer la pêche professionnelle à partir du départ à la retraite ou au plus tard dès la fin de l’année civile au cours de laquelle l’âge de 70 ans est atteint celui qui est détenteur d’un permis de pêche destiné aux aînés délivré par l’autorité compétente.
 
-<sup>2</sup> Le permis de pêche destiné aux aînés autorise son détenteur à pêcher en pleine eau à l’aide d’un filet flottant dont les mailles peuvent avoir la plus petite dimension admissible, ainsi que dans la zone du littoral suisse.
+<sup>2</sup> Le permis de pêche destiné aux aînés autorise son détenteur à pêcher en pleine eau à l’aide d’un filet flottant et ancré dont les mailles peuvent avoir la plus petite dimension admissible, ainsi que dans la zone du littoral suisse.[^7]
 
-###### Art. 2c[^7] Pêche professionnelle: permis de pêcheur en formation <br>et permis de perfectionnement[^8]
+###### Art. 2c[^8] Pêche professionnelle: permis de pêcheur en formation <br>et permis de perfectionnement[^9]
 
 <sup>1</sup> Est autorisé à exercer la pêche professionnelle celui qui est titulaire d’un permis de pêcheur en formation délivré par l’autorité compétente. La personne en question n’est habilitée à pêcher qu’en présence du détenteur d’un permis de pêche en pleine eau.
 
-<sup>2</sup> Le permis de pêcheur en formation autorise son titulaire à exercer la pêche dans le lac de Constance dans la même zone que le permis de pêche en pleine eau.[^9]
+<sup>2</sup> Le permis de pêcheur en formation autorise son titulaire à exercer la pêche dans le lac de Constance dans la même zone que le permis de pêche en pleine eau.[^10]
 
-<sup>3</sup> Il est délivré pour toute la durée de la formation.[^10]
+<sup>3</sup> Il est délivré pour toute la durée de la formation.[^11]
 
-<sup>4</sup> Le permis de perfectionnement autorise son titulaire à exercer la pêche dans le lac de Constance dans la même zone que le permis de pêche en pleine eau. Le titulaire ne peut être remplacé.[^11]
+<sup>4</sup> Le permis de perfectionnement autorise son titulaire à exercer la pêche dans le lac de Constance dans la même zone que le permis de pêche en pleine eau. Le titulaire ne peut être remplacé.[^12]
 
 <sup>5</sup>
 
-Le permis de perfectionnement peut être délivré, pour toute la durée de la formation:
+Le permis de perfectionnement peut être délivré:
 
-- a. aux pisciculteurs justifiant d’une expérience professionnelle de deux ans et inscrits au perfectionnement de maître-pisciculteur;
-- b. aux personnes remplissant les conditions d’admission à l’examen de maître-pisciculteur et inscrites au perfectionnement de maître-pisciculteur.[^12]
+- a. pour une durée maximale de deux ans aux pisciculteurs voulant acquérir une expérience professionnelle de deux ans en vue de leur inscription au perfectionnement de maître-pisciculteur;
+- b. pour la période courant jusqu’à l’achèvement du perfectionnement de maître-pisciculteur, mais pour une durée maximale de quatre ans, aux personnes remplissant les conditions d’admission à l’examen de maître-pisciculteur et inscrites au perfectionnement de maître-pisciculteur.[^13]
 
-###### Art. 2d[^13] Pêche professionnelle: nombre de permis de pêche délivrés et conditions d’octroi
+###### Art. 2d[^14] Pêche professionnelle: nombre de permis de pêche délivrés et conditions d’octroi
 
 <sup>1</sup> Les cantons de Saint-Gall et de Thurgovie fixent d’un commun accord le nombre des permis de pêche en pleine eau et de permis de pêche destinés aux aînés qu’ils sont autorisés à délivrer en vertu des art. 2 et 2*b*. Le nombre des filets flottants ne doit pas dépasser 120 au total.
 
@@ -103,13 +103,13 @@ Les cantons de Saint-Gall et de Thurgovie peuvent procéder à des captures part
 - a. dans un but scientifique;
 - b. pour conserver des populations piscicoles riches en espèces;
 - c. dans des situations exceptionnelles concernant l’exploitation piscicole, si la Conférence internationale des plénipotentiaires prend à ce sujet une décision valable durant trois mois au plus, qui ne peut être mise en œuvre autrement en raison de son urgence;
-- d. à des fins de repeuplement (capture de géniteurs).[^14]
+- d. à des fins de repeuplement (capture de géniteurs).[^15]
 
-<sup>2</sup> Dans les cas prévus à l’al. 1, let. a à c, et sous réserve des art. 22 à 24, les cantons de Saint-Gall et de Thurgovie ne sont pas liés par les dispositions relatives aux engins, modes et périodes de pêche admis (art. 10 à 21), aux longueurs minimales (art. 27) et aux périodes de protection (art. 27).[^15]
+<sup>2</sup> Dans les cas prévus à l’al. 1, let. a à c, et sous réserve des art. 22 à 24, les cantons de Saint-Gall et de Thurgovie ne sont pas liés par les dispositions relatives aux engins, modes et périodes de pêche admis (art. 10 à 21), aux longueurs minimales (art. 27) et aux périodes de protection (art. 27).[^16]
 
 <sup>3</sup>
 
-L’autorisation spéciale prévue à l’al. 1, let. d, n’est accordée qu’aux détenteurs d’un permis de pêche professionnel délivré par le canton de Saint-Gall ou de Thurgovie. Le canton ne délivre cette autorisation qu’aux conditions suivantes et sous réserve d’une révocation possible en tout temps:[^16]
+L’autorisation spéciale prévue à l’al. 1, let. d, n’est accordée qu’aux détenteurs d’un permis de pêche professionnel délivré par le canton de Saint-Gall ou de Thurgovie. Le canton ne délivre cette autorisation qu’aux conditions suivantes et sous réserve d’une révocation possible en tout temps:[^17]
 
 - a. le frai récolté des géniteurs est délivré à une station d’incubation désignée par les gardes-pêche compétents;
 - b. la capture des géniteurs ne débute qu’après l’établissement d’instructions spéciales;
@@ -131,7 +131,7 @@ La pêche professionnelle ne peut être pratiquée qu’à l’aide des engins m
 - a.
   sur le littoral avec:
   - 1. des coubles de filets flottants tendus (art. 12),
-  - 2.[^17] ...
+  - 2.[^18] …
   - 3. des filets de fond (art. 14),
   - 4. des verveux à ailes (art. 15),
   - 5. des nasses (art. 16),
@@ -141,11 +141,12 @@ La pêche professionnelle ne peut être pratiquée qu’à l’aide des engins m
   en pleine eau avec:
   - 1. des coubles de filets flottant librement (art. 10),
   - 2. des coubles de filets flottants et ancrés (art. 11),
-  - 3. des coubles de filets à grandes mailles[^18] (art. 13),
+  - 3. des coubles de filets à grandes mailles[^19] (art. 13),
   - 4. des filets de fond (art. 14),
   - 5. des nasses (art. 16),
   - 6. des fils dormants (art. 17),
-  - 7. les engins admis pour les pêcheurs sportifs (art. 6).
+  - 7. les engins admis pour les pêcheurs sportifs (art. 6),
+  - 8.[^20] des coubles de filets tendus (art. 12).
 
 <sup>2</sup> Lorsque le nombre d’engins de pêche admis par permis en vertu de la présente ordonnance est limité, le permis de pêche en pleine eau et le permis de pêche pour le littoral y afférent sont réputés n’en constituer qu’un seul.
 
@@ -168,19 +169,19 @@ La pêche sportive ne peut être pratiquée qu’à l’aide des engins ci-aprè
 
 <sup>3</sup> La hauteur des filets se détermine d’après le nombre de mailles, conformément au tableau figurant en annexe.
 
-<sup>4</sup> Les filets, les coubles de filets et les fils dormants doivent être signalés aux deux extrémités par des bouées ou des flotteurs bien visibles. Les bouées doivent porter le nom et le prénom, les bignets les initiales du détenteur du permis de pêche. S’il y a risque de confusion, l’autorité compétente exige un signe complémentaire. La législation régissant la navigation est réservée.[^19]
+<sup>4</sup> Les filets, les coubles de filets et les fils dormants doivent être signalés aux deux extrémités par des bouées ou des flotteurs bien visibles. Les bouées doivent porter le nom et le prénom, les bignets les initiales du détenteur du permis de pêche. S’il y a risque de confusion, l’autorité compétente exige un signe complémentaire. La législation régissant la navigation est réservée.[^21]
 
 ###### Art. 8 Transport et emploi des engins de pêche
 
 <sup>1</sup> Sur le lac de Constance, ainsi que sur les rives, seul est admis le transport d’engins de pêche prêts à l’emploi, dont le genre, la construction et le nombre répondent aux prescriptions, et dont l’utilisation par les pêcheurs est autorisée. Un engin de pêche à la ligne est prêt à l’emploi lorsque les hameçons sont solidement reliés à un fil. Les cannes à pêche démontées ainsi que les fils enroulés complètement, avec ou sans hameçons, ne sont pas considérés comme des engins de pêche prêts à l’emploi.
 
-<sup>2</sup> La pose et le retrait des engins destinés à la pêche professionnelle (art. 5) ou à la pêche sportive (art. 6) sont autorisés d’une heure avant le lever du soleil à une heure après son coucher. Le lieu de référence pour les horaires de lever et de coucher du soleil est la station météorologique de Constance. L’indication de l’heure de lever du soleil le 1<sup>er</sup> septembre vaut pour la période allant du 1<sup>er</sup> septembre au jour du passage à l’heure d’hiver.[^20]
+<sup>2</sup> La pose et le retrait des engins destinés à la pêche professionnelle (art. 5) ou à la pêche sportive (art. 6) sont autorisés d’une heure avant le lever du soleil à une heure après son coucher. Le lieu de référence pour les horaires de lever et de coucher du soleil est la station météorologique de Constance. L’indication de l’heure de lever du soleil le 1<sup>er</sup> septembre vaut pour la période allant du 1<sup>er</sup> septembre au jour du passage à l’heure d’hiver.[^22]
 
-<sup>3</sup> La pêche à l’anguille et au silure depuis la rive est autorisée jusqu’à 1 heure.[^21]
+<sup>3</sup> La pêche à l’anguille et au silure depuis la rive est autorisée jusqu’à 1 heure.[^23]
 
-<sup>4</sup> Tous les engins de pêche utilisés doivent être contrôlés et au besoin relevés au moins tous les deux jours, sous réserve des art. 16, al. 2, et 17, al. 2, ainsi que de dispositions plus sévères des cantons compétents.[^22]
+<sup>4</sup> Tous les engins de pêche utilisés doivent être contrôlés et au besoin relevés au moins tous les deux jours, sous réserve des art. 16, al. 2, et 17, al. 2, ainsi que de dispositions plus sévères des cantons compétents.[^24]
 
-###### Art. 9[^23] Sources lumineuses artificielles et appareils électroniques
+###### Art. 9[^25] Sources lumineuses artificielles et appareils électroniques
 
 <sup>1</sup> Les sources lumineuses artificielles destinées à attirer les poissons sont interdites.
 
@@ -192,57 +193,41 @@ La pêche sportive ne peut être pratiquée qu’à l’aide des engins ci-aprè
 
 <sup>1</sup>
 
-Les dimensions maximales et minimales suivantes s’appliquent aux filets flottant librement:[^24]
+Les filets flottant librement ne peuvent être utilisés que pour capturer des géniteurs de corégones (Blaufelchen) et doivent présenter les dimensions minimales et maximales suivantes:[^26]
 
-- a.[^25] ouverture minimale des mailles: 38 mm;
+- a.[^27] ouverture minimale des mailles: 38 mm;
 - b. diamètre minimum du fil: 0,12 mm;
 - c. longueur maximale du filet: 120 m;
 - d. hauteur maximale du filet: 7 m.
 
-<sup>2</sup> Les ralingues supérieures flottantes ne sont pas autorisées. Dans les coubles de filets flottants, le début des filets doit être signalé.[^26]
+<sup>2</sup> Les ralingues supérieures flottantes ne sont pas autorisées. Dans les coubles de filets flottants, le début des filets doit être signalé.[^28]
 
-<sup>3</sup> Les coubles de filets flottant librement peuvent être utilisées du 30 avril à 12 heures au 15 octobre à 12 heures.[^27]
+<sup>3</sup> à <sup>8</sup> …[^29]
 
-<sup>4</sup> Du 1<sup>er</sup> juillet à 12 heures au 15 septembre à 12 heures, la longueur du filin reliant le filet à la bouée doit être de 5 m au moins.
-
-<sup>5</sup> Les coubles de filets flottant librement peuvent être tendues du lundi au jeudi; elles ne peuvent rester dans l’eau qu’une nuit.
-
-<sup>6</sup> Du 30 avril au 31 mai et du 1<sup>er</sup> au 15 octobre, les filets peuvent être tendus à 15 heures au plus tôt et du 1<sup>er</sup> juin au 30 septembre, à 16 heures au plus tôt.[^28]
-
-<sup>7</sup> Le détenteur d’un permis de pêche peut utiliser au plus cinq filets à la fois, qui seront réunis en une couble.[^29]
-
-<sup>8</sup> En dérogation à l’art. 10, al. 1, let. a, les filets suivants peuvent être utilisés
-
-- a. *abrogée*
-- b. *abrogée*
-- c. du 1<sup>er</sup> juillet, 12 heures, au 1<sup>er</sup> août, 12 heures: quatre filets dont les mailles ont une ouverture d’au moins 38 mm et un filet dont les mailles ont une ouverture d’au moins 40 mm;
-- d. du 1<sup>er</sup> août, 12 heures, au 1<sup>er</sup> septembre, 12 heures: deux filets dont les mailles ont une ouverture d’au moins 38 mm et trois filets dont les mailles ont une ouverture d’au moins 40 mm;
-- e. du 1<sup>er</sup> septembre, 12 heures, au 15 octobre, 12 heures: cinq filets dont les mailles ont une ouverture d’au moins 40 mm.[^30]
-
-<sup>9</sup> ...[^31]
+<sup>9</sup> …[^30]
 
 ###### Art. 11 Coubles de filets flottants et ancrés
 
 <sup>1</sup>
 
-Les dimensions maximales et minimales suivantes sont applicables aux filets flottants et ancrés:[^32]
+Les dimensions maximales et minimales suivantes sont applicables aux filets flottants et ancrés:[^31]
 
-- a.[^33] ouverture minimale des mailles: 40 mm;
+- a.[^32] ouverture des mailles: 40–44 mm;
 - b. diamètre minimum du fil: 0,12 mm;
 - c. longueur maximale du filet: 120 m;
 - d. hauteur maximale du filet: 7 m.
 
-<sup>2</sup> Les ralingues supérieures bignetées ne sont pas admises. Dans les coubles de filets flottants, le début des filets doit être signalé.[^34]
+<sup>2</sup> Les ralingues supérieures bignetées ne sont pas admises. Dans les coubles de filets flottants, le début des filets doit être signalé.[^33]
 
-<sup>3</sup> Les coubles de filets flottants et ancrés peuvent être utilisées du 10 janvier à 12 heures au 30 avril à 12 heures.[^35]
+<sup>3</sup> Les coubles de filets flottants et ancrés peuvent être utilisées du 10 janvier à 12 heures au 30 avril à 12 heures.[^34]
 
-<sup>4</sup> Il est interdit de les relever le dimanche.[^36]
+<sup>4</sup> Il est interdit de les relever le dimanche.[^35]
 
 <sup>5</sup> Elles doivent être ancrées aux deux extrémités; un espace d’au moins 200 m les séparera des autres coubles de filets flottants ancrés ainsi que des coubles de filets tendus et des coubles de filets à grandes mailles.
 
-<sup>6</sup> Le détenteur d’un permis de pêche peut utiliser au plus cinq filets à la fois, qui seront réunis au plus en deux coubles. Chaque couble doit comporter au moins deux filets.[^37]
+<sup>6</sup> Le détenteur d’un permis de pêche peut utiliser au plus trois filets à la fois, qui seront réunis en une couble.[^36]
 
-<sup>7</sup> En dérogation à l’art. 11, al. 1, let. a, deux filets dont les mailles ont une ouverture d’au moins 38 mm et trois filets dont les mailles ont une ouverture d’au moins 40 mm peuvent être tendus du 10 janvier au 31 mars ainsi que cinq filets dont les mailles ont une ouverture d’au moins 38 mm du 1<sup>er</sup> au 30 avril.[^38]
+<sup>7</sup> …[^37]
 
 ###### Art. 12 Coubles de filets tendus (ancrés)
 
@@ -250,25 +235,27 @@ Les dimensions maximales et minimales suivantes sont applicables aux filets flot
 
 Les dimensions maximales et minimales suivantes sont applicables aux filets utilisés:
 
-- a.[^39] ouverture minimale des mailles: 40 mm;
+- a.[^38] ouverture des mailles: 40–44 mm pour les filets monofil et 38–44 mm pour les filets multimonofil;
 - b. diamètre minimum du fil: 0,12 mm;
 - c. longueur maximale du filet: 100 m;
 - d. hauteur maximale du filet: 2 m.
 
-<sup>2</sup> Les ralingues supérieures bignetées ne sont pas admises.
+<sup>2</sup> …[^39]
 
-<sup>3</sup> Les coubles de filets tendus peuvent être utilisées du 10 janvier à 12 heures au 15 octobre à 12 heures. Le détenteur d’un permis de pêche en pleine eau n’est pas autorisé à tendre les coubles de filets tendus entre le 1<sup>er</sup> juin à 12 heures et le 15 octobre à 12 heures. Le reste du temps, il est également interdit d’utiliser des coubles de filets flottants avec des coubles de filets tendus.
+<sup>3</sup> Les coubles de filets tendus peuvent être utilisées du 10 janvier à 12 heures au 15 octobre à 12 heures. Elles peuvent être utilisées du 1<sup>er</sup> avril à 12 heures au 31 mai à 12 heures uniquement si elles ne mettent pas en danger des sites avérés de frai des sandres.[^40]
 
 <sup>4</sup>
 
-Les coubles de filets tendus:
+Les restrictions suivantes sont applicables à l’utilisation des coubles de filets tendus au sens des al. 1 et 3:
 
-- a. ne doivent pas être relevées le dimanche et les jours fériés du 10 janvier à 12 heures au 31 mars à 12 heures;
-- b. peuvent uniquement être tendues du lundi au jeudi du 31 mars à 12 heures au 15 octobre à 12 heures; elles doivent être relevées au plus tard le vendredi à 12 heures.
+- a. du 10 janvier à 12 heures au 31 mars à 12 heures, elles ne doivent pas être relevées le dimanche et les jours fériés;
+- b. du 11 mai au 15 octobre, elles doivent être contrôlées quotidiennement;
+- c. du 11 mai au 15 octobre, elles doivent être relevées le samedi au plus tard à 12 heures, et au plus tard à 18 heures les jours ouvrables précédant un jour férié;
+- d. du 11 mai au 15 octobre, elles ne peuvent être utilisées qu’à partir de 17 heures le dimanche et les jours fériés.[^41]
 
-<sup>5</sup> La couble de filets tendus doit être ancrée à ses deux extrémités. Elle sera tendue de manière à ce que ses extrémités se trouvent sur le littoral. Un espace d’au moins 200 m la séparera des coubles de filets à grandes mailles et des coubles de filets flottants qui sont ancrées.
+<sup>5</sup> La couble de filets tendus doit être ancrée à ses deux extrémités. Elle sera tendue de manière à ce qu’au moins une de ses extrémités se trouve sur le littoral. Dans le cas d’un permis de pêche pour le littoral et d’un permis destiné aux aînés, les deux extrémités doivent se trouver sur le littoral. Un espace d’au moins 200 m la séparera des autres coubles de filets tendus, des coubles de filets à grandes mailles et des coubles de filets flottants qui sont ancrées.[^42]
 
-<sup>6</sup> Le détenteur d’un permis de pêche peut utiliser au plus trois filets à la fois, qui seront réunis en une couble.[^40]
+<sup>6</sup> Le détenteur d’un permis de pêche peut utiliser au plus trois filets à la fois, qui seront réunis en une couble.[^43]
 
 ###### Art. 13 Coubles de filets à grandes mailles
 
@@ -281,13 +268,13 @@ Les dimensions maximales et minimales suivantes sont applicables aux filets util
 - c. longueur maximale du filet: 100 m;
 - d. hauteur maximale du filet: 5 m.
 
-<sup>2</sup> Les ralingues supérieures flottantes ne sont pas autorisées.[^41]
+<sup>2</sup> Les ralingues supérieures flottantes ne sont pas autorisées.[^44]
 
 <sup>3</sup> Les coubles de filets à grandes mailles peuvent être utilisées du 10 janvier à 12 heures au 15 juillet à 12 heures. Elles ne seront pas relevées le dimanche et les jours fériés.
 
 <sup>4</sup> Elles doivent être ancrées à leurs deux extrémités; un espace d’au moins 200 m les séparera des autres coubles de filets à grandes mailles, des coubles de filets tendus et des coubles de filets flottants qui sont ancrées.
 
-<sup>5</sup> Le détenteur d’un permis de pêche peut utiliser au plus trois filets à la fois, qui seront réunis en une couble.
+<sup>5</sup> Le détenteur d’un permis de pêche peut utiliser du 10 janvier au 31 mars au plus trois filets à la fois, et du 1<sup>er</sup> avril au 15 juillet au plus quatre filets à la fois, qui seront réunis en une couble.[^45]
 
 ###### Art. 14 Filets de fond
 
@@ -297,18 +284,18 @@ Les dimensions maximales et minimales suivantes sont applicables aux filets de f
 
 - a. ouverture des mailles
   - 1. pour la capture de perches (filets à perches): 28 – 32 mm,
-  - 2. pour la capture de corégones (filets à corégones): 38 – 44 mm,
-  - 3.[^42] pour la capture de brochets et de sandres ainsi que d’autres poissons à forte croissance (filets à grande maille): au moins 50 mm;
+  - 2.[^46] pour la capture de gardons (filets à gardons): 40–44 mm pour les filets monofil et 38–44 mm pour les filets multimonofil,
+  - 3.[^47] pour la capture de brochets et de sandres ainsi que d’autres poissons à forte croissance (filets à grande maille): au moins 50 mm;
 - b. diamètre minimal du fil: 0,12 mm;
 - c. longueur maximale du filet: 100 m;
-- d.[^43] hauteur maximale du filet: 2 m, pour les filets à grande maille: 4 m.
+- d.[^48] hauteur maximale du filet: 2 m, pour les filets à grande maille: 4 m.
 
 <sup>2</sup> Les filets de fond peuvent être utilisés comme suit:
 
-| a.[^44] filets à perches: | du 10 février, 12 heures, au 20 avril, 12 heures, et du 10 mai, 12 heures, au 14 novembre, 12 heures; les filets à perches peuvent être utilisés jusqu’à une profondeur de 20 m au maximum du 10 mai, 12 heures, au 30 septembre, 12 heures; |
+| a.[^49] filets à perches: | du 10 février, 12 heures, au 20 avril, 12 heures, et du 10 mai, 12 heures, au 14 novembre, 12 heures; les filets à perches peuvent être utilisés jusqu’à une profondeur de 20 m au maximum du 10 mai, 12 heures, au 30 septembre, 12 heures; |
 |---|---|
-| b.[^45] filets à corégones: | du 10 janvier, 12 heures, au 20 avril, 12 heures, et du 10 mai, 12 heures, au 15 octobre, 12 heures. |
-| c.[^46] filets à grande maille: | du 10 janvier, 12 heures, au 14 novembre, 12 heures.[^47] |
+| b.[^50] filets à gardons: | du 10 janvier, 12 heures, au 20 avril, 12 heures, et du 10 mai, 12 heures, au 15 octobre, 12 heures; en dérogation à l’al. 1, let. a, ch. 2, les filets monofil dont l’ouverture des mailles est comprise entre 38 et 44 mm peuvent être utilisés dès le 10 mai, 12 heures, jusqu’à une profondeur de 20 m au maximum; |
+| c.[^51] filets à grande maille: | du 10 janvier, 12 heures, au 14 novembre, 12 heures.[^52] |
 
 <sup>3</sup>
 
@@ -317,18 +304,18 @@ Les restrictions suivantes sont applicables à l’utilisation des filets de fon
 - a. du 11 mai au 30 septembre, ils doivent être relevés chaque jour;
 - b. du 11 mai au 30 septembre, ils doivent être relevés le samedi au plus tard à 12 heures, et au plus tard à 18 heures les jours ouvrables précédant un jour férié;
 - c. du 1<sup>er</sup> octobre au 20 avril, ils ne doivent pas être relevés le dimanche et les jours fériés, excepté pour la pêche de géniteurs des corégones (*Gangfische*);
-- d. du 11 mai au 30 septembre, ils ne peuvent être tendus qu’à partir de 17 heures le dimanche et les jours fériés.[^48]
+- d. du 11 mai au 30 septembre, ils ne peuvent être tendus qu’à partir de 17 heures le dimanche et les jours fériés.[^53]
 
 <sup>4</sup>
 
 Le détenteur d’un permis de pêche peut utiliser simultanément au maximum:
 
-- a. six filets à perches et six filets à corégones;
-- b. huit filets à grande maille.[^49]
+- a.[^54] six filets à perches et six filets à gardons;
+- b. huit filets à grande maille.[^55]
 
-<sup>4bis</sup> En dérogation à l’al. 2, let. c, les huit filets à grande maille ne peuvent être utilisés, du 1<sup>er</sup> avril, 12 heures, au 31 mai, 12 heures, que s’ils ne mettent pas en danger des sites avérés de frai des sandres, et du 15 novembre, 12 heures, au 10 janvier, 12 heures, qu’en pleine eau.[^50]
+<sup>4bis</sup> En dérogation à l’al. 2, let. c, les huit filets à grande maille ne peuvent être utilisés, du 1<sup>er</sup> avril, 12 heures, au 31 mai, 12 heures, que s’ils ne mettent pas en danger des sites avérés de frai des sandres, et du 15 novembre, 12 heures, au 10 janvier, 12 heures, qu’en pleine eau.[^56]
 
-<sup>5</sup> Les pêcheurs professionnels qui ont participé à la capture de géniteurs de corégones peuvent, en dérogation à l’al. 2, tendre en pleine eau et sur le littoral deux filets à corégones dont les mailles ont une ouverture d’au moins 38 mm et deux filets à corégones dont les mailles ont une ouverture d’au moins 42 mm pendant les quatre nuits de capture précédant Noël (dernier jour de retrait des filets: le 23 décembre au plus tard). L’al. 3, let. c, est applicable. Les corégones capturés pendant la pêche de Noël doivent être vidés de leur frai, qui sera livré aux stations d’incubation avec toutes les truites lacustres capturées prêtes à frayer.[^51]
+<sup>5</sup> …[^57]
 
 <sup>6</sup>
 
@@ -339,9 +326,9 @@ En dérogation aux al. 1, 2 et 4, du 10 janvier au 31 mars, pour la capture cibl
 - c. longueur maximale du filet: 50 m;
 - d. hauteur maximale du filet: 2 m (tendu).
 
-<sup>7</sup> ...[^52]
+<sup>7</sup> …[^58]
 
-<sup>7bis</sup> ...[^53]
+<sup>7bis</sup> …[^59]
 
 ###### Art. 15 Verveux à ailes
 
@@ -351,7 +338,7 @@ En dérogation aux al. 1, 2 et 4, du 10 janvier au 31 mars, pour la capture cibl
 
 <sup>3</sup> Ils ne peuvent être utilisés qu’aux endroits où la profondeur de l’eau n’est pas supérieure à la hauteur du filet.
 
-<sup>4</sup> Le détenteur d’un permis de pêche ne peut utiliser que deux verveux à la fois.[^54]
+<sup>4</sup> Le détenteur d’un permis de pêche ne peut utiliser que deux verveux à la fois.[^60]
 
 ###### Art. 16 Nasses
 
@@ -367,27 +354,27 @@ En dérogation aux al. 1, 2 et 4, du 10 janvier au 31 mars, pour la capture cibl
 
 ###### Art. 18 Engins de pêche à la ligne
 
-<sup>1</sup> La ligne (hameçons et fil avec ou sans canne) peut avoir au plus deux hameçons auxquels seront accrochés, pour pêcher, des appâts naturels ou artificiels. La gambe ne peut comporter plus de cinq hameçons.
+<sup>1</sup> La ligne (hameçons et fil avec ou sans canne) peut avoir au plus deux hameçons auxquels seront accrochés, pour pêcher, des appâts naturels ou artificiels. La gambe ne peut comporter plus de cinq hameçons. Dans l’exercice de la pêche sportive depuis un bateau, la largeur des hameçons à une pointe doit être d’au moins 6 mm pour les lignes avec plus d’un appât.[^61]
 
 <sup>2</sup> Un pêcheur n’a pas le droit d’utiliser simultanément plus de deux lignes. Il est interdit d’utiliser d’autres lignes en plus de la gambe.
 
-<sup>3</sup> Pour la pêche à la ligne traînante, on utilisera au maximum huit appâts (hameçons) par permis de pêche et par bateau.[^55] Sont autorisés les hameçons à une pointe, avec ou sans ardillon, ainsi que les hameçons à deux ou à trois pointes, sans ardillon. Du 1<sup>er</sup> novembre à 12 heures au 10 janvier à 12 heures, la pêche à la ligne traînante est interdite; elle est également interdite depuis un bateau naviguant à la voile.
+<sup>3</sup> Pour la pêche à la ligne traînante, on utilisera au maximum huit appâts (hameçons) par permis de pêche et par bateau.[^62] Sont autorisés les hameçons à une pointe, avec ou sans ardillon, ainsi que les hameçons à deux ou à trois pointes, sans ardillon. Du 1<sup>er</sup> novembre à 12 heures au 10 janvier à 12 heures, la pêche à la ligne traînante est interdite; elle est également interdite depuis un bateau naviguant à la voile.
 
 <sup>4</sup> L’engin de pêche à la ligne doit être constamment surveillé par le pêcheur.
 
 <sup>5</sup> Les engins de pêche pour harponner, appelés «Reissen» («Schlenzen» ou «Schränzen»), ainsi que le lancer avec la gambe sont interdits.
 
-<sup>6</sup> Dans l’exercice de la pêche sportive, une distance minimale de 25 m doit être respectée entre les filets, les nasses et les fils dormants.[^56]
+<sup>6</sup> Dans l’exercice de la pêche sportive, une distance minimale de 25 m doit être respectée entre les filets, les nasses et les fils dormants.[^63]
 
 ###### Art. 19 Épuisette (carrelet)
 
-<sup>1</sup> Il est permis d’utiliser l’épuisette pour la capture de poissons d’appât au sens de l’art. 29 destinés à l’usage individuel.[^57]
+<sup>1</sup> Il est permis d’utiliser l’épuisette pour la capture de poissons d’appât au sens de l’art. 29 destinés à l’usage individuel.[^64]
 
 <sup>2</sup> La longueur du côté de l’épuisette ne doit pas dépasser 1 m et l’ouverture des mailles 14 mm au plus.
 
 <sup>3</sup> Il est interdit d’utiliser l’épuisette à partir d’un bateau en marche.
 
-###### Art. 20[^58] Bouteille destinée à la capture de poissons d’appât
+###### Art. 20[^65] Bouteille destinée à la capture de poissons d’appât
 
 Il est permis d’utiliser, pour la capture de poissons d’appât destinés à son propre usage, des bouteilles sur lesquelles doit être inscrit le nom de celui qui les pose. Le volume de la bouteille ne doit pas dépasser 10 litres (10 dm<sup>3</sup>).
 
@@ -401,13 +388,13 @@ Les filoches (troubles, filets à cerceau demi-circulaire et manche) peuvent êt
 
 <sup>1</sup> Pour capturer des géniteurs de corégones (Blaufelchen), seuls peuvent être utilisés des filets flottant librement (art. 10). Le filin de ces filets doit avoir une longueur de 5 m au plus. Chaque filet doit être muni d’au moins quatre bignets placés à intervalles réguliers. Si la capture réglementaire des géniteurs l’exige, les cantons de Saint-Gall et de Thurgovie peuvent accorder des dérogations en ce qui concerne la longueur du filin et le nombre des filets.
 
-<sup>2</sup> ...[^59]
+<sup>2</sup> …[^66]
 
 ###### Art. 23 Capture des géniteurs d’autres corégones
 
-<sup>1</sup> Pour capturer des géniteurs d’autres corégones (Gangfisch), il est permis d’utiliser des filets de fond destinés à la capture de corégones (art. 14, al. 1, let. a). Si la capture réglementaire des géniteurs l’exige, les cantons de Saint-Gall et de Thurgovie peuvent accorder des dérogations en ce qui concerne le nombre de filets et l’ouverture des mailles.
+<sup>1</sup> Pour capturer des géniteurs d’autres corégones (Gangfisch), il est permis d’utiliser des filets à gardons (art. 14, al. 1, let. a). Si la capture réglementaire des géniteurs l’exige, les cantons de Saint-Gall et de Thurgovie peuvent accorder des dérogations en ce qui concerne le nombre de filets et l’ouverture des mailles.[^67]
 
-<sup>2</sup> et <sup>3</sup> ...[^60]
+<sup>2</sup> et <sup>3</sup> …[^68]
 
 ###### Art. 24 Capture des géniteurs de truites lacustres
 
@@ -417,7 +404,7 @@ Des autorisations spéciales peuvent être accordées par les cantons de Saint-G
 
 ###### Art. 25 Captures très importantes
 
-<sup>1</sup> On entend par captures très importantes dans des coubles de filets flottant librement ou des coubles de filets flottants et ancrés les prises de 50 kg et plus par détenteur d’un permis de pêche et par jour, pour autant qu’il ne s’agisse pas d’un cas isolé et fortuit.
+<sup>1</sup> On entend par captures très importantes dans des coubles de filets flottants et ancrés ou des coubles de filets tendus les prises de 50 kg et plus par détenteur d’un permis de pêche et par jour, pour autant qu’il ne s’agisse pas d’un cas isolé et fortuit.[^69]
 
 <sup>2</sup> Un comité spécial composé de représentants du Bade-Wurtemberg, de la Bavière, de l’Autriche et de la Suisse juge si captures importantes il y a et décide quelles mesures doivent éventuellement être prises. Les cantons de Saint-Gall et de Thurgovie envoient un représentant commun dans ce comité.
 
@@ -428,9 +415,9 @@ Les mesures isolées ou combinées arrêtées par le comité spécial peuvent co
 - a. une réduction du nombre de filets;
 - b. des jours de protection hebdomadaires supplémentaires;
 - c. la détermination de la longueur du filin;
-- d.[^61] le remplacement des filets flottants à mailles de 38 mm minimum selon les art. 10, al. 1, et 11, al. 1, par des filets à mailles de 40 mm minimum ou de 44 mm minimum.
+- d.[^70] l’adaptation des ouvertures des mailles.
 
-<sup>4</sup> Ces mesures seront assorties d’une durée de validité; elles seront supprimées dès que le poids de la capture aura baissé à 20 kg par couble et par jour.[^62]
+<sup>4</sup> Ces mesures seront assorties d’une durée de validité; elles seront supprimées dès que le poids de la capture aura baissé à 20 kg par couble et par jour.[^71]
 
 <sup>5</sup> Le membre suisse du comité spécial communique sans tarder les mesures arrêtées aux cantons de Saint-Gall et de Thurgovie, qui en informent par décision particulière les détenteurs d’un permis de pêche professionnelle délivré par ces cantons. D’autres restrictions applicables aux cantons de Saint-Gall et de Thurgovie sont réservées.
 
@@ -438,7 +425,7 @@ Les mesures isolées ou combinées arrêtées par le comité spécial peuvent co
 
 ###### Art. 26 Captures accessoires
 
-<sup>1</sup> On entend par captures accessoires les poissons capturés n’atteignant pas la longueur minimale, les poissons pêchés pendant leur période de protection ainsi que les corégones pris dans des filets à perches. Si leur nombre dépasse celui des poissons auxquels le filet est destiné en priorité, la capture accessoire est réputée considérable.[^63]
+<sup>1</sup> On entend par captures accessoires tous les corégones ainsi que les poissons capturés n’atteignant pas la longueur minimale, les poissons pêchés pendant leur période de protection ainsi que les truites lacustres prises dans des coubles de filets tendus. Si leur nombre dépasse celui des poissons auxquels le filet est destiné en priorité, la capture accessoire est réputée considérable.[^72]
 
 <sup>2</sup>
 
@@ -448,7 +435,7 @@ Pour éviter les captures accessoires considérables, les cantons de Saint-Gall 
 - b. limitation des filets d’une certaine ouverture de mailles;
 - c. autres mesures adéquates.
 
-<sup>3</sup> Lorsque l’emplacement des sites de frai est clairement défini, la mesure prévue à l’al. 2, let. a, s’applique également à titre préventif (interdiction).[^64]
+<sup>3</sup> Lorsque l’emplacement des sites de frai est clairement défini, la mesure prévue à l’al. 2, let. a, s’applique également à titre préventif (interdiction).[^73]
 
 # Chapitre 3 Dispositions de protection
 
@@ -458,42 +445,42 @@ Pour éviter les captures accessoires considérables, les cantons de Saint-Gall 
 
 | Espèce | Période de protection | Longueur minimale |
 |---|---|---|
-| a.[^65] Corégone | du 15 octobre au 10 janvier | – |
-| b.[^66] Ombre de rivière | du 1<sup>er</sup> février au 30 avril | 35 cm |
+| a.[^74] Corégone | du 1<sup>er</sup> janvier au 31 décembre | – |
+| b.[^75] Ombre de rivière | du 1<sup>er</sup> février au 30 avril | 35 cm |
 | c. Truite | 1<sup>er</sup> novembre au 10 janvier | 50 cm |
 | d. Truite arc-en-ciel | – | – |
-| e.[^67] Omble chevalier (Rötel) | du 1<sup>er</sup> novembre au 31 décembre | – |
+| e.[^76] Omble chevalier (Rötel) | du 1<sup>er</sup> novembre au 31 décembre | – |
 | f. Sandre | du 1<sup>er</sup> avril au 31 mai | 40 cm |
-| g.[^68] Perche | du 20 avril au 10 mai | – |
+| g.[^77] Perche | du 20 avril au 10 mai | – |
 | h. Carpe | – | 25 cm |
 | i. Tanche | – | 20 cm |
-| j. Anguille | – | 50 cm.[^69] |
+| j. Anguille | – | 50 cm.[^78] |
 
 <sup>2</sup> Les périodes de protection débutent et se terminent toujours le jour fixé à partir de 12 heures.
 
 <sup>3</sup> La longueur minimale est mesurée de l’extrémité de la tête à la nageoire caudale repliée.
 
-<sup>4</sup> Les poissons capturés avec des lignes, des nasses ou des verveux à ailes qui n’ont pas atteint la longueur minimale ou qui sont capturés pendant leur période de protection doivent être remis à l’eau avec le plus grand soin immédiatement après la capture.[^70]
+<sup>4</sup> Les poissons capturés avec des lignes, des nasses ou des verveux à ailes qui n’ont pas atteint la longueur minimale ou qui sont capturés pendant leur période de protection doivent être remis à l’eau avec le plus grand soin immédiatement après la capture.[^79]
 
-<sup>5</sup> Les grémilles capturées doivent être ramenées à terre.[^71]
+<sup>5</sup> Les grémilles capturées doivent être ramenées à terre.[^80]
 
-<sup>6</sup> Les truites matures et le frai recueilli sur les corégones (*Coregonus wartmanni* et *Coregonus macrophthalmus*) capturés pendant la période de protection doivent être remis au service compétent. Les poissons sont rendus aux pêcheurs après prélèvement du frai.[^72]
+<sup>6</sup> Les truites matures et le frai recueilli sur les corégones (*Coregonus wartmanni* et *Coregonus macrophthalmus*) capturés pendant la période de protection doivent être remis au service compétent. Les poissons sont rendus aux pêcheurs après prélèvement du frai.[^81]
 
 <sup>7</sup> Lorsqu’il pêche, le pêcheur doit avoir avec lui les moyens auxiliaires appropriés pour déterminer avec précision les longueurs minimales.
 
-<sup>8</sup> Du 10 mai, 12 heures, au 20 avril, 12 heures, les personnes utilisant des engins de pêche sportive ont le droit de prendre au plus 30 perches par jour. Du 10 mai au 15 septembre, les perches de plus de 13 cm de long, et en dehors de cette période toutes les perches capturées, sont ramenées à terre.[^73]
+<sup>8</sup> Du 10 mai, 12 heures, au 20 avril, 12 heures, les personnes utilisant des engins de pêche sportive ont le droit de prendre au plus 30 perches par jour. Du 10 mai au 15 septembre, les perches de plus de 13 cm de long, et en dehors de cette période toutes les perches capturées, sont ramenées à terre.[^82]
 
-<sup>9</sup> Du 10 janvier, 12 heures, au 15 octobre, 12 heures, les personnes utilisant des engins de pêche sportive ont le droit de prendre tout au plus 12 corégones par jour. Tous les corégones capturés doivent être ramenés à terre.[^74]
+<sup>9</sup> …[^83]
 
-<sup>10</sup> Du 31 décembre, 12 heures, au 1<sup>er</sup> novembre, 12 heures, les personnes utilisant des engins de pêche sportive ont le droit de prendre tout au plus cinq ombles chevaliers par jour. Tous les ombles chevaliers capturés doivent être ramenés à terre.[^75]
+<sup>10</sup> Du 31 décembre, 12 heures, au 1<sup>er</sup> novembre, 12 heures, les personnes utilisant des engins de pêche sportive ont le droit de prendre tout au plus cinq ombles chevaliers par jour. Tous les ombles chevaliers capturés doivent être ramenés à terre.[^84]
 
 ###### Art. 28 Zones de protection
 
 <sup>1</sup> Les cantons de Saint-Gall et de Thurgovie ont la possibilité de déterminer sur leur littoral respectif des zones dans lesquelles les populations de poissons doivent être protégées pour des raisons relevant de la biologie piscicole. À cet effet, la pêche dans ces zones peut être limitée ou interdite pendant une certaine période ou pendant toute l’année.
 
-<sup>2</sup> Les cantons de Saint-Gall et de Thurgovie peuvent, avec l’approbation de la Conférence plénipotentiaire internationale, également déterminer des zones de protection en pleine eau.[^76]
+<sup>2</sup> Les cantons de Saint-Gall et de Thurgovie peuvent, avec l’approbation de la Conférence plénipotentiaire internationale, également déterminer des zones de protection en pleine eau.[^85]
 
-###### Art. 29[^77] Utilisation de poissons d’appât
+###### Art. 29[^86] Utilisation de poissons d’appât
 
 <sup>1</sup> Seuls les grémilles et les poissons blancs qui proviennent du lac de Constance et pour lesquels aucune longueur minimale ni période de protection ne sont fixées peuvent être utilisés comme poissons d’appât.
 
@@ -519,9 +506,9 @@ Les personnes en train de pêcher depuis une embarcation ou depuis la rive du la
 
 ###### Art. 31 Statistique des immersions et des captures
 
-<sup>1</sup> Les autorités cantonales compétentes communiquent à l’Office fédéral de l’environnement (OFEV)[^78], jusqu’au 31 janvier de l’année suivante, le nombre de poissons immergés dans le courant d’une année civile, réparti selon les espèces et les classes d’âge.
+<sup>1</sup> Les autorités cantonales compétentes communiquent à l’Office fédéral de l’environnement (OFEV)[^87], jusqu’au 31 janvier de l’année suivante, le nombre de poissons immergés dans le courant d’une année civile, réparti selon les espèces et les classes d’âge.
 
-<sup>2</sup> Les pêcheurs professionnels ont l’obligation d’inscrire leurs captures par espèce (poids total des poissons non écaillés et non vidés) le jour même dans le formulaire prévu à cet effet, qu’ils remettront au garde-pêche compétent au plus tard le cinquième jour du mois suivant. Les gardes-pêche inscrivent chaque trimestre les résultats des captures des pêcheurs professionnels soumis à leur surveillance dans le formulaire prévu à cet effet, qu’ils transmettent ensuite aux autorités cantonales au plus tard le dixième jour du mois qui suit la fin du trimestre. L’autorité envoie à son tour la statistique trimestrielle des captures à l’OFEV au plus tard le quinzième jour qui suit la fin du trimestre.[^79]
+<sup>2</sup> Les pêcheurs professionnels ont l’obligation d’inscrire leurs captures par espèce (poids total des poissons non écaillés et non vidés) le jour même dans le formulaire prévu à cet effet, qu’ils remettront au garde-pêche compétent au plus tard le cinquième jour du mois suivant. Les gardes-pêche inscrivent chaque trimestre les résultats des captures des pêcheurs professionnels soumis à leur surveillance dans le formulaire prévu à cet effet, qu’ils transmettent ensuite aux autorités cantonales au plus tard le dixième jour du mois qui suit la fin du trimestre. L’autorité envoie à son tour la statistique trimestrielle des captures à l’OFEV au plus tard le quinzième jour qui suit la fin du trimestre.[^88]
 
 <sup>3</sup> Les pêcheurs sportifs tiennent une statistique des captures conformément aux prescriptions de l’autorité cantonale compétente. Celle-ci en transmet une récapitulation jusqu’au 31 janvier à l’OFEV.
 
@@ -539,7 +526,7 @@ Les personnes en train de pêcher depuis une embarcation ou depuis la rive du la
 
 Les filets de fond d’une hauteur maximale de 2 m ayant une ouverture de maille de 42 mm et un nombre de mailles de 28 (voir l’annexe) et qui ont été plombés avant le 26 juin 1996 peuvent continuer à être utilisés.
 
-###### Art. 33a[^80]
+###### Art. 33a[^89]
 
 ###### Art. 34 Entrée en vigueur
 
@@ -594,77 +581,86 @@ Annexe
 [^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
 [^5]: Introduit par le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
 [^6]: Introduit par le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
-[^7]: Introduit par le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
-[^8]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 711).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^11]: Introduit par le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^8]: Introduit par le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 711).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
 [^12]: Introduit par le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^13]: Introduit par le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
-[^14]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3581).
+[^13]: Introduit par le ch. I de l’O du DETEC du 30 nov. 2020 (RO 2020 6343). Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^14]: Introduit par le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
 [^15]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3581).
 [^16]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3581).
-[^17]: Abrogé par le ch. I de l’O du DETEC du 28 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5507).
-[^18]: Nouvelle expression selon le ch. I de l’O du DETEC du 8 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 711). Il a été tenu compte de cette mod. dans tout le texte.
-[^19]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6403).
-[^20]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
-[^21]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 711).
-[^22]: Introduit par le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3581).
+[^18]: Abrogé par le ch. I de l’O du DETEC du 28 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5507).
+[^19]: Nouvelle expression selon le ch. I de l’O du DETEC du 8 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 711). Il a été tenu compte de cette mod. dans tout le texte.
+[^20]: Introduit par le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6403).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
 [^23]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 711).
-[^24]: Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6859).
-[^25]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4707).
-[^26]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2675).
-[^27]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^28]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^29]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7621).
-[^30]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4707).
-[^31]: Introduit par le ch. I de l’O du DETEC du 30 août 1999 (RO 1999 2221). Abrogé par le ch. I de l’O du DETEC du 30 août 2002, avec effet au 1er sept. 2002 (RO 2002 3952).
-[^32]: Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6859).
-[^33]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^34]: Nouvelle teneur selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5377).
-[^35]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^36]: Nouvelle teneur selon le ch. I de l’O du DETEC du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 741).
-[^37]: Nouvelle teneur selon le ch. I de l’O du DETEC du 25 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4271).
-[^38]: Introduit par le ch. I de l’O du DETEC du 30 août 1999 (RO 1999 2221). Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^39]: Nouvelle teneur selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5377).
-[^40]: Nouvelle teneur selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5377).
-[^41]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^42]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^43]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^44]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^45]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^46]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^47]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^48]: Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1217).
+[^24]: Introduit par le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
+[^25]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 711).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^27]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4707).
+[^28]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2675).
+[^29]: Abrogés par le ch. I de l’O du DETEC du 27 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 757).
+[^30]: Introduit par le ch. I de l’O du DETEC du 30 août 1999 (RO 1999 2221). Abrogé par le ch. I de l’O du DETEC du 30 août 2002, avec effet au 1er sept. 2002 (RO 2002 3952).
+[^31]: Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6859).
+[^32]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^33]: Nouvelle teneur selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5377).
+[^34]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
+[^35]: Nouvelle teneur selon le ch. I de l’O du DETEC du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 741).
+[^36]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^37]: Introduit par le ch. I de l’O du DETEC du 30 août 1999 (RO 1999 2221). Abrogé par le ch. I de l’O du DETEC du 27 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 757).
+[^38]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^39]: Abrogé par le ch. I de l’O du DETEC du 27 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 757).
+[^40]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^41]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^42]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^43]: Nouvelle teneur selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5377).
+[^44]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
+[^45]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^46]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^47]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
+[^48]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
 [^49]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^50]: Introduit par le ch. I de l’O du DETEC du 1er déc. 2009 (RO 2009 6859). Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
-[^51]: Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le 1er juin 2015; dans la mesure où cette règle concerne la pose de filets sur le littoral, cette disp. est applicable jusqu’au 31 déc. 2015 (RO 2015 1217).
-[^52]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6343).
-[^53]: Introduit par le ch. I de l’O du DETEC du 1er déc. 2009 (RO 2009 6859). Abrogé par le ch. I de l’O du DETEC du 30 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6343).
-[^54]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4707).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 30 août 1999, en vigueur depuis le 15 sept. 1999 (RO 1999 2221).
-[^56]: Nouvelle teneur selon le ch. I de l’O du DETEC du 25 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4271).
-[^57]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3581).
-[^58]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3581).
-[^59]: Abrogé par le ch. I de l’O du 14 déc. 2012, avec effet au 1er fév. 2013 (RO 2013 53).
-[^60]: Abrogés par le ch. I de l’O du DETEC du 28 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5507).
-[^61]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6403).
-[^62]: Nouvelle teneur de la phrase selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5377).
-[^63]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 53).
-[^65]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^66]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^67]: Nouvelle teneur selon le ch. I de l’O du DETEC du 25 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4271).
-[^68]: Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1217).
-[^69]: Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6859).
-[^70]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^71]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^72]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6403).
-[^73]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4707).
-[^74]: Introduit par le ch. I de l’O du DETEC du 17 avr. 2015 (RO 2015 1217). Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
-[^75]: Introduit par le ch. I de l’O du DETEC du 25 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4271).
-[^76]: Introduit par le ch. I de l’O du 30 août 1999, en vigueur depuis le 15 sept. 1999 (RO 1999 2221).
-[^77]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 et depuis le 1er janv. 2003 pour l’al. 2 (RO 2001 3581).
-[^78]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^79]: Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6859).
-[^80]: Introduit par le ch. I de l’O du 30 août 1999 (RO 1999 2221). Abrogé par le ch. I de l’O du DETEC du 21 fév. 2017, avec effet au 15 mars 2017 (RO 2017 693).
+[^50]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^51]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
+[^52]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
+[^53]: Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1217).
+[^54]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^55]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
+[^56]: Introduit par le ch. I de l’O du DETEC du 1er déc. 2009 (RO 2009 6859). Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6343).
+[^57]: Abrogé par le ch. I de l’O du DETEC du 27 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 757).
+[^58]: Abrogé par le ch. I de l’O du DETEC du 30 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6343).
+[^59]: Introduit par le ch. I de l’O du DETEC du 1er déc. 2009 (RO 2009 6859). Abrogé par le ch. I de l’O du DETEC du 30 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6343).
+[^60]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4707).
+[^61]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 30 août 1999, en vigueur depuis le 15 sept. 1999 (RO 1999 2221).
+[^63]: Nouvelle teneur selon le ch. I de l’O du DETEC du 25 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4271).
+[^64]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3581).
+[^65]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3581).
+[^66]: Abrogé par le ch. I de l’O du 14 déc. 2012, avec effet au 1er fév. 2013 (RO 2013 53).
+[^67]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^68]: Abrogés par le ch. I de l’O du DETEC du 28 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5507).
+[^69]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^70]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^71]: Nouvelle teneur de la phrase selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5377).
+[^72]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 53).
+[^74]: Nouvelle teneur selon le ch. I de l’O du DETEC du 27 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 757).
+[^75]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
+[^76]: Nouvelle teneur selon le ch. I de l’O du DETEC du 25 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4271).
+[^77]: Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1217).
+[^78]: Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6859).
+[^79]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
+[^80]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 fév. 2017, en vigueur depuis le 15 mars 2017 (RO 2017 693).
+[^81]: Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6403).
+[^82]: Nouvelle teneur selon le ch. I de l’O du DETEC du 26 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4707).
+[^83]: Introduit par le ch. I de l’O du DETEC du 17 avr. 2015 (RO 2015 1217). Abrogé par le ch. I de l’O du DETEC du 27 nov. 2023, avec effet au 1er janv. 2024 (RO 2023 757).
+[^84]: Introduit par le ch. I de l’O du DETEC du 25 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4271).
+[^85]: Introduit par le ch. I de l’O du 30 août 1999, en vigueur depuis le 15 sept. 1999 (RO 1999 2221).
+[^86]: Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le 1er janv. 2002 et depuis le 1er janv. 2003 pour l’al. 2 (RO 2001 3581).
+[^87]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^88]: Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6859).
+[^89]: Introduit par le ch. I de l’O du 30 août 1999 (RO 1999 2221). Abrogé par le ch. I de l’O du DETEC du 21 fév. 2017, avec effet au 15 mars 2017 (RO 2017 693).
