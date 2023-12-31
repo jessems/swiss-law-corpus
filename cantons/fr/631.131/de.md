@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/7663/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/7912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung FIND über den Bezug der Steuerforderungen
 
-vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2023)
+vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2024)
 
 Die Finanzdirektion
 
@@ -35,11 +35,11 @@ Verordnet:
 
 ###### Art. 1 Verzugszins
 
-<sup>1</sup> Der Zinssatz des Verzugszinses beträgt 3,0 %.
+<sup>1</sup> Der Zinssatz des Verzugszinses beträgt 3,75 %.
 
 ###### Art. 2 Vergütungszins auf den Akontozahlungen
 
-<sup>1</sup> Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten Akontozahlungen gutgeschrieben wird, beträgt 0 %.
+<sup>1</sup> Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten Akontozahlungen gutgeschrieben wird, beträgt 0,25 %.
 
 <sup>2</sup> Für die Akontozahlungen werden die Zinssätze ab den Daten der mittleren Verfalltage angewandt.
 
@@ -47,7 +47,7 @@ Verordnet:
 
 ###### Art. 3 Vergütungszins für zu viel bezahlte Beträge
 
-<sup>1</sup> Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge gutgeschrieben wird, beträgt 3,0 %.
+<sup>1</sup> Der Zinssatz des Vergütungszinses, der für zu viel bezahlte Beträge gutgeschrieben wird, beträgt 3,75 %.
 
 ###### Art. 4 …
 
@@ -87,6 +87,9 @@ Verordnet:
 | 06.12.2022 | Ingress | geändert | 01.01.2023 | 2022_127 |
 | 06.12.2022 | Art. 4 | aufgehoben | 01.01.2023 | 2022_127 |
 | 06.12.2022 | Art. 6 Abs. 4 | geändert | 01.01.2023 | 2022_127 |
+| 19.12.2023 | Art. 1 Abs. 1 | geändert | 01.01.2024 | 2023_127 |
+| 19.12.2023 | Art. 2 Abs. 1 | geändert | 01.01.2024 | 2023_127 |
+| 19.12.2023 | Art. 3 Abs. 1 | geändert | 01.01.2024 | 2023_127 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -94,9 +97,12 @@ Verordnet:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.11.2014 | 01.01.2015 | 2014_082 |
 | Ingress | geändert | 06.12.2022 | 01.01.2023 | 2022_127 |
+| Art. 1 Abs. 1 | geändert | 19.12.2023 | 01.01.2024 | 2023_127 |
 | Art. 2 | geändert | 14.12.2016 | 01.01.2017 | 2016_168 |
 | Art. 2 | geändert | 15.12.2017 | 01.01.2018 | 2017_115 |
 | Art. 2 Abs. 1 | geändert | 12.12.2018 | 01.01.2019 | 2018_120 |
+| Art. 2 Abs. 1 | geändert | 19.12.2023 | 01.01.2024 | 2023_127 |
+| Art. 3 Abs. 1 | geändert | 19.12.2023 | 01.01.2024 | 2023_127 |
 | Art. 4 | aufgehoben | 06.12.2022 | 01.01.2023 | 2022_127 |
 | Art. 4 Abs. 1 | geändert | 20.10.2021 | 01.01.2022 | 2021_130 |
 | Art. 6 Abs. 4 | geändert | 06.12.2022 | 01.01.2023 | 2022_127 |
