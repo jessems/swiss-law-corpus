@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/348"
 title: "Ordonnance du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites (Ordonnance sur la sécurité des installations de transport par conduites, OSITC)"
 short: "OSITC"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-348-20230701-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-348-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>concernant les prescriptions de sécurité pour <br>les installat
 
 (Ordonnance sur la sécurité des installations de transport <br>par conduites, OSITC)
 
-du 4 juin 2021 (État le 1<sup>er</sup> juillet 2023)
+du 4 juin 2021 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -29,7 +29,7 @@ arrête:
 
 <sup>1</sup> La présente ordonnance s’applique à l’élaboration des projets touchant les installations de transport par conduites soumises à la LITC ainsi qu’à la construction, à l’exploitation et à l’entretien de celles-ci.
 
-<sup>2</sup> Pour les gazoducs dont la pression de service maximale ne dépasse pas 5 bars, seuls s’appliquent les art. 2 et 3, al. 1 et 2, et l’annexe 1.
+<sup>2</sup> Pour les gazoducs dont la pression de service maximale ne dépasse pas 5 bar, seuls s’appliquent les art. 2, 3, al. 1 et 2, et 39*a*ainsi que l’annexe 1.[^3]
 
 ###### Art. 2 Définitions
 
@@ -73,7 +73,7 @@ arrête:
 
 ###### Art. 6 Règlement d’exploitation
 
-L’exploitant d’une installation de transport par conduites (exploitant) est tenu de régler les modalités nécessaires à la sécurité de l’installation et de son exploitation dans un règlement d’exploitation conformément à l’art. 26 de l’ordonnance du 26 juin 2019 sur les installations de transport par conduites (OITC)[^3].
+L’exploitant d’une installation de transport par conduites (exploitant) est tenu de régler les modalités nécessaires à la sécurité de l’installation et de son exploitation dans un règlement d’exploitation conformément à l’art. 26 de l’ordonnance du 26 juin 2019 sur les installations de transport par conduites (OITC)[^4].
 
 # Section 2 Tracé
 
@@ -81,7 +81,7 @@ L’exploitant d’une installation de transport par conduites (exploitant) est 
 
 <sup>1</sup> Les conduites ne doivent pas traverser de zones à bâtir.
 
-<sup>2</sup> Font exception les conduites destinées à approvisionner ces zones; la pression de service maximale admissible ne doit pas excéder 25 bars.
+<sup>2</sup> Font exception les conduites destinées à approvisionner ces zones; la pression de service maximale admissible ne doit pas excéder 25 bar.
 
 ###### Art. 8 Tracé de la conduite
 
@@ -116,13 +116,13 @@ Une distance d’au moins 2 m doit séparer l’installation de transport par co
 
 <sup>1</sup>
 
-Pour les gazoducs dont la pression de service est supérieure à 25 bars et les oléoducs, les distances de sécurité à respecter sont les suivantes:
+Pour les gazoducs dont la pression de service est supérieure à 25 bar et les oléoducs, les distances de sécurité à respecter sont les suivantes:
 
 - a. par rapport aux bâtiments non occupés par des personnes: 2 m;
 - b. par rapport aux bâtiments occupés par des personnes: 10 m;
 - c. par rapport aux lieux très fréquentés: 10 m.
 
-<sup>2</sup> Pour les gazoducs dont la pression de service ne dépasse pas 25 bars, la distance de sécurité à respecter par rapport aux bâtiments occupés par des personnes doit être de 5 m au moins.
+<sup>2</sup> Pour les gazoducs dont la pression de service ne dépasse pas 25 bar, la distance de sécurité à respecter par rapport aux bâtiments occupés par des personnes doit être de 5 m au moins.
 
 ###### Art. 13 Distances de sécurité par rapport aux routes
 
@@ -173,7 +173,7 @@ Le périmètre de protection des installations annexes est le même que celui qu
 
 <sup>1</sup> Les installations à haute tension ne doivent pas se situer dans le périmètre de protection d’une installation annexe.
 
-<sup>2</sup> Pour les installations de transport par conduites situées dans un rayon de 30 m autour d’une installation à haute tension, il convient de démontrer qu’en cas de court-circuit à la terre l’installation de transport par conduites ne subira aucune influence inadmissible. Les tensions induites doivent être réduites aux valeurs prescrites par l’ordonnance du 30 mars 1994 sur le courant fort[^4].
+<sup>2</sup> Pour les installations de transport par conduites situées dans un rayon de 30 m autour d’une installation à haute tension, il convient de démontrer qu’en cas de court-circuit à la terre l’installation de transport par conduites ne subira aucune influence inadmissible. Les tensions induites doivent être réduites aux valeurs prescrites par l’ordonnance du 30 mars 1994 sur le courant fort[^5].
 
 # Section 4 Conduites
 
@@ -314,7 +314,7 @@ Dans les cas suivants, des vannes doivent être prévues et placées comme suit:
 
 <sup>2</sup> Si nécessaire, des tuyauteries de ventilation peuvent être installées. Elles doivent être utilisées uniquement pour le rinçage et l’inertisation d’une conduite hors pression.
 
-# Section 7 Surveillance
+# Section 7 Surveillance et protection contre les cybermenaces[^6]
 
 ###### Art. 35 Poste de commande
 
@@ -352,6 +352,14 @@ Dans les cas suivants, des vannes doivent être prévues et placées comme suit:
 
 <sup>3</sup> Ils sont protégés des influences perturbatrices extérieures de telle sorte que la sécurité d’exploitation et la commande des installations ne soient pas entravées.
 
+###### Art. 39a[^7] Protection contre les cybermenaces
+
+<sup>1</sup> Les exploitants prennent des mesures pour protéger de manière adéquate leurs installations de transport par conduites contre les cybermenaces.
+
+<sup>2</sup> Ils élaborent conjointement des directives en matière de cybersécurité. À cet effet, ils consultent l’OFEN, les cantons et les milieux intéressés.
+
+<sup>3</sup> Ils publient les directives sur un site Internet librement accessible. Les directives peuvent être consultées gratuitement.
+
 # Section 8 Construction
 
 ###### Art. 40 Remblayage de la conduite
@@ -370,7 +378,7 @@ Dans les cas suivants, des vannes doivent être prévues et placées comme suit:
 
 <sup>2</sup> La conduite doit être protégée contre la poussée ascensionnelle.
 
-<sup>3</sup> La conduite doit être accessible pour les travaux de maintenance (art. 7, al. 3, OITC[^5]).
+<sup>3</sup> La conduite doit être accessible pour les travaux de maintenance (art. 7, al. 3, OITC[^8]).
 
 <sup>4</sup> Les tronçons qui ne peuvent être protégés cathodiquement doivent être posés de manière à permettre un contrôle des dégâts liés à la corrosion.
 
@@ -384,9 +392,13 @@ Dans les cas suivants, des vannes doivent être prévues et placées comme suit:
 
 <sup>4</sup> Les balises doivent être orange.
 
-###### Art. 43 Mesure de l’installation de transport par conduites
+###### Art. 43[^9] Mesure de l’installation de transport par conduites
 
-La position de l’installation de transport par conduites doit être mesurée en coordonnées nationales par des spécialistes en mensuration, inscrite au registre foncier et enregistrée au sein des données de la mensuration officielle.
+La position de l’installation de transport par conduites doit être mesurée par des spécialistes en mensuration qualifiés avant la mise en service. L’OFEN prescrit le modèle de données.
+
+###### Art. 43a[^10] Mention au registre foncier
+
+Les installations de transport par conduites doivent faire l’objet d’une mention au registre foncier.
 
 ###### Art. 44 Cadastre des restrictions de droit public à la propriété foncière
 
@@ -397,6 +409,8 @@ Les périmètres de protection des conduites et des installations annexes visés
 <sup>1</sup> Les exploitants documentent leurs installations de transport par conduites sous forme de géodonnées, qu’ils transmettent à l’OFEN.
 
 <sup>2</sup> L’OFEN établit une vue d’ensemble; celle-ci est accessible au public.
+
+<sup>3</sup> L’enregistrement dans la mensuration officielle des données de certains éléments d’installations de transport par conduites reste réservé.[^11]
 
 ###### Art. 46 Procédés de construction et méthodes de contrôle
 
@@ -426,7 +440,7 @@ Les périmètres de protection des conduites et des installations annexes visés
 
 ###### Art. 49 Contrôle du tracé et des installations annexes
 
-<sup>1</sup> Le tracé et les environs des installations annexes,(accès inclus, les mesures de protection architectoniques et les balises sont contrôlés au moins toutes les deux semaines de manière appropriée.
+<sup>1</sup> Le tracé et les environs des installations annexes, accès inclus, les mesures de protection architectoniques et les balises sont contrôlés au moins toutes les deux semaines de manière appropriée.
 
 <sup>2</sup> Les éléments mécaniques et électriques des installations annexes sont contrôlés au moins tous les mois.
 
@@ -460,7 +474,7 @@ Les périmètres de protection des conduites et des installations annexes visés
 
 ###### Art. 53 Dangers naturels gravitationnels
 
-<sup>1</sup> La documentation visée à l’art. 10, let. g, OITC[^6] doit être mise à jour régulièrement et de manière adaptée à la situation.
+<sup>1</sup> La documentation visée à l’art. 10, let. g, OITC[^12] doit être mise à jour régulièrement et de manière adaptée à la situation.
 
 <sup>2</sup> Les mesures sont déterminées avec l’IFP.
 
@@ -474,7 +488,7 @@ Les périmètres de protection des conduites et des installations annexes visés
 
 ###### Art. 55 Modifications et travaux de maintenance concernant la conduite
 
-<sup>1</sup> Les modifications et les travaux de maintenance concernant l’installation de transport par conduites (art. 7, al. 1 et 3, OITC[^7]) doivent satisfaire aux mêmes exigences techniques que sa construction.
+<sup>1</sup> Les modifications et les travaux de maintenance concernant l’installation de transport par conduites (art. 7, al. 1 et 3, OITC[^13]) doivent satisfaire aux mêmes exigences techniques que sa construction.
 
 <sup>2</sup> Les travaux de maintenance ne doivent pas abaisser le degré de sécurité de la conduite.
 
@@ -492,7 +506,7 @@ Les périmètres de protection des conduites et des installations annexes visés
 
 ###### Art. 58 Réaffectation
 
-Les installations de transport par conduites de combustibles ou de carburants gazeux dont la construction ou l’exploitation ne respecte pas en tout ou partie les dispositions concernant les installations dont la pression de service dépasse 5 bars ne peuvent pas être réaffectées, c’est-à-dire exploitées à une pression excédant 5 bars.
+Les installations de transport par conduites de combustibles ou de carburants gazeux dont la construction ou l’exploitation ne respecte pas en tout ou partie les dispositions concernant les installations dont la pression de service dépasse 5 bar ne peuvent pas être réaffectées, c’est-à-dire exploitées à une pression excédant 5 bar.
 
 ###### Art. 59 Arrêt de l’exploitation
 
@@ -558,13 +572,13 @@ En vertu de l’art. 45 LITC, est puni quiconque:
 - a. enfreint une prescription de la présente ordonnance ou une règle technique reconnue, créant de ce fait un état propre à mettre en danger la vie ou la santé de personnes, des biens de grande valeur appartenant à des tiers ou des droits importants;
 - b. accomplit un acte non autorisé sur une installation de transport par conduites.
 
-<sup>2</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^8] est applicable. L’OFEN est l’autorité chargée de poursuivre et de juger les infractions.
+<sup>2</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^14] est applicable. L’OFEN est l’autorité chargée de poursuivre et de juger les infractions.
 
 # Section 12 Dispositions finales
 
 ###### Art. 67 Abrogation d’un autre acte
 
-L’ordonnance du 4 avril 2007 sur la sécurité des installations de transport par conduites[^9] est abrogée.
+L’ordonnance du 4 avril 2007 sur la sécurité des installations de transport par conduites[^15] est abrogée.
 
 ###### Art. 68 Modification d’autres actes
 
@@ -595,21 +609,21 @@ Annexe 1
 Sont notamment considérées comme des règles techniques:
 
 - 1.
-  pour les oléoducs et les gazoducs dont la pression de service maximale admissible est supérieure à 5 bars:
-  - 1.1 la directive de l’IFP pour la planification, la construction et l’exploitation d’installations de transport par conduites dont la pression est supérieure à 5 bars, révision 3.0 du 1<sup>er</sup> octobre 2022[^10];
+  pour les oléoducs et les gazoducs dont la pression de service maximale admissible est supérieure à 5 bar:
+  - 1.1 la directive de l’IFP pour la planification, la construction et l’exploitation d’installations de transport par conduites dont la pression est supérieure à 5 bar, révision 3.0 du 1<sup>er</sup> octobre 2022[^16];
 - 2.
   pour toutes les conduites en acier transportant du pétrole ou du gaz:
-  - 2.1 a directive n° 507 de l’Inspection fédérale des installations à courant fort (ESTI)[^11] «Mesures de protection électriques dans les installations de transport par conduites (DeC)», version 0113 de janvier 2013;
+  - 2.1 a directive n° 507 de l’Inspection fédérale des installations à courant fort (ESTI)[^17] «Mesures de protection électriques dans les installations de transport par conduites (DeC)», version 0113 de janvier 2013;
   - 2.2
-    les directives suivantes de la Société suisse de protection contre la corrosion (SGK)[^12]:
+    les directives suivantes de la Société suisse de protection contre la corrosion (SGK)[^18]:
     - 2.2.1 directive C1 pour la planification, l’exécution et l’exploitation de la protection cathodique d’installations de transport par conduites, édition 2015,
     - 2.2.2 directive C2 pour la protection contre la corrosion des installations métalliques enterrées, édition 1993,
     - 2.2.3 directive C3 pour la protection contre la corrosion provoquée par les courants vagabonds d’installations à courant continu, édition 2022,
     - 2.2.4 directive C4, recommandation qui traite de la démarche à adopter et de la répartition des frais lors de la protection contre les courants vagabonds, édition 1987,
     - 2.2.5 directive C5 pour la planification, l’exécution et l’exploitation de la protection contre la corrosion des réservoirs en acier enterrés et des conduites associées, édition 2018;
 - 3.
-  pour les gazoducs dont la pression de service maximale admissible est inférieure ou égale à 5 bars:
-  - 3.1 les directives suivantes de la Société suisse de l’industrie du gaz et des eaux (SSIGE)[^13];
+  pour les gazoducs dont la pression de service maximale admissible est inférieure ou égale à 5 bar:
+  - 3.1 les directives suivantes de la Société suisse de l’industrie du gaz et des eaux (SSIGE)[^19];
     - 3.1.1. G2: Directive sur les conduites, juin 2019,
     - 3.1.2. G7: Directive pour les installations de détente de gaz, septembre 2015,
     - 3.1.3. G11: Directive pour l’odorisation du gaz, avril 2006,
@@ -626,19 +640,25 @@ Annexe 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^14]
+…[^20]
 
 [^1]: RS 746.1
 [^2]: RS 814.01
-[^3]: RS 746.11
-[^4]: RS 734.2
-[^5]: RS 746.11
-[^6]: RS 746.11
-[^7]: RS 746.11
-[^8]: RS 313.0
-[^9]: [RO 2007 1823; 2008 2745 annexe ch. 5; 2019 2205 annexe ch. 1]
-[^10]: La directive peut être commandée gratuitement auprès de l’Inspection fédérale des pipelines, Richtistrasse 15, 8304 Wallisellen, sur Internet sous www.svti.ch > Inspection Fédérale des Pipelines > Prescriptions en vigueur ou par courriel à eri@svti.ch.
-[^11]: La directive peut être commandée gratuitement auprès de l’Inspection fédérale des installations à courant fort ESTI, Luppmenstrasse 1, 8320 Fehraltorf, sur Internet sous www.esti.admin.ch > Directives ESTI ou par courriel à info@esti.admin.ch.
-[^12]: Les directives peuvent être commandées, contre paiement, auprès de la Société suisse de protection contre la corrosion, Technoparkstrasse 1, 8005 Zurich, sur Internet sous www.sgk.ch > Directives > ou par courriel à sgk@sgk.ch.
-[^13]: Les directives peuvent être commandées, contre paiement, auprès de la Société suisse de l’industrie du gaz et des eaux, Grütlistrasse 44, 8002 Zurich, sur Internet sous www.svgw.ch > Réglementation > entrer «gaz» dans la fenêtre de recherche ou par courriel à info@svgw.ch.
-[^14]: Les mod. peuvent être consultées au RO 2021 348.
+[^3]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 768).
+[^4]: RS 746.11
+[^5]: RS 734.2
+[^6]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 768).
+[^7]: Introduit par le ch. I de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 768).
+[^8]: RS 746.11
+[^9]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^10]: Introduit par l’annexe ch. 15 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^11]: Introduit par l’annexe ch. 15 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
+[^12]: RS 746.11
+[^13]: RS 746.11
+[^14]: RS 313.0
+[^15]: [RO 2007 1823; 2008 2745 annexe ch. 5; 2019 2205 annexe ch. 1]
+[^16]: La directive peut être commandée gratuitement auprès de l’Inspection fédérale des pipelines, Richtistrasse 15, 8304 Wallisellen, sur Internet sous www.svti.ch > Inspection Fédérale des Pipelines > Prescriptions en vigueur ou par courriel à eri@svti.ch.
+[^17]: La directive peut être commandée gratuitement auprès de l’Inspection fédérale des installations à courant fort ESTI, Luppmenstrasse 1, 8320 Fehraltorf, sur Internet sous www.esti.admin.ch > Directives ESTI ou par courriel à info@esti.admin.ch.
+[^18]: Les directives peuvent être commandées, contre paiement, auprès de la Société suisse de protection contre la corrosion, Technoparkstrasse 1, 8005 Zurich, sur Internet sous www.sgk.ch > Directives > ou par courriel à sgk@sgk.ch.
+[^19]: Les directives peuvent être commandées, contre paiement, auprès de la Société suisse de l’industrie du gaz et des eaux, Grütlistrasse 44, 8002 Zurich, sur Internet sous www.svgw.ch > Réglementation > entrer «gaz» dans la fenêtre de recherche ou par courriel à info@svgw.ch.
+[^20]: Les mod. peuvent être consultées au RO 2021 348.

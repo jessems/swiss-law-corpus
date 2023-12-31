@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/348"
 title: "Ordinanza del 4 giugno 2021 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (Ordinanza sulla sicurezza degli impianti di trasporto in condotta, OSITC)"
 short: "OSITC"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2021-348-20230701-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2021-348-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle prescrizioni di sicurezza per gli impianti <br>di trasporto i
 
 (Ordinanza sulla sicurezza degli impianti di trasporto in condotta, OSITC)
 
-del 4 giugno 2021 (Stato 1° luglio 2023)
+del 4 giugno 2021 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -29,7 +29,7 @@ ordina:
 
 <sup>1</sup> La presente ordinanza si applica alla progettazione, alla costruzione, all’esercizio e alla manutenzione degli impianti di trasporto in condotta soggetti alla LITC.
 
-<sup>2</sup> Ai gasdotti costruiti per una pressione d’esercizio massima fino a 5 bar si applicano soltanto gli articoli 2 e 3 capoversi 1 e 2 nonché l’allegato 1.
+<sup>2</sup> Ai gasdotti costruiti per una pressione d’esercizio massima fino a 5 bar si applicano soltanto gli articoli 2, 3 capoversi 1 e 2, 39*a* nonché l’allegato 1.[^3]
 
 ###### Art. 2 Definizioni
 
@@ -73,7 +73,7 @@ ordina:
 
 ###### Art. 6 Regolamento d’esercizio
 
-Gli esercenti degli impianti di trasporto in condotta (esercenti) disciplinano in un regolamento d’esercizio i dettagli necessari per garantire la sicurezza dell’impianto di trasporto in condotta e del suo esercizio conformemente all’articolo 26 dell’ordinanza del 26 giugno 2019[^3] sugli impianti di trasporto in condotta (OITC).
+Gli esercenti degli impianti di trasporto in condotta (esercenti) disciplinano in un regolamento d’esercizio i dettagli necessari per garantire la sicurezza dell’impianto di trasporto in condotta e del suo esercizio conformemente all’articolo 26 dell’ordinanza del 26 giugno 2019[^4] sugli impianti di trasporto in condotta (OITC).
 
 # Sezione 2: Tracciato
 
@@ -173,7 +173,7 @@ Il perimetro di protezione previsto per una condotta si applica anche agli impia
 
 <sup>1</sup> Gli impianti ad alta tensione non possono essere situati all’interno del perimetro di protezione di un impianto accessorio.
 
-<sup>2</sup> Per gli impianti di trasporto in condotta situati nel raggio di 30 metri da un impianto ad alta tensione occorre fornire la prova che un’eventuale dispersione a terra non influenzerebbe in maniera inammissibile l’impianto di trasporto in condotta. Le tensioni indotte devono essere ridotte ai valori prescritti nell’ordinanza del 30 marzo 1994[^4] sulla corrente forte.
+<sup>2</sup> Per gli impianti di trasporto in condotta situati nel raggio di 30 metri da un impianto ad alta tensione occorre fornire la prova che un’eventuale dispersione a terra non influenzerebbe in maniera inammissibile l’impianto di trasporto in condotta. Le tensioni indotte devono essere ridotte ai valori prescritti nell’ordinanza del 30 marzo 1994[^5] sulla corrente forte.
 
 # Sezione 4: Condotte
 
@@ -314,7 +314,7 @@ Gli organi di ritegno devono essere installati nei seguenti casi e posizionati c
 
 <sup>2</sup> Se necessario possono essere installati manicotti di aerazione. Questi sono utilizzabili unicamente per il lavaggio e l’inertizzazione di una condotta priva di pressione.
 
-# Sezione 7: Sorveglianza
+# Sezione 7: Sorveglianza e protezione dalle ciberminacce[^6]
 
 ###### Art. 35 Posto di comando
 
@@ -352,6 +352,14 @@ Gli organi di ritegno devono essere installati nei seguenti casi e posizionati c
 
 <sup>3</sup> Essi devono essere schermati contro le interferenze esterne in modo da non compromettere la sicurezza ed il controllo dell’impianto di trasporto in condotta.
 
+###### Art. 39a[^7] Protezione dalle ciberminacce
+
+<sup>1</sup> Gli esercenti adottano misure volte a proteggere adeguatamente dalle ciberminacce i loro impianti di trasporto in condotta.
+
+<sup>2</sup> Elaborano congiuntamente direttive sulla cibersicurezza. A tal fine consultano l’UFE, i Cantoni e le cerchie interessate.
+
+<sup>3</sup> Pubblicano le direttive su un sito Internet liberamente accessibile. Tali direttive possono essere consultate gratuitamente.
+
 # Sezione 8: Costruzione
 
 ###### Art. 40 Messa in opera della condotta
@@ -370,7 +378,7 @@ Gli organi di ritegno devono essere installati nei seguenti casi e posizionati c
 
 <sup>2</sup> La condotta deve essere assicurata contro le spinte ascensionali.
 
-<sup>3</sup> La condotta deve essere accessibile per lavori di manutenzione (art. 7 cpv. 3 OITC[^5]).
+<sup>3</sup> La condotta deve essere accessibile per lavori di manutenzione (art. 7 cpv. 3 OITC[^8]).
 
 <sup>4</sup> Le tratte di condotta alle quali non può essere applicata una protezione catodica devono essere posate in modo tale da consentire un controllo dei danni da corrosione.
 
@@ -384,9 +392,13 @@ Gli organi di ritegno devono essere installati nei seguenti casi e posizionati c
 
 <sup>4</sup> I segnali di demarcazione devono essere realizzati come contrassegni aerei di colore arancione.
 
-###### Art. 43 Rilevamento dell’impianto di trasporto in condotta
+###### Art. 43[^9] Rilevamento dell’impianto di trasporto in condotta
 
-La posizione dell’impianto di trasporto in condotta dev’essere definita con coordinate nazionali da agrimensori qualificati e iscritta nel registro fondiario e nei dati della misurazione ufficiale.
+La posizione dell’impianto di trasporto in condotta deve essere definita da agrimensori qualificati prima della messa in servizio. L’UFE prescrive il modello di dati.
+
+###### Art. 43a[^10] Annotazione nel registro fondiario
+
+Gli impianti di trasporto in condotta devono essere annotati nel registro fondiario.
 
 ###### Art. 44 Catasto delle restrizioni di diritto pubblico della proprietà
 
@@ -397,6 +409,8 @@ I perimetri di protezione delle condotte e degli impianti accessori secondo l’
 <sup>1</sup> Gli esercenti documentano i propri impianti di trasporto in condotta sotto forma di geodati e li trasmettono all’UFE.
 
 <sup>2</sup> L’UFE allestisce una panoramica generale, accessibile al pubblico.
+
+<sup>3</sup> Resta riservato l’inserimento dei dati di singole componenti di impianti di trasporto in condotta nella misurazione ufficiale.[^11]
 
 ###### Art. 46 Tecniche di costruzione e di collaudo
 
@@ -460,7 +474,7 @@ I perimetri di protezione delle condotte e degli impianti accessori secondo l’
 
 ###### Art. 53 Pericoli naturali gravitazionali
 
-<sup>1</sup> La documentazione di cui all’articolo 10 lettera g OITC[^6] deve essere periodicamente aggiornata e adattata alla situazione.
+<sup>1</sup> La documentazione di cui all’articolo 10 lettera g OITC[^12] deve essere periodicamente aggiornata e adattata alla situazione.
 
 <sup>2</sup> Le misure devono essere concordate con l’IFO.
 
@@ -474,7 +488,7 @@ I perimetri di protezione delle condotte e degli impianti accessori secondo l’
 
 ###### Art. 55 Modifiche e lavori di manutenzione alla condotta
 
-<sup>1</sup> Per quanto riguarda le modifiche e i lavori di manutenzione all’impianto di trasporto in condotta (art. 7 cpv. 1 e 3 OITC[^7]) valgono i medesimi requisiti tecnici applicati alla costruzione dell’impianto di trasporto in condotta.
+<sup>1</sup> Per quanto riguarda le modifiche e i lavori di manutenzione all’impianto di trasporto in condotta (art. 7 cpv. 1 e 3 OITC[^13]) valgono i medesimi requisiti tecnici applicati alla costruzione dell’impianto di trasporto in condotta.
 
 <sup>2</sup> I lavori di manutenzione non devono diminuire il grado di sicurezza della condotta.
 
@@ -558,13 +572,13 @@ Secondo l’articolo 45 LITC è punito:
 - a. chiunque violi una prescrizione della presente ordinanza o una regola riconosciuta della tecnica provocando in tal modo una situazione di potenziale pericolo per la vita o la salute delle persone, per cose altrui di notevole valore o per altri beni giuridici rilevanti;
 - b. chiunque manometta illecitamente una condotta.
 
-<sup>2</sup> La legge federale del 22 marzo 1974[^8] sul diritto penale amministrativo è applicabile. Il perseguimento e il giudizio delle infrazioni competono all’UFE.
+<sup>2</sup> La legge federale del 22 marzo 1974[^14] sul diritto penale amministrativo è applicabile. Il perseguimento e il giudizio delle infrazioni competono all’UFE.
 
 # Sezione 12: Disposizioni finali
 
 ###### Art. 67 Abrogazione di un altro atto normativo
 
-L’ordinanza sulla sicurezza degli impianti di trasporto in condotta del 4 aprile 2007[^9] è abrogata.
+L’ordinanza sulla sicurezza degli impianti di trasporto in condotta del 4 aprile 2007[^15] è abrogata.
 
 ###### Art. 68 Modifica di altri atti normativi
 
@@ -596,12 +610,12 @@ Sono considerate regole della tecnica in particolare:
 
 - 1.
   per gli oleodotti e i gasdotti con pressione d’esercizio massima ammessa superiore a 5 bar:
-  - 1.1 la direttiva dell’IFO sulla pianificazione, la costruzione e l’esercizio di impianti di trasporto in condotta con pressioni superiori a 5 bar, revisione 3.0 del 1° ottobre 2022[^10];
+  - 1.1 la direttiva dell’IFO sulla pianificazione, la costruzione e l’esercizio di impianti di trasporto in condotta con pressioni superiori a 5 bar, revisione 3.0 del 1° ottobre 2022[^16];
 - 2.
   per tutte le condotte in acciaio per olio e gas:
-  - 2.1 la direttiva n. 507 dell’ESTI[^11], «Misure di protezione contro i pericoli della corrente elettrica in impianti di trasporto in condotta» (WeR), versione 0113 del gennaio 2013,
+  - 2.1 la direttiva n. 507 dell’ESTI[^17], «Misure di protezione contro i pericoli della corrente elettrica in impianti di trasporto in condotta» (WeR), versione 0113 del gennaio 2013,
   - 2.2
-    le seguenti direttive della Società svizzera per la protezione contro la corrosione[^12]:
+    le seguenti direttive della Società svizzera per la protezione contro la corrosione[^18]:
     - 2.2.1 direttiva C1 sulla progettazione, la realizzazione e l’esercizio dei dispositivi di protezione catodica delle condotte contro la corrosione, edizione 2015,
     - 2.2.2 direttiva C2 sulla protezione dalla corrosione di impianti metallici interrati, edizione 1993,
     - 2.2.3 direttiva C3 sulla protezione dalle correnti vaganti generate dagli impianti a corrente continua, edizione 2022,
@@ -610,7 +624,7 @@ Sono considerate regole della tecnica in particolare:
 - 3.
   per i gasdotti con pressione d’esercizio massima ammessa inferiore o uguale a 5 bar:
   - 3.1
-    le seguenti direttive emanate dalla Società svizzera dell’industria del gas e delle acque[^13]:
+    le seguenti direttive emanate dalla Società svizzera dell’industria del gas e delle acque[^19]:
     - 3.1.1 G2: Condotte, giugno 2019,
     - 3.1.2 G7: Impianti di regolazione di pressione del gas, settembre 2015,
     - 3.1.3 G11: Odorizzazione del gas, aprile 2006,
@@ -627,19 +641,25 @@ Allegato 2
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^14]
+...[^20]
 
 [^1]: RS 746.1
 [^2]: RS 814.01
-[^3]: RS 746.11
-[^4]: RS 734.2
-[^5]: RS 746.11
-[^6]: RS 746.11
-[^7]: RS 746.11
-[^8]: RS 313.0
-[^9]: [RU 2007 1823; 2008 2745 all. n. 5; 2019 2205 all. n. 1]
-[^10]: La direttiva può essere ordinata gratuitamente all’Ispettorato federale degli oleo- e gasdotti, Richtistrasse 15, 8304 Wallisellen, all’indirizzo Internet: www.svti.ch > Ispettorato federale degli oleo- e gasdotti > Regolamenti in vigore oppure all’indirizzo e‑mail eri@svti.ch
-[^11]: La direttiva può essere ordinata gratuitamente all’Ispettorato federale degli impianti a corrente forte, Luppmenstrasse 1, 8320 Fehraltorf, all’indirizzo Internet: www.esti.admin.ch > Documentazione > Direttive ESTI oppure all’indirizzo e-mail info@esti.admin.ch.
-[^12]: Le direttive possono essere ordinate a pagamento alla Società svizzera per la protezione contro la corrosione, Technoparkstrasse 1, 8005 Zurigo, all’indirizzo Internet www.sgk.ch > Directives oppure all’indirizzo e-mail sgk@sgk.ch (disponibili soltanto in tedesco, francese e inglese).
-[^13]: Le direttive possono essere ordinate a pagamento alla Società svizzera dell’industria del gas e delle acque, Grütlistrasse 44, 8002 Zurigo, all’indirizzo Internet: www.svgw > Regolamento/Shop > Direttive gas oppure all’indirizzo e-mail info@svgw.ch
-[^14]: Le mod. possono essere consultate alla RU 2021 348.
+[^3]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 768).
+[^4]: RS 746.11
+[^5]: RS 734.2
+[^6]: Nuovo testo giusta il n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 768).
+[^7]: Introdotto dal n. I dell’O del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 768).
+[^8]: RS 746.11
+[^9]: Nuovo testo giusta l’all. n. 15 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^10]: Introdotto dall’all. n. 15 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^11]: Introdotto dall’all. n. 15 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^12]: RS 746.11
+[^13]: RS 746.11
+[^14]: RS 313.0
+[^15]: [RU 2007 1823; 2008 2745 all. n. 5; 2019 2205 all. n. 1]
+[^16]: La direttiva può essere ordinata gratuitamente all’Ispettorato federale degli oleo- e gasdotti, Richtistrasse 15, 8304 Wallisellen, all’indirizzo Internet: www.svti.ch > Ispettorato federale degli oleo- e gasdotti > Regolamenti in vigore oppure all’indirizzo e‑mail eri@svti.ch
+[^17]: La direttiva può essere ordinata gratuitamente all’Ispettorato federale degli impianti a corrente forte, Luppmenstrasse 1, 8320 Fehraltorf, all’indirizzo Internet: www.esti.admin.ch > Documentazione > Direttive ESTI oppure all’indirizzo e-mail info@esti.admin.ch.
+[^18]: Le direttive possono essere ordinate a pagamento alla Società svizzera per la protezione contro la corrosione, Technoparkstrasse 1, 8005 Zurigo, all’indirizzo Internet www.sgk.ch > Directives oppure all’indirizzo e-mail sgk@sgk.ch (disponibili soltanto in tedesco, francese e inglese).
+[^19]: Le direttive possono essere ordinate a pagamento alla Società svizzera dell’industria del gas e delle acque, Grütlistrasse 44, 8002 Zurigo, all’indirizzo Internet: www.svgw > Regolamento/Shop > Direttive gas oppure all’indirizzo e-mail info@svgw.ch
+[^20]: Le mod. possono essere consultate alla RU 2021 348.
