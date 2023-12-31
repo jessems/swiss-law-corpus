@@ -3,684 +3,408 @@ jurisdiction: "VS"
 number: "170.202"
 title: "Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/185696/de"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.202/versions/3473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19677"
-format: "pdf"
+format: "lexwork"
 ---
 
 170.202
 
-Ausführungsreglement zum Gesetz über die
-Information der Öffentlichkeit, den
-Datenschutz und die Archivierung
+Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung
+
 (ARGIDA)
-vom 16.12.2010 (Stand 01.03.2020)
+
+vom 16.12.2010 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen Artikel 57 der Kantonsverfassung;
-eingesehen Artikel 88 des Gesetzes über die Organisation der Räte und die
-Beziehungen zwischen den Gewalten vom 28. März 1996;
+
+eingesehen Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996;
+
 eingesehen das Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008 (GIDA);
+
 auf Antrag des Präsidiums,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Das vorliegende Reglement bestimmt die Modalitäten der Information der
-Öffentlichkeit, des Zugangs zu allgemeinen und spezifischen Informationen,
-des Zugangs zu amtlichen Dokumenten, der Bearbeitung von Personendaten durch die Behörden und der Archivierung amtlicher Dokumente.
-1
+<sup>1</sup> Das vorliegende Reglement bestimmt die Modalitäten der Information der Öffentlichkeit, des Zugangs zu allgemeinen und spezifischen Informationen, des Zugangs zu amtlichen Dokumenten, der Bearbeitung von Personendaten durch die Behörden und der Archivierung amtlicher Dokumente.
 
-Die Modalitäten des vorliegenden Reglements können mittels Weisungen
-präzisiert werden.
-2
+<sup>2</sup> Die Modalitäten des vorliegenden Reglements können mittels Weisungen präzisiert werden.
 
-Art. 2
+###### Art. 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Unter Vorbehalt besonderer Bestimmungen findet das vorliegende Reglement auf sämtliche in Artikel 3 Absatz 1 GIDA definierten Behörden Anwendung.
 
-Unter Vorbehalt besonderer Bestimmungen findet das vorliegende Reglement auf sämtliche in Artikel 3 Absatz 1 GIDA definierten Behörden Anwendung.
-1
+# 2 Information der Öffentlichkeit
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Allgemeine Orientierung
 
-1
+<sup>1</sup> Die Behörden orientieren allgemein über ihre Tätigkeit und ihre Politik anlässlich von periodischen Treffen mit den Medienvertretern.
 
-170.202
-2 Information der Öffentlichkeit
-Art. 3
+###### Art. 4 Regelmässige Information
 
-Allgemeine Orientierung
+<sup>1</sup> Im Allgemeinen bilden die Entscheide der Behörden, die von öffentlichem Interesse sind, Gegenstand einer regelmässigen Information über angemessene Kanäle, unter Berücksichtigung ihrer jeweiligen Wichtigkeit.
 
-Die Behörden orientieren allgemein über ihre Tätigkeit und ihre Politik anlässlich von periodischen Treffen mit den Medienvertretern.
-1
+###### Art. 5 Punktuelle Information
 
-Art. 4
+<sup>1</sup> Wenn sie es für nötig erachten, informieren die Behörden punktuell im Rahmen einer Medienmitteilung beziehungsweise einer Medienkonferenz oder -orientierung, zu der die Journalisten eingeladen werden.
 
-Regelmässige Information
+# 3 Zugang zu allgemeinen und spezifischen Informationen
 
-Im Allgemeinen bilden die Entscheide der Behörden, die von öffentlichem
-Interesse sind, Gegenstand einer regelmässigen Information über angemessene Kanäle, unter Berücksichtigung ihrer jeweiligen Wichtigkeit.
-1
+###### Art. 6 Gesuch um allgemeine Informationen
 
-Art. 5
+<sup>1</sup> Allgemeine Informationen über die Tätigkeit der Behörden können Gegenstand eines Gesuchs an die zuständige Behörde bilden, das keiner Formvorschrift unterworfen ist.
 
-Punktuelle Information
+<sup>2</sup> Ein informelles Gesuch ist unzulässig, wenn die Behandlung des Gesuchs einen besonderen Aufwand erfordert.
 
-Wenn sie es für nötig erachten, informieren die Behörden punktuell im
-Rahmen einer Medienmitteilung beziehungsweise einer Medienkonferenz
-oder -orientierung, zu der die Journalisten eingeladen werden.
-1
+<sup>3</sup> Ist das informelle Gesuch unzulässig, wird der Gesuchsteller mündlich über die Notwendigkeit eines schriftlichen Gesuchs und die allfälligen Kosten informiert.
 
-3 Zugang zu allgemeinen und spezifischen Informationen
-Art. 6
+###### Art. 7 Gesuch um spezifische Informationen
 
-Gesuch um allgemeine Informationen
+<sup>1</sup> Spezifische Informationen über die Tätigkeit der Behörden bedingen ein schriftliches Gesuch an die zuständige Behörde, genauer gesagt an die für die Informationserteilung zuständige Person.
 
-Allgemeine Informationen über die Tätigkeit der Behörden können Gegenstand eines Gesuchs an die zuständige Behörde bilden, das keiner Formvorschrift unterworfen ist.
-1
+<sup>2</sup> Das Gesuch muss präzise formuliert sein.
 
-Ein informelles Gesuch ist unzulässig, wenn die Behandlung des Gesuchs
-einen besonderen Aufwand erfordert.
-2
+<sup>3</sup> Falls es der Behörde nicht ohne unverhältnismässigen Aufwand möglich ist zu bestimmen, um welche Informationen es sich handelt, kann sie vom Gesuchsteller eine Präzisierung verlangen.
 
-Ist das informelle Gesuch unzulässig, wird der Gesuchsteller mündlich
-über die Notwendigkeit eines schriftlichen Gesuchs und die allfälligen
-Kosten informiert.
-3
+<sup>4</sup> Falls der Gesuchsteller die nötige zusätzliche Präzisierung zur Ermittlung der erforderlichen Informationen nicht innerhalb einer Frist von zehn Tagen unterbreitet, wird das Gesuch hinfällig und gegenstandslos.
 
-Art. 7
+###### Art. 8 Behandlung des Informationsgesuchs
 
-Gesuch um spezifische Informationen
+<sup>1</sup> Die Behörde, an die das Gesuch gerichtet ist, behandelt es selbst innert einer Frist von 10 Arbeitstagen nach dessen Eingang, sofern keine andere Behörde dafür zuständig ist. \*
 
-Spezifische Informationen über die Tätigkeit der Behörden bedingen ein
-schriftliches Gesuch an die zuständige Behörde, genauer gesagt an die für
-die Informationserteilung zuständige Person.
-1
+<sup>2</sup> Falls das Gesuch offensichtlich Informationen betrifft, die im Besitz einer anderen Behörde sind, wird das Gesuch zur Behandlung an diese Behörde weitergeleitet.
 
-2
+<sup>3</sup> Falls das Gesuch Informationen betrifft, die im Besitz mehrerer Behörden sind, einigen sich diese über das Vorgehen zur Behandlung und Prüfung des Gesuchs.
 
-2
+###### Art. 9 Antwort der Behörde
 
-Das Gesuch muss präzise formuliert sein.
+<sup>1</sup> Mündliche Gesuche werden mündlich oder auf elektronischem Weg beantwortet, sofern der Informationsinhalt dies erlaubt.
 
-170.202
-Falls es der Behörde nicht ohne unverhältnismässigen Aufwand möglich
-ist zu bestimmen, um welche Informationen es sich handelt, kann sie vom
-Gesuchsteller eine Präzisierung verlangen.
-3
+<sup>2</sup> Der Zugang zu schriftlich beantragten Informationen erfolgt entweder mittels Einsichtnahme bei der zuständigen Behörde oder mittels Zurverfügungstellung von Kopien.
 
-Falls der Gesuchsteller die nötige zusätzliche Präzisierung zur Ermittlung
-der erforderlichen Informationen nicht innerhalb einer Frist von zehn Tagen
-unterbreitet, wird das Gesuch hinfällig und gegenstandslos.
-4
+<sup>3</sup> Der Zugang auf elektronischem Weg kann gewährt werden, wenn die beantragte Information keine Personendaten enthält oder die Personendaten ausreichend geschützt werden können. \*
 
-Art. 8
+###### Art. 10 Einsichtnahme in Informationen
 
-Behandlung des Informationsgesuchs
+<sup>1</sup> Die Einsichtnahme erfolgt bei der für die Behandlung des Gesuchs zuständigen Behörde.
 
-Die Behörde, an die das Gesuch gerichtet ist, behandelt es selbst innert
-einer Frist von zehn Tagen, sofern keine andere Behörde dafür zuständig
-ist.
-1
+<sup>2</sup> Die Behörde kann sich auf die Anfertigung von Kopien beschränken, insbesondere wenn Informationen anonymisiert werden müssen.
 
-Falls das Gesuch offensichtlich Informationen betrifft, die im Besitz einer
-anderen Behörde sind, wird das Gesuch zur Behandlung an diese Behörde
-weitergeleitet.
-2
+<sup>3</sup> Die Behörde kann die Identität des Gesuchstellers beim Zugang zu ihren Räumlichkeiten kontrollieren.
 
-Falls das Gesuch Informationen betrifft, die im Besitz mehrerer Behörden
-sind, einigen sich diese über das Vorgehen zur Behandlung und Prüfung
-des Gesuchs.
-3
+<sup>4</sup> Die Behörde gewährleistet eine angemessene Sicherheit der Informationen während der Einsichtnahme.
 
-Art. 9
+###### Art. 11 Übermittlung der Informationen
 
-Antwort der Behörde
+<sup>1</sup> Die Behörde übermittelt die Informationen in ihrer ursprünglichen Form. Sie ist nicht dazu verpflichtet, die Informationen übersetzen zu lassen oder auf irgendeine andere Art zu bearbeiten.
 
-Mündliche Gesuche werden mündlich oder auf elektronischem Weg beantwortet, sofern der Informationsinhalt dies erlaubt.
-1
+<sup>2</sup> Falls der Zugang zu den Informationen nur teilweise gewährt werden kann, können die Teile des Dokuments, die Gegenstand einer Einschränkung bilden, abgedeckt oder entfernt werden. Ist dies in einem vernünftigen Rahmen nicht möglich, kann eine Zusammenfassung der Informationen abgegeben werden.
 
-Der Zugang zu schriftlich beantragten Informationen erfolgt entweder mittels Einsichtnahme bei der zuständigen Behörde oder mittels Zurverfügungstellung von Kopien.
-2
+###### Art. 12 Nachweis
 
-Der Zugang auf elektronischem Weg kann gewährt werden, wenn die beantragte Information keine Personendaten enthält oder wenn die Personendaten ausreichend geschützt werden können.
-3
+<sup>1</sup> Die Behörde kann vom Gesuchsteller insbesondere dann einen schriftlichen Nachweis für sein Interesse verlangen, wenn die Erfüllung ihrer sonstigen Aufgaben durch die Behandlung des Gesuchs deutlich beeinträchtigt wird.
 
-Art. 10
+<sup>2</sup> Falls der Nachweis erbracht wird, kann die Behörde die vorgesehene Frist zur Gewährung des Zugangs zur Information angemessen verlängern.
 
-Einsichtnahme in Informationen
+# 4 Zugang zu amtlichen Dokumenten
 
-Die Einsichtnahme erfolgt bei der für die Behandlung des Gesuchs zuständigen Behörde.
-1
+## 4.1 Modalitäten
 
-Die Behörde kann sich auf die Anfertigung von Kopien beschränken, insbesondere wenn Informationen anonymisiert werden müssen.
-2
+###### Art. 13 Umfang der Zugangsberechtigung
 
-Die Behörde kann die Identität des Gesuchstellers beim Zugang zu ihren
-Räumlichkeiten kontrollieren.
-3
+<sup>1</sup> Es können einzig amtliche Dokumente eingesehen werden. Das Dokument liegt in seiner definitiven Fassung vor, wenn es von der Behörde, von der es stammt, unterschrieben wurde oder wenn es von seinem Verfasser definitiv an seinen Empfänger übergeben wurde.
 
-3
+<sup>2</sup> Ein Dokument ist für den persönlichen Gebrauch bestimmt, wenn es zwar die Erfüllung einer öffentlichen Aufgabe betrifft, jedoch ausschliesslich von seinem Verfasser oder von einem eingeschränkten Personenkreis als Hilfsmittel (Notizen, Berichte, Gutachten usw.) verwendet wird.
 
-170.202
-Die Behörde gewährleistet eine angemessene Sicherheit der Informationen während der Einsichtnahme.
-4
+###### Art. 14 Veröffentlichte Dokumente
 
-Art. 11
+<sup>1</sup> Wenn die amtlichen Dokumente auf dem Internet zugänglich oder Gegenstand einer amtlichen Veröffentlichung sind, kann sich die Behörde darauf beschränken, dem Gesuchsteller die notwendigen Zugangsinformationen mitzuteilen.
 
-Übermittlung der Informationen
+###### Art. 15 \* …
 
-Die Behörde übermittelt die Informationen in ihrer ursprünglichen Form.
-Sie ist nicht dazu verpflichtet, die Informationen übersetzen zu lassen oder
-auf irgendeine andere Art zu bearbeiten.
-1
+###### Art. 16 Offenkundig unverhältnismässiger Aufwand
 
-Falls der Zugang zu den Informationen nur teilweise gewährt werden
-kann, können die Teile des Dokuments, die Gegenstand einer Einschränkung bilden, abgedeckt oder entfernt werden. Ist dies in einem vernünftigen
-Rahmen nicht möglich, kann eine Zusammenfassung der Informationen abgegeben werden.
-2
+<sup>1</sup> Ein offenkundig unverhältnismässiger Aufwand liegt vor, wenn die Behörde mit ihren ordentlichen personellen Mitteln und ihrer Infrastruktur nicht in der Lage ist, dem Informationsgesuch zu entsprechen, ohne ihre sonstigen Aufgaben wesentlich zu vernachlässigen.
 
-Art. 12
+###### Art. 17 Archivierte Dokumente
 
-Nachweis
+<sup>1</sup> Die Gesuche um Zugang zu Dokumenten, die sich im Archiv befinden, werden durch das betreffende Archiv behandelt. Betrifft das Gesuch Dokumente, die einer Schutzfrist unterstehen, holt das Archiv vorgängig einen Bescheid der zuständigen Behörde (Autorin des Dokuments) ein. \*
 
-Die Behörde kann vom Gesuchsteller insbesondere dann einen schriftlichen Nachweis für sein Interesse verlangen, wenn die Erfüllung ihrer sonstigen Aufgaben durch die Behandlung des Gesuchs deutlich beeinträchtigt
-wird.
-1
+- a) \* …
+- b) \* …
 
-Falls der Nachweis erbracht wird, kann die Behörde die vorgesehene Frist
-zur Gewährung des Zugangs zur Information angemessen verlängern.
-2
+## 4.2 Ausnahmen von der Unentgeltlichkeit und Gebühren
 
-4 Zugang zu amtlichen Dokumenten
-4.1 Modalitäten
-Art. 13
+###### Art. 18 Geltungsbereich
 
-Umfang der Zugangsberechtigung
+<sup>1</sup> Die Bestimmungen in diesem Abschnitt regeln die Erhebung von Gebühren durch die Kantonsbehörden.
 
-Es können einzig amtliche Dokumente eingesehen werden. Das Dokument liegt in seiner definitiven Fassung vor, wenn es von der Behörde, von
-der es stammt, unterschrieben wurde oder wenn es von seinem Verfasser
-definitiv an seinen Empfänger übergeben wurde.
-1
+<sup>2</sup> Spezielle Gebührenregelungen bleiben vorbehalten.
 
-Ein Dokument ist für den persönlichen Gebrauch bestimmt, wenn es zwar
-die Erfüllung einer öffentlichen Aufgabe betrifft, jedoch ausschliesslich von
-seinem Verfasser oder von einem eingeschränkten Personenkreis als Hilfsmittel (Notizen, Berichte, Gutachten usw.) verwendet wird.
-2
+###### Art. 19 Ausnahmen von der Unentgeltlichkeit a) Information
 
-4
+<sup>1</sup> Wenn Kopien angefertigt werden oder der Zugang zu einem Dokument einen grösseren Aufwand nach sich zieht, informiert die Behörde den Gesuchsteller unverzüglich über eine mögliche Gebührenpflicht.
 
-170.202
-Art. 14
+###### Art. 20 b) Grösserer Aufwand
 
-Veröffentlichte Dokumente
+<sup>1</sup> Ein grösserer Aufwand liegt vor, wenn die Behandlung des Zugangsgesuchs mehr als eine halbe Stunde in Anspruch nimmt.
 
-Wenn die amtlichen Dokumente auf dem Internet zugänglich oder Gegenstand einer amtlichen Veröffentlichung sind, kann sich die Behörde darauf
-beschränken, dem Gesuchsteller die notwendigen Zugangsinformationen
-mitzuteilen.
-1
+###### Art. 21 c) Missbräuchliche Erneuerung eines Gesuchs
 
-Art. 15
+<sup>1</sup> Die Erneuerung eines Gesuchs betreffend ein amtliches Dokument gilt als missbräuchlich, wenn das Dokument dem Gesuchsteller innerhalb der letzten zwölf Monate vor Einreichung des Gesuchs bereits einmal zur Verfügung gestellt worden ist und der Inhalt des Dokuments inzwischen keine Änderungen erfahren hat.
 
-Von einem Informationsgesuch betroffene Dritte
+###### Art. 22 Gebühr a) Druck-, Kopier- und Versandkosten
 
-Wenn der Zugang zu einem amtlichen Dokument einem überwiegenden
-öffentlichen oder privaten Interesse entgegenstehen könnte, werden die
-betroffenen Dritten schriftlich konsultiert.
-1
+<sup>1</sup> Für die Anfertigung von Kopien oder den Druck von amtlichen Dokumenten auf Papier wird eine Gebühr von einem Franken pro Seite erhoben.
 
-Diese können innerhalb von zehn Tagen schriftlich gegen die Bekanntgabe des Dokuments Einsprache erheben.
-2
+<sup>2</sup> Falls die Dokumente nicht vor Ort abgeholt werden, können die effektiven Versandkosten erhoben werden.
 
-Art. 16
+###### Art. 23 b) Angemessene Beteiligung
 
-Offenkundig unverhältnismässiger Aufwand
+<sup>1</sup> Wenn die Behandlung des Zugangsgesuchs einen grösseren Aufwand nach sich zieht, kann über die in Artikel 22 vorgesehene Gebühr hinaus eine angemessene Kostenbeteiligung verlangt werden, die einem Stundentarif von 60 Franken entspricht.
 
-Ein offenkundig unverhältnismässiger Aufwand liegt vor, wenn die Behörde mit ihren ordentlichen personellen Mitteln und ihrer Infrastruktur nicht in
-der Lage ist, dem Informationsgesuch zu entsprechen, ohne ihre sonstigen
-Aufgaben wesentlich zu vernachlässigen.
-1
+###### Art. 24 c) Missbräuchliche Erneuerung eines Gesuchs
 
-Art. 17
+<sup>1</sup> Bei missbräuchlicher Erneuerung eines Gesuchs kann eine Kostenbeteiligung von mindestens 20 Franken pro Leistung verlangt werden.
 
-Archivierte Dokumente
+<sup>2</sup> Wenn die Behandlung des Gesuchs mehr als eine Viertelstunde in Anspruch nimmt, findet zusätzlich der Stundentarif von 60 Franken Anwendung.
 
-Die Gesuche um Zugang zu Dokumenten, die sich im Archiv befinden,
-werden durch das betreffende Archiv behandelt. Betrifft das Gesuch Dokumente, die einer Schutzfrist unterstehen, holt das Archiv vorgängig einen
-Bescheid der zuständigen Behörde (Autorin des Dokuments) ein. *
-1
+# 5 Datenschutz
 
-a) * …
-b) * …
-4.2 Ausnahmen von der Unentgeltlichkeit und Gebühren
-Art. 18
+## 5.1 Modalitäten
 
-Geltungsbereich
+###### Art. 25 Modalitäten
 
-Die Bestimmungen in diesem Abschnitt regeln die Erhebung von Gebühren durch die Kantonsbehörden.
-1
+<sup>1</sup> Jede Person, die vom Verantwortlichen für die Datenbearbeitung Auskunft darüber verlangt, ob Daten über sie bearbeitet werden, muss sich über ihre Identität ausweisen. \*
 
-2
+<sup>2</sup> Das Auskunftsbegehren sowie die Auskunftserteilung können auf elektronischem Weg erfolgen, wenn der Verantwortliche für die Datenbearbeitung dies ausdrücklich vorsieht und angemessene Massnahmen trifft, um: \*
 
-Spezielle Gebührenregelungen bleiben vorbehalten.
+- a) die Identifizierung der betroffenen Person sicherzustellen; und
+- b) die persönlichen Daten der betroffenen Person bei der Auskunftserteilung vor dem Zugriff unberechtigter Dritter zu schützen.
 
-5
+<sup>3</sup> Die Auskünfte umfassen:
 
-170.202
-Art. 19
+- a) die Informationen betreffend den Gesuchsteller, die in den Datenbanken der Behörde verfügbar sind;
+- b) die Rechtsgrundlage und den mit der Datenbearbeitung verfolgten Zweck, die in die Datenbearbeitung involvierten Behörden sowie die regelmässigen Empfänger der Information.
 
-Ausnahmen von der Unentgeltlichkeit
-a) Information
+<sup>4</sup> Im Einvernehmen mit dem Verantwortlichen für die Datenbearbeitung oder auf dessen Vorschlag hin kann die betroffene Person ihre Daten auch an Ort und Stelle einsehen. Die Auskunft kann auch mündlich erteilt werden, wenn die betroffene Person eingewilligt hat und identifiziert worden ist. \*
 
-Wenn Kopien angefertigt werden oder der Zugang zu einem Dokument
-einen grösseren Aufwand nach sich zieht, informiert die Behörde den Gesuchsteller unverzüglich über eine mögliche Gebührenpflicht.
-1
+<sup>5</sup> Die Auskunft wird innert 30 Tagen nach Eingang des Auskunftsbegehrens erteilt. Dies gilt auch für den begründeten Entscheid über die Beschränkung des Auskunftsrechts. Kann die Auskunft nicht innert 30 Tagen erteilt werden, muss der Verantwortliche für die Datenbearbeitung den Gesuchsteller hierüber informieren und ihm die Frist mitteilen, innerhalb der die Auskunft erteilt wird. \*
 
-Art. 20
+<sup>6</sup> Werden Daten von mehreren Verantwortlichen für die Datenbearbeitung gemeinsam verwaltet, kann das Auskunftsrecht bei jedem Verantwortlichen geltend gemacht werden. Ist der Verantwortliche für die Datenbearbeitung zur Auskunftserteilung nicht ermächtigt, leitet er das Begehren an die zuständige Person weiter. \*
 
-b) Grösserer Aufwand
+<sup>7</sup> Betrifft das Auskunftsbegehren Daten, die im Auftrag des Verantwortlichen für die Datenbearbeitung von einem Dritten bearbeitet werden, leitet der Verantwortliche das Begehren an den Dritten zur Erledigung weiter, sofern er nicht selbst in der Lage ist, Auskunft zu erteilen. \*
 
-Ein grösserer Aufwand liegt vor, wenn die Behandlung des Zugangsgesuchs mehr als eine halbe Stunde in Anspruch nimmt.
-1
+<sup>8</sup> Wird Auskunft über Daten von verstorbenen Personen verlangt, ist sie zu erteilen, wenn der Gesuchsteller ein Interesse an der Auskunft nachweist und wenn keine überwiegenden Interessen von Angehörigen der verstorbenen Person oder von Dritten entgegenstehen. Nahe Verwandtschaft sowie Ehe mit der verstorbenen Person begründen ein Interesse.
 
-Art. 21
+###### Art. 26 Bekanntgabe der Daten
 
-c) Missbräuchliche Erneuerung eines Gesuchs
+<sup>1</sup> Der Verantwortliche für die Datenbearbeitung meldet dem Datenempfänger die Aktualität und Zuverlässigkeit der von ihm bekannt gegebenen Daten, sofern diese Informationen nicht aus den Daten selbst oder aus den Umständen hervorgehen. \*
 
-Die Erneuerung eines Gesuchs betreffend ein amtliches Dokument gilt als
-missbräuchlich, wenn das Dokument dem Gesuchsteller innerhalb der letzten zwölf Monate vor Einreichung des Gesuchs bereits einmal zur Verfügung gestellt worden ist und der Inhalt des Dokuments inzwischen keine
-Änderungen erfahren hat.
-1
+## 5.2 Register \*
 
-Art. 22
+###### Art. 27 Ausnahmen von der Pflicht zur Registrierung bestimmter Datenbearbeitungen \*
 
-Gebühr
-a) Druck-, Kopier- und Versandkosten
+<sup>1</sup> Datenbearbeitungen, die ausschliesslich der Erfüllung von Aufgaben der Verwaltung dienen und keine Wirkung nach aussen haben, werden nicht registriert, sofern sie kein Risiko für die Rechte der betroffenen Person darstellen. \*
 
-Für die Anfertigung von Kopien oder den Druck von amtlichen Dokumenten auf Papier wird eine Gebühr von einem Franken pro Seite erhoben.
-1
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-Falls die Dokumente nicht vor Ort abgeholt werden, können die effektiven
-Versandkosten erhoben werden.
-2
+<sup>2</sup> Die Behörden sind nicht verpflichtet, Datenbearbeitungen zu registrieren, die gelegentlich erfolgen oder kein Risiko für die Rechte der betroffenen Person darstellen. \*
 
-Art. 23
+## 5.3 Technische und organisatorische Massnahmen
 
-b) Angemessene Beteiligung
+###### Art. 28 \* …
 
-Wenn die Behandlung des Zugangsgesuchs einen grösseren Aufwand
-nach sich zieht, kann über die in Artikel 22 vorgesehene Gebühr hinaus
-eine angemessene Kostenbeteiligung verlangt werden, die einem Stundentarif von 60 Franken entspricht.
-1
+###### Art. 29 Besondere Massnahmen
 
-Art. 24
+<sup>1</sup> Der Verantwortliche für die Datenbearbeitung trifft die technischen und organisatorischen Massnahmen, die geeignet sind, namentlich folgenden Zielen gerecht zu werden: \*
 
-c) Missbräuchliche Erneuerung eines Gesuchs
+- a) \* die Nutzer für die Risiken für die Freiheiten und die Privatsphäre sensibilisieren;
+- b) \* die Nutzer vor jedem Zugriff auf Daten und Bearbeitungsmittel authentifizieren;
+- c) \* den Zugriff auf die für den Nutzer notwendigen Daten beschränken;
+- d) \* eine Protokollierung zur Aufzeichnung der Zugriffe und Verwaltung der Vorfälle vorsehen;
+- e) \* die Sicherheit der Arbeitsplätze, einschliesslich der mobilen Ausrüstungen, internen Netzwerke, Server und Websites gewährleisten;
+- f) \* regelmässige Sicherungen durchführen und die Kontinuität der Tätigkeit gewährleisten, indem die Wiederherstellung der installierten Systeme im Falle eines Unterbruchs sichergestellt wird;
+- g) \* die Daten auf gesicherte Weise archivieren;
+- h) \* den Zugriff auf die Daten während der Unterhaltsarbeiten beschränken und die korrekte Vernichtung der Daten gewährleisten;
+- i) \* die Einhaltung der Sicherheitsvorschriften durch Subunternehmer überprüfen, gegebenenfalls durch Audits;
+- j) \* die Zuverlässigkeit, Integrität und Authentizität der Daten gewährleisten;
+- k) \* die Daten nach Möglichkeit verschlüsseln oder pseudonymisieren;
+- l) \* die Wirksamkeit der ergriffenen Massnahmen regelmässig überprüfen, analysieren und bewerten.
 
-Bei missbräuchlicher Erneuerung eines Gesuchs kann eine Kostenbeteiligung von mindestens 20 Franken pro Leistung verlangt werden.
-1
+<sup>2</sup> Die Daten sind so zu organisieren, dass die betroffenen Personen ihr Auskunftsrecht und ihr Recht auf Berichtigung wahrnehmen können. \*
 
-Wenn die Behandlung des Gesuchs mehr als eine Viertelstunde in Anspruch nimmt, findet zusätzlich der Stundentarif von 60 Franken Anwendung.
-2
+###### Art. 30 Protokollierung
 
-6
+<sup>1</sup> Der Verantwortliche für die Datenbearbeitung protokolliert die automatisierte Bearbeitung von besonders schützenswerten Personendaten oder Profilingdaten, wenn die präventiven Massnahmen den Datenschutz nicht ausreichend gewährleisten können. Eine Protokollierung hat insbesondere dann zu erfolgen, wenn sonst nicht nachträglich festgestellt werden kann, ob die Daten für diejenigen Zwecke bearbeitet wurden, für die sie erhoben oder bekannt gegeben wurden. Der Beauftragte kann die Protokollierung auch für andere Bearbeitungen empfehlen. \*
 
-170.202
-5 Datenschutz
-5.1 Modalitäten
-Art. 25
+<sup>2</sup> Die Protokolle sind während eines Jahres revisionsgerecht aufzubewahren. Sie sind ausschliesslich den Aufsichtsbehörden zugänglich, denen die Überwachung der Datenschutzvorschriften obliegt, und dürfen nur für diesen Zweck verwendet werden. \*
 
-Modalitäten
+# 5a Aufsichtsbehörde \*
 
-Jede Person, die vom Inhaber einer Datensammlung Auskunft darüber
-verlangt, ob Daten über sie bearbeitet werden, muss dies in der Regel in
-schriftlicher Form beantragen und sich über ihre Identität ausweisen.
-1
+###### Art. 30a \* Zusammensetzung der kantonalen Datenschutz- und Öffentlichkeitskommission
 
-Das Auskunftsbegehren sowie die Auskunftserteilung können auf elektronischem Weg erfolgen, wenn der Inhaber der Datensammlung dies ausdrücklich vorsieht und angemessene Massnahmen trifft, um:
-2
+<sup>1</sup> Die Kommission setzt sich zusammen aus:
 
-a)
-b)
-3
+- a) einem Präsidenten;
+- b) einem Vizepräsidenten;
+- c) 3 weiteren Mitgliedern.
 
-die Identifizierung der betroffenen Person sicherzustellen; und
-die persönlichen Daten der betroffenen Person bei der Auskunftserteilung vor dem Zugriff unberechtigter Dritter zu schützen.
+###### Art. 30b \* Statut und Überprüfungs- und Untersuchungsbefugnis
 
-Die Auskünfte umfassen:
+<sup>1</sup> Die Kommission entscheidet als verwaltungsunabhängige Justizbehörde über alle Fälle betreffend erfolglose Mediationen oder die Nichteinhaltung der im Rahmen einer Mediation erzielten Vereinbarung, mit denen sie befasst wird.
 
-a)
-b)
+<sup>2</sup> Sie verfügt über eine umfassende Überprüfungsbefugnis in tatsächlicher und rechtlicher Hinsicht.
 
-die Informationen betreffend den Gesuchsteller, die in den Datenbanken der Behörde verfügbar sind;
-die Rechtsgrundlage und den mit der Datenbearbeitung verfolgten
-Zweck, die in die Datenbearbeitung involvierten Behörden sowie die
-regelmässigen Empfänger der Information.
+<sup>3</sup> Sie ordnet im Instruktionsverfahren von Amtes wegen alle nötigen Untersuchungsmassnahmen an.
 
-Im Einvernehmen mit dem Inhaber der Datensammlung oder auf dessen
-Vorschlag hin kann die betroffene Person ihre Daten auch an Ort und Stelle
-einsehen. Die Auskunft kann auch mündlich erteilt werden, wenn die betrof fene Person eingewilligt hat und identifiziert worden ist.
-4
+<sup>4</sup> Sie kann einen externen Experten beauftragen.
 
-Die Auskunft oder der begründete Entscheid über die Beschränkung des
-Auskunftsrechts wird innert 30 Tagen nach Eingang des Auskunftsbegehrens erteilt. Kann die Auskunft nicht innert 30 Tagen erteilt werden, muss
-der Inhaber der Datensammlung den Gesuchsteller hierüber informieren
-und ihm die Frist mitteilen, in der die Auskunft erfolgen wird.
-5
+<sup>5</sup> Das Verfahren wird ergänzend im Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) geregelt.
 
-Werden eine oder mehrere Datensammlungen von mehreren Inhabern
-gemeinsam geführt, kann das Auskunftsrecht bei jedem Inhaber geltend
-gemacht werden, sofern nicht einer von ihnen für die Behandlung aller Auskunftsbegehren verantwortlich ist. Wenn der Inhaber der Datensammlung
-zur Auskunftserteilung nicht ermächtigt ist, leitet er das Begehren an den
-Zuständigen weiter.
-6
+# 6 Archivierung
 
-7
+###### Art. 31 Zweck und Geltungsbereich
 
-170.202
-Betrifft das Auskunftsbegehren Daten, die im Auftrag des Inhabers der
-Datensammlung von einem Dritten bearbeitet werden, leitet der Auftraggeber das Begehren an den Dritten zur Erledigung weiter, sofern er nicht
-selbst in der Lage ist, Auskunft zu erteilen.
-7
+<sup>1</sup> Das Staatsarchiv ist die massgebende Instanz für sämtliche Fragen betreffend die Verwaltung der Dokumente und Archivalien der Behörden, unabhängig von deren Art oder Informationsträger.
 
-Wird Auskunft über Daten von verstorbenen Personen verlangt, ist sie zu
-erteilen, wenn der Gesuchsteller ein Interesse an der Auskunft nachweist
-und wenn keine überwiegenden Interessen von Angehörigen der verstorbenen Person oder von Dritten entgegenstehen. Nahe Verwandtschaft sowie
-Ehe mit der verstorbenen Person begründen ein Interesse.
-8
+<sup>2</sup> Es koordiniert die Praktiken in Sachen Verwaltung der Dokumente und Archivalien der Behörden.
 
-Art. 26
+<sup>3</sup> Es erstellt Weisungen für die Verwaltung der Dokumente und Archivalien der Kantonsbehörden, insbesondere in Form einer Wegleitung für die Dokumentenverwaltung, und bietet diesbezügliche Schulungen an.
 
-Bekanntgabe der Daten
+<sup>4</sup> Es verfasst Empfehlungen für die Verwaltung der Dokumente und Archivalien der übrigen Behörden.
 
-Der Inhaber der Datensammlung meldet dem Datenempfänger die Aktualität und Zuverlässigkeit der von ihm bekannt gegebenen Personendaten,
-sofern diese Informationen nicht aus den Daten selbst oder aus den Umständen hervorgehen.
-1
+###### Art. 31a \* Einwohner- und Burgerbehörden
 
-5.2 Anmeldung der Datensammlungen
-Art. 27
+<sup>1</sup> Auf der Grundlage der Empfehlungen des Staatsarchivs organisieren die Einwohner- und Burgerbehörden eine effiziente Dokumentenverwaltung und Archivierung.
 
-Anmeldung
+<sup>2</sup> Die Einwohner- und Burgerbehörden können die Verwaltung und Aufbewahrung ihrer mehr als 50 Jahre alten Archive dem Staatsarchiv in Form eines Depositums übertragen.
 
-Neue Datensammlungen mit besonders schützenswerten Daten sind vor
-Inbetriebnahme beim Datenschutz- und Öffentlichkeitsbeauftragten (nachstehend: Beauftragter) anzumelden. Die Anmeldung enthält folgende Angaben:
-1
+<sup>3</sup> Das Depositum der Gemeindearchive ist Gegenstand eines Depositumvertrages, der über eine Dauer von mindestens 30 Jahre abgeschlossen wird und verlängert werden kann.
 
-a)
-b)
-c)
-d)
+<sup>4</sup> Das Depositum der Gemeindearchive ist für Dokumente auf einem physischen Medium kostenlos. Das Staatsarchiv kann jedoch Gebühren für die Verwaltung elektronischer Daten und Dokumente erheben.
 
-8
+<sup>5</sup> Das Staatsarchiv ist für die Aufbewahrung und Vermittlung der ihm anvertrauten Gemeindearchive zuständig. Die Erschliessung der Archive obliegt weiterhin den Einwohner- und Burgergemeinden, denen das Staatsarchiv Wallis beratend und unterstützend zur Seite steht.
 
-die Rechtsgrundlagen;
-den Zweck der Bearbeitung der gesammelten Daten;
-die zuständigen Behörden und den Inhaber der Datensammlung;
-die vorgesehenen Empfänger.
+# 7 Schlussbestimmungen
 
-170.202
-5.3 Technische und organisatorische Massnahmen
-Art. 28
+###### Art. 32 Aufhebung bisherigen Rechts
 
-Allgemeine Massnahmen
+<sup>1</sup> Das vorliegende Reglement ersetzt:
 
-Die Behörde, die Personendaten bearbeitet oder ein Datenkommunikationsnetz zur Verfügung stellt, sorgt für die Echtheit, die Zuverlässigkeit, die
-Integrität und die Benutzbarkeit der Daten, um einen angemessenen Datenschutz zu gewährleisten. Insbesondere schützt sie die Systeme vor folgenden Risiken:
-1
+- a) das Ausführungsreglement zum Gesetz über den Schutz von Personendaten vom 26. Februar 1986.
+- b) \* …
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 33 Inkrafttreten
 
-zufällige oder unbefugte Vernichtung;
-zufälliger Verlust;
-technische Fehler;
-Fälschung, Diebstahl oder widerrechtliche Verwendung;
-unbefugtes Ändern, Kopieren, Zugreifen oder andere unbefugte Bearbeitungen.
+<sup>1</sup> Das vorliegende Reglement wird im Amtsblatt veröffentlicht, um gleichzeitig mit dem Gesetz in Kraft zu treten.
 
-Die technischen und organisatorischen Massnahmen müssen angemessen sein. Insbesondere tragen sie folgenden Kriterien Rechnung:
-2
+CSW BO/Abl. 51/2010
 
-a)
-b)
-c)
-d)
-3
+# Änderungstabelle - Nach Beschluss
 
-Zweck der Datenbearbeitung;
-Art und Umfang der Datenbearbeitung;
-Einschätzung der möglichen Risiken für die betroffenen Personen;
-gegenwärtiger Stand der Technik.
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 16.12.2010 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 51/2010 |
+| 10.11.2010 | 19.11.2010 | Art. 32 Abs. 1, b) | aufgehoben | BO/Abl. 46/2010 |
+| 16.09.2015 | 01.10.2015 | Art. 17 Abs. 1 | geändert | BO/Abl. 39/2015 |
+| 16.09.2015 | 01.10.2015 | Art. 17 Abs. 1, a) | aufgehoben | BO/Abl. 39/2015 |
+| 16.09.2015 | 01.10.2015 | Art. 17 Abs. 1, b) | aufgehoben | BO/Abl. 39/2015 |
+| 04.03.2020 | 01.03.2020 | Art. 31a | eingefügt | RO/AGS 2020-036 |
+| 29.11.2023 | 01.01.2024 | Art. 8 Abs. 1 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 9 Abs. 3 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 15 | aufgehoben | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 Abs. 1 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 Abs. 2 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 Abs. 4 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 Abs. 5 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 Abs. 6 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 Abs. 7 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 26 Abs. 1 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Titel 5.2 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 | Titel geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 Abs. 1 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 Abs. 1, a) | aufgehoben | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 Abs. 1, b) | aufgehoben | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 Abs. 1, c) | aufgehoben | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 Abs. 1, d) | aufgehoben | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 Abs. 2 | eingefügt | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 28 | aufgehoben | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, a) | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, b) | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, c) | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, d) | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, e) | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, f) | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, g) | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, h) | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, i) | eingefügt | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, j) | eingefügt | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, k) | eingefügt | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 1, l) | eingefügt | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 Abs. 2 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 30 Abs. 1 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 30 Abs. 2 | geändert | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Titel 5a | eingefügt | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 30a | eingefügt | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 30b | eingefügt | RO/AGS 2023-121 |
 
-Diese Massnahmen sind periodisch zu überprüfen.
+# Änderungstabelle - Nach Artikel
 
-Art. 29
-
-Besondere Massnahmen
-
-Der Inhaber der Datensammlung trifft insbesondere bei der automatisierten Bearbeitung von Personendaten die technischen und organisatorischen
-Massnahmen, die geeignet sind, namentlich folgenden Zielen gerecht zu
-werden:
-1
-
-a)
-
-b)
-
-c)
-
-Zugangskontrolle: Unbefugten Personen ist der Zugang zu den Einrichtungen, in denen Personendaten bearbeitet werden, zu verwehren;
-Personendatenträgerkontrolle: Unbefugten Personen ist das Lesen,
-Kopieren, Verändern oder Einführen von Datenträgern zu verunmöglichen;
-Transportkontrolle: Bei der Bekanntgabe von Personendaten sowie
-beim Transport von Datenträgern ist zu verhindern, dass die Daten
-unbefugt gelesen, kopiert, verändert oder gelöscht werden können;
-9
-
-170.202
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-Bekanntgabekontrolle: Datenempfänger, denen Personendaten mittels Einrichtungen zur Datenübertragung bekannt gegeben werden,
-müssen identifizierbar sein;
-Speicherkontrolle: Die unbefugte Eingabe in den Speicher sowie die
-unbefugte Einsichtnahme, Veränderung oder Löschung gespeicherter
-Personendaten sind zu verhindern;
-Benutzerkontrolle: Die Benutzung von automatisierten Datenverarbeitungssystemen mittels Einrichtungen zur Datenübertragung durch unbefugte Personen ist zu verhindern;
-Zugriffskontrolle: Der Zugriff der befugten Personen ist auf diejenigen
-Personendaten zu beschränken, die sie zur Erfüllung ihrer Aufgaben
-benötigen;
-Eingabekontrolle: In automatisierten Systemen muss nachträglich
-überprüft werden können, welche Personendaten zu welcher Zeit und
-von welcher Person eingegeben wurden.
-
-Die Datensammlungen sind so zu gestalten, dass die betroffenen Personen ihr Auskunftsrecht und ihr Recht auf Berichtigung wahrnehmen können.
-2
-
-Art. 30
-
-Protokollierung
-
-Der Inhaber der Datensammlung protokolliert die automatisierte Bearbeitung von besonders schützenswerten Personendaten oder Persönlichkeitsprofilen, wenn die präventiven Massnahmen den Datenschutz nicht
-ausreichend gewährleisten können. Eine Protokollierung hat insbesondere
-dann zu erfolgen, wenn sonst nicht nachträglich festgestellt werden kann,
-ob die Daten für diejenigen Zwecke bearbeitet wurden, für die sie erhoben
-oder bekannt gegeben wurden. Der Beauftragte kann die Protokollierung
-auch für andere Bearbeitungen empfehlen.
-1
-
-Die Protokolle sind während eines Jahres revisionsgerecht aufzubewahren. Sie sind ausschliesslich den Organen oder privaten Personen zugänglich, denen die Überwachung der Datenschutzvorschriften obliegt, und dürfen nur für diesen Zweck verwendet werden.
-2
-
-10
-
-170.202
-6 Archivierung
-Art. 31
-
-Zweck und Geltungsbereich
-
-Das Staatsarchiv ist die massgebende Instanz für sämtliche Fragen
-betreffend die Verwaltung der Dokumente und Archivalien der Behörden,
-unabhängig von deren Art oder Informationsträger.
-1
-
-Es koordiniert die Praktiken in Sachen Verwaltung der Dokumente und Archivalien der Behörden.
-2
-
-Es erstellt Weisungen für die Verwaltung der Dokumente und Archivalien
-der Kantonsbehörden, insbesondere in Form einer Wegleitung für die Dokumentenverwaltung, und bietet diesbezügliche Schulungen an.
-3
-
-Es verfasst Empfehlungen für die Verwaltung der Dokumente und Archivalien der übrigen Behörden.
-4
-
-Art. 31a * Einwohner- und Burgerbehörden
-Auf der Grundlage der Empfehlungen des Staatsarchivs organisieren die
-Einwohner- und Burgerbehörden eine effiziente Dokumentenverwaltung
-und Archivierung.
-1
-
-Die Einwohner- und Burgerbehörden können die Verwaltung und Aufbewahrung ihrer mehr als 50 Jahre alten Archive dem Staatsarchiv in Form eines Depositums übertragen.
-2
-
-Das Depositum der Gemeindearchive ist Gegenstand eines Depositumvertrages, der über eine Dauer von mindestens 30 Jahre abgeschlossen
-wird und verlängert werden kann.
-3
-
-Das Depositum der Gemeindearchive ist für Dokumente auf einem physischen Medium kostenlos. Das Staatsarchiv kann jedoch Gebühren für die
-Verwaltung elektronischer Daten und Dokumente erheben.
-4
-
-Das Staatsarchiv ist für die Aufbewahrung und Vermittlung der ihm anvertrauten Gemeindearchive zuständig. Die Erschliessung der Archive obliegt
-weiterhin den Einwohner- und Burgergemeinden, denen das Staatsarchiv
-Wallis beratend und unterstützend zur Seite steht.
-5
-
-11
-
-170.202
-7 Schlussbestimmungen
-Art. 32
-1
-
-Aufhebung bisherigen Rechts
-
-Das vorliegende Reglement ersetzt:
-
-a)
-
-das Ausführungsreglement zum Gesetz über den Schutz von Personendaten vom 26. Februar 1986.
-b) * …
-Art. 33
-
-Inkrafttreten
-
-Das vorliegende Reglement wird im Amtsblatt veröffentlicht, um gleichzeitig mit dem Gesetz in Kraft zu treten.
-1
-
-12
-
-170.202
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-16.12.2010
-10.11.2010
-16.09.2015
-16.09.2015
-16.09.2015
-04.03.2020
-
-Inkrafttreten
-01.01.2011
-19.11.2010
-01.10.2015
-01.10.2015
-01.10.2015
-01.03.2020
-
-Element
-Erlass
-Art. 32 Abs. 1, b)
-Art. 17 Abs. 1
-Art. 17 Abs. 1, a)
-Art. 17 Abs. 1, b)
-Art. 31a
-
-Änderung
-Erstfassung
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-
-Quelle Publikation
-BO/Abl. 51/2010
-BO/Abl. 46/2010
-BO/Abl. 39/2015
-BO/Abl. 39/2015
-BO/Abl. 39/2015
-RO/AGS 2020-036
-
-13
-
-170.202
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 17 Abs. 1
-Art. 17 Abs. 1, a)
-Art. 17 Abs. 1, b)
-Art. 31a
-Art. 32 Abs. 1, b)
-
-14
-
-Beschluss
-16.12.2010
-16.09.2015
-16.09.2015
-16.09.2015
-04.03.2020
-10.11.2010
-
-Inkrafttreten
-01.01.2011
-01.10.2015
-01.10.2015
-01.10.2015
-01.03.2020
-19.11.2010
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 51/2010
-BO/Abl. 39/2015
-BO/Abl. 39/2015
-BO/Abl. 39/2015
-RO/AGS 2020-036
-BO/Abl. 46/2010
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 16.12.2010 | 01.01.2011 | Erstfassung | BO/Abl. 51/2010 |
+| Art. 8 Abs. 1 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 9 Abs. 3 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 15 | 29.11.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-121 |
+| Art. 17 Abs. 1 | 16.09.2015 | 01.10.2015 | geändert | BO/Abl. 39/2015 |
+| Art. 17 Abs. 1, a) | 16.09.2015 | 01.10.2015 | aufgehoben | BO/Abl. 39/2015 |
+| Art. 17 Abs. 1, b) | 16.09.2015 | 01.10.2015 | aufgehoben | BO/Abl. 39/2015 |
+| Art. 25 Abs. 1 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 25 Abs. 2 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 25 Abs. 4 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 25 Abs. 5 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 25 Abs. 6 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 25 Abs. 7 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 26 Abs. 1 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Titel 5.2 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 27 | 29.11.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-121 |
+| Art. 27 Abs. 1 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 27 Abs. 1, a) | 29.11.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-121 |
+| Art. 27 Abs. 1, b) | 29.11.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-121 |
+| Art. 27 Abs. 1, c) | 29.11.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-121 |
+| Art. 27 Abs. 1, d) | 29.11.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-121 |
+| Art. 27 Abs. 2 | 29.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-121 |
+| Art. 28 | 29.11.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-121 |
+| Art. 29 Abs. 1 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, a) | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, b) | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, c) | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, d) | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, e) | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, f) | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, g) | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, h) | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, i) | 29.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, j) | 29.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, k) | 29.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-121 |
+| Art. 29 Abs. 1, l) | 29.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-121 |
+| Art. 29 Abs. 2 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 30 Abs. 1 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Art. 30 Abs. 2 | 29.11.2023 | 01.01.2024 | geändert | RO/AGS 2023-121 |
+| Titel 5a | 29.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-121 |
+| Art. 30a | 29.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-121 |
+| Art. 30b | 29.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-121 |
+| Art. 31a | 04.03.2020 | 01.03.2020 | eingefügt | RO/AGS 2020-036 |
+| Art. 32 Abs. 1, b) | 10.11.2010 | 19.11.2010 | aufgehoben | BO/Abl. 46/2010 |

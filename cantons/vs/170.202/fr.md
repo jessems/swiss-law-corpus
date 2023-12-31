@@ -3,715 +3,408 @@ jurisdiction: "VS"
 number: "170.202"
 title: "Ausführungsreglement zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/185696/fr"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.202/versions/3473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19677"
-format: "pdf"
+format: "lexwork"
 ---
 
 170.202
 
-Règlement
-d'exécution de la loi sur l'information du
-public, la protection des données et
-l'archivage
+Règlement<br>d'exécution de la loi sur l'information du public, la protection des données et l'archivage
+
 (RELIPDA)
-du 16.12.2010 (état 01.03.2020)
+
+du 16.12.2010 (état 01.01.2024)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 de la Constitution cantonale;
-vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre
-les pouvoirs du 28 mars 1996;
+
+vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
+
 vu la loi du 9 octobre 2008 sur l'information du public, la protection des données et l'archivage du 9 octobre 2008 (LIPDA);
+
 sur proposition de la Présidence,
+
 décide:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-But
+###### Art. 1 But
 
-Le présent règlement détermine les modalités de l'information du public,
-de l'accès aux informations générales et particulières, de l'accès aux documents officiels, du traitement des données personnelles par les autorités et
-de l'archivage des documents officiels.
-1
+<sup>1</sup> Le présent règlement détermine les modalités de l'information du public, de l'accès aux informations générales et particulières, de l'accès aux documents officiels, du traitement des données personnelles par les autorités et de l'archivage des documents officiels.
 
-2
+<sup>2</sup> Des directives peuvent préciser les modalités du présent règlement.
 
-Des directives peuvent préciser les modalités du présent règlement.
+###### Art. 2 Champ d'application
 
-Art. 2
+<sup>1</sup> Sauf dispositions particulières, le présent règlement s'applique à toutes les autorités définies à l'article 3 alinéa 1 de la LIPDA.
 
-Champ d'application
+# 2 Information du public
 
-Sauf dispositions particulières, le présent règlement s'applique à toutes
-les autorités définies à l'article 3 alinéa 1 de la LIPDA.
-1
+###### Art. 3 Orientation générale
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Les autorités donnent une orientation générale sur leur action et leur politique lors de rencontres périodiques avec les représentants des médias.
 
-1
+###### Art. 4 Information régulière
 
-170.202
-2 Information du public
-Art. 3
+<sup>1</sup> En règle générale, les décisions des autorités de nature à intéresser le public font l'objet d'une information régulière par les vecteurs appropriés, compte tenu de son importance.
 
-Orientation générale
+###### Art. 5 Information ponctuelle
 
-Les autorités donnent une orientation générale sur leur action et leur politique lors de rencontres périodiques avec les représentants des médias.
-1
+<sup>1</sup> Lorsqu'elles le jugent nécessaire, les autorités donnent une information ponctuelle par le biais d'une conférence, d'un point ou d'un communiqué de presse auquel les journalistes sont conviés.
 
-Art. 4
+# 3 Accès aux informations générales et particulières
 
-Information régulière
+###### Art. 6 Demande d'informations générales
 
-En règle générale, les décisions des autorités de nature à intéresser le
-public font l'objet d'une information régulière par les vecteurs appropriés,
-compte tenu de son importance.
-1
+<sup>1</sup> Des informations générales sur l'activité des autorités peuvent faire l'objet d'une demande qui n'est soumise à aucune exigence de forme auprès de l'autorité concernée.
 
-Art. 5
+<sup>2</sup> Une demande informelle est irrecevable lorsque le traitement de la demande exige un effort particulier.
 
-Information ponctuelle
+<sup>3</sup> En cas de demande informelle irrecevable, le demandeur est informé oralement de la nécessité de formuler sa demande par écrit et sur les frais éventuels.
 
-Lorsqu'elles le jugent nécessaire, les autorités donnent une information
-ponctuelle par le biais d'une conférence, d'un point ou d'un communiqué de
-presse auquel les journalistes sont conviés.
-1
+###### Art. 7 Demande d'informations particulières
 
-3 Accès aux informations générales et particulières
-Art. 6
+<sup>1</sup> Des informations particulières sur l'activité des autorités nécessitent une demande écrite auprès de l'autorité concernée, plus précisément auprès de la personne désignée à fournir les informations.
 
-Demande d'informations générales
+<sup>2</sup> La demande doit être formulée de manière précise.
 
-Des informations générales sur l'activité des autorités peuvent faire l'objet
-d'une demande qui n'est soumise à aucune exigence de forme auprès de
-l'autorité concernée.
-1
+<sup>3</sup> Au cas où l'autorité ne pourrait pas déterminer sans effort disproportionné de quelle information il s'agit, elle peut demander une précision au demandeur.
 
-Une demande informelle est irrecevable lorsque le traitement de la demande exige un effort particulier.
-2
+<sup>4</sup> Au cas où le demandeur n'apporterait pas la précision complémentaire nécessaire à l'identification de l'information requise dans un délai de dix jours, la demande est annulée et devient sans objet.
 
-En cas de demande informelle irrecevable, le demandeur est informé oralement de la nécessité de formuler sa demande par écrit et sur les frais
-éventuels.
-3
+###### Art. 8 Traitement de la demande d'informations
 
-Art. 7
+<sup>1</sup> L'autorité à qui la demande est adressée la traite elle-même dans un délai de 10 jours ouvrables à compter de la réception de la demande dans la mesure où aucune autre autorité n'est compétente pour le faire. \*
 
-Demande d'informations particulières
+<sup>2</sup> Au cas où la demande concerne manifestement des informations détenues par une autre autorité, la demande lui est transmise pour traitement.
 
-Des informations particulières sur l'activité des autorités nécessitent une
-demande écrite auprès de l'autorité concernée, plus précisément auprès de
-la personne désignée à fournir les informations.
-1
+<sup>3</sup> Si la demande concerne des informations détenues par plusieurs autorités, celles-ci discutent de la manière dont la demande doit être traitée et examinée.
 
-2
+###### Art. 9 Réponse de l'autorité
 
-2
+<sup>1</sup> Des demandes orales reçoivent une réponse orale ou par voie électronique, dans la mesure où le contenu de l'information requise le permet.
 
-La demande doit être formulée de manière précise.
+<sup>2</sup> L'accès à des informations requises sur demande écrite s'effectue par consultation auprès de l'autorité compétente ou par mise à disposition de copies.
 
-170.202
-Au cas où l'autorité ne pourrait pas déterminer sans effort disproportionné
-de quelle information il s'agit, elle peut demander une précision au demandeur.
-3
+<sup>3</sup> Un accès par voie électronique peut être accordé, lorsque l'information requise ne contient pas de données personnelles ou si les données personnelles peuvent être suffisamment protégées. \*
 
-Au cas où le demandeur n'apporterait pas la précision complémentaire
-nécessaire à l'identification de l'information requise dans un délai de dix
-jours, la demande est annulée et devient sans objet.
-4
+###### Art. 10 Consultation des informations
 
-Art. 8
+<sup>1</sup> La consultation s'effectue auprès de l'autorité qui est compétente pour le traitement de la demande.
 
-Traitement de la demande d'informations
+<sup>2</sup> L'autorité peut se limiter à la confection de copies, en particulier lorsque des informations doivent être rendues anonymes.
 
-L'autorité à qui la demande est adressée la traite elle-même dans un délai
-de dix jours dans la mesure où aucune autre autorité n'est compétente
-pour le faire.
-1
+<sup>3</sup> L'autorité peut contrôler l'identité du demandeur lors de l'accès à ses locaux.
 
-Au cas où la demande concerne manifestement des informations détenues par une autre autorité, la demande lui est transmise pour traitement.
-2
+<sup>4</sup> L'autorité assure une sécurité adéquate aux informations pendant la consultation.
 
-Si la demande concerne des informations détenues par plusieurs autorités, celles-ci discutent de la manière dont la demande doit être traitée et
-examinée.
-3
+###### Art. 11 Transmission des informations
 
-Art. 9
+<sup>1</sup> L'autorité transmet les informations dans la forme où elles ont été élaborées. Elle n'est pas tenue de les faire traduire ou de les traiter d'une quelconque autre façon.
 
-Réponse de l'autorité
+<sup>2</sup> Si l'accès à l'information ne peut être accordé que de manière partielle, les parties du document faisant l'objet d'une limitation peuvent être couvertes ou séparées. Si cela n'est pas raisonnablement possible, un résumé de l'information peut être donné.
 
-Des demandes orales reçoivent une réponse orale ou par voie électronique, dans la mesure où le contenu de l'information requise le permet.
-1
+###### Art. 12 Preuve
 
-L'accès à des informations requises sur demande écrite s'effectue par
-consultation auprès de l'autorité compétente ou par mise à disposition de
-copies.
-2
+<sup>1</sup> L'autorité peut notamment demander au bénéficiaire d'apporter la preuve écrite de son intérêt lorsque la demande ne peut être traitée sans que l'accomplissement de ses tâches s'en trouve fortement compromis.
 
-Un accès par voie électronique peut être accordé, lorsque l'information requise ne contient pas de données à caractère personnel ou si les données
-à caractère personnel peuvent être suffisamment protégées.
-3
+<sup>2</sup> Si la preuve est apportée, l'autorité peut prolonger le délai prévu pour accorder l'accès de manière appropriée.
 
-Art. 10
+# 4 Accès aux documents officiels
 
-Consultation des informations
+## 4.1 Modalités
 
-La consultation s'effectue auprès de l'autorité qui est compétente pour le
-traitement de la demande.
-1
+###### Art. 13 Contenu du droit d'accès
 
-L'autorité peut se limiter à la confection de copies, en particulier lorsque
-des informations doivent être rendues anonymes.
-2
+<sup>1</sup> Sont consultables uniquement les documents officiels. Le document a atteint son stade définitif d'élaboration lorsque l'autorité dont il émane l'a signé ou lorsque son auteur l'a définitivement remis à son destinataire.
 
-L'autorité peut contrôler l'identité du demandeur lors de l'accès à ses locaux.
-3
+<sup>2</sup> Un document est destiné à l'usage personnel lorsqu'il concerne l'accomplissement d'une tâche publique mais est utilisé exclusivement par son auteur ou par un cercle restreint de personnes comme moyen auxiliaire (notes, rapports, études, expertises, etc.).
 
-3
+###### Art. 14 Documents publiés
 
-170.202
-L'autorité assure une sécurité adéquate aux informations pendant la
-consultation.
-4
+<sup>1</sup> Lorsque les documents officiels sont accessibles sur l'internet ou qu'ils font l'objet d'une publication officielle, l'autorité peut se limiter à communiquer au demandeur les références nécessaires pour leur consultation.
 
-Art. 11
+###### Art. 15 \* …
 
-Transmission des informations
+###### Art. 16 Travail manifestement disproportionné
 
-L'autorité transmet les informations dans la forme où elles ont été élaborées. Elle n'est pas tenue de les faire traduire ou de les traiter d'une quel conque autre façon.
-1
+<sup>1</sup> Le travail occasionné à l'autorité est réputé manifestement disproportionné lorsque cette autorité n'est pas en mesure, avec le personnel et l'infrastructure dont elle dispose ordinairement, de satisfaire à la demande d'accès sans entraver considérablement l'accomplissement de ses tâches.
 
-Si l'accès à l'information ne peut être accordé que de manière partielle,
-les parties du document faisant l'objet d'une limitation peuvent être couvertes ou séparées. Si cela n'est pas raisonnablement possible, un résumé
-de l'information peut être donné.
-2
+###### Art. 17 Documents archivés
 
-Art. 12
+<sup>1</sup> Les demandes d'accès aux documents versés aux Archives sont traitées par les Archives concernées. Lorsque la demande porte sur des documents soumis à un délai de protection, les Archives requièrent au préalable l'avis de l'autorité compétente, auteur du document. \*
 
-Preuve
+- a) \* …
+- b) \* …
 
-L'autorité peut notamment demander au bénéficiaire d'apporter la preuve
-écrite de son intérêt lorsque la demande ne peut être traitée sans que l'accomplissement de ses tâches s'en trouve fortement compromis.
-1
+## 4.2 Exceptions à la gratuité et émoluments
 
-Si la preuve est apportée, l'autorité peut prolonger le délai prévu pour accorder l'accès de manière appropriée.
-2
+###### Art. 18 Champ d'application
 
-4 Accès aux documents officiels
-4.1 Modalités
-Art. 13
+<sup>1</sup> Les dispositions de cette section règlent la perception d'émoluments par les autorités cantonales.
 
-Contenu du droit d'accès
+<sup>2</sup> Les réglementations spéciales en matière d'émoluments sont réservées.
 
-Sont consultables uniquement les documents officiels. Le document a atteint son stade définitif d'élaboration lorsque l'autorité dont il émane l'a signé ou lorsque son auteur l'a définitivement remis à son destinataire.
-1
+###### Art. 19 Exception à la gratuité a) Information
 
-Un document est destiné à l'usage personnel lorsqu'il concerne l'accomplissement d'une tâche publique mais est utilisé exclusivement par son auteur ou par un cercle restreint de personnes comme moyen auxiliaire
-(notes, rapports, études, expertises, etc.).
-2
+<sup>1</sup> Lorsque des copies sont émises ou que l'accès à un document nécessite un travail d'une certaine importance, l'autorité qui traite la demande informe immédiatement le demandeur qu'un émolument pourra lui être demandé.
 
-4
+###### Art. 20 b) Travail d'une certaine importance
 
-170.202
-Art. 14
+<sup>1</sup> Est considéré comme travail d'une certaine importance le traitement d'une demande d'accès dont la durée excède une demi-heure.
 
-Documents publiés
+###### Art. 21 c) Renouvellement abusif d'une demande
 
-Lorsque les documents officiels sont accessibles sur l'internet ou qu'ils
-font l'objet d'une publication officielle, l'autorité peut se limiter à communiquer au demandeur les références nécessaires pour leur consultation.
-1
+<sup>1</sup> Est considéré comme abusif le renouvellement d'une demande portant sur un document officiel ayant déjà été communiqué au demandeur dans les douze mois précédant la demande, alors que la teneur de ce document n'a pas été modifiée dans l'intervalle.
 
-Art. 15
+###### Art. 22 Emoluments a) Frais d'impression, de copie et d'expédition
 
-Tiers concernés par une demande d'information
+<sup>1</sup> En cas d'émission de copies ou d'impression de documents officiels sur papier, les émoluments d'un franc par page sont perçus.
 
-Lorsque l'accès à un document officiel peut porter atteinte à un intérêt
-prépondérant public ou privé, les tiers concernés sont consultés par écrit.
-1
+<sup>2</sup> Si les documents ne sont pas retirés sur place, les frais effectifs d'expédition peuvent être perçus.
 
-Un délai de dix jours leur est imparti pour s'opposer par écrit à la commu nication du document.
-2
+###### Art. 23 b) Participation équitable
 
-Art. 16
+<sup>1</sup> En sus de l'émolument prévu à l'article 22, lorsque le traitement de la demande d'accès requiert un travail d'une certaine importance, une participation équitable aux frais peut être demandée, correspondant à un tarif horaire de 60 francs.
 
-Travail manifestement disproportionné
+###### Art. 24 c) Renouvellement abusif d'une demande
 
-Le travail occasionné à l'autorité est réputé manifestement disproportionné lorsque cette autorité n'est pas en mesure, avec le personnel et l'infrastructure dont elle dispose ordinairement, de satisfaire à la demande d'accès sans entraver considérablement l'accomplissement de ses tâches.
-1
+<sup>1</sup> En cas de renouvellement abusif d'une demande, une participation de 20 francs minimum par prestation peut être requise.
 
-Art. 17
+<sup>2</sup> Lorsque le traitement de la demande requiert plus d'un quart d'heure de travail, le tarif horaire de 60 francs s'applique en sus.
 
-Documents archivés
+# 5 Protection des données
 
-Les demandes d'accès aux documents versés aux Archives sont traitées
-par les Archives concernées. Lorsque la demande porte sur des documents
-soumis à un délai de protection, les Archives requièrent au préalable l'avis
-de l'autorité compétente, auteur du document. *
-1
+## 5.1 Modalités
 
-a) * …
-b) * …
-4.2 Exceptions à la gratuité et émoluments
-Art. 18
+###### Art. 25 Modalités
 
-Champ d'application
+<sup>1</sup> Toute personne qui demande au responsable du traitement si des données la concernant sont traitées doit justifier de son identité. \*
 
-Les dispositions de cette section règlent la perception d'émoluments par
-les autorités cantonales.
-1
+<sup>2</sup> La demande d'accès et la communication des renseignements demandés peuvent être faites par voie électronique, pour autant que le responsable du traitement le prévoie expressément et qu'il prenne des mesures adéquates afin: \*
 
-2
+- a) d'assurer l'identification de la personne concernée, et
+- b) de protéger les données de la personne concernée de tout accès de tiers non autorisés lors de la communication des renseignements.
 
-Les réglementations spéciales en matière d'émoluments sont réservées.
+<sup>3</sup> Les renseignements contiennent:
 
-5
+- a) les informations concernant le bénéficiaire qui sont disponibles dans les bases de données de l'autorité;
+- b) la base juridique et le but poursuivi par le traitement des données, les autorités impliquées dans le traitement des données ainsi que les destinataires réguliers de l'information.
 
-170.202
-Art. 19
+<sup>4</sup> D'entente avec le responsable du traitement ou sur proposition de celui-ci, la personne concernée peut également consulter ses données sur place. Si elle y a consenti et qu'elle a été identifiée, les renseignements peuvent également lui être fournis oralement. \*
 
-Exception à la gratuité
-a) Information
+<sup>5</sup> Les renseignements sont fournis dans les 30 jours suivant réception de la demande. Il en va de même d'une décision restreignant le droit d'accès; celle-ci doit être motivée. Si les renseignements ne peuvent être donnés dans les 30 jours, le responsable du traitement en avertit le requérant en lui indiquant le délai dans lequel interviendra la réponse. \*
 
-Lorsque des copies sont émises ou que l'accès à un document nécessite
-un travail d'une certaine importance, l'autorité qui traite la demande informe
-immédiatement le demandeur qu'un émolument pourra lui être demandé.
-1
+<sup>6</sup> Si plusieurs responsables du traitement gèrent en commun des données, le droit d'accès peut être exercé auprès de chacun d'eux. Si le responsable du traitement n'est pas autorisé à communiquer le renseignement demandé, il transmet la requête à qui de droit. \*
 
-Art. 20
+<sup>7</sup> Si le traitement des données faisant l'objet d'une demande d'accès est effectué par un tiers pour le compte du responsable du traitement et que ce dernier n'est pas en mesure de fournir le renseignement demandé, il transmet la demande au tiers pour qu'il y donne suite. \*
 
-b) Travail d'une certaine importance
+<sup>8</sup> La consultation des données d'une personne décédée est accordée lorsque le requérant justifie un intérêt à la consultation et qu'aucun intérêt prépondérant de proches de la personne décédée ou de tiers ne s'y oppose. Un intérêt est établi en cas de proche parenté ou de mariage avec la personne décédée.
 
-Est considéré comme travail d'une certaine importance le traitement d'une
-demande d'accès dont la durée excède une demi-heure.
-1
+###### Art. 26 Communication des données
 
-Art. 21
+<sup>1</sup> Le responsable du traitement indique au destinataire l'actualité et la fiabilité des données qu'il communique, dans la mesure où ces informations ne ressortent pas des données elles-mêmes ou des circonstances. \*
 
-c) Renouvellement abusif d'une demande
+## 5.2 Registre \*
 
-Est considéré comme abusif le renouvellement d'une demande portant
-sur un document officiel ayant déjà été communiqué au demandeur dans
-les douze mois précédant la demande, alors que la teneur de ce document
-n'a pas été modifiée dans l'intervalle.
-1
+###### Art. 27 Exception à l’obligation d’enregistrer certains traitements \*
 
-Art. 22
+<sup>1</sup> Ne sont pas enregistrés les traitements qui servent exclusivement à l’accomplissement de tâches de l’administration et ne déploient pas d’effets externes, à la condition qu’ils ne soient pas susceptibles de comporter un risque pour les droits de la personne concernée. \*
 
-Emoluments
-a) Frais d'impression, de copie et d'expédition
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-En cas d'émission de copies ou d'impression de documents officiels sur
-papier, les émoluments d'un franc par page sont perçus.
-1
+<sup>2</sup> Les autorités n’ont pas l’obligation d’enregistrer les traitements occasionnels ou qui ne sont pas susceptibles de comporter un risque pour les droits de la personne concernée. \*
 
-Si les documents ne sont pas retirés sur place, les frais effectifs d'expédition peuvent être perçus.
-2
+## 5.3 Mesures techniques et organisationnelles
 
-Art. 23
+###### Art. 28 \* …
 
-b) Participation équitable
+###### Art. 29 Mesures particulières
 
-En sus de l'émolument prévu à l'article 22, lorsque le traitement de la demande d'accès requiert un travail d'une certaine importance, une participation équitable aux frais peut être demandée, correspondant à un tarif horaire de 60 francs.
-1
+<sup>1</sup> Le responsable du traitement prend des mesures techniques et organisationnelles propres à réaliser notamment les objectifs suivants: \*
 
-Art. 24
+- a) \* sensibiliser les utilisateurs aux risques liés aux libertés et à la sphère privée;
+- b) \* authentifier les utilisateurs avant tout accès aux données et moyens de traitement;
+- c) \* limiter les accès aux seules données nécessaires à l’utilisateur;
+- d) \* prévoir un système de journalisation pour tracer les accès et gérer les incidents;
+- e) \* assurer la sécurité des postes de travail, y compris les équipements mobiles, des réseaux internes, des serveurs et des sites web;
+- f) \* effectuer des sauvegardes régulières et assurer la continuité d’activité en garantissant que les systèmes installés puissent être rétablis en cas d’interruption;
+- g) \* archiver les données de manière sécurisée;
+- h) \* limiter l’accès aux données pendant les opérations de maintenance et s’assurer de la destruction correcte des données;
+- i) \* vérifier le respect de la sécurité par les sous-traitants, cas échéant par des audits;
+- j) \* assurer la fiabilité, l’intégrité et l’authenticité des données;
+- k) \* chiffrer ou pseudonymiser les données lorsque cela est possible;
+- l) \* tester, analyser et évaluer régulièrement l’efficacité des mesures prises.
 
-c) Renouvellement abusif d'une demande
+<sup>2</sup> Les données doivent être organisées de manière à permettre à la personne concernée d'exercer ses droits d'accès et de rectification. \*
 
-En cas de renouvellement abusif d'une demande, une participation de
-20 francs minimum par prestation peut être requise.
-1
+###### Art. 30 Journalisation
 
-Lorsque le traitement de la demande requiert plus d'un quart d'heure de
-travail, le tarif horaire de 60 francs s'applique en sus.
-2
+<sup>1</sup> Le responsable du traitement journalise les traitements automatisés de données sensibles ou de profilage lorsque les mesures préventives ne suffisent pas à garantir la protection des données. Une journalisation est notamment nécessaire, lorsque, sans cette mesure, il ne serait pas possible de vérifier a posteriori que les données ont été traitées conformément aux finalités pour lesquelles elles ont été collectées ou communiquées. Le préposé peut recommander la journalisation pour d'autres traitements. \*
 
-6
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés durant une année et sous une forme répondant aux exigences de la révision. Ils sont accessibles aux seules autorités de surveillance chargées de vérifier l'application des dispositions de protection des données, et ils ne sont utilisés qu'à cette fin. \*
 
-170.202
-5 Protection des données
-5.1 Modalités
-Art. 25
+# 5a Autorité de surveillance \*
 
-Modalités
+###### Art. 30a \* Composition de la commission cantonale de protection des données et de transparence
 
-Toute personne qui demande au maître du fichier si des données la
-concernant sont traitées doit en règle générale le faire par écrit et justifier
-de son identité.
-1
+<sup>1</sup> La commission est composée:
 
-La demande d'accès et la communication des renseignements demandés
-peuvent être faites par voie électronique, pour autant que le maître du fichier le prévoie expressément et qu'il prenne des mesures adéquates afin:
-2
+- a) d’un président;
+- b) d’un vice-président;
+- c) de 3 autres membres.
 
-a)
-b)
-3
+###### Art. 30b \* Statut et pouvoir d’examen et d’instruction
 
-d'assurer l'identification de la personne concernée, et
-de protéger les données de la personne concernée de tout accès de
-tiers non autorisés lors de la communication des renseignements.
+<sup>1</sup> La commission statue, en qualité d’autorité judiciaire indépendante de l’administration, sur tous les cas dont elle est saisie concernant les médiations qui n’ont pas abouti ou concernant le non-respect de l’accord trouvé lors d’une médiation.
 
-Les renseignements contiennent:
+<sup>2</sup> Elle dispose d’un pouvoir d’examen illimité en fait et en droit.
 
-a)
-b)
+<sup>3</sup> Elle ordonne d’office, dans le cadre de l’instruction, toutes les mesures d’enquête nécessaire.
 
-les informations concernant le bénéficiaire qui sont disponibles dans
-les bases de données de l'autorité;
-la base juridique et le but poursuivi par le traitement des données, les
-autorités impliquées dans le traitement des données ainsi que les
-destinataires réguliers de l'information.
+<sup>4</sup> Elle peut mandater un expert externe.
 
-D'entente avec le maître du fichier ou sur proposition de celui-ci, la personne concernée peut également consulter ses données sur place. Si elle y
-a consenti et qu'elle a été identifiée, les renseignements peuvent également lui être fournis oralement.
-4
+<sup>5</sup> La procédure est régie à titre supplétif par la loi sur la procédure et la juridiction administratives (LPJA).
 
-Les renseignements sont fournis dans les tente jours suivant réception de
-la demande. Il en va de même d'une décision restreignant le droit d'accès;
-celle-ci doit être motivée. Si les renseignements ne peuvent être donnés
-dans les trente jours, le maître du fichier en avertit le requérant en lui indiquant le délai dans lequel interviendra la réponse.
-5
+# 6 Archivage
 
-Si plusieurs maîtres de fichier gèrent en commun un ou plusieurs fichiers,
-le droit d'accès peut être exercé auprès de chacun d'eux, à moins que l'un
-d'eux soit responsable du traitement de l'ensemble des demandes de renseignements. Si le maître de fichier n'est pas autorisé à communiquer le
-renseignement demandé, il transmet la requête à qui de droit.
-6
+###### Art. 31 But et champ d'application
 
-7
+<sup>1</sup> Les Archives cantonales sont l'autorité de référence pour toute question relative à la gestion des documents et des archives des autorités, quels qu'en soient le type et le support matériel.
 
-170.202
-Si le traitement des données faisant l'objet d'une demande d'accès est effectué par un tiers pour le compte du maître de fichier et que ce dernier
-n'est pas en mesure de fournir le renseignement demandé, il transmet la
-demande au tiers pour qu'il y donne suite.
-7
+<sup>2</sup> Elles coordonnent les pratiques en matière de gestion des documents et des archives des autorités.
 
-La consultation des données d'une personne décédée est accordée
-lorsque le requérant justifie un intérêt à la consultation et qu'aucun intérêt
-prépondérant de proches de la personne décédée ou de tiers ne s'y oppose. Un intérêt est établi en cas de proche parenté ou de mariage avec la
-personne décédée.
-8
+<sup>3</sup> Elles édictent des directives pour la gestion des documents et des archives des autorités cantonales, en particulier sous la forme d'un guide de gestion des documents, et proposent des formations en la matière.
 
-Art. 26
+<sup>4</sup> Elles rédigent des recommandations pour la gestion des documents et des archives des autres autorités.
 
-Communication des données
+###### Art. 31a \* Autorités communales et bourgeoisiales
 
-Le maître du fichier indique au destinataire l'actualité et la fiabilité des
-données personnelles qu'il communique, dans la mesure où ces informations ne ressortent pas des données elles-mêmes ou des circonstances.
-1
+<sup>1</sup> Sur la base des recommandations des Archives cantonales, les autorités communales et bourgeoisiales organisent de manière efficiente la gestion de leurs documents et de leurs archives.
 
-5.2 Déclaration des fichiers
-Art. 27
+<sup>2</sup> Les autorités communales et bourgeoisiales peuvent confier la gestion et la conservation de leurs archives de plus de 50 ans aux Archives cantonales sous la forme d’un dépôt.
 
-Déclaration
+<sup>3</sup> Le dépôt des archives communales et bourgeoisiales fait l’objet d’un contrat de reprise, qui est conclu pour une durée minimale de 30 ans, renouvelable.
 
-Les nouveaux fichiers contenant des données sensibles sont déclarés au
-préposé à la protection des données et à la transparence (ci-après: préposé) avant d'être opérationnels. La déclaration contient les informations suivantes:
-1
+<sup>4</sup> Le dépôt des archives communales et bourgeoisiales est, pour les documents sur support physique, gratuit. Les Archives cantonales peuvent, par contre, faire payer des frais pour la gestion des données et des documents électroniques.
 
-a)
-b)
-c)
-d)
+<sup>5</sup> Les Archives cantonales assurent la responsabilité de la conservation et de la communication des archives communales et bourgeoisiales confiées en dépôt. Le traitement des fonds déposés reste à la charge des communes municipales et bourgeoisiales, auxquelles les Archives cantonales peuvent apporter conseil et soutien.
 
-les bases légales;
-les finalités du traitement pour lequel les données sont collectées;
-les autorités compétentes et le maître du fichier;
-les destinataires prévus.
+# 7 Dispositions finales
 
-5.3 Mesures techniques et organisationnelles
-Art. 28
+###### Art. 32 Abrogation du droit en vigueur
 
-Mesures générales
+<sup>1</sup> Le présent règlement abroge:
 
-L'autorité qui traite des données personnelles ou qui met à disposition un
-réseau télématique assure l'authenticité, la fiabilité, l'intégrité et l'exploitabilité des données afin de garantir de manière appropriée la protection des
-données. Elle protège les systèmes notamment contre les risques de:
-1
+- a) le règlement d'exécution de la loi concernant la protection des données à caractère personnel du 26 février 1986.
+- b) \* …
 
-a)
-b)
-8
+###### Art. 33 Entrée en vigueur
 
-destruction accidentelle ou non autorisée;
-perte accidentelle;
+<sup>1</sup> Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur en même temps que la loi.
 
-170.202
-c)
-d)
-e)
+RCV BO/Abl. 51/2010
 
-erreurs techniques;
-falsification, vol ou utilisation illicite;
-modification, copie, accès ou autre traitement non autorisés.
+# Tableau des modifications par date de décision
 
-Les mesures techniques et organisationnelles sont appropriées. Elles
-tiennent compte en particulier des critères suivants:
-2
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 16.12.2010 | 01.01.2011 | Acte législatif | première version | BO/Abl. 51/2010 |
+| 10.11.2010 | 19.11.2010 | Art. 32 al. 1, b) | abrogé | BO/Abl. 46/2010 |
+| 16.09.2015 | 01.10.2015 | Art. 17 al. 1 | modifié | BO/Abl. 39/2015 |
+| 16.09.2015 | 01.10.2015 | Art. 17 al. 1, a) | abrogé | BO/Abl. 39/2015 |
+| 16.09.2015 | 01.10.2015 | Art. 17 al. 1, b) | abrogé | BO/Abl. 39/2015 |
+| 04.03.2020 | 01.03.2020 | Art. 31a | introduit | RO/AGS 2020-036 |
+| 29.11.2023 | 01.01.2024 | Art. 8 al. 1 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 9 al. 3 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 15 | abrogé | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 al. 1 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 al. 2 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 al. 4 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 al. 5 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 al. 6 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 25 al. 7 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 26 al. 1 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Titre 5.2 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 | titre modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 al. 1 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 al. 1, a) | abrogé | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 al. 1, b) | abrogé | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 al. 1, c) | abrogé | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 al. 1, d) | abrogé | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 27 al. 2 | introduit | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 28 | abrogé | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, a) | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, b) | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, c) | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, d) | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, e) | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, f) | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, g) | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, h) | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, i) | introduit | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, j) | introduit | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, k) | introduit | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 1, l) | introduit | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 29 al. 2 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 30 al. 1 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 30 al. 2 | modifié | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Titre 5a | introduit | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 30a | introduit | RO/AGS 2023-121 |
+| 29.11.2023 | 01.01.2024 | Art. 30b | introduit | RO/AGS 2023-121 |
 
-a)
-b)
-c)
-d)
-3
+# Tableau des modifications par disposition
 
-but du traitement de données;
-nature et étendue du traitement de données;
-évaluation des risques potentiels pour les personnes concernées;
-développement technique.
-
-Ces mesures font l'objet d'un réexamen périodique.
-
-Art. 29
-
-Mesures particulières
-
-Le maître du fichier prend, en particulier lors de traitements automatisés
-de données personnelles, des mesures techniques et organisationnelles
-propres à réaliser notamment les objectifs suivants:
-1
-
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-contrôle des installations à l'entrée: les personnes non autorisées
-n'ont pas accès aux locaux et aux installations utilisées pour le traitement de données personnelles;
-contrôle des supports de données personnelles: les personnes non
-autorisées ne peuvent pas lire, copier, modifier ou importer des supports de données;
-contrôle du transport: les personnes non autorisées ne peuvent pas
-lire, copier, modifier ou effacer des données personnelles lors de leur
-communication ou lors du transport de supports de données;
-contrôle de la communication: les destinataires auxquels des données personnelles sont communiquées à l'aide d'installations de
-transmission peuvent être identifiés;
-contrôle de la mémoire: les personnes non autorisées ne peuvent ni
-introduire de données personnelles dans la mémoire ni prendre
-connaissance des données mémorisées, les modifier ou les effacer;
-contrôle de l'utilisation: les personnes non autorisées ne peuvent pas
-utiliser les systèmes de traitement automatisé de données personnelles au moyen d'installations de transmission;
-contrôle de l'accès: les personnes autorisées ont accès uniquement
-aux données personnelles dont elles ont besoin pour accomplir leurs
-tâches;
-
-9
-
-170.202
-h)
-
-contrôle de la saisie: l'identité des personnes saisissant des données
-personnelles dans le système, ainsi que les données saisies et le moment de leur saisie peuvent être vérifiés a posteriori.
-
-Les fichiers doivent être organisés de manière à permettre à la personne
-concernée d'exercer ses droits d'accès et de rectification.
-2
-
-Art. 30
-
-Journalisation
-
-Le maître du fichier journalise les traitements automatisés de données
-sensibles ou de profils de la personnalité lorsque les mesures préventives
-ne suffisent pas à garantir la protection des données. Une journalisation est
-notamment nécessaire, lorsque, sans cette mesure, il ne serait pas possible de vérifier a posteriori que les données ont été traitées conformément
-aux finalités pour lesquelles elles ont été collectées ou communiquées. Le
-préposé peut recommander la journalisation pour d'autres traitements.
-1
-
-Les procès-verbaux de journalisation sont conservés durant une année et
-sous une forme répondant aux exigences de la révision. Ils sont accessibles aux seuls organes ou personnes chargés de vérifier l'application des
-dispositions de protection des données personnelles, et ils ne sont utilisés
-qu'à cette fin.
-2
-
-6 Archivage
-Art. 31
-
-But et champ d'application
-
-Les Archives cantonales sont l'autorité de référence pour toute question
-relative à la gestion des documents et des archives des autorités, quels
-qu'en soient le type et le support matériel.
-1
-
-Elles coordonnent les pratiques en matière de gestion des documents et
-des archives des autorités.
-2
-
-Elles édictent des directives pour la gestion des documents et des archives des autorités cantonales, en particulier sous la forme d'un guide de
-gestion des documents, et proposent des formations en la matière.
-3
-
-Elles rédigent des recommandations pour la gestion des documents et
-des archives des autres autorités.
-4
-
-10
-
-170.202
-Art. 31a * Autorités communales et bourgeoisiales
-Sur la base des recommandations des Archives cantonales, les autorités
-communales et bourgeoisiales organisent de manière efficiente la gestion
-de leurs documents et de leurs archives.
-1
-
-Les autorités communales et bourgeoisiales peuvent confier la gestion et
-la conservation de leurs archives de plus de 50 ans aux Archives cantonales sous la forme d’un dépôt.
-2
-
-Le dépôt des archives communales et bourgeoisiales fait l’objet d’un
-contrat de reprise, qui est conclu pour une durée minimale de 30 ans, renouvelable.
-3
-
-Le dépôt des archives communales et bourgeoisiales est, pour les documents sur support physique, gratuit. Les Archives cantonales peuvent, par
-contre, faire payer des frais pour la gestion des données et des documents
-électroniques.
-4
-
-Les Archives cantonales assurent la responsabilité de la conservation et
-de la communication des archives communales et bourgeoisiales confiées
-en dépôt. Le traitement des fonds déposés reste à la charge des communes municipales et bourgeoisiales, auxquelles les Archives cantonales
-peuvent apporter conseil et soutien.
-5
-
-7 Dispositions finales
-Art. 32
-1
-
-Abrogation du droit en vigueur
-
-Le présent règlement abroge:
-
-a)
-
-le règlement d'exécution de la loi concernant la protection des données à caractère personnel du 26 février 1986.
-b) * …
-Art. 33
-
-Entrée en vigueur
-
-Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur
-en même temps que la loi.
-1
-
-11
-
-170.202
-
-Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-16.12.2010
-
-Entrée en
-vigueur
-01.01.2011
-
-Acte législatif
-
-BO/Abl. 51/2010
-
-10.11.2010
-16.09.2015
-16.09.2015
-16.09.2015
-04.03.2020
-
-19.11.2010
-01.10.2015
-01.10.2015
-01.10.2015
-01.03.2020
-
-Art. 32 al. 1, b)
-Art. 17 al. 1
-Art. 17 al. 1, a)
-Art. 17 al. 1, b)
-Art. 31a
-
-première
-version
-abrogé
-modifié
-abrogé
-abrogé
-introduit
-
-12
-
-BO/Abl. 46/2010
-BO/Abl. 39/2015
-BO/Abl. 39/2015
-BO/Abl. 39/2015
-RO/AGS 2020-036
-
-170.202
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-16.12.2010
-
-Entrée en
-vigueur
-01.01.2011
-
-Art. 17 al. 1
-Art. 17 al. 1, a)
-Art. 17 al. 1, b)
-Art. 31a
-Art. 32 al. 1, b)
-
-16.09.2015
-16.09.2015
-16.09.2015
-04.03.2020
-10.11.2010
-
-01.10.2015
-01.10.2015
-01.10.2015
-01.03.2020
-19.11.2010
-
-Modification
-
-Source publication
-
-première
-version
-modifié
-abrogé
-abrogé
-introduit
-abrogé
-
-BO/Abl. 51/2010
-BO/Abl. 39/2015
-BO/Abl. 39/2015
-BO/Abl. 39/2015
-RO/AGS 2020-036
-BO/Abl. 46/2010
-
-13
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 16.12.2010 | 01.01.2011 | première version | BO/Abl. 51/2010 |
+| Art. 8 al. 1 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 9 al. 3 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 15 | 29.11.2023 | 01.01.2024 | abrogé | RO/AGS 2023-121 |
+| Art. 17 al. 1 | 16.09.2015 | 01.10.2015 | modifié | BO/Abl. 39/2015 |
+| Art. 17 al. 1, a) | 16.09.2015 | 01.10.2015 | abrogé | BO/Abl. 39/2015 |
+| Art. 17 al. 1, b) | 16.09.2015 | 01.10.2015 | abrogé | BO/Abl. 39/2015 |
+| Art. 25 al. 1 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 25 al. 2 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 25 al. 4 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 25 al. 5 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 25 al. 6 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 25 al. 7 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 26 al. 1 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Titre 5.2 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 27 | 29.11.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-121 |
+| Art. 27 al. 1 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 27 al. 1, a) | 29.11.2023 | 01.01.2024 | abrogé | RO/AGS 2023-121 |
+| Art. 27 al. 1, b) | 29.11.2023 | 01.01.2024 | abrogé | RO/AGS 2023-121 |
+| Art. 27 al. 1, c) | 29.11.2023 | 01.01.2024 | abrogé | RO/AGS 2023-121 |
+| Art. 27 al. 1, d) | 29.11.2023 | 01.01.2024 | abrogé | RO/AGS 2023-121 |
+| Art. 27 al. 2 | 29.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-121 |
+| Art. 28 | 29.11.2023 | 01.01.2024 | abrogé | RO/AGS 2023-121 |
+| Art. 29 al. 1 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 29 al. 1, a) | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 29 al. 1, b) | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 29 al. 1, c) | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 29 al. 1, d) | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 29 al. 1, e) | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 29 al. 1, f) | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 29 al. 1, g) | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 29 al. 1, h) | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 29 al. 1, i) | 29.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-121 |
+| Art. 29 al. 1, j) | 29.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-121 |
+| Art. 29 al. 1, k) | 29.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-121 |
+| Art. 29 al. 1, l) | 29.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-121 |
+| Art. 29 al. 2 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 30 al. 1 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Art. 30 al. 2 | 29.11.2023 | 01.01.2024 | modifié | RO/AGS 2023-121 |
+| Titre 5a | 29.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-121 |
+| Art. 30a | 29.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-121 |
+| Art. 30b | 29.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-121 |
+| Art. 31a | 04.03.2020 | 01.03.2020 | introduit | RO/AGS 2020-036 |
+| Art. 32 al. 1, b) | 10.11.2010 | 19.11.2010 | abrogé | BO/Abl. 46/2010 |
