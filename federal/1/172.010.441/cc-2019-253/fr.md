@@ -4,8 +4,8 @@ sr: "172.010.441"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/253"
 title: "Ordonnance du 3 avril 2019 sur la gestion électronique des affaires dans l'administration fédérale (Ordonnance GEVER)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/253/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2019-253-20230901-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/253/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-253-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la gestion électronique des affaires <br>dans l’administrat
 
 (Ordonnance GEVER)
 
-du 3 avril 2019 (État le 1<sup>er</sup> septembre 2023)
+du 3 avril 2019 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -121,11 +121,11 @@ Les informations sans valeur archivistique peuvent être détruites au terme du 
 
 # Section 3 Protection des informations et des données
 
-###### Art. 11 Traitement d’informations classifiées
+###### Art. 11[^8] Traitement d’informations classifiées
 
-<sup>1</sup> Les informations classifiées CONFIDENTIEL en vertu de l’art. 6 de l’ordonnance du 4 juillet 2007 concernant la protection des informations (OPrI)[^8] sont chiffrées dans les systèmes de gestion des affaires.
+<sup>1</sup> Les informations classifiées CONFIDENTIEL en vertu de l’art. 19 de l’ordonnance du 8 novembre 2023 sur la sécurité de l’information (OSI)[^9] sont chiffrées dans les systèmes de gestion des affaires.
 
-<sup>2</sup> Les informations classifiées SECRET en vertu de l’OPrI ne doivent pas être traitées dans les systèmes de gestion des affaires.
+<sup>2</sup> Les informations classifiées SECRET en vertu de l’art. 20 OSI ne doivent pas être traitées dans les systèmes de gestion des affaires.
 
 ###### Art. 12 Responsabilité en matière de protection des données
 
@@ -139,19 +139,19 @@ Les systèmes de gestion des affaires journalisent l’accès aux informations, 
 
 Les systèmes de gestion des affaires permettent de confirmer des informations par voie électronique, notamment pour confirmer une prise de connaissance, pour requérir une approbation et pour donner son approbation
 
-# Section 4 Stratégie GEVER et compétences dans l’administration fédérale[^9]
+# Section 4 Stratégie GEVER et compétences dans l’administration fédérale[^10]
 
-###### Art. 15[^10] Stratégie GEVER
+###### Art. 15[^11] Stratégie GEVER
 
 <sup>1</sup> Le chancelier de la Confédération, sur proposition du secteur Transformation numérique et gouvernance de l’informatique de la Chancellerie fédérale (secteur TNI de la ChF) et après avoir entendu la Conférence des secrétaires généraux (CSG), définit la stratégie de la Confédération en matière de gestion des affaires de l’administration fédérale (stratégie GEVER).
 
 <sup>2</sup> L’élaboration et la mise en œuvre de la stratégie GEVER sont coordonnées par le secteur TNI de la ChF.
 
-###### Art. 16[^11]
+###### Art. 16[^12]
 
 ###### Art. 17 Groupe spécialisé GEVER Confédération
 
-<sup>1</sup> Le Groupe spécialisé GEVER Confédération est composé d’un représentant du Service GEVER Confédération et d’un représentant de chaque département et de la Chancellerie fédérale. Le représentant du Service GEVER Confédération préside le groupe.[^12]
+<sup>1</sup> Le Groupe spécialisé GEVER Confédération est composé d’un représentant du Service GEVER Confédération et d’un représentant de chaque département et de la Chancellerie fédérale. Le représentant du Service GEVER Confédération préside le groupe.[^13]
 
 <sup>2</sup>
 
@@ -163,7 +163,7 @@ Les représentants des départements et de la Chancellerie fédérale doivent:
 
 <sup>3</sup> Chaque membre du groupe dispose d’une voix. En cas d’égalité des voix, celle du président est prépondérante.
 
-<sup>4</sup> Un représentant des Archives fédérales suisses et un représentant du Centre de services informatiques du Département fédéral de l’économie, de la formation et de la recherche participent aux séances à titre consultatif. D’autres personnes peuvent être invitées à y participer ponctuellement à titre consultatif.[^13]
+<sup>4</sup> Un représentant des Archives fédérales suisses et un représentant du Centre de services informatiques du Département fédéral de l’économie, de la formation et de la recherche participent aux séances à titre consultatif. D’autres personnes peuvent être invitées à y participer ponctuellement à titre consultatif.[^14]
 
 <sup>5</sup>
 
@@ -173,7 +173,7 @@ Le Groupe spécialisé GEVER Confédération aide le Service GEVER Confédérati
 - b. évaluer et compiler les exigences relatives aux affaires dans GEVER standardisé;
 - c. élaborer et mettre à jour le manuel GEVER.
 
-<sup>6</sup> Il prépare les décisions du secteur TNI de la ChF relatives à GEVER standardisé, notamment les décisions relatives à la configuration spécialisée et à l’ordre de priorité des exigences relatives aux affaires.[^14]
+<sup>6</sup> Il prépare les décisions du secteur TNI de la ChF relatives à GEVER standardisé, notamment les décisions relatives à la configuration spécialisée et à l’ordre de priorité des exigences relatives aux affaires.[^15]
 
 ###### Art. 18 Service GEVER Confédération
 
@@ -181,10 +181,10 @@ Le Groupe spécialisé GEVER Confédération aide le Service GEVER Confédérati
 
 <sup>2</sup>
 
-Ses tâches sont notamment les suivantes:[^15]
+Ses tâches sont notamment les suivantes:[^16]
 
-- a.[^16] préparer les affaires du Groupe spécialisé GEVER Confédération et exécuter les mandats que ce dernier lui confie dans ce contexte;
-- b. et c.[^17] ...
+- a.[^17] préparer les affaires du Groupe spécialisé GEVER Confédération et exécuter les mandats que ce dernier lui confie dans ce contexte;
+- b. et c.[^18] …
 - d. recueillir au niveau des départements et de la Chancellerie fédérale les demandes concernant les exigences relatives aux affaires dans GEVER standardisé, les évaluer quant à leur contribution à la mise en œuvre de la stratégie GEVER, les compiler et les prioriser à l’intention du Groupe spécialisé GEVER Confédération; prendre en compte du point de vue des affaires les intérêts pour la mise en œuvre des exigences relatives aux affaires dans le service TIC standardisé GEVER;
 - e. lancer, accompagner et coordonner l’identification et la mise en œuvre de processus de gestion des affaires impliquant plusieurs unités administratives et de processus de cyberadministration qui peuvent être accomplis entièrement ou partiellement dans GEVER standardisé; aider les unités administratives dans le cadre de telles mises en œuvre et assurer en particulier la mise à jour des configurations nécessaires de GEVER standardisé;
 - f. recueillir au niveau des départements et de la Chancellerie fédérale les demandes concernant la configuration spécialisée de GEVER standardisé pour toute l’administration fédérale et élaborer des propositions de modifications à l’intention du Groupe spécialisé GEVER Confédération; prendre en compte les intérêts pour la mise en œuvre de la configuration spécialisée dans GEVER standardisé;
@@ -204,14 +204,14 @@ Ses tâches sont notamment les suivantes:[^15]
 
 Sont abrogées:
 
-- a. l’ordonnance GEVER du 30 novembre 2012[^18];
-- b. les instructions du Département fédéral de l’intérieur du 13 juillet 1999 concernant la gestion des documents dans l’administration fédérale[^19].
+- a. l’ordonnance GEVER du 30 novembre 2012[^19];
+- b. les instructions du Département fédéral de l’intérieur du 13 juillet 1999 concernant la gestion des documents dans l’administration fédérale[^20].
 
 ###### Art. 20 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^20]
+…[^21]
 
 ###### Art. 21 Dispositions transitoires
 
@@ -235,16 +235,17 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2020.
 [^5]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
 [^6]: RS 172.010.1
 [^7]: Nouvelle teneur selon l’annexe 2 ch. II 15 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^8]: RS 510.411
-[^9]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^9]: RS 128.1
 [^10]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^11]: Abrogé par l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, avec effet au 1er janv. 2021 (RO 2020 5871).
-[^12]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^11]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^12]: Abrogé par l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, avec effet au 1er janv. 2021 (RO 2020 5871).
 [^13]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
 [^14]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
 [^15]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
 [^16]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^17]: Abrogées par l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, avec effet au 1er janv. 2021 (RO 2020 5871).
-[^18]: [RO 2012 6669, 2014 723]
-[^19]: [FF 1999 4988]
-[^20]: Les mod. peuvent être consultées au RO 2019 1311.
+[^17]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^18]: Abrogées par l’annexe ch. 6 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, avec effet au 1er janv. 2021 (RO 2020 5871).
+[^19]: [RO 2012 6669, 2014 723]
+[^20]: [FF 1999 4988]
+[^21]: Les mod. peuvent être consultées au RO 2019 1311.
