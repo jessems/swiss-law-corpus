@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.115"
 title: "Ausführungsbestimmungen zur BVG- und Stiftungsaufsicht Aargau"
 lang: "de"
-version: "2018-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.115/versions/2638/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.115/versions/3607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1648"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur BVG- und Stiftungsaufsicht Aargau
 
 (Ausführungsbestimmungen BVSA)
 
-Vom 22.04.2013 (Stand 01.09.2018)
+Vom 22.04.2013 (Stand 01.01.2024)
 
 Der Verwaltungsrat der BVG- und Stiftungsaufsicht Aargau (BVSA),
 
@@ -66,7 +66,7 @@ erlässt folgende Ausführungsbestimmungen:
 - a) \* auf ausdrückliches Verlangen der BVSA die gültige Fassung der Stiftungsurkunde,
 - b) \* der Beschluss des zuständigen Stiftungsorgans mit dem Wortlaut der Änderungen oder ein Antrag des Stifters sowie die entsprechenden Protokolle.
 
-<sup>2</sup> Nach erfolgter Änderung hat die Stiftung der BVSA eine beglaubigte Abschrift der vollständig neu gefassten Stiftungsurkunde in dreifacher Ausfertigung einzureichen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Nach Aufhebung der Stiftung genehmigt die BVSA die Schlussabrechnung und ermächtigt den Handelsregisterführer zur Löschung.
 
@@ -141,6 +141,7 @@ Giger
 | 20.04.2018 | 01.09.2018 | § 5a | eingefügt | 2018/5-02 |
 | 20.04.2018 | 01.09.2018 | § 5b | eingefügt | 2018/5-02 |
 | 20.04.2018 | 01.09.2018 | § 5c | eingefügt | 2018/5-02 |
+| 12.10.2022 | 01.01.2024 | § 4 Abs. 2 | aufgehoben | 2023/09-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -166,6 +167,7 @@ Giger
 | § 4 Abs. 1 | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
 | § 4 Abs. 1, lit. a) | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
 | § 4 Abs. 1, lit. b) | 20.04.2018 | 01.09.2018 | geändert | 2018/5-02 |
+| § 4 Abs. 2 | 12.10.2022 | 01.01.2024 | aufgehoben | 2023/09-01 |
 | § 5a | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
 | § 5b | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
 | § 5c | 20.04.2018 | 01.09.2018 | eingefügt | 2018/5-02 |
