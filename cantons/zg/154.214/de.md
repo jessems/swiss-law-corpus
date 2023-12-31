@@ -3,19 +3,19 @@ jurisdiction: "ZG"
 number: "154.214"
 title: "Verordnung über die Arbeitszeit"
 lang: "de"
-version: "2021-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.214/versions/2241/show_as_json"
+version: "2024-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.214/versions/2568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "lexwork"
 ---
 
 154.214
 
-Verordnung<br>über die Arbeitszeit
+Verordnung<br>über die Arbeitszeit \*
 
-(Arbeitszeitverordnung)
+(Arbeitszeitverordnung, AZVO)
 
-Vom 4. Oktober 2011 (Stand 1. Juli 2021)
+Vom 4. Oktober 2011 (Stand 1. Januar 2024)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung gilt für alle Mitarbeitenden des Kantons.
 
-<sup>2</sup> Vorbehalten bleiben besondere Bestimmungen für Lehrpersonen.
+<sup>2</sup> Vorbehalten bleiben besondere Bestimmungen für Lehrpersonen und Teile des Hochschulpersonals. \*
 
 <sup>3</sup> In Abweichung dieser Verordnung können die Gerichte Blockzeiten festlegen und die Zahl der jährlich zulässigen Kompensationstage beschränken.
 
@@ -84,6 +84,8 @@ beschliesst:
 <sup>2</sup> Pro halben Arbeitstag darf eine Arbeitspause von höchstens 15 Minuten eingelegt werden. Diese Arbeitspausen zählen zur Arbeitszeit und sind nicht separat auszuweisen.
 
 <sup>3</sup> Der Verzicht auf Arbeitspausen berechtigt nicht zur Gutschrift von Istarbeitszeit zu Beginn oder bei Beendigung der täglichen Arbeit.
+
+<sup>4</sup> Die Direktionen können nach Rücksprache mit dem Personalamt für Mitarbeitende im Schichtbetrieb vom Grundsatz nach Abs. 1 abweichende Regelungen vorsehen. \*
 
 ###### § 9 Arbeitsabsenzen
 
@@ -163,7 +165,7 @@ beschliesst:
 
 ###### § 17 Ausgleich des Arbeitszeitsaldos bei Auflösung des Arbeitsverhältnisses
 
-<sup>1</sup> Vor Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer Arbeitszeitsaldo auszugleichen. Ein positiver Arbeitszeitsaldo verfällt grundsätzlich am Austrittstag. Die Amtsleitung bzw. das Ober- und das Verwaltungsgericht können ausnahmsweise eine Entschädigung bis und mit Lohnklasse 19 bewilligen, wenn ein Ausgleich aus betrieblichen Gründen, wegen Krankheit oder Unfall bis zum Austritt nicht möglich war.
+<sup>1</sup> Vor Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer Arbeitszeitsaldo auszugleichen. Ein positiver Arbeitszeitsaldo verfällt grundsätzlich am Austrittstag. Wenn ein Ausgleich des positiven Arbeitszeitsaldos aus betrieblichen Gründen, wegen Krankheit oder Unfall bis zum Austritt nicht möglich war, können die Amtsleitung bzw. das Ober- und das Verwaltungsgericht für Mitarbeiterinnen und Mitarbeiter, deren Lohn betragsmässig unter dem Minimum der Lohnklasse 20 liegt, ausnahmsweise eine Entschädigung bewilligen. \*
 
 <sup>2</sup> Ein negativer Arbeitszeitsaldo am Austrittstag führt zu einer entsprechenden Lohnkürzung oder zu einer Rückforderung.
 
@@ -185,7 +187,7 @@ beschliesst:
 - b) 25 % bei angeordnetem Arbeitseinsatz in der Zeit zwischen 20.00 Uhr und 06.00 Uhr und an Samstagen;
 - c) 50 % bei angeordnetem Arbeitseinsatz an Sonntagen sowie an arbeitsfreien Feiertagen gemäss § 11, Abs. 1 a).
 
-<sup>4</sup> Der Berechnung der stundenweisen Entschädigung werden der Jahreslohn einschliesslich 13. Monatslohn und Treue- und Erfahrungszulage sowie ein Total von 2184 Arbeitsstunden pro Jahr zugrunde gelegt.
+<sup>4</sup> Der Berechnung der stundenweisen Entschädigung werden der Jahreslohn einschliesslich 13. Monatslohn sowie ein Total von 2184 Arbeitsstunden pro Jahr zugrunde gelegt. \*
 
 <sup>5</sup> Überstundenarbeit wird nicht an den Arbeitszeitsaldo angerechnet und ist separat zu erfassen.
 
@@ -197,16 +199,17 @@ beschliesst:
 
 <sup>2</sup> Bei Teilzeitarbeit oder Beginn oder Ende des Arbeitsverhältnisses während des Jahres besteht der Ferienanspruch anteilsmässig entsprechend dem Beschäftigungsgrad bzw. der Beschäftigungsdauer.
 
-<sup>3</sup> Der altersabhängige höhere Ferienanspruch beginnt mit dem Kalenderjahr, in welchem die Mitarbeitenden das 50. Altersjahr erfüllen. Jugendlichen steht der höhere Ferienanspruch bis zum Ende des Kalenderjahres zu, in welchem sie das 20. Altersjahr erfüllen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Beträgt der Arbeitsausfall einer Mitarbeiterin oder eines Mitarbeiters wegen Krankheit, Unfall oder freiwilliger gemeinnütziger Dienstleistung mehr als drei Monate im Kalenderjahr, so kürzt die zuständige Stelle unter Vorbehalt von Abs. 5 die Ferien für jeden vollen Monat der Verhinderung um einen Zwölftel bis auf maximal die Hälfte des Anspruchs. \*
+<sup>4</sup> Bei vollständigem Arbeitsausfall wegen Krankheit, Unfall oder freiwilliger gemeinnütziger Dienstleistung wird der Ferienanspruch nach Ablauf der ersten drei Monate für jeden weiteren vollen Monat der Abwesenheit im Kalenderjahr um einen Zwölftel bis maximal auf die Hälfte des Anspruchs gekürzt. \*
 
 <sup>5</sup> Folgende Arbeitsausfälle haben keine Kürzung der Ferien zur Folge: \*
 
 - a) obligatorische Dienstleistungen und Beförderungsdienste;
 - b) Mutterschaftsurlaub;
 - c) \* Vaterschaftsurlaub;
-- d) \* Betreuungsurlaub.
+- d) \* Betreuungsurlaub;
+- e) \* Adoptionsurlaub.
 
 ###### § 21 Bezug
 
@@ -230,30 +233,25 @@ beschliesst:
 
 ###### § 24 Bezahlter Kurzurlaub
 
-<sup>1</sup> Die Mitarbeitenden haben folgenden Anspruch auf bezahlten Urlaub:
+<sup>1</sup> Die Mitarbeitenden haben folgenden Anspruch auf bezahlten Urlaub: \*
 
-- a) im Zusammenhang mit der eigenen Hochzeit oder der Eintragung der eigenen Partnerschaft. Diese Bestimmung findet keine Anwendung auf Mitarbeitende, die sich in der Probezeit oder in gekündigter Stellung befinden, sowie auf Lehrpersonen: 3 Tage;
+- a) \* im Zusammenhang mit der eigenen Hochzeit: 3 Tage, ausgenommen Mitarbeitende, die sich in der Probezeit oder gekündigter Stellung befinden, sowie Lehrpersonen;
 - b) für die Teilnahme an der Hochzeit oder zur Eintragung der Partnerschaft eigener Kinder oder Pflegekinder und von Geschwistern: 1 Tag;
 - c) im Zusammenhang mit dem Tod der Lebenspartnerin oder des Lebenspartners sowie von Kindern und Eltern: 3 Tage;
 - d) im Zusammenhang mit dem Tod von Geschwistern, Grosseltern, Schwiegereltern, Schwägerin oder Schwager, Tante oder Onkel: 1 Tag;
 - e) für die Teilnahme an der Trauerfeier von Arbeitskolleginnen und -kollegen oder anderen sehr nahestehenden Personen: 1/2 Tag;
 - f) für den eigenen Wohnungsumzug: 1 Tag;
 - g) \* …
-- h) als Mutter oder Vater im Zusammenhang mit der Adoption eines Kindes: 5 Tage.
+- h) \* im Zusammenhang mit der Aufnahme eines Kindes unter vier Jahren zur Adoption: zwei Wochen;
+- i) \* als Ehefrau der Mutter, die gemäss Art. 255a ZGB[^2] als der andere Elternteil eines während der Ehe geborenen Kindes gilt: zwei Wochen, analog der Regelung über den Vaterschaftsurlaub gemäss § 60bis PG[^3].
 
 <sup>2</sup> Die bezahlte Zeit bemisst sich jeweils nach der dem Beschäftigungsgrad entsprechenden täglichen Sollarbeitszeit gemäss § 5.
 
-###### § 24a \* Vaterschaftsurlaub
-
-<sup>1</sup> Der Mitarbeiter, der im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird, hat Anspruch auf einen bezahlten Vaterschaftsurlaub von zwei Wochen.
-
-<sup>2</sup> Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden.
-
-<sup>3</sup> Er kann wochen- oder tageweise bezogen werden.
+###### § 24a \* …
 
 ###### § 24b \* Urlaub für die Betreuung eines gesundheitlich schwer beeinträchtigten Kindes
 
-<sup>1</sup> Hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine Betreuungsentschädigung nach den Art. 16n–16s EOG[^2], weil ihr oder sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie oder er Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen.
+<sup>1</sup> Hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine Betreuungsentschädigung nach den Art. 16n–16s EOG[^4], weil ihr oder sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie oder er Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen.
 
 <sup>2</sup> Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird.
 
@@ -267,11 +265,11 @@ beschliesst:
 
 ###### § 25 Bewilligung von Urlaub
 
-<sup>1</sup> Soweit kein Anspruch auf bezahlten Urlaub besteht, können die Amtsleitung bzw. das Ober- oder das Verwaltungsgericht beim Vorliegen besonderer Umstände, namentlich zum Zwecke der Betreuung kranker oder verunfallter Angehöriger, Urlaub bis zu höchstens 10 Arbeitstagen pro Kalenderjahr bewilligen. \*
+<sup>1</sup> Soweit kein Anspruch auf bezahlten Urlaub besteht, können die zuständigen Stellen beim Vorliegen besonderer Umstände, namentlich zum Zwecke der Betreuung kranker oder verunfallter Angehöriger, Urlaub bewilligen. Der Entscheid ist dem Personalamt mitzuteilen. \*
 
-<sup>2</sup> Über die Gewährung eines Urlaubes von längerer Dauer entscheiden die Direktionen bzw. das Ober- und das Verwaltungsgericht. Der Entscheid ist dem Personalamt mitzuteilen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Mit der Bewilligung des Urlaubs entscheidet die Amtsleitung bzw. die Direktion bzw. das Ober- und das Verwaltungsgericht, ob und in welchem Umfange die Ferien an den Urlaub angerechnet werden, ob der Lohn zu kürzen ist und wie eine allfällige Entschädigung mit Lohncharakter abzurechnen ist.
+<sup>3</sup> Mit der Bewilligung des Urlaubs entscheidet die zuständige Stelle, ob und in welchem Umfange die Ferien an den Urlaub angerechnet werden, ob der Lohn zu kürzen ist und wie eine allfällige Entschädigung mit Lohncharakter abzurechnen ist. \*
 
 # 8. Vollzug
 
@@ -281,7 +279,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann für Einzelpersonen oder Personengruppen Ausnahmen bewilligen.
 
-<sup>3</sup> Wird nach festen Arbeitszeiten gearbeitet, kann mit Zustimmung der Direktion auf eine zusätzliche Arbeitszeiterfassung verzichtet werden. Besonderheiten wie Überstundenarbeit, bezahlte Absenzen (Ferien, Krankheit, Unfall, Weiterbildung usw.) und dergleichen sind jedoch aufzeichnungspflichtig.
+<sup>3</sup> Wird nach festen Arbeitszeiten gearbeitet, kann mit Zustimmung der Direktion auf eine zusätzliche Arbeitszeiterfassung verzichtet werden. Besonderheiten wie Überstundenarbeit, bezahlte Absenzen (insbesondere Ferien, Krankheit, Unfall, Aus-, Fort- und Weiterbildung) und dergleichen sind jedoch aufzeichnungspflichtig. \*
 
 ###### § 27 Leistungserfassung
 
@@ -325,25 +323,63 @@ GS 31, 301
 | 15.12.2020 | 01.01.2021 | § 29 | aufgehoben | GS 2020/088 |
 | 15.12.2020 | 01.01.2021 | § 30 | aufgehoben | GS 2020/088 |
 | 15.12.2020 | 01.01.2021 | § 31 | aufgehoben | GS 2020/088 |
+| 22.11.2022 | 01.01.2024 | Erlasstitel | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 8 Abs. 4 | eingefügt | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 17 Abs. 1 | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 19 Abs. 4 | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 20 Abs. 3 | aufgehoben | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 20 Abs. 4 | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 20 Abs. 5, d) | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 20 Abs. 5, e) | eingefügt | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 24 Abs. 1 | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 24 Abs. 1, a) | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 24 Abs. 1, h) | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 24 Abs. 1, i) | eingefügt | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 24a | aufgehoben | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 25 Abs. 1 | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 25 Abs. 2 | aufgehoben | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 25 Abs. 3 | geändert | GS 2023/084 |
+| 22.11.2022 | 01.01.2024 | § 26 Abs. 3 | geändert | GS 2023/084 |
+| 07.05.2024 | 01.01.2024 | § 1 Abs. 2 | geändert | GS 2024/034 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.10.2011 | 01.01.2012 | Erstfassung | GS 31, 301 |
+| Erlasstitel | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
+| § 1 Abs. 2 | 07.05.2024 | 01.01.2024 | geändert | GS 2024/034 |
 | § 3 Abs. 3 | 26.08.2014 | 01.01.2015 | geändert | GS 2014/047 |
+| § 8 Abs. 4 | 22.11.2022 | 01.01.2024 | eingefügt | GS 2023/084 |
+| § 17 Abs. 1 | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
+| § 19 Abs. 4 | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
+| § 20 Abs. 3 | 22.11.2022 | 01.01.2024 | aufgehoben | GS 2023/084 |
 | § 20 Abs. 4 | 15.12.2020 | 01.01.2021 | geändert | GS 2020/088 |
+| § 20 Abs. 4 | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
 | § 20 Abs. 5 | 15.12.2020 | 01.01.2021 | eingefügt | GS 2020/088 |
 | § 20 Abs. 5, c) | 15.12.2020 | 01.07.2021 | geändert | GS 2021/032 |
 | § 20 Abs. 5, d) | 15.12.2020 | 01.07.2021 | eingefügt | GS 2021/032 |
+| § 20 Abs. 5, d) | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
+| § 20 Abs. 5, e) | 22.11.2022 | 01.01.2024 | eingefügt | GS 2023/084 |
+| § 24 Abs. 1 | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
+| § 24 Abs. 1, a) | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
 | § 24 Abs. 1, g) | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
+| § 24 Abs. 1, h) | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
+| § 24 Abs. 1, i) | 22.11.2022 | 01.01.2024 | eingefügt | GS 2023/084 |
 | § 24a | 15.12.2020 | 01.01.2021 | eingefügt | GS 2020/088 |
+| § 24a | 22.11.2022 | 01.01.2024 | aufgehoben | GS 2023/084 |
 | § 24b | 15.12.2020 | 01.07.2021 | eingefügt | GS 2020/088 |
 | § 25 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | GS 2020/088 |
+| § 25 Abs. 1 | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
+| § 25 Abs. 2 | 22.11.2022 | 01.01.2024 | aufgehoben | GS 2023/084 |
+| § 25 Abs. 3 | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
+| § 26 Abs. 3 | 22.11.2022 | 01.01.2024 | geändert | GS 2023/084 |
 | Titel 9. | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
 | § 29 | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
 | § 30 | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
 | § 31 | 15.12.2020 | 01.01.2021 | aufgehoben | GS 2020/088 |
 
 [^1]: BGS 154.21
-[^2]: SR 834.1
+[^2]: SR 210
+[^3]: BGS 154.21
+[^4]: SR 834.1
