@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/3216/show_as_json"
+version: "2024-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/3543/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulgesetz
 
 (MSG)
 
-vom 12.06.1980 (Stand 01.06.2020)
+vom 12.06.1980 (Stand 01.01.2024)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -240,9 +240,11 @@ als Gesetz:[^3]
 
 ###### Art. 29\* Schulferien
 
-<sup>1</sup> Die Schulferien betragen gesamthaft 13 Wochen. Sie dürfen ununterbrochen nicht mehr als sechs Wochen dauern.
+<sup>1</sup> Die Schulferien betragen gesamthaft höchstens 13 Wochen. Sie dürfen ununterbrochen nicht mehr als sechs Wochen dauern.\*
 
 <sup>2</sup> Sie werden vom Bildungsrat festgesetzt.\*
+
+<sup>3</sup> Die Rektorin oder der Rektor kann während der gesamten Ausbildungsdauer höchstens acht Wochen Schulferien zu zusätzlicher Schulzeit für obligatorische besondere Unterrichtsaktivität erklären.\*
 
 ###### Art. 30 Lehrpläne a) im Allgemeinen
 
@@ -288,7 +290,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Schule sorgt für eine angemessene Beratung und Betreuung der Schülerinnen und Schüler.
 
-<sup>2</sup> Vorbehalten bleibt die elterliche Sorge für unmündige Schülerinnen und Schüler.
+<sup>2</sup> Vorbehalten bleibt die elterliche Sorge für nicht volljährige Schülerinnen und Schüler.\*
 
 ###### Art. 37\* …
 
@@ -316,8 +318,8 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der vorzeitige Austritt aus der Mittelschule bedarf der schriftlichen Erklärung:
 
-- a) der Person, der die elterliche Sorge über die unmündige Schülerin oder den unmündigen Schüler zukommt;
-- b) der mündigen Schülerin oder des mündigen Schülers.
+- a)\* der Person, der die elterliche Sorge über die nicht volljährige Schülerin oder den nicht volljährigen Schüler zukommt;
+- b)\* der volljährigen Schülerin oder des volljährigen Schülers.
 
 <sup>2</sup> Bei vorzeitigem Austritt besteht Anspruch auf eine Bestätigung über den Schulbesuch.
 
@@ -449,29 +451,29 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die Fachgruppen behandeln besondere Fragen ihres Fachs zuhanden der Rektorenkonferenz oder der Schulleitung. Sie organisieren sich selbst.
 
-# (5.) V. Eltern unmündiger Schülerinnen und Schüler\*
+# (5.) V. Eltern nicht volljähriger Schülerinnen und Schüler\*
 
-###### Art. 64\* Zusammenarbeit Schule und Eltern unmündiger Schülerinnen und Schüler
+###### Art. 64\* Zusammenarbeit Schule und Eltern nicht volljähriger Schülerinnen und Schüler\*
 
-<sup>1</sup> Schule und Eltern unmündiger Schülerinnen und Schüler arbeiten in Erziehung und Ausbildung zusammen.
+<sup>1</sup> Schule und Eltern nicht volljähriger Schülerinnen und Schüler arbeiten in Erziehung und Ausbildung zusammen.\*
 
-<sup>2</sup> Die Schule informiert in geeigneter Weise über wichtige Schulangelegenheiten, über besondere Schulanlässe und über Fragen, die für die Eltern unmündiger Schülerinnen und Schüler von Interesse sind.
+<sup>2</sup> Die Schule informiert in geeigneter Weise über wichtige Schulangelegenheiten, über besondere Schulanlässe und über Fragen, die für die Eltern nicht volljähriger Schülerinnen und Schüler von Interesse sind.\*
 
 ###### Art. 65\* Auskunft über Leistung und Verhalten
 
-<sup>1</sup> Schulleitung und Lehrpersonen informieren die Eltern unmündiger Schülerinnen und Schüler und geben ihnen Gelegenheit zur Aussprache, wenn Leistung oder Verhalten des Kindes zu Bemerkungen Anlass gibt.
+<sup>1</sup> Schulleitung und Lehrpersonen informieren die Eltern nicht volljähriger Schülerinnen und Schüler und geben ihnen Gelegenheit zur Aussprache, wenn Leistung oder Verhalten des Kindes zu Bemerkungen Anlass gibt.\*
 
-<sup>2</sup> Die Eltern unmündiger Schülerinnen und Schüler können Auskunft über Leistung und Verhalten des Kindes verlangen und in dessen Arbeiten Einsicht nehmen.
+<sup>2</sup> Die Eltern nicht volljähriger Schülerinnen und Schüler können Auskunft über Leistung und Verhalten des Kindes verlangen und in dessen Arbeiten Einsicht nehmen.\*
 
 ###### Art. 66\* Besuchsrecht
 
-<sup>1</sup> Die Eltern unmündiger Schülerinnen und Schüler können nach Absprache mit der Schulleitung Unterrichtsstunden des Kindes besuchen.
+<sup>1</sup> Die Eltern nicht volljähriger Schülerinnen und Schüler können nach Absprache mit der Schulleitung Unterrichtsstunden des Kindes besuchen.\*
 
 ###### Art. 66<sup>bis</sup>\* Mitwirkungspflicht und Ordnungsbusse
 
-<sup>1</sup> Die Eltern unmündiger Schülerinnen und Schüler stehen den Lehrpersonen und Schulleitungsmitgliedern für Gespräche und weitere Kontakte zur Verfügung. Sie informieren über die Schülerin oder den Schüler und die Familie, soweit es der Bildungsauftrag erfordert.
+<sup>1</sup> Die Eltern nicht volljähriger Schülerinnen und Schüler stehen den Lehrpersonen und Schulleitungsmitgliedern für Gespräche und weitere Kontakte zur Verfügung. Sie informieren über die Schülerin oder den Schüler und die Familie, soweit es der Bildungsauftrag erfordert.\*
 
-<sup>2</sup> Eltern unmündiger Schülerinnen und Schüler, welche die Schülerin oder den Schüler nicht zum Unterrichtsbesuch anhalten, können auf Antrag der Rektorin oder des Rektors vom zuständigen Departement verwarnt oder gebüsst werden. Die Ordnungsbusse beträgt je versäumter Schulhalbtag wenigstens Fr. 200.–, insgesamt höchstens Fr. 1000.–.
+<sup>2</sup> Eltern nicht volljähriger Schülerinnen und Schüler, welche die Schülerin oder den Schüler nicht zum Unterrichtsbesuch anhalten, können auf Antrag der Rektorin oder des Rektors vom zuständigen Departement verwarnt oder gebüsst werden. Die Ordnungsbusse beträgt je versäumter Schulhalbtag wenigstens Fr. 200.–, insgesamt höchstens Fr. 1000.–.\*
 
 # (6.) VI. Behörden
 
@@ -672,7 +674,9 @@ nGS 16-17
 | Art. 28 | geändert | 47–86 | 07.08.2012 | *keine Angabe* |
 | Art. 28, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 29 | geändert | 47–86 | 07.08.2012 | *keine Angabe* |
+| Art. 29, Abs. 1 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
 | Art. 29, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 29, Abs. 3 | eingefügt | 2023-057 | 08.08.2023 | 01.01.2024 |
 | Art. 30, Abs. 2 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
 | Art. 30, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 31, Abs. 1 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
@@ -685,6 +689,7 @@ nGS 16-17
 | Art. 36 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Gliederungstitel 2.4. | geändert | 47-38 | 29.11.2011 | *keine Angabe* |
 | Art. 36<sup>bis</sup> | eingefügt | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 36<sup>bis</sup>, Abs. 2 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
 | Art. 37 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 38 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 39 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
@@ -693,6 +698,8 @@ nGS 16-17
 | Art. 41 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 42 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 43 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 43, Abs. 1, a) | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
+| Art. 43, Abs. 1, b) | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
 | Art. 44 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 45 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 46 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
@@ -721,10 +728,19 @@ nGS 16-17
 | Art. 62, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 63 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Gliederungstitel 5. | geändert | 47-38 | 29.11.2011 | *keine Angabe* |
+| Gliederungstitel 5. | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
 | Art. 64 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 64 | Artikeltitel geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
+| Art. 64, Abs. 1 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
+| Art. 64, Abs. 2 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
 | Art. 65 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 65, Abs. 1 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
+| Art. 65, Abs. 2 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
 | Art. 66 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 66, Abs. 1 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
 | Art. 66<sup>bis</sup> | eingefügt | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 66<sup>bis</sup>, Abs. 1 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
+| Art. 66<sup>bis</sup>, Abs. 2 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
 | Gliederungstitel 6.1. | geändert | 30-89 | 06.04.1995 | *keine Angabe* |
 | Art. 67, Abs. 1 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
 | Art. 68, Abs. 1 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
@@ -903,6 +919,20 @@ nGS 16-17
 | 14.08.2018 | 01.06.2020 | Art. 80 | Artikeltitel geändert | 2019-045 |
 | 14.08.2018 | 01.06.2020 | Art. 80, Abs. 1 | geändert | 2019-045 |
 | 14.08.2018 | 01.06.2020 | Art. 81, Abs. 2 | geändert | 2019-045 |
+| 08.08.2023 | 01.01.2024 | Art. 29, Abs. 1 | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 29, Abs. 3 | eingefügt | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 36<sup>bis</sup>, Abs. 2 | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 43, Abs. 1, a) | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 43, Abs. 1, b) | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Gliederungstitel 5. | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 64 | Artikeltitel geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 64, Abs. 1 | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 64, Abs. 2 | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 65, Abs. 1 | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 65, Abs. 2 | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 66, Abs. 1 | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 66<sup>bis</sup>, Abs. 1 | geändert | 2023-057 |
+| 08.08.2023 | 01.01.2024 | Art. 66<sup>bis</sup>, Abs. 2 | geändert | 2023-057 |
 
 [^1]: ABl 1979, 1537.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
