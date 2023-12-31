@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordonnance du 9 mars 2007 sur la radio et la télévision (ORTV)"
 short: "ORTV"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-151-20230101-fr-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-151-20240101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur la radio et la télévision
 
 (ORTV)
 
-du 9 mars 2007 (État le 1<sup>er</sup> janvier 2023)
+du 9 mars 2007 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
-vu la loifédérale du 24 mars 2006 sur la radio et la télévision (LRTV)[^1],
+vu la loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)[^1],
 
 arrête:
 
@@ -100,21 +100,9 @@ Dans la mesure du possible, les diffuseurs de programmes de télévision nationa
 
 <sup>4</sup> Si les informations ou les mesures prises pour atteindre les proportions requises se révèlent insuffisantes, l’autorité de surveillance prend des mesures selon l’art. 89, al. 1, LRTV.
 
-###### Art. 6 Obligation de promouvoir les films suisses (art. 7, al. 2, LRTV)
+###### Art. 6[^6]
 
-<sup>1</sup>
-
-L’obligation de promouvoir des films suisses et des films coproduits par la Suisse et l’étranger s’applique à tous les diffuseurs de télévision nationaux ou régionaux-linguistiques:
-
-- a lorsque des longs métrages, des documentaires ou des films d’animation sont proposés dans leurs programmes suisses ou leurs programmes-cadres étrangers;
-- b.[^6] lorsque leurs charges d’exploitation s’élèvent à plus de 1 million de francs par année;
-- c. lorsqu’ils ne diffusent pas de programme ayant une faible activité d’antenne.[^7]
-
-<sup>2</sup> Les diffuseurs visés à l’al. 1 rendent compte dans leur rapport annuel des prestations fournies pour encourager le cinéma. L’OFCOM décide, d’entente avec l’Office fédéral de la culture, du montant d’une éventuelle taxe visant à promouvoir le cinéma. L’ensemble des dépenses consenties durant l’exercice pour l’achat, la production ou la coproduction de longs métrages, de documentaires ou de films d’animation suisses sont déduites.
-
-<sup>3</sup> L’affectation de la taxe visant à promouvoir le cinéma relève de l’art. 15, al. 2 et 3, de la loi fédérale du 14 décembre 2001 sur le cinéma[^8].
-
-###### Art. 7[^9] Adaptation des émissions de télévision pour les malentendants et les malvoyants sur les chaînes de la SSR (art. 7, al. 3, et 24, al. 3, LRTV)
+###### Art. 7[^7] Adaptation des émissions de télévision pour les malentendants et les malvoyants sur les chaînes de la SSR (art. 7, al. 3, et 24, al. 3, LRTV)
 
 <sup>1</sup>
 
@@ -135,17 +123,17 @@ La Société suisse de radiodiffusion et télévision (SSR) sous-titre ses contr
 
 <sup>7</sup> L’OFCOM examine tous les trois ans au moins la possibilité d’augmenter la proportion des émissions télévisées adaptées aux besoins des malentendants et des malvoyants. Si la réglementation en vigueur ne semble plus appropriée, le DETEC charge le Conseil fédéral de la modifier.
 
-###### Art. 8 Adaptation des émissions pour les malentendants et les malvoyants chez les autres diffuseurs de télévision (art. 7, al. 3 et 4, LRTV)[^10]
+###### Art. 8 Adaptation des émissions pour les malentendants et les malvoyants chez les autres diffuseurs de télévision (art. 7, al. 3 et 4, LRTV)[^8]
 
 <sup>1</sup> Les diffuseurs de programmes de télévision nationaux ou régionaux-linguistiques qui ne diffusent pas leur programme en collaboration avec la SSR doivent proposer aux malentendants ou aux malvoyants au moins une fois par semaine, aux heures de grande audience, une émission adaptée à leurs besoins.
 
-<sup>2</sup> L’OFCOM exempte les diffuseurs de l’obligation d’adapter les émissions pour les malentendants et les malvoyants si leurs charges d’exploitation annuelles n’atteignent pas 1 million de francs, si leur programme ne se prête pas à l’adaptation pour les malentendants et les malvoyants ou s’ils diffusent un programme ayant une faible activité d’antenne.[^11]
+<sup>2</sup> L’OFCOM exempte les diffuseurs de l’obligation d’adapter les émissions pour les malentendants et les malvoyants si leurs charges d’exploitation annuelles n’atteignent pas 1 million de francs, si leur programme ne se prête pas à l’adaptation pour les malentendants et les malvoyants ou s’ils diffusent un programme ayant une faible activité d’antenne.[^9]
 
-<sup>3</sup> Les diffuseurs de programmes de télévision régionaux titulaires d’une concession doivent sous-titrer au plus tard la deuxième diffusion de leur principale émission d’information ainsi que les rediffusions suivantes. Pour ceux qui diffusent leurs principales émissions d’information dans deux langues, cette disposition vaut pour chacune des deux langues.[^12]
+<sup>3</sup> Les diffuseurs de programmes de télévision régionaux titulaires d’une concession doivent sous-titrer au plus tard la deuxième diffusion de leur principale émission d’information ainsi que les rediffusions suivantes. Pour ceux qui diffusent leurs principales émissions d’information dans deux langues, cette disposition vaut pour chacune des deux langues.[^10]
 
-<sup>4</sup> L’OFCOM fixe à l’avance pour chaque diffuseur le montant maximum de l’indemnité en fonction des moyens à disposition et du montant prévu des dépenses imputables liées à l’exécution de l’obligation inscrite à l’al. 3. Le décompte définitif est établi dès que le diffuseur a remis son décompte final.[^13]
+<sup>4</sup> L’OFCOM fixe à l’avance pour chaque diffuseur le montant maximum de l’indemnité en fonction des moyens à disposition et du montant prévu des dépenses imputables liées à l’exécution de l’obligation inscrite à l’al. 3. Le décompte définitif est établi dès que le diffuseur a remis son décompte final.[^11]
 
-###### Art. 9[^14] Obligation de diffuser (art. 8, al. 1 à 3, LRTV)
+###### Art. 9[^12] Obligation de diffuser (art. 8, al. 1 à 3, LRTV)
 
 <sup>1</sup>
 
@@ -153,19 +141,19 @@ La SSR et tous les autres diffuseurs titulaires d’une concession en vertu de l
 
 - a. les communiqués urgents de la police;
 - b.
-  les communiqués suivants au sens de l’ordonnance du 11 novembre 2020 sur la protection de la population[^15]:[^16]
+  les communiqués suivants au sens de l’ordonnance du 11 novembre 2020 sur la protection de la population[^13]:[^14]
   - 1. messages d’alerte et consignes de comportement émanant des autorités, avis de fin d’alerte et informations sur l’assouplissement ou la levée des consignes de comportement,
   - 2. avertissements officiels concernant des dangers naturels et avis de séisme des niveaux 4 et 5 et annonces de fin d’alerte,
   - 3. rectifications de fausses alarmes,
   - 4. annonces de tests de sirènes;
-- c.[^17] les communiqués concernant la mise sur pied pour le service actif visés à l’art. 3 de l’ordonnance du 22 novembre 2017 sur la mobilisation de l’armée pour des services d’appui et des services actifs[^18].
+- c.[^15] les communiqués concernant la mise sur pied pour le service actif visés à l’art. 3 de l’ordonnance du 22 novembre 2017 sur la mobilisation de l’armée pour des services d’appui et des services actifs[^16].
 
 <sup>2</sup>
 
 Peuvent ordonner la diffusion:
 
 - a. les organes cantonaux compétents, lors d’événements dont la gestion incombe aux cantons;
-- b.[^19] les organes fédéraux compétents, notamment le commandement des Opérations, la Chancellerie fédérale ou la Centrale nationale d’alarme (CENAL), lors d’événements dont la gestion incombe à la Confédération;
+- b.[^17] les organes fédéraux compétents, notamment le commandement des Opérations, la Chancellerie fédérale ou la Centrale nationale d’alarme (CENAL), lors d’événements dont la gestion incombe à la Confédération;
 - c. les organes spécialisés de la Confédération responsables des alertes et des avis de séisme en vertu de l’OAL, en cas de danger naturel.
 
 <sup>3</sup> L’organe qui ordonne la diffusion veille à ce que les diffuseurs soient informés en temps voulu et de manière complète.
@@ -178,7 +166,7 @@ La diffusion a lieu:
 - b. gratuitement et avec indication de la source;
 - c. immédiatement; lors d’avertissements officiels concernant des dangers naturels et d’avis de séisme, la diffusion a lieu à la première occasion ou le plus vite possible; lors de tests de sirènes, elle a lieu à plusieurs reprises avant leur exécution;
 - d. en principe sans modification de contenu; les avis d’orages peuvent être adaptés sur le plan rédactionnel pour autant que leur contenu reste inchangé;
-- e.[^20] régulièrement, durant les 24 heures qui suivent la mise sur pied publique pour le service actif.
+- e.[^18] régulièrement, durant les 24 heures qui suivent la mise sur pied publique pour le service actif.
 
 <sup>5</sup> Le DETEC règle les détails de la diffusion.
 
@@ -197,7 +185,7 @@ La diffusion a lieu:
 Ne sont pas considérés comme de la publicité notamment:
 
 - a. les références au programme dans lequel celles-ci sont diffusées;
-- b.[^21] les références à des émissions diffusées dans d’autres programmes de la même société, sans mention publicitaire;
+- b.[^19] les références à des émissions diffusées dans d’autres programmes de la même société, sans mention publicitaire;
 - c. les références au matériel d’accompagnement diffusées sans contrepartie dont le contenu se rapporte directement à l’émission dans laquelle elles sont diffusées;
 - d. les brefs appels de fonds lancés pour des organisations d’utilité publique, pour autant que la contrepartie versée aux diffuseurs couvre au maximum les coûts de production.
 
@@ -209,9 +197,9 @@ Ne sont pas considérés comme de la publicité notamment:
 
 <sup>1</sup> La publicité doit être séparée de la partie rédactionnelle du programme par un signal acoustique ou optique particulier. Dans le domaine de la télévision, il convient d’utiliser le terme «publicité».
 
-<sup>1bis</sup> À la télévision, le signal n’est pas obligatoire pour les spots publicitaires d’une durée de 10 secondes au maximum diffusés isolément selon l’art. 18, al. 1, s’ils sont désignés en permanence et de manière clairement identifiable au moyen du terme «publicité».[^22]
+<sup>1bis</sup> À la télévision, le signal n’est pas obligatoire pour les spots publicitaires d’une durée de 10 secondes au maximum diffusés isolément selon l’art. 18, al. 1, s’ils sont désignés en permanence et de manière clairement identifiable au moyen du terme «publicité».[^20]
 
-<sup>2</sup> Les émissions publicitaires télévisées qui constituent une unité et durent plus de 60 secondes doivent être désignées en permanence et de manière clairement identifiable par le terme «publicité».[^23]
+<sup>2</sup> Les émissions publicitaires télévisées qui constituent une unité et durent plus de 60 secondes doivent être désignées en permanence et de manière clairement identifiable par le terme «publicité».[^21]
 
 <sup>3</sup> Les émissions publicitaires radiophoniques qui constituent une unité et ne sont pas clairement identifiables comme telles ne doivent pas durer plus de 60 secondes.
 
@@ -287,7 +275,7 @@ La publicité pour les boissons alcoolisées ne doit pas:
 
 <sup>3</sup> L’interdiction de publicité pour les objets soumis au vote populaire s’applique dès que l’autorité compétente a publié la date de la votation.
 
-###### Art. 18[^24] Insertion de publicité (art. 11, al. 1 et 13, al. 2, LRTV)
+###### Art. 18[^22] Insertion de publicité (art. 11, al. 1 et 13, al. 2, LRTV)
 
 <sup>1</sup> Les spots publicitaires peuvent être diffusés isolément entre les émissions et lors de la transmission d’événements sportifs.
 
@@ -309,13 +297,13 @@ Par tranche programmée de 30 minutes au moins, la publicité peut interrompre l
 
 <sup>7</sup> Les diffuseurs de programmes de radio non concessionnaires et les diffuseurs de programmes de télévision non concessionnaires qui ne peuvent pas être captés à l’étranger ne sont soumis à aucune restriction en matière d’insertion de publicité, à l’exception de celle prévue à l’al. 3.
 
-###### Art. 19[^25] Durée de la publicité (art. 11, al. 2, LRTV)
+###### Art. 19[^23] Durée de la publicité (art. 11, al. 2, LRTV)
 
-<sup>1</sup> Les spots publicitaires ne doivent pas dépasser douze minutes par heure d’horloge.[^26]
+<sup>1</sup> Les spots publicitaires ne doivent pas dépasser douze minutes par heure d’horloge.[^24]
 
 <sup>2</sup> Les diffuseurs de programmes de radio non concessionnaires et les diffuseurs de programmes de télévision non concessionnaires qui ne peuvent pas être captés à l’étranger ne sont soumis à aucune restriction quant à la durée de la publicité.
 
-###### Art. 20[^27] Mention du parrain (art. 12, al. 2 et 3, et 13, al. 4, LRTV)
+###### Art. 20[^25] Mention du parrain (art. 12, al. 2 et 3, et 13, al. 4, LRTV)
 
 <sup>1</sup> Les émissions parrainées doivent être clairement identifiées en tant que telles, par exemple avec la mention du nom, du logo ou d’un autre symbole, des produits et des services du parrain.
 
@@ -325,7 +313,7 @@ Par tranche programmée de 30 minutes au moins, la publicité peut interrompre l
 
 <sup>4</sup> Pendant la diffusion d’une émission télévisée, il est possible de rappeler les rapports de parrainage de manière brève (incrustation). Une incrustation par parrain est autorisée en l’espace de dix minutes. Les incrustations sont interdites dans les émissions pour enfants.
 
-###### Art. 21[^28] Placement de produits (art. 9, al. 1, 12, al. 3, et 13, al. 4, LRTV)
+###### Art. 21[^26] Placement de produits (art. 9, al. 1, 12, al. 3, et 13, al. 4, LRTV)
 
 <sup>1</sup> Les biens et les services mis à disposition par un parrain peuvent être intégrés dans l’émission (placement de produits). Le placement de produits est soumis aux dispositions sur le parrainage, pour autant que le présent article ne prévoie aucune règle dérogatoire.
 
@@ -350,15 +338,15 @@ Dans les programmes télévisés de la SSR, les émissions suivantes peuvent êt
 - b.
   les autres émissions:
   - 1. entre 18 h et 23 h: une fois par chaque tranche programmée de 90 minutes au moins,
-  - 2. le reste de la journée: une fois par tranche programmée de 30 minutes au moins.[^29]
+  - 2. le reste de la journée: une fois par tranche programmée de 30 minutes au moins.[^27]
 
-<sup>1bis</sup> Les émissions destinées aux enfants et les transmissions de services religieux ne doivent pas être interrompues par de la publicité.[^30]
+<sup>1bis</sup> Les émissions destinées aux enfants et les transmissions de services religieux ne doivent pas être interrompues par de la publicité.[^28]
 
 <sup>2</sup>
 
 Dans les programmes télévisés de la SSR:
 
-- a.[^31] les spots publicitaires et les formes publicitaires de longue durée ne doivent pas dépasser en tout 15 % du temps d’émission quotidien;
+- a.[^29] les spots publicitaires et les formes publicitaires de longue durée ne doivent pas dépasser en tout 15 % du temps d’émission quotidien;
 - b. entre 18h et 23h, le temps consacré aux spots publicitaires et aux formes publicitaires de longue durée ne doit, au total, pas excéder douze minutes par heure d’horloge;
 - c. pendant le reste de la journée, le temps consacré aux spots publicitaires ne doit pas excéder douze minutes par heure d’horloge.
 
@@ -370,11 +358,11 @@ Dans les programmes télévisés de la SSR:
 
 <sup>6</sup> Les références à des manifestations pour lesquelles la SSR a conclu un partenariat peuvent être diffusées en tant qu’autopromotion dans la mesure où elles servent principalement à fidéliser le public et que le partenariat n’a pas été conclu aux fins de financer le programme. Il y a partenariat lorsque, sur la base d’une collaboration instaurée entre le diffuseur et l’organisateur d’un événement public, le diffuseur s’engage à signaler l’événement dans son programme et qu’il bénéficie en contrepartie de facilités sur place et d’autres prestations apparentées.
 
-<sup>7</sup> Dans les programmes de radio de la SSR, la mention du parrain ne doit contenir que des éléments servant à son identification.[^32]
+<sup>7</sup> Dans les programmes de radio de la SSR, la mention du parrain ne doit contenir que des éléments servant à son identification.[^30]
 
 ###### Art. 23 Publicité et parrainage dans les autres services journalistiques de la SSR (art. 14, al. 3, LRTV)
 
-Dans les autres services journalistiques qui, hormis les programmes de radio et de télévision, sont nécessaires à l’exécution du mandat et sont financés par la redevance de radio-télévision (art. 25, al. 3, let. b, LRTV), la publicité et le parrainage sont interdits, excepté dans les cas suivants:[^33]
+Dans les autres services journalistiques qui, hormis les programmes de radio et de télévision, sont nécessaires à l’exécution du mandat et sont financés par la redevance de radio-télévision (art. 25, al. 3, let. b, LRTV), la publicité et le parrainage sont interdits, excepté dans les cas suivants:[^31]
 
 - a. les émissions parrainées qui ont été diffusées dans le programme et qui sont disponibles sur demande doivent être offertes avec la mention du parrain;
 - b. les émissions contenant de la publicité sur écran partagé ou de la publicité virtuelle diffusées dans le programme et qui sont disponibles sur demande peuvent être offertes en l’état;
@@ -391,7 +379,7 @@ Dans les autres services journalistiques qui, hormis les programmes de radio et 
 
 <sup>3</sup> L’annonce doit être faite dans le délai d’un mois.
 
-<sup>4</sup> Les diffuseurs non concessionnaires dont les charges d’exploitation s’élèvent au maximum à 1 million de francs par année sont exemptés de l’obligation d’annoncer.[^34]
+<sup>4</sup> Les diffuseurs non concessionnaires dont les charges d’exploitation s’élèvent au maximum à 1 million de francs par année sont exemptés de l’obligation d’annoncer.[^32]
 
 ###### Art. 25 Obligation d’annoncer les participations importantes détenues par le diffuseur dans d’autres entreprises (art. 16 LRTV)
 
@@ -401,7 +389,7 @@ Dans les autres services journalistiques qui, hormis les programmes de radio et 
 
 <sup>3</sup> L’annonce doit être faite dans le délai d’un mois.
 
-<sup>4</sup> Les diffuseurs non concessionnaires dont les charges d’exploitation s’élèvent au maximum à 1 million de francs par année sont exemptés de l’obligation d’annoncer.[^35]
+<sup>4</sup> Les diffuseurs non concessionnaires dont les charges d’exploitation s’élèvent au maximum à 1 million de francs par année sont exemptés de l’obligation d’annoncer.[^33]
 
 ###### Art. 26 Obligation de renseigner (art. 17, al. 2, let. a, LRTV)
 
@@ -412,7 +400,7 @@ L’obligation de renseigner selon l’art. 17, al. 2, let. a, LRTV s’applique
 
 ###### Art. 27 Rapport et comptes annuels (art. 18 LRTV)
 
-<sup>1</sup> Les diffuseurs concessionnaires, ainsi que les autres diffuseurs dont les charges d’exploitation s’élèvent à plus de 1 million de francs par année doivent présenter un rapport annuel.[^36]
+<sup>1</sup> Les diffuseurs concessionnaires, ainsi que les autres diffuseurs dont les charges d’exploitation s’élèvent à plus de 1 million de francs par année doivent présenter un rapport annuel.[^34]
 
 <sup>2</sup>
 
@@ -425,27 +413,27 @@ Le rapport annuel d’un diffuseur concessionnaire doit indiquer notamment:
 - e. le respect des exigences fixées à l’art. 7 LRTV ainsi que les droits et devoirs relevant de la concession et des dispositions légales, en particulier l’exécution du mandat de prestations;
 - f. le contenu du programme;
 - g. l’effectif;
-- h.[^37] les offres de formation et de formation continue destinées aux professionnels du programme;
+- h.[^35] les offres de formation et de formation continue destinées aux professionnels du programme;
 - i. la technique et la zone de diffusion;
-- j.[^38] …
-- k.[^39] les dépenses totales, tout en précisant les montants relatifs au personnel, au programme, à la diffusion et à la gestion;
+- j.[^36] …
+- k.[^37] les dépenses totales, tout en précisant les montants relatifs au personnel, au programme, à la diffusion et à la gestion;
 - l. les revenus totaux, tout en précisant les montants relatifs à la publicité et au parrainage.
 
 <sup>3</sup>
 
 Le rapport annuel d’un diffuseur non concessionnaire doit indiquer notamment:
 
-- a.[^40] les informations visées à l’al. 2, let. a, b, f, g et i;
+- a.[^38] les informations visées à l’al. 2, let. a, b, f, g et i;
 - b. l’identité ainsi que le pourcentage du capital ou des droits de vote des actionnaires et des autres associés titulaires d’un tiers au moins du capital ou des droits de vote du diffuseur, ainsi que leurs participations d’un tiers au moins dans d’autres entreprises du domaine des médias;
 - c. les participations du diffuseur à hauteur d’un tiers au moins du capital ou des droits de vote dans d’autres entreprises, ainsi que les participations de celles-ci d’un tiers au moins dans d’autres entreprises du domaine des médias;
 - d. le respect des exigences fixées à l’art. 7 LRTV ainsi que les droits et devoirs légaux;
-- e.[^41] les dépenses totales et les revenus totaux.
+- e.[^39] les dépenses totales et les revenus totaux.
 
 <sup>4</sup> L’OFCOM peut publier les informations des rapports annuels expressément mentionnées aux al. 2 et 3.
 
-<sup>5</sup> Tous les diffuseurs au bénéfice d’une concession doivent présenter des comptes annuels, se composant du compte de résultats, du bilan et de l’annexe, ainsi que le rapport de l’organe de révision. Le DETEC peut édicter des instructions pour la présentation des comptes et la tenue de la comptabilité séparée selon l’art. 41, al. 2, LRTV.[^42]
+<sup>5</sup> Tous les diffuseurs au bénéfice d’une concession doivent présenter des comptes annuels, se composant du compte de résultats, du bilan et de l’annexe, ainsi que le rapport de l’organe de révision. Le DETEC peut édicter des instructions pour la présentation des comptes et la tenue de la comptabilité séparée selon l’art. 41, al. 2, LRTV.[^40]
 
-<sup>6</sup> Le compte de résultats et le bilan doivent être établis selon un plan comptable spécifique.[^43]
+<sup>6</sup> Le compte de résultats et le bilan doivent être établis selon un plan comptable spécifique.[^41]
 
 <sup>7</sup> Le rapport et les comptes annuels doivent être remis à l’OFCOM avant la fin du mois d’avril de l’année suivante.
 
@@ -461,15 +449,15 @@ La durée d’enregistrement et de conservation des contributions dans les autre
 
 - a. pour les émissions diffusées dans le programme et disponibles sur demande: quatre mois à compter de la diffusion dans le programme;
 - b. pour les contributions publiées dans le même dossier consacré aux élections ou aux votations (art. 92, al. 4, LRTV): quatre mois à compter de la publication, mais au plus deux mois après le jour des élections ou des votations;
-- c. pour les autres contributions conçues par la rédaction: deux mois à compter de la publication.[^44]
+- c. pour les autres contributions conçues par la rédaction: deux mois à compter de la publication.[^42]
 
-<sup>4</sup> Les contributions publiées au moins 24 heures sans modification sont soumises à l’obligation d’enregistrement et de conservation visée à l’al. 3.[^45]
+<sup>4</sup> Les contributions publiées au moins 24 heures sans modification sont soumises à l’obligation d’enregistrement et de conservation visée à l’al. 3.[^43]
 
 ### Section 5 Statistique sur la radiodiffusion
 
 ###### Art. 29 Organisation (art. 19 LRTV)
 
-L’OFCOM assure la collecte et le traitement des données ainsi que les autres travaux statistiques nécessaires à l’établissement de la statistique (statistique sur la radiodiffusion) conformément à l’art. 19, al. 1, LRTV. Il collabore et coordonne ses travaux avec l’Office fédéral de la statistique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la statistique fédérale[^46].
+L’OFCOM assure la collecte et le traitement des données ainsi que les autres travaux statistiques nécessaires à l’établissement de la statistique (statistique sur la radiodiffusion) conformément à l’art. 19, al. 1, LRTV. Il collabore et coordonne ses travaux avec l’Office fédéral de la statistique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la statistique fédérale[^44].
 
 ###### Art. 30 Collecte des données (art. 19 LRTV)
 
@@ -502,7 +490,7 @@ L’OFCOM peut:
 
 ### Section 6 Dépôt légal
 
-###### Art. 33[^47] Archives de la SSR (art. 21 LRTV)
+###### Art. 33[^45] Archives de la SSR (art. 21 LRTV)
 
 <sup>1</sup> La SSR assure la conservation durable de ses émissions.
 
@@ -512,7 +500,7 @@ L’OFCOM peut:
 
 <sup>4</sup> Les coûts de la SSR sont pris en considération dans les ressources visées à l’art. 68*a*, al. 1, let. a, LRTV.
 
-###### Art. 33a[^48] Archives des autres diffuseurs suisses (art. 21 LRTV)
+###### Art. 33a[^46] Archives des autres diffuseurs suisses (art. 21 LRTV)
 
 <sup>1</sup> L’OFCOM peut soutenir des projets de conservation durable des émissions produites par d’autres diffuseurs suisses.
 
@@ -534,7 +522,7 @@ L’OFCOM peut:
 
 <sup>6</sup> L’OFCOM vérifie les recettes brutes annoncées et fixe le montant de la redevance. L’OFCOM peut aussi confier la vérification à des experts extérieurs.
 
-## Chapitre 2[^49] <br>Accord sur les services journalistiques de la SSR destinés à l’étranger (art. 28, al. 1, LRTV)
+## Chapitre 2[^47] <br>Accord sur les services journalistiques de la SSR destinés à l’étranger (art. 28, al. 1, LRTV)
 
 ###### Art. 35
 
@@ -546,18 +534,18 @@ L’accord entre le Conseil fédéral et la SSR sur les services journalistiques
 
 <sup>1</sup> Un programme de radio complémentaire sans but lucratif doit se différencier au niveau thématique, culturel et musical des autres programmes de radio concessionnaires qui émettent dans la même zone de desserte. Il doit notamment prendre en considération les minorités linguistiques et culturelles vivant dans la zone de desserte.
 
-<sup>2</sup> La diffusion de publicité n’est pas autorisée dans ce type de programme, à l’exception de l’autopromotion (y compris les références à des partenariats au sens de l’art. 22, al. 6), dans la mesure où celle-ci sert principalement à fidéliser le public.[^50]
+<sup>2</sup> La diffusion de publicité n’est pas autorisée dans ce type de programme, à l’exception de l’autopromotion (y compris les références à des partenariats au sens de l’art. 22, al. 6), dans la mesure où celle-ci sert principalement à fidéliser le public.[^48]
 
-###### Art. 37[^51]
+###### Art. 37[^49]
 
-###### Art. 38[^52] Zones de desserte (art. 39, al. 1, LRTV)
+###### Art. 38[^50] Zones de desserte (art. 39, al. 1, LRTV)
 
 Le nombre et l’étendue des zones de desserte pour lesquelles des concessions sont octroyées, ainsi que le mode de diffusion sont fixés:
 
 - a. à l’annexe 1 pour les diffuseurs de programmes radiophoniques;
 - b. à l’annexe 2 pour les diffuseurs de programmes de télévision.
 
-###### Art. 39[^53] Fixation de la quote-part de la redevance (art. 40 LRTV)
+###### Art. 39[^51] Fixation de la quote-part de la redevance (art. 40 LRTV)
 
 <sup>1</sup>
 
@@ -571,13 +559,13 @@ La quote-part annuelle de la redevance s’élève:
 
 <sup>3</sup> En règle générale, le DETEC examine la quote-part de la redevance des diffuseurs après cinq ans et la redéfinit le cas échéant.
 
-###### Art. 40[^54] Gestion des quotes-parts de la redevance par la Confédération (art. 68a et 109a LRTV)
+###### Art. 40[^52] Gestion des quotes-parts de la redevance par la Confédération (art. 68a et 109a LRTV)
 
-<sup>1</sup> Les soldes des quotes-parts de la redevance selon les art. 68*a* et 109*a*, al. 1 et 2, LRTV sont inscrits dans le bilan de la Confédération.[^55]
+<sup>1</sup> Les soldes des quotes-parts de la redevance selon les art. 68*a* et 109*a*, al. 1 et 2, LRTV sont inscrits dans le bilan de la Confédération.[^53]
 
 <sup>2</sup> L’OFCOM publie le produit et l’utilisation des quotes-parts selon l’al. 1.
 
-<sup>3</sup> Le produit non utilisé est pris en considération lors de la prochaine fixation des tarifs de la redevance.[^56]
+<sup>3</sup> Le produit non utilisé est pris en considération lors de la prochaine fixation des tarifs de la redevance.[^54]
 
 ###### Art. 41 Obligations du concessionnaire (art. 41, al. 1, LRTV)
 
@@ -617,7 +605,7 @@ L’appel d’offres public relatif à une concession doit contenir au moins:
 
 <sup>5</sup> Si des modifications extraordinaires interviennent entre la publication de l’appel d’offres et l’octroi de la concession, l’autorité concédante peut adapter, suspendre ou interrompre la procédure.
 
-###### Art. 44[^57] Concessions pour les programmes de courte durée (art. 45, al. 2, LRTV)
+###### Art. 44[^55] Concessions pour les programmes de courte durée (art. 45, al. 2, LRTV)
 
 <sup>1</sup> L’OFCOM peut octroyer des concessions pour la diffusion de programmes locaux ou régionaux de courte durée transmis par voie hertzienne terrestre. Un programme peut être diffusé pendant 30 jours au maximum, sur une période de 60 jours au maximum.
 
@@ -627,13 +615,13 @@ L’appel d’offres public relatif à une concession doit contenir au moins:
 
 <sup>4</sup> Ces concessions peuvent notamment être octroyées pour suivre un événement majeur qui se déroule dans la zone de desserte, soutenir des activités d’enseignement et de formation ou rendre compte d’activités réalisées avec des jeunes.
 
-## Chapitre 4[^58] Accord de prestations avec une agence de presse d’importance nationale (art. 68a, al. 1, let. b, LRTV)
+## Chapitre 4[^56] Accord de prestations avec une agence de presse d’importance nationale (art. 68a, al. 1, let. b, LRTV)
 
 ###### Art. 44a
 
 <sup>1</sup> Sur demande, le DETEC peut conclure un accord de prestations avec une agence de presse d’importance nationale dans le but de garantir l’information régionale et des prestations de base fiables pour toutes les régions linguistiques.
 
-<sup>2</sup> La Confédération peut participer aux coûts non couverts des prestations éligibles à hauteur de quatre millions de francs par année au maximum.[^59]
+<sup>2</sup> La Confédération peut participer aux coûts non couverts des prestations éligibles à hauteur de quatre millions de francs par année au maximum.[^57]
 
 <sup>3</sup> Le soutien peut être accordé lorsque l’agence tient une comptabilité subdivisée en secteurs et que cette compatibilité permet de prouver les coûts non couverts des secteurs soutenus.
 
@@ -641,7 +629,7 @@ L’appel d’offres public relatif à une concession doit contenir au moins:
 
 <sup>5</sup> L’accord de prestations est conclu à chaque fois pour une durée maximale de deux ans.
 
-<sup>6</sup> Les dispositions de la loi du 5 octobre 1990 sur les subventions[^60] est applicable.
+<sup>6</sup> Les dispositions de la loi du 5 octobre 1990 sur les subventions[^58] est applicable.
 
 # Titre 3 Transmission et conditionnement technique des programmes
 
@@ -662,7 +650,7 @@ Si un fournisseur de services de télécommunication diffuse un programme à acc
 - a. la transmission en bande étroite de données sous forme de texte et d’image;
 - b. plusieurs canaux sonores;
 - c. le signal de commande pour les enregistrements analogiques ou numériques;
-- d.[^61] des services destinés aux personnes atteintes de déficiences sensorielles au sens des art. 7, al. 3 et 4, et 24, al. 3, LRTV;
+- d.[^59] des services destinés aux personnes atteintes de déficiences sensorielles au sens des art. 7, al. 3 et 4, et 24, al. 3, LRTV;
 - e. pour la radio, des informations complémentaires associées au programme;
 - f. le système Dolby Digital;
 - g. des informations pour le guide électronique des programmes.
@@ -677,7 +665,7 @@ Si un fournisseur de services de télécommunication diffuse un programme à acc
 
 ###### Art. 47 Utilisation des fréquences pour la diffusion de programmes de radio et de télévision (art. 54, al. 4, LRTV, et art. 24, al. 1<sup>bis</sup>, LTC)
 
-<sup>1</sup> Le Conseil fédéral édicte des lignes directrices sur l’utilisation des fréquences qui, d’après le plan national d’attribution des fréquences (art. 25 de la LF du 30 avril 1997 sur les télécommunications[^62]), sont totalement ou partiellement prévues pour la diffusion de programmes de radio et de télévision, ainsi que sur l’octroi de concessions de radiocommunication pour ce genre de fréquences.
+<sup>1</sup> Le Conseil fédéral édicte des lignes directrices sur l’utilisation des fréquences qui, d’après le plan national d’attribution des fréquences (art. 25 de la LF du 30 avril 1997 sur les télécommunications[^60]), sont totalement ou partiellement prévues pour la diffusion de programmes de radio et de télévision, ainsi que sur l’octroi de concessions de radiocommunication pour ce genre de fréquences.
 
 <sup>2</sup> La Commission fédérale de la communication et les milieux intéressés sont consultés avant que des lignes directrices soient édictées.
 
@@ -712,9 +700,9 @@ Les coûts selon l’al. 1 doivent être fixés sur la base des éléments suiva
 
 <sup>2</sup> Le DETEC détermine la dépense minimale par personne desservie donnant droit à une contribution ainsi que les prestations imputables en tant que coûts.
 
-<sup>3</sup> Le crédit disponible est réparti entre les diffuseurs ayant droit à une contribution proportionnellement aux dépenses consenties par personne desservie. Le calcul se base sur les coûts d’exploitation liés à la diffusion et au transport du signal pour l’année précédente.[^63]
+<sup>3</sup> Le crédit disponible est réparti entre les diffuseurs ayant droit à une contribution proportionnellement aux dépenses consenties par personne desservie. Le calcul se base sur les coûts d’exploitation liés à la diffusion et au transport du signal pour l’année précédente.[^61]
 
-<sup>3bis</sup> Une contribution ne doit toutefois pas excéder un quart des coûts d’exploitation. Si, en raison de cette restriction, le crédit n’est pas distribué dans son intégralité, la somme restante est répartie selon le principe de l’al. 3 entre les ayants droit dont le quart des coûts d’exploitation n’est pas encore couvert par la contribution allouée.[^64]
+<sup>3bis</sup> Une contribution ne doit toutefois pas excéder un quart des coûts d’exploitation. Si, en raison de cette restriction, le crédit n’est pas distribué dans son intégralité, la somme restante est répartie selon le principe de l’al. 3 entre les ayants droit dont le quart des coûts d’exploitation n’est pas encore couvert par la contribution allouée.[^62]
 
 <sup>4</sup> Si une contribution est attribuée à un diffuseur, l’OFCOM fixe annuellement dans une décision le montant de la contribution à laquelle le diffuseur en question a droit. Si le diffuseur ne fournit pas dans le cadre de son rapport annuel les indications nécessaires en temps voulu (art. 27, al. 7) ou s’il les fournit de manière incomplète de sorte qu’elles ne peuvent pas être prises en compte pour le calcul des contributions au sens de l’al. 3, il perd tout droit à une contribution pour l’année concernée.
 
@@ -722,7 +710,7 @@ Les coûts selon l’al. 1 doivent être fixés sur la base des éléments suiva
 
 ### Section 3 Contributions aux investissements dans les nouvelles technologies
 
-###### Art. 50[^65] Technologies de diffusion à soutenir (art. 58 LRTV)
+###### Art. 50[^63] Technologies de diffusion à soutenir (art. 58 LRTV)
 
 <sup>1</sup> L’OFCOM peut verser des contributions pour l’introduction de la technologie «Terrestrial Digital Audio Broadcasting» (T-DAB).
 
@@ -730,7 +718,7 @@ Les coûts selon l’al. 1 doivent être fixés sur la base des éléments suiva
 
 <sup>3</sup> Les contributions pour un certain mode de diffusion peuvent être versées à un diffuseur pendant dix ans au maximum.
 
-###### Art. 51[^66] Types de contributions et calcul (art. 58 LRTV)
+###### Art. 51[^64] Types de contributions et calcul (art. 58 LRTV)
 
 <sup>1</sup> Les contributions pour l’introduction de nouvelles technologies de diffusion ne sont versées que sur demande.
 
@@ -740,7 +728,7 @@ Les coûts selon l’al. 1 doivent être fixés sur la base des éléments suiva
 
 <sup>4</sup> Si les moyens dont dispose l’OFCOM ne suffisent pas à satisfaire toutes les demandes qui remplissent les conditions, les contributions sont toutes réduites de manière proportionnelle l’année concernée. Le DETEC peut fixer un ordre de priorité.
 
-<sup>5</sup> La loi du 5 octobre 1990 sur les subventions[^67] est applicable.
+<sup>5</sup> La loi du 5 octobre 1990 sur les subventions[^65] est applicable.
 
 ## Chapitre 3 Diffusion sur des lignes
 
@@ -764,20 +752,20 @@ Le nombre maximal de programmes à diffuser gratuitement sur des lignes dans une
 
 - a. pour la diffusion analogique de programmes de radio: 25;
 - b. pour la diffusion numérique de programmes de radio: 50;
-- c.[^68] …
+- c.[^66] …
 - d. pour la diffusion numérique de programmes de télévision: 30.
 
 ###### Art. 54 Fournisseurs de services de télécommunication astreints à la diffusion (art. 59, al. 4, LRTV)
 
 <sup>1</sup> Sont astreints à la diffusion tous les fournisseurs de services de télécommunication qui diffusent des programmes dans 100 ménages au moins.
 
-<sup>1bis</sup> Le DETEC peut lever l’obligation de diffuser des programmes de télévision en mode analogique selon les art. 59 et 60 LRTV pour autant que ces programmes soient diffusés en mode numérique et reçus en mode numérique par une large majorité du public. Il peut le faire pour tous les programmes ou pour certains programmes seulement, dans tout le pays ou dans certaines régions seulement.[^69]
+<sup>1bis</sup> Le DETEC peut lever l’obligation de diffuser des programmes de télévision en mode analogique selon les art. 59 et 60 LRTV pour autant que ces programmes soient diffusés en mode numérique et reçus en mode numérique par une large majorité du public. Il peut le faire pour tous les programmes ou pour certains programmes seulement, dans tout le pays ou dans certaines régions seulement.[^67]
 
-<sup>2</sup> …[^70]
+<sup>2</sup> …[^68]
 
-<sup>3</sup> …[^71]
+<sup>3</sup> …[^69]
 
-###### Art. 55[^72]
+###### Art. 55[^70]
 
 ## Chapitre 4 Conditionnement technique
 
@@ -791,11 +779,11 @@ Le nombre maximal de programmes à diffuser gratuitement sur des lignes dans une
 
 <sup>4</sup> Le fournisseur de services de télécommunication ne peut utiliser à d’autres fins les données reçues dans le cadre de l’application mentionnée à l’al. 3, ni les transmettre à d’autres unités commerciales, filiales, entreprises partenaires ou tiers.
 
-# Titre 4[^73] Redevance de radio-télévision
+# Titre 4[^71] Redevance de radio-télévision
 
 ## Chapitre 1 Redevance des ménages
 
-###### Art. 57[^74] Montant de la redevance (art. 68a LRTV)
+###### Art. 57[^72] Montant de la redevance (art. 68a LRTV)
 
 La redevance annuelle par ménage s’élève:
 
@@ -860,7 +848,7 @@ Sont exonérés du paiement de la redevance:
 
 ###### Art. 63 Présentation des comptes et révision (art. 69d, al. 2, LRTV)
 
-<sup>1</sup> L’organe de perception tient sa comptabilité et présente ses comptes selon des normes comptables reconnues en vertu de l’art 962*a* du code des obligations (CO)[^75] et de l’ordonnance du 21 novembre 2012 sur les normes comptables reconnues[^76].
+<sup>1</sup> L’organe de perception tient sa comptabilité et présente ses comptes selon des normes comptables reconnues en vertu de l’art 962*a* du code des obligations (CO)[^73] et de l’ordonnance du 21 novembre 2012 sur les normes comptables reconnues[^74].
 
 <sup>2</sup> L’organe de perception est soumis à une révision ordinaire.
 
@@ -880,7 +868,7 @@ Dans les 30 jours suivant la fin du premier, du deuxième et du troisième trime
 - d. les exonérations de la redevance en application des art. 69*b* et 109*c* LRTV ainsi que de l’art. 61, al. 4;
 - e. le nombre de personnes employées par l’organe de perception.
 
-<sup>2</sup> L’organe de perception présente à l’OFCOM le rapport de gestion, le rapport de révision détaillé de l’organe de révision (art. 728*b*, al. 1, CO[^77]) ainsi que le décompte de l’encaissement de la redevance au plus tard fin avril de l’année suivante.
+<sup>2</sup> L’organe de perception présente à l’OFCOM le rapport de gestion, le rapport de révision détaillé de l’organe de révision (art. 728*b*, al. 1, CO[^75]) ainsi que le décompte de l’encaissement de la redevance au plus tard fin avril de l’année suivante.
 
 <sup>3</sup> L’OFCOM approuve le décompte annuel de l’encaissement de la redevance.
 
@@ -890,7 +878,7 @@ Dans les 30 jours suivant la fin du premier, du deuxième et du troisième trime
 
 ###### Art. 65 Publication des comptes annuels, du rapport de révision et du rapport d’activité (art. 69e, al. 4, LRTV)
 
-L’organe de perception publie au plus tard fin avril de l’année suivante les comptes annuels (art. 958, al. 2, CO[^78]), le rapport de révision (art. 728*b*, al. 2, CO) ainsi que le rapport d’activité contenant les indications mentionnées à l’art. 64, al. 1.
+L’organe de perception publie au plus tard fin avril de l’année suivante les comptes annuels (art. 958, al. 2, CO[^76]), le rapport de révision (art. 728*b*, al. 2, CO) ainsi que le rapport d’activité contenant les indications mentionnées à l’art. 64, al. 1.
 
 ###### Art. 66 Versement de la redevance (art. 69e LRTV)
 
@@ -902,7 +890,7 @@ L’organe de perception verse les produits aux ayants droit dont les noms lui o
 
 Les cantons et les communes transmettent à l’organe de perception:
 
-- a. les données mentionnées à l’art. 6, let. a à h, j, o à s et u de la loi du 23 juin 2006 sur l’harmonisation de registres (LHR)[^79];
+- a. les données mentionnées à l’art. 6, let. a à h, j, o à s et u de la loi du 23 juin 2006 sur l’harmonisation de registres (LHR)[^77];
 - b. d’autres données selon l’art. 7 LHR, nécessaires à l’identification des personnes assujetties et à la facturation.
 
 <sup>2</sup> Les données sont fournies sous une forme structurée et standardisée, via la plateforme informatique et de communication de la Confédération. L’OFCOM fixe dans une directive les caractères spécifiques des données sur la base du catalogue officiel (art. 4, al. 4, LHR) et détermine les normes applicables à la transmission des données et à la correction des données lacunaires.
@@ -921,13 +909,13 @@ Le DFAE met à la disposition de l’organe de perception les données suivantes
 - b. adresse;
 - c. date de naissance;
 - d. données concernant les cartes de légitimation;
-- e.[^80] numéro AVS.
+- e.[^78] numéro AVS.
 
 <sup>2</sup> Les données doivent être transmises à l’organe de perception mensuellement dans les trois premiers jours ouvrables du mois via la plateforme informatique et de communication de la Confédération. Chaque transmission comprend des données complètes sur chaque caractère de données. L’OFCOM détermine dans une directive les normes applicables à la transmission des données et à la correction des données lacunaires.
 
 ## Chapitre 2 Redevance des entreprises
 
-###### Art. 67b[^81] Montant de la redevance (art. 68a, al. 1, et 70 LRTV)
+###### Art. 67b[^79] Montant de la redevance (art. 68a, al. 1, et 70 LRTV)
 
 <sup>1</sup> Le chiffre d’affaires annuel minimum pour l’assujettissement d’une entreprise à la redevance s’élève à 500 000 francs.
 
@@ -952,7 +940,7 @@ Le DFAE met à la disposition de l’organe de perception les données suivantes
 | o. Tranche 15 | de 180 000 000 à 399 999 999 | 19 170 |
 | p. Tranche 16 | de 400 000 000 à 699 999 999 | 26 915 |
 | q. Tranche 17 | de 700 000 000 à 999 999 999 | 37 790 |
-| r. Tranche 18 | 1 000 000 000 et plus | 49 925.[^82] |
+| r. Tranche 18 | 1 000 000 000 et plus | 49 925.[^80] |
 
 ###### Art. 67c Groupes d’assujettissement (art. 70 LRTV)
 
@@ -960,9 +948,9 @@ Le DFAE met à la disposition de l’organe de perception les données suivantes
 
 <sup>2</sup> L’établissement du chiffre d’affaires total d’un groupe d’assujettissement se fait en additionnant tous les chiffres d’affaires des membres du groupe.
 
-<sup>3</sup> Le groupe d’assujettissement est soumis à la redevance à la place de ses membres. La responsabilité solidaire des membres du groupe est régie par les art. 15, al. 1, let. c, de la loi du 12 juin 2009 sur la TVA (LTVA)[^83] et 22 de l’ordonnance du 27 novembre 2009 régissant la taxe sur la valeur ajoutée (OTVA)[^84].
+<sup>3</sup> Le groupe d’assujettissement est soumis à la redevance à la place de ses membres. La responsabilité solidaire des membres du groupe est régie par les art. 15, al. 1, let. c, de la loi du 12 juin 2009 sur la TVA (LTVA)[^81] et 22 de l’ordonnance du 27 novembre 2009 régissant la taxe sur la valeur ajoutée (OTVA)[^82].
 
-<sup>4</sup> La constitution, les modifications dans la composition, la dissolution et la représentation des groupes d’assujettissement se fondent par analogie sur l’art. 13 LTVA ainsi que sur les art. 15 à 17, 18, al. 1, 2 et 3, let. a, 19 et 20, al. 1 et 2, OTVA. Les demandes de constitution d’un groupe ou d’adhésion à un groupe ainsi que les annonces de démission ou de dissolution d’un groupe doivent être communiquées par écrit à l’Administration fédérale des contributions (AFC) au plus tard 15 jours après le début d’une année civile. Les communications tardives ne sont prises en compte que l’année suivante.[^85]
+<sup>4</sup> La constitution, les modifications dans la composition, la dissolution et la représentation des groupes d’assujettissement se fondent par analogie sur l’art. 13 LTVA ainsi que sur les art. 15 à 17, 18, al. 1, 2 et 3, let. a, 19 et 20, al. 1 et 2, OTVA. Les demandes de constitution d’un groupe ou d’adhésion à un groupe ainsi que les annonces de démission ou de dissolution d’un groupe doivent être communiquées par écrit à l’Administration fédérale des contributions (AFC) au plus tard 15 jours après le début d’une année civile. Les communications tardives ne sont prises en compte que l’année suivante.[^83]
 
 <sup>5</sup> La participation à un groupe d’assujettissement présuppose que l’entreprise délie par écrit l’AFC du secret fiscal par rapport à la représentation du groupe, dans la mesure où cela est utile pour la perception et l’encaissement de la redevance.
 
@@ -970,7 +958,7 @@ Le DFAE met à la disposition de l’organe de perception les données suivantes
 
 <sup>1</sup> Le regroupement des services autonomes d’une collectivité publique assujettis à la TVA est aussi considéré comme une entreprise au sens de l’art. 70, al. 2, LRTV.
 
-<sup>2</sup> Les regroupements sont régis par l’art. 12, al. 1 et 2, LTVA[^86] ainsi que par l’art. 12, al. 1, OTVA[^87]. L’art. 67*c*, al. 2, 4 et 5, est applicable par analogie.
+<sup>2</sup> Les regroupements sont régis par l’art. 12, al. 1 et 2, LTVA[^84] ainsi que par l’art. 12, al. 1, OTVA[^85]. L’art. 67*c*, al. 2, 4 et 5, est applicable par analogie.
 
 <sup>3</sup> Le paiement de la redevance incombe à la collectivité publique dont relèvent les services concernés.
 
@@ -982,14 +970,14 @@ Le DFAE met à la disposition de l’organe de perception les données suivantes
 
 <sup>3</sup> Si l’AFC n’a pas facturé la redevance ou s’il apparaît que la facture n’est pas correcte, elle procède au recouvrement ou au remboursement du montant en question.
 
-###### Art. 67f[^88] Remboursement
+###### Art. 67f[^86] Remboursement
 
 La redevance est remboursée sur demande aux entreprises dont le chiffre d’affaires est inférieur à un million de francs si, au cours de l’exercice pour lequel la redevance a été perçue:
 
 - a. elles sont enregistré un bénéfice qui se montait à moins de dix fois la redevance, ou
 - b. elles ont affiché une perte.
 
-###### Art. 67g[^89] Versement de la redevance (art. 70a LRTV)
+###### Art. 67g[^87] Versement de la redevance (art. 70a LRTV)
 
 <sup>1</sup> L’AFC verse chaque mois le produit net de la perception de la redevance des entreprises à l’OFCOM ou adresse une facture à celui-ci en cas d’excédent de dépenses.
 
@@ -1011,7 +999,7 @@ L’AFC publie au plus tard fin avril de l’année suivante au moins des inform
 
 - a. le nombre d’entreprises assujetties à la redevance, par catégorie tarifaire;
 - b. les créances facturées, encaissées et suspendues, par catégorie tarifaire;
-- c.[^90] …
+- c.[^88] …
 - d. les pertes sur débiteur;
 - e. les intérêts moratoires facturés;
 - f. les taxations d’office, par catégorie tarifaire;
@@ -1047,7 +1035,7 @@ L’OFCOM publie annuellement:
 
 <sup>3</sup> L’extrait doit être diffusé après la fin de l’événement public ou de la partie autonome de celui-ci.
 
-###### Art. 69[^91] Accès direct aux événements publics (art. 72, al. 3, let. a, LRTV)
+###### Art. 69[^89] Accès direct aux événements publics (art. 72, al. 3, let. a, LRTV)
 
 <sup>1</sup>
 
@@ -1130,7 +1118,7 @@ Le règlement interne de l’autorité d’examen des plaintes (art. 85, al. 2, 
 
 <sup>2</sup> Ils facturent les frais de procédure aux diffuseurs concernés en fonction du temps consacré.
 
-<sup>3</sup> Le tarif à l’heure est de 230 francs.[^92]
+<sup>3</sup> Le tarif à l’heure est de 230 francs.[^90]
 
 # Titre 7 Émoluments
 
@@ -1138,7 +1126,7 @@ Le règlement interne de l’autorité d’examen des plaintes (art. 85, al. 2, 
 
 <sup>1</sup> Les émoluments perçus selon l’art. 100 LRTV sont calculés en fonction du temps consacré.
 
-<sup>2</sup> Le tarif à l’heure est de 210 francs.[^93]
+<sup>2</sup> Le tarif à l’heure est de 210 francs.[^91]
 
 <sup>3</sup> Un émolument est perçu pour la détermination de la redevance de concession lorsque le comportement du diffuseur génère une charge extraordinaire.
 
@@ -1148,7 +1136,7 @@ Le règlement interne de l’autorité d’examen des plaintes (art. 85, al. 2, 
 
 ###### Art. 79 Réduction de l’émolument (art. 100 LRTV)
 
-<sup>1</sup> Pour l’octroi, la modification ou l’annulation d’une concession relative à la diffusion d’un programme de radio ou de télévision, le tarif à l’heure applicable est de 84 francs (tarif réduit).[^94]
+<sup>1</sup> Pour l’octroi, la modification ou l’annulation d’une concession relative à la diffusion d’un programme de radio ou de télévision, le tarif à l’heure applicable est de 84 francs (tarif réduit).[^92]
 
 <sup>2</sup>
 
@@ -1159,25 +1147,25 @@ Peuvent bénéficier d’une réduction supplémentaire de l’émolument visé 
 
 ###### Art. 80 Champ d’application de l’ordonnance générale sur les émoluments (art. 100 LRTV)
 
-Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^95] sont applicables.
+Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^93] sont applicables.
 
 # Titre 8 Dispositions finales
 
-## Chapitre 1 Exécution et abrogation du droit en vigueur[^96]
+## Chapitre 1 Exécution et abrogation du droit en vigueur[^94]
 
-###### Art. 80a[^97] Exécution (art. 103 et 104, al. 2, LRTV)[^98]
+###### Art. 80a[^95] Exécution (art. 103 et 104, al. 2, LRTV)[^96]
 
 <sup>1</sup> Le DETEC établit les directives administratives et techniques.
 
-<sup>2</sup> L’OFCOM peut conclure des accords internationaux de nature technique ou administrative qui entrent dans le champ d’application de la présente ordonnance.[^99]
+<sup>2</sup> L’OFCOM peut conclure des accords internationaux de nature technique ou administrative qui entrent dans le champ d’application de la présente ordonnance.[^97]
 
-<sup>3</sup> L’OFCOM peut représenter la Confédération dans des organisations internationales.[^100]
+<sup>3</sup> L’OFCOM peut représenter la Confédération dans des organisations internationales.[^98]
 
 ###### Art. 81 Abrogation du droit en vigueur
 
-L’ordonnance du 6 octobre 1997 sur la radio et la télévision[^101] est abrogée.
+L’ordonnance du 6 octobre 1997 sur la radio et la télévision[^99] est abrogée.
 
-## Chapitre 2[^102] Dispositions transitoires relatives à la modification du 25 mai 2016
+## Chapitre 2[^100] Dispositions transitoires relatives à la modification du 25 mai 2016
 
 ### Section 1 Affectation des excédents après répartition de la quote-part de la redevance
 
@@ -1239,9 +1227,9 @@ La contribution en faveur des diffuseurs ayant droit à une quote-part de la red
 
 ###### Art. 86 Date du remplacement (art. 109b, al. 2, LRTV)
 
-<sup>1</sup> Le remplacement de la redevance de réception par la redevance de radio-télévision (changement de système) aura lieu le 1<sup>er</sup> janvier 2019.[^103]
+<sup>1</sup> Le remplacement de la redevance de réception par la redevance de radio-télévision (changement de système) aura lieu le 1<sup>er</sup> janvier 2019.[^101]
 
-<sup>2</sup> Jusqu’au changement de système, l’organe suisse de perception des redevances de réception des programmes de radio et de télévision (actuel organe de perception) encaisse la redevance de réception conformément à l’ancien droit (art. 58 à 70 et 101 de la LF du 24 mars 2006 sur la radio et la télévision [LRTV 2006][^104] ainsi qu’art. 57 à 67[^105]).
+<sup>2</sup> Jusqu’au changement de système, l’organe suisse de perception des redevances de réception des programmes de radio et de télévision (actuel organe de perception) encaisse la redevance de réception conformément à l’ancien droit (art. 58 à 70 et 101 de la LF du 24 mars 2006 sur la radio et la télévision [LRTV 2006][^102] ainsi qu’art. 57 à 67[^103]).
 
 <sup>3</sup> La nouvelle redevance de radio-télévision est perçue dès le changement de système.
 
@@ -1249,7 +1237,7 @@ La contribution en faveur des diffuseurs ayant droit à une quote-part de la red
 
 <sup>1</sup> La redevance de réception est perçue jusqu’au changement de système.
 
-<sup>2</sup> L’actuel organe de perception facture dans les douze derniers mois avant le changement de système les redevances pour la période restante suivant le mode d’échelonnement en vigueur (art. 60*a*, al. 2[^106]).
+<sup>2</sup> L’actuel organe de perception facture dans les douze derniers mois avant le changement de système les redevances pour la période restante suivant le mode d’échelonnement en vigueur (art. 60*a*, al. 2[^104]).
 
 <sup>3</sup>
 
@@ -1298,7 +1286,7 @@ Le DFAE met à la disposition de l’organe de perception les données nécessai
 
 <sup>1</sup>
 
-Dans la mesure où ces données sont disponibles, l’actuel organe de perception met à la disposition du nouvel organe de perception, au plus tard 18 mois après l’entrée en vigueur de la présente disposition, les données suivantes concernant les personnes exonérées (ancien art. 64[^107]):
+Dans la mesure où ces données sont disponibles, l’actuel organe de perception met à la disposition du nouvel organe de perception, au plus tard 18 mois après l’entrée en vigueur de la présente disposition, les données suivantes concernant les personnes exonérées (ancien art. 64[^105]):
 
 - a. nom et prénom;
 - b. adresse;
@@ -1306,11 +1294,11 @@ Dans la mesure où ces données sont disponibles, l’actuel organe de perceptio
 - d. langue de correspondance;
 - e. nom et prénom des personnes vivant dans le même ménage privé que la personne exonérée.
 
-<sup>2</sup> Les détails sont régis par l’ancien art. 66, al. 3[^108].
+<sup>2</sup> Les détails sont régis par l’ancien art. 66, al. 3[^106].
 
 ###### Art. 92 Abandon du système de la redevance de réception (art. 109b LRTV)
 
-<sup>1</sup> Dès le changement de système, les art. 68 à 70 et 101, al. 1, LRTV 2006[^109] ainsi que les anciens art. 57 à 67[^110] de la présente ordonnance continuent à s’appliquer aux faits qui se sont produits jusqu’au changement de système, y compris les compétences, dans la mesure où le présent article ne prévoit pas de règle dérogatoire.
+<sup>1</sup> Dès le changement de système, les art. 68 à 70 et 101, al. 1, LRTV 2006[^107] ainsi que les anciens art. 57 à 67[^108] de la présente ordonnance continuent à s’appliquer aux faits qui se sont produits jusqu’au changement de système, y compris les compétences, dans la mesure où le présent article ne prévoit pas de règle dérogatoire.
 
 <sup>2</sup> Après le changement de système, le DETEC peut confier, pour une période limitée, la perception de la redevance de réception ainsi que les tâches qui y sont liées à l’actuel organe de perception ou à un autre organe externe.
 
@@ -1320,7 +1308,7 @@ Dans la mesure où ces données sont disponibles, l’actuel organe de perceptio
 
 <sup>5</sup> Après la cessation des activités de l’actuel organe de perception, le nouvel organe de perception reprend les actes de défaut de biens pour les redevances de réception impayées.
 
-<sup>6</sup> Le délai de prescription des redevances de réception continue à être régi par l’ancien art. 61, al. 3[^111].
+<sup>6</sup> Le délai de prescription des redevances de réception continue à être régi par l’ancien art. 61, al. 3[^109].
 
 <sup>7</sup> Les coûts de l’organe externe et de l’OFCOM pour les tâches visées aux al. 2 et 4 sont couverts par le produit de la redevance de réception. Si ce montant n’y suffit pas, les coûts sont couverts par le produit de la redevance de radio-télévision.
 
@@ -1367,7 +1355,7 @@ Les appareils aptes à la réception de programmes de radio ou de télévision s
 
 <sup>4</sup> L’organe de perception informe l’OFCOM au sujet des ménages nouvellement assujettis et de leurs membres.
 
-## Chapitre 2a[^112] Disposition transitoire concernant la modification du 25 octobre 2017 (art. 45, al. 1<sup>bis</sup>, LRTV)
+## Chapitre 2a[^110] Disposition transitoire concernant la modification du 25 octobre 2017 (art. 45, al. 1<sup>bis</sup>, LRTV)
 
 ###### Art. 96a
 
@@ -1375,15 +1363,15 @@ Les appareils aptes à la réception de programmes de radio ou de télévision s
 
 <sup>2</sup> À la date d’échéance de la concession, le DETEC peut modifier les concessions ou refuser la prolongation sans indemnisation, pour autant qu’un changement des conditions de fait ou de droit l’exige.
 
-## Chapitre 2b[^113] Disposition transitoire concernant la modification <br>du 16 septembre 2022
+## Chapitre 2b[^111] Disposition transitoire concernant la modification <br>du 16 septembre 2022
 
 ###### Art. 96b
 
-Pour les concessions octroyées en vertu des art. 38 et 43 LRTV et valables à la date de l’entrée en vigueur de la modification du 16 septembre 2022, les anciennes versions des annexes 1 et 2[^114] sont applicables jusqu’au 31 décembre 2024.
+Pour les concessions octroyées en vertu des art. 38 et 43 LRTV et valables à la date de l’entrée en vigueur de la modification du 16 septembre 2022, les anciennes versions des annexes 1 et 2[^112] sont applicables jusqu’au 31 décembre 2024.
 
 ## Chapitre 3 Entrée en vigueur (art. 114, al. 2, LRTV)
 
-###### Art. 97[^115]
+###### Art. 97[^113]
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2007.
 
@@ -1405,10 +1393,10 @@ Dans la présente annexe, on entend par:
 
 ## 2 Technologie de diffusion et responsabilités
 
-- 2.1 Les programmes de radio sont diffusés par voie hertzienne terrestre dans la norme DAB+ conformément au plan national d’attribution des fréquences[^116].
-- 2.2 L’autorité concédante octroie les fréquences DAB+ conformément à l’art. 22, al. 2, let. a, de la loi du 30 avril 1997 sur les télécommunications[^117].
+- 2.1 Les programmes de radio sont diffusés par voie hertzienne terrestre dans la norme DAB+ conformément au plan national d’attribution des fréquences[^114].
+- 2.2 L’autorité concédante octroie les fréquences DAB+ conformément à l’art. 22, al. 2, let. a, de la loi du 30 avril 1997 sur les télécommunications[^115].
 - 2.3 L’autorité concédante fixe les paramètres techniques et les capacités de transmission dans la concession de radiocommunication DAB+.
-- 2.4 Le concessionnaire de radiocommunication est habilité à utiliser le spectre de fréquences selon les caractéristiques techniques et opérationnelles telles que définies dans le descriptif technique du réseau visé à l’art. 18 de l’ordonnance du 18 novembre 2020 sur l’utilisation du spectre des fréquences de radiocommunication[^118].
+- 2.4 Le concessionnaire de radiocommunication est habilité à utiliser le spectre de fréquences selon les caractéristiques techniques et opérationnelles telles que définies dans le descriptif technique du réseau visé à l’art. 18 de l’ordonnance du 18 novembre 2020 sur l’utilisation du spectre des fréquences de radiocommunication[^116].
 - 2.5 Le descriptif technique du réseau est délivré par l’autorité concédante. Si la Commission fédérale de la communication est l’autorité concédante, elle peut déléguer cette tâche à l’OFCOM.
 
 ## 3 Obligations de diffuser des concessionnaires de radiocommunication
@@ -1420,7 +1408,7 @@ Dans la présente annexe, on entend par:
 
 ### 3.2 Obligations de la SSR
 
-- 3.2.1 La SSR diffuse en priorité ses propres programmes de radio conformément à la concession SSR[^119] ainsi que des programmes de tiers à accès garanti. Elle peut diffuser des programmes de tiers sans droits d’accès si les besoins relatifs aux programmes de radio propres et à accès garanti sont couverts.
+- 3.2.1 La SSR diffuse en priorité ses propres programmes de radio conformément à la concession SSR[^117] ainsi que des programmes de tiers à accès garanti. Elle peut diffuser des programmes de tiers sans droits d’accès si les besoins relatifs aux programmes de radio propres et à accès garanti sont couverts.
 - 3.2.2 En accord avec les autorités compétentes, la SSR met aussi à disposition le spectre de fréquences pour des services de données qui servent à protéger la population et qui ne sont pas commerciaux, comme les sirènes d’alarme. Une telle utilisation nécessite l’autorisation préalable de l’OFCOM et ne doit pas entraver la diffusion de programmes de radio selon le ch. 3.2.1.
 - 3.2.3 La SSR doit garantir, pour la diffusion des programmes prévus dans la concession, un objectif de réception de PI95 pour au moins 99 % de la population dans les zones linguistiques, régionales et locales.
 - 3.2.4 Elle doit garantir, pour la diffusion des programmes, un objectif de réception de MO99 sur au moins 99 % du réseau des routes nationales et cantonales.
@@ -1538,117 +1526,115 @@ Dans la langue de la région linguistique correspondante:
 [^3]: Nouvelle expression selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965). Il a été tenu compte de cette mod. dans tout le texte.
 [^4]: Introduite par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3667).
 [^5]: Nouvelle expression selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
-[^8]: RS 443.1
-[^9]: Nouvelle teneur selon le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^11]: Introduit par le ch. I de l’O du 12 mars 2010 (RO 2010 965). Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
-[^12]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^13]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^14]: Nouvelle teneur selon l’art. 23 al. 2 de l’O du 18 août 2010 sur l’alarme, en vigueur depuis le 1er janv. 2011 (RO 2010 5179).
-[^15]: RS 520.12
-[^16]: Nouvelle teneur selon l’annexe 3 ch. II 7 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
-[^17]: Introduite par l’art. 16 de l’O du 22 nov. 2017, sur la mobilisation de l’armée pour des services d’appui et des services actifs. en vigueur depuis le 1er janv. 2018 (RO 2017 7525)
-[^18]: RS 519.2
-[^19]: Nouvelle teneur selon l’art. 16 de l’O du 22 nov. 2017, sur la mobilisation de l’armée pour des services d’appui et des services actifs. en vigueur depuis le 1er janv. 2018 (RO 2017 7525)
-[^20]: Introduite par l’art. 16 de l’O du 22 nov. 2017, sur la mobilisation de l’armée pour des services d’appui et des services actifs. en vigueur depuis le 1er janv. 2018 (RO 2017 7525)
-[^21]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^22]: Introduit par le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^6]: Abrogé par l’art. 38 de l’O du 6 sept. 2023 sur le quota des films européens et les investissements dans le cinéma suisse, avec effet au 1er janv. 2024 (RO 2023 533).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^9]: Introduit par le ch. I de l’O du 12 mars 2010 (RO 2010 965). Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
+[^10]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^11]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^12]: Nouvelle teneur selon l’art. 23 al. 2 de l’O du 18 août 2010 sur l’alarme, en vigueur depuis le 1er janv. 2011 (RO 2010 5179).
+[^13]: RS 520.12
+[^14]: Nouvelle teneur selon l’annexe 3 ch. II 7 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
+[^15]: Introduite par l’art. 16 de l’O du 22 nov. 2017, sur la mobilisation de l’armée pour des services d’appui et des services actifs. en vigueur depuis le 1er janv. 2018 (RO 2017 7525)
+[^16]: RS 519.2
+[^17]: Nouvelle teneur selon l’art. 16 de l’O du 22 nov. 2017, sur la mobilisation de l’armée pour des services d’appui et des services actifs. en vigueur depuis le 1er janv. 2018 (RO 2017 7525)
+[^18]: Introduite par l’art. 16 de l’O du 22 nov. 2017, sur la mobilisation de l’armée pour des services d’appui et des services actifs. en vigueur depuis le 1er janv. 2018 (RO 2017 7525)
+[^19]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^20]: Introduit par le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5219).
+[^28]: Introduit par le ch. I de l’O du 13 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5219).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5219).
-[^30]: Introduit par le ch. I de l’O du 13 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5219).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5219).
-[^32]: Introduit par le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^30]: Introduit par le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
 [^35]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
+[^36]: Abrogée par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 3849).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
-[^38]: Abrogée par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 3849).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
-[^41]: Introduite par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3667).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3667).
-[^44]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^45]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^46]: RS 431.011
-[^47]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^48]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3667).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 526).
-[^51]: Abrogé par le ch. I de l’O du 25 mai 2016, avec effet au 1er juil. 2016 (RO 2016 2151).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er août 2007 (RO 2007 3555).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
+[^39]: Introduite par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3667).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3667).
+[^42]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^43]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^44]: RS 431.011
+[^45]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^46]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3667).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 526).
+[^49]: Abrogé par le ch. I de l’O du 25 mai 2016, avec effet au 1er juil. 2016 (RO 2016 2151).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er août 2007 (RO 2007 3555).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
+[^54]: Introduit par le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
 [^56]: Introduit par le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
-[^58]: Introduit par le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
-[^60]: RS 616.1
-[^61]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^62]: RS 784.10
-[^63]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
-[^64]: Introduit par le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^67]: RS 616.1
-[^68]: Abrogée par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 3849).
-[^69]: Introduit par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3667).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
+[^58]: RS 616.1
+[^59]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^60]: RS 784.10
+[^61]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^62]: Introduit par le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^65]: RS 616.1
+[^66]: Abrogée par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 3849).
+[^67]: Introduit par le ch. I de l’O du 15 juin 2012, en vigueur depuis le 1er août 2012 (RO 2012 3667).
+[^68]: Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 3849).
+[^69]: Introduit par le ch. I de l’O du 12 mars 2010 (RO 2010 965). Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 3849).
 [^70]: Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 3849).
-[^71]: Introduit par le ch. I de l’O du 12 mars 2010 (RO 2010 965). Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 3849).
-[^72]: Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 3849).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
+[^73]: RS 220
+[^74]: RS 221.432
 [^75]: RS 220
-[^76]: RS 221.432
-[^77]: RS 220
-[^78]: RS 220
-[^79]: RS 431.02
-[^80]: Nouvelle teneur selon l’annexe ch. II 26 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^81]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5519).
-[^82]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
-[^83]: RS 641.20
-[^84]: RS 641.201
-[^85]: Nouvelle teneur selon le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
-[^86]: RS 641.20
-[^87]: RS 641.201
-[^88]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
-[^90]: Abrogée par le ch. I de l’O du 29 août 2018, avec effet au 1er oct. 2018 (RO 2018 3209).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
-[^92]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5855).
-[^94]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5855).
-[^95]: RS 172.041.1
-[^96]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^97]: Introduit par le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^76]: RS 220
+[^77]: RS 431.02
+[^78]: Nouvelle teneur selon l’annexe ch. II 26 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5519).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
+[^81]: RS 641.20
+[^82]: RS 641.201
+[^83]: Nouvelle teneur selon le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
+[^84]: RS 641.20
+[^85]: RS 641.201
+[^86]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 1461).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 29 août 2018, en vigueur depuis le 1er oct. 2018 (RO 2018 3209).
+[^88]: Abrogée par le ch. I de l’O du 29 août 2018, avec effet au 1er oct. 2018 (RO 2018 3209).
+[^89]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3849).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5855).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5855).
+[^93]: RS 172.041.1
+[^94]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^95]: Introduit par le ch. I de l’O du 12 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 965).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
 [^98]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^99]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^101]: [RO 1997 2903, 1999 1845, 2001 1680, 2002 1915 art. 20 3482, 2003 4789, 2004 4531, 2006 959 4395]
-[^102]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5519).
-[^104]: RO 2007 737
-[^105]: RO 2007 787 6657, 2010 5219, 2014 3849
-[^106]: RO 2010 5219
-[^107]: RO 2007 787 6657
-[^108]: RO 2007 787
-[^109]: RO 2007 737
-[^110]: RO 2007 787 6657, 2010 5219, 2014 3849
-[^111]: RO 2007 787
-[^112]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 5931).
-[^113]: Introduit par le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 526).
-[^114]: RO 2007 3555; 2012 3667; 2014 3849; 2016 2151; 2017 5931
-[^115]: Anciennement art. 83.
-[^116]: Le plan national d’attribution des fréquences peut être consulté gratuitement sur le site de l’Office fédéral de la communication à l’adresse suivante: www.ofcom.admin.ch > Fréquences et antennes > Plan national d’attribution des fréquences.
-[^117]: RS 784.10
-[^118]: RS 784.102.1
-[^119]: Le texte de la concession SSR peut être consulté à l’adresse suivante: www.ofcom.admin.ch > Médias électroniques > Infos sur les diffuseurs > SRG SSR > Octroi de concession.
+[^99]: [RO 1997 2903, 1999 1845, 2001 1680, 2002 1915 art. 20 3482, 2003 4789, 2004 4531, 2006 959 4395]
+[^100]: Introduit par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2151).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er nov. 2017 (RO 2017 5519).
+[^102]: RO 2007 737
+[^103]: RO 2007 787 6657, 2010 5219, 2014 3849
+[^104]: RO 2010 5219
+[^105]: RO 2007 787 6657
+[^106]: RO 2007 787
+[^107]: RO 2007 737
+[^108]: RO 2007 787 6657, 2010 5219, 2014 3849
+[^109]: RO 2007 787
+[^110]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 5931).
+[^111]: Introduit par le ch. I de l’O du 16 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 526).
+[^112]: RO 2007 3555; 2012 3667; 2014 3849; 2016 2151; 2017 5931
+[^113]: Anciennement art. 83.
+[^114]: Le plan national d’attribution des fréquences peut être consulté gratuitement sur le site de l’Office fédéral de la communication à l’adresse suivante: www.ofcom.admin.ch > Fréquences et antennes > Plan national d’attribution des fréquences.
+[^115]: RS 784.10
+[^116]: RS 784.102.1
+[^117]: Le texte de la concession SSR peut être consulté à l’adresse suivante: www.ofcom.admin.ch > Médias électroniques > Infos sur les diffuseurs > SRG SSR > Octroi de concession.
