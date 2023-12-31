@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2219"
 title: "REGLEMENT über den allgemeinen Steuerbezug und das Abrechnungsverfahren"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223646/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/247756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18215"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 REGLEMENT
 über den allgemeinen Steuerbezug und das Abrechnungsverfahren
 (Steuerbezugsreglement; BezR)
-(vom 4. Dezember 20181; Stand am 1. Januar 2023)
+(vom 4. Dezember 20181; Stand am 1. Januar 2024)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 224 und Artikel 270 des Gesetzes vom
-26. September 2010 über die direkten Steuern im Kanton Uri2,
+gestützt auf Artikel 224 und Artikel 270 des Gesetzes vom 26. September
+2010 über die direkten Steuern im Kanton Uri2,
 beschliesst:
 1. Abschnitt:
 
@@ -44,10 +44,12 @@ d) die Sondersteuern auf Liquidationsgewinnen;
 e) die Nachsteuern und die Steuerbussen der natürlichen Personen;
 f) die Steuern auf Kapitalleistungen aus Vorsorge;
 g) ...3
-
+h) die Zinsen, Bussen und Gebühren im Zusammenhang mit Forderungen
+nach diesem Absatz.
 AB vom 27. Dezember 2018
 RB 3.2211
-Aufgehoben gemäss RRB vom 17. November 2020, in Kraft gesetzt auf den 1. Januar 2021 (AB vom 27. November 2020).
+Aufgehoben gemäss RRB vom 17. November 2020, in Kraft gesetzt auf den 1. Januar
+2021 (AB vom 27. November 2020).
 1
 2
 3
@@ -55,8 +57,6 @@ Aufgehoben gemäss RRB vom 17. November 2020, in Kraft gesetzt auf den 1. Januar
 1
 
 3.2219
-h) die Zinsen, Bussen und Gebühren im Zusammenhang mit Forderungen
-nach diesem Absatz.
 2 Das Amt für Finanzen bezieht für den Kanton, die Einwohnergemeinden
 
 und die Landeskirchen oder deren Kirchgemeinden:
@@ -126,17 +126,17 @@ durch die Gewährung von Zahlungserleichterungen nicht berührt.
 3 Der Regierungsrat setzt den Verzugszins für jedes Kalenderjahr fest und
 
 gibt ihn im Anhang zu diesem Reglement bekannt.
-Artikel 6
+Artikel 65
 
 Mahn- und weitere Gebühren
 
-1 Für die zweite und jede weitere Mahnung beträgt die Gebühr je 20
+1 Für die zweite und jede weitere Mahnung beträgt die Gebühr je 30
 
 Franken.
 
 2 Wird der Steuerbetrag auf Mahnung hin nicht bezahlt, beträgt die Gebühr
 
-für die Einleitung der Betreibung 20 Franken.
+für die Einleitung der Betreibung 30 Franken.
 
 3 Weitere Inkassogebühren von Dritten werden der steuerpflichtigen Person
 
@@ -171,6 +171,9 @@ Teilweise einbringliche Beträge
 
 Nur teilweise eingebrachte Steuerbeträge sind im Verhältnis der definitiven
 Steuerbeträge auf die anspruchsberechtigten Steuerhoheiten aufzuteilen.
+Fassung gemäss RRB vom 7. November 2023, in Kraft gesetzt auf den 1. Januar 2024
+(AB vom 17. November 2023).
+5
 
 3
 
@@ -179,15 +182,19 @@ Artikel 10
 
 Geringfügigkeit
 
-Die Bezugsbehörden fordern geringfügige Steuerbeträge einschliesslich
+1 Die Bezugsbehörden fordern geringfügige Steuerbeträge einschliesslich
+
 Zinsen, Bussen und Gebühren nicht ein, wenn sie gesamthaft 20 Franken
 nicht übersteigen. Diese Beträge sind zugunsten der steuerpflichtigen
 Person auszubuchen.
+2 Geringfügige Steuerguthaben zugunsten der steuerpflichtigen Person sind
+
+auszubuchen, wenn sie gesamthaft 5 Franken nicht übersteigen. 6
 3. Abschnitt:
 
 Abrechnungsverfahren
 
-Artikel 11
+Artikel 117
 
 Ablieferung und Abrechnung
 
@@ -195,21 +202,42 @@ Ablieferung und Abrechnung
 
 die Einwohnergemeinden und die Kirchgemeinden verantwortlich.
 
-2 Die eingegangenen Steuern sind monatlich anteilmässig dem Kanton und
+2 Die eingegangenen Steuern nach Artikel 2 Absatz 1 sowie Artikel 2
 
-den Einwohnergemeinden jeweils mit Valuta 5. und 20. zu überweisen,
-soweit der Betrag an das berechtigte Gemeinwesen 10 000 Franken übersteigt.
+Absatz 2 Buchstabe a und d sind monatlich anteilmässig dem Kanton, den
+Einwohnergemeinden und den Landeskirchen oder deren Kirchgemeinden
+jeweils spätestens mit Valuta 5. und 20. zu überweisen.
+3 Die eingegangenen Quellensteuern sind quartalsweise anteilmässig dem
 
-3 Die eingegangenen Steuern sind den Landeskirchen oder deren Kirchge-
+Kanton, den Einwohnergemeinden und den Landeskirchen oder deren
+Kirchgemeinden jeweils spätestens innerhalb von 40 Tagen nach Quartalsende zu überweisen.
 
-meinden monatlich jeweils mit Valuta 20. des Monats zu überweisen, soweit
-der Betrag 5 000 Franken an das berechtigte Gemeinwesen übersteigt.
-4 Fällt der 5. oder 20. des Monats auf einen Samstag, auf einen Sonntag
+4 Die eingegangenen Grundstückgewinnsteuern sind quartalsweise anteil-
 
-oder staatlich anerkannten Feiertag, wird der Betrag am Werktag davor
+mässig dem Kanton und den Einwohnergemeinden jeweils spätestens Ende
+des Folgemonats zu überweisen.
+5 Die eingegangenen Erbschaftssteuern sind einmal jährlich anteilmässig
+
+dem Kanton und den Einwohnergemeinden jeweils spätestens bis Ende
+Januar des Folgejahres zu überweisen.
+
+6 Fällt der 5. oder 20. des Monats auf einen Samstag, auf einen Sonntag
+
+oder staatlich anerkannten Feiertag, wird der Betrag am Werktag danach
 überwiesen. Im Januar kann im Zusammenhang mit dem Jahresabschluss
 ein anderer Ablieferungsmodus zur Anwendung kommen. Die Gemeinden
 sind darüber rechtzeitig zu informieren.
+
+Eingefügt durch RRB vom 7. November 2023, in Kraft gesetzt auf den 1. Januar 2024
+(AB vom 17. November 2023).
+7
+Fassung gemäss RRB vom 7. November 2023, in Kraft gesetzt auf den 1. Januar 2024
+(AB vom 17. November 2023).
+6
+
+4
+
+3.2219
 4. Abschnitt:
 
 Schlussbestimmung
@@ -219,23 +247,25 @@ Artikel 12
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2019 in Kraft.
+
 Im Namen des Regierungsrats
 Der Landammann: Roger Nager
 Der Kanzleidirektor: Roman Balli
 Anhang:
 – Ausgleichs-, Vergütungs- und Verzugszinsen
 
-4
+5
 
 3.2219
 Anhang
-Ausgleichs-, Vergütungs- und Verzugszinsen5
+Ausgleichs-, Vergütungs- und Verzugszinsen8
 Jahr
 
 Ausgleichs- und Vergütungszins
 
 Verzugszins
 
+2024
 2023
 2022
 2021
@@ -246,6 +276,7 @@ Verzugszins
 2016
 2015
 
+1,0 %
 0,25 %
 0,25 %
 0,25 %
@@ -256,6 +287,7 @@ Verzugszins
 0,5 %
 1,0 %
 
+4,5 %
 4,0 %
 4,0 %
 4,0 %
@@ -266,8 +298,8 @@ Verzugszins
 4,0 %
 4,5 %
 
-Fassung gemäss RRB vom 8. November 2022, in Kraft gesetzt auf den 1. Januar 2023
-(AB vom 18. November 2022).
-5
+Fassung gemäss RRB vom 7. November 2023, in Kraft gesetzt auf den 1. Januar 2024
+(AB vom 17. November 2023).
+8
 
-5
+6
