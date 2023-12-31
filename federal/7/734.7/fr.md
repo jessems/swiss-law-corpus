@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20230901-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi <br>sur l’approvisionnement en électricité
 
 (LApEl)
 
-du 23 mars 2007 (État le 1<sup>er</sup> septembre 2023)
+du 23 mars 2007 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -445,15 +445,15 @@ La société nationale a notamment les tâches suivantes:
 
 <sup>4</sup> Lorsque l’accomplissement de ses tâches l’exige, la société nationale peut proposer à l’ElCom d’exproprier un propriétaire. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^37] ne sont pas applicables.
 
-###### Art. 20a[^38] Contrôle de sécurité relatif aux personnes
+###### Art. 20a[^38] Contrôle de loyauté
 
-<sup>1</sup> Les personnes chargées auprès de la société nationale du réseau de transport de tâches dans le cadre desquelles elles peuvent influer sur la sécurité du réseau de transport et sur le caractère fiable et performant de son exploitation doivent se soumettre périodiquement à un contrôle de sécurité.
+<sup>1</sup> Les personnes auxquelles la société nationale du réseau de transport attribue des fonctions critiques ou extrêmement critiques sont périodiquement soumises à un contrôle de loyauté visant à évaluer le risque pour la sécurité.
 
-<sup>2</sup> La teneur du contrôle ainsi que la collecte des données se fondent sur l’art. 20 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^39]. Le traitement de ces données est autorisé.
+<sup>2</sup> Le Conseil fédéral désigne les groupes de personnes soumises au contrôle. Il s’en tient au strict nécessaire.
 
-<sup>3</sup> La demande de contrôle est faite par la société nationale du réseau de transport. Le résultat, accompagné d’une justification sommaire, doit lui être communiqué.
+<sup>3</sup> Les services spécialisés chargés des contrôles de sécurité relatifs aux personnes au sens de l’art. 31, al. 2, de la loi du 18 décembre 2020 sur la sécurité de l’information[^39] réalisent le contrôle. La procédure est régie par les dispositions de cette loi relatives au contrôle de sécurité, qui s’appliquent par analogie.
 
-<sup>4</sup> Le Conseil fédéral désigne les personnes qui doivent se soumettre au contrôle et règle la procédure de contrôle.
+<sup>4</sup> La société nationale du réseau de transport demande que le contrôle soit effectué. Le résultat du contrôle lui est communiqué et brièvement motivé.
 
 # Chapitre 4 Commission de l’électricité
 
@@ -662,8 +662,8 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^35]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
 [^36]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
 [^37]: RS 711
-[^38]: Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^39]: RS 120
+[^38]: Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon l’annexe 1 ch. 15 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
+[^39]: RS 128
 [^40]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
 [^41]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
 [^42]: Introduit par le ch. III de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
