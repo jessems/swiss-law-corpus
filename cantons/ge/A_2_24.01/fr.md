@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2023-09-02"
-source: "https://www.lexfind.ch/tolv/232242/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 2 septembre 2023
+Dernières modifications au 1er janvier 2024
 
 Règlement sur l’organisation des
 institutions de droit public
@@ -239,31 +239,15 @@ b) vice-président
 c) membre
 65 francs par heure
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
-Art. 11(1) Fondation Eclosion (art. 3, al. 1, lettre s, et 22, al. 1, de la loi)
-1 La rémunération annuelle des membres du conseil de la Fondation Eclosion est fixée comme suit :
-a) président
-15 000 francs
+Art. 11(11)
+Art. 12(1)
+
+Fondation pour les zones agricoles spéciales (art. 3, al. 1, lettre v, et 22, al. 1, de la loi)
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
-b) vice-président
-10 000 francs(4)
-c) président de commission
-15 000 francs
-d) membre
-aucune
-2 Les jetons de présence des membres du conseil de la Fondation Eclosion sont les suivants :
-a) président
-aucun
-b) vice-président
-aucun
-c) président de commission
-aucun
-c) membre
-65 francs par heure
-3 Il n’y a pas d’indemnités forfaitaires pour frais.
-Art. 12(1) Fondation pour les zones agricoles spéciales (art. 3, al. 1, lettre v, et 22, al. 1, de la loi)
 1 La rémunération annuelle des membres du conseil de la Fondation pour les zones agricoles spéciales est
+
 fixée comme suit :
 a) président
 1 800 francs
@@ -326,23 +310,27 @@ Art. 19(1)
 
 Fondation en faveur de la formation professionnelle et continue (art. 22, al. 1, de la loi ainsi
 qu’art. 69, al. 3, de la loi sur la formation professionnelle, du 15 juin 2007)
-Source SILGENEVE PUBLIC, 4
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 1 La rémunération annuelle des membres du conseil de la Fondation en faveur de la formation professionnelle
-
 et continue est fixée comme suit :
 a) président
-aucune
-b) membre
-aucune
+4 000 francs
+b) vice-président
+2 500 francs
+c) membre
+Aucune(10)
 2 Les jetons de présence des membres du conseil de la Fondation en faveur de la formation professionnelle et
 continue sont les suivants :
 a) président
-85 francs par heure
-b) membre
-65 francs par heure
+100 francs par heure
+b) vice-président
+100 francs par heure
+c) membre
+100 francs par heure(10)
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
+Source SILGENEVE PUBLIC, 4
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
+
 Art. 20(1)
 
 Autorité cantonale de surveillance des fondations et des institutions de prévoyance (art. 22,
@@ -410,11 +398,7 @@ Fondation de droit public du musée d’art moderne et contemporain – Fondamco
 musée d’art moderne et contemporain – Fondamco, du 17 décembre 2004)
 1 Les membres du conseil de la Fondation de droit public du musée d’art moderne et contemporain – Fondamco
 ne sont pas rémunérés.
-Source SILGENEVE PUBLIC, 5
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 2 Il n’y a pas d’indemnités forfaitaires pour frais.
-
 Art. 24(1) Modalités de versement de la rémunération (art. 22, al. 1, de la loi)
 1 Au sein d’un conseil d’administration, la rémunération des fonctions de président, de vice-président et de
 président de commission n’est pas cumulable.
@@ -422,7 +406,11 @@ président de commission n’est pas cumulable.
 la séance.
 3 Si un membre du conseil cesse d’exercer ses fonctions en cours d’année, l’indemnité annuelle lui est versée
 pro rata temporis.
+Source SILGENEVE PUBLIC, 5
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 4 Toute indemnité ou tout jeton de présence touché par un membre du conseil dans le cadre de la représentation
+
 de l’institution au sein d’une autre entité est reversé à l’institution. L’institution reverse au membre une somme
 à concurrence du montant versé, mais au maximum selon le tarif des jetons de présence. Lorsque le membre
 du conseil est nommé président de l’entité externe, le montant maximal des jetons de présence est porté à
@@ -474,11 +462,7 @@ probatoire au 31 décembre de l’année précédant l’élection.
 probatoire au 31 décembre de l’année précédant l’élection et avec un taux d’activité supérieur ou égal à 50%.
 Art. 31(1) Organisation du scrutin (art. 39 et 47, al. 3 de la loi)
 1 Les institutions organisent le scrutin.
-Source SILGENEVE PUBLIC, 6
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 2 Les départements chargés de leur surveillance fixent par arrêté au plus tard 6 semaines avant la fin du scrutin
-
 le délai pour le dépôt des listes de candidats, la date de l’élection et la date du dépouillement.
 3 Les candidats ne peuvent se présenter que s’ils sont appuyés par 10 signatures de membres du personnel
 ayant le droit de vote.
@@ -487,6 +471,9 @@ ayant le droit de vote.
 6 Les institutions peuvent faire appel au service des votations et élections notamment pour le dépouillement ou
 le vote électronique. L’article 33 du règlement d’application de la loi sur l’exercice des droits politiques, du
 12 décembre 1994, est applicable.
+Source SILGENEVE PUBLIC, 6
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 Art. 31A(8) Respect de la parité : principe (art. 15, al. 3, et 15A à 15C de la loi)
 1 Lorsque plusieurs personnes doivent être élues, il doit y avoir autant de candidates élues que de candidats
 élus.
@@ -538,6 +525,16 @@ Modifications :
 chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9,
 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
 21, 22, 23, 24, 25, 34/c, 36
+2. n.t. : 15/1
+3. a. : 15, 16, 17, 18, 24/6
+4. n.t. : 11/1b
+5. n.t. : 6 (note), 6/1 phr. 1
+6. n. : 4A, 4B
+7. n. : 25A
+8. n. : 31A, 31B
+9. n.t. : 29, 31B/2
+10. n.t. : 19/1, 19/2
+11. a. : 11
 
 Date
 d'adoption
@@ -553,18 +550,6 @@ vigueur
 
 29.08.2018
 
-Source SILGENEVE PUBLIC, 7
-
-rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
-2. n.t. : 15/1
-3. a. : 15, 16, 17, 18, 24/6
-4. n.t. : 11/1b
-5. n.t. : 6 (note), 6/1 phr. 1
-6. n. : 4A, 4B
-7. n. : 25A
-8. n. : 31A, 31B
-9. n.t. : 29, 31B/2
-
 14.11.2018
 30.01.2019
 12.06.2019
@@ -573,6 +558,8 @@ rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public
 16.12.2020
 05.07.2023
 30.08.2023
+20.12.2023
+20.12.2023
 
 01.01.2019
 06.02.2019
@@ -582,5 +569,10 @@ rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public
 23.12.2020
 12.07.2023
 02.09.2023
+23.12.2023
+01.01.2024
+Source SILGENEVE PUBLIC, 7
+
+rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
 
 Source SILGENEVE PUBLIC, 8
