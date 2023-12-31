@@ -4,8 +4,8 @@ sr: "172.211.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/797"
 title: "Verordnung vom 18. November 2015 über das Informationssystem VIP-Service (IVIPS-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-797-20230901-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2015-797-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Informationssystem VIP-Service
 
 (IVIPS-Verordnung)
 
-vom 18. November 2015 (Stand am 1. September 2023)
+vom 18. November 2015 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -110,7 +110,7 @@ Die folgenden Stellen können für die nachstehenden Zwecke alle Daten im IVIPS 
 
 <sup>3</sup> Die oder der Anwendungsverantwortliche bildet die Schnittstelle zwischen der Systemadministratorin oder dem Systemadministrator und den Benutzerinnen und Benutzern. Sie oder er ist beim Protokoll EDA angestellt.
 
-# 3. Abschnitt: Datenschutz und Informatiksicherheit
+# 3. Abschnitt: Datenschutz und Informationssicherheit[^2]
 
 ###### Art. 10 Sorgfaltspflichten
 
@@ -122,10 +122,10 @@ Die folgenden Stellen können für die nachstehenden Zwecke alle Daten im IVIPS 
 
 <sup>1</sup>
 
-Die Daten- und die Informatiksicherheit richten sich nach:
+Die Daten- und die Informationssicherheit richten sich nach:[^3]
 
-- a.[^2] der Datenschutzverordnung vom 31. August 2022[^3];
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^4].[^5]
+- a.[^4] der Datenschutzverordnung vom 31. August 2022[^5];
+- b.[^6] der Informationssicherheitsverordnung vom 8. November 2023[^7].[^8]
 
 <sup>2</sup> Das Protokoll EDA erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -211,7 +211,10 @@ Anhang
 ## 6 Personen, die den Schutz der Personen gemäss <br>den Ziffern 1–5 wahrnehmen
 
 [^1]: SR 172.010
-[^2]: Fassung gemäss Anhang 2 Ziff. II 23 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^3]: SR 235.11
-[^4]: SR 120.73
-[^5]: Fassung gemäss Anhang Ziff. 7 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^2]: Fassung gemäss Anhang 2 Ziff. II 10 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^3]: Fassung gemäss Anhang 2 Ziff. II 10 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^4]: Fassung gemäss Anhang 2 Ziff. II 23 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^5]: SR 235.11
+[^6]: Fassung gemäss Anhang 2 Ziff. II 10 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^7]: SR 128.1
+[^8]: Fassung gemäss Anhang Ziff. 7 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
