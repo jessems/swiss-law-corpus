@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Verordnung vom 15. September 2017 über die Informationssysteme im Berufsbildungs- und im Hochschulbereich (IBH-V)"
 short: "IBH-V"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-574-20230901-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-574-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Informationssysteme <br>im Berufsbildungs- und im Hochsc
 
 (IBH-V)
 
-vom 15. September 2017 (Stand am 1. September 2023)
+vom 15. September 2017 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -298,10 +298,10 @@ Die Rechte der betroffenen Personen, insbesondere das Auskunftsrecht und das Rec
 
 <sup>1</sup>
 
-Die Daten- und die Informatiksicherheit richten sich nach:
+Die Daten- und die Informationssicherheit richten sich nach:[^19]
 
-- a.[^19] dem Datenschutzgesetz vom 25. September 2020[^20] und seinen Ausführungsbestimmungen;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^21].[^22]
+- a.[^20] dem Datenschutzgesetz vom 25. September 2020[^21] und seinen Ausführungsbestimmungen;
+- b.[^22] der Informationssicherheitsverordnung vom 8. November 2023[^23].
 
 <sup>2</sup> Das SBFI legt in einem Rollen- und Zugriffskonzept seine interne Organisation, das Datenbearbeitungs- und Kontrollverfahren sowie die einzelnen Sicherheitsmassnahmen fest.
 
@@ -335,7 +335,8 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^16]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
 [^17]: Fassung gemäss Anhang 2 Ziff. II 49 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^18]: SR 235.1
-[^19]: Fassung gemäss Anhang 2 Ziff. II 49 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^20]: SR 235.1
-[^21]: SR 120.73
-[^22]: Fassung gemäss Anhang Ziff. 24 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^19]: Fassung gemäss Anhang 2 Ziff. II 24 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^20]: Fassung gemäss Anhang 2 Ziff. II 49 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^21]: SR 235.1
+[^22]: Fassung gemäss Anhang 2 Ziff. II 24 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^23]: SR 128.1
