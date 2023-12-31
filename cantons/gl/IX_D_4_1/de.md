@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/4/1"
 title: "Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/4/1/versions/1735/show_as_json"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/4/1/versions/2465/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7283"
 format: "lexwork"
 ---
@@ -15,9 +15,13 @@ Verordnung über die landwirtschaftlichen Strukturverbesserungen und die soziale
 
 (Strukturverbesserungsverordnung; kant. SVV)
 
-Vom 16.12.2014 (Stand 01.01.2015)
+Vom 16.12.2014 (Stand 01.01.2024)
+
+Der Regierungsrat,
 
 gestützt auf Artikel 2 Absatz 2 Buchstabe h und Artikel 13 Absatz 2 des Einführungsgesetzes zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht (EG LwG)[^1],
+
+erlässt:
 
 # 1. Gegenstand und Geltungsbereich
 
@@ -89,7 +93,9 @@ gestützt auf Artikel 2 Absatz 2 Buchstabe h und Artikel 13 Absatz 2 des Einfüh
 <sup>1</sup> Die Mindesthöhe wird festgesetzt:
 
 - a. bei Strukturverbesserungsbeiträgen für natürliche Personen auf 8000 Franken und für juristische Personen auf 12'000 Franken;
-- b. bei Investitonskrediten für einzelbetriebliche Massnahmen auf 20'000 Franken und für gemeinschaftliche Massnahmen auf 30'000 Franken.
+- b. \* bei Investitionskrediten für einzelbetriebliche Massnahmen auf 20'000 Franken und für gemeinschaftliche Massnahmen auf 30'000 Franken.
+
+<sup>2</sup> Die Mindesthöhe gilt nicht für Finanzhilfen für mobile Hirtenunterkünfte für den Herdenschutz. \*
 
 ###### Art. 9 Projektierung und Bauleitung von Bauten und Anlagen
 
@@ -201,11 +207,15 @@ SBE 2014 70
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | SBE 2014 70 |
+| 19.12.2023 | 01.01.2024 | Art. 8 Abs. 1, b. | geändert | SBE 2023 48 |
+| 19.12.2023 | 01.01.2024 | Art. 8 Abs. 2 | eingefügt | SBE 2023 48 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | SBE 2014 70 |
+| Art. 8 Abs. 1, b. | 19.12.2023 | 01.01.2024 | geändert | SBE 2023 48 |
+| Art. 8 Abs. 2 | 19.12.2023 | 01.01.2024 | eingefügt | SBE 2023 48 |
 
 [^1]: GS IX D/1/1
