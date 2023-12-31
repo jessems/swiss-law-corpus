@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/232205/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/234514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er septembre 2023
+Dernières modifications au 1er janvier 2024
 
 Loi d'application du code civil
 suisse et d'autres lois fédérales
@@ -287,10 +287,8 @@ rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales
 Les parties procèdent en langue française.
 Art. 17
 Médiation
-1 L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles
+L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles
 66 à 75 de la loi sur l’organisation judiciaire, du 26 septembre 2010, et peuvent les inciter à y recourir.
-2 Lorsque la médiation résulte d’une exhortation faite par le Tribunal de protection (art. 314, al. 2, CC), 3 séances
-de médiation sont à la charge du pouvoir judiciaire.
 Art. 18
 Mesures provisionnelles
 1 La juridiction compétente pour statuer au fond l’est également pour ordonner les mesures provisionnelles.
@@ -344,11 +342,10 @@ Gratuité
 1 Il n’est pas prélevé de frais dans les causes soumises à la juridiction des baux et loyers.
 2 Il n’est pas alloué de dépens ni d’indemnité pour la représentation en justice dans les causes soumises à la
 juridiction des prud’hommes.
+3 Il n’est pas prélevé de frais judiciaires, ni alloué de dépens à la charge de l’assuré, dans les causes :
 Source SILGENEVE PUBLIC, 5
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-3 Il n’est pas prélevé de frais judiciaires, ni alloué de dépens à la charge de l’assuré, dans les causes :
-
 a) portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale
 sur l’assurance-accidents, du 20 mai 1981, y compris celles servies par les entreprises d’assurance
 soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004;
@@ -526,7 +523,7 @@ Art. 37
 Citation
 1 La citation à comparaître est expédiée 6 jours au moins avant la date de comparution.
 2 En cas de nécessité, ce délai peut être abrégé. Dans de tels cas, la convocation peut être envoyée par
-télécopie, par courrier électronique ou par tout autre mode de communication.(7)
+télécopie, par courrier électronique ou par tout autre mode de communication. (7)
 Art. 38
 Audition des mineurs et des père et mère
 Dans les procédures concernant les mineurs, le Tribunal de protection :
@@ -1047,7 +1044,7 @@ Apposition
 Art. 94
 Autorités compétentes
 1 L'apposition des scellés est ordonnée par le juge de paix.
-2 En cas d'urgence, elle peut être ordonnée par un commissaire (9) de police. Dans ce cas, le commissaire (9) de
+2 En cas d'urgence, elle peut être ordonnée par un commissaire(9) de police. Dans ce cas, le commissaire (9) de
 police doit transmettre immédiatement au juge de paix le procès-verbal de l'opération avec les pièces annexées.
 3 L'exécution peut être confiée à la police.
 Art. 95
@@ -1444,7 +1441,7 @@ Art. 145 Inscription au registre foncier
 1 Les droits de propriété dérivant des articles 139 à 144 sont inscrits au registre foncier.
 Limites naturelles fluctuantes
 2 Lorsque les limites d'un immeuble par rapport au domaine public font l'objet de modifications en raison des
-effets naturels du lac ou d'un cours d'eau, la direction de l'information du territoire(14) doit requérir l'inscription au
+effets naturels du lac ou d'un cours d'eau, la direction de l'information du territoire (14) doit requérir l'inscription au
 registre foncier de la mention « limite naturelle fluctuante » pour les parcelles concernées. Les propriétaires en
 sont avisés par lettre recommandée.
 
@@ -1516,7 +1513,7 @@ opposées, après le délai d’inscription, aux tiers qui se sont fondés de bo
 4 Les hypothèques prévues à l'alinéa 1, lettres e et f, prennent naissance et rang à la date de leur inscription,
 qui doit avoir lieu, au plus tard, 1 an après la date d'émission de la facture définitive par l'office du registre
 foncier(14) ou la direction de l'information du territoire(14). Le chef du département chargé de la surveillance
-administrative de l'office du registre foncier(14) et de la direction de l'information du territoire(14) en requiert
+administrative de l'office du registre foncier (14) et de la direction de l'information du territoire(14) en requiert
 l'inscription au registre foncier. L'officier public, respectivement l'ingénieur géomètre officiel ayant fait l'avance
 des montants susvisés, est subrogé aux droits et obligations de l'Etat.
 5 Les hypothèques légales grèvent l'immeuble à raison duquel la créance existe. En cas de pluralité
@@ -1556,7 +1553,7 @@ Source SILGENEVE PUBLIC, 23
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 Art. 151 Organisation de l'office du registre foncier(14)
-1 Le département chargé du registre foncier (5) exerce la surveillance administrative sur ledit registre(5).
+1 Le département chargé du registre foncier (5) exerce la surveillance administrative sur ledit registre (5).
 2 Le Conseil d'Etat arrête l'organisation de l'office du registre foncier (14) et désigne les personnes autorisées à
 signer individuellement les extraits des registres, les décisions et attestations officielles, ainsi qu'à dresser les
 actes visant l'adaptation conventionnelle d'anciens droits dans la procédure d'introduction du registre foncier
@@ -1821,7 +1818,7 @@ Sous-section 3(3) Foi publique
 Art. 181(3) Données de la mensuration officielle et du cadastre des restrictions de droit public à la
 propriété foncière
 1 Les effets de l'inscription définis aux articles 971 à 974 du code civil suisse, du 10 décembre 1907, s'appliquent
-également aux plans et extraits de plans établis par la direction de l’information du territoire (14) ou par un ingénieur
+également aux plans et extraits de plans établis par la direction de l’information du territoire(14) ou par un ingénieur
 géomètre officiel conformément aux articles 950 et 970 du code civil suisse, du 10 décembre 1907, et 37 de
 l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, à partir des données de la
 mensuration enregistrée dans le système d'information de la mensuration officielle.
@@ -2338,6 +2335,7 @@ section 2 du chap. II du titre V, 170
 16. n. : 147/1d 17°
 17. n. : 78B
 18. n. : 12A/2d; n.t. : 6
+19. a. : 17/2
 
 26.02.2016
 
@@ -2369,10 +2367,12 @@ section 2 du chap. II du titre V, 170
 22.11.2019
 27.01.2023
 27.01.2023
+27.01.2023
 
 09.11.2019
 25.01.2020
 25.03.2023
 01.09.2023
+01.01.2024
 
 Source SILGENEVE PUBLIC, 36
