@@ -3,277 +3,100 @@ jurisdiction: "GL"
 number: "V D/2/1"
 title: "Entschädigungsreglement für den Verwaltungsrat der Glarnersach"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/194086/de"
+version: "2024-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20D/2/1/versions/2467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7584"
-format: "pdf"
+format: "lexwork"
 ---
 
 V D/2/1
-Entschädigungsreglement für den Verwaltungsrat der
-Glarnersach
-Vom 19. Januar 2011 (Stand 1. Januar 2018)
+
+Entschädigungsreglement für den Verwaltungsrat der Glarnersach
+
+Vom 19.01.2011 (Stand 01.01.2024)
 
 Der Verwaltungsrat,
-gestützt auf Artikel 8 Absatz 2 Buchstabe b des Sachversicherungsgesetzes
-vom 2. Mai 2010,1)
+
+gestützt auf Artikel 8 Absatz 2 Buchstabe b des Sachversicherungsgesetzes vom 2. Mai 2010,[^1]
+
 beschliesst:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-Die Mitglieder des Verwaltungsrates der Glarnersach werden für die Übernahme der Verantwortung, die strategischen Führungsaufgaben, die Überwachungsfunktion sowie die tatsächlichen Zeitaufwendungen gemäss diesem Reglement angemessen entschädigt. Weitergehende Entschädigungen
-sind ausgeschlossen.
-1
+<sup>1</sup> Die Mitglieder des Verwaltungsrates der Glarnersach werden für die Übernahme der Verantwortung, die strategischen Führungsaufgaben, die Überwachungsfunktion sowie die tatsächlichen Zeitaufwendungen gemäss diesem Reglement angemessen entschädigt. Weitergehende Entschädigungen sind ausgeschlossen.
 
-Art. 2
+###### Art. 2 Fixum
 
-Fixum
+<sup>1</sup> Die Aufwendungen für Akteneinsicht, -studium sowie Sitzungsvor- und -⁠nachbearbeitung werden mit folgenden Fixentschädigungen pro Jahr abgegolten: \*
 
-Die Aufwendungen für Akteneinsicht, -studium sowie Sitzungsvor- und nachbearbeitung werden mit folgenden Fixentschädigungen pro Jahr abgegolten:
-a. *
-Verwaltungsratspräsident:
-10 000 Franken
-b. *
-Mitglieder des Verwaltungsrates:
-3000 Franken
-2
-Für Mitglieder des Verwaltungsrates werden zur Fixentschädigung folgende Zuschläge ausgerichtet:
-a. *
-Vizepräsident:
-4000 Franken
-b. *
-Ausschusspräsident (ständiger Ausschuss):
-3000 Franken
-c. *
-Mitglieder eines ständigen Ausschusses
-1000 Franken
-1
+- a. \* Verwaltungsratspräsident:
+- b. \* Mitglieder des Verwaltungsrates:
 
-Art. 3
+<sup>2</sup> Für Mitglieder des Verwaltungsrates werden zur Fixentschädigung folgende Zuschläge ausgerichtet:
 
-Sitzungsgeld
+- a. \* Vizepräsident:
+- b. \* Ausschusspräsident (ständiger Ausschuss):
+- c. \* Mitglieder eines ständigen Ausschusses
 
-Zusätzlich zur Fixentschädigung wird für jede Arbeitssitzung sowie weitere
-angeordnete Einsätze zu Gunsten der Glarnersach ein Sitzungsgeld von
-150 Franken pro Stunde ausbezahlt. *
-1
+###### Art. 3 Sitzungsgeld
 
-Art. 4
+<sup>1</sup> Zusätzlich zur Fixentschädigung wird für jede Arbeitssitzung und Telefonkonferenz sowie weitere angeordnete Einsätze zu Gunsten der Glarnersach ein Sitzungsgeld von 160 Franken pro Stunde ausbezahlt. \*
 
-Tagespauschalen
+###### Art. 4 Tagespauschalen
 
-Für die Teilnahme an vereinbarten ganz- oder mehrtägigen Veranstaltungen, Kursen oder Tagungen wird eine Tagespauschalentschädigung von
-1000 Franken (halber Tag 500 Fr.) ausgerichtet. *
-1
+<sup>1</sup> Für die Teilnahme an vereinbarten ganz- oder mehrtägigen Veranstaltungen, Kursen oder Tagungen wird eine Tagespauschalentschädigung von 1000 Franken (halber Tag 500 Fr.) ausgerichtet. \*
 
-1)
+###### Art. 5 Spesen
 
-GS V D/1/1
+<sup>1</sup> Es wird eine Kilometerentschädigung von 70 Rappen ausgerichtet. Für längere Reisen wird das Zugbillett erster Klasse vergütet.
+
+<sup>2</sup> Weitere Spesen und Aufwendungen (z. B. für Verpflegung, Übernachtung, Teilnahmegebühren usw.) werden nach Aufwand entschädigt.
+
+###### Art. 6 Auszahlung
+
+<sup>1</sup> Die Entschädigungen werden den Mitgliedern des Verwaltungsrates halbjährlich und anteilmässig einem persönlichen Konto bei einer Schweizer Bank gutgeschrieben.
+
+###### Art. 7 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt nach der Genehmigung durch den Regierungsrat[^2] auf den 1. Januar 2011 in Kraft.
 
 SBE XII/1 24
 
-1
-
-V D/2/1
-Art. 5
-
-Spesen
-
-Es wird eine Kilometerentschädigung von 70 Rappen ausgerichtet. Für längere Reisen wird das Zugbillett erster Klasse vergütet.
-2
-Weitere Spesen und Aufwendungen (z. B. für Verpflegung, Übernachtung,
-Teilnahmegebühren usw.) werden nach Aufwand entschädigt.
-1
-
-Art. 6
-
-Auszahlung
-
-Die Entschädigungen werden den Mitgliedern des Verwaltungsrates halbjährlich und anteilmässig einem persönlichen Konto bei einer Schweizer
-Bank gutgeschrieben.
-1
-
-Art. 7
-
-Inkrafttreten
-
-Dieses Reglement tritt nach der Genehmigung durch den Regierungsrat 1)
-auf den 1. Januar 2011 in Kraft.
-1
-
-1)
-
-2
-
-Beschluss vom 15. Februar 2011
-
-V D/2/1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
-21.08.2017
-
-01.01.2018
-
-Art. 2 Abs. 1, a.
-
-geändert
-
-SBE 2017 22
-
-21.08.2017
-
-01.01.2018
-
-Art. 2 Abs. 1, b.
-
-geändert
-
-SBE 2017 22
-
-21.08.2017
-
-01.01.2018
-
-Art. 2 Abs. 2, a.
-
-geändert
-
-SBE 2017 22
-
-21.08.2017
-
-01.01.2018
-
-Art. 2 Abs. 2, b.
-
-geändert
-
-SBE 2017 22
-
-21.08.2017
-
-01.01.2018
-
-Art. 2 Abs. 2, c.
-
-eingefügt
-
-SBE 2017 22
-
-21.08.2017
-
-01.01.2018
-
-Art. 3 Abs. 1
-
-geändert
-
-SBE 2017 22
-
-21.08.2017
-
-01.01.2018
-
-Art. 4 Abs. 1
-
-geändert
-
-SBE 2017 22
-
-3
-
-V D/2/1
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Art. 2 Abs. 1, a.
-
-21.08.2017
-
-01.01.2018
-
-geändert
-
-SBE 2017 22
-
-Art. 2 Abs. 1, b.
-
-21.08.2017
-
-01.01.2018
-
-geändert
-
-SBE 2017 22
-
-Art. 2 Abs. 2, a.
-
-21.08.2017
-
-01.01.2018
-
-geändert
-
-SBE 2017 22
-
-Art. 2 Abs. 2, b.
-
-21.08.2017
-
-01.01.2018
-
-geändert
-
-SBE 2017 22
-
-Art. 2 Abs. 2, c.
-
-21.08.2017
-
-01.01.2018
-
-eingefügt
-
-SBE 2017 22
-
-Art. 3 Abs. 1
-
-21.08.2017
-
-01.01.2018
-
-geändert
-
-SBE 2017 22
-
-Art. 4 Abs. 1
-
-21.08.2017
-
-01.01.2018
-
-geändert
-
-SBE 2017 22
-
-4
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 19.01.2011 | 01.01.2011 | Erlass | Erstfassung | SBE XII/1 24 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 1, a. | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 1, b. | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 2, a. | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 2, b. | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 2, c. | eingefügt | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 3 Abs. 1 | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 4 Abs. 1 | geändert | SBE 2017 22 |
+| 07.12.2023 | 01.01.2024 | Art. 2 Abs. 1 | geändert | SBE 2023 50 |
+| 07.12.2023 | 01.01.2024 | Art. 2 Abs. 1, a. | geändert | SBE 2023 50 |
+| 07.12.2023 | 01.01.2024 | Art. 2 Abs. 1, b. | geändert | SBE 2023 50 |
+| 07.12.2023 | 01.01.2024 | Art. 2 Abs. 2, a. | geändert | SBE 2023 50 |
+| 07.12.2023 | 01.01.2024 | Art. 3 Abs. 1 | geändert | SBE 2023 50 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.01.2011 | 01.01.2011 | Erstfassung | SBE XII/1 24 |
+| Art. 2 Abs. 1 | 07.12.2023 | 01.01.2024 | geändert | SBE 2023 50 |
+| Art. 2 Abs. 1, a. | 21.08.2017 | 01.01.2018 | geändert | SBE 2017 22 |
+| Art. 2 Abs. 1, a. | 07.12.2023 | 01.01.2024 | geändert | SBE 2023 50 |
+| Art. 2 Abs. 1, b. | 21.08.2017 | 01.01.2018 | geändert | SBE 2017 22 |
+| Art. 2 Abs. 1, b. | 07.12.2023 | 01.01.2024 | geändert | SBE 2023 50 |
+| Art. 2 Abs. 2, a. | 21.08.2017 | 01.01.2018 | geändert | SBE 2017 22 |
+| Art. 2 Abs. 2, a. | 07.12.2023 | 01.01.2024 | geändert | SBE 2023 50 |
+| Art. 2 Abs. 2, b. | 21.08.2017 | 01.01.2018 | geändert | SBE 2017 22 |
+| Art. 2 Abs. 2, c. | 21.08.2017 | 01.01.2018 | eingefügt | SBE 2017 22 |
+| Art. 3 Abs. 1 | 21.08.2017 | 01.01.2018 | geändert | SBE 2017 22 |
+| Art. 3 Abs. 1 | 07.12.2023 | 01.01.2024 | geändert | SBE 2023 50 |
+| Art. 4 Abs. 1 | 21.08.2017 | 01.01.2018 | geändert | SBE 2017 22 |
+
+[^1]: GS V D/1/1
+[^2]: Beschluss vom 15. Februar 2011
