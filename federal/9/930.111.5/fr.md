@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/378"
 title: "Ordonnance du DEFR du 18 juin 2010 sur l'exécution de la surveillance du marché conformément à la section 5 de l'ordonnance sur la sécurité des produits (OComp-OSPro)"
 short: "OComp-OSPro"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-378-20190101-fr-xml-7.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-378-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DEFR<br>sur l’exécution de la surveillance du marché <br>confo
 
 (OComp-OSPro)[^1]
 
-du 18 juin 2010 (État le 1<sup>er</sup> janvier 2019)
+du 18 juin 2010 (État le 1<sup>er</sup> janvier 2024)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^2],
 
@@ -48,7 +48,7 @@ L’annexe de la présente ordonnance règle quel organe de contrôle est compé
 
 <sup>1</sup> Lorsqu’un produit relève de plusieurs catégories de produits, les organes de contrôle compétents coordonnent leurs activités.
 
-<sup>2</sup> Le Secrétariat d’Etat à l’économie (SECO) tranche s’il y a conflit de compétence.
+<sup>2</sup> Le Secrétariat d’État à l’économie (SECO) tranche s’il y a conflit de compétence.
 
 ###### Art. 5[^7] Registre des ascenseurs
 
@@ -88,9 +88,9 @@ Annexe
 | 3. dans l’agriculture et l’horticulture, à l’exception des produits visés au ch. 4, | agriss (fondation Agri-Sécurité suisse) |
 | 4. installations de transport hors des entreprises dont l’engin de transport (cabine, ascenseur, plate-forme, escalier roulant, trottoir roulant ou engin similaire) se déplace le long d’un ou plusieurs guides et dont la sécurité n’est pas réglée par un autre acte législatif fédéral, à l’exception des matériels spécifiques pour fêtes foraines et parcs d’attractions; | Inspection fédérale des ascenseurs en dehors du domaine professionnel (IFA) |
 | b. appareils à gaz, en particulier ceux visés par l’ordonnance du 25 octobre 2017 sur les appareils à gaz[^13], ainsi que d’autres produits servant: |  |
-| 1. à la fabrication et à l’utilisation de gaz combustibles et de carburants tels le gaz de ville, le gaz naturel, le gaz liquéfié, le gaz de digestion, le biogaz ou d’autres gaz similaires, | Société suisse de l’industrie du gaz et des eaux (SSIGE) |
-| 2. à la fabrication et à l’utilisation de gaz techniques et de gaz pour le domaine médical, | Association suisse pour la technique de soudage (ASS) |
-| 3. au soudage, au coupage et aux procédés apparentés utilisant le gaz; | Association suisse pour la technique de soudage (ASS) |
+| 1. à la fabrication et à l’utilisation de gaz combustibles et de carburants tels le gaz de ville, le gaz naturel, le gaz liquéfié, le gaz de digestion, le biogaz ou d’autres gaz similaires, | Association pour l’eau, le gaz et la chaleur (SVGW) |
+| 2. à la fabrication et à l’utilisation de gaz techniques et de gaz pour le domaine médical, | Association pour l’eau, le gaz et la chaleur (SVGW) |
+| 3. au soudage, au coupage et aux procédés apparentés utilisant le gaz; | Association pour l’eau, le gaz et la chaleur (SVGW) |
 | c. équipements de protection individuelle, en particulier ceux visés par l’ordonnance du 25 octobre 2017 sur les EPI[^14]: |  |
 | 1. dans les entreprises, à l’exception des produits visés au ch. 3, | Caisse nationale suisse d’assurance en cas d’accidents (CNA) |
 | 2. hors des entreprises, en particulier dans le cadre de la circulation routière, des sports et des ménages, à l’exception des produits visés au ch. 3, | Bureau suisse de prévention des accidents (bpa) |
@@ -99,8 +99,8 @@ Annexe
 | e. ascenseurs visés à l’art. 1 de l’ordonnance du 25 novembre 2015 sur les ascenseurs: |  |
 | 1. dans les entreprises, | Caisse nationale suisse d’assurance en cas d’accidents (CNA) |
 | 2. hors des entreprises; | Inspection fédérale des ascenseurs en dehors du domaine professionnel (IFA) |
-| f. produits servant au soudage, au coupage et aux procédés apparentés n’utilisant pas le gaz; | Association suisse pour la technique de soudage (ASS) |
-| g. produits utilisés pour les systèmes d’alimentation en eau et les installations d’eau potable; | Société suisse de l’industrie du gaz et des eaux (SSIGE) |
+| f. produits servant au soudage, au coupage et aux procédés apparentés n’utilisant pas le gaz; | Association pour l’eau, le gaz et la chaleur (SVGW) |
+| g. produits utilisés pour les systèmes d’alimentation en eau et les installations <br>d’eau potable; | Association pour l’eau, le gaz et la chaleur (SVGW) |
 | h. produits qui n’entrent pas dans le cadre des let. a à g de la présente annexe: |  |
 | 1. dans les entreprises, à l’exception des produits visés au ch. 3, | Caisse nationale suisse d’assurance en cas d’accidents (CNA) |
 | 2. hors des entreprises, en particulier dans le cadre de la circulation routière, des sports et des ménages, à l’exception des produits visés au ch. 3, | Bureau suisse de prévention des accidents (bpa) |
@@ -118,7 +118,7 @@ Annexe
 [^10]: RS 832.30
 [^11]: [RO 2005 4257, 2009 2573]
 [^12]: RS 819.14
-[^13]: RS 930.116. Le renvoi a été adapté au 21 avril 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^13]: RS 930.116
 [^14]: RS 930.115. Le renvoi a été adapté au 21 avril 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^15]: RS 930.114
 [^16]: RS 930.113
