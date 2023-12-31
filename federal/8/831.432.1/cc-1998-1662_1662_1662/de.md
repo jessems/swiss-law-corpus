@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662"
 title: "Verordnung vom 22. Juni 1998 über den Sicherheitsfonds BVG (SFV)"
 short: "SFV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20120101/de/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20120101-de-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über den Sicherheitsfonds BVG
 
 (SFV)
 
-vom 22. Juni 1998 (Stand am 1. Januar 2012)
+vom 22. Juni 1998 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 56 Absätze 3 und 4, 59 Absatz 2 und 97 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^1] über die berufliche Alters‑, Hinterlassenen- und Invalidenvorsorge (BVG),
+gestützt auf die Artikel 56 Absätze 3 und 4, 59 Absätze 2 und 3, 59a und 97 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^1] über die berufliche Alters‑, Hinterlassenen- und Invalidenvorsorge (BVG),[^2]
 
 verordnet:
 
@@ -38,7 +38,7 @@ verordnet:
 
 <sup>2</sup> Sie erfüllt die Aufgaben nach Artikel 56 BVG.
 
-###### Art. 3[^2] Aufsicht
+###### Art. 3[^3] Aufsicht
 
 Die Stiftung wird von der Oberaufsichtskommission beaufsichtigt.
 
@@ -56,51 +56,51 @@ Der Stiftungsrat ist das oberste Organ der Stiftung. Er setzt sich zusammen aus 
 
 <sup>1</sup> Eine vom Stiftungsrat beauftragte Geschäftsstelle verwaltet den Sicherheitsfonds. Sie trifft alle zur Erfüllung ihres Auftrages erforderlichen Massnahmen. Sie vertritt den Sicherheitsfonds nach aussen.
 
-<sup>2</sup> Das Verhältnis zwischen dem Stiftungsrat und der Geschäftsstelle wird vertraglich geregelt. Der Vertrag muss der Oberaufsichtskommission zur Genehmigung vorgelegt werden.[^3]
+<sup>2</sup> Das Verhältnis zwischen dem Stiftungsrat und der Geschäftsstelle wird vertraglich geregelt. Der Vertrag muss der Oberaufsichtskommission zur Genehmigung vorgelegt werden.[^4]
 
-<sup>3</sup> Die Geschäftsstelle gibt den Aufsichtsbehörden, der Auffangeinrichtung und den dem Freizügigkeitsgesetz vom 17. Dezember 1993[^4] (FZG) unterstellten Vorsorgeeinrichtungen ihre Organisation sowie das Verfahren für die Erhebung der Beiträge und die Geltendmachung von Leistungen bekannt.
+<sup>3</sup> Die Geschäftsstelle gibt den Aufsichtsbehörden, der Auffangeinrichtung und den dem Freizügigkeitsgesetz vom 17. Dezember 1993[^5] (FZG) unterstellten Vorsorgeeinrichtungen ihre Organisation sowie das Verfahren für die Erhebung der Beiträge und die Geltendmachung von Leistungen bekannt.
 
-###### Art. 7[^5] Revisionsstelle und Experte für berufliche Vorsorge
+###### Art. 7[^6] Revisionsstelle und Experte für berufliche Vorsorge
 
 <sup>1</sup> Die Revisionsstelle des Sicherheitsfonds prüft jährlich die Geschäftsführung, das Rechnungswesen und die Vermögensanlage des Sicherheitsfonds.
 
 <sup>2</sup> Soweit der Sicherheitsfonds versicherungstechnische Risiken selbst übernimmt, prüft der Experte für berufliche Vorsorge periodisch, ob der Sicherheitsfonds Sicherheit dafür bietet, dass er seine Verpflichtungen erfüllen kann.
 
-###### Art. 8[^6] Berichterstattung
+###### Art. 8[^7] Berichterstattung
 
 Der Bericht der Revisionsstelle ist vom Stiftungsrat der Oberaufsichtskommission und dem Experten für berufliche Vorsorge zuzustellen.
 
 ###### Art. 9 Verzeichnis der Vorsorgeeinrichtungen
 
-<sup>1</sup> Die Geschäftsstelle des Sicherheitsfonds führt ein Verzeichnis der dem FZG[^7] unterstellten Vorsorgeeinrichtungen.
+<sup>1</sup> Die Geschäftsstelle des Sicherheitsfonds führt ein Verzeichnis der dem FZG[^8] unterstellten Vorsorgeeinrichtungen.
 
 <sup>2</sup> Das Verzeichnis enthält Namen und Adressen der dem FZG unterstellten Vorsorgeeinrichtungen und gibt an, ob eine Vorsorgeeinrichtung registriert ist.
 
-<sup>3</sup> Den Aufsichtsbehörden und der Oberaufsichtskommission ist das Verzeichnis zugänglich zu machen.[^8]
+<sup>3</sup> Den Aufsichtsbehörden und der Oberaufsichtskommission ist das Verzeichnis zugänglich zu machen.[^9]
 
 ###### Art. 10 Meldepflicht der Aufsichtsbehörden
 
-Die Aufsichtsbehörden melden der Geschäftsstelle des Sicherheitsfonds innerhalb von drei Monaten die Änderungen von Vorsorgeeinrichtungen, die dem FZG[^9] unterstellt sind, insbesondere Neugründungen, Zusammenschlüsse, Aufhebungen und Namensänderungen.
+Die Aufsichtsbehörden melden der Geschäftsstelle des Sicherheitsfonds innerhalb von drei Monaten die Änderungen von Vorsorgeeinrichtungen, die dem FZG[^10] unterstellt sind, insbesondere Neugründungen, Zusammenschlüsse, Aufhebungen und Namensänderungen.
 
 ###### Art. 11 Meldepflicht nicht beaufsichtigter Vorsorgeeinrichtungen
 
-Die Vorsorgeeinrichtungen, die dem FZG[^10] unterstellt sind und keiner Aufsicht unterstehen, melden der Geschäftsstelle des Sicherheitsfonds innerhalb von drei Monaten die sie betreffenden Änderungen, insbesondere Neugründungen, Zusammenschlüsse, Aufhebungen und Namensänderungen.
+Die Vorsorgeeinrichtungen, die dem FZG[^11] unterstellt sind und keiner Aufsicht unterstehen, melden der Geschäftsstelle des Sicherheitsfonds innerhalb von drei Monaten die sie betreffenden Änderungen, insbesondere Neugründungen, Zusammenschlüsse, Aufhebungen und Namensänderungen.
 
 # 2. Kapitel: Finanzierung
 
 ###### Art. 12 Finanzierung des Sicherheitsfonds
 
-Der Sicherheitsfonds wird mit den jährlichen Beiträgen der Vorsorgeeinrichtungen, die dem FZG[^11] unterstellt sind, sowie mit dem Ertrag aus seinem Vermögen finanziert.
+Der Sicherheitsfonds wird mit den jährlichen Beiträgen der Vorsorgeeinrichtungen, die dem FZG[^12] unterstellt sind, sowie mit dem Ertrag aus seinem Vermögen finanziert.
 
-###### Art. 12a[^12] Finanzierung der Zentralstelle 2. Säule
+###### Art. 12a[^13] Finanzierung der Zentralstelle 2. Säule
 
-<sup>1</sup> Der Sicherheitsfonds finanziert die Zentralstelle 2. Säule (Art. 56 Abs. 1 Bst. f BVG) aus den Guthaben, welche auf Freizügigkeitskonten oder -policen nach Artikel 10 der Freizügigkeitsverordnung vom 3. Oktober 1994[^13] angelegt sind und die nach Artikel 41 Abs. 3 und 4 BVG an den Sicherheitsfonds überwiesen werden.
+<sup>1</sup> Der Sicherheitsfonds finanziert die Zentralstelle 2. Säule (Art. 56 Abs. 1 Bst. f BVG) aus den Guthaben, welche auf Freizügigkeitskonten oder -policen nach Artikel 10 der Freizügigkeitsverordnung vom 3. Oktober 1994[^14] angelegt sind und die nach Artikel 41 Abs. 3 und 4 BVG an den Sicherheitsfonds überwiesen werden.
 
 <sup>2</sup> Soweit diese Guthaben nicht ausreichen, erfolgt die Finanzierung nach Artikel 12.
 
 ###### Art. 13 Vermögensanlage und Rechnungswesen
 
-Das Vermögen des Sicherheitsfonds wird nach den Artikeln 49 ff. der Verordnung vom 18. April 1984[^14] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) angelegt. Für das Rechnungswesen und die Rechnungslegung sind die Artikel 47 und 48 BVV 2 anwendbar.
+Das Vermögen des Sicherheitsfonds wird nach den Artikeln 49 ff. der Verordnung vom 18. April 1984[^15] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) angelegt. Für das Rechnungswesen und die Rechnungslegung sind die Artikel 47 und 48 BVV 2 anwendbar.
 
 ###### Art. 14 Beitragssystem
 
@@ -110,9 +110,9 @@ Durch Beiträge der registrierten Vorsorgeeinrichtungen finanziert werden:
 
 - a. die Zuschüsse wegen ungünstiger Altersstruktur (Art. 56 Abs. 1 Bst. a BVG);
 - b. die Entschädigungen an die Auffangeinrichtung für die Kontrolle des Wiederanschlusses an eine Vorsorgeeinrichtung (Art. 56 Abs. 1 Bst. d BVG);
-- c. die Entschädigungen an die AHV-Ausgleichskassen (Art. 56 Abs. 1 Bst. h BVG).[^15]
+- c. die Entschädigungen an die AHV-Ausgleichskassen (Art. 56 Abs. 1 Bst. h BVG).[^16]
 
-<sup>1bis</sup> Die anderen Leistungen (Art. 56 Abs. 1 Bst. b, c, e, f und g BVG) werden durch Beiträge aller Vorsorgeeinrichtungen, die dem FZG[^16] unterstellt sind, finanziert.[^17]
+<sup>1bis</sup> Die anderen Leistungen (Art. 56 Abs. 1 Bst. b, c, d, e, f, g und i BVG) werden durch Beiträge aller Vorsorgeeinrichtungen, die dem FZG unterstellt sind, finanziert.[^17]
 
 <sup>2</sup> Die Berechnungsgrundlagen für die Beiträge sind für das Kalenderjahr zu ermitteln, für welches die Beiträge geschuldet werden.
 
@@ -269,22 +269,22 @@ Es werden aufgehoben:
 Diese Verordnung tritt am 1. Juli 1998 in Kraft.
 
 [^1]: SR 831.40
-[^2]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^2]: Fassung gemäss Anhang Ziff. 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
 [^3]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^4]: SR 831.42
-[^5]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^4]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^5]: SR 831.42
 [^6]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^7]: SR 831.42
-[^8]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^9]: SR 831.42
+[^7]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^8]: SR 831.42
+[^9]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
 [^10]: SR 831.42
 [^11]: SR 831.42
-[^12]: Eingefügt durch Anhang Ziff. 2 der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4279, 4653).
-[^13]: SR 831.425
-[^14]: SR 831.441.1
-[^15]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
-[^16]: SR 831.42
-[^17]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^12]: SR 831.42
+[^13]: Eingefügt durch Anhang Ziff. 2 der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4279, 4653).
+[^14]: SR 831.425
+[^15]: SR 831.441.1
+[^16]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^17]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011 (AS 2011 3435). Fassung gemäss Anhang Ziff. 4 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 750).
 [^18]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
 [^19]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
 [^20]: SR 831.42
