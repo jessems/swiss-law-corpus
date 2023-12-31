@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "172.212"
 title: "Reglement über die Organisation und Umsetzung der Sicherheit und des Gesundheitsschutzes des Personals des Staates Wallis am Arbeitsplatz"
 lang: "fr"
-version: "2008-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.212/versions/1624/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.212/versions/3267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19382"
 format: "lexwork"
 ---
 
 172.212
 
-Règlement<br>régissant l'organisation et la gestion de la sécurité et de la protection de la santé au travail pour le personnel de l'Etat du Valais
+Règlement<br>régissant l'organisation et la gestion de la sécurité et de la protection de la santé au travail pour le personnel de l'Etat du Valais \*
 
-du 10.12.2007 (état 01.03.2008)
+(RSS-Pers)
+
+du 10.12.2007 (état 01.01.2024)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -37,7 +39,7 @@ ordonne:
 
 ###### Art. 2 Champ d'application
 
-<sup>1</sup> Le présent règlement s'applique aux fonctionnaires et employés de l'Administration cantonale, aux auxiliaires et au personnel engagé pour une durée indéterminée, aux greffiers et au personnel administratif des tribunaux, au corps de la Police cantonale, aux enseignants et au personnel administratif et technique des écoles cantonales, ainsi qu'aux stagiaires et apprenti(e)s (ci-après: personnel).
+<sup>1</sup> Le présent règlement s'applique aux fonctionnaires et employés de l'Administration cantonale, aux auxiliaires et au personnel engagé pour une durée indéterminée, aux greffiers et au personnel administratif des tribunaux et du ministère public, au corps de la Police cantonale, aux enseignants et au personnel administratif et technique des écoles cantonales, ainsi qu'aux stagiaires et apprenti(e)s (ci-après: personnel). \*
 
 ###### Art. 3 Egalité entre femmes et hommes
 
@@ -157,9 +159,13 @@ RCV BO/Abl. 3/2008
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 10.12.2007 | 01.03.2008 | Acte législatif | première version | BO/Abl. 3/2008 |
+| 20.12.2023 | 01.01.2024 | Titre de l'acte législatif | modifié | RO/AGS 2023-135 |
+| 20.12.2023 | 01.01.2024 | Art. 2 al. 1 | modifié | RO/AGS 2023-135 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 10.12.2007 | 01.03.2008 | première version | BO/Abl. 3/2008 |
+| Titre de l'acte législatif | 20.12.2023 | 01.01.2024 | modifié | RO/AGS 2023-135 |
+| Art. 2 al. 1 | 20.12.2023 | 01.01.2024 | modifié | RO/AGS 2023-135 |

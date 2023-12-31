@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "172.212"
 title: "Reglement über die Organisation und Umsetzung der Sicherheit und des Gesundheitsschutzes des Personals des Staates Wallis am Arbeitsplatz"
 lang: "de"
-version: "2008-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.212/versions/1624/show_as_json"
+version: "2024-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.212/versions/3267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19382"
 format: "lexwork"
 ---
 
 172.212
 
-Reglement<br>über die Organisation und Umsetzung der Sicherheit und des Gesundheitsschutzes des Personals des Staates Wallis am Arbeitsplatz
+Reglement<br>über die Organisation und Umsetzung der Sicherheit und des Gesundheitsschutzes des Personals des Staates Wallis am Arbeitsplatz \*
 
-vom 10.12.2007 (Stand 01.03.2008)
+(RSG-Pers)
+
+vom 10.12.2007 (Stand 01.01.2024)
 
 Der Staatsrat des Kantons Wallis
 
@@ -37,7 +39,7 @@ verordnet:
 
 ###### Art. 2 Anwendungsbereich
 
-<sup>1</sup> Das vorliegende Reglement gilt für die Beamten und Angestellten der Kantonsverwaltung, die Hilfsangestellten und Angestellten mit unbefristetem Dienstverhältnis, die Gerichtsschreiber und das Verwaltungspersonal der Gerichte, das Korps der Kantonspolizei, das Lehrpersonal und das Verwaltungs- und technische Personal der kantonalen Schulen sowie die Stagiaires und Lehrlinge (nachfolgend: Personal).
+<sup>1</sup> Das vorliegende Reglement gilt für die Beamten und Angestellten der Kantonsverwaltung, die Hilfsangestellten und Angestellten mit unbefristetem Dienstverhältnis, die Gerichtsschreiber und das Verwaltungspersonal der Gerichte und der Staatsanwaltschaft, das Korps der Kantonspolizei, das Lehrpersonal und das Verwaltungs- und technische Personal der kantonalen Schulen sowie die Stagiaires und Lehrlinge (nachfolgend: Personal). \*
 
 ###### Art. 3 Gleichstellung von Mann und Frau
 
@@ -157,9 +159,13 @@ CSW BO/Abl. 3/2008
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 10.12.2007 | 01.03.2008 | Erlass | Erstfassung | BO/Abl. 3/2008 |
+| 20.12.2023 | 01.01.2024 | Erlasstitel | geändert | RO/AGS 2023-135 |
+| 20.12.2023 | 01.01.2024 | Art. 2 Abs. 1 | geändert | RO/AGS 2023-135 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 10.12.2007 | 01.03.2008 | Erstfassung | BO/Abl. 3/2008 |
+| Erlasstitel | 20.12.2023 | 01.01.2024 | geändert | RO/AGS 2023-135 |
+| Art. 2 Abs. 1 | 20.12.2023 | 01.01.2024 | geändert | RO/AGS 2023-135 |
