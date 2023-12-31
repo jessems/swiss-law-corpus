@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Legge federale dell' 8 ottobre 1999 concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro (Legge sui lavoratori distaccati, LDist)"
 short: "LDist"
 lang: "it"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20200401/it/xml/fedlex-data-admin-ch-eli-cc-2003-231-20200401-it-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2003-231-20240101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente le misure collaterali per i lavoratori distaccati 
 
 (Legge sui lavoratori distaccati, LDist)[^1]
 
-dell’8 ottobre 1999 (Stato 1° aprile 2020)
+dell’8 ottobre 1999 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -92,7 +92,7 @@ Il datore di lavoro deve garantire ai lavoratori distaccati almeno le condizioni
 
 <sup>2ter</sup> Se i contratti collettivi di lavoro di obbligatorietà generale prevedono il deposito di una cauzione da parte del datore di lavoro, le pertinenti disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera.[^16]
 
-<sup>2</sup> <sup>quater</sup> Se i contratti collettivi di lavoro di obbligatorietà generale prevedono che gli organi paritetici incaricati dell’attuazione del contratto hanno la possibilità di infliggere una pena convenzionale, in caso di infrazione all’articolo 2 le pertinenti disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera.[^17]
+<sup>2<sup>quater</sup></sup> Se i contratti collettivi di lavoro di obbligatorietà generale prevedono che gli organi paritetici incaricati dell’attuazione del contratto hanno la possibilità di infliggere una pena convenzionale, in caso di infrazione all’articolo 2 le pertinenti disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera.[^17]
 
 <sup>3</sup> Il datore di lavoro rimborsa ai lavoratori distaccati le spese in relazione al lavoro distaccato come quelle per il viaggio, il vitto e l’alloggio. Tali rimborsi non sono considerati componente del salario.[^18]
 
@@ -187,13 +187,23 @@ Il rispetto dei requisiti secondo la presente legge è controllato:
 
 <sup>1</sup> Gli organi di controllo di cui all’articolo 7 coordinano le loro attività e collaborano, in quanto necessario allo svolgimento del loro compito.
 
-<sup>2</sup> Essi si scambiano le informazioni e i documenti necessari.
+<sup>2</sup> Essi si scambiano le informazioni e i documenti necessari. A tale scopo possono utilizzare la piattaforma per la comunicazione elettronica di cui all’articolo 8*a*.[^31]
 
 <sup>3</sup> Le autorità competenti possono cooperare con le autorità degli altri Stati scambiando informazioni sull’occupazione transfrontaliera di lavoratori destinate a evitare infrazioni alla presente legge
 
-<sup>4</sup> Le casse di disoccupazione pubbliche e private informano le Commissioni tripartite cantonali di cui all’articolo 360*b* CO[^31] e gli organi paritetici incaricati dell’esecuzione di un contratto collettivo di lavoro di obbligatorietà generale se, nell’ambito della loro attività, rilevano indizi di una violazione delle condizioni salariali e lavorative usuali nel luogo e nella professione.[^32]
+<sup>4</sup> Le casse di disoccupazione pubbliche e private informano le Commissioni tripartite cantonali di cui all’articolo 360*b* CO[^32] e gli organi paritetici incaricati dell’esecuzione di un contratto collettivo di lavoro di obbligatorietà generale se, nell’ambito della loro attività, rilevano indizi di una violazione delle condizioni salariali e lavorative usuali nel luogo e nella professione.[^33]
 
-###### Art. 9 Sanzioni amministrative[^33]
+###### Art. 8a[^34] Piattaforma per la comunicazione elettronica
+
+<sup>1</sup> La Segreteria di Stato dell’economia (SECO) mette a disposizione una piattaforma per la comunicazione elettronica mediante la quale gli organi di controllo di cui all’articolo 7 capoverso 1 possono comunicare informazioni secondo l’articolo 8 capoverso 2.
+
+<sup>2</sup> La SECO può conservare i dati di persone fisiche e giuridiche comunicati mediante la piattaforma, compresi i dati concernenti procedimenti o sanzioni amministrativi e penali. Inoltre, può eseguire i lavori necessari per la manutenzione della piattaforma.
+
+<sup>3</sup> La piattaforma fornisce un’interfaccia per il collegamento di applicazioni specifiche. La comunicazione delle informazioni avviene in forma criptata.
+
+<sup>4</sup> Il Consiglio federale emana le disposizioni d’esecuzione relative alla sicurezza dei dati; in particolare, stabilisce i requisiti tecnici per la piattaforma e l’interfaccia. Disciplina inoltre l’accesso ai dati da parte degli organi di controllo di cui all’articolo 7 capoverso 1, nonché la durata di conservazione dei dati sulla piattaforma.
+
+###### Art. 9 Sanzioni amministrative[^35]
 
 <sup>1</sup> Gli organi di controllo notificano ogni infrazione alla presente legge alla competente autorità cantonale.
 
@@ -212,12 +222,12 @@ L’autorità cantonale competente ai sensi dell’articolo 7 capoverso 1 letter
   - 1. preveda il pagamento di un importo sino a 5000 franchi, o
   - 2. vieti alle imprese interessate di offrire i loro servizi in Svizzera per un periodo da uno a cinque anni;
 - e. per infrazioni ai sensi dell’articolo 12 capoverso 1 lettera a o b oppure per il mancato pagamento dell’importo della sanzione amministrativa passata in giudicato di cui alle lettere a, b o d, vietare alle imprese interessate di offrire i loro servizi in Svizzera per un periodo da uno a cinque anni;
-- f. per infrazioni alle disposizioni sui salari minimi prescritte in un contratto normale di lavoro ai sensi dell’articolo 360*a* CO[^34] commesse da datori di lavoro che impiegano lavoratori in Svizzera, pronunciare una sanzione amministrativa che preveda il pagamento di un importo sino a 30 000 franchi;
-- g. addossare totalmente o parzialmente alle imprese inadempienti le spese di controllo.[^35]
+- f. per infrazioni alle disposizioni sui salari minimi prescritte in un contratto normale di lavoro ai sensi dell’articolo 360*a* CO[^36] commesse da datori di lavoro che impiegano lavoratori in Svizzera, pronunciare una sanzione amministrativa che preveda il pagamento di un importo sino a 30 000 franchi;
+- g. addossare totalmente o parzialmente alle imprese inadempienti le spese di controllo.[^37]
 
-<sup>3</sup> L’autorità che pronuncia una sanzione notifica una copia della sua decisione alla Segreteria di Stato dell’economia (SECO) e all’organo di controllo paritetico competente ai sensi dell’articolo 7 capoverso 1 lettera a. La SECO tiene un elenco delle imprese a cui è stata inflitta una sanzione mediante decisione passata in giudicato. L’elenco è pubblico.[^36]
+<sup>3</sup> L’autorità che pronuncia una sanzione notifica una copia della sua decisione alla SECO e all’organo di controllo paritetico competente ai sensi dell’articolo 7 capoverso 1 lettera a.[^38] La SECO tiene un elenco delle imprese a cui è stata inflitta una sanzione mediante decisione passata in giudicato. L’elenco è pubblico.[^39]
 
-###### Art. 10[^37]
+###### Art. 10[^40]
 
 ###### Art. 11 Diritto di denuncia
 
@@ -231,16 +241,16 @@ Chiunque:
 
 - a. in violazione dell’obbligo di dare informazioni, rifiuta di darle o fornisce scientemente informazioni false;
 - b. si oppone al controllo dell’autorità competente o lo impedisce in altro modo;
-- c.[^38] non si attiene a un divieto di offrire servizi passato in giudicato secondo l’articolo 9 capoverso 2 lettera b, d o e;
-- d.[^39] impiega lavoratori in Svizzera e viola sistematicamente e per fine di lucro le disposizioni sui salari minimi prescritte in un contratto normale di lavoro ai sensi dell’articolo 360*a* CO[^40];
+- c.[^41] non si attiene a un divieto di offrire servizi passato in giudicato secondo l’articolo 9 capoverso 2 lettera b, d o e;
+- d.[^42] impiega lavoratori in Svizzera e viola sistematicamente e per fine di lucro le disposizioni sui salari minimi prescritte in un contratto normale di lavoro ai sensi dell’articolo 360*a* CO[^43];
 
-è punito con una multa sino a 40 000 franchi, sempre che non sia stato commesso un crimine o delitto per il quale il Codice penale[^41] commina una pena più grave.[^42]
+è punito con una multa sino a 40 000 franchi, sempre che non sia stato commesso un crimine o delitto per il quale il Codice penale[^44] commina una pena più grave.[^45]
 
-<sup>2</sup> …[^43]
+<sup>2</sup> …[^46]
 
 <sup>3</sup> Chiunque, nella sua veste di datore di lavoro, non garantisce ai suoi lavoratori sistematicamente e per fine di lucro le condizioni minime menzionate nell’articolo 2, è punito con una multa sino a 1 000 000 di franchi, sempre che non sia stato commesso un crimine o delitto per il quale il Codice penale commina una pena più grave.
 
-<sup>4</sup> …[^44]
+<sup>4</sup> …[^47]
 
 ###### Art. 13 Perseguimento penale
 
@@ -248,9 +258,9 @@ Il perseguimento e il giudizio dei reati contro la presente legge spettano ai Ca
 
 ###### Art. 14 Vigilanza sull’esecuzione
 
-La Segreteria di Stato dell’economia vigila sull’esecuzione della presente legge.[^45] Essa può impartire istruzioni agli organi di controllo secondo l’articolo 7.
+La Segreteria di Stato dell’economia vigila sull’esecuzione della presente legge.[^48] Essa può impartire istruzioni agli organi di controllo secondo l’articolo 7.
 
-###### Art. 14a[^46] Disposizioni transitorie della modifica del 14 dicembre 2012 (art. 5 Subappaltatori)
+###### Art. 14a[^49] Disposizioni transitorie della modifica del 14 dicembre 2012 (art. 5 Subappaltatori)
 
 <sup>1</sup> L’appaltatore primario non risponde per i subappaltatori secondo l’articolo 5, nel tenore del 14 dicembre 2012, se il contratto con cui i lavori interessati sono stati affidati al primo subappaltatore della catena contrattuale è stato concluso prima dell’entrata in vigore della presente modifica.
 
@@ -260,15 +270,15 @@ La Segreteria di Stato dell’economia vigila sull’esecuzione della presente l
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore; essa si applica finché rimane in vigore l’Accordo del 21 giugno 1999[^47] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore; essa si applica finché rimane in vigore l’Accordo del 21 giugno 1999[^50] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
 
-Data dell’entrata in vigore:[^48] 1° luglio 2004 <br>art. 360*b* e 360*c* CO dell’allegato n. 2: 1° giugno 2003
+Data dell’entrata in vigore:[^51] 1° luglio 2004 <br>art. 360*b* e 360*c* CO dell’allegato n. 2: 1° giugno 2003
 
 Allegato
 
 # Modifica del diritto vigente
 
-…[^49]
+…[^52]
 
 [^1]: Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
 [^2]: RS 101
@@ -300,22 +310,25 @@ Allegato
 [^28]: Introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
 [^29]: RS 220
 [^30]: Nuova espr. giusta il n. I 20 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^31]: RS 220
-[^32]: Introdotto dal n. II 2 della LF del 19 mar. 2010 sull’assicurazione contro la disoccupazione, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-[^33]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
-[^34]: RS 220
+[^31]: Per. introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 641; FF 2022 3190).
+[^32]: RS 220
+[^33]: Introdotto dal n. II 2 della LF del 19 mar. 2010 sull’assicurazione contro la disoccupazione, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+[^34]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 641; FF 2022 3190).
 [^35]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
-[^36]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
-[^37]: Abrogato dall’all. n. 102 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^38]: Introdotta dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione delle persone (RU 2012 6703; FF 2012 3017). Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
-[^39]: Introdotta dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
-[^40]: RS 220
-[^41]: RS 311.0
-[^42]: Nuova comminatoria giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
-[^43]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
-[^44]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
-[^45]: Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
-[^46]: Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 15 lug. 2013 (RU 2013 2121; FF 2012 3017).
-[^47]: RS 0.142.112.681
-[^48]: DCF del 14 mag. 2003.
-[^49]: Le mod. possono essere consultate alla RU 2003 1370.
+[^36]: RS 220
+[^37]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
+[^38]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° gen. 2024 (RU 2023 641; FF 2022 3190).
+[^39]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
+[^40]: Abrogato dall’all. n. 102 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^41]: Introdotta dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione delle persone (RU 2012 6703; FF 2012 3017). Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
+[^42]: Introdotta dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
+[^43]: RS 220
+[^44]: RS 311.0
+[^45]: Nuova comminatoria giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
+[^46]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
+[^47]: Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
+[^48]: Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
+[^49]: Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 15 lug. 2013 (RU 2013 2121; FF 2012 3017).
+[^50]: RS 0.142.112.681
+[^51]: DCF del 14 mag. 2003.
+[^52]: Le mod. possono essere consultate alla RU 2003 1370.

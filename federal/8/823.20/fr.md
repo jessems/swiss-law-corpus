@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Loi fédérale du 8 octobre 1999 sur les mesures d'accompagnement applicables aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail (Loi sur les travailleurs détachés, LDét)"
 short: "LDét"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20200401/fr/xml/fedlex-data-admin-ch-eli-cc-2003-231-20200401-fr-xml-5.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-231-20240101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale *<br>*sur les mesures d’accompagnement applicables aux travaill
 
 (Loi sur les travailleurs détachés, LDét)[^1]
 
-du 8 octobre 1999 (État le 1<sup>er</sup> avril 2020)
+du 8 octobre 1999 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -187,13 +187,23 @@ Le contrôle du respect des conditions fixées dans la présente loi incombe:
 
 <sup>1</sup> Les organes de contrôle visés à l’art. 7 coordonnent leurs activités et collaborent entre eux, en tant que cela est nécessaire à l’accomplissement de leurs tâches.
 
-<sup>2</sup> Ils se transmettent les documents et renseignements nécessaires.
+<sup>2</sup> Ils se transmettent les documents et renseignements nécessaires. Ils peuvent utiliser à cet effet la plateforme de communication électronique prévue à l’art. 8*a*.[^31]
 
 <sup>3</sup> Les autorités compétentes peuvent coopérer avec les autorités d’autres États afin d’échanger des informations sur l’occupation transfrontalière de travailleurs si elles permettent d’éviter des infractions à la présente loi.
 
-<sup>4</sup> Les caisses de chômage informent les commissions tripartites cantonales instituées en vertu de l’art. 360*b* CO[^31] et les organes paritaires chargés de l’application d’une convention collective de travail étendue lorsque, dans le cadre de leurs activités, elles relèvent des indices qui laissent présumer que les salaires et les conditions de travail ne sont pas conformes aux usages professionnels et locaux. [^32]
+<sup>4</sup> Les caisses de chômage informent les commissions tripartites cantonales instituées en vertu de l’art. 360*b* CO[^32] et les organes paritaires chargés de l’application d’une convention collective de travail étendue lorsque, dans le cadre de leurs activités, elles relèvent des indices qui laissent présumer que les salaires et les conditions de travail ne sont pas conformes aux usages professionnels et locaux.[^33]
 
-###### Art. 9 Sanctions administratives[^33]
+###### Art. 8a[^34] Plateforme de communication électronique
+
+<sup>1</sup> Le Secrétariat d’État à l’économie (SECO) met une plateforme de communication électronique à la disposition des organes de contrôle visés à l’art. 7, al. 1, pour la communication des informations visées à l’art. 8, al. 2.
+
+<sup>2</sup> Il peut conserver les données de personnes physiques ou morales communiquées au moyen de cette plateforme, y compris les données relatives à des poursuites ou à des sanctions pénales ou administratives. Il peut en outre réaliser les travaux nécessaires à la maintenance de la plateforme.
+
+<sup>3</sup> La plateforme comporte une interface permettant de la relier à des applications spécialisées. Les informations sont communiquées de manière chiffrée.
+
+<sup>4</sup> Le Conseil fédéral édicte les dispositions d’exécution concernant la sécurité des données; il définit notamment les exigences techniques applicables à la plateforme et à l’interface. Il réglemente également l’accès des organes de contrôle visés à l’art. 7, al. 1, et la durée de conservation des données sur la plateforme.
+
+###### Art. 9 Sanctions administratives[^35]
 
 <sup>1</sup> Les organes de contrôle annoncent à l’autorité cantonale compétente toute infraction à la présente loi.
 
@@ -212,12 +222,12 @@ L’autorité cantonale visée à l’art. 7, al. 1, let. d, peut prendre les me
   - 1. prévoyant le paiement d’un montant de 5000 francs au plus, ou
   - 2. interdisant à l’entreprise concernée d’offrir ses services en Suisse pour une durée de un à cinq ans;
 - e. en cas d’infraction visée à l’art. 12, al. 1, let. a ou b, ou en cas de non-paiement du montant d’une sanction administrative entrée en force au sens des lettres a, b ou d, du présent alinéa, interdire à l’entreprise concernée d’offrir ses services en Suisse pour une durée de un à cinq ans;
-- f. en cas d’infraction aux dispositions relatives au salaire minimal d’un contrat-type de travail au sens de l’art. 360*a* CO[^34] par l’employeur qui engage des travailleurs en Suisse, prononcer une sanction administrative prévoyant le paiement d’un montant de 30 000 francs au plus;
-- g. mettre tout ou partie des frais du contrôle à la charge de l’entreprise fautive.[^35]
+- f. en cas d’infraction aux dispositions relatives au salaire minimal d’un contrat-type de travail au sens de l’art. 360*a* CO[^36] par l’employeur qui engage des travailleurs en Suisse, prononcer une sanction administrative prévoyant le paiement d’un montant de 30 000 francs au plus;
+- g. mettre tout ou partie des frais du contrôle à la charge de l’entreprise fautive.[^37]
 
-<sup>3</sup> L’autorité qui prononce une sanction communique une copie de sa décision au Secrétariat d’État à l’économie (SECO) ainsi qu’à l’organe paritaire qui est compétent en vertu de l’art. 7, al. 1, let. a. Le SECO établit une liste des entreprises ayant fait l’objet d’une sanction entrée en force. Cette liste est publique.[^36]
+<sup>3</sup> L’autorité qui prononce une sanction communique une copie de sa décision au SECO ainsi qu’à l’organe paritaire qui est compétent en vertu de l’art. 7, al. 1, let. a.[^38] Le SECO établit une liste des entreprises ayant fait l’objet d’une sanction entrée en force. Cette liste est publique.[^39]
 
-###### Art. 10[^37]
+###### Art. 10[^40]
 
 ###### Art. 11 Droit d’action
 
@@ -227,28 +237,28 @@ Les organisations qui ont pour tâche, en vertu de leurs statuts, de défendre l
 
 <sup>1</sup>
 
-Sera puni d’une amende de 40 000 francs au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit pour lequel le code pénal[^38] prévoit une peine plus lourde:[^39]
+Sera puni d’une amende de 40 000 francs au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit pour lequel le code pénal[^41] prévoit une peine plus lourde:[^42]
 
 - a. quiconque, en violation de l’obligation de renseigner, aura donné sciemment des renseignements inexacts ou aura refusé de donner des renseignements;
 - b. quiconque se sera opposé à un contrôle de l’autorité compétente ou l’aura rendu impossible de toute autre manière;
-- c.[^40] quiconque n’aura pas respecté une interdiction entrée en force d’offrir des services selon l’art. 9, al. 2, let. b, d ou e;
-- d.[^41] quiconque engage des travailleurs engagés en Suisse et aura contrevenu de façon systématique et dans un esprit de lucre aux dispositions relatives au salaire minimal d’un contrat-type de travail au sens de l’art. 360*a* CO[^42].
+- c.[^43] quiconque n’aura pas respecté une interdiction entrée en force d’offrir des services selon l’art. 9, al. 2, let. b, d ou e;
+- d.[^44] quiconque engage des travailleurs engagés en Suisse et aura contrevenu de façon systématique et dans un esprit de lucre aux dispositions relatives au salaire minimal d’un contrat-type de travail au sens de l’art. 360*a* CO[^45].
 
-<sup>2</sup> …[^43]
+<sup>2</sup> …[^46]
 
 <sup>3</sup> Sera puni d’une amende de 1 000 000 de francs au plus, à moins qu’il s’agisse d’un crime ou d’un délit pour lequel le code pénal prévoit une peine plus lourde, quiconque de façon systématique et dans un esprit de lucre, en sa qualité d’employeur, n’aura pas garanti à un travailleur les conditions minimales prévues à l’art. 2.
 
-<sup>4</sup> …[^44]
+<sup>4</sup> …[^47]
 
 ###### Art. 13 Autorités de poursuite et de jugement
 
 La poursuite et le jugement des infractions à la présente loi incombent aux cantons.
 
-###### Art. 14[^45] Surveillance de l’exécution
+###### Art. 14[^48] Surveillance de l’exécution
 
 Le Secrétariat d’État à l’économie surveille l’exécution de la présente loi. Il peut donner des instructions aux organes de contrôle conformément à l’art. 7.
 
-###### Art. 14a[^46] Dispositions transitoires relatives à la modification du 14 décembre 2012 (art. 5 Sous-traitants)
+###### Art. 14a[^49] Dispositions transitoires relatives à la modification du 14 décembre 2012 (art. 5 Sous-traitants)
 
 <sup>1</sup> L’entrepreneur contractant ne répond pas de ses sous-traitants en vertu de l’art. 5 dans sa version du 14 décembre 2012 lorsque le contrat par lequel il confie des travaux au premier sous-traitant de la chaîne contractuelle a été conclu avant l’entrée en vigueur de la présente modification.
 
@@ -258,15 +268,15 @@ Le Secrétariat d’État à l’économie surveille l’exécution de la prése
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi; celle-ci a effet aussi longtemps que l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses États membres, sur la libre circulation des personnes[^47].
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi; celle-ci a effet aussi longtemps que l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses États membres, sur la libre circulation des personnes[^50].
 
-Date de l’entrée en vigueur:[^48]<br>annexe ch. 2 (art. 360*b* et 360*c* CO) le 1<sup>er</sup> juin 2003<br>toutes les autres dispositions le 1<sup>er</sup> juin 2004.
+Date de l’entrée en vigueur:[^51]<br>annexe ch. 2 (art. 360*b* et 360*c* CO) le 1<sup>er</sup> juin 2003<br>toutes les autres dispositions le 1<sup>er</sup> juin 2004.
 
 Annexe
 
 # Modification du droit en vigueur
 
-…[^49]
+…[^52]
 
 [^1]: Nouvelle teneur selon le ch. I 2 de la LF du 15 juin 2012 portant mod. des mesures d’accompagnement à la libre circulation des personnes, en vigueur depuis le 1er janv. 2013 (RO 2012 6703; FF 2012 3161).
 [^2]: RS 101
@@ -298,22 +308,25 @@ Annexe
 [^28]: Introduit par l’art. 2 ch. 5 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du Prot. relatif à l’extension de l’Ac. entre la Suisse, d’une part, et la CE et ses États membres, d’autre part, sur la libre circulation des personnes aux nouveaux États membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avr. 2006 (RO 2006 979; FF 2004 5523 6187).
 [^29]: RS 220
 [^30]: Nouvelle expression selon le ch. I 20 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^31]: RS 220
-[^32]: Introduit par le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
-[^33]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
-[^34]: RS 220
+[^31]: Phrase introduite par le ch. I de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 641; FF 2022 3190).
+[^32]: RS 220
+[^33]: Introduit par le ch. II 2 de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
+[^34]: Introduit par le ch. I de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 641; FF 2022 3190).
 [^35]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
-[^36]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
-[^37]: Abrogé par l’annexe ch. 102 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^38]: RS 311.0
+[^36]: RS 220
+[^37]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
+[^38]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 641; FF 2022 3190).
 [^39]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
-[^40]: Introduite par le ch. I 2 de la LF du 15 juin 2012 portant mod. des mesures d’accompagnement à la libre circulation des personnes (RO 2012 6703; FF 2012 3161). Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
-[^41]: Introduite par le ch. I 2 de la LF du 15 juin 2012 portant mod. des mesures d’accompagnement à la libre circulation des personnes, en vigueur depuis le 1er janv. 2013 (RO 2012 6703; FF 2012 3161).
-[^42]: RS 220
-[^43]: Abrogé par le ch. I de la LF du 30 sept. 2016, avec effet au 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
-[^44]: Abrogé par le ch. I de la LF du 30 sept. 2016, avec effet au 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
-[^45]: Nouvelle teneur selon le ch. I 2 de la LF du 15 juin 2012 portant mod. des mesures d’accompagnement à la libre circulation des personnes, en vigueur depuis le 1er janv. 2013 (RO 2012 6703; FF 2012 3161).
-[^46]: Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 15 juil. 2013 (RO 2013 2121; FF 2012 3161).
-[^47]: RS 0.142.112.681
-[^48]: ACF du 14 mai 2003
-[^49]: Les mod. peuvent être consultées au RO 2003 1370.
+[^40]: Abrogé par l’annexe ch. 102 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^41]: RS 311.0
+[^42]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
+[^43]: Introduite par le ch. I 2 de la LF du 15 juin 2012 portant mod. des mesures d’accompagnement à la libre circulation des personnes (RO 2012 6703; FF 2012 3161). Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
+[^44]: Introduite par le ch. I 2 de la LF du 15 juin 2012 portant mod. des mesures d’accompagnement à la libre circulation des personnes, en vigueur depuis le 1er janv. 2013 (RO 2012 6703; FF 2012 3161).
+[^45]: RS 220
+[^46]: Abrogé par le ch. I de la LF du 30 sept. 2016, avec effet au 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
+[^47]: Abrogé par le ch. I de la LF du 30 sept. 2016, avec effet au 1er avr. 2017 (RO 2017 2077; FF 2015 5359).
+[^48]: Nouvelle teneur selon le ch. I 2 de la LF du 15 juin 2012 portant mod. des mesures d’accompagnement à la libre circulation des personnes, en vigueur depuis le 1er janv. 2013 (RO 2012 6703; FF 2012 3161).
+[^49]: Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 15 juil. 2013 (RO 2013 2121; FF 2012 3161).
+[^50]: RS 0.142.112.681
+[^51]: ACF du 14 mai 2003
+[^52]: Les mod. peuvent être consultées au RO 2003 1370.
