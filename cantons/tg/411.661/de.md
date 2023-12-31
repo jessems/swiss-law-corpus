@@ -3,280 +3,166 @@ jurisdiction: "TG"
 number: "411.661"
 title: "Musikschulverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227480/de"
+version: "2024-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.661/versions/2762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18383"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.661
 
-Musikschulverordnung * (MSV)
-vom 2. April 1991 (Stand 1. Januar 2023)
+Musikschulverordnung
 
-1. Voraussetzungen der Anerkennung
-§ 1
-Trägerschaft
-1 Als Träger von Musikschulen für Jugendliche werden Schulgemeinden, andere öffentlich-rechtliche Körperschaften oder gemeinnützige Vereine und Stiftungen anerkannt.
-§ 2
-Qualifizierter Unterricht *
-1 Verfügt eine Lehrperson für das unterrichtete Instrument über eine Lehrbefähigung
-einer Hochschule oder über einen gleichwertigen Ausweis, gilt der Unterricht als
-qualifiziert. Handelt es sich beim unterrichteten Instrument um ein Nebenfachinstrument zum Instrument, für das eine Lehrbefähigung einer Hochschule oder ein
-gleichwertiger Abschluss besteht, gilt der Unterricht ebenfalls als qualifiziert. Das
-Departement bestimmt die zulässigen Nebenfachinstrumente. *
-2 Mehr als die Hälfte aller Lektionen muss auf qualifizierten Unterricht entfallen. Ist
-dies nicht der Fall, kann die Anerkennung gemäss § 7 entzogen werden. *
-§ 3
-Fächerangebot
-1 Die Musikschule muss für mindestens acht Instrumentenfamilien Unterricht anbieten.
-2 Einer Instrumentenfamilie gleichgesetzt werden:
-1. * Elementare Musikerziehung und Rhythmik
-2.
-Gesang
-3.
-Tanz beziehungsweise Ballett
-§ 4*
-Anforderungen an den Unterricht
-1 Der Unterricht muss auf die Dauer von mindestens 38 Wochen pro Schuljahr angelegt und lehrplanmässig aufgebaut sein sowie in der Regel einmal pro Woche mit einer Dauer von mindestens 30 Minuten erteilt werden. Das Amt für Volksschule kann
-Ausnahmen bewilligen. *
+(MSV)
 
-* Änderungstabelle am Schluss des Erlasses
+vom 21.11.2023 (Stand 01.01.2024)
 
-1
+# 1. Allgemeines
 
-411.661
+###### § 1 Zweck
 
-MSV
+<sup>1</sup> Diese Verordnung regelt die Organisation, Anerkennung und Finanzierung der Musikschulen gemäss § 29 des Gesetzes über die Volksschule (VG)[^1].
 
-2. Berechnung der Beiträge
-§ 5*
-Beitragsempfänger
-1 Der Kanton leistet der Musikschule für alle Kinder und Jugendlichen zwischen
-dem vollendeten vierten und 20. Altersjahr und mit Wohnsitz im Kanton Thurgau
-einen Beitrag an die Kosten des Unterrichts. *
-2 Der gleiche Beitrag kann auch einer ausserkantonalen Musikschule ausgerichtet
-werden, wenn sie die Anforderungen gemäss Abschnitt 1 erfüllt. *
-3 … *
-4 Unterricht, welcher im Rahmen des öffentlichen Schulunterrichts erteilt wird, ist
-nicht beitragsberechtigt. *
-§ 6*
-Beiträge
-1 Für Jahreslektionen zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 2'000,
-sofern es sich um qualifizierten Unterricht gemäss § 2 handelt. Der Ansatz für alle
-anderen Lektionen beträgt Fr. 1'435. Der Regierungsrat passt die Pauschalen alle
-zwei Jahre der Kostenentwicklung an. *
-2 Die Pauschale wird bei abweichender Lektionendauer bis höchstens 60 Minuten
-verhältnismässig gekürzt beziehungsweise erhöht.
-3 Pro Jugendlichen wird höchstens eine Jahreslektion Einzelunterricht zu 40 Minuten
-subventioniert. Vorbehalten bleibt § 6a. *
-4 Für Gruppenunterricht oder die Leitung eines Chors, Orchesters, Instrumentalensembles und dergleichen wird maximal eine Jahreslektion zu 60 Minuten subventioniert.
-§ 6a *
-Förderung besonders Begabter
-1 Für Kinder, die ein kantonal bewilligtes Förderprogramm für musisch besonders
-Begabte besuchen, umfasst die Unterstützung maximal 120 Minuten Einzelunterricht pro Woche beziehungsweise maximal das Dreifache für Formen nach
-§ 6 Abs. 4. Die Lektionszeiten dürfen in diesem Rahmen frei festgelegt werden. *
-2 Zur Finanzierung können Mittel aus dem Lotteriefonds eingesetzt werden.
+###### § 2 Ziele
 
-3. Verfahren
-§ 7
-Anerkennungsverfahren
-1 Musikschulen, die für ihre Schüler Beiträge beanspruchen, müssen vom Departement für Erziehung und Kultur anerkannt werden. Bei neuen Schulen erfolgt die Anerkennung in der Regel provisorisch für drei Jahre. *
+<sup>1</sup> Diese Verordnung fördert die Voraussetzungen dafür, dass Kinder und Jugendliche
 
-2
+- 1. das Spielen eines Instruments, den Gesang und das gemeinsame Musizieren oder Tanzen erlernen können
+- 2. aktiv am Kulturleben teilnehmen können
+- 3. in ihren Begabungen unterstützt und gefördert werden
+- 4. auf weiterführende Bildungsgänge vorbereitet werden.
 
-MSV
+<sup>2</sup> Musikschulen arbeiten als Kompetenzzentren Musik und Tanz mit der Volksschule sowie regionalen und kantonalen Vereinen und Verbänden zusammen.
 
-411.661
+<sup>3</sup> Sie ergänzen und vertiefen den Unterricht der Volksschulen sowie der Schulen der Sekundarstufe II.
 
-Sie haben dazu ein Gesuch mit folgenden Unterlagen einzureichen:
-1.
-Statuten, Reglemente usw.
-2.
-Liste der Musiklehrer mit Angabe ihrer Ausweise
-3.
-Liste des Unterrichtsangebots
-2
+# 2. Anerkennung der Musikschulen
 
-§ 8*
-Festsetzung der Beiträge; Unterlagen
-1 Die Beiträge an die einzelnen Schulen werden vom Amt für Volksschule festgelegt. *
-2 Massgebend ist die Anzahl der erteilten Jahreslektionen, die sich aus dem Durchschnitt der Kalenderwochen 10 und 38 des jeweiligen Beitragsjahres ergibt.
-3 Dem Amt sind die für die Beitragsberechnung erforderlichen Unterlagen einzureichen.
-4 Das Amt kann aufgrund der Lektionenzahl der Woche 10 nach Einreichung des
-Beitragsgesuches eine Akontozahlung von maximal 80 % leisten.
-§ 8a *
-Gesuchseinreichung; Verwirkung
-1 Die Beitragsgesuche sind bis spätestens Ende Oktober des Beitragsjahres einzureichen.
-2 Wird ein Beitragsgesuch nicht fristgerecht eingereicht, erlischt die Beitragsberechtigung für das betreffende Beitragsjahr.
+###### § 3 Grundsatz
 
-4. … *
-§ 9–10 * …
+<sup>1</sup> Um vom Kanton als Musikschule im Sinne dieser Verordnung anerkannt zu werden, müssen Anerkennungsvoraussetzungen erfüllt werden. Diese bestehen namentlich in folgenden Bereichen:
 
-3
+- 1. Trägerschaft
+- 2. Qualifizierter Unterricht
+- 3. Fächerangebot
+- 4. Besoldung der Lehrpersonen
 
-411.661
+<sup>2</sup> Das Amt regelt weitere Anforderung an die Schulleitung, die Ausstattung der Verwaltung, die Grundsätze der Personalführung, die Weiterbildung der Lehrpersonen und die Qualitätssicherung durch Leitfaden.
 
-MSV
+###### § 4 Trägerschaft
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-Erlasstitel
-Erlasstitel
-§2
-§ 2 Abs. 1
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 3 Abs. 2, 1.
-§4
-§ 4 Abs. 1
-§5
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-§6
-§ 6 Abs. 1
-§ 6 Abs. 1
-§ 6 Abs. 1
-§ 6 Abs. 1
-§ 6 Abs. 3
-§ 6a
-§ 6a Abs. 1
-§ 7 Abs. 1
-§8
-§ 8 Abs. 1
-§ 8a
-Titel 4.
-§9
-§9
-§ 10
+<sup>1</sup> Als Trägerin von Musikschulen können Schulgemeinden, andere öffentlich-rechtliche Körperschaften oder gemeinnützige Vereine und Stiftungen anerkannt werden.
 
-4
+<sup>2</sup> Musikschulen stehen der gesamten Kantonsbevölkerung offen.
 
-Beschluss
-02.04.1991
-25.11.2014
-29.11.2022
-25.11.2014
-25.11.2008
-25.11.2014
-25.11.2014
-28.09.2010
-16.04.2002
-25.11.2008
-13.12.1994
-28.09.2010
-16.04.2002
-16.04.2002
-18.12.2012
-12.12.2006
-28.09.2010
-18.12.2012
-25.11.2014
-29.11.2022
-25.11.2014
-28.03.2006
-12.12.2006
-18.12.2012
-16.04.2002
-25.11.2008
-13.12.1994
-29.11.2022
-12.12.2006
-18.12.2012
-29.11.2022
+###### § 5 Qualifizierter Unterricht
 
-Inkrafttreten
-06.04.1991
-01.01.2015
-01.01.2023
-01.01.2015
-01.01.2009
-01.01.2015
-01.01.2015
-01.01.2011
-01.01.2002
-01.01.2009
-01.01.1995
-01.01.2011
-01.01.2002
-01.01.2002
-01.02.2014
-01.01.2007
-01.01.2011
-01.01.2013
-01.01.2015
-01.01.2023
-01.01.2015
-01.08.2006
-01.01.2007
-01.01.2013
-01.01.2002
-01.01.2009
-01.01.1995
-01.01.2023
-01.01.2007
-01.01.2013
-01.01.2023
+<sup>1</sup> An anerkannten Musikschulen entfallen mindestens zwei Drittel der Unterrichtszeit auf qualifizierten Unterricht. Dieser muss auf die Dauer von mindestens 38 Wochen pro Schuljahr angelegt und lehrplanmässig aufgebaut sein. Er wird in der Regel einmal pro Woche mit einer Dauer von mindestens 30 Minuten erteilt.
 
-Änderung
-Erstfassung
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
+<sup>2</sup> Unterricht gilt als qualifiziert, wenn die Lehrperson für das unterrichtete Instrument über eine Lehrbefähigung einer Hochschule verfügt oder sich im Masterstudium dazu befindet oder über gleichwertige Qualifikationen verfügt. Handelt es sich beim unterrichteten Instrument um ein Nebenfachinstrument zum Instrument, für das eine Lehrbefähigung einer Hochschule oder ein gleichwertiger Abschluss besteht, gilt der Unterricht ebenfalls als qualifiziert.
 
-Amtsblatt
-ABl. 14/1991
-ABl. 48/2014
-ABl. 48/2022
-ABl. 48/2014
-ABl. 48/2008
-ABl. 48/2014
-ABl. 48/2014
-ABl. 39/2010
-ABl. 16/2002
-ABl. 48/2008
-ABl. 50/1994
-ABl. 39/2010
-ABl. 16/2002
-ABl. 16/2002
-ABl. 51/2012
-ABl. 50/2006
-ABl. 39/2010
-ABl. 51/2012
-ABl. 48/2014
-ABl. 48/2022
-ABl. 48/2014
-ABl. 14/2006
-ABl. 50/2006
-ABl. 51/2012
-ABl. 16/2002
-ABl. 48/2008
-ABl. 50/1994
-ABl. 48/2022
-ABl. 50/2006
-ABl. 51/2012
-ABl. 48/2022
+<sup>3</sup> Das Departement für Erziehung und Kultur bestimmt die zulässigen Nebenfachinstrumente gemäss Abs. 2 durch Richtlinie. Das Amt setzt eine Kommission ein, die über die Qualifikation der Lehrpersonen gemäss Abs. 2 entscheidet. Sie setzt sich aus Vertreterinnen und Vertretern des Amts und des Verbands Musikschulen Thurgau zusammen.
+
+###### § 6 Fächerangebot
+
+<sup>1</sup> Anerkannte Musikschulen bieten Unterricht für mindestens acht Instrumentenfamilien an. Tanz kann ergänzend angeboten werden.
+
+<sup>2</sup> Das Departement regelt die Instrumentenfamilien durch Richtlinie.
+
+###### § 7 Besoldung der Lehrpersonen
+
+<sup>1</sup> Anerkannte Musikschulen besolden diplomierte Musiklehrpersonen in der Lohnkategorie A und nicht diplomierte Musiklehrpersonen in der Lohnkategorie B.
+
+<sup>2</sup> Das Amt regelt weitere Vorgaben zur Besoldung, insbesondere die Bandbreiten der Lohnkategorien A und B.
+
+###### § 8 Anerkennungsverfahren
+
+<sup>1</sup> Musikschulen, die eine kantonale Anerkennung beantragen, reichen beim Departement ein Gesuch mit mindestens folgenden Unterlagen ein:
+
+- 1. Statuten, Reglemente usw.
+- 2. Liste der Lehrpersonen mit Angabe ihrer Diplome
+- 3. Liste des Unterrichtsangebots
+- 4. vollständig ausgefüllte Selbstdeklaration zur Überprüfung der Qualitätssicherung gemäss § 3 Abs. 2 und § 7 Abs. 1
+
+<sup>2</sup> Neue Musikschulen werden in der Regel befristet für drei Jahre und danach unbefristet anerkannt.
+
+<sup>3</sup> Anerkennungen werden regelmässig überprüft und können widerrufen werden.
+
+# 3. Beitrag des Kantons
+
+###### § 9 Anrechenbarer Betriebsaufwand
+
+<sup>1</sup> Der Beitrag des Kantons an den anrechenbaren Betriebsaufwand setzt sich aus dem Besoldungsbeitrag und dem Betriebsbeitrag im engeren Sinn zusammen. Besoldungsbeitrag und Betriebsbeitrag im engeren Sinn werden anhand der Besoldungspauschale und der Betriebspauschale sowie des anrechenbaren Unterrichts bestimmt.
+
+<sup>2</sup> Der Beitrag des Kantons wird für alle an einer anerkannten Musikschule unterrichteten Kinder und Jugendlichen bis zum Abschluss der Sekundarstufe II, mindestens bis zum vollendeten 20. Altersjahr, mit Wohnsitz oder Ort der Beschulung im Kanton Thurgau ausgerichtet.
+
+<sup>3</sup> Unterricht, der im Rahmen des öffentlichen Schulunterrichts erteilt wird, ist nicht beitragsberechtigt. \*
+
+###### § 10 Besoldungsbeitrag
+
+<sup>1</sup> Der Besoldungsbeitrag ergibt sich aus der Multiplikation der Besoldungspauschale mit dem anrechenbaren Unterricht, wobei zwischen qualifiziertem und nicht qualifiziertem Unterricht zu unterscheiden ist.
+
+<sup>2</sup> Für eine Jahresstunde (60 Minuten pro Woche mit Musikschulunterricht) qualifizierten Unterrichts bezahlt der Kanton eine Besoldungspauschale von Fr. 2'326. Die Besoldungspauschale für den nicht qualifizierten Unterricht beträgt Fr. 1'547 pro Jahresstunde.
+
+<sup>3</sup> Pro Kind oder jugendliche Person werden höchstens zwei Drittel einer Jahresstunde (entsprechend Einzelunterricht zu 40 Minuten) angerechnet. Zusätzlich können zur Breitenförderung Mehrfachlektionen im Umfang von maximal 5 % aller abgerechneten Einzellektionen und maximal zwei Jahresstunden pro Schülerin oder Schüler und Woche angerechnet werden. \*
+
+<sup>4</sup> Zusätzlich kann für Gruppenunterricht oder die Leitung eines Chors, Orchesters, Instrumentalensembles und dergleichen maximal eine Jahresstunde pro Angebot angerechnet werden.
+
+<sup>5</sup> Die Pauschalen werden jährlich um die vom Regierungsrat beschlossene generelle Besoldungsanpassung neu festgesetzt.
+
+###### § 11 Betriebsbeitrag im engeren Sinn
+
+<sup>1</sup> Der Betriebsbeitrag im engeren Sinn beträgt die Hälfte der angerechneten Ausgaben aller Musikschulen für die Leitung und Verwaltung, für die Raumkosten sowie für den übrigen Sachaufwand. Er ergibt sich aus der Multiplikation der Betriebspauschale mit dem anrechenbaren Unterricht.
+
+<sup>2</sup> Für eine gemäss § 10 anrechenbare Jahresstunde bezahlt der Kanton eine Betriebspauschale von Fr. 678. Es wird ein Zuschlag ausgerichtet, der von der Grösse der Musikschule abhängt und auf der Basis der erteilten Jahresstunden mittels einem vom Amt festgelegten Raster berechnet wird. Im Durchschnitt über alle Musikschulen beträgt der Zuschlag 20 %.
+
+<sup>3</sup> Die Betriebspauschale für Musikschulen mit einem anerkannten Förderprogramm gemäss § 12 Abs. 1 wird um Fr. 1'200 pro Jahresstunde, in der die Talente gefördert werden, erhöht.
+
+<sup>4</sup> Der Regierungsrat passt die Betriebspauschale und den Beitrag gemäss Abs. 3 alle drei Jahre der Kostenentwicklung an.
+
+###### § 12 Förderung besonders Begabter
+
+<sup>1</sup> Für Kinder und Jugendliche, die ein kantonal oder national bewilligtes Förderprogramm für musisch besonders Begabte besuchen, können für die Berechnung der Besoldungspauschale und des Betriebsbeitrags im engeren Sinn maximal zwei Jahresstunden angerechnet werden. Die Lektionszeiten dürfen in diesem Rahmen abweichend von § 5 Abs. 1 frei festgelegt werden. \*
+
+<sup>2</sup> Zusätzlich zum Beitrag des Kantons können die Musikschulen für die Förderung besonders Begabter Mittel aus dem Lotteriefonds einsetzen.
+
+###### § 13 Festsetzung des Beitrags des Kantons
+
+<sup>1</sup> Massgebend für die Berechnung des Beitrags des Kantons ist die Anzahl der angerechneten Jahresstunden, die sich aus dem Durchschnitt der Kalenderwochen 10 und 38 des jeweiligen Beitragsjahrs ergibt.
+
+<sup>2</sup> Die für die Beitragsberechnung erforderlichen Unterlagen sind dem Amt bis Ende Oktober des Beitragsjahrs einzureichen.
+
+<sup>3</sup> Der Beitrag an die einzelne Schule wird vom Amt für Volksschule festgelegt.
+
+<sup>4</sup> Das Amt kann aufgrund der Stundenzahl der Woche 10 nach Einreichung des Beitragsgesuchs eine Akontozahlung von maximal 80 % des voraussichtlichen Beitrags des Kantons leisten.
+
+###### § 14 Kürzung der Beiträge
+
+<sup>1</sup> Die Beiträge können gekürzt, verweigert oder zurückgefordert werden, wenn eine Musikschule Leistungen ungenügend oder nicht erbringt oder Mitwirkungspflichten verletzt.
+
+###### § 15 Ausserkantonale Musikschulen
+
+<sup>1</sup> Ausserkantonalen Musikschulen kann ein Beitrag an den Betriebsaufwand ausgerichtet werden, sofern sie die Voraussetzungen für staatliche Subventionen im Sitzkanton erfüllen und ein Bezug zum Kanton Thurgau besteht.
+
+<sup>2</sup> Der Beitrag setzt sich aus dem Besoldungsbeitrag und einem Zuschlag von 38 % des Besoldungbeitrags für den Betriebsbeitrag im engeren Sinn zusammen.
+
+# 4. Übergangs- und Schlussbestimmungen
+
+###### § 16 Übergangsrecht
+
+<sup>1</sup> Bereits anerkannte Musikschulen haben die Vorgaben gemäss Abschnitt 2 innert zweier Jahre ab Inkrafttreten dieser Verordnung umzusetzen. Für § 5 Abs. 1 gilt eine Frist von vier Jahren.
+
+<sup>2</sup> Auf begründetes Gesuch hin kann der Kanton die Fristen um ein Jahr verlängern.
+
+47/2023
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 21.11.2023 | 01.01.2024 | Erstfassung | 47/2023 |
+| § 9 Abs. 3 | 23.04.2024 | 01.01.2024 | eingefügt | 17/2024 |
+| § 10 Abs. 3 | 23.04.2024 | 01.01.2024 | geändert | 17/2024 |
+| § 12 Abs. 1 | 23.04.2024 | 01.01.2024 | geändert | 17/2024 |
+
+[^1]: RB 411.11
