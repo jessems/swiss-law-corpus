@@ -1,158 +1,129 @@
 ---
 jurisdiction: "AI"
 number: "817.010"
-title: "Verordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
+title: "Einführungsverordnung zum Lebensmittelgesetz"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/817.010/versions/1338/show_as_json"
+version: "2024-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/817.010/versions/2250/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1288"
 format: "lexwork"
 ---
 
 817.010
 
-Verordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände \*
+Einführungsverordnung zum Lebensmittelgesetz
 
-(LGV)
+(EV LMG)
 
-vom 30.10.1995 (Stand 01.12.2014)
+vom 04.12.2023 (Stand 01.01.2024)
 
-Der Grosse Rat des Kantons Appenzell I. Rh.,
+Der Grosse Rat des Kantons Appenzell I.Rh.,
 
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und Art. 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (Lebensmittelgesetz, LMG), \*
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und Art. 50 Abs. 1 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014 (Lebensmittelgesetz, LMG),
 
 beschliesst:
 
-# A. Geltungsbereich
+###### Art. 1 Gegenstand
 
-###### Art. 1 \* Gegenstand
+<sup>1</sup> Diese Verordnung regelt den kantonalen Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände.
 
-<sup>1</sup> Die Verordnung regelt den Vollzug des Lebensmittelgesetzes, soweit er dem Kanton obliegt.
+###### Art. 2 Zuständigkeit des Kantons
 
-# B. Aufsicht und Organisation
+<sup>1</sup> Der Kanton vollzieht das Bundesrecht über Lebensmittel und Gebrauchsgegenstände, soweit nach eidgenössischem und kantonalem Recht keine anderen Zuständigkeiten festgelegt sind.
 
-###### Art. 2 Aufsicht
+###### Art. 3 Zusammenarbeit mit anderen Kantonen
 
-<sup>1</sup> Die Standeskommission wählt den Kantonschemiker[^1], die Lebensmittelinspektoren sowie die Lebensmittelkontrolleure und erlässt einen Gebührentarif.
+<sup>1</sup> Die Standeskommission kann mit anderen Kantonen Vereinbarungen über einen gemeinsamen Vollzug und den Betrieb gemeinsamer Einrichtungen abschliessen.
 
-<sup>2</sup> Sie kann für den Vollzug der Lebensmittelkontrolle mit anderen Kantonen Vereinbarungen abschliessen.
+###### Art. 4 Zuständigkeit der Bezirke
 
-<sup>3</sup> Das Gesundheits- und Sozialdepartement übt die unmittelbare Aufsicht über den Vollzug der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände aus. \*
+<sup>1</sup> Die Bezirke können Fachpersonen für die Durchführung der Pilzkontrolle stellen.
 
-<sup>4</sup> Es genehmigt die Ausbildungsreglemente für die Lebensmittelkontrolleure.
+###### Art. 5 Aufsicht
 
-###### Art. 3 Vollzugsorgane und Aufgaben
+<sup>1</sup> Die Standeskommission übt die Aufsicht über den Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände aus.
 
-<sup>1</sup> Die Lebensmittelkontrolle (einschliesslich die Trinkwasserkontrolle) wird vollzogen:
+<sup>2</sup> Das Gesundheits- und Sozialdepartement nimmt die unmittelbare Aufsicht wahr, soweit der Vollzug der Kantonschemikerin oder dem Kantonschemiker obliegt.
 
-- a) vom Kantonschemiker und den ihm unterstellten Laboratorien, Lebensmittelinspektoren und Lebensmittelkontrolleuren;
-- b) vom Kantonstierarzt und den ihm unterstellten kantonalen Behörden.
+<sup>3</sup> Das Land- und Forstwirtschaftsdepartement nimmt die unmittelbare Aufsicht wahr, soweit der Vollzug der Kantonstierärztin oder dem Kantonstierarzt obliegt.
 
-<sup>2</sup> Im jeweiligen Zuständigkeitsbereich fallen namentlich folgende Aufgaben und Zuständigkeiten an:
+<sup>4</sup> Die Standeskommission wählt die Kantonschemikerin oder den Kantonschemiker sowie die Kantonstierärztin oder den Kantonstierarzt.
 
-- a) \* die Durchführung der Kontrolle gemäss Art. 24–Art. 27 LMG;
-- b) \* die Anordnung von Massnahmen gemäss Art. 28–Art. 31 LMG;
-- c) die Bewilligungserteilung;
-- d) die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen gemäss Art. 41 Abs. 2 LMG;
-- e) die Zusammenarbeit mit dem Bund;
-- f) die Information der Öffentlichkeit gemäss Art. 43 LMG.
+###### Art. 6 Vollzugsbehörden
 
-<sup>3</sup> Die Laboratorien untersuchen Lebensmittel und Gebrauchsgegenstände. Sie können, soweit erforderlich, weitere kantonale Fachstellen für besondere Aufgaben beiziehen.
+<sup>1</sup> Vollzugsbehörde des Gesundheits- und Sozialdepartements ist das Interkantonale Labor, Vollzugsbehörde des Land- und Forstwirtschaftsdepartements ist das Veterinäramt.
 
-<sup>4</sup> Die Lebensmittelinspektoren vollziehen die Lebensmittelkontrolle im Aussendienst. Sie koordinieren und kontrollieren die Tätigkeit allfälliger Lebensmittelkontrolleure.
+<sup>2</sup> Das Interkantonale Labor ist zuständige Vollzugsbehörde, soweit der Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände der Kantonschemikerin oder dem Kantonschemiker obliegt.
 
-<sup>5</sup> Die Vollzugsorgane der Lebensmittelkontrolle beurteilen die Gesuchsunterlagen für Neubauten, Umbauten und Einrichtungen von Betrieben, welche der Lebensmittelgesetzgebung unterstehen, auf deren Rechtmässigkeit.
+<sup>3</sup> Das Veterinäramt ist zuständige Vollzugsbehörde, soweit der Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände der Kantonstierärztin oder dem Kantonstierarzt obliegt.
 
-###### Art. 4 Abgrenzung zwischen den kantonalen Zuständigkeiten
+<sup>4</sup> Das Interkantonale Labor und das Veterinäramt koordinieren, sofern erforderlich, ihre Vollzugstätigkeiten und stellen sich gegenseitig die zur Erfüllung ihrer gesetzlichen Aufgaben benötigten Daten zur Verfügung.
 
-<sup>1</sup> Der Kantonschemiker leitet die Lebensmittelkontrolle, soweit sie nicht dem Kantonstierarzt übertragen ist.
+###### Art. 7 Vollzugsorgane und Zuständigkeiten
 
-<sup>2</sup> Der Kantonstierarzt leitet die Lebensmittelkontrolle im Bereich der Tierhaltung, der Schlachtung und der Zerlegebetriebe, die einer Schlachtanlage angegliedert sind. Auf kantonstierärztlichen Antrag hin führt das kantonale Laboratorium soweit möglich mikrobiologische und chemische Untersuchungen im kantonstierärztlichen Zuständigkeitsbereich durch. \*
+<sup>1</sup> Die Kantonschemikerin oder der Kantonschemiker vollzieht die Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände, soweit nicht die Kantonstierärztin oder der Kantonstierarzt zuständig ist.
 
-<sup>3</sup> Der Kantonschemiker und der Kantonstierarzt koordinieren ihre Vollzugstätigkeit.
+<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt ist in folgenden Bereichen zuständig:
 
-###### Art. 5 Information über Trinkwasser
+- a) Primärproduktion von Lebensmitteln tierischer Herkunft;
+- b) Schlachtung und Fleischkontrolle.
 
-<sup>1</sup> Die Betreiber von öffentlichen Wasserversorgungsanlagen informieren jährlich mindestens einmal umfassend über die Qualität des Trinkwassers.
+<sup>3</sup> Die Kantonschemikerin oder der Kantonschemiker und die Kantonstierärztin oder der Kantonstierarzt können Aufgaben an die ihnen unterstellten Vollzugsorgane delegieren.
 
-###### Art. 6 \* Pilzkontrolle
+###### Art. 8 Schlachttier- und Fleischuntersuchung
 
-<sup>1</sup> Die Bezirke können Pilzkontrolleure für die Durchführung der amtlichen Pilzkontrolle bestellen.
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ernennt die Fleischkontrollorgane und organisiert die Fleischkontrolle.
 
-###### Art. 7 Strafverfolgung
+<sup>2</sup> Die Fleischkontrollorgane melden der Kantonstierärztin oder dem Kantonstierarzt Verstösse gegen die Tierschutz-, Tierseuchen-, Lebensmittel- und Heilmittelgesetzgebung.
 
-<sup>1</sup> Die Strafverfolgung von Widerhandlungen gegen Vorschriften der Bundesgesetzgebung über Lebensmittel- und Gebrauchsgegenstände sowie gestützt darauf erlassener kantonaler Vollzugsbestimmungen und Verfügungen richtet sich nach der Strafprozessgesetzgebung. \*
+###### Art. 9 Schlachtung von krankem Schlachtvieh, Notschlachtung
 
-<sup>2</sup> Den Vollzugsorganen kommen bei der Erfüllung ihrer Vollzugsaufgaben sinngemäss die gleichen Befugnisse wie der Kantonspolizei zu. Namentlich untersuchen sie strafbare Handlungen im Bereich der Lebensmittelgesetzgebung, erheben die nötigen Beweismittel und verzeigen der Widerhandlung verdächtige Personen der Staatsanwaltschaft. \*
+<sup>1</sup> Die Schlachtung von krankem Schlachtvieh darf nur in den von der Kantonstierärztin oder dem Kantonstierarzt bezeichneten Schlachtbetrieben erfolgen.
 
-<sup>3</sup> Soweit erforderlich können die Vollzugsorgane die Mitwirkung der Kantonspolizei beanspruchen.
+<sup>2</sup> Krankes Schlachtvieh muss zeitlich oder örtlich getrennt von anderen Tieren geschlachtet werden. Die Schlachttierkörper sind bis zur abgeschlossenen Beurteilung durch die Fleischkontrollorgane getrennt von anderen Schlachtkörpern gekühlt aufzubewahren.
 
-# C. Gebühren
+<sup>3</sup> Die Bezirke sorgen dafür, dass für Notschlachtungen geeignete Anlagen zur Verfügung stehen. Für Notschlachtungen dürfen kostendeckende Gebühren in Rechnung gestellt werden.
 
-###### Art. 8 Umfang
+###### Art. 10 Ergebnisse von Trinkwasseruntersuchungen
 
-<sup>1</sup> Die kantonalen Vollzugsorgane erheben für ihre Verwaltungstätigkeit Gebühren, soweit das eidgenössische Lebensmittelrecht dies zulässt.
+<sup>1</sup> Die Vollzugsbehörde kann Ergebnisse von Trinkwasseruntersuchungen in geeigneter Form veröffentlichen.
 
-###### Art. 9 Entschädigung für Proben
+###### Art. 11 Öffentlich zugängliche Bäder
 
-<sup>1</sup> Auf Gesuch hin werden dem Betroffenen vom Kanton nicht beanstandete Proben gemäss Art. 25 Abs. 4 LMG zum Ankaufswert vergütet, sofern sie den vom Bundesrat festgelegten Mindestwert erreichen.
+<sup>1</sup> Die Betreiberin oder der Betreiber eines öffentlich zugänglichen Bads informiert die Besucherinnen und Besucher über die Resultate der amtlichen und der im Rahmen der Selbstkontrolle durchgeführten Untersuchungen in geeigneter Form.
 
-<sup>2</sup> Der Vergütungsanspruch erlischt ein Jahr nach Zustellung des Untersuchungsberichtes.
+<sup>2</sup> Als anerkannte Regeln der Technik gelten für öffentlich zugängliche Bäder grundsätzlich die Normen des Schweizerischen Ingenieur- und Architektenvereins (SIA).
 
-###### Art. 10 \* …
+###### Art. 12 Gebühren und Entschädigungen
 
-###### Art. 11 \* …
+<sup>1</sup> Für behördliche Verrichtungen wie die Erteilung von Bewilligungen, Inspektionen, Kontrollen und weitere Dienstleistungen erheben die Vollzugsorgane nach Vorgabe des Bundesrechts Gebühren.
 
-###### Art. 12 \* …
+<sup>2</sup> Die Standeskommission erlässt einen Gebührentarif für die Kontrolle von Lebensmitteln und Gebrauchsgegenständen sowie für die Schlachttier- und Fleischuntersuchung und regelt die Entschädigung der amtlich beauftragten Kontrollorgane.
 
-###### Art. 13 \* …
+<sup>3</sup> Die Gebühren für die Kontrolle von Lebensmitteln und Gebrauchsgegenständen werden auf der Basis von Aufwandpunkten erhoben.
 
-# D. Schlussbestimmung
+###### Art. 13 Rechtsschutz
 
-###### Art. 14 Inkrafttreten
+<sup>1</sup> Beschwerdeinstanz nach Art. 69 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014 ist die Standeskommission.
 
-<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1996 in Kraft.
+###### Art. 14 Mitteilung von Strafentscheiden
 
-cGS -
+<sup>1</sup> Die Strafbehörden teilen abschliessende Strafentscheide, welche aufgrund der Strafbestimmungen der Lebensmittelgesetzgebung ergehen, den für den Vollzug des Bundesrechts über Lebensmittel und Gebrauchsgegenstände zuständigen Behörden mit.
+
+###### Art. 15 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2024 in Kraft.
+
+cGS 2023-21
 
 # Änderungstabelle – Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| 30.10.1995 | 01.01.1996 | Erlass | Erstfassung | - |
-| 25.10.2004 | 25.10.2004 | Erlasstitel | geändert | - |
-| 25.10.2004 | 25.10.2004 | Ingress | geändert | - |
-| 25.10.2004 | 25.10.2004 | Art. 1 | geändert | - |
-| 25.10.2004 | 25.10.2004 | Art. 2 Abs. 3 | geändert | - |
-| 25.10.2004 | 25.10.2004 | Art. 3 Abs. 2, a) | geändert | - |
-| 25.10.2004 | 25.10.2004 | Art. 3 Abs. 2, b) | geändert | - |
-| 25.10.2004 | 25.10.2004 | Art. 4 Abs. 2 | geändert | - |
-| 25.10.2004 | 25.10.2004 | Art. 6 | geändert | - |
-| 25.10.2004 | 25.10.2004 | Art. 7 Abs. 2 | geändert | - |
-| 25.10.2004 | 25.10.2004 | Art. 10 | aufgehoben | - |
-| 25.10.2004 | 25.10.2004 | Art. 11 | aufgehoben | - |
-| 25.10.2004 | 25.10.2004 | Art. 12 | aufgehoben | - |
-| 25.10.2004 | 25.10.2004 | Art. 13 | aufgehoben | - |
-| 01.12.2014 | 01.12.2014 | Art. 7 Abs. 1 | geändert | - |
+| 04.12.2023 | 01.01.2024 | Erlass | Erstfassung | 2023-21 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| Erlass | 30.10.1995 | 01.01.1996 | Erstfassung | - |
-| Erlasstitel | 25.10.2004 | 25.10.2004 | geändert | - |
-| Ingress | 25.10.2004 | 25.10.2004 | geändert | - |
-| Art. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
-| Art. 2 Abs. 3 | 25.10.2004 | 25.10.2004 | geändert | - |
-| Art. 3 Abs. 2, a) | 25.10.2004 | 25.10.2004 | geändert | - |
-| Art. 3 Abs. 2, b) | 25.10.2004 | 25.10.2004 | geändert | - |
-| Art. 4 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
-| Art. 6 | 25.10.2004 | 25.10.2004 | geändert | - |
-| Art. 7 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
-| Art. 7 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
-| Art. 10 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
-| Art. 11 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
-| Art. 12 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
-| Art. 13 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
-
-[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+| Erlass | 04.12.2023 | 01.01.2024 | Erstfassung | 2023-21 |
