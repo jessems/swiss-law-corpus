@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.13"
 title: "Verordnung über Abschluss und Vollzug privatrechtlicher Verträge"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175.13/versions/2787/show_as_json"
+version: "2024-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175.13/versions/3754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3791"
 format: "lexwork"
 ---
@@ -13,9 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über Abschluss und Vollzug privatrechtlicher Verträge
 
-Vom 17.06.2008 (Stand 01.01.2021)
+Vom 17.06.2008 (Stand 01.01.2024)
 
-Der Regierungsrat des Kantons Basel-Landschaft
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Finanzhaushaltsgesetz (FHG) vom 1. Juni 2017[^2], \*
 
 beschliesst:
 
@@ -44,7 +46,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Zuständig für die Vertragsunterzeichnung ist die durch den Vergabeentscheid ermächtigte Instanz oder, sofern nicht anderes bestimmt ist, die Dienststelle für die Verwaltungsbehörden beziehungsweise die Gerichte für die Gerichtsbehörden. \*
+<sup>3</sup> Zuständig für die Vertragsunterzeichnung ist die durch den Vergabeentscheid ermächtigte Instanz oder, sofern nichts anderes bestimmt ist, die Dienststelle für die Verwaltungsbehörden beziehungsweise die Gerichte für die Gerichtsbehörden. \*
 
 <sup>4</sup> Als Vertragspartei ist der Kanton Basel-Landschaft zu bezeichnen.
 
@@ -62,7 +64,7 @@ beschliesst:
 - d. \* für IT Hard- und Software
 - e. \* für IT Hard- und Software der kantonalen Schulen
 
-<sup>3</sup> Das Einholen von Offerten richtet sich nach den Bestimmungen des Beschaffungsrechts und der Verordnung vom 28. Juni 2016[^1] über die Beschaffungsorganisation in der Verwaltung des Kantons Basel-Landschaft. \*
+<sup>3</sup> Das Einholen von Offerten richtet sich nach den Bestimmungen des Beschaffungsrechts[^3]. \*
 
 <sup>4</sup> Wird nur 1 Offerte eingeholt, ist dies zu begründen und der Verhandlungsspielraum ist zu nutzen. \*
 
@@ -83,7 +85,7 @@ beschliesst:
 - a. Vertragsparteien und unterzeichnende Personen mit Namen und Funktionsbezeichnungen;
 - b. klare Umschreibung der Vertragsleistungen, Qualitätsanforderungen, verbindliche Leistungs- und Liefertermine, Zeitpläne;
 - c. Regelung der Arbeits- und Reisezeiten sowie, sofern zutreffend, der Reaktionszeiten;
-- d. Regelung der Preise (Pauschale bzw. Globale bzw. Honoraransätze mit Kostendach), Währung, Nebenkosten, Spesen, Reisekosten etc.;
+- d. \* Regelung der Preise (Pauschale bzw. Globale bzw. Honoraransätze mit Kostendach) oder der Preisbasis, Währung, Nebenkosten, Spesen, Reisekosten etc.;
 - e. Zahlungsfristen, sofern zutreffend, die Regelung von Rabatten und Skonti, Mehrwertsteuerregelung, Kontierung;
 - f. Vertragsbeginn, Vertragsende bzw. Vertragsdauer, Vertragsverlängerung und Kündigung;
 - g. Folgen der Nichterfüllung; Gewährleistungs- und Garantieansprüche, Haftung, sofern nicht dispositives Gesetzesrecht anwendbar ist;
@@ -162,7 +164,7 @@ beschliesst:
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Untertitel E sowie §§ 24-28 der Verordnung vom 26. November 1996[^2] zum Finanzhaushaltsgesetz werden aufgehoben.
+<sup>1</sup> Untertitel E sowie §§ 24-28 der Verordnung vom 26. November 1996[^4] zum Finanzhaushaltsgesetz werden aufgehoben.
 
 ###### § 13 Inkrafttreten
 
@@ -203,18 +205,24 @@ GS 36.0704
 | 14.11.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017.064 |
 | 14.11.2017 | 01.01.2018 | § 4 Abs. 2 | eingefügt | GS 2017.064 |
 | 17.11.2020 | 01.01.2021 | § 3 Abs. 2, Bst. c. | geändert | GS 2020.092 |
+| 14.11.2023 | 01.01.2024 | Ingress | geändert | GS 2023.075 |
+| 14.11.2023 | 01.01.2024 | § 2 Abs. 3 | geändert | GS 2023.075 |
+| 14.11.2023 | 01.01.2024 | § 3 Abs. 3 | geändert | GS 2023.075 |
+| 14.11.2023 | 01.01.2024 | § 5 Abs. 1, Bst. d. | geändert | GS 2023.075 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.06.2008 | 01.07.2008 | Erstfassung | GS 36.0704 |
+| Ingress | 14.11.2023 | 01.01.2024 | geändert | GS 2023.075 |
 | § 1 Abs. 4 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 2 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 2 Abs. 1, Bst. a. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 2 Abs. 1, Bst. b. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 2 Abs. 2 | 28.06.2016 | 01.07.2016 | aufgehoben | GS 2016.027 |
 | § 2 Abs. 3 | 08.11.2011 | 01.01.2012 | geändert | GS 37.685 |
+| § 2 Abs. 3 | 14.11.2023 | 01.01.2024 | geändert | GS 2023.075 |
 | § 3 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 3 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 3 Abs. 2, Bst. a. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
@@ -224,10 +232,12 @@ GS 36.0704
 | § 3 Abs. 2, Bst. d. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 3 Abs. 2, Bst. e. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 3 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 3 Abs. 3 | 14.11.2023 | 01.01.2024 | geändert | GS 2023.075 |
 | § 3 Abs. 4 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 4 | 14.11.2017 | 01.01.2018 | Titel geändert | GS 2017.064 |
 | § 4 Abs. 1 | 14.11.2017 | 01.01.2018 | geändert | GS 2017.064 |
 | § 4 Abs. 2 | 14.11.2017 | 01.01.2018 | eingefügt | GS 2017.064 |
+| § 5 Abs. 1, Bst. d. | 14.11.2023 | 01.01.2024 | geändert | GS 2023.075 |
 | § 5 Abs. 1, Bst. k. | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 6 Abs. 3 | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 8 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
@@ -238,5 +248,7 @@ GS 36.0704
 | § 11 Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | GS 37.685 |
 | § 11 Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | GS 37.685 |
 
-[^1]: GS 2016.026, SGS 420.21
-[^2]: GS 32.669, SGS 310.11
+[^1]: SGS 100
+[^2]: SGS 310
+[^3]: BL: IVöB, SGS 420.121; EG IVöB, SGS 420
+[^4]: GS 32.669, SGS 310.11
