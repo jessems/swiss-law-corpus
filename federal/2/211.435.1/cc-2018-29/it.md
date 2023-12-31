@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/29"
 title: "Ordinanza dell' 8 dicembre 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE)"
 short: "OAPuE"
 lang: "it"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2018-29-20231001-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-29-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla realizzazione di atti pubblici e <br>autenticazioni in forma 
 
 (OAPuE)
 
-dell’8 dicembre 2017 (Stato 1° ottobre 2023)
+dell’8 dicembre 2017 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 48 capoverso 5 del Codice civile[^1] e 55*a* capoverso 4 del titolo finale del Codice civile <br>nonché gli articoli 929 e 929*a* del Codice delle obbligazioni[^2],
+visti gli articoli 48 capoverso 5 del Codice civile e 55*a* capoverso 4 <br>del titolo finale del Codice civile[^1];<br>visti gli articoli 929 e 929*a* del Codice delle obbligazioni[^2];<br>visto l’articolo 33 capoverso 3 lettera b della legge del 5 ottobre 2007[^3] sulla geoinformazione,[^4]
 
 ordina:
 
@@ -30,7 +30,7 @@ ordina:
 
 <sup>1</sup>
 
-La presente ordinanza disciplina, nell’ambito del diritto privato, i requisiti tecnici e la procedura per la realizzazione di:
+La presente ordinanza disciplina, nell’ambito del diritto privato e della misurazione ufficiale, i requisiti tecnici e la procedura per la creazione di:[^5]
 
 - a. atti pubblici in forma elettronica, compresi gli estratti, le conferme e le attestazioni in forma elettronica da registri pubblici;
 - b. autenticazioni elettroniche di copie e di firme;
@@ -46,10 +46,11 @@ Nella presente ordinanza s’intende per:
   *pubblico ufficiale*: una persona autorizzata ufficialmente secondo il diritto federale o cantonale a realizzare atti pubblici o autenticazioni in forma elettronica, segnatamente:
   - 1. notai liberi professionisti,
   - 2. notai pubblici,
-  - 3. collaboratori di un’autorità del registro fondiario, del registro di commercio e del registro dello stato civile;
+  - 3. collaboratori di un’autorità del registro fondiario, del registro di commercio e del registro dello stato civile,
+  - 4.[^6] un ingegnere geometra iscritto nel registro dei geometri che ha ottenuto l’autorizzazione dal Cantone ai sensi dell’articolo 46*a* capoverso 1 dell’ordinanza del 18 novembre 1992[^7] concernente la misurazione ufficiale;
 - b. *conferma di ammissione*: prova elettronica che la persona che realizza un atto pubblico o un’autenticazione in forma elettronica ne è autorizzata al momento della realizzazione;
 - c. *verbale*: annotazione in cui il pubblico ufficiale verbalizza ciò che constata nel realizzare atti pubblici e autenticazioni in forma elettronica;
-- d. *certificato*: certificato digitale di un prestatore di servizi di certificazione riconosciuto ai sensi della legge del 18 marzo 2016[^3] sulla firma elettronica (FiEle).
+- d. *certificato*: certificato digitale di un prestatore di servizi di certificazione riconosciuto ai sensi della legge del 18 marzo 2016[^8] sulla firma elettronica (FiEle).
 
 ###### Art. 3 Equivalenza delle forme
 
@@ -92,7 +93,7 @@ I pubblici ufficiali sono iscritti nel RegPU con i seguenti dati:
 - b. la data di nascita;
 - c. la cittadinanza;
 - d. la designazione della professione o della funzione secondo il diritto determinante e il nome del Cantone o dell’autorità federale di riferimento;
-- e. il numero d’identificazione delle imprese (IDI) secondo la legge federale del 18 giugno 2010[^4] sul numero d’identificazione delle imprese (LIDI) ed eventualmente il numero del pubblico ufficiale utilizzato nel Cantone di riferimento;
+- e. il numero d’identificazione delle imprese (IDI) secondo la legge federale del 18 giugno 2010[^9] sul numero d’identificazione delle imprese (LIDI) ed eventualmente il numero del pubblico ufficiale utilizzato nel Cantone di riferimento;
 - f. l’indirizzo del luogo di lavoro o dell’ufficio conformemente all’iscrizione nel registro IDI (art. 6 LIDI);
 - g. la data del rilascio dell’autorizzazione ufficiale;
 - h. eventualmente la data della revoca dell’autorizzazione ufficiale;
@@ -133,7 +134,7 @@ Per realizzare un atto pubblico o un’autenticazione in forma elettronica confo
 - a. realizza il documento elettronico;
 - b. aggiunge al documento il pertinente verbale su una pagina apposita (pagina di verbale);
 - c. salva il documento in un formato elettronico riconosciuto;
-- d. firma il documento con una firma elettronica qualificata corredata di una marca temporale qualificata ai sensi della FiEle[^5];
+- d. firma il documento con una firma elettronica qualificata corredata di una marca temporale qualificata ai sensi della FiEle[^10];
 - e. richiama dal RegPU la conferma di ammissione e la appone sulla pagina di verbale; la conferma di ammissione si riferisce esclusivamente al pertinente documento firmato dal pubblico ufficiale.
 
 <sup>2</sup>
@@ -150,7 +151,7 @@ La conferma di ammissione contiene:
   - 6. la descrizione della competenza che il diritto determinante conferisce al pubblico ufficiale di realizzare atti pubblici o autenticazioni in forma elettronica;
 - b. un sigillo elettronico regolamentato di cui all’articolo 2 lettera d FiEle corredato di una marca temporale elettronica qualificata.
 
-<sup>2bis</sup> In caso di problemi tecnici, per la conferma di ammissione può essere utilizzata al posto del sigillo elettronico regolamentato un’altra firma elettronica avanzata di un prestatore di servizi di certificazione riconosciuto secondo la FiEle.[^6]
+<sup>2bis</sup> In caso di problemi tecnici, per la conferma di ammissione può essere utilizzata al posto del sigillo elettronico regolamentato un’altra firma elettronica avanzata di un prestatore di servizi di certificazione riconosciuto secondo la FiEle.[^11]
 
 <sup>3</sup> I Cantoni possono prevedere l’inserimento di ulteriori elementi nella pagina di verbale, quali un sigillo elettronico regolamentato di cui all’articolo 2 lettera d FiEle corredato di una marca temporale elettronica qualificata e altri elementi visibili o invisibili. Tali elementi aggiuntivi non hanno alcun effetto sulla validità ai sensi del diritto federale di atti pubblici e autenticazioni in forma elettronica.
 
@@ -172,8 +173,6 @@ Allestisce una copia autentica in forma elettronica:
 <sup>3</sup> Può integrare il verbale con altri dati quali il destinatario o il numero d’ordine della copia.
 
 ###### Art. 12 Atti pubblici in forma elettronica da un registro pubblico
-
-<sup>1</sup>
 
 Il pubblico ufficiale realizza un atto pubblico in forma elettronica da un registro pubblico:
 
@@ -203,7 +202,7 @@ Se il documento elettronico originale reca una firma elettronica, il pubblico uf
 - a. l’integrità del documento;
 - b. l’identità del firmatario;
 - c. la validità e la qualità del certificato compresi eventuali attributi;
-- d. il momento della firma e la presenza sul documento di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettera j FiEle[^7].
+- d. il momento della firma e la presenza sul documento di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettera j FiEle[^12].
 
 <sup>3</sup> Iscrive a verbale il risultato della verifica ed eventuali attributi contenuti nella firma.
 
@@ -237,7 +236,7 @@ Il pubblico ufficiale autentica elettronicamente una firma elettronica allegando
 
 ###### Art. 18
 
-L’UFG mette a disposizione un programma o componenti di un programma che comprendono funzioni connesse alla verifica, alla richiesta e all’inserimento di conferme di ammissione[^8].
+L’UFG mette a disposizione un programma o componenti di un programma che comprendono funzioni connesse alla verifica, alla richiesta e all’inserimento di conferme di ammissione[^13].
 
 # Sezione 6: Sistema di validazione
 
@@ -284,7 +283,7 @@ Il DFGP disciplina i dettagli, in particolare:
 
 ###### Art. 22 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004**[^9]** sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004**[^14]** sugli emolumenti.
 
 ###### Art. 23 Fatturazione e conseguenze della mora
 
@@ -311,13 +310,13 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 Il DFGP disciplina le modalità mediante le quali gli uffici del registro di commercio e del registro fondiario verificano la validità di atti pubblici e autenticazioni in forma elettronica risalenti al periodo tra il 1° agosto 2013 e il 31 dicembre 2013.
 
-###### Art. 27 Disposizione transitoria dell’articolo 166 capoverso 6 dell’ordinanza del 17 ottobre 2007[^10] sul registro di commercio
+###### Art. 27 Disposizione transitoria dell’articolo 166 capoverso 6 dell’ordinanza del 17 ottobre 2007[^15] sul registro di commercio
 
 <sup>1</sup>
 
 In deroga agli articoli 10 e 13, fino al 31 dicembre 2022 la realizzazione di una copia elettronica autenticata di un documento cartaceo a fini di conservazione può essere retta dalle seguenti disposizioni:
 
-- a. le copie elettroniche allestite per mezzo della digitalizzazione dei documenti cartacei devono recare una firma elettronica qualificata corredata di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e j FiEle[^11];
+- a. le copie elettroniche allestite per mezzo della digitalizzazione dei documenti cartacei devono recare una firma elettronica qualificata corredata di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e j FiEle[^16];
 - b.
   i certificati qualificati usati dagli uffici del registro di commercio per l’autenticazione devono contenere i seguenti elementi:
   - 1. il cognome e il nome nonché la designazione ufficiale della funzione del titolare del certificato,
@@ -341,24 +340,29 @@ Allegato
 
 I
 
-L’ordinanza del 23 settembre 2011[^12] sugli atti pubblici in forma elettronica è abrogata.
+L’ordinanza del 23 settembre 2011[^17] sugli atti pubblici in forma elettronica è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^13]
+...[^18]
 
 [^1]: RS 210
 [^2]: RS 220
-[^3]: RS 943.03
-[^4]: RS 431.03
-[^5]: RS 943.03
-[^6]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° ott. 2023 (RU 2023 479).
-[^7]: RS 943.03
-[^8]: Il programma o le componenti del programma sono disponibili presso l’UFG all’indirizzo www.openegov.admin.ch > Prodotti Open eGov > Firma.
-[^9]: RS 172.041.1
-[^10]: RS 221.411
-[^11]: RS 943.03
-[^12]: [RU 2011 4779, 2012 5433, 2016 4667 all. n. II 11]
-[^13]: Le mod. possono essere consultate alla RU 2018 89.
+[^3]: RS 510.62
+[^4]: Nuovo testo giusta l’all. n. 3 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^5]: Nuovo testo giusta l’all. n. 3 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^6]: Introdotto dall’all. n. 3 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^7]: RS 211.432.2
+[^8]: RS 943.03
+[^9]: RS 431.03
+[^10]: RS 943.03
+[^11]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° ott. 2023 (RU 2023 479).
+[^12]: RS 943.03
+[^13]: Il programma o le componenti del programma sono disponibili presso l’UFG all’indirizzo www.openegov.admin.ch > Prodotti Open eGov > Firma.
+[^14]: RS 172.041.1
+[^15]: RS 221.411
+[^16]: RS 943.03
+[^17]: [RU 2011 4779, 2012 5433, 2016 4667 all. n. II 11]
+[^18]: Le mod. possono essere consultate alla RU 2018 89.

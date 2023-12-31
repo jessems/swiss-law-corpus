@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/29"
 title: "Verordnung vom 8. Dezember 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (EÖBV)"
 short: "EÖBV"
 lang: "de"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2018-29-20231001-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-29-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Erstellung elektronischer öffentlicher Urkunden und el
 
 (EÖBV)
 
-vom 8. Dezember 2017 (Stand am 1. Oktober 2023)
+vom 8. Dezember 2017 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 48 Absatz 5 des Zivilgesetzbuches[^1] und 55*a* Absatz 4 des Schlusstitels des Zivilgesetzbuches <br>und die Artikel 929 und 929*a* des Obligationenrechts[^2],
+gestützt auf die Artikel 48 Absatz 5 des Zivilgesetzbuches und 55*a* Absatz 4 des Schlusstitels des Zivilgesetzbuches[^1], <br>die Artikel 929 und 929*a* des Obligationenrechts[^2] <br>und Artikel 33 Absatz 3 Buchstabe b des Geoinformationsgesetzes <br>vom 5. Oktober 2007[^3],[^4]
 
 verordnet:
 
@@ -30,7 +30,7 @@ verordnet:
 
 <sup>1</sup>
 
-Diese Verordnung regelt im Bereich des Privatrechts die technischen Anforderungen und das Verfahren für die Erstellung von:
+Diese Verordnung regelt im Bereich des Privatrechts und der amtlichen Vermessung die technischen Anforderungen und das Verfahren für die Erstellung von:[^5]
 
 - a. elektronischen öffentlichen Urkunden, einschliesslich der elektronischen amtlichen Auszüge, Bestätigungen und Bescheinigungen aus öffentlichen Registern;
 - b. elektronischen Beglaubigungen von Kopien und Unterschriften;
@@ -46,10 +46,11 @@ In dieser Verordnung bedeuten:
   *Urkundsperson:* eine Person mit amtlicher Befugnis nach Bundesrecht oder kantonalem Recht, elektronische öffentliche Urkunden oder elektronische Beglaubigungen zu erstellen, namentlich:
   - 1. freiberufliche Notarin oder freiberuflicher Notar,
   - 2. Amtsnotarin oder Amtsnotar,
-  - 3. Mitarbeiterin oder Mitarbeiter von Grundbuch-, Handelsregister-, oder Zivilstandsbehörden;
+  - 3. Mitarbeiterin oder Mitarbeiter von Grundbuch-, Handelsregister-, oder Zivilstandsbehörden,
+  - 4.[^6] Ingenieur-Geometerin oder Ingenieur-Geometer, die oder der im Geometerregister eingetragen ist und vom Kanton die Befugnis nach Artikel 46*a* Absatz 1 der Verordnung vom 18. November 1992[^7] über die amtliche Vermessung erhalten hat;
 - b. *Zulassungsbestätigung*: elektronischer Nachweis, wonach die Person, die eine elektronische öffentliche Urkunde oder eine elektronische Beglaubigung erstellt, im Zeitpunkt der Erstellung dazu befugt ist;
 - c. *Verbal*: Vermerk, in dem die Urkundsperson die Feststellungen festhält, die sie bei der Erstellung von elektronischen öffentlichen Urkunden und elektronischen Beglaubigungen macht;
-- d. *Zertifikat*: digitales Zertifikat einer gemäss Bundesgesetz vom 18. März 2016[^3] über die elektronische Signatur (ZertES) anerkannten Anbieterin von Zertifizierungsdiensten.
+- d. *Zertifikat*: digitales Zertifikat einer gemäss Bundesgesetz vom 18. März 2016[^8] über die elektronische Signatur (ZertES) anerkannten Anbieterin von Zertifizierungsdiensten.
 
 ###### Art. 3 Gleichwertigkeit der Formen
 
@@ -92,7 +93,7 @@ Die Urkundspersonen werden in das UPReg mit den folgenden Daten eingetragen:
 - b. Geburtsdatum;
 - c. Staatsangehörigkeit;
 - d. Berufs- oder Funktionsbezeichnung nach dem massgebenden Recht sowie Bezeichnung des massgebenden Kantons oder der Bundesbehörde;
-- e. Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz vom 18. Juni 2010[^4] über die Unternehmens-Identifikationsnummer (UIDG) und gegebenenfalls im massgebenden Kanton verwendete Nummer der Urkundsperson;
+- e. Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz vom 18. Juni 2010[^9] über die Unternehmens-Identifikationsnummer (UIDG) und gegebenenfalls im massgebenden Kanton verwendete Nummer der Urkundsperson;
 - f. Geschäfts- oder Amtsadresse gemäss Eintrag im UID-Register (Art. 6 UIDG);
 - g. Datum der Erteilung der amtlichen Befugnis;
 - h. gegebenenfalls Datum des Wegfalls der amtlichen Befugnis;
@@ -133,7 +134,7 @@ Die Urkundsperson geht bei der Erstellung einer elektronischen öffentlichen Urk
 - a. Sie erstellt das elektronische Dokument.
 - b. Sie fügt dem Dokument das betreffende Verbal auf einer eigenen Seite (Verbalseite) an.
 - c. Sie speichert das Dokument in einem anerkannten elektronischen Format.
-- d. Sie signiert das Dokument mit einer mit einem qualifizierten Zeitstempel verbundenen qualifizierten elektronischen Signatur gemäss ZertES[^5].
+- d. Sie signiert das Dokument mit einer mit einem qualifizierten Zeitstempel verbundenen qualifizierten elektronischen Signatur gemäss ZertES[^10].
 - e. Sie ruft die Zulassungsbestätigung aus dem UPReg ab und bringt sie auf der Verbalseite an; die Zulassungsbestätigung bezieht sich ausschliesslich auf das betreffende von der Urkundsperson signierte Dokument.
 
 <sup>2</sup>
@@ -150,7 +151,7 @@ Die Zulassungsbestätigung enthält folgenden Inhalt:
   - 6. die Umschreibung der Befugnis, die die Urkundsperson nach dem <br> massgebenden Recht hat, elektronische öffentliche Urkunden oder elektronische Beglaubigungen zu erstellen;
 - b. ein mit einem qualifizierten elektronischen Zeitstempel verbundenes geregeltes elektronisches Siegel nach Artikel 2 Buchstabe d ZertES.
 
-<sup>2bis</sup> Bei technischen Störungen kann für die Zulassungsbestätigung anstelle des geregelten elektronischen Siegels eine andere fortgeschrittene elektronische Signatur einer nach ZertES anerkannten Anbieterin von Zertifizierungsdiensten verwendet werden.[^6]
+<sup>2bis</sup> Bei technischen Störungen kann für die Zulassungsbestätigung anstelle des geregelten elektronischen Siegels eine andere fortgeschrittene elektronische Signatur einer nach ZertES anerkannten Anbieterin von Zertifizierungsdiensten verwendet werden.[^11]
 
 <sup>3</sup> Der Kanton kann vorsehen, dass auf der Verbalseite zusätzliche Elemente wie ein mit einem qualifizierten Zeitstempel verbundenes geregeltes elektronisches Siegel nach Artikel 2 Buchstabe d ZertESund andere sichtbare oder unsichtbare Elemente anzubringen sind. Diese Elemente haben keinen Einfluss auf die bundesrechtliche Gültigkeit elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen.
 
@@ -201,7 +202,7 @@ Ist das vorgelegte elektronische Dokument elektronisch signiert, so überprüft 
 - a. Integrität des Dokuments;
 - b. Identität des Unterzeichners oder der Unterzeichnerin;
 - c. Gültigkeit und Qualität des Zertifikats einschliesslich allfälliger Attribute;
-- d. Zeitpunkt der Signatur und Angabe, ob das Dokument mit einem qualifizierten elektronischen Zeitstempel nach Artikel 2 Buchstabe j ZertES[^7] versehen ist.
+- d. Zeitpunkt der Signatur und Angabe, ob das Dokument mit einem qualifizierten elektronischen Zeitstempel nach Artikel 2 Buchstabe j ZertES[^12] versehen ist.
 
 <sup>3</sup> Sie hält im Verbal das Ergebnis der Prüfung sowie allfällige in der Signatur enthaltene Attribute fest.
 
@@ -235,7 +236,7 @@ Die Urkundsperson beglaubigt eine elektronische Signatur elektronisch, indem sie
 
 ###### Art. 18
 
-Das BJ stellt ein Programm oder Programmbestandteile zur Verfügung, die Funktionen im Zusammenhang mit der Prüfung und mit dem Anfordern und Einfügen von Zulassungsbestätigungen umfassen.[^8]
+Das BJ stellt ein Programm oder Programmbestandteile zur Verfügung, die Funktionen im Zusammenhang mit der Prüfung und mit dem Anfordern und Einfügen von Zulassungsbestätigungen umfassen.[^13]
 
 # 6. Abschnitt: Validatorsystem
 
@@ -282,7 +283,7 @@ Das EJPD regelt die Einzelheiten, insbesondere:
 
 ###### Art. 22 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^9].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^14].
 
 ###### Art. 23 Rechnungsstellung und Verzugsfolgen
 
@@ -309,13 +310,13 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 Das EJPD regelt, wie die Handelsregister- und Grundbuchämter die Gültigkeit elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen überprüfen, die zwischen dem 1. August 2013 und dem 31. Dezember 2013 erstellt worden sind.
 
-###### Art. 27 Übergangsbestimmung zu Art. 166 Abs. 6 der Handelsregisterverordnung vom 17. Oktober 2007[^10]
+###### Art. 27 Übergangsbestimmung zu Art. 166 Abs. 6 der Handelsregisterverordnung vom 17. Oktober 2007[^15]
 
 <sup>1</sup>
 
 In Abweichung zu den Artikeln 10 und 13 kann sich die Erstellung einer beglaubigten elektronischen Kopie eines Papierdokuments zwecks Aufbewahrung bis zum 31. Dezember 2022 nach den nachstehenden Bestimmungen richten:
 
-- a. Durch Einlesen der Papierdokumente entstandene elektronische Kopien müssen mit einer qualifizierten elektronischen Signatur mit qualifiziertem elektronischem Zeitstempel nach Artikel 2 Buchstaben e und j ZertES[^11] unterzeichnet sein.
+- a. Durch Einlesen der Papierdokumente entstandene elektronische Kopien müssen mit einer qualifizierten elektronischen Signatur mit qualifiziertem elektronischem Zeitstempel nach Artikel 2 Buchstaben e und j ZertES[^16] unterzeichnet sein.
 - b.
   Die für Beglaubigungen von den Handelsregisterämtern verwendeten qualifizierten Zertifikate müssen folgende Elemente enthalten:
   - 1. den Namen und Vornamen sowie die offizielle Funktionsbezeichnung der Inhaberin oder des Inhabers,
@@ -339,24 +340,29 @@ Anhang
 
 I
 
-Die Verordnung vom 23. September 2011[^12] über die elektronische öffentliche Beurkundung wird aufgehoben.
+Die Verordnung vom 23. September 2011[^17] über die elektronische öffentliche Beurkundung wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^13]
+...[^18]
 
 [^1]: SR 210
 [^2]: SR 220
-[^3]: SR 943.03
-[^4]: SR 431.03
-[^5]: SR 943.03
-[^6]: Eingefügt durch Ziff. I der V vom 23. Aug. 2023, in Kraft seit 1. Okt 2023 (AS 2023 479).
-[^7]: SR 943.03
-[^8]: Das Programm oder die Programmbestandteile können beim Bundesamt für Justiz unter www.openegov.admin.ch > Open eGov Produkte > Signieren bezogen werden.
-[^9]: SR 172.041.1
-[^10]: SR 221.411
-[^11]: SR 943.03
-[^12]: [AS 2011 4779; 2012 5433; 2016 4667 Anhang Ziff. II 11]
-[^13]: Die Änderungen können unter AS 2018 89 konsultiert werden.
+[^3]: SR 510.62
+[^4]: Fassung gemäss Anhang Ziff. 3 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^5]: Fassung gemäss Anhang Ziff. 3 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^6]: Eingefügt durch Anhang Ziff. 3 der V vom 23. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 529).
+[^7]: SR 211.432.2
+[^8]: SR 943.03
+[^9]: SR 431.03
+[^10]: SR 943.03
+[^11]: Eingefügt durch Ziff. I der V vom 23. Aug. 2023, in Kraft seit 1. Okt 2023 (AS 2023 479).
+[^12]: SR 943.03
+[^13]: Das Programm oder die Programmbestandteile können beim Bundesamt für Justiz unter www.openegov.admin.ch > Open eGov Produkte > Signieren bezogen werden.
+[^14]: SR 172.041.1
+[^15]: SR 221.411
+[^16]: SR 943.03
+[^17]: [AS 2011 4779, 2012 5433, 2016 4667 Anhang Ziff. II 11]
+[^18]: Die Änderungen können unter AS 2018 89 konsultiert werden.
