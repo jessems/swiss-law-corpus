@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224461/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/241763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 962.11
 
 Strafprozessverordnung
-vom 23. November 2010 (Stand 1. Januar 2023)
+vom 23. November 2010 (Stand 1. Januar 2024)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -88,7 +88,7 @@ Die Stabsdienste unterstehen der Ersten Staatsanwältin oder dem Ersten Staatsan
 
 Sie betreiben die Koordinationsstelle für das automatisierte Strafregister nach
 Art. 367 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 19373
-sowie die kantonalen zentralen Stellen für die Meldung des Eintretens der gesetzlichen Voraussetzungen für die Löschung von DNA-Profilen 4 und von biometrischen erkennungsdienstlichen Daten, die im Rahmen eines Strafverfahrens erfasst
+sowie die kantonalen zentralen Stellen für die Meldung des Eintretens der gesetzlichen Voraussetzungen für die Löschung von DNA-Profilen4 und von biometrischen erkennungsdienstlichen Daten, die im Rahmen eines Strafverfahrens erfasst
 wurden5.*
 2
 
@@ -115,7 +115,7 @@ Art. 4
 Beratungsstelle
 a) Bezeichnung
 
-Beratungsstelle nach dem eidgenössischen Opferhilfegesetz 6 ist die Beratungsstelle Opferhilfe der Stiftung für Opfer strafbarer Handlungen mit Sitz in
+Beratungsstelle nach dem eidgenössischen Opferhilfegesetz6 ist die Beratungsstelle Opferhilfe der Stiftung für Opfer strafbarer Handlungen mit Sitz in
 St.Gallen.
 1
 
@@ -125,7 +125,7 @@ b) Kantonsbeitrag
 
 Der Kanton leistet der Stiftung für Opfer strafbarer Handlungen im Rahmen der
 vom Kantonsrat gewährten Kredite Beiträge für die Beratungsstelle, soweit diese:
-a) Aufgaben nach dem eidgenössischen Opferhilfegesetz 7 erfüllt;
+a) Aufgaben nach dem eidgenössischen Opferhilfegesetz7 erfüllt;
 b) wirtschaftlich geführt wird.
 1
 
@@ -249,8 +249,9 @@ der Hundepolizei, des Gastwirtschaftswesens, des Bau- und Strassenwesens
 und des Umwelt- und Gewässerschutzes;
 i) der zuständigen Kindes- und Erwachsenenschutzbehörde:
 1. wenn Kindes- und Erwachsenenschutzmassnahmen notwendig erscheinen;
-2. wenn eine Person, die als Beiständin oder Beistand ernannt wurde, angeschuldigt ist wegen eines strafbaren Verhaltens, das die verbeiständete
-Person beeinträchtigen könnte.
+2.* wenn eine Person, die als Beiständin oder Beistand ernannt wurde, angeschuldigt ist wegen eines strafbaren Verhaltens, das die verbeiständete
+Person beeinträchtigen könnte;
+j)* dem Konkursamt oder dem zuständigen Betreibungsamt, wenn dieses Anzeige wegen eines Konkurs- oder Betreibungsdelikts erstattet hat.
 Wird eine solche Widerhandlung durch Bussenerhebung auf der Stelle geahndet
 und erscheinen nichtstrafrechtliche Massnahmen als notwendig, macht die Polizei
 dem zuständigen Departement, Gemeinde- oder Schulratspräsidium Mitteilung.
@@ -286,8 +287,8 @@ Art. 10
 
 Zuständigkeit
 
-Zur Erhebung von Ordnungsbussen sind ermächtigt: 12*
-a)* nach den eidgenössischen Vorschriften über die Ordnungsbussen bei Übertretungen des Strassenverkehrsgesetzes: 13
+Zur Erhebung von Ordnungsbussen sind ermächtigt:12*
+a)* nach den eidgenössischen Vorschriften über die Ordnungsbussen bei Übertretungen des Strassenverkehrsgesetzes:13
 1.* in der Stadt St.Gallen die kantonalen und städtischen Polizeiorgane;
 2.* im übrigen Kantonsgebiet die kantonalen und kommunalen Polizeiorgane sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs.
 b)* nach den eidgenössischen Vorschriften über die Ordnungsbussen bei Übertretungen übriger Erlasse14 und nach dem Anhang zu diesem Erlass die Organe des Staates sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs.
@@ -326,7 +327,7 @@ Art. 12
 Amt für Justizvollzug
 
 Das Amt für Justizvollzug im Sicherheits- und Justizdepartement erfüllt die ihm
-übertragenen Aufgaben im Bereich des Straf- und Massnahmenvollzugs. 15
+übertragenen Aufgaben im Bereich des Straf- und Massnahmenvollzugs.15
 1
 
 Art. 13
@@ -403,7 +404,7 @@ unter Achtung der Rechte von Drittpersonen und der Regeln des gesellschaftlichen
 Der Vollzug erfolgt:
 a) in einer offenen Vollzugseinrichtung zur möglichst realitätsnahen Vorbereitung auf ein Leben in Freiheit, wenn die dortigen Aufsichts- und Kontrollmöglichkeiten zur Vermeidung einer Flucht und zur Verhinderung neuer
 Straftaten als ausreichend erscheinen;
-b) in einer geschlossenen Vollzugseinrichtung oder -abteilung 18, solange Fluchtgefahr besteht oder die öffentliche Sicherheit gefährdet ist.
+b) in einer geschlossenen Vollzugseinrichtung oder -abteilung18, solange Fluchtgefahr besteht oder die öffentliche Sicherheit gefährdet ist.
 3
 
 Art. 17
@@ -414,7 +415,7 @@ Das Sicherheits- und Justizdepartement bestimmt Antrittsort und -zeitpunkt, rese
 Person, die sich in Freiheit befindet, zum Antritt der Strafe oder Massnahme auf.
 Vorbehalten bleiben die Aufforderung zum Antritt einer Ersatzfreiheitsstrafe
 durch die Staatsanwaltschaft sowie der sofortige Vollzug der Sanktion bei Fluchtgefahr, erheblicher Gefährdung der Öffentlichkeit oder wenn die Erfüllung des
-Massnahmenzwecks anders nicht gewährleistet werden kann. 19
+Massnahmenzwecks anders nicht gewährleistet werden kann.19
 1
 
 17
@@ -493,7 +494,7 @@ Vgl. Art. 244 Abs. 2 Bst. a der Schweizerischen Strafprozessordnung vom 5. Oktob
 
 962.11
 c)* die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat und keine
-Landesverweisung gegen sie angeordnet wurde; 21
+Landesverweisung gegen sie angeordnet wurde;21
 d)* die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit
 oder einer anerkannten Ausbildung mit einem Beschäftigungsumfang von
 wenigstens 20 Stunden je Woche nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
@@ -517,7 +518,7 @@ a) keine Fluchtgefahr besteht;
 b) nicht zu erwarten ist, dass die verurteilte Person während des Vollzugs weitere
 Straftaten begeht;
 c) die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat und keine
-Landesverweisung gegen sie angeordnet wurde; 22
+Landesverweisung gegen sie angeordnet wurde;22
 d) die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit
 oder einer anerkannten Ausbildung mit einem Beschäftigungsumfang von
 mindestens 20 Stunden je Woche nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
@@ -559,7 +560,7 @@ a) keine Fluchtgefahr besteht;
 b) nicht zu erwarten ist, dass die verurteilte Person während des Vollzugs weitere
 Straftaten begeht;
 c) die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat und keine
-Landesverweisung gegen sie angeordnet wurde; 23
+Landesverweisung gegen sie angeordnet wurde;23
 d) die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen dieser
 Vollzugsform und des Einsatzbetriebs einhält;
 e) die verurteilte Person zustimmt, dass dem Einsatzbetrieb die Straftatbestände,
@@ -862,7 +863,7 @@ Art. 28
 2. Versicherung*
 
 Der Kanton kommt für die Folgen von Unfällen auf, welche die verurteilte Person während der Leistung der gemeinnützigen Arbeit erleidet, soweit keine andere
-Versicherungsdeckung besteht und der Unfall nicht vorsätzlich herbeigeführt worden ist. Bei grober Fahrlässigkeit können die Leistungen herabgesetzt werden. 26*
+Versicherungsdeckung besteht und der Unfall nicht vorsätzlich herbeigeführt worden ist. Bei grober Fahrlässigkeit können die Leistungen herabgesetzt werden.26*
 1
 
 Der Kanton haftet Dritten für Schäden, die die verurteilte Person bei Leistung der
@@ -1078,7 +1079,7 @@ Art. 38
 Zentrale Stelle
 
 Die Gerichte, die Untersuchungsämter, die Jugendanwaltschaft, die Polizei, das
-Amt für Justizvollzug sowie das Migrationsamt melden der zentralen Stelle 30 das
+Amt für Justizvollzug sowie das Migrationsamt melden der zentralen Stelle30 das
 Eintreten der gesetzlichen Voraussetzungen für die Löschung von DNA-Profilen
 und teilen ihr das Löschdatum mit.31*
 1
@@ -1089,7 +1090,7 @@ Behörde die Zustimmung ein.
 2
 
 Die Meldung an die zentrale Stelle erfolgt innert zwanzig Tagen nach Eintritt des
-für die Löschung massgeblichen Ereignisses. 33
+für die Löschung massgeblichen Ereignisses.33
 3
 
 X. Schlussbestimmungen
@@ -1183,6 +1184,8 @@ Art. 8, Abs. 1, b), 3.
 Art. 8, Abs. 1, b), 4.
 Art. 8, Abs. 1, d), 1.
 Art. 8, Abs. 1, e)
+Art. 8, Abs. 1, i), 2.
+Art. 8, Abs. 1, j)
 Art. 8, Abs. 4
 Gliederungstitel 5.
 Art. 9, Abs. 1
@@ -1205,8 +1208,6 @@ Art. 21, Abs. 1, c)
 Art. 21, Abs. 1, d)
 Art. 21, Abs. 1, e)
 Art. 21, Abs. 2
-Art. 21, Abs. 2
-Art. 21, Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -1224,6 +1225,8 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1246,8 +1249,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
 46–46
@@ -1265,6 +1266,8 @@ nGS-Fundstelle
 2019-048
 2018-029
 2021-066
+2023-060
+2023-060
 2018-029
 2019-101
 2019-101
@@ -1299,6 +1302,8 @@ Erlassdatum
 18.06.2019
 06.02.2018
 29.06.2021
+10.10.2023
+10.10.2023
 06.02.2018
 10.12.2019
 10.12.2019
@@ -1333,6 +1338,8 @@ Vollzugsbeginn
 01.08.2019
 30.01.2018
 01.10.2021
+01.01.2024
+01.01.2024
 30.01.2018
 01.01.2020
 01.01.2020
@@ -1356,29 +1363,25 @@ Vollzugsbeginn
 2018-029
 2018-029
 2018-029
-2022-061
-2018-029
 
 06.02.2018
 06.02.2018
 06.02.2018
 06.02.2018
 06.02.2018
-06.12.2022
-06.02.2018
 
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2023
 01.01.2018
 
 23
 
 962.11
 Bestimmung
+Art. 21, Abs. 2
+Art. 21, Abs. 3
 Art. 21a
 Art. 21a, Abs. 2
 Art. 21b
@@ -1416,12 +1419,12 @@ Art. 29, Abs. 1, b)
 Art. 29, Abs. 1, c)
 Art. 29, Abs. 2
 Art. 29, Abs. 3
-Art. 29, Abs. 4
-Art. 29, Abs. 5
 
 24
 
 Änderungstyp
+geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -1458,11 +1461,11 @@ eingefügt
 geändert
 geändert
 aufgehoben
-eingefügt
-eingefügt
 eingefügt
 
 nGS-Fundstelle
+2022-061
+2018-029
 2018-029
 2022-061
 2018-029
@@ -1470,6 +1473,8 @@ nGS-Fundstelle
 2018-029
 
 Erlassdatum
+06.12.2022
+06.02.2018
 06.02.2018
 06.12.2022
 06.02.2018
@@ -1477,6 +1482,8 @@ Erlassdatum
 06.02.2018
 
 Vollzugsbeginn
+01.01.2023
+01.01.2018
 01.01.2018
 01.01.2023
 01.01.2018
@@ -1580,8 +1587,6 @@ Vollzugsbeginn
 2018-029
 2018-029
 2018-029
-2018-029
-2018-029
 
 06.02.2018
 06.02.2018
@@ -1590,11 +1595,7 @@ Vollzugsbeginn
 06.02.2018
 06.02.2018
 06.02.2018
-06.02.2018
-06.02.2018
 
-01.01.2018
-01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1605,6 +1606,8 @@ Vollzugsbeginn
 
 962.11
 Bestimmung
+Art. 29, Abs. 4
+Art. 29, Abs. 5
 Art. 29a
 Art. 30, Abs. 1
 Art. 30, Abs. 2
@@ -1616,6 +1619,8 @@ Anhang 1
 
 Änderungstyp
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1625,6 +1630,8 @@ Inhalt geändert
 Name und Inhalt geändert
 
 nGS-Fundstelle
+2018-029
+2018-029
 2018-029
 2022-061
 2022-061
@@ -1636,6 +1643,8 @@ nGS-Fundstelle
 
 Erlassdatum
 06.02.2018
+06.02.2018
+06.02.2018
 06.12.2022
 06.12.2022
 11.01.2011
@@ -1645,6 +1654,8 @@ Erlassdatum
 10.12.2019
 
 Vollzugsbeginn
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2023
 01.01.2023
@@ -1681,8 +1692,6 @@ aufgehoben
 eingefügt
 eingefügt
 Artikeltitel geändert
-geändert
-geändert
 
 nGS-Fundstelle
 46–46
@@ -1791,17 +1800,6 @@ Art. 21a
 Art. 21b
 Art. 22
 
-06.02.2018
-06.02.2018
-
-01.01.2018
-01.01.2018
-
-Art. 22, Abs. 1
-Art. 22, Abs. 2
-
-2018-029
-2018-029
 2018-029
 2018-029
 2018-029
@@ -1823,6 +1821,8 @@ Erlassdatum
 06.02.2018
 06.02.2018
 06.02.2018
+06.02.2018
+06.02.2018
 
 Vollzugsbeginn
 01.01.2018
@@ -1832,8 +1832,12 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2018
+01.01.2018
 
 Bestimmung
+Art. 22, Abs. 1
+Art. 22, Abs. 2
 Art. 22, Abs. 3
 Art. 22, Abs. 4
 Art. 22a
@@ -1917,8 +1921,6 @@ Art. 29
 18.06.2019
 18.06.2019
 18.06.2019
-10.12.2019
-10.12.2019
 
 01.01.2018
 01.01.2018
@@ -1935,8 +1937,6 @@ Art. 29
 01.08.2019
 01.08.2019
 01.08.2019
-01.01.2020
-01.01.2020
 
 Art. 29, Abs. 1
 Art. 29, Abs. 1, a)
@@ -1953,12 +1953,12 @@ Art. 8, Abs. 1, a), 3.
 Art. 8, Abs. 1, b), 2.
 Art. 8, Abs. 1, b), 3.
 Art. 8, Abs. 1, b), 4.
-Gliederungstitel 5.
-Art. 9, Abs. 1
 
 26
 
 Änderungstyp
+geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1997,8 +1997,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
 2018-029
@@ -2035,15 +2033,17 @@ nGS-Fundstelle
 2018-029
 2018-029
 2018-029
+2018-029
+2018-029
 2019-048
 2019-048
 2019-048
 2019-048
-2019-101
-2019-101
 
 962.11
 Erlassdatum
+10.12.2019
+10.12.2019
 10.12.2019
 10.12.2019
 10.12.2019
@@ -2062,8 +2062,12 @@ Vollzugsbeginn
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2020
+01.01.2020
 
 Bestimmung
+Gliederungstitel 5.
+Art. 9, Abs. 1
 Art. 9, Abs. 2
 Art. 10, Abs. 1
 Art. 10, Abs. 1, a)
@@ -2083,6 +2087,8 @@ Anhang 1
 06.12.2022
 06.12.2022
 06.12.2022
+10.10.2023
+10.10.2023
 
 01.11.2020
 01.10.2021
@@ -2094,6 +2100,8 @@ Anhang 1
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2024
+01.01.2024
 
 Art. 8, Abs. 1, a), 11.
 Art. 8, Abs. 1, e)
@@ -2105,8 +2113,12 @@ Art. 21a, Abs. 2
 Art. 21b, Abs. 2
 Art. 30, Abs. 1
 Art. 30, Abs. 2
+Art. 8, Abs. 1, i), 2.
+Art. 8, Abs. 1, j)
 
 Änderungstyp
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2125,8 +2137,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
+2019-101
+2019-101
 2019-101
 2019-101
 2019-101
@@ -2145,6 +2161,8 @@ nGS-Fundstelle
 2022-061
 2022-061
 2022-061
+2023-060
+2023-060
 
 27
 
@@ -2167,20 +2185,22 @@ E
 …5
 8.26	Unberechtigtes Reiten oder Radfahren im Wald abseits von
 öffentlichen Strassen und Wegen (Art. 15 Abs. 2 und 39 Abs. 1
-Bst. b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-8.37	
+Bst. b)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7
+8.3 	
 Missachtung eines allgemeinen Reitverbots (Art. 15 Abs. 3
-Bst. a und 39 Abs. 1 Bst. b)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-8.48	Missachtung eines Verbots des Skifahrens im Wald (Art. 15
-Abs. 3 Bst. b und 39 Abs. 1 Bst.b)  . . . . . . . . . . . . . . . . . . . . . . . .
+Bst. a und 39 Abs. 1 Bst. b)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8
+8.4 	Missachtung eines Verbots des Skifahrens im Wald (Art. 15
+Abs. 3 Bst. b und 39 Abs. 1 Bst.b)  . . . . . . . . . . . . . . . . . . . . . . . . .
 …9
 1310	
 Gesetz über Niederlassung und Aufenthalt vom 29. Januar 2013 11
 
 13.1	Versäumen der Melde-, Auskunfts-, Hinterlegungs- und Mitwirkungspflicht (Art. 3 bis 12):
-13.1.1 bis 3 Monate  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-13.1.2 über 3 Monate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-13.2	Unwahre Angaben machen (Art. 3 bis 5, 8 bis 10) . . . . . . . . . . .
+13.1.1 bis 3 Monate  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+13.1.2 über 3 Monate  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+13.2	Unwahre Angaben machen (Art. 3 bis 5, 8 bis 10)  . . . . . . . . . . .
 
 50.–
 50.–
@@ -2220,7 +2240,7 @@ Fr.
 Hundegesetz vom 13. August 2019 13
 
 14.114	Verletzen der Versicherungspflicht (Art. 7 und 28 Abs. 2 Bst. d
-Ziff. 1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Ziff. 1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 100.–
 14.215	Verletzen der Leinenpflicht auf Schulanlagen, auf öffentlichen
 Spiel- und Sportplätzen, in öffentlich zugänglichen Gebäuden,
@@ -2229,22 +2249,22 @@ sowie an einem Ort, an dem die politische Gemeinde die Leinenpflicht verfügt ha
 50.–
 14.316	
 Missachten eines von der politischen Gemeinde verfügten
-Zutrittsverbots (Art. 10 und 28 Abs. 2 Bst. d Ziff. 3) . . . . . . . . . 100.–
+Zutrittsverbots (Art. 10 und 28 Abs. 2 Bst. d Ziff. 3)  . . . . . . . . . 100.–
 14.417	Nichtbeseitigen des Hundekots (Art. 11 Abs. 1 und 28 Abs. 2
-Bst. d Ziff. 4)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bst. d Ziff. 4)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 50.–
 14.518	Nichtmelden einer von einem anderen Kanton angeordneten
 Massnahme (Art. 12 und 28 Abs. 2 Bst. d Ziff. 5) . . . . . . . . . . . .
 100.–
 14.619	Nichtmelden des Einsatzes eines Herdenschutzhundes (Art. 13
-Abs. 1 und 28 Abs. 2 Bst. d Ziff. 5)  . . . . . . . . . . . . . . . . . . . . . . .
+Abs. 1 und 28 Abs. 2 Bst. d Ziff. 5)  . . . . . . . . . . . . . . . . . . . . . . . .
 100.–
 14.720	Verletzen der Pflicht, Massnahmen gegen störendes Hundegegebell oder -geheul zu ergreifen (Art. 28 Abs. 2 Bst. c)  . . . . . . .
 50.–
 15
 Gesetz über Ruhetag und Ladenöffnung vom 29. Juni 2004 21
 15.1	Ruhestörung an öffentlichen Ruhetagen und Missachtung der
-Ladenöffnungszeiten in leichten Fällen  . . . . . . . . . . . . . . . . . . .
+Ladenöffnungszeiten in leichten Fällen  . . . . . . . . . . . . . . . . . . . .
 
 60.–
 
@@ -2254,8 +2274,8 @@ Gastwirtschaftsgesetz vom 26. November 1995 22
 16.1
 Durchführung eines Anlasses ohne Patent (Art. 14, 15 und 27)
 16.2	Bewirten von Gästen oder Duldung ihrer Anwesenheit während der Schliessungszeit (Art. 16 bis 19 und Art. 28 Bst. b):
-16.2.1 bis 2 Stunden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-16.2.2 bis 4 Stunden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+16.2.1 bis 2 Stunden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+16.2.2 bis 4 Stunden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 12
 13
@@ -2300,7 +2320,7 @@ Erstellen, Verändern oder Abbrechen von unbedeutenden
 Bauten oder Anlagen ohne Bewilligung der zuständigen
 Behörde, wenn die Bewilligung nachträglich erteilt werden
 kann, oder geringfügiges Abweichen vom bewilligten
-Projekt (Art. 136 und 162)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Projekt (Art. 136 und 162)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 300.–
 
@@ -2308,21 +2328,20 @@ Fischereigesetz vom 10. Juni 2008 26
 
 18
 18.1	Fischen ohne Fischereiberechtigung in leichten Fällen (Art. 26
-und 43)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+und 43)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 18.2	Fischen mit unzulässigen Hilfsmitteln (Art. 25 und 43)  . . . . . .
 18.3	
 Nichtmitführen oder Nichtvorweisen des Identitätsausweises oder des Nachweises der Fischereiberechtigung (Art. 30
-und 43)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+und 43)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 18.427	Nichteinhalten von Auflagen und Bedingungen der Fischereiausübung (Art. 43 Abs. 1 Bst. d)  . . . . . . . . . . . . . . . . . . . . . . .
+18.528	Unkorrektes Führen der Statistik oder nicht fristgerechtes Ein-
+
+reichen der Statistik (Art. 43 Abs. 1 Bst. e) . . . . . . . . . . . . . . . . . .
 
 100.–
 100.–
-
 20.–
 100.–
-
-18.528	Unkorrektes Führen der Statistik oder nicht fristgerechtes Einreichen der Statistik (Art. 43 Abs. 1 Bst. e) . . . . . . . . . . . . . . . . .
-
 100.–
 
 …29
@@ -2331,8 +2350,8 @@ und 43)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Übertretungsstrafgesetz vom 13. Dezember 1984 30
 20.1
 Wegwerfen oder Zurücklassen von Kleinabfällen (Art. 7bis)
-20.1.1 von einzelnen Kleinabfällen  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-20.1.2 von mehreren Kleinabfällen  . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.1.1 von einzelnen Kleinabfällen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.1.2 von mehreren Kleinabfällen  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.2
 Mutwillige Belästigung (Art. 8)  . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.331	
@@ -2341,7 +2360,7 @@ Missachten eines Verbots zum Schutz eines Grundstücks
 der Zivilprozessordnung vom 19. Dezember 2008 32):
 20.3.1	
 Parkieren innerhalb des signalisierten Halteverbots bis 60
-Minuten  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Minuten  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.3.2 Halten innerhalb des signalisierten Halteverbots . . . . . . . . . . . .
 
 50.–
@@ -2369,25 +2388,27 @@ Fr.
 
 20.3.3
 Parkieren innerhalb des signalisierten Parkverbots:
-20.3.3.133 um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-20.3.3.234 um mehr als 2, nicht aber mehr als 4 Stunden  . . . . . . . . . .
-20.3.3.335 um mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . .
-20.3.3.436 um mehr als 10, nicht aber mehr als 24 Stunden . . . . . . . . .
+20.3.3.133 um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.3.3.234 um mehr als 2, nicht aber mehr als 4 Stunden  . . . . . . . . . . .
+20.3.3.335 um mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . . .
+20.3.3.436 um mehr als 10, nicht aber mehr als 24 Stunden . . . . . . . . . .
 20.3.4
 Überschreiten der zulässigen Parkzeit:
 20.3.4.1
-um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.3.4.2
 um mehr als 2, nicht aber mehr als 4 Stunden  . . . . . . . . . . .
 20.3.4.3
 um mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . . .
-20.3.4.437 um mehr als 10, nicht aber mehr als 24 Stunden  . . . . . . . . .
+37
+20.3.4.4
+um mehr als 10, nicht aber mehr als 24 Stunden  . . . . . . . . .
 20.3.5	
 Parkieren ohne Bezahlung der Parkiergebühr, zuzüglich
 Bussenansatz für überschrittene Parkzeit  . . . . . . . . . . . . . . .
 20.3.6
 Parkieren ausserhalb von Parkfeldern:
-20.3.6.138 um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.3.6.138 um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.3.6.2
 um mehr als 2, nicht aber mehr als 4 Stunden  . . . . . . . . . . .
 20.3.6.3
@@ -2396,10 +2417,9 @@ um mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . . .
 20.3.7
 Parkieren eines nicht berechtigten Fahrzeugs:
 20.3.7.1
-auf einem Gehbehindertenparkplatz bis 60 Minuten  . . . . .
+auf einem Gehbehindertenparkplatz bis 60 Minuten  . . . . . .
 20.3.7.2	auf einem Parkfeld, das grössenmässig nicht für diese Fahrzeugart bestimmt ist:
-40
-20.3.7.2.1 um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.3.7.2.140 um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.3.7.2.2 um mehr als 2, nicht aber mehr als 4 Stunden  . . . . . . . . . . .
 20.3.7.2.3 um mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . . .
 20.3.7.2.441 um mehr als 10, nicht aber mehr als 24 Stunden  . . . . . . . . .
@@ -2451,7 +2471,7 @@ Nr.
 
 Fr.
 
-20.3.7.3.142 um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.3.7.3.142 um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 40.–
 60.–
@@ -2461,33 +2481,33 @@ Fr.
 20.3.7.3.2 um mehr als 2, nicht aber mehr als 4 Stunden  . . . . . . . . . . .
 20.3.7.3.3 um mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . . .
 20.3.7.3.443 um mehr als 10, nicht aber mehr als 24 Stunden  . . . . . . . . .
-20.3.8	Missachten eines Vorschriftssignals «Fahrverbot» oder «Einfahrt verboten»  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.3.8	Missachten eines Vorschriftssignals «Fahrverbot» oder «Einfahrt verboten»  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21	
 Widerhandlungen gegen Gemeindereglemente
 …44
-21.1.1 45
-Missachtung der Leinenpflicht für Hunde  . . . . . . . . . . . . . .
+21.1.145
+Missachtung der Leinenpflicht für Hunde  . . . . . . . . . . . . . . .
 46
 21.1.2
 Missachtung des Zutrittsverbots für Hunde  . . . . . . . . . . . . .
 21.247
 Plakataushang ohne Bewilligung  . . . . . . . . . . . . . . . . . . . . . .
 21.348	Verteilen von Flugblättern auf öffentlichem Grund ohne
-Bewilligung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bewilligung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21.449	Aufführen von Strassenmusik auf öffentlichem Grund ohne
-Bewilligung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bewilligung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21.550	Missachtung von Vorschriften über den Einsatz von beweglichen Lärmquellen wie Rasenmäher, Motorsägen oder
-Kompressoren  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Kompressoren  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21.651	Unberechtigtes Campieren auf öffentlichem Grund  . . . . . .
 21.752
 Unzulässige Ausübung der Prostitution (Art. 199 StGB)  . . .
 21.8
-Betteln  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-21.953	Entsorgung von Hauskehricht und Gewerbeabfall ohne Gebührenmarken . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Betteln  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+21.953	Entsorgung von Hauskehricht und Gewerbeabfall ohne Gebührenmarken  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21.1054	Entsorgung von Hauskehricht in öffentlichen Abfallbehältern, Mulden und Spezialsammelstellen  . . . . . . . . . . . . . . . .
 21.1155
 Unerlaubtes Aufstellen eines Taxis auf öffentlichem
-Grund  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Grund  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 42
 43
 44
@@ -2525,7 +2545,6 @@ Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 80.–
 80.–
 80.–
-
 80.–
 80.–
 80.–
@@ -2545,31 +2564,28 @@ Fr.
 20.–
 60.–
 
-Nichtmitführen der Taxi-Fahrbewilligung . . . . . . . . . . . . . . .
+Nichtmitführen der Taxi-Fahrbewilligung . . . . . . . . . . . . . .
 21.1357
 Nichtmitführen der Taxi-Fahrtenkontrolle . . . . . . . . . . . . . .
 2258
 Jagdgesetz vom 17. November 199459
-60
-22.1 	Missachtung geltendes Verbot oder Gebot in einer Wildruhezone in leichten Fällen (Art. 39 Abs. 1 Bst. d und 65
-Abs. 1 Bst. a) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-61
-23
+22.160	Missachtung geltendes Verbot oder Gebot in einer Wildruhezone in leichten Fällen (Art. 39 Abs. 1 Bst. d und 65
+Abs. 1 Bst. a)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2361
 Verordnung über die Jagdvorschriften vom 31. März 201662
-63
-23.1 	Missachten der Bewilligungspflicht für den Abschuss markierter Tiere (Art. 3 Abs. 1 und 27 Bst. a) . . . . . . . . . . . . . . . .
+23.163	Missachten der Bewilligungspflicht für den Abschuss markierter Tiere (Art. 3 Abs. 1 und 27 Bst. a)  . . . . . . . . . . . . . . .
 23.264	Missachten der Meldepflichten von Abschüssen und Funden
 	
 markierter Tiere innert 24 Stunden an die Wildhut und
 der Bereithaltung für die Begutachtung (Art. 3 Abs. 2 und
-27 Bst. b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+27 Bst. b)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 23.365	Missachten der Meldepflichten erlegter Wildschweine in	
 nert 24 Stunden an die Wildhut und der Bereithaltung für
-die Begutachtung (Art. 5 und 27 Bst. b) . . . . . . . . . . . . . . . . .
+die Begutachtung (Art. 5 und 27 Bst. b)  . . . . . . . . . . . . . . . .
 ­23.466	Missachten der Vorschriften über das Vorlegen von Geweih
 	
 und Unterkiefer an der Hegeschau (Art. 26 Abs. 2 und 3
-sowie 27 Bst. d) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+sowie 27 Bst. d) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 56
 57
@@ -2600,7 +2616,5 @@ Eingefügt durch IV. Nachtrag vom 10. Dezember 2019, nGS 2019-101.
 100.–
 
 100.–
-
 100.–
-
 100.–
