@@ -4,8 +4,8 @@ sr: "632.111.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/629"
 title: "Bundesgesetz vom 15. Dezember 2017 über die Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/629/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-629-20190101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/629/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-629-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesgesetz<br>über die Einfuhr von Erzeugnissen <br>aus Landwirtschaftsprodukten
 
-vom 15. Dezember 2017 (Stand am 1. Januar 2019)
+vom 15. Dezember 2017 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -21,9 +21,9 @@ gestützt auf Artikel 133 der Bundesverfassung[^1], <br>nach Einsicht in die Bot
 
 beschliesst:
 
-###### Art. 1 Einfuhrzölle
+###### Art. 1[^3] Einfuhrzölle
 
-Für Erzeugnisse aus Landwirtschaftsprodukten kann der Bundesrat die Zollansätze so festsetzen, dass er ein Industrieschutzelement ausscheidet und dieses um bewegliche Teilbeträge erhöht; er hört zuvor die von ihm bestellte Zollexpertenkommission an.
+Für Erzeugnisse aus Landwirtschaftsprodukten kann der Bundesrat die Zollansätze so festsetzen, dass er ein Industrieschutzelement ausscheidet und dieses um bewegliche Teilbeträge erhöht; er hört zuvor die von ihm bestellte Kommission für Wirtschaftspolitik an.
 
 ###### Art. 2 Berechnung der beweglichen Teilbeträge
 
@@ -43,16 +43,17 @@ Der Bundesrat unterbreitet der Bundesversammlung jährlich einen Bericht über s
 
 ###### Art. 5 Aufhebung eines anderen Erlasses
 
-Das Bundesgesetz vom 13. Dezember 1974[^3] über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
+Das Bundesgesetz vom 13. Dezember 1974[^4] über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
 
 ###### Art. 6 Übergangsbestimmung
 
-Gesuche um Ausfuhrbeiträge gestützt auf das Bundesgesetz vom 13. Dezember 1974[^4] über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten können bis zum 28. Februar nach dem Inkrafttreten des vorliegenden Gesetzes eingereicht werden.
+Gesuche um Ausfuhrbeiträge gestützt auf das Bundesgesetz vom 13. Dezember 1974[^5] über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten können bis zum 28. Februar nach dem Inkrafttreten des vorliegenden Gesetzes eingereicht werden.
 
-Datum des Inkrafttretens: 1. Januar 2019[^5]
+Datum des Inkrafttretens: 1. Januar 2019[^6]
 
 [^1]: SR 101
 [^2]: BBl 2017 4351
-[^3]: [AS 1976 927, 1995 4796, 2006 4097 Ziff. I 2]
-[^4]: [AS 1976 927, 1995 4796, 2006 4097 Ziff. I 2]
-[^5]: BRB vom 21. Sept. 2018 (AS 2018 3939)
+[^3]: Fassung gemäss Ziff. I 2 der V vom 9. Dez. 2022 über die Anpassung von Gesetzen infolge der Überprüfung 2022 der ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2024 (AS 2022 843).
+[^4]: [AS 1976 927; 1995 4796; 2006 4097 Ziff. I 2]
+[^5]: [AS 1976 927; 1995 4796; 2006 4097 Ziff. I 2]
+[^6]: BRB vom 21. Sept. 2018 (AS 2018 3939)
