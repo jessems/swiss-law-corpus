@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.100"
 title: "Steuergesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224331/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/649"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 651.100
 
 Steuergesetz (StG)
-Vom 15. Dezember 1998 (Stand 1. Januar 2023)
+Vom 15. Dezember 1998 (Stand 1. Januar 2024)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 72 des Bundesgesetzes über die Harmonisierung der direkten Steuern
@@ -242,6 +242,8 @@ f) * die ausländischen Staaten für ihre inländischen, ausschliesslich dem unm
 Begünstigten nach Art. 2 Abs. 1 des Bundesgesetzes über die von der Schweiz
 als Gaststaat gewährten Vorrechte, Immunitäten und Erleichterungen sowie finanziellen Beiträge (Gaststaatgesetz, GSG) vom 22. Juni 2007 1) für die Liegenschaften, die Eigentum der institutionellen Begünstigten sind und die von
 deren Dienststellen benützt werden;
+g) * die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger
+ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge nach Litera a oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach Litera b sind;
 
 1)
 
@@ -250,8 +252,6 @@ deren Dienststellen benützt werden;
 SR 192.12
 
 651.100
-g) * die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger
-ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge nach Litera a oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach Litera b sind;
 h) * die vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen, die
 für diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer Konzession einen
 ganzjährigen Betrieb von nationaler Bedeutung aufrecht erhalten müssen. Die
@@ -643,8 +643,8 @@ Börse kotiert ist, bei der Rückzahlung von Reserven aus Kapitaleinlagen gemäs
 5 Absatz 4 ist nicht anwendbar auf Reserven aus Kapitaleinlagen: *
 a)
 die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft
-oder Genossenschaft gemäss § 71 Abs. 1 lit. c oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft gemäss § 71 Abs. 1
-lit. d nach dem 24. Februar 2008 entstanden sind;
+oder Genossenschaft gemäss § 71 Abs. 1 lit. c oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft gemäss § 71 Abs.
+1 lit. d nach dem 24. Februar 2008 entstanden sind;
 b)
 die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung
 gemäss § 71 Abs. 1 lit. b und Abs. 3 oder der Verlegung des Sitzes oder der
@@ -924,9 +924,9 @@ Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhalt
 2. * Fr. 3'000.– für die übrigen Steuerpflichtigen;
 h)
 Fr. 600.– vom Erwerbseinkommen, das der eine Eheteil unabhängig vom Beruf,
-Geschäft oder Gewerbe des andern Eheteils erzielt. Der gleiche Abzug von Fr.
-600.– kann bei erheblicher Mitarbeit des einen Eheteils im Beruf, Geschäft oder
-Gewerbe des andern Eheteils vorgenommen werden;
+Geschäft oder Gewerbe des andern Eheteils erzielt. Der gleiche Abzug von
+Fr. 600.– kann bei erheblicher Mitarbeit des einen Eheteils im Beruf, Geschäft
+oder Gewerbe des andern Eheteils vorgenommen werden;
 i) * die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von ihr
 unterhaltenen Personen, soweit die steuerpflichtige Person diese Kosten selber
 trägt und diese 5 % der um die Aufwendungen nach den §§ 35–40 verminderten
@@ -945,7 +945,7 @@ die steuerpflichtige Person diese Kosten selber trägt;
 24
 
 SR 831.40
-Ab der Steuerperiode 2023: Fr. 6'400.– für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben; Fr. 3'200.– für die übrigen Steuerpflichtigen (gestützt auf
+Ab der Steuerperiode 2024: Fr. 6'800.– für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben; Fr. 3'400.– für die übrigen Steuerpflichtigen (gestützt auf
 § 40 Abs. 2 und 3)
 SR 151.3
 
@@ -1018,8 +1018,8 @@ kann, hat keinen Anspruch auf den Kinderabzug;
 
 26
 
-Die Beträge der Abzüge gemäss § 42 Abs. 1 lit. a–d richten sich ab der Steuerperiode 2023
-nach der Verordnung über die Anpassung an die Teuerung vom 19. Oktober 2022 (Progressionsverordnung 2023; SAR 651.133)
+Die Beträge der Abzüge gemäss § 42 Abs. 1 lit. a–d richten sich ab der Steuerperiode 2024
+nach der Verordnung über die Anpassung an die Teuerung vom 1. November 2023 (Progressionsverordnung 2024; SAR 651.134)
 
 651.100
 b)
@@ -1028,8 +1028,8 @@ als Unterstützungsabzug für jede erwerbsunfähige oder
 beschränkt erwerbsfähige, unterstützungsbedürftige Person, an deren Unterhalt die Steuerpflichtigen mindestens
 in der Höhe des Abzuges beitragen. Der Abzug kann
 nicht beansprucht werden für denjenigen Eheteil und für
-Kinder, für die ein Abzug nach litera a oder nach § 40
-lit. c gewährt wird;
+Kinder, für die ein Abzug nach litera a oder nach § 40 lit.
+c gewährt wird;
 Fr. 2'400.–
 c) * als Invalidenabzug für jede Person, die mindestens eine
 halbe IV-Rente oder eine Hilflosenentschädigung der
@@ -1112,9 +1112,9 @@ entsprechende jährliche Leistung ausgerichtet würde.
 
 28
 
-Der Einkommenssteuertarif ab der Steuerperiode 2023 richtet sich nach der Verordnung über
-die Anpassung an die Teuerung vom 19. Oktober 2022 (Progressionsverordnung 2023;
-SAR 651.133)
+Der Einkommenssteuertarif ab der Steuerperiode 2024 richtet sich nach der Verordnung über
+die Anpassung an die Teuerung vom 1. November 2023 (Progressionsverordnung 2024;
+SAR 651.134)
 
 651.100
 § 45
@@ -1273,9 +1273,9 @@ Fr. 1'000.– auf- oder abzurunden. *
 
 32
 
-Der Vermögenssteuertarif ab der Steuerperiode 2023 richtet sich nach der Verordnung über
-die Anpassung an die Teuerung vom 19. Oktober 2022 (Progressionsverordnung 2023;
-SAR 651.133)
+Der Vermögenssteuertarif ab der Steuerperiode 2024 richtet sich nach der Verordnung über
+die Anpassung an die Teuerung vom 1. November 2023 (Progressionsverordnung 2024;
+SAR 651.134)
 
 651.100
 2…*
@@ -1695,7 +1695,8 @@ auf dem steuerbaren Reingewinn. 1) *
 a) * …
 b) * …
 2…*
-3 Bei grenzüberschreitenden Sachverhalten, insbesondere bei Kapitalgesellschaften
+3
+Bei grenzüberschreitenden Sachverhalten, insbesondere bei Kapitalgesellschaften
 oder Genossenschaften, die zu einem internationalen Konzern gehören, wird der Steuersatz unter Berücksichtigung der direkten Bundessteuer auf den vom ausländischen
 Staat akzeptierten minimalen Steuersatz erhöht. *
 § 76
@@ -1948,7 +1949,8 @@ IV. Steuerobjekt
 1. Grundstückgewinn
 1 Der Grundstückgewinn ist der Betrag, um den der Erlös die Anlagekosten übersteigt.
 § 102 2. Erlös
-1 Als Erlös gilt der Verkaufspreis mit allen weiteren Leistungen der erwerbenden Person. Wird kein Kaufpreis festgelegt oder liegt ein Tausch vor, gilt der Verkehrswert
+1
+Als Erlös gilt der Verkaufspreis mit allen weiteren Leistungen der erwerbenden Person. Wird kein Kaufpreis festgelegt oder liegt ein Tausch vor, gilt der Verkehrswert
 im Zeitpunkt der Veräusserung als Erlös.
 2 Für Grundstücke, die vom Privatvermögen ins eigene Geschäftsvermögen übergeführt werden, gilt als Erlös der Wert, zu dem sie im Unternehmen aktiviert werden.
 § 103
@@ -2248,14 +2250,14 @@ gemäss Absatz 1 in rechtlich und tatsächlich ungetrennter Ehe lebt. *
 3 Personen mit Vermögen und Einkünften gemäss Absatz 1 lit. b müssen das Formular
 für die Steuererklärung bis 31. März des auf das Steuerjahr folgenden Jahres bei der
 zuständigen Behörde verlangen. *
-§ 118a *2. Auf Antrag
+§ 118a * 2. Auf Antrag
 1 Personen, die gemäss § 112 Abs. 1 der Quellensteuer unterliegen und keine der Voraussetzungen gemäss § 118 Abs. 1 erfüllen, werden auf Antrag hin nachträglich im
 ordentlichen Verfahren veranlagt.
 2 Der Antrag erstreckt sich auch auf den Ehegatten, der mit dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt.
 3 Der Antrag muss bis 31. März des auf das Steuerjahr folgenden Jahres eingereicht
 werden. Beim Wegzug aus der Schweiz ist der Antrag spätestens im Zeitpunkt der
 Abmeldung einzureichen.
-§ 118b *3. Verhältnis zur Quellensteuer
+§ 118b * 3. Verhältnis zur Quellensteuer
 1 Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht.
 2 Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
 3 Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des
@@ -2366,11 +2368,11 @@ werden für diese Leistungen an der Quelle besteuert.
 2 Als steuerbare Einkünfte gelten die Bruttoeinkünfte.
 3 Die Steuer beträgt bei Renten 7 % der steuerbaren Einkünfte; für Kapitalleistungen
 legt der Regierungsrat einen Quellensteuertarif entsprechend § 45 fest.
-§ 125a *VIbis. Empfängerinnen und Empfänger von Mitarbeiterbeteiligungen
+§ 125a * VIbis. Empfängerinnen und Empfänger von Mitarbeiterbeteiligungen
 1 Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus gesperrten
 Mitarbeiteroptionen (§ 26b Abs. 3) im Ausland wohnhaft sind, werden für den geldwerten Vorteil anteilsmässig gemäss § 26d steuerpflichtig.
 2 Die Steuer beträgt 18 % des geldwerten Vorteils.
-§ 125b *VIter. Nachträgliche ordentliche Veranlagung
+§ 125b * VIter. Nachträgliche ordentliche Veranlagung
 a) Von Amtes wegen
 1 Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, kann unter den vom Eidgenössischen Finanzdepartement festgelegten Voraussetzungen von Amtes wegen eine nachträgliche ordentliche
 Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person durchgeführt
@@ -2390,7 +2392,7 @@ Person vergleichbar ist; oder
 c)
 eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in
 einem Doppelbesteuerungsabkommen vorgesehen sind.
-§ 125d *c) Verhältnis zur Quellensteuer
+§ 125d * c) Verhältnis zur Quellensteuer
 1 Erfolgt keine nachträgliche ordentliche Veranlagung, tritt die Quellensteuer an die
 Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Bundes, des Kantons und der Gemeinde auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.
 2 Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
@@ -3048,8 +3050,8 @@ ausfüllen, persönlich unterzeichnen und samt den vorgeschriebenen Beilagen fri
 3 Die steuerpflichtige Person, welche die Steuererklärung und die notwendigen Beilagen nicht oder mangelhaft ausgefüllt einreicht, wird aufgefordert, das Versäumte innert angemessener Frist nachzuholen.
 4 Bei verspäteter Einreichung und bei verspäteter Rückgabe einer der steuerpflichtigen Person zur Ergänzung zurückgesandten Steuererklärung ist das Fristversäumnis
 zu entschuldigen, wenn die steuerpflichtige Person durch erhebliche Gründe an der
-rechtzeitigen Einreichung oder Rückgabe verhindert war und das Versäumte innert
-30 Tagen nach Wegfall des Hinderungsgrundes nachgeholt hat.
+rechtzeitigen Einreichung oder Rückgabe verhindert war und das Versäumte innert 30
+Tagen nach Wegfall des Hinderungsgrundes nachgeholt hat.
 § 181 b) Beilagen zur Steuererklärung
 1 Natürliche Personen müssen der Steuererklärung insbesondere beilegen:
 a)
@@ -3495,8 +3497,8 @@ b)
 Vorschriften über die laufende Ablieferung der vom Gemeinderat bezogenen
 Kantonssteuern an den Kanton zu erlassen.
 § 223 2. Natürliche Personen; Fälligkeit *
-1 Die periodisch geschuldeten Einkommens- und Vermögenssteuern sind bis zum 31.
-Oktober des Steuerjahres zu bezahlen. *
+1 Die periodisch geschuldeten Einkommens- und Vermögenssteuern sind bis zum
+31. Oktober des Steuerjahres zu bezahlen. *
 2 Alle übrigen Steuern sind bis zum Ende des übernächsten Monats nach der Zustellung der Veranlagung oder der provisorischen Rechnung zu bezahlen. *
 3 Die Steuern werden sofort fällig und sind innert 30 Tagen nach der Zustellung der
 Rechnung oder Veranlagung zu bezahlen bei *
@@ -3519,7 +3521,7 @@ auf zuviel bezahlten Steuern wird ein Vergütungszins gewährt. Offensichtlich �
 
 wird ohne Mahnung ein Verzugszins erhoben. In Nachsteuerfällen richtet sich der Beginn der Verzugszinspflicht nach der ursprünglichen Fälligkeit (§ 223 Abs. 1). *
 4 Der Regierungsrat legt für jedes Kalenderjahr einen Vergütungs- und einen Verzugszins fest. Vergütungs- und Verzugszins dürfen nicht mehr als 5 Prozentpunkte auseinander liegen.
-§ 223b *4. Natürliche Personen; provisorische Rechnung
+§ 223b * 4. Natürliche Personen; provisorische Rechnung
 1 Für periodisch geschuldete Steuern wird für jede Steuerperiode eine provisorische
 Rechnung zugestellt. Für die übrigen Steuern kann eine provisorische Rechnung gestellt werden.
 2
@@ -3565,7 +3567,7 @@ ein Verzugszins ab Ende des übernächsten Monats nach Zustellung der definitive
 3 Die Einzelheiten werden durch Verordnung festgelegt.
 4 Der Regierungsrat legt für jedes Kalenderjahr die Ausgleichszinsen und einen Verzugszins fest. Die Ausgleichszinsen zugunsten und zulasten der Steuerpflichtigen sind
 gleich hoch. Ausgleichs- und Verzugszins dürfen nicht mehr als 5 Prozentpunkte auseinander liegen.
-§ 224b *5ter. Juristische Personen; provisorische Rechnung
+§ 224b * 5ter. Juristische Personen; provisorische Rechnung
 1 Für geschuldete Steuern wird für jede Steuerperiode eine provisorische Rechnung
 zugestellt.
 2 Die provisorische Rechnung richtet sich nach dem mutmasslichen Steuerbetrag.
@@ -3646,7 +3648,7 @@ oder Vermögen ohne wichtigen Grund, durch übersetzte Lebenshaltung oder
 dergleichen leichtsinnig oder grobfahrlässig herbeigeführt hat;
 e)
 während des Beurteilungszeitraums andere Gläubigerinnen oder Gläubiger bevorzugt behandelt hat.
-§ 230b *3. Inhalt des Erlassgesuchs
+§ 230b * 3. Inhalt des Erlassgesuchs
 1 Das Erlassgesuch muss schriftlich und begründet sein und die nötigen Beweismittel
 enthalten. Im Gesuch ist die Notlage darzulegen, derzufolge die Zahlung der Steuer,
 des Zinses oder der Busse eine grosse Härte bedeuten würde.
@@ -3657,7 +3659,7 @@ nicht anwendbar.
 2 Verweigert die gesuchstellende Person trotz Aufforderung und Mahnung die notwendige und zumutbare Mitwirkung, kann die Erlassbehörde beschliessen, nicht auf
 das Gesuch einzutreten.
 3 Die Erlassbehörde verfügt über sämtliche Untersuchungsmittel gemäss diesem Gesetz.
-§ 230d *5. Ausführungsbestimmungen
+§ 230d * 5. Ausführungsbestimmungen
 1 Soweit dieses Gesetz und die Verordnung zu diesem Gesetz keine abweichenden
 Bestimmungen enthalten, gilt die Verordnung des EFD über die Behandlung von Gesuchen um Erlass der direkten Bundessteuer (Steuererlassverordnung) vom 12. Juni
 2015 1) sinngemäss.
@@ -3967,8 +3969,7 @@ Verhandlung nicht als erforderlich erachtet;
 c)
 die am Erscheinen vor Gericht verhinderte angeklagte Person das Gericht ermächtigt, das Urteil in ihrer Abwesenheit auf Grundlage der Akten zu fällen
 und das Gericht ihre Anwesenheit in der Verhandlung nicht als erforderlich erachtet.
-3
-Falls die Höhe der Busse oder die Rechtslage es als gerechtfertigt erscheinen lassen,
+3 Falls die Höhe der Busse oder die Rechtslage es als gerechtfertigt erscheinen lassen,
 kann der angeklagten Person auf ihr Begehren hin eine amtliche Verteidigung bestellt
 werden, wenn sie nicht selbst über die Mittel zur Bezahlung ihrer Verteidigung verfügt.
 4 Über das Begehren um Bestellung einer amtlichen Verteidigung entscheidet die Abteilungspräsidentin oder der Abteilungspräsident des Spezialverwaltungsgerichts. *
@@ -4130,6 +4131,14 @@ Krankheits-, Unfall-, Invaliditäts-, Weiterbildungs- und Umschulungskosten,
 soweit sie die bereits berücksichtigten Aufwendungen übersteigen.
 6 Die Steuerpflichtigen haben 2001 eine Steuererklärung für das Einkommen der Jahre
 1999 und 2000 und das Vermögen per 1. Januar 2001 einzureichen.
+
+1)
+
+AGS Bd. 11 S. 225; Bd. 12 S. 653; Bd. 14 S. 111, 113, 664, 666
+
+104
+
+651.100
 § 264 c) Tarif für die Steuerperiode 2001
 1 Die Einkommenssteuer für die Steuerperiode 2001 beträgt:
 a)
@@ -4140,13 +4149,6 @@ c)
 2 % für die weiteren Fr. 3'200.–
 d)
 3 % für die weiteren Fr. 3'600.–
-1)
-
-AGS Bd. 11 S. 225; Bd. 12 S. 653; Bd. 14 S. 111, 113, 664, 666
-
-104
-
-651.100
 e)
 4 % für die weiteren Fr. 3'600.–
 f)
@@ -4169,7 +4171,7 @@ o)
 p)
 12 % für Einkommensteile über Fr. 288'000.–
 2 § 43 Abs. 2–4 gelten analog.
-§ 264a *cs) Tarif für die Steuerperiode 2014
+§ 264a *cbis) Tarif für die Steuerperiode 2014
 1 Die Einkommenssteuer für die Steuerperiode 2014 beträgt:
 a)
 0 % für die ersten Fr. 4'000.–
@@ -4259,10 +4261,10 @@ Vorsorge im Sinne von § 29 Abs. 1 lit. a Ziff. 2 dienen, unterliegen einer getr
 Kapitalzahlungen sind zusammen und zum Gesamtsatz zu besteuern, falls sie innert
 5 Jahren ausgerichtet werden. Früher vorgenommene Veranlagungen sind zu revidieren. Die Fünfjahresfrist beginnt mit dem Kalenderjahr der ersten Kapitalzahlung. *
 5 Kapitalzahlungen aus Kapitalversicherungen mit Einmalprämie, die vor dem 1. Januar 1988 abgeschlossen wurden, bleiben in jedem Fall steuerfrei. *
-§ 267a *g) Übergangsbestimmung zur Änderung der Besteuerung nach dem Aufwand vom 25. August 2015
+§ 267a * g) Übergangsbestimmung zur Änderung der Besteuerung nach dem Aufwand vom 25. August 2015
 1 Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom
 25. August 2015 nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin § 24 des bisherigen Rechts.
-§ 267b *h) Zuschlag zur Kantonssteuer
+§ 267b * h) Zuschlag zur Kantonssteuer
 1 Ist im Zeitpunkt des Inkrafttretens des Gesetzes über den Ausgleich der Aufgabenverschiebungsbilanz sowie über die Übergangsbeiträge (AVBiG) vom 1. März 2016
 die Lastenverschiebung gemäss § 1 Abs. 1 lit. d AVBiG nicht in Kraft getreten, beläuft
 sich der Zuschlag gemäss § 57a auf vier Prozentpunkte.
@@ -4384,7 +4386,7 @@ ein Kantonssteuerabschlag von -3 %;
 2.
 ein Zuschlag von 58 % an die Einwohnergemeinden, in denen die juristische Person steuerpflichtig ist.
 2 Ab 1. Januar 2026 gelten die Zuschläge gemäss § 90 Abs. 1 lit. a und b.
-§ 271d *cc) Kompensation Gemeinden
+§ 271d * cc) Kompensation Gemeinden
 1 Der Kanton leistet den Gemeinden einmalig einen Ausgleichsbetrag von Fr. 10 Mio.
 für die Steuerperiode 2022. Die Zahlung erfolgt spätestens per 30. Juni 2022.
 
@@ -4436,8 +4438,8 @@ I.V. MEIER
 112
 
 651.100
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 07.09.1999
 07.09.1999
 07.09.1999
@@ -4770,7 +4772,7 @@ AGS Fundstelle
 113
 
 651.100
-Beschlussdatum
+Beschluss
 22.08.2006
 22.08.2006
 22.08.2006
@@ -5118,7 +5120,7 @@ AGS Fundstelle
 2009 S. 384
 
 651.100
-Beschlussdatum
+Beschluss
 10.11.2009
 10.11.2009
 10.11.2009
@@ -5466,7 +5468,7 @@ AGS Fundstelle
 115
 
 651.100
-Beschlussdatum
+Beschluss
 22.05.2012
 22.05.2012
 22.05.2012
@@ -5814,7 +5816,7 @@ AGS Fundstelle
 2012/7-05
 
 651.100
-Beschlussdatum
+Beschluss
 22.05.2012
 22.05.2012
 22.05.2012
@@ -6162,7 +6164,7 @@ AGS Fundstelle
 117
 
 651.100
-Beschlussdatum
+Beschluss
 25.08.2015
 25.08.2015
 25.08.2015
@@ -6510,7 +6512,7 @@ AGS Fundstelle
 2019/7-06
 
 651.100
-Beschlussdatum
+Beschluss
 17.09.2019
 17.09.2019
 19.11.2019
@@ -6858,7 +6860,7 @@ AGS Fundstelle
 119
 
 651.100
-Beschlussdatum
+Beschluss
 16.09.2020
 16.09.2020
 16.09.2020
@@ -7103,7 +7105,7 @@ Ingress
 § 27b
 § 28
 
-Beschlussdatum
+Beschluss
 08.05.2012
 22.08.2006
 22.08.2006
@@ -7441,7 +7443,7 @@ Element
 
 122
 
-Beschlussdatum
+Beschluss
 22.08.2006
 07.09.1999
 19.11.2019
@@ -7787,7 +7789,7 @@ Titel 2.4.
 § 57a
 § 58 Abs. 3
 
-Beschlussdatum
+Beschluss
 25.08.2015
 22.08.2006
 22.05.2012
@@ -8137,7 +8139,7 @@ Element
 
 124
 
-Beschlussdatum
+Beschluss
 13.03.2001
 25.08.2015
 19.11.2019
@@ -8483,7 +8485,7 @@ Titel 5.2.
 § 137 Abs. 1
 § 140 Abs. 1
 
-Beschlussdatum
+Beschluss
 19.11.2019
 22.08.2006
 30.06.2020
@@ -8833,7 +8835,7 @@ Element
 
 126
 
-Beschlussdatum
+Beschluss
 16.09.2020
 22.05.2012
 22.05.2012
@@ -9179,7 +9181,7 @@ Element
 § 243 Abs. 1
 § 243 Abs. 2
 
-Beschlussdatum
+Beschluss
 10.11.2009
 06.12.2011
 16.09.2020
@@ -9495,7 +9497,7 @@ Anhang 1
 
 128
 
-Beschlussdatum
+Beschluss
 22.08.2006
 10.11.2009
 06.12.2011
