@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/232849/fr"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/235049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la taxe des véhicules automobiles, des remorques et
 des bateaux (LTVRB)1)
 
 Etat au
-1er janvier 2023
+1er janvier 2024
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -409,7 +409,7 @@ Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
 Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
 18) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
 19) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
-20) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
+20) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
 21) Teneur selon L du 26 mars 1996 (FO 1996 N o 26) et L du 1er octobre 2013 (FO 2013 N°42)
 avec effet au 1er janvier 2014
 17)
@@ -618,7 +618,7 @@ Poids total
 (kg)
 
 CO2 * 4 – Age * 15 –
-291
+276
 
 10. Voiture automobile légère
 
@@ -731,9 +731,9 @@ Tracteur agricole
 
 8
 
-Teneur selon A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1 er janvier 2021, A du 1er
-novembre 2021 (FO 2021 N° 44) avec effet au 1er janvier 2022 et A du 5 décembre 2022 (FO
-2022 N° 49) avec effet au 1er janvier 2023
+Teneur selon A du 1er novembre 2021 (FO 2021 N° 44) avec effet au 1 er janvier 2022, A du 5
+décembre 2022 (FO 2022 N° 49) avec effet au 1er janvier 2023 et A du 13 décembre 2023 (FO
+2023 N° 50) avec effet au 1er janvier 2024
 
 761.20
 43.
