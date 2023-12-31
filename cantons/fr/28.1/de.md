@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "28.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/28.1/versions/7148/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/28.1/versions/7834/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5626"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zur Bundesgesetzgebung über Schuldbetreibung und Konkurs
 
 (AGSchKG)
 
-vom 12.02.2015 (Fassung in Kraft getreten am 01.07.2015)
+vom 12.02.2015 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -37,11 +37,17 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmungen dieses Gesetzes gelten sinngemäss für die ausseramtlichen Konkursverwaltungen, die Gläubigerausschüsse und die Organe der gerichtlichen Nachlassverträge nach den Artikeln 237 und 293–350 SchKG.
 
-###### Art. 2 Kreise (Art. 1 und 2 SchKG)
+###### Art. 2 Betreibungskreise (Art. 1 und 2 SchKG)
 
 <sup>1</sup> Das Gebiet jedes Verwaltungsbezirks bildet einen Betreibungskreis. Der Sitz der Betreibungsämter befindet sich im Bezirkshauptort.
 
-<sup>2</sup> Das Gebiet des Kantons Freiburg bildet einen einzigen Konkurskreis. Der Sitz des Konkursamtes befindet sich in Freiburg.
+<sup>2</sup> …
+
+<sup>3</sup> Die Betreibungsämter sind berechtigt, für das gesamte Kantonsgebiet Betreibungsregisterauszüge auszustellen.
+
+###### Art. 2a Konkurskreise (Art. 1 und 2 SchKG)
+
+<sup>1</sup> Das Gebiet des Kantons Freiburg bildet einen einzigen Konkurskreis. Der Sitz des Konkursamtes befindet sich in Freiburg.
 
 ###### Art. 3 Verlangte Ausbildung
 
@@ -170,12 +176,20 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.02.2015 | Erlass | Grunderlass | 01.07.2015 | 2015_016 |
+| 21.03.2023 | Art. 2 | Titel geändert | 01.01.2024 | 2023_034 |
+| 21.03.2023 | Art. 2 Abs. 2 | aufgehoben | 01.01.2024 | 2023_034 |
+| 21.03.2023 | Art. 2 Abs. 3 | eingefügt | 01.01.2024 | 2023_034 |
+| 21.03.2023 | Art. 2a | eingefügt | 01.01.2024 | 2023_034 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.02.2015 | 01.07.2015 | 2015_016 |
+| Art. 2 | Titel geändert | 21.03.2023 | 01.01.2024 | 2023_034 |
+| Art. 2 Abs. 2 | aufgehoben | 21.03.2023 | 01.01.2024 | 2023_034 |
+| Art. 2 Abs. 3 | eingefügt | 21.03.2023 | 01.01.2024 | 2023_034 |
+| Art. 2a | eingefügt | 21.03.2023 | 01.01.2024 | 2023_034 |
 
 [^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^2]: Datum des Inkrafttretens: 1. Juli 2015 (StRB 21.04.2015).
