@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "751.125"
 title: "Verordnung über die Innerortsstrecken an Kantonsstrassen"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.125/versions/3267/show_as_json"
+version: "2024-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.125/versions/3376/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/795"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Innerortsstrecken an Kantonsstrassen
 
-Vom 10.03.1999 (Stand 01.01.2023)
+Vom 10.03.1999 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -49,7 +49,7 @@ Pfirter
 
 # Anhänge
 
-- [Anhang 1: Anhang 01](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/35590)
+- [Anhang 1: Anhang 01](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/37849)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -62,6 +62,7 @@ Pfirter
 | 10.11.2021 | 01.01.2022 | § 2 Abs. 2 | aufgehoben | 2021/18-21 |
 | 10.11.2021 | 01.01.2022 | Anhang 1 | Name und Inhalt geändert | 2021/18-21 |
 | 26.10.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | 2022/18-13 |
+| 22.11.2023 | 01.01.2024 | Anhang 1 | Inhalt geändert | 2023/10-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -74,6 +75,7 @@ Pfirter
 | § 2 Abs. 2 | 10.11.2021 | 01.01.2022 | aufgehoben | 2021/18-21 |
 | Anhang 1 | 10.11.2021 | 01.01.2022 | Name und Inhalt geändert | 2021/18-21 |
 | Anhang 1 | 26.10.2022 | 01.01.2023 | Inhalt geändert | 2022/18-13 |
+| Anhang 1 | 22.11.2023 | 01.01.2024 | Inhalt geändert | 2023/10-22 |
 
 [^1]: SAR 751.200
 [^2]: Sammlung der Amtsblattbeilagen 1980/83, Nr. 49
