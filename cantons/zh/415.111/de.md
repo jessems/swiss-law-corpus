@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209580/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/233749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Lernfreiheit. Sie ist sowohl gegenüber der Trägerschaft und den Orga- von Fors
 und Lehre
 nen der Universität als auch gegenüber Dritten gewährleistet.
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 1
 
@@ -122,10 +122,8 @@ einen separaten Bericht einfordern.
 der Fakultät ein Direktberufungsverfahren ohne Evaluation mehrerer
 Kandidatinnen und Kandidaten bewilligen.
 4 Auf Antrag des Fakultätsvorstands setzt die Universitätsleitung
-eine Berufungskommission ein, der mindestens zwei externe Expertinnen oder Experten angehören. An der Theologischen Fakultät kann
-die Fakultätsversammlung die Aufgaben der Berufungskommission
-wahrnehmen.20
-1. 10. 21 - 114
+eine Berufungskommission ein, der mindestens zwei externe Expertinnen oder Experten angehören. An der Theologischen und Religionswissenschaftlichen Fakultät kann die Fakultätsversammlung die Aufgaben der Berufungskommission wahrnehmen.38
+1. 1. 24 - 123
 
 3
 
@@ -197,7 +195,7 @@ Regel nicht in Forschung und Lehre tätig sind.27
 den zentralen Diensten sowie in den Fakultäten sicher und unterstützt
 damit Forschung und Lehre.
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 5
 
@@ -286,7 +284,7 @@ der Verordnung über die Zulassung zum Studium an der Universität der
 Studierenden
 Zürich (VZS)12.
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 7
 
@@ -363,7 +361,7 @@ dann stimmberechtigt, wenn sie den entsprechenden Titel oder Grad führen. Die F
 versität angestellt sind.
 2 Für alle anderen Standesangehörigen wird der Stand bei der Anstellung bestimmt.
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 9
 
@@ -463,7 +461,7 @@ Mittel für die
 finanzierung für die Forschung.
 Forschung
 2 Deren Höhe wird periodisch überprüft.
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 11
 
@@ -549,7 +547,7 @@ Diese führen nicht zu einem universitären Abschluss.
 Zertifikate erlangt werden können.
 
 * vetsuisse.ch/dokumente
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 13
 
@@ -631,6 +629,8 @@ fügung.
 
 5. Teil: Gliederung und Organisation der Universität
 1. Abschnitt: Gliederung der Universität
+38
+
 1.
 2.
 3.
@@ -640,7 +640,7 @@ fügung.
 7.
 
 § 46.27 Die Universität gliedert sich in folgende Fakultäten:
-Theologische Fakultät,
+Theologische und Religionswissenschaftliche Fakultät,
 Rechtswissenschaftliche Fakultät,
 Wirtschaftswissenschaftliche Fakultät,
 Medizinische Fakultät,
@@ -648,7 +648,7 @@ Vetsuisse-Fakultät,
 Philosophische Fakultät,
 Mathematisch-naturwissenschaftliche Fakultät.
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 Fakultäten
 
@@ -735,7 +735,7 @@ und Prorektoren eine Vize-Rektorin oder einen Vize-Rektor.
 Universitätsleitung nehmen mit beratender Stimme an den Sitzungen
 teil.
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 17
 
@@ -814,7 +814,7 @@ Professoren,
 6. Festlegung der Studiengebühren im Einvernehmen mit der Erweiterten Universitätsleitung.
 2 Der Universitätsleitung obliegt die Vorbereitung und Antragstellung betreffend Entwicklungs- und Finanzplan zuhanden der Erweiterten Universitätsleitung.
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 19
 
@@ -893,7 +893,7 @@ die Weiterbildungsstudiengänge der Fakultäten,
 § 60. Die Erweiterte Universitätsleitung erlässt ein Organisations- Organisation
 reglement.
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 21
 
@@ -977,7 +977,7 @@ schung, Lehre und Dienstleistung.
 mindestens je ein Mitglied vertreten.
 3 . . .36
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 23
 
@@ -1058,7 +1058,7 @@ und die Aufsicht über die Institute. Sie oder er verfügt über ein entsprechen
 2. Mitwirkung bei Berufungsverhandlungen,
 3. Verantwortung für das Budget der Fakultät,
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 25
 
@@ -1140,7 +1140,7 @@ Bereichen:
 sowie der Verordnungen über die Titularprofessur und über Weiterbildungsstudiengänge,
 3. Erteilung, Änderung und Entzug der Venia Legendi,
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 27
 
@@ -1225,7 +1225,7 @@ von Professorinnen und Professoren an die Universitätsleitung.
 1. Anträge zur Entwicklungs- und Finanzplanung,
 2. Anträge betreffend Zusammensetzung der Berufungskommissionen,
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 29
 
@@ -1301,7 +1301,7 @@ und Teilnehmer ihre Rechte auf schriftlichem Weg oder in elektronischer Form aus
 3 Die Leitung muss die Durchführung der Versammlung oder Sitzung auf schriftlichem Weg oder in elektronischer Form spätestens beim
 Versand der Traktanden schriftlich mitteilen oder elektronisch veröffentlichen.
 
-1. 10. 21 - 114
+1. 1. 24 - 123
 
 31
 
@@ -1349,6 +1349,8 @@ Vom Universitätsrat erlassen.
 13 LS 415.33.
 14 LS 415.34.
 15 LS 415.431.
+16 SR 220.
+17 SR 818.101.24.
 2
 
 32
@@ -1357,11 +1359,9 @@ Universitätsordnung der Universität Zürich (UniO)
 
 415.111
 
-16
+18
 
-SR 220.
-SR 818.101.24.
-18 Fassung gemäss URB vom 7. Juli 2003 (OS 58, 187). In Kraft seit 1. September
+Fassung gemäss URB vom 7. Juli 2003 (OS 58, 187). In Kraft seit 1. September
 2003.
 19 Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar
 2006.
@@ -1399,8 +1399,8 @@ seit 1. Oktober 2021.
 Kraft seit 1. Oktober 2021.
 37 Nummerierung gemäss URB vom 15. Juli 2021 (OS 76, 307; ABl 2021-07-23).
 In Kraft seit 1. Oktober 2021.
-17
-
-1. 10. 21 - 114
+38 Fassung gemäss URB vom 8. Mai 2023 (OS 78, 264; ABl 2023-05-19). In Kraft
+seit 1. Januar 2024.
+1. 1. 24 - 123
 
 33
