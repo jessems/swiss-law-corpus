@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Ordinanza del 21 dicembre 2006 sugli impianti a fune adibiti al trasporto di persone (Ordinanza sugli impianti a fune; OIFT)"
 short: "OIFT"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2007-14-20200701-it-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-14-20240101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti a fune adibiti al trasporto di persone
 
 (Ordinanza sugli impianti a fune; OIFT)
 
-del 21 dicembre 2006 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 21 dicembre 2006 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -818,7 +818,13 @@ Notifica immediatamente all’autorità di vigilanza:
 
 <sup>5</sup> In caso di eventi, gli impianti a fune che necessitano di una concessione federale sono soggetti all’ordinanza del 17 dicembre 2014[^119] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.[^120]
 
-###### Art. 57[^121] Obbligo di conservare
+###### Art. 56a[^121] Notifiche al servizio cantonale di vigilanza sulle misurazioni
+
+<sup>1</sup> L’UFT informa il servizio cantonale di vigilanza sulle misurazioni in merito all’apertura di una procedura d’approvazione dei piani.
+
+<sup>2</sup> L’impresa di trasporto a fune è tenuta a informare tale servizio entro un termine di 20 giorni in merito alle modifiche di sue costruzioni e suoi impianti che rendono necessaria una tenuta a giorno della misurazione ufficiale.
+
+###### Art. 57[^122] Obbligo di conservare
 
 <sup>1</sup>
 
@@ -837,14 +843,14 @@ Nel corso della durata di vita dell’impianto a fune, l’impresa che lo gestis
 
 Il fabbricante è tenuto a conservare durante almeno 30 anni:
 
-- a. i documenti di cui agli allegati III–VIII del regolamento UE sugli impianti a fune[^122];
+- a. i documenti di cui agli allegati III–VIII del regolamento UE sugli impianti a fune[^123];
 - b. i certificati concernenti i materiali e i protocolli dei controlli effettuati nell’ambito della produzione dei componenti rilevanti per la sicurezza.
 
 <sup>4</sup> Se il fabbricante non ha sede in Svizzera, l’obbligo di cui al capoverso 3 incombe all’importatore.
 
 <sup>5</sup> La documentazione deve essere concepita in modo tale che i riferimenti ai relativi componenti siano inequivocabili.
 
-###### Art. 58[^123] Contabilità
+###### Art. 58[^124] Contabilità
 
 <sup>1</sup>
 
@@ -859,12 +865,12 @@ Su richiesta, l’impresa di trasporto a fune presenta all’autorità di vigila
 
 <sup>3</sup>
 
-Le imprese di trasporto a fune che beneficiano di indennità conformemente all’articolo 49 Lferr[^124] o di contributi conformemente all’articolo 56 della stessa legge tengono i libri contabili:
+Le imprese di trasporto a fune che beneficiano di indennità conformemente all’articolo 49 Lferr[^125] o di contributi conformemente all’articolo 56 della stessa legge tengono i libri contabili:
 
 - a. conformemente alle disposizioni della sezione 7 LTV; e
 - b. conformemente alle disposizioni emanate dal DATEC in base all’articolo 35 capoversi 1 e 2 LTV.
 
-###### Art. 59[^125] Vigilanza sulla costruzione, l’esercizio e la manutenzione
+###### Art. 59[^126] Vigilanza sulla costruzione, l’esercizio e la manutenzione
 
 <sup>1</sup>
 
@@ -872,27 +878,27 @@ L’autorità di vigilanza sorveglia il rispetto delle esigenze in materia di si
 
 - a. la valutazione delle notifiche di cui all’articolo 56 e di altre informazioni rilevanti per la sicurezza;
 - b. lo svolgimento di controlli concernenti la costruzione, l’esercizio e la protezione dell’ambiente;
-- c. l’esecuzione di audit.[^126]
+- c. l’esecuzione di audit.[^127]
 
-<sup>2</sup> In casi fondati, può richiedere prove e perizie, nonché eseguire direttamente controlli per campionatura.[^127]
+<sup>2</sup> In casi fondati, può richiedere prove e perizie, nonché eseguire direttamente controlli per campionatura.[^128]
 
 <sup>3</sup> In caso di indizi concreti, può verificare in qualsiasi momento il rispetto delle esigenze in materia di sicurezza per quanto concerne i componenti rilevanti ai fini della sicurezza e i sottosistemi.
 
 <sup>4</sup> Sorveglia il rispetto delle esigenze in materia ambientale in collaborazione con le autorità specializzate.
 
-###### Art. 60[^128] Misure
+###### Art. 60[^129] Misure
 
-<sup>1</sup> Se constata che un impianto a fune può mettere in pericolo la sicurezza di persone o di beni o che vi sono infrazioni alle prescrizioni oppure indizi concreti in merito, l’autorità di vigilanza esige che l’impresa di trasporto a fune proponga o adotti misure atte a ristabilire la sicurezza e la conformità alle prescrizioni. Se la sicurezza lo impone, può vietare l’esercizio con effetto immediato.[^129]
+<sup>1</sup> Se constata che un impianto a fune può mettere in pericolo la sicurezza di persone o di beni o che vi sono infrazioni alle prescrizioni oppure indizi concreti in merito, l’autorità di vigilanza esige che l’impresa di trasporto a fune proponga o adotti misure atte a ristabilire la sicurezza e la conformità alle prescrizioni. Se la sicurezza lo impone, può vietare l’esercizio con effetto immediato.[^130]
 
 <sup>2</sup> Se le misure proposte dall’impresa di trasporto a fune non sono sufficienti a ristabilire la sicurezza e la conformità alle prescrizioni, l’autorità può esigere che l’impresa proponga misure di più ampia portata oppure può prendere direttamente i provvedimenti adeguati.
 
-<sup>3</sup> Se non è possibile ristabilire la sicurezza e la conformità alle prescrizioni, l’autorità ritira l’autorizzazione d’esercizio.[^130]
+<sup>3</sup> Se non è possibile ristabilire la sicurezza e la conformità alle prescrizioni, l’autorità ritira l’autorizzazione d’esercizio.[^131]
 
-<sup>4</sup> Se l’autorità di vigilanza constata che un componente infrastrutturale rilevante per la sicurezza, seppur utilizzato in modo conforme, può mettere in pericolo la sicurezza dell’impianto a fune, comunica immediatamente le misure adottate alle altre autorità di vigilanza.[^131]
+<sup>4</sup> Se l’autorità di vigilanza constata che un componente infrastrutturale rilevante per la sicurezza, seppur utilizzato in modo conforme, può mettere in pericolo la sicurezza dell’impianto a fune, comunica immediatamente le misure adottate alle altre autorità di vigilanza.[^132]
 
 <sup>5</sup> Le autorità di vigilanza possono gestire una banca dati che riporta le misure adottate e i motivi, e informare l’opinione pubblica.
 
-###### Art. 61[^132] Sorveglianza del mercato
+###### Art. 61[^133] Sorveglianza del mercato
 
 <sup>1</sup> Le autorità di vigilanza possono controllare i componenti di sicurezza e i sottosistemi immessi sul mercato e, se necessario, prelevare campioni.
 
@@ -902,7 +908,7 @@ L’autorità di vigilanza sorveglia il rispetto delle esigenze in materia di si
 
 <sup>4</sup> Se le misure proposte non sono sufficienti a ristabilire la sicurezza e la conformità alle prescrizioni, l’autorità di vigilanza può esigere che il fabbricante, l’importatore o il distributore proponga misure di più ampia portata, oppure può prendere direttamente i provvedimenti adeguati.
 
-<sup>5</sup> Le competenze dell’autorità di vigilanza sono inoltre disciplinate dall’articolo 10 capoversi 2–6 e dagli articoli 12–14 della legge federale del 12 giugno 2009[^133] sulla sicurezza dei prodotti (LSPro).
+<sup>5</sup> Le competenze dell’autorità di vigilanza sono inoltre disciplinate dall’articolo 10 capoversi 2–6 e dagli articoli 12–14 della legge federale del 12 giugno 2009[^134] sulla sicurezza dei prodotti (LSPro).
 
 <sup>6</sup> Le autorità di vigilanza si tengono costantemente e reciprocamente informate e informano tempestivamente l’organismo di valutazione della conformità interessato nonché la Segreteria di Stato dell’economia.
 
@@ -912,7 +918,7 @@ L’autorità di vigilanza sorveglia il rispetto delle esigenze in materia di si
 
 ###### Art. 62
 
-Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 1998[^134] sugli emolumenti relativi ai compiti dell’Ufficio federale dei trasporti e dalle disposizioni cantonali in merito.
+Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 1998[^135] sugli emolumenti relativi ai compiti dell’Ufficio federale dei trasporti e dalle disposizioni cantonali in merito.
 
 # Capitolo 5: Organismi di valutazione della conformità, procedura di valutazione della conformità e periti
 
@@ -924,24 +930,24 @@ Gli emolumenti sono disciplinati dall’ordinanza del 25 novembre 1998[^134] sug
 
 Per i relativi settori di specializzazione gli organismi di valutazione della conformità devono:
 
-- a. essere titolari di un accreditamento ai sensi dell’ordinanza sull’accreditamento e sulla designazione del 17 giugno 1996[^135] e di un’assicurazione di responsabilità civile che garantisca loro una copertura in caso di sinistro di almeno 5 milioni di franchi; oppure
+- a. essere titolari di un accreditamento ai sensi dell’ordinanza sull’accreditamento e sulla designazione del 17 giugno 1996[^136] e di un’assicurazione di responsabilità civile che garantisca loro una copertura in caso di sinistro di almeno 5 milioni di franchi; oppure
 - b. essere riconosciuti dalla Svizzera nell’ambito di un accordo internazionale ed essere titolari di un’assicurazione di responsabilità civile valida anche in Svizzera.
 
 <sup>2</sup> Chi si fonda sui documenti forniti da un organismo che non figura tra quelli di cui al capoverso 1, deve dimostrare in modo credibile che le procedure applicate da questo organismo e le sue qualifiche rispettano le esigenze svizzere (art. 18 cpv. 2 della LF del 6 ott. 1995 sugli ostacoli tecnici al commercio).
 
-###### Art. 64[^136] Diritti e doveri
+###### Art. 64[^137] Diritti e doveri
 
-Gli organismi di valutazione della conformità sono soggetti, per analogia, ai diritti e ai doveri stabiliti dagli allegati III‒VII del regolamento UE sugli impianti a fune[^137].
+Gli organismi di valutazione della conformità sono soggetti, per analogia, ai diritti e ai doveri stabiliti dagli allegati III‒VII del regolamento UE sugli impianti a fune[^138].
 
 ## Sezione 2: Procedura di valutazione della conformità
 
-###### Art. 65[^138] Sottosistemi e componenti di sicurezza
+###### Art. 65[^139] Sottosistemi e componenti di sicurezza
 
 <sup>1</sup> Sottosistemi e componenti di sicurezza possono essere immessi sul mercato solo dopo che ne è stata valutata e certificata la conformità.
 
 <sup>2</sup>
 
-A scelta del fabbricante, la valutazione della conformità di sottosistemi e componenti di sicurezza è eseguita secondo una delle procedure di cui all’articolo 18 paragrafo 2 del regolamento UE sugli impianti a fune[^139], ossia:
+A scelta del fabbricante, la valutazione della conformità di sottosistemi e componenti di sicurezza è eseguita secondo una delle procedure di cui all’articolo 18 paragrafo 2 del regolamento UE sugli impianti a fune[^140], ossia:
 
 - a.
   esame UE del tipo (modulo B) di cui all’allegato III del regolamento UE sugli impianti a fune, in combinazione con una delle seguenti procedure:
@@ -950,11 +956,11 @@ A scelta del fabbricante, la valutazione della conformità di sottosistemi e com
 - b. conformità basata sulla verifica di un unico prodotto (modulo G) di cui all’allegato VI del regolamento UE sugli impianti a fune;
 - c. conformità basata sulla garanzia di qualità totale e sull’esame del progetto (modulo H 1) di cui all’allegato VII del regolamento UE sugli impianti a fune.
 
-###### Art. 66[^140] Lingua dell’organismo di valutazione della conformità
+###### Art. 66[^141] Lingua dell’organismo di valutazione della conformità
 
 I documenti e la corrispondenza relativi alle procedure di valutazione della conformità sono redatti in una lingua ufficiale del Paese in cui è stabilito l’organismo di valutazione della conformità che esegue le procedure di cui all’articolo 65, oppure in una lingua utilizzata da tale organismo.
 
-## Sezione 3:[^141] Periti
+## Sezione 3:[^142] Periti
 
 ###### Art. 67 Requisiti specialistici
 
@@ -977,7 +983,7 @@ Le persone giuridiche possono esercitare l’attività di periti se hanno alle l
 
 D’intesa per quanto possibile con il servizio tecnico di controllo del CITS, l’UFT emana direttive sul reclutamento, sui requisiti e sui rapporti dei periti.
 
-###### Art. 68c[^142] Responsabilità e assicurazione
+###### Art. 68c[^143] Responsabilità e assicurazione
 
 <sup>1</sup> Ai periti non è consentito limitare in modo sproporzionato la responsabilità per i loro rapporti.
 
@@ -985,7 +991,7 @@ D’intesa per quanto possibile con il servizio tecnico di controllo del CITS, l
 
 # Capitolo 6: Disposizioni penali
 
-###### Art. 69[^143]
+###### Art. 69[^144]
 
 A querela di parte, conformemente all’articolo 25*a* capoverso 2 LIFT è punito chi intenzionalmente o per negligenza infrange:
 
@@ -1003,21 +1009,21 @@ A querela di parte, conformemente all’articolo 25*a* capoverso 2 LIFT è punit
 
 Sono abrogate le seguenti ordinanze:
 
-- a. ordinanza del 10 marzo 1986[^144] sulla costruzione e sull’esercizio di funivie e funicolari con concessione federale;
-- b. ordinanza dell’8 novembre 1978[^145] sul rilascio della concessione agli impianti a fune;
-- c. ordinanza del 22 marzo 1972[^146] sulle funivie esenti dalla concessione federale e le sciovie;
-- d. ordinanza del 24 ottobre 1961[^147] sulle funivie sussidiate esenti dalla concessione federale;
-- e. ordinanza del 15 febbraio 1957[^148] concernente la prevenzione degli infortuni nella costruzione e nell’esercizio di teleferiche e di funicolari che servono al trasporto di persone sui cantieri e nelle imprese commerciali e industriali.
+- a. ordinanza del 10 marzo 1986[^145] sulla costruzione e sull’esercizio di funivie e funicolari con concessione federale;
+- b. ordinanza dell’8 novembre 1978[^146] sul rilascio della concessione agli impianti a fune;
+- c. ordinanza del 22 marzo 1972[^147] sulle funivie esenti dalla concessione federale e le sciovie;
+- d. ordinanza del 24 ottobre 1961[^148] sulle funivie sussidiate esenti dalla concessione federale;
+- e. ordinanza del 15 febbraio 1957[^149] concernente la prevenzione degli infortuni nella costruzione e nell’esercizio di teleferiche e di funicolari che servono al trasporto di persone sui cantieri e nelle imprese commerciali e industriali.
 
 ###### Art. 71 Modifica di altre ordinanze
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^149]
+...[^150]
 
 ## Sezione 2: Disposizioni transitorie
 
-###### Art. 72[^150] Impianti esistenti
+###### Art. 72[^151] Impianti esistenti
 
 <sup>1</sup> Le concessioni e le autorizzazioni d’esercizio federali rilasciate conformemente al diritto anteriore e le autorizzazioni d’esercizio cantonali rimangono valide.
 
@@ -1027,20 +1033,20 @@ Le seguenti ordinanze sono modificate come segue:
 
 <sup>1</sup>
 
-Per gli impianti e le parti di impianti realizzati prima del 1° gennaio 2007 rimangono applicabili le disposizioni concernenti i controlli periodici di cui ai numeri 94 e 104 e all’allegato 2 delle seguenti ordinanze:[^151]
+Per gli impianti e le parti di impianti realizzati prima del 1° gennaio 2007 rimangono applicabili le disposizioni concernenti i controlli periodici di cui ai numeri 94 e 104 e all’allegato 2 delle seguenti ordinanze:[^152]
 
-- a. ordinanza dell’11 aprile 1986[^152] sulle teleferiche a movimento continuo;
-- b. ordinanza del 12 gennaio 1987[^153] sulle seggiovie;
-- c. ordinanza del 18 febbraio 1988[^154] sulle funivie a va e vieni;
-- d. ordinanza del 17 giugno 1991[^155] sulle funivie.
+- a. ordinanza dell’11 aprile 1986[^153] sulle teleferiche a movimento continuo;
+- b. ordinanza del 12 gennaio 1987[^154] sulle seggiovie;
+- c. ordinanza del 18 febbraio 1988[^155] sulle funivie a va e vieni;
+- d. ordinanza del 17 giugno 1991[^156] sulle funivie.
 
 <sup>2</sup> Per gli impianti titolari di un’autorizzazione cantonale rimangono applicabili le direttive cantonali.
 
-###### Art. 74[^156] Disposizioni transitorie concernenti la modifica dell’11 ottobre 2017
+###### Art. 74[^157] Disposizioni transitorie concernenti la modifica dell’11 ottobre 2017
 
 <sup>1</sup> Fino al 20 aprile 2018 le domande di approvazione dei piani, debitamente documentate, possono essere presentate conformemente alle disposizioni applicabili fino all’entrata in vigore della modifica dell’11 ottobre 2017. Nel quadro della procedura di approvazione dei piani e di rilascio dell’autorizzazione d’esercizio, esse saranno valutate conformemente al diritto previgente.
 
-<sup>2</sup> Gli attestati di conformità di componenti di sicurezza rilasciati fino al 20 aprile 2018 secondo la direttiva 2000/9/CE[^157] restano validi.
+<sup>2</sup> Gli attestati di conformità di componenti di sicurezza rilasciati fino al 20 aprile 2018 secondo la direttiva 2000/9/CE[^158] restano validi.
 
 <sup>3</sup> Su domanda, le autorizzazioni d’esercizio rilasciate o rinnovate per una durata inferiore a quella della concessione vengono rinnovate a tempo indeterminato. Restano salve le misure di cui all’articolo 60.
 
@@ -1257,40 +1263,41 @@ Per ottenere l’autorizzazione d’esercizio, l’impresa di trasporto a fune p
 [^118]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
 [^119]: RS 742.161
 [^120]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^121]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^122]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^123]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^124]: RS 742.101
-[^125]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^126]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^121]: Introdotto dall’all. n. 13 dell’O del 23 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 529).
+[^122]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^123]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
+[^124]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^125]: RS 742.101
+[^126]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
 [^127]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^128]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^129]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^130]: Nuovo testo giusta il n. I 7 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^131]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^128]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^129]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
+[^130]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^131]: Nuovo testo giusta il n. I 7 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
 [^132]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^133]: RS 930.11
-[^134]: RS 742.102
-[^135]: RS 946.512
-[^136]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^137]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^138]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^139]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
-[^140]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^141]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
-[^142]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^133]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^134]: RS 930.11
+[^135]: RS 742.102
+[^136]: RS 946.512
+[^137]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^138]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
+[^139]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^140]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
+[^141]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^142]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3167).
 [^143]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^144]: [RU 1986 632, 1991 1476 art. 34 n. 4, 1994 1233 art. 145, 1997 1008 all. n. 6, 1999 754 all. n. 5, 2000 2103 all. II 3 2538 2777, 2005 4957]
-[^145]: [RU 1978 1806, 1987 1052 art. 52 lett. e,1989 342, 1996 146 I 7, 1997 2779 II 50, 1999 704 II 25 754 all n. 4]
-[^146]: [RU 1972 596, 1974 1973, 1991 370 all. n. 5, 1999 704 II 27]
-[^147]: [RU 1961 958, 1972 2489]
-[^148]: [RU 1957 153, 2002 3933]
-[^149]: Le mod. possono essere consultate alla RU 2007 39.
-[^150]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^144]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^145]: [RU 1986 632; 1991 1476 art. 34 n. 4; 1994 1233 art. 145; 1997 1008 all. n. 6; 1999 754 all. n. 5; 2000 2103 all. II 3, 2538, 2777; 2005 4957]
+[^146]: [RU 1978 1806; 1987 1052 art. 52 lett. e;1989 342; 1996 146 I 7; 1997 2779 II 50; 1999 704 II 25, 754 all n. 4]
+[^147]: [RU 1972 596, 1974 1973, 1991 370 all. n. 5, 1999 704 II 27]
+[^148]: [RU 1961 958, 1972 2489]
+[^149]: [RU 1957 153, 2002 3933]
+[^150]: Le mod. possono essere consultate alla RU 2007 39.
 [^151]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^152]: RS 743.121.1
-[^153]: RS 743.121.2
-[^154]: RS 743.121.3
-[^155]: RS 743.121.6
-[^156]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
-[^157]: Direttiva 2000/9/CE del Parlamento europeo e del Consiglio, del 20 marzo 2000, relativa agli impianti a fune adibiti al trasporto di persone; GU L 106 del 3.5.2000, pag. 21.
+[^152]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^153]: RS 743.121.1
+[^154]: RS 743.121.2
+[^155]: RS 743.121.3
+[^156]: RS 743.121.6
+[^157]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5831).
+[^158]: Direttiva 2000/9/CE del Parlamento europeo e del Consiglio, del 20 marzo 2000, relativa agli impianti a fune adibiti al trasporto di persone; GU L 106 del 3.5.2000, pag. 21.
