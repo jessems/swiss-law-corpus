@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.3"
 title: "Gesetz über die interkantonalen Verträge"
 lang: "de"
-version: "2016-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.3/versions/4990/show_as_json"
+version: "2024-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.3/versions/8181/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6214"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die interkantonalen Verträge
 
 (VertragsG)
 
-vom 11.09.2009 (Fassung in Kraft getreten am 01.12.2016)
+vom 11.09.2009 (Fassung in Kraft getreten am 01.01.2024)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -79,7 +79,7 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat genehmigt den Beitritt zu Verträgen von untergeordneter Bedeutung, nämlich zu solchen über Gegenstände, für die er laut kantonalem Recht zuständig wäre, oder zu solchen, die der Ausführung von Verträgen dienen, die vom Grossen Rat genehmigt wurden.
 
-<sup>2</sup> Der Staatsrat kann seine Zuständigkeiten gemäss Artikel 66 des Gesetzes vom 16. Oktober 2001 über die Organisation des Staatsrats und der Verwaltung delegieren.
+<sup>2</sup> Der Staatsrat kann seine Zuständigkeiten gemäss Artikel 66 des Gesetzes vom 16. Oktober 2001 über die Organisation des Staatsrats und der Verwaltung[^1] delegieren.
 
 # 3 Verfahren
 
@@ -105,7 +105,7 @@ beschliesst:
 
 <sup>2</sup> Die auswärtige Kommission wird regelmässig informiert. Die Information erfolgt in der Regel mündlich an einer ihrer Sitzungen; mehrere Verhandlungen werden zu einem Traktandum zusammengenommen.
 
-<sup>3</sup> Das Recht der Präsidentin oder des Präsidenten des Grossen Rates, die Unterlagen einzusehen (Art. 98 Abs. 2 KV), und die Information im jährlichen Tätigkeitsbericht des Staatsrats (Art. 17) bleiben vorbehalten.
+<sup>3</sup> Das Recht der Präsidentin oder des Präsidenten des Grossen Rates, die Unterlagen einzusehen (Art. 98 Abs. 2 KV[^2]), und die Information im jährlichen Tätigkeitsbericht des Staatsrats (Art. 17) bleiben vorbehalten.
 
 ###### Art. 11 Mitwirkung des Grossen Rates – Stellungnahme der auswärtigen Kommission
 
@@ -131,7 +131,7 @@ beschliesst:
 
 <sup>4</sup> Bei einem Erlass zur Genehmigung des Beitritts können die politischen Rechte gemäss den einschlägigen Bestimmungen ausgeübt werden.
 
-<sup>5</sup> Der Erlass zur Genehmigung des Beitritts, dem der Text des Vertrags beigefügt wird, oder der Erlass zur Kündigung wird gemäss der Gesetzgebung über die Veröffentlichung der Erlasse veröffentlicht.
+<sup>5</sup> Der Erlass zur Genehmigung des Beitritts und der Text des Vertrags oder der Erlass zur Kündigung werden gemäss der Gesetzgebung über die Veröffentlichung der Erlasse veröffentlicht.
 
 ###### Art. 14 Ratifikation
 
@@ -201,10 +201,15 @@ beschliesst:
 |---|---|---|---|---|
 | 11.09.2009 | Erlass | Grunderlass | 01.01.2010 | 2009_099 |
 | 04.10.2016 | Art. 15 | geändert | 01.12.2016 | 2016_122 |
+| 10.10.2023 | Art. 13 Abs. 5 | geändert | 01.01.2024 | 2023_083 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.09.2009 | 01.01.2010 | 2009_099 |
+| Art. 13 Abs. 5 | geändert | 10.10.2023 | 01.01.2024 | 2023_083 |
 | Art. 15 | geändert | 04.10.2016 | 01.12.2016 | 2016_122 |
+
+[^1]: SGF 122.0.1
+[^2]: SGF 10.1
