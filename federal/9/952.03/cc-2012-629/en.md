@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinance of 1 June 2012 on the Capital Adequacy and Risk Diversification of Banks and Securities Firms (Capital Adequacy Ordinance, CAO)"
 short: "CAO"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2012-629-20230101-en-xml-1.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2012-629-20240101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Capital Adequacy and Risk Diversification <br>of Banks and 
 
 (Capital Adequacy Ordinance, CAO)
 
-of 1 June 2012 (Status as of 1 January 2023)
+of 1 June 2012 (Status as of 1 January 2024)
 
 The Swiss Federal Council,
 
@@ -1976,7 +1976,7 @@ The requirement under Article 132 paragraph 2 letter b shall amount to:
 
 <sup>1</sup> Up to 31 December 2021, banks in categories 4 and 5 under Annex 3 of the BankO[^127] may also use the market valuation method in accordance with Article 57 in the version of 1 July 2016[^128] to convert derivatives into their credit equivalents within the scope of Titles 3 and 4.
 
-<sup>1bis</sup> The deadline in accordance with paragraph shall be extended to 31 December 2023.[^129]
+<sup>1bis</sup> The deadline in accordance with paragraph shall be extended to 31 December 2024.[^129]
 
 <sup>2</sup> This also applies to banks in category 3 under Annex 3 of the BankO which do not have significant derivatives exposures. FINMA shall issue technical implementing provisions.
 
@@ -2112,8 +2112,6 @@ Annex 3
 | 6.1 | Liquid assets, excluding exposures under Annex 2 No. 6.2 | 0% |
 | 6.2 | Credit equivalents from initial and variation margin obligations | 100% |
 | 6.3 | Other exposures (incl. accruals and deferrals) | 100% |
-
-<br>
 
 Annex 4
 
@@ -2362,7 +2360,7 @@ For every additional CHF 215 billion of total exposure, the requirement increase
 [^126]: Inserted by No I of the O of 27 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4623).
 [^127]: SR 952.02
 [^128]: AS 2012 5441
-[^129]: Inserted by No I 6 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 400).
+[^129]: Inserted by No I 6 of the O of 18 June 2021 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology (AS 2021 400). Amended by No I of the O of 29 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 725).
 [^130]: [AS 2006 4307, 2008 5363 Annex No 8, 2009 6101, 2010 5429, 2012 3539]
 [^131]: Approved by the FA on 18 Sept. 2012 (BBl 2012 8395).
 [^132]: SR 952.02
