@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/497"
 title: "Ordonnance du 16 août 2017 sur la surveillance des activités de renseignement (OSRens)"
 short: "OSRens"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-497-20211201-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-497-20240101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la surveillance des activités de renseignement
 
 (OSRens)
 
-du 16 août 2017 (Etat le 1<sup>er</sup> décembre 2021)
+du 16 août 2017 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -98,12 +98,12 @@ L’AS-Rens remet chaque année, par l’intermédiaire du Département fédéra
 
 L’OCI peut notamment procéder aux vérifications suivantes dans l’exercice de son mandat de contrôle:
 
-- a. contrôler la légalité des mandats d’exploration radio que le SRC et le SRA confient au Centre des opérations électroniques (COE);
+- a.[^4] contrôler la légalité des mandats d’exploration radio que le SRC et le SRA confient au service Actions dans le cyberespace et dans l’espace électromagnétique (ACEM);
 - b. consulter les demandes concernant l’exploration du réseau câblé, les décisions d’approbation et de validation et les mandats d’exploration du réseau câblé;
-- c. consulter les documents du COE relatifs à la planification, au développement et à l’utilité des mandats d’exploration radio et d’exploration du réseau câblé;
+- c.[^5] consulter les documents de l’ACEM relatifs à la planification, au développement et à l’utilité des mandats d’exploration radio et d’exploration du réseau câblé;
 - d. analyser ponctuellement les résultats obtenus par l’exploration radio et l’exploration du réseau câblé;
-- e. analyser les procédures, les données et les systèmes du COE; il peut les faire documenter séparément selon ses directives;
-- f. interroger, oralement ou par écrit, des collaborateurs du SRC, du SRA et du COE.
+- e.[^6] analyser les procédures, les données et les systèmes de l’ACEM qui, selon ses directives, peuvent être documentés séparément;
+- f.[^7] interroger, oralement ou par écrit, des collaborateurs du SRC, du SRA et de l’ACEM.
 
 <sup>2</sup> Il vérifie, en général annuellement, les mandats d’exploration radio. Il contrôle l’exécution des mandats d’exploration du réseau câblé dans les six mois qui suivent le début de l’exploration. Si la réalisation d’un mandat d’exploration du réseau câblé dure plus de six mois, l’OCI en contrôle l’exécution au moins une fois par année.
 
@@ -161,7 +161,7 @@ La modification d’autres actes est réglée en annexe.
 
 ###### Art. 16 Disposition transitoire
 
-Les membres de l’OCI nommés conformément aux dispositions de l’ordonnance du 17 octobre 2012 sur la guerre électronique et l’exploration radio[^4] restent en fonction jusqu’à la fin de la durée ordinaire de leur mandat.
+Les membres de l’OCI nommés conformément aux dispositions de l’ordonnance du 17 octobre 2012 sur la guerre électronique et l’exploration radio[^8] restent en fonction jusqu’à la fin de la durée ordinaire de leur mandat.
 
 ###### Art. 17 Entrée en vigueur
 
@@ -175,10 +175,14 @@ Annexe
 
 Les ordonnances ci-après sont modifiées comme suit:
 
-…[^5]
+…[^9]
 
 [^1]: RS 121
 [^2]: RS 510.10
 [^3]: Abrogé par le ch. II 1 de l’O du 27 oct. 2021, avec effet au 1er déc. 2021 (RO 2021 670).
-[^4]: RS 510.292
-[^5]: Les mod. peuvent être consultées au RO 2017 4231.
+[^4]: Nouvelle teneur selon le ch. II 2 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^5]: Nouvelle teneur selon le ch. II 2 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^6]: Nouvelle teneur selon le ch. II 2 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^7]: Nouvelle teneur selon le ch. II 2 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^8]: RS 510.292
+[^9]: Les mod. peuvent être consultées au RO 2017 4231.
