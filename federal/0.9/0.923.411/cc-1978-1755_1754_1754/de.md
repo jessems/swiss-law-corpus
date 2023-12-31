@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1755_1754_1754"
 title: "Vertrag vom 2. November 1977 zwischen der Schweizerischen Eidgenossenschaft und dem Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (Unterseefischereiordnung) (mit Anlagen und Prot.)"
 short: "UFiO"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1755_1754_1754/20180101/de/xml/fedlex-data-admin-ch-eli-cc-1978-1755_1754_1754-20180101-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1755_1754_1754/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1978-1755_1754_1754-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -24,7 +24,7 @@ Abgeschlossen am 2. November 1977
 
 In Kraft getreten am 1. Januar 1979
 
-(Stand am 1. Januar 2018)
+(Stand am 1. Januar 2024)
 
 Die Schweizerische Eidgenossenschaft <br>und <br>das Land Baden‑Württemberg,
 
@@ -162,7 +162,9 @@ Siebenter Abschnitt: Übergangs‑ und Schlussbestimmungen
 
 <sup>(1)</sup> Im Gebiet der allgemeinen Fischerei ist zur Ausübung der Fischerei nur berechtigt, wer im Besitze einer gültigen Fischerkarte (§§ 6, 8 bis 11) ist.
 
-<sup>(2)</sup> Keiner Fischerkarte bedarf,
+<sup>(2)</sup>
+
+Keiner Fischerkarte bedarf:
 
 - 1. wer in Anwesenheit des Inhabers einer Fischerkarte diesem beim Fischen hilft;
 - 2.[^9] wer vom schweizerischen Ufer aus die Fischerei mit einer Angelrute mit festem Zapfen (Schwimmer) und einfachem Haken ausübt.
@@ -222,18 +224,22 @@ Dem Inhaber eines privaten Fischereirechts, der nicht Einwohner einer der in Abs
 
 <sup>(1)</sup> Die Fischerkarte wird nur demjenigen erteilt, der einen vom Land Baden‑Württemberg ausgestellten oder anerkannten deutschen Fischereischein oder eine vom Kanton Thurgau ausgestellte oder anerkannte kantonale Fischereibewilligung besitzt.
 
-<sup>(2)</sup> Die Fischerkarte kann verweigert werden jedem, der innerhalb der letzten fünf Jahre
+<sup>(2)</sup>
+
+Die Fischerkarte kann verweigert werden jedem, der innerhalb der letzten fünf Jahre:
 
 - 1. wegen vorsätzlicher Zerstörung oder Beschädigung von Wasserbauten, Fischereieinrichtungen, Fischfangvorrichtungen oder Fischereifahrzeugen,
 - 2. wegen Diebstahls von Fanggeräten oder Fischereifahrzeugen,
-- 3. wegen schwerer vorsätzlicher Verstösse gegen die Bestimmungen zum Schutze der Gewässer oder
-- 4. wegen schwerer vorsätzlicher Zuwiderhandlungen gegen diesen Vertrag oder andere fischereipolizeiliche Vorschriften
+- 3. wegen schwerer vorsätzlicher Verstösse gegen die Bestimmungen zum Schutze der Gewässer, oder
+- 4. wegen schwerer vorsätzlicher Zuwiderhandlungen gegen diesen Vertrag oder andere fischereipolizeiliche Vorschriften;
 
 bestraft oder mit einer Geldbusse belegt worden ist.
 
-<sup>(3)</sup> Die Fischerkarte kann für ungültig erklärt und eingezogen werden, wenn
+<sup>(3)</sup>
 
-- 1. nachträglich bekannt wird, dass bei ihrer Erteilung Verweigerungsgründe vorgelegen haben oder
+Die Fischerkarte kann für ungültig erklärt und eingezogen werden, wenn:
+
+- 1. nachträglich bekannt wird, dass bei ihrer Erteilung Verweigerungsgründe vorgelegen haben, oder
 - 2. nachträglich Tatsachen eintreten, die ihre Verweigerung gerechtfertigt hätten.
 
 <sup>(4)</sup> Die Erteilung, der Entzug und der Verlust von Fischerkarten sind in ein Verzeichnis einzutragen. Über die Eintragung wird das Landratsamt Konstanz unterrichtet.
@@ -242,16 +248,20 @@ bestraft oder mit einer Geldbusse belegt worden ist.
 
 ###### § 8 Berufsfischerkarte
 
-<sup>(1)</sup> Die Berufsfischerkarte für die selbständige Ausübung der Fischerei (Berufsfischerkarte A) wird demjenigen erteilt, der
+<sup>(1)</sup>
+
+Die Berufsfischerkarte für die selbständige Ausübung der Fischerei (Berufsfischerkarte A) wird demjenigen erteilt, der:
 
 - 1. glaubhaft macht, dass er in dem für die Berufsfischerei am Untersee herkömmlichen Umfang die Fischerei berufsmässig ausüben will,
 - 2.[^11] nach mindestens zweijähriger Lehrzeit eine Abschlussprüfung im Fachgebiet Fischerei bestanden hat,
 - 3.[^12] nicht über ein Berufsfischerpatent an einem anderen Gewässer verfügt,
 - 4.[^13] eine mindestens einjährige Erfahrung im Bereich der Fluss‑ und Seenfischerei nachweist.
 
-<sup>(2)</sup> Die Berufsfischerkarte für die unselbständige Ausübung der Fischerei (Berufsfischerkarte B) wird demjenigen erteilt, der
+<sup>(2)</sup>
 
-- 1.[^14] die Voraussetzungen nach Absatz 1 Nr. 2 und 3 erfüllt und
+Die Berufsfischerkarte für die unselbständige Ausübung der Fischerei (Berufsfischerkarte B) wird demjenigen erteilt, der:
+
+- 1.[^14] die Voraussetzungen nach Absatz 1 Nr. 2 und 3 erfüllt, und
 - 2. in einem Betrieb beschäftigt ist, dessen Inhaber die Berufsfischerkarte A besitzt.
 
 <sup>(3)</sup> Die Berufsfischerkarte wird für höchstens drei aufeinanderfolgende Kalenderjahre erteilt. Vor der erstmaligen Erteilung ist die Fischereikommission (§ 33) anzuhören.
@@ -264,9 +274,11 @@ bestraft oder mit einer Geldbusse belegt worden ist.
 
 ###### § 9 Fischer-Gehilfenkarte
 
-<sup>(1)</sup> Die Fischer‑Gehilfenkarte wird mit Zustimmung eines Inhabers der Berufsfischerkarte A demjenigen erteilt, der
+<sup>(1)</sup>
 
-- 1. im Betrieb dieses Berufsfischers unter dessen Verantwortung und Aufsicht die Fischerei ausüben soll und
+Die Fischer‑Gehilfenkarte wird mit Zustimmung eines Inhabers der Berufsfischerkarte A demjenigen erteilt, der:
+
+- 1. im Betrieb dieses Berufsfischers unter dessen Verantwortung und Aufsicht die Fischerei ausüben soll, und
 - 2. eine mindestens einjährige Seenfischereierfahrung nachweisen kann.
 
 <sup>(2)</sup> Die Fischer‑Gehilfenkarte wird jeweils für die Dauer eines Kalenderjahres erteilt.
@@ -291,7 +303,9 @@ bestraft oder mit einer Geldbusse belegt worden ist.
 
 ###### § 12 Zuständigkeiten für die Erteilung und den Entzug der Fischerkarte
 
-<sup>(1)</sup> Zuständig für die Erteilung sowie – unbeschadet gerichtlicher Zuständigkeit – für den Entzug der Fischerkarte sind bei Personen, die ihren Wohnsitz oder gewöhnlichen Aufenthalt
+<sup>(1)</sup>
+
+Zuständig für die Erteilung sowie – unbeschadet gerichtlicher Zuständigkeit – für den Entzug der Fischerkarte sind bei Personen, die ihren Wohnsitz oder gewöhnlichen Aufenthalt:
 
 - 1. im Geltungsbereich des Grundgesetzes für die Bundesrepublik Deutschland haben, das Landratsamt Konstanz,
 - 2. im Hoheitsgebiet der Schweizerischen Eidgenossenschaft haben, die Bezirksämter Kreuzlingen und Steckborn.
@@ -344,9 +358,9 @@ Für niedere Netze gelten die nachstehenden Masse:
 
 In einem Fischereibetrieb dürfen gleichzeitig verwendet werden:
 
-- 1. höchstens sechs niedere Netze mit einer Maschenweite von 32 bis 34 mm;
+- 1.[^27] vom 18. Dezember bis 25. April höchstens sechs niedere Netze mit einer Maschenweite von 32 bis 34 mm und vom 15. Mai bis 31. Oktober höchstens acht niedere Netze mit einer Maschenweite von 32 bis 34 mm; und
 - 2. höchstens sechs niedere Netze mit einer Mindestmaschenweite von 50 mm; und
-- 3. ein niederes Spiegelnetz mit einer Mindestmaschenweite des Innennetzes von 32 mm.[^27]
+- 3. ein niederes Spiegelnetz mit einer Mindestmaschenweite des Innennetzes von 32 mm.[^28]
 
 <sup>(3)</sup>
 
@@ -356,9 +370,9 @@ Für die Verwendung niederer Netze gelten folgende Einschränkungen:
 - 2. Vom 1. November bis zur Freigabe des Laichfischfangs auf Felchen muss die Mindestmaschenweite 60 mm betragen.
 - 3. Während der Barschschonzeit dürfen nur niedere Netze mit einer Mindestmaschenweite von 50 mm verwendet werden.
 
-<sup>(4)</sup> …[^28]
+<sup>(4)</sup> …[^29]
 
-###### § 15b[^29] Fischerei mit Netzen: Hohe Netze
+###### § 15b[^30] Fischerei mit Netzen: Hohe Netze
 
 <sup>(1)</sup>
 
@@ -369,73 +383,75 @@ Für hohe Netze gelten die nachstehenden Masse:
 - 3. Netzhöhe: höchstens 5 m,
 - 4. Fadenstärke: mindestens 0,12 mm.
 
-<sup>(2)</sup> In einem Fischereibetrieb dürfen gleichzeitig höchstens sechs hohe Netze verwendet werden. Während der Felchenschonzeit beträgt die Mindestmaschenweite 60 mm.[^30]
+<sup>(2)</sup> In einem Fischereibetrieb dürfen gleichzeitig höchstens sechs hohe Netze verwendet werden. Während der Felchenschonzeit beträgt die Mindestmaschenweite 60 mm.[^31]
 
 <sup>(3)</sup> Während der Hechtschonzeit ist zur Haldenkante ein Mindestabstand von 100 m einzuhalten; Netze mit mehr als 44 mm Maschenweite dürfen in dieser Zeit nur als Bodennetze gesetzt werden.
 
-<sup>(4)</sup> Ausserhalb der Hechtschonzeit dürfen zusätzlich zu den in Absatz 2 genannten Netzen bis zu vier hohe Netze mit 60 mm Mindestmaschenweite gesetzt werden, vom 15. Mai bis zum 30. September …[^31].
+<sup>(4)</sup> Ausserhalb der Hechtschonzeit dürfen zusätzlich zu den in Absatz 2 genannten Netzen bis zu vier hohe Netze mit 60 mm Mindestmaschenweite gesetzt werden, vom 15. Mai bis zum 30. September …[^32].
 
-###### § 15c[^32] Setzen und Heben von Netzen
+###### § 15c[^33] Setzen und Heben von Netzen
 
 <sup>(1)</sup> Von Sonnenuntergang bis zwei Stunden vor Sonnenaufgang ist das Setzen und von Sonnenuntergang bis Sonnenaufgang das Heben von Netzen untersagt.
 
-<sup>(2)</sup> Netze dürfen vom 30. April bis 31. Oktober über eine Nacht und vom 31. Oktober bis zum 30. April über zwei Nächte gesetzt bleiben (Überabendsatz). Netze dürfen während der Sommerzeit ab 17.00 Uhr gesetzt werden. Von Beginn der Winterzeit bis 18. Dezember dürfen Netze ab 15.00 Uhr gesetzt werden. Vom 19. Dezember bis zum Beginn der Sommerzeit dürfen Netze den ganzen Tag über gesetzt werden, sofern in Satz 8 nichts abweichendes bestimmt ist. Netze müssen vom Beginn der Sommerzeit bis 18. Dezember bis 10.00 Uhr gehoben sein. Vom 19. Dezember bis zum Beginn der Sommerzeit dürfen Netze den ganzen Tag über gehoben werden, sofern in Satz 8 nichts abweichendes bestimmt ist. Am 18. Dezember müssen die Netze bis 10.00 Uhr gehoben sein und dürfen ab 15.00 Uhr gesetzt werden. Ab 10. Januar bis zum Beginn der Sommerzeit müssen Netze mittwochs bis 10.00 Uhr gehoben sein und dürfen ab 15.00 Uhr wieder gesetzt werden.[^33]
+<sup>(2)</sup> Netze dürfen vom 30. April bis 31. Oktober über eine Nacht und vom 31. Oktober bis zum 30. April über zwei Nächte gesetzt bleiben (Überabendsatz). Netze dürfen während der Sommerzeit ab 17.00 Uhr gesetzt werden. Von Beginn der Winterzeit bis 18. Dezember dürfen Netze ab 15.00 Uhr gesetzt werden. Vom 19. Dezember bis zum Beginn der Sommerzeit dürfen Netze den ganzen Tag über gesetzt werden, sofern in Satz 8 nichts abweichendes bestimmt ist. Netze müssen vom Beginn der Sommerzeit bis 18. Dezember bis 10.00 Uhr gehoben sein. Vom 19. Dezember bis zum Beginn der Sommerzeit dürfen Netze den ganzen Tag über gehoben werden, sofern in Satz 8 nichts abweichendes bestimmt ist. Am 18. Dezember müssen die Netze bis 10.00 Uhr gehoben sein und dürfen ab 15.00 Uhr gesetzt werden. Ab 10. Januar bis zum Beginn der Sommerzeit müssen Netze mittwochs bis 10.00 Uhr gehoben sein und dürfen ab 15.00 Uhr wieder gesetzt werden.[^34]
 
-<sup>(3)</sup> Werden Netze über die erste Tageshälfte ausgelegt (Übermorgensatz), dürfen nur niedere Netze verwendet werden. Die Netze müssen bis spätestens 11.00 Uhr gehoben sein. Netze, die über diesen Zeitpunkt hinaus stehen, gelten als Treibsatz. …[^34]
+<sup>(3)</sup> Werden Netze über die erste Tageshälfte ausgelegt (Übermorgensatz), dürfen nur niedere Netze verwendet werden. Die Netze müssen bis spätestens 11.00 Uhr gehoben sein. Netze, die über diesen Zeitpunkt hinaus stehen, gelten als Treibsatz. …[^35]
 
-<sup>(4)</sup> Im Überabendsatz und im Übermorgensatz müssen die Netze im rechten Winkel zur Haldenkante gesetzt werden; ausgenommen hievon sind
+<sup>(4)</sup>
+
+Im Überabendsatz und im Übermorgensatz müssen die Netze im rechten Winkel zur Haldenkante gesetzt werden; ausgenommen hievon sind:
 
 - 1. die Fischerei östlich der Linie Fehrenhorn‑Ermatingen Landesteg,
 - 2. der Treibsatz,
 - 3. der Ufer‑zu‑Ufer‑Satz,
 - 4. auf der Weisse Netze mit einer Mindestmaschenweite von 60 mm.
 
-<sup>(5)</sup> Zum Treiben auf Fische dürfen hohe Netze mit 60 mm Mindestmaschenweite, niedere Netze und ein niederes Spiegelnetz verwendet werden (Treibsatz).[^35] Mit dem Treiben darf frühestens ab Sonnenaufgang begonnen werden. Es dürfen höchstens vier Netze verwendet werden. Die Netze dürfen nicht länger als vier Stunden stehen und müssen während der Sommerzeit spätestens 16.00 Uhr und ausserhalb der Sommerzeit spätestens 14.00 Uhr gehoben sein.
+<sup>(5)</sup> Zum Treiben auf Fische dürfen hohe Netze mit 60 mm Mindestmaschenweite, niedere Netze und ein niederes Spiegelnetz verwendet werden (Treibsatz).[^36] Mit dem Treiben darf frühestens ab Sonnenaufgang begonnen werden. Es dürfen höchstens vier Netze verwendet werden. Die Netze dürfen nicht länger als vier Stunden stehen und müssen während der Sommerzeit spätestens 16.00 Uhr und ausserhalb der Sommerzeit spätestens 14.00 Uhr gehoben sein.
 
 <sup>(6)</sup> Werden Netze so ausgelegt, dass sie von derselben Uferseite ausgehen und dorthin wieder zurückkehren (Ufer-zu-Ufer-Satz), dürfen hierfür nur höchstens sechs niedere Netze verwendet werden. Die Netze müssen nach dem Ausfischen, spätestens jedoch bis Sonnenuntergang, gehoben sein. Innerhalb des Ufer-zu-Ufer-Satzes ist die Zahl der verwendeten Netze nicht beschränkt. Zum Ausfischen der umschlossenen Fische darf zusätzlich ein Zugnetz mit höchstens 100 m Länge und einer Mindestmaschenweite von 34 mm (Wättle) verwendet werden. Das Wättle darf nicht mit Maschinenantrieb gezogen werden.
 
 ###### § 16 Fischerei mit Reusen
 
-<sup>(1)</sup> Die Reusen dürfen ein Leitfach von höchstens 20 m Länge und höchstens 1 m Höhe sowie Flügel mit einer Länge von je höchstens 10 m und einer Höhe von je höchstens 1 m besitzen.[^36] Die Bügelweite darf 1 m nicht überschreiten; die Maschenweite muss mindestens 34 mm betragen. Bei Aalreusen darf die Maschenweite oder die Weite entsprechender Öffnungen bei Kunststoffreusen nicht mehr als 20 mm betragen.
+<sup>(1)</sup> Die Reusen dürfen ein Leitfach von höchstens 20 m Länge und höchstens 1 m Höhe sowie Flügel mit einer Länge von je höchstens 10 m und einer Höhe von je höchstens 1 m besitzen.[^37] Die Bügelweite darf 1 m nicht überschreiten; die Maschenweite muss mindestens 34 mm betragen. Bei Aalreusen darf die Maschenweite oder die Weite entsprechender Öffnungen bei Kunststoffreusen nicht mehr als 20 mm betragen.
 
-<sup>(2)</sup> Die Reusen müssen so aufgestellt werden, dass der Reuseneingang unter Wasser steht.[^37] Zu fremden Reusen ist ein Abstand von 20 m einzuhalten. Auf demselben Fangplatz darf der Abstand zu eigenen Reusen 20 m nicht überschreiten. Ausgelegte Reusen sind fischereigerecht zu warten.
+<sup>(2)</sup> Die Reusen müssen so aufgestellt werden, dass der Reuseneingang unter Wasser steht.[^38] Zu fremden Reusen ist ein Abstand von 20 m einzuhalten. Auf demselben Fangplatz darf der Abstand zu eigenen Reusen 20 m nicht überschreiten. Ausgelegte Reusen sind fischereigerecht zu warten.
 
 <sup>(3)</sup> In einem Fischereibetrieb dürfen nicht mehr als zwölf Reusen im Sinne von Absatz 1 Satz 1 und zehn Aalreusen gleichzeitig ausgelegt werden.
 
-<sup>(4)</sup> Die Aalreusen dürfen in der Zeit vom 1. April, 10.00 Uhr bis 31. Oktober[^38] ausgelegt werden. Fällt der 1. April auf einen Sonntag, beginnt die Frist mit dem darauffolgenden Werktag.
+<sup>(4)</sup> Die Aalreusen dürfen in der Zeit vom 1. April, 10.00 Uhr bis 31. Oktober[^39] ausgelegt werden. Fällt der 1. April auf einen Sonntag, beginnt die Frist mit dem darauffolgenden Werktag.
 
-<sup>(5)</sup> Zwischen Sonnenuntergang und Sonnenaufgang ist das Setzen und Heben von Reusen untersagt.[^39]
+<sup>(5)</sup> Zwischen Sonnenuntergang und Sonnenaufgang ist das Setzen und Heben von Reusen untersagt.[^40]
 
-###### § 17 Fischerei mit der Reihenangel[^40]
+###### § 17 Fischerei mit der Reihenangel[^41]
 
-<sup>(1)</sup> In der Zeit vom 1. Oktober bis 30. April dürfen Reihenangeln nur in einer Wassertiefe von mindestens 1 m ausgelegt werden.[^41]
+<sup>(1)</sup> In der Zeit vom 1. Oktober bis 30. April dürfen Reihenangeln nur in einer Wassertiefe von mindestens 1 m ausgelegt werden.[^42]
 
 <sup>(2)</sup> Bei gehäuften Fängen untermassiger Aale kann das Landratsamt Konstanz nach Anhören der Fischereiaufseher, die Mitglied der Fischereikommission sind, die Verwendung von Würmern als Köder an bestimmten Stellen vorübergehend untersagen.
 
-<sup>(3)</sup> § 16 Absatz 5 gilt entsprechend.[^42]
+<sup>(3)</sup> § 16 Absatz 5 gilt entsprechend.[^43]
 
 ###### § 18 Fischerei mit der Angel
 
 <sup>(1)</sup> Das Angelgerät darf höchstens drei Angelhaken haben, die beim Fang mit natürlichen oder künstlichen Ködern versehen sein müssen. Die Verwendung des Kosacks, des Zockers, des Pilkers und der Juckschnur sowie das Reissen (Schlenzen) sind untersagt.
 
-<sup>(2)</sup> Die Fischerei mit dem Angelgerät darf nur in der Zeit von Sonnenaufgang bis Sonnenuntergang ausgeübt werden. In der Zeit vom 16. Mai[^43] bis 31. Oktober ist der Aalfang täglich bis 24.00 Uhr gestattet, nach Sonnenuntergang jedoch nur vom Ufer aus.[^44] Nach Sonnenuntergang dürfen die Fangplätze nur über Land aufgesucht werden.
+<sup>(2)</sup> Die Fischerei mit dem Angelgerät darf nur in der Zeit von Sonnenaufgang bis Sonnenuntergang ausgeübt werden. In der Zeit vom 16. Mai[^44] bis 31. Oktober ist der Aalfang täglich bis 24.00 Uhr gestattet, nach Sonnenuntergang jedoch nur vom Ufer aus.[^45] Nach Sonnenuntergang dürfen die Fangplätze nur über Land aufgesucht werden.
 
 <sup>(3)</sup> Ein Fischer darf höchstens zwei Angelgeräte gleichzeitig auslegen. Die Angel muss ständig beaufsichtigt sein. Das Fischen mit freitreibender Angel ist nicht gestattet. Verfängt sich ein Angelhaken in einem fremden Netz oder einer Reuse, darf die Angel nicht eingezogen werden. Die Angelschnur muss vielmehr entsprechend der Wassertiefe abgeschnitten werden. Wird die Schnur mit Namen und Anschrift des Fischers versehen, ist der Inhaber des Netzes oder der Reuse verpflichtet, den Angelhaken unverzüglich nach der Bergung zurückzugeben.
 
 <sup>(4)</sup> Von Netzen und den Wehrpfählen eines Reises muss beim Fischen mit der Wurfrute ein Abstand von mindestens 50 m eingehalten werden.
 
-###### § 19 Köderfischfang
+###### § 19[^46] Köderfischfang
 
-<sup>(1)</sup> Der Fang von Weissfischen als Köderfische für den eigenen Bedarf ist
+<sup>(1)</sup>
 
-- 1. den Berufsfischern mit Stellnetzen bis zu 15 m Länge, 1,5 m Höhe und einer Maschenweite unter 34 mm,
-- 2.[^45] den Sportfischern mit einem ständig beaufsichtigten Stellnetz bis zu 10 m Länge, 1 m Höhe und einer Maschenweite bis zu 14 mm
+Der Fang von Weissfischen als Köderfische gemäss den Vorgaben des § 24 Absatz 1 Satz 2 und des § 25 Absatz 8 ist für den eigenen Bedarf unter folgenden Voraussetzungen gestattet:
 
-gestattet. Anstelle der Stellnetze kann ein Hamen bis zu einer Seitenlänge von 1 m verwendet werden.
+- 1. den Berufs- und Sportfischern ganzjährig unter Verwendung von Hamen bis zu einer Seitenlänge von 1 m;
+- 2. den Berufs- und Sportfischern ganzjährig unter Verwendung von Köderflaschen, die mit dem Namen des Auslegers versehen sein müssen;
+- 3. den Berufsfischern in der Zeit vom 1. November bis 31. März unter Verwendung von Köderfischnetzen bis zu 15 m Länge, 1,5 m Höhe und einer Maschenweite unter 34 mm; und
+- 4. den Sportfischern in der Zeit vom 1. November bis 31. März unter Verwendung von einem ständig beaufsichtigten Köderfischnetz bis zu 10 m Länge, 1 m Höhe und einer Maschenweite bis zu 14 mm.
 
-<sup>(2)</sup> Neben den Geräten des Absatzes 1 können gleichzeitig Köderflaschen verwendet werden, die mit dem Namen des Auslegers versehen sein müssen.
-
-<sup>(3)</sup> § 16 Absatz 5 gilt entsprechend.[^46]
+<sup>(2)</sup> § 16 Absatz 5 gilt entsprechend.
 
 ###### § 20 Gemeinsamer Fischfang
 
@@ -495,11 +511,11 @@ Nachtzeit ist die Zeit zwischen Sonnenuntergang und Sonnenaufgang.[^49]
 
 ###### § 24 Verbotene Fanggeräte und Fangmethoden
 
-<sup>(1)</sup> Der Fischfang mit explodierenden, betäubenden und giftigen Mitteln, mit Schlingen, Drahtreusen, Schusswaffen, Harpunen und sonst verletzenden Geräten (mit Ausnahme der Angelhaken) sowie durch Schlagen auf das Eis ist verboten. Lebende Köderfische dürfen nur am Maul angesteckt werden.
+<sup>(1)</sup> Der Fischfang mit explodierenden, betäubenden und giftigen Mitteln, mit Schlingen, Drahtreusen, Schusswaffen, Harpunen und sonst verletzenden Geräten (mit Ausnahme der Angelhaken) sowie durch Schlagen auf das Eis ist verboten. Die Verwendung lebender Köderfische ist verboten.[^53]
 
 <sup>(2)</sup> Die Verwendung des elektrischen Stromes für fischereiliche Zwecke bedarf einer Bewilligung der zuständigen Behörde des betreffenden Vertragsstaates.
 
-###### § 25 Schonzeiten, Mindestmasse und sonstige Einschränkungen[^53]
+###### § 25 Schonzeiten, Mindestmasse und sonstige Einschränkungen[^54]
 
 <sup>(1)</sup> Für die nachgenannten Fisch- und Krebsarten gelten folgende Schonzeiten und Mindestmasse:
 
@@ -508,12 +524,12 @@ Nachtzeit ist die Zeit zwischen Sonnenuntergang und Sonnenaufgang.[^49]
 | Aal | keine | 50 cm |
 | Äsche | 1. Februar–30. April | 30 cm |
 | Barsch | 25. April–15. Mai | – |
-| [tab]Felchen[tab](einschl. Gangfische) | 15. Oktober–18. Dezember | 30 cm |
+| [tab]Felchen[tab](einschl. Gangfische) | 15. Oktober–18. Dezember | <br> – [^55] |
 | Forellen | 1. Oktober–31. Dezember | 35 cm |
 | Hecht | 1.–30. April | 40 cm |
 | Zander | keine | 35 cm |
 | Edelkrebs | 1. Oktober–31. Juli | 12 cm |
-| Steinkrebs | ganzjährig | – [^54] |
+| Steinkrebs | ganzjährig | – .[^56] |
 
 <sup>(2)</sup> Die Schonzeiten beginnen und enden jeweils um 12.00 Uhr der angegebenen Tage. Als Mindestmass gilt der Abstand von der Kopfspitze bis zum Ende der natürlich ausgebreiteten Schwanzflosse.
 
@@ -521,47 +537,64 @@ Nachtzeit ist die Zeit zwischen Sonnenuntergang und Sonnenaufgang.[^49]
 
 <sup>(4)</sup> Die Mindestmasse müssen auf jedem Boot, von dem aus der Fischfang erfolgt, dauerhaft angebracht sein oder durch sonstige Hilfsmittel einwandfrei festgestellt werden können.
 
-<sup>(5)</sup> Die Tagesfangzahl für Sportfischer ist beim Felchen auf 10 Stück und beim Barsch auf 50 Stück begrenzt. Es dürfen nicht mehr als 10 Stück Felchen und 50 Stück Barsche je Sportfischer im Boot mitgeführt werden.[^55] Mit der Angel gefangene Barsche sind anzulanden.[^56] [^57]
+<sup>(5)</sup> Es gelten folgende Fangbeschränkungen:
+
+|  | Pro Tag | Pro Monat | Pro Jahr |
+|---|---|---|---|
+| Sportfischer | 10 Stück Felchen | 50 Stück Felchen |  |
+| Monatskarte | 5 Stück Hecht | 15 Stück Hecht |  |
+|  | 50 Stück Barsch |  |  |
+| Sportfischer | 10 Stück Felchen |  | 200 Stück Felchen |
+| Jahreskarte | 5 Stück Hecht |  | 70 Stück Hecht |
+|  | 50 Stück Barsch |  |  |
+
+Es dürfen nicht mehr als zehn Stück Felchen, fünf Stück Hechte und 50 Stück Barsche je Sportfischer im Boot mitgeführt werden. Mit der Angel gefangene Felchen und Barsche sind anzulanden.[^57]
 
 <sup>(6)</sup> Im Bereich Seerhein und Untersee zwischen der Alten Konstanzer Rheinbrücke und der Linie Ermatingen-Stad - Bruckgraben (Reichenau) sowie im Rheinsee südwestlich der Linie Landestelle Hemmenhofen und Landestelle Steckborn bis zur Landesgrenze über den Rhein zwischen Öhningen-Stiegen und Stein am Rhein ist die Fischerei auf Äschen verboten.[^58]
 
 <sup>(7)</sup> Vom 1. April bis 30. Juni ist der Fang von Felchen mit der Angel innerhalb eines Bezirks verboten, der im Osten durch die Grenze des Gebiets der allgemeinen Fischerei gemäss § 5 Absatz 1 Nummer 1 und im Westen durch die Verbindungslinie zwischen dem Pumpenhaus auf der Insel Reichenau westlich des Fehrenhorns (Gebäude mit Ankerverbotstafel) und dem Pumpenhaus Ermatingen in der Ermatinger Bucht begrenzt ist.[^59]
 
+<sup>(8)</sup> Unbeschadet des § 26 Absatz 5 dürfen nur Rotauge, Rotfeder, Brachse, Hasel, Laube (Ukelei) und Alet (Döbel) als Köderfische verwendet werden.[^60]
+
 ###### § 26 Bewirtschaftung
 
-<sup>(1)</sup> Die Vertragsstaaten verpflichten sich,
+<sup>(1)</sup>
+
+Die Vertragsstaaten verpflichten sich:
 
 - 1. zur Sicherstellung des notwendigen künstlichen Fischeinsatzes im Geltungsbereich dieses Vertrages Brut‑ und Aufzuchtanlagen zu betreiben oder betreiben zu lassen, und
 - 2. nach Massgabe des innerstaatlichen Rechts besondere Massnahmen zum Schutze und zur Förderung (Schonmassnahmen) zu treffen, soweit dies zur Erhaltung des Fischbestandes erforderlich ist. Soweit dadurch die Fischereiausübung im Gebiet der allgemeinen Fischerei beschränkt wird, bedürfen die Massnahmen der Zustimmung des anderen Vertragsstaates.
 
-<sup>(2)</sup> Zur Sicherstellung einer geordneten fischereilichen Bewirtschaftung vereinbaren die Bevollmächtigten für den Zeitraum von ein bis fünf Jahren einen gemeinsamen Bewirtschaftungsplan über
+<sup>(2)</sup>
+
+Zur Sicherstellung einer geordneten fischereilichen Bewirtschaftung vereinbaren die Bevollmächtigten für den Zeitraum von ein bis fünf Jahren einen gemeinsamen Bewirtschaftungsplan über:
 
 - 1. Art und Umfang des künstlichen Fischeinsatzes durch die Vertragsstaaten und Dritte, die sich freiwillig am künstlichen Fischeinsatz beteiligen,
 - 2. Umfang des zulässigen Fischfangs aufgrund der einzelnen privaten Fischereirechte und der Fischerkarten,
 - 3. Höchstzahl der für das einzelne Fischereirecht und ein einzelnes Reis zulässigen Ermächtigungen im Sinne von § 4 Absatz 1,
-- 4.[^60] Massnahmen gegen das Überhandnehmen bestimmter Fischarten.
+- 4.[^61] Massnahmen gegen das Überhandnehmen bestimmter Fischarten.
 
 Die Inhaber der privaten Fischereirechte und die Fischereikommission sind vorher anzuhören.
 
 <sup>(3)</sup> Die Vereinbarungen nach Absatz 2 bedürfen zur Inkraftsetzung der gegenseitigen schriftlichen Bestätigung durch die zuständigen Stellen der Vertragsstaaten.
 
-<sup>(4)</sup> Der künstliche Fischeinsatz darf nur mit Einwilligung eines von den Vertragsstaaten bestellten Fischereiaufsehers vorgenommen werden. Zur Vermeidung der Verschleppung von übertragbaren Fischkrankheiten und zur Erhaltung der genetischen Identität des Fischbestands dürfen nur solche Fische eingesetzt werden, die aus Fortpflanzungsmaterial aus dem Bodensee erbrütet worden sind sofern die Bevollmächtigten nicht etwas anderes vereinbaren. Der Einsatz nicht einheimischer Fisch‑ und Krebsarten darf nur im Einvernehmen beider Vertragsstaaten vorgenommen werden; dies gilt auch für Fische heimischer Arten, die durch biotechnische oder gentechnische Eingriffe in ihrem Erbgut verändert wurden.[^61]
+<sup>(4)</sup> Der künstliche Fischeinsatz darf nur mit Einwilligung eines von den Vertragsstaaten bestellten Fischereiaufsehers vorgenommen werden. Zur Vermeidung der Verschleppung von übertragbaren Fischkrankheiten und zur Erhaltung der genetischen Identität des Fischbestands dürfen nur solche Fische eingesetzt werden, die aus Fortpflanzungsmaterial aus dem Bodensee erbrütet worden sind sofern die Bevollmächtigten nicht etwas anderes vereinbaren. Der Einsatz nicht einheimischer Fisch‑ und Krebsarten darf nur im Einvernehmen beider Vertragsstaaten vorgenommen werden; dies gilt auch für Fische heimischer Arten, die durch biotechnische oder gentechnische Eingriffe in ihrem Erbgut verändert wurden.[^62]
 
-<sup>(5)</sup> Als Köderfische dürfen nur im Bodensee gefangene Weissfische verwendet werden.[^62]
+<sup>(5)</sup> Als Köderfische dürfen nur im Bodensee gefangene Weissfische verwendet werden.[^63]
 
-###### § 27 Laichfischfang, Fang von Fischnährtieren und Sonderfänge[^63]
+###### § 27 Laichfischfang, Fang von Fischnährtieren und Sonderfänge[^64]
 
-<sup>(1)</sup> Die Berufsfischer sind berechtigt, mit besonderer Bewilligung der in § 12 Absatz 1 genannten Behörden während der Schonzeit Fische zur Gewinnung von Laich und Milch für Zwecke der künstlichen Fischzucht zu fangen. Die Bewilligung kann unter Bedingungen erteilt oder mit Auflagen verbunden, ausserdem können darin Abweichungen von den Vorschriften der §§ 15 bis 15c festgelegt werden.[^64]
+<sup>(1)</sup> Die Berufsfischer sind berechtigt, mit besonderer Bewilligung der in § 12 Absatz 1 genannten Behörden während der Schonzeit Fische zur Gewinnung von Laich und Milch für Zwecke der künstlichen Fischzucht zu fangen. Die Bewilligung kann unter Bedingungen erteilt oder mit Auflagen verbunden, ausserdem können darin Abweichungen von den Vorschriften der §§ 15 bis 15c festgelegt werden.[^65]
 
 <sup>(2)</sup> Die Berufsfischer sind verpflichtet, die gefangenen Laichfische den Fischbrutanstalten für den künstlichen Fischeinsatz im Bereich dieses Vertrages lebend anzubieten oder nach Weisung der Fischereiaufseher zu verwenden. Sofern der Bedarf an Fortpflanzungsmaterial für den Bereich dieses Vertrages gedeckt ist, können die Fischereiaufseher zulassen, dass Fortpflanzungsmaterial für den künstlichen Fischeinsatz in anderen Gewässern verwendet wird.
 
 <sup>(3)</sup> Die Bewilligung zum Laichfischfang kann verweigert oder widerrufen werden, wenn der Berufsfischer beim Laichfischfang wiederholt oder in schwerer Weise gegen diesen Vertrag oder gegen die mit der Bewilligung verbundenen Bedingungen oder Auflagen verstossen hat.
 
-<sup>(4)</sup> Die in § 12 Absatz 1 genannten Behörden können den Berufsfischern Bewilligungen für Sonderfänge erteilen, insbesondere für Hegemassnahmen nach § 14 Absatz 1 Satz 2. Absatz 1 Satz 2 und Absatz 3 sind sinngemäss anzuwenden.[^65]
+<sup>(4)</sup> Die in § 12 Absatz 1 genannten Behörden können den Berufsfischern Bewilligungen für Sonderfänge erteilen, insbesondere für Hegemassnahmen nach § 14 Absatz 1 Satz 2. Absatz 1 Satz 2 und Absatz 3 sind sinngemäss anzuwenden.[^66]
 
-(5)[^66] Das Recht zum Fang von Fischnährtieren im gesamten Geltungsbereich dieses Vertrages steht ausschliesslich den beiden Vertragsstaaten zu.
+(5)[^67] Das Recht zum Fang von Fischnährtieren im gesamten Geltungsbereich dieses Vertrages steht ausschliesslich den beiden Vertragsstaaten zu.
 
-(6)[^67] Die Fischereiaufseher sind berechtigt, zum Schutz bestimmter Fischarten oder zur Regelung des Laichfischfangs Laichplätze auszustecken und zu bezeichnen.
+(6)[^68] Die Fischereiaufseher sind berechtigt, zum Schutz bestimmter Fischarten oder zur Regelung des Laichfischfangs Laichplätze auszustecken und zu bezeichnen.
 
 ###### § 28 Fischereiabgabe
 
@@ -577,33 +610,35 @@ Die Vertragsstaaten verpflichten sich, von den Inhabern der Fischerkarten einsch
 
 <sup>(4)</sup> Die Fischereiaufseher versehen ihren Dienst nach von den Bevollmächtigten zu genehmigenden allgemeinen Vorschriften sowie nach Weisungen des Landratsamtes Konstanz (Fachaufsicht). Sie sind berechtigt, die Aufsicht auch im Hoheitsgebiet des anderen Vertragsstaates auszuüben. Sie unterstehen der Dienstaufsicht und Disziplinargewalt der zuständigen Behörde des Vertragsstaates, der sie bestellt hat.
 
-<sup>(5)</sup> Die beim Fischfang, auf oder an Gewässern mit Fanggeräten angetroffenen Personen haben den Fischereiaufsehern auf Verlangen jederzeit
+<sup>(5)</sup>
+
+Die beim Fischfang, auf oder an Gewässern mit Fanggeräten angetroffenen Personen haben den Fischereiaufsehern auf Verlangen jederzeit:
 
 - 1. die Personalien anzugeben,
 - 2. die Fischerkarte und beim Fischfang im Bereich von Privatrechten den vom Vertragsstaat jeweils verlangten Nachweis der Berechtigung durch den Inhaber des Fischereirechts auszuhändigen,
-- 3.[^68] die beim Fischfang gebrauchten Fanggeräte und Hilfsmittel, die Fische und Fanggeräte in Fischereifahrzeugen sowie die Fischbehälter vorzuzeigen.
+- 3.[^69] die beim Fischfang gebrauchten Fanggeräte und Hilfsmittel, die Fische und Fanggeräte in Fischereifahrzeugen sowie die Fischbehälter vorzuzeigen.
 
 Die Führer von Wasserfahrzeugen haben auf Anruf sofort ihre Fahrzeuge anzuhalten und auf Verlangen den Fischereiaufseher an Bord zu holen. Die Weiterfahrt ist erst zulässig, wenn der Fischereiaufseher dies gestattet.
 
 <sup>(6)</sup> Der Fischereiaufseher hat bei dienstlichem Einschreiten auf Verlangen seinen Dienstausweis vorzuzeigen, es sei denn, dass ihm dies aus Sicherheitsgründen nicht zugemutet werden kann. Der Fischereiaufseher ist befugt, Personen, die unberechtigt fischen, die auf oder an Gewässern, in denen sie nicht zur Ausübung der Fischerei berechtigt sind, mit Fanggeräten angetroffen werden, oder die eine sonstige Zuwiderhandlung gegen fischereiliche Vorschriften begehen, die gefangenen Fische und die Fanggeräte abzunehmen. Soweit der Fischereiaufseher im anderen Vertragsstaat tätig wird, hat er unverzüglich die abgenommenen Fische und Fanggeräte den dort zuständigen Stellen zu übergeben. Die Vertragsstaaten teilen sich gegenseitig die zuständigen Stellen mit.
 
-###### § 30[^69] Überprüfung und Kennzeichnung der Fanggeräte
+###### § 30[^70] Überprüfung und Kennzeichnung der Fanggeräte
 
-<sup>(1)</sup> Netze und Reusen dürren nur verwendet werden, wenn sie den Vorschriften entsprechen und vorn zuständigen Fischereiaufseher plombiert worden sind. Der Erwerber eines bereits plombierten Fanggerätes darf dieses nur verwenden, wenn es vom zuständigen Fischereiaufseher neu plombiert worden ist. Wird ein plombiertes Fanggerät entwendet, ist der Verlust unverzüglich dem zuständigen Fischereiaufseher anzuzeigen.[^70] Nach der Plombierung dürfen die Netze und Reusen keinerlei Behandlung unterzogen werden, durch welche die bei den einzelnen Fanggeräten vorgeschriebenen Höchst‑ oder Mindestmasse über‑ oder unterschritten werden. Ergibt eine spätere Nachprüfung, dass ein Netz oder eine Reuse nicht mehr den Vorschriften entspricht, sind die Plomben zu entfernen. Vor dem Anschlagen können Netze nach der Prüfung der Maschenweite, Höhe und Fadenstärke vom staatlichen Fischereiaufseher vorplombiert werden.
+<sup>(1)</sup> Netze und Reusen dürren nur verwendet werden, wenn sie den Vorschriften entsprechen und vorn zuständigen Fischereiaufseher plombiert worden sind. Der Erwerber eines bereits plombierten Fanggerätes darf dieses nur verwenden, wenn es vom zuständigen Fischereiaufseher neu plombiert worden ist. Wird ein plombiertes Fanggerät entwendet, ist der Verlust unverzüglich dem zuständigen Fischereiaufseher anzuzeigen.[^71] Nach der Plombierung dürfen die Netze und Reusen keinerlei Behandlung unterzogen werden, durch welche die bei den einzelnen Fanggeräten vorgeschriebenen Höchst‑ oder Mindestmasse über‑ oder unterschritten werden. Ergibt eine spätere Nachprüfung, dass ein Netz oder eine Reuse nicht mehr den Vorschriften entspricht, sind die Plomben zu entfernen. Vor dem Anschlagen können Netze nach der Prüfung der Maschenweite, Höhe und Fadenstärke vom staatlichen Fischereiaufseher vorplombiert werden.
 
 <sup>(2)</sup> Die Maschenweite der Netze ist in nassem Zustand zu ermitteln, indem die Fäden von jeweils 10 seitlich nebeneinander liegenden Maschenreihen über eine Höhe von 5 Maschen zusammengefasst und mit einem Gewicht von 1 kg belastet werden. Die Mindestmaschenweite ist eingehalten, wenn der Durchschnitt der gemessenen Maschenschenkel das Mass der Mindestmaschenweite ergibt oder übersteigt. In nassem Zustand ist ein Netz, wenn es unmittelbar vor der Messung während mindestens 12 Stunden gewässert wurde.
 
 <sup>(3)</sup> Netze, Reusen und Reihenangeln müssen mit der Anschrift oder den Anfangsbuchstaben des Namens des Besitzers oder mit einer sonstigen, nicht verwechselbaren, der Fischereiaufsicht angezeigten Kennzeichnung versehen sein. Bei Netzen und Reihenangeln ist die Kennzeichnung an den Bauchen anzubringen.
 
-<sup>(4)</sup> Die Lage der Netze, Reusen und Reihenangeln ist ausreichend zu kennzeichnen. Netze, die vollständig oder teilweise weniger als 2 m Wassersäule über der Oberleine aufweisen, sind am Anfang und Ende des Netzes mit Bojen und dazwischen mit mindestens drei weissen Bauchen so zu kennzeichnen, dass der Netzverlauf gut erkennbar ist. Die Bojen müssen ein Volumen von mindestens 5 Litern aufweisen. Die Bojenfarbe muss verkehrsorange nach der Farbsammlung des Deutschen Instituts für Gütesicherung und Kennzeichnung e. V. (RAL 2009) oder eine ähnliche orange Farbe sein. Sofern die Wassersäule über der Oberleine weniger als 2 m beträgt, darf die Schnurlänge an den Bojen oder Bauchen maximal 5 m betragen. Anstelle der Bojen können Stangen mit orangefarbener Flagge verwendet werden. Die Pflicht zur Kennzeichnung von Netzen nach Satz 2 oder 6 gilt nicht in Naturschutzgebieten, in denen das Baden verboten ist, und für maximal vier Netze, die vom Berufsfischer ständig beaufsichtigt werden. Die schifffahrtsrechtlichen Bestimmungen bleiben unberührt.[^71]
+<sup>(4)</sup> Die Lage der Netze, Reusen und Reihenangeln ist ausreichend zu kennzeichnen. Netze, die vollständig oder teilweise weniger als 2 m Wassersäule über der Oberleine aufweisen, sind am Anfang und Ende des Netzes mit Bojen und dazwischen mit mindestens drei weissen Bauchen so zu kennzeichnen, dass der Netzverlauf gut erkennbar ist. Die Bojen müssen ein Volumen von mindestens 5 Litern aufweisen. Die Bojenfarbe muss verkehrsorange nach der Farbsammlung des Deutschen Instituts für Gütesicherung und Kennzeichnung e. V. (RAL 2009) oder eine ähnliche orange Farbe sein. Sofern die Wassersäule über der Oberleine weniger als 2 m beträgt, darf die Schnurlänge an den Bojen oder Bauchen maximal 5 m betragen. Anstelle der Bojen können Stangen mit orangefarbener Flagge verwendet werden. Die Pflicht zur Kennzeichnung von Netzen nach Satz 2 oder 6 gilt nicht in Naturschutzgebieten, in denen das Baden verboten ist, und für maximal vier Netze, die vom Berufsfischer ständig beaufsichtigt werden. Die schifffahrtsrechtlichen Bestimmungen bleiben unberührt.[^72]
 
 <sup>(5)</sup> Ausgelegte oder mitgeführte Netze und Reusen, die nicht nach Absatz 1 plombiert sind, sind von den Fischereiaufsehern zu beschlagnahmen. Ausgelegte Netze, Reusen und Reihenangeln, die nicht nach Absatz 3 gekennzeichnet sind, können von den Fischereiaufsehern beschlagnahmt werden. Beschlagnahmte Geräte sind der nach § 35 für die Verfolgung von Zuwiderhandlungen gegen diesen Vertrag zuständigen Behörde zu übergeben.
 
-<sup>(6)</sup> Ausgelegte Netze, Reusen oder Reihenangeln die nicht auffindbar sind, sind unverzüglich mit geeigneten Mitteln zu suchen. Wenn die Suche erfolglos bleibt, hat der Besitzer des Fanggerätes den Verlust umgehend dem zuständigen Fischereiaufseher zu melden.[^72]
+<sup>(6)</sup> Ausgelegte Netze, Reusen oder Reihenangeln die nicht auffindbar sind, sind unverzüglich mit geeigneten Mitteln zu suchen. Wenn die Suche erfolglos bleibt, hat der Besitzer des Fanggerätes den Verlust umgehend dem zuständigen Fischereiaufseher zu melden.[^73]
 
 ###### § 31 Mitführen von Fanggeräten und sonstigen Fangmitteln
 
-Niemand darf Fanggeräte oder sonstige Fangmittel in, auf oder an den Gewässern im Geltungsbereich dieses Vertrages, in denen er zum Fischfang nicht berechtigt ist, fangfertig mitführen. Das Mitführen unerlaubter Fanggeräte und sonstiger Fangmittel ist untersagt. Berufsfischer dürfen nur so viele Netze und Reusen mit sich führen, wie gleichzeitig verwendet werden dürfen.[^73]
+Niemand darf Fanggeräte oder sonstige Fangmittel in, auf oder an den Gewässern im Geltungsbereich dieses Vertrages, in denen er zum Fischfang nicht berechtigt ist, fangfertig mitführen. Das Mitführen unerlaubter Fanggeräte und sonstiger Fangmittel ist untersagt. Berufsfischer dürfen nur so viele Netze und Reusen mit sich führen, wie gleichzeitig verwendet werden dürfen.[^74]
 
 # Fünfter Abschnitt Bevollmächtigte, Fischereikommission
 
@@ -611,7 +646,9 @@ Niemand darf Fanggeräte oder sonstige Fangmittel in, auf oder an den Gewässern
 
 <sup>(1)</sup> Jeder Vertragsstaat bestellt einen Bevollmächtigten.
 
-<sup>(2)</sup> Die Bevollmächtigten haben neben den ihnen durch diesen Vertrag sonst zugewiesenen Aufgaben insbesondere
+<sup>(2)</sup>
+
+Die Bevollmächtigten haben neben den ihnen durch diesen Vertrag sonst zugewiesenen Aufgaben insbesondere:
 
 - 1. die für die Fischerei im Geltungsbereich dieses Vertrages bedeutsamen Fragen zu beraten und darüber Informationen auszutauschen,
 - 2. die für die Förderung der Fischerei erforderlichen Massnahmen vorzuschlagen und sich die getroffenen Massnahmen mitzuteilen,
@@ -621,7 +658,9 @@ Niemand darf Fanggeräte oder sonstige Fangmittel in, auf oder an den Gewässern
 
 <sup>(1)</sup> Zur Beratung der Bevollmächtigten und des Landratsamtes Konstanz in fischereifachlichen Fragen wird beim Landratsamt Konstanz eine Fischereikommission gebildet. Die Fischereikommission soll vor grundsätzlichen und allgemein bedeutsamen Entscheidungen gehört werden.
 
-<sup>(2)</sup> Die Fischereikommission besteht aus
+<sup>(2)</sup>
+
+Die Fischereikommission besteht aus:
 
 - 1. dem Landrat des Landkreises Konstanz oder dessen ständigem allgemeinen Stellvertreter als Vorsitzenden,
 - 2. den Bezirksstatthaltern von Kreuzlingen und Steckborn oder deren Stellvertretern,
@@ -635,7 +674,7 @@ Die Fischereikommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder 
 
 <sup>(4)</sup> Die Sportfischer werden von den rechtsfähigen Sportfischervereinen, die ihren Sitz in einer Gemeinde gemäss § 6 Absatz 2 Nr. 1 bzw. § 6 Absatz 2 Nr. 2 haben, für die Dauer von fünf Jahren benannt. Die Wiederbenennung ist zulässig. Die Sportfischer müssen Inhaber einer Sportfischer‑Jahreskarte sein. Sie scheiden mit Ablauf des Kalenderjahres, in dem die Voraussetzung des Satzes 3 entfallen ist, aus der Kommission aus.
 
-<sup>(5)</sup> Für jeden Berufs‑ und Sportfischer wird in gleicher Weise ein Ersatzmitglied bestellt, das bei Ausscheiden oder dauernder Verhinderung des Mitglieds für den Rest der Mitgliedszeit an dessen Stelle tritt. Bei gelegentlicher Verhinderung des Mitglieds tritt das Ersatzmitglied als Stellvertreter ein.[^74]
+<sup>(5)</sup> Für jeden Berufs‑ und Sportfischer wird in gleicher Weise ein Ersatzmitglied bestellt, das bei Ausscheiden oder dauernder Verhinderung des Mitglieds für den Rest der Mitgliedszeit an dessen Stelle tritt. Bei gelegentlicher Verhinderung des Mitglieds tritt das Ersatzmitglied als Stellvertreter ein.[^75]
 
 <sup>(6)</sup> Die Fischereikommission wird vom Vorsitzenden einberufen. Sie ist einzuberufen, wenn einer der Bevollmächtigten oder die Mehrheit der Mitglieder dies beantragt.
 
@@ -647,8 +686,8 @@ Die Fischereikommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder 
 
 Die Vertragsstaaten verpflichten sich, Vorschriften zu erlassen, nach denen vorsätzliche oder fahrlässige Zuwiderhandlungen gegen folgende Vorschriften des Vertrages oder gegen die gestützt darauf erlassenen Anordnungen mindestens mit Geldbusse oder Geldstrafe geahndet werden können:
 
-- 1.[^75] Berechtigung und Ausübung der Fischerei (§ 3 Abs. 1, § 4 Abs. 2, § 10 Abs. 1, § 11 Abs. 1 Satz 1, §§ 14 bis 19, § 20 Abs. 1 Satz 2, § 21 Abs. 3 Satz 5, Abs. 4 Satz 1 und Abs. 5 Satz 2, § 23 Abs. 2 und 3, § 30 Abs. 1, 3 und 4, §§ 31 und 38);
-- 2.[^76] Schutz der Fischbestände und künstlicher Fischeinsatz (§§ 24, 25, 26 Abs. 2 Nr. 2 bis 4, Abs. 4 und 5, § 27 Abs. 1, Abs. 2 Satz 1, Abs. 4 und 5);
+- 1.[^76] Berechtigung und Ausübung der Fischerei (§ 3 Abs. 1, § 4 Abs. 2, § 10 Abs. 1, § 11 Abs. 1 Satz 1, §§ 14 bis 19, § 20 Abs. 1 Satz 2, § 21 Abs. 3 Satz 5, Abs. 4 Satz 1 und Abs. 5 Satz 2, § 23 Abs. 2 und 3, § 30 Abs. 1, 3 und 4, §§ 31 und 38);
+- 2.[^77] Schutz der Fischbestände und künstlicher Fischeinsatz (§§ 24, 25, 26 Abs. 2 Nr. 2 bis 4, Abs. 4 und 5, § 27 Abs. 1, Abs. 2 Satz 1, Abs. 4 und 5);
 - 3. Melden von Fängen und Erteilen von Auskünften (§ 6 Abs. 5, § 21 Abs. 6 Satz 2, § 29 Abs. 5);
 - 4. Mitführen und Aushändigen von Ausweisen (§ 6 Abs. 4).
 
@@ -668,9 +707,9 @@ Die Vertragsstaaten verpflichten sich, Vorschriften zu erlassen, nach denen vors
 
 ###### § 36 Verwarnungsgeld (Ordnungsbussen)
 
-<sup>(1)</sup> Bei geringfügigen Verstössen gegen Bestimmungen dieses Vertrages und gegen Vorschriften und Anordnungen aufgrund dieses Vertrages können die zuständigen Behörden und die von den Vertragsstaaten bestellten Fischereiaufseher den Betroffenen verwarnen und ein Verwarnungsgeld (eine Ordnungsbusse) erheben, das (die) mindestens zehn Deutsche Mark/zehn Schweizerfranken und höchstens Fünfundsiebzig Deutsche Mark/fünfundsiebzig Schweizerfranken[^77] beträgt. Sie sollen eine solche Verwarnung erteilen, wenn eine Verwarnung ohne Verwarnungsgeld (Ordnungsbusse) unzureichend ist.
+<sup>(1)</sup> Bei geringfügigen Verstössen gegen Bestimmungen dieses Vertrages und gegen Vorschriften und Anordnungen aufgrund dieses Vertrages können die zuständigen Behörden und die von den Vertragsstaaten bestellten Fischereiaufseher den Betroffenen verwarnen und ein Verwarnungsgeld (eine Ordnungsbusse) erheben, das (die) mindestens zehn Deutsche Mark/zehn Schweizerfranken und höchstens Fünfundsiebzig Deutsche Mark/fünfundsiebzig Schweizerfranken[^78] beträgt. Sie sollen eine solche Verwarnung erteilen, wenn eine Verwarnung ohne Verwarnungsgeld (Ordnungsbusse) unzureichend ist.
 
-<sup>(2)</sup> Die Verwarnung nach Absatz 1 Satz 1 ist nur wirksam, wenn der Betroffene nach Belehrung über sein Weigerungsrecht mit ihr einverstanden ist und das Verwarnungsgeld (die Ordnungsbusse) entsprechend der Anordnung der Behörde oder des Fischereiaufsehers entweder sofort zahlt oder innerhalb einer Frist, die eine Woche betragen soll, bei der hierfür bezeichneten Stelle oder bei der Post zur Überweisung an diese Stelle einzahlt. Eine solche Frist soll bewilligt werden, wenn der Betroffene das Verwarnungsgeld (die Ordnungsbusse) nicht sofort zahlen kann oder wenn es (sie) höher als zwanzig Deutsche Mark / zwanzig Schweizerfranken[^78] ist.
+<sup>(2)</sup> Die Verwarnung nach Absatz 1 Satz 1 ist nur wirksam, wenn der Betroffene nach Belehrung über sein Weigerungsrecht mit ihr einverstanden ist und das Verwarnungsgeld (die Ordnungsbusse) entsprechend der Anordnung der Behörde oder des Fischereiaufsehers entweder sofort zahlt oder innerhalb einer Frist, die eine Woche betragen soll, bei der hierfür bezeichneten Stelle oder bei der Post zur Überweisung an diese Stelle einzahlt. Eine solche Frist soll bewilligt werden, wenn der Betroffene das Verwarnungsgeld (die Ordnungsbusse) nicht sofort zahlen kann oder wenn es (sie) höher als zwanzig Deutsche Mark / zwanzig Schweizerfranken[^79] ist.
 
 <sup>(3)</sup> Über die Verwarnung nach Absatz 1 Satz 1, die Höhe des Verwarnungsgeldes (der Ordnungsbusse) und die Zahlung oder die etwa bestimmte Zahlungsfrist wird eine Bescheinigung erteilt. Kosten (Gebühren und Auslagen) werden nicht erhoben. Die Verwarnung wird nicht in das Strafregister oder ein ähnliches Register eingetragen. Eingenommene Beträge fallen dem Vertragsstaat zu, dessen Behörde oder Fischereiaufseher die Verwarnung erteilt hat.
 
@@ -687,9 +726,9 @@ Soweit es zur Anpassung an die fischereibiologische oder fischereitechnische Ent
 - 1. In den §§ 15 bis 19 hinsichtlich der Beschaffenheit der Fanggeräte und der Zahl, des Zeitraums, des Ortes und der Art ihrer Anwendung;
 - 2. in § 22 hinsichtlich der Zeiten von Sonnenaufgang und Sonnenuntergang im Sinne dieses Vertrages;
 - 3. in § 23 hinsichtlich der Seefeiertage und der an diesen Tagen zugelassenen Tätigkeiten;
-- 4.[^79] in § 24 hinsichtlich der verbotenen Fanggeräte und Fangmethoden;
-- 5.[^80] in § 25 hinsichtlich der Fischarten, Schonzeiten und Mindestmasse sowie der sonstigen Einschränkungen;
-- 6.[^81] in § 30 hinsichtlich der Überprüfung und Kennzeichnung der Fanggeräte.
+- 4.[^80] in § 24 hinsichtlich der verbotenen Fanggeräte und Fangmethoden;
+- 5.[^81] in § 25 hinsichtlich der Fischarten, Schonzeiten und Mindestmasse sowie der sonstigen Einschränkungen;
+- 6.[^82] in § 30 hinsichtlich der Überprüfung und Kennzeichnung der Fanggeräte.
 
 <sup>(2)</sup> Die Bevollmächtigten können unter Beachtung von § 24 neue Fanggeräte, Fangmethoden und sonstige Fangmittel zulassen, soweit dies zur Anpassung an die fischereibiologische oder fischereitechnische Entwicklung erforderlich ist. Sie können dabei hinsichtlich der Beschaffenheit der Fanggeräte und sonstigen Fangmittel, der Zahl, des Zeitraumes, des Ortes und der Art ihrer Anwendung Beschränkungen vereinbaren.
 
@@ -709,25 +748,25 @@ Soweit es zur Anpassung an die fischereibiologische oder fischereitechnische Ent
 
 Die zuständigen Behörden der Vertragsstaaten leisten einander bei der Durchführung dieses Vertrages Amtshilfe. Sie wenden dabei ihr Recht an und können unmittelbar miteinander verkehren. Sie unterrichten sich gegenseitig über Entscheidungen und Verfügungen bei Verstössen gegen Bestimmungen dieses Vertrages.
 
-###### § 40[^82] Meldung der Fänge und Fischeinsätze
+###### § 40[^83] Meldung der Fänge und Fischeinsätze
 
 Die Vertragsstaaten teilen sich gegenseitig die Statistiken über die Fänge sowie die künstlichen Fischeinsätze bis zum 1. Februar des folgenden Kalenderjahres mit.
 
 ###### § 41 Übergangsbestimmungen
 
-<sup>(1)</sup> Den bis zum 31. Dezember 1978 in das Fischerbuch eingetragenen Fischern[^83] ist die Berufsfischerkarte zu erteilen, auch wenn die Voraussetzungen des § 8 Absatz 1 Nr. 2 und Absatz 2 Nr. 1 nicht erfüllt sind. Gleiches gilt für die Ausstellung einer Fischer‑Gehilfenkarte an die im Gehilfenverzeichnis eingetragenen Gehilfen hinsichtlich der Voraussetzungen des § 9 Absatz 1 Nr. 2.
+<sup>(1)</sup> Den bis zum 31. Dezember 1978 in das Fischerbuch eingetragenen Fischern[^84] ist die Berufsfischerkarte zu erteilen, auch wenn die Voraussetzungen des § 8 Absatz 1 Nr. 2 und Absatz 2 Nr. 1 nicht erfüllt sind. Gleiches gilt für die Ausstellung einer Fischer‑Gehilfenkarte an die im Gehilfenverzeichnis eingetragenen Gehilfen hinsichtlich der Voraussetzungen des § 9 Absatz 1 Nr. 2.
 
-<sup>(2)</sup> …[^84]
+<sup>(2)</sup> …[^85]
 
-<sup>(3)</sup> Unplombierte Netze und Reusen dürfen längstens bis zum Ablauf von zwölf Monaten nach Inkrafttreten dieses Vertrages verwendet werden. Dies gilt auch für Netze, die bisher zulässig waren, jedoch nach diesem Vertrag nicht mehr zulässig sind.[^85]
+<sup>(3)</sup> Unplombierte Netze und Reusen dürfen längstens bis zum Ablauf von zwölf Monaten nach Inkrafttreten dieses Vertrages verwendet werden. Dies gilt auch für Netze, die bisher zulässig waren, jedoch nach diesem Vertrag nicht mehr zulässig sind.[^86]
 
-<sup>(4)</sup> Berufsfischern, die während der letzten fünf Jahre vor Inkrafttreten dieses Vertrags sowohl im Obersee als auch im Untersee gefischt haben, kann weiterhin neben einem Berufsfischerpatent für den Obersee eine Berufsfischerkarte für den Untersee erteilt werden.[^86]
+<sup>(4)</sup> Berufsfischern, die während der letzten fünf Jahre vor Inkrafttreten dieses Vertrags sowohl im Obersee als auch im Untersee gefischt haben, kann weiterhin neben einem Berufsfischerpatent für den Obersee eine Berufsfischerkarte für den Untersee erteilt werden.[^87]
 
 ###### § 42 Inkrafttreten
 
 <sup>(1)</sup> Dieser Vertrag tritt am ersten Tag des dritten Kalendermonates in Kraft, nachdem die Vertragsstaaten einander die Erfüllung der verfassungsmässigen Voraussetzungen für das Inkrafttreten mitgeteilt haben.
 
-<sup>(2)</sup> Mit dem Inkrafttreten dieses Vertrages treten die Übereinkunft betreffend die Erlassung einer Fischereiordnung für den Untersee und Rhein vom 3. Juli 1897[^87] sowie alle diese Übereinkunft ändernden und ergänzenden Vereinbarungen, insbesondere die der Jahre 1908, 1911, 1914, 1921 und 1924, ausser Kraft.
+<sup>(2)</sup> Mit dem Inkrafttreten dieses Vertrages treten die Übereinkunft betreffend die Erlassung einer Fischereiordnung für den Untersee und Rhein vom 3. Juli 1897[^88] sowie alle diese Übereinkunft ändernden und ergänzenden Vereinbarungen, insbesondere die der Jahre 1908, 1911, 1914, 1921 und 1924, ausser Kraft.
 
 *Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten diesen Vertrag unterschrieben.
 
@@ -783,7 +822,7 @@ Anlage 2
 
 Zur Ergänzung des Vertrages haben die Vertragsstaaten folgendes vereinbart:
 
-- 1.[^88] Die in der Unterseefischereiordnung enthaltenen Zeitangaben gelten auch bei Anwendung der Sommerzeit; die Vorstellzeit ist nicht zu berücksichtigen.
+- 1.[^89] Die in der Unterseefischereiordnung enthaltenen Zeitangaben gelten auch bei Anwendung der Sommerzeit; die Vorstellzeit ist nicht zu berücksichtigen.
 - 2. Zu § 28: Die Vertragsstaaten sind sich darüber einig, dass als Förderung auch die fischereiwissenschaftliche Forschung zur Beschaffung von Grundlagen und Gewinnung von Erkenntnissen für die Bewirtschaftung des Untersees anzusehen ist.
 - 3. Zu § 29: Das Land Baden‑Württemberg verpflichtet sich, das in Absatz 3 Satz 3 vorbehaltene innerstaatliche Weisungsrecht über das Landratsamt Konstanz nicht im Widerspruch zu den gemeinsamen Weisungen der Bevollmächtigten auszuüben.
 - 4. Zu § 31: Fischer, die ihr Boot im Geltungsbereich dieses Vertrages liegen haben, dürfen nicht zugelassene Fanggeräte oder sonstige Fangmittel fangfertig mitführen, wenn sie damit im Obersee erlaubt den Fischfang ausüben wollen.
@@ -820,65 +859,66 @@ Geschehen auf der Reichenau am 2. November 1977 in zwei Urschriften in deutscher
 [^24]: Satz eingefügt durch Art. 1 Ziff. 1 der Vereinb. vom 24 Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 2000 2352).
 [^25]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
 [^26]: Maschenweite gemäss Art. 1 Ziff. 1 der Vereinb. vom 10. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2007 5215).
-[^27]: Fassung gemäss Art. 1 Ziff. 1 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^28]: Aufgehoben durch Art. 1 Ziff. 3 der Vereinb. vom 10. Okt. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2007 5215).
-[^29]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^30]: Bereinigt gemäss Art. 1 Ziff. 2 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^31]: Satzteil aufgehoben durch Art. 1 Ziff. 2 der Vereinb. vom 24 Nov. 1997, mit Wirkung seit 1. Jan. 1998 (AS 2000 2352).
-[^32]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^33]: Fassung gemäss Art. 1 Ziff. 3 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^34]: Satz aufgehoben durch Art. 1 Ziff. 3 der Vereinb. vom 13. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7777).
-[^35]: Fassung gemäss Art. 1 Ziff. 3 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^36]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^37]: Fassung gemäss Art. 1 Ziff. 2 der Vereinb. vom 22. Juni 1983, in Kraft seit 1. Jan. 1984 (AS 1984 1611).
-[^38]: Worte gemäss Art. 1 Ziff. 3 der Vereinb. vom 22. Juni 1983, in Kraft seit 1. Jan. 1984 (AS 1983 1611).
-[^39]: Eingefügt durch Art. 1 Ziff. 2 der Vereinb. vom 13. Nov. 1986 (AS 1987 487). Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^40]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^27]: Fassung gemäss Art. 1 Ziff. 1 der Vereinb. vom 21. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2024 41).
+[^28]: Fassung gemäss Art. 1 Ziff. 1 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
+[^29]: Aufgehoben durch Art. 1 Ziff. 3 der Vereinb. vom 10. Okt. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2007 5215).
+[^30]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^31]: Bereinigt gemäss Art. 1 Ziff. 2 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
+[^32]: Satzteil aufgehoben durch Art. 1 Ziff. 2 der Vereinb. vom 24 Nov. 1997, mit Wirkung seit 1. Jan. 1998 (AS 2000 2352).
+[^33]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^34]: Fassung gemäss Art. 1 Ziff. 3 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
+[^35]: Satz aufgehoben durch Art. 1 Ziff. 3 der Vereinb. vom 13. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7777).
+[^36]: Fassung gemäss Art. 1 Ziff. 3 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
+[^37]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^38]: Fassung gemäss Art. 1 Ziff. 2 der Vereinb. vom 22. Juni 1983, in Kraft seit 1. Jan. 1984 (AS 1984 1611).
+[^39]: Worte gemäss Art. 1 Ziff. 3 der Vereinb. vom 22. Juni 1983, in Kraft seit 1. Jan. 1984 (AS 1983 1611).
+[^40]: Eingefügt durch Art. 1 Ziff. 2 der Vereinb. vom 13. Nov. 1986 (AS 1987 487). Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
 [^41]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^42]: Eingefügt durch Art. 1 Ziff. 2 der Vereinb. vom 13. Nov. 1986 (AS 1987 487). Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^43]: Fassung der Wörter gemäss Art. 1 Ziff. 3 der Vereinb. vom 24 Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 2000 2352).
-[^44]: Fassung des zweiten Satzes gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^45]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^46]: Eingefügt durch Art. 1 Ziff. 4 der Vereinb. vom 13. Nov. 1986 (AS 1987 487). Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^42]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^43]: Eingefügt durch Art. 1 Ziff. 2 der Vereinb. vom 13. Nov. 1986 (AS 1987 487). Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^44]: Fassung der Wörter gemäss Art. 1 Ziff. 3 der Vereinb. vom 24 Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 2000 2352).
+[^45]: Fassung des zweiten Satzes gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^46]: Fassung gemäss Art. 1 Ziff. 2 der Vereinb. vom 21. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2024 41).
 [^47]: Fassung des zweiten Satzes gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
 [^48]: Fassung des zweiten Satzes gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
 [^49]: Fassung gemäss Art. 1 Ziff. 4 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
 [^50]: Wörter gestrichen durch Art. 1 Ziff. 5 der Vereinb. vom 13. Nov. 1986, mit Wirkung seit 1. Febr. 1987 (AS 1987 487).
 [^51]: Fassung gemäss Art. 1 Ziff. 5 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
 [^52]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^53]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^54]: Fassung gemäss Art. 1 Ziff. 6 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^55]: Satz eingefügt durch Art. 1 Ziff. 5 Buchst. a der Vereinb. vom 24 Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 2000 2352).
-[^56]: Ursprünglich Satz 2. Fassung des dritten Satzes gemäss Art. 1 Ziff. 6 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^57]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^53]: Fassung des zweiten Satzes gemäss Art. 1 Ziff. 3 der Vereinb. vom 21. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2024 41).
+[^54]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^55]: Fassung gemäss Art. 1 Ziff. 4 Bst. a der Vereinb. vom 21. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2024 41).
+[^56]: Fassung gemäss Art. 1 Ziff. 6 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
+[^57]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991 (AS 1992 1718). Fassung gemäss Art. 1 Ziff. 4 Bst. b der Vereinb. vom 21. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2024 41).
 [^58]: Eingefügt durch Art. 1 Ziff. 6 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
 [^59]: Eingefügt durch Art. 1 Ziff. 6 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^60]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^60]: Eingefügt durch Art. 1 Ziff. 4 Bst. c der Vereinb. vom 21. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2024 41).
 [^61]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
 [^62]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
 [^63]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^64]: Fassung des zweiten Satzes gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^65]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^66]: Ursprünglich (4).
-[^67]: Ursprünglich (5).
-[^68]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^64]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^65]: Fassung des zweiten Satzes gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^66]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^67]: Ursprünglich (4).
+[^68]: Ursprünglich (5).
 [^69]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^70]: Satz bereinigt gemäss Art. 1 Ziff. 7 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^71]: Fassung gemäss Art. 1 Ziff. 7 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^72]: Eingefügt durch Art. 1 Ziff. 7 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
-[^73]: Letzter Satz eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^74]: Zweiter Satz eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^75]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^70]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^71]: Satz bereinigt gemäss Art. 1 Ziff. 7 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
+[^72]: Fassung gemäss Art. 1 Ziff. 7 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
+[^73]: Eingefügt durch Art. 1 Ziff. 7 der Vereinb. vom 13. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7777).
+[^74]: Letzter Satz eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^75]: Zweiter Satz eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
 [^76]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^77]: Beträge gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^77]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
 [^78]: Beträge gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^79]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^80]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^79]: Beträge gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^80]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
 [^81]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^82]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^83]: Fassung des ersten Satzteiles gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^84]: Aufgehoben durch Ziff. I des Vertrages vom 19. Nov. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 1718).
-[^85]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^82]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^83]: Fassung gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^84]: Fassung des ersten Satzteiles gemäss Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^85]: Aufgehoben durch Ziff. I des Vertrages vom 19. Nov. 1991, mit Wirkung seit 1. Juli 1992 (AS 1992 1718).
 [^86]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
-[^87]: [BS 14 225]
-[^88]: Fassung gemäss Ziff. I des Protokolls vom 19. Nov. 1991 (AS 1992 1730).
+[^87]: Eingefügt durch Ziff. I des Vertrages vom 19. Nov. 1991, in Kraft seit 1. Juli 1992 (AS 1992 1718).
+[^88]: [BS 14 225]
+[^89]: Fassung gemäss Ziff. I des Protokolls vom 19. Nov. 1991 (AS 1992 1730).
