@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV)"
 short: "EntsV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2003-232-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2003-232-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die in die Schweiz entsandten Arbeitnehmerinnen <br>und Arb
 
 (EntsV)
 
-vom 21. Mai 2003 (Stand am 1. Januar 2023)
+vom 21. Mai 2003 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat
 
@@ -270,6 +270,20 @@ Die tripartite Kommission kann Experten beiziehen. Sie kann zur Abklärung von b
 
 <sup>4</sup> Bei Bedarf kann die tripartite Kommission des Bundes eine temporäre oder permanente Koordinationsgruppe Bund-Kantone schaffen.
 
+###### Art. 13a[^30] Plattform für die elektronische Kommunikation
+
+<sup>1</sup> Das SECO ist auf der Plattform für die elektronische Kommunikation nach Artikel 8*a* des Gesetzes für die Datensicherheit verantwortlich.
+
+<sup>2</sup> Es erteilt den Mitarbeiterinnen und Mitarbeitern der Kontrollorgane nach Artikel 7 Absatz 1 des Gesetzes sowie der von diesen beauftragten Kontrollvereine die erforderlichen individuellen Zugriffsrechte.
+
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter der Kontrollorgane sowie der von diesen beauftragten Kontrollvereine greifen mittels einer Zwei-Faktor-Authentifizierung auf die Plattform für die elektronische Kommunikation zu.
+
+<sup>4</sup> Sie legen die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte und Unterlagen nach Artikel 8 Absätze 1 und 2 des Gesetzes auf der Plattform für die elektronische Kommunikation ab, damit andere Mitarbeiterinnen und Mitarbeiter diese einsehen und herunterladen können.
+
+<sup>5</sup> Die über die Plattform für die elektronische Kommunikation übermittelten Daten sind verschlüsselt und gegen unberechtigte Zugriffe geschützt.
+
+<sup>6</sup> Die Daten nach Artikel 8*a* Absatz 2 des Gesetzes werden während zwölf Monaten auf der Plattform für elektronische Kommunikation aufbewahrt. Anschliessend werden sie automatisch vernichtet.
+
 ## 2. Abschnitt: Finanzierung der tripartiten Kommissionen
 
 ###### Art. 14 Tripartite Kommissionen der Kantone
@@ -290,13 +304,13 @@ Die tripartite Kommission kann Experten beiziehen. Sie kann zur Abklärung von b
 
 <sup>1</sup> Der Bundesrat wählt zu Beginn jeder Legislaturperiode die Mitglieder der tripartiten Kommission des Bundes.
 
-<sup>2</sup> Die tripartite Kommission des Bundes besteht aus 18 Mitgliedern, wovon sechs die Arbeitnehmerverbände vertreten, sechs die Arbeitgeberverbände, drei den Bund und drei die Kantone.[^30]
+<sup>2</sup> Die tripartite Kommission des Bundes besteht aus 18 Mitgliedern, wovon sechs die Arbeitnehmerverbände vertreten, sechs die Arbeitgeberverbände, drei den Bund und drei die Kantone.[^31]
 
-<sup>3</sup> Die Vertretung des Bundes setzt sich zusammen aus einer Person des Staatssekretariates für Migration[^31] und zwei Personen der Direktion für Arbeit des SECO.[^32]
+<sup>3</sup> Die Vertretung des Bundes setzt sich zusammen aus einer Person des Staatssekretariates für Migration[^32] und zwei Personen der Direktion für Arbeit des SECO.[^33]
 
-<sup>4</sup> Die tripartite Kommission des Bundes wird von einem Mitglied der Direktion für Arbeit des SECO geleitet. Die Direktion für Arbeit führt auch das Sekretariat. Im Übrigen konstituiert sich die Kommission selbst. Sie erlässt ein Reglement, das die Details ihrer Organisation und namentlich ihre Kompetenzen sowie diejenigen der Subkommissionen, der Mitglieder und des Präsidiums festhält. Das Reglement muss vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)[^33] genehmigt werden.[^34]
+<sup>4</sup> Die tripartite Kommission des Bundes wird von einem Mitglied der Direktion für Arbeit des SECO geleitet. Die Direktion für Arbeit führt auch das Sekretariat. Im Übrigen konstituiert sich die Kommission selbst. Sie erlässt ein Reglement, das die Details ihrer Organisation und namentlich ihre Kompetenzen sowie diejenigen der Subkommissionen, der Mitglieder und des Präsidiums festhält. Das Reglement muss vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)[^34] genehmigt werden.[^35]
 
-## 4. Abschnitt:[^35] Inspektorinnen und Inspektoren
+## 4. Abschnitt:[^36] Inspektorinnen und Inspektoren
 
 ###### Art. 16a Umfang der Inspektionstätigkeit
 
@@ -307,7 +321,7 @@ Bei der Festlegung des Umfangs der Inspektionstätigkeit nach Artikel 7*a* des G
 - c. die Branchen, die auf dem kantonalen Arbeitsmarkt vertreten sind, und die allfällige Unterstellung dieser Branchen unter einen allgemeinverbindlich erklärten GAV;
 - d. die geografische Verteilung der Unternehmen;
 - e. grenzüberschreitende Beziehungen;
-- f. die mit dem Ziel eines gemeinsamen Vollzuges des Gesetzes bestehende Zusammenarbeit zwischen dem Kanton und den Sozialpartnern sowie Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360*b* Absatz 3 OR[^36];
+- f. die mit dem Ziel eines gemeinsamen Vollzuges des Gesetzes bestehende Zusammenarbeit zwischen dem Kanton und den Sozialpartnern sowie Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360*b* Absatz 3 OR[^37];
 - g. die im Kanton bestehende Zusammenarbeit zwischen verschiedenen Amtsstellen.
 
 ###### Art. 16b Leistungsvereinbarung
@@ -349,9 +363,9 @@ Die Inspektionstätigkeit umfasst folgende Aufgaben:
 
 <sup>2</sup> Absatz 1 ist auch anwendbar, wenn eine Zusammenarbeit zwischen den kantonalen Behörden und den Sozialpartnern festgelegt wurde.
 
-## 5. Abschnitt:[^37] Anzahl Kontrollen
+## 5. Abschnitt:[^38] Anzahl Kontrollen
 
-###### Art. 16e[^38]
+###### Art. 16e[^39]
 
 Die mit dem Vollzug von Gesamtarbeitsverträgen betrauten paritätischen Organe und die mit der Inspektionstätigkeit nach Artikel 7*a* des Gesetzes beauftragten tripartiten Kommissionen müssen insgesamt 35 000 Kontrollen pro Jahr durchführen. Die Anzahl der zu entschädigenden Kontrollen wird in den Leistungsvereinbarungen nach Artikel 9 Absatz 3 dieser Verordnung und Artikel 7*a* Absatz 3 des Gesetzes festgelegt.
 
@@ -361,9 +375,9 @@ Die mit dem Vollzug von Gesamtarbeitsverträgen betrauten paritätischen Organe 
 
 <sup>1</sup> Die zuständige Bundesbehörde nach den Artikeln 9 Absatz 3 und 14 des Gesetzes ist die Direktion für Arbeit des SECO.
 
-<sup>2</sup> Die zuständige Bundesbehörde zur Behandlung von Streitfällen, die sich aus dem Vollzug durch die tripartite Kommission im Sinne von Artikel 360*b* Absatz 5 des OR[^39] ergeben, ist das WBF.[^40]
+<sup>2</sup> Die zuständige Bundesbehörde zur Behandlung von Streitfällen, die sich aus dem Vollzug durch die tripartite Kommission im Sinne von Artikel 360*b* Absatz 5 des OR[^40] ergeben, ist das WBF.[^41]
 
-###### Art. 17a[^41] Liste der sanktionierten Arbeitgeber
+###### Art. 17a[^42] Liste der sanktionierten Arbeitgeber
 
 <sup>1</sup>
 
@@ -380,7 +394,7 @@ Das Staatsekretariat für Wirtschaft macht in einem Abrufverfahren eine Liste de
 
 ###### Art. 18
 
-…[^42]
+…[^43]
 
 ## 2. Abschnitt: Inkrafttreten
 
@@ -421,16 +435,17 @@ Anhang
 [^27]: SR 220
 [^28]: SR 220
 [^29]: SR 221.215.311
-[^30]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
-[^32]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^33]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^34]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^35]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
-[^36]: SR 220
-[^37]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
-[^38]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5015).
-[^39]: SR 220
-[^40]: Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^41]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
-[^42]: Die Änderungen können unter AS 2003 1380 konsultiert werden.
+[^30]: Eingefügt durch Ziff. I der V vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 671).
+[^31]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^32]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
+[^33]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^35]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^36]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
+[^37]: SR 220
+[^38]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5655).
+[^39]: Fassung gemäss Ziff. I der V vom 23. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5015).
+[^40]: SR 220
+[^41]: Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^42]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006 (AS 2006 965).
+[^43]: Die Änderungen können unter AS 2003 1380 konsultiert werden.
