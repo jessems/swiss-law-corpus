@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227484/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung (RRV BesVO)
-vom 21. September 1999 (Stand 1. Januar 2023)
+vom 21. September 1999 (Stand 1. Januar 2024)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -41,18 +41,15 @@ Höherzuordnung einer Stelle ab Lohnklasse 22. *
 1
 
 177.223
-§ 2*
 
 RRV BesVO
 
+§ 2*
 Zuständigkeit, Definitionen
-
-Die Zuständigkeit im Besoldungsbereich richtet sich nach den Bestimmungen der
+1 Die Zuständigkeit im Besoldungsbereich richtet sich nach den Bestimmungen der
 Verordnung über die Rechtsstellung des Staatspersonals (RSV) 1), soweit die Besoldungsverordnung (BesVO)2) keine besonderen Regelungen enthält. *
 2 Als Verwaltungseinheiten gelten Departemente, Staatskanzlei, Ämter, Anstalten
 sowie Gerichte. *
-1
-
 § 3*
 Personalamt
 1 Das Personalamt berät und erlässt Weisungen zum Vollzug.
@@ -99,11 +96,9 @@ RB 172.33
 RRV BesVO
 
 § 5
-
 Anfangsbesoldung, Leistungszonen
-
-Die Anfangsbesoldung richtet sich nach den Richtlinien des Personalamtes.
-Jede Besoldungsklasse umfasst neben dem Funktionsanteil vier Leistungszonen:
+1 Die Anfangsbesoldung richtet sich nach den Richtlinien des Personalamtes.
+2 Jede Besoldungsklasse umfasst neben dem Funktionsanteil vier Leistungszonen:
 1.
 Leistungszone I: Einstiegszone, 100 % bis 120 %
 2.
@@ -113,8 +108,6 @@ Leistungszone III: Aufstiegszone, über 130 % bis 140 %
 4.
 Leistungszone IV: Sonderzone, über 140 % bis 148 %
 3 Bei Erreichen des Maximums der Leistungszone II findet eine besondere Standortbestimmung statt.
-1
-2
 
 1.2.2. Besoldungsanpassung
 § 6
@@ -153,19 +146,16 @@ sehr gut erfüllte oder gut erfüllte Leistungen voraus. *
 3
 
 177.223
-§ 9
 
 RRV BesVO
 
+§ 9
 Lohnsenkungen
-
-Bei erstmals teilweise erfüllten Leistungen ist nach einem Bewährungsjahr bei erneut nur teilweise erfüllten Leistungen eine Lohnsenkung von 1 % bis 3 % des aktuellen Lohnes vorzunehmen, in der Regel 2 %. *
+1 Bei erstmals teilweise erfüllten Leistungen ist nach einem Bewährungsjahr bei erneut nur teilweise erfüllten Leistungen eine Lohnsenkung von 1 % bis 3 % des aktuellen Lohnes vorzunehmen, in der Regel 2 %. *
 2 Bei nicht erfüllten Leistungen beträgt die Lohnsenkung von 1 % bis 5 % des aktuellen Lohnes, in der Regel 3 %. *
 3 Beim Ausmass der Lohnsenkung sind allfällige besondere Umstände zu berücksichtigen.
 4 Bei nur teilweise erfüllten oder nicht erfüllten Leistungen sind weitere Massnahmen zu prüfen und einzuleiten. *
 5 Als Rückstufung gilt, wenn Mitarbeiterinnen oder Mitarbeiter in eine tiefere Lohnklasse eingewiesen werden. *
-1
-
 § 10
 Streitigkeiten
 1 Mitarbeiterinnen und Mitarbeiter können nach der Eröffnung der individuellen Besoldungsanpassung innert 10 Tagen das Gespräch mit ihren Vorgesetzten und der
@@ -363,18 +353,15 @@ Indexstand 101.8 Punkte (Basis: 1993)
 
 RRV BesVO
 
-§ 28
-
 177.223
 
+§ 28
 Inkonvenienzzulagen Polizei
-
-Für die Abgeltung von Erreichbarkeit, Verfügbarkeit und Dienstleistungen ausserhalb der ordentlichen Arbeitszeiten, für Überzeitdienstleistungen, für Dienstleistungen, die mit besonderen Gefährdungen oder anderen Unannehmlichkeiten verbunden
+1 Für die Abgeltung von Erreichbarkeit, Verfügbarkeit und Dienstleistungen ausserhalb der ordentlichen Arbeitszeiten, für Überzeitdienstleistungen, für Dienstleistungen, die mit besonderen Gefährdungen oder anderen Unannehmlichkeiten verbunden
 sind, erhalten Polizeibeamtinnen und Polizeibeamte eine Entschädigung.
 2 Die Inkonvenienzentschädigung beträgt jährlich höchstens Fr. 8'0001) für im Aussendienst und Fr. 7'5002) für im Fachdienst tätige Personen.
 3 Das Departement für Justiz und Sicherheit legt die anteilsmässige Zusammensetzung dieser Entschädigung fest.
 4 Das Polizeikommando ordnet die Anteile den Stellen und Personen zu und überprüft diese Anordnung jährlich.
-1
 
 1.2.7. Überstunden
 § 29
@@ -544,18 +531,16 @@ Wahl seiner Vertretung ein Vorschlagsrecht. *
 13
 
 177.223
-§ 44
 
 RRV BesVO
 
+§ 44
 Leistungen
-
-Aktiven oder ehemaligen Mitarbeiterinnen und Mitarbeitern, welche eine Rente der
+1 Aktiven oder ehemaligen Mitarbeiterinnen und Mitarbeitern, welche eine Rente der
 Pensionskasse beziehen, können zinslose Darlehen gewährt oder Geldleistungen
 ausgerichtet werden.
 2 Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs, der wirtschaftlichen Lage der gesuchstellenden Person, den persönlichen Umständen, der bisherigen Dauer des Dienstverhältnisses und den zukünftigen Erwerbsmöglichkeiten.
 3 Im übrigen ist die Ausrichtung von Leistungen vom Stand des Fonds abhängig.
-1
 
 1.4. Besoldungsadministration
 § 45
@@ -649,8 +634,7 @@ Unfall oder obligatorischen Militär-, Schutz- oder Zivildienstes an der Arbeits
 wenn das Dienstverhältnis für mindestens drei Monate eingegangen worden ist oder
 wenn der Endzeitpunkt der Anstellung nicht im Voraus festgelegt werden kann.
 2 Der Besoldungsanspruch verlängert sich für jeden zusätzlichen, tatsächlich geleisteten Dienstmonat um eine Woche.
-3 Er richtet sich unter Vorbehalt von Abs. 4 nach den Bestimmungen für die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das Dienstverhältnis
-ohne Unterbruch über ein Jahr gedauert hat oder wenn es sich im Rahmen einer saisonalen Anstellung um eine wiederkehrende Beschäftigung handelt. *
+3 Er richtet sich unter Vorbehalt von Abs. 4 nach den Bestimmungen für die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das Dienstverhältnis ohne Unterbruch über ein Jahr gedauert hat oder wenn es sich im Rahmen einer saisonalen Anstellung um eine wiederkehrende Beschäftigung handelt. *
 4 Der Anspruch auf Lohnfortzahlung für befristet angestellte Mitarbeiterinnen und
 Mitarbeiter nach der Vollendung des 63. Altersjahres beträgt höchstens drei Wochen.
 
@@ -744,8 +728,7 @@ RRV BesVO
 
 Die Vergütung der Fahrtkosten bei Benützung privater Motorfahrzeuge für Dienstfahrten setzt eine Bewilligung der Leitung der Verwaltungseinheit voraus.
 3 Wenn ausnahmsweise auf Ersuchen der Verwaltungseinheit das private Fahrzeug
-für eine dienstliche Fahrt zur Verfügung gestellt wird, besteht auch Anspruch auf
-eine Kilometerentschädigung vom Wohnort bis zum Dienstort.
+für eine dienstliche Fahrt zur Verfügung gestellt wird, besteht auch Anspruch auf eine Kilometerentschädigung vom Wohnort bis zum Dienstort.
 2
 
 § 64 *
@@ -764,7 +747,7 @@ sofern die Fahrten mit dem Privatfahrzeug im Auftrag und Interesse des Kantons e
 2 Der im Rahmen der Motorfahrzeug-Kaskoversicherung zu leistende Selbstbehalt
 bei Unfallschäden wird vom Kanton übernommen.
 3 Nach Eintritt eines Schadenfalles, für welchen Leistungen beansprucht werden, ist
-unverzüglich Meldung zu erstatten; bei Unfallereignissen ist der Unfallrapport ein zureichen.
+unverzüglich Meldung zu erstatten; bei Unfallereignissen ist der Unfallrapport einzureichen.
 4 Bei grobfahrlässigem Selbstverschulden oder bei Vorsatz entsteht kein Entschädigungsanspruch.
 § 66
 Arbeitskleider und Spezialausrüstungen
@@ -778,7 +761,9 @@ und die Arbeitseinrichtungen zur Verfügung gestellt.
 1)
 
 Erhöhung von Fr. 0.65 auf Fr. 0.70 mit RRB Nr. 251 vom 12. April 2022 befristet vom
-1. April 2022 bis zum 31. Dezember 2022. Mit RRB Nr. 714 vom 6. Dezember 2022 verlängert bis zum 31. Dezember 2023.
+1. April 2022 bis zum 31. Dezember 2022, verlängert mit RRB Nr. 714 vom 6. Dezember
+2022 bis zum 31. Dezember 2023 und mit RRB Nr. 657 vom 28. November 2023 bis zum
+31. Dezember 2024.
 
 19
 
@@ -812,7 +797,7 @@ wie auch die Besoldung der stellvertretenden Personen, nach dem Stundenaufwand
 gemäss dem altersabhängigen Stundenteiler festgelegt. *
 § 71
 Weiteres Personal
-1 Weiteres Personal wird im Rahmen des ordentlichen Budgetverfahrens unter Be rücksichtigung der Geschäftslast beziehungsweise der betrieblichen Situation zugesprochen.
+1 Weiteres Personal wird im Rahmen des ordentlichen Budgetverfahrens unter Berücksichtigung der Geschäftslast beziehungsweise der betrieblichen Situation zugesprochen.
 2 Die entsprechenden Stellen werden in den Stellenplan aufgenommen und zugeordnet.
 § 72–73 * …
 
@@ -856,17 +841,15 @@ letzten Legislaturperiode neu festgelegt. *
 21
 
 177.223
-§ 86
 
 RRV BesVO
 
+§ 86
 Personal
-
-Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Konkursamt
+1 Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Konkursamt
 und Betreibungsinspektorat zugeteilt und nach den gleichen Grundsätzen wie das
 Personal der Zentralverwaltung zugeordnet. *
 2 Die Besoldungsanpassungen gemäss § 12 BesVO werden auf Vorschlag der leitenden Amtspersonen der Betreibungsämter vom Inspektorat vorgenommen. *
-1
 
 3. Übergangs- und Schlussbestimmungen
 § 87–90a *
@@ -901,17 +884,12 @@ Funktion und der allgemein gültigen Regelung.
 
 RRV BesVO
 
-§ 90d *
-
 177.223
 
-Übergangsrecht Wiederherstellung
-
-Mitarbeiterinnen und Mitarbeitern, die bis zum 31. März 2022 ihren Anspruch auf
+§ 90d * Übergangsrecht Wiederherstellung
+1 Mitarbeiterinnen und Mitarbeitern, die bis zum 31. März 2022 ihren Anspruch auf
 Lohnfortzahlung bei Krankheit oder Unfall gemäss § 36 Abs. 2 anteilsmässig wiederhergestellt haben, wird die Verlängerung des jeweiligen Lohnfortzahlungsjahres
 gewährt.
-1
-
 § 91 *
 
 …
@@ -1412,6 +1390,7 @@ Element
 § 64 Abs. 1, 1.
 § 64 Abs. 1, 1.
 § 64 Abs. 1, 1.
+§ 64 Abs. 1, 1.
 § 65
 § 69
 Titel 2.
@@ -1447,7 +1426,6 @@ Titel 2.
 § 90b
 § 90c
 § 90d
-§ 91
 
 26
 
@@ -1464,6 +1442,7 @@ Beschluss
 20.08.2019
 12.04.2022
 06.12.2022
+28.11.2023
 25.05.2004
 06.12.2005
 23.11.2010
@@ -1499,7 +1478,6 @@ Beschluss
 12.01.2016
 12.01.2016
 30.11.2021
-30.11.2021
 
 Inkrafttreten
 01.10.2019
@@ -1512,6 +1490,7 @@ Inkrafttreten
 01.01.2020
 01.04.2022
 01.01.2023
+01.01.2024
 01.06.2004
 01.01.2006
 01.01.2011
@@ -1547,13 +1526,13 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.01.2022
-01.01.2022
 
 Änderung
 geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1594,7 +1573,6 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
 
 Amtsblatt
 39/2019
@@ -1607,6 +1585,7 @@ Amtsblatt
 34/2019
 16/2022
 49/2022
+48/2023
 21/2004
 49/2005
 47/2010
@@ -1642,25 +1621,29 @@ Amtsblatt
 2/2016
 2/2016
 48/2021
-48/2021
 
 177.223
 
 RRV BesVO
 
 Element
+§ 91
 Anhang 1
 
 Beschluss
+30.11.2021
 12.01.2016
 
 Inkrafttreten
+01.01.2022
 01.06.2016
 
 Änderung
+aufgehoben
 Inhalt geändert
 
 Amtsblatt
+48/2021
 2/2016
 
 27
