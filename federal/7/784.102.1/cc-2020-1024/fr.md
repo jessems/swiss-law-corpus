@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1024"
 title: "Ordonnance du 18 novembre 2020 sur l'utilisation du spectre des fréquences de radiocommunication (OUS)"
 short: "OUS"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1024/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1024-20210101-fr-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1024/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1024-20240101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’utilisation du spectre des fréquences <br>de radiocommuni
 
 (OUS)
 
-du 18 novembre 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 18 novembre 2020 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -27,8 +27,6 @@ arrête:
 # Chapitre 1 Dispositions générales
 
 ###### Art. 1 Champ d’application
-
-<sup>1</sup>
 
 La présente ordonnance s’applique à l’utilisation du spectre des fréquences de radiocommunication:
 
@@ -65,7 +63,7 @@ Au sens de la présente ordonnance, on entend par perturbation l’effet, sur la
 
 <sup>2</sup> Dans les domaines de fréquences soumis à concession, l’autorité concédante au sens de l’art. 22, al. 2, let. a, LTC assigne aux utilisateurs les différentes fréquences sur la base du PNAF pour l’utilisation d’une installation de radiocommunication selon des conditions spécifiées; les fréquences dans les domaines de fréquences à usage militaire sont exclues.
 
-<sup>3</sup> S’agissant des domaines de fréquences attribués en commun à l’armée et au secteur civil, l’OFCOM assigne les différentes fréquences aux utilisateurs civils sur la base du PNAF, après consultation de l’organisme militaire compétent.
+<sup>3</sup> Dans les domaines de fréquences prévus pour une utilisation tant militaire que civile, l’OFCOM assigne les différentes fréquences aux utilisateurs civils sur la base du PNAF, après consultation de l’organisme militaire compétent.[^4]
 
 ###### Art. 6 Classes des fréquences
 
@@ -94,14 +92,16 @@ Une concession, une annonce préalable ou un certificat de capacité ne sont pas
 - d. avec des installations de radiocommunication utilisées exclusivement pour les appels d’urgence sur les fréquences prévues à cet effet;
 - e. avec de pures installations réceptrices de radiocommunication non fixes et avec de pures installations réceptrices de radiocommunication fixes ne nécessitant pas de coordination internationale des fréquences;
 - f. avec des installations terminales de télécommunication utilisées dans le cadre de services de télécommunication;
-- g. avec des installations de radiocommunication émettant sous le contrôle d’un réseau sur des fréquences concessionnées; est exceptée l’utilisation des fréquences en mode direct;
-- h. pour l’assignation desquelles l’armée ou la protection civile sont compétentes en vertu du PNAF.
+- g.[^5] avec des installations de radiocommunication émettant sous le contrôle d’un réseau sur les fréquences concessionnées de ce dernier;
+- h.[^6] dans les domaines de fréquences prévus exclusivement pour une utilisation militaire par l’armée ou la protection civile;
+- i.[^7] par l’armée ou la protection civile dans les domaines de fréquences prévus pour une utilisation tant militaire que civile, pour autant que l’OFCOM ait approuvé une telle utilisation après consultation de l’organisme militaire compétent;
+- j.[^8] pour des essais de radiocommunication dans des chambres anéchoïques blindées, pour autant les perturbations à l’extérieur de la chambre soient exclues.
 
 <sup>3</sup> L’OFCOM édicte les prescriptions techniques et administratives. Il définit notamment les fréquences visées à l’al. 2, let. a, b et d.
 
 ###### Art. 9 Conditions pour la mise en place et l’exploitation d’installations <br>de radiocommunication
 
-<sup>1</sup> Les installations de radiocommunication ne peuvent être mises en place et exploitées que si elles respectent les prescriptions techniques d’interface applicables au sens de l’art. 3, al. 1, de l’ordonnance du 25 novembre 2015 sur les installations de télécommunication (OIT)[^4].
+<sup>1</sup> Les installations de radiocommunication ne peuvent être mises en place et exploitées que si elles respectent les prescriptions techniques d’interface applicables au sens de l’art. 3, al. 1, de l’ordonnance du 25 novembre 2015 sur les installations de télécommunication (OIT)[^9].
 
 <sup>2</sup> Les installations de radiocommunication programmables ne doivent être programmées qu’avec les fréquences prescrites par la concession ou celles dont l’utilisation n’exige pas de concession. Toutes les fréquences programmées sont considérées comme utilisées.
 
@@ -110,7 +110,7 @@ Une concession, une annonce préalable ou un certificat de capacité ne sont pas
 Les installations de radiocommunication ne peuvent être utilisées à bord d’aéronefs que dans les cas suivants:
 
 - a. elles sont prévues pour les radiocommunications aéronautiques;
-- b. elles sont prévues pour le système de correspondance publique mobile à partir de ou vers des aéronefs au sens du règlement des radiocommunications du 17 novembre 1995[^5];
+- b. elles sont prévues pour le système de correspondance publique mobile à partir de ou vers des aéronefs au sens du règlement des radiocommunications du 17 novembre 1995[^10];
 - c. les fréquences utilisées ne sont soumises à aucune restriction au sens de l’art. 22, al. 2, LTC, et le commandant donne son accord conformément aux dispositions applicables du droit de l’aviation.
 
 ###### Art. 11 Utilisateurs habilités d’installations de radiocommunication maritimes, rhénanes et aéronautiques
@@ -151,7 +151,7 @@ Les personnes suivantes peuvent utiliser des fréquences déterminées sur la ba
 
 <sup>3</sup>
 
-Il prélève auprès de l’exploitant de l’installation perturbée ou perturbatrice un émolument pour les frais occasionnés par la recherche de l’origine de la perturbation (art. 6 de l’ordonnance du 18 novembre 2020 sur les redevances et émoluments dans le domaine des télécommunications, OREDT[^6]) si la cause de celle-ci réside dans le fait que cette installation:
+Il prélève auprès de l’exploitant de l’installation perturbée ou perturbatrice un émolument pour les frais occasionnés par la recherche de l’origine de la perturbation (art. 6 de l’ordonnance du 18 novembre 2020 sur les redevances et émoluments dans le domaine des télécommunications, OREDT[^11]) si la cause de celle-ci réside dans le fait que cette installation:
 
 - a. ne correspond pas à l’état de la technique;
 - b. n’a pas été mise en service conformément aux instructions du fabricant et aux bonnes pratiques d’ingénierie, ou
@@ -257,10 +257,10 @@ Les dispositions de la présente section ne s’appliquent qu’aux concessions 
 
 Une concession de radiocommunication est octroyée sans appel d’offres:
 
-- a. si, sur la base de l’art. 47 de l’ordonnance du 9 mars 2007 sur la radio et la télévision[^7], au moins 75% de la capacité de transmission disponible sont prévus pour la diffusion de programmes avec ou sans droits d’accès, et
+- a. si, sur la base de l’art. 47 de l’ordonnance du 9 mars 2007 sur la radio et la télévision[^12], au moins 75% de la capacité de transmission disponible sont prévus pour la diffusion de programmes avec ou sans droits d’accès, et
 - b.
   si le requérant:
-  - 1. satisfait aux exigences du Département fédéral de l’environnement, des transports, de l’énergie et de la communication prévues à l’art. 3, al. 2, des directives du 22 décembre 2010 sur les fréquences de radiodiffusion[^8],
+  - 1. satisfait aux exigences du Département fédéral de l’environnement, des transports, de l’énergie et de la communication prévues à l’art. 3, al. 2, des directives du 22 décembre 2010 sur les fréquences de radiodiffusion[^13],
   - 2. démontre de manière crédible qu’il est en mesure de financer les investissements nécessaires ainsi que l’exploitation, et
   - 3. garantit qu’il respectera les exigences définies aux art. 23, al. 1, LTC et 51, al. 2, LRTV.
 
@@ -308,7 +308,7 @@ Une concession d’essai de radiocommunication n’est octroyée que:
 Sont reconnus comme chef technique:
 
 - a. les ingénieurs EPF, HES ou ETS diplômés en électrotechnique;
-- b. les ingénieurs-électriciens qui sont inscrits dans le registre A ou B de la Fondation des registres suisses des ingénieurs, des architectes et des techniciens[^9];
+- b. les ingénieurs-électriciens qui sont inscrits dans le registre A ou B de la Fondation des registres suisses des ingénieurs, des architectes et des techniciens[^14];
 - c. les physiciens diplômés d’une haute école ou d’une université suisses.
 
 <sup>3</sup> L’OFCOM peut, dans des cas particuliers, reconnaître comme chef technique une personne ayant une formation équivalente ou des qualifications adéquates. Les accords internationaux prévoyant la reconnaissance des qualifications professionnelles sont réservés.
@@ -321,24 +321,24 @@ Sont reconnus comme chef technique:
 
 <sup>1</sup>
 
-Quiconque veut utiliser le spectre des fréquences selon les let. a à f doit s’annoncer préalablement à l’OFCOM. Une telle annonce doit être faite pour:
+Quiconque veut utiliser le spectre des fréquences pour l’une des applications suivantes doit s’annoncer préalablement à l’OFCOM:[^15]
 
 - a. les domaines de fréquences prévus pour la navigation en mer ou sur le Rhin, ou pour la radiocommunication portable maritime avec appel sélectif numérique (*Digital Selective Calling*; DSC);
 - b. les domaines de fréquences prévus pour les radiocommunications aéronautiques, la navigation aéronautique et la surveillance aéronautique;
 - c. les installations de radioamateurs non desservies ou télécommandées;
 - d. les domaines de fréquences prévus pour la radiocommunication amateur;
-- e. les réémetteurs GPS;
+- e.[^16] les réémetteurs des systèmes mondiaux de navigation par satellite;
 - f. les radars de sondage de sols (*Ground Probing Radar*; GPR).
 
 <sup>2</sup> L’annonce permet d’utiliser les domaines de fréquences fixés dans les prescriptions techniques d’utilisation du PNAF.
 
-<sup>3</sup> N’est autorisée à utiliser le spectre des fréquences dans un domaine mentionné à l’al. 1, let. a à d, que la personne à laquelle a été attribué un indicatif d’appel au sens des art. 47*d* à 47*f*de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans le domaine des télécommunications (ORAT)[^10].
+<sup>3</sup> N’est autorisée à utiliser le spectre des fréquences dans un domaine mentionné à l’al. 1, let. a à d, que la personne à laquelle a été attribué un indicatif d’appel au sens des art. 47*d* à 47*f*de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans le domaine des télécommunications (ORAT)[^17].
 
 ###### Art. 34 Moyen à utiliser pour l’annonce et attestation
 
 <sup>1</sup> L’annonce doit être faite au moyen du formulaire mis à disposition par l’OFCOM ou transmise par voie électronique dans le système désigné par l’OFCOM.
 
-<sup>2</sup> L’OFCOM délivre une attestation conformément au règlement des radiocommunications du 17 novembre 1995[^11] pour les utilisations de fréquences mentionnées à l’art. 33, al. 1, let. a et b.
+<sup>2</sup> L’OFCOM délivre une attestation conformément au règlement des radiocommunications du 17 novembre 1995[^18] pour les utilisations de fréquences mentionnées à l’art. 33, al. 1, let. a et b.
 
 ###### Art. 35 Interdiction d’utiliser les fréquences dans le cadre de l’obligation d’annoncer
 
@@ -350,21 +350,21 @@ Quiconque veut utiliser le spectre des fréquences selon les let. a à f doit s�
 
 ###### Art. 36 Principes d’utilisation des installations de radiocommunication maritimes, rhénanes ou aéronautiques
 
-<sup>1</sup> L’utilisation d’installations de radiocommunication à bord d’un navire est régie par le règlement des radiocommunications du 17 novembre 1995[^12].
+<sup>1</sup> L’utilisation d’installations de radiocommunication à bord d’un navire est régie par le règlement des radiocommunications du 17 novembre 1995[^19].
 
-<sup>2</sup> L’utilisation d’installations de radiocommunication à bord d’un bateau naviguant sur le Rhin est régie par le règlement des radiocommunications, l’Arrangement régional du 18 avril 2012 relatif au service de radiocommunications sur les voies de navigation intérieure[^13] et le guide de radiocommunication pour la navigation intérieure[^14].
+<sup>2</sup> L’utilisation d’installations de radiocommunication à bord d’un bateau naviguant sur le Rhin est régie par le règlement des radiocommunications, l’Arrangement régional du 18 avril 2012 relatif au service de radiocommunications sur les voies de navigation intérieure[^20] et le guide de radiocommunication pour la navigation intérieure[^21].
 
 <sup>3</sup>
 
 L’utilisation d’installations de radiocommunication aéronautiques est régie par:
 
 - a. le règlement des radiocommunications;
-- b. l’art. 30 de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^15];
-- c. l’annexe 10, volume II, de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^16]; sont réservées les dérogations notifiées par la Suisse conformément à l’art. 38 de la convention.
+- b. l’art. 30 de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^22];
+- c. l’annexe 10, volume II, de la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^23]; sont réservées les dérogations notifiées par la Suisse conformément à l’art. 38 de la convention.
 
 ###### Art. 37 Utilisation d’installations de radiocommunication à bord d’un navire
 
-Toute personne qui veut utiliser une installation de radiocommunication à bord d’un navire soumis aux dispositions de la Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer[^17] (*Safety of Life at Sea*; SOLAS) doit être titulaire de l’un des certificats de capacité suivants, établis selon le règlement des radiocommunications du 17 novembre 1995[^18]:
+Toute personne qui veut utiliser une installation de radiocommunication à bord d’un navire soumis aux dispositions de la Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer[^24] (*Safety of Life at Sea*; SOLAS) doit être titulaire de l’un des certificats de capacité suivants, établis selon le règlement des radiocommunications du 17 novembre 1995[^25]:
 
 - a. le certificat d’électronicien en radiocommunications de 1<sup>re</sup> classe;
 - b. le certificat d’électronicien en radiocommunications de 2<sup>e</sup> classe;
@@ -373,7 +373,7 @@ Toute personne qui veut utiliser une installation de radiocommunication à bord 
 
 ###### Art. 38 Bateaux de plaisance équipés d’installations GMDSS
 
-Toute personne qui veut utiliser une installation de radiocommunication pour le système mondial de détresse et de sécurité en mer (*Global Maritime Distress and Safety System*; GMDSS) sur une embarcation destinée à la navigation de plaisance doit être titulaire d’un des certificats de capacité suivants, établis selon le règlement des radiocommunications du 17 novembre 1995[^19]:
+Toute personne qui veut utiliser une installation de radiocommunication pour le système mondial de détresse et de sécurité en mer (*Global Maritime Distress and Safety System*; GMDSS) sur une embarcation destinée à la navigation de plaisance doit être titulaire d’un des certificats de capacité suivants, établis selon le règlement des radiocommunications du 17 novembre 1995[^26]:
 
 - a. l’un des certificats mentionnés à l’art. 37;
 - b. le certificat général d’opérateur pour la navigation de plaisance (*Long Range Certificate*);
@@ -381,7 +381,7 @@ Toute personne qui veut utiliser une installation de radiocommunication pour le 
 
 ###### Art. 39 Bateaux de plaisance dépourvus d’installations GMDSS
 
-Toute personne qui veut utiliser une installation de radiocommunication à bord d’une embarcation destinée à la navigation de plaisance qui n’est pas équipée du système mondial de détresse et de sécurité en mer doit être titulaire d’un des certificats de capacité suivants, établis selon le règlement des radiocommunications du 17 novembre 1995[^20]:
+Toute personne qui veut utiliser une installation de radiocommunication à bord d’une embarcation destinée à la navigation de plaisance qui n’est pas équipée du système mondial de détresse et de sécurité en mer doit être titulaire d’un des certificats de capacité suivants, établis selon le règlement des radiocommunications du 17 novembre 1995[^27]:
 
 - a. l’un des certificats mentionnés aux art. 37 ou 38;
 - b. le certificat général d’opérateur en radiocommunications du service maritime mobile;
@@ -397,7 +397,7 @@ Toute personne qui veut utiliser une installation de radiocommunication portable
 Toute personne qui veut utiliser une installation radiotéléphonique à bord d’un bateau naviguant sur le Rhin doit être titulaire de l’un des certificats de capacité suivants:
 
 - a. l’un des certificats mentionnés aux art. 37, 38 ou 39;
-- b. le certificat de radiotéléphoniste OUC, établi selon la Convention régionale du 18 avril 2012 sur les radiocommunications de la navigation intérieure[^21].
+- b. le certificat de radiotéléphoniste OUC, établi selon la Convention régionale du 18 avril 2012 sur les radiocommunications de la navigation intérieure[^28].
 
 ###### Art. 42 Certificats de capacité pour la radiocommunication aéronautique
 
@@ -430,7 +430,7 @@ Quiconque utilise des installations de radiocommunication aéronautique à bord 
 
 La délivrance du certificat de capacité pour la radiocommunication aéronautique à bord d’aéronefs en vol à vue est conditionnée:
 
-- a. à la fréquentation, auprès d’un organisme de formation habilité à cet effet en vertu de l’annexe VII ou VIII du règlement (UE) n°1178/2011[^22], d’un cours théorique portant sur la branche «communication» pour pilotes d’aéronefs légers ou pilotes privés;
+- a. à la fréquentation, auprès d’un organisme de formation habilité à cet effet en vertu de l’annexe VII ou VIII du règlement (UE) n°1178/2011[^29], d’un cours théorique portant sur la branche «communication» pour pilotes d’aéronefs légers ou pilotes privés;
 - b. à la réussite de l’examen théorique portant sur la branche «communication» pour pilotes d’aéronefs légers ou pilotes privés, et
 - c. à la réussite de l’examen de table portant sur le vol à vue.
 
@@ -438,11 +438,11 @@ La délivrance du certificat de capacité pour la radiocommunication aéronautiq
 
 La délivrance du certificat de capacité pour la radiocommunication aéronautique à bord d’aéronefs en vol aux instruments est conditionnée:
 
-- a. à la fréquentation, auprès d’un organisme de formation habilité à cet effet en vertu de l’annexe VII du règlement (UE) n°1178/2011, d’un cours théorique portant sur la branche «communication » pour l’acquisition de la qualification de vol aux instruments;
+- a. à la fréquentation, auprès d’un organisme de formation habilité à cet effet en vertu de l’annexe VII du règlement (UE) n°1178/2011, d’un cours théorique portant sur la branche «communication» pour l’acquisition de la qualification de vol aux instruments;
 - b. à la réussite de l’examen théorique portant sur la branche «communication» pour l’acquisition de la qualification de vol aux instruments, et
 - c. à la réussite de l’examen de table portant sur le vol aux instruments.
 
-<sup>3</sup> L’examen théorique portant sur la branche «communication» est réglementé pour le vol à vue par le document de l’Agence européenne de la sécurité aérienne (AESA) «Acceptable Means of Compliance and Guidance Material to Part-FCL (AMC and GM)»[^23] relatif à l’annexe I du règlement 1178/2011; AMC 1 FCL.210, chiffre I.4; FCL.215 et AMC 1 FCL.115; FCL.120, chiffre I.4.
+<sup>3</sup> L’examen théorique portant sur la branche «communication» est réglementé pour le vol à vue par le document de l’Agence européenne de la sécurité aérienne (AESA) «Acceptable Means of Compliance and Guidance Material to Part-FCL (AMC and GM)»[^30] relatif à l’annexe I du règlement 1178/2011; AMC 1 FCL.210, chiffre I.4; FCL.215 et AMC 1 FCL.115; FCL.120, chiffre I.4.
 
 <sup>4</sup> L’examen théorique portant sur la branche «communication» est réglementé pour le vol aux instruments par le document de l’Agence européenne de la sécurité aérienne (AESA) «Acceptable Means of Compliance and Guidance Material to Part-FCL (AMC and GM)» relatif à l’annexe I du règlement 1178/2011; AMC 1 FCL.310; FCL.515(b); FCL.615(b), chiffre I.4.
 
@@ -460,7 +460,7 @@ Pour participer au service de radioamateur, il faut être titulaire:
   - 2. certificat de radiotélégraphiste,
   - 3. certificat de radiotéléphoniste pour radioamateurs,
   - 4. certificat de radioamateur novice;
-- b. d’un indicatif d’appel attribué par l’OFCOM sur la base de l’art. 47*f* ORAT[^24].
+- b. d’un indicatif d’appel attribué par l’OFCOM sur la base de l’art. 47*f* ORAT[^31].
 
 <sup>2</sup> Les installations de radiocommunication pour radioamateurs non desservies ne peuvent être mises en service que par des associations de radioamateurs.
 
@@ -535,7 +535,9 @@ L’OFCOM peut reconnaître des certificats de capacité étrangers. Les accords
 
 ###### Art. 53 Caractère obligatoire et retrait de l’autorisation
 
-<sup>1</sup> Les installations de radiocommunication visées à l’art. 6, al. 2, OIT[^25] ne peuvent être mises en service, mises en place et exploitées qu’avec l’autorisation de l’OFCOM.
+<sup>1</sup> Les installations de radiocommunication visées à l’art. 6, al. 2, OIT[^32] ne peuvent être mises en service, mises en place et exploitées qu’avec l’autorisation de l’OFCOM.
+
+<sup>1bis</sup> Les autorités mentionnées à l’art. 27, al. 4, let. a à d, OIT[^33] peuvent demander une autorisation.[^34]
 
 <sup>2</sup> En cas de non-respect de ladite autorisation, l’OFCOM peut retirer celle-ci sans dédommagement.
 
@@ -549,7 +551,7 @@ L’OFCOM peut reconnaître des certificats de capacité étrangers. Les accords
 
 ###### Art. 55 Conditions d’autorisation
 
-<sup>1</sup> L’OFCOM autorise l’exploitation d’installations de télécommunication perturbatrices et de systèmes de localisation et de surveillance qui ne remplissent pas les exigences au sens de l’art. 6, al. 1, OIT [^26] uniquement si le requérant peut prouver que l’exploitation de l’installation ne portera pas atteinte de manière excessive à d’autres intérêts publics ou aux intérêts de tiers.
+<sup>1</sup> L’OFCOM autorise l’exploitation d’installations de télécommunication perturbatrices et d’installations de radiocommunication visées à l’art. 6, al. 2, OIT[^35] uniquement si le requérant peut prouver que l’exploitation de l’installation ne portera pas atteinte de manière excessive à d’autres intérêts publics ou aux intérêts de tiers.[^36]
 
 <sup>2</sup> Il autorise l’exploitation d’installations de télécommunication perturbatrices fixes lorsque celles-ci ne perturbent pas les télécommunications en dehors des lieux mentionnés à l’art. 56, al. 1.
 
@@ -559,7 +561,7 @@ L’OFCOM peut reconnaître des certificats de capacité étrangers. Les accords
 
 <sup>2</sup> Les installations de télécommunication perturbatrices mobiles ne peuvent être exploitées par la police, les autorités d’exécution des peines et le SRC que dans le but d’écarter un grave danger immédiat pour la vie ou l’intégrité corporelle. Après information préalable de l’OFCOM, elles peuvent être exploitées de manière limitée dans le temps et avec une faible puissance également pour neutraliser des systèmes de localisation et de surveillance.
 
-<sup>3</sup> Les installations de télécommunication perturbatrices mobiles peuvent être exploitées par l’armée lors d’engagements selon l’art. 65 de la loi fédérale du 3 février 1995 sur l’armée[^27] ainsi qu’à des fins d’autoprotection uniquement dans le but d’écarter un grave danger immédiat pour la vie et l’intégrité corporelle ou une menace sérieuse pour des biens militaires spécifiques. Après en avoir préalablement informé l’OFCOM, l’armée peut exploiter de telles installations de télécommunication de manière limitée dans le temps et avec une faible puissance également pour neutraliser des systèmes de localisation et de surveillance.
+<sup>3</sup> Les installations de télécommunication perturbatrices mobiles peuvent être exploitées par l’armée lors d’engagements selon l’art. 65 de la loi fédérale du 3 février 1995 sur l’armée[^37] ainsi qu’à des fins d’autoprotection uniquement dans le but d’écarter un grave danger immédiat pour la vie et l’intégrité corporelle ou une menace sérieuse pour des biens militaires spécifiques. Après en avoir préalablement informé l’OFCOM, l’armée peut exploiter de telles installations de télécommunication de manière limitée dans le temps et avec une faible puissance également pour neutraliser des systèmes de localisation et de surveillance.
 
 <sup>4</sup> Sur autorisation spéciale de l’OFCOM, des installations de télécommunication perturbatrices mobiles peuvent être exploitées par l’armée et l’Office fédéral de l’armement de manière limitée dans le temps et dans l’espace pour tester des installations de télécommunication destinées à l’armée.
 
@@ -583,6 +585,22 @@ La demande de modifications d’installations de télécommunication perturbatri
 
 <sup>3</sup> L’OFCOM doit être informé des causes de la perturbation et des mesures prises pour l’éliminer.
 
+# Chapitre 6a[^38] Installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique et utilisées par des opérateurs économiques à des fins de démonstration, de test ou de réparation
+
+###### Art. 59a
+
+<sup>1</sup> Quiconque veut mettre en place et exploiter, à des fins de démonstration, de test ou de réparation, une installation de radiocommunication visée à l’art. 6, al. 2, OIT[^39] doit obtenir une autorisation de l’OFCOM.
+
+<sup>2</sup> La demande est régie par l’art. 54.
+
+<sup>3</sup> L’OFCOM octroie l’autorisation si l’exploitation régulière actuelle ou future des fréquences dans les bandes concernées n’est pas entravée de manière excessive.
+
+<sup>4</sup> Il fixe le cadre de l’exploitation en vue de la démonstration, notamment la durée et le lieu de la démonstration ainsi que les bandes de fréquences dans lesquelles des émissions sont autorisées. Les émissions hors de ces bandes doivent être aussi faibles que possible.
+
+<sup>5</sup> Les autorités et les personnes mentionnées à l’art. 27, al. 4, OIT peuvent assister aux démonstrations.
+
+<sup>6</sup> En cas de non-respect de l’autorisation, l’OFCOM peut révoquer celle-ci sans dédommagement.
+
 # Chapitre 7 Dispositions finales
 
 ###### Art. 60 Exécution
@@ -599,7 +617,7 @@ La demande de modifications d’installations de télécommunication perturbatri
 
 ###### Art. 62 Abrogation d’un autre acte
 
-L’ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication[^28] est abrogée.
+L’ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication[^40] est abrogée.
 
 ###### Art. 63 Dispositions transitoires
 
@@ -608,14 +626,14 @@ L’ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions 
 Avec l’entrée en vigueur de la présente ordonnance:
 
 - a. les concessions permettant de participer au service de radioamateur et aux radiocommunications aéronautiques ainsi que les concessions permettant d’utiliser des installations de radiocommunication sur des navires et sur des bateaux naviguant sur le Rhin perdent leur validité;
-- b. les indicatifs d’appel et les identifications octroyés avec les concessions visées à la let. a sont considérés comme étant attribués au sens des art. 47*d* à 47*f* ORAT[^29];
+- b. les indicatifs d’appel et les identifications octroyés avec les concessions visées à la let. a sont considérés comme étant attribués au sens des art. 47*d* à 47*f* ORAT[^41];
 - c. les documents «Ship Station Licence» et «Aircraft Station Licence» établis avec les concessions visés à la let. a, ainsi que les cartes de légitimation avec photographie pour les radioamateurs peuvent continuer à être utilisés jusqu’à la renonciation à l’indicatif d’appel correspondant et à l’identification ou jusqu’à leur révocation;
 - d. les titulaires des concessions visées à la let. a sont considérés comme annoncés au sens de l’art. 33;
 - e. les certificats de capacité obtenus sur la base de l’ancien droit demeurent valables;
-- f. les certificats de radiotéléphoniste acquis sur la base de l’Arrangement régional du 1<sup>er</sup> octobre 1976 relatif au service radiotéléphonique rhénan[^30] sont considérés comme des certificats de radiotéléphoniste OUC au sens de l’art. 41, let. b;
+- f. les certificats de radiotéléphoniste acquis sur la base de l’Arrangement régional du 1<sup>er</sup> octobre 1976 relatif au service radiotéléphonique rhénan[^42] sont considérés comme des certificats de radiotéléphoniste OUC au sens de l’art. 41, let. b;
 - g. les certificats de radiotéléphoniste navigant gardent leur validité et sont considérés comme des certificats de capacité pour la radiocommunication aéronautique en vol à vue au sens de l’art. 42, al. 2, let. a.
 
-<sup>2</sup> Les concessions de radiocommunication pour la diffusion de programmes de radio en mode analogique peuvent être prolongées sur demande par l’OFCOM jusqu’au 31 décembre 2024, pour autant qu’une mise en œuvre ordonnée du passage de la diffusion analogique à la diffusion numérique l’exige. L’OFCOM peut révoquer des concessions prolongées pour autant que la mise en œuvre ordonnée du passage de la diffusion analogique à la diffusion numérique l’exige. La révocation doit être décidée six mois à l’avance.
+<sup>2</sup> Les concessions de radiocommunication pour la diffusion de programmes de radio en mode analogique restent valables au-delà de leur date d’échéance actuelle, jusqu’au 31 décembre 2026.[^43]
 
 ###### Art. 64 Entrée en vigueur
 
@@ -624,30 +642,43 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 [^1]: RS 784.10
 [^2]: RS 784.40
 [^3]: RS 0.784.403.1
-[^4]: RS 784.101.2
-[^5]: RS 0.784.403.1
-[^6]: RS 784.106
-[^7]: RS 784.401
-[^8]: FF 2011 503
-[^9]: Fondation des registres suisses des ingénieurs, des architectes et des techniciens, Weinbergstrasse 47, 8006 Zurich.
-[^10]: RS 784.104
-[^11]: RS 0.784.403.1
-[^12]: RS 0.784.403.1
-[^13]: Le texte de l’arrangement peut être obtenu contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou être téléchargé gratuitement à l’adresse Internet www.rainwat.bipt.be > arrangement.
-[^14]: Le texte du guide peut peut être obtenu contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou être téléchargé gratuitement à l’adresse Internet www.ccr-zkr.org > Documents > Règlements de la CCNR.
-[^15]: RS 0.748.0
-[^16]: Le texte de cette annexe n’est pas publié dans le RO. Il peut être téléchargé gratuitement auprès de l’Office fédéral de l’aviation civile à l’adresse Internet www.ofac.admin.ch > Espace professionnel > Réglementation et informations de base, ou être obtenu contre paiement auprès de l’Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7 (www.icao.int).
-[^17]: RS 0.747.363.33
+[^4]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^7]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^8]: Introduite par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^9]: RS 784.101.2
+[^10]: RS 0.784.403.1
+[^11]: RS 784.106
+[^12]: RS 784.401
+[^13]: FF 2011 503
+[^14]: Fondation des registres suisses des ingénieurs, des architectes et des techniciens, Weinbergstrasse 47, 8006 Zurich.
+[^15]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^17]: RS 784.104
 [^18]: RS 0.784.403.1
 [^19]: RS 0.784.403.1
-[^20]: RS 0.784.403.1
-[^21]: Le texte de la convention peut être obtenu contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou être téléchargé gratuitement à l’adresse Internet www.rainwat.bipt.be > Arrangement.
-[^22]: Règlement (UE) n° 1178/2011 de la Commission du 3 novembre 2011 déterminant les exigences techniques et les procédures administratives applicables au personnel navigant de l’aviation civile conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil, dans la version contraignante pour la Suisse de la section 3 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
-[^23]: «Acceptable Means of Compliance»: Moyens acceptables de conformité établis par l’AESA et modifiés en dernier lieu par la décision du 18 mars 2020, adoptée conformément aux dispositions énoncées au chiffre 3 de l’Annexe de l’Accord du 21 juin 1999 (RS 0.748.127.192.68) entre la Confédération suisse et la Communauté européenne sur le transport aérien.
-[^24]: RS 784.104
-[^25]: RS 784.101.2
-[^26]: RS 784.101.2
-[^27]: RS 510.10
-[^28]: [RO 2007 1005 7085, 2008 1913, 2009 5841, 2012 6569, 2014 4171, 2015 4425, 2016 119 art. 30 al. 3 179 art. 43 al. 2, 2017 4151 annexe 4 ch. II 13 5931 annexe ch. 1]
-[^29]: RS 784.104
-[^30]: RS 0.747.224.178
+[^20]: Le texte de l’arrangement peut être obtenu contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou être téléchargé gratuitement à l’adresse Internet www.bipt.be > arrangement.
+[^21]: Le texte du guide peut peut être obtenu contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou être téléchargé gratuitement à l’adresse Internet www.ccr-zkr.org > Documents > Règlements de la CCNR.
+[^22]: RS 0.748.0
+[^23]: Le texte de cette annexe n’est pas publié dans le RO. Il peut être téléchargé gratuitement auprès de l’Office fédéral de l’aviation civile à l’adresse Internet www.ofac.admin.ch > Espace professionnel > Réglementation et informations de base, ou être obtenu contre paiement auprès de l’Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7 (www.icao.int).
+[^24]: RS 0.747.363.33
+[^25]: RS 0.784.403.1
+[^26]: RS 0.784.403.1
+[^27]: RS 0.784.403.1
+[^28]: Le texte de la convention peut être obtenu contre paiement auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou être téléchargé gratuitement à l’adresse Internet www.bipt.be > Arrangement.
+[^29]: Règlement (UE) n° 1178/2011 de la Commission du 3 novembre 2011 déterminant les exigences techniques et les procédures administratives applicables au personnel navigant de l’aviation civile conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil, dans la version contraignante pour la Suisse de la section 3 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
+[^30]: «Acceptable Means of Compliance»: Moyens acceptables de conformité établis par l’AESA et modifiés en dernier lieu par la décision du 18 mars 2020, adoptée conformément aux dispositions énoncées au chiffre 3 de l’Annexe de l’Accord du 21 juin 1999 (RS 0.748.127.192.68) entre la Confédération suisse et la Communauté européenne sur le transport aérien.
+[^31]: RS 784.104
+[^32]: RS 784.101.2
+[^33]: RS 784.101.2
+[^34]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^35]: RS 784.101.2
+[^36]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^37]: RS 510.10
+[^38]: Introduit par le ch. I de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 722).
+[^39]: RS 784.101.2
+[^40]: [RO 2007 1005 7085, 2008 1913, 2009 5841, 2012 6569, 2014 4171, 2015 4425, 2016 119 art. 30 al. 3 179 art. 43 al. 2, 2017 4151 annexe 4 ch. II 13 5931 annexe ch. 1]
+[^41]: RS 784.104
+[^42]: RS 0.747.224.178
+[^43]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 613).
