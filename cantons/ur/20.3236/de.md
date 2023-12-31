@@ -3,402 +3,151 @@ jurisdiction: "UR"
 number: "20.3236"
 title: "Spitalliste Psychiatrie des Kantons Uri"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/233045/de"
+version: "2024-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.3236/versions/516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34155"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.3236
-Spitalliste Psychiatrie des Kantons Uri
-(vom 15. November 20221; Stand am 1. Januar 2023)
 
-Der Regierungsrat des Kantons Uri
-gestützt auf Artikel 39 und 53 des Bundesgesetzes über die Krankenversicherung (KVG)2,
+Spitalliste Psychiatrie des Kantons Uri \*
+
+Vom 15.11.2022 (Stand 01.01.2024)
+
+Der Regierungsrat des Kantons Uri,
+
+gestützt auf Artikel 39 und 53 des Bundesgesetzes über die Krankenversicherung (KVG, SR 832.10),
+
 beschliesst:
-Artikel 1
 
-Spitalliste Psychiatrie
+###### Artikel 1 Spitalliste Psychiatrie
 
-1 Es wird die Spitalliste Psychiatrie des Psychiatriekonkordats Uri - Schwyz -
+<sup>1</sup> Es wird die Spitalliste Psychiatrie des Psychiatriekonkordats Uri – Schwyz – Zug gemäss Anhang als Spitalliste Psychiatrie des Kantons Uri erlassen.
 
-Zug gemäss Anhang als Spitalliste Psychiatrie des Kantons Uri erlassen.
-2 Die auf der Spitalliste aufgeführten Spitäler und Kliniken sind in den
+<sup>2</sup> Die auf der Spitalliste aufgeführten Spitäler und Kliniken sind in den bezeichneten Leistungsbereichen nach Artikel 39 Absatz 1 Buchstabe e zur Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung zugelassen.
 
-bezeichneten Leistungsbereichen nach Artikel 39 Absatz 1 Buchstabe e zur
-Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung zugelassen.
-Artikel 2
+###### Artikel 2 Änderung bisherigen Rechts[^1]
 
-Änderung bisherigen Rechts
+###### Artikel 3 Rechtsmittelbelehrung
 
-…
+<sup>1</sup> Gegen diesen Beschluss kann nach Artikel 53 Absatz 1 KVG innert 30 Tagen seit der Eröffnung Beschwerde beim Bundesverwaltungsgericht geführt werden.
 
-3
+###### Artikel 4 Inkrafttreten
 
-Artikel 3
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2023 in Kraft. Er ist im Amtsblatt zu veröffentlichen.
 
-Rechtsmittelbelehrung
+# A1 Anhang 1: Spitalliste Psychiatrie Psychiatriekonkordat Uri – Schwyz – Zug
 
-Gegen diesen Beschluss kann nach Artikel 53 Absatz 1 KVG innert 30
-Tagen seit der Eröffnung Beschwerde beim Bundesverwaltungsgericht
-geführt werden.
-Artikel 4
+###### Artikel A1-1 \*
 
-Inkrafttreten
+<sup>1</sup> Diagnosegruppen:
 
-Dieser Beschluss tritt am 1. Januar 2023 in Kraft. Er ist im Amtsblatt zu
-veröffentlichen.
+[Bild]
 
-AB vom 25. November 2022
-SR 832.10
-3
-Die Änderungen wurden in den entsprechenden Erlass eingefügt.
-1
-2
+<sup>2</sup> Querschnittsbereiche:
 
-1
+[Bild]
 
-20.3236
-Im Namen des Regierungsrats
-Der Landammann: Urs Janett
-Der Kanzleidirektor: Roman Balli
-Anhang:
-– Spitalliste Psychiatrie des Psychiatriekonkordats Uri - Schwyz - Zug mit
-Anforderungen
+<sup>3</sup> Legende:
 
-2
+- a) 1 = Maximale Bettenzahl für Personen ab 18 Jahren mit Wohnsitz im Kanton Zug: 50
+- b) 2 = Nur Frauen
+- c) 3 = Maximale Bettenzahl für Personen ab 18 Jahren mit Wohnsitz im Kanton Zug: 9 (Betreffend maximale Bettenzahl ist eine Beschwerde beim Bundesverwaltungsgericht hängig.)
+- d) 4 = Der Leistungsauftrag ist nur vom Kanton Schwyz erteilt
 
-20.3236
+# A2 Anhang 2: Anforderungen an die Listenspitäler der Spitalliste Psychiatrie des Psychiatriekonkordats Uri – Schwyz – Zug
 
-Kinderspital Zürich (ZH)
+###### Artikel A2-1 Generelle Anforderungen
 
-4
+<sup>1</sup> Leistungsauftrag:
 
-4
+- a) Der Leistungsauftrag gilt unbefristet, sofern die Spitalliste nichts Anderes vorsieht, und umfasst das in der Spitalliste abgebildete Leistungsspektrum
+- b) Der Leistungserbringer stellt die Erfüllung des gesamten Spektrums des Leistungsauftrags und dessen Anforderungen sicher. Er ist zur Meldung an die Konkordatskantone verpflichtet, wenn der Leistungsauftrag nicht mehr vollumfänglich erbracht werden kann
+- c) Der Leistungserbringer darf die ihm erteilten Leistungsaufträge weder an Dritte übertragen noch durch diese ganz oder teilweise erfüllen lassen
+- d) Der Leistungsauftrag wird pro Spitalstandort vergeben
+- e) Die Änderung des Leistungsauftrags erfolgt durch Änderung der Spitalliste oder des Anhangs
 
-4
+<sup>2</sup> Aufnahmepflicht: Der Leistungserbringer ist verpflichtet, im Rahmen seiner Leistungsaufträge und Kapazitäten sämtliche Patientinnen und Patienten mit Wohnsitz in den Konkordatskantonen nach rechtsgleichen Kriterien, medizinischer Dringlichkeit und unabhängig von Alter, sozialem Status und Versicherungsklasse aufzunehmen und zu behandeln. Er hat seinen Betrieb so zu organisieren, dass die notwendigen Kapazitäten zur Aufnahme und Behandlung ausreichend sind.
 
-4
+<sup>3</sup> Behandlungsgrundsätze:
 
-4
+- a) Die Behandlungen der Patientinnen und Patienten erfolgen nach auf aktueller Evidenz beruhenden Leitlinien der nationalen Fachgesellschaften oder wenn solche fehlen, nach entsprechenden internationalen Leitlinien
+- b) Der Leistungserbringer orientiert sich am Grundsatz der Präferenz der ambulanten vor der stationären Behandlung und beschränkt sich in seinen Leistungen auf ein Mass, das im Interesse der Patientinnen und Patienten liegt und für den Behandlungszweck erforderlich ist
 
-4
+<sup>4</sup> Integrierte Versorgung:
 
-4
+- a) Ein Konzept zur Integrierten Versorgung ist vorhanden, insbesondere hat der Leistungserbringer die Kooperation mit anderen am Behandlungsprozess beteiligten Leistungserbringern schriftlich geregelt
+- b) Der Leistungserbringer bezieht bei der Behandlung das häusliche und berufliche Umfeld der Patientin/des Patienten mit ein, wo immer es dem Genesungsprozess förderlich ist, und verfügt über ein schriftlich geregeltes Ein- und Austrittsmanagement
 
-4
+<sup>5</sup> Tarifschutz/Finanzen:
 
-4
+- a) Der Leistungserbringer hält sich an die vertraglich oder behördlich festgelegten Tarife und Preise und verrechnet für Leistungen nach Bundesgesetz über die Krankenversicherung (KVG) keine weitergehenden Vergütungen
+- b) Die Ausrichtung allfälliger Zusatzentgelte steht nicht in direkter Abhängigkeit zu den Fallzahlen (Verbot ökonomischer Anreizsysteme)
+- c) Der Leistungserbringer ermittelt die tarifrelevanten Betriebs- und Investitionskosten nach ITARK und stellt den Kostenausweis dem Standortkanton zur Verfügung
+- d) Die Buchführung und Rechnungslegung erfolgen nach den gesetzlichen Grundlagen und branchenüblichen Standards
+- e) Der Leistungserbringer führt zudem eine Kostenrechnung, die sich nach den Vorgaben von REKOLE® richtet
+- f) Der Leistungserbringer lässt seine Jahresrechnung (Finanzbuchhaltung) jährlich durch eine unabhängige Revisionsgesellschaft prüfen und verpflichtet sich, die Buchführung gemäss den Rechnungslegungsgrundsätzen nach Swiss GAAP FER zu gestalten
 
-4
+<sup>6.</sup> Qualität und Qualitätssicherung:
 
-4
+- a) Der Leistungserbringer verfügt über das erforderliche qualifizierte Personal. Die ärztliche Klinikleitung verfügt über einen Facharzttitel FMH in Psychiatrie und Psychotherapie
+- b) Der Leistungserbringer verfügt über eine für die Erfüllung des Leistungsauftrags geeignete Infrastruktur und eine zweckentsprechende pharmazeutische Versorgung
+- c) Der Leistungserbringer trifft folgende Mindestmassnahmen zur Qualitätssicherung:
+  -  Er erfüllt die gesamtschweizerisch geltenden Verträge über die Qualitätsentwicklung (nationale Qualitätsverträge nach KVG)
+  -  Er verfügt über ein geeignetes Qualitätsmanagementsystem
+  -  Er verfügt über ein geeignetes internes Berichts- und Lernsystem und hat sich, wo ein solches besteht, einem gesamtschweizerisch einheitlichen Netzwerk zur Meldung von unerwünschten Ereignissen angeschlossen
+  -  Er verfügt über die Ausstattung, die erforderlich ist, um an nationalen Qualitätsmessungen teilzunehmen
+  -  Er verfügt über die Ausstattung zur Gewährleistung der Medikationssicherheit, insbesondere durch die elektronische Erfassung der verordneten und abgegebenen Arzneimittel
 
-4
+<sup>7</sup> Elektronisches Patientendossier: Der Leistungserbringer ist Mitglied einer zertifizierten Gemeinschaft oder Stammgemeinschaft gemäss Bundesgesetz über das elektronische Patientendossier (EPDG).
 
-4
+<sup>8</sup> Aus- und Weiterbildung: Der Leistungserbringer bietet Ausbildungsplätze im nicht-universitären Bereich an.
 
-4
+<sup>9</sup> Datenlieferung, Datenschutz, Datenarchivierung:
 
-4
+- a) Der Leistungserbringer liefert dem Bundesamt für Statistik zeitgerecht alle Daten, die benötigt werden, um die Anwendung der gesetzlichen Bestimmungen über die Wirtschaftlichkeit und Qualität der Leistungen zu überwachen
+- b) Der Leistungserbringer stellt dem Standortkanton die Kosten-, Leistungs- und weiteren Daten zu, die für die Umsetzung des Bundesgesetzes über die Krankenversicherung erforderlich sind. Die Datenlieferungen erfolgen in der erforderlichen Qualität und fristgerecht
+- c) Der Leistungserbringer liefert Daten an die von SwissDRG AG bezeichneten Stellen gemäss deren Vorgaben
+- d) Der Leistungserbringer gewährleistet die Einhaltung der Vorgaben gemäss kantonalem und Bundesrecht zu Datenschutz und Archivierungspflicht
 
-4
+<sup>10</sup> Controlling: Der Konkordatsrat des Psychiatriekonkordats Uri, Schwyz und Zug überprüft die Einhaltung der Leistungsaufträge. In diesem Zusammenhang sind ihm auf Anfrage hin alle erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen.
 
-4
+<sup>11</sup> Zahlungsmodalitäten: Rechnungsstellung und Vergütung des Kantonsanteils nach KVG erfolgen auf elektronischem Weg. Der Leistungserbringer informiert die Konkordatskantone in geeigneter Form über Rechnungskorrekturen und erstattet den entsprechenden Kantonsanteil zurück.
 
-4
+<sup>12</sup> Kündigung und Entzug der Leistungsaufträge:
 
-4
+- a) Der Leistungserbringer kann unter Einhaltung einer Frist von mindestens neun Monaten und mit Zustimmung des Konkordatsrats jeweils auf Ende Jahr von der Erfüllung des Leistungsauftrags ganz oder teilweise entbunden werden. Die Zustimmung kann insbesondere erteilt werden, wenn die Versorgung der Konkordatsbevölkerung gleichwohl sichergestellt ist oder der Leistungserbringer einen gleichwertigen Ersatz verbindlich anzubieten vermag
+- b) Ein Leistungsauftrag wird vorübergehend oder dauerhaft entzogen, wenn die Voraussetzungen für die Erteilung nicht mehr erfüllt sind. Er kann ebenfalls entzogen werden, wenn Auflagen und Bedingungen nicht eingehalten oder gesetzliche Bestimmungen verletzt werden. Der Entzug kann mit einer Übergangsfrist oder sofort erfolgen, je nach Schwere der Verletzung des Leistungsauftrags
+- c) Die Kündigung oder der Entzug eines Leistungsauftrags hat die Änderung der Spitalliste zur Folge
 
-Intelligenzminderung
+###### Artikel A2-2 Besondere Anforderungen
 
-4
+<sup>1</sup> Leistungsspektrum Grundversorger (F0 bis F99):
 
-4
+- a) Sofern der Leistungsauftrag sich auf alle Diagnosegruppen F0 bis F99 bezieht, führt der Leistungserbringer eine Notfallaufnahme. Insbesondere garantiert er die Aufnahme aller KVG-versicherten Personen mit Wohnsitz in einem der Konkordatskantone und räumt diesen Patientinnen und Patienten bei der Aufnahme erste Priorität ein
+- b) Im Falle der Vollbelegung verpflichtet sich der Grundversorger, die Suche nach einer anderen Klinik in Absprache mit der zuständigen Kantonsärztin oder dem zuständigen Kantonsarzt zu koordinieren
 
-Entwicklungsstörungen
+<sup>2</sup> Querschnittsbereich Gerontopsychiatrie: Sofern der Leistungsauftrag sich explizit auf den Querschnittsbereich Gerontopsychiatrie bezieht, stellt der Leistungserbringer die fachärztliche Expertise in diesem Bereich sicher.
 
-4
+<sup>3</sup> Querschnittsbereich Adoleszentenpsychiatrie: Sofern der Leistungsauftrag sich explizit auf den Querschnittsbereich Adoleszentenpsychiatrie (16 bis 18 Jahre) bezieht, stellt der Leistungserbringer die fachärztliche Expertise in diesem Bereich.
 
-4
+AB 21.11.2023
 
-4
+# Änderungstabelle - Nach Beschluss
 
-4
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 15.11.2022 | 01.01.2023 | Erlass | Erstfassung | AB 21.11.2023 |
+| 15.11.2022 | 01.01.2023 | Erlasstitel | geändert | AB 25.11.2022 |
+| 21.11.2023 | 01.01.2024 | Artikel A1-1 | totalrevidiert | AB 01.12.2023 |
 
-4
+# Änderungstabelle - Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.11.2022 | 01.01.2023 | Erstfassung | AB 21.11.2023 |
+| Erlasstitel | 15.11.2022 | 01.01.2023 | geändert | AB 25.11.2022 |
+| Artikel A1-1 | 21.11.2023 | 01.01.2024 | totalrevidiert | AB 01.12.2023 |
 
-Spitalliste Psychiatrie
-Psychiatriekonkordat
-Uri – Schwyz – Zug
-
-Clienia Litenheid (TG)
-
-Klinik Sonnenhof (SG)
-
-Jugendpsychiatrische
-Therapiestaton Kriens (LU)
-
-Akut- und Intensivstaton für
-Kinder und Jugendliche Luzern (LU)
-
-AMEOS Seeklinikum Brunnen (SZ)
-
-Frauenklinik am Meissenberg (ZG)
-
-Psychiatrische Klinik Zugersee
-der Triaplus AG (ZG)
-
-Anhang
-Spitalliste Psychiatrie des Psychiatriekonkordats Uri - Schwyz - Zug
-mit Anforderungen
-
-Leistungsbereiche
-Bezeichnung
-F0
-F1
-F2
-F3
-
-Diagnosegruppen
-
-F4
-F5
-F6
-F7
-F8
-F9
-
-F9
-9
-
-Organische, einschliesslich
-symptomatscher psychischer Störungen
-Psychische und Verhaltensstörungen durch
-psychotrope Substanzen
-Schizophrenie, schizotype
-und wahnhafe Störungen
-Affektve Störungen
-Neurotsche, Belastungsund somatoforme Störungen
-Verhaltensauffflligkeiten
-mit körperlichen Störungen und Faktoren
-Persönlichkeits- und Verhaltensstörungen
-
-Verhaltens- und emotonale Störungen mit Beginn
-in der Kindheit und Jugend
-Nicht nfher bezeichnete
-psychische
-Störungen
-
-6
-
-3
-
-Querschnitsbereiche
-
-20.3236
-Kinder- und Jugendpsychiatrie
-(bis 18 Jahre)
-Adoleszentenpsychiatrie
-(16 bis 18 Jahre)
-
-7, 8
-
-5, 8
-
-8
-
-2
-
-Erwachsenenpsychiatrie
-
-1
-
-Gerontopsychiatrie
-
-1
-
-2, 3
-
-1: Maximale Betenzahl für Personen ab 18 Jahren mit oohnsitz im Kanton Zug: 50
-2: Nur Frauen
-3: Maximale Betenzahl für Personen ab 18 Jahren mit oohnsitz im Kanton Zug: 10
-4: Der Leistungsaufrag ist nur vom Kanton Schwyz erteilt.
-5: Kinder im obligatorischen Schulalter
-6: Der Leistungsaufrag ist bezüglich Kinder von 10 bis 16 Jahre nur von den Kantonen Schwyz und
-Uri erteilt.
-7: Nur Kinder ab 10 Jahren
-8: Die Anforderungen richten sich nach den bisherigen Leistungsvereinbarungen der einzelnen
-Konkordatskantone.
-
-4
-
-20.3236
-Anforderungen an die Listenspitäler der Spitalliste Psychiatrie des Psychiatriekonkordats Uri - Schwyz - Zug
-GENERELLE ANFORDERUNGEN
-1.
-
-Leistungsauftrag
-
-a)
-
-Der Leistungsaufrag gilt unbefristet, sofern die Spitalliste nichts Anderes vorsieht, und umfasst das in der Spitalliste abgebildete Leistungsspektrum.
-Der Leistungserbringer stellt die Erfüllung des gesamten Spektrums des Leistungsaufrags und dessen Anforderungen sicher. Er ist zur Meldung an die
-Konkordatskantone verpfichtet, wenn der Leistungsaufrag nicht mehr vollumffnglich erbracht werden kann.
-Der Leistungserbringer darf die ihm erteilten Leistungsaufrfge weder an
-Drite übertragen noch durch diese ganz oder teilweise erfüllen lassen.
-Der Leistungsaufrag wird pro Spitalstandort vergeben.
-Die Änderung des Leistungsaufrags erfolgt durch Änderung der Spitalliste
-oder des Anhangs.
-
-b)
-
-c)
-d)
-e)
-2.
-
-Aufnahmepficht
-
-Der Leistungserbringer ist verpfichtet, im ahmen seiner Leistungsaufrfge und Kapazitften sfmtliche Patentnnen und Patenten mit oohnsitz in den Konkordatskantonen nach rechtsgleichen Kriterien, medizinischer Dringlichkeit und unabhfngig von Alter, sozialem Status und Versicherungsklasse aufzunehmen und zu behandeln. Er hat seinen Betrieb so zu organisieren, dass die notwendigen Kapazitften zur Aufnahme und Behandlung ausreichend sind.
-3.
-
-Behandlungsgrundsätze
-
-a)
-b)
-
-Die Behandlungen der Patentnnen und Patenten erfolgen nach auf aktueller
-Evidenz beruhenden Leitlinien der natonalen Fachgesellschafen oder wenn
-solche fehlen, nach entsprechenden internatonalen Leitlinien.
-Der Leistungserbringer orientert sich am Grundsatz der Prfferenz der ambulanten vor der statonfren Behandlung und beschrfnkt sich in seinen Leistungen auf ein Mass, das im Interesse der Patentnnen und Patenten liegt und
-für den Behandlungszweck erforderlich ist.
-
-4.
-
-Integrierte Versorgung
-
-a)
-
-Ein Konzept zur Integrierten Versorgung ist vorhanden, insbesondere hat der
-Leistungserbringer die Kooperaton mit anderen am Behandlungsprozess beteiligten Leistungserbringern schriflich geregelt.
-5
-
-20.3236
-b)
-
-Der Leistungserbringer bezieht bei der Behandlung das hfusliche und berufiche Umfeld der Patentnides Patenten mit ein, wo immer es dem Genesungsprozess förderlich ist, und verfügt über ein schriflich geregeltes Einund Austritsmanagement.
-
-5.
-
-Tarifschutz/Finanzen
-
-a)
-
-Der Leistungserbringer hflt sich an die vertraglich oder behördlich festgelegten Tarife und Preise und verrechnet für Leistungen nach Bundesgesetz über
-die Krankenversicherung (KVG) keine weitergehenden Vergütungen.
-Die Ausrichtung allfflliger Zusatzentgelte steht nicht in direkter Abhfngigkeit
-zu den Fallzahlen (Verbot ökonomischer Anreizsysteme).
-Der Leistungserbringer ermitelt die tarifrelevanten Betriebs- und Investtonskosten nach ITA _K und stellt den Kostenausweis dem Standortkanton zur
-Verfügung.
-Die Buchführung und echnungslegung erfolgen nach den gesetzlichen
-Grundlagen und branchenüblichen Standards.
-Der Leistungserbringer führt zudem eine Kostenrechnung, die sich nach den
-Vorgaben von EKOLE® richtet.
-Der Leistungserbringer lfsst seine Jahresrechnung (Finanzbuchhaltung) jfhrlich durch eine unabhfngige evisionsgesellschaf prüfen und verpfichtet
-sich, die Buchführung gemfss den echnungslegungsgrundsftzen nach Swiss
-GAAP FE zu gestalten.
-
-b)
-c)
-d)
-e)
-f)
-
-6.
-
-Qualität und Qualitätssicherung
-
-a)
-
-Der Leistungserbringer verfügt über das erforderliche qualifzierte Personal.
-Die frztliche Klinikleitung verfügt über einen Facharzttel FMH in Psychiatrie
-und Psychotherapie.
-Der Leistungserbringer verfügt über eine für die Erfüllung des Leistungsauftrags geeignete Infrastruktur und eine zweckentsprechende pharmazeutsche
-Versorgung.
-Der Leistungserbringer trif folgende Mindestmassnahmen zur Qualitftssicherung:
-- Er erfüllt die gesamtschweizerisch geltenden Vertrfge über die Qualitftsentwicklung (natonale Qualitftsvertrfge nach KVG).
-- Er verfügt über ein geeignetes Qualitftsmanagementsystem.
-- Er verfügt über ein geeignetes internes Berichts- und Lernsystem und hat
-sich, wo ein solches besteht, einem gesamtschweizerisch einheitlichen
-Netzwerk zur Meldung von unerwünschten Ereignissen angeschlossen.
-- Er verfügt über die Ausstatung, die erforderlich ist, um an natonalen
-Qualitftsmessungen teilzunehmen.
-
-b)
-c)
-
-6
-
-20.3236
--
-
-7.
-
-Er verfügt über die Ausstatung zur Gewfhrleistung der Medikatonssicherheit, insbesondere durch die elektronische Erfassung der verordneten und abgegebenen Arzneimitel.
-
-Elektronisches Patentendossier
-
-Der Leistungserbringer ist Mitglied einer zertfzierten Gemeinschaf oder Stammgemeinschaf gemfss Bundesgesetz über das elektronische Patentendossier
-(EPDG).
-8.
-
-Aus- und Weiterbildung
-
-Der Leistungserbringer bietet Ausbildungsplftze im nicht-universitfren Bereich an.
-9.
-
-Datenlieferung, Datenschutz, Datenarchivierung
-
-a) Der Leistungserbringer liefert dem Bundesamt für Statstk zeitgerecht alle
-Daten, die benötgt werden, um die Anwendung der gesetzlichen Bestmmungen über die oirtschaflichkeit und Qualitft der Leistungen zu überwachen.
-b) Der Leistungserbringer stellt dem Standortkanton die Kosten-, Leistungs- und
-weiteren Daten zu, die für die Umsetzung des Bundesgesetzes über die
-Krankenversicherung erforderlich sind. Die Datenlieferungen erfolgen in der erforderlichen Qualitft und fristgerecht.
-c) Der Leistungserbringer liefert Daten an die von SwissD G AG bezeichneten Stellen gemfss deren Vorgaben.
-d) Der Leistungserbringer gewfhrleistet die Einhaltung der Vorgaben gemfss kantonalem und Bundesrecht zu Datenschutz und Archivierungspficht.
-10. Controlling
-Der Konkordatsrat des Psychiatriekonkordats Uri, Schwyz und Zug überprüf die
-Einhaltung der Leistungsaufrfge. In diesem Zusammenhang sind ihm auf Anfrage
-hin alle erforderlichen Auskünfe zu erteilen und Unterlagen vorzulegen.
-11. Zahlungsmodalitäten
-echnungsstellung und Vergütung des Kantonsanteils nach KVG erfolgen auf elektronischem oeg. Der Leistungserbringer informiert die Konkordatskantone in geeigneter Form über echnungskorrekturen und erstatet den entsprechenden Kantonsanteil zurück.
-12. Kündigung und Entzug der Leistungsaufträge
-
-7
-
-20.3236
-a) Der Leistungserbringer kann unter Einhaltung einer Frist von mindestens neun
-Monaten und mit Zustmmung des Konkordatsrats jeweils auf Ende Jahr von
-der Erfüllung des Leistungsaufrags ganz oder teilweise entbunden werden. Die
-Zustmmung kann insbesondere erteilt werden, wenn die Versorgung der Konkordatsbevölkerung gleichwohl sichergestellt ist oder der Leistungserbringer
-einen gleichwertgen Ersatz verbindlich anzubieten vermag.
-b) Ein Leistungsaufrag wird vorübergehend oder dauerhaf entzogen, wenn die
-Voraussetzungen für die Erteilung nicht mehr erfüllt sind. Er kann ebenfalls entzogen werden, wenn Aufagen und Bedingungen nicht eingehalten oder gesetzliche Bestmmungen verletzt werden. Der Entzug kann mit einer Übergangsfrist
-oder sofort erfolgen, je nach Schwere der Verletzung des Leistungsaufrags.
-c) Die Kündigung oder der Entzug eines Leistungsaufrags hat die Änderung der
-Spitalliste zur Folge.
-BESONDERE ANFORDERUNGEN
-13. Leistungsspektrum Grundversorger (F0 bis F99)
-Sofern der Leistungsaufrag sich auf alle Diagnosegruppen F0 bis F99 bezieht, führt
-der Leistungserbringer eine Notallaufnahme. Insbesondere garantert er die Aufnahme aller KVG-versicherten Personen mit oohnsitz in einem der Konkordatskantone und rfumt diesen Patentnnen und Patenten bei der Aufnahme erste Prioritft ein.
-Im Falle der Vollbelegung verpfichtet sich der Grundversorger, die Suche nach einer anderen Klinik in Absprache mit der zustfndigen Kantonsfrztn oder dem zustfndigen Kantonsarzt zu koordinieren.
-14. Querschnitsbereich Gerontopsychiatrie
-Sofern der Leistungsaufrag sich explizit auf den Querschnitsbereich Gerontopsychiatrie bezieht, stellt der Leistungserbringer die fachfrztliche Expertse in diesem Bereich sicher.
-15. Querschnitsbereich Adoleszentenpsychiatrie
-Sofern der Leistungsaufrag sich explizit auf den Querschnitsbereich Adoleszentenpsychiatrie (16 bis 18 Jahre) bezieht, stellt der Leistungserbringer die fachfrztliche
-Expertse in diesem Bereich.
-
-8
+[^1]: Die Änderungen wurden in den entsprechenden Erlass eingefügt.
