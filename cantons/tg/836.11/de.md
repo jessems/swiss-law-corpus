@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "836.11"
-title: "Verordnung des Regierungsrates zum Gesetz über die Familienzulagen"
+title: "Familienzulagenverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211825/de"
+version: "2024-01-01"
+source: "https://www.lexfind.ch/tolv/237401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "pdf"
 ---
 
 836.11
 
-Verordnung des Regierungsrates zum Gesetz über die
-Familienzulagen * (TG FamZV)
-vom 11. November 2008 (Stand 1. Januar 2022)
+Familienzulagenverordnung * (TG FamZV)
+vom 11. November 2008 (Stand 1. Januar 2024)
 
 § 1
 Pflichten des Arbeitgebers
@@ -38,6 +37,7 @@ Garantie für die Erfüllung ihrer Verpflichtungen.
 Verwendung von Liquidationsüberschüssen
 1 Bei Auflösungen und Zusammenschlüssen von Familienausgleichskassen sind Liquidationsüberschüsse zur Deckung von nachträglich geltend gemachten Familienzulagen zu verwenden.
 2 Nach Ablauf der Verjährungsfrist befinden die Trägerverbände im bundesrechtlichen Rahmen über die Verwendung der verbliebenen Überschüsse.
+3 Die Verjährungsfrist muss nicht abgewartet werden, wenn eine ausreichende Sicherheit besteht, insbesondere wenn eine andere Familienausgleichskasse die Deckung von nachträglich geltend gemachten Familienzulagen garantiert.
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -46,9 +46,6 @@ Verwendung von Liquidationsüberschüssen
 836.11
 
 TG FamZV
-
-Die Verjährungsfrist muss nicht abgewartet werden, wenn eine ausreichende Sicherheit besteht, insbesondere wenn eine andere Familienausgleichskasse die Deckung von nachträglich geltend gemachten Familienzulagen garantiert.
-3
 
 § 5
 Revisionsbericht
@@ -65,20 +62,32 @@ Arbeitgeber andererseits sind separat auszuweisen. *
 2 Die Verwaltungskosten sind im Beitragssatz enthalten und separat auszuweisen.
 § 7a *
 Finanzierung der Familienzulagen für Nichterwerbstätige
-1 Nichterwerbstätige haben einen Anteil von 34 % ihrer AHV-Beiträge zu leisten,
-sofern diese den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Altersund Hinterlassenenversicherung1) übersteigen. *
+1 Nichterwerbstätige leisten einen prozentualen Anteil ihrer AHV-Beiträge, sofern
+diese den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung1) übersteigen. *
+2 Die Höhe des prozentualen Anteils wird jährlich für das Folgejahr berechnet und
+auf eine Dezimalstelle gerundet. *
+3 Er entspricht dem auf der Grundlage der vorangehenden acht Jahre ermittelten Verhältnis der durchschnittlich von der kantonalen Familienausgleichskasse geleisteten
+Aufwendungen für die Familienzulagen an Nichterwerbstätige und der durchschnittlichen Gesamtsumme der eingenommenen Beiträge der Nichterwerbstätigen aus der
+AHV. *
 § 8
 Vergütung
 1 Der Kanton vergütet der kantonalen Familienausgleichskasse monatlich die an
 Nichterwerbstätige ausgerichteten Familienzulagen, soweit sie nicht durch deren
 Beiträge abgedeckt sind.
-§ 9–10 * …
 
 1)
 
 2
 
 SR 831.10
+
+TG FamZV
+
+836.11
+
+§ 9–10 * …
+
+3
 
 836.11
 
@@ -88,6 +97,7 @@ TG FamZV
 Element
 Erlass
 Erlasstitel
+Erlasstitel
 § 3 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1
@@ -95,12 +105,18 @@ Erlasstitel
 § 7 Abs. 1bis
 § 7a
 § 7a Abs. 1
+§ 7a Abs. 1
+§ 7a Abs. 2
+§ 7a Abs. 3
 §9
 § 10
+
+4
 
 Beschluss
 11.11.2008
 19.05.2020
+04.07.2023
 26.10.2021
 03.05.2011
 18.12.2012
@@ -108,12 +124,16 @@ Beschluss
 18.12.2012
 10.04.2018
 19.05.2020
+04.07.2023
+04.07.2023
+04.07.2023
 19.05.2020
 19.05.2020
 
 Inkrafttreten
 01.01.2009
 01.01.2021
+01.01.2024
 01.01.2022
 01.01.2012
 01.01.2013
@@ -121,6 +141,9 @@ Inkrafttreten
 01.01.2013
 01.01.2019
 01.01.2021
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2021
 01.01.2021
 
@@ -131,15 +154,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 
 Amtsblatt
 ABl. 47/2008
 22/2020
+27/2023
 43/2021
 18/2011
 51/2012
@@ -147,7 +175,8 @@ ABl. 47/2008
 51/2012
 15/2018
 22/2020
+27/2023
+27/2023
+27/2023
 22/2020
 22/2020
-
-3
