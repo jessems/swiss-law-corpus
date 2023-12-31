@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Legge federale del 25 settembre 2020 sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all'epidemia di COVID-19 (Legge COVID-19)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20230101-it-xml-8.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20240101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sulle basi legali delle ordinanze del Consiglio federale <br>v
 
 (Legge COVID-19)
 
-del 25 settembre 2020 (Stato 1° gennaio 2023)
+del 25 settembre 2020 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -64,9 +64,11 @@ Per garantire un approvvigionamento sufficiente della popolazione con materiale 
 
 <sup>4</sup> ...
 
-- [tab] <sup>4bis</sup> Al fine di rafforzare i servizi del settore sanitario nella crisi da COVID‑19, i Cantoni finanziano le riserve di capacità necessarie per far fronte ai picchi di attività. Definiscono le capacità necessarie previa consultazione della Confederazione.[^11]
-- [tab] <sup>4ter</sup> Il Consiglio federale può obbligare i Cantoni a notificare le loro capacità nell’assistenza sanitaria, segnatamente il numero complessivo e l’occupazione dei posti letto ospedalieri destinati al trattamento dei malati di COVID‑19.[^12]
-- [tab] <sup>5</sup> e <sup>6</sup> ...
+<sup>4bis</sup> Al fine di rafforzare i servizi del settore sanitario nella crisi da COVID‑19, i Cantoni finanziano le riserve di capacità necessarie per far fronte ai picchi di attività. Definiscono le capacità necessarie previa consultazione della Confederazione.[^11]
+
+<sup>4ter</sup> Il Consiglio federale può obbligare i Cantoni a notificare le loro capacità nell’assistenza sanitaria, segnatamente il numero complessivo e l’occupazione dei posti letto ospedalieri destinati al trattamento dei malati di COVID‑19.[^12]
+
+<sup>5 e <sup>6</sup></sup> ...
 
 <sup>6bis</sup> ...[^13]
 
@@ -74,7 +76,7 @@ Per garantire un approvvigionamento sufficiente della popolazione con materiale 
 
 La Confederazione adotta i provvedimenti seguenti di concerto con i Cantoni:
 
-- [tab] a. a c. ...
+- a. a c. ...
 - d.[^14] ...
 - e. ...
 
@@ -86,7 +88,7 @@ La Confederazione adotta i provvedimenti seguenti di concerto con i Cantoni:
 
 <sup>1</sup> Il Consiglio federale può ordinare provvedimenti per la protezione dei lavoratori particolarmente a rischio. Può in particolare imporre i relativi obblighi ai datori di lavoro, segnatamente quello di permettere ai lavoratori particolarmente a rischio di adempiere da casa i loro obblighi lavorativi o di svolgere un lavoro alternativo equivalente.[^18]
 
-<sup>2</sup> a <sup>4</sup>...
+<sup>2 a <sup>4</sup></sup> ...
 
 ###### Art. 4a[^19]
 
@@ -161,11 +163,11 @@ I servizi e le persone seguenti sono tenuti a fornire ai servizi competenti dei 
 
 ###### Art. 12b[^41] Provvedimenti nel settore dello sport: contributi a fondo perso per club degli sport di squadra di livello professionistico e semiprofessionistico
 
-<sup>1</sup> a <sup>4</sup> ...
+<sup>1 a <sup>4</sup></sup> ...
 
 <sup>5</sup> ...[^42]
 
-<sup>6</sup> e <sup>7</sup> ...
+<sup>6 e <sup>7</sup></sup> ...
 
 <sup>8</sup> Se le condizioni di cui al capoverso 6 lettera a o d oppure l’obbligo di cui al capoverso 7 primo periodo non sono osservati, la restituzione dei contributi è retta dalla legge del 5 ottobre 1990[^43] sui sussidi. Se le condizioni di cui al capoverso 6 lettera b o c non sono osservate, il club è tenuto a restituire quanto eccede il 50 per cento delle entrate non realizzate dalla biglietteria secondo il capoverso 4.[^44]
 
@@ -185,39 +187,37 @@ I servizi e le persone seguenti sono tenuti a fornire ai servizi competenti dei 
 
 Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 giugno 1982[^50] sull’assicurazione contro la disoccupazione (LADI) con riguardo a:
 
-- a.[^51] il diritto all’indennità per lavoro ridotto dei formatori professionali che si occupano di apprendisti e il versamento di tale indennità;
-- b.[^52] la non considerazione dei periodi di conteggio a partire dal 1° marzo 2020 nei quali la perdita di lavoro è ammontata a oltre l’85 per cento dell’orario normale di lavoro dell’azienda (art. 35 cpv. 1<sup>bis</sup> LADI);
-- c.[^53] il prolungamento del termine quadro per la riscossione della prestazione e per il periodo di contribuzione degli assicurati che, tra il 1° marzo e il 31 agosto 2020, hanno avuto diritto a un massimo di 120 indennità giornaliere supplementari;
+- a.[^51] ...
+- b.[^52] ...
+- c.[^53] ...
 - d.[^54] ...
 - e.[^55] ...
-- [tab] f. e g.[^56]...
+- f. e g.[^56] ...
 - h.[^57] ...
 
-<sup>2</sup> A tutte le persone aventi diritto all’indennità secondo la LADI è riconosciuto per i periodi di controllo di marzo, aprile e maggio 2021 un massimo di 66 indennità giornaliere supplementari. Queste indennità non sono computate nell’attuale numero massimo di indennità giornaliere di cui all’articolo 27 LADI.[^58]
+<sup>2 e <sup>3</sup></sup> ...[^58]
 
-<sup>3</sup> Per gli assicurati che hanno diritto alle indennità giornaliere supplementari di cui al capoverso 2, il termine quadro per la riscossione della prestazione è prolungato della durata corrispondente al periodo di riscossione delle indennità giornaliere supplementari. Il termine quadro per il periodo di contribuzione è prolungato all’occorrenza della stessa durata.[^59]
+###### Art. 17a[^59]
 
-###### Art. 17a[^60]
+###### Art. 17b[^60]
 
-###### Art. 17b[^61]
+###### Art. 17c[^61]
 
-###### Art. 17c[^62]
+###### Art. 17d[^62]
 
-###### Art. 17d[^63]
+###### Art. 18[^63]
 
-###### Art. 18[^64]
-
-###### Art. 19[^65] Esecuzione
+###### Art. 19[^64] Esecuzione
 
 <sup>1</sup> Il Consiglio federale disciplina l’esecuzione dei provvedimenti previsti dalla presente legge.
 
-<sup>2</sup> Il Consiglio federale disciplina il conteggio, la gestione e l’esecuzione delle pretese dei Cantoni alla partecipazione della Confederazione a provvedimenti per i casi di rigore per gli anni 2020, 2021 e 2022 conformemente all’articolo 12.[^66]
+<sup>2</sup> Il Consiglio federale disciplina il conteggio, la gestione e l’esecuzione delle pretese dei Cantoni alla partecipazione della Confederazione a provvedimenti per i casi di rigore per gli anni 2020, 2021 e 2022 conformemente all’articolo 12.[^65]
 
-###### Art. 19a[^67]
+###### Art. 19a[^66]
 
 ###### Art. 20 Modifica di un altro atto normativo
 
-...[^68]
+...[^67]
 
 ###### Art. 21 Referendum, entrata in vigore e durata di validità
 
@@ -231,17 +231,17 @@ Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 
 
 <sup>5</sup> L’articolo 15 ha effetto sino al 30 giugno 2021.
 
-<sup>6</sup> La durata di validità dell’articolo 1 di cui al capoverso 4 è prorogata sino al 31 dicembre 2031.[^69]
+<sup>6</sup> La durata di validità dell’articolo 1 di cui al capoverso 4 è prorogata sino al 31 dicembre 2031.[^68]
 
-<sup>7</sup> La durata di validità degli articoli 17 lettere a e c di cui al capoverso 4 è prorogata sino al 31 dicembre 2023.[^70]
+<sup>7</sup> La durata di validità degli articoli 17 lettere a e c di cui al capoverso 4 è prorogata sino al 31 dicembre 2023.[^69]
 
-<sup>8</sup> La durata di validità dell’articolo 9 lettera c è prorogata sino al 31 dicembre 2031.[^71]
+<sup>8</sup> La durata di validità dell’articolo 9 lettera c è prorogata sino al 31 dicembre 2031.[^70]
 
-<sup>9</sup> In deroga al capoverso 2, l’articolo 17 lettera e entra retroattivamente in vigore il 1° settembre 2020 con effetto sino al 31 dicembre 2021.[^72]
+<sup>9</sup> In deroga al capoverso 2, l’articolo 17 lettera e entra retroattivamente in vigore il 1° settembre 2020 con effetto sino al 31 dicembre 2021.[^71]
 
-<sup>10</sup> La durata di validità dell’articolo 15 di cui al capoverso 5 è prorogata sino al 31 dicembre 2021.[^73]
+<sup>10</sup> La durata di validità dell’articolo 15 di cui al capoverso 5 è prorogata sino al 31 dicembre 2021.[^72]
 
-<sup>11</sup> La durata di validità dell’articolo 15 di cui al capoverso 10 è prorogata sino al 31 dicembre 2022.[^74]
+<sup>11</sup> La durata di validità dell’articolo 15 di cui al capoverso 10 è prorogata sino al 31 dicembre 2022.[^73]
 
 [^1]: RS 101
 [^2]: FF 2020 5797
@@ -300,20 +300,19 @@ Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 
 [^55]: In vigore sino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
 [^56]: Introdotte dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2020 5821; 2021 878 II cpv. 2; FF 2020 7713; 2021 2515).
 [^57]: Introdotta dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022 (RU 2021 153; FF 2021 285).
-[^58]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2023 (RU 2021 153; FF 2021 285).
-[^59]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2023 (RU 2021 153; FF 2021 285).
-[^60]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 31 dic. 2022 (RU 2020 5821; 2021 153, 354, 878 II cpv. 2; FF 2020 7713; 2021 285, 1093, 2515). Correzione della Commissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
-[^61]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi) (RU 2021 153; FF 2021 285). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
-[^62]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022 (RU 2021 153; FF 2021 285).
-[^63]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515).
-[^64]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
-[^65]: In vigore sino al 31 dic. 2031 (RU 2021 878 II cpv. 3; FF 2021 2515).
-[^66]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2031 (RU 2021 878; FF 2021 2515).
-[^67]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
-[^68]: La mod. può essere consultata alla RU 2020 3835.
+[^58]: Introdotti dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2023 (RU 2021 153; FF 2021 285).
+[^59]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 31 dic. 2022 (RU 2020 5821; 2021 153, 354, 878 II cpv. 2; FF 2020 7713; 2021 285, 1093, 2515). Correzione della Commissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
+[^60]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi) (RU 2021 153; FF 2021 285). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
+[^61]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022 (RU 2021 153; FF 2021 285).
+[^62]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2021, prorogato sino al 31 dic. 2022 (RU 2021 153, 878 II cpv. 2; FF 2021 285, 2515).
+[^63]: In vigore sino al 31 dic. 2021 (art. 21 cpv. 2).
+[^64]: In vigore sino al 31 dic. 2031 (RU 2021 878 II cpv. 3; FF 2021 2515).
+[^65]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2031 (RU 2021 878; FF 2021 2515).
+[^66]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
+[^67]: La mod. può essere consultata alla RU 2020 3835.
+[^68]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
 [^69]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
 [^70]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
-[^71]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; 2021 924; FF 2020 7713).
-[^72]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; FF 2020 7713).
-[^73]: Introdotto dal n. I della LF del 18 giu. 2021 (Indennità per perdita di guadagno, sport e limitazioni della capienza), in vigore dal 19 giu. 2021 (RU 2021 354; FF 2021 1093).
-[^74]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 878; FF 2021 2515).
+[^71]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 (RU 2020 5821; FF 2020 7713).
+[^72]: Introdotto dal n. I della LF del 18 giu. 2021 (Indennità per perdita di guadagno, sport e limitazioni della capienza), in vigore dal 19 giu. 2021 (RU 2021 354; FF 2021 1093).
+[^73]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 878; FF 2021 2515).
