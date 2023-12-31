@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Ordinanza del 22 giugno 2011 concernente la vigilanza nella previdenza professionale (OPP 1)"
 short: "OPP 1"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2011-460-20230123-it-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2011-460-20240101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la vigilanza nella previdenza professionale
 
 (OPP 1)
 
-del 10 e 22 giugno 2011 (Stato 23 gennaio 2023)
+del 10 e 22 giugno 2011 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -49,7 +49,7 @@ L’elenco contiene:
 - a. il registro della previdenza professionale di cui all’articolo 48 LPP;
 - b. la lista degli istituti di previdenza non registrati e degli istituti dediti alla previdenza professionale.
 
-<sup>3</sup> Ogni iscrizione nell’elenco deve indicare la denominazione e l’indirizzo dell’istituto, nonché la data della decisione relativa all’assunzione della vigilanza. Per ogni iscrizione nella lista va inoltre indicato se si tratta di un istituto di previdenza la cui attività è limitata alla previdenza sovraobbligatoria, di un istituto di libero passaggio o di un istituto del pilastro 3a.
+<sup>3</sup> Ogni iscrizione nell’elenco deve indicare il numero d’identificazione delle imprese, la denominazione e l’indirizzo dell’istituto, nonché la data della decisione relativa all’assunzione della vigilanza. Per ogni iscrizione nell’elenco va inoltre indicato se si tratta di un istituto di previdenza la cui attività è limitata alla previdenza sovraobbligatoria, di un istituto di libero passaggio o di un istituto del pilastro 3a[^2]
 
 <sup>4</sup> L’elenco è pubblico ed è pubblicato in Internet.
 
@@ -87,28 +87,19 @@ I costi della Commissione di alta vigilanza e della sua segreteria si compongono
 - b. dalla vigilanza sulle fondazioni d’investimento, sul fondo di garanzia e sull’istituto collettore;
 - c. dalle prestazioni fornite dall’Ufficio federale delle assicurazioni sociali (UFAS) per la Commissione di alta vigilanza e per la segreteria.
 
-<sup>2</sup> I costi sono coperti interamente per mezzo di tasse ed emolumenti.[^2]
+<sup>2</sup> I costi sono coperti interamente per mezzo di tasse ed emolumenti.[^3]
 
-<sup>3</sup> La Commissione di alta vigilanza fissa l’importo della tassa di vigilanza annuale di cui agli articoli 7 capoverso 1 lettera b e 8 capoverso 1 in base ai costi sostenuti da essa e dalla sua segreteria durante l’esercizio corrispondente.[^3]
+<sup>3</sup> La Commissione di alta vigilanza determina i costi sostenuti da essa e dalla sua segreteria durante l’esercizio corrispondente e li imputa alle tasse di vigilanza annuali di cui agli articoli 7 capoverso 1 e 8 capoverso 1.[^4]
 
-###### Art. 7[^4] Tassa di vigilanza a carico delle autorità di vigilanza
+###### Art. 7[^5] Tassa di vigilanza per la vigilanza sistemica e l’alta vigilanza
 
-<sup>1</sup>
+<sup>1</sup> La tassa di vigilanza per la vigilanza sistemica e l’alta vigilanza sulle autorità di vigilanza copre i costi della Commissione di alta vigilanza e della sua segreteria, nella misura in cui detti costi non sono coperti dagli introiti degli emolumenti per decisioni e servizi, nonché le spese del fondo di garanzia per la riscossione della tassa presso gli istituti di previdenza conformemente all’articolo 56 capoverso 1 lettera i LPP.
 
-La tassa di vigilanza a carico delle autorità di vigilanza per l’esercizio si compone di:
+<sup>2</sup> Essa ammonta al massimo a 6 franchi per milione di franchi della somma delle prestazioni d’uscita regolamentari di tutti gli assicurati e del decuplo di tutte le rendite degli istituti di previdenza assoggettati alla legge del 17 dicembre 1993[^6] sul libero passaggio, secondo quanto risulta dai loro conti d’esercizio dell’esercizio per il quale è dovuta la tassa di vigilanza.
 
-- a. una tassa di base di 300 franchi per ogni istituto di previdenza soggetto a vigilanza che sottostà alla legge del 17 dicembre 1993[^5] sul libero passaggio;
-- b. una tassa supplementare.
+<sup>3</sup> La Commissione di alta vigilanza fattura al fondo di garanzia le tasse di vigilanza da versare al più tardi nove mesi dopo la chiusura del suo esercizio.
 
-<sup>2</sup> La tassa supplementare copre i costi della Commissione di alta vigilanza e della sua segreteria per l’attività di alta vigilanza, nella misura in cui detti costi non sono coperti dagli introiti della tassa di base e degli emolumenti. Essa ammonta al massimo a 80 centesimi per ogni assicurato attivo affiliato all’istituto di previdenza soggetto a vigilanza e per ogni rendita versata dall’istituto di previdenza.
-
-<sup>3</sup> La Commissione di alta vigilanza fattura la tassa di vigilanza alle autorità di vigilanza nove mesi dopo la chiusura del suo esercizio.
-
-<sup>4</sup> Il giorno di riferimento per la rilevazione del numero degli istituti di previdenza, degli assicurati attivi e delle rendite versate è il 31 dicembre dell’anno precedente l’esercizio in questione.
-
-<sup>5</sup> Per gli istituti di previdenza in liquidazione, la tassa viene prelevata l’ultima volta per l’esercizio in cui è emessa la decisione di liquidazione.
-
-###### Art. 8[^6] Tassa di vigilanza a carico del fondo di garanzia, dell’istituto <br>collettore e delle fondazioni d’investimento
+###### Art. 8[^7] Tassa di vigilanza a carico del fondo di garanzia, dell’istituto <br>collettore e delle fondazioni d’investimento
 
 <sup>1</sup>
 
@@ -140,8 +131,8 @@ La tassa di vigilanza a carico del fondo di garanzia, dell’istituto collettore
 | e. scioglimento di una fondazione d’investimento | 1 500–20 000 |
 | f. fusione di fondazioni d’investimento | 1 000–30 000 |
 | g. provvedimenti di vigilanza | 200–50 000 |
-| h.[^7] abilitazione dei periti in materia di previdenza professionale | 500– 5 000 |
-| i.[^8] dichiarazione di abilitazione per le persone e istituzioni di cui all’articolo 48*f*capoverso 5 dell’ordinanza del 18 aprile 1984[^9] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità | 500– 5 000 |
+| h.[^8] abilitazione dei periti in materia di previdenza professionale | 500– 5 000 |
+| i.[^9] dichiarazione di abilitazione per le persone e istituzioni di cui all’articolo 48*f*capoverso 5 dell’ordinanza del 18 aprile 1984[^10] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità | 500– 5 000 |
 
 <sup>2</sup> La tariffa oraria in funzione del tempo impiegato è di 250 franchi.
 
@@ -153,7 +144,7 @@ La tassa di vigilanza a carico del fondo di garanzia, dell’istituto collettore
 
 ###### Art. 11 Ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^10] sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^11] sugli emolumenti.
 
 # Sezione 4: Disposizioni per la costituzione di istituti di previdenza professionale
 
@@ -176,12 +167,12 @@ Devono fornire in particolare i seguenti documenti:
 
 Ai fini della verifica dell’integrità e della lealtà dei responsabili, gli istituti di previdenza e gli istituti dediti alla previdenza professionale devono inoltre fornire all’autorità di vigilanza i documenti seguenti:
 
-- a.[^11] per le persone fisiche: informazioni riguardanti cittadinanza, domicilio, partecipazioni qualificate ad altre società, procedimenti giudiziari e amministrativi pendenti, nonché un curriculum vitae firmato, referenze e un estratto per privati del casellario giudiziale informatizzato VOSTRA;
+- a.[^12] per le persone fisiche: informazioni riguardanti cittadinanza, domicilio, partecipazioni qualificate ad altre società, procedimenti giudiziari e amministrativi pendenti, nonché un curriculum vitae firmato, referenze e un estratto per privati del casellario giudiziale informatizzato VOSTRA;
 - b. per le società: gli statuti, un estratto del registro di commercio o un’attestazione corrispondente, una descrizione dell’attività, della situazione finanziaria e, all’occorrenza, della struttura del gruppo, nonché indicazioni su procedimenti giudiziari e amministrativi conclusi o pendenti.
 
 ###### Art. 13 Verifica da parte dell’autorità di vigilanza
 
-<sup>1</sup> L’autorità di vigilanza verifica se l’organizzazione prevista, la gestione, nonché l’amministrazione e l’investimento del patrimonio sono conformi alle disposizioni legali e regolamentari, in particolare se la struttura organizzativa, i processi e la suddivisione dei compiti sono disciplinati in modo chiaro e sufficiente e se sono rispettati gli articoli 51*b* capoverso 2 LPP e 48*h* dell’ordinanza del 18 aprile 1984[^12] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+<sup>1</sup> L’autorità di vigilanza verifica se l’organizzazione prevista, la gestione, nonché l’amministrazione e l’investimento del patrimonio sono conformi alle disposizioni legali e regolamentari, in particolare se la struttura organizzativa, i processi e la suddivisione dei compiti sono disciplinati in modo chiaro e sufficiente e se sono rispettati gli articoli 51*b* capoverso 2 LPP e 48*h* dell’ordinanza del 18 aprile 1984[^13] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 <sup>2</sup> Nel verificare i regolamenti di previdenza l’autorità di vigilanza controlla in particolare che le prestazioni regolamentari e il loro finanziamento si basino su un rapporto del perito in materia di previdenza professionale dal quale risulti che l’equilibrio finanziario è garantito.
 
@@ -189,7 +180,7 @@ Ai fini della verifica dell’integrità e della lealtà dei responsabili, gli i
 
 Nel verificare l’integrità e la lealtà dei responsabili tiene conto in particolare:
 
-- a.[^13] delle condanne penali che figurano nell’estratto per privati del casellario giudiziale informatizzato VOSTRA;
+- a.[^14] delle condanne penali che figurano nell’estratto per privati del casellario giudiziale informatizzato VOSTRA;
 - b. degli attestati di carenza beni esistenti;
 - c. dei procedimenti giudiziari e amministrativi pendenti.
 
@@ -255,18 +246,18 @@ Al momento della costituzione il patrimonio di dotazione della fondazione d’in
 
 Sono abrogate:
 
-- 1. l’ordinanza del 29 giugno 1983[^14] concernente la vigilanza sugli istituti di previdenza e la loro registrazione;
-- 2. l’ordinanza del 17 ottobre 1984[^15] sulle tasse per la vigilanza di istituti della previdenza professionale, con effetto dal 31 dicembre 2014.
+- 1. l’ordinanza del 29 giugno 1983[^15] concernente la vigilanza sugli istituti di previdenza e la loro registrazione;
+- 2. l’ordinanza del 17 ottobre 1984[^16] sulle tasse per la vigilanza di istituti della previdenza professionale, con effetto dal 31 dicembre 2014.
 
 ###### Art. 24 Modifica del diritto vigente
 
-...[^16]
+...[^17]
 
 ###### Art. 25 Disposizioni transitorie
 
 <sup>1</sup> L’autorità cantonale di vigilanza informa la Commissione di alta vigilanza in merito alla sua costituzione in quanto istituto di diritto pubblico dotato di personalità giuridica propria conformemente all’articolo 61 LPP.
 
-<sup>2</sup> L’ordinanza del 17 ottobre 1984[^17] sulle tasse per la vigilanza di istituti della previdenza professionale si applica alle tasse a carico degli istituti posti sotto la vigilanza diretta dell’UFAS fintanto che la vigilanza su questi istituti non è stata trasferita alle autorità cantonali di vigilanza.
+<sup>2</sup> L’ordinanza del 17 ottobre 1984[^18] sulle tasse per la vigilanza di istituti della previdenza professionale si applica alle tasse a carico degli istituti posti sotto la vigilanza diretta dell’UFAS fintanto che la vigilanza su questi istituti non è stata trasferita alle autorità cantonali di vigilanza.
 
 <sup>3</sup> Nell’anno del trasferimento della vigilanza, la tassa di vigilanza annuale prevista dal diritto anteriore è dovuta *pro rata temporis* fino alla data del trasferimento. Sulla base dell’ultimo rapporto annuale fornitogli dall’istituto, l’UFAS stabilisce la tassa di vigilanza nella decisione relativa al trasferimento della vigilanza e la fattura all’istituto.
 
@@ -274,29 +265,37 @@ Sono abrogate:
 
 <sup>5</sup> L’UFAS trasferisce la vigilanza sull’istituto di previdenza alla competente autorità cantonale di vigilanza entro il 31 dicembre 2014; fissa inoltre la data del trasferimento. Competente è l’autorità cantonale di vigilanza del luogo in cui ha sede l’istituto di previdenza al momento del trasferimento. Non appena è passata in giudicato, la decisione relativa al trasferimento della vigilanza è comunicata all’Ufficio del registro di commercio per la modifica dell’iscrizione.
 
-###### Art. 25a[^18] Disposizione transitoria della modifica del 2 luglio 2014
+###### Art. 25a[^19] Disposizione transitoria della modifica del 2 luglio 2014
 
 L’articolo 6 capoversi 2 e 3, nonché gli articoli 7 e 8 della modifica del 2 luglio 2014 sono applicabili per la prima volta all’esercizio 2014.
+
+###### Art. 25b[^20] Disposizione transitoria della modifica del 22 novembre 2023
+
+<sup>1</sup> Gli elenchi degli istituti soggetti a vigilanza sono completati entro il 31 dicembre 2025 con il numero d’identificazione delle imprese.
+
+<sup>2</sup> Il fondo di garanzia riscuote la tassa di vigilanza di cui all’articolo 64*c* capoverso 1 lettera a LPP secondo la nuova base di calcolo per la prima volta per l’esercizio 2024 della Commissione di alta vigilanza.
 
 ###### Art. 26 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
 [^1]: RS 831.40
-[^2]: Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
-[^3]: Introdotto dal n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
-[^4]: Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
-[^5]: RS 831.42
-[^6]: Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
+[^2]: Nuovo testo giusta l’all. n. 5 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^3]: Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
+[^4]: Introdotto dal n. I dell’O del 2 lug. 2014 (RU 2014 2317). Nuovo testo giusta l’all. n. 5 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^5]: Nuovo testo giusta l’all. n. 5 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^6]: RS 831.42
 [^7]: Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
-[^8]: Introdotta dall’all. all’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1349).
-[^9]: RS 831.441.1
-[^10]: RS 172.041.1
-[^11]: Nuovo testo giusta l’all. 10 n. II 26 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^12]: RS 831.441.1
-[^13]: Nuovo testo giusta l’all. 10 n. II 26 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^14]: [RU 1983 829; 1996 146 n. I 10; 1998 1662 art. 28, 1840; 2004 4279 all. n. 3, 4653; 2006 4705 n. II 94]
-[^15]: [RU 1984 1224; 2004 4279 all. n. 4, 4653]
-[^16]: La mod. può essere consultata alla RU 2011 3425.
-[^17]: [RU 1984 1224; 2004 4279 all. n. 4, 4653]
-[^18]: Introdotto dal n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
+[^8]: Nuovo testo giusta il n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
+[^9]: Introdotta dall’all. all’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1349).
+[^10]: RS 831.441.1
+[^11]: RS 172.041.1
+[^12]: Nuovo testo giusta l’all. 10 n. II 26 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^13]: RS 831.441.1
+[^14]: Nuovo testo giusta l’all. 10 n. II 26 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^15]: [RU 1983 829; 1996 146 n. I 10; 1998 1662 art. 28, 1840; 2004 4279 all. n. 3, 4653; 2006 4705 n. II 94]
+[^16]: [RU 1984 1224; 2004 4279 all. n. 4, 4653]
+[^17]: La mod. può essere consultata alla RU 2011 3425.
+[^18]: [RU 1984 1224; 2004 4279 all. n. 4, 4653]
+[^19]: Introdotto dal n. I dell’O del 2 lug. 2014, in vigore dal 1° gen. 2015 (RU 2014 2317).
+[^20]: Introdotto dall’all. n. 5 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).

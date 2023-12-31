@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Ordonnance du 22 juin 2011 sur la surveillance dans la prévoyance professionnelle (OPP 1)"
 short: "OPP 1"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2011-460-20230123-fr-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-460-20240101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la surveillance dans la prévoyance professionnelle
 
 (OPP 1)
 
-des 10 et 22 juin 2011 (État le 23 janvier 2023)
+des 10 et 22 juin 2011 (État le 1<sup>er</sup> janvier 2024)
 
 Le Conseil fédéral suisse,
 
@@ -49,7 +49,7 @@ Ce répertoire comprend:
 - a. le registre de la prévoyance professionnelle prévu par l’art. 48 LPP;
 - b. la liste des institutions de prévoyance qui ne sont pas enregistrées et des institutions servant à la prévoyance professionnelle.
 
-<sup>3</sup> Chaque inscription dans le répertoire comprend la dénomination et l’adresse de l’institution, ainsi que la date de la décision de prise en charge de la surveillance. Pour chaque inscription dans la liste, il faut également indiquer s’il s’agit d’une institution de prévoyance pratiquant exclusivement le régime surobligatoire, d’une institution de libre passage ou d’une institution du pilier 3a.
+<sup>3</sup> Chaque inscription dans le répertoire comprend le numéro d’identification des entreprises, la dénomination et l’adresse de l’institution, ainsi que la date de la décision de prise en charge de la surveillance. Chaque inscription dans la liste doit également indiquer s’il s’agit d’une institution de prévoyance pratiquant exclusivement le régime surobligatoire, d’une institution de libre passage ou d’une institution du pilier 3a.[^2]
 
 <sup>4</sup> Le répertoire est public et consultable sur Internet.
 
@@ -87,28 +87,19 @@ Les coûts de la Commission de haute surveillance et de son secrétariat se comp
 - b. des coûts générés par la surveillance des fondations de placement, du fonds de garantie et de l’institution supplétive;
 - c. du coût des prestations fournies par l’Office fédéral des assurances sociales (OFAS) pour la commission et son secrétariat.
 
-<sup>2</sup> Les coûts sont entièrement couverts par des taxes et des émoluments.[^2]
+<sup>2</sup> Les coûts sont entièrement couverts par des taxes et des émoluments.[^3]
 
-<sup>3</sup> La Commission de haute surveillance prélève les taxes annuelles de surveillance visées à l’art. 7, al. 1, let. b, et à l’art. 8, al. 1, sur la base des coûts qu’elle-même et son secrétariat ont occasionnés durant l’exercice.[^3]
+<sup>3</sup> La Commission de haute surveillance détermine les coûts occasionnés à elle-même et à son secrétariat durant l’exercice et les affecte aux taxes annuelles de surveillance visées aux art. 7, al. 1, et 8, al. 1.[^4]
 
-###### Art. 7[^4] Taxe de surveillance due par les autorités de surveillance
+###### Art. 7[^5] Taxe pour la surveillance du système et la haute surveillance
 
-<sup>1</sup>
+<sup>1</sup> La taxe perçue pour la surveillance du système et la haute surveillance exercée sur les autorités de surveillance couvre les coûts de la Commission de haute surveillance et de son secrétariat qui ne sont pas couverts par le produit des émoluments pour les décisions et les prestations de service, ainsi que les coûts occasionnés au fonds de garantie par la perception de la taxe auprès des institutions de prévoyance conformément à l’art. 56, al. 1, let. i, LPP.
 
-La taxe de surveillance due par les autorités de surveillance pour l’exercice comprend:
+<sup>2</sup> Elle est au plus de 6 francs par million de francs de la somme des prestations de sortie réglementaires de tous les assurés et du montant, multiplié par dix, des rentes versées par les institutions de prévoyance soumises à la loi du 17 décembre 1993 sur le libre passage[^6], telles qu’elles apparaissent dans le compte d’exploitation de l’exercice pour lequel la taxe de surveillance est due.
 
-- a. une taxe de base de 300 francs par institution de prévoyance surveillée soumise à la loi fédérale du 17 décembre 1993 sur le libre passage[^5];
-- b. une taxe supplémentaire.
+<sup>3</sup> La Commission de haute surveillance facture au fonds de garantie, au plus tard neuf mois après la clôture de son exercice, les taxes de surveillance dues.
 
-<sup>2</sup> La taxe supplémentaire couvre les coûts de la haute surveillance de la Commission de haute surveillance et son secrétariat qui ne sont pas couverts par le produit de la taxe de base et des émoluments. Elle est de 80 centimes au plus par assuré actif de l’institution de prévoyance surveillée et par rente versée par cette institution.
-
-<sup>3</sup> La Commission de haute de surveillance facture la taxe de surveillance aux autorités de surveillance neuf mois après la clôture de l’exercice de la Commission de haute surveillance.
-
-<sup>4</sup> Le jour de référence pour le relevé du nombre d’institutions de prévoyance, d’assurés actifs et de rentes versées est le 31 décembre de l’année précédant l’exercice de la Commission de haute surveillance.
-
-<sup>5</sup> Pour les institutions de prévoyance en liquidation, la dernière taxe perçue est celle due pour l’exercice au cours duquel la décision de liquidation est prononcée.
-
-###### Art. 8[^6] Taxe de surveillance due par le fonds de garantie, l’institution supplétive et les fondations de placement
+###### Art. 8[^7] Taxe de surveillance due par le fonds de garantie, l’institution supplétive et les fondations de placement
 
 <sup>1</sup>
 
@@ -140,8 +131,8 @@ La taxe de surveillance due par le fonds de garantie, l’institution supplétiv
 | e. dissolution d’une fondation de placement | 1 500–20 000 |
 | f. fusion de fondations de placement | 1 000–30 000 |
 | g. mesures de surveillance | 200–50 000 |
-| h.[^7] agrément donné à l’expert en matière de prévoyance professionnelle | 500– 5 000 |
-| i.[^8] habilitation de personnes et d’institutions selon l’art. 48*f*, al. 5, de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^9] | 500– 5 000 |
+| h.[^8] agrément donné à l’expert en matière de prévoyance professionnelle | 500– 5 000 |
+| i.[^9] habilitation de personnes et d’institutions selon l’art. 48*f*, al. 5, de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^10] | 500– 5 000 |
 
 <sup>2</sup> Le tarif d’après le temps de travail est de 250 francs l’heure.
 
@@ -153,7 +144,7 @@ La taxe de surveillance due par le fonds de garantie, l’institution supplétiv
 
 ###### Art. 11 Ordonnance générale sur les émoluments
 
-À moins que la présente ordonnance prévoie des règles particulières, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^10] s’appliquent.
+À moins que la présente ordonnance prévoie des règles particulières, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^11] s’appliquent.
 
 # Section 4 Dispositions applicables à la création d’institutions de prévoyance professionnelle
 
@@ -176,12 +167,12 @@ Elles lui présentent en particulier les documents suivants:
 
 Elles soumettent en outre à l’autorité de surveillance, pour l’examen de l’intégrité et de la loyauté des responsables, les documents suivants:
 
-- a.[^11] pour les personnes physiques: des informations sur la nationalité, le domicile, les participations qualifiées détenues dans d’autres entités et d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitæ signé, des références et un extrait du casier judiciaire destiné aux particuliers;
+- a.[^12] pour les personnes physiques: des informations sur la nationalité, le domicile, les participations qualifiées détenues dans d’autres entités et d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitæ signé, des références et un extrait du casier judiciaire destiné aux particuliers;
 - b. pour les sociétés: les statuts, un extrait du registre du commerce ou une attestation analogue, une description des activités, de la situation financière et, le cas échéant, de la structure du groupe, ainsi que des informations sur d’éventuelles procédures judiciaires ou administratives closes ou pendantes.
 
 ###### Art. 13 Examen par l’autorité de surveillance
 
-<sup>1</sup> L’autorité de surveillance examine si l’organisation prévue, la gestion ainsi que l’administration et le placement de la fortune sont conformes aux dispositions légales et réglementaires, et en particulier si la structure organisationnelle, les procédures et la répartition des tâches sont clairement et suffisamment réglées et si les art. 51*b*, al. 2, LPP et 48*h* de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^12] sont respectés.
+<sup>1</sup> L’autorité de surveillance examine si l’organisation prévue, la gestion ainsi que l’administration et le placement de la fortune sont conformes aux dispositions légales et réglementaires, et en particulier si la structure organisationnelle, les procédures et la répartition des tâches sont clairement et suffisamment réglées et si les art. 51*b*, al. 2, LPP et 48*h* de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^13] sont respectés.
 
 <sup>2</sup> Lorsqu’elle examine les règlements de prévoyance, l’autorité de surveillance veille à ce que les prestations réglementaires et leur financement soient fondés sur un rapport de l’expert en matière de prévoyance professionnelle montrant que l’équilibre financier est assuré.
 
@@ -189,7 +180,7 @@ Elles soumettent en outre à l’autorité de surveillance, pour l’examen de l
 
 Lorsqu’elle examine l’intégrité et la loyauté des responsables, elle prend notamment en considération:
 
-- a.[^13] les condamnations pénales qui figurent sur l’extrait du casier judiciaire destiné aux particuliers;
+- a.[^14] les condamnations pénales qui figurent sur l’extrait du casier judiciaire destiné aux particuliers;
 - b. l’existence d’actes de défaut de biens;
 - c. les procédures judiciaires ou administratives pendantes.
 
@@ -255,18 +246,18 @@ Lors de la constitution d’une nouvelle fondation, le capital de dotation doit 
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 29 juin 1983 sur la surveillance et l’enregistrement des institutions de prévoyance professionnelle[^14];
-- 2. ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle[^15], avec effet au 31 décembre 2014.
+- 1. ordonnance du 29 juin 1983 sur la surveillance et l’enregistrement des institutions de prévoyance professionnelle[^15];
+- 2. ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle[^16], avec effet au 31 décembre 2014.
 
 ###### Art. 24 Modification du droit en vigueur
 
-…[^16]
+…[^17]
 
 ###### Art. 25 Dispositions transitoires
 
 <sup>1</sup> L’autorité cantonale de surveillance informe la Commission de haute surveillance de sa constitution en tant qu’établissement de droit public autonome doté de la personnalité juridique conformément à l’art. 61 LPP.
 
-<sup>2</sup> L’ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle[^17] reste applicable aux émoluments dus par les institutions placées sous la surveillance directe de l’OFAS tant que la surveillance de ces institutions n’a pas été transférée aux autorités cantonales de surveillance.
+<sup>2</sup> L’ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle[^18] reste applicable aux émoluments dus par les institutions placées sous la surveillance directe de l’OFAS tant que la surveillance de ces institutions n’a pas été transférée aux autorités cantonales de surveillance.
 
 <sup>3</sup> L’année du transfert, l’émolument annuel de surveillance prévu par l’ancien droit est dû *pro rata temporis* jusqu’à la date du transfert. L’OFAS fixe dans la décision de transfert l’émolument qui lui est dû sur la base du dernier rapport annuel de l’institution dont il dispose et le facture à l’institution.
 
@@ -274,29 +265,37 @@ Les ordonnances suivantes sont abrogées:
 
 <sup>5</sup> L’OFAS transfère d’ici au 31 décembre 2014 la surveillance des institutions de prévoyance à l’autorité cantonale de surveillance compétente; il fixe la date du transfert. L’autorité cantonale compétente est celle du siège de l’institution au moment du transfert. Dès que la décision de transfert de la surveillance est devenue exécutoire, elle est communiquée à l’office du registre du commerce en vue de la modification de l’inscription.
 
-###### Art. 25a[^18] Disposition transitoire relative à la modification du 2 juillet 2014
+###### Art. 25a[^19] Disposition transitoire relative à la modification du 2 juillet 2014
 
 L’art. 6, al. 2 et 3, ainsi que les art. 7 et 8 de la modification du 2 juillet 2014 de la présente ordonnance s’appliquent pour la première fois à l’exercice 2014.
+
+###### Art. 25b[^20] Dispositions transitoires relatives à la modification du 22 novembre 2023
+
+<sup>1</sup> Le numéro d’identification des entreprises est ajouté le 31 décembre 2025 au plus tard aux répertoires des institutions de prévoyance surveillées.
+
+<sup>2</sup> Le fonds de garantie perçoit la taxe de surveillance visée à l’art. 64*c*, al. 1, let. a, LPP pour la première fois selon les nouvelles bases de calcul pour l’exercice 2024 de la Commission de haute surveillance.
 
 ###### Art. 26 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 
 [^1]: RS 831.40
-[^2]: Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
-[^3]: Introduit par le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
-[^5]: RS 831.42
-[^6]: Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
+[^2]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 750).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
+[^4]: Introduit par le ch. I de l’O du 2 juil. 2014 (RO 2014 2317). Nouvelle teneur selon l’annexe ch. 5 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 750).
+[^5]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 750).
+[^6]: RS 831.42
 [^7]: Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
-[^8]: Introduite par l’annexe de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1349).
-[^9]: RS 831.441.1
-[^10]: RS 172.041.1
-[^11]: Nouvelle teneur selon l’annexe 10 ch. II 26 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
-[^12]: RS 831.441.1
-[^13]: Nouvelle teneur selon l’annexe 10 ch. II 26 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
-[^14]: [RO 1983 829; 1996 146 ch. I 10; 1998 1662 art. 28, 1840; 2004 4279 annexe ch. 3, 4653; 2006 4705 ch. II 94]
-[^15]: [RO 1984 1224; 2004 4279 annexe ch. 4, 4653]
-[^16]: La mod. peut être consultée au RO 2011 3425.
-[^17]: [RO 1984 1224; 2004 4279 annexe ch. 4, 4653]
-[^18]: Introduit par le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
+[^9]: Introduite par l’annexe de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1349).
+[^10]: RS 831.441.1
+[^11]: RS 172.041.1
+[^12]: Nouvelle teneur selon l’annexe 10 ch. II 26 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^13]: RS 831.441.1
+[^14]: Nouvelle teneur selon l’annexe 10 ch. II 26 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^15]: [RO 1983 829; 1996 146 ch. I 10; 1998 1662 art. 28, 1840; 2004 4279 annexe ch. 3, 4653; 2006 4705 ch. II 94]
+[^16]: [RO 1984 1224; 2004 4279 annexe ch. 4, 4653]
+[^17]: La mod. peut être consultée au RO 2011 3425.
+[^18]: [RO 1984 1224; 2004 4279 annexe ch. 4, 4653]
+[^19]: Introduit par le ch. I de l’O du 2 juil. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2317).
+[^20]: Introduit par l’annexe ch. 5 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 750).
