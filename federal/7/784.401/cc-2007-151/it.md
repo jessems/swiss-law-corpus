@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordinanza del 9 marzo 2007 sulla radiotelevisione (ORTV)"
 short: "ORTV"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-151-20230101-it-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-151-20240101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla radiotelevisione
 
 (ORTV)
 
-del 9 marzo 2007 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
+del 9 marzo 2007 (Stato 1° gennaio 2024)
 
 Il Consiglio federale svizzero,
 
@@ -100,21 +100,9 @@ Le emittenti di programmi televisivi nazionali o destinati alle regioni linguist
 
 <sup>4</sup> Se le informazioni o le misure adottate per il raggiungimento delle quote stabilite non sono sufficienti, l’autorità di vigilanza prende provvedimenti conformemente all’articolo 89 capoverso 1 LRTV.
 
-###### Art. 6 Obbligo di promuovere i film svizzeri (art. 7 cpv. 2 LRTV)
+###### Art. 6[^6]
 
-<sup>1</sup>
-
-L’obbligo di promuovere i film svizzeri e i film coprodotti dalla Svizzera e dall’estero si applica alle emittenti di programmi televisivi nazionali o destinati alle regioni linguistiche:
-
-- a. i cui programmi svizzeri o programmi mantello esteri propongono lungometraggi, documentari o film d’animazione;
-- b.[^6] le cui spese d’esercizio annue superano 1 milione di franchi;
-- c. che non trasmettono alcun programma a diffusione limitata.[^7]
-
-<sup>2</sup> Le emittenti di cui al capoverso 1 riferiscono nella relazione annuale sugli sforzi forniti nell’ambito della promozione cinematografica. L’UFCOM decide, d’intesa con l’UFCOM della cultura, l’importo di un’eventuale tassa di promozione cinematografica. Tutte le spese affrontate durante l’esercizio annuo per l’acquisto, la produzione o la coproduzione di lungometraggi, documentari o film d’animazione svizzeri sono computate.
-
-<sup>3</sup> L’utilizzazione della tassa di promozione cinematografica è retta dall’articolo 15 capoversi 2 e 3 della legge del 14 dicembre 2001[^8] sul cinema.
-
-###### Art. 7[^9] Adattamento dei programmi televisivi alle esigenze dei disabili sui canali della SSR (art. 7 cpv. 3 e 24 cpv. 3 LRTV)
+###### Art. 7[^7] Adattamento dei programmi televisivi alle esigenze dei disabili sui canali della SSR (art. 7 cpv. 3 e 24 cpv. 3 LRTV)
 
 <sup>1</sup>
 
@@ -135,17 +123,17 @@ La Società svizzera di radiotelevisione (SSR) è tenuta a sottotitolare i suoi 
 
 <sup>7</sup> L’UFCOM esamina almeno ogni tre anni la possibilità di aumentare la quota delle trasmissioni televisive adattate alle esigenze dei disabili. Se la normativa vigente non sembra più adeguata, il DATEC incarica il Consiglio federale di modificarla.
 
-###### Art. 8 Adattamento dei programmi alle esigenze dei disabili da parte di altre emittenti televisive (art. 7 cpv. 3 e 4 LRTV)[^10]
+###### Art. 8 Adattamento dei programmi alle esigenze dei disabili da parte di altre emittenti televisive (art. 7 cpv. 3 e 4 LRTV)[^8]
 
 <sup>1</sup> Le emittenti di programmi televisivi nazionali o destinati alle regioni linguistiche che non trasmettono il loro programma in collaborazione con la SSR sono tenute a proporre agli audiolesi e agli ipovedenti almeno una volta alla settimana in orario di grande ascolto una trasmissione adattata alle loro esigenze.
 
-<sup>2</sup> L’UFCOM esonera le emittenti di programmi televisivi dall’obbligo di adattare i programmi alle esigenze dei disabili se le spese d’esercizio annue da esse sostenute sono inferiori a 1 milione di franchi, se i programmi trasmessi non si prestano all’adattamento o se la diffusione di un programma è limitata.[^11]
+<sup>2</sup> L’UFCOM esonera le emittenti di programmi televisivi dall’obbligo di adattare i programmi alle esigenze dei disabili se le spese d’esercizio annue da esse sostenute sono inferiori a 1 milione di franchi, se i programmi trasmessi non si prestano all’adattamento o se la diffusione di un programma è limitata.[^9]
 
-<sup>3</sup> Le emittenti televisive regionali titolari di una concessione sono tenute a sottotitolare le loro trasmissioni informative principali al più tardi in occasione della seconda diffusione e le altre repliche successive. Per le emittenti che diffondono trasmissioni informative principali in due lingue questa disposizione si applica per entrambe le lingue.[^12]
+<sup>3</sup> Le emittenti televisive regionali titolari di una concessione sono tenute a sottotitolare le loro trasmissioni informative principali al più tardi in occasione della seconda diffusione e le altre repliche successive. Per le emittenti che diffondono trasmissioni informative principali in due lingue questa disposizione si applica per entrambe le lingue.[^10]
 
-<sup>4</sup> Per ogni emittente l’UFCOM determina anticipatamente l’importo massimo dell’indennizzo in base ai mezzi disponibili e all’importo previsto delle spese computabili, risultante dall’adempimento dell’obbligo di cui al capoverso 3. Il conteggio definitivo è effettuato non appena l’emittente presenta il conteggio finale.[^13]
+<sup>4</sup> Per ogni emittente l’UFCOM determina anticipatamente l’importo massimo dell’indennizzo in base ai mezzi disponibili e all’importo previsto delle spese computabili, risultante dall’adempimento dell’obbligo di cui al capoverso 3. Il conteggio definitivo è effettuato non appena l’emittente presenta il conteggio finale.[^11]
 
-###### Art. 9[^14] Obblighi di diffusione
+###### Art. 9[^12] Obblighi di diffusione
 
 <sup>1</sup>
 
@@ -153,19 +141,19 @@ La SSR e tutte le emittenti concessionarie secondo l’articolo 38 capoverso 1 l
 
 - a. comunicati urgenti della polizia;
 - b.
-  i seguenti comunicati ai sensi dell’ordinanza dell’11 novembre 2020[^15] sulla protezione della popolazione:[^16]
+  i seguenti comunicati ai sensi dell’ordinanza dell’11 novembre 2020[^13] sulla protezione della popolazione:[^14]
   - 1. comunicati d’allarme ufficiali e le relative istruzioni di comportamento nonché comunicati relativi alla revoca dell’allarme e all’allentamento o alla revoca delle istruzioni di comportamento,
   - 2. allerte ufficiali di pericoli naturali e notifiche di terremoto dei livelli 4 e 5 nonché le relative revoche dell’allerta,
   - 3. rettifiche di falsi allarmi,
   - 4. annunci di prove delle sirene;
-- c.[^17] una chiamata in servizio pubblica per il servizio attivo ai sensi dell’articolo 3 dell’ordinanza del 22 novembre 2017[^18] sulla mobilitazione per determinati servizi d’appoggio e servizi attivi.
+- c.[^15] una chiamata in servizio pubblica per il servizio attivo ai sensi dell’articolo 3 dell’ordinanza del 22 novembre 2017[^16] sulla mobilitazione per determinati servizi d’appoggio e servizi attivi.
 
 <sup>2</sup>
 
 La diffusione avviene su ordine:
 
 - a. degli organi cantonali competenti, in caso di eventi per i quali l’intervento compete ai Cantoni;
-- b.[^19] degli organi federali competenti, segnatamente il Comando Operazioni, la Cancelleria federale e la Centrale nazionale d’allarme (CENAL), in caso di eventi per i quali l’intervento compete alla Confederazione;
+- b.[^17] degli organi federali competenti, segnatamente il Comando Operazioni, la Cancelleria federale e la Centrale nazionale d’allarme (CENAL), in caso di eventi per i quali l’intervento compete alla Confederazione;
 - c. degli organi specializzati della Confederazione che secondo l’OAll sono responsabili dei comunicati d’allerta e delle notifiche di terremoto, in caso di pericoli naturali.
 
 <sup>3</sup> L’organo che ordina la diffusione provvede affinché le emittenti siano informate tempestivamente e dettagliatamente.
@@ -178,7 +166,7 @@ La diffusione ha luogo:
 - b. gratuitamente e citando la fonte;
 - c. senza indugio; in caso d’allerta concernente pericoli naturali o notifiche di terremoto, alla prima occasione o il più presto possibile; in caso di prove delle sirene, più volte prima dello svolgimento;
 - d. per principio senza modifiche; gli avvisi di temporali possono subire modifiche redazionali a condizione che il contenuto rimanga invariato;
-- e.[^20] in caso di chiamata in servizio pubblica per un servizio attivo, a scadenze regolari nelle 24 ore successive.
+- e.[^18] in caso di chiamata in servizio pubblica per un servizio attivo, a scadenze regolari nelle 24 ore successive.
 
 <sup>5</sup> Il DATEC disciplina i dettagli della diffusione.
 
@@ -197,7 +185,7 @@ La diffusione ha luogo:
 Non sono considerati pubblicità segnatamente:
 
 - a. i riferimenti relativi al programma nel quale sono trasmessi;
-- b.[^21] i riferimenti senza carattere pubblicitario relativi a trasmissioni in altri programmi della stessa azienda;
+- b.[^19] i riferimenti senza carattere pubblicitario relativi a trasmissioni in altri programmi della stessa azienda;
 - c. i riferimenti relativi al materiale d’accompagnamento trasmessi senza controprestazione e il cui contenuto è in relazione diretta con la trasmissione nella quale sono diffusi;
 - d. brevi appelli in favore di opere di beneficenza di organizzazioni di utilità pubblica per quanto la controprestazione all’emittente copra al massimo i costi di produzione.
 
@@ -209,9 +197,9 @@ Non sono considerati pubblicità segnatamente:
 
 <sup>1</sup> La pubblicità deve essere separata dalla parte redazionale del programma tramite particolari segnali acustici o ottici. Nell’ambito della televisione va utilizzato il termine «pubblicità».
 
-<sup>1bis</sup> Si può eccezionalmente rinunciare al segnale di separazione per gli spot pubblicitari di una durata massima di dieci secondi e diffusi isolatamente secondo l’articolo 18 capoverso 1, se tali messaggi sono costantemente e chiaramente riconoscibili mediante la dicitura «pubblicità».[^22]
+<sup>1bis</sup> Si può eccezionalmente rinunciare al segnale di separazione per gli spot pubblicitari di una durata massima di dieci secondi e diffusi isolatamente secondo l’articolo 18 capoverso 1, se tali messaggi sono costantemente e chiaramente riconoscibili mediante la dicitura «pubblicità».[^20]
 
-<sup>2</sup> Le trasmissioni pubblicitarie televisive che costituiscono un’unità a sé stante e durano più di 60 secondi devono essere costantemente e chiaramente riconoscibili mediante la dicitura «pubblicità».[^23]
+<sup>2</sup> Le trasmissioni pubblicitarie televisive che costituiscono un’unità a sé stante e durano più di 60 secondi devono essere costantemente e chiaramente riconoscibili mediante la dicitura «pubblicità».[^21]
 
 <sup>3</sup> Le emissioni pubblicitarie radiofoniche che costituiscono un’unità a sé stante e non sono chiaramente riconoscibili in quanto tali non possono durare più di 60 secondi.
 
@@ -287,7 +275,7 @@ La pubblicità per le bevande alcoliche non deve:
 
 <sup>3</sup> Il divieto di pubblicità per temi oggetto di votazione popolare si applica a partire dal momento in cui l’autorità competente rende nota la data della votazione.
 
-###### Art. 18[^24] Inserimento della pubblicità (art. 11 cpv. 1 e 13 cpv. 2 LRTV)
+###### Art. 18[^22] Inserimento della pubblicità (art. 11 cpv. 1 e 13 cpv. 2 LRTV)
 
 <sup>1</sup> Gli spot pubblicitari possono essere diffusi isolatamente tra una trasmissione e l’altra e durante la trasmissione di manifestazioni sportive.
 
@@ -309,13 +297,13 @@ Le seguenti trasmissioni possono essere interrotte da pubblicità una volta per 
 
 <sup>7</sup> Ai programmi radiofonici senza concessione, nonché a quelli televisivi senza concessione che non possono essere captati all’estero non si applicano le restrizioni in materia di inserimento della pubblicità, ad eccezione della restrizione di cui al capoverso 3.
 
-###### Art. 19[^25] Durata della pubblicità (art. 11 cpv. 2 LRTV)
+###### Art. 19[^23] Durata della pubblicità (art. 11 cpv. 2 LRTV)
 
-<sup>1</sup> Gli spot pubblicitari non devono superare 12 minuti in un’ora d’orologio.[^26]
+<sup>1</sup> Gli spot pubblicitari non devono superare 12 minuti in un’ora d’orologio.[^24]
 
 <sup>2</sup> Ai programmi radiofonici senza concessione, nonché a quelli televisivi senza concessione che non possono essere captati all’estero non si applicano le restrizioni riguardo alla durata della pubblicità.
 
-###### Art. 20[^27] Citazione dello sponsor (art. 12 cpv. 2 e 3, nonché 13 cpv. 4 LRTV)
+###### Art. 20[^25] Citazione dello sponsor (art. 12 cpv. 2 e 3, nonché 13 cpv. 4 LRTV)
 
 <sup>1</sup> Le trasmissioni sponsorizzate devono essere identificate come tali. A tal fine si può utilizzare, per esempio, il nome, il logo, un simbolo o un riferimento a prodotti e servizi dello sponsor.
 
@@ -325,7 +313,7 @@ Le seguenti trasmissioni possono essere interrotte da pubblicità una volta per 
 
 <sup>4</sup> Durante la diffusione di una trasmissione televisiva è consentito ricordare breve-mente il rapporto di sponsorizzazione (insert). Lo sponsor può essere citato una volta ogni dieci minuti. Nelle trasmissioni per bambini gli insert sono vietati.
 
-###### Art. 21[^28] Inserimento di prodotti (art. 9 cpv. 1, 12 cpv. 3 e 13 cpv. 4 LRTV)
+###### Art. 21[^26] Inserimento di prodotti (art. 9 cpv. 1, 12 cpv. 3 e 13 cpv. 4 LRTV)
 
 <sup>1</sup> I beni e i servizi messi a disposizione da uno sponsor possono essere integrati nella trasmissione (inserimento di prodotti). All’inserimento di prodotti si applicano le norme sulla sponsorizzazione, sempre che il presente articolo non preveda altrimenti.
 
@@ -350,15 +338,15 @@ Nei programmi televisivi della SSR sono ammesse interruzioni pubblicitarie duran
 - b.
   altre trasmissioni:
   - 1. tra le 18.00 e le 23.00: una interruzione per ogni periodo programmato di almeno 90 minuti,
-  - 2. durante il resto della giornata: una interruzione per ogni periodo programmato di almeno 30 minuti.[^29]
+  - 2. durante il resto della giornata: una interruzione per ogni periodo programmato di almeno 30 minuti.[^27]
 
-<sup>1bis</sup> Non sono ammesse interruzioni pubblicitarie durante le trasmissioni per bambini e nel corso della trasmissione di funzioni religiose.[^30]
+<sup>1bis</sup> Non sono ammesse interruzioni pubblicitarie durante le trasmissioni per bambini e nel corso della trasmissione di funzioni religiose.[^28]
 
 <sup>2</sup>
 
 Nei programmi televisivi della SSR:
 
-- a.[^31] gli spot pubblicitari e le forme pubblicitarie di lunga durata non devono eccedere complessivamente il 15 per cento del tempo d’antenna quotidiano;
+- a.[^29] gli spot pubblicitari e le forme pubblicitarie di lunga durata non devono eccedere complessivamente il 15 per cento del tempo d’antenna quotidiano;
 - b. tra le 18 e le 23 gli spot pubblicitari e le forme pubblicitarie di lunga durata non devono eccedere complessivamente 12 minuti nell’arco di un’ora d’orologio;
 - c. durante il resto della giornata gli spot pubblicitari non devono eccedere 12 minuti nell’arco di un’ora d’orologio.
 
@@ -370,11 +358,11 @@ Nei programmi televisivi della SSR:
 
 <sup>6</sup> Le informazioni relative a manifestazioni per le quali la SSR ha concluso un partenariato con altri media possono essere diffuse quale autopromozione per quanto servano prevalentemente a consolidare il legame con il pubblico e il partenariato non sia stato concluso allo scopo di finanziare il programma. Sussiste un partenariato quando in base a una collaborazione tra l’emittente del programma e l’organizzatore di una manifestazione pubblica l’emittente si impegna a segnalare la manifestazione nel suo programma e in contropartita fruisce di vantaggi sul posto e prestazioni analoghe.
 
-<sup>7</sup> Le citazioni degli sponsor nei programmi radiofonici della SSR possono contenere solo elementi necessari per identificare lo sponsor.[^32]
+<sup>7</sup> Le citazioni degli sponsor nei programmi radiofonici della SSR possono contenere solo elementi necessari per identificare lo sponsor.[^30]
 
 ###### Art. 23 Pubblicità e sponsorizzazione nell’ulteriore offerta editoriale della SSR (art. 14 cpv. 3 LRTV)
 
-Nell’ulteriore offerta editoriale della SSR che, oltre ai programmi radiotelevisivi, è necessaria per adempiere il mandato di programma ed è finanziata con il canone radiotelevisivo (art. 25 cpv. 3 lett. b LRTV), la pubblicità e la sponsorizzazione sono vietate, con le seguenti eccezioni:[^33]
+Nell’ulteriore offerta editoriale della SSR che, oltre ai programmi radiotelevisivi, è necessaria per adempiere il mandato di programma ed è finanziata con il canone radiotelevisivo (art. 25 cpv. 3 lett. b LRTV), la pubblicità e la sponsorizzazione sono vietate, con le seguenti eccezioni:[^31]
 
 - a. le trasmissioni sponsorizzate diffuse nel programma e disponibili su domanda devono essere offerte con la citazione dello sponsor;
 - b. le trasmissioni disponibili su domanda e contenenti pubblicità a schermo ripartito o pubblicità virtuale possono essere offerte invariate;
@@ -391,7 +379,7 @@ Nell’ulteriore offerta editoriale della SSR che, oltre ai programmi radiotelev
 
 <sup>3</sup> La notificazione deve avvenire entro un mese.
 
-<sup>4</sup> Le emittenti senza concessione le cui spese annue d’esercizio ammontano al massimo a 1 milione di franchi sono esentate dall’obbligo di notificazione.[^34]
+<sup>4</sup> Le emittenti senza concessione le cui spese annue d’esercizio ammontano al massimo a 1 milione di franchi sono esentate dall’obbligo di notificazione.[^32]
 
 ###### Art. 25 Obbligo di notificare le partecipazioni rilevanti detenute dall’emittente in altre aziende (art. 16 LRTV)
 
@@ -401,7 +389,7 @@ Nell’ulteriore offerta editoriale della SSR che, oltre ai programmi radiotelev
 
 <sup>3</sup> La notificazione deve avvenire entro un mese.
 
-<sup>4</sup> Le emittenti senza concessione le cui spese annue d’esercizio ammontano al massimo a 1 milione di franchi sono esentate dall’obbligo di notificazione.[^35]
+<sup>4</sup> Le emittenti senza concessione le cui spese annue d’esercizio ammontano al massimo a 1 milione di franchi sono esentate dall’obbligo di notificazione.[^33]
 
 ###### Art. 26 Obbligo d’informazione (art. 17 cpv. 2 lett. a LRTV)
 
@@ -412,7 +400,7 @@ Sottostanno all’obbligo d’informazione secondo l’articolo 17 capoverso 2 l
 
 ###### Art. 27 Relazione annuale e conto annuale delle emittenti (art. 18 LRTV)
 
-<sup>1</sup> Tutte le emittenti concessionarie e le altre emittenti le cui spese d’esercizio annue superano 1 milione di franchi devono presentare una relazione annuale.[^36]
+<sup>1</sup> Tutte le emittenti concessionarie e le altre emittenti le cui spese d’esercizio annue superano 1 milione di franchi devono presentare una relazione annuale.[^34]
 
 <sup>2</sup>
 
@@ -425,27 +413,27 @@ La relazione annuale di un’emittente concessionaria deve contenere segnatament
 - e. l’adempimento delle esigenze di cui all’articolo 7 LRTV, come pure degli obblighi e oneri legali e legati alla concessione, segnatamente l’adempimento del mandato di prestazioni;
 - f. il contenuto del programma;
 - g. l’effettivo del personale;
-- h.[^37] la formazione e il perfezionamento dei programmisti;
+- h.[^35] la formazione e il perfezionamento dei programmisti;
 - i. la modalità e la zona di diffusione;
-- j.[^38] ...
-- k.[^39] le spese complessive, nonché quelle parziali in materia di personale, programma, diffusione e amministrazione;
+- j.[^36] ...
+- k.[^37] le spese complessive, nonché quelle parziali in materia di personale, programma, diffusione e amministrazione;
 - l. i proventi totali, nonché quelli parziali nei settori della pubblicità e della sponsorizzazione.
 
 <sup>3</sup>
 
 La relazione annuale di un’emittente senza concessione deve segnatamente contenere le seguenti indicazioni:
 
-- a.[^40] le informazioni di cui al capoverso 2 lettere a, b, f, g ed i;
+- a.[^38] le informazioni di cui al capoverso 2 lettere a, b, f, g ed i;
 - b. l’identità e le quote del capitale e dei diritti di voto degli azionisti e di altri soci che detengono almeno un terzo del capitale o dei diritti di voto dell’emittente, nonché le partecipazioni di almeno un terzo da loro detenute in altre aziende mediatiche;
 - c. le partecipazioni detenute dall’emittente in altre aziende di almeno un terzo del capitale o dei diritti di voto e le partecipazioni detenute da tali aziende di almeno un terzo in altre aziende mediatiche;
 - d. l’adempimento delle esigenze di cui all’articolo 7 LRTV, come pure degli obblighi e oneri legali;
-- e.[^41] le spese complessive e i proventi totali.
+- e.[^39] le spese complessive e i proventi totali.
 
 <sup>4</sup> L’UFCOM può pubblicare le indicazioni desunte dalle relazioni annuali, espressamente menzionate nei capoversi 2 e 3.
 
-<sup>5</sup> Tutte le emittenti concessionarie devono presentare un conto annuale contenente il conto economico, il bilancio e gli allegati nonché il rapporto dell’ufficio di revisione. Il DATEC può emanare disposizioni sulla presentazione dei conti e sulla contabilità separata secondo l’articolo 41 capoverso 2 LRTV.[^42]
+<sup>5</sup> Tutte le emittenti concessionarie devono presentare un conto annuale contenente il conto economico, il bilancio e gli allegati nonché il rapporto dell’ufficio di revisione. Il DATEC può emanare disposizioni sulla presentazione dei conti e sulla contabilità separata secondo l’articolo 41 capoverso 2 LRTV.[^40]
 
-<sup>6</sup> Il conto economico e il bilancio devono essere allestiti secondo un piano contabile particolare.[^43]
+<sup>6</sup> Il conto economico e il bilancio devono essere allestiti secondo un piano contabile particolare.[^41]
 
 <sup>7</sup> La relazione annuale e il conto annuale devono essere presentati all’UFCOM entro la fine di aprile dell’anno successivo.
 
@@ -461,15 +449,15 @@ La durata di registrazione e di conservazione dei contributi che compongono l’
 
 - a. per le trasmissioni diffuse nel programma che sono tenute a disposizione mediante richiamo: quattro mesi a decorrere dalla diffusione nel programma;
 - b. per i contributi di uno stesso dossier dedicato alle elezioni o alle votazioni (art. 92 cpv. 4 LRTV): quattro mesi a decorrere dalla pubblicazione, ma al massimo due mesi dopo il giorno delle votazioni o delle elezioni;
-- c. per gli altri contributi ideati dalla redazione: due mesi a decorrere dalla pubblicazione.[^44]
+- c. per gli altri contributi ideati dalla redazione: due mesi a decorrere dalla pubblicazione.[^42]
 
-<sup>4</sup> Soggiacciono all’obbligo di registrazione e di conservazione conformemente al capoverso 3 i contributi che sono rimasti pubblicati senza cambiamenti per almeno 24 ore.[^45]
+<sup>4</sup> Soggiacciono all’obbligo di registrazione e di conservazione conformemente al capoverso 3 i contributi che sono rimasti pubblicati senza cambiamenti per almeno 24 ore.[^43]
 
 ### Sezione 5: Statistica sulla radiodiffusione
 
 ###### Art. 29 Organizzazione (art. 19 LRTV)
 
-L’UFCOM assicura la rilevazione e il trattamento dei dati e gli altri lavori statistici necessari per allestire la statistica secondo l’articolo 19 capoverso 1 LRTV (statistica sulla radiodiffusione). Esso coordina i lavori e collabora con l’Ufficio federale di statistica in applicazione dell’ordinanza del 30 giugno 1993[^46] sull’organizzazione della statistica federale.
+L’UFCOM assicura la rilevazione e il trattamento dei dati e gli altri lavori statistici necessari per allestire la statistica secondo l’articolo 19 capoverso 1 LRTV (statistica sulla radiodiffusione). Esso coordina i lavori e collabora con l’Ufficio federale di statistica in applicazione dell’ordinanza del 30 giugno 1993[^44] sull’organizzazione della statistica federale.
 
 ###### Art. 30 Raccolta dei dati (art. 19 LRTV)
 
@@ -502,7 +490,7 @@ L’UFCOM può:
 
 ### Sezione 6: Conservazione dei programmi
 
-###### Art. 33[^47] Archivi della SSR (art. 21 LRTV)
+###### Art. 33[^45] Archivi della SSR (art. 21 LRTV)
 
 <sup>1</sup> La SSR provvede a una conservazione durevole delle sue trasmissioni.
 
@@ -512,7 +500,7 @@ L’UFCOM può:
 
 <sup>4</sup> Le spese della SSR sono considerate nel fabbisogno di cui all’articolo 68*a* capoverso 1 lettera a LRTV.
 
-###### Art. 33a[^48] Archivi di altre emittenti svizzere (art. 21 LRTV)
+###### Art. 33a[^46] Archivi di altre emittenti svizzere (art. 21 LRTV)
 
 <sup>1</sup> L’UFCOM può sostenere progetti volti alla conservazione durevole delle trasmissioni di altre emittenti svizzere.
 
@@ -534,7 +522,7 @@ L’UFCOM può:
 
 <sup>6</sup> L’UFCOM verifica le entrate lorde notificate e stabilisce l’importo della tassa mediante decisione formale. Esso può affidare la verifica a periti esterni.
 
-## Capitolo 2:[^49] Accordo sulle prestazioni relativo all’offerta della SSR destinata all’estero (art. 28 cpv. 1 LRTV)
+## Capitolo 2:[^47] Accordo sulle prestazioni relativo all’offerta della SSR destinata all’estero (art. 28 cpv. 1 LRTV)
 
 ###### Art. 35
 
@@ -546,18 +534,18 @@ L’accordo tra il Consiglio federale e la SSR sull’offerta editoriale destina
 
 <sup>1</sup> Una programmazione radiofonica complementare senza scopo di lucro deve differenziarsi a livello tematico, culturale e musicale dagli altri programmi radiofonici di emittenti concessionarie che sono captati nella zona di copertura interessata. Una simile programmazione deve in particolare tener conto delle minoranze linguistiche e culturali nella zona di copertura interessata.
 
-<sup>2</sup> In una simile programmazione radiofonica la diffusione della pubblicità non è ammessa, ad eccezione dell’autopromozione che serve prevalentemente a consolidare il legame con il pubblico, compresi i riferimenti a partenariati ai sensi dell’articolo 22 capoverso 6.[^50]
+<sup>2</sup> In una simile programmazione radiofonica la diffusione della pubblicità non è ammessa, ad eccezione dell’autopromozione che serve prevalentemente a consolidare il legame con il pubblico, compresi i riferimenti a partenariati ai sensi dell’articolo 22 capoverso 6.[^48]
 
-###### Art. 37[^51]
+###### Art. 37[^49]
 
-###### Art. 38[^52] Zone di copertura (art. 39 cpv. 1 LRTV)
+###### Art. 38[^50] Zone di copertura (art. 39 cpv. 1 LRTV)
 
 Il numero e l’estensione delle zone di copertura per le quali sono rilasciate concessioni, nonché le modalità di diffusione sono stabiliti:
 
 - a. nell’allegato 1, per le emittenti radiofoniche;
 - b. nell’allegato 2, per le emittenti televisive.
 
-###### Art. 39[^53] Determinazione della partecipazione al canone (art. 40 LRTV)
+###### Art. 39[^51] Determinazione della partecipazione al canone (art. 40 LRTV)
 
 <sup>1</sup>
 
@@ -571,13 +559,13 @@ La quota di partecipazione annua al canone corrisponde:
 
 <sup>3</sup> Il DATEC riesamina di regola dopo cinque anni le partecipazioni al canone dell’emittente e se del caso le fissa nuovamente.
 
-###### Art. 40[^54] Amministrazione delle quote di partecipazione al canone da parte della Confederazione (art. 68a e 109a LRTV)
+###### Art. 40[^52] Amministrazione delle quote di partecipazione al canone da parte della Confederazione (art. 68a e 109a LRTV)
 
-<sup>1</sup> I saldi delle quote di partecipazione al canone incassate dalla Confederazione conformemente agli articoli 68*a* e 109*a* capoversi 1 e 2 LRTV sono esposti nel bilancio della Confederazione.[^55]
+<sup>1</sup> I saldi delle quote di partecipazione al canone incassate dalla Confederazione conformemente agli articoli 68*a* e 109*a* capoversi 1 e 2 LRTV sono esposti nel bilancio della Confederazione.[^53]
 
 <sup>2</sup> L’UFCOM pubblica il provento e l’utilizzazione delle quote di partecipazione al canone secondo il capoverso 1.
 
-<sup>3</sup> Alla successiva determinazione degli importi del canone, sarà tenuto conto della quota dei proventi del canone non utilizzata.[^56]
+<sup>3</sup> Alla successiva determinazione degli importi del canone, sarà tenuto conto della quota dei proventi del canone non utilizzata.[^54]
 
 ###### Art. 41 Obblighi del concessionario (art. 41 cpv. 1 LRTV)
 
@@ -617,7 +605,7 @@ Il concorso pubblico relativo a una concessione deve indicare perlomeno:
 
 <sup>5</sup> Se tra la pubblicazione del concorso pubblico e il rilascio della concessione intervengono cambiamenti straordinari, l’autorità concedente può adeguare, sospendere o interrompere la procedura.
 
-###### Art. 44[^57] Concessioni per programmi di breve durata (art. 45 cpv. 2 LRTV)
+###### Art. 44[^55] Concessioni per programmi di breve durata (art. 45 cpv. 2 LRTV)
 
 <sup>1</sup> L’UFCOM può rilasciare concessioni per l’emittenza di programmi radiofonici locali o regionali di breve durata diffusi via etere. Un programma può essere diffuso durante 30 giorni al massimo nell’arco di 60 giorni al massimo.
 
@@ -627,13 +615,13 @@ Il concorso pubblico relativo a una concessione deve indicare perlomeno:
 
 <sup>4</sup> Le concessioni per i programmi di breve durata possono essere rilasciate segnatamente in occasione di un avvenimento importante nella zona di copertura per sostenere le attività di insegnamento e di formazione o nell’ambito di attività giovanili.
 
-## Capitolo 4:[^58] Accordi sulle prestazioni con agenzie di stampa d’importanza nazionale (art. 68a cpv. 1 lett. b LRTV)
+## Capitolo 4:[^56] Accordi sulle prestazioni con agenzie di stampa d’importanza nazionale (art. 68a cpv. 1 lett. b LRTV)
 
 ###### Art. 44a
 
 <sup>1</sup> Su domanda, il DATEC può concludere accordi sulle prestazioni con agenzie di stampa d’importanza nazionale per garantire la cronaca regionale e la fornitura di prestazioni di base affidabili in tutte le regioni linguistiche.
 
-<sup>2</sup> La Confederazione può partecipare con un contributo massimo di 4 milioni di franchi all’anno ai costi scoperti delle prestazioni aventi diritto al sostegno.[^59]
+<sup>2</sup> La Confederazione può partecipare con un contributo massimo di 4 milioni di franchi all’anno ai costi scoperti delle prestazioni aventi diritto al sostegno.[^57]
 
 <sup>3</sup> Il sostegno è accordato se l’agenzia tiene una contabilità per settori e se questa contabilità attesta i costi scoperti dei settori aventi diritto al sostegno.
 
@@ -641,7 +629,7 @@ Il concorso pubblico relativo a una concessione deve indicare perlomeno:
 
 <sup>5</sup> L’accordo sulle prestazioni viene concluso ogni volta per una durata di due anni al massimo.
 
-<sup>6</sup> Sono applicabili le disposizioni della legge del 5 ottobre 1990[^60] sui sussidi.
+<sup>6</sup> Sono applicabili le disposizioni della legge del 5 ottobre 1990[^58] sui sussidi.
 
 # Titolo terzo: Trasmissione e preparazione tecnica dei programmi
 
@@ -662,7 +650,7 @@ Se un fornitore di servizi di telecomunicazione diffonde un programma con diritt
 - a. la trasmissione a banda stretta di dati in forma scritta e in immagini;
 - b. diversi canali sonori;
 - c. il segnale di comando per le registrazioni analogiche o digitali;
-- d.[^61] i servizi per le persone affette da deficienze sensorie ai sensi degli articoli 7 capoversi 3 e 4 e 24 capoverso 3 LRTV;
+- d.[^59] i servizi per le persone affette da deficienze sensorie ai sensi degli articoli 7 capoversi 3 e 4 e 24 capoverso 3 LRTV;
 - e. per la radio, informazioni supplementari che accompagnano i programmi;
 - f. il sistema Dolby Digital;
 - g. le informazioni per la guida elettronica dei programmi.
@@ -677,7 +665,7 @@ Se un fornitore di servizi di telecomunicazione diffonde un programma con diritt
 
 ###### Art. 47 Utilizzazione delle frequenze di radiocomunicazione per la diffusione di programmi radiotelevisivi (art. 54 cpv. 4 LRTV e art. 24 cpv. 1bis LTC)
 
-<sup>1</sup> Il Consiglio federale emana direttive sull’utilizzazione delle frequenze di radiocomunicazione che, secondo il piano nazionale d’attribuzione delle frequenze (art. 25 della L del 30 apr. 1997[^62] sulle telecomunicazioni), sono completamente o parzialmente previste per la diffusione di programmi radiotelevisivi, nonché sul rilascio di concessioni di radiocomunicazione per tali frequenze.
+<sup>1</sup> Il Consiglio federale emana direttive sull’utilizzazione delle frequenze di radiocomunicazione che, secondo il piano nazionale d’attribuzione delle frequenze (art. 25 della L del 30 apr. 1997[^60] sulle telecomunicazioni), sono completamente o parzialmente previste per la diffusione di programmi radiotelevisivi, nonché sul rilascio di concessioni di radiocomunicazione per tali frequenze.
 
 <sup>2</sup> La Commissione federale delle comunicazioni e le cerchie interessate sono consultate prima dell’emanazione delle direttive.
 
@@ -712,9 +700,9 @@ I costi di cui al capoverso 1 sono fissati secondo i seguenti principi:
 
 <sup>2</sup> Il DATEC fissa le spese minime per utente in base alle quali l’emittente ha diritto a un contributo e le prestazioni computabili come spese.
 
-<sup>3</sup> Il credito disponibile è ripartito tra le emittenti aventi diritto ai contributi in fun-zione delle spese per utente. Le spese d’esercizio dell’anno precedente per la diffu-sione del programma e il trasporto del segnale costituiscono la base di calcolo.[^63]
+<sup>3</sup> Il credito disponibile è ripartito tra le emittenti aventi diritto ai contributi in fun-zione delle spese per utente. Le spese d’esercizio dell’anno precedente per la diffu-sione del programma e il trasporto del segnale costituiscono la base di calcolo.[^61]
 
-<sup>3bis</sup> Un contributo non deve tuttavia superare un quarto di queste spese d’esercizio. Se, a causa di questa restrizione, il credito non viene esaurito, la somma rimanente è ripartita, secondo il principio di cui al capoverso 3, tra le emittenti aventi diritto ai contributi le cui spese d’esercizio non sono ancora state coperte per un quarto.[^64]
+<sup>3bis</sup> Un contributo non deve tuttavia superare un quarto di queste spese d’esercizio. Se, a causa di questa restrizione, il credito non viene esaurito, la somma rimanente è ripartita, secondo il principio di cui al capoverso 3, tra le emittenti aventi diritto ai contributi le cui spese d’esercizio non sono ancora state coperte per un quarto.[^62]
 
 <sup>4</sup> Se un’emittente ha diritto a un contributo, l’UFCOM lo fissa annualmente mediante decisione formale. Se l’emittente non fornisce tempestivamente i dati necessari nell’ambito della relazione annuale (art. 27 cpv. 7) o li fornisce incompleti in modo che essi non possono essere considerati per il calcolo dei contribuiti secondo il capoverso 3, per l’anno in questione l’emittente non ha diritto al contributo.
 
@@ -722,7 +710,7 @@ I costi di cui al capoverso 1 sono fissati secondo i seguenti principi:
 
 ### Sezione 3: Contributi agli investimenti per nuove tecnologie
 
-###### Art. 50[^65] Tecnologie di diffusione degne di promozione (art. 58 LRTV)
+###### Art. 50[^63] Tecnologie di diffusione degne di promozione (art. 58 LRTV)
 
 <sup>1</sup> L’UFCOM può versare contributi per l’introduzione del «Terrestrial Digital Audio Broadcasting (T-DAB)».
 
@@ -730,7 +718,7 @@ I costi di cui al capoverso 1 sono fissati secondo i seguenti principi:
 
 <sup>3</sup> Contributi agli investimenti per una determinata modalità di diffusione possono essere versati a un’emittente al massimo per dieci anni.
 
-###### Art. 51[^66] Genere e modalità dei contributi (art. 58 LRTV)
+###### Art. 51[^64] Genere e modalità dei contributi (art. 58 LRTV)
 
 <sup>1</sup> I contributi all’introduzione di nuove tecnologie di diffusione sono versati solo su domanda.
 
@@ -740,7 +728,7 @@ I costi di cui al capoverso 1 sono fissati secondo i seguenti principi:
 
 <sup>4</sup> Se i mezzi a disposizione dell’UFCOM non sono sufficienti per soddisfare tutte le domande che adempiono le condizioni, nell’anno interessato tutti i contributi sono ridotti nella stessa proporzione. Il DATEC può stabilire un ordine di priorità.
 
-<sup>5</sup> È applicabile la legge del 5 ottobre 1990[^67] sui sussidi.
+<sup>5</sup> È applicabile la legge del 5 ottobre 1990[^65] sui sussidi.
 
 ## Capitolo 3: Diffusione su linea
 
@@ -764,20 +752,20 @@ Il numero massimo di programmi che devono essere diffusi gratuitamente su linea 
 
 - a. per la diffusione analogica di programmi radiofonici: 25;
 - b. per la diffusione digitale di programmi radiofonici: 50;
-- c.[^68] ...
+- c.[^66] ...
 - d. per la diffusione digitale di programmi televisivi: 30.
 
 ###### Art. 54 Fornitori di servizi di telecomunicazione obbligati alla diffusione (art. 59 cpv. 4 LRTV)
 
 <sup>1</sup> Sono obbligati alla diffusione i fornitori di servizi di telecomunicazione che diffondono programmi e raggiungono almeno 100 economie domestiche.
 
-<sup>1bis</sup> Il DATEC può abolire l’obbligo di diffusione analogica dei programmi televisivi secondo gli articoli 59 e 60 LRTV, se questi vengono diffusi in modalità digitale e vengono captati in modalità digitale da una maggioranza preponderante del pubblico. Esso può decidere l’esonero per tutti i programmi o solo per alcuni di essi ed estenderlo a tutto il Paese o solo a determinate regioni.[^69]
+<sup>1bis</sup> Il DATEC può abolire l’obbligo di diffusione analogica dei programmi televisivi secondo gli articoli 59 e 60 LRTV, se questi vengono diffusi in modalità digitale e vengono captati in modalità digitale da una maggioranza preponderante del pubblico. Esso può decidere l’esonero per tutti i programmi o solo per alcuni di essi ed estenderlo a tutto il Paese o solo a determinate regioni.[^67]
 
-<sup>2</sup> ...[^70]
+<sup>2</sup> ...[^68]
 
-<sup>3</sup> ...[^71]
+<sup>3</sup> ...[^69]
 
-###### Art. 55[^72]
+###### Art. 55[^70]
 
 ## Capitolo 4: Preparazione tecnica
 
@@ -791,11 +779,11 @@ Il numero massimo di programmi che devono essere diffusi gratuitamente su linea 
 
 <sup>4</sup> Il fornitore di servizi di telecomunicazione non può utilizzare per altri scopi i dati ricevuti in relazione all’applicazione del capoverso 3 e in particolare non può trasmetterli ad altre unità aziendali, filiali, imprese partner o a terzi.
 
-# Titolo quarto:[^73] Canone radiotelevisivo
+# Titolo quarto:[^71] Canone radiotelevisivo
 
 ## Capitolo 1: Canone per le economie domestiche di tipo privato e le collettività
 
-###### Art. 57[^74] Importo del canone (art. 68a LRTV)
+###### Art. 57[^72] Importo del canone (art. 68a LRTV)
 
 Importo del canone annuo:
 
@@ -860,7 +848,7 @@ Sono esentati dall’obbligo di pagare il canone:
 
 ###### Art. 63 Presentazione dei conti e revisione (art. 69d cpv. 2 LRTV)
 
-<sup>1</sup> L’organo di riscossione tiene la contabilità e presenta i conti in base a una norma contabile riconosciuta conformemente all’articolo 962*a* del diritto delle obbligazioni (CO)[^75] e all’ordinanza del 21 novembre 2012[^76] sulle norme contabili riconosciute.
+<sup>1</sup> L’organo di riscossione tiene la contabilità e presenta i conti in base a una norma contabile riconosciuta conformemente all’articolo 962*a* del diritto delle obbligazioni (CO)[^73] e all’ordinanza del 21 novembre 2012[^74] sulle norme contabili riconosciute.
 
 <sup>2</sup> L’organo di riscossione è tenuto a effettuare una revisione ordinaria.
 
@@ -880,7 +868,7 @@ Entro 30 giorni dalla scadenza del primo, secondo e terzo trimestre l’organo d
 - d. esenzioni dal canone ai sensi degli articoli 69*b* e 109*c* LRTV nonché dell’articolo 61 capoverso 4;
 - e. numero delle persone impiegate presso l’organo di riscossione.
 
-<sup>2</sup> L’organo di riscossione presenta all’UFCOM la relazione sulla gestione, la relazione di revisione completa dell’ufficio di revisione (art. 728*b* cpv. 1 CO[^77]) e il conteggio del canone al più tardi entro fine aprile dell’anno successivo.
+<sup>2</sup> L’organo di riscossione presenta all’UFCOM la relazione sulla gestione, la relazione di revisione completa dell’ufficio di revisione (art. 728*b* cpv. 1 CO[^75]) e il conteggio del canone al più tardi entro fine aprile dell’anno successivo.
 
 <sup>3</sup> L’UFCOM approva il conteggio annuo del canone.
 
@@ -890,7 +878,7 @@ Entro 30 giorni dalla scadenza del primo, secondo e terzo trimestre l’organo d
 
 ###### Art. 65 Pubblicazione del conto annuale, della relazione di revisione e del rapporto d’attività (art. 69e cpv. 4 LRTV)
 
-L’organo di riscossione pubblica al più tardi entro fine aprile dell’anno successivo il conto annuale (art. 958 cpv. 2 CO[^78]), la relazione di revisione (art. 728*b* cpv. 2 CO) nonché il rapporto d’attività contenente i dati di cui all’articolo 64 capoverso 1.
+L’organo di riscossione pubblica al più tardi entro fine aprile dell’anno successivo il conto annuale (art. 958 cpv. 2 CO[^76]), la relazione di revisione (art. 728*b* cpv. 2 CO) nonché il rapporto d’attività contenente i dati di cui all’articolo 64 capoverso 1.
 
 ###### Art. 66 Versamento del canone (art. 69e LRTV)
 
@@ -902,7 +890,7 @@ L’organo di riscossione versa i proventi del canone agli aventi diritto che gl
 
 I Cantoni e i Comuni forniscono all’organo di riscossione:
 
-- a. i dati di cui all’articolo 6 lettere a–h, j, o–s e u della legge del 23 giugno 2006[^79] sull’armonizzazione dei registri (LArRa);
+- a. i dati di cui all’articolo 6 lettere a–h, j, o–s e u della legge del 23 giugno 2006[^77] sull’armonizzazione dei registri (LArRa);
 - b. altri dati di cui all’articolo 7 LArRa necessari per l’identificazione delle persone soggette al canone e per la fatturazione.
 
 <sup>2</sup> Questi dati sono forniti in forma strutturata e standardizzata tramite la piattaforma informatica e di comunicazione della Confederazione. In una direttiva l’UFCOM definisce le specificità conformemente al catalogo ufficiale delle caratteristiche (art. 4 cpv. 4 LArRa) e designa gli standard applicabili alle forniture di dati e alla rettifica di forniture di dati lacunose.
@@ -921,13 +909,13 @@ Il DFAE mette a disposizione dell’organo di riscossione i seguenti dati proven
 - b. indirizzo di domicilio;
 - c. data di nascita;
 - d. dati relativi alla carta di legittimazione;
-- e.[^80] numero AVS.
+- e.[^78] numero AVS.
 
 <sup>2</sup> I dati vanno forniti all’organo di riscossione mensilmente entro i primi tre giorni lavorativi di ogni mese tramite la piattaforma informatica e di comunicazione della Confederazione. Ogni fornitura contiene l’intera raccolta di dati relativi a ogni specificità. L’UFCOM determina in una direttiva gli standard applicabili alla fornitura dei dati e alla rettifica di forniture di dati lacunose.
 
 ## Capitolo 2: Canone per le imprese
 
-###### Art. 67b[^81] Importo del canone (art. 68a cpv. 1 e art. 70 LRTV)
+###### Art. 67b[^79] Importo del canone (art. 68a cpv. 1 e art. 70 LRTV)
 
 <sup>1</sup> La cifra d’affari annua minima che determina l’obbligo di pagare il canone per le imprese ammonta a 500 000 franchi.
 
@@ -952,7 +940,7 @@ Il DFAE mette a disposizione dell’organo di riscossione i seguenti dati proven
 | o. Livello 15 | [tab]da 180 000 000 a 399 999 999 | 19 170 |
 | p. Livello 16 | [tab]da 400 000 000 a 699 999 999 | 26 915 |
 | q. Livello 17 | [tab]da 700 000 000 a 999 999 999 | 37 790 |
-| r. Livello 18 | [tab] 1 000 000 000 e oltre | 49 925. [^82] |
+| r. Livello 18 | [tab] 1 000 000 000 e oltre | 49 925. [^80] |
 
 ###### Art. 67c Gruppi di imprese assoggettati al canone (art. 70 LRTV)
 
@@ -960,9 +948,9 @@ Il DFAE mette a disposizione dell’organo di riscossione i seguenti dati proven
 
 <sup>2</sup> Per determinare la cifra d’affari complessiva di un gruppo di imprese assoggettato al canone sono sommate tutte le cifre d’affari dei suoi membri.
 
-<sup>3</sup> Il gruppo di imprese assoggettato al canone sottostà all’obbligo di pagare il canone in vece dei suoi membri. La responsabilità solidale dei membri del gruppo è retta dall’articolo 15 capoverso 1 lettera c della legge del 12 giugno 2009[^83] sull’IVA (LIVA) e dall’articolo 22 dell’ordinanza del 27 novembre 2009[^84] sull’IVA (OIVA).
+<sup>3</sup> Il gruppo di imprese assoggettato al canone sottostà all’obbligo di pagare il canone in vece dei suoi membri. La responsabilità solidale dei membri del gruppo è retta dall’articolo 15 capoverso 1 lettera c della legge del 12 giugno 2009[^81] sull’IVA (LIVA) e dall’articolo 22 dell’ordinanza del 27 novembre 2009[^82] sull’IVA (OIVA).
 
-<sup>4</sup> L’articolo 13 LIVA nonché gli articoli 15–17, 18 capoversi 1, 2 e 3 lettera a, 19 e 20 capoversi 1 e 2 OIVA si applicano per analogia alla costituzione, alla modifica nella composizione del gruppo, allo scioglimento e alla rappresentanza del gruppo assoggettato al canone. Le domande di costituzione di un gruppo e di ingresso in un gruppo nonché le notifiche di uscita da un gruppo e di scioglimento di un gruppo sono comunicate per scritto all’Amministrazione federale delle contribuzioni (AFC) al più tardi 15 giorni dopo l’inizio di un anno civile. Le comunicazioni tardive hanno effetto solo l’anno successivo.[^85]
+<sup>4</sup> L’articolo 13 LIVA nonché gli articoli 15–17, 18 capoversi 1, 2 e 3 lettera a, 19 e 20 capoversi 1 e 2 OIVA si applicano per analogia alla costituzione, alla modifica nella composizione del gruppo, allo scioglimento e alla rappresentanza del gruppo assoggettato al canone. Le domande di costituzione di un gruppo e di ingresso in un gruppo nonché le notifiche di uscita da un gruppo e di scioglimento di un gruppo sono comunicate per scritto all’Amministrazione federale delle contribuzioni (AFC) al più tardi 15 giorni dopo l’inizio di un anno civile. Le comunicazioni tardive hanno effetto solo l’anno successivo.[^83]
 
 <sup>5</sup> La partecipazione a un gruppo di imprese assoggettato al canone presuppone che l’impresa esoneri per scritto l’AFC dal segreto fiscale nei confronti della rappresentanza del gruppo, se ciò è funzionale alla riscossione e all’incasso del canone.
 
@@ -970,7 +958,7 @@ Il DFAE mette a disposizione dell’organo di riscossione i seguenti dati proven
 
 <sup>1</sup> È considerata impresa ai sensi dell’articolo 70 capoverso 2 LRTV anche la riunione di servizi autonomi di una collettività pubblica assoggettati all’imposta sul valore aggiunto.
 
-<sup>2</sup> La riunione dei servizi summenzionati è retta dall’articolo 12 capoversi 1 e 2 LIVA[^86] e dall’articolo 12 capoverso 1 OIVA[^87]. L’articolo 67*c* capoversi 2, 4 e 5 si applica per analogia.
+<sup>2</sup> La riunione dei servizi summenzionati è retta dall’articolo 12 capoversi 1 e 2 LIVA[^84] e dall’articolo 12 capoverso 1 OIVA[^85]. L’articolo 67*c* capoversi 2, 4 e 5 si applica per analogia.
 
 <sup>3</sup> L’obbligo di pagare il canone spetta alla collettività pubblica alla quale appartengono i servizi riuniti.
 
@@ -982,14 +970,14 @@ Il DFAE mette a disposizione dell’organo di riscossione i seguenti dati proven
 
 <sup>3</sup> Se ha omesso di fatturare il canone o la fattura risulta errata, l’AFC recupera o rimborsa l’importo corrispondente.
 
-###### Art. 67f[^88] Rimborso
+###### Art. 67f[^86] Rimborso
 
 Le imprese con una cifra d’affari inferiore a un milione di franchi possono su richiesta ottenere il rimborso del canone, sempre che nell’esercizio per il quale è riscosso il canone:
 
 - a. abbiano realizzato un guadagno inferiore al decuplo dell’importo del canone; oppure
 - b. abbiano registrato una perdita.
 
-###### Art. 67g[^89] Versamento del canone (art. 70a LRTV)
+###### Art. 67g[^87] Versamento del canone (art. 70a LRTV)
 
 <sup>1</sup> L’AFC versa mensilmente all’UFCOM il provento netto del canone riscosso presso le imprese o gli presenta una fattura in caso di eccedenza di oneri.
 
@@ -1011,7 +999,7 @@ L’AFC pubblica, al più tardi entro fine aprile dell’anno successivo, almeno
 
 - a. il numero di imprese assoggettate al canone, secondo la categoria tariffaria;
 - b. i crediti fatturati, incassati e sospesi, secondo la categoria tariffaria;
-- c.[^90] ...
+- c.[^88] ...
 - d. le perdite su debitori;
 - e. gli interessi di mora fatturati;
 - f. le tassazioni d’ufficio, secondo la categoria tariffaria;
@@ -1047,7 +1035,7 @@ L’UFCOM pubblica ogni anno:
 
 <sup>3</sup> La sintesi può essere diffusa solo al termine dell’avvenimento pubblico o di una sua parte a sé stante.
 
-###### Art. 69[^91] Accesso diretto ad avvenimenti pubblici (art. 72 cpv. 3 lett. a LRTV)
+###### Art. 69[^89] Accesso diretto ad avvenimenti pubblici (art. 72 cpv. 3 lett. a LRTV)
 
 <sup>1</sup>
 
@@ -1130,7 +1118,7 @@ Il regolamento dell’Autorità di ricorso (art. 85 cpv. 2 LRTV) disciplina i pa
 
 <sup>2</sup> Essi fatturano alle emittenti interessate le spese di procedura in base al tempo impiegato.
 
-<sup>3</sup> La tariffa oraria è di 230 franchi.[^92]
+<sup>3</sup> La tariffa oraria è di 230 franchi.[^90]
 
 # Titolo settimo: Emolumenti amministrativi
 
@@ -1138,7 +1126,7 @@ Il regolamento dell’Autorità di ricorso (art. 85 cpv. 2 LRTV) disciplina i pa
 
 <sup>1</sup> Gli emolumenti amministrativi riscossi secondo l’articolo 100 LRTV sono calcolati in funzione del tempo impiegato.
 
-<sup>2</sup> La tariffa oraria è di 210 franchi.[^93]
+<sup>2</sup> La tariffa oraria è di 210 franchi.[^91]
 
 <sup>3</sup> Per la determinazione della tassa di concessione è riscosso un emolumento amministrativo se con il suo comportamento l’emittente genera un onere straordinario.
 
@@ -1148,7 +1136,7 @@ Il regolamento dell’Autorità di ricorso (art. 85 cpv. 2 LRTV) disciplina i pa
 
 ###### Art. 79 Riduzione dell’emolumento amministrativo (art. 100 LRTV)
 
-<sup>1</sup> Per il rilascio, la modifica o la soppressione di una concessione relativa all’emittenza di un programma radiotelevisivo si applica una tariffa oraria ridotta, di 84 franchi.[^94]
+<sup>1</sup> Per il rilascio, la modifica o la soppressione di una concessione relativa all’emittenza di un programma radiotelevisivo si applica una tariffa oraria ridotta, di 84 franchi.[^92]
 
 <sup>2</sup>
 
@@ -1159,25 +1147,25 @@ Possono beneficiare di una riduzione supplementare dell’emolumento amministrat
 
 ###### Art. 80 Applicabilità dell’ordinanza generale sugli emolumenti (art. 100 LRTV)
 
-Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^95] sugli emolumenti.
+Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^93] sugli emolumenti.
 
 # Titolo ottavo: Disposizioni finali
 
-## Capitolo 1: Esecuzione e abrogazione del diritto previgente[^96]
+## Capitolo 1: Esecuzione e abrogazione del diritto previgente[^94]
 
-###### Art. 80a[^97] Esecuzione (art. 103 e 104 cpv. 2 LRTV)[^98]
+###### Art. 80a[^95] Esecuzione (art. 103 e 104 cpv. 2 LRTV)[^96]
 
 <sup>1</sup> Il DATEC emana le disposizioni amministrative e tecniche.
 
-<sup>2</sup> L’UFCOM è autorizzato a concludere accordi internazionali riguardanti questioni tecniche o amministrative che rientrano nel campo di applicazione della presente ordinanza.[^99]
+<sup>2</sup> L’UFCOM è autorizzato a concludere accordi internazionali riguardanti questioni tecniche o amministrative che rientrano nel campo di applicazione della presente ordinanza.[^97]
 
-<sup>3</sup> L’UFCOM è autorizzato a rappresentare la Confederazione in seno a organismi internazionali.[^100]
+<sup>3</sup> L’UFCOM è autorizzato a rappresentare la Confederazione in seno a organismi internazionali.[^98]
 
 ###### Art. 81 Diritto previgente: abrogazione
 
-L’ordinanza del 6 ottobre 1997[^101] sulla radiotelevisione è abrogata.
+L’ordinanza del 6 ottobre 1997[^99] sulla radiotelevisione è abrogata.
 
-## Capitolo 2:[^102] Disposizioni transitorie relative alla modifica del 25 maggio 2016
+## Capitolo 2:[^100] Disposizioni transitorie relative alla modifica del 25 maggio 2016
 
 ### Sezione 1: Utilizzazione delle eccedenze delle quote di partecipazione al canone
 
@@ -1239,9 +1227,9 @@ Il contributo di promozione a favore delle emittenti con partecipazione al canon
 
 ###### Art. 86 Data del passaggio (art. 109b cpv. 2 LRTV)
 
-<sup>1</sup> Il nuovo canone radiotelevisivo subentrerà al canone di ricezione (cambiamento di sistema) il 1° gennaio 2019.[^103]
+<sup>1</sup> Il nuovo canone radiotelevisivo subentrerà al canone di ricezione (cambiamento di sistema) il 1° gennaio 2019.[^101]
 
-<sup>2</sup> Fino al cambiamento di sistema, l’Ufficio svizzero di riscossione del canone radiotelevisivo (organo di riscossione attuale) riscuote il canone di ricezione conformemente al diritto previgente (art. 58–70 e 101 della LF del 24 marzo 2006[^104] sulla radiotelevisione [LRTV 2006], nonché art. 57–67 previgenti[^105]).
+<sup>2</sup> Fino al cambiamento di sistema, l’Ufficio svizzero di riscossione del canone radiotelevisivo (organo di riscossione attuale) riscuote il canone di ricezione conformemente al diritto previgente (art. 58–70 e 101 della LF del 24 marzo 2006[^102] sulla radiotelevisione [LRTV 2006], nonché art. 57–67 previgenti[^103]).
 
 <sup>3</sup> Il canone radiotelevisivo è riscosso a partire dal cambiamento di sistema.
 
@@ -1249,7 +1237,7 @@ Il contributo di promozione a favore delle emittenti con partecipazione al canon
 
 <sup>1</sup> Il canone di ricezione è riscosso fino al cambiamento di sistema.
 
-<sup>2</sup> Negli ultimi dodici mesi prima del cambiamento di sistema, l’organo di riscossione attuale fattura il canone per il tempo rimanente secondo lo scaglionamento in vigore (art. 60*a* cpv. 2[^106]).
+<sup>2</sup> Negli ultimi dodici mesi prima del cambiamento di sistema, l’organo di riscossione attuale fattura il canone per il tempo rimanente secondo lo scaglionamento in vigore (art. 60*a* cpv. 2[^104]).
 
 <sup>3</sup>
 
@@ -1298,7 +1286,7 @@ Il DFAE mette a disposizione dell’organo di riscossione i dati necessari alla 
 
 <sup>1</sup>
 
-Al più tardi 18 mesi dopo l’entrata in vigore della presente disposizione, l’organo di riscossione attuale mette a disposizione del nuovo organo di riscossione i seguenti dati relativi alle persone esentate dal canone (art. 64 previgente[^107]), purché i dati siano disponibili:
+Al più tardi 18 mesi dopo l’entrata in vigore della presente disposizione, l’organo di riscossione attuale mette a disposizione del nuovo organo di riscossione i seguenti dati relativi alle persone esentate dal canone (art. 64 previgente[^105]), purché i dati siano disponibili:
 
 - a. cognome e nome;
 - b. indirizzo;
@@ -1306,11 +1294,11 @@ Al più tardi 18 mesi dopo l’entrata in vigore della presente disposizione, l�
 - d. lingua della corrispondenza;
 - e. cognome e nome delle persone che appartengono alla stessa economia domestica della persona esentata dal canone.
 
-<sup>2</sup> I dettagli sono disciplinati dall’articolo 66 capoverso 3 previgente[^108].
+<sup>2</sup> I dettagli sono disciplinati dall’articolo 66 capoverso 3 previgente[^106].
 
 ###### Art. 92 Fine del sistema del canone di ricezione (art. 109b LRTV)
 
-<sup>1</sup> A partire dal cambiamento di sistema, per le fattispecie che si sono verificate fino al cambiamento di sistema, comprese le competenze, continueranno ad applicarsi gli articoli 68–70 e 101 capoverso 1 LRTV 2006[^109] nonché gli articoli 57–67 previgenti[^110] della presente ordinanza, sempre che il presente articolo non disponga diversamente.
+<sup>1</sup> A partire dal cambiamento di sistema, per le fattispecie che si sono verificate fino al cambiamento di sistema, comprese le competenze, continueranno ad applicarsi gli articoli 68–70 e 101 capoverso 1 LRTV 2006[^107] nonché gli articoli 57–67 previgenti[^108] della presente ordinanza, sempre che il presente articolo non disponga diversamente.
 
 <sup>2</sup> Dopo il cambiamento di sistema, per un periodo limitato il DATEC può affidare la riscossione dei canoni di ricezione e i compiti a essa correlati all’organo di riscossione attuale o a un altro organo esterno.
 
@@ -1320,7 +1308,7 @@ Al più tardi 18 mesi dopo l’entrata in vigore della presente disposizione, l�
 
 <sup>5</sup> Al termine dell’attività dell’organo di riscossione attuale, il nuovo organo di riscossione riprende gli attestati di carenza dei beni per i canoni non ancora pagati.
 
-<sup>6</sup> Il termine di prescrizione per il canone di ricezione continua ad essere retto dall’articolo 61 capoverso 3 previgente [^111].
+<sup>6</sup> Il termine di prescrizione per il canone di ricezione continua ad essere retto dall’articolo 61 capoverso 3 previgente [^109].
 
 <sup>7</sup> Le spese sostenute dagli organi esterni e dall’UFCOM conformemente ai capoversi 2 e 4 sono coperte con il provento dei canoni di ricezione. Se tale importo non è sufficiente, le spese sono coperte con il provento del canone radiotelevisivo.
 
@@ -1367,7 +1355,7 @@ Apparecchi atti alla ricezione di programmi radiofonici o televisivi sono:
 
 <sup>4</sup> L’organo di riscossione informa l’UFCOM delle nuove economie domestiche assoggettate al canone e dei relativi componenti.
 
-## Capitolo 2a:[^112] Disposizione transitoria relativa alla modifica del 25 ottobre 2017 (art. 45 cpv. 1<sup>bis</sup> LRTV)
+## Capitolo 2a:[^110] Disposizione transitoria relativa alla modifica del 25 ottobre 2017 (art. 45 cpv. 1<sup>bis</sup> LRTV)
 
 ###### Art. 96a
 
@@ -1375,15 +1363,15 @@ Apparecchi atti alla ricezione di programmi radiofonici o televisivi sono:
 
 <sup>2</sup> Alla data di scadenza della concessione, il DATEC può modificare le attuali concessioni o rifiutarne la proroga senza indennizzo, a condizione che ciò sia necessario a causa delle mutate condizioni di fatto o di diritto.
 
-## Capitolo 2b:[^113] Disposizione transitoria relativa alla modifica del 16 settembre 2022
+## Capitolo 2b:[^111] Disposizione transitoria relativa alla modifica del 16 settembre 2022
 
 ###### Art. 96b
 
-Alle concessioni di cui agli articoli 38 e 43 LRTV vigenti al momento dell’entrata in vigore della presente ordinanza si applicano le previgenti versioni degli allegati 1 e 2[^114] sino al 31 dicembre 2024.
+Alle concessioni di cui agli articoli 38 e 43 LRTV vigenti al momento dell’entrata in vigore della presente ordinanza si applicano le previgenti versioni degli allegati 1 e 2[^112] sino al 31 dicembre 2024.
 
 ## Capitolo 3: Entrata in vigore (art. 114 cpv. 2 LRTV)
 
-###### Art. 97[^115]
+###### Art. 97[^113]
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
@@ -1405,10 +1393,10 @@ Nel presente allegato, s’intende per:
 
 ## 2 Tecnologia di diffusione e responsabilità
 
-- 2.1 La diffusione via etere dei programmi radiofonici avviene in standard DAB+ in base al Piano nazionale di attribuzione delle frequenze[^116].
-- 2.2 L’autorità concedente attribuisce le frequenze DAB+ in base all’articolo 22 capoverso 2 lettera a della legge del 30 aprile 1997[^117] sulle telecomunicazioni.
+- 2.1 La diffusione via etere dei programmi radiofonici avviene in standard DAB+ in base al Piano nazionale di attribuzione delle frequenze[^114].
+- 2.2 L’autorità concedente attribuisce le frequenze DAB+ in base all’articolo 22 capoverso 2 lettera a della legge del 30 aprile 1997[^115] sulle telecomunicazioni.
 - 2.3 L’autorità concedente stabilisce nella concessione di radiocomunicazione DAB+ i parametri tecnici e le capacità di trasmissione.
-- 2.4 Il concessionario di radiocomunicazione è autorizzato a utilizzare lo spettro delle frequenze conformemente alle caratteristiche tecniche e d’esercizio stabilite nella descrizione tecnica della rete ai sensi dell’articolo 18 dell’ordinanza del 18 novembre 2020[^118] sull’utilizzazione dello spettro delle radiofrequenze.
+- 2.4 Il concessionario di radiocomunicazione è autorizzato a utilizzare lo spettro delle frequenze conformemente alle caratteristiche tecniche e d’esercizio stabilite nella descrizione tecnica della rete ai sensi dell’articolo 18 dell’ordinanza del 18 novembre 2020[^116] sull’utilizzazione dello spettro delle radiofrequenze.
 - 2.5 La descrizione tecnica della rete è rilasciata dall’autorità concedente. Se la Commissione federale delle comunicazioni è l’autorità concedente, può delegare questo compito all’UFCOM.
 
 ## 3 Obblighi di diffusione per i concessionari di radiocomunicazione
@@ -1420,7 +1408,7 @@ Nel presente allegato, s’intende per:
 
 ### 3.2 Obblighi della SSR
 
-- 3.2.1 La SSR diffonde in primo luogo programmi radiofonici propri in base alla concessione SSR[^119] nonché programmi di terzi con diritto di accesso secondo il numero 4. Può diffondere programmi di terzi senza diritto di accesso a patto che le esigenze relative ai programmi radiofonici propri e a quelli che beneficiano di diritti di accesso siano soddisfatte.
+- 3.2.1 La SSR diffonde in primo luogo programmi radiofonici propri in base alla concessione SSR[^117] nonché programmi di terzi con diritto di accesso secondo il numero 4. Può diffondere programmi di terzi senza diritto di accesso a patto che le esigenze relative ai programmi radiofonici propri e a quelli che beneficiano di diritti di accesso siano soddisfatte.
 - 3.2.2 La SSR, d’intesa con le autorità competenti, mette a disposizione lo spettro delle frequenze anche per i servizi di dati non commerciali finalizzati a proteggere la popolazione, ad es. l’allarme diffuso dalle sirene. Tale utilizzo presuppone un’autorizzazione da parte dell’UFCOM e non deve pregiudicare la diffusione dei programmi radiofonici di cui al numero 3.2.1.
 - 3.2.3 Per la diffusione dei programmi ai sensi della concessione SSR, la SSR deve garantire un obiettivo di ricezione PI95 per almeno il 99 per cento della popolazione a livello regionale, locale e di regione linguistica.
 - 3.2.4 Per la diffusione dei programmi deve garantire un obiettivo di ricezione MO99 per almeno il 99 per cento della rete stradale nazionale e cantonale.
@@ -1538,117 +1526,115 @@ Nella lingua della rispettiva regione linguistica:
 [^3]: Nuova espr. giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965). Di detta mod. é tenuto conto in tutto il presente testo.
 [^4]: Introdotta dal n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
 [^5]: Nuova espr. giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965). Di detta mod. é tenuto conto in tutto il presente testo.
-[^6]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
-[^7]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-[^8]: RS 443.1
-[^9]: Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
-[^10]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^11]: Introdotto dal n. I dell’O del 12 mar. 2010 (RU 2010 965). Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
-[^12]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^13]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^14]: Nuovo testo giutsa l’art. 23 cpv. 2 dell’O del 18 ago. 2010 sull’allarme, in vigore dal 1° gen. 2011 (RU 2010 5179).
-[^15]: RS 520.12
-[^16]: Nuovo testo giusta l’all. 3 n. II 7 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
-[^17]: Introdotta dall’art. 16 dell’O del 22 nov. 2017 sulla mobilitazione per determinati servizi d’appoggio e servizi attivi, in vigore dal 1° gen. 2018 (RU 2017 7525).
-[^18]: RS 519.2
-[^19]: Nuovo testo giusta l’art. 16 dell’O del 22 nov. 2017 sulla mobilitazione per determinati servizi d’appoggio e servizi attivi, in vigore dal 1° gen. 2018 (RU 2017 7525).
-[^20]: Introdotta dall’art. 16 dell’O del 22 nov. 2017 sulla mobilitazione per determinati servizi d’appoggio e servizi attivi, in vigore dal 1° gen. 2018 (RU 2017 7525).
-[^21]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^22]: Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^6]: Abrogato dall’art. 38 dell’O del 6 set. 2023 sulla quota per i film europei e sugli investimenti nel cinema svizzero, con effetto dal 1° gen. 2024 (RU 2023 533).
+[^7]: Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
+[^8]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^9]: Introdotto dal n. I dell’O del 12 mar. 2010 (RU 2010 965). Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
+[^10]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^11]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^12]: Nuovo testo giutsa l’art. 23 cpv. 2 dell’O del 18 ago. 2010 sull’allarme, in vigore dal 1° gen. 2011 (RU 2010 5179).
+[^13]: RS 520.12
+[^14]: Nuovo testo giusta l’all. 3 n. II 7 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
+[^15]: Introdotta dall’art. 16 dell’O del 22 nov. 2017 sulla mobilitazione per determinati servizi d’appoggio e servizi attivi, in vigore dal 1° gen. 2018 (RU 2017 7525).
+[^16]: RS 519.2
+[^17]: Nuovo testo giusta l’art. 16 dell’O del 22 nov. 2017 sulla mobilitazione per determinati servizi d’appoggio e servizi attivi, in vigore dal 1° gen. 2018 (RU 2017 7525).
+[^18]: Introdotta dall’art. 16 dell’O del 22 nov. 2017 sulla mobilitazione per determinati servizi d’appoggio e servizi attivi, in vigore dal 1° gen. 2018 (RU 2017 7525).
+[^19]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^20]: Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^21]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^22]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
 [^23]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-[^24]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^24]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
 [^25]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-[^26]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^27]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-[^28]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^26]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^27]: Nuovo testo giusta il n. I dell’O del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5219).
+[^28]: Introdotto dal n. I dell’O del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5219).
 [^29]: Nuovo testo giusta il n. I dell’O del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5219).
-[^30]: Introdotto dal n. I dell’O del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5219).
-[^31]: Nuovo testo giusta il n. I dell’O del 13 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5219).
-[^32]: Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-[^33]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^30]: Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^31]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^32]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
+[^33]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
 [^34]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
 [^35]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
-[^36]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
+[^36]: Abrogata dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
 [^37]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
-[^38]: Abrogata dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
-[^39]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
-[^40]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
-[^41]: Introdotta dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
-[^42]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
-[^43]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
-[^44]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^45]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^46]: RS 431.011
-[^47]: Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^48]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^49]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
-[^50]: Nuovo testo giusta il n. I dell’O del 16 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 526).
-[^51]: Abrogato dal n. I dell’O del 25 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 2151).
-[^52]: Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007 (RU 2007 3555).
-[^53]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
-[^54]: Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^55]: Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
+[^38]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
+[^39]: Introdotta dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
+[^40]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
+[^41]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
+[^42]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^43]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^44]: RS 431.011
+[^45]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^46]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^47]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
+[^48]: Nuovo testo giusta il n. I dell’O del 16 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 526).
+[^49]: Abrogato dal n. I dell’O del 25 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 2151).
+[^50]: Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° ago. 2007 (RU 2007 3555).
+[^51]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
+[^52]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^53]: Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
+[^54]: Introdotto dal n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
+[^55]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
 [^56]: Introdotto dal n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
-[^57]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-[^58]: Introdotto dal n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
-[^59]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
-[^60]: RS 616.1
-[^61]: Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^62]: RS 784.10
-[^63]: Nuovo testo giusta il n .I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-[^64]: Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-[^65]: Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^66]: Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^67]: RS 616.1
-[^68]: Abrogata dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
-[^69]: Introdotto dal n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
+[^57]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
+[^58]: RS 616.1
+[^59]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^60]: RS 784.10
+[^61]: Nuovo testo giusta il n .I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^62]: Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^63]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^64]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^65]: RS 616.1
+[^66]: Abrogata dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
+[^67]: Introdotto dal n. I dell’O del 15 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3667).
+[^68]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
+[^69]: Introdotto dal n. I dell’O del 12 mar. 2010 (RU 2010 965). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
 [^70]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
-[^71]: Introdotto dal n. I dell’O del 12 mar. 2010 (RU 2010 965). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
-[^72]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 3849).
-[^73]: Nuovo testo giusto il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^74]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
+[^71]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^72]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
+[^73]: RS 220
+[^74]: RS 221.432
 [^75]: RS 220
-[^76]: RS 221.432
-[^77]: RS 220
-[^78]: RS 220
-[^79]: RS 431.02
-[^80]: Nuovo testo giusta l’all. n. II 26 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^81]: Nuovo testo giusto il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017 (RU 2017 5519).
-[^82]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
-[^83]: RS 641.20
-[^84]: RS 641.201
-[^85]: Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
-[^86]: RS 641.20
-[^87]: RS 641.201
-[^88]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
-[^89]: Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
-[^90]: Abrogata dal n. I dell’O del 29 ago. 2018, con effetto dal 1° ott. 2018 (RU 2018 3209).
-[^91]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
-[^92]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
-[^93]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5855).
-[^94]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5855).
-[^95]: RS 172.041.1
-[^96]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^97]: Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^76]: RS 220
+[^77]: RS 431.02
+[^78]: Nuovo testo giusta l’all. n. II 26 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^79]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017 (RU 2017 5519).
+[^80]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
+[^81]: RS 641.20
+[^82]: RS 641.201
+[^83]: Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
+[^84]: RS 641.20
+[^85]: RS 641.201
+[^86]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
+[^87]: Nuovo testo giusta il n. I dell’O del 29 ago. 2018, in vigore dal 1° ott. 2018 (RU 2018 3209).
+[^88]: Abrogata dal n. I dell’O del 29 ago. 2018, con effetto dal 1° ott. 2018 (RU 2018 3209).
+[^89]: Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^90]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3849).
+[^91]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5855).
+[^92]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5855).
+[^93]: RS 172.041.1
+[^94]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^95]: Introdotto dal n. I dell’O del 12 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 965).
+[^96]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^97]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
 [^98]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^99]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^100]: Nuovo testo giusta il n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^101]: [RU 1997 2903, 1999 1845, 2001 1680, 2002 1915 art. 20 3482, 2003 4789, 2004 4531, 2006 959 4395]
-[^102]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
-[^103]: Nuovo testo giusto il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017 (RU 2017 5519).
-[^104]: RU 2007 737
-[^105]: RU 2007 787 6657, 2010 5219, 2014 3849
-[^106]: RU 2010 5219
-[^107]: RU 2007 787 6657
-[^108]: RU 2007 787
-[^109]: RU 2007 737
-[^110]: RU 2007 787 6657, 2010 5219, 2014 3849
-[^111]: RU 2007 787
-[^112]: Introdotto dal n. I dell’O del 25 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 5931).
-[^113]: Introdotto dal n. I dell’O del 16 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 526).
-[^114]: RU 2007 3555; 2012 3667; 2014 3849; 2016 2151; 2017 5931
-[^115]: Originario art. 83.
-[^116]: Il Piano nazionale di attribuzione delle frequenze può essere consultato gratuitamente sul sito dell’Ufficio federale delle comunicazioni all’indirizzo seguente: www.bakom.admin.ch > Frequenze e antenne > Piano nazionale di attribuzione delle frequenze.
-[^117]: RS 784.10
-[^118]: RS 784.102.1
-[^119]: Il testo della concessione SSR può essere consultato al seguente indirizzo: www.bakom.admin.ch > Media elettronici > Info sulle emittenti > SRG SSR > Rilascio della concessione.
+[^99]: [RU 1997 2903, 1999 1845, 2001 1680, 2002 1915 art. 20 3482, 2003 4789, 2004 4531, 2006 959 4395]
+[^100]: Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 2151).
+[^101]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017 (RU 2017 5519).
+[^102]: RU 2007 737
+[^103]: RU 2007 787 6657, 2010 5219, 2014 3849
+[^104]: RU 2010 5219
+[^105]: RU 2007 787 6657
+[^106]: RU 2007 787
+[^107]: RU 2007 737
+[^108]: RU 2007 787 6657, 2010 5219, 2014 3849
+[^109]: RU 2007 787
+[^110]: Introdotto dal n. I dell’O del 25 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 5931).
+[^111]: Introdotto dal n. I dell’O del 16 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 526).
+[^112]: RU 2007 3555; 2012 3667; 2014 3849; 2016 2151; 2017 5931
+[^113]: Originario art. 83.
+[^114]: Il Piano nazionale di attribuzione delle frequenze può essere consultato gratuitamente sul sito dell’Ufficio federale delle comunicazioni all’indirizzo seguente: www.bakom.admin.ch > Frequenze e antenne > Piano nazionale di attribuzione delle frequenze.
+[^115]: RS 784.10
+[^116]: RS 784.102.1
+[^117]: Il testo della concessione SSR può essere consultato al seguente indirizzo: www.bakom.admin.ch > Media elettronici > Info sulle emittenti > SRG SSR > Rilascio della concessione.

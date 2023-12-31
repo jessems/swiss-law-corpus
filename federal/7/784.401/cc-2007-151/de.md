@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Radio- und Fernsehverordnung vom 9. März 2007 (RTVV)"
 short: "RTVV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-151-20230101-de-xml-4.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-151-20240101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Radio- und Fernsehverordnung
 
 (RTVV)
 
-vom 9. März 2007 (Stand am 1. Januar 2023)
+vom 9. März 2007 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -100,21 +100,9 @@ Veranstalter von nationalen und sprachregionalen Fernsehprogrammen sorgen im Rah
 
 <sup>4</sup> Genügen die Informationen oder die getroffenen Massnahmen zur Erreichung der verlangten Anteile nicht, so ergreift die Aufsichtsbehörde Massnahmen nach Artikel 89 Absatz 1 RTVG.
 
-###### Art. 6 Pflicht zur Förderung des Schweizer Films (Art. 7 Abs. 2 RTVG)
+###### Art. 6[^6]
 
-<sup>1</sup>
-
-Die Pflicht zur Förderung von Schweizer Filmen und von zwischen der Schweiz und dem Ausland koproduzierten Filmen gilt für alle sprachregionalen und nationalen Fernsehveranstalter, auf die folgende Kriterien zutreffen:
-
-- a. In ihren schweizerischen Programmen oder ausländischen Mantelprogrammen werden Spiel-, Dokumentar- oder Animationsfilme ausgestrahlt.
-- b.[^6] Ihr jährlicher Betriebsaufwand beträgt mehr als 1 Million Franken.
-- c. Sie strahlen kein Programm mit geringer Sendetätigkeit aus.[^7]
-
-<sup>2</sup> Die Veranstalter nach Absatz 1 berichten in ihrem Jahresbericht über die geleistete Filmförderung. Das BAKOM verfügt nach Rücksprache mit dem Bundesamt für Kultur die Höhe einer allfälligen Filmförderungsabgabe. Dabei werden sämtliche im Berichtsjahr geleisteten Ausgaben für den Ankauf, die Produktion oder die Koproduktion von schweizerischen Spiel-, Dokumentar- oder Animationsfilmen angerechnet.
-
-<sup>3</sup> Die Verwendung der Filmförderungsabgabe richtet sich nach Artikel 15 Absatz 2 und 3 des Filmgesetzes vom 14. Dezember 2001[^8].
-
-###### Art. 7[^9] Behindertengerechte Aufbereitung von Fernsehsendungen auf den Kanälen der SRG (Art. 7 Abs. 3 und 24 Abs. 3 RTVG)
+###### Art. 7[^7] Behindertengerechte Aufbereitung von Fernsehsendungen auf den Kanälen der SRG (Art. 7 Abs. 3 und 24 Abs. 3 RTVG)
 
 <sup>1</sup>
 
@@ -135,17 +123,17 @@ Die Schweizerische Radio- und Fernsehgesellschaft (SRG) untertitelt ihre Beiträ
 
 <sup>7</sup> Das BAKOM prüft mindestens alle drei Jahre die Möglichkeit einer Erhöhung des Anteils an behindertengerecht aufbereiteten Fernsehsendungen. Erscheint die geltende Regelung als nicht mehr angemessen, so beantragt das UVEK dem Bundesrat deren Änderung.
 
-###### Art. 8 Behindertengerechte Aufbereitung durch andere Fernsehveranstalter (Art. 7 Abs. 3 und 4 RTVG)[^10]
+###### Art. 8 Behindertengerechte Aufbereitung durch andere Fernsehveranstalter (Art. 7 Abs. 3 und 4 RTVG)[^8]
 
 <sup>1</sup> Fernsehveranstalter mit nationalem oder sprachregionalem Programmangebot, die ihr Programm nicht in Zusammenarbeit mit der SRG ausstrahlen, müssen den Hör- oder den Sehbehinderten zur Hauptsendezeit wöchentlich mindestens eine behindertengerecht aufbereitete Sendung anbieten.
 
-<sup>2</sup> Das BAKOM befreit die Fernsehveranstalter von der Pflicht zur behindertengerechten Aufbereitung, wenn ihr jährlicher Betriebsaufwand weniger als 1 Million Franken beträgt, wenn ihr Programm für die behindertengerechte Aufbereitung nicht geeignet ist oder wenn sie ein Programm mit geringer Sendetätigkeit ausstrahlen.[^11]
+<sup>2</sup> Das BAKOM befreit die Fernsehveranstalter von der Pflicht zur behindertengerechten Aufbereitung, wenn ihr jährlicher Betriebsaufwand weniger als 1 Million Franken beträgt, wenn ihr Programm für die behindertengerechte Aufbereitung nicht geeignet ist oder wenn sie ein Programm mit geringer Sendetätigkeit ausstrahlen.[^9]
 
-<sup>3</sup> Regionale Fernsehveranstalter mit Konzession müssen spätestens die Zweitausstrahlung ihrer Hauptinformationssendung und die weiteren Wiederholungen untertiteln. Bei Veranstaltern mit Hauptinformationssendungen in zwei Sprachen gilt dies für beide Sprachen.[^12]
+<sup>3</sup> Regionale Fernsehveranstalter mit Konzession müssen spätestens die Zweitausstrahlung ihrer Hauptinformationssendung und die weiteren Wiederholungen untertiteln. Bei Veranstaltern mit Hauptinformationssendungen in zwei Sprachen gilt dies für beide Sprachen.[^10]
 
-<sup>4</sup> Das BAKOM legt den Höchstbetrag der Entschädigung aufgrund der zur Verfügung stehenden Mittel und der voraussichtlichen Höhe des anrechenbaren Aufwandes, der sich aus der Erfüllung der Verpflichtung nach Absatz 3 ergibt, für jeden Veranstalter im Voraus fest. Die definitive Abrechnung erfolgt, sobald der Veranstalter die Schlussabrechnung einreicht.[^13]
+<sup>4</sup> Das BAKOM legt den Höchstbetrag der Entschädigung aufgrund der zur Verfügung stehenden Mittel und der voraussichtlichen Höhe des anrechenbaren Aufwandes, der sich aus der Erfüllung der Verpflichtung nach Absatz 3 ergibt, für jeden Veranstalter im Voraus fest. Die definitive Abrechnung erfolgt, sobald der Veranstalter die Schlussabrechnung einreicht.[^11]
 
-###### Art. 9[^14] Verbreitungspflichten
+###### Art. 9[^12] Verbreitungspflichten
 
 <sup>1</sup>
 
@@ -153,19 +141,19 @@ Die SRG sowie sämtliche Veranstalter mit einer Konzession gestützt auf Artikel
 
 - a. dringliche polizeiliche Bekanntmachungen;
 - b.
-  die folgenden Bekanntmachungen im Sinne der Bevölkerungsschutzverordnung vom 11. November 2020[^15]:[^16]
+  die folgenden Bekanntmachungen im Sinne der Bevölkerungsschutzverordnung vom 11. November 2020[^13]:[^14]
   - 1. behördliche Alarmierungen mit den dazugehörenden Verhaltensanweisungen sowie die Aufhebung des Alarms und die Lockerung oder Aufhebung der Verhaltensanweisungen,
   - 2. behördliche Warnungen vor Naturgefahren und Erdbebenmeldungen der Stufen 4 und 5 sowie entsprechende Entwarnungen,
   - 3. Berichtigungen bei Fehlalarm,
   - 4. Hinweise auf Sirenentests;
-- c.[^17] ein öffentliches Aufgebot zum Aktivdienst im Sinne von Artikel 3 der Verordnung vom 22. November 2017[^18] über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten.
+- c.[^15] ein öffentliches Aufgebot zum Aktivdienst im Sinne von Artikel 3 der Verordnung vom 22. November 2017[^16] über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten.
 
 <sup>2</sup>
 
 Die Verbreitung erfolgt auf Anordnung:
 
 - a. der zuständigen kantonalen Stelle: bei Ereignissen*,* für deren Bewältigung die Kantone zuständig sind;
-- b.[^19] der zuständigen Stelle des Bundes, namentlich des Kommandos Operationen, der Bundeskanzlei oder der Nationalen Alarmzentrale (NAZ): bei Ereignissen, für deren Bewältigung der Bund zuständig ist;
+- b.[^17] der zuständigen Stelle des Bundes, namentlich des Kommandos Operationen, der Bundeskanzlei oder der Nationalen Alarmzentrale (NAZ): bei Ereignissen, für deren Bewältigung der Bund zuständig ist;
 - c. der gemäss AV für Warnungen und Erdbebenmeldungen zuständigen Fachstellen des Bundes: bei Naturgefahren.
 
 <sup>3</sup> Die anordnende Stelle sorgt dafür, dass die Veranstalter rechtzeitig und vollständig informiert werden.
@@ -178,7 +166,7 @@ Die Verbreitung erfolgt:
 - b. kostenlos und unter Angabe der Quelle;
 - c. unverzüglich; bei behördlichen Warnungen vor Naturgefahren und bei Erdbebenmeldungen erfolgt sie bei nächster Gelegenheit oder so schnell als möglich; bei Sirenentests erfolgt sie mehrmals vor deren Durchführung;
 - d. grundsätzlich unverändert; Gewitterwarnungen dürfen redaktionell angepasst werden, sofern der Inhalt unverändert bleibt;
-- e.[^20] bei einem öffentlichen Aufgebot zu einem Aktivdienst in den darauffolgenden 24 Stunden regelmässig.
+- e.[^18] bei einem öffentlichen Aufgebot zu einem Aktivdienst in den darauffolgenden 24 Stunden regelmässig.
 
 <sup>5</sup> Das UVEK regelt die Einzelheiten der Verbreitung.
 
@@ -197,7 +185,7 @@ Die Verbreitung erfolgt:
 Nicht als Werbung gelten namentlich:
 
 - a. Hinweise auf das Programm, in welchem sie ausgestrahlt werden;
-- b.[^21] Hinweise auf Sendungen in anderen Programmen des gleichen Unternehmens ohne werbenden Charakter;
+- b.[^19] Hinweise auf Sendungen in anderen Programmen des gleichen Unternehmens ohne werbenden Charakter;
 - c. ohne Gegenleistung ausgestrahlte Hinweise auf Begleitmaterialien, die inhaltlich in direktem Zusammenhang mit der Sendung stehen, in welcher sie ausgestrahlt werden;
 - d. kurze Spendenaufrufe für gemeinnützige Organisationen, sofern eine Gegenleistung an den Veranstalter höchstens die Produktionskosten deckt.
 
@@ -209,9 +197,9 @@ Nicht als Werbung gelten namentlich:
 
 <sup>1</sup> Werbung muss vom redaktionellen Programmteil durch ein besonderes akustisches beziehungsweise optisches Erkennungssignal getrennt sein. Im Fernsehen ist dabei der Begriff «Werbung» zu verwenden.
 
-<sup>1bis</sup> Wird im Fernsehen ein Werbespot bis 10 Sekunden Länge nach Artikel 18 Absatz 1 einzeln ausgestrahlt, so kann ausnahmsweise auf ein Erkennungssignal verzichtet werden, wenn der Werbespot durchgehend und deutlich erkennbar mit dem Begriff «Werbung» gekennzeichnet ist.[^22]
+<sup>1bis</sup> Wird im Fernsehen ein Werbespot bis 10 Sekunden Länge nach Artikel 18 Absatz 1 einzeln ausgestrahlt, so kann ausnahmsweise auf ein Erkennungssignal verzichtet werden, wenn der Werbespot durchgehend und deutlich erkennbar mit dem Begriff «Werbung» gekennzeichnet ist.[^20]
 
-<sup>2</sup> In sich geschlossene Werbesendungen im Fernsehen, die länger als 60 Sekunden dauern, müssen durchgehend und deutlich erkennbar mit dem Begriff «Werbung» gekennzeichnet sein.[^23]
+<sup>2</sup> In sich geschlossene Werbesendungen im Fernsehen, die länger als 60 Sekunden dauern, müssen durchgehend und deutlich erkennbar mit dem Begriff «Werbung» gekennzeichnet sein.[^21]
 
 <sup>3</sup> In sich geschlossene Werbesendungen am Radio, die nicht eindeutig als solche erkennbar sind, dürfen nicht länger als 60 Sekunden dauern.
 
@@ -287,7 +275,7 @@ Die Ausgestaltung der Werbung für alkoholische Getränke hat folgende Regeln zu
 
 <sup>3</sup> Das Werbeverbot für Themen, welche Gegenstand einer Volksabstimmung sind, gilt ab dem Zeitpunkt der Bekanntgabe des Abstimmungstermins durch die zuständige Behörde.
 
-###### Art. 18[^24] Einfügung der Werbung (Art. 11 Abs. 1 und 13 Abs. 2 RTVG)
+###### Art. 18[^22] Einfügung der Werbung (Art. 11 Abs. 1 und 13 Abs. 2 RTVG)
 
 <sup>1</sup> Werbespots dürfen zwischen Sendungen und bei der Übertragung von Sportveranstaltungen einzeln gesendet werden.
 
@@ -309,13 +297,13 @@ Folgende Sendungen dürfen für jeden programmierten Zeitraum von mindestens 30 
 
 <sup>7</sup> Für nicht konzessionierte Radioprogramme sowie für nicht konzessionierte Fernsehprogramme, die nicht im Ausland empfangen werden können, gelten keine Einschränkungen bei der Einfügung der Werbung mit Ausnahme der Einschränkung nach Absatz 3.
 
-###### Art. 19[^25] Dauer der Werbung (Art. 11 Abs. 2 RTVG)
+###### Art. 19[^23] Dauer der Werbung (Art. 11 Abs. 2 RTVG)
 
-<sup>1</sup> Werbespots dürfen höchstens zwölf Minuten innerhalb einer natürlichen vollen Stunde beanspruchen.[^26]
+<sup>1</sup> Werbespots dürfen höchstens zwölf Minuten innerhalb einer natürlichen vollen Stunde beanspruchen.[^24]
 
 <sup>2</sup> Für nicht konzessionierte Radioprogramme sowie für nicht konzessionierte Fernsehprogramme, die nicht im Ausland empfangen werden können, gelten keine Einschränkungen bezüglich der Werbedauer.
 
-###### Art. 20[^27] Sponsornennung (Art. 12 Abs. 2 und 3 sowie 13 Abs. 4 RTVG)
+###### Art. 20[^25] Sponsornennung (Art. 12 Abs. 2 und 3 sowie 13 Abs. 4 RTVG)
 
 <sup>1</sup> Gesponserte Sendungen sind als solche zu kennzeichnen. Dazu können insbesondere der Name, das Firmenemblem oder ein anderes Symbol, Produkte und Dienstleistungen des Sponsors verwendet werden.
 
@@ -325,7 +313,7 @@ Folgende Sendungen dürfen für jeden programmierten Zeitraum von mindestens 30 
 
 <sup>4</sup> Während der Ausstrahlung einer Fernsehsendung darf in knapper Form an das Sponsoringverhältnis erinnert werden (Insert). Pro zehn Minuten Sendezeit ist ein Insert pro Sponsor zulässig. In Kindersendungen sind Inserts unzulässig.
 
-###### Art. 21[^28] Produkteplatzierung (Art. 9 Abs. 1, 12 Abs. 3 und 13 Abs. 4 RTVG)
+###### Art. 21[^26] Produkteplatzierung (Art. 9 Abs. 1, 12 Abs. 3 und 13 Abs. 4 RTVG)
 
 <sup>1</sup> Waren und Dienstleistungen, die ein Sponsor zur Verfügung stellt, dürfen in die Sendung integriert werden (Produkteplatzierung). Die Produkteplatzierung unterliegt den Bestimmungen über das Sponsoring, soweit dieser Artikel keine abweichenden Regelungen aufstellt.
 
@@ -350,15 +338,15 @@ In den Fernsehprogrammen der SRG dürfen folgende Sendungen mit Werbung unterbro
 - b.
   andere Sendungen:
   - 1. zwischen 18 und 23 Uhr: für jeden programmierten Zeitraum von mindestens 90 Minuten einmal,
-  - 2. während des übrigen Tages: für jeden programmierten Zeitraum von mindestens 30 Minuten einmal.[^29]
+  - 2. während des übrigen Tages: für jeden programmierten Zeitraum von mindestens 30 Minuten einmal.[^27]
 
-<sup>1bis</sup> Nicht mit Werbung unterbrochen werden dürfen Kindersendungen und Übertragungen von Gottesdiensten.[^30]
+<sup>1bis</sup> Nicht mit Werbung unterbrochen werden dürfen Kindersendungen und Übertragungen von Gottesdiensten.[^28]
 
 <sup>2</sup>
 
 In den Fernsehprogrammen der SRG dürfen:
 
-- a.[^31] Werbespots und länger dauernde Werbeformen zusammen höchstens 15 Prozent der täglichen Sendezeit betragen;
+- a.[^29] Werbespots und länger dauernde Werbeformen zusammen höchstens 15 Prozent der täglichen Sendezeit betragen;
 - b. zwischen 18 und 23 Uhr Werbespots und länger dauernde Werbeformen zusammen höchstens 12 Minuten innerhalb einer natürlichen vollen Stunde betragen;
 - c. während des übrigen Tages Werbespots höchstens 12 Minuten innerhalb einer natürlichen vollen Stunde betragen.
 
@@ -370,11 +358,11 @@ In den Fernsehprogrammen der SRG dürfen:
 
 <sup>6</sup> Hinweise auf Anlässe, für welche die SRG eine Medienpartnerschaft eingegangen ist, können als Eigenwerbung ausgestrahlt werden, sofern sie überwiegend der Publikumsbindung dienen und die Medienpartnerschaft nicht zum Zwecke der Finanzierung des Programms abgeschlossen wurde. Eine Medienpartnerschaft liegt vor, wenn zwischen dem Programmveranstalter und dem Organisator eines öffentlichen Anlasses eine Zusammenarbeit besteht, wobei der Programmveranstalter sich verpflichtet, auf den Anlass im Programm hinzuweisen und dafür mit Vorteilen vor Ort und ähnlichen Leistungen entschädigt wird.
 
-<sup>7</sup> Sponsornennungen in den Radioprogrammen der SRG dürfen nur Elemente enthalten, die der Identifizierung des Sponsors dienen.[^32]
+<sup>7</sup> Sponsornennungen in den Radioprogrammen der SRG dürfen nur Elemente enthalten, die der Identifizierung des Sponsors dienen.[^30]
 
 ###### Art. 23 Werbung und Sponsoring im übrigen publizistischen Angebot <br>der SRG (Art. 14 Abs. 3 RTVG)
 
-Im übrigen publizistischen Angebot der SRG, das neben den Radio- und Fernsehprogrammen zur Erfüllung des Programmauftrags notwendig ist und aus der Abgabe für Radio und Fernsehen finanziert wird (Art. 25 Abs. 3 Bst. b RTVG), sind Werbung und Sponsoring unzulässig, mit folgenden Ausnahmen:[^33]
+Im übrigen publizistischen Angebot der SRG, das neben den Radio- und Fernsehprogrammen zur Erfüllung des Programmauftrags notwendig ist und aus der Abgabe für Radio und Fernsehen finanziert wird (Art. 25 Abs. 3 Bst. b RTVG), sind Werbung und Sponsoring unzulässig, mit folgenden Ausnahmen:[^31]
 
 - a. Im Programm ausgestrahlte gesponserte Sendungen, die zum Abruf bereitgehalten werden, müssen mit der dazugehörigen Sponsornennung angeboten werden.
 - b. Sendungen, die zum Abruf bereitgehalten werden und Werbung auf geteiltem Bildschirm oder virtuelle Werbung enthalten, dürfen unverändert angeboten werden.
@@ -391,7 +379,7 @@ Im übrigen publizistischen Angebot der SRG, das neben den Radio- und Fernsehpro
 
 <sup>3</sup> Die Meldung hat innert eines Monats zu erfolgen.
 
-<sup>4</sup> Ausgenommen von der Meldepflicht sind nicht konzessionierte Veranstalter mit einem jährlichen Betriebsaufwand von höchstens 1 Million Franken.[^34]
+<sup>4</sup> Ausgenommen von der Meldepflicht sind nicht konzessionierte Veranstalter mit einem jährlichen Betriebsaufwand von höchstens 1 Million Franken.[^32]
 
 ###### Art. 25 Meldepflicht bei namhaften Beteiligungen des Veranstalters <br>an anderen Unternehmen (Art. 16 RTVG)
 
@@ -401,7 +389,7 @@ Im übrigen publizistischen Angebot der SRG, das neben den Radio- und Fernsehpro
 
 <sup>3</sup> Die Meldung hat innert eines Monats zu erfolgen.
 
-<sup>4</sup> Ausgenommen von der Meldepflicht sind nicht konzessionierte Veranstalter mit einem jährlichen Betriebsaufwand von höchstens 1 Million Franken.[^35]
+<sup>4</sup> Ausgenommen von der Meldepflicht sind nicht konzessionierte Veranstalter mit einem jährlichen Betriebsaufwand von höchstens 1 Million Franken.[^33]
 
 ###### Art. 26 Auskunftspflicht (Art. 17 Abs. 2 Bst. a RTVG)
 
@@ -412,7 +400,7 @@ Der Auskunftspflicht nach Artikel 17 Absatz 2 Buchstabe a RTVG unterliegen auch 
 
 ###### Art. 27 Jahresbericht und Jahresrechnung von Veranstaltern (Art. 18 RTVG)
 
-<sup>1</sup> Einen Jahresbericht einzureichen haben alle konzessionierten Veranstalter sowie andere Veranstalter, deren jährlicher Betriebsaufwand mehr als 1 Millionen Franken beträgt.[^36]
+<sup>1</sup> Einen Jahresbericht einzureichen haben alle konzessionierten Veranstalter sowie andere Veranstalter, deren jährlicher Betriebsaufwand mehr als 1 Millionen Franken beträgt.[^34]
 
 <sup>2</sup>
 
@@ -425,27 +413,27 @@ Der Jahresbericht eines konzessionierten Veranstalters muss namentlich folgende 
 - e. die Erfüllung der Anforderungen nach Artikel 7 RTVG sowie der gesetzlichen und konzessionsrechtlichen Pflichten und Auflagen, namentlich die Erfüllung des Leistungsauftrags;
 - f. den Programminhalt;
 - g. den Personalbestand;
-- h.[^37] die Aus- und Weiterbildung der Programmschaffenden;
+- h.[^35] die Aus- und Weiterbildung der Programmschaffenden;
 - i. die Art und das Gebiet der Verbreitung;
-- j.[^38] …
-- k.[^39] den Gesamtaufwand sowie die Teilaufwände in den Bereichen Personal, Programm, Verbreitung und Verwaltung;
+- j.[^36] …
+- k.[^37] den Gesamtaufwand sowie die Teilaufwände in den Bereichen Personal, Programm, Verbreitung und Verwaltung;
 - l. den Gesamtertrag sowie die Teilerträge in den Bereichen Werbung und Sponsoring.
 
 <sup>3</sup>
 
 Der Jahresbericht eines nicht konzessionierten Veranstalters muss namentlich folgende Angaben enthalten:
 
-- a.[^40] die Angaben nach Absatz 2 Buchstaben a, b, f, g und i;
+- a.[^38] die Angaben nach Absatz 2 Buchstaben a, b, f, g und i;
 - b. die Identität und die Kapital- bzw. Stimmrechtsanteile der Aktionäre und anderer Teilhaber, welche mindestens einen Drittel des Kapitals bzw. der Stimmrechte des Veranstalters besitzen, sowie deren Beteiligungen von mindestens einem Drittel an anderen Unternehmen im Medienbereich;
 - c. die Beteiligungen des Veranstalters an anderen Unternehmen von mindestens einem Drittel des Kapitals bzw. der Stimmrechte sowie die Beteiligungen dieser Unternehmen von mindestens einem Drittel an anderen Unternehmen im Medienbereich;
 - d. die Erfüllung der Anforderungen nach Artikel 7 RTVG sowie der gesetzlichen Pflichten und Auflagen;
-- e.[^41] den Gesamtaufwand und den Gesamtertrag.
+- e.[^39] den Gesamtaufwand und den Gesamtertrag.
 
 <sup>4</sup> Das BAKOM kann jene Angaben aus den Jahresberichten veröffentlichen, welche in den Absätzen 2 und 3 ausdrücklich erwähnt sind.
 
-<sup>5</sup> Alle konzessionierten Veranstalter haben eine Jahresrechnung, bestehend aus Erfolgsrechnung, Bilanz und Anhang, sowie den Bericht der Revisionsstelle einzureichen. Das UVEK kann Vorschriften für die Rechnungslegung sowie für die getrennte Buchführung nach Artikel 41 Absatz 2 RTVG erlassen.[^42]
+<sup>5</sup> Alle konzessionierten Veranstalter haben eine Jahresrechnung, bestehend aus Erfolgsrechnung, Bilanz und Anhang, sowie den Bericht der Revisionsstelle einzureichen. Das UVEK kann Vorschriften für die Rechnungslegung sowie für die getrennte Buchführung nach Artikel 41 Absatz 2 RTVG erlassen.[^40]
 
-<sup>6</sup> Die Erfolgsrechnung und die Bilanz sind nach besonderem Kontenplan zu erstellen.[^43]
+<sup>6</sup> Die Erfolgsrechnung und die Bilanz sind nach besonderem Kontenplan zu erstellen.[^41]
 
 <sup>7</sup> Jahresbericht und Jahresrechnung müssen bis Ende April des Folgejahres beim BAKOM eingereicht werden.
 
@@ -461,15 +449,15 @@ Die Aufzeichnungs- und Aufbewahrungsfrist für Beiträge im übrigen publizistis
 
 - a. für im Programm ausgestrahlte Sendungen, die zum Abruf bereitgehalten werden: vier Monate ab der Ausstrahlung im Programm;
 - b. für Beiträge im selben Wahl- oder Abstimmungsdossier (Art. 92 Abs. 4 RTVG): vier Monate ab der Publikation, längstens aber zwei Monate nach dem Wahl- oder Abstimmungstag;
-- c. für die übrigen von der Redaktion gestalteten Beiträge: zwei Monate ab der Publikation.[^44]
+- c. für die übrigen von der Redaktion gestalteten Beiträge: zwei Monate ab der Publikation.[^42]
 
-<sup>4</sup> Der Aufzeichnungs- und Aufbewahrungspflicht nach Absatz 3 unterliegen Beiträge, die unverändert mindestens 24 Stunden publiziert waren.[^45]
+<sup>4</sup> Der Aufzeichnungs- und Aufbewahrungspflicht nach Absatz 3 unterliegen Beiträge, die unverändert mindestens 24 Stunden publiziert waren.[^43]
 
 ### 5. Abschnitt: Rundfunkstatistik
 
 ###### Art. 29 Organisation (Art. 19 RTVG)
 
-Das BAKOM stellt die Erhebung und Bearbeitung der Daten und die weiteren statistischen Arbeiten sicher, die für die Erstellung der Statistik nach Artikel 19 Absatz 1 RTVG (Rundfunkstatistik) erforderlich sind. Es koordiniert die Arbeiten in Anwendung der Verordnung vom 30. Juni 1993[^46] über die Organisation der Bundesstatistik mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
+Das BAKOM stellt die Erhebung und Bearbeitung der Daten und die weiteren statistischen Arbeiten sicher, die für die Erstellung der Statistik nach Artikel 19 Absatz 1 RTVG (Rundfunkstatistik) erforderlich sind. Es koordiniert die Arbeiten in Anwendung der Verordnung vom 30. Juni 1993[^44] über die Organisation der Bundesstatistik mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
 
 ###### Art. 30 Beschaffung der Daten (Art. 19 RTVG)
 
@@ -502,7 +490,7 @@ Das BAKOM kann:
 
 ### 6. Abschnitt: Erhaltung von Programmen
 
-###### Art. 33[^47] Archive der SRG (Art. 21 RTVG)
+###### Art. 33[^45] Archive der SRG (Art. 21 RTVG)
 
 <sup>1</sup> Die SRG sorgt für eine dauerhafte Erhaltung ihrer Sendungen.
 
@@ -512,7 +500,7 @@ Das BAKOM kann:
 
 <sup>4</sup> Der Aufwand der SRG wird beim Bedarf nach Artikel 68*a* Absatz 1 Buchstabe a RTVG berücksichtigt.
 
-###### Art. 33a[^48] Archive von anderen schweizerischen Programmveranstaltern (Art. 21 RTVG)
+###### Art. 33a[^46] Archive von anderen schweizerischen Programmveranstaltern (Art. 21 RTVG)
 
 <sup>1</sup> Das BAKOM kann Projekte im Bereich der dauerhaften Erhaltung von Sendungen anderer schweizerischer Programmveranstalter unterstützen.
 
@@ -534,7 +522,7 @@ Das BAKOM kann:
 
 <sup>6</sup> Das BAKOM überprüft die gemeldeten Bruttoeinnahmen und erlässt die Abgabeverfügung. Mit der Überprüfung kann das BAKOM aussenstehende Sachverständige betrauen.
 
-## 2. Kapitel: Leistungsvereinbarung über das Auslandangebot der SRG[^49] (Art. 28 Abs. 1 RTVG)
+## 2. Kapitel: Leistungsvereinbarung über das Auslandangebot der SRG[^47] (Art. 28 Abs. 1 RTVG)
 
 ###### Art. 35
 
@@ -546,18 +534,18 @@ Die Vereinbarung zwischen dem Bundesrat und der SRG über das publizistische Ang
 
 <sup>1</sup> Ein komplementäres nicht gewinnorientiertes Radioprogramm muss sich thematisch, kulturell und musikalisch von anderen konzessionierten Radioprogrammen unterscheiden, die im fraglichen Versorgungsgebiet zu empfangen sind. Insbesondere muss ein solches Programm die sprachlichen und kulturellen Minderheiten im Versorgungsgebiet berücksichtigen.
 
-<sup>2</sup> In einem solchen Radioprogramm ist die Ausstrahlung von Werbung nicht zulässig, mit Ausnahme von Eigenwerbung, die überwiegend der Publikumsbindung dient, einschliesslich Hinweisen auf Medienpartnerschaften im Sinne von Artikel 22 Absatz 6.[^50]
+<sup>2</sup> In einem solchen Radioprogramm ist die Ausstrahlung von Werbung nicht zulässig, mit Ausnahme von Eigenwerbung, die überwiegend der Publikumsbindung dient, einschliesslich Hinweisen auf Medienpartnerschaften im Sinne von Artikel 22 Absatz 6.[^48]
 
-###### Art. 37[^51]
+###### Art. 37[^49]
 
-###### Art. 38[^52] Versorgungsgebiete (Art. 39 Abs. 1 RTVG)
+###### Art. 38[^50] Versorgungsgebiete (Art. 39 Abs. 1 RTVG)
 
 Die Anzahl und die Ausdehnung der Versorgungsgebiete, in denen Konzessionen erteilt werden, sowie die Verbreitungsart sind festgelegt:
 
 - a. in Anhang 1 für Radioveranstalter;
 - b. in Anhang 2 für Fernsehveranstalter.
 
-###### Art. 39[^53] Festlegung des Abgabenanteils (Art. 40 RTVG)
+###### Art. 39[^51] Festlegung des Abgabenanteils (Art. 40 RTVG)
 
 <sup>1</sup>
 
@@ -571,19 +559,19 @@ Der jährliche Abgabenanteil entspricht:
 
 <sup>3</sup> Das UVEK überprüft die Abgabenanteile der Veranstalter in der Regel nach fünf Jahren und legt sie gegebenenfalls neu fest.
 
-###### Art. 40[^54] Verwaltung der Abgabenanteile durch den Bund (Art. 68a und 109a RTVG)
+###### Art. 40[^52] Verwaltung der Abgabenanteile durch den Bund (Art. 68a und 109a RTVG)
 
-<sup>1</sup> Die Saldi der vom Bund eingenommenen Abgabenanteile nach den Artikeln 68*a* und 109*a* Absätze 1 und 2 RTVG werden in der Bilanz des Bundes ausgewiesen.[^55]
+<sup>1</sup> Die Saldi der vom Bund eingenommenen Abgabenanteile nach den Artikeln 68*a* und 109*a* Absätze 1 und 2 RTVG werden in der Bilanz des Bundes ausgewiesen.[^53]
 
 <sup>2</sup> Das BAKOM veröffentlicht den Ertrag und die Verwendung der Abgabenanteile nach Absatz 1.
 
-<sup>3</sup> Nicht verwendeter Ertrag wird bei der nächsten Festlegung der Höhe der Abgabetarife berücksichtigt.[^56]
+<sup>3</sup> Nicht verwendeter Ertrag wird bei der nächsten Festlegung der Höhe der Abgabetarife berücksichtigt.[^54]
 
 ###### Art. 41 Pflichten des Konzessionärs (Art. 41 Abs. 1 RTVG)
 
 <sup>1</sup>
 
-Programmveranstalter mit einer Konzession mit Abgabenanteil[^57] müssen erstellen:
+Programmveranstalter mit einer Konzession mit Abgabenanteil[^55] müssen erstellen:
 
 - a. eine Geschäftsordnung, aus der die Aufgabenverteilung und die Verantwortlichkeiten hervorgehen;
 - b. ein Redaktionsstatut; und
@@ -617,7 +605,7 @@ Die öffentliche Ausschreibung einer Konzession muss mindestens enthalten:
 
 <sup>5</sup> Treten zwischen Veröffentlichung der Ausschreibung und Konzessionserteilung ausserordentliche Veränderungen ein, so kann die Konzessionsbehörde das Verfahren anpassen, sistieren oder abbrechen.
 
-###### Art. 44[^58] Konzessionen für Programme von kurzer Dauer (Art. 45 Abs. 2 RTVG)
+###### Art. 44[^56] Konzessionen für Programme von kurzer Dauer (Art. 45 Abs. 2 RTVG)
 
 <sup>1</sup> Das BAKOM kann Konzessionen für die Veranstaltung von lokalen oder regionalen Programmen von kurzer Dauer erteilen, die drahtlos-terrestrisch verbreitet werden. Ein Programm darf an höchstens 30 Tagen innerhalb eines Zeitraums von höchstens 60 Tagen verbreitet werden.
 
@@ -627,13 +615,13 @@ Die öffentliche Ausschreibung einer Konzession muss mindestens enthalten:
 
 <sup>4</sup> Solche Konzessionen können namentlich erteilt werden aus Anlass eines bedeutenden Ereignisses im Versorgungsgebiet, zur Unterstützung der Unterrichts- und Ausbildungstätigkeit oder im Rahmen der Jugendarbeit.
 
-## 4. Kapitel:[^59] Leistungsvereinbarung mit einer Nachrichtenagentur<br>von nationaler Bedeutung (Art. 68a Abs. 1 Bst. b RTVG)
+## 4. Kapitel:[^57] Leistungsvereinbarung mit einer Nachrichtenagentur<br>von nationaler Bedeutung (Art. 68a Abs. 1 Bst. b RTVG)
 
 ###### Art. 44a
 
 <sup>1</sup> Das UVEK kann mit einer Nachrichtenagentur von nationaler Bedeutung auf Gesuch hin eine Leistungsvereinbarung zur Sicherstellung von regionaler Berichterstattung sowie zuverlässigen Basisdienstleistungen für alle Sprachregionen abschliessen.
 
-<sup>2</sup> Der Bund kann sich an den ungedeckten Kosten der förderberechtigten Dienstleistungen mit höchstens vier Millionen Franken pro Jahr beteiligen.[^60]
+<sup>2</sup> Der Bund kann sich an den ungedeckten Kosten der förderberechtigten Dienstleistungen mit höchstens vier Millionen Franken pro Jahr beteiligen.[^58]
 
 <sup>3</sup> Die Unterstützung kann gewährt werden, wenn die Agentur eine nach Sparten gegliederte Rechnung führt und diese Rechnung den Nachweis der ungedeckten Kosten der förderberechtigten Sparten ermöglicht.
 
@@ -641,7 +629,7 @@ Die öffentliche Ausschreibung einer Konzession muss mindestens enthalten:
 
 <sup>5</sup> Die Leistungsvereinbarung wird jeweils für eine Dauer von höchstens zwei Jahren abgeschlossen.
 
-<sup>6</sup> Die Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^61] sind anwendbar.
+<sup>6</sup> Die Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^59] sind anwendbar.
 
 # 3. Titel: Übertragung und Aufbereitung von Programmen
 
@@ -662,7 +650,7 @@ Verbreitet eine Fernmeldedienstanbieterin ein zugangsberechtigtes Programm, so s
 - a. schmalbandige Datenübertragung in Schrift und Bild;
 - b. mehrere Tonkanäle;
 - c. Steuersignal für die analoge oder digitale Aufnahmemöglichkeit;
-- d.[^62] Dienste für Sinnesbehinderte im Sinne der Artikel 7 Absätze 3 und 4 und 24 Absatz 3 RTVG;
+- d.[^60] Dienste für Sinnesbehinderte im Sinne der Artikel 7 Absätze 3 und 4 und 24 Absatz 3 RTVG;
 - e. programmbegleitende Zusatzinformationen für Radio;
 - f. Dolby Digital;
 - g. Informationen für den elektronischen Programmführer.
@@ -677,7 +665,7 @@ Verbreitet eine Fernmeldedienstanbieterin ein zugangsberechtigtes Programm, so s
 
 ###### Art. 47 Nutzung von Funkfrequenzen für die Verbreitung von Radio- und Fernsehprogrammen (Art. 54 Abs. 4 RTVG und Art. 24 Abs. 1<sup>bis</sup> FMG)
 
-<sup>1</sup> Der Bundesrat erlässt Richtlinien für die Nutzung von Funkfrequenzen, welche nach dem nationalen Frequenzzuweisungsplan (Art. 25 Fernmeldegesetz vom 30. April 1997[^63]) ganz oder teilweise für die Verbreitung von Radio- und Fernsehprogrammen vorgesehen sind, und für die Erteilung von Funkkonzessionen für solche Frequenzen.
+<sup>1</sup> Der Bundesrat erlässt Richtlinien für die Nutzung von Funkfrequenzen, welche nach dem nationalen Frequenzzuweisungsplan (Art. 25 Fernmeldegesetz vom 30. April 1997[^61]) ganz oder teilweise für die Verbreitung von Radio- und Fernsehprogrammen vorgesehen sind, und für die Erteilung von Funkkonzessionen für solche Frequenzen.
 
 <sup>2</sup> Vor dem Erlass der Richtlinien werden die Eidgenössische Kommunikationskommission und die interessierten Kreise angehört.
 
@@ -712,9 +700,9 @@ Die Festlegung der Kosten nach Absatz 1 muss nach folgenden Grundsätzen gescheh
 
 <sup>2</sup> Das UVEK legt fest, ab welchem Aufwand je versorgte Person ein Veranstalter Anrecht auf einen Beitrag hat und welche Leistungen als Aufwand anrechenbar sind.
 
-<sup>3</sup> Der verfügbare Kredit wird im Verhältnis zum Aufwand je versorgte Person auf die beitragsberechtigten Veranstalter aufgeteilt. Grundlage für die Berechnung bildet der Betriebsaufwand für die Verbreitung und die Signalzuführung des Vorjahrs.[^64]
+<sup>3</sup> Der verfügbare Kredit wird im Verhältnis zum Aufwand je versorgte Person auf die beitragsberechtigten Veranstalter aufgeteilt. Grundlage für die Berechnung bildet der Betriebsaufwand für die Verbreitung und die Signalzuführung des Vorjahrs.[^62]
 
-<sup>3bis</sup> Ein Beitrag darf höchstens ein Viertel dieses Betriebsaufwands ausmachen. Wird aufgrund dieser Einschränkung nicht der ganze Kredit ausgeschöpft, so wird die verbleibende Summe nach dem Grundsatz von Absatz 3 auf diejenigen beitragsberechtigten Veranstalter aufgeteilt, deren Betriebsaufwand noch nicht zu einem Viertel gedeckt ist.[^65]
+<sup>3bis</sup> Ein Beitrag darf höchstens ein Viertel dieses Betriebsaufwands ausmachen. Wird aufgrund dieser Einschränkung nicht der ganze Kredit ausgeschöpft, so wird die verbleibende Summe nach dem Grundsatz von Absatz 3 auf diejenigen beitragsberechtigten Veranstalter aufgeteilt, deren Betriebsaufwand noch nicht zu einem Viertel gedeckt ist.[^63]
 
 <sup>4</sup> Steht einem Veranstalter ein Beitrag zu, so legt das BAKOM diesen jährlich in einer Verfügung fest. Liefert der Veranstalter die erforderlichen Angaben im Rahmen der jährlichen Berichterstattung nicht fristgemäss (Art. 27 Abs. 7) oder nicht vollständig, so dass die Angaben bei der Berechnung der Beiträge nach Absatz 3 nicht berücksichtigt werden können, so hat der Veranstalter für das betreffende Jahr kein Anrecht auf einen Beitrag.
 
@@ -722,7 +710,7 @@ Die Festlegung der Kosten nach Absatz 1 muss nach folgenden Grundsätzen gescheh
 
 ### 3. Abschnitt: Investitionsbeiträge für neue Technologien
 
-###### Art. 50[^66] Förderungswürdige Verbreitungstechnologien (Art. 58 RTVG)
+###### Art. 50[^64] Förderungswürdige Verbreitungstechnologien (Art. 58 RTVG)
 
 <sup>1</sup> Das BAKOM kann Beiträge an die Einführung von «Terrestrial Digital Audio Broadcasting (T-DAB)» ausrichten.
 
@@ -730,7 +718,7 @@ Die Festlegung der Kosten nach Absatz 1 muss nach folgenden Grundsätzen gescheh
 
 <sup>3</sup> Beiträge für eine bestimmte Verbreitungsart können einem Veranstalter während höchstens zehn Jahren ausgerichtet werden.
 
-###### Art. 51[^67] Art und Bemessung der Förderleistungen (Art. 58 RTVG)
+###### Art. 51[^65] Art und Bemessung der Förderleistungen (Art. 58 RTVG)
 
 <sup>1</sup> Beiträge an die Einführung neuer Verbreitungstechnologien werden nur auf Gesuch hin ausgerichtet.
 
@@ -740,7 +728,7 @@ Die Festlegung der Kosten nach Absatz 1 muss nach folgenden Grundsätzen gescheh
 
 <sup>4</sup> Reichen die verfügbaren Mittel des BAKOM nicht aus, um allen Gesuchen zu entsprechen, die die Voraussetzungen erfüllen, so werden alle Beiträge im betreffenden Jahr im gleichen Verhältnis gekürzt. Das UVEK kann eine Prioritätenordnung festlegen.
 
-<sup>5</sup> Das Subventionsgesetz vom 5. Oktober 1990[^68] ist anwendbar.
+<sup>5</sup> Das Subventionsgesetz vom 5. Oktober 1990[^66] ist anwendbar.
 
 ## 3. Kapitel: Verbreitung über Leitungen
 
@@ -764,20 +752,20 @@ Die Höchstzahl der nach den Artikeln 59 und 60 RTVG in einem bestimmten Gebiet 
 
 - a. für die analoge Verbreitung von Radioprogrammen: 25;
 - b. für die digitale Verbreitung von Radioprogrammen: 50;
-- c.[^69] …
+- c.[^67] …
 - d. für die digitale Verbreitung von Fernsehprogrammen: 30.
 
 ###### Art. 54 Zur Verbreitung verpflichtete Fernmeldedienstanbieterinnen (Art. 59 Abs. 4 RTVG)
 
 <sup>1</sup> Zur Verbreitung verpflichtet sind programmverbreitende Fernmeldedienstanbieterinnen, die mindestens 100 Haushalte erreichen.
 
-<sup>1bis</sup> Das UVEK kann die Pflicht zur analogen Verbreitung der Fernsehprogramme nach den Artikeln 59 und 60 RTVG aufheben, sofern diese digital verbreitet und von einer überwiegenden Mehrheit des Publikums digital empfangen werden. Es kann dies für alle oder für bestimmte Programme sowie für das ganze Land oder für bestimmte Gebiete tun.[^70]
+<sup>1bis</sup> Das UVEK kann die Pflicht zur analogen Verbreitung der Fernsehprogramme nach den Artikeln 59 und 60 RTVG aufheben, sofern diese digital verbreitet und von einer überwiegenden Mehrheit des Publikums digital empfangen werden. Es kann dies für alle oder für bestimmte Programme sowie für das ganze Land oder für bestimmte Gebiete tun.[^68]
 
-<sup>2</sup> …[^71]
+<sup>2</sup> …[^69]
 
-<sup>3</sup> …[^72]
+<sup>3</sup> …[^70]
 
-###### Art. 55[^73]
+###### Art. 55[^71]
 
 ## 4. Kapitel: Aufbereitung
 
@@ -791,11 +779,11 @@ Die Höchstzahl der nach den Artikeln 59 und 60 RTVG in einem bestimmten Gebiet 
 
 <sup>4</sup> Die Fernmeldedienstanbieterin darf Daten, die sie im Zusammenhang mit der Umsetzung von Absatz 3 erhalten hat, nicht zu anderen Zwecken verwenden und insbesondere nicht an andere Geschäftseinheiten, Tochtergesellschaften, Partnerunternehmen und Dritte weitergeben.
 
-# 4. Titel:[^74] Abgabe für Radio und Fernsehen
+# 4. Titel:[^72] Abgabe für Radio und Fernsehen
 
 ## 1. Kapitel: Haushaltabgabe
 
-###### Art. 57[^75] Höhe der Abgabe (Art. 68a RTVG)
+###### Art. 57[^73] Höhe der Abgabe (Art. 68a RTVG)
 
 Die Abgabe je Haushalt beträgt pro Jahr:
 
@@ -860,7 +848,7 @@ Von der Abgabepflicht befreit sind:
 
 ###### Art. 63 Rechnungslegung und Revision (Art. 69d Abs. 2 RTVG)
 
-<sup>1</sup> Die Erhebungsstelle führt ihre Bücher und legt Rechnung nach einem der anerkannten Standards zur Rechnungslegung gemäss Artikel 962*a* des Obligationenrechts (OR)[^76] und der Verordnung vom 21. November 2012[^77] über die anerkannten Standards zur Rechnungslegung.
+<sup>1</sup> Die Erhebungsstelle führt ihre Bücher und legt Rechnung nach einem der anerkannten Standards zur Rechnungslegung gemäss Artikel 962*a* des Obligationenrechts (OR)[^74] und der Verordnung vom 21. November 2012[^75] über die anerkannten Standards zur Rechnungslegung.
 
 <sup>2</sup> Die Erhebungsstelle ist zu einer ordentlichen Revision verpflichtet.
 
@@ -880,7 +868,7 @@ Die Erhebungsstelle stellt dem BAKOM jeweils innert 30 Tagen nach Ablauf des ers
 - d. Befreiungen von der Abgabe aufgrund von Artikel 69*b* und 109*c* RTVG sowie von Artikel 61 Absatz 4;
 - e. Anzahl der beschäftigten Personen der Erhebungsstelle.
 
-<sup>2</sup> Die Erhebungsstelle reicht dem BAKOM den Geschäftsbericht, den umfassenden Revisionsbericht der Revisionsstelle (Artikel 728*b* Absatz 1 OR[^78]) und die Abrechnung über die Abgabe spätestens Ende April des Folgejahres ein.
+<sup>2</sup> Die Erhebungsstelle reicht dem BAKOM den Geschäftsbericht, den umfassenden Revisionsbericht der Revisionsstelle (Artikel 728*b* Absatz 1 OR[^76]) und die Abrechnung über die Abgabe spätestens Ende April des Folgejahres ein.
 
 <sup>3</sup> Das BAKOM genehmigt die jährliche Abrechnung über die Abgabe.
 
@@ -890,7 +878,7 @@ Die Erhebungsstelle stellt dem BAKOM jeweils innert 30 Tagen nach Ablauf des ers
 
 ###### Art. 65 Veröffentlichung von Jahresrechnung, Revisionsbericht und Tätigkeitsbericht (Art. 69e Abs. 4 RTVG)
 
-Die Erhebungsstelle veröffentlicht bis spätestens Ende April des Folgejahres die Jahresrechnung (Art. 958 Abs. 2 OR[^79]), den Revisionsbericht (Art. 728*b* Abs. 2 OR) sowie den Tätigkeitsbericht mit den Angaben nach Artikel 64 Absatz 1.
+Die Erhebungsstelle veröffentlicht bis spätestens Ende April des Folgejahres die Jahresrechnung (Art. 958 Abs. 2 OR[^77]), den Revisionsbericht (Art. 728*b* Abs. 2 OR) sowie den Tätigkeitsbericht mit den Angaben nach Artikel 64 Absatz 1.
 
 ###### Art. 66 Überweisung der Abgabe (Art. 69e RTVG)
 
@@ -902,7 +890,7 @@ Die Erhebungsstelle überweist die Erträge an die ihr vom BAKOM mitgeteilten Be
 
 Die Kantone und Gemeinden liefern der Erhebungsstelle:
 
-- a. die Daten nach Artikel 6 Buchstaben a-h, j, o-s und u des Registerharmonisierungsgesetzes vom 23. Juni 2006[^80] (RHG);
+- a. die Daten nach Artikel 6 Buchstaben a-h, j, o-s und u des Registerharmonisierungsgesetzes vom 23. Juni 2006[^78] (RHG);
 - b. andere Daten nach Artikel 7 RHG, welche für die Identifizierung der abgabepflichtigen Personen und die Rechnungsstellung erforderlich sind.
 
 <sup>2</sup> Die Lieferung erfolgt in strukturierter und standardisierter Form über die Informatik- und Kommunikationsplattform des Bundes. Das BAKOM legt in einer Weisung die spezifischen Datenmerkmale gemäss dem amtlichen Katalog (Art. 4 Abs. 4 RHG) fest und bezeichnet die anwendbaren Standards für die Datenlieferungen und für die Bereinigung von mangelhaften Datenlieferungen.
@@ -921,13 +909,13 @@ Das EDA stellt der Erhebungsstelle die folgenden Angaben aus dem Informationssys
 - b. Wohnadresse;
 - c. Geburtsdatum;
 - d. Legitimationskartendaten;
-- e.[^81] AHV-Nummer.
+- e.[^79] AHV-Nummer.
 
 <sup>2</sup> Die Daten sind der Erhebungsstelle monatlich innerhalb der ersten drei Werktage des Monats über die Informatik- und Kommunikationsplattform des Bundes zu liefern. Jede Lieferung umfasst den vollen Datenbestand zu jedem Datenmerkmal. Das BAKOM bezeichnet in einer Weisung die anwendbaren Standards für die Datenlieferungen und für die Bereinigung von mangelhaften Datenlieferungen.
 
 ## 2. Kapitel: Unternehmensabgabe
 
-###### Art. 67b[^82] Höhe der Abgabe (Art. 68a Abs. 1 und Art. 70 RTVG)
+###### Art. 67b[^80] Höhe der Abgabe (Art. 68a Abs. 1 und Art. 70 RTVG)
 
 <sup>1</sup> Der jährliche Mindestumsatz für die Abgabepflicht eines Unternehmens beträgt 500 000 Franken.
 
@@ -952,7 +940,7 @@ Das EDA stellt der Erhebungsstelle die folgenden Angaben aus dem Informationssys
 | o. Stufe 15 | [tab] 180 000 000 bis 399 999 999 | [tab]19 170 |
 | p. Stufe 16 | [tab] 400 000 000 bis 699 999 999 | [tab]26 915 |
 | q. Stufe 17 | [tab] 700 000 000 bis 999 999 999 | [tab]37 790 |
-| r. Stufe 18 | [tab]1 000 000 000 und mehr | [tab]49 925.[^83] |
+| r. Stufe 18 | [tab]1 000 000 000 und mehr | [tab]49 925.[^81] |
 
 ###### Art. 67c Unternehmensabgabegruppen (Art. 70 RTVG)
 
@@ -960,9 +948,9 @@ Das EDA stellt der Erhebungsstelle die folgenden Angaben aus dem Informationssys
 
 <sup>2</sup> Für die Ermittlung des Gesamtumsatzes einer Unternehmensabgabegruppe werden sämtliche Umsätze der Gruppenmitglieder zusammengerechnet.
 
-<sup>3</sup> Die Unternehmensabgabegruppe ist an Stelle ihrer Mitglieder abgabepflichtig. Für die Mithaftung der Gruppenmitglieder gelten die Artikel 15 Absatz 1 Buchstabe c des Mehrwertsteuergesetzes vom 12. Juni 2009[^84] (MWSTG) und 22 der Mehrwertsteuerverordnung vom 27. November 2009[^85] (MWSTV).
+<sup>3</sup> Die Unternehmensabgabegruppe ist an Stelle ihrer Mitglieder abgabepflichtig. Für die Mithaftung der Gruppenmitglieder gelten die Artikel 15 Absatz 1 Buchstabe c des Mehrwertsteuergesetzes vom 12. Juni 2009[^82] (MWSTG) und 22 der Mehrwertsteuerverordnung vom 27. November 2009[^83] (MWSTV).
 
-<sup>4</sup> Die Bildung, Veränderungen im Bestand, die Auflösung und die Vertretung von Unternehmensabgabegruppen richten sich sinngemäss nach dem Artikel 13 MWSTG sowie nach den Artikeln 15–17, 18 Absätze 1, 2 und 3 Buchstabe a, 19 und 20 Absätze 1 und 2 MWSTV. Gesuche um die Bildung einer Gruppe und um den Eintritt in eine Gruppe sowie Meldungen über den Austritt aus einer Gruppe und die Auflösung einer Gruppe sind der Eidgenössischen Steuerverwaltung (ESTV) spätestens 15 Tage nach Beginn eines Kalenderjahres schriftlich mitzuteilen. Verspätete Mitteilungen werden erst im Folgejahr wirksam.[^86]
+<sup>4</sup> Die Bildung, Veränderungen im Bestand, die Auflösung und die Vertretung von Unternehmensabgabegruppen richten sich sinngemäss nach dem Artikel 13 MWSTG sowie nach den Artikeln 15–17, 18 Absätze 1, 2 und 3 Buchstabe a, 19 und 20 Absätze 1 und 2 MWSTV. Gesuche um die Bildung einer Gruppe und um den Eintritt in eine Gruppe sowie Meldungen über den Austritt aus einer Gruppe und die Auflösung einer Gruppe sind der Eidgenössischen Steuerverwaltung (ESTV) spätestens 15 Tage nach Beginn eines Kalenderjahres schriftlich mitzuteilen. Verspätete Mitteilungen werden erst im Folgejahr wirksam.[^84]
 
 <sup>5</sup> Die Aufnahme in eine Unternehmensabgabegruppe setzt voraus, dass das Unternehmen die ESTV schriftlich vom Steuergeheimnis gegenüber der Vertretung der Gruppe entbindet, soweit dies für die Erhebung und den Bezug der Abgabe dienlich ist.
 
@@ -970,7 +958,7 @@ Das EDA stellt der Erhebungsstelle die folgenden Angaben aus dem Informationssys
 
 <sup>1</sup> Als Unternehmen im Sinne von Artikel 70 Absatz 2 RTVG gilt auch der Zusammenschluss mehrwertsteuerpflichtiger autonomer Dienststellen eines Gemeinwesens.
 
-<sup>2</sup> Für die Zusammenschlüsse gelten Artikel 12 Absätze 1 und 2 MWSTG[^87] sowie Artikel 12 Absatz 1 MWSTV[^88]. Artikel 67*c* Absätze 2, 4 und 5 sind sinngemäss anwendbar.
+<sup>2</sup> Für die Zusammenschlüsse gelten Artikel 12 Absätze 1 und 2 MWSTG[^85] sowie Artikel 12 Absatz 1 MWSTV[^86]. Artikel 67*c* Absätze 2, 4 und 5 sind sinngemäss anwendbar.
 
 <sup>3</sup> Die Abgabepflicht obliegt dem Gemeinwesen, welchem die zusammengeschlossenen Dienststellen angehören.
 
@@ -982,14 +970,14 @@ Das EDA stellt der Erhebungsstelle die folgenden Angaben aus dem Informationssys
 
 <sup>3</sup> Hat die ESTV die Abgabe nicht in Rechnung gestellt oder erweist sich die Rechnung als unrichtig, so fordert sie den betreffenden Betrag nach oder erstattet ihn zurück.
 
-###### Art. 67f[^89] Rückerstattung
+###### Art. 67f[^87] Rückerstattung
 
 Unternehmen mit weniger als einer Million Franken Umsatz wird die Abgabe auf Gesuch hin zurückerstattet, sofern sie im Geschäftsjahr, für welches die Abgabe erhoben wurde:
 
 - a. einen Gewinn erzielten, der weniger als das Zehnfache der Abgabe beträgt; oder
 - b. einen Verlust auswiesen.
 
-###### Art. 67g[^90] Überweisung der Abgabe (Art. 70a RTVG)
+###### Art. 67g[^88] Überweisung der Abgabe (Art. 70a RTVG)
 
 <sup>1</sup> Die ESTV überweist den Nettoertrag aus der Erhebung der Unternehmensabgabe monatlich an das BAKOM oder stellt diesem bei einem Aufwandüberschuss Rechnung.
 
@@ -1011,7 +999,7 @@ Die ESTV veröffentlicht spätestens Ende April des Folgejahres mindestens Angab
 
 - a. der Anzahl abgabepflichtiger Unternehmen, nach Tarifkategorie;
 - b. den in Rechnung gestellten, einkassierten und sistierten Forderungen, nach Tarifkategorie;
-- c.[^91] …
+- c.[^89] …
 - d. den Debitorenverlusten;
 - e. den in Rechnung gestellten Verzugszinsen;
 - f. den Ermessenseinschätzungen, nach Tarifkategorie;
@@ -1047,7 +1035,7 @@ Das BAKOM publiziert jährlich:
 
 <sup>3</sup> Der Kurzbericht darf erst nach Beendigung des öffentlichen Ereignisses oder des in sich abgeschlossenen Teils des Ereignisses ausgestrahlt werden.
 
-###### Art. 69[^92] Direkter Zugang zu öffentlichen Ereignissen (Art. 72 Abs. 3 Bst. a RTVG)
+###### Art. 69[^90] Direkter Zugang zu öffentlichen Ereignissen (Art. 72 Abs. 3 Bst. a RTVG)
 
 <sup>1</sup>
 
@@ -1130,7 +1118,7 @@ Das Geschäftsreglement der Beschwerdeinstanz (Art. 85 Abs. 2 RTVG) regelt die E
 
 <sup>2</sup> Sie stellen den betroffenen Programmveranstaltern die Verfahrenskosten nach Zeitaufwand in Rechnung.
 
-<sup>3</sup> Es gilt ein Stundenansatz von 230 Franken.[^93]
+<sup>3</sup> Es gilt ein Stundenansatz von 230 Franken.[^91]
 
 # 7. Titel: Verwaltungsgebühren
 
@@ -1138,7 +1126,7 @@ Das Geschäftsreglement der Beschwerdeinstanz (Art. 85 Abs. 2 RTVG) regelt die E
 
 <sup>1</sup> Die nach Artikel 100 RTVG erhobene Verwaltungsgebühr bemisst sich nach Zeitaufwand.
 
-<sup>2</sup> Es gilt ein Stundenansatz von 210 Franken.[^94]
+<sup>2</sup> Es gilt ein Stundenansatz von 210 Franken.[^92]
 
 <sup>3</sup> Für die Festlegung der Konzessionsabgabe wird eine Verwaltungsgebühr erhoben, wenn der Programmveranstalter durch sein Verhalten ausserordentlichen Aufwand verursacht.
 
@@ -1148,7 +1136,7 @@ Das Geschäftsreglement der Beschwerdeinstanz (Art. 85 Abs. 2 RTVG) regelt die E
 
 ###### Art. 79 Reduktion der Verwaltungsgebühr (Art. 100 RTVG)
 
-<sup>1</sup> Für die Erteilung, Änderung oder Aufhebung einer Konzession für die Veranstaltung eines Radio- oder Fernsehprogramms gilt ein reduzierter Stundensatz von 84 Franken.[^95]
+<sup>1</sup> Für die Erteilung, Änderung oder Aufhebung einer Konzession für die Veranstaltung eines Radio- oder Fernsehprogramms gilt ein reduzierter Stundensatz von 84 Franken.[^93]
 
 <sup>2</sup>
 
@@ -1159,25 +1147,25 @@ Die Verwaltungsgebühr nach Absatz 1 kann weiter reduziert und diejenige für di
 
 ###### Art. 80 Anwendbarkeit der Allgemeinen Gebührenverordnung (Art. 100 RTVG)
 
-Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^96].
+Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^94].
 
 # 8. Titel: Schlussbestimmungen
 
-## 1. Kapitel: Vollzug und Aufhebung bisherigen Rechts[^97]
+## 1. Kapitel: Vollzug und Aufhebung bisherigen Rechts[^95]
 
-###### Art. 80a[^98] Vollzug (Art. 103 und 104 Abs. 2 RTVG)[^99]
+###### Art. 80a[^96] Vollzug (Art. 103 und 104 Abs. 2 RTVG)[^97]
 
 <sup>1</sup> Das UVEK erlässt die administrativen und technischen Vorschriften.
 
-<sup>2</sup> Das BAKOM kann internationale Vereinbarungen technischen oder administrativen Inhalts abschliessen, die in den Anwendungsbereich dieser Verordnung fallen.[^100]
+<sup>2</sup> Das BAKOM kann internationale Vereinbarungen technischen oder administrativen Inhalts abschliessen, die in den Anwendungsbereich dieser Verordnung fallen.[^98]
 
-<sup>3</sup> Das BAKOM kann den Bund in internationalen Gremien vertreten.[^101]
+<sup>3</sup> Das BAKOM kann den Bund in internationalen Gremien vertreten.[^99]
 
 ###### Art. 81 Aufhebung bisherigen Rechts
 
-Die Radio- und Fernsehverordnung vom 6. Oktober 1997[^102] wird aufgehoben.
+Die Radio- und Fernsehverordnung vom 6. Oktober 1997[^100] wird aufgehoben.
 
-## 2. Kapitel:[^103] Übergangsbestimmungen zur Änderung vom 25. Mai 2016
+## 2. Kapitel:[^101] Übergangsbestimmungen zur Änderung vom 25. Mai 2016
 
 ### 1. Abschnitt: Verwendung des Überschusses aus den Gebührenanteilen
 
@@ -1239,9 +1227,9 @@ Die Förderleistung zugunsten von Veranstaltern mit Abgabenanteil beträgt höch
 
 ###### Art. 86 Zeitpunkt der Ablösung (Art. 109b Abs. 2 RTVG)
 
-<sup>1</sup> Die Ablösung der Empfangsgebühr durch die Radio- und Fernsehabgabe (Systemwechsel) erfolgt auf den 1. Januar 2019.[^104]
+<sup>1</sup> Die Ablösung der Empfangsgebühr durch die Radio- und Fernsehabgabe (Systemwechsel) erfolgt auf den 1. Januar 2019.[^102]
 
-<sup>2</sup> Bis zum Systemwechsel erhebt die Schweizerische Erhebungsstelle für Radio- und Fernsehempfangsgebühren (bisherige Gebührenerhebungsstelle) die Empfangsgebühr nach bisherigem Recht (Art. 58–70 und 101 Bundesgesetz vom 24. März 2006 über Radio und Fernsehen [RTVG 2006][^105] sowie bisherige Art. 57–67[^106]).
+<sup>2</sup> Bis zum Systemwechsel erhebt die Schweizerische Erhebungsstelle für Radio- und Fernsehempfangsgebühren (bisherige Gebührenerhebungsstelle) die Empfangsgebühr nach bisherigem Recht (Art. 58–70 und 101 Bundesgesetz vom 24. März 2006 über Radio und Fernsehen [RTVG 2006][^103] sowie bisherige Art. 57–67[^104]).
 
 <sup>3</sup> Die Abgabe für Radio und Fernsehen wird ab dem Systemwechsel erhoben.
 
@@ -1249,7 +1237,7 @@ Die Förderleistung zugunsten von Veranstaltern mit Abgabenanteil beträgt höch
 
 <sup>1</sup> Die Empfangsgebühr wird bis zum Systemwechsel erhoben.
 
-<sup>2</sup> Die bisherige Gebührenerhebungsstelle stellt in den letzten 12 Monaten vor dem Systemwechsel die Gebühr für die jeweils verbleibende Zeit gemäss der bisherigen Staffelung (Artikel 60*a* Absatz 2[^107]) in Rechnung.
+<sup>2</sup> Die bisherige Gebührenerhebungsstelle stellt in den letzten 12 Monaten vor dem Systemwechsel die Gebühr für die jeweils verbleibende Zeit gemäss der bisherigen Staffelung (Artikel 60*a* Absatz 2[^105]) in Rechnung.
 
 <sup>3</sup>
 
@@ -1298,7 +1286,7 @@ Das EDA stellt der Erhebungsstelle die zur Erhebung der Abgabe notwendigen Daten
 
 <sup>1</sup>
 
-Die bisherige Gebührenerhebungsstelle stellt der neuen Erhebungsstelle spätestens 18 Monate nach Inkrafttreten dieser Bestimmung die nachfolgenden Daten zu gebührenbefreiten Personen (bisheriger Art. 64[^108]) zur Verfügung, soweit die Daten vorhanden sind:
+Die bisherige Gebührenerhebungsstelle stellt der neuen Erhebungsstelle spätestens 18 Monate nach Inkrafttreten dieser Bestimmung die nachfolgenden Daten zu gebührenbefreiten Personen (bisheriger Art. 64[^106]) zur Verfügung, soweit die Daten vorhanden sind:
 
 - a. Name und Vorname;
 - b. Wohnadresse;
@@ -1306,11 +1294,11 @@ Die bisherige Gebührenerhebungsstelle stellt der neuen Erhebungsstelle spätest
 - d. Korrespondenzsprache;
 - e. Name und Vorname der Personen, die im selben Privathaushalt wohnen wie die gebührenbefreite Person.
 
-<sup>2</sup> Die Einzelheiten richten sich nach dem bisherigen Artikel 66 Absatz 3[^109].
+<sup>2</sup> Die Einzelheiten richten sich nach dem bisherigen Artikel 66 Absatz 3[^107].
 
 ###### Art. 92 Abschluss des Empfangsgebührensystems (Art. 109b RTVG)
 
-<sup>1</sup> Ab dem Systemwechsel gelten für Sachverhalte, die sich bis zum Systemwechsel ereignet haben, einschliesslich der Zuständigkeiten, weiterhin die Artikel 68–70 und 101 Absatz 1 RTVG 2006[^110] sowie die bisherigen Artikel 57–67[^111] dieser Verordnung, soweit dieser Artikel keine abweichenden Regelungen vorsieht.
+<sup>1</sup> Ab dem Systemwechsel gelten für Sachverhalte, die sich bis zum Systemwechsel ereignet haben, einschliesslich der Zuständigkeiten, weiterhin die Artikel 68–70 und 101 Absatz 1 RTVG 2006[^108] sowie die bisherigen Artikel 57–67[^109] dieser Verordnung, soweit dieser Artikel keine abweichenden Regelungen vorsieht.
 
 <sup>2</sup> Nach dem Systemwechsel kann das UVEK die bisherige Gebührenerhebungsstelle oder eine andere externe Stelle für einen begrenzten Zeitraum für die Erhebung der Empfangsgebühren und die damit verbundenen Aufgaben beauftragen.
 
@@ -1320,7 +1308,7 @@ Die bisherige Gebührenerhebungsstelle stellt der neuen Erhebungsstelle spätest
 
 <sup>5</sup> Nach Beendigung der Tätigkeit der bisherigen Gebührenerhebungsstelle übernimmt die neue Erhebungsstelle die Verlustscheine für ausstehende Empfangsgebühren.
 
-<sup>6</sup> Die Verjährungsfrist für die Empfangsgebühren richtet sich weiterhin nach dem bisherigen Artikel 61 Absatz 3[^112].
+<sup>6</sup> Die Verjährungsfrist für die Empfangsgebühren richtet sich weiterhin nach dem bisherigen Artikel 61 Absatz 3[^110].
 
 <sup>7</sup> Der Aufwand der externen Stellen und des BAKOM nach den Absätzen 2 und 4 wird aus dem Ertrag der Empfangsgebühren gedeckt. Reicht dieser Ertrag nicht aus, wird der Aufwand aus dem Ertrag der Abgabe gedeckt.
 
@@ -1367,7 +1355,7 @@ Zum Empfang von Radio- oder Fernsehprogrammen geeignete Geräte sind:
 
 <sup>4</sup> Die Erhebungsstelle informiert das BAKOM über die neu abgabepflichtigen Haushalte und deren Mitglieder.
 
-## 2a. Kapitel:[^113] Übergangsbestimmung zur Änderung vom 25. Oktober 2017 (Art. 45 Abs. 1<sup>bis</sup> RTVG)
+## 2a. Kapitel:[^111] Übergangsbestimmung zur Änderung vom 25. Oktober 2017 (Art. 45 Abs. 1<sup>bis</sup> RTVG)
 
 ###### Art. 96a
 
@@ -1375,15 +1363,15 @@ Zum Empfang von Radio- oder Fernsehprogrammen geeignete Geräte sind:
 
 <sup>2</sup> Das UVEK kann die bisherigen Konzessionen auf den Zeitpunkt, in dem die ursprüngliche Konzession geendet hätte, entschädigungslos abändern oder die Verlängerung verweigern, sofern dies aufgrund von veränderten tatsächlichen oder rechtlichen Verhältnissen erforderlich ist.
 
-## 2b. Kapitel:[^114] Übergangsbestimmung zur Änderung vom 16. September 2022
+## 2b. Kapitel:[^112] Übergangsbestimmung zur Änderung vom 16. September 2022
 
-**Art. 96**b
+###### Art. 96b
 
-Für die im Zeitpunkt des Inkrafttretens bestehenden Konzessionen nach den Artikeln 38 und 43 RTVG gelten bis zum 31. Dezember 2024 die bisherigen Fassungen der Anhänge 1 und 2[^115].
+Für die im Zeitpunkt des Inkrafttretens bestehenden Konzessionen nach den Artikeln 38 und 43 RTVG gelten bis zum 31. Dezember 2024 die bisherigen Fassungen der Anhänge 1 und 2[^113].
 
 ## 3. Kapitel: Inkrafttreten (Art. 114 Abs. 2 RTVG)
 
-###### Art. 97[^116]
+###### Art. 97[^114]
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
@@ -1405,10 +1393,10 @@ In diesem Anhang bedeuten:
 
 ## 2 Verbreitungstechnologie und Zuständigkeiten
 
-- 2.1 Die drahtlos-terrestrische Verbreitung der Radioprogramme erfolgt im DAB+-Standard nach dem nationalen Frequenzzuweisungsplan.[^117]
-- 2.2 Die Konzessionsbehörde teilt die DAB+-Frequenzen nach Artikel 22 Absatz 2 Buchstabe a des Fernmeldegesetzes vom 30. April 1997[^118] zu.
+- 2.1 Die drahtlos-terrestrische Verbreitung der Radioprogramme erfolgt im DAB+-Standard nach dem nationalen Frequenzzuweisungsplan.[^115]
+- 2.2 Die Konzessionsbehörde teilt die DAB+-Frequenzen nach Artikel 22 Absatz 2 Buchstabe a des Fernmeldegesetzes vom 30. April 1997[^116] zu.
 - 2.3 Die Konzessionsbehörde legt in der DAB+-Funkkonzession die technischen Parameter und die Übertragungskapazitäten fest.
-- 2.4 Die Funkkonzessionärin ist berechtigt, das Frequenzspektrum nach den technischen und betrieblichen Merkmalen zu nutzen, wie sie im funktechnischen Netzbeschrieb nach Artikel 18 der Verordnung vom 18. November 2020[^119] über die Nutzung des Funkfrequenzspektrums festgelegt sind.
+- 2.4 Die Funkkonzessionärin ist berechtigt, das Frequenzspektrum nach den technischen und betrieblichen Merkmalen zu nutzen, wie sie im funktechnischen Netzbeschrieb nach Artikel 18 der Verordnung vom 18. November 2020[^117] über die Nutzung des Funkfrequenzspektrums festgelegt sind.
 - 2.5 Der funktechnische Netzbeschrieb wird von der Konzessionsbehörde erteilt. Ist die Eidgenössische Kommunikationskommission die Konzessionsbehörde, so kann sie diese Aufgabe an das BAKOM delegieren.
 
 ## 3 Verbreitungspflichten für Funkkonzessionärinnen
@@ -1420,7 +1408,7 @@ In diesem Anhang bedeuten:
 
 ### 3.2 Pflichten der SRG
 
-- 3.2.1 Die SRG verbreitet in erster Linie eigene Radioprogramme nach der SRG-Konzession[^120] sowie zugangsberechtigte Drittprogramme nach Ziffer 4. Sie kann Drittprogramme ohne Zugangsrechte verbreiten, wenn die Bedürfnisse für eigene und zugangsberechtigte Radioprogramme abgedeckt sind.
+- 3.2.1 Die SRG verbreitet in erster Linie eigene Radioprogramme nach der SRG-Konzession[^118] sowie zugangsberechtigte Drittprogramme nach Ziffer 4. Sie kann Drittprogramme ohne Zugangsrechte verbreiten, wenn die Bedürfnisse für eigene und zugangsberechtigte Radioprogramme abgedeckt sind.
 - 3.2.2 Die SRG stellt in Absprache mit den zuständigen Behörden das Frequenzspektrum auch für Datendienste zur Verfügung, die dem Schutz der Bevölkerung dienen und nicht kommerziell sind, z. B. den Sirenenalarm. Diese Nutzung setzt die Bewilligung des BAKOM voraus und darf die Verbreitung von Radioprogrammen nach Ziffer 3.2.1 nicht beeinträchtigen.
 - 3.2.3 Die SRG muss für die Verbreitung der Programme nach der SRG-Konzession ein Empfangsziel von PI95 für mindestens 99 Prozent der Bevölkerung in den sprachregionalen, regionalen und lokalen Gebieten gewährleisten.
 - 3.2.4 Sie muss für die Verbreitung der Programme ein Empfangsziel von MO99 für mindestens 99 Prozent des National- und Kantonsstrassennetzes gewährleisten.
@@ -1538,118 +1526,116 @@ In der Sprache der jeweiligen Sprachregion:
 [^3]: Ausdruck gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^4]: Eingefügt durch Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
 [^5]: Ausdruck gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^6]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
-[^7]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
-[^8]: SR 443.1
-[^9]: Fassung gemäss Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
-[^10]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^11]: Eingefügt durch Ziff. I der V vom 12. März 2010 (AS 2010 965). Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
-[^12]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^13]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^14]: Fassung gemäss Art. 23 Abs. 2 der Alarmierungsverordnung vom 18. Aug. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5179).
-[^15]: SR 520.12
-[^16]: Fassung gemäss Anhang 3 Ziff. II 7 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
-[^17]: Eingefügt durch Art. 16 der V vom 22. Nov. 2017 über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten, in Kraft seit 1. Jan. 2018 (AS 2017 7525).
-[^18]: SR 519.2
-[^19]: Fassung gemäss Art. 16 der V vom 22. Nov. 2017 über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten, in Kraft seit 1. Jan. 2018 (AS 2017 7525).
-[^20]: Eingefügt durch Art. 16 der V vom 22. Nov. 2017 über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten, in Kraft seit 1. Jan. 2018 (AS 2017 7525).
-[^21]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^22]: Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^6]: Aufgehoben durch Art. 38 der V vom 6. Sept. 2023 über die Quote für europäische Filme und Investitionen in das Schweizer Filmschaffen, mit Wirkung seit 1. Jan. 2024 (AS 2023 533).
+[^7]: Fassung gemäss Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
+[^8]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^9]: Eingefügt durch Ziff. I der V vom 12. März 2010 (AS 2010 965). Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
+[^10]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^11]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^12]: Fassung gemäss Art. 23 Abs. 2 der Alarmierungsverordnung vom 18. Aug. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5179).
+[^13]: SR 520.12
+[^14]: Fassung gemäss Anhang 3 Ziff. II 7 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
+[^15]: Eingefügt durch Art. 16 der V vom 22. Nov. 2017 über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten, in Kraft seit 1. Jan. 2018 (AS 2017 7525).
+[^16]: SR 519.2
+[^17]: Fassung gemäss Art. 16 der V vom 22. Nov. 2017 über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten, in Kraft seit 1. Jan. 2018 (AS 2017 7525).
+[^18]: Eingefügt durch Art. 16 der V vom 22. Nov. 2017 über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten, in Kraft seit 1. Jan. 2018 (AS 2017 7525).
+[^19]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^20]: Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^21]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^22]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
 [^23]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
-[^24]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^24]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
 [^25]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
-[^26]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^27]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
-[^28]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^26]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^27]: Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
+[^28]: Eingefügt durch Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
 [^29]: Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
-[^30]: Eingefügt durch Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
-[^31]: Fassung gemäss Ziff. I der V vom 13. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5219).
-[^32]: Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
-[^33]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^30]: Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^31]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^32]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
+[^33]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
 [^34]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
 [^35]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
-[^36]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
+[^36]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3849).
 [^37]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
-[^38]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3849).
-[^39]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
-[^40]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
-[^41]: Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
-[^42]: Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
-[^43]: Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
-[^44]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^45]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^46]: SR 431.011
-[^47]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^48]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^49]: Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
-[^50]: Fassung gemäss Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 526).
-[^51]: Aufgehoben durch Ziff. I der V vom 25. Mai 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 2151).
-[^52]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3555).
-[^53]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
-[^54]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^55]: Fassung gemäss Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
-[^56]: Eingefügt durch Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
-[^57]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^58]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
-[^59]: Eingefügt durch Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
-[^60]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
-[^61]: SR 616.1
-[^62]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^63]: SR 784.10
-[^64]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
-[^65]: Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
-[^66]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^67]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^68]: SR 616.1
+[^38]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
+[^39]: Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
+[^40]: Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
+[^41]: Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
+[^42]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^43]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^44]: SR 431.011
+[^45]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^46]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^47]: Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
+[^48]: Fassung gemäss Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 526).
+[^49]: Aufgehoben durch Ziff. I der V vom 25. Mai 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 2151).
+[^50]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3555).
+[^51]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
+[^52]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^53]: Fassung gemäss Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
+[^54]: Eingefügt durch Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
+[^55]: Ausdruck gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^56]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^57]: Eingefügt durch Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
+[^58]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
+[^59]: SR 616.1
+[^60]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^61]: SR 784.10
+[^62]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^63]: Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^64]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^65]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^66]: SR 616.1
+[^67]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3849).
+[^68]: Eingefügt durch Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
 [^69]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3849).
-[^70]: Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3667).
+[^70]: Eingefügt durch Ziff. I der V vom 12. März 2010 (AS 2010 965). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3849).
 [^71]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3849).
-[^72]: Eingefügt durch Ziff. I der V vom 12. März 2010 (AS 2010 965). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3849).
-[^73]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 3849).
-[^74]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^75]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
+[^72]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^73]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
+[^74]: SR 220
+[^75]: SR 221.432
 [^76]: SR 220
-[^77]: SR 221.432
-[^78]: SR 220
-[^79]: SR 220
-[^80]: SR 431.02
-[^81]: Fassung gemäss Anhang Ziff. II 26 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^82]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5519).
-[^83]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
-[^84]: SR 641.20
-[^85]: SR 641.201
-[^86]: Fassung gemäss Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
-[^87]: SR 641.20
-[^88]: SR 641.201
-[^89]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
-[^90]: Fassung gemäss Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
-[^91]: Aufgehoben durch Ziff. I der V vom 29. Aug. 2018, mit Wirkung seit 1. Okt. 2018 (AS 2018 3209).
-[^92]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
-[^93]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
-[^94]: Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5855).
-[^95]: Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5855).
-[^96]: SR 172.041.1
-[^97]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^98]: Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^77]: SR 220
+[^78]: SR 431.02
+[^79]: Fassung gemäss Anhang Ziff. II 26 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^80]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5519).
+[^81]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
+[^82]: SR 641.20
+[^83]: SR 641.201
+[^84]: Fassung gemäss Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
+[^85]: SR 641.20
+[^86]: SR 641.201
+[^87]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1461).
+[^88]: Fassung gemäss Ziff. I der V vom 29. Aug. 2018, in Kraft seit 1. Okt. 2018 (AS 2018 3209).
+[^89]: Aufgehoben durch Ziff. I der V vom 29. Aug. 2018, mit Wirkung seit 1. Okt. 2018 (AS 2018 3209).
+[^90]: Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^91]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3849).
+[^92]: Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5855).
+[^93]: Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5855).
+[^94]: SR 172.041.1
+[^95]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^96]: Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010 (AS 2010 965).
+[^97]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^98]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
 [^99]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^100]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^101]: Fassung gemäss Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^102]: [AS 1997 2903; 1999 1845; 2001 1680; 2002 1915 Art. 20, 3482; 2003 4789; 2004 4531; 2006 959, 4395]
-[^103]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
-[^104]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5519).
-[^105]: AS 2007 737
-[^106]: AS 2007 787 6657; 2010 5219; 2014 3849
-[^107]: AS 2010 5219
-[^108]: AS 2007 787, 6657
-[^109]: AS 2007 787
-[^110]: AS 2007 737
-[^111]: AS 2007 787 6657; 2010 5219; 2014 3849
-[^112]: AS 2007 787
-[^113]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5931).
-[^114]: Eingefügt durch Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 526).
-[^115]: AS 2007 3555; 2012 3667; 2014 3849; 2016 2151; 2017 5931
-[^116]: Ursprünglich: Art. 83
-[^117]: Der Nationale Frequenzzuweisungsplan kann beim Bundesamt für Kommunikation kostenlos abgerufen werden unter www.bakom.admin.ch > Frequenzen und Antennen > Nationaler Frequenzzuweisungsplan.
-[^118]: SR 784.10
-[^119]: SR 784.102.1
-[^120]: Der Text der SRG-Konzession ist abrufbar unter: www.bakom.admin.ch > Elektronische Medien > Infos über Programmveranstalter > SRG SSR > Konzessionierung.
+[^100]: [AS 1997 2903; 1999 1845; 2001 1680; 2002 1915 Art. 20, 3482; 2003 4789; 2004 4531; 2006 959, 4395]
+[^101]: Eingefügt durch Ziff. I der V vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 2151).
+[^102]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5519).
+[^103]: AS 2007 737
+[^104]: AS 2007 787 6657; 2010 5219; 2014 3849
+[^105]: AS 2010 5219
+[^106]: AS 2007 787, 6657
+[^107]: AS 2007 787
+[^108]: AS 2007 737
+[^109]: AS 2007 787 6657; 2010 5219; 2014 3849
+[^110]: AS 2007 787
+[^111]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5931).
+[^112]: Eingefügt durch Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 526).
+[^113]: AS 2007 3555; 2012 3667; 2014 3849; 2016 2151; 2017 5931
+[^114]: Ursprünglich: Art. 83
+[^115]: Der Nationale Frequenzzuweisungsplan kann beim Bundesamt für Kommunikation kostenlos abgerufen werden unter www.bakom.admin.ch > Frequenzen und Antennen > Nationaler Frequenzzuweisungsplan.
+[^116]: SR 784.10
+[^117]: SR 784.102.1
+[^118]: Der Text der SRG-Konzession ist abrufbar unter: www.bakom.admin.ch > Elektronische Medien > Infos über Programmveranstalter > SRG SSR > Konzessionierung.
