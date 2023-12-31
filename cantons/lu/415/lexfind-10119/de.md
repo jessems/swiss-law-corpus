@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "415"
 title: "Verordnung über die kommunalen Musikschulen und die ausserschulische musikalische Talentförderung"
 lang: "de"
-version: "2023-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/415/versions/4100/show_as_json"
+version: "2024-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/415/versions/4123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10119"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die kommunalen Musikschulen und die ausserschulische musikalische Talentförderung \*
 
-vom 27.04.2010 (Stand 01.08.2023)
+vom 27.04.2010 (Stand 01.01.2024)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,11 +47,11 @@ beschliesst:
 
 ###### § 5 Kantonsbeiträge
 
-<sup>1</sup> Der Kanton leistet den Trägergemeinden an die Betriebskosten der Musikschulen einen gewichteten Kantonsbeitrag von durchschnittlich 975 Franken pro Lernenden oder Lernende und Schuljahr. Bei der Gewichtung werden die Lektionsdauer, die Art des Unterrichts und die Ausbildung der Lehrpersonen berücksichtigt. \*
+<sup>1</sup> Der Kanton leistet den anerkannten Musikschulen einen Pro-Kopf-Beitrag an die Betriebskosten. Dieser wird von der Dienststelle Volksschulbildung jährlich gestützt auf die gesamten Betriebskosten des vorletzten Rechnungsjahres berechnet und pro Art des Unterrichtsangebots festgelegt. \*
 
 <sup>1<sup>bis</sup></sup> Die Kantonsbeiträge werden für Lernende bis zum Abschluss einer Ausbildung auf der Sekundarstufe II und längstens bis zur Erfüllung des 20. Altersjahres ausgerichtet. \*
 
-<sup>2</sup> Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. November des Vorjahres massgebend.
+<sup>2</sup> Der Pro-Kopf-Beitrag wird an die Trägerschaft der Musikschule ausgerichtet. Massgebend ist die Anzahl Lernender am 1. November des Vorjahres. \*
 
 <sup>3</sup> Die Dienststelle Volksschulbildung berechnet die Beiträge und zahlt sie jeweils im ersten Quartal des Kalenderjahres aus.
 
@@ -109,7 +109,9 @@ G 2010 67
 | Ingress | 06.06.2023 | 01.08.2023 | geändert | G 2023-055 |
 | Titel 1 | 06.06.2023 | 01.08.2023 | eingefügt | G 2023-055 |
 | § 5 Abs. 1 | 17.09.2019 | 01.01.2020 | geändert | G 2019-041 |
+| § 5 Abs. 1 | 06.06.2023 | 01.01.2024 | geändert | G 2023-055 |
 | § 5 Abs. 1<sup>bis</sup> | 10.03.2020 | 01.08.2020 | eingefügt | G 2020-017 |
+| § 5 Abs. 2 | 06.06.2023 | 01.01.2024 | geändert | G 2023-055 |
 | Titel 2 | 06.06.2023 | 01.08.2023 | eingefügt | G 2023-055 |
 | § 6a | 06.06.2023 | 01.08.2023 | eingefügt | G 2023-055 |
 | § 7 Abs. 1 | 06.06.2023 | 01.08.2023 | aufgehoben | G 2023-055 |
@@ -125,6 +127,8 @@ G 2010 67
 | 06.06.2023 | 01.08.2023 | Erlasstitel | geändert | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | Ingress | geändert | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | Titel 1 | eingefügt | G 2023-055 |
+| 06.06.2023 | 01.01.2024 | § 5 Abs. 1 | geändert | G 2023-055 |
+| 06.06.2023 | 01.01.2024 | § 5 Abs. 2 | geändert | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | Titel 2 | eingefügt | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | § 6a | eingefügt | G 2023-055 |
 | 06.06.2023 | 01.08.2023 | § 7 Abs. 1 | aufgehoben | G 2023-055 |
