@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/165"
 title: "Verordnung vom 11. März 2016 über die Requisition von Schutzanlagen und Liegestellen zur Bewältigung von Notlagen im Asylbereich (VRSL)"
 short: "VRSL"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/165/20190401/de/xml/fedlex-data-admin-ch-eli-cc-2016-165-20190401-de-xml-2.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/165/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2016-165-20240101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,17 @@ Verordnung <br>über die Requisition von Schutzanlagen und Liegestellen zur Bew�
 
 (VRSL)
 
-vom 11. März 2016 (Stand am 1. April 2019)
+vom 11. März 2016 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes <br>vom 4. Oktober 2002[^1] (BZG),
+gestützt auf das Bevölkerungs- und Zivilschutzgesetz vom 20. Dezember 2019[^1] (BZG),[^2]
 
 verordnet:
 
-###### Art. 1 Gegenstand
+###### Art. 1[^3] Gegenstand
 
-Diese Verordnung regelt die Requisition von Schutzanlagen nach Artikel 50 BZG und von Liegestellen aus öffentlichen Schutzräumen nach Artikel 46 Absatz 3 BZG durch den Bund und die Kantone zur Bewältigung von Notlagen im Asylbereich.
+Diese Verordnung regelt die Requisition von Schutzanlagen nach Artikel 67 BZG und von Liegestellen aus öffentlichen Schutzräumen nach Artikel 61 Absatz 3 BZG durch den Bund und die Kantone zur Bewältigung von Notlagen im Asylbereich.
 
 ###### Art. 2 Requisition
 
@@ -47,7 +47,7 @@ Schutzanlagen und Liegestellen dürfen requiriert werden, wenn:
 
 - a. eine Notlage im Asylbereich vorliegt;
 - b. keine anderen Unterbringungsmöglichkeiten zu annehmbaren Bedingungen zur Verfügung stehen oder rechtzeitig beschafft werden können;
-- c. gestützt auf Artikel 27 Absatz 1 Buchstabe a oder Absatz 2 Buchstabe a BZG Schutzdienstpflichtige zur Bewältigung der Notlage im Asylbereich im Einsatz sind; und
+- c.[^4] gestützt auf Artikel 46 Absatz 1 Buchstabe a oder Absatz 2 BZG Schutzdienstpflichtige zur Bewältigung der Notlage im Asylbereich im Einsatz sind; und
 - d. die Schutzanlagen und Liegestellen für den Zivilschutz nicht zwingend erforderlich sind.
 
 <sup>2</sup> Nicht requiriert werden dürfen Schutzanlagen und Liegestellen, welche die Armee zur Erfüllung ihrer Aufgaben benötigt.
@@ -126,13 +126,20 @@ Beschwerden gegen Verfügungen des BABS, die im Zusammenhang mit der Requisition
 
 <sup>1</sup> Über Schadenersatzforderungen bei Schädigung oder Totalverlust der Schutzanlage oder der Liegestellen entscheidet das BABS oder die für den Zivilschutz zuständige Stelle des betreffenden Kantons.
 
-<sup>2</sup> Betreffend die Verjährung von Schadenersatzansprüchen nach Absatz 1 gelten die Bestimmungen nach Artikel 65 Absätze 1 und 4 BZG.
+<sup>2</sup> Betreffend die Verjährung von Schadenersatzansprüchen nach Absatz 1 gelten die Bestimmungen nach Artikel 83 Absätze 1 und 4 BZG.[^5]
 
 ###### Art. 13 Inkrafttreten und Geltungsdauer
 
 <sup>1</sup> Diese Verordnung tritt am 1. April 2016 in Kraft und gilt bis zum 31. März 2019.
 
-<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2023 verlängert.[^2]
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2023 verlängert.[^6]
+
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2025 verlängert.[^7]
 
 [^1]: SR 520.1
-[^2]: Eingefügt durch Ziff. I der V vom 27 Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 887).
+[^2]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 541).
+[^3]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 541).
+[^4]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 541).
+[^5]: Fassung gemäss Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 541).
+[^6]: Eingefügt durch Ziff. I der V vom 27 Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 887).
+[^7]: Eingefügt durch Ziff. I der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 541).
