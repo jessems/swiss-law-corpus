@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/682"
 title: "Verordnung vom 31. Oktober 2018 über den Schutz von Pflanzen vor besonders gefährlichen Schadorganismen (Pflanzengesundheitsverordnung, PGesV)"
 short: "PGesV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/682/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-682-20230101-de-xml-3.xml"
+version: "2024-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/682/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2018-682-20240101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz von Pflanzen vor besonders gefährlichen Schadorg
 
 (Pflanzengesundheitsverordnung, PGesV)
 
-vom 31. Oktober 2018 (Stand am 1. Januar 2023)
+vom 31. Oktober 2018 (Stand am 1. Januar 2024)
 
 Der Schweizerische Bundesrat,
 
@@ -193,7 +193,7 @@ Hat ein Betrieb, der gewerbsmässig mit Waren umgeht, den Verdacht oder stellt e
 
 <sup>2</sup> Die Abklärung erfolgt auf der Grundlage einer Diagnose eines vom EPSD benannten Laboratoriums.
 
-<sup>3</sup> Solange die Diagnose nicht vorliegt, ergreift der zuständige kantonale Dienst angemessene Massnahmen nach Artikel 13 Absatz 1 Buchstaben a–d.
+<sup>3</sup> Solange die Diagnose nicht vorliegt, ergreift der zuständige kantonale Dienst angemessene Massnahmen nach Artikel 13 Absatz 1 Buchstaben a–d und i.[^18]
 
 <sup>4</sup> Betrifft der Verdacht einen zugelassenen Betrieb, so ist der EPSD für die Massnahmen nach den Absätzen 1 und 3 zuständig.
 
@@ -246,7 +246,7 @@ Er ermittelt so schnell wie möglich, gegebenenfalls zusammen mit dem EPSD, die 
 
 Wird das Auftreten eines prioritär zu behandelnden Quarantäneorganismus festgestellt, so legt der zuständige kantonale Dienst einen Zeitplan zur Umsetzung der festgelegten Tilgungs- oder Eindämmungsmassnahmen fest.
 
-###### Art. 15 Ausscheidung von Befallsherden und dazugehörigen Pufferzonen[^18]
+###### Art. 15 Ausscheidung von Befallsherden und dazugehörigen Pufferzonen[^19]
 
 <sup>1</sup> Der zuständige kantonale Dienst grenzt in Absprache mit dem zuständigen Bundesamt so schnell wie möglich das Gebiet ab, in dem die Tilgungsmassnahmen nach Artikel 13 durchgeführt werden. Das Gebiet umfasst den Befallsherd und eine Pufferzone.
 
@@ -263,7 +263,7 @@ Der zuständige kantonale Dienst verzichtet nach Absprache mit dem zuständigen 
 
 ## 5. Abschnitt: Eindämmungsmassnahmen
 
-###### Art. 16[^19] Ausscheidung von Befallszonen und dazugehörigen Pufferzonen
+###### Art. 16[^20] Ausscheidung von Befallszonen und dazugehörigen Pufferzonen
 
 <sup>1</sup> Das zuständige Bundesamt grenzt in Absprache mit den zuständigen Diensten der betroffenen Kantone die Befallszonen und die dazugehörigen Pufferzonen ab.
 
@@ -354,7 +354,7 @@ Wird das Auftreten eines potenziellen Quarantäneorganismus festgestellt, so kan
 - e. Vorsorgemassnahmen nach den Artikeln 9 und 10;
 - f. Informationsmassnahmen nach Artikel 11;
 - g. Tilgungsmassnahmen nach Artikel 13;
-- h.[^20] Ausscheidung von Befallsherden und Befallszonen und der dazugehörigen Pufferzonen nach den Artikeln 15 und 16;
+- h.[^21] Ausscheidung von Befallsherden und Befallszonen und der dazugehörigen Pufferzonen nach den Artikeln 15 und 16;
 - i. Überwachung, Erhebungen und Notfallplanung nach den Artikeln 18–20.
 
 ## 9. Abschnitt: Schutzgebiete
@@ -400,7 +400,7 @@ Sie heben ein Schutzgebiet nach Anhörung des betroffenen Kantons auf, wenn:
 
 In Schutzgebieten gelten die Pflichten nach den Artikeln 8–11 auch in Bezug auf die betreffenden Organismen.
 
-# 5. Kapitel:[^21] Massnahmen gegen geregelte Nicht-Quarantäneorganismen
+# 5. Kapitel:[^22] Massnahmen gegen geregelte Nicht-Quarantäneorganismen
 
 ###### Art. 29 Gewerblicher Umgang mit zum Anpflanzen bestimmten Pflanzen
 
@@ -476,7 +476,7 @@ Wurden die Waren in einem Drittland in Partien aufgeteilt, gelagert oder neu ver
 
 Kein Pflanzengesundheitszeugnis ist erforderlich für:
 
-- a.[^22] die Einfuhr von Waren, für die eine Markierung nach Artikel 35 oder ein Attest nach Artikel 75*a* vorgeschrieben ist;
+- a.[^23] die Einfuhr von Waren, für die eine Markierung nach Artikel 35 oder ein Attest nach Artikel 75*a* vorgeschrieben ist;
 - b. die Durchfuhr von Waren.
 
 <sup>5</sup>
@@ -486,7 +486,7 @@ Das WBF und das UVEK können festlegen, dass kein Pflanzengesundheitszeugnis erf
 - a. im persönlichen Gepäck von Reisenden eingeführt werden; und
 - b. nicht zu beruflichen oder gewerblichen Zwecken verwendet werden.
 
-###### Art. 34[^23] Gleichwertige Massnahmen
+###### Art. 34[^24] Gleichwertige Massnahmen
 
 Führen die Massnahmen eines Drittlandes zum gleichen phytosanitären Schutzniveau wie die Erfüllung der gestützt auf Artikel 33 Absatz 2 festgelegten Voraussetzungen und gewährleistet das Drittland im Rahmen seiner Kontrolltätigkeit, dass die gleichwertigen Massnahmen getroffen werden, so kann das zuständige Bundesamt die Gleichwertigkeit der Massnahmen des Drittlandes in einer Verordnung anerkennen.
 
@@ -496,7 +496,7 @@ Führen die Massnahmen eines Drittlandes zum gleichen phytosanitären Schutznive
 
 Verpackungsmaterial aus Holz aus Drittländern darf, unabhängig davon, ob es tatsächlich bei der Beförderung von Gegenständen verwendet wird, nur eingeführt werden, wenn es:
 
-- a. mindestens einer der Behandlungen nach Anhang 1 des Internationalen FAO-Standards für Phytosanitäre Massnahmen Nr. 15 vom 29. Juni 2018[^24] der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM15) unterzogen wurde und die dort festgelegten Anforderungen erfüllt; und
+- a. mindestens einer der Behandlungen nach Anhang 1 des Internationalen FAO-Standards für Phytosanitäre Massnahmen Nr. 15 vom 29. Juni 2018[^25] der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM15) unterzogen wurde und die dort festgelegten Anforderungen erfüllt; und
 - b. mit der Markierung nach Anhang 2 des ISPM15 versehen ist.
 
 <sup>2</sup> Für Verpackungsmaterial aus Holz, für das die Ausnahmen nach ISPM15 gelten, gilt Absatz 1 nicht.
@@ -527,12 +527,12 @@ Die Vorsorgemassnahmen nach Absatz 1 können insbesondere beinhalten:
 
 <sup>1</sup>
 
-Der EPSD kann, sofern die Ausbreitung von Quarantäneorganismen ausgeschlossen werden kann, die Einfuhr von Waren nach den Artikeln 30 und 31 sowie von Waren, die die Voraussetzungen nach Artikel 33 nicht erfüllen, auf Gesuch hin zu folgenden Zwecken bewilligen:[^25]
+Der EPSD kann, sofern die Ausbreitung von Quarantäneorganismen ausgeschlossen werden kann, die Einfuhr von Waren nach den Artikeln 30 und 31 sowie von Waren, die die Voraussetzungen nach Artikel 33 nicht erfüllen, auf Gesuch hin zu folgenden Zwecken bewilligen:[^26]
 
 - a. Forschung;
 - b. Diagnose;
 - c. Sortenauslese und Züchtungsvorhaben;
-- d.[^26] Erhaltung unmittelbar gefährdeter phytogenetischer Ressourcen;
+- d.[^27] Erhaltung unmittelbar gefährdeter phytogenetischer Ressourcen;
 - e. Bildung.
 
 <sup>2</sup>
@@ -545,7 +545,7 @@ Die Bewilligung regelt insbesondere:
 - d. Quarantänestation oder geschlossene Anlage (Art. 53), in welcher die Ware aufzubewahren ist;
 - e. wissenschaftliche und technische Fähigkeiten, über die das ausführende Personal verfügen muss;
 - f. Auflage, dass bei der Einfuhr und beim Standortwechsel die Bewilligung der Ware beiliegen muss;
-- g.[^27] Auflagen, um das Risiko einer Ansiedlung und Ausbreitung von Quarantäneorganismen zu minimieren.
+- g.[^28] Auflagen, um das Risiko einer Ansiedlung und Ausbreitung von Quarantäneorganismen zu minimieren.
 
 ###### Art. 38 Information von Reisenden sowie von Kundinnen und Kunden von Postdiensten und Internethandel
 
@@ -564,11 +564,11 @@ Der EPSD stellt internationalen Flughäfen, international tätigen Transportunte
 
 ## 2. Abschnitt: Einfuhr von Waren aus der EU
 
-###### Art. 38a[^28] Waren, für deren Einfuhr warenspezifische Voraussetzungen gelten
+###### Art. 38a[^29] Waren, für deren Einfuhr warenspezifische Voraussetzungen gelten
 
 Das WBF und das UVEK legen fest, welche Waren aus der EU nur eingeführt werden dürfen, wenn sie warenspezifische Voraussetzungen erfüllen, und welches diese Voraussetzungen sind.
 
-###### Art. 39 Waren, für deren Einfuhr ein Pflanzenpass erforderlich ist[^29]
+###### Art. 39 Waren, für deren Einfuhr ein Pflanzenpass erforderlich ist[^30]
 
 <sup>1</sup> Zum Anpflanzen bestimmte Pflanzen aus der EU, ausgenommen Samen, dürfen nur mit einem Pflanzenpass eingeführt werden.
 
@@ -586,9 +586,9 @@ Kein Pflanzenpass ist erforderlich für die Einfuhr von Waren aus der EU, die:
 Das WBF und das UVEK können die Einfuhr von Waren, von denen erfahrungsgemäss ein geringes phytosanitäres Risiko ausgeht, von der Pflanzenpasspflicht ausnehmen, wenn die Waren:
 
 - a. von einer Privatperson via Post oder Kurierdienst aus der EU verschickt werden; und
-- b. in der Schweiz nicht zu beruflichen oder gewerblichen Zwecken verwendet werden.[^30]
+- b. in der Schweiz nicht zu beruflichen oder gewerblichen Zwecken verwendet werden.[^31]
 
-###### Art. 39a[^31] Ausnahmebewilligung
+###### Art. 39a[^32] Ausnahmebewilligung
 
 <sup>1</sup> Der EPSD kann, sofern die Ausbreitung von Quarantäneorganismen ausgeschlossen werden kann, die Einfuhr von Waren, welche die Voraussetzungen nach Artikel 38*a* nicht erfüllen, auf Gesuch hin zu den Zwecken nach Artikel 37 Absatz 1 bewilligen.
 
@@ -611,20 +611,20 @@ Die Bewilligung regelt insbesondere:
 Das WBF und das UVEK legen für jedes Schutzgebiet fest:
 
 - a. welche Waren nicht in das Schutzgebiet überführt und nicht im Schutzgebiet in Verkehr gebracht werden dürfen;
-- a<sup>bis</sup>.[^32] welche Waren nur in das Schutzgebiet überführt oder im Schutzgebiet in Verkehr gebracht werden dürfen, wenn sie warenspezifische Voraussetzungen erfüllen, und welches diese Voraussetzungen sind;
+- a<sup>bis</sup>.[^33] welche Waren nur in das Schutzgebiet überführt oder im Schutzgebiet in Verkehr gebracht werden dürfen, wenn sie warenspezifische Voraussetzungen erfüllen, und welches diese Voraussetzungen sind;
 - b. welche Waren nur dann in das Schutzgebiet überführt oder im Schutzgebiet in Verkehr gebracht werden dürfen, wenn ihnen ein Pflanzenpass für Schutzgebiete beiliegt, und welche Voraussetzungen sie erfüllen müssen, damit für sie ein solcher Pflanzenpass ausgestellt wird.
 
 <sup>2</sup> Sie können vorsehen, dass einer Ware kein Pflanzenpass für Schutzgebiete beiliegen muss, wenn die Ware an nichtgewerbliche Endverbraucherinnen und Endverbraucher im Schutzgebiet abgegeben wird.
 
 ###### Art. 41 Verbot der Überführung von Waren aus einem abgegrenzten Gebiet eines Schutzgebietes
 
-<sup>1</sup> Waren nach Artikel 40 Absatz 1 mit Ursprung in einem nach Artikel 25 ausgeschiedenen Gebiet, das sich innerhalb eines Schutzgebietes befindet, dürfen nicht aus dem ausgeschiedenen Gebiet überführt werden.[^33]
+<sup>1</sup> Waren nach Artikel 40 Absatz 1 mit Ursprung in einem nach Artikel 25 ausgeschiedenen Gebiet, das sich innerhalb eines Schutzgebietes befindet, dürfen nicht aus dem ausgeschiedenen Gebiet überführt werden.[^34]
 
 <sup>2</sup> Vom Verbot nach Absatz 1 ausgenommen ist das Überführen einer Ware aus dem Schutzgebiet heraus, wenn der Ware ein Pflanzenpass nach Artikel 75 Absatz 2 Buchstabe a beiliegt und so verpackt und transportiert wird, dass beim Transport durch das Schutzgebiet kein Risiko einer Ausbreitung des betreffenden Organismus besteht.
 
 ###### Art. 42 Ausnahmebewilligung
 
-<sup>1</sup> Der EPSD kann, sofern die Ausbreitung von Quarantäneorganismen ausgeschlossen werden kann, die Überführung einer Ware nach Artikel 40 Absatz 1 Buchstabe a in ein Schutzgebiet auf Gesuch hin zu den Zwecken nach Artikel 37 Absatz 1 bewilligen.[^34]
+<sup>1</sup> Der EPSD kann, sofern die Ausbreitung von Quarantäneorganismen ausgeschlossen werden kann, die Überführung einer Ware nach Artikel 40 Absatz 1 Buchstabe a in ein Schutzgebiet auf Gesuch hin zu den Zwecken nach Artikel 37 Absatz 1 bewilligen.[^35]
 
 <sup>2</sup>
 
@@ -636,9 +636,9 @@ Die Bewilligung regelt insbesondere:
 - d. Quarantänestation oder geschlossene Anlage (Art. 53), in welcher die Ware aufzubewahren ist;
 - e. wissenschaftliche und technische Fähigkeiten, über die das ausführende Personal verfügen muss;
 - f. Auflage, dass bei der Einfuhr und beim Standortwechsel die Bewilligung der Ware beiliegen muss;
-- g.[^35] Auflagen, um das Risiko einer Ansiedlung und Ausbreitung von Quarantäneorganismen zu minimieren.
+- g.[^36] Auflagen, um das Risiko einer Ansiedlung und Ausbreitung von Quarantäneorganismen zu minimieren.
 
-###### Art. 42a[^36] Information von Reisenden sowie von Kundinnen und Kunden von Postdiensten und Internethandel
+###### Art. 42a[^37] Information von Reisenden sowie von Kundinnen und Kunden von Postdiensten und Internethandel
 
 <sup>1</sup> Der EPSD stellt internationalen Flughäfen, international tätigen Transportunternehmen, Postdiensten sowie Unternehmen, die ihre Waren mit Fernkommunikationsmitteln anbieten, Material bereit, das Informationen dazu enthält, welche Waren nicht oder nur unter bestimmten Voraussetzungen in ein Schutzgebiet überführt oder in einem Schutzgebiet in Verkehr gebracht werden dürfen.
 
@@ -650,7 +650,7 @@ Die Bewilligung regelt insbesondere:
 
 <sup>1</sup> Waren, denen ein Pflanzengesundheitszeugnis beiliegen muss, müssen vor der Einfuhr einer phytosanitären Kontrolle durch den EPSD unterzogen werden.
 
-<sup>2</sup> Zu diesem Zweck müssen die anmeldepflichtigen Personen nach Artikel 26 des Zollgesetzes vom 18. März 2005[^37] die Waren, bevor sie sie zur Zollveranlagung anmelden, beim EPSD anmelden.
+<sup>2</sup> Zu diesem Zweck müssen die anmeldepflichtigen Personen nach Artikel 26 des Zollgesetzes vom 18. März 2005[^38] die Waren, bevor sie sie zur Zollveranlagung anmelden, beim EPSD anmelden.
 
 <sup>3</sup> Die Waren dürfen erst zur Zollveranlagung angemeldet und eingeführt werden, nachdem der EPSD die Einfuhr freigegeben hat.
 
@@ -658,7 +658,7 @@ Die Bewilligung regelt insbesondere:
 
 ###### Art. 44 Anmeldung der Waren beim EPSD
 
-Die Anmeldung beim EPSD hat in elektronischer Form mit dem Ausfüllen von Teil I des gemeinsamen Gesundheitseingangsdokuments (GGED) nach Artikel 56 der Verordnung (EU) 2017/625[^38] zu erfolgen.
+Die Anmeldung beim EPSD hat in elektronischer Form mit dem Ausfüllen von Teil I des gemeinsamen Gesundheitseingangsdokuments (GGED) nach Artikel 56 der Verordnung (EU) 2017/625[^39] zu erfolgen.
 
 ###### Art. 45 Anmeldung der Waren zur Zollveranlagung
 
@@ -672,14 +672,14 @@ In der Zollanmeldung sind die Nummer des ausgestellten GGED und die Höhe der vo
 
 Als Kontrollnachweise gelten:
 
-- a. ein vollständig ausgefülltes phytosanitäres Transportdokument nach Artikel 1 Absatz 3 Buchstabe c der Richtlinie 2004/103/EG[^39];
-- b. ein GGED.
+- a. ein vollständig ausgefülltes phytosanitäres Transportdokument der Pflanzenschutzorganisation des Landes, in dem die Ware in die EU gelangt;
+- b. ein GGED nach Anhang II Teil 2 Abschnitt C der Durchführungsverordnung (EU) 2019/1715[^40] (GGED‑PP).[^41]
 
 ###### Art. 47 Anmeldung von auf dem Luftweg eingeführten Waren aus Drittländern
 
 <sup>1</sup> Waren aus Drittländern, die auf dem Luftweg in die Schweiz eingeführt werden, müssen beim EPSD an den Eingangsstellen des Flughafens Zürich oder des Flughafens Genf angemeldet werden. Das BLW bestimmt die Zeiten, zu denen die Waren kontrolliert werden.
 
-<sup>2</sup> Der EPSD kann die phytosanitäre Kontrolle im Einvernehmen mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^40] an einem anderen geeigneten Ort vornehmen.
+<sup>2</sup> Der EPSD kann die phytosanitäre Kontrolle im Einvernehmen mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^42] an einem anderen geeigneten Ort vornehmen.
 
 ###### Art. 48 Phytosanitäre Kontrolle und Freigabe von Waren aus der EU
 
@@ -710,7 +710,7 @@ Sind die Voraussetzungen für die Einfuhr erfüllt, so bescheinigt der EPSD dies
 
 <sup>6</sup> Das WBF und das UVEK legen die Modalitäten der Anmeldung und der Kontrolle fest.
 
-<sup>7</sup> Das zuständige Bundesamt kann vorsehen, dass für bestimmte Sendungen keine oder nicht alle Kontrollen durchgeführt werden, wenn aufgrund der Erfahrung mit früheren Einfuhren von Waren desselben Ursprungs davon ausgegangen werden kann, dass sie nicht von besonders gefährlichen Schadorganismen befallen sind. Dabei können auch Erfahrungen der EU mit Einfuhren aus Drittländern berücksichtigt werden.[^41]
+<sup>7</sup> Das zuständige Bundesamt kann vorsehen, dass für bestimmte Sendungen keine oder nicht alle Kontrollen durchgeführt werden, wenn aufgrund der Erfahrung mit früheren Einfuhren von Waren desselben Ursprungs davon ausgegangen werden kann, dass sie nicht von besonders gefährlichen Schadorganismen befallen sind. Dabei können auch Erfahrungen der EU mit Einfuhren aus Drittländern berücksichtigt werden.[^43]
 
 ###### Art. 50 Entnahme und Analyse von Proben
 
@@ -838,7 +838,7 @@ Der EPSD kann damit insbesondere bescheinigen:
 
 ## 7. Abschnitt: Inverkehrbringen von Waren
 
-###### Art. 59a[^42] Waren, für deren Inverkehrbringen warenspezifische Voraussetzungen gelten
+###### Art. 59a[^44] Waren, für deren Inverkehrbringen warenspezifische Voraussetzungen gelten
 
 Das WBF und das UVEK legen fest, welche Waren nur in Verkehr gebracht werden dürfen, wenn sie warenspezifische Voraussetzungen erfüllen, und welches diese Voraussetzungen sind.
 
@@ -853,13 +853,13 @@ Das WBF und das UVEK legen fest, welche Waren nur in Verkehr gebracht werden dü
 Kein Pflanzenpass ist erforderlich:
 
 - a. für das Inverkehrbringen von Verpackungsmaterial aus Holz, das mit einer Markierung nach Artikel 35 Absatz 1 Buchstabe b versehen ist;
-- b.[^43] für das Inverkehrbringen von Waren direkt an Endverbraucherinnen und Endverbraucher, welche die Waren nicht zu beruflichen oder gewerblichen Zwecken verwenden; ein Pflanzenpass ist hingegen erforderlich, wenn die Waren mit Fernkommunikationsmitteln bei einem Betrieb bestellt werden, der gewerbsmässig mit Waren umgeht, und via Post oder einen beauftragten Kurierdienst verschickt werden.[^44]
+- b.[^45] für das Inverkehrbringen von Waren direkt an Endverbraucherinnen und Endverbraucher, welche die Waren nicht zu beruflichen oder gewerblichen Zwecken verwenden; ein Pflanzenpass ist hingegen erforderlich, wenn die Waren mit Fernkommunikationsmitteln bei einem Betrieb bestellt werden, der gewerbsmässig mit Waren umgeht, und via Post oder einen beauftragten Kurierdienst verschickt werden.[^46]
 
-###### Art. 61[^45] Pflanzenpass für Waren aus Drittländern
+###### Art. 61[^47] Pflanzenpass für Waren aus Drittländern
 
 Der Pflanzenpass für das Inverkehrbringen von pflanzenpasspflichtigen Waren, die aus einem Drittland eingeführt werden oder nach Artikel 55 bei der Durchfuhr zu kontrollieren sind, wird vom EPSD ausgestellt, wenn er festgestellt hat, dass die Voraussetzungen für den Pflanzenpass erfüllt sind.
 
-###### Art. 62[^46] Ausnahmebewilligung
+###### Art. 62[^48] Ausnahmebewilligung
 
 <sup>1</sup> Der EPSD kann, sofern die Ausbreitung von Quarantäneorganismen ausgeschlossen werden kann, das Inverkehrbringen von Waren, welche die Voraussetzungen nach Artikel 59*a* nicht erfüllen, auf Gesuch hin zu den Zwecken nach Artikel 37 Absatz 1 bewilligen.
 
@@ -881,7 +881,7 @@ Personen, die pflanzenpasspflichtige Waren für die gewerbsmässige Verwendung e
 
 ###### Art. 64
 
-<sup>1</sup> Betriebe, die Waren, für die ein Pflanzengesundheitszeugnis oder ein Pflanzenpass erforderlich ist, einführen, in Verkehr bringen oder ausführen, müssen sich beim EPSD melden.[^47]
+<sup>1</sup> Betriebe, die Waren, für die ein Pflanzengesundheitszeugnis oder ein Pflanzenpass erforderlich ist, einführen, in Verkehr bringen oder ausführen, müssen sich beim EPSD melden.[^49]
 
 <sup>2</sup> Ebenfalls melden müssen sich international tätige Transportunternehmen, Postdienste sowie Unternehmen, die ihre Waren mit Fernkommunikationsmitteln anbieten.
 
@@ -890,7 +890,7 @@ Personen, die pflanzenpasspflichtige Waren für die gewerbsmässige Verwendung e
 Von der Meldepflicht ausgenommen sind Betriebe, die:
 
 - a. ausschliesslich Waren, mit Ausnahme der unter Artikel 33 fallenden Waren, in kleinen Mengen direkt und ohne Fernkommunikationsmittel an Endverbraucherinnen und Endverbraucher abgeben, welche die Waren nicht zu beruflichen oder gewerblichen Zwecken verwenden; oder
-- b. zulassungspflichtig sind.[^48]
+- b. zulassungspflichtig sind.[^50]
 
 <sup>4</sup>
 
@@ -993,12 +993,12 @@ Er muss enthalten:
 
 <sup>3</sup>
 
-Für zum Anpflanzen bestimmte Pflanzen, die als anerkanntes Material nach Artikel 10 der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^49] in Verkehr gebracht werden, muss der Pflanzenpass enthalten:
+Für zum Anpflanzen bestimmte Pflanzen, die als anerkanntes Material nach Artikel 10 der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^51] in Verkehr gebracht werden, muss der Pflanzenpass enthalten:
 
 - a. die Elemente nach Anhang 7 Ziffer 3, wenn es sich um einen Pflanzenpass für die Einfuhr von Waren aus der EU oder für das Inverkehrbringen von Waren handelt; oder
 - b. die Elemente nach Anhang 7 Ziffer 4, wenn es sich um einen Pflanzenpass für das Überführen von Waren in Schutzgebiete oder für das Inverkehrbringen von Waren in Schutzgebieten handelt.
 
-<sup>3bis</sup> Das zuständige Bundesamt kann festlegen, dass der Pflanzenpass weitere Elemente enthalten muss für Waren, die einen Befallsherd oder eine Pufferzone nach Artikel 15 oder eine Befallszone oder eine Pufferzone nach Artikel 16 nicht verlassen dürfen.[^50]
+<sup>3bis</sup> Das zuständige Bundesamt kann festlegen, dass der Pflanzenpass weitere Elemente enthalten muss für Waren, die einen Befallsherd oder eine Pufferzone nach Artikel 15 oder eine Befallszone oder eine Pufferzone nach Artikel 16 nicht verlassen dürfen.[^52]
 
 <sup>4</sup>
 
@@ -1013,12 +1013,12 @@ Der Pflanzenpass muss so ausgestaltet sein, dass er:
 
 Der Rückverfolgbarkeitscode nach Anhang 7 Ziffer 1.1.5 ist nicht erforderlich für zum Anpflanzen bestimmte Pflanzen, wenn:
 
-- a.[^51] sie für Endverbraucherinnen und Endverbraucher vorbereitet und verkaufsfertig sind, welche die Waren nicht zu beruflichen oder gewerblichen Zwecken verwenden; und
+- a.[^53] sie für Endverbraucherinnen und Endverbraucher vorbereitet und verkaufsfertig sind, welche die Waren nicht zu beruflichen oder gewerblichen Zwecken verwenden; und
 - b. von ihnen keine Gefahr der Ausbreitung von Quarantäneorganismen oder potenziellen Quarantäneorganismen ausgeht.
 
 <sup>7</sup> Das WBF und das UVEK legen fest, für welche Typen und Arten von Pflanzen die Ausnahme nach Absatz 6 nicht gilt.
 
-## 6. Abschnitt:[^52] Andere Atteste für die Umsetzung von Massnahmen
+## 6. Abschnitt:[^54] Andere Atteste für die Umsetzung von Massnahmen
 
 ###### Art. 75a
 
@@ -1046,16 +1046,16 @@ Betriebe, die Waren in Verkehr bringen, die nach Artikel 60 nur mit einem Pflanz
 
 <sup>3</sup>
 
-Er erteilt eine Zulassung für die Ausstellung von Pflanzenpässen für die im Gesuch bezeichneten Pflanzenfamilien, -gattungen oder -arten und für Kategorien von Gegenständen, wenn der Betrieb nachweislich:[^53]
+Er erteilt eine Zulassung für die Ausstellung von Pflanzenpässen für die im Gesuch bezeichneten Pflanzenfamilien, -gattungen oder -arten und für Kategorien von Gegenständen, wenn der Betrieb nachweislich:[^55]
 
 - a. in der Lage ist, die Untersuchungen nach Artikel 84 hinsichtlich besonders gefährlicher Schadorganismen, die seine Waren befallen könnten, auszuführen;
 - b. über die notwendigen Kenntnisse verfügt, um Anzeichen für das Auftreten besonders gefährlicher Schadorganismen und die von ihnen ausgelösten Symptome zu erkennen;
 - c. die Massnahmen zur Verhinderung des Auftretens und der Verbreitung besonders gefährlicher Schadorganismen kennt; und
 - d. über Systeme und Verfahren verfügt, die es ihm ermöglichen, die Rückverfolgbarkeit der Waren sicherzustellen.
 
-<sup>4</sup> Der EPSD stellt den zulassungspflichtigen Betrieben Informationsmaterial bereit, das sie befähigt, sich die für die Zulassung nötigen Kenntnisse nach Absatz 3 Buchstaben b und c anzueignen.[^54]
+<sup>4</sup> Der EPSD stellt den zulassungspflichtigen Betrieben Informationsmaterial bereit, das sie befähigt, sich die für die Zulassung nötigen Kenntnisse nach Absatz 3 Buchstaben b und c anzueignen.[^56]
 
-<sup>5</sup> Das WBF und das UVEK legen fest, wie die Kenntnisse nach Absatz 3 Buchstaben b und c nachgewiesen werden müssen. Sie können insbesondere vorsehen, dass der Nachweis durch die Teilnahme an einem Kurs oder das Bestehen einer Prüfung erbracht werden muss.[^55]
+<sup>5</sup> Das WBF und das UVEK legen fest, wie die Kenntnisse nach Absatz 3 Buchstaben b und c nachgewiesen werden müssen. Sie können insbesondere vorsehen, dass der Nachweis durch die Teilnahme an einem Kurs oder das Bestehen einer Prüfung erbracht werden muss.[^57]
 
 ###### Art. 78 Kontrolle der Zulassung
 
@@ -1103,7 +1103,7 @@ Der EPSD anerkennt einen Risikomanagementplan, wenn dieser Massnahmen vorsieht, 
 
 <sup>2</sup> Sie müssen über die Ermittlung und über die Überwachung der Punkte nach Absatz 1 Aufzeichnungen führen und diese während mindestens drei Jahren aufbewahren.
 
-<sup>2bis</sup> Sie verfügen über einen Notfallplan. Dieser legt fest, welche Sofortmassnahmen bei Verdacht oder Feststellung des Auftretens von besonders gefährlichen Schadorganismen zu ergreifen sind, um deren Ansiedlung oder Ausbreitung zu verhindern. Der Plan ist nach den Vorgaben des EPSD zu erstellen.[^56]
+<sup>2bis</sup> Sie verfügen über einen Notfallplan. Dieser legt fest, welche Sofortmassnahmen bei Verdacht oder Feststellung des Auftretens von besonders gefährlichen Schadorganismen zu ergreifen sind, um deren Ansiedlung oder Ausbreitung zu verhindern. Der Plan ist nach den Vorgaben des EPSD zu erstellen.[^58]
 
 <sup>3</sup>
 
@@ -1113,11 +1113,11 @@ Sie haben zudem die folgenden Pflichten:
 - b. Sie melden dem EPSD alle Änderungen gegenüber den bei der Zulassung gemachten Informationen innerhalb von 30 Tagen, insbesondere wenn sie gedenken, neue Warenkategorien einzuführen, zu produzieren oder in Verkehr zu bringen.
 - c. Sie kontrollieren den Gesundheitszustand ihrer Waren regelmässig.
 - d. Sie überprüfen, ob den von ihnen erworbenen Waren ein Pflanzenpass beiliegt, der den Vorschriften entspricht.
-- e.[^57] Sie weisen dem EPSD regelmässig nach, dass sie über die pflanzengesundheitlichen Kenntnisse nach Artikel 77 Absatz 3 Buchstaben b und c verfügen.
+- e.[^59] Sie weisen dem EPSD regelmässig nach, dass sie über die pflanzengesundheitlichen Kenntnisse nach Artikel 77 Absatz 3 Buchstaben b und c verfügen.
 
-<sup>4</sup> Sie müssen dem EPSD jährlich die Produktionsparzellen und die Produktionseinheiten sowie die dort produzierten Waren nach Artikel 60 innerhalb der vom EPSD festgelegten Frist melden. Eine Meldung ist auch nötig, wenn ein Betrieb im betreffenden Jahr keine solchen Waren produziert oder in Verkehr bringt oder für keine Waren einen Pflanzenpass ausstellt.[^58]
+<sup>4</sup> Sie müssen dem EPSD jährlich die Produktionsparzellen und die Produktionseinheiten sowie die dort produzierten Waren nach Artikel 60 innerhalb der vom EPSD festgelegten Frist melden. Eine Meldung ist auch nötig, wenn ein Betrieb im betreffenden Jahr keine solchen Waren produziert oder in Verkehr bringt oder für keine Waren einen Pflanzenpass ausstellt.[^60]
 
-<sup>5</sup> Das WBF und das UVEK legen fest, wie häufig und in welcher Form der Nachweis nach Absatz 3 Buchstabe e zu erbringen ist. Sie können insbesondere vorsehen, dass der Nachweis durch die Teilnahme an einem Kurs oder das Bestehen einer Prüfung erbracht werden muss.[^59]
+<sup>5</sup> Das WBF und das UVEK legen fest, wie häufig und in welcher Form der Nachweis nach Absatz 3 Buchstabe e zu erbringen ist. Sie können insbesondere vorsehen, dass der Nachweis durch die Teilnahme an einem Kurs oder das Bestehen einer Prüfung erbracht werden muss.[^61]
 
 ###### Art. 81 Buchführungspflichten
 
@@ -1125,11 +1125,11 @@ Sie haben zudem die folgenden Pflichten:
 
 <sup>2</sup>
 
-Sie müssen im Hinblick auf die Rückverfolgbarkeit der Waren die folgenden Informationen betreffend die erhaltenen oder in Verkehr gebrachten Handelseinheiten aufzeichnen:[^60]
+Sie müssen im Hinblick auf die Rückverfolgbarkeit der Waren die folgenden Informationen betreffend die erhaltenen oder in Verkehr gebrachten Handelseinheiten aufzeichnen:[^62]
 
 - a. Angaben zum Betrieb, der die betreffende Handelseinheit geliefert hat, sofern er nicht sämtliche Waren der betreffenden Handelseinheit selber produziert hat;
 - b. Angaben zum Betrieb, dem die betreffende Handelseinheit geliefert wurde;
-- c.[^61] die Elemente nach Anhang 7 auf den von ihnen ersetzten und ausgestellten Pflanzenpässen.
+- c.[^63] die Elemente nach Anhang 7 auf den von ihnen ersetzten und ausgestellten Pflanzenpässen.
 
 <sup>3</sup> Die Aufzeichnungen müssen während mindestens drei Jahren aufbewahrt und dem EPSD auf Verlangen zur Verfügung gestellt werden.
 
@@ -1151,11 +1151,11 @@ Pflanzenpässe dürfen nur für Waren ausgestellt werden, die:
 
 - a. frei von Quarantäneorganismen und potenziellen Quarantäneorganismen sind;
 - b. die Bestimmungen nach Artikel 29 erfüllen;
-- c.[^62] die warenspezifischen Voraussetzungen nach Artikel 59*a* erfüllen, wenn es sich um in der Schweiz oder in der EU produzierte Waren handelt;
+- c.[^64] die warenspezifischen Voraussetzungen nach Artikel 59*a* erfüllen, wenn es sich um in der Schweiz oder in der EU produzierte Waren handelt;
 - d. die gestützt auf Artikel 33 Absatz 2 festgelegten Voraussetzungen erfüllen, wenn sie aus einem Drittland eingeführt worden sind; und
-- e.[^63] soweit notwendig den gestützt auf die Artikel 13 Absatz 1, 16 Absatz 3, 22, 23 und 36 Absatz 1 angeordneten oder festgelegten Massnahmen unterzogen worden sind.
+- e.[^65] soweit notwendig den gestützt auf die Artikel 13 Absatz 1, 16 Absatz 3, 22, 23 und 36 Absatz 1 angeordneten oder festgelegten Massnahmen unterzogen worden sind.
 
-<sup>2</sup> …[^64]
+<sup>2</sup> …[^66]
 
 <sup>3</sup>
 
@@ -1185,7 +1185,7 @@ Zugelassene Betriebe müssen die von ihnen ausgestellten Pflanzenpässe gut sich
 
 ###### Art. 86 Anbringen des Pflanzenpasses mit amtlicher Etikette für die Zertifizierung
 
-Zugelassene Betriebe müssen bei zum Anpflanzen bestimmten Pflanzen, die als anerkanntes Material nach Artikel 10 der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^65] in Verkehr gebracht werden, den Pflanzenpass gut erkennbar der amtlichen Etikette für die Zertifizierung nach Artikel 17 der Vermehrungsmaterial-Verordnung beifügen.
+Zugelassene Betriebe müssen bei zum Anpflanzen bestimmten Pflanzen, die als anerkanntes Material nach Artikel 10 der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^67] in Verkehr gebracht werden, den Pflanzenpass gut erkennbar der amtlichen Etikette für die Zertifizierung nach Artikel 17 der Vermehrungsmaterial-Verordnung beifügen.
 
 ###### Art. 87 Ausstellung von Pflanzenpässen bei Aufteilung von Handelseinheiten
 
@@ -1298,15 +1298,15 @@ Betriebe, die für die Behandlung zugelassen sind, müssen zusätzlich:
 
 ###### Art. 96 Abfindungen für durch Massnahmen des Bundes verursachte Schäden
 
-<sup>1</sup> Der Bund leistet für Schäden, die der Landwirtschaft oder dem produzierenden Gartenbau aufgrund der Massnahmen entstehen, die der EPSD nach den Artikeln 10, 13, 16, 22, 23, 25 und 29 Absatz 5 getroffen hat, auf Gesuch hin eine Entschädigung nach Billigkeit. Das WBF legt die Kriterien für die Bemessung der Entschädigung fest.[^66]
+<sup>1</sup> Der Bund leistet für Schäden, die der Landwirtschaft oder dem produzierenden Gartenbau aufgrund der Massnahmen entstehen, die der EPSD nach den Artikeln 10, 13, 16, 22, 23, 25 und 29 Absatz 5 getroffen hat, auf Gesuch hin eine Entschädigung nach Billigkeit. Das WBF legt die Kriterien für die Bemessung der Entschädigung fest.[^68]
 
-<sup>2</sup> Keine Entschädigung wird geleistet, wenn sich die Gesuchstellerin oder der Gesuchsteller nicht an die Bestimmungen dieser Verordnung gehalten hat; die Vorschriften des Verantwortlichkeitsgesetzes vom 14. März 1958[^67] bleiben vorbehalten.
+<sup>2</sup> Keine Entschädigung wird geleistet, wenn sich die Gesuchstellerin oder der Gesuchsteller nicht an die Bestimmungen dieser Verordnung gehalten hat; die Vorschriften des Verantwortlichkeitsgesetzes vom 14. März 1958[^69] bleiben vorbehalten.
 
 <sup>3</sup> Gesuche um Entschädigung sind sofort nach Feststellung des Schadens, spätestens aber ein Jahr nach der Durchführung der schädigenden Massnahmen, beim BLW einzureichen und zu begründen.
 
 ###### Art. 97 Abgeltungen an Kantone
 
-<sup>1</sup> Der Bund ersetzt den Kantonen auf Gesuch hin 50 Prozent der anerkannten Kosten, die ihnen aus den Massnahmen nach den Artikeln 10, 11, 13–19, 22 Buchstabe c, 23, 25 und 29*b* entstanden sind.[^68]
+<sup>1</sup> Der Bund ersetzt den Kantonen auf Gesuch hin 50 Prozent der anerkannten Kosten, die ihnen aus den Massnahmen nach den Artikeln 10, 11, 13–19, 22 Buchstabe c, 23, 25 und 29*b* entstanden sind.[^70]
 
 <sup>2</sup>
 
@@ -1324,7 +1324,7 @@ Er vergütet 75 Prozent der anerkannten Kosten, wenn:
 
 ###### Art. 98
 
-Die Förderung von Waldschutzmassnahmen richtet sich nach den Artikeln 40–40*b* der Waldverordnung vom 30. November 1992[^69].
+Die Förderung von Waldschutzmassnahmen richtet sich nach den Artikeln 40–40*b* der Waldverordnung vom 30. November 1992[^71].
 
 # 11. Kapitel: Zuständigkeit und Vollzug
 
@@ -1419,7 +1419,7 @@ Die zuständigen Bundesämter können dem BAZG, den zuständigen kantonalen Dien
 
 # 12. Kapitel: Einspracheverfahren
 
-###### Art. 107[^70]
+###### Art. 107[^72]
 
 Gegen Verfügungen, die gestützt auf Artikel 10 Absatz 4, 13 Absatz 4, 51, 55 Absätze 4 und 5 oder 56 Absatz 2 erlassen werden, kann innert zehn Tagen beim zuständigen Bundesamt Einsprache erhoben werden. Dies gilt auch für Verfügungen, die gestützt auf Bestimmungen erlassen werden, welche vom zuständigen Bundesamt nach Artikel 23 Buchstabe e oder g festgelegt worden sind.
 
@@ -1427,7 +1427,7 @@ Gegen Verfügungen, die gestützt auf Artikel 10 Absatz 4, 13 Absatz 4, 51, 55 A
 
 ###### Art. 108 Aufhebung eines anderen Erlasses
 
-Die Pflanzenschutzverordnung vom 27. Oktober 2010[^71] wird aufgehoben.
+Die Pflanzenschutzverordnung vom 27. Oktober 2010[^73] wird aufgehoben.
 
 ###### Art. 109 Änderung anderer Erlasse
 
@@ -1441,7 +1441,7 @@ Die Änderung anderer Erlasse wird in Anhang 8 geregelt.
 
 <sup>3</sup> Waren, die vor dem 1. Januar 2020 mit einem Pflanzenpass in Verkehr gebracht worden sind, dürfen mit diesem noch bis zum 31. Dezember 2022 in Verkehr gebracht werden.
 
-<sup>4</sup> Für *Ambrosia artemisiifolia* L. gelten die Bestimmungen betreffend besonders gefährliche Unkräuter nach bisherigem Recht noch bis zum 31. Dezember 2023.
+<sup>4</sup> Für *Ambrosia artemisiifolia* L. gelten die Bestimmungen betreffend besonders gefährliche Unkräuter nach bisherigem Recht noch bis zum 31. Dezember 2027.[^74]
 
 ###### Art. 111 Inkrafttreten
 
@@ -1834,7 +1834,7 @@ Anhang 7
 - 1.1.1 das Wort «Pflanzenpass» in der oberen rechten Ecke in einer der Amtssprachen der Schweiz oder der EU, gefolgt von einem Schrägstrich und der englischen Übersetzung, sofern unterschiedlich;
 - 1.1.2 das Wappen der Schweiz oder die Flagge der EU in der oberen linken Ecke, in Farbe oder in Schwarz-Weiss;
 - 1.1.3 den Buchstaben «A.», gefolgt vom botanischen Namen der betreffenden Pflanzenart oder des betreffenden Taxons (im Falle von Pflanzen und Pflanzenerzeugnissen) oder gegebenenfalls von der Bezeichnung des betreffenden Objektes sowie optional vom Namen der Sorte;
-- 1.1.4 den Buchstaben «B.», gefolgt von «CH» oder vom Zwei-Buchstaben-Code[^72] eines Mitgliedstaates der EU, gefolgt von einem Bindestrich und der Zulassungsnummer des betreffenden Betriebes, der den Pflanzenpass ausstellt oder für den der Pflanzenpass von der zuständigen Behörde ausgestellt wird;
+- 1.1.4 den Buchstaben «B.», gefolgt von «CH» oder vom Zwei-Buchstaben-Code[^75] eines Mitgliedstaates der EU, gefolgt von einem Bindestrich und der Zulassungsnummer des betreffenden Betriebes, der den Pflanzenpass ausstellt oder für den der Pflanzenpass von der zuständigen Behörde ausgestellt wird;
 - 1.1.5 den Buchstaben «C.», gefolgt vom Rückverfolgbarkeitscode der betreffenden Waren;
 - 1.1.6 den Buchstaben «D.», gegebenenfalls gefolgt:
 - 1.1.6.1 vom Namen oder Zwei-Buchstaben-Code des Ursprungs-Drittlandes, oder
@@ -1857,7 +1857,7 @@ Anhang 7
 
 ## 3. Pflanzenpass kombiniert mit einer Zertifizierungsetikette
 
-- 3.1 Der Pflanzenpass für die Einfuhr aus der EU und für das Inverkehrbringen, der auf einer gemeinsamen Etikette mit der amtlichen Etikette für die Zertifizierung nach Artikel 17 der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^73] kombiniert wird, muss in der gemeinsamen Etikette unmittelbar oberhalb der amtlichen Etikette für die Zertifizierung angebracht werden, die gleiche Breite haben und die folgenden Elemente enthalten:
+- 3.1 Der Pflanzenpass für die Einfuhr aus der EU und für das Inverkehrbringen, der auf einer gemeinsamen Etikette mit der amtlichen Etikette für die Zertifizierung nach Artikel 17 der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^76] kombiniert wird, muss in der gemeinsamen Etikette unmittelbar oberhalb der amtlichen Etikette für die Zertifizierung angebracht werden, die gleiche Breite haben und die folgenden Elemente enthalten:
 - 3.1.1 das Wort «Pflanzenpass» in der oberen rechten Ecke der gemeinsamen Etikette in einer der Amtssprachen der Schweiz oder der EU, gefolgt von einem Schrägstrich und der englischen Übersetzung, sofern unterschiedlich;
 - 3.1.2 das Wappen der Schweiz oder die Flagge der EU in der oberen linken Ecke der gemeinsamen Etikette, in Farbe oder in Schwarz-Weiss.
 - 3.2 Ziffer 1.2 gilt entsprechend.
@@ -1878,7 +1878,7 @@ Anhang 8
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^74]
+…[^77]
 
 [^1]: SR 910.1
 [^2]: SR 921.0
@@ -1897,60 +1897,63 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^15]: SR 814.912
 [^16]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
 [^17]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
-[^18]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
+[^18]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 701).
 [^19]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
 [^20]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^21]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^21]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
 [^22]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^23]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^24]: Der ISPM15 «Réglementation des matériaux d’emballage en bois utilisés dans le commerce international» kann kostenlos abgerufen werden unter: www.ippc.int > Core Activities > Standards & Implementation > Standard Setting > Adopted Standards (ISPMs).
-[^25]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^26]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^27]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^28]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^23]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^24]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
+[^25]: Der ISPM15 «Réglementation des matériaux d’emballage en bois utilisés dans le commerce international» kann kostenlos abgerufen werden unter: www.ippc.int > Core Activities > Standards & Implementation > Standard Setting > Adopted Standards (ISPMs).
+[^26]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^27]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
+[^28]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
 [^29]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^30]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^31]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^30]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^31]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
 [^32]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^33]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^33]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
 [^34]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
 [^35]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^36]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^37]: SR 631.0
-[^38]: Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, Fassung gemäss ABl. L 95 vom 7.4.2017, S. 1.
-[^39]: Richtlinie 2004/103/EG der Kommission vom 7. Oktober 2004 zur Regelung der Nämlichkeitskontrolle und Gesundheitsuntersuchungen von in Anhang V Teil B der Richtlinie 2000/29/EG des Rates genannten Pflanzen, Pflanzenerzeugnissen und anderen Gegenständen, die an einem anderen Ort als dem Ort des Eingangs in das Gebiet der Gemeinschaft oder an einem nahe gelegenen Ort durchgeführt werden können, Fassung gemäss ABl. L 313 vom 12.10.2004, S. 16.
-[^40]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^41]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^42]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^43]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
-[^44]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^45]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^36]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^37]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^38]: SR 631.0
+[^39]: Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, Fassung gemäss ABl. L 95 vom 7.4.2017, S. 1.
+[^40]: Durchführungsverordnung (EU) 2019/1715 der Kommission vom 30. September 2019 mit Vorschriften zur Funktionsweise des Informationsmanagementsystems für amtliche Kontrollen und seiner Systemkomponenten («IMSOC-Verordnung»), ABl. L 261 vom 14.10.2019, S. 37; zuletzt geändert durch Durchführungsverordnung (EU) 2021/547, ABl. L 109 vom 30.3.2021, S. 60.
+[^41]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 701).
+[^42]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^43]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^44]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^45]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
 [^46]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
 [^47]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^48]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^49]: SR 916.151
-[^50]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
-[^51]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^52]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^53]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^54]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^55]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
+[^48]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^49]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^50]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
+[^51]: SR 916.151
+[^52]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
+[^53]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^54]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^55]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
 [^56]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
 [^57]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^58]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
+[^58]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
 [^59]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^60]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^61]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
-[^62]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^63]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^64]: Aufgehoben durch Ziff. I der V vom 19. Juni 2020, mit Wirkung seit 1. Aug. 2020 (AS 2020 3063).
-[^65]: SR 916.151
-[^66]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^67]: SR 170.32
+[^60]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
+[^61]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
+[^62]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^63]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3063).
+[^64]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
+[^65]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
+[^66]: Aufgehoben durch Ziff. I der V vom 19. Juni 2020, mit Wirkung seit 1. Aug. 2020 (AS 2020 3063).
+[^67]: SR 916.151
 [^68]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
-[^69]: SR 921.01
-[^70]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
-[^71]: [AS 2010 6167; 2011 3331 Anhang 3 Ziff. 17; 2012 6385; 2014 4009; 2015 4567; 2016 2445 Anhang 3 Ziff. 13, 3215 Anhang Ziff. II 4; 2017 6141; 2018 2041]
-[^72]: ISO 3166-1:2006, Codes für die Namen von Ländern und deren Untereinheiten – Teil 1: Codes für Ländernamen. Internationale Normenorganisation ISO, Genf.
-[^73]: SR 916.151
-[^74]: Die Änderungen können unter AS 2018 4209 konsultiert werden.
+[^69]: SR 170.32
+[^70]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 687).
+[^71]: SR 921.01
+[^72]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 756).
+[^73]: [AS 2010 6167; 2011 3331 Anhang 3 Ziff. 17; 2012 6385; 2014 4009; 2015 4567; 2016 2445 Anhang 3 Ziff. 13, 3215 Anhang Ziff. II 4; 2017 6141; 2018 2041]
+[^74]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 701).
+[^75]: ISO 3166-1:2006, Codes für die Namen von Ländern und deren Untereinheiten – Teil 1: Codes für Ländernamen. Internationale Normenorganisation ISO, Genf.
+[^76]: SR 916.151
+[^77]: Die Änderungen können unter AS 2018 4209 konsultiert werden.
